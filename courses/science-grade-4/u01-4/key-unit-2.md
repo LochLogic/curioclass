@@ -8,7 +8,7 @@ credit: ours
 
 # Teacher-only answers, section 1.4
 
-Teacher-only answer key, continued.
+Continued.
 
 ## s01-A1
 
@@ -98,15 +98,15 @@ Prompt: Find your day 14 items 2 and 3: originals and revisions. Scored from the
 
 Expected response: Judge the revised question and prediction with the answers and look-fors for s01-A2 and s01-A2b. The warming comes from the background; no temperature was measured.
 
-Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; words or drawing predict both objects changing motion energy; prediction uses the supplied evidence; model includes sound; model includes slight warming of objects and air from background.; Accept equivalent questions and defensible sound uncertainty.; Slowing does not require stopping. If the child shows the spool still moving, accept a model that keeps some motion energy in it. Do not require the spool to keep moving.; Force arrows are not energy paths into air. Warming is account-based, not measured here.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; assess how the revision addresses the indicated next step.
+Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; words or drawing predict both objects changing motion energy; prediction uses the supplied evidence; drawing includes sound; drawing includes slight warming of objects and air, from the background. Labels or a scribe's record of the child's words count in the drawing.; Accept equivalent questions and defensible sound uncertainty.; Slowing does not require stopping. If the child shows the spool still moving, accept a model that keeps some motion energy in it. Do not require the spool to keep moving.; Force arrows are not energy paths into air.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; assess how the revision addresses the indicated next step.
 
 ## s01-A2b
 
-Prompt: Use item 1's spool record; slower means slower than its faster rolls. Same-place listeners report quieter slower contacts and louder faster contacts. Background: a cylinder meets a metal stop. Energy can slightly warm the objects and nearby air. Our equipment cannot detect that tiny change; no temperatures were measured. Predict what happens to both objects in a slower repeat. Use the records and the background above as evidence. Make a before-and-after energy drawing.
+Prompt: Use item 1's spool record; slower means slower than its faster rolls. Same-place listeners report quieter slower contacts and louder faster contacts. Background: when objects collide, energy can slightly warm the objects and nearby air. No temperatures were measured for the spool and flap. Our equipment cannot detect such a tiny change. Predict what happens to both objects in a slower repeat. Use the records and the background above as evidence. Make a before-and-after energy drawing. Show every place the energy goes.
 
-Expected response: Expect less flap motion than in the faster records and usually quieter sound. Support this with the slower travels (4, 5 and 4 centimeters), the faster travels (11, 12 and 11 centimeters) and the listener reports. Not every number is needed. The spool slows as energy passes into flap motion. Retain remaining spool motion if it keeps moving. Show sound and slight warming of objects and air; warming comes from the account.
+Expected response: Expect less flap motion than in the faster records and usually quieter sound. Support this with the slower travels (4, 5 and 4 centimeters), the faster travels (11, 12 and 11 centimeters) and the listener reports. Not every number is needed. The spool slows as energy passes into flap motion. Retain remaining spool motion if it keeps moving. Show sound and slight warming of objects and air; warming comes from the background.
 
-Look for: Predict both objects' motion-energy changes, in the words or the drawing.; Support the prediction with the supplied controlled records.; Include sound while accepting defensible uncertainty.; Include slight warming from the account; no temperature was measured.
+Look for: Predict both objects' motion-energy changes, in the words or the drawing.; Support the prediction with the supplied controlled records.; The drawing includes sound; accept defensible uncertainty.; The drawing includes slight warming of objects and air, from the background. Labels or a scribe's record of the child's words count in the drawing.
 
 Expected wrong responses: All energy vanishes when the spool slows (C); All energy becomes sound (D); Warming must be felt to exist (E); The force arrow carries energy into air (J).
 
