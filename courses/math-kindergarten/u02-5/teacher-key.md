@@ -71,6 +71,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-34
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -79,7 +81,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-34
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -88,6 +90,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-34
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -113,6 +117,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-35
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -121,7 +127,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-35
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -130,6 +136,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-35
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -155,6 +163,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-36
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -163,7 +173,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-36
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -172,6 +182,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-36
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -189,6 +201,8 @@ Observed errors: D: Moves all ten after losing stop..
 
 ## s02-M3-1
 
+Score a missed or repeated star only in s02-M2p-1. Here accept the right numeral, or the numeral that matches the child's own star marks. A correct count, seen or heard, with another numeral written is still M. If no stars are marked, judge the numeral by the picture. Accept a readable reversed numeral; give formation feedback separately.
+
 6
 
 Shown: 6 | Not yet seen: Counts 6 correctly but writes another numeral. (M).
@@ -205,6 +219,8 @@ Observed errors: K: Omits a star.; L: Visits one star twice..
 
 ## s02-M3-2
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 0
 
 Shown: 0 | Not yet seen: Writes 1 for empty. (E).
@@ -212,6 +228,8 @@ Shown: 0 | Not yet seen: Writes 1 for empty. (E).
 Observed errors: E: Writes 1 for empty..
 
 ## s02-M3-3
+
+Score a missed or repeated star only in s02-M2p-3. Here accept the right numeral, or the numeral that matches the child's own star marks. A correct count, seen or heard, with another numeral written is still M. If no stars are marked, judge the numeral by the picture. Accept a readable reversed numeral; give formation feedback separately.
 
 8
 
@@ -229,6 +247,8 @@ Observed errors: K: Omits a star.; L: Visits one star twice..
 
 ## s02-M3-4
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 3
 
 Shown: 3 | Not yet seen: Counts 3 correctly but writes another numeral. (M).
@@ -236,6 +256,8 @@ Shown: 3 | Not yet seen: Counts 3 correctly but writes another numeral. (M).
 Observed errors: M: Counts 3 correctly but writes another numeral..
 
 ## s02-M3-5
+
+Score a missed or repeated star only in s02-M2p-5. Here accept the right numeral, or the numeral that matches the child's own star marks. A correct count, seen or heard, with another numeral written is still M. If no stars are marked, judge the numeral by the picture. Accept a readable reversed numeral; give formation feedback separately.
 
 10
 
@@ -253,6 +275,8 @@ Observed errors: K: Omits a star.; L: Visits one star twice..
 
 ## s02-M3-6
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 1
 
 Shown: 1 | Not yet seen: Counts 1 correctly but writes another numeral. (M).
@@ -260,6 +284,8 @@ Shown: 1 | Not yet seen: Counts 1 correctly but writes another numeral. (M).
 Observed errors: M: Counts 1 correctly but writes another numeral..
 
 ## s02-M3-7
+
+Score a missed or repeated star only in s02-M2p-7. Here accept the right numeral, or the numeral that matches the child's own star marks. A correct count, seen or heard, with another numeral written is still M. If no stars are marked, judge the numeral by the picture. Accept a readable reversed numeral; give formation feedback separately.
 
 9
 
@@ -277,6 +303,8 @@ Observed errors: K: Omits a star.; L: Visits one star twice..
 
 ## s02-M3-8
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 4
 
 Shown: 4 | Not yet seen: Counts 4 correctly but writes another numeral. (M).
@@ -284,6 +312,8 @@ Shown: 4 | Not yet seen: Counts 4 correctly but writes another numeral. (M).
 Observed errors: M: Counts 4 correctly but writes another numeral..
 
 ## s02-M3-9
+
+Accept a readable reversed numeral; give formation feedback separately.
 
 2
 
@@ -293,6 +323,8 @@ Observed errors: M: Counts 2 correctly but writes another numeral..
 
 ## s02-M3-10
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 7
 
 Shown: 7 | Not yet seen: Counts 7 correctly but writes another numeral. (M).
@@ -300,6 +332,8 @@ Shown: 7 | Not yet seen: Counts 7 correctly but writes another numeral. (M).
 Observed errors: M: Counts 7 correctly but writes another numeral..
 
 ## s02-M3-11
+
+Accept a readable reversed numeral; give formation feedback separately.
 
 5
 

@@ -5,7 +5,7 @@ unit: 2.7
 stretch: 2
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read every word aloud. Use 18 point print; no independent reading.
+teacher_note: Use only for a missing day 41 student page or a first try on day 44. Class work is on the day 41 student page, Side 2. Point only to the frame and the loose tab. Read every word aloud. Use 18 point print; no independent reading.
 ---
 # Day 41 one-more record
 

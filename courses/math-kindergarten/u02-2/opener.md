@@ -28,4 +28,4 @@ Before class, also prepare the dated heard-check sheet listed below. It supplies
 
 Heard sheets: heard-21.md, heard-22.md, heard-23.md, heard-24.md.
 
-Before class for day 23, print comparison-checks.md as the student-page Exit box. Give its two separate prompts in the last six Counting centers minutes, without demonstrating either panel. Return both with day 23 feedback in day 24 Return and repair.
+Day 23's two comparison checks, Gm23 and Ge23, are the Exit box on Side 2 of its student page. Give the two separate prompts in the last six Counting centers minutes, without demonstrating either panel. Return both with day 23 feedback in day 24 Return and repair.

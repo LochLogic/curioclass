@@ -37,13 +37,13 @@ Observed errors: B: Draws five disks and says the wider arrangement needs more d
 
 ## s02-O31
 
-Either part answers this stem: "There are still nine" after counting again, or "None came or went." Only the second shows the explanation part of s02-A44-M1.
+Accept any sound reason that moving did not change the number, such as "You only moved them" or "Each heart here goes with one there." The stem already says the number stayed the same, so saying that earns nothing. A total or a recount alone gives no reason; mark the reason not yet seen.
 
-Still nine; none came or went.
+None came or went.
 
-Shown: Still nine; none came or went. | Not yet seen: It does not fit; closer together means fewer. Diagnose only from the observed action or heard words.
+Shown: None came or went. | Not yet seen: It did not stay the same; closer together means fewer. Diagnose only from the observed action or heard words.
 
-Observed errors: B: It does not fit; closer together means fewer..
+Observed errors: B: It did not stay the same; closer together means fewer..
 
 ## s02-X32
 

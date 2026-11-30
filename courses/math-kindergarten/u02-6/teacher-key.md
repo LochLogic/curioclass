@@ -21,7 +21,7 @@ Observed errors: H: Adds one but says total stayed five..
 
 ## s02-O37
 
-Accept any right way to find it, such as saying the word after six. The word 'seven' alone does not tell how. Counting every moon is a right way here, but it does not show the without-recounting part of s02-A44-F1.
+Accept any sound way that does not count every moon from one, such as saying the word after six or counting on from six. The word 'seven' alone does not tell how. Counting every moon from one does not answer this stem.
 
 Seven is one more than six.
 
@@ -87,6 +87,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-37
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -95,7 +97,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-37
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -104,6 +106,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-37
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -129,6 +133,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-38
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -137,7 +143,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-38
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -146,6 +152,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-38
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -171,6 +179,8 @@ Observed errors: K: Omits a tab..
 
 ## s02-M1b-39
 
+Score a miscount in M1a only there. Accept the total that matches the child's own latest count.
+
 Seven altogether.
 
 Shown: Seven altogether. | Not yet seen: Repeats sequence with no total. (A).
@@ -179,7 +189,7 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-39
 
-No reason is required. Counting again is allowed; note it.
+No reason is required. Counting again is allowed; note it. Score a miscount in M1a only there. Accept the number the child had before the spread, or seven after a new count. If a new count has a slip, mark this item not yet seen with no letter. Seven with no new count, after a different number before the spread, is also not yet seen with no letter. B needs words or actions showing that the spread changed the number.
 
 Seven.
 
@@ -188,6 +198,8 @@ Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 Observed errors: B: Says eight because spread changed..
 
 ## s02-M1d-39
+
+Judge only this new count here. Do not score the M1a count again.
 
 One, two, three, four, five, six, seven.
 
@@ -213,6 +225,8 @@ Observed errors: K: Omits an object while matching..
 
 ## s02-F2uleft
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 2
 
 Shown: 2 | Not yet seen: Omits an object while counting. (K).
@@ -220,6 +234,8 @@ Shown: 2 | Not yet seen: Omits an object while counting. (K).
 Observed errors: K: Omits an object while counting..
 
 ## s02-F2uright
+
+Accept a readable reversed numeral; give formation feedback separately.
 
 3
 
@@ -229,6 +245,8 @@ Observed errors: K: Omits an object while counting..
 
 ## s02-F2umore
 
+Score a miscount only in its number item and a matching miss only in s02-F2um. If a number is missing, judge the ring by the pictures. If the child's numbers put more on the right, judge the ring by those numbers. If the numbers are equal, accept a ring that fits the matching lines. A blank is not wrong here, but it does not show comparing; mark it not yet seen with no letter. If the numbers put more on the left, accept a ring that fits the numbers or the matching lines only when the heard F2 reason uses more or fewer correctly for its two amounts. Otherwise mark the ring not yet seen with no letter.
+
 Right group, three.
 
 Shown: Right group, three. | Not yet seen: Calls extra group fewer. (I).
@@ -236,6 +254,8 @@ Shown: Right group, three. | Not yet seen: Calls extra group fewer. (I).
 Observed errors: I: Calls extra group fewer..
 
 ## s02-F2ufewer
+
+Score a miscount only in its number item and a matching miss only in s02-F2um. If a number is missing, judge the ring by the pictures. If the child's numbers put more on the right, judge the ring by those numbers. If the numbers are equal, accept a ring that fits the matching lines. A blank is not wrong here, but it does not show comparing; mark it not yet seen with no letter. If the numbers put more on the left, accept a ring that fits the numbers or the matching lines only when the heard F2 reason uses more or fewer correctly for its two amounts. Otherwise mark the ring not yet seen with no letter.
 
 Left group, two.
 
@@ -253,6 +273,8 @@ Observed errors: K: Omits an object while matching..
 
 ## s02-F2eleft
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 6
 
 Shown: 6 | Not yet seen: Omits an object while counting. (K).
@@ -261,6 +283,8 @@ Observed errors: K: Omits an object while counting..
 
 ## s02-F2eright
 
+Accept a readable reversed numeral; give formation feedback separately.
+
 6
 
 Shown: 6 | Not yet seen: Omits an object while counting. (K).
@@ -268,6 +292,8 @@ Shown: 6 | Not yet seen: Omits an object while counting. (K).
 Observed errors: K: Omits an object while counting..
 
 ## s02-F2esame
+
+One ring around each group or one ring around both groups is right. Score a miscount only in its number item and a matching miss only in s02-F2em. If a number is missing, judge the rings by the pictures. If the child's two numbers are equal, both groups ringed is right, even if a number is wrong. If the numbers differ, credit both groups ringed only when the matching lines give every snail one partner. A blank after two different numbers is not wrong, but it does not show comparing; mark it not yet seen with no letter. B needs the child's words about spread, never a blank or one ring.
 
 Both six-snail groups ringed.
 
@@ -301,7 +327,7 @@ Observed responses, x (no diagnostic group): Rings only one 3, without a valid e
 
 ## s02-F2reason-40
 
-Hear the amount in each group, counted aloud or named after counting, and which group has more or fewer. Saying both counting sequences is not required. Accept 'three is more' or 'two is fewer'.
+Hear the amount in each group, counted aloud or named after counting, and which group has more or fewer. Saying both counting sequences is not required. Accept 'three is more' or 'two is fewer'. Score a miscount only in its number item. Use the child's written numbers or a new count, even if it has a slip. The words must fit those two amounts: more or fewer, or the same if the amounts are equal. Calling the larger amount fewer is still I. A reason about spread does not count.
 
 I counted two and three. Three is more than two.
 

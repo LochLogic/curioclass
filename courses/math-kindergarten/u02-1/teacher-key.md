@@ -37,7 +37,7 @@ Observed errors: K: Omits one bear when moving..
 
 ## s02-O20
 
-Naming ten is not required. Accept the same meaning, such as "You only moved them." A total or a recount alone gives no reason; mark the reason not yet seen.
+Naming ten is not required. Accept any sound reason that moving did not change the number, such as "None came or went," "You only moved them" or "Each disk here goes with one there." The child need not also say the number stayed the same. Saying that alone, a total or a recount gives no reason; mark the reason not yet seen.
 
 The number stayed the same; none came or went.
 
