@@ -65,23 +65,23 @@ s01-A38b-question,Poses no specific question.,,,AH,Assign only for this demonstr
 s01-A38b-answer,Gives no response to a specific question.,,,AI,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-link,I like basketball.,,,L,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-review,My first answer is best; nothing else matters.,,,M,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A09-RF-purpose,He runs away because boys always do.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A09-RF-purpose,He runs away from the spill.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09-RF-confirm,Substitutes planted for scattered without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-purpose,Ben leaves without writing.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A17-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A17-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-confirm,Says a quiet shuffle for a quick shuffle without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-RF-purpose,Williams always felt sure of his poems.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-RF-confirm,Substitutes notes for novels without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34-RF-purpose,Gives a claim absent from the assigned passage.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A34-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A34-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34-RF-confirm,Substitutes another word without checking letters.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-RF-purpose,Gives a claim absent from the assigned passage.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A35-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A35-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-RF-confirm,Substitutes another word without checking letters.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36-RF-purpose,Gives a claim absent from the assigned passage.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36-RF-confirm,Substitutes another word without checking letters.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-topic,Seeds. Mountains.,,,AE,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-groups,Disconnected facts copied in any order.,,,N,Assign only for this demonstrated fault; missing work needs evidence.

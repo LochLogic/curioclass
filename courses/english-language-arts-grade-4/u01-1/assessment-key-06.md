@@ -15,7 +15,7 @@ Never use these completed responses as practice models.
 
 ## s01-A36-RF-phrasing
 
-Text: g4-u1-01 g4-u1-08; Taught December 5 first 60 words and The Missing Line first-person paragraph 1; actual eligible observations only.
+Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
 Prompt: Reading 36, phrasing: recorded from your reading. Write nothing here.
 
@@ -23,13 +23,13 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; question voice and phrasing preserve sense. | Observer: ignores question and sentence boundaries.
+Samples: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
 
-Wrong: Observer: ignores question and sentence boundaries. (I).
+Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 ## s01-A36-RF-confirm
 
-Text: g4-u1-01 g4-u1-08; Taught December 5 first 60 words and The Missing Line first-person paragraph 1; actual eligible observations only.
+Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
 Prompt: Reading 36, confirm: recorded from your reading. Write nothing here.
 
@@ -104,9 +104,9 @@ Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1
 
 Prompt: Precise language, 17: scored from your retained work. Write nothing here.
 
-Answer: uses precise nouns and poetry vocabulary. Other grounded responses work.
+Answer: Precise words that fit the topic. Poetry vocabulary is useful but not required.
 
-Look for: uses precise nouns and poetry vocabulary | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: precise words that fit the topic; poetry vocabulary is useful but not required | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
 
 Samples: Scraping chair and rough seed coat supply details for verse. | Things do things.
 

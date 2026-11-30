@@ -11,6 +11,8 @@ Name: ____________________
 
 ## Day 7
 
+Use the whole poem.
+
 What does thing with feathers suggest in Hope?
 
 My first response: ________________________________________

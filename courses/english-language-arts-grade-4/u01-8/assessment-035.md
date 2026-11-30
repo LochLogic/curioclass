@@ -8,6 +8,8 @@ teacher_note: Release only on day 35. Use this sheet when the day student page i
 ---
 # Day 35 collection
 
+Backup sheet. Use it only in place of today's student page.
+
 Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________

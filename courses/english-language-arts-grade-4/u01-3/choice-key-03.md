@@ -29,7 +29,7 @@ Wrong: Ben must be the real author because he says I. (F).
 
 ## s01-P11-7
 
-Text: g4-u1-01; part 6 only; excludes N13
+Text: g4-u1-01; February 3, 10 and 14; February 6 and 21 remain reserved; excludes N13
 
 Prompt: Add dated February actions to your own story map. Keep it in your folder.
 
@@ -43,7 +43,7 @@ Wrong: Use a future unseen entry without reading it. (x).
 
 ## s01-P11-8
 
-Text: g4-u1-01; parts 1 to 6; no future companions
+Text: g4-u1-01; parts 1 to 6; February 6 open only after X11; February 21 reserved until X12; no future companions
 
 Prompt: Day 11. Read a taught selection. Log the date, title, your purpose, and one detail.
 

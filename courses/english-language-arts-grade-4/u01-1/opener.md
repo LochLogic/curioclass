@@ -79,9 +79,10 @@ respond privately, reread. Keep dated work and supports without scores.
 ## Reserved passages
 
 Day 1 uses September 4's gate draft and revision only.
-Day 2 keeps September 20 for its exit. Day 3 keeps October 9 for its exit
-and October 5 for day 4. Day 4 releases October 5's opening poem for X04;
-its commentary follows collection. The separate rhythm response uses two Independent reading minutes.
+Day 2 keeps September 20, on reading-002.md, for its exit. Day 3 keeps October 9,
+on reading-003.md, for its exit, and October 5 for day 4. Day 4 releases October 5's
+opening poem, on reading-004.md, for X04. The separate rhythm response, P4-X1, uses the first
+two Independent reading minutes. The commentary, on reading-004-later.md, follows its collection.
 The day 3 summary uses the final three Skills minutes, after the exit.
 Use extra-records.md for these paper responses, not a spoken substitute.
 Role listening: six pairs on day 1, children 1 to 12; six pairs on day 4,

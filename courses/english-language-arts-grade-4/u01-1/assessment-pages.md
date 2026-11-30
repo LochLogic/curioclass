@@ -12,6 +12,8 @@ Reading copies are separate. Sources stay open during responses.
 
 ## Day 9
 
+Backup sheet. Use it only in place of today's student page.
+
 Explain one explicit action in The Tray, using its line.
 
 __________________________________________________
@@ -40,6 +42,8 @@ __________________________________________________
 
 ## Day 13
 
+Backup sheet. Use it only in place of today's student page.
+
 Explain Ben's stated request using its entry.
 
 __________________________________________________
@@ -54,10 +58,7 @@ __________________________________________________
 
 __________________________________________________
 
-Discussion preparation: ____________________
-Source location: ____________________
-An idea I heard: ____________________
-What became clearer: ____________________
+Use your revised role notes for the discussion.
 
 ## Day 17
 

@@ -33,7 +33,7 @@ __________________________________________________
 
 Name: ____________________    Date: ____________________
 
-Explain 'practice makes perfect' using Omar's attempts and the advice he receives.
+Explain 'practice makes perfect' using Omar's attempts and Leila's help.
 
 Response: ________________________________________
 

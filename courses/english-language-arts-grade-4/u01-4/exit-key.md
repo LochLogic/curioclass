@@ -51,6 +51,6 @@ Answer: Introduce Ben and his observations. Group Tansy's specific habits and th
 
 Look for: Introduce Ben and his observations. Group Tansy's specific habits and the visitor's tired-wheel image. Select accurate details and plan a related close; no invented causal connection is required. | Accept other supported responses. | Shape: choose and organize evidence for an unfamiliar reader
 
-Samples: Reader: someone new to Ben. Topic: Ben notices small things. Group 1: Tansy pulls one sock string. Group 2: a visitor says his truck's wheels are tired. Close: Ben notices what makes each thing special. | Tansy, truck, lunch, prize: one unsorted list.
+Samples: Reader: someone new to Ben. Topic: Ben notices small things. Group 1: Tansy pulls one sock string. Group 2: a visitor says his truck's wheels are tired. Early: Ben notices Tansy's habits. Later: he also notices how a visitor sees a truck. Close: Ben notices what makes each thing special. | Tansy, truck, lunch, prize: one unsorted list.
 
 Wrong: Tansy, truck, lunch, prize: one unsorted list. (N).

@@ -33,9 +33,9 @@ Text: g4-u1-01; Part 6, whole February 6: The other telling
 
 Prompt: Compare the rehearsal tellings and what each narrator lets you know.
 
-Answer: Both place Ben beside the box. His first-person telling reveals his worry and shaking fingers; the third-person trial reports outward actions. Mina's concern is learned by asking.
+Answer: Both place Ben beside the box. His first-person telling reveals his worry and shaking fingers; the third-person trial reports outward actions. Saying that Mina's concern is learned by asking is optional.
 
-Look for: Both place Ben beside the box. His first-person telling reveals his worry and shaking fingers; the third-person trial reports outward actions. Mina's concern is learned by asking. | Accept other supported responses. | Shape: compare two tellings and their access to information
+Look for: Both place Ben beside the box. His first-person telling reveals his worry and shaking fingers; the third-person trial reports outward actions. Saying that Mina's concern is learned by asking is optional. | Accept other supported responses. | Shape: compare two tellings and their access to information
 
 Samples: Both place Ben beside the box. His first-person telling reveals his worry and shaking fingers; the third-person trial reports outward actions. Mina's concern is learned by asking. | Ben is the real author because the telling uses I.
 

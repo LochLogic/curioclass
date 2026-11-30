@@ -15,13 +15,13 @@ Never use these completed responses as practice models.
 
 ## s01-A07-meaning
 
-Text: g4-u1-05; lines 1 to 8
+Text: g4-u1-05; whole poem
 
 Prompt: What does thing with feathers suggest in Hope?
 
-Answer: Hope is imagined as a persistent singing bird, suggesting encouragement through difficulty.
+Answer: Hope is imagined as a persistent singing bird, suggesting encouragement through difficulty. Other qualities of hope from anywhere in the poem also work, such as staying, warming or asking for nothing.
 
-Look for: figurative referent hope | persistence through trouble | feedback 7, revise 8, finalize 9
+Look for: figurative referent hope | a quality the poem gives hope, such as persistence, comfort or asking for nothing | feedback 7, revise 8, finalize 9
 
 Samples: Hope keeps encouraging someone through trouble, like the singing bird. | A real bird lives inside a person.
 
@@ -89,9 +89,9 @@ Text: g4-u1-01 g4-u1-08 g4-u1-09; reserved N9/P9/S9 whole set
 
 Prompt: Compare N9, P9, and S9 using their structural features.
 
-Answer: N9 has verse lines, down/brown rhyme and recurring beat, with four main beats in the opening lines. P9 narrates in a paragraph. S9 names cast/classroom setting, dialogue and bracketed directions. Do not demand identical meter throughout.
+Answer: One accurate structural feature from each of N9, P9 and S9, compared. Examples: N9 has verse lines, down/brown rhyme or a recurring beat; P9 narrates in a paragraph; S9 has cast, setting, dialogue or bracketed directions. Not all examples are required.
 
-Look for: features from all three | verse/rhythm/meter | prose paragraph | cast, setting, dialogue, directions | feedback 9, revise 10, score 11
+Look for: one accurate feature from each of the three forms | the features are compared | verse lines, rhyme, rhythm, meter, paragraph, cast, setting, dialogue and directions are examples, not all required | feedback 9, revise 10, score 11
 
 Samples: N9 rhymes down/brown in verse. P9 uses a paragraph. S9 labels actors and bracketed actions. | Paper size decides their forms.
 

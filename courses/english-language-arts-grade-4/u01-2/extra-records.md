@@ -8,6 +8,8 @@ teacher_note: Day 6: collect this paper Exit box in two Independent reading minu
 ---
 # Day 6: separate relationship record
 
+Backup sheet. Use it only in place of today's Exit box.
+
 Name: ____________________
 
 Explain how near and distant relate to close here.

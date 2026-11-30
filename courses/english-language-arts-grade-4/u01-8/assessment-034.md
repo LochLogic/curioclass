@@ -8,15 +8,17 @@ teacher_note: Release only on day 34. Use this sheet when the day student page i
 ---
 # Day 34 collection
 
+Backup sheet. Use it only in place of today's student page.
+
 Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________
 
-Revise your presentation using day 33's written feedback.
+Revise how your presentation connects a source to your poem, using day 33's written feedback.
 
 Write your revision on lined folder pages. Keep both versions, written feedback and your visual.
 
-Explain one change that makes your idea clearer.
+Explain how one change from your feedback makes your reading-to-poem connection clearer.
 
 Response: ________________________________________
 

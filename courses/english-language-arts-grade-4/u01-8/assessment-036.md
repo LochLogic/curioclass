@@ -8,6 +8,8 @@ teacher_note: Release only on day 36. Use this sheet when the day student page i
 ---
 # Day 36 collection
 
+Backup sheet. Use it only in place of today's student page.
+
 Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________
@@ -18,7 +20,7 @@ Response: ________________________________________
 
 __________________________________________________
 
-Support an inference about different readers reaching one card.
+Make and support an inference about different readers reaching one card.
 
 Response: ________________________________________
 

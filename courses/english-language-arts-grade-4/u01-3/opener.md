@@ -84,8 +84,10 @@ respond privately, reread. Keep dated work and supports without scores.
 
 ## Reading reservations
 
-January 9 first appears at day 10 Exit exchange. January 13 follows during Independent reading.
-February 6 first appears at day 11's exit. February 21 waits until day 12's exit.
+January 9 (reading-010.md) first appears at day 10 Exit exchange.
+January 13 (reading-010-later.md) follows during Independent reading.
+February 6 (reading-011.md) first appears at day 11's exit.
+February 21 (reading-012.md) waits until day 12's exit.
 Never use those entries as earlier choice-card examples. N13 first appears day 13.
 Day 10's paper preparation and reflection are on discussion-preparation.md.
 X10 records actual speech only, including a response to the partner.

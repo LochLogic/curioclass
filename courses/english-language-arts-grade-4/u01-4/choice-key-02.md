@@ -115,7 +115,7 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P15-5
 
-Text: g4-u1-01; whole part 8; component labels, not a full resolution explanation
+Text: g4-u1-01; June 2 and June 9 only; June 16 remains reserved until X15; component labels, not a full resolution explanation
 
 Prompt: Label June 2 and June 9 details: action, result, or feeling that remains.
 
@@ -129,7 +129,7 @@ Wrong: Choosing pages makes Ben stop missing Tansy. (O).
 
 ## s01-P16-3
 
-Text: g4-u1-01; taught rehearsal case; X15 repair without held puppet case
+Text: g4-u1-01; February 3, taught rehearsal entry; X15 repair without June 16
 
 Prompt: February 3 claim: Visitors could not use the display. Select one detail contradicting this claim.
 

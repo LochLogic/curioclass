@@ -17,11 +17,11 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: Record 13b evidence: use the retained response. No additional task.
+Prompt: Notebook evidence, 13b: scored from your description. Write nothing here.
 
 Answer: Several actual notebook details support a connected description.
 
-Look for: same D13b response | no added sitting | feedback 13, revise 14, score 15 | Teacher-only component record; omit from student response pages.
+Look for: same D13b response | no added sitting | feedback 13, revise 14, score 15 | Component record scored from saved work; students write nothing.
 
 Samples: N13 chair and seed details show renewed attention after Mina's response. | Ben wins a medal.
 
@@ -31,11 +31,11 @@ Wrong: Ben wins a medal. (O).
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: Discuss what inspires Ben. Use the entry and respond to another reader's idea.
+Prompt: What inspires Ben? Use one prepared detail from The Tray or A Whole Afternoon.
 
-Answer: Use a marked N13 detail: Mina's response to the seed line, or Ben noticing chair/seed textures, supports a grounded account of inspiration. Record actual speech, date and support; paper cannot prove speech.
+Answer: This row scores only the prepared detail. A marked detail from either entry fits the account of inspiration: the seed spill as a subject (The Tray); Mina's response to the seed line, or noticing chair and seed textures (A Whole Afternoon). Other marked details that fit also work. Record actual speech, date and support; paper cannot prove speech.
 
-Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14
+Look for: one component: only the prepared detail | other rows score the exchange | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14
 
 Samples: Mina says his seed line helps her see the floor; that response encourages more noticing. | I did not study the reading.
 

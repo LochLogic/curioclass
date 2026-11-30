@@ -55,12 +55,12 @@ Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-reference
 
-Actual entry and reference identified for a genuinely doubtful spelling; no prescribed word. None is an honest record, not an error. Leave both spelling records pending.
+Actual entry and reference identified for a genuinely doubtful spelling; no prescribed word. None is an honest record, not an error. Mark both records not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-spelling
 
-The final word matches every letter in the consulted entry.
+The final word matches every letter in the consulted entry. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
 Accept equivalent complete sentences and paired quotation styles.

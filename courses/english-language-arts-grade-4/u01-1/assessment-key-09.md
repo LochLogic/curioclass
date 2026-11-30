@@ -17,11 +17,11 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Reference consultation, 27: scored from your convention slips. Write nothing here.
+Prompt: Reference consultation, 27: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: documents checking genuinely doubtful spelling. These teacher-only illustrations are not practice prompts.
+Answer: documents checking genuinely doubtful spelling. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
 Samples: I checked inspiration and corrected it. | I guessed inspirashun without checking.
 
@@ -31,11 +31,11 @@ Wrong: I guessed inspirashun without checking. (X).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Accurate spelling, 27: scored from your convention slips. Write nothing here.
+Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts.
+Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
 Samples: inspiration | I checked but kept inspirashun.
 
@@ -103,9 +103,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Precise language, 36b: scored from your retained work. Write nothing here.
 
-Answer: uses precise nouns and poetry vocabulary. Other grounded responses work.
+Answer: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. Other grounded responses work.
 
-Look for: uses precise nouns and poetry vocabulary | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
+Look for: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
 Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
 

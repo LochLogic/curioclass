@@ -14,7 +14,7 @@ Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________
 
-Revise your essay using the written feedback from day 26.
+Revise your essay with precise words and a poetry word, using day 26's written feedback.
 
 Response: ________________________________________
 

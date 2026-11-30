@@ -86,7 +86,7 @@ respond privately, reread. Keep dated work and supports without scores.
 
 ## Reading reservations
 
-March 11 waits until day 14's exit. June 16 waits until day 15's exit.
+March 11 (reading-014.md) waits until day 14's exit. June 16 (reading-015.md) waits until day 15's exit.
 Day 16's independent plan pairs September 15 with May 6 for a new writing purpose.
 Keep this pair off today's practice. Use November 7 or December 9 for private, unjudged planning.
 The sign inspection is a self-contained task sheet, not an additional core reading.

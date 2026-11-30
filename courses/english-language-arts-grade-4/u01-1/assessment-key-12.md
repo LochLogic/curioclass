@@ -17,11 +17,11 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-lt; whole set and performance
 
-Prompt: Record 34b evidence: use the retained response. No additional task.
+Prompt: Reading evidence, 34b: scored from your saved answers. Write nothing here.
 
-Answer: Actual paragraph/line/direction references support written comparisons.
+Answer: Accurate details from the actual prose, verse, scene or performance support the saved answers. Locations are useful but not required.
 
-Look for: same responses | no new sitting | Teacher-only component record; omit from student response pages.
+Look for: same responses | no new sitting | Component record scored from saved work; students write nothing.
 
 Samples: Direction 2 requires waiting, so the early slide changes timing. | The scene says Ivo takes the token by force.
 
@@ -171,26 +171,26 @@ Wrong: Cool and cold have identical degrees. (AJ).
 
 Text: g4-u1-01 g4-u1-lt g4-u1-02; literature folder and reserved poem
 
-Prompt: Record 35 range: use the retained response. No additional task.
+Prompt: Reading range, 35: scored from your dated reading folder. Write nothing here.
 
 Answer: Accurate prose/drama/poetry understanding with actual support recorded; evidence toward range, never full-band certification.
 
-Look for: dated reading across forms plus D35a | no new sitting | Teacher-only component record; omit from student response pages.
+Look for: dated N9, D34b prose and scene, and Dust of Snow responses; accurate understanding of each form, with support recorded; locations not required | no new sitting | Component record scored from saved work; students write nothing.
 
-Samples: Observer: accurate located responses across forms, with help recorded. | The crow is Ben in the classroom.
+Samples: Observer: accurate responses across forms, with help recorded. | The crow is Ben in the classroom.
 
 Wrong: The crow is Ben in the classroom. (A).
 
 ## s01-A36a-fact
 
-Text: g4-u1-tw; paragraph 2
+Text: g4-u1-tw; paragraphs 1 and 2
 
 Prompt: State one fact about finding cards in Two Ways to Find a Poem.
 
-Answer: The list gives the pocket number; other actual fact works.
+Answer: The list gives the pocket number; any accurate stated fact about finding cards, from either paragraph, works.
 
-Look for: explicit located fact | within ten-minute fact/inference pair
+Look for: explicit stated fact; no location required | within ten-minute fact/inference pair
 
-Samples: The list gives the pocket number in paragraph 2. | The room opens all night.
+Samples: The list gives the pocket number. | The room opens all night.
 
 Wrong: The room opens all night. (O).

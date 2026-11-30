@@ -45,11 +45,11 @@ Wrong: His teacher ordered a prize-winning poem. (O).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Revise your essay using the written feedback from day 26.
+Prompt: Revise your essay with precise words and a poetry word, using day 26's written feedback.
 
-Answer: names subject for unfamiliar reader. Other grounded responses work.
+Answer: This row scores only the introduction: it names the subject for an unfamiliar reader. Other rows score the rest of this revision. Other grounded responses work.
 
-Look for: names subject for unfamiliar reader | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
+Look for: introduction names the subject for an unfamiliar reader; other rows score the rest | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
 Samples: Williams combines writing with another kind of work. | Seeds. Mountains.
 
@@ -103,9 +103,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete bio
 
 Prompt: Precise language, 27: scored from your retained work. Write nothing here.
 
-Answer: uses precise nouns and poetry vocabulary. Other grounded responses work.
+Answer: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. Other grounded responses work.
 
-Look for: uses precise nouns and poetry vocabulary | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
+Look for: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
 Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
 

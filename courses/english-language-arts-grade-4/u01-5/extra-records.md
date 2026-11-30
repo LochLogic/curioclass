@@ -8,6 +8,8 @@ teacher_note: Print one named day only. Keep this sheet separate from the half-s
 ---
 # Separate independent records
 
+Backup sheet. Use it only in place of today's Exit box.
+
 Work independently. Keep this response with your dated work.
 
 ## Day 19: Exit box

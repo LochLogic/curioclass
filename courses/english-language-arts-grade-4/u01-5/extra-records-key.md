@@ -11,7 +11,7 @@ Teacher only. Return with the same day's exit.
 
 ## s01-X18-1
 
-Continuing despite illness suggests that writing mattered to her, or persistence. Qualify the inference; no certain private motive is given.
+Writing may have mattered to Rossetti because she continued when illness limited her work. Other reasons supported by a source detail work. Words such as may are useful but not required.
 
 Shape: Supported inference, separate from X18 classification.
 

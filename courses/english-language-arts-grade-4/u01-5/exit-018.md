@@ -13,7 +13,7 @@ Name: ____________________    Date: ____________________
 
 Claims:
 Rossetti's later book contained poems for children.
-Writing mattered throughout her life.
+Rossetti was an adult when Sing-Song came out.
 
 Label each supplied claim as stated or inferred.
 

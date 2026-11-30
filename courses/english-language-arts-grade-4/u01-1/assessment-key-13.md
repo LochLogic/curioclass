@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-tw; paragraphs 1 and 2
 
-Prompt: Support an inference about different readers reaching one card.
+Prompt: Make and support an inference about different readers reaching one card.
 
 Answer: A subject-seeker and feature-seeker can reach one poem because both list labels lead to the same numbered pocket.
 
@@ -101,11 +101,11 @@ Wrong: I added a flower because the page looked empty. (AB).
 
 Text: Self-contained task; dated notebook, process folder and actual audience copies
 
-Prompt: Record 38c: use the retained response. No additional task.
+Prompt: Writing over time, 38c: scored from your dated folder. Write nothing here.
 
 Answer: Actual dated short notebook/paragraph work, extended essay and poem explanation span purposes/audiences. Only feedback-eligible later revisions are scored.
 
-Look for: dates, varied tasks/purposes/audiences, extended process | no new sitting | Teacher-only component record; omit from student response pages.
+Look for: dates, varied tasks/purposes/audiences, extended process | no new sitting | Component record scored from saved work; students write nothing.
 
 Samples: Observer: dated notices, paragraph, essay plan/drafts and changed explanation for unfamiliar readers. | One polished page proves all eight weeks of writing.
 

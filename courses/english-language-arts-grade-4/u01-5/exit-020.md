@@ -11,7 +11,7 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
-Choose Frost or Dickinson for your essay. Give a profile detail guiding your choice.
+Choose Frost or Dickinson for another essay. Give a profile detail guiding your choice.
 
 Response: ________________________________________
 

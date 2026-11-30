@@ -45,7 +45,7 @@ Wrong: The whole classroom fits inside real trousers. (Y).
 
 Text: g4-u1-01; Part 4, whole December 13: A saying with a crack
 
-Prompt: Explain 'practice makes perfect' using Omar's attempts and the advice he receives.
+Prompt: Explain 'practice makes perfect' using Omar's attempts and Leila's help.
 
 Answer: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection.
 
@@ -75,10 +75,10 @@ Text: g4-u1-01; Part 3, November 12 pocket commentary after X06; separate two-mi
 
 Prompt: Explain how near and distant relate to close here.
 
-Answer: Near resembles close; distant opposes it. Close means familiar or personally near here, rather than shut.
+Answer: Near resembles close; distant opposes it. Explaining that close means familiar here is useful but not required.
 
-Look for: Near resembles close; distant opposes it. Close means familiar or personally near here, rather than shut. | Accept other supported responses. | Shape: one contextual word-relationship explanation
+Look for: Near resembles close; distant opposes it. Explaining that close means familiar here is useful but not required. | Accept other supported responses. | Shape: one contextual word-relationship explanation
 
-Samples: Near resembles close; distant opposes it. Close means familiar or personally near here, rather than shut. | Distant means close; near means far away.
+Samples: Near is like close. Distant is the opposite of close. | Distant means close; near means far away.
 
 Wrong: Distant means close; near means far away. (AA).

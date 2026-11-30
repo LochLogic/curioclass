@@ -65,9 +65,9 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; question voice and phrasing preserve sense. | Observer: ignores question and sentence boundaries.
+Samples: Observer: accurate successive readings; pauses in the footsteps list and at periods preserve sense. | Observer: ignores phrase and sentence boundaries.
 
-Wrong: Observer: ignores question and sentence boundaries. (I).
+Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 ## s01-A17-RF-confirm
 
@@ -107,9 +107,9 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; question voice and phrasing preserve sense. | Observer: ignores question and sentence boundaries.
+Samples: Observer: accurate successive readings; phrasing continues across short lines and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
 
-Wrong: Observer: ignores question and sentence boundaries. (I).
+Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 ## s01-A27-RF-confirm
 

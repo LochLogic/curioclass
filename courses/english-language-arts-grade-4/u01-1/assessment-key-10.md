@@ -143,11 +143,11 @@ Wrong: Williams begins, "so much depends; the thought continues. (W).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
 
-Prompt: Reference consultation, 36b: scored from your convention slips. Write nothing here.
+Prompt: Reference consultation, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: documents checking genuinely doubtful spelling. These teacher-only illustrations are not practice prompts.
+Answer: documents checking genuinely doubtful spelling. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
 Samples: I checked inspiration and corrected it. | I guessed inspirashun without checking.
 

@@ -121,6 +121,6 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: I read to understand the change. Mina helps before he joins cleanup. | He runs away because boys always do.
+Samples: I read to understand the change. Mina helps before he joins cleanup. | He runs away from the spill.
 
-Wrong: He runs away because boys always do. (A).
+Wrong: He runs away from the spill. (O).

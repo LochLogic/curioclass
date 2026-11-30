@@ -15,6 +15,8 @@ Reader: ____________________    Purpose: ____________________
 
 Source locations: ____________________
 
+In your essay, include precise words and a poetry word.
+
 Plan or draft:
 
 __________________________________________________

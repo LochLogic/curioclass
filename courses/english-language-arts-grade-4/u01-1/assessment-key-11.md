@@ -17,11 +17,11 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
 
-Prompt: Accurate spelling, 36b: scored from your convention slips. Write nothing here.
+Prompt: Accurate spelling, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts.
+Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
 Samples: inspiration | I checked but kept inspirashun.
 
@@ -33,11 +33,11 @@ Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; own poem and proces
 
 Prompt: Revise your poem using yesterday's written feedback. Keep the earlier version.
 
-Answer: Meaningful response to prior feedback is shown and explained; retain reading influence.
+Answer: A meaningful change responds to the day 29 written feedback; both versions are kept.
 
-Look for: Substantive response to day 29 written feedback; retain earlier and revised versions. | Product uses 35 of the shared 40 minutes; separate process response uses five. | Shape: independent revision of own extended poem.
+Look for: Substantive response to day 29 written feedback; retain earlier and revised versions. A30-process alone scores the explanation. | Product uses 35 of the shared 40 minutes; separate process response uses five. | Shape: independent revision of own extended poem.
 
-Samples: After feedback to name what shines, I replaced thing with rain beads on the rail. | I recopied the same words in colored pencil.
+Samples: First version: The thing shines. Day 29 feedback: Name what shines. Revised version: Rain beads shine on the rail. | I recopied the same words in colored pencil.
 
 Wrong: I recopied the same words in colored pencil. (S).
 
@@ -45,11 +45,11 @@ Wrong: I recopied the same words in colored pencil. (S).
 
 Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; own day 30 revision; use only the child's actual selected taught source, not every listed option
 
-Prompt: Record 30 audience: use the retained response. No additional task.
+Prompt: Reader and purpose, 30: scored from your poem. Write nothing here.
 
 Answer: Images/order suit the chosen purpose and reader.
 
-Look for: same eligible revision, no added sitting, score 31 | Teacher-only component record; omit from student response pages.
+Look for: same eligible revision, no added sitting, score 31 | Component record scored from saved work; students write nothing.
 
 Samples: Rain beads on the rail gives a visible subject. | The thing does things.
 
@@ -59,25 +59,25 @@ Wrong: The thing does things. (Q).
 
 Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; own source notes, poem, explanation versions; use only the child's actual selected taught source, not every listed option
 
-Prompt: Revise your presentation using day 33's written feedback.
+Prompt: Revise how your presentation connects a source to your poem, using day 33's written feedback.
 
-Answer: A meaningful source/poem connection responds to actual earlier written feedback.
+Answer: The revised presentation makes a meaningful source and poem connection that responds to day 33's written feedback. A34a-process alone scores the explanation of the change.
 
-Look for: Meaningful source/poem connection responds to actual earlier written feedback. | Product uses 20 of shared 25 minutes; process uses five. | Shape: independent presentation revision.
+Look for: Meaningful source and poem connection responds to day 33's written feedback; the explanation of the change is scored only in A34a-process. | Product uses 20 of shared 25 minutes; process uses five. | Shape: independent presentation revision.
 
-Samples: I put source words beside my changed line and explained the connection. | I changed the border but kept the unexplained claim.
+Samples: My revised presentation puts the source words beside the poem line they changed. | I changed the border but kept the unexplained claim.
 
 Wrong: I changed the border but kept the unexplained claim. (S).
 
 ## s01-A34b-action
 
-Text: g4-u1-lt; first-person prose paragraph 1
+Text: g4-u1-lt; both prose paragraphs
 
 Prompt: Explain one explicit action in The Last Token, using the prose.
 
-Answer: Dara slides the token and steps out of line; another explicit prose action works.
+Answer: Dara slides the token and steps out of line; another explicit action from either prose version works.
 
-Look for: actual action and source location | four-minute action/inference pair | feedback 34, revise 37, score 38
+Look for: actual action from either prose version; no location required | four-minute action/inference pair | feedback 34, revise 37, score 38
 
 Samples: Dara slides her token to the child and steps out of line. | She pushes the child.
 
@@ -103,9 +103,9 @@ Text: g4-u1-lt; whole four-version set
 
 Prompt: Explain how the prose, verse, and scene differ through their structural features.
 
-Answer: Prose paragraphs narrate. Verse uses lines, recurring beat, light/white rhyme, four main beats in the opening pair. Scene gives cast, stall setting, dialogue and directions.
+Answer: One accurate structural feature from each form. Examples: prose paragraphs narrate; verse uses lines, a recurring beat or light/white rhyme; the scene gives cast, stall setting, dialogue or directions. Locations, rhythm and meter are not required.
 
-Look for: located features including rhythm/meter | six minutes | feedback 34, revise 37, score 38
+Look for: one accurate feature from each form; no locations, rhythm or meter required | six minutes | feedback 34, revise 37, score 38
 
 Samples: Prose narrates in paragraphs; verse rhymes light/white; scene labels cast and directed actions. | Narrow print alone makes a poem.
 

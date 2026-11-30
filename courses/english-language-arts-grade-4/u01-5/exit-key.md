@@ -15,7 +15,7 @@ Source: g4-u1-07, Rossetti paragraph 1 sentence 3; paragraph 2 sentences 2 and 4
 
 Shape: Classify two supplied claims using the reserved Rossetti sentences.
 
-First claim: stated. Second claim: inferred. Early writing and continued writing despite illness support the inference.
+First claim: stated. Second claim: inferred. She wrote poems while young, and Sing-Song was a later book. These details support the inference. Full credit needs only the two labels.
 
 - A: First: inferred. Second: stated.
 - O: Her later book was about a prize.

@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: Self-contained task; Own earlier and revised work with actual written feedback; no particular reading text is required
 
-Prompt: Explain one change that makes your idea clearer.
+Prompt: Explain how one change from your feedback makes your reading-to-poem connection clearer.
 
 Answer: Explains how a change responding to day 33 feedback clarifies the source and own-writing connection.
 

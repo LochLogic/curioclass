@@ -8,6 +8,8 @@ teacher_note: Day 3: final three Skills minutes after X03. Day 4: two Independen
 ---
 # Separate independent records
 
+Backup sheet. Use it only in place of today's Exit box.
+
 ## Day 3: Exit box
 
 Summarize October 9's important events.
