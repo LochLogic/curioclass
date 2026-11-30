@@ -198,8 +198,8 @@ page per section (settled 2026-11-15). Pictures live in the R2 bucket; run scrip
 
 Detail: docs/funding/ (one-pager, cost sheet, prospect list, CONTACTS.md).
 
-1. **Funding:** a first philanthropic grant of about $10,000. Emails go out from Cory. The
-   "first free, complete K-12 curriculum" claim is not used; OUTREACH-PLAN.md, tone rules, has the wording that is.
+1. **Funding:** a first philanthropic grant of about $10,000. Emails go out from Cory. The claim
+   to use ("building something that has never existed", kept whole) is in OUTREACH-PLAN.md, tone rules.
 2. **Donation page, later:** a catalog of buttons, coffee $7.25 to international development and outreach $15,000;
    the top tiers are "get in touch". The page says plainly whether gifts are tax-deductible.
 3. **Reach without tracking:** server-side request counts and teacher stories by email. Never student analytics.

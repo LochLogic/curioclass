@@ -184,11 +184,10 @@ ask small, promise nothing, learn.
   every country that wants it. State it as the goal we're building toward, then back it with hard numbers from
   SCALE.md (billions of AI tokens processed, thousands of lesson days, 118 full-year courses, every page signed off
   by a person). Facts stay true and dated; the goal is labeled a goal.
-- **Never a bare "first" or "never existed"** (checked 2026-11-29, see DESK-ANSWERS). A free preschool to grade 12
-  curriculum and an openly licensed one for England (key stages 1 to 4) already exist. Say instead: "We're building
-  one openly licensed, secular K-12 curriculum: every grade, all four core subjects, planned as one design. In a
-  short search in November 2026, we found no other that combines all of that." It stays labeled a goal, and the
-  second sentence keeps its date.
+- **The original claim stays** (Cory, 2026-11-29, see DESK-ANSWERS): "Curio Class is building something that has
+  never existed: a complete K-12 curriculum, every grade and every core subject, free forever to every child in the
+  world, with no accounts, no ads, no tracking and no student data." Keep the sentence whole: the claim is the
+  combination, so the list is what makes it true. "Building" keeps it a goal.
 - **Never self-disqualify.** Don't tell a funder why we might not fit (age, size, missing thresholds). Make the
   case for why they should back us. If a form asks directly, answer the question truthfully and briefly, then
   turn to the case.

@@ -2273,3 +2273,16 @@ Standing change to how every funding and outreach piece reads: the impact hits h
   restrictions due to the subject matter but we can come back to it all later. i just want it documented." Recorded
   in ROADMAP Track 8. Lead call: no course-list.csv row, so no count or gate changes. No exemption is granted yet;
   the order of the other Beyond School trades is unchanged.
+
+## 2026-11-29: The original claim stays; study Oak later (chat)
+
+- **The claim (changes the wording call in the entry above):** Cory: "i think we can still use our original phrasing.
+  its strong and technically true." The narrower sentence is dropped. Lead reading of "original phrasing": the one
+  sentence already in use, from the Claude for Open Source application, kept whole. The research above did not find
+  another curriculum with that whole combination; it was a light check. The shorter label "first free, complete K-12
+  curriculum" (L16's title) appears in no letter found in docs/funding/. The wording is in OUTREACH-PLAN.md, tone
+  rules.
+- **Oak National Academy (L167):** Cory: "i think we can learn a lot from Oak national academy. their structure is a
+  bit interesting and has some self led options. it also has a great framework for where they got funding and how
+  they developed partners. we could probably take notes on all that. please save that and deeper looking as a task
+  for later." Saved only; no research was done.
