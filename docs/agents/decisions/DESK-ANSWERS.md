@@ -2413,3 +2413,7 @@ Standing change to how every funding and outreach piece reads: the impact hits h
 ## 2026-11-30: Outreach wording stays (Cory, in chat)
 
 Cory: "I like our wording and I'm not concerned about 'implications'. Don't change it." Edited in place: OUTREACH-PLAN.md tone rules. Plain factual slips still get fixed.
+
+## 2026-11-30: The Colorado science check waits for a request (Cory, in chat)
+
+Cory: "lets wait for them to request it." Edited in place: OUTREACH-PLAN.md, Part 6, section C.

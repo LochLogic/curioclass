@@ -23,7 +23,7 @@ should know about Curio Class, and the people funders listen to.
 ### 2. Colorado Nonprofit Development Center (fiscal sponsor) - call first
 
 Unlocks almost every grant below. Desiree Coscia replied 2026-11-30 with three questions and CNDC's terms
-(LEGAL-HOME.md). Our reply is drafted.
+(LEGAL-HOME.md). Our reply was sent that day.
 
 - Phone: **(720) 855-0501** · Email: info@cndc.org · Mail: P.O. Box 18770, Denver, CO 80218
 - Staff (cndc.org Staff & Board, 2026-11-27): **Nicki Leszman**, Director of Fiscal Sponsorship; Desiree Coscia,
@@ -117,7 +117,7 @@ an educator group that would use the tools.
 - CDE Standards and Instructional Support (Mallorie says it can best answer our curriculum review, teacher feedback
   and HQIM questions), from ed.cde.state.co.us/standardsandinstruction/contact (2026-11-30): **Samantha Agoos**,
   Science Content Specialist, agoos_s@cde.state.co.us; **Shelly Ramos** directs the office, ramos_s@cde.state.co.us.
-  The page names no HQIM contact. Email drafted, not sent.
+  The page names no HQIM contact. Email sent 2026-11-30.
 
 ## National, now
 
@@ -139,12 +139,12 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | Colorado School of Mines | Christine Liebe (CS curriculum and evaluation work with K-12 teachers and districts). Teach@Mines has stopped taking applications | cliebe@mines.edu, 303-384-2326 | Asks for a view on CS tools and plans. Sent (2026-11-29) |
 | ED, EIR program | Jamila Smith | eir@ed.gov, 202-219-1724 | Questions on the next EIR cycle |
 | California Educators Together (CaET) OER repository | Michael Kryshak, CDE program contact | MKryshak@cde.ca.gov, 916-982-2171 | Still listed (page reviewed 2026-08-04). Asks who curates CaET in 2026-27 and how to offer content; winning county office not found. Sent (2026-11-29) |
-| Oregon Dept. of Education, instructional materials | Instructional Materials team | ode.instructionalmaterials@ode.oregon.gov | 2027-2035 schedule adopted 2026-10-15; ELA call likely early 2027, no publisher fee. Email drafted 2026-11-30 |
-| Washington OSPI, open educational resources | Barbara Soots | barbara.soots@k12.wa.us | Washington OER Hub and any 2027 funding round. Email drafted 2026-11-30 |
-| Colorado Association of Science Teachers (CAST) | General inbox; its site also has a Communications Request Form and lists its officers | ColoradoCAST1@gmail.com | Teacher feedback and a way to reach members. The 2026 conference has passed, and no 2027 dates were found. Email drafted 2026-11-30 |
-| Colorado Rural Schools Alliance | Use the contact page on its site | Its own contact page | Rural teachers' needs and a possible reviewer. Email drafted 2026-11-30 |
-| Creative Commons | General inbox | info@creativecommons.org | Its open education page welcomes additions to its list of OER sources. Email drafted 2026-11-30 |
-| African Storybook (Saide) | Project inbox | africanstorybook@saide.org.za | Peer advice on translating and adapting open material. Email drafted 2026-11-30 |
+| Oregon Dept. of Education, instructional materials | Instructional Materials team | ode.instructionalmaterials@ode.oregon.gov | 2027-2035 schedule adopted 2026-10-15; ELA call likely early 2027, no publisher fee. Email sent 2026-11-30 |
+| Washington OSPI, open educational resources | Barbara Soots | barbara.soots@k12.wa.us | Washington OER Hub and any 2027 funding round. Email sent 2026-11-30 |
+| Colorado Association of Science Teachers (CAST) | General inbox; its site also has a Communications Request Form and lists its officers | ColoradoCAST1@gmail.com | Teacher feedback and a way to reach members. The 2026 conference has passed, and no 2027 dates were found. Email sent 2026-11-30 |
+| Colorado Rural Schools Alliance | Use the contact page on its site | Its own contact page | Rural teachers' needs and a possible reviewer. Email sent 2026-11-30 |
+| Creative Commons | General inbox | info@creativecommons.org | Its open education page welcomes additions to its list of OER sources. Email sent 2026-11-30; automatic receipt only |
+| African Storybook (Saide) | Project inbox | africanstorybook@saide.org.za | Peer advice on translating and adapting open material. Email sent 2026-11-30 |
 | Commonwealth of Learning | Contact form (name, email, message) | col.org/contact-us | Open schooling; no contact for that team is published. Form text ready 2026-11-30 |
 | Dunn Family Foundation | Contact form (no message box seen) | dunnfamilyfoundation.org/contact-us | It replies with instructions if a project fits. Form text ready 2026-11-30 |
 | Massachusetts DESE CURATE | Review team | DESE-CURATE@mass.gov (recheck: the CURATE page printed no CURATE email 2026-11-30) | Free review once a band is complete |
@@ -170,7 +170,7 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (form failed 2026-11-29: Invalid Recaptcha); headquarters oecs@oecs.int | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. oecs@oecs.int replied 2026-11-30: passed to Lisa, who should reach out |
 | Learning Equality (Kolibri) | General | form.jotform.com/81265885511158 (form) | A Kolibri channel; offline reach. Form submitted (2026-11-29) |
 | Global Digital Library (Global Book Alliance) | Contributions | admin@globalbookalliance.org (only on a page dated 2020-11-05; may be dead) | CC BY contribution route; current operator not confirmed. Sent (2026-11-29) |
-| El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Sharie Dodge replied 2026-11-30: not a strong fit; happy to answer more questions |
+| El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Sharie Dodge replied 2026-11-30: not a strong fit; no other funders or groups to suggest |
 | Lemelson Foundation | Grants management | grantsmanagement@lemelson.org | Takes a brief introduction by email. Sent (2026-11-29) |
 | Open Development & Education | Contact form | opendeved.net/contact-us, or contact@opendeved.net | Form submitted (2026-11-29) |
 | Patriot Boot Camp (DAV) | Program team | patriotbootcamp@dav.org (no form) | For-profit founders only. Skipped 2026-11-29, not sent |
@@ -199,8 +199,10 @@ Next steps and follow-up dates are in OUTREACH-PLAN.md, Part 6.
 
 | Date | Who | How | Result | Next |
 |---|---|---|---|---|
-| 2026-11-30 | CNDC (Desiree Coscia) | Email reply | Asks about the registered business and its tie to Curio Class, Model A or C, and the support we need. Gives its terms (LEGAL-HOME.md); can't guarantee mid-January | Cory checks the facts and sends the drafted reply |
-| 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Cory sends the drafted reply and the CDE science email; then wait for Lea |
+| 2026-11-30 | CNDC (Desiree Coscia) | Email reply | Asks about the registered business and its tie to Curio Class, Model A or C, and the support we need. Gives its terms (LEGAL-HOME.md); can't guarantee mid-January | Our reply was sent 2026-11-30; wait for CNDC |
+| 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Our reply and the CDE science email were sent 2026-11-30; wait for Lea |
 | 2026-11-30 | The Denver Foundation (Christy) | Email reply | Office hours start 2027-01-15; will connect us with a program officer then | Write to cgp@ on 2027-01-15 |
-| 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Optional thank-you drafted, asking which Colorado funders or education groups to contact |
+| 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Our thank-you asked which Colorado funders or education groups to contact |
+| 2026-11-30 | El Pomar (Sharie Dodge) | Second email reply | No one to suggest; best wishes | Closed. Try other Colorado funders |
+| 2026-11-30 | Creative Commons | Automatic receipt | Very small team; can't answer individual license questions. Suggests its newsletter and Community Office Hours | No nudge; the office hours are an option for Cory |
 | 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa |

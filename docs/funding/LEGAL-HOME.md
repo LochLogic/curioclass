@@ -116,7 +116,7 @@ and (b) occasional paid contractors abroad. If (b) is a no, pay only US vendors.
 **CNDC's terms (Desiree Coscia's email, 2026-11-30):** Model A (comprehensive) takes 10 percent of incoming revenue,
 or 14 percent from government sources. The minimum is $1,500 a year, so CNDC says a partner must raise at least
 $15,000 a year. Model C keeps a separate legal entity, is decided case by case and needs at least $25,000 in committed
-funding. CNDC can't guarantee a date. Our drafted reply chooses Model A. It asks about the first-year minimum, the
+funding. CNDC can't guarantee a date. Our reply (sent 2026-11-30) chooses Model A. It asks about the first-year minimum, the
 worldwide site and emails abroad, and how the project would move to its own nonprofit. It doesn't ask about paid
 contractors abroad, so (b) is still open.
 

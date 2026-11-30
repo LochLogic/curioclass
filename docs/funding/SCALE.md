@@ -49,14 +49,14 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | Date | To | What | Reference | Status |
 |---|---|---|---|---|
 | 2026-11-27 | U.S. Department of Education (regulations.gov, docket ED-2026-OS-3169-0001) | Public comment | Comment Tracking Number mwz-y2ap-8ofp | Posted by Cory |
-| 2026-11-27 | Colorado Nonprofit Development Center | Fiscal sponsorship inquiry (formsite) | Reached CNDC's "Application Submitted" page; CNDC says it replies within one week | Submitted by Cory. Replied 2026-11-30 with three questions and its terms |
+| 2026-11-27 | Colorado Nonprofit Development Center | Fiscal sponsorship inquiry (formsite) | Reached CNDC's "Application Submitted" page; CNDC says it replies within one week | Submitted by Cory. Replied 2026-11-30 with three questions and its terms. Our reply is in Gmail Sent (seen 2026-11-30, from Cory's Gmail address) |
 | 2026-11-27 | GitHub Secure Open Source Fund | Application (Microsoft Form) | none shown | Submitted by Cory |
 | 2026-11-27 | Anthropic, Claude for Open Source | Application (6 months of Claude Max/Ultra), text in applications/claude-for-oss.txt | Thank-you page shown: "If approved, you'll get a link to activate Claude Max" | Submitted (page went to thank-you right after Claude pressed "Use this repository" in Cory's session) |
 | 2026-11-27 | CU Boulder iSAT (Tamara Sumner, AI Institute inbox) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address). One digit of the phone number is wrong; Cory confirmed the right one 2026-11-30. Correction drafted, not sent |
 | 2026-11-27 | DU (Peter Organisciak) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | CU Boulder Research & Innovation Office | NSF TechAccess Colorado hub partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | Kiwix | NLnet Restack partner idea | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
-| 2026-11-27 | Colorado Department of Education OER (Mallorie Klemm, OERColorado) | Open-library fit questions | Gmail Sent | Sent by Cory (from cory@curioclass.org). Replied 2026-11-30: asks about Colorado standards; ISKME asked to share the process |
+| 2026-11-27 | Colorado Department of Education OER (Mallorie Klemm, OERColorado) | Open-library fit questions | Gmail Sent | Sent by Cory (from cory@curioclass.org). Replied 2026-11-30: asks about Colorado standards; ISKME asked to share the process. Our reply is in Gmail Sent (seen 2026-11-30, from cory@curioclass.org) |
 | 2026-11-27 | Oak National Academy (England) | Peer call request on AI quality checks | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
 | 2026-11-27 | Gates Family Foundation (Russell Ramsey, Ana Soler; info@ cc) | 20-minute introduction request | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | The Denver Foundation (cgp@) | Meeting before Community Grants Cycle 1 (opens 2027-01-15) | Gmail Sent | Sent by Cory. Replied 2026-11-30: office hours start 2027-01-15 |
@@ -65,7 +65,7 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-27 | New America (An-Me Chung) | US answer to her Oak piece | Gmail Sent | Sent by Cory |
 | 2026-11-29 | California Department of Education (Michael Kryshak) | Who curates CaET and how to offer resources | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-29 | Global Book Alliance (admin@) | Global Digital Library submissions (2020 address, may bounce) | none | Sent by Cory |
-| 2026-11-29 | El Pomar Foundation (grants@) | Focus-area fit questions | none | Sent by Cory. Replied 2026-11-30: not a strong fit, even with a sponsor |
+| 2026-11-29 | El Pomar Foundation (grants@) | Focus-area fit questions | none | Sent by Cory. Replied 2026-11-30: not a strong fit, even with a sponsor. Our thank-you is in Gmail Sent (seen 2026-11-30, from Cory's Gmail address). Second reply the same day: no other funders or groups to suggest; best wishes |
 | 2026-11-29 | Lemelson Foundation (grantsmanagement@) | Brief introduction | none | Sent by Cory |
 | 2026-11-29 | UNESCO OER Dynamic Coalition (info@) | How to contribute (joining is a separate form) | none | Sent by Cory |
 | 2026-11-29 | Siemens Stiftung Media Portal (info@ cc) | Open STEM peer questions | none | Sent by Cory |
@@ -77,6 +77,13 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-29 | Denver Public Schools Foundation | Contact form: K-3 teacher review of a science unit | none | Submitted by Cory. Automatic receipt |
 | 2026-11-29 | IVMF, Syracuse | Contact form: Which program fits | none | Submitted by Cory |
 | 2026-11-29 | OECS Commission (oecs@, for Lisa Sargusingh-Terrance) | Open K-3 science, request for a view | Gmail Sent | Sent by Cory (in Gmail Sent, read at Cory's request 2026-11-30). Replied 2026-11-30: passed to Lisa |
+| 2026-11-30 | Creative Commons (info@) | Listing request for its open-education list | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). Automatic receipt the same day: a very small team, can't answer individual license questions; suggests its newsletter and Community Office Hours |
+| 2026-11-30 | African Storybook (Saide) | Peer questions on translating and adapting | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
+| 2026-11-30 | Washington OSPI (Barbara Soots) | Washington OER Hub and 2027 funding questions | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
+| 2026-11-30 | Oregon Department of Education, instructional materials | How open materials join its reviews | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
+| 2026-11-30 | Colorado Rural Schools Alliance | What would help rural schools most | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
+| 2026-11-30 | Colorado Association of Science Teachers (CAST) | Elementary teachers' view; offers a K-3 science unit | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
+| 2026-11-30 | Colorado Department of Education science (Samantha Agoos; Shelly Ramos cc) | Matching K-3 science to the state standards | Gmail Sent | In Gmail Sent, seen 2026-11-30 in the mail check Cory asked for (from cory@curioclass.org). |
 
 ## After the consolidation
 
