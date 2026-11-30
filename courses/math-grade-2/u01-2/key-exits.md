@@ -24,9 +24,10 @@ Keep this copy with the teacher.
   All four counts match their labels in the new order. one equal cell per response from zero
   Error D. The tick at 1 is used as the baseline.
   Error C. Applies a two-cell unit in just one row.
-- **s01-X11a.** A question comparing the ridged and smooth counts, for example, “How many more are ridged than smooth?”
-  The question asks for an excess or a shortfall. it refers to the ridged and smooth bars
+- **s01-X11a.** A question asking how many more are ridged than smooth, for example, “How many more are ridged than smooth?” Accept “How many fewer are smooth than ridged?”
+  The question asks how many more ridged than smooth, or how many fewer smooth than ridged, in any words that mean the same
   Error E. Treats a comparison question as a combined total.
+  Other wrong answer. Asks the comparison backward. Smooth is the smaller count.
 - **s01-X11b.** 7
   Error E. Joins the two lengths.
   Error D. Reads smooth from 1 and ridged from 0.

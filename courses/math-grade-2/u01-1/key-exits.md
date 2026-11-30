@@ -27,8 +27,8 @@ Keep this copy with the teacher.
   Marks the one-off move from the supplied sum.
   Error B. The chosen route starts a new count instead of using the fact.
   Error A. The starting amount is counted as one of the advances.
-- **s01-X5.** 43. A valid drawing groups 43, for example 4 tens and 3 ones.
-  The drawing accounts for all three orders. groups and any loose ones total 43
+- **s01-X5.** 43. Accept any tens and ones that make 43, such as 4 tens and 3 ones, or tens and ones for each order. A ten may be two fives.
+  The tens and ones drawn make 43. the Total line says 43
   Error A. Counts the held subtotal as the first of the thirteen advances.
   Error G. Represents 13 as ten and four without checking the regrouped parts.
 - **s01-X6a.** 20
@@ -36,5 +36,5 @@ Keep this copy with the teacher.
 - **s01-X6b.** 18
   Error J. The part removed is treated as the part that remains.
 - **s01-X6c.** 6
-  The first pocket mark gives 6; note any content cue.
+  The first answer in the box gives 6; note any content cue.
   Error J. The part removed is treated as the part that remains.

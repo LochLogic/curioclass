@@ -26,22 +26,23 @@ Shown: 11 held; 12, 13, 14 | Not yet seen: 11, 12, 13, error A
 
 Mark how you count 16 - 12.
 
-Answer: 4; four steps up from 12 to 16, or twelve steps back from 16 to 4.
+Answer: 4; four steps up from 12 to 16, or four steps back from 16 to 12, or twelve steps back from 16 to 4.
 
-Count up: 13, 14, 15, 16 are four steps after 12. Count back: twelve steps after 16 end at 4. Accept either shown method. Keep original and revision together. Hear half A day 14 and half B day 15, two 30-second asks per child; no repeat interview. Revise A day 15 and B day 16; final scoring day 16.
+Count up: 13, 14, 15, 16 are four steps after 12. Count back to 12: 15, 14, 13, 12 are four steps after 16. Count back twelve: twelve steps after 16 end at 4. Accept any of these three methods. Four marked steps show the difference without a written 4. Use B only if the child gives the stopping word, 16 when counting up or 12 after four steps back, as the answer. Keep original and revision together. Hear half A day 14 and half B day 15, two 30-second asks per child; no repeat interview. Revise A day 15 and B day 16; final scoring day 16.
 
-Shown: four up-step marks with answer 4, or twelve back steps ending at 4 | Not yet seen: 16 reported after four up steps, error B
+Shown: four marked steps up from 12 to 16 or back from 16 to 12, or twelve steps back ending at 4 | Not yet seen: 16 reported after four up steps, error B
 
 - 5 steps including twelve: error A. Only for counting up from 12: counting the held start makes five rather than four steps. Do not apply this label to a valid backward count.
 - 16, with four steps shown: error B. Reports endpoint.
+- 12 given as the answer after four steps back from 16: error B. Reports endpoint.
 
 ## s01-D1
 
-Make a labeled display of our slips.
+Make a labeled display with one mark for each of our slips.
 
-Answer: One mark per raw response, three picture-labeled groups; total 15. Counts depend on retained raw list.
+Answer: One mark per raw response, three labeled groups; total 15. Counts depend on retained raw list.
 
-Use exactly the group's raw list; every slip goes in exactly one category. Feedback after class; five-minute written revision day 16; score afterward. Compare each component with the raw list, never a preset distribution.
+Use exactly the group's raw list; every slip goes in exactly one category. Accept picture, word or animal-number labels. A group drawn as pictures of its own slips is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter. Feedback after class; five-minute written revision day 16; score afterward. Compare each component with the raw list, never a preset distribution.
 
 Shown: for a scoring-only list 7, 6, 2, labeled groups with 7, 6, 2 marks. | Not yet seen: 6, 6, 2 after one response omitted, error E.
 
@@ -51,11 +52,11 @@ Shown: for a scoring-only list 7, 6, 2, labeled groups with 7, 6, 2 marks. | Not
 
 ## s01-D2a
 
-Make a labeled display of these slips.
+Make a labeled display with one mark for each slip.
 
-Answer: Kites 6, puffs 2, spirals 3; one mark per slip, picture labels.
+Answer: Kites 6, puffs 2, spirals 3; one mark per slip, three labeled groups.
 
-Fresh mixed slips; one-to-one representation with labels. The whole D2 product gets 25 minutes; every prompt below is a separate ask.
+Fresh mixed slips; one-to-one representation with labels. Accept picture or word labels. A group drawn as pictures of its own slips is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter. The whole D2 product gets 25 minutes; every prompt below is a separate ask.
 
 Shown: three labeled groups with 6, 2, 3 marks. | Not yet seen: correct marks with no labels, error G.
 
@@ -69,9 +70,9 @@ Draw an altogether question.
 
 Answer: A question asking for all cloud-creature responses.
 
-Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. At least one question uses the child's own wording or drawing beyond a copied frame; record asking separately from answering.
+Question frames are put away during D2, so the question is the child's own work. A clear question in familiar words counts. Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. Record asking separately from answering.
 
-Shown: How many cloud creatures altogether? | Not yet seen: unrelated question or copied frame only across the entire set.
+Shown: How many cloud creatures altogether? | Not yet seen: unrelated question.
 
 
 ## s01-D2q-kites
@@ -80,9 +81,9 @@ Draw a kite-count question.
 
 Answer: A question asking for the kite count.
 
-Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. At least one question uses the child's own wording or drawing beyond a copied frame; record asking separately from answering.
+Question frames are put away during D2, so the question is the child's own work. A clear question in familiar words counts. Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. Record asking separately from answering.
 
-Shown: How many kites? | Not yet seen: unrelated question or copied frame only across the entire set.
+Shown: How many kites? | Not yet seen: unrelated question.
 
 
 ## s01-D2q-puffs
@@ -91,9 +92,9 @@ Draw a puff-count question.
 
 Answer: A question asking for the puff count.
 
-Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. At least one question uses the child's own wording or drawing beyond a copied frame; record asking separately from answering.
+Question frames are put away during D2, so the question is the child's own work. A clear question in familiar words counts. Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. Record asking separately from answering.
 
-Shown: How many puffs? | Not yet seen: unrelated question or copied frame only across the entire set.
+Shown: How many puffs? | Not yet seen: unrelated question.
 
 
 ## s01-D2q-spirals
@@ -102,9 +103,9 @@ Draw a spiral-count question.
 
 Answer: A question asking for the spiral count.
 
-Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. At least one question uses the child's own wording or drawing beyond a copied frame; record asking separately from answering.
+Question frames are put away during D2, so the question is the child's own work. A clear question in familiar words counts. Picture categories plus a question mark may compose the question; an adult may scribe without choosing quantities. Record asking separately from answering.
 
-Shown: How many spirals? | Not yet seen: unrelated question or copied frame only across the entire set.
+Shown: How many spirals? | Not yet seen: unrelated question.
 
 
 ## s01-D2q-more
@@ -180,7 +181,7 @@ Mark your count to answer your more question.
 
 Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Unmatched marks or marked steps can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
 
 Shown: 4, 3 or 1 with the corresponding chosen comparison | Not yet seen: larger group count used as the difference, error F
 
@@ -193,7 +194,7 @@ Mark your count to answer your fewer question.
 
 Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Unmatched marks or marked steps can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
 
 Shown: 4, 3 or 1 with the corresponding chosen comparison | Not yet seen: larger group count used as the difference, error F
 

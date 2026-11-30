@@ -86,9 +86,9 @@ Shown: 9 circled | Not yet seen: 8 circled with the start counted, error A
 
 Mark a count that shows how many are left.
 
-Answer: 7; count back 8, 7 or count seven steps up from 2.
+Answer: 7; count back 8, 7; or seven steps up from 2 to 9; or seven steps back from 9 to 2.
 
-Nine dots, two crossed out. Count back two words after 9, or record seven steps from 2 to 9. Both methods yield 7.
+Nine dots, two crossed out. Count back two words after 9, or record seven steps up from 2 to 9 or back from 9 to 2. Each method shows 7. Seven marked steps show what is left without a written 7.
 
 Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8, error A
 
@@ -99,14 +99,15 @@ Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8,
 
 Count on or count back for 8 - 1. Mark your count.
 
-Answer: 7; hold 8 and count back to 7; or seven steps from 1 to 8.
+Answer: 7; hold 8 and count back to 7; or seven steps up from 1 to 8; or seven steps back from 8 to 1.
 
-One subtraction ask; the child chooses the method. Accept counting back one step after 8. Counting up seven steps from 1 to 8 is counting on, so it also meets the directions. Counting the seven that are left from one is neither method: describe it without a letter. Judge the shown counting method.
+One subtraction ask; the child chooses the method. Accept counting back one step after 8. Counting up seven steps from 1 to 8 is counting on, so it also meets the directions. Counting back seven steps from 8 to 1 also meets them. Seven marked steps show the difference without a written 7. Use B only if the child gives the stopping word, 8 or 1, as the answer. Counting the seven that are left from one is neither method: describe it without a letter. Judge the shown counting method.
 
-Shown: 8 held, one back step to 7 | Not yet seen: 8 used as the removal step, error A
+Shown: 8 held, one back step to 7; or seven marked steps from 1 to 8 or from 8 to 1 | Not yet seen: 8 used as the removal step, error A
 
 - 8 as the first removed step: error A. Counts the starting word as the removal step.
 - 8 reported after seven steps from 1: error B. Reports the stopping word instead of seven steps.
+- 1 given as the answer after seven steps back from 8: error B. Reports the stopping word instead of seven steps.
 
 ## s01-X5b
 
@@ -137,11 +138,12 @@ Shown: 6 held; 7, 8, 9 marked | Not yet seen: 6, 7, 8, error A
 
 Mark how you count 7 - 2.
 
-Answer: 5; 6, 5 when counting back.
+Answer: 5; 6, 5 when counting back; or five steps up from 2 to 7; or five steps back from 7 to 2.
 
-Count back twice after 7 or count five steps from 2 to 7.
+Count back twice after 7, count five steps up from 2 to 7, or count five steps back from 7 to 2. Five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 7 or 2, as the answer.
 
-Shown: 6, 5 marked | Not yet seen: 7, 6, error A
+Shown: 6, 5 marked; or five marked steps from 2 to 7 or from 7 to 2 | Not yet seen: 7, 6, error A
 
 - 6 with 7, 6 as the count: error A. Counts seven as the first removed step.
 - 7 with five counting-up steps shown: error B. Reports endpoint instead of step count.
+- 2 given as the answer after five steps back from 7: error B. Reports the stopping word instead of step count.

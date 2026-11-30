@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: One frame per question: child chooses or draws category pictures and question mark. Teacher reads the selected question aloud; answer is on a separate line. Day 13 judges total-question and comparison-question components separately. At least one D2 question must use original wording or drawing beyond copying this frame. Keep cloud-creature pictures closed until day 16.
+teacher_note: One frame per question: child chooses or draws category pictures and question mark. Teacher reads the selected question aloud; answer is on a separate line. Day 13 judges total-question and comparison-question components separately. Put these frames away during D2 on day 16. Keep cloud-creature pictures closed until day 16.
 ---
 # My questions
 

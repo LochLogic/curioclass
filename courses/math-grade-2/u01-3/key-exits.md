@@ -23,8 +23,8 @@ Keep this copy with the teacher.
   Marks Paz’s entire shorter tape on A or the square that labels it; a card letter alone does not locate the missing amount.
   Error K. Attaches the extra to the wrong owner, making Paz larger.
   Error F. Fills a gap without locating the requested whole shorter tape.
-- **s01-X15.** 17, represented by a starting tape made of 2 lost and 15 left.
-  Identifies 17 as the start. labels or clearly distinguishes the removed 2 and the remaining 15
+- **s01-X15.** 17. Start is the whole tape. The lost part (2) and the left part (15) make it.
+  Tickets at first is 17. one tape shows start as the whole and tells the lost and left parts apart by label, number or mark; any numbers on those two parts are 2 and 15
   Error F. Subtracts the two given numbers instead of locating the starting whole.
   Error A. Counts 15 as the first of two advances.
 - **s01-X16a.** Bea.

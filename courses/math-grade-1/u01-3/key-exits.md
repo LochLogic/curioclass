@@ -11,27 +11,31 @@ Teacher only. Before class, print and keep apart from child tickets. Read all pr
 
 ## s01-X11a
 
-Fix this total claim: '3 altogether.'
+Circle the total claim this display shows.
 
-Answer: 8.
+Answer: 8 altogether circled.
 
-Turtles 2, fish 5, snails 1. All marks count, not category names.
+Turtles 2, fish 5, snails 1. The teacher reads the three printed claims aloud in order: 3 altogether, 7 altogether, 8 altogether. Judge the circled claim; no counting marks are needed. More than one claim circled is not yet seen: describe it without a letter.
 
-Shown: 8 with all response marks counted | Not yet seen: 3, error H
+Shown: 8 altogether circled | Not yet seen: 3 altogether circled, error H
 
-- 3: error H. Counts categories instead of responses.
+- 3 altogether circled: error H. Counts categories instead of responses.
+- 7 altogether circled, with one tally left out: error E. Use E only when the marks show a missed tally, such as the one across the bundle. Without marks, describe it without a letter.
+- 7 altogether circled, with 5 counted as the first step: error A. Use A only when the marks show 5 counted as a step. Without marks, describe it without a letter.
 
 ## s01-X11b
 
-Fix this claim: '5 more fish than turtles.'
+Circle the fish and turtle claim this display shows.
 
-Answer: 3.
+Answer: 3 more fish than turtles circled.
 
-Two turtles pair with two fish, leaving three.
+Fish 5, turtles 2; the difference is 3. The teacher reads the three printed claims aloud in order: 3 more, 4 more, 5 more fish than turtles. Judge the circled claim; no matches or steps are needed. More than one claim circled is not yet seen: describe it without a letter.
 
-Shown: 3 more, from two unique matches | Not yet seen: 5 more, error F
+Shown: 3 more fish than turtles circled | Not yet seen: 5 more fish than turtles circled, error F
 
-- 5: error F. Uses the fish count.
+- 5 more circled with no step marks: error F. Uses the fish count.
+- 5 more circled with steps from 2 ending at 5: error B. Stopping word instead of three steps.
+- 4 more circled, with 2 counted as the first step: error A. Use A only when the marks show 2 counted as a step. Without marks, describe it without a letter.
 
 ## s01-X11c
 
@@ -86,7 +90,7 @@ Mark your count to answer it.
 
 Answer: Hopping/drawing 1; hopping/building 2; drawing/building 1; reversed fewer wording accepted.
 
-Score against the child's question; reject a total in place of its comparison.
+Score against the child's question. Accept matching, steps up from the smaller count to the larger, or steps back from the larger to the smaller; reject a total in place of its comparison.
 
 Shown: Two unmatched hopping marks for hopping versus building | Not yet seen: 7 as larger count, error F; 7 as endpoint after counted steps, error B
 

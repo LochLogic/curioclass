@@ -35,17 +35,17 @@ Shown: 3, 1, 2 with shape groups | Not yet seen: One oval left out; 3, 1, 1, err
 
 ## s01-X8
 
-Make a display another child could read.
+Make a labeled display with one mark for each shape.
 
-Answer: Three picture-labeled groups with 4 diamonds, 3 arches, 1 cross.
+Answer: Three labeled groups: 4 diamond marks, 3 arch marks, 1 cross mark.
 
-One mark for each shape; three category picture labels. No geometry name is required. No prepared columns on this exit.
+One mark for each shape; each of the three groups has a label. Accept picture or word labels. Drawings and tallies are marks. A group drawn as pictures of its own shape is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter. No geometry name is required. No prepared columns on this exit.
 
 Shown: Labeled groups with 4, 3, 1 marks | Not yet seen: Correct marks without labels, error G
 
 - Correct marks without labels: error G. Reader cannot identify groups.
-- 4, 3, 0 with the cross left out: error E. Omits the single cross.
 - 9 marks, one shape recorded in two categories: error D. Only classify D when the paper shows membership in two categories; duplicate within one category gets a description.
+- 4, 3, 0 with the cross left out: error E. Omits the single cross.
 
 ## s01-X9a
 
@@ -87,12 +87,13 @@ Shown: 6 held; 7, 8, 9 | Not yet seen: 6, 7, 8, error A
 
 ## s01-X10b
 
-Mark how many more planes than boats.
+Match or count to show how many more planes than boats.
 
 Answer: 3.
 
-Match three boats to three planes; three plane marks remain. A bare 3 does not show the comparison, because there are also 3 boats; look for matches or counted steps.
+Match three boats to three planes; three plane marks remain. Three steps up from 3 to 6, or three steps back from 6 to 3, also count. Three unmatched planes or three marked steps show the difference without a written 3, unless the child gives 6 as the answer. A bare 3 does not show the comparison, because there are also 3 boats.
 
-Shown: Three unmatched planes marked | Not yet seen: 6, the plane count, error F
+Shown: Three unmatched planes marked, or three steps between 3 and 6 | Not yet seen: 6, the plane count, with no matches or steps, error F
 
-- 6, without matching evidence: error F. Uses larger category count.
+- 6, with no matches or step marks: error F. Uses larger category count.
+- 6 with three counting-up steps shown: error B. Reports the stopping word instead of three steps.

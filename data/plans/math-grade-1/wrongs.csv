@@ -17,9 +17,9 @@ s01-X9b,"2 drums and 2 bells, same response in both",,,D,One response placed in 
 s01-X9b,No labels,,,G,Categories not identifiable.
 s01-X10a,8 with six as first step,3+6-1,8,A,Counts the start.
 s01-X10a,All marks numbered 1 to 9,,,C,Recounts the kept group.
-s01-X10b,"6, without matching evidence",6,6,F,Uses larger category count.
-s01-X11a,3,3,3,H,Counts categories instead of responses.
-s01-X11b,5,5,5,F,Uses the fish count.
+s01-X10b,"6, with no matches or step marks",6,6,F,Uses larger category count.
+s01-X11a,3 altogether circled,3,3,H,Counts categories instead of responses.
+s01-X11b,5 more circled with no step marks,5,5,F,Uses the fish count.
 s01-X11c,All 5 fish circled,,,F,Larger group used as the unmatched count.
 s01-X12b,12 with seven counted as first step,7+5+1-1,12,A,Counts start.
 s01-X12b,3,3,3,H,Counts category names.
@@ -483,3 +483,12 @@ s08-X154b,4 pins,4,4,C,Uses the ending quantity for the removal.
 s08-X155,11 dot cards,19-(4+2+3)+1,11,A,Starts the new counts at the known nine.
 s08-X155b,4 + 2 + 3 + 10 = 18,4+2+3+10-1,18,A,Includes the held nine among the ten new counts.
 s08-X153b,"15, 16, 17",17-(3+4+8)+1,3,A,Includes the starting amount as a new count.
+s01-X5a,1 given as the answer after seven steps back from 8,,,B,Reports the stopping word instead of seven steps.
+s01-X6b,2 given as the answer after five steps back from 7,,,B,Reports the stopping word instead of step count.
+s01-X10b,6 with three counting-up steps shown,,,B,Reports the stopping word instead of three steps.
+s01-X14b,2 given as the answer after three steps back from 5,,,B,Stopping word instead of three steps.
+s01-C1b,12 given as the answer after four steps back from 16,,,B,Reports endpoint.
+s01-X11a,"7 altogether circled, with one tally left out",2+5+1-1,7,E,"Use E only when the marks show a missed tally, such as the one across the bundle. Without marks, describe it without a letter."
+s01-X11a,"7 altogether circled, with 5 counted as the first step",5+2+1-1,7,A,"Use A only when the marks show 5 counted as a step. Without marks, describe it without a letter."
+s01-X11b,5 more circled with steps from 2 ending at 5,,,B,Stopping word instead of three steps.
+s01-X11b,"4 more circled, with 2 counted as the first step",5-2+1,4,A,"Use A only when the marks show 2 counted as a step. Without marks, describe it without a letter."

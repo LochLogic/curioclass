@@ -25,16 +25,17 @@ Shown: 5 held; 6, 7, 8 marked | Not yet seen: 5, 6, 7, error A
 
 ## s01-X14b
 
-Mark how many fewer hooks than flags.
+Match or count to show how many fewer hooks than flags.
 
 Answer: 3.
 
-Three unmatched flags or three steps from 2 to 5.
+Three unmatched flags, three steps up from 2 to 5, or three steps back from 5 to 2. Two steps back from 5, marked 4, 3 and ending at 3, also count. Three unmatched flags or three marked steps show the difference without a written 3. A bare 3 does not show the comparison. Use B only if the child gives the stopping word, 5 or 2, as the answer.
 
-Shown: 3 with matching or steps | Not yet seen: 5 with no steps, error F
+Shown: Three unmatched flags, three steps between 2 and 5, or 4, 3 marked back from 5 | Not yet seen: 5 with no steps, error F
 
 - 5 with no step marks: error F. Larger count used as difference.
 - 5 with steps ending at 5: error B. Endpoint instead of three steps.
+- 2 given as the answer after three steps back from 5: error B. Stopping word instead of three steps.
 
 ## s01-X15a
 
@@ -69,7 +70,7 @@ Mark how many more winged than finned.
 
 Answer: 5.
 
-Student-page Exit box, revealed only at exit; count five unmatched winged marks or five steps from 3 to 8.
+Student-page Exit box, revealed only at exit; count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5.
 
 Shown: 5 | Not yet seen: 8, larger count, error F
 
