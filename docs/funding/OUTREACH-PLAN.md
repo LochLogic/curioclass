@@ -277,7 +277,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | Tällberg-SNF-Eliasson Prize | 2 | Someone else nominates | Outline drafted (tallberg-nomination-outline.txt); Cory picks a non-family nominator; 2027 window not posted yet | Cory | Feb 2027 |
 | Yidan Prize, Education Development | 2 | 3 letters; impact evidence | Decide in February whether the facts fit; if yes, line up 3 letter writers | Cory | 2027-03-02 |
 | Denver Post Community Foundation | 1 | Fiscal sponsor | LOI draft | Claude, then Cory | May 15 to Jun 30, 2027 |
-| The Denver Foundation, Community Grants | 1 | Fiscal sponsor | Application draft when the cycle opens | Claude, then Cory | 2027 cycle 1 |
+| The Denver Foundation, Community Grants | 1 | Fiscal sponsor | REPLIED 2026-11-30: office hours start 2027-01-15; write to cgp@ that day and they'll connect us with a program officer. Application draft when the cycle opens | Claude, then Cory | 2027 cycle 1 |
 
 ### B. Open now, no legal entity needed
 
@@ -292,13 +292,14 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | AWS Education Equity Initiative | 1 | Drafted; organizations only and needs a paid AWS account, so it waits for CNDC or the LLC (Cory's call) | Cory |
 | Claude for Open Source | 1 | SUBMITTED 2026-11-27 in the hit-hard voice (docs/funding/applications/claude-for-oss.txt; SCALE.md, Outreach). If approved, an activation link arrives by email | Cory |
 | OpenAI Researcher Access | 1 | A weak fit (research credits); draft only if nothing better is open | Claude, then Cory |
-| Small family foundations | 1 | List done 2026-11-27 (PROSPECTS.md, "Small and mid-size foundations"): Dunn Family first ("educational support materials for use by teachers"), then Hughes Trust, Longview (LOI 2027-01-15), Hill, El Pomar (question to its Grants Office sent, 2026-11-29). All need a 501(c)(3) or a sponsor, so they follow CNDC; Echoing Green needs neither (window 2027-03-31) | Cory |
+| Small family foundations | 1 | List done 2026-11-27 (PROSPECTS.md, "Small and mid-size foundations"): Dunn Family first ("educational support materials for use by teachers"), then Hughes Trust, Longview (LOI 2027-01-15), Hill, El Pomar (REPLIED 2026-11-30: doesn't fund primary or secondary schools; not a strong fit even with a sponsor, so no application planned). All need a 501(c)(3) or a sponsor, so they follow CNDC; Echoing Green needs neither (window 2027-03-31) | Cory |
 | Warm introductions (the "someone who wouldn't think twice" donor) | 1 | Drafted (warm-intro-forwardable.txt) | Cory |
 | Rotary, Kiwanis and Lions clubs | 1, 3 | Request email, talk outline and ask card drafted (club-talk-outline.txt) | Cory |
 | Relationship intros ahead of the 2027 cycles | 1, 3 | SENT 2026-11-27 (all five, logged in SCALE.md Outreach). Drafts made 2026-11-27, addresses checked on each site that day: Gates Family Foundation (Russell Ramsey, Ana Soler; gates-family-foundation-intro.txt), The Denver Foundation (cgp@, appointment before Cycle 1 opens 2027-01-15; denver-foundation-cgp-meeting.txt), Rose Community Foundation (for VJ Brown via info@; rose-community-foundation-fit.txt), Colorado Education Initiative (district partners; cei-rural-district-intro.txt), New America (An-Me Chung, Oak piece; new-america-chung-oak-us.txt) | Cory |
 | Eight emails: CaET, Global Digital Library, El Pomar, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | 1, 2, 3 | SENT, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach). The Global Digital Library address comes from a 2020 page and may be dead | Cory |
 | Five forms: Learning Equality, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | SUBMITTED, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach) | Done |
-| OECS Commission | 3 | Contact form fails with "Invalid Recaptcha" (2026-11-29). Email DRAFTED to oecs@oecs.int (headquarters address on the same page), not sent | Cory |
+| OECS Commission | 3 | Contact form fails with "Invalid Recaptcha" (2026-11-29). Email DRAFTED to oecs@oecs.int (headquarters address on the same page). REPLIED 2026-11-30: passed to Lisa Sargusingh-Terrance, who should reach out. Cory to confirm the send before it is logged in SCALE.md | Cory |
+| OERColorado Hub (CDE) | 2, 3 | REPLIED 2026-11-30: Mallorie Klemm asks whether K-3 science is aligned to the Colorado Academic Standards and whether the rest will be. She asked Lea DeForest (ISKME, cc'd) for the way to submit resources; site migration due early 2027. Curriculum review and teacher feedback questions go to CDE's Standards and Instructional Support team. Next: answer that K-3 science is built to NGSS with no Colorado crosswalk yet; Cory decides what to say about the rest | Cory |
 | Patriot Boot Camp | 1 | SKIPPED 2026-11-29: for-profit founders only, and Cory saw no clear benefit. Not sent | Closed |
 
 ### C. After the fiscal sponsor (an EIN through CNDC)

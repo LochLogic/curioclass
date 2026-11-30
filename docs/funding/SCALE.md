@@ -56,25 +56,25 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-27 | DU (Peter Organisciak) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | CU Boulder Research & Innovation Office | NSF TechAccess Colorado hub partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | Kiwix | NLnet Restack partner idea | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
-| 2026-11-27 | Colorado Department of Education OER (Mallorie Klemm, OERColorado) | Open-library fit questions | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
+| 2026-11-27 | Colorado Department of Education OER (Mallorie Klemm, OERColorado) | Open-library fit questions | Gmail Sent | Sent by Cory (from cory@curioclass.org). Replied 2026-11-30: asks about Colorado standards; ISKME asked to share the process |
 | 2026-11-27 | Oak National Academy (England) | Peer call request on AI quality checks | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
 | 2026-11-27 | Gates Family Foundation (Russell Ramsey, Ana Soler; info@ cc) | 20-minute introduction request | Gmail Sent | Sent by Cory |
-| 2026-11-27 | The Denver Foundation (cgp@) | Meeting before Community Grants Cycle 1 (opens 2027-01-15) | Gmail Sent | Sent by Cory |
+| 2026-11-27 | The Denver Foundation (cgp@) | Meeting before Community Grants Cycle 1 (opens 2027-01-15) | Gmail Sent | Sent by Cory. Replied 2026-11-30: office hours start 2027-01-15 |
 | 2026-11-27 | Rose Community Foundation (for VJ Brown, via info@) | Fit introduction | Gmail Sent | Sent by Cory |
 | 2026-11-27 | Colorado Education Initiative (info@) | District partner introduction | Gmail Sent | Sent by Cory |
 | 2026-11-27 | New America (An-Me Chung) | US answer to her Oak piece | Gmail Sent | Sent by Cory |
 | 2026-11-29 | California Department of Education (Michael Kryshak) | Who curates CaET and how to offer resources | none | Sent by Cory |
 | 2026-11-29 | Global Book Alliance (admin@) | Global Digital Library submissions (2020 address, may bounce) | none | Sent by Cory |
-| 2026-11-29 | El Pomar Foundation (grants@) | Focus-area fit questions | none | Sent by Cory |
+| 2026-11-29 | El Pomar Foundation (grants@) | Focus-area fit questions | none | Sent by Cory. Replied 2026-11-30: not a strong fit, even with a sponsor |
 | 2026-11-29 | Lemelson Foundation (grantsmanagement@) | Brief introduction | none | Sent by Cory |
 | 2026-11-29 | UNESCO OER Dynamic Coalition (info@) | How to contribute (joining is a separate form) | none | Sent by Cory |
 | 2026-11-29 | Siemens Stiftung Media Portal (info@ cc) | Open STEM peer questions | none | Sent by Cory |
 | 2026-11-29 | Colorado School of Mines (Christine Liebe) | View on CS tools and plans | none | Sent by Cory |
 | 2026-11-29 | UNC MAST Institute | View on K-3 science | none | Sent by Cory |
-| 2026-11-29 | Learning Equality (Kolibri) | Contact form: Kolibri channel questions | none | Submitted by Cory |
-| 2026-11-29 | Singapore MOE, Student Learning Space | Contact form: Whitelisting free tools | none | Submitted by Cory |
+| 2026-11-29 | Learning Equality (Kolibri) | Contact form: Kolibri channel questions | none | Submitted by Cory. Automatic receipt |
+| 2026-11-29 | Singapore MOE, Student Learning Space | Contact form: Whitelisting free tools | Response ID 6b0d13abf9f345b389dbe93e | Submitted by Cory. Automatic receipt: allow at least two weeks |
 | 2026-11-29 | Open Development & Education | Contact form: Request for a view on open material and evidence | none | Submitted by Cory |
-| 2026-11-29 | Denver Public Schools Foundation | Contact form: K-3 teacher review of a science unit | none | Submitted by Cory |
+| 2026-11-29 | Denver Public Schools Foundation | Contact form: K-3 teacher review of a science unit | none | Submitted by Cory. Automatic receipt |
 | 2026-11-29 | IVMF, Syracuse | Contact form: Which program fits | none | Submitted by Cory |
 
 ## After the consolidation

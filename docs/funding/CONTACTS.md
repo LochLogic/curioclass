@@ -56,7 +56,8 @@ Fiscally sponsored projects are eligible with documentation. Staff take meetings
 
 - Phone: **303.300.1790** · Email: cgp@denverfoundation.org · Mail: 1009 Grant Street, Denver, CO 80203
 - Next cycle expected to open around 2027-01-15 (letter of inquiry first). Ask about the pre-application workshop.
-- Ask: a meeting to walk through fit before the cycle opens.
+- Reply 2026-11-30 (Christy, Engaged Philanthropy Team): office hours start 2027-01-15, when the cycle opens. Write
+  again that day to be connected with a program officer.
 
 ### 5. Rose Community Foundation - email for fit
 
@@ -108,7 +109,11 @@ an educator group that would use the tools.
   districts?
 - K-12 OER Project (OERColorado Hub and microsite), from ed.cde.state.co.us/onlinelearning/currentwork (2026-11-27):
   **Mallorie Klemm**, Blended Learning Education Sr. Consultant, klemm_m@cde.state.co.us, 303-818-9509; OERColorado
-  team, oercolorado@gmail.com. Draft: drafts/paste-ready/cde-oer-colorado.txt.
+  team, oercolorado@gmail.com. Replied 2026-11-30 (see the Log).
+- **Lea DeForest**, ISKME, lea@iskme.org (cc'd by Mallorie): ISKME runs the OERColorado site migration; asked how we
+  submit resources.
+- CDE Standards and Instructional Support (curriculum review, teacher feedback, HQIM), page given by Mallorie:
+  ed.cde.state.co.us/standardsandinstruction/contact (not opened yet).
 
 ## National, now
 
@@ -151,10 +156,10 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | Tällberg-SNF-Eliasson Prize | Prize office | prize@tallbergfoundation.org (seen in a search summary of its FAQ) | Someone else nominates Cory |
 | Translators without Borders | Partnerships | info@translatorswithoutborders.org | Needs an entity or sponsor |
 | Siemens Stiftung | Media Portal team | mediaportal@siemens-stiftung.org, cc info@siemens-stiftung.org | OER cross-listing partner, not a funder. Sent (2026-11-29) |
-| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (form failed 2026-11-29: Invalid Recaptcha); headquarters oecs@oecs.int | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. Email draft ready 2026-11-29 |
+| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (form failed 2026-11-29: Invalid Recaptcha); headquarters oecs@oecs.int | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. oecs@oecs.int replied 2026-11-30: passed to Lisa, who should reach out |
 | Learning Equality (Kolibri) | General | form.jotform.com/81265885511158 (form) | A Kolibri channel; offline reach. Form submitted (2026-11-29) |
 | Global Digital Library (Global Book Alliance) | Contributions | admin@globalbookalliance.org (only on a page dated 2020-11-05; may be dead) | CC BY contribution route; current operator not confirmed. Sent (2026-11-29) |
-| El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Sent (2026-11-29) |
+| El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Sharie Dodge replied 2026-11-30: not a strong fit; happy to answer more questions |
 | Lemelson Foundation | Grants management | grantsmanagement@lemelson.org | Takes a brief introduction by email. Sent (2026-11-29) |
 | Open Development & Education | Contact form | opendeved.net/contact-us, or contact@opendeved.net | Form submitted (2026-11-29) |
 | Patriot Boot Camp (DAV) | Program team | patriotbootcamp@dav.org (no form) | For-profit founders only. Skipped 2026-11-29, not sent |
@@ -181,4 +186,7 @@ Then send: the site, one great tool for their grade focus, a topic page, and the
 
 | Date | Who | How | Result | Next |
 |---|---|---|---|---|
-| | | | | |
+| 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Answer the standards question; wait for Lea; contact CDE's standards team |
+| 2026-11-30 | The Denver Foundation (Christy) | Email reply | Office hours start 2027-01-15; will connect us with a program officer then | Write to cgp@ on 2027-01-15 |
+| 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Optional thank-you asking which Colorado funders fit better |
+| 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa; Cory confirms the send |
