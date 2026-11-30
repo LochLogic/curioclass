@@ -49,6 +49,9 @@ by docs/COURSE-RUN.md (since 2026-11-20). In short:
    subjects (PRODUCTION-PATH, "After the core subjects"). Stage 1 and the progressions are already done for every
    after-core subject.
 
+The plan for finishing the course work that is started but not passed, with its own steps and checks, is
+docs/GREEN-PLAN.md (2026-11-30, waiting for Cory's answers).
+
 Where each core subject stands in that order, as of 2026-11-25 (the Codex draft days named below are on main and
 unread; their review, later.csv L105, is paused at Cory's call):
 

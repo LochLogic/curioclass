@@ -95,3 +95,68 @@ turns, context and findings) has not run. No pipeline doc points agents at the p
 (the old ROADMAP "The path from here", now in docs/archive/ROADMAP-history-2026-11-22.md); the trial runs at step 5, on the first three tools Refine resumes with,
 so it costs no extra builds.
 
+## 2026-11-30: key readers, fixers and Codex lanes
+
+Cory asked whether better prompts can cut token cost and improve quality. **Probably, if they prevent repeat rounds and
+long runs. Shorter wording alone should save little.** Nothing here has been tested or adopted. The sections above are
+from 2026-11-10 and cover tool reviews. The order of work is in docs/GREEN-PLAN.md.
+
+### What was measured
+
+Sources: the final usage entry for each message in one session's 656 Claude subagent logs, plus
+`build/lanes/*/usage.csv` and `build/sections/*/usage.csv`. The jobs differ in task, model and tools, so these are
+patterns, not causes.
+
+- **Repeat rounds.** Six units have 30 recheck reports dated 2026-11-30, and none has passed. The 61 agents started on
+  or after 2026-11-29 used 19.3M tokens of new context, 250.7M re-read and 3.06M output. They were picked by date, so
+  this isn't the exact cost of the repair.
+- **Starting context.** General-purpose agents and forks started at a median of 58k, and workflow agents at 62k. For
+  the 651 agents that started above 40k, starting size times later turns comes to about 40% of re-read tokens. That
+  isn't 40% of the cost, because re-reads are often discounted. How plan limits count them wasn't checked, nor was
+  what fills the 58k. The one Explore run started at 37k. Four Haiku web-fetch agents started at about 4k. No smaller
+  worker has been tried.
+- **Long runs.** Median re-read was 3.0M for agents with 16 to 30 turns and 13.0M for 61 to 120. Different tasks may
+  explain part of that.
+- **Codex.** In 249 jobs, input rose in step with output (log-log slope 1.01). That gives no clear sign that splitting
+  jobs would save tokens, but it isn't proof. Median uncached input was 521k for lane DATA, 302k for SEC, 178k for DAY
+  and 141k for KEY. Most lane input was cached. 23 jobs (20 lane, 3 section) ended at a usage limit.
+- **Read bundles.** Only one job ran before bundles began, so there's nothing to compare. L164 stays open.
+- **Prompt length.** data.txt, common.txt and plan-data.md come to about 3,200 words, or very roughly 4k to 5k tokens.
+  That's about 1% of a median DATA job's uncached input, though it's also re-read every turn.
+
+### What the reports suggest (a first look, not a count)
+
+Only about five matching lines from each of the 30 reports were read, plus part of one report. These faults appeared in
+several of them: the key scores something the question doesn't ask for; a right method is missing; a wrong method can
+earn credit; one mistake counts twice; the words, materials or forms don't agree. **This doesn't show how common each
+fault is, where it began, whether an earlier reader missed it, or how much it cost.** Some may have come from fixes.
+Building T1 includes a proper count, by item version.
+
+**Weak spots in the prompts (a judgment):** the same scoring rules are repeated in several long lists; "check every
+item" leaves no proof for each item; fixers work from a list of faults and may not recheck the whole linked set; and
+nothing says when to stop patching. The "under 60k tokens a day" target in common.txt doesn't say which tokens it
+counts.
+
+### Changes to test
+
+| # | Change | How it helps | Expected effect | Proof needed |
+|---|---|---|---|---|
+| P1 | **Scoring map.** For every point a key scores, the writer records where the child is asked for it, word for word. Also recorded: right methods, results from wrong methods, and which items share a mistake. A script checks that the quoted words are on the printed page or in the directions, and that numeric wrong results differ from the key. | Aims to catch faults the reports keep showing, before a reader starts. Cold readers never see it. Check its effect on page hashes before building it. It can't judge meaning, so cold readers stay. | Could be the largest | Finds known faults in the test set (T1) |
+| P2 | **A full check table for every item.** The reader answers the same checks for each item (for example: asked for, every right method, wrong method, scored twice, forms agree, words), each with a yes or no and evidence. The same table covers each set of linked items. | One read may find more, which could mean fewer rounds. | Could be large | More known faults found, without more false alarms |
+| P3 | **A two-round limit.** After two failed reads, stop patching wording. Rebuild the whole linked set from its scoring map, then use a new reader. If that fails too, stop and ask Cory. | Stops long runs of rechecks. Science grade 4 unit 1 has 10 recorded runs, and an 11th on hold. | Could be large | Rounds per unit in the trial |
+| P4 | **A cheap check first.** A script runs, then a Sonnet or Codex agent checks the maps. It's never the cold reader, and the key's final reader never sees its report. | Cold reads should start on cleaner work. | Medium | Catches and false alarms against T1, and total cost |
+| P5 | **Small Claude workers.** A worker with only the tools a job needs, starting from a short job file. | Cuts the starting context re-read every turn. If it saves 30k to 45k a turn, a 20-turn reader re-reads about 0.6M to 0.9M fewer tokens. Re-read tokens cost less, so the real saving is smaller. | Medium, untested | Cory's yes to the config first, then one small start test and the same job both ways |
+| P6 | **Files ready and calls grouped.** Scripts make one job packet with only the needed rows and rules. Agents group independent file reads and stop once their checks pass. A cold reader still follows key-read.md's order, and this adds no new way to save its answers. Each brief gives the goal, inputs, files it may change, proof and stop rule. Each rule lives in one place. | Fewer turns, fewer conflicting instructions | Medium | Turns and faults, same job |
+| P7 | **The cheapest model and effort that does the job well.** Use scripts for counting, and try smaller models or lower effort on sorting, copying and sweeps. Keep the strongest reader for cold reads until a trial supports changing it. | Saves the strongest model for judgment | Medium, untested | Same work, no drop in T1 results |
+
+**T1, the test set (built first).** Use faults that past reports found and fixes confirmed, with each item as it was
+before its fix, plus some clean items. Hide the answers and keep the set outside the repo in
+`S:\CurioClass-sources\_calibration\`, as CALIBRATION.md does. Only agents that haven't seen those items or reports may
+be tested on them. Set aside some faults that nobody uses while changing a prompt. Try one change at a time and compare
+it with today's prompt: blocking faults found, false alarms, turns, and new, re-read and output tokens. **Keep a change
+only if it finds every blocking fault today's prompt finds, adds no more false alarms, and lowers the total cost or finds
+more faults.** The set will be small, so check the result on a live unit too.
+
+**Not recommended:** telling agents to "be brief", removing scoring or safety rules to shorten a prompt, narrowing the
+fault list, passing a unit without a cold read, or lowering the model for final cold reads or sensitivity checks
+without test results and Cory's yes. Don't split Codex jobs to save tokens unless a side-by-side test shows it helps.

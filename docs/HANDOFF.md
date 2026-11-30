@@ -8,6 +8,9 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## State now
 
+- **Planned 2026-11-30, not started: [GREEN-PLAN.md](GREEN-PLAN.md).** It groups the 1,278 yellow plan-flow cells by
+  cause and proposes an order for clearing them. The token and prompt findings, and the changes to test, are in
+  [agents/TOKEN-PLAN.md](agents/TOKEN-PLAN.md) (2026-11-30). It waits for Cory's answers (Desk q-green-plan-1). No reads, agents or lanes start before then.
 - **In progress from 2026-11-30: the read repair (Cory: fix the curriculum, the documentation, the process, then the
   dashboard).** "Done" for keys used to mean that a report file existed. Some readers had seen answers, some had read
   part of a unit, and some items changed after the read. Now only a pass recorded by `scripts/keyread.py` counts.
