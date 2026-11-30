@@ -1,0 +1,674 @@
+"""The blind answer-key read, and the one record of what each read found (Cory, 2026-11-29).
+
+A report file is not a pass. A unit counts as read only when this script says so:
+
+    python -X utf8 scripts/keyread.py pack <course> <unit> [--ids a,b | --changed]   start a read: a packet with no answers
+    python -X utf8 scripts/keyread.py view <run> <file>          one more card, student page or text, answers left out
+    python -X utf8 scripts/keyread.py reveal <run>               the keys, only once answers.csv has every item
+    python -X utf8 scripts/keyread.py close <run> --report <docs/reviews/...md> [--bad a,b] [--open "what is left"]
+    python -X utf8 scripts/keyread.py record <course> <unit|plan-name> --kind key|plan --date D --result pass|fail|incomplete
+                                             --cold yes|no|partial|unstated --report <path> [--open "..."]
+    python -X utf8 scripts/keyread.py status [<course>]          every unit's state and why
+    python -X utf8 scripts/keyread.py --self-test
+
+pack writes _scratch/keyread/<run>/packet.md (item id, day, stem and the pictures, cards and texts the items print on)
+and an empty answers.csv (item_id, answer, method). Columns come from an allow list, never "all but the answer".
+Headers, comments, teacher sections and key lines are cut from every page, and a page that still holds an item's
+full answer is withheld and named at reveal (it may be a key printed for children). reveal locks the answers (a
+hash) and writes reveal.md. close refuses a changed answers file and works the result out itself:
+
+- an item whose task (stem, figure, text, or a card it prints on) changed after pack was not solved cold as it now
+  stands: it needs a new run by a new reader (pack --ids). A key that changed to agree with the answer is fine.
+- every other item, less --bad, is marked read in data/plans/<course>/item-reads.csv with a hash of its task and key.
+- the unit passes when every exit, readiness and end item is marked at its present text and nothing is open.
+
+data/plans/reads.csv holds one row per unit per read, appended, never rewritten; the latest row of a unit counts.
+`record` adds a row for a read done before this script (no item marks), or for a plan read. A unit with item marks
+whose items change later reads "changed" until `pack --changed` is read: the unit is not passed while that is open.
+plan_flow.py, section_run.py and the job runners ask passed() here; none of them looks for a report file.
+"""
+import argparse
+import csv
+import datetime
+import glob
+import hashlib
+import io
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import safe_write  # noqa: E402
+
+ROOT = Path(os.environ['KEYREAD_ROOT']) if os.environ.get('KEYREAD_ROOT') else Path(__file__).resolve().parent.parent
+CHECKS = ('exit', 'readiness', 'end')
+SHOWN = ('item_id', 'day', 'check', 'stem', 'figure', 'path', 'text_id', 'text_ref')      # the allow list
+TASK = ('stem', 'figure', 'path', 'text_id', 'text_ref')
+KEY = ('answer', 'compute', 'value', 'steps', 'samples')
+COLS = ['course', 'unit', 'kind', 'date', 'result', 'cold', 'report', 'run', 'open']
+MARKS = ['item_id', 'task', 'key', 'run', 'date']
+RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
+KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
+KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
+KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
+
+
+def read_csv(p):
+    if not Path(p).exists():
+        return []
+    with io.open(p, encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def dump(cols, rows):
+    s = io.StringIO()
+    w = csv.DictWriter(s, cols, lineterminator='\n', extrasaction='ignore')
+    w.writeheader()
+    w.writerows(rows)
+    return s.getvalue()
+
+
+def sha(*parts):
+    return hashlib.sha256('\x1f'.join(parts).encode('utf-8')).hexdigest()[:16]
+
+
+def norm(s):
+    return re.sub(r'\W+', ' ', s or '').lower().strip()
+
+
+def rel(p):
+    return Path(p).resolve().relative_to(ROOT.resolve()).as_posix()
+
+
+def plans(course):
+    return ROOT / 'data' / 'plans' / course
+
+
+def unit_name(u):
+    u = str(u).strip()
+    return u if not u.isdigit() else str(int(u))
+
+
+def unit_items(course, unit):
+    """The unit's check items, and any course check item (stretch C) given on one of the unit's days."""
+    unit = unit_name(unit)
+    days = {r['day'] for r in read_csv(plans(course) / 'days.csv') if (r.get('unit') or '').split('.')[0] == unit}
+    return [r for r in read_csv(plans(course) / 'items.csv') if r.get('check') in CHECKS
+            and (r.get('stretch') == unit or (r.get('stretch') == 'C' and r.get('day') in days))]
+
+
+def text_path(course, r):
+    t = (r.get('text_id') or '').strip()
+    p = ROOT / 'courses' / course / 'texts' / (t + '.md')
+    return p if t and p.exists() else None
+
+
+def task_hash(course, r):
+    t = text_path(course, r)
+    return sha(*[r.get(k) or '' for k in TASK], blind(t) if t else '')
+
+
+def key_hash(r):
+    return sha(*[r.get(k) or '' for k in KEY])
+
+
+# ---------------------------------------------------------------- pages with the answers left out
+
+def blind(p):
+    """The part of a page a student sees: no header, comment, teacher section or key line."""
+    t = Path(p).read_text(encoding='utf-8', errors='replace').replace('\r\n', '\n')
+    t = re.sub(r'\A﻿?---\n.*?\n---\n', '', t, flags=re.S)
+    t = re.sub(r'<!--.*?-->', '', t, flags=re.S)
+    want = None
+    if re.fullmatch(r'd\d+\.md', Path(p).name):
+        want = 'student page'
+    elif Path(p).parent.name == 'texts':
+        want = 'text'
+    out, skip, inside = [], 0, want is None
+    for ln in t.split('\n'):
+        h = re.match(r'(#{1,6})\s+(.*)', ln)
+        if h:
+            n, title = len(h.group(1)), h.group(2).strip()
+            if want and n == 2:
+                inside = title.lower().startswith(want)
+            if skip and n <= skip:
+                skip = 0
+            if not skip and KEYHEAD.search(title):
+                skip = n
+        if inside and not skip and not KEYLINE.match(ln):
+            out.append(ln)
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip() + '\n'
+
+
+def refusal(p):
+    """Why a page cannot be shown before the answers are locked, or None."""
+    p = Path(p).resolve()
+    if not p.exists():
+        return 'no such file'
+    parts = p.relative_to(ROOT.resolve()).parts if ROOT.resolve() in p.parents else ()
+    if len(parts) < 4 or parts[0] != 'courses' or p.suffix not in ('.md', '.svg', '.csv', '.txt'):
+        return 'only a card, student page or text under courses/<course>/ can be shown'
+    if KEYNAME.search(p.stem):
+        return 'its name says it is a key or a teacher page'
+    if p.suffix == '.md' and parts[2] != 'texts':
+        head = p.read_text(encoding='utf-8', errors='replace')[:1500]
+        if re.search(r'^audience:\s*teacher', head, re.M) or re.search(r'^piece:\s*(record|opener|family)\s*$', head, re.M):
+            return 'it is a teacher or family page'
+    return None
+
+
+def prints(text, items, keep=None):
+    """The items whose full answer the text holds. Only answers long enough not to match by chance."""
+    body = ' %s ' % norm(text)
+    return [r['item_id'] for r in items
+            if len(norm(r.get('answer')).split()) >= 5 and ' %s ' % norm(r['answer']) in body]
+
+
+def unit_dir(unit):
+    return 'u%02d-*' % int(unit) if unit.isdigit() else 'u*'
+
+
+CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+LONG = re.compile(r'(\sd=")([^"]{400,})(")')
+
+
+def pictures(text, d):
+    """Map outlines are long: cut them from the text and draw the whole picture instead, as a student sees it."""
+    def one(m):
+        svg = m.group(0)
+        if not LONG.search(svg):
+            return svg
+        pd = d / 'pictures'
+        pd.mkdir(exist_ok=True)
+        page, png = pd / (sha(svg) + '.html'), pd / (sha(svg) + '.png')
+        if not png.exists():
+            page.write_text('<!doctype html><meta charset="utf-8"><style>body{margin:8px;background:#fff}svg{width:980px'
+                            '!important;height:auto!important;max-height:980px!important}</style>' + svg, encoding='utf-8')
+            if os.path.exists(CHROME):
+                try:
+                    subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
+                                    '--user-data-dir=' + str(pd / 'profile'), '--window-size=1000,1000',
+                                    '--screenshot=' + str(png), page.as_uri()], timeout=60,
+                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                except (OSError, subprocess.TimeoutExpired):
+                    pass
+        where = rel(png) if png.exists() else 'not drawn; open ' + rel(page)
+        return '[Picture, look at it: %s]\n%s' % (where, LONG.sub(r'\1(outline, see the picture)\3', svg))
+    text = re.sub(r'<svg\b.*?</svg>', one, text, flags=re.S)
+    shutil.rmtree(d / 'pictures' / 'profile', ignore_errors=True)
+    return text
+
+
+def pages(course, unit, items):
+    """{path: [item ids printed on it]} for the unit's own pages."""
+    out = {}
+    stems = [(r['item_id'], norm(r['stem'])) for r in items]
+    for f in sorted(glob.glob(str(ROOT / 'courses' / course / unit_dir(unit) / '*.md'))):
+        p = Path(f)
+        raw = p.read_text(encoding='utf-8', errors='replace')
+        marks = set(re.findall(r'item:\s*([\w.-]+)', raw))
+        body = norm(raw)
+        ids = [i for i, s in stems if i in marks or (len(s.split()) >= 4 and s in body)]
+        if ids:
+            out[p] = ids
+    return out
+
+
+# ---------------------------------------------------------------- a run
+
+def run_dir(run):
+    d = ROOT / '_scratch' / 'keyread' / run
+    if not (d / 'run.json').exists():
+        sys.exit('keyread: no run %r (see _scratch/keyread/)' % run)
+    return d
+
+
+def state(run):
+    return json.loads((run_dir(run) / 'run.json').read_text(encoding='utf-8'))
+
+
+def save(st):
+    d = ROOT / '_scratch' / 'keyread' / st['run']
+    (d / 'run.json').write_text(json.dumps(st, indent=1), encoding='utf-8')
+
+
+def chosen(st):
+    ids = set(st['items'])
+    return [r for r in read_csv(plans(st['course']) / 'items.csv') if r['item_id'] in ids]
+
+
+def pack(course, unit, ids=None, changed=False):
+    unit = unit_name(unit)
+    every = unit_items(course, unit)
+    if not every:
+        sys.exit('keyread: %s unit %s has no exit, readiness or end items' % (course, unit))
+    items = every
+    if changed:
+        items = [r for r in every if r['item_id'] in set(unread(course, unit))]
+    if ids:
+        missing = set(ids) - {r['item_id'] for r in every}
+        if missing:
+            sys.exit('keyread: not check items of this unit: ' + ', '.join(sorted(missing)))
+        items = [r for r in every if r['item_id'] in set(ids)]
+    if not items:
+        sys.exit('keyread: every item of this unit is already marked read as it now stands')
+    stamp = datetime.datetime.now()
+    n, tag = 1, 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit.lower()
+    while True:
+        run = '%s-%s-%s-%d' % (course, tag, stamp.strftime('%Y%m%d'), n)
+        d = ROOT / '_scratch' / 'keyread' / run
+        try:
+            d.mkdir(parents=True)
+            break
+        except FileExistsError:
+            n += 1
+    found, withheld, shown = pages(course, unit, items), {}, {}
+    for p, on in found.items():
+        why = refusal(p)
+        if why:
+            continue
+        text = blind(p)
+        if not any(norm(r['stem']) in norm(text) for r in items if r['item_id'] in on) and '<!-- item' not in \
+                p.read_text(encoding='utf-8', errors='replace'):
+            continue                                   # the stem is only on the page's teacher side
+        leak = prints(text, every)
+        if leak:
+            withheld[rel(p)] = leak
+        else:
+            shown[rel(p)] = on
+    texts = sorted({rel(t) for r in items for t in [text_path(course, r)] if t})
+    out = ['# Blind packet: %s unit %s, %d items (run %s)\n' % (course, unit, len(items), run),
+           'Solve every item from this packet. Write your answer and method for each id in answers.csv beside this '
+           'file. Open no items.csv, plan, day, key or report first. If an item needs another card or page, use '
+           '`python -X utf8 scripts/keyread.py view %s <file>`. If it cannot be solved from what a student is given, '
+           'write that as its answer and say what is missing.\n' % run, '## Items\n']
+    for r in items:
+        out.append('### %s\n' % r['item_id'])
+        for k in SHOWN[1:]:
+            if (r.get(k) or '').strip():
+                out.append('- %s: %s' % (k, r[k].strip()))
+        on = [p for p, i in shown.items() if r['item_id'] in i]
+        if on:
+            out.append('- printed on: ' + ', '.join(on))
+        out.append('')
+    out.append('## Pages the items print on\n')
+    for p in shown:
+        out.append('### Page %s\n\n%s' % (p, pictures(blind(ROOT / p), d)))
+    out.append('## Other pages of the unit you can ask for with `view`\n')
+    for f in sorted(glob.glob(str(ROOT / 'courses' / course / unit_dir(unit) / '*'))):
+        if os.path.isfile(f) and rel(f) not in shown and rel(f) not in withheld and not refusal(f):
+            out.append('- ' + rel(f))
+    out.append('\n## Texts (ask for one with `view`)\n')
+    out += ['- ' + t for t in texts] or ['(none)']
+    (d / 'packet.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    (d / 'answers.csv').write_text(dump(['item_id', 'answer', 'method'], [{'item_id': r['item_id']} for r in items]),
+                                   encoding='utf-8')
+    st = dict(run=run, course=course, unit=unit, date=stamp.strftime('%Y-%m-%d'), items=[r['item_id'] for r in items],
+              task={r['item_id']: task_hash(course, r) for r in items},
+              pages={p: dict(items=i, hash=sha(blind(ROOT / p))) for p, i in shown.items()},
+              withheld=withheld, viewed=[])
+    save(st)
+    print('run %s: %d items, %d pages shown, %d pages held back\npacket %s\nanswers %s' % (
+        run, len(items), len(shown), len(withheld), rel(d / 'packet.md'), rel(d / 'answers.csv')))
+    return run
+
+
+def view(run, path):
+    st, p = state(run), ROOT / path
+    why = refusal(p)
+    if why:
+        sys.exit('keyread: not shown: ' + why)
+    text = blind(p) if p.suffix == '.md' else p.read_text(encoding='utf-8', errors='replace')
+    if rel(p).split('/')[1] != st['course']:
+        sys.exit('keyread: not shown: another course')
+    leak = [] if rel(p).split('/')[2] == 'texts' else prints(text, unit_items(st['course'], st['unit']))
+    if leak:
+        st['withheld'][rel(p)] = leak
+        save(st)
+        sys.exit('keyread: not shown until reveal: the page may print an answer')
+    if rel(p) not in st['viewed']:
+        st['viewed'].append(rel(p))
+        save(st)
+    print(pictures(text, run_dir(run)))
+
+
+def answers(st):
+    d = run_dir(st['run'])
+    raw = (d / 'answers.csv').read_bytes()
+    rows = read_csv(d / 'answers.csv')
+    got = [r.get('item_id') for r in rows]
+    blank = [r.get('item_id') or '?' for r in rows if not (r.get('answer') or '').strip() or not (r.get('method') or '').strip()]
+    if sorted(map(str, got)) != sorted(st['items']):
+        sys.exit('keyread: answers.csv must hold each packet item once: missing %s, extra or twice %s' % (
+            sorted(set(st['items']) - set(got)) or 'none',
+            sorted({str(x) for x in got if x not in st['items'] or got.count(x) > 1}) or 'none'))
+    if blank:
+        sys.exit('keyread: no answer or method for ' + ', '.join(blank))
+    return hashlib.sha256(raw).hexdigest()
+
+
+def reveal(run):
+    st = state(run)
+    lock = answers(st)
+    if st.get('locked') and st['locked'] != lock:
+        sys.exit('keyread: answers.csv changed after it was locked; put it back as it was')
+    items = chosen(st)
+    moved = [r['item_id'] for r in items if task_hash(st['course'], r) != st['task'][r['item_id']]]
+    if not st.get('locked') and (moved or len(items) != len(st['items'])):
+        sys.exit('keyread: the data changed after pack (%s); start a new run' % (', '.join(moved) or 'an item is gone'))
+    d = run_dir(run)
+    if not st.get('locked'):
+        st['locked'] = lock
+        save(st)
+    days = {r['day']: r for r in read_csv(plans(st['course']) / 'days.csv')}
+    wrongs = read_csv(plans(st['course']) / 'wrongs.csv')
+    mine = {r['item_id']: r for r in read_csv(d / 'answers.csv')}
+    out = ['# Keys: run %s (answers locked)\n' % run]
+    for r in items:
+        g = days.get(r.get('day') or '', {})
+        out.append('## %s\n' % r['item_id'])
+        out.append('- YOUR ANSWER: %s\n- YOUR METHOD: %s' % (mine[r['item_id']]['answer'], mine[r['item_id']]['method']))
+        out.append('- day goal: %s (%s)' % (g.get('goal', ''), g.get('codes', '')))
+        out += ['- %s: %s' % (k, v) for k, v in r.items() if k not in ('item_id', 'version') and (v or '').strip()]
+        out += ['- wrong answer %s: %s (%s)' % (w.get('error', ''), w.get('shown') or w.get('value', ''), w.get('note', ''))
+                for w in wrongs if w.get('item_id') == r['item_id']]
+        out.append('')
+    out.append('## Pages held back because they print an answer (check each: would a student hold it?)\n')
+    out += ['- %s: %s' % (p, ', '.join(i)) for p, i in st['withheld'].items()] or ['(none)']
+    (d / 'reveal.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    print('answers locked; keys in ' + rel(d / 'reveal.md'))
+
+
+def append(path, cols, rows):
+    with safe_write.lock(path):
+        old = read_csv(path)
+        safe_write.replace(path, dump(cols, old + rows))
+
+
+def close(run, report, bad=(), still=''):
+    st = state(run)
+    if not st.get('locked'):
+        sys.exit('keyread: reveal first')
+    if st.get('closed'):
+        sys.exit('keyread: this run is already closed; a new look needs a new run')
+    if answers(st) != st['locked']:
+        sys.exit('keyread: answers.csv changed after it was locked')
+    if not (ROOT / report).is_file() or not report.replace('\\', '/').startswith('docs/reviews/'):
+        sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
+    unknown = set(bad) - set(st['items'])
+    if unknown:
+        sys.exit('keyread: --bad names items not in this run: ' + ', '.join(sorted(unknown)))
+    if any(r['report'] == report.replace('\\', '/') and r['run'] != run for r in records()):
+        sys.exit('keyread: that report belongs to an earlier read; write a new one')
+    course, unit = st['course'], st['unit']
+    now = {r['item_id']: r for r in chosen(st)}
+    redo = {i for i in st['items'] if i not in now or task_hash(course, now[i]) != st['task'][i]}
+    for p, v in st['pages'].items():
+        if not (ROOT / p).exists() or sha(blind(ROOT / p)) != v['hash']:
+            redo |= set(v['items'])
+    ok = [i for i in st['items'] if i not in redo and i not in bad]
+    today = datetime.date.today().isoformat()
+    path = plans(course) / 'item-reads.csv'
+    with safe_write.lock(path):
+        old = {r['item_id']: r for r in read_csv(path)}
+        for i in st['items']:
+            old.pop(i, None)
+        for i in ok:
+            old[i] = dict(item_id=i, task=task_hash(course, now[i]), key=key_hash(now[i]), run=run, date=today)
+        safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
+    left = unread(course, unit)
+    result = 'pass' if not left and not still.strip() and not bad else 'fail' if bad else 'incomplete'
+    note = [still.strip()] if still.strip() else []
+    if bad:
+        note.append('not settled: ' + ', '.join(sorted(bad)))
+    append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
+        course=course, unit=unit, kind='key', date=today, result=result, cold='yes',
+        report=report.replace('\\', '/'), run=run, open='; '.join(note))])
+    st['closed'] = today
+    save(st)
+    print('%s unit %s: %s (%d of %d items in this run marked read)' % (course, unit, result, len(ok), len(st['items'])))
+    if redo:
+        print('changed since the packet, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
+    if left:
+        print('%d items of the unit not read as they now stand' % len(left))
+    return result
+
+
+# ---------------------------------------------------------------- the status everything else asks for
+
+def records():
+    return read_csv(ROOT / 'data' / 'plans' / 'reads.csv')
+
+
+def unread(course, unit):
+    """The unit's check items not marked read at their present task and key."""
+    marks = {r['item_id']: r for r in read_csv(plans(course) / 'item-reads.csv')}
+    return [r['item_id'] for r in unit_items(course, unit)
+            if r['item_id'] not in marks or marks[r['item_id']]['task'] != task_hash(course, r)
+            or marks[r['item_id']]['key'] != key_hash(r)]
+
+
+def status(course, unit):
+    """(state, why). state: pass, changed, fail, incomplete or none. Only pass counts as read."""
+    unit = unit_name(unit)
+    rows = [r for r in records() if r['course'] == course and r['kind'] == 'key' and unit_name(r['unit']) == unit]
+    if not rows:
+        return 'none', 'no recorded key read'
+    r = rows[-1]
+    if r['result'] != 'pass':
+        return (r['result'] if r['result'] in RESULTS else 'incomplete'), r['open'] or 'see ' + r['report']
+    if r['cold'] != 'yes' and not (r['cold'] == 'unstated' and not r['run']):
+        return 'incomplete', 'the read was not fully cold (%s)' % r['cold']
+    if r['run']:
+        left = unread(course, unit)
+        if left:
+            return 'changed', '%d items changed or added since the read' % len(left)
+    return 'pass', r['report']
+
+
+def passed(course, unit):
+    return status(course, unit)[0] == 'pass'
+
+
+def plans_clean(course):
+    """(clean, why) for the course's plan reads: at least one row, and the latest row of every part a pass."""
+    last = {}
+    for r in records():
+        if r['course'] == course and r['kind'] == 'plan':
+            last[r['unit']] = r
+    if not last:
+        return False, 'no recorded plan read'
+    bad = ['%s: %s' % (k, r['open'] or r['result']) for k, r in last.items() if r['result'] != 'pass']
+    return not bad, '; '.join(bad)
+
+
+def record(a):
+    if a.result not in RESULTS or a.cold not in COLD or a.kind not in ('key', 'plan'):
+        sys.exit('keyread: result is one of %s, cold one of %s, kind key or plan' % (RESULTS, COLD))
+    datetime.date.fromisoformat(a.date)
+    if not (ROOT / a.report).is_file():
+        sys.exit('keyread: no report at ' + a.report)
+    if a.result == 'pass' and (a.open or a.cold in ('no', 'partial')):
+        sys.exit('keyread: a pass has nothing open and was solved cold')
+    if a.kind == 'key' and any(r['course'] == a.course and r['kind'] == 'key' and r['run']
+                               and unit_name(r['unit']) == unit_name(a.unit) for r in records()):
+        sys.exit('keyread: this unit has a blind read on record; only another one can change its result')
+    append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
+        course=a.course, unit=unit_name(a.unit), kind=a.kind, date=a.date, result=a.result, cold=a.cold,
+        report=a.report.replace('\\', '/'), run='', open=a.open)])
+    print('recorded: %s %s %s %s' % (a.course, a.kind, a.unit, a.result))
+
+
+def self_test():
+    """Failed, incomplete, partly cold, missing, combined, newer and changed reads, and what the packet hides."""
+    global ROOT
+    keep = ROOT
+    with tempfile.TemporaryDirectory() as t:
+        ROOT = Path(t)
+        c = 'demo-grade-1'
+        pl, un = plans(c), ROOT / 'courses' / c / 'u01-1'
+        pl.mkdir(parents=True)
+        un.mkdir(parents=True)
+        (ROOT / 'docs' / 'reviews' / c).mkdir(parents=True)
+        for i in range(1, 6):
+            (ROOT / 'docs/reviews' / c / ('r%d.md' % i)).write_text('x', encoding='utf-8')
+        long = 'the river is north of the little town'
+        base = dict(stretch='1', unit='1.1', day='1', check='exit', figure='', path='', part='PARTLEAK', compute='1+1',
+                    steps='STEPLEAK', samples='SAMPLELEAK', source='SOURCELEAK', practice='PRACTICELEAK')
+        rows = [dict(base, item_id='X1', stem='Where is the river on the map?', answer=long),
+                dict(base, item_id='X2', stem='What is one more than one?', answer='2'),
+                dict(base, item_id='P1', check='practice', stem='no', answer='no'),
+                dict(base, item_id='C1', stretch='C', check='end', stem='Name the shape shown here.', answer='square')]
+        cols = list(base) + ['item_id', 'stem', 'answer']
+
+        def write():
+            (pl / 'items.csv').write_text(dump(cols, rows), encoding='utf-8')
+        write()
+        (pl / 'days.csv').write_text('day,unit,goal,codes\n1,1.1,Read a map,K.1\n', encoding='utf-8')
+        (pl / 'wrongs.csv').write_text('item_id,shown,error,note\nX2,3,A,WRONGLEAK\n', encoding='utf-8')
+        card = un / 'exit-01.md'
+        card.write_text('---\npiece: blank\nteacher_note: NOTELEAK\n---\n# Card\n<!-- item: X1 -->\nWhere is the river on '
+                        'the map?\n\nMap key: blue is water.\nAnswer: LINELEAK\n\n## Teacher-only key\nHEADLEAK\n\n## More\nshown\n',
+                        encoding='utf-8')
+        (un / 'key-01.md').write_text('Where is the river on the map? KEYLEAK', encoding='utf-8')
+        (un / 'poster.md').write_text('---\npiece: blank\n---\nWhere is the river on the map? ' + long, encoding='utf-8')
+        (un / 'd001.md').write_text('# Day 1\n## Teacher page\nWhat is one more than one? DAYLEAK\n## Student page\nWhat is '
+                                    'one more than one?\n', encoding='utf-8')
+
+        def refuses(fn, *a, **k):
+            try:
+                fn(*a, **k)
+            except SystemExit:
+                return True
+            return False
+
+        def fill(run, n=99):
+            d = run_dir(run)
+            rs = read_csv(d / 'answers.csv')
+            for r in rs[:n]:
+                r['answer'], r['method'] = 'mine', 'worked'
+            (d / 'answers.csv').write_text(dump(['item_id', 'answer', 'method'], rs), encoding='utf-8')
+
+        def rec(unit, result, cold='yes', n=1, still=''):
+            record(argparse.Namespace(course=c, unit=unit, kind='key', date='2026-11-01', result=result, cold=cold,
+                                      report='docs/reviews/%s/r%d.md' % (c, n), open=still))
+        r1 = 'docs/reviews/%s/r1.md' % c
+        assert status(c, 1)[0] == 'none' and not passed(c, 1)            # a report file alone is nothing
+        rec('1', 'fail', 'no', still='exposed')
+        assert status(c, 1)[0] == 'fail'
+        rec('1', 'incomplete', 'partial')
+        assert status(c, '01')[0] == 'incomplete'
+        assert refuses(rec, '1', 'pass', 'partial') and refuses(rec, '1', 'pass', 'yes', 1, 'left')
+        rec('1', 'pass', 'unstated')
+        rec('2', 'pass', 'yes')                                          # one combined report, a row for each unit
+        assert passed(c, 1) and passed(c, 2) and not passed(c, 3)
+        rec('1', 'fail')
+        assert not passed(c, 1)                                          # the latest row counts
+
+        run = pack(c, 1)
+        pk = (run_dir(run) / 'packet.md').read_text(encoding='utf-8')
+        assert 'LEAK' not in pk and long not in pk, pk
+        assert 'Map key: blue is water' in pk and 'shown' in pk and 'C1' in pk and 'P1' not in pk
+        assert 'What is one more than one?' in pk and 'poster.md' not in pk
+        assert refuses(view, run, 'courses/%s/u01-1/key-01.md' % c) and refuses(view, run, 'data/plans/%s/items.csv' % c)
+        assert refuses(view, run, 'courses/%s/u01-1/poster.md' % c)
+        assert refuses(reveal, run)                                      # nothing answered
+        fill(run, 1)
+        assert refuses(reveal, run) and refuses(close, run, r1)          # part answered
+        fill(run)
+        reveal(run)
+        rv = (run_dir(run) / 'reveal.md').read_text(encoding='utf-8')
+        assert 'SAMPLELEAK' in rv and 'WRONGLEAK' in rv and 'poster.md' in rv
+        good = (run_dir(run) / 'answers.csv').read_text(encoding='utf-8')
+        (run_dir(run) / 'answers.csv').write_text(good.replace('mine', 'copied'), encoding='utf-8')
+        assert refuses(close, run, r1)                                   # answers edited after the lock
+        (run_dir(run) / 'answers.csv').write_text(good, encoding='utf-8')
+        assert refuses(close, run, 'docs/reviews/none.md') and refuses(close, run, r1)   # no report; an old report
+        rows[1]['answer'] = 'two'                                        # a key fixed to agree: fine
+        rows[0]['stem'] = 'Where does the map show the river?'           # a new task: needs a new reader
+        write()
+        assert close(run, 'docs/reviews/%s/r2.md' % c) == 'incomplete' and unread(c, 1) == ['X1']
+        assert refuses(close, run, 'docs/reviews/%s/r3.md' % c) and refuses(rec, '1', 'pass')
+        run = pack(c, 1, changed=True)
+        assert state(run)['items'] == ['X1']
+        fill(run)
+        reveal(run)
+        assert close(run, 'docs/reviews/%s/r3.md' % c, bad=['X1']) == 'fail' and not passed(c, 1)
+        run = pack(c, 1, ids=['X1'])
+        fill(run)
+        reveal(run)
+        assert close(run, 'docs/reviews/%s/r4.md' % c) == 'pass' and passed(c, 1)
+        assert refuses(pack, c, 1, changed=True)
+        rows[1]['samples'] = 'new'
+        write()
+        assert status(c, 1)[0] == 'changed' and not passed(c, 1)
+        rows[1]['samples'] = 'SAMPLELEAK'
+        rows.append(dict(base, item_id='X9', stem='One more new item here.', answer='x'))
+        write()
+        assert status(c, 1)[0] == 'changed'                              # an added item
+        run = pack(c, 1, changed=True)
+        (un / 'exit-01.md').write_text('Where does the map show the river?\n', encoding='utf-8')
+        assert state(run)['items'] == ['X9']
+        assert not plans_clean(c)[0]
+    ROOT = keep
+    print('keyread self-test: ok')
+
+
+def main():
+    if '--self-test' in sys.argv:
+        return self_test()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest='cmd', required=True)
+    p = sub.add_parser('pack')
+    p.add_argument('course')
+    p.add_argument('unit')
+    g = p.add_mutually_exclusive_group()
+    g.add_argument('--ids', default='')
+    g.add_argument('--changed', action='store_true')
+    p = sub.add_parser('view')
+    p.add_argument('run')
+    p.add_argument('file')
+    p = sub.add_parser('reveal')
+    p.add_argument('run')
+    p = sub.add_parser('close')
+    p.add_argument('run')
+    p.add_argument('--report', required=True)
+    p.add_argument('--bad', default='')
+    p.add_argument('--open', default='')
+    p = sub.add_parser('record')
+    p.add_argument('course')
+    p.add_argument('unit')
+    for k in ('kind', 'date', 'result', 'cold', 'report'):
+        p.add_argument('--' + k, required=True)
+    p.add_argument('--open', default='')
+    p = sub.add_parser('status')
+    p.add_argument('course', nargs='?')
+    a = ap.parse_args()
+    ids = lambda s: [x.strip() for x in s.split(',') if x.strip()]  # noqa: E731
+    if a.cmd == 'pack':
+        pack(a.course, a.unit, ids(a.ids), a.changed)
+    elif a.cmd == 'view':
+        view(a.run, a.file)
+    elif a.cmd == 'reveal':
+        reveal(a.run)
+    elif a.cmd == 'close':
+        close(a.run, a.report, ids(a.bad), a.open)
+    elif a.cmd == 'record':
+        record(a)
+    else:
+        for c in sorted({r['course'] for r in records()} if not a.course else {a.course}):
+            us = sorted({(r.get('unit') or '').split('.')[0] for r in read_csv(plans(c) / 'days.csv')} - {''},
+                        key=lambda x: (not x.isdigit(), int(x) if x.isdigit() else 0))
+            for u in us:
+                print('%-32s u%-3s %-10s %s' % ((c, u) + tuple(status(c, u))))
+            ok, why = plans_clean(c)
+            print('%-32s plan %-9s %s' % (c, 'pass' if ok else 'open', why))
+
+
+if __name__ == '__main__':
+    main()
