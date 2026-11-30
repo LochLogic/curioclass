@@ -98,7 +98,8 @@ sponsor's mission must align and an MOU is needed). Individuals are not eligible
 Its grants serve DPS students, educators and families, not outside projects. The angle is a DPS teacher pilot or
 an educator group that would use the tools.
 
-- Contact page: https://dpsfoundation.org/ (Partner and Volunteer page) · My Spark line for reference: (720) 423-1070
+- Contact form: https://dpsfoundation.org/about-us/contact-us/ (text ready 2026-11-29), or schoolpartners@dpsfoundation.org; use one. Main line (720) 423-3553, info@dpsfoundation.org. Skip the School Partners intake form (volunteering and donation tiers)
+- Partner page: https://dpsfoundation.org/ (Partner and Volunteer page) · My Spark line for reference: (720) 423-1070
 
 ### 10. Colorado Department of Education - who to tell about free resources
 
@@ -125,10 +126,10 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 |---|---|---|---|
 | CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. Draft ready |
 | University of Denver, Morgridge College of Education | Peter Organisciak, Associate Professor; $898k NSF award on AI and creativity in K-12 classrooms | peter.organisciak@du.edu | Pilot design advice; NSF partner. Draft ready |
-| University of Northern Colorado, MAST Institute | K-12 math and science teaching research | MAST@unco.edu | Later, for math and science pilots |
-| Colorado School of Mines | Christine Liebe, Professor of Practice, Director of Teach@Mines (CS curriculum and evaluation help for districts) | cliebe@mines.edu | Later, for CS tools |
+| University of Northern Colorado, MAST Institute | K-12 math and science teaching research | MAST@unco.edu | Asks for a view on K-3 science. Draft ready 2026-11-29 |
+| Colorado School of Mines | Christine Liebe (CS curriculum and evaluation work with K-12 teachers and districts). Teach@Mines has stopped taking applications | cliebe@mines.edu, 303-384-2326 | Asks for a view on CS tools and plans. Draft ready 2026-11-29 |
 | ED, EIR program | Jamila Smith | eir@ed.gov, 202-219-1724 | Questions on the next EIR cycle |
-| California Educators Together (CaET) OER repository | Michael Kryshak, CDE program contact | MKryshak@cde.ca.gov, 916-982-2171 | Ask who curates CaET in 2026-27 and how to offer content |
+| California Educators Together (CaET) OER repository | Michael Kryshak, CDE program contact | MKryshak@cde.ca.gov, 916-982-2171 | Still listed (page reviewed 2026-08-04). Asks who curates CaET in 2026-27 and how to offer content; winning county office not found. Draft ready 2026-11-29 |
 | Oregon Dept. of Education, instructional materials | Adoption team | ode.instructionalmaterials@ode.oregon.gov | ELA adoption call early 2027, no publisher fee |
 | Massachusetts DESE CURATE | Review team | DESE-CURATE@mass.gov | Free review once a band is complete |
 | Tennessee Textbook Commission | Publisher mailing list | Tennessee.Textbooks@tn.gov | Join the list before ELA (Schedule H) 2027-28 |
@@ -139,20 +140,25 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | Code.org | Support form only | https://support.code.org/hc/en-us/requests/new | Content partnership. Form text ready |
 | White House AI education pledge | Pledge inbox | EDAI@who.eop.gov | Public pledge list. Draft ready, Cory's call |
 | Overdeck Family Foundation, research | Concept notes, rolling | research@overdeck.org | After pilot results |
-| UNESCO OER Dynamic Coalition | Membership questions | info@oerdynamiccoalition.org | Free to join; visibility only |
+| UNESCO OER Dynamic Coalition | Membership questions | info@oerdynamiccoalition.org; join at ee.kobotoolbox.org/x/TMCEsHH7 | Free to join; visibility only. Draft ready 2026-11-29 |
 | FLOSS/fund (Zerodha) | Submissions | dir.floss.fund/submit (funding.json URL) | $10k to $100k a year, any country; needs usage evidence |
 | Digital Public Goods Alliance | Application support | support@digitalpublicgoods.net | Free registry listing; settle ownership first |
 | Kiwix / openZIM | Offline packaging requests | github.com/openzim/zim-requests (a GitHub issue) | Free offline copy worldwide |
 | India, DIKSHA VidyaDaan | Contributor support | vdnsupport@teamdiksha.org | National listing; NCERT or state mapping |
-| Singapore MOE, Student Learning Space | SLS Partnerships Team | go.gov.sg/sls-partnerships-contact (form) | Whitelisting free sites |
+| Singapore MOE, Student Learning Space | SLS Partnerships Team | form.gov.sg/625fa7e2380f1f001629d0c4 (form) | Whitelisting free sites. Form text ready 2026-11-29 |
 | Cambridge International | Publisher Relations | publisher.relations@cambridge.org | Endorsement; fees; frozen edition |
 | Ontario Trillium List | Submissions | trilliumlist@asheducation.ca | Full Ontario programs only; long term |
 | Tällberg-SNF-Eliasson Prize | Prize office | prize@tallbergfoundation.org (seen in a search summary of its FAQ) | Someone else nominates Cory |
 | Translators without Borders | Partnerships | info@translatorswithoutborders.org | Needs an entity or sponsor |
-| Siemens Stiftung | General | info@siemens-stiftung.org | OER cross-listing partner, not a funder |
-| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (no email published) | Best regional fit; K-6 OHPC, Kolibri, open source |
-| Learning Equality (Kolibri) | General | contact form at learningequality.org | A Kolibri channel; offline reach |
-| Global Digital Library (Global Book Alliance) | Contributions | admin@globalbookalliance.org | CC BY contribution route |
+| Siemens Stiftung | Media Portal team | mediaportal@siemens-stiftung.org, cc info@siemens-stiftung.org | OER cross-listing partner, not a funder. Draft ready 2026-11-29 |
+| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (no email published) | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. Form text ready 2026-11-29 |
+| Learning Equality (Kolibri) | General | form.jotform.com/81265885511158 (form) | A Kolibri channel; offline reach. Form text ready 2026-11-29 |
+| Global Digital Library (Global Book Alliance) | Contributions | admin@globalbookalliance.org (only on a page dated 2020-11-05; may be dead) | CC BY contribution route; current operator not confirmed. Draft ready 2026-11-29 |
+| El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Draft ready 2026-11-29 |
+| Lemelson Foundation | Grants management | grantsmanagement@lemelson.org | Takes a brief introduction by email. Draft ready 2026-11-29 |
+| Open Development & Education | Contact form | opendeved.net/contact-us, or contact@opendeved.net | Form text ready 2026-11-29; use one route |
+| Patriot Boot Camp (DAV) | Program team | patriotbootcamp@dav.org (no form) | For-profit founders only. Draft ready 2026-11-29, Cory's call |
+| IVMF, Syracuse | Contact form | ivmf.syracuse.edu/contact-us/ (no email published) | Area of interest: Entrepreneurship. Form text ready 2026-11-29 |
 | Uganda, NCDC | General | admin@ncdc.go.ug, +256 393 112 088 | Door is UNICEF Uganda e-learning with NCDC ICT |
 | Sierra Leone, MBSSE | General | info@mbsse.gov.sl, +232 78 570129 | Via UNICEF (GPE grant agent) |
 | Liberia, Ministry of Education | Oscar G. Flomo, Asst. Minister, Planning, Research and Development | oflomo@moe.gov.lr (general contact@moe.gov.lr) | EXCEL curriculum materials |
