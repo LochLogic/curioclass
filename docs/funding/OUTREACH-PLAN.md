@@ -293,7 +293,8 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | Rotary, Kiwanis and Lions clubs | 1, 3 | Request email, talk outline and ask card drafted (club-talk-outline.txt) | Cory |
 | Relationship intros ahead of the 2027 cycles | 1, 3 | SENT 2026-11-27 (all five, logged in SCALE.md Outreach). Drafts made 2026-11-27, addresses checked on each site that day: Gates Family Foundation (Russell Ramsey, Ana Soler; gates-family-foundation-intro.txt), The Denver Foundation (cgp@, appointment before Cycle 1 opens 2027-01-15; denver-foundation-cgp-meeting.txt), Rose Community Foundation (for VJ Brown via info@; rose-community-foundation-fit.txt), Colorado Education Initiative (district partners; cei-rural-district-intro.txt), New America (An-Me Chung, Oak piece; new-america-chung-oak-us.txt) | Cory |
 | Eight emails: CaET, Global Digital Library, El Pomar, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | 1, 2, 3 | SENT, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach). The Global Digital Library address comes from a 2020 page and may be dead | Cory |
-| Six forms: Learning Equality, OECS Commission, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | PREFILLED in Chrome 2026-11-29, not submitted. Cory adds a phone number (Singapore) and the Kolibri answer (Learning Equality). DPS uses a short message (600-character limit) | Cory |
+| Five forms: Learning Equality, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | SUBMITTED, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach) | Done |
+| OECS Commission | 3 | Contact form fails with "Invalid Recaptcha" (2026-11-29). Email DRAFTED to oecs@oecs.int (headquarters address on the same page), not sent | Cory |
 | Patriot Boot Camp | 1 | SKIPPED 2026-11-29: for-profit founders only, and Cory saw no clear benefit. Not sent | Closed |
 
 ### C. After the fiscal sponsor (an EIN through CNDC)
@@ -318,7 +319,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | Cambridge International endorsement | 2 | Check the Cambridge Primary science match and fees |
 | NSF STEM K-12 | 2 | A university lead (CU or DU) or LeMay Ventures as a small-business lead; a concept note |
 | Accelerate; Tools Competition | 2 | After the spring round gives classroom notes; Tools Competition only with a no-student-data design |
-| India DIKSHA, Singapore SLS, BC Focused Education | 2 | DIKSHA needs NCERT mapping; SLS takes a contact form (text drafted 2026-11-29); BC needs a BC teacher to request it |
+| India DIKSHA, Singapore SLS, BC Focused Education | 2 | DIKSHA needs NCERT mapping; SLS contact form submitted (2026-11-29); BC needs a BC teacher to request it |
 | ED EIR, FIPSE, NAL@ED, Esther Martinez | 2 | Watch for FY2027 notices; EIR and FIPSE need a lead partner |
 | ED and NSF SBIR (through LeMay Ventures) | 2 | To research: whether a free CC BY product with a services plan can qualify |
 
@@ -330,7 +331,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | UNESCO OER Dynamic Coalition | 3 | Email sent (2026-11-29); joining is a separate form (ee.kobotoolbox.org/x/TMCEsHH7) | Cory |
 | #GoOpen Michigan; Nebraska, Wyoming and Pennsylvania OER Commons hubs; OER Commons; MERLOT | 3 | Listing text for K-3 science ready; Cory makes the accounts | Claude, then Cory |
 | Digital Public Goods registry | 2, 3 | After the ownership line is on the site; Claude drafts the nine indicators | Claude, then Cory |
-| Kiwix offline copy; Kolibri channel | 3 | A GitHub issue for Kiwix; Learning Equality form text drafted 2026-11-29 | Claude, then Cory |
+| Kiwix offline copy; Kolibri channel | 3 | A GitHub issue for Kiwix; Learning Equality form submitted (2026-11-29) | Claude, then Cory |
 | Global Digital Library, African Storybook, StoryWeaver | 3 | Check which Curio Class pieces fit early-reader formats | Claude |
 | Peers: Oak National Academy, Learning Equality, Siyavula, African Storybook | 3 | Advice notes (oak-national-academy-peer.txt is drafted) | Claude, then Cory |
 | InnEdCO, ISTE, teacher newsletters and communities | 3 | Session proposals and suggest-a-resource notes | Claude, then Cory |

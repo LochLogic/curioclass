@@ -98,7 +98,7 @@ sponsor's mission must align and an MOU is needed). Individuals are not eligible
 Its grants serve DPS students, educators and families, not outside projects. The angle is a DPS teacher pilot or
 an educator group that would use the tools.
 
-- Contact form: https://dpsfoundation.org/about-us/contact-us/ (text ready 2026-11-29), or schoolpartners@dpsfoundation.org; use one. Main line (720) 423-3553, info@dpsfoundation.org. Skip the School Partners intake form (volunteering and donation tiers)
+- Contact form: https://dpsfoundation.org/about-us/contact-us/ (submitted 2026-11-29), or schoolpartners@dpsfoundation.org. Main line (720) 423-3553, info@dpsfoundation.org. Skip the School Partners intake form (volunteering and donation tiers)
 - Partner page: https://dpsfoundation.org/ (Partner and Volunteer page) · My Spark line for reference: (720) 423-1070
 
 ### 10. Colorado Department of Education - who to tell about free resources
@@ -145,20 +145,20 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | Digital Public Goods Alliance | Application support | support@digitalpublicgoods.net | Free registry listing; settle ownership first |
 | Kiwix / openZIM | Offline packaging requests | github.com/openzim/zim-requests (a GitHub issue) | Free offline copy worldwide |
 | India, DIKSHA VidyaDaan | Contributor support | vdnsupport@teamdiksha.org | National listing; NCERT or state mapping |
-| Singapore MOE, Student Learning Space | SLS Partnerships Team | form.gov.sg/625fa7e2380f1f001629d0c4 (form) | Whitelisting free sites. Form text ready 2026-11-29 |
+| Singapore MOE, Student Learning Space | SLS Partnerships Team | form.gov.sg/625fa7e2380f1f001629d0c4 (form) | Whitelisting free sites. Form submitted (2026-11-29) |
 | Cambridge International | Publisher Relations | publisher.relations@cambridge.org | Endorsement; fees; frozen edition |
 | Ontario Trillium List | Submissions | trilliumlist@asheducation.ca | Full Ontario programs only; long term |
 | Tällberg-SNF-Eliasson Prize | Prize office | prize@tallbergfoundation.org (seen in a search summary of its FAQ) | Someone else nominates Cory |
 | Translators without Borders | Partnerships | info@translatorswithoutborders.org | Needs an entity or sponsor |
 | Siemens Stiftung | Media Portal team | mediaportal@siemens-stiftung.org, cc info@siemens-stiftung.org | OER cross-listing partner, not a funder. Sent (2026-11-29) |
-| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (no email published) | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. Form text ready 2026-11-29 |
-| Learning Equality (Kolibri) | General | form.jotform.com/81265885511158 (form) | A Kolibri channel; offline reach. Form text ready 2026-11-29 |
+| OECS Commission, EDMU (Saint Lucia) | Lisa Sargusingh-Terrance, Senior Technical Specialist, Education | +1 758 285 3787; oecs.int/en/contact-us (form failed 2026-11-29: Invalid Recaptcha); headquarters oecs@oecs.int | Best regional fit; K-6 OHPC (not on the pages rechecked 2026-11-29), Kolibri, open source. Email draft ready 2026-11-29 |
+| Learning Equality (Kolibri) | General | form.jotform.com/81265885511158 (form) | A Kolibri channel; offline reach. Form submitted (2026-11-29) |
 | Global Digital Library (Global Book Alliance) | Contributions | admin@globalbookalliance.org (only on a page dated 2020-11-05; may be dead) | CC BY contribution route; current operator not confirmed. Sent (2026-11-29) |
 | El Pomar Foundation | Grants Office | grants@elpomar.org | Takes staff questions; discourages contacting trustees. Sent (2026-11-29) |
 | Lemelson Foundation | Grants management | grantsmanagement@lemelson.org | Takes a brief introduction by email. Sent (2026-11-29) |
-| Open Development & Education | Contact form | opendeved.net/contact-us, or contact@opendeved.net | Form text ready 2026-11-29; use one route |
+| Open Development & Education | Contact form | opendeved.net/contact-us, or contact@opendeved.net | Form submitted (2026-11-29) |
 | Patriot Boot Camp (DAV) | Program team | patriotbootcamp@dav.org (no form) | For-profit founders only. Skipped 2026-11-29, not sent |
-| IVMF, Syracuse | Contact form | ivmf.syracuse.edu/contact-us/ (no email published) | Area of interest: Entrepreneurship. Form text ready 2026-11-29 |
+| IVMF, Syracuse | Contact form | ivmf.syracuse.edu/contact-us/ (no email published) | Area of interest: Entrepreneurship. Form submitted (2026-11-29) |
 | Uganda, NCDC | General | admin@ncdc.go.ug, +256 393 112 088 | Door is UNICEF Uganda e-learning with NCDC ICT |
 | Sierra Leone, MBSSE | General | info@mbsse.gov.sl, +232 78 570129 | Via UNICEF (GPE grant agent) |
 | Liberia, Ministry of Education | Oscar G. Flomo, Asst. Minister, Planning, Research and Development | oflomo@moe.gov.lr (general contact@moe.gov.lr) | EXCEL curriculum materials |

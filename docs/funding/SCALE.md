@@ -71,6 +71,11 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-29 | Siemens Stiftung Media Portal (info@ cc) | Open STEM peer questions | none | Sent by Cory |
 | 2026-11-29 | Colorado School of Mines (Christine Liebe) | View on CS tools and plans | none | Sent by Cory |
 | 2026-11-29 | UNC MAST Institute | View on K-3 science | none | Sent by Cory |
+| 2026-11-29 | Learning Equality (Kolibri) | Contact form: Kolibri channel questions | none | Submitted by Cory |
+| 2026-11-29 | Singapore MOE, Student Learning Space | Contact form: Whitelisting free tools | none | Submitted by Cory |
+| 2026-11-29 | Open Development & Education | Contact form: Request for a view on open material and evidence | none | Submitted by Cory |
+| 2026-11-29 | Denver Public Schools Foundation | Contact form: K-3 teacher review of a science unit | none | Submitted by Cory |
+| 2026-11-29 | IVMF, Syracuse | Contact form: Which program fits | none | Submitted by Cory |
 
 ## After the consolidation
 
