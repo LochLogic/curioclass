@@ -189,4 +189,4 @@ Then send: the site, one great tool for their grade focus, a topic page, and the
 | 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Answer the standards question; wait for Lea; contact CDE's standards team |
 | 2026-11-30 | The Denver Foundation (Christy) | Email reply | Office hours start 2027-01-15; will connect us with a program officer then | Write to cgp@ on 2027-01-15 |
 | 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Optional thank-you asking which Colorado funders fit better |
-| 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa; Cory confirms the send |
+| 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa |
