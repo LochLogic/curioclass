@@ -79,13 +79,13 @@ Look for: Chooses F for statewide coverage.; Names a supported omission; this is
 
 ## s01-A4a
 
-Maps C and D help a visitor find natural and political places to visit, but they leave out how people live there. C's index and legend show that the Mackenzie River is a river. They do not show how people use it. D's index and legend show that Manitoba is a province. They do not show which languages people speak there.
+Maps C and D help a visitor find natural and political places to visit, but they leave out how people live there. On C, the river line by number 1 shows where the Mackenzie River is. This helps the visitor find it. C does not show how people use it. On D, dot a shows where Manitoba is. This helps the visitor find that province. D does not show which languages people speak there.
 
 Look for: Score only the claim here. It says how the maps help the visitor and names something they leave out.; Score the details and how they support the claim in A4b.
 
 ## s01-A4b
 
-The Mackenzie River on C supports finding a natural place. C does not show how people use it. Manitoba on D supports finding a political place. D does not show which languages people speak there.
+On C, the river line by number 1 shows where the Mackenzie River is, so it helps the visitor find a natural place. C does not show how people use it. On D, dot a shows where Manitoba is, so it helps the visitor find a political place. D does not show which languages people speak there.
 
 Look for: Gives a different relevant detail from Map C and from Map D, and links each detail to the claim in A4a. Together the links support both parts of the claim. One detail can support one part or both. The student does not have to write the map letters if the details show which map each came from.; Score only the two map details and the links.
 
