@@ -46,7 +46,7 @@ letter.** Notes:
 
 | Path | For | Against |
 |---|---|---|
-| CNDC only | A 501(c)(3) umbrella right away; no board to build; compliance handled | About 10 percent fee (14 on government money); CNDC controls the funds; its Colorado-focus rule |
+| CNDC only | A 501(c)(3) umbrella right away; no board to build; compliance handled | 10 percent fee (14 on government money), $1,500 a year minimum; CNDC controls the funds; its Colorado-focus rule |
 | Own nonprofit only | Full control; can register in SAM and apply directly | About 7 months to the letter; needs an independent board and yearly filings |
 | **Both, in sequence (recommended)** | Money can flow now; the nonprofit takes over once its letter arrives | Ask CNDC for its spin-off terms in writing first |
 
@@ -111,8 +111,14 @@ OFAC's "informational materials" exemption; paying anyone living in a sanctioned
 and "Can be insured under CNDC's policies, including having exclusive operations in the US." It says nothing about
 website users. A site run from Colorado that people abroad can open is not an operation abroad, so CNDC still works
 if Colorado teachers and students are named as the first audience and CNDC confirms in writing (a) worldwide access
-and (b) occasional paid contractors abroad. If (b) is a no, pay only US vendors. CNDC's own pages give no fee; a
-directory lists 10 percent (14 on government money). https://cndc.org/partner-with-cndc/next-steps/
+and (b) occasional paid contractors abroad. If (b) is a no, pay only US vendors. https://cndc.org/partner-with-cndc/next-steps/
+
+**CNDC's terms (Desiree Coscia's email, 2026-11-30):** Model A (comprehensive) takes 10 percent of incoming revenue,
+or 14 percent from government sources. The minimum is $1,500 a year, so CNDC says a partner must raise at least
+$15,000 a year. Model C keeps a separate legal entity, is decided case by case and needs at least $25,000 in committed
+funding. CNDC can't guarantee a date. Our drafted reply chooses Model A. It asks about the first-year minimum, the
+worldwide site and emails abroad, and how the project would move to its own nonprofit. It doesn't ask about paid
+contractors abroad, so (b) is still open.
 
 **Fiscal sponsors that allow international work (fallbacks to CNDC):**
 

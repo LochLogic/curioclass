@@ -8,7 +8,7 @@ relationship started in November is the one that gets funded when the window ope
 
 ## This week, in order
 
-### 1. InnEdCO conference proposal (deadline Sunday 2026-11-01)
+### 1. InnEdCO conference proposal (deadline passed 2026-11-01; no submission is logged)
 
 Colorado's statewide innovative education conference, run by a 501(c)(3). The 2027 conference is June 11 to
 13 in Breckenridge. Teachers, teacher librarians, district leaders and superintendents attend: exactly the people who
@@ -22,11 +22,13 @@ should know about Curio Class, and the people funders listen to.
 
 ### 2. Colorado Nonprofit Development Center (fiscal sponsor) - call first
 
-Unlocks almost every grant below. About 10 percent of incoming funds.
+Unlocks almost every grant below. Desiree Coscia replied 2026-11-30 with three questions and CNDC's terms
+(LEGAL-HOME.md). Our reply is drafted.
 
 - Phone: **(720) 855-0501** · Email: info@cndc.org · Mail: P.O. Box 18770, Denver, CO 80218
 - Staff (cndc.org Staff & Board, 2026-11-27): **Nicki Leszman**, Director of Fiscal Sponsorship; Desiree Coscia,
-  Partnership Support Coordinator. No direct emails published: use info@cndc.org and ask for Nicki.
+  Partnership Support Coordinator (she/her). No direct emails published: reply in Desiree's email thread, or use
+  info@cndc.org.
 - Watch: partner projects must benefit Colorado communities ("a Colorado focus or impact") and operate only in the US;
   CNDC does not help with 501(c)(3) applications. The inquiry form asks you to tick both. Draft:
   drafts/paste-ready/cndc-fiscal-sponsor-inquiry.txt.
@@ -112,8 +114,10 @@ an educator group that would use the tools.
   team, oercolorado@gmail.com. Replied 2026-11-30 (see the Log).
 - **Lea DeForest**, ISKME, lea@iskme.org (cc'd by Mallorie): ISKME runs the OERColorado site migration; asked how we
   submit resources.
-- CDE Standards and Instructional Support (curriculum review, teacher feedback, HQIM), page given by Mallorie:
-  ed.cde.state.co.us/standardsandinstruction/contact (not opened yet).
+- CDE Standards and Instructional Support (Mallorie says it can best answer our curriculum review, teacher feedback
+  and HQIM questions), from ed.cde.state.co.us/standardsandinstruction/contact (2026-11-30): **Samantha Agoos**,
+  Science Content Specialist, agoos_s@cde.state.co.us; **Shelly Ramos** directs the office, ramos_s@cde.state.co.us.
+  The page names no HQIM contact. Email drafted, not sent.
 
 ## National, now
 
@@ -129,18 +133,25 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 
 | Who | Role | Contact | Why |
 |---|---|---|---|
-| CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. Draft ready |
-| University of Denver, Morgridge College of Education | Peter Organisciak, Associate Professor; $898k NSF award on AI and creativity in K-12 classrooms | peter.organisciak@du.edu | Pilot design advice; NSF partner. Draft ready |
+| CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. IES note sent (2026-11-27); phone number correction drafted |
+| University of Denver, Morgridge College of Education | Peter Organisciak, Associate Professor; $898k NSF award on AI and creativity in K-12 classrooms | peter.organisciak@du.edu | IES note sent (2026-11-27); NSF partner |
 | University of Northern Colorado, MAST Institute | K-12 math and science teaching research | MAST@unco.edu | Asks for a view on K-3 science. Sent (2026-11-29) |
 | Colorado School of Mines | Christine Liebe (CS curriculum and evaluation work with K-12 teachers and districts). Teach@Mines has stopped taking applications | cliebe@mines.edu, 303-384-2326 | Asks for a view on CS tools and plans. Sent (2026-11-29) |
 | ED, EIR program | Jamila Smith | eir@ed.gov, 202-219-1724 | Questions on the next EIR cycle |
 | California Educators Together (CaET) OER repository | Michael Kryshak, CDE program contact | MKryshak@cde.ca.gov, 916-982-2171 | Still listed (page reviewed 2026-08-04). Asks who curates CaET in 2026-27 and how to offer content; winning county office not found. Sent (2026-11-29) |
-| Oregon Dept. of Education, instructional materials | Adoption team | ode.instructionalmaterials@ode.oregon.gov | ELA adoption call early 2027, no publisher fee |
-| Massachusetts DESE CURATE | Review team | DESE-CURATE@mass.gov | Free review once a band is complete |
-| Tennessee Textbook Commission | Publisher mailing list | Tennessee.Textbooks@tn.gov | Join the list before ELA (Schedule H) 2027-28 |
+| Oregon Dept. of Education, instructional materials | Instructional Materials team | ode.instructionalmaterials@ode.oregon.gov | 2027-2035 schedule adopted 2026-10-15; ELA call likely early 2027, no publisher fee. Email drafted 2026-11-30 |
+| Washington OSPI, open educational resources | Barbara Soots | barbara.soots@k12.wa.us | Washington OER Hub and any 2027 funding round. Email drafted 2026-11-30 |
+| Colorado Association of Science Teachers (CAST) | General inbox; its site also has a Communications Request Form and lists its officers | ColoradoCAST1@gmail.com | Teacher feedback and a way to reach members. The 2026 conference has passed, and no 2027 dates were found. Email drafted 2026-11-30 |
+| Colorado Rural Schools Alliance | Use the contact page on its site | Its own contact page | Rural teachers' needs and a possible reviewer. Email drafted 2026-11-30 |
+| Creative Commons | General inbox | info@creativecommons.org | Its open education page welcomes additions to its list of OER sources. Email drafted 2026-11-30 |
+| African Storybook (Saide) | Project inbox | africanstorybook@saide.org.za | Peer advice on translating and adapting open material. Email drafted 2026-11-30 |
+| Commonwealth of Learning | Contact form (name, email, message) | col.org/contact-us | Open schooling; no contact for that team is published. Form text ready 2026-11-30 |
+| Dunn Family Foundation | Contact form (no message box seen) | dunnfamilyfoundation.org/contact-us | It replies with instructions if a project fits. Form text ready 2026-11-30 |
+| Massachusetts DESE CURATE | Review team | DESE-CURATE@mass.gov (recheck: the CURATE page printed no CURATE email 2026-11-30) | Free review once a band is complete |
+| Tennessee Textbook Commission | Publisher mailing list | Tennessee.Textbooks@tn.gov | Join the list before ELA (Schedule H) 2027-28. Browser check: the publisher page returned a 403 on 2026-11-30 |
 | Virginia DOE textbooks and HQIM | Procurement and review questions | textbook@doe.virginia.gov | K-12 science review; publisher webinar 2026-12-14 |
-| Oak National Academy | General inbox | help@thenational.academy | Peer call. Draft ready |
-| New America, Teaching, Learning & Tech | An-Me Chung, Director | chung@newamerica.org | Wrote the Oak interview. Draft ready |
+| Oak National Academy | General inbox | help@thenational.academy | Peer call. Sent (2026-11-27) |
+| New America, Teaching, Learning & Tech | An-Me Chung, Director | chung@newamerica.org | Wrote the Oak interview. Sent (2026-11-27) |
 | aiEDU | Web form only | https://www.aiedu.org/contact | Content partnership. Form text ready |
 | Code.org | Support form only | https://support.code.org/hc/en-us/requests/new | Content partnership. Form text ready |
 | White House AI education pledge | Pledge inbox | EDAI@who.eop.gov | Public pledge list. Draft ready, Cory's call |
@@ -184,9 +195,12 @@ Then send: the site, one great tool for their grade focus, a topic page, and the
 
 ## Log
 
+Next steps and follow-up dates are in OUTREACH-PLAN.md, Part 6.
+
 | Date | Who | How | Result | Next |
 |---|---|---|---|---|
-| 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Answer the standards question; wait for Lea; contact CDE's standards team |
+| 2026-11-30 | CNDC (Desiree Coscia) | Email reply | Asks about the registered business and its tie to Curio Class, Model A or C, and the support we need. Gives its terms (LEGAL-HOME.md); can't guarantee mid-January | Cory checks the facts and sends the drafted reply |
+| 2026-11-30 | OERColorado (Mallorie Klemm) | Email reply | Materials need a Creative Commons license. Asks whether K-3 science, and later the rest, aligns to the Colorado Academic Standards. Asked Lea DeForest (ISKME) to share the process | Cory sends the drafted reply and the CDE science email; then wait for Lea |
 | 2026-11-30 | The Denver Foundation (Christy) | Email reply | Office hours start 2027-01-15; will connect us with a program officer then | Write to cgp@ on 2027-01-15 |
-| 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Optional thank-you asking which Colorado funders fit better |
+| 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Optional thank-you drafted, asking which Colorado funders or education groups to contact |
 | 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa |

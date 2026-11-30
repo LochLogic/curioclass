@@ -2409,3 +2409,7 @@ Standing change to how every funding and outreach piece reads: the impact hits h
     reopens. Only a fault that could affect a score, give away an answer or confuse a child keeps a unit from passing,
     and an unsure reader counts it as blocking. The lead fixes and logs the rest without another reader. key-read.md has
     the rule. The tool part is saved as L176. Old results and marks don't change.
+
+## 2026-11-30: Outreach wording stays (Cory, in chat)
+
+Cory: "I like our wording and I'm not concerned about 'implications'. Don't change it." Edited in place: OUTREACH-PLAN.md tone rules. Plain factual slips still get fixed.

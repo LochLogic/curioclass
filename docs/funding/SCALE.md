@@ -49,10 +49,10 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | Date | To | What | Reference | Status |
 |---|---|---|---|---|
 | 2026-11-27 | U.S. Department of Education (regulations.gov, docket ED-2026-OS-3169-0001) | Public comment | Comment Tracking Number mwz-y2ap-8ofp | Posted by Cory |
-| 2026-11-27 | Colorado Nonprofit Development Center | Fiscal sponsorship inquiry (formsite) | Reached CNDC's "Application Submitted" page; CNDC says it replies within one week | Submitted by Cory |
+| 2026-11-27 | Colorado Nonprofit Development Center | Fiscal sponsorship inquiry (formsite) | Reached CNDC's "Application Submitted" page; CNDC says it replies within one week | Submitted by Cory. Replied 2026-11-30 with three questions and its terms |
 | 2026-11-27 | GitHub Secure Open Source Fund | Application (Microsoft Form) | none shown | Submitted by Cory |
 | 2026-11-27 | Anthropic, Claude for Open Source | Application (6 months of Claude Max/Ultra), text in applications/claude-for-oss.txt | Thank-you page shown: "If approved, you'll get a link to activate Claude Max" | Submitted (page went to thank-you right after Claude pressed "Use this repository" in Cory's session) |
-| 2026-11-27 | CU Boulder iSAT (Tamara Sumner, AI Institute inbox) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address). The phone number in it differs by one digit from the one in his other emails; Cory to check and correct |
+| 2026-11-27 | CU Boulder iSAT (Tamara Sumner, AI Institute inbox) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address). One digit of the phone number is wrong; Cory confirmed the right one 2026-11-30. Correction drafted, not sent |
 | 2026-11-27 | DU (Peter Organisciak) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | CU Boulder Research & Innovation Office | NSF TechAccess Colorado hub partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-27 | Kiwix | NLnet Restack partner idea | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
