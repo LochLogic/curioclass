@@ -88,7 +88,7 @@ respond privately, reread. Keep dated work and supports without scores.
 
 March 11 waits until day 14's exit. June 16 waits until day 15's exit.
 Day 16's independent plan pairs September 15 with May 6 for a new writing purpose.
-Keep this pair off today's practice. Use January 17 or February 14 for private, unjudged planning.
+Keep this pair off today's practice. Use November 7 or December 9 for private, unjudged planning.
 The sign inspection is a self-contained task sheet, not an additional core reading.
 
 The remaining word-probe oral groups use the dated schedule in pattern-key.md.

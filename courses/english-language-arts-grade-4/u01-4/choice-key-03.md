@@ -29,23 +29,23 @@ Wrong: The revision adds a colder lunch. (O).
 
 ## s01-P16-4
 
-Text: g4-u1-01; whole January 17 rereading; selection, not an explanation plan
+Text: g4-u1-01; whole November 7 rereading; selection, not an explanation plan
 
-Prompt: January 17 claim: The sign must answer every question. Mark supported or unsupported.
+Prompt: November 7 claim: Everyone agrees to cover the box with silver paper. Mark supported or unsupported.
 
-Answer: Unsupported: the sign opens a conversation; a visitor can still ask a question.
+Answer: Unsupported: only Omar wants silver paper. The group agrees on a plain outside and a bright inside.
 
-Look for: Unsupported: the sign opens a conversation; a visitor can still ask a question.
+Look for: Unsupported: only Omar wants silver paper. The group agrees on a plain outside and a bright inside.
 
-Samples: Unsupported: the sign opens a conversation; a visitor can still ask a question. | Supported: the sign answers every question.
+Samples: Unsupported: only Omar wants silver paper. The group agrees on a plain outside and a bright inside. | Supported: everyone wants silver paper.
 
-Wrong: Supported: the sign answers every question. (O).
+Wrong: Supported: everyone wants silver paper. (O).
 
 ## s01-P16-5
 
-Text: g4-u1-01; exclude N9 and N13; own plan stays unjudged
+Text: g4-u1-01; November 7 or December 9 only; exclude N9 and N13; own plan stays unjudged
 
-Prompt: Plan privately from January 17 or February 14. Choose your reader, purpose, topic and supporting details.
+Prompt: Plan privately from November 7 or December 9. Choose your reader, purpose, topic and supporting details.
 
 Answer: Any coherent independent plan supported by the selected taught entry; unjudged folder work.
 

@@ -36,11 +36,11 @@ Equation  ______________________   □ = ____
 
 ## 3
 
-Nuri has some paper leaves. Nuri adds 5. Now there are 13. What equation shows how many there were at first?
+Nuri has some paper hearts. Nuri adds 5. Now there are 13. What equation shows how many there were at first?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first           Now      
 ┌────────────┐   ┌────────────┐
-│     ◊      │   │     ◊      │
+│     ♡      │   │     ♡      │
 └────────────┘   └────────────┘</pre>
 
 

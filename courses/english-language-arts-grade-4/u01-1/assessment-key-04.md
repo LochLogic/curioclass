@@ -43,7 +43,7 @@ Wrong: Substitutes planted for scattered without checking. (H).
 
 ## s01-A17-RF-purpose
 
-Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; February 14 taught verse. No rehearsal of N9/N13 for this record.
+Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
 Prompt: Reading 17, purpose: recorded from your reading. Write nothing here.
 
@@ -57,7 +57,7 @@ Wrong: Ben leaves without writing. (A).
 
 ## s01-A17-RF-phrasing
 
-Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; February 14 taught verse. No rehearsal of N9/N13 for this record.
+Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
 Prompt: Reading 17, phrasing: recorded from your reading. Write nothing here.
 
@@ -71,7 +71,7 @@ Wrong: Observer: ignores question and sentence boundaries. (I).
 
 ## s01-A17-RF-confirm
 
-Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; February 14 taught verse. No rehearsal of N9/N13 for this record.
+Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
 Prompt: Reading 17, confirm: recorded from your reading. Write nothing here.
 
@@ -93,9 +93,9 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: I read to find his kinds of writing. The profile names poems, novels, essays and plays. | The profile proves he never wrote prose.
+Samples: I read to find his kinds of writing. The profile names poems, novels, essays and plays. | Williams always felt sure of his poems.
 
-Wrong: He runs away because boys always do. (A).
+Wrong: Williams always felt sure of his poems. (A).
 
 ## s01-A27-RF-phrasing
 
@@ -123,4 +123,4 @@ Look for: reuse matching preceding-ten-day individual evidence | five due childr
 
 Samples: Observer: checks novels against all letters and the sentence, then rereads accurately. | Substitutes notes for novels without checking.
 
-Wrong: Substitutes planted for scattered without checking. (H).
+Wrong: Substitutes notes for novels without checking. (H).

@@ -65,7 +65,7 @@ Make a labeled display for drum and bell.
 
 Answer: Drum 2, bell 1; picture labels accepted.
 
-Use the remembered response list and the three marks; exactly one category per response.
+Just before this ask, the teacher reads drum, bell, drum again with the same pauses, so the task is organizing, not memory. Use the reread list and the three marks; exactly one category per response. No printed list is shown.
 
 Shown: Drum picture with two marks, bell with one | Not yet seen: No labels, error G
 

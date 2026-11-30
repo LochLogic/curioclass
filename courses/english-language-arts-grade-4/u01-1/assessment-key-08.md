@@ -79,9 +79,9 @@ Answer: capitalizes proper names and titles. These teacher-only illustrations ar
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: William Carlos Williams wrote poems. | william Carlos Williams wrote poems.
+Samples: I read about William Carlos Williams. | I read about william Carlos Williams.
 
-Wrong: william Carlos Williams wrote poems. (V).
+Wrong: I read about william Carlos Williams. (V).
 
 ## s01-A27-opening
 

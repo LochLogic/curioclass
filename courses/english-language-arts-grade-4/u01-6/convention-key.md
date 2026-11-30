@@ -13,7 +13,7 @@ Do not supply corrected answers before revision.
 
 ## s01-C24-name
 
-Nina wrote Moon Steps.
+Today Nina wrote Moon Steps.
 
 Accept equivalent complete sentences and paired quotation styles.
 
@@ -55,7 +55,7 @@ Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-reference
 
-Actual entry and reference identified for a genuinely doubtful spelling; no prescribed word.
+Actual entry and reference identified for a genuinely doubtful spelling; no prescribed word. None is an honest record, not an error. Leave both spelling records pending.
 
 Accept equivalent complete sentences and paired quotation styles.
 

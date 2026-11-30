@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Insert in student-page Exit box, covered until Exit ticket. Read s01-X11c exactly; check practice, path blank, judged teacher. Collect with the half ticket. 
+teacher_note: Insert in student-page Exit box, covered until every child has finished X11b and turned the half ticket face down. It shows how to find the X11b answer, so children do not go back to X11b. Read s01-X11c exactly; check practice, path blank, judged teacher. Collect with the half ticket. 
 ---
 # Exit box
 

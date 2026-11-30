@@ -12,11 +12,11 @@ teacher_note: Read the exact prompts in order. Uncover one response at a time. K
 
 ## 12
 
-Maya has 18 cards. That is 4 more than Sam has. What equation shows how many cards Sam has?
+Maya has 18 snowflakes. That is 4 more than Sam has. What equation shows how many snowflakes Sam has?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">     Maya             Sam      
 ┌────────────┐   ┌────────────┐
-│     ▯      │   │     ▯      │
+│     ❅      │   │     ❅      │
 └────────────┘   └────────────┘</pre>
 
 

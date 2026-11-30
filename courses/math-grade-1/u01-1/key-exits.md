@@ -97,11 +97,11 @@ Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8,
 
 ## s01-X5a
 
-Mark how you count 8 - 1.
+Count on or count back for 8 - 1. Mark your count.
 
 Answer: 7; hold 8 and count back to 7; or seven steps from 1 to 8.
 
-One subtraction ask. Accept counting back one step after 8 or counting seven steps up from 1 to 8. Judge the shown counting method, not a matching choice.
+One subtraction ask; the child chooses the method. Accept counting back one step after 8. Counting up seven steps from 1 to 8 is counting on, so it also meets the directions. Counting the seven that are left from one is neither method: describe it without a letter. Judge the shown counting method.
 
 Shown: 8 held, one back step to 7 | Not yet seen: 8 used as the removal step, error A
 
@@ -110,11 +110,11 @@ Shown: 8 held, one back step to 7 | Not yet seen: 8 used as the removal step, er
 
 ## s01-X5b
 
-Mark how you count 5 + 5.
+Count on or count back for 5 + 5. Mark your count.
 
 Answer: 10; hold 5 and count 6, 7, 8, 9, 10.
 
-Keep one five counted, then mark five new words. A correct total without preserving a group does not show counting on.
+The child chooses the method. Keep one five counted, then mark five new words. Counting all ten from one is neither method in the directions, so it does not show counting on. Counting back here has no error letter: describe it.
 
 Shown: 5 held; 6, 7, 8, 9, 10 marked | Not yet seen: 5, 6, 7, 8, 9, error A
 

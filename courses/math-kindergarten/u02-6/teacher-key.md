@@ -237,35 +237,35 @@ Observed errors: I: Calls extra group fewer..
 
 ## s02-F2em
 
-4 unique matches; none extra.
+6 unique matches; none extra.
 
-Shown: 4 unique matches; none extra. | Not yet seen: Omits an object while matching. (K).
+Shown: 6 unique matches; none extra. | Not yet seen: Omits an object while matching. (K).
 
 Observed errors: K: Omits an object while matching..
 
 ## s02-F2eleft
 
-4
+6
 
-Shown: 4 | Not yet seen: Omits an object while counting. (K).
+Shown: 6 | Not yet seen: Omits an object while counting. (K).
 
 Observed errors: K: Omits an object while counting..
 
 ## s02-F2eright
 
-4
+6
 
-Shown: 4 | Not yet seen: Omits an object while counting. (K).
+Shown: 6 | Not yet seen: Omits an object while counting. (K).
 
 Observed errors: K: Omits an object while counting..
 
 ## s02-F2esame
 
-Both four-tab groups ringed.
+Both six-snail groups ringed.
 
-Shown: Both four-tab groups ringed. | Not yet seen: Says wider four-tab group has more. (B).
+Shown: Both six-snail groups ringed. | Not yet seen: Says more spread-out six-snail group has more. (B).
 
-Observed errors: B: Says wider four-tab group has more..
+Observed errors: B: Says more spread-out six-snail group has more..
 
 ## s02-F3-1
 

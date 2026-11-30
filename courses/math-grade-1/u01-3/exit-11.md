@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Before class: print this half-sheet ticket for every child and keep it closed until Exit ticket. Read exact stems one at a time; every child marks paper. Teacher-only key: courses/math-grade-1/u01-3/key-exits.md. Also print the separate student-page Exit box; reveal it during the same five-minute exit slot, collect both.
+teacher_note: Before class: print this half-sheet ticket for every child and keep it closed until Exit ticket. Read exact stems one at a time; every child marks paper. Teacher-only key: courses/math-grade-1/u01-3/key-exits.md. Also print the separate student-page Exit box. Keep it covered until every child has finished X11b and turned this ticket face down. Then uncover it in the same five-minute exit slot. Children do not go back to X11b. Collect both.
 ---
 # Exit 11
 

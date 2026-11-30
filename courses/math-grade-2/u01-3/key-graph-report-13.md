@@ -18,4 +18,4 @@ Hoops  |##|##|##|##|##|  |  |  |  |  |  |  |  |  |  |  |
        +--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+</pre>
 
 
-The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. What two strips show where the missing extra cones belong?
+The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. The square (□) stands for how many more cones there are. How can two labeled strips from zero show both lengths and □?

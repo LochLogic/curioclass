@@ -13,7 +13,7 @@ Work alone. Keep your first attempt.
 ## Day 24
 
 Correct the name and poem-title capitals.
-nina wrote moon steps.
+Today nina wrote moon steps.
 
 Response: ________________________________________
 
@@ -63,13 +63,13 @@ Response: ________________________________________
 
 Reference or revision date: ____________________
 
-Record the reference entry for one spelling you doubt in your draft.
+Record the reference entry for one spelling you doubt in your draft. If you doubt none, write none.
 
 Response: ________________________________________
 
 Reference or revision date: ____________________
 
-Write the checked spelling beside your first attempt.
+Write the checked spelling beside your first attempt. If you wrote none above, leave this blank.
 
 Response: ________________________________________
 

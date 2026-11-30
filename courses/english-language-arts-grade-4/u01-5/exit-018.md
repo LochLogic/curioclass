@@ -12,7 +12,7 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 Name: ____________________    Date: ____________________
 
 Claims:
-Her later book contained poems for children.
+Rossetti's later book contained poems for children.
 Writing mattered throughout her life.
 
 Label each supplied claim as stated or inferred.

@@ -21,7 +21,7 @@ What is 20 - 8?
 
 What is 12 - 6?
 
-How did you find the third fact?
+Listen to the third fact again. How did you find it?
 
 Record the method actually heard. Keep the first response and any support separate.
 

@@ -43,17 +43,17 @@ Wrong: The drawing proves Tansy wrote a letter. (O).
 
 ## s01-K2-1
 
-Text: g4-u1-01; September 11
+Text: g4-u1-01; September 4
 
-Prompt: Match the claim about reluctance to September 11: held wrist or brother boots.
+Prompt: Claim: Ben is not ready to share his gate writing. Choose the September 4 words that support it. Choices: Please do not put it on the wall yet. Or: I went through it.
 
-Answer: Held wrist supports reluctance to volunteer. Brother boots belongs to Leila reading.
+Answer: Please do not put it on the wall yet supports the claim. I went through it only tells how Ben passed the gate.
 
-Look for: Read the two supplied phrase choices. | Locate each in September 11. | Join held wrist to reluctance. | Reject brother boots as support for that claim; do not compose an explanation.
+Look for: Read the claim and both choices. | Find each choice in September 4. | Join Please do not put it on the wall yet to the claim. | Reject I went through it; it only tells how Ben passed the gate. Do not write an explanation.
 
-Samples: Held wrist supports reluctance to volunteer. Brother boots belongs to Leila reading. | Brother boots proves Ben dislikes Leila.
+Samples: Please do not put it on the wall yet supports the claim. I went through it only tells how Ben passed the gate. | I went through it shows Ben is not ready to share.
 
-Wrong: Brother boots proves Ben dislikes Leila. (A).
+Wrong: I went through it shows Ben is not ready to share. (A).
 
 ## s01-P2-2
 

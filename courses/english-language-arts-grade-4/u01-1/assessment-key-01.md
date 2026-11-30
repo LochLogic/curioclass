@@ -121,9 +121,9 @@ Answer: N13 lines 9 to 10 ask to read aloud.
 
 Look for: explicit statement | accurate reference | feedback 13, revise 14, score 15
 
-Samples: He asks to read aloud in N13 lines 9 to 10. | He wins a prize.
+Samples: He asks to read aloud in N13 lines 9 to 10. | He asks to go home.
 
-Wrong: He becomes famous. (O).
+Wrong: He asks to go home. (O).
 
 ## s01-A13a-infer
 

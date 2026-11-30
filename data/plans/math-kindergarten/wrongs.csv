@@ -176,9 +176,9 @@ s02-X23,Makes eight and explicitly calls it fewer.,,,I,Assign this letter only w
 s02-O23,Five called fewer than three.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X24,Calls brushes fewer despite their extras.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O24,Five called more because spread wider.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
-s02-X25,Skips one leaf.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O25,Visits a square twice while counting the repaired route.,,,L,"An observed repeated square visit, not the held leaf exit. Partner practice adds no second teacher interview."
-s02-X26,Calls wider row more because of spacing.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-X25,Skips one fish.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-O25,Visits a square twice while counting the repaired route.,,,L,"An observed repeated square visit, not the held fish exit. Partner practice adds no second teacher interview."
+s02-X26,Calls longer column more because of spacing.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O26,Wide row called more.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X27,Calls six and eight equal because their frame outlines have the same size.,,,B,Assign B only from the heard claim that equal frame size means equal quantity; a wrong pair choice alone does not establish B.
 s02-O27,Wide row called more.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
@@ -274,7 +274,7 @@ s02-F2ufewer,Calls extra group fewer.,,,I,Assign this letter only when the recor
 s02-F2em,Omits an object while matching.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2eleft,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2eright,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F2esame,Says wider four-tab group has more.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F2esame,Says more spread-out six-snail group has more.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3-1,Chooses larger ink as greater.,,,J,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3-2,Connects correctly counted quantity to wrong numeral.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3-3,"Rings only one 3, without a valid explanation.",,,x,Equal-print bare numerals provide no spacing evidence; do not assign error B from this choice.
@@ -392,7 +392,7 @@ s02-F26,Revisits one square.,,,L,Use only when this action or reason was observe
 s02-F27,Calls the wider square row more because of spacing.,,,B,Use only when this action or reason was observed; no diagnosis from a wrong mark alone.
 s02-P26-1,Calls the spread source larger because of spacing alone.,,,B,Use only when this action or reason was observed; no diagnosis from a wrong mark alone.
 s02-P26-1,Acknowledges three extras but calls eight fewer than five.,,,I,Use only when this action or reason was observed; no diagnosis from a wrong mark alone.
-s02-X25,Visits one leaf twice.,,,L,Use only when this action or reason was observed; no diagnosis from a wrong mark alone.
+s02-X25,Visits one fish twice.,,,L,Use only when this action or reason was observed; no diagnosis from a wrong mark alone.
 s02-R26,Skips a counting word.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-R27,Skips a counting word.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-C27m,Acknowledges extras but calls eight fewer.,,,I,Assign only from this observed action or heard reason; record help separately.

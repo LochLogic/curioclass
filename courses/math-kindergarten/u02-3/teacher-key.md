@@ -13,11 +13,11 @@ Keep this key off student pages and displays. Use shown, shown with help, not ye
 
 ## s02-X25
 
-Eight leaves, each marked once.
+Eight fish, each marked once.
 
-Shown: Eight leaves, each marked once. | Not yet seen: Skips one leaf. (K).
+Shown: Eight fish, each marked once. | Not yet seen: Skips one fish. (K).
 
-Observed errors: K: Skips one leaf.; L: Visits one leaf twice..
+Observed errors: K: Skips one fish.; L: Visits one fish twice..
 
 ## s02-O25
 
@@ -29,11 +29,11 @@ Observed errors: L: Visits a square twice while counting the repaired route..
 
 ## s02-X26
 
-Five unique links, no extra bead.
+Seven unique links, no extra mug.
 
-Shown: Five unique links, no extra bead. | Not yet seen: Calls wider row more because of spacing. (B).
+Shown: Seven unique links, no extra mug. | Not yet seen: Calls longer column more because of spacing. (B).
 
-Observed errors: B: Calls wider row more because of spacing..
+Observed errors: B: Calls longer column more because of spacing..
 
 ## s02-O26
 

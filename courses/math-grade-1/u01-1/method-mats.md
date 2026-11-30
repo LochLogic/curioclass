@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Read both labels aloud. Children place cards on mats during practice. They do not draw matching lines as on day 5 exit.
+teacher_note: Read both labels aloud. Children place cards on mats during practice. They do not mark their counts as on the day 5 exit.
 ---
 # Ways to count
 

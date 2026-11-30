@@ -23,7 +23,7 @@ Choice: ____________________
 
 ## Day 2: locate and inspect
 
-Match the claim about reluctance to September 11: held wrist or brother boots.
+Claim: Ben is not ready to share his gate writing. Choose the September 4 words that support it. Choices: Please do not put it on the wall yet. Or: I went through it.
 
 Match: ____________________
 

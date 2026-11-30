@@ -10,7 +10,7 @@ teacher_note: Read the graph report. Show the separate graph only to the adult r
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. What two strips show where the missing extra cones belong?
+The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. The square (□) stands for how many more cones there are. How can two labeled strips from zero show both lengths and □?
 
 Cones  △
 

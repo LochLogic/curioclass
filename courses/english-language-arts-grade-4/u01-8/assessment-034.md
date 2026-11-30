@@ -14,6 +14,8 @@ Name: ____________________    Date: ____________________
 
 Revise your presentation using day 33's written feedback.
 
+Write your revision on lined folder pages. Keep both versions, written feedback and your visual.
+
 Explain one change that makes your idea clearer.
 
 Response: ________________________________________

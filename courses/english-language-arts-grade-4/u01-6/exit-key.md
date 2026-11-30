@@ -31,7 +31,7 @@ Someone shook a wet umbrella beside the bakery door. Ben imagines "a small indoo
 - O: Ben describes an outdoor storm.
 - N: Umbrella, bakery, rain, floor.
 - W: Ben calls it "a small indoor rain.
-- AG: Ben writes "a small indoor rain."
+- AG: Ben writes "Someone shook a wet umbrella beside the bakery door."
 
 ## s01-X25
 

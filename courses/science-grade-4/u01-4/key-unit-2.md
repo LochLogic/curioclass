@@ -26,7 +26,7 @@ Prompt: Use the spool-and-flap record in item 1. Ask a testable question about s
 
 Expected response: Will a slower spool roll make the same flap swing less when all other conditions match?
 
-Look for: Question varies approach speed with other conditions fixed.; Question names an observable effect indicating energy transfer.
+Look for: Question varies approach speed. The child need not list the conditions that stay the same.; Question names an observable effect indicating energy transfer.
 
 Expected wrong responses: Which speed is best? (F).
 
@@ -96,13 +96,13 @@ Teacher-only record, no new student response.
 
 Prompt: Find your day 14 items 2 and 3: originals and revisions. Scored from the work you handed in. Write nothing here.
 
-Expected response: Record the revised s01-A2 and s01-A2b responses using its original component criteria: Will a slower roll make the same flap swing less? A repeat slower than the recorded faster rolls should usually give less flap motion and quieter sound with conditions fixed. The spool slows as energy passes into flap motion. The drawing retains remaining spool motion and connects starting motion energy to flap motion, sound and slight warming of objects and air.
+Expected response: Record the revised s01-A2 and s01-A2b responses using its original component criteria: Will a slower roll make the same flap swing less? A repeat slower than the recorded faster rolls should usually give less flap motion and quieter sound with conditions fixed. The spool slows as energy passes into flap motion. The drawing shows any remaining spool motion and connects starting motion energy to flap motion, sound and slight warming of objects and air.
 
-Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; prediction includes both objects changing motion energy; prediction uses the supplied evidence; model includes sound; model includes slight warming of objects and air from background.; Accept equivalent questions and defensible sound uncertainty.; Slowing does not require stopping; retain remaining spool motion.; Force arrows are not energy paths into air. Warming is account-based, not measured here.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; assess how the revision addresses the indicated next step.
+Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; prediction includes both objects changing motion energy; prediction uses the supplied evidence; model includes sound; model includes slight warming of objects and air from background.; Accept equivalent questions and defensible sound uncertainty.; Slowing does not require stopping. If the child shows the spool still moving, accept a model that keeps some motion energy in it. Do not require the spool to keep moving.; Force arrows are not energy paths into air. Warming is account-based, not measured here.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; assess how the revision addresses the indicated next step.
 
 ## s01-A2b
 
-Prompt: Use item 1's spool record; slower means slower than its faster rolls. Same-place listeners report quieter slower contacts and louder faster contacts. Background: a cylinder meets a metal stop. Energy can slightly warm the objects and nearby air. Our equipment cannot detect that tiny change; no temperatures were measured. Model a slower repeat using the records and background card.
+Prompt: Use item 1's spool record; slower means slower than its faster rolls. Same-place listeners report quieter slower contacts and louder faster contacts. Background: a cylinder meets a metal stop. Energy can slightly warm the objects and nearby air. Our equipment cannot detect that tiny change; no temperatures were measured. Predict what happens in a slower repeat. Use the records and the background above as evidence. Make a before-and-after energy drawing.
 
 Expected response: Expect less flap motion than in the faster records and usually quieter sound. The spool slows as energy passes into flap motion. Retain remaining spool motion if it keeps moving. Show sound and slight warming of objects and air; warming comes from the account.
 

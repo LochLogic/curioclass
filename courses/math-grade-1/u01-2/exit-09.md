@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Before class: print this half-sheet ticket for every child and keep it closed until Exit ticket. Read exact stems one at a time; every child marks paper. For X9a read drum, bell, drum, pausing for one mark each; do not show a printed response list. Teacher-only key: courses/math-grade-1/u01-2/key-exits.md. 
+teacher_note: Before class: print this half-sheet ticket for every child and keep it closed until Exit ticket. Read exact stems one at a time; every child marks paper. For X9a read drum, bell, drum, pausing for one mark each. Just before X9b read drum, bell, drum again with the same pauses. Do not show a printed response list. Teacher-only key: courses/math-grade-1/u01-2/key-exits.md. 
 ---
 # Exit 9
 

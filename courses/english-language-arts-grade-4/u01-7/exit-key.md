@@ -15,7 +15,7 @@ Source: g4-u1-01, November 18 final four-line wheel card.
 
 Shape: Plan a short original response with another subject, an image and a purposeful break.
 
-Open plan: another sound with a sensory image and a deliberate marked break. A labeled drawing is acceptable. A pencil tapping like footsteps with the tap isolated is one possibility; other original choices work.
+Open plan: another sound with a sensory image and a deliberate marked break. The break sets a sound, image or word apart; no written reason is required. A labeled drawing is acceptable. A pencil tapping like footsteps with the tap isolated is one possibility; other original choices work.
 
 - Q: Things happen.
 - E: Spaces alone make it a poem.

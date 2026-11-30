@@ -30,9 +30,9 @@ Wrong: Because, since the second fact causes the first. (P).
 
 ## s01-P14-6
 
-Text: g4-u1-01 g4-u1-08; taught prose and verse; unjudged partner feedback
+Text: g4-u1-01 g4-u1-08; taught January 24 stanzas 1 and 2; The Missing Line first-person paragraph 2; unjudged partner feedback
 
-Prompt: Reread February 14 and The Missing Line, first-person paragraph 2. Give one reading observation.
+Prompt: Reread January 24's first two stanzas and The Missing Line, first-person paragraph 2. Give one reading observation.
 
 Answer: Partners read the taught spans accurately, then identify an actual phrase, pause or correction.
 
@@ -58,17 +58,17 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P15-3
 
-Text: g4-u1-01; February 14: A visitor's card, taught day 11
+Text: g4-u1-01; January 6: The box without me, taught day 10
 
-Prompt: February 14 claim: Ben discovers the unnamed writer. Select the words that contradict this claim.
+Prompt: January 6 claim: Ben chose where the new card goes. Select the words that contradict this claim.
 
-Answer: I left it alone shows that Ben does not discover the writer.
+Answer: Nobody had asked me where the card should go contradicts the claim. Accept Nobody had waited until I could choose its place.
 
-Look for: I left it alone shows that Ben does not discover the writer.
+Look for: Nobody had asked me where the card should go contradicts the claim. Accept Nobody had waited until I could choose its place.
 
-Samples: I left it alone shows that Ben does not discover the writer. | I wanted to find out who had written it.
+Samples: Nobody had asked me where the card should go contradicts the claim. Accept Nobody had waited until I could choose its place. | It was a good card.
 
-Wrong: I wanted to find out who had written it. (A).
+Wrong: It was a good card. (A).
 
 ## s01-K15-1
 

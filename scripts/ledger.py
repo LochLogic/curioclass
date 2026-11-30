@@ -3,6 +3,7 @@
     python -X utf8 scripts/ledger.py add <subject> <course> <where> <day> <kind> "<entry>" ["<note>"] [--student-word]
     python -X utf8 scripts/ledger.py show <subject> [--before <course>] [--kind <kind>] [--term <text>] [--course <course>]
     python -X utf8 scripts/ledger.py note <subject> <course> <day> "<entry>" "<new note>" [--where u03-2] [--was "<start of the old note>"]
+    python -X utf8 scripts/ledger.py rename <subject> <course> "<old entry>" "<new entry>"
     python -X utf8 scripts/ledger.py check <subject> [--all]
     python -X utf8 scripts/ledger.py settle <subject> <course> [--apply]
     python -X utf8 scripts/ledger.py seed <subject> <units.csv>
@@ -22,6 +23,11 @@ given a definition for, set by the writer with --student-word; a writer's row wi
 judged yet: seed writes blank, and so do the older rows migrated in 4.L (Desk q-student-word-1). The word backlog
 (vocabulary.py report) counts only yes rows and prints the blank ones as undecided; most term rows record what a later
 day may lean on, for teachers and writers (close review 4).
+
+rename: when a case or word changes (a key read finding), every row of the course with exactly that entry gets the new
+one, and "[old entry]" in that course's notes becomes "[new entry]", in one write. It refuses when nothing matches, when
+another course of the subject cites "[old entry]", or when the new entry would repeat a row (same where, day and kind).
+Other words in the notes are not changed: use note for those.
 
 seed (stage 4): units.csv has columns course, where (s03 for a unit-level entry, or u03-2), kind, entry, note; every
 row is added at stage planned in one call; all-or-nothing, refuses bad kinds, courses off the ladder and duplicates.
@@ -203,6 +209,40 @@ def _renote(subject, course, day, entry, note, where='', was=''):
     hit[0]['note'] = note.strip()
     write_all(subject, rs)
     print('note set: %s day %s %s: %s' % (course, day, entry.strip(), note.strip()))
+
+
+def rename(subject, course, old, new):
+    """Holds the course's lock (safe_write) for the whole read, change and write."""
+    if course not in LADDER.get(subject, ()):
+        sys.exit('ledger rename: %s is not on the %s ladder' % (course, subject))
+    with safe_write.lock(path(course)):
+        return _rename(subject, course, old.strip(), new.strip())
+
+
+def _rename(subject, course, old, new):
+    if not new or norm(old) == norm(new):
+        sys.exit('ledger rename: the new entry must be different and not empty')
+    tag = '[%s]' % old
+    other = sorted({r['course'] for r in rows(subject) if r['course'] != course and tag in r['note']})
+    if other:
+        sys.exit('ledger rename: %s is cited by %s; nothing changed' % (tag, ', '.join(other)))
+    rs = course_rows(course)
+    hit = [r for r in rs if r['entry'] == old]
+    if not hit:
+        sys.exit('ledger rename: no row of %s has the entry "%s"' % (course, old))
+    have = {(r['where'], r['day'], r['kind'], norm(r['entry'])) for r in rs}
+    dup = [r for r in hit if (r['where'], r['day'], r['kind'], norm(new)) in have]
+    if dup:
+        sys.exit('ledger rename: "%s" is already in %s day %s; nothing changed' % (new, dup[0]['where'], dup[0]['day'] or '-'))
+    cited = 0
+    for x in rs:
+        if x['entry'] == old:
+            x['entry'] = new
+        if tag in x['note']:
+            x['note'] = x['note'].replace(tag, '[%s]' % new)
+            cited += 1
+    _write(course, rs)
+    print('renamed %d row(s), %d citing note(s): %s -> %s' % (len(hit), cited, old, new))
 
 
 def settle(subject, course, apply=False):
@@ -575,7 +615,30 @@ def self_test():
     with open(d / c / 'ledger.csv', encoding='utf-8', newline='') as f:
         got = [r for r in csv.DictReader(f) if r['entry'].startswith('race-')]
     left = sorted(x.name for x in (d / c).iterdir() if x.name != 'ledger.csv')
-    ok = codes == [0] * 4 and len(got) == 40 and not left
+    c2 = LADDER['science'][1]
+    (d / c2).mkdir()
+    head = ','.join(COLS) + '\n'
+    (d / c / 'ledger.csv').write_text(head + c + ',u01-1,2,case,old leaf,,written,\n' + c
+                                      + ',u01-2,,case,old leaf,review of u01-1 [old leaf]; kept,planned,\n'
+                                      + c + ',u01-1,2,case,taken,,written,\n', encoding='utf-8')
+    (d / c2 / 'ledger.csv').write_text(head + c2 + ',u01-1,1,case,x,review of %s [taken],written,\n' % c, encoding='utf-8')
+
+    def call(*a):
+        return subprocess.run([sys.executable, '-X', 'utf8', __file__, 'rename', 'science', c, *a], env=env,
+                              capture_output=True).returncode
+
+    def now():
+        with open(d / c / 'ledger.csv', encoding='utf-8', newline='') as f:
+            return [(r['entry'], r['note']) for r in csv.DictReader(f)]
+    first = now()
+    refused = [call('old leaf', 'taken'), call('taken', 'new'), call('not there', 'new'), call('old leaf', ' ')]
+    kept = now() == first
+    renamed = call('old leaf', 'new fish') == 0 and now() == [
+        ('new fish', ''), ('new fish', 'review of u01-1 [new fish]; kept'), ('taken', '')]
+    rn = all(refused) and kept and renamed
+    if not rn:
+        print('ledger self-test: rename FAILED', refused, kept, renamed, now())
+    ok = codes == [0] * 4 and len(got) == 40 and not left and rn
     print('ledger self-test: %s (exit codes %s, %d of 40 rows, leftovers %s)' % (
         'all passed' if ok else 'FAILED', codes, len(got), left or 'none'))
     return 0 if ok else 1
@@ -591,7 +654,7 @@ def main(a):
         print('\n'.join('stray ledger: data/plans/%s/ledger.csv (course not on a ladder)' % c for c in stray))
         print('ledger files: %d on disk, %d stray' % (len(list(DIR.glob('*/ledger.csv'))), len(stray)))
         return 1 if stray else 0
-    if not a or a[0] not in ('add', 'show', 'check', 'note', 'seed', 'gate', 'recheck', 'settle'):
+    if not a or a[0] not in ('add', 'show', 'check', 'note', 'rename', 'seed', 'gate', 'recheck', 'settle'):
         print(__doc__)
         return 2
     if a[0] == 'add':
@@ -613,6 +676,11 @@ def main(a):
         if len(a) != 6:
             sys.exit('ledger note: subject course day entry note [--where w] [--was "start of old note"]')
         renote(*a[1:6], where=opt['--where'], was=opt['--was'])
+        return 0
+    if a[0] == 'rename':
+        if len(a) != 5:
+            sys.exit('ledger rename: subject course "old entry" "new entry"')
+        rename(*a[1:5])
         return 0
     if a[0] == 'settle':
         if len(a) not in (3, 4) or (len(a) == 4 and a[3] != '--apply'):

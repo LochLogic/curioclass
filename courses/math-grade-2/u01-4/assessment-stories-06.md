@@ -36,11 +36,11 @@ Equation  ______________________   □ = ____
 
 ## 8
 
-A box has 19 shapes. There are 8 circles. The rest are triangles. What equation shows how many triangles there are?
+A box has 19 toys. There are 8 horses. The rest are phones. What equation shows how many phones there are?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   Circles         Triangles   
+<pre style="font: 13pt/1.25 monospace; white-space: pre;">    Horses           Phones    
 ┌────────────┐   ┌────────────┐
-│     ◯      │   │     △      │
+│     ♘      │   │     ☏      │
 └────────────┘   └────────────┘</pre>
 
 
@@ -60,11 +60,11 @@ Red  ______     Blue  ______
 
 ## 10a
 
-One box has 16 cards. The other has 10. What equation shows how many more are in the first box?
+One box has 16 crowns. The other has 10. What equation shows how many more are in the first box?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">  First box        Other box   
 ┌────────────┐   ┌────────────┐
-│     ▯      │   │     ▯      │
+│     ♕      │   │     ♕      │
 └────────────┘   └────────────┘</pre>
 
 

@@ -12,7 +12,7 @@ s01-P1-7,Skips a chunk of fantastic.,,,H,"Observed response misses this task: Th
 s01-X01,The thing is nice.,,,Q,Observed response misses this task: Many answers work: a coherent specific image suited to a reader who cannot see the scene.
 s01-P2-1,A thing moved.,,,Q,Observed response misses this task: The loose latch clacked names the part and sound.
 s01-R3,The drawing proves Tansy wrote a letter.,,,O,"Observed response misses this task: September 15: Tansy stepped on this notebook; her print is not a letter. The picture shows a mark, not a written message."
-s01-K2-1,Brother boots proves Ben dislikes Leila.,,,A,Observed response misses this task: Held wrist supports reluctance to volunteer. Brother boots belongs to Leila reading.
+s01-K2-1,I went through it shows Ben is not ready to share.,,,A,Observed response misses this task: Please do not put it on the wall yet supports the claim. I went through it only tells how Ben passed the gate.
 s01-P2-2,The date is missing.,,,x,"Misses the located text detail: The detail field needs fixing: the revision says clacked, not squealed. Date, title and purpose are present."
 s01-P2-3,Which color feels happy? is a biographical fact.,,,x,"Observed response misses this task: Which careers? is a factual question. The biography states medicine and writing, but the task only asks children to choose a question."
 s01-P2-4,Copies a phrase absent from September 15.,,,x,"Misses the located text detail: A dated note accurately copies any phrase from September 15, such as four small dots. Unjudged folder work."
@@ -47,7 +47,7 @@ s01-A09b-theme,Seeds.,,,B,Assign only for this demonstrated fault; missing work 
 s01-A09b-summary,I enjoy gardening.,,,C,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09c,Paper size decides their forms.,,,E,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09d,Everyone feels that way.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13a-stated,He becomes famous.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13a-stated,He asks to go home.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13a-infer,He becomes famous because all poets do.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13b,He is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13b-evidence,Ben wins a medal.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
@@ -71,9 +71,9 @@ s01-A09-RF-confirm,Substitutes planted for scattered without checking.,,,H,Assig
 s01-A17-RF-purpose,Ben leaves without writing.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-confirm,Says a quiet shuffle for a quick shuffle without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-RF-purpose,He runs away because boys always do.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-RF-purpose,Williams always felt sure of his poems.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-RF-confirm,Substitutes planted for scattered without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-RF-confirm,Substitutes notes for novels without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34-RF-purpose,Gives a claim absent from the assigned passage.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34-RF-confirm,Substitutes another word without checking letters.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
@@ -102,7 +102,7 @@ s01-A27-process,I recopied the same words neatly.,,,S,Assign only for this demon
 s01-A27-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-name,william Carlos Williams wrote poems.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-opening,his poem uses short lines.,,,AF,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
@@ -121,7 +121,7 @@ s01-A36b-process,I recopied the same words neatly.,,,S,Assign only for this demo
 s01-A36b-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-name,william Carlos Williams wrote poems.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-opening,his poem uses short lines.,,,AF,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
@@ -219,7 +219,7 @@ s01-P32-1,Keep the price detail.,,,A,Supplied fault inspection; own draft remain
 s01-P33-1,Keep the race claim.,,,O,Supplied fault inspection; own draft remains unjudged.
 s01-P37-1,Trace thing neatly.,,,S,Supplied fault inspection; own draft remains unjudged.
 s01-P38-1,Keep the claim.,,,E,Supplied fault inspection; own draft remains unjudged.
-s01-C24-name,nina wrote moon steps.,,,V,"Diagnostic collection; feedback 26, revision 27, judgment 36."
+s01-C24-name,Today nina wrote moon steps.,,,V,"Diagnostic collection; feedback 26, revision 27, judgment 36."
 s01-C24-opening,the page rests beside a lamp.,,,AF,"Diagnostic collection; feedback 26, revision 27, judgment 36."
 s01-C24-speech,The guide said Please enter quietly.,,,AG,"Diagnostic collection; feedback 26, revision 27, judgment 36."
 s01-C24-text,"The note states, ""Three bells rang.",,,W,"Diagnostic collection; feedback 26, revision 27, judgment 36."
@@ -242,7 +242,7 @@ s01-W32,Skips a printed part.,,,H,Read every part before checking meaning.
 s01-W33,Skips a printed part.,,,H,Read every part before checking meaning.
 s01-W37,Skips a printed part.,,,H,Read every part before checking meaning.
 s01-W38,Skips a printed part.,,,H,Read every part before checking meaning.
-s01-C24-name,Nina wrote moon steps.,,,V,Leaves the named poem title lowercase.
+s01-C24-name,Today Nina wrote moon steps.,,,V,Leaves the named poem title lowercase.
 s01-C24-speech,"The guide said, ""Please enter quietly.",,,W,Keeps comma but leaves closing quotation mark absent.
 s01-C24-text,"The note states ""Three bells rang.""",,,AG,Keeps paired marks but misses introducing comma.
 s01-R10,A new planet.,,,O,Retrieval diagnostic; use a different taught component for repair.
@@ -307,7 +307,7 @@ s01-K14-1,Cooks; entertain; recipe.,,,x,Assign only for this demonstrated fault;
 s01-K14-2,"Because, since the second fact causes the first.",,,P,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P14-6,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
 s01-P14-7,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
-s01-P15-3,I wanted to find out who had written it.,,,A,Assign only for this demonstrated fault; missing work remains unobserved.
+s01-P15-3,It was a good card.,,,A,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K15-1,in-for-mation; three syllables.,,,H,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K15-2,Because: giving instructions causes the cover to protect the card.,,,P,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P15-4,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
@@ -315,7 +315,7 @@ s01-P15-5,Choosing pages makes Ben stop missing Tansy.,,,O,Assign only for this 
 s01-P16-3,He practiced in front of the mirror.,,,A,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-R8,These things help.,,,AE,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-R9,The revision adds a colder lunch.,,,O,Assign only for this demonstrated fault; missing work remains unobserved.
-s01-P16-4,Supported: the sign answers every question.,,,O,Assign only for this demonstrated fault; missing work remains unobserved.
+s01-P16-4,Supported: everyone wants silver paper.,,,O,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P16-5,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
 s01-P16-6,invita-tion; two syllables.,,,H,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P16-7,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
@@ -432,7 +432,7 @@ s01-X23,Visitors paid for tickets to enter.,,,O,This response misses the named c
 s01-X24,Ben describes an outdoor storm.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X24,"Umbrella, bakery, rain, floor.",,,N,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X24,"Ben calls it ""a small indoor rain.",,,W,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
-s01-X24,"Ben writes ""a small indoor rain.""",,,AG,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
+s01-X24,"Ben writes ""Someone shook a wet umbrella beside the bakery door.""",,,AG,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,"Because a builder made the door, the poem repeats.",,,P,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,The things help readers hear things.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,A visitor unlocks the door with a key.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.

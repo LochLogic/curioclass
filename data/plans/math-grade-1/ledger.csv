@@ -128,10 +128,10 @@ math-grade-1,u01-1,,case,"Day 1 hook: four squares covered, three more beside th
 math-grade-1,u01-1,,case,"Day 1 retrieval strip: 5 to 8, one more than 3, five squares, 2 + 2, 4 - 1",Retrieval of kindergarten skills on paper; misses go to the day 2 group.,planned,
 math-grade-1,u01-1,,case,"Puppet counts 6 + 2, 10 - 2, 4 + 4 and 6 - 2 counted up","Invented for practice: A days 3 and 4, C and B day 5; wrong beside right.",planned,
 math-grade-1,u01-1,,case,E1 five counters and four added,"Reserved exit, day 1; key 9.",planned,
-math-grade-1,u01-1,,case,E2 two dots and five dots,"Reserved exit, day 2; key 2 + 5, total 7.",planned,
-math-grade-1,u01-1,,case,E3 covered 7 + 2,"Reserved exit, day 3; key 9.",planned,
+math-grade-1,u01-1,,case,E2 four dots and five dots,"Reserved exit, day 2; key 4 + 5, total 9.",planned,
+math-grade-1,u01-1,,case,E3 covered 8 + 1,"Reserved exit, day 3; key 9.",planned,
 math-grade-1,u01-1,,case,"E4 nine dots, two crossed out","Reserved exit, day 4; key 7.",planned,
-math-grade-1,u01-1,,case,E5 cards 5 + 3 and 8 - 1 with count-on and count-back piles,"Reserved exit, day 5; key count on, count back, 8.",planned,
+math-grade-1,u01-1,,case,"E5 8 - 1 and 5 + 5, choose count on or count back","Reserved exit, day 5; keys 7 and 10, each with the chosen count marked.",planned,
 math-grade-1,u01-1,,case,E6 6 + 3 and 7 - 2,"Reserved exit, day 6; key 9 and 5.",planned,
 math-grade-1,u01-2,,term,sort,review of kindergarten unit 2 (sort); planned only,planned,no
 math-grade-1,u01-2,,term,rule,review of kindergarten u02-7 day 41 (rule),planned,no
@@ -146,9 +146,9 @@ math-grade-1,u01-2,,model,Matching pairs: the extras are how many more,First use
 math-grade-1,u01-2,,routine,Gather choices with anonymous slips,"First taught day 9: two groups of 15, one slip a child at 20 seconds, optional and anonymous; pretend slips fill and are said to be invented.",planned,
 math-grade-1,u01-2,,case,"Day 7 spoons 4, cloth squares 3, paper strips 2, sorted two ways",Invented for practice; worked example.,planned,
 math-grade-1,u01-2,,case,"Puppet sorts: square in two columns, unlabeled columns, five slips four marks, red 8 blue 5 as 8 more","Invented for practice: D and G day 8, E day 9, F day 10.",planned,
-math-grade-1,u01-2,,case,"Day 10 two-group cards: 9 and 1, 7 and 3, 8 and 1, 3 and 3, 6 and 4, 4 and 2, 8 and 2, 7 and 1","Practice deck, total and how many more; reserved out of exits.",planned,
-math-grade-1,u01-2,,case,E7 six striped and plain shapes,"Reserved exit, day 7; key 3, 1, 2 or 3 and 3.",planned,
-math-grade-1,u01-2,,case,"E8 four triangles, three circles, one square","Reserved exit, day 8; key 4, 3, 1 labeled.",planned,
+math-grade-1,u01-2,,case,"Day 10 two-group cards: 9 and 1, 7 and 3, 6 and 2, 3 and 3, 6 and 4, 4 and 2, 8 and 2, 7 and 1","Practice deck, total and how many more; reserved out of exits.",planned,
+math-grade-1,u01-2,,case,"E7 three hexagons, one crescent, two ovals, some striped","Reserved exit, day 7; key 3, 1, 2 or 3 and 3.",planned,
+math-grade-1,u01-2,,case,"E8 four diamonds, three arches, one cross","Reserved exit, day 8; key 4, 3, 1 labeled.",planned,
 math-grade-1,u01-2,,case,"E9 drum, bell, drum","Reserved exit, day 9; key drums 2, bells 1.",planned,
 math-grade-1,u01-2,,case,E10 paper boats 3 and paper planes 6,"Reserved exit, day 10; key 9 and 3.",planned,
 math-grade-1,u01-3,,term,tally,First taught day 11: one mark for one response; the fifth mark crosses four to make a bundle of five.,planned,yes
@@ -161,7 +161,7 @@ math-grade-1,u01-3,,model,Count on across ten from a tally total,"First taught d
 math-grade-1,u01-3,,case,"Imagined pets: rabbits 5, hamsters 3, birds 1",Invented for practice; worked example days 11 and 13.,planned,
 math-grade-1,u01-3,,case,"Claim cards on puppies 3, kittens 4, frogs 3","Practice, day 11; returns day 14.",planned,
 math-grade-1,u01-3,,case,"Day 12 teen displays: tag 9, jump rope 6, ball 2; hats 8, 4, 2; blocks 9, beads 5, puzzles 1; 14 - 9",Invented for practice; worked example and pair practice.,planned,
-math-grade-1,u01-3,,case,"Puppet counts: rabbits 5, 3, 1 as 3 altogether; 15 - 11 as 15; rug 9 beanbag 4 as 9 more","Invented for practice: H day 11, A and B day 12, F day 13.",planned,
+math-grade-1,u01-3,,case,"Puppet counts: rabbits 5, 3, 1 as 3 altogether; 18 - 13 as 18; rug 9 beanbag 4 as 9 more","Invented for practice: H day 11, A and B day 12, F day 13.",planned,
 math-grade-1,u01-3,,case,"E11 turtles 2, fish 5, snails 1 claims","Reserved exit, day 11; key 8, 3, three fish circled.",planned,
 math-grade-1,u01-3,,case,"E12 stars 7, moons 5, suns 1","Reserved exit, day 12; key 7, 5, 1 and 13.",planned,
 math-grade-1,u01-3,,case,"E13 hopping 7, drawing 6, building 5","Reserved exit, day 13; key 1, 2 or 1 by the question asked.",planned,
@@ -172,7 +172,7 @@ math-grade-1,u01-4,,case,"Day 14 fact cards: 9 + 3, 10 + 4, 15 + 3, 8 + 5, 14 + 
 math-grade-1,u01-4,,case,C1 counting card 11 + 3 and 16 - 12,"Reserved unit check, heard days 14 and 15; key 14 and 4 steps.",planned,
 math-grade-1,u01-4,,case,D1 imaginary-animal survey,"Reserved unit check, day 15, revised and scored day 16; key counts match the raw list, total 15.",planned,
 math-grade-1,u01-4,,case,"D2 cloud creatures: kites 6, puffs 2, spirals 3","Reserved unit check, day 16; key 11, 6, 2, 3, 4 more, 3 fewer.",planned,
-math-grade-1,u01-4,,case,"E14 strips 5, circles 2, triangles 1","Reserved exit, day 14; key 8 and 3.",planned,
+math-grade-1,u01-4,,case,"E14 flags 5, hooks 2, zigzags 1","Reserved exit, day 14; key 8 and 3.",planned,
 math-grade-1,u01-4,,case,"E15 winged 8, finned 3, furry 1 slips","Reserved exit, day 15; key 8, 3, 1 labeled, 12 and 5.",planned,
 math-grade-1,u02-1,,term,expression,review of math-kindergarten u04-4 day 78 [expression]; Numbers and a sign naming a quantity. Day 17 connects it to the pictured action.,planned,no
 math-grade-1,u02-1,,term,plus,review of math-kindergarten u04-4 day 78 [plus]; Put together. Day 17 attaches it after the acted join.,planned,no

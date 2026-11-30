@@ -81,7 +81,7 @@ Look for: Chooses F for statewide coverage.; Names a supported omission; this is
 
 A visitor can use the maps to find natural and political places. C's legend shows that the Mackenzie River is a river, so C helps the visitor find a natural place. D's legend shows that Manitoba is a province, so D helps the visitor find a political place. The maps cannot show which languages people speak there.
 
-Look for: Score the claim about the visitor's use, the reasoning and the limit here.; Score distinct source-linked evidence in A4b from the same response, without double counting.
+Look for: Score only the claim about the visitor's use and the limit here.; Score the details and how they support the claim in A4b.
 
 ## s01-A4b
 
@@ -91,9 +91,9 @@ Look for: Names C and D with a different relevant detail from each, and links bo
 
 ## s01-A4c
 
-A landform researcher asks, 'Where is the Chihuahuan Desert?' Map C's dots show where it is. The researcher needs the answer to compare deserts. Accept another supported reader, question, map and benefit.
+A landform researcher asks, 'Where is the Chihuahuan Desert?' The researcher needs the answer to compare deserts. Accept another supported reader, question and benefit.
 
-Look for: States a different reader and question, not the visitor's.; Names a needed map and its relevant detail.; Explains why the answer matters to that reader; no personal disclosure.
+Look for: States a different reader and question, not the visitor's.; The question can be answered with Map C or D. The student does not have to name the map or answer the question.; Explains why the answer matters to that reader; no personal disclosure.
 
 ## s01-A2a-outline
 
@@ -109,9 +109,9 @@ Look for: Explains county within this example state; does not imply every countr
 
 ## s01-A2b-province
 
-Manitoba is a province. It is a division within Canada, not a country. D's gray province area lies inside Canada's country boundary.
+Manitoba is a province, not a country. Map D shows inset a in gray, which means province. Dot a is inside Canada.
 
-Look for: Applies the province term to the mapped Manitoba division within Canada, rather than copying a definition. Accept equivalent supported wording.
+Look for: Says Manitoba is a province and gives one Map D reason: gray means province, or dot a is inside Canada. Either reason is enough. Accept equivalent supported wording.
 
 ## s01-A2c-read
 
@@ -121,6 +121,6 @@ Look for: Reads latitude first, then longitude, including both directions.
 
 ## s01-A4c-interpretation
 
-A visitor uses the maps to find natural and political places. Another reader uses Map C to compare deserts. These are two good uses of the maps.
+A visitor uses the maps to find natural and political places. Another reader uses Map C to find a desert. These are two good uses of the maps.
 
 Look for: Identify distinct reasonable uses in A4a and A4c.; Score this comparison once, without awarding the importance criterion again.

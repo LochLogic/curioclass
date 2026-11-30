@@ -39,7 +39,7 @@ Circle the fish that have no turtle to match.
 
 Answer: 3 fish circled after two matches.
 
-Reveal only during exit, in the student-page Exit box. Three unmatched fish, not all five.
+Use the student-page Exit box during the exit only. Keep it covered until every child has finished X11b and turned the half slip face down, because it shows how to find the X11b answer. Children do not go back to X11b. Three unmatched fish, not all five.
 
 Shown: Two unique matches and three fish circled | Not yet seen: All five fish circled, error F
 

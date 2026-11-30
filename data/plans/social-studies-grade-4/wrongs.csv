@@ -171,13 +171,12 @@ s01-A3b,Every view shows the same information.,,,D,"Accept equivalent supported 
 s01-A3b,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-A3c,F shows every local street.,,,D,Accept equivalent supported wording. Chooses F for statewide planning and names a supported missing detail; it is not a driving-directions map.
 s01-A3c,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-A4a,Maps show everything about every resident.,,,N,"Accept equivalent supported wording. Score claim, reasoning and supported limit once here, under D3.4."
+s01-A4a,Maps show everything about every resident.,,,N,"Accept equivalent supported wording. Score only the claim and the limit here, under D3.4."
 s01-A4a,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-A4a,The maps are useful; no mapped evidence.,,,H,The claim has no evidence link.
 s01-A4a,No label means nobody lives there.,,,K,An omission does not establish absence of residents.
 s01-A4b,Two titles without a relevant detail from each.,,,I,Accept equivalent supported wording. Score source-linked evidence and the two links only. Do not award the claim twice.
 s01-A4b,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-A4c,Only my question matters.,,,M,"Look for why the answer matters to another reader, with a supported question and needed map. Do not score naming a reader alone as the full importance explanation."
+s01-A4c,Only my question matters.,,,M,Look for a question C or D can answer and why its answer matters to another reader. Do not score naming a reader alone as the full importance explanation.
 s01-A4c,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-A4c,Only one map use is possible.,,,J,A different supported question and reader are possible.
 s01-P16-1,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
@@ -1517,3 +1516,4 @@ s07-P151-E,Nothing connects the ice damage to deliveries.,,,E,The first sentence
 s07-P151-E,No words show people moving.,,,N,The record says the crews temporarily moved to Birch Town.
 s07-X152b,Residents must wait because government does everything.,,,O,Residents can also take part.
 s07-X155b,Choose because our favorite format is enough evidence.,,,H,A favorite format does not show what readers can use.
+s01-A4b,The maps are useful; no mapped evidence.,,,H,The claim has no evidence link.

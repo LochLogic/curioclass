@@ -29,7 +29,8 @@ hash) and writes reveal.md. close refuses a changed answers file and works the r
 - every other item, less --bad, is marked read in data/plans/<course>/item-reads.csv with a hash of its task, its key
   and each page and sheet it uses (pictures linked from them too). A change to another item's stem on the same
   page does not count against it; any other change to the page does.
-- the unit passes when every exit, readiness and end item is marked at its present text and nothing is open.
+- the unit passes when every exit, readiness, end and Exit box item is marked at its present text and nothing is
+  open. An Exit box item is a judged exit item stored as practice (see is_check).
 
 data/plans/reads.csv holds one row per unit per read, appended, never rewritten; the latest row of a unit counts.
 `record` adds a row for a read done before this script (no item marks), or for a plan read. A unit with item marks
@@ -58,6 +59,7 @@ import safe_write  # noqa: E402
 
 ROOT = Path(os.environ['KEYREAD_ROOT']) if os.environ.get('KEYREAD_ROOT') else Path(__file__).resolve().parent.parent
 CHECKS = ('exit', 'readiness', 'end')
+EXIT_BOX = re.compile(r'[^-]+-[XE]\d')        # an exit item's id (social studies 3 uses E)
 SHOWN = ('item_id', 'day', 'check', 'stem', 'figure', 'path', 'text_id', 'text_ref')      # the allow list
 TASK = ('stem', 'figure', 'path', 'text_id', 'text_ref')
 KEY = ('answer', 'compute', 'value', 'steps', 'samples')
@@ -110,11 +112,19 @@ def unit_name(u):
     return u if not u.isdigit() else str(int(u))
 
 
+def is_check(r):
+    """An exit, readiness or end item, or an Exit box item: judged on paper at the exit, but stored as practice
+    (check practice, judged teacher, no path, an exit id) so that lesson.py leaves it off the half slip."""
+    return r.get('check') in CHECKS or (
+        r.get('check') == 'practice' and r.get('judged') == 'teacher' and not (r.get('path') or '').strip()
+        and bool(EXIT_BOX.match(r.get('item_id') or '')))
+
+
 def unit_items(course, unit):
     """The unit's check items, and any course check item (stretch C) given on one of the unit's days."""
     unit = unit_name(unit)
     days = {r['day'] for r in read_csv(plans(course) / 'days.csv') if (r.get('unit') or '').split('.')[0] == unit}
-    return [r for r in read_csv(plans(course) / 'items.csv') if r.get('check') in CHECKS
+    return [r for r in read_csv(plans(course) / 'items.csv') if is_check(r)
             and (r.get('stretch') == unit or (r.get('stretch') == 'C' and r.get('day') in days))]
 
 
@@ -636,6 +646,10 @@ def self_test():
         for i in range(1, 6):
             (ROOT / 'docs/reviews' / c / ('r%d.md' % i)).write_text('x', encoding='utf-8')
         long = 'the river is north of the little town'
+        box = dict(item_id='s01-X11c', check='practice', judged='teacher', path='')
+        if not is_check(box) or any(is_check(dict(box, **x)) for x in (
+                dict(item_id='s01-P11'), dict(path='spoken'), dict(judged=''), dict(check='example'))):
+            sys.exit('self-test: Exit box items')
         base = dict(stretch='1', unit='1.1', day='1', check='exit', figure='', path='', part='PARTLEAK', compute='1+1',
                     steps='STEPLEAK', samples='SAMPLELEAK', source='SOURCELEAK', practice='PRACTICELEAK')
         rows = [dict(base, item_id='X1', stem='Where is the river on the map?', answer=long),

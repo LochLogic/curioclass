@@ -1,7 +1,6 @@
 item_id,task,key,run,date,pages
-s01-A1,8174bdcce10071c1,d3a9239d19b1593d,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-4/assessment.md=44250f3dd772631c; courses/science-grade-4/u01-4/d014.md=909d1bc7cfd7d3ca
-s01-A2,aaf2c6165805de8a,f0c776b630219538,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-4/assessment.md=44250f3dd772631c; courses/science-grade-4/u01-4/d014.md=909d1bc7cfd7d3ca
-s01-A2b,ce06bdfd8ceadac2,28bba84ecdf758e0,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-3/warming-card.md=6cb9b46554897928; courses/science-grade-4/u01-4/assessment.md=44250f3dd772631c; courses/science-grade-4/u01-4/d014.md=909d1bc7cfd7d3ca
+s01-A1,8174bdcce10071c1,d3a9239d19b1593d,science-grade-4-u01-20261130-3,2026-11-30,courses/science-grade-4/u01-4/d014.md=909d1bc7cfd7d3ca
+s01-A3,0e7e429e8ff63fae,2cb10abf236c44d0,science-grade-4-u01-20261130-3,2026-11-30,courses/science-grade-4/u01-4/d014.md=909d1bc7cfd7d3ca; courses/science-grade-4/u01-4/d015.md=e88565c9399a1b6b
 s01-X1,c4599bd07c187879,a65d21b32cb502ad,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-1/exit-001.md=9e6a1ba1cf461de1
 s01-X10,2f13270eed07f9c3,51e3e5a790c9d459,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-3/d010.md=c347b1b1b747f25d; courses/science-grade-4/u01-3/exit-010.md=0df4b810827a7688; courses/science-grade-4/u01-3/warming-card.md=6cb9b46554897928
 s01-X11,aff4a8bc58c57fef,ff24afd13232e7a8,science-grade-4-u01-20261130-2,2026-11-30,courses/science-grade-4/u01-4/exit-011.md=3772e22c144db5cc
@@ -13,4 +12,5 @@ s01-X4,fe2f4f0ac3f857c7,cfeef6f635c0174a,science-grade-4-u01-20261130-1,2026-11-
 s01-X5,f451d46f73b886d4,1d4c2b48457b286f,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-2/exit-005.md=f2982b8ceb6d4ef2
 s01-X6,7c4589eda203e75d,9d53f441bb3d17a9,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-2/exit-006.md=85d5ddad67cb3485
 s01-X7,11d821bf207c66ad,e93bedcda8886711,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-3/exit-007.md=fc33f8d77173c896
+s01-X8,8cfeeab6ebeb014a,822b0f4752298cc6,science-grade-4-u01-20261130-3,2026-11-30,courses/science-grade-4/u01-3/exit-008.md=a6041be18aaa66f8
 s01-X9,831e5d685df97c95,8a0a0d4cd6994481,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-3/exit-009.md=35ce2663d54195e6
