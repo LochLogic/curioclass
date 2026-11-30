@@ -35,7 +35,7 @@ First five minutes: join intake with a separate internal digestion card.
 Next five: join one familiar reproductive structure with its supplied job.
 
 Teacher: groups run simultaneously for ten minutes. Lead the largest-need group throughout.
-During twenty-minute revision, verify other three groups for five minutes each, then unresolved papers for five.
+During fifteen-minute revision, verify other three groups for four minutes each, then unresolved papers for three.
 Keep original answers and marks. Assign one fresh routed item after revision.
 Review all thirty fresh papers during Handoff; return them with private feedback that day.
 Additional letters use the exact contrast above during revision. No thirty-child speaking round.

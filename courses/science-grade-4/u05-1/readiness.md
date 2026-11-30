@@ -10,12 +10,12 @@ check: readiness
 
 # Unit 5 readiness check
 
-Teacher use, day 76, last ten minutes: six answering, four collecting and sorting.
+Teacher use, day 76, last ten minutes: three for the map, three for the paper model, four collecting and sorting.
 Use existing C-R76-water and its original day 76 map, not a second diagnostic.
 The key was solved independently: crosshatched Ice field A is solid water;
 Ocean B and Lake C have wave marks for liquid water. Land D is not water.
-Keep answers out of student print. Return on day 78: five minutes states, five locations/keys.
-Teach missing ideas as new; no pass presumed. Land-water modeling is separate retrieval.
+Keep answers out of student print. Return on day 78: five minutes for a water gap, five for a model gap. Keep the two records separate.
+Teach missing ideas as new; no pass presumed. Check C-R76-model after class: raised land, lower water and a connected stream.
 
 ## Student
 
@@ -33,3 +33,7 @@ B is ocean. C is a lake within land D. A is an ice field.
 ## Items
 
 [[C-R76-water]]
+
+Outline, invented for practice: hill, then stream, then lake. Use dry paper.
+
+[[C-R76-model]]

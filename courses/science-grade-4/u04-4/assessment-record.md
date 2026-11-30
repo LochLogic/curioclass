@@ -12,7 +12,7 @@ Teacher only. One scale on this record: 2 complete evidence link, 1 relevant but
 
 Day 71 components: M measurements, T transport observation, R repeated comparison, C control and limit, I freezing control, W wind process, O animal evidence, P rain and plant life. Eight components, sixteen possible points.
 
-Day 72 components: L layer order, E environment order, N near/far match, D deformation order, V later cutting, U simultaneous-account rejection and limit. Six components, twelve possible points. Total twenty-eight. Missing firsthand evidence stays blank even when a supplied record was interpreted correctly.
+Day 72 components: L layer order, E environment order, N near/far match, D deformation order, V later cutting, U simultaneous-account rejection, one point each for layers before deformation and the cut crossing displaced layers. Six components, twelve possible points. Total twenty-eight. Missing firsthand evidence stays blank even when a supplied record was interpreted correctly.
 
 Component: ____ Day: ____
 

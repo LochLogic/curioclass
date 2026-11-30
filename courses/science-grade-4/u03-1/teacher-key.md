@@ -12,7 +12,7 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 ## s03-X42
 
-Show local spot motion at two moments and a separate onward pattern arrow. A question label names a testable uncertainty, such as whether larger hand motion changes local spot movement. Accept tentative mechanisms; do not score initial accuracy.
+Show local spot motion at two moments and a separate onward pattern arrow. Accept tentative mechanisms; do not score initial accuracy.
 
 Diagnostic letters: A.
 

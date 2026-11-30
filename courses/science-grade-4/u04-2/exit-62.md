@@ -16,7 +16,7 @@ Teacher: open only on day 62. Half-sheet exit, five minutes. Read neutrally; acc
 
 [[s04-X62-graph]]
 
-![Blank graph grid](blank-graph.svg)
+![Bar graph of sediment distance in centimeters, with three low-flow trials and three high-flow trials](exit-graph-62.svg)
 
 ________________________________________________________________
 

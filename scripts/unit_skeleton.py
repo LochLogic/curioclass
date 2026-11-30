@@ -4,6 +4,8 @@ filled, every judgement field marked.
     python -X utf8 scripts/unit_skeleton.py <course> [<unit>] [--force] [--out DIR] [--data-dir DIR]
     python -X utf8 scripts/unit_skeleton.py --list [<subject>]   courses and unit counts; subject is social-studies,
                                                                   math, ela or science (default: all, social studies first)
+    python -X utf8 scripts/unit_skeleton.py --day-lists <course>  rewrite only the Day list table in each written unit
+                                                                  plan from days.csv (run it after days.csv changes)
 
 One shared core builds every skeleton; a small adapter per subject (the `if subj ==` blocks in build(), the SUBJECT
 table below) adds what that subject's unit plan needs mechanically. Social studies output is frozen: its lines come
@@ -2160,6 +2162,50 @@ def build(course, unit):
     return '\n'.join(W)
 
 
+DAYHEAD = '## Day list (from days.csv, do not edit)'
+
+
+def swap_day_list(plan, built):
+    """plan with the rows of its one Day list table replaced by those of built; every other line is kept."""
+    def span(text):
+        lines = text.split('\n')
+        at = [i for i, ln in enumerate(lines) if ln.strip() == DAYHEAD]
+        if len(at) != 1:
+            raise DataError('%d Day lists, not 1' % len(at))
+        a = at[0] + 1
+        while a < len(lines) and not lines[a].strip():
+            a += 1
+        b = a
+        while b < len(lines) and lines[b].startswith('|'):
+            b += 1
+        if b - a < 3:
+            raise DataError('no table under the Day list heading')
+        return lines, a, b
+    lines, a, b = span(plan)
+    new, c, d = span(built)
+    return '\n'.join(lines[:a] + new[c:d] + lines[b:])
+
+
+def refresh_day_lists(course):
+    """Rewrite the Day list table of each written unit plan from days.csv. Nothing else in the plan changes."""
+    for u in unit_numbers(course):
+        p = DOCS / course / ('s%02d.md' % u)
+        if not p.exists():
+            continue
+        raw = p.read_bytes().decode('utf-8')
+        plan = raw.replace('\r\n', '\n')
+        try:
+            text = swap_day_list(plan, build(course, u))
+        except DataError as e:
+            print('%s: left as it is (%s)' % (p.name, e))
+            continue
+        n = sum(x != y for x, y in zip(plan.split('\n'), text.split('\n')))
+        if text != plan:
+            p.write_bytes((text.replace('\n', '\r\n') if '\r\n' in raw else text).encode('utf-8'))
+        print('%s: %s' % (p.name, 'Day list refreshed, %d line(s) changed' % n if text != plan else 'already current'))
+    return 0
+
+
 def self_test():
     """Checks of the computed lines on small made-up data in a temporary --data-dir (real course ids, so frames.csv
     gives grades; nothing under data/ or docs/ is written). Prints each check and returns 0 when all pass."""
@@ -2177,6 +2223,12 @@ def self_test():
             check(name, False)
         except DataError as e:
             check(name, all(x in str(e) for x in want))
+
+    tbl = DAYHEAD + '\n\n| Day |\n|---|\n| %s |\n'
+    check('day list: only the table changes', swap_day_list('# P\n' + tbl % 'old' + '\n## U3\n| keep |\n', 'x\n' + tbl % 'new')
+          == '# P\n' + tbl % 'new' + '\n## U3\n| keep |\n')
+    stops('day list: two lists are refused', lambda: swap_day_list(tbl % 'a' + tbl % 'b', tbl % 'c'), '2 Day lists')
+    stops('day list: no table is refused', lambda: swap_day_list(DAYHEAD + '\n\ntext\n', tbl % 'c'), 'no table')
 
     head = 'day,stretch,unit,kind,goal,skills,codes,assess,note\n'
     saved = DATA_DIR, SUBJ
@@ -2356,6 +2408,11 @@ def main(a):
     a = [x for x in a if x != '--force']
     if a[:1] == ['--self-test']:
         return self_test()
+    if a[:1] == ['--day-lists'] and len(a) == 2:
+        if subject_of(a[1]) is None:
+            raise SystemExit('not a course in data/plans/frames.csv: %s' % a[1])
+        set_subject(subject_of(a[1]))
+        return refresh_day_lists(a[1])
     if a[:1] == ['--list'] and len(a) <= 2:
         subj = a[1] if len(a) == 2 else None
         if subj and subj not in SUBJECTS:

@@ -43,11 +43,11 @@ Shape: s04-X57-question: Pose one testable question about the blockage explanati
 
 Shape: s04-X58: Interpret linked before-and-after evidence for both breaking and carrying.
 
-Shape: s04-X59-plan: Repair a confounded plan with an operational measurement.
+Shape: s04-X59-plan: Repair one confounded tray plan.
 
 Shape: s04-X59-start: Diagnose a missing baseline in another investigation.
 
-Shape: s04-X60-record: Reconstruct a complete evidence record when repeats conflict.
+Shape: s04-X60-record: Draw one qualified conclusion from a supplied conflicting record.
 
-Shape: s04-X60-cause: Evaluate consistency from contradictory repeated records.
+Shape: s04-X60-cause: Plan one more controlled trial after conflicting records.
 

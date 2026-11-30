@@ -16,7 +16,7 @@ Use the separately supplied reserved observation card.
 
 Frames run in time order from top to bottom.
 
-Invented for practice. Use these three rope frames. Draw a two-moment model with a question label about unexplained motion.
+Invented for practice. Use these three rope frames. Draw an initial two-moment model of the motion.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

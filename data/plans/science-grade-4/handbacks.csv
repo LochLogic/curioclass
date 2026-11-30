@@ -26,7 +26,7 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s01-X10,Return and repair,5,D,Return all with next step; more than ten misses triggers shared repair.
 10,11,s01-X10,Return and repair,5,E,Return all with next step; more than ten misses triggers shared repair.
 10,11,s01-Ps10,Return and repair,0,,Return record feedback with ticket; retain in folder. Continue heard roster with previously unheard children.
-11,12,s01-X11,Return and repair,5,F,Return feedback; retain the original in the folder.
+11,12,s01-X11,Return and repair,5,F,Error F shows only in the day 11 question notes (s01-Pn11); the one-ask exit prediction never shows it. Return feedback; retain the original in the folder.
 11,12,s01-X11,Return and repair,5,A,Return feedback; retain the original in the folder.
 11,12,s01-X11,Return and repair,5,C,Return feedback; retain the original in the folder.
 11,12,s01-Po11 s01-Pn11,Return and repair,0,,Return feedback; retain the original in the folder.
@@ -210,15 +210,10 @@ from_day,to_day,what,where,minutes,error,note
 52,53,s03-P52-return,Return,0,,Written component feedback to everyone; no additional repair minutes.
 53,54,s03-P53-return,Return,0,,Written component feedback to everyone; no additional repair minutes.
 54,55,s03-P54-return,Collection,0,,Written component feedback to everyone; no additional repair minutes.
-57,58,s04-X57-model s04-X57-question,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 58,59,s04-X58,response,0,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-59,60,s04-X59-plan s04-X59-start,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-60,61,s04-X60-record s04-X60-cause,Compare controls,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 61,62,s04-X61,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-62,63,s04-X62-graph s04-X62-claim s04-XB62-process,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 63,64,s04-X63,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 64,65,s04-XB64-ice s04-XB64-wind s04-XB64-root s04-XB64-burrow s04-X64,Explain,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-65,66,s04-X65-distance s04-X65-cause s04-XB65-roots,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 66,67,s04-X66-model s04-X66-question,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 67,68,s04-X67,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 68,69,s04-X68,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
@@ -246,7 +241,7 @@ from_day,to_day,what,where,minutes,error,note
 74,76,C-E74-band C-E74-float C-E74-create C-E74-compare C-E74-test C-E74-encode C-E74-decode C-E74-voice C-E74-question C-E74-predict,Revision,6,,Written component feedback read in Return feedback; revised evidence uses existing categories. No practical or portfolio rescore.
 75,76,C-E75-plan C-E75-measure C-E75-ice C-E75-move C-E75-life C-E75-history C-E75-match,Revision,7,,Written component feedback read in Return feedback; revised evidence uses existing categories. No practical or portfolio rescore.
 76,77,C-P76-wave C-P76-code C-P76-land C-P76-history C-P76-revise C-P76-fresh C-E76-record,opening,0,,Written formative return only; papers stay in folders. No repair minutes added to hook.
-76,78,C-R76-water,Water-location response,10,,"Five minutes state matching, five locations/key. Teach missing ideas as new; lower skill rows planned only. Land-water model is separate retrieval."
+76,78,C-R76-water,Water-location response,10,,"Ten minutes shared with C-R76-model: a water gap gets five minutes on states and locations, a model gap five on paper construction. Teach missing ideas as new; lower skill rows planned only."
 81,82,s05-X81,Return,5,B,Return all tickets privately; two five-minute moves maximum per child. Other gaps confer during work.
 81,82,s05-X81,Return,5,C,Return all tickets privately; two five-minute moves maximum per child. Other gaps confer during work.
 90,91,s05-X90,Return,5,D,Return all tickets privately; two five-minute moves maximum per child. Other gaps confer during work.
@@ -294,9 +289,7 @@ from_day,to_day,what,where,minutes,error,note
 89,90,s05-X89-time; s05-X89-gap,Return,5,I,Return all tickets privately; two five-minute moves maximum per child. Other gaps confer during work.
 91,93,s05-X91-map; s05-X91-design,Read,0,,Private diagnostic note with assessment feedback; no day 92 repair.
 88,90,s05-P88-compare s05-P88-improve,Portfolio,15,,"Written feedback after day 88, two minutes per child; second-color revision, no score."
-92,93,s05-E1-table; s05-E1-account,Read,0,,Private return in five-minute Read feedback; then Targeted repair 10 and Revision 15. Retain first score.
 90,91,s05-X89-time; s05-X89-gap unresolved I,Return,0,I,"Use the same second five-minute move already reserved for unresolved F. Choose F or I per child, never add a third move."
-92,93,s05-E2,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
 92,93,s05-E3-portfolio,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
 77,78,s05-P77-1 s05-P77-2 s05-P77-3 s05-P77-4,Water-location response,0,,"Return student written task with feedback, no extra repair minutes. For point-only practice, feedback is immediate; preserve the paper record. Conditional V rows apply only if used."
 78,79,s05-P78-1 s05-P78-2 s05-P78-3 s05-P78-4 s05-P78-5,Return,0,,"Return student written task with feedback, no extra repair minutes. For point-only practice, feedback is immediate; preserve the paper record. Conditional V rows apply only if used."
@@ -377,7 +370,6 @@ from_day,to_day,what,where,minutes,error,note
 113,114,s06-P113 s06-P113-roots s06-P113-inside s06-P113-question,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
 93,96,s05-R93a s05-R93b follow-up,Return,5,D,"Receiving/response recheck after seeing repair, not new readiness."
 115,117,s06-E1-model s06-E1-predict s06-E1-test s06-E2-model s06-E2-predict s06-E2-test,Return,2,,"Hold all feedback until 117, none on 116."
-116,117,s06-E3 s06-E4,Return,3,,Both assessment days share five-minute feedback; retain original marks.
 104,105,s06-X104  s06-P104-repair s06-P104-memory s06-P104-cycle s06-P104-jobs s06-P104-label,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
 105,106,s06-P105-repair s06-P105-reason s06-P105-evidence s06-P105-limit,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
 106,107,s06-P106-inside s06-P106-roots s06-P106-reason s06-P106-say,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
@@ -418,3 +410,12 @@ from_day,to_day,what,where,minutes,error,note
 39,41,C-E39-generator,Return feedback,0,,"Included in the two-minute day 39 packet return; independent generator ask, no extra return time."
 41,42,C-P41-origin,opening,0,,"Return any completed origin repair with the other day 41 papers and a written note, informational only."
 48,49,s03-P48-fallback,Return,0,,"Only if fallback R was used: written component note, separate from actual receiver records; no additional repair minutes."
+57,58,s04-X57-model s04-X57-question,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+59,60,s04-X59-plan s04-X59-start,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+60,61,s04-X60-record s04-X60-cause,Compare controls,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+62,63,s04-X62-graph s04-X62-claim s04-XB62-process,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+65,66,s04-X65-distance s04-X65-cause s04-XB65-roots,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+92,93,s05-E1-table; s05-E1-account; s05-E1-exception; s05-E1-limit,Read,0,,Private return in five-minute Read feedback; then Targeted repair 10 and Revision 15. Retain first score.
+92,93,s05-E2; s05-E2-compare; s05-E2-recommend; s05-E2-coverage; s05-E2-improve; s05-E2-risk,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
+76,78,C-R76-model,Water-location response,0,,"Inside the same ten minutes as C-R76-water: five minutes building raised land, lower water and a connected stream. Gap kept separate."
+116,117,s06-E3 s06-E3-limit s06-E4 s06-E4-limit,Return,3,,Both assessment days share five-minute feedback; retain original marks.

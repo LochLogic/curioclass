@@ -41,7 +41,7 @@ Shape: s04-X67: Produce a three-stage history model with an unknown middle inter
 
 Shape: s04-X68: Evaluate a rule across an overturned fold and upright displacement.
 
-Shape: s04-X69: Compare competing histories with a cross-cutting channel and timing limit.
+Shape: s04-X69: Make one bounded relative-history claim from a crossing-channel record.
 
 Shape: s04-X70: Compare fixed-position and continued-cutting claims from abandoned-channel evidence.
 

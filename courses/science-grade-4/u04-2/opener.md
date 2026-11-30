@@ -41,9 +41,9 @@ Only two active handlers touch wet apparatus; others observe and record from dry
 
 Shape: s04-X61: Compare positive weathering evidence with missing evidence in another record.
 
-Shape: s04-X62-graph: Construct a six-result graph exposing overlapping conditions.
+Shape: s04-X62-graph: Judge one always claim from a supplied six-bar graph.
 
-Shape: s04-X62-claim: Refute always with a counterexample in overlapping results.
+Shape: s04-X62-claim: Record paired readings from one supplied graph.
 
 Shape: s04-XB62-process: Identify a measured process; student-page Exit box.
 
@@ -59,13 +59,13 @@ Shape: s04-XB64-burrow: Classify one separate process record; student-page Exit 
 
 Shape: s04-X64: Design a two-outcome rainfall comparison.
 
-Shape: s04-X65-distance: Read nonzero starts to obtain two distances.
+Shape: s04-X65-distance: Make one control judgment from supplied distances.
 
-Shape: s04-X65-cause: Audit a confounded plant comparison with an unexpected direction.
+Shape: s04-X65-cause: Plan one controlled cover comparison.
 
 Shape: s04-XB65-roots: Predict a living-process effect; student-page Exit box.
 
-Shape: s04-X66-model: Revise a two-stage diverted-channel model.
+Shape: s04-X66-model: Revise one changed-coast sequence model.
 
 Shape: s04-X66-question: Pose a historical question raised by exposed layers.
 

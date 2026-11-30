@@ -35,9 +35,17 @@ Table the map observations.
 <tr><td>Other</td><td></td><td></td><td></td></tr>
 </tbody></table>
 
-Explain the map patterns, including an exception and one evidence limit.
+Explain the mapped patterns.
 
-<div class="answer-space"></div>
+<div class="answer-space" style="height:0.6in"></div>
+
+Identify an exception to one pattern.
+
+<div class="answer-space" style="height:0.25in"></div>
+
+State one evidence-linked limit of this map model.
+
+<div class="answer-space" style="height:0.25in"></div>
 
 <div class="assessment-break"></div>
 
@@ -73,7 +81,7 @@ Its town-hall loudspeaker cannot reach far farms.
 The tsunami alert reaches the waterfront.
 Its only inland route crosses the river, which rises in larger flow.
 
-Use at most eight tokens per package. Recommend three packages using tests, warning gaps, improvements and remaining risk.
+Propose three packages within eight tokens each.
 
 <table class="packages"><thead><tr><th>Package</th><th>Tokens</th><th>Evidence</th><th>Uncovered hazard</th></tr></thead><tbody>
 <tr><td></td><td></td><td></td><td></td></tr>
@@ -81,8 +89,24 @@ Use at most eight tokens per package. Recommend three packages using tests, warn
 <tr><td></td><td></td><td></td><td></td></tr>
 </tbody></table>
 
-Recommendation, improvement and remaining risk:
+Compare the packages using both-condition records.
 
-<div class="answer-space solution-answer"></div>
+<div class="answer-space" style="height:0.25in"></div>
+
+Recommend a package using the trial evidence.
+
+<div class="answer-space" style="height:0.25in"></div>
+
+Identify gaps in warning coverage and usable action.
+
+<div class="answer-space" style="height:0.25in"></div>
+
+Recommend an improvement addressing one recorded gap.
+
+<div class="answer-space" style="height:0.25in"></div>
+
+Explain what risk remains with your preferred package.
+
+<div class="answer-space" style="height:0.25in"></div>
 
 Design portfolio. Scored from the work you handed in. Write nothing here.

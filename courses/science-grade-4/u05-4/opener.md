@@ -27,14 +27,14 @@ for assessment and teacher-only-exit-key.md for exits; never include them in stu
 
 Day 92: Launch 3, maps 20, packages 18, Collection 4 minutes; no repair or apparatus rotations.
 Student packet is within 350 words with paired maps and compact tables. Neutral reading, enlargement,
-tactile versions and dictation preserve independent reasoning. After class score six components each
-for E1/E2 and two for revised portfolio, assessment-record.md uses one component scale: 2 complete, 1 relevant incomplete,
+tactile versions and dictation preserve independent reasoning. After class score E1 (table, account, exception and limit asks) and E2 (six asks) out of 12 each,
+and two components for revised portfolio, assessment-record.md uses one component scale: 2 complete, 1 relevant incomplete,
 0 absent/incorrect, unavailable opportunity blank with note. Keep /24 and /4 separate. About four
 minutes per child marking, untested. No additional portfolio sitting time or repeated score.
 
 Day 93: private feedback 5, at most two parallel five-minute repair moves 10, Revision 15, fresh D93 5,
 next readiness 10. Routes: relief/belts A/B/G/H; limits C; conditions D/E; warnings F/I. Four two-minute
 teacher visits plus two routing minutes; every child returns repaired paper, originals retained. Revision
-gets a note beside first marks. Readiness R93a/R93b four minutes each plus two collecting; do not teach
+gets a note beside first marks. Readiness R93a four minutes, R93b three, collecting and sorting three; do not teach
 answers first. Carry separate illumination/sensing gaps to day 95, preserve day 94 anchor. No personal
 history, blame or real evacuation planning. Public source cards are own-word paraphrases with locators.

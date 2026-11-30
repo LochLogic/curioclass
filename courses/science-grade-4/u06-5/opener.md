@@ -16,7 +16,7 @@ Day 113 closes separate light, animal-information and plant charts. Checks on 11
 
 ## Expected ideas and response
 
-A/B/C/I route to light; D/E to sensing; F/G/H to plants; F to animals. Missing evidence gets descriptive feedback, not an invented letter. Two common letters get five minutes each on 114. No repair or feedback occurs on 115/116. Day 117: feedback five, simultaneous groups ten, revision/verification twenty, fresh explanation five, handoff five.
+A/B/C/I route to light; D/E to sensing; F/G/H to plants; F to animals. Missing evidence gets descriptive feedback, not an invented letter. Two common letters get five minutes each on 114. No repair or feedback occurs on 115/116. Day 117: feedback five, simultaneous groups ten, revision/verification fifteen, fresh explanation five, handoff ten.
 
 ## Before class and equipment
 

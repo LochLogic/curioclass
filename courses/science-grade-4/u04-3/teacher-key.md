@@ -36,13 +36,13 @@ Hand back: day 69, Return.
 
 ## s04-X69 (day 69)
 
-Shape: Compare competing histories with a cross-cutting channel and timing limit.
+Shape: Make one bounded relative-history claim from a crossing-channel record.
 
-Answer: B fits the unshifted cut across already shifted layers; exact duration is not given.
+Answer: Cutting came after the break, because the unshifted channel crosses already shifted layers. The record supports order only, not a number of years.
 
-Look-fors: Look for the stated observation and its evidence link: B fits the unshifted cut across already shifted layers; exact duration is not given.
+Look-fors: Places cutting after shifting. | Links the order to the unshifted channel crossing displaced layers. | Gives no numerical duration.
 
-Meets: B fits the unshifted cut across already shifted layers; exact duration is not given. | Does not meet: The channel must always have occupied its present position. (error H).
+Meets: The channel was cut after the break because it crosses both shifted sides without shifting. | Does not meet: The channel must always have occupied its present position. (error H).
 
 Hand back: day 70, Return.
 

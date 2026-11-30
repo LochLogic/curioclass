@@ -12,7 +12,7 @@ Keep assessment-71.md, assessment-72.md and assessment-fallback.md sealed until 
 
 Day 72 scores L/E/N/D/V/U, twelve points, using a held valley record. Three-minute launch, thirty-two-minute explanation, seven-minute independent evidence check, three-minute collection. No feedback or reteaching before scoring. Read prompts neutrally; enlarge diagrams or scribe the child's own response. Teach neither a unique cause for the break nor exact ages. No exit on either assessment day.
 
-Day 73 returns both assessments in Feedback. Ten Targeted repair minutes include return of day 70 exits and simultaneous paper work in four groups: breakage/carrying; controls and land/life; layer order; historical evidence. Teacher circulates, about two minutes per group, not individual serial interviews. Twenty Revision minutes provide ten for each assessment. Five Explain change minutes allow paired turns or a rotating six; all others leave a paper evidence note. Finish with the fresh unscored footpath case. Preserve original scores. Retain day 71's original practical record for day 75 without another practical turn or unit score. Measurement gaps use the zero/start/end diagram, not letter C by default.
+Day 73 returns both assessments in Feedback. Ten Targeted repair minutes include return of day 70 exits and simultaneous paper work in four groups: breakage/carrying; controls and land/life; layer order; historical evidence. Teacher circulates, about two minutes per group, not individual serial interviews. Twenty Revision minutes provide ten for each assessment. Five Explain change minutes allow paired turns or a rotating six; all others leave a paper evidence note. Finish with the fresh unscored cap-and-crack case. Preserve original scores. Retain day 71's original practical record for day 75 without another practical turn or unit score. Measurement gaps use the zero/start/end diagram, not letter C by default.
 
 Formative categories remain in record.md. Assessment component points use assessment-record.md only, with one 0/1/2 scale. Score outside class, about three minutes per child on day 71 and two on day 72. Give written component feedback on every paper. No public ranking.
 
@@ -61,5 +61,5 @@ Shape: s04-E2-deform: Infer deformation after layers without ordering unlinked c
 
 Shape: s04-E2-cut: Order a notch after displaced layers from truncated walls.
 
-Shape: s04-E2-limit: Reject simultaneity with ordered dependencies and an evidence limit.
+Shape: s04-E2-limit: Judge one simultaneity claim from ordered evidence.
 

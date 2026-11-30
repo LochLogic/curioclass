@@ -132,13 +132,13 @@ Hand back: day 73, Revision.
 
 ## s04-E2-limit (day 72)
 
-Shape: Reject simultaneity with ordered dependencies and an evidence limit.
+Shape: Judge one simultaneity claim from ordered evidence.
 
-Answer: Layers preceded deformation; cutting removed displaced layers, so these events were not simultaneous. Exact duration and unique break cause are not established.
+Answer: Not supported. Layers came before deformation; the cut crosses displaced layers, so it came later.
 
-Look-fors: U, 2 points: reject simultaneity with a dependency and state an evidence limit.
+Look-fors: U, 2 points: one for layers before deformation; one for the cut crossing displaced layers.
 
-Meets: Layers preceded deformation; cutting removed displaced layers, so these events were not simultaneous. Exact duration and unique break cause are not established. | Does not meet: Every feature appeared at once because it is visible now. (error x).
+Meets: Layers were there before they bent, and the notch cuts the shifted layers. | Does not meet: Every feature appeared at once because it is visible now. (error x).
 
 Hand back: day 73, Revision.
 
@@ -164,11 +164,11 @@ Hand back: day 74, Launch.
 
 ## s04-P73-fresh (day 73)
 
-Answer: The path crossed bands already tilted; exact duration is unknown.
+Answer: Break A came first, because the later cap crosses it without offset. Crack B cuts that cap, so B came later. No exact duration follows.
 
-Look-fors: Look for the stated observation and its evidence link: The path crossed bands already tilted; exact duration is unknown.
+Look-fors: Places A before the unbroken cap. | Places B after the cap it cuts. | Gives no exact duration.
 
-Meets: The path crossed bands already tilted; exact duration is unknown. | Does not meet: The path proves an exact age. (error x).
+Meets: A is older because the cap covers it unbroken. B is newer because it cuts the cap. | Does not meet: Lowest always means oldest, even after displacement. (error F).
 
 Hand back: day 74, Launch.
 

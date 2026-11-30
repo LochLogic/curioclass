@@ -48,7 +48,7 @@ Hand back: day 59, response.
 
 ## s04-X59-plan (day 59)
 
-Shape: Repair a confounded plan with an operational measurement.
+Shape: Repair one confounded tray plan.
 
 Answer: Use identical sand; change pouring position. Measure front movement from its start in centimeters. Alternatively fix position and vary grain size.
 
@@ -72,25 +72,25 @@ Hand back: day 60, Return.
 
 ## s04-X60-record (day 60)
 
-Shape: Reconstruct a complete evidence record when repeats conflict.
+Shape: Draw one qualified conclusion from a supplied conflicting record.
 
-Answer: Trial 1: center 9 cm, edge 12 cm. Trial 2: center 13 cm, edge 10 cm. Keep all four distances from starting marks.
+Answer: No consistent effect is established. Edge went farther in trial 1; center went farther in trial 2.
 
-Look-fors: Look for the stated observation and its evidence link: Trial 1: center 9 cm, edge 12 cm. Trial 2: center 13 cm, edge 10 cm. Keep all four distances from starting marks.
+Look-fors: Uses both trials. | Says neither position went farther every time. | Draws no consistent effect.
 
-Meets: Trial 1: center 9 cm, edge 12 cm. Trial 2: center 13 cm, edge 10 cm. Keep all four distances from starting marks. | Does not meet: Keep only trial 1 because it supports the cause. (error C).
+Meets: Edge won once and center won once, so I cannot say position has a steady effect. | Does not meet: Keep only trial 1 because it supports the cause. (error C).
 
 Hand back: day 61, Compare controls.
 
 ## s04-X60-cause (day 60)
 
-Shape: Evaluate consistency from contradictory repeated records.
+Shape: Plan one more controlled trial after conflicting records.
 
-Answer: The trials disagree: edge farther in trial 1, center farther in trial 2. These records do not establish a consistent effect.
+Answer: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results.
 
-Look-fors: Look for the stated observation and its evidence link: The trials disagree: edge farther in trial 1, center farther in trial 2. These records do not establish a consistent effect.
+Look-fors: Tests both positions. | Keeps other conditions equal. | Keeps both results.
 
-Meets: The trials disagree: edge farther in trial 1, center farther in trial 2. These records do not establish a consistent effect. | Does not meet: One supporting trial proves the edge effect. (error C).
+Meets: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results. | Does not meet: Run only edge pouring because it won trial 1. (error C).
 
 Hand back: day 61, Compare controls.
 

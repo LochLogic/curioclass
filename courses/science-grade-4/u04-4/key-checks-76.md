@@ -69,7 +69,15 @@ Wrong: Supplied observations count as new firsthand measurements. Error x.
 
 Answer: Solid: Ice field A. Liquid: Ocean B and Lake C. Use crosshatching for ice, wave marks for liquid. Dry land D is not a water location. Labels, circles or a dictated reason linked to the key count.
 
-Look for: Diagnostic only: record state recognition and location/key separately, no grade 4 achievement claim. Six minutes answer, four sort. Day 78 teaches missing states/locations as new; land-water model stays separate retrieval.
+Look for: Diagnostic only: record state recognition and location/key separately, no grade 4 achievement claim. Three minutes; four more collect and sort both items. Day 78 teaches missing states/locations as new; C-R76-model records construction separately.
 
 Wrong: Dry land D must contain liquid water because it is beside the ocean. Error x.
+
+## C-R76-model
+
+Answer: Raised land beside lower water, with the stream connected to the lake. Land and water pieces can be told apart.
+
+Look for: Diagnostic only: three minutes, collected with the map for four sorting minutes. Check each paper model later. A flat symbol-only response leaves construction unshown. Shape: construct a new land-water model.
+
+Wrong: The stream ends before it reaches the lake. Error x.
 

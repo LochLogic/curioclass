@@ -317,15 +317,11 @@ s03-P53-return,One quiet success proves success everywhere.,,,D,Limit a claim to
 s03-P54-return,The quickest quiet run settles every comparison.,,,C,Apply accuracy and duration in each recorded setting; identify error D separately when a claim exceeds conditions.
 s03-P54-return,Quiet success proves the conversation trial passed.,,,D,Error D: extends success from one condition to a different condition without its evidence.
 s04-X57-model,The drawing proves exactly when every rock fell.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-X57-question,How old is every river in the world?,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-X58,Only carrying occurred because weathering must move material.,,,A,Error A: Only carrying occurred because weathering must move material.
 s04-X59-plan,Change both because any difference proves the grain-size effect.,,,C,Error C: Change both because any difference proves the grain-size effect.
-s04-X59-start,Final cracks prove freezing caused them without a starting record.,,,C,Error C: Final cracks prove freezing caused them without a starting record.
 s04-X60-record,Keep only trial 1 because it supports the cause.,,,C,Error C: Keep only trial 1 because it supports the cause.
-s04-X60-cause,One supporting trial proves the edge effect.,,,C,Error C: One supporting trial proves the edge effect.
 s04-X61,Clay cannot weather while its pieces stay together.,,,A,Error A: Clay cannot weather while its pieces stay together.
 s04-X62-graph,"High flow always goes farther, so omit low-flow 8.",,,C,"Error C: High flow always goes farther, so omit low-flow 8."
-s04-X62-claim,Repeats prove high flow always carries farther.,,,C,Error C: Repeats prove high flow always carries farther.
 s04-XB62-process,Distance cannot show erosion because no rock broke.,,,A,Error A: Distance cannot show erosion because no rock broke.
 s04-X63,Two repeats prove pebbles caused it even though tilt also changed.,,,C,Error C: Two repeats prove pebbles caused it even though tilt also changed.
 s04-XB64-ice,No weathering occurred because nothing traveled.,,,A,Error A: No weathering occurred because nothing traveled.
@@ -333,8 +329,6 @@ s04-XB64-wind,Dust must have been newly broken by wind.,,,x,Error x: Unsupported
 s04-XB64-root,Living things cannot change land.,,,D,Error D: Living things cannot change land.
 s04-XB64-burrow,Animals cannot change land.,,,D,Error D: Animals cannot change land.
 s04-X64,Rain can reshape soil but cannot affect the plants that grow.,,,E,Error E: Rain can reshape soil but cannot affect the plants that grow.
-s04-X65-distance,Planted moved 10 centimeters and bare moved 5 centimeters.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-X65-cause,Water does not matter; cover alone caused the difference.,,,C,Error C: Water does not matter; cover alone caused the difference.
 s04-XB65-roots,Plants cannot change land.,,,D,Error D: Plants cannot change land.
 s04-X66-model,"Rock can never change, so the pictures cannot show changes.",,,B,"Error B: Rock can never change, so the pictures cannot show changes."
 s04-X66-question,The picture gives every layer an exact age.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
@@ -382,7 +376,6 @@ s04-P70-consensus,A vote replaces evidence.,,,x,Error x: Unsupported or incomple
 s04-P70-feedback,Change readings to match expectations.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P73-revision,Copy an answer without evidence.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P73-change,My explanation changed because it is longer.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-P73-fresh,The path proves an exact age.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P57-questions,I know everything already.,,,x,Error x: no question about the phenomenon.
 s04-P62-arrows,Every movement proves weathering because weathering means travel.,,,A,Error A: confuses breaking with carrying.
 s04-P73-rock,"It did not move, so it cannot weather.",,,A,Error A: Repair the stated misconception using the assigned record.
@@ -417,9 +410,6 @@ C-E76-record,Supplied observations count as new firsthand measurements.,,,x,"One
 C-R76-water,Dry land D must contain liquid water because it is beside the ocean.,,,x,"Diagnostic only: record state recognition and location/key separately, no grade 4 achievement claim. Six minutes answer, four sort. Day 78 teaches missing states/locations as new; land-water model stays separate retrieval."
 s05-X81,Keep every belt at coastlines.,,,B,Error B: Makes coastline association exclusive.
 s05-X90,Use only the wall; it guarantees protection despite overtopping.,,,D,Error D: Promises protection in every flood.
-s05-E2,"A wall protects in every flood, including untested flows.",,,D,Error D: Promises protection in every flood.
-s05-E2,A warning stops the natural process.,,,F,Error F: information or limited trials treated as universal prevention.
-s05-E2,Small-flow raising success proves protection at every flow.,,,E,Error E: information or limited trials treated as universal prevention.
 s05-E3-portfolio,Only successful designs deserve observation credit.,,,x,Error x: Record the specific gap separately.
 s05-D93,Louder warnings stop the process.,,,F,Error F: Confuses information with stopping the process.
 s05-R93a,Eyes light up the toy inside.,,,x,Error x: Record the specific gap separately.
@@ -464,7 +454,6 @@ s05-P88-improve,Any change must work because it is new.,,,x,"Error x: Evidence-l
 s05-E1-table,The ocean floor is flat.,,,A,Error A: omits mapped seafloor relief.
 s05-E1-account,The ocean floor is flat.,,,A,Error A: omits mapped seafloor relief.
 s05-E1-account,All earthquakes occur at coastlines.,,,B,Error B: Makes coastline association exclusive.
-s05-E1-account,Blank areas are safe.,,,C,Error C: ignores a mapped feature or limits of the selected record.
 s05-P77-1,Dots are evenly spread everywhere.,,,G,Error G: Dots are evenly spread everywhere.
 s05-P77-2,The ocean is the hatched land.,,,x,Error x: The ocean is the hatched land.
 s05-P77-3,All marks represent the same thing.,,,x,Error x: All marks represent the same thing.
@@ -756,3 +745,24 @@ C-P41-paths,The cooler spoon makes its own warmth.,,,P,"Error P: selected earlie
 C-P41-paths,The generator creates energy.,,,H,"Error H: selected earlier teaching comparison, never supplied as firsthand evidence."
 s03-P48-fallback,Quiet success proves every receiver detects it in any setting.,,,D,Extends supplied results beyond the conditions in the record.
 s03-K46-water,Each peak carries the cork to the far wall.,,,A,Confuses local material motion with the traveling pattern and energy.
+s04-X60-record,Changing water as well would still isolate pouring position.,,,C,Error C: Changing water as well would still isolate pouring position.
+s04-X62-graph,Distance cannot show erosion unless rock broke.,,,A,Error A: Distance cannot show erosion unless rock broke.
+s04-X65-distance,Cover caused it even though water also changed.,,,C,Error C: Cover caused it even though water also changed.
+s04-E2-limit,The river has always occupied its present valley.,,,H,Error H: The river has always occupied its present valley.
+s04-P73-fresh,"Lowest always means oldest, even after displacement.",,,F,Assign F only when stated; another gap is an evidence gap.
+s04-X57-question,How old is every river in the world?,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
+s04-X59-start,Final cracks prove freezing caused them without a starting record.,,,C,Error C: Final cracks prove freezing caused them without a starting record.
+s04-X60-cause,Run only edge pouring because it won trial 1.,,,C,Error C: Run only edge pouring because it won trial 1.
+s04-X62-claim,Low flow 7 centimeters; high flow 5 centimeters.,,,x,Error x: Swapped graph labels; a reading gap.
+s04-X65-cause,Keep the extra water on the planted slope.,,,C,Error C: Keep the extra water on the planted slope.
+s05-E1-limit,Blank areas are safe.,,,C,Error C: ignores a mapped feature or limits of the selected record.
+s05-E2,"A wall, raised houses and braces cost 8.",,,x,"Error x: 4 + 4 + 3 is 11 tokens; a cost gap, not a science idea."
+s05-E2-compare,Small-flow raising success proves protection at every flow.,,,E,Error E: information or limited trials treated as universal prevention.
+s05-E2-recommend,"A wall protects in every flood, including untested flows.",,,D,Error D: Promises protection in every flood.
+s05-E2-coverage,A warning stops the natural process.,,,F,Error F: information or limited trials treated as universal prevention.
+s05-E2-improve,A louder loudspeaker proves every farm is safe.,,,F,Error F: information treated as universal prevention.
+s05-E2-risk,"A wall protects in every flood, including untested flows.",,,D,Error D: Promises protection in every flood.
+C-R76-model,The stream ends before it reaches the lake.,,,x,Error x: A model construction gap; check access support first.
+s06-X97,Open eyes can see with no light.,,,B,Error B: Predicts seeing without illumination.
+s06-E3-limit,Folding proves the leaves are protected.,,,x,Error x: Claims more than the record establishes; an evidence gap.
+s06-E4-limit,The record proves every pup survives.,,,x,Error x: Claims more than the record establishes; an evidence gap.

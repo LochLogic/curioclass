@@ -24,25 +24,25 @@ Hand back: day 62, Return.
 
 ## s04-X62-graph (day 62)
 
-Shape: Construct a six-result graph exposing overlapping conditions.
+Shape: Judge one always claim from a supplied six-bar graph.
 
-Answer: Low bars reach 4, 5, 8; high bars reach 6, 7, 6. Label conditions and trials; start at zero with equal centimeter intervals.
+Answer: No. Low flow reached 8 centimeters in trial 3, farther than every high-flow result. These distances show carrying, not breakage.
 
-Look-fors: Look for the stated observation and its evidence link: Low bars reach 4, 5, 8; high bars reach 6, 7, 6. Label conditions and trials; start at zero with equal centimeter intervals.
+Look-fors: Rejects always. | Uses the low-flow 8 centimeters against the high-flow results. | Treats distance as carrying, with no breakage claim.
 
-Meets: Low bars reach 4, 5, 8; high bars reach 6, 7, 6. Label conditions and trials; start at zero with equal centimeter intervals. | Does not meet: High flow always goes farther, so omit low-flow 8. (error C).
+Meets: Not always, because one low-flow trial moved sediment 8 centimeters and high flow never passed 7. | Does not meet: High flow always goes farther, so omit low-flow 8. (error C).
 
 Hand back: day 63, Return.
 
 ## s04-X62-claim (day 62)
 
-Shape: Refute always with a counterexample in overlapping results.
+Shape: Record paired readings from one supplied graph.
 
-Answer: Not supported: low reaches 8 while high reaches 6 in trial 3; results overlap. This does not show that water cannot carry sediment.
+Answer: Low flow 5 centimeters; high flow 7 centimeters.
 
-Look-fors: Look for the stated observation and its evidence link: Not supported: low reaches 8 while high reaches 6 in trial 3; results overlap. This does not show that water cannot carry sediment.
+Look-fors: Reads both trial 2 bars from zero. | Labels flow and centimeters.
 
-Meets: Not supported: low reaches 8 while high reaches 6 in trial 3; results overlap. This does not show that water cannot carry sediment. | Does not meet: Repeats prove high flow always carries farther. (error C).
+Meets: Low flow 5 centimeters; high flow 7 centimeters. | Does not meet: Low flow 7 centimeters; high flow 5 centimeters. (error x).
 
 Hand back: day 63, Return.
 
@@ -132,25 +132,25 @@ Hand back: day 65, Explain.
 
 ## s04-X65-distance (day 65)
 
-Shape: Read nonzero starts to obtain two distances.
+Shape: Make one control judgment from supplied distances.
 
-Answer: Planted moved 7 centimeters; bare moved 4 centimeters, from end minus start.
+Answer: No. Water differs too, so this record cannot isolate plant cover. It does not show plants cannot affect land.
 
-Look-fors: Look for the stated observation and its evidence link: Planted moved 7 centimeters; bare moved 4 centimeters, from end minus start.
+Look-fors: Says the record does not isolate plant cover. | Names unequal water as the second changed condition. | Makes no claim that plants have no effect.
 
-Meets: Planted moved 7 centimeters; bare moved 4 centimeters, from end minus start. | Does not meet: Planted moved 10 centimeters and bare moved 5 centimeters. (error x).
+Meets: It cannot, because the planted slope also got more water. | Does not meet: Cover caused it even though water also changed. (error C).
 
 Hand back: day 66, Return.
 
 ## s04-X65-cause (day 65)
 
-Shape: Audit a confounded plant comparison with an unexpected direction.
+Shape: Plan one controlled cover comparison.
 
-Answer: No. Water differs too, so this cannot isolate plant cover. It does not show plants cannot affect land.
+Answer: Use one planted slope and one bare slope. Give both the same water, slope and sand.
 
-Look-fors: Look for the stated observation and its evidence link: No. Water differs too, so this cannot isolate plant cover. It does not show plants cannot affect land.
+Look-fors: Changes only cover. | Keeps water and other conditions equal.
 
-Meets: No. Water differs too, so this cannot isolate plant cover. It does not show plants cannot affect land. | Does not meet: Water does not matter; cover alone caused the difference. (error C).
+Meets: Use one planted slope and one bare slope. Give both the same water, slope and sand. | Does not meet: Keep the extra water on the planted slope. (error C).
 
 Hand back: day 66, Return.
 
@@ -168,13 +168,13 @@ Hand back: day 66, Return.
 
 ## s04-X66-model (day 66)
 
-Shape: Revise a two-stage diverted-channel model.
+Shape: Revise one changed-coast sequence model.
 
 Answer: Cracks were present before the ledge fell. Gravity moved blocks onto the beach; later waves carried loose grains away and exposed striped rock. The record does not show what first made the cracks.
 
-Look-fors: Look for the stated observation and its evidence link: Cracks were present before the ledge fell. Gravity moved blocks onto the beach; later waves carried loose grains away and exposed striped rock. The record does not show what first made the cracks.
+Look-fors: Cracks precede the fall. | Gravity moves blocks; waves later carry grains. | Keep the cause of the original cracks uncertain.
 
-Meets: Cracks were present before the ledge fell. Gravity moved blocks onto the beach; later waves carried loose grains away and exposed striped rock. The record does not show what first made the cracks. | Does not meet: Rock can never change, so the pictures cannot show changes. (error B).
+Meets: Cracks were present before the ledge fell. Gravity moved blocks onto the beach; later waves carried loose grains away and exposed striped rock. The record does not show what first made the cracks. | Does not meet: Rock can never change, so the sequence cannot show changes. (error B).
 
 Hand back: day 67, Return.
 
