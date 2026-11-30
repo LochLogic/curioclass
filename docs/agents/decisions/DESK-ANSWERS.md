@@ -2346,4 +2346,46 @@ Standing change to how every funding and outreach piece reads: the impact hits h
   copy each card's number beside its tower. F4's number stems are read square, triangle, circle. A child who misses day
   23 stays "not yet seen" on that part of A44-F2. In ELA grade 4 unit 1, students no longer see the scoring "Record"
   lines, a child who writes "none" in A27 or A36b is marked "not yet seen", and every fair answer earns credit. The
-  ELA changes are still being made.
+  question stems still print. An end item scored from saved work prints "Write nothing here." A lead call to take the
+  end items off student pages was wrong: the gate requires them, and they are back.
+- **The key read and the days (lead calls, kit 15):** the section lane never does a key read, and a key reader never
+  fixes. A unit's first day job waits for its recorded pass. Later day jobs in that unit do not wait, because new day
+  pages make items unread. So every unit, and the course check items (C), must pass again after the grade's cleanup.
+  In the day lane, only a recorded pass clears either wait. No lane was restarted.
+- **keyread.py (lead calls):** "Exit box" in an item's `practice` column counts too. `settle` adds a new row that closes
+  an open point, once a report in docs/reviews/ says how it was settled. It cannot settle a failed read or a bad,
+  exposed or unsolved item, and it never changes a mark.
+- **Reader jobs (lead calls):** no job, and no {open} point, may name an answer. One did, and it exposed social studies
+  X3b. A reader saves its answers, checks the save and only then runs `reveal`. If a command is denied, the read stops
+  and waits for Cory.
+- **Scoring (lead calls):** an error in the child's own question, display, graph or count is scored once, and what
+  follows is judged against the child's own work. A prompt asks for the evidence full credit needs. Math grade 1's D2
+  uses counts of 6, 1 and 4, so no pair's difference equals a count in that pair. Math grade 2's X11b, which asks for
+  the child's own question, is teacher-scored. Poetry vocabulary is required only in ELA's end checks, which ask for it.
+  In kindergarten unit 2, only M3 checks writing numerals with no model in view.
+- **Kindergarten math unit 2 (lead calls):** a page with feedback goes back only after that child has given the spoken
+  reasons scored with it. Day 40 pages go back to children 1 to 10 on day 41, 11 to 20 on day 42 and 21 to 30 on day 43.
+  Feedback is on separate slips, none shows during a reason, and children correct it privately. A carried error follows
+  the scoring rule above, ties included. A matching reason counts. O31 and O37 use new cases. Read-aloud directions never
+  give a count that a child is asked to find.
+- **End items and day kinds (lead call):** a day with an end item needs an `assess` value, or day_skeleton.py stops. The
+  course gate does not check this. Ten social studies grade 4 days had none (41, 65, 66, 79, 89, 103, 106, 132, 136 and
+  160) and are now `observe`. No day's work or minutes changed. Other STOPs in the day skeletons may be false, because
+  materials.csv does not say which materials are scored. That fix is parked (L174). Do not keep adding names to SUPPLIES.
+- **Science grade 4 sources (lead call):** the bracing and fish pages were read in the browser. The part of the bracing
+  page that was read supports less shifting and damage, not collapse. The unused raccoon source was retired. Its site
+  says its content may not be put into AI programs without permission, so do not open it again.
+- **One printed form (lead calls):** each exit map, card and Exit box prints once, with one place to answer, and its slip
+  names it. Social studies grade 4 days 2 to 4 and 11 now do this. A reference picture may repeat if there is no second
+  place to answer. On day 11, "no" plus the reason that the nation governs itself within the United States earns full
+  credit, in any words a reader can follow.
+- **ELA grade 4 unit 1 (lead calls):** passages held for an exit are on their own sheets. On day 20, children choose
+  Hughes or Rossetti, so the Frost and Dickinson exits stay new. Role listening follows the plan: children 1 to 12 on
+  day 1, 13 to 24 on day 4 and 25 to 30 on day 8. For X10, children use the planned preparation slip, and only the talk
+  is scored.
+- **Nation maps (lead calls):** an agent's sensitivity read is never called a Tribal review or approval. A simplified map
+  says what it leaves out. The Hualapai inset was corrected from public Census data. Its unit cannot pass until Cory
+  answers the permission question on the Desk.
+- **Tools (lead calls):** `lesson.py build` refuses page names. day_skeleton.py no longer treats plain supplies such as
+  pencils and folders as scored work, but a notebook can still be. Fixing how `lesson.py` counts words inside `<style>`
+  blocks is parked (L173).

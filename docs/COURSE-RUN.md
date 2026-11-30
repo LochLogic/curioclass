@@ -101,6 +101,8 @@ time: a grade's section plans, then its days, then a retool, then the next grade
   that does not pass, the lead reviews the report and one fix job corrects every place the item appears. Then a
   different fresh reader solves each changed item again. This repeats until the unit passes.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
+- **Days wait:** a unit's first day job starts only after the unit's recorded pass. scripts/codex_lane.py
+  holds the lane until then, and `done` cannot skip it.
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
   2026-11-30 rest on their older reports. A failure in a gate's baseline is known, not fixed.
@@ -121,8 +123,10 @@ time: a grade's section plans, then its days, then a retool, then the next grade
   words taught once and never used again) and logs what it finds in the grade report. The lead also adds the sample read's measures to data/plans/pass-marks.csv
   (`scripts/pass_marks.py add`: days sampled, serious faults a day, wrong keys, tokens a day; a measure not
   recorded stays blank) and moves the days' version lines (`scripts/day_version.py <course> grade-read <date>`).
+- **Key check:** new day pages and the cleanup make read items unread. After the cleanup, new readers solve every changed
+  item, and the course check items (C) if there are any. Every unit must pass again before the retool stop.
 - **Retool:** the grade report's findings go into the kit, and the next grade runs on the new version.
-- **Gate:** pass marks met (section 5), then the next grade's stage 5.
+- **Gate:** every unit and C passes in scripts/keyread.py, pass marks met (section 5), then the next grade's stage 5.
 
 ### Stage 7. Course finish (per course)
 

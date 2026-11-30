@@ -59,7 +59,7 @@ AGENTS.md first.
    a label or weaken a key to pass a gate.
 8. Run `python -X utf8 scripts/gate.py --course {course}` before your first edit and after your last. Save the output
    to a file. Never use `--baseline`. Fix each new failure you caused. Never run plan.py check, lesson.py check or
-   **`lesson.py build`: it ignores page names and builds every course.**
+   **`lesson.py build`, which builds every course (it refuses page names).**
 9. If {directions} is not `none`, update it for the changed items. Give what the teacher says, reads, shows or sets
    out, plus the exact path of each sheet students use. Never put in an answer, an expected result or how something is
    scored.
