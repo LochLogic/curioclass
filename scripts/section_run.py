@@ -5,10 +5,11 @@ r"""Curio Class section run. One process per subject. See docs/pipeline/SECTION-
     python -X utf8 scripts/section_run.py status                        progress, backlog, cooldown, carry and usage
 
 Codex runs texts (ELA), prep, write, crefine, texts2 (ELA) and data. Opus takes finished
-units in FIFO order and combines refine and the narrow key read. The next unit's texts and prep
+units in FIFO order for the plan review. The next unit's texts and prep
 can overlap this pass. Codex sweeps Claude feedback into units written ahead. Claude limits
 start a cooldown. Codex limits switch the lane to draining with hourly retries. Stage marks
-and reports support resume. A green unit has its plans, plan data and completed key read.
+and reports support resume. The lane never does a unit's answer-key read: a reviewed unit waits for a
+separate cold read, and it is green only when scripts/keyread.py records a pass.
 """
 from collections import deque
 from contextlib import contextmanager
@@ -31,10 +32,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 import codex_lane as cl  # noqa: E402
 import coursegen as cg  # noqa: E402
+import keyread  # noqa: E402
 
 RUN = ROOT / 'build' / 'sections'
 PREP = RUN / 'prep'
-PACKETS = RUN / 'packets'
 COURSES = {
     'ela': ['english-language-arts-grade-%d' % g for g in range(4, 13)],
     # math-grade-4 is in (Cory 2026-11-26); the old math-4 pilot paths stay untouched (later.csv L13).
@@ -51,9 +52,7 @@ MODELS = {   # stage: (runner, model, effort); Cory 2026-11-26
     'sweep': ('codex', 'gpt-6.2-sol', 'high'),
     'texts2': ('codex', 'gpt-6.2-sol', 'high'),
     'data': ('codex', 'gpt-6.2-sol', 'high'),
-    'key': ('claude', 'claude-opus-5-5', 'high'),
 }
-KEY_SKIP = {'practice', 'example', 'fix', 'challenge'}
 OPEN_TEXT = ('to write', 'to choose', 'to confirm', 'to decide')
 CLAUDE_TOOLS = ','.join(['Read', 'Edit', 'Write', 'Glob', 'Grep', 'Bash(python:*)', 'Bash(python -X utf8:*)',
                          'Bash(cd:*)', 'Bash(ls:*)', 'Bash(head:*)', 'Bash(wc:*)', 'Bash(grep:*)', 'Bash(cat:*)', 'Bash(mkdir:*)'])
@@ -176,12 +175,9 @@ class Unit:
         with open(p, encoding='utf-8', newline='') as f:
             return any(r.get('stretch') == str(self.u) for r in csv.DictReader(f))
 
-    def key_report(self):
-        return sorted(glob.glob(str(ROOT / 'docs' / 'reviews' / self.course / ('answer-key-%s-u%s-*.md' % (
-            self.course, self.uu)))))
-
     def green(self):
-        return not self.missing_plans() and self.has_items() and bool(self.key_report())
+        """Only a pass keyread.py records counts. A report file is never proof."""
+        return not self.missing_plans() and self.has_items() and keyread.passed(self.course, self.u)
 
     def open_texts(self):
         if not self.ela:
@@ -202,9 +198,6 @@ class Unit:
 
     def refine_report(self, stage='refine'):
         return self.report_path('section-' + stage)
-
-    def key_path(self):
-        return self.report_path('answer-key')
 
 
 def tracked(path):
@@ -480,83 +473,6 @@ def data_prompts(lane, unit):
     return out
 
 
-def key_packet(unit, directory=PACKETS):
-    """The narrow key read's packet (SECTION-RUN.md): the unit's item rows and what the key read needs, nothing more."""
-    d = ROOT / 'data' / 'plans' / unit.course
-
-    def rows(name, keep):
-        p = d / name
-        if not p.exists():
-            return [], []
-        with open(p, encoding='utf-8', newline='') as f:
-            rd = csv.DictReader(f)
-            return rd.fieldnames, [r for r in rd if keep(r)]
-
-    # the key read owes the judged items (exit, readiness, end), not practice, worked examples or fix items
-    icols, items = rows('items.csv', lambda r: r.get('stretch') == str(unit.u) and r.get('check') not in KEY_SKIP)
-    ids = {r['item_id'] for r in items}
-    wcols, wrongs = rows('wrongs.csv', lambda r: r.get('item_id') in ids)
-    ecols, errs = rows('errors.csv', lambda r: r.get('stretch') == str(unit.u))
-
-    def table(cols, rs):
-        if not rs:
-            return '(none)\n'
-        import io
-        b = io.StringIO()
-        w = csv.DictWriter(b, cols, lineterminator='\n')
-        w.writeheader()
-        w.writerows(rs)
-        return '```csv\n' + b.getvalue() + '```\n'
-
-    parts = ['# Key packet: %s unit %d (days %d to %d), cut %s by scripts/section_run.py\n' % (
-        unit.course, unit.u, min(unit.days), max(unit.days), now()),
-        '## items.csv rows (%d)\n' % len(items), table(icols, items),
-        '## wrongs.csv rows of these items (%d)\n' % len(wrongs), table(wcols, wrongs),
-        '## errors.csv register of the unit (%d)\n' % len(errs), table(ecols, errs),
-        '## Field 3 exit lines of each section plan\n']
-    for n in unit.names:
-        p = unit.plan(n)
-        text = p.read_text(encoding='utf-8') if p.exists() else ''
-        m = re.search(r'^## 3\..*?(?=^## 4\.)', text, re.S | re.M)
-        parts.append('### %s\n\n%s\n' % (n, (m.group(0).strip() if m else '(no field 3 found)')))
-    parts.append('## Shared pieces of the unit (open one only for an item that needs it)\n')
-    for p in sorted((ROOT / 'courses' / unit.course).glob('u%s-*/*' % unit.uu)):
-        if p.is_file():
-            parts.append('- %s (%d words)\n' % (p.relative_to(ROOT).as_posix(), len(p.read_text(encoding='utf-8',
-                                                                                              errors='replace').split())))
-    if unit.ela:
-        parts.append('\n## Texts of the items\n')
-        for t in sorted({r.get('text_id', '') for r in items if r.get('text_id')}):
-            parts.append('- %s: courses/%s/texts/%s.md\n' % (t, unit.course, t))
-    directory.mkdir(parents=True, exist_ok=True)
-    out = directory / ('%s-u%s.md' % (unit.course, unit.uu))
-    out.write_text('\n'.join(parts), encoding='utf-8')
-    return out, len(items)
-
-
-def key_prompt(unit, packet):
-    subj = 'ela' if unit.ela else 'math'
-    rep = unit.key_path().relative_to(ROOT).as_posix()
-    return """You work in S:\\CurioClass (a free K-12 lessons site; Windows, Bash with POSIX paths like /s/CurioClass, `python -X utf8`). Read AGENTS.md first. You are a fresh reader: you did not write this data.
-
-Job: the narrow answer-key read of {course} unit {u} (days {first} to {last}). Your packet is {packet}: the unit's items.csv rows, their wrongs.csv rows, the unit's error register, each section plan's field 3 exit lines, the list of shared pieces and (ELA) the text of each item. Work from the packet. Open a shared piece, a text or a day block only for an item that needs it; never re-read whole section plans or the unit plan. Read docs/pipeline/briefs/sensitivity-read.md sections 1 and 2 for kind `answer-key` (this job, not its section 3, says where the report goes and what you may edit).
-
-1. Solve every item cold from its stem (and its text or picture), writing your own answer and method, before you look at its answer, samples or look-fors. If a piece prints keys, do not open it before you have solved.
-2. Compare. Each mismatch is the key's error, an ambiguous item (two right answers, an answer given away by the stem, caption or picture, passable by elimination, needing a fact or number the child is not given), an item that does not test its day's goal, a two-part question (split it into two items, each with its own key, wrongs row, handbacks row and print line), a stem over the grade's length limit, or your error (say so).
-3. Rule 4: no item reuses a case, picture or numbers shown in a shared piece of the unit or a lower grade (`python -X utf8 scripts/ledger.py show {subj} --before {course} --term "<word>"`, filtered, never the whole ledger).
-4. Field 3 sync: items.csv is the truth; list each field 3 exit line in the packet that no longer matches its item, and fix that line in the section plan.
-5. Facts: each fact an item rests on traces to a sources.csv row; say which you checked. A key printed on a piece children hold moves to a teacher key piece.
-6. Fix every real fault now: items.csv and wrongs.csv rows of this unit (Python csv module, full ids, read the whole file before writing), any shared piece that prints the item, and the field 3 lines. Keep item ids; keep each item on its day and goal. Answer every changed item cold again.
-
-Write the report {rep}: items read (count), a table of faults (item, kind: key, ambiguous, off-goal, rule4, needs-info, two-asks, key-on-child-page, field3; what was wrong; the fix; the stage that made it: unit plan, section plan, data), and your own errors.
-
-Edit only items.csv, wrongs.csv, handbacks.csv, errors.csv and sources.csv rows of this unit, this unit's shared pieces in courses/{course}/u{uu}-*/, field 3 lines of docs/courses/{course}/u{uu}-*.md, and the report. Gate: `python -X utf8 scripts/gate.py --course {course}` shows no new FAIL. {never} Helper scripts only in S:/CurioClass/_scratch/sections/{course}-u{uu}-key/.
-
-Final message under 150 words: items read, faults by kind, fixed, left (with why).""".format(
-        course=unit.course, u=unit.u, uu=unit.uu, first=min(unit.days), last=max(unit.days),
-        packet=packet.relative_to(ROOT).as_posix(), subj=subj, rep=rep, never=NEVER)
-
-
 # ---------------------------------------------------------------- the lane
 
 def claude_exe():
@@ -589,17 +505,24 @@ def course_inventory(subj):
 
 
 def unit_state(unit, marks, check_tracked=False):
-    """Read old and new stage marks. A report from an unfinished pass still needs its gate and commit."""
+    """todo, backlog (waits for the plan review), read (waits for its key read and recorded pass) or green. A report
+    from an unfinished review still needs its gate and commit."""
     stages = {m[len(unit.key) + 1:] for m in marks if m.startswith(unit.key + ':')}
     if unit.missing_plans() or not unit.has_items():
         return 'todo'
-    interrupted = any(s + '-start' in stages and s not in stages for s in ('claude', 'key'))
-    if not interrupted and any(not check_tracked or tracked(p) for p in unit.key_report()):
+    if unit.green():
         return 'green'
-    if 'codex-done' in stages or 'data' in stages:
-        return 'backlog'
-    if stages.isdisjoint({'write', 'write-start', 'refine', 'refine-start', 'data-start', 'data-a-start', 'data-b-start'}):
-        return 'backlog'   # pilot or existing plans and data
+    # an old key read that stopped partway may have left edits, so its unit is reviewed again
+    interrupted = any(s + '-start' in stages and s not in stages for s in ('claude', 'key'))
+    if ('codex-done' in stages or 'data' in stages or
+            # pilot or existing plans and data
+            stages.isdisjoint({'write', 'write-start', 'refine', 'refine-start', 'data-start', 'data-a-start',
+                               'data-b-start'})):
+        done = unit.refine_report()
+        # a recorded key read also means the lane's part is over (the pilot units have no refine report)
+        ready = (done.exists() and (not check_tracked or tracked(done))) or (
+            keyread.status(unit.course, unit.u)[0] != 'none')
+        return 'read' if ready and not interrupted else 'backlog'
     return 'todo'
 
 
@@ -1134,7 +1057,7 @@ class SectionLane(cl.Lane):
             return
         if unit.has_items() and not any(self.stage_done(unit, s) for s in (
                 'write-start', 'refine', 'data-start', 'data-a-start', 'data-b-start')):
-            # data existed before this run (for example the pilot): keep it, the key read checks it
+            # data existed before this run (for example the pilot): keep it, the review and the key read check it
             self.log('%s data: items rows already exist; kept' % unit)
             self.mark('%s:data' % unit.key)
             return
@@ -1175,7 +1098,7 @@ class SectionLane(cl.Lane):
     def record_carry(self, unit):
         if any(item['unit'] == unit.key for item in self.carry):
             return
-        changes = changed_list(None, [{'text': report_changes(p)} for p in (unit.refine_report(), unit.key_path())])
+        changes = changed_list(None, [{'text': report_changes(unit.refine_report())}])
         if changes:
             self.carry.append(dict(unit=unit.key, text=changes, time=now(), applied_to=[]))
             save_state(self.dir / 'carry.json', self.carry)
@@ -1231,32 +1154,23 @@ class SectionLane(cl.Lane):
             self.pileup(first)
 
     def claude_pass(self, unit, nxt, previous):
-        """Finish the oldest queued unit. Return False on cooldown, leaving it at the head."""
+        """Review the oldest queued unit's plans. Return False on cooldown, leaving it at the head. The key read is
+        never done here: the worker who fixes a unit cannot also be its cold reader (docs/pipeline/kit/key.txt)."""
         self.check_stop()
         self.baseline(unit)
-        refine, key = unit.refine_report(), unit.key_path()
-        combined = self.started(unit, 'claude') or not refine.exists()
-        stage = 'claude' if combined else 'key'
-        reports = [refine, key] if combined else [key]
-        allowed = table_paths(unit.course, KEY_TABLES) + ('courses/%s/u%s-' % (unit.course, unit.uu),
-                  'docs/courses/%s/u%s-' % (unit.course, unit.uu), key.relative_to(ROOT).as_posix())
-        if combined:
-            allowed += self.plan_paths(unit) + (refine.relative_to(ROOT).as_posix(),)
-        elif not self.dry and not tracked(refine):
-            self.finish(unit, 'refine', self.plan_paths(unit) + (refine.relative_to(ROOT).as_posix(),), {},
-                        self.gated(unit, 'refine'))
-
-        packet, n = key_packet(unit, self.dir / 'packets' if self.dry else PACKETS)
-        if not self.dry and n == 0:
-            raise Stop('%s key: the packet has no judged items' % unit)
-        prompt = key_prompt(unit, packet)
-        if combined:
-            prompt = ('Complete both jobs in this session on the finished unit. First solve the narrow key packet cold '
-                      'before reading plans, keys or prep notes for the refine. Then run the full refine. The read '
-                      'and edit restrictions below apply to their respective tasks. Reconcile both sets of fixes in '
-                      'the plans, ledger, shared pieces and the listed data rows of this unit. Recheck changed items '
-                      'cold against the final files. Write both named reports.\n\n' + prompt + '\n\n' + refine_prompt(unit))
-        prompt += ('\n\nEnd each report you write with the final heading "## Changed for the next unit" and the same '
+        refine, stage = unit.refine_report(), 'claude'
+        allowed = (table_paths(unit.course, KEY_TABLES) + ('courses/%s/u%s-' % (unit.course, unit.uu),
+                   'docs/courses/%s/u%s-' % (unit.course, unit.uu)) + self.plan_paths(unit) +
+                   (refine.relative_to(ROOT).as_posix(),))
+        prompt = ('Run the refine review below on the finished unit. Its plan data and shared pieces already exist, so '
+                  'when you fix a plan, also fix the items, wrongs, handbacks, errors and sources rows of this unit and '
+                  'the shared pieces that say the same thing. This replaces its rule against editing other data, for '
+                  'those rows only. Keep every item id. When an item\'s task, answer, steps or samples change, raise '
+                  'its version (blank means 1). Check each changed item, and every item scored with it, as one set: '
+                  'stem, page, answer, steps, samples, wrongs rows and day goal. List the changed item ids in the '
+                  'report. This is not the answer-key read. Never run scripts/keyread.py. A worker who has not seen '
+                  'this unit reads its items cold later.\n\n' + refine_prompt(unit))
+        prompt += ('\n\nEnd the report with the final heading "## Changed for the next unit" and the same '
                    'list of lessons from this pass, or "None." if nothing carries.')
         swept = [item for item in self.carry if unit.key in item['applied_to']]
         if swept:
@@ -1267,38 +1181,28 @@ class SectionLane(cl.Lane):
                        'apply where relevant. Identify any applicable fix outside that scope in the report:\n' +
                        changed_list(None, pending))
 
-        # Rules only: the key read solves its packet cold before it sees plans, prep notes, skeletons or the unit
-        # plan, so none of those are bundled (they hold keys).
-        prompt += WRITE_NOTE + bundle(rule_files(unit, unit_plan=False) if combined else
-                         [('AGENTS.md', None), ('docs/pipeline/briefs/sensitivity-read.md',
-                                                ('1. Study first (every kind)', '2. Read the target'))])
-        # An interrupted old key read can legitimately predate the final Changed heading.
-        legacy_key = (not combined and self.started(unit, 'key') and key.exists() and
-                      not self.stage_done(unit, 'key-with-carry'))
-        landed = legacy_key or all(report_changes(p) for p in reports)
+        prompt += WRITE_NOTE + bundle(rule_files(unit, unit_plan=False))
+        landed = bool(report_changes(refine)) and self.started(unit, stage)
         before = {} if self.dry else dict(cl.porcelain())
         self.reviewing = unit
         text_paths = ('courses/%s/texts/' % nxt.course, 'data/plans/ela-texts.csv') if nxt and nxt.ela else ()
         self.parallel_paths = allowed + text_paths
         try:
             self.start_bg_prep(nxt, previous)
-            if not combined and not legacy_key and not self.stage_done(unit, 'key-with-carry'):
-                self.mark('%s:key-with-carry' % unit)
             self.start(unit, stage)
             with quota_guard(allowed, self.dry):
                 sid = None
                 if not landed:
                     _, sid = self.run_claude(unit, stage, prompt)
                 newn = self.gated(unit, stage, sid=sid, recovery_prompt=prompt)
-            if not self.dry and (not all(p.exists() for p in reports) or
-                                 (not legacy_key and not all(report_changes(p) for p in reports))):
-                raise Stop('%s %s left an incomplete report: %s' % (unit, stage, ', '.join(map(str, reports))))
-            if not self.dry and not unit.green():
-                raise Stop('%s %s left missing section plans, unit items or key report' % (unit, stage))
+            if not self.dry and not report_changes(refine):
+                raise Stop('%s %s left an incomplete report: %s' % (unit, stage, refine))
+            if not self.dry and (unit.missing_plans() or not unit.has_items()):
+                raise Stop('%s %s left missing section plans or unit items' % (unit, stage))
             self.finish(unit, stage, allowed, before, newn)
             self.record_carry(unit)
             self.pileup(unit)
-            self.log('unit %s green%s' % (unit, ' (dry)' if self.dry else ''))
+            self.log('unit %s reviewed; waits for its key read%s' % (unit, ' (dry)' if self.dry else ''))
             return True
         except ClaudeLimit as exc:
             self.cooldown = reset_time(str(exc), time.time())
@@ -1343,7 +1247,7 @@ class SectionLane(cl.Lane):
         work = []
         for u in units:
             state = unit_state(u, marks, check_tracked=not self.dry)
-            if state != 'green':
+            if state not in ('green', 'read'):
                 work.append((u, state))
             elif any('%s:%s-start' % (u, stage) in marks for stage in ('claude', 'key')):
                 self.record_carry(u)   # also recovers a crash just after committing the pass
@@ -1472,6 +1376,7 @@ def status():
         units, _ = course_inventory(subj)
         states = {u: unit_state(u, marks) for u in units}
         green = sum(state == 'green' for state in states.values())
+        waiting = sum(state == 'read' for state in states.values())
         backlog = [u for u in units if states[u] == 'backlog']
         cooldown = read_state(d / 'claude-cooldown.json', 0)
         seen = {m.split(':prep-carry:', 1)[1] for m in marks if ':prep-carry:' in m}
@@ -1480,8 +1385,9 @@ def status():
             (states[u] == 'todo' and u.missing_plans() and item['unit'] not in seen) or
             (states[u] == 'backlog' and u.key != item['unit'] and u.key not in item['applied_to'] and
              '%s:write-carry:%s' % (u, item['unit']) not in marks)) for u in units) for item in carry)
-        print('      codex-done %d, green %d, backlog %d, Claude cooldown until %s, carry items pending %d' %
-              (green + len(backlog), green, len(backlog),
+        print('      codex-done %d, green %d, waiting for a key read %d, backlog %d, Claude cooldown until %s, '
+              'carry items pending %d' %
+              (green + waiting + len(backlog), green, waiting, len(backlog),
                dt.datetime.fromtimestamp(cooldown).isoformat(sep=' ', timespec='seconds') if cooldown > time.time()
                else 'none', pending))
         if (d / 'STOPPED').exists():

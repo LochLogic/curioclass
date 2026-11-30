@@ -1,13 +1,13 @@
 # Curio Class section run
 
-Cory set the section run cadence on November 27, 2026. One process per subject writes section plans and their data, then reviews the finished units. Day writing is a later stage of [the course run](../COURSE-RUN.md).
+Cory set the section run cadence on November 27, 2026. One process per subject writes section plans and their data, then reviews the plans of finished units. A separate worker does each unit's key read later (see "After the review"). Day writing is a later stage of [the course run](../COURSE-RUN.md).
 
 | Lane | Course order |
 |---|---|
 | ELA | English language arts grades 4 through 12 |
 | Math | Math grades 1 through 8, algebra I, geometry, algebra II, precalculus, statistics, calculus |
 
-Math kindergarten and the old `math-4` pilot are outside this run. The grade 1 pilot unit is already green. The course inventory ends at the first missing input, including a missing unit plan, frame, DEFAULTS.md or days.csv. The lane processes the units before that course and reports the reason after the review queue drains.
+Math kindergarten and the old `math-4` pilot are outside this run. The course inventory ends at the first missing input, including a missing unit plan, frame, DEFAULTS.md or days.csv. The lane processes the units before that course and reports the reason after the review queue drains.
 
 ## Codex stages
 
@@ -22,15 +22,27 @@ Math kindergarten and the old `math-4` pilot are outside this run. The grade 1 p
 
 A unit whose plans all predate the run goes directly to data. The lane records `<course>:u<uu>:codex-done` in `done.txt` when its Codex work is complete. Prep writes local notes. The text stages commit the text files and merged rows. The other stages that edit course content run the course gate before the job to establish its baseline and again afterward. The lane hands new lines back once and commits through the shared lock, restricted to the stage's paths. A held turn delays the commit. Each commit is pushed.
 
-## Claude review and green units
+## Claude review
 
 After each Codex unit, the lane takes at most one eligible unit from the front of the review queue. One background thread runs the next unit's ELA texts, if needed, and then its prep beside that review, including across a course boundary. The lane joins the thread before another foreground job. At the end of the course list it reviews the remaining queue in order.
 
-The `claude` stage uses Opus 5.5 at high effort. In one session it solves the narrow key packet cold, checks the full section plans and ledger, and reconciles all fixes. It may edit the unit's plans, ledger rows, shared pieces and its own items, wrongs, handbacks, errors and sources rows. It writes both reports in `docs/reviews/<course>/` under the existing `section-refine-<course>-u<uu>-<date>.md` and `answer-key-<course>-u<uu>-<date>.md` names. Each ends with `## Changed for the next unit` and a list or `None.`. With an existing old-chain Opus refine report, the lane runs only the narrow `key` job. Claude receives any new gate lines in one fix call.
+The `claude` stage uses Opus 5.5 at high effort. It reviews the unit's section plans and ledger and fixes what it finds. It may edit the unit's section plans, ledger rows, shared pieces and its own items, wrongs, handbacks, errors and sources rows. It keeps every item id, raises a changed item's `version`, and checks each changed item, and every item scored with it, as one set. It writes `docs/reviews/<course>/section-refine-<course>-u<uu>-<date>.md`, which ends with `## Changed for the next unit` and a list or `None.`. Claude receives any new gate lines in one fix call. An interrupted review still owes its report and its gate.
 
-The packet lives at `build/sections/packets/<course>-u<uu>.md`. It contains the judged items with all columns, their wrong answers, the unit's error register, field 3 exit lines and shapes, shared-piece paths and sizes, and ELA text IDs and paths. During the key read, Opus opens a text, shared piece or day block only when an item requires it. It solves changed items cold again.
+The lane never does the key read. A worker who has reviewed or fixed a unit has seen its answers, so that worker cannot read it cold (2026-11-30).
 
-A **green** unit has all its plans, unit items and a committed answer-key report. An interrupted combined pass still owes both reports and its gate. An existing green unit needs no further model call.
+## After the review
+
+| State | Meaning |
+|---|---|
+| backlog | Codex work is done. The unit waits for its Claude review. |
+| waiting for a key read | The review is done, or the unit already has a recorded key read. The lane's part is over. |
+| green | Every plan and item is present, and `scripts/keyread.py status` says the unit's key read is a **pass**. |
+
+A report file never makes a unit green. If an item changes after a pass, the unit stops being green until a new reader solves that item.
+
+1. The lead starts a key read with a worker who did not write, review or fix the unit. The reader follows [key-read.md](briefs/key-read.md) and fixes nothing.
+2. The lead checks the report. If the read did not pass, a different worker fixes the unit with [key-fix.md](briefs/key-fix.md). That job also makes the matching unit plan (`s*.md`) changes. The Claude review may not edit unit plans, so the fix job also takes any plan points listed in its report. The lead makes the changes only the lead can make.
+3. After the course gate passes, another new reader solves the changed items and every item scored with them. Repeat steps 2 and 3 until `keyread.py status` says pass.
 
 ## Carrying changes forward
 
@@ -40,14 +52,14 @@ At each boundary, including during the final drain, one `sweep` job per affected
 
 ## Read bundles
 
-Each job's prompt ends with a read bundle: the files that job is told to read whole, put in full as they stood just before it (Cory 2026-11-27), so the model spends no turns opening them. The lead rebuilds the unit's skeletons first. Prep, write and Codex refine get AGENTS.md, the section-write brief, the UNIT-PLAN.md rules parts, DEFAULTS.md, the APPROACH file, the unit plan, the skeletons, and the prep notes and plans that exist. Data gets the plan-data brief, data/plans/README.md, LESSON-DAY.md, the unit plan, DEFAULTS.md and its sections' plans. The sweep gets its units' plans. The Claude pass gets only the rule files: its key read solves the packet cold, so plans, prep notes, skeletons and the unit plan stay out. Filtered reads (the ledger, frame.md rows, CSV tables) stay commands. Past 80,000 words (30,000 for prep and a second data half, short jobs that pay for a big prompt on every turn) the largest files are listed as paths instead. Every job is also told to make its writes in as few tool calls as it can. The files on disk stay one per section.
+Each job's prompt ends with a read bundle: the files that job is told to read whole, put in full as they stood just before it (Cory 2026-11-27), so the model spends no turns opening them. The lead rebuilds the unit's skeletons first. Prep, write and Codex refine get AGENTS.md, the section-write brief, the UNIT-PLAN.md rules parts, DEFAULTS.md, the APPROACH file, the unit plan, the skeletons, and the prep notes and plans that exist. Data gets the plan-data brief, data/plans/README.md, LESSON-DAY.md, the unit plan, DEFAULTS.md and its sections' plans. The sweep gets its units' plans. The Claude review gets only the rule files, and opens the plans it reviews itself. Filtered reads (the ledger, frame.md rows, CSV tables) stay commands. Past 80,000 words (30,000 for prep and a second data half, short jobs that pay for a big prompt on every turn) the largest files are listed as paths instead. Every job is also told to make its writes in as few tool calls as it can. The files on disk stay one per section.
 
 ## Limits, stops and resume
 
 - A Claude usage limit keeps the same unit at the front. The lane saves the reset time locally and continues Codex work. An unreadable or missing reset time gives a 60-minute cooldown. A sign-in failure stops the lane.
 - A Codex usage limit switches the lane to reviewing the backlog. It honors Claude cooldowns and retries the pending Codex work at hourly intervals. When Codex is unavailable for a sweep, Opus sees outstanding lessons for its unit in the already scheduled review. A Codex denial with an empty queue writes the usual stop note. A limited attempt restores its unfinished edits to the course files it owns before another unit uses them.
 - During a cooldown with no eligible work, the lane sleeps and checks the stop files at least every 30 seconds. `build/sections/STOP` stops both lanes and `build/sections/<subject>/STOP` stops one at its next check. A background job joins before exit.
-- A gentle stop wastes no work: `bash scripts/section_gentle_stop.sh <subject>` waits for the lane's next commit line ("done <stage>", or a unit going green or codex-done; prep and texts lines are skipped because they can end beside a Claude pass) or a Codex limit line, writes the subject's STOP at once, and waits for the lane to exit. The next stage meets the STOP before its model call.
+- A gentle stop wastes no work: `bash scripts/section_gentle_stop.sh <subject>` waits for the lane's next commit line ("done <stage>", or a unit that is reviewed or codex-done; prep and texts lines are skipped because they can end beside a Claude pass) or a Codex limit line, writes the subject's STOP at once, and waits for the lane to exit. The next stage meets the STOP before its model call.
 - A twice-failed model job, a refused Codex model, a changed course with no gate baseline, unexpected course paths, or a script error stops the lane with a reason. The gate pileup limit is more than ten lines plus one per section written in the course, where lines means the course's failing lines now (index-reports orphans left out) minus its level when the lane first read it (`start`). A line left by several passes counts once. Its counters persist in `counts.json`.
 - A stop writes `build/sections/<subject>/STOPPED` with the reason and resume command. On restart, the lane reconstructs the FIFO queue from the completed stages and files, including data finished by the old chain. Stage start and completion marks distinguish an unfinished review from a finished report. Landed outputs are gated and committed where complete. Missing outputs resume the applicable job. A limited or interrupted sweep stays eligible until its applications are recorded.
 
@@ -57,8 +69,8 @@ Each job's prompt ends with a read bundle: the files that job is told to read wh
     python -X utf8 scripts/section_run.py run <subject>
     python -X utf8 scripts/section_run.py status
 
-A dry run saves prompts, rendered kit jobs, packets and state under the subject's `dry/` directory. It makes no model calls, gate runs or commits. It supplies one example carry list to exercise the sweep. In a bounded preview of two or more units, if the first units all have plans, the last sample slot shows the first unit needing a write when one exists.
+A dry run saves prompts, rendered kit jobs and state under the subject's `dry/` directory. It makes no model calls, gate runs or commits. It supplies one example carry list to exercise the sweep. In a bounded preview of two or more units, if the first units all have plans, the last sample slot shows the first unit needing a write when one exists.
 
 Each live subject has its own `RUNNING` PID and keeps the machine awake. Start it in its own terminal or detached process. An active section lane or an older `codex_lane.py` subject lane without a stop file prevents a second start. Sign in to the bundled Claude CLI before the first run. It uses a scoped tool list and a session ID so a gate fix can resume the review.
 
-`status` reads each lane's last log line, stop reason, Codex-complete total (including green), green count, backlog length, active Claude cooldown and number of carry lists still awaiting a prep or sweep. It totals usage by stage. `usage.csv` records each model call's course, unit, stage, model, effort, result, minutes, input and output token counts, and reported Claude cost.
+`status` reads each lane's last log line, stop reason, Codex-complete total (including green and waiting units), green count, number of units waiting for a key read, backlog length, active Claude cooldown and number of carry lists still awaiting a prep or sweep. It totals usage by stage. `usage.csv` records each model call's course, unit, stage, model, effort, result, minutes, input and output token counts, and reported Claude cost. Its old `key` rows are from before 2026-11-30, when the lane did its own key read.
