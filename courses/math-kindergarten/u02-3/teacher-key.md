@@ -29,11 +29,13 @@ Observed errors: L: Visits a square twice while counting the repaired route..
 
 ## s02-X26
 
-Seven unique links, no extra mug.
+Only the close-together column ringed.
 
-Shown: Seven unique links, no extra mug. | Not yet seen: Calls longer column more because of spacing. (B).
+The spread-out column has nine mugs; the close-together column has ten. Links and counting marks are optional and not scored. Ringing both is not yet seen and gets no letter by itself.
 
-Observed errors: B: Calls longer column more because of spacing..
+Shown: Only the close-together column ringed. | Not yet seen: Rings only the spread-out column. (B).
+
+Observed errors: B: Rings only the spread-out column. If the child was seen skipping or repeating a mug, record K or L instead.
 
 ## s02-O26
 

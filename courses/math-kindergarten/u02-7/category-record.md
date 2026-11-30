@@ -13,11 +13,11 @@ Invented for practice.
 
 Sort these pictures onto their mats.
 
-Write the circle group's number.
-
 Write the square group's number.
 
 Write the triangle group's number.
+
+Write the circle group's number.
 
 Put the mats from fewest to most.
 

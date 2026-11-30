@@ -13,9 +13,9 @@ Invented for practice.
 
 Join partners on the second comparison sheet.
 
-Write the lower left group's number.
+Write the left snail group's number.
 
-Write the lower right group's number.
+Write the right snail group's number.
 
 Ring both groups if they have the same number.
 

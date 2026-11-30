@@ -61,9 +61,9 @@ Observed errors: I: Five called fewer than three..
 
 ## s02-X24
 
-Brushes shown as the group with more, with any valid reason shown on the paper. Samples: six matches and three extra brushes; six pairs crossed off and three brushes left; or complete count marks for both groups.
+Brushes shown as the group with more, with any valid reason shown on the paper. Samples: six matches and three extra brushes; six pairs crossed off and three brushes left; or complete count marks for both groups, with the brushes marked as more.
 
-Shown: Brushes shown as the group with more, with any valid reason shown on the paper. Samples: six matches and three extra brushes; six pairs crossed off and three brushes left; or complete count marks for both groups. | Not yet seen: Calls brushes fewer despite their extras. (I).
+Shown: Brushes shown as the group with more, with any valid reason shown on the paper. Samples: six matches and three extra brushes; six pairs crossed off and three brushes left; or complete count marks for both groups, with the brushes marked as more. | Not yet seen: Calls brushes fewer despite their extras. (I).
 
 Observed errors: I: Calls brushes fewer despite their extras..
 

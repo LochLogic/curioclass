@@ -195,9 +195,9 @@ Observed errors: H: Added tab but says nine remains and writes 9..
 
 Also retain the day 23 creation papers with feedback and revisions: Gm23 is any countable group larger than five (six is one shown sample); Ge23 is eight marks. These provide the creation evidence; do not ask again.
 
-Retained two/three matches and counts, three more and two fewer; equal sixes match with no extras, with heard counting reason.
+Retained two/three matches and counts, three more and two fewer; equal sixes match with no extras, with heard counting reason; s02-Gm23 has more than five marks and s02-Ge23 has eight.
 
-Shown: Retained two/three matches and counts, three more and two fewer; equal sixes match with no extras, with heard counting reason. | Not yet seen: Acknowledges extras in three but calls three fewer. (I).
+Shown: Retained two/three matches and counts, three more and two fewer; equal sixes match with no extras, with heard counting reason; s02-Gm23 has more than five marks and s02-Ge23 has eight. | Not yet seen: Acknowledges extras in three but calls three fewer. (I).
 
 Observed errors: I: Acknowledges extras in three but calls three fewer..
 

@@ -47,6 +47,8 @@ Observed errors: D: All eight moved for a request of five tags..
 
 Four/4, five/5, six/6, increasing.
 
+Read the pairing from the number copied beside each outlined tower. Formation is not scored; accept readable reversals. If a number cannot be read, its pairing is not yet seen, not M.
+
 Shown: Four/4, five/5, six/6, increasing. | Not yet seen: Counts four correctly but labels 6. (M).
 
 Observed errors: M: Counts four correctly but labels 6..
