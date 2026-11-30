@@ -123,7 +123,7 @@ Answer: un-work-a-ble; re-con-sid-er-ing. un- means not, re- means again, -able 
 
 Look for: Shape: actual whole-word decoding alone and in context; never infer speech from paper. | Day 29 children 1 to 5; day 31 children 6 to 10; day 32 children 11 to 15; day 33 children 16 to 20; day 34 children 21 to 25; day 37 children 26 to 30. Each later group uses five existing reading minutes, replacing optional conferences. | Earlier written feedback precedes each independently observed correction. The day 29 group corrects day 30 and is finalized day 31. Later groups remain diagnostic until actual feedback and a later correction; finalize eligible late evidence day 38, leave any missing component blank.
 
-Samples: Observer: reads both whole words alone/in sentence; identifies bases, prefixes and familiar suffixes. | Says working for unworkable without reading every part.
+Samples: Observer: reads both whole words accurately, alone and in the sentences, using every printed part. | Says working for unworkable without reading every part.
 
 Wrong: Says working for unworkable without reading every part. (H).
 
@@ -137,6 +137,6 @@ Answer: Names a substantive change and explains its benefit to the intended read
 
 Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision. | Shape: explain one actual revision benefit.
 
-Samples: Names a substantive change and explains its benefit to the intended reader. | I copied the same words in green.
+Samples: I changed thing to rain beads so my reader can picture what shines. | I copied the same words in green.
 
 Wrong: I copied the same words in green. (S).

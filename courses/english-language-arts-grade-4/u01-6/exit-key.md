@@ -15,7 +15,7 @@ Source: g4-u1-01, January 17 four-step invitation and final two-line sign.
 
 Shape: Compose one introduction for an unfamiliar reader from a new source pairing.
 
-Ben changed his display sign. This explanation compares its directions with its invitation to choose. Other clear introductions identifying the display and change work.
+The class display sign changed from Ben's four-step first version to a shorter invitation to choose. Other clear introductions identifying the display and change work. No reason for the change is required.
 
 - AE: He changed it.
 - O: Visitors paid for tickets to enter.

@@ -8,10 +8,14 @@ teacher_note: Release only with day 23 exit. Print in 14-point type, at most two
 ---
 # Day 23 reading
 
+Ben's first version:
+
 Choose a card.  
 Unfold it.  
 Notice something new.  
 Leave a card if you wish.
+
+The final sign:
 
 Here are things we noticed.  
 You may read, listen or add your own.

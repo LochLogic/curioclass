@@ -6,7 +6,7 @@ A report file is not a pass. A unit counts as read only when this script says so
     python -X utf8 scripts/keyread.py view <run> <file> --for a,b|none   one more card, sheet, picture or text, answers
                                                              left out; --for names the items that use it
     python -X utf8 scripts/keyread.py reveal <run>               the keys, only once answers.csv has every item
-    python -X utf8 scripts/keyread.py close <run> --report <docs/reviews/...md> [--bad a,b] [--exposed a,b]
+    python -X utf8 scripts/keyread.py close <run> --report <docs/reviews/...md> [--bad a,b] [--exposed a,b] [--unsolved a,b]
                                                              [--open "what is left"]
     python -X utf8 scripts/keyread.py record <course> <unit|plan-name> --kind key|plan --date D --result pass|fail|incomplete
                                              --cold yes|no|partial|unstated --report <path> [--open "..."]
@@ -23,6 +23,7 @@ hash) and writes reveal.md. close refuses a changed answers file and works the r
   stands: it needs a new run by a new reader (pack --ids). A key that changed to agree with the answer is fine.
 - an item that prints on a student page the reader was not shown was not solved as a student sees it, and needs one
   too. A day's student page prints an item by its id, [[like-this]].
+- an item named in --unsolved was not solved (something a student has could not be shown), so it stays unread.
 - an item named in --exposed (the reader saw its answer, by any route, before reveal) was not solved cold either.
   The script cannot see what else a reader opened, so every reader says so in the report, even when it is none.
 - every other item, less --bad, is marked read in data/plans/<course>/item-reads.csv with a hash of its task, its key
@@ -67,6 +68,8 @@ KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for
 KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
+KNOWN = re.compile(r'text\b|reserved|reading notes|sources|origin|retired|.*teacher', re.I)   # a text file's ## headings
+TEACHER = re.compile(r'[\s>*_]*teacher[ -]only\b', re.I)                                 # a paragraph that opens like this
 KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
 
 
@@ -145,8 +148,9 @@ def blind(p):
         want = 'student page'
     elif Path(p).parent.name == 'texts':
         want = ('text', 'reserved')
-    out, skip, inside = [], 0, want is None
+    out, skip, inside, note = [], 0, want is None, False
     for ln in t.split('\n'):
+        note = bool(ln.strip()) and not ln.startswith('#') and (note or bool(TEACHER.match(ln)))
         h = re.match(r'(#{1,6})\s+(.*)', ln)
         if h:
             n, title = len(h.group(1)), h.group(2).strip()
@@ -156,7 +160,7 @@ def blind(p):
                 skip = 0
             if not skip and KEYHEAD.search(title):
                 skip = n
-        if inside and not skip and not KEYLINE.match(ln):
+        if inside and not skip and not note and not KEYLINE.match(ln):
             out.append(ln)
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip() + '\n'
 
@@ -195,8 +199,13 @@ def file_hash(f):
 
 
 def no_text(p):
-    """True for a reading text with no student text that can be told apart from its teacher notes."""
-    return Path(p).parent.name == 'texts' and not re.sub(r'(?m)^#.*$', '', blind(p)).strip()
+    """True for a reading text with no student text that can be told apart from its teacher notes, or with unmarked
+    sections under headings this script does not know, which it would leave out."""
+    if Path(p).parent.name != 'texts':
+        return False
+    raw = Path(p).read_text(encoding='utf-8', errors='replace')
+    odd = [h for h in re.findall(r'(?m)^## +(.*)', raw) if not KNOWN.match(h)]
+    return bool(odd and not MARKED.search(raw)) or not re.sub(r'(?m)^#.*$', '', blind(p)).strip()
 
 
 def refusal(p):
@@ -485,7 +494,7 @@ def append(path, cols, rows):
         safe_write.replace(path, dump(cols, old + rows))
 
 
-def close(run, report, bad=(), still='', exposed=()):
+def close(run, report, bad=(), still='', exposed=(), unsolved=()):
     st = state(run)
     if not st.get('locked'):
         sys.exit('keyread: reveal first')
@@ -495,9 +504,9 @@ def close(run, report, bad=(), still='', exposed=()):
         sys.exit('keyread: answers.csv changed after it was locked')
     if not (ROOT / report).is_file() or not report.replace('\\', '/').startswith('docs/reviews/'):
         sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
-    unknown = (set(bad) | set(exposed)) - set(st['items'])
+    unknown = (set(bad) | set(exposed) | set(unsolved)) - set(st['items'])
     if unknown:
-        sys.exit('keyread: --bad or --exposed names items not in this run: ' + ', '.join(sorted(unknown)))
+        sys.exit('keyread: --bad, --exposed or --unsolved names items not in this run: ' + ', '.join(sorted(unknown)))
     if any(r['report'] == report.replace('\\', '/') and r['run'] != run for r in records()):
         sys.exit('keyread: that report belongs to an earlier read; write a new one')
     course, unit = st['course'], st['unit']
@@ -508,7 +517,7 @@ def close(run, report, bad=(), still='', exposed=()):
         redo |= {i for i, h in v.items() if i not in now or page_hash(ROOT / p, now[i], every) != h}
     for p, on in student_pages(course, unit, list(now.values()))[0].items():
         redo |= {i for i in on if i not in st['pages'].get(p, {})}         # a page this reader was not shown
-    redo |= set(exposed)
+    redo |= set(exposed) | set(unsolved)
     ok = [i for i in st['items'] if i not in redo and i not in bad]
     today = datetime.date.today().isoformat()
     path = plans(course) / 'item-reads.csv'
@@ -527,6 +536,8 @@ def close(run, report, bad=(), still='', exposed=()):
         note.append('not settled: ' + ', '.join(sorted(bad)))
     if exposed:
         note.append('answer seen before reveal: ' + ', '.join(sorted(exposed)))
+    if unsolved:
+        note.append('not solved: ' + ', '.join(sorted(unsolved)))
     cold = 'yes' if not exposed else 'no' if set(exposed) == set(st['items']) else 'partial'
     append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
         course=course, unit=unit, kind='key', date=today, result=result, cold=cold,
@@ -535,7 +546,7 @@ def close(run, report, bad=(), still='', exposed=()):
     save(st)
     print('%s unit %s: %s (%d of %d items in this run marked read)' % (course, unit, result, len(ok), len(st['items'])))
     if redo:
-        print('changed since the packet, printed on a page not shown, or seen before reveal, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
+        print('changed since the packet, printed on a page not shown, seen before reveal or not solved, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
     if left:
         print('%d items of the unit not read as they now stand' % len(left))
     return result
@@ -788,6 +799,32 @@ def self_test():
         reveal(run)
         (ROOT / 'docs/reviews' / c / 'r8.md').write_text('x', encoding='utf-8')
         assert close(run, 'docs/reviews/%s/r8.md' % c) == 'pass'
+        run = pack(c, 1, ids=['X2'])                                     # an item the reader could not solve
+        fill(run)
+        reveal(run)
+        (ROOT / 'docs/reviews' / c / 'r9.md').write_text('x', encoding='utf-8')
+        assert close(run, 'docs/reviews/%s/r9.md' % c, unsolved=['X2']) == 'incomplete' and unread(c, 1) == ['X2']
+        assert 'not solved: X2' in status(c, 1)[1]
+        run = pack(c, 1, ids=['X2'])
+        fill(run)
+        reveal(run)
+        (ROOT / 'docs/reviews' / c / 'r10.md').write_text('x', encoding='utf-8')
+        assert close(run, 'docs/reviews/%s/r10.md' % c) == 'pass'
+        lone = un / 'conference.md'                                      # a teacher note on a page named like a card
+        lone.write_text('---\npiece: story\n---\n# Prompts\n\nTeacher only. Seven tabs.\n', encoding='utf-8')
+        assert not refusal(lone) and 'Seven' not in blind(lone)
+        lone.write_text('# Prompts\n\nTeacher only. Seven\ntabs.\n\nCount the tabs.\n', encoding='utf-8')
+        assert 'Count' in blind(lone) and 'Seven' not in blind(lone) and blind(lone).count('tabs') == 1
+        lone.unlink()
+        td = ROOT / 'courses' / c / 'texts'                              # sections that would be left out
+        td.mkdir(exist_ok=True)
+        book = td / 'zz-parts.md'
+        book.write_text('## Reading notes\n\nNotes.\n\n## Text\n\n## Part 1\n\nOnce.\n\n## Reserved: A card\n\nCard.\n', encoding='utf-8')
+        assert no_text(book)
+        book.write_text('## Reading notes\n\nNotes.\n\n## Text\n\n<!-- reading-text:start -->\n## Part 1\n\nOnce.\n'
+                        '<!-- reading-text:end -->\n', encoding='utf-8')
+        assert not no_text(book) and 'Once.' in blind(book) and 'Notes.' not in blind(book)
+        book.unlink()
         assert sha('a\r\nb') == sha('a\nb') != sha('a b')
         rows[1]['samples'] = 'new'
         write()
@@ -826,6 +863,7 @@ def main():
     p.add_argument('--report', required=True)
     p.add_argument('--bad', default='')
     p.add_argument('--exposed', default='')
+    p.add_argument('--unsolved', default='')
     p.add_argument('--open', default='')
     p = sub.add_parser('record')
     p.add_argument('course')
@@ -844,7 +882,7 @@ def main():
     elif a.cmd == 'reveal':
         reveal(a.run)
     elif a.cmd == 'close':
-        close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed))
+        close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed), ids(a.unsolved))
     elif a.cmd == 'record':
         record(a)
     else:

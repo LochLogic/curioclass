@@ -23,6 +23,6 @@ Answer: Explains how a change responding to day 33 feedback clarifies the source
 
 Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision. | Shape: explain one actual revision benefit.
 
-Samples: Explains how a change responding to day 33 feedback clarifies the source and own-writing connection. | I copied the same words in green.
+Samples: I added the words wheel and barrow beside my split line, so listeners can see how the poem helped my writing. | I copied the same words in green.
 
 Wrong: I copied the same words in green. (S).

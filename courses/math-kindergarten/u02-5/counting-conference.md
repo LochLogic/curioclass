@@ -8,7 +8,7 @@ credit: All ours.
 ---
 # Counting conference prompts
 
-Teacher only. Seven tabs on first tray; ten on separate second tray. Five assigned children daily. Five separate prompts, 45 seconds each and 15 seconds notes, four minutes per child. Spread first seven between prompts two and three; indicate opposite start before prompt four. Reset quietly. No coaching or result shown.
+Teacher only. Seven tabs on first tray; ten on separate second tray. Print conference-tabs.md twice and cut every tab out; set three aside from the first tray. Five assigned children daily. Five separate prompts, 45 seconds each and 15 seconds notes, four minutes per child. Spread first seven between prompts two and three; indicate opposite start before prompt four. Reset quietly. No coaching or result shown.
 
 ## Day 34, children 1 to 5
 

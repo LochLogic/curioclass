@@ -149,6 +149,6 @@ Answer: Classroom spill, hiding, Mina's help and later response connect his dism
 
 Look for: connected character depth | classroom setting | turning event | several actual thoughts/words/actions | feedback 13, revise 14, score 15
 
-Samples: In the classroom Ben hides his hands after the spill, then gathers seeds with Mina. In N13 he crosses out nothing after her response, notices chair sounds and seed texture, and asks to share aloud. Her response is a turning event. | He is brave.
+Samples: In the classroom Ben hides his hands after the spill, then gathers seeds with Mina. In N13 he crosses out the word "nothing" after her response, notices chair sounds and seed texture, and asks to share aloud. Her response is a turning event. | He is brave.
 
 Wrong: He is brave. (D).

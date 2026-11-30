@@ -33,7 +33,7 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Fragment repair, 36b: scored from your convention slips. Write nothing here.
 
-Answer: attaches dependent clause to complete thought. These teacher-only illustrations are not practice prompts.
+Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent. These teacher-only illustrations are not practice prompts.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
@@ -47,7 +47,7 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Run-on repair, 36b: scored from your convention slips. Write nothing here.
 
-Answer: separates fused independent clauses. These teacher-only illustrations are not practice prompts.
+Answer: correctly joins or separates fused independent clauses. These teacher-only illustrations are not practice prompts.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 

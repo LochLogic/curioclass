@@ -23,7 +23,7 @@ Answer: Hughes's movement and rest help Ben notice the kitchen chair and room fo
 
 Look for: Shape: prepared source-based live exchange. | Hear children 25 to 30 on day 10, 1 to 12 on day 11, 13 to 24 on day 15. | About 45 seconds per child; record a source detail and an actual response to the partner. | Paper preparation and reflection are separate, never oral evidence.
 
-Samples: Hughes's movement and rest help Ben notice the kitchen chair and room for movement. Use located evidence and respond to the actual partner. | Hughes describes Ben's actual kitchen.
+Samples: Hughes's dancing and rest help Ben notice the kitchen chair pulled back for his arms. You noticed the tree. It also helps Ben think about making room to be still. | Hughes describes Ben's actual kitchen.
 
 Wrong: Hughes describes Ben's actual kitchen. (O).
 

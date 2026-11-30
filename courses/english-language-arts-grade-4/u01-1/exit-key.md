@@ -65,7 +65,7 @@ Answer: Argument and holds its ground imagine a contest between the door and wed
 
 Look for: Argument and holds its ground imagine a contest between the door and wedge; resistance is a supported interpretation. | Accept other supported responses. | Shape: one image-meaning explanation
 
-Samples: Argument and holds its ground imagine a contest between the door and wedge; resistance is a supported interpretation. | The door speaks with a real mouth.
+Samples: The door pushes to close like someone arguing, but the wedge holds its ground. The door seems stubborn. | The door speaks with a real mouth.
 
 Wrong: The door speaks with a real mouth. (Y).
 
