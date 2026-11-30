@@ -11,7 +11,7 @@ teacher_note: Read every word aloud. Use 18 point print; no independent reading.
 
 Invented for practice.
 
-Join partners on the first comparison sheet.
+Join partners in this tab picture.
 
 Write the left tab group's number.
 

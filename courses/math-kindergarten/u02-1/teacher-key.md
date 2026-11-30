@@ -37,8 +37,10 @@ Observed errors: K: Omits one bear when moving..
 
 ## s02-O20
 
-Still ten; none came or went.
+Naming ten is not required. Accept the same meaning, such as "You only moved them." A total or a recount alone gives no reason; mark the reason not yet seen.
 
-Shown: Still ten; none came or went. | Not yet seen: More because the moved group spreads wider. Diagnose only from the observed action or heard words.
+The number stayed the same; none came or went.
 
-Observed errors: B: More because the moved group spreads wider..
+Shown: The number stayed the same; none came or went. | Not yet seen: Fewer because the disks are closer together. Diagnose only from the observed action or heard words.
+
+Observed errors: B: Fewer because the disks are closer together..

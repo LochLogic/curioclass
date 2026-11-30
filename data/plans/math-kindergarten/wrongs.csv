@@ -167,7 +167,7 @@ s01-W15,No amount connected to the count.,,,x,Descriptive last-word conversation
 s02-X19,Omits one requested clip.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O19,Repeats the sequence without naming its total.,,,A,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X20,Omits one bear when moving.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O20,More because the moved group spreads wider.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O20,Fewer because the disks are closer together.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X21,Calls drums more because the pictures are larger.,,,N,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O21,Rings have more because their pictures are bigger.,,,N,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X22,Skips a crayon during observed matching.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -189,7 +189,7 @@ s02-O29,Eight called fewer.,,,I,Assign this letter only from the action or heard
 s02-X30,Counts six correctly but rings 3.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O30,Repeats the count sequence without naming its total.,,,A,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X31,Draws five disks and says the wider arrangement needs more disks.,,,B,The revised item has no numeral demand. Assign B only from the heard spacing claim; an unexplained wrong picture does not establish B.
-s02-O31,Wider means nine.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O31,It does not fit; closer together means fewer.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X32,Moves all ten after losing requested stop.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O32,Moves all eight despite a request for five.,,,D,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X33,Draws one dot for zero.,,,O,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -201,7 +201,6 @@ s02-O35,All eight moved for a request of five tags.,,,D,Assign this letter only 
 s02-X36,Counts four correctly but labels 6.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O36,Adds one but says the number stays two.,,,H,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X37,Adds one but says total stayed five.,,,H,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O37,Still four after one joins.,,,H,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X38,Represents both correctly but calls eight fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O38,Seven called fewer after acknowledging extras.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X39,Acknowledges extras in eight but calls eight fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -2054,3 +2053,4 @@ s08-G135-9,Does not check both pictured parts.,,,x,Describe this practice respon
 s08-G135-10,Does not check both pictured parts.,,,x,Describe this practice response; no misconception inferred without an observed action.
 s08-A138-less,"Joins the moved sail instead, shows ten on the mat.",9+1,10,C,Use C only when joining instead of removal is observed; other wrong pictures get descriptive notes.
 s08-A138-less,Keeps nine without an observed action.,,,x,"Describe this response; D specifically concerns an unchanged total after addition, not this removal."
+s02-O37,Still six after one joins.,,,H,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.

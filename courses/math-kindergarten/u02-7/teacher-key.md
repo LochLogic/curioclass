@@ -85,9 +85,11 @@ Observed errors: H: Says still nine after adding one and writes 9..
 
 ## s02-F2reason-41
 
-One, two; one, two, three. Three has more.
+Hear the amount in each group, counted aloud or named after counting, and which group has more or fewer. Saying both counting sequences is not required. Accept 'three is more' or 'two is fewer'.
 
-Shown: One, two; one, two, three. Three has more. | Not yet seen: Counts both but calls three fewer. (I).
+I counted two and three. Three is more than two.
+
+Shown: I counted two and three. Three is more than two. | Not yet seen: Counts both but calls three fewer. (I).
 
 Observed errors: I: Counts both but calls three fewer..
 
@@ -101,9 +103,11 @@ Observed errors: J: Says 4 greater because print larger..
 
 ## s02-F2reason-42
 
-One, two; one, two, three. Three has more.
+Hear the amount in each group, counted aloud or named after counting, and which group has more or fewer. Saying both counting sequences is not required. Accept 'three is more' or 'two is fewer'.
 
-Shown: One, two; one, two, three. Three has more. | Not yet seen: Counts both but calls three fewer. (I).
+I counted two and three. Three is more than two.
+
+Shown: I counted two and three. Three is more than two. | Not yet seen: Counts both but calls three fewer. (I).
 
 Observed errors: I: Counts both but calls three fewer..
 
@@ -157,11 +161,11 @@ Observed errors: G: Correct counts but order 6, 4, 2..
 
 ## s02-A44-M1
 
-Use dated O20/O31 words for the explanation component only when heard. Paper rearrangement alone cannot prove an explanation; unheard language stays not yet seen.
+Judge first responses and any revision separately. Use dated words from O20 or O31 for the explanation part, only when heard. Either one is enough. Accept any words with the same meaning, such as "You only moved them." A total or a recount alone does not show this part. Paper rearrangement alone cannot prove an explanation; unheard language stays not yet seen.
 
-Seven altogether, unchanged by arrangement or starting point, from retained M1.
+Counting part shown: seven in all, unchanged by spreading or a new start. Explanation part shown: in O20 or O31, the child's recorded words say the number stayed the same because none came or went. If not heard, mark only that part not yet seen.
 
-Shown: Seven altogether, unchanged by arrangement or starting point, from retained M1. | Not yet seen: Observed skipped tab in the original count. (K).
+Shown: Counting part shown: seven in all, unchanged by spreading or a new start. Explanation part shown: in O20 or O31, the child's recorded words say the number stayed the same because none came or went. If not heard, mark only that part not yet seen. | Not yet seen: Observed skipped tab in the original count. (K).
 
 Observed errors: K: Observed skipped tab in the original count..
 
@@ -175,25 +179,27 @@ Observed errors: D: Continues past the requested seven..
 
 ## s02-A44-M3
 
-Retained boxes: 6, 0, 8, 3, 10, 1, 9, 4, 2, 7, 5.
+Use the original day 35 student page, both sides. Use the two number record sheets only if the child first did M3 on day 44. Judge first work and revisions separately.
 
-Shown: Retained boxes: 6, 0, 8, 3, 10, 1, 9, 4, 2, 7, 5. | Not yet seen: Labels the empty box 1. (E).
+Retained day 35 answers, in reading order: 6, 0, 8, 3, 10, 1, 9, 4, 2, 7, 5.
+
+Shown: Retained day 35 answers, in reading order: 6, 0, 8, 3, 10, 1, 9, 4, 2, 7, 5. | Not yet seen: Labels the empty box 1. (E).
 
 Observed errors: E: Labels the empty box 1..
 
 ## s02-A44-F1
 
-For a without-recounting claim, use an observed one-more strategy or dated O37 words. A correct numeral alone does not establish the strategy.
+For a without-recounting claim, use an observed one-more strategy or dated O37 words. A correct numeral, the word 'seven' alone, or counting all the objects from one does not show the strategy. Judge first work and any revision separately. Give no new task.
 
-Retained full five circled, extra tab marked in tenth cell, new numeral 10.
+Paper part shown: top five circled, bottom right cell marked, 10 written. Without-recounting part shown: a seen one-more strategy, or recorded words that give one, such as 'Seven is one more than six.' If neither was seen or heard, mark only that part not yet seen.
 
-Shown: Retained full five circled, extra tab marked in tenth cell, new numeral 10. | Not yet seen: Added tab but says nine remains and writes 9. (H).
+Shown: Paper part shown: top five circled, bottom right cell marked, 10 written. Without-recounting part shown: a seen one-more strategy, or recorded words that give one, such as 'Seven is one more than six.' If neither was seen or heard, mark only that part not yet seen. | Not yet seen: Added tab but says nine remains and writes 9. (H).
 
 Observed errors: H: Added tab but says nine remains and writes 9..
 
 ## s02-A44-F2
 
-Also retain the day 23 creation papers with feedback and revisions: Gm23 is any countable group larger than five (six is one shown sample); Ge23 is eight marks. These provide the creation evidence; do not ask again.
+Judge first work and any revision separately. Also retain the day 23 creation papers with feedback and revisions: Gm23 is any countable group larger than five (six is one shown sample); Ge23 is eight marks. These provide the creation evidence; do not ask again.
 
 Retained two/three matches and counts, three more and two fewer; equal sixes match with no extras, with heard counting reason; s02-Gm23 has more than five marks and s02-Ge23 has eight.
 
@@ -210,6 +216,8 @@ Shown: Retained choices: 8 over 4, 9 over 6, both threes; recorded quantity or c
 Observed errors: J: Explains that 4 is greater because its print is larger..
 
 ## s02-A44-F4
+
+Take membership from the traced cards, count from the written numbers and order from the teacher's written record. Judge the first day 42 work and the day 43 revision separately.
 
 Retained fresh F4: two circles, four squares, six triangles, labels 2/4/6, mats circle-square-triangle.
 

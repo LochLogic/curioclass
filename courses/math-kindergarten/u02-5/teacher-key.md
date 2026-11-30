@@ -79,9 +79,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-34
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 
@@ -119,9 +121,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-35
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 
@@ -159,9 +163,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-36
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 

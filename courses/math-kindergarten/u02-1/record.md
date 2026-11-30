@@ -122,4 +122,4 @@ Name: __________________  Communication/motor support: __________________
 | 42 | | | | | | |
 | 43 | | | | | | |
 
-After class: five minutes daily counting feedback, fifteen for day 35 numeral records, five per final reason domain per collection day, fifteen for day 42 sorting, ten for day 40 mid-unit closure, thirty after day 44 for earlier records. First-made day 44 evidence receives feedback and day 45 revision before judgment.
+After class: five minutes daily counting feedback, fifteen for day 35 numeral records, five per final reason domain per collection day, twenty to trace day 42 sorting cards, fifteen for day 42 sorting feedback, at most ten to trace cards changed on day 43, ten for day 40 mid-unit closure, thirty after day 44 for earlier records. First-made day 44 evidence receives feedback and day 45 revision before judgment.

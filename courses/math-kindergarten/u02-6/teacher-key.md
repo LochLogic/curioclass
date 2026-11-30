@@ -21,11 +21,13 @@ Observed errors: H: Adds one but says total stayed five..
 
 ## s02-O37
 
-Five, one more than four.
+Accept any right way to find it, such as saying the word after six. The word 'seven' alone does not tell how. Counting every moon is a right way here, but it does not show the without-recounting part of s02-A44-F1.
 
-Shown: Five, one more than four. | Not yet seen: Still four after one joins. Diagnose only from the observed action or heard words.
+Seven is one more than six.
 
-Observed errors: H: Still four after one joins..
+Shown: Seven is one more than six. | Not yet seen: Still six after one joins. Diagnose only from the observed action or heard words.
+
+Observed errors: H: Still six after one joins..
 
 ## s02-X38
 
@@ -93,9 +95,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-37
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 
@@ -133,9 +137,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-38
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 
@@ -173,9 +179,11 @@ Observed errors: A: Repeats sequence with no total..
 
 ## s02-M1c-39
 
-Seven; only positions changed.
+No reason is required. Counting again is allowed; note it.
 
-Shown: Seven; only positions changed. | Not yet seen: Says eight because spread changed. (B).
+Seven.
+
+Shown: Seven. | Not yet seen: Says eight because spread changed. (B).
 
 Observed errors: B: Says eight because spread changed..
 
@@ -293,9 +301,11 @@ Observed responses, x (no diagnostic group): Rings only one 3, without a valid e
 
 ## s02-F2reason-40
 
-One, two; one, two, three. Three has more.
+Hear the amount in each group, counted aloud or named after counting, and which group has more or fewer. Saying both counting sequences is not required. Accept 'three is more' or 'two is fewer'.
 
-Shown: One, two; one, two, three. Three has more. | Not yet seen: Counts both but calls three fewer. (I).
+I counted two and three. Three is more than two.
+
+Shown: I counted two and three. Three is more than two. | Not yet seen: Counts both but calls three fewer. (I).
 
 Observed errors: I: Counts both but calls three fewer..
 

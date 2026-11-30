@@ -37,11 +37,13 @@ Observed errors: B: Draws five disks and says the wider arrangement needs more d
 
 ## s02-O31
 
-Still eight; none came or went.
+Either part answers this stem: "There are still nine" after counting again, or "None came or went." Only the second shows the explanation part of s02-A44-M1.
 
-Shown: Still eight; none came or went. | Not yet seen: Wider means nine. Diagnose only from the observed action or heard words.
+Still nine; none came or went.
 
-Observed errors: B: Wider means nine..
+Shown: Still nine; none came or went. | Not yet seen: It does not fit; closer together means fewer. Diagnose only from the observed action or heard words.
+
+Observed errors: B: It does not fit; closer together means fewer..
 
 ## s02-X32
 
