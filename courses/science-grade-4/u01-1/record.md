@@ -31,7 +31,7 @@ Return the packet during day 16 Cleanup paper pickup.
 
 Item 1 components: speed-energy relation; repeated evidence; transfer at contact; effect-to-energy reasoning.
 Item 2a components: varied speed; observable outcome.
-Item 2b components: both objects' changes; evidence-supported prediction; sound; account-based warming.
+Item 2b components: both objects' changes; evidence-supported prediction; sound; slight warming.
 
 Use the next-unit readiness record separately: sunlit square plus sunlight cause.
 Route gaps to day 18, not the day 16 anchor.

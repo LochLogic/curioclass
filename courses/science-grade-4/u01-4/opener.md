@@ -16,7 +16,7 @@ Use the operational Day blocks in the section plan. Every meeting is 45 minutes.
 
 ## Before class
 
-Print missing-trial.md; correct-overlays.md; meaning-labels.md; evidence-tags.md; one-receiver.md; station-page.md. Print the section's exit cards separately, half a sheet each. Keep each covered until its day. Keep key-unit-2.md, key-unit.md teacher-only. Read the single record scale in ../u01-1/record.md. Do not distribute answers with cards.
+Print missing-trial.md; correct-overlays.md; meaning-labels.md; evidence-tags.md; one-receiver.md. Print the section's exit cards separately, half a sheet each. Keep each covered until its day. Keep key-unit-2.md, key-unit.md teacher-only. Read the single record scale in ../u01-1/record.md. Do not distribute answers with cards.
 
 ## Equipment, records and access
 

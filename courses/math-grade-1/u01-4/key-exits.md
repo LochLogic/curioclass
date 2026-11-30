@@ -43,12 +43,12 @@ Make a labeled display with one mark for each animal.
 
 Answer: Winged 8 marks, finned 3 marks, spiky 1 mark.
 
-Mark every mixed slip once in its group. The spiky creature has points all around it; the other creatures show wings or fins. Read these labels aloud without giving counts. Accept picture or word labels. A group drawn as pictures of its own animal is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter.
+Mark every mixed animal once in its group. The spiky creature has points all around it; the other creatures show wings or fins. Read these labels aloud without giving counts. Accept picture or word labels. A group drawn as pictures of its own animal is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter.
 
 Shown: Three labeled groups with 8, 3, 1 marks | Not yet seen: Correct marks with no labels, error G
 
-- A slip placed in two groups: error D. Overlapping membership.
-- One slip left out: error E. One response omitted.
+- An animal placed in two groups: error D. Overlapping membership.
+- One animal left out: error E. One response omitted.
 - No labels: error G. Groups cannot be identified.
 
 ## s01-X15b
@@ -68,12 +68,12 @@ Shown: 12, or 12 counted marks without a number | Not yet seen: 11 with start co
 
 Mark how many more winged than finned.
 
-Answer: 5.
+Answer: 5, or the right difference for the child's own X15a display.
 
-Student-page Exit box, revealed only at exit; count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 8 when counting up or 3 after five steps back, as the answer. Do not use B when the last word is 5.
+Student-page Exit box, revealed only at exit. If the X15a display has an error, the right difference for the child's own display also counts, shown in any accepted way. Score the display error only in X15a. Use errors B and F with the counts the child used. For the pictured slips, count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 8 when counting up or 3 after five steps back, as the answer. Do not use B when the last word is 5.
 
 Shown: 5 | Not yet seen: 8, larger count, error F
 
-- 8 without step marks: error F. Larger count used as difference.
-- 8 with step marks ending at 8: error B. Endpoint instead of five steps.
-- 3 given as the answer after five steps back from 8: error B. Stopping word instead of five steps.
+- 8, or the child's own larger count, without step marks: error F. Larger count used as difference.
+- 8, or the child's own larger count, with step marks ending there: error B. Endpoint instead of the steps.
+- 3 given as the answer after five steps back from 8, or the child's own stopping word after steps back: error B. Stopping word instead of the steps.

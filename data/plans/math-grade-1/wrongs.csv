@@ -28,13 +28,9 @@ s01-X14a,All marks numbered 1 to 8,,,C,Recounts the starting group.
 s01-X14a,3,3,3,H,Counts groups.
 s01-X14b,5 with no step marks,,,F,Larger count used as difference.
 s01-X14b,5 with steps ending at 5,,,B,Endpoint instead of three steps.
-s01-X15a,A slip placed in two groups,,,D,Overlapping membership.
-s01-X15a,One slip left out,,,E,One response omitted.
 s01-X15a,No labels,,,G,Groups cannot be identified.
 s01-X15b,11 with eight counted as a step,8+3+1-1,11,A,Counts start.
 s01-X15b,3,3,3,H,Counts groups.
-s01-X15c,8 without step marks,,,F,Larger count used as difference.
-s01-X15c,8 with step marks ending at 8,,,B,Endpoint instead of five steps.
 s01-C1a,13 with eleven counted as first added step,11+3-1,13,A,Counts start.
 s01-C1a,Counts the whole pictured start from one,,,C,Does not keep a counted group.
 s01-C1b,5 steps including twelve,16-12+1,5,A,Only for counting up from 12: counting the held start makes five rather than four steps. Do not apply this label to a valid backward count.
@@ -487,7 +483,6 @@ s01-X11a,"7 altogether circled, with 5 counted as the first step",5+2+1-1,7,A,"U
 s01-X11b,5 more circled with steps from 2 ending at 5,,,B,Stopping word instead of three steps.
 s01-X11b,"4 more circled, with 2 counted as the first step",5-2+1,4,A,"Use A only when the marks show 2 counted as a step. Without marks, describe it without a letter."
 s01-X4,2 given as the answer after seven steps back from 9,,,B,Reports the stopping word rather than seven steps.
-s01-X15c,3 given as the answer after five steps back from 8,,,B,Stopping word instead of five steps.
 s01-X13b,"The larger count of the child's two groups with no step marks: 7 with hopping, or 6 for drawing and building",,,F,Larger count used as difference.
 s01-X13b,"The stopping word given as the answer after steps up or back between the child's two groups, such as 7 after 6, 7 or 5 after 6, 5",,,B,Stopping word instead of the steps.
 s01-D2r-more,6 with no step marks,,,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
@@ -496,3 +491,8 @@ s01-D2r-more,"The stopping word given as the answer after steps up or back betwe
 s01-D2r-fewer,6 with no step marks,,,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
 s01-D2r-fewer,"3 as the larger count for spirals and puffs, with no step marks",,,F,"Three spirals compared with two puffs have one unmatched response, not three."
 s01-D2r-fewer,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs",,,B,Stopping word instead of the steps.
+s01-X15c,"8, or the child's own larger count, without step marks",,,F,Larger count used as difference.
+s01-X15c,"8, or the child's own larger count, with step marks ending there",,,B,Endpoint instead of the steps.
+s01-X15c,"3 given as the answer after five steps back from 8, or the child's own stopping word after steps back",,,B,Stopping word instead of the steps.
+s01-X15a,An animal placed in two groups,,,D,Overlapping membership.
+s01-X15a,One animal left out,,,E,One response omitted.

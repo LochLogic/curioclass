@@ -44,9 +44,9 @@ Expected wrong responses: Centimeters measure energy (B); Same marble always mea
 
 Prompt: Point to an energy destination besides sound in the anchor model.
 
-Expected response: Cup motion or remaining marble motion.
+Expected response: Cup motion, remaining marble motion, or slight warming of objects and nearby air from the scientific account.
 
-Look for: Name a destination besides sound.
+Look for: Name a destination besides sound.; Do not call warming a classroom temperature measurement.
 
 Expected wrong responses: All energy becomes sound (D); Energy vanishes when motion slows (C).
 
@@ -74,39 +74,35 @@ Expected wrong responses: Which speed is best? is testable without an outcome (F
 
 Prompt: Revise your returned responses using the feedback, keeping the original visible.
 
-Expected response: Revision addresses the marked gaps in s01-A1 and s01-A2 using retained evidence. Original responses remain visible with an evidence-linked revision note.
+Expected response: Revision addresses the marked gaps in s01-A1, s01-A2 and s01-A2b using retained evidence. Original responses remain visible with an evidence-linked revision note.
 
-Look for: Use the four A1 and six A2 component look-fors from the teacher-only key.; Keep originals; add changes in second color or with an added symbol and initials.; Record shown, shown with help or not yet seen for each component after revision.; A content conference is recorded as help; independent revision after earlier practice can be shown.
+Look for: Use the four A1, two A2 and four A2b component look-fors from the teacher-only key.; Keep originals; add changes in second color or with an added symbol and initials.; Record shown, shown with help or not yet seen for each component after revision.; A content conference is recorded as help; independent revision after earlier practice can be shown.
 
 Expected wrong responses: Erase the record and replace it with a prediction (I).
 
 ## s01-A3
 
-Teacher-only record, no new student response.
-
 Prompt: Find your day 14 item 1: original and revision. Scored from the work you handed in. Write nothing here.
 
-Expected response: Record the revised s01-A1 response using its original component criteria: The faster spool has more motion energy. Every faster flap travel, 11, 12 and 11 centimeters, exceeds every slower travel, 4, 5 and 4 centimeters. Energy passes at contact and changes flap motion. Repeated greater controlled effects support more energy available to transfer; centimeters measure movement, not energy.
+Expected response: Judge the revised explanation with the answer and look-fors for s01-A1.
 
 Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record four separate categorical look-fors: same-spool faster motion has more energy; repeated evidence from both speed sets; energy transfer at contact changes flap motion; greater controlled movement supports more available transfer.; Accept a comparison of all trials without listing every number.; Do not infer energy quantities from centimeters. Accept labels, drawings or a scribe for language access; score the science supplied by the child.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; if a next step was marked, assess how the revision addresses it.
 
 ## s01-A4
 
-Teacher-only record, no new student response.
-
 Prompt: Find your day 14 items 2 and 3: originals and revisions. Scored from the work you handed in. Write nothing here.
 
-Expected response: Judge the revised question and prediction with the answers and look-fors for s01-A2 and s01-A2b. The warming comes from the background; no temperature was measured.
+Expected response: Judge the revised question and prediction with the answers and look-fors for s01-A2 and s01-A2b. The child need not name the source of warming.
 
-Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; drawing predicts the flap gaining motion energy and the spool losing some but keeping some; prediction uses the supplied evidence; drawing includes sound; drawing includes slight warming of objects and air, from the background. Labels or a scribe's record of the child's words count in the drawing.; Accept equivalent questions and defensible sound uncertainty.; The record says the spool keeps moving.; Force arrows are not energy paths into air.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; if a next step was marked, assess how the revision addresses it.
+Look for: Judged from the original day 14 response revised on day 15, not a new question.; Record six categorical look-fors: question varies speed; question names observable transfer outcome; drawing predicts the flap gaining motion energy and the spool losing some but keeping some; prediction uses the supplied evidence (the slower flap travels alone are enough); drawing includes sound; drawing includes slight warming of objects and air; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing.; Accept equivalent questions and defensible sound uncertainty.; Force arrows are not energy paths into air.; Scribing records the child response without coaching.; Record once in the existing component cells, replacing provisional gap notes with shown, shown with help or not yet seen. Retain original work and note content help; if a next step was marked, assess how the revision addresses it.
 
 ## s01-A2b
 
 Prompt: Use item 1's spool record. Same-place listeners report quieter slower contacts and louder faster contacts. Background: when objects collide, energy can slightly warm the objects and nearby air. No temperatures were measured for the spool and flap. Our equipment cannot detect such a tiny change. Predict what happens to both objects if a slower roll in the record is repeated. Use the records and the background above as evidence. Make a before-and-after energy drawing. Show every place the energy goes.
 
-Expected response: Expect less flap motion than in the faster records and usually quieter sound. Support this with the slower travels (4, 5 and 4 centimeters), the faster travels (11, 12 and 11 centimeters) and the listener reports. Not every number is needed. The spool slows but keeps moving as some energy passes into flap motion. Show the motion energy the spool keeps. Show sound and slight warming of objects and air; warming comes from the background.
+Expected response: Expect a short flap swing, like the slower rolls (4, 5 and 4 centimeters). Comparing with the faster rolls (11, 12 and 11) also works. Sound is usually quieter than in faster contacts. The spool slows but keeps moving as some energy passes into flap motion. Show the motion energy the spool keeps. Show sound and slight warming of objects and air; the child need not name the source of warming.
 
-Look for: The before-and-after drawing predicts the flap gaining motion energy and the spool losing some motion energy but keeping some.; Support the prediction with the supplied controlled records.; The drawing includes sound; accept defensible uncertainty.; The drawing includes slight warming of objects and air, from the background. Labels or a scribe's record of the child's words count in the drawing.
+Look for: The before-and-after drawing predicts the flap gaining motion energy and the spool losing some motion energy but keeping some.; Support the prediction with the supplied records. The slower flap travels alone are enough; no separate sentence about listener reports is needed.; The drawing includes sound; accept defensible uncertainty.; The drawing includes slight warming of objects and air; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing.
 
 Expected wrong responses: All energy vanishes when the spool slows (C); All energy becomes sound (D); Warming must be felt to exist (E); The force arrow carries energy into air (J).
 
