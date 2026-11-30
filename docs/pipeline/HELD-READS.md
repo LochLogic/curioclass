@@ -5,13 +5,25 @@ The full rules are in docs/pipeline/briefs/key-read.md. Run `keyread.unread(cour
 these lists may be out of date. Use a new reader for each one, never someone who has worked on that unit. None of these
 six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, science 4, ELA 4 and social studies 4.
 
-## Waiting on Cory
-- **Two denied reader commands.** Neither is approved. Don't run them, work around them or start another reader to get
-  past them. In math grade 2 unit 1 (run math-grade-2-u01-20261130-5), the page links and folder check were denied. In
-  science grade 4 unit 1 (run science-grade-4-u01-20261130-11), the reader's script to fill in answers was denied. Leave
-  both runs alone. `_scratch/l87/tmp/science-grade-4-read-u1-3/fill.py` holds draft answers: don't open it, run it or
-  show it to a reader.
-- **X17** (math grade 2) waits on q-math2-x17-code-1. Leave it out of unit 1's read.
+## Answered 2026-11-30, not done yet
+- **The two denied reader commands are allowed.** Cory saw both on the Desk card and said not to refuse a step just to
+  keep permissions low, and to use the best way for efficiency and quality. This covers those two commands. **It
+  doesn't change auto mode or any permission setting, and nobody changes one because of it.** The lead chose these steps:
+  - **Science grade 4 unit 1** (run science-grade-4-u01-20261130-11; the reader had saved 0 of 5 answers): do this first,
+    before key-read.md changes. Check that its five items and pages haven't changed since the run opened. If they haven't
+    and the same reader (ab9cc9194b9abedf9) can be resumed, it runs its own `fill.py`, checks every saved answer against
+    its own work, then finishes the read. Only that reader opens or runs the file, because it holds draft answers. If
+    anything changed or the reader can't be resumed, leave the run alone and use a new reader after the trial, who never
+    sees that file. Report its tokens separately.
+  - **Math grade 2 unit 1** (run math-grade-2-u01-20261130-5; 0 of 6 solved): leave this run alone, because the X17
+    change comes first. After that change and the trial, a new reader starts over. They may link pages with
+    `view --for` and list their own helper folder.
+  - **If auto mode denies anything again, that read stops.** Nobody rewords it or tries another way. Tell Cory the exact
+    command and the reason.
+- **X17 (math grade 2): decided, not changed.** Add 2.NBT.A.2 to day 17 as early work, and recode X17 to it. Update the
+  scope, the unit and section plans and the plan data that call the day 17 check practice only. Check whether unit 1
+  needs its own end item for the code. Rebuild the lists and skeletons, run the course gate, then run `unread` and add
+  X17 to unit 1's read.
 
 ## Directions and open points
 - Directions files are in `_scratch/keyread/`, named `directions-<course>-uNN.md`. Check each one before use.

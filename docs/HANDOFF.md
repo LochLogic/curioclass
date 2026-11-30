@@ -8,9 +8,12 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## State now
 
-- **Planned 2026-11-30, not started: [GREEN-PLAN.md](GREEN-PLAN.md).** It groups the 1,278 yellow plan-flow cells by
+- **Next, after the usage reset and on Cory's word: [GREEN-PLAN.md](GREEN-PLAN.md), from "Start here".** Planned
+  2026-11-30, not started. It groups the 1,278 yellow plan-flow cells by
   cause and proposes an order for clearing them. The token and prompt findings, and the changes to test, are in
-  [agents/TOKEN-PLAN.md](agents/TOKEN-PLAN.md) (2026-11-30). It waits for Cory's answers (Desk q-green-plan-1). No reads, agents or lanes start before then.
+  [agents/TOKEN-PLAN.md](agents/TOKEN-PLAN.md) (2026-11-30). Cory
+  answered on 2026-11-30: Step 0 (up to 1.5M tokens for test agents), then the trial (up to 3M) if its tests pass. No lanes
+  restart.
 - **In progress from 2026-11-30: the read repair (Cory: fix the curriculum, the documentation, the process, then the
   dashboard).** "Done" for keys used to mean that a report file existed. Some readers had seen answers, some had read
   part of a unit, and some items changed after the read. Now only a pass recorded by `scripts/keyread.py` counts.
@@ -21,9 +24,9 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
   The section run and the day lanes now wait for that pass too (kit 15, SECTION-RUN, COURSE-RUN). Every lane is still
   paused. scripts/keyread.py can also settle an open point and counts every known Exit box item. The dashboard
   was refreshed on 2026-11-30 (version 116), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
-  read. Cory answered five Desk cards
-  on 2026-11-30, and only math grade 2's X17 is still open. No reads are running: tokens are low, and two readers had
-  a command denied that Cory hasn't approved. What to read next: docs/pipeline/HELD-READS.md (for the lead only). scripts/test_keygate.py
+  read. All of these Desk cards are
+  answered. Math grade 2's X17 change is decided but not made. No reads are running because tokens are low. Cory has
+  allowed the two denied reader commands, but neither has been run again. What to read next: docs/pipeline/HELD-READS.md (for the lead only). scripts/test_keygate.py
   tests the day wait.
   Decisions: DESK-ANSWERS 2026-11-30.
 - **Paused 2026-11-27 for a day or two (Cory): the section run ([pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md), scripts/section_run.py).** One lane per subject writes section plans and plan data with Codex (texts, prep, write, crefine, texts2, data) and one Opus pass per unit makes it green. Math reached math grade 2 (all eight math grade 1 units through their Opus pass; grade 2 units 1 to 3 green, units 4 and 5 Codex-done, unit 6 prepped); ELA finished grade 4's Codex stages (units 1 to 4 green) and is into grade 5 units 1 to 3 and grade 6 unit 1. Math was stopped gently at a commit when Codex neared its limit (scripts/section_gentle_stop.sh; 11 units green, 2 waiting for Opus). ELA stopped itself at its last commit on the pileup guard (9 units Codex-done, 4 green, 5 waiting): grade 6 unit 1 has 50 rows with needs_text yes and no text_id, to settle before ELA resumes (L165). Same-day changes: the pileup guard counts the course's lines now against its level when first read, read bundles put the job's files in the prompt (80k words, 30k for prep and data-b), and the data note asks for harms_learning as one word in every course (math grades 2 to 8 source maps normalized). Resume on Cory's word (later.csv L162); math grade 1's 15 Opus-left gate lines wait for the grade close (L163); read the bundle savings after ten bundled units a lane (L164). Decisions: DESK-ANSWERS 2026-11-27 "The section run spends Codex, Claude trails". The empty folder S:\CurioClass-ernie-u02 is Cory's to delete.

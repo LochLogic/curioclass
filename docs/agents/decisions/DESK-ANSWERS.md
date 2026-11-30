@@ -2417,3 +2417,21 @@ Cory: "I like our wording and I'm not concerned about 'implications'. Don't chan
 ## 2026-11-30: The Colorado science check waits for a request (Cory, in chat)
 
 Cory: "lets wait for them to request it." Edited in place: OUTREACH-PLAN.md, Part 6, section C.
+
+## 2026-11-30: The green plan and math grade 2's X17 (Cory, Desk)
+
+q-green-plan-1 and q-math2-x17-code-1. Nothing starts until the usage reset and Cory's word. Edited in place:
+GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
+
+- **Start:** Step 0, then the three-unit trial if its tests pass. The limits are 1.5M tokens for test agents and 3M for
+  the trial. If tokens are low, do Step 0 only. No lanes restart.
+- **Small worker:** approved, as one start and then the same job both ways. The file is written but untested. It goes to
+  the archive if it misses anything today's worker finds or doesn't cut the total cost.
+- **Denied reader commands:** Cory wrote "i want to allow max permissions within the scope of keeping our work clean. i
+  dont want to deny just based on "least privilege". use the best way forward for efficiency and quality". The lead
+  takes this to allow the two commands on the card. It doesn't change auto mode or any permission setting. The lead
+  chose the steps in HELD-READS.md. A new denial still stops that read and goes to Cory.
+- **Kindergarten to grade 3 reads:** one course at a time, when its work reopens. Science K to 3 stays signed off.
+- **Trial days:** they stay yellow, with no new color. They are brought up with the items around them.
+- **X17:** add 2.NBT.A.2 to day 17 as early work and recode X17 to it. The steps are in HELD-READS.md. No files in the
+  course have changed yet.

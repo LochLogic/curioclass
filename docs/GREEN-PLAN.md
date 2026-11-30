@@ -1,9 +1,23 @@
 # Green plan: clear the yellow cells and cut the cost
 
-Written 2026-11-30 at Cory's request. **This is a plan. Nothing in it has started.** Steps wait for Cory's answers on
-the Desk (q-green-plan-1). Token numbers are estimates unless they say measured. The order of work stays in ROADMAP.md,
+Written 2026-11-30 at Cory's request. **Cory approved Step 0, and the trial if its tests pass (2026-11-30). Nothing has
+started: it waits for the usage reset and Cory's word.** Begin at "Start here". Token numbers are estimates unless they say measured. The order of work stays in ROADMAP.md,
 the stages in COURSE-RUN.md, and the reads to resume in pipeline/HELD-READS.md. A cell turns green only when its real
 check passes, never from a status edit.
+
+## Start here after the usage reset
+
+Cory's answers are in DESK-ANSWERS 2026-11-30 (the green plan). No more answers are needed for Step 0 or the trial.
+
+1. Read this section, Step 0, agents/TOKEN-PLAN.md (2026-11-30) and pipeline/HELD-READS.md. Check that the turn is
+   free, git is clean except for others' files, and no other session is working on these files.
+2. Do Step 0 in its numbered order: scripts first, then test agents. Keep a running total of new context plus output.
+   **Stop test agents at 1.5M.** The lead's own work and the two reads in item 6 are counted separately.
+3. If the new prompts meet T1's rule, run Step 1 and **stop at 3M**. If they don't, stop and report to Cory.
+4. Stop after Step 1 and report. Step 2 needs its own token limit for each course. **No lane restarts** without
+   Cory's word.
+
+If tokens are low, do Step 0 only, and do its script work first.
 
 ## 1. What is yellow
 
@@ -27,8 +41,8 @@ check passes, never from a status edit.
 - **Green day cells need a check too.** `grade_closed()` in plan_flow.py only checks that a sample report file exists. It
   doesn't check the result, so a green day may not have a passed close behind it. Step 0 checks every one. This
   doesn't question Cory's sign-off of science K to 3.
-- **Group E can't be cleared by fixing.** Its days are finished tests of courses that aren't written yet. One option is a
-  "probe" color, neither green nor yellow. That changes the display, so it's Cory's choice.
+- **Group E can't be cleared by fixing.** Its days are finished tests of courses that aren't written yet. **They stay
+  yellow (Cory, 2026-11-30)** and are brought up with the items around them when their courses reopen.
 
 **The Health panel has 7 unmet tests** from the 2026-11-26 full gate. They may show yellow, or "to fix" when not all
 misses are known: unresolved relations (289, all marked new); status (125) and orphans (293); one owned code with no end
@@ -58,11 +72,14 @@ Stop at each step's check. Once lanes are running, their usage logs should go in
    re-read and output tokens, and rounds per unit.
 4. Build the test set (T1), then P1's map and checks, P2's table and P3's limit. Put each shared rule in one place, point
    the kit and briefs to it, and raise the kit version with a RETOOL.md entry.
-5. If Cory agrees, test P5 (one start, then the same job both ways). Make a job packet for one job (P6).
-6. Settle X17 and the two denied reader steps. Until Cory decides, those two units wait. Any new denial
-   stops that job: nobody works around it. Check the number reuse already found against rule 4's small-set rule.
+5. Test P5 with `~/.claude/agents/curio-small.md`, which Cory approved and is already written but untested (Read, Grep,
+   Glob, Bash and Write, with no permission settings). A new session may be needed before it shows up. Try one start,
+   then the same job both ways. If it misses anything today's worker finds, or doesn't cut the total cost, move the
+   file to the archive. Make a job packet for one job (P6).
+6. Make the X17 change, and handle the two held reads, as HELD-READS.md says. Do the science read before item 4
+   changes key-read.md. Any new denial stops that job, and nobody works around it. Check the number reuse already found against rule 4's small-set rule.
 
-**Check:** tests pass. The new prompts meet T1's rule. No live read has started.
+**Check:** tests pass. The new prompts meet T1's rule. The only live read so far is the science one in item 6.
 
 ### Step 1. A three-unit trial (limit: 3M tokens of new context plus output)
 Use math grade 1 unit 1 (13 items held), social studies grade 4 unit 1 (8 held) and math grade 1 unit 2 (a full read).
@@ -96,8 +113,8 @@ new yellow work stays small. Yellow still shows while a grade is being built.
 ### Step 4. The rest
 - **Group C:** finish one grade 5 course at a time. Science first, because its 120 days are drafted, then social
   studies, then ELA. Science grades 4 and 5 also give group G more to check.
-- **Group D:** Cory decided to reread these one course at a time, when that course's work reopens. Clearing every yellow
-  cell sooner would change that, so Cory chooses. The whole group is 306 cells in 69 units.
+- **Group D:** Cory decided to reread these one course at a time, when that course's work reopens, and
+  confirmed it on 2026-11-30. The whole group is 306 cells in 69 units.
 - **Groups E, F and G:** finish them when their courses reach that step. Nothing here restarts ELA grade 6.
 
 ## 4. What it could cost
@@ -109,7 +126,8 @@ Codex, plan or sensitivity reads, day reviews, the missing days or the rest of t
 course after step 1. When tokens are low, do scripts and data fixes, not new reads.
 
 ## 5. Ready to continue when
-- [ ] Cory has answered q-green-plan-1. X17 and the denied reader steps are settled, or those units are set aside.
+- [x] Cory has answered q-green-plan-1 and q-math2-x17-code-1 (2026-11-30).
+- [ ] The X17 change is made, and the two held reads are finished, or their units are set aside.
 - [ ] The full gate and the yellow list are current, with a cause and next step for each item.
 - [ ] The L176 command, the cost report, P1 to P3 and T1 are built, and the new prompts meet T1's rule.
 - [ ] The three-unit trial meets its check, and the next course has a token limit.
