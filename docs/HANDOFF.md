@@ -17,7 +17,7 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
   units waits for Cory. In the entries below, "green" means the older check unless keyread.py shows a pass.
   The section run and the day lanes now wait for that pass too (kit 15, SECTION-RUN, COURSE-RUN). Every lane is still
   paused. scripts/keyread.py can also settle an open point and counts every known Exit box item. The dashboard
-  was refreshed on 2026-11-30 (version 115), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
+  was refreshed on 2026-11-30 (version 116), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
   read. Two readers had a command denied, so no new key read starts until Cory answers. scripts/test_keygate.py
   tests the day wait.
   Decisions: DESK-ANSWERS 2026-11-30.
