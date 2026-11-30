@@ -11,7 +11,7 @@ Where the states come from:
 - data/plans/flow-status.csv, one row per node that has moved (node, state, date, note). The lead adds or edits a
   row when a step starts (active) or ends (done). A node with no row is still to do.
 - unit plans and tools are counted from the repo through scripts/course_status.py; section plans from the plan
-  files, items.csv and the answer-key reads; days from courses/<course>/u*/dNNN.md, done once the grade's sample
+  files, items.csv and the passes scripts/keyread.py has recorded (a report file is never a pass); days from courses/<course>/u*/dNNN.md, done once the grade's sample
   read (docs/reviews/<course>/ladder-sample-<course>-a-*.md, or at the top of docs/reviews/ before 4.H) is filed.
 States: . to do, a active, d done, e on file from before the 2026-11-13 plan (to be re-read in its turn).
 """
@@ -196,9 +196,24 @@ stage('units', '4. Unit plans', 'Per course, units in order. Each goal names its
 
 # 5. Section plans, plan data and keys: one cell a section, from days.csv's `unit` column (the section id, 5.2).
 # A section is done when its plan (docs/courses/<course>/u<uu>-<s>.md), its plan data (items.csv rows for the
-# section) and its unit's answer-key read (docs/reviews/answer-key-<course>-u<uu>-*.md) are all in; under way once
-# the plan is written. A unit not yet split holds one placeholder `N.1` section longer than six days, drawn as an
-# estimate of one section per five days. A flow-status row section:<course>:<u>.<s> overrides the state.
+# section) are in and scripts/keyread.py shows a pass for its unit's answer-key read. A recorded plan read of the
+# course must have passed too; a course with none on record predates it. Under way once the plan is written. A unit not yet split holds one placeholder `N.1` section longer than six days, drawn as an
+# estimate of one section per five days. A flow-status row section:<course>:<u>.<s> can hold a section back, but
+# never makes it green: only a recorded pass does that.
+def key_passes(k):
+    """The units of course k whose answer-key read is a recorded pass, or none while a recorded plan read is not one."""
+    import keyread
+    rows = [r for r in keyread.records() if r['course'] == k]
+    if any(r['kind'] == 'plan' for r in rows) and not keyread.plans_clean(k)[0]:
+        return set()
+    return {int(u) for u in {r['unit'] for r in rows if r['kind'] == 'key'} if u.isdigit() and keyread.passed(k, u)}
+
+
+def section_state(found, row):
+    """The state found in the repository, or the flow-status row's when it is further back. A row never adds a pass."""
+    return row if row and '.ad'.find(row) < '.ad'.find(found) else found
+
+
 def section_cells(c):
     k, p = fid(c), os.path.join(ROOT, 'data', 'plans', fid(c), 'days.csv')
     secs, est = {}, False
@@ -212,8 +227,7 @@ def section_cells(c):
     if os.path.exists(p):
         for r in csv.DictReader(io.open(p, encoding='utf-8')):
             data.add((r.get('unit') or '').strip())
-    keys = {int(m.group(1)) for f in reviews('answer-key-%s-u*.md' % fid(c), fid(c))
-            for m in [re.search(r'-u(\d+)-', os.path.basename(f))] if m}
+    keys = key_passes(k) if data else set()
     cells, parts = '', []
     for u, n_d in secs.items():
         a, b = u.split('.')
@@ -224,7 +238,7 @@ def section_cells(c):
             continue
         f = os.path.join(ROOT, 'docs', 'courses', fid(c), 'u%02d-%s.md' % (int(a), b))
         s = ('d' if (u in data and int(a) in keys) else 'a') if os.path.exists(f) else '.'
-        cells += led.get(f'section:{k}:{u}', s)
+        cells += section_state(s, led.get(f'section:{k}:{u}'))
         parts.append([u, n_d, 1])
     if not secs:
         cells, est = '.' * round(days_of(c)[0] / 5), True
@@ -341,7 +355,7 @@ ABOUT = {
     'baseline1': "A checkpoint: every progression and course frame reviewed, and the website matches the plan.",
     'row:units': "The unit plans for this course, one cell a unit. A plan is done once it meets the stage 4 bar, Goal map included; one written before that bar shows as on file. Dashed cells are an estimate until the course frame sets the count.",
     'row:days': "Every teaching day of this course, one cell a day. Amber: written, its grade not yet closed. Green: the grade closed with a cleanup and a sample read.",
-    'row:sections': "The sections of this course, one cell a section (1 to 6 days). Amber: the section plan is written. Green: its plan data and its unit's answer-key read are in too. Dashed cells are an estimate until the unit is split.",
+    'row:sections': "The sections of this course, one cell a section (1 to 6 days). Amber: the section plan is written. Green: its plan data is in and its unit's answer-key read is a recorded pass, with no recorded plan read of the course still open. A report alone never counts. Dashed cells are an estimate until the unit is split.",
     'row:tools': "The interactive tools in this subject, one dot a tool. Lit dots are live; a tool is rebuilt or checked when a section names it.",
 }
 info = {}

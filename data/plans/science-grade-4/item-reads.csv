@@ -1,7 +1,7 @@
 item_id,task,key,run,date,pages
-s01-A1,8174bdcce10071c1,d3a9239d19b1593d,science-grade-4-u01-20261130-4,2026-11-30,courses/science-grade-4/u01-4/d014.md=112ba5d67b603235
-s01-A2,aaf2c6165805de8a,69b254d6b0d31fa2,science-grade-4-u01-20261130-4,2026-11-30,courses/science-grade-4/u01-4/d014.md=112ba5d67b603235
-s01-A3,0e7e429e8ff63fae,2cb10abf236c44d0,science-grade-4-u01-20261130-4,2026-11-30,courses/science-grade-4/u01-4/d014.md=112ba5d67b603235; courses/science-grade-4/u01-4/d015.md=e88565c9399a1b6b
+s01-A1,8174bdcce10071c1,d3a9239d19b1593d,science-grade-4-u01-20261130-5,2026-11-30,courses/science-grade-4/u01-4/d014.md=2fb8dfd58a9330c6
+s01-A2,aaf2c6165805de8a,69b254d6b0d31fa2,science-grade-4-u01-20261130-5,2026-11-30,courses/science-grade-4/u01-4/d014.md=2fb8dfd58a9330c6
+s01-A3,0e7e429e8ff63fae,2cb10abf236c44d0,science-grade-4-u01-20261130-5,2026-11-30,courses/science-grade-4/u01-4/d015.md=e88565c9399a1b6b
 s01-X1,c4599bd07c187879,a65d21b32cb502ad,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-1/exit-001.md=9e6a1ba1cf461de1
 s01-X10,2f13270eed07f9c3,51e3e5a790c9d459,science-grade-4-u01-20261130-1,2026-11-30,courses/science-grade-4/u01-3/d010.md=c347b1b1b747f25d; courses/science-grade-4/u01-3/exit-010.md=0df4b810827a7688; courses/science-grade-4/u01-3/warming-card.md=6cb9b46554897928
 s01-X11,aff4a8bc58c57fef,ff24afd13232e7a8,science-grade-4-u01-20261130-2,2026-11-30,courses/science-grade-4/u01-4/exit-011.md=3772e22c144db5cc

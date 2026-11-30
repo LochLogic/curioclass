@@ -2327,3 +2327,23 @@ Standing change to how every funding and outreach piece reads: the impact hits h
   question 4 items scores one thing.
 - **keyread.py:** it counts every known Exit box id, notices a page added after a read, and refuses to tie a page to an
   item after the answers are shown. A packet can hold what the teacher says or sets out, with no answers.
+- **When a read still counts (a correction):** a key-only fix made during a read, before it closes, keeps that read. A
+  key change after the read closes needs a new read. The lead check in
+  docs/reviews/math-grade-1/fix-math-grade-1-u01-2-2026-11-30.md says five changed keys kept their reads. That was
+  wrong. All five were read again in recheck 2.
+- **Answer lines on sheets:** markdown read long runs of underscores as bold, so answer lines printed as short stubs on
+  over 1,000 sheets. scripts/lesson.py now prints each line at the length typed, and no page source changed. The old and
+  new prints of 1,084 sheets were compared, leaving out ELA grade 6 and the math grade 4 pilot. Three now need a second
+  side (L172).
+- **Dashboard section status (lead call):** a section is green only when its unit has a key read that
+  scripts/keyread.py records as a pass. A course whose recorded plan reads are still open shows no green sections. A
+  course with no recorded plan read is not held back on the chart for that. This is only the chart's rule: COURSE-RUN
+  stage 5 still needs a plan read pass too. A flow-status.csv row can hold a section back but never make it green.
+- **Rechecks, later the same day (lead calls):** social studies grade 4's day 15 goal comes from the course scope, so
+  question A4a changed to fit it, not the goal. It asks how two maps help a visitor and what they leave out. Its other
+  reader must have a different purpose. Science grade 4's A2b asks for every place the energy goes. In kindergarten unit
+  2, X26 has nine spread-out mugs and ten close together, so this replaces the choice to ring both. In X36, children
+  copy each card's number beside its tower. F4's number stems are read square, triangle, circle. A child who misses day
+  23 stays "not yet seen" on that part of A44-F2. In ELA grade 4 unit 1, students no longer see the scoring "Record"
+  lines, a child who writes "none" in A27 or A36b is marked "not yet seen", and every fair answer earns credit. The
+  ELA changes are still being made.

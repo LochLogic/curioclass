@@ -1113,6 +1113,21 @@ def frac_blanks(s, i, other=None):
 WORD_AT = [None, None]   # (course, day) of the page being built, for [[word:...]] marks; set by build_day, build_piece
 
 
+LEFT_ALONE = re.compile(r'<(pre|style|script|svg)\b.*?</\1>|<[^>]+>', re.S)
+
+
+def typed_lines(text):
+    """A sheet's answer lines, printed at the length they were typed. Markdown reads a long run of underscores (or two
+    short runs on one line) as bold, so "Equation  ______________" printed as a stub on over 1,000 sheets (found
+    2026-11-30). A line that is only underscores stays a full-width rule, and a very long run may wrap."""
+    def run(m):
+        return '&#8203;'.join('&#95;' * len(m[0][k:k + 30]) for k in range(0, len(m[0]), 30))
+
+    skip = [m.span() for m in LEFT_ALONE.finditer(text)]
+    skip += [m.span() for m in re.finditer(r'^[\s>*+-]*_{3,}[ \t]*$', text, re.M)]
+    return re.sub(r'_{2,}', lambda m: m[0] if any(x <= m.start() < y for x, y in skip) else run(m), text)
+
+
 def md(text, items, teacher=False):
     """Day-file markdown to HTML. [[id]] prints the question, upright (and on the teacher page its answer; on a
     student page its fractions stacked); [[steps:id]] prints the worked steps from the row, the same cell the
@@ -3071,7 +3086,7 @@ def build_piece(p, items, wrongs, errors):
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t: markdown.markdown(t, extensions=['tables'])
+    mdh = lambda t: markdown.markdown(typed_lines(t), extensions=['tables'])
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story'):   # prose for the teacher or family: a blank is never bold (sheets keep theirs)
