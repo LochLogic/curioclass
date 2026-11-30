@@ -2,6 +2,8 @@ You work in S:\CurioClass (a free K-12 lessons site; Windows, `python -X utf8`).
 
 {GATELINE}
 
+Step 0b, before anything else: the lead or the lane starts a unit's first day job only after `python -X utf8 scripts/keyread.py status {COURSE}` shows a pass for unit {UNIT}. Run that command. If the unit has no recorded pass, and no day file of the unit exists yet, print its line as your whole reply and stop. Once day pages exist, the unit reads "changed": that is expected, and those items are read again at grade close. Run no other keyread.py command.
+
 Job: write days {FIRST} to {LAST} of course {COURSE}, {SECTIONTEXT}, one day at a time in order, each day a separate file dNNN.md in its section's folder.
 
 First run `python -X utf8 scripts/day_skeleton.py {COURSE} u{UNIT}` to make the day skeletons (docs/courses/{COURSE}/day-skeletons/dNNN.md); a STOP line blocks writing: fix its cause in data if it is a gap you can close (a source status, a missing row, an `assess` value on a day that holds an end item), otherwise report it and write the days you can.
@@ -10,7 +12,7 @@ For each day follow docs/pipeline/briefs/write.md (read it first; its {day}, {pr
 - docs/agents/DAY-WRITER.md "Read first" 2 may name a worked case of another course: use the shape course the subject note names (headings and header fields, not content, length or tone).
 - The section plan docs/courses/{COURSE}/u{UU}-<n>.md is the day's spec (its `## Day N` block gives the parts and minutes); the day skeleton holds the mechanical fields from data: copy them (skeletons are ignored working files: never edit one; fix the data and rerun day_skeleton.py). DEFAULTS.md in docs/courses/{COURSE}/ says what holds every day.
 - The shared pieces in the section folder exist: name the ones you use in `leans_on`.
-- Exit and end item rows already exist in data/plans/{COURSE}/items.csv and have had an answer-key read: use them, and items.csv is the truth over any stale plan line; add rows only for questions your day adds, each with its wrongs, answered cold.
+- Exit and end item rows already exist in data/plans/{COURSE}/items.csv, and the unit passed its key read before its days began. Use them as they are. If a check item, key or check sheet is wrong, don't change it: list it for the lead, because a change needs another cold read. Otherwise items.csv is the truth over any stale plan line; add rows only for questions your day adds, each with its wrongs, answered cold.
 - {PREVDAY} If there is a day before, honor its "Tomorrow" line.
 
 {GRADENOTE}
@@ -22,6 +24,7 @@ Exit and shape rules (held in every day):
 - Exit tickets are half slips (`exit: half`) holding about two judged paper items (one if it has a tall box). Further separate judged paper items go on the student page in an "Exit box" (check practice, path blank, judged teacher) with a handbacks row. Never make an item spoken to save slip space. A judged exit that cannot fit even so may set `exit: half` only when shortening would cut what the exit needs.
 - Exit slot and marking time: the exit has its minutes and its marking is counted (children times seconds each for the teacher). Every judged item is handed back on a named day.
 - Turn-taking time: check every per-child turn: children in the class (about 30) times seconds a turn (about 45 s a child per spoken ask) must fit inside the part's minutes, or hear a rotating six and give a handbacks row that reaches the rest.
+- Each exit map, card, record or Exit box prints in one form only, with one place to answer. A held passage or case stays on its own sheet until its check: no page, read-aloud or student choice shows it earlier. Who is heard on which day, and what children prepare, match the section plan.
 - Print a shared text once and point stems to it. materials.csv rows as the day names them (never only to pass a gate). Parts order matches check_min. Never strip punctuation to pass a word-count gate: split into a short shared line plus a short ask.
 - Where a gate rule does not fit this grade, do not bend the day to pass it with something wrong for the class: write the day right, leave that one failure, and list it as a template point. Never rename a part, reorder parts or reword a goal only to get past a gate. Every other failure you fix.
 

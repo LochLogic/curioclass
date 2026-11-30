@@ -1,12 +1,14 @@
 # Job: the agent reads that stand in for outside readers ({kind}, {target})
 
 No outside reader is planned (settled 2026-11-14, see DESK-ANSWERS). These agent reads take the places of a
-community reader, a health specialist, a science safety teacher, a math content reviewer, an ELA teacher, a second
+community reader, a health specialist, a science safety teacher, an ELA teacher, a second
 rights reader and a native Spanish reader. The aim is to teach with honesty and dignity at an age-appropriate level.
 Each runs as a fresh agent that has not seen the work written, and each studies before it judges. A read that skips
 its study step fails, whatever it finds.
 
-Slots: {kind} is one of `sensitivity`, `safety`, `answer-key`, `text`, `rights`, `spanish`; {target} is the file or unit read (a frame
+Key reads are not in this brief: use [key-read.md](key-read.md) (2026-11-30).
+
+Slots: {kind} is one of `sensitivity`, `safety`, `text`, `rights`, `spanish`; {target} is the file or unit read (a frame
 unit, a unit plan, a day, a text); {community} names the people or topic for a sensitivity read; {date}.
 
 ## 1. Study first (every kind)
@@ -23,8 +25,6 @@ studied", each with a link or a file path and one line on what it taught you:
 - **safety:** published school science safety guidance (a national science teachers' association's safety
   advisories, a chemical society's secondary school chemical safety guide, the relevant manufacturer's safety data
   sheet for every chemical named), plus the materials list and room assumptions in docs/FOUNDATION.md section 5.
-- **answer-key:** nothing outside; the study step is to solve. Solve every item cold, writing your own answer and
-  method, before opening the key.
 - **text:** the subject lens (docs/agents/lenses/ela.md), docs/RUBRIC-ELA.md, the standard's text-complexity
   guidance, and two published model texts of the same kind and grade.
 - **rights:** the licence or public-domain basis of each outside text, image or base-text lesson, from its own
@@ -42,8 +42,6 @@ studied", each with a link or a file path and one line on what it taught you:
 - **safety:** every hands-on step: the hazard, the control, the age, the supervision, the eye protection, the
   substitution if the room lacks something; the stop rule; allergies; heat, glass, chemicals, magnets, sharp
   edges, electricity. A step with no safe version in a typical classroom is cut or given a demonstration path.
-- **answer-key:** compare your answers with the key; every mismatch is either the key's error, an ambiguous item
-  (fix the item), or your error (say so). Check that each item tests the standard the plan says it tests.
 - **text:** a qualified ELA teacher's read: complexity for the grade, the standard's work can be done on it,
   quality as writing, a fair picture of the people in it, and no line a child would be harmed by.
 - **rights:** each outside item has a basis that allows our use (licence, public domain, or our own), the credit says
@@ -62,5 +60,5 @@ sources did not answer (it goes to the lead, and to Cory only if it changes what
 ## When these reads run
 - Frames (step 2): the frames name which units need which read; no read runs on a frame alone.
 - Units (step 4) and days (step 6): every unit gets the sensitivity read; units with hands-on work the safety read;
-  every course's checks the answer-key read before the course is called finished; every original or replacement
+  every unit's items, and the course's check items, a recorded key-read pass (key-read.md); every original or replacement
   text the text read before it ships.

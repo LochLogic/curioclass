@@ -29,6 +29,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import unit_skeleton as u   # noqa: E402
 
 DAY_DIR = 'day-skeletons'
+# Plain supplies, listed as made on day 1 and used every day. They are never scored work (2026-11-30: a pencil stopped
+# skeletons in three courses). A notebook or a named record can hold scored work, so it is not listed here.
+SUPPLIES = {'pencil', 'pencils', 'folder', 'folders', 'student page', 'reading copies'}
 TOOL_COLS = ('tools', 'supplies', 'safety')
 AT_HOME = ('30 to 40 minutes on a teaching day, 40 to 50 on an assessment day, at most 170 words (LESSON-DAY "At home '
            'view"; lesson.py CAP_HOME and HOME_TEACH, HOME_CHECK)')
@@ -149,7 +152,8 @@ def scored_work(course, allrows, r, day):
         # `room` (README vocabulary) is a shared class copy, like `class`: never scored work; a `pair` copy is a shared card,
         # not one child's scored work. A proper `scored` flag in materials.csv is the lasting fix (ladder L81, 2026-11-20)
         used, made = nums(m.get('used_days')), nums(m.get('made_day'))
-        if day not in used or not made or m.get('per', '').strip() in ('class', 'room', 'pair') or made[0] >= day:
+        if day not in used or not made or m.get('per', '').strip() in ('class', 'room', 'pair') or made[0] >= day \
+                or m['material'].strip().lower() in SUPPLIES:
             continue
         md = made[0]
         fb = [h for h in hand if nums(h.get('from_day')) and md <= nums(h['from_day'])[0] < day

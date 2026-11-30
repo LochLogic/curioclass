@@ -9,7 +9,8 @@
 <subject> is ela, social-studies, math or science. Courses are given in grade order. Per course the queue is, in
 COURSE-RUN order: section plans unit by unit, a fresh plan read, one plan fix, then per unit plan data, the answer-key
 read and the days (4 to 6 days a job, each job preceded by its ledger gate line, course-level check days in day
-order), then the grade sample (two readers), the cleanup, and a retool stop. With --probe, the first course's unit 1
+order), then the grade sample (two readers), the cleanup, the key read of the course check items, a key check of every
+unit, and a retool stop. A unit's first day job waits for its recorded key-read pass (scripts/keyread.py). With --probe, the first course's unit 1
 runs all the way through days before the other units' section plans, then a probe retool stop. After the last grade:
 the cross-grade continuity read and one fix job per grade (from the second on). Writes one job file per job, numbered,
 plus queue.txt (one line per job; GATE and LEAD lines are for the lead). Every job file starts with the KIT-VERSION
@@ -217,7 +218,6 @@ def gen_course(q, course, rows, secs, opts, probe):
     def data_key(u):
         uu = '%02d' % u
         hs = [secs[u]] if not ela else halves(secs[u])
-        alld = units_days[u]
         for i, grp in enumerate(hs):
             ds = [d for _, x in grp for d in x]
             names = ', '.join(sname(uu, s) for s, _ in grp)
@@ -237,7 +237,7 @@ def gen_course(q, course, rows, secs, opts, probe):
             q.job('data', course, 'u%d%s' % (u, 'ab'[i] if len(hs) > 1 else ''), 'data',
                   {'UNIT': str(u), 'UU': uu, 'SECTIONS': names, 'FIRST': str(min(ds)), 'LAST': str(max(ds)),
                    'UNITLEVEL': ul, 'ENDITEMS': end})
-        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': uu, 'FIRST': str(min(alld)), 'LAST': str(max(alld))})
+        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': uu})
 
     def prev_text(first, ds):
         prev = max([d for d in allrows if d < first], default=None)
@@ -330,6 +330,12 @@ def gen_course(q, course, rows, secs, opts, probe):
         days = [pick[i] for i in idx if pick[i]]
         q.job('sample-read', course, tag, 'sample-read', {'PART': tag, 'DAYS': ', '.join(map(str, days))})
     q.job('cleanup', course, 'grade', 'cleanup', {})
+    # new day pages and the cleanup make items unread, so every unit is checked again as it now stands
+    if checks:
+        q.job('key', course, 'uC', 'key', {'UNIT': 'C', 'UU': 'C'})
+    q.lead('lead', course, 'KEY CHECK units %s: every unit must pass scripts/keyread.py status as its pages now stand. For '
+           'each unit that does not, start a new reader for the changed items and everything they use (briefs/key-read.md)'
+           % ' '.join([str(u) for u in units] + (['C'] if checks else [])))
     q.lead('retool', course, 'grade close', 'retool-stop', {})
 
 

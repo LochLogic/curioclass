@@ -25,6 +25,14 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
   results." Otherwise the reader must leave that item unsolved.
 - **Texts.** The packet shows every reserved text at once. If a held text's answer is in another text, make two
   runs: first the item that needs the held text, then the rest. Use a different new reader for each.
+- **Never put an answer, or a name that is an answer, anywhere in the job.** That includes {open} (2026-11-30: a point
+  in {open} named an item's answer, and the reader was exposed).
+- **Exit box items count** even if only their `practice` column says "Exit box". Check that each one is printed or asked.
+- **Open points.** When other work or a decision settles a point given in `--open`, and a report in docs/reviews/ says
+  how, the lead may run `keyread.py settle` (data/plans/README.md, "Open points"). It can't settle a failed read or a
+  bad, exposed or unsolved item, and it never changes a mark.
+- **If a reader reports a denied command,** that read stops. Don't run the command for the reader, and don't start
+  another reader to get around it. Tell Cory which command was denied and why, and wait for Cory's answer.
 - Don't change scripts/keyread.py, or anything in the course, while a reader is running.
 
 ## Part 1: solve, with no answers in sight
@@ -37,8 +45,9 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
      `none` if you are only looking. If an item turns out to use a page, run `view` again with its id.
    - **Link every sheet each item needs before reveal.** The tool refuses links after reveal. A later change to a
      sheet sends back only its linked items, so a missed sheet could leave a wrong pass.
-   - Don't open, search or list items.csv, wrongs.csv, plans, days, keys, openers, the ledger, docs/reviews/, git
-     history, the script's code, kit files or anything else in _scratch/.
+   - Don't open, search or list items.csv, wrongs.csv, plans, days, keys, openers, the ledger, docs/reviews/, any
+     course folder, the run's pictures folder, git history, the script's code, kit files or anything else in
+     _scratch/. File names count too.
    - Put helper files in a new folder, `_scratch/l87/tmp/{course}-read-u{unit}/`. If it already has files, add `-2`,
      then `-3`. Check that exact path only; don't list the folder around it.
    - If you see an answer by any route, stop looking. Write down the item id and what you saw. It goes in `--exposed`.
@@ -59,10 +68,12 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
      fact or sheet, a sentence too long for the grade, or a picture that does not match.
 
 ## Part 2: reveal, compare and report
-4. Run `python -X utf8 scripts/keyread.py reveal RUN`. Your answers are locked. Never change answers.csv again. Now
+4. Check that your last save of answers.csv worked. Then run `python -X utf8 scripts/keyread.py reveal RUN` as its
+   own command, never in the same batch as a save. Your answers are locked. Never change answers.csv again. Now
    read AGENTS.md.
 5. Compare each item with its key, scoring notes, samples and wrongs.csv rows, as reveal.md shows them. Open its
-   printed page, key page, teacher directions or day goal only when you need one to settle a difference. For each
+   printed page, key page, teacher directions or day goal only when you need one to settle a difference. Search only
+   the files you need, never all of data/, courses/ or docs/: they hold never-open files. For each
    mismatch, say if it is the key's error, an ambiguous item, your error, or a fault from step 3. Check each item
    **and everything scored with it, as one set:**
    - The item asks for everything full credit needs, and nothing more is scored.
@@ -96,7 +107,8 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
      sentence. Never leave one out to get a pass.
    Never run `record`. Never edit reads.csv or item-reads.csv by hand.
 
-Never run git, start another agent or work around a blocked command.
+Run one simple command at a time. If a command is denied, stop and report it. Never run git, start another agent or
+work around a blocked command.
 
 Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/closet/words/, closet/words/, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 

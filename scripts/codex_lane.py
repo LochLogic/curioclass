@@ -18,6 +18,13 @@ every job and hands the new failing lines back to the same Codex session once, t
 files (the course's docs/courses/<course>/ and data/plans/<course>/ paths, its docs/reviews/ reports, and the shared
 defects and ELA text tables), under one lock shared with every lane and the lead (lead-commit). A job never runs git.
 
+Key reads: a unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
+waits for that pass right after each key job, whatever the job said, and at a KEY CHECK line for every unit it names.
+Meanwhile the lead checks the report and starts the fix job and a different new reader (briefs/key-fix.md and
+key-read.md). Neither `done` nor deleting WAITING ends this wait: only the recorded pass does, or STOP. If the lead runs a unit's key read
+(such as ELA texts that need separate runs), the lane skips its key job once the pass is recorded. A unit's later day
+jobs don't wait, because its new day pages make items unread. The KEY CHECK at grade close covers them.
+
 The lane WAITS for the lead (its state folder holds WAITING, saying why) at: a retool stop (every grade close: the
 lead's steps in kit/retool-stop.txt), a closed ledger gate, three failed jobs in a row, or a grade whose new gate
 failures pile up (more than 10 plus one per day written; orphan pieces and "when it exists" lines are left out, since
@@ -67,7 +74,7 @@ CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', '
                'TEXT2', 'CONTINUITY-READ', 'CONTINUITY-FIX'}
 MAKE_KINDS = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2', 'CONTINUITY-FIX'}
 GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2'}
-SHARED_OK = {'data/plans/defects.csv'}
+SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
@@ -128,6 +135,29 @@ class Lane:
                     w.unlink()
                 self.log('lead cleared %s; lane goes on' % key)
                 return True
+            time.sleep(POLL)
+
+    def wait_for_pass(self, course, units):
+        """Wait until keyread.py records a pass for every unit. Only that, or STOP (False), ends the wait."""
+        w, name, told = self.dir / 'WAITING', 'key: %s:key-read' % course, False
+        while True:
+            left = unpassed(course, units)
+            if not left:
+                if w.exists() and name in w.read_text(encoding='utf-8').splitlines():
+                    w.unlink()
+                if told:
+                    self.log('%s: key reads passed; lane goes on' % course)
+                return True
+            if self.stopped():
+                return False
+            if not told or not w.exists():
+                w.write_text('%s\n%s\nkey read not passed: %s\nCheck the report, then start a fix job '
+                             '(docs/pipeline/briefs/key-fix.md) and a different new reader (key-read.md). The lane goes '
+                             'on by itself when scripts/keyread.py records the pass; `done` does not clear this.\n'
+                             % (now(), name, '; '.join(left)), encoding='utf-8')
+            if not told:
+                self.log('WAITING for key reads of %s: %s' % (course, '; '.join(left)[:300]))
+                told = True
             time.sleep(POLL)
 
     # ------------------------------------------------------------ helpers
@@ -335,6 +365,11 @@ class Lane:
                         return
                     self.mark(key)
                     continue
+                if kind == 'LEAD' and step['detail'].startswith('KEY CHECK'):
+                    if not self.wait_for_pass(course, check_units(step['detail'])):
+                        return
+                    self.mark(key)
+                    continue
                 if kind == 'LEAD':
                     ok, out = self.lead_step(step)
                     if ok:
@@ -356,6 +391,13 @@ class Lane:
                     if not self.wait_for_lead(key, 'unknown job kind %s' % kind):
                         return
                     continue
+                if kind == 'KEY' and not unpassed(course, [step['detail'][1:]]):
+                    self.log('%s: unit %s already passes; key job skipped' % (key, step['detail'][1:]))
+                    self.mark(key)
+                    continue
+                if kind == 'DAY' and first_days(steps, step, course, self.done()) \
+                        and not self.wait_for_pass(course, [day_unit(step)]):
+                    return
                 if step['gate']:
                     while True:
                         code, out = self.py(*step['gate'].split()[3:])
@@ -424,6 +466,8 @@ class Lane:
                                                     ', %d new gate lines left' % newn if newn else '',
                                                     ', commit ' + sha if sha else ''))
                 self.mark(key)
+                if kind == 'KEY' and not self.wait_for_pass(course, [step['detail'][1:]]):
+                    return
                 fails = 0 if result == 'ok' else fails + 1
                 if fails >= MAX_FAILS:
                     if not self.wait_for_lead(key + ':fails', '%d failed jobs in a row, last %s' % (fails, key)):
@@ -440,6 +484,42 @@ class Lane:
 
 
 # ---------------------------------------------------------------- shared helpers
+
+def unpassed(course, units):
+    """['3: fail, why', ...] for each unit without a recorded key-read pass. An error counts as no pass. Only the
+    course check items (C) may have no items to read."""
+    import keyread
+    left = []
+    for u in units:
+        try:
+            if u == 'C' and not keyread.unit_items(course, u):
+                continue
+            state, why = keyread.status(course, u)
+        except Exception as e:      # a half-written table must hold the lane, never open it
+            state, why = 'could not check', repr(e)
+        if state != 'pass':
+            left.append('unit %s: %s, %s' % (u, state, why[:160]))
+    return left
+
+
+def check_units(detail):
+    """The units a 'KEY CHECK units 1 2 C: ...' line names. A line that names none is an error."""
+    m = re.match(r'KEY CHECK units ((?:\w+ ?)+):', detail)
+    if not m:
+        raise ValueError('no units in the line: ' + detail[:80])
+    return m.group(1).split()
+
+
+def day_unit(step):
+    """'3' for a day job of sections 3.1+3.2."""
+    return step['detail'].split('.')[0]
+
+
+def first_days(steps, step, course, done):
+    """True until one of the unit's day jobs is done: the next one needs the unit's recorded pass."""
+    return not any(s['kind'] == 'DAY' and day_unit(s) == day_unit(step) and '%s:%s' % (course, s['num']) in done
+                   for s in steps)
+
 
 PENDING_DAYS = re.compile(r'a piece no day leans on|when it exists:')
 

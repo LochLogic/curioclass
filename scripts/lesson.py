@@ -3531,6 +3531,8 @@ def main(a):
         return write_known(a)
     if not a or a[0] not in ('check', 'build'):
         raise SystemExit(__doc__)
+    if a[0] == 'build' and any(not x.startswith('-') for x in a[1:]):
+        raise SystemExit('lesson.py build takes no page names: it builds every course (2026-11-30). Nothing was built.')
     bad = 0
     files = day_files()
     for c in sorted({p.parent.parent.name for p in files}):

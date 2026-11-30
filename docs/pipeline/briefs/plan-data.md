@@ -39,12 +39,12 @@
      `## Day N` block to the data and list each change; never leave the two disagreeing.
    - **Sources.** Every animal, plant, place, weather or other fact a piece or item states rests on a checked source
      row; list any fact you reworded or cut because no source supports it.
-   - **Answer-key read.** Before the unit's days are queued, a fresh agent runs docs/pipeline/briefs/sensitivity-read.md
-     with kind `answer-key` on this unit's items.csv rows, solving every exit and end item cold; every mismatch is
-     fixed in the data before any day is written.
+   - **Key read.** Before the unit's days start, a new reader who did not write any of this unit follows
+     docs/pipeline/briefs/key-read.md and fixes nothing. If the unit does not pass, one fix job (key-fix.md) and a
+     different new reader follow, until `scripts/keyread.py status` says pass. A report is not a pass.
 
 Gates: `python -X utf8 scripts/plan.py check` and `python -X utf8 scripts/lesson.py check` (failures only because
-the days are not written yet are expected; list them). When this job ends, the unit's days are queued.
+the days are not written yet are expected; list them). When this job ends, the unit waits for its recorded key-read pass.
 
 Do not commit or push; `turn.py end` does it. Last message (under 200 words): rows added by file, pieces written,
 plan points you decided, expected failures, anything for Cory.

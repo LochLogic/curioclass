@@ -4,6 +4,8 @@ You work in S:\CurioClass (a free K-12 lessons site; Windows, `python -X utf8`).
 
 Job: the course-level days of {COURSE} that belong to no section: days {CHECKDAYS} (stretch C or unit blank in data/plans/{COURSE}/days.csv). Every unit day before them is already written. For each such day: read its days.csv row, the unit plans that name it (docs/courses/{COURSE}/s*.md: search those files only for the day number), the day before it and the section plans of the units it checks or responds to; put its exits or check items into data (items.csv, wrongs.csv, handbacks.csv as data/plans/README.md says; answer each item cold), make its day skeleton if the script supports it, and write it as courses/{COURSE}/<folder>/dNNN.md in the folder of the unit it closes, header `unit: C`, following docs/pipeline/briefs/write.md (use the shape course the subject note names, not another course's worked case). A day holding unit assessment (end) items needs no exit.
 
+These check items have no cold read yet. They are read at grade close, along with every other item whose pages changed. If one depends on what the teacher says, reads, shows or sets out, describe it in _scratch/keyread/directions-{COURSE}-uC.md: the words said and the exact path of each sheet, but never an answer, an expected result or how it is scored.
+
 {GRADENOTE}
 
 {SUBJNOTE}
@@ -14,6 +16,6 @@ Gates: {GATE}. Fix every failure in the whole course you can without rewriting a
 
 {COMMON}
 
-Edit only: these days' files, data/plans/{COURSE}/, and the ledger through ledger.py; small header or row fixes in other days of this course to clear gate failures.
+Edit only: these days' files, data/plans/{COURSE}/, that directions file, and the ledger through ledger.py; small header or row fixes in other days of this course to clear gate failures.
 
 Last message, under 250 words: per day, the file and words; gate FAILs left for the course (count) and why; template points.

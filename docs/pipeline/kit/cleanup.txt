@@ -20,6 +20,7 @@ HOW TO FIX
 - Weak or missing source: open a solid source and confirm it states the fact; update the sources.csv row (url, title, status "checked: {DATE}" and what the page states). If the page refused an automated read, keep the row as "browser check" and list it. Under the Sources rule below.
 - Review not said (a day teaches as new what a lower grade taught): add a short review line naming what the child already knows; keep the minutes. A review that claims a grade taught something the ledger shows only at stage planned is reworded to what was written.
 - Sensitivity: follow the subject note.
+- A changed check item, key or check page is unread until a new reader solves it, so raise the item's `version` and list its id, and every item scored with it, under "For the lead: read again". You cannot be its reader.
 - Never change an item only to get past a gate. If you change a shared card or sheet piece, update every day that prints it.
 - Ledger: never run ledger.py note or add. If a ledger entry should change, list it in your report for the lead.
 

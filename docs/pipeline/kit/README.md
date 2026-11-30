@@ -1,6 +1,6 @@
 # The course-run kit
 
-KIT-VERSION: 14 (2026-11-25)
+KIT-VERSION: 15 (2026-11-30)
 
 The job templates, notes and rules that `scripts/coursegen.py` fills to write a course run's job queue, in the order of
 docs/COURSE-RUN.md (stages 5 and 6, with the retool and sweep rules of its sections 1 and 4). Built from the
@@ -48,9 +48,14 @@ generation date.
 2. Section plans, unit by unit (a unit over 5 sections is cut in two jobs). With `--probe` in a subject's first grade,
    unit 1 first goes through its data, key read and days, then a probe retool stop.
 3. Plan read (fresh readers, 4 units each), one plan fix, LEAD gate check.
-4. Per unit: plan data, answer-key read, then day jobs of 4 to 6 days (as the sections allow), each preceded by its
-   ledger gate; course-level check days run in day order between the unit jobs.
-5. LEAD gate check, grade sample (two readers, ten days, one a decile, seeded by the course id), cleanup, retool stop.
+4. Per unit: plan data, then the cold key read, then day jobs of 4 to 6 days (as the sections allow), each preceded by its
+   ledger gate. **The unit's first day job starts only when `scripts/keyread.py status` says pass.** If the read does
+   not pass, the lead checks its report, starts one fix job (docs/pipeline/briefs/key-fix.md) and then a different new
+   reader (key-read.md), and repeats until it passes. These two jobs have no kit template and are not in the queue,
+   because what they cover depends on the report. Course-level check days run in day order between the unit jobs.
+5. LEAD gate check, grade sample (two readers, ten days, one a decile, seeded by the course id) and cleanup. Then the
+   key read of the course check items (C), if there are any, and a LEAD KEY CHECK: every unit must pass again as its
+   pages now stand, because a new day page makes the items on it unread. Then the retool stop.
 6. After the last grade: the continuity read (`ledger.py recheck`) and one continuity fix per grade from the second.
 
 ## Templates (docs/pipeline/kit/<name>.txt)
@@ -59,9 +64,9 @@ generation date.
 |---|---|---|
 | section | section plans, one unit (or half) a job | UNIT UU SECTIONS |
 | plan-read | fresh read of a grade's plans, report only | UNITS PART |
-| plan-fix | the one fix job after the plan read | |
+| plan-fix | the one fix job after the plan read; corrects unit plans too | |
 | data | plan data per unit: items, wrongs, errors, pieces, sources | UNIT UU SECTIONS FIRST LAST UNITLEVEL ENDITEMS |
-| key | the cold answer-key read per unit; fixes keys and splits two-part items | UNIT UU FIRST LAST |
+| key | a full cold key read of a unit, or of the course check items (C), by briefs/key-read.md; fixes nothing and leaves out common.txt | UNIT UU |
 | day | 4 to 6 days; step 0 is the ledger gate | UNIT UU FIRST LAST SECTIONTEXT PREVDAY GATELINE |
 | checks | course-level check days | CHECKDAYS FIRST LAST GATELINE |
 | sample-read | grade-close read of ten days, report only | PART DAYS |

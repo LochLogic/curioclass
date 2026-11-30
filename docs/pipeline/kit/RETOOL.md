@@ -191,3 +191,19 @@ Source: the continuity check after the pedagogy-architecture review (2026-11-25)
 |---|---|
 | retool-stop.txt, the lead's grade-close checklist, still lacked the new grade-close steps that COURSE-RUN stage 6 names (continuity check / Retool 12) | retool-stop.txt steps 1 and 2: `gate.py --course --record`, `pass_marks.py add`, a `spacing.py` read and `day_version.py grade-read` |
 | UK spellings left in kit templates flow into job files (continuity check / the nine-word sweep) | plan-read.txt, text.txt, text2.txt in US spelling |
+
+## Retool 14: KIT-VERSION 15 (2026-11-30)
+
+Source: the read repair (DESK-ANSWERS 2026-11-30). No grade running, and no lane was restarted.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| A report file counted as a key read, and some readers had seen the answers, read part of a unit or fixed what they read (read repair / key.txt and the runners) | key.txt now only starts briefs/key-read.md: the reader solves, reports and records with scripts/keyread.py, and fixes nothing. It leaves out common.txt, which tells a worker to run the gate. codex_lane.py waits for the recorded pass before a unit's first day job. Neither `done` nor deleting WAITING skips that wait |
+| A failed or empty key job was marked done and the queue went on (read repair / codex_lane.py) | After a key job, the lane waits for the recorded pass, whatever the job said |
+| A LEAD line the lane did not know ran the gate and cleared itself (read repair / codex_lane.py) | `LEAD KEY CHECK` has its own step and waits for every unit to pass |
+| Writing day pages and cleaning up a grade make items unread, and course check items had no queued read (read repair / coursegen.py) | After the cleanup: a key job for C and a LEAD KEY CHECK of every unit. A unit's later day jobs do not wait, because its first day pages already make items unread |
+| Nobody fixed the unit-plan half of a fault (read repair / plan-fix.txt) | plan-fix.txt corrects unit plans and checks each change against the scope. Fixes after a key read use briefs/key-fix.md |
+| Hidden requirements, errors scored twice, wrong methods that earned credit, unsafe numbers, two printed forms, early held passages, early feedback and changed listening schedules (key rechecks / data.txt, day.txt) | The "as one set" check, the printing rules and the directions file in data.txt; printing, held passages and listening schedules in day.txt |
+| A day, cleanup or sweep job could change a key after its read (read repair / day.txt, cleanup.txt, sweep.txt) | Day writers list the fault instead. Cleanup and sweep jobs raise the version and list the items for a new reader |
+| Ordinary supplies made on day 1, such as a pencil, stopped day skeletons as scored work (key rechecks / day_skeleton.py) | day_skeleton.py skips a short list of plain supply names |
+| A fixer gave `lesson.py build` page paths, and it started building every course (key rechecks / lesson.py) | `lesson.py build` refuses page paths |
