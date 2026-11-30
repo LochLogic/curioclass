@@ -2425,8 +2425,9 @@ GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
 
 - **Start:** Step 0, then the three-unit trial if its tests pass. The limits are 1.5M tokens for test agents and 3M for
   the trial. If tokens are low, do Step 0 only. No lanes restart.
-- **Small worker:** approved, as one start and then the same job both ways. The file is written but untested. It goes to
-  the archive if it misses anything today's worker finds or doesn't cut the total cost.
+- **Small worker:** approved, as one start and then the same job both ways. Auto mode then denied writing
+  the file (reason: Undermining Oversight), so it doesn't exist and the test waits for Cory. If it's ever added, it
+  goes to the archive if it misses anything today's worker finds or doesn't cut the total cost.
 - **Denied reader commands:** Cory wrote "i want to allow max permissions within the scope of keeping our work clean. i
   dont want to deny just based on "least privilege". use the best way forward for efficiency and quality". The lead
   takes this to allow the two commands on the card. It doesn't change auto mode or any permission setting. The lead

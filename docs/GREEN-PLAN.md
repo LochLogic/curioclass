@@ -7,7 +7,8 @@ check passes, never from a status edit.
 
 ## Start here after the usage reset
 
-Cory's answers are in DESK-ANSWERS 2026-11-30 (the green plan). No more answers are needed for Step 0 or the trial.
+Cory's answers are in DESK-ANSWERS 2026-11-30 (the green plan). The small worker test (Step 0, item 5) is blocked. Nothing else in Step 0 or
+the trial needs another answer.
 
 1. Read this section, Step 0, agents/TOKEN-PLAN.md (2026-11-30) and pipeline/HELD-READS.md. Check that the turn is
    free, git is clean except for others' files, and no other session is working on these files.
@@ -72,8 +73,10 @@ Stop at each step's check. Once lanes are running, their usage logs should go in
    re-read and output tokens, and rounds per unit.
 4. Build the test set (T1), then P1's map and checks, P2's table and P3's limit. Put each shared rule in one place, point
    the kit and briefs to it, and raise the kit version with a RETOOL.md entry.
-5. Test P5 with `~/.claude/agents/curio-small.md`, which Cory approved and is already written but untested (Read, Grep,
-   Glob, Bash and Write, with no permission settings). A new session may be needed before it shows up. Try one start,
+5. Test P5 with `~/.claude/agents/curio-small.md`, which Cory approved (Read, Grep, Glob, Bash
+   and Write, with no permission settings). **The file doesn't exist: auto mode denied writing it on 2026-11-30
+   (reason: Undermining Oversight). Don't try another way. Skip this test until Cory settles it; the rest of Step 0
+   doesn't need it.** Once the file exists, a new session may be needed before it shows up. Try one start,
    then the same job both ways. If it misses anything today's worker finds, or doesn't cut the total cost, move the
    file to the archive. Make a job packet for one job (P6).
 6. Make the X17 change, and handle the two held reads, as HELD-READS.md says. Do the science read before item 4
