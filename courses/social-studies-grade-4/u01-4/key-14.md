@@ -45,4 +45,4 @@ Look for: Explains one mismatch using the actual source and detail; no completed
 
 Walking Map shows paths beside the pond. Region Map locates the park beside a town. The views answer different questions; Region Map cannot guide path turns.
 
-Look for: Makes a comparative claim with reasoning.; Gives one relevant detail from each named map.; Names one limit supported by what the map omits.
+Look for: Makes a comparative claim with reasoning.; Gives one relevant detail from each named map.; Names one limit supported by what a map omits or by the note that the drawings are not for measuring.

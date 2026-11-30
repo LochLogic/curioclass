@@ -43,6 +43,6 @@ Look for: Writes a supported replacement tied to a named view.
 
 ## s01-X8
 
-The city map supports the invented garden-to-hall walk. Fir Street and the Elliott Bay shoreline locate its route.
+The town view supports the made-up walk. It shows the garden, the hall, the dashed route along streets between them and the Elliott Bay shoreline.
 
-Look for: Selects the city view.; Explains the choice with visible human and environmental features; no separate limit response.
+Look for: Selects the town view.; Explains the choice with mapped features of the walk, such as places, streets, the route or the shoreline; no separate limit response.

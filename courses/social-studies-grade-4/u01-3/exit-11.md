@@ -13,6 +13,7 @@ teacher_note: Keep hidden until day 11 Exit ticket. Print exit questions on half
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" style="width:100%;height:auto" role="img" aria-label="Tucson containment inset" font-family="sans-serif" font-size="18"><rect x="2" y="2" width="595" height="235" fill="none" stroke="black"/><text x="15" y="25">North America</text><rect x="35" y="40" width="530" height="185" fill="none" stroke="black"/><text x="48" y="65">United States</text><rect x="70" y="78" width="460" height="134" fill="none" stroke="black"/><text x="83" y="103">Arizona</text><rect x="105" y="115" width="390" height="85" fill="none" stroke="black"/><text x="118" y="140">Pima County</text><circle cx="160" cy="174" r="4"/><text x="175" y="180">Tucson</text></svg>
 
 The diagram shows containment, not actual borders or distances. Sources 11P and 11G.
+Kinds: city, continent, country, county, state.
 
 ## Card N: Citizen Potawatomi Nation
 Citizen Potawatomi Nation has a constitution and government today.
@@ -41,7 +42,7 @@ ________________________________________
 
 <!-- item: s01-X11 -->
 
-Complete the Tucson inset's city-to-continent chain.
+Write the Tucson inset's city-to-continent chain with each place's kind.
 
 ________________________________________
 

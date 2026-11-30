@@ -51,4 +51,4 @@ Look for: Copies a supported correction; collected and returned day 10.
 
 Prince Edward Island is a province within Canada, not an independent country.
 
-Look for: Uses the reference classification and enclosing Canada locator to explain province status.
+Look for: Uses the inset's hatching and legend to explain province status. The index places it in Canada.

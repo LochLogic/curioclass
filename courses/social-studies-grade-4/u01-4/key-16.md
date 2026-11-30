@@ -43,9 +43,9 @@ Look for: Corrects political category and containment using the new inset; Saska
 
 ## s01-P16-4
 
-A Native nation can govern itself today within the United States without being a state or independent country.
+Native nations can govern themselves within the United States today.
 
-Look for: Corrects the general nation/country confusion, without inventing a Native nation or asking about a child.
+Look for: Corrects where Native nations can govern, using the reference; statehood or independence need not be mentioned, without inventing a Native nation or asking about a child.
 
 ## s01-P16-5
 

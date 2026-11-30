@@ -49,6 +49,6 @@ Look for: Marks a specific omission only; does not write a comparative usefulnes
 
 ## s01-X7
 
-The city view shows local streets; the Colorado view locates Denver but omits those streets. The continent view locates Colorado and omits city detail.
+The town view shows local streets; the Colorado view locates Denver but omits those streets. The continent view locates Colorado and omits city detail.
 
 Look for: Compares useful visible detail in at least two named views.; Supports the comparison with information retained and omitted.

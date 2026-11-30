@@ -149,7 +149,7 @@ s01-X14,Walking Map shows paths and a pond; no Region Map detail.,,,I,A detail f
 s01-X14,Both maps show everything about the park.,,,N,Region Map omits paths; neither map establishes all human information.
 s01-A1a,4 is a desert.,,,Q,Accept equivalent supported wording. Scores each correctly located physical category separately. Index and title remain visible.
 s01-A1a,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-A1b,The dotted boundary is the river.,,,A,"Accept equivalent supported wording. Links river identification to the printed solid-line key, not appearance alone."
+s01-A1b,The dashed boundary is the river.,,,A,"Accept equivalent supported wording. Links river identification to the printed solid-line key, not appearance alone."
 s01-A1b,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-A1c,"North, because P is above Q.",,,B,Accept equivalent supported wording. Scores direction and arrow reasoning; accepts a correctly rotated compass drawing.
 s01-A1c,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
