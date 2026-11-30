@@ -70,9 +70,10 @@ Mark how many more winged than finned.
 
 Answer: 5.
 
-Student-page Exit box, revealed only at exit; count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5.
+Student-page Exit box, revealed only at exit; count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 8 when counting up or 3 after five steps back, as the answer. Do not use B when the last word is 5.
 
 Shown: 5 | Not yet seen: 8, larger count, error F
 
 - 8 without step marks: error F. Larger count used as difference.
 - 8 with step marks ending at 8: error B. Endpoint instead of five steps.
+- 3 given as the answer after five steps back from 8: error B. Stopping word instead of five steps.

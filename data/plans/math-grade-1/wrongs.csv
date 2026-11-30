@@ -23,8 +23,6 @@ s01-X11b,5 more circled with no step marks,5,5,F,Uses the fish count.
 s01-X11c,All 5 fish circled,,,F,Larger group used as the unmatched count.
 s01-X12b,12 with seven counted as first step,7+5+1-1,12,A,Counts start.
 s01-X12b,3,3,3,H,Counts category names.
-s01-X13b,7 with no comparison step marks,,,F,Larger count used as difference for a question involving hopping.
-s01-X13b,"7 with steps six, seven from 5",,,B,Endpoint reported instead of two steps.
 s01-X14a,7 with five counted as first step,5+2+1-1,7,A,Counts start.
 s01-X14a,All marks numbered 1 to 8,,,C,Recounts the starting group.
 s01-X14a,3,3,3,H,Counts groups.
@@ -48,8 +46,6 @@ s01-D2a,One slip in two groups,,,D,Overlapping categories.
 s01-D2a,One slip omitted,,,E,Missing response.
 s01-D2a,No labels,,,G,Unidentified categories.
 s01-D2r-total,3,3,3,H,Counts three categories instead of eleven responses.
-s01-D2r-more,6,6,6,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
-s01-D2r-fewer,6,6,6,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
 s01-X2b,8 with the starting number marked as a step,4+5-1,8,A,Counts the start as the first new step.
 s01-X2b,Every dot numbered 1 to 9,,,C,Correct total but count-on method not yet shown.
 s01-X5b,9 with five as the first step,5+5-1,9,A,Counts the start.
@@ -58,8 +54,6 @@ s01-X7b,"3, 1, 1 with one oval uncounted",,,E,One oval in the new picture is omi
 s01-X8,"4, 3, 0 with the cross left out",,,E,Omits the single cross.
 s01-X5a,8 as the first removed step,8-1+1,8,A,Counts the starting word as the removal step.
 s01-X5a,8 reported after seven steps from 1,,,B,Reports the stopping word instead of seven steps.
-s01-D2r-more,3 as the larger count for spirals and puffs,3,3,F,"Three spirals compared with two puffs have one unmatched response, not three."
-s01-D2r-fewer,3 as the larger count for spirals and puffs,3,3,F,"Three spirals compared with two puffs have one unmatched response, not three."
 s02-X17,12 + 7 with 18 pictured,12+7-1,18,H,Counts twelve as the first new step.
 s02-X18,Crosses out 17 = 14 + 3,,,A,Rejects a true equation solely because the total comes first.
 s02-X19,19 arriving stars,19,19,C,Copies the ending quantity.
@@ -492,3 +486,13 @@ s01-X11a,"7 altogether circled, with one tally left out",2+5+1-1,7,E,"Use E only
 s01-X11a,"7 altogether circled, with 5 counted as the first step",5+2+1-1,7,A,"Use A only when the marks show 5 counted as a step. Without marks, describe it without a letter."
 s01-X11b,5 more circled with steps from 2 ending at 5,,,B,Stopping word instead of three steps.
 s01-X11b,"4 more circled, with 2 counted as the first step",5-2+1,4,A,"Use A only when the marks show 2 counted as a step. Without marks, describe it without a letter."
+s01-X4,2 given as the answer after seven steps back from 9,,,B,Reports the stopping word rather than seven steps.
+s01-X15c,3 given as the answer after five steps back from 8,,,B,Stopping word instead of five steps.
+s01-X13b,"The larger count of the child's two groups with no step marks: 7 with hopping, or 6 for drawing and building",,,F,Larger count used as difference.
+s01-X13b,"The stopping word given as the answer after steps up or back between the child's two groups, such as 7 after 6, 7 or 5 after 6, 5",,,B,Stopping word instead of the steps.
+s01-D2r-more,6 with no step marks,,,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
+s01-D2r-more,"3 as the larger count for spirals and puffs, with no step marks",,,F,"Three spirals compared with two puffs have one unmatched response, not three."
+s01-D2r-more,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs",,,B,Stopping word instead of the steps.
+s01-D2r-fewer,6 with no step marks,,,F,Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
+s01-D2r-fewer,"3 as the larger count for spirals and puffs, with no step marks",,,F,"Three spirals compared with two puffs have one unmatched response, not three."
+s01-D2r-fewer,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs",,,B,Stopping word instead of the steps.

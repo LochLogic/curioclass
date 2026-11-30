@@ -179,24 +179,26 @@ Shown: 3, or 3 counted marks without a number | Not yet seen: Response does not 
 
 Mark your count to answer your more question.
 
-Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
+Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, for the child's two groups.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given apart from the group counts, also counts. Unmatched marks or marked steps between the two counts can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals. If the display has an error, judge against the child's own counts. Score that error only in D2a.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given apart from the group counts, also counts. Unmatched marks or marked steps between the two counts can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation, with no step marks. Use B only if the child gives the stopping word as the answer, counting up or back. Do not use B when that word is the right difference. A written or dictated 4 for kites and puffs, or 1 for spirals and puffs, is enough with no marks. A bare 3 for kites and spirals does not show the comparison, because there are also 3 spirals. If the display has an error, judge against the child's own counts. Score that error only in D2a. If the question names two groups but has them in the wrong order, or asks only whether, or which, group has more or fewer, the right difference, shown in any accepted way, still counts. Score the question error only in D2q-more. Naming a group is not a difference.
 
-Shown: 4, 3 or 1 for the chosen groups, shown by matches, steps or both groups counted | Not yet seen: larger group count used as the difference, error F
+Shown: 4, 3 or 1 for the chosen groups, shown by matches, steps or both groups counted; or a written 4 for kites and puffs or 1 for spirals and puffs | Not yet seen: larger group count used as the difference, error F
 
-- 6: error F. Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
-- 3 as the larger count for spirals and puffs: error F. Three spirals compared with two puffs have one unmatched response, not three.
+- 6 with no step marks: error F. Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
+- 3 as the larger count for spirals and puffs, with no step marks: error F. Three spirals compared with two puffs have one unmatched response, not three.
+- The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs: error B. Stopping word instead of the steps.
 
 ## s01-D2r-fewer
 
 Mark your count to answer your fewer question.
 
-Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
+Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, for the child's two groups.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given apart from the group counts, also counts. Unmatched marks or marked steps between the two counts can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals. If the display has an error, judge against the child's own counts. Score that error only in D2a.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Accept matching with the unmatched marks counted, or counted steps up or back between the two counts. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given apart from the group counts, also counts. Unmatched marks or marked steps between the two counts can show the difference without a written number. A wrong larger count gets F only when the chosen groups and evidence support that interpretation, with no step marks. Use B only if the child gives the stopping word as the answer, counting up or back. Do not use B when that word is the right difference. A written or dictated 4 for kites and puffs, or 1 for spirals and puffs, is enough with no marks. A bare 3 for kites and spirals does not show the comparison, because there are also 3 spirals. If the display has an error, judge against the child's own counts. Score that error only in D2a. If the question names two groups but has them in the wrong order, or asks only whether, or which, group has more or fewer, the right difference, shown in any accepted way, still counts. Score the question error only in D2q-fewer. Naming a group is not a difference.
 
-Shown: 4, 3 or 1 for the chosen groups, shown by matches, steps or both groups counted | Not yet seen: larger group count used as the difference, error F
+Shown: 4, 3 or 1 for the chosen groups, shown by matches, steps or both groups counted; or a written 4 for kites and puffs or 1 for spirals and puffs | Not yet seen: larger group count used as the difference, error F
 
-- 6: error F. Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
-- 3 as the larger count for spirals and puffs: error F. Three spirals compared with two puffs have one unmatched response, not three.
+- 6 with no step marks: error F. Error F only when the child chooses a comparison involving the six kites and gives that larger count as the difference. Otherwise describe the response without assigning F.
+- 3 as the larger count for spirals and puffs, with no step marks: error F. Three spirals compared with two puffs have one unmatched response, not three.
+- The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs: error B. Stopping word instead of the steps.

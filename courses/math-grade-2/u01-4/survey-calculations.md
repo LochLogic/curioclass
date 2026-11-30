@@ -26,7 +26,7 @@ Equation  <span class="blank" style="width: 4.5in;"></span>
 
 □ = ______
 
-What is the difference between triangles and stars?
+What is the difference between triangle votes and star votes?
 
 Write an equation. Use □ for the answer.
 

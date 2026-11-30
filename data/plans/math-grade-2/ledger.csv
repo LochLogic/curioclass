@@ -146,7 +146,7 @@ math-grade-2,u01-1,,case,E1 pictured join and undo,Reserved. Join two single dot
 math-grade-2,u01-1,,case,E2 two lines from a supplied sum,"Reserved. Given 6 + 0 = 6, put the total on the left and take all six away. The difference is zero.",planned,
 math-grade-2,u01-1,,case,E3 torn label on two records,Reserved. The missing part is 3 in both 19 = 16 + square and 19 - 16 = square.,planned,
 math-grade-2,u01-1,,case,E4 known result adjustment,Reserved. Use 15 + 5 = 20 to choose a move for 14 + 5. Take one off 20 to get 19.,planned,
-math-grade-2,u01-1,,case,E5 three envelope orders,"Reserved: 14 plus 16 plus 13 equals 43, written as grouped tens and ones.",planned,
+math-grade-2,u01-1,,case,E5 three envelope orders,"Reserved: 14 plus 16 plus 13 equals 43. Draw each order in tens and ones, show the new ten and write the total.",planned,
 math-grade-2,u01-1,,case,E6 three-box facts,"Reserved. Hear 16 + 4, 19 - 1 and 15 - 9 separately. Save 20, 18 and 6 before partner talk.",planned,
 math-grade-2,u01-1,,case,R1 two representations of forty-seven,"review of math-grade-1 u08-3 [R1 two representations of forty-seven], planned only. Retain dated Grade 1 paper if supplied. Reminder only.",planned,
 math-grade-2,u01-1,,case,R2 test and revise sixty-eight,"review of math-grade-1 u08-3 [R2 test and revise sixty-eight], planned only. Carry the dated 68-to-69 revision if supplied. Reminder only.",planned,
@@ -182,7 +182,7 @@ math-grade-2,u01-2,,case,"E7 flags, drum, hats and cups","Reserved icon sort, co
 math-grade-2,u01-2,,case,E8 zipper diamonds,Reserved: one circled diamond in the cloth row counts one cloth zipper.,planned,
 math-grade-2,u01-2,,case,E9 folded and flat maps,"Reserved: bars 11 and 8, extra 3.",planned,
 math-grade-2,u01-2,,case,E10 reordered sign table,"Reserved: cross 7, bend 2, stop 0, arrow 4 in axis order.",planned,
-math-grade-2,u01-2,,case,E11 tread-pattern question and key,"Reserved. Bars show ridged 12, smooth 5 and bumpy 1. Author a question comparing ridged and smooth. Save it before recording the difference, 7.",planned,
+math-grade-2,u01-2,,case,E11 tread-pattern question and key,"Reserved. Bars show ridged 12, smooth 5 and bumpy 1. Ask a question comparing ridged and smooth. Save it, then answer it. The difference is 7.",planned,
 math-grade-2,u01-3,,term,compare,review of math-kindergarten u04-3 day 76 [compare]. Notice what is alike or different.,planned,yes
 math-grade-2,u01-3,,term,fewer,review of math-kindergarten u02-2 day 21 [fewer]. The other group has members with no partner in this group.,planned,yes
 math-grade-2,u01-3,,term,more,"review of math-kindergarten u02-2 day 21 [more]. After complete matching, this group has extras.",planned,yes
@@ -201,7 +201,7 @@ math-grade-2,u01-3,,case,Day 16 Ria and Gil,Practice: 10 and 8 differ by 2. Inte
 math-grade-2,u01-3,,case,E12 equal cover bars,"Reserved. Ten wide and ten narrow covers match exactly. A child marks the picture, then records 10 - 10 = 0.",planned,
 math-grade-2,u01-3,,case,E13 spoken cone and hoop bar report,Reserved: draw strips of 16 and 5 and show the unknown on the cone gap of 11.,planned,
 math-grade-2,u01-3,,case,E14 Kit and Paz three tapes,"Reserved: Kit 11, gap 2, Paz's shorter full tape is unknown, key 9.",planned,
-math-grade-2,u01-3,,case,E15 ticket sleeve starting whole,Reserved. Two tickets leave and 15 remain. A labeled tape shows the starting 17.,planned,
+math-grade-2,u01-3,,case,E15 ticket sleeve starting whole,"Reserved. Two tickets leave and 15 remain. A tape labeled start, lost and left shows the starting 17.",planned,
 math-grade-2,u01-3,,case,E16 longer fold strip,"Reserved. Ivo made 12 folds, five fewer than Bea. Name Bea before finding 17. Children can draw their own strips on blank paper.",planned,
 math-grade-2,u01-4,,term,survey,"review of math-grade-1 u01-4 [survey], planned only. Ask one question and count the replies. Re-establish with fresh directions.",planned,yes
 math-grade-2,u01-4,,routine,Counting collections,"review of math-grade-1 u08-2 [Counting collections], planned only. Rehearse with fresh stock. Keep collection evidence apart from the private fact hearing.",planned,
@@ -213,8 +213,8 @@ math-grade-2,u01-4,,case,Day 17 sums in familiar games,Practice: 22 plus 16 equa
 math-grade-2,u01-4,,case,E17 grouping bookplates to verify a label,"Reserved: 39 scattered, label claims 40. Circle groups of five or ten and show 39.",planned,
 math-grade-2,u01-4,,case,"E18 spin, slide and stack votes","Reserved. Graph spin 13, slide 2 and stack 1. Save the bars before asking the difference between spin and slide, 11.",planned,
 math-grade-2,u01-4,,case,F private six-fact check,"Reserved: 7+1, 6+6, 9+5, 16-9, 20-8, 12-6. Keys 8, 12, 14, 7, 12, 6. One method, for 9 + 5, and one hearing per child.",planned,
-math-grade-2,u01-4,,investigation,G drawing-mark ballot and two graphs,"Reserved assessment: actual anonymous votes for circles, squares, triangles and stars, two graph forms and three calculations, each with an equation using □ and the value of □. Save the tally as key. Ties give zero difference.",planned,
-math-grade-2,u01-4,,case,G drawing-mark tally and questions,"Reserved assessment case. Match both graphs to the actual circle, square, triangle and star counts. Find circles and triangles together, responses other than circles, and triangle-star difference, each with an equation using □ and the value of □.",planned,
+math-grade-2,u01-4,,investigation,G drawing-mark ballot and two graphs,"Reserved assessment: actual anonymous votes for circles, squares, triangles and stars, two graph forms and three calculations, each with an equation using □ and the value of □. Save the tally as the key for both graphs. Each calculation may use the tally or, if the child's bar graph has an error, that graph. Ties give zero difference.",planned,
+math-grade-2,u01-4,,case,G drawing-mark tally and questions,"Reserved assessment case. Match both graphs to the actual circle, square, triangle and star counts. Find circles and triangles together, responses other than circles, and the difference between triangle votes and star votes, each with an equation using □ and the value of □.",planned,
 math-grade-2,u01-4,,case,S1 button tray result,Reserved: 5 plus 4 makes 9.,planned,
 math-grade-2,u01-4,,case,S2 pebble tray change,Reserved: 6 plus the unknown makes 14. Change 8.,planned,
 math-grade-2,u01-4,,case,S3 paper hearts starting group,Reserved: unknown plus 5 makes 13. Start 8.,planned,

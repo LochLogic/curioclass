@@ -88,11 +88,11 @@ Shown: How many fewer building than hopping? | Not yet seen: Which game is funni
 
 Mark your count to answer it.
 
-Answer: Hopping/drawing 1; hopping/building 2; drawing/building 1; reversed fewer wording accepted.
+Answer: Hopping/drawing 1; hopping/building 2; drawing/building 1; for the child's two groups.
 
-Score against the child's question. Accept matching, steps up from the smaller count to the larger, or steps back from the larger to the smaller. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given, also counts. Unmatched marks or marked steps between the two counts show the difference without a written number. Reject a total in place of its comparison.
+Score against the child's question. Accept matching, steps up from the smaller count to the larger, or steps back from the larger to the smaller. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given, also counts. Unmatched marks or marked steps between the two counts show the difference without a written number. The right difference for the child's two groups, written or said for the adult to write, is also enough with no marks. Use B only if the child gives the stopping word as the answer, counting up or back. Do not use B when that word is the right difference. If the question names two groups but asks only whether, or which, group has more or fewer, the right difference still counts. Score the question error only in X13a. Naming a group is not a difference. Reject a total in place of its comparison.
 
-Shown: Two unmatched hopping marks for hopping versus building | Not yet seen: 7 as larger count, error F; 7 as endpoint after counted steps, error B
+Shown: Two unmatched hopping marks for hopping versus building, or a written 2 | Not yet seen: 7 as larger count, error F; 7 as endpoint after counted steps, error B
 
-- 7 with no comparison step marks: error F. Larger count used as difference for a question involving hopping.
-- 7 with steps six, seven from 5: error B. Endpoint reported instead of two steps.
+- The larger count of the child's two groups with no step marks: 7 with hopping, or 6 for drawing and building: error F. Larger count used as difference.
+- The stopping word given as the answer after steps up or back between the child's two groups, such as 7 after 6, 7 or 5 after 6, 5: error B. Stopping word instead of the steps.

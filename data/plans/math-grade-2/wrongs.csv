@@ -21,7 +21,7 @@ s01-X9,4,11-(8-1),4,D,Reads the flat bar from tick 1 instead of 0.
 s01-X10,Cross starts at tick 1 and stops at 7.,,,D,The tick at 1 is used as the baseline.
 s01-X10,Bend fills four cells for two responses.,,,C,Applies a two-cell unit in just one row.
 s01-X11a,How many ridged and smooth treads altogether?,,,E,Treats a comparison question as a combined total.
-s01-X11b,17,12+5,17,E,Joins the two lengths.
+s01-X11b,17,12+5,17,E,Joins the two lengths to answer a “how many more” question.
 s01-X11b,8,12-(5-1),8,D,Reads smooth from 1 and ridged from 0.
 s01-X12a,20,10+10,20,E,Joins both equal bars.
 s01-X12a,1,10-(10-1),1,D,Starts the narrow bar at 1 and the wide bar at 0.
@@ -359,6 +359,7 @@ s05-L,Shades 18 spaces.,17-0+1,18,M,Counts boundary marks as units.
 s05-L-sum,Ends at 54 while counting the starting tick as one.,,,M,Counts a point as the first interval.
 s05-L-difference,Jumps right from 52 to 66 to remove 14.,52+14,66,N,Moves right for removal.
 s01-X11a,How many more are smooth than ridged?,,,x,Asks the comparison backward. Smooth is the smaller count.
-s01-G3,"With 6 circles, 0 triangles and some other votes, writes 6 - 0 = □ and □ = 6.",,,F,"The number matches, but the equation compares circles with triangles."
-s01-G4,"With 0 circles, 16 total votes and votes for every other mark, writes 16 + 0 = □ and □ = 16.",,,F,"The number matches, but the equation adds the circle votes to the total."
+s01-G3,"With a correct bar graph, 6 circles, 0 triangles and some other votes, writes 6 - 0 = □ and □ = 6.",,,F,"The number matches, but the equation compares circles with triangles."
+s01-G4,"With a correct bar graph, 0 circles, 16 total votes and votes for every other mark, writes 16 + 0 = □ and □ = 16.",,,F,"The number matches, but the equation adds the circle votes to the total."
 s01-G5,"With 5 triangles and 0 stars, writes 5 + 0 = □ and □ = 5.",,,E,"The number matches, but the equation joins the counts."
+s01-G5,"With 0 triangles and 7 stars, writes 0 - 7 = □ and □ = 7.",,,x,"The number matches, but the equation subtracts the greater count from the smaller."

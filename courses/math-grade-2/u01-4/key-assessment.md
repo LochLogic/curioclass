@@ -39,8 +39,8 @@ Use only the brief fixed-answer items for the five-minute marking part. Keep S11
 - **s01-S11b.** Aligned tapes with Noor at 8 and Eli at 13; show the extra 5 on Eli’s tape.
   Common start. Noor’s tape represents 8. Eli’s tape is longer with an extra 5
   Error K. The extra is assigned to the wrong person.
-- **s01-S11c.** 8 + 5 = □ or an equivalent comparison equation with Eli’s quantity unknown.
-  The equation represents the comparison with the square standing for Eli’s count.
+- **s01-S11c.** 8 + 5 = □ or an equivalent comparison equation with Eli’s quantity unknown. □ is 13, or the child’s S11a number if that is different. Score that number only in S11a.
+  The equation represents the comparison with the square standing for Eli’s count. □ is 13, or the child’s S11a number if that is different; only S11a scores that number
   Error H. Uses fewer as the operation cue even when finding the larger quantity.
 - **s01-S11d.** Eli has Noor’s 8 with 5 more, so Eli’s whole tape is 13.
   The reason identifies Eli’s aligned shared amount and additional 5. both make Eli’s longer whole

@@ -88,12 +88,13 @@ Mark a count that shows how many are left.
 
 Answer: 7; count back 8, 7; or seven steps up from 2 to 9; or seven steps back from 9 to 2; or count the 7 left.
 
-Nine dots, two crossed out. Count back two words after 9, count the seven dots left, or record seven steps up from 2 to 9 or back from 9 to 2. Each method shows 7. Seven marked steps or seven marked dots show what is left without a written 7.
+Nine dots, two crossed out. Count back two words after 9, count the seven dots left, or record seven steps up from 2 to 9 or back from 9 to 2. Each method shows 7. Seven marked steps or seven marked dots show what is left without a written 7. Use B only if the child gives the stopping word, 9 when counting up or 2 when counting back, as the answer.
 
 Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8, error A
 
 - 8 with counting words 9, 8: error A. Starts with nine as a removal step.
 - 9 with steps from 2 to 9: error B. Reports the last count word rather than seven steps.
+- 2 given as the answer after seven steps back from 9: error B. Reports the stopping word rather than seven steps.
 
 ## s01-X5a
 

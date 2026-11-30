@@ -28,6 +28,7 @@ Keep this copy with the teacher.
   The question asks how many more ridged than smooth, or how many fewer smooth than ridged, in any words that mean the same
   Error E. Treats a comparison question as a combined total.
   Other wrong answer. Asks the comparison backward. Smooth is the smaller count.
-- **s01-X11b.** 7
-  Error E. Joins the two lengths.
+- **s01-X11b.** 7. Score the question itself only in X11a. If the child’s saved question is different, accept its right answer from the bars, such as 17 for ridged and smooth altogether. If it asks how many more are smooth than ridged, accept 7 or none. If there is no question, or the bars can’t answer it, accept 7.
+  Answers the child’s saved question correctly from the bars; 7 for the question X11a asks for. Use the rules in the answer for any other question
+  Error E. Joins the two lengths to answer a “how many more” question.
   Error D. Reads smooth from 1 and ridged from 0.

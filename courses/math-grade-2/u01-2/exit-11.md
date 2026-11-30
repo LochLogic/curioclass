@@ -4,13 +4,13 @@ course: math-grade-2
 unit: 1.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Fold or cover the second response panel. Save the first question before asking for its key.
+teacher_note: Fold or cover the second response panel. Read the first question aloud. Save the child’s question, then read the second question aloud.
 ---
 # Exit ticket day 11
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What “how many more” question could you leave for a friend about these two bars?
+Look at the two bars with arrows. What “how many more” question can you ask?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">
 Treads
@@ -24,7 +24,7 @@ Smooth  |##|##|##|##|##|  |  |  |  |  |  |  |  ←
 
 My question  __________________________________________
 
-What answer goes on the back?
+What is the answer to your question?
 
 My answer  ______
 
