@@ -61,11 +61,11 @@ Shown: Three distinct marks | Not yet seen: Only two marks, error E
 
 ## s01-X9b
 
-Make a labeled display for drum and bell.
+Make a labeled display for drum and bell with one mark for each answer I read.
 
-Answer: Drum 2, bell 1; picture labels accepted.
+Answer: Drum 2 marks, bell 1 mark.
 
-Just before this ask, the teacher reads drum, bell, drum again with the same pauses, so the task is organizing, not memory. Use the reread list and the three marks; exactly one category per response. No printed list is shown.
+Just before this ask, the teacher reads drum, bell, drum again with the same pauses, so the task is organizing, not memory. Use the reread list and the three marks; exactly one category per response. No printed list is shown. Accept picture or word labels. A group drawn as pictures of its own item is labeled by those pictures. Numbers alone do not replace the marks: describe them without a letter.
 
 Shown: Drum picture with two marks, bell with one | Not yet seen: No labels, error G
 
@@ -91,9 +91,9 @@ Match or count to show how many more planes than boats.
 
 Answer: 3.
 
-Match three boats to three planes; three plane marks remain. Three steps up from 3 to 6, or three steps back from 6 to 3, also count. Three unmatched planes or three marked steps show the difference without a written 3, unless the child gives 6 as the answer. A bare 3 does not show the comparison, because there are also 3 boats.
+Match three boats to three planes; three plane marks remain. Three steps up from 3 to 6, or three steps back from 6 to 3, also count. Three unmatched planes or three marked steps show the difference without a written 3, unless the child gives 6 as the answer. Both groups counted, 3 and 6, with a separate 3 given as how many more, also counts. The 3 that counts the boats is not that answer. A bare 3 does not show the comparison, because there are also 3 boats.
 
-Shown: Three unmatched planes marked, or three steps between 3 and 6 | Not yet seen: 6, the plane count, with no matches or steps, error F
+Shown: Three unmatched planes marked, three steps between 3 and 6, or 3 boats and 6 planes counted with 3 more given | Not yet seen: 6, the plane count, with no matches or steps, error F
 
 - 6, with no matches or step marks: error F. Uses larger category count.
 - 6 with three counting-up steps shown: error B. Reports the stopping word instead of three steps.

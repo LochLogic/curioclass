@@ -12,5 +12,5 @@ teacher_note: Withhold until one-minute observation, half A day 14, half B day 1
 <p style="font-size:18pt">Mark how you count on for 11 + 3.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="100%" role="img" style="max-height:2.4in;font-size:24px;stroke:black;fill:white;stroke-width:2"><text x="10" y="30" fill="black" stroke="none" font-family="sans-serif" font-size="24">16 - 12</text><rect x="10" y="45" width="275" height="45"/><text x="133" y="78" fill="black" stroke="none" font-family="sans-serif" font-size="24">12</text><rect x="305" y="45" width="275" height="45"/><text x="428" y="78" fill="black" stroke="none" font-family="sans-serif" font-size="24">16</text><rect x="10" y="110" width="570" height="75"/></svg>
-<p style="font-size:18pt">Mark how you count 16 - 12.</p>
+<p style="font-size:18pt">Count on or count back for 16 - 12. Mark your count.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>

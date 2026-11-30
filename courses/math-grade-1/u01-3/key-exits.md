@@ -41,11 +41,11 @@ Shown: 3 more fish than turtles circled | Not yet seen: 5 more fish than turtles
 
 Circle the fish that have no turtle to match.
 
-Answer: 3 fish circled after two matches.
+Answer: Any 3 of the 5 fish in the row circled; match lines are not needed.
 
-Use the student-page Exit box during the exit only. Keep it covered until every child has finished X11b and turned the half slip face down, because it shows how to find the X11b answer. Children do not go back to X11b. Three unmatched fish, not all five.
+Use the student-page Exit box during the exit only. Keep it covered until every child has finished X11b and turned the half slip face down, because it shows how to find the X11b answer. Children do not go back to X11b. Three unmatched fish, not all five. Any three fish in the row can be the unmatched ones. If the child draws match lines, no circled fish has one.
 
-Shown: Two unique matches and three fish circled | Not yet seen: All five fish circled, error F
+Shown: Three fish circled, with or without two matches | Not yet seen: All five fish circled, error F
 
 - All 5 fish circled: error F. Larger group used as the unmatched count.
 
@@ -75,11 +75,11 @@ Shown: 7 held; six steps ending at 13 | Not yet seen: 12 from counting seven as 
 
 ## s01-X13a
 
-Draw a more or fewer question for this display.
+Draw a how many more or how many fewer question for this display.
 
-Answer: Any answerable comparison of hopping 7, drawing 6, building 5.
+Answer: Any answerable how many more or how many fewer question about two of hopping 7, drawing 6, building 5.
 
-Child composes a picture question naming two categories; adult may scribe words without choosing the comparison.
+Child composes a picture question naming two categories; adult may scribe words without choosing the comparison. Take a picture question about two groups as a how many question unless the child's words ask something else. Words that ask only whether, or which, group has more or fewer are not yet seen: describe them without a letter.
 
 Shown: How many fewer building than hopping? | Not yet seen: Which game is funniest? is not answered by these marks
 
@@ -90,7 +90,7 @@ Mark your count to answer it.
 
 Answer: Hopping/drawing 1; hopping/building 2; drawing/building 1; reversed fewer wording accepted.
 
-Score against the child's question. Accept matching, steps up from the smaller count to the larger, or steps back from the larger to the smaller; reject a total in place of its comparison.
+Score against the child's question. Accept matching, steps up from the smaller count to the larger, or steps back from the larger to the smaller. Steps back from the larger count by the smaller count, ending at the difference, also count. Both groups counted, with the right difference given, also counts. Unmatched marks or marked steps between the two counts show the difference without a written number. Reject a total in place of its comparison.
 
 Shown: Two unmatched hopping marks for hopping versus building | Not yet seen: 7 as larger count, error F; 7 as endpoint after counted steps, error B
 

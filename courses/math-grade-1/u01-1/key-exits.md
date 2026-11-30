@@ -86,9 +86,9 @@ Shown: 9 circled | Not yet seen: 8 circled with the start counted, error A
 
 Mark a count that shows how many are left.
 
-Answer: 7; count back 8, 7; or seven steps up from 2 to 9; or seven steps back from 9 to 2.
+Answer: 7; count back 8, 7; or seven steps up from 2 to 9; or seven steps back from 9 to 2; or count the 7 left.
 
-Nine dots, two crossed out. Count back two words after 9, or record seven steps up from 2 to 9 or back from 9 to 2. Each method shows 7. Seven marked steps show what is left without a written 7.
+Nine dots, two crossed out. Count back two words after 9, count the seven dots left, or record seven steps up from 2 to 9 or back from 9 to 2. Each method shows 7. Seven marked steps or seven marked dots show what is left without a written 7.
 
 Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8, error A
 
@@ -136,11 +136,11 @@ Shown: 6 held; 7, 8, 9 marked | Not yet seen: 6, 7, 8, error A
 
 ## s01-X6b
 
-Mark how you count 7 - 2.
+Count on or count back for 7 - 2. Mark your count.
 
 Answer: 5; 6, 5 when counting back; or five steps up from 2 to 7; or five steps back from 7 to 2.
 
-Count back twice after 7, count five steps up from 2 to 7, or count five steps back from 7 to 2. Five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 7 or 2, as the answer.
+Count back twice after 7, count five steps up from 2 to 7, or count five steps back from 7 to 2. Five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 7 or 2, as the answer. Counting the five that are left from one is neither method: describe it without a letter.
 
 Shown: 6, 5 marked; or five marked steps from 2 to 7 or from 7 to 2 | Not yet seen: 7, 6, error A
 
