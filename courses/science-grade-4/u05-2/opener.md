@@ -10,8 +10,8 @@ credit: ours
 
 Days 83 to 85 join hazard solutions, causal reasoning and comparison. Protection reduces damage
 or exposure while processes continue. Monitoring supplies information; delivery and usable protective
-action must follow. Braces can reduce shaking damage, not stop shaking. U5-braces is browser check:
-both automated sources refused; keep this for review. Models do not certify real buildings.
+action must follow. Braces can reduce shaking damage, not stop shaking. U5-braces, page 1,
+says bracing helps keep a structure from shifting. Models do not certify real buildings.
 
 Review hazard, harm, lessen, criterion, limit and design-cycle chart: define, sketch, build, test,
 compare, from grade 3 and this course's written units 2/3. Review constraint, the familiar limit on a
