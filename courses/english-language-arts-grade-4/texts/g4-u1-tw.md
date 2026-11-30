@@ -16,7 +16,7 @@ rights_checked: 2026-11-25
 
 ## Reading notes
 
-Scheduling note for the lead: the unit plan names Another Missing Line for day 34 and Williams at Work for day 36. Section 1.8 replaces them with The Last Token (g4-u1-lt) and Two Ways to Find a Poem (g4-u1-tw). Both sets are on file. Keep every candidate reserved while the lead aligns the plan documents; do not distribute them in advance teaching or home packets.
+Schedule: the unit plan and section 1.8 use The Last Token (g4-u1-lt) on day 34 and Two Ways to Find a Poem (g4-u1-tw) on day 36. Another Missing Line and Williams at Work are retired: never assign, teach or print them. Keep the two assessment texts out of earlier teaching and home packets.
 
 One file and one row for the complete set read together by D36a. Section 1.8 replaces Williams at Work with this case. This is a grade-level assessment reading, not a cycle reader; no Skills Block cycle is assigned. The plan specifies no additional length target.
 

@@ -837,7 +837,7 @@ s04-B1-conference,The initial by itself proves Ruth wrote it.,,,A,Use the matchi
 s04-B1-range,This one short scene proves grade-band reading across every genre.,,,S,Use the matching repair in the unit error register.
 s04-C1-explicit,He states he certified the amendment.,,,AG,Use the matching repair in the unit error register.
 s04-C1-infer,His wording proves that every legislator agreed.,,,A,Use the matching repair in the unit error register.
-s04-C1-support,The states met the requirement because they met it.,,,M,Use the matching repair in the unit error register.
+s04-C1-support,The House was closely divided because it was divided.,,,M,Use the matching repair in the unit error register.
 s04-D1-change,She keeps Everyone Could Vote as her final title.,,,AG,Use the matching repair in the unit error register.
 s04-D1-infer,Maya knows the title proves everyone could register.,,,A,Use the matching repair in the unit error register.
 s04-D1-theme,The theme is voting.,,,E,Use the matching repair in the unit error register.
@@ -921,7 +921,7 @@ s04-X122-pause,The pause comes between the words inside Maya's speech.,,,AG,Use 
 s04-X125,The boring list wastes her time.,,,G,Remove an opinion from a fresh summary.
 s04-X125-pronoun,"Maya, which had hurried earlier, slowed down.",,,H,Trace a pronoun to a person in a fresh sentence.
 s04-X125-adverb,Maya checked the names at the desk whom her notes lay.,,,H,Trace an adverb to a place in a fresh sentence.
-s04-X127,"The participant folded them, so that account shows every delivery.",,,C,"On release, check what a different speaker could know."
+s04-X127,"The participant folded them, so that account shows every delivery.",,,C,Check what a different speaker could know.
 s04-X130,The theme is charts.,,,E,Connect a message to an action in a new scene.
 s04-X130-pronoun,"Her brother, which can check another source, can help Maya.",,,H,Match a relative pronoun to a person in a different sentence.
 s04-X131,The shelf feels sorry.,,,F,Use a different saying and its context to correct a literal interpretation.
@@ -930,8 +930,8 @@ s04-X133,Weather covers the label.,,,F,Correct a literal reading using a detail 
 s04-X133,She writes a complete name.,,,AG,Correct a literal reading using a detail in another scene.
 s04-X135,The label Maya finds is boring.,,,G,Use a different scene to remove an opinion from a summary.
 s04-X135-clause,Maya checks the invitation who gives the date.,,,H,Match a relative form to the thing it describes in a fresh sentence.
-s04-X138,The paragraph is just an unrelated list.,,,K,"On release, locate a misplaced detail in a different fragment."
-s04-X138,"The paragraph gives only a topic, sharing.",,,E,"On release, locate a misplaced detail in a different fragment."
+s04-X138,The paragraph is just an unrelated list.,,,K,Locate a misplaced detail in a different fragment.
+s04-X138,"The paragraph gives only a topic, sharing.",,,E,Locate a misplaced detail in a different fragment.
 s04-X140,A word did not match. That is all I need to say.,,,AF,"On a fresh detail, explain its connection to a theme."
 s04-X140-link,Maya checks the label because it is already correct.,,,L,Check a linking phrase against the actual relationship in another scene.
 s04-X140-precision,Does stuff.,,,J,Replace a vague action word on a different fragment.
@@ -939,19 +939,19 @@ s04-X144,The garden grew vegetables. The other article adds nothing.,,,I,Use an 
 s04-X144,Together they prove every household got enough food.,,,AC,Use an unrelated pair to connect two details without claiming an unobserved result.
 s04-X147,The report proves that everyone liked the donated vegetables.,,,AC,Use a different card to repair factual support or audience context.
 s04-X147,We should tell visitors about that thing we did.,,,AB,Use a different card to repair factual support or audience context.
-s04-X149,You know which display I mean.,,,AB,"On release, inspect the context of an unrelated opening."
-s04-X149-support,We should share it because we should.,,,M,"On release, distinguish a fact from an opinion repeated as support."
-s04-X150,Volunteers which built the beds prepared the site.,,,H,"On release, link a relative form to its antecedent in a fresh detail."
-s04-X150,The volunteers who built the beds harvested a record amount.,,,AG,"On release, link a relative form to its antecedent in a fresh detail."
-s04-X150-punctuation,The mark makes no difference to a reader.,,,AH,"On release, explain a mark's effect on a different sentence."
+s04-X149,You know which display I mean.,,,AB,Inspect the context of an unrelated opening.
+s04-X149-support,We should share it because we should.,,,M,Distinguish a fact from an opinion repeated as support.
+s04-X150,Volunteers which built the beds prepared the site.,,,H,Link a relative form to its antecedent in a fresh detail.
+s04-X150,The volunteers who built the beds harvested a record amount.,,,AG,Link a relative form to its antecedent in a fresh detail.
+s04-X150-punctuation,The mark makes no difference to a reader.,,,AH,Explain a mark's effect on a different sentence.
 s04-X155,The garden had ended hunger across town that evening.,,,AC,Check one new narrative detail against a different source.
 s04-X155-time,"In Bay Shore, Landon began planning the garden.",,,K,Distinguish a time cue from a place cue in a new fragment.
 s04-X155-dialogue,"“I will start a garden,” Landon said.",,,AG,Mark invented speech as imagined in a different source-based scene.
 s04-A4-delivery,They both mention letters.,,,D,Use the matching repair in the unit error register.
 s04-A4-stress,The reader stresses Maya looked again.,,,D,Use the matching repair in the unit error register.
 s04-A4-effect,The emphasis shows Ruth definitely wrote it.,,,A,Use the matching repair in the unit error register.
-s04-C1-compare,Burn’s date proves he witnessed every step of the process.,,,C,Use the matching repair in the unit error register.
-s04-C1-information,Burn personally certified the amendment.,,,C,Use the matching repair in the unit error register.
+s04-C1-compare,"Burn was there, so his words report both House votes.",,,C,Use the matching repair in the unit error register.
+s04-C1-information,"Burn spoke in 1920, so his reason reports the tie too.",,,C,Use the matching repair in the unit error register.
 s04-X128-barrier,The article says every woman could vote.,,,AG,Use the matching repair in the unit error register.
 s04-F1-aspects,"They ran an event, so there was no collection site.",,,AG,Use the matching repair in the unit error register.
 s04-F1-outreach,The collection site is the only aspect.,,,AE,Use the matching repair in the unit error register.
@@ -979,3 +979,7 @@ s04-P135-spell-1,postskript,,,X,Use the matching repair in the unit error regist
 s04-P135-spell-2,adjustabel,,,X,Use the matching repair in the unit error register.
 s04-P135-parts-1,posts + cript,,,R,Use the matching repair in the unit error register.
 s04-P135-parts-2,adjus + table,,,R,Use the matching repair in the unit error register.
+s02-X61-spelling,"restarant, left unchanged.",,,N,Compare it with a reference and record the correction.
+s04-A3-allusion,Maya is holding up the sky in the attic.,,,F,Use the matching repair in the unit error register.
+s04-D2-allusion,A creature with many heads is hiding near the display.,,,F,Use the matching repair in the unit error register.
+s04-D2-adage,The numbers written on the sources make the paper strong.,,,F,Use the matching repair in the unit error register.

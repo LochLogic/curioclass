@@ -58,6 +58,7 @@ MARKS = ['item_id', 'task', 'key', 'run', 'date']
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
 KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
+MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
 
 
@@ -77,7 +78,8 @@ def dump(cols, rows):
 
 
 def sha(*parts):
-    return hashlib.sha256('\x1f'.join(parts).encode('utf-8')).hexdigest()[:16]
+    """A short hash. Line endings do not count: git changes them on checkout."""
+    return hashlib.sha256('\x1f'.join(parts).replace('\r\n', '\n').encode('utf-8')).hexdigest()[:16]
 
 
 def norm(s):
@@ -105,15 +107,14 @@ def unit_items(course, unit):
             and (r.get('stretch') == unit or (r.get('stretch') == 'C' and r.get('day') in days))]
 
 
-def text_path(course, r):
-    t = (r.get('text_id') or '').strip()
-    p = ROOT / 'courses' / course / 'texts' / (t + '.md')
-    return p if t and p.exists() else None
+def text_paths(course, r):
+    """The text files an item names (one id, or several with spaces between)."""
+    ps = [ROOT / 'courses' / course / 'texts' / (t + '.md') for t in (r.get('text_id') or '').split()]
+    return [p for p in ps if p.exists()]
 
 
 def task_hash(course, r):
-    t = text_path(course, r)
-    return sha(*[r.get(k) or '' for k in TASK], blind(t) if t else '')
+    return sha(*[r.get(k) or '' for k in TASK], *([blind(t) for t in text_paths(course, r)] or ['']))
 
 
 def key_hash(r):
@@ -126,12 +127,16 @@ def blind(p):
     """The part of a page a student sees: no header, comment, teacher section or key line."""
     t = Path(p).read_text(encoding='utf-8', errors='replace').replace('\r\n', '\n')
     t = re.sub(r'\A﻿?---\n.*?\n---\n', '', t, flags=re.S)
+    if Path(p).parent.name == 'texts' and MARKED.search(t):
+        # only the marked student text, whole; a reserved passage is student text too, given with its own check item
+        t = '\n\n'.join(m.group(2).strip() for m in MARKED.finditer(t))
+        return re.sub(r'<!--.*?-->', '', t, flags=re.S).strip() + '\n'
     t = re.sub(r'<!--.*?-->', '', t, flags=re.S)
     want = None
     if re.fullmatch(r'd\d+\.md', Path(p).name):
         want = 'student page'
     elif Path(p).parent.name == 'texts':
-        want = 'text'
+        want = ('text', 'reserved')
     out, skip, inside = [], 0, want is None
     for ln in t.split('\n'):
         h = re.match(r'(#{1,6})\s+(.*)', ln)
@@ -146,6 +151,11 @@ def blind(p):
         if inside and not skip and not KEYLINE.match(ln):
             out.append(ln)
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip() + '\n'
+
+
+def no_text(p):
+    """True for a reading text with no student text that can be told apart from its teacher notes."""
+    return Path(p).parent.name == 'texts' and not re.sub(r'(?m)^#.*$', '', blind(p)).strip()
 
 
 def refusal(p):
@@ -177,6 +187,8 @@ def unit_dir(unit):
 
 
 CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+NOTEXT = ('keyread cannot tell its student text from its teacher notes (put the student text between '
+          'reading-text:start and reading-text:end comments first)')
 LONG = re.compile(r'(\sd=")([^"]{400,})(")')
 
 
@@ -260,6 +272,9 @@ def pack(course, unit, ids=None, changed=False):
         items = [r for r in every if r['item_id'] in set(ids)]
     if not items:
         sys.exit('keyread: every item of this unit is already marked read as it now stands')
+    bare = sorted({rel(t) for r in items for t in text_paths(course, r) if no_text(t)})
+    if bare:
+        sys.exit('keyread: not packed, %s: %s' % (NOTEXT, ', '.join(bare)))
     stamp = datetime.datetime.now()
     n, tag = 1, 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit.lower()
     while True:
@@ -284,7 +299,7 @@ def pack(course, unit, ids=None, changed=False):
             withheld[rel(p)] = leak
         else:
             shown[rel(p)] = on
-    texts = sorted({rel(t) for r in items for t in [text_path(course, r)] if t})
+    texts = sorted({rel(t) for r in items for t in text_paths(course, r)})
     out = ['# Blind packet: %s unit %s, %d items (run %s)\n' % (course, unit, len(items), run),
            'Solve every item from this packet. Write your answer and method for each id in answers.csv beside this '
            'file. Open no items.csv, plan, day, key or report first. If an item needs another card or page, use '
@@ -326,6 +341,8 @@ def view(run, path):
     why = refusal(p)
     if why:
         sys.exit('keyread: not shown: ' + why)
+    if p.suffix == '.md' and no_text(p):
+        sys.exit('keyread: not shown: ' + NOTEXT)
     text = blind(p) if p.suffix == '.md' else p.read_text(encoding='utf-8', errors='replace')
     if rel(p).split('/')[1] != st['course']:
         sys.exit('keyread: not shown: another course')
@@ -584,6 +601,24 @@ def self_test():
         assert 'What is one more than one?' in pk and 'poster.md' not in pk
         assert refuses(view, run, 'courses/%s/u01-1/key-01.md' % c) and refuses(view, run, 'data/plans/%s/items.csv' % c)
         assert refuses(view, run, 'courses/%s/u01-1/poster.md' % c)
+        tx = ROOT / 'courses' / c / 'texts'
+        tx.mkdir()
+        for n, body in (('marked', '## Reading notes\nTXLEAK\n<!-- reading-text:start -->\n## Part 1\nstory\n'
+                                   '<!-- reading-text:end -->\n## Reserved\nTXLEAK\n<!-- reserved-text:start -->\n'
+                                   'passage\n<!-- reserved-text:end -->\n## Teacher notes\nTXLEAK\n'),
+                        ('headed', '## Reading notes\nTXLEAK\n## Text\nstory\n## Reserved companion\npassage\n## Sources\nTXLEAK\n'),
+                        ('loose', 'Teacher note. TXLEAK\n## Chapter 1\nstory\n')):
+            (tx / (n + '.md')).write_text('---\ntitle: TXLEAK\n---\n' + body, encoding='utf-8')
+        for n in ('marked', 'headed'):                                   # student text only, reserved passages too
+            got = blind(tx / (n + '.md'))
+            assert 'LEAK' not in got and 'story' in got and 'passage' in got and not no_text(tx / (n + '.md')), got
+        assert 'Part 1' in blind(tx / 'marked.md')
+        two = dict(text_id='marked headed')
+        assert [p.stem for p in text_paths(c, two)] == ['marked', 'headed']
+        was = task_hash(c, two)
+        (tx / 'headed.md').write_text('## Text\nnew story\n', encoding='utf-8')
+        assert task_hash(c, two) != was                                  # any of its texts counts
+        assert no_text(tx / 'loose.md') and refuses(view, run, 'courses/%s/texts/loose.md' % c)
         assert refuses(reveal, run)                                      # nothing answered
         fill(run, 1)
         assert refuses(reveal, run) and refuses(close, run, r1)          # part answered
@@ -617,6 +652,7 @@ def self_test():
         reveal(run)
         assert close(run, 'docs/reviews/%s/r4.md' % c) == 'pass' and passed(c, 1)
         assert refuses(pack, c, 1, changed=True)
+        assert sha('a\r\nb') == sha('a\nb') != sha('a b')
         rows[1]['samples'] = 'new'
         write()
         assert status(c, 1)[0] == 'changed' and not passed(c, 1)

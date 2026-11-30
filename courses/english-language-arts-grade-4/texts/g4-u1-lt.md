@@ -16,7 +16,7 @@ rights_checked: 2026-11-25
 
 ## Reading notes
 
-Scheduling note for the lead: the unit plan names Another Missing Line for day 34 and Williams at Work for day 36. Section 1.8 replaces them with The Last Token (g4-u1-lt) and Two Ways to Find a Poem (g4-u1-tw). Both sets are on file. Keep every candidate reserved while the lead aligns the plan documents; do not distribute them in advance teaching or home packets.
+Schedule: the unit plan and section 1.8 use The Last Token (g4-u1-lt) on day 34 and Two Ways to Find a Poem (g4-u1-tw) on day 36. Another Missing Line and Williams at Work are retired: never assign, teach or print them. Keep the two assessment texts out of earlier teaching and home packets.
 
 One file and one row for the complete set read together by D34b. Section 1.8 replaces Another Missing Line with this case. This is a grade-level assessment reading, not a cycle reader; no Skills Block cycle is assigned. The plan specifies no additional length target.
 
@@ -32,7 +32,7 @@ I waited beside the painted game stall, gripping my last token. I wanted one mor
 
 ### Third-person prose, paragraph 1
 
-Dara waited beside the painted game stall, gripping her last token. A child beside her held out empty hands. She slid her token toward him and stepped out of line. He waved. Across the stall, Ivo smiled.
+Dara waited beside the painted game stall, gripping her last token. Beside her, a child named Ivo held out empty hands. She slid her token toward him and stepped out of line. Ivo waved. Then he smiled.
 
 ### Verse, lines 1 to 4
 
