@@ -1,12 +1,31 @@
 item_id,task,key,run,date,pages
-s02-F2uleft,a9f3f0264c89bae3,e762509f7414f813,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/matching-record-u.md=abbb0120e4ce11c3
-s02-F2um,361f59ee8486c400,b4681d98fc023437,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/matching-record-u.md=4cd719e373b2e3d6
-s02-F2uright,9cd19240a38e8362,6cc10395efd17229,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/matching-record-u.md=0bb9cdcbd6f15131
-s02-F3reason-40,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/numeral-comparison-record.md=2796734cdd361d27
-s02-F3reason-41,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/numeral-comparison-record.md=2796734cdd361d27
-s02-F3reason-42,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/numeral-comparison-record.md=2796734cdd361d27
+s02-A44-F3,06562002c29021a4,6f0646120140cee7,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/d044.md=51574bf276312504
+s02-A44-M2,cdff8ace1516e23b,e79aa7ace90f53b4,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-7/d044.md=51574bf276312504
+s02-F1a,a44414daffab2209,eb0629f557078df5,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/d041.md=a66cce74a38f5a24; courses/math-kindergarten/u02-7/one-more-record.md=0d3e0fb2f22f0ef4
+s02-F1b,b5d2bbb3f384755b,3efe641aa9ee92d8,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/d041.md=a66cce74a38f5a24; courses/math-kindergarten/u02-7/one-more-record.md=285de473ce7427cc
+s02-F1c,de6843c011886368,1e9b748c675cc8e2,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/d041.md=a66cce74a38f5a24; courses/math-kindergarten/u02-7/one-more-record.md=a22b288ac09b8137
+s02-F2em,4cdc100f8d76780c,87a566d2367fa467,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/matching-record-e.md=8c007d1e9fdc8074
+s02-F2esame,1bfbb715f21c01ca,6a397509748741f1,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7; courses/math-kindergarten/u02-6/matching-record-e.md=d40dace64262c7e9
+s02-F2ufewer,7d66eb0a4fa72881,4096604f854b936f,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7; courses/math-kindergarten/u02-6/matching-record-u.md=5608f5821f588b7c
+s02-F2um,361f59ee8486c400,3a121e1ccd254144,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/matching-record-u.md=4cd719e373b2e3d6
+s02-F2umore,b1027792c1dea84f,e4dd32e1fe6271e1,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7; courses/math-kindergarten/u02-6/matching-record-u.md=2211f0f05c384ab2
+s02-F3-1,ad9765a39c7ffd87,91c2329038e1689e,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7
+s02-F3-2,02cacd9c60dc0035,84b05a2786f9c271,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7
+s02-F3-3,cbc064766eaf4faf,4afa85c0d6a40dc7,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/d040.md=fa67b8e69590b3c7
+s02-F3reason-40,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-2,2026-11-30,
+s02-F3reason-41,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-2,2026-11-30,
+s02-F3reason-42,020aa77f4c3bba4e,3aa5575bb7f2783b,math-kindergarten-u02-20261130-2,2026-11-30,
+s02-F4-circle,8ac8d4cae39a8e5e,1a1195b8d3b5a5d7,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/category-record.md=d322b3237dd45dde; courses/math-kindergarten/u02-7/d042.md=6ae6ff1e3d600dbb; courses/math-kindergarten/u02-7/shape-cards.md=d0f1c37be96cc944
 s02-F4-square,01c3cf6c3e0dbb59,c9ae14cff008a754,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-7/category-record.md=b7c6cd6d648ad816; courses/math-kindergarten/u02-7/shape-cards.md=d0f1c37be96cc944
 s02-F4-triangle,25d876d8da6df510,f849145e21054b7a,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-7/category-record.md=420ff7abed06c2b1; courses/math-kindergarten/u02-7/shape-cards.md=d0f1c37be96cc944
+s02-F4a,994f1f63de43cecd,a5cacf8ed6c6f64e,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/category-record.md=874f71542073a33f; courses/math-kindergarten/u02-7/d042.md=6ae6ff1e3d600dbb; courses/math-kindergarten/u02-7/shape-cards.md=d0f1c37be96cc944
+s02-F4order,c2b0e2f23bcde1c7,dd8a7157a1ad48e4,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-7/category-record.md=99828f67796b8626; courses/math-kindergarten/u02-7/d042.md=6ae6ff1e3d600dbb; courses/math-kindergarten/u02-7/shape-cards.md=d0f1c37be96cc944
+s02-M2a-34,9f86c9ab9733847f,e163847ec4463a6c,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
+s02-M2a-35,9f86c9ab9733847f,dc176177756251d1,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
+s02-M2a-36,9f86c9ab9733847f,28eafed95ea8714b,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
+s02-M2a-37,9f86c9ab9733847f,60e213cf24ec2e37,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
+s02-M2a-38,9f86c9ab9733847f,703c58f16964bc86,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
+s02-M2a-39,9f86c9ab9733847f,f02e86182ae38e21,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-5/conference-tabs.md=5a623e8d0fd3d69b; courses/math-kindergarten/u02-5/counting-conference.md=e96238b26c6ec4fa
 s02-M2p-1,803e8e709422cb45,ba1dd90815e6f95d,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-5/numeral-record-1.md=50beff72a9a2bc00
 s02-M2p-3,1a3ad373df9debe7,96635f786cc959b0,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-5/numeral-record-1.md=50beff72a9a2bc00
 s02-M2p-5,e5b49942a7f6c8e5,78d181b6e3acfabc,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-5/numeral-record-1.md=50beff72a9a2bc00
@@ -26,6 +45,7 @@ s02-X19,7f7236f52143962c,d6580397055a58b4,math-kindergarten-u02-20261130-1,2026-
 s02-X20,0c3b772ad1c74bda,ada0fed1e088c7d5,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-1/bear-pieces.md=8c96c04dcb231667; courses/math-kindergarten/u02-1/exit-20.md=e24c4f17c3c06d40
 s02-X21,14760ef590b30957,7b609bde926bf149,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-2/exit-21.md=c10287e133b40143
 s02-X22,3df8a2f24d5a4311,fa17078b25ac0296,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-2/exit-22.md=c9b1d190d5251a37
+s02-X25,c0227bf5041f9aba,459d766b0495b25a,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-3/exit-25.md=763c108878bf8a5c
 s02-X27,878b3470a7a071a7,d466ce060a1ba23e,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-3/exit-27.md=3d19827e05a7616a
 s02-X28,7ae6c9ba2e5055a5,445ad1fe124eba93,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-3/exit-28.md=9ecb17752950d26e
 s02-X29,6716971a533b443e,ca917f1446d63e36,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-3/exit-29.md=7171ce71a3add785
@@ -38,7 +58,7 @@ s02-X35,7a74d9e179346c5b,b557c83d7ef1f3ef,math-kindergarten-u02-20261130-1,2026-
 s02-X37,02ac2df67289a135,147de8b45605c869,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/exit-37.md=69647e32989a6e84
 s02-X38,a6f74806b55ea0a7,e2b086afacdbec60,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/exit-38.md=fe5cf0062e0bcbda
 s02-X39,b50f3b9670cefaf0,e516769cce96fb01,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/exit-39.md=6cc9f285e2dd15d2
-s02-X40,89b3b2228b8c91af,a09eb128bc90a9e3,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-6/exit-40.md=b67f80e58113995c; courses/math-kindergarten/u02-6/numeral-comparison-record.md=2796734cdd361d27
+s02-X40,89b3b2228b8c91af,a09eb128bc90a9e3,math-kindergarten-u02-20261130-2,2026-11-30,courses/math-kindergarten/u02-6/exit-40.md=b67f80e58113995c
 s02-X41,89b5646f0ed5fe8d,6c217ce8c6403551,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-7/exit-41.md=1a95fd000b90f99c; courses/math-kindergarten/u02-7/mitten-sock-pieces.md=569b93e9b50725b4
 s02-X42,2abd425be193452d,694fc66543bccfa1,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-7/exit-42.md=e674ef6256a19ae8; courses/math-kindergarten/u02-7/length-pattern-cards.md=c14a642172987995
 s02-X43,f0605a95bdb5a68b,d849ba6c5d06787f,math-kindergarten-u02-20261130-1,2026-11-30,courses/math-kindergarten/u02-7/exit-43.md=05185b12a394701a; courses/math-kindergarten/u02-7/food-pieces.md=178c011d10a9589b
