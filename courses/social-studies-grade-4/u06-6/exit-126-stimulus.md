@@ -7,6 +7,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Day 126 held source record
 
+Name: ______________________________
+
 New named building views. They show identities, not office matches.
 
 ![New building views](exit-126-buildings.svg)

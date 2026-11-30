@@ -10,11 +10,17 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Americas → Europe: maize. People elsewhere gained another food crop.
+Diagram. Americas → Europe: maize. People elsewhere gained another food crop.
 
-Europe → Americas: smallpox. Introduced disease caused severe Native losses.
+Explain one effect of maize moving to other places in this diagram.
 
-Explain one effect of each movement in the exchange diagram.
+________________________________________________________________
+
+________________________________________________________________
+
+Record. Europe → Americas: smallpox. The disease caused severe illness. It was one cause of Native losses.
+
+Explain one effect of introduced smallpox in this record.
 
 ________________________________________________________________
 

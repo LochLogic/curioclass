@@ -10,9 +10,9 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Made-up register: corroded nail; find location missing.
+Made-up register: clay lamp fragment; find location missing.
 
-What missing record would connect the corroded nail to a camp?
+What missing record would help connect it to a camp?
 
 ______________________________________________________
 

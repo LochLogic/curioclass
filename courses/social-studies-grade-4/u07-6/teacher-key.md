@@ -10,13 +10,21 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X158
+## s07-X158a
 
-People sustain learning while adapting access. L continues language learning; V changes service to reach readers during snow. Accept other claims with both details and explained links.
+For example: Communities keep learning going while changing how people reach it. Accept another claim both records support.
 
-Look for: People sustain learning while adapting access. L continues language learning; V changes service to reach readers during snow. Accept other claims with both details and explained links.
+Look for: One claim that fits both L and V and goes beyond neither record. The explanation is judged in the next item.
 
-Samples: People sustain learning while adapting access. L continues language learning; V changes service to reach readers during snow. Accept other claims with both details and explained links. | People help. My sources are L and V.
+Samples: Communities keep learning going and change how people reach it. | Libraries are needed because I like them.
+
+## s07-X158b
+
+For example: L kept language classes running, so learning went on. V sent a van to snowed-in streets, so readers could still get books. Each detail is linked to the claim.
+
+Look for: One detail from L and one from V, each linked to the claim. Naming L and V without links is not enough. Judge the links apart from the claim.
+
+Samples: L kept classes running, so learning continued. V sent a van through the snow, so books could reach readers. | My sources are L and V.
 
 ## s07-C1-1
 
@@ -116,11 +124,11 @@ Samples: Swedish immigrant Chellberg family: Indiana farm; source MW3. | Everyon
 
 ## s07-C3-4
 
-Hmong women: Minnesota textile arts; source MW4.
+Hmong women: Minnesota textile-making; source MW4.
 
 Look for: Accurate, source-linked phrase about these particular people.
 
-Samples: Hmong women: Minnesota textile arts; source MW4. | Everyone in this group had one job.
+Samples: Hmong women make textiles in Minnesota; MW4. | Every Hmong person has the same job.
 
 ## s07-C4-1
 
@@ -204,11 +212,11 @@ Samples: Chinese workers: Delta levees; source WE5. | Everyone in this group had
 
 ## s07-C5-6
 
-Japanese American gardeners: gardeners' associations; source WE6.
+Japanese American gardeners: a Southern California federation opposing the 1955 licensing proposal; source WE6.
 
-Look for: Accurate, source-linked phrase about these particular people.
+Look for: Accurate, source-linked phrase about the Southern California federation opposing the 1955 licensing proposal. Do not describe every Japanese American.
 
-Samples: Japanese American gardeners: gardeners' associations; source WE6. | Everyone in this group had one job.
+Samples: Japanese American gardeners organized in a Southern California federation that opposed the 1955 licensing proposal; WE6. | Everyone in this group had one job.
 
 ## s07-C5-7
 
@@ -306,13 +314,21 @@ Look for: For example: People sustain community learning while adapting shared p
 
 Samples: For example: People sustain community learning while adapting shared places. WE1 shows the Makah public museum maintaining access to history. P shows a council changing shelter access after evidence. Both connect community activity with public places. Accept other qualified claims with distinct details and explained links. | My liking proves what communities need.
 
-## s07-A2
+## s07-A2a
 
-A planner needs community and land evidence before choosing accessible public sites; accept other people with a specific relevant need.
+For example: a family moving to a new region. Accept any person or group with a real stake in communities and land.
 
-Look for: A planner needs community and land evidence before choosing accessible public sites; accept other people with a specific relevant need.
+Look for: Names a person or group whose choices or work could depend on an answer. The reason is judged in the next item.
 
-Samples: A planner needs community and land evidence before choosing accessible public sites; accept other people with a specific relevant need. | It matters only because I like it.
+Samples: A family moving to a new region.
+
+## s07-A2b
+
+For example: the family needs to know how people live with their neighbors and land before choosing a home. Accept a specific need that fits the person named.
+
+Look for: Gives a specific need that fits the person named and connects to communities and land.
+
+Samples: The family needs evidence about communities and land before choosing a home. | It matters only because I like it.
 
 ## s07-A1-argument
 
@@ -356,11 +372,11 @@ Samples: Communities adapt shared places to sustain activities: repair keeps sha
 
 ## s07-R160-C
 
-The Makah Tribe maintains its own government today; MT is the Makah Tribe's public information page.
+The Lummi Nation governs itself today. LN is the Lummi Nation's own council page.
 
-Look for: The Makah Tribe maintains its own government today; MT is the Makah Tribe's public information page.
+Look for: Uses the council fact to show self-government today. Names LN as the Lummi Nation's own council page. This does not settle any missing group description.
 
-Samples: The Makah Tribe maintains its own government today; MT is the Makah Tribe's public information page. | Native nations exist only in the past.
+Samples: The Lummi Nation governs itself today; LN is its own council page. | Native nations exist only in the past.
 
 ## s07-R160-H
 
@@ -372,11 +388,11 @@ Samples: Staff repaired the structure; covers protected exposed plants during re
 
 ## s07-P158
 
-A claim banner might say communities support shared learning and safer shared places. Separate EBC-T and FL1 annotations locate education support and statewide building rules; arrows explain each link. No integrated model paragraph or library/snow case is practiced.
+EBC detail: the higher education program assists members pursuing further education. FL detail: a statewide building code took effect in 2002. Claim B gives no reason. Claim C goes beyond its record, which does not show that every building is safe.
 
-Look for: Accept one accurate source-specific annotation meeting the printed task. A claim banner might say communities support shared learning and safer shared places. Separate EBC-T and FL1 annotations locate education support and statewide building rules; arrows explain each link. No integrated model paragraph or library/snow case is practiced.
+Look for: One relevant detail marked in each source. Claim B marked as giving no reason. Claim C circled. Children write no claim and join no details across sources.
 
-Samples: A claim banner might say communities support shared learning and safer shared places. Separate EBC-T and FL1 annotations locate education support and statewide building rules; arrows explain each link. No integrated model paragraph or library/snow case is practiced. | One source describes everybody.
+Samples: Underlined: assists members pursuing further education; a statewide building code took effect in 2002. B gives no reason. C is circled. | Claim B needs no reason because its label is FL.
 
 ## s07-P160
 

@@ -6,14 +6,18 @@ version: draft, not yet taught
 credit: All ours.
 exit: half
 ---
-# Day 98: Strategic Caption
+<style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.1; } body.student p { margin:.12em 0; } body.student img { width:118mm; } body.student h1 { font-size:15pt; margin:0 1.5em .1em 0; float:left; } body.student p:nth-of-type(2) { clear:left; } body.student .foot { font-size:7pt; margin-top:.2em; padding-top:.1em; }</style>
 
-United States leaders sought greater power in the Caribbean. War ended with Spain ceding Puerto Rico in 1898.
+# Day 98: Virgin Islands Record
 
-1. Give one likely cause and one effect from this caption.
+Name: ____________________
 
-________________________________________________
+Date card: The United States purchased the Virgin Islands from Denmark in 1917. Only those with United States shading were purchased.
 
-________________________________________________
+1. Complete the Virgin Islands location and date record using the supplied source.
 
-Credit: Curio Class original records; factual source labels are on the teacher source sheet.
+Location: circle the purchased islands. They are in the ____________________ Sea or Ocean. Date: mark the year on the line.
+
+![Map of the islands today and a blank line from 1900 to 1920](exit98-record.svg)
+
+Credit: Curio Class original record and simplified map. Source: United States Geological Survey, Territorial Acquisitions, public domain.

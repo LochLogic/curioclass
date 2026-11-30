@@ -24,7 +24,7 @@ SE4 Cuban: Tampa cigars.
 MW1 Menominee: forest management.
 MW2 African American Abbott: newspaper.
 MW3 Swedish Chellbergs: Indiana farm.
-MW4 Hmong: Minnesota textiles.
+MW4 Hmong women: Minnesota textile-making.
 
 SW1 Taos Pueblo: adobe homes.
 SW2 African Americans: Boley.
@@ -37,7 +37,7 @@ WE2 African Americans: Allensworth.
 WE3 Spanish missions: forced Yelamu Ohlone/Huimen Coast Miwok labor.
 WE4 Mexican Californians: Petaluma ranching.
 WE5 Chinese: Delta levees.
-WE6 Japanese Americans: gardeners' associations.
+WE6 Japanese American gardeners: a Southern California federation opposing licensing, 1955.
 WE7 Filipinos: Delano organizing.
 
 ## H: made-up regional records
@@ -75,4 +75,5 @@ M2a/b: Explain settlement changes and distant effects in both cases; note a limi
 P1: Explain development/revision.
 P2: Compare challenges/opportunities; relate your proposal.
 A1: Answer our unit question using West C and another source; explain both links.
-A2: Explain why this answer matters to another person.
+A2a: Name someone who needs an answer to our unit question.
+A2b: Explain why that person needs it.

@@ -9,4 +9,4 @@ credit: All ours.
 
 Hold until the individual ticket. Never show answers during the exit.
 
-Source: [Ramón A. Gutiérrez, Empires Wars Revolutions](https://www.nps.gov/articles/latinothemeempires.htm). Facts summarized in original words; no source images or wording reproduced.
+Source: [National Archives, 1897 Petition Against Annexation of Hawaii](https://www.archives.gov/education/lessons/hawaii-petition). Facts summarized in original words; no source images or wording reproduced.

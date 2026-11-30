@@ -20,6 +20,9 @@ Look for: Tentative connection from both actual details; one genuine limit. Do n
 
 Samples: Homes and a mill are by falls; paid mill jobs are offered. Work may draw residents, but the records do not show why they settled. | Map A and Notice B are my evidence.
 
+- Error J: Map A and Notice B are my evidence.
+- Error G: The falls force everyone's occupation.
+
 ## s06-X129a
 
 Write a claim using one detail from each record.
@@ -232,7 +235,7 @@ Samples: F3d independently locates features and uses title, north, dated key and
 
 ## s06-F4q
 
-Ask a Northeast land-and-work question.
+Write a question about how this place shaped work or settlement.
 
 Key: A researchable question about how Lowell river access shaped mills, settlement or trade.
 
@@ -242,7 +245,7 @@ Samples: A researchable question about how Lowell river access shaped mills, set
 
 ## s06-F4g
 
-Explain adaptation, city growth, industry and trade using R and S.
+Use R and S to explain the adaptation and its settlement and trade links.
 
 Key: R locates Lowell beside the Merrimack; S describes canals powering textile machinery, employment and cotton trade. People built canals; mill work attracted settlement; incoming cotton and outgoing cloth connect industry and trade. Do not require a soil zone or claim a precise unshown route.
 
@@ -262,7 +265,7 @@ Samples: Resources, access, skills and choices influence work; the two records s
 
 ## s06-F4s
 
-Explain how each maker's detail supports your claim.
+Explain how each source detail supports your answer.
 
 Key: Geographic maker R locates river/city access. Historical account S explains waterpower, work and exchange. Each detail must be linked to the claim; two S pages are one maker.
 
@@ -272,7 +275,7 @@ Samples: Geographic maker R locates river/city access. Historical account S expl
 
 ## s06-F4i
 
-Explain another person's need for your answer.
+Explain why another person needs this answer.
 
 Key: A planner or worker could use the answer to compare work locations or needed services.
 
@@ -332,13 +335,13 @@ Samples: Washington, D.C.; Congress/Capitol/legislative, president/White House/e
 
 ## s06-F6b
 
-Explain the Archives card's civic use.
+Explain how this archived record could help answer the question.
 
-Key: Preserved federal records help people research historical or public questions.
+Key: The act gave the Secretary of the Interior the duty to make the park's care rules. The kept law is evidence of who had that duty.
 
-Look for: Preserved federal records help people research historical or public questions.
+Look for: Links the kept act to who had the duty: the Secretary of the Interior. Saying only that it keeps records is not enough.
 
-Samples: Preserved federal records help people research historical or public questions. | Records are only decoration.
+Samples: The kept act says the Secretary must make the rules. It shows who had that duty. | Records are only decoration.
 
 ## s06-F6c
 
@@ -412,13 +415,13 @@ Samples: The Arizona account does not show why every community began there. | Th
 
 ## s06-P129-1
 
-Organize your answer using two different teaching-source makers.
+Write a supported caption and a rival explanation. Note what favors or limits each.
 
-Key: An independently arranged evidence display links a qualified claim to one Arizona delivery detail from the Bureau of Reclamation and one actual park-service regional detail.
+Key: Two columns. One holds a caption a teaching record supports; the other holds a rival explanation. Separate notes name the maker and detail that favor or limit each, using Arizona's Bureau of Reclamation account and one park-service record.
 
-Look for: Separate claim banner, source labels, details and reasoning arrows. Accept supported alternative emphases. Different pages of the park service remain one maker.
+Look for: The caption stays within its record. The rival differs. Each note names a maker and a detail, and says whether it favors or limits. Different park-service pages remain one maker. Accept different supported pairs; no single claim or paragraph is needed.
 
-Samples: Built systems can connect water and work: Arizona delivers water to farms; Paterson channels power machines. Water offers possibilities, not every job. Arrows explain each link. | Paterson and Minneapolis prove my claim using two independent makers.
+Samples: Caption: Built systems helped work use water. Rival: Water alone decided every job. Bureau of Reclamation: Arizona delivery systems favor the caption. National Park Service: Paterson's channels were built, which limits the rival. | Paterson and Minneapolis favor my caption using two independent makers.
 
 ## s06-P130-1
 

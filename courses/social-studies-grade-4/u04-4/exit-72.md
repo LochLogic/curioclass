@@ -8,26 +8,22 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Day 72 exit ticket
 
+<style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.1; } body.student p { margin:.12em 0; } body.student p:nth-of-type(2) { clear:left; } body.student img { width:140mm; } body.student hr { margin:17pt 0 0; } body.student h1 { font-size:15pt; margin:0 1.5em .1em 0; float:left; } body.student .foot { font-size:7pt; margin-top:.2em; padding-top:.1em; }</style>
+
 Name: ____________________
 
-![Hawikuh locator inset](exit-72-inset.svg)
+Travel note: After Hawikuh, the army spent the winter at Tiguex.
 
-Aim caption: The expedition sought wealthy settlements.
+Trace the army's next leg, using the travel note.
 
-Effect caption: An attack forced A:shiwi residents to leave Hawikuh.
+![Next-leg inset](exit-72-inset.svg)
 
-Mark Hawikuh on the locator inset.
+Our summary of a park history: The expedition made the food-stocked pueblo its headquarters through November.
 
-________________________________________________________________
-
-________________________________________________________________
-
-Contrast the expedition's aim with its effect on A:shiwi residents.
+How does this detail challenge describing the expedition as only a search for wealth?
 
 ________________________________________________________________
 
 ________________________________________________________________
 
-Source CORONADO: National Park Service, Coronado National Memorial, Stories, undated. [Reference](https://www.nps.gov/coro/learn/historyculture/stories.htm). Original factual summary; no source image or modern wording reproduced.
-
-Source ASHIWI: Pueblo of Zuni Tribal Government, Official Tribal Website, 2026. [Reference](https://ashiwi.org/). Original factual summary; no source image or modern wording reproduced.
+<div style="font-size:7pt;line-height:1.1">Source CORONADO: National Park Service, Coronado National Memorial, Stories, undated. https://www.nps.gov/coro/learn/historyculture/stories.htm. Original summary.</div>

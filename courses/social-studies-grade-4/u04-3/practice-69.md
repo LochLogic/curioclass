@@ -32,9 +32,9 @@ ________________________________________________________________
 
 ## Card 3
 
-The university exhibit describes Native groups making different alliance decisions.
+Source note: At Tenochtitlan in 1521, Mexica defenders resisted.
 
-Explain why one Native side is an inaccurate label here.
+Name the actor and the action in this note.
 
 ________________________________________________________________
 

@@ -53,6 +53,14 @@ The map selects landform information and omits nation labels. Missing labels can
 
 Look for: Explains selection or omission.; Rejects the inference that no label means no inhabitants.
 
+## s01-X3b
+
+The Hualapai Tribe. Accept Hualapai.
+
+Look for: Uses the key's lands pattern to find the labeled nation.; Names the Hualapai Tribe, not the state.
+
+The lands are simplified and cover only today's reservation. They are not the Hualapai people's whole homeland.
+
 ## s01-X3
 
 Sierra Madre Occidental is patch 1 in western Mexico. Mojave Desert is patch 2 farther northwest.

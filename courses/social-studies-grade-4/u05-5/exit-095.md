@@ -12,7 +12,13 @@ Russia and the United States agreed to Alaska’s purchase in 1867.
 
 Tlingit people lived there and protested the sale of their lands.
 
-1. Explain what changed and whose agreement these captions do not establish.
+1. Explain what political claim changed in this purchase.
+
+________________________________________________
+
+________________________________________________
+
+2. Explain what these captions establish about Tlingit consent.
 
 ________________________________________________
 

@@ -26,11 +26,11 @@ ________________________________________________
 
 ## Day 144: s07-X144
 
-D: Duwamish people created a Longhouse and Cultural Center in Seattle. It shares their history and culture. W: Seattle's Wing Luke Museum uses a community-developed exhibit process. It presents Asian American, Native Hawaiian and Pacific Islander histories. Describe these contributions with one limit on what the cards show.
+D: Duwamish people created a Longhouse and Cultural Center in Seattle. It shares their history and culture. W: Seattle's Wing Luke Museum uses a community-developed exhibit process. It presents Asian American, Native Hawaiian and Pacific Islander histories. Describe the public-history contributions shown by these two cards.
 
-________________________________________________
+D: ________________________________________________
 
-________________________________________________
+W: ________________________________________________
 
 ## Day 145: s07-X145
 

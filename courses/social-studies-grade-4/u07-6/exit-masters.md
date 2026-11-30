@@ -8,9 +8,19 @@ credit: Original Curio Class text; factual credits in sources.csv.
 ---
 # Paper exits
 
-## Day 158: s07-X158
+## Day 158: s07-X158a
 
-Made-up records. L: A library kept language classes running. V: A county sent a library van to snowed-in streets. Write a claim with explained support from both records.
+Use records L and V. Write a claim supported by both records.
+
+________________________________________________
+
+________________________________________________
+
+## Day 158: s07-X158b
+
+Explain how one detail from each record supports your claim.
+
+________________________________________________
 
 ________________________________________________
 

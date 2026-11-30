@@ -20,19 +20,19 @@ Samples: Town Emergency Office; 10 May 2020. | No author or date can be found.
 
 ## s07-X156
 
-Staff limits delay capacity. Coordinated trained help could address staffing, without guaranteeing opening.
+For example: Event coordinator, please add reading-tent times because visitors cannot find its schedule. Accept another workable, evidence-based opening for this reader.
 
-Look for: Staff limits delay capacity. Coordinated trained help could address staffing, without guaranteeing opening.
+Look for: Addresses the event coordinator, makes a workable request and links it to evidence in the brief.
 
-Samples: Staff limits delay capacity. Coordinated trained help could address staffing, without guaranteeing opening. | Delay means improvement is impossible.
+Samples: Event coordinator, please add reading-tent times because visitors cannot find its schedule. | Please change the programs because I like the reading tent.
 
 ## s07-X157
 
-The principal decides under this rule. No decision adopted the request; it remains a proposal.
+For example: Replace the faded notice so visitors can read the opening times. Accept another revision that uses the need in the record.
 
-Look for: The principal decides under this rule. No decision adopted the request; it remains a proposal.
+Look for: The revised line makes a request and uses the need in the record: a faded notice, or opening times visitors cannot read. Liking is no longer the reason.
 
-Samples: The principal decides under this rule. No decision adopted the request; it remains a proposal. | Submitting it adopted the change.
+Samples: Replace the faded notice so visitors can read the opening times. | Make the park much better because I really like it.
 
 ## s07-P2-product
 
@@ -60,19 +60,19 @@ Samples: Window fallback: wind interruption, school leader message authority, li
 
 ## s07-P156
 
-A draft names its chosen reader/hazard, a source detail, an authority or missing-stage note, a constraint, possible improvement and feasible request. An invented example may request a small courtyard room notice, conditional on the leader's check.
+Three parts stand apart: the chosen reader, one workable action and a source detail that supports it. The other headings hold policy evidence or an honest gap, location and authority, a limit and a possible improvement.
 
-Look for: Accept one accurate source-specific annotation meeting the printed task. A draft names its chosen reader/hazard, a source detail, an authority or missing-stage note, a constraint, possible improvement and feasible request. An invented example may request a small courtyard room notice, conditional on the leader's check.
+Look for: Each part sits under its own heading, with no joined opening. The detail comes from the chosen source and fits the action. Policy evidence is shown, or unknown stages are marked. One useful principle from FL2 or JP has a local difference. Keep the parts for written feedback.
 
-Samples: A draft names its chosen reader/hazard, a source detail, an authority or missing-stage note, a constraint, possible improvement and feasible request. An invented example may request a small courtyard room notice, conditional on the leader's check. | One source describes everybody.
+Samples: Reader: school leader. Action: consider a small indoor-room notice. Detail: standing water blocks the courtyard. Adoption history unknown. Principle from JP: planning helps. Difference: our request is a notice, not housing. | The leader already approved my action because I wrote it.
 
 ## s07-P157
 
-A visible revision must follow actual feedback. For a courtyard note, adding leader approval before posting repairs an unsupported adoption claim. Sending is optional and is never evidence of adoption.
+The change answers an actual feedback cue about the action or what is feasible, using policy-stage or source evidence. The chosen reader, honest policy gaps and local difference stay. Sending remains optional.
 
-Look for: Accept one accurate source-specific annotation meeting the printed task. A visible revision must follow actual feedback. For a courtyard note, adding leader approval before posting repairs an unsupported adoption claim. Sending is optional and is never evidence of adoption.
+Look for: Compare draft and revision. Find the feedback cue and the changed action or feasibility part. Check the detail and its link. Keep uncorrected gaps open. Judge the revised work, not agreement or delivery.
 
-Samples: A visible revision must follow actual feedback. For a courtyard note, adding leader approval before posting repairs an unsupported adoption claim. Sending is optional and is never evidence of adoption. | One source describes everybody.
+Samples: I shortened my proposed room notice because the courtyard record limits wall space. I kept school-leader review as a condition. | I sent my request, so it is now approved.
 
 ## s07-X155b
 
@@ -80,4 +80,4 @@ Check current route/advice accuracy and whether readers can use print or links b
 
 Look for: Check current route/advice accuracy and whether readers can use print or links before choosing.
 
-Samples: Check current route/advice accuracy and whether readers can use print or links before choosing. | Choose what I like without evidence.
+Samples: Check current route/advice accuracy and whether readers can use print or links before choosing. | Choose because our favorite format is enough evidence.

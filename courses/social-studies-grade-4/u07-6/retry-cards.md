@@ -34,7 +34,9 @@ ________________________________________________
 
 ## s07-R160-C
 
-MT: The Makah Council governs the Makah Tribe today. What does this show about the community today? Name the source.
+LN source: the Lummi Nation's own council page.
+
+LN: The Lummi Indian Business Council is the Lummi Nation's elected governing body. What does this show about the Lummi Nation today? Name the source.
 
 ________________________________________________
 

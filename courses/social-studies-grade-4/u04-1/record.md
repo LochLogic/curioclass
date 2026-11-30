@@ -19,25 +19,26 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-X60-1, 1: An evidence-seeking question connects arrivals with people already living there. | _____ | _____ | _____ |
 | s04-X60-2, 1: Names another reader and a specific accuracy need. | _____ | _____ | _____ |
 | s04-X61-1, 1: Connects each record to a distinct contribution. | _____ | _____ | _____ |
-| s04-X62-1, 1: Uses both metadata fields. | _____ | _____ | _____ |
-| s04-X62-2, 1: Each inference rests on passage language. | _____ | _____ | _____ |
+| s04-X62-1, 1: Audience inference rests on an inside clue. | _____ | _____ | _____ |
+| s04-X62-2, 1: Purpose inference rests on an inside clue. | _____ | _____ | _____ |
 | s04-X63-1, 1: Marks navigation warning and repair appeal, or equivalent visible details. | _____ | _____ | _____ |
 | s04-X64-1, 1: Separates material presence from later-recorded encounter accounts. | _____ | _____ | _____ |
-| s04-X64-2, 1: Names location limit without claiming a meeting was impossible. | _____ | _____ | _____ |
-| s04-X65-1, 1: Two distinct motives, rather than two versions of wealth. | _____ | _____ | _____ |
-| s04-X65-2, 1: Estimates latitude, not precise longitude. | _____ | _____ | _____ |
-| s04-X66-1, 1: Connects stops in order with a westward Atlantic arrival. | _____ | _____ | _____ |
-| s04-X66-2, 1: Names coercion and a direct human consequence. | _____ | _____ | _____ |
-| s04-X67-1, 1: One accurate shared detail and one addition; addition remains unconfirmed. | _____ | _____ | _____ |
-| s04-X67-2, 1: Uses explicit provenance; wording alone is not proof of copying. | _____ | _____ | _____ |
-| s04-X68-1, 1: Distinct crop and disease effects, without equal-benefit or single-cause claims. | _____ | _____ | _____ |
-| s04-X69-1, 1: Connects labeled coastal and inland stops in order. | _____ | _____ | _____ |
-| s04-X69-2, 1: Names allies and defenders; other Native allies may be acknowledged. | _____ | _____ | _____ |
-| s04-X70-1, 1: Links each secular activity to its community and card. | _____ | _____ | _____ |
-| s04-X71-1, 1: Connects the water route to Stadacona, rather than crossing land. | _____ | _____ | _____ |
-| s04-X71-2, 1: Historical community name, without an exclusive modern ancestry claim. | _____ | _____ | _____ |
-| s04-X72-1, 1: Selects the labeled destination, not the departure in Mexico. | _____ | _____ | _____ |
-| s04-X72-2, 1: Distinguishes wealth-seeking from displacement without justification. | _____ | _____ | _____ |
+| s04-X64-2, 1: Names a location or participant limit without claiming a meeting was impossible. | _____ | _____ | _____ |
+| s04-X65-1, 1: Links the treasury or cargo clue to gaining wealth. | _____ | _____ | _____ |
+| s04-X66-1, 1: Draws the two parts in order: Guanahani to Cuba, then Cuba to the island that holds Haiti today. | _____ | _____ | _____ |
+| s04-X66-2, 1: Links the relocation order to separation from home or community, or loss of control over where they go; does not add feelings or a fulfilled return. | _____ | _____ | _____ |
+| s04-X67-1, 1: Names the added detail accurately; an addition is not independent confirmation. | _____ | _____ | _____ |
+| s04-X67-2, 1: Uses the shared three-boat detail and the stated copying; wording alone is not proof of copying. | _____ | _____ | _____ |
+| s04-X68-1, 1: Links maize to an added food crop, without an equal-benefit claim. | _____ | _____ | _____ |
+| s04-X68-2, 1: Links smallpox to severe illness or Native losses, without a single-cause claim. | _____ | _____ | _____ |
+| s04-X69-1, 1: Draws the two parts in order: Tlaxcala to Cholula, then Cholula to Tenochtitlan. | _____ | _____ | _____ |
+| s04-X69-2, 1: Uses both the named opposition and other leaders' support to show different positions. | _____ | _____ | _____ |
+| s04-X70-1, 1: Links a present artistic activity to the Taíno card. | _____ | _____ | _____ |
+| s04-X70-2, 1: Links writing Nahuatl books to Eduardo de la Cruz's card. | _____ | _____ | _____ |
+| s04-X71-1, 1: Follows the river upstream from Stadacona, through Lake Saint-Pierre, to Hochelaga. | _____ | _____ | _____ |
+| s04-X71-2, 1: Uses the rapids beyond Hochelaga to limit the westward claim. | _____ | _____ | _____ |
+| s04-X72-1, 1: Draws the leg east from Hawikuh to Tiguex. | _____ | _____ | _____ |
+| s04-X72-2, 1: Uses the headquarters or food detail, not only the taught aim or displacement; does not guess every resident's later experience. | _____ | _____ | _____ |
 | s04-X73-1, 1: Equal century lengths; offsets within 2 millimeters; markers are not historical events. | _____ | _____ | _____ |
 | s04-X74-1, 1: Elm offsets 2 to 6 centimeters; Bay 4 to 7; within 5 millimeters. | _____ | _____ | _____ |
 | s04-X74-2, 1: Shared years, distinct places/activities; overlap proves no causal link. | _____ | _____ | _____ |
@@ -60,13 +61,14 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-E4b, 1: 1515 origin, 1 centimeter per year; endpoint pairs within 5 millimeters. | _____ | _____ | _____ |
 | s04-E4c, 1: Shared interval, different activities/places; overlap does not prove cause. | _____ | _____ | _____ |
 | s04-E5a, 1: Uses document metadata, not later printing or adapter. | _____ | _____ | _____ |
-| s04-E5b, 1: Each inference linked to internal language; requesting support is not required. | _____ | _____ | _____ |
+| s04-E5b-audience, 1: Links a ruler to the words your authority; a name is not required. | _____ | _____ | _____ |
+| s04-E5b-purpose, 1: Links reporting or defending conquest to the towns taken by force; does not credit asking for support. | _____ | _____ | _____ |
 | s04-E6a, 1: A defensible claim | _____ | _____ | _____ |
 | s04-E6a, 2: Specific E and G details attributed | _____ | _____ | _____ |
 | s04-E6a, 3: Reasons connect evidence to change and continuity | _____ | _____ | _____ |
 | s04-E6a, 4: Bounded wording. Score claim and source support separately. | _____ | _____ | _____ |
 | s04-E6b, 1: Another audience and an evidence-related need, without personal disclosure. | _____ | _____ | _____ |
-| s04-R79-1, 1: Requests provenance. | _____ | _____ | _____ |
+| s04-R79-1, 1: Requests the find location or context; does not treat it as proof of every voyage story. | _____ | _____ | _____ |
 | s04-R79-2, 1: Bounded access consequence. | _____ | _____ | _____ |
 | s04-R79-3, 1: Reads halfway between 1500 and 1510. | _____ | _____ | _____ |
 | s04-R79-4, 1: Selects relevant use evidence and explains its link. | _____ | _____ | _____ |

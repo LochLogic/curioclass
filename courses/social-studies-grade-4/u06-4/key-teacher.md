@@ -32,6 +32,8 @@ Look for: 83 years: 1959 minus 1876.
 
 Samples: 83 years: 1959 minus 1876. | 73 years.
 
+- Error C: Two cards mean the dates are two years apart.
+
 ## s06-M1a
 
 Locate New Hampshire and its capital.

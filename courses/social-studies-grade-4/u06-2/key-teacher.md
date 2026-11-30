@@ -31,6 +31,8 @@ Look for: 69 years: 1959 minus 1890.
 
 Samples: 69 years: 1959 minus 1890. | 59 years.
 
+- Error C: Two cards mean the dates are two years apart.
+
 ## s06-X112a
 
 Explain what state institutions would give the territory's residents.

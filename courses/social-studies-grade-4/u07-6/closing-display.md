@@ -6,20 +6,16 @@ unit: 7.6
 version: draft, not yet taught
 credit: Original Curio Class text; factual credits in sources.csv.
 ---
-# Claim and source annotations
+# Claim and source checks
 
 Name: ____________________
 
-Claim banner: ________________________________________
+Check one source at a time. Write no new claim.
 
-| Maker/source one | Detail | Reasoning link |
-|---|---|---|
-| ____________________ | ____________________ | ____________________ |
+| Claim | Source and maker | Reason given or missing? | Fits its record? |
+|---|---|---|---|
+| A | ____________________ | ____________________ | ____________ |
+| B | ____________________ | ____________________ | ____________ |
+| C | ____________________ | ____________________ | ____________ |
 
-| Maker/source two | Detail | Reasoning link |
-|---|---|---|
-| ____________________ | ____________________ | ____________________ |
-
-Another supported emphasis: ________________________________________
-
-A limit: ________________________________________
+Something one source cannot show: ________________________________________

@@ -52,11 +52,11 @@ Samples: Flooding blocked travel. Officials redirected travel; residents support
 
 ## s07-X148b
 
-Sharing and using supplies addressed limited water. Nothing shows the ramp reopened or drought ended.
+Officials shared water, and residents used the shared supply. Both responses addressed the limited water.
 
-Look for: Sharing and using supplies addressed limited water. Nothing shows the ramp reopened or drought ended.
+Look for: Connects sharing water and using the shared supply to the limited water. Do not score what happened to the ramp.
 
-Samples: Sharing and using supplies addressed limited water. Nothing shows the ramp reopened or drought ended. | Sharing water creates rain and reopens the ramp.
+Samples: Officials shared water and residents used it, so people had some water during the shortage. | Sharing water creates rainfall.
 
 ## s07-P146
 

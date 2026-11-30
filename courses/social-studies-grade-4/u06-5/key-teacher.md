@@ -78,7 +78,10 @@ Key: The notebook, the next-best current choice forgone.
 
 Look for: The notebook, the next-best current choice forgone.
 
-Samples: The notebook, the next-best current choice forgone. | Saving destroys the money.
+Samples: The notebook, the next-best current choice forgone. | Every choice not taken is the opportunity cost.
+
+- Error Z: Every choice not taken is the opportunity cost.
+- Another wrong answer: Saving destroys the money.
 
 ## s06-P121-1
 

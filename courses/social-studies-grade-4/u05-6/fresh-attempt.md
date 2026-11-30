@@ -7,13 +7,13 @@ credit: All ours.
 ---
 # Day 103 assigned fresh record
 
-Each case is made up. Complete only your assigned case.
+Every case is made up, except Division. Complete only your assigned case.
 
 ## Access
 
-A level path joins weaving sheds to a boat landing. Workers carry fabric rolls.
+A footpath joins pottery sheds to a boat landing. Workers carry pottery.
 
-Explain how the path could help move fabric rolls.
+Explain how the path could help move pottery.
 
 ____________________________________________
 
@@ -48,3 +48,25 @@ Explain what this dated roster shows about continuing public activity.
 ____________________________________________
 
 ____________________________________________
+
+## Force
+
+A guard forces a person to work and prevents leaving.
+
+Explain why calling this chosen employment misleads.
+
+____________________________________________
+
+____________________________________________
+
+## Division
+
+Our summary of a National Archives page. An 1820 law kept slavery out of some western land. The Kansas-Nebraska Act ended that law in 1854.
+
+Explain how opening more land to slavery could deepen political division.
+
+____________________________________________
+
+____________________________________________
+
+Division source: [National Archives, Kansas-Nebraska Act](https://www.archives.gov/milestone-documents/kansas-nebraska-act).

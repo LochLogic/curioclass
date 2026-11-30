@@ -10,11 +10,17 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Taíno card: The confederation describes artists maintaining artistic traditions today.
+Taíno community card: The confederation describes artists maintaining artistic traditions today.
 
-Nahua card: The institute lists Eduardo de la Cruz as a Nahuatl book author.
+Give one present-day activity from the Taíno community card.
 
-Give one present-day community detail from each living-peoples card.
+________________________________________________________________
+
+________________________________________________________________
+
+Eduardo de la Cruz's card: The Nahua institute lists him as an author of books in Nahuatl.
+
+Give one present-day activity from Eduardo de la Cruz's card.
 
 ________________________________________________________________
 

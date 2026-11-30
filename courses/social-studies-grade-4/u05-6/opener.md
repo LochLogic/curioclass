@@ -68,4 +68,4 @@ Use only public secular details from named nations’ own pages. Historical peop
 
 Teaching cards carry their source links. Original factual summaries do not reproduce source wording, cultural designs or photographs. Reserved exit source records stay with the teacher until their day. Day 102 context is teacher-read inside each question’s minutes. Its maps and source B are separate source sheets. No source key is printed for students.
 
-Before day 102, print end-check.md, assessment-maps.md and assessment-b.md; keep assessment-context.md and teacher-key.md private. Q3 uses Whitman and the Hauns, rather than inferring Bidwell’s motive. Q9 is one response scored in four component rows. Before day 103, print group-records.md and only each child’s assigned part of fresh-attempt.md.
+Before day 102, print end-check.md, assessment-maps.md and assessment-b.md; keep assessment-context.md and teacher-key.md private. Q3 uses Whitman and the Hauns. Q9 is one response scored in four component rows. Before day 103, print group-records.md and only each child’s assigned part of fresh-attempt.md.

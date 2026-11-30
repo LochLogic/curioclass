@@ -108,9 +108,9 @@ Rights: paraphrase only.
 
 ## MW4: present account
 
-Minnesota Historical Society, Hmong in Minnesota, undated; Hmong women create textiles and pass on stories; no sacred motif or image reproduced.
+Minnesota Historical Society, Paaj/Paj Ntaub: Memory, Identity, and Belonging, 2025; PDF pages 1 and 3: Hmong women make textiles in Minnesota and pass the work on; no sacred motif or image reproduced.
 
-https://www.mnhs.org/hmong
+https://www.mnhs.org/hubfs/sites/default/files/2025-11/english_paaj-paj-ntaub-memory-identity-and-belonging.pdf
 
 Rights: paraphrase only.
 
@@ -196,7 +196,7 @@ Rights: paraphrase only.
 
 ## WE6: 1955
 
-Japanese American National Museum, Landscaping America timeline, undated; 1955 gardeners associations organized around proposed licensing law; held until 159.
+Japanese American National Museum, Landscaping America timeline, undated; 1955 Southern California federation founded mainly to organize Japanese American gardeners against a proposed state licensing law. The page says gardeners organized on both sides. A Northern California association formed in response, and the page does not give its side. Held until 159.
 
 https://discovernikkei.org/en/nikkeialbum/albums/142/
 
@@ -216,4 +216,4 @@ C strips describe specific examples, never everyone's job. NE2 is a descendant's
 
 ## Final workload
 
-Thirty-five minutes: C1-C4 two each; C5 four; H1-H4 one each; M1 two; M2 three; P1 two; P2 four; A2 one; A1 seven. Five minutes collect, no marking. The component record requires all 25 groups. Verify the actual two-sided print fit with response spaces at 14 point before teaching; a compressed source packet alone is not proof of physical fit. Day 160 retries one priority only. Preserve all untried gaps. No completed external answer-key read is claimed.
+Thirty-five minutes: C1-C4 two each; C5 four; H1-H4 one each; M1 two; M2 three; P1 two; P2 four; A2a and A2b one together; A1 seven. Five minutes collect, no marking. The component record requires all 25 groups. Verify the actual two-sided print fit with response spaces at 14 point before teaching; a compressed source packet alone is not proof of physical fit. Day 160 retries one priority only. Preserve all untried gaps. No completed external answer-key read is claimed.

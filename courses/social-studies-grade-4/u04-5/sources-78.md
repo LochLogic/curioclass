@@ -36,7 +36,7 @@ s04-JOURNAL: paraphrase only.
 
 ## E
 
-Hernán Cortés, 1520: towns submitted to your authority; other towns taken by conquest.
+Hernán Cortés's letter, 1520: towns submitted to your authority; other towns taken by force.
 
 s04-CORTES: paraphrase only.
 
@@ -46,7 +46,7 @@ Columbus: Spain, Canaries, Bahamas, 1492. Cartier: France, Gulf, St. Lawrence.
 
 Commission: seek gold and riches. Cartier took captives to France.
 
-Tenochtitlan conquest: 1521. Cortés: 1519 to 1521, Mexico. Magellan-Elcano: 1519 to 1522, oceans.
+Tenochtitlan conquest: 1521. Cortés: 1519 to 1521, Mexico. Magellan-Elcano expedition: 1519 to 1522, oceans.
 
 s04-LOC/CARTIER/MEXICO/MAGELLAN: paraphrase only.
 

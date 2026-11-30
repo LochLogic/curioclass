@@ -17,8 +17,8 @@ Accept equivalent accurate wording; separate language needs from content gaps.
 
 | Item | Answer and essential limit |
 |---|---|
-| s04-X64-1 | Foundations and iron support a camp; later stories report regional encounters. |
-| s04-X64-2 | No exact meeting location is established; a meeting is not ruled out. |
+| s04-X64-1 | Material remains establish presence; later stories report regional encounters. |
+| s04-X64-2 | Neither record locates a particular meeting here or identifies its participants. A meeting is not ruled out. |
 | s04-P64-1 | Northern Europe, Iceland, Greenland. |
 | s04-P64-2 | Material evidence. |
 | s04-P64-3 | People used the site before Norse arrival. |
@@ -29,8 +29,7 @@ Accept equivalent accurate wording; separate language needs from content gaps.
 
 | Item | Answer and essential limit |
 |---|---|
-| s04-X65-1 | Any two distinct aims: Asian trade routes, resources, colonies, imperial control. |
-| s04-X65-2 | Latitude, a north-south position estimated using sky angles. |
+| s04-X65-1 | Gaining wealth through valuable cargo, supported by the treasury instruction. |
 | s04-P65-1 | Colonies. |
 | s04-P65-2 | Trade. |
 | s04-P65-3 | Compass. |
@@ -46,8 +45,8 @@ Accept equivalent accurate wording; separate language needs from content gaps.
 
 | Item | Answer and essential limit |
 |---|---|
-| s04-X66-1 | Spain, Canaries, then west across the Atlantic to the Bahamas. |
-| s04-X66-2 | Forced captivity deprived people of freedom. |
+| s04-X66-1 | Guanahani to Cuba, then to the island that holds Haiti today. |
+| s04-X66-2 | Forced removal to Spain separates them from their island community. The order controls where they go. Do not infer feelings or a kept promise of return. |
 | s04-P66-1 | Spain, Canaries, Caribbean islands. |
 | s04-P66-2 | Forced labor or violence. |
 | s04-P66-3 | An assertion, without recorded agreement. |
@@ -59,8 +58,8 @@ Accept equivalent accurate wording; separate language needs from content gaps.
 
 | Item | Answer and essential limit |
 |---|---|
-| s04-X67-1 | Both: three boats, red shed. Only B: watching families, unconfirmed by another account. |
-| s04-X67-2 | No independent confirmation: B copied A. |
+| s04-X67-1 | B adds watching families; A does not mention them. The addition is not independent confirmation. |
+| s04-X67-2 | No. B copied A; the shared three-boat detail provides one underlying account. |
 | s04-P67-1 | Tide register. |
 | s04-P67-2 | Sail-repair invoice. |
 | s04-P67-3 | Ferry crews. |

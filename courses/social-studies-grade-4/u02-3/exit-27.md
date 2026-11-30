@@ -9,9 +9,15 @@ credit: ours
 
 **s02-X27**
 
-Made-up leaflet: Lake Dell has the most fun beach. It is 3 kilometers across. An independent survey map records 2 kilometers. Write a report note separating the preference from the disputed measurement.
+Made-up leaflet: Lake Dell has the most fun beach. It is 3 kilometers across. An independent survey map records 2 kilometers. Draft a report note that separates the preference from the disputed measurement.
+
+**Finding**
 
 _________________________________________________________________
+
+_________________________________________________________________
+
+**Source details**
 
 _________________________________________________________________
 

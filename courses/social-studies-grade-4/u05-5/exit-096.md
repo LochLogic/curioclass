@@ -6,17 +6,11 @@ version: draft, not yet taught
 credit: All ours.
 exit: half
 ---
-# Day 96: Events and Status
+# Day 96: Cuba Record
 
 Use the separate source card.
 
-1. Place the overthrow and annexation on this timeline.
-
-________________________________________________
-
-________________________________________________
-
-2. Explain whether either event made Hawaii a state.
+1. Explain why ending Spanish control did not itself make Cuba a United States state.
 
 ________________________________________________
 

@@ -18,7 +18,7 @@ ________________________________________________
 
 ## Day 152: s07-X152
 
-Made-up flood: Town officials opened a shelter; a county offered buses. A national agency funded road repairs. Each controls its named service here. Identify the decision-maker for each service.
+Use the flood record. Identify the decision-maker for each service.
 
 ________________________________________________
 
@@ -26,11 +26,15 @@ ________________________________________________
 
 ## Day 153: s07-X153
 
-Made-up school rule: Only the board approves rehearsal-room changes. Parents requested a room and supplied a survey. The board has not met. The principal later posted a room without board approval. Explain whether the request became policy under this rule.
+Made-up school rule: A blocked music-room doorway delayed class entry. Students sent the school board a doorway survey. The board heard evidence and approved a clear-doorway rule. Later entry checks led the board to add a storage shelf. Complete the rule's problem, proposer, decision and later-revision chain.
 
-________________________________________________
+Problem: ________________________________________________
 
-________________________________________________
+Proposer: ________________________________________________
+
+Decision: ________________________________________________
+
+Later revision: ________________________________________________
 
 ## Day 154: s07-X154
 

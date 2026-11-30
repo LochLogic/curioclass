@@ -16,6 +16,6 @@ Source: Florida Senate.
 
 ## FL2
 
-A later commission report describes public comments and technical review. These are evidence of an ongoing review process.
+A study commission recommended one statewide code. The Legislature adopted its recommendations in 1998. It authorized putting the code in place in 2000. Later editions followed. Public comments and technical recommendations inform code review.
 
 Source: Florida Building Commission.

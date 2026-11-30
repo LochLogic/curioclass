@@ -6,13 +6,13 @@ version: draft, not yet taught
 credit: All ours.
 exit: half
 ---
-# Day 88: Texas Event Records
+# Day 88: Hawaiian Republic Card
 
-Texas declared independence from Mexico in 1836. Texas joined the United States in 1845.
+In 1894, the provisional government proclaimed a Hawaiian republic. United States annexation had not happened.
 
-Cause caption: some settlers sought to preserve slavery.
+Provisional means temporary. Proclaimed means announced. A republic is not led by a king or queen.
 
-1. Explain the Texas changes between these dates, including one stated independence motive.
+1. Explain why proclaiming this republic did not mean joining the United States.
 
 ________________________________________________
 

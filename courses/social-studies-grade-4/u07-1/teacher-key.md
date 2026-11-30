@@ -10,13 +10,21 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X137
+## s07-X137a
 
-Community needs and land conditions affect usable access. The planner needs evidence about both.
+For example: Which roads stayed usable after the flood? Accept another small question about reaching the center that sources can answer.
 
-Look for: Community needs and land conditions affect usable access. The planner needs evidence about both.
+Look for: The response is a question. Sources could answer it. Its answer would help the planner with access or evidence about flooding.
 
-Samples: Community needs and land conditions affect usable access. The planner needs evidence about both. | Because I like centers.
+Samples: Which roads stayed usable after the flood? | Which center is the prettiest?
+
+## s07-X137b
+
+Evidence about usable routes shows which center people could reach after flooding. Accept a link that fits the question the child wrote.
+
+Look for: Connects the answer to the planner's choice of a center people can reach. Judge the reason apart from the question itself.
+
+Samples: Knowing which roads stayed usable helps the planner choose a center people can reach after a flood. | The planner likes questions.
 
 ## s07-X138
 
@@ -100,8 +108,8 @@ Samples: MES names three present communities. BS-X names Mescalero Apache archae
 
 ## s07-P137-questions
 
-For example: Which sources show different communities in one region? The question is smaller, researchable and relevant to community and land.
+B gets yes for all three checks. A is too big. Sources cannot settle C, because it asks for a liking. D is small and sources can answer it, but it does not help the unit question.
 
-Look for: For example: Which sources show different communities in one region? The question is smaller, researchable and relevant to community and land.
+Look for: B passes all three. The size check is no for A. The sources check is no for C. The unit-question check is no for D. Accept a reasoned yes or no on the other checks for A and C. Children write no question.
 
-Samples: For example: Which sources show different communities in one region? The question is smaller, researchable and relevant to community and land. | I like our region.
+Samples: B: yes, yes, yes. A is not small enough. Sources cannot answer C. D does not help our unit question. | C passes because I like our region.

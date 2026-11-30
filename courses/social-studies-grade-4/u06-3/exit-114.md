@@ -11,9 +11,7 @@ Name: __________________
 
 Make the Vermont inset from the strip, including all map parts.
 
-________________________________________________
-
-________________________________________________
+Use the outline on the back.
 
 Explain how your scale matches the source.
 

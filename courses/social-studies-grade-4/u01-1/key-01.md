@@ -65,8 +65,8 @@ The student needs a walking route. The traveler needs country locations to compa
 
 Look for: Explains how the two stated purposes lead to different needed map information. Accept another supported comparison.
 
-## s01-P1-E
+## s01-X1b
 
-Paths help the student find a walking route. Country locations help the traveler compare countries.
+A focused question for one reader that a map could help answer, such as: Which path leads to the school?
 
-Look for: Explains a defensible need for each reader.; Contrasts the two uses without relying on preference alone.
+Look for: Writes one focused question that fits one named reader.; A map could help answer it. Accept another focused question.

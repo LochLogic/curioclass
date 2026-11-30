@@ -19,9 +19,15 @@ Look for: Matches an assigned priority gap to a supplied example comparison.; Do
 
 ## s01-P16-1
 
-Dashed line is river. Page-right is west when north points down.
+River.
 
-Look for: Score only the privately assigned symbol or direction component. Use its new legend or printed arrow. No total.
+Look for: Uses Record A's key: the dashed line is a river.; Scored only when this repair was assigned.
+
+## s01-P16-1-direction
+
+West.
+
+Look for: Uses the printed arrow: north points down, so page-right is west.; Scored only when this repair was assigned.
 
 ## s01-P16-2
 

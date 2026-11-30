@@ -14,35 +14,35 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
 ## s04-X71-1
 
-Answer: Gulf of St. Lawrence into the St. Lawrence River toward Stadacona.
+Answer: Upriver from Stadacona, through Lake Saint-Pierre, to Hochelaga.
 
-Look for: Connects the water route to Stadacona, rather than crossing land.
+Look for: Follows the river upstream from Stadacona, through Lake Saint-Pierre, to Hochelaga.
 
-Samples: Gulf of St. Lawrence into the St. Lawrence River toward Stadacona. | Cartier sailed into empty land.
+Samples: The line follows the river from Stadacona, across the lake, to Hochelaga. | A straight line crosses the land.
 
 ## s04-X71-2
 
-Answer: St. Lawrence Iroquoian communities.
+Answer: Rapids block the route beyond Hochelaga. Reaching the village does not show a way farther west.
 
-Look for: Historical community name, without an exclusive modern ancestry claim.
+Look for: Uses the rapids beyond Hochelaga to limit the westward claim.
 
-Samples: St. Lawrence Iroquoian communities. | A French claim proves Native consent.
+Samples: Rapids stop the route west of Hochelaga, so it was not open. | Ships can sail every part of the river freely.
 
 ## s04-X72-1
 
-Answer: The western New Mexico point labeled Hawikuh.
+Answer: East from Hawikuh to Tiguex.
 
-Look for: Selects the labeled destination, not the departure in Mexico.
+Look for: Draws the leg east from Hawikuh to Tiguex.
 
-Samples: The western New Mexico point labeled Hawikuh. | Hawikuh was empty land.
+Samples: The line goes east from Hawikuh to Tiguex. | The line goes back toward Compostela.
 
 ## s04-X72-2
 
-Answer: The expedition sought wealthy settlements; its attack forced residents from Hawikuh.
+Answer: It also occupied an existing settlement and used it as a food-stocked base.
 
-Look for: Distinguishes wealth-seeking from displacement without justification.
+Look for: Uses the headquarters or food detail, not only the taught aim or displacement; does not guess every resident's later experience.
 
-Samples: The expedition sought wealthy settlements; its attack forced residents from Hawikuh. | Only harmless curiosity.
+Samples: They also took over a town with food and used it as their base. | Seeking wealth benefited everyone.
 
 ## s04-X73-1
 
@@ -70,11 +70,11 @@ Samples: Shipbuilding in Port Elm and warehouse building in Port Bay overlap fro
 
 ## s04-P71-1
 
-Answer: France, Gulf, river, Hochelaga.
+Answer: France, Newfoundland, Gulf of St. Lawrence.
 
-Look for: Route sequence only.
+Look for: Departure, island, then gulf; no inland tracing.
 
-Samples: France, Gulf, river, Hochelaga. | This proves the land was empty.
+Samples: France, Newfoundland, Gulf of St. Lawrence. | Gulf, France, Newfoundland.
 
 ## s04-P71-2
 
@@ -91,6 +91,15 @@ Answer: The present.
 Look for: No exclusive ancestry inference from current governance.
 
 Samples: The present. | All historical towns belonged to this one modern nation.
+
+
+## s04-P71-6
+
+Answer: St. Lawrence Iroquoian communities.
+
+Look for: Historical community name, without an exclusive modern ancestry claim.
+
+Samples: St. Lawrence Iroquoian communities. | Only French newcomers lived there.
 
 ## s04-P72-1
 
@@ -115,6 +124,15 @@ Answer: Today.
 Look for: Recognizes A:shiwi government in the present.
 
 Samples: Today. | The community vanished.
+
+
+## s04-P72-6
+
+Answer: A:shiwi people, also called Zuni.
+
+Look for: Names the A:shiwi people; accepts Zuni.
+
+Samples: A:shiwi people. | Nobody lived there.
 
 ## s04-P73-1
 

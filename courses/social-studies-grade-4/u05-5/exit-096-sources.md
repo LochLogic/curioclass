@@ -9,4 +9,4 @@ credit: All ours.
 
 Hold until the individual ticket. Never show answers during the exit.
 
-Source: [National Archives, 1897 Petition Against Annexation of Hawaii](https://www.archives.gov/education/lessons/hawaii-petition). Facts summarized in original words; no source images or wording reproduced.
+Source: [Office of the Historian, Spanish-American War 1898](https://history.state.gov/milestones/1866-1898/spanish-american-war). Facts summarized in original words; no source images or wording reproduced.

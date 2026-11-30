@@ -72,7 +72,11 @@ Record E's maker and document date.
 
 ________________________________________________________________
 
-Infer E's audience and purpose from an inside clue for each.
+Infer the letter's intended reader using an inside clue.
+
+________________________________________________________________
+
+Infer the letter's purpose using an inside clue.
 
 ________________________________________________________________
 

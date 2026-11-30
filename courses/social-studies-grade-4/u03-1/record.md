@@ -30,7 +30,8 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-X47 | 1: Attributes each account to its named nation. | _____ | _____ | _____ |
 | s03-X48a | 1: Recognizes underdetermination. | _____ | _____ | _____ |
 | s03-X48b | 1: Proposes relevant dated or route-linked evidence. | _____ | _____ | _____ |
-| s03-X49a | 1: Compares dot separation to printed bar. | _____ | _____ | _____ |
+| s03-X49a | 1: Matches M to Eastern Woodlands by its pattern. | _____ | _____ | _____ |
+| s03-X49a | 2: Leaves R unnamed because no pattern covers it. | _____ | _____ | _____ |
 | s03-X49b | 1: Distinguishes grouping and government territory. | _____ | _____ | _____ |
 | s03-X50a | 1: Visible shaped/flaked feature | _____ | _____ | _____ |
 | s03-X50a | 2: Connection to skilled stone shaping. | _____ | _____ | _____ |

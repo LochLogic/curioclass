@@ -8,24 +8,22 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Day 71 exit ticket
 
+<style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.1; } body.student p { margin:.12em 0; } body.student p:nth-of-type(2) { clear:left; } body.student img { width:140mm; } body.student hr { margin:17pt 0 0; } body.student h1 { font-size:15pt; margin:0 1.5em .1em 0; float:left; } body.student .foot { font-size:7pt; margin-top:.2em; padding-top:.1em; }</style>
+
 Name: ____________________
 
-![Water route inset](exit-71-inset.svg)
+Travel note: From Stadacona, Cartier went up the river. He crossed Lake Saint-Pierre and reached Hochelaga.
 
-The museum identifies St. Lawrence Iroquoian communities in this homeland. It also records Cartier taking captives to France in 1536.
+Trace Cartier's next river leg, using the travel note.
 
-Trace the route from the Gulf toward Stadacona on the inset.
+![River inset](exit-71-inset.svg)
 
-________________________________________________________________
+Caption: The account says rapids prevented further travel west.
 
-________________________________________________________________
-
-Name the historical communities whose homeland this route entered.
+Explain how the inset limits a claim of an open westward sailing route.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
-Source CARTIER: Canadian Museum of History, Jacques Cartier 1534-1542, undated. [Reference](https://www.historymuseum.ca/virtual-museum-of-new-france/the-explorers/jacques-cartier-1534-1542/). Original factual summary; no source image or modern wording reproduced.
-
-Source HOMELAND: Canadian Museum of History; Raymonde Litalien, Founding Sites, undated. [Reference](https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/founding-sites/). Original factual summary; no source image or modern wording reproduced.
+<div style="font-size:7pt;line-height:1.1">Source CARTIER: Canadian Museum of History, Jacques Cartier 1534-1542, undated. https://www.historymuseum.ca/virtual-museum-of-new-france/the-explorers/jacques-cartier-1534-1542/. Original summary.</div>

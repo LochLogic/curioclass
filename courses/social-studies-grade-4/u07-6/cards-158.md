@@ -10,4 +10,4 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Choose taught community evidence and a taught official hazard record. Place a claim banner beside separate annotations. Add reasoning links. Keep sources separate until the exit.
+Use the EBC and FL records. Check each supplied claim with its own source. Mark relevant details. Find a missing reason and a claim that goes beyond its record. Keep sources separate.

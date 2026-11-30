@@ -54,13 +54,13 @@ Samples: Each nation identified separately. | One maker represents both nations.
 
 ## s03-X49a
 
-80 kilometers: the dots are one printed bar apart.
+M is in Eastern Woodlands. The map gives no region for R.
 
-Look for: Compares dot separation to printed bar.
+Look for: Matches M to Eastern Woodlands by its pattern.; Leaves R unnamed because no pattern covers it.
 
-Samples: 80 kilometers. | 160 kilometers.
+Samples: M is in Eastern Woodlands; the map gives no region for R. | Both are in the Southwest.
 
-Shape: Measure one held settlement separation with a printed bar.
+Shape: Read two settlements' culture regions from a map key.
 
 ## s03-X49b
 
@@ -82,11 +82,11 @@ Samples: Building methods, not a single government. | One nation.
 
 ## s03-P50-R2
 
-A half-bar strip, representing 30 kilometers.
+The key gives no group for Town K.
 
 Look for: Relevant accurate response; use descriptive feedback.
 
-Samples: A half-bar strip, representing 30 kilometers. | A whole bar.
+Samples: It gives no group for Town K. | Town K is in the dotted group because it is near Town J.
 
 ## s03-P50-sort1
 

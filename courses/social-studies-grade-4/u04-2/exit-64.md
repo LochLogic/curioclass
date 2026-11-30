@@ -14,13 +14,13 @@ Original camp-plan label drawing: [recorded foundations and ironworking evidence
 
 Park saga note: Later-recorded stories describe Norse encounters elsewhere in the region.
 
-Explain what the camp plan and saga note each contribute.
+Explain how these records differ as evidence of encounters.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
-Do these records establish a meeting at this exact camp?
+Explain what remains unknown about a meeting at this camp.
 
 ________________________________________________________________
 

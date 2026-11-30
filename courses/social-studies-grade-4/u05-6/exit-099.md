@@ -10,7 +10,13 @@ exit: half
 
 Use the separate source card.
 
-1. Explain a likely cause of more deliveries and two effects of this change.
+1. Explain a likely cause of the increased deliveries using the records.
+
+________________________________________________
+
+________________________________________________
+
+2. Compare the outcomes for delivery businesses and residents whose fields became road.
 
 ________________________________________________
 

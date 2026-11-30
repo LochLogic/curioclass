@@ -12,19 +12,19 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 
 ## s02-X27
 
-Most fun is preference; 3 conflicts with 2. Check measurement date/method/place; neither automatically true.
+The note gives the leaflet's 3 kilometers and the map's 2 kilometers, each with its source. The width is not settled until its date, method and place are checked. Most fun is a preference. Neither number is automatically true.
 
-Look for: Separates preference; acknowledges unresolved conflict.
+Look for: Names the source of each width and leaves the width unsettled.; Separates the preference from the measurement.
 
-Samples, shown then needing work: Most fun is preference; the widths disagree, so I must check them. | The leaflet is printed, so 3 is right.
+Samples, shown then needing work: The leaflet says 3 kilometers, but the survey map says 2. The width is not settled until it is checked. Most fun is a preference. | The leaflet is printed, so 3 is right.
 
 ## s02-X28
 
-Say inland, citing marker away from coast.
+Give inland as the finding. Name the map and its marker, away from the coast, as the source. Correct the report's coastal claim.
 
-Look for: Source-grounded correction for listener.
+Look for: Presents inland with the map and marker as its source.; Corrects the coastal claim for a listener.
 
-Samples, shown then needing work: I will say inland because the marker is away from the coast. | Coastal sounds better.
+Samples, shown then needing work: Moss Town is inland. The map shows its marker away from the coast, so the report's coastal claim is wrong. | Coastal sounds better.
 
 ## s02-X29
 
@@ -44,7 +44,7 @@ Samples, shown then needing work: A six-topic folder links findings to sources a
 
 ## s02-E8
 
-One supported revised finding naming its source; thirty teacher-heard 45-second slots in 23 minutes. Listener reply is judged separately from retained work in s02-E8b.
+One supported revised finding naming its source; thirty teacher-heard 45-second slots in 25 minutes, including the changes between turns. Listener reply is judged separately from retained work in s02-E8b.
 
 Look for: Source-linked finding, supported by a relevant detail.
 
@@ -60,7 +60,7 @@ Samples, shown then needing work: Topic-ordered report links findings to sources
 
 ## s02-P28
 
-Practice finding; thirty 45-second teacher-heard slots in 23 minutes. Feedback before 29.
+Practice finding; thirty 45-second teacher-heard slots in 25 minutes, including the changes between turns. Feedback before 29.
 
 Look for: Performs named component using supplied evidence; written feedback; content separate from grammar.
 

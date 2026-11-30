@@ -80,10 +80,11 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
 | s04-E3c | Seeking resources: the king wanted places reported to hold gold and riches. | Chooses resources with clue-based reason; another aim needs specific support. |
 | s04-E3d | Seeking resources was an aim; Cartier's seizure of captives took people from their homeland. | Contrasts intended gain with sourced human consequence; never infers consent. |
 | s04-E4a | 1492: 9.2 centimeters from 1400; 1521: 12.1 centimeters; full line 20 centimeters. | Equal centuries; positions within 2 millimeters. Score historical placements and scale separately. |
-| s04-E4b | Cortés 1519 to 1521: offsets 4 to 6 centimeters; Magellan-Elcano 1519 to 1522: 4 to 7. | 1515 origin, 1 centimeter per year; endpoint pairs within 5 millimeters. |
+| s04-E4b | Cortés 1519 to 1521: offsets 4 to 6 centimeters; Magellan-Elcano expedition 1519 to 1522: 4 to 7. | 1515 origin, 1 centimeter per year; endpoint pairs within 5 millimeters. |
 | s04-E4c | From 1519 to 1521, a campaign occurred in Mexico while an expedition crossed oceans. | Shared interval, different activities/places; overlap does not prove cause. |
 | s04-E5a | Hernán Cortés; 1520. | Uses document metadata, not later printing or adapter. |
-| s04-E5b | A ruler, from your authority; reporting conquest, from the submitted and conquered towns. | Each inference linked to internal language; requesting support is not required. |
+| s04-E5b-audience | A ruler, from your authority. | Links a ruler to the words your authority; a name is not required. |
+| s04-E5b-purpose | Reporting or defending conquest or royal authority, from the towns taken by force. It does not ask for support. | Links reporting or defending conquest to the towns taken by force; does not credit asking for support. |
 | s04-E6a | Voyages threatened Native control without ending Native community life. E reports Cortés taking towns by conquest. G describes Carlos Cerecedo Cruz assisting language-revitalization research today. These show coercive change alongside present Native agency. | A defensible claim ; Specific E and G details attributed ; Reasons connect evidence to change and continuity ; Bounded wording. Score claim and source support separately. |
 | s04-E6b | Readers need accurate accounts of conquest and continuing Native communities. | Another audience and an evidence-related need, without personal disclosure. |
 | s04-E6c | The Q6 paragraph uses distinct E and G details, with reasons supporting its argument. | Score the same Q6 paragraph, not a second task: distinct named E and G details ; Each detail supports the argument through reasoning. |
@@ -92,7 +93,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
 
 | Item | Accept | Look for |
 |---|---|---|
-| s04-R79-1 | Its recorded find location and context. | Requests provenance. |
+| s04-R79-1 | Its recorded find location and context. | Requests the find location or context; does not treat it as proof of every voyage story. |
 | s04-R79-2 | Residents cannot use that landing. | Bounded access consequence. |
 | s04-R79-3 | 1505. | Reads halfway between 1500 and 1510. |
 | s04-R79-4 | The attendance note supports dock use because it records visitors using the dock. The invoice alone shows repair supplies. | Selects relevant use evidence and explains its link. |

@@ -131,7 +131,7 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-F5w: Ana specializes using building skills/tools; sells building work; buys dairy foods and other needs.
 - s06-F5b: Dairy uses pasture, cows and skills; sells milk/cheese; buys building work and other needs.
 - s06-F6a: Washington, D.C.; Congress/Capitol/legislative, president/White House/executive, justices/Supreme Court/judicial.
-- s06-F6b: Preserved federal records help people research historical or public questions.
+- s06-F6b: The act gave the Secretary of the Interior the duty to make the park's care rules. The kept law is evidence of who had that duty. Saying only that it keeps records is not enough.
 - s06-F6c: No senators and no final House vote through its delegate; local government and other voting continue.
 - s06-M2-se: Florida: 1845, five years after 1840 on the equal-year line.
 - s06-M2-mw: Iowa: 1846, six years after 1840 on the equal-year line.

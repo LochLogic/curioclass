@@ -28,11 +28,11 @@ Samples: Town officials: shelter. County officials: buses. National agency: repa
 
 ## s07-X153
 
-It remains a proposal. Neither the request nor unauthorized posting supplies the board approval this rule requires.
+Problem: a blocked doorway delayed entry. Proposer: students, with a survey. Decision: the board heard evidence and approved the rule. Later revision: entry checks led the board to add a shelf.
 
-Look for: It remains a proposal. Neither the request nor unauthorized posting supplies the board approval this rule requires.
+Look for: Judge four stages separately: blocked doorway; students with a survey; board hearing and approval; later checks that led to the shelf. Labeled phrases or arrows are enough.
 
-Samples: It remains a proposal. Neither the request nor unauthorized posting supplies the board approval this rule requires. | Submitting the request adopted it.
+Samples: Blocked doorway -> students sent a survey -> the board heard evidence and approved the rule -> entry checks led the board to add a shelf. | The students' request alone adopted the rule.
 
 ## s07-X154
 
@@ -60,19 +60,19 @@ Samples: Orchard power failure connects lost crates, bakery order and a stated h
 
 ## s07-P152
 
-FL1 supplies problem/commission/adoption dates 1992, 1996 and 2002. FL2 supplies later review/public input. The exact recommending author remains missing from the selected excerpts. AID distinguishes eligibility and possible other help.
+AID: eligibility limits; other help may exist. FL1: weaknesses, study commission and code taking effect. FL2: public comments show participation; technical recommendations inform changes. Request: asking, not adoption. The notices name their responsible bodies. Today's cards do not say who adopted the code.
 
-Look for: Accept one accurate source-specific annotation meeting the printed task. FL1 supplies problem/commission/adoption dates 1992, 1996 and 2002. FL2 supplies later review/public input. The exact recommending author remains missing from the selected excerpts. AID distinguishes eligibility and possible other help.
+Look for: Accept accurate, separate marks of responsibility, participation or policy-stage words, with evidence the card lacks labeled as missing. A request is participation, not adoption.
 
-Samples: FL1 supplies problem/commission/adoption dates 1992, 1996 and 2002. FL2 supplies later review/public input. The exact recommending author remains missing from the selected excerpts. AID distinguishes eligibility and possible other help. | One source describes everybody.
+Samples: FL2: public comments show participation. FL1: the code took effect in 2002; who adopted it is missing. | One source establishes every authority and stage.
 
 ## s07-P153
 
-1992 weaknesses -> problem; 1996 commission -> investigation body; 2002 code -> adoption evidence; later public review -> review/revision process. Proposer of the exact adopted wording is not established by this packet.
+FL1: the 1992 weaknesses show a problem. The 1996 commission began work; the 2002 code taking effect is implementation. FL2: the study commission, as a group, recommended one code. The Legislature adopted the recommendations and authorized the code. Later editions show continued change. No individual author or particular enacted change is named.
 
-Look for: Accept one accurate source-specific annotation meeting the printed task. 1992 weaknesses -> problem; 1996 commission -> investigation body; 2002 code -> adoption evidence; later public review -> review/revision process. Proposer of the exact adopted wording is not established by this packet.
+Look for: Accept separate tags: 1992 at problem; the study commission as a group at proposer; the Legislature in 1998 and 2000 at authorized adoption; later editions at later revision. Keep 2002 beside adoption as implementation. Mark the particular enacted change and any individual author as missing. No joined account is needed.
 
-Samples: 1992 weaknesses -> problem; 1996 commission -> investigation body; 2002 code -> adoption evidence; later public review -> review/revision process. Proposer of the exact adopted wording is not established by this packet. | One source describes everybody.
+Samples: FL2, 1998: the Legislature adopted recommendations, so adoption. FL2: later editions, so revision; the particular change is missing. | The study commission's recommendation was already the adopted code.
 
 ## s07-P154
 
@@ -88,4 +88,4 @@ Residents could submit evidence about needs, attend a public meeting or join aut
 
 Look for: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief.
 
-Samples: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief. | Residents have no way to contribute.
+Samples: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief. | Residents must wait because government does everything.

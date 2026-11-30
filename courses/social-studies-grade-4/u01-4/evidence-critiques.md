@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.4
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Eight minutes critique within Supported work, two minutes saved E1/P1-E, five minutes repair. No missing-evidence completion or complete usefulness argument.
+teacher_note: Eight minutes critique within Supported work, two minutes saved s01-X1/s01-X1b, five minutes repair. No missing-evidence completion or complete usefulness argument.
 ---
 # Read the supplied map links
 

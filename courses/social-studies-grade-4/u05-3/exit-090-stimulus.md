@@ -7,8 +7,12 @@ credit: All ours.
 ---
 # Day 90 source card
 
-Polk’s position: Mexico began the fighting. Later historian’s account: United States troops entered land both countries claimed.
+President Polk, 1846: describes his intentions as peaceful.
 
-![New disputed-claims locator](exit90-border.svg)
+Ramón A. Gutiérrez, later historian: describes preparations to control land.
 
-Original source arrangement. Map shapes: United States Geological Survey, public domain.
+This order is described in Gutiérrez's essay.
+
+Sloat received orders to seize California's ports if Mexico declared war. Sloat commanded United States ships.
+
+Our summaries of both sources.

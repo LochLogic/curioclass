@@ -11,7 +11,7 @@ credit: ours
 
 **s02-X28**
 
-The made-up Moss Town map places its marker inland. A report calls it coastal. Write a speaker note correcting the report with map evidence.
+The made-up Moss Town map places its marker inland. A report calls it coastal. Write what you would say to present the town's location, using map evidence.
 
 _________________________________________________________________
 

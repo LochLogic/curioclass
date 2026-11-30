@@ -11,9 +11,7 @@ Name: __________________
 
 Complete the mechanic and farm specialization, sales and purchases table.
 
-________________________________________________
-
-________________________________________________
+Write in the source sheet's table.
 
 The mechanic chooses saving over a notebook. Name the opportunity cost.
 

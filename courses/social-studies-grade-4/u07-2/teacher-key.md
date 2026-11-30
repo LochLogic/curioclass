@@ -28,11 +28,11 @@ Samples: Flower businesses provided livelihoods. Government removal and confinem
 
 ## s07-X144
 
-D shows Duwamish public history and cultural learning. W shows community participation in exhibits. Neither describes every resident's views or experience. W concerns several communities.
+D shows Duwamish public history and cultural learning. W shows community participation in exhibits. W concerns several communities.
 
-Look for: D shows Duwamish public history and cultural learning. W shows community participation in exhibits. Neither describes every resident's views or experience. W concerns several communities.
+Look for: Row D: Duwamish public history and cultural learning. Row W: community participation in making exhibits. Judge each row separately. No limit is asked for or scored.
 
-Samples: D shows Duwamish public history and cultural learning. W shows community participation in exhibits. Neither describes every resident's views or experience. W concerns several communities. | These show every Seattle resident's work.
+Samples: D: Duwamish people share their history and culture. W: Communities help develop museum exhibits. | Seattle has just one culture.
 
 ## s07-X145
 

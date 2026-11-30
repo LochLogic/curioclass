@@ -7,7 +7,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Reserved national capital record
 
-National Archives: preserves federal records for people to research.
+**Held record.** Federal act, 1872. National Archives. The Secretary of the Interior must make rules for the park's care.
+
+**Question.** Who received authority to make the park's care rules?
 
 | Building | Worker | Branch |
 |---|---|---|
@@ -17,6 +19,9 @@ National Archives: preserves federal records for people to research.
 
 National capital: __________
 
-Public use: __________
+How the record could help answer the question:
+
+<p style="border-bottom:1px solid #777;height:24pt;margin:0"></p>
+<p style="border-bottom:1px solid #777;height:24pt;margin:0"></p>
 
 Congressional limit: __________

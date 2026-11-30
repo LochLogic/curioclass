@@ -10,4 +10,4 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Use your chosen source record from day 155. Mark reader, need and supporting evidence separately. Actual local advice stays unknown in the made-up fallback.
+Use your chosen source record from day 155. Draft your reader, action and supporting detail as separate parts. Do not join them yet. Actual local advice stays unknown in the made-up fallback.

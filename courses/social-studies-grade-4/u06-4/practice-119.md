@@ -41,6 +41,4 @@ ________________________________________________
 
 Attach the four new map outlines and Northeast line.
 
-Teacher cue: __________________
-
 Revision space: __________________

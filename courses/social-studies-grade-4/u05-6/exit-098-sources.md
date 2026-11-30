@@ -9,6 +9,4 @@ credit: All ours.
 
 Hold until the individual ticket. Never show answers during the exit.
 
-Source: [Office of the Historian, Spanish-American War 1898](https://history.state.gov/milestones/1866-1898/spanish-american-war). Facts summarized in original words; no source images or wording reproduced.
-
-Source: [Office of the Historian, Moore to Hay December 10 1898](https://history.state.gov/historicaldocuments/frus1898/d863). Facts summarized in original words; no source images or wording reproduced.
+Source: [United States Geological Survey, Territorial Acquisitions](https://www2.census.gov/programs-surveys/sis/resources/territorial-acquisitions.pdf). Purchase and date label summarized in original words. The simplified map follows its Caribbean inset.

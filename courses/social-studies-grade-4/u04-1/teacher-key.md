@@ -38,19 +38,19 @@ Samples: The nail supports repair activity; the journal records winds reported b
 
 ## s04-X62-1
 
-Answer: Mira, harbor clerk; 1486.
+Answer: Rope supplier, from Your store.
 
-Look for: Uses both metadata fields.
+Look for: Audience inference rests on an inside clue.
 
-Samples: Mira, harbor clerk; 1486. | Our class made it today.
+Samples: A rope supplier, because it says Your store. | Our class is the audience.
 
 ## s04-X62-2
 
-Answer: Rope supplier, from Your store; requesting stronger rope, from Send stronger rope.
+Answer: Requesting stronger rope, from Send stronger rope.
 
-Look for: Each inference rests on passage language.
+Look for: Purpose inference rests on an inside clue.
 
-Samples: Rope supplier, from Your store; requesting stronger rope, from Send stronger rope. | Our class is the audience.
+Samples: Asking for better rope, because it says Send stronger rope. | The title alone proves purpose.
 
 ## s04-X63-1
 

@@ -10,13 +10,13 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Made-up A, dock log: Three boats landed beside the red shed.
+Made-up Report A, dock log: Three boats landed beside the red shed.
 
-Made-up B, visitor leaflet: Three boats landed beside the red shed. Families watched.
+Made-up Report B, visitor leaflet: Three boats landed beside the red shed. Families watched.
 
-Provenance: B copied A. No source is given for the added sentence.
+Where they came from: Report B copied Report A. No source is given for the added sentence.
 
-Compare one agreement and one difference between the landing reports.
+Explain what Report B adds to Report A.
 
 ________________________________________________________________
 

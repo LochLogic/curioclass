@@ -8,17 +8,17 @@ exit: half
 ---
 # Day 89: War Account Labels
 
-Polk, president, message to Congress, May 11, 1846: reports fighting on land he claims.
+Polk, president, message to Congress, May 11, 1846: says Mexico invaded United States land.
 
-Ramón A. Gutiérrez, undated later historian, not eyewitness: places fighting between Nueces and Rio Grande. Both countries claimed this strip.
+Ramón A. Gutiérrez, undated later historian, not eyewitness: places fighting between Nueces and Rio Grande. Both countries claimed this strip. He describes United States expansion.
 
-1. Compare the accounts using their maker and date labels.
-
-________________________________________________
+1. Compare what the two accounts claim about the disputed land.
 
 ________________________________________________
 
-2. Explain one agreement and one claim needing a boundary map.
+________________________________________________
+
+2. Name one claim that a boundary map could help test.
 
 ________________________________________________
 

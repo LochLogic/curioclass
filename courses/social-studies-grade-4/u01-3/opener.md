@@ -35,6 +35,6 @@ Day 11 submitted work: s01-P11-R, s01-P11-1, s01-K11-1, s01-P11-2, s01-P11-3, s0
 
 Practice and held checks use different cases and response shapes. Use the named practice sheets. Compare prepared strips, match headings and critique supplied links. Save strip construction, heading repair and missing-evidence completion for their independent checks. No exercise uses personal addresses, identities, money, religion or family histories. Name made-up people and places aloud as made up. Printed credited source cards replace unavailable visitors, local pages and photos.
 
-Use only shown, shown with help, not yet seen, separately for each component. Access supports do not count as content help. Save E1 and P1-E after day 2 feedback; return them in day 14 Supported work, two minutes. Day 14 and day 15 feedback share day 16 Feedback, five minutes. Day 16 retries receive one written cue on day 17, Open the inquiry, one minute.
+Use only shown, shown with help, not yet seen, separately for each component. Access supports do not count as content help. Save s01-X1 and s01-X1b after day 2 feedback; return them in day 14 Supported work, two minutes. Day 14 and day 15 feedback share day 16 Feedback, five minutes. Day 16 retries receive one written cue on day 17, Open the inquiry, one minute.
 
 Sources and rights are recorded in sources.csv. The Seattle shoreline remains browser check; no source is fetched around a refusal. Other source material is paraphrased in original words; no sacred or membership material is used.

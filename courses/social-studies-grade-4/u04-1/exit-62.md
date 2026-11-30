@@ -14,13 +14,13 @@ Made-up letter. Maker: Mira, harbor clerk. Date: 1486.
 
 Your store supplied thin rope. Send stronger rope before our next sailing.
 
-Complete the maker and date cells for the rope letter.
+Infer the letter's audience, using an inside clue.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
-Complete audience and purpose cells, using an inside clue for each.
+Infer its purpose, using an inside clue.
 
 ________________________________________________________________
 

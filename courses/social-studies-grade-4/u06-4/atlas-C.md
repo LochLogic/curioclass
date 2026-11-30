@@ -21,6 +21,4 @@ Soil dot: documented sample. Corn-use area: illustrative, not a surveyed farm or
 
 ![Blank response](atlas-C-response.svg)
 
-Teacher criterion cue: __________________
-
 Revision date: __________________

@@ -42,7 +42,7 @@ ________________________________________________
 
 ## Day 148: s07-X148a
 
-Made-up Southwest: Hurricane flooding closed a highway. Officials marked a detour; residents staffed supplies. Explain how both responses addressed the effect.
+Southwest record: Explain how both responses addressed the effect.
 
 ________________________________________________
 
@@ -50,7 +50,7 @@ ________________________________________________
 
 ## Day 148: s07-X148b
 
-Made-up West: Low reservoir water closed a boat ramp and reduced available water. Officials shared water with a neighboring town; residents used the shared supply. Explain what these responses addressed and what remained unresolved.
+West record: Explain how sharing and using supplies addressed the water shortage.
 
 ________________________________________________
 

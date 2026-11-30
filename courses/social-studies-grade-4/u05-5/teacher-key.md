@@ -20,13 +20,23 @@ Return all paper on day 96.
 
 ### s05-X95-1
 
-Explain what changed and whose agreement these captions do not establish.
+Explain what political claim changed in this purchase.
 
-Answer: Russia sold its claim to United States in 1867; Tlingit agreement unestablished, and protest shows opposition.
+Answer: Russia sold its claim to Alaska to the United States in 1867.
 
-Look for: Russia sold its claim to United States in 1867; Tlingit agreement unestablished, and protest shows opposition. Record each named component separately; content help is separate from reading support.
+Look for: Says Russia's claim passed to the United States by purchase.
 
-Examples, meeting then not meeting: Russia sold its claim to United States in 1867; Tlingit agreement unestablished, and protest shows opposition. | Paying Russia proves Tlingit consent.
+Examples, meeting then not meeting: Russia sold its claim, so the United States claimed Alaska. | Buying the claim made Alaska a state right away.
+
+### s05-X95-2
+
+Explain what these captions establish about Tlingit consent.
+
+Answer: A sale between outside governments does not establish that Tlingit people agreed. Their protest supports opposition.
+
+Look for: Says the sale does not show agreement, and uses the protest as support for opposition.
+
+Examples, meeting then not meeting: The sale does not show they agreed. They protested, so they opposed it. | Paying Russia proves Tlingit consent.
 
 ### s05-P95-1
 
@@ -96,23 +106,13 @@ Return all paper on day 97.
 
 ### s05-X96-1
 
-Place the overthrow and annexation on this timeline.
+Explain why ending Spanish control did not itself make Cuba a United States state.
 
-Answer: Overthrow at 1893; annexation at 1898, at equal-year intervals.
+Answer: Giving up a claim and admitting a state are different changes. The record says Congress rejected annexing Cuba, and it shows no admission as a state.
 
-Look for: Overthrow at 1893; annexation at 1898, at equal-year intervals. Record each named component separately; content help is separate from reading support.
+Look for: Separates the end of Spain's claim from admission as a state, using the record.
 
-Examples, meeting then not meeting: Overthrow at 1893; annexation at 1898, at equal-year intervals. | Both were one event in 1893.
-
-### s05-X96-2
-
-Explain whether either event made Hawaii a state.
-
-Answer: Neither event was state admission; statehood came later.
-
-Look for: Neither event was state admission; statehood came later. Record each named component separately; content help is separate from reading support.
-
-Examples, meeting then not meeting: Neither event was state admission; statehood came later. | Annexation immediately made Hawaii a state.
+Examples, meeting then not meeting: Spain gave up Cuba, but that did not admit it as a state. Congress even rejected annexing it. | When one country's control ends, the land automatically becomes a United States state.
 
 ### s05-P96-1
 
@@ -143,6 +143,26 @@ Answer: Overthrow removes a government from power; annexation adds land to claim
 Look for three correctly matched meanings. Accept equivalent wording.
 
 Examples, meeting then not meeting: Overthrow removes a government from power; annexation adds land to claimed control; admission joins as a state. | Admission and annexation both mean statehood.
+
+### s05-P96-4
+
+Match each Hawaii event to its year.
+
+Answer: Overthrow, 1893; annexation, 1898.
+
+Look for: both events matched to their own years. Accept equivalent wording.
+
+Examples, meeting then not meeting: Overthrow, 1893; annexation, 1898. | Both were one event in 1893.
+
+### s05-P96-5
+
+Tell whether annexation made Hawaii a state.
+
+Answer: No. Annexation added Hawaii to claimed control. It was not admission as a state.
+
+Look for: no, with annexation and admission kept apart. Accept equivalent wording.
+
+Examples, meeting then not meeting: No, annexation is not admission. | Yes, annexation made Hawaii a state right away.
 
 ### s05-F96-1
 

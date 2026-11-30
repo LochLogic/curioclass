@@ -36,6 +36,6 @@ Source MAGELLAN: International Centre for Documentary Heritage, The first voyage
 
 G: Reserved selection s04-G78. Source NAHUA: Instituto de Docencia e Investigación Etnológica de Zacatecas, Equipo, undated. [Reference](https://www.idiezmacehualli.org/page5.html). Original factual summary; no source image or modern wording reproduced.
 
-E is an original factual summary retaining the documented authority clue. Accept a ruler and reporting conquest. Do not require a support request, which this selection does not establish. G documents one Nahua research assistant, never all Native communities. No answer may infer consent from E. The expedition continued under Elcano after Magellan died in 1521. The unit plan's common royal-funding claim is omitted.
+E is an original factual summary retaining the documented authority clue. Accept a ruler, and reporting or defending conquest. Do not require or credit a support request; this selection has none. G documents one Nahua research assistant, never all Native communities. No answer may infer consent from E. The expedition continued under Elcano after Magellan died in 1521. The unit plan's common royal-funding claim is omitted.
 
 Scoring uses teacher-key.md and u04-1/record.md, with the single shared scale. Allow about six minutes per child after class, three hours for thirty children; this estimate is untested. Q1/Q2 now receives ten minutes; Q6 receives eight. Timing remains untested. Neutral reading may begin during Read and settle, never answers.

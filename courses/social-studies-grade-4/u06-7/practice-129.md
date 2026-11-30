@@ -9,7 +9,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
-Organize your answer using two different teaching-source makers.
+Write a supported caption and a rival explanation. Note what favors or limits each.
 
 ________________________________________________
 

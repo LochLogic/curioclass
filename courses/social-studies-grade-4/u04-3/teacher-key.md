@@ -14,35 +14,51 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
 ## s04-X68-1
 
-Answer: Maize added a food crop elsewhere; introduced smallpox caused severe Native losses.
+Answer: It added a food crop there.
 
-Look for: Distinct crop and disease effects, without equal-benefit or single-cause claims.
+Look for: Links maize to an added food crop, without an equal-benefit claim.
 
-Samples: Maize added a food crop elsewhere; introduced smallpox caused severe Native losses. | Everyone gained equally.
+Samples: People in other places gained another food crop. | All groups gained equally.
+
+## s04-X68-2
+
+Answer: It caused severe illness and Native losses. It does not explain every loss.
+
+Look for: Links smallpox to severe illness or Native losses, without a single-cause claim.
+
+Samples: Smallpox made many Native people very ill, and many died. | Disease caused every loss.
 
 ## s04-X69-1
 
-Answer: Coast through Tlaxcala toward Tenochtitlan.
+Answer: Tlaxcala to Cholula, then to Tenochtitlan.
 
-Look for: Connects labeled coastal and inland stops in order.
+Look for: Draws the two parts in order: Tlaxcala to Cholula, then Cholula to Tenochtitlan.
 
-Samples: Coast through Tlaxcala toward Tenochtitlan. | Cortés alone did everything on this route.
+Samples: The line goes from Tlaxcala to Cholula, then to Tenochtitlan. | The line goes straight from Tlaxcala to Tenochtitlan and misses Cholula.
 
 ## s04-X69-2
 
-Answer: Spanish forces and allied Tlaxcalteca forces fought Mexica defenders.
+Answer: Xicoténcatl II opposed the alliance, while other leaders supported it. This shows different positions within the confederacy.
 
-Look for: Names allies and defenders; other Native allies may be acknowledged.
+Look for: Uses both the named opposition and other leaders' support to show different positions.
 
-Samples: Spanish forces and allied Tlaxcalteca forces fought Mexica defenders. | Cortés fought alone.
+Samples: Xicoténcatl II was against it, but other leaders were for it. They did not all agree. | Every Native community had one position.
 
 ## s04-X70-1
 
-Answer: Taíno artists maintain artistic traditions; Eduardo de la Cruz writes books in Nahuatl.
+Answer: Taíno artists maintain artistic traditions.
 
-Look for: Links each secular activity to its community and card.
+Look for: Links a present artistic activity to the Taíno card.
 
-Samples: Taíno artists maintain artistic traditions; Eduardo de la Cruz writes books in Nahuatl. | Both peoples vanished.
+Samples: Artists keep their artistic traditions going. | The people vanished.
+
+## s04-X70-2
+
+Answer: Writing books in Nahuatl.
+
+Look for: Links writing Nahuatl books to Eduardo de la Cruz's card.
+
+Samples: He writes books in Nahuatl. | Nahua people vanished.
 
 ## s04-P68-1
 
@@ -86,11 +102,11 @@ Samples: Mexica defenders. | All Native communities took one side.
 
 ## s04-P69-3
 
-Answer: Communities made different decisions, including alliance and defense.
+Answer: Mexica defenders; resisted.
 
-Look for: Recognizes distinct Native agency.
+Look for: Names both the actor and its recorded action, without a claim about every community.
 
-Samples: Communities made different decisions, including alliance and defense. | All Native communities agreed.
+Samples: Mexica defenders resisted. | Every Native community resisted.
 
 ## s04-P70-1
 

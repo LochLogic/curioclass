@@ -6,17 +6,13 @@ version: draft, not yet taught
 credit: All ours.
 exit: half
 ---
-# Day 90: Two Cause Statements
+# Day 90: Two Accounts and an Order
 
 Use the separate source card.
 
-1. Explain what the locator settles about the fighting's location.
+1. Which account does this order strengthen? Explain the support and its limit.
 
 ________________________________________________
-
-________________________________________________
-
-2. Name one question about the war's causes this record leaves open.
 
 ________________________________________________
 

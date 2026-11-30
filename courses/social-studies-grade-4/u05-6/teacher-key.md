@@ -15,30 +15,42 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 
 ## s05-X98-1
 
-Give one likely cause and one effect from this caption.
+Complete the Virgin Islands location and date record using the supplied source.
 
-Answer: Seeking Caribbean power likely motivated expansion; United States authority replaced Spanish authority over Puerto Rico.
+Answer: Location: the shaded Virgin Islands, which are United States islands today, in the Caribbean Sea. Date: 1917, at the seventeenth year mark after 1900.
 
-Look for: Seeking Caribbean power likely motivated expansion; United States authority replaced Spanish authority over Puerto Rico. Record each named component separately; content help is separate from reading support.
+Look for: Location: circles the shaded islands, not the unshaded British islands, and names the Caribbean Sea. Date: marks 1917 at the seventeenth mark after 1900. Record location and date separately.
 
-Samples: Seeking Caribbean power likely motivated expansion; United States authority replaced Spanish authority over Puerto Rico. | The date alone proves why it happened.
+Samples: Shaded Virgin Islands circled, Caribbean Sea, and a mark at the seventeenth year. | The islands are in the Pacific Ocean.
 
-Wrong, error H: The date alone proves why it happened. One predicted content diagnosis; equivalent supported wording accepted.
-Wrong, error A: Puerto Rico immediately became a state. Separate predicted content error; no compound diagnosis.
+Wrong, error E: The islands are in the Pacific Ocean. One predicted content diagnosis; equivalent supported wording accepted.
+Another wrong answer: 1917 is marked halfway along the line. Use equal gaps for equal years.
 
 
 ## s05-X99-1
 
-Explain a likely cause of more deliveries and two effects of this change.
+Explain a likely cause of the increased deliveries using the records.
 
-Answer: Bridge access made trips easier; deliveries increased; residents lost fields to the road.
+Answer: The bridge made trips easier, so more deliveries could be made. The date alone is not enough.
 
-Look for: Bridge access made trips easier; deliveries increased; residents lost fields to the road. Record each named component separately; content help is separate from reading support.
+Look for: Links easier travel on the bridge to more deliveries. A date alone does not count.
 
-Samples: Bridge access made trips easier; deliveries increased; residents lost fields to the road. | Everyone gained equally.
+Samples: The bridge made crossing easier, so more deliveries could be made. | The date alone proves the cause.
+
+Wrong, error H: The date alone proves the cause. One predicted content diagnosis; equivalent supported wording accepted.
+Wrong, error O: Later deliveries caused the earlier bridge. Separate predicted content error; no compound diagnosis.
+
+## s05-X99-2
+
+Compare the outcomes for delivery businesses and residents whose fields became road.
+
+Answer: Delivery businesses gained easier access and more deliveries. Those residents lost their fields.
+
+Look for: Gives the businesses' gain and those residents' loss.
+
+Samples: The businesses gained deliveries, but those residents lost their fields. | Everyone gained equally.
 
 Wrong, error R: Everyone gained equally. One predicted content diagnosis; equivalent supported wording accepted.
-Wrong, error O: Later deliveries caused the earlier bridge. Separate predicted content error; no compound diagnosis.
 
 
 ## s05-X100-1
@@ -72,7 +84,7 @@ Wrong, error I: All movement was a job choice. Separate predicted content error;
 
 ## s05-E1-1
 
-Explain the road's role in settlement or trade.
+Explain how B's road supports settlement or trade.
 
 Answer: Wagons can cross inland mountain routes to settlements and markets.
 
@@ -85,7 +97,7 @@ Wrong, error C: Transport itself created territory. One predicted content diagno
 
 ## s05-E1-2
 
-Explain the canal's role in settlement or trade.
+Explain how B's canal supports settlement or trade.
 
 Answer: Water links inland farm goods to a river and ocean port.
 
@@ -98,7 +110,7 @@ Wrong, error C: The canal bought the land. One predicted content diagnosis; equi
 
 ## s05-E1-3
 
-Explain the railway's role in settlement or trade.
+Explain how B's railway supports settlement or trade.
 
 Answer: Passengers and freight move between distant settlements and markets.
 
@@ -111,7 +123,7 @@ Wrong, error C: Rails themselves added territory. One predicted content diagnosi
 
 ## s05-E2-1
 
-Complete A's Louisiana row.
+Complete A's location, year and method row for Louisiana.
 
 Answer: Inland between Mississippi and Rocky Mountains; 1803 purchase of France's claim.
 
@@ -124,7 +136,7 @@ Wrong, error A: It immediately became a state. One predicted content diagnosis; 
 
 ## s05-E2-2
 
-Complete A's Oregon row.
+Complete A's location, year and method row for Oregon.
 
 Answer: Pacific Northwest; 1846 boundary agreement with Britain.
 
@@ -137,7 +149,7 @@ Wrong, error T: It was purchased from Britain. One predicted content diagnosis; 
 
 ## s05-E2-3
 
-Complete A's Alaska row.
+Complete A's location, year and method row for Alaska.
 
 Answer: Northwest inset; 1867 purchase from Russia.
 
@@ -150,7 +162,7 @@ Wrong, error A: It immediately became a state. One predicted content diagnosis; 
 
 ## s05-E2-4
 
-Complete A's Puerto Rico row.
+Complete A's location, year and method row for Puerto Rico.
 
 Answer: Caribbean inset; 1898 war with Spain ended in treaty cession; territory, not state.
 
@@ -163,7 +175,7 @@ Wrong, error T: It was purchased from Russia. One predicted content diagnosis; e
 
 ## s05-E2-5
 
-Explain how your acquisition methods differ.
+Explain how the acquisition methods in your grid differ.
 
 Answer: Louisiana/Alaska purchases differ from Oregon boundary agreement and Puerto Rico war/treaty cession.
 
@@ -178,7 +190,7 @@ Wrong, error L: The land was empty. Separate predicted content error; no compoun
 
 ## s05-E3-1
 
-Compare Whitman's purpose with the Hauns' purpose.
+Compare Whitman's purpose with the Hauns' purpose in C.
 
 Answer: Whitman sought missionary work; Catherine Haun and her husband sought gold to repay debts and return.
 
@@ -191,7 +203,7 @@ Wrong, error D: All women wanted homes; all men wanted gold. One predicted conte
 
 ## s05-E3-2
 
-Give one wagon-train life detail.
+Give one wagon-train life detail from C.
 
 Answer: Whitman described resting at noon in heat without a house for shelter.
 
@@ -204,7 +216,7 @@ Wrong, error x: Their traveling camp already had permanent houses. One predicted
 
 ## s05-E3-3
 
-Give one settlement-life detail.
+Give one settlement-life detail from C.
 
 Answer: The Whitmans built a mission after arrival.
 
@@ -217,7 +229,7 @@ Wrong, error x: They were still only traveling. One predicted content diagnosis;
 
 ## s05-E4-1
 
-Name F's three immigrant groups.
+Name the three immigrant groups in F.
 
 Answer: Irish, German and Chinese immigrants.
 
@@ -230,7 +242,7 @@ Wrong, error x: All named people were one group. One predicted content diagnosis
 
 ## s05-E4-2
 
-Contrast their departures with forced transport and enslavement.
+Contrast their departures with forced transport and enslavement in F.
 
 Answer: Their decisions under pressure differed from captivity, forced transport and enslavement without free choice.
 
@@ -243,7 +255,7 @@ Wrong, error I: Enslavement was chosen employment. Cold check: Required: contras
 
 ## s05-E5-1
 
-Explain how slavery's spread west deepened division.
+Explain how slavery's spread west deepened division in E.
 
 Answer: Disagreement over permitting slavery in western territories deepened political division.
 
@@ -256,7 +268,7 @@ Wrong, error J: The division was unrelated to slavery. One predicted content dia
 
 ## s05-E5-2
 
-Connect this division to the Civil War, including its years.
+Explain how this division contributed to the Civil War, including its years.
 
 Answer: Conflict over slavery contributed to secession and war, 1861 to 1865.
 
@@ -269,7 +281,7 @@ Wrong, error O: War caused the earlier dispute. One predicted content diagnosis;
 
 ## s05-E6-1
 
-Locate Texas, Arizona and New Mexico.
+Locate Texas, Arizona and New Mexico on A's overlay.
 
 Answer: Texas east; New Mexico between Texas and Arizona; Arizona west of New Mexico.
 
@@ -308,7 +320,7 @@ Wrong, error F: All Arizona and New Mexico came in 1836. One predicted content d
 
 ## s05-E7-1
 
-Locate California, Utah and Mexico's former part of Colorado.
+Locate California, Utah and Mexico's former part of Colorado on A.
 
 Answer: California coast; Utah east of Nevada; only former Mexican portion of Colorado.
 
@@ -375,7 +387,7 @@ Wrong, error R: Everyone benefited equally. Separate predicted content error; no
 
 ## s05-E9-2
 
-Evidence: see Q9.
+Evidence: scored from your Q9 response. Write nothing here.
 
 Answer: Relevant and accurate details from the named records support the claim.
 
@@ -388,7 +400,7 @@ Wrong, error Q: Two titles without supporting details. Cold check: Judge the evi
 
 ## s05-E9-3
 
-Organization: see Q9.
+Organization: scored from your Q9 response. Write nothing here.
 
 Answer: The single response organizes an argument distinguishing gain and loss.
 
@@ -401,7 +413,7 @@ Wrong, error K: There are dates but no connected gain-and-loss argument. Cold ch
 
 ## s05-E9-4
 
-Source support: see Q9.
+Multiple-source support: scored from your Q9 response. Write nothing here.
 
 Answer: Two independently made records are named, with an explanation of how each supports the argument.
 
@@ -544,15 +556,15 @@ Wrong, error I: Forced transport means choosing a job. Cold check: Match the two
 
 ## s05-P103-access
 
-Explain how the path could help move fabric rolls.
+Explain how the path could help move pottery.
 
-Answer: A level path joins weaving sheds to a landing, easing carrying rolls.
+Answer: The path joins the pottery sheds to the landing, so moving pottery is easier.
 
-Uses assigned new record accurately; only this component is judged.
+Look for: Links the path to easier movement.
 
-Samples: A level path joins weaving sheds to a landing, easing carrying rolls. | Every record proves agreement.
+Samples: Workers can carry pottery along the path to the boats more easily. | The path gives the town more territory.
 
-Wrong, error C: Every record proves agreement. One predicted content diagnosis; equivalent supported wording accepted.
+Wrong, error C: The path gives the town more territory. One predicted content diagnosis; equivalent supported wording accepted.
 
 
 ## s05-P103-sources
@@ -593,6 +605,30 @@ Samples: The 2026 roster shows a public reading room still operates. | Every rec
 
 Wrong, error M: Every record proves agreement. One predicted content diagnosis; equivalent supported wording accepted.
 
+## s05-P103-force
+
+Explain why calling this chosen employment misleads.
+
+Answer: The person was forced to work and could not leave. Someone choosing a job can say no or leave.
+
+Look for: Uses force and not being able to leave to separate this from choosing a job.
+
+Samples: The guard forced the person and would not let them leave, so it was not a choice. | It was a job the person chose.
+
+Wrong, error I: It was a job the person chose. One predicted content diagnosis; equivalent supported wording accepted.
+
+## s05-P103-division
+
+Explain how opening more land to slavery could deepen political division.
+
+Answer: Enslavement could spread to more places. That made the conflict over its spread worse.
+
+Look for: Links the wider area where slavery was allowed to stronger conflict over its spread.
+
+Samples: Slavery could spread to more land, so people who disagreed about it fought over that more. | Slavery had nothing to do with the conflict.
+
+Wrong, error J: Slavery had nothing to do with the conflict. One predicted content diagnosis; equivalent supported wording accepted.
+
 
 ## s05-F98-1
 
@@ -622,54 +658,54 @@ Wrong, error M: The club no longer exists. Cold answer check: Members meet weekl
 
 ## s05-F99-1
 
-Made-up record: A country buys an island. No statehood law appears. Underline acquisition evidence.
+Made-up key: Pine Island is in East Bay. A mark is in West Bay. Name the right bay.
 
-Answer: The country buys the island; no admission evidence appears.
+Answer: East Bay, as the key says.
 
-Look for: The country buys the island; no admission evidence appears. Accept equivalent supported wording.
+Look for: East Bay, as the key says. Accept equivalent wording or marking.
 
-Samples: The country buys the island; no admission evidence appears. | Buying an island makes it a state.
+Samples: East Bay. | West Bay.
 
-Wrong, error A: Buying an island makes it a state. Cold answer check: The country buys the island; no admission evidence appears.
+Wrong, error E: West Bay. Check the key before placing a mark.
 
 
 ## s05-F99-2
 
-Made-up record: A book cart breaks. Books remain in storage. Underline the cause clue.
+Made-up garden opened in 2003. Mark its year on the line.
 
-Answer: The broken cart prevents moving the books.
+Answer: The third mark after 2000.
 
-Look for: The broken cart prevents moving the books. Accept equivalent supported wording.
+Look for: The third mark after 2000. Accept equivalent wording or marking.
 
-Samples: The broken cart prevents moving the books. | The date caused the delay.
+Samples: The third mark after 2000. | Halfway along the line.
 
-Wrong, error H: The date caused the delay. Cold answer check: The broken cart prevents moving the books.
+Another wrong answer: Halfway along the line. Use equal gaps for equal years.
 
 
 ## s05-F99-3
 
-Made-up record: A country receives an island gift. No statehood law appears. Identify its status limit.
+Made-up key: Fern Town is north of Blue Lake. A mark is south. Name the right side.
 
-Answer: The gift shows acquisition, but does not establish admission as a state.
+Answer: North, as the key says.
 
-Look for: The gift shows acquisition, but does not establish admission as a state. Accept equivalent supported wording.
+Look for: North, as the key says. Accept equivalent wording or marking.
 
-Samples: The gift shows acquisition, but does not establish admission as a state. | It became a state automatically.
+Samples: North of the lake. | South of the lake.
 
-Wrong, error A: It became a state automatically. Cold answer check: The gift shows acquisition, but does not establish admission as a state.
+Wrong, error E: South of the lake. Check the key before placing a mark.
 
 
 ## s05-F99-4
 
-Made-up record: A locked cupboard holds the paints. Identify the barrier to using them.
+Made-up shop opened in 1958. Mark its year on the line.
 
-Answer: The locked cupboard prevents access to the paints.
+Answer: The eighth mark after 1950.
 
-Look for: The locked cupboard prevents access to the paints. Accept equivalent supported wording.
+Look for: The eighth mark after 1950. Accept equivalent wording or marking.
 
-Samples: The locked cupboard prevents access to the paints. | A later painting caused the lock.
+Samples: The eighth mark after 1950. | Halfway along the line.
 
-Wrong, error H: A later painting caused the lock. Cold answer check: The locked cupboard prevents access to the paints.
+Another wrong answer: Halfway along the line. Use equal gaps for equal years.
 
 
 ## s05-F100-1

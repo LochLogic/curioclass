@@ -75,25 +75,15 @@ ____________________________
 
 ____________________________
 
-**F4q** Ask a Northeast land-and-work question.
+**F4 organizer.** You may answer with writing or a labeled diagram.
 
-____________________________
-
-**F4g** Explain adaptation, city growth, industry and trade using R and S.
-
-____________________________
-
-**F4c** Give a qualified answer to our unit question.
-
-____________________________
-
-**F4s** Explain how each maker's detail supports your claim.
-
-____________________________
-
-**F4i** Explain another person's need for your answer.
-
-____________________________
+<table class="response"><colgroup><col style="width:45%"><col style="width:55%"></colgroup><tbody>
+<tr><td style="height:auto"><b>F4q</b> Write a question about how this place shaped work or settlement.</td><td style="height:auto">______________________</td></tr>
+<tr><td style="height:auto"><b>F4g</b> Use R and S to explain the adaptation and its settlement and trade links.</td><td style="height:auto">______________________<br>______________________<br>______________________</td></tr>
+<tr><td style="height:auto"><b>F4c</b> Give a qualified answer to our unit question.</td><td style="height:auto">______________________<br>______________________</td></tr>
+<tr><td style="height:auto"><b>F4s</b> Explain how each source detail supports your answer.</td><td style="height:auto">______________________<br>______________________</td></tr>
+<tr><td style="height:auto"><b>F4i</b> Explain why another person needs this answer.</td><td style="height:auto">______________________</td></tr>
+</tbody></table>
 
 **F5w** Complete Ana's reason, sale and purchase row.
 
@@ -107,7 +97,7 @@ ____________________________
 
 ____________________________
 
-**F6b** Explain the Archives card's civic use.
+**F6b** Explain how this archived record could help answer the question.
 
 ____________________________
 

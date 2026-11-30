@@ -11,7 +11,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 ## What this section does
 
 Days 158 to 160, forty minutes each. The section plan supplies each part and its minutes.
-An argument needs a claim, distinct sources and reasoning linking each detail. Day 158 uses separate annotations and a claim banner. The unseen check requires an integrated paragraph. Day 160 retries one priority component; every other gap remains visible.
+An argument needs a claim, distinct sources and reasoning linking each detail. Day 158 checks supplied claims against separate sources; the exit asks for a claim, then its explained support. The unseen check requires an integrated paragraph. Day 160 retries one priority component; every other gap remains visible.
 
 ## Before class
 

@@ -18,9 +18,9 @@ Key: Supreme Court: justices/judicial. Capitol: Congress/legislative. White Hous
 
 Look for: Supreme Court: justices/judicial. Capitol: Congress/legislative. White House: president/executive.
 
-Samples: Supreme Court: justices/judicial. Capitol: Congress/legislative. White House: president/executive. | Congress is the judicial branch.
+Samples: Supreme Court: justices/judicial. Capitol: Congress/legislative. White House: president/executive. | A governor works at the White House.
 
-- Error I: Congress is the judicial branch.
+- Error I: A governor works at the White House.
 
 ## s06-X126b
 
@@ -102,9 +102,9 @@ Key: Accept remembering George Washington or learning about him from a structure
 
 Look for: Accept remembering George Washington or learning about him from a structure made to honor him. No praise or agreement is required.
 
-Samples: People can remember George Washington there. | The monument has no public use.
+Samples: People can remember George Washington there. | This caption cannot help answer any historical question.
 
-- Error x: The monument has no public use.
+- Error W: This caption cannot help answer any historical question.
 
 ## s06-X127b
 

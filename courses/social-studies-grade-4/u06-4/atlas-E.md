@@ -19,6 +19,4 @@ Use the source layers to make one new map. Include title, north, key and matchin
 
 ![Blank response](atlas-E-response.svg)
 
-Teacher criterion cue: __________________
-
 Revision date: __________________

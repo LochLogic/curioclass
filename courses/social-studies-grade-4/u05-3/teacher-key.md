@@ -36,63 +36,51 @@ Sources: s05-ATLAS s05-GAD.
 
 ## s05-X88-1
 
-Explain the Texas changes between these dates, including one stated independence motive.
+Explain why proclaiming this republic did not mean joining the United States.
 
-Answer: Texas declared separation from Mexico in 1836; joined United States in 1845; preserving slavery was one motive.
+Answer: The republic changed the government within Hawaii. Annexation means another country adds land to its claimed control. The card says annexation had not happened.
 
-Look for: Texas declared separation from Mexico in 1836; joined United States in 1845; preserving slavery was one motive. Record each named component separately; content help is separate from reading support.
+Look for: Separates a change of government within Hawaii from annexation, using the card's order. Makes no claim about residents' consent.
 
-Examples, meeting then not meeting: Texas declared separation from Mexico in 1836; joined United States in 1845; preserving slavery was one motive. | Independence and annexation both happened in 1836.
+Examples, meeting then not meeting: The government inside Hawaii changed, but the United States had not annexed it yet. | A new republic is automatically a United States state.
 
-Sources: s05-MEX.
+Sources: s05-HAWAII.
 
 ## s05-X89-1
 
-Compare the accounts using their maker and date labels.
+Compare what the two accounts claim about the disputed land.
 
-Answer: Polk was a contemporary president addressing Congress in 1846; Gutiérrez is a later historian, not eyewitness.
+Answer: Polk treats the land as United States land that Mexico invaded. Gutiérrez says both countries claimed it, and connects the war to United States expansion.
 
-Look for: Polk was a contemporary president addressing Congress in 1846; Gutiérrez is a later historian, not eyewitness. Record each named component separately; content help is separate from reading support.
+Look for: Compares both accounts' claims about the land. Maker and date labels alone do not count.
 
-Examples, meeting then not meeting: Polk was a contemporary president addressing Congress in 1846; Gutiérrez is a later historian, not eyewitness. | Both are eyewitness accounts from 1846.
+Examples, meeting then not meeting: Polk says it was United States land. Gutiérrez says both countries claimed it. | Both say United States ownership was uncontested.
 
-Sources: s05-MEX s05-POLK.
+Sources: s05-POLK s05-MEX.
 
 ## s05-X89-2
 
-Explain one agreement and one claim needing a boundary map.
+Name one claim that a boundary map could help test.
 
-Answer: Both describe fighting; the exclusive United States soil assertion needs testing against disputed boundaries.
+Answer: The claim that the land belonged only to the United States, tested against the disputed boundaries.
 
-Look for: Both describe fighting; the exclusive United States soil assertion needs testing against disputed boundaries. Record each named component separately; content help is separate from reading support.
+Look for: Names the claim of sole United States ownership, or Polk's matching claim that Mexico invaded United States land.
 
-Examples, meeting then not meeting: Both describe fighting; the exclusive United States soil assertion needs testing against disputed boundaries. | Both accounts prove all their claims equally.
+Examples, meeting then not meeting: Polk's claim that the land belonged to the United States. | Both accounts prove all their claims equally.
 
-Sources: s05-MEX s05-POLK.
+Sources: s05-POLK s05-MEX.
 
 ## s05-X90-1
 
-Explain what the locator settles about the fighting's location.
+Which account does this order strengthen? Explain the support and its limit.
 
-Answer: The clash lies between Nueces and Rio Grande, within overlapping national claims.
+Answer: Gutiérrez's account of preparing for control. Seizing the ports was planned in advance. The order depended on Mexico declaring war, so it does not alone prove who caused all the fighting.
 
-Look for: The clash lies between Nueces and Rio Grande, within overlapping national claims. Record each named component separately; content help is separate from reading support.
+Look for: Chooses the preparation account, uses the advance plan as support, and gives the condition as the limit. One linked judgment.
 
-Examples, meeting then not meeting: The clash lies between Nueces and Rio Grande, within overlapping national claims. | Polk saying so settles ownership.
+Examples, meeting then not meeting: It supports Gutiérrez, because taking the ports was planned early. But it said if Mexico declared war, so it cannot show who caused everything. | The order proves every motive and who was solely responsible.
 
-Sources: s05-MEX s05-POLK.
-
-## s05-X90-2
-
-Name one question about the war's causes this record leaves open.
-
-Answer: A question about motives or sole responsibility which location evidence alone cannot establish.
-
-Look for: A question about motives or sole responsibility which location evidence alone cannot establish. Record each named component separately; content help is separate from reading support.
-
-Examples, meeting then not meeting: Why did leaders send troops into disputed territory? | The later payment proves a freely chosen sale.
-
-Sources: s05-MEX s05-TREATY.
+Sources: s05-POLK s05-MEX.
 
 ## s05-P87-1
 

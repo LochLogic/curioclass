@@ -7,10 +7,6 @@ credit: All ours.
 ---
 # Day 96 source card
 
-Overthrow, 1893. Annexation, 1898.
+Cuba Record: In 1898, Spain gave up its claim to Cuba. Congress had rejected annexing Cuba.
 
-Queen Liliuokalani’s December 19, 1898 letter protested United States ownership claims.
-
-![Fresh timeline](exit96-line.svg)
-
-Original source arrangement. Map shapes: United States Geological Survey, public domain.
+Our summary of the Office of the Historian's public history.

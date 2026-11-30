@@ -1,1 +1,9 @@
 old_id,new_id,date,reason
+item:social-studies-grade-4:s01-P1-E,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: the task was removed; no item replaces it"
+item:social-studies-grade-4:s04-X65-2,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: the second ask was removed; the day 65 shows part uses the existing end item s04-P65-8"
+item:social-studies-grade-4:s04-E5b,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: split into s04-E5b-audience and s04-E5b-purpose"
+item:social-studies-grade-4:s05-X90-2,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: the second ask was removed; no item replaces it"
+item:social-studies-grade-4:s05-X96-2,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: the second ask was removed; parts of its task are practice items s05-P96-4 and s05-P96-5"
+item:social-studies-grade-4:s07-X137,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: split into s07-X137a and s07-X137b"
+item:social-studies-grade-4:s07-X158,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: split into s07-X158a and s07-X158b"
+item:social-studies-grade-4:s07-A2,,2026-11-30,"Social studies grade 4 data fix, 2026-11-30: split into s07-A2a and s07-A2b"

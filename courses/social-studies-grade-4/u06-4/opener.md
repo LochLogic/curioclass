@@ -14,7 +14,7 @@ Print each day's cards, practice sheet and held exit stimulus. Print the half-sl
 
 ## Ideas
 
-The five records made on 119 are practice originals. Write one criterion cue per record after class. Children revise unaided on 120 before scoring. M4 is a separate unseen construction; M5c reads a new combined map. Preserve originals, cues and revisions. A first encounter is not retroactively scored as mastered. The detailed marking takes place after class.
+The five records made on 119 are practice originals. After class, mark all five on one checklist per child and circle one priority cue. Children revise unaided on 120 before scoring. M4 is a separate unseen construction; M5c reads a new combined map. Preserve originals, cues and revisions. A first encounter is not retroactively scored as mastered. The detailed marking takes place after class.
 
 ## Words and continuity
 

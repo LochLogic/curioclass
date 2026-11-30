@@ -11,9 +11,7 @@ Name: __________________
 
 Match each building to its national worker and branch.
 
-________________________________________________
-
-________________________________________________
+Write in the source sheet's table.
 
 Explain why the governor label stays outside.
 

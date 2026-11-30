@@ -12,9 +12,9 @@ Name: ____________________
 
 ## Card 1
 
-Route tiles: France; Gulf of St. Lawrence; St. Lawrence River; Hochelaga.
+Route tiles: Gulf of St. Lawrence; France; Newfoundland.
 
-Order these four route tiles.
+Order these three outer-route labels.
 
 ________________________________________________________________
 

@@ -40,4 +40,4 @@ No devices: share teaching print and give each child a response page. No printer
 
 Children retain logs and practice in folders. Teacher holds reserved envelopes and the private record. Handbacks.csv names the receiving day and protected part. Shared print need not be recopied each day. Assessment evidence returns on day 59; retry feedback returns on day 60. Unresolved components remain named in the folder.
 
-Print the original labeled teaching-earthwork.svg outline for teaching. Keep photograph checks separate. Check bars at actual size; measure paper, never a projected image.
+Print the original labeled teaching-earthwork.svg outline for teaching. Keep photograph checks separate. Check practice bars at actual size; measure paper, never a projected image.

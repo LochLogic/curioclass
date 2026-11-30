@@ -19,6 +19,8 @@ Continuity: a dated public garden schedule lists current meetings.
 
 Private written move: name the missing evidence in your assigned record.
 
+Error I: in Source F, mark one word or phrase about force and one about choice. Error J: in Source E, mark one place and one group or action.
+
 Evidence: ________________________________________
 
 Limit: ___________________________________________

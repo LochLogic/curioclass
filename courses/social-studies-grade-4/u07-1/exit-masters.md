@@ -8,9 +8,17 @@ credit: Original Curio Class text; factual credits in sources.csv.
 ---
 # Paper exits
 
-## Day 137: s07-X137
+## Day 137: s07-X137a
 
-Made up: A planner wants a center people can reach after flooding. Why might our unit question matter to this planner?
+Record: Write one researchable supporting question that would help this planner.
+
+________________________________________________
+
+________________________________________________
+
+## Day 137: s07-X137b
+
+Explain why answering your question matters to this planner.
 
 ________________________________________________
 
