@@ -92,12 +92,18 @@ time: a grade's section plans, then its days, then a retool, then the next grade
   probe).
 - **Check:** plan structure, one-ask items, shape notes and cold check words; every review note matched to the
   ledger stage, with anything still planned marked "planned only"; a fresh read of the grade's plans; a fresh key
-  read per unit that solves every item cold and checks facts against sources. A source page an agent could not open
+  read per unit that solves every check item cold and checks facts against sources. Exit box items count as check
+  items. The read is made and recorded with scripts/keyread.py. Its recorded result is the status: a report file
+  alone is never a pass. A source page an agent could not open
   (a 403 or bot wall) is kept as "browser check", and the lead opens every such page in Claude in Chrome at the
   grade's close (standing rule, 2026-11-22).
-- **Fix:** one fix job after the plan read. The key reader fixes keys and splits two-part questions itself.
+- **Fix:** one fix job after the plan read. It corrects the unit plans as well as the section plans. After a key read
+  that does not pass, the lead reviews the report and one fix job corrects every place the item appears. Then a
+  different fresh reader solves each changed item again. This repeats until the unit passes.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
-- **Gate:** plan read and key reads clean.
+- **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
+  unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
+  2026-11-30 rest on their older reports. A failure in a gate's baseline is known, not fixed.
 - **Runner:** for math and ELA this stage runs unattended in [pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md)
   (scripts/section_run.py), one lane per subject; paused 2026-11-27 (HANDOFF).
 

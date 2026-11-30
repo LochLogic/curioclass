@@ -2286,3 +2286,36 @@ Standing change to how every funding and outreach piece reads: the impact hits h
   bit interesting and has some self led options. it also has a great framework for where they got funding and how
   they developed partners. we could probably take notes on all that. please save that and deeper looking as a task
   for later." Saved only; no research was done.
+
+## 2026-11-30: The read repair (chat)
+
+- **The request:** Cory: "you said you noticed similar problems elsewhere. lets fix the issues in the curriculum, fix
+  the issues in the documentation, fix the issues in the process, and then fix the issues in the dashboard,". HANDOFF
+  gives the scope. Rereading the other older units needs Cory's yes, because of its cost. The lines below are lead
+  calls, not Cory's words.
+- **Status:** only a pass recorded by scripts/keyread.py counts (COURSE-RUN stage 5). Social studies grade 4 unit 1's
+  read marks were rebuilt once, after its first recorded read had marked the wrong items.
+- **Items that score earlier work:** the reader solves the work being scored in the same run, then writes what
+  finished work must show and where. The reader judges the task and its scoring, not a real student's work. If any of
+  it cannot be shown, the item is unsolved.
+- **Items that need real class data:** the lead gives made-up data in the reader's prompt, labeled "Sample for checking
+  keys only. Not class results." It never goes into a course. It checks the task, key and scoring, not class work.
+  With no made-up data, the item is unsolved.
+- **Exit box items:** they stay `practice`, and keyread.py counts them as check items (data/plans/README.md). A lead
+  call the same day to change them to `exit` was wrong and was undone, because lesson.py would have printed math grade
+  1's X11c beside X11b and given X11b's answer away.
+- **Ids:** a changed item keeps its id and gets a new version. LESSON-DAY.md rule 8 said the opposite; it now agrees
+  with data/plans/README.md.
+- **One printed form per task:** the day page is now the one form for social studies grade 4 day 15 and day 10's maps,
+  science grade 4 day 14, and math kindergarten unit 2's F3. The old science form and F3 sheet are in
+  S:\CurioClass-archive\.
+- **Science grade 4 unit 1:** X4 and A1 are both checks, so their shared numbers do not break rule 4, which compares
+  checks with teaching. X8 asks for a revised prediction and no model, because the goal asks for no model.
+- **Math:** kindergarten unit 3 keeps its documented order. Grade 2's F7 is "Listen to the third fact again. How did
+  you find it?", with fact 3 reread. E17, the day 17 check, is not evidence of adding; X17's code is still open.
+- **Social studies grade 4:** day 102 keeps its four gains, but the scope says three, so that mismatch stays open. A4c is
+  one question, its reader and why it matters, in three minutes. Day 15 is now Q1 10, Q2 13, Q3 6 and Q4 11 minutes.
+  Nobody has timed it.
+- **Goals and exits:** the lead compared all 16 logged social studies grade 4 mismatches with their current exits, and
+  all 16 are fixed in defects.csv. Days 88 and 96 are new rows and stay open, as do six over-length unit 4 keys: four
+  in social studies and two in science. Baselined failures are known, not fixed.

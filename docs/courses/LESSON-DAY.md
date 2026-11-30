@@ -255,8 +255,8 @@ the check is the evidence.
 7. **No purposeless timer, no rank, nothing leaves the room.** A timer is shown to a student only with a grounded
    purpose (a pace cue, a movement game, classroom management; BASELINE rule 30); results live on the record
    sheet and in score codes.
-8. **An item id is never reused for different numbers.** A changed item gets a new id, and the day's version goes
-   up.
+8. **A changed item keeps its id.** Raise its `version` in items.csv and the day's version. An id that has been
+   retired is never used again (data/plans/README.md, "Ids").
 
 ## Shelves and sub days
 
