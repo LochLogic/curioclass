@@ -57,4 +57,4 @@ Look for: Completes the nested chain in containment order.; Uses the place kinds
 
 No. Citizen Potawatomi Nation has its own government today within the United States.
 
-Look for: Uses the held government card and neutral nation reference.; Explains why present nationhood does not require independent-country status.
+Look for: Says no and explains that the nation governs itself within the United States.; Any understandable words count. The child need not name the card, the reference or today.
