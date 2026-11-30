@@ -69,4 +69,4 @@ Look for: Uses the key's lands pattern to find the labeled nation.; Names the Hu
 
 Sierra Madre Occidental is patch 1 in western Mexico. Mojave Desert is patch 2 farther northwest.
 
-Look for: Marks both named landforms using the index and patterns.
+Look for: Labels each named landform on its own patch, using the index and patterns. Any understandable spelling or short form counts. A name written beside its place with a line to it counts.

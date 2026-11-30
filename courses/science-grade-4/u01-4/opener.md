@@ -42,7 +42,7 @@ Source U1-energy supports the qualitative same-object comparison. Source U1-coll
 
 ## Assessment and response
 
-Print day 14's student page as the independent packet. Item 1 gets seventeen minutes; item 2a gets five and item 2b ten. Launch three, review seven, collection three: forty-five total. Before class, cover readiness.md until day 15's last ten minutes. It uses exactly s02-R1 and routes to day 18. Do not add a unit 1 readiness test.
+Print day 14's student page as the independent packet. Item 1 gets seventeen minutes; item 2 gets five and item 3 ten. Launch three, review seven, collection three: forty-five total. Before class, cover readiness.md until day 15's last ten minutes. It uses exactly s02-R1 and routes to day 18. Do not add a unit 1 readiness test.
 
 Day 15 uses four five-minute desk tasks, including changes, followed by ten minutes revising the original packet. Teacher stays with the greatest need. Use task 1 for A/B, task 2 for C/D, task 3 for E and task 4 for F/J with correct overlays. The original assessment is recorded once after revision, component by component, using the same categorical scale. Allow ninety adult minutes for written gap feedback, then sixty after revision for thirty children. No extra check.
 

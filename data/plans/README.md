@@ -27,7 +27,7 @@ reader. See where a course stands with `python -X utf8 scripts/keyread.py status
 never a pass.
 
 **Exit box items** are judged exit items stored as `check=practice`, `judged=teacher`, with a blank `path` and an exit
-id (such as s01-X11c or s01-P4-X1) or the words "Exit box" in their id, stem or steps. They stay `practice`: `lesson.py` prints an `exit` item on the half slip, where it can give away
+id (such as s01-X11c or s01-P4-X1) or the words "Exit box" in their id, stem, steps or practice column. They stay `practice`: `lesson.py` prints an `exit` item on the half slip, where it can give away
 another answer. keyread.py still counts them as check items.
 
 **Changes after a read.** A change to an item's task, key or printed page after its read closes makes it unread. So does

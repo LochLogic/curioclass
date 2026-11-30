@@ -57,7 +57,7 @@ Look for: Uses the supplied fresh key; independent of the exit symbols.
 
 Hudson Bay: broad inlet at 1. Lake Winnipeg: enclosed hatched water at 2.
 
-Look for: Both features correctly marked on the map.
+Look for: Labels each named water feature on its own place. Any understandable spelling or short form counts. A name written beside its place with a line to it counts.
 
 ## s01-X2
 

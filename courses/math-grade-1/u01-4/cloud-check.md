@@ -38,10 +38,10 @@ Invented for practice.
 
 <p style="font-size:18pt">Draw a how many more question about two kinds of creatures.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark your count to answer your more question.</p>
+<p style="font-size:18pt">Match or count to show the answer to your more question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>
 
 <p style="font-size:18pt">Draw a how many fewer question about two kinds of creatures.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark your count to answer your fewer question.</p>
+<p style="font-size:18pt">Match or count to show the answer to your fewer question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>

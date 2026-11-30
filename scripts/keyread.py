@@ -123,12 +123,12 @@ def unit_name(u):
 
 def is_check(r):
     """An exit, readiness or end item, or an Exit box item: judged on paper at the exit, but stored as practice
-    (check practice, judged teacher, no path, and an exit id or the words "Exit box" in its id, stem or steps) so
+    (check practice, judged teacher, no path, and an exit id or "Exit box" in its id, stem, steps or practice) so
     that lesson.py leaves it off the half slip."""
     return r.get('check') in CHECKS or (
         r.get('check') == 'practice' and r.get('judged') == 'teacher' and not (r.get('path') or '').strip()
         and bool(EXIT_BOX.match(r.get('item_id') or '')
-                 or BOX_WORDS.search(' '.join(r.get(k) or '' for k in ('item_id', 'stem', 'steps')))))
+                 or BOX_WORDS.search(' '.join(r.get(k) or '' for k in ('item_id', 'stem', 'steps', 'practice')))))
 
 
 def unit_items(course, unit):
@@ -705,6 +705,7 @@ def self_test():
             sys.exit('self-test: Exit box items')
         if not all(is_check(dict(box, **x)) for x in (
                 dict(item_id='s01-P4-X1'), dict(item_id='s02-G1', steps='Exit box: five pictures.'),
+                dict(item_id='s01-P2-E', practice='Exit box; independent paper'),
                 dict(item_id='s07-P1-exitbox'))):
             sys.exit('self-test: Exit box words')
         base = dict(stretch='1', unit='1.1', day='1', check='exit', figure='', path='', part='PARTLEAK', compute='1+1',

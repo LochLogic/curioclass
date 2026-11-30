@@ -66,14 +66,14 @@ Shown: 12, or 12 counted marks without a number | Not yet seen: 11 with start co
 
 ## s01-X15c
 
-Mark how many more winged than finned.
+Match or count to show how many more winged than finned.
 
 Answer: 5, or the right difference for the child's own X15a display.
 
-Student-page Exit box, revealed only at exit. If the X15a display has an error, the right difference for the child's own display also counts, shown in any accepted way. Score the display error only in X15a. Use errors B and F with the counts the child used. For the pictured slips, count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 8 when counting up or 3 after five steps back, as the answer. Do not use B when the last word is 5.
+Student-page Exit box, revealed only at exit. If the X15a display has an error, the right difference for the child's own display also counts, shown in any accepted way. Score the display error only in X15a. Use errors B and F with the counts the child used. For the pictured slips, count five unmatched winged marks, five steps up from 3 to 8, five steps back from 8 to 3, or three steps back from 8 to 5. Five unmatched marks or five marked steps show the difference without a written 5. Use B only if the child gives the stopping word, 8 when counting up or 3 after five steps back, as the answer. Do not use B when that word is the right difference for the counts the child used. A bare answer is not enough when it is the same as one of the two group counts the child used. Plain marks with no match, steps or group counts are also a bare answer. A bare 5 for the pictured slips is enough.
 
 Shown: 5 | Not yet seen: 8, larger count, error F
 
 - 8, or the child's own larger count, without step marks: error F. Larger count used as difference.
 - 8, or the child's own larger count, with step marks ending there: error B. Endpoint instead of the steps.
-- 3 given as the answer after five steps back from 8, or the child's own stopping word after steps back: error B. Stopping word instead of the steps.
+- 3 given as the answer after five steps back from 8, or the child's own stopping word after steps back, unless that word is the right difference: error B. Stopping word instead of the steps.

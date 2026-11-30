@@ -493,6 +493,6 @@ s01-D2r-fewer,"3 as the larger count for spirals and puffs, with no step marks",
 s01-D2r-fewer,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 2 for kites and puffs",,,B,Stopping word instead of the steps.
 s01-X15c,"8, or the child's own larger count, without step marks",,,F,Larger count used as difference.
 s01-X15c,"8, or the child's own larger count, with step marks ending there",,,B,Endpoint instead of the steps.
-s01-X15c,"3 given as the answer after five steps back from 8, or the child's own stopping word after steps back",,,B,Stopping word instead of the steps.
 s01-X15a,An animal placed in two groups,,,D,Overlapping membership.
 s01-X15a,One animal left out,,,E,One response omitted.
+s01-X15c,"3 given as the answer after five steps back from 8, or the child's own stopping word after steps back, unless that word is the right difference",,,B,Stopping word instead of the steps.

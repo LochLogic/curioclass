@@ -45,7 +45,7 @@ Look for: Names a difference visible in the mapped paths, not ruler distances.
 
 Shield: patterned region 1 around the northern inland sea. Basin: dotted region 2 in northern South America.
 
-Look for: Both mapped region outlines correctly marked.
+Look for: Labels each named region on its own outline. Any understandable spelling or short form counts. A name written beside its place with a line to it counts.
 
 ## s01-X4
 

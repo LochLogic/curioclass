@@ -23,7 +23,7 @@ Collect paper from everyone, including those not heard.
 Day 14: note component gaps on the original packet without recording final categories.
 Day 15: return feedback, run four five-minute desk tasks, and revise the original responses.
 After revision, record categories only in End 6 and End 7, noting content help.
-End 6 holds item 1; End 7 holds item 2a and item 2b.
+End 6 holds item 1; End 7 holds items 2 and 3.
 Leave End 1, End 2 and End 3 blank; they are the same original work.
 Use S for shown, H for shown with help, N for not yet seen.
 Retain both versions. No second assessment or oral round.
