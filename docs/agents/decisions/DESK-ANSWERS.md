@@ -2384,8 +2384,27 @@ Standing change to how every funding and outreach piece reads: the impact hits h
   day 1, 13 to 24 on day 4 and 25 to 30 on day 8. For X10, children use the planned preparation slip, and only the talk
   is scored.
 - **Nation maps (lead calls):** an agent's sensitivity read is never called a Tribal review or approval. A simplified map
-  says what it leaves out. The Hualapai inset was corrected from public Census data. Its unit cannot pass until Cory
-  answers the permission question on the Desk.
+  says what it leaves out. The Hualapai inset was corrected from public Census data. Cory's answer about the
+  map is in the Desk answers below.
 - **Tools (lead calls):** `lesson.py build` refuses page names. day_skeleton.py no longer treats plain supplies such as
   pencils and folders as scored work, but a notebook can still be. Fixing how `lesson.py` counts words inside `<style>`
   blocks is parked (L173).
+- **Cory's Desk answers (2026-11-30):** five of the six cards are answered. Math grade 2's X17 (q-math2-x17-code-1)
+  has no answer and stays open. No answer marks anything as passed.
+  - **Rule 4 (q-rule4-small-range-1):** Cory chose the small-set rule. UNIT-PLAN.md rule 4 has it. Reuse already found
+    still has to be checked against it.
+  - **Days 88 and 96 (q-ss4-day-goals-88-96-1):** Cory chose to add an idea to each goal and take nothing out. The
+    answer also says to match the wording to the exits, so the lead changed two phrases. Hawaii was already independent,
+    so day 88 says "proclaiming a republic", not "becoming independent". Day 96's exit is about Spain's control of Cuba
+    ending, so it says "the end of a government's control", not "ending a government". That exit checks control and
+    becoming a state, but not annexation. The slavery cause, the 1893 overthrow and Queen Liliuokalani still have no check.
+  - **Science grade 4 (q-science-4-three-calls-1):** Cory kept the goggle budgets, with the supplied records for classes
+    without enough goggles. Day 76 keeps its land and water model check, and the scope now says so. Unit 2 circuits
+    stay at $30, and classes share fewer sets if needed.
+  - **Hualapai map (q-ss4-hualapai-map-1):** Cory wrote "Use public info only". The lead takes this to mean: keep the
+    corrected map, which was drawn from public Census data, use only public sources, and don't contact the Tribe. The
+    map is never described as reviewed or approved.
+  - **Key reads (q-key-reads-older-units-1):** older units are reread one course at a time, when that course's work
+    reopens. Only a fault that could affect a score, give away an answer or confuse a child keeps a unit from passing,
+    and an unsure reader counts it as blocking. The lead fixes and logs the rest without another reader. key-read.md has
+    the rule. The tool part is saved as L176. Old results and marks don't change.

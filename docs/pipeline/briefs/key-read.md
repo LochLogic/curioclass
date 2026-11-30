@@ -31,6 +31,10 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
 - **Open points.** When other work or a decision settles a point given in `--open`, and a report in docs/reviews/ says
   how, the lead may run `keyread.py settle` (data/plans/README.md, "Open points"). It can't settle a failed read or a
   bad, exposed or unsolved item, and it never changes a mark.
+- **Small faults (step 5; Cory, 2026-11-30):** log each one with `plan.py defect`. Fixing one needs no other reader,
+  but `keyread.py` can't keep a mark through a fix yet (later.csv L176). Until it can, don't fix a small fault in an
+  item marked read unless that item is going back to a reader anyway. Never edit a mark by hand. This rule applies
+  to new reads only: it never changes an old result or mark.
 - **If a reader reports a denied command,** that read stops. Don't run the command for the reader, and don't start
   another reader to get around it. Tell Cory which command was denied and why, and wait for Cory's answer.
 - Don't change scripts/keyread.py, or anything in the course, while a reader is running.
@@ -83,7 +87,10 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
    - The item tests its day's goal and its standard. Its words and length suit the grade. Only one printed form of it
      is used.
    - Each page reveal says was withheld really is a teacher or key page. One that children see is a fault.
-   Report every real fault. Never use a narrower standard to let a unit pass.
+   Report every real fault, and call each one **blocking** or **small** (Cory, 2026-11-30). It is blocking if it could
+   affect a score, give away an answer or confuse a child. **If you aren't sure, it is blocking.** Everything else is
+   small. A small fault goes in the report, never in `--bad` or `--open`, so it doesn't keep a unit from passing.
+   Never call a fault small just to let a unit pass.
 6. **Full reads only.** After reveal, also check these:
    - UNIT-PLAN.md rule 4 (docs/courses/): no reused case, picture, numbers or story. Search the ledger only with
      filters: `python -X utf8 scripts/ledger.py show <subject> --before {course} --term "<word>"`. Report number-only
@@ -96,11 +103,11 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
 8. Write a new report at {report}, in plain words. Never change an older report. Include:
    - the run name, the number of items and how many you solved cold
    - **Exposure:** each exposed item and how it happened, or "none". List every project file you opened before reveal.
-   - each mismatch or fault: the item, what is wrong, the exact change you suggest, and the stage that made it (unit
+   - each mismatch or fault: blocking or small and why, the item, what is wrong, the exact change you suggest, and the stage that made it (unit
      plan, section plan, data or page)
    - your own errors, unsolved items and why, what you did not check, and any rule you broke
 9. Run `python -X utf8 scripts/keyread.py close RUN --report {report}` with every flag that applies:
-   - `--bad`: items that still have a real fault
+   - `--bad`: items that still have a blocking fault
    - `--exposed`: items whose answer you saw before reveal
    - `--unsolved`: items you could not solve or did not solve separately. Never put these in `--bad`.
    - `--open "..."`: each point in {open}, plus any other unit-level point that should stop a pass, each in one plain
@@ -113,4 +120,4 @@ work around a blocked command.
 Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/closet/words/, closet/words/, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 
 Your last message, under 200 words: the run, exactly what `close` printed, how many items you solved, exposed or left
-unsolved, each fault with your suggested change, and what you did not check.
+unsolved, each fault (blocking or small) with your suggested change, and what you did not check.

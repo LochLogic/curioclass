@@ -100,6 +100,10 @@ sets is given).
    answer is not evidence of the skill. (From memory: standard practice in writing checks; no source was
    opened for it.) **In fractions,** the rule applies to the fractions an item gives,
    not to every renaming along the way. The given pair and the answer must both be new to the unit.
+   **Small sets (Cory, 2026-11-30):** when a goal needs a small, complete set that the lessons must also teach, such
+   as the numerals 0 to 20, a check may reuse a number or pair if the whole case is new (its story or picture, plus
+   its arrangement or order) and the child can't copy the answer from anything shown. Otherwise the numbers must be
+   new. This passes no check by itself: each one still needs its key read.
 5. **Shared. The end-of-unit assessment covers every part of each standard.** The parts are listed by verb in unit
    field 2. Every part has at least one item before any part has two. Items are not shared out by days.
 6. **Shared. At least half the readiness items serve the first section. An item for a later section is asked at the

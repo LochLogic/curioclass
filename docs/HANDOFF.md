@@ -13,12 +13,14 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
   part of a unit, and some items changed after the read. Now only a pass recorded by `scripts/keyread.py` counts.
   Check it with `keyread.py status <course>`, and never go by a report's existence. Older reports were audited and
   recorded in data/plans/reads.csv. The repair covers the four stage 5 courses (math kindergarten, and grade 4 social
-  studies, science and ELA), math grade 1 units 1, 2 and 8, and math grade 2 units 1 and 2. Rereading the other older
-  units waits for Cory. In the entries below, "green" means the older check unless keyread.py shows a pass.
+  studies, science and ELA), math grade 1 units 1, 2 and 8, and math grade 2 units 1 and 2. The other older
+  units are reread one course at a time, when that course's work reopens (Cory). In the entries below, "green" means the older check unless keyread.py shows a pass.
   The section run and the day lanes now wait for that pass too (kit 15, SECTION-RUN, COURSE-RUN). Every lane is still
   paused. scripts/keyread.py can also settle an open point and counts every known Exit box item. The dashboard
   was refreshed on 2026-11-30 (version 116), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
-  read. Two readers had a command denied, so no new key read starts until Cory answers. scripts/test_keygate.py
+  read. Cory answered five Desk cards
+  on 2026-11-30, and only math grade 2's X17 is still open. No reads are running: tokens are low, and two readers had
+  a command denied that Cory hasn't approved. What to read next: docs/pipeline/HELD-READS.md (for the lead only). scripts/test_keygate.py
   tests the day wait.
   Decisions: DESK-ANSWERS 2026-11-30.
 - **Paused 2026-11-27 for a day or two (Cory): the section run ([pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md), scripts/section_run.py).** One lane per subject writes section plans and plan data with Codex (texts, prep, write, crefine, texts2, data) and one Opus pass per unit makes it green. Math reached math grade 2 (all eight math grade 1 units through their Opus pass; grade 2 units 1 to 3 green, units 4 and 5 Codex-done, unit 6 prepped); ELA finished grade 4's Codex stages (units 1 to 4 green) and is into grade 5 units 1 to 3 and grade 6 unit 1. Math was stopped gently at a commit when Codex neared its limit (scripts/section_gentle_stop.sh; 11 units green, 2 waiting for Opus). ELA stopped itself at its last commit on the pileup guard (9 units Codex-done, 4 green, 5 waiting): grade 6 unit 1 has 50 rows with needs_text yes and no text_id, to settle before ELA resumes (L165). Same-day changes: the pileup guard counts the course's lines now against its level when first read, read bundles put the job's files in the prompt (80k words, 30k for prep and data-b), and the data note asks for harms_learning as one word in every course (math grades 2 to 8 source maps normalized). Resume on Cory's word (later.csv L162); math grade 1's 15 Opus-left gate lines wait for the grade close (L163); read the bundle savings after ten bundled units a lane (L164). Decisions: DESK-ANSWERS 2026-11-27 "The section run spends Codex, Claude trails". The empty folder S:\CurioClass-ernie-u02 is Cory's to delete.
