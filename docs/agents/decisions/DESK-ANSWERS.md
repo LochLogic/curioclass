@@ -2398,6 +2398,7 @@ Standing change to how every funding and outreach piece reads: the impact hits h
     so day 88 says "proclaiming a republic", not "becoming independent". Day 96's exit is about Spain's control of Cuba
     ending, so it says "the end of a government's control", not "ending a government". That exit checks control and
     becoming a state, but not annexation. The slavery cause, the 1893 overthrow and Queen Liliuokalani still have no check.
+    The gate no longer fails either day. It only notes these gaps, and they stay open.
   - **Science grade 4 (q-science-4-three-calls-1):** Cory kept the goggle budgets, with the supplied records for classes
     without enough goggles. Day 76 keeps its land and water model check, and the scope now says so. Unit 2 circuits
     stay at $30, and classes share fewer sets if needed.
