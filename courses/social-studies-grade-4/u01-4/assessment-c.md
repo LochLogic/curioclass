@@ -18,6 +18,6 @@ teacher_note: Keep unseen until day 15. One separate source sheet per child. No 
 | d | Arctic Ocean |
 | e | Great Slave Lake |
 
-Legend: solid, river; dashed, boundary; hatch, lake; triangles, mountains; dots, desert.
+Legend: solid, river; dashed, coast or boundary; hatch, lake; triangles, mountains; dots, desert.
 
 Sources 15C0, 15C1, 15C2, 15C3 and 15O.

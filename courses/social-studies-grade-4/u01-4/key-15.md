@@ -109,7 +109,7 @@ Look for: Explains county within this example state; does not imply every countr
 
 ## s01-A2b-province
 
-Manitoba is a division within Canada. D's gray province area lies inside Canada's country boundary.
+Manitoba is a province. It is a division within Canada, not a country. D's gray province area lies inside Canada's country boundary.
 
 Look for: Applies the province term to the mapped Manitoba division within Canada, rather than copying a definition. Accept equivalent supported wording.
 

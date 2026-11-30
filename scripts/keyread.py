@@ -21,6 +21,8 @@ hash) and writes reveal.md. close refuses a changed answers file and works the r
 
 - an item whose task (stem, figure, text, or a card it prints on) changed after pack was not solved cold as it now
   stands: it needs a new run by a new reader (pack --ids). A key that changed to agree with the answer is fine.
+- an item that prints on a student page the reader was not shown was not solved as a student sees it, and needs one
+  too. A day's student page prints an item by its id, [[like-this]].
 - an item named in --exposed (the reader saw its answer, by any route, before reveal) was not solved cold either.
   The script cannot see what else a reader opened, so every reader says so in the report, even when it is none.
 - every other item, less --bad, is marked read in data/plans/<course>/item-reads.csv with a hash of its task, its key
@@ -64,6 +66,7 @@ RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstat
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
 KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
+CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
 KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
 
 
@@ -279,10 +282,31 @@ def pages(course, unit, items):
         raw = p.read_text(encoding='utf-8', errors='replace')
         marks = set(re.findall(r'item:\s*([\w.-]+)', raw))
         body = norm(raw)
+        marks |= set(CODE.findall(blind(p)))
         ids = [i for i, s in stems if i in marks or (len(s.split()) >= 4 and s in body)]
         if ids:
             out[p] = ids
     return out
+
+
+def student_pages(course, unit, items):
+    """({page: ids} a reader is shown, {page: the items whose answer it prints} held back until reveal)."""
+    shown, withheld = {}, {}
+    every = unit_items(course, unit)
+    for p, on in pages(course, unit, items).items():
+        if refusal(p):
+            continue
+        text = blind(p)
+        if not set(CODE.findall(text)) & set(on) and '<!-- item' not in p.read_text(
+                encoding='utf-8', errors='replace') and not any(
+                norm(r['stem']) in norm(text) for r in items if r['item_id'] in on):
+            continue                                   # the stem is only on the page's teacher side
+        leak = prints(text, every)
+        if leak:
+            withheld[rel(p)] = leak
+        else:
+            shown[rel(p)] = on
+    return shown, withheld
 
 
 # ---------------------------------------------------------------- a run
@@ -336,24 +360,11 @@ def pack(course, unit, ids=None, changed=False):
             break
         except FileExistsError:
             n += 1
-    found, withheld, shown = pages(course, unit, items), {}, {}
-    for p, on in found.items():
-        why = refusal(p)
-        if why:
-            continue
-        text = blind(p)
-        if not any(norm(r['stem']) in norm(text) for r in items if r['item_id'] in on) and '<!-- item' not in \
-                p.read_text(encoding='utf-8', errors='replace'):
-            continue                                   # the stem is only on the page's teacher side
-        leak = prints(text, every)
-        if leak:
-            withheld[rel(p)] = leak
-        else:
-            shown[rel(p)] = on
+    shown, withheld = student_pages(course, unit, items)
     texts = sorted({rel(t) for r in items for t in text_paths(course, r)})
     out = ['# Blind packet: %s unit %s, %d items (run %s)\n' % (course, unit, len(items), run),
            'Solve every item from this packet. Write your answer and method for each id in answers.csv beside this '
-           'file. Open no items.csv, plan, day, key or report first. If an item needs another card or page, use '
+           'file. On a page, [[an item id]] is where that item prints. Open no items.csv, plan, day, key or report first. If an item needs another card or page, use '
            '`python -X utf8 scripts/keyread.py view %s <file> --for <its item ids, or none>`. '
            'A source sheet or picture an item needs must be viewed with --for, so a later change to it is noticed. If it cannot be solved from what a student is given, '
            'write that as its answer and say what is missing.\n' % run, '## Items\n']
@@ -495,6 +506,8 @@ def close(run, report, bad=(), still='', exposed=()):
     every = unit_items(course, unit)
     for p, v in st['pages'].items():
         redo |= {i for i, h in v.items() if i not in now or page_hash(ROOT / p, now[i], every) != h}
+    for p, on in student_pages(course, unit, list(now.values()))[0].items():
+        redo |= {i for i in on if i not in st['pages'].get(p, {})}         # a page this reader was not shown
     redo |= set(exposed)
     ok = [i for i in st['items'] if i not in redo and i not in bad]
     today = datetime.date.today().isoformat()
@@ -522,7 +535,7 @@ def close(run, report, bad=(), still='', exposed=()):
     save(st)
     print('%s unit %s: %s (%d of %d items in this run marked read)' % (course, unit, result, len(ok), len(st['items'])))
     if redo:
-        print('changed since the packet or seen before reveal, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
+        print('changed since the packet, printed on a page not shown, or seen before reveal, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
     if left:
         print('%d items of the unit not read as they now stand' % len(left))
     return result
@@ -756,6 +769,25 @@ def self_test():
         card.unlink()
         assert unread(c, 1) == ['X1', 'X2']                              # a page that is gone
         card.write_text(face, encoding='utf-8')
+        (un / 'd002.md').write_text('# Day 2\n## Teacher page\nGive [[X1]]. DAYLEAK\n## Student page\n[[X2]]\nShow it.\n',
+                                    encoding='utf-8')                    # an item printed by its id
+        run = pack(c, 1, ids=['X1', 'X2'])
+        day2 = 'courses/%s/u01-1/d002.md' % c
+        assert list(state(run)['pages'][day2]) == ['X2']
+        assert 'Show it.' in (run_dir(run) / 'packet.md').read_text(encoding='utf-8')
+        st = state(run)                                                  # a run that was not shown that page
+        st['pages'].pop(day2)
+        save(st)
+        fill(run)
+        reveal(run)
+        (ROOT / 'docs/reviews' / c / 'r7.md').write_text('x', encoding='utf-8')
+        assert close(run, 'docs/reviews/%s/r7.md' % c) == 'incomplete' and unread(c, 1) == ['X2']
+        (un / 'd002.md').unlink()
+        run = pack(c, 1, ids=['X2'])
+        fill(run)
+        reveal(run)
+        (ROOT / 'docs/reviews' / c / 'r8.md').write_text('x', encoding='utf-8')
+        assert close(run, 'docs/reviews/%s/r8.md' % c) == 'pass'
         assert sha('a\r\nb') == sha('a\nb') != sha('a b')
         rows[1]['samples'] = 'new'
         write()

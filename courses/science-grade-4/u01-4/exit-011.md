@@ -10,7 +10,7 @@ credit: ours
 
 Name: __________________  Date: _______________
 
-Invented for practice. The same wagon repeatedly hits the same carton under matching conditions. Every slower contact moves the carton less than every faster contact. The wagon slows in every trial. Predict a slower repeat using this record as evidence.
+Invented for practice. The same wagon repeatedly hits the same carton under matching conditions. Every slower contact moves the carton less than every faster contact. The wagon slows in every trial. Using this record and motion energy, explain what both objects do in a slower repeat.
 
 Response: __________________________________________________
 

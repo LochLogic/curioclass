@@ -57,4 +57,4 @@ Look for: Marks the corrected region statement, rather than writing it a second 
 
 Sonora: S in northwestern Mexico. Barbados: B in the eastern Caribbean inset.
 
-Look for: Marks each indexed location in its own outlined place.; No political-category response is scored.
+Look for: Marks Sonora at dot S on the main map and Barbados at dot B on the Caribbean inset.; No political-category response is scored.

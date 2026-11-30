@@ -1390,7 +1390,7 @@ s01-X8,The shoreline alone locates every street turn.,,,H,The justification does
 s01-X9,Prince Edward Island is an independent country.,,,E,Confuses Canadian province with independent country.
 s01-X10,Sonora marked outside its outlined state.,,,E,Index trail does not reach the requested location.
 s01-X9,Prince Edward Island is a territory.,,,E,Reads the wrong division category.
-s01-X10,Barbados marked outside its outlined island.,,,E,Index trail does not reach the requested island.
+s01-X10,Barbados marked away from dot B on the Caribbean inset.,,,E,Index trail does not reach the requested island.
 s01-P13-3,Longitude stays unchanged along Route C.,,,G,"Route C follows a parallel, so latitude remains fixed."
 s01-P14-3,A lake detail proves that B shows country boundaries.,,,H,The detail belongs to the wrong source and feature category.
 s01-P16-R,Selects a comparison unrelated to the private cue.,,,x,The comparison does not address the named priority gap.

@@ -10,6 +10,8 @@ credit: ours
 
 Name: __________________  Date: _______________
 
+Invented for practice.
+
 A ring rolls into a lid. Plan a fair test of faster and slower ring rolls. Use a plan table: change, keep, watch.
 
 <pre>RING  -->  LID</pre>

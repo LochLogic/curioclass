@@ -13,7 +13,7 @@ A cell has area; a numbered-coordinate location is an intersection. Latitude mea
 
 ## Before class
 
-Print the named shared pieces: zero-line-reference.md; numbered-stars.md; routes-and-headings.md; claim-reference.md; evidence-critiques.md; assessment.md and its six source sheets; response-comparisons.md; retry-1.md through retry-7.md. Keep every exit and assessment packet hidden until its named part. Prepare the matching key files for teacher use only. Gather pencils, folders and individual paper; add rulers for distance, blank strips for belts, and a globe or labeled ball for zero-line retrieval. Never measure a projected image.
+Print the named shared pieces: zero-line-reference.md; numbered-stars.md; routes-and-headings.md; claim-reference.md; evidence-critiques.md; the day 15 student page and its source sheets; response-comparisons.md; retry-1.md through retry-7.md. Keep every exit and assessment packet hidden until its named part. Prepare the matching key files for teacher use only. Gather pencils, folders and individual paper; add rulers for distance, blank strips for belts, and a globe or labeled ball for zero-line retrieval. Never measure a projected image.
 
 ## Common errors and response
 

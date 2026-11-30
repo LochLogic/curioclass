@@ -8,7 +8,7 @@ credit: ours
 
 # Teacher-only answers, section 1.4
 
-Teacher-only answer key. Keep separate from every child copy.
+Keep separate from every child copy.
 
 Use shown, shown with help, not yet seen; no points.
 
@@ -44,7 +44,7 @@ Expected wrong responses: A prediction proves what happened (I).
 
 ## s01-X11
 
-Prompt: Invented for practice. The same wagon repeatedly hits the same carton under matching conditions. Every slower contact moves the carton less than every faster contact. The wagon slows in every trial. Predict a slower repeat using this record as evidence.
+Prompt: Invented for practice. The same wagon repeatedly hits the same carton under matching conditions. Every slower contact moves the carton less than every faster contact. The wagon slows in every trial. Using this record and motion energy, explain what both objects do in a slower repeat.
 
 Expected response: Expect the wagon to slow and the carton to move less than in faster contacts. Repeated controlled differences support less starting motion energy available for transfer at slower speed.
 

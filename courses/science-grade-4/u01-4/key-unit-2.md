@@ -84,7 +84,7 @@ Expected wrong responses: Erase the record and replace it with a prediction (I).
 
 Teacher-only record, no new student response.
 
-Prompt: Motion evidence. Scored from the work you handed in. Write nothing here.
+Prompt: Find your day 14 item 1: original and revision. Scored from the work you handed in. Write nothing here.
 
 Expected response: Record the revised s01-A1 response using its original component criteria: The faster spool has more motion energy. Every faster flap travel, 11, 12 and 11 centimeters, exceeds every slower travel, 4, 5 and 4 centimeters. Energy passes at contact and changes flap motion. Repeated greater controlled effects support more energy available to transfer; centimeters measure movement, not energy.
 
@@ -94,7 +94,7 @@ Look for: Judged from the original day 14 response revised on day 15, not a new 
 
 Teacher-only record, no new student response.
 
-Prompt: Collision evidence. Scored from the work you handed in. Write nothing here.
+Prompt: Find your day 14 items 2 and 3: originals and revisions. Scored from the work you handed in. Write nothing here.
 
 Expected response: Record the revised s01-A2 and s01-A2b responses using its original component criteria: Will a slower roll make the same flap swing less? A repeat slower than the recorded faster rolls should usually give less flap motion and quieter sound with conditions fixed. The spool slows as energy passes into flap motion. The drawing retains remaining spool motion and connects starting motion energy to flap motion, sound and slight warming of objects and air.
 
