@@ -191,15 +191,15 @@ page per section (settled 2026-11-15). Pictures live in the R2 bucket; run scrip
 
 - **Waits on:** finished courses, for the course pages to show.
 - **Any time:** the www.curioclass.org redirect, dark mode, a request page for teachers.
-- **Before launch:** the credits line wording (later.csv L21), the Front Office banner when Cory raises it (L70); a
+- **Before launch:** the credits line wording (later.csv L21), the Front Office banner and noindex come off when marketing starts (L70); a
   year-at-a-glance page per grade is to be decided after the days are written (L18).
 
 ## Track 5: Outreach and funding
 
 Detail: docs/funding/ (one-pager, cost sheet, prospect list, CONTACTS.md).
 
-1. **Funding:** a first philanthropic grant of about $10,000. Emails go out from Cory. Before any letter uses the
-   "first free, complete K-12 curriculum" claim: later.csv L16.
+1. **Funding:** a first philanthropic grant of about $10,000. Emails go out from Cory. The
+   "first free, complete K-12 curriculum" claim is not used; OUTREACH-PLAN.md, tone rules, has the wording that is.
 2. **Donation page, later:** a catalog of buttons, coffee $7.25 to international development and outreach $15,000;
    the top tiers are "get in touch". The page says plainly whether gifts are tax-deductible.
 3. **Reach without tracking:** server-side request counts and teacher stories by email. Never student analytics.
@@ -231,6 +231,20 @@ above).
 Topics past K-12: ACT/SAT-style practice first, then one trade (electrical, plumbing or automotive), then
 certification prep such as security fundamentals. Titles never use trademarks or branded material; bar exam prep
 comes last and needs expert review.
+
+**Side course: Culinary Arts** (Cory, 2026-11-29; documented only, nothing is planned or built; later.csv L166).
+
+- **What it is:** really a full online trade school. A grade 12 student could take it, but grade 12 is not its
+  purpose or its limit.
+- **Where it sits:** beside the K-12 curriculum. It has no row in data/plans/course-list.csv and counts in no course
+  total. Career Pathways keeps its short culinary first look (`g10-sub-hospitality-culinary`); this course is
+  separate.
+- **Rules:** it will need to be exempt from some Curio Class restrictions because of its subject. Which ones is not
+  decided, and no exemption exists yet. Until Cory settles them for this course, every rule stands.
+- **Questions for when it opens** (prompts, not decisions): which rules bend and for whom (a grade 12 student may be
+  a minor); knives, heat, allergens, food safety and alcohol; hands-on practice with no teacher in the room, and how
+  it is checked; photos or video; course length and shape (the school-year calendar and day template may not fit);
+  the trade standard; expert review; and what finishing means (no license, certificate or accreditation is claimed).
 
 ## Track 9: Recess and Curiosities
 

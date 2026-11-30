@@ -155,6 +155,8 @@ For administrators and policy readers, from a state department of education down
 top to bottom, and how it is built. Not a teacher or student page, so the print-and-offline rule bends here: the pages
 load data as you browse, and the reader prints the open view only.
 
+- **Draft banner and noindex** stay until marketing starts: all curriculum written and tools beyond 75 percent
+  complete (Cory, 2026-11-29, Desk q-front-office-1).
 - **The Front Office** shows the six layers as a flow with counts, a skill ladder per subject (strand by grade), every
   course by grade, and a reader drawer. Each view has its own link (`#subject/course/unit`).
 - **Show Your Work: The process** (Cory, 2026-11-20): the public form of docs/COURSE-RUN.md: the five-step loop (make, check, fix, improve, close), fixed where it began, one grade at a time, and what each layer is checked for. Arrows are CSS or hand-placed SVG; the trace diagram has a tall version under 680px.

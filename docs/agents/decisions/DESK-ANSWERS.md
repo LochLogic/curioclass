@@ -2245,3 +2245,31 @@ drafts are held on its C11 gate (later.csv L159; Desk q-eld-scope-1).
 ## 2026-11-27: Outreach voice hits harder (Cory, in chat)
 
 Standing change to how every funding and outreach piece reads: the impact hits harder; the ambition is global and fully philanthropic (a complete K-12 curriculum, free forever, built to reach millions of children); every piece carries hard numbers from docs/funding/SCALE.md (AI tokens processed, lesson days, courses, tools, commits); and we never self-disqualify: no lines on why a funder might not fit, only the case for why they should. The goal is labeled a goal; facts stay true and dated. Edited in place: OUTREACH-PLAN.md tone rules and word table. Hard numbers first counted 2026-11-27 (SCALE.md milestone). Sends are logged in SCALE.md, Outreach: the ED comment (tracking mwz-y2ap-8ofp) posted 2026-11-27.
+
+## 2026-11-29: Front Office, the "first" claim, Culinary Arts (Desk and chat)
+
+- **Front Office (q-front-office-1, L70):** Cory took the pick: the draft banner and noindex both stay until
+  marketing starts (all curriculum written, tools beyond 75 percent complete).
+- **The "first" claim (q-first-claim-1, L16):** Cory: "do a small research pass, im pretty sure its accurate and dont
+  want to spent too many tokens on it". Four searches and three page reads, so a light check, not a proof. The broad
+  claim does not hold:
+  - Easy Peasy All-in-One Homeschool is free, preschool through high school, with daily courses in math, reading,
+    language arts, science and history, and no account needed for the courses. It is Christian. Its FAQ was read
+    only in part, and no open license was found in that part
+    (https://allinonehomeschool.com/faq). So "first free, complete K-12 curriculum" is out.
+  - Oak National Academy (England) covers every national curriculum subject for key stages 1 to 4, announced live
+    2025-12-01. Content published since September 2022 is under the Open Government Licence v3.0, apart from
+    marked third-party material; older content is non-commercial only. The pages read do not mention ages 16 to 18
+    (https://www.thenational.academy/blog/a-new-chapter-oak-s-fully-updated-classroom-curriculum-is-now-live-free-for-every-school-and,
+    https://support.thenational.academy/a-guide-to-our-website-licensing).
+  - Nothing the searches returned was openly licensed, secular and K to 12 in all four core subjects as one design.
+    Lead call: that is the claim, dated and labeled a goal; "all subjects" in it means the four core subjects. The
+    wording is in OUTREACH-PLAN.md, tone rules. The Claude for Open Source application, submitted 2026-11-27, says
+    "something that has never existed"; its file stays as the record of what was sent.
+  - **License:** already settled, no new choice: content CC BY 4.0, code MIT (LICENSE-CONTENT.md). NonCommercial and
+    ShareAlike sources are read to learn, never adapted (LESSON-DAY.md, "Rules every day keeps", rule 4).
+- **Culinary Arts side course (chat, L166):** Cory: "add a 'side course' for culinary arts. this could fit in 12th
+  grade but really the intention is more of a full online trade school. this would need to be exempt from some of our
+  restrictions due to the subject matter but we can come back to it all later. i just want it documented." Recorded
+  in ROADMAP Track 8. Lead call: no course-list.csv row, so no count or gate changes. No exemption is granted yet;
+  the order of the other Beyond School trades is unchanged.
