@@ -12,6 +12,9 @@ A report file is not a pass. A unit counts as read only when this script says so
                                                              [--open "what is left"]
     python -X utf8 scripts/keyread.py record <course> <unit|plan-name> --kind key|plan --date D --result pass|fail|incomplete
                                              --cold yes|no|partial|unstated --report <path> [--open "..."]
+    python -X utf8 scripts/keyread.py settle <course> <unit> --point "exact open point" --report <docs/reviews/...md>
+                                                             the lead only: close one --open point that another job
+                                                             or decision has settled; the report says how
     python -X utf8 scripts/keyread.py status [<course>]          every unit's state and why
     python -X utf8 scripts/keyread.py --self-test
 
@@ -35,6 +38,8 @@ hash) and writes reveal.md. close refuses a changed answers file and works the r
   open. An Exit box item is a judged exit item stored as practice (see is_check).
 
 data/plans/reads.csv holds one row per unit per read, appended, never rewritten; the latest row of a unit counts.
+`settle` adds a row too. It never changes an item's mark, never settles a bad, exposed or unsolved item, and the unit
+still passes only when every item is marked at its present text and no other point is open.
 `record` adds a row for a read done before this script (no item marks), or for a plan read. A unit with item marks
 whose items change later reads "changed" until `pack --changed` is read: the unit is not passed while that is open.
 plan_flow.py, section_run.py and the job runners ask passed() here; none of them looks for a report file.
@@ -68,6 +73,7 @@ TASK = ('stem', 'figure', 'path', 'text_id', 'text_ref')
 KEY = ('answer', 'compute', 'value', 'steps', 'samples')
 COLS = ['course', 'unit', 'kind', 'date', 'result', 'cold', 'report', 'run', 'open']
 MARKS = ['item_id', 'task', 'key', 'run', 'date', 'pages']
+NOTES = ('not settled: ', 'answer seen before reveal: ', 'not solved: ')      # close writes these; only a new read clears them
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
 KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
@@ -555,11 +561,11 @@ def close(run, report, bad=(), still='', exposed=(), unsolved=()):
     result = 'pass' if not left and not still.strip() and not bad else 'fail' if bad else 'incomplete'
     note = [still.strip()] if still.strip() else []
     if bad:
-        note.append('not settled: ' + ', '.join(sorted(bad)))
+        note.append(NOTES[0] + ', '.join(sorted(bad)))
     if exposed:
-        note.append('answer seen before reveal: ' + ', '.join(sorted(exposed)))
+        note.append(NOTES[1] + ', '.join(sorted(exposed)))
     if unsolved:
-        note.append('not solved: ' + ', '.join(sorted(unsolved)))
+        note.append(NOTES[2] + ', '.join(sorted(unsolved)))
     cold = 'yes' if not exposed else 'no' if set(exposed) == set(st['items']) else 'partial'
     append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
         course=course, unit=unit, kind='key', date=today, result=result, cold=cold,
@@ -648,6 +654,35 @@ def record(a):
         course=a.course, unit=unit_name(a.unit), kind=a.kind, date=a.date, result=a.result, cold=a.cold,
         report=a.report.replace('\\', '/'), run='', open=a.open)])
     print('recorded: %s %s %s %s' % (a.course, a.kind, a.unit, a.result))
+
+
+def settle(course, unit, point, report):
+    """Close one open point of the unit's latest read. Every other point and every unread item stays open."""
+    unit, report, point = unit_name(unit), report.replace('\\', '/'), point.strip()
+    if not (ROOT / report).is_file() or not report.startswith('docs/reviews/'):
+        sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
+    path = ROOT / 'data' / 'plans' / 'reads.csv'
+    rows = [r for r in records() if r['course'] == course and r['kind'] == 'key' and unit_name(r['unit']) == unit]
+    if not rows or not rows[-1]['run'] or rows[-1]['result'] != 'incomplete':
+        sys.exit('keyread: only an incomplete blind read has a point to settle; a failed one needs a new read')
+    last = rows[-1]
+    first = {}
+    for r in rows:
+        first.setdefault(r['run'] or r['report'], r['report'])      # a run's first row is the read; later ones settle points
+    if report in first.values():
+        sys.exit('keyread: that report is the read itself; name the report that settles the point')
+    points = [x for x in last['open'].split('; ') if x]
+    if not point or point.startswith(NOTES) or point not in points:
+        sys.exit('keyread: give one open point exactly. Open now:\n' + '\n'.join(
+            x for x in points if not x.startswith(NOTES)))
+    points.remove(point)
+    left = unread(course, unit)
+    result = 'pass' if not points and not left and last['cold'] == 'yes' else 'incomplete'
+    append(path, COLS, [dict(last, unit=unit, date=datetime.date.today().isoformat(), result=result, report=report,
+                             open='; '.join(points))])
+    print('%s unit %s: %s (%d points still open, %d items not read as they now stand)' % (
+        course, unit, result, len(points), len(left)))
+    return result
 
 
 def self_test():
@@ -883,6 +918,38 @@ def self_test():
         (un / 'exit-01.md').write_text('Where does the map show the river?\n', encoding='utf-8')
         assert state(run)['items'] == ['X9']
         assert not plans_clean(c)[0]
+
+        def refused(f, *a):
+            try:
+                f(*a)
+            except SystemExit:
+                return True
+            return False
+        (ROOT / 'docs/reviews' / c / 'settled.md').write_text('x', encoding='utf-8')
+        s = 'docs/reviews/%s/settled.md' % c
+        row = dict([r for r in records() if r['course'] == c and r['kind'] == 'key' and r['run']][-1],
+                   result='incomplete', cold='yes', open='First point.; Second point.; ' + NOTES[2] + 'X9')
+        reads = ROOT / 'data' / 'plans' / 'reads.csv'
+        append(reads, COLS, [row])
+        assert refused(settle, c, 1, 'A point nobody left.', s)          # not an open point
+        assert refused(settle, c, 1, NOTES[2] + 'X9', s)                 # only a new read clears an unsolved item
+        assert refused(settle, c, 1, 'First point.', row['report'])      # the read cannot settle itself
+        assert refused(settle, c, 1, 'First point.', 'docs/nothing.md')
+        assert settle(c, 1, 'First point.', s) == 'incomplete'           # others stay open, so it cannot pass
+        assert records()[-1]['open'] == 'Second point.; ' + NOTES[2] + 'X9' and not passed(c, 1)
+        append(reads, COLS, [dict(row, open='Second point.')])
+        assert unread(c, '1') and settle(c, 1, 'Second point.', s) == 'incomplete'      # an unread item stays unread
+        append(reads, COLS, [dict(row, result='fail', open='Second point.')])
+        assert refused(settle, c, 1, 'Second point.', s)                 # a failed read needs a new one
+        seen = globals()['unread']
+        globals()['unread'] = lambda *a: []
+        try:
+            append(reads, COLS, [dict(row, cold='partial', open='Second point.')])
+            assert settle(c, 1, 'Second point.', s) == 'incomplete'      # not fully cold
+            append(reads, COLS, [dict(row, open='Second point.')])
+            assert settle(c, 1, 'Second point.', s) == 'pass' and passed(c, 1)
+        finally:
+            globals()['unread'] = seen
     ROOT = keep
     print('keyread self-test: ok')
 
@@ -918,6 +985,11 @@ def main():
     for k in ('kind', 'date', 'result', 'cold', 'report'):
         p.add_argument('--' + k, required=True)
     p.add_argument('--open', default='')
+    p = sub.add_parser('settle')
+    p.add_argument('course')
+    p.add_argument('unit')
+    p.add_argument('--point', required=True)
+    p.add_argument('--report', required=True)
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
     a = ap.parse_args()
@@ -932,6 +1004,8 @@ def main():
         close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed), ids(a.unsolved))
     elif a.cmd == 'record':
         record(a)
+    elif a.cmd == 'settle':
+        settle(a.course, a.unit, a.point, a.report)
     else:
         for c in sorted({r['course'] for r in records()} if not a.course else {a.course}):
             us = sorted({(r.get('unit') or '').split('.')[0] for r in read_csv(plans(c) / 'days.csv')} - {''},
