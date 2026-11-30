@@ -2,7 +2,7 @@
 
     python -X utf8 scripts/ledger.py add <subject> <course> <where> <day> <kind> "<entry>" ["<note>"] [--student-word]
     python -X utf8 scripts/ledger.py show <subject> [--before <course>] [--kind <kind>] [--term <text>] [--course <course>]
-    python -X utf8 scripts/ledger.py note <subject> <course> <day> "<entry>" "<new note>"
+    python -X utf8 scripts/ledger.py note <subject> <course> <day> "<entry>" "<new note>" [--where u03-2] [--was "<start of the old note>"]
     python -X utf8 scripts/ledger.py check <subject> [--all]
     python -X utf8 scripts/ledger.py settle <subject> <course> [--apply]
     python -X utf8 scripts/ledger.py seed <subject> <units.csv>
@@ -186,18 +186,20 @@ def show(subject, before=None, kind=None, term=None, course=None):
                                      r['entry'], (' (' + r['note'] + ')') if r['note'] else ''))
 
 
-def renote(subject, course, day, entry, note):
+def renote(subject, course, day, entry, note, where='', was=''):
     """Holds the course's lock (safe_write) for the whole read, change and write."""
     with safe_write.lock(path(course)):
-        return _renote(subject, course, day, entry, note)
+        return _renote(subject, course, day, entry, note, where, was)
 
 
-def _renote(subject, course, day, entry, note):
-    """Correct one row's note (a row tagged new that a lower grade taught, or review that is new): the only edit."""
+def _renote(subject, course, day, entry, note, where='', was=''):
+    """where and was (the start of the old note) pick one of several rows with the same day and entry. Correct one row's note (a row tagged new that a lower grade taught, or review that is new): the only edit."""
     rs = rows(subject)
-    hit = [r for r in rs if r['course'] == course and r['day'] == day and r['entry'] == entry.strip()]
+    hit = [r for r in rs if r['course'] == course and r['day'] == day and r['entry'] == entry.strip()
+           and (not where or r['where'] == where) and r['note'].startswith(was)]
     if len(hit) != 1:
-        sys.exit('ledger note: %d rows match %s day %s "%s"; need exactly one' % (len(hit), course, day, entry))
+        sys.exit('ledger note: %d rows match %s day %s "%s"; need exactly one (add --where or --was)%s' % (
+            len(hit), course, day, entry, ''.join('\n  %s: %s' % (r['where'], r['note'][:80]) for r in hit)))
     hit[0]['note'] = note.strip()
     write_all(subject, rs)
     print('note set: %s day %s %s: %s' % (course, day, entry.strip(), note.strip()))
@@ -600,9 +602,17 @@ def main(a):
         add(*a[1:8], student=student)
         return 0
     if a[0] == 'note':
+        opt = {'--where': '', '--was': ''}
+        for k in opt:
+            if k in a:
+                i = a.index(k)
+                if not a[i + 1:i + 2] or not a[i + 1].strip():
+                    sys.exit('ledger note: %s needs a value' % k)
+                opt[k] = a[i + 1]
+                del a[i:i + 2]
         if len(a) != 6:
-            sys.exit('ledger note: subject course day entry note')
-        renote(*a[1:6])
+            sys.exit('ledger note: subject course day entry note [--where w] [--was "start of old note"]')
+        renote(*a[1:6], where=opt['--where'], was=opt['--was'])
         return 0
     if a[0] == 'settle':
         if len(a) not in (3, 4) or (len(a) == 4 and a[3] != '--apply'):
