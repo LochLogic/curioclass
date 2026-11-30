@@ -174,11 +174,10 @@ s01-A3c,Any other unsupported response,,,x,Record the missing component; do not 
 s01-A4a,Maps show everything about every resident.,,,N,"Accept equivalent supported wording. Score only the claim and the limit here, under D3.4."
 s01-A4a,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-A4a,No label means nobody lives there.,,,K,An omission does not establish absence of residents.
-s01-A4b,Two titles without a relevant detail from each.,,,I,Accept equivalent supported wording. Score source-linked evidence and the two links only. Do not award the claim twice.
+s01-A4b,Two titles without a relevant detail from each.,,,I,Accept equivalent supported wording. Score the two map details and the two links only.
 s01-A4b,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-A4c,Only my question matters.,,,M,Look for a question C or D can answer and why its answer matters to another reader. Do not score naming a reader alone as the full importance explanation.
 s01-A4c,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-A4c,Only one map use is possible.,,,J,A different supported question and reader are possible.
 s01-P16-1,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-P16-2,A 1.5-centimeter strip.,,,C,Confuses the bar count with centimeters. The fresh bar measures 6 centimeters and represents 104 kilometers; one and a half bars measure 9 centimeters.
 s01-P16-2,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.

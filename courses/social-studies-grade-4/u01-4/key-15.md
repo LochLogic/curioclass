@@ -79,7 +79,7 @@ Look for: Chooses F for statewide coverage.; Names a supported omission; this is
 
 ## s01-A4a
 
-A visitor can use the maps to find natural and political places. C's legend shows that the Mackenzie River is a river, so C helps the visitor find a natural place. D's legend shows that Manitoba is a province, so D helps the visitor find a political place. The maps cannot show which languages people speak there.
+A visitor can use the maps to find natural and political places to visit. C's legend shows that the Mackenzie River is a river, so C helps the visitor find a natural place. D's legend shows that Manitoba is a province, so D helps the visitor find a political place. The maps cannot show which languages people speak there.
 
 Look for: Score only the claim about the visitor's use and the limit here.; Score the details and how they support the claim in A4b.
 
@@ -87,13 +87,13 @@ Look for: Score only the claim about the visitor's use and the limit here.; Scor
 
 The Mackenzie River on C supports finding a natural place. Manitoba on D supports finding a political place.
 
-Look for: Names C and D with a different relevant detail from each, and links both details to the claim in A4a.; Score source-linked evidence and the two links only. Do not award the claim twice.
+Look for: Gives a different relevant detail from Map C and from Map D, and links both details to the claim in A4a. The student does not have to write the map letters if the details show which map each came from.; Score the two map details and the two links only.
 
 ## s01-A4c
 
 A landform researcher asks, 'Where is the Chihuahuan Desert?' The researcher needs the answer to compare deserts. Accept another supported reader, question and benefit.
 
-Look for: States a different reader and question, not the visitor's.; The question can be answered with Map C or D. The student does not have to name the map or answer the question.; Explains why the answer matters to that reader; no personal disclosure.
+Look for: Names a reader other than the visitor and writes a question for that reader. Do not score here whether the map use is different. Score that only in A4c-interpretation.; The question can be answered with Map C or D. The student does not have to name the map or answer the question.; Explains why the answer matters to that reader; no personal disclosure.
 
 ## s01-A2a-outline
 
@@ -121,6 +121,6 @@ Look for: Reads latitude first, then longitude, including both directions.
 
 ## s01-A4c-interpretation
 
-A visitor uses the maps to find natural and political places. Another reader uses Map C to find a desert. These are two good uses of the maps.
+A visitor uses the maps to find natural and political places to visit. A landform researcher uses Map C to find a desert to compare with other deserts. These are two different purposes.
 
-Look for: Identify distinct reasonable uses in A4a and A4c.; Score this comparison once, without awarding the importance criterion again.
+Look for: The visitor's use in A4a and the other reader's use in A4c have different purposes. They may use the same map or detail.; Score only this difference. Do not score the claim, details, reader, question or importance again. No written comparison is needed.
