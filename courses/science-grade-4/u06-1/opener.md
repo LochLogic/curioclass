@@ -16,11 +16,11 @@ Modeling connects reflected light, seeing and cause and effect. Light must reach
 
 ## Expected ideas and response
 
-A reverses light; B omits illumination; C treats shine as emission; I lets light cross an opaque card. Readiness on 93 returns in the fifteen-minute repair on 95. Day 94 preserves the cat hook and initial ideas. Day 96 has ten minutes for seeing and sensing follow-up. Every subsequent repair is five minutes per letter.
+A reverses light; B omits illumination; C treats shine as emission; I lets light cross an opaque card. Readiness on 93 returns in the fifteen-minute repair on 95. Day 94 collects first ideas right after the cat hook, before any teaching about light. The first light arrow waits for day 95. Day 96 has ten minutes for seeing and sensing follow-up. Every subsequent repair is five minutes per letter.
 
 ## Before class and equipment
 
-Print cat-sequence.md, light-record.md and mirror-segments.md. One box/flashlight/toy/card on 95; acrylic mirrors/screens on 96. Adult controls apparatus below eye level; no sun, lasers or glass. Keep aisles lit. Six three-minute box visits fit twenty minutes. Six two-minute mirror visits plus three setup minutes fit fifteen. Cleanup takes five.
+Print cat-sequence.md, light-record.md and mirror-segments.md. One box/flashlight/toy/card on 95; acrylic mirrors/screens on 96. Adult controls apparatus below eye level; no sun, lasers or glass. Keep aisles lit. Three setup minutes, six two-minute box visits, two transition minutes and three teaching minutes fit twenty. Six two-minute mirror visits plus three setup minutes fit fifteen. Cleanup takes five.
 
 ## Fallback and record
 
@@ -32,4 +32,4 @@ Read labels and directions aloud without supplying the answer. Offer enlarged di
 
 ## Boundaries and held cases
 
-Use only the practice pieces named here before the exit. Exit/end prompts come from items.csv, never an improvised parallel. Dedicated assessment sheets stay teacher-held until their day. Print exit: half; at most two judged paper asks per slip. Day 113 puts its plant response in an Exit box. Day 117 assigns one route only. Factual background is in U6 source rows; all situation sequences and fallback outcomes are invented for practice.
+Use only the practice pieces named here before the exit. Exit/end prompts come from items.csv, never an improvised parallel. Dedicated assessment sheets stay teacher-held until their day. Print exit: half; at most two judged paper asks per slip. Day 113 has one eight-minute exit, the seeing model. Day 117 assigns one route only. Factual background is in U6 source rows; all situation sequences and fallback outcomes are invented for practice.

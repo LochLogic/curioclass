@@ -42,5 +42,6 @@ Day 113: [[s06-P113]]
 Chart: ______ Date or source label: ______ One open question: ______
 
 Teacher: present claims separately; no full four-function argument or paired weak-claim revision here.
-On 110, orally connect familiar flower/root sources with reproductive cooperation and the cutting limit.
+On 110, extend the modeled water claim aloud to growth. Keep the cutting limit.
+On 111, join Animal A and B aloud for survival, growth and behavior.
 No complete written model matching the reserved plant brief.

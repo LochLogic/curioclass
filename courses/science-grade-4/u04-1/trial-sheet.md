@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Slope comparison record
+# Water-amount comparison record
 
 [[s04-P59-plan]]
 
@@ -14,20 +14,18 @@ ________________________________________________________________
 
 ________________________________________________________________
 
+Change: ____ Keep matched, with equal slopes: ____
+
+## Day 60
+
 [[s04-P60-measure]]
 
-________________________________________________________________
+Date: ____ Observer: ____ Trial: ____
 
-________________________________________________________________
-
-Change: ____ Keep matched: ____ Date: ____ Observer: ____
-
-| Trial | Slope | Start, cm | End, cm | Travel, cm | Observation |
-|---|---|---|---|---|---|
-| | Gentle | | | | |
-| | Steep | | | | |
-| | Gentle | | | | |
-| | Steep | | | | |
+| Water amount | Start, cm | End, cm | Travel, cm |
+|---|---|---|---|
+| Smaller | | | |
+| Larger | | | |
 
 Reading unresolved: ____ Reason: ____
 

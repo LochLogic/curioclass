@@ -27,7 +27,8 @@ Use M1, then M2 separately.
 
 Rotate the mirror card. Move the outgoing arrow to the new wall direction.
 
-Leave M3 separate. Never join these into the held star path.
+Leave M3 separate here. Segment audit joins a toy-and-mirror route aloud.
+Never use the star or block that route.
 
 Teacher: demonstrate a single segment, then repeat its direction with a paper arrow.
 Six two-minute visits plus three setup minutes fit fifteen minutes.

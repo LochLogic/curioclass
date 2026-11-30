@@ -12,7 +12,7 @@ credit: ours
 
 ## Items
 
-Teacher: keep sealed until day 72. Original diagrams and records are invented for practice. Read prompts neutrally. Keep the classroom model visible only for independent checking, without feedback.
+Teacher: keep sealed until day 72. Original diagrams and records are invented for practice. Read prompts neutrally. Show no class model or answer. Children check only their own response and this record.
 
 ![Invented valley exposure record](assessment-valley.svg)
 

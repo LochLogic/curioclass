@@ -6,25 +6,25 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Separate land-change records
+# Separate land-change cutaways
 
-Invented for practice. The dates describe invented records, not actual collected observations.
+Invented for practice. Each drawing shows how a process can work.
 
-## Day 64 cards
+| Card | How it works |
+|---|---|
+| I | Water in a crack freezes and takes up more room. Ice pushes on the crack's sides. |
+| W | Moving air lifts loose grains. Grains settle where the wind slows. |
+| R | A growing root pushes on both sides of a gap. |
+| B | An animal digs an opening. The soil above has less support. |
+| P | Rain runs downhill. Runoff can carry loose grains. |
+| M | Wetter ground suits plants that need more water. Runoff carries water downhill. |
 
-![Original practice vignettes](process-64.svg)
+Labels: ice, crack side, wind, loose grains, root, gap side, opening, soil above, rain, runoff
 
-| Card | Earlier record | Later record |
-|---|---|---|
-| I | November 2: wet rock S has one narrow crack. | November 7: after freezing, new surfaces separate inside that crack. An unfrozen matched stone stays unchanged. |
-| W | November 3: a cliff face has loose dust. | November 4: dust coats a nearby vertical sticky card after wind. A sheltered card has little dust. |
-| R | November 1: a root sits inside a marked rock gap. | November 8: root and gap are wider between the same marks. |
-| B | November 1: level soil lies beside an empty opening. | November 8: an animal has dug a longer tunnel. The surface above sags. |
-| P | November 1: matched water-needing plants share light and soil. | November 8: watered plants grow; unwatered plants dry. No land grooves are recorded. |
+![Five labeled-part cutaways and a rain and life map](process-64.svg)
 
 [[s04-P64-records]]
 
 ________________________________________________________________
 
 ________________________________________________________________
-

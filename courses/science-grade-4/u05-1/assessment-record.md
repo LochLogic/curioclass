@@ -16,6 +16,7 @@ Leave unavailable or unattempted evidence blank with a note. Use this sheet only
 Accept the child's labeled drawing or dictated explanation. Note neutral reading/scribing separately;
 a language gap does not automatically mean a science gap. Note any content prompting.
 Day 92: E1 six components /12; E2 six /12; revised portfolio two /4.
+The Volcanoes/exception cell has 2 points: 1 for the volcano pattern in E1-account and 1 for E1-exception.
 Score portfolio once, from day 88 work revised day 90. Keep /24 new case and /4 separate.
 Keep originals. Day 93 gets dated revision notes beside first marks, no hidden rescore.
 Do not credit invented records as firsthand observations. Failed designs can earn full reasoning credit.

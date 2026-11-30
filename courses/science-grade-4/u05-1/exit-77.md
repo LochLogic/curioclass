@@ -11,7 +11,7 @@ exit: half
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Inset Q shows a curved earthquake chain and one isolated island dot. Mark two observations on the inset.
+**1.** Invented for practice. Mark two observations on this inset.
 
 ![Day 77 reserved stimulus](exit-77.svg)
 

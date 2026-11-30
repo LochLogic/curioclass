@@ -38,7 +38,7 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-After gentle bending or sideways shifting:
+How the bands and tokens moved, from the marked top:
 
 {sketch}
 

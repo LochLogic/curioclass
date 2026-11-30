@@ -32,4 +32,4 @@ Read labels and directions aloud without supplying the answer. Offer enlarged di
 
 ## Boundaries and held cases
 
-Use only the practice pieces named here before the exit. Exit/end prompts come from items.csv, never an improvised parallel. Dedicated assessment sheets stay teacher-held until their day. Print exit: half; at most two judged paper asks per slip. Day 113 puts its plant response in an Exit box. Day 117 assigns one route only. Factual background is in U6 source rows; all situation sequences and fallback outcomes are invented for practice.
+Use only the practice pieces named here before the exit. Exit/end prompts come from items.csv, never an improvised parallel. Dedicated assessment sheets stay teacher-held until their day. Print exit: half; at most two judged paper asks per slip. Day 113 has one eight-minute exit, the seeing model. Day 117 assigns one route only. Factual background is in U6 source rows; all situation sequences and fallback outcomes are invented for practice.

@@ -12,7 +12,7 @@ credit: ours
 
 ## Items
 
-The additional records are invented for practice. Record your own live slope measurements.
+The additional records are invented for practice. Record your own live slope measurements. If travel is less than one ruler step, write: less than 1 cm, unresolved.
 
 [[s04-E1-measure]]
 

@@ -320,10 +320,8 @@ s04-X57-model,The drawing proves exactly when every rock fell.,,,x,Error x: Unsu
 s04-X58,Only carrying occurred because weathering must move material.,,,A,Error A: Only carrying occurred because weathering must move material.
 s04-X59-plan,Change both because any difference proves the grain-size effect.,,,C,Error C: Change both because any difference proves the grain-size effect.
 s04-X60-record,Keep only trial 1 because it supports the cause.,,,C,Error C: Keep only trial 1 because it supports the cause.
-s04-X61,Clay cannot weather while its pieces stay together.,,,A,Error A: Clay cannot weather while its pieces stay together.
 s04-X62-graph,"High flow always goes farther, so omit low-flow 8.",,,C,"Error C: High flow always goes farther, so omit low-flow 8."
 s04-XB62-process,Distance cannot show erosion because no rock broke.,,,A,Error A: Distance cannot show erosion because no rock broke.
-s04-X63,Two repeats prove pebbles caused it even though tilt also changed.,,,C,Error C: Two repeats prove pebbles caused it even though tilt also changed.
 s04-XB64-ice,No weathering occurred because nothing traveled.,,,A,Error A: No weathering occurred because nothing traveled.
 s04-XB64-wind,Dust must have been newly broken by wind.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-XB64-root,Living things cannot change land.,,,D,Error D: Living things cannot change land.
@@ -336,39 +334,23 @@ s04-X67,All layers were land because upper roots prove every environment.,,,x,Er
 s04-X68,"Lowest always means oldest, even after overturning.",,,F,"Error F: Lowest always means oldest, even after overturning."
 s04-X69,The channel must always have occupied its present position.,,,H,Error H: The channel must always have occupied its present position.
 s04-X70,The river always occupied exactly its present position.,,,H,Error H: The river always occupied exactly its present position.
-s04-E1-measure,I wrote expected readings without observing.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-E1-cause,One trial proves slope caused it even if water changed.,,,C,Error C: One trial proves slope caused it even if water changed.
-s04-E1-ice,Neither weathered because pieces did not travel.,,,A,Error A: Neither weathered because pieces did not travel.
-s04-E1-wind,Moving grains prove new rock breakage.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-E1-animal,Only plants can change land.,,,D,Error D: Only plants can change land.
-s04-E1-rain,Rain changes grooves but cannot affect which plants live.,,,E,Error E: Rain changes grooves but cannot affect which plants live.
-s04-E2-order,All layers formed together in the same environment.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-E2-match,Matching colors prove all exposures are the same.,,,G,Error G: Matching colors prove all exposures are the same.
-s04-E2-deform,The break happened before any layer existed.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-E2-cut,Today's river always occupied this notch.,,,H,Error H: Today's river always occupied this notch.
 s04-E2-limit,Every feature appeared at once because it is visible now.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P57-notice,The image gives an exact age.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P57-initial,My first guess proves the cause.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P57-slow,Deep channels must form in one event.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-P58-sort,Cracks cannot weather unless they travel.,,,A,Error A: Cracks cannot weather unless they travel.
 s04-P59-response,Prettier barriers work better without evidence.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-P59-plan,Change slope and water to prove slope caused it.,,,C,Error C: Change slope and water to prove slope caused it.
 s04-P59-baseline,Every final crack must be new.,,,C,Error C: Every final crack must be new.
 s04-P60-measure,Replace failed readings with expected results.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P61-clay,Rock never changes because clay did not.,,,B,Error B: Rock never changes because clay did not.
 s04-P61-abrasion,Moving stones must be smaller.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P62-retrieve,Unequal intervals can stand for equal counts.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P62-graph,Omit inconvenient results to prove a cause.,,,C,Error C: Omit inconvenient results to prove a cause.
-s04-P63-paper,Repeats prove every possible setting.,,,C,Error C: Repeats prove every possible setting.
 s04-P64-records,Living things cannot change land.,,,D,Error D: Living things cannot change land.
-s04-P65-retrieve,Any planted slope must always lose less soil.,,,C,Error C: Any planted slope must always lose less soil.
 s04-P65-measure,This proves only roots caused every difference.,,,C,Error C: This proves only roots caused every difference.
 s04-P66-revise,A tray proves an exact canyon rate.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P66-records,Rain cannot affect which plants survive.,,,E,Error E: Rain cannot affect which plants survive.
 s04-P67-retrieve,Any loose shell proves a recent sea.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P67-build,Clay gives exact rock ages.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
-s04-P67-cards,Similar colors prove one environment.,,,G,Error G: Similar colors prove one environment.
-s04-P68-model,Lowest always means oldest after any bending.,,,F,Error F: Lowest always means oldest after any bending.
 s04-P68-photo,Lowest on the screen always means oldest.,,,F,Error F: Lowest on the screen always means oldest.
 s04-P69-notes,A source proves any story I prefer.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
 s04-P69-accounts,Colors alone prove every match.,,,G,Error G: Colors alone prove every match.
@@ -379,7 +361,6 @@ s04-P73-change,My explanation changed because it is longer.,,,x,Error x: Unsuppo
 s04-P57-questions,I know everything already.,,,x,Error x: no question about the phenomenon.
 s04-P62-arrows,Every movement proves weathering because weathering means travel.,,,A,Error A: confuses breaking with carrying.
 s04-P73-rock,"It did not move, so it cannot weather.",,,A,Error A: Repair the stated misconception using the assigned record.
-s04-P73-land,Plants and animals cannot change land.,,,D,Error D: Repair the stated misconception using the assigned record.
 s04-P73-layer,Lowest always means oldest after any change.,,,F,Error F: Repair the stated misconception using the assigned record.
 s04-P73-history,Colors alone prove every match.,,,G,Error G: Repair the stated misconception using the assigned record.
 s04-P73-ruler,Travel is 8 centimeters.,,,x,Error x: End reading substituted for travel.
@@ -420,7 +401,6 @@ s05-X78-land,B; the dark center matches the high rim.,,,x,"Error x: Choice plus 
 s05-X78-depth,The dark seafloor strip is higher.,,,H,Error H: Apply separate seafloor key.
 s05-X79-table,Leave out T because the ocean floor is flat.,,,A,Error A: Three faithful rows.
 s05-X79-pattern,The ocean floor is flat.,,,A,Error A: Bounded land/seafloor pattern from the cards.
-s05-X80-table,Put every earthquake at a coastline.,,,B,Error B: Faithful three-row extension.
 s05-X80-exception,No dots means no hazard.,,,C,Error C: Pattern with the off-chain exception retained.
 s05-X82-fit,Other places are safe because this event was here.,,,C,Error C: Relational location comparison.
 s05-X82-limit,Other places are safe because this event was here.,,,C,Error C: One warranted one-event limit.
@@ -530,39 +510,21 @@ s05-P91-protect,Information alone ends the process.,,,F,Error F: Record the spec
 s05-P93-repair,An empty map region guarantees safety.,,,C,Error C: Record the specific evidence gap.
 s05-P93-revise,Erase the first response and copy an answer without evidence.,,,x,Error x: Record the specific evidence gap.
 s06-X94,Eyes light the path,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X95,Eyes light the wall,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X95,No source is needed,,,B,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X96,Eye-mirror-star,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X96,Light crosses the opaque card,,,I,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X97,Eyes make shine,,,C,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X98,Eye light reaches the spoon,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X98,It stays visible without light,,,B,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X99,Whiskers command legs directly,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X100,Ears directly command the neck,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X101,Remembered signals cannot guide action,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X101,Eyes command legs directly,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X102,Nose and ears command movement without brains,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X103,Remembered meaning cannot guide action,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X104,Only outside parts can help,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X105,Inside parts cannot contribute to these jobs,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X106,A proves what roots did,,,H,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X106,Only outside parts transport water,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X107,Cutting proves root uptake,,,H,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X107,Only outside parts matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X108,Petals alone produce seeds,,,G,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X109,Only outside parts help,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X110,Outside parts alone suffice,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X110,Petals alone make seeds,,,G,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X111,"Only beak, skin and wings matter",,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X112,Inside stem paths cannot contribute to water supply.,,,F,Excludes internal transport despite the matched broken/intact evidence.
-s06-X112,Only outside structures matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X113,Eye lights stone,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X114,Eyes light the insect,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X114,Learning cannot affect action,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X114,Petals alone make seeds,,,G,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X94-model,Eyes light the path.,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X103-test,Remembered meaning cannot guide action.,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
-s06-X112-animal,Only outside structures matter.,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X113-response,Ears command movement directly.,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-P113-plant,Only outside parts supply the plant.,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-R1,Open eyes light the toy.,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
@@ -628,7 +590,6 @@ s06-P103-meaning,Learned meanings cannot guide action,,,E,Anticipated; identify 
 s06-P103-limit,The token proves sense organs directly command movement,,,D,Anticipated; identify this stated idea only.
 s06-P99-repair,Eyes see the object without illumination,,,B,Diagnose this stated idea only; omissions receive descriptive feedback.
 s06-X102,Remembered signals cannot guide action,,,E,Diagnose this stated idea only; omissions receive descriptive feedback.
-s06-X103,Ears directly command movement,,,D,Diagnose this stated idea only; omissions receive descriptive feedback.
 s06-X103-test,Ears directly command movement,,,D,Diagnose this stated idea only; omissions receive descriptive feedback.
 s06-C99,The receiving organ directly commands movement,,,D,Anticipated; identify this stated idea only.
 s06-C100,The counts show eyes directly commanding fingers,,,D,Anticipated; identify this stated idea only.
@@ -766,3 +727,43 @@ C-R76-model,The stream ends before it reaches the lake.,,,x,Error x: A model con
 s06-X97,Open eyes can see with no light.,,,B,Error B: Predicts seeing without illumination.
 s06-E3-limit,Folding proves the leaves are protected.,,,x,Error x: Claims more than the record establishes; an evidence gap.
 s06-E4-limit,The record proves every pup survives.,,,x,Error x: Claims more than the record establishes; an evidence gap.
+s04-P67-cards,The shell guide must be the oldest layer.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
+s04-P68-model,"The lowest band is always the oldest, even in the folded end.",,,F,"Error F: The lowest band is always the oldest, even in the folded end."
+s04-P58-sort,Path T needs a travel arrow because weathering must move rock.,,,A,Error A: Path T needs a travel arrow because weathering must move rock.
+s04-P59-plan,Change slope and water to prove water caused it.,,,C,Error C: Change slope and water to prove water caused it.
+s04-X61,Touching pieces cannot weather because they did not travel.,,,A,Error A: Touching pieces cannot weather because they did not travel.
+s04-X63,Repeats isolate pebbles even with different slopes.,,,C,Error C: Repeats isolate pebbles even with different slopes.
+s04-P63-paper,Three repeats prove this for every river.,,,C,Error C: Three repeats prove this for every river.
+s04-P65-retrieve,Nothing can slow moving soil.,,,x,Error x: Unsupported or incomplete evidence; silence alone is not a misconception.
+s04-E1-measure,Nothing eroded because no rock broke.,,,A,"Error A when stated. Missing or wrong readings are measurement gaps, not error C."
+s04-E1-cause,Unequal water would still isolate slope.,,,C,Error C: Unequal water would still isolate slope.
+s04-E1-ice,No travel means neither stone weathered.,,,A,Error A: No travel means neither stone weathered.
+s04-E1-wind,Erosion requires freshly broken rock.,,,A,Error A: Erosion requires freshly broken rock.
+s04-E1-animal,Living things cannot change land.,,,D,Error D: Living things cannot change land.
+s04-E1-rain,Rain cannot affect which plants grow.,,,E,Error E: Rain cannot affect which plants grow.
+s04-E2-order,Even overturned layers must have their oldest layer lowest.,,,F,Assign F only when stated. Another order gap is an evidence gap.
+s04-E2-match,Matching color alone proves a match.,,,G,Error G: Matching color alone proves a match.
+s04-E2-deform,"Lowest is always oldest, regardless of overturning.",,,F,Assign F only when stated. An incomplete event order is an evidence gap.
+s04-E2-cut,"This river always occupied this notch, before the layers.",,,H,"Error H: This river always occupied this notch, before the layers."
+s04-P73-land,Living things cannot change land.,,,D,Repair the stated misconception using the assigned card.
+s05-E1-exception,All earthquakes occur at coastlines.,,,B,"Error B: makes a coastline pattern exclusive and leaves out the far-inland earthquake. Without that stated idea, a missing exception is an evidence gap."
+s06-X95,The eyes need to send stronger light,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X96,Eye light reaches the star,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X96,The star stays visible through the opaque card,,,I,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X98,The eye lights the spoon,,,A,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X98,An open view alone keeps it visible,,,B,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X99,Whiskers command the legs directly,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X100,The order proves ears directly command the neck,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X101,Hiding the card erases its remembered meaning,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X102,Nose and ears command legs directly,,,D,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X103,A hidden bell cannot guide action through remembered meaning,,,E,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X103,Ears command movement without processing,,,D,Diagnose this stated idea only; omissions receive descriptive feedback.
+s06-X105,Only outside parts can help a plant function,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X106,A proves the roots took up water,,,H,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X107,The rootless cutting proves what roots did,,,H,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X107,Inside paths have no role,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X109,Only skin and legs matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X111,The beak and feathers alone do every job,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X112-animal,Only outside fur and legs matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X112,Only outside leaves matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
+s06-X110,Our rootless cutting proves Q's root uptake,,,H,Error H: claims root uptake from a cutting that has no roots.

@@ -10,14 +10,23 @@ credit: ours
 
 [[s04-P63-paper]]
 
-________________________________________________________________
+**Setup W.** Invented for practice.
 
-________________________________________________________________
+Two trays share one slope, one kind of damp sand and one pouring spot. One tray gets one cup of water. The other gets two cups. The test is repeated three times.
 
-Condition held: ____ Condition changed: ____
+Labels: water amount, slope, sand, pouring spot
 
-Evidence that supports the claim: ____
+Changed: ________________ Matched: _______________________
 
-Untested setting: ____
+| Observation | Statement |
+|---|---|
+| 1. The two-cup front went farther in every repeat. | A. More water moved this sand farther here. |
+| 2. Some sand stayed at the start line. | B. Not all of the sand moved. |
+
+1 goes with ___. 2 goes with ___.
+
+Settings: one cup, two cups, a gravel slope, a real river
+
+Tested: _________________ Untested: ______________________
 
 Model limit: loose grains are not solid canyon walls.

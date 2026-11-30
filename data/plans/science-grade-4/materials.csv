@@ -137,7 +137,7 @@ trial-sheet.md,59,59 60,teacher envelope until named day; student folder after u
 barrier-response.md,59,59,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-1/barrier-response.md; print only named day; 14 point type.
 abrasion-sheet.md,61,61,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/abrasion-sheet.md; print only named day; 14 point type.
 graph-sheet.md,62,62,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/graph-sheet.md; print only named day; 14 point type.
-claim-cards.md,63,63,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/claim-cards.md; print only named day; 14 point type.
+claim-cards.md,63,63 73,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/claim-cards.md; print only named day; 14 point type.
 process-cards.md,64,64 73,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/process-cards.md; print only named day; 14 point type.
 plant-sheet.md,65,65 70,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/plant-sheet.md; print only named day; 14 point type.
 revision-sheet.md,66,66 70,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/revision-sheet.md; print only named day; 14 point type.
@@ -155,12 +155,9 @@ exit-59.md,59,59,teacher envelope until named day; student folder after use,stud
 exit-60.md,60,60,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-1/exit-60.md; print only named day; 14 point type.
 exit-61.md,61,61,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-61.md; print only named day; 14 point type.
 exit-62.md,62,62,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-62.md; print only named day; 14 point type.
-exit-box-62.md,62,62,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-box-62.md; print only named day; 14 point type.
 exit-63.md,63,63,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-63.md; print only named day; 14 point type.
 exit-64.md,64,64,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-64.md; print only named day; 14 point type.
-exit-box-64.md,64,64,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-box-64.md; print only named day; 14 point type.
 exit-65.md,65,65,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-65.md; print only named day; 14 point type.
-exit-box-65.md,65,65,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-box-65.md; print only named day; 14 point type.
 exit-66.md,66,66,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-2/exit-66.md; print only named day; 14 point type.
 exit-67.md,67,67,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-3/exit-67.md; print only named day; 14 point type.
 exit-68.md,68,68,teacher envelope until named day; student folder after use,student,courses/science-grade-4/u04-3/exit-68.md; print only named day; 14 point type.
@@ -177,12 +174,11 @@ two baking trays,59,60 65 71,labeled unit 4 storage; originals in class folder,r
 equal water cups,59,59 60 65 71,labeled unit 4 storage; originals in class folder,room,No milliliter conversion.
 ruler,60,60 65 71,labeled unit 4 storage; originals in class folder,student,Whole-centimeter step; keep beside dry edge.
 catch bucket and spill cloths,59,59 60 61 65 71,labeled unit 4 storage; originals in class folder,room,Settle sediment; solids never down sinks.
-splash goggles,59,59 60 61 65 71 104 107 108,labeled unit 4 storage; originals in class folder,student,All present; clean in five cleanup minutes.
+splash goggles,59,59 60 61 65 71 104 107 108,labeled unit 4 storage; originals in class folder,student,"All present, adults included, from setup through cleanup; without enough, use the records. Clean in five cleanup minutes."
 soap and running water,59,59 60 61 65 67 68 71,labeled unit 4 storage; originals in class folder,room,Two wet handlers on tray days; stagger pairs during clay work.
 matched clay samples and plastic freezer containers,59,59 61,labeled unit 4 storage; originals in class folder,room,"Adult freezer, loose lids and headspace."
 two secured plastic jars and soft stone pieces,61,61,labeled unit 4 storage; originals in class folder,room,"Wet gentle enclosed abrasion, adult only."
 untreated rooted turf and gloves,65,65,labeled unit 4 storage; originals in class folder,room,Check allergies; turf differs from bare sand beyond roots.
-"modeling clay, blunt slicer and large tokens",67,67 68,labeled unit 4 storage; originals in class folder,group,Check ingredients/allergies; count tokens out and back.
 canyon-photo.jpg,57,57 66 70,labeled unit 4 storage; originals in class folder,room,Credit in sources.csv; hook.svg is invented fallback.
 folded-rock.jpg,68,68,labeled unit 4 storage; originals in class folder,room,Photo-sheet.md has credit; fold-practice.svg is invented fallback.
 hook.svg,57,57,named-day teacher envelope; then student folder,student,Original vector in courses/science-grade-4/u04-1/; held diagrams opened only on named day.
@@ -242,7 +238,7 @@ cat picture sequence,94,94 97 98 113,unit 6 folder,room,"courses/science-grade-4
 light condition sheet and Light L,95,95 96 97 98 113 114 117,unit 6 folder,student,"courses/science-grade-4/u06-1/light-record.md; actual first, then labeled invented L after failure or no kit."
 light-box apparatus,95,95,adult storage,room,"Box, flashlight, toy, opaque card; six three-minute visits plus transitions; adult controls source, aisles lit."
 mirror segment cards and apparatus,96,96,adult storage,room,"courses/science-grade-4/u06-1/mirror-segments.md; acrylic mirrors, flashlight and screens. Six two-minute visits plus three setup minutes; paper fallback."
-role and input cards,95,95 96 99 100 101 102 103 104 114 117,unit 6 folder,group,"courses/science-grade-4/u06-2/role-cards.md; only eye and ear inputs on 95 and 96, brain withheld until 99."
+role and input cards,95,95 96 99 100 101 102 103 104 113 114 117,unit 6 folder,group,"courses/science-grade-4/u06-2/role-cards.md; only eye and ear inputs on 95 and 96, brain withheld until 99."
 protected catch station,100,100,adult storage,room,"Soft ruler/mat, clear enclosure, two impact goggles, cleaning/drying supplies; six three-minute groups. Failed protection uses Catch C."
 catch sheet and Catch C,100,100,unit 6 folder,student,"courses/science-grade-4/u06-2/catch-record.md; ones, no time/distance."
 signal cards and tally sheet,101,101 102 103 104 114 117,unit 6 folder,group,"courses/science-grade-4/u06-2/signal-record.md; square/diamond action cards; only tally grid and Signal S printed from shared piece, exact five-cue rounds, invented S fallback. Retained counts/S support scheduled repair on 102 and 103."
@@ -311,3 +307,6 @@ courses/science-grade-4/u01-4/exit-013.md,13,13,covered assessment envelope,stud
 Individual s02-X20-wire record,20,20 21 22,section 2.2 folder: x20-wire-record.md,room,"Teacher-only dated observation record. Use existing personal turns, no additional interview. Missing equipment stays not yet seen."
 Individual s02-X25-build record,25,25,section 2.3 folder: x25-build-record.md,room,"Teacher-only dated observation record. Use existing personal turns, no additional interview. Missing equipment stays not yet seen."
 Individual s02-X28-retest record,28,28,section 2.3 folder: x28-retest-record.md,room,"Teacher-only dated observation record. Use existing personal turns, no additional interview. Missing equipment stays not yet seen."
+modeling clay and large tokens,67,67 68,labeled unit 4 storage; originals in class folder,group,"Check ingredients/allergies; three tokens per stack, counted out and back. Adult cuts before day 68 class; no cutter at tables."
+blunt slicer,68,68,"adult-only storage, away from children",room,Adult only. Every cut is made before day 68 class; stored before children handle stacks.
+exit-58.svg,58,58,named-day teacher envelope; then student folder,student,Original vector in courses/science-grade-4/u04-1/; held diagrams opened only on named day.

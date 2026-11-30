@@ -17,7 +17,7 @@ Record your own observations. Do not copy a predicted result.
 | Gentle slope | | | | |
 | Steep slope | | | | |
 
-Whole centimeters only. Travel is end minus start.
+Whole centimeters only. Travel is end minus start. If travel is less than one ruler step, write: less than 1 cm, unresolved.
 
 | Other group repeat | Gentle travel, cm | Steep travel, cm |
 |---|---|---|

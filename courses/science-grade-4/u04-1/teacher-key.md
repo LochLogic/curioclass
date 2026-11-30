@@ -12,7 +12,7 @@ Teacher only. Print in Before class. Never project this piece or put it on stude
 
 ## s04-X57-model (day 57)
 
-Shape: Produce a tentative blockage model labeled with two observations.
+Shape: Draw one annotated tentative blockage model.
 
 Answer: The stream ends at rubble; rubble spreads outward. Maybe fallen material blocked it.
 
@@ -32,23 +32,23 @@ Look-fors: Look for the stated observation and its evidence link: Do the fallen 
 
 Meets: Do the fallen pieces match rock on the nearby wall? Accept another relevant answerable evidence question. | Does not meet: How old is every river in the world? (error x).
 
-Hand back: day 58, Return.
+Hand back: none. Spare: kept in the data, printed on no page.
 
 ## s04-X58 (day 58)
 
-Shape: Interpret linked before-and-after evidence for both breaking and carrying.
+Shape: Identify diagnostic features in a previously unseen paired record.
 
-Answer: Both: the missing corner supports breaking; its matching fragment below the ledge supports carrying.
+Answer: Both. V's missing corner and its matching fragment support breaking. The fragment's new place below the ledge supports carrying.
 
-Look-fors: Look for the stated observation and its evidence link: Both: the missing corner supports breaking; its matching fragment below the ledge supports carrying.
+Look-fors: Marks V's missing corner, or its match with the fragment, for breaking. | Marks the fragment's new place below the ledge for carrying. | Shows that the record supports both.
 
-Meets: Both: the missing corner supports breaking; its matching fragment below the ledge supports carrying. | Does not meet: Only carrying occurred because weathering must move material. (error A).
+Meets: I marked the missing corner for breaking and the fragment below the ledge for carrying, so both happened. | Does not meet: Only carrying occurred because weathering must move material. (error A).
 
 Hand back: day 59, response.
 
 ## s04-X59-plan (day 59)
 
-Shape: Repair one confounded tray plan.
+Shape: Repair one confounded tray comparison.
 
 Answer: Use identical sand; change pouring position. Measure front movement from its start in centimeters. Alternatively fix position and vary grain size.
 
@@ -72,25 +72,13 @@ Hand back: day 60, Return.
 
 ## s04-X60-record (day 60)
 
-Shape: Draw one qualified conclusion from a supplied conflicting record.
+Shape: Draw one qualified causal conclusion from a supplied conflicting-results table.
 
 Answer: No consistent effect is established. Edge went farther in trial 1; center went farther in trial 2.
 
 Look-fors: Uses both trials. | Says neither position went farther every time. | Draws no consistent effect.
 
 Meets: Edge won once and center won once, so I cannot say position has a steady effect. | Does not meet: Keep only trial 1 because it supports the cause. (error C).
-
-Hand back: day 61, Compare controls.
-
-## s04-X60-cause (day 60)
-
-Shape: Plan one more controlled trial after conflicting records.
-
-Answer: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results.
-
-Look-fors: Tests both positions. | Keeps other conditions equal. | Keeps both results.
-
-Meets: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results. | Does not meet: Run only edge pouring because it won trial 1. (error C).
 
 Hand back: day 61, Compare controls.
 
@@ -106,11 +94,11 @@ Hand back: day 58, Return.
 
 ## s04-P57-initial (day 57)
 
-Answer: Maybe repeated carrying deepened it; I need evidence. Accept observation-linked tentative alternatives.
+Answer: Arrows such as: water carries grains, might lead to a deeper channel. I need evidence. Accept observation-linked tentative alternatives with one uncertain part.
 
-Look-fors: Look for the stated observation and its evidence link: Maybe repeated carrying deepened it; I need evidence. Accept observation-linked tentative alternatives.
+Look-fors: Uses arrows for a tentative change, apart from the sketch. | Links the idea to something visible. | Marks one uncertain part.
 
-Meets: Maybe repeated carrying deepened it; I need evidence. Accept observation-linked tentative alternatives. | Does not meet: My first guess proves the cause. (error x).
+Meets: Water carries grains away, which might lead to a deeper channel. I am least sure how long it took. | Does not meet: My first guess proves the cause. (error x).
 
 Hand back: day 58, Return.
 
@@ -126,31 +114,31 @@ Hand back: day 58, Return.
 
 ## s04-P58-sort (day 58)
 
-Answer: Marked-grain motion supports carrying; a stationary widening crack supports breakage.
+Answer: Gully G: an arrow joins the loose sediment to the place where it stops, labeled carrying. Path T: breaking is written beside the widening crack, with no travel arrow.
 
-Look-fors: Look for the stated observation and its evidence link: Marked-grain motion supports carrying; a stationary widening crack supports breakage.
+Look-fors: Joins Gully G's loose sediment to where it stops. | Writes carrying on that route and breaking beside Path T's crack. | Gives Path T no travel arrow.
 
-Meets: Marked-grain motion supports carrying; a stationary widening crack supports breakage. | Does not meet: Cracks cannot weather unless they travel. (error A).
+Meets: My arrow goes past the bend and says carrying. I wrote breaking by the crack. No pieces traveled. | Does not meet: Path T needs a travel arrow because weathering must move rock. (error A).
 
 Hand back: day 59, response.
 
 ## s04-P59-response (day 59)
 
-Answer: Water carries grains away; compare retained and escaped material with matched bare conditions.
+Answer: Describe actual grains leaving, remaining or caught. Compare bare and cloth-barrier results under matched pouring. State no detected difference if observed. Invented fallback supports practice only.
 
-Look-fors: Look for the stated observation and its evidence link: Water carries grains away; compare retained and escaped material with matched bare conditions.
+Look-fors: Look for accurate carrying observations and a matched comparison; accept no detected movement or difference. Do not require a successful barrier result.
 
-Meets: Water carries grains away; compare retained and escaped material with matched bare conditions. | Does not meet: Prettier barriers work better without evidence. (error x).
+Meets, invented illustration: Grains left the bare patch; fewer escaped the cloth barrier under equal pouring. | Does not meet: Prettier barriers work better without evidence. (error x).
 
 Hand back: day 60, Return.
 
 ## s04-P59-plan (day 59)
 
-Answer: Change slope only; match water, sand, moisture and pouring; measure front movement from start.
+Answer: Change only the water amount. Keep slope, sand, moisture and pouring position the same. Measure how far the sediment front travels from its start mark, in centimeters.
 
-Look-fors: Look for the stated observation and its evidence link: Change slope only; match water, sand, moisture and pouring; measure front movement from start.
+Look-fors: Changes only the water amount. | Keeps slope, sand, moisture and pouring position matched. | Measures the sediment front from its start mark in centimeters.
 
-Meets: Change slope only; match water, sand, moisture and pouring; measure front movement from start. | Does not meet: Change slope and water to prove slope caused it. (error C).
+Meets: I will use one cup, then two cups. The slopes, sand, dampness and pouring spot stay the same. I will measure the sand front from the start mark in centimeters. | Does not meet: Change slope and water to prove water caused it. (error C).
 
 Hand back: day 60, Return.
 
@@ -166,11 +154,11 @@ Hand back: day 60, Return.
 
 ## s04-P60-measure (day 60)
 
-Answer: Independent actual readings with conditions, trials, starts, ends and units; unresolved readings identified.
+Answer: Each child marks the start and end for both water amounts, with the trial number and centimeters. Unresolved readings keep their reason. Supplied R60 readings stay labeled and earn no firsthand credit.
 
-Look-fors: Look for the stated observation and its evidence link: Independent actual readings with conditions, trials, starts, ends and units; unresolved readings identified.
+Look-fors: Marks each start and end in whole centimeters. | Records the trial number and both water amounts at equal slopes. | Keeps supplied or unresolved readings labeled.
 
-Meets: Independent actual readings with conditions, trials, starts, ends and units; unresolved readings identified. | Does not meet: Replace failed readings with expected results. (error x).
+Meets: Trial 2: smaller water went from 0 to my marked reading, and larger water to its mark. Both are my own readings in centimeters. | Does not meet: Replace failed readings with expected results. (error x).
 
 Hand back: day 61, Compare controls.
 

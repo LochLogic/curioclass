@@ -11,7 +11,7 @@ exit: half
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Map J shows an ocean earthquake chain and a continental volcano chain. One volcano lies away from that chain. Add the observations to the feature/location table.
+**1.** Invented for practice. Add this map's observations to the feature and location table.
 
 ![Day 80 reserved stimulus](exit-80.svg)
 

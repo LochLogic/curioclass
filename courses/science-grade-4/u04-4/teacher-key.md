@@ -10,169 +10,80 @@ credit: ours
 
 Teacher only. Print in Before class. Never project this piece or put it on student cards. Readiness reuses s03-R56 and remains diagnostic. Accept equivalent evidence-linked wording, dictation or labeled drawings. A language gap alone is not a content error. Formative categories and assessment points stay on their separate records.
 
+Days 72 and 73 are in teacher-key-2.md.
+
 ## s04-E1-measure (day 71)
 
-Shape: Independently measure a new matched slope comparison.
+Shape: Measure one new pair of slopes unaided and mark the carrying seen.
 
-Answer: Record your actual gentle and steep distances from start marks in centimeters. Describe observed grains leaving the patch, or accurately state no detected movement.
+Answer: Each child's own gentle and steep movements in centimeters, each with its condition, plus the carried grains the child saw. A tie is kept. Movement under one ruler step is less than 1 centimeter, unresolved, not zero.
 
-Look-fors: M, 2 points: both labeled distances, start marks and units. | T, 2 points: visible carrying evidence or accurate no-detected-movement account. Missing firsthand measurements stay blank, not fabricated.
+Look-fors: M, 2 points: both own movements, each with its condition and centimeters. | T, 2 points: marks grains seen being carried, or says none were seen. | Missing readings stay blank, and no altered reading earns credit. A missing or wrong reading is a measurement gap, not error C.
 
-Meets (illustrative invented readings only): Gentle 1 cm, steep 5 cm from their starts. Grains moved out of the patch. | Does not meet: I wrote expected readings without observing. (error x).
+Meets (illustrative invented readings only): Gentle 2 cm, steep 6 cm. I marked grains that I saw leave the patch. | Does not meet: Nothing eroded because no rock broke. (error A).
 
 Hand back: day 73, Revision; day 75, assessment.
 
 ## s04-E1-cause (day 71)
 
-Shape: Explain cause and limit from firsthand repeated records.
+Shape: Explain a slope effect from the pooled live record.
 
-Answer: Use all valid repeats; support a slope effect only if observed. Match sand, moisture, water and pouring. A tray cannot give a canyon-cutting rate.
+Answer: Use all valid repeats. Support a slope effect only if the repeats agree. Name one matched condition, such as sand, moisture, water or pouring position, or one limit. A tray cannot give the rate for a solid-rock canyon.
 
-Look-fors: R, 2 points: repeated comparisons support or limit cause. | C, 2 points: maintained control and justified limitation.
+Look-fors: R, 2 points: all valid repeats compared, and disagreement kept. | C, 2 points: one matched condition or one justified limit.
 
-Meets (illustrative invented readings only): Gentle 1, 2, 1 cm; steep 5, 6, 5 cm. All three repeats favor steep with equal water and sand. A tray cannot set a canyon rate. | Does not meet: One trial proves slope caused it even if water changed. (error C).
+Meets (illustrative invented readings only): Gentle 2 and 3 cm; steep 6 and 5 cm. Both repeats went farther on the steep slope, with equal water. | Does not meet: Unequal water would still isolate slope. (error C).
 
 Hand back: day 73, Revision.
 
 ## s04-E1-ice (day 71)
 
-Shape: Reject a unique cause when treatment and control change equally.
+Shape: Judge causal isolation from an equally changing control.
 
-Answer: Both weathered, but the control changed equally, so freezing alone is not established.
+Answer: No. Both cracks widened equally, so the unfrozen control changed too and freezing is not isolated. Both stones weathered without travel.
 
-Look-fors: I, 2 points: both changed; the equal control change prevents a unique freezing claim.
+Look-fors: I, 2 points: freezing is not isolated, linked to the equal crack change in the unfrozen stone.
 
-Meets: Both weathered, but the control changed equally, so freezing alone is not established. | Does not meet: Neither weathered because pieces did not travel. (error A).
+Meets: No. The unfrozen stone cracked just as much, so freezing alone is not shown. | Does not meet: No travel means neither stone weathered. (error A).
 
 Hand back: day 73, Revision.
 
 ## s04-E1-wind (day 71)
 
-Shape: Identify carrying from tracked grains with unchanged sizes.
+Shape: Separate established carrying from unestablished breaking using grain identity.
 
-Answer: Carrying: marked grains moved into the pile. New size changes or breakage were not shown.
+Answer: Carrying. The marked grains changed position into the pile. Their sizes did not visibly change, so breaking is not established.
 
-Look-fors: W, 2 points: carrying linked to tracked position; no unsupported breakage.
+Look-fors: W, 2 points: carrying linked to the marked grains and their new position; no unsupported breaking.
 
-Meets: Carrying: marked grains moved into the pile. New size changes or breakage were not shown. | Does not meet: Moving grains prove new rock breakage. (error x).
+Meets: Carrying, because the marked grains moved into the pile. Their sizes do not show breaking. | Does not meet: Erosion requires freshly broken rock. (error A).
 
 Hand back: day 73, Revision.
 
 ## s04-E1-animal (day 71)
 
-Shape: Use animal-exclusion evidence to evaluate a plants-only claim.
+Shape: Reject a plant-required claim from an animal-exclusion record.
 
-Answer: No plant is needed here: the animal redistributes soil while the excluded patch stays unchanged.
+Answer: Yes. The animal moved soil onto the bare surface, while the patch without animals stayed unchanged. No plant was needed.
 
-Look-fors: O, 2 points: animal redistribution linked to exclusion evidence.
+Look-fors: O, 2 points: yes, linked to the moved soil and the unchanged patch.
 
-Meets: No plant is needed here: the animal redistributes soil while the excluded patch stays unchanged. | Does not meet: Only plants can change land. (error D).
+Meets: Yes. The animal moved soil with no plants there. The patch without animals did not change. | Does not meet: Living things cannot change land. (error D).
 
 Hand back: day 73, Revision.
 
 ## s04-E1-rain (day 71)
 
-Shape: Explain land and life outcomes from matched exclusion and recovery.
+Shape: Explain two links from one complete controlled rain and plant record.
 
-Answer: Rain made new grooves. Excluded seedlings wilted and recovered with watering, supporting a plant-water link as well as land reshaping.
+Answer: New grooves show that rain reshaped the land. The seedlings without rain wilted and recovered when watered, so water affects plant life.
 
-Look-fors: P, 2 points: land-shape evidence and water/plant-life evidence including recovery.
+Look-fors: P, 2 points: one for the grooves as reshaping; one for wilting and recovery as the effect of water on plant life.
 
-Meets: Rain made new grooves. Excluded seedlings wilted and recovered with watering, supporting a plant-water link as well as land reshaping. | Does not meet: Rain changes grooves but cannot affect which plants live. (error E).
-
-Hand back: day 73, Revision.
-
-## s04-E2-order (day 72)
-
-Shape: Reconstruct land-to-sea history with an unknown final environment.
-
-Answer: P came before Q then R. Roots support land before Q's sea; R's environment is unknown.
-
-Look-fors: L, 2 points: P-Q-R from undisturbed order. | E, 2 points: land before sea linked to fossils, R uncertain.
-
-Meets: P came before Q then R. Roots support land before Q's sea; R's environment is unknown. | Does not meet: All layers formed together in the same environment. (error x).
+Meets: Rain cut grooves in one plot. The dry seedlings wilted, then water helped them recover, so plants need that water. | Does not meet: Rain cannot affect which plants grow. (error E).
 
 Hand back: day 73, Revision.
-
-## s04-E2-match (day 72)
-
-Shape: Compare sequence/fossil matches with a color-only distractor.
-
-Answer: Order and fossils support near and far matches, with uncertainty. Other colors alone cannot establish a match; the different order and missing rooted plants weaken it.
-
-Look-fors: N, 2 points: converging near/far evidence, reject color-only alternative, retain uncertainty.
-
-Meets: Order and fossils support near and far matches, with uncertainty. Other colors alone cannot establish a match; the different order and missing rooted plants weaken it. | Does not meet: Matching colors prove all exposures are the same. (error G).
-
-Hand back: day 73, Revision.
-
-## s04-E2-deform (day 72)
-
-Shape: Infer deformation after layers without ordering unlinked changes.
-
-Answer: All layers existed before bending and displacement. The record does not order those two changes.
-
-Look-fors: D, 2 points: all affected layers earlier than deformation, no invented order between bending and shifting.
-
-Meets: All layers existed before bending and displacement. The record does not order those two changes. | Does not meet: The break happened before any layer existed. (error x).
-
-Hand back: day 73, Revision.
-
-## s04-E2-cut (day 72)
-
-Shape: Order a notch after displaced layers from truncated walls.
-
-Answer: The notch truncates already shifted layers, so cutting came later. Floor gravel is later than the surface beneath it.
-
-Look-fors: V, 2 points: cutting after displacement linked to truncated layers.
-
-Meets: The notch truncates already shifted layers, so cutting came later. Floor gravel is later than the surface beneath it. | Does not meet: Today's river always occupied this notch. (error H).
-
-Hand back: day 73, Revision.
-
-## s04-E2-limit (day 72)
-
-Shape: Judge one simultaneity claim from ordered evidence.
-
-Answer: Not supported. Layers came before deformation; the cut crosses displaced layers, so it came later.
-
-Look-fors: U, 2 points: one for layers before deformation; one for the cut crossing displaced layers.
-
-Meets: Layers were there before they bent, and the notch cuts the shifted layers. | Does not meet: Every feature appeared at once because it is visible now. (error x).
-
-Hand back: day 73, Revision.
-
-## s04-P73-revision (day 73)
-
-Answer: Correct assigned evidence move with original visible; no extra practical turn or original-score change.
-
-Look-fors: Look for the stated observation and its evidence link: Correct assigned evidence move with original visible; no extra practical turn or original-score change.
-
-Meets: Correct assigned evidence move with original visible; no extra practical turn or original-score change. | Does not meet: Copy an answer without evidence. (error x).
-
-Hand back: day 74, Launch.
-
-## s04-P73-change (day 73)
-
-Answer: Specific evidence linked to a changed claim; paired speech or paper equally accepted.
-
-Look-fors: Look for the stated observation and its evidence link: Specific evidence linked to a changed claim; paired speech or paper equally accepted.
-
-Meets: Specific evidence linked to a changed claim; paired speech or paper equally accepted. | Does not meet: My explanation changed because it is longer. (error x).
-
-Hand back: day 74, Launch.
-
-## s04-P73-fresh (day 73)
-
-Answer: Break A came first, because the later cap crosses it without offset. Crack B cuts that cap, so B came later. No exact duration follows.
-
-Look-fors: Places A before the unbroken cap. | Places B after the cap it cuts. | Gives no exact duration.
-
-Meets: A is older because the cap covers it unbroken. B is newer because it cuts the cap. | Does not meet: Lowest always means oldest, even after displacement. (error F).
-
-Hand back: day 74, Launch.
-
 
 ## Conditional supplied-record answer
 
-Teacher only: two comparisons favor steep, one favors gentle; a consistent effect is not established. Record interpretation may be credited separately, but live measurement remains not yet observed. Do not manufacture a score for missing firsthand action.
+Teacher only: both repeats favor steep (20 and 21 centimeters against 14 and 15), with matched water. This supplied record supports a slope effect for these trials only. Record interpretation may be credited separately, but live measurement remains not yet observed. Do not manufacture a score for missing firsthand action.

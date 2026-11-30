@@ -6,24 +6,22 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Graphing class measurements
+# Plotting class measurements
 
 [[s04-P62-retrieve]]
 
 ________________________________________________________________
 
-________________________________________________________________
+Graph parts, kept apart:
+
+{small}
 
 [[s04-P62-graph]]
 
-________________________________________________________________
+Source: class readings / invented practice
 
-________________________________________________________________
+Number the marks by ones. Put one X above its mark for each reading.
 
-Source of readings: ____ Date: ____
-
-Conditions: ____ Units: ____ One interval represents: ____
-
-![Blank graph grid](blank-graph.svg)
+![Two blank number lines for travel in centimeters](blank-graph.svg)
 
 Record missing readings as missing. Keep every valid trial visible.

@@ -213,15 +213,11 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s04-X58,response,0,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 61,62,s04-X61,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 63,64,s04-X63,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-64,65,s04-XB64-ice s04-XB64-wind s04-XB64-root s04-XB64-burrow s04-X64,Explain,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-66,67,s04-X66-model s04-X66-question,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 67,68,s04-X67,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 68,69,s04-X68,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 69,70,s04-X69,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 70,73,s04-X70,Targeted repair,5,H,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-59,60,s04-P59-response s04-P59-plan s04-P59-baseline,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
 60,61,s04-P60-measure,Compare controls,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-61,62,s04-P61-clay s04-P61-abrasion,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
 65,70,s04-P65-retrieve s04-P65-measure,Feedback revision,7,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
 66,70,s04-P66-revise s04-P66-records,Feedback revision,8,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
 67,68,s04-P67-retrieve s04-P67-build s04-P67-cards,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
@@ -233,7 +229,6 @@ from_day,to_day,what,where,minutes,error,note
 57,58,s04-P57-notice s04-P57-initial s04-P57-slow s04-P57-questions,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 58,59,s04-P58-sort,response,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 62,63,s04-P62-retrieve s04-P62-graph,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-63,64,s04-P63-paper,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 64,65,s04-P64-records,Explain,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 70,73,s04-P70-consensus s04-P70-feedback,Targeted repair,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 73,74,s04-P73-revision s04-P73-change s04-P73-fresh s04-P73-rock s04-P73-land s04-P73-layer s04-P73-history s04-P73-ruler,Launch,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
@@ -314,9 +309,7 @@ from_day,to_day,what,where,minutes,error,note
 93,94,student written task,Cat,0,,"Return repair record, revision note and D93 with private feedback. No unit 5 reteaching during the cat anchor; unresolved needs stay in handoff."
 91,93,s05-P91-repair s05-P91-tags s05-P91-protect,Read,0,,Return all day 91 written tasks with separate consensus notes in Read feedback; no day 92 repairs.
 94,95,s06-X94 s06-X94-model,Return,0,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-94,95,s06-X94-model s06-P94 s06-P94-parts s06-P94-materials s06-P94-sort s06-P94-link,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
 95,96,s06-X95,Return,5,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-95,96,s06-P95 s06-P95-ready s06-P95-labels s06-P95-change,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
 96,97,s06-X96,Return,5,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
 96,97,s06-X96,Return,5,I,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
 96,97,s06-P96 s06-P96-repair s06-P96-input s06-P96-predict,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
@@ -366,7 +359,6 @@ from_day,to_day,what,where,minutes,error,note
 112,113,s06-P112-roots,Return,5,H,"Recurring missing-root provenance error in practice, not the new rooted-seedling exit. Use its already reserved five-minute repair."
 112,113,s06-X112 s06-X112-animal,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
 112,113,s06-P112 s06-P112-inside s06-P112-roots s06-P112-audit s06-P112-question; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-113,114,s06-X113 s06-X113-response s06-P113-plant,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
 113,114,s06-P113 s06-P113-roots s06-P113-inside s06-P113-question,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
 93,96,s05-R93a s05-R93b follow-up,Return,5,D,"Receiving/response recheck after seeing repair, not new readiness."
 115,117,s06-E1-model s06-E1-predict s06-E1-test s06-E2-model s06-E2-predict s06-E2-test,Return,2,,"Hold all feedback until 117, none on 116."
@@ -410,12 +402,21 @@ from_day,to_day,what,where,minutes,error,note
 39,41,C-E39-generator,Return feedback,0,,"Included in the two-minute day 39 packet return; independent generator ask, no extra return time."
 41,42,C-P41-origin,opening,0,,"Return any completed origin repair with the other day 41 papers and a written note, informational only."
 48,49,s03-P48-fallback,Return,0,,"Only if fallback R was used: written component note, separate from actual receiver records; no additional repair minutes."
-57,58,s04-X57-model s04-X57-question,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-59,60,s04-X59-plan s04-X59-start,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-60,61,s04-X60-record s04-X60-cause,Compare controls,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-62,63,s04-X62-graph s04-X62-claim s04-XB62-process,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-65,66,s04-X65-distance s04-X65-cause s04-XB65-roots,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 92,93,s05-E1-table; s05-E1-account; s05-E1-exception; s05-E1-limit,Read,0,,Private return in five-minute Read feedback; then Targeted repair 10 and Revision 15. Retain first score.
 92,93,s05-E2; s05-E2-compare; s05-E2-recommend; s05-E2-coverage; s05-E2-improve; s05-E2-risk,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
 76,78,C-R76-model,Water-location response,0,,"Inside the same ten minutes as C-R76-water: five minutes building raised land, lower water and a connected stream. Gap kept separate."
 116,117,s06-E3 s06-E3-limit s06-E4 s06-E4-limit,Return,3,,Both assessment days share five-minute feedback; retain original marks.
+94,95,s06-X94-model s06-P94 s06-P94-parts s06-P94-materials s06-P94-sort,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+95,96,s06-P95 s06-P95-ready s06-P95-labels s06-P95-change s06-P94-link,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+57,58,s04-X57-model,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+59,60,s04-X59-plan,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+59,60,s04-P59-response s04-P59-plan s04-P59-baseline s04-X59-start,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
+60,61,s04-X60-record,Compare controls,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+61,62,s04-P61-clay s04-P61-abrasion s04-X60-cause,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
+62,63,s04-X62-graph,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+63,64,s04-P63-paper s04-X62-claim s04-XB62-process,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
+64,65,s04-X64,Explain,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+65,66,s04-X65-distance,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+66,67,s04-X66-model,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+66,67,s04-X65-cause,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
+113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."

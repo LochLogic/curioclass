@@ -6,21 +6,17 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Two process records
+# Two labeled process records
 
-Invented for practice. Original drawings, not photographs of real places.
+Invented for practice. These are drawings, not photographs of real places.
 
-| Record | Before | After |
+| Record | Process | What happens |
 |---|---|---|
-| Gully G | Marked grains rest above a gully bend. | Those grains lie beyond the bend. Their sizes look unchanged. |
-| Path T | A narrow crack separates two fixed marks. | The crack is wider. Both marked sides remain in place. |
+| Gully G | Erosion | Water carries loose sediment past the bend. |
+| Path T | Weathering | The crack gets wider. No pieces are carried away. |
+
+![Labeled Gully G erosion and Path T weathering records](process-58.svg)
 
 [[s04-P58-sort]]
 
 ________________________________________________________________
-
-________________________________________________________________
-
-Breaking ____ Carrying ____ Not established ____
-
-![Original practice gully and path records](process-58.svg)

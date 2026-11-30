@@ -6,27 +6,28 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Comparing practice histories
+# Comparing exposure records
 
-Invented for practice. Original records, not a real landscape.
+Invented for practice. All three exposures are undisturbed. All the fossils are freshwater living things.
 
-An undisturbed two-layer hill has lake-living fossil evidence in lower dotted rock. Rooted land plants occur in the upper striped rock. The same ordered fossil pattern appears at a distant hill. A shallow modern drainage groove cuts only the upper layer.
-
-Account A: lake conditions came before land conditions.
-
-Account B: land conditions came before lake conditions.
+| Layer | Exposure 1 | Exposure 2 | Exposure 3 |
+|---|---|---|---|
+| Top | tan, pond snails | tan, pond snails | tan, clams |
+| Middle | gray, clams | gray, clams | gray, pond snails |
+| Bottom | brown, fish scales | brown, fish scales | brown, fish scales |
 
 [[s04-P69-accounts]]
 
-________________________________________________________________
+| Evidence | Source location (exposure and layer) |
+|---|---|
+| | |
+| | |
+| | |
 
-________________________________________________________________
+Evidence tags: same fossil order, same colors only
 
-| Account | Supporting evidence | Conflict or uncertainty |
-|---|---|---|
-| A | | |
-| B | | |
+Exposures 1 and 2: ____________ Exposures 1 and 3: ____________
 
-No exact duration is supplied.
+I am not sure about: ____________________________
 
-![Original lake-to-land practice sequence](history-practice.svg)
+![Three invented exposures with fossil order](history-practice.svg)
