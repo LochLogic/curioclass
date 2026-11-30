@@ -2,7 +2,9 @@
 
 A report file is not a pass. A unit counts as read only when this script says so:
 
-    python -X utf8 scripts/keyread.py pack <course> <unit> [--ids a,b | --changed]   start a read: a packet with no answers
+    python -X utf8 scripts/keyread.py pack <course> <unit> [--ids a,b | --changed] [--directions <file>]
+                                                             start a read: a packet with no answers. The file holds
+                                                             what the teacher says, reads or sets out, and no answers
     python -X utf8 scripts/keyread.py view <run> <file> --for a,b|none   one more card, sheet, picture or text, answers
                                                              left out; --for names the items that use it
     python -X utf8 scripts/keyread.py reveal <run>               the keys, only once answers.csv has every item
@@ -59,7 +61,8 @@ import safe_write  # noqa: E402
 
 ROOT = Path(os.environ['KEYREAD_ROOT']) if os.environ.get('KEYREAD_ROOT') else Path(__file__).resolve().parent.parent
 CHECKS = ('exit', 'readiness', 'end')
-EXIT_BOX = re.compile(r'[^-]+-[XE]\d')        # an exit item's id (social studies 3 uses E)
+EXIT_BOX = re.compile(r'[^-]+-(?:P\d+-)?[XE]\d')        # an exit item's id (social studies 3 uses E)
+BOX_WORDS = re.compile(r'exit ?box', re.I)             # or the item's own words
 SHOWN = ('item_id', 'day', 'check', 'stem', 'figure', 'path', 'text_id', 'text_ref')      # the allow list
 TASK = ('stem', 'figure', 'path', 'text_id', 'text_ref')
 KEY = ('answer', 'compute', 'value', 'steps', 'samples')
@@ -114,10 +117,12 @@ def unit_name(u):
 
 def is_check(r):
     """An exit, readiness or end item, or an Exit box item: judged on paper at the exit, but stored as practice
-    (check practice, judged teacher, no path, an exit id) so that lesson.py leaves it off the half slip."""
+    (check practice, judged teacher, no path, and an exit id or the words "Exit box" in its id, stem or steps) so
+    that lesson.py leaves it off the half slip."""
     return r.get('check') in CHECKS or (
         r.get('check') == 'practice' and r.get('judged') == 'teacher' and not (r.get('path') or '').strip()
-        and bool(EXIT_BOX.match(r.get('item_id') or '')))
+        and bool(EXIT_BOX.match(r.get('item_id') or '')
+                 or BOX_WORDS.search(' '.join(r.get(k) or '' for k in ('item_id', 'stem', 'steps')))))
 
 
 def unit_items(course, unit):
@@ -351,7 +356,7 @@ def chosen(st):
     return [r for r in read_csv(plans(st['course']) / 'items.csv') if r['item_id'] in ids]
 
 
-def pack(course, unit, ids=None, changed=False):
+def pack(course, unit, ids=None, changed=False, directions=''):
     unit = unit_name(unit)
     every = unit_items(course, unit)
     if not every:
@@ -369,6 +374,9 @@ def pack(course, unit, ids=None, changed=False):
     bare = sorted({rel(t) for r in items for t in text_paths(course, r) if no_text(t)})
     if bare:
         sys.exit('keyread: not packed, %s: %s' % (NOTEXT, ', '.join(bare)))
+    said = Path(directions).read_text(encoding='utf-8').strip() if directions else ''
+    if said and prints(said, every):
+        sys.exit('keyread: not packed, the directions print the answer of: ' + ', '.join(prints(said, every)))
     stamp = datetime.datetime.now()
     n, tag = 1, 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit.lower()
     while True:
@@ -396,6 +404,8 @@ def pack(course, unit, ids=None, changed=False):
         if on:
             out.append('- printed on: ' + ', '.join(on))
         out.append('')
+    if said:
+        out.append('## What the teacher says, reads or sets out\n\n%s\n' % said)
     out.append('## Pages the items print on\n')
     for p in shown:
         out.append('### Page %s\n\n%s' % (p, pictures(blind(ROOT / p), d, ROOT / p)))
@@ -412,7 +422,7 @@ def pack(course, unit, ids=None, changed=False):
               task={r['item_id']: task_hash(course, r) for r in items},
               pages={p: {r['item_id']: page_hash(ROOT / p, r, every) for r in items if r['item_id'] in i}
                      for p, i in shown.items()},
-              withheld=withheld, viewed=[])
+              withheld=withheld, viewed=[], directions=said)
     save(st)
     print('run %s: %d items, %d pages shown, %d pages held back\npacket %s\nanswers %s' % (
         run, len(items), len(shown), len(withheld), rel(d / 'packet.md'), rel(d / 'answers.csv')))
@@ -423,6 +433,8 @@ def view(run, path, used=()):
     st, p = state(run), ROOT / path
     if set(used) - set(st['items']):
         sys.exit('keyread: --for names items not in this run: ' + ', '.join(sorted(set(used) - set(st['items']))))
+    if used and st.get('locked'):
+        sys.exit('keyread: the answers are locked, so no page can be tied to an item now; use --for none')
     why = refusal(p)
     if why:
         sys.exit('keyread: not shown: ' + why)
@@ -569,12 +581,18 @@ def records():
 
 
 def unread(course, unit):
-    """The unit's check items not marked read at their present task, key, pages and sheets."""
+    """The unit's check items not marked read at their present task, key, pages and sheets. It cannot see a change in
+    which item scores what, when no task or key changes."""
     marks = {r['item_id']: r for r in read_csv(plans(course) / 'item-reads.csv')}
     every = unit_items(course, unit)
+    marked = [r for r in every if r['item_id'] in marks]
+    printed = student_pages(course, unit_name(unit), marked)[0] if marked else {}
 
     def same(r):
         m = marks.get(r['item_id'])
+        seen = {x.rpartition('=')[0] for x in ((m or {}).get('pages') or '').split('; ') if x}
+        if any(r['item_id'] in on and p not in seen for p, on in printed.items()):
+            return False                                   # a page that prints it was added after the read
         return m and m['task'] == task_hash(course, r) and m['key'] == key_hash(r) and all(
             page_hash(ROOT / x.rpartition('=')[0], r, every) == x.rpartition('=')[2]
             for x in (m.get('pages') or '').split('; ') if x)
@@ -650,6 +668,10 @@ def self_test():
         if not is_check(box) or any(is_check(dict(box, **x)) for x in (
                 dict(item_id='s01-P11'), dict(path='spoken'), dict(judged=''), dict(check='example'))):
             sys.exit('self-test: Exit box items')
+        if not all(is_check(dict(box, **x)) for x in (
+                dict(item_id='s01-P4-X1'), dict(item_id='s02-G1', steps='Exit box: five pictures.'),
+                dict(item_id='s07-P1-exitbox'))):
+            sys.exit('self-test: Exit box words')
         base = dict(stretch='1', unit='1.1', day='1', check='exit', figure='', path='', part='PARTLEAK', compute='1+1',
                     steps='STEPLEAK', samples='SAMPLELEAK', source='SOURCELEAK', practice='PRACTICELEAK')
         rows = [dict(base, item_id='X1', stem='Where is the river on the map?', answer=long),
@@ -775,6 +797,10 @@ def self_test():
         assert 'Linked picture my map.svg' in seen.getvalue()
         fill(run)
         reveal(run)
+        before = state(run)['pages']
+        assert refuses(view, run, rel(sheet), ['X2']) and state(run)['pages'] == before     # no link after reveal
+        with contextlib.redirect_stdout(io.StringIO()):
+            view(run, rel(sheet))
         (ROOT / 'docs/reviews' / c / 'r6.md').write_text('x', encoding='utf-8')
         assert close(run, 'docs/reviews/%s/r6.md' % c) == 'pass' and passed(c, 1)
         svg.write_text('<svg>two</svg>', encoding='utf-8')
@@ -796,7 +822,13 @@ def self_test():
         card.write_text(face, encoding='utf-8')
         (un / 'd002.md').write_text('# Day 2\n## Teacher page\nGive [[X1]]. DAYLEAK\n## Student page\n[[X2]]\nShow it.\n',
                                     encoding='utf-8')                    # an item printed by its id
-        run = pack(c, 1, ids=['X1', 'X2'])
+        assert unread(c, 1) == ['X2']                                    # a page added after the read
+        said = ROOT / 'said.md'
+        said.write_text('Hold up the card. ' + long, encoding='utf-8')
+        assert refuses(pack, c, 1, ['X1', 'X2'], False, str(said))       # directions that print an answer
+        said.write_text('Hold up the card.', encoding='utf-8')
+        run = pack(c, 1, ids=['X1', 'X2'], directions=str(said))
+        assert 'Hold up the card.' in (run_dir(run) / 'packet.md').read_text(encoding='utf-8')
         day2 = 'courses/%s/u01-1/d002.md' % c
         assert list(state(run)['pages'][day2]) == ['X2']
         assert 'Show it.' in (run_dir(run) / 'packet.md').read_text(encoding='utf-8')
@@ -866,6 +898,7 @@ def main():
     g = p.add_mutually_exclusive_group()
     g.add_argument('--ids', default='')
     g.add_argument('--changed', action='store_true')
+    p.add_argument('--directions', default='')
     p = sub.add_parser('view')
     p.add_argument('run')
     p.add_argument('file')
@@ -890,7 +923,7 @@ def main():
     a = ap.parse_args()
     ids = lambda s: [x.strip() for x in s.split(',') if x.strip()]  # noqa: E731
     if a.cmd == 'pack':
-        pack(a.course, a.unit, ids(a.ids), a.changed)
+        pack(a.course, a.unit, ids(a.ids), a.changed, a.directions)
     elif a.cmd == 'view':
         view(a.run, a.file, [] if a.used == 'none' else ids(a.used))
     elif a.cmd == 'reveal':

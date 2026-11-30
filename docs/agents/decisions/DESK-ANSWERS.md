@@ -2319,3 +2319,11 @@ Standing change to how every funding and outreach piece reads: the impact hits h
 - **Goals and exits:** the lead compared all 16 logged social studies grade 4 mismatches with their current exits, and
   all 16 are fixed in defects.csv. Days 88 and 96 are new rows and stay open, as do six over-length unit 4 keys: four
   in social studies and two in science. Baselined failures are known, not fixed.
+- **Rechecks, same day (lead calls):** grade 1 displays ask for one mark for each response, because the unit teaches
+  it. Day 11's two claim questions offer three claims each. D2 no longer scores a copied-frame rule that children never
+  see, and question frames are put away. In kindergarten, X26 asks children to ring the group with more, or both.
+  Grade 2's G3 to G5 ask for equations. Social studies grade 4 day 15's goal and codes now name the other reader's
+  question (D1.1.3-5, D1.2.3-5), which s01.md and the items already had. Its scope did not change. Each of its linked
+  question 4 items scores one thing.
+- **keyread.py:** it counts every known Exit box id, notices a page added after a read, and refuses to tie a page to an
+  item after the answers are shown. A packet can hold what the teacher says or sets out, with no answers.
