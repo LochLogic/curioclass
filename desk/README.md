@@ -13,8 +13,12 @@ from progressions to tools live, for the 52 core courses or every course, and a 
 data/plans/defects.csv, `ledger.py recheck` totals per subject, and pass marks per grade close from
 data/plans/pass-marks.csv); then "Stage by stage" (the
 seven-stage flow), Saved for later and the tool counts. All of it reads the stats/plan parts from plan_flow.py:
-course keys, section splits (secs), health and history are in that export. Every part and sub-part folds (a chevron before its heading, with Open all and Fold all at the top); folds are
-remembered per viewer in localStorage (`rd-fold`).
+course keys, section splits (secs), health and history are in that export. Every part and sub-part folds (a chevron before its heading, with Open all and Fold all at the top): also each
+subject in the course map, each stage, its subject groups and its "Core electives and other subjects" lanes, each
+Quality card, the goal tests (not met, met) and Saved for later (Still needed, Done). Done items and met tests start
+folded. Folds are remembered per viewer in localStorage: `rd-fold` holds the parts a viewer folded, `rd-fold-open`
+the ones they opened among those that start folded. `Folds.make` in desk.html does it; a part drawn from live data
+calls it on every redraw with the same key.
 
 ## Refreshing and publishing
 

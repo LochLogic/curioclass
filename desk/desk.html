@@ -288,6 +288,20 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .foldbar{display:flex;justify-content:flex-end;gap:8px;margin:0 0 -4px}
 .foldbar button{font:600 12px var(--body);border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:3px 12px;min-height:28px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.fold svg{transition:none}}
+/* Sub-parts drawn from live data: a plain heading with its count, kept in view when the part is folded. */
+.sub4{display:flex;flex-direction:column;gap:8px;min-width:0}
+.sub4 > h4{font:700 14px/1.2 var(--body);margin:0;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.sub4 > h4 .n4{font:600 12px var(--body);color:var(--muted);font-variant-numeric:tabular-nums}
+.later .sub4 + .sub4{margin-top:14px}
+.bbody .lanes + .sub4{margin-top:12px}
+.bbody > h3 .fold,.sub4 > h4 .fold,.lane > h4 .fold,.cmg .fold,.qc > h4 .fold{margin-right:-4px}
+.bbody > h3{align-items:center}
+.lane > h4:has(.fold){justify-content:flex-start;align-items:center;margin-bottom:2px}
+.bbody.folded{padding-bottom:10px}
+.qc > h4:has(.fold){display:flex;align-items:center;gap:8px}
+.qgrid{align-items:start}
+.cmgb{display:flex;flex-direction:column;gap:1px}
+.dgbox{display:flex;flex-direction:column;min-width:0}
 .hero{display:grid;grid-template-columns:minmax(180px,240px) 1fr;gap:22px;align-items:center;position:relative}
 .ring{position:relative;width:100%;max-width:220px;aspect-ratio:1;justify-self:center}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
@@ -411,7 +425,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   <section class="site" id="health" aria-label="Health of the build">
     <div class="shead"><div><h2>Health of the build</h2><p class="sub">The 16 end-goal tests from the last full gate, known misses kept on file, and what is waiting.</p></div></div>
     <div class="hfacts tally" id="hfacts"></div>
-    <div class="hgrid" id="hgrid"></div>
+    <div id="hgrid" style="display:flex;flex-direction:column;gap:12px"></div>
     <div><h3 class="sh3">Quality <span class="sub" style="font-weight:500">what readers found, beside what the gates find</span></h3><div class="qgrid" id="hqual"></div></div>
   </section>
   <section class="flow" id="flow" aria-label="The course run, from pre-work to course finish">
@@ -424,7 +438,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   <section class="later" id="later" aria-label="Saved for later" hidden>
     <h2>Saved for later <span id="lcount"></span></h2>
     <p class="lsub">Tasks set aside until something triggers them, so none get lost. Kept in data/plans/later.csv.</p>
-    <div class="lgrid" id="lgrid"></div>
+    <div id="lgrid"></div>
   </section>
   <details class="oldview" id="oldview"><summary>Course table and grade 4 math days (the earlier view)</summary>
   <section class="stats" id="courses" aria-label="Course status">
@@ -469,6 +483,35 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
 </div>
 
 <script>
+// Collapsible parts of the dashboard tab. Folds.make(box, head, key, label, startFolded) puts a fold button in head;
+// a folded box shows only its heading. Parts drawn from live data call it again on every redraw with the same key,
+// which replaces the old button and keeps the part as the viewer left it. Remembered per viewer in localStorage:
+// 'rd-fold' holds the parts folded by the viewer, 'rd-fold-open' the opened ones among those that start folded.
+const Folds = (() => {
+  const read = k => { try { const v = JSON.parse(localStorage.getItem(k) || '[]'); return new Set(Array.isArray(v) ? v : []); } catch { return new Set(); } };
+  const shut = read('rd-fold'), opened = read('rd-fold-open'), parts = new Map();
+  const save = () => { try { localStorage.setItem('rd-fold', JSON.stringify([...shut])); localStorage.setItem('rd-fold-open', JSON.stringify([...opened])); } catch {} };
+  const chev = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function make(box, head, key, label, startFolded) {
+    // keep: the direct child of box that holds the heading (or the heading itself)
+    let keep = head; while (keep.parentElement && keep.parentElement !== box) keep = keep.parentElement;
+    keep.classList.add('foldkeep');
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'fold'; b.innerHTML = chev;
+    b.setAttribute('aria-label', 'Show or hide ' + label);
+    head.prepend(b);
+    const show = open => { box.classList.toggle('folded', !open); b.setAttribute('aria-expanded', String(open)); };
+    const set = open => {
+      show(open);
+      if (startFolded) open ? opened.add(key) : opened.delete(key); else open ? shut.delete(key) : shut.add(key);
+    };
+    b.onclick = () => { set(box.classList.contains('folded')); save(); };
+    show(startFolded ? opened.has(key) : !shut.has(key));
+    parts.set(key, {box, set});
+  }
+  const all = open => { for (const [k, p] of parts) p.box.isConnected ? p.set(open) : parts.delete(k); save(); };
+  return {make, all};
+})();
 (() => {
   const $ = id => document.getElementById(id);
   const STATUS = {ready: ['Ready for sign-off', 'st-ready'], work: ['Being reworked', 'st-work'], ok: ['Approved', 'st-ok'], hold: ['Later', 'st-hold'], voice: ['Waiting on voice', 'st-hold'], question: ['Question for you', 'st-q'], answered: ['Answered', 'st-ok']};
@@ -836,7 +879,9 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
     for (const g of show) {
       const rows = ix.days.filter(r => r.group === g && (cmSub !== 'core' || !r.faint)), gc = C0();
       for (const r of rows) for (const s of unrle(r.rle)) addS(gc, s);
-      const gh = el('div', 'cmg'); gh.append(el('span', null, g), stack(gc, 'mini'), el('small', null, `${rows.length} course${rows.length === 1 ? '' : 's'} · ${nf(gc.d)} of ${rows.some(r => r.est) ? 'about ' : ''}${nf(gc.n)} days done`)); list.append(gh);
+      const gh = el('div', 'cmg'); gh.append(el('span', null, g), stack(gc, 'mini'), el('small', null, `${rows.length} course${rows.length === 1 ? '' : 's'} · ${nf(gc.d)} of ${rows.some(r => r.est) ? 'about ' : ''}${nf(gc.n)} days done`));
+      const gb = el('div', 'cmgb'); gb.append(gh); list.append(gb);
+      if (show.length > 1) Folds.make(gb, gh, 'cmap:' + g, g);
       for (const r of rows) {
         const k = r.k, row = el('button', 'cmr' + (r.faint ? ' faint' : '')), dc = countOf(r.rle);
         row.setAttribute('aria-expanded', openK === k ? 'true' : 'false');
@@ -844,10 +889,15 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
         row.append(el('span', 't', r.title), pip('frame:' + k, 'Frame'), pip('ss:' + k, 'Scope and sequence'), bar(ix.units[k], 'Unit plans'), bar(ix.secs[k], 'Section plans'), bar(r, 'Days'), pip('close:' + k, 'Grade close'), pip('finish:' + k, 'Course finish'),
           el('span', 'dn', `${nf(dc.d)}/${r.est ? '~' : ''}${nf(dc.n)}`));
         row.onclick = () => { openK = openK === k ? null : k; cmapRender(ix); const again = list.querySelector(`[data-ck="${k}"]`); if (again) again.focus(); };
-        row.dataset.ck = k; list.append(row);
-        if (openK === k) list.append(drill(ix, r));
+        row.dataset.ck = k; gb.append(row);
+        if (openK === k) gb.append(drill(ix, r));
       }
     }
+  }
+  // a collapsible sub-part: a heading with its count over a body; key must stay the same from one redraw to the next
+  function subPart(key, title, count, body, startFolded) {
+    const w = el('div', 'sub4'), h = el('h4'); h.append(el('span', null, title), el('span', 'n4', count));
+    w.append(h, body); Folds.make(w, h, key, title, startFolded); return w;
   }
   function drill(ix, r) {
     const k = r.k, box = el('div', 'cmd'), names = plan.names || {}, links = plan.links || {};
@@ -890,7 +940,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   // health: the 16 end-goal tests (latest gate), known misses on file, what is waiting
   function healthRender(h, later) {
     const g = h.goals || [], last = g.reduce((a, r) => r.date > a ? r.date : a, ''), cur = g.filter(r => r.date === last);
-    const grid = $('hgrid'); grid.replaceChildren();
+    const grid = $('hgrid'), gTodo = el('div', 'hgrid'), gMet = el('div', 'hgrid'); grid.replaceChildren();
     const known = h.known || {};
     let met = 0;
     for (const r of cur) {
@@ -901,8 +951,10 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
       hn.append(el('span', null, 'Test ' + r.test), el('em', null, ok ? 'met' : noneNew ? nf(cnt) + ' known, none new' : nf(cnt) + ' to fix'));
       const nm = (r.name || '').replace(/^./, c => c.toUpperCase());
       t.append(hn, el('b', null, nm), el('span', null, r.detail || '')); t.title = `Count ${r.count}, target ${r.target}. ${r.detail || ''}`;
-      grid.append(t);
+      (ok ? gMet : gTodo).append(t);
     }
+    if (gTodo.childElementCount) grid.append(subPart('health:todo', 'Tests not met yet', String(gTodo.childElementCount), gTodo));
+    if (met) grid.append(subPart('health:met', 'Tests met', String(met), gMet, true));
     const f = $('hfacts'); f.replaceChildren();
     const fact = (b, t) => { const s = el('span'); s.append(el('b', null, b), ' ' + t); f.append(s); };
     if (cur.length) fact(`${met} of ${cur.length}`, `goal tests met (gate of ${fmtD(last)})`);
@@ -918,29 +970,29 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   function qualityRender(h) {
     const cname = id => ({ ela: 'English language arts' }[id] || id.replace(/-/g, ' ').replace(/^./, x => x.toUpperCase()));
     const box = $('hqual'); if (!box) return; box.replaceChildren();
-    const card = (title, sub) => { const c = el('div', 'qc'); c.append(el('h4', null, title)); if (sub) c.append(el('p', 'qs', sub)); box.append(c); return c; };
+    const card = (key, title, sub) => { const c = el('div', 'qc'), h = el('h4'); h.append(el('span', null, title)); c.append(h); Folds.make(c, h, 'health:q-' + key, title); if (sub) c.append(el('p', 'qs', sub)); box.append(c); return c; };
     const row = (c, name, val, frac, cls, tip) => { const r = el('div', 'qr'), b = el('div', 'qb'), i = el('i', cls || null);
       i.style.width = Math.max(2, Math.min(100, Math.round(frac * 100))) + '%'; b.append(i);
       const n = el('span', 'qn', name); n.title = tip || name; r.append(n, el('span', 'qv', val), b); c.append(r); };
     const d = h.defects || {};
     if (d.open != null) {
-      const c = card(nf(d.open) + ' open defects', 'Logged by readers and writers in data/plans/defects.csv, by kind, then the courses holding most.');
+      const c = card('defects', nf(d.open) + ' open defects', 'Logged by readers and writers in data/plans/defects.csv, by kind, then the courses holding most.');
       const kinds = (d.kinds || []).slice(0, 5), top = kinds.length ? kinds[0][1] : 1;
       for (const [k, n] of kinds) row(c, k, nf(n), n / top, 'warn');
       const cs = (d.courses || []).slice(0, 4), ct = cs.length ? cs[0][1] : 1;
       for (const [k, n] of cs) row(c, cname(k), nf(n), n / ct, null, k);
     }
     const rc = h.recheck || {};
-    if (rc.error) card('Ledger recheck', 'Did not run when the Dashboard was built: ' + rc.error);
+    if (rc.error) card('recheck', 'Ledger recheck', 'Did not run when the Dashboard was built: ' + rc.error);
     else if (Object.keys(rc).length) {
-      const c = card('Ledger recheck', 'Each review claim a plan or day makes, checked against the ledger: flagged means it cites something not yet written or no longer there.');
+      const c = card('recheck', 'Ledger recheck', 'Each review claim a plan or day makes, checked against the ledger: flagged means it cites something not yet written or no longer there.');
       for (const [s, r] of Object.entries(rc)) {
         const fl = r.flagged || 0, n = r.citations || 0;
         row(c, cname(s) + ': ' + nf(n) + ' citations', fl ? nf(fl) + ' flagged' : 'clean', n ? 1 - fl / n : 1, fl ? 'warn' : 'ok', `${r.written} written, ${r.planned} planned only, ${r.unmatched} unmatched, ${r.gone} day gone`);
       }
     }
     const pm = h.passmarks || [];
-    const c = card('Pass marks at grade close', pm.length ? 'Serious faults a day in each grade-close sample read; the mark is under 1.0.' : 'No grade close has recorded its pass marks yet.');
+    const c = card('passmarks', 'Pass marks at grade close', pm.length ? 'Serious faults a day in each grade-close sample read; the mark is under 1.0.' : 'No grade close has recorded its pass marks yet.');
     for (const r of pm) {
       const s = parseFloat(r.serious_a_day), ok = s < 1;
       row(c, cname(r.course) + ', ' + fmtD(r.date), isNaN(s) ? '?' : s.toFixed(1), isNaN(s) ? 0 : Math.min(1, s / 2), isNaN(s) ? null : ok ? 'ok' : 'warn',
@@ -1038,8 +1090,10 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
       const body = el('div', 'bbody'), h = el('h3', null, b.title);
       h.append(el('span', null, `${c.d.toLocaleString()} of ${c.n.toLocaleString()} done${c.a ? ' · ' + c.a + ' under way' : ''}${c.e ? ' · ' + c.e + ' on file from before' : ''}`));
       body.append(h, el('p', 'bsub', b.sub || ''));
+      Folds.make(body, h, 'flow:' + b.id, b.title);
       if (b.lanes) {
-        const lanes = el('div', 'lanes');
+        // the core lanes first; the core electives and other subjects (faint) fold as one part
+        const lanes = el('div', 'lanes'), more = el('div', 'lanes'), mc = cnt();
         for (const l of b.lanes) {
           const ln = el('div', 'lane' + (l.rows ? ' wide' : '') + (l.faint ? ' faint' : '')), nn = (l.nodes || []).length;
           const t = el('h4'); t.append(el('span', null, l.title)); if (nn) t.append(el('span', null, `${l.nodes.filter(x => x[2] === 'd').length}/${nn}`)); ln.append(t);
@@ -1050,9 +1104,12 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
           }
           if (l.rows) ln.append(subBar(l.rows.map(r => unrle(r.rle)), 'unit plans', l.rows.some(r => r.est)));
           if (l.rows) { const ur = el('div', 'urows'); for (const r of l.rows) { const row = el('div', 'urow' + (r.faint ? ' faint' : '')); row.append(el('span', 't', r.title), cellsOf(r, r.title + ' unit plans')); tipRow(row, 'row:units', r.title + ': unit plans', r); ur.append(row); } ln.append(ur); }
-          lanes.append(ln);
+          if (l.rows) { ln.querySelector('.sbar').classList.add('foldkeep'); Folds.make(ln, t, 'flow:' + b.id + ':' + l.title, l.title); }
+          if (l.faint && !b.faint) { for (const nd of l.nodes || []) add(mc, nd[2]); for (const r of l.rows || []) for (const s of unrle(r.rle)) add(mc, s); more.append(ln); }
+          else lanes.append(ln);
         }
-        body.append(lanes);
+        if (lanes.childElementCount) body.append(lanes);
+        if (more.childElementCount) body.append(subPart('flow:' + b.id + ':after', 'Core electives and other subjects', `${nf(mc.d)} of ${nf(mc.n)} done${mc.a ? ' · ' + nf(mc.a) + ' under way' : ''}`, more));
       }
       if (b.rows) body.append(subBar(b.rows.map(r => unrle(r.rle)), b.dots ? 'tools' : (b.noun || 'days'), b.rows.some(r => r.est)));
       if (b.rows && b.dots) {
@@ -1060,8 +1117,10 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
         for (const r of b.rows) { const ln = el('div', 'lane'), arr = unrle(r.rle); const t = el('h4'); t.append(el('span', null, r.title), el('span', null, `${arr.filter(x => x === 'd').length}/${arr.length}`)); const w = el('div', 'dots'); for (const s of arr) w.append(el('i', s === '.' ? null : 's-' + s)); ln.append(t, w); tipRow(ln, 'row:tools', r.title + ' tools', r); lanes.append(ln); }
         body.append(lanes);
       } else if (b.rows) {
-        const wrap = el('div', 'dayrows'); let g = null;
-        for (const r of b.rows) { if (r.group !== g) { g = r.group; const gr = b.rows.filter(x => x.group === g), dg = el('div', 'dgrp', g || ''); if (g && new Set(b.rows.map(x => x.group)).size > 1) dg.append(subBar(gr.map(x => unrle(x.rle)), b.noun || 'days', gr.some(x => x.est))); if (gr.every(x => x.faint)) dg.classList.add('faint'); wrap.append(dg); } const row = el('div', 'urow' + (r.faint ? ' faint' : '')); row.append(el('span', 't', r.title), cellsOf(r, r.title + ' ' + (b.noun || 'days'))); tipRow(row, b.tip || 'row:days', r.title + ': ' + (b.noun || 'days'), r); wrap.append(row); }
+        const wrap = el('div', 'dayrows'); let g = null, gbox = wrap;
+        for (const r of b.rows) { if (r.group !== g) { g = r.group; const gr = b.rows.filter(x => x.group === g), dg = el('div', 'dgrp', g || ''); if (g && new Set(b.rows.map(x => x.group)).size > 1) dg.append(subBar(gr.map(x => unrle(x.rle)), b.noun || 'days', gr.some(x => x.est))); if (gr.every(x => x.faint)) dg.classList.add('faint');
+          gbox = el('div', 'dgbox'); gbox.append(dg); wrap.append(gbox); if (g) Folds.make(gbox, dg, 'flow:' + b.id + ':' + g, g); }
+         const row = el('div', 'urow' + (r.faint ? ' faint' : '')); row.append(el('span', 't', r.title), cellsOf(r, r.title + ' ' + (b.noun || 'days'))); tipRow(row, b.tip || 'row:days', r.title + ': ' + (b.noun || 'days'), r); gbox.append(row); }
         body.append(wrap);
       }
       band.append(rail, body); box.append(band);
@@ -1071,12 +1130,15 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
     $('later').hidden = !lt.length;
     const open = lt.filter(x => x.state !== 'done');
     $('lcount').textContent = open.length + ' open' + (lt.length > open.length ? ', ' + (lt.length - open.length) + ' done' : '');
-    for (const x of [...open, ...lt.filter(x => x.state === 'done')]) {
+    const gOpen = el('div', 'lgrid'), gDone = el('div', 'lgrid');
+    for (const x of lt) {
       const c = el('div', 'litem' + (x.state === 'done' ? ' done' : ''));
       c.append(el('span', 'lwho', (x.id ? x.id + ' · ' : '') + (x.who || '')), el('b', '', x.title || ''), el('div', 'lw', 'When: ' + (x.when || 'any time')));
       if (x.detail) c.append(el('p', '', x.detail));
-      lgr.append(c);
+      (x.state === 'done' ? gDone : gOpen).append(c);
     }
+    if (open.length) lgr.append(subPart('later:open', 'Still needed', String(open.length), gOpen));
+    if (lt.length > open.length) lgr.append(subPart('later:done', 'Done', String(lt.length - open.length), gDone, true));
   }
   // tabs: Review (the desk) and Roadmap (docs/ROADMAP.md, posted to stats/roadmap by scripts/desk_roadmap.py)
   let tab = 'desk';
@@ -1216,43 +1278,21 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
     db.collection('stats').onSnapshot(s => statsApply(s.docs), () => {});
   })();
 })();
-// Collapsible parts of the dashboard tab. Each part (and each sub-part with an h3) gets a fold button; which parts
-// are folded is remembered per viewer in localStorage ('rd-fold').
+// The dashboard's fixed parts: each section, and each sub-part with an h3, gets a fold button.
 (() => {
   const dash = document.getElementById('p-dash');
   if (!dash) return;
-  let shut = new Set();
-  try { shut = new Set(JSON.parse(localStorage.getItem('rd-fold') || '[]')); } catch {}
-  const save = () => { try { localStorage.setItem('rd-fold', JSON.stringify([...shut])); } catch {} };
-  const chev = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  const parts = [];
-  const make = (box, head, key, label) => {
-    // keep: the direct child of box that holds the heading (or the heading itself)
-    let keep = head; while (keep.parentElement && keep.parentElement !== box) keep = keep.parentElement;
-    keep.classList.add('foldkeep');
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'fold'; b.innerHTML = chev;
-    b.setAttribute('aria-label', 'Show or hide ' + label);
-    head.prepend(b);
-    const set = open => {
-      box.classList.toggle('folded', !open); b.setAttribute('aria-expanded', String(open));
-      open ? shut.delete(key) : shut.add(key);
-    };
-    b.onclick = e => { e.stopPropagation(); set(box.classList.contains('folded')); save(); };
-    set(!shut.has(key));
-    parts.push(set);
-  };
   dash.querySelectorAll(':scope > section, :scope > aside, :scope > details > section').forEach(sec => {
     const h = sec.querySelector('h2'); if (!sec.id || !h) return;
-    make(sec, h, sec.id, sec.getAttribute('aria-label') || h.textContent.trim());
+    Folds.make(sec, h, sec.id, sec.getAttribute('aria-label') || h.textContent.trim());
     sec.querySelectorAll('h3.sh3').forEach((h3, i) => {
       const box = h3.parentElement; if (!box || box === sec) return;
-      make(box, h3, sec.id + ':' + i, h3.firstChild ? h3.firstChild.textContent.trim() : 'this part');
+      Folds.make(box, h3, sec.id + ':' + i, h3.firstChild ? h3.firstChild.textContent.trim() : 'this part');
     });
   });
   const bar = document.createElement('div'); bar.className = 'foldbar';
-  const all = (open, t) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = t;
-    x.onclick = () => { parts.forEach(s => s(open)); save(); }; bar.append(x); };
+  const all = (open, label) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = label;
+    x.onclick = () => Folds.all(open); bar.append(x); };
   all(true, 'Open all'); all(false, 'Fold all');
   dash.prepend(bar);
 })();
