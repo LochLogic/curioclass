@@ -5,7 +5,8 @@ A report file is not a pass. A unit counts as read only when this script says so
     python -X utf8 scripts/keyread.py pack <course> <unit> [--ids a,b | --changed]   start a read: a packet with no answers
     python -X utf8 scripts/keyread.py view <run> <file>          one more card, student page or text, answers left out
     python -X utf8 scripts/keyread.py reveal <run>               the keys, only once answers.csv has every item
-    python -X utf8 scripts/keyread.py close <run> --report <docs/reviews/...md> [--bad a,b] [--open "what is left"]
+    python -X utf8 scripts/keyread.py close <run> --report <docs/reviews/...md> [--bad a,b] [--exposed a,b]
+                                                             [--open "what is left"]
     python -X utf8 scripts/keyread.py record <course> <unit|plan-name> --kind key|plan --date D --result pass|fail|incomplete
                                              --cold yes|no|partial|unstated --report <path> [--open "..."]
     python -X utf8 scripts/keyread.py status [<course>]          every unit's state and why
@@ -19,6 +20,8 @@ hash) and writes reveal.md. close refuses a changed answers file and works the r
 
 - an item whose task (stem, figure, text, or a card it prints on) changed after pack was not solved cold as it now
   stands: it needs a new run by a new reader (pack --ids). A key that changed to agree with the answer is fine.
+- an item named in --exposed (the reader saw its answer, by any route, before reveal) was not solved cold either.
+  The script cannot see what else a reader opened, so every reader says so in the report, even when it is none.
 - every other item, less --bad, is marked read in data/plans/<course>/item-reads.csv with a hash of its task and key.
 - the unit passes when every exit, readiness and end item is marked at its present text and nothing is open.
 
@@ -390,7 +393,7 @@ def append(path, cols, rows):
         safe_write.replace(path, dump(cols, old + rows))
 
 
-def close(run, report, bad=(), still=''):
+def close(run, report, bad=(), still='', exposed=()):
     st = state(run)
     if not st.get('locked'):
         sys.exit('keyread: reveal first')
@@ -400,9 +403,9 @@ def close(run, report, bad=(), still=''):
         sys.exit('keyread: answers.csv changed after it was locked')
     if not (ROOT / report).is_file() or not report.replace('\\', '/').startswith('docs/reviews/'):
         sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
-    unknown = set(bad) - set(st['items'])
+    unknown = (set(bad) | set(exposed)) - set(st['items'])
     if unknown:
-        sys.exit('keyread: --bad names items not in this run: ' + ', '.join(sorted(unknown)))
+        sys.exit('keyread: --bad or --exposed names items not in this run: ' + ', '.join(sorted(unknown)))
     if any(r['report'] == report.replace('\\', '/') and r['run'] != run for r in records()):
         sys.exit('keyread: that report belongs to an earlier read; write a new one')
     course, unit = st['course'], st['unit']
@@ -411,6 +414,7 @@ def close(run, report, bad=(), still=''):
     for p, v in st['pages'].items():
         if not (ROOT / p).exists() or sha(blind(ROOT / p)) != v['hash']:
             redo |= set(v['items'])
+    redo |= set(exposed)
     ok = [i for i in st['items'] if i not in redo and i not in bad]
     today = datetime.date.today().isoformat()
     path = plans(course) / 'item-reads.csv'
@@ -426,14 +430,17 @@ def close(run, report, bad=(), still=''):
     note = [still.strip()] if still.strip() else []
     if bad:
         note.append('not settled: ' + ', '.join(sorted(bad)))
+    if exposed:
+        note.append('answer seen before reveal: ' + ', '.join(sorted(exposed)))
+    cold = 'yes' if not exposed else 'no' if set(exposed) == set(st['items']) else 'partial'
     append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
-        course=course, unit=unit, kind='key', date=today, result=result, cold='yes',
+        course=course, unit=unit, kind='key', date=today, result=result, cold=cold,
         report=report.replace('\\', '/'), run=run, open='; '.join(note))])
     st['closed'] = today
     save(st)
     print('%s unit %s: %s (%d of %d items in this run marked read)' % (course, unit, result, len(ok), len(st['items'])))
     if redo:
-        print('changed since the packet, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
+        print('changed since the packet or seen before reveal, so a new reader solves them (pack --ids): ' + ', '.join(sorted(redo)))
     if left:
         print('%d items of the unit not read as they now stand' % len(left))
     return result
@@ -599,6 +606,12 @@ def self_test():
         fill(run)
         reveal(run)
         assert close(run, 'docs/reviews/%s/r3.md' % c, bad=['X1']) == 'fail' and not passed(c, 1)
+        run = pack(c, 1, ids=['X1', 'X2'])
+        fill(run)
+        reveal(run)
+        assert refuses(close, run, 'docs/reviews/%s/r5.md' % c, exposed=['X7'])
+        assert close(run, 'docs/reviews/%s/r5.md' % c, exposed=['X1']) == 'incomplete' and unread(c, 1) == ['X1']
+        assert records()[-1]['cold'] == 'partial' and not passed(c, 1)   # an answer seen early is not a cold solve
         run = pack(c, 1, ids=['X1'])
         fill(run)
         reveal(run)
@@ -639,6 +652,7 @@ def main():
     p.add_argument('run')
     p.add_argument('--report', required=True)
     p.add_argument('--bad', default='')
+    p.add_argument('--exposed', default='')
     p.add_argument('--open', default='')
     p = sub.add_parser('record')
     p.add_argument('course')
@@ -657,7 +671,7 @@ def main():
     elif a.cmd == 'reveal':
         reveal(a.run)
     elif a.cmd == 'close':
-        close(a.run, a.report, ids(a.bad), a.open)
+        close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed))
     elif a.cmd == 'record':
         record(a)
     else:
