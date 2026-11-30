@@ -89,29 +89,28 @@ All ten done 2026-11-27, checked on funders' own pages; findings live in PROSPEC
 
 ## Openings for outreach
 
-Sends need Cory's yes; drafts go in drafts/paste-ready (list and notes in its INDEX.md). Drafts 1 to 7 and 9 were
-written 2026-11-27; none is sent until Cory reports it.
+Sends need Cory's yes; drafts go in drafts/paste-ready (list and notes in its INDEX.md). This list says why each
+opening matters. What was sent is in SCALE.md (Outreach), and replies and follow-ups are in OUTREACH-PLAN.md, Part 6.
 
 **Hold lifted 2026-11-27 (Cory): funding goes aggressive.** Work runs from the queue in OUTREACH-PLAN.md, Part 5
 (three paths: fund the build, fund the deliverable, relationships). Cory sends, joins and applies himself.
 
-1. **CNDC fiscal sponsor inquiry** (CONTACTS.md item 2): the first step for everything above. Draft ready. Their rule
+1. **CNDC fiscal sponsor inquiry** (CONTACTS.md item 2): the first step for everything above. Their rule
    that partner projects need "a Colorado focus or impact" is the first question to settle.
 2. **A pilot teacher group**: teachers using a unit and reporting back (design in PROSPECTS.md, "What evidence funders
    want"). Invite drafted; size and timing on the Desk.
 3. **A university research partner** in Colorado for an NSF STEM K-12 bid: CU Boulder iSAT and inquiryHub, DU
-   Morgridge. Two drafts ready.
+   Morgridge.
 4. **A district partner** (rural Colorado first) to lead a future EIR bid: asked through the Colorado Education
-   Initiative. Draft ready.
-5. **Colorado Department of Education**: its K-12 OER Project and OERColorado. Draft ready.
-6. **Oak National Academy**: a peer conversation about their quality checks. Draft ready.
+   Initiative.
+5. **Colorado Department of Education**: its K-12 OER Project and OERColorado.
+6. **Oak National Academy**: a peer conversation about their quality checks.
 7. **aiEDU and Code.org**: content partnerships. Form texts ready.
 8. **Program officers** at Hewlett (OER), Overdeck (research@overdeck.org takes concept notes) and the Gates
    Foundation K-12 team: once the pilot has results. Not drafted yet on purpose.
-9. **Education press and policy groups**: New America's An-Me Chung, who interviewed Oak. Draft ready, best sent once
-   the pilot starts.
-10. **Federal visibility**: ED's priorities comment (due 2026-12-07) and the White House AI education pledge. Drafts
-    ready; both are public, so Cory decides.
+9. **Education press and policy groups**: New America's An-Me Chung, who interviewed Oak.
+10. **Federal visibility**: ED's priorities comment (posted 2026-11-27) and the White House AI education pledge. The
+    pledge draft is ready; signing is public, so Cory decides.
 
 ## Sources
 

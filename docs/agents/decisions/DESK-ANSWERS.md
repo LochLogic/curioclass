@@ -2436,3 +2436,7 @@ GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
 - **Trial days:** they stay yellow, with no new color. They are brought up with the items around them.
 - **X17:** add 2.NBT.A.2 to day 17 as early work and recode X17 to it. The steps are in HELD-READS.md. No files in the
   course have changed yet.
+
+## 2026-11-30: The sample science unit waits (Cory, in chat)
+
+Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want to discuss that at a larger scale." Edited in place: OUTREACH-PLAN.md, Part 6, section C.

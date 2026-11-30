@@ -111,9 +111,9 @@ an educator group that would use the tools.
   districts?
 - K-12 OER Project (OERColorado Hub and microsite), from ed.cde.state.co.us/onlinelearning/currentwork (2026-11-27):
   **Mallorie Klemm**, Blended Learning Education Sr. Consultant, klemm_m@cde.state.co.us, 303-818-9509; OERColorado
-  team, oercolorado@gmail.com. Replied 2026-11-30 (see the Log).
-- **Lea DeForest**, ISKME, lea@iskme.org (cc'd by Mallorie): ISKME runs the OERColorado site migration; asked how we
-  submit resources.
+  team, oercolorado@gmail.com. Replied twice 2026-11-30 (see the Log). Signature says she/her.
+- **Lea DeForest**, ISKME, lea@iskme.org (cc'd by Mallorie): ISKME runs the OERColorado site migration. Lea has
+  the next steps for adding our materials.
 - CDE Standards and Instructional Support (Mallorie says it can best answer our curriculum review, teacher feedback
   and HQIM questions), from ed.cde.state.co.us/standardsandinstruction/contact (2026-11-30): **Samantha Agoos**,
   Science Content Specialist, agoos_s@cde.state.co.us; **Shelly Ramos** directs the office, ramos_s@cde.state.co.us.
@@ -134,6 +134,7 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 | Who | Role | Contact | Why |
 |---|---|---|---|
 | CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. IES note sent (2026-11-27); phone number correction drafted |
+| CU Boulder, Research & Innovation Office | Leif Anders | rio@colorado.edu | NSF TechAccess hub contact. Note sent 2026-11-27; replied 2026-11-30 (see the Log) |
 | University of Denver, Morgridge College of Education | Peter Organisciak, Associate Professor; $898k NSF award on AI and creativity in K-12 classrooms | peter.organisciak@du.edu | IES note sent (2026-11-27); NSF partner |
 | University of Northern Colorado, MAST Institute | K-12 math and science teaching research | MAST@unco.edu | Asks for a view on K-3 science. Sent (2026-11-29) |
 | Colorado School of Mines | Christine Liebe (CS curriculum and evaluation work with K-12 teachers and districts). Teach@Mines has stopped taking applications | cliebe@mines.edu, 303-384-2326 | Asks for a view on CS tools and plans. Sent (2026-11-29) |
@@ -204,5 +205,7 @@ Next steps and follow-up dates are in OUTREACH-PLAN.md, Part 6.
 | 2026-11-30 | The Denver Foundation (Christy) | Email reply | Office hours start 2027-01-15; will connect us with a program officer then | Write to cgp@ on 2027-01-15 |
 | 2026-11-30 | El Pomar (Sharie Dodge) | Email reply | Doesn't fund primary or secondary schools; not a strong fit even with a sponsor. Open to more questions | No application. Our thank-you asked which Colorado funders or education groups to contact |
 | 2026-11-30 | El Pomar (Sharie Dodge) | Second email reply | No one to suggest; best wishes | Closed. Try other Colorado funders |
+| 2026-11-30 | CU Boulder Research & Innovation Office (Leif Anders) | Email reply | Passed our TechAccess note to the team that ran the spring internal competition. They'll contact us, or Leif will | No reply needed; follow up 2026-12-07 |
+| 2026-11-30 | OERColorado (Mallorie Klemm) | Second email reply | Colorado alignment isn't required, and the Hub has no materials designed as aligned to it; users are told to check with their district or school. The Hub does mark out NGSS (science) and Common Core (ELA and math) materials: oercolorado.org/curated-collections. CDE's Standards and Instructional Support team can help with alignment questions. Lea has the next steps | No reply needed; wait for Lea, follow up 2026-12-07 |
 | 2026-11-30 | Creative Commons | Automatic receipt | Very small team; can't answer individual license questions. Suggests its newsletter and Community Office Hours | No nudge; the office hours are an option for Cory |
 | 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa |

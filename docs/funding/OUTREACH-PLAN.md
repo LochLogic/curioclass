@@ -273,7 +273,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 |---|---|---|---|---|---|
 | ED supplemental priorities comment | 3 | None | POSTED by Cory 2026-11-27, tracking mwz-y2ap-8ofp (SCALE.md, Outreach) | Done | 2026-12-07 |
 | Virginia K-12 science HQIM webinar | 2 | None | Register and attend; learn the 2027 review terms | Cory | 2026-12-14 |
-| NSF TechAccess, round 2 letter of intent | 2 | A Colorado hub lead | No Colorado lead found 2026-11-27; note to CU Boulder's Research & Innovation Office asking who leads SENT 2026-11-27 | Cory | 2026-12-15 (may move: NSF says a revised solicitation is coming) |
+| NSF TechAccess, round 2 letter of intent | 2 | A Colorado hub lead | No Colorado lead found 2026-11-27; note to CU Boulder's Research & Innovation Office asking who leads SENT 2026-11-27. REPLIED 2026-11-30: Leif Anders passed it to the team that ran CU's spring competition; they or Leif will get back to us | Cory | 2026-12-15 (may move: NSF says a revised solicitation is coming) |
 | IES Seedlings to Scale, Phase One | 2 | A research partner already applying | Notes to CU Boulder iSAT and DU SENT 2026-11-27. A phone number correction for iSAT is drafted | Cory | 2026-12-11 |
 | NLnet Restack | 1 | A European lead partner; not framed as AI | Low odds; note proposing that the Kiwix Association (Switzerland) lead offline packaging of K-3 science SENT 2026-11-27 | Cory | 2027-01-03 |
 | Tällberg-SNF-Eliasson Prize | 2 | Someone else nominates | Outline drafted (tallberg-nomination-outline.txt); Cory picks a non-family nominator; 2027 window not posted yet | Cory | Feb 2027 |
@@ -301,7 +301,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | Eight emails: CaET, Global Digital Library, El Pomar, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | 1, 2, 3 | SENT, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach). The Global Digital Library address comes from a 2020 page and may be dead | Cory |
 | Five forms: Learning Equality, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | SUBMITTED, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach) | Done |
 | OECS Commission | 3 | Contact form fails with "Invalid Recaptcha" (2026-11-29). Email SENT to oecs@oecs.int 2026-11-29 (headquarters address on the same page; SCALE.md, Outreach). REPLIED 2026-11-30: passed to Lisa Sargusingh-Terrance, who should reach out | Cory |
-| OERColorado Hub (CDE) | 2, 3 | REPLIED 2026-11-30: Mallorie Klemm asks whether K-3 science is aligned to the Colorado Academic Standards and whether the rest will be. Mallorie asked Lea DeForest (ISKME, cc'd) for the way to submit resources; site migration due early 2027. Curriculum review and teacher feedback questions go to CDE's Standards and Instructional Support team. Reply SENT 2026-11-30: K-3 science is built to NGSS, a grade-by-grade Colorado check comes next, and the rest is being built to national standards. The check waits until they request it (Part 6, C) | Cory |
+| OERColorado Hub (CDE) | 2, 3 | REPLIED 2026-11-30: Mallorie Klemm asks whether K-3 science is aligned to the Colorado Academic Standards and whether the rest will be. Mallorie asked Lea DeForest (ISKME, cc'd) for the way to submit resources; site migration due early 2027. Curriculum review and teacher feedback questions go to CDE's Standards and Instructional Support team. Reply SENT 2026-11-30: K-3 science is built to NGSS, a grade-by-grade Colorado check comes next, and the rest is being built to national standards. Second reply the same day: Colorado alignment isn't required, and none of the Hub's materials are designed as aligned to it. The Hub does mark out materials aligned to NGSS (science) and Common Core (ELA and math), and Mallorie was glad ours are built that way. Lea has the next steps. The Colorado check waits for a request (Part 6, C) | Cory |
 | Seven new emails: CDE science (Samantha Agoos), CAST, Colorado Rural Schools Alliance, Oregon instructional materials, Washington OSPI (Barbara Soots), African Storybook, Creative Commons | 2, 3 | SENT 2026-11-30 (SCALE.md, Outreach). Creative Commons sent an automatic receipt: it can't answer individual license questions | Cory |
 | Commonwealth of Learning contact form | 3 | Text ready 2026-11-30 (commonwealth-of-learning-form.txt); asks for the open schooling team's view | Cory |
 | Patriot Boot Camp | 1 | SKIPPED 2026-11-29: for-profit founders only, and Cory saw no clear benefit. Not sent | Closed |
@@ -358,9 +358,13 @@ who owes whom a reply, when to follow up, what we need, and what goes out next. 
 mail check. Dates are ours unless a row says otherwise. Follow up once, in the same thread, then log "no reply" and try
 the next office up.
 
+**Starting a new chat:** read this part, then the tone rules in Part 3. On Cory's PC, also read
+drafts/FUNDING-HANDOFF.md (git-ignored): the working rules, private details and where each email thread is.
+
 **How to check mail:** open each outreach thread. Gmail search can miss the newest message; it missed El Pomar's second
-reply. On 2026-11-30 we opened the email threads we're waiting on and the form receipts, and searched for new senders.
-Searches can still miss a new thread. No bounces turned up, but that doesn't prove every email arrived.
+reply. On 2026-11-30 we opened the email threads we're waiting on (twice) and the form receipts (once), and
+searched for new senders. Searches can still miss a new thread. No bounces turned up, but that doesn't prove every
+email arrived.
 
 ### A. We owe them (draft ready; Cory sends)
 
@@ -373,11 +377,11 @@ Searches can still miss a new thread. No bounces turned up, but that doesn't pro
 | Who | What we're waiting for | Follow up |
 |---|---|---|
 | OECS (Lisa Sargusingh-Terrance) | Their email; the main office passed ours on | 2026-12-10 |
-| Lea DeForest, ISKME | How to share resources with the OERColorado Hub | 2026-12-07 |
+| Lea DeForest, ISKME | Next steps for adding our materials to the OERColorado Hub; Mallorie has handed this to Lea | 2026-12-07 |
 | CNDC | Next steps after our reply. Its signature asks for 24 to 48 hours | 2026-12-03 |
 | DU (Peter Organisciak) | Whether anyone is applying to IES (due 2026-12-11) | 2026-12-03 |
 | CU Boulder iSAT | The same IES question | The phone correction is the follow-up |
-| CU Boulder Research & Innovation Office | Who leads a Colorado TechAccess hub (letter due 2026-12-15, may move) | 2026-12-04 |
+| CU Boulder Research & Innovation Office (Leif Anders) | The right contact for a Colorado TechAccess hub (letter due 2026-12-15, may move). Leif passed our note on; that team or Leif will reply | 2026-12-07 |
 | Kiwix | Whether they'd lead the NLnet idea (due 2027-01-03) | 2026-12-08 |
 | Gates Family Foundation, Rose Community Foundation, Colorado Education Initiative | A short introduction; Rose and the Colorado Education Initiative also publish phone numbers (CONTACTS.md) | 2026-12-08, by email or phone |
 | Oak National Academy, New America | A short call or a view | 2026-12-08 |
@@ -401,9 +405,8 @@ suggest, so the next step is other Colorado funders (D).
 | Whether Sara's tool specs need an assignment | CNDC may ask who owns the work (LEGAL-HOME.md) | Cory |
 | Two independent board members | CNDC asks for a board of four | Cory |
 | At least $15,000 a year in expected funding, by source | It's the income at which CNDC's 10 percent equals its $1,500 minimum | Claude drafts, Cory decides |
-| A sample K-3 science unit that can be sent | Several sent emails offer or ask about one, and CAST's offers a K-3 science unit, so have it ready before they reply. Lesson pages aren't public yet | Cory picks how to share it; Claude prepares it |
-| A Colorado check for K-3 science, grade by grade | On hold: Cory decided 2026-11-30 to wait until they request it. OERColorado's alignment question came before that and doesn't count. CDE's science contact may have a comparison | Nobody until it's requested; then Claude builds it |
-| What to say about Colorado for the other subjects | OERColorado asked. Our reply says they're being built to national standards | Cory, if they ask for more |
+| A sample K-3 science unit that can be sent | Several sent emails offer or ask about one. CAST's offers a K-3 science unit, and OERColorado's next steps may need one. Lesson pages aren't public yet. Not now: Cory wants a larger discussion first (2026-11-30) | Cory opens that discussion |
+| A Colorado check for K-3 science, grade by grade | On hold: Cory decided 2026-11-30 to wait until they request it. OERColorado then said it isn't required for the Hub. CDE's science contact may have a comparison | Nobody until it's requested; then Claude builds it |
 | ONE-PAGER and COSTS rebuilt around the curriculum, with a cost for each finished course or band and Cory's real monthly costs | Both still describe the tool catalog and use older counts. Build funders need a named piece of work and its price | Claude drafts; Cory gives the costs |
 | A one-page summary of the invention and engineering work, with costs | Lemelson, if they reply | Claude, then Cory |
 | Notes from 3 to 5 teachers | Reviewers and funders ask for them, and the CAST, rural and DPS notes could help find teachers. Notes on the lessons only, no student data | Cory, with Claude's form |
