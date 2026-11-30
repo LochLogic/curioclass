@@ -288,13 +288,13 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | AWS Education Equity Initiative | 1 | Drafted; organizations only and needs a paid AWS account, so it waits for CNDC or the LLC (Cory's call) | Cory |
 | Claude for Open Source | 1 | SUBMITTED 2026-11-27 in the hit-hard voice (docs/funding/applications/claude-for-oss.txt; SCALE.md, Outreach). If approved, an activation link arrives by email | Cory |
 | OpenAI Researcher Access | 1 | A weak fit (research credits); draft only if nothing better is open | Claude, then Cory |
-| Small family foundations | 1 | List done 2026-11-27 (PROSPECTS.md, "Small and mid-size foundations"): Dunn Family first ("educational support materials for use by teachers"), then Hughes Trust, Longview (LOI 2027-01-15), Hill, El Pomar (question to its Grants Office drafted 2026-11-29). All need a 501(c)(3) or a sponsor, so they follow CNDC; Echoing Green needs neither (window 2027-03-31) | Cory |
+| Small family foundations | 1 | List done 2026-11-27 (PROSPECTS.md, "Small and mid-size foundations"): Dunn Family first ("educational support materials for use by teachers"), then Hughes Trust, Longview (LOI 2027-01-15), Hill, El Pomar (question to its Grants Office sent, 2026-11-29). All need a 501(c)(3) or a sponsor, so they follow CNDC; Echoing Green needs neither (window 2027-03-31) | Cory |
 | Warm introductions (the "someone who wouldn't think twice" donor) | 1 | Drafted (warm-intro-forwardable.txt) | Cory |
 | Rotary, Kiwanis and Lions clubs | 1, 3 | Request email, talk outline and ask card drafted (club-talk-outline.txt) | Cory |
 | Relationship intros ahead of the 2027 cycles | 1, 3 | SENT 2026-11-27 (all five, logged in SCALE.md Outreach). Drafts made 2026-11-27, addresses checked on each site that day: Gates Family Foundation (Russell Ramsey, Ana Soler; gates-family-foundation-intro.txt), The Denver Foundation (cgp@, appointment before Cycle 1 opens 2027-01-15; denver-foundation-cgp-meeting.txt), Rose Community Foundation (for VJ Brown via info@; rose-community-foundation-fit.txt), Colorado Education Initiative (district partners; cei-rural-district-intro.txt), New America (An-Me Chung, Oak piece; new-america-chung-oak-us.txt) | Cory |
-| Eight emails: CaET, Global Digital Library, El Pomar, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | 1, 2, 3 | DRAFTED 2026-11-29, not sent (Gmail drafts, links cleaned; files in INDEX.md). The Global Digital Library address comes from a 2020 page and may be dead | Cory |
-| Six forms: Learning Equality, OECS Commission, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | Text DRAFTED 2026-11-29, not submitted. Cory adds a phone number (Singapore) and the Kolibri answer (Learning Equality) | Cory |
-| Patriot Boot Camp | 1 | Email DRAFTED 2026-11-29, not sent (it publishes no form). For-profit founders only, so it asks about joining as the LLC's founder. Cory decides first: LEGAL-HOME.md advises keeping Curio Class out of the LLC | Cory |
+| Eight emails: CaET, Global Digital Library, El Pomar, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | 1, 2, 3 | SENT, reported by Cory 2026-11-29 (logged in SCALE.md, Outreach). The Global Digital Library address comes from a 2020 page and may be dead | Cory |
+| Six forms: Learning Equality, OECS Commission, Singapore SLS, Open Development & Education, DPS Foundation, IVMF | 1, 2, 3 | PREFILLED in Chrome 2026-11-29, not submitted. Cory adds a phone number (Singapore) and the Kolibri answer (Learning Equality). DPS uses a short message (600-character limit) | Cory |
+| Patriot Boot Camp | 1 | SKIPPED 2026-11-29: for-profit founders only, and Cory saw no clear benefit. Not sent | Closed |
 
 ### C. After the fiscal sponsor (an EIN through CNDC)
 
@@ -327,7 +327,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | Prospect | Path | Next step | Who |
 |---|---|---|---|
 | White House Pledge to America's Youth | 3 | Draft ready (white-house-ai-education-pledge.txt); Cory signs | Cory |
-| UNESCO OER Dynamic Coalition | 3 | Email drafted 2026-11-29; joining is a separate form (ee.kobotoolbox.org/x/TMCEsHH7) | Cory |
+| UNESCO OER Dynamic Coalition | 3 | Email sent (2026-11-29); joining is a separate form (ee.kobotoolbox.org/x/TMCEsHH7) | Cory |
 | #GoOpen Michigan; Nebraska, Wyoming and Pennsylvania OER Commons hubs; OER Commons; MERLOT | 3 | Listing text for K-3 science ready; Cory makes the accounts | Claude, then Cory |
 | Digital Public Goods registry | 2, 3 | After the ownership line is on the site; Claude drafts the nine indicators | Claude, then Cory |
 | Kiwix offline copy; Kolibri channel | 3 | A GitHub issue for Kiwix; Learning Equality form text drafted 2026-11-29 | Claude, then Cory |

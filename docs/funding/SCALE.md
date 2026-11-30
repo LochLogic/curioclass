@@ -63,6 +63,14 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-27 | Rose Community Foundation (for VJ Brown, via info@) | Fit introduction | Gmail Sent | Sent by Cory |
 | 2026-11-27 | Colorado Education Initiative (info@) | District partner introduction | Gmail Sent | Sent by Cory |
 | 2026-11-27 | New America (An-Me Chung) | US answer to her Oak piece | Gmail Sent | Sent by Cory |
+| 2026-11-29 | California Department of Education (Michael Kryshak) | Who curates CaET and how to offer resources | none | Sent by Cory |
+| 2026-11-29 | Global Book Alliance (admin@) | Global Digital Library submissions (2020 address, may bounce) | none | Sent by Cory |
+| 2026-11-29 | El Pomar Foundation (grants@) | Focus-area fit questions | none | Sent by Cory |
+| 2026-11-29 | Lemelson Foundation (grantsmanagement@) | Brief introduction | none | Sent by Cory |
+| 2026-11-29 | UNESCO OER Dynamic Coalition (info@) | How to contribute (joining is a separate form) | none | Sent by Cory |
+| 2026-11-29 | Siemens Stiftung Media Portal (info@ cc) | Open STEM peer questions | none | Sent by Cory |
+| 2026-11-29 | Colorado School of Mines (Christine Liebe) | View on CS tools and plans | none | Sent by Cory |
+| 2026-11-29 | UNC MAST Institute | View on K-3 science | none | Sent by Cory |
 
 ## After the consolidation
 
