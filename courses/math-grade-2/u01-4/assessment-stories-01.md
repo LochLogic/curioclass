@@ -20,7 +20,7 @@ A tray has 5 buttons. Kim adds 4. What equation shows how many there are now?
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 2
 
@@ -32,7 +32,7 @@ A tray has 6 pebbles. Sol adds some. Now it has 14. What equation shows how many
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 3
 
@@ -44,7 +44,7 @@ Nuri has some paper leaves. Nuri adds 5. Now there are 13. What equation shows h
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 4
 
@@ -56,7 +56,7 @@ A tray has 17 counters. Tess removes 6. What equation shows how many are left?
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 5
 
@@ -68,6 +68,6 @@ A tray has 19 clips. Emil takes some away. There are 12 left. What equation show
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 Invented for practice.

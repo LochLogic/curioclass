@@ -20,7 +20,7 @@ Jin takes away 4 paper tiles. There are 11 left. What equation shows how many th
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 7
 
@@ -32,7 +32,7 @@ A box has 7 round tiles and 3 square tiles. What equation shows how many tiles t
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 8
 
@@ -44,7 +44,7 @@ A box has 19 shapes. There are 8 circles. The rest are triangles. What equation 
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 9
 
@@ -54,6 +54,8 @@ There are 9 tiles. Each is red or blue. What split uses both colors?
 ┌────────────┐   ┌────────────┐
 │     ▤      │   │     ▥      │
 └────────────┘   └────────────┘</pre>
+
+Red  ______     Blue  ______
 
 
 ## 10a
@@ -66,7 +68,7 @@ One box has 16 cards. The other has 10. What equation shows how many more are in
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 10b
 

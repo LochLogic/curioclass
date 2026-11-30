@@ -18,6 +18,8 @@ Ari loses two tickets. Fifteen tickets stay in the sleeve. How many tickets were
 
 Lost    Left    Start</pre>
 
+My tape
+
 <div style="height: 1.15in; border: 1px solid;"></div>
 
 Invented for practice.

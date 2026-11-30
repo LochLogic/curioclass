@@ -10,7 +10,7 @@ teacher_note: Before class: print this half-sheet ticket for every child and kee
 
 Invented for practice.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 155" width="100%" role="img" style="max-height:2.4in;font-size:24px;stroke:black;fill:white;stroke-width:2"><text x="20" y="30" fill="black" stroke="none" font-family="sans-serif" font-size="24">8 + 1</text><rect x="10" y="45" width="240" height="55"/><text x="115" y="80" fill="black" stroke="none" font-family="sans-serif" font-size="24">8</text><g transform="translate(310,50)"><circle cx="18" cy="18" r="14"/></g><text x="240" y="135" fill="black" stroke="none" font-family="sans-serif" font-size="24">7     8     9     10</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" width="100%" role="img" style="max-height:2.4in;font-size:24px;stroke:black;fill:white;stroke-width:2"><text x="20" y="30" fill="black" stroke="none" font-family="sans-serif" font-size="24">8 + 1</text><rect x="10" y="45" width="240" height="55"/><text x="115" y="80" fill="black" stroke="none" font-family="sans-serif" font-size="24">8</text><g transform="translate(310,50)"><circle cx="18" cy="18" r="14"/></g></svg>
 <p style="font-size:18pt">Mark the new counting word.</p>
 <div style="border:2px solid black;height:44px;margin:10px 0"></div><p style="font-size:18pt">Circle the total after one more.</p>
-<div style="border:2px solid black;height:44px;margin:10px 0"></div>
+<div style="border:2px solid black;height:44px;line-height:44px;margin:10px 0;font-size:24px;text-align:center;word-spacing:60px">7 8 9 10</div>

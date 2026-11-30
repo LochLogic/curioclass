@@ -79,21 +79,21 @@ Look for: Chooses F for statewide coverage.; Names a supported omission; this is
 
 ## s01-A4a
 
-The maps locate different features: C locates Mackenzie River and D locates Manitoba. Their keys identify physical and political features. Neither establishes residents' languages.
+A visitor can use the maps to find natural and political places. C's legend shows that the Mackenzie River is a river, so C helps the visitor find a natural place. D's legend shows that Manitoba is a province, so D helps the visitor find a political place. The maps cannot show which languages people speak there.
 
-Look for: Score claim, reasoning and supported limit here.; Score distinct source-linked evidence in A4b from the same response, without double counting.
+Look for: Score the claim about the visitor's use, the reasoning and the limit here.; Score distinct source-linked evidence in A4b from the same response, without double counting.
 
 ## s01-A4b
 
-A4a names C and D with a different relevant detail from each, explaining both links to its claim.
+The Mackenzie River on C supports finding a natural place. Manitoba on D supports finding a political place.
 
-Look for: Score source-linked evidence and the two links only. Do not award the claim twice.
+Look for: Names C and D with a different relevant detail from each, and links both details to the claim in A4a.; Score source-linked evidence and the two links only. Do not award the claim twice.
 
 ## s01-A4c
 
-A landform researcher asks where the Chihuahuan Desert lies. C locates it for comparing physical regions. Accept another supported reader, question, map and benefit.
+A landform researcher asks, 'Where is the Chihuahuan Desert?' Map C's dots show where it is. The researcher needs the answer to compare deserts. Accept another supported reader, question, map and benefit.
 
-Look for: Explains why an answer to a different question matters to another reader.; Links a needed map and its relevant information to that reader's purpose; no personal disclosure.
+Look for: States a different reader and question, not the visitor's.; Names a needed map and its relevant detail.; Explains why the answer matters to that reader; no personal disclosure.
 
 ## s01-A2a-outline
 
@@ -103,7 +103,7 @@ Look for: Follows the national boundary using the key.
 
 ## s01-A2b-county
 
-Dane County is a division within Wisconsin, the example state.
+A county is a part of a state. Dane County is a part of Wisconsin.
 
 Look for: Explains county within this example state; does not imply every country uses this division.
 
@@ -121,6 +121,6 @@ Look for: Reads latitude first, then longitude, including both directions.
 
 ## s01-A4c-interpretation
 
-The visitor response and A4c show two defensible map uses for different readers' questions.
+A visitor uses the maps to find natural and political places. Another reader uses Map C to compare deserts. These are two good uses of the maps.
 
-Look for: Identify distinct reasonable uses in A4a and A4c. | Score this comparison once, without awarding the importance criterion again.
+Look for: Identify distinct reasonable uses in A4a and A4c.; Score this comparison once, without awarding the importance criterion again.

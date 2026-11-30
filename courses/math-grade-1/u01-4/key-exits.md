@@ -11,7 +11,7 @@ Teacher only. Before class, print and keep apart from child tickets. Read all pr
 
 ## s01-X14a
 
-Mark how you count all three groups altogether.
+Mark how you count on for all three groups altogether.
 
 Answer: 8; keep 5, mark 6, 7, 8.
 

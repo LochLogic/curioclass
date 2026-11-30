@@ -15,25 +15,25 @@ Invented for practice.
 <div style="border:2px solid black;height:140px;margin:10px 0"></div>
 <p style="font-size:18pt">Draw an altogether question.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark how many cloud creatures altogether.</p>
+<p style="font-size:18pt">Mark your count to answer your altogether question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>
 
 <p style="font-size:18pt">Draw a kite-count question.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark how many kites.</p>
+<p style="font-size:18pt">Mark your count to answer your kite-count question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>
 
 <div style="break-before:page"></div>
 
 <p style="font-size:18pt">Draw a puff-count question.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark how many puffs.</p>
+<p style="font-size:18pt">Mark your count to answer your puff-count question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>
 
 
 <p style="font-size:18pt">Draw a spiral-count question.</p>
 <div style="border:2px solid black;height:62px;margin:10px 0"></div>
-<p style="font-size:18pt">Mark how many spirals.</p>
+<p style="font-size:18pt">Mark your count to answer your spiral-count question.</p>
 <div style="border-bottom:2px solid black;height:28px"></div>
 
 <p style="font-size:18pt">Draw a more question about these creatures.</p>

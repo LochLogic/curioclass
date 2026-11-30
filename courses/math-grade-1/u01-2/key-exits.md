@@ -74,7 +74,7 @@ Shown: Drum picture with two marks, bell with one | Not yet seen: No labels, err
 
 ## s01-X10a
 
-Mark how you count boats and planes altogether.
+Mark how you count on for boats and planes altogether.
 
 Answer: 9; hold 6 and count 7, 8, 9.
 
@@ -91,7 +91,7 @@ Mark how many more planes than boats.
 
 Answer: 3.
 
-Match three boats to three planes; three plane marks remain.
+Match three boats to three planes; three plane marks remain. A bare 3 does not show the comparison, because there are also 3 boats; look for matches or counted steps.
 
 Shown: Three unmatched planes marked | Not yet seen: 6, the plane count, error F
 

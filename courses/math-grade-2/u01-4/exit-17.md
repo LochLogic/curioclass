@@ -22,6 +22,8 @@ How many bookplates are really here?
   ▱    ▱ ▱       ▱        ▱  ▱
 ▱      ▱          ▱      ▱</pre>
 
+Circle fives or tens.
+
 Total  ______
 
 Invented for practice.

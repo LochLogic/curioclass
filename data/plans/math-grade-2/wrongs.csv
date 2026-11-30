@@ -14,7 +14,7 @@ s01-X6b,1,1,1,J,The part removed is treated as the part that remains.
 s01-X6c,9,9,9,J,The part removed is treated as the part that remains.
 s01-X7,"3 flags, 1 drum, 4 hats, 1 cup as all ten.",,,G,The paper groups are not reconciled with the whole.
 s01-X7,One wide hat takes two cells.,,,C,The place size varies with the appearance of the icon.
-s01-X8,Two cloth zippers.,,,C,Treats a thick outline as two units.
+s01-X8,Two cloth zippers.,,,C,Treats the circled diamond as two units.
 s01-X8,Half a cloth zipper.,,,C,Sizes the unit by its appearance.
 s01-X9,19,11+8,19,E,Joins the lengths rather than finding the unmatched span.
 s01-X9,4,11-(8-1),4,D,Reads the flat bar from tick 1 instead of 0.

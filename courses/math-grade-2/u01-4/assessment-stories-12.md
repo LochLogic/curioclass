@@ -20,7 +20,7 @@ Maya has 18 cards. That is 4 more than Sam has. What equation shows how many car
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 13
 
@@ -32,7 +32,7 @@ Lian has 3 more tiles than Ava. Ava has 12. What equation shows how many tiles L
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 ## 14
 
@@ -44,6 +44,6 @@ Jo has 6 fewer clips than Ren. Ren has 20. What equation shows how many clips Jo
 └────────────┘   └────────────┘</pre>
 
 
-Equation  __________________________________
+Equation  ______________________   □ = ____
 
 Invented for practice.

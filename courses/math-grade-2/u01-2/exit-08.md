@@ -20,7 +20,7 @@ Zippers
  Cloth  (◇)  ◇
  Paper   ◇   ◇   ◇   ◇
 
-Cloth zipper marks   __________</pre>
+This diamond   __________</pre>
 
 
 Invented for practice.

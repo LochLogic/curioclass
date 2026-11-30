@@ -15,6 +15,8 @@ How many envelopes do we need altogether?
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">╲___╱     ╲___╱     ╲___╱
   14        16        13</pre>
 
+My tens and ones
+
 <div style="height: 1.15in; border: 1px solid;"></div>
 
 Total  ______

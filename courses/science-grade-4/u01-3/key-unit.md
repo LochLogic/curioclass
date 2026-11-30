@@ -104,7 +104,7 @@ Expected wrong responses: Erase the observation to match the prediction. (I).
 
 ## s01-X8
 
-Prompt: Your prediction said the can would keep moving unchanged. New pictures show it slowing and the cork starting to move. Revise your prediction and energy model using these observations.
+Prompt: A prediction said the can would keep moving unchanged. New pictures show it slowing and the cork starting to move. Revise the prediction, using these observations to explain what happens to motion energy.
 
 Expected response: A repeat can slow the can and start cork motion. Energy passes from can motion to cork motion. Retain motion energy in the still-moving can; both observations support revision.
 

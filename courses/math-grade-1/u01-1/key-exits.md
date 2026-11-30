@@ -47,7 +47,7 @@ Shown: 4 + 5 | Not yet seen: Only one group recorded; describe without guessing 
 
 ## s01-X2b
 
-Mark a count that finds the total.
+Mark how you count on to find the total.
 
 Answer: 9; hold either group and count on.
 
@@ -123,7 +123,7 @@ Shown: 5 held; 6, 7, 8, 9, 10 marked | Not yet seen: 5, 6, 7, 8, 9, error A
 
 ## s01-X6a
 
-Mark how you count 6 + 3.
+Mark how you count on for 6 + 3.
 
 Answer: 9; 7, 8, 9 after holding 6.
 

@@ -14,8 +14,8 @@ Keep this copy with the teacher.
   Error G. The paper groups are not reconciled with the whole.
   Error C. The place size varies with the appearance of the icon.
 - **s01-X8.** One cloth zipper.
-  Indicates one zipper from the cloth row; a single mark or an equivalent dictated answer is sufficient.
-  Error C. Treats a thick outline as two units.
+  Says, writes or draws one cloth zipper; one mark for one zipper is sufficient when the child points to the cloth row.
+  Error C. Treats the circled diamond as two units.
   Error C. Sizes the unit by its appearance.
 - **s01-X9.** 3, or a bracket covering the three unmatched cells.
   Error E. Joins the lengths rather than finding the unmatched span.

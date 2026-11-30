@@ -11,7 +11,7 @@ Teacher only. Before class print and keep apart from the child check. One markin
 
 ## s01-C1a
 
-Mark how you count 11 + 3.
+Mark how you count on for 11 + 3.
 
 Answer: 14; hold 11 then count 12, 13, 14; holding 3 and counting 4 through 14 is also valid.
 
@@ -131,7 +131,7 @@ Shown: a correctly directed fewer question with two chosen category pictures | N
 
 ## s01-D2r-total
 
-Mark how many cloud creatures altogether.
+Mark your count to answer your altogether question.
 
 Answer: 11.
 
@@ -143,7 +143,7 @@ Shown: 11 with matching quantities | Not yet seen: Response does not match the a
 
 ## s01-D2r-kites
 
-Mark how many kites.
+Mark your count to answer your kite-count question.
 
 Answer: 6.
 
@@ -154,7 +154,7 @@ Shown: 6 with matching quantities | Not yet seen: Response does not match the as
 
 ## s01-D2r-puffs
 
-Mark how many puffs.
+Mark your count to answer your puff-count question.
 
 Answer: 2.
 
@@ -165,7 +165,7 @@ Shown: 2 with matching quantities | Not yet seen: Response does not match the as
 
 ## s01-D2r-spirals
 
-Mark how many spirals.
+Mark your count to answer your spiral-count question.
 
 Answer: 3.
 
@@ -180,7 +180,7 @@ Mark your count to answer your more question.
 
 Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
 
 Shown: 4, 3 or 1 with the corresponding chosen comparison | Not yet seen: larger group count used as the difference, error F
 
@@ -193,7 +193,7 @@ Mark your count to answer your fewer question.
 
 Answer: 4 for kites/puffs; 3 for kites/spirals; 1 for spirals/puffs, with direction matching the question.
 
-Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation.
+Judge against the child's immediately preceding comparison question. Kites 6, puffs 2, spirals 3. Match or count the unmatched marks. A wrong larger count gets F only when the chosen groups and evidence support that interpretation. For kites and spirals, a bare 3 does not show the comparison, because there are also 3 spirals.
 
 Shown: 4, 3 or 1 with the corresponding chosen comparison | Not yet seen: larger group count used as the difference, error F
 
