@@ -1,6 +1,7 @@
 """Course plans as data: gates, generated tables, reading packs, defect ledger.
 
     python -X utf8 scripts/plan.py check  [course]            gates; exit 1 on any failure
+    python -X utf8 scripts/plan.py --self-test                check the scored-material rules
     python -X utf8 scripts/plan.py tables [course]            rewrite the generated blocks in the plan files
     python -X utf8 scripts/plan.py pack   <course> <unit>     print one agent's reading pack
     python -X utf8 scripts/plan.py defect [--status=open|fixed|rejected] [--made-at=STAGE] <course> <artifact> <layer> <found_by> <kind> "<summary>" [ref]
@@ -508,6 +509,7 @@ def trace(course, days, items, parts, wrongs, fails, notes):
 # ------------------------------------------------------------------ cross-day files (data/plans/README.md, 2026-11-13)
 DECISIONS = {'keep', 'split', 'merge', 'cut', 'ours'}
 HARMS = {'yes', 'no', 'unclear'}
+MATERIAL_SCORE_CHECKS = ('end', 'mid', 'course')
 
 
 def day_file(course, n):
@@ -518,6 +520,34 @@ def day_file(course, n):
 def day_list(cell):
     xs = cell.split()
     return [int(x) for x in xs] if xs and all(x.isdigit() for x in xs) else None
+
+
+def material_score_days(material, check_days, course_days=None):
+    """Days when earlier work is scored, or None for a table without the scored column.
+
+    Named score days may fall outside used_days: work can be scored after class, with no child using it that day."""
+    if 'scored' not in material:
+        return None
+    cells = (material['scored'] or '').split()
+    if cells == ['no']:
+        return set()
+    if not cells or cells[0] != 'yes':
+        raise ValueError('mark scored as yes, no, or yes followed by score days')
+    made = day_list(material.get('made_day') or '')
+    used = day_list(material.get('used_days') or '')
+    if not made or len(made) != 1 or not used:
+        raise ValueError('scored needs a made_day and a list of used_days')
+    later = {day for day in used if day > made[0]}
+    if len(cells) == 1:
+        score_days = later.intersection(check_days)
+        if not score_days:
+            raise ValueError('scored yes needs a later assessment in used_days or explicit score days')
+        return score_days
+    named = day_list(' '.join(cells[1:]))
+    if not named or len(named) != len(set(named)) or min(named) <= made[0] \
+            or (course_days is not None and not set(course_days).issuperset(named)):
+        raise ValueError('mark scored with distinct score days, all in days.csv and after made_day')
+    return set(named)
 
 
 def names_material(name, text):
@@ -534,7 +564,22 @@ def names_material(name, text):
     return norm(name) in norm(text)
 
 
-def cross_day(course, days, items, last, fails, notes):
+def material_score_failures(materials, days):
+    if not materials or 'scored' not in materials[0]:
+        return []
+    check_days = {int(d['day']) for d in days
+                  if d.get('assess') in MATERIAL_SCORE_CHECKS and (d.get('day') or '').isdigit()}
+    course_days = {int(d['day']) for d in days if (d.get('day') or '').isdigit()}
+    fails = []
+    for k, material in enumerate(materials, 2):
+        try:
+            material_score_days(material, check_days, course_days)
+        except ValueError as e:
+            fails.append('materials.csv row %d (%s): %s' % (k, material['material'], e))
+    return fails
+
+
+def cross_day(course, days, items, materials, last, fails, notes):
     """The unit 4 test's cross-day facts: hand-backs, materials, reserved examples and the source map. A day inside
     the course's length (frames.csv `days`) that is not in days.csv yet is allowed: its writer picks the row up."""
     known = {int(d['day']): d for d in days}
@@ -625,7 +670,7 @@ def cross_day(course, days, items, last, fails, notes):
                          'or route fewer repairs there' % (b, tot, nm, m, src, ', '.join(x for x, _ in got)))
 
     # materials
-    for k, m in enumerate(rows(course, 'materials'), 2):
+    for k, m in enumerate(materials, 2):
         lab = 'materials.csv row %d (%s)' % (k, m['material'])
         used = day_list(m['used_days'])
         if not m['made_day'].isdigit() or not used:
@@ -659,7 +704,7 @@ def cross_day(course, days, items, last, fails, notes):
     # skip the very days that would fail (s04 re-plan read, finding 3). Longer names are matched first and masked,
     # so "envelope" does not also match inside "envelope of unit-fraction pieces".
     usedby = {}
-    for m in rows(course, 'materials'):
+    for m in materials:
         usedby.setdefault(m['material'].strip().lower(), set()).update(day_list(m['used_days']) or [])
     pats = [(nm, re.compile(r'(?<![\w-])' + re.escape(nm) + r'(?![\w-])'))
             for nm in sorted(usedby, key=len, reverse=True) if nm]
@@ -721,6 +766,7 @@ def check(course):
     FIRST_DAY = first_days() if course == 'math-4' else {}
     fails, notes = [], []
     parts, days, items = rows(course, 'parts'), rows(course, 'days'), rows(course, 'items')
+    materials = rows(course, 'materials')
     wrongs, errors = rows(course, 'wrongs'), rows(course, 'errors')
     global DAY_MIN, LESSON_MIN
     cm = course_meta(course)
@@ -1173,7 +1219,8 @@ def check(course):
         if r['use'] == 'reserved' and any(d['day'] in r['days'].split() and d['kind'] != 'Check' for d in days):
             fails.append(lab + ': a reserved source is printed only on its assessment day')
     trace(course, days, items, parts, wrongs, fails, notes)
-    cross_day(course, days, items, horizon, fails, notes)
+    fails.extend(material_score_failures(materials, days))
+    cross_day(course, days, items, materials, horizon, fails, notes)
     planned = sorted({int(m[1]) for f in (DOCS / course).glob('s[0-9][0-9].md') for m in [re.match(r's(\d+)', f.name)]})
     missing = [n for n in planned if str(n) not in stretches]
     if missing:
@@ -1426,16 +1473,58 @@ def defects():
         print('made at: ' + ', '.join('%s %d' % kv for kv in sorted(made.items())))
 
 
+def self_test():
+    row = {'made_day': '2', 'used_days': '2 4 5 6'}
+    check_days = {4, 6}
+
+    def selection(material):
+        try:
+            return material_score_days(material, check_days, range(1, 9))
+        except ValueError:
+            return 'invalid'
+
+    cases = [
+        ('legacy materials have no score days in the table', row, None),
+        ('scored yes uses later assessment days', dict(row, scored='yes'), {4, 6}),
+        ('explicit score days can select a later response day', dict(row, scored='yes 5'), {5}),
+        ('scored no has no score days', dict(row, scored='no'), set()),
+        ('blank scored is invalid', dict(row, scored=''), 'invalid'),
+        ('unknown scored value is invalid', dict(row, scored='maybe'), 'invalid'),
+        ('score days cannot include made_day', dict(row, scored='yes 2'), 'invalid'),
+        ('a named score day can be outside used_days', dict(row, scored='yes 7'), {7}),
+        ('a named score day must be a course day', dict(row, scored='yes 9'), 'invalid'),
+        ('score days cannot repeat', dict(row, scored='yes 4 4'), 'invalid'),
+        ('scored yes needs a later assessment day', dict(row, used_days='2 5', scored='yes'), 'invalid'),
+    ]
+    bad = 0
+    for name, material, expected in cases:
+        ok = selection(material) == expected
+        print('%s  %s' % ('ok   ' if ok else 'FAIL ', name))
+        bad += not ok
+    material = dict(row, material='essay folder', scored='')
+    fails = material_score_failures([material], [{'day': '4', 'assess': 'end'}])
+    ok = len(fails) == 1 and fails[0].startswith('materials.csv row 2 (essay folder): mark scored')
+    print('%s  the plan check names the row with a blank mark' % ('ok   ' if ok else 'FAIL '))
+    bad += not ok
+    print('all passed' if not bad else '%d failed' % bad)
+    return bad
+
+
 def main(a):
     if not a:
         raise SystemExit(__doc__)
     cmd, rest = a[0], a[1:]
+    if cmd == '--self-test':
+        sys.exit(1 if self_test() else 0)
     if cmd == 'check':
         bad = 0
         import sequence   # scope and sequence stage (added 2026-11-14)
         for c in (rest[:1] or courses()):
             if sequence.stage(c) == 'scope':
                 fl, nt = sequence.check(c)
+                materials = rows(c, 'materials')
+                if materials:
+                    fl.extend(material_score_failures(materials, rows(c, 'days')))
                 print('sequence %s: %d failure(s)' % (c, len(fl)))
                 for x in fl: print('  FAIL', x)
                 for x in nt: print('  note', x)

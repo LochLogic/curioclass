@@ -632,9 +632,10 @@ def material_lines(course, rows):
     for m in read_csv(plan_file(course, 'materials.csv')):
         used = set((m.get('used_days') or '').split())
         if m.get('made_day') in days or used & days:
-            out.append('  - %s (made day %s, used days %s, per %s, kept in %s)'
+            scored = ', scored %s' % (clean(m['scored'] or '').strip() or 'needs a mark') if 'scored' in m else ''
+            out.append('  - %s (made day %s, used days %s, per %s, kept in %s%s)'
                        % (clean(m.get('material', '')), m.get('made_day', ''), m.get('used_days', ''),
-                          m.get('per', ''), m.get('kept_in', '')))
+                          m.get('per', ''), m.get('kept_in', ''), scored))
     return out
 
 
@@ -2241,6 +2242,15 @@ def self_test():
 
         set_data_dir(t)
         set_subject('science')
+        material_head = 'material,made_day,used_days,kept_in,per,note'
+        portfolio = 'portfolio,1,1 4,folder,student,'
+        put('science-grade-3', 'materials.csv', material_head + '\n' + portfolio + '\n')
+        legacy = material_lines('science-grade-3', [{'day': '4'}])
+        check('legacy material lines keep their wording',
+              legacy == ['  - portfolio (made day 1, used days 1 4, per student, kept in folder)'])
+        put('science-grade-3', 'materials.csv', material_head + ',scored\n' + portfolio + ',yes 4\n')
+        check('material lines show the score mark',
+              material_lines('science-grade-3', [{'day': '4'}]) == [legacy[0][:-1] + ', scored yes 4)'])
         # 1. a source map in an older layout stops with a message naming the file and the missing columns
         put('science-grade-3', 'source-map.csv', 'base_unit,day,decision\nU1,1,keep\n')
         stops('old-layout source map stops', lambda: source_map('science-grade-3'),
