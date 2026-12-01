@@ -3093,6 +3093,11 @@ def build_piece(p, items, wrongs, errors):
         put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
         return out
+    if kind == 'blank' and name.startswith('key'):   # a key written as a blank is the teacher's: print it as a key,
+        # never on the student path (science K plan reads, 2026-12-01: 124 key files printed as student sheets)
+        put(out / (name + '-key.html'), page(title, '<h1>%s</h1>%s%s' % (
+            html.escape(title), mdh(body), unit_foot(h, course, name)), 'key'), encoding='utf-8')
+        return out
     if kind == 'blank':   # a student sheet printed as written (its markup may lay out boxes), with the foot line
         # grades 9 to 12 read source sheets at 11 point, images held to a third of a page (fixer, social studies probe, 2026-11-15)
         hs = '<style>body.student { font-size: 11pt; line-height: 1.35; } body.student img { max-height: 2.5in; max-width: 100%; }</style>'             if (grade(course) or 0) >= 9 else ''
@@ -3139,9 +3144,14 @@ def build_piece(p, items, wrongs, errors):
         xl = {x.strip() for x in h.get('exitlooks', '').split(';') if x.strip()}
         xj = lambda d: [i for i in items if i['stretch'] == st and i['check'] == 'exit' and i['day'] == d
                         and i['judged'] == 'teacher' and steps(i) and d in xl]
+        # two or more teacher-judged exits on one day each take their own columns, headed by item id, so a and b
+        # are scored apart (science K plan reads, 2026-12-01: X55a and X55b shared one cell group)
+        xd = {i['day'] for i in items if i['stretch'] == st and i['check'] == 'exit'}
         mid = [((int(d), 0), ('E%s (%s)' % (d, ', '.join(ex(d))) if ex(d) else 'E%s' % d,
                               max([len(steps(i)) for i in xj(d)] or [1])))
-               for d in {i['day'] for i in items if i['stretch'] == st and i['check'] == 'exit'}]
+               for d in xd if len(xj(d)) < 2]
+        mid += [((int(d), 0, k), (i['item_id'].split('-', 1)[-1], max(1, len(steps(i)))))
+                for d in xd if len(xj(d)) > 1 for k, i in enumerate(xj(d))]
         mid += [((int(w['day']), 1), ('W%s (%s)' % (w['day'], w['part']) if w['part'] else 'W%s' % w['day'],
                                       max(1, len(steps(w))))) for w in wts]
         # a facts check part named in the header ("factcols: F1=3; F2=4") follows its day's columns: its count of 36
@@ -3162,7 +3172,8 @@ def build_piece(p, items, wrongs, errors):
                      for i in ends]
         lf = ''.join('<p><b>W%s look-fors:</b> %s</p>' % (w['day'], '; '.join('%d. %s' % (k + 1, html.escape(s))
                      for k, s in enumerate(steps(w)))) for w in wts if steps(w))
-        lf = ''.join('<p><b>E%s look-fors:</b> %s</p>' % (i['day'], '; '.join('%d. %s' % (k + 1, html.escape(s))
+        lf = ''.join('<p><b>%s look-fors:</b> %s</p>' % (i['item_id'].split('-', 1)[-1] if len(xj(i['day'])) > 1
+                     else 'E%s' % i['day'], '; '.join('%d. %s' % (k + 1, html.escape(s))
                      for k, s in enumerate(steps(i)))) for d in sorted({i['day'] for i in items if i['stretch'] == st
                                                                       and i['check'] == 'exit'}, key=int)
                      for i in xj(d)) + lf
@@ -3599,7 +3610,8 @@ def main(a):
         items, days, parts, errors, wrongs = load(c)
         fails = check_piece(pc, items)
         note = ''
-        if not fails and pc['head'].get('piece') in ('check', 'facts', 'blank') and CHROME.exists():
+        if not fails and pc['head'].get('piece') in ('check', 'facts', 'blank') and CHROME.exists() \
+                and not (pc['head'].get('piece') == 'blank' and p.stem.startswith('key')):   # keys print as keys
             out = build_piece(pc, items, wrongs, errors)
             note = ', student page ' + print_sides(out / (p.stem + '-student.html'))
             if 'FAIL' in note:
