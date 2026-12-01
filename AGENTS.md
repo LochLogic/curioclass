@@ -22,13 +22,27 @@ How work runs now:
    run's job files from the kit (docs/pipeline/kit/). The lead launches each job (a Codex run, a Claude agent or a
    paste into a new chat) and the job does only what its file says. A job never runs git: no commit, push, pull,
    rebase, stash, reset or branch switch. It runs the gate for its course and reports. The lead re-runs the gate,
-   then commits and pushes the job's files.
+   then commits and pushes the job's files to the unit's branch (below).
 2. **The lead session** (the Claude session Cory works with directly) and people. The lead commits and pushes its
-   own work and its agents' work, staging only its own paths, and only while nobody holds the turn
+   own work and its agents' work to a unit or lead branch, staging only its own paths, and only while nobody holds the turn
    (`turn.py status` says "Turn: free").
 3. **The older turn queue** (`scripts/turn.py`, data/pipeline/jobs.csv) is a record kept for the pilot it belongs
    to. A job taken through it runs `turn.py start <name> --job <id>` and `turn.py end <name>`, which do its git and
    run the same gate; `end <name> --fail "why"` hands a job it cannot finish back to a person.
+
+**One agent per unit, merged by pull request (Cory, 2026-12-01).** A unit is owned by one agent at a time: its folders
+courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, and its rows in data/plans/<course>/.
+
+- **Claim.** The lead makes a branch `unit/<course>-uNN` from main and pushes it at once. That branch on origin is the
+  claim: `git ls-remote --heads origin unit/<course>-uNN` prints it while the unit is taken. If it is there, pick
+  another unit. Work that is not one unit (docs/, scripts/, data/plans/later.csv) goes on a `lead/<topic>` branch.
+- **Work.** Jobs still never run git. The lead commits the unit's work to its branch only, never to main.
+- **Merge.** The lead opens a pull request from the unit branch, runs the gate for the course, merges when it passes
+  and deletes the branch, which frees the unit. Two units of one course share the course's CSVs, so their pull
+  requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
+  later pull request.
+- **Scripts that still push to main:** `scripts/codex_lane.py`, `scripts/section_run.py` and `scripts/turn.py end`
+  push straight to main. None of them restarts until it pushes to its unit branch instead (later.csv L179).
 
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
