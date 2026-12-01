@@ -16,7 +16,7 @@ Two photographs of one kind of rosebush. One is in a sunny yard with tall stems.
 
 ## Day 48
 
-Pot X: 3 plants, 15, 16 and 15 centimeters tall. Pot Y: 9 plants, 9, 8, 10, 9, 9, 10, 8, 9 and 9 centimeters. Same kind, water, light and soil.
+Pot X: 3 plants, 15, 16 and 15 centimeters tall. Pot Y: 9 plants, 9, 8, 10, 9, 9, 10, 8, 9 and 9 centimeters. Same-size pots. Same kind, water, light and soil.
 
 ## Day 49
 
@@ -28,7 +28,7 @@ Pot A: 2 plants on a sunny sill. Pot B: 8 plants on a dim shelf. A's plants are 
 
 ## Day 51
 
-(a) A calf has the white face of both its parents. (b) A geranium in a dim hall has long, pale stems. (c) Two pumpkin kinds grow in a garden. Big weighs more than small in every plot. Both weigh more in sun. (d) A hen runs to the barn at a rattle. Incubator chicks do not.
+(a) A calf has the white face of both its parents. (b) A geranium in a dim hall has long, pale stems. (c) Two pumpkin kinds grow in a garden. Big weighs more than small in every plot. Both weigh more in sun. (d) A hen once stayed put at a rattle. For a week the farmer rattled a scoop before feeding. Now she runs to the barn at a rattle.
 
 ## Day 52 (exit ticket, on its own sheet)
 
