@@ -503,3 +503,54 @@ s07-M,697,597+100,697,H,Changes by one hundred instead of ten.
 s07-M-minus-ten,305,405-100,305,H,Changes by one hundred instead of ten.
 s07-M-plus-hundred,454,444+10,454,I,Changes by ten instead of one hundred.
 s07-M-minus-hundred,797,807-10,797,I,Changes by ten instead of one hundred.
+s08-X132,Three to each string: 10 and 6 called equal.,,,B,Matches only the numbers added.
+s08-X132,All six go to one string: 7 and 9 called equal.,,,B,Leaves unequal final counts.
+s08-X133,Treats every usable mark as paired after making six pairs.,,,A,Assign only when the remaining usable mark was ignored.
+s08-X134,Ignores the loose dots because all given loops are paired.,,,A,Overlooks the spare; do not score that omission again.
+s08-X134,Uses yesterday’s answer about loops in place of pairing.,,,I,Offers one remembered case instead of evidence about this print.
+s08-X134b,Even despite marking a single spare.,,,A,The label conflicts with the visible leftover.
+s08-X135,Stops at eight and six and treats them as equal.,,,B,The rail totals do not match.
+s08-X135,Treats the untouched nine and five as equal.,,,B,The initial split is unequal.
+s08-X135b,Writes 9 + 5 for rails visibly holding seven each.,,,B,Supplies the original unequal values for the new equal groups.
+s08-X136,9 + 11 = 20 offered as a double.,9+11,20,B,The addends describe unequal lengths.
+s08-X136b,It is even because I remember twenty.,,,I,A single remembered total gives no reason for matching strips generally.
+s08-X137,Treats unevenly filled starts as matching rows.,,,B,Only assign when unequal counts are treated as equal groups.
+s08-X137b,6 from four starts and two across.,4+2,6,C,Adds dimensions.
+s08-X137b,16 after completing both full directional counts.,8+8,16,D,Counts each object twice.
+s08-X138,5 from the two dimensions.,3+2,5,C,Adds dimensions.
+s08-X138b,12 from two complete directional counts.,6+6,12,D,Counts each button twice.
+s08-X139,Chooses 2 + 5 for the whole array.,2+5,7,C,Adds dimensions.
+s08-X139,Chooses 10 + 10 for the whole array.,10+10,20,D,Counts each object twice.
+s08-X139b,Maps two addends to the same complete panel.,,,D,Assign here only if the first response did not already show the same double count.
+s08-X140,10 from the two dimensions.,5+5,10,C,Counts row and column dimensions.
+s08-X140,50 after combining both directional totals.,25+25,50,D,Counts each dot twice.
+s08-X140b,Links two addends to the same full row.,,,D,Code here only if the first response did not already show the same double count.
+s08-X141,Draws a wider last column and calls its cells matching squares.,,,E,Changes tile size.
+s08-X141,Marks only the outside squares as covering the panel.,,,F,Omits the middle.
+s08-X142,A wider middle column.,,,E,Changes the reference width.
+s08-X142b,8 on a complete partition after counting only the rim.,3+3+1+1,8,F,Leaves out the center.
+s08-P-spare,Ignores the one distinct unpaired dot.,,,A,The first marks leave a visible spare.
+s08-P-label,Even despite an identified leftover.,,,A,Code here only if the spare was identified.
+s08-P-equation,18 = 8 + 10 offered as a double.,8+10,18,B,The two addends are unequal.
+s08-P-reason,I remember this number is even.,,,I,Does not explain what a new pair changes.
+s08-F137-1,16,6+9+1,16,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F137-2,24,19+5,24,H,Adds both operands instead of subtracting.
+s08-F137-3,3,2+0+1,3,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F137-4,16,12+4,16,H,Adds both operands instead of subtracting.
+s08-F138-1,13,5+7+1,13,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F138-2,20,17+3,20,H,Adds both operands instead of subtracting.
+s08-F138-3,10,0+9+1,10,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F138-4,33,18+15,33,H,Adds both operands instead of subtracting.
+s08-F139-1,9,0+8+1,9,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F139-2,20,11+9,20,H,Adds both operands instead of subtracting.
+s08-F139-3,17,7+9+1,17,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F139-4,16,14+2,16,H,Adds both operands instead of subtracting.
+s08-F140-1,2,0+1+1,2,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F140-2,31,20+11,31,H,Adds both operands instead of subtracting.
+s08-F140-3,14,7+7,14,G,Uses the smaller double without its extra one.
+s08-F140-4,29,16+13,29,H,Adds both operands instead of subtracting.
+s08-R,A column wider than the detached square.,,,E,Changes the unit size.
+s08-R-count,12 on the complete grid from counting the rim.,5+5+1+1,12,F,Omits the three interior squares.
+s08-A,9 from 5 + 4.,5+4,9,C,Adds dimensions in place of objects.
+s08-A,40 from the two complete directional counts.,20+20,40,D,Counts each mark twice.
+s08-A-groups,Maps two addends to the same objects.,,,D,Assign here only if the equation did not already show the same duplication.
