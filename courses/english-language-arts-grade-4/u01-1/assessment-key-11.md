@@ -19,9 +19,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Accurate spelling, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: The retained final spelling matches the entry that the student consulted. Accept a correct initial spelling confirmed by checking and a spelling changed to match. A blank or none leaves evidence pending; use a later real dated check when available.
+Answer: The final spelling is correct for the word the child intended in the draft sentence. Accept an initially correct spelling that was confirmed. Judge the choice and documentation of the entry under reference. Leave missing evidence pending and use a later dated check when available.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
+Look for: Keep the student's draft sentence with the slip. Identify the intended word there and check its final spelling. Entry choice and documentation belong under reference. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
 Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
 
@@ -85,13 +85,13 @@ Wrong: She pushes the child. (O).
 
 ## s01-A34b-infer
 
-Text: g4-u1-lt; first-person prose paragraph 1
+Text: g4-u1-lt; both prose paragraphs
 
 Prompt: Infer a feeling in The Last Token, using another prose detail.
 
-Answer: Reluctance/conflict fits gripping her last token and wanting another turn; other grounded feelings work.
+Answer: Accept a plausible feeling supported by a different detail from the one used in A34b-action. Either prose version may supply the detail.
 
-Look for: plausible feeling and actual distinct detail | same four-minute pair | save with both prose versions only, before other versions or performance
+Look for: plausible feeling and distinct actual detail from either prose version | same four-minute pair | save with both prose versions only, before other versions or performance
 
 Samples: She seems conflicted: she wants another turn and grips the token. | She is angry because Ivo insults her.
 

@@ -33,9 +33,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete bio
 
 Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: The retained final spelling matches the entry that the student consulted. Accept a correct initial spelling confirmed by checking and a spelling changed to match. A blank or none leaves evidence pending; use a later real dated check when available.
+Answer: The final spelling is correct for the word the child intended in the draft sentence. Accept an initially correct spelling that was confirmed. Judge the choice and documentation of the entry under reference. Leave missing evidence pending and use a later dated check when available.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
+Look for: Keep the student's draft sentence with the slip. Identify the intended word there and check its final spelling. Entry choice and documentation belong under reference. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
 Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
 
@@ -103,9 +103,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Precise language, 36b: scored from your retained work. Write nothing here.
 
-Answer: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. Other grounded responses work.
+Answer: Uses a precise word of any fitting part of speech and at least one correctly used poetry term.
 
-Look for: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
+Look for: Uses a precise word of any fitting part of speech and at least one correctly used poetry term. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
 Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
 
@@ -131,13 +131,13 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Task, purpose and audience, 36b: scored from your retained work. Write nothing here.
 
-Answer: orders/develops an informative explanation for the unfamiliar reader. Other grounded responses work.
+Answer: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows.
 
-Look for: orders/develops an informative explanation for the unfamiliar reader | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
+Look for: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: Subject and sources are named before their connection is explained. | Unintroduced scraps leave the reader guessing.
+Samples: The writer explains what an unfamiliar reader needs to know about a source example. | A source example assumes that the reader already knows the poem.
 
-Wrong: Unintroduced scraps leave the reader guessing. (N).
+Wrong: A source example assumes that the reader already knows the poem. (N).
 
 ## s01-A36b-process
 

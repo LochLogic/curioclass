@@ -58,6 +58,10 @@ Source: reading-022.md; g4-u1-07, mixed notes from Hughes paragraphs 1 and 3.
 
 Shape: Write one topic sentence and organize the new details in two groups.
 
-The opening names Hughes and the focus, such as details from his life and from his poem. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible.
+The opening gives an organizing focus for these notes. It may identify the poet from context without using Hughes's name. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible.
+
+Look for: The opening gives an organizing focus for these notes. It may identify the poet from context without using Hughes's name. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible. | One scale: shown; shown with help; not yet seen.
+
+Samples: These notes show two sides of Hughes: his life and the world of his poem. Life: his grandmother helped raise him and he worked at sea. Poem: the speaker dances in sunlight and rests under a tree. | Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.
 
 - N: Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.

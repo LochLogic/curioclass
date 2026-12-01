@@ -53,15 +53,15 @@ s01-A13b,He is brave.,,,D,Assign only for this demonstrated fault; missing work 
 s01-A13b-evidence,Ben crosses out the word nothing. This shows his classroom is upstairs.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13c-role,Leaves the assigned invitation undone.,,,AK,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13c-question,Poses no specific question.,,,AH,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13c-role,The questioner asks a follow-up but never invites a peer to ask.,,,AK,Score the assigned role action here. Score the child's own follow-up in the question row.
+s01-A13c-question,The child asks only what page it is.,,,AH,"A specific follow-up can clarify a peer's idea, reading, writing or visual."
 s01-A13c-answer,Gives no response to a specific question.,,,AI,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-link,I like basketball.,,,L,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-review,My first answer is best; nothing else matters.,,,M,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A38b-role,Leaves the assigned invitation undone.,,,AK,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A38b-question,Poses no specific question.,,,AH,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A38b-role,The questioner asks a follow-up but never invites a peer to ask.,,,AK,Score the assigned role action here. Score the child's own follow-up in the question row.
+s01-A38b-question,The child asks only what page it is.,,,AH,"A specific follow-up can clarify a peer's idea, reading, writing or visual."
 s01-A38b-answer,Gives no response to a specific question.,,,AI,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-link,I like basketball.,,,L,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-review,My first answer is best; nothing else matters.,,,M,Assign only for this demonstrated fault; missing work needs evidence.
@@ -95,53 +95,53 @@ s01-A27-topic,Seeds. Mountains.,,,AE,Assign only for this demonstrated fault; mi
 s01-A27-groups,Life facts and poem details are scattered without grouping.,,,N,The essay needs related details grouped by aspect.
 s01-A27-develop,A patient ordered Williams to write the poem.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-links,He worked as a doctor because the poem has short lines.,,,P,The sentence invents a causal relationship between career choice and line length.
-s01-A27-precise,Things do things.,,,Q,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-precise,Things do things.,,,Q,Use Q for vague wording. A precise word of any fitting part of speech can count.
 s01-A27-close,Trucks are best.,,,R,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-audience,Unintroduced scraps leave the reader guessing.,,,N,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-audience,A source example assumes that the reader already knows the poem.,,,N,Record missing reader context only. Order and source accuracy are separate judgments.
 s01-A27-process,I recopied the same words neatly.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-opening,his poem uses short lines.,,,AF,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-opening,the page rests beside a lamp.,,,AF,Check the opening of the supplied sentence. A substitute sentence gives no repair evidence.
 s01-A27-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-quote-comma,"Williams begins ""so much depends""; the thought continues.",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-quote-marks,"Williams begins, ""so much depends; the thought continues.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-reference,I guessed inspirashun without checking.,,,X,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-spelling,I checked but kept inspirashun.,,,AL,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-spelling,I checked but kept inspirashun.,,,AL,Use AL for an observed wrong final spelling of the intended word. Score entry choice and documentation under reference.
 s01-A36b-topic,Seeds. Mountains.,,,AE,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-groups,Life facts and poem details are scattered without grouping.,,,N,The essay needs related details grouped by aspect.
 s01-A36b-develop,A patient ordered Williams to write the poem.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-links,He worked as a doctor because the poem has short lines.,,,P,The sentence invents a causal relationship between career choice and line length.
-s01-A36b-precise,Things do things.,,,Q,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-precise,Things do things.,,,Q,Use Q for vague wording. A precise word of any fitting part of speech can count.
 s01-A36b-close,Trucks are best.,,,R,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-audience,Unintroduced scraps leave the reader guessing.,,,N,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-audience,A source example assumes that the reader already knows the poem.,,,N,Record missing reader context only. Order and source accuracy are separate judgments.
 s01-A36b-process,I recopied the same words neatly.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-opening,his poem uses short lines.,,,AF,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-opening,the page rests beside a lamp.,,,AF,Check the opening of the supplied sentence. A substitute sentence gives no repair evidence.
 s01-A36b-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-quote-comma,"Williams begins ""so much depends""; the thought continues.",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-quote-marks,"Williams begins, ""so much depends; the thought continues.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-reference,I guessed inspirashun without checking.,,,X,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-spelling,I checked but kept inspirashun.,,,AL,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-spelling,I checked but kept inspirashun.,,,AL,Use AL for an observed wrong final spelling of the intended word. Score entry choice and documentation under reference.
 s01-A30-revise,I recopied the same words in colored pencil.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A30-audience,The thing does things.,,,Q,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34a,I changed the border but kept the unexplained claim.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-action,She pushes the child.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A34b-infer,She is angry because Ivo insults her.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A34b-infer,She is angry because Ivo insults her.,,,A,Use A for an observed unsupported inference. Accept a distinct supporting detail from either prose version.
 s01-A34b-form,Narrow print alone makes a poem.,,,E,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-narrate,Dara must be the real author because it says I.,,,F,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-oral,The reader stresses the stolen prize in the prose.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-stage,Sliding early follows the direction to wait.,,,G,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A34b-evidence,The scene has directions. They tell us what happens in a different story.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A34b-evidence,The scene has directions. They tell us what happens in a different story.,,,A,Use A for a weak connection in a matched eligible pair. Record feature accuracy under A34b-form only. An unavailable match stays pending.
 s01-A35-theme,Nature.,,,B,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-summary,I enjoy snowball fights.,,,C,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A35-depth,The speaker is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A35-depth,The speaker is brave.,,,D,Use D for a missing descriptive connection between the details and the speaker's position. Charge a repeated event error in A35-summary only.
 s01-A35-napkin,Guests sleep inside the napkins.,,,Y,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-table,The table is an actual road map.,,,Y,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-help,Give away a detached hand.,,,Z,Assign only for this demonstrated fault; missing work needs evidence.
@@ -158,7 +158,7 @@ s01-A38a-pace,Observer: rushing makes words impossible to follow.,,,AM,Assign on
 s01-A38a-clear,Observer: indistinct words cannot be heard clearly.,,,AN,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38a-visual,I added a flower because the page looked empty.,,,AB,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38c,One polished page proves all eight weeks of writing.,,,AD,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A29-word,Says working for unworkable without reading every part.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A29-word,Says working for unworkable without reading every part.,,,H,Use H for the actual later misreading. Leave an unheard word or setting pending.
 s01-P5-1,The promise is to attend a party.,,,O,Use only for the actual fault shown.
 s01-P5-2,The notebook heading.,,,E,Use only for the actual fault shown.
 s01-P6-1,The bird is a literal heart.,,,Y,Use only for the actual fault shown.
@@ -192,7 +192,7 @@ s01-P6-7,Delighted is opposite.,,,AA,Use only for the demonstrated fault; accept
 s01-P6-8,Only recopy the same opinion neatly.,,,S,Use only for the demonstrated fault; accept other grounded answers.
 s01-P6-9,Read daydream as dad ram.,,,H,Use only for the demonstrated fault; accept other grounded answers.
 s01-P6-10,Log an untaught reserved companion as familiar practice.,,,x,Use only for the demonstrated fault; accept other grounded answers.
-s01-X22-1,Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.,,,N,The groups mix life and poem details without a shared reason. Check the opening separately as part of the same plan.
+s01-X22-1,Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.,,,N,The groups have no shared reason. Check the opening for an organizing focus without requiring the poet's name.
 s01-X28,Things happen.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X28,Spaces alone make it a poem.,,,E,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X29,Things do stuff.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
@@ -227,7 +227,7 @@ s01-C25-sentence,Beside the eraser.,,,T,"Diagnostic collection; feedback 26, rev
 s01-C25-fragment,Although the cover was bent.,,,T,"Diagnostic collection; feedback 26, revision 27, judgment 36."
 s01-C25-runon,The folder opens its pages slide out.,,,U,"Diagnostic collection; feedback 26, revision 27, judgment 36."
 s01-C25-reference,I guessed without looking.,,,X,"Diagnostic collection; feedback 26, revision 27, judgment 36."
-s01-C25-spelling,The final word differs from the entry.,,,AL,"Diagnostic collection; feedback 26, revision 27, judgment 36."
+s01-C25-spelling,The child copies the spelling of a different word.,,,AL,Judge spelling for the intended word. Record entry selection and documentation under C25-reference.
 s01-W18,Skips a printed part.,,,H,Read every part before checking meaning.
 s01-W19,Skips a printed part.,,,H,Read every part before checking meaning.
 s01-W20,Skips a printed part.,,,H,Read every part before checking meaning.
@@ -399,7 +399,7 @@ s01-P4-X1,Every line requires an identical long pause.,,,E,One observed fault; n
 s01-X05,Frost names a village party that Ben attends.,,,O,One observed fault; no error diagnosis from missing evidence.
 s01-X06,The whole classroom fits inside real trousers.,,,Y,One observed fault; no error diagnosis from missing evidence.
 s01-X06c,Distant means close; near means far away.,,,AA,One observed fault; no error diagnosis from missing evidence.
-s01-X07,Each attempt must already be perfect.,,,Z,One observed fault; no error diagnosis from missing evidence.
+s01-X07,Each attempt must already be perfect.,,,Z,"Use Z for a demonstrated literal guarantee. Record the meaning, the earlier attempts and the effect of Leila's help separately."
 s01-X08,All three are poems because the cards are narrow.,,,E,One observed fault; no error diagnosis from missing evidence.
 s01-X10,Hughes describes Ben's actual kitchen.,,,O,One observed fault; no error diagnosis from missing evidence.
 s01-X11,Ben is the real author because the telling uses I.,,,F,One observed fault; no error diagnosis from missing evidence.

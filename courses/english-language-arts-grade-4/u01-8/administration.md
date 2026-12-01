@@ -15,7 +15,7 @@ Stage with willing readers or teacher-operated paper figures.
 Follow direction 1. Slide the token before the question ends, contrary to direction 2.
 Follow all other directions. No child must perform.
 Reading, staging and four prompt groups fit twenty minutes: four, four, six, six.
-Action/inference share four minutes, narration takes four, form/evidence share six and oral/staging share six. Save form and evidence before performing.
+Action/inference share four minutes, narration takes four, form/evidence share six and oral/staging share six. Save form and evidence together before performing. Keep each form answer beside the evidence written for it. On day 37, date any revision and identify the form answer it uses. If only form changes, keep earlier evidence beside its earlier form answer. If only evidence changes, keep it beside the form answer it explains. If both change, keep the matching revised pair. Judge the connection using the matching eligible pair. Leave it pending if none is available. Record feature accuracy only in A34b-form.
 
 Day 35: release only Dust of Snow and The Lunch Table.
 Theme/summary share seven minutes; encounter description gets six.
@@ -32,7 +32,7 @@ Do not force four whole readings into two minutes. Missing evidence stays pendin
 
 Day 38: six groups of five, one prepared minute each, thirty minutes total.
 A private teacher exchange replaces public sharing inside the scheduled turn.
-Discussion uses eligible day 33 records after feedback and revised preparation.
+Discussion uses eligible day 33 records after feedback and revised preparation. Use three roles from discussion-moves.md. The facilitator invites the next speaker. The evidence-finder locates the requested words. The questioner invites a peer to ask a question. Everyone asks a specific follow-up about a peer's idea, reading, writing or visual. Everyone answers, links a comment and says what listening clarified. Record the role action separately from the child's own follow-up. Reuse role evidence only when it shows the current assigned action.
 Hear at most six missing forty-five-second components within ten minutes.
 Paper never proves unheard speech. Finalize reading corrections after class.
 Keep unresolved needs on the unit handoff record. Do not promise a day 39 repair slot.

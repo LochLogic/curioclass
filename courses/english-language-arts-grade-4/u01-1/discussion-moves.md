@@ -13,9 +13,10 @@ Mark a detail. Listen. Ask for detail. Link. Explain what became clearer.
 
 Facilitator: invite the next speaker.
 Evidence-finder: locate the requested words.
-Questioner: ask a specific follow-up.
-Everyone answers questions and explains what listening made clearer.
-These are shared moves, not additional roles.
+Questioner: invite someone to ask a question.
+Everyone asks a specific follow-up and answers questions.
+You can ask about an idea, reading, writing, or picture.
+Everyone explains what listening made clearer.
 
 You may pass and speak privately with the teacher.
 

@@ -50,11 +50,11 @@ Text: g4-u1-01; Part 4, whole December 13: A saying with a crack
 
 Prompt: Explain 'practice makes perfect' using Omar's attempts and Leila's help.
 
-Answer: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection.
+Answer: Practice can help you improve. Omar's O got worse as he kept pressing harder. Leila showed him how to start with a light circle, and his next O was rounder.
 
-Look for: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection. | Accept other supported responses. | Shape: one saying explained through context
+Look for: Record the conventional meaning, what happened as Omar kept trying, and how Leila's help changed his next attempt. Accept any supported response with all three, including a single sentence. | Shape: one saying explained through context
 
-Samples: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection. | Each attempt must already be perfect.
+Samples: Practice can help you improve. Omar's O got worse as he kept pressing harder. Leila showed him how to start with a light circle, and his next O was rounder. | Each attempt must already be perfect.
 
 Wrong: Each attempt must already be perfect. (Z).
 

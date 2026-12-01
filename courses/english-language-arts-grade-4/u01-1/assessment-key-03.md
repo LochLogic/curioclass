@@ -47,13 +47,13 @@ Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; prepared source not
 
 Prompt: Discussion 38, assigned role: recorded from your exchange. Write nothing here.
 
-Answer: carries out the assigned role action. Record actual speaker, date, behavior and support; paper cannot prove speech.
+Answer: Performs the assigned action: facilitator invites the next speaker, evidence-finder locates the requested words, or questioner invites a peer to ask a question. Record actual speaker, date, behavior and support.
 
-Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
+Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score only the assigned action. A questioner's own follow-up belongs under the question item. Reuse role evidence only when it shows the current assigned action.
 
-Samples: Observer: carries out the assigned role action. | Leaves the assigned invitation undone.
+Samples: Observer: the questioner invites a peer to ask about what was said. | The questioner asks a follow-up but never invites a peer to ask.
 
-Wrong: Leaves the assigned invitation undone. (AK).
+Wrong: The questioner asks a follow-up but never invites a peer to ask. (AK).
 
 ## s01-A38b-question
 
@@ -61,13 +61,13 @@ Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; prepared source not
 
 Prompt: Discussion 38, specific follow-up: recorded from your exchange. Write nothing here.
 
-Answer: asks about a peer's source detail. Record actual speaker, date, behavior and support; paper cannot prove speech.
+Answer: Asks a specific follow-up about a peer's stated idea, reading, writing or visual. A generic page request does not qualify. Record actual speaker, date, behavior and support.
 
-Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
+Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score how the child's own question clarifies a specific preceding contribution, regardless of role.
 
-Samples: Observer: asks about a peer's source detail. | Poses no specific question.
+Samples: Observer: the child asks which part of the peer's visual shows the detail just described. | The child asks only what page it is.
 
-Wrong: Poses no specific question. (AH).
+Wrong: The child asks only what page it is. (AH).
 
 ## s01-A38b-answer
 

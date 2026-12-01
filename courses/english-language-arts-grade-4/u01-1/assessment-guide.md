@@ -40,9 +40,9 @@ Give only the two prose leaves first. Save the action, inference and narration r
 Day 35: Dust of Snow and The Lunch Table share twenty-five written-response minutes. Use the retained N9, The Last Token and Dust of Snow judgments and actual support notes for range. Leave a missing genre or support record pending.
 Use the whole poem and all three story paragraphs, preserving punctuation and line breaks.
 Day 36: Two Ways to Find a Poem, fifteen minutes. Judge eligible retained essay records separately.
-Days 34 to 36 reading receives written feedback on collection, independent revision 37, judgment 38.
+Days 34 to 36 reading receives written feedback on collection, independent revision 37, judgment 38. Keep each day 34 form answer with the explanation written for it. Use the matching eligible pair.
 Days 35/36 divide one reading window: fifteen children each at two minutes in the skills block.
-Day 38: one prepared minute per child, thirty minutes total. Retain the actual visual and source link.
+Day 38: one prepared minute per child, thirty minutes total. Retain the actual visual and source link. Word-card retries use five minutes of Word work: children 6 to 10 on day 32, 11 to 15 on day 33, 16 to 20 on day 34, 21 to 25 on day 37 and 26 to 30 on day 38.
 The ten-minute discussion collects at most six missing 45-second components; reuse eligible earlier evidence.
 The breadth record audits dated work only, with no new sitting or fabricated dates.
 

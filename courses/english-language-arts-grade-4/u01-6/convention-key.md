@@ -21,7 +21,11 @@ Accept equivalent complete sentences and paired quotation styles.
 
 The page rests beside a lamp.
 
-Accept equivalent complete sentences and paired quotation styles.
+Check the opening capital on C24-opening's supplied sentence. Accept repairs that preserve its meaning. A substitute sentence gives no evidence of the repair.
+
+Look for: Judge the opening capital on the supplied sentence. Accept repairs that preserve its meaning. | Retain initial independent slip. | Give dated feedback 26 without corrected answer. | Independently revise 27. | Audit convention component 36.
+
+Samples: The page rests beside a lamp. | the page rests beside a lamp.
 
 ## s01-C24-speech
 
@@ -61,6 +65,12 @@ Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-spelling
 
-The final word matches every letter in the consulted entry, whether the starting spelling was confirmed or changed. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
+Answer: The final spelling is correct for the word the child intended in the draft sentence. Accept an initially correct spelling that was confirmed. Judge the choice and documentation of the entry under reference. Leave missing evidence pending and use a later dated check when available.
 
-Accept equivalent complete sentences and paired quotation styles.
+Keep the draft sentence with the spelling slip. Judge the final spelling of the intended word, including an initially correct spelling the child confirmed. Judge entry choice and documentation under reference. Use a later dated check when needed. Leave missing evidence pending.
+
+Look for: Keep the draft sentence to identify the intended word. Score its final spelling here and judge entry selection and documentation under C25-reference. | If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder. | Retain initial independent slip. | Give dated feedback 26 without corrected answer. | Independently revise 27. | Audit convention component 36.
+
+Samples: The final spelling is correct for the intended word. | The child copies the spelling of a different word.
+
+Wrong: The child copies the spelling of a different word. (AL).

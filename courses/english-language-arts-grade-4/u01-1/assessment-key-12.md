@@ -21,7 +21,7 @@ Prompt: Explain how one feature you named helps tell the story.
 
 Answer: Any defensible explanation of how the feature the child named helps present an event, character, feeling or effect in this story.
 
-Look for: Use the revised A34b-form answer as the student's own starting point | share the six-minute form block | Judge the connection between the chosen feature and what it does for the story. Carry forward the accuracy judgment from A34b-form and record an inaccurate feature there only. If the saved response omits the detail or claim needed for this judgment, leave it pending. | feedback 34, revise 37, score 38
+Look for: Keep dated A34b-form and A34b-evidence together. Judge the explanation with the version of the form answer it addresses. If only form changes, keep an eligible explanation with the matching earlier form response. If only evidence changes, pair the independent revision with the form response it actually uses. If both change, use the revised pair when they match. Leave evidence pending when no matching eligible pair exists. | share the six-minute form block | Judge the connection to the story. Record feature accuracy only under A34b-form. | feedback 34, revise 37, score 38
 
 Samples: The scene directions show Dara gripping the token. On stage that helps us see that giving it away is hard for her. | The scene has directions. They tell us what happens in a different story.
 
@@ -59,13 +59,13 @@ Wrong: I enjoy snowball fights. (C).
 
 Text: g4-u1-02; reserved Dust of Snow, lines 1 to 8
 
-Prompt: Describe the encounter using several details about the speaker, place, and action.
+Prompt: Explain how two details help you picture where the speaker is.
 
-Answer: Speaker regrets day; crow shakes snow from a hemlock down onto speaker, whose mood changes. Speaker need not be poet.
+Answer: Explains how two details help locate the speaker in the encounter. Accept a supported account of the speaker's position relative to the tree, crow or falling snow.
 
-Look for: connected speaker/setting/event details | six minutes | feedback 35, revise 37, score 38
+Look for: Judge how two details work together to help locate the speaker, using the child's account. Score the main event and outcome in A35-summary only. If the same event mistake recurs, judge the descriptive connection using the child's account. | six minutes | feedback 35, revise 37, score 38
 
-Samples: The speaker regrets the day. Snow from the crow in a hemlock changes the mood. | The speaker is brave.
+Samples: Snow shakes down from the tree and lands on the speaker. Those details put the speaker below the branches. | The speaker is brave.
 
 Wrong: The speaker is brave. (D).
 
