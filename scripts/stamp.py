@@ -3,7 +3,10 @@ r"""Read stamps: a passed read is tied to the exact text of the files it read, t
     python -X utf8 scripts/stamp.py add <node> --report <docs/reviews/...md> --reader "who" [--files f ...]
     python -X utf8 scripts/stamp.py check <node> ...        stamped and unchanged, changed since, or never stamped
     python -X utf8 scripts/stamp.py status [--layer L]      every done node of a layer: stamped, changed or bare
-    python -X utf8 scripts/stamp.py would-flip              what the plan flow would show off green if STRICT were on
+    python -X utf8 scripts/stamp.py would-flip              the done cells whose stamp does not hold (not green under STRICT)
+    python -X utf8 scripts/stamp.py queue                   those cells as read-queue lines, go-live order (see queue())
+    python -X utf8 scripts/stamp.py line "<queue line>"     JSON: the nodes a line stamps and the hash of each file now
+    python -X utf8 scripts/stamp.py accept <report> --reader "who"   file a runner report that passed and stamp it
     python -X utf8 scripts/stamp.py --self-test
 
 Owner, 2026-12-01: only sections were green on a check tied to the text; days, unit plans, frames, scopes and
@@ -12,16 +15,18 @@ turned them back. A stamp records, for one plan-flow node, the files a passing r
 node is green only while every file still has that hash.
 
 Nodes and their files (FILES): unit:<course>:<n> docs/courses/<course>/sNN.md; frame:<course> frame.md;
-ss:<course> scope-and-sequence.md; prog:<subject>:<grade> data/progressions/<subject>.csv; day:<course>:<n>
+ss:<course> scope-and-sequence.md; prog:<subject>:<grade> that grade's rows of data/progressions/<file>.csv (PROG_FILES; a
+"#K" path hashes only grade K's rows); day:<course>:<n>
 courses/<course>/u*/dNNN.md. --files adds or replaces the list (a read that covered more, such as a day's cards).
 
 Stamps: data/plans/stamps.csv, append-only (node, files, hashes, date, report, reader); the latest row per node counts.
 Written only by `add`, never by hand. A report under docs/reviews/ is required.
 
-STRICT (below) switches the plan flow over: off, it shows what it always showed; on, a flow-status "done" for these
-layers shows as on file (e) unless the node's stamp holds, and a written day is green only with a holding stamp, not
-because its grade has a sample report. `would-flip` lists the cells that turn. Cory sees that list before STRICT goes
-on (GREEN-PLAN Step 0, item 2).
+STRICT (below) is on since 2026-12-01 (owner approved, later.csv L182). A flow-status "done" for these layers, and a
+written day, is green (d) only while the node's stamp holds; otherwise it shows the step it is really at:
+w written, waiting for a read (never stamped), c changed since its read (stamped, a file differs since). Off, the
+plan flow shows what it showed before (a hand "done" green, a day green once its grade has a sample report).
+`would-flip` lists the cells STRICT keeps off green; `queue` turns them into read lines for the Codex runner.
 """
 import argparse
 import csv
@@ -30,14 +35,22 @@ import glob
 import hashlib
 import io
 import os
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
 COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader']
-STRICT = False
+STRICT = True
 LAYERS = ('unit', 'frame', 'ss', 'prog', 'day')
+
+
+# plan-flow subject slug -> progression files under data/progressions/ (a slug not named here is its own file name)
+PROG_FILES = {'english-language-arts': ('ela',), 'health-and-pe': ('health', 'physical-education'),
+              'social-and-emotional-learning': ('sel',), 'english-language-development': ('eld',),
+              'library-and-research-skills': ('library',), 'career-and-technical-education': ('cte',),
+              'world-languages': ('spanish',), 'arts-and-music': ('arts',)}
 
 
 def files_of(node):
@@ -49,19 +62,34 @@ def files_of(node):
         return ['docs/courses/%s/frame.md' % p[1]]
     if p[0] == 'ss' and len(p) == 2:
         return ['docs/courses/%s/scope-and-sequence.md' % p[1]]
-    if p[0] == 'prog' and len(p) == 3:
-        return ['data/progressions/%s.csv' % p[1]]
+    if p[0] == 'prog' and len(p) in (2, 3):
+        return ['data/progressions/%s.csv%s' % (f, '#' + p[2] if len(p) == 3 else '') for f in PROG_FILES.get(p[1], (p[1],))]
     if p[0] == 'day' and len(p) == 3 and p[2].isdigit():
         hits = sorted(glob.glob(str(ROOT / 'courses' / p[1] / 'u*' / ('d%03d.md' % int(p[2])))))
         return [Path(h).relative_to(ROOT).as_posix() for h in hits]
     return []
 
 
+def _path(rel):
+    return ROOT / rel.split('#')[0]
+
+
 def file_hash(rel):
-    f = ROOT / rel
+    """A hash of the file, line endings ignored. 'x.csv#K' hashes only the header and the rows whose grade is K, so an
+    edit to one grade of a progression leaves the other grades' stamps holding."""
+    f = _path(rel)
     if not f.exists():
         return 'missing'
-    return hashlib.sha256(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:16]
+    data = f.read_bytes().replace(b'\r\n', b'\n')
+    if '#' in rel:
+        g = rel.split('#', 1)[1]
+        rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
+        col = rd[0].index('grade') if rd and 'grade' in rd[0] else None
+        out = io.StringIO()
+        csv.writer(out, lineterminator='\n').writerows([rd[0]] + [r for r in rd[1:] if col is not None and len(r) > col
+                                                                  and r[col].strip() == g] if rd else [])
+        data = out.getvalue().encode('utf-8')
+    return hashlib.sha256(data).hexdigest()[:16]
 
 
 def rows():
@@ -92,22 +120,26 @@ def state(node):
     return 'held' if all(file_hash(f) == h for f, h in zip(fs, hs)) and len(fs) == len(hs) else 'changed'
 
 
+SHOW = {'held': 'd', 'changed': 'c', 'bare': 'w'}
+
+
 def shown(node, s_):
     """The plan-flow state to draw for a node whose state is s_ ('d' done, 'a', 'e', '.'). Off STRICT, s_ unchanged.
-    On STRICT, a done node of a stamped layer is done only while its stamp holds, else on file (e)."""
+    On STRICT, a done node of a stamped layer is done only while its stamp holds, else 'c' (changed since its read) or
+    'w' (waiting for a read)."""
     if not STRICT or s_ != 'd' or node.split(':')[0] not in LAYERS:
         return s_
-    return 'd' if state(node) == 'held' else 'e'
+    return SHOW[state(node)]
 
 
 def day_shown(course, day, written, closed):
     """A written day's cell: off STRICT, done when its grade has a close report (the old rule); on, done only with a
-    holding stamp of its own."""
+    holding stamp of its own, else changed since its read (c) or waiting for one (w)."""
     if not written:
         return None
     if not STRICT:
         return 'd' if closed else 'a'
-    return 'd' if state('day:%s:%d' % (course, day)) == 'held' else 'a'
+    return SHOW[state('day:%s:%d' % (course, day))]
 
 
 def add(node, report, reader, files=None, date=None):
@@ -118,7 +150,7 @@ def add(node, report, reader, files=None, date=None):
     fs = list(files) if files else files_of(node)
     if not fs:
         sys.exit('stamp: no files for %s; pass --files' % node)
-    missing = [f for f in fs if not (ROOT / f).exists()]
+    missing = [f for f in fs if not _path(f).exists()]
     if missing:
         sys.exit('stamp: missing: %s' % ', '.join(missing))
     new = not STAMPS.exists()
@@ -171,6 +203,129 @@ def would_flip():
     return by
 
 
+GOLIVE = ('science-kindergarten', 'science-grade-1', 'science-grade-2', 'science-grade-3')   # live first (2026-11-30)
+DAYS_A_LINE = 5
+
+
+def _grade(g):
+    g = (g or '').strip()
+    if g.upper() == 'K':
+        return 0
+    m = re.search(r'\d+', g)
+    return int(m.group()) if m else 99
+
+
+def queue():
+    """Read-queue lines for every cell would_flip() lists, in go-live order: science K to 3, then the other closed K to 3
+    courses (social studies, ELA), then the other core courses by grade, then the rest. Within a course: its
+    progression grade, its frame and scope and sequence, each unit plan, then its days, DAYS_A_LINE at a time within one
+    section folder. Line kinds (the Codex runner's plan-reads mode reads them):
+        prog <subject> <grade>      data/progressions/<subject>.csv, that grade's rows       stamps prog:<subject>:<grade>
+        scope <course>              frame.md and scope-and-sequence.md                       stamps frame:, ss:
+        unit <course> <n>           unit plan sNN.md (its section plans read for context)    stamps unit:<course>:<n>
+        days <course> <a>-<b>       those day files                                          stamps day:<course>:<d> each
+    Returns (lines, skipped): skipped are nodes with no file to read."""
+    with io.open(ROOT / 'data' / 'plans' / 'course-list.csv', encoding='utf-8', newline='') as f:
+        meta = {r['id']: r for r in csv.DictReader(f)}
+    by = would_flip()
+    skipped, work = [], {}
+    for k in LAYERS:
+        for n in by.get(k, []):
+            fs = files_of(n)
+            if not fs or not all(_path(x).exists() for x in fs):
+                skipped.append(n)
+                continue
+            p = n.split(':')
+            if k == 'prog':
+                c = next((i for i, r in meta.items() if len(p) > 2 and r['grade'] == p[2] and r.get('core') == 'yes'
+                          and r['subject'].replace('ela', 'english-language-arts') == p[1]), 'zz-prog-' + p[1])
+                work.setdefault(c, {}).setdefault('prog', []).append('prog %s %s' % (p[1], p[2] if len(p) > 2 else 'all'))
+            elif k in ('frame', 'ss'):
+                work.setdefault(p[1], {}).setdefault('scope', set()).add('scope %s' % p[1])
+            elif k == 'unit':
+                work.setdefault(p[1], {}).setdefault('unit', []).append('unit %s %s' % (p[1], p[2]))
+            else:
+                work.setdefault(p[1], {}).setdefault('day', []).append((fs[0].split('/')[2], int(p[2])))
+
+    def rank(c):
+        r = meta.get(c, {})
+        g = _grade(r.get('grade'))
+        if c in GOLIVE:
+            return (0, GOLIVE.index(c), c)
+        if r.get('core') == 'yes' and g <= 3 and r.get('subject') in ('social-studies', 'ela'):
+            return (1, g, c)
+        return (2 if r.get('core') == 'yes' else 3, g, c)
+    lines = []
+    for c in sorted(work, key=rank):
+        w = work[c]
+        lines += w.get('prog', []) + sorted(w.get('scope', ()))
+        lines += sorted(w.get('unit', []), key=lambda x: int(x.split()[-1]))
+        run = []
+        for sec, d in sorted(w.get('day', []), key=lambda x: x[1]) + [(None, 0)]:
+            if run and (sec != run[0][0] or len(run) == DAYS_A_LINE or d != run[-1][1] + 1):
+                lines.append('days %s %d-%d' % (c, run[0][1], run[-1][1]))
+                run = []
+            if sec:
+                run.append((sec, d))
+    return lines, skipped
+
+
+def line_nodes(line):
+    """The nodes one queue line covers (see queue() for the kinds), and a short description for the reader."""
+    p = line.split()
+    if p[0] == 'prog' and len(p) == 3:
+        return ['prog:%s' % p[1] if p[2] == 'all' else 'prog:%s:%s' % (p[1], p[2])], \
+            'the %s progression, %s' % (p[1], 'every row' if p[2] == 'all' else 'grade %s rows' % p[2])
+    if p[0] == 'scope' and len(p) == 2:
+        return [n for n in ('frame:' + p[1], 'ss:' + p[1]) if all(_path(f).exists() for f in files_of(n))], \
+            'the course frame and scope and sequence of %s' % p[1]
+    if p[0] == 'unit' and len(p) == 3 and p[2].isdigit():
+        return ['unit:%s:%d' % (p[1], int(p[2]))], 'unit %s plan of %s' % (p[2], p[1])
+    m = re.fullmatch(r'(\d+)-(\d+)', p[2]) if p[0] == 'days' and len(p) == 3 else None
+    if m:
+        return ['day:%s:%d' % (p[1], d) for d in range(int(m.group(1)), int(m.group(2)) + 1)], \
+            'days %s of %s' % (p[2], p[1])
+    sys.exit('stamp: not a queue line: %s' % line)
+
+
+def line_info(line):
+    nodes, what = line_nodes(line)
+    out = {}
+    for n in nodes:
+        fs = files_of(n)
+        if not fs or not all(_path(f).exists() for f in fs):
+            sys.exit('stamp: no file to read for %s' % n)
+        out[n] = {f: file_hash(f) for f in fs}
+    return {'nodes': out, 'what': what}
+
+
+def accept(report, reader, date=None):
+    """File a runner report (STATUS: PASS, with its read-hashes footer) under docs/reviews/<course>/ and stamp every node
+    it covers, but only if every file still has the hash it had when the read began. Returns the filed path."""
+    import json
+    import shutil
+    txt = io.open(report, encoding='utf-8-sig').read()
+    if not txt.lstrip().replace('*', '').upper().startswith('STATUS: PASS'):
+        sys.exit('stamp: not a passing report: %s' % report)
+    m = re.search(r'<!-- read-hashes (\{.*\}) -->', txt)
+    if not m:
+        sys.exit('stamp: no read-hashes footer (not a runner report): %s' % report)
+    nodes = json.loads(m.group(1))
+    moved = ['%s %s' % (f, n) for n, fh in nodes.items() for f, h in fh.items() if file_hash(f) != h]
+    if moved:
+        sys.exit('stamp: changed since the read, read again: %s' % '; '.join(moved))
+    first = next(iter(nodes))
+    course = first.split(':')[1]
+    sub = course if first.split(':')[0] != 'prog' else 'progressions'
+    dest = ROOT / 'docs' / 'reviews' / sub / ('stamp-read-%s' % Path(report).name)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(report, dest)
+    rel = dest.relative_to(ROOT).as_posix()
+    for n, fh in nodes.items():
+        add(n, rel, reader, files=list(fh), date=date)
+    return rel
+
+
 def self_test():
     import tempfile
     global ROOT, STAMPS, _latest
@@ -192,11 +347,36 @@ def self_test():
         assert state('unit:demo:1') == 'changed'
         f.write_bytes(b'plan\r\n')                       # a line-ending change alone is not an edit
         assert state('unit:demo:1') == 'held'
+        pr = ROOT / 'data' / 'progressions'
+        pr.mkdir(parents=True)
+        (pr / 'demo.csv').write_text('grade,skill\nK,a\n1,b\n', encoding='utf-8')
+        assert files_of('prog:demo:K') == ['data/progressions/demo.csv#K']
+        assert add('prog:demo:K', 'docs/reviews/r.md', 'tester') == 'held'
+        (pr / 'demo.csv').write_text('grade,skill\nK,a\n1,b changed\n', encoding='utf-8')
+        _latest = None
+        assert state('prog:demo:K') == 'held'            # another grade's row changed
+        (pr / 'demo.csv').write_text('grade,skill\nK,a changed\n1,b changed\n', encoding='utf-8')
+        assert state('prog:demo:K') == 'changed'
         global STRICT
+        was = STRICT
         STRICT = True
-        assert shown('unit:demo:1', 'd') == 'd' and shown('unit:demo:2', 'd') == 'e' and shown('unit:demo:2', 'a') == 'a'
+        assert shown('unit:demo:1', 'd') == 'd' and shown('unit:demo:2', 'd') == 'w' and shown('unit:demo:2', 'a') == 'a'
+        f.write_text('plan, edited again\n', encoding='utf-8')
+        assert shown('unit:demo:1', 'd') == 'c'
         STRICT = False
         assert shown('unit:demo:2', 'd') == 'd'
+        STRICT = was
+        info = line_info('unit demo 1')
+        assert list(info['nodes']) == ['unit:demo:1']
+        rep = ROOT / 'rep.md'
+        rep.write_text('STATUS: PASS\nok\n<!-- read-hashes %s -->\n' % __import__('json').dumps(info['nodes']), encoding='utf-8')
+        assert accept(str(rep), 'tester').startswith('docs/reviews/demo/') and state('unit:demo:1') == 'held'
+        f.write_text('plan, edited a third time\n', encoding='utf-8')
+        try:
+            accept(str(rep), 'tester')
+            raise AssertionError('accepted a report whose file changed')
+        except SystemExit:
+            pass
     ROOT, STAMPS = keep
     _latest = None
     print('stamp self-test: ok')
@@ -217,6 +397,13 @@ def main(a):
     p = sub.add_parser('status')
     p.add_argument('--layer', choices=LAYERS)
     sub.add_parser('would-flip')
+    p = sub.add_parser('line')
+    p.add_argument('text')
+    p = sub.add_parser('accept')
+    p.add_argument('report')
+    p.add_argument('--reader', required=True)
+    p = sub.add_parser('queue')
+    p.add_argument('--out', help='write the lines to this file instead of printing them')
     o = ap.parse_args(a)
     if o.cmd == 'add':
         print('%s: %s' % (o.node, add(o.node, o.report, o.reader, o.files)))
@@ -227,6 +414,19 @@ def main(a):
         for n in done_nodes():
             if not o.layer or n.startswith(o.layer + ':'):
                 print('%-60s %s' % (n, state(n)))
+    elif o.cmd == 'line':
+        import json
+        print(json.dumps(line_info(o.text), sort_keys=True))
+    elif o.cmd == 'accept':
+        print('filed and stamped: %s' % accept(o.report, o.reader))
+    elif o.cmd == 'queue':
+        lines, skipped = queue()
+        if o.out:
+            io.open(o.out, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
+        else:
+            print('\n'.join(lines))
+        print('%d lines; %d nodes with no file to read: %s' % (len(lines), len(skipped), ', '.join(skipped)),
+              file=sys.stderr)
     else:
         by = would_flip()
         total = sum(len(v) for v in by.values())

@@ -28,4 +28,4 @@ A record: gerbil parents have long tails. Their four pups all have long tails. T
 
 ## Day 46 (exit ticket, on its own sheet)
 
-Squash parents and all six offspring have broad leaves. Offspring leaf sizes: small 2, medium 3, large 1. Duck parents and all six ducklings have broad bills. Bill sizes: short 1, medium 2, long 3.
+Squash parents: broad leaves. Young squash with broad leaves: 2 small, 3 medium, 1 large. Duck parents: broad bills. Ducklings with broad bills: 1 short, 2 medium, 3 long.

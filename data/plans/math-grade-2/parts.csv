@@ -73,3 +73,60 @@ code,part,verb,text,stretch,unit
 2.NBT.B.8,add-100,mentally add,Mentally add 100 from a starting number from 100 to 900.,5,5.3
 2.NBT.B.8,subtract-10,mentally subtract,Mentally subtract 10 from a starting number from 100 to 900.,5,5.3
 2.NBT.B.8,subtract-100,mentally subtract,Mentally subtract 100 from a starting number from 100 to 900.,5,5.3
+2.G.A.1,identify-shapes,Identify,"Identify triangles, quadrilaterals, pentagons, hexagons and cubes.",6,6.1
+2.G.A.1,draw-attributes,Draw,Draw shapes with specified angles or equal faces.,6,6.1
+2.G.A.3,partition-equal-shares,Partition,"Partition circles and rectangles into two, three and four equal shares.",6,6.2
+2.G.A.3,name-share,Describe,"Describe one share using half, third or fourth and name its whole.",6,6.2
+2.G.A.3,name-whole,Describe,"Name a whole as two halves, three thirds or four fourths.",6,6.2
+2.G.A.3,compare-equal-shares,Recognize,Recognize that equal shares of identical wholes can have different outlines.,6,6.2
+2.MD.C.7,read-analog,Tell and write,Tell and write analog clock time to five minutes.,6,6.3
+2.MD.C.7,read-digital,Tell and write,Read digital time to five minutes and draw both hands.,6,6.3
+2.MD.C.7,daily-periods,Use,Use a.m. and p.m. in context.,6,6.3
+2.MD.C.8,coin-problems,Solve,"Solve problems using quarters, dimes, nickels, pennies and the cent symbol.",6,6.4
+2.MD.C.8,bill-problems,Solve,Solve problems with dollar bills and the dollar symbol.,6,6.5
+2.MD.A.1,measure-length,Measure,Select and use an appropriate tool for length.,6,6.1
+2.MD.A.3,estimate-length,Estimate,"Estimate lengths in inches, centimeters, feet and meters.",6,6.1
+2.NBT.A.2,count-within-1000,Count,"Count within 1000 and skip-count by fives, tens and hundreds.",6,6.3
+2.NBT.B.5,within-100,Add and subtract,Fluently add and subtract within 100 using learned strategies.,6,6.5
+2.NBT.B.6,add-four-amounts,Add,Add up to four two-digit numbers using place value or properties.,6,6.4
+2.OA.A.1,add-to-result-unknown,Use,"Add to, result unknown",6,6.4
+2.OA.A.1,add-to-change-unknown,Use,"Add to, change unknown",6,6.4
+2.OA.A.1,add-to-start-unknown,Use,"Add to, start unknown",6,6.4
+2.OA.A.1,take-from-result-unknown,Use,"Take from, result unknown",6,6.4
+2.OA.A.1,take-from-change-unknown,Use,"Take from, change unknown",6,6.4
+2.OA.A.1,take-from-start-unknown,Use,"Take from, start unknown",6,6.4
+2.OA.A.1,put-together-total-unknown,Use,"Put together, total unknown",6,6.4
+2.OA.A.1,take-apart-one-part-unknown,Use,"Take apart, one part unknown",6,6.4
+2.OA.A.1,take-apart-both-parts-unknown,Use,"Take apart, both parts unknown",6,6.4
+2.OA.A.1,compare-difference-unknown,Use,"Compare, difference unknown",6,6.4
+2.OA.A.1,compare-larger-unknown-direct-language,Use,"Compare, larger unknown, direct language",6,6.4
+2.OA.A.1,compare-smaller-unknown-direct-language,Use,"Compare, smaller unknown, direct language",6,6.4
+2.OA.A.1,compare-larger-unknown-opposite-language,Use,"Compare, larger unknown, opposite language",6,6.5
+2.OA.A.1,compare-smaller-unknown-opposite-language,Use,"Compare, smaller unknown, opposite language",6,6.5
+2.OA.A.1,two-step-adding-and-taking-away,Use,Two-step adding and taking away,6,6.5
+2.NBT.B.7,difference,Relate,"Find and record differences within 1,000",7,7.1
+2.NBT.B.7,addition,Add,Add with like units and relate the strategy to a written method,7,7.1
+2.NBT.B.7,add-ten,Compose,Compose one ten from ones when adding,7,7.2
+2.NBT.B.7,add-hundred,Compose,Compose a hundred from tens when adding,7,7.2
+2.NBT.B.7,add-both,Compose,Compose a ten and a hundred and relate both to a written method,7,7.2
+2.NBT.B.9,reason-add,Explain,Explain why like-unit addition and regrouping preserve the sum,7,7.2
+2.NBT.B.7,sub-ten,Decompose,Decompose one ten and relate it to a written subtraction,7,7.3
+2.NBT.B.7,sub-hundred,Decompose,Decompose one hundred and relate it to a written subtraction,7,7.3
+2.NBT.B.9,reason-sub,Explain,Explain why a renamed subtraction starting amount stays equal,7,7.3
+2.NBT.B.7,sub-both,Decompose,Decompose both a ten and a hundred and record subtraction,7,7.3
+2.NBT.B.7,related,Relate,Use the relationship between addition and subtraction,7,7.3
+2.NBT.B.7,zero,Subtract,Subtract across zero and relate the strategy to a written method,7,7.4
+2.NBT.B.7,graph-question,Use,Choose an addition or subtraction relationship in graph data,7,7.4
+2.NBT.B.7,graph-calculate,Add and subtract,Calculate a total or difference from graph data,7,7.4
+2.NBT.B.8,mental-ten,Mentally add and subtract,"Mentally add and subtract 10, starting from 100 to 900",7,7.1
+2.NBT.B.8,mental-hundred,Mentally add and subtract,"Mentally add and subtract 100, starting from 100 to 900",7,7.1
+2.OA.C.3,parity,Determine,Determine odd or even by pairing or counting by twos through 20 objects.,8,8.1
+2.OA.C.3,equal-addends,Write,Write an even total as an equation with two equal addends.,8,8.1
+2.OA.C.3,paired-reason,Determine,Justify why adding a complete pair preserves evenness (MP.8).,8,8.1
+2.OA.B.2,mental-add,Add,Add within 20 mentally using familiar strategies.,8,8.2
+2.OA.B.2,mental-subtract,Subtract,Subtract within 20 mentally using familiar strategies.,8,8.2
+2.OA.B.2,recall-sums,Know,Sample recall of one-digit sums and reconcile with the yearlong inventory.,8,8.2
+2.OA.C.4,array-total,Use,Use addition to count whole rows or columns in an array up to five by five.,8,8.2
+2.OA.C.4,array-equal-addends,Write,Write a total equation with equal addends and match them to their groups.,8,8.2
+2.G.A.2,partition,Partition,Partition a rectangle into aligned rows and columns of same-size squares.,8,8.3
+2.G.A.2,count,Count,"Count every square in the partition, including the interior.",8,8.3
