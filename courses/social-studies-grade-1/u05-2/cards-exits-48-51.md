@@ -13,7 +13,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** an outline of Oregon, a real state, labeled real. A star labeled Salem and a dot labeled Portland. A key: a star is the capital, a dot is another city. A caption read aloud: "Portland has more people."
 
-**Mark:** Circle the capital, the star or the dot. **Spoken:** "Why is Salem the capital?"
+**Mark:** Use the map key. Circle the city that is the state capital. **Spoken, after everyone has marked:** "What makes the city you circled a capital?"
 
 If the class lives in Oregon, use Texas: an outline of Texas, a star labeled Austin, a dot labeled Houston, the caption "Houston has more people."
 
@@ -25,7 +25,7 @@ If the class lives in Oregon, use Texas: an outline of Texas, a star labeled Aus
 
 ## Day 50 exit card: linked outlines and a fresh world view
 
-**Picture:** three linked outlines in a row: our town (a dot), our state and our country, each labeled. Below them, a fresh flat world view with the continents and oceans named.
+**Picture:** three linked pictures labeled with the names of our town, state and country. The state picture shows our town as a dot. The country picture shows the state lines, with our state among them, and an inset for Alaska and Hawaii. Below them, a fresh flat world view with the continents and oceans named.
 
 **First mark:** Circle our state on the country outline. **Second mark:** Circle our continent on the world view. **Spoken, one ask chosen from the record sheet:** "What kind of place is the part named South America?" or "What kind of place is the blue part named Indian?"
 
