@@ -20,6 +20,10 @@ Checks (each line starts with the check's name, so a gate compare shows what is 
   pages and plans (docs/courses/<course>/, courses/<course>/) and in what the generators print (each unit and section
   plan's rendered facts, scripts/plan_facts.py). Quoted titles keep their spelling: a word inside double quotes is
   skipped.
+- childkey: key-looking text ("Key:", "Right answer:", "Answers ...") left in what keyread.py's blind view shows of a
+  page under courses/<course>/ (a day file's student page, or a whole card or sheet file whose name is not a key's).
+  Keys belong in their own key-*.md file or under a heading the blind view hides, so neither a key reader nor a
+  child sees them (2026-12-01: the X10 key on a fresh-try card, "Right answer:" on ELA grade 1 exit cards).
 
 Exit 0 always: gate.py compares the lines against its stored baseline, so old lines are known and new ones fail there.
 """
@@ -174,6 +178,26 @@ def style(course):
     return out
 
 
+KEYISH = re.compile(r'^[\s>*_|#-]*(?:(?:right|correct|expected|model|best)\s+)?(?:answers?|solutions?|keys?)'
+                    r'(?:\s+(?:map|key|sheet))?\**\s*:|^[\s>*_|#-]*\**answer (?:map|key|sheet)\b', re.I)
+
+
+def childkey(course):
+    """One line per page whose blind view (what a key reader or a child is shown: keyread.blind) still holds
+    key-looking text, with its count, so moves are not new and one more hit is."""
+    import keyread
+    out = []
+    base = ROOT / 'courses' / course
+    for p in sorted(base.rglob('*.md')) if base.is_dir() else []:
+        if 'skeletons' in p.parts or keyread.KEYNAME.search(p.name):
+            continue
+        n = sum(1 for ln in keyread.blind(str(p)).split('\n') if KEYISH.match(ln))
+        if n:
+            out.append('childkey %s: key-looking text left on a page readers and children see x%d'
+                       % (p.relative_to(ROOT).as_posix(), n))
+    return out
+
+
 def main(a):
     import index
     if '--course' in a:
@@ -197,7 +221,7 @@ def main(a):
         lay = homes.check()
     lines = catalog() + never(files) + lay
     for c in scope:
-        lines += style(c)
+        lines += style(c) + childkey(c)
     print('\n'.join(lines))
     kinds = {}
     for ln in lines:
