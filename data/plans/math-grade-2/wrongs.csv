@@ -201,9 +201,9 @@ s03-S10,45 cm from counting the start line,31+15-1,45,C,Counts the line at 31 as
 s03-S11,76 cm from 62 + 14 = □,62+14,76,K,Uses the longer known length as the shorter start.
 s03-S12,42 cm from counting the start line,57-16+1,42,C,Counts the line at 57 as the first unit back.
 s03-S13,59 cm,41+18,59,L,Reports the first result as the final length.
-s03-D-length,29 cm,,,H,Uses the full length for the difference.
-s03-L-story,11 cm,37-26,11,G,Models a join with subtraction.
-s03-D-story,29 cm,,,H,Uses the full length for the difference.
+s03-D-length,29 + 12 = □,,,K,Puts the unknown at the total instead of the difference.
+s03-L-story,Draws the parts side by side and marks the gap.,,,G,Models a join as a comparison.
+s03-D-story,Brackets the full longer track.,,,H,Marks the whole longer track instead of the extra length.
 s03-F-L,53 cm,37+26-10,53,M,Drops the newly composed ten.
 s03-R39a,Gapped row,,,A,Ignores the uncovered sections.
 s03-R39c,34 units,,,H,Uses the longer whole.

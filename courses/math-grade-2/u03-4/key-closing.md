@@ -49,15 +49,15 @@ Use the first papers for D, L and S. Rows beginning F and the extra D or L evide
 
 **s03-E2-in.** About 12 in, using two spans of a checked 6 inch reference. Optional fresh-object recheck for an affected unit only. Keep both forecasts. The adult verifies the unseen setup at 14 in. The child marks a checked benchmark before any measuring. Accept defensible estimates. Record the support given. Accept a clear drawing or a scribed label. Watch for error I for Uses a centimeter for one inch.
 
-**s03-D-length.** 29 − 12 = □ or 12 + □ = 29, with □ = 17 cm. Judge the same D product for a same-unit comparison equation and drawing. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 29 cm.
+**s03-D-length.** 29 − 12 = □ or 12 + □ = 29: the equation puts the unknown at the difference. Accuracy is scored in s03-F-D, and error H only in s03-D. Judge only that the D equation puts the unknown at the difference between the two lengths, in the same unit. Do not score the number here. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-L-story.** 37 + 26 = □, with □ = 63 cm. Judge the same L product for a put-together total. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error G for 11 cm.
+**s03-L-story.** The drawing shows both parts end to end with the unknown at the whole. The equation and total are scored in s03-L, and error G only there. Judge only the L drawing: both parts placed end to end, with the unknown marked at the whole. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-D-story.** 29 − 12 = □ or 12 + □ = 29, with □ = 17 cm. Judge the same D product for a difference in the longer wording. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 29 cm.
+**s03-D-story.** The child marks just the extra length of the longer track. The number is scored in s03-F-D, and error H only in s03-D. Judge only that the D drawing marks just the extra length of the longer track, not the whole longer track. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-F-D.** 17 cm. Read the calculation already shown in D. Score accuracy and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
+**s03-F-D.** 17 cm. Read the calculation in the My work box on the D page. Score accuracy and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-F-L.** 63 cm. Read the calculation already shown in L. Look for a strategy that retains the composed ten. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 53 cm.
+**s03-F-L.** 63 cm. Read the calculation in the My work box on the L page. Look for a strategy that retains the composed ten. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 53 cm.
 
 **s03-F-S4.** 37 cm. Read the calculation already shown in S4. Look for a taught subtraction strategy, with no speed condition. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
