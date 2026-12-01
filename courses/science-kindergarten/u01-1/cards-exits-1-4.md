@@ -33,4 +33,4 @@ Each exit has picture cards that every child marks (points to, or places a count
 
 **Card 4a.** A top-down view. A ball's path goes straight up the page, then bends left at one place toward an X mark. At the bend a plain broom end touches the right side of the ball. A small box sits beside the straight part of the path with a visible gap between it and the path.
 
-**Spoken:** "Pip's ball rolled straight, then turned toward the X mark. Say what touched the ball to make it turn."
+**Spoken:** "Pip's ball rolled straight, then turned toward the X mark. Point to what touched the ball to make it turn."

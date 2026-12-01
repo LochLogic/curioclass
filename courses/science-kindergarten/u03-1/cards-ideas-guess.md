@@ -12,11 +12,11 @@ Plain black line drawings on white, thick lines, no printed words except the lab
 ## Idea cards (day 22)
 
 Three large cards. Each group picks one.
-- **A book more.** The ramp with a third book under it, the new book drawn dark. Label: one more book.
+- **A book more.** The ramp on one book with a second book added under it, the new book drawn dark. Label: one more book.
 - **A harder start.** A hand pushing the ball with a long arrow. Label: a harder start.
 - **A bumper.** A short card wall beside the ball's path. Label: a bumper.
 
-**Pip's three at once.** One picture of Pip's ramp with a third book, a long arrow and a bumper all drawn at the same time, and a question mark above the ball. The class says why that cannot tell us anything: we would not know which change did it.
+**Pip's three at once.** One picture of Pip's ramp with a second book, a long arrow and a bumper all drawn at the same time, and a question mark above the ball. The class says why that cannot tell us anything: we would not know which change did it.
 
 ## Guess cards (days 22 and 23)
 

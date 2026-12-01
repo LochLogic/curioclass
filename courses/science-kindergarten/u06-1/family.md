@@ -9,7 +9,7 @@ credit: ours
 
 ## English
 
-In this unit we look at the litter on our school playground, count it, and ask where it might go and what the school can do. Children draw a helpful change and tell why it helps. At school the teacher alone bags any litter, and children wear gloves and use grabbers only with an adult nearby.
+In this unit we look at the litter on our school playground, count it, and ask where it might go and what the school can do. Children draw a helpful change and tell why it helps. At school an adult bags any litter, and children wear gloves and use grabbers only with an adult nearby.
 
 Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
 

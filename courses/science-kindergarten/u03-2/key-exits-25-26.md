@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-25
 ## Day 25 (two questions)
 
 - Spoken 25a: 25a, the box standing. A touch on the wide shelf is error B.
-- Spoken 25b: one thing to look at on the box or the shelf, such as how far the box hangs over the edge, how wide the shelf is, or what is in the box. "Build a shelf now" is error A. A question about something else is not an error: record shown with help.
+- Spoken 25b: one thing to look at on the box or the shelf, such as how far the box hangs over the edge, or how wide the shelf is. "Build a shelf now" is error A. A question about something else is not an error: record not yet seen, or shown with help after a prompt.
 
 ## Day 26 (two questions)
 

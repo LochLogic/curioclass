@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
-COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader']
+COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result']   # result: pass, or fail (since 2026-12-01)
 STRICT = True
 LAYERS = ('unit', 'frame', 'ss', 'prog', 'day')
 
@@ -126,18 +126,22 @@ def prog_grades(subject):
 
 
 def state(node):
-    """'held' (stamped, every file unchanged), 'changed' (stamped, a file differs since) or 'bare' (never stamped).
+    """'held' (a passing read, every file unchanged), 'changed' (a passing read, a file differs since), 'failed' (the
+    latest read failed on the text that is there now) or 'bare' (never read, or changed since a failed read).
     A whole-subject progression node (prog:<subject>, no grade) also holds when every grade of it holds its own stamp
-    (2026-12-01: per-grade and grade-band progression reads), and shows changed when any grade's stamp has moved."""
+    (2026-12-01: per-grade and grade-band progression reads); it shows failed when any grade's read failed, else
+    changed when any grade's stamp has moved."""
     r = latest().get(node)
     p = node.split(':')
     if p[0] == 'prog' and len(p) == 2 and (not r or _own_state(r) != 'held'):
         gs = [state('%s:%s' % (node, g)) for g in prog_grades(p[1])]
         if gs and all(x == 'held' for x in gs):
             return 'held'
-        if 'changed' in gs or r:
-            return 'changed'
-        return 'bare'
+        if 'failed' in gs:
+            return 'failed'
+        if r:
+            return _own_state(r)
+        return 'changed' if 'changed' in gs else 'bare'
     if not r:
         return 'bare'
     return _own_state(r)
@@ -145,10 +149,13 @@ def state(node):
 
 def _own_state(r):
     fs, hs = r['files'].split('; '), r['hashes'].split('; ')
-    return 'held' if all(file_hash(f) == h for f, h in zip(fs, hs)) and len(fs) == len(hs) else 'changed'
+    same = all(file_hash(f) == h for f, h in zip(fs, hs)) and len(fs) == len(hs)
+    if (r.get('result') or 'pass') == 'fail':
+        return 'failed' if same else 'bare'
+    return 'held' if same else 'changed'
 
 
-SHOW = {'held': 'd', 'changed': 'c', 'bare': 'w'}
+SHOW = {'held': 'd', 'changed': 'c', 'failed': 'f', 'bare': 'w'}
 
 
 def shown(node, s_):
@@ -170,7 +177,7 @@ def day_shown(course, day, written, closed):
     return SHOW[state('day:%s:%d' % (course, day))]
 
 
-def add(node, report, reader, files=None, date=None):
+def add(node, report, reader, files=None, date=None, hashes=None, result='pass'):
     if not report.startswith('docs/reviews/') or not (ROOT / report).exists():
         sys.exit('stamp: the report must be a file under docs/reviews/: %s' % report)
     if not reader.strip():
@@ -186,8 +193,8 @@ def add(node, report, reader, files=None, date=None):
         w = csv.DictWriter(f, COLS, lineterminator='\n')
         if new:
             w.writeheader()
-        w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(file_hash(x) for x in fs),
-                        date=date or dt.date.today().isoformat(), report=report, reader=reader))
+        w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hashes or [file_hash(x) for x in fs]),
+                        date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result))
     global _latest
     _latest = None
     return state(node)
@@ -332,19 +339,23 @@ def line_info(line):
 
 
 def accept(report, reader, date=None):
-    """File a runner report (STATUS: PASS, with its read-hashes footer) under docs/reviews/<course>/ and stamp every node
-    it covers, but only if every file still has the hash it had when the read began. Returns the filed path."""
+    """File a runner report (with its read-hashes footer) under docs/reviews/<course>/ and record every node it covers
+    against the hashes the read saw. STATUS: PASS stamps them green, and only if every file still has that hash;
+    STATUS: FAIL records the failure, so the node shows red until its text changes (then it waits for a re-read).
+    Returns the filed path."""
     import json
     import shutil
     txt = io.open(report, encoding='utf-8-sig').read()
-    if not txt.lstrip().replace('*', '').upper().startswith('STATUS: PASS'):
-        sys.exit('stamp: not a passing report: %s' % report)
+    head = txt.lstrip().replace('*', '').upper()
+    result = 'pass' if head.startswith('STATUS: PASS') else 'fail' if head.startswith('STATUS: FAIL') else None
+    if not result:
+        sys.exit('stamp: neither STATUS: PASS nor STATUS: FAIL: %s' % report)
     m = re.search(r'<!-- read-hashes (\{.*\}) -->', txt)
     if not m:
         sys.exit('stamp: no read-hashes footer (not a runner report): %s' % report)
     nodes = json.loads(m.group(1))
     moved = ['%s %s' % (f, n) for n, fh in nodes.items() for f, h in fh.items() if file_hash(f) != h]
-    if moved:
+    if moved and result == 'pass':
         sys.exit('stamp: changed since the read, read again: %s' % '; '.join(moved))
     first = next(iter(nodes))
     course = first.split(':')[1]
@@ -354,7 +365,7 @@ def accept(report, reader, date=None):
     shutil.copyfile(report, dest)
     rel = dest.relative_to(ROOT).as_posix()
     for n, fh in nodes.items():
-        add(n, rel, reader, files=list(fh), date=date)
+        add(n, rel, reader, files=list(fh), date=date, hashes=list(fh.values()), result=result)
     return rel
 
 
@@ -420,6 +431,15 @@ def self_test():
             raise AssertionError('accepted a report whose file changed')
         except SystemExit:
             pass
+        info = line_info('unit demo 1')
+        rep.write_text('STATUS: FAIL\nbad\n<!-- read-hashes %s -->\n' % __import__('json').dumps(info['nodes']), encoding='utf-8')
+        accept(str(rep), 'tester')
+        assert state('unit:demo:1') == 'failed' and day_shown('demo', 1, True, True) == 'w'
+        was2, STRICT = STRICT, True
+        assert shown('unit:demo:1', 'd') == 'f'
+        STRICT = was2
+        f.write_text('plan, fixed\n', encoding='utf-8')
+        assert state('unit:demo:1') == 'bare'           # changed since the failed read: waiting for a re-read
     ROOT, STAMPS = keep
     _latest = None
     print('stamp self-test: ok')
@@ -461,7 +481,7 @@ def main(a):
         import json
         print(json.dumps(line_info(o.text), sort_keys=True))
     elif o.cmd == 'accept':
-        print('filed and stamped: %s' % accept(o.report, o.reader))
+        print('filed and recorded: %s' % accept(o.report, o.reader))
     elif o.cmd == 'queue':
         lines, skipped = queue()
         if o.out:

@@ -13,7 +13,7 @@ Six days, 49 to 54. Day 49 builds a group cover over a rock and a toy animal. Da
 
 ## How the days run
 
-Each day is 30 minutes. On days 49 to 51 the class works in groups of five, each with its own cover. On days 52 to 54 one front table sees one group of five at a time, three minutes each, while the other groups draw the familiar slide-and-shade picture alone. Five children mark at once; the teacher hears one reason from each child and gives each a picture sticker, read aloud once. No coaching and no reteaching during the observation. Day 54 ends with a short response: stickers read, a revision, and an unscored exit.
+Each day is 30 minutes. On days 49 to 51 the class works in groups of five, each with its own cover. On day 52 one front table sees one group of five at a time, four minutes each, while the other groups draw the familiar slide-and-shade picture alone. On day 53 all thirty build at once and the teacher visits each child. On day 54 each group in turn, three minutes each, touches its own patches. Five children mark at once; the teacher hears one reason from each child and gives each a picture sticker, read aloud once. No coaching and no reteaching during the observation. Day 54 ends with a short response: stickers read, a revision, and an unscored exit.
 
 ## The ideas, at an adult's level
 
