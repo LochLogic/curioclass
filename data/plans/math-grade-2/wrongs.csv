@@ -556,6 +556,7 @@ s08-A,40 from the two complete directional counts.,20+20,40,D,Counts each mark t
 s08-A-groups,Maps two addends to the same objects.,,,D,Assign here only if the equation did not already show the same duplication.
 s09-X149,7,7+7-7,7,E,Use the front count and total. Accept any independent mental route.
 s09-X149b,25,18+7,25,N,"If a child checks their own wrong cabin count and identifies a mismatch with 7, credit the check."
+s09-X150,20 m and 25 m,,,I,The requested unit is centimeters. Return the untouched first estimate and revisit the checked centimeter reference.
 s09-X150c,19 cm and 26 cm,18+1|25+1,19|26,H,"Compare against the calibrated copy. Note missing units only once. If no calibrated copy or replacement exists, leave the measurement evidence open."
 s09-X150d,7 cm,25-18,7,B,Allow any true equivalent open equation and result for the child’s own readings.
 s09-X150e,43 cm,18+25,43,B,Allow any true equivalent open equation and result for their own readings. A tie has difference zero.
