@@ -32,7 +32,7 @@ On the half sheet. Mustard M: seed, seedling, flowering adult, pod with new seed
 
 Lacewing L: egg, larva, pupa, adult, new eggs, then dies. A young one hatches.
 
-Mustard parents: yellow flowers. All five offspring: yellow flowers. Two offspring have narrow leaves and three have wide leaves.
+Mustard parents: yellow flowers. Five young plants. Flower color: yellow 5. Leaf width: narrow 2, wide 3.
 
 Same-family mustard, matched conditions: 16 and 18 centimeters with enough water, 9 and 10 with too little.
 
