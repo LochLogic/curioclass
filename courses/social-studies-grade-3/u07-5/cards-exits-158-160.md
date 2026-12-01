@@ -11,7 +11,7 @@ Print "made up, for practice" on every invented card. Each exit is a half slip. 
 
 ## Day 158
 
-Ask 1: Name one rubric criterion you changed in your work.
+Ask 1: Name one rubric criterion you worked on when you changed your work.
 
 Ask 2: Write the change you made.
 

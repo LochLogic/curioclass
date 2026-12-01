@@ -40,12 +40,12 @@ Credit: "Invented for practice. Made by Curio Class, 2026."
 
 ## Card 7: Example Cards (six small cards)
 
-- **The Antin card.** Credit as Antin A. "Mary Antin's family came from Europe to Boston in the 1890s."
-- **The Tao card.** "Invented for practice. Made by Curio Class, 2026." "Tao came from Asia with his family to live in the United States in 2005."
-- **The nation card.** Credit: "National Park Service, Natchez Trace Parkway and Upper Choctaw Boundary pages, and Choctaw Nation of Oklahoma, Government page, read November 2026. Summary by Curio Class." "The Choctaw homeland was in what is now Mississippi. In 1830 the United States made the Treaty of Dancing Rabbit Creek, and Choctaw people were removed west to what is now Oklahoma. Today the Choctaw Nation of Oklahoma governs itself under its own constitution."
-- **The forced-arrival card.** Credit: "Invented for practice. Made by Curio Class, 2026." "Mali was a child. Men took Mali from home across the ocean and made Mali work. Mali did not choose to come."
-- **A visitor card.** "Ned visits for a week and goes home." (invented for practice)
-- **A born-here card.** "Cleo was born here." (invented for practice)
+- **Mary Antin.** Credit as Antin A. "Mary Antin's family moved from Europe to Boston in the 1890s to live with her father."
+- **Tao.** "Invented for practice. Made by Curio Class, 2026." "Tao came from Asia with his family to live in the United States in 2005."
+- **Choctaw people.** Credit: "National Park Service, Natchez Trace Parkway and Upper Choctaw Boundary pages, and Choctaw Nation of Oklahoma, Government page, read November 2026. Summary by Curio Class." "The Choctaw homeland was in what is now Mississippi. In 1830 the United States made the Treaty of Dancing Rabbit Creek, and Choctaw people were removed west to what is now Oklahoma. Today the Choctaw Nation of Oklahoma governs itself under its own constitution."
+- **Mali.** Credit: "Invented for practice. Made by Curio Class, 2026." "Mali was a child. Men took Mali from home, took Mali across the ocean and made Mali work."
+- **Ned.** "Ned visits for a week and goes home." (invented for practice)
+- **Cleo.** "Cleo was born here." (invented for practice)
 
 ## Card 8: The Present Card
 
@@ -57,7 +57,7 @@ Credit: "Rahaf Barcudi, interview of 3 June 2018 with her sister Raghad, Teachin
 **Item 1 (3 minutes).** "Antin A. Circle chosen or forced for Mary Antin's family's move." "Family Card. Circle chosen or forced for the family in the Family Card." "Say or point to a line from Antin A that shows who asked Mary Antin's family to come." "Say or point to a line from the Family Card that shows why the family left."
 **Item 2 (4 minutes).** "On the world map, show with your finger the route of Mary Antin's family, from where they left to where they arrived." "Say how Mary Antin's family crossed the Atlantic Ocean, using Antin A."
 **Item 3 (2 minutes).** "Say one possible reason for Mary Antin's family's move that Antin A gives." "Say a second possible reason that Antin A gives."
-**Item 4 (3 minutes).** "Circle the reason Antin A supports better: joining Father, or seeing new sights." "Say or point to the line of Antin A that shows it." "Say who made Antin A." "Tell Mary Antin's move in order: the reason, the move, then what happened next."
-**Item 5 (4 minutes).** "On the Example Cards, point to one card that supports a nation of immigrants." "Point to a second card that supports a nation of immigrants." "Point to the card of a nation that was here first." "Point to the card of a person who was brought here against their will." "If a nation of immigrants means everyone freely arrived from abroad, say who the phrase leaves out."
+**Item 4 (3 minutes).** "Circle the reason Antin A supports better: joining Father, or seeing new sights." "Say or point to the line of Antin A that shows it." "Say who first told the story in Antin A." "Tell Mary Antin's move in order: the reason, the move, then what happened next."
+**Item 5 (4 minutes).** "On the Example Cards, point to one card about a person who moved from another country to make a home here." "Point to a different card about a person who moved here to make a home." "Point to the card about people whose homeland was here before the United States was a country." "Point to the card about a child taken across the ocean and made to work." "If a nation of immigrants means everyone freely arrived from abroad, say who the phrase leaves out."
 **Item 6 (3 minutes).** "Say what Mary Antin wanted from her move, using Antin A." "Say what Rahaf wanted from her move, using the Present Card." "Say one way what Mary Antin wanted and what Rahaf wanted are alike or different."
 **Item 7 (6 minutes).** "On Antin A and Antin B, circle a detail both say: Father met them in Boston, or Mary felt excited." "Circle a detail only Antin A says: Father met them in Boston, or Mary felt excited." "Did the teller of Antin B have their own way of knowing? Circle yes or no." "Did the teller of Antin D have their own way of knowing? Circle yes or no." "Circle the agreement that is stronger about the meeting: Antin A with Antin B, or Antin A with Antin D." "How many tellers who knew it for themselves told Antin A, Antin B and Antin C? Say one, two or three."

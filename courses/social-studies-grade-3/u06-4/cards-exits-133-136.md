@@ -23,7 +23,7 @@ Ask 2: Detail Card. Write a claim that answers the question, using that detail.
 
 ## Day 134: Overlap Card (made up, for practice)
 
-A mill ran from 1785 to 1835. A canal opened in 1810 and still runs.
+A mill ran from 1785 to 1840. A canal opened in 1815 and still runs.
 
 Ask: Overlap Card. When did the mill and the canal run together?
 
@@ -31,7 +31,7 @@ Ask: Overlap Card. When did the mill and the canal run together?
 
 Gloss 1 (Declaration of Rights, Article V): the people hold the power, and officials answer to them.
 
-Gloss 2 (Declaration of Rights, Article IX): people who meet the qualifications the plan sets have an equal right to elect officials.
+Gloss 2 (Declaration of Rights, Article IX): people who meet the voting rules the plan sets have an equal right to elect officials.
 
 Ask 1: Gloss Cards. Do these two statements prove everyone could vote?
 

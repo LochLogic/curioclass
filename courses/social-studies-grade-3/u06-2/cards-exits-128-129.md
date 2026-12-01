@@ -19,9 +19,9 @@ Ask 2: Kestrel Isle Card. In our national plan, who does that job?
 
 ## Day 129: Phrase Card (real, from the Bill of Rights)
 
-First Amendment, 1791. A phrase: "prohibiting the free exercise thereof".
+First Amendment, 1791. A phrase: "Congress shall make no law ... prohibiting the free exercise thereof".
 
-Words to know: exercise here means to practice or live out. Thereof means "of it", here of religion.
+Words to know: prohibiting means stopping. Exercise here means to practice or live out. Thereof means "of it", here of religion.
 
 Ask 1: Phrase Card. What does this phrase protect?
 
