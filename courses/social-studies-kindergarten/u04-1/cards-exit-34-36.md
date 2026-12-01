@@ -16,7 +16,7 @@ New picture cards for the exits of days 34, 35 and 36, printed "invented for pra
 
 ## Day 35
 
-**Record card:** a pretend dated record of a school gym, with a calendar strip and today's marker. Behind the marker, far back, is a card of a climbing rope hung long ago; just behind the marker is a card of a gym class last week; ahead is a card of a new floor mat coming next week. Each child circles what happened long ago and puts a token on what comes next week. Spoken, rotating group: "How do you know the mat is next week?"
+**Record card:** a pretend dated record of a school gym, with a calendar strip and today's marker. Behind the marker, far back, is a card of a climbing rope hung long ago; just behind the marker is a card of a gym class last week; ahead is a card of a new floor mat coming next week. Read aloud only each card's name (a climbing rope, a gym class, a new floor mat), never its time. Each child circles what happened long ago and puts a token on what comes next week. Spoken, rotating group: "How do you know the mat is next week?"
 
 ## Day 36
 
