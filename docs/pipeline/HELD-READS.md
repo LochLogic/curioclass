@@ -9,7 +9,7 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
 - **The two denied reader commands are allowed.** Cory saw both on the Desk card and said not to refuse a step just to
   keep permissions low, and to use the best way for efficiency and quality. This covers those two commands. **It
   doesn't change auto mode or any permission setting, and nobody changes one because of it.** The lead chose these steps:
-  - **Science grade 4 unit 1** (run science-grade-4-u01-20261130-11; the reader had saved 0 of 5 answers): do this first,
+  - **Science grade 4 unit 1** (superseded 2026-12-01: passed by the Gemini review; leave the old run alone) (run science-grade-4-u01-20261130-11; the reader had saved 0 of 5 answers): do this first,
     before key-read.md changes. Check that its five items and pages haven't changed since the run opened. If they haven't
     and the same reader (ab9cc9194b9abedf9) can be resumed, it runs its own `fill.py`, checks every saved answer against
     its own work, then finishes the read. Only that reader opens or runs the file, because it holds draft answers. If
@@ -20,10 +20,10 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
     `view --for` and list their own helper folder.
   - **If auto mode denies anything again, that read stops.** Nobody rewords it or tries another way. Tell Cory the exact
     command and the reason.
-- **X17 (math grade 2): decided, not changed.** Add 2.NBT.A.2 to day 17 as early work, and recode X17 to it. Update the
-  scope, the unit and section plans and the plan data that call the day 17 check practice only. Check whether unit 1
-  needs its own end item for the code. Rebuild the lists and skeletons, run the course gate, then run `unread` and add
-  X17 to unit 1's read.
+- **X17 (math grade 2): done 2026-12-01.** Day 17 carries ~2.NBT.A.2 as early work (days.csv, s01.md day list and
+  field 5, u01-4.md, scope-and-sequence.md); X17 is recoded to 2.NBT.A.2, part `count`, version 2. Unit 5 owns the
+  code, so unit 1 has no end item for it. Gate: 0 new failures. `unread` now lists X17 with X11b, G3 and G4: add X17 to
+  unit 1's read.
 
 ## Directions and open points
 - Directions files are in `_scratch/keyread/`, named `directions-<course>-uNN.md`. Check each one before use.
@@ -34,13 +34,11 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
 ## Unit 1 and 2 rechecks
 Reports go in docs/reviews/<course>/.
 
-- **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5. Solve X11a and X11b as one set, and G2 to G5 as another.
-- **Science grade 4 u1, recheck 11:** always all five: A1, A2, A2b, A3, A4. Link d014 to all five and d015 to A3 and
-  A4. No open points.
-- **Social studies grade 4 u1, recheck 9 (all `s01-`):** P11-E, P2-E, P4-E, X11, X2, X3, X3b, X4. Solve each day's items
-  as a set. Link exit-02 and d002, exit-03 and d003, exit-04 and d004, and exit-11 and d011, each to its own day's items.
-- **Math grade 1 u1, recheck 7:** one set of 13: D2a, D2q-total, D2q-kites, D2q-puffs, D2q-spirals, D2q-more, D2q-fewer,
-  D2r-total, D2r-kites, D2r-puffs, D2r-spirals, D2r-more, D2r-fewer. Link cloud-check.md to all of them.
+- **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5, and X17 (recoded 2026-12-01). Solve X11a and X11b as one set, and G2 to G5 as another.
+- **Science grade 4 u1, recheck 11 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
+- **Social studies grade 4 u1, recheck 9 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
+- **Math grade 1 u1, recheck 7 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
+- **Math grade 2 u2, recheck 1:** X35 and S10 (both changed 2026-12-01 after the Gemini review, docs/reviews/math-grade-2/key-review-gemini-u02-2026-12-01.md). The other 38 items passed.
 - **Kindergarten math u2, recheck 4 (all `s02-`):** M1a to M1d for days 34 to 39 (24 items); M2a-34 to M2a-39; M2p-1,
   -3, -5 and -7; M3-1 to M3-11; P35; F1a, F1b, F1c, P41a, P41b; F2um, F2uleft, F2uright, F2umore, F2ufewer, F2em, F2eleft,
   F2eright, F2esame; F2reason-40, -41 and -42; F4a, F4-square, F4-triangle, F4-circle, F4order; Gm23, Ge23, O20, O31, O37;

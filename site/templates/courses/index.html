@@ -11,9 +11,12 @@
     <h1>Courses</h1>
     <p>{{ courses | length }} core courses, kindergarten to grade 12: English language arts, math, science and social studies, a full year each (two high school courses are half a year). High school courses sit at their usual grade.</p>
   </div>
+  {% set open = courses | selectattr('shown') | list %}
   <div class="cp-status" role="note">
-    <b>Lessons coming</b>
-    <p>Every course is planned unit by unit. Lessons are written course by course; each course page says what it has today.</p>
+    {% if open %}<b>{{ open | length }} course{{ 's' if open | length != 1 }} with lessons now</b>
+    <p>{% for x in open %}{{ x.title }}{{ ', ' if not loop.last }}{% endfor %}. Every other course is planned unit by unit and opens when its lessons are written and checked.</p>
+    {% else %}<b>Lessons coming</b>
+    <p>Every course is planned unit by unit. Lessons are written course by course; each course page says what it has today.</p>{% endif %}
   </div>
   <div class="cp-head-row" aria-hidden="true">{% for sid, label, color in subjects %}<span>{{ label }}</span>{% endfor %}</div>
   {% for g in grades %}
@@ -24,7 +27,8 @@
       <div>
         <span class="subj">{{ label }}</span>
         {% for x in grid[g][sid] %}
-        <a class="cp-course" style="--c:var(--{{ color }})" href="{{ x.url }}"><b>{{ x.title }}</b><span>{{ x.n_units }} units · {{ x.days }} days{% if x.term != 'year' %} · {{ x.term }} half{% endif %}</span></a>
+        {% if x.shown or not shown %}<a class="cp-course" style="--c:var(--{{ color }})" href="{{ x.url }}"><b>{{ x.title }}</b><span>{{ x.n_units }} units · {{ x.days }} days{% if x.term != 'year' %} · {{ x.term }} half{% endif %}</span></a>
+        {% else %}<div class="cp-course cp-soon" style="--c:var(--{{ color }})"><b>{{ x.title }}</b><span>Coming</span></div>{% endif %}
         {% endfor %}
       </div>
       {% endfor %}

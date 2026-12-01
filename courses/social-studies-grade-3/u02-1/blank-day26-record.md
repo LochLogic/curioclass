@@ -13,7 +13,7 @@ Copy one supporting question from the board:
 
 ______________________________________________________________
 
-**Box A.** This matters to ______________________ because ______________________.
+**Box A.** Who else needs an answer to our question? ______________________ It matters to them because ______________________.
 
 **Box B.** One fact our question needs: ______________________________________________
 

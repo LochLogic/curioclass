@@ -23,7 +23,7 @@ Printed "invented for practice".
 **Model 1:** "A writer on the dock says the bell rang."
 **Model 2:** "A writer on the ship says the bell rang."
 **Model 3:** "A third writer copies the dock writer."
-**Mark:** How many tellers? Circle one, two or three.
+**Mark:** How many tellers knew it for themselves? Circle one, two or three.
 **Spoken, the six one at a time:** "The bell rang. The bell was lovely. Say which one we can check."
 
 ## Day 71 exit cards: sandcastle models and the fountain
@@ -32,6 +32,6 @@ Printed "invented for practice".
 **Model 1:** "A watcher on a hill writes about a sandcastle contest."
 **Model 2:** "A watcher on the beach writes about it."
 **Model 3:** "A poster copies the hill watcher."
-**Mark:** How many tellers? Circle one, two or three.
+**Mark:** How many tellers knew it for themselves? Circle one, two or three.
 **Fountain Card:** a picture of a fountain with no water, and the caption "the prettiest fountain in town".
 **Spoken, the six one at a time:** "Say the part we can check on the picture."

@@ -13,14 +13,14 @@ Kept closed until day 9. Paper parts of items E1, E2, E4, E5, E6 and E7. The tea
 
 **Question (read aloud):** How can a group make a school field day work well?
 
-**E1:** Which part of social studies helps answer this question? Each child holds up one of the four subject cards (history, geography, civics, economics) and the teacher notes the card and the reason. Civics is the expected answer; economics (cones and ropes are limited) and geography (where on the field) also meet with a reason.
+**E1:** Which part of social studies helps answer this question? Each child holds up one of the four subject cards (history, geography, civics, economics) and the teacher notes the card and the reason.
 
-**E2:** Say two smaller questions. For each, what fact would we need, and what important word? Children draw or point to the picture cards below, then the teacher hears them.
+**E2:** Say two smaller questions. For each, what fact would we need? Show or say one of our five word cards that fits. Children draw or point to the picture cards below, then the teacher hears them.
 
 **Question cards (pictures for support):**
-1. A figure setting out cones along a line. Fits: Who sets out the cones? Fact: the setter's job. Word: role.
-2. A starting flag and a row of runners. Fits: How do racers know when to start? Fact: the starting signal. Word: rule.
-3. A ribbon at a finish line. Fits: Who hands out ribbons? Fact: who hands them. Word: duty.
+1. A child beside a row of cones.
+2. A starting flag beside a row of runners.
+3. A ribbon beside a finish line.
 
 ## Items E4 to E8: the photograph and the invented park case
 
@@ -30,7 +30,7 @@ Before day 9 the teacher looks at the print and writes on the key the two action
 
 **E4:** What does belonging to this group mean? What can members gain? Suggest a useful rule and say its reason.
 
-**E5:** What are two people in the photograph doing? How does each help the group?
+**E5:** With the photograph: What do you see two people doing? How does each help? With the caption alone: What are the volunteers doing together? How could two people help each other do that?
 
 **The invented park case (row 9B).** Read it aloud once for E6 and again for E7. Say first: "This is made up."
 

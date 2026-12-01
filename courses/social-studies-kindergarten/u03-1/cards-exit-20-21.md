@@ -15,7 +15,7 @@ Say aloud before the card: "This is a pretend card."
 
 **Picture:** four things in one row on a plain ground line, facing you, from the page's left: a toy child in a dotted shirt, a drum, a toy child in a striped shirt, an easel. The drum and the easel are about the same size as the children.
 
-**Mark:** circle the child between the drum and the easel. **Spoken, from here:** "Which child is between the drum and the easel? Say where that child is."
+**Mark:** circle the child between the drum and the easel. **Spoken, from here:** "Where is the drum? Name the two things beside it."
 
 ## Card 21: the playground drawing
 
@@ -25,6 +25,6 @@ Say aloud before the card: "This is a pretend card."
 
 ## Key (teacher)
 
-Card 20: the child in the striped shirt, between the drum and the easel (both named). The dotted-shirt child is beside the drum only (error J).
+Card 20: circle the child in the striped shirt, between the drum and the easel. Spoken: the drum is between the dotted-shirt child and the striped-shirt child (both named). Naming only one child beside the drum is error J.
 
 Card 21: the slide. The gate is left of the slide, with the page this way up. "Right of the slide" is error K; turning the card and saying "left is the way my hand points" is error A.

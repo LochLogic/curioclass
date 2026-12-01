@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 5.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Read the cue aloud. Each child makes their own paper marks.
+teacher_note: Read "Mark the place that decides the sign," then the printed cue. Each child makes their own paper marks.
 ---
 # Exit ticket
 

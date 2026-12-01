@@ -30,11 +30,11 @@ Each day is 30 minutes. Day 10 has no warm-up: the hook, a short retrieval of th
 - **A:** "Afternoons are always warmer." The class has seen only some days. Lay a chart row where the afternoon was cooler or the same beside a row where it was warmer, and say "it varies, so we check each day".
 - **B:** "Five rainy days" when a square was touched twice. Touch each square once and slide it into the box.
 - **C:** "Two days, because it is in two rows." Put the same date square into both rows and say "one day, two rows".
-- **Not a letter:** a pointed guess without a reason, or a matching slip, is marked "shown with help". No child is the example of a mistake. Wrong answers are voiced by Pip or "someone might say".
+- **Not a letter:** a pointed guess without a reason, or a matching slip, is not yet seen, or shown with help after a prompt. Reading a card aloud or enlarging a picture is access, not help. No child is the example of a mistake. Wrong answers are voiced by Pip or "someone might say".
 
 ## Safety
 
-Days 11 and 12 go outdoors: stay in sight, touch nothing unknown, never look at the sun. If the weather is unsafe (thunder, ice, unsafe heat, poor air) the look is made from a window away from the glass and the touch is dropped. The teacher alone checks the bench first, with the back of a hand held a few seconds; no one touches metal in direct sun. Children use the back of one hand briefly on a safe surface. Wipe hands afterward. On day 11 the teacher alone photographs a sidewalk weed and an animal-dug hole if one is in sight, for a later unit, with no child in the picture.
+Days 11 and 12 go outdoors: stay in sight, touch nothing unknown, never look at the sun. If the weather is unsafe (ice, unsafe heat, poor air) the look is made from a window and the touch is dropped. In thunder the class stays inside away from windows, reads a saved chart row instead, and goes out again only 30 minutes after the last thunder. The teacher alone checks the bench first, with the back of a hand held a few seconds; no one touches metal in direct sun. Children use the back of one hand briefly on a safe surface. Wipe hands afterward. On day 11 the teacher alone photographs a sidewalk weed and an animal-dug hole if one is in sight, for a later unit, with no child in the picture.
 
 ## Supplies for the section
 

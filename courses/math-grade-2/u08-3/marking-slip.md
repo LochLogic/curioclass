@@ -1,0 +1,30 @@
+---
+piece: blank
+course: math-grade-2
+unit: 8.3
+version: draft, not yet taught
+credit: ours
+teacher_note: Keep first answers untouched. A child may mark this separate slip or point to a place on the key after their work is set aside.
+---
+
+# Private follow-up
+
+<style>
+body.student {font-size:18pt;line-height:1.18}
+.u8 {max-width:7.35in;margin:auto;font-size:18pt;line-height:1.18}
+.u8 h2 {font-size:19pt;margin:.2em 0}
+.u8 p {margin:.25em 0}
+.u8 svg {display:block;max-width:100%;height:auto;margin:.10em auto}
+.u8 .box {min-height:1.25em;border:1.5px solid #111;margin:.2em 0;padding:.1em .3em}
+.u8 .room {min-height:2.1em}
+.u8 .tall {min-height:3.15em}
+.u8 .lined {border:1.5px solid #111;min-width:2em;display:inline-block}
+.u8 .two {display:grid;grid-template-columns:1fr 1fr;gap:.35in}
+.u8 .cut {border:1px dashed #333;padding:.15in .22in;margin-bottom:.19in;break-inside:avoid}
+.u8 .strip {border-top:1px dashed #333;margin:.27in 0 .13in}
+@media print {.u8 .cut,.u8 svg,.u8 .box {break-inside:avoid}}
+</style>
+
+<div class="u8">
+<p>Something I want to try again</p><div class="box tall"> </div>
+</div>

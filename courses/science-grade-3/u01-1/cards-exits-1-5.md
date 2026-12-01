@@ -20,12 +20,12 @@ A small wind table: Monday north, Tuesday north, Wednesday south, Thursday north
 
 ## Day 3
 
-Two cards. Card 1: Mia flicks a toy car on a smooth floor, once gently and once hard. Card 2: Kim rolls a toy truck on a tile floor one time.
+Two cards. Card 1: Mia has a toy car, a ruler and space to roll the car. Card 2: Kim rolls a toy truck on a tile floor one time.
 
 ## Day 4
 
-Two cards. A toy boat on a pond, with a child on each bank pulling a string. Sam drew two arrows of the same length, but the boat has moved toward the left bank. A girl holds a book still against a wall with her hand.
+Two cards. A toy boat on a pond, with a child on each bank pulling a string. Sam drew two arrows of the same length, but the boat started still and began moving toward the left bank when the children pulled. A girl holds a book still against a wall with her hand.
 
 ## Day 5
 
-Four cards. 1: a wagon at rest and one arrow pointing left. 2: a wagon rolling left and one arrow pointing right. 3: a wagon rolling left and one long arrow pointing toward the top of the page. 4: a package at rest and two equal arrows from opposite sides. The arrows have different lengths on cards 1 to 3 so strength can be compared.
+Card 1 shows a wagon at rest. Its left arrow is two squares long. Card 2 shows a wagon rolling left. Its right arrow is one square long. Card 3 shows a wagon rolling left. Its arrow points toward the top of the page and is three squares long. Card 4 shows a package at rest with two opposite arrows, each one square long.

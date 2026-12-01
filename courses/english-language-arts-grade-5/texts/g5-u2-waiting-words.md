@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Waiting Words
 
 *Invented for practice.*
@@ -25,6 +26,7 @@ A hurried word might lose its place.
 A careful pause can keep it clear.  
 I read the sentence once again  
 and hear the meaning settle here.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

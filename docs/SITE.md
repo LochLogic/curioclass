@@ -62,6 +62,21 @@ Needs Python with `jinja2` and `markdown`. `dist/` is generated and not committe
 
 Live at https://curioclass.org since 2026-10-23. Served by Cloudflare Workers static assets (Cloudflare has folded Pages into Workers). `dist/` is the site; a small Worker (`worker/index.js`) serves only the pictures, from the R2 bucket `curioclass-media` (since 2026-11-03, for the 20,000-file asset limit). `scripts/sync_media.py` uploads new pictures; `data/media-manifest.txt` lists what is in the bucket.
 
+**From GitHub (since 2026-12-01):** `.github/workflows/site.yml` deploys every push to `main` that passes the gate,
+with no step on the home PC. The gate job runs `gate.py --all` on the pushed commit and on the commit that is live
+(the `live` tag) and fails only on new failing lines; a commit that fails stays on `main` but is not deployed. The
+deploy job fetches the Reading Room pictures from the live site (`scripts/fetch_media.py`; `library/*/art/` is not in
+git), runs `lesson.py build`, builds with `--library --closet --courses` (course pages upload only for the
+courses listed in `course_pages.SHOWN_COURSES`), runs `check_site.py`, `sync_media.py` and `wrangler deploy`, then moves the
+`live` tag. Python packages are pinned in `requirements.txt`; wrangler is pinned in the workflow. It needs the
+repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts edit, Workers R2 Storage edit, D1 edit, Zone Workers Routes
+edit for curioclass.org) and `CLOUDFLARE_ACCOUNT_ID`.
+
+Still on the PC: new pictures and voice are made there (local models). A new Reading Room picture must reach R2 once
+with `sync_media.py` from the PC, and its line committed in `data/media-manifest.txt`, before GitHub can build with it.
+
+**By hand (the old way, still works):**
+
 ```
 python scripts/build_site.py --library --closet && python scripts/check_site.py && python scripts/sync_media.py && npx wrangler deploy
 ```

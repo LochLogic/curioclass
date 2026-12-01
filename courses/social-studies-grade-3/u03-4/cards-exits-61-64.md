@@ -25,7 +25,7 @@ Ask 2: Cocoa Card. What does the chocolate maker need from the grower?
 
 ## Day 63: Ghana Exit Locator
 
-Three shaded shapes on a plain outline map of West Africa, marked only A, B and C, with no names on them. The wall locator map from day 63 sits beside it.
+Three shaded shapes on a plain outline map of West Africa, marked only A, B and C, with no names on them. A is Ghana's outline on the coast; B is an inland shape far to the northwest; C is an inland shape north of Ghana. The wall locator map from day 63 sits beside it.
 
 Ask 1: Ghana Exit Locator. Which shape is the country Ghana today?
 Ask 2: Ghana Exit Locator. How do you know?
@@ -35,7 +35,7 @@ Trader Card, invented. Name one way she earns or spends.
 
 ## Day 64: Marsh End and Dunmore cards
 
-Marsh End market (made up): it has covered stalls where people sell fruit. Dunmore market (made up): it has shared bays where people set out cloth.
+Marsh End market (made up): it has covered stalls where people sell fruit. Dunmore market (made up): sellers share spaces where they lay out cloth.
 
 Marsh End and Dunmore cards. Write one likeness, with a detail from each.
 

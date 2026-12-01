@@ -25,6 +25,6 @@ Criterion 1: ____________
 
 Criterion 2: ____________
 
-Limits: ____ magnets, ____ minutes, ____ tokens
+Limits for our design: ____________________. Lee plans three magnets, two cardboard pieces and two tape lengths. Lee needs nine minutes. Which limits does this plan meet? Show how you know.
 
-Users now must separate the cars with one hand. Change one criterion and say why.
+Now the player keeps one hand on the track to hold it steady. With the other hand, the player gets the cars ready for the next turn. Change one of your checks for this player. Tell what you would watch and why.

@@ -13,7 +13,13 @@ Where the states come from:
 - unit plans and tools are counted from the repo through scripts/course_status.py; section plans from the plan
   files, items.csv and the passes scripts/keyread.py has recorded (a report file is never a pass); days from courses/<course>/u*/dNNN.md, done once the grade's sample
   read (docs/reviews/<course>/ladder-sample-<course>-a-*.md, or at the top of docs/reviews/ before 4.H) is filed.
-States: . to do, a active, d done, e on file from before the 2026-11-13 plan (to be re-read in its turn).
+States, in workflow order (the Desk colors each; stamp.STRICT is on since 2026-12-01, later.csv L182):
+  .  to do                     a  being written (under way)       w  written, waiting for a read
+  f  its latest read failed    c  changed since its read passed   d  read passed on this exact text (green)
+  e  on file from before the 2026-11-13 plan (to be re-read in its turn)
+A unit plan, frame, scope and sequence, progression grade or day is d only while its stamp holds (scripts/stamp.py),
+else w or c. A section is d only with a recorded key pass (keyread.py status), f when its unit's latest key read
+failed, c when items changed since a pass, w when its plan data is in but no pass is on record.
 """
 import csv, glob, io, json, os, re, subprocess, sys, tempfile, datetime
 
@@ -48,7 +54,9 @@ p = os.path.join(ROOT, 'data', 'plans', 'flow-status.csv')
 if os.path.exists(p):
     for r in csv.DictReader(io.open(p, encoding='utf-8')):
         led[r['node']] = CODE.get(r['state'].strip(), '.')
-st = lambda nid, default='.': led.get(nid, default)
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+import stamp  # noqa: E402  read stamps (2026-12-01): under stamp.STRICT a hand "done" holds only with a holding stamp
+st = lambda nid, default='.': stamp.shown(nid, led.get(nid, default))
 
 # real counts, once a course frame sets them: data/plans/frames.csv (course slug, units, days). Until then a
 # course shows an estimate, drawn as "about" cells, so the flow grows or shrinks as the frames are written.
@@ -200,18 +208,26 @@ stage('units', '4. Unit plans', 'Per course, units in order. Each goal names its
 # course must have passed too; a course with none on record predates it. Under way once the plan is written. A unit not yet split holds one placeholder `N.1` section longer than six days, drawn as an
 # estimate of one section per five days. A flow-status row section:<course>:<u>.<s> can hold a section back, but
 # never makes it green: only a recorded pass does that.
-def key_passes(k):
-    """The units of course k whose answer-key read is a recorded pass, or none while a recorded plan read is not one."""
+def key_states(k):
+    """{unit: cell} for course k's units with a key read on record: d a recorded pass (and every recorded plan read of
+    the course passed, else w), c items changed since the pass, f the latest read failed, w incomplete."""
     import keyread
     rows = [r for r in keyread.records() if r['course'] == k]
-    if any(r['kind'] == 'plan' for r in rows) and not keyread.plans_clean(k)[0]:
-        return set()
-    return {int(u) for u in {r['unit'] for r in rows if r['kind'] == 'key'} if u.isdigit() and keyread.passed(k, u)}
+    plans_ok = not any(r['kind'] == 'plan' for r in rows) or keyread.plans_clean(k)[0]
+    out = {}
+    for u in {r['unit'] for r in rows if r['kind'] == 'key'}:
+        if u.isdigit():
+            s_ = keyread.status(k, u)[0]
+            out[int(u)] = {'pass': 'd' if plans_ok else 'w', 'changed': 'c', 'fail': 'f'}.get(s_, 'w')
+    return out
 
 
 def section_state(found, row):
-    """The state found in the repository, or the flow-status row's when it is further back. A row never adds a pass."""
-    return row if row and '.ad'.find(row) < '.ad'.find(found) else found
+    """The state found in the repository, or the flow-status row's when it is further back (to do or under way). A row
+    never adds a pass."""
+    if row == 'e' or (row in ('.', 'a') and '.awfcd'.find(row) < '.awfcd'.find(found)):
+        return row
+    return found
 
 
 def section_cells(c):
@@ -227,7 +243,7 @@ def section_cells(c):
     if os.path.exists(p):
         for r in csv.DictReader(io.open(p, encoding='utf-8')):
             data.add((r.get('unit') or '').strip())
-    keys = key_passes(k) if data else set()
+    keys = key_states(k) if data else {}
     cells, parts = '', []
     for u, n_d in secs.items():
         a, b = u.split('.')
@@ -237,7 +253,7 @@ def section_cells(c):
             parts.append([u, n_d, n_c])
             continue
         f = os.path.join(ROOT, 'docs', 'courses', fid(c), 'u%02d-%s.md' % (int(a), b))
-        s = ('d' if (u in data and int(a) in keys) else 'a') if os.path.exists(f) else '.'
+        s = (keys.get(int(a), 'w') if u in data else 'a') if os.path.exists(f) else '.'
         cells += section_state(s, led.get(f'section:{k}:{u}'))
         parts.append([u, n_d, 1])
     if not secs:
@@ -272,10 +288,10 @@ for n in SUBJ_ORDER:
         old = [x in ('written', 'cheap', 'read', 'taught') for x in strip['days']] if strip else []
         cells = ''
         for d_ in range(1, n_days + 1):
-            if d_ in have: ch = 'd' if closed else 'a'
+            if d_ in have: ch = stamp.day_shown(fid(c), d_, True, closed)
             elif d_ <= len(old) and old[d_ - 1]: ch = 'e'
             else: ch = '.'
-            cells += led.get(f'day:{fid(c)}:{d_}', ch)
+            cells += stamp.shown(f'day:{fid(c)}:{d_}', led[f'day:{fid(c)}:{d_}']) if f'day:{fid(c)}:{d_}' in led else ch
         rows.append(dict(title=c['title'], k=fid(c), group=sname(n), est=est, cells=cells))
         cl.append(N(f'close:{fid(c)}', c['title'], 'd' if closed else ('a' if have else '.')))
     close_lanes.append(dict(title=sname(n) + ': grade close', nodes=cl))

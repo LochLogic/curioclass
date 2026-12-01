@@ -13,10 +13,18 @@
     <p class="cp-promise">Free, no sign-up, no ads.</p>
   </div>
 
+  {% if c.n_days_written %}
+  <div class="cp-status" role="note">
+    <b>{% if c.n_units_written == c.units | length %}Every unit has lessons{% else %}{{ c.n_units_written }} of {{ c.units | length }} units have lessons{% endif %}</b>
+    <p>{{ c.n_days_written }} of {{ c.days }} days are written, each with teacher, projector, student, key, print and at-home views.{% if c.n_units_written < c.units | length %} Units without lessons yet show their question, what students learn and their standards.{% endif %} Every day is a first draft that has not been taught in a classroom yet.</p>
+  </div>
+  {% if c.units[0].sections %}<p><a class="cp-start" href="{{ c.units[0].sections[0].days[0].url }}">Start at day 1</a></p>{% endif %}
+  {% else %}
   <div class="cp-status" role="note">
     <b>Lessons coming</b>
     <p>This course is planned unit by unit, and no unit has its lessons yet. Each unit shows its question, what students learn and its standards until its days are written. Sections and day pages, printables and the At home view come with the lessons.</p>
   </div>
+  {% endif %}
 
   <section class="group">
     <h2>The shape of the year</h2>
@@ -54,7 +62,7 @@
         <div>
           <h3><a href="{{ u.url }}">{{ u.title }}</a></h3>
           {% if u.question %}<p class="q">{{ u.question }}</p>{% endif %}
-          <span class="cp-pill">Lessons coming</span> <span class="count">{{ u.days }} days · {{ u.standards | length }} standard{{ 's' if u.standards | length != 1 }}</span>
+          {% if u.n_days_written >= u.days %}<span class="cp-pill cp-full">Full lessons</span>{% elif u.n_days_written %}<span class="cp-pill">Partly built</span>{% else %}<span class="cp-pill">Lessons coming</span>{% endif %} <span class="count">{{ u.days }} days · {{ u.standards | length }} standard{{ 's' if u.standards | length != 1 }}</span>
         </div>
       </li>
       {% else %}{% set ch = row.check %}
@@ -76,17 +84,17 @@
     <div class="cp-cards">
       <div class="cp-card">
         <h3>Builds on</h3>
-        {% if c.before %}<ul>{% for x in c.before %}<li><a href="{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+        {% if c.before %}<ul>{% for x in c.before %}<li>{% if x.shown or not c.shown %}<a href="{{ x.url }}">{{ x.title }}</a>{% else %}{{ x.title }} <span class="cp-pill">Coming</span>{% endif %}</li>{% endfor %}</ul>
         {% else %}<p>This is the first {{ c.subject_label | lower if c.subject != 'ela' else 'English language arts' }} course.</p>{% endif %}
       </div>
       <div class="cp-card">
         <h3>Leads to</h3>
-        {% if c.after %}<ul>{% for x in c.after %}<li><a href="{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+        {% if c.after %}<ul>{% for x in c.after %}<li>{% if x.shown or not c.shown %}<a href="{{ x.url }}">{{ x.title }}</a>{% else %}{{ x.title }} <span class="cp-pill">Coming</span>{% endif %}</li>{% endfor %}</ul>
         {% else %}<p>This is the last {{ c.subject_label | lower if c.subject != 'ela' else 'English language arts' }} course.</p>{% endif %}
       </div>
       <div class="cp-card">
         <h3>Alongside in {{ grade_name(c.grade) | lower if c.grade != 'K' else 'kindergarten' }}</h3>
-        <ul>{% for x in c.alongside %}<li><a href="{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+        <ul>{% for x in c.alongside %}<li>{% if x.shown or not c.shown %}<a href="{{ x.url }}">{{ x.title }}</a>{% else %}{{ x.title }} <span class="cp-pill">Coming</span>{% endif %}</li>{% endfor %}</ul>
       </div>
     </div>
   </section>

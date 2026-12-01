@@ -27,10 +27,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import unit_skeleton as u   # noqa: E402
+from plan import MATERIAL_SCORE_CHECKS, material_score_days  # noqa: E402
 
 DAY_DIR = 'day-skeletons'
-# Plain supplies, listed as made on day 1 and used every day. They are never scored work (2026-11-30: a pencil stopped
-# skeletons in three courses). A notebook or a named record can hold scored work, so it is not listed here.
+# Supply names skipped by the old rule for tables without a scored column.
 SUPPLIES = {'pencil', 'pencils', 'folder', 'folders', 'student page', 'reading copies'}
 TOOL_COLS = ('tools', 'supplies', 'safety')
 AT_HOME = ('30 to 40 minutes on a teaching day, 40 to 50 on an assessment day, at most 170 words (LESSON-DAY "At home '
@@ -86,7 +86,6 @@ KIND_MEANS = {   # docs/GLOSSARY.md day kinds, as the sample reads asked them pr
     'Check': 'an assessment day: its items sample only what earlier days taught',
     'Respond': 'acts on an assessment: reteach and revise what the checks showed, from the work students handed in',
 }
-SCORING = ('end', 'mid', 'course')
 ASSESS_DAYS = ('end', 'mid', 'observe', 'course')
 CHECKED = re.compile(r'^(checked|read|written|quoted|caption checked)\b', re.I)
 
@@ -138,8 +137,8 @@ def scored_work(course, allrows, r, day):
     """Lines and stops for work made on earlier days and scored today (both probes; the unit loop's known-fault test):
     the day it was made and the days of its written feedback, from materials.csv and handbacks.csv."""
     lines, stops = [], []
-    if r['assess'] not in SCORING:
-        return lines, stops
+    check_day = r['assess'] in MATERIAL_SCORE_CHECKS
+    check_days = {int(row['day']) for row in allrows if row['assess'] in MATERIAL_SCORE_CHECKS}
     hand = plan_csv(course, 'handbacks')
     first = {}
     for c in u.split_list(r['codes']):
@@ -147,17 +146,30 @@ def scored_work(course, allrows, r, day):
         if t:
             first[c] = min(t)
     for m in plan_csv(course, 'materials'):
-        # materials.csv `per` is copies (one per student or one for the class), not authorship: a sheet made and used
-        # today is a handout. Scored work is a student's copy carried in from an earlier day (first real run, 2026-11-16).
-        # `room` (README vocabulary) is a shared class copy, like `class`: never scored work; a `pair` copy is a shared card,
-        # not one child's scored work. A proper `scored` flag in materials.csv is the lasting fix (ladder L81, 2026-11-20)
-        used, made = nums(m.get('used_days')), nums(m.get('made_day'))
-        if day not in used or not made or m.get('per', '').strip() in ('class', 'room', 'pair') or made[0] >= day \
-                or m['material'].strip().lower() in SUPPLIES:
+        legacy = 'scored' not in m
+        if legacy and not check_day:
             continue
+        used, made = nums(m.get('used_days')), nums(m.get('made_day'))
+        if not made or made[0] >= day:
+            continue
+        if legacy:
+            if day not in used:
+                continue
+            if m.get('per', '').strip() in ('class', 'room', 'pair') or m['material'].strip().lower() in SUPPLIES:
+                continue
+        else:
+            try:
+                if day not in material_score_days(m, check_days):
+                    continue
+            except ValueError as e:
+                if check_day and day in used:
+                    stops.append('%s: %s (materials.csv)' % (m['material'], e))
+                continue
         md = made[0]
         fb = [h for h in hand if nums(h.get('from_day')) and md <= nums(h['from_day'])[0] < day
-              and nums(h.get('to_day')) and nums(h['to_day'])[0] <= day]
+              and nums(h.get('to_day')) and nums(h['to_day'])[0] <= day
+              and (legacy or (nums(h['from_day'])[0] < nums(h['to_day'])[0]
+                              and h.get('where', '').strip().lower() != 'assessment'))]
         back = sorted({nums(h['to_day'])[0] for h in fb})
         lines.append('- Scored work: %s, made on day %d; written feedback handed back on %s (handbacks.csv)' % (
             m['material'], md, ('day ' if len(back) == 1 else 'days ') + ', '.join(map(str, back)) if back
@@ -419,6 +431,13 @@ def build(course, day):
         w('%s: what each item samples (the part of each code), and the record sheet line. Checks claim only what '
           'they sample (sequence-write.md rule 2).' % u.MARK)
         w('')
+    elif work_lines:
+        w('## Carried work scored today')
+        w('')
+        w(u.OPEN)
+        L.extend(work_lines)
+        w(u.CLOSE)
+        w('')
     # ---- the teacher page, in LESSON-DAY order
     w('## The teacher page (docs/courses/LESSON-DAY.md order)')
     w('')
@@ -619,6 +638,56 @@ def self_test():
                 check('an end item on a teaching day is a data error', 's03-A4' in str(e))
         finally:
             u.set_data_dir(None)
+    with tempfile.TemporaryDirectory() as t:
+        course = 'scored-test'
+        data = Path(t) / course
+        data.mkdir()
+        material = data / 'materials.csv'
+        handbacks = data / 'handbacks.csv'
+        header = 'material,made_day,used_days,kept_in,per,note'
+        hand_header = 'from_day,to_day,what,where,minutes,error,note\n'
+        days = [{'day': '4', 'assess': 'mid', 'codes': ''},
+                {'day': '5', 'assess': 'end', 'codes': ''},
+                {'day': '6', 'assess': '', 'codes': ''}]
+
+        def work(value, day=4, name='portfolio', per='student'):
+            column = '' if value is None else ',scored'
+            cell = '' if value is None else ',' + value
+            material.write_text(header + column + '\n%s,2,2 4 5 6,folder,%s,' % (name, per) + cell + '\n',
+                                encoding='utf-8')
+            return scored_work(course, days, days[day - 4], day)
+
+        u.set_data_dir(t)
+        try:
+            handbacks.write_text(hand_header + '2,3,portfolio,Revision,5,,Written feedback\n', encoding='utf-8')
+            lines, stops = work('yes', name='pencil', per='room')
+            check('scored yes with feedback ignores the old name and copy rules',
+                  not stops and any('written feedback handed back on day 3' in line for line in lines))
+            check('explicit score days cover only the named use', work('yes 5', 4) == ([], [])
+                  and bool(work('yes 5', 5)[0]))
+            check('explicit score days can name a response day', bool(work('yes 6', 6)[0]))
+            handbacks.write_text(hand_header, encoding='utf-8')
+            check('scored yes without written feedback stops', any('no written feedback day' in s for s in work('yes')[1]))
+            handbacks.write_text(hand_header + '2,4,portfolio,assessment,0,,Carry in for scoring\n', encoding='utf-8')
+            check('a handoff for assessment does not count as a feedback return',
+                  any('no written feedback day' in s for s in work('yes')[1]))
+            material.write_text(header + ',scored\nportfolio,2,2 4,folder,student,,yes 5\n',
+                                encoding='utf-8')
+            check('a score day outside used_days is still checked for feedback',
+                  any('no written feedback day' in s for s in scored_work(course, days, days[1], 5)[1]))
+            check('scored no is skipped', work('no') == ([], []))
+            for value, label in [('', 'blank'), ('maybe', 'bad')]:
+                check(label + ' scored value stops and names the material',
+                      any('portfolio: mark scored' in s for s in work(value)[1]))
+            check('legacy tables still use the old name and copy rules',
+                  bool(work(None)[0]) and not work(None)[1]
+                  and work(None, name='pencil') == ([], []) and work(None, per='room') == ([], []))
+        finally:
+            u.set_data_dir(None)
+    s116 = build('science-grade-4', 116)
+    check('science day 116 papers are given today and returned tomorrow',
+          'Out to day 117:' in s116 and 'Scored work: unit 6 assessment packets' not in s116
+          and '**STOP:** unit 6 assessment packets' not in s116)
     # hand-backs listed with the receiving part (science and math probe, 2026-11-18)
     h6, h5 = build('algebra-ii', 6), build('algebra-ii', 5)
     check('incoming hand-backs name the receiving part and its minutes',

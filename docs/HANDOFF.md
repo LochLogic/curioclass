@@ -8,6 +8,11 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## State now
 
+- **2026-12-01: read stamps are on (later.csv L182).** A unit plan, frame, scope and sequence, progression grade or
+  day is green only while a passing read is stamped on its exact files (scripts/stamp.py). The Dashboard now colors
+  each step: to do, being written, waiting for a read, read failed, changed since its read, passed, on file from before.
+  The 2,072 cells that left green are 956 Codex read lines from `stamp.py queue` (science K to 3 first); file each
+  passing report under docs/reviews/<course>/ and run `stamp.py add <node> --report ... --reader ...`.
 - **Next, after the usage reset and on Cory's word: [GREEN-PLAN.md](GREEN-PLAN.md), from "Start here".** Planned
   2026-11-30, not started. It groups the 1,278 yellow plan-flow cells by
   cause and proposes an order for clearing them. The token and prompt findings, and the changes to test, are in
@@ -25,7 +30,7 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
   paused. scripts/keyread.py can also settle an open point and counts every known Exit box item. The dashboard
   was refreshed on 2026-11-30 (version 116), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
   read. All of these Desk cards are
-  answered. Math grade 2's X17 change is decided but not made. No reads are running because tokens are low. Cory has
+  answered. Math grade 2's X17 change was made 2026-12-01 (HELD-READS). On 2026-12-01 Gemini key reviews passed social studies grade 4 u1 and math grade 1 u1, recorded with the new `keyread.py accept` on the owner's word (DESK-ANSWERS 2026-12-01). No reads are running because tokens are low. Cory has
   allowed the two denied reader commands, but neither has been run again. What to read next: docs/pipeline/HELD-READS.md (for the lead only). scripts/test_keygate.py
   tests the day wait.
   Decisions: DESK-ANSWERS 2026-11-30.

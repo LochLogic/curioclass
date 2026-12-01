@@ -30,4 +30,4 @@ New picture cards for the exits, printed "invented for practice" along the botto
 - s06-X53b: Ms. Okonkwo walking beside the children. Look for: points to the walking picture.
 - s06-X53c: The stop sign. Look for: points to the stop sign.
 - s06-X53d: The safe times to cross, or the rules for cars. Look for: names something kept in mind, not a thing she holds or a job name.
-- s06-X53e: The tool: a hand shovel then, a machine now. The flower bed and the digging stayed. Look for: circles the tool in each picture; not the flower bed; the digging stayed.
+- s06-X53e: The tool: a hand shovel then, a machine now. The flower bed and the digging stayed. Look for: circles the tool, in either picture or both; not the flower bed.

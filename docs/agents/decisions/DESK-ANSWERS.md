@@ -2440,3 +2440,41 @@ GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
 ## 2026-11-30: The sample science unit waits (Cory, in chat)
 
 Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want to discuss that at a larger scale." Edited in place: OUTREACH-PLAN.md, Part 6, section C.
+
+## 2026-12-01: Gemini key reviews count, and X17 made (owner, in chat)
+
+- **Gemini reads count (owner):** the owner reviewed how Gemini (Antigravity IDE) read keys, as a plain review that
+  answers every item from the student pages before opening any key, and said "its not a hand written pass though, it
+  was legitimate." The lead had said it lacks keyread.py's answer lock. New command `keyread.py accept` records such a
+  read: it writes item marks at each item's present task, key and pages, as `close` does, under a run named
+  owner-accept-..., so a later change still sends the item back to a reader. Nobody edits reads.csv by hand.
+  - Social studies grade 4 u1, the eight recheck 9 items: pass
+    (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The Hualapai point is not carried: the
+    owner answered it on 2026-11-30 ("Use public info only") and its sensitivity read is on record.
+  - Science grade 4 u1, A1 to A4 (five items): pass, with a partial hint noted (the reader saw the day 15 stations
+    before answering) (docs/reviews/science-grade-4/key-review-gemini-u01-2026-12-01.md). Wording points: later.csv L180.
+  - Math grade 1 u1, the 13 D2 items: pass (docs/reviews/math-grade-1/key-review-gemini-u01-2026-12-01.md). The rule 4
+    point is not carried: the owner chose the small-set rule on 2026-11-30, and the lead applied it to the 19
+    number-only reuses in that report (all meet it; exit 14's numbers are the weakest case).
+- **X17:** made as decided 2026-11-30 (HELD-READS.md).
+
+## 2026-12-01: One agent per unit, merged by pull request (Cory, in chat)
+
+- Asked whether to flatten each unit into one file, Cory chose not to, and chose one agent per unit instead: claim
+  the unit with a `unit/<course>-uNN` branch, commit there, merge by pull request. Edited in place: AGENTS.md ("Who
+  commits"), later.csv L179 (the three scripts that still push to main). Answers keep living in items.csv and the
+  copies stay for now (single source of answers on hold).
+
+## 2026-12-01
+
+- **Scored material days (Codex, L174):** data/plans/README.md allows `yes` followed by day numbers because some materials are used on several days but scored on only some of them.
+
+## 2026-12-01: Read stamps on, and a color for each workflow step (Lemay, in chat)
+
+- Green had meant "marked done", not "read on this exact text". Lemay turned on stamp.STRICT (later.csv L182): a unit
+  plan, frame, scope and sequence, progression grade or day is green only while a passing read is stamped against the
+  files it read. 2,072 cells left green at the switch. Lemay also asked for enough colors that each cell shows its
+  step: to do, being written, written and waiting for a read, read failed, changed since its read passed, read passed,
+  and on file from before the plan (desk/desk.html legend, plan_flow.py docstring). "Live" is not a cell color yet:
+  no course is live, and the grade close and course finish nodes already carry it. A progression grade's stamp hashes
+  only that grade's rows. The un-green cells became 956 Codex read lines (`stamp.py queue`), science K to 3 first.

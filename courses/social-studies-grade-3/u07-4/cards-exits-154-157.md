@@ -31,4 +31,4 @@ Ask: Display Card. Does finishing the display show visitors learned from it?
 
 A child writes: "I think workers made our community because they are important."
 
-Ask: Claim Card. Rewrite the claim with a detail from one of our sources.
+Ask: Claim Card. Rewrite the claim with a detail from one of our sources, and name the source.

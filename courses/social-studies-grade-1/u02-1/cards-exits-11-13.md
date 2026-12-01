@@ -19,7 +19,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** The past, present and future strip with its three parts left empty. Two squares under it, one headed "yesterday" and one headed "tomorrow", and one small picture to place, of two children clapping. Under it: "The class will clap." Read aloud.
 
-**Mark:** Circle where the clapping picture goes, tomorrow's square or yesterday's square. **Spoken:** "A class sang, listens and will clap. Tell the three in order, using yesterday, today and tomorrow."
+**Mark:** Circle where the clapping picture goes, tomorrow's square or yesterday's square. **Spoken:** "Here are the clues: sing yesterday, listen today, clap tomorrow. Start with yesterday. Tell the class's story in three sentences, using yesterday, today and tomorrow."
 
 ## Day 13 exit card: a pretend class and a year
 

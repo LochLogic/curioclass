@@ -29,7 +29,7 @@ Picture: a leader holding a task list stands inside a ring of seated club member
 
 ## The four item sheets
 
-1. **Item 1 sheet.** The puppet-club picture, with a circle for each person. Mark: circle the puppet leader among the members. Draw one thing the leader does for the group. Spoken or dictated: "What does the puppet leader do for the group?" Also asked: "What is the bus monitor's job on the school safety team?"
+1. **Item 1 sheet.** The puppet-club picture, with a circle for each person. Mark: circle the puppet leader among the members. Draw one thing the leader does for the group. Spoken or dictated: "What does the puppet leader do for the group?" Also asked: "Tell one job the bus monitor does on the school safety team."
 2. **Item 2 sheet.** The three-box frame, blank, with the three pictures along the top. Write or dictate a claim, a reason that is an action from the cases, and a closing. Directions: "What makes a good leader?"
 3. **Item 3 sheet.** The three Addams pictures out of order. Mark: put the pictures in order. Tell or dictate what the group did first and what followed, and say a fact from the summary.
 4. **Item 4 sheet.** A blank space for a drawn question, and the pair question cards on a strip. Pairs exchange explanations and questions.

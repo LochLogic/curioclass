@@ -1,6 +1,6 @@
 item_id,shown,compute,value,error,note
 s01-R1,It is a square.,,,,"names the shape, not what it stands for; a place to model what a symbol stands for"
-s01-R2,Over there.,,,,points without a direction word; a place to model north
+s01-R2,Points from the tent toward the bottom of the page.,,,,points away from the pond; a place to model north
 s01-R3,"The drawing, because it has a castle and a rainbow.",,,N,"chooses by looks, not by the job"
 s01-R4,The river is circled.,,,,"land and water swapped; an access look, no score"
 s01-R5,The hill is boxed.,,,,"land and water swapped; an access look, no score"
@@ -21,7 +21,7 @@ s01-X4,6 blocks.,,,C,counts the lengths and ignores the label
 s01-X4,9 blocks.,,,C,adds one length of three to six
 s01-X4b,It tells how many marks there are.,,,C,counts marks without reading the label
 s01-X5,The bare hill is circled.,,,D,circles a place where nothing has been done
-s01-X5,The open water is circled.,,,D,circles a feature people did nothing to
+s01-X5,The open water is circled.,,,D,the open water alone shows no built feature; the boat ramp does
 s01-X5,The rock is circled.,,,D,circles a feature people did nothing to
 s01-X5b,There is water.,,,D,names a feature and no action
 s01-X5c,The title is pointed to.,,,A,gives the title the key's job
@@ -201,7 +201,7 @@ s02-P29-4,I choose it because it is the best.,,,I,"gives a liking, not a picture
 s02-P29-5,A book.,,,I,names no card
 s03-X30,The pink sunset is circled.,,,B,a view taken for a reason
 s03-X30b,It is a field.,,,P,names the thing and not what it did
-s03-X31,The cap with ear flaps is circled.,,,A,adapting taken for changing the land
+s03-X31,The bridge is circled.,,,A,changing the land taken for adapting
 s03-X31b,It only adapted.,,,A,only one of the two
 s03-X32,The oats field is circled.,,,C,a farm taken to need nothing from elsewhere
 s03-X32b,"None of it, it is all from near.",,,C,all of it taken to come from near
@@ -229,7 +229,7 @@ s03-X41,The smoker is circled.,,,J,a tool taken for the learning
 s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
-s03-X43,Adapt is circled.,,,A,changing the land taken for adapting
+s03-X43,"I think they should adapt because I like walking.",,,A,a reason not from the card
 s03-X43b,Change is circled.,,,A,adapting taken for changing the land
 s03-X43c,Change is circled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
@@ -467,7 +467,7 @@ s05-X65b,The same as Anna.,,,L,two different hopes taken for one feeling
 s05-X66,Lin's wish is circled.,,,N,being held taken for part of choosing
 s05-X66b,Lin chose to be held.,,,N,being held taken for part of choosing
 s05-X66b,Lin came by ship and she came by plane.,,,E,travel in place of hopes
-s05-X67,Paragraph 2 is circled.,,,L,two tellers taken for one
+s05-X67,Crowded ships is circled.,,,L,two tellers taken for one
 s05-X67b,She expected the city to be beautiful and clean.,,,L,the other teller statement
 s05-X67b,She came by plane.,,,E,travel in place of what she said
 s05-X67c,"Ships then, planes now.",,,E,travel in place of hopes
@@ -496,11 +496,11 @@ s05-E9,Seeing new sights is pointed to.,,,K,chosen with no line of the account
 s05-E10,I think so.,,,K,no line of the account named
 s05-E11,The card does not say.,,,K,the maker not read off the card
 s05-E12,"Father met them, so they sailed.",,,B,the chain runs backward
-s05-E13,The visitor card is pointed to.,,,P,a visitor counted as an immigrant
-s05-E13,The born-here card is pointed to.,,,P,a person born here counted as an immigrant
-s05-E14,The born-here card is pointed to.,,,P,a person born here counted as an immigrant
-s05-E14,The visitor card is pointed to.,,,P,a visitor counted as an immigrant
-s05-E15,The Antin card is pointed to.,,,D,an arrival from abroad taken for a nation that was here first
+s05-E13,The Ned card is pointed to.,,,P,a visitor counted as an immigrant
+s05-E13,The Cleo card is pointed to.,,,P,a person born here counted as an immigrant
+s05-E14,The Cleo card is pointed to.,,,P,a person born here counted as an immigrant
+s05-E14,The Ned card is pointed to.,,,P,a visitor counted as an immigrant
+s05-E15,The Mary Antin card is pointed to.,,,D,an arrival from abroad taken for a nation that was here first
 s05-E16,The Tao card is pointed to.,,,J,a chosen arrival taken for a forced one
 s05-E17,Everyone freely came.,,,J,forced arrival and prior nations erased
 s05-E18,She came by ship.,,,E,travel in place of what she wanted
@@ -645,8 +645,8 @@ s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything c
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
 s06-X78c,Nothing changed in Eddyford.,,,F,only the newcomers taken to change
-s06-X79,The token is on the Orsas saying the street's words.,,,F,a change in the newcomers taken for something kept
-s06-X79,The token is on the neighbors singing the new song.,,,F,a change in the place taken for something kept
+s06-X79,"When the Orsas moved, nothing changed, because they kept their songs.",,,F,a change in the newcomers taken for something kept
+s06-X79,"When the Orsas moved, the street stayed the same.",,,F,a change in the place taken for something kept
 s06-X79b,I think everything changed because I like it.,,,H,a claim with no named evidence
 s06-X79b,The Orsa card shows the Orsas were sad.,,,H,a claim the card does not support
 s06-X81,The token is on the neighbors' words.,,,F,the direction of a change mixed up: what the writer learned taken for what was brought

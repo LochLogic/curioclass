@@ -5,7 +5,7 @@ unit: 3.2
 version: draft, not yet taught
 credit: ours
 ---
-# My explanation of Recovery Card 2
+# My explanation
 
 Name ______________________
 

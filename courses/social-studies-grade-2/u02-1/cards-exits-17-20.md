@@ -19,7 +19,7 @@ Each card is marked by every child (circle, box, write), then the spoken asks ar
 
 **Picture:** A crop of the Americas and the edge of Africa, with no features drawn. Three small marked positions: a dot in the west of South America, a dot in the east of South America, and a dot on the edge of Africa. A north arrow top left.
 
-**Mark:** Circle where the Andes are. **Spoken (the six, on a globe turned a new way):** "Show me the Amazon." "Is the Amazon in the north or the south of South America?" "Show me the Rocky Mountains." "Show me the Great Lakes."
+**Mark:** Circle where the Andes are. **Spoken (the six, on a globe turned a new way):** "Show me the Amazon River." "Is the Amazon River in the north or the south of South America?" "Show me the Rocky Mountains." "Show me the Great Lakes."
 
 ## Day 19 exit card: a coastal crop of Australia
 
@@ -31,4 +31,4 @@ Each card is marked by every child (circle, box, write), then the spoken asks ar
 
 **Picture:** The world with the Indian Ocean in the middle. Six shapes numbered: 1 the large water on the right, 2 the thin water on the left edge, 3 the water left of Africa, 4 the water in the middle, 5 the water across the top, 6 the water across the bottom. A north arrow in the top left. A word bank of six words: Pacific, Atlantic, Indian, Arctic, Southern, Great Lakes.
 
-**Mark:** Write the number of each ocean beside its name. **Spoken (the six, in supported work):** "Tell me one way oceans help living things." "Are the five oceans joined or apart?" "Does the ocean or all the other water on Earth together hold more?" "A ship sails from one land to a harbor in another land. What is it carrying?"
+**Mark:** Write each ocean shape's number beside its ocean's name. A name may get more than one number. **Spoken (the six, in supported work):** "Tell me one way oceans help living things." "Are the five oceans joined or apart?" "Does the ocean or all the other water on Earth together hold more?" "A ship sails from one land to a harbor in another land. What is it carrying?"

@@ -1,4 +1,4 @@
-r"""One Codex lane per subject: the course-run queue (docs/COURSE-RUN.md stages 5 and 6), job by job, on main.
+r"""One Codex lane per subject: the course-run queue (docs/COURSE-RUN.md stages 5 and 6), job by job, pushed to lane/<subject>.
 
     python -X utf8 scripts/codex_lane.py run <subject>          run the lane until it ends, waits for the lead, or STOP
     python -X utf8 scripts/codex_lane.py status [<subject>]     done, next and any wait, per lane
@@ -17,8 +17,13 @@ merges ELA text rows, runs each GATE line's ledger gate before its day job, re-r
 every job and hands the new failing lines back to the same Codex session once, then commits and pushes only that job's
 files (the course's docs/courses/<course>/ and data/plans/<course>/ paths, its docs/reviews/ reports, and the shared
 defects and ELA text tables), under one lock shared with every lane and the lead (lead-commit). A job never runs git.
+Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first merges origin/main in, then goes to the
+branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
+green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
 
-Key reads: a unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
+Key reads: before each KEY session, the lane runs scripts/keyread.py draw outside the reader's sandbox, with the
+unit's directions file if present. A failed draw waits for the lead, then tries again before starting the reader.
+A unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
 waits for that pass right after each key job, whatever the job said, and at a KEY CHECK line for every unit it names.
 Meanwhile the lead checks the report and starts the fix job and a different new reader (briefs/key-fix.md and
 key-read.md). Neither `done` nor deleting WAITING ends this wait: only the recorded pass does, or STOP. If the lead runs a unit's key read
@@ -77,6 +82,34 @@ GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'T
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
+# Models per job kind, the plan of 2026-11-26 (section_run.MODELS): making jobs write with gpt-6.2-sol at high, reading
+# and checking jobs use gpt-6.2-astra at xhigh. Before 2026-12-01 the lane set no model and Codex used its default.
+WRITE_MODEL, CHECK_MODEL = ('gpt-6.2-sol', 'high'), ('gpt-6.2-astra', 'xhigh')
+OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
+
+
+def model_opts(kind):
+    model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
+    return ('-c', 'model="%s"' % model, '-c', 'model_reasoning_effort="%s"' % effort)
+
+
+def rooted(text, root=None):
+    """Point every S:\\CurioClass path in a prompt at this checkout's own root, so a lane in another clone (for
+    example S:\\CurioClass-write-math) never writes into the main folder. Kit templates, saved job files and resume
+    texts all pass through here before they reach a model (later.csv L193)."""
+    root = root or ROOT
+    win, posix = str(root).replace('/', '\\'), root.as_posix()
+    drive = posix[:2]
+    bash = ('/' + drive[0].lower() + posix[2:]) if drive[1:] == ':' else posix
+
+    def sub(m):
+        if m.group(0).startswith('/'):
+            return bash
+        sep = m.group(1)
+        return posix if sep == '/' else win.replace('\\', sep)
+    return OLD_ROOT.sub(sub, text)
+
+
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 REVISE = """
@@ -166,6 +199,31 @@ class Lane:
                            encoding='utf-8', errors='replace', timeout=timeout)
         return r.returncode, (r.stdout or '') + (r.stderr or '')
 
+    def draw_key_pictures(self, course, unit, key):
+        tag = 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit
+        directions = Path('_scratch') / 'keyread' / ('directions-%s-%s.md' % (course, tag))
+        attempt = 1
+        wait_key = key + ':draw'
+        while not self.stopped():
+            args = ['scripts/keyread.py', 'draw', course, unit]
+            if (ROOT / directions).is_file():
+                args.extend(['--directions', directions.as_posix()])
+            try:
+                code, out = self.py(*args)
+            except (OSError, subprocess.TimeoutExpired) as e:
+                code, out = 1, str(e)
+            if not code:
+                return not self.stopped()
+            done = self.done()
+            # A lead's done mark clears one failure. Another failure needs a fresh wait.
+            while wait_key in done:
+                attempt += 1
+                wait_key = '%s:draw-%d' % (key, attempt)
+            if not self.wait_for_lead(wait_key, 'keyread.py draw failed for %s unit %s (exit %d)\n%s'
+                                      % (course, unit, code, out.strip()[-2000:])):
+                return False
+        return False
+
     def gate(self, course):
         code, out = self.py('scripts/gate.py', '--course', course)
         m = re.search(r'(\d+) failing finding', out)
@@ -225,7 +283,7 @@ class Lane:
             if code:
                 self.log('commit failed: %s' % out.strip()[:300])
                 return ''
-            push(self.log)
+            push(self.log, 'lane/' + self.subj)
             return git('rev-parse', '--short', 'HEAD')[1].strip()
 
     # ------------------------------------------------------------ one Codex job
@@ -245,7 +303,7 @@ class Lane:
                 p = subprocess.Popen([codex_exe(), *args, '--json', '-o', str(last), '-'], cwd=ROOT,
                                      stdin=subprocess.PIPE, stdout=out, stderr=subprocess.STDOUT, text=True,
                                      encoding='utf-8', creationflags=getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0))
-                p.stdin.write(text)
+                p.stdin.write(rooted(text))
                 p.stdin.close()
                 seen, grew, stalled = 0, time.time(), False
                 while p.poll() is None:
@@ -386,6 +444,13 @@ class Lane:
                     if not self.wait_for_lead(key, why):
                         return
                     continue
+                told = False
+                while claimed(course, step_units(step)) and not self.stopped():
+                    if not told:
+                        self.log('%s: unit(s) %s claimed by a unit/ branch (one agent per unit); waiting for its merge'
+                                 % (key, claimed(course, step_units(step))))
+                        told = True
+                    time.sleep(POLL)
                 if kind not in CODEX_KINDS:
                     self.log('unknown job kind %s at %s; waiting' % (kind, key))
                     if not self.wait_for_lead(key, 'unknown job kind %s' % kind):
@@ -430,9 +495,11 @@ class Lane:
                     if self.stopped():
                         self.log('STOP seen before %s ran again; lane ends' % key)
                         return
+                    if kind == 'KEY' and not self.draw_key_pictures(course, step['detail'][1:], key):
+                        return
                     t0 = time.time()
                     self.log('start %s %s %s %s' % (course, step['num'], kind, step['detail']))
-                    job = self.codex(step, text)
+                    job = self.codex(step, text, model_opts(kind))
                     if job['limit']:
                         self.pause_until = time.time() + LIMIT_PAUSE
                         self.usage_row(step, 'limit', t0, job, '')
@@ -575,10 +642,41 @@ class gitlock:
             pass
 
 
-def push(log):
-    code, out = git('push', '-q', 'origin', 'HEAD:main')
+def push(log, branch):
+    """Push the work to its own branch, never to main (AGENTS.md "Who commits", later.csv L179): a lane pushes
+    lane/<subject>, the lead's lead-commit pushes lead/lane-commits. Main's latest is merged in first, so the branch's
+    pull request merges cleanly; the lead merges it once its gate check is green."""
+    code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
+    if code:
+        git('merge', '--abort')
+        log('pull of main held (a conflict; the lead merges by hand): %s' % out.strip()[:200])
+    code, out = git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch)
     if code:
         log('push held (the commit stays local; the next push carries it): %s' % out.strip()[:200])
+
+
+def step_units(step):
+    """The unit numbers a queue step works on: -uN or units-A-B in its job file, a day job's N.x, a key job's UN."""
+    f, d = step.get('file', ''), step.get('detail', '')
+    m = re.search(r'units-(\d+)-(\d+)', f)
+    if m:
+        return list(range(int(m.group(1)), int(m.group(2)) + 1))
+    m = re.search(r'-u(\d+)[a-z]?\.txt$', f)
+    if m:
+        return [int(m.group(1))]
+    if step.get('kind') == 'DAY' and re.match(r'\d+\.', d):
+        return [int(d.split('.')[0])]
+    if step.get('kind') == 'KEY' and re.fullmatch(r'U\d+', d):
+        return [int(d[1:])]
+    return []
+
+
+def claimed(course, units):
+    """The units of a course that another agent has claimed: a unit/<course>-uNN branch on origin (AGENTS.md)."""
+    if not units:
+        return []
+    code, out = git('ls-remote', '--heads', 'origin', *['unit/%s-u%02d' % (course, u) for u in units])
+    return sorted({int(m) for m in re.findall(r'-u(\d+)\s*$', out, re.M)}) if code == 0 else []
 
 
 def codex_exe():
@@ -661,7 +759,7 @@ def lead_commit(msg, paths):
         code, out = git('commit', '-q', '-m', msg + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>', '--', *paths)
         print(out.strip() or 'committed')
         if code == 0:
-            push(print)
+            push(print, 'lead/lane-commits')
             print(git('log', '--oneline', '-1')[1].strip())
         return code
 

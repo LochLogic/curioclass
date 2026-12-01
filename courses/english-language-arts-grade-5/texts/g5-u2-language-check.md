@@ -13,11 +13,13 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Notebook at the Shelter
 
 *Invented for practice.*
 
 Oh, I closed the notebook because rain struck the page. Beneath the roof, we checked the words. The guide waited. The guide watched the path. I held the notebook in both hands while we walked slowly beneath the dripping leaves toward the shelter.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

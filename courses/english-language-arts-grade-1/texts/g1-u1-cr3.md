@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Pat's Map
+<!-- reading-text:end -->
 
 - title: Pat's Map
 - text_id: g1-u1-cr3
@@ -13,6 +15,7 @@
 - patterns: short i (it, in, his, pit, sit, dish, fish, with); sh (dish, fish, dash); short a review; th in that, this, path, with
 - note: Cycle 3: short i, ch, sh, with a review. Mapped on day 16: look, like, and (new), in, his, at (review); with decoded. No clusters, -ng, -nk or plural -s. The text has no ch word.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Look at this map.
@@ -44,6 +47,7 @@
 
 10. Pat has the map.
    Picture: Pat, smiling, holds the map up.
+<!-- reading-text:end -->
 
 ## Words checked
 

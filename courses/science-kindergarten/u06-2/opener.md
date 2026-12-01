@@ -18,7 +18,7 @@ Each day is 30 minutes. On days 60 and 61 one front table sees one group at a ti
 ## The ideas, at an adult's level
 
 - **A smaller count is a result, not proof.** Rain, who was away and clean-up by others can change a count. Say "we cannot tell yet."
-- **A count that did not fall is a result too.** "Did not work, change one thing."
+- **A count that did not fall is a result too.** "We cannot tell yet what our action changed": wind, visitors or rain can add litter too, so note them and count again before changing the action.
 - **The class model holds all four parts;** one child may speak to one or more.
 - **A solution changes what people do.** A pretty border does not; a different way for feet to go does.
 - **Moving the same harm is not a solution.** A path across another part of the same plants still bends plants.
@@ -31,11 +31,11 @@ Each day is 30 minutes. On days 60 and 61 one front table sees one group at a ti
 
 ## Scoring
 
-Work made on day 60 is scored in teacher planning on day 61, after the feedback and revision. Work made on day 61 is scored on the next school day. A child who is not heard in a part is marked "not yet seen", not wrong. Marks use the one scale: shown, shown with help, not yet seen.
+Work made on day 60 is scored in teacher planning on day 61, after the feedback and revision. Work made on day 61 is scored on the next school day. A child who is not heard in a part has a blank cell, not a wrong mark. Marks use the one scale: shown, shown with help, not yet seen.
 
 ## Safety
 
-Day 59 repeats day 55's pick-up with its controls: inspect the route, gloves and grabbers the day before; teacher alone bags; wash hands after. Days 60 and 61 are paper only.
+Day 59 repeats day 55's pick-up with its controls: inspect the route, gloves and grabbers the day before; a second adult holds the bag; wash hands after. Days 60 and 61 are paper only.
 
 ## Supplies
 

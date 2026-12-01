@@ -21,7 +21,7 @@ Read the whole packet aloud once, neutrally, and no more. One copy of each card 
 
 ## Card 3: Connections Map
 
-**Picture:** A map with two places. Cedar Inlet on the coast with a boat. A farming community inland with sheep, joined by a long arrow. Labels: boats, boat repair, wool blankets, animal health advice. A telephone drawn along the arrow.
+**Picture:** A map with two places. Cedar Inlet on the coast with a boat. A farming community inland with sheep, joined by a long arrow. Labels: boats and boat repair beside Cedar Inlet; wool blankets, shown with a weaver at a loom, and animal health advice, shown with an animal doctor, beside the farming community. A telephone drawn along the arrow.
 **Caption, read aloud:** Cedar Inlet is on the coast. A farming community is inland. A telephone is drawn along the long arrow.
 
 ## Card 4: Community B

@@ -13,7 +13,7 @@ Day 18 fresh story for items 4 and 5. Withheld from teaching and from exits: nev
 Picture: Teacher Lena, a woman with a short gray bob, points to a spot by a window. A child stands beside her.
 
 **Scene 2 (page 2).** Caption: "Rae sees Bo standing alone. Rae says, 'Do you want to be in the show?'"
-Picture: Rae, a girl with long curls, reaches a hand toward Bo, a girl with a headband, who stands off to the side near the shelves with arms at his sides.
+Picture: Rae, a girl with long curls, reaches a hand toward Bo, a girl with a headband, who stands off to the side near the shelves with arms at her sides.
 
 **Scene 3 (page 3).** Caption: "The turn line moves up one place each show. Today Pat steps to the front again. Mo says, 'Pat was first yesterday. Sam should go first today.'"
 Picture: a row of five children by the stage, Pat at the front. Name cards on the wall show the turn order, with Sam's card next. Mo, a boy with a wide smile, steps out and gestures toward Sam; the line begins to turn.
@@ -33,4 +33,6 @@ Picture: children on the rug, hands raised. The puppets lie on the table. The ba
 **Scene 7 (page 8).** Caption: "Now Kim puts the puppets back in the basket."
 Picture: Kim lifting a paper-bag puppet into the basket; other puppets already inside; the table nearly bare.
 
-**Answer map for after class.** Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim).
+## Answer key for after class (teacher only)
+
+Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim).

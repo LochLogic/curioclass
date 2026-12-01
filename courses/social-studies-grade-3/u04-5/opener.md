@@ -15,7 +15,7 @@ Four days of 40 minutes. Day 86 closes the unit question: each child chooses one
 
 - **A claim needs a detail from each source.** "The cards prove my answer" is not a claim with evidence. A claim names what a record shows. Two lines from one card are one source, not two.
 - **Another emphasis can be supported too.** Knowledge, settlement and governing are three honest ways to answer the unit question.
-- **The packet records are new.** They are A (a made-up regional map record), B (a Narragansett Indian Tribe record), C (a made-up county sugar camp record) and D (a treaty and the tribe's later history). Nothing in them is taught or reviewed before day 88.
+- **The packet records are new.** They are A (a made-up regional map record), B (a Narragansett Indian Tribe record), C (a made-up county sugar camp record) and D (a treaty and the tribe's history page). Nothing in them is taught or reviewed before day 88.
 - **The treaty passage is a quotation of an 1854 government paper.** It is read aloud once. Its kind (primary) comes from how it was made, not from its age.
 - **Day 89 follows the letters.** Each child hears one diagnosed letter from the register and does one fresh item.
 

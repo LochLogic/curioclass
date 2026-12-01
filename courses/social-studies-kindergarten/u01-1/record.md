@@ -18,4 +18,5 @@ drawing, with a puppet or a partner if that helps. The End columns are the unit 
 each look-for: 2 when the child does it independently, 1 when it needs a content prompt, 0 when the part was heard
 and not shown even with prompts, and blank when not yet observed. Never write 0 for a part that was not heard. Put
 the date in the cell for any attempt after day 9, since day 10 repeats a part. A child may pass; leave the cell blank
-and try again another day.
+and try again another day. End column 2 (class rules) is different: from your days 7 to 9 notes, write Y or N with the
+charter rule and date, never a 2, 1 or 0.

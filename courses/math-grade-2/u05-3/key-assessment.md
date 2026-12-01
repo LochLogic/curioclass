@@ -65,7 +65,7 @@ Writes > because nine tens exceed zero tens. Error E. The response shows the nam
 
 Mark the hundreds on both sides. Mark the first differing place or all tied places. Record marks before discussion.
 
-Writes > because nine tens exceed zero tens. Error E. The response shows the named error. Assign a letter only with the stated evidence. Names 491 smaller, then writes >. Error F. Correct amount judgment with a reversed sign.
+Marks the tens as deciding. Error E. Looks past the unequal hundreds.
 
 ### s05-O-b
 
@@ -77,7 +77,7 @@ Names 641 larger but writes <. Error F. The response shows the named error. Assi
 
 Mark the tens on both sides. Mark the first differing place or all tied places. Record marks before discussion.
 
-Names 641 larger but writes <. Error F. The response shows the named error. Assign a letter only with the stated evidence.
+Marks the ones as deciding. Looks past the first differing place.
 
 ### s05-O-c
 
@@ -89,19 +89,19 @@ Names 739 larger but writes >. Error F. The response shows the named error. Assi
 
 Mark the ones on both sides. Mark the first differing place or all tied places. Record marks before discussion.
 
-Names 739 larger but writes >. Error F. The response shows the named error. Assign a letter only with the stated evidence.
+Marks the hundreds as deciding. Marks a tied place as the one that decides.
 
 ### s05-O-d
 
 =. Score the sign independently of the deciding-place mark.
 
-Labels the hundreds digit as five ones when explaining the comparison. Error B. Reads face value in the hundreds place.
+Writes > in the sign box. Misses that every place ties.
 
 ### s05-O-d-place
 
 Mark all matching places. Mark the first differing place or all tied places. Record marks before discussion.
 
-Labels the hundreds digit as five ones when explaining the comparison. Error B. Reads face value in the hundreds place.
+Marks only the hundreds as matching. Stops before checking every place.
 
 ### s05-O-first
 
@@ -177,7 +177,7 @@ Pins it at 570. Error M. Counts 400 as the first space.
 
 ### s05-H
 
-Ten tens make one hundred; enclose both shelves together. Look for one group spanning both shelves and a unit explanation in marks, labels or dictation.
+Ten tens make one hundred: 4 strips and 6 strips are ten strips of ten. Score the unit explanation only, in marks, labels or dictation: ten tens make one hundred.
 
 Calls the whole group ten ones. Error A. Counts strips without their unit.
 
@@ -231,15 +231,15 @@ Ninety-four Error C. Drops the empty tens place.
 
 ### s05-N-end-name
 
-One thousand. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+One thousand. If the child misread the end tag, score the name against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the name as the true name of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
 
-One hundred Error B. Calls the thousand one hundred.
+One hundred thousand. Error B. Says a place word for each zero instead of reading the number.
 
 ### s05-N-end-sum
 
-1000; accept 1000 + 0 + 0 + 0. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+1000; accept 1000 + 0 + 0 + 0 or any true sum of place values equal to 1000, such as 900 + 100. If the child misread the end tag, score the sum against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the sum as a true place-value sum of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
 
-1 + 0 + 0 + 0 Error D. Uses face values as addends.
+1 + 0 + 0 + 0. Error D. Uses face values as addends.
 
 ### s05-N-sum-numeral
 

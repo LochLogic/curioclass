@@ -9,11 +9,11 @@ credit: ours
 
 Use the first papers for D, L and S. Rows beginning F and the extra D or L evidence have no new task. On the optional estimate rechecks reserve the adult-verified physical objects and hide the readings. Read only short answers during Marking after collecting first evidence. Keep the teacher judgments private. Date final feedback on day 58.
 
-**s03-D.** 12 + □ = 29 or 29 − 12 = □, with □ = 17 cm. The tracks measure 29 cm and 12 cm. Measure both tracks, mark the labeled excess and place the square in an equivalent missing-length equation. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 29 cm difference and error C for 30 cm and 13 cm.
+**s03-D.** The two readings: the long track 29 cm and the other track 12 cm, each measured from zero. The difference is scored in s03-D-length and s03-F-D, the colored extra part in s03-D-story. Judge only the two readings in the Long track reading and Other track reading boxes, each measured from zero, in centimeters. Record the support given. Accept a clear drawing or a scribed label.
 
 **s03-SD.** 81 − 69 = □ or 69 + □ = 81, with □ = 12 cm. Identify the extra span relative to the shorter cable, and use an equivalent equation showing the unknown difference. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 81 cm.
 
-**s03-L.** 37 + 26 = □, with □ = 63 cm. Show the joined total across both nonoverlapping parts and use an equivalent equation with the unknown naming the whole. Record the support given. Accept a clear drawing or a scribed label. Watch for error G for 11 cm.
+**s03-L.** 37 + 26 = □: an addition equation with the unknown at the whole. The drawing is scored in s03-L-story and the total in s03-F-L. Judge only the L equation: an addition with the unknown naming the whole. Do not score the number here. Record the support given. Accept a clear drawing or a scribed label.
 
 **s03-S1.** 16 + 25 = □; 41 cm Use the paper picture to show the story position of the unknown. An equivalent equation with the same relation counts. Keep calculation and story evidence separate. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 31 cm.
 
@@ -49,15 +49,15 @@ Use the first papers for D, L and S. Rows beginning F and the extra D or L evide
 
 **s03-E2-in.** About 12 in, using two spans of a checked 6 inch reference. Optional fresh-object recheck for an affected unit only. Keep both forecasts. The adult verifies the unseen setup at 14 in. The child marks a checked benchmark before any measuring. Accept defensible estimates. Record the support given. Accept a clear drawing or a scribed label. Watch for error I for Uses a centimeter for one inch.
 
-**s03-D-length.** 29 − 12 = □ or 12 + □ = 29, with □ = 17 cm. Judge the same D product for a same-unit comparison equation and drawing. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 29 cm.
+**s03-D-length.** 29 − 12 = □ or 12 + □ = 29: the equation puts the unknown at the difference. Accuracy is scored in s03-F-D, and error H in s03-D-story. Judge only that the D equation puts the unknown at the difference between the two lengths, in the same unit. Do not score the number here. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-L-story.** 37 + 26 = □, with □ = 63 cm. Judge the same L product for a put-together total. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error G for 11 cm.
+**s03-L-story.** The drawing shows both parts end to end with the unknown at the whole. The equation is scored in s03-L and the total in s03-F-L. Judge only the L drawing: both parts placed end to end, with the unknown marked at the whole. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-D-story.** 29 − 12 = □ or 12 + □ = 29, with □ = 17 cm. Judge the same D product for a difference in the longer wording. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 29 cm.
+**s03-D-story.** The child marks just the extra length of the longer track. The number is scored in s03-F-D; error H is scored here. Judge only that the child colors just the extra length of the longer track, not the whole longer track. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-F-D.** 17 cm. Read the calculation already shown in D. Score accuracy and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
+**s03-F-D.** 17 cm from readings of 29 cm and 12 cm. Read the calculation in the My work box on the D page. Judge accuracy against the child's own two track readings, and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-F-L.** 63 cm. Read the calculation already shown in L. Look for a strategy that retains the composed ten. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 53 cm.
+**s03-F-L.** 63 cm. Read the calculation in the My work box on the L page. Look for a strategy that retains the composed ten. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 53 cm.
 
 **s03-F-S4.** 37 cm. Read the calculation already shown in S4. Look for a taught subtraction strategy, with no speed condition. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 

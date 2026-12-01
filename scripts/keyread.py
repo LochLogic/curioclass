@@ -2,6 +2,8 @@
 
 A report file is not a pass. A unit counts as read only when this script says so:
 
+    python -X utf8 scripts/keyread.py draw <course> <unit> [--directions <file>]
+                                                             the lead or runner, outside the sandbox, before the read
     python -X utf8 scripts/keyread.py pack <course> <unit> [--ids a,b | --changed] [--directions <file>]
                                                              start a read: a packet with no answers. The file holds
                                                              what the teacher says, reads or sets out, and no answers
@@ -16,8 +18,18 @@ A report file is not a pass. A unit counts as read only when this script says so
                                                              the lead only: close one --open point that another job
                                                              or decision has settled; the report says how
     python -X utf8 scripts/keyread.py status [<course>]          every unit's state and why
+    python -X utf8 scripts/keyread.py accept <course> <unit> --ids a,b --report <docs/reviews/...md> --reader "who"
+                                             [--pages p1,p2:id1+id2] [--open "..."]
+                                                             the owner only: count a blind read done outside this
+                                                             tool (owner's call, DESK-ANSWERS 2026-12-01). Marks each
+                                                             item at its present task, key and pages, as close does,
+                                                             under a run named owner-accept-...; the report says how
+                                                             the read was kept blind
     python -X utf8 scripts/keyread.py --self-test
 
+draw fills _scratch/keyread-pictures/ with PNGs named by content hash and starts no read. pack and view copy these
+pictures into the run. If a picture says "not drawn", the reader skips the browser and leaves the items that need
+that picture unsolved. view names a JPG photo only when a page already shown in the run links to it.
 pack writes _scratch/keyread/<run>/packet.md (item id, day, stem and the pictures, cards and texts the items print on)
 and an empty answers.csv (item_id, answer, method). Columns come from an allow list, never "all but the answer".
 Headers, comments, teacher sections and key lines are cut from every page, and a page that still holds an item's
@@ -54,10 +66,11 @@ import io
 import json
 import os
 import re
-import shutil
+import struct
 import subprocess
 import sys
 import tempfile
+import zlib
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -76,12 +89,26 @@ MARKS = ['item_id', 'task', 'key', 'run', 'date', 'pages']
 NOTES = ('not settled: ', 'answer seen before reveal: ', 'not solved: ')      # close writes these; only a new read clears them
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
-KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
+PHOTO = ('.jpg', '.jpeg')
+KEYHEAD = re.compile(r'^keys?\b(?! cards?\b)|\banswer[- ]?keys?\b|\b(?:exit|item|assessment|readiness|practice|check|teacher)\s+(?:and\s+\w+\s+)?answers\b|^answers?\s*$|\bwith the answer in each\b|-answer$|\bwrong-answer letters\b|\bself-check\b|\bteacher|\bscor(?:e|es|ed|ing)\b|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|\bprivate\b', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
 KNOWN = re.compile(r'text\b|reserved|reading notes|sources|origin|retired|.*teacher', re.I)   # a text file's ## headings
 TEACHER = re.compile(r'[\s>*_]*teacher[ -]only\b', re.I)                                 # a paragraph that opens like this
-KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
+KEYLINE = re.compile(r'^[\s>*|_-]*(?:(?:right|correct|expected|model|best)\s+)?(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
+# A key given mid-line after a card's ask, such as 'Say how many people saw it. Key: one, Lio.' (later.csv L189). A
+# blank to fill ('Answer: ____') stays.
+INLINEKEY = re.compile(r'(?<=[.?!)"\u201d*])\s+(?:\*\*)?(?:Keys?|Answers?|Look-?fors?)(?:\*\*)?\s*:(?:\*\*)?\s+(?![_\s.]*$).*$')
+# On these card masters the quoted ask ends before the adult's answer. Stop at the end
+# of this entry. Tables, artwork and a second labeled prompt on the line are separate material.
+KEY_SENTENCE = r'[^\n.!?|<>\[\]*]+[.!?](?=\s|$)'
+ASK_RIGHT = re.compile(r'((?:\*\*)?Ask:(?:\*\*)?[ \t]+["“][^"”\n]+["”])[ \t]+Right:[ \t]+'
+                       + KEY_SENTENCE + r'(?:[ \t]+Wrong:[ \t]+' + KEY_SENTENCE
+                       + r'|\n\n[^\n.!?|<>\[\]*]{1,200}\bis error [A-Z]{1,3}\.)')
+SCORE_SENTENCE = re.compile(r'(?<=["”]) (?:Score [\w ,\-]+ separately, as present or not present'
+                            r'|Accept either (?:position|choice) with (?:its|a) matching reason)\.')
+STORY_GLOSS = re.compile(r'(?<=read aloud twice): the beginning \([^()\n<>\[\]]+\) and the ending \([^()\n<>\[\]]+\)$')
+STUDENT_COPY = re.compile(r'^## Student (?:page|sheet|copy)\b[^\n]*\n.*?(?=^#{1,2} |\Z)', re.I | re.M | re.S)
 
 
 def read_csv(p):
@@ -155,7 +182,7 @@ def key_hash(r):
 
 # ---------------------------------------------------------------- pages with the answers left out
 
-def blind(p):
+def page_body(p):
     """The part of a page a student sees: no header, comment, teacher section or key line."""
     t = Path(p).read_text(encoding='utf-8', errors='replace').replace('\r\n', '\n')
     t = re.sub(r'\A﻿?---\n.*?\n---\n', '', t, flags=re.S)
@@ -182,15 +209,56 @@ def blind(p):
             if not skip and KEYHEAD.search(title):
                 skip = n
         if inside and not skip and not note and not KEYLINE.match(ln):
-            out.append(ln)
+            out.append(INLINEKEY.sub('', ln))
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip() + '\n'
 
 
-def links(p):
+def card_text(text):
+    return SCORE_SENTENCE.sub('', ASK_RIGHT.sub(r'\1', text or ''))
+
+
+def teacher_record(p, head):
+    if not re.search(r'(?:^|-)(?:log|record)(?:-|$)', Path(p).stem):
+        return False
+    if Path(p).stem in ('record', 'record-continuation') and all('**%d**' % mark in head for mark in (2, 1, 0)):
+        if re.search(r'^\|[^\n]*(?:Component marks|Item marks|Dated evidence and support used) \|', head, re.M):
+            return True
+    return bool(re.search(r'^(?:Use pupil codes and keep this log restricted\.|Kept in the teacher folder\b.*Roster numbers\b|'
+                          r'A teacher sheet with one row for each pair\b|The teacher keeps one record for each group\b)', head, re.M))
+
+
+def student_copy(p, body):
+    if Path(p).parent.name == 'texts':
+        return body
+    if teacher_record(p, body[:1500]) and STUDENT_COPY.search(body):
+        body = '\n'.join(STUDENT_COPY.findall(body))
+    return card_text(body)
+
+
+def blind(p):
+    return student_copy(p, page_body(p))
+
+
+def item_fields(course, row):
+    """Keep source locations and reading directions. Omit a synopsis only with the reading available."""
+    for field in SHOWN[1:]:
+        value = (row.get(field) or '').strip()
+        if field == 'stem':
+            value = card_text(value)
+        elif field == 'text_ref' and STORY_GLOSS.search(value):
+            texts = text_paths(course, row)
+            if texts and len(texts) == len(row['text_id'].split()) and all(not refusal(p) and not no_text(p) for p in texts):
+                value = STORY_GLOSS.sub('', value)
+        if value:
+            yield field, value
+
+
+def links(p, text=None):
     """The picture files a page shows by link, in order."""
     out = []
     if Path(p).suffix == '.md':
-        for m in re.finditer(r'!\[[^\]]*\]\(<?([^)>"]+?)>?(?:\s+"[^"]*")?\)|\bsrc="([^"]+)"', blind(p)):
+        for m in re.finditer(r'!\[[^\]]*\]\(<?([^)>"]+?)>?(?:\s+"[^"]*")?\)|\bsrc="([^"]+)"',
+                             blind(p) if text is None else text):
             t = unquote(m.group(1) or m.group(2))
             f = Path(p).parent / t
             if not re.match(r'[a-z]+:', t) and f not in out:
@@ -205,8 +273,8 @@ def page_hash(p, r, every):
     flat = lambda s: ' '.join(html.unescape(s or '').split())  # noqa: E731
     if Path(p).suffix != '.md':
         return file_hash(p)
-    t, own = flat(blind(p)), flat(r['stem'])
-    for s in sorted({flat(x['stem']) for x in every if x['item_id'] != r['item_id']}, key=lambda s: (-len(s), s)):
+    t, own = flat(blind(p)), flat(card_text(r['stem']))
+    for s in sorted({flat(card_text(x['stem'])) for x in every if x['item_id'] != r['item_id']}, key=lambda s: (-len(s), s)):
         if len(s.split()) >= 4 and s not in own and own not in s:
             t = t.replace(s, '')
     return sha(flat(t), *[file_hash(f) for f in links(p)])
@@ -240,9 +308,12 @@ def refusal(p):
     if KEYNAME.search(p.stem):
         return 'its name says it is a key or a teacher page'
     if p.suffix == '.md' and parts[2] != 'texts':
-        head = p.read_text(encoding='utf-8', errors='replace')[:1500]
+        raw = p.read_text(encoding='utf-8', errors='replace')
+        head = raw[:1500]
         if re.search(r'^audience:\s*teacher', head, re.M) or re.search(r'^piece:\s*(record|opener|family)\s*$', head, re.M):
             return 'it is a teacher or family page'
+        if teacher_record(p, head) and not STUDENT_COPY.search(raw):
+            return 'it is a teacher record'
     return None
 
 
@@ -263,42 +334,176 @@ NOTEXT = ('keyread cannot tell its student text from its teacher notes (put the 
 LONG = re.compile(r'(\sd=")([^"]{400,})(")')
 
 
-def draw(svg, d):
-    """Draw one SVG as a picture file a reader can look at."""
-    pd = d / 'pictures'
-    pd.mkdir(exist_ok=True)
-    page, png = pd / (sha(svg) + '.html'), pd / (sha(svg) + '.png')
-    if not png.exists():
+def picture_cache():
+    return ROOT / '_scratch' / 'keyread-pictures'
+
+
+def png_bytes(path):
+    """Read a PNG only if its chunks and compressed image data are whole."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return b''
+    if not data.startswith(b'\x89PNG\r\n\x1a\n'):
+        return b''
+    pos, header, palette, pixels = 8, None, False, []
+    while pos + 12 <= len(data):
+        size, kind = struct.unpack_from('>I4s', data, pos)
+        end = pos + 8 + size
+        if end + 4 > len(data) or zlib.crc32(data[pos + 4:end]) != struct.unpack_from('>I', data, end)[0]:
+            return b''
+        if pos == 8:
+            if kind != b'IHDR' or size != 13:
+                return b''
+            header = struct.unpack_from('>2I5B', data, pos + 8)
+        elif kind == b'IHDR':
+            return b''
+        elif kind == b'PLTE':
+            palette = 0 < size <= 768 and size % 3 == 0 and not pixels
+        elif kind == b'IDAT':
+            pixels.append(data[pos + 8:end])
+        elif kind == b'IEND' and not size and end + 4 == len(data) and pixels:
+            width, height, depth, color, compress, filter_method, interlace = header
+            channels, depths = {0: (1, (1, 2, 4, 8, 16)), 2: (3, (8, 16)), 3: (1, (1, 2, 4, 8)),
+                                4: (2, (8, 16)), 6: (4, (8, 16))}.get(color, (0, ()))
+            if (not width or not height or depth not in depths or (color == 3 and not palette)
+                    or compress or filter_method or interlace not in (0, 1)):
+                return b''
+            passes = ([(0, 0, 8, 8), (4, 0, 8, 8), (0, 4, 4, 8), (2, 0, 4, 4), (0, 2, 2, 4),
+                       (1, 0, 2, 2), (0, 1, 1, 2)] if interlace else [(0, 0, 1, 1)])
+            rows = [(((width - x + dx - 1) // dx * channels * depth + 7) // 8 + 1, (height - y + dy - 1) // dy)
+                    for x, y, dx, dy in passes if x < width and y < height]
+            expected = sum(stride * count for stride, count in rows)
+            try:
+                stream = zlib.decompressobj()
+                raw = stream.decompress(b''.join(pixels), expected + 1)
+            except (zlib.error, OverflowError):
+                return b''
+            if not stream.eof or stream.unused_data or len(raw) != expected:
+                return b''
+            start = 0
+            for stride, count in rows:
+                stop = start + stride * count
+                if any(n > 4 for n in raw[start:stop:stride]):
+                    return b''
+                start = stop
+            return data
+        pos = end + 4
+    return b''
+
+
+def screenshot(page, png):
+    if os.path.exists(CHROME):
+        try:
+            subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
+                            '--user-data-dir=' + str(png.parent / 'profile'), '--window-size=1000,1000',
+                            '--screenshot=' + str(png), page.as_uri()], timeout=60,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        except (OSError, subprocess.TimeoutExpired):
+            pass
+
+
+def put_png(png, data):
+    """Save a whole PNG under its name. The new file is made in its own folder, so it gets that folder's permissions.
+    A file moved out of a temporary directory keeps that directory's private ones (Python 3.13 on Windows), and a
+    sandboxed reader cannot open it."""
+    temp = png.with_name('.%s-%d.tmp' % (png.stem, os.getpid()))
+    try:
+        temp.write_bytes(data)
+        temp.replace(png)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
+def render_png(svg, png, page=None):
+    """Publish the screenshot only after Chrome writes a whole PNG."""
+    with tempfile.TemporaryDirectory(dir=png.parent.parent, ignore_cleanup_errors=True) as tmp:
+        temp = Path(tmp) / png.name
+        page = page if page is not None else temp.with_suffix('.html')
         page.write_text('<!doctype html><meta charset="utf-8"><style>body{margin:8px;background:#fff}svg{width:980px'
                         '!important;height:auto!important;max-height:980px!important}</style>' + svg, encoding='utf-8')
-        if os.path.exists(CHROME):
-            try:
-                subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
-                                '--user-data-dir=' + str(pd / 'profile'), '--window-size=1000,1000',
-                                '--screenshot=' + str(png), page.as_uri()], timeout=60,
-                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            except (OSError, subprocess.TimeoutExpired):
-                pass
-        shutil.rmtree(pd / 'profile', ignore_errors=True)
-    return rel(png) if png.exists() else 'not drawn; open ' + rel(page)
+        screenshot(page, temp)
+        data = png_bytes(temp)
+    if not data:
+        return False
+    put_png(png, data)
+    return True
 
 
-def pictures(text, d, p=None):
-    """Map outlines are long: cut them from the text and draw the whole picture instead, as a student sees it.
-    A picture the page p shows by link is drawn too."""
+def draw(svg, d):
+    """Use the cached picture when it is whole, or try drawing it as before."""
+    pd = d / 'pictures'
+    pd.mkdir(exist_ok=True)
+    png = pd / (sha(svg) + '.png')
+    page = png.with_suffix('.html')
+    if not png_bytes(png):
+        cached = png_bytes(picture_cache() / png.name)
+        if cached:
+            put_png(png, cached)
+        elif not render_png(svg, png, page):
+            return 'not drawn; open ' + rel(page)
+    return rel(png)
+
+
+def view_page(p, course, every):
+    """The text view can show, or the reason or answers that keep it out."""
+    why = refusal(p)
+    if why:
+        return '', why, []
+    if p.suffix == '.md' and no_text(p):
+        return '', NOTEXT, []
+    parts = rel(p).split('/')
+    if parts[1] != course:
+        return '', 'another course', []
+    body = page_body(p) if p.suffix == '.md' else p.read_text(encoding='utf-8', errors='replace')
+    if parts[2] == 'texts':
+        return body, None, []
+    text = student_copy(p, body) if p.suffix == '.md' else body
+    # A page already withheld for printing a full answer still needs review after reveal.
+    return text, None, prints(body, every) or (prints(text, every) if text != body else [])
+
+
+def photo_refusal(p, st, every):
+    """Why a photo cannot be shown, or None. Only one linked from a page this run already showed can be."""
+    real = p.resolve()
+    parts = real.relative_to(ROOT.resolve()).parts if ROOT.resolve() in real.parents else ()
+    if not p.exists():
+        return 'no such file'
+    if len(parts) < 4 or parts[:2] != ('courses', st['course']):
+        return 'another course'
+    if KEYNAME.search(p.stem):
+        return 'its name says it is a key or a teacher page'
+    for name in sorted(set(st['pages']) | set(st['viewed'])):
+        page = ROOT / name
+        if page.suffix == '.md' and page.exists():
+            why, leak = view_page(page, st['course'], every)[1:]
+            if not why and not leak and any(f.resolve() == real for f in links(page)):
+                return None
+    return 'no page shown in this run links to this photo'
+
+
+def svg_file(text):
+    return re.sub(r'\A.*?(?=<svg\b)', '', text, flags=re.S)
+
+
+def pictures(text, render, course, every, p=None):
+    """Name the pictures in the student text and shorten long map outlines."""
     def one(m):
         svg = m.group(0)
-        if not LONG.search(svg):
-            return svg
-        return '[Picture, look at it: %s]\n%s' % (draw(svg, d), LONG.sub(r'\1(outline, see the picture)\3', svg))
+        return '[Picture, look at it: %s]\n%s' % (render(svg), LONG.sub(r'\1(outline, see the picture)\3', svg))
+    if p and p.suffix == '.svg':
+        return '%s\n[Picture, look at it: %s]' % (LONG.sub(r'\1(outline, see the picture)\3', text),
+                                                 render(svg_file(text)))
+    linked = links(p, text) if p else []
     text = re.sub(r'<svg\b.*?</svg>', one, text, flags=re.S)
-    for f in links(p) if p else []:
+    for f in linked:
         if not f.exists():
             text += '\n[Linked picture %s is missing: say so]\n' % f.name
         elif f.suffix == '.svg':
-            svg = re.sub(r'\A.*?(?=<svg\b)', '', f.read_text(encoding='utf-8', errors='replace'), flags=re.S)
-            text += '\n[Linked picture %s, look at it: %s]\n' % (f.name, draw(svg, d))
-        else:
+            svg, why, leak = view_page(f, course, every)
+            if not why and not leak:
+                text += '\n[Linked picture %s, look at it: %s]\n' % (f.name, render(svg_file(svg)))
+        elif ROOT.resolve() in f.resolve().parents:
             text += '\n[Linked picture, look at it: %s]\n' % rel(f)
     return text
 
@@ -306,14 +511,15 @@ def pictures(text, d, p=None):
 def pages(course, unit, items):
     """{path: [item ids printed on it]} for the unit's own pages."""
     out = {}
-    stems = [(r['item_id'], norm(r['stem'])) for r in items]
+    stems = [(r['item_id'], norm(r['stem']), norm(card_text(r['stem']))) for r in items]
     for f in sorted(glob.glob(str(ROOT / 'courses' / course / unit_dir(unit) / '*.md'))):
         p = Path(f)
         raw = p.read_text(encoding='utf-8', errors='replace')
         marks = set(re.findall(r'item:\s*([\w.-]+)', raw))
         body = norm(raw)
         marks |= set(CODE.findall(blind(p)))
-        ids = [i for i, s in stems if i in marks or (len(s.split()) >= 4 and s in body)]
+        ids = [i for i, original, student in stems if i in marks or
+               any(len(s.split()) >= 4 and s in body for s in (original, student))]
         if ids:
             out[p] = ids
     return out
@@ -324,14 +530,13 @@ def student_pages(course, unit, items):
     shown, withheld = {}, {}
     every = unit_items(course, unit)
     for p, on in pages(course, unit, items).items():
-        if refusal(p):
+        text, why, leak = view_page(p, course, every)
+        if why:
             continue
-        text = blind(p)
         if not set(CODE.findall(text)) & set(on) and '<!-- item' not in p.read_text(
                 encoding='utf-8', errors='replace') and not any(
-                norm(r['stem']) in norm(text) for r in items if r['item_id'] in on):
+                norm(card_text(r['stem'])) in norm(text) for r in items if r['item_id'] in on):
             continue                                   # the stem is only on the page's teacher side
-        leak = prints(text, every)
         if leak:
             withheld[rel(p)] = leak
         else:
@@ -362,6 +567,61 @@ def chosen(st):
     return [r for r in read_csv(plans(st['course']) / 'items.csv') if r['item_id'] in ids]
 
 
+def directions_text(directions, every):
+    said = Path(directions).read_text(encoding='utf-8').strip() if directions else ''
+    return said, prints(said, every) if said else []
+
+
+def draw_unit(course, unit, directions=''):
+    """Fill the picture cache with what a blind read can show."""
+    cache = picture_cache()
+    seen = set()
+    made = already = failed = 0
+
+    def cache_picture(svg):
+        nonlocal made, already, failed
+        name = sha(svg) + '.png'
+        if name not in seen:
+            seen.add(name)
+            png = cache / name
+            try:
+                if png_bytes(png):
+                    already += 1
+                elif render_png(svg, png):
+                    made += 1
+                else:
+                    failed += 1
+            except OSError:
+                failed += 1
+        return name
+
+    try:
+        unit = unit_name(unit)
+        every = unit_items(course, unit)
+        said, leak = directions_text(directions, every)
+        if leak:
+            failed += 1
+        else:
+            cache.mkdir(parents=True, exist_ok=True)
+            if said:
+                pictures(said, cache_picture, course, every, Path(directions))
+            for r in every:
+                for _, value in item_fields(course, r):
+                    pictures(value, cache_picture, course, every)
+            # The packet pages are among these. Also cover pages view can show without a printed item.
+            home = ROOT / 'courses' / course
+            paths = {p for d in home.glob(unit_dir(unit)) if d.is_dir() for p in d.rglob('*') if p.is_file()}
+            paths.update(t for r in every for t in text_paths(course, r))
+            for p in sorted(paths):
+                text, why, leak = view_page(p, course, every)
+                if not why and not leak:
+                    pictures(text, cache_picture, course, every, p)
+    except (OSError, UnicodeError):
+        failed += 1
+    print('made %d, already there %d, failed %d' % (made, already, failed))
+    return int(bool(failed))
+
+
 def pack(course, unit, ids=None, changed=False, directions=''):
     unit = unit_name(unit)
     every = unit_items(course, unit)
@@ -380,9 +640,9 @@ def pack(course, unit, ids=None, changed=False, directions=''):
     bare = sorted({rel(t) for r in items for t in text_paths(course, r) if no_text(t)})
     if bare:
         sys.exit('keyread: not packed, %s: %s' % (NOTEXT, ', '.join(bare)))
-    said = Path(directions).read_text(encoding='utf-8').strip() if directions else ''
-    if said and prints(said, every):
-        sys.exit('keyread: not packed, the directions print the answer of: ' + ', '.join(prints(said, every)))
+    said, leak = directions_text(directions, every)
+    if leak:
+        sys.exit('keyread: not packed, the directions print the answer of: ' + ', '.join(leak))
     stamp = datetime.datetime.now()
     n, tag = 1, 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit.lower()
     while True:
@@ -393,6 +653,10 @@ def pack(course, unit, ids=None, changed=False, directions=''):
             break
         except FileExistsError:
             n += 1
+
+    def render(svg):
+        return draw(svg, d)
+
     shown, withheld = student_pages(course, unit, items)
     texts = sorted({rel(t) for r in items for t in text_paths(course, r)})
     out = ['# Blind packet: %s unit %s, %d items (run %s)\n' % (course, unit, len(items), run),
@@ -403,18 +667,18 @@ def pack(course, unit, ids=None, changed=False, directions=''):
            'write that as its answer and say what is missing.\n' % run, '## Items\n']
     for r in items:
         out.append('### %s\n' % r['item_id'])
-        for k in SHOWN[1:]:
-            if (r.get(k) or '').strip():
-                out.append('- %s: %s' % (k, r[k].strip()))
+        for k, value in item_fields(course, r):
+            out.append('- %s: %s' % (k, pictures(value, render, course, every)))
         on = [p for p, i in shown.items() if r['item_id'] in i]
         if on:
             out.append('- printed on: ' + ', '.join(on))
         out.append('')
     if said:
-        out.append('## What the teacher says, reads or sets out\n\n%s\n' % said)
+        out.append('## What the teacher says, reads or sets out\n\n%s\n' %
+                   pictures(said, render, course, every, Path(directions)))
     out.append('## Pages the items print on\n')
     for p in shown:
-        out.append('### Page %s\n\n%s' % (p, pictures(blind(ROOT / p), d, ROOT / p)))
+        out.append('### Page %s\n\n%s' % (p, pictures(blind(ROOT / p), render, course, every, ROOT / p)))
     out.append('## Other pages of the unit you can ask for with `view`\n')
     for f in sorted(glob.glob(str(ROOT / 'courses' / course / unit_dir(unit) / '*'))):
         if os.path.isfile(f) and rel(f) not in shown and rel(f) not in withheld and not refusal(f):
@@ -441,15 +705,11 @@ def view(run, path, used=()):
         sys.exit('keyread: --for names items not in this run: ' + ', '.join(sorted(set(used) - set(st['items']))))
     if used and st.get('locked'):
         sys.exit('keyread: the answers are locked, so no page can be tied to an item now; use --for none')
-    why = refusal(p)
+    every = unit_items(st['course'], st['unit'])
+    photo = p.suffix.lower() in PHOTO
+    text, why, leak = ('', photo_refusal(p, st, every), []) if photo else view_page(p, st['course'], every)
     if why:
         sys.exit('keyread: not shown: ' + why)
-    if p.suffix == '.md' and no_text(p):
-        sys.exit('keyread: not shown: ' + NOTEXT)
-    text = blind(p) if p.suffix == '.md' else p.read_text(encoding='utf-8', errors='replace')
-    if rel(p).split('/')[1] != st['course']:
-        sys.exit('keyread: not shown: another course')
-    leak = [] if rel(p).split('/')[2] == 'texts' else prints(text, unit_items(st['course'], st['unit']))
     if leak:
         st['withheld'][rel(p)] = leak
         save(st)
@@ -457,16 +717,17 @@ def view(run, path, used=()):
     if rel(p) not in st['viewed']:
         st['viewed'].append(rel(p))
     if rel(p).split('/')[2] != 'texts':                # a text counts through its item's text_id
-        every = unit_items(st['course'], st['unit'])
         for r in chosen(st):
             if r['item_id'] in used:
                 h = page_hash(p, r, every)
                 if st['pages'].setdefault(rel(p), {}).setdefault(r['item_id'], h) != h:
                     sys.exit('keyread: that page changed since you first saw it; start a new run')
     save(st)
-    print(pictures(text, run_dir(run), p))
-    if p.suffix == '.svg':
-        print('[Picture, look at it: %s]' % draw(re.sub(r'\A.*?(?=<svg\b)', '', text, flags=re.S), run_dir(run)))
+    if photo:
+        print('[Picture, look at it: %s]' % rel(p))
+        return
+    d = run_dir(run)
+    print(pictures(text, lambda svg: draw(svg, d), st['course'], every, p))
 
 
 def answers(st):
@@ -580,6 +841,46 @@ def close(run, report, bad=(), still='', exposed=(), unsolved=()):
     return result
 
 
+def accept(course, unit, ids, report, reader, extra=(), still=''):
+    """The owner's override (2026-12-01): a blind read done outside pack/reveal/close counts. Marks are written as
+    close writes them, so a later change to an item, key or page still sends it back to a reader."""
+    unit, report = unit_name(unit), report.replace('\\', '/')
+    if not (ROOT / report).is_file() or not report.startswith('docs/reviews/'):
+        sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
+    if not reader.strip():
+        sys.exit('keyread: name the reader')
+    every = unit_items(course, unit)
+    now = {r['item_id']: r for r in every if r['item_id'] in set(ids)}
+    unknown = set(ids) - set(now)
+    if not ids or unknown:
+        sys.exit('keyread: not check items of this unit: ' + ', '.join(sorted(unknown) or ['(none given)']))
+    on = {p: set(v) & set(now) for p, v in student_pages(course, unit, list(now.values()))[0].items()}
+    for x in extra:                                    # page, or page:id1+id2 for the items that used it
+        p, _, used = x.replace('\\', '/').partition(':')
+        used = set(used.split('+')) if used else set(now)
+        if not (ROOT / p).is_file() or used - set(now):
+            sys.exit('keyread: no page at %s, or it names items not accepted here' % p)
+        on.setdefault(p, set()).update(used)
+    today = datetime.date.today().isoformat()
+    run = 'owner-accept-%s-u%s-%s' % (course, unit, today)
+    path = plans(course) / 'item-reads.csv'
+    with safe_write.lock(path):
+        old = {r['item_id']: r for r in read_csv(path)}
+        for i, r in now.items():
+            old[i] = dict(item_id=i, task=task_hash(course, r), key=key_hash(r), run=run, date=today,
+                          pages='; '.join('%s=%s' % (p, page_hash(ROOT / p, r, every))
+                                          for p in sorted(on) if i in on[p]))
+        safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
+    left = unread(course, unit)
+    result = 'pass' if not left and not still.strip() else 'incomplete'
+    append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
+        course=course, unit=unit, kind='key', date=today, result=result, cold='yes', report=report, run=run,
+        open=still.strip())])
+    print('%s unit %s: %s (%d items accepted from %s; %d of the unit not read as they now stand)' % (
+        course, unit, result, len(now), reader.strip(), len(left)))
+    return result
+
+
 # ---------------------------------------------------------------- the status everything else asks for
 
 def records():
@@ -687,9 +988,21 @@ def settle(course, unit, point, report):
 
 def self_test():
     """Failed, incomplete, partly cold, missing, combined, newer and changed reads, and what the packet hides."""
+    import contextlib
+    from unittest.mock import patch
+
+    def chunk(kind, data):
+        return struct.pack('>I', len(data)) + kind + data + struct.pack('>I', zlib.crc32(kind + data))
+
+    pixel = (b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>2I5B', 1, 1, 8, 0, 0, 0, 0))
+             + chunk(b'IDAT', zlib.compress(b'\0\xff')) + chunk(b'IEND', b''))
+
+    def stub_browser(page, png):
+        png.write_bytes(pixel)
+
     global ROOT
     keep = ROOT
-    with tempfile.TemporaryDirectory() as t:
+    with tempfile.TemporaryDirectory() as t, patch(__name__ + '.screenshot', side_effect=stub_browser) as browser:
         ROOT = Path(t)
         c = 'demo-grade-1'
         pl, un = plans(c), ROOT / 'courses' / c / 'u01-1'
@@ -760,6 +1073,105 @@ def self_test():
         rec('1', 'fail')
         assert not passed(c, 1)                                          # the latest row counts
 
+        packet_svg = '<svg><path d="%s"/></svg>' % ('M 1 2 ' * 80)
+        item_svg = '<svg><circle r="1"/></svg>'
+        direction_svg = '<svg><circle r="2"/></svg>'
+        sheet_svg = '<svg><circle r="3"/></svg>'
+        linked_svg = '<svg><circle r="4"/></svg>\n'
+        hidden_svg = '<svg><circle r="5"/></svg>'
+        original_card = card.read_text(encoding='utf-8')
+        card.write_text(original_card + packet_svg + '\n## Teacher notes\n' + hidden_svg, encoding='utf-8')
+        rows[0]['figure'] = item_svg
+        write()
+        directions = ROOT / '_scratch' / 'directions.md'
+        directions.parent.mkdir()
+        directions.write_text(direction_svg, encoding='utf-8')
+        source = un / 'picture-sheet.md'
+        source.write_text(sheet_svg + '\n![map](drawings/river.svg)\n![key](key-map.svg)\n', encoding='utf-8')
+        linked = un / 'drawings' / 'river.svg'
+        linked.parent.mkdir()
+        linked.write_text('<?xml version="1.0"?>\n' + linked_svg, encoding='utf-8')
+        (un / 'key-map.svg').write_text('<svg><circle r="6"/></svg>', encoding='utf-8')
+        (un / 'staff.md').write_text('---\naudience: teacher\n---\n<svg><circle r="7"/></svg>', encoding='utf-8')
+        with (un / 'key-01.md').open('a', encoding='utf-8') as f:
+            f.write('\n<svg><circle r="8"/></svg>')
+        with (un / 'poster.md').open('a', encoding='utf-8') as f:
+            f.write('\n<svg><circle r="9"/></svg>')
+        expected = {sha(svg) + '.png' for svg in (packet_svg, item_svg, direction_svg, sheet_svg, linked_svg)}
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            assert draw_unit(c, 1, directions) == 0
+            assert draw_unit(c, 1, directions) == 0
+        assert seen.getvalue().splitlines() == ['made 5, already there 0, failed 0', 'made 0, already there 5, failed 0']
+        assert {p.name for p in picture_cache().iterdir()} == expected
+        assert not (ROOT / '_scratch' / 'keyread').exists()
+        assert browser.call_count == 5
+
+        with contextlib.redirect_stdout(io.StringIO()):
+            audit = pack(c, 1, directions=directions)
+        d = run_dir(audit)
+        packet = (d / 'packet.md').read_text(encoding='utf-8')
+        for svg in (packet_svg, item_svg, direction_svg):
+            assert rel(d / 'pictures' / (sha(svg) + '.png')) in packet
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(audit, rel(source))
+            view(audit, rel(linked))
+        assert rel(d / 'pictures' / (sha(linked_svg) + '.png')) in seen.getvalue()
+        assert rel(d / 'pictures' / (sha(sheet_svg) + '.png')) in seen.getvalue()
+        assert 'key-map.svg, look at it' not in seen.getvalue()
+        assert refuses(view, audit, rel(un / 'key-map.svg'))
+        assert browser.call_count == 5
+        assert not list(picture_cache().glob('.*.tmp')) and not list((d / 'pictures').glob('.*.tmp'))
+
+        # A photo is shown only when a page the run showed links to it: never by name alone, from a staff page or a key.
+        photos = [un / n for n in ('photo.jpg', 'other.jpg', 'key-photo.jpg', 'staff-photo.jpg')]
+        for f in photos:
+            f.write_bytes(b'photo')
+        album, staff = un / 'album.md', un / 'staff-album.md'
+        album.write_text('# Album\n\n![a](photo.jpg)\n\n![k](key-photo.jpg)\n', encoding='utf-8')
+        staff.write_text('---\naudience: teacher\n---\n![s](staff-photo.jpg)\n', encoding='utf-8')
+        assert refuses(view, audit, rel(photos[0]))
+        with contextlib.redirect_stdout(io.StringIO()):
+            view(audit, rel(album))
+        assert refuses(view, audit, rel(staff))
+        item = state(audit)['items'][0]
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(audit, rel(photos[0]), [item])
+        assert seen.getvalue().strip() == '[Picture, look at it: %s]' % rel(photos[0])
+        assert state(audit)['pages'][rel(photos[0])] == {item: file_hash(photos[0])}
+        for f in photos[1:] + [un / 'missing.jpg']:
+            assert refuses(view, audit, rel(f)), f.name
+        photos[0].write_bytes(b'changed')
+        assert refuses(view, audit, rel(photos[0]), [item])
+        for f in photos + [album, staff]:
+            f.unlink()
+
+        changed_svg = linked_svg.replace('r="4"', 'r="10"')
+        changed = sha(changed_svg) + '.png'
+        linked.write_text(changed_svg, encoding='utf-8')
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(audit, rel(linked))
+        assert changed in seen.getvalue() and browser.call_count == 6
+        assert png_bytes(d / 'pictures' / changed) == pixel and not (picture_cache() / changed).exists()
+        browser.side_effect = lambda page, png: png.write_bytes(pixel[:-2])
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            assert draw_unit(c, 1, directions) == 1
+        assert seen.getvalue().strip() == 'made 0, already there 4, failed 1'
+        assert not (picture_cache() / changed).exists()
+        for bad_png in (b'not a PNG', pixel[:-2]):
+            (picture_cache() / changed).write_bytes(bad_png)
+            (d / 'pictures' / changed).unlink(missing_ok=True)
+            calls = browser.call_count
+            assert draw(changed_svg, d) == 'not drawn; open ' + rel(d / 'pictures' / Path(changed).with_suffix('.html'))
+            assert browser.call_count == calls + 1 and not (d / 'pictures' / changed).exists()
+        browser.side_effect = stub_browser
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            assert draw_unit(c, 1, directions) == 0
+        assert seen.getvalue().strip() == 'made 1, already there 4, failed 0'
+        assert png_bytes(picture_cache() / changed) == pixel
+        card.write_text(original_card, encoding='utf-8')
+        rows[0]['figure'] = ''
+        write()
+
         run = pack(c, 1)
         pk = (run_dir(run) / 'packet.md').read_text(encoding='utf-8')
         assert 'LEAK' not in pk and long not in pk, pk
@@ -827,7 +1239,6 @@ def self_test():
         run = pack(c, 1, ids=['X1', 'X2'])
         assert refuses(view, run, rel(sheet), ['X7'])
         assert norm('C&#x27;s key') == norm("C's key")                  # a page may print a mark as an HTML code
-        import contextlib
         with contextlib.redirect_stdout(io.StringIO()) as seen:
             view(run, rel(sheet), ['X1'])
         assert 'Linked picture my map.svg' in seen.getvalue()
@@ -951,7 +1362,71 @@ def self_test():
             assert settle(c, 1, 'Second point.', s) == 'pass' and passed(c, 1)
         finally:
             globals()['unread'] = seen
+
+        # The same mixed card can enter through a printed item, a view, or draw's cache scan.
+        ask = '**Ask:** "Which turn reaches the pond?"'
+        rubric = ' Score route and destination separately, as present or not present.'
+        suffix = ' On paper, draw your route.'
+        story = td / 'pond.md'
+        story.write_text('## Text\nPage 1. Jo starts at the gate.\nPage 2. Jo reaches the pond.\n', encoding='utf-8')
+        ref = 'Pond, pages 1 to 2, read aloud twice'
+        gloss = ': the beginning (Jo starts) and the ending (Jo arrives)'
+        rows[0].update(stem=ask + rubric + suffix, text_ref=ref + gloss, text_id='pond')
+        cols.extend(['text_ref', 'text_id'])
+        write()
+        (un / 'prompt.md').write_text(ask + suffix, encoding='utf-8')
+        student_record = un / 'record.md'
+        student_record.write_text('## Map record\n[[X1]]\n' + ask + ' Right: west. Wrong: east.' + suffix
+                                  + '\n| Day | Distance |\n|---|---|\n| Two | 5 |\n' + sheet_svg, encoding='utf-8')
+        private = un / 'record-continuation.md'
+        private.write_text('Use **2** for complete, **1** for partial and **0** for absent.\n'
+                           '| Day | Component marks | Pending |\n|---|---|---|\n| 1 | ___ | ___ |\n' + hidden_svg,
+                           encoding='utf-8')
+        staff_log = un / 'device-log.md'
+        staff_log.write_text('Use pupil codes and keep this log restricted.\n| Pupil code | Reopened save |\n',
+                             encoding='utf-8')
+        # Even a key that the new filter could cut must keep the existing full-answer refusal.
+        (un / 'long-card.md').write_text('[[X1]]\n' + ask + ' Right: ' + long + '. Wrong: east.', encoding='utf-8')
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert draw_unit(c, 1) == 0
+            check_run = pack(c, 1, ['X1'])
+        check_packet = (run_dir(check_run) / 'packet.md').read_text(encoding='utf-8')
+        assert state(check_run)['items'] == ['X1'] and 'long-card.md' not in check_packet
+        assert rel(un / 'prompt.md') in state(check_run)['pages']
+        assert ref in check_packet and gloss not in check_packet and 'text_id: pond' in check_packet
+        assert rubric not in check_packet and ask + suffix in check_packet
+        assert card_text(ask + ' Accept either position with its matching reason.' + suffix) == ask + suffix
+        choices = ask + ' Right: a pond. Left: a hill.'
+        assert card_text(choices) == choices
+        assert card_text(ask + ' Right: west.\n\nAn eastward turn is error C.' + suffix) == ask + suffix
+        assert private.name not in check_packet and staff_log.name not in check_packet
+        assert refuses(view, check_run, rel(private)) and refuses(view, check_run, rel(staff_log))
+        staff_log.write_text(staff_log.read_text(encoding='utf-8') + '\n## Student sheet\n[[X1]]\nMeasure the route.\n',
+                             encoding='utf-8')
+        assert not refusal(staff_log) and 'Measure the route.' in blind(staff_log) and 'restricted' not in blind(staff_log)
+        assert refuses(view, check_run, rel(un / 'long-card.md'))
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(check_run, rel(student_record), ['X1'])
+        for output in (check_packet, seen.getvalue()):
+            assert ask + suffix in output and '| Two | 5 |' in output and sha(sheet_svg) + '.png' in output
+            assert 'Right: west' not in output and 'Wrong: east' not in output
+        assert png_bytes(picture_cache() / (sha(sheet_svg) + '.png')) and not (picture_cache() / (sha(hidden_svg) + '.png')).exists()
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(check_run, rel(story), ['X1'])
+        assert 'Jo starts at the gate' in seen.getvalue() and 'Jo reaches the pond' in seen.getvalue()
+        assert dict(item_fields(c, dict(rows[0], text_id='missing')))['text_ref'] == ref + gloss
+        assert dict(item_fields(c, dict(rows[0], text_ref='Page 2, cover its picture')))['text_ref'] == 'Page 2, cover its picture'
+        illustrated_ref = ref + ': the beginning (' + item_svg + ') and the ending (Jo arrives)'
+        assert dict(item_fields(c, dict(rows[0], text_ref=illustrated_ref)))['text_ref'] == illustrated_ref
     ROOT = keep
+    # blind view headings and lines (2026-12-01): a child-facing heading that only contains "answer" or "scor" stays;
+    # key headings and "Right answer:" lines go
+    for t in ('Day 6 exit card: answering what was said', 'Cycle 2 written check (day 10, 15 minutes, unscored)',
+              'Key cards for the children\'s models'):
+        assert not KEYHEAD.search(t), t
+    for t in ('Key for the sorting table', 'Answer key', 'Key (teacher)', 'Scoring', 'Look-fors'):
+        assert KEYHEAD.search(t), t
+    assert KEYLINE.match('**Right answer:** The gannet.') and not KEYLINE.match('Answer your assigned card.')
     print('keyread self-test: ok')
 
 
@@ -960,6 +1435,10 @@ def main():
         return self_test()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='cmd', required=True)
+    p = sub.add_parser('draw')
+    p.add_argument('course')
+    p.add_argument('unit')
+    p.add_argument('--directions', default='')
     p = sub.add_parser('pack')
     p.add_argument('course')
     p.add_argument('unit')
@@ -991,11 +1470,21 @@ def main():
     p.add_argument('unit')
     p.add_argument('--point', required=True)
     p.add_argument('--report', required=True)
+    p = sub.add_parser('accept')
+    p.add_argument('course')
+    p.add_argument('unit')
+    p.add_argument('--ids', required=True)
+    p.add_argument('--report', required=True)
+    p.add_argument('--reader', required=True)
+    p.add_argument('--pages', default='')
+    p.add_argument('--open', default='')
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
     a = ap.parse_args()
     ids = lambda s: [x.strip() for x in s.split(',') if x.strip()]  # noqa: E731
-    if a.cmd == 'pack':
+    if a.cmd == 'draw':
+        sys.exit(draw_unit(a.course, a.unit, a.directions))
+    elif a.cmd == 'pack':
         pack(a.course, a.unit, ids(a.ids), a.changed, a.directions)
     elif a.cmd == 'view':
         view(a.run, a.file, [] if a.used == 'none' else ids(a.used))
@@ -1005,6 +1494,8 @@ def main():
         close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed), ids(a.unsolved))
     elif a.cmd == 'record':
         record(a)
+    elif a.cmd == 'accept':
+        accept(a.course, a.unit, ids(a.ids), a.report, a.reader, ids(a.pages), a.open)
     elif a.cmd == 'settle':
         settle(a.course, a.unit, a.point, a.report)
     else:

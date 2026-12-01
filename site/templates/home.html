@@ -89,6 +89,7 @@
   <section class="block" aria-labelledby="doors-h">
     <div class="block-head"><h2 id="doors-h">Beyond the tools</h2></div>
     <div class="doors">
+      {% if courses_shown %}<a class="door" href="/courses/" style="--door:var(--science)"><span class="kicker">Courses</span><b>Teach a course</b><span>Full courses, day by day: the teacher page, what to project, student pages, keys and an at-home version of every lesson.</span></a>{% endif %}
       {% if closet_live %}
       <a class="door" href="/closet/" style="--door:var(--teal)"><span class="kicker">Supply Closet</span><b>Print and go</b><span>Printables, worksheets, Word Wall cards, anchor charts, Game Night and Sub Day packets.</span></a>
       <a class="door" href="/closet/teacher-desk/" style="--door:var(--accent)"><span class="kicker">Teacher Desk</span><b>Run the room</b><span>The Desk Dock: a timer, signal sounds, a noise meter and a group maker, ready on the projector.</span></a>
