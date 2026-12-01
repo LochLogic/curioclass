@@ -252,9 +252,9 @@ from_day,to_day,what,where,minutes,error,note
 107,110,s06-R9 through s06-R12 revised story record,assessment,0,,Score the revised record without another performance.
 108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
 108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
-110,111,day 110 assessment feedback,Response,5,,Return the papers privately in the first clock response round.
-110,112,money value and unit response,Response,5,,Use both five-minute rounds as needed. Give each child one fresh retry per round.
-111,112,s07-X111,Workshop,5,H,Return each paper privately. Repair error H or I or J as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement.
+110,112,money value and unit response,Response,5,,Use s06-M1 for coin value and s06-M1 or s06-M2 for money units. Use two five-minute rounds as needed and save each fresh retry.
+111,112,s07-X111,Workshop,5,H,"Return each exit paper privately. Repair H or J from s07-X111 and I from the day 111 mental changes. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
 112,113,s07-X112,Return,5,F,Return each paper privately. Repair error F or K as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
 113,114,s07-X113,Return,5,C,Return each paper privately. Repair error C or J as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
 114,115,s07-X114,Return,5,F,Return each paper privately. Repair error F as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
@@ -272,8 +272,8 @@ from_day,to_day,what,where,minutes,error,note
 127,128,s07-X127,Return,5,C,Return each paper privately. Repair error C or J as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
 128,129,s07-X128,Independent,5,D,Return each paper privately. Repair error D or G as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
 129,130,s07-X129,Independent,5,B,Return each paper privately. Repair error B or G as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
-111,112,Unit 6 time retry,Response,2,,Return privately within the existing first response round. Keep any still-missing clock hearing open.
-112,113,Unit 6 coin retry,Return,2,,Return privately after the child’s own coin identification is heard. Reserve a private turn for any outstanding component.
+111,112,Unit 6 time retry,Response,2,,"Return retries for s06-C-oral-face, s06-C-oral-hand and s06-C-draw within the first response round. Carry open clock hearings forward."
+112,113,Unit 6 coin retry,Return,2,,Return s06-M1 and s06-M2 retries privately after any outstanding coin identification is heard. Reserve a private turn for any outstanding component.
 111,112,Unscored unit 7 retrieval repair,repair,5,,Ten if needed across Warm-up and Retrieval repair. This row accounts for the repair part’s five minutes.
 111,114,Unit 7 retrieval recheck,Return,5,,"Fresh individual marks from the starting retrieval, before feedback."
 114,115,Helpful grouping retry,Return,5,,"Following Warm-up repair as needed, recheck on fresh stock before practice."
@@ -285,5 +285,5 @@ from_day,to_day,what,where,minutes,error,note
 131,132,Still-missing P reasons or diagnostic hearings,Practice,5,,"Use a private 90-second P conference or a brief diagnostic for waiting children during arithmetic practice, before any P feedback. Record actual dates."
 131,133,Unit 7 second assessment response,Response,10,,Return day 132 first retries. Prioritize A and E as needed. Other groups work in parallel and mark a fresh retry.
 130,131,Outstanding exit diagnostic turns,Independent,5,,"If a planned rotation was missed, hear waiting children on their own saved marks before feedback on that diagnostic. Assess paper separately."
-125,126,s07-X125 and s07-X125-check,Return,5,C,Return each paper privately. Repair error C or D or A as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+125,126,s07-X125 and s07-X125-check,Return,5,C,"Return both papers privately. Repair C or D from s07-X125 and A from s07-X125-check. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
 133,134,Final Unit 7 response retry feedback,Warm-up,2,,Give each child their day 133 retry privately at the next meeting while warm-up papers are passed out.

@@ -76,7 +76,7 @@ stretch,letter,error,shows,source,example,day,if_many
 6,S,Gives two parts not totaling the whole.,Fails to conserve the whole.,From memory (unit plan field 6),A 21 and 43 split covers 64 of 65.,107,Fit both drawn parts in the whole outline and recount.
 6,T,Chooses a comparison operation from a keyword.,A keyword replaces the relationship.,From memory (unit plan field 6),A row of 56 has 17 fewer than a row of 73.,108,Name the larger collection and align the tapes.
 6,U,Stops after the first action of two.,The intermediate result replaces the requested value.,From memory (unit plan field 6),12 + 49 reaches 61. Removing 14 reaches 47.,108,Mark the second action in a fresh connected panel.
-7,A,Omits the newly composed ten.,The new ten is missing from the tens subtotal.,From memory (unit plan field 6),909 + 77 = 976.,116,Group ten ones and enter the new ten once.
+7,A,Omits the newly composed ten.,The new ten is missing from the tens subtotal.,From memory (unit plan field 6),854 + 37 = 881.,116,Group ten ones and enter the new ten once.
 7,B,Omits the newly composed hundred.,The new hundred is missing from the hundreds subtotal.,From memory (unit plan field 6),352 + 295 = 547.,117,Group ten tens and enter the new hundred once.
 7,C,Subtracts the smaller digit from the larger in each place.,Digit order replaces removing the original stated amount.,Base Ten progression draft (teacher reference 111B),660 − 229 = 449.,113,Rename the starting amount and remove matching units in the stated direction.
 7,D,Records new ones but retains their donor ten.,The exchange incorrectly increases the starting amount.,From memory (unit plan field 6),846 − 319 = 537.,122,Cross out the donor ten as its ten singles appear.
