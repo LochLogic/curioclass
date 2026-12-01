@@ -472,7 +472,7 @@ s06-X98,"Yes, summer weather is the same every day.",,,B,variation ignored; comp
 s06-X98b,"Mild, because one day was mild.",,,B,one day taken for the season; most of the six days were cold
 s06-X99,"6, one for every row.",,,x,"counts rows, not rainy days; read the rain column only"
 s06-X99b,"Yes, dry, because nothing was written.",,,B,a blank taken as a dry day; blank means not recorded
-s06-X100,"May 9 clouds, one for each day.",,,A,the key is ignored; one cloud is 2 days
+s06-X100,My key says one cloud is 2 rainy days. I drew 9 clouds for May.,,,A,Nine clouds at 2 days each show 18 days. May had 9 rainy days.
 s06-X100b,"4, the number of the line.",,,A,the scale is ignored; read the number printed on the line
 s06-X102,Tomorrow will be warm.,,,B,one day taken to guarantee the next; most of the 30 days were cold
 s06-X102b,"No, the usual never changes.",,,x,a rule taken as fixed; 15 of 24 days is more than half
@@ -518,7 +518,7 @@ s06-P117-7,"Yes, it was stormy.",,,B,one day taken for the season
 s06-P117-8,"Yes, last January is our climate.",,,C,one year taken as the climate
 s06-P117-9,X is cold in winter.,,,D,the station card is left out
 s06-E3,"Six squares for 6 days, though the side counts by 2.",,,A,the scale is ignored; the labels and the bars disagree
-s06-E4,No scale on the side.,,,A,the scale is not stated
+s06-E4,My graph has season names but no numbers or scale to tell how many days each bar shows.,,,A,The reader needs a scale on the number axis. That axis can run across or up the page.
 s06-E6,One rainy day means winter is always wet.,,,B,one day taken for the season
 s06-E7,Only the atlas card is used.,,,D,the second source is left out
 s06-E12,This July is the whole climate of M.,,,C,one year taken as the climate
@@ -528,7 +528,7 @@ s06-E18,It will protect every real waiting area.,,,G,a model trial taken as real
 s06-P113-1,I rubbed out my arrows and started again.,,,x,a revision keeps the first answer and adds to it
 s06-P113-3,Card 3: the storm will stop.,,,E,hazard and harm confused; the hazard still happens
 s06-P113-4,I think it will be sunny.,,,x,a guess with no record behind it
-s06-X113,"Yes, Harlow is hotter now.",,,C,one year taken as the climate; 11 is one July among 30
+s06-X113,"Yes, Harlow is hotter now.",,,C,This July's 11 hot days are above the highest count in the 30 earlier Julys. One new July is too little to show that the usual pattern changed.
 s06-X113b,So every real playground is safe.,,,G,a model trial taken as real protection
 s06-P114-2,Summer is warm.,,,D,one measure only; the table needs all three
 s06-P114-3,"Spring drawn 10 squares tall, one square for each day.",,,A,the scale of 2 is ignored; one square is 2 days
