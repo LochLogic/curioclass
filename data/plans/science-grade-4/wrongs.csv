@@ -229,9 +229,9 @@ s03-X53,Choose B for speed; correct messages are unnecessary.,,,C,Ignores accura
 s03-X53,Shorter pauses guarantee success without more tests.,,,D,Extends the old test evidence to the changed code without retesting in both settings.
 s03-X54a,The marked material travels to the far end with a crest.,,,A,Confuses the raft changing height near its mark with the peaks moving onward.
 s03-X54a,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X54b,Any receiver understands marks without a shared rule.,,,E,Treats the given colors as enough by themselves. The sender and receiver need a matching order and a reconstruction that follows it.
+s03-X54b,Any receiver understands marks without a shared rule.,,,E,Treats the given colors as enough by themselves. A clear shared order earns repair credit. Full credit also needs both correct rows.
 s03-T46-model,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
-s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
+s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable. Judge each feature’s comparison and model marks independently.
 s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-T53-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Uses time alone. In daylight A finishes within 40 seconds but gets fewer than eight right.
@@ -242,7 +242,7 @@ s03-T53-improvement,The prettier system performs better.,,,F,Substitutes appeara
 s03-T53-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T53-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E1,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
-s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
+s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable. Judge each feature’s comparison and model marks independently.
 s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-E2-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Uses time alone. In daylight A finishes within 40 seconds but gets fewer than eight right.
@@ -771,5 +771,5 @@ s03-X50b,"Tap, tap, tap.",,,E,Can be read as LOWER because there is no detectabl
 s03-T53-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
 s03-E2-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
 s03-E3,All passes mean the code will work on any route.,,,D,Claims success in an untested condition instead of giving a limit and justified next test.
-s03-T53-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
-s03-E2-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
+s03-T53-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.
+s03-E2-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.

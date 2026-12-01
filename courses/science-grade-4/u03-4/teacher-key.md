@@ -46,7 +46,7 @@ Does not meet: The marked material travels to the far end with a crest. (error A
 
 ## s03-X54b
 
-Keep the color key. The receiver can read rows left to right, top first, using 1100. Or the sender can send 1010 for columns read top to bottom, starting on the left. Both produce black-black above white-white. Accept any equivalent consistent repair. Full credit requires a working repair with both matching rows drawn or named.
+Keep the color key. Both ends read rows from the left, top first (1100), or columns from the top, left first (1010). Both give black-black above white-white. Accept any clear shared order with both correct rows drawn or named. Replacement digits are optional. Vague or mismatched orders earn no repair credit.
 
 Does not meet: Any receiver understands marks without a shared rule. (error E).
 
@@ -92,7 +92,7 @@ Does not meet: White-black above white-black reads down columns. (error E).
 
 ## s03-T53-voice
 
-The receiver’s digits-to-sound step needs attention. The same digits arrived, but the receiver played the hat request. Those digits should play the scarf request.
+The sender’s check played scarf. The same digits arrived in order. The receiver’s digits-to-sound step played hat. It should play scarf from those digits.
 
 Does not meet: The receiver can play any words from those digits. (error E).
 

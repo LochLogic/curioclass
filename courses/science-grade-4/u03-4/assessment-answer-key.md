@@ -18,7 +18,7 @@ B and C have the same amplitude, lower than A’s. C alone has wider peak spacin
 
 Height 2: one for correct comparison of all three and one for matching marks. | Spacing 2: one for correct comparison of all three and one for matching marks. | Bird motion 2: one for each moment’s consistent local position across the model. | Energy 2: one for showing energy travels and one for tying that to the recorded bobbing. | Judge feature marks independently from the written comparisons and the energy link from the student’s stated observation. | No points for day 55 additions.
 
-Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets model: In each frame, a vertical mark runs from rest to a peak. A horizontal mark spans adjacent peaks. At both moments, A has the tallest height mark, and B and C match. C has the widest spacing mark, and A and B match. Explanation: use the answer above. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-E2-alternatives
 
@@ -72,9 +72,9 @@ Meets: White-white above black-black. | Does not meet: White-black above white-b
 
 The receiving device’s step that turns digits into sound needs attention. The sending device’s check played the scarf request, and the same digits arrived in order, but the receiver played the hat request. The receiving device should use those digits to play the scarf request.
 
-One point: identify the receiving device’s digits-to-sound step and use both the matching digits and wrong playback as evidence. Accept equivalent descriptions of that step. | One point: explain that the received digits should be turned into the spoken scarf request. Accept equivalent wording. Score the two points separately. A generic description of the voice chain earns neither point. | No points for day 55 additions.
+One point: identify the receiver’s digits-to-sound step. Require the sender’s scarf check, the same digits arriving in order and the receiver’s hat playback. Accept equivalent descriptions. | One point: say the received digits should play the scarf request. Score separately. A generic voice-chain description earns neither point. | No points for day 55 additions.
 
-Meets: The same digits arrived, but the receiver played the hat request. Its playback step should use those digits to play the scarf request. | Does not meet: The receiver can play any words from those digits. (error E).
+Meets: The receiver’s playback step needs attention. The sender’s check played the scarf request. The same digits arrived in order. The receiver played the hat request. Those digits should play the scarf request. | Does not meet: The receiver can play any words from those digits. (error E).
 
 ## s03-E3
 

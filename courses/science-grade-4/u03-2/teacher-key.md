@@ -40,7 +40,7 @@ B and C have the same amplitude, lower than A’s. C alone has wider peak spacin
 
 Independent day 46. Revise day 47 after written feedback. First score on day 55. | Height 2: one for correct comparison of all three and one for matching marks. | Spacing 2: one for correct comparison of all three and one for matching marks. | Bird motion 2: one for each moment’s consistent local position across the model. | Energy 2: one for showing energy travels and one for tying that to the recorded bobbing. | Judge feature marks independently from the written comparisons and the energy link from the student’s stated observation.
 
-Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets model: In each frame, a vertical mark runs from rest to a peak. A horizontal mark spans adjacent peaks. At both moments, A has the tallest height mark, and B and C match. C has the widest spacing mark, and A and B match. Explanation: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-P45-motion
 
