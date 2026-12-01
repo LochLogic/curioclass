@@ -8,6 +8,11 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## State now
 
+- **2026-12-01: read stamps are on (later.csv L182).** A unit plan, frame, scope and sequence, progression grade or
+  day is green only while a passing read is stamped on its exact files (scripts/stamp.py). The Dashboard now colors
+  each step: to do, being written, waiting for a read, read failed, changed since its read, passed, on file from before.
+  The 2,072 cells that left green are 956 Codex read lines from `stamp.py queue` (science K to 3 first); file each
+  passing report under docs/reviews/<course>/ and run `stamp.py add <node> --report ... --reader ...`.
 - **Next, after the usage reset and on Cory's word: [GREEN-PLAN.md](GREEN-PLAN.md), from "Start here".** Planned
   2026-11-30, not started. It groups the 1,278 yellow plan-flow cells by
   cause and proposes an order for clearing them. The token and prompt findings, and the changes to test, are in
