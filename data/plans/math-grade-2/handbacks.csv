@@ -214,3 +214,43 @@ from_day,to_day,what,where,minutes,error,note
 79,83,days 79 to 83 rotating explanations,Practice,0,,"Rotate six names each day. Use the existing turn slots to hear everyone in the five-day cycle, carrying absences forward."
 84,88,days 84 to 88 rotating explanations,Synthesis,0,,"Rotate six names each day. Use the existing turn slots to hear everyone in the five-day cycle, carrying absences forward."
 89,91,day 89 reading sample,response,0,,Preserve the six actual readings. Leave unsampled components open and hear a fresh unrelated numeral in an available follow-up slot.
+93,94,s06-X93,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
+94,95,s06-X94,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
+95,96,s06-X95,Return,10,L,Return privately after any sampled reply. Run L and M in two five-minute rounds.
+96,97,s06-X96,Return,5,B,Return privately after any sampled reply. Offer a fresh retry in the named block.
+96,97,s06-X96b,Return,0,,Return privately after any sampled reply. Offer a fresh retry in the named block.
+97,98,s06-X97,Return,5,C,Return privately after any sampled reply. Offer a fresh retry in the named block.
+98,99,s06-X98,Return,10,D,Return privately after any sampled reply. Run C and D in two five-minute rounds.
+98,99,s06-X98b,Return,0,,Return privately after any sampled reply. Run C and D in two five-minute rounds.
+99,100,s06-X99,Directions,5,D,Return privately after any sampled reply. Offer a fresh retry in the named block.
+100,101,s06-X100,Revision,0,K,Return privately after any sampled reply. Include K repair in the S/P revision rounds.
+101,102,s06-X101,Clock,0,E,Return privately after any sampled reply. Return in Clock. Groups holds E and F repairs.
+102,103,s06-X102,Warm-up,0,F,Return privately after any sampled reply. During Independent use E/F cards after the C turn. Defer late cohort repairs as needed.
+103,104,s06-X103,Warm-up,0,G,Return privately after any sampled reply. Use G retry in Clock work after this child’s C evidence.
+104,105,s06-X104,Revision,0,H,Return privately after any sampled reply. Give H/I cards in Totals. Return the coin-name marks here as well.
+105,106,s06-X105,Exchange,0,I,Return privately after any sampled reply. Use H/I cards in Groups.
+105,106,s06-X105b,Exchange,0,,Return privately after any sampled reply. Use H/I cards in Groups.
+106,107,s06-X106,Purchase,0,Q,Return privately after any sampled reply. Use Q and J cards in Equations.
+107,108,s06-X107,Purchase,5,J,Return privately after any sampled reply. Use J or R cards in Calculations after the hand-back.
+108,109,s06-X108,Compare,5,R,Return privately after any sampled reply. Use parallel R/J cards when needed.
+109,110,s06-X109,Directions,0,H,Return privately after any sampled reply. Flag H/I for day 112. No public key on the original papers.
+93,94,day 93 prerequisite marks,Practice,10,,Repair the most common prior gap in parallel groups. Use fresh cards.
+94,95,prerequisite retry marks,Retrieval,5,,Recheck on the fresh picture set and record any remaining help.
+100,101,s06-S and s06-P written feedback,Revision,10,,Two five-minute rounds. Preserve first papers and dated revisions.
+100,110,s06-S and s06-P records,assessment,0,,Score dated revisions with the first record available.
+103,104,s06-C private roster and originals,Clock,0,,Hear up to fifteen open names. Keep first-cohort evidence private.
+103,105,s06-C paper and oral feedback,Revision,5,,Return after both interview windows. Revise paper and preserve original oral evidence.
+104,105,s06-C-am and s06-C-pm labels,Revision,0,,Return with the first clock evidence. The joint revision takes five minutes.
+104,105,s06-P104-coin-1 to s06-P104-coin-3 marks,Revision,0,,Return privately with X104.
+103,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
+104,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
+105,109,s06-R1 through s06-R4 written feedback,Revision,10,,Joint ten-minute block. Keep original marks and date the revision.
+105,110,s06-R1 through s06-R4 revised story record,assessment,0,,Score the revised record without another performance.
+106,109,s06-R5 through s06-R8 written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+106,110,s06-R5 through s06-R8 revised story record,assessment,0,,Score the revised record without another performance.
+107,109,s06-R9 through s06-R12 written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+107,110,s06-R9 through s06-R12 revised story record,assessment,0,,Score the revised record without another performance.
+108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
+110,111,day 110 assessment feedback,Response,5,,Return the papers privately in the first clock response round.
+110,112,money value and unit response,Response,5,,Use both five-minute rounds as needed. Give each child one fresh retry per round.

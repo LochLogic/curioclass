@@ -361,3 +361,80 @@ s01-G3,"With a correct bar graph, 6 circles, 0 triangles and some other votes, w
 s01-G4,"With a correct bar graph, 0 circles, 16 total votes and votes for every other mark, writes 16 + 0 = □ and □ = 16.",,,F,"The number matches, but the equation adds the circle votes to the total."
 s01-G5,"With 5 triangles and 0 stars, writes 5 + 0 = □ and □ = 5.",,,E,"The number matches, but the equation joins the counts."
 s01-G5,"With 0 triangles and 7 stars, writes 0 - 7 = □ and □ = 7.",,,x,"The number matches, but the equation subtracts the greater count from the smaller."
+s06-X93,Leaves out the third seal.,,,A,Treats a point-down pentagon as a different shape.
+s06-X93,Puts the fourth seal alone.,,,A,Treats direction as defining.
+s06-X94,Draws no hexagon because the badge tilts.,,,A,Treats orientation as defining.
+s06-X94,Crosses out a correct hexagon when the badge turns.,,,A,Changes the name because of direction.
+s06-X95,7 inches by 2 inches.,,,L,Starts at 1 and stops at the named endpoints.
+s06-X95,9 inches and 4 inches for correctly drawn edges.,,,L,Reads the endpoints after starting at 1.
+s06-X96,Marks the tall box.,,,B,Assumes every box is a cube.
+s06-X96,Marks all three.,,,B,Treats all boxes as cubes.
+s06-X97,"Uses widths 3, 4, 5 as thirds.",,,C,Fills the frame with unequal shares.
+s06-X97,"Uses widths 2, 4, 6 as thirds.",,,C,Fills the frame with unequal shares.
+s06-X98,Leaves three regions and calls them thirds.,,,C,Treats three parts as sufficient.
+s06-X98,Rejects a diagonal because it gives triangles.,,,D,Ignores equal areas of different shapes.
+s06-X99,Rejects B because its outline bends.,,,D,Judges outline rather than area.
+s06-X99,Includes C because it has three strips.,,,C,Treats unequal strips as thirds.
+s06-X100,Calls unequal parts thirds.,,,C,Equal area is missing.
+s06-X100,Labels the border one third.,,,K,Names a share in place of the whole.
+s06-X101,6:09,,,E,Reads the numeral as minutes.
+s06-X101,Crosses out 6:45 because the short hand is between numerals.,,,F,Expects it on 6.
+s06-X102,Long hand on 10.,,,E,Matches minutes to the face numeral.
+s06-X102,Short hand on 5.,,,F,Leaves it at the hour.
+s06-X103,1:08 p.m.,,,E,Reads the numeral as minutes.
+s06-X103,1:40 a.m.,,,G,Reverses the periods.
+s06-X104,6 cents,3+1+2,6,H,Counts objects.
+s06-X104,27 cents,3*5+10+2,27,I,Assigns dimes 5 and nickel 10 by size.
+s06-X105,Includes the enlarged nickel.,,,I,Uses size as value.
+s06-X105,Misses the small quarter.,,,I,Uses size as value.
+s06-X105b,4 cents,1+1+1+1,4,H,Counts objects.
+s06-X106,23 cents,100-(16+21+40),23,Q,Omits 15 cents.
+s06-X106,29 cents,100-(15+16+40),29,Q,Omits 21 cents.
+s06-X107,44¢,61-17,44,R,Subtracts leftovers from price.
+s06-X107,$78,61+17,78,J,Changes cents to dollars.
+s06-X108,84 + 13 in dollars,84+13,97,R,Adds the payment to price.
+s06-X108,84 − 13 in cents,84-13,71,J,Changes dollars to cents.
+s06-X109,Right: 6 coins beat 4.,,,H,"Counts objects, not cents."
+s06-X109,Right: the nickel is bigger.,,,I,Treats size as value.
+s06-S,Changes the name because the outline points up-left.,,,A,Uses orientation as defining.
+s06-S-solid,Marks the unequal box.,,,B,Treats all boxes as cubes.
+s06-S-cube,Draws and identifies a long carton as a cube.,,,B,Uses box shape alone.
+s06-S-square,Some faces are long rectangles.,,,B,Overlooks equal square faces.
+s06-P-3,Draws unequal regions and treats them as thirds.,,,C,Equal area is missing.
+s06-P-4,Draws unequal regions and treats them as thirds.,,,C,Equal area is missing.
+s06-P-match,Different because one is a triangle and one is a rectangle.,,,D,Confuses shape and area.
+s06-C,8:07,,,E,Reads face numeral 7 as minutes.
+s06-C-draw,Short hand on 2 and long hand on 10.,,,F,Assumes the hour hand stays still.
+s06-C-oral-face,Eight oh-seven.,,,E,Uses the face numeral for minutes.
+s06-C-oral-hand,It stays on 2 until 3 o’clock.,,,F,Short hand treated as stationary.
+s06-C-am,p.m.,,,G,Reverses the daily periods.
+s06-C-pm,a.m.,,,G,Reverses the daily periods.
+s06-R1,19,34-15,19,R,Uses the wrong operation for the unknown position.
+s06-R2,103,21+82,103,R,Uses the wrong operation for the unknown position.
+s06-R3,100,21+79,100,R,Uses the wrong operation for the unknown position.
+s06-R4,107,93+14,107,R,Uses the wrong operation for the unknown position.
+s06-R5,105,86+19,105,R,Uses the wrong operation for the unknown position.
+s06-R6,12,41-29,12,R,Uses the wrong operation for the unknown position.
+s06-R7,5,37-32,5,R,Uses the wrong operation for the unknown position.
+s06-R8,119,97+22,119,R,Uses the wrong operation for the unknown position.
+s06-R9,33 and 34 total 67.,33+34,67,S,Two parts do not conserve the whole.
+s06-R10,123,92+31,123,R,Uses the wrong operation for the unknown position.
+s06-R10b,124,88+36,124,R,Uses the wrong operation for the unknown position.
+s06-R11,18,32-14,18,R,Uses the wrong operation for the unknown position.
+s06-R12,98,85+13,98,R,Uses the wrong operation for the unknown position.
+s06-R13,36,49-13,36,T,Uses a keyword rather than the quantity relationship.
+s06-R14,118,81+37,118,T,Uses a keyword rather than the quantity relationship.
+s06-T,91 as the final result.,36+55,91,U,Stops at the first result.
+s06-W-b,One third.,,,K,Names a share instead of the whole.
+s06-M1,7¢ for the collection.,1+2+1+3,7,H,Counts coins instead of cents.
+s06-M1,43¢ for the collection.,25+2*5+5+3,43,I,Gives the dimes 5¢ each because of size.
+s06-M1,$25 remains.,53-28,25,J,Writes dollars for cents.
+s06-M2,29¢ remains.,20+20+5+1-17,29,J,Writes cents for dollars.
+s06-L2,11 meters,,,M,Keeps the numeral and changes the unit.
+s06-L1,4 cm,1+3,4,L,Starts at 1 and reads the endpoint.
+s06-N-five,641,640+1,641,N,Uses a step of one.
+s06-N-ten,565,564+1,565,N,Uses a step of one.
+s06-N-hundred,449,448+1,449,N,Uses a step of one.
+s06-F-b,84,30+50+4,84,O,Drops the new ten.
+s06-F-d,63,(9-3)*10+8-5,63,P,Takes smaller from larger in each place.
+s06-A4,72¢,14+19+39,72,Q,Omits 25¢.
