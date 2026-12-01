@@ -13,4 +13,4 @@ Three large cards for a group or a mat: keep, change and watch. They are used on
 - **Change.** A hand with a curved arrow around it, showing a gentle push and a harder push as two arrows of different length. Word under it: change.
 - **Watch.** A pair of plain eyes above the start tape and the stop place. Word under it: watch.
 
-For day 4 turn the change card to the second set: two arrows pointing to two tape X marks. For end item 1 add a small picture of a ball and a box so the child can place each card on the part it is about.
+For day 4 turn the change card to the second set: two arrows pointing to two tape X marks. For end item 1 use plain faces that show no answer: keep, the equals sign alone; change, the curved arrow alone, with no push arrows; watch, the eyes alone. The child places each card by the real thing it is about.

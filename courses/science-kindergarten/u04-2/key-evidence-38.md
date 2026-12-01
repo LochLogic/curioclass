@@ -12,4 +12,4 @@ Teacher only. Never print this page; it answers the printed piece cards-evidence
 
 ## What happens
 
-- Hole and soil pile: shelter. Nest of twigs: safe place for eggs. Raised slab over the root: reaching water. Changes seen, not guessed.
+- Hole and soil pile: shelter. Nest of twigs: safe place for eggs. Raised slab over the root: the root reaching the damp soil, water. Changes seen, not guessed.

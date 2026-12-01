@@ -34,7 +34,7 @@ Each day is 30 minutes. Day 10 has no warm-up: the hook, a short retrieval of th
 
 ## Safety
 
-Days 11 and 12 go outdoors: stay in sight, touch nothing unknown, never look at the sun. If the weather is unsafe (thunder, ice, unsafe heat, poor air) the look is made from a window away from the glass and the touch is dropped. The teacher alone checks the bench first, with the back of a hand held a few seconds; no one touches metal in direct sun. Children use the back of one hand briefly on a safe surface. Wipe hands afterward. On day 11 the teacher alone photographs a sidewalk weed and an animal-dug hole if one is in sight, for a later unit, with no child in the picture.
+Days 11 and 12 go outdoors: stay in sight, touch nothing unknown, never look at the sun. If the weather is unsafe (ice, unsafe heat, poor air) the look is made from a window and the touch is dropped. In thunder the class stays inside away from windows, reads a saved chart row instead, and goes out again only 30 minutes after the last thunder. The teacher alone checks the bench first, with the back of a hand held a few seconds; no one touches metal in direct sun. Children use the back of one hand briefly on a safe surface. Wipe hands afterward. On day 11 the teacher alone photographs a sidewalk weed and an animal-dug hole if one is in sight, for a later unit, with no child in the picture.
 
 ## Supplies for the section
 

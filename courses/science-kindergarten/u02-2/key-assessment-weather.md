@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 ## W1a: one day in September
 
 - Day square, 4 September 2024, afternoon: cloudy, rainy and windy are true; sunny is not.
-- Spoken: cloudy, rainy, windy. Touching sunny as well is shown with help, no letter: the morning had few clouds.
+- Spoken: cloudy, rainy, windy. Touching sunny as well is shown with help, no letter: the afternoon record has no sunny picture.
 
 ## W1b: the rainy days of September
 
@@ -23,7 +23,7 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 ## W2: three days, morning and afternoon
 
 - Three day cards, 16, 17 and 18 September: morning 74, afternoon 82; morning 79, afternoon 74; morning 67, afternoon 83. The afternoon is warmer on two days and cooler on 17 September.
-- Spoken: no, 17 September. Yes, "afternoons are always warmer", is error A. Two cards, yes and no, are on the child's mat.
+- Spoken: no. Pointing to 17 September is welcome but not asked, so it is not marked. Yes, "afternoons are always warmer", is error A. Two cards, yes and no, are on the child's mat.
 
 ## W3a and W3b: two months
 

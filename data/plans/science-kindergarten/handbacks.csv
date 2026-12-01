@@ -1,5 +1,5 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Warm-up,5,C,touch and no-touch cards; children sort them and say it moved when it was touched; a third or fewer are heard in a two-minute small group at one lane
+1,2,s01-X1,Warm-up,5,C,touch and no-touch cards; children sort them and say it moved when it was touched; a third or fewer sort with the teacher for two minutes of the warm-up
 2,3,s01-X2,Warm-up,5,A,"two pairs of cards, same object and different object; children point to the fair pair"
 3,4,s01-X3,Warm-up,5,B,two pulled objects; children show the start with their hands
 4,5,s01-X4,Warm-up,5,F,"same ball, two ways, tape marks"
@@ -15,7 +15,7 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-E2,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
 8,9,s01-E2b,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group
 8,9,s01-E3,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
-11,12,s02-X11b,Warm-up,5,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
+11,12,s02-X11b,Warm-up,4,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
 12,13,s02-X12,Warm-up,5,A,"the same repair with a second chart row; the class says it varies, so we check each day"
 13,14,s02-X13,Warm-up,5,B,five squares in a line; each child's partner slides a square into a box as it is counted; the last number says how many
 14,15,s02-X14b,Return and repair,5,C,"a small group with the teacher puts the date square into both rows of the retained live-month sheet and says one day, two rows"

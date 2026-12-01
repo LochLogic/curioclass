@@ -20,12 +20,12 @@ Held back. Not shown, handled or taught from before day 29. Plain black line dra
 
 - **Record A.** Ten dated squares in two rows of five. Cloudy: 2, 3, 5, 6, 9, 10. Windy: 3, 4, 6, 7. Sunny: 1, 4, 7, 8. Three day pairs with morning and afternoon arrows: warmer, warmer, cooler. Two month rows of windy squares: seven and four.
 - **Record B.** Ten dated squares. Windy: 2, 4, 5, 8, 9. Cloudy: 1, 2, 5, 6, 8. Three day pairs: cooler, warmer, cooler. Two month rows of rainy squares: eight and five.
-- **Credit line.** "Another class's record, invented for practice." If the class has a spare real month of dated squares kept by another class or school, use it and credit it.
+- **Credit line.** "Another class's record, invented for practice." Use only these invented records: the W keys are worked from them.
 
 ## Forecast cards
 
-- **Page A.** A storm cloud and a clock at late morning over a pond with a picnic blanket. Then a picture of dark clouds now. Then two town rows of small bolt squares: Hill has nine, Lake has one. Cards: plan the picnic indoors first, stay out until thunder, go into the school building, stand under a tree.
-- **Page B.** A school garden and an afternoon clock; the same four cards, but the first reads plan to be indoors first.
+- **Page A.** A storm cloud and a clock at late morning over a pond in Hill with a picnic blanket (said aloud: the pond is in Hill). Then a picture of dark clouds now. Then two town rows of small bolt squares for the same summer: Hill has nine, Lake has one. Cards: plan the picnic indoors first, stay out until thunder, go into the school building, stand under a tree.
+- **Page B.** A school garden in Hill (said aloud) and an afternoon clock; the same dark clouds and town rows as page A; the same four cards, but the first reads plan to be indoors first.
 
 ## Day 31 exit cards (held back)
 

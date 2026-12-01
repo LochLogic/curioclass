@@ -14,4 +14,4 @@ Pairs of pictures, a wrong idea beside a right one. Plain black line drawings on
 - **C, "the sunflower eats the water".** The goat eating grass beside the sunflower being watered. The teacher says: "Animals eat. A plant is not fed a meal." Day 35, with D.
 - **D, "they all eat the same".** The cow with hay beside the cat with fish. Match each animal to its food card. Day 35, then day 36's warm-up for a child who missed the day 35 exit.
 
-A group is repaired in five minutes with the teacher when it is the larger one; the other children use these cards in pairs.
+Print A and B on one sheet and C and D on another; hand out C and D only after the day 34 exit. A group is repaired in five minutes with the teacher when it is the larger one; the other children use these cards in pairs.

@@ -11,15 +11,15 @@ Said aloud to be invented. Plain black line drawings on white, thick lines, no s
 
 ## Plan 1. The bare field edge
 
-Six small houses are drawn along the edge of a bare field beside a road. Behind them stands the patch of eight trees, untouched, with small flowers at the foot of the trees.
+Six small houses are drawn along the edge of a bare field beside a road. Behind them stands the patch of trees, untouched, with small flowers at the foot of the trees.
 
 ## Plan 2. The wooded patch
 
-The same six houses are drawn inside the patch of trees. Seven of the eight trees are crossed out as "cut"; one tree is left standing. The bare field lies empty beside it.
+The same six houses are drawn inside the patch of trees, and the trees where they stand are crossed out as "cut". The bare field lies empty beside it. Tree counts for the artist are in the teacher key.
 
 ## What happens
 
-Pairs mark what each plan changes (a crayon circle) and what it leaves standing (a tick). They count the trees left on each plan by touching each once, and say the last number. A rotating six says which plan leaves more living things in place, and why, from the picture.
+Pairs mark what each plan changes (a crayon circle) and what it leaves standing (a tick). They count the trees left on each plan by touching each once, and say the last number. A rotating six says which plan they would pick, and why, from the picture.
 
 ## The small cup
 
