@@ -34,7 +34,11 @@ On day 9 the largest error group works with you; the others use repair cards. If
 
 ## Scoring
 
-Record each component on the record sheet as shown, shown with help, not yet seen. Score a child's first unaided performance at the sitting. Unsafe or absent performance is not observed, not a misconception. Accept pointing, dictated words and home-language reasons. Adults may steady equipment but never supply the plan or the action; record physical help as shown with help. Reading a card aloud or enlarging a picture is access, not help. A wrong unaided answer, or none, is not yet seen.
+Record each component on the record sheet as shown, shown with help, not yet seen. Record a child's first unaided performance at the sitting, with a two-word comment on the mat, and never erase it. After class on day 9, score each part from the first record and the revision: a revision after the comment alone is shown; one made in your repair group is shown with help. Unsafe or absent performance is not observed, not a misconception. Accept pointing, dictated words and home-language reasons. Adults may steady equipment but never supply the plan or the action; record physical help as shown with help. Reading a card aloud or enlarging a picture is access, not help. A wrong unaided answer, or none, is not yet seen.
+
+## 20-minute periods
+
+Days 5 and 6 keep ten teaching minutes. Day 5: your bump and pass-by at one lane (4), what changed and the chart (3), the exit (3); cut the hand stop and the warm-up repair. Day 6: one class change chosen by pointing (1), two volunteers test it at one lane (4), the chart (2), the exit with three heard (3); in a folded year the loaded-box pull is that test. In each day's other ten minutes, three groups do items 3 and 4 (2.5 minutes a group, 2.5 set-up and clean-up). Day 8: two set-up minutes, then groups 1 to 4 do items 1, 2, 5 and 6 at 4.5 minutes each. Day 9: one set-up minute, groups 5 and 6 at 4.5 minutes each, then feedback 2, revise and repair 5, fresh case 3. Day 9's repair counts letters from days 5 to 8, including the day 5 and 6 repairs cut above.
 
 ## Safety and supplies
 
