@@ -26,7 +26,7 @@ Card A4. A drawing of a kitchen in a made-up colony in 1650. A girl hauls up wat
 Ask: Dossier A, drawing. Name one thing about work or home that has changed since then.
 
 Card A5. Law card, real. In 1641 Massachusetts made slavery legal. (City of Boston Archaeology.)
-Ask: Dossier A's law card and B's Atkins record. Was slavery legal only in southern colonies?
+Ask: Dossier A, law card. Was slavery legal only in southern colonies? Name a colony in your answer.
 
 Card A6. Port X has deep, sheltered water. Ships load at its docks. Shipwrights and traders work there.
 Card A7. Port Y has a sheltered river mouth. Ships load at its quay. Net makers and sellers work there.
@@ -50,7 +50,7 @@ Card B2. Two towns quarreled over a boundary. In the fight that followed, a stor
 Ask: Dossier B, cause card. Name the effect and its cause.
 
 Card B3. Atkins record, real. Zipporah Potter Atkins lived from 1645 to 1705. She was a free Black resident of Boston. In 1670 she bought a house. (City of Boston Archaeology.)
-Ask: Dossier B, Atkins record. What does it show about Africans in Massachusetts?
+Ask: Dossier B, Atkins record. What does it show about Black people in Massachusetts? Name the person.
 
 Card B4. Seloy card, real. In 1565 Spanish colonists settled at Seloy, a Timucua town in what is now Florida. The Spanish made a Timucua council house into a fort. Relations worsened, and in 1566 the Timucua attacked it. (Florida Museum.)
 Task 8 uses this card.

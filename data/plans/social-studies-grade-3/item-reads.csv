@@ -27,6 +27,9 @@ s01-E4b,3149066a6f647b69,014bfc2e88ac9ab7,owner-accept-social-studies-grade-3-u1
 s01-E4c,01b37c636a036abc,043539acd8038b30,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,courses/social-studies-grade-3/u01-2/d004.md=e014aad101bb9465
 s01-E5,cc29879825b541f5,1908b3ace805a96e,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
 s01-E5b,ed5353d334e8b7cc,f3095853045c0355,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,courses/social-studies-grade-3/u01-2/cards-exits-3-6.md=153a2392a7616a59
+s01-E20b,afd8a932c2346674,e237a4b3f4d96024,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
+s01-E21b,44254f91daa9d69c,84fb042f5281b584,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
+s01-E22,d07ec5032d9067ba,269844544d930150,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
 s01-E7,5688e19259c9811b,239f650eb0fbca9b,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
 s01-E7c,ef6a7e80dd5aa93d,7fe74c2b8e516af7,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,courses/social-studies-grade-3/u01-3/d007.md=eb0cf61449c210e7
 s01-E8,6089e014300e578a,2d3a0550947f6fc2,owner-accept-social-studies-grade-3-u1-2026-12-01,2026-12-01,
@@ -169,6 +172,17 @@ s05-E103,7b1ab1cc466a1d04,a0b118ea318649be,owner-accept-social-studies-grade-3-u
 s05-E106,956b41f87a32ab3a,5b04b71682b4fd3e,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-5/cards-exits-106-110.md=eccdfbf9731bd499
 s05-E107,7110dfda329a5cd9,a7383f0c8047adc6,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-5/cards-exits-106-110.md=6fe9856804175d3d
 s05-E110,5035a7ec9cb67604,a45c304503bcacec,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-5/cards-exits-106-110.md=d4a093334533c0b6
+s05-E111b,e8af9a3ab008bf69,1e43bf79cb1f5c08,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-6/cards-exits-111-112.md=00bd87c93680dced
+s05-E112,db3d454cd856c6ae,507076e6d8e6ebc1,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-6/cards-exits-111-112.md=03aaad88710f0c87
+s05-E113,9be69d3c7f922179,79b968a3d9b96b13,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=0d6ef51c60ff89f5
+s05-E113b,1402331c2373e8c3,cbd3ce4f71cf1c76,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=450666ec08c0aa6f
+s05-E114,23604a1d05b3ce63,ca8f07a34735db38,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=6752f37e502b7b21
+s05-E114b,075545f2864fca14,4322f89892f3eee4,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=7e2d8b3f32e2a1ed
+s05-E115,375b7608dd9117cc,e4f5c5af4f228c5b,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=70a6d5cbb47bc4e9
+s05-E115b,5e53080d1deff8ef,f4a83e19836c4d4b,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-7/cards-exits-113-116.md=6f1f989a401d482b
+s05-E117,7f3d0cfa288f23f4,460558c494e2e643,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/cards-exits-117-119.md=3d38ecfddfe4d830
+s05-E119,2f30bc2321f04478,388a4b820bbca06e,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/cards-exits-117-119.md=850827e585d79b81
+s05-E119b,36f368df0d156661,0fd8a98144bbfc54,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/cards-exits-117-119.md=43ffad7622985035
 s05-E90b,f048a7fa19bf5070,43c889a5b22958b1,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-1/cards-exits-90-92.md=1cdbbdca8fa7c5f2
 s05-E91,9ab7f03c4459e91b,47e2d506e016cb63,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-1/cards-exits-90-92.md=bc39cd5b306bdedf
 s05-E92,bc4e09b2cf1635fd,7680622554a088e9,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-1/cards-exits-90-92.md=2717bcf641bdb412
@@ -182,3 +196,20 @@ s05-M2b,9555320194dbfbef,9f36f1f7be0483a9,owner-accept-social-studies-grade-3-u5
 s05-M3,76e8a2727d1635b6,8a3e9eb3a7d69a4b,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-4/d105.md=ea8191fa3e284830; courses/social-studies-grade-3/u05-4/packet-day105.md=47653ad38a7f0725
 s05-M4,326e9dee5bf004fd,86d08a01ecf05dc1,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-4/d105.md=ea8191fa3e284830
 s05-M4b,4923a03e2b78c697,412d9df535ca970d,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-4/d105.md=ea8191fa3e284830
+s05-Q1,b97a23c84409a7bb,1b6e8fa7d52f130c,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=6ae8c0a40b843f37
+s05-Q1b,7144ec1ec8b5a7c9,b84c6a9f4a6076e6,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=12417faf095067f4
+s05-Q2,27a589cc804a9042,ed451edfb0e71598,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=59e5031ab94c5170
+s05-Q2b,2745e638ac330e82,021898c797552387,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=7138fd088ca1626f
+s05-Q3,971cd9bd8627a27d,62e379320037fd60,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=9a3730a7eb2e40e0
+s05-Q4,0596ab77116d2e72,0fc9198e6f162c7f,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=f852632b70c288a8
+s05-Q6,7868dc77fd6794e2,2b59d68fedf49dd8,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=5da6a159b982c6a2
+s05-Q6b,95f6beb4892d9e5f,17ef6a8eca55895d,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=8017b4641049049a
+s05-Q8,ca1da5497405e784,b0a02ae3c879477a,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-Q8d,7751fca671191270,47f400f513128d81,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d; courses/social-studies-grade-3/u05-8/packet-day120.md=24692afd2c3e4f1c
+s05-R1,c9f2599e2850ca96,1b4d122ecdba98a7,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R1b,256b8823b2afc528,403bd7e88ad45105,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R2,206035d0a5ce78ee,71c81867e3685961,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R3,be771f136d12d78c,9cc2dde8e8f7a62d,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R4,7c84bea8a7d23b66,4b68249e476ab333,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R6,4465e4c73f87d072,8d0ea9a8bf930906,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
+s05-R7,8d4aa30ad53f8121,83aae5c2fecb7171,owner-accept-social-studies-grade-3-u5-2026-12-01,2026-12-01,courses/social-studies-grade-3/u05-8/d120.md=e1476574947c8f5d
