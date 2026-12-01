@@ -18,8 +18,8 @@ Same-kind marigolds given enough water grow 12 and 13 centimeters. Matched plant
 
 Two same-kind ducklings ignored a bell. After the bell sounded before every feeding, both ducklings come to it.
 
-A short-marigold family and a tall-marigold family. Under matched enough water, parents and young share the family's shorter or taller pattern. Limited water lowers the young in both families.
+Family A has short marigold parents. Its young grow 8 and 9 centimeters with enough water, 4 and 5 with too little. Family B has tall marigold parents. Its young grow 14 and 15 with enough water, 9 and 10 with too little. Light, age, soil and spacing are matched.
 
 ## Your task
 
-Explain the water effect, the learned response and the combined influences. Pick the observations. Give the reason each one matters.
+Explain what each record shows. Pick the observations. Give the reason each one matters.
