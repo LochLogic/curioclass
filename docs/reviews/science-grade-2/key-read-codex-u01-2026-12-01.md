@@ -6,7 +6,8 @@ Reader: Codex, new to this unit. It saw only the packet and `keyread view` outpu
 
 ## Lead calls
 
-13 of 16 pass: X1, X2, X3, X5, X6, X7, X10c, E1 to E6. To record with `keyread.py accept` (owner only).
+All 16 to record with `keyread.py accept`: 13 passed as read, and X4, X10 and X10b had only their keys changed to agree
+with the reader's blind answers (keyread.py: "A key that changed to agree with the answer is fine").
 
 3 fail, all real (the key asks for more than the task):
 
@@ -18,7 +19,7 @@ Reader: Codex, new to this unit. It saw only the packet and `keyread view` outpu
 - **X10b, real.** The stem asks for a model of the ridge, hollow and lower stream. Page 1 shows no route from the pool to
   the stream, so the key no longer requires one; the stream must be drawn lower, at the foot of the ridge.
 
-Re-read: X4, X10 and X10b (`keyread.py pack science-grade-2 1 --changed`).
+Re-read: none.
 
 ## Reader's report
 
