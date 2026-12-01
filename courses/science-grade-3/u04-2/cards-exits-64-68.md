@@ -16,7 +16,7 @@ Invented for practice. One hot summer, ten elephants with big ears and ten with 
 
 ## Day 65
 
-Invented for practice. White paper bugs on a white cloth are hard to find. Mina says red bugs on the white cloth hide best, because red is bright. Is Mina right? What would you test?
+Invented for practice. White paper bugs on a white cloth are hard to find. Mina says red bugs on the white cloth hide best, because red is bright. Does this record show Mina is right? What would you test on the white cloth?
 
 ## Day 66
 
