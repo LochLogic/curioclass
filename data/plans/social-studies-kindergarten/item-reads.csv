@@ -1,0 +1,27 @@
+item_id,task,key,run,date,pages
+s01-E1,13cc6af3dd44c1ec,b145e200f64a5169,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/d001.md=a203b2e06d1bd311; courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463; courses/social-studies-kindergarten/u01-3/d009.md=1f68752fe4a90598
+s01-E2,19554ffa89966502,440b4b04e99d7e1e,social-studies-kindergarten-u01-20261201-8,2026-12-01,courses/social-studies-kindergarten/u01-2/d005.md=6796e81c669bd3fd; courses/social-studies-kindergarten/u01-3/d007.md=ed8fa0caa5f21235; courses/social-studies-kindergarten/u01-3/d008.md=af7185f097eb66e7; courses/social-studies-kindergarten/u01-3/d009.md=1f68752fe4a90598
+s01-E3,bce72c055322fc2b,12547b845d0b9a43,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463
+s01-E3b,87bd9f2dac026d8f,40cde20d5acfb6be,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463
+s01-E4,bdba9ac8895e4b9e,9c966987ef9412cc,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463
+s01-E5,b8fd6198d844a7e8,ffb022faa7e4f72c,social-studies-kindergarten-u01-20261201-4,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463; courses/social-studies-kindergarten/u01-3/d007.md=ed8fa0caa5f21235; courses/social-studies-kindergarten/u01-3/d008.md=af7185f097eb66e7; courses/social-studies-kindergarten/u01-3/d009.md=1f68752fe4a90598
+s01-E6,9256471cd0ec4ec7,4f6dd8a3d11cb63f,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463
+s01-E7,07db20d53bc58191,274b88891c46122f,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-day9-check.md=9314c760eaab2463
+s01-E8,75d8cdb046cb124c,8c9b869954c59e03,social-studies-kindergarten-u01-20261201-2,2026-12-01,
+s01-R1,6ad1b9af4f706dfe,bc32eb6fbef1d9c7,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/d001.md=a203b2e06d1bd311; courses/social-studies-kindergarten/u01-1/readiness.md=2ea4472b6ba4b72f
+s01-R2,443cc542d61d6cca,30013a74273ea92d,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-1/readiness.md=2ea4472b6ba4b72f
+s01-R3,2dcb89af02943b70,c7ad44e519110b7b,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/d001.md=a203b2e06d1bd311; courses/social-studies-kindergarten/u01-1/readiness.md=2ea4472b6ba4b72f
+s01-X1,0abbce13a76d7d1d,35e341b26f8173d7,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/cards-exits-1-2.md=a89c0642e8677dbe; courses/social-studies-kindergarten/u01-1/cards-room.md=087787ccd4cfb495; courses/social-studies-kindergarten/u01-1/d001.md=a203b2e06d1bd311
+s01-X10,10596f91f8975946,eb0bf24d99e17574,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9
+s01-X1b,6821d3631c62d713,3a460e7c3b0f829a,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/cards-exits-1-2.md=a89c0642e8677dbe; courses/social-studies-kindergarten/u01-1/d001.md=a203b2e06d1bd311
+s01-X2,7a1ab8a37efd4ffd,f5396eb33864f8c0,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-1/cards-exits-1-2.md=a89c0642e8677dbe
+s01-X3,32c21eb87650b48d,6533343b9ff4efbb,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-2/cards-exits-3-5.md=70f0d5638b4dbc4c
+s01-X4,6c25e8bab34f146c,0d83c8e7e34e1a6f,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-2/cards-exits-3-5.md=70f0d5638b4dbc4c
+s01-X5,03147acc091e2760,97f954d8e3e50168,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-2/cards-exits-3-5.md=70f0d5638b4dbc4c
+s01-X5b,9872c6dc8f485cfc,143c70fb3463e1d5,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-2/cards-exits-3-5.md=70f0d5638b4dbc4c
+s01-X5c,b5190ac12b5b0c3c,0fe61ee90612b0fd,social-studies-kindergarten-u01-20261201-1,2026-12-01,courses/social-studies-kindergarten/u01-2/cards-exits-3-5.md=70f0d5638b4dbc4c
+s01-X6,5b1d955e1cb7886a,e2c769c764a6be70,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9
+s01-X7,e16a8ce43c6d682e,7da2d90c1008cfbd,social-studies-kindergarten-u01-20261201-4,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9; courses/social-studies-kindergarten/u01-3/d007.md=ed8fa0caa5f21235
+s01-X8,643ee5b5cc53cc96,51aa261c39f965e5,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9
+s01-X8b,b3a058d9947284bf,79010efca052a217,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9
+s01-X8c,8ec8051b58dada4f,a3f03f664020b9f2,social-studies-kindergarten-u01-20261201-2,2026-12-01,courses/social-studies-kindergarten/u01-3/cards-exits-6-10.md=4d1784d40c2194b9

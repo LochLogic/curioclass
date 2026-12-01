@@ -189,14 +189,14 @@ env.globals['map_live'] = MAP_LIVE
 # Course and unit pages from the course frames (docs/SITE-DESIGN.md, approved 2026-11-14, Desk card q-baseline-1;
 # scripts/course_pages.py). Hidden until Cory says: only --courses builds them (never --preview, never the deploy
 # command), and while course_pages.SHOWN is False they are noindex, out of the sitemap, search, menus and find pages,
-# and listed in .assetsignore so no deploy uploads them. Setting SHOWN = True there turns all of that around.
+# and listed in .assetsignore so no deploy uploads them. Listing a course in SHOWN_COURSES there shows that one course.
 COURSES_LIVE = '--courses' in sys.argv
 if COURSES_LIVE:  # imported only then, so a deploy build never reads the frames
     import course_pages  # noqa: E402
     env.globals['grade_name'] = course_pages.grade_name
 COURSES_SHOWN = COURSES_LIVE and course_pages.SHOWN
 env.globals['courses_shown'] = COURSES_SHOWN
-course_list = course_pages.load() if COURSES_SHOWN else []
+course_list = [c for c in course_pages.load() if c['shown']] if COURSES_SHOWN else []
 # Recess (docs/GAMES.md): the game shelf at /recess/ and a page per game. A game is live once tools/<id>/tool.json
 # exists (the same Sign-off rename as tools) and its bundle is built; it plays at /recess/<id>/play/. The shelf joins
 # the nav, the sitemap and search once one game is live. --recess previews it: a built draft counts as live there.
@@ -1013,7 +1013,7 @@ if COURSES_LIVE:
     _courses, _n = course_pages.build(DIST, env=env, render=render)
     if COURSES_SHOWN:
         index += [{'t': c['title'], 'u': c['url'], 'g': course_pages.grade_name(c['grade']), 's': c['subject_label'],
-                   'f': 'Course', 'w': '', 'c': '', 'd': c['lede'], 'b': True} for c in _courses]
+                   'f': 'Course', 'w': '', 'c': '', 'd': c['lede'], 'b': True} for c in _courses if c['shown']]
     print(f"{_n} course and unit pages -> {DIST / 'courses'} ({'shown' if COURSES_SHOWN else 'hidden'})")
 # The Front Office and Show Your Work (scripts/front_office.py): the curriculum top to bottom for administrators, built
 # on every build (Cory, 2026-11-17: live as a draft), six files, noindex and out of the sitemap, search and menus.
@@ -1065,5 +1065,5 @@ shutil.copyfile(ROOT / 'site' / 'funding.json', DIST / 'funding.json')
 (DIST / '.assetsignore').write_text('.assetsignore\nlibrary/*/art/*.jpg\ntopics/*/words/art/*.webp\nfront-office/docs/*\n',
                                     encoding='utf-8')
 if COURSES_LIVE:  # the hidden course pages: noindex header and kept out of the upload (written after _headers above)
-    course_pages.hide(DIST)
+    course_pages.hide(DIST, _courses)
 print(f'{pages} pages, {len(built)} built tools, {len(bench)} on the bench, {len(sitemap)} in sitemap -> dist/')

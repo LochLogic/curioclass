@@ -83,12 +83,12 @@ MARKS = ['item_id', 'task', 'key', 'run', 'date', 'pages']
 NOTES = ('not settled: ', 'answer seen before reveal: ', 'not solved: ')      # close writes these; only a new read clears them
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
-KEYHEAD = re.compile(r'answer|teacher|scor|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|private', re.I)
+KEYHEAD = re.compile(r'^keys?\b(?! cards?\b)|\banswers?\b|\bteacher|\bscor(?:e|es|ed|ing)\b|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|\bprivate\b', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
 KNOWN = re.compile(r'text\b|reserved|reading notes|sources|origin|retired|.*teacher', re.I)   # a text file's ## headings
 TEACHER = re.compile(r'[\s>*_]*teacher[ -]only\b', re.I)                                 # a paragraph that opens like this
-KEYLINE = re.compile(r'^[\s>*|_-]*(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
+KEYLINE = re.compile(r'^[\s>*|_-]*(?:(?:right|correct|expected|model|best)\s+)?(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
 
 
 def read_csv(p):
@@ -999,6 +999,14 @@ def self_test():
         finally:
             globals()['unread'] = seen
     ROOT = keep
+    # blind view headings and lines (2026-12-01): a child-facing heading that only contains "answer" or "scor" stays;
+    # key headings and "Right answer:" lines go
+    for t in ('Day 6 exit card: answering what was said', 'Cycle 2 written check (day 10, 15 minutes, unscored)',
+              'Key cards for the children\'s models'):
+        assert not KEYHEAD.search(t), t
+    for t in ('Key for the sorting table', 'Answer key', 'Key (teacher)', 'Scoring', 'Look-fors'):
+        assert KEYHEAD.search(t), t
+    assert KEYLINE.match('**Right answer:** The gannet.') and not KEYLINE.match('Answer your assigned card.')
     print('keyread self-test: ok')
 
 

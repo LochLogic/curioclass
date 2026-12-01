@@ -33,4 +33,6 @@ Picture: children on the rug, hands raised. The puppets lie on the table. The ba
 **Scene 7 (page 8).** Caption: "Now Kim puts the puppets back in the basket."
 Picture: Kim lifting a paper-bag puppet into the basket; other puppets already inside; the table nearly bare.
 
-**Answer map for after class.** Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim).
+## Answer key for after class (teacher only)
+
+Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim).

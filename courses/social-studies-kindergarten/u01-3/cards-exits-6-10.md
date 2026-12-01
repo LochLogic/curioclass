@@ -9,7 +9,7 @@ credit: ours
 
 Day 9 has no exit card. Each card is marked by every child (circle, point or draw a line) and a spoken part is heard from the day's group of six. Print "invented for practice" in small letters at the bottom of each. None reuses a picture from the talk-rule pictures, the reply cards, the two-view cards or the teaching card.
 
-## Day 6 exit card: answering what was said
+## Day 6 exit card: replying to an idea
 
 **Picture:** Three small pictures in a row, each in a circle. (a) Two children: one points at a row of scarves on a low hook; the second points at the same scarves with a smile. (b) A paper-bag puppet sits perfectly still, facing front, a small blank bubble above. (c) A child points at a toy truck, with the first child's scarf bubble behind.
 
@@ -19,11 +19,11 @@ Day 9 has no exit card. Each card is marked by every child (circle, point or dra
 
 **Picture:** A left column of two puppets, Moss (round head) and Wren (a tall head with a curl). A right column of two reason pictures, in a different order: a quiet room with one child listening; a table with paper and crayons ready. Space for a line from each puppet to its reason.
 
-**Mark:** Draw a line from each puppet to its reason. **Spoken:** "How are their ideas alike or different?"
+**Mark:** The teacher says: "Moss wants drawing first, because the paper is ready. Wren wants listening first, because the room is quiet." Draw a line from each puppet to its reason. **Spoken:** "How are their ideas alike or different?"
 
 ## Day 8 exit card: the sand table
 
-**Picture:** Two children reaching for one blue bucket at a sand table. Beside the table a plain turn card shows two dots and an arrow. Below: three rule pictures in circles. (a) One child scooping at the sand table while the second child waits with a hand out, a bucket beside them. (b) The bucket on a high shelf. (c) Two hands pulling at one bucket from opposite sides.
+**Picture:** Two children reaching for one blue bucket at a sand table. Beside the table a plain turn card shows two dots and an arrow. Below: three rule pictures in circles. (a) One child scoops with the blue bucket while the second child waits, pointing at the turn card. (b) The bucket on a high shelf. (c) Two hands pulling at one bucket from opposite sides.
 
 **Mark:** Circle the rule picture that helps. **Spoken:** "Which rule helps this group? Why do you think so?" Then a partner asks a why-question and the child answers.
 
