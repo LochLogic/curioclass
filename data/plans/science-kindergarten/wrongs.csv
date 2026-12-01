@@ -67,22 +67,22 @@ s02-F3b,Touches the big tree.,,,H,takes a tree for shelter in thunder
 s03-X20,Says a bigger ramp.,,,B,names a tool in place of what people want
 s03-X20,"Says just build it, with no want named.",,,A,starts to build before saying what is wanted
 s03-X21,Says build a longer ramp instead of stating the problem.,,,A,starts to build before finding out
-s03-X21,Says what color the car is.,,,,"a fact the problem cannot use; no register letter fits, record shown with help"
+s03-X21,Says what color the car is.,,,,"a fact the problem cannot use; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X22a,Touches yes.,,,C,takes a farther stop as a faster start
 s03-X22a,Says it went farther so it was faster.,,,C,takes distance for how it started
 s03-X22b,Lays the ramp on a tall stack of books.,,,,"not a low ramp; no register letter fits, record shown with help once one book is taken away"
-s03-X22b,Points the ramp away from the cup.,,,,"the ramp does not aim at the target; no register letter fits, record shown with help"
+s03-X22b,Points the ramp away from the cup.,,,,"the ramp does not aim at the target; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X22c,Points to the stickers or the ramp.,,,E,lets the look of the ramp outweigh the result
 s03-X22c,Says it looks good so it worked.,,,E,ignores the result picture
-s03-X23,"It will reach, because it reached before.",,,F,takes the successes for always
+s03-X23,"It reached before, so it always will.",,,F,takes the successes for always
 s03-X23,Says it will always reach.,,,F,one trial treated as proof
 s03-X23,Says it will reach and gives no picture.,,,,"no reason from the pictures; no register letter fits, record shown with help once a picture is pointed to"
 s03-X24a,"I move the bumper closer to the path, with a gap.",,,D,a nearby bumper is taken as the cause of the turn
-s03-X24a,Says make the truck go faster.,,,,"changes the truck, not the bumper; no register letter fits, record shown with help"
+s03-X24a,Says make the truck go faster.,,,,"changes the truck, not the bumper; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X24b,Touches the mark well before the bumper.,,,D,places the turn before the contact
 s03-X25a,Touches the wide new shelf.,,,B,a favorite fix is named in place of the want
 s03-X25b,Says build a shelf now.,,,A,builds before finding out
-s03-X25b,Asks about something that has nothing to do with the box.,,,,record shown with help; the question goes on the not-on-this-page card
+s03-X25b,Asks about something that has nothing to do with the box.,,,,"record not yet seen, or shown with help after a prompt; the question goes on the not-on-this-page card"
 s03-X26a,Says the guide did what Pip wanted.,,,E,lets the look of the guide outweigh the result
 s03-X26a,Says the guide is neat and strong.,,,E,ignores the result picture
 s03-X26a,"Says it did not, with no picture as the reason.",,,,"no reason from the result; no register letter fits, record shown with help once the picture is pointed to"
@@ -92,10 +92,10 @@ s03-X28a,Says the guide is neat.,,,E,ignores the result picture
 s03-X28b,Touches a spot near the guide before the touch.,,,D,places the turn before the contact
 s03-P1a,Says build a wall now.,,,A,builds before finding out what is wanted
 s03-P1a,Asks something the cards do not hold.,,,,"kept on the not-on-this-page card; marked shown, never an error"
-s03-P1b,Draws the mark in the wrong place.,,,,no register letter; record shown with help
-s03-P1c,Touches the ball in the walking strip.,,,,no register letter; record shown with help
+s03-P1b,Draws the mark in the wrong place.,,,,"no register letter; record not yet seen, or shown with help after a prompt"
+s03-P1c,Touches the ball in the walking strip.,,,,"no register letter; record not yet seen, or shown with help after a prompt"
 s03-P2a,Draws a favorite ramp or tool and no want.,,,B,a tool is named in place of what people want
-s03-P2b,"Touches is tall, is red or is shiny.",,,,no register letter; a feature the wanted change does not need; record shown with help
+s03-P2b,"Touches is tall, is red or is shiny.",,,,"no register letter; a feature the wanted change does not need; record not yet seen, or shown with help after a prompt"
 s03-P2c,Says build first and find out after.,,,A,builds before finding out
 s03-M1a,Marks a start from where the ball stopped.,,,C,reads the stopping place as the start
 s03-M1b,"Says yes because it went farther, with no start watched.",,,C,takes distance for how it started
@@ -295,7 +295,7 @@ c1-W1b,Touches square 5 twice and says six.,,,F,counts one square twice
 c1-W2b,Says afternoons are always cooler.,,,G,makes a rule that the records contradict
 c1-W3b,Touches the shorter row because its squares are bigger.,,,,a comparison miss; sorts to no group
 c1-F1b,Asks what the weather was yesterday.,,,L,asks the forecast about the past
-c1-F2b,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record shown with help"
+c1-F2b,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record not yet seen, or shown with help after a prompt"
 c1-F4b,Says the page means the storm must come.,,,H,takes a forecast for a guarantee
 c1-F4b,Says every town has the same storms.,,,I,ignores the town rows
 c1-F3b,Touches stay out until thunder.,,,J,waits for danger before getting ready
