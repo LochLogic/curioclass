@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Pup in a Hut
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr6
 - author: Curio Class
@@ -19,6 +21,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: A Pup in a Hut (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -55,3 +58,4 @@ Picture: Ben bends and looks inside the hut. A small brown pup looks back at him
 Tess had a nap in the hut!
 
 Picture: Close on the hut. Tess, a pup, curled up asleep on a blanket.
+<!-- reading-text:end -->

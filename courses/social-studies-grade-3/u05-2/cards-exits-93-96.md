@@ -11,7 +11,7 @@ Print "made up, for practice" on every invented card. The teacher reads each ste
 
 ## Day 93: Encounter Card (made up)
 
-A ship sails west because its owners hope to trade in far lands. It reaches a coast where people live. Traders swap tools for corn.
+Before a ship sailed west, its owners loaded it with tools. They wanted to bring other goods home. At a coast where people already lived, the sailors traded some tools for corn.
 
 Ask 1: Encounter Card. Name one effect of this meeting.
 Ask 2: Encounter Card. Why did the ship sail west?
@@ -24,7 +24,7 @@ Ask: Cabot Route Card. Draw his route with an arrow.
 
 ## Day 95: Accounts Exit Pair
 
-Read aloud once. Smith, 1616: "where wee founde some habitations and corne fields: they report a great Riuer, and at least thirtie habitations, doo possesse this Countrie." Plain summary: Smith heard of a great river and at least thirty homes with cornfields.
+Read aloud once. Smith, 1616: "where wee founde some habitations and corne fields: they report a great Riuer, and at least thirtie habitations, doo possesse this Countrie." Plain summary: Smith saw some homes and cornfields. People told him about a great river and at least thirty homes.
 
 Massachusett Tribal Life, as a nation's own words: children kept birds away from the fields.
 

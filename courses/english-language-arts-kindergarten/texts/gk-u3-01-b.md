@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # What a Tree Needs (Living Things, part b)
+<!-- reading-text:end -->
 
 - text_id: gk-u3-01-b (part of gk-u3-01, Informational read-alouds on living and nonliving things and on trees)
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: days 82, 83 (whole and reread), 84 (the growth line), 85, 86, 88, 118; named for the fact children locate on day 87
 - what it must carry: roots take in water; leaves use light, air and water to make food; a tree grows over many years; a tree makes seeds; a truck and a rock are not living; because and so links, and first, next and then; no claim that plants eat soil or that moving makes a thing alive
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -58,6 +61,7 @@ A tree needs water, air, light and soil. But who needs the tree? That is our nex
 Picture: A tree with arrows linking roots, leaves and trunk. Two children point at the tree and talk.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - Texas A&M Forest Service, How Trees Grow (roots take in water and minerals and anchor the tree; leaves use light, air and water to make food; growth over years; new leaves open each spring). https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ checked: 2026-11-19

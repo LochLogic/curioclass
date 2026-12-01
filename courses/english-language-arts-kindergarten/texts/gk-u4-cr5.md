@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Cat Can Sit
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr5
 - author: Curio Class
@@ -19,6 +21,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: A Cat Can Sit (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -55,3 +58,4 @@ Picture: Tim holds the nut between his front paws.
 Then Tim can sit.
 
 Picture: Tim sits on the rug again, the nut beside him.
+<!-- reading-text:end -->

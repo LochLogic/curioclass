@@ -15,7 +15,7 @@ Each exit is one paper card every child marks (day 78) or a card with a spoken q
 
 **Mark (one ask):** Circle what the pictures show: "chalk came back after the sign" or "the sign made the chalk come back." Each choice has a small picture.
 
-If the class's own action involves chalk, use the reserved alternate: the same three dated pictures of an invented class's mitten basket, with the same two choices.
+If the class's own action involves chalk, use the reserved alternate: the same three dated pictures of an invented class's mitten basket. Read aloud: "A class put up a sign about mittens. On Monday the basket was empty. On Wednesday it held two mittens. On Friday it held five." Circle: "the mittens came back after the sign" or "the sign made the mittens come back."
 
 ## Day 80 exit card: the lending shelf
 

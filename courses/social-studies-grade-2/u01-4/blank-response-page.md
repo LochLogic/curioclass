@@ -11,15 +11,15 @@ Name ______________________
 
 The teacher reads each question once. Circle, point, draw or write a word. You may pass.
 
-**Willow Garden Map**
+**Map questions**
 
 1. The title tells me ______________________
 2. The key tells me ______________________
 3. The rose tells me ______________________
 4. After the turn, north is toward the ______ of the card.
-5. Each length is ______ paces.
+5. One length on this map means ______________________ in the garden.
 6. From the gate to the shed it is ______ paces.
-7. Two ways people use the land: ______________________
+7. Two ways people use the land or water: ______________________
 
 **Map X and Map Y**
 
@@ -42,5 +42,5 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 2 This is the nicest garden anywhere.
 
 17. Which can be checked on the map? 1 2
-18. The map can help me find out ______________________
+18. One other thing the map can help me find out: ______________________
 19. The map cannot show ______________________

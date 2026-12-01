@@ -11,7 +11,7 @@ Each card is marked by every child, then one spoken part is heard from the day's
 
 ## Day 13 exit card: a courtyard and its graph
 
-**Picture:** A courtyard picture seen from above, with two benches and five trees drawn where they stand. Below it, an empty key of two lines.
+**Picture:** A courtyard seen from above, drawn on a three by three grid. Top row: tree, bench (with a blank space on it), tree. Middle row: tree, open space, tree. Bottom row: bench (with a blank space on it), tree, open space. Below it, an empty key of two lines: Bench ____, Tree ____.
 
 **Mark:** In the key, draw one symbol for a bench and one for a tree. Then draw your bench symbol on each bench in the picture. **Spoken:** "Which positions should a map of this courtyard keep?"
 

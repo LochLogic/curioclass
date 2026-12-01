@@ -22,7 +22,7 @@ A map of two made-up towns. Read it with the key. Print "made up, for practice" 
    +- - - - - - - - - - - -+               +- - - - - - - - - - - - - - -+
 ```
 
-Key: :::: the town's land. [#] the town hall. - - - a state border.
+Map symbols: :::: means town land. [#] means town hall. - - - means state border.
 
 Pine Landing lies along a river.
 Gull Bay lies around a bay.
@@ -44,39 +44,39 @@ Source: the Narragansett Indian Tribe's own website.
 
 Ask: Record B. Who leads the Narragansett Indian Tribe today?
 Ask: Record B. Describe one thing the Narragansett Indian Tribe shares.
-Ask: Name the source that shows that contribution.
-Print the unit question here, at the top of the box.
-Ask: Records B and D. Write one claim that answers our unit question.
-Ask: Record D. Give a detail from D that supports your claim.
+Ask: Whose website tells about the tutoring, counseling and workshops?
+Our unit question is "How have the Native nations of our region shaped this place, then and now?" Today we compare an example from our region with one from Wisconsin.
+Ask: Records B and D. How have Native nations shaped places in the past and today? Write one claim that fits both records.
+Ask: Record D. Give one detail from D that supports the part of your claim about the past.
 Ask: Record B. Give a different detail from B that supports your claim.
 
 ## Page 3: Record C, Sugar Camp Record (made up, for practice)
 
 Maple County is a made-up place. Print "made up, for practice" at the top.
 
-Each spring, families in Maple County tap sugar maple trees. They camp near the trees in a sugar camp. They boil the sap at a mill beside the creek. Boiling needs creek water and wood. In summer the families go back to their farms.
+Each spring, families in Maple County tap sugar maples. Their sugar camp stands between the maple trees and a creek. At camp, a mill stands beside the creek. Boats bring firewood up the creek to the mill. Families use the wood to heat the sap until it thickens into syrup. In summer the families go back to their farms.
 
 Ask: Record C. In which season do people use the sugar camp?
 Ask: Record C. What do people do at the sugar camp?
 Ask: Record C. Where does the sugar camp stand?
-Ask: Record C. How do the maples and the boiling explain that?
+Ask: Record C. Why is it helpful to camp near both the maples and the creek?
 
 ## Page 4: Record D, Treaty Record
 
-**The treaty passage.** From the treaty of 12 May 1854, as the Menominee Indian Tribe of Wisconsin shows it. Read aloud once.
+**The treaty passage.** From the treaty of 12 May 1854, as the Menominee Indian Tribe of Wisconsin shows it. Read aloud once. Before reading, say: "Made and concluded" means made and finished. A superintendent is a person in charge of work. "Duly authorized thereto" means given permission to do this.
 
 "Articles of agreement made and concluded at the Falls of Wolf River, in the State of Wisconsin, on the twelfth day of May, one thousand eight hundred and fifty-four, between the United States of America, by Francis Huebschmann, superintendent of Indian affairs, duly authorized thereto, and the Menomonee tribe of Indians."
 
 The paper uses the government's old spelling and wording, "Menomonee tribe of Indians." The tribe's name today is the Menominee Indian Tribe of Wisconsin.
 
-**The tribe's later history.** The Menominee Indian Tribe of Wisconsin's own history page says the tribe made seven treaties with the United States during the 1800s. This page was written later, looking back.
+**The tribe's history page.** On its website today, the Menominee Indian Tribe of Wisconsin tells about seven treaties the tribe made with the United States during the 1800s.
 
 Ask: Record D. Ask a question that the treaty passage could answer.
 Ask: Record D. Is the treaty passage primary or secondary for the agreement?
 Ask: Record D. Say why the treaty passage is that kind.
-Ask: Record D. Ask a question that the tribe's later history could answer.
-Ask: Record D. Is the tribe's later history primary or secondary for the agreement?
-Ask: Record D. Say why the later history is that kind.
+Ask: Record D. Ask a question that the tribe's history page could answer.
+Ask: Record D. Is the tribe's history page primary or secondary for the agreement?
+Ask: Record D. Say why the history page is that kind.
 
 ## Page 5: the revised card
 

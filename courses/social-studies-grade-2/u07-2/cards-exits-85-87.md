@@ -26,7 +26,7 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 
 **Caption:** "Some neighbors meet to tell stories."
 **School card:** "Our class hears a story at the rug each Friday."
-**Mark:** Finish the line: There, some neighbors ___; here, our class ___.
+**Mark:** Finish the line: There, ___; here, our class ___.
 **Spoken, the six one at a time:** "Say what we can say about the people there."
 
 <!-- TEACHER-ONLY BLOCK: begins -->
@@ -35,7 +35,7 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 
 Day 85: the row of dashes; the wavy line is G. Spoken one: the child says the key tells a row of dashes is a river, pointing to the key box and then the dashes; "a river is always wavy" is G. Spoken two: a source sticker with the page name and Curio Class; "I just wrote it" is H. A report of animals only is C (not marked on this card).
 Day 86: the log; the chair is I. Spoken: making chairs; "the chair is the resource" is I.
-Day 87: some; everyone is E. Spoken: some neighbors meet to tell stories, and we cannot say everyone does; "everyone there tells stories" is E.
+Day 87: there, some neighbors meet to tell stories (some, not everyone); here, our class hears a story at the rug each Friday; everyone is E. Spoken: some neighbors meet to tell stories, and we cannot say everyone does; "everyone there tells stories" is E.
 Marking scale: shown, shown with help, not yet seen.
 
 <!-- TEACHER-ONLY BLOCK: ends -->
