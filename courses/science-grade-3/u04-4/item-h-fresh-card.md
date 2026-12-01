@@ -18,7 +18,7 @@ A shallow pond is sunny and warm. It is flooded all year.
 
 ## Floating plant
 
-A floating plant needs sunlight and floating roots. It grows many new leaves.
+A floating plant needs sunlight and water around its roots. It grows many new leaves.
 
 ## Rooted plant
 
@@ -26,7 +26,7 @@ A rooted plant needs shallower water than this pond has. It stays alive but lose
 
 ## Land snail
 
-A land snail needs dry resting places. This pond has none. The snail cannot remain.
+A land snail needs dry resting places. Water covers every resting place in this pond all year.
 
 ## Your task
 

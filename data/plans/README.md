@@ -99,7 +99,7 @@ A day writer sees one day; these files let the gates see across them. One row pe
 | File | One row is | Columns |
 |---|---|---|
 | `handbacks.csv` | one thing a day sends to a later day | `from_day`, `to_day`, `what` (an item id, or words such as "written task"), `where` (the part of the later day: warm-up, opening, Groups, exit...; `assessment` when the later day scores the item as part of its check, which gives that day the teaching word cap), `minutes`, `error` (a register letter, or blank), `note` |
-| `materials.csv` | one material a day uses | `material` (a short name, the words the day's Materials section uses), `made_day` (printed, cut or first handed out), `used_days` (space separated), `kept_in` (envelope, folder, wall...), `per` (student, pair, group, room), `note` |
+| `materials.csv` | one material a day uses | `material` (a short name, the words the day's Materials section uses), `made_day` (printed, cut or first handed out, or when the student made the work that will be scored), `used_days` (space separated), `kept_in` (envelope, folder, wall...), `per` (student, pair, group, room), `note`, `scored` (see below) |
 | `reserved.csv` | one worked example saved for its day | `day`, `numbers` (the given numbers, as an item's stem writes them), `item_id` (when it is a row in items.csv), `note` |
 | `source-map.csv` | one base-text lesson, or one of our days with no base lesson | `source` (`im-g4-u3-l09`; `ours` for a day with none), `title`, `goals` (short, from the lesson's prep file), `standards`, `unit` (our section, `4.2`), `days` (space separated), `decision` (keep, split, merge, cut, ours), `why`, `order_conflict` (blank, or what the order clash is), `harms_learning` (yes, no, unclear; blank when no clash) |
 
@@ -121,6 +121,33 @@ What the gates hold (plan.py; lesson.py where a written day file is read):
   day of a mapped section appears in at least one row; an `order_conflict` has `harms_learning` filled.
 
 The prose plans point at these files instead of restating them.
+
+### Scored materials
+
+Mark each row in a new materials table. Use `yes` for a student's own work made on an earlier day and scored on
+every later day in `used_days` marked `end`, `mid` or `course` in days.csv. If only certain uses are scored, or
+the plan scores the work on a response day, write `yes` followed by the score days, for example `yes 27 36`.
+Each named day must be a distinct day in days.csv after `made_day`. It can be a day that isn't in `used_days`, since
+teachers can score work after class when no child uses it. Choose the days from the plan. A missing feedback day is
+a fault to fix, even when the plan clearly says the work is scored.
+
+UNIT-PLAN field 5 requires written feedback and a chance to revise before the score. Name the work returned in
+handbacks.csv. Use `no` for other materials, including supplies, reference copies, and an assessment that is given,
+taken in and scored as that day's check, even when the papers are returned later. A teacher record of ratings, page
+lists or notes is `no`. A record is `yes` when it is the only place a student's own words or responses are kept and a
+later score uses them. Work a student makes on one day to be scored on a later day is `yes`, even when it is on a page
+called an assessment page. Reusing a score already on record does not count as scoring the work again. If the plan
+doesn't say which of two records supplies the scored words, mark both `yes` so both are checked.
+A broad row, such as `folder`, `student page` or `paper squares`, is `no` when another row names the scored work.
+If no other row names it, mark the broad row `yes` and report that the work needs its own row with its own
+`made_day`. When a broad row and a named row are the same printed paper, the named row takes the mark. Plain
+supplies count only when the child's saved arrangement of them is scored later. Work that a portfolio or
+collection score may use is `yes` only when the plan says that kind of work can be chosen. Never mark a row `no`
+only to clear a STOP.
+If the plan doesn't settle a row at all, leave the mark blank and report it. The `per` column counts copies.
+
+Tables without the column still use the old name and copy-count rule. When the column is present, the plan check
+reports blank or invalid marks. The day skeleton also stops on a later assessment use when it cannot read the mark.
 
 ## Scope-stage and calendar files (added 2026-11-14, docs/PRODUCTION-PATH.md step 3)
 

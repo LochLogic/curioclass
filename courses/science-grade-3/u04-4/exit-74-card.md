@@ -12,8 +12,8 @@ Each card says "invented for practice" in small letters at the bottom. Plain lin
 
 Read aloud. Nine minutes: 1 minute directions, 7 writing, 1 collecting. Synthesis evidence, not scored.
 
-A cold meadow. A lookout calls as a hunter comes. The group runs into shelter. On brown ground, hunters find 9 of 10 white animals. They find 1 of 10 brown animals. A seed eater cannot stay: there are no seeds.
+A cold meadow. A lookout calls as a hunter comes. The group runs into shelter. On brown ground, hunters find 9 of 10 white animals. They find 1 of 10 brown animals. A bird eats only seeds. The meadow has grass stems and insects, but no seeds.
 
 (1) How do the call and the brown color each help?
 
-(2) Why can the seed eater not stay?
+(2) Could this bird stay? Say why.
