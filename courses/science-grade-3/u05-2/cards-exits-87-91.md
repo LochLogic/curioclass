@@ -24,7 +24,7 @@ Invented for practice. A raised pipe stops frogs reaching a marsh. Goal: at leas
 
 ## Day 90
 
-Invented for practice. A bare stretch of a small stream gets new trees. Two years on, its water is 4 degrees cooler. Cold-water fish counted there rise from 1 to 5. Warm-water snails fall from 8 to 3. A card says the fish need cool water and the snails need warm, sunny water. What changed first? Say what that did to the water. Why did the fish and the snails change in different ways?
+Invented for practice. The water in a bare stretch of stream measures 18 degrees. New trees grow along its banks. Two years later, the water there measures 14 degrees. Cold-water fish counted there rise from 1 to 5. Warm-water snails fall from 8 to 3. A card says the fish need cool water and the snails need warm, sunny water. What changed along the bank first? Use the two water readings to tell what happened next. Explain how the first change could have caused the next one. Why did the fish and the snails change in different ways?
 
 ## Day 91
 
