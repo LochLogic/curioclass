@@ -12,6 +12,6 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 Withheld until day 72 and printed only on that day, one set a child, nothing shared. Every kind is drawn whole and the same way in every scene, and told apart from the others by shape, not by color alone. Nothing is hidden, cut off or unclear. Each scene shows its land, bank or water. These are constructed scenes, not survey results and not claims about all such places. The title of each scene is printed above it: Scene 1, the meadow; Scene 2, the stream edge; Scene 3, the marsh.
 
-**Scene 1, the meadow, ten pictures, four kinds.** Dry open ground. Three identical grass tufts, two identical clover plants, two identical butterflies and three identical ants.
-**Scene 2, the stream edge, nine pictures, four kinds.** A stream with a bank. Two grass tufts drawn exactly as in scene 1, two identical willow shrubs, two identical frogs and three identical snails.
-**Scene 3, the marsh, seven pictures, three kinds.** Shallow water among plants. Three identical reed clumps, two identical ducks and two frogs drawn exactly as in scene 2.
+**Scene 1, the meadow.** Dry open ground. Three identical grass tufts, two identical clover plants, two identical butterflies and three identical ants.
+**Scene 2, the stream edge.** A stream with a bank. Two grass tufts drawn exactly as in scene 1, two identical willow shrubs, two identical frogs and three identical snails.
+**Scene 3, the marsh.** Shallow water among plants. Three identical reed clumps, two identical ducks and two frogs drawn exactly as in scene 2.
