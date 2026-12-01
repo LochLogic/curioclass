@@ -9,7 +9,7 @@
 #         uploads Front Office documents to R2 and deploys the Worker, then moves the `live` tag to this commit.
 #
 # A broken commit can land on main, but it never reaches the live site: the next clean commit deploys instead.
-# Pushes that arrive while a gate runs cancel it, so only the newest commit is gated and deployed.
+# On main, a gate that is running finishes; pushes that arrive meanwhile collapse to the newest, which runs next.
 # Needs the repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (docs/SITE.md, "Deploy"); without them
 # the deploy job still builds and checks the site, warns, and deploys nothing.
 name: site
@@ -27,7 +27,9 @@ jobs:
     timeout-minutes: 45
     concurrency:
       group: gate-${{ github.ref }}
-      cancel-in-progress: true
+      # a pull request: a new push replaces the old run. main: the running gate finishes and only the newest waiting
+      # commit runs next, so busy days still deploy (lanes merge every few minutes; a gate takes about 25)
+      cancel-in-progress: ${{ github.event_name == 'pull_request' }}
     steps:
       - uses: actions/checkout@v4
         with:
