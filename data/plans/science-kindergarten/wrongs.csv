@@ -130,12 +130,12 @@ s04-X34b,Touches yes: the cow and the cat eat the same.,,,D,misses the different
 s04-X35b,"Says the hiker eats seeds, the same as the chipmunk.",,,D,misses the different foods
 s04-X36a,Touches the dry parking lot and says the duck can live anywhere.,,,E,separates the place from the need
 s04-X37a,Touches the cottage and says the house makes the water.,,,F,leaves out the source of the water
-s04-X37b,Says nothing and says a house means people do not need nature.,,,F,leaves people out of the system
+s04-X37b,Says a house means people do not need nature.,,,F,leaves people out of the system
 s04-X38a,Says nothing changed because plants cannot change things.,,,G,misses a plant change
 s04-X38a,Says I like the vine.,,,I,a liking offered as the reason
 s04-X38a,Says the vine covered the fence and names no need.,,,,"the need is left out; no register letter fits, record shown with help once light is pointed to"
 s04-X38b,Touches the person with the mower and says only people change things.,,,H,leaves animals out of the changes
-s04-X39a,Says the bird changed the sky or the chips.,,,G,misses the change the animal made
+s04-X39a,Says the bird changed the sky or the chips.,,,,misses the change the animal made; no register letter fits
 s04-X39a,Says the bird made a hole and names no need.,,,,"the need is left out; no register letter fits, record shown with help once the eggs are pointed to"
 s04-X39b,I like the woodpecker.,,,I,a liking offered as the reason
 s04-X40a,"Says nothing is left, or that it is the same on both spots.",,,J,ignores the pictured difference in what is left
@@ -175,7 +175,7 @@ s04-P37-1,Draws a line from the school to the tap and says the school makes the 
 s04-P37-2,Draws nothing and says people in a town do not need the land.,,,F,leaves people out of the system
 s04-P38-1,Circles the fence and says nothing changed.,,,G,misses an animal and a plant change
 s04-P38-2,Says I like the nest.,,,I,a liking offered as the reason
-s04-P39-1,Circles the bridge.,,,G,misses the change the animal made
+s04-P39-1,Circles the bridge.,,,,misses the change the animal made; no register letter fits
 s04-P39-2,Says I like the swallow.,,,I,a liking offered as the reason
 s04-P40-5,"Touches plan 2, or says the plans are the same.",,,J,ignores the pictured difference in what is left
 s04-P40-6,I like it.,,,I,a liking offered as the reason
@@ -301,5 +301,5 @@ c1-F4b,Says every town has the same storms.,,,I,ignores the town rows
 c1-F3b,Touches stay out until thunder.,,,J,waits for danger before getting ready
 c1-F3b,Touches stand under a tree.,,,K,takes a tree for shelter
 s01-E2b,Says faster when the marks show about the same.,,,E,lets the guess replace the result
-s04-N4a,Puts the seeds with the turtle.,,,,a first-try wrong order; shown with help
+s04-N4a,Puts the seeds with the turtle.,,,,"a first-try wrong order; not yet seen, no letter"
 s05-D2c,"Says warmer, because it is covered.",,,,no register letter; shown with help

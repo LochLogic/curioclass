@@ -17,7 +17,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-32
 
 ## Day 33
 
-- Spoken 33a: water, or a drink, for both. Saying only the goat needs water is error A.
+- Spoken 33a: water, or a drink, for both; another need both share, such as air, is shown too. Saying only the goat needs water is error A.
 - Spoken 33b: the pot in the light. A touch on the boxed pot, or both because both were watered, is error B.
 
 ## Day 34
@@ -27,5 +27,5 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-32
 
 ## Day 35
 
-- Spoken 35a: the bush in the open sun. A miss is shown with help, no letter. This is the section exit.
+- Spoken 35a: the bush in the open sun. A miss is not yet seen, no letter. This is the section exit.
 - Spoken 35b: a sandwich. "Seeds, the same" is error D.
