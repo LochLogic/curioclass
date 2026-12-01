@@ -21,7 +21,9 @@ Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first mer
 branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
 green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
 
-Key reads: a unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
+Key reads: before each KEY session, the lane runs scripts/keyread.py draw outside the reader's sandbox, with the
+unit's directions file if present. A failed draw waits for the lead, then tries again before starting the reader.
+A unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
 waits for that pass right after each key job, whatever the job said, and at a KEY CHECK line for every unit it names.
 Meanwhile the lead checks the report and starts the fix job and a different new reader (briefs/key-fix.md and
 key-read.md). Neither `done` nor deleting WAITING ends this wait: only the recorded pass does, or STOP. If the lead runs a unit's key read
@@ -80,6 +82,34 @@ GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'T
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
+# Models per job kind, the plan of 2026-11-26 (section_run.MODELS): making jobs write with gpt-6.2-sol at high, reading
+# and checking jobs use gpt-6.2-astra at xhigh. Before 2026-12-01 the lane set no model and Codex used its default.
+WRITE_MODEL, CHECK_MODEL = ('gpt-6.2-sol', 'high'), ('gpt-6.2-astra', 'xhigh')
+OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
+
+
+def model_opts(kind):
+    model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
+    return ('-c', 'model="%s"' % model, '-c', 'model_reasoning_effort="%s"' % effort)
+
+
+def rooted(text, root=None):
+    """Point every S:\\CurioClass path in a prompt at this checkout's own root, so a lane in another clone (for
+    example S:\\CurioClass-write-math) never writes into the main folder. Kit templates, saved job files and resume
+    texts all pass through here before they reach a model (later.csv L193)."""
+    root = root or ROOT
+    win, posix = str(root).replace('/', '\\'), root.as_posix()
+    drive = posix[:2]
+    bash = ('/' + drive[0].lower() + posix[2:]) if drive[1:] == ':' else posix
+
+    def sub(m):
+        if m.group(0).startswith('/'):
+            return bash
+        sep = m.group(1)
+        return posix if sep == '/' else win.replace('\\', sep)
+    return OLD_ROOT.sub(sub, text)
+
+
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 REVISE = """
@@ -169,6 +199,31 @@ class Lane:
                            encoding='utf-8', errors='replace', timeout=timeout)
         return r.returncode, (r.stdout or '') + (r.stderr or '')
 
+    def draw_key_pictures(self, course, unit, key):
+        tag = 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit
+        directions = Path('_scratch') / 'keyread' / ('directions-%s-%s.md' % (course, tag))
+        attempt = 1
+        wait_key = key + ':draw'
+        while not self.stopped():
+            args = ['scripts/keyread.py', 'draw', course, unit]
+            if (ROOT / directions).is_file():
+                args.extend(['--directions', directions.as_posix()])
+            try:
+                code, out = self.py(*args)
+            except (OSError, subprocess.TimeoutExpired) as e:
+                code, out = 1, str(e)
+            if not code:
+                return not self.stopped()
+            done = self.done()
+            # A lead's done mark clears one failure. Another failure needs a fresh wait.
+            while wait_key in done:
+                attempt += 1
+                wait_key = '%s:draw-%d' % (key, attempt)
+            if not self.wait_for_lead(wait_key, 'keyread.py draw failed for %s unit %s (exit %d)\n%s'
+                                      % (course, unit, code, out.strip()[-2000:])):
+                return False
+        return False
+
     def gate(self, course):
         code, out = self.py('scripts/gate.py', '--course', course)
         m = re.search(r'(\d+) failing finding', out)
@@ -248,7 +303,7 @@ class Lane:
                 p = subprocess.Popen([codex_exe(), *args, '--json', '-o', str(last), '-'], cwd=ROOT,
                                      stdin=subprocess.PIPE, stdout=out, stderr=subprocess.STDOUT, text=True,
                                      encoding='utf-8', creationflags=getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0))
-                p.stdin.write(text)
+                p.stdin.write(rooted(text))
                 p.stdin.close()
                 seen, grew, stalled = 0, time.time(), False
                 while p.poll() is None:
@@ -440,9 +495,11 @@ class Lane:
                     if self.stopped():
                         self.log('STOP seen before %s ran again; lane ends' % key)
                         return
+                    if kind == 'KEY' and not self.draw_key_pictures(course, step['detail'][1:], key):
+                        return
                     t0 = time.time()
                     self.log('start %s %s %s %s' % (course, step['num'], kind, step['detail']))
-                    job = self.codex(step, text)
+                    job = self.codex(step, text, model_opts(kind))
                     if job['limit']:
                         self.pause_until = time.time() + LIMIT_PAUSE
                         self.usage_row(step, 'limit', t0, job, '')

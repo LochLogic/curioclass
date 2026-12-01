@@ -20,6 +20,8 @@ Print on one page. The teacher reads the frames aloud. The child writes or draws
 
 My own question about the move: ______________________
 
+My follow-up question: ______________________
+
 Teller's answer boxes (day 74 and day 75): one small box under each question, with the words "unknown" and "passed" printed at the bottom as choices.
 
 Use: day 73 questions; day 74 answers and a revised question; day 75 the round.

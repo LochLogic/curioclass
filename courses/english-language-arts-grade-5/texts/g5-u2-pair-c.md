@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Waiting at the Marker and The Map Check
 
 *Invented for practice.*
@@ -24,6 +25,7 @@ I had stopped beside the marked meeting place to tighten my shoe. When I looked 
 ## C2. The Map Check
 
 Leo held the route card while the adult survey leader checked the next marked turn. A parrot called somewhere beyond the leaves. Leo wanted to follow the sound. Instead, he asked, "Should we check the map first?" The leader nodded and pointed to the marked route. Leo stayed with the group. Later, he wrote, "The group followed the designated route during the observation." His careful question had kept a small excitement from becoming a separate journey. He still heard the bird, but he heard it beside the people he had come with.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

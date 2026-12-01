@@ -10,6 +10,7 @@ use: teaching pair for the chart of important points and key details (shared poi
 days: 123
 ---
 
+<!-- reading-text:start -->
 # The School Card and the Farm Card
 
 ## The school card
@@ -19,6 +20,7 @@ A school needs water for drinking and for its kitchen. Children fill their bottl
 ## The farm card
 
 A farm needs water for its fields and for drinking. Farmers fill the troughs each morning. The barn is washed with water too.
+<!-- reading-text:end -->
 
 ## Sources
 

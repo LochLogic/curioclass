@@ -11,7 +11,13 @@ check: readiness
 
 ## Student
 
-For the teacher. This is a short check on grade 1 ideas, not a test. It is given on day 24 in the last ten minutes (the cards are read in unit 1's day 24 piece). Read each made-up case aloud once, then each question aloud once. Every child answers on the page by writing a few words or labeling a drawing. A child may answer at the side table. Note on the record sheet what each child did and what help was used. Give no score and no grade. The results guide the five-minute repair on day 26.
+For the teacher. This is a short check on grade 1 ideas, not a test. It is given on day 24 in the last ten minutes (the cards below, also in unit 1's day 24 piece). Read each made-up case aloud once, then each question aloud once. Every child answers on the page by writing a few words or labeling a drawing. A child may answer at the side table. Note on the record sheet what each child did and what help was used. Give no score and no grade. The results guide the five-minute repair on day 26.
+
+Sam Card: "The crosswalk by the school was faded and hard to see. Sam told the principal and helped families make a poster asking the town to paint it. Now the lines are bright."
+
+Class Vote Card: "A class chooses a materials helper. Each voter casts one secret ballot. Ari gets 7 ballots and Ren gets 4."
+
+Sign Team Card: "A group prepares a public garden sign. One person gathers facts, another draws and another checks the words."
 
 ## Items
 

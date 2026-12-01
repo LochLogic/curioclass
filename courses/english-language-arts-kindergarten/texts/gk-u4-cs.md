@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Cycle decodable sentences, cycles 19 to 25
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cs
 - author: Curio Class
@@ -11,6 +13,7 @@
 - decodable through: each set only through its own cycle (cycles 23 to 25 add no new decoding pattern: long vowels and r-controlled sounds are heard, never printed)
 - kept out on purpose: the F1 to F7 prompts and passages, the reader and verse words that the plans reserve, and the sound-change teaching words of the cycle
 
+<!-- reading-text:start -->
 ---
 
 ## Cycle 19 (from day 119)
@@ -107,3 +110,4 @@ Patterns and high-frequency words: short a: can, hat; short e: ben, get, ned, re
 8. Then she hid her hat in the bag.
 
 Patterns and high-frequency words: short a: bag, can, cat, hat, pat, ran; short e: red; short e + digraph th: beth; short e + doubled final ll: fell; short e + doubled final ss: mess, tess; short i: did, hid; short o + doubled final ff: off; short u: bus, run; high-frequency (mapped): a, has, her, i, in, it, like, not, said, she, the, then, to, when, will.
+<!-- reading-text:end -->

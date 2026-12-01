@@ -24,6 +24,7 @@ Words checked against the patterns taught by day 2:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # A Note for Sam
 
 **Page 1.** Sam sits at his desk. He has a pen and a pad. Sam is glad.
@@ -49,6 +50,7 @@ Words checked against the patterns taught by day 2:
 **Page 6.** They take a cupcake. Yum!
 
 *Picture: The two boys each hold a cupcake and smile.*
+<!-- reading-text:end -->
 
 ## Sources
 

@@ -9,8 +9,8 @@ credit: ours
 
 Invented for practice. Print "invented for practice" on every card.
 
-**Card 1.** Room 3 picks a name for the class plant by vote. Every child in the room votes.
+**Card 1.** The children in Room 3 talk about names for their class plant. Then every child votes for one name.
 
 **Card 2.** The Brindle council hears speakers about a stop sign. Then the elected council members vote.
 
-**Card 3.** Brindle voters choose a clerk. Voters mark one ballot each.
+**Card 3.** At a Brindle meeting, the people running for town clerk tell their ideas and residents ask questions. Later, each voter marks one ballot to choose the clerk.

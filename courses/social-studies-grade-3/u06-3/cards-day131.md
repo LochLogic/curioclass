@@ -28,4 +28,4 @@ Pairs explain one card. The teacher says that a vote, or being denied a vote, is
 
 ## Exit
 
-Voting Law Card is in cards-exits-130-132.md.
+Reza Card is in cards-exits-130-132.md.
