@@ -21,7 +21,7 @@ Say aloud: "This is a pretend card."
 
 **Picture:** the left half is a window view: a tree, a bird feeder and a rock outside a window. The window view puts the tree at the left, the feeder in the middle and the rock at the right. The right half is a photograph of a block model of the same view: a flat card for the window and three plain blocks of the same shape and size in a row, in the same places as the three things. No key card, and no block is shaped like the thing it stands for, so only its place says which is which.
 
-**Mark:** circle the block that stands for the tree (the left block). **Spoken, rotating group:** "How do you know that block is the tree?" The child's own model is the construction evidence.
+**Mark:** circle the block that stands for the tree. **Spoken, rotating group:** "How do you know that block is the tree?" The child's own model is the construction evidence.
 
 ## Card 25, second part: a graph to fill
 
