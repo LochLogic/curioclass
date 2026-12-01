@@ -16,7 +16,7 @@ Invented for practice. A cold, windy place with no trees and a short summer. A l
 
 ## Day 70
 
-Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well? Which does poorly?
+Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well? Which plant does poorly, and what tells you? Which does poorly?
 
 ## Day 71
 
@@ -24,7 +24,7 @@ Invented for practice. A cranberry plant needs damp, sour soil. A dry, sandy hil
 
 ## Day 72
 
-Invented for practice. A class studies a damp, shady strip by the school gym wall. A fern grows there. A group writes its entry: "Fern. By the wall. It is there." Write the entry again. Add a condition of the place and a sign on the fern.
+Invented for practice. A class studies a damp, shady strip by the school gym wall. A fern grows there. The class sees three new green fronds opening on it. A group writes its entry: "Fern. By the wall. It is there." Write the entry again. Add a condition of the place and a sign on the fern.
 
 ## Day 73
 

@@ -26,6 +26,7 @@ Exit and shape rules (held in every day):
 - Turn-taking time: check every per-child turn: children in the class (about 30) times seconds a turn (about 45 s a child per spoken ask) must fit inside the part's minutes, or hear a rotating six and give a handbacks row that reaches the rest.
 - Each exit map, card, record or Exit box prints in one form only, with one place to answer. A held passage or case stays on its own sheet until its check: no page, read-aloud or student choice shows it earlier. Who is heard on which day, and what children prepare, match the section plan.
 - Print a shared text once and point stems to it. materials.csv rows as the day names them (never only to pass a gate). Parts order matches check_min. Never strip punctuation to pass a word-count gate: split into a short shared line plus a short ask.
+- If materials.csv has `scored`, mark added rows and keep each mark aligned with the plan's actual score days. Follow data/plans/README.md. A fresh check packet is `no` even if returned later. Report a missing feedback day for earlier scored work.
 - Where a gate rule does not fit this grade, do not bend the day to pass it with something wrong for the class: write the day right, leave that one failure, and list it as a template point. Never rename a part, reorder parts or reword a goal only to get past a gate. Every other failure you fix.
 
 {SUBJNOTE}

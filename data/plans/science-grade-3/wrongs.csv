@@ -331,7 +331,7 @@ s04-X74,White hides best because it is bright.,,,D,the background ignored; the c
 s04-X74b,No animal can live in a meadow without seeds.,,,G,one kind's limit taken for every kind; a kind whose needs are met stays
 s04-X78,Lizards and snakes can be compared.,,,A,"the comparison changes kind; sort by kind first, then compare"
 s04-X78,Long fringes mean every lizard escapes.,,,C,a helpful feature taken as a promise; find the exception in the counts
-s04-E1,Waxier leaves mean every plant lives.,,,C,a helpful feature taken as a promise; two less-waxy plants also lived
+s04-E1,Waxier leaves mean every plant lives.,,,C,a helpful feature taken as a promise; three of the ten waxier plants did not live
 s04-E2,"Waxy plants live longer than marsh birds, so a longer call helps.",,,A,a comparison across kinds taken as proof inside one kind; compare longer and shorter calls in one kind
 s04-E3,"Six pairs formed, so six nests had young.",,,E,an opportunity taken as an outcome; separate the pair record from the young record
 s04-E4,The arrows show every waxier plant lives.,,,C,a pattern taken as certain; mark the exception on the model
@@ -344,7 +344,7 @@ s04-E10,No living thing can stay in a pond that is hard for one kind.,,,G,one ki
 s04-E11,"The pond is hard for the snail, so nothing lives there.",,,G,one kind's limit taken for every kind; a kind whose needs are met stays
 s04-E12,The arrows show all three kinds have what they need.,,,F,all kinds taken to do equally well; cross the arrow with no condition behind it
 s04-P75-1,Waxy leaves help because plants live longer than birds.,,,A,a comparison across kinds taken as proof inside one kind; compare only waxier and less-waxy plants
-s04-P75-1,Waxier leaves mean every plant lives.,,,C,a helpful feature taken as a promise; two less-waxy plants also lived
+s04-P75-1,Waxier leaves mean every plant lives.,,,C,a helpful feature taken as a promise; three of the ten waxier plants did not live
 s04-P75-2,"Six pairs formed, so six nests had young.",,,E,a pair taken as young; the young record is separate
 s04-P75-2,Longer calls always find a mate.,,,C,a helpful feature taken as a promise; three shorter-calling males found mates
 s04-P75-3,The arrows show every waxier plant lives.,,,C,a pattern taken as certain; mark the exception on the model
