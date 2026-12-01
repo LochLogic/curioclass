@@ -2451,7 +2451,16 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   - Social studies grade 4 u1, the eight recheck 9 items: pass
     (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The Hualapai point is not carried: the
     owner answered it on 2026-11-30 ("Use public info only") and its sensitivity read is on record.
+  - Science grade 4 u1, A1 to A4 (five items): pass, with a partial hint noted (the reader saw the day 15 stations
+    before answering) (docs/reviews/science-grade-4/key-review-gemini-u01-2026-12-01.md). Wording points: later.csv L180.
   - Math grade 1 u1, the 13 D2 items: pass (docs/reviews/math-grade-1/key-review-gemini-u01-2026-12-01.md). The rule 4
     point is not carried: the owner chose the small-set rule on 2026-11-30, and the lead applied it to the 19
     number-only reuses in that report (all meet it; exit 14's numbers are the weakest case).
 - **X17:** made as decided 2026-11-30 (HELD-READS.md).
+
+## 2026-12-01: One agent per unit, merged by pull request (Cory, in chat)
+
+- Asked whether to flatten each unit into one file, Cory chose not to, and chose one agent per unit instead: claim
+  the unit with a `unit/<course>-uNN` branch, commit there, merge by pull request. Edited in place: AGENTS.md ("Who
+  commits"), later.csv L179 (the three scripts that still push to main). Answers keep living in items.csv and the
+  copies stay for now (single source of answers on hold).
