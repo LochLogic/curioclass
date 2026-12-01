@@ -12,7 +12,7 @@ Each card is labeled "invented for practice" in small letters at the bottom. Pla
 
 ## Day 6
 
-A plan on paper: a block pushed from the left with one finger, then pushed from the right with two fingers. The plan wants to know if direction matters. Each way is tried once.
+Lee pushes a block gently from the left and harder from the right. Lee tries each way once.
 
 ## Day 7
 
