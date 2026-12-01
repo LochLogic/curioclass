@@ -20,7 +20,7 @@ s01-E4c,Eastern.,,,,places the dot on the wrong side of the prime meridian line
 s01-E5,3C.,,,L,"the number first, then the letter"
 s01-E5,C2.,,,L,the row counted from the north edge
 s01-E5b,Longitude.,,,,the two kinds of line swapped
-s01-E6,M.,,,,the pole and the equator swapped
+s01-E6,M.,,,,names the place the question already gives, with no sunlight reason
 s01-E6b,"Yes, the equator is always wet.",,,E,latitude alone decides rain
 s01-E7,The blue square is circled.,,,B,picks the symbol by color and not by the legend
 s01-E7b,North.,,,C,the top of the page taken as north

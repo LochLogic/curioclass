@@ -19,13 +19,13 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** A club leader holds out a hand to a quieter member while other members stand around a table with bowls. Two reason cards read aloud, each with a circle: "She asks quieter members for ideas." and "She is a good leader." A claim card above reads "She listens."
 
-**Mark:** Circle the reason that supports "She listens." **Spoken:** "Give one reason that supports 'She listens.'"
+**Mark:** Circle the reason that supports "She listens." **Spoken (cover the reason cards first):** "Give one reason that supports 'She listens.'"
 
 ## Day 29 exit card: the turn hat
 
 **Picture:** A club leader holds a hat of folded names while members sit in a circle, and one member takes the next turn. Two action cards each with a circle: "gave each member a turn" and "is famous." A claim card above reads "The leader was fair."
 
-**Mark (the other twenty-four):** Circle the action card that supports "The leader was fair." **Spoken (the six, a separate ask, taken in the dictated piece):** "Say a closing that goes back to 'The leader was fair.'"
+**Mark (the other twenty-four):** Circle the action card that supports "The leader was fair." **Spoken (the six, a separate ask, taken in the dictated piece):** "Say a last sentence that goes back to what you said about a good leader."
 
 ## For the teacher
 

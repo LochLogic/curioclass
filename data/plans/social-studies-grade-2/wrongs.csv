@@ -1,6 +1,6 @@
 item_id,shown,compute,value,error,note
 s01-R1,It is a square.,,,,"names the shape, not what it stands for; a place to model what a symbol stands for"
-s01-R2,Over there.,,,,points without a direction word; a place to model north
+s01-R2,Points from the tent toward the bottom of the page.,,,,points away from the pond; a place to model north
 s01-R3,"The drawing, because it has a castle and a rainbow.",,,N,"chooses by looks, not by the job"
 s01-R4,The river is circled.,,,,"land and water swapped; an access look, no score"
 s01-R5,The hill is boxed.,,,,"land and water swapped; an access look, no score"
@@ -21,7 +21,7 @@ s01-X4,6 blocks.,,,C,counts the lengths and ignores the label
 s01-X4,9 blocks.,,,C,adds one length of three to six
 s01-X4b,It tells how many marks there are.,,,C,counts marks without reading the label
 s01-X5,The bare hill is circled.,,,D,circles a place where nothing has been done
-s01-X5,The open water is circled.,,,D,circles a feature people did nothing to
+s01-X5,The open water is circled.,,,D,the open water alone shows no built feature; the boat ramp does
 s01-X5,The rock is circled.,,,D,circles a feature people did nothing to
 s01-X5b,There is water.,,,D,names a feature and no action
 s01-X5c,The title is pointed to.,,,A,gives the title the key's job
