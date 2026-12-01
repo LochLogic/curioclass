@@ -10,7 +10,7 @@ credit: ours
 
 Name ______ Own work. No help.
 
-An unfamiliar cardboard sled sits in a tray. You will compare about equal pushes from opposite sides with one stronger push.
+An unfamiliar cardboard sled sits in a tray. Two people push the sled from opposite sides in every try. Compare a try where their pushes are about equal with a try where one person pushes harder than the other. Plan how to make that a fair test.
 
 My plan
 

@@ -17,14 +17,14 @@ Name ______
 - [ ] Turns written in the order seen, two cycles or more.
 - [ ] A center crossing between the turns.
 - [ ] The repeating order marked.
-- [ ] The next side is opposite the last turn.
+- [ ] My next turning side fits the whole pattern, including any space I left blank.
 - [ ] Two earlier cycles used as the reason.
 
 ## Day 15, the sled
 
 - [ ] One change, how strong one push is; the rest kept the same.
 - [ ] Each way tried more than once.
-- [ ] My initials on my own trial.
+- [ ] My initials on both of my trial rows.
 - [ ] My own reading for each way, in whole centimeters.
 - [ ] Equal opposite pushes cancel, so it stays.
 - [ ] A push not cancelled can change the motion.
