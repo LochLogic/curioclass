@@ -38,6 +38,7 @@ Reports go in docs/reviews/<course>/.
 - **Science grade 4 u1, recheck 11 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Social studies grade 4 u1, recheck 9 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Math grade 1 u1, recheck 7 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
+- **Math grade 2 u2, recheck 1:** X35 and S10 (both changed 2026-12-01 after the Gemini review, docs/reviews/math-grade-2/key-review-gemini-u02-2026-12-01.md). The other 38 items passed.
 - **Kindergarten math u2, recheck 4 (all `s02-`):** M1a to M1d for days 34 to 39 (24 items); M2a-34 to M2a-39; M2p-1,
   -3, -5 and -7; M3-1 to M3-11; P35; F1a, F1b, F1c, P41a, P41b; F2um, F2uleft, F2uright, F2umore, F2ufewer, F2em, F2eleft,
   F2eright, F2esame; F2reason-40, -41 and -42; F4a, F4-square, F4-triangle, F4-circle, F4order; Gm23, Ge23, O20, O31, O37;

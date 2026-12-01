@@ -15,7 +15,7 @@ Keep this copy with the teacher.
   Error F. 76. Stops at the result of the first removal.
   Error B. 63. Reverses the ones on the second removal.
 
-- **s02-X35.** One actor starts with 32, removes 7 to leave 25 and adds 4 to end with 29.
+- **s02-X35.** A story where the same collection starts at 32, loses 7 to leave 25, then gains 4 to end with 29. One person or more may act. Both boxes show 25 and 29.
   A paper story or labeled picture uses one actor and both changes, ending with 29. Neutral scribing may record the child’s response.
   Examples: I set 32 flags out, take in 7, then add 4. Now 29 flags are out. / I set out 32 flags, took 7 in, and had 25 left.
   Error F. 25 as the ending count. Uses only the removal.
