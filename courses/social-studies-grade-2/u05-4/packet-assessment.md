@@ -33,7 +33,7 @@ Credit: "Mary Antin, The Promised Land, 1912. Shortened wording, not an exact qu
 Credit: "Invented for practice. A note by a dock worker in Boston, made by Curio Class in 2026."
 **Text:** "A ship came in from Hamburg. I was on the dock and I saw a man hug his family when they stepped off."
 
-## Card 6: Forced Case
+## Card 6: Family Card
 
 Credit: "Invented for practice. Made by Curio Class, 2026."
 **Text:** "This is an invented example. Officials order a family to leave its home. The family is not allowed to stay."
@@ -54,7 +54,7 @@ Credit: "Rahaf Barcudi, interview of 3 June 2018 with her sister Raghad, Teachin
 
 ## The items, read aloud, one ask at a time
 
-**Item 1 (3 minutes).** "Antin A. Circle chosen or forced for Mary Antin's family's move." "Forced Case. Circle chosen or forced for the family in the Forced Case." "Say or point to a line from Antin A that shows who asked Mary Antin's family to come." "Say or point to a line from the Forced Case that shows why the family left."
+**Item 1 (3 minutes).** "Antin A. Circle chosen or forced for Mary Antin's family's move." "Family Card. Circle chosen or forced for the family in the Family Card." "Say or point to a line from Antin A that shows who asked Mary Antin's family to come." "Say or point to a line from the Family Card that shows why the family left."
 **Item 2 (4 minutes).** "On the world map, show with your finger the route of Mary Antin's family, from where they left to where they arrived." "Say how Mary Antin's family crossed the Atlantic Ocean, using Antin A."
 **Item 3 (2 minutes).** "Say one possible reason for Mary Antin's family's move that Antin A gives." "Say a second possible reason that Antin A gives."
 **Item 4 (3 minutes).** "Circle the reason Antin A supports better: joining Father, or seeing new sights." "Say or point to the line of Antin A that shows it." "Say who made Antin A." "Tell Mary Antin's move in order: the reason, the move, then what happened next."
