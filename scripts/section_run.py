@@ -675,7 +675,7 @@ class SectionLane(cl.Lane):
                                       encoding='utf-8', env=env,
                                       creationflags=getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0))
                 try:
-                    pr.stdin.write(prompt)
+                    pr.stdin.write(cl.rooted(prompt))
                     pr.stdin.close()
                 except BrokenPipeError:
                     pass  # The CLI can reject the call before reading stdin. Classify its output below.
