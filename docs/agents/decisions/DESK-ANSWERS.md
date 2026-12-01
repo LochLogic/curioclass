@@ -2451,6 +2451,8 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   - Social studies grade 4 u1, the eight recheck 9 items: pass
     (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The Hualapai point is not carried: the
     owner answered it on 2026-11-30 ("Use public info only") and its sensitivity read is on record.
+  - Science grade 4 u1, A1 to A4 (five items): pass, with a partial hint noted (the reader saw the day 15 stations
+    before answering) (docs/reviews/science-grade-4/key-review-gemini-u01-2026-12-01.md). Wording points: later.csv L180.
   - Math grade 1 u1, the 13 D2 items: pass (docs/reviews/math-grade-1/key-review-gemini-u01-2026-12-01.md). The rule 4
     point is not carried: the owner chose the small-set rule on 2026-11-30, and the lead applied it to the 19
     number-only reuses in that report (all meet it; exit 14's numbers are the weakest case).

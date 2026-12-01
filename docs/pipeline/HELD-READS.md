@@ -9,7 +9,7 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
 - **The two denied reader commands are allowed.** Cory saw both on the Desk card and said not to refuse a step just to
   keep permissions low, and to use the best way for efficiency and quality. This covers those two commands. **It
   doesn't change auto mode or any permission setting, and nobody changes one because of it.** The lead chose these steps:
-  - **Science grade 4 unit 1** (run science-grade-4-u01-20261130-11; the reader had saved 0 of 5 answers): do this first,
+  - **Science grade 4 unit 1** (superseded 2026-12-01: passed by the Gemini review; leave the old run alone) (run science-grade-4-u01-20261130-11; the reader had saved 0 of 5 answers): do this first,
     before key-read.md changes. Check that its five items and pages haven't changed since the run opened. If they haven't
     and the same reader (ab9cc9194b9abedf9) can be resumed, it runs its own `fill.py`, checks every saved answer against
     its own work, then finishes the read. Only that reader opens or runs the file, because it holds draft answers. If
@@ -35,8 +35,7 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
 Reports go in docs/reviews/<course>/.
 
 - **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5, and X17 (recoded 2026-12-01). Solve X11a and X11b as one set, and G2 to G5 as another.
-- **Science grade 4 u1, recheck 11:** always all five: A1, A2, A2b, A3, A4. Link d014 to all five and d015 to A3 and
-  A4. No open points.
+- **Science grade 4 u1, recheck 11 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Social studies grade 4 u1, recheck 9 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Math grade 1 u1, recheck 7 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Kindergarten math u2, recheck 4 (all `s02-`):** M1a to M1d for days 34 to 39 (24 items); M2a-34 to M2a-39; M2p-1,
