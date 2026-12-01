@@ -12,7 +12,7 @@ Each card says "invented for practice" in small letters at the bottom. Plain lin
 
 ## Day 98
 
-Invented for practice. (a) Fenmoor had one cold, rainy day in July. Pia says all of Fenmoor's summer is cold. Is she right? Say why. (b) Fenmoor's winter log: cold, cold, snow, cold, mild, cold. What weather should Fenmoor expect in winter? Use the word usually.
+Invented for practice. (a) Fenmoor had one cold, rainy day in July. Pia says all of Fenmoor's summer is cold. Is she right? Say why. (b) Fenmoor's winter log: cold, cold, snow, cold, mild, cold. What weather should Fenmoor expect in winter? Use the word usually. Say why.
 
 ## Day 99
 
@@ -28,4 +28,4 @@ Invented for practice. Brightwater has ten autumn rows: 8 cool days and 2 mild d
 
 ## Day 102
 
-Invented for practice. Ridgeway's winter record has 27 cold days and 3 warm days. (a) One winter day was warm. What is a Ridgeway winter day usually like? (b) In another town's 24-day record, 15 days were odd. Does the town change its mind about the usual? Say why.
+Invented for practice. Ridgeway's winter record has 27 cold days and 3 warm days. (a) One winter day was warm. What is a Ridgeway winter day usually like? Say if the one warm day changes that. (b) In another town's 24-day record, 15 days were odd. Does the town change its mind about the usual? Say why.

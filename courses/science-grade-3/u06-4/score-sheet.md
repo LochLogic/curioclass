@@ -28,7 +28,7 @@ Repair mark, not the score: beside each point, mark the revised earlier product 
 9. Describes N using both sources.
 10. Compares M and N with the evidence.
 11. Shows year-to-year change with the selected years.
-12. Keeps one day's weather apart from climate.
+12. Keeps one day's or one year's weather apart from climate.
 
 ## Day 116 wind screen (product H components), 6 points
 
