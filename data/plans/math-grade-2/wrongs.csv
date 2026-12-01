@@ -319,14 +319,13 @@ s05-M-c-units,Adds one one instead of one hundred.,,,H,Adds one one instead of o
 s05-M-d-units,Takes one one instead of a hundred.,,,H,Takes one one instead of a hundred.
 s05-O,Writes > because nine tens exceed zero tens.,,,E,The response shows the named error. Assign a letter only with the stated evidence.
 s05-O,"Names 491 smaller, then writes >.",,,F,Correct amount judgment with a reversed sign.
-s05-O-place,Writes > because nine tens exceed zero tens.,,,E,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-place,"Names 491 smaller, then writes >.",,,F,Correct amount judgment with a reversed sign.
+s05-O-place,Marks the tens as deciding.,,,E,Looks past the unequal hundreds.
 s05-O-b,Names 641 larger but writes <.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-b-place,Names 641 larger but writes <.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
+s05-O-b-place,Marks the ones as deciding.,,,,Looks past the first differing place.
 s05-O-c,Names 739 larger but writes >.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-c-place,Names 739 larger but writes >.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-d,Labels the hundreds digit as five ones when explaining the comparison.,,,B,Reads face value in the hundreds place.
-s05-O-d-place,Labels the hundreds digit as five ones when explaining the comparison.,,,B,Reads face value in the hundreds place.
+s05-O-c-place,Marks the hundreds as deciding.,,,,Marks a tied place as the one that decides.
+s05-O-d,Writes > in the sign box.,,,,Misses that every place ties.
+s05-O-d-place,Marks only the hundreds as matching.,,,,Stops before checking every place.
 s05-O-first,Pins it at 440.,,,M,Counts 400 as the first space.
 s05-O-middle,Pins it at 510.,,,M,Counts 400 as the first space.
 s05-O-last,Pins it at 570.,,,M,Counts 400 as the first space.
