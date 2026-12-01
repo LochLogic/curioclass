@@ -19,6 +19,6 @@ Write a word from the bank at each arrow. The key says what the lines mean.
 |---|
 | wavy line = river; triangles = mountain range; ripples = ocean or lake |
 
-| Outline of North America with arrows 1 to 5 |
+| Outline of North America with five numbered arrows: 1 inside a country border, 2 on water beside the coast, 3 at five lakes together, 4 on a wavy line, 5 on a row of triangles |
 |---|
 | &nbsp;<br><br><br><br><br><br> |

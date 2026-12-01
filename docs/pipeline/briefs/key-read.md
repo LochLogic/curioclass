@@ -23,6 +23,7 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
   something is scored in this file.** The tool catches only a full printed answer of 5 words or more, so read it yourself.
 - **Class data.** Give made-up data for an item that needs it, labeled "Sample for checking keys only. Not class
   results." Otherwise the reader must leave that item unsolved.
+- Before the reader starts, run `python -X utf8 scripts/keyread.py draw {course} {unit}` outside the sandbox. Add `--directions {directions}` if there is a file.
 - **Texts.** The packet shows every reserved text at once. If a held text's answer is in another text, make two
   runs: first the item that needs the held text, then the rest. Use a different new reader for each.
 - **Never put an answer, or a name that is an answer, anywhere in the job.** That includes {open} (2026-11-30: a point
@@ -43,6 +44,7 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
 1. Run `python -X utf8 scripts/keyread.py pack {course} {unit}`. Add `--ids {ids}` unless {ids} is `all`, and add
    `--directions {directions}` if there is a file. Read the whole packet.md it names, in parts if it is long. Look
    at every picture.
+   Look at the PNGs the packet and view name. If one says "not drawn", don't start a browser or convert it. Mark each item that needs it as unsolved and go on.
 2. Until reveal, open only this brief, your job file, packet.md, its pictures, answers.csv, and pages shown by
    `python -X utf8 scripts/keyread.py view RUN FILE --for ITEMS`.
    - `--for` takes the full ids, with commas between them, of every item that uses that page, sheet or picture. Use

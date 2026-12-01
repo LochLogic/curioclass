@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Two Letters, One Sound
+<!-- reading-text:end -->
 
 - text_id: gk-u3-dp
 - author: Curio Class
@@ -11,6 +13,7 @@
 - patterns: sh, th, ch, each two letters for one sound, never /s/ then /h/
 - kept out on purpose: pen, pin, bed, sun, and the F1 passage words
 
+<!-- reading-text:start -->
 ---
 
 [verse 1: sh]
@@ -40,5 +43,6 @@ Picture: a chick, a child's chin and a chunk of cheese; the letters c and h side
 ---
 
 Hooks: three picture sets for sorting by /sh/, /th/ and /ch/ (ship, shell, fish; thumb, thorn, thread; chick, chin, cheese). The poem never asks children to decode the picture words; the letters under the pictures are for finding the two-letter pair. Rhyme pairs by verse: none required (the refrain repeats the digraph).
+<!-- reading-text:end -->
 
 Teacher notes: say the sounds, not letter names, in the refrain. Chunk and cheese are food words: show them as pictures only. No source needed; the poem makes no real-world claim beyond what a child can see in the pictures.
