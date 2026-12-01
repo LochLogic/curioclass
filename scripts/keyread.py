@@ -29,7 +29,7 @@ A report file is not a pass. A unit counts as read only when this script says so
 
 draw fills _scratch/keyread-pictures/ with PNGs named by content hash and starts no read. pack and view copy these
 pictures into the run. If a picture says "not drawn", the reader skips the browser and leaves the items that need
-that picture unsolved.
+that picture unsolved. view names a JPG photo only when a page already shown in the run links to it.
 pack writes _scratch/keyread/<run>/packet.md (item id, day, stem and the pictures, cards and texts the items print on)
 and an empty answers.csv (item_id, answer, method). Columns come from an allow list, never "all but the answer".
 Headers, comments, teacher sections and key lines are cut from every page, and a page that still holds an item's
@@ -89,6 +89,7 @@ MARKS = ['item_id', 'task', 'key', 'run', 'date', 'pages']
 NOTES = ('not settled: ', 'answer seen before reveal: ', 'not solved: ')      # close writes these; only a new read clears them
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
+PHOTO = ('.jpg', '.jpeg')
 KEYHEAD = re.compile(r'^keys?\b(?! cards?\b)|\banswer[- ]?keys?\b|\b(?:exit|item|assessment|readiness|practice|check|teacher)\s+(?:and\s+\w+\s+)?answers\b|^answers?\s*$|\bwith the answer in each\b|-answer$|\bwrong-answer letters\b|\bself-check\b|\bteacher|\bscor(?:e|es|ed|ing)\b|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|\bprivate\b', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
@@ -402,6 +403,18 @@ def screenshot(page, png):
             pass
 
 
+def put_png(png, data):
+    """Save a whole PNG under its name. The new file is made in its own folder, so it gets that folder's permissions.
+    A file moved out of a temporary directory keeps that directory's private ones (Python 3.13 on Windows), and a
+    sandboxed reader cannot open it."""
+    temp = png.with_name('.%s-%d.tmp' % (png.stem, os.getpid()))
+    try:
+        temp.write_bytes(data)
+        temp.replace(png)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
 def render_png(svg, png, page=None):
     """Publish the screenshot only after Chrome writes a whole PNG."""
     with tempfile.TemporaryDirectory(dir=png.parent.parent, ignore_cleanup_errors=True) as tmp:
@@ -410,9 +423,10 @@ def render_png(svg, png, page=None):
         page.write_text('<!doctype html><meta charset="utf-8"><style>body{margin:8px;background:#fff}svg{width:980px'
                         '!important;height:auto!important;max-height:980px!important}</style>' + svg, encoding='utf-8')
         screenshot(page, temp)
-        if not png_bytes(temp):
-            return False
-        temp.replace(png)
+        data = png_bytes(temp)
+    if not data:
+        return False
+    put_png(png, data)
     return True
 
 
@@ -425,10 +439,7 @@ def draw(svg, d):
     if not png_bytes(png):
         cached = png_bytes(picture_cache() / png.name)
         if cached:
-            with tempfile.TemporaryDirectory(dir=d) as tmp:
-                temp = Path(tmp) / png.name
-                temp.write_bytes(cached)
-                temp.replace(png)
+            put_png(png, cached)
         elif not render_png(svg, png, page):
             return 'not drawn; open ' + rel(page)
     return rel(png)
@@ -450,6 +461,25 @@ def view_page(p, course, every):
     text = student_copy(p, body) if p.suffix == '.md' else body
     # A page already withheld for printing a full answer still needs review after reveal.
     return text, None, prints(body, every) or (prints(text, every) if text != body else [])
+
+
+def photo_refusal(p, st, every):
+    """Why a photo cannot be shown, or None. Only one linked from a page this run already showed can be."""
+    real = p.resolve()
+    parts = real.relative_to(ROOT.resolve()).parts if ROOT.resolve() in real.parents else ()
+    if not p.exists():
+        return 'no such file'
+    if len(parts) < 4 or parts[:2] != ('courses', st['course']):
+        return 'another course'
+    if KEYNAME.search(p.stem):
+        return 'its name says it is a key or a teacher page'
+    for name in sorted(set(st['pages']) | set(st['viewed'])):
+        page = ROOT / name
+        if page.suffix == '.md' and page.exists():
+            why, leak = view_page(page, st['course'], every)[1:]
+            if not why and not leak and any(f.resolve() == real for f in links(page)):
+                return None
+    return 'no page shown in this run links to this photo'
 
 
 def svg_file(text):
@@ -676,7 +706,8 @@ def view(run, path, used=()):
     if used and st.get('locked'):
         sys.exit('keyread: the answers are locked, so no page can be tied to an item now; use --for none')
     every = unit_items(st['course'], st['unit'])
-    text, why, leak = view_page(p, st['course'], every)
+    photo = p.suffix.lower() in PHOTO
+    text, why, leak = ('', photo_refusal(p, st, every), []) if photo else view_page(p, st['course'], every)
     if why:
         sys.exit('keyread: not shown: ' + why)
     if leak:
@@ -692,6 +723,9 @@ def view(run, path, used=()):
                 if st['pages'].setdefault(rel(p), {}).setdefault(r['item_id'], h) != h:
                     sys.exit('keyread: that page changed since you first saw it; start a new run')
     save(st)
+    if photo:
+        print('[Picture, look at it: %s]' % rel(p))
+        return
     d = run_dir(run)
     print(pictures(text, lambda svg: draw(svg, d), st['course'], every, p))
 
@@ -1086,6 +1120,30 @@ def self_test():
         assert 'key-map.svg, look at it' not in seen.getvalue()
         assert refuses(view, audit, rel(un / 'key-map.svg'))
         assert browser.call_count == 5
+        assert not list(picture_cache().glob('.*.tmp')) and not list((d / 'pictures').glob('.*.tmp'))
+
+        # A photo is shown only when a page the run showed links to it: never by name alone, from a staff page or a key.
+        photos = [un / n for n in ('photo.jpg', 'other.jpg', 'key-photo.jpg', 'staff-photo.jpg')]
+        for f in photos:
+            f.write_bytes(b'photo')
+        album, staff = un / 'album.md', un / 'staff-album.md'
+        album.write_text('# Album\n\n![a](photo.jpg)\n\n![k](key-photo.jpg)\n', encoding='utf-8')
+        staff.write_text('---\naudience: teacher\n---\n![s](staff-photo.jpg)\n', encoding='utf-8')
+        assert refuses(view, audit, rel(photos[0]))
+        with contextlib.redirect_stdout(io.StringIO()):
+            view(audit, rel(album))
+        assert refuses(view, audit, rel(staff))
+        item = state(audit)['items'][0]
+        with contextlib.redirect_stdout(io.StringIO()) as seen:
+            view(audit, rel(photos[0]), [item])
+        assert seen.getvalue().strip() == '[Picture, look at it: %s]' % rel(photos[0])
+        assert state(audit)['pages'][rel(photos[0])] == {item: file_hash(photos[0])}
+        for f in photos[1:] + [un / 'missing.jpg']:
+            assert refuses(view, audit, rel(f)), f.name
+        photos[0].write_bytes(b'changed')
+        assert refuses(view, audit, rel(photos[0]), [item])
+        for f in photos + [album, staff]:
+            f.unlink()
 
         changed_svg = linked_svg.replace('r="4"', 'r="10"')
         changed = sha(changed_svg) + '.png'
