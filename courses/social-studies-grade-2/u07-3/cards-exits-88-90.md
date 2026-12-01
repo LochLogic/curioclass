@@ -32,8 +32,8 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 
 ## TEACHER ONLY: key
 
-Day 88: the second card; the first is D. Spoken: boats carrying vegetables means the river helps people get food; repeating "boats carry vegetables" is D.
-Day 89: the label; the border is H. Digital: a claim that answers the big question; two facts; the child points to their own entry. A child who only watched is not yet seen (F).
+Day 88: the vegetables fact and the fishing fact; using "the river is long" is D. Spoken: boats carrying vegetables means the river helps people get food; repeating "boats carry vegetables" is D.
+Day 89: the fact in the box and Lake Page in the label slot; a border in the label slot is H. Digital: a claim that answers the big question; two facts; the child points to their own entry. A child who only watched is not yet seen (F).
 Day 90: panel 2; panel 1 is D. Digital: as day 89; watching is F.
 Marking scale: shown, shown with help, not yet seen.
 

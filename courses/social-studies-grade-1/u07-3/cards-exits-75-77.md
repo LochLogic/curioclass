@@ -25,6 +25,6 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 77 exit cards: three places
 
-**Cards, read aloud:** "At a school near us, the line at the sink grows long, so staff add a turn chart." "Across a region, towns lack route information, so workers share walking maps." "At a school in another country, the gate is crowded, so staff arrange a waiting space."
+**Cards, read aloud:** "At the school across our street, children wait a long time at the sink. The grown-ups make a chart to show whose turn is next." "People in several towns around us need help finding their way on foot. Workers share walking maps." "At a school across the ocean, children crowd around the gate. The grown-ups make a place to wait."
 
 **Mark:** Place each card on near, region or far. **Spoken:** "Say what the staff do at the far school."

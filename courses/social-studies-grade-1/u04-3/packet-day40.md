@@ -7,15 +7,15 @@ credit: ours; every case is made up
 ---
 # Day 40 packet: the observation (read aloud, closed until day 40)
 
-Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Read every card aloud once, and again when asked. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written.
+Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Show and read each card when its questions come up, and again when asked. Give the tally questions before showing Nell's term record, and give the two questions about a mayor's term before reading case 3. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written.
 
 ## Case 1: the nature-display group
 
-Picture: a table with leaf and shell displays, and two name cards, Nell and Lio. Under the names, eleven ballot marks in two rows: seven under Nell, four under Lio. Read: "A nature-display group elects its captain. Nell has seven votes. Lio has four." A second picture: another group at a wall with two choices, a mosaic and a mural. Read: "A second group votes between a mosaic and a mural."
+Picture: a table with leaf and shell displays, and two name cards, Nell and Lio. Under Nell, one group of five tally marks and two more; under Lio, four tally marks. Read: "This group votes to choose its captain. Here are the votes for Nell and Lio." A second picture: another group at a wall with two choices, a mosaic and a mural. Read: "A second group votes between a mosaic and a mural."
 
 ## Case 2: the rule card (read aloud)
 
-"Everyone in this group may vote once, privately. Each vote counts equally. The higher total wins. Two counters check the count. The captain organizes displays for one term, then the group chooses again."
+"Everyone in this group may vote once, privately. Each vote counts equally. The higher total wins. Two counters check the count. The captain plans the displays."
 
 ## Case 3: Nell's term record
 
@@ -23,14 +23,14 @@ Three pictures. Read: "Nell invited everyone's ideas and arranged the materials.
 
 ## Case 4: the town card
 
-A made-up town with a council table, a bridge and workers collecting rubbish. Read: "A town council makes community rules. Town workers carry out the rules. The government provides a bridge, and workers collect rubbish. People help pay through taxes."
+A made-up town with a council table, a narrow bridge and workers emptying trash bins. Read: "The town built a narrow bridge. The town council made a rule that cars must take turns crossing. Town workers wave cars through, one side at a time. On trash day, other town workers empty the bins outside people's homes." Picture: coins from many homes going into a jar labeled "Town taxes," with arrows from the jar to the bridge and to a worker's pay envelope.
 
 ## The four item sheets
 
 1. **Item 1 sheet.** The tally picture. Circle the winner. Circle the group that held an election. Pointing, drawing and dictation count for the spoken parts.
 2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote.
 3. **Item 3 sheet.** Two office pictures to match to their jobs; the town card with a circle for a good and a circle for a service.
-4. **Item 4 sheet.** Circle re-elect or choose again, and draw the reason from Nell's record.
+4. **Item 4 sheet.** Circle one: vote for Nell again or vote for someone else. Write, draw or tell your choice, a reason from Nell's record and a last thought.
 
 ## Record sheet
 

@@ -201,7 +201,7 @@ s02-P29-4,I choose it because it is the best.,,,I,"gives a liking, not a picture
 s02-P29-5,A book.,,,I,names no card
 s03-X30,The pink sunset is circled.,,,B,a view taken for a reason
 s03-X30b,It is a field.,,,P,names the thing and not what it did
-s03-X31,The cap with ear flaps is circled.,,,A,adapting taken for changing the land
+s03-X31,The bridge is circled.,,,A,changing the land taken for adapting
 s03-X31b,It only adapted.,,,A,only one of the two
 s03-X32,The oats field is circled.,,,C,a farm taken to need nothing from elsewhere
 s03-X32b,"None of it, it is all from near.",,,C,all of it taken to come from near
@@ -229,7 +229,7 @@ s03-X41,The smoker is circled.,,,J,a tool taken for the learning
 s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
-s03-X43,Adapt is circled.,,,A,changing the land taken for adapting
+s03-X43,"I think they should adapt because I like walking.",,,A,a reason not from the card
 s03-X43b,Change is circled.,,,A,adapting taken for changing the land
 s03-X43c,Change is circled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
@@ -645,8 +645,8 @@ s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything c
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
 s06-X78c,Nothing changed in Eddyford.,,,F,only the newcomers taken to change
-s06-X79,The token is on the Orsas saying the street's words.,,,F,a change in the newcomers taken for something kept
-s06-X79,The token is on the neighbors singing the new song.,,,F,a change in the place taken for something kept
+s06-X79,"When the Orsas moved, nothing changed, because they kept their songs.",,,F,a change in the newcomers taken for something kept
+s06-X79,"When the Orsas moved, the street stayed the same.",,,F,a change in the place taken for something kept
 s06-X79b,I think everything changed because I like it.,,,H,a claim with no named evidence
 s06-X79b,The Orsa card shows the Orsas were sad.,,,H,a claim the card does not support
 s06-X81,The token is on the neighbors' words.,,,F,the direction of a change mixed up: what the writer learned taken for what was brought

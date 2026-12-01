@@ -31,4 +31,4 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Cards:** two lyric cards, "spacious skies" and "broad stripes and bright stars", each with a words-only card, and two title cards (the songs' names). The adult hums each tune once, not in the order of the cards. Four meaning pictures: a wide sky over land; a flag with stripes and stars; a crowd cheering; a bird. Tokens.
 
-**Mark:** Put each tune's token on its title; put each words card on its title; put each meaning picture with its words. **Spoken:** "What does this song say about our country?" Or: "Which words tell you?"
+**Mark:** Put each tune's token on its title; put each words card on its title; choose one meaning picture for each words card and leave the two extra pictures on the table. **Spoken:** "What does this song say about our country?" Or: "Which words tell you?"

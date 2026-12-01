@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Moss on a Log
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr4
 - author: Curio Class
@@ -20,6 +22,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: Moss on a Log (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -61,3 +64,4 @@ Picture: Gus pats the moss gently with one hand.
 The moss will be on the log.
 
 Picture: The log with its green moss, whole again. Both children walk away.
+<!-- reading-text:end -->
