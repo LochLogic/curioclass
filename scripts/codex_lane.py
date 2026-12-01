@@ -80,6 +80,34 @@ GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'T
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
+# Models per job kind, the plan of 2026-11-26 (section_run.MODELS): making jobs write with gpt-6.2-sol at high, reading
+# and checking jobs use gpt-6.2-astra at xhigh. Before 2026-12-01 the lane set no model and Codex used its default.
+WRITE_MODEL, CHECK_MODEL = ('gpt-6.2-sol', 'high'), ('gpt-6.2-astra', 'xhigh')
+OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
+
+
+def model_opts(kind):
+    model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
+    return ('-c', 'model="%s"' % model, '-c', 'model_reasoning_effort="%s"' % effort)
+
+
+def rooted(text, root=None):
+    """Point every S:\\CurioClass path in a prompt at this checkout's own root, so a lane in another clone (for
+    example S:\\CurioClass-write-math) never writes into the main folder. Kit templates, saved job files and resume
+    texts all pass through here before they reach a model (later.csv L193)."""
+    root = root or ROOT
+    win, posix = str(root).replace('/', '\\'), root.as_posix()
+    drive = posix[:2]
+    bash = ('/' + drive[0].lower() + posix[2:]) if drive[1:] == ':' else posix
+
+    def sub(m):
+        if m.group(0).startswith('/'):
+            return bash
+        sep = m.group(1)
+        return posix if sep == '/' else win.replace('\\', sep)
+    return OLD_ROOT.sub(sub, text)
+
+
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 REVISE = """
@@ -248,7 +276,7 @@ class Lane:
                 p = subprocess.Popen([codex_exe(), *args, '--json', '-o', str(last), '-'], cwd=ROOT,
                                      stdin=subprocess.PIPE, stdout=out, stderr=subprocess.STDOUT, text=True,
                                      encoding='utf-8', creationflags=getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0))
-                p.stdin.write(text)
+                p.stdin.write(rooted(text))
                 p.stdin.close()
                 seen, grew, stalled = 0, time.time(), False
                 while p.poll() is None:
@@ -442,7 +470,7 @@ class Lane:
                         return
                     t0 = time.time()
                     self.log('start %s %s %s %s' % (course, step['num'], kind, step['detail']))
-                    job = self.codex(step, text)
+                    job = self.codex(step, text, model_opts(kind))
                     if job['limit']:
                         self.pause_until = time.time() + LIMIT_PAUSE
                         self.usage_row(step, 'limit', t0, job, '')

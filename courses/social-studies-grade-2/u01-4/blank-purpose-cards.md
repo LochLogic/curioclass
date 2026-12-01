@@ -19,6 +19,6 @@ Circle one job.
 | Find the shelf in our room | Keep a ship on one compass direction | Compare how big two lands are |
 |---|---|---|
 
-I think the ______ map is best for ______ because ______________________
+I would choose ______ for ______ because ______________________.
 
-Our map leaves out ______________________
+One thing it leaves out or changes is ______________________.
