@@ -189,4 +189,8 @@ math-grade-2,3,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-g
 math-grade-2,3,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u03-recheck1-2026-12-01.md,math-grade-2-u03-20261201-2,"not settled: s03-D, s03-D-story, s03-F-D, s03-L"
 math-grade-2,3,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u03-recheck2-2026-12-01.md,math-grade-2-u03-20261201-3,"not settled: s03-D-story, s03-F-D"
 math-grade-2,3,key,2026-12-01,pass,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u03-recheck3-2026-12-01.md,math-grade-2-u03-20261201-4,
+math-grade-2,5,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u05-2026-12-01.md,math-grade-2-u05-20261201-1,"not settled: s05-H, s05-N-end-sum, s05-O-b-place, s05-O-c-place, s05-O-d, s05-O-d-place, s05-O-place, s05-X84, s05-X85, s05-X86; not solved: s05-N, s05-N-name-sum, s05-X80"
+math-grade-2,5,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u05-recheck1-2026-12-01.md,math-grade-2-u05-20261201-2,not settled: s05-N-end-sum; not solved: s05-X80
+math-grade-2,5,key,2026-12-01,fail,partial,docs/reviews/math-grade-2/key-read-math-grade-2-u05-recheck2-2026-12-01.md,math-grade-2-u05-20261201-3,"not settled: s05-N-end-name; answer seen before reveal: s05-N-end, s05-N-silent-name"
+math-grade-2,5,key,2026-12-01,pass,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u05-recheck3-2026-12-01.md,math-grade-2-u05-20261201-4,
 math-grade-2,1,key,2026-12-01,pass,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u01-recheck-2026-12-01.md,math-grade-2-u01-20261201-1,
