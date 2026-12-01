@@ -15,7 +15,7 @@ Each exit has picture cards every child touches and a spoken stem read once. Dra
 
 **Picture (a):** two sage plants started May 16 at 5 centimeters with three green upright leaves each. On May 18 the plant kept in the dark and watered is 5 centimeters with three green upright leaves, and beside it its control, kept in the sun and watered, is also 5 centimeters with three green upright leaves.
 **Say:** "Pip says the dark plant is the same as its control, so plants do not need light. Compare the two plants: is Pip right yet? Say yes or not yet."
-**Key (teacher):** not yet, with the words that the dark plant matches its control only so far and we keep recording. Error C is saying yes.
+**Key (teacher):** not yet. Listen for the words that the dark plant matches its control only so far and we keep recording; the choice alone earns the card. Error C is saying yes.
 **Picture (b):** a second chive plant, started May 9 at 7 centimeters with four green upright leaves. On May 11 the plant kept in the sun with no water is still 7 centimeters with four green upright leaves.
 **Say:** "Pip says the sunlit plant looks fine with no water, so sunlight is all it needs. Is Pip right yet? Say yes or not yet."
 **Key (teacher):** not yet; keep recording. Error D is saying yes.
@@ -28,7 +28,7 @@ Each exit has picture cards every child touches and a spoken stem read once. Dra
 
 **Picture (b):** a basil light test with equal water. June 2: sunlit plant 7 centimeters with four green upright leaves; shaded plant 10 centimeters with two pale leaves and a leaning stem. The shaded plant is moved into the sun. June 9: sunlit plant 8 centimeters with five green leaves; the moved plant still 10 centimeters with four green leaves and a firmer stem.
 **Say (b):** "Did the moved plant get healthier? Say yes or no."
-**Key (teacher):** yes; more green leaves and a firmer stem, though its height did not change. Error B is no, because the height is the same.
+**Key (teacher):** yes. Listen for more green leaves and a firmer stem, though its height did not change; the choice alone earns the card. Error B is no, because the height is the same.
 
 ## Day 56 exit: three spinach cards
 
