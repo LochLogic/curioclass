@@ -12,7 +12,7 @@ Teacher only. Keep apart from the exit cards (cards-exits-1-2.md); never hand to
 ## Key
 
 - Day 1: Rae asked the neighbors for the bridge's stories and put them on a sign; visitors can read the bridge's past.
-- Day 2: another person or group (the adults who keep the doorway clear, neighbors who walk the path), with a use tied to the spot; the word is best (nearest the door, or out of the walkers' way).
+- Day 2: another person or group, not students (the adults who keep the doorway clear, neighbors who walk the path), with a use tied to the spot; the word is best or spot (nearest the door, or out of the walkers' way).
 
 ## Practice card keys (teacher only)
 
