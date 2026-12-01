@@ -370,7 +370,7 @@ email arrived.
 
 | Who | What they need | Draft (drafts/paste-ready/) | Send by |
 |---|---|---|---|
-| Nobody now | | | |
+| Middlebury Community Schools, Indiana (Jeremy Miller, Director of Technology) | A first note asking for a 20-minute call and teacher notes on the tools; their Schoology sends visits to our tools, which the email doesn't mention. On hold (Cory, 2026-12-01) | Project files: funding/middlebury-email-draft.md | 2026-12-15 |
 
 ### B. They may reply (what we're waiting for)
 
@@ -433,7 +433,7 @@ suggest, so the next step is other Colorado funders (D).
 | 2026-12-02 | Oregon instructional materials office hours, 12:00 to 1:00pm (time zone not printed; looks meant for districts) |
 | 2026-12-11 | IES Seedlings to Scale |
 | 2026-12-14 | Virginia K-12 science webinar |
-| 2026-12-15 | NSF TechAccess letter of intent (may move) |
+| 2026-12-15 | NSF TechAccess letter of intent (may move). Middlebury Community Schools email (A) |
 | 2027-01-03 | NLnet Restack |
 | 2027-01-15 | The Denver Foundation: write to cgp@; cycle 1 is expected to open (INDEX.md has 2027-03-01 as its close). Longview letters of inquiry due, 5pm ET |
 | Feb 2027 | Tällberg (window not posted) |
