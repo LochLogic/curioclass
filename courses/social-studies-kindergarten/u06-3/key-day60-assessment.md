@@ -28,7 +28,7 @@ Teacher only. Keep apart from the child page (pages-day60-assessment.md); never 
 - s06-E15: The person who pays is the buyer; the shopkeeper is the seller. Look for: buyer is the one who pays; seller is the one who is paid and hands over the notebook.
 - s06-E16: The wooden spoon. Look for: token on the wooden spoon; not on the repair.
 - s06-E17: The bicycle repair, which is work someone does for the owner. Look for: token on the repair; not on the wooden spoon.
-- s06-E18: From work: the adult earns money by working and uses some to pay. Money also comes in other ways. Look for: says the money comes from work; uses earn or paid.
+- s06-E18: From work: the adult earns money by working and uses some to pay. Money saved or given also meets, since it came from someone's work. Look for: says the money comes from work, earned or paid, or saved or given; not that money just appears.
 - s06-E19: A claim with a reason, for example: People work to help others, because Work Around Us shows a cook making a meal. A claim about caring or earning also meets. Look for: a claim; a reason joined by because.
 - s06-E20: Names a source card. Look for: names a source card.
 - s06-E20b: One detail on the card that joins the claim. Look for: names a detail it shows.

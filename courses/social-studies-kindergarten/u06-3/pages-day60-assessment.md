@@ -25,7 +25,7 @@ The same two scenes. Spoken: Do both count as work? Why?
 
 ## s06-E4 (whole)
 
-The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Spoken: What work is happening in the picture? Point to a clue.
+The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection; its title is not read. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Mark: point to a clue that shows what work is happening.
 
 ## s06-E5 (knowledge)
 
