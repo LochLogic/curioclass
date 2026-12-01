@@ -4,7 +4,7 @@ s01-X1,Touches the card with the hand held away.,,,C,the motion begins with no t
 s01-X1,Touches the cushion alone with the curved arrow.,,,C,the motion begins with no touch
 s01-X2,Use the big pram for the hard push.,,,A,changes the pram as well as the push
 s01-X2,Says what changes but names nothing kept the same.,,,,"names nothing kept; no register letter fits without a proposed extra change, record not yet seen"
-s01-X3,Says the gentle pull moved it farther.,,,,"reads the two stopping places the wrong way round; no register letter fits, record shown with help once the strips are laid side by side"
+s01-X3,Says the gentle pull moved it farther.,,,,"reads the two stopping places the wrong way round; no register letter fits, record not yet seen, or shown with help once the strips are laid side by side"
 s01-X3,A pull does not move the wagon.,,,B,no link from a pull to motion
 s01-X4,The box near the path turned it.,,,D,"a near object, not touching, is named as the cause"
 s01-X4,Says the ball turned by itself.,,,,"names no touch; no register letter fits, record not yet seen"
@@ -32,31 +32,31 @@ s01-E6,Rubs out a mark that looks wrong during items 2 to 5.,,,E,drops a result 
 s01-E6,Throws away a try that looks wrong.,,,E,drops a result that disagrees with the guess
 s02-X10,Touches the card about last year.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
 s02-X10,Touches the card about next week.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
-s02-X11a,Touches the swing set in the morning and the pond in the afternoon.,,,,"changes the place as well as the time; no register letter fits, record shown with help once keep, change, watch is said back"
+s02-X11a,Touches the swing set in the morning and the pond in the afternoon.,,,,"changes the place as well as the time; no register letter fits, record not yet seen, or shown with help once keep, change, watch is said back"
 s02-X11b,Says on both days the afternoon was warmer.,,,A,states the rule from the first square and does not read the second
-s02-X11b,Points to the right square.,,,,"reads the dots the wrong way round; no register letter fits, record shown with help once the two squares are laid side by side"
+s02-X11b,Points to the right square.,,,,"reads the dots the wrong way round; no register letter fits, record not yet seen, or shown with help once the two squares are laid side by side"
 s02-X12,Touches yes and says afternoons are warm.,,,A,gives the rule in place of the marks
 s02-X12,Touches yes and gives no reason.,,,,a guess at which picture; ask again with the two marks pointed out; no error A follows unless a rule is said
 s02-X13,"Says five, with one rain square touched twice.",,,B,counts a date twice
-s02-X13,"Says three, with one rain square missed.",,,,a square missed; touch-and-slide with a partner; record shown with help
+s02-X13,"Says three, with one rain square missed.",,,,"a square missed; no register letter fits, record not yet seen; touch-and-slide with a partner"
 s02-X14a,"Touches a wind square twice, so the count runs to fourteen.",,,B,counts a date twice
 s02-X14a,"Touches two squares twice, so the count runs to fifteen.",,,B,counts a date twice
 s02-X14b,"Says two days, because the day is in two rows.",,,C,adds overlapping rows into more days
-s02-X14c,Says more rainy days.,,,,"a slip in reading the rows; no register letter fits, record shown with help"
+s02-X14c,Says more rainy days.,,,,"a slip in reading the rows; no register letter fits, record not yet seen"
 s02-X15,I want to find out what happened this morning.,,,E,reads a forecast as a report of the past
 s02-X15,"Says a storm will come, no doubt.",,,D,treats a forecast as a guarantee
-s02-X16,I want to find out when the storms could come late in the day.,,,,"the first page already answers it; no register letter fits, record shown with help once the second page is pointed to"
+s02-X16,I want to find out when the storms could come late in the day.,,,,"the first page already answers it; no register letter fits, record not yet seen, or shown with help once the second page is pointed to"
 s02-X16,I want to find out about next week.,,,,"neither page shows it; no register letter fits, record not yet seen"
 s02-X17a,Says both places are the same.,,,G,gives every region the same pattern
-s02-X17a,I want to find out what the weather was in July.,,,,"the rows show only August; no register letter fits, record shown with help"
+s02-X17a,I want to find out what the weather was in July.,,,,"the rows show only August; no register letter fits, record not yet seen, or shown with help after a prompt"
 s02-X17b,Touches after the first thunder.,,,F,waits for the danger before getting ready
 s02-X19a,Touches the card about last week.,,,E,asks the forecast about the past
 s02-X19b,Says the school waits for thunder and then gets ready.,,,F,waits for the danger before getting ready
-s02-W1a,Touches only one weather picture.,,,,"a day has more than one weather; no register letter fits, record shown with help"
+s02-W1a,Touches only one weather picture.,,,,"a day has more than one weather; no register letter fits, record not yet seen"
 s02-W1b,"Says seven, with a square touched twice.",,,B,counts a date twice
 s02-W2,Touches yes and says afternoons are always warmer.,,,A,states a rule from some days
-s02-W3a,Touches October.,,,,"a matching slip or a guess; no register letter fits, record shown with help"
-s02-W3b,Says the later month has more.,,,,a reason that does not use the squares; record shown with help once the squares are matched
+s02-W3a,Touches October.,,,,"a matching slip or a guess; no register letter fits, record not yet seen"
+s02-W3b,Says the later month has more.,,,,"a reason that does not use the squares; no register letter fits, record not yet seen, or shown with help once the squares are matched"
 s02-F1,Asks what the weather was yesterday.,,,E,asks the forecast about the past
 s02-F1,Asks about something the page does not hold.,,,,"kept on the not-on-this-page card; marked shown, never an error"
 s02-F2a,Says they will come.,,,D,treats a forecast as a guarantee

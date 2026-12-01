@@ -13,13 +13,13 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-13
 ## Day 13 cards: five days in Denver
 
 - Five day squares, 4 to 8 August: rain on four of the five days.
-- Spoken: four. Five, with one square touched twice, is error B; three means a square was missed (touch and slide with a partner, record "shown with help").
+- Spoken: four. Five, with one square touched twice, is error B; three means a square was missed (not yet seen, no letter; touch and slide with a partner).
 
 ## Day 14 cards: July in Denver
 
 - 14a. Spoken: one touch per square as you count; you say the total, thirteen, since it is over ten. A square touched twice, so the count runs to fourteen or fifteen, is error B.
 - 14b: one day. Two days is error C.
-- 14c: more sunny days; the teacher says the totals, fourteen and eight, after the answer. "More rainy days" is a slip in reading the rows: no register letter, record "shown with help".
+- 14c: more sunny days; the teacher says the totals, fourteen and eight, after the answer. "More rainy days" is a slip in reading the rows: not yet seen, no letter.
 
 ## Day 14 cards: the rule for the rows
 
