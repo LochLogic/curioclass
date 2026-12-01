@@ -18,4 +18,4 @@ Invented for practice. An undisturbed cliff. Low layer: lily-leaf prints 30 cent
 
 ## Card 2
 
-Invented for practice. Rain washes soil from a hillside into a gully. Goal: at least 5 of 8 saplings stay, within 5 tokens. A brush fence costs 3 tokens, and 6 of 8 stay. A concrete channel costs 8 tokens, and 8 of 8 stay. Which has merit?
+Invented for practice. Rain washes soil from a hillside into a gully. Goal: at least 5 of 8 saplings stay, within 5 tokens. A brush fence costs 3 tokens, and 6 of 8 stay. A concrete channel costs 8 tokens, and 8 of 8 stay. Which has merit? Say why the other design does not.
