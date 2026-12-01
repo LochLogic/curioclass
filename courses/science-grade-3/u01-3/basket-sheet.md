@@ -12,7 +12,7 @@ Name ______ Own work. No help.
 
 An unfamiliar paper basket hangs from two parallel strings. The teacher has secured it and releases it. Watch for four minutes at your turn.
 
-| Turn | Side (L, C, R) |
+| Position in order | Side (L, C, R) |
 |---|---|
 | 1 | |
 | 2 | |
@@ -20,8 +20,10 @@ An unfamiliar paper basket hangs from two parallel strings. The teacher has secu
 | 4 | |
 | 5 | |
 | 6 | |
+| 7 | |
+| 8 | |
 
-Tick the turning positions and center crossings for at least two cycles. Use the side you really see first. Do not copy a ready-made order.
+Write L or R for each turn and C each time it passes the center, for at least two cycles. Start with the side you really see first. Leave a space blank if a turn is too quick to read. Do not copy a ready-made order.
 
 Mark the repeating order. The next turning side will be ______ because ______.
 

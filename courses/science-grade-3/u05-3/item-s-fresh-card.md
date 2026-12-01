@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Item S fresh card (day 96, the scored check)
+# Item S fresh card (day 96)
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
@@ -15,7 +15,7 @@ A cold spell lowers a garden's temperature.
 ## The records
 
 - Some flowering plants stop flowering.
-- Moths move away.
+- Some moths move away. On the same cold morning, children watch two uncovered patches for ten minutes each: 2 moth visits at the patch with 1 open flower, 8 at the patch with 6 open flowers.
 - Exposed caterpillars die.
 - Cold-tolerant beetles arrive and reproduce.
 
@@ -30,4 +30,4 @@ Keep at least 4 flowering plants and 9 pollinator visits, within 10 tokens. Stru
 
 ## Your task
 
-Make a merit claim. Draw system arrows. Write one limit on the evidence.
+Make a merit claim. Draw an arrow from the cold spell to the flowers and one from the flowers to the moth visits. Write the clue for each arrow. Write one limit on the evidence.

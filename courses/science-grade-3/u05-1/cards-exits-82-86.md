@@ -24,7 +24,7 @@ Invented for practice. A desert quarry has prints of broad leaves 20 centimeters
 
 ## Day 85
 
-Invented for practice. (a) A landslide jumbled and shifted a rock block. A seed-pod layer is now below a bone layer. Is the seed-pod layer the older one?
+Invented for practice. (a) A landslide jumbled and shifted a rock block. A seed-pod layer is now below a bone layer. Is the seed-pod layer the older one? Say why.
 
 (b) A card says one shell kind lives in other lakes. None are in Lake Pine. Is that kind extinct?
 

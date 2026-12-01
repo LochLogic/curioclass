@@ -25,6 +25,12 @@ already decides, and leaves marked holes for the rest.
   unit skeleton and the scope gate count it (one-hop "used"), with the row id named.
 - **Assessment days:** the codes sampled and the parts, the record each check reuses from the last ten days (Collect
   once), and which task forms the last two weeks already gave.
+- **Carried scored work:** materials.csv names the work with `scored`. Use `yes` for all later assessment uses
+  or `yes` followed by the specific score days. The skeleton checks for a handbacks.csv return in the feedback
+  window and flags work dated to the first day a sampled code is taught (UNIT-PLAN field 5). Handbacks.csv names
+  items or tasks, so check the plan to confirm the return covers that work. Hand-offs into the assessment
+  do not count as feedback returns. Blank and invalid marks stop later assessment uses of that row. Older
+  tables without the column still use the old name and copy-count rule.
 - **Words and supports:** the section plan's key words with their Word Wall ids; access notes the section names.
 - **Fixed blocks:** Other rooms (only when a tool or projector is named), At home (heading and the word cap), Shorter
   or longer, Tomorrow (the next day's goal is printed beside it), and a science safety line from the safety column.

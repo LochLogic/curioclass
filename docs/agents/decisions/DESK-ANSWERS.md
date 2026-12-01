@@ -2464,3 +2464,7 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   the unit with a `unit/<course>-uNN` branch, commit there, merge by pull request. Edited in place: AGENTS.md ("Who
   commits"), later.csv L179 (the three scripts that still push to main). Answers keep living in items.csv and the
   copies stay for now (single source of answers on hold).
+
+## 2026-12-01
+
+- **Scored material days (Codex, L174):** data/plans/README.md allows `yes` followed by day numbers because some materials are used on several days but scored on only some of them.
