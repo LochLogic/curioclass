@@ -17,15 +17,15 @@ Each exit has a picture card that every child marks (circle or point) and a spok
 
 ## Day 7 exit card: a science night
 
-**Picture:** Two ringed pictures side by side. On the left, a school hallway with a greeter pointing the way to the rooms and two children holding arrow signs. On the right, the same hallway with the greeter pointing and two children only watching.
+**Picture:** Two ringed pictures side by side. On the left, a school hallway with a greeter pointing down the hall while two children only watch. On the right, the same hallway with the greeter pointing and two children holding arrow signs.
 
-**Mark:** Circle the picture where everyone has a part in getting visitors to the rooms. **Spoken:** "What is the task they share?"
+**Mark:** Circle the picture where everyone is doing a job. **Spoken:** "What are the helpers trying to do together, and how do the children help?"
 
 ## Day 8 exit card: a book fair table
 
 **Picture:** Three helpers down the left, each with a name: Ana, Ben and Cy. Four cards down the right: "counts the coins" with a hand sorting coins into a tray, "hands each buyer a book" with a hand passing a book, "holds the open sign" with a hand raising a sign, and a badge with the words "Coin Counter" and no picture of work.
 
-**Mark:** Draw a line from each helper to a card that tells a duty, so every helper has one. **Spoken:** "How does the coin counter's duty help?"
+**Mark:** Give each helper a different duty. Draw one line from each helper to a card that shows work. Use each card only once. **Spoken:** "How does the coin counter's duty help?"
 
 ## Day 10 exit card: a bird-watching club
 
