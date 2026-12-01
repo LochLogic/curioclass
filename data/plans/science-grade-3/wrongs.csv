@@ -122,7 +122,7 @@ s01-P16-3,"Right, because it started on the right.",,,E,stays at the starting si
 s01-P16-4,"Exactly 17 forever, because swings are always the same.",,,F,a pattern stretched past its evidence
 s01-P16-4,"16, because I like 16.",,,G,a liking in place of the record
 s02-X17,An arrow that starts on the magnet and points at the bolt.,,,x,"the arrow starts on the thing pulled, where the pull acts; show where the bolt moved"
-s02-X17b,"Yes, the magnet has to touch the bolt to pull it.",,,A,contact taken as needed; lay a ruler across the gap and trace the arrow
+s02-X17b,The magnet has to touch the bolt to pull it.,,,A,contact taken as needed; lay a ruler across the gap and trace the arrow
 s02-X18,Watch the string.,,,x,names the changed thing as the thing watched; the watch is the lean
 s02-X18b,"Yes, moving the magnet closer shows more.",,,D,two changes accepted; cross out all but one
 s02-X19,"Yes, the gap caused the change.",,,D,two changes accepted; ask which things differed
@@ -151,7 +151,7 @@ s02-X28b,Only the materials; the tokens do not matter.,,,F,a limit ignored
 s02-X28c,Drop the token limit so it is easier.,,,F,a limit dropped to make the work easier
 s02-X29,Neither pulls unless they touch.,,,A,contact taken as needed; show the pin leaping 1 cm
 s02-X29b,"Yes, all metals are pulled.",,,B,steel taken for every metal; sort pulled and not pulled
-s02-X30,"Yes, it says what to use.",,,E,a list of equipment taken for the problem
+s02-X30,"Nothing else, it says what to use.",,,E,a list of equipment taken for the problem
 s02-X30b,Nothing else is needed.,,,F,other limits ignored
 s02-X30c,"Yes, it holds six, so it meets the problem.",,,F,a limit dropped because the design works
 s02-X33,Two magnets and tape.,,,E,a list of equipment taken for the need
@@ -163,7 +163,7 @@ s02-E3,The gap is 6 cm.,,,x,the ruler was started at the 1 mark; put zero at one
 s02-E4,Any metal on the cars will push them apart.,,,B,every metal taken to respond the same
 s02-E4,Turn a steel washer and it will push the other car away.,,,C,turning taken to make steel push
 s02-E5,"Four magnets, cardboard and tape.",,,E,a list of equipment taken for the need
-s02-E6,The limit is the four magnets only.,,,F,time and cost limits ignored
+s02-E6,"It fits, because it uses only magnets, cardboard and tape.",,,F,time and cost limits ignored
 s02-P18-1,It was warm.,,,x,a feeling instead of the row
 s02-P19-1,9 cm. 8 cm.,,,x,reads the end mark and forgets the start mark; zero is not at the gap start
 s02-P19-3,Gap 8: no force.,,,A,none seen read as no force; lay the ruler and the arrow across the gap
