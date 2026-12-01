@@ -47,17 +47,17 @@ s01-A09b-theme,Seeds.,,,B,Assign only for this demonstrated fault; missing work 
 s01-A09b-summary,I enjoy gardening.,,,C,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09c,Paper size decides their forms.,,,E,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09d,Everyone feels that way.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13a-stated,He asks to go home.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13a-infer,He becomes famous because all poets do.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13a-stated,He asks to go home.,,,O,Use O here for a misidentified request. Charge it here once.
+s01-A13a-infer,He becomes famous because all poets do.,,,A,Use A for an unsupported inference about confidence. A request error belongs under A13a-stated.
 s01-A13b,He is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13b-evidence,Ben crosses out the word nothing. This shows his classroom is upstairs.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-role,The questioner asks a follow-up but never invites a peer to ask.,,,AK,Score the assigned role action here. Score the child's own follow-up in the question row.
-s01-A13c-question,The child asks only what page it is.,,,AH,"A specific follow-up can clarify a peer's idea, reading, writing or visual."
-s01-A13c-answer,Gives no response to a specific question.,,,AI,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13c-link,I like basketball.,,,L,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13c-review,My first answer is best; nothing else matters.,,,M,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13c-question,The child asks only what page it is.,,,AH,Use AH for an observed generic page request that does not clarify the peer contribution. Card repetition alone leaves the row blank.
+s01-A13c-answer,Gives no response to a specific question.,,,AI,"Use AI only when an actual specific question was asked and the child gave no relevant answer. If no question was asked, leave blank."
+s01-A13c-link,I like basketball.,,,L,Use L for an observed unrelated comment when the child has heard a partner idea to connect to. Leave blank without an eligible live attempt.
+s01-A13c-review,My first answer is best; nothing else matters.,,,M,Use M for an observed review that ignores the idea actually heard. Leave blank if no eligible spoken review was attempted.
 s01-A38b-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-role,The questioner asks a follow-up but never invites a peer to ask.,,,AK,Score the assigned role action here. Score the child's own follow-up in the question row.

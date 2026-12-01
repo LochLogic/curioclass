@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Complete notebook parts 5 and 6 on days 10 and 11 and read the whole Hughes poem.
+Read notebook parts 5 and 6 on days 10 to 12 and read the whole Hughes poem. Keep January 13 for after the full X10 rotation.
 The poem affirms a particular Black speaker's freedom, movement and rest. Do not stage identity.
 No biography facts are required for this reading. Describe only what the text supports.
 
@@ -21,9 +21,9 @@ Use choice-cards.md, source-labels.md and role-feedback.md with the carried log,
 Withdraw filled maps for independent writing. Keep answer keys separate.
 Day 10 uses ten Return and repair minutes for the earlier written check, not another Opening group.
 Teacher hears six pairs selected for missing components in twelve Choice workshop minutes, then six
-children at forty-five seconds each in the exit. Paper accounts never prove unheard speech. Hear the same January 9 source turns
-for children 1 to 12 on day 11 and 13 to 24 on day 15.
-Each window replaces optional conferences in nine Independent reading minutes.
+children at forty-five seconds each in the exit. Paper accounts never prove unheard speech.
+Hear the remaining 24 on the same January 9 source on day 11.
+Allow 18 minutes in Independent reading, with two minutes for the later sheet after all exchanges.
 Day 12 revises written role feedback; six pairs selected for missing components use twelve minutes.
 
 Day 13 first reads the new checkpoint entry. It compares a familiar baseline without claiming
@@ -85,7 +85,7 @@ respond privately, reread. Keep dated work and supports without scores.
 ## Reading reservations
 
 January 9 (reading-010.md) first appears at day 10 Exit exchange.
-January 13 (reading-010-later.md) follows during Independent reading.
+January 13 (reading-010-later.md) waits until every actual X10 exchange is complete. Plan for day 11 Independent reading, with the same release condition at home.
 February 6 (reading-011.md) first appears at day 11's exit.
 February 21 (reading-012.md) waits until day 12's exit.
 Never use those entries as earlier choice-card examples. N13 first appears day 13.

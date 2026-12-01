@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 10: reserve January 9 until Exit exchange. Paper notes support preparation only. Observe actual speech for X10; remaining children are heard on days 11 and 15.
+teacher_note: Reserve January 9 until day 10 Exit exchange. Save these notes for the live turn. Hear the remaining children on day 11.
 ---
 # Discussion preparation and reflection
 

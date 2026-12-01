@@ -46,11 +46,11 @@ __________________________________________________
 
 Backup sheet. Use it only in place of today's student page.
 
-Explain Ben's stated request using its entry.
+What does Ben ask in A Whole Afternoon? Cite a detail from the entry.
 
 __________________________________________________
 
-Explain what Ben's request suggests about his confidence, using both entries.
+What does that request in A Whole Afternoon suggest about Ben's confidence? Use both entries.
 
 __________________________________________________
 

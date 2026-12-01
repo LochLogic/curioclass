@@ -63,6 +63,8 @@ s01-A09a-action; s01-A09a-infer; s01-A09b-theme; s01-A09b-summary; s01-A09c; s01
 
 s01-A13a-stated; s01-A13a-infer; s01-A13b; s01-A13b-evidence; s01-A13c-prep; s01-A13c-turn; s01-A13c-role; s01-A13c-question; s01-A13c-answer; s01-A13c-link; s01-A13c-review.
 
+For question, answer, link and review, keep the actual partner remark or question with the child's own spoken move. Card choices are practice. Leave a component blank without an eligible live attempt.
+
 ## Day 17 records
 
 s01-A17-RF-purpose; s01-A17-RF-phrasing; s01-A17-RF-confirm; s01-A17-topic; s01-A17-groups; s01-A17-develop; s01-A17-links; s01-A17-precise; s01-A17-close; s01-A17-audience; s01-A17-evidence.

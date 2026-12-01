@@ -115,11 +115,11 @@ Wrong: Everyone feels that way. (A).
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: Explain Ben's stated request using its entry.
+Prompt: What does Ben ask in A Whole Afternoon? Cite a detail from the entry.
 
 Answer: N13 lines 9 to 10 ask to read aloud.
 
-Look for: explicit statement | accurate reference | feedback 13, revise 14, score 15
+Look for: Identify Ben's request in A Whole Afternoon and support it with an accurate detail. A line number is optional. Record a misidentified request here only. | feedback 13, revise 14, score 15
 
 Samples: He asks to read aloud in N13 lines 9 to 10. | He asks to go home.
 
@@ -129,11 +129,11 @@ Wrong: He asks to go home. (O).
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: Explain what Ben's request suggests about his confidence, using both entries.
+Prompt: What does that request in A Whole Afternoon suggest about Ben's confidence? Use both entries.
 
 Answer: N9 hiding versus N13 volunteering suggests more confidence/willingness to share. Other grounded changes work.
 
-Look for: inference supported by each entry | feedback 13, revise 14, score 15
+Look for: Judge the inference about confidence and how the child's chosen details from both entries support it. Record a misidentified request only under A13a-stated. If the inference and comparison are coherent on their own evidence, they can earn credit. | feedback 13, revise 14, score 15
 
 Samples: Hidden hands contrast with asking to read aloud, suggesting more confidence. | He becomes famous because all poets do.
 

@@ -77,7 +77,7 @@ Prompt: Discussion 13, specific follow-up: scored from your exchange. Write noth
 
 Answer: Asks a specific follow-up about a peer's stated idea, reading, writing or visual. A generic page request does not qualify. Record actual speaker, date, behavior and support.
 
-Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14 | Score how the child's own question clarifies a specific preceding contribution, regardless of role.
+Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier eligible observations, written feedback and day 12 revised notes; finalize 14 | Score the child's own question about a specific preceding contribution, regardless of role. Record what the partner said and the child's follow-up. Repeated card lines do not count. Leave blank without an eligible live attempt.
 
 Samples: Observer: the child asks which part of the peer's visual shows the detail just described. | The child asks only what page it is.
 
@@ -91,7 +91,7 @@ Prompt: Discussion 13, specific response: scored from your exchange. Write nothi
 
 Answer: answers the actual question with relevant evidence. Record actual speaker, date, behavior and support; paper cannot prove speech.
 
-Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14
+Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier eligible observations, written feedback and day 12 revised notes; finalize 14 | Record the partner's actual question and the child's own answer. Look for relevant evidence in that answer. Repeated card lines do not count. Leave blank without an eligible live attempt.
 
 Samples: Observer: answers the actual question with relevant evidence. | Gives no response to a specific question.
 
@@ -105,7 +105,7 @@ Prompt: Discussion 13, linked comment: scored from your exchange. Write nothing 
 
 Answer: connects a contribution to a peer's actual idea. Record actual speaker, date, behavior and support; paper cannot prove speech.
 
-Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14
+Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier eligible observations, written feedback and day 12 revised notes; finalize 14 | Record the partner's actual idea and the child's own comment that connects to it. Judge the connection separately from the answer to a question. Repeated card lines do not count. Leave blank without an eligible live attempt.
 
 Samples: Observer: connects a contribution to a peer's actual idea. | I like basketball.
 
@@ -119,7 +119,7 @@ Prompt: Discussion 13, review after listening: scored from your exchange. Write 
 
 Answer: names a heard idea and explains changed or confirmed understanding. Record actual speaker, date, behavior and support; paper cannot prove speech.
 
-Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier actual components, written feedback and day 12 revised notes; finalize 14
+Look for: one component | six groups of five minutes; one 45-second evidence contribution per child, 75 seconds per group for only missing exchanges; reuse earlier eligible observations, written feedback and day 12 revised notes; finalize 14 | Record the partner's actual idea and the child's own spoken review of what listening changed or confirmed. Judge the review separately from the linked comment. Repeated card lines do not count. Leave blank without an eligible live attempt.
 
 Samples: Observer: names a heard idea and explains changed or confirmed understanding. | My first answer is best; nothing else matters.
 
