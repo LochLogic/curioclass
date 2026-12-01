@@ -48,7 +48,9 @@ p = os.path.join(ROOT, 'data', 'plans', 'flow-status.csv')
 if os.path.exists(p):
     for r in csv.DictReader(io.open(p, encoding='utf-8')):
         led[r['node']] = CODE.get(r['state'].strip(), '.')
-st = lambda nid, default='.': led.get(nid, default)
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+import stamp  # noqa: E402  read stamps (2026-12-01): under stamp.STRICT a hand "done" holds only with a holding stamp
+st = lambda nid, default='.': stamp.shown(nid, led.get(nid, default))
 
 # real counts, once a course frame sets them: data/plans/frames.csv (course slug, units, days). Until then a
 # course shows an estimate, drawn as "about" cells, so the flow grows or shrinks as the frames are written.
@@ -272,7 +274,7 @@ for n in SUBJ_ORDER:
         old = [x in ('written', 'cheap', 'read', 'taught') for x in strip['days']] if strip else []
         cells = ''
         for d_ in range(1, n_days + 1):
-            if d_ in have: ch = 'd' if closed else 'a'
+            if d_ in have: ch = stamp.day_shown(fid(c), d_, True, closed)
             elif d_ <= len(old) and old[d_ - 1]: ch = 'e'
             else: ch = '.'
             cells += led.get(f'day:{fid(c)}:{d_}', ch)
