@@ -18,7 +18,7 @@ The class says together: "The ball stops short. We want it to reach the tower."
 
 ## Want and idea pairs (days 20, 21, 22, 25, 26)
 
-Three pairs, each a want card (the picture of what people want to be different) and an idea card (a picture of a thing someone could build). A pair is laid on a strip of three boxes: want, idea, test. The want card always goes first.
+Three pairs, each a want card (the picture of what people want to be different) and an idea card (a picture of a thing someone could build). A pair is laid on a strip of three boxes: want, idea, test.
 
 1. **Ramp.** Want: the ball touching the foot of the tower. Idea: one more book under the ramp.
 2. **Hat.** Want: a child's hat staying on a wall peg. Idea: a small hook on the peg.

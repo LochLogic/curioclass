@@ -12,4 +12,4 @@ Teacher only. Never print this page; it answers the printed piece cards-same-or-
 
 ## Items
 
-- Pair 1 is the fair pair. Pointing to pair 2 is error A. These cards are used again on day 9 as a repair card for error A.
+- Pair 1 (the same bus) is the fair pair; pair 2 changes the bus. Pointing to pair 2 is error A. These cards are used again on day 9 as a repair card for error A.

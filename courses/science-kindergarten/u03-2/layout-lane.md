@@ -7,7 +7,7 @@ credit: ours
 ---
 # The pretend delivery lane (days 27 and 28)
 
-Held back. No child sees it, no card of it is shown and no part of it is taught from before day 27. It is a pretend delivery lane, said aloud to be invented; the rolls are real.
+Held back. No child sees it, no card of it is shown and no part of it is taught from before day 27 (in 20-minute periods, from day 24 at the station only). It is a pretend delivery lane, said aloud to be invented; the rolls are real.
 
 ## The floor layout
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Assessment cards, day 18 (W1 to W3), held back
 
-For the day 18 observation only. Never show, teach from or send home before day 18. One set for each of six table sets. Plain black line drawings on white, thick lines, no shading, no printed words except date numerals, no brand names. Squares are the size of the class chart squares.
+For the day 18 observation only. Never show, teach from or send home before day 18 (in 20-minute periods, before the day the unit plan's twenty-minute path names). One set for each of six table sets. Plain black line drawings on white, thick lines, no shading, no printed words except date numerals, no brand names. Squares are the size of the class chart squares.
 
 **Credit, printed on every master below (the teacher reads it):** "Curio Class made these pictures from another observer's record: Iowa Environmental Mesonet, Iowa State University, Denver International Airport station (KDEN). Dates as marked." Teacher readings are in brackets and are never printed for children.
 

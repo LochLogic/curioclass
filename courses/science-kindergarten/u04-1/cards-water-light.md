@@ -24,9 +24,9 @@ Pre-cut picture cards, one set for each table. Plain black line drawings on whit
 
 ## The marks
 
-- **Water-drop mark.** A blue drop, cut from paper, one for each child.
+- **Water-drop mark.** A blue drop, cut from paper, four for each pair.
 - **Sun mark.** A yellow circle with short rays.
 
 ## What happens
 
-Pairs lay a drop on every card where a living thing takes in water. The drops are counted by touching each once, and the last number says how many. The sun mark goes beside the two plant photographs.
+Pairs lay a drop on every card where a living thing takes in water. The drops are counted by touching each once, and the last number says how many. The sun mark goes beside L1, the window plant.

@@ -23,4 +23,4 @@ A person card is cut from paper: a simple figure, an adult, no face detail. It s
 
 ## What happens
 
-The teacher traces water with a crayon from the source to the tap and to a cup. Pairs add a person card and draw lines to water (drinking), food grown on land, wood or soil for shelter, and air.
+The teacher traces water with a crayon from the source to the tap and to a cup. Pairs add a person card and draw their own links; the expected links are in the teacher key.

@@ -31,6 +31,6 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 
 ## Day 35
 
-**Picture.** A hillside. Cards: a bush in the open sun; a bush under a thick roof of branches; a chipmunk holding a seed; a hiker eating a sandwich.
+**Picture.** A hillside. Cards: a bush in the open sun with full green leaves; a bush under a thick roof of branches with a few pale leaves; a chipmunk holding a seed; a hiker eating a sandwich.
 **Spoken 35a:** "Invented for practice. Touch the bush that gets the light it needs."
 **Spoken 35b:** "The chipmunk eats seeds. Tell me what the hiker eats."

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Dated plant photograph record (days 32, 33 and 41)
 
-A record the teacher makes, not a test. About three weeks before day 32 the teacher sets up two spider plants, matched in size and both watered the same way. One stays at the window in normal light. The other sits on a dark shelf. The teacher alone handles the pots, waters both on the same days and takes a dated photograph of each from the same spot, once a week. The shelf plant is moved back into the light before day 32. No plant is left to suffer.
+A record the teacher makes, not a test. About three weeks before day 32 the teacher sets up two spider plants, matched in size and both watered the same way. One stays at the window in normal light. The other sits on a dark shelf for a few days at most, then goes back into the light; write the return date on the record. The teacher alone handles the pots, waters both on the same days and takes a dated photograph of each from the same spot, once a week. No plant is left to suffer.
 
 ## What goes on the record
 

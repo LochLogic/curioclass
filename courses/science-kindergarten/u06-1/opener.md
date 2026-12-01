@@ -13,7 +13,7 @@ Four days, 55 to 58. The unit asks one question: where does the litter in our sc
 
 ## How the days run
 
-Each day is 30 minutes. On day 55 six groups of five each own one zone of the patch and one tally card. Six children, one from each group, take a 2 minute shift with a glove and a grabber, in two shifts of three. The teacher alone bags. Everyone else sits in sight and says "I saw ___." On day 56 the teacher says each picture chain aloud and children point to what changes. The class chooses an action by hand, the teacher touching each hand once. On days 57 and 58 every child draws, points and says "If we ___, then ___." Every exit is spoken, with picture cards that are invented for practice; say that aloud first. The teacher hears a rotating six a day.
+Each day is 30 minutes. On day 55 six groups of five each own one zone of the patch and one tally card. Six children, one from each group, take a 2 minute shift with a glove and a grabber, in two shifts of three. The teacher clears each piece and a second adult holds the bag. Everyone else sits in sight and says "I saw ___." On day 56 the teacher says each picture chain aloud and children point to what changes. The class chooses an action by hand, the teacher touching each hand once. On days 57 and 58 every child draws, points and says "If we ___, then ___." Every exit is spoken, with picture cards that are invented for practice; say that aloud first. The teacher hears a rotating six a day.
 
 ## The ideas, at an adult's level
 
