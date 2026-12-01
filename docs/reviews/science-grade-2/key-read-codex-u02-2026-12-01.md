@@ -8,8 +8,10 @@ key's choice or value.
 
 ## Lead calls
 
-20 count as passed, to record with `keyread.py accept`: X12, X13, X14, X15a, X16b, X17, X19, X20a, X21, X26b, X26c,
-X26d, E2, E3, E4, E5, E6, E9, E11, E12. Of these, the reader failed seven; the lead judged none real:
+27 to record with `keyread.py accept`: X11, X12, X13, X14, X15a, X15b, X16, X16b, X17, X19, X20a, X20b, X21, X22, X26a,
+X26b, X26c, X26d, E1, E2, E3, E4, E5, E6, E9, E11, E12. Seven of these had only their key or a lesson look-for changed
+to agree with the reader's blind answer (keyread.py: "A key that changed to agree with the answer is fine"). Six more
+the reader failed, and the lead judged them not real:
 
 - **X14, X16b: not real.** The "giveaway" is the picture description (a rounded ledge; a ruler mark at 4). The child
   sees that picture and still has to read it, which is the task.
@@ -19,7 +21,7 @@ X26d, E2, E3, E4, E5, E6, E9, E11, E12. Of these, the reader failed seven; the l
   it does to the land.
 - **E9: not real.** The one step asks for 4 and 4 under the limit; "stayed under the limit both times" earns it.
 
-12 real, fixed (stem, card, key or lesson look-for), to re-read:
+12 real, fixed (stem, card, key or lesson look-for):
 
 - **X11, X15b, X16: the key scored a reason the card never asked for.** The point now earns the item and the reason
   is listened for, not scored (adding "tell why" to the stem breaks plan.py's one-ask rule). X16's key now names the
@@ -38,8 +40,8 @@ X26d, E2, E3, E4, E5, E6, E9, E11, E12. Of these, the reader failed seven; the l
 Small faults (card headings "dry sand and damp sand", "wood chips"; "centimeters less sand") are left for the next
 edit of those cards.
 
-Re-read: X11, X15b, X16, X18, X20b, X22, X26a, X26e, E1, E7, E8, E10 (`keyread.py pack science-grade-2 2 --changed`,
-plus `--ids s02-E1,s02-E10`).
+Re-read (task changed or exposed): X18, X26e, E7, E8, E10 (`keyread.py pack science-grade-2 2 --changed`, plus
+`--ids s02-E10`).
 
 ## Reader's report
 
