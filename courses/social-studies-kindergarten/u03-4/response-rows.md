@@ -7,7 +7,7 @@ credit: ours
 ---
 # Response rows (day 29)
 
-Fresh cards for the individual picture responses on day 29, items 1, 2, 5 and 6, plus the picture for item 3. These are the end items' own cards (rule 4): no other page in the unit shows any of them. Every place, name and address is invented, and each card is printed "invented for practice, not a place to visit" along the bottom edge. Large print, thick outlines, no brands. Each child answers alone by pointing or marking; no partner answers. Collect every response before showing an answer. Silence is not an error, and pointing, an aid or symbols count the same as speech.
+Fresh cards for the individual picture responses on day 29, items 1, 2, 5 and 6. Rows 3, 3b and 4 use School Garden and the class's own records, with no new card. These are the end items' own cards (rule 4): no other page in the unit shows any of them. Every place, name and address is invented, and each card is printed "invented for practice, not a place to visit" along the bottom edge. Large print, thick outlines, no brands. Each child answers alone by pointing or marking; no partner answers. Collect every response before showing an answer. Silence is not an error, and pointing, an aid or symbols count the same as speech.
 
 ## Row 1: School Garden
 
@@ -15,19 +15,19 @@ Uses the School Garden page (school-garden.md). The teacher reads the key only w
 
 ## Row 2: two world pictures
 
-A second small desk globe turned to its Africa side, beside a flat world map with Africa in the middle; land patterned, water plain; neither used on days 22 or 23. A child with help also uses the Two World Maps cards from section 3.2. **Spoken:** "Show land and water on both. Tell one way they are alike. What can you see on the flat map that the globe does not show at the same time?" Then, on Two World Maps: "What is in the middle of each? What does each help us see together?"
+A second small desk globe turned to its Africa side, beside a flat world map with Africa in the middle; land patterned, water plain; neither used on days 22 or 23. A child with help also uses the Two World Maps cards from section 3.2. **Spoken:** "Show land and water on both. Tell one way they are alike. What can you see on the flat map that the globe does not show at the same time?" Then, on Two World Maps: "What is in the middle of each? Why does each map have a different middle?"
 
 ## Row 3: the near place
 
-One card, a plain scene of a place near a school: a crossing, a bench and a small shop, drawn with large simple shapes. The child points to two places on it and says what is near what. The teacher then asks the child to say or point to where the same kind of place is near our school. **Spoken:** "Show two places on this card. What is near the school where you learn? Tell what the pictures show."
+No new card. At a table with the six, the child's day 28 redrawn map and the Our Place Record photographs. **Spoken:** "Show a place near our school in your revised map and in Our Place Record. What is next to it? How do people use the space around it?"
 
-## Row 3b: picture graph and key
+## Row 3b: the garden path
 
-A bounded table patch with three buttons and no beads, plus a blank two-row graph card. After the child makes the graph, the School Garden key is used to name two places. **Spoken:** "Make a graph with one picture for each thing counted. Use the key to show two places in the garden."
+Uses School Garden. **Spoken:** "Use the key to show two places. How does the pond affect the path?"
 
-## Row 4: a revised drawing
+## Row 4: the revised model, map and graph
 
-Each child's day 28 map or model, with the feedback card beside it. **Spoken:** "What did you change? Show me." The revised graph counts are checked against the table patch as in row 3b.
+Each child's day 26 revised model and graph card and day 28 redrawn map. **Spoken:** "Show the real feature you represented. How does your drawing match your model and our place?" From the graph: "Show how many trees and how many rocks we counted. Where is the mark for each one?" If a place has no marks: "What does the empty place mean?"
 
 ## Row 5: the address strips
 
@@ -43,4 +43,4 @@ No card. **Spoken:** "How can we show someone where things are? Use a detail fro
 
 ## Key (teacher)
 
-Row 1: the school is left of the pond with the page this way up; the bench is between the pond and the garden. Row 2: the globe and the flat map both show Earth's land and water, and the flat map has been spread out from the round one; "they are two different Earths" is error B and "every map shows only a small place" is error I. Row 3: any two places named with their neighbor; the key is not a lookup for what is near our school. Row 3b: three button pictures in the button row, a labeled bead row with no marks (error L); the key's two places named with their symbols (error H). Row 4: changes keyed to the feedback (error D), the map matched to the real place (error C). Row 5: 9 the number, Meadow Lane the street, Clearwater the town, Ohio the state, United States the country; "Clearwater is the country" is error E; so is "Meadow Lane is the town." Row 6: our state's outline named or shown with help; the town dot, then the school on the street map; pointing to the whole state is error F. Row 7: a detail from a named source; "it helps because it helps" is error G.
+Row 1: the school is left of the pond with the page this way up; the bench is between the pond and the garden. Row 2: the globe and the flat map both show Earth's land and water, and the flat map has been spread out from the round one; "they are two different Earths" is error B and "every map shows only a small place" is error I. Row 3: a real place near school, matching Our Place Record and the revised map, what is next to it with a position word, and a use of the space around it. Row 3b: two places named from the key with their symbols (error H); the path bends around the pond so people go from the school to the garden without going through the water. Row 4: a real seen feature placed where it was seen, in the model and on the map (error C); one mark for each tree and rock the class counted, and an empty labeled place said to mean none (error L). Row 5: 9 the number, Meadow Lane the street, Clearwater the town, Ohio the state, United States the country; "Clearwater is the country" is error E; so is "Meadow Lane is the town." Row 6: our state's outline named or shown with help; the town dot, then the school on the street map; pointing to the whole state is error F. Row 7: a detail from a named source; "it helps because it helps" is error G.
