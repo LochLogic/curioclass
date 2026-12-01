@@ -26,7 +26,3 @@ Four new cases, one for each group the record sheet may call on day 10. Say firs
 **Picture:** An empty corner with a low shelf. Two small pictures beside it: a soft rug with a child resting a book on it, and a shelf of books in a row.
 
 **Try:** The child names what would make the corner a good place to learn and why that matters to them. **Key:** any use of the corner with a personal reason, such as "I could read the frog book there." A supported private answer counts.
-
-## Key for the sorting table
-
-The museum card: the whole model sailboat, because the rule keeps the objects whole and others can still see them.
