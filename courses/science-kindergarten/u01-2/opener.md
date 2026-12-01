@@ -34,7 +34,7 @@ On day 9 the largest error group works with you; the others use repair cards. If
 
 ## Scoring
 
-Record each component on the record sheet as shown, shown with help, not yet seen. Score a child's first unaided performance at the sitting. Unsafe or absent performance is not observed, not a misconception. Accept pointing, dictated words and home-language reasons. Adults may steady equipment but never supply the plan or the action; record physical help as shown with help.
+Record each component on the record sheet as shown, shown with help, not yet seen. Score a child's first unaided performance at the sitting. Unsafe or absent performance is not observed, not a misconception. Accept pointing, dictated words and home-language reasons. Adults may steady equipment but never supply the plan or the action; record physical help as shown with help. Reading a card aloud or enlarging a picture is access, not help. A wrong unaided answer, or none, is not yet seen.
 
 ## Safety and supplies
 
