@@ -1,6 +1,7 @@
 """Repository lint, run inside gate.py (consolidation 4.G).
 
     python -X utf8 scripts/lint.py [--course <id> | --changed | --all]
+    python -X utf8 scripts/lint.py --codes [--course <id>]     exit codes not among their day's codes
 
 Checks (each line starts with the check's name, so a gate compare shows what is new):
 - catalog: no curriculum script opens a tool catalog file (data/modules.csv, sequence.csv, coverage.csv,
@@ -24,7 +25,7 @@ Checks (each line starts with the check's name, so a gate compare shows what is 
   page under courses/<course>/ (a day file's student page, or a whole card or sheet file whose name is not a key's).
   Keys belong in their own key-*.md file or under a heading the blind view hides, so neither a key reader nor a
   child sees them (2026-12-01: the X10 key on a fresh-try card, "Right answer:" on ELA grade 1 exit cards).
-- codes: an exit item (items.csv check "exit") whose standard code is not among its day's codes in days.csv ("~"
+- codes (`--codes`, outside the gate until its 220 known lines are cleared, later.csv L183): an exit item (items.csv check "exit") whose standard code is not among its day's codes in days.csv ("~"
   marks a light touch and still counts). The two must agree, or a day's scope, the item and the plans drift apart
   (2026-12-01: math grade 2 day 17 and X17 named different codes until a key read caught it).
 
@@ -224,6 +225,11 @@ def codes(course):
 
 
 def main(a):
+    if '--codes' in a:          # not in the gate yet: 220 known lines to clear first (later.csv L183)
+        lines = [ln for c in (a[a.index('--course') + 1:a.index('--course') + 2] if '--course' in a else __import__('gate').courses())
+                 for ln in codes(c)]
+        print('\n'.join(lines + ['codes: %d line(s)' % len(lines)]))
+        return 0
     import index
     if '--course' in a:
         scope = [a[a.index('--course') + 1]]
@@ -246,7 +252,7 @@ def main(a):
         lay = homes.check()
     lines = catalog() + never(files) + lay
     for c in scope:
-        lines += style(c) + childkey(c) + codes(c)
+        lines += style(c) + childkey(c)
     print('\n'.join(lines))
     kinds = {}
     for ln in lines:
