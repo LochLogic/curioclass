@@ -323,3 +323,29 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s08-A s08-A-groups,Response,5,,Return marked A privately within the response block. Keep any new retry separate.
 143,145,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
 143,145,Remaining Unit 8 repair and verification,Response,10,,"Use two groups of five minutes each. Prioritize C and E, substituting by actual evidence. Return prior retries privately."
+148,149,s09-X148 s09-X148b s09-X148c,Arithmetic,5,E,Use parallel E/N cues; return all individual paper and any Exit box privately.
+149,150,s09-X149 s09-X149b,Warm-up,5,,Return paper and use one lingering E/N repair if needed.
+150,151,s09-X150,Measurement,1,I,Return the first estimates. Show the checked 10 cm reference while giving the unit cue.
+150,151,s09-X150c,Measurement,2,H,Return both labeled measurements. Trace intervals from zero and name the unit.
+150,151,s09-X150b s09-X150d s09-X150e,Measurement,2,,Return tool choice and both equations privately. Show the joining or comparison cue as needed.
+151,152,s09-X151 s09-X151b s09-X151c s09-X151d,Practice,5,J,Return ticket and Exit box. Practice H/I/J in parallel using fresh strips.
+152,153,s09-X152 s09-X152b s09-X152c s09-X152d,Practice,5,K,Return all work. Run K and L as needed in the same five minutes.
+153,154,s09-X153 s09-X153b s09-X153c s09-X153d s09-X153e,Practice,5,L,Use a fresh exchange to show preserved value.
+154,155,s09-X154 s09-X154b s09-X154c,Practice,5,F,Return both calculations and linked writing; run F/G/L in parallel.
+155,156,s09-X155 s09-X155b,Practice,5,F,Return both panels and offer a fresh parallel F/G/L retry.
+156,157,s09-X156 s09-X156b s09-X156c s09-X156d,Practice,5,B,Return card marks and Exit box. Run B/L as needed in parallel.
+157,158,s09-X157 s09-X157b s09-X157c s09-X157d,Practice,5,M,Return ticket and Exit box with a fresh jump retry.
+158,159,s09-X158 s09-X158b s09-X158c s09-X158d s09-X158e,Warm-up,1,,Return all papers privately alongside familiar facts.
+159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
+159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
+148,160,Day 148 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
+149,160,Day 149 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
+154,160,Day 154 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
+155,160,Day 155 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
+154,155,Day 154 independent sample with private cue,Practice,1,,Return first marks privately after the new independent sample.
+155,156,Day 155 independent sample with private cue,Practice,1,,Return original marks privately.
+149,150,Day 149 private E and N retries,Measurement,1,,Return each first mark and next cue privately.
+151,152,Day 151 measurement record and plot,Practice,1,,Use alongside the returned ticket. Retain the child’s own readings.
+147,148,Days 144 to 147 response notes and open needs,Arithmetic,1,,Check original records before the day and transfer dated needs.
+145,148,Unit 8 fact inventory and hearing roster,Targeted,0,,Use prior records to choose unresolved facts.
+144,154,Day 144 within-100 calculation record,Practice,0,,Teacher reference. A missing original leaves change unknown.
