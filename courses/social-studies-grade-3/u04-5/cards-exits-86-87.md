@@ -22,7 +22,7 @@ Print "made up, for practice" in small letters on the made-up cards. Plain black
    ::::  = the town's land
 ```
 
-**Card B. A museum account, made up.** The Reed River Museum says Reed River town teaches river travel to its neighbors. Every summer visitors learn from the town's own guides.
+**Card B. A museum account, made up.** Each summer, visitors from nearby towns meet Reed River guides at the riverbank. The visitors paddle behind a guide, then try the same river route on their own.
 
 Ask 1: Reed River cards, invented. Write a claim about how the town uses its river.
 Ask 2: Reed River cards. Give one detail from card A that supports your claim.
@@ -36,7 +36,7 @@ Extra, in the Exit box: Reed River cards. Give a different detail from card B.
    ::::::::::::::::::::::::::::::::
    ::::::::::::::::::::::::::::::::
    [#] [#] [#] ::::::::::::::::::::
-   ::::  = homeland         [#]  = common lands, named on its page
+   ::::  = homeland         [#]  = common lands named on the Tribe's page
    Label: "These three markers are the whole homeland."
 ```
 
