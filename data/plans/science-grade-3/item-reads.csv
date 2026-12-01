@@ -1,4 +1,16 @@
 item_id,task,key,run,date,pages
+s05-R1,116ac589c4c16ad0,ad76068309821339,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,courses/science-grade-3/u05-1/readiness.md=90ed68db170fc82e
+s05-X82,4268236b67aac38d,4936d958bcc36001,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,courses/science-grade-3/u05-1/cards-exits-82-86.md=937696aef0d648fd
+s05-X83,ba9aa2cc54cef8f4,27febdd8d9eb418e,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X84,4f02a920e1ae40c5,825f6d96e40f779e,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X84b,840ad8a94bbc7f48,c63df6dd8c42c478,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X85d,631f8b653fc349e3,121b522c30c7714e,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X86b,f94fbe465e2d8548,37f6e554841f95ff,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X87,56119ee24b0d8db2,ab88ac45d1d2a3b0,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,courses/science-grade-3/u05-2/cards-exits-87-91.md=b96f9fee4971ce53
+s05-X90b,ffe09ae5ae9ec911,aea912d9026b31a5,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X92b,6033917c5dae2ad4,cad6a75ad7ce7e59,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X97c,7bb61bea29fed33e,3507dd5f859fdffc,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
+s05-X97d,fcd9b59823d86c32,9133bf6853f160fc,owner-accept-science-grade-3-u5-2026-12-01,2026-12-01,
 s02-E1,5878642cece4af1c,9d8e905c3292085d,owner-accept-science-grade-3-u2-2026-12-01,2026-12-01,courses/science-grade-3/u02-3/d031.md=ce5e24571024a7ab
 s02-E3,618851409c341c94,890dd2a4ec537768,owner-accept-science-grade-3-u2-2026-12-01,2026-12-01,courses/science-grade-3/u02-3/d031.md=ce5e24571024a7ab
 s02-X17,60574f3bb7980f88,8eccf1989370e2cd,owner-accept-science-grade-3-u2-2026-12-01,2026-12-01,
