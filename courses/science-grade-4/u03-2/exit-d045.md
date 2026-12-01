@@ -12,9 +12,7 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
-
-Invented for practice. Use the fabric and linked-cart frames. Draw each dot's local motion with labels showing what travels through both materials.
+Invented for practice. Use the fabric and linked-cart frames your teacher uncovers. Draw each dot’s motion. Label what travels through each material.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

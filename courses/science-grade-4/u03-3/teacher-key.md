@@ -12,27 +12,35 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 ## s03-X48
 
-Research must check whether marks are distinguishable across the route and background. Sender and receiver need agreed meanings and reading order.
+Find out whether the receiver can tell the marks apart across the room. Both ends need to agree on each mark’s meaning. If a message uses several marks, they also need to agree on their order.
 
-Diagnostic letters: D, E.
+Check distinguishability under the stated conditions. | Establish shared meanings. Require a reading order only if the response uses several marks whose order matters. | Shape: explain research needed for a written-mark code.
+
+Meets: Find out whether the receiver can tell the marks apart across the room. Both ends need to agree on each mark’s meaning. If a message uses several marks, they also need to agree on their order. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 
 ## s03-X49
 
-For example: triangle WAIT/circle COME, or square WAIT/star COME, each with a blank boundary. Illuminate shapes with the steady flashlight if needed. Both alternatives use distinguishable shapes, never counted displays. Accept other feasible complete visual rules.
+For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries.
 
-Diagnostic letters: E, F.
+Show both meanings and how consecutive messages are separated for each code. | Use paper and at most one steady light. The receiver can distinguish shapes without counting repeated displays. | Shape: generate two visual codes.
+
+Meets: For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 
 ## s03-X50a
 
-1001.
+0100.
 
-Diagnostic letters: E.
+One point: top row 01 followed by bottom row 00. | Shape: encode a fresh two-by-two picture.
+
+Meets: 0100. | Does not meet: 0010 reads down columns. (error E).
 
 ## s03-X50b
 
-Keep LOOK/LIFT/LOWER meanings and short gaps within each message. Agree a longer silence between complete messages, at both ends.
+For example, agree that one clap marks each message ending. Show tap, tap, clap, tap, clap. Accept any shared rule that uses the allowed sounds on every beat, preserves the original tap groups and unambiguously separates the two words.
 
-Diagnostic letters: E.
+Retain the original one-, two- and three-tap meanings. | Show both words in order with an unambiguous shared boundary under the every-beat rule. | Shape: demonstrate one new boundary rule during Assemble.
+
+Meets: For example, agree that one clap marks each message ending. Show tap, tap, clap, tap, clap. Accept any shared rule that uses the allowed sounds on every beat, preserves the original tap groups and unambiguously separates the two words. | Does not meet: Tap, tap, tap can be read as LOWER. A silence violates the every-beat rule. (error E).
 
 ## s03-P48-source
 
