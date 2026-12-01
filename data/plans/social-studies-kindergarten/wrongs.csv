@@ -36,7 +36,7 @@ s02-X14,"Draws the vote and says: we picked it, with nothing done.",,,J,
 s02-X14,Circles doing the step before the count: we did it first.,,,x,order of steps; no register letter
 s02-X14,"Says: we all wanted the same, so we voted.",,,B,
 s02-X14,Says: the puppet who wanted the other way is wrong.,,,I,
-s02-X15,She is caring because her apron is pretty.,,,D,
+s02-X15,She is caring because her shirt is pretty.,,,D,
 s02-X15,The tall one is fair.,,,D,
 s02-X16,"The child with the book is in charge, she has it.",,,D,
 s02-X17,"Yes, it worked because we picked it.",,,C,
@@ -380,7 +380,7 @@ s01-X8c,The partner asks what color the bucket is and never asks about the claim
 s01-E3b,"Nothing would happen, it is just a rule.",,,B,
 s02-X12b,Takes a card from the partner without asking to finish quickly.,,,H,
 s02-X12b,Sorts the cards and leaves them on the table: I am done.,,,A,
-s02-X16b,Teacher Okoro brought the book back because she is in charge.,,,x,a promise is mixed up with the job of deciding; a place to name who promised
+s02-X16b,Teacher Okoro brought the book back because he is in charge.,,,x,a promise is mixed up with the job of deciding; a place to name who promised
 s02-X16c,The child who passed it made the card-order rule.,,,E,
 s02-X16d,"Circles the page where the class agrees, saying it is the one doing the passing.",,,E,
 s02-E1c,"Move, it is my shelf.",,,H,

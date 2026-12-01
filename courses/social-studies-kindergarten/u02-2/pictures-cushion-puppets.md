@@ -25,4 +25,4 @@ Picture: Max points at a low shelf next to the books.
 Picture: the two puppets facing one another, mouths wide open, small spiky lines at their mouths. Not mean; just loud.
 
 **Page 6.** Text: "Stop. What should they do before choosing?"
-Picture: the empty reading corner with a question mark over the pile. (Teacher pauses. Right answers: hear each reason, look for a way both can accept, vote if they still disagree.)
+Picture: the empty reading corner with a question mark over the pile. (Teacher pauses.)
