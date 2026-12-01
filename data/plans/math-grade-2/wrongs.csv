@@ -438,3 +438,68 @@ s06-N-hundred,449,448+1,449,N,Uses a step of one.
 s06-F-b,84,30+50+4,84,O,Drops the new ten.
 s06-F-d,63,(9-3)*10+8-5,63,P,Takes smaller from larger in each place.
 s06-A4,72¢,14+19+39,72,Q,Omits 25¢.
+s07-X111,708,808-100,708,H,Changes by a hundred instead of a ten.
+s07-X111,818,808+10,818,J,Adds the known landing value and change to find the start.
+s07-X112,84 packs,(890-50)/10,84,K,Removes five tens but omits the three hundreds.
+s07-X112,540 packs,890-350,540,F,Counts single sheets as ten-sheet packs.
+s07-X113,945,696+249,945,J,Adds the two readings instead of finding the gap.
+s07-X113,453,400+50+3,453,C,Uses the smaller digit first in each place.
+s07-X114,764 dots,524+240,764,F,Counts the single dot as a ten.
+s07-X114,728 dots,524+204,728,F,Counts three tens as three ones.
+s07-X115,613 + 40 = 653,613+40,653,F,Advances by tens.
+s07-X115,640 + 4 = 644,640+4,644,F,Reads three starting ones as three tens.
+s07-X116,Six loose ones with no new ten,,,A,Drops the ten formed from the two groups.
+s07-X116,Eight loose ones and no new ten,,,F,Counts the incoming eight singles as tens. Confirm their route privately.
+s07-X117,No new unit,,,A,Drops the new ten and then sees only nine tens.
+s07-X117,Only a ten,,,B,Misses the hundred formed by ten tens.
+s07-X118,824,466+368-10,824,A,Leaves out the new ten.
+s07-X118,734,466+368-100,734,B,Leaves out the new hundred.
+s07-X119,819 beads,484+435-100,819,B,Omits the new hundred.
+s07-X119,964 beads,484+480,964,F,Treats five added ones as five tens.
+s07-X120,That is the rule.,,,G,Gives no equal-value reason.
+s07-X120,Leave the ten out.,,,A,Loses ten of the original ones.
+s07-X121,661,473+198-10,661,A,Leaves out the new ten.
+s07-X121,571,473+198-100,571,B,Leaves out the new hundred.
+s07-X122,700 + 80 + 12 = 792,700+80+12,792,D,Records the new ones while retaining their donor ten.
+s07-X122,Keeps two ones and takes two from six.,,,C,Reverses the direction of removal.
+s07-X123,530 buttons,500+30,530,C,Reverses the tens digits.
+s07-X123,670 buttons,731-61,670,K,Opens a hundred but omits the two hundreds ordered out.
+s07-X124,Only a ten; all six tens are still there.,,,D,Fails to decrease the donor place.
+s07-X124,Neither; take seven from nine.,,,C,Uses the smaller digit first.
+s07-X125,362,300+60+2,362,C,Reverses digits within places.
+s07-X125,248,627-389+10,248,D,Keeps the opened ten when subtracting.
+s07-X125-check,389 + 238 = 617,389+238-10,617,A,Drops the new ten when adding the two parts.
+s07-X126,Stops because there are zero tens.,,,E,Does not open one hundred first.
+s07-X126,349 squares,702-363+10,349,D,Keeps all ten tens after opening one.
+s07-X127,Add the numbers,,,J,Adds a whole and a known part instead of finding the gap.
+s07-X127,Reverse the smaller digits,,,C,Reverses the operands within places.
+s07-X128,Because you borrow and carry.,,,G,Names procedures without a value reason.
+s07-X128,Keep eight tens with seventeen ones.,,,D,Keeps the donor ten while adding its ten ones.
+s07-X129,Just carry.,,,G,Recites a rule without an equal-value reason.
+s07-X129,Crosses out ten strips without a replacement.,,,B,Drops the new hundred.
+s07-X130,How many more beats were played after lunch?,,,L,Names a comparison with an absent quantity.
+s07-X130-b,385 − 216 = 171,100+70+1,171,C,Reverses the ones.
+s07-X130-b,385 − 216 = 179,385-216+10,179,D,Keeps the opened ten.
+s07-P,615,367+258-10,615,A,Omits the new ten.
+s07-P,525,367+258-100,525,B,Omits the new hundred.
+s07-P-sub,414,400+10+4,414,C,Takes the smaller digit first in each place.
+s07-P-sub,396,642-256+10,396,D,Keeps the opened ten.
+s07-P-add-reason,Because that is the rule.,,,G,Gives no reason grounded in equal value.
+s07-P-sub-reason,That is how you borrow.,,,G,Names a procedure without equal-value reasoning.
+s07-Graph,How many marks does display D have?,,,L,Refers to an absent category.
+s07-Graph-b,126 + 138 = 254 marks,126+138-10,254,A,Omits the new ten.
+s07-Graph-b,151 − 126 = 35 marks,30+5,35,C,Reverses the ones.
+s07-S1,513,333+180,513,F,Counts the three added ones as tens.
+s07-S1-sub,742,785-43,742,K,Omits the hundreds removed.
+s07-S2,373,246+137-10,373,A,Omits the new ten.
+s07-S2-sub,636,754-128+10,636,D,Keeps the open ten.
+s07-S3,633,462+271-100,633,B,Omits the new hundred.
+s07-S3-sub,430,400+30,430,C,Reverses the tens digits.
+s07-S4,Stops because there are no tens.,,,E,Does not open one hundred first.
+s07-S4,658,907-259+10,658,D,Keeps all ten tens after opening one.
+s07-S5,732,214+518,732,J,Adds the known part and whole.
+s07-S5-check,214 − 518 = 304,,,C,Reverses the whole and part to force a result.
+s07-M,697,597+100,697,H,Changes by one hundred instead of ten.
+s07-M-minus-ten,305,405-100,305,H,Changes by one hundred instead of ten.
+s07-M-plus-hundred,454,444+10,454,I,Changes by ten instead of one hundred.
+s07-M-minus-hundred,797,807-10,797,I,Changes by ten instead of one hundred.
