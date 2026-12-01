@@ -75,7 +75,7 @@ Not yet seen example. Records 40 in the unknown position. The response copies a 
 
 Possible errors. 40 (error H when the work shows the response copies a given amount into the unknown).
 
-**s04-Q9.** □A + □B = 99. Accept 48 and 51 or 49 and 50, in either order. Look for a marked tape or number line and a matching equation with a square in the unknown position. Accept equivalent equations when the picture preserves the role of the unknown. The two boxes are separate unknowns and neither hook may exceed 51.
+**s04-Q9.** Two hook counts that add to 99, neither over 51: 48 and 51, or 49 and 50, in either order, with a matching equation such as 49 + 50 = 99 or □ + □ = 99. Look for two hook counts that add to 99, each 51 or fewer, and an equation that matches them. A tape or number line is not required.
 
 Shown example. Labels the two hooks 49 and 50 and records that their sum is 99.
 
@@ -217,7 +217,7 @@ Not yet seen example. Ends at 36 after counting zero as the first unit.
 
 Possible errors. Length ends at 36 (error A when the work shows counts zero as the first unit).
 
-**s04-D.** 39. Move 92 to 42 to 39, or count up 53 to 60 to 90 to 92 for 7 + 30 + 2 = 39. Look for a valid direction and distance for either route. The result is the landing point when counting back and the total distance when counting up.
+**s04-D.** 39. Move 92 to 42 to 39, or count up 53 to 83 to 92 for 30 + 9 = 39 (or 53 to 60 to 90 to 92 for 7 + 30 + 2 = 39). Look for a valid direction and distance for either route. The result is the landing point when counting back and the total distance when counting up.
 
 Shown example. Counts up from 53 in jumps of 7, 30 and 2 and marks the total distance 39.
 
@@ -240,5 +240,9 @@ Shown example. Draws right 30 from 48 to 78 and right 7 to 85.
 Not yet seen example. Draws only 0 to 37 as the whole sum.
 
 Possible errors. Only 0 to 37 (error E when the work shows omits the first addend).
+
+**s04-Q1-story.** Read from the same Q1 response, with no extra cue or page: 42 + 29 = □, 71 cm. Full credit needs the picture and the equation to show the unknown as the result after 29 cm joins 42 cm.
+
+**s04-Q4-story.** Read from the same Q4 response, with no extra cue or page: 76 − 29 = □, 47 cm. Full credit needs the picture and the equation to show the unknown as the result after 29 cm is taken from 76 cm.
 
 Record maintenance evidence for F and Q separately. Read Q1 and Q4 once for the length and story records. Date originals, help and revisions. R supplies sum evidence when complete; use S only when R still leaves the sum unclear.
