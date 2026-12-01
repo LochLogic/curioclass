@@ -2468,3 +2468,13 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
 ## 2026-12-01
 
 - **Scored material days (Codex, L174):** data/plans/README.md allows `yes` followed by day numbers because some materials are used on several days but scored on only some of them.
+
+## 2026-12-01: Read stamps on, and a color for each workflow step (Lemay, in chat)
+
+- Green had meant "marked done", not "read on this exact text". Lemay turned on stamp.STRICT (later.csv L182): a unit
+  plan, frame, scope and sequence, progression grade or day is green only while a passing read is stamped against the
+  files it read. 2,072 cells left green at the switch. Lemay also asked for enough colors that each cell shows its
+  step: to do, being written, written and waiting for a read, read failed, changed since its read passed, read passed,
+  and on file from before the plan (desk/desk.html legend, plan_flow.py docstring). "Live" is not a cell color yet:
+  no course is live, and the grade close and course finish nodes already carry it. A progression grade's stamp hashes
+  only that grade's rows. The un-green cells became 956 Codex read lines (`stamp.py queue`), science K to 3 first.

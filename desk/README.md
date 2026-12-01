@@ -20,6 +20,11 @@ folded. Folds are remembered per viewer in localStorage: `rd-fold` holds the par
 the ones they opened among those that start folded. `Folds.make` in desk.html does it; a part drawn from live data
 calls it on every redraw with the same key.
 
+Cell colors, in workflow order (plan_flow.py states; since 2026-12-01, later.csv L182): to do (`.`), being written
+(`a`, amber), written and waiting for a read (`w`, violet), its latest read failed (`f`, red), changed since its read
+passed (`c`, orange), read passed on this exact text (`d`, green), on file from before the plan (`e`, blue). Counters
+keep `a` as all work under way and `w`, `f`, `c` as its parts; `stateSegs()` splits them for the bars.
+
 ## Refreshing and publishing
 
 1. Stats: `python -X utf8 scripts/plan_flow.py <out>.json` (writes `<out>.json.parts/plan-c0..c5.json`) and
