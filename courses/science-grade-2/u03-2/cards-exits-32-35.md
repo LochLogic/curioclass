@@ -36,6 +36,6 @@ Each exit has a picture card every child marks, and a spoken stem read once. Say
 
 ## Day 35 exit card: two green sheets
 
-**Picture:** Two cards. Sheet 1: a green sheet over a book box, the box dry underneath. Sheet 2: a green sheet over a book box, the box wet underneath. Under them, two circles: sheet A, sheet B. Sheet A is marked as Pip's choice because it is the greener one.
+**Picture:** Two cards. Sheet A, on the left: a green sheet over a book box, the box wet underneath. Sheet B, on the right: a green sheet over a book box, the box dry underneath. Under them, two circles: sheet A under card A, sheet B under card B. Sheet A is marked as Pip's choice because it is the greener one.
 **Say:** "Pip chose sheet A because it is the greener one. The box stayed wet under sheet A and dry under sheet B. What should Pip change to fit what the test shows?"
-**Key (teacher):** Change to sheet B, with the words that the box stayed dry under it and wet under sheet A. Keeping sheet A because both sheets are green is error B.
+**Key (teacher):** Change to sheet B. Listen for the words that the box stayed dry under it and wet under sheet A; the choice alone earns the card. Keeping sheet A because both sheets are green is error B.

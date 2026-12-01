@@ -12,7 +12,7 @@ For the teacher. The packet is the source.
 
 | Task | Answer | What tells you |
 | --- | --- | --- |
-| records | X 3, 0, 6 and 1, 5, 3 in the right rows | the numbers in the packet table |
+| records | water climb X 3, Y 0, Z 6; drop X 1, Y 5, Z 3, in the right rows | the water and drop sentences on the three cards |
 | results | press, feel, slope and curve in their own rows | each row one test |
 | ledge | X | drop 1, the least |
 | wrapper | Y or Z | both wrapped; X cracked |
@@ -20,6 +20,6 @@ For the teacher. The packet is the source.
 | lining | X or Z | both held the block; Y slipped |
 | mat | Z | climb 6, the farthest |
 | different job | each job needs a different property | ledge picks X, wrapper picks Y or Z |
-| bamboo | test the bamboo first | bend or dent |
+| bamboo | test how much the pole, or a rail shaped like it, bends under a load; or link the straight pole to the job | the rail must stay straight under a load |
 
 **Marks:** mark each look-for on one scale, shown, shown with help or not yet seen; only shown counts its 1 point. A choice with no result named is not yet seen for the test look-for. A favorite or a color as the only reason is not yet seen for that look-for and takes the letter E.
