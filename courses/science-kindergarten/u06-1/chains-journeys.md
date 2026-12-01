@@ -12,7 +12,7 @@ Invented for practice, said aloud first. Plain black line drawings on white, thi
 ## Chain 1: a tree and paper (land, living things)
 
 **Frame 1.** A tall tree in a wood, a bird's nest on a branch. **Frame 2.** A worker with a saw cuts the tree (the worker is the only actor). **Frame 3.** A stump and bare ground, the nest gone.
-**Spoken:** "A tree can be cut to make paper. When a tree is cut, the land is bare and the bird loses a place to live. People also plant new trees." **Marks:** land and living things.
+**Spoken:** "A tree can be cut to make paper. In this picture the tree is gone, the land is bare and the bird has lost its nest. People also plant new trees." **Marks:** land and living things.
 
 ## Chain 2: making a bottle (air)
 

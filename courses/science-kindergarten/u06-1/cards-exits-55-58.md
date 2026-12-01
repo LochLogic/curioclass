@@ -12,7 +12,7 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 ## Day 55: a paved corner and a puddle
 
 **Picture.** A paved corner of a playground. Four scraps of crumpled paper and two bottles lie on the pavement beside a puddle. A strip of grass and a fence run along the far side. No arrows.
-**Spoken 55a:** "Invented for practice. Touch the kind there is more of."
+**Spoken 55a:** "Invented for practice. Make one mark in your box for each paper scrap."
 **Spoken 55b:** "Draw an arrow for where one scrap might go."
 
 ## Day 56: a school fair
@@ -30,7 +30,7 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 ## Day 58 (section exit): bottles by a puddle
 
 **Picture.** Two drawings of the same school corner. First: five bottles lie beside a puddle by a wall. Second: the same corner after a class's action, with a reminder card at a bin and two bottles by the puddle. A caption read aloud: "Before. After our class's action."
-**Spoken 58a:** "Invented for practice. Tell me what changed between the two drawings."
+**Spoken 58a:** "Invented for practice. Tell me what changed about the bottles."
 **Spoken 58b:** "Draw an arrow that says why it helps."
 
 ## Day 58 teaching corner (not an exit)
