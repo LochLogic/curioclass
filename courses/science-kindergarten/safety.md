@@ -50,7 +50,7 @@ The **outdoor check**, the day before:
 During the look:
 - One area where you see every child; children stay in sight and touch nothing unknown.
 - Follow your school's rule for adults outside with a class; the litter look (55, 59) needs a second adult for the bag.
-- Nobody looks at the sun. Thunder: everyone goes inside and stays in until it has stopped for a while. A tree is not shelter.
+- Nobody looks at the sun. Thunder: everyone goes inside and stays in until 30 minutes after the last thunder or lightning. A tree is not shelter.
 
 ## Sun-warmed surfaces and lamps (days 12, 44 to 51, 53, 54, 64)
 
