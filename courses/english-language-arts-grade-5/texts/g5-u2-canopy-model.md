@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # A Pause in the Canopy
 
 *Fiction set in El Yunque. The characters, photographs and events are invented.*
@@ -36,6 +37,7 @@ I lifted the camera. At first the bright patch filled the screen. I shifted the 
 I gave the audience a quick orientation by naming the place and the teller's job. One transition, “Then,” carries the reader from the morning summary into a single observation. Dialogue and the moving spot slow the pacing. The conclusion returns to the first goal of finding a picture for the class.
 
 I put the prints in sequence with one clause about noon. A short summary can accelerate the telling. I used a pause for the moment when the light touches a loose thread. I could revise my frame after a peer critique, although I would keep the opening beside the bright patch.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

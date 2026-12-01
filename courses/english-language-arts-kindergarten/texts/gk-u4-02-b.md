@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Planting Together
+<!-- reading-text:end -->
 
 - text_id: gk-u4-02-b
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: days 131, 132, 139, 147, 151, 153 and 154 (compared with gk-u4-02-a)
 - what it must carry: adults and children planting one young tree together on the school grounds; a good place, adult preparation (the adult digs the hole), setting the young tree, filling the hole, watering; every step followed by its result (a wide hole gives roots room); time words (first, next, then, last); the words ground, pot, seedling, mulch, nursery, soil, water. Children study the steps; no digging activity is asked. Not the same information as gk-u4-02-a: it tells what people do, in order, where 02a tells why
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -57,6 +60,7 @@ Some classes plant a small tree in a big pot, with an adult's help and the same 
 Picture: Children and an adult water the young tree. Behind them, a second class waters a small tree in a big pot at the classroom door.
 
 ---
+<!-- reading-text:end -->
 
 Sources
 - Steps, hole wider than the roots, trunk not buried, filling a little at a time, watering until roots are established, mulch kept off the trunk: University of Minnesota Extension, "Planting and transplanting trees and shrubs", https://extension.umn.edu/how/planting-and-transplanting-trees-and-shrubs , checked: 2026-11-19

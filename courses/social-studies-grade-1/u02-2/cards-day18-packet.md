@@ -19,15 +19,15 @@ An October month page, large, seven columns headed by weekday names, the squares
 
 ## Item 2: yesterday, today and tomorrow
 
-Three picture cards in a row, headed "yesterday," "today" and "tomorrow": a drawing of children at a table drawing leaves, a drawing of leaf pictures taped to a wall, and a dotted drawing of leaf pictures with labels. Under the row: "The story's date is October 21." The teacher says what each card shows, without a tense: "Children draw leaves. Children display the leaves. Children label the leaves." The child tells what the children did yesterday, do today and will do tomorrow. Then the paper part: today's real calendar square, with a box to draw one classroom experience.
+Three picture cards in a row, headed "yesterday," "today" and "tomorrow": a drawing of children at a table drawing leaves, a drawing of leaf pictures taped to a wall, and a dotted drawing of leaf pictures with labels. Under the row: "The story's date is October 21." The teacher names each card's action, without a tense: "First picture: drawing leaves. Next picture: putting leaf pictures on the wall. Last picture: adding labels." The child tells what the children did yesterday, do today and will do tomorrow. Then the paper part: on today's real calendar square, the child draws one thing they did in class today that is missing from the square, or tells it so the teacher can write it there.
 
 ## Item 3: the year strip
 
-A blank year strip. Three cards, read in this order: a drawing of music notes, "December 8"; a drawing of a row of chairs, "first assembly, September 15"; a drawing of two books swapping hands, "book swap, April 11". Under them: "All in one year." Spoken, a new case: a field trip on March 3 and a spelling bee on October 20, "Which came first?"
+A blank year strip. Three cards, read in this order: a drawing of music notes, "December 8"; a drawing of a row of chairs, "first assembly, September 15"; a drawing of two books swapping hands, "book swap, April 11". Under them: "All in one year." Spoken, a new case: a spelling bee on October 3 and a field trip on March 20, "Which came first? Show or tell how you know."
 
 ## Item 4: the photograph and a letter
 
-The Johnston photograph above, and one practice card in a letter's shape: "Dear Teacher, our class used a bell to begin lessons. From Lee." Two rows of circles for the paper part: for each source, a camera picture and an envelope picture, and a pair of circles for the letter, labeled "pretend" and "real."
+The Johnston photograph above, and one practice card in a letter's shape: "Dear Teacher, our class used a bell to begin lessons. From Lee." For each source, the child circles a camera picture or an envelope picture. For the bell question, the teacher records the child's answer and reason.
 
 ## Item 5: the front sign and the lunch recording
 

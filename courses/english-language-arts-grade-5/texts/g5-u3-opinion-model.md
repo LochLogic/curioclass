@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Qualities in Action
 
 ## Opinion model
@@ -28,6 +29,7 @@ The move began a new part of their lives. The work helped the family stay togeth
 ## Writer’s notes
 
 When I revise, I check what job each fact does. The number of children is a detail that shows who made the move with Mallie. The link between the reasons shows how getting there and staying there fit together. The word nevertheless marks the shift. The clause “Mallie earned money as a housekeeper” tells who did what. In a critique, a partner can ask how the conclusion joins the reasons.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Weather Words
+<!-- reading-text:end -->
 
 - text_id: gk-u2-ww
 - author: Curio Class
@@ -12,6 +14,7 @@
 
 Every verse follows the nine prompts of the foundation sequence (section U6). Three-sound words listed avoid /l/, /r/ and /x/ endings. Mapped words listed are those the source cycles map by that day: he, we (cycle 5, days 35 to 40); on, to (cycle 6); and, of (cycle 7); up, do (cycle 8); a, my (cycle 9); you, are (cycle 10); see, does (cycle 11); plus the, I and in from earlier cycles. Words beyond these are heard, never decoded; children are not asked to guess them.
 
+<!-- reading-text:start -->
 ---
 
 ## Verse 1. Hot Sun (day 35, cycle 5: v s)
@@ -159,6 +162,7 @@ Picture: Three small windows in a row: a sunny day, a rainy day, a windy day. A 
 Hooks: rhyme pairs see/tree, day/play; two-syllable objects window (win-dow), jacket (jack-et); three-sound words Jed, zip, sun; onset-rime day/play (d-ay, pl-ay); mapped see, does, he, to, and; weather detail weather changes from day to day.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - NASA Science, Sun facts (the Sun gives Earth its light and energy). https://science.nasa.gov/sun/facts/ checked: 2026-11-19

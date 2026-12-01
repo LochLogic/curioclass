@@ -25,6 +25,7 @@ Words checked against the patterns taught by day 22:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # The Slow Boat
 
 **Page 1.** Mo and Joan have a tub. Mo has a red boat. It is slow.
@@ -54,6 +55,7 @@ Words checked against the patterns taught by day 22:
 **Page 7.** Joan and Mo grin. The slow boat is a hit!
 
 *Picture: The two children smile at the little red boat.*
+<!-- reading-text:end -->
 
 ## Sources
 
