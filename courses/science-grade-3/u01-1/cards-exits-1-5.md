@@ -28,4 +28,4 @@ Two cards. A toy boat on a pond, with a child on each bank pulling a string. Sam
 
 ## Day 5
 
-Four cards. 1: a wagon at rest and one arrow pointing left. 2: a wagon rolling left and one arrow pointing right. 3: a wagon rolling left and one long arrow pointing toward the top of the page. 4: a package at rest and two short equal arrows from opposite sides. The arrows have different lengths on cards 1 to 3 so strength can be compared.
+Card 1 shows a wagon at rest. Its left arrow is two squares long. Card 2 shows a wagon rolling left. Its right arrow is one square long. Card 3 shows a wagon rolling left. Its arrow points toward the top of the page and is three squares long. Card 4 shows a package at rest with two opposite arrows, each one square long.
