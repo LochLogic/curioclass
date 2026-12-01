@@ -66,7 +66,8 @@ Live at https://curioclass.org since 2026-10-23. Served by Cloudflare Workers st
 with no step on the home PC. The gate job runs `gate.py --all` on the pushed commit and on the commit that is live
 (the `live` tag) and fails only on new failing lines; a commit that fails stays on `main` but is not deployed. The
 deploy job fetches the Reading Room pictures from the live site (`scripts/fetch_media.py`; `library/*/art/` is not in
-git), builds with `--library --closet`, runs `check_site.py`, `sync_media.py` and `wrangler deploy`, then moves the
+git), runs `lesson.py build`, builds with `--library --closet --courses` (course pages upload only for the
+courses listed in `course_pages.SHOWN_COURSES`), runs `check_site.py`, `sync_media.py` and `wrangler deploy`, then moves the
 `live` tag. Python packages are pinned in `requirements.txt`; wrangler is pinned in the workflow. It needs the
 repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts edit, Workers R2 Storage edit, D1 edit, Zone Workers Routes
 edit for curioclass.org) and `CLOUDFLARE_ACCOUNT_ID`.

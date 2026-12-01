@@ -1,0 +1,51 @@
+{# Styles for the section pages and their days (scripts/day_pages.py). lesson_css is lesson.py's print style, scoped to .lv. #}
+<style>
+{{ lesson_css | safe }}
+.dp-toc ol { list-style: none; padding: 0; margin: 18px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.dp-toc a { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.dp-toc a b { display: block; font: 600 12px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.dp-toc a:hover { border-color: var(--accent); }
+.dp-day { border-top: 1px solid var(--line); padding: 26px 0 8px; margin-top: 22px; scroll-margin-top: 80px; }
+.dp-crumb { font: 600 13px var(--sans); color: var(--muted); margin: 0 0 4px; }
+.dp-head h2 { font-size: 28px; margin: 0 0 8px; }
+.dp-goal { max-width: 72ch; margin: 0; }
+.dp-version { background: transparent !important; border: 1px dashed var(--line); color: var(--muted); }
+.dp-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 18px 0 0; border-bottom: 2px solid var(--line); }
+.dp-tabs a { font: 600 15px var(--sans); text-decoration: none; padding: 9px 14px; border-radius: 10px 10px 0 0; color: var(--muted); border: 1px solid transparent; border-bottom: 0; margin-bottom: -2px; }
+.dp-tabs a:hover { color: var(--ink); background: var(--paper-2); }
+.dp-tabs a[aria-current] { color: var(--ink); background: var(--card); border-color: var(--line); border-bottom: 2px solid var(--card); }
+.dp-view { display: none; background: var(--paper-2); border: 1px solid var(--line); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); padding: 14px; scroll-margin-top: 140px; }
+.dp-view.dp-teach { display: block; }
+.dp-day:has(.dp-view:target) .dp-view { display: none; }
+.dp-day:has(.dp-view:target) .dp-view:target { display: block; }
+.dp-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin: 0 auto 12px; max-width: 8.3in; }
+.dp-bar button { font: 600 14px var(--sans); padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.dp-bar button:hover { border-color: var(--accent); }
+.dp-paper { background: #fff; color: #000; max-width: 7.3in; margin: 0 auto; padding: .5in .5in .4in; box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 8px 24px rgba(0,0,0,.06); border-radius: 4px; overflow-x: auto; }
+.dp-paper .side { border-bottom: 1px dashed #bbb; padding-bottom: .3in; margin-bottom: .3in; }
+.dp-paper .side:last-child { border-bottom: 0; }
+.dp-printlist { font-family: var(--serif); }
+.dp-printlist h3 { margin: 0 0 8px; } .dp-printlist ul { padding-left: 20px; } .dp-printlist li { margin: 4px 0; }
+.dp-screens { max-width: 8.3in; margin: 0 auto; background: transparent; }
+.dp-screens .screen { min-height: 0; aspect-ratio: 16 / 9; font-size: 20pt; background: #fff; border: 0; border-radius: 6px; margin: 0 0 14px; box-shadow: 0 1px 3px rgba(0,0,0,.15); overflow: auto; }
+.dp-screens:fullscreen { max-width: none; background: #fff; overflow-y: auto; scroll-snap-type: y mandatory; }
+.dp-screens:fullscreen .screen { aspect-ratio: auto; min-height: 100vh; font-size: 30pt; box-shadow: none; border-radius: 0; margin: 0; scroll-snap-align: start; }
+.dp-pager { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 16px 0 0; }
+.dp-pager a { font: 600 15px var(--sans); }
+.dp-sheets { columns: 2 260px; padding-left: 18px; } .dp-sheets li { margin: 4px 0; break-inside: avoid; }
+@media (max-width: 640px) {
+  .dp-paper { padding: 16px; }
+  .dp-view { padding: 8px; }
+  .dp-tabs a { padding: 8px 10px; font-size: 14px; }
+  .dp-screens .screen { font-size: 13pt; }
+}
+@media print {
+  .dp-toc, .dp-tabs, .dp-bar, .dp-pager, .crumbs, .page-head, .group { display: none !important; }
+  .dp-view { border: 0; padding: 0; background: none; }
+  .dp-paper { box-shadow: none; padding: 0; max-width: none; }
+  .dp-paper .side { border: 0; page-break-after: always; }
+  body.dp-print-one .dp-day, body.dp-print-one .dp-view { display: none !important; }
+  body.dp-print-one .dp-day:has(.dp-printing), body.dp-print-one .dp-view.dp-printing { display: block !important; }
+  body.dp-print-one .dp-head { display: none; }
+}
+</style>

@@ -4,7 +4,8 @@
 #         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
 #         failing lines: the known debt (31 of 387 gates on 2026-12-01) does not block, anything worse does.
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
-#         site (scripts/fetch_media.py; they are not in git), builds with the deploy flags, checks the site,
+#         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
+#         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
 #         uploads Front Office documents to R2 and deploys the Worker, then moves the `live` tag to this commit.
 #
 # A broken commit can land on main, but it never reaches the live site: the next clean commit deploys instead.
@@ -100,7 +101,13 @@ jobs:
           key: library-art-${{ hashFiles('data/media-manifest.txt') }}
           restore-keys: library-art-
       - run: python scripts/fetch_media.py
-      - run: python -X utf8 scripts/build_site.py --library --closet
+      - name: Build the lesson pages (course pages wrap them)
+        run: |
+          set +e
+          python -X utf8 scripts/lesson.py build > lesson-build.log 2>&1
+          echo "lesson.py build exited $? (1 is known day-check debt; the gate job judges new failures)"
+          if grep -q Traceback lesson-build.log; then tail -40 lesson-build.log; exit 1; fi
+      - run: python -X utf8 scripts/build_site.py --library --closet --courses
       - run: python -X utf8 scripts/check_site.py
       - if: steps.secrets.outputs.ok == 'true'
         name: Upload new Front Office documents and pictures to R2
