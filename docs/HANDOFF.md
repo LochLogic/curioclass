@@ -25,7 +25,7 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
   paused. scripts/keyread.py can also settle an open point and counts every known Exit box item. The dashboard
   was refreshed on 2026-11-30 (version 116), and its green section cells now need that pass too. None of the six unit 1 and unit 2 repairs has passed its key
   read. All of these Desk cards are
-  answered. Math grade 2's X17 change is decided but not made. No reads are running because tokens are low. Cory has
+  answered. Math grade 2's X17 change was made 2026-12-01 (HELD-READS). Social studies grade 4 u1's eight rechecked items were read by Gemini as a plain review on 2026-12-01 and the owner accepted it (DESK-ANSWERS 2026-12-01); keyread.py still shows the unit as fail. No reads are running because tokens are low. Cory has
   allowed the two denied reader commands, but neither has been run again. What to read next: docs/pipeline/HELD-READS.md (for the lead only). scripts/test_keygate.py
   tests the day wait.
   Decisions: DESK-ANSWERS 2026-11-30.

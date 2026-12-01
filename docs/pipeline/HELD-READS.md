@@ -20,10 +20,10 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
     `view --for` and list their own helper folder.
   - **If auto mode denies anything again, that read stops.** Nobody rewords it or tries another way. Tell Cory the exact
     command and the reason.
-- **X17 (math grade 2): decided, not changed.** Add 2.NBT.A.2 to day 17 as early work, and recode X17 to it. Update the
-  scope, the unit and section plans and the plan data that call the day 17 check practice only. Check whether unit 1
-  needs its own end item for the code. Rebuild the lists and skeletons, run the course gate, then run `unread` and add
-  X17 to unit 1's read.
+- **X17 (math grade 2): done 2026-12-01.** Day 17 carries ~2.NBT.A.2 as early work (days.csv, s01.md day list and
+  field 5, u01-4.md, scope-and-sequence.md); X17 is recoded to 2.NBT.A.2, part `count`, version 2. Unit 5 owns the
+  code, so unit 1 has no end item for it. Gate: 0 new failures. `unread` now lists X17 with X11b, G3 and G4: add X17 to
+  unit 1's read.
 
 ## Directions and open points
 - Directions files are in `_scratch/keyread/`, named `directions-<course>-uNN.md`. Check each one before use.
@@ -34,7 +34,7 @@ six units has passed: kindergarten math u2, and u1 of math grades 1 and 2, scien
 ## Unit 1 and 2 rechecks
 Reports go in docs/reviews/<course>/.
 
-- **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5. Solve X11a and X11b as one set, and G2 to G5 as another.
+- **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5, and X17 (recoded 2026-12-01). Solve X11a and X11b as one set, and G2 to G5 as another.
 - **Science grade 4 u1, recheck 11:** always all five: A1, A2, A2b, A3, A4. Link d014 to all five and d015 to A3 and
   A4. No open points.
 - **Social studies grade 4 u1, recheck 9 (all `s01-`):** P11-E, P2-E, P4-E, X11, X2, X3, X3b, X4. Solve each day's items

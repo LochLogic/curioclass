@@ -2440,3 +2440,14 @@ GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
 ## 2026-11-30: The sample science unit waits (Cory, in chat)
 
 Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want to discuss that at a larger scale." Edited in place: OUTREACH-PLAN.md, Part 6, section C.
+
+## 2026-12-01: A Gemini key review accepted, and X17 made (owner, in chat)
+
+- **Social studies grade 4 u1, the eight recheck 9 items:** Gemini (Antigravity IDE) read them as a plain read-only
+  review, not through keyread.py, and found all eight keys right and no faults
+  (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The lead said it can't count as a key read:
+  no answer lock, and the reader opened course folders and build/, which holds key pages. The owner: "it said that all 8
+  items were answered blind from the student-facing page. thats good enough for me." keyread.py refuses a hand
+  `record` over a unit with a blind read, so reads.csv is unchanged and status stays fail; nobody edits it by hand.
+  The Hualapai point can't be settled either, because `settle` takes only an incomplete read.
+- **X17:** made as decided 2026-11-30 (HELD-READS.md).
