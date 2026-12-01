@@ -20,10 +20,10 @@ Source 53E, 2013; original secular summary, not exclusive descent.
 
 Name: __________________
 
-What does this earthwork photograph add to our knowledge?
+What in the photo helps you judge the earthwork's size? Explain the comparison.
 
 ________________________________________________________
 
-What does the Osage account add about this place?
+Use Hunter's account to explain why Cahokia matters to the Osage Nation.
 
 ________________________________________________________

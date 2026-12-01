@@ -145,7 +145,7 @@ s03 writing headings,55,55 56,folder,student,Master: courses/social-studies-grad
 s03 recall cards,57,57,folder,student,Master: courses/social-studies-grade-4/u03-5/recall-cards.md. Print before first use. No live page or visitor required.,no
 s03 feedback,59,59,folder,student,Master: courses/social-studies-grade-4/u03-5/feedback.md. Print before first use. No live page or visitor required.,no
 s03 assessment,58,58,sealed assessment envelope,student,"The day 58 student page, two sides, is the only child print. courses/social-studies-grade-4/u03-5/assessment.md is the teacher administration reference, not a second sheet. Teacher key printed separately. Keep unseen until day 58.",no
-s03 retry bank,59,59,sealed response envelope,student,Master: courses/social-studies-grade-4/u03-5/retry-bank.md. Print before first use. No live page or visitor required. Cut one assigned component per child; R4N is a separate optional caretaker question sharing the ten-minute Fresh attempt.,no
+s03 retry bank,59,59,sealed response envelope,student,"Master: courses/social-studies-grade-4/u03-5/d059.md, student Side 2. Cut one assigned strip per child and keep the master covered during reteaching. For priority N use R4N instead of any other strip. Retry-bank.md is teacher reference only.",no
 s03 record,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,private teacher record,room,Master: courses/social-studies-grade-4/u03-1/record.md. Print before first use. No live page or visitor required. Print one private teacher record per child.,no
 s03 family,42,42,family or adult student,student,Master: courses/social-studies-grade-4/u03-1/family.md. Print before first use. No live page or visitor required.,no
 s03 exit 42,42,42,"reserved until exit, then teacher record",student,courses/social-studies-grade-4/u03-1/exit-42.md; thirty half slips. exit: half. No practice display; no printed child keys.,no
@@ -725,7 +725,7 @@ teacher-key,42,42 43 44,teacher source folder,room,File: courses/social-studies-
 teacher-key,45,45 46 47 48,teacher source folder,room,File: courses/social-studies-grade-4/u03-2/teacher-key.md. Teacher reference; not student assessment evidence.,no
 teacher-key,49,49 50 51,teacher source folder,room,File: courses/social-studies-grade-4/u03-3/teacher-key.md. Teacher reference; not student assessment evidence.,no
 teacher-key,52,52 53 54,teacher source folder,room,File: courses/social-studies-grade-4/u03-4/teacher-key.md. Teacher reference; not student assessment evidence.,no
-teacher-key,55,55 56 57 58 59,teacher source folder,room,File: courses/social-studies-grade-4/u03-5/teacher-key.md. Teacher reference; not student assessment evidence.,no
+teacher-key,55,55 56 57 59,teacher source folder,room,File: courses/social-studies-grade-4/u03-5/teacher-key.md. Teacher reference; not student assessment evidence.,no
 teacher-key,60,60 61 62 63,teacher source folder,room,File: courses/social-studies-grade-4/u04-1/teacher-key.md. Teacher reference; not student assessment evidence.,no
 teacher-key,64,64 65 66 67,teacher source folder,room,File: courses/social-studies-grade-4/u04-2/teacher-key.md. Teacher reference; not student assessment evidence.,no
 teacher-key,68,68 69 70,teacher source folder,room,File: courses/social-studies-grade-4/u04-3/teacher-key.md. Teacher reference; not student assessment evidence.,no
@@ -759,3 +759,5 @@ Unit 7 exit-148-records section 3,148,148,courses/social-studies-grade-4/u07-3/e
 Unit 7 exit-152-record section 4,152,152,courses/social-studies-grade-4/u07-4/exit-152-record.md,student,Held until the exit. Print one per child; a plain-paper copy is the fallback.,no
 Unit 7 exit-155-record section 5,155,155,courses/social-studies-grade-4/u07-5/exit-155-record.md,student,Held until the exit. Print one per child; a plain-paper copy is the fallback.,no
 Unit 7 exit-158-records section 6,158,158,courses/social-studies-grade-4/u07-6/exit-158-records.md,student,Held until the exit. Print one per child; a plain-paper copy is the fallback.,no
+assessment-answer-key,58,58,teacher source folder,room,File: courses/social-studies-grade-4/u03-5/assessment-answer-key.md. Teacher reference for Q1 to Q3; not student assessment evidence.,no
+assessment-answer-key-2,58,58 59,teacher source folder,room,File: courses/social-studies-grade-4/u03-5/assessment-answer-key-2.md. Teacher reference for Q4 to Q5 and the day 59 retries; not student assessment evidence.,no

@@ -20,6 +20,6 @@ Which route claim does the new date support?
 
 ________________________________________________________
 
-What further evidence could help distinguish the routes?
+What new find could help you favor a route? Explain how it would change your claim.
 
 ________________________________________________________

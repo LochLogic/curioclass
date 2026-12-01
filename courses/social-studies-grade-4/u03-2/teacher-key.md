@@ -28,15 +28,7 @@ Look for: Classifies the label by the route question it addresses.
 
 Samples: crossing | This proves every part of a journey.
 
-## s03-P45-2
-
-southern passage
-
-Look for: Classifies the label by the route question it addresses.
-
-Samples: southern passage | This proves every part of a journey.
-
-## s03-P45-3
+## s03-P45-2 and s03-P45-3
 
 southern passage
 
@@ -62,23 +54,19 @@ Samples: 12,000 years ago. | 2,000 years ago.
 
 ## s03-X45a
 
-A possible crossing between Asia and North America; not proof anyone took it.
+About 20,000 years ago, dry land joined Asia and North America, so walking across was possible. About 11,000 years ago, the sea flooded that land, so later people could not walk across it. Neither drawing proves anyone crossed, and the student does not need to say so.
 
-Look for: Connects land to possible crossing.
+Look for: Reads the change from dry land to sea and explains its effect on walking across.
 
-Samples: People could cross between continents. | It proves the whole inland journey.
-
-Shape: Infer crossing possibility from the held land inset.
+Samples: First there was land to walk on. Later the sea covered it, so people could not walk across there. | It proves the whole inland journey.
 
 ## s03-X45b
 
-No; exposed Beringia does not establish usable southward passage.
+The first drawing shows ice farther south. The later drawing gives no information there. Neither shows when a way south was open or whether people could use it. Accept another accurate missing detail about the south, linked to a drawing.
 
-Look for: Needs separate evidence for southern passage.
+Look for: Names missing evidence about the way south and links it to what a drawing shows or leaves out.
 
-Samples: No; southern conditions need separate evidence. | Yes; exposed land proves the corridor.
-
-Shape: Judge the southward limit of the held land evidence.
+Samples: The later drawing has no information farther south, so it cannot show when a path opened. | The drawings prove the way south was open.
 
 ## s03-K46-1
 
@@ -91,8 +79,6 @@ Samples: Stone points. | A complete journey.
 ## s03-P46-1
 
 observation of what the report states
-
-Look for: Identifies a statement of what the report describes.
 
 Samples: observation of what the report states | The complete route is proved.
 
@@ -124,8 +110,6 @@ Samples: Every, from the statement about every stage. Accept trace with a releva
 
 Food traces.
 
-Look for: Chooses evidence relevant to food conditions rather than a geographic name.
-
 Samples: Food traces. | Continent names.
 
 ## s03-P46-S
@@ -144,8 +128,6 @@ Look for: Reports presence by a period.
 
 Samples: People were there by about 15,500 years ago. | The first people arrived exactly then.
 
-Shape: Bound a presence claim from the held Friedkin finding.
-
 ## s03-X46b
 
 It does not trace a route, prove boats or rule out a Beringia segment.
@@ -154,21 +136,19 @@ Look for: States a relevant route uncertainty.
 
 Samples: The points do not trace their journey. | Coastal travel rules out Beringia.
 
-Shape: State a route uncertainty from the held finding.
-
 ## s03-K47-1
 
 Hopi Tribe.
 
-Look for: Find the maker words: Hopi Tribe. | Keep that name attached to this public introduction.
+Look for: Keep that name attached to this public introduction.
 
 Samples: Hopi Tribe. | Every Native nation.
+
+For P47-1 to P47-3, look for the named teller underlined on each label.
 
 ## s03-P47-1
 
 Hopi Tribe
-
-Look for: Underlines the named teller on this separate public label.
 
 Samples: Hopi Tribe | One teller speaks for all nations.
 
@@ -176,15 +156,11 @@ Samples: Hopi Tribe | One teller speaks for all nations.
 
 Indian Pueblo Cultural Center
 
-Look for: Underlines the named teller on this separate public label.
-
 Samples: Indian Pueblo Cultural Center | One teller speaks for all nations.
 
 ## s03-P47-3
 
 Andrea A. Hunter, Osage Nation
-
-Look for: Underlines the named teller on this separate public label.
 
 Samples: Andrea A. Hunter, Osage Nation | One teller speaks for all nations.
 
@@ -224,8 +200,6 @@ Samples: Osage Nation. | Every nation.
 
 Its date is missing.
 
-Look for: Identifies a missing date without inventing an arrival.
-
 Samples: Its date is missing. | The record gives the exact first arrival.
 
 ## s03-P47-RJ
@@ -238,13 +212,11 @@ Samples: Land then coast. | Land never with coast.
 
 ## s03-X47
 
-Name the Hopi Tribe and Osage Nation separately beside their accounts; neither speaks for all nations.
+Credit the Hopi Tribe for the account of ties to Hopitutskwa, and Andrea A. Hunter or the Osage Nation for the account of Ohio Valley origins or movement. Accept accurate wording from the held summaries.
 
-Look for: Attributes each account to its named nation.
+Look for: Pairs both makers with a detail distinctive to each held account.
 
-Samples: Name each nation beside its own account. | One Native story for everyone.
-
-Shape: Generate attribution rules for a paired museum label.
+Samples: Hopi Tribe: longstanding ties to Hopitutskwa. Andrea A. Hunter for the Osage Nation: origins in the Ohio Valley and movement. | One Native story for everyone.
 
 ## s03-P48
 
@@ -294,14 +266,10 @@ Look for: Recognizes underdetermination.
 
 Samples: Both routes remain possible. | Coastal find proves boat arrival.
 
-Shape: Judge an underdetermined route claim from an unused date.
-
 ## s03-X48b
 
-Dated route-linked finds, especially earlier than inland usability, could help distinguish possibilities. Accept relevant alternatives with reasons.
+Propose a specific find and explain how its date, location or type would support a tentative route claim. Credit a justified change in confidence or showing why a route is less likely. This scores a claim about possible new evidence, separately from X48a's reading of the current record.
 
-Look for: Proposes relevant dated or route-linked evidence.
+Look for: A proposed find and a logically supported tentative route claim about that find.
 
-Samples: A dated coastal campsite earlier than inland usability could strengthen coastal travel. | Choose the route we like.
-
-Shape: Propose evidence that could distinguish possible routes.
+Samples: A campsite along the coast older than known inland passage would make me favor coastal travel. | Choose the route we like.

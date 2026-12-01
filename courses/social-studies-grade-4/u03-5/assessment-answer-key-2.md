@@ -1,0 +1,105 @@
+---
+piece: opener
+course: social-studies-grade-4
+unit: 3.5
+stretch: 3
+version: draft 2, not yet taught
+credit: Curio Class original text; image credits accompany images.
+---
+# Day 58 assessment answer key, Q4 to Q5, and day 59 retry key
+
+Teacher only. Keep separate from child packets.
+
+Use shown, shown with help, or not yet seen for each record.md component. Record access separately from content help; leave unobserved cells blank. Never total labels. Full look-fors and two samples per item remain in the item data and daily generated answer keys.
+
+## s03-A4a
+
+Mesa Verde preserves Ancestral Pueblo homes; Cahokia preserves built earthworks. These sites show earlier Native life before European arrivals. Accept a supported account of homes, building, communities or other relevant life at each place. An exact period, formal site name or farming inference is unnecessary.
+
+Look for: Mesa Verde's preserved contribution | Cahokia's preserved contribution | Connects the sites to earlier Native life in American history.
+
+Shape: Explain each held site's historical contribution.
+
+Samples: Mesa Verde keeps Ancestral Pueblo homes. Cahokia keeps earthworks people built. Both show Native people lived and built communities here long before Europeans arrived. | History began with European arrivals.
+
+## s03-A4b
+
+Keeping evidence in context supports accurate learning. Living descendants have continuing relationships with ancestral places, such as the Osage connection identified in the source. Accept a supported explanation and another valid preservation reason.
+
+Look for: Evidence preservation linked to a valid reason | Explains why an ancestral place matters to living descendants.
+
+Shape: Explain preservation and living connections from the paired site information.
+
+Samples: Keeping material in place lets people check how it was used. Cahokia matters to Osage descendants because it is part of their history. | The people vanished, so take objects.
+
+## s03-A5a
+
+Give a defensible claim about how we know, connect each submitted detail to that claim and give a justified limit. The reasoning cell scores the links only. A5b independently scores maker and detail. Do not reduce either source cell for a missing link.
+
+Look for: Claim answers how we know | Reasoning connects both details | Justified limit.
+
+Shape: Make and explain a bounded claim from held evidence.
+
+Samples: Records and dates tell us about earlier people. Pigati's footprints show presence then. Pedersen's dates help test one possible passage. Neither record traces a whole journey. | My favorite route must be right.
+
+## s03-A5b
+
+Each of two different makers supplies a distinct, accurately attributed detail relevant to answering the unit question. Credit these source components even when a connection is missing. Judge links in A5a only.
+
+Look for: First named maker with a relevant detail | Different second named maker with a distinct relevant detail.
+
+Shape: Attribute two distinct details in the same argument.
+
+Samples: Pigati's team reports dated footprints. Pedersen's team reports when the sampled passage could support food. | Two details from Pigati count as two makers.
+
+Worked marking example. “Dated records help us learn who was here. Pigati reports old footprints, which show that people were there then. Pedersen reports later food-supporting conditions. Neither traces a whole journey.” A5a shows the claim and limit, but leaves the reasoning cell not yet seen: the paragraph does not connect Pedersen's detail to the claim. A5b shows both maker-and-detail cells. Other defensible links and limits earn credit.
+
+## s03-A5c
+
+Names a descendant, teacher, writer or learner and an evidence-based need for accuracy.
+
+## s03-R1
+
+The camp was already there before the recorded opening, and is north of the valley. Its date and location do not show a crossing to the south. Accept other wording that distinguishes presence on the near side from crossing the blocked segment.
+
+Look for: Correct comparison of camp date and valley opening | Uses location to explain why the camp cannot establish a crossing.
+
+Shape: Weigh a crossing claim using the time and location in a held record.
+
+Samples: The camp was there before the valley opened. It was on the north side, so finding it does not show a crossing. | The find identifies its path.
+
+## s03-R2
+
+Record the layer or depth for each cataloged sample. Accept measured vertical position, a labeled cross-section or an equivalent record that identifies the layer of each sample.
+
+Look for: Identifies a layer or depth record linked to each sample.
+
+Shape: Complete a missing field in the held sample catalog.
+
+Samples: Write down each sample's layer next to its ID. | One opinion is enough.
+
+## s03-R3
+
+The Council can negotiate with other governments. A current council with this authority acts for the Hopi Tribe, which shows the nation continues. Accept a supported explanation of present self-government using the specific power.
+
+Look for: Links the Council's stated negotiating power to a continuing, self-governing Hopi nation.
+
+Shape: Refute a disappearance claim using an attributed power of government.
+
+Samples: The Council can negotiate for the Hopi Tribe today. That shows the nation still governs. | The nation vanished.
+
+## s03-R4
+
+Replaced beams and later usable rooms together support continued use, not every occupant's experience.
+
+## s03-R4N
+
+A wrong location could send the caretaker to the wrong section or lead to covering marks left by earlier people. Accept any concrete consequence for protecting or checking the wall marks during repair.
+
+Look for: Explains one concrete effect of an inaccurate location on the caretaker's decision.
+
+Shape: Explain a reader's need for accurate evidence from a held maintenance record.
+
+Samples: The caretaker might repair over the old marks and cover them up. Then people could not study them. | Old rooms are interesting.
+
+Inspect six retries during day 59 Reflection. Mark the remaining papers after class. Return them with a private written move in the first minute of day 60 Return and repair. If N is the selected priority, give R4N alone. Otherwise give one matching strip.

@@ -12,9 +12,9 @@ credit: Curio Class original text; image credits accompany images.
 
 Invented Date Note: A coastal find is about 8,000 years old.
 
-Separate Site Statement: Pueblo descendants continue connections with their ancestral places.
+Separate Park Record: In 2015, Mesa Verde National Park wrote to the Pueblo of Santa Clara about a park plan. The Pueblo sent comments.
 
-Park account, undated; original summary, 57E.
+Park record, 2018; original summary, 57C.
 
 Name: __________________
 

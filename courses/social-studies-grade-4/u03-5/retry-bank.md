@@ -1,59 +1,21 @@
 ---
-piece: blank
+piece: opener
 course: social-studies-grade-4
 unit: 3.5
 stretch: 3
-version: draft, not yet taught
-credit: Curio Class original text; image credits accompany images.
+version: draft 2, not yet taught
+credit: Curio Class original text.
 ---
-# Fresh response cards
+# Day 59 retry assignment reference
 
-Answer your assigned card. Cases are made up unless a public source is named.
+Teacher only. Use student Side 2 of d059.md as the cut master. Keep it covered during Response groups. During Fresh attempt give each child exactly one complete strip.
 
-## R1
+| Priority | Strip |
+|---|---|
+| Chronology or routes | R1 |
+| Evidence or methods | R2 |
+| Continuity | R3 |
+| Multiple-source support | R4 |
+| N, another person's need for accuracy | R4N |
 
-A coastal find is 9,000 years old.
-
-The inland segment was usable by 12,000 years ago.
-
-Explain whether the find excludes inland use.
-
-____________________________________________________________
-
-## R2
-
-A laboratory record lists sample locations but omits depths.
-
-Name a missing record that would strengthen layer comparison.
-
-____________________________________________________________
-
-## R3
-
-Hopi government page: its Council negotiates with other governments today.
-
-Claim: "The nation no longer exists." Source 59H, original secular summary.
-
-Explain why the government detail conflicts with the disappearance claim.
-
-____________________________________________________________
-
-## R4
-
-Roof register: damaged beams replaced.
-
-Separate reopening notice: rooms usable afterward.
-
-Claim: these records help explain the building's continued use.
-
-Support the supplied claim using one connected detail from each record.
-
-____________________________________________________________
-
-## R4N
-
-Use R4's records. The caretaker must decide whether the room can reopen safely.
-
-Explain why accurate records matter to the caretaker.
-
-____________________________________________________________
+Include the record on the chosen strip. Give R4N by itself when N is the priority. The child answers on the strip or directs a scribe. Retain the response with the private feedback and record. Use assessment-answer-key-2.md to mark the retry.

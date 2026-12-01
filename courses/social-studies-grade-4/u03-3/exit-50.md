@@ -8,18 +8,28 @@ credit: Curio Class original text; image credits accompany images.
 ---
 # Day 50 exit ticket
 
-<style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.12; } body.student p { margin:.14em 0; } body.student h1 { font-size:16pt; margin:0 0 .15em; } body.student hr { margin:.22em 0 .30em; } body.student .foot { font-size:7pt; margin-top:.3em; padding-top:.2em; }</style>
+<style>
+@page { size: 7.15in 4.75in; margin: .15in .24in; }
+body.student { position: relative; max-width: 6.67in; font-size: 14pt; line-height: 1.12; }
+body.student h1 { font-size: 16pt; line-height: 1.05; margin: 0 0 .07in; }
+body.student p { margin: .045in 0 0; }
+body.student .slip-name { position: absolute; top: 0; right: 0; margin: 0; }
+body.student .source-credit { font-size: 12pt; }
+body.student .response { height: .56in; box-sizing: border-box; border-bottom: 1px solid #000; }
+body.student .response::before { content: ""; display: block; height: .28in; box-sizing: border-box; border-bottom: 1px solid #000; }
+body.student .foot { font-size: 7pt; margin-top: .06in; padding-top: .02in; }
+</style>
 
-<div style="display:flex;gap:.35in"><div>A: Mesa Verde<br><img src="exit50-point.jpg" alt="Photograph A" style="height:1.15in;width:auto;"></div><div>B: Russell Cave<br><img src="exit50-fragment.jpg" alt="Photograph B" style="height:1.15in;width:auto;"></div></div>
+<p class="slip-name">Name: __________________</p>
 
-NPS photographs; dates not supplied; public domain.
+<div style="display:flex;gap:.35in"><div>A: Mesa Verde<br><img src="exit50-a.jpg" alt="Photograph A" style="display:block;height:1.15in;width:auto"></div><div>B: Russell Cave<br><img src="exit50-b.jpg" alt="Photograph B" style="display:block;height:1.15in;width:auto"></div></div>
 
-Name: __________________
+<p class="source-credit">NPS photographs; dates not supplied; public domain.</p>
 
-Give one visible feature supporting an inference about making in photograph A.
+Name a feature in Photo A and tell what it suggests the maker did.
 
-________________________________________________________
+<div class="response"></div>
 
-Give one visible feature supporting an inference about making in photograph B.
+Name a feature in Photo B and tell what it suggests the maker did.
 
-________________________________________________________
+<div class="response"></div>

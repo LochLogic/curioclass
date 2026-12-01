@@ -56,13 +56,13 @@ Shape: Identify material survival in a held site view.
 
 ## s03-X52b
 
-Distinct Pueblo communities continue as living tribes with their governments.
+Acoma Pueblo's own government runs programs for its community. Accept an equivalent explanation that uses the library. Do not require a date or other details about the Pueblo.
 
-Look for: Present distinct communities and governance.
+Look for: Uses the library to explain that the Pueblo runs its own community programs.
 
-Samples: Pueblo communities live and govern today. | The people disappeared.
+Shape: Explain what a held action shows about a Pueblo's government.
 
-Shape: Identify continuing governance in a held community card.
+Samples: The Pueblo brought back its own library, so its government runs programs for people there. | The people disappeared.
 
 ## s03-P53
 
@@ -98,23 +98,23 @@ Samples: 2013, the publication date, not a date for building the mound. | 2013 d
 
 ## s03-X53a
 
-Raised constructed earthwork and terraces; not every builder's identity.
+People appear small beside the large earthwork, or the long runs of stairs show how far it rises. Accept a clear comparison using another visible reference. No exact measurement is needed.
 
-Look for: Visible built form without universal identity inference.
+Look for: Uses a visible reference in this photograph to explain the earthwork's relative scale.
 
-Samples: It records raised, terraced earth. | It names every builder's nation.
+Shape: Explain the scale of the held earthwork using a visible feature.
 
-Shape: Explain a held earthwork photograph's material contribution.
+Samples: The people are tiny beside the earthwork, so I can tell it rises far above them. | It names every builder's nation.
 
 ## s03-X53b
 
-A public Osage ancestral connection to the Cahokia/St.Louis area; not exclusive descent.
+Hunter's public account links Osage ancestors to the Cahokia and St. Louis area, so the place is part of the nation's ancestral history. Accept a supported paraphrase credited to Hunter or the Osage Nation.
 
-Look for: Attributes ancestral connection to Osage Nation.
+Look for: Explains the Osage ancestral relationship using the detail in Hunter's account.
 
-Samples: It names an Osage ancestral connection. | No descendants remain.
+Shape: Use a held account to explain an ancestral connection.
 
-Shape: Attribute an ancestral connection from the held Osage account.
+Samples: Hunter connects Osage ancestors with the Cahokia area, so it is part of Osage history. | No descendants remain.
 
 ## s03-P54-R
 
@@ -168,12 +168,12 @@ Shape: Infer evidence lost through removing a stone in a held scene.
 
 ## s03-X54b
 
-Descendants, researchers or learners need accurate context to understand/care for the place.
+Accept a relevant person or role and a concrete use of the evidence, such as a researcher checking construction or a caretaker planning a repair. Judge the explanation against the student's own X54a response. Mark a wrong identification of the loss only in X54a.
 
-Look for: Relevant user | Evidence-based need.
+Look for: Relevant user or role | Concrete need for the student's evidence. Do not re-score the accuracy of X54a.
 
-Samples: Descendants need accurate evidence about an ancestral place. | Nobody; the people vanished.
+Shape: Explain one user's need for evidence in the held case.
 
-Shape: Explain one user's need for the held context evidence.
+Samples: A caretaker could check how the stone fit before repairing the wall. | Nobody; the people vanished.
 
 Map-scale calibration: the line is about 2.75 bars, or 275 kilometers. One 100-kilometer bar is 120 SVG units; the endpoint separation is about 330.3 units. Check proportional lengths at actual-size printing. This is an approximate straight distance between reference points, not a road distance.
