@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam and Nell on the Hill
+<!-- reading-text:end -->
 
 - title: Sam and Nell on the Hill
 - text_id: g1-u2-cr9
@@ -13,6 +15,7 @@
 - patterns: doubled finals -ll and -ss (Nell, hill, spilled, yelled, mess); s-blend st (stop); -ed said /d/ (spilled, yelled); -ed said /t/ (licked); short a, e, i, o, u review
 - note: Cycle 9 on its first reading day (55): doubled finals, s-blends and -ed /d/ are taught on day 54 and -ed /t/ on day 53. The Skills Block title word with the vowel sound of all and ball is not a taught pattern, so this reader is about a spilled jug and has its own title. Avoids fill, filled, buzz (the day 58 sample words), the day 57 sentence about Stan, and rocked. The title is adult-read.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam and Nell sat on a hill.
@@ -35,6 +38,7 @@
 
 7. It was a mess, but it was fun.
    Picture: Both children laugh, jam on their chins.
+<!-- reading-text:end -->
 
 ## Words checked
 

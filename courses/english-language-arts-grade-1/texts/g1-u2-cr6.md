@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam Wants a Pet
+<!-- reading-text:end -->
 
 - title: Sam Wants a Pet
 - text_id: g1-u2-cr6
@@ -13,6 +15,7 @@
 - patterns: short e (bed, get, pet, net); short o review (not, got); short a, i and u review (Sam, sad, can, big, bug)
 - note: Cycle 6 on its first reading day (40): short e is mapped on day 39. -ank, -ink, -unk and -onk are not mapped until day 43, so no nasal-ending word is used; no -ed, -ing, action -s or clusters. Avoids the cycle's reserved words (hen, web, pen, bank, sink) and the retry sentence Rob has a pet. The title is adult-read (wants has an untaught pattern).
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam is in bed. Sam is sad.
@@ -32,6 +35,7 @@
 
 6. The bug is a pet. Sam is not sad.
    Picture: Sam grins with the bug in the net.
+<!-- reading-text:end -->
 
 ## Words checked
 

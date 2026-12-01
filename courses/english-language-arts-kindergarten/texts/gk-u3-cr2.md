@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Pig in a Pit
+<!-- reading-text:end -->
 
 - text_id: gk-u3-cr2
 - author: Curio Class
@@ -14,6 +16,7 @@
 - kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag; no exit card reuses this reader's title or nouns
 - note on the plan: A Pig in a Pit
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -64,10 +67,13 @@ Picture: The pig out of the pit, children cheering, the pig looking pleased.
 ---
 
 New words and the pattern each one practices:
+<!-- reading-text:end -->
 
 - pig, pit, dig, did, Tim, Kim: short i, one consonant each side
 - sad, ran, can: short a, review
 
+<!-- reading-text:start -->
 High-frequency words in the body: a, in, is, it, see, the, to.
+<!-- reading-text:end -->
 
 Teacher notes: a story, invented for practice; no real-world facts beyond what a child already knows. Every word of the body was checked against the letters, patterns and mapped words taught by day 91.

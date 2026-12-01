@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # One Survey of the Stream
 
 North is at the top.
@@ -36,6 +37,7 @@ The outline shows land reached by a past flood. It does not predict the next flo
 - North row from west to east. Hill, Stream [W], Hill.
 - Middle row from west to east. Hill, Stream [W], Low field [W].
 - South row from west to east. Hill, Stream [W], Low road [W].
+<!-- reading-text:end -->
 
 ## Teaching notes
 
