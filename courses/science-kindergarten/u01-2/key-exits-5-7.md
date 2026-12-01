@@ -16,7 +16,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-5-
 
 ## Day 6 picture: the try
 
-- Spoken: one change (how hard or which way); the sled and start kept; the gentle-pull try kept. Wrong is error A (two changes) or E (the try thrown away).
+- Spoken: one change, how hard the pull is (which way does not test Pip's claim); the sled, start and way kept; the gentle-pull try kept. Wrong is error A (two changes) or E (the try thrown away).
 
 ## Day 7 cards: two ropes
 

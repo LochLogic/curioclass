@@ -13,7 +13,7 @@ In our first science unit we roll a ball and ask: why does it sometimes roll to 
 
 Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
 
-One easy thing to try: roll a soft ball or a rolled-up sock across the floor. Ask, "What made it start? What made it stop?" Any answer is a good answer. There is nothing to send back to school.
+One easy thing to try: if you both have safety glasses or goggles on, roll a soft ball or a rolled-up sock across the floor. Ask, "What made it start? What made it stop?" Any answer is a good answer. There is nothing to send back to school.
 
 ## Spanish
 
@@ -21,4 +21,4 @@ En nuestra primera unidad de ciencias hacemos rodar una pelota y nos preguntamos
 
 Su hijo o hija no necesita leer ni escribir. Puede señalar, dibujar, actuar o contarles en cualquier idioma.
 
-Algo fácil para probar: hagan rodar una pelota blanda o un calcetín enrollado por el piso y pregunten: "¿Qué la hizo empezar? ¿Qué la hizo parar?" Cualquier respuesta sirve. No hay nada que devolver a la escuela.
+Algo fácil para probar: si los dos llevan gafas de seguridad, hagan rodar una pelota blanda o un calcetín enrollado por el piso y pregunten: "¿Qué la hizo empezar? ¿Qué la hizo parar?" Cualquier respuesta sirve. No hay nada que devolver a la escuela.
