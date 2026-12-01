@@ -10,7 +10,7 @@ credit: ours
 
 Teacher only. Accept equivalent evidence. Use error letters only for evident thinking. Note blank or unrelated work by component. Keep originals and revisions.
 
-X54a is supported. X54b is the exit. Score earlier work with assessment-answer-key.md and ../u03-1/assessment-record.md. Fresh diagnostics are unscored.
+X54a is supported. X54b is the exit. Score earlier work with assessment-answer-key.md and ../u03-1/assessment-record.md. For s03-T53 points and samples, use the matching s03-E2 items there. Fresh diagnostics are unscored.
 
 ## s03-X51
 
@@ -40,7 +40,7 @@ Does not meet: Shorter pauses guarantee success without more tests. (error D). I
 
 The later waves have lower heights from rest and closer peaks. The raft moves less near its mark. The frames show the raft staying nearby while the pattern and energy move onward.
 
-Show lower amplitude and closer peaks. | Show smaller local raft motion and separate traveling pattern and energy. Cite an observation from the frames.
+Show lower amplitude and closer peaks. | Show smaller local raft motion and separate traveling pattern and energy. Cite an observation from the frames. Keep Side 2 until the Side 1 sort is complete. Collect both sides before the separate grid exit.
 
 Does not meet: The marked material travels to the far end with a crest. (error A).
 
@@ -58,7 +58,7 @@ Diagnostic letters: E, F.
 
 ## s03-T53-comparison
 
-B alone meets accuracy and time in both. A passes shade but fails daylight accuracy despite being faster.
+In shade, A and B each got eight right and took 22 and 32 seconds, respectively. Both meet both limits. In daylight, A took 22 seconds but got only one right, so it meets only the time limit. B got eight right in 34 seconds and meets both limits.
 
 Diagnostic letters: C, D.
 
@@ -66,15 +66,11 @@ Diagnostic letters: C, D.
 
 Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all eight arrive correctly within 40 seconds.
 
-Two points: one for testing each alternative in both conditions and one for recording accuracy and time against the criteria. A prospective plan supplies uncertainty; no separate disclaimer is needed.
-
 Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-T53-improvement
 
-For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition.
-
-Two points: one for a feasible change addressing A’s contrast failure with allowed materials and one for a retest in both conditions against both criteria. Accept any feasible contrast repair.
+For example, use a card hood to shade the receiver's view because the bright background made A's light hard to see. Retest the changed code in shade and daylight. Record the number correct and total seconds in each condition to check for eight correct within 40 seconds.
 
 Does not meet: Success in one condition proves success everywhere. (error D).
 
@@ -96,8 +92,6 @@ Does not meet: White-black above white-black reads down columns. (error E).
 
 The receiver’s digits-to-sound step needs attention. The same digits arrived, but the receiver played the hat request. Those digits should play the scarf request.
 
-One point for identifying that step with matching digits and wrong playback as evidence. One point for explaining that those digits should restore the spoken scarf request. Accept equivalent wording. Score points separately. A generic voice chain earns zero.
-
 Does not meet: The receiver can play any words from those digits. (error E).
 
 ## s03-D55-wave
@@ -114,7 +108,7 @@ Diagnostic letters: D, E.
 
 ## s03-D55-picture
 
-Black-white above black-white.
+Black-white above black-black. Top row 10; bottom row 11.
 
 Diagnostic letters: E.
 

@@ -7,31 +7,31 @@ credit: ours
 item_ids: s03-T53-alternatives;s03-T53-comparison;s03-T53-trials;s03-T53-improvement;s03-T53-encode;s03-T53-decode;s03-T53-voice
 ---
 
-# Independent message transfer
+# Message transfer
 
 Name: __________ Date: __________
 
-Invented for practice. A dock keeper sends HOLD or GO to a boat.
+Invented for practice. Signal HOLD or GO from dock to boat.
 
 Limits: patterned cards, one flashlight, no sound. Pass: eight correct within 40 seconds.
 
-| Code | HOLD | GO | Gaps |
+| Code | HOLD | GO | Ending |
 |---|---|---|---|
-| A | One steady display | Two steady displays | Dark |
+| A | Steady light once | Twice, short dark gap | Longer dark gap |
 | B | Striped card | Spotted card | Blank |
 
-| Condition | A | B |
+| Condition | A (correct, seconds) | B (correct, seconds) |
 |---|---|---|
 | Shade | 8, 22 | 8, 32 |
 | Daylight | 1, 22 | 8, 34 |
 
-Each result lists correct messages, then seconds.
+Observer: A's light blended into the bright background.
 
 Design two new codes. Show HOLD, GO, and each message ending.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Compare the tested systems against both criteria in both conditions.
+Check each code against both limits in shade and daylight.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
@@ -39,7 +39,7 @@ Plan a test of each of your new codes. Tell what you would record in shade and i
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Suggest a change to make A’s light easier to see in daylight. Plan a retest in both conditions. What would you record?
+Improve A's light for daylight. Plan a retest in both conditions. What would you record?
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>

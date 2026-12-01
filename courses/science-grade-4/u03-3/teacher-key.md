@@ -22,7 +22,7 @@ Meets: Find out whether the receiver can tell the marks apart across the room. B
 
 For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries.
 
-For each code, show two distinguishable meanings and an observable paper signal for the ending. | Accept paper-only and other feasible codes using at most one steady light, without counting repeated displays. | Shape: generate two visual codes.
+For each code, show two distinguishable meanings and an agreed, visible ending. | Accept any ending that works under the printed limits, including paper-only codes and codes using one steady light. The receiver must not need to count repeated displays. | Shape: generate two visual codes.
 
 Meets: For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 

@@ -24,17 +24,17 @@ Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak
 
 For example, use a checked card for HOLD and a solid star for GO in one code. Use an outline triangle for HOLD and two rings for GO in another. Show a blank card after every message. Accept other feasible codes with distinguishable meanings and visible endings.
 
-Two points: one per complete feasible alternative with both meanings and boundaries. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
+Two points: one per distinct, feasible new code with both meanings and an agreed visible ending. An ending must be distinguishable even when the same message repeats. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
 
-Meets: For example, use a checked card for HOLD and a solid star for GO in one code. Use an outline triangle for HOLD and two rings for GO in another. Show a blank card after every message. Accept other feasible codes with distinguishable meanings and visible endings. | Does not meet: Any receiver understands marks without a shared rule. (error E).
+Meets: the answer above. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 
 ## s03-E2-comparison
 
-B alone meets accuracy and time in both. A passes shade but fails daylight accuracy despite being faster.
+In shade, A and B each got eight right and took 22 and 32 seconds, respectively. Both meet both limits. In daylight, A took 22 seconds but got only one right, so it meets only the time limit. B got eight right in 34 seconds and meets both limits.
 
-Two points: accuracy and time together; both conditions used. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
+One point: judge both codes correctly against both limits in one condition, or judge both codes against the same limit in both conditions. | Second point: correctly complete all remaining judgments so both codes are judged against both limits in both conditions. Count each judgment once. Accept equivalent comparisons. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
 
-Meets: B alone meets accuracy and time in both. A passes shade but fails daylight accuracy despite being faster. | Does not meet: The fastest code wins even with wrong messages. (error C).
+Meets (2/2): the answer above. | Partly meets (1/2): In shade both got eight within 40 seconds. In daylight A was quicker than B, 22 seconds against 34. | Does not meet (0/2): The fastest code wins even with wrong messages. (error C).
 
 ## s03-E2-trials
 
@@ -42,15 +42,15 @@ Try each proposed code in both shade and daylight. For each run record each sent
 
 Two points: one for testing each alternative in both conditions and one for recording accuracy and time against the criteria. A prospective plan supplies uncertainty; no separate disclaimer is needed. | No points for day 55 additions.
 
-Meets: Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all eight arrive correctly within 40 seconds. | Does not meet: Success in one condition proves success everywhere. (error D).
+Meets: the answer above. | Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-E2-improvement
 
-For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition.
+For example, use a card hood to shade the receiver's view because the bright background made A's light hard to see. Retest the changed code in shade and daylight. Record the number correct and total seconds in each condition to check for eight correct within 40 seconds.
 
 Two points: one for a feasible change addressing A’s contrast failure with allowed materials and one for a retest in both conditions against both criteria. Accept any feasible contrast repair. | No points for day 55 additions.
 
-Meets: For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition. | Does not meet: Success in one condition proves success everywhere. (error D).
+Meets: the answer above. | Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-E2-encode
 

@@ -219,7 +219,7 @@ s03-X46,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and w
 s03-X47,The marked material travels to the far end with a crest.,,,A,Treats the painted point as traveling with the pattern. Check up and down positions against its fixed mark.
 s03-X48,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings. An order is needed only when several marks carry an ordered message.
 s03-X48,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-X49,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A paper-only code can meet all limits.
+s03-X49,Any receiver understands marks without a shared rule.,,,E,"Omits shared meanings or an agreed visible ending. A visible ending can use an empty hand, paper or another signal that meets the printed limits."
 s03-X49,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-X50a,Digits can be read in any order.,,,E,Disregards agreed order.
 s03-X50b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
@@ -232,23 +232,23 @@ s03-X54a,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and 
 s03-X54b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T46-model,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
 s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A blank ending must be distinguishable from both message cards.
+s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-T53-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-T53-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Uses speed alone. A meets the daylight time limit but misses the daylight accuracy limit.
+s03-T53-comparison,Success in one condition proves success everywhere.,,,D,A correct judgment in shade cannot establish a result in daylight. Judge both codes against both limits using each condition's own records.
 s03-T53-trials,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-T53-improvement,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-T53-improvement,Success in one condition proves success everywhere.,,,D,A promising change needs new accuracy and time records in both shade and daylight. Keep the feasibility of the change and the completeness of the retest separate.
 s03-T53-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T53-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E1,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
 s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A blank ending must be distinguishable from both message cards.
+s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-E2-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-E2-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Uses speed alone. A meets the daylight time limit but misses the daylight accuracy limit.
+s03-E2-comparison,Success in one condition proves success everywhere.,,,D,A correct judgment in shade cannot establish a result in daylight. Judge both codes against both limits using each condition's own records.
 s03-E2-trials,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-E2-improvement,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-E2-improvement,Success in one condition proves success everywhere.,,,D,A promising change needs new accuracy and time records in both shade and daylight. Keep the feasibility of the change and the completeness of the retest separate.
 s03-E2-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-E2-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E2-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
@@ -259,7 +259,7 @@ s03-D55-wave,The marked material travels to the far end with a crest.,,,A,Confus
 s03-D55-wave,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-D55-codes,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
 s03-D55-codes,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-D55-picture,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-D55-picture,Any receiver understands marks without a shared rule.,,,E,Omits or reverses the printed color meanings or reading order.
 s03-P42-observe,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-P42-question,No evidence is given.,,,x,"Incomplete evidence; component feedback, no unit error diagnosis."
 s03-P43-table,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.

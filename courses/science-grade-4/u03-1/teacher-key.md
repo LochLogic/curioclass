@@ -14,7 +14,7 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented.
 
-Mark whether the spot and the pattern are each shown at two moments. | Use shown, shown with help, or not yet seen for each. | Record initial motion ideas separately for feedback. | Shape: one initial two-moment rope model.
+Mark whether the spot and the pattern are each shown at two moments. | Use shown, shown with help, or not yet seen for each. | Record initial motion ideas separately for feedback. | Use the same reserved rope frames in either print route. | Shape: one initial two-moment rope model.
 
 Meets: The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented. | Does not meet: Only one moment or only the spot is drawn; the missing feature is not yet seen.
 
@@ -22,7 +22,7 @@ Meets: The drawing represents the marked spot and the wave pattern at two moment
 
 B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel.
 
-Show both feature contrasts in the drawings. | Distinguish local float motion from traveling energy and cite an observation from the frames. | Shape: paired evidence-linked water models.
+Show both feature contrasts in the drawings. | Distinguish local float motion from traveling energy and cite an observation from the frames. | Use the same three moments per float in either print route. | Shape: paired evidence-linked water models.
 
 Meets: B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
@@ -30,7 +30,7 @@ Meets: B has higher waves from rest and wider peak spacing than A. Its float mov
 
 Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward.
 
-Show equal rest-to-peak heights and greater peak-to-peak spacing in S. | Show local tag motion and separate traveling pattern and energy. | Shape: repair a comparative rope model.
+Show equal rest-to-peak heights and greater peak-to-peak spacing in S. | Show local tag motion and separate traveling pattern and energy. | Use the same two moments per rope and the same faulty model in either print route. | Shape: repair a comparative rope model.
 
 Meets: Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward. | Does not meet: Wider peak spacing always makes waves taller. (error B).
 

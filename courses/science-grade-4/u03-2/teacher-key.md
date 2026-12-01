@@ -14,7 +14,7 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 The fabric dot moves up and down. The cart dot moves back and forth. The pattern and energy travel right through both materials.
 
-Two contrasting local directions. | Common onward pattern and energy. | Shape: model two kinds of local motion with onward energy travel.
+Two contrasting local directions. | Common onward pattern and energy. | Use the same three moments for each material in either print route. | Shape: model two kinds of local motion with onward energy travel.
 
 Meets: The fabric dot moves up and down. The cart dot moves back and forth. The pattern and energy travel right through both materials. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
