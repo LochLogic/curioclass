@@ -74,25 +74,25 @@ Diagnostic letters: E.
 
 ## s03-P49-criteria
 
-Five correct messages within thirty seconds; paper cards and shared gentle sound or steady-light kit along marked route.
+The helper can identify every requested piece. Point to one box or both on one flat paper card. Each sound message uses two beats, with a gentle desk tap on one beat or both.
 
 Diagnostic letters: C, F.
 
 ## s03-P49-tap-rule
 
-BEND: one tap; ROLL: two taps; PRESS: three taps. Short gaps separate taps; long silence separates messages.
+For THREAD, the first beat is quiet and the second has a gentle tap. The end of beat two ends the message. Both partners follow the same pointed beat boxes.
 
 Diagnostic letters: E.
 
 ## s03-P49-proposals
 
-Each proposal gives distinguishable messages, meanings, feasible materials and boundaries. Use three-message tables; compare reception orally. No peer-response record is required until day 50.
+For EDGE, CENTER and CORNER, each system has three distinguishable patterns, shared meanings and clear endings. Accept any feasible pointing patterns on the flat card and two-beat tap patterns within the limits. Compare how a helper would tell them apart and keep the unscored suggestion and response.
 
 Diagnostic letters: E, F.
 
 ## s03-P50-proposals
 
-Two complete personal proposals with one named suggestion/response tied to reception. Team later selects two systems.
+Two complete personal BEND, ROLL and PRESS proposals with one recorded peer suggestion and a reasoned response tied to reception. Accept using, changing or declining the suggestion. The team later selects two systems.
 
 Diagnostic letters: E, F.
 

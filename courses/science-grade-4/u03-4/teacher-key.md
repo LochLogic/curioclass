@@ -40,13 +40,15 @@ Does not meet: Shorter pauses guarantee success without more tests. (error D). I
 
 The later waves have lower heights from rest and closer peaks. The raft moves less near its mark. The frames show the raft staying nearby while the pattern and energy move onward.
 
-Show lower amplitude and closer peaks. | Show smaller local raft motion and separate traveling pattern and energy. Cite an observation from the frames. Keep Side 2 until the Side 1 sort is complete. Collect both sides before the separate grid exit.
+Show lower amplitude and closer peaks. | Show smaller local raft motion and separate traveling pattern and energy. Cite an observation from the frames.
 
 Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X54b
 
-Agree colors and row order: rows left to right, top first. Decode 1100 as black-black above white-white. Also accept agreed column order with sender re-encoding as 1010. Both ends must reconstruct the intended picture.
+Keep the color key. The receiver can read rows left to right, top first, using 1100. Or the sender can send 1010 for columns read top to bottom, starting on the left. Both produce black-black above white-white. Accept any equivalent consistent repair. Full credit requires a working repair with both matching rows drawn or named.
+
+Does not meet: Any receiver understands marks without a shared rule. (error E).
 
 Diagnostic letters: E.
 
@@ -58,7 +60,7 @@ Diagnostic letters: E, F.
 
 ## s03-T53-comparison
 
-In shade, A and B each got eight right and took 22 and 32 seconds, respectively. Both meet both limits. In daylight, A took 22 seconds but got only one right, so it meets only the time limit. B got eight right in 34 seconds and meets both limits.
+A and B both meet the accuracy and time targets in shade (8 right in 22 and 32 seconds). In daylight, A meets the time target (22 seconds) but misses the accuracy target (1 right). B meets both targets (8 right in 34 seconds).
 
 Diagnostic letters: C, D.
 
@@ -114,21 +116,21 @@ Diagnostic letters: E.
 
 ## s03-P51-log
 
-Results vary. Keep all five sent/received pairs, correctness, duration, condition, code and actual roles.
+Keep the observed pairs, whole-message correct count, condition, code and actual roles. Record a finished run's duration. At a measured timeout keep the 30-second stop and missing final boundary. Distinguish cut-off, unsent and missed messages. Retry only a failed timer or unclear reading.
 
 Diagnostic letters: D.
 
 ## s03-P52-log
 
-Keep every trial, identical positions, message frequencies and rules. Private orders differ; compare actual outcomes without omitting failures.
+Use the s03-P51-log rules with conversation. Note changed or unchanged accuracy and time outcomes from quiet.
 
 Diagnostic letters: D.
 
 ## s03-P53-compare
 
-Use actual results for both systems and conditions. Name a limit and propose a justified next test. If a run failed, connect the change to that failure and retest it. If every run passed, justify a different condition to investigate.
+Judge both criteria using the child's own records for both systems and conditions. Name a limit and justify a next test. For a measured failure, including a timeout, connect a change to that result and explain the retest. After four passes, justify a new condition. Label unavailable results as missing.
 
-Save individual notes with the test logs for first scoring on day 55. Record missing firsthand evidence as missing.
+Keep day 53 notes and revisions with both logs for first scoring on day 55.
 
 Does not meet: Success in one condition proves success everywhere. (error D).
 
@@ -196,7 +198,7 @@ Diagnostic letters: F.
 
 Cloth, because water carried away less soil from that slope under the same rain. The result favors cloth for these test conditions.
 
-Diagnostic only. Identify a carrying gap if the child misses soil movement and a design-evidence gap if the matched comparison is absent. Six paper minutes, four to collect and sort. Return uncorrected evidence day 59.
+Diagnostic only. Identify a carrying gap if the child misses soil movement and a design-evidence gap if the matched comparison is absent.
 
 Does not meet: Cloth stops the rain. (error x).
 

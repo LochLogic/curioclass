@@ -30,9 +30,9 @@ Meets: the answer above. | Does not meet: Any receiver understands marks without
 
 ## s03-E2-comparison
 
-In shade, A and B each got eight right and took 22 and 32 seconds, respectively. Both meet both limits. In daylight, A took 22 seconds but got only one right, so it meets only the time limit. B got eight right in 34 seconds and meets both limits.
+A and B both meet the accuracy and time targets in shade (8 right in 22 and 32 seconds). In daylight, A meets the time target (22 seconds) but misses the accuracy target (1 right). B meets both targets (8 right in 34 seconds).
 
-One point: judge both codes correctly against both limits in one condition, or judge both codes against the same limit in both conditions. | Second point: correctly complete all remaining judgments so both codes are judged against both limits in both conditions. Count each judgment once. Accept equivalent comparisons. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
+One point: judge both codes correctly on accuracy and time in one condition, or on the same criterion in both conditions. | A second point requires all remaining judgments to be correct. Count each judgment once. Accept equivalent comparisons. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
 
 Meets (2/2): the answer above. | Partly meets (1/2): In shade both got eight within 40 seconds. In daylight A was quicker than B, 22 seconds against 34. | Does not meet (0/2): The fastest code wins even with wrong messages. (error C).
 
@@ -78,8 +78,13 @@ Meets: The same digits arrived, but the receiver played the hat request. Its pla
 
 ## s03-E3
 
-Personal research before design, two feasible personal proposals with a peer response, and interpreted firsthand runs of both systems in both conditions. Compare actual accuracy and time against shared limits. Cite recorded evidence and a limit, then justify a next test. A failure-linked change with a retest or a justified new condition after all runs passed can qualify.
+Use dated personal research before design, two feasible personal proposals with one reasoned peer response, and firsthand runs of both systems in both conditions. Judge the accuracy and time criteria from the child's logs, identify a limit and justify a next test. A documented timeout counts as a firsthand time-target failure. Accept using, changing or declining the suggestion with a reason.
 
-Four one-point components: dated research before design; two feasible personal proposals with peer response; complete interpreted firsthand tests of both systems in both conditions; evidence-based comparison and justified next test. | For the comparison point, use the student’s actual recorded results and criteria, name a limit and justify either a failure-linked change and retest or a new condition after all four runs passed. | Invented fallback work cannot supply firsthand evidence. Mark any component dependent on missing firsthand trials unscored. | Do not score dock answers again here. No points for day 55 additions.
+- One point for dated predesign research with a located source claim and a two-condition observation record. Keep uncertain observations labeled.
+- One point for two feasible personal codes and a recorded peer suggestion with a reasoned decision to use, change or decline it.
+- One point for actual logs for both systems in both conditions, with roles, pair outcomes and correct counts from those records. A finished run needs its duration. A timeout needs the 30-second stop, the missing final boundary and the status of unfinished or unsent messages.
+- One point for using the child's own logs to compare both criteria in both conditions, naming a limit and justifying a failure-linked change and retest or a new condition when all four passed.
 
-Meets when all four runs pass: My logs show both codes met accuracy and time in quiet and talk. We tested only one route. Try a longer route to see whether the receiver can still tell signals apart. My earlier research, two proposals and peer response are attached. | Meets: Personal research before design, two feasible personal proposals with a peer response, and interpreted firsthand runs of both systems in both conditions. Compare actual accuracy and time against shared limits. Cite recorded evidence and a limit, then justify a next test. A failure-linked change with a retest or a justified new condition after all runs passed can qualify. | Does not meet: We built my favorite and it worked once. (error D).
+If firsthand evidence is unavailable after the timing retry, mark dependent components unscored. Keep supplied fallback analysis separate. Award points here for earlier personal design records only.
+
+Meets when all four runs pass: Both codes met accuracy and time in quiet and talk. We tried only one route. Try a longer route to check if the receiver still tells signals apart. I saved my research, both proposals, my reasoned peer response and four logs. | Comparison meets with a timeout: The card code met both targets in both settings. Taps met both in quiet. With talk, the tap run missed both targets. Its last boundary had not arrived, so our count was short. We used one route. I would change the tap grouping and retest in both settings, checking correct messages and the final boundary. | Does not meet: We built my favorite and it worked once. (error D).

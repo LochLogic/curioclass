@@ -31,7 +31,7 @@ Design two new codes. Show HOLD, GO, and each message ending.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Check each code against both limits in shade and daylight.
+In shade, did A and B each get eight right? Did each finish within 40 seconds? Check both things again for daylight.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
