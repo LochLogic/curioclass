@@ -11,7 +11,7 @@ New picture cards for the exits of days 45, 46 and 47, printed "invented for pra
 
 ## Day 45
 
-**Mark card:** a new close view of a flag on a pretend school's pole: thirteen stripes and a block of stars. Each child puts one token on the part that stands for one state today. **Spoken, rotating group:** a puppet says "blue on the flag stands for fairness because the old flag law says so." "Does the old flag law say that?"
+**Mark card:** a new close view of a flag on a pretend school's pole: thirteen stripes and a block of stars. Each child puts one token on the part that stands for one state today. **Spoken, rotating group:** a puppet says "blue on the flag stands for fairness because the old flag law says so." "Tell what the old flag law says about the colors."
 
 ## Day 46
 
