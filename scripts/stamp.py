@@ -111,12 +111,43 @@ def latest():
     return _latest
 
 
+def prog_grades(subject):
+    """Every grade value in a subject's progression files, in file order (K, 1, ... or L1, L2, ...)."""
+    out = []
+    for rel in files_of('prog:' + subject):
+        f = _path(rel)
+        if f.exists():
+            with io.open(f, encoding='utf-8-sig', newline='') as fh:
+                for r in csv.DictReader(fh):
+                    g = (r.get('grade') or '').strip()
+                    if g and g not in out:
+                        out.append(g)
+    return out
+
+
 def state(node):
     """'held' (a passing read, every file unchanged), 'changed' (a passing read, a file differs since), 'failed' (the
-    latest read failed on the text that is there now) or 'bare' (never read, or changed since a failed read)."""
+    latest read failed on the text that is there now) or 'bare' (never read, or changed since a failed read).
+    A whole-subject progression node (prog:<subject>, no grade) also holds when every grade of it holds its own stamp
+    (2026-12-01: per-grade and grade-band progression reads); it shows failed when any grade's read failed, else
+    changed when any grade's stamp has moved."""
     r = latest().get(node)
+    p = node.split(':')
+    if p[0] == 'prog' and len(p) == 2 and (not r or _own_state(r) != 'held'):
+        gs = [state('%s:%s' % (node, g)) for g in prog_grades(p[1])]
+        if gs and all(x == 'held' for x in gs):
+            return 'held'
+        if 'failed' in gs:
+            return 'failed'
+        if r:
+            return _own_state(r)
+        return 'changed' if 'changed' in gs else 'bare'
     if not r:
         return 'bare'
+    return _own_state(r)
+
+
+def _own_state(r):
     fs, hs = r['files'].split('; '), r['hashes'].split('; ')
     same = all(file_hash(f) == h for f, h in zip(fs, hs)) and len(fs) == len(hs)
     if (r.get('result') or 'pass') == 'fail':
@@ -225,6 +256,7 @@ def queue():
     progression grade, its frame and scope and sequence, each unit plan, then its days, DAYS_A_LINE at a time within one
     section folder. Line kinds (the Codex runner's plan-reads mode reads them):
         prog <subject> <grade>      data/progressions/<subject>.csv, that grade's rows       stamps prog:<subject>:<grade>
+        prog <subject> K,1,2        a band of grades (written by hand, not by queue())       stamps each grade's node
         scope <course>              frame.md and scope-and-sequence.md                       stamps frame:, ss:
         unit <course> <n>           unit plan sNN.md (its section plans read for context)    stamps unit:<course>:<n>
         days <course> <a>-<b>       those day files                                          stamps day:<course>:<d> each
@@ -277,9 +309,12 @@ def queue():
 def line_nodes(line):
     """The nodes one queue line covers (see queue() for the kinds), and a short description for the reader."""
     p = line.split()
-    if p[0] == 'prog' and len(p) == 3:
-        return ['prog:%s' % p[1] if p[2] == 'all' else 'prog:%s:%s' % (p[1], p[2])], \
-            'the %s progression, %s' % (p[1], 'every row' if p[2] == 'all' else 'grade %s rows' % p[2])
+    if p[0] == 'prog' and len(p) == 3 and p[2] == 'all':
+        return ['prog:%s' % p[1]], 'the %s progression, every row' % p[1]
+    if p[0] == 'prog' and len(p) == 3:           # one grade, or a band "K,1,2": each grade stamps its own node
+        gs = p[2].split(',')
+        return ['prog:%s:%s' % (p[1], g) for g in gs], \
+            'the %s progression, grade %s rows' % (p[1], ', '.join(gs))
     if p[0] == 'scope' and len(p) == 2:
         return [n for n in ('frame:' + p[1], 'ss:' + p[1]) if all(_path(f).exists() for f in files_of(n))], \
             'the course frame and scope and sequence of %s' % p[1]
@@ -365,6 +400,17 @@ def self_test():
         assert state('prog:demo:K') == 'held'            # another grade's row changed
         (pr / 'demo.csv').write_text('grade,skill\nK,a changed\n1,b changed\n', encoding='utf-8')
         assert state('prog:demo:K') == 'changed'
+        _latest = None
+        assert state('prog:demo') == 'changed'           # a whole node shows a moved grade stamp
+        info = line_info('prog demo K,1')
+        assert sorted(info['nodes']) == ['prog:demo:1', 'prog:demo:K']
+        add('prog:demo:K', 'docs/reviews/r.md', 'tester')
+        assert state('prog:demo') == 'bare'              # K holds, grade 1 still waits for its read
+        add('prog:demo:1', 'docs/reviews/r.md', 'tester')
+        assert state('prog:demo') == 'held'              # every grade holds its own stamp
+        (pr / 'demo.csv').write_text('grade,skill\nK,a changed\n1,b changed again\n', encoding='utf-8')
+        _latest = None
+        assert state('prog:demo') == 'changed'
         global STRICT
         was = STRICT
         STRICT = True

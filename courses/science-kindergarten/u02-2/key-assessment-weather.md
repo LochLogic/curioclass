@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 ## W1a: one day in September
 
 - Day square, 4 September 2024, afternoon: cloudy, rainy and windy are true; sunny is not.
-- Spoken: cloudy, rainy, windy. Touching sunny as well is shown with help, no letter: the afternoon record has no sunny picture.
+- Spoken: cloudy, rainy, windy. Touching sunny as well is not yet seen, no letter: the afternoon record has no sunny picture.
 
 ## W1b: the rainy days of September
 
@@ -28,5 +28,5 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 ## W3a and W3b: two months
 
 - Two rows of rain squares: September six, October two.
-- W3a spoken: September. Touching October is a matching slip: no letter, record "shown with help".
+- W3a spoken: September. Touching October is a matching slip: not yet seen, no letter.
 - W3b spoken: the child lays the squares of the two rows side by side, one to one, and points to the four September squares left over, or says it in words, signs or a picture.

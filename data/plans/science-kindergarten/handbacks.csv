@@ -11,7 +11,7 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-E3,Return and repair,0,B,"repair cards (two pulls on the same box, shown with hands) unless this is the largest group"
 8,9,s01-E4,Return and repair,0,F,"repair cards (same ball, two tape marks) unless this is the largest group"
 8,9,s01-E5,Return and repair,0,D,"repair cards (order of come close, touch, changed) unless this is the largest group"
-8,9,s01-E6,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group; the day 8 score is never changed
+8,9,s01-E6,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group; the first record is never rewritten
 8,9,s01-E2,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
 8,9,s01-E2b,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group
 8,9,s01-E3,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
