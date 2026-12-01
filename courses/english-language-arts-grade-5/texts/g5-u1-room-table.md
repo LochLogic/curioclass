@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Room at the Table
 
 One piece short of finishing the river,  
@@ -24,6 +25,7 @@ I moved my bowl and spread the pieces out.
 A thin blue bend matched the broken bank.  
 I turned the piece. It slipped into place.  
 I let my soup cool a little.
+<!-- reading-text:end -->
 
 ## Use notes
 

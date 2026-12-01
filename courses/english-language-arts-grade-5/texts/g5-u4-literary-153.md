@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Before the Rain Reached It
 
 ## Where I start
@@ -57,6 +58,7 @@ Both marks belong to this afternoon.
 **Rey:** Leave space between the pots. The new stems bend when they touch.
 
 (They lift the tray together.)
+<!-- reading-text:end -->
 
 ## Teacher copy
 

@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Pat's Lunch
+<!-- reading-text:end -->
 
 - title: Pat's Lunch
 - text_id: g1-u1-cr4
@@ -13,6 +15,7 @@
 - patterns: short u (tub, bun, run, hug); qu (quit); plural -s on the taught base bun (buns); short a and i review (ham, jam, it, in)
 - note: Cycle 4: short u, qu, plural -s on taught bases (cats, mats, pans, tubs, buns); this reader uses buns only. No clusters, short o or e. The title "Pat's Lunch" is adult-read (lunch has an untaught pattern).
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Pat has a tub.
@@ -41,6 +44,7 @@
 
 9. Pat has buns with ham and jam.
    Picture: Pat sits with a plate of buns, ham and jam; the cat naps nearby.
+<!-- reading-text:end -->
 
 ## Words checked
 

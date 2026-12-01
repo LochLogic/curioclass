@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Cycle Sentence Cards
+<!-- reading-text:end -->
 
 - text_id: gk-u3-sc
 - author: Curio Class
@@ -11,6 +13,7 @@
 - decodable through: each set is decodable through its own cycle only (a card of cycle 14 uses short a and i only)
 - kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag; and the oral probe words cat, hat, map, rabbit
 
+<!-- reading-text:start -->
 Parts: set 13 (short a), set 14 (short i), set 15 (short u), set 16 (short o), set 17 (short e), set 18 (mixed short vowels). Mapped words per set are those of the reader of the same cycle.
 
 ## Set 13 (cycle 13, first day 85): 33 words
@@ -66,5 +69,6 @@ Check card (cold, keep covered until the check day): Is that box for Ron or Josh
 5. Ted will mop the mat with Chad.
 
 Total: 178 words.
+<!-- reading-text:end -->
 
 Teacher notes: the digraph words (chat, that, chap, bash-type words, Josh, Beth, Chad) practice sh, th and ch from cycle 12. Names are decodable on purpose. High-frequency words are the mapped words listed under the reader of the same cycle. A card is a sentence to read for meaning: after reading, the child says who did what.

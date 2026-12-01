@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam Sat
+<!-- reading-text:end -->
 
 - title: Sam Sat
 - text_id: g1-u1-kr
@@ -13,6 +15,7 @@
 - patterns: short a CVC words with s, m, t
 - note: Cycle 1 (review of kindergarten). This is the kindergarten-pattern reader the unit plan gives in full; it has a row so every text a day reads is on file.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam sat.
@@ -20,6 +23,7 @@
 
 2. Sam sat at a mat.
    Picture: Sam sits at a small mat with a hat beside it.
+<!-- reading-text:end -->
 
 ## Words checked
 

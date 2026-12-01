@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Rehearsal Rooms and the River
 
 North is at the top.
@@ -36,6 +37,7 @@ Observed flood extent in one invented survey. Land outside the outline has no gu
 - North row from west to east. Hill room, Hill path, Hill.
 - Middle row from west to east. Low room [W], River [W], Low field [W].
 - South row from west to east. Low road [W], River [W], Low field [W].
+<!-- reading-text:end -->
 
 ## Teaching notes
 

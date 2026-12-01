@@ -12,6 +12,7 @@ days: 100 (read aloud and labeled with four colors; model revision on the weak r
 
 Teacher note. The model is about an invented series, not the unit books, so children cannot copy facts. It has an opinion, two reasons from changes in the books, link words (First, Second, As a result, Also, For these reasons) and a closing line, in the order of O01. Weak review: the reason repeats the opinion (I) and the last line is unrelated (K). Title capitals follow the rule taught on 102.
 
+<!-- reading-text:start -->
 # A Book Review Model and a Weak Review
 
 Model review (complete)
@@ -25,3 +26,4 @@ I recommend The Lantern Lane Friends to readers who like friends solving problem
 Weak review (to be revised)
 
 I like The Lantern Lane Friends. It is a good series because it is good. I think it is good because I really like it. My cousin has a dog named Biscuit.
+<!-- reading-text:end -->

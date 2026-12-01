@@ -14,6 +14,7 @@ Teacher note. Print "invented for practice" on the card. Reading Card 5 is paral
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # Reading Card 5
 
 *invented for practice*
@@ -21,6 +22,7 @@ Teacher note. Print "invented for practice" on the card. Reading Card 5 is paral
 Kai and Rosa pick beans from the school garden vines. They put each pod in a basket. They stop before the basket is too heavy. Kai carries the basket to the school kitchen. Rosa checks that each pod is green. They leave a note by the door: "Pick only green beans." The next pair reads the note before starting. Now each pair knows which beans to pick.
 
 *Picture: Green bean vines on a frame, a basket on the ground beside them with a few pods in it.*
+<!-- reading-text:end -->
 
 ## Sources
 
