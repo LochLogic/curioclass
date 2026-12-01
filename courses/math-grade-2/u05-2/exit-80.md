@@ -22,4 +22,4 @@ body.student {font-size:18pt;line-height:1.22}
 
 <style>@page {size:8.5in 5.5in;margin:.32in} body.student h1 {font-size:20pt;margin:.2em 0}</style>
 
-<div class="u5-panel"><p>What number did Mika hide?</p><p>invented for practice</p><div class="u5-row"><div class="u5-card" style="min-height:45px">First digit</div><div class="u5-card" style="min-height:45px">Tens</div><div class="u5-card" style="min-height:45px">Last digit</div></div><div class="u5-box" style="min-height:30px">Number</div></div>
+<div class="u5-panel"><p>What number did Mika hide?</p><div class="u5-row"><div class="u5-card" style="min-height:45px">First digit</div><div class="u5-card" style="min-height:45px">Tens</div><div class="u5-card" style="min-height:45px">Last digit</div></div><div class="u5-box" style="min-height:30px">Number</div></div>
