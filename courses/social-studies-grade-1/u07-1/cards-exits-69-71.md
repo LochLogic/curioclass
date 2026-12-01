@@ -13,13 +13,13 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** three people side by side, one actor each. Read aloud: "Mia was born here. Omar followed the steps the law sets, as an adult, and became a citizen. Sol lives here, goes to our public school and is not a citizen. Sol helps hang cards for the school art show."
 
-**Mark:** Circle who became a citizen later. **Spoken (one, chosen by the record sheet):** "Does Sol have rights at school? Why?" Or: "How did Omar become a citizen?"
+**Mark:** Circle who became a citizen later. **Spoken (one, chosen by the record sheet):** "Does Sol have rights at school? Why?" Or: "In the story, how did a grown-up become a citizen?"
 
 ## Day 70 exit card: boots at the door
 
 **Picture:** a classroom door that will not open all the way because wet boots are lined up across the mat. No person is in the picture. Beside it, a second card that says "favorite color".
 
-**Mark:** Circle the problem. **Spoken:** "Say one thing we need to find out about the boots."
+**Mark:** Circle the problem. **Spoken:** "What is one thing we could find out about the problem you circled?"
 
 ## Day 71 exit card: the leaking tap
 
