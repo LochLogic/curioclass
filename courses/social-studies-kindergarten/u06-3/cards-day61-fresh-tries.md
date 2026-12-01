@@ -10,7 +10,7 @@ credit: ours
 One fresh card for each part the record shows not yet seen. Each is a new case printed "invented for practice". The teacher reads it aloud and the child marks or speaks. The scene for error L is read aloud by an adult and printed "invented for practice"; never infer effort from possessions. Parts unheard stay not yet seen in the year-end record. Right only after help is shown with help.
 
 - s06-X61a (whole): Invented for practice: a new card of a grown-up washing the dishes at home after supper, nobody paying. Spoken: Is washing the dishes work? Why?
-- s06-X61b (knowledge): A new caption read aloud: The librarian knows where each book belongs and how to help a child find one. She can read stories aloud. She uses a cart to carry books. Spoken: What does the librarian know?
+- s06-X61b (knowledge): A new caption read aloud: The librarian learned where each book belongs and how to help a child find one. She can read stories aloud. She uses a cart to carry books. Spoken: What does the librarian know?
 - s06-X61c (choose): Two new cards, read aloud: a rain jacket in a rainstorm, and a sparkly rain sticker. Mark: put a token on the one a person needs.
 - s06-X61d (whole): A pretend class has room on its table for only one puzzle: a whale puzzle or a train puzzle. Spoken: Why must the class choose?
 - s06-X61e (ask-answer): A new scene card, invented for practice: a girl gives tokens to a shop worker who hands her a toy car. Mark: put a dot on the seller.

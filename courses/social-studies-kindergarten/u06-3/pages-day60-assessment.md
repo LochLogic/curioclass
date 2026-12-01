@@ -9,7 +9,7 @@ credit: ours
 
 Withheld until day 60. Nothing here is shown in teaching. Day 58 reads item 1's two scenes aloud once before the first store turn, as examples and never as models. Cards are printed "invented for practice" along the bottom edge, except the photograph, which is a federal print kept apart. The marking scale is one: shown, shown with help, not yet seen. The teacher reads each prompt aloud once. Pointing counts.
 
-Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the keys below name only making pie crusts, the worktable and the pie tins. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
+Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show everything the keys below name. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
 
 ## s06-E1 (whole)
 
@@ -25,7 +25,7 @@ The same two scenes. Spoken: Do both count as work? Why?
 
 ## s06-E4 (whole)
 
-The withheld photograph, read aloud with its maker, place and date: Making pie crusts, Bakery, San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection. The teacher also reads a new caption: These bakers make pies to sell. No child handles baking equipment or food. Spoken: What work is happening in the picture? Point to a clue.
+The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Spoken: What work is happening in the picture? Point to a clue.
 
 ## s06-E5 (knowledge)
 

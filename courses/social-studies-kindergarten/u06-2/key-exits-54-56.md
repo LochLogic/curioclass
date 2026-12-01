@@ -16,5 +16,5 @@ Teacher only. Keep out of the room until the cards are collected. Never print on
 - s06-X55a: The empty space. Look for: dot on the empty space; not on a poster.
 - s06-X55b: There is only one space. Look for: names the limit, the one space.
 - s06-X56a: The tuner at the piano. Look for: points to the tuner; not the blanket.
-- s06-X56b: The basket. Look for: points to the basket; not the dog walking or the lesson.
-- s06-X56c: From work someone did; money comes from work. Look for: says the money comes from work; does not say it was just there.
+- s06-X56b: The basket. Look for: points to the basket; not the dentist or the lesson.
+- s06-X56c: From work the grown-up did; money saved or given also meets. Look for: names where money comes from, work, saving or a gift; does not say it was just there.

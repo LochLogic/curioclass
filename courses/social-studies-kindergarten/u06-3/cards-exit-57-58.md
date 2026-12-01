@@ -18,11 +18,11 @@ New picture cards for the exits, printed "invented for practice" along the botto
 ## Day 58
 
 - s06-X58a: At the store door, a new card pair that is not on any shelf: a paper windmill and a bookmark, each three tokens, and a picture of five tokens. The teacher reads: you may choose one or save in your envelope; any choice is right and the choice is not scored. Mark: put a dot on what stops you buying both.
-- s06-X58b: The same cards. Spoken, the day's ten: You can have only one. Why did you choose that one?
+- s06-X58b: The same cards. Spoken, the day's ten: You can have only one. Why did you choose that one, or why did you save?
 
 ## Day 59
 
-- s06-X59a: A new card, invented for practice, read aloud: Ms. Idris steers the ferry across Otter River in pretend Pine Hollow. She learned where the river is shallow and which windy days are too strong to cross. A child says: I think people work to earn money, because Ms. Idris is paid for each trip. Spoken, the day's ten: What does Ms. Idris need to know to steer the ferry?
+- s06-X59a: A new card, invented for practice, read aloud: Ms. Idris steers the ferry across Otter River in pretend Pine Hollow. She learned where the river is shallow and which windy days are too strong to cross. Spoken, the day's ten: What does Ms. Idris need to know to steer the ferry?
 
 ## Key (teacher)
 
@@ -30,5 +30,5 @@ New picture cards for the exits, printed "invented for practice" along the botto
 - s06-X57b: The girl, who pays. Look for: dot on the girl, the one who pays; not the man.
 - s06-X57c: Clean shoes, which is work done for her. Look for: says clean shoes or the work done; not the tokens.
 - s06-X58a: The five tokens: two items cost more than five. Look for: dot on the five tokens; not on an item.
-- s06-X58b: Names the limit (three tokens each, five tokens, two left) and a reason; saving counts. Look for: names the limit; gives a reason for the choice or for saving.
-- s06-X59a: Something kept in mind, such as where the river is shallow or which windy days are too strong to cross, with steering as what she can do. Look for: names knowledge, not only the ferry; the work named separately from the tool.
+- s06-X58b: A reason for the choice or for saving; saving counts. The limit is scored in X58a, not here. Look for: gives a reason for the choice or for saving.
+- s06-X59a: Something kept in mind, such as where the river is shallow or which windy days are too strong to cross, Look for: names knowledge, not only the ferry.

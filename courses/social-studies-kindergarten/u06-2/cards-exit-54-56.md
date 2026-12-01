@@ -21,8 +21,8 @@ New picture cards for the exits, printed "invented for practice" along the botto
 
 ## Day 56
 
-- s06-X56a: Paper: two rows of three pictures, marked with one and two dots. Row one: a blanket on a bed; a tuner at a piano; a pencil box. Row two: a basket; a dog on a leash held by a child; a singing lesson. Mark, row one: point to the one that is a service.
+- s06-X56a: Paper: two rows of three pictures, marked with one and two dots. Row one: a blanket on a bed; a tuner at a piano; a pencil box. Row two: a basket; a dentist checking a child's teeth; a singing lesson. Mark, row one: point to the one that is a service.
 - s06-X56b: The same two rows of pictures. Mark, row two: point to the one that is a good.
-- s06-X56c: The teacher reads: A pretend girl pays a piano tuner to tune her piano. No picture of a worker. Spoken, rotating group: Where could the girl get the money to pay the tuner?
+- s06-X56c: The teacher reads: A pretend grown-up pays a piano tuner to tune the piano. No picture of a worker. Spoken, rotating group: Where could the grown-up get the money to pay the tuner?
 
 The key for these cards is in key-exits-54-56.md (teacher only).

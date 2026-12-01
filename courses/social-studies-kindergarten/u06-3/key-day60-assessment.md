@@ -14,7 +14,7 @@ Teacher only. Keep apart from the child page (pages-day60-assessment.md); never 
 - s06-E1: One plants seeds; the other keeps the plants of the town garden growing. Look for: describes both actions; uses the read-aloud.
 - s06-E2: A classroom action named, such as watering our class plant or setting out paper. Look for: links to a classroom action the child has seen; no question about home.
 - s06-E3: Yes. Both help plants grow; work counts whether or not it is paid. Look for: says yes for both; the reason is the helping or making, not the pay.
-- s06-E4: Bakers are making pie crusts; the child points to something that shows it, such as the pie tins or the worktable. Look for: says the work, making pie crusts or pies; points to a clue in the picture.
+- s06-E4: Points to something that shows the work of making pie crusts, such as the crusts, the pie tins or the worktable. Look for: a clue that shows the work; not a part of the room that shows no work.
 - s06-E5: Something kept in mind, such as how to make the dough or how a crust should look. Any defensible answer. Look for: names a thing known, not a tool; recorded apart from the skill.
 - s06-E6: Shape or roll the dough into crusts, or fill and bake a pie. Look for: names something done by hand, learned by practice; recorded apart from the knowledge.
 - s06-E7: A tool in the picture, such as the pie tins. Look for: points to a tool the picture shows; the sample is checked against the print.
