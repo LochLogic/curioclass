@@ -11,7 +11,7 @@ One sheet for each child, printed or drawn once and copied. It holds seven rows,
 
 The teacher writes the child's name in the top corner, and the sheet carries nothing else. Children sit apart or turn the sheet from their neighbor. Collect the sheets when the seven rows are done; record the marks afterward from the sheets, so each mark stays the child's own.
 
-Art: plain line drawings, thick outlines, no writing, no brands. Scene 1 shows only Teacher Lena and scene 2 only Rae and Bo, so a mark on a scene shows which actor the child means.
+Art: plain line drawings, thick outlines, no writing, no brands. Scene 1 shows Teacher Lena pointing, with Pat beside her, and scene 2 only Rae and Bo, so a mark on a scene shows which actor the child means.
 
 ## Key (teacher)
 

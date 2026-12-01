@@ -9,7 +9,7 @@ credit: ours
 
 New card, never used in teaching (rule 4). Printed "invented for practice". One picture with three marks to circle. Plain line drawing, thick outlines, no writing.
 
-**Picture.** An art table with easels. A boy with a round face and short braids holds out a folded apron toward a girl in a light shirt at the paint pots; she is already holding out one of her two brushes toward him. A tall child in a bright striped shirt stands at the back, painting, turned away. The boy's own apron is on; the folded one is a spare from a hook behind him. Each child is lending something.
+**Picture.** An art table with easels. A boy with a round face and short braids holds out a folded apron toward a girl in a light shirt at the paint pots; her hands are empty and she looks at the empty apron hook. A tall child in a bright striped shirt stands at the back, painting, turned away. The boy's own apron is on; the folded one is a spare from a hook behind him.
 
 **Circle choices.**
 1. The boy handing over the spare apron.
