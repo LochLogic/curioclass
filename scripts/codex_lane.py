@@ -21,7 +21,9 @@ Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first mer
 branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
 green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
 
-Key reads: a unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
+Key reads: before each KEY session, the lane runs scripts/keyread.py draw outside the reader's sandbox, with the
+unit's directions file if present. A failed draw waits for the lead, then tries again before starting the reader.
+A unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
 waits for that pass right after each key job, whatever the job said, and at a KEY CHECK line for every unit it names.
 Meanwhile the lead checks the report and starts the fix job and a different new reader (briefs/key-fix.md and
 key-read.md). Neither `done` nor deleting WAITING ends this wait: only the recorded pass does, or STOP. If the lead runs a unit's key read
@@ -196,6 +198,31 @@ class Lane:
         r = subprocess.run([sys.executable, '-X', 'utf8', *args], cwd=ROOT, capture_output=True, text=True,
                            encoding='utf-8', errors='replace', timeout=timeout)
         return r.returncode, (r.stdout or '') + (r.stderr or '')
+
+    def draw_key_pictures(self, course, unit, key):
+        tag = 'u%02d' % int(unit) if unit.isdigit() else 'u' + unit
+        directions = Path('_scratch') / 'keyread' / ('directions-%s-%s.md' % (course, tag))
+        attempt = 1
+        wait_key = key + ':draw'
+        while not self.stopped():
+            args = ['scripts/keyread.py', 'draw', course, unit]
+            if (ROOT / directions).is_file():
+                args.extend(['--directions', directions.as_posix()])
+            try:
+                code, out = self.py(*args)
+            except (OSError, subprocess.TimeoutExpired) as e:
+                code, out = 1, str(e)
+            if not code:
+                return not self.stopped()
+            done = self.done()
+            # A lead's done mark clears one failure. Another failure needs a fresh wait.
+            while wait_key in done:
+                attempt += 1
+                wait_key = '%s:draw-%d' % (key, attempt)
+            if not self.wait_for_lead(wait_key, 'keyread.py draw failed for %s unit %s (exit %d)\n%s'
+                                      % (course, unit, code, out.strip()[-2000:])):
+                return False
+        return False
 
     def gate(self, course):
         code, out = self.py('scripts/gate.py', '--course', course)
@@ -467,6 +494,8 @@ class Lane:
                         time.sleep(60)
                     if self.stopped():
                         self.log('STOP seen before %s ran again; lane ends' % key)
+                        return
+                    if kind == 'KEY' and not self.draw_key_pictures(course, step['detail'][1:], key):
                         return
                     t0 = time.time()
                     self.log('start %s %s %s %s' % (course, step['num'], kind, step['detail']))
