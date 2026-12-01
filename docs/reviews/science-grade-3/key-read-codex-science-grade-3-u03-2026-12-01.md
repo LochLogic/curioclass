@@ -7,7 +7,7 @@ science-grade-3-u03-20261201-1, 31 items, sections 1 to 3) and 011-science-grade
 science-grade-3-u03-20261201-2, 14 items, section 4). Reader: Codex, new to the unit, through `keyread.py pack` and
 `view`; every answer was written before reveal. Its exposure notes are child-visible cues, judged below.
 
-## Recorded with accept (28)
+## Recorded with accept (27)
 
 Passes: s03-R1, s03-R2, s03-X39, s03-X40, s03-X40c, s03-X42, s03-X42b, s03-X43, s03-X44b, s03-X45, s03-X45b,
 s03-X47, s03-X48b, s03-X49, s03-X50, s03-X52b, s03-X58c, s03-X58d, s03-X58f, s03-E1, s03-E2, s03-E4, s03-E6.
@@ -21,7 +21,7 @@ Fails judged not real, recorded as read:
 - **s03-E5.** The second zinnia card is headed "reveal after the first draft" and is handed out after the draft;
   the view tool showed both at once. The task asks for stages and timing, so the key's timing reason is asked for.
 
-## Real, fixed (17), back to a new reader
+## Real, fixed (18), back to a new reader
 
 - **s03-X38** the key's own good sample ("Kernels are seeds") failed its step. Step now: kernels are the seeds.
 - **s03-X39b** "the next ant's birth" can mean hatching. Now: which card shows the first stage of a new ant.
