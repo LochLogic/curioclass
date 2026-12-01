@@ -19,8 +19,8 @@ Each exit has picture cards every child marks, and a spoken stem read once. Draw
 ## Day 40 exit card: a bridge, a gate and a roof
 
 **Picture, part a:** Card 1: four lettered pieces, a to d, drawn as a toy bridge (a and b cubes as the posts, c a long brick on top, d a half-round arch underneath). Card 2: the same pieces rebuilt as a toy gate: a, b and c show, and a flap covers a fourth place. Under the flap, nothing is drawn.
-**Say (part a):** "These four pieces made the bridge. Then the same four made the gate, and one piece is under the flap. Touch the piece that is under the flap."
-**Key (teacher):** Piece d, the one piece the gate does not show. Any other piece, or a new piece, is error A.
+**Say (part a):** "These four pieces made the bridge. Then the same four made the gate, and one piece is under the flap. On the bridge card, touch the piece that is under the flap on the gate."
+**Key (teacher):** Piece d, touched on the bridge card or named, the one piece the gate does not show. Any other piece, or a new piece, is error A.
 
 **Picture, part b:** A tall thin post and a wide flat plank side by side, and a toy doghouse with no roof drawn behind them.
 **Say (part b):** "Pip is building a toy doghouse and needs a roof that covers the whole top. Tell Pip which piece suits the roof by its shape."
@@ -36,4 +36,4 @@ Each exit has picture cards every child marks, and a spoken stem read once. Draw
 
 **Picture:** Three cards laid left to right and labeled first, then, last. First: a rain bucket with liquid water, marked with a line at the top of the water. Then: the same bucket with the water frozen solid. Last: the same bucket with liquid water again, a wavy line for warm.
 **Say:** "Touch the two pictures that show the water went back."
-**Key (teacher):** The first and the last, either liquid picture at either end, with the words that the water was warmed and looked at again. The first two is error D.
+**Key (teacher):** The first and the last, either liquid picture at either end. Listen for the words that the water was warmed and looked at again; the touch alone earns the card. The first two is error D.
