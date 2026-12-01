@@ -15,7 +15,7 @@ New picture cards for the exits of days 45, 46 and 47, printed "invented for pra
 
 ## Day 46
 
-**Mark card:** a pretend museum's old brass plate on a door, with a round seal on it, the Great Seal of the United States, showing a bird, a shield and a banner. Each child circles the bird on the seal. **Spoken 1, rotating group:** "Why can this bird stand for the United States?" **Spoken 2, same six:** "What could we ask our book about this bird?"
+**Mark card:** a pretend museum's old brass plate on a door, with a round seal on it, the Great Seal of the United States, showing a bird, a shield and a banner. Each child circles the bird on the seal. **Spoken 1, rotating group:** "Why can this bird stand for the United States?" **Spoken 2, same six:** "What is one question about this bird that our book page could answer? Point to the page."
 
 ## Day 47
 
