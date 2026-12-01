@@ -314,12 +314,12 @@ from_day,to_day,what,where,minutes,error,note
 133,134,Equal-parts repair,Parity,5,B,Match separate practice groups one to one.
 134,135,Parity repair,Model,5,A,Use the last five minutes to mark the spare on a fresh set.
 136,137,s08-P s08-P-spare s08-P-label s08-P-twos s08-P-equation s08-P-reason,Revision,4,,Return written P feedback privately. Keep first marks and date the revision separately.
-137,143,Revised day 136 P,assessment,0,,Score the saved original and revision after class. No replacement response.
-140,141,Day 137 to 140 F slips and written feedback,Warm-up,1,,Write feedback after the observation window closes. Return individual sets privately and file them for corrections.
-141,142,F independent corrections,Warm-up,5,,Have each child use only their own marked slips. Preserve first marks and method entries.
-142,143,Revised F slips and first-method record,assessment,0,,Score F once and reconcile first marks and methods with the yearlong inventory. Corrections are calculation evidence only.
+137,143,s08-P s08-P-spare s08-P-label s08-P-twos s08-P-equation s08-P-reason,assessment,0,,Score the saved original and revision after class. No replacement response.
+140,141,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Warm-up,1,,Write feedback after the observation window closes. Return individual sets privately and file them for corrections.
+141,142,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Warm-up,5,,Have each child use only their own marked slips. Preserve first marks and method entries.
+142,143,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,assessment,0,,Score F once and reconcile first marks and methods with the yearlong inventory. Corrections are calculation evidence only.
 142,143,s08-R s08-R-count,Revision,4,,Return written R feedback and allow revision. File the dated revision with the first paper.
-143,144,Revised R and Unit 8 response records,Response,5,,"Score R once before class. Return private feedback and any day 143 diagnostic cues in Response. Prioritize A, then B, or substitute by frequency."
+143,144,s08-R s08-R-count,Response,5,,"Score R once before class. Return private feedback and any day 143 diagnostic cues in Response. Prioritize A, then B, or substitute by frequency."
 143,144,s08-A s08-A-groups,Response,5,,Return marked A privately within the response block. Keep any new retry separate.
-143,145,Saved F inventory record,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
+143,145,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
 143,145,Remaining Unit 8 repair and verification,Response,10,,"Use two groups of five minutes each. Prioritize C and E, substituting by actual evidence. Return prior retries privately."
