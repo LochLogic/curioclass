@@ -11,7 +11,7 @@ Each card is marked by every child, then one spoken part is heard from the day's
 
 ## Day 9 exit card: three pictures
 
-**Picture:** Three boxes in a row: a flat paper star, a balloon, and a salad bowl. A label under each.
+**Picture:** Three boxes in a row: a star cut from paper, a balloon, and a salad bowl. Labels under them: paper star, balloon, salad bowl.
 
 **Mark:** Circle the one that can lie flat with no gap and no stretch. **Spoken:** "Why can a balloon's skin not lie flat as it is?"
 
@@ -23,12 +23,12 @@ Each card is marked by every child, then one spoken part is heard from the day's
 
 ## Day 11 exit card: two world cards
 
-**Picture:** A pair of world cards, one Mercator and one Peters, both centered on a different ocean from the teaching cards (the Pacific). Each has a credit line printed under it: Drawn by Lena Hart, 2026, made in a school gym (invented for practice). Coastlines from Natural Earth, public domain.
+**Picture:** Two world cards side by side, both centered on the Pacific (not the teaching cards' ocean), each with a circle space above it. Card A (the Peters drawing): Greenland looks much smaller than Africa, and Africa looks long and narrow. Card B (the Mercator drawing): Greenland looks about as big as Africa. Greenland and Africa are labeled on both. Each has a credit line printed under it: Drawn by Lena Hart, 2026, made in a school gym (invented for practice). Coastlines from Natural Earth, public domain.
 
 **Mark:** Circle the map that keeps the shapes of small places near us right. **Spoken:** "Read me the credit line on one card."
 
 ## Day 12 exit card: North America outline
 
-**Picture:** A blank outline of North America with five arrows. A key box shows a wavy line is a river, triangles are a mountain range, ripples are an ocean or lake. A word bank of fourteen words printed below: Canada, United States, Mexico, Pacific Ocean, Atlantic Ocean, Arctic Ocean, Great Lakes, Mississippi River, St. Lawrence River, Rocky Mountains, Appalachian Mountains, North America, Amazon River, Brazil.
+**Picture:** A blank outline of North America with five numbered arrows: 1 points inside a country border, 2 to water beside the coast, 3 to five lakes together, 4 to a wavy line, 5 to a row of triangles. A key box shows a wavy line is a river, triangles are a mountain range, ripples are an ocean or lake. A word bank of fourteen words printed below: Canada, United States, Mexico, Pacific Ocean, Atlantic Ocean, Arctic Ocean, Great Lakes, Mississippi River, St. Lawrence River, Rocky Mountains, Appalachian Mountains, North America, Amazon River, Brazil.
 
-**Mark:** Write a label from the word bank at each arrow: a country, an ocean, the Great Lakes, a river and a mountain range. **Spoken:** "How did the key help you find the river?" (heard while the others write)
+**Mark:** Use the word bank and the map key. By each number, write one North American name for the kind of place the arrow points to. **Spoken:** "How did the key help you find the river?" (heard while the others write)
