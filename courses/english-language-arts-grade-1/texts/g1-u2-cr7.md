@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Dad's Plan
+<!-- reading-text:end -->
 
 - title: Dad's Plan
 - text_id: g1-u2-cr7
@@ -13,6 +15,7 @@
 - patterns: action -s on taught bases (gets, sets, fits, nods, hugs); -ing on a taught base (fixing); short e review (gets, sets, wet); short i, u, o, a review
 - note: Cycle 7 on its first reading day (45): action -s and -ing are taught on days 44 and 45 on bases that need no spelling change (no doubling, no silent-e). y as long i (my, fly, sky) is taught on day 44; only the mapped word my is used. Avoids hops, jogs and naps (the day 45 card) and hop, jog (the day 48 sample words). The title "Dad's Plan" is adult-read (plan has an untaught blend). Continues Sam and the bug from the cycle 6 reader.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam has a bug. Dad has a big box.
@@ -35,6 +38,7 @@
 
 7. Look at my bug in the box!
    Picture: Sam holds the box up to show a friend.
+<!-- reading-text:end -->
 
 ## Words checked
 

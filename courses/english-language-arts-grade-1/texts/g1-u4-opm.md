@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # The City Nest (opinion model)
+<!-- reading-text:end -->
 
 - **title:** The City Nest (a model opinion paragraph)
 - **text_id:** g1-u4-opm
@@ -14,6 +16,7 @@
 - **source note:** New writing; the reason's idea is adapted from the nest-debate supporting strips of EL Education Grade 1 Module 4 Unit 2 Lesson 4 (CC BY 4.0), the sidewalk-and-walkers reason. No sentence is taken from them.
 - **content note:** a class talks about a nest on paper; no child goes near a nest. Hawks are named plainly and nothing is graphic.
 
+<!-- reading-text:start -->
 ---
 
 ## The City Nest
@@ -28,6 +31,7 @@ So the city nest should come down, to keep the sidewalk safe. *(closing)*
 *Picture: a tall building with a big stick nest high on a ledge; below it a sidewalk with a few small bits on the ground and people walking by.*
 
 ---
+<!-- reading-text:end -->
 
 ## Facts and sources
 

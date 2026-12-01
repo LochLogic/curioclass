@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Lights Out (model paragraph)
+<!-- reading-text:end -->
 
 - **title:** Lights Out (a model informative paragraph)
 - **text_id:** g1-u4-lo
@@ -12,6 +14,7 @@
 - **not the key:** it is not the window-marks paragraph and is not the day 150 key; it is about lights at night, not marks on glass.
 - **source note:** New writing. Its two facts (bright lights at night can pull birds toward windows; turning off lights not needed helps) are the facts already in the unit's information text *Windows Birds Can See* (g1-u4-03), page 2 and *Marks Outside* page 3, so each fact strip can be tagged with a page.
 
+<!-- reading-text:start -->
 ---
 
 ## Lights Out
@@ -24,6 +27,7 @@ Please turn the lights out for birds.
 *Picture: a tall building at night; half its windows dark, half lit; a few small birds flying past the dark windows.*
 
 ---
+<!-- reading-text:end -->
 
 ## Facts and sources
 

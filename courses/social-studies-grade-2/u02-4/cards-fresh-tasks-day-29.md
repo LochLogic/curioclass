@@ -35,4 +35,4 @@ One card for each group, and one exit card for every child, never one from the a
 
 ## Key (teacher)
 
-Nile: northeast of Africa. Mist Valley: the first strip is one day, the second many years. Harbour: the crane is in the 2005 picture. Heron Lake: any reason from the card (the quiet water, the reeds, the boardwalk, the heron), and Heron Lake. Sunny Reach: the orchard, the stream or the footpath, tied to a reason; Curio Class. Marking scale: shown, shown with help, not yet seen.
+Nile: northeast of Africa. Mist Valley: the first strip is one day, the second many years. Harbour: the crane is in the 2005 picture. Heron Lake: any reason from the card (the quiet water, the reeds, the boardwalk, the heron), and Heron Lake. Sunny Reach: any pictured feature, such as the orchard, the stream, the footpath or the sunny hillside, tied to a reason; Curio Class. Marking scale: shown, shown with help, not yet seen.

@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Water Word Card
 
 **Watershed**
@@ -46,6 +47,7 @@ The map shows water distribution through pipes to homes on three streets.
 **Evidence**
 A detail, record, or observation that supports an idea.
 The lower marks on the gauge were evidence that the pond level had dropped.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

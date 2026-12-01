@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam and the Jam
+<!-- reading-text:end -->
 
 - title: Sam and the Jam
 - text_id: g1-u1-md
@@ -13,6 +15,7 @@
 - patterns: short a, i, u CVC words; sh, th, ch not needed; plural -s on buns
 - note: Matched to cycles 1 to 4 only. Keeps out every word reserved for the day 27 to 31 observation items and unit cards (chip, shut, chin, slip, stamp, thud, cap, cup, pup, tips, sun, sad, sieve, scoop, flour, sand, Mina).
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam has a jug.
@@ -38,6 +41,7 @@
 
 8. The jam is in the jug.
    Picture: The closed jug stands on a table.
+<!-- reading-text:end -->
 
 ## Words checked
 

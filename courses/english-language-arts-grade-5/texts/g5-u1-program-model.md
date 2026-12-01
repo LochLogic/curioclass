@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Parts of a Program Note
 
 ## Where and when
@@ -27,6 +28,7 @@ The view helps a listener picture where Maren settles while Mom is at work.
 ## Short quotation and source tag
 
 “a place with a view of the road”
+<!-- reading-text:end -->
 
 Source: Curio Class, *The Next Harvest*, “Kale”.
 

@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Signs Along the Way
 
 ## The upper path
@@ -67,6 +68,7 @@ to tell the stones apart.
 **Mara:** Yes. The committee needs the heights on both sides before it votes.
 
 (The official adds a second column to the form.)
+<!-- reading-text:end -->
 
 ## Teacher copy
 
