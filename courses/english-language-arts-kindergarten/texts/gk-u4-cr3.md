@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Hen in a Tub
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr3
 - author: Curio Class
@@ -19,6 +21,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: A Hen in a Tub (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -60,3 +63,4 @@ Picture: Two children rub Peg gently with the rag while she stands on the grass.
 Peg is not wet.
 
 Picture: Peg, dry and fluffed up, stands in the sun on the grass.
+<!-- reading-text:end -->

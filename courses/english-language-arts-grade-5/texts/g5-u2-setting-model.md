@@ -13,12 +13,15 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # How Description Builds a Setting
+<!-- reading-text:end -->
 
 ## Source sketch, The Last Light in the Workshop
 
 The spool cast a shadow long enough to reach the door. A stripe of gold lay across the empty workbench. From the yard the gate gave two loose clacks. Inside, the clock ticked loudly enough to count between breaths. Lena held the little wooden boat straight under the stripe. She could still see the seam where its sides met.
 
+<!-- reading-text:start -->
 ## Explanation
 
 In “The Last Light in the Workshop,” Lena has only a few minutes to see her work clearly. The writer builds that setting through two kinds of concrete description. The sights show where the light still reaches. The sounds make the passing time easier to notice.
@@ -32,6 +35,7 @@ The spool casts “a shadow long enough to reach the door.” That long shape ma
 The gate gives “two loose clacks.” The sounds outside come in a short burst. Inside, the clock “ticked loudly enough to count between breaths.” Each tick calls attention to one small bit of time. The clock is especially noticeable after the gate goes quiet.
 
 Each category supports the other. The stripe shows the small space where Lena can still see. The clock makes the few moments she has there feel short. The description keeps its focus on what Lena needs before the light goes.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

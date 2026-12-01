@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # The Sugar Maple (Tree Texts, part b)
+<!-- reading-text:end -->
 
 - text_id: gk-u3-05-b (part of gk-u3-05, Tree Texts: Oak and Sugar Maple)
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: days 103 (whole), 104, 105, 111, 112, 113, 114, 115 and 116
 - what it must carry: the topic named at the start (a sugar maple); what the maple needs (water through roots, light and air for leaves, soil to stand in) so a need and a dependent can be linked; its seeds, with wings, which squirrels eat ("A maple has seeds. Squirrels eat its seeds."); songbirds nest in its branches (shelter); leaves that turn yellow, orange or red in fall; sap that people boil into syrup; the words maple, leaf, seed, shelter and the parts a collage can label (trunk, branch, leaf, seed, root)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -53,6 +56,7 @@ A maple needs water, light and soil. Squirrels need its seeds. Birds need its sh
 Picture: A bucket hangs from a maple trunk in the snow. A girl and her aunt pour sap into a big pot over a fire, steam rising.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - USDA Forest Service, Fire Effects Information System, sugar maple (paired papery-winged seeds; squirrels eat the seeds; songbirds nest in sugar maples; sap is the main source of maple syrup; fall leaves yellow, orange or deep red). https://research.fs.usda.gov/feis/species-reviews/acesac checked: 2026-11-19
