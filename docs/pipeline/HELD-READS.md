@@ -37,10 +37,8 @@ Reports go in docs/reviews/<course>/.
 - **Math grade 2 u1, recheck 4:** X11a, X11b, G2, G3, G4, G5, and X17 (recoded 2026-12-01). Solve X11a and X11b as one set, and G2 to G5 as another.
 - **Science grade 4 u1, recheck 11:** always all five: A1, A2, A2b, A3, A4. Link d014 to all five and d015 to A3 and
   A4. No open points.
-- **Social studies grade 4 u1, recheck 9 (all `s01-`):** P11-E, P2-E, P4-E, X11, X2, X3, X3b, X4. Solve each day's items
-  as a set. Link exit-02 and d002, exit-03 and d003, exit-04 and d004, and exit-11 and d011, each to its own day's items.
-- **Math grade 1 u1, recheck 7:** one set of 13: D2a, D2q-total, D2q-kites, D2q-puffs, D2q-spirals, D2q-more, D2q-fewer,
-  D2r-total, D2r-kites, D2r-puffs, D2r-spirals, D2r-more, D2r-fewer. Link cloud-check.md to all of them.
+- **Social studies grade 4 u1, recheck 9 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
+- **Math grade 1 u1, recheck 7 — passed 2026-12-01 (Gemini review, `keyread.py accept`; DESK-ANSWERS 2026-12-01).**
 - **Kindergarten math u2, recheck 4 (all `s02-`):** M1a to M1d for days 34 to 39 (24 items); M2a-34 to M2a-39; M2p-1,
   -3, -5 and -7; M3-1 to M3-11; P35; F1a, F1b, F1c, P41a, P41b; F2um, F2uleft, F2uright, F2umore, F2ufewer, F2em, F2eleft,
   F2eright, F2esame; F2reason-40, -41 and -42; F4a, F4-square, F4-triangle, F4-circle, F4order; Gm23, Ge23, O20, O31, O37;

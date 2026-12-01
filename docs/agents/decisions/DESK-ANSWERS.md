@@ -2441,13 +2441,17 @@ GREEN-PLAN.md, TOKEN-PLAN.md, HELD-READS.md, HANDOFF.md and later.csv L177.
 
 Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want to discuss that at a larger scale." Edited in place: OUTREACH-PLAN.md, Part 6, section C.
 
-## 2026-12-01: A Gemini key review accepted, and X17 made (owner, in chat)
+## 2026-12-01: Gemini key reviews count, and X17 made (owner, in chat)
 
-- **Social studies grade 4 u1, the eight recheck 9 items:** Gemini (Antigravity IDE) read them as a plain read-only
-  review, not through keyread.py, and found all eight keys right and no faults
-  (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The lead said it can't count as a key read:
-  no answer lock, and the reader opened course folders and build/, which holds key pages. The owner: "it said that all 8
-  items were answered blind from the student-facing page. thats good enough for me." keyread.py refuses a hand
-  `record` over a unit with a blind read, so reads.csv is unchanged and status stays fail; nobody edits it by hand.
-  The Hualapai point can't be settled either, because `settle` takes only an incomplete read.
+- **Gemini reads count (owner):** the owner reviewed how Gemini (Antigravity IDE) read keys, as a plain review that
+  answers every item from the student pages before opening any key, and said "its not a hand written pass though, it
+  was legitimate." The lead had said it lacks keyread.py's answer lock. New command `keyread.py accept` records such a
+  read: it writes item marks at each item's present task, key and pages, as `close` does, under a run named
+  owner-accept-..., so a later change still sends the item back to a reader. Nobody edits reads.csv by hand.
+  - Social studies grade 4 u1, the eight recheck 9 items: pass
+    (docs/reviews/social-studies-grade-4/key-review-gemini-u01-2026-12-01.md). The Hualapai point is not carried: the
+    owner answered it on 2026-11-30 ("Use public info only") and its sensitivity read is on record.
+  - Math grade 1 u1, the 13 D2 items: pass (docs/reviews/math-grade-1/key-review-gemini-u01-2026-12-01.md). The rule 4
+    point is not carried: the owner chose the small-set rule on 2026-11-30, and the lead applied it to the 19
+    number-only reuses in that report (all meet it; exit 14's numbers are the weakest case).
 - **X17:** made as decided 2026-11-30 (HELD-READS.md).

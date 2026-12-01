@@ -16,6 +16,13 @@ A report file is not a pass. A unit counts as read only when this script says so
                                                              the lead only: close one --open point that another job
                                                              or decision has settled; the report says how
     python -X utf8 scripts/keyread.py status [<course>]          every unit's state and why
+    python -X utf8 scripts/keyread.py accept <course> <unit> --ids a,b --report <docs/reviews/...md> --reader "who"
+                                             [--pages p1,p2:id1+id2] [--open "..."]
+                                                             the owner only: count a blind read done outside this
+                                                             tool (owner's call, DESK-ANSWERS 2026-12-01). Marks each
+                                                             item at its present task, key and pages, as close does,
+                                                             under a run named owner-accept-...; the report says how
+                                                             the read was kept blind
     python -X utf8 scripts/keyread.py --self-test
 
 pack writes _scratch/keyread/<run>/packet.md (item id, day, stem and the pictures, cards and texts the items print on)
@@ -580,6 +587,46 @@ def close(run, report, bad=(), still='', exposed=(), unsolved=()):
     return result
 
 
+def accept(course, unit, ids, report, reader, extra=(), still=''):
+    """The owner's override (2026-12-01): a blind read done outside pack/reveal/close counts. Marks are written as
+    close writes them, so a later change to an item, key or page still sends it back to a reader."""
+    unit, report = unit_name(unit), report.replace('\\', '/')
+    if not (ROOT / report).is_file() or not report.startswith('docs/reviews/'):
+        sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
+    if not reader.strip():
+        sys.exit('keyread: name the reader')
+    every = unit_items(course, unit)
+    now = {r['item_id']: r for r in every if r['item_id'] in set(ids)}
+    unknown = set(ids) - set(now)
+    if not ids or unknown:
+        sys.exit('keyread: not check items of this unit: ' + ', '.join(sorted(unknown) or ['(none given)']))
+    on = {p: set(v) & set(now) for p, v in student_pages(course, unit, list(now.values()))[0].items()}
+    for x in extra:                                    # page, or page:id1+id2 for the items that used it
+        p, _, used = x.replace('\\', '/').partition(':')
+        used = set(used.split('+')) if used else set(now)
+        if not (ROOT / p).is_file() or used - set(now):
+            sys.exit('keyread: no page at %s, or it names items not accepted here' % p)
+        on.setdefault(p, set()).update(used)
+    today = datetime.date.today().isoformat()
+    run = 'owner-accept-%s-u%s-%s' % (course, unit, today)
+    path = plans(course) / 'item-reads.csv'
+    with safe_write.lock(path):
+        old = {r['item_id']: r for r in read_csv(path)}
+        for i, r in now.items():
+            old[i] = dict(item_id=i, task=task_hash(course, r), key=key_hash(r), run=run, date=today,
+                          pages='; '.join('%s=%s' % (p, page_hash(ROOT / p, r, every))
+                                          for p in sorted(on) if i in on[p]))
+        safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
+    left = unread(course, unit)
+    result = 'pass' if not left and not still.strip() else 'incomplete'
+    append(ROOT / 'data' / 'plans' / 'reads.csv', COLS, [dict(
+        course=course, unit=unit, kind='key', date=today, result=result, cold='yes', report=report, run=run,
+        open=still.strip())])
+    print('%s unit %s: %s (%d items accepted from %s; %d of the unit not read as they now stand)' % (
+        course, unit, result, len(now), reader.strip(), len(left)))
+    return result
+
+
 # ---------------------------------------------------------------- the status everything else asks for
 
 def records():
@@ -991,6 +1038,14 @@ def main():
     p.add_argument('unit')
     p.add_argument('--point', required=True)
     p.add_argument('--report', required=True)
+    p = sub.add_parser('accept')
+    p.add_argument('course')
+    p.add_argument('unit')
+    p.add_argument('--ids', required=True)
+    p.add_argument('--report', required=True)
+    p.add_argument('--reader', required=True)
+    p.add_argument('--pages', default='')
+    p.add_argument('--open', default='')
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
     a = ap.parse_args()
@@ -1005,6 +1060,8 @@ def main():
         close(a.run, a.report, ids(a.bad), a.open, ids(a.exposed), ids(a.unsolved))
     elif a.cmd == 'record':
         record(a)
+    elif a.cmd == 'accept':
+        accept(a.course, a.unit, ids(a.ids), a.report, a.reader, ids(a.pages), a.open)
     elif a.cmd == 'settle':
         settle(a.course, a.unit, a.point, a.report)
     else:
