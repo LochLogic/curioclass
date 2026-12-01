@@ -25,6 +25,6 @@ Criterion 1: ____________
 
 Criterion 2: ____________
 
-Limits: ____ magnets, ____ minutes, ____ tokens
+Limits: materials ____________, ____ minutes, ____ tokens
 
 Users now must separate the cars with one hand. Change one criterion and say why.
