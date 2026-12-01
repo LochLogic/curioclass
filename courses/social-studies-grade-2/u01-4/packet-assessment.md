@@ -17,7 +17,7 @@ Read each item once, neutrally. One copy of each card for each table of about si
 
 ## Card 2: Map X and Map Y
 
-**Picture:** Two world cards made from public domain coastlines. Map X shows one projection and Map Y the other, centered differently, and they differ by pattern, not color. Neither card is named.
+**Picture:** Two world cards made from public domain coastlines, side by side, each pointable, with Greenland and Africa labeled on both; they differ by pattern, not color, and neither projection is named. Map X: Greenland looks about as big as Africa. Map Y: Greenland takes up much less space than Africa, and Africa looks long and narrow.
 
 ## Card 3: the Vermont map
 
