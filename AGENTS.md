@@ -27,8 +27,8 @@ How work runs now:
    own work and its agents' work to a unit or lead branch, staging only its own paths, and only while nobody holds the turn
    (`turn.py status` says "Turn: free").
 3. **The older turn queue** (`scripts/turn.py`, data/pipeline/jobs.csv) is a record kept for the pilot it belongs
-   to. A job taken through it runs `turn.py start <name> --job <id>` and `turn.py end <name>`, which do its git and
-   run the same gate; `end <name> --fail "why"` hands a job it cannot finish back to a person.
+   to. Its writing commands (start, end, add-unit, expand, release) are retired, since they pushed to main (L179);
+   `status`, `next` and `brief` still read it.
 
 **One agent per unit, merged by pull request (Cory, 2026-12-01).** A unit is owned by one agent at a time: its folders
 courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, and its rows in data/plans/<course>/.
@@ -41,8 +41,11 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   and deletes the branch, which frees the unit. Two units of one course share the course's CSVs, so their pull
   requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
   later pull request.
-- **Scripts that still push to main:** `scripts/codex_lane.py`, `scripts/section_run.py` and `scripts/turn.py end`
-  push straight to main. None of them restarts until it pushes to its unit branch instead (later.csv L179).
+- **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` pushes to `lane/<subject>` and `scripts/section_run.py`
+  to `lane/sections-<subject>`, each after merging origin/main in; `codex_lane.py lead-commit` pushes to
+  `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
+  waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
+  its gate check is green.
 
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate

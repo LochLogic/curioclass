@@ -38,7 +38,7 @@ Keep this copy with the teacher. Accept any equation that stands for the same un
   Examples: Marks after seat 16, labels 16 and 20, and writes 16 + 20 = 36. / Labels 16 and 19 as all 36.
   Error I. 16 and 19, totaling 35. Loses one of the original seats.
 
-- **s02-S10.** 24, the one gap, marked once on the strips. An equation is not required; accept 33 + □ = 57 or 57 − 33 = □.
+- **s02-S10.** 24 in the One gap box. A mark on the strips or an equation is welcome, not required; accept 33 + □ = 57 or 57 − 33 = □.
   Error D. 90. Adds both owners’ counts.
 
 - **s02-S11.** 42 + 19 = □; 61 cards.

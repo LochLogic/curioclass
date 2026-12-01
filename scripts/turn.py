@@ -1,5 +1,8 @@
 r"""Take turns in one repository: one worker at a time, any model, any machine.
 
+Retired for writes on 2026-12-01 (later.csv L179): start, end, add-unit, expand and release pushed to main, which the
+one-agent-per-unit rule forbids (AGENTS.md "Who commits"). status, next and brief still read the queue.
+
 The turn and the job queue live in git (data/pipeline/turn.json, data/pipeline/jobs.csv), so a worker on another
 machine sees the same lock after a pull. Workers never commit or push themselves: `start` and `end` do it.
 `end` runs the gates and refuses to hand back the turn while the job added a failure that was not there at `start`.
@@ -342,4 +345,9 @@ if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
         print(__doc__)
         sys.exit(0)
+    if sys.argv[1] not in ('status', 'next', 'brief'):
+        # 2026-12-01 (later.csv L179): these commit and push to main, which the one-agent-per-unit rule forbids
+        # (AGENTS.md "Who commits"). The queue stays readable; a job is now claimed with a unit/<course>-uNN branch.
+        sys.exit('turn.py %s is retired: it pushes to main. Claim a unit/<course>-uNN branch instead (AGENTS.md, '
+                 '"Who commits").' % sys.argv[1])
     CMDS[sys.argv[1]](sys.argv[2:])
