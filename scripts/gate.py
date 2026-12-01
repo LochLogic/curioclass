@@ -51,7 +51,7 @@ ORPHAN = re.compile(r'\bFAIL orphans: ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes', 'stamp')
+             'plan_facts', 'homes', 'stamp', 'page_length')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -87,7 +87,8 @@ def shared():
     return [('frame', ['scripts/frame.py', 'check']), ('index-reports', ['scripts/index.py', '--reports']),
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
             ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
-            ('plan-links', ['scripts/plan_facts.py', 'links'])]   # homes.py check runs inside index-reports (the layout report)
+            ('plan-links', ['scripts/plan_facts.py', 'links']),
+            ('page-length', ['scripts/page_length.py'])]   # report only: pictures that may print long, never FAIL   # homes.py check runs inside index-reports (the layout report)
 
 
 def selftests():
