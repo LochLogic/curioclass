@@ -19,13 +19,13 @@ Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1
 
 Prompt: Task, purpose and audience, 17: scored from your retained work. Write nothing here.
 
-Answer: orders/develops an informative explanation for the unfamiliar reader. Other grounded responses work.
+Answer: Orients a reader new to the notebook by identifying a source, person, or event in context where needed. Record topic, grouping, factual accuracy and conclusion in their own components.
 
-Look for: orders/develops an informative explanation for the unfamiliar reader | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: Assess unfamiliar-reader context in the shared paragraph | feedback 17, revise 18, score 19
 
-Samples: Subject and sources are named before their connection is explained. | Unintroduced scraps leave the reader guessing.
+Samples: Ben keeps a notebook of poems, and Mina is a reader who responds to one. | As you know, she liked that part.
 
-Wrong: Unintroduced scraps leave the reader guessing. (N).
+Wrong: As you know, she liked that part. (AE).
 
 ## s01-A17-evidence
 
@@ -33,13 +33,13 @@ Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1
 
 Prompt: Literary evidence, paragraph: scored from your paragraph. Write nothing here.
 
-Answer: Accurate details from both N9/N13 support inspiration.
+Answer: Each entry contributes a detail that the writer connects to what inspires Ben. Accept defensible explanations that show the influence, using the child's own details.
 
-Look for: same D17a sitting/feedback/revision schedule | accurate source references
+Look for: Use the retained paragraph, no separate task | Judge how the child's selected detail from each entry explains Ben's inspiration. Record source accuracy under A17-develop only. If the saved response omits the detail or claim needed for this judgment, leave it pending. | feedback 17, revise 18, score 19
 
-Samples: In The Tray, Mina helps gather spilled seeds. In A Whole Afternoon, her response to the seed line prompts Ben to notice ordinary details. | His teacher ordered a prize-winning poem.
+Samples: Ben writes about spilled seeds after seeing them scatter. Mina's response to his line leads him to notice the sounds and textures around him. | There were spilled seeds and Mina spoke. That proves cold weather inspires Ben.
 
-Wrong: His teacher ordered a prize-winning poem. (O).
+Wrong: There were spilled seeds and Mina spoke. That proves cold weather inspires Ben. (A).
 
 ## s01-A27-topic
 

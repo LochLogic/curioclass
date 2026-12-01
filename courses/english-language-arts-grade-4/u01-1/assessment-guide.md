@@ -13,8 +13,8 @@ Missing observations stay blank. Record actual dates, words and access support.
 First attempts receive written feedback. Score only the retained eligible later revision.
 
 Day 9: ten minutes directions, thirty-five written responses, fifteen written feedback.
-Within the response: action four, inference four, theme five, summary five, forms twelve, evidence five.
-Use only N9/P9/S9, first distributed today. Later independent revision is day 10; judgment day 11.
+Within the response: action four, inference four, theme five, summary five and evidence five with N9 only. Forms follow for twelve minutes.
+Give N9 alone. Collect or lock A09a-action, A09a-infer, A09b-theme, A09b-summary and A09d before handing out P9 and S9 for A09c. Later independent revision is day 10; judgment day 11.
 
 Day 13: launch five, writing ten, discussion thirty, feedback fifteen.
 Writing: stated request two, confidence inference two, connected description six.
@@ -35,7 +35,9 @@ Day 30: poem revision thirty-five, process explanation five. Earlier feedback is
 Day 34: The Last Token twenty, presentation revision twenty, process explanation five, feedback fifteen.
 Use the text's fixed live reading/staging. Two paper figures replace recording; acting is optional.
 Keep teacher performance directions separate from student reading copies.
-Day 35: Dust of Snow and The Lunch Table share twenty-five written-response minutes.
+Give only the two prose leaves first. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions. Judge the connection between the chosen feature and what it does for the story. Carry forward the accuracy judgment from A34b-form and record an inaccurate feature there only. If the saved response omits the detail or claim needed for this judgment, leave it pending.
+
+Day 35: Dust of Snow and The Lunch Table share twenty-five written-response minutes. Use the retained N9, The Last Token and Dust of Snow judgments and actual support notes for range. Leave a missing genre or support record pending.
 Use the whole poem and all three story paragraphs, preserving punctuation and line breaks.
 Day 36: Two Ways to Find a Poem, fifteen minutes. Judge eligible retained essay records separately.
 Days 34 to 36 reading receives written feedback on collection, independent revision 37, judgment 38.

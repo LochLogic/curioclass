@@ -113,14 +113,14 @@ Wrong: My first answer is best; nothing else matters. (M).
 
 ## s01-A09-RF-purpose
 
-Text: g4-u1-01 g4-u1-08; retained successive prose/verse readings; taught N9/P9 only after day 9 collection
+Text: g4-u1-08 g4-u1-07 g4-u1-03; The Missing Line first-person paragraph 1 and verse stanza 1; eligible earlier dated taught prose or verse observations, e.g. Williams profile paragraph 1 and XXII.
 
-Prompt: Reading 9, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 9, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
+Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
 
-Samples: I read to understand the change. Mina helps before he joins cleanup. | He runs away from the spill.
+Samples: The Missing Line prose: I read to find what Ben wants. He hopes Mina will pass without seeing his unfinished poem. Verse: I read to find what is missing. His ending still needs words. Earlier Williams profile: I read to learn about his work. He wrote and cared for patients. Earlier XXII: I read to picture the scene. A wet red wheelbarrow is beside white chickens. | Ben has finished his poem already.
 
-Wrong: He runs away from the spill. (O).
+Wrong: Ben has finished his poem already. (O).

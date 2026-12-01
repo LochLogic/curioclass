@@ -13,7 +13,7 @@ Name: ____________________    Date: ____________________
 
 Claims:
 Rossetti's later book contained poems for children.
-Rossetti was an adult when Sing-Song came out.
+Rossetti probably wanted children to read her poems.
 
 Label each supplied claim as stated or inferred.
 

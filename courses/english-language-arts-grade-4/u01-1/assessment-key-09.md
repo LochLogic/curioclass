@@ -33,11 +33,11 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete bio
 
 Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
+Answer: The retained final spelling matches the entry that the student consulted. Accept a correct initial spelling confirmed by checking and a spelling changed to match. A blank or none leaves evidence pending; use a later real dated check when available.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
-Samples: inspiration | I checked but kept inspirashun.
+Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
 
 Wrong: I checked but kept inspirashun. (AL).
 

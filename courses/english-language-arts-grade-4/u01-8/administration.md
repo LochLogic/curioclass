@@ -9,14 +9,13 @@ credit: ours
 
 Teacher only. Read before class. Keep directions separate from student readings.
 
-Day 34: print only the Text portion of g4-u1-lt, in four separate leaves.
+Day 34: print only the Text portion of g4-u1-lt, in four separate leaves. Give only the two prose leaves first. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions.
 Read first-person prose exactly, stressing last token and pausing before stepped out.
 Stage with willing readers or teacher-operated paper figures.
 Follow direction 1. Slide the token before the question ends, contrary to direction 2.
 Follow all other directions. No child must perform.
-Reading, staging and four prompt groups fit twenty minutes: four, six, four, six.
-Action/inference rows share four minutes; oral/staging rows share six.
-The evidence component adds no minutes.
+Reading, staging and four prompt groups fit twenty minutes: four, four, six, six.
+Action/inference share four minutes, narration takes four, form/evidence share six and oral/staging share six. Save form and evidence before performing.
 
 Day 35: release only Dust of Snow and The Lunch Table.
 Theme/summary share seven minutes; encounter description gets six.

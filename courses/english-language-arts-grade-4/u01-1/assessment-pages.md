@@ -30,13 +30,15 @@ Summarize the important events in The Tray.
 
 __________________________________________________
 
+Explain how your chosen detail supports your inference about The Tray.
+
+__________________________________________________
+
+Your teacher saves the answers above before giving you P9 and S9.
+
 Compare N9, P9, and S9 using their structural features.
 
 __________________________________________________
-
-__________________________________________________
-
-Explain how your chosen detail supports your inference about The Tray.
 
 __________________________________________________
 
@@ -53,16 +55,21 @@ Explain what Ben's request suggests about his confidence, using both entries.
 __________________________________________________
 
 Describe Ben, his classroom, and a turning event using several details.
+Show how one detail supports your description.
 
 __________________________________________________
 
 __________________________________________________
 
-Use your revised role notes for the discussion.
+Use your revised role notes for the discussion. Your teacher gives the prompt aloud.
 
 ## Day 17
 
-Explain what inspires Ben's writing for someone unfamiliar with his notebook.
-Write one paragraph using details from both entries.
+Backup sheet. Use it only in place of today's student page.
+
+Explain what inspires Ben's writing for a reader new to his notebook.
+Write one paragraph. Name the topic. Group related ideas. Use details from both entries. Give the reader any background they need.
+Show how the details explain what inspires Ben.
+Use words or phrases to link ideas. Choose exact words. End with a sentence about the topic.
 
 Use separate lined paper. Keep your first version and later revision together.

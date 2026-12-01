@@ -50,7 +50,7 @@ s01-A09d,Everyone feels that way.,,,A,Assign only for this demonstrated fault; m
 s01-A13a-stated,He asks to go home.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13a-infer,He becomes famous because all poets do.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13b,He is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13b-evidence,Ben wins a medal.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13b-evidence,Ben crosses out the word nothing. This shows his classroom is upstairs.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-role,Leaves the assigned invitation undone.,,,AK,Assign only for this demonstrated fault; missing work needs evidence.
@@ -65,9 +65,9 @@ s01-A38b-question,Poses no specific question.,,,AH,Assign only for this demonstr
 s01-A38b-answer,Gives no response to a specific question.,,,AI,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-link,I like basketball.,,,L,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38b-review,My first answer is best; nothing else matters.,,,M,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A09-RF-purpose,He runs away from the spill.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A09-RF-phrasing,Observer: ignores question and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A09-RF-confirm,Substitutes planted for scattered without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A09-RF-purpose,Ben has finished his poem already.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A09-RF-phrasing,Reads word by word so the sentence or phrase loses its meaning.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A09-RF-confirm,Keeps behind for beside without checking the letters or context.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-purpose,Ben leaves without writing.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-confirm,Says a quiet shuffle for a quick shuffle without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
@@ -89,8 +89,8 @@ s01-A17-develop,Ben wins a poetry prize.,,,O,Assign only for this demonstrated f
 s01-A17-links,"Mina dislikes the line, so Ben volunteers.",,,P,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-precise,Things do things.,,,Q,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-close,Trucks are best.,,,R,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A17-audience,Unintroduced scraps leave the reader guessing.,,,N,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A17-evidence,His teacher ordered a prize-winning poem.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A17-audience,"As you know, she liked that part.",,,AE,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A17-evidence,There were spilled seeds and Mina spoke. That proves cold weather inspires Ben.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-topic,Seeds. Mountains.,,,AE,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-groups,Life facts and poem details are scattered without grouping.,,,N,The essay needs related details grouped by aspect.
 s01-A27-develop,A patient ordered Williams to write the poem.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
@@ -138,7 +138,7 @@ s01-A34b-form,Narrow print alone makes a poem.,,,E,Assign only for this demonstr
 s01-A34b-narrate,Dara must be the real author because it says I.,,,F,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-oral,The reader stresses the stolen prize in the prose.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-stage,Sliding early follows the direction to wait.,,,G,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A34b-evidence,The scene says Ivo takes the token by force.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A34b-evidence,The scene has directions. They tell us what happens in a different story.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-theme,Nature.,,,B,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-summary,I enjoy snowball fights.,,,C,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-depth,The speaker is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
@@ -149,9 +149,9 @@ s01-A35-many,Hands glow like lamps.,,,Z,Assign only for this demonstrated fault;
 s01-A35-safe,He apologizes to the cups.,,,Z,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-opposite,Crowded means the same as empty.,,,AA,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A35-degree,Cool and cold have identical degrees.,,,AJ,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A35-range,The crow is Ben in the classroom.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A35-range,"Only the poem has been read, so the folder proves all three forms.",,,A,An unsupported inference about range; the missing genres remain pending.
 s01-A36a-fact,The room opens all night.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36a-infer,Visitors may borrow cards overnight.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36a-infer,The missing number means visitors may borrow cards overnight.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36a-sentence,The list records each poet's age.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38a-report,Unordered snippets have no main idea.,,,AC,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A38a-pace,Observer: rushing makes words impossible to follow.,,,AM,Assign only for this demonstrated fault; missing work needs evidence.
@@ -192,7 +192,7 @@ s01-P6-7,Delighted is opposite.,,,AA,Use only for the demonstrated fault; accept
 s01-P6-8,Only recopy the same opinion neatly.,,,S,Use only for the demonstrated fault; accept other grounded answers.
 s01-P6-9,Read daydream as dad ram.,,,H,Use only for the demonstrated fault; accept other grounded answers.
 s01-P6-10,Log an untaught reserved companion as familiar practice.,,,x,Use only for the demonstrated fault; accept other grounded answers.
-s01-X22-1,All three are unrelated facts.,,,N,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
+s01-X22-1,Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.,,,N,The groups mix life and poem details without a shared reason. Check the opening separately as part of the same plan.
 s01-X28,Things happen.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X28,Spaces alone make it a poem.,,,E,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X29,Things do stuff.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
@@ -431,8 +431,8 @@ s01-X23,He changed it.,,,AE,This response misses the named component. Return wit
 s01-X23,Visitors paid for tickets to enter.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X24,Ben describes an outdoor storm.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X24,"Umbrella, bakery, rain, floor.",,,N,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
-s01-X24,"Ben calls it ""a small indoor rain.",,,W,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
-s01-X24,"Ben writes ""Someone shook a wet umbrella beside the bakery door.""",,,AG,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
+s01-X24,"Ben calls it ""a heavy indoor rain.""",,,O,The inserted word changes the source wording.
+s01-X24,"Ben writes ""Someone shook a wet umbrella beside the bakery door.""",,,N,Partial evidence: the event and exact quoted words are accurate. The explanation is missing. Do not score the introductory comma here.
 s01-X25,"Because a builder made the door, the poem repeats.",,,P,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,The things help readers hear things.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,A visitor unlocks the door with a key.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.

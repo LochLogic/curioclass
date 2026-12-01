@@ -17,15 +17,15 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-tw; paragraphs 1 and 2
 
-Prompt: Make and support an inference about different readers reaching one card.
+Prompt: What problem might visitors have if the list left out one pocket number? Explain.
 
-Answer: A subject-seeker and feature-seeker can reach one poem because both list labels lead to the same numbered pocket.
+Answer: Visitors could identify the title through a label but might not know which pocket to check. They could have to search more pockets or ask for help. Accept another reasonable consequence that uses how the list and numbered pockets work. Do not require a quotation or paragraph number.
 
-Look for: supported two-label inference | same ten-minute pair | feedback 36, revise 37, score 38
+Look for: Infer a plausible effect of the missing pocket number and explain it from the text | six minutes within the ten-minute fact/inference pair | feedback 36, revise 37, score 38
 
-Samples: A rain reader and a sound reader can reach one card through its two labels. | Visitors may borrow cards overnight.
+Samples: They could find the title but might have to look through several pockets because its number is missing. | The missing number means visitors may borrow cards overnight.
 
-Wrong: Visitors may borrow cards overnight. (A).
+Wrong: The missing number means visitors may borrow cards overnight. (A).
 
 ## s01-A36a-sentence
 

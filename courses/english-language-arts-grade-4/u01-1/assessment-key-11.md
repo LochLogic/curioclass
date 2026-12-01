@@ -19,11 +19,11 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Accurate spelling, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
-Answer: corrects whole word after checking. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
+Answer: The retained final spelling matches the entry that the student consulted. Accept a correct initial spelling confirmed by checking and a spelling changed to match. A blank or none leaves evidence pending; use a later real dated check when available.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
+Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
-Samples: inspiration | I checked but kept inspirashun.
+Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
 
 Wrong: I checked but kept inspirashun. (AL).
 
@@ -77,7 +77,7 @@ Prompt: Explain one explicit action in The Last Token, using the prose.
 
 Answer: Dara slides the token and steps out of line; another explicit action from either prose version works.
 
-Look for: actual action from either prose version; no location required | four-minute action/inference pair | feedback 34, revise 37, score 38
+Look for: actual action from either prose version; no location required | four-minute action/inference pair | feedback 34, revise 37, score 38 | save with both prose versions only, before other versions or performance
 
 Samples: Dara slides her token to the child and steps out of line. | She pushes the child.
 
@@ -91,7 +91,7 @@ Prompt: Infer a feeling in The Last Token, using another prose detail.
 
 Answer: Reluctance/conflict fits gripping her last token and wanting another turn; other grounded feelings work.
 
-Look for: plausible feeling and actual distinct detail | same four-minute pair
+Look for: plausible feeling and actual distinct detail | same four-minute pair | save with both prose versions only, before other versions or performance
 
 Samples: She seems conflicted: she wants another turn and grips the token. | She is angry because Ivo insults her.
 
@@ -105,7 +105,7 @@ Prompt: Explain how the prose, verse, and scene differ through their structural 
 
 Answer: One accurate structural feature from each form. Examples: prose paragraphs narrate; verse uses lines, a recurring beat or light/white rhyme; the scene gives cast, stall setting, dialogue or directions. Locations, rhythm and meter are not required.
 
-Look for: one accurate feature from each form; no locations, rhythm or meter required | six minutes | feedback 34, revise 37, score 38
+Look for: one accurate feature from each form; no locations, rhythm or meter required | six minutes | feedback 34, revise 37, score 38 | begin after the prose answers are saved
 
 Samples: Prose narrates in paragraphs; verse rhymes light/white; scene labels cast and directed actions. | Narrow print alone makes a poem.
 
@@ -117,9 +117,9 @@ Text: g4-u1-lt; both prose paragraphs
 
 Prompt: Compare what these narrators reveal, using a detail from each prose version.
 
-Answer: First-person I reveals Dara's wish; third person names her and adds Ivo's smile, omitting that wish. Both show giving/leaving.
+Answer: The version told by Dara gives her wish for another turn. The version about Dara adds Ivo's smile and leaves out that wish. Accept any accurate comparison of access using a detail from each telling. Pronoun labels are optional.
 
-Look for: pronouns and access in these actual tellings | four minutes; no universal claim about third person
+Look for: compare information available in the two actual tellings | name or clearly identify each telling | pronoun labels optional | four minutes with only both prose leaves before release of the other versions
 
 Samples: I reveals wanting another turn. Third person adds Ivo smiling, without the private wish. | Dara must be the real author because it says I.
 
@@ -133,7 +133,7 @@ Prompt: Connect the oral reading to a description in the prose.
 
 Answer: Stress on last token reflects scarcity; the pause before stepped out can emphasize the choice. Other accurate faithful links work.
 
-Look for: heard voice linked to description | part of six-minute performance pair
+Look for: heard voice linked to description | part of six-minute performance pair | begin after the prose answers are saved
 
 Samples: Stressing last token highlights that she has no other token. | The reader stresses the stolen prize in the prose.
 
@@ -147,7 +147,7 @@ Prompt: Explain how the staging relates to a printed direction.
 
 Answer: Standing/gripping follows direction 1. Sliding before the question ends violates direction 2's waiting.
 
-Look for: actual action/direction link | fixed staging; no required acting | feedback 34, revise 37, score 38
+Look for: actual action/direction link | fixed staging; no required acting | feedback 34, revise 37, score 38 | begin after the prose answers are saved
 
 Samples: Standing with token matches direction 1. Early sliding conflicts with direction 2. | Sliding early follows the direction to wait.
 

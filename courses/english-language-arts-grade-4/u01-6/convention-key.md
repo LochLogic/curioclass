@@ -61,6 +61,6 @@ Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-spelling
 
-The final word matches every letter in the consulted entry. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
+The final word matches every letter in the consulted entry, whether the starting spelling was confirmed or changed. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
 Accept equivalent complete sentences and paired quotation styles.

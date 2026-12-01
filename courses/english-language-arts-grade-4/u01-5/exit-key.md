@@ -15,7 +15,7 @@ Source: g4-u1-07, Rossetti paragraph 1 sentence 3; paragraph 2 sentences 2 and 4
 
 Shape: Classify two supplied claims using the reserved Rossetti sentences.
 
-First claim: stated. Second claim: inferred. She wrote poems while young, and Sing-Song was a later book. These details support the inference. Full credit needs only the two labels.
+First claim: stated. Second claim: inferred. The later book contains poems for children, suggesting she wanted children to read her poems. Full credit needs only the two labels.
 
 - A: First: inferred. Second: stated.
 - O: Her later book was about a prize.
@@ -54,10 +54,10 @@ Life/background: born in San Francisco in 1874; poetry interest in high school. 
 
 ## s01-X22-1
 
-Source: g4-u1-07, Hughes paragraph 4 sentences 1 to 3.
+Source: reading-022.md; g4-u1-07, mixed notes from Hughes paragraphs 1 and 3.
 
-Shape: Analyze the roles of three sentences in one paragraph.
+Shape: Write one topic sentence and organize the new details in two groups.
 
-First introduces the changing stanza pattern. Second supplies a specific contrast. Third interprets its effect.
+The opening names Hughes and the focus, such as details from his life and from his poem. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible.
 
-- N: All three are unrelated facts.
+- N: Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.
