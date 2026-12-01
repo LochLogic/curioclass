@@ -20,7 +20,7 @@ Each day is 30 minutes. Days 15 to 17 open with a repair or a warm-up, then teac
 - **A forecast says what may happen later.** It is made from records of past patterns and the latest observations, such as a radar picture. It can be wrong in either direction, so the school plans before and still follows its plan when thunder is heard.
 - **The page says possible.** A forecast describes what could happen. A warning does not cause a storm.
 - **Ask a question the page can answer.** When, where, what could happen, what do we do. A question the page cannot answer (what was the weather last week) is kept as "asked, not on this page" and is never an error.
-- **Records show how many days, not damage.** The squares are days when thunder was reported at an airport station in an interval. They say Denver has more such days than Seattle in summer. They do not say a storm will come on any day.
+- **Records show how many days, not damage.** The squares are days when thunder was reported at an airport station in an interval. They say Denver had more such days than Seattle in the summer of 2023. They do not say a storm will come on any day.
 - **Plan before; go in when thunder is heard.** When thunder is heard the school moves into the substantial school building and follows the school's plan for how long to stay. A tree is not shelter.
 - **Real pages, invented story.** The weather pages are real, from northeastern Colorado. The recess stories are invented and said aloud to be. Calm pictures only; no disaster accounts. No child is asked about a home or about coats.
 
