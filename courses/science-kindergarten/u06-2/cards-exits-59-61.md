@@ -12,7 +12,7 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 ## Day 59: two corners, before and after
 
 **Picture.** Two corners, each drawn before and after. Corner 1 (a bike rack): five wrappers before, two after; a reminder sign was added. Corner 2 (a fence): seven wrappers before, four after; no sign was added. A caption read aloud for each. The teacher checks these numbers against the class tallies and changes the card if they match.
-**Spoken 59a:** "Invented for practice. Touch the corner that had fewer wrappers after the action." Touch the first or the second corner picture.
+**Spoken 59a:** "Invented for practice. Touch the corner with fewer wrappers left at the end." Touch the first or the second corner picture.
 **Spoken 59b:** "Pip says: only the reminder made litter go down. Change what Pip says, using both corners."
 
 ## Day 61 (section exit, response, not scored): a spilling bin

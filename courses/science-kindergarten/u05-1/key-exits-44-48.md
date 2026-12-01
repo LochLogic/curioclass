@@ -22,7 +22,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-44
 
 ## Day 46: rooftop water and a rock card
 
-- Spoken 46a: the sunny tub; the sun warms water too. "Water never gets warm in the sun" is error B. The shaded tub is shown with help, no letter.
+- Spoken 46a: the sunny tub; the sun warms water too. "Water never gets warm in the sun" is error B. The shaded tub is not yet seen, no letter.
 - Spoken 46b: sunny early and shaded early, or sunny later and shaded later. The same rock early and later, "later makes it warm", is error H.
 
 ## Day 47: awnings over a clay path
@@ -32,6 +32,6 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-44
 
 ## Day 48: wood in sun and shade
 
-- Spoken 48a: the sunny step. A touch on the shaded step is shown with help, no letter.
-- Spoken 48b: about the same. The sunny or shaded card is shown with help, no letter. "Water cannot warm in the sun" is error B.
+- Spoken 48a: the sunny step. A touch on the shaded step is not yet seen, no letter.
+- Spoken 48b: about the same. The sunny or shaded card is not yet seen, no letter. "Water cannot warm in the sun" is error B.
 - Spoken 48c: warms. "Does not warm" is error A.

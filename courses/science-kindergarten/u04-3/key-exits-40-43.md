@@ -12,7 +12,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-40
 
 ## Day 40
 
-- Spoken 40a: the flowers and the bees stay. "Nothing is left", or "the same on both spots", is error J.
+- Spoken 40a: the flowers stay, and bees can still visit. "Nothing is left", or "the same on both spots", is error J.
 - Spoken 40b: it leaves the flowers and the bees. "I like it" is error I.
 
 ## Day 43 (section exit, response, not scored)

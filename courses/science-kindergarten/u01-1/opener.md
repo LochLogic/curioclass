@@ -39,4 +39,4 @@ Everyone present wears fitted impact eye protection for all moving-object work, 
 
 ## Supplies for the section
 
-Three large soft balls, a box with a teacher-attached string, masking tape, paper strips, crayons, a puppet called Pip, chart paper, eye protection for everyone, hand wipes and bins, and the picture cards and strips in this folder. A room with nothing: a tightly taped paper ball, a scrap box with string and tape do everything. With no eye protection run no trials; use teacher-made dated photographs with real marks and say aloud they were made the day before. That path is weaker, because looking is not carrying out.
+Three large soft balls, a box with a teacher-attached string, masking tape, paper strips, crayons, a puppet called Pip, chart paper, eye protection for everyone, hand wipes and bins, and the picture cards and strips in this folder. A room with nothing: a tightly taped paper ball, a scrap box with string and tape do everything. With no eye protection run no trials; use teacher-made dated photographs with real marks and say aloud the date they were taken. That path is weaker, because looking is not carrying out.

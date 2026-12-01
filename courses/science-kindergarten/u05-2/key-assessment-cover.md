@@ -16,7 +16,7 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 
 ## D1b: two pieces
 
-- Spoken: one piece for a roof and one piece for a support. Two roof pieces and nothing to hold them up is shown with help, no letter.
+- Spoken: one piece for a roof and one piece for a support. Two roof pieces and nothing to hold them up is not yet seen, no letter.
 
 ## D2a and D2b: the build
 

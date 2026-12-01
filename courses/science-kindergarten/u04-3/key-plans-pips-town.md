@@ -12,4 +12,4 @@ Teacher only. Never print this page; it answers the printed piece plans-pips-tow
 
 ## What happens
 
-- Plan 1 leaves more living things in place: eight trees and the flowers stand. Plan 2 leaves one tree. The class says so without blame: people change land to have a place to live, and the plan matters for what it leaves standing.
+- Plan 1 leaves more living things in place: eight trees and the flowers stand. Plan 2 leaves one tree. Artist: draw the same eight trees on both plans; on plan 2 cross out seven. The class says so without blame: people change land to have a place to live, and the plan matters for what it leaves standing.

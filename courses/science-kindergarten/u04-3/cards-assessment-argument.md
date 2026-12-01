@@ -11,7 +11,7 @@ Held back, never taught from. Plain black line drawings on white, thick lines, n
 
 ## Sequence C1. A young plant and a stone
 
-A young plant beside a stone with soil packed around it; the same plant later with its roots grown and the soil pushed aside toward damp ground. Card: a cloud (not evidence).
+A young plant beside a stone with soil packed around it; the same plant later with its roots grown and the soil pushed aside toward damp ground. Card: a cloud.
 **C1a:** "Invented for practice. Touch the picture that shows the roots changed the place."
 **C1b:** "What does the plant reach?"
 
@@ -25,10 +25,10 @@ A fox starts to dig; soil comes out in a pile; the bank has a den opening.
 
 A dry garden of food plants; people digging a channel from a stream; water running along the channel to a green garden.
 **C3 routes.** A fourth picture: the garden and the stream drawn twice, side by side. Route 1 crosses a bare strip; route 2 crosses a patch of plants; both lines are the same length.
-**C3a:** "Touch what the people made."
+**C3a:** "Touch what the people made, then trace with a finger where its water goes."
 **C3b:** "Two routes for the channel bring the same water. One crosses a bare strip. The other crosses a patch of plants. Touch the route that leaves more living things in place."
 **C3c:** "Why that one?"
 
 ## The kite card
 
-An unchanged kite in the sky. It is a card that is not evidence of a change, and it sits in the group of cards on the front table.
+An unchanged kite in the sky. It sits in the group of cards on the front table.
