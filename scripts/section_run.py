@@ -833,7 +833,7 @@ class SectionLane(cl.Lane):
                 if code:
                     raise Stop('commit failed at %s %s: %s' % (unit, stage, out.strip()[:300]))
                 sha = cl.git('rev-parse', '--short', 'HEAD')[1].strip()
-            push(self.log)                       # outside the lock, with a timeout
+            push(self.log, 'lane/sections-' + self.subj)   # outside the lock, with a timeout
             return sha
 
     def stage_done(self, unit, stage):
@@ -1323,10 +1323,17 @@ class SectionLane(cl.Lane):
             time.sleep(max(0, min(30, deadline - time.time())))
 
 
-def push(log):
+def push(log, branch):
+    """Push to the section run's own branch, never to main (later.csv L179); main's latest is merged in first and the
+    lead merges the branch by pull request once its gate check is green."""
     try:
-        r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:main'], cwd=ROOT, capture_output=True, text=True,
-                           encoding='utf-8', errors='replace', timeout=300)
+        r = subprocess.run(['git', 'pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main'], cwd=ROOT,
+                           capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=300)
+        if r.returncode:
+            subprocess.run(['git', 'merge', '--abort'], cwd=ROOT, capture_output=True)
+            log('pull of main held (a conflict; the lead merges by hand): %s' % (r.stdout + r.stderr).strip()[:200])
+        r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:refs/heads/' + branch], cwd=ROOT, capture_output=True,
+                           text=True, encoding='utf-8', errors='replace', timeout=300)
         if r.returncode:
             log('push held (the commit stays local; the next push carries it): %s' % (r.stdout + r.stderr).strip()[:200])
     except subprocess.TimeoutExpired:

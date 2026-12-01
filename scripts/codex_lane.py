@@ -1,4 +1,4 @@
-r"""One Codex lane per subject: the course-run queue (docs/COURSE-RUN.md stages 5 and 6), job by job, on main.
+r"""One Codex lane per subject: the course-run queue (docs/COURSE-RUN.md stages 5 and 6), job by job, pushed to lane/<subject>.
 
     python -X utf8 scripts/codex_lane.py run <subject>          run the lane until it ends, waits for the lead, or STOP
     python -X utf8 scripts/codex_lane.py status [<subject>]     done, next and any wait, per lane
@@ -17,6 +17,9 @@ merges ELA text rows, runs each GATE line's ledger gate before its day job, re-r
 every job and hands the new failing lines back to the same Codex session once, then commits and pushes only that job's
 files (the course's docs/courses/<course>/ and data/plans/<course>/ paths, its docs/reviews/ reports, and the shared
 defects and ELA text tables), under one lock shared with every lane and the lead (lead-commit). A job never runs git.
+Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first merges origin/main in, then goes to the
+branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
+green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
 
 Key reads: a unit's first day job starts only when scripts/keyread.py records a pass for that unit. The lane also
 waits for that pass right after each key job, whatever the job said, and at a KEY CHECK line for every unit it names.
@@ -225,7 +228,7 @@ class Lane:
             if code:
                 self.log('commit failed: %s' % out.strip()[:300])
                 return ''
-            push(self.log)
+            push(self.log, 'lane/' + self.subj)
             return git('rev-parse', '--short', 'HEAD')[1].strip()
 
     # ------------------------------------------------------------ one Codex job
@@ -386,6 +389,13 @@ class Lane:
                     if not self.wait_for_lead(key, why):
                         return
                     continue
+                told = False
+                while claimed(course, step_units(step)) and not self.stopped():
+                    if not told:
+                        self.log('%s: unit(s) %s claimed by a unit/ branch (one agent per unit); waiting for its merge'
+                                 % (key, claimed(course, step_units(step))))
+                        told = True
+                    time.sleep(POLL)
                 if kind not in CODEX_KINDS:
                     self.log('unknown job kind %s at %s; waiting' % (kind, key))
                     if not self.wait_for_lead(key, 'unknown job kind %s' % kind):
@@ -575,10 +585,41 @@ class gitlock:
             pass
 
 
-def push(log):
-    code, out = git('push', '-q', 'origin', 'HEAD:main')
+def push(log, branch):
+    """Push the work to its own branch, never to main (AGENTS.md "Who commits", later.csv L179): a lane pushes
+    lane/<subject>, the lead's lead-commit pushes lead/lane-commits. Main's latest is merged in first, so the branch's
+    pull request merges cleanly; the lead merges it once its gate check is green."""
+    code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
+    if code:
+        git('merge', '--abort')
+        log('pull of main held (a conflict; the lead merges by hand): %s' % out.strip()[:200])
+    code, out = git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch)
     if code:
         log('push held (the commit stays local; the next push carries it): %s' % out.strip()[:200])
+
+
+def step_units(step):
+    """The unit numbers a queue step works on: -uN or units-A-B in its job file, a day job's N.x, a key job's UN."""
+    f, d = step.get('file', ''), step.get('detail', '')
+    m = re.search(r'units-(\d+)-(\d+)', f)
+    if m:
+        return list(range(int(m.group(1)), int(m.group(2)) + 1))
+    m = re.search(r'-u(\d+)[a-z]?\.txt$', f)
+    if m:
+        return [int(m.group(1))]
+    if step.get('kind') == 'DAY' and re.match(r'\d+\.', d):
+        return [int(d.split('.')[0])]
+    if step.get('kind') == 'KEY' and re.fullmatch(r'U\d+', d):
+        return [int(d[1:])]
+    return []
+
+
+def claimed(course, units):
+    """The units of a course that another agent has claimed: a unit/<course>-uNN branch on origin (AGENTS.md)."""
+    if not units:
+        return []
+    code, out = git('ls-remote', '--heads', 'origin', *['unit/%s-u%02d' % (course, u) for u in units])
+    return sorted({int(m) for m in re.findall(r'-u(\d+)\s*$', out, re.M)}) if code == 0 else []
 
 
 def codex_exe():
@@ -661,7 +702,7 @@ def lead_commit(msg, paths):
         code, out = git('commit', '-q', '-m', msg + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>', '--', *paths)
         print(out.strip() or 'committed')
         if code == 0:
-            push(print)
+            push(print, 'lead/lane-commits')
             print(git('log', '--oneline', '-1')[1].strip())
         return code
 
