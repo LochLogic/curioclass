@@ -15,11 +15,11 @@ A National Park Service photograph: a beaver lodge in the middle of a pond creat
 
 ## The swallow nest drawing
 
-Our own drawing: a small bird at a half-round nest of mud stuck to the underside of a bridge, a few pellets of mud lying below.
+Our own drawing: a small bird at a half-round nest of mud stuck to the underside of a bridge, three eggs showing in the nest, a few pellets of mud lying below.
 
 ## What happens
 
-Pairs say "I think ___, because I saw ___" for one of the two; the partner points to the picture that shows it. The class changes one arrow on the chart: the dam or the nest is added as a changed part linked to shelter.
+Pairs say "I think ___, because I saw ___" for one of the two; the partner points to the picture that shows it. The class changes one arrow on the chart; the links are in the teacher key.
 
 ## Teacher background
 
