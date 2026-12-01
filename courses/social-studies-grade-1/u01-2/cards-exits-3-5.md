@@ -11,9 +11,9 @@ Each exit has a picture card that every child marks (circle or point) and a spok
 
 ## Day 3 exit card: a cooking club
 
-**Picture:** Two ringed pictures side by side. On the left, five people of different ages at a kitchen counter, stirring, chopping and tasting together. On the right, five people in matching shirts standing in a row, looking in different directions, doing nothing together.
+**Picture:** Two ringed pictures side by side. On the left, five people in matching shirts standing in a row, looking in different directions, doing nothing together. On the right, five people of different ages at a kitchen counter, stirring, chopping and tasting together.
 
-**Mark:** Circle the picture that shows a group. **Spoken:** "What could members get from belonging to the cooking club?"
+**Mark:** Circle the picture that shows people doing a job together. **Spoken:** "What could members get from belonging to the cooking club?"
 
 ## Day 4 exit card: a puzzle club
 
@@ -25,4 +25,4 @@ Each exit has a picture card that every child marks (circle or point) and a spok
 
 **Picture:** Two ringed pictures side by side. On the left, five members in a line, one looking through a telescope while the next waits with a hand up. On the right, a tall cupboard with a telescope on its top shelf, shut, and five members looking up at it.
 
-**Mark:** Circle the rule that helps everyone join. **Spoken:** "Why does that rule help everyone join?"
+**Mark:** Circle the rule that helps everyone join. **Spoken:** "Why does the rule you chose help everyone join?"
