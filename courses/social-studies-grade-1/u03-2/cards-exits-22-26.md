@@ -17,9 +17,9 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 23 exit card: the pool paper
 
-**Picture:** A town notice that reads "The east pool is open." Below it a map of three pools: the east pool drawn with waves, the north and west pools drawn empty. Two circles under the map: "opened the east pool" and "opened all three pools." Read aloud: "A town paper said: the east pool is open. The town has three pools."
+**Picture:** A town notice that reads "The east pool is open." Below it a map of three pools: the east pool drawn with waves, the north and west pools drawn empty. Two circles under the map: "the east pool is open" and "all three pools are open." Read aloud: "A town paper said: the east pool is open. The town has three pools."
 
-**Mark (one ask, every child):** Circle what the paper did.
+**Mark (one ask, every child):** Circle what the paper says.
 
 ## Day 24 exit card: the hall stair
 
@@ -29,15 +29,15 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 25 exit card: the garden club
 
-**Picture:** Two pictures side by side. Left: a club leader holds up a plan while members point to places on it. Right: a club leader puts a flag on the plan while members stand with their hands down. Each has a circle.
+**Picture:** Two pictures side by side. Left: a club leader holds up a plan and asks for ideas while members point to places on it. Right: a club leader puts a flag on the plan while members stand with their hands down. Each has a circle.
 
-**Mark:** Circle the picture that shows listening. **Spoken:** "Ask one question about what the members chose."
+**Mark:** Circle the picture that shows listening. **Spoken:** "Ask one question about the members' ideas."
 
 ## Day 26 exit card: sports day
 
 **Picture:** Two pictures. Left: a leader closes a field gate. Right: another leader sets out water bottles on a blanket. Between them, a short line with a circle at each end, one marked "join" and one marked "apart."
 
-**Mark:** Can both show the same quality, care? Join the two pictures or keep them apart. **Spoken:** "Why can both show the same quality?"
+**Mark:** Can both show the same quality, care? Join the two pictures or keep them apart. **Spoken:** "What does each leader do that made you choose?"
 
 ## For the teacher
 
