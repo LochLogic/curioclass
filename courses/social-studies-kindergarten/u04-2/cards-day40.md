@@ -19,7 +19,7 @@ Move: anchor on the class calendar and move the event to either side. New cards:
 
 ## Group 3: Source and its limits
 
-Move: point to the clue and name what another source would need to show. New card: the day 39 photograph the child did not choose, with its record read aloud. (C, F)
+Move: point to the clue and name what another source would need to show. New card: the day 39 photograph the child did not choose, with only its maker, place, and month and year read aloud, never its title. (C, F)
 
 ## Group 4: Claim and continuity
 
@@ -28,9 +28,9 @@ Move: name the changed tool and its continuing purpose, then a reason from the p
 ## Fresh tries
 
 **Order, mark:** the text "The class takes out the blocks. They build a tower. They put the blocks back in the box." and three new cards, shuffled. "Put the cards in order."
-**Time word, mark:** a dated record of a school music show next month on a calendar strip with today's marker. "Where does the music show go?"
+**Time word, mark:** a calendar strip in three parts, labeled last month, this month and next month, with today's marker in this month, and a card of a school music show. Say, "The music show is next month. Where does the music show go?"
 **Claim group only, spoken:** the chair pair, a pair of pictures labeled long ago and today, examples and not every school: two children carrying chairs by hand, and a wheeled chair cart with chairs stacked on it: "Tell one thing that changed and one thing that stayed the same."
-**Source recheck, mark and spoken:** the photograph not chosen on day 39: "Point to a clue. What can this photograph help us learn?"
+**Source recheck, mark and spoken:** the photograph not chosen on day 39, with only its maker, place, and month and year read aloud: "Point to a clue. What can this photograph help us learn?"
 
 ## Key (teacher)
 
