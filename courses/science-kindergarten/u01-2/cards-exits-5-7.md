@@ -26,6 +26,6 @@ Each exit has picture cards that every child marks and a spoken question heard f
 ## Day 7 cards: two ropes
 
 **Strip 7a, the empty cart.** A start tape at the left. Two stopping dots on two lines, a short pull arrow and a long pull arrow beside them; both dots are away from the tape, the long-arrow dot farther.
-**Strip 7b, the loaded cart.** The same cart with a small bag of beans drawn in it, on the same start tape. The short-arrow dot sits on the tape (it did not move); the long-arrow dot is a short way along.
+**Strip 7b, the loaded cart.** The same cart with a small bag of beans drawn in it, on the same start tape. The short-arrow dot sits on the tape; the long-arrow dot is a short way along.
 
 **Spoken:** "Pip pulled an empty cart, gently and then harder, and it moved both times. Pip then pulled the same cart with a bag of beans in it. Tell me what happened to the loaded cart on the gentle pull."
