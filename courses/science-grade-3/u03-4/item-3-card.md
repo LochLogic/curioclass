@@ -14,11 +14,11 @@ Read aloud. This is scored work, done alone.
 
 ## Bean
 
-Bean parents and all six offspring have broad leaves. Offspring leaf lengths in whole centimeters: 4, 4, 5, 5, 6, 6.
+Bean parents: broad leaves. Six young plants, leaf shape and length in whole centimeters: A broad, 4. B broad, 4. C broad, 5. D broad, 5. E broad, 6. F broad, 6.
 
 ## Guinea pig
 
-Guinea-pig parents have fur. Their four young have fur with differing patch patterns.
+Parent 1: white fur. Parent 2: brown fur. Young A: white fur, a brown patch by one ear. Young B: brown fur, a white patch on its back. Young C: white fur, two brown patches on its side. Young D: brown fur, a white patch around one eye.
 
 ## Your task
 
