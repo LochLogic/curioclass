@@ -1,0 +1,3 @@
+data/plans/reads.csv merge=union
+data/plans/*/item-reads.csv merge=union
+data/plans/stamps.csv merge=union
