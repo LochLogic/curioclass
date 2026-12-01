@@ -26,4 +26,4 @@ Day 0 seed. Day 6 seedling. Day 42 flowering adult. Day 60 seed pod. Day 70 new 
 
 ## Questions
 
-Which arrows or labels lack support? How would you repair the models? Draw the repair or write it.
+Which arrows or labels lack support? Draw or tell how to fix the moth arrows. Use the dates to label the time between neighboring boxes on both sheets. You may keep a label that already fits.
