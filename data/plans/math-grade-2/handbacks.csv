@@ -214,3 +214,112 @@ from_day,to_day,what,where,minutes,error,note
 79,83,days 79 to 83 rotating explanations,Practice,0,,"Rotate six names each day. Use the existing turn slots to hear everyone in the five-day cycle, carrying absences forward."
 84,88,days 84 to 88 rotating explanations,Synthesis,0,,"Rotate six names each day. Use the existing turn slots to hear everyone in the five-day cycle, carrying absences forward."
 89,91,day 89 reading sample,response,0,,Preserve the six actual readings. Leave unsampled components open and hear a fresh unrelated numeral in an available follow-up slot.
+93,94,s06-X93,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
+94,95,s06-X94,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
+95,96,s06-X95,Return,10,L,Return privately after any sampled reply. Run L and M in two five-minute rounds.
+96,97,s06-X96,Return,5,B,Return privately after any sampled reply. Offer a fresh retry in the named block.
+96,97,s06-X96b,Return,0,,Return privately after any sampled reply. Offer a fresh retry in the named block.
+97,98,s06-X97,Return,5,C,Return privately after any sampled reply. Offer a fresh retry in the named block.
+98,99,s06-X98,Return,10,D,Return privately after any sampled reply. Run C and D in two five-minute rounds.
+98,99,s06-X98b,Return,0,,Return privately after any sampled reply. Run C and D in two five-minute rounds.
+99,100,s06-X99,Directions,5,D,Return privately after any sampled reply. Offer a fresh retry in the named block.
+100,101,s06-X100,Revision,0,K,Return privately after any sampled reply. Include K repair in the S/P revision rounds.
+101,102,s06-X101,Clock,0,E,Return privately after any sampled reply. Return in Clock. Groups holds E and F repairs.
+102,103,s06-X102,Warm-up,0,F,Return privately after any sampled reply. During Independent use E/F cards after the C turn. Defer late cohort repairs as needed.
+103,104,s06-X103,Warm-up,0,G,Return privately after any sampled reply. Use G retry in Clock work after this child’s C evidence.
+104,105,s06-X104,Revision,0,H,Return privately after any sampled reply. Give H/I cards in Totals. Return the coin-name marks here as well.
+105,106,s06-X105,Exchange,0,I,Return privately after any sampled reply. Use H/I cards in Groups.
+105,106,s06-X105b,Exchange,0,,Return privately after any sampled reply. Use H/I cards in Groups.
+106,107,s06-X106,Purchase,0,Q,Return privately after any sampled reply. Use Q and J cards in Equations.
+107,108,s06-X107,Purchase,5,J,Return privately after any sampled reply. Use J or R cards in Calculations after the hand-back.
+108,109,s06-X108,Compare,5,R,Return privately after any sampled reply. Use parallel R/J cards when needed.
+109,110,s06-X109,Directions,0,H,Return privately after any sampled reply. Flag H/I for day 112. No public key on the original papers.
+93,94,day 93 prerequisite marks,Practice,10,,Repair the most common prior gap in parallel groups. Use fresh cards.
+94,95,prerequisite retry marks,Retrieval,5,,Recheck on the fresh picture set and record any remaining help.
+100,101,s06-S and s06-P written feedback,Revision,10,,Two five-minute rounds. Preserve first papers and dated revisions.
+100,110,s06-S and s06-P records,assessment,0,,Score dated revisions with the first record available.
+103,104,s06-C private roster and originals,Clock,0,,Hear up to fifteen open names. Keep first-cohort evidence private.
+103,105,s06-C paper and oral feedback,Revision,5,,Return after both interview windows. Revise paper and preserve original oral evidence.
+104,105,s06-C-am and s06-C-pm labels,Revision,0,,Return with the first clock evidence. The joint revision takes five minutes.
+104,105,s06-P104-coin-1 to s06-P104-coin-3 marks,Revision,0,,Return privately with X104.
+103,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
+104,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
+105,109,s06-R1 through s06-R4 written feedback,Revision,10,,Joint ten-minute block. Keep original marks and date the revision.
+105,110,s06-R1 through s06-R4 revised story record,assessment,0,,Score the revised record without another performance.
+106,109,s06-R5 through s06-R8 written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+106,110,s06-R5 through s06-R8 revised story record,assessment,0,,Score the revised record without another performance.
+107,109,s06-R9 through s06-R12 written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+107,110,s06-R9 through s06-R12 revised story record,assessment,0,,Score the revised record without another performance.
+108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
+108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
+110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement.
+110,112,money value and unit response,Response,5,,Use s06-M1 for coin value and s06-M1 or s06-M2 for money units. Use two five-minute rounds as needed and save each fresh retry.
+111,112,s07-X111,Workshop,5,H,"Return each exit paper privately. Repair H or J from s07-X111 and I from the day 111 mental changes. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
+112,113,s07-X112,Return,5,F,Return each paper privately. Repair error F or K as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+113,114,s07-X113,Return,5,C,Return each paper privately. Repair error C or J as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+114,115,s07-X114,Return,5,F,Return each paper privately. Repair error F as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+115,116,s07-X115,Return,5,F,Return each paper privately. Repair error F as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+116,117,s07-X116,Return,5,A,Return each paper privately. Repair error A or F as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+117,118,s07-X117,Return,5,A,Return each paper privately. Repair error A or B as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+118,119,s07-X118,Return,5,A,Return each paper privately. Repair error A or B as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+119,120,s07-X119,Return,5,B,Return each paper privately. Repair error B or F as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+120,121,s07-X120,Return,5,A,Return each paper privately. Repair error A or G as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+121,122,s07-X121,Return,5,A,Return each paper privately. Repair error A or B as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+122,123,s07-X122,Return,5,C,Return each paper privately. Repair error C or D as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+123,124,s07-X123,Return,5,C,Return each paper privately. Repair error C or K as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+124,125,s07-X124,Return,5,C,Return each paper privately. Repair error C or D as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+126,127,s07-X126,Return,5,D,Return each paper privately. Repair error D or E as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+127,128,s07-X127,Return,5,C,Return each paper privately. Repair error C or J as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+128,129,s07-X128,Independent,5,D,Return each paper privately. Repair error D or G as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+129,130,s07-X129,Independent,5,B,Return each paper privately. Repair error B or G as needed with a fresh retry. Mark any additional round within the part. Keep the first paper.
+111,112,Unit 6 time retry,Response,2,,"Return retries for s06-C-oral-face, s06-C-oral-hand and s06-C-draw within the first response round. Carry open clock hearings forward."
+112,113,Unit 6 coin retry,Return,2,,Return s06-M1 and s06-M2 retries privately after any outstanding coin identification is heard. Reserve a private turn for any outstanding component.
+111,112,Unscored unit 7 retrieval repair,repair,5,,Ten if needed across Warm-up and Retrieval repair. This row accounts for the repair part’s five minutes.
+111,114,Unit 7 retrieval recheck,Return,5,,"Fresh individual marks from the starting retrieval, before feedback."
+114,115,Helpful grouping retry,Return,5,,"Following Warm-up repair as needed, recheck on fresh stock before practice."
+129,130,"s07-P and s07-P-sub, first 15",Revision,5,,Give private feedback only to the children already heard on both prompts. Other children do familiar independent work. Keep all originals.
+129,130,"s07-P closing conferences, remaining 15",Independent,23,,"Give the other fifteen children two private 45-second turns each including switches, using their own originals before feedback. Save both responses once."
+129,131,"s07-P and s07-P-sub, with both reasons",Revision,3,,"Reuse dated records. Give the remaining revisions to children already heard, and keep an absent child’s paper private until their first conference."
+130,131,"s07-Graph, s07-Graph-b, s07-X130 and s07-X130-b",Revision,2,,Return privately with written feedback. Allow the retained Graph revision. No new graph performance is collected.
+131,132,Unit 7 end-of-unit assessment feedback and first repairs,Response,10,,Return after the hook. Choose errors C and D or the most frequent; concurrently return the graph cue and trace and recheck a fresh zero-based graph.
+131,132,Still-missing P reasons or diagnostic hearings,Practice,5,,"Use a private 90-second P conference or a brief diagnostic for waiting children during arithmetic practice, before any P feedback. Record actual dates."
+131,133,Unit 7 second assessment response,Response,10,,Return day 132 first retries. Prioritize A and E as needed. Other groups work in parallel and mark a fresh retry.
+130,131,Outstanding exit diagnostic turns,Independent,5,,"If a planned rotation was missed, hear waiting children on their own saved marks before feedback on that diagnostic. Assess paper separately."
+125,126,s07-X125 and s07-X125-check,Return,5,C,"Return both papers privately. Repair C or D from s07-X125 and A from s07-X125-check. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
+133,134,Final Unit 7 response retry feedback,Warm-up,2,,Give each child their day 133 retry privately at the next meeting while warm-up papers are passed out.
+132,133,s08-X132,Pairing,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+132,133,Day 132 waiting exit diagnostics,Arithmetic,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+133,134,s08-X133,Warm-up,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+133,134,Day 133 waiting exit diagnostics,Arithmetic,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+134,135,s08-X134 s08-X134b,Warm-up,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+134,135,Day 134 waiting exit diagnostics,Arithmetic,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+135,136,s08-X135 s08-X135b,Warm-up,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+135,136,Day 135 waiting exit diagnostics,Application,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+136,137,s08-X136 s08-X136b,Revision,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+136,137,Day 136 waiting exit diagnostics,Independent,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+137,138,s08-X137 s08-X137b,Review,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+137,138,Day 137 waiting exit diagnostics,Independent,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+138,139,s08-X138 s08-X138b,Review,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+138,139,Day 138 waiting exit diagnostics,Independent,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+139,140,s08-X139 s08-X139b,Review,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+139,140,Day 139 waiting exit diagnostics,Independent,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+140,141,s08-X140 s08-X140b,Warm-up,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+140,141,Day 140 waiting exit diagnostics,Arithmetic,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+141,142,s08-X141,Partition,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+141,142,Day 141 waiting exit diagnostics,Partition,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+142,143,s08-X142 s08-X142b,Revision,1,,Return a private written cue on each paper. First evidence stands; any longer follow-up is a separate diagnostic.
+142,143,Day 142 waiting exit diagnostics,Independent,5,,"Up to six 45-second turns during independent work. Use a fresh practice case, never a cue needed for scoring the returned item. Prioritize waiting children and date actual hearings."
+132,133,Pairing and shape retrieval repair,Pairing,5,A,"Inside the ten-minute comparison, circle a spare and compare with full pairing. If shape misses trigger the comparison, combine the repairs."
+133,134,Canceled-pairing repair,Parity,5,A,Use the worked parity comparison and a fresh uncanceled picture.
+133,134,Equal-parts repair,Parity,5,B,Match separate practice groups one to one.
+134,135,Parity repair,Model,5,A,Use the last five minutes to mark the spare on a fresh set.
+136,137,s08-P s08-P-spare s08-P-label s08-P-twos s08-P-equation s08-P-reason,Revision,4,,Return written P feedback privately. Keep first marks and date the revision separately.
+137,143,s08-P s08-P-spare s08-P-label s08-P-twos s08-P-equation s08-P-reason,assessment,0,,Score the saved original and revision after class. No replacement response.
+140,141,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Warm-up,1,,Write feedback after the observation window closes. Return individual sets privately and file them for corrections.
+141,142,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Warm-up,5,,Have each child use only their own marked slips. Preserve first marks and method entries.
+142,143,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,assessment,0,,Score F once and reconcile first marks and methods with the yearlong inventory. Corrections are calculation evidence only.
+142,143,s08-R s08-R-count,Revision,4,,Return written R feedback and allow revision. File the dated revision with the first paper.
+143,144,s08-R s08-R-count,Response,5,,"Score R once before class. Return private feedback and any day 143 diagnostic cues in Response. Prioritize A, then B, or substitute by frequency."
+143,144,s08-A s08-A-groups,Response,5,,Return marked A privately within the response block. Keep any new retry separate.
+143,145,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
+143,145,Remaining Unit 8 repair and verification,Response,10,,"Use two groups of five minutes each. Prioritize C and E, substituting by actual evidence. Return prior retries privately."
