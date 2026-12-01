@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Hen Can Nap
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr1
 - author: Curio Class
@@ -20,6 +22,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: A Hen Can Nap (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -51,3 +54,4 @@ Picture: Peg lies on a pile of straw in the shed with her eyes closed.
 Peg has a bit of a nap.
 
 Picture: Peg asleep in the straw. A small ray of light crosses the floor beside her.
+<!-- reading-text:end -->

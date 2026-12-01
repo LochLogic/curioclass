@@ -25,6 +25,7 @@ Words checked against the patterns taught by day 7:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # The Rainy Day
 
 **Page 1.** The rain hits the glass. Jay and May stay in.
@@ -50,6 +51,7 @@ Words checked against the patterns taught by day 7:
 **Page 6.** At last, the rain stops. "Let us play with the train!" said May.
 
 *Picture: The window is bright. The two children kneel by the painted train and play.*
+<!-- reading-text:end -->
 
 ## Sources
 

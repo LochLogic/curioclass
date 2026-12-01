@@ -24,9 +24,11 @@ Words checked against the patterns taught by day 4:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # Jess and Pete
 
 Jess and Pete hike up a hill. Then Pete sits and rests. He spots a bell on a gate. Jess taps the bell. It has a fine tone.
+<!-- reading-text:end -->
 
 ## Sources
 

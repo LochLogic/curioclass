@@ -12,6 +12,7 @@ days: 157
 
 Teacher note. Cold. Stanza 1 is the quiet room; stanza 2 builds on it.
 
+<!-- reading-text:start -->
 # Lamp Light (two stanzas)
 
 Lamp Light
@@ -25,3 +26,4 @@ Soon the words are running, running,
 over roofs and across the sky.
 The small lamp glows, my eyes are wide,
 and the night is full of story.
+<!-- reading-text:end -->

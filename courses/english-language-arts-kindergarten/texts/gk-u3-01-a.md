@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Tree and a Toy (Living Things, part a)
+<!-- reading-text:end -->
 
 - text_id: gk-u3-01-a (part of gk-u3-01, Informational read-alouds on living and nonliving things and on trees)
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: day 80 (whole; opens the unit and the class question), day 81 (reread after text 02), also named for retrieval in the day list
 - what it must carry: a tree and a toy described in contrast; a tree that grows and a toy that does not; an observer who wonders; the words tree, toy, living, compare, notice, question, root, leaf; sentences that leave a question about trees; no claim that moving makes a thing alive
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -53,6 +56,7 @@ Let us find out.
 Picture: Leila and two classmates sit on the grass under the tree with a toy truck between them, thinking. Question marks float above the page.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - Texas A&M Forest Service, How Trees Grow (roots take in water and anchor the tree; leaves; trees grow taller and wider over years). https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ checked: 2026-11-19

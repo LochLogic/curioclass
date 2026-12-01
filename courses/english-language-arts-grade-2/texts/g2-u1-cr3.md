@@ -25,6 +25,7 @@ Words checked against the patterns taught by day 12:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # The Green Beanbag
 
 **Page 1.** A green beanbag sits next to the desk. Dee sits on it.
@@ -54,6 +55,7 @@ Words checked against the patterns taught by day 12:
 **Page 7.** "This is the best beanbag," said Lee. "I am happy."
 
 *Picture: Lee smiles. The beanbag is soft and green.*
+<!-- reading-text:end -->
 
 ## Sources
 

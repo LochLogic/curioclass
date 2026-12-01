@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Choosing words for a meeting
 
 **Jo**
@@ -22,6 +23,7 @@ We was keeping that board.
 **Ana**
 
 For the meeting note I will write, We were keeping that board. The note has a formal audience.
+<!-- reading-text:end -->
 
 ## Teaching notes
 

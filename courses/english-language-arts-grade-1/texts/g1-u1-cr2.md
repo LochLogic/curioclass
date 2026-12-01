@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Pat's Mess
+<!-- reading-text:end -->
 
 - title: Pat's Mess
 - text_id: g1-u1-cr2
@@ -13,6 +15,7 @@
 - patterns: short a CVC words (cat, hat, map, nap, pan, pat, tap, can, an, am, at); th in that
 - note: Cycle 2: short a and th. Only the cycle 2 bank the unit plan gives for day 7 (at, am, an, can, cat, hat, map, nap, pan, pat, tap, that, this, the, a, is, has, Pat); this text uses a subset.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Pat has a hat.
@@ -44,6 +47,7 @@
 
 10. Pat can nap.
    Picture: Pat sits beside the cat, eyes closed, in a happy jumble.
+<!-- reading-text:end -->
 
 ## Words checked
 
