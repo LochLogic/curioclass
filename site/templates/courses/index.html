@@ -24,7 +24,8 @@
       <div>
         <span class="subj">{{ label }}</span>
         {% for x in grid[g][sid] %}
-        <a class="cp-course" style="--c:var(--{{ color }})" href="{{ x.url }}"><b>{{ x.title }}</b><span>{{ x.n_units }} units · {{ x.days }} days{% if x.term != 'year' %} · {{ x.term }} half{% endif %}</span></a>
+        {% if x.shown or not shown %}<a class="cp-course" style="--c:var(--{{ color }})" href="{{ x.url }}"><b>{{ x.title }}</b><span>{{ x.n_units }} units · {{ x.days }} days{% if x.term != 'year' %} · {{ x.term }} half{% endif %}</span></a>
+        {% else %}<div class="cp-course cp-soon" style="--c:var(--{{ color }})"><b>{{ x.title }}</b><span>Coming</span></div>{% endif %}
         {% endfor %}
       </div>
       {% endfor %}

@@ -19,10 +19,28 @@
     </ul>
   </div>
 
+  {% if u.sections %}
+  <section class="group">
+    <h2>Sections and days</h2>
+    <p>{{ u.n_days_written }} of {{ u.days }} days have full lessons{% if u.n_days_written < u.days %}; the rest are still being written{% endif %}. Each day opens with its teacher page, and has projector, student, key, print and at-home views.</p>
+    <ol class="cp-year">
+      {% for sec in u.sections %}
+      <li>
+        <div class="when"><b>Section {{ u.n }}.{{ sec.n }}</b>Days {{ sec.days[0].n }} to {{ sec.days[-1].n }}</div>
+        <div>
+          <h3><a href="{{ sec.url }}">Section {{ u.n }}.{{ sec.n }}</a></h3>
+          <ol class="cp-days">{% for d in sec.days %}<li><a href="{{ d.url }}"><b>Day {{ d.n }}</b> {{ d.title }}</a>{% if d.kind and d.kind != 'Understanding' %} <span class="cp-pill">{{ d.kind }}</span>{% endif %}</li>{% endfor %}</ol>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% else %}
   <div class="cp-status" role="note">
     <b>Lessons coming</b>
     <p>This unit is planned; its sections and days are not written yet. Until they are, this page shows what the unit teaches and why it sits here.</p>
   </div>
+  {% endif %}
 
   {% if u.anchor %}
   <section class="group cp-prose">
@@ -67,6 +85,7 @@
   </section>
   {% endfor %}
 
+  {% if not u.sections %}
   <section class="group">
     <h2>Coming with the lessons</h2>
     <div class="cp-cards">
@@ -75,6 +94,7 @@
       <div class="cp-card"><h3>For the classroom and home</h3><p>The record sheet, a family note in English and Spanish, a sub-ready day and one print bundle for the unit.</p></div>
     </div>
   </section>
+  {% endif %}
 
   <nav class="cp-pager" aria-label="Units">
     {% if prev %}<a href="{{ prev.url }}">Unit {{ prev.n }}: {{ prev.title }}</a>{% else %}<a href="{{ c.url }}">{{ c.title }}</a>{% endif %}

@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+{% from "macros.html" import crumbs %}
+{% block title %}Unit {{ u.n }}, section {{ s.n }}: days {{ s.days[0].n }} to {{ s.days[-1].n }} · {{ c.title }} · Curio Class{% endblock %}
+{% block description %}{{ c.title }}, unit {{ u.n }}, section {{ s.n }}: {{ s.days | length }} days of lessons with teacher, projector, student, key, print and at-home views. Free, no sign-up.{% endblock %}
+{% block robots %}{% if not shown %}<meta name="robots" content="noindex, nofollow">{% endif %}{% endblock %}
+{% block head %}{% include "courses/_style.html" %}{% include "courses/_day_style.html" %}{% endblock %}
+{% block main %}
+<div class="wrap">
+  {{ crumbs([('Courses', '/courses/'), (c.title, c.url), ('Unit ' ~ u.n, u.url), ('Section ' ~ u.n ~ '.' ~ s.n, None)]) }}
+  <div class="page-head">
+    <p class="eyebrow">{{ c.title }} · Unit {{ u.n }}: {{ u.title }}</p>
+    <h1><span class="title-dot" style="background:var(--{{ c.color }})"></span>Section {{ u.n }}.{{ s.n }}</h1>
+    <ul class="cp-facts">
+      <li>Days {{ s.days[0].n }} to {{ s.days[-1].n }} of {{ c.days }}</li>
+      <li>{{ s.days | length }} days</li>
+      <li>{{ c.shape.minutes }} a day</li>
+    </ul>
+  </div>
+
+  <nav class="dp-toc" aria-label="Days in this section">
+    <ol>{% for d in s.days %}<li><a href="#{{ d.anchor }}"><b>Day {{ d.n }}</b> {{ d.title }}</a></li>{% endfor %}</ol>
+  </nav>
+
+  {% for d in s.days %}
+  <article class="dp-day" id="{{ d.anchor }}" aria-labelledby="{{ d.anchor }}-h">
+    <header class="dp-head">
+      <p class="dp-crumb">Unit {{ u.n }} · Section {{ u.n }}.{{ s.n }} · Day {{ d.n }} of {{ c.days }}</p>
+      <h2 id="{{ d.anchor }}-h">Day {{ d.n }}: {{ d.title }}</h2>
+      {% if d.goal %}<p class="dp-goal"><b>Goal.</b> {{ d.goal }}</p>{% endif %}
+      <ul class="cp-facts">
+        {% if d.kind %}<li>{{ d.kind }}</li>{% endif %}
+        <li>{{ c.shape.minutes }}</li>
+        {% for code in d.codes %}<li>{{ code }}</li>{% endfor %}
+        {% if d.version %}<li class="dp-version">{{ d.version }}</li>{% endif %}
+      </ul>
+    </header>
+
+    {% if not d.built %}
+    <div class="cp-status" role="note"><b>Not built yet</b><p>This day is written but its pages are not built yet.</p></div>
+    {% else %}
+    <nav class="dp-tabs" aria-label="Views of day {{ d.n }}">
+      <a href="#{{ d.anchor }}" data-view="teach">Teach</a>
+      {% if d.views.project %}<a href="#{{ d.anchor }}-project" data-view="project">Project</a>{% endif %}
+      <a href="#{{ d.anchor }}-student" data-view="student">Student</a>
+      <a href="#{{ d.anchor }}-key" data-view="key">Key</a>
+      <a href="#{{ d.anchor }}-print" data-view="print">Print</a>
+      {% if d.views.home %}<a href="#{{ d.anchor }}-home" data-view="home">At home</a>{% endif %}
+    </nav>
+
+    <section class="dp-view dp-teach" id="{{ d.anchor }}-teach" data-view="teach" aria-label="Teach">
+      <div class="dp-bar"><span>The teacher page: the day in parts, with the full script.</span><button type="button" class="dp-print">Print this</button></div>
+      <div class="lv teacher dp-paper">{{ d.views.teach | safe }}</div>
+    </section>
+
+    {% if d.views.project %}
+    <section class="dp-view" id="{{ d.anchor }}-project" data-view="project" aria-label="Project">
+      <div class="dp-bar"><span>What the class sees, one screen per part. Nothing counts down.</span><button type="button" class="dp-full">Full screen</button></div>
+      <div class="lv display dp-screens">{{ d.views.project | safe }}</div>
+    </section>
+    {% endif %}
+
+    <section class="dp-view" id="{{ d.anchor }}-student" data-view="student" aria-label="Student">
+      <div class="dp-bar"><span>The student page, as it prints.{% if d.views.large %} <a href="#{{ d.anchor }}-large">Large print</a>{% endif %}</span><button type="button" class="dp-print">Print this</button></div>
+      <div class="lv student dp-paper">{{ d.views.student | safe }}</div>
+    </section>
+
+    {% if d.views.large %}
+    <section class="dp-view" id="{{ d.anchor }}-large" data-view="student" aria-label="Student, large print">
+      <div class="dp-bar"><span>The student page in large print. <a href="#{{ d.anchor }}-student">Standard print</a></span><button type="button" class="dp-print">Print this</button></div>
+      <div class="lv student large dp-paper">{{ d.views.large | safe }}</div>
+    </section>
+    {% endif %}
+
+    <section class="dp-view" id="{{ d.anchor }}-key" data-view="key" aria-label="Key">
+      <div class="dp-bar"><span>For the teacher: answers and the wrong answers to expect. Students can open this page too, so keep it off the projector.</span><button type="button" class="dp-print">Print this</button></div>
+      <div class="lv key dp-paper">{{ d.views.key | safe }}</div>
+    </section>
+
+    <section class="dp-view" id="{{ d.anchor }}-print" data-view="print" aria-label="Print">
+      <div class="dp-paper dp-printlist">
+        <h3>Print for day {{ d.n }}</h3>
+        {% if d.print_line %}<p>{{ d.print_line }}</p>{% endif %}
+        <ul>
+          <li><a href="{{ s.url }}print/{{ d.stem }}-student.html">Student page</a>{% if d.views.large %} · <a href="{{ s.url }}print/{{ d.stem }}-student-large.html">large print</a>{% endif %}</li>
+          {% if d.exit %}<li><a href="{{ s.url }}print/{{ d.stem }}-exit.html">Exit tickets</a>, four to a sheet</li>{% endif %}
+          {% for x in d.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} (teacher only){% endif %}</li>{% endfor %}
+          <li><a href="{{ s.url }}print/{{ d.stem }}-key.html">Key</a> (teacher only)</li>
+        </ul>
+        {% if d.materials %}<h3>Materials</h3><p>{{ d.materials }}</p>{% endif %}
+        <p class="cp-note">Each link opens one printable page. Use your browser's print command; pages are sized for US letter.</p>
+      </div>
+    </section>
+
+    {% if d.views.home %}
+    <section class="dp-view" id="{{ d.anchor }}-home" data-view="home" aria-label="At home">
+      <div class="dp-bar"><span>The same lesson with one child, in 30 to 40 minutes.</span><button type="button" class="dp-print">Print this</button></div>
+      <div class="lv teacher dp-paper">{{ d.views.home | safe }}</div>
+    </section>
+    {% endif %}
+    {% endif %}
+
+    <nav class="dp-pager" aria-label="Day {{ d.n }}: previous and next">
+      {% if d.prev %}<a href="{{ d.prev.url }}">&larr; Day {{ d.prev.n }}: {{ d.prev.title }}</a>{% else %}<span></span>{% endif %}
+      {% if d.next %}<a href="{{ d.next.url }}">Day {{ d.next.n }}: {{ d.next.title }} &rarr;</a>{% endif %}
+    </nav>
+  </article>
+  {% endfor %}
+
+  {% if s.sheets %}
+  <section class="group">
+    <h2>Everything to print in this section</h2>
+    <ul class="dp-sheets">{% for x in s.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} <span class="cp-pill">Teacher only</span>{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  <nav class="cp-pager" aria-label="Sections">
+    {% if prev_s %}<a href="{{ prev_s.url }}">Section {{ prev_s.unit }}.{{ prev_s.n }}</a>{% else %}<a href="{{ u.url }}">Unit {{ u.n }}: {{ u.title }}</a>{% endif %}
+    {% if next_s %}<a href="{{ next_s.url }}">Section {{ next_s.unit }}.{{ next_s.n }}</a>{% else %}<a href="{{ c.url }}">Back to {{ c.title }}</a>{% endif %}
+  </nav>
+</div>
+<script>
+(function () {
+  function mark() {
+    var id = location.hash.slice(1);
+    document.querySelectorAll('.dp-day').forEach(function (day) {
+      var open = id && day.querySelector('[id="' + id + '"].dp-view');
+      var view = open ? open.getAttribute('data-view') : 'teach';
+      day.querySelectorAll('.dp-tabs a').forEach(function (a) {
+        if (a.getAttribute('data-view') === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      });
+    });
+  }
+  function jump() {   // a view's link keeps its day's title and tabs in sight
+    var v = location.hash && document.getElementById(location.hash.slice(1));
+    if (v && v.classList.contains('dp-view')) v.closest('.dp-day').scrollIntoView();
+  }
+  addEventListener("hashchange", function () { mark(); setTimeout(jump, 0); }); mark(); setTimeout(jump, 0);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.dp-print, .dp-full');
+    if (!b) return;
+    var v = b.closest('.dp-view');
+    if (b.classList.contains('dp-full')) {
+      var s = v.querySelector('.dp-screens');
+      if (s.requestFullscreen) s.requestFullscreen();
+      return;
+    }
+    v.classList.add('dp-printing'); document.body.classList.add('dp-print-one');
+    window.print();
+    v.classList.remove('dp-printing'); document.body.classList.remove('dp-print-one');
+  });
+})();
+</script>
+{% endblock %}

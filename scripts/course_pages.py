@@ -10,13 +10,15 @@ of unit and check days). Writes, under /courses/:
     /courses/                   every core course by subject and grade
     /courses/<slug>/            the course page (the year at a glance, before, after and alongside, credits)
     /courses/<slug>/unit-<n>/   one page per unit (question, days and weeks, what students learn, standards)
-Sections and days are not built yet: they come with each course's scope and sequence and day writing.
+    /courses/<slug>/unit-<n>/section-<m>/   one page per section with each written day as an anchor and its six
+                                views (scripts/day_pages.py; run `scripts/lesson.py build` first), plus print/
 
 HIDDEN until Cory says (Desk card q-baseline-1). Every page carries <meta name="robots" content="noindex,nofollow">,
 none goes in the sitemap or search index, no menu or find page links to them, the build adds an X-Robots-Tag header
 for /courses/*, and dist/.assetsignore gets `courses/*`, so even a deploy of a --courses build uploads none of them.
-To show them later: set SHOWN = True below (drops the noindex, the header and the .assetsignore line, and lets
-build_site.py add them to the sitemap, search and the find pages), then build with --courses.
+To show a course: add its slug to SHOWN_COURSES below (drops the noindex, the header and the .assetsignore line for
+that course and for /courses/ itself, and lets build_site.py add it to the sitemap, search and the find pages), then
+build with --courses. Courses not listed stay hidden, and no shown page links to them.
 
 Frame cells are planning documents. Only the public columns are read (unit and question, days, what students learn,
 why this unit here, owned standards, teacher notes), and inside them any sentence in planning language (base text,
@@ -36,7 +38,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import frame  # noqa: E402
 
 ROOT = frame.ROOT
-SHOWN = False   # Cory's switch. False: hidden (noindex, not uploaded, not linked). See the module docstring.
+# Cory's switch, one course at a time (2026-12-01): the slugs listed here are shown on the live site; every other
+# course stays hidden (noindex, not uploaded, not linked). Empty: the whole of /courses/ stays hidden, as before.
+SHOWN_COURSES = set()
+SHOWN = bool(SHOWN_COURSES)   # any course shown: /courses/ itself is shown and the find pages may list courses
 
 SUBJECTS = [('ela', 'English Language Arts', 'ela'), ('math', 'Math', 'math'), ('science', 'Science', 'science'),
             ('social-studies', 'Social Studies', 'social')]
@@ -376,7 +381,7 @@ def load():
                             units=units, checks=checks, year=year, days=int(r['days']), n_units=int(r['units']),
                             minutes=(int(r['minutes_min']), int(r['minutes_max'])), per_week=int(r['per_week']),
                             weeks=int(r['weeks']), term=r['term'], adapted=not re.match(r'None\b', base),
-                            url='/courses/%s/' % slug, placed=bool(cal)))
+                            url='/courses/%s/' % slug, placed=bool(cal), shown=slug in SHOWN_COURSES))
     order = {g: i for i, g in enumerate(GRADE_ORDER)}
     courses.sort(key=lambda c: ([s for s, _, _ in SUBJECTS].index(c['subject']), order[c['grade']], c['term'] != 'year',
                                 c['term'] == 'spring', c['slug']))
@@ -422,15 +427,17 @@ def make_env():
 def build(dist, env=None, render=None):
     """Write the course pages into dist. From build_site.py, pass its env and render (render(template, path,
     index=..., **ctx)); alone, the site's templates are loaded here and the pages are written directly."""
+    import day_pages
     courses = load()
     env = env or make_env()
+    lesson_css = day_pages.scoped_css()
     n = 0
-    def page(template, path, **ctx):
+    def page(template, path, shown=SHOWN, **ctx):
         nonlocal n
         n += 1
-        ctx.update(shown=SHOWN, grade_name=grade_name, code_help=CODE_HELP)
+        ctx.update(shown=shown, grade_name=grade_name, code_help=CODE_HELP, lesson_css=lesson_css)
         if render:
-            render(template, path, index=SHOWN, **ctx)
+            render(template, path, index=shown, **ctx)
             return
         out = os.path.join(dist, path.strip('/'), 'index.html')
         os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -442,29 +449,44 @@ def build(dist, env=None, render=None):
             for g in GRADE_ORDER}
     page('courses/index.html', '/courses/', courses=courses, grid=grid, grades=GRADE_ORDER, subjects=SUBJECTS)
     for c in courses:
-        page('courses/course.html', c['url'], c=c)
+        secs = day_pages.load(c['slug'], {u['n']: u['url'] for u in c['units']})
+        day_pages.link_days(secs)
+        all_secs = [x for un in sorted(secs) for x in secs[un]]
+        for u in c['units']:
+            u['sections'] = secs.get(u['n'], [])
+            u['n_days_written'] = sum(len(x['days']) for x in u['sections'])
+        c['n_days_written'] = sum(u['n_days_written'] for u in c['units'])
+        c['n_units_written'] = sum(1 for u in c['units'] if u['sections'])
+    for c in courses:
+        page('courses/course.html', c['url'], shown=c['shown'], c=c)
+        all_secs = [x for u in c['units'] for x in u['sections']]
         for i, u in enumerate(c['units']):
-            page('courses/unit.html', u['url'], c=c, u=u, prev=c['units'][i - 1] if i else None,
+            page('courses/unit.html', u['url'], shown=c['shown'], c=c, u=u, prev=c['units'][i - 1] if i else None,
                  next=c['units'][i + 1] if i + 1 < len(c['units']) else None)
-    hide(dist)
+            for sec in u['sections']:
+                k = all_secs.index(sec)
+                page('courses/section.html', sec['url'], shown=c['shown'], c=c, u=u, s=sec,
+                     prev_s=all_secs[k - 1] if k else None, next_s=all_secs[k + 1] if k + 1 < len(all_secs) else None)
+                n += day_pages.copy_printables(dist, sec)
+    hide(dist, courses)
     return courses, n
 
 
-def hide(dist):
-    """Keep the course pages out of any upload and away from search engines until SHOWN (see the docstring)."""
-    if SHOWN:
-        return
+def hide(dist, courses=()):
+    """Keep hidden course pages out of any upload and away from search engines (see SHOWN_COURSES). Nothing shown:
+    all of courses/. Some shown: each hidden course's folder."""
+    hidden = ['courses/*'] if not SHOWN else ['courses/%s/*' % c['slug'] for c in courses if not c['shown']]
     ignore = os.path.join(dist, '.assetsignore')
     lines = open(ignore, encoding='utf-8').read().splitlines() if os.path.exists(ignore) else ['.assetsignore']
-    if 'courses/*' not in lines:
-        lines.append('courses/*')
+    lines += [x for x in hidden if x not in lines]
     with open(ignore, 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines) + '\n')
     headers = os.path.join(dist, '_headers')
     text = open(headers, encoding='utf-8').read() if os.path.exists(headers) else ''
-    if '/courses/*' not in text:
-        with open(headers, 'a', encoding='utf-8') as f:
-            f.write('/courses/*\n  X-Robots-Tag: noindex, nofollow\n')
+    with open(headers, 'a', encoding='utf-8') as f:
+        for x in hidden:
+            if '/%s\n' % x not in text:
+                f.write('/%s\n  X-Robots-Tag: noindex, nofollow\n' % x)
 
 
 # ------------------------------------------------------------------ the check
