@@ -207,3 +207,11 @@ Source: the read repair (DESK-ANSWERS 2026-11-30). No grade running, and no lane
 | A day, cleanup or sweep job could change a key after its read (read repair / day.txt, cleanup.txt, sweep.txt) | Day writers list the fault instead. Cleanup and sweep jobs raise the version and list the items for a new reader |
 | Ordinary supplies made on day 1, such as a pencil, stopped day skeletons as scored work (key rechecks / day_skeleton.py) | day_skeleton.py skips a short list of plain supply names |
 | A fixer gave `lesson.py build` page paths, and it started building every course (key rechecks / lesson.py) | `lesson.py build` refuses page paths |
+
+## Retool 15: KIT-VERSION 16 (2026-12-01)
+
+Source: L174, before the day lanes restart.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| Day skeletons stopped on some supplies, reference copies and fresh assessment packets (day skeleton rebuild / the materials data contract) | data.txt adds a `scored` column for new materials tables. day.txt follows the marks when writing days. |
