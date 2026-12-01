@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Facts Behind My Story
 
 ## What I checked
@@ -28,6 +29,7 @@ I invented Elena, the children and their exchange at the platform. The loose blu
 ## Before I publish
 
 I can use the keyboard to add the page title to my note. I can collaborate with a partner and exchange one comment about a source. I protect the evidence from mix-ups by tagging each fact with its source. Moreover, a reader can use that tag to find the passage I used.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

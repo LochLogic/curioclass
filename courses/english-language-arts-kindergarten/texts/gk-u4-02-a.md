@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Trees Help Our Community
+<!-- reading-text:end -->
 
 - text_id: gk-u4-02-a
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: days 129, 130, 133, 135, 137, 138, 139, 140, 142, 143, 146, 147, 148, 152, 155 and 157 (author-reason prompts use this text; comparison on days 131, 132, 139 and 147 uses it with gk-u4-02-b)
 - what it must carry: one stated point (trees help our community) and two stated reasons (shaded resting places; shelter for birds), each a whole sentence a child can point to; the point is stated in the first and the last pages; "because" links the reasons; the words community, shade, shelter, canopy, bark, trunk, branch, bench. The children never invent the author's reasons; they find the printed sentences
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -51,6 +54,7 @@ Trees help our community. They give shaded places to rest, and they give birds s
 Picture: The street from page 1 again. This time, a shaded bench, a bird on a branch, and a child watering a young tree are shown, each with a small circle around it.
 
 ---
+<!-- reading-text:end -->
 
 Sources
 - Urban trees give shade and a home for animals; they also help communities in other ways: US Forest Service, "Urban Forests", https://www.fs.usda.gov/managing-land/urban-forests , checked: 2026-11-19

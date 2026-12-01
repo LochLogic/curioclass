@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Tree Care Words
+<!-- reading-text:end -->
 
 - text_id: gk-u4-tcw
 - author: Curio Class
@@ -12,6 +14,7 @@
 - what each verse carries: an ordered action (First, Then, Last) so a child can point to the line that gives the order; two rhyme pairs; one two-syllable word that is really in the verse; an onset-rime pair; the cycle's mapped words in the lines; one true tree-care detail; words beyond the mapped and taught patterns are heard, never decoded; children are not asked to guess them
 - facts: tree-care details rest on Iowa State University Extension, Care of Newly-Planted Trees, https://yardandgarden.extension.iastate.edu/how-to/care-newly-planted-trees (checked: 2026-11-19): water when the soil is dry down a little and wet the whole root zone; mulch kept back from the trunk; many new trees need no stake, and a stake uses a wide flexible strap; check whether the root ball moves when the tree sways; watch the leaves for poor growth. Colorado State University Extension (Mulching Trees and Shrubs) and Utah State University Extension (Post-planting Tree Care) say the same about mulch and watering (surfaced in the search of 2026-11-19; not opened). No number of inches, gallons or years is given in the verses.
 
+<!-- reading-text:start -->
 ---
 
 ## Verse 1. A Drink for the Tree (day 119, cycle 19: of, have, from)
@@ -125,3 +128,4 @@ Last, she sits by her tree, like she did before.
 Picture: The girl pours water slowly from a can. In the last picture she sits with her back to the trunk.
 
 Hooks: order words: Then (page 2 line 1), Last (page 2 line 2); rhyme pairs bark/dark, more/before; two-syllable word: visit (vis-it, 2 syllables); onset-rime: bark (b + ark) and dark (d + ark); mapped words: she, her, like; tree-care detail: water slowly and visit the tree often so you can notice changes.
+<!-- reading-text:end -->
