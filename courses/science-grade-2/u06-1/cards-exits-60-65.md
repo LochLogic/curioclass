@@ -37,7 +37,7 @@ Each exit has picture cards every child touches and a spoken stem read once. The
 **Say (a):** "Touch the sentence the records support."
 **Key (teacher):** only the hooked seed stuck. Error D is touching every seed sticks.
 **Say (b):** "Say or draw one thing these records cannot tell us."
-**Key (teacher):** whether the seed would grow. An omission gets descriptive feedback.
+**Key (teacher):** any true thing the stick-or-fall records cannot tell us, such as whether the seed would grow, how far it moved, or what a real animal does. An omission gets descriptive feedback.
 
 ## Day 65 exit: a model moth
 
