@@ -184,9 +184,8 @@ s03-E2-in,Uses a centimeter for one inch,,,I,Uses a different unit benchmark.
 s03-P,One mark per distinct reading,,,F,Drops two separate observations.
 s03-P,Omits 9 on equal ticks,,,E,Skips a whole-number position.
 s03-C,More feet because a foot is larger,,,D,Confuses unit size and the number of units.
-s03-D,29 cm difference,,,H,Marks the whole longer length.
 s03-D,30 cm and 13 cm,,,C,Counts both endpoints as units even though the difference stays 17.
-s03-L,11 cm,37-26,11,G,Subtracts the joined parts.
+s03-L,37 − 26 = □,,,G,Writes a subtraction for a join.
 s03-SD,81 cm,,,H,Reports the longer whole as the comparison difference.
 s03-S1,31 cm,16+25-10,31,M,Drops the new ten.
 s03-S2,70 cm from 18 + 52 = □,18+52,70,K,Joins the two known states and puts the unknown at the end.
