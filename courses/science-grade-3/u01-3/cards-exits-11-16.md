@@ -16,7 +16,7 @@ A can rolls back and forth in a curved skate dip. Record: left side 9 cm up, bot
 
 ## Day 12
 
-A bucket hangs from a porch hook and is made shorter. Pat says it will stay on the left because it started there. The record: left, center, right, center.
+A bucket hangs from a porch hook. The string holding it is made shorter. Pat says it will stay on the left because it started there. The record: left, center, right, center.
 
 ## Day 13
 
@@ -24,4 +24,4 @@ One half sheet, two questions. 1: a wheeled cart at the bottom of a U-shaped tra
 
 ## Day 16
 
-One card, two questions. 1: a book on a desk with two about equal pushes touching it from opposite sides. 2: a bead hanging on a string, with the record far left, middle, far right, middle, far left.
+One card, two questions. 1: a book on a desk with two equal pushes touching it from opposite sides at the same time. 2: a bead hanging on a string, with the record far left, middle, far right, middle, far left.

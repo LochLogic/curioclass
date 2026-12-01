@@ -28,4 +28,4 @@ Invented for practice. Atlas card: Region X is cold in winter. Station card: it 
 
 ## Card E: protection
 
-Invented for practice. Goal: at least 4 of 6 paper figures stay dry. Limit: at most 7 tokens. A bus-stop cover costs 7 tokens. With it, 5, 5, 4 figures stay dry. Without it, 1, 1, 2. Does it have merit? Name one thing the trials do not show.
+Invented for practice. Goal: at least 4 of 6 paper figures stay dry. Limit: at most 7 tokens. A bus-stop cover costs 7 tokens. With it, 5, 5, 4 figures stay dry. Without it, 1, 1, 2. Does it have merit? Use the counts and the cost. Name one thing the trials do not show.

@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Item W fresh card (day 115, scored)
+# Item W fresh card (day 115)
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
@@ -20,4 +20,4 @@ Seasons are in this order: spring, summer, autumn, winter. Each season is a samp
 
 ## Your task
 
-Make a labeled table. Make a bar graph of the days with rain or snow, with a scale. Use all three measures to write what to expect in a season. Say how sure you are.
+Make a labeled table. Make a bar graph of the days with rain or snow, with a scale. Compare summer and winter using all three measures. Say what to expect, and how sure you are.

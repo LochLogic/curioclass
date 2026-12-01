@@ -16,15 +16,15 @@ My plan
 
 - I change only: ______
 - I keep the same: ______
-- I try each condition ______ times.
+- Our group tries each way ______ times.
 
-My trials (initials ______)
+My trials
 
-| Try | Pushes | Where the sled ended (whole cm) |
-|---|---|---|
-| 1 | about equal | |
-| 2 | one stronger | |
+| Try | Pushes | Initials | Where the sled ended (whole cm) |
+|---|---|---|---|
+| 1 | about equal | | |
+| 2 | one stronger | | |
 
 An unexpected result is written as it happened. Add a retest idea: ______
 
-Draw the arrows on the sled for both conditions. Write why one stayed and one moved.
+Draw the pushes on the sled for each try. Use your two readings to explain what happened in each try.
