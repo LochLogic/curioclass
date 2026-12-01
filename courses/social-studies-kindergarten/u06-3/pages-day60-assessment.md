@@ -59,15 +59,15 @@ Two unseen picture choices: a paper maze and a finger puppet. The teacher says t
 
 The same two cards; the child points to the one to make. Spoken: Why did you pick that one?
 
-## s06-E13 (ask-answer)
+## s06-E13 (ask and reply)
 
 Three new scenes, invented for practice, read aloud: scene one, a person pays a shopkeeper for a blank notebook; scene two, the shopkeeper accepts the payment and hands the notebook over; scene three, one child offers a marble for another child's toy dinosaur and the other child has not answered. Spoken: Ask me one question about one scene.
 
-## s06-E14 (ask-answer)
+## s06-E14 (ask and reply)
 
 The same three scenes. Spoken: What happens if the other child says no to the swap?
 
-## s06-E15 (ask-answer)
+## s06-E15 (ask and reply)
 
 The same scenes one and two. Spoken: In the notebook scene, who is the buyer and who is the seller?
 
