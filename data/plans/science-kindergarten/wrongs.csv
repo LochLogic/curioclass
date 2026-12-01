@@ -3,14 +3,14 @@ s01-X1,It slid by itself.,,,C,leaves out the touch
 s01-X1,Touches the card with the hand held away.,,,C,the motion begins with no touch
 s01-X1,Touches the cushion alone with the curved arrow.,,,C,the motion begins with no touch
 s01-X2,Use the big pram for the hard push.,,,A,changes the pram as well as the push
-s01-X2,Says what changes but names nothing kept the same.,,,A,"leaves out what to keep, so the pram could change too"
+s01-X2,Says what changes but names nothing kept the same.,,,,"names nothing kept; no register letter fits without a proposed extra change, record not yet seen"
 s01-X3,Says the gentle pull moved it farther.,,,,"reads the two stopping places the wrong way round; no register letter fits, record shown with help once the strips are laid side by side"
 s01-X3,A pull does not move the wagon.,,,B,no link from a pull to motion
 s01-X4,The box near the path turned it.,,,D,"a near object, not touching, is named as the cause"
 s01-X4,Says the ball turned by itself.,,,,"names no touch; no register letter fits, record not yet seen"
 s01-X4,Says a different ball turned toward the X.,,,F,a different object offered in place of a push direction
 s01-X5,The second bus rolled when it saw the first bus.,,,D,puts the cause before the touch
-s01-X5,Says nothing happened to the bus sitting still.,,,,"leaves out that a bump can start a resting object; no register letter fits, record shown with help once the touch card is placed"
+s01-X5,Says nothing happened to the bus sitting still.,,,,"leaves out that a bump can start a resting object; no register letter fits, record not yet seen; shown with help only if, once the touch card is placed, the child says the bus started at the touch"
 s01-X6,Says Pip changes the sled and the pull.,,,A,"changes two things, so the test is not fair"
 s01-X6,"Throw away the gentle-pull try, Pip was right.",,,E,drops a result that disagrees with the guess
 s01-X7,"Says the loaded cart moved on the gentle pull, like the empty cart.",,,E,passes over the gentle try that did not start the loaded cart
@@ -67,22 +67,22 @@ s02-F3b,Touches the big tree.,,,H,takes a tree for shelter in thunder
 s03-X20,Says a bigger ramp.,,,B,names a tool in place of what people want
 s03-X20,"Says just build it, with no want named.",,,A,starts to build before saying what is wanted
 s03-X21,Says build a longer ramp instead of stating the problem.,,,A,starts to build before finding out
-s03-X21,Says what color the car is.,,,,"a fact the problem cannot use; no register letter fits, record shown with help"
+s03-X21,Says what color the car is.,,,,"a fact the problem cannot use; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X22a,Touches yes.,,,C,takes a farther stop as a faster start
 s03-X22a,Says it went farther so it was faster.,,,C,takes distance for how it started
 s03-X22b,Lays the ramp on a tall stack of books.,,,,"not a low ramp; no register letter fits, record shown with help once one book is taken away"
-s03-X22b,Points the ramp away from the cup.,,,,"the ramp does not aim at the target; no register letter fits, record shown with help"
+s03-X22b,Points the ramp away from the cup.,,,,"the ramp does not aim at the target; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X22c,Points to the stickers or the ramp.,,,E,lets the look of the ramp outweigh the result
 s03-X22c,Says it looks good so it worked.,,,E,ignores the result picture
-s03-X23,"It will reach, because it reached before.",,,F,takes the successes for always
+s03-X23,"It reached before, so it always will.",,,F,takes the successes for always
 s03-X23,Says it will always reach.,,,F,one trial treated as proof
 s03-X23,Says it will reach and gives no picture.,,,,"no reason from the pictures; no register letter fits, record shown with help once a picture is pointed to"
 s03-X24a,"I move the bumper closer to the path, with a gap.",,,D,a nearby bumper is taken as the cause of the turn
-s03-X24a,Says make the truck go faster.,,,,"changes the truck, not the bumper; no register letter fits, record shown with help"
+s03-X24a,Says make the truck go faster.,,,,"changes the truck, not the bumper; no register letter fits, record not yet seen, or shown with help after a prompt"
 s03-X24b,Touches the mark well before the bumper.,,,D,places the turn before the contact
 s03-X25a,Touches the wide new shelf.,,,B,a favorite fix is named in place of the want
 s03-X25b,Says build a shelf now.,,,A,builds before finding out
-s03-X25b,Asks about something that has nothing to do with the box.,,,,record shown with help; the question goes on the not-on-this-page card
+s03-X25b,Asks about something that has nothing to do with the box.,,,,"record not yet seen, or shown with help after a prompt; the question goes on the not-on-this-page card"
 s03-X26a,Says the guide did what Pip wanted.,,,E,lets the look of the guide outweigh the result
 s03-X26a,Says the guide is neat and strong.,,,E,ignores the result picture
 s03-X26a,"Says it did not, with no picture as the reason.",,,,"no reason from the result; no register letter fits, record shown with help once the picture is pointed to"
@@ -92,10 +92,10 @@ s03-X28a,Says the guide is neat.,,,E,ignores the result picture
 s03-X28b,Touches a spot near the guide before the touch.,,,D,places the turn before the contact
 s03-P1a,Says build a wall now.,,,A,builds before finding out what is wanted
 s03-P1a,Asks something the cards do not hold.,,,,"kept on the not-on-this-page card; marked shown, never an error"
-s03-P1b,Draws the mark in the wrong place.,,,,no register letter; record shown with help
-s03-P1c,Touches the ball in the walking strip.,,,,no register letter; record shown with help
+s03-P1b,Draws the mark in the wrong place.,,,,"no register letter; record not yet seen, or shown with help after a prompt"
+s03-P1c,Touches the ball in the walking strip.,,,,"no register letter; record not yet seen, or shown with help after a prompt"
 s03-P2a,Draws a favorite ramp or tool and no want.,,,B,a tool is named in place of what people want
-s03-P2b,"Touches is tall, is red or is shiny.",,,,no register letter; a feature the wanted change does not need; record shown with help
+s03-P2b,"Touches is tall, is red or is shiny.",,,,"no register letter; a feature the wanted change does not need; record not yet seen, or shown with help after a prompt"
 s03-P2c,Says build first and find out after.,,,A,builds before finding out
 s03-M1a,Marks a start from where the ball stopped.,,,C,reads the stopping place as the start
 s03-M1b,"Says yes because it went farther, with no start watched.",,,C,takes distance for how it started
@@ -130,12 +130,12 @@ s04-X34b,Touches yes: the cow and the cat eat the same.,,,D,misses the different
 s04-X35b,"Says the hiker eats seeds, the same as the chipmunk.",,,D,misses the different foods
 s04-X36a,Touches the dry parking lot and says the duck can live anywhere.,,,E,separates the place from the need
 s04-X37a,Touches the cottage and says the house makes the water.,,,F,leaves out the source of the water
-s04-X37b,Says nothing and says a house means people do not need nature.,,,F,leaves people out of the system
+s04-X37b,Says a house means people do not need nature.,,,F,leaves people out of the system
 s04-X38a,Says nothing changed because plants cannot change things.,,,G,misses a plant change
 s04-X38a,Says I like the vine.,,,I,a liking offered as the reason
 s04-X38a,Says the vine covered the fence and names no need.,,,,"the need is left out; no register letter fits, record shown with help once light is pointed to"
 s04-X38b,Touches the person with the mower and says only people change things.,,,H,leaves animals out of the changes
-s04-X39a,Says the bird changed the sky or the chips.,,,G,misses the change the animal made
+s04-X39a,Says the bird changed the sky or the chips.,,,,misses the change the animal made; no register letter fits
 s04-X39a,Says the bird made a hole and names no need.,,,,"the need is left out; no register letter fits, record shown with help once the eggs are pointed to"
 s04-X39b,I like the woodpecker.,,,I,a liking offered as the reason
 s04-X40a,"Says nothing is left, or that it is the same on both spots.",,,J,ignores the pictured difference in what is left
@@ -175,7 +175,7 @@ s04-P37-1,Draws a line from the school to the tap and says the school makes the 
 s04-P37-2,Draws nothing and says people in a town do not need the land.,,,F,leaves people out of the system
 s04-P38-1,Circles the fence and says nothing changed.,,,G,misses an animal and a plant change
 s04-P38-2,Says I like the nest.,,,I,a liking offered as the reason
-s04-P39-1,Circles the bridge.,,,G,misses the change the animal made
+s04-P39-1,Circles the bridge.,,,,misses the change the animal made; no register letter fits
 s04-P39-2,Says I like the swallow.,,,I,a liking offered as the reason
 s04-P40-5,"Touches plan 2, or says the plans are the same.",,,J,ignores the pictured difference in what is left
 s04-P40-6,I like it.,,,I,a liking offered as the reason
@@ -233,7 +233,7 @@ s05-D3a,Marks without touching both patches.,,,,no comparison made; shown with h
 s05-D3b,It works because it is the nicest.,,,E,takes looks for evidence
 s05-P49-3,Adds a piece that stands beside the animal.,,,D,a roof beside the animal does not shade it
 s05-P50-4,"Yes, the one out longer shows it.",,,G,out longer is taken for the sun doing it
-s06-X55a,Touches the bottles.,,,,"a miscount with no stated belief; recounted with a partner, no letter"
+s06-X55a,"Makes six marks, counting the bottles too.",,,,"a miscount with no stated belief; recounted with a partner, no letter"
 s06-X55b,Says it stays where it fell.,,,A,treats the first place as permanent
 s06-X56a,"Asked for air, touches the bus.",,,,"takes the vehicle for the haze; shown with help, no letter"
 s06-X56b,Draws the litter pushed into the shrubs and says that keeps it safe.,,,C,moves the harm to living things
@@ -295,11 +295,11 @@ c1-W1b,Touches square 5 twice and says six.,,,F,counts one square twice
 c1-W2b,Says afternoons are always cooler.,,,G,makes a rule that the records contradict
 c1-W3b,Touches the shorter row because its squares are bigger.,,,,a comparison miss; sorts to no group
 c1-F1b,Asks what the weather was yesterday.,,,L,asks the forecast about the past
-c1-F2b,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record shown with help"
+c1-F2b,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record not yet seen, or shown with help after a prompt"
 c1-F4b,Says the page means the storm must come.,,,H,takes a forecast for a guarantee
 c1-F4b,Says every town has the same storms.,,,I,ignores the town rows
 c1-F3b,Touches stay out until thunder.,,,J,waits for danger before getting ready
 c1-F3b,Touches stand under a tree.,,,K,takes a tree for shelter
 s01-E2b,Says faster when the marks show about the same.,,,E,lets the guess replace the result
-s04-N4a,Puts the seeds with the turtle.,,,,a first-try wrong order; shown with help
+s04-N4a,Puts the seeds with the turtle.,,,,"a first-try wrong order; not yet seen, no letter"
 s05-D2c,"Says warmer, because it is covered.",,,,no register letter; shown with help

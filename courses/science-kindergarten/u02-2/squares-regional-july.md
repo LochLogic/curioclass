@@ -16,5 +16,3 @@ Two long rows of small squares, one for Denver and one for Seattle, for the mont
 **Seattle row.** No squares, only the empty row and the caption.
 
 **Model.** Lay the two rows side by side. Say: "Denver has more squares than Seattle." Say aloud: this counts days with thunder reported at a station, not damage, and it is not a rule for every day. Take one question for each of which place, how many, when, and point to the answer.
-
-**Held back.** The August 2023 rows (Denver ten squares, Seattle none) are for the day 17 exit and the June 2023 rows (Denver eleven, Seattle none) are for the day 19 assessment. Do not print them for teaching.

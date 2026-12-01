@@ -11,7 +11,7 @@ Pre-cut for each table. Plain black line drawings on white, thick lines, no shad
 
 ## Three place pictures (on paper, about half a page each)
 
-- **The forest.** Tall trees close together, shade between them, a stream along one side, and at the edge where the trees open a strip of grass beside the stream (where the deer stands).
+- **The forest.** Tall trees close together, deep shade between them with no grass under them, a stream along one side, and at the edge where the trees open a strip of grass beside the stream (where the deer stands).
 - **The meadow.** Open grass in the sun with scattered flowers, a small rain cloud above with drops falling on the grass, and no pond or stream in view.
 - **The pond.** A round pond with plants growing at its edge and in the water.
 
