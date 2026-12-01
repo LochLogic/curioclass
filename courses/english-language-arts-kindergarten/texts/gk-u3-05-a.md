@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # The Oak (Tree Texts, part a)
+<!-- reading-text:end -->
 
 - text_id: gk-u3-05-a (part of gk-u3-05, Tree Texts: Oak and Sugar Maple)
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: days 92 (whole), 93, 94, 96, 100, 101, 106 (further reading) and 116
 - what it must carry: the topic named at the start (an oak); the acorn as food for squirrels and jays (the animal-piece source sentences); roots take water from soil; birds rest and nest on its branches (shelter); oak wood is hard and makes chairs (a resource); the words oak, acorn, branch, shelter, habitat, resource, wood; an acorn can grow into a new oak
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -49,6 +52,7 @@ So an oak gives acorns to squirrels and jays, shelter to birds, and wood to peop
 Picture: A wooden chair and a table in a bright room. A girl and her grandfather sit at the table.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - USDA Forest Service, Fire Effects Information System, white oak (acorns eaten by squirrels, blue jays and many other animals; large oaks give dens, perches and nest sites; crown gives shelter to tree squirrels; hard strong wood used for furniture; trees live up to about 600 years; sprouted acorns). https://research.fs.usda.gov/feis/species-reviews/quealb checked: 2026-11-19

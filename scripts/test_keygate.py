@@ -1,4 +1,4 @@
-"""Tests for the key-read gate (2026-11-30): a unit's days start only after a recorded pass. Changes nothing in the repo.
+"""Tests for the key-read gate and the picture draw before a read. Changes nothing in the repo.
 
     python -X utf8 scripts/test_keygate.py
 """
@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -101,6 +102,72 @@ def test_steps():
     ok('the read tables are committed with the job', 'data/plans/reads.csv' in cl.SHARED_OK)
 
 
+def test_draw():
+    class DrawLane(Fake):
+        def __init__(self, root, unit, directions_tag, exits, clear):
+            super().__init__(root)
+            self.pause_until = 0
+            self.step = dict(course='x', num='010', kind='KEY', detail='u' + unit, file='key.txt', gate=None)
+            self.events, self.exits, self.clear = [], iter(exits), clear
+            job = root / 'x' / 'key.txt'
+            job.parent.mkdir()
+            job.write_text('reader job', encoding='utf-8')
+            path = root / '_scratch' / 'keyread' / ('directions-x-%s.md' % directions_tag)
+            path.parent.mkdir(parents=True)
+            path.write_text('student directions', encoding='utf-8')
+
+        def queue(self, course):
+            return [self.step], ''
+
+        def py(self, *args):
+            self.events.append(args)
+            code = next(self.exits)
+            return code, 'made 0, already there 0, failed %d' % code
+
+        def wait_for_lead(self, key, why):
+            self.events.append(('wait', key, why))
+            if self.clear:
+                self.mark(key)
+            return self.clear
+
+        def codex(self, step, text, model):
+            self.events.append(('reader',))
+            return dict(limit=False, last='finished')
+
+        def commit(self, *args):
+            return ''
+
+        def usage_row(self, *args):
+            pass
+
+        def wait_for_pass(self, course, units):
+            self.events.append(('pass', course, units))
+            return True
+
+    def run(unit, directions_tag, exits, clear):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            lane = DrawLane(root, unit, directions_tag, exits, clear)
+            with patch.multiple(cl, ROOT=root, LANES={'math': ['x']}, claimed=lambda *a: [],
+                                unpassed=lambda *a: ['no read'], keep_awake=lambda *a: None, porcelain=lambda: []):
+                lane.run()
+            return lane.events
+
+    draw = ('scripts/keyread.py', 'draw', 'x')
+    events = run('3', 'u03', [0], False)
+    ok('a KEY job draws its unit with the exact directions file before the reader',
+       events == [draw + ('3', '--directions', '_scratch/keyread/directions-x-u03.md'), ('reader',), ('pass', 'x', ['3'])],
+       events)
+    events = run('C', 'uC', [1], False)
+    ok('a failed draw waits for the lead and never starts the reader',
+       len(events) == 2 and events[0] == draw + ('C', '--directions', '_scratch/keyread/directions-x-uC.md')
+       and events[1][:2] == ('wait', 'x:010:draw') and 'failed 1' in events[1][2], events)
+    events = run('C', 'u03', [1, 1, 0], True)
+    ok('the lane waits on each failure and retries draw after the lead clears it',
+       [event[:2] for event in events[1::2]] == [('wait', 'x:010:draw'), ('wait', 'x:010:draw-2'), ('reader',)]
+       and events[::2] == [draw + ('C',)] * 3 + [('pass', 'x', ['C'])], events)
+
+
 def queue_order(subj, course):
     with tempfile.TemporaryDirectory() as d:
         a = argparse.Namespace(subject=subj, courses=[course], out=d, probe=False, texts=False, read_units=4,
@@ -149,6 +216,7 @@ def main():
     test_unpassed()
     test_wait()
     test_steps()
+    test_draw()
     for subj, course in (('math', 'math-grade-2'), ('science', 'science-grade-4')):
         queue_order(subj, course)
     test_small()

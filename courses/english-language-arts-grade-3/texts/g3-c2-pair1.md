@@ -12,6 +12,7 @@ days: 157
 
 Teacher note. Cold. Same author and characters as chapter 2 (g3-c2-pair2). Picture for chapter 1: Pip sits alone on the porch step with her chin on her hands and her shoulders slumped. The shelf behind her is full. Long orange shadows cover the street.
 
+<!-- reading-text:start -->
 # A Shelf for Neighbors (Pip, chapter 1)
 
 Chapter 1: A Shelf for Neighbors
@@ -23,3 +24,4 @@ Pip sat on the step and waited. Morning passed. Noon passed. Nobody came, and he
 "Be patient," said Gran. "A shelf is like a garden."
 
 At dusk a boy stopped. He picked a book with a red cover. Pip's heart did a flip, and she grinned.
+<!-- reading-text:end -->

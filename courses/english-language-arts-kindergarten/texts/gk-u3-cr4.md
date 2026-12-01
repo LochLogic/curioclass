@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Log in a Pond
+<!-- reading-text:end -->
 
 - text_id: gk-u3-cr4
 - author: Curio Class
@@ -14,6 +16,7 @@
 - kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag; no exit card reuses this reader's title or nouns
 - note on the plan: A Log in a Pond (plan title kept; adult reads the title, so pond is never decoded)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -64,11 +67,14 @@ Picture: Dot on the log, tail wagging; Tom smiling on the bank.
 ---
 
 New words and the pattern each one practices:
+<!-- reading-text:end -->
 
 - log, dog, hop, top, got, Tom, Dot, bob, nod: short o, one consonant each side
 - on: short o, a vowel-consonant word
 - or, for: mapped words taught this cycle (day 102)
 
+<!-- reading-text:start -->
 High-frequency words in the body: a, for, has, is, it, or, the.
+<!-- reading-text:end -->
 
 Teacher notes: a story, invented for practice; no real-world facts beyond what a child already knows. Every word of the body was checked against the letters, patterns and mapped words taught by day 102.

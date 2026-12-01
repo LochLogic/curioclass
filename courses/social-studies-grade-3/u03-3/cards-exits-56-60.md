@@ -11,10 +11,10 @@ Print "invented for practice" in small letters at the bottom of each card. Each 
 
 ## Day 56: Gardener Card
 
-A gardener can weed her beds or re-pot her herbs. She cannot do both today. Weeding makes the beds look neat. Re-potting pays $6.
+A gardener has one hour before she goes home. Weeding her beds takes one hour. Repotting her herbs also takes one hour. Weeding makes the beds look neat. Repotting pays $6.
 
 Ask 1: Gardener Card, invented. Name one benefit of weeding.
-Ask 2: Gardener Card. What does she give up if she weeds?
+Ask 2: Gardener Card. If she weeds, which other job does she give up?
 
 ## Day 57: Reading Corner Card
 

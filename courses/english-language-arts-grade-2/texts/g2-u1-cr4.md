@@ -25,6 +25,7 @@ Words checked against the patterns taught by day 17:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # A Light Up High
 
 **Page 1.** Kay has a light. It is tiny, but it is bright.
@@ -54,6 +55,7 @@ Words checked against the patterns taught by day 17:
 **Page 7.** "That is the right spot," said Ray.
 
 *Picture: Ray and Kay look up at the shining lamp.*
+<!-- reading-text:end -->
 
 ## Sources
 

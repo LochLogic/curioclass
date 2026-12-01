@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Closed Notebook and The Covered Page
 
 *Invented for practice.*
@@ -24,6 +25,7 @@ The first drops struck my notebook as the adult leader called us to the shelter.
 ## D2. The Covered Page
 
 Ana noticed rain on her partner's open notes. She wanted to hurry to the shelter, but first she said, "Cover your page. We'll go together." With the adult leader beside them, they carried the covered notebook under the roof. Ana's later note read, "The record remained legible because the group protected it from rain." She had left her own last sentence unfinished. Helping had delayed her ending, yet saved the observations that both partners needed.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

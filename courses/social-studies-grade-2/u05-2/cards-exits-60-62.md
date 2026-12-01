@@ -20,10 +20,10 @@ Credit line: "Venture Smith, A Narrative of the Life and Adventures of Venture, 
 ## Day 61 exit card: Seminole Card
 
 Credit line: "Seminole Nation of Oklahoma, Our Story page, and National Park Service, Trail of Tears National Historic Trail, read November 2026. Summary by Curio Class."
-**Card line:** "Officers of the United States government told Seminole families to leave their homes in the Southeast, and the families were made to go west."
+**Card line:** "Officers of the United States government told Seminole families to leave their homes in the Southeast, and the families were made to go west. The Seminole Nation of Oklahoma tells this history on its own website today."
 **Picture:** A homeland map with an arrow west. No people shown.
 **Mark:** Circle chosen or forced.
-**Spoken, the six one at a time:** "The Seminole families were forced west. Is the Seminole Nation gone, or here today?"
+**Spoken, the six one at a time, after every child has marked:** "Who tells this history today? Is the Seminole Nation gone, or here today?"
 
 ## Day 62 exit card: Route Card
 
