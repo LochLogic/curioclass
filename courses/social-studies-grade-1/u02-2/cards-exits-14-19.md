@@ -13,7 +13,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** Two cards side by side. Left: a drawn map of a made-up old town, a river, a bridge and six small houses. Right: a recording icon (a small speaker) beside a drawing of a made-up person with a speech mark. Under each card, three small circles to mark: a map picture, a camera picture and a mouth-and-sound picture, with the words map, photograph, story people tell.
 
-**Mark:** Circle each card's kind. **Spoken:** "Is either card a real clue from the past?"
+**Mark:** Circle each card's kind. **Spoken:** "A child says, 'This bridge was in a real town long ago.' Can these cards tell us that for sure?"
 
 ## Day 15 exit card: our school's yard
 
