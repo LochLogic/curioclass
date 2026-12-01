@@ -554,3 +554,47 @@ s08-R-count,12 on the complete grid from counting the rim.,5+5+1+1,12,F,Omits th
 s08-A,9 from 5 + 4.,5+4,9,C,Adds dimensions in place of objects.
 s08-A,40 from the two complete directional counts.,20+20,40,D,Counts each mark twice.
 s08-A-groups,Maps two addends to the same objects.,,,D,Assign here only if the equation did not already show the same duplication.
+s09-X149,7,7+7-7,7,E,Use the front count and total. Accept any independent mental route.
+s09-X149b,25,18+7,25,N,"If a child checks their own wrong cabin count and identifies a mismatch with 7, credit the check."
+s09-X150,20 m and 25 m,,,I,The requested unit is centimeters. Return the untouched first estimate and revisit the checked centimeter reference.
+s09-X150c,19 cm and 26 cm,18+1|25+1,19|26,H,"Compare against the calibrated copy. Note missing units only once. If no calibrated copy or replacement exists, leave the measurement evidence open."
+s09-X150d,7 cm,25-18,7,B,Allow any true equivalent open equation and result for the child’s own readings.
+s09-X150e,43 cm,18+25,43,B,Allow any true equivalent open equation and result for their own readings. A tie has difference zero.
+s09-X151,"14 cm, 18 cm, 18 cm",13+1|17+1|17+1,14|18|18,H,Judge measured lengths against the verified strips. Note a missing unit only once.
+s09-X151b,Only one mark at 17,,,J,Judge scale spacing and all of the child’s own readings. Stack ties. Extend the ticks at the same spacing if needed.
+s09-X152b,79,7*10+9,79,K,Use the given drawing. Preserve the zero tens place.
+s09-X153b,Always carry,,,L,"Credit a valid drawing, both supported totals or another place-value explanation."
+s09-X154,816,579+247-10,816,F,Accept any drawn decomposition that accounts for all of both addends and the result.
+s09-X154b,31,(6-3)*10+(9-8),31,G,Any correct independent strategy works. Mark support separately.
+s09-X155,74,58+26-10,74,F,Take the first answer while the second panel is covered. Credit any independent route.
+s09-X156c,109,71+38,109,B,Accept a sound drawing or equation. Record a repeated misread only once.
+s09-X156d,Cross it out because that is the rule,,,L,Credit a marked link from a ten to ten ones or another valid equality reason.
+s09-X157b,From 0 to 19,,,M,"Credit the correct start, direction and end. Read the line left to right."
+s09-X158b,44 low notes,33+11,44,B,"Accept an equivalent open equation. If the selection was wrong, note an equation consistent with their tape separately."
+s09-X158d,22 notes in all,33-11,22,A,Use the counts in the child’s own drawing. A stop after the first step is recorded once.
+s09-X159,Asks how many remain,,,O,Accept any single-actor classroom scene with an answerable start question. Record neutral dictation as support.
+s09-X159b,17 first,36-19,17,B,Accept any coherent drawing showing the whole. Note a drawing consistent with the child’s own story separately if the story misplaced the unknown.
+s09-X160,26 tiles,35-9,26,A,Credit the requested removal. Count an intermediate-value substitution only once.
+s09-X160b,"44 before the addition, then 4 removed",48-(35+9),4,B,Accept valid forward or backward marks for both actions. Assess the two relationships separately from a carried arithmetic slip.
+s09-S,Two additions,,,B,The second action adds where the expression removes.
+s09-S-question,Question stops after the first action,,,A,Asks for the intermediate quantity.
+s09-S-equation2,59 as the final result,37+22,59,A,Stops after the addition. Do not record the same stop twice.
+s09-Q1,14,26-12,14,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q2,92,63+29,92,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q3,106,67+39,106,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q4,120,87+33,120,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q5,80,56+24,80,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q6,16,29-13,16,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q7,3,26-23,3,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q8,97,79+18,97,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q10a,74,46+28,74,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q11,22,34-12,22,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q12,90,67+23,90,B,Applies the other operation to the known quantities without matching the situation.
+s09-Q13,5,26-21,5,D,Uses the comparison word as an operation cue.
+s09-Q14,63,54+9,63,D,Uses the comparison word as an operation cue.
+s09-Q9,31 and 24,31+24,55,C,The selected parts total one more than the whole.
+s09-X150c,18 and 25 with no units,,,I,Measured lengths have no unit labels.
+s09-X151,"13, 17, 17 with no units",,,I,Readings have no unit labels.
+s09-X148,12,6+6,12,E,Record the whole before turning the card. A smaller double counts only when it includes the extra part.
+s09-X148b,32,19+13,32,N,"Use the child’s whole if it is at least 13. Credit its correct undo; if it is below 13, leave this open."
+s09-X155b,874,858+26-10,874,F,"Accept a drawing or equivalent marks. If the first value is wrong but the 800 link is sound, credit the link and count the first error once."

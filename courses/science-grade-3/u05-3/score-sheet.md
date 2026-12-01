@@ -15,7 +15,7 @@ Scored outside class, after day 95 and after day 96. Score the fresh check-day w
 1. Uses the shells and the tracks to favor a shoreline with land nearby.
 2. Uses both outcrops without claiming water covered the whole plain.
 3. Reads sizes as evidence of the organism: track length is not body length, the trunk piece a minimum.
-4. Orders the trunk after the tracks, with the undisturbed condition, and gives no order for the same-level shells and tracks.
+4. Orders the trunk after the tracks, with the undisturbed condition, and gives no order for the shells and tracks in one layer.
 5. Tells the extinct shell form from all shellfish.
 6. Builds the model from the finds and keeps long history apart from a week of weather.
 
@@ -23,7 +23,7 @@ Scored outside class, after day 95 and after day 96. Score the fresh check-day w
 
 7. Explains that the cold spell stops some plants flowering.
 8. Uses the records to tell moving, dying and arrival with reproduction.
-9. Models the cold-to-plant and flower-to-pollinator arrows.
+9. Shows how cold could change flowering and how that could change moth visits. Gives a clue from the records for each arrow.
 10. Supports the low cover with both goal counts.
 11. Compares both costs and the height limit.
 12. Qualifies the claim with any limit the trials support: model trials, one trial of each, or not every organism benefits.
