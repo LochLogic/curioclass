@@ -8,7 +8,7 @@ credit: ours
 
 # Section 3.3 teacher answer key
 
-Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Blank work receives a component note. Preserve original observations and revisions.
+Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Preserve original observations and revisions.
 
 ## s03-X48
 
@@ -22,7 +22,7 @@ Meets: Find out whether the receiver can tell the marks apart across the room. B
 
 For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries.
 
-Show both meanings and how consecutive messages are separated for each code. | Use paper and at most one steady light. The receiver can distinguish shapes without counting repeated displays. | Shape: generate two visual codes.
+For each code, show two distinguishable meanings and an observable paper signal for the ending. | Accept paper-only and other feasible codes using at most one steady light, without counting repeated displays. | Shape: generate two visual codes.
 
 Meets: For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 

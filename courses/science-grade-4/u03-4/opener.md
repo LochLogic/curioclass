@@ -26,4 +26,4 @@ Before class, print only that day's student pages, its reserved exit sheet, and 
 
 Use the formative record's three categories. Preserve originals and second-color revisions. Assessment points go only on ../u03-1/assessment-record.md. No public grading or child used as a mistake example.
 
-Use pond-model.md only during day 54 Anchor consensus. X54b alone is the exit. On day 55 print assessment-answer-key.md and ../u03-1/assessment-record.md for the adult. Review retest from unit 2 and consensus from unit 1.
+Use one pond record from Side 2 of d054.md during Anchor consensus. Use exit-d054.md for the separate grid exit. On day 55 print the two-sided student page from d055.md. Print assessment-answer-key.md and ../u03-1/assessment-record.md for the adult. Review retest from unit 2 and consensus from unit 1.

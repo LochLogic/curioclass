@@ -13,7 +13,7 @@ Name: __________ Date: __________
 
 Invented for practice. A dock keeper sends HOLD or GO to a boat.
 
-Limits: patterned cards, one flashlight, no sound. Pass: five correct within 40 seconds.
+Limits: patterned cards, one flashlight, no sound. Pass: eight correct within 40 seconds.
 
 | Code | HOLD | GO | Gaps |
 |---|---|---|---|
@@ -22,8 +22,8 @@ Limits: patterned cards, one flashlight, no sound. Pass: five correct within 40 
 
 | Condition | A | B |
 |---|---|---|
-| Shade | 5, 22 | 5, 32 |
-| Daylight | 1, 22 | 5, 34 |
+| Shade | 8, 22 | 8, 32 |
+| Daylight | 1, 22 | 8, 34 |
 
 Each result lists correct messages, then seconds.
 

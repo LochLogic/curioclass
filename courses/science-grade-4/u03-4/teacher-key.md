@@ -14,9 +14,11 @@ X54a is supported. X54b is the exit. Score earlier work with assessment-answer-k
 
 ## s03-X51
 
-Q alone passes: five correct in 19 seconds, within 25. P fails accuracy despite its shorter time.
+Q passes because all six are correct in 19 seconds, within 23 seconds.
 
-Diagnostic letters: C.
+Identify Q. | Use both six correct and 19 seconds within the 23-second limit as evidence.
+
+Does not meet: P wins because 12 seconds is fastest (C).
 
 ## s03-X52
 
@@ -28,11 +30,11 @@ Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-X53
 
-Shorter pauses could save time but make messages harder to separate. Try the changed A in quiet and conversation. In each setting, check for all five correct within 35 seconds. Reasoning from the old times can support a prediction only.
+Shorter pauses could save time but make messages harder to separate. Try the changed A in quiet and conversation. In each setting, check for all nine correct within 35 seconds. Reasoning from the old times can support a prediction only.
 
 Explain a possible time saving and a plausible accuracy risk. | Retest the changed code in both conditions, checking correct messages and the time limit.
 
-Does not meet: Shorter pauses guarantee success without more tests. (error D).
+Does not meet: Shorter pauses guarantee success without more tests. (error D). Ignoring correct reception in the retest is error C.
 
 ## s03-X54a
 
@@ -50,7 +52,7 @@ Diagnostic letters: E.
 
 ## s03-T53-alternatives
 
-For example: checked card HOLD/plain GO, blank gaps; triangle HOLD/star GO, blank gaps. Other distinguishable feasible complete alternatives accepted.
+For example, use a checked card for HOLD and a solid star for GO in one code. Use an outline triangle for HOLD and two rings for GO in another. Show a blank card after every message. Accept other feasible codes with distinguishable meanings and visible endings.
 
 Diagnostic letters: E, F.
 
@@ -62,7 +64,7 @@ Diagnostic letters: C, D.
 
 ## s03-T53-trials
 
-Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all five arrive correctly within 40 seconds.
+Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all eight arrive correctly within 40 seconds.
 
 Two points: one for testing each alternative in both conditions and one for recording accuracy and time against the criteria. A prospective plan supplies uncertainty; no separate disclaimer is needed.
 
@@ -70,7 +72,7 @@ Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-T53-improvement
 
-For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check five correct within 40 seconds in each condition.
+For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition.
 
 Two points: one for a feasible change addressing A’s contrast failure with allowed materials and one for a retest in both conditions against both criteria. Accept any feasible contrast repair.
 

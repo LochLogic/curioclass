@@ -14,19 +14,19 @@ Use ../u03-1/assessment-record.md for the binary component marks.
 
 ## s03-E1
 
-B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird.
+B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird.
 
 Height 2: one for correct comparison of all three and one for matching marks. | Spacing 2: one for correct comparison of all three and one for matching marks. | Bird motion 2: one for each moment’s consistent local position across the model. | Energy 2: one for showing energy travels and one for tying that to the recorded bobbing. | Judge feature marks independently from the written comparisons and the energy link from the student’s stated observation. | No points for day 55 additions.
 
-Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-E2-alternatives
 
-For example: checked card HOLD/plain GO, blank gaps; triangle HOLD/star GO, blank gaps. Other distinguishable feasible complete alternatives accepted.
+For example, use a checked card for HOLD and a solid star for GO in one code. Use an outline triangle for HOLD and two rings for GO in another. Show a blank card after every message. Accept other feasible codes with distinguishable meanings and visible endings.
 
 Two points: one per complete feasible alternative with both meanings and boundaries. | No points for day 55 additions. | Shape: select earlier revised individual evidence for first scoring; no new written response.
 
-Meets: For example: checked card HOLD/plain GO, blank gaps; triangle HOLD/star GO, blank gaps. Other distinguishable feasible complete alternatives accepted. | Does not meet: Any receiver understands marks without a shared rule. (error E).
+Meets: For example, use a checked card for HOLD and a solid star for GO in one code. Use an outline triangle for HOLD and two rings for GO in another. Show a blank card after every message. Accept other feasible codes with distinguishable meanings and visible endings. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 
 ## s03-E2-comparison
 
@@ -38,19 +38,19 @@ Meets: B alone meets accuracy and time in both. A passes shade but fails dayligh
 
 ## s03-E2-trials
 
-Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all five arrive correctly within 40 seconds.
+Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all eight arrive correctly within 40 seconds.
 
 Two points: one for testing each alternative in both conditions and one for recording accuracy and time against the criteria. A prospective plan supplies uncertainty; no separate disclaimer is needed. | No points for day 55 additions.
 
-Meets: Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all five arrive correctly within 40 seconds. | Does not meet: Success in one condition proves success everywhere. (error D).
+Meets: Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all eight arrive correctly within 40 seconds. | Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-E2-improvement
 
-For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check five correct within 40 seconds in each condition.
+For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition.
 
 Two points: one for a feasible change addressing A’s contrast failure with allowed materials and one for a retest in both conditions against both criteria. Accept any feasible contrast repair. | No points for day 55 additions.
 
-Meets: For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check five correct within 40 seconds in each condition. | Does not meet: Success in one condition proves success everywhere. (error D).
+Meets: For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check eight correct within 40 seconds in each condition. | Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-E2-encode
 

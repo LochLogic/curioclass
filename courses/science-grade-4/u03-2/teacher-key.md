@@ -20,27 +20,27 @@ Meets: The fabric dot moves up and down. The cart dot moves back and forth. The 
 
 ## s03-X46
 
-Both rings move near their markers. X has higher waves from rest and the same peak spacing as Y. The pattern and energy travel onward.
+X’s ring rises and falls beside its mark rather than sliding to the wall. Y’s ring rises and falls at the surface rather than sinking. X has higher peaks from rest and the same peak spacing as Y. Peaks move onward, showing the pattern and energy travel.
 
-Repair both ring journeys and distinguish local motion from traveling pattern and energy. | Show greater X amplitude with equal peak spacing and cite evidence from the records. | Shape: repair two faulty ring models.
+Show both rings rising and falling locally at the surface. | Show higher peaks in X, with equal peak spacing, and label onward pattern and energy. | Support the repairs with drawn or written frame details, such as ring positions, rest lines, peak spacing or advancing peaks. | Shape: repair two faulty ring models.
 
-Meets: Both rings move near their markers. X has higher waves from rest and the same peak spacing as Y. The pattern and energy travel onward. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets: X’s ring rises and falls beside its mark rather than sliding to the wall. Y’s ring rises and falls at the surface rather than sinking. X has higher peaks from rest and the same peak spacing as Y. Peaks move onward, showing the pattern and energy travel. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X47
 
-Replace the point arrow with local up and down motion. The point changes height beside the same mark. A separate rightward arrow shows the pattern and energy traveling.
+Show the point rising and falling beside the same mark. The frames show the point above and below rest at that mark. Label the pattern and energy moving right.
 
-Correct the local arrow. | Cite positions beside the fixed mark and show onward pattern and energy separately. | Shape: repair a point-motion model using evidence.
+Show both up and down motion near the fixed mark, using arrows or successive positions. | Cite observed positions that support the repair. | Show onward pattern and energy separately. | Shape: repair a point-motion model using evidence.
 
-Meets: Replace the point arrow with local up and down motion. The point changes height beside the same mark. A separate rightward arrow shows the pattern and energy traveling. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets: Show the point rising and falling beside the same mark. The frames show the point above and below rest at that mark. Label the pattern and energy moving right. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-T46-model
 
-B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird.
+B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird.
 
 Independent day 46. Revise day 47 after written feedback. First score on day 55. | Height 2: one for correct comparison of all three and one for matching marks. | Spacing 2: one for correct comparison of all three and one for matching marks. | Bird motion 2: one for each moment’s consistent local position across the model. | Energy 2: one for showing energy travels and one for tying that to the recorded bobbing. | Judge feature marks independently from the written comparisons and the energy link from the student’s stated observation.
 
-Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
+Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. At its mark in each record, the bird is above rest at moment 1 and below at moment 2. It moves less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-P45-motion
 

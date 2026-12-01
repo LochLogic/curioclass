@@ -8,7 +8,7 @@ credit: ours
 
 # Section 3.1 teacher answer key
 
-Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Blank work receives a component note. Preserve original observations and revisions.
+Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Preserve original observations and revisions.
 
 ## s03-X42
 
@@ -28,11 +28,11 @@ Meets: B has higher waves from rest and wider peak spacing than A. Its float mov
 
 ## s03-X44
 
-Keep equal amplitude from rest and different peak spacing. Show local tag motion separately from onward pattern and energy.
+Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward.
 
-Equal amplitude, unequal wavelength. | Local tag motion and separate traveling pattern and energy. | Shape: repair a comparative rope model.
+Show equal rest-to-peak heights and greater peak-to-peak spacing in S. | Show local tag motion and separate traveling pattern and energy. | Shape: repair a comparative rope model.
 
-Meets: Keep equal amplitude from rest and different peak spacing. Show local tag motion separately from onward pattern and energy. | Does not meet: Wider peak spacing always makes waves taller. (error B).
+Meets: Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward. | Does not meet: Wider peak spacing always makes waves taller. (error B).
 
 ## s03-P42-observe
 

@@ -211,28 +211,28 @@ C-P41-question,Which speed is best?,,,C,Error C: observable outcome absent.
 s03-X42,The marked material travels to the far end with a crest.,,,A,Feedback only: note the initial idea separately. It can still count as represented at both moments.
 s03-X43,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X43,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X44,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
+s03-X44,Wider peak spacing always makes waves taller.,,,B,Treats height and spacing as inseparable. The repair must keep equal heights and show wider spacing in S.
 s03-X44,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X45,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
-s03-X46,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X46,The marked material travels to the far end with a crest.,,,A,Confuses local ring motion with onward pattern and energy. Compare both observed ring positions before judging either repair.
 s03-X46,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X47,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X47,The marked material travels to the far end with a crest.,,,A,Treats the painted point as traveling with the pattern. Check up and down positions against its fixed mark.
 s03-X48,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings. An order is needed only when several marks carry an ordered message.
 s03-X48,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-X49,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-X49,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A paper-only code can meet all limits.
 s03-X49,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-X50a,Digits can be read in any order.,,,E,Disregards agreed order.
 s03-X50b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-X51,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
+s03-X51,The fastest code wins even with wrong messages.,,,C,Chooses the shorter duration and ignores the six-correct requirement.
 s03-X52,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-X53,Choose B for speed; correct messages are unnecessary.,,,C,"Error C: explicitly discards the accuracy criterion, even though the chosen system is B. A bare B is insufficient evidence of comparing both criteria."
-s03-X53,Shorter pauses guarantee success without more tests.,,,D,Error D: extends the old test evidence to an untested changed system.
-s03-X54a,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X53,Choose B for speed; correct messages are unnecessary.,,,C,Ignores accuracy when planning how to judge the retest.
+s03-X53,Shorter pauses guarantee success without more tests.,,,D,Extends the old test evidence to the changed code without retesting in both settings.
+s03-X54a,The marked material travels to the far end with a crest.,,,A,Confuses the raft changing height near its mark with the peaks moving onward.
 s03-X54a,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-X54b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-T46-model,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-T46-model,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
 s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A blank ending must be distinguishable from both message cards.
 s03-T53-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
 s03-T53-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
@@ -241,9 +241,9 @@ s03-T53-improvement,Success in one condition proves success everywhere.,,,D,Exte
 s03-T53-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T53-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-E1,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-E1,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
 s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings or a visible ending. A blank ending must be distinguishable from both message cards.
 s03-E2-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
 s03-E2-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
