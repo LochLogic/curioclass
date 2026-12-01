@@ -16,11 +16,11 @@ Invented for practice. One hot summer, ten elephants with big ears and ten with 
 
 ## Day 65
 
-Invented for practice. White paper bugs on a white cloth are hard to find. Mina says red bugs on the white cloth hide best, because red is bright. Does this record show Mina is right? What would you test on the white cloth?
+Invented for practice. White paper bugs on a white cloth are hard to find. Mina says red bugs on the white cloth hide best, because red is bright. Does this record show Mina is right? How would you make a fair test of Mina's idea on this cloth? Tell what you would keep the same and what you would count.
 
 ## Day 66
 
-Invented for practice. Paper bugs on a matching cloth: 4 of 20 were picked. On a different cloth: 11 of 20 were picked. What does this show? What does it not show?
+Invented for practice. Paper bugs on a matching cloth: 4 of 20 were picked. On a different cloth: 11 of 20 were picked. What does this show? Can those picks tell how long real bugs live? Tell why.
 
 ## Day 67
 
@@ -28,4 +28,4 @@ Invented for practice. In one lizard kind, bright-throated males formed 11 of 15
 
 ## Day 68
 
-Invented for practice. Ten hawthorn bushes with big thorns each lose 2 leaves. Ten with small thorns lose 9 each. In one bird kind, strong bills open tough pods. Males offer seeds, and some are accepted. Later, chicks are seen eating seeds. (1) How can these differences help? (2) Do accepted seeds alone show chicks hatched?
+Invented for practice. Ten hawthorn bushes with big thorns each lose 2 leaves. Ten with small thorns lose 9 each. In one bird kind, strong bills open tough pods. Males offer seeds, and some are accepted. Later, chicks are seen eating seeds. (1) How can these differences help? (2) Do accepted seeds alone show that chicks hatched? Tell why, and tell which later sighting shows that there are chicks.

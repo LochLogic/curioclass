@@ -361,3 +361,196 @@ s01-G3,"With a correct bar graph, 6 circles, 0 triangles and some other votes, w
 s01-G4,"With a correct bar graph, 0 circles, 16 total votes and votes for every other mark, writes 16 + 0 = □ and □ = 16.",,,F,"The number matches, but the equation adds the circle votes to the total."
 s01-G5,"With 5 triangles and 0 stars, writes 5 + 0 = □ and □ = 5.",,,E,"The number matches, but the equation joins the counts."
 s01-G5,"With 0 triangles and 7 stars, writes 0 - 7 = □ and □ = 7.",,,x,"The number matches, but the equation subtracts the greater count from the smaller."
+s06-X93,Leaves out the third seal.,,,A,Treats a point-down pentagon as a different shape.
+s06-X93,Puts the fourth seal alone.,,,A,Treats direction as defining.
+s06-X94,Draws no hexagon because the badge tilts.,,,A,Treats orientation as defining.
+s06-X94,Crosses out a correct hexagon when the badge turns.,,,A,Changes the name because of direction.
+s06-X95,7 inches by 2 inches.,,,L,Starts at 1 and stops at the named endpoints.
+s06-X95,9 inches and 4 inches for correctly drawn edges.,,,L,Reads the endpoints after starting at 1.
+s06-X96,Marks the tall box.,,,B,Assumes every box is a cube.
+s06-X96,Marks all three.,,,B,Treats all boxes as cubes.
+s06-X97,"Uses widths 3, 4, 5 as thirds.",,,C,Fills the frame with unequal shares.
+s06-X97,"Uses widths 2, 4, 6 as thirds.",,,C,Fills the frame with unequal shares.
+s06-X98,Leaves three regions and calls them thirds.,,,C,Treats three parts as sufficient.
+s06-X98,Rejects a diagonal because it gives triangles.,,,D,Ignores equal areas of different shapes.
+s06-X99,Rejects B because its outline bends.,,,D,Judges outline rather than area.
+s06-X99,Includes C because it has three strips.,,,C,Treats unequal strips as thirds.
+s06-X100,Calls unequal parts thirds.,,,C,Equal area is missing.
+s06-X100,Labels the border one third.,,,K,Names a share in place of the whole.
+s06-X101,6:09,,,E,Reads the numeral as minutes.
+s06-X101,Crosses out 6:45 because the short hand is between numerals.,,,F,Expects it on 6.
+s06-X102,Long hand on 10.,,,E,Matches minutes to the face numeral.
+s06-X102,Short hand on 5.,,,F,Leaves it at the hour.
+s06-X103,1:08 p.m.,,,E,Reads the numeral as minutes.
+s06-X103,1:40 a.m.,,,G,Reverses the periods.
+s06-X104,6 cents,3+1+2,6,H,Counts objects.
+s06-X104,27 cents,3*5+10+2,27,I,Assigns dimes 5 and nickel 10 by size.
+s06-X105,Includes the enlarged nickel.,,,I,Uses size as value.
+s06-X105,Misses the small quarter.,,,I,Uses size as value.
+s06-X105b,4 cents,1+1+1+1,4,H,Counts objects.
+s06-X106,23 cents,100-(16+21+40),23,Q,Omits 15 cents.
+s06-X106,29 cents,100-(15+16+40),29,Q,Omits 21 cents.
+s06-X107,44¢,61-17,44,R,Subtracts leftovers from price.
+s06-X107,$78,61+17,78,J,Changes cents to dollars.
+s06-X108,84 + 13 in dollars,84+13,97,R,Adds the payment to price.
+s06-X108,84 − 13 in cents,84-13,71,J,Changes dollars to cents.
+s06-X109,Right: 6 coins beat 4.,,,H,"Counts objects, not cents."
+s06-X109,Right: the nickel is bigger.,,,I,Treats size as value.
+s06-S,Changes the name because the outline points up-left.,,,A,Uses orientation as defining.
+s06-S-solid,Marks the unequal box.,,,B,Treats all boxes as cubes.
+s06-S-cube,Draws and identifies a long carton as a cube.,,,B,Uses box shape alone.
+s06-S-square,Some faces are long rectangles.,,,B,Overlooks equal square faces.
+s06-P-3,Draws unequal regions and treats them as thirds.,,,C,Equal area is missing.
+s06-P-4,Draws unequal regions and treats them as thirds.,,,C,Equal area is missing.
+s06-P-match,Different because one is a triangle and one is a rectangle.,,,D,Confuses shape and area.
+s06-C,8:07,,,E,Reads face numeral 7 as minutes.
+s06-C-draw,Short hand on 2 and long hand on 10.,,,F,Assumes the hour hand stays still.
+s06-C-oral-face,Eight oh-seven.,,,E,Uses the face numeral for minutes.
+s06-C-oral-hand,It stays on 2 until 3 o’clock.,,,F,Short hand treated as stationary.
+s06-C-am,p.m.,,,G,Reverses the daily periods.
+s06-C-pm,a.m.,,,G,Reverses the daily periods.
+s06-R1,19,34-15,19,R,Uses the wrong operation for the unknown position.
+s06-R2,103,21+82,103,R,Uses the wrong operation for the unknown position.
+s06-R3,100,21+79,100,R,Uses the wrong operation for the unknown position.
+s06-R4,107,93+14,107,R,Uses the wrong operation for the unknown position.
+s06-R5,105,86+19,105,R,Uses the wrong operation for the unknown position.
+s06-R6,12,41-29,12,R,Uses the wrong operation for the unknown position.
+s06-R7,5,37-32,5,R,Uses the wrong operation for the unknown position.
+s06-R8,119,97+22,119,R,Uses the wrong operation for the unknown position.
+s06-R9,33 and 34 total 67.,33+34,67,S,Two parts do not conserve the whole.
+s06-R10,123,92+31,123,R,Uses the wrong operation for the unknown position.
+s06-R10b,124,88+36,124,R,Uses the wrong operation for the unknown position.
+s06-R11,18,32-14,18,R,Uses the wrong operation for the unknown position.
+s06-R12,98,85+13,98,R,Uses the wrong operation for the unknown position.
+s06-R13,36,49-13,36,T,Uses a keyword rather than the quantity relationship.
+s06-R14,118,81+37,118,T,Uses a keyword rather than the quantity relationship.
+s06-T,91 as the final result.,36+55,91,U,Stops at the first result.
+s06-W-b,One third.,,,K,Names a share instead of the whole.
+s06-M1,7¢ for the collection.,1+2+1+3,7,H,Counts coins instead of cents.
+s06-M1,43¢ for the collection.,25+2*5+5+3,43,I,Gives the dimes 5¢ each because of size.
+s06-M1,$25 remains.,53-28,25,J,Writes dollars for cents.
+s06-M2,29¢ remains.,20+20+5+1-17,29,J,Writes cents for dollars.
+s06-L2,11 meters,,,M,Keeps the numeral and changes the unit.
+s06-L1,4 cm,1+3,4,L,Starts at 1 and reads the endpoint.
+s06-N-five,641,640+1,641,N,Uses a step of one.
+s06-N-ten,565,564+1,565,N,Uses a step of one.
+s06-N-hundred,449,448+1,449,N,Uses a step of one.
+s06-F-b,84,30+50+4,84,O,Drops the new ten.
+s06-F-d,63,(9-3)*10+8-5,63,P,Takes smaller from larger in each place.
+s06-A4,72¢,14+19+39,72,Q,Omits 25¢.
+s07-X111,708,808-100,708,H,Changes by a hundred instead of a ten.
+s07-X111,818,808+10,818,J,Adds the known landing value and change to find the start.
+s07-X112,84 packs,(890-50)/10,84,K,Removes five tens but omits the three hundreds.
+s07-X112,540 packs,890-350,540,F,Counts single sheets as ten-sheet packs.
+s07-X113,945,696+249,945,J,Adds the two readings instead of finding the gap.
+s07-X113,453,400+50+3,453,C,Uses the smaller digit first in each place.
+s07-X114,764 dots,524+240,764,F,Counts the single dot as a ten.
+s07-X114,728 dots,524+204,728,F,Counts three tens as three ones.
+s07-X115,613 + 40 = 653,613+40,653,F,Advances by tens.
+s07-X115,640 + 4 = 644,640+4,644,F,Reads three starting ones as three tens.
+s07-X116,Six loose ones with no new ten,,,A,Drops the ten formed from the two groups.
+s07-X116,Eight loose ones and no new ten,,,F,Counts the incoming eight singles as tens. Confirm their route privately.
+s07-X117,No new unit,,,A,Drops the new ten and then sees only nine tens.
+s07-X117,Only a ten,,,B,Misses the hundred formed by ten tens.
+s07-X118,824,466+368-10,824,A,Leaves out the new ten.
+s07-X118,734,466+368-100,734,B,Leaves out the new hundred.
+s07-X119,819 beads,484+435-100,819,B,Omits the new hundred.
+s07-X119,964 beads,484+480,964,F,Treats five added ones as five tens.
+s07-X120,That is the rule.,,,G,Gives no equal-value reason.
+s07-X120,Leave the ten out.,,,A,Loses ten of the original ones.
+s07-X121,661,473+198-10,661,A,Leaves out the new ten.
+s07-X121,571,473+198-100,571,B,Leaves out the new hundred.
+s07-X122,700 + 80 + 12 = 792,700+80+12,792,D,Records the new ones while retaining their donor ten.
+s07-X122,Keeps two ones and takes two from six.,,,C,Reverses the direction of removal.
+s07-X123,530 buttons,500+30,530,C,Reverses the tens digits.
+s07-X123,670 buttons,731-61,670,K,Opens a hundred but omits the two hundreds ordered out.
+s07-X124,Only a ten; all six tens are still there.,,,D,Fails to decrease the donor place.
+s07-X124,Neither; take seven from nine.,,,C,Uses the smaller digit first.
+s07-X125,362,300+60+2,362,C,Reverses digits within places.
+s07-X125,248,627-389+10,248,D,Keeps the opened ten when subtracting.
+s07-X125-check,389 + 238 = 617,389+238-10,617,A,Drops the new ten when adding the two parts.
+s07-X126,Stops because there are zero tens.,,,E,Does not open one hundred first.
+s07-X126,349 squares,702-363+10,349,D,Keeps all ten tens after opening one.
+s07-X127,Add the numbers,,,J,Adds a whole and a known part instead of finding the gap.
+s07-X127,Reverse the smaller digits,,,C,Reverses the operands within places.
+s07-X128,Because you borrow and carry.,,,G,Names procedures without a value reason.
+s07-X128,Keep eight tens with seventeen ones.,,,D,Keeps the donor ten while adding its ten ones.
+s07-X129,Just carry.,,,G,Recites a rule without an equal-value reason.
+s07-X129,Crosses out ten strips without a replacement.,,,B,Drops the new hundred.
+s07-X130,How many more beats were played after lunch?,,,L,Names a comparison with an absent quantity.
+s07-X130-b,385 − 216 = 171,100+70+1,171,C,Reverses the ones.
+s07-X130-b,385 − 216 = 179,385-216+10,179,D,Keeps the opened ten.
+s07-P,615,367+258-10,615,A,Omits the new ten.
+s07-P,525,367+258-100,525,B,Omits the new hundred.
+s07-P-sub,414,400+10+4,414,C,Takes the smaller digit first in each place.
+s07-P-sub,396,642-256+10,396,D,Keeps the opened ten.
+s07-P-add-reason,Because that is the rule.,,,G,Gives no reason grounded in equal value.
+s07-P-sub-reason,That is how you borrow.,,,G,Names a procedure without equal-value reasoning.
+s07-Graph,How many marks does display D have?,,,L,Refers to an absent category.
+s07-Graph-b,126 + 138 = 254 marks,126+138-10,254,A,Omits the new ten.
+s07-Graph-b,151 − 126 = 35 marks,30+5,35,C,Reverses the ones.
+s07-S1,513,333+180,513,F,Counts the three added ones as tens.
+s07-S1-sub,742,785-43,742,K,Omits the hundreds removed.
+s07-S2,373,246+137-10,373,A,Omits the new ten.
+s07-S2-sub,636,754-128+10,636,D,Keeps the open ten.
+s07-S3,633,462+271-100,633,B,Omits the new hundred.
+s07-S3-sub,430,400+30,430,C,Reverses the tens digits.
+s07-S4,Stops because there are no tens.,,,E,Does not open one hundred first.
+s07-S4,658,907-259+10,658,D,Keeps all ten tens after opening one.
+s07-S5,732,214+518,732,J,Adds the known part and whole.
+s07-S5-check,214 − 518 = 304,,,C,Reverses the whole and part to force a result.
+s07-M,697,597+100,697,H,Changes by one hundred instead of ten.
+s07-M-minus-ten,305,405-100,305,H,Changes by one hundred instead of ten.
+s07-M-plus-hundred,454,444+10,454,I,Changes by ten instead of one hundred.
+s07-M-minus-hundred,797,807-10,797,I,Changes by ten instead of one hundred.
+s08-X132,Three to each string: 10 and 6 called equal.,,,B,Matches only the numbers added.
+s08-X132,All six go to one string: 7 and 9 called equal.,,,B,Leaves unequal final counts.
+s08-X133,Treats every usable mark as paired after making six pairs.,,,A,Assign only when the remaining usable mark was ignored.
+s08-X134,Ignores the loose dots because all given loops are paired.,,,A,Overlooks the spare; do not score that omission again.
+s08-X134,Uses yesterday’s answer about loops in place of pairing.,,,I,Offers one remembered case instead of evidence about this print.
+s08-X134b,Even despite marking a single spare.,,,A,The label conflicts with the visible leftover.
+s08-X135,Stops at eight and six and treats them as equal.,,,B,The rail totals do not match.
+s08-X135,Treats the untouched nine and five as equal.,,,B,The initial split is unequal.
+s08-X135b,Writes 9 + 5 for rails visibly holding seven each.,,,B,Supplies the original unequal values for the new equal groups.
+s08-X136,9 + 11 = 20 offered as a double.,9+11,20,B,The addends describe unequal lengths.
+s08-X136b,It is even because I remember twenty.,,,I,A single remembered total gives no reason for matching strips generally.
+s08-X137,Treats unevenly filled starts as matching rows.,,,B,Only assign when unequal counts are treated as equal groups.
+s08-X137b,6 from four starts and two across.,4+2,6,C,Adds dimensions.
+s08-X137b,16 after completing both full directional counts.,8+8,16,D,Counts each object twice.
+s08-X138,5 from the two dimensions.,3+2,5,C,Adds dimensions.
+s08-X138b,12 from two complete directional counts.,6+6,12,D,Counts each button twice.
+s08-X139,Chooses 2 + 5 for the whole array.,2+5,7,C,Adds dimensions.
+s08-X139,Chooses 10 + 10 for the whole array.,10+10,20,D,Counts each object twice.
+s08-X139b,Maps two addends to the same complete panel.,,,D,Assign here only if the first response did not already show the same double count.
+s08-X140,10 from the two dimensions.,5+5,10,C,Counts row and column dimensions.
+s08-X140,50 after combining both directional totals.,25+25,50,D,Counts each dot twice.
+s08-X140b,Links two addends to the same full row.,,,D,Code here only if the first response did not already show the same double count.
+s08-X141,Draws a wider last column and calls its cells matching squares.,,,E,Changes tile size.
+s08-X141,Marks only the outside squares as covering the panel.,,,F,Omits the middle.
+s08-X142,A wider middle column.,,,E,Changes the reference width.
+s08-X142b,8 on a complete partition after counting only the rim.,3+3+1+1,8,F,Leaves out the center.
+s08-P-spare,Ignores the one distinct unpaired dot.,,,A,The first marks leave a visible spare.
+s08-P-label,Even despite an identified leftover.,,,A,Code here only if the spare was identified.
+s08-P-equation,18 = 8 + 10 offered as a double.,8+10,18,B,The two addends are unequal.
+s08-P-reason,I remember this number is even.,,,I,Does not explain what a new pair changes.
+s08-F137-1,16,6+9+1,16,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F137-2,24,19+5,24,H,Adds both operands instead of subtracting.
+s08-F137-3,3,2+0+1,3,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F137-4,16,12+4,16,H,Adds both operands instead of subtracting.
+s08-F138-1,13,5+7+1,13,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F138-2,20,17+3,20,H,Adds both operands instead of subtracting.
+s08-F138-3,10,0+9+1,10,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F138-4,33,18+15,33,H,Adds both operands instead of subtracting.
+s08-F139-1,9,0+8+1,9,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F139-2,20,11+9,20,H,Adds both operands instead of subtracting.
+s08-F139-3,17,7+9+1,17,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F139-4,16,14+2,16,H,Adds both operands instead of subtracting.
+s08-F140-1,2,0+1+1,2,x,An off-by-one sum without a witnessed method does not identify a register error.
+s08-F140-2,31,20+11,31,H,Adds both operands instead of subtracting.
+s08-F140-3,14,7+7,14,G,Uses the smaller double without its extra one.
+s08-F140-4,29,16+13,29,H,Adds both operands instead of subtracting.
+s08-R,A column wider than the detached square.,,,E,Changes the unit size.
+s08-R-count,12 on the complete grid from counting the rim.,5+5+1+1,12,F,Omits the three interior squares.
+s08-A,9 from 5 + 4.,5+4,9,C,Adds dimensions in place of objects.
+s08-A,40 from the two complete directional counts.,20+20,40,D,Counts each mark twice.
+s08-A-groups,Maps two addends to the same objects.,,,D,Assign here only if the equation did not already show the same duplication.
