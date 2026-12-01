@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Item F fresh card (day 95, the scored check)
+# Item F fresh card (day 95)
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 

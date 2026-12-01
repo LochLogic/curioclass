@@ -50,7 +50,7 @@ FAILING = re.compile(r'\bFAIL\b|^(catalog|never-touch|generated|layout|style) ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes')
+             'plan_facts', 'homes', 'stamp')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 

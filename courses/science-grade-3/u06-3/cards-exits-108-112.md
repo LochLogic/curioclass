@@ -16,15 +16,15 @@ Invented for practice. A weather service card says strong wind is expected Tuesd
 
 ## Day 109
 
-Invented for practice. Goal: at least 8 of 10 paper cars stay dry. Limit: at most 9 tokens. The ditch costs 7 tokens. With it, 9, 8, 9 cars stay dry. Without it, 4, 3, 4. The trench costs 12 tokens. With it, 10, 10, 10 stay dry. Which design has merit? What do the trials not show?
+Invented for practice. Goal: at least 8 of 10 paper cars stay dry. Limit: at most 9 tokens. The ditch costs 7 tokens. With it, 9, 8, 9 cars stay dry. Without it, 4, 3, 4. The trench costs 12 tokens. With it, 10, 10, 10 stay dry. Which design has merit? Say why the other design does not. What do the trials not show?
 
 ## Day 110
 
-Invented for practice. Goal: an awning stays on in at least 2 of 3 trials. Limit: at most 2 pieces of tape. Awning A: 1 piece, on in 1 of 3 trials. Awning B: 2 pieces, on in 3 of 3. Awning C: 4 pieces, on in 3 of 3. Which awning has merit? Say why.
+Invented for practice. Goal: an awning stays on in at least 2 of 3 trials. Limit: at most 2 pieces of tape. Awning A: 1 piece, on in 1 of 3 trials. Awning B: 2 pieces, on in 3 of 3. Awning C: 4 pieces, on in 3 of 3. Which awning has merit? Say why. Say why one other awning does not.
 
 ## Day 111
 
-Invented for practice. A model greenhouse in a hail box. Goal: at most 3 of 10 glass squares cracked. Limit: 9 tokens. No cover: 8, 9 and 8 cracked. Net alone, 4 tokens: 5, 5 and 6. Net with frame and slope, 8 tokens: 2, 3 and 2. Solid roof, 12 tokens: 0, 0 and 1. Which design has merit? What do the records not show?
+Invented for practice. A model greenhouse in a hail box. Goal: at most 3 of 10 glass squares cracked. Limit: 9 tokens. No cover: 8, 9 and 8 cracked. Net alone, 4 tokens: 5, 5 and 6. Net with frame and slope, 8 tokens: 2, 3 and 2. Solid roof, 12 tokens: 0, 0 and 1. Which design has merit? Say why the solid roof does not. What do the records not show?
 
 ## Day 112
 

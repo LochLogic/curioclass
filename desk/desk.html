@@ -11,16 +11,17 @@
   --bg:#f6f2ea; --card:#fffdf8; --ink:#1f2430; --muted:#5f6472; --line:#e3dac8;
   --accent:#c2462a; --accent-ink:#ffffff; --brand:#2f5d62;
   --ok:#2e7d4f; --ok-bg:#e3f3e8; --warn:#9a6a00; --warn-bg:#fbf0d4; --new:#1f5fae; --new-bg:#e2ecfa; --hold:#6c6a75; --hold-bg:#ecebef;
+  --wait:#7a4fb8; --fail:#c0392b; --stale:#e0701e; --on-state:#ffffff;
   --display:'Fraunces',Georgia,'Times New Roman',serif; --body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; color-scheme:dark}}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; color-scheme:dark}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
 .page{max-width:1340px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
@@ -227,6 +228,11 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .nodes:has(.tag){gap:4px 3px}
 .s-a{background:var(--warn)!important;border-color:var(--warn)!important;color:#1a1300!important;animation:pulse 2.4s ease-in-out infinite}
 .s-d{background:var(--ok)!important;border-color:var(--ok)!important;color:#08200f!important;box-shadow:0 0 8px color-mix(in srgb,var(--ok) 55%,transparent)}
+/* workflow states since 2026-12-01 (read stamps on, later.csv L182): w written and waiting for a read, f its latest read failed,
+   c changed since its read passed. Green (d) is only a read that passed on the exact text that is there now. */
+.s-w{background:var(--wait)!important;border-color:var(--wait)!important;color:var(--on-state)!important}
+.s-f{background:var(--fail)!important;border-color:var(--fail)!important;color:var(--on-state)!important}
+.s-c{background:var(--stale)!important;border-color:var(--stale)!important;color:#1a1300!important}
 @keyframes pulse{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 30%,transparent)}}
 .urows{display:flex;flex-direction:column;gap:3px}
 .urow{display:grid;grid-template-columns:minmax(90px,190px) 1fr;gap:8px;align-items:center;font:500 12px var(--body);color:var(--muted)}
@@ -234,7 +240,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .cells{display:flex;gap:1px;height:10px;min-width:0}
 .cells i{flex:1 1 0;min-width:0;border-radius:2px;background:color-mix(in srgb,var(--muted) 22%,transparent)}
 .cells.est i{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--muted) 30%,transparent)}
-.cells i.s-e,.cells i.s-a,.cells i.s-d{box-shadow:none}
+.cells i.s-e,.cells i.s-a,.cells i.s-d,.cells i.s-w,.cells i.s-f,.cells i.s-c{box-shadow:none}
 .dayrows .cells{height:8px}
 .dayrows .cells.est{gap:0;outline:1px dashed color-mix(in srgb,var(--muted) 45%,transparent);outline-offset:1px;border-radius:2px}
 .dayrows .cells.est i{box-shadow:none;background:color-mix(in srgb,var(--muted) 8%,transparent);border-radius:0}
@@ -638,7 +644,16 @@ const Folds = (() => {
 
   // plan flow (stats/plan, posted by scripts/plan_flow.py): the seven stages of docs/COURSE-RUN.md as nodes.
   // Counts are data: courses, units and days come from the repo, estimates are drawn as "about" until a frame sets them.
-  const FSTATE = {'.': 'To do', e: 'On file from before the plan, to be re-read', a: 'Under way', d: 'Done'};
+  const FSTATE = {'.': 'To do', a: 'Being written', w: 'Written, waiting for a read', f: 'Its latest read failed, being fixed',
+    c: 'Changed since its read passed, to re-read', d: 'Read passed on this exact text', e: 'On file from before the plan, to be re-read'};
+  // the workflow order of the states (legend, stacked bars). c.a in every counter is all work under way (a, w, f and c);
+  // c.w, c.f and c.c are its parts, and stateSegs() splits it back out for the bars.
+  const FORDER = ['.', 'a', 'w', 'f', 'c', 'd', 'e'];
+  const stateSegs = c => [['d', c.d], ['c', c.c || 0], ['f', c.f || 0], ['w', c.w || 0], ['a', c.a - (c.w || 0) - (c.f || 0) - (c.c || 0)], ['e', c.e]].filter(x => x[1] > 0);
+  const addState = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'e') c.e++; else if ('awfc'.includes(s)) { c.a++; if (s !== 'a') c[s] = (c[s] || 0) + 1; } };
+  const parts = c => (c.a - (c.w || 0) - (c.f || 0) - (c.c || 0) ? ` · ${(c.a - (c.w || 0) - (c.f || 0) - (c.c || 0)).toLocaleString()} being written` : '')
+    + (c.w ? ` · ${c.w.toLocaleString()} waiting for a read` : '') + (c.f ? ` · ${c.f.toLocaleString()} read failed` : '')
+    + (c.c ? ` · ${c.c.toLocaleString()} changed since read` : '');
   // a tiny label on each small node: the grade ("K", "5"), the course ("Bio", "Alg I") or the band ("K-2")
   const TAG = {'World Geography and Ancient Civilizations I': 'Geo I', 'World Geography and Ancient Civilizations II': 'Geo II',
     'Civics: Government and Civic Life': 'Civics', 'World History I': 'WH I', 'World History II': 'WH II', 'US History I': 'US I',
@@ -661,16 +676,16 @@ const Folds = (() => {
   };
   // a sub-progress bar for a busy section (unit plans, days, tools): done, under way, on file, to do, with counts
   const subBar = (arrs, noun, est) => {
-    const c = {d: 0, a: 0, e: 0, n: 0}; for (const arr of arrs) for (const s of arr) { c.n++; if (c[s] !== undefined) c[s]++; }
+    const c = {d: 0, a: 0, e: 0, n: 0}; for (const arr of arrs) for (const s of arr) addState(c, s);
     const w = el('div', 'sbar'), st = el('div', 'st'); st.setAttribute('role', 'img');
-    for (const k of ['d', 'a', 'e']) if (c[k]) { const i = el('i', 's-' + k); i.style.width = (100 * c[k] / Math.max(c.n, 1)).toFixed(2) + '%'; st.append(i); }
+    for (const [k, v] of stateSegs(c)) { const i = el('i', 's-' + k); i.style.width = (100 * v / Math.max(c.n, 1)).toFixed(2) + '%'; st.append(i); }
     const pct = c.n ? 100 * c.d / c.n : 0, ps = (pct > 0 && pct < 10 ? pct.toFixed(1) : Math.round(pct)) + '%';
     const todo = c.n - c.d - c.a - c.e, l = el('div', 'sl');
     l.append(el('b', null, ps), ` · ${c.d.toLocaleString()} of ${est ? 'about ' : ''}${c.n.toLocaleString()} ${noun} done`
-      + (c.a ? ` · ${c.a.toLocaleString()} under way` : '') + (c.e ? ` · ${c.e.toLocaleString()} on file` : '') + ` · ${todo.toLocaleString()} to do`);
+      + parts(c) + (c.e ? ` · ${c.e.toLocaleString()} on file` : '') + ` · ${todo.toLocaleString()} to do`);
     st.setAttribute('aria-label', l.textContent); w.append(st, l); return w;
   };
-  const unrle = s => { const out = []; (s || '').replace(/([.ead])(\d+)/g, (_, c, n) => { for (let i = 0; i < +n; i++) out.push(c); }); return out; };
+  const unrle = s => { const out = []; (s || '').replace(/([.eadwfc])(\d+)/g, (_, c, n) => { for (let i = 0; i < +n; i++) out.push(c); }); return out; };
   // click bubbles: click a step (or press Enter on it) to open a short note; click it again, click elsewhere,
   // press Escape or the close button to put it away. No hover tooltips: there are too many steps for that.
   let plan = null, bubFor = null;
@@ -752,12 +767,12 @@ const Folds = (() => {
   // from the same stats/plan export (scripts/plan_flow.py): courses (k), section splits (secs), health and history.
   let scope = 'core', cmSub = 'core', openK = null;
   try { scope = localStorage.getItem('rd-scope') || 'core'; cmSub = localStorage.getItem('rd-cmsub') || 'core'; } catch {}
-  const C0 = () => ({n: 0, d: 0, a: 0, e: 0});
-  const addS = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'a') c.a++; else if (s === 'e') c.e++; };
+  const C0 = () => ({n: 0, d: 0, a: 0, e: 0, w: 0, f: 0, c: 0});
+  const addS = addState;
   const pctS = (a, b) => { const p = b ? 100 * a / b : 0; return p <= 0 ? '0%' : p < 1 ? '<1%' : p < 10 ? p.toFixed(1).replace(/\.0$/, '') + '%' : Math.round(p) + '%'; };
   const nf = v => v.toLocaleString();
   const stack = (c, cls) => {
-    const b = el('div', cls); for (const k of ['d', 'a', 'e']) if (c[k]) { const i = el('i', 's-' + k); i.style.width = (100 * c[k] / Math.max(c.n, 1)).toFixed(2) + '%'; b.append(i); }
+    const b = el('div', cls); for (const [k, v] of stateSegs(c)) { const i = el('i', 's-' + k); i.style.width = (100 * v / Math.max(c.n, 1)).toFixed(2) + '%'; b.append(i); }
     return b;
   };
   const countOf = rle => { const c = C0(); for (const s of unrle(rle)) addS(c, s); return c; };
@@ -799,7 +814,7 @@ const Folds = (() => {
     const ix = siteIndex(d), core = scope === 'core';
     document.querySelectorAll('[data-sc]').forEach(b => b.setAttribute('aria-pressed', b.dataset.sc === scope));
     const L = layersOf(ix, core), T = C0();
-    for (const x of L) for (const k of ['n', 'd', 'a', 'e']) T[k] += x.c[k];
+    for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 'c']) T[k] += x.c[k] || 0;
     const nC = ix.days.filter(r => !core || !r.faint).length;
     // the ring: share of every piece done (green) with work under way behind it (amber)
     const R = 52, CIRC = 2 * Math.PI * R, ring = $('sring'); ring.replaceChildren();
@@ -920,7 +935,7 @@ const Folds = (() => {
         const w = el('div', 'cms');
         for (const [sid, nd, ncell] of ps) {
           const st = ss.slice(cell, cell + (ncell || 1)); cell += (ncell || 1);
-          const s0 = st.includes('a') ? 'a' : st.length && st.every(x => x === 'd') ? 'd' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.';
+          const s0 = ['f', 'c', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
           const days = ds.slice(dayAt, dayAt + nd); dayAt += nd;
           const sp = el('span', 'sec'), b = el('b', s0 !== '.' ? 's-' + s0 : null, sid); b.title = `Section ${sid}: ${FSTATE[s0]}`;
           const q = sq(days); q.setAttribute('role', 'img'); q.setAttribute('aria-label', `Section ${sid}: ${days.filter(x => x === 'd').length} of ${nd} days done`);
@@ -1004,7 +1019,7 @@ const Folds = (() => {
     plan = d; closeBub(); siteRender();
     const bands = d.bands || [], box = $('fbands'); box.replaceChildren();
     const cnt = () => ({n: 0, d: 0, a: 0, e: 0});
-    const add = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'a') c.a++; else if (s === 'e') c.e++; };
+    const add = addState;
     // one counter per tile; core and "after the core" (faint) work are kept apart, and section plans are their own
     // COURSE-RUN's seven stages: core lanes and rows count to their tile, faint ones (core electives and the other
     // subjects) to "After the core"; gate nodes are the gates tile, finish and continuity nodes the course finish tile
@@ -1066,7 +1081,7 @@ const Folds = (() => {
     pin.textContent = (pct > 0 && pct < 10 ? pct.toFixed(1) : Math.round(pct)) + '%';
     pinFrac = pinAt / Math.max(tot, 1); pin.hidden = false; placePin();
     const lg = $('flegend'); lg.replaceChildren();
-    for (const [s, t] of [['.', 'To do'], ['e', 'On file from before, to be re-read'], ['a', 'Under way'], ['d', 'Done']]) { const sp = el('span'), i = el('i', 'n s-' + s); i.style.width = i.style.height = '11px'; sp.append(i, t); lg.append(sp); }
+    for (const s of FORDER) { const sp = el('span'), i = el('i', 'n s-' + s); i.style.width = i.style.height = '11px'; sp.append(i, FSTATE[s]); lg.append(sp); }
     lg.append(el('span', null, 'Dashed cells: an estimate until the course frame sets the count'));
     const cellsOf = (r, title) => {
       const cs = el('div', 'cells' + (r.est ? ' est' : '')); cs.setAttribute('role', 'img');
