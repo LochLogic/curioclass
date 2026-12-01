@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-49
 ## Day 49: a seed tray and two crates
 
 - Spoken 49a: the sun above the board; the shadow under the board on the seedlings. A shadow beside the box is error D.
-- Spoken 49b: the crate under the roof, because the roof keeps the sun off it. "It was cool the moment the roof went on" is error F. Naming the open crate is shown with help, no letter.
+- Spoken 49b: the crate under the roof, because the roof keeps the sun off it. "It was cool the moment the roof went on" is error F. Naming the open crate is not yet seen, no letter.
 
 ## Day 50: a balcony
 
