@@ -13,7 +13,7 @@ Used on no teaching day. Print "made up, for practice" on card D and packet E. T
 
 The teacher prints the Buell and Carleton 1784 map of Massachusetts (sources.csv U7B). Our note below goes on the sheet.
 
-Note on A: Boston stands on a harbor. Ships carried cod and grain out and brought sugar and molasses in. Enslaved people were forced to make the sugar and molasses. In 1784 Maine was a district of Massachusetts. Maine became its own state in 1820.
+Note on A: Boston stands on a harbor. Ships carried cod and grain out and brought sugar and molasses in. Enslaved people were forced to make the sugar and molasses.
 
 Q2. How did the state's reach then differ from today's outline?
 
@@ -33,7 +33,7 @@ Q1b. Write what a card says about one of your groups.
 
 Q1c. Card C. Name one change in who lived there.
 
-Q3. Ask one question about a person who changed how people lived.
+Q3. Ask one question about what a person did to change lives.
 
 ## Card D: School display card (made up, for practice)
 
