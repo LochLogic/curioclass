@@ -24,11 +24,11 @@ Pot A: 2 plants on a sunny sill. Pot B: 8 plants on a dim shelf. A's plants are 
 
 ## Day 50
 
-(a) A parrot hatched from an egg. Its family says "hello" to it every morning. Now it says "hello". Lee says it was born knowing "hello". (b) A houseplant of a tall-growing kind sits behind a thick curtain with almost no daylight. It is short and pale.
+(a) A parrot hatched from an egg. Its family says "hello" to it every morning. Now it says "hello". Lee says it was born knowing "hello". (b) A houseplant of a tall-growing kind sits behind a thick curtain that stays shut all day. It is short and pale.
 
 ## Day 51
 
-(a) A calf has the white face of both its parents. (b) A geranium in a dim hall has long, pale stems. (c) Two pumpkin kinds grow in a garden. Big weighs more than small in every plot. Both weigh more in sun. (d) A hen once stayed put at a rattle. For a week the farmer rattled a scoop before feeding. Now she runs to the barn at a rattle.
+(a) A calf has the white face of both its parents. (b) Two cuttings from the same geranium grew for three weeks. Only the light differed. The cutting in bright light grew short, green stems. The one in dim light grew long, pale stems. (c) Two pumpkin kinds grow in a garden. Big weighs more than small in every plot. Both weigh more in sun. (d) A hen once stayed put at a rattle. For a week the farmer rattled a scoop before feeding. Now she runs to the barn at a rattle.
 
 ## Day 52 (exit ticket, on its own sheet)
 
