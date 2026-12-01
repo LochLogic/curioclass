@@ -83,12 +83,15 @@ MARKS = ['item_id', 'task', 'key', 'run', 'date', 'pages']
 NOTES = ('not settled: ', 'answer seen before reveal: ', 'not solved: ')      # close writes these; only a new read clears them
 RESULTS, COLD = ('pass', 'fail', 'incomplete'), ('yes', 'no', 'partial', 'unstated')
 KEYNAME = re.compile(r'key|answer|teacher|scor|feedback|administration|look-?for|rubric', re.I)
-KEYHEAD = re.compile(r'^keys?\b(?! cards?\b)|\banswers?\b|\bteacher|\bscor(?:e|es|ed|ing)\b|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|\bprivate\b', re.I)
+KEYHEAD = re.compile(r'^keys?\b(?! cards?\b)|\banswer[- ]?keys?\b|\b(?:exit|item|assessment|readiness|practice|check|teacher)\s+(?:and\s+\w+\s+)?answers\b|^answers?\s*$|\bwith the answer in each\b|-answer$|\bwrong-answer letters\b|\bself-check\b|\bteacher|\bscor(?:e|es|ed|ing)\b|look-?for|\bkeys?\b(?=.*(only|private|exit|item))|\bprivate\b', re.I)
 MARKED = re.compile(r'<!-- (reading|reserved)-text:start -->(.*?)<!-- (?:reading|reserved)-text:end -->', re.S)
 CODE = re.compile(r'\[\[(?:\w+:)?([\w.-]+)\]\]')            # a page prints an item by its id
 KNOWN = re.compile(r'text\b|reserved|reading notes|sources|origin|retired|.*teacher', re.I)   # a text file's ## headings
 TEACHER = re.compile(r'[\s>*_]*teacher[ -]only\b', re.I)                                 # a paragraph that opens like this
 KEYLINE = re.compile(r'^[\s>*|_-]*(?:(?:right|correct|expected|model|best)\s+)?(answers?|keys?|look[ -]?fors?|teachers?( note| only)?|scoring|samples?)\b[^:|]{0,20}[:|]', re.I)
+# A key given mid-line after a card's ask, such as 'Say how many people saw it. Key: one, Lio.' (later.csv L189). A
+# blank to fill ('Answer: ____') stays.
+INLINEKEY = re.compile(r'(?<=[.?!)"\u201d*])\s+(?:\*\*)?(?:Keys?|Answers?|Look-?fors?)(?:\*\*)?\s*:(?:\*\*)?\s+(?![_\s.]*$).*$')
 
 
 def read_csv(p):
@@ -189,7 +192,7 @@ def blind(p):
             if not skip and KEYHEAD.search(title):
                 skip = n
         if inside and not skip and not note and not KEYLINE.match(ln):
-            out.append(ln)
+            out.append(INLINEKEY.sub('', ln))
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip() + '\n'
 
 

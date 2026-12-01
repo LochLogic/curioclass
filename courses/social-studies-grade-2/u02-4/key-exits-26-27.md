@@ -11,4 +11,4 @@ Teacher only. Keep apart from the child pieces (cards-exits-26-27.md); never han
 
 ## Key
 
-Day 26: the fish home; any reason with the card named, such as "Oceans matter because fish live there. The Ocean Life Card shows a fish home."; Curio Class. Day 27: any one picture tied to a reason (the trees, the rain, the covered path, the homes or the kite); any reason tied to a picture, with Rainy Bay named. Marking scale: shown, shown with help, not yet seen.
+Day 26: the fish home; any reason tied to a picture, such as "Oceans matter because fish live there." (naming the card is scored on its own ask); Curio Class. Day 27: any one picture tied to a reason (the trees, the rain, the covered path, the homes or the kite); any reason tied to a picture (naming the card is scored on its own ask). Marking scale: shown, shown with help, not yet seen.
