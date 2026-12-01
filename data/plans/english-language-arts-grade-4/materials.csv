@@ -149,7 +149,7 @@ independent opinion envelope,116,116 117 118,teacher folder,student,Carry the un
 managed device,118,118,class set,group,Five devices in each active rotation. Paper exchange preserves revision and leaves digital evidence due.,no
 listening response paper,108,108 117 119,teacher folder,student,Use plain paper with the exact assigned data item only when released. Collect 108 and 117 responses before print.,no
 spelling reference,102,102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,desk,student,Print dictionaries or class copies. For dictation supply numbered blank lines only.,no
-half exit slip,102,102 103 104 105 106 107 109 110 111 112 113 114 118,teacher folder,student,Generate the exact exit stem from items.csv. Provide response room; supply source passages as separate leaves.,
+half exit slip,102,102 103 104 105 106 107 109 110 111 112 113 114 118,teacher folder,student,Generate the exact exit stem from items.csv. Provide response room; supply source passages as separate leaves.,no
 individual rereading record,102,102 104 107 109 112 114 117 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-1/rereading-record.md; use actual records, including poetry only when observed.",yes 117 119
 discussion moves and turns,104,104 114 118 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-2/discussion-turn-record.md; record each child’s observed role, question, reply and review.",yes 119
 unit record sheet,102,102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,teacher folder,group,courses/english-language-arts-grade-4/u03-1/record.md,no
@@ -164,7 +164,7 @@ conference record,124,124,teacher folder,group,courses/english-language-arts-gra
 button caption strip,120,120,reading folder,student,courses/english-language-arts-grade-4/u04-1/button-caption.md,no
 illustrated portrait sheet,121,121,reading folder,student,courses/english-language-arts-grade-4/u04-1/portrait.md,no
 source inspection cards,127,127,card envelope,pair,courses/english-language-arts-grade-4/u04-2/source-inspection-cards.md,no
-discussion note,128,128 134 140,reading folder,student,courses/english-language-arts-grade-4/u04-2/discussion-note.md,
+discussion note,128,128 134 140,reading folder,student,courses/english-language-arts-grade-4/u04-2/discussion-note.md,no
 observed discussion record,128,128 134 140,teacher folder,group,courses/english-language-arts-grade-4/u04-2/discussion-record.md,no
 two dates leaf,132,132,reading folder,pair,courses/english-language-arts-grade-4/u04-3/two-dates.md,no
 meaning cards,133,133,card envelope,pair,courses/english-language-arts-grade-4/u04-3/meaning-cards.md,no
@@ -182,6 +182,6 @@ classroom recorder and source-labeled display,152,152,classroom station,room,Man
 managed research access,144,144,classroom cart,room,Use the saved authorized garden and archive leaves when connection or devices are unavailable.,no
 managed writing access,142,142 156,classroom cart,room,Paper replaces writing on 142. On 156 use classroom camera capture and actual saved evidence where available.,no
 released source leaves,142,142 143 144 145 146 147 148 149 150 151 152 153 154 155 156,reading folder,student,Copy only the current released spans in the day and text records. Give first-read check spans separately and collect them before reflection.,no
-student page Exit box,143,143 148 150 154,teacher folder,student,Keep the additional paper response separate from the half slip. Print its exact item stem only after any text hold is cleared.,
+student page Exit box,143,143 148 150 154,teacher folder,student,Keep the additional paper response separate from the half slip. Print its exact item stem only after any text hold is cleared.,no
 pattern probe and retry recording sheet,134,134 135,teacher record,student,Copy the relevant section 4.3 field 3 table verbatim; use its four separate marks per day. Keep this sheet with the teacher.,no
 pattern probe and retry word card,134,134 135,teacher folder,student,Print only the two target words for the current day from the section 4.3 field 3 table. Distribute after collecting both dictation lines.,no
