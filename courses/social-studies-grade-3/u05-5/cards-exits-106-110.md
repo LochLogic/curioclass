@@ -23,9 +23,9 @@ Ask: New Leader Pair. Write one way the two leaders' choices were alike or diffe
 
 ## Day 108: New Object Caption (made up)
 
-Caption: A prayer book kept on a shelf. A child in this family learned letters from it at home. Other homes may have done differently.
+Caption, made up: inside a prayer book from one home, a parent wrote, "Today Jo practiced A, B and C with me in this book."
 
-Ask: New Object Caption. What does it show about learning at home?
+Ask: New Object Caption. What does Jo's book show about learning at home? Tell whether one book shows how every child learned.
 
 ## Day 109: New Work Terms Card (made up)
 
