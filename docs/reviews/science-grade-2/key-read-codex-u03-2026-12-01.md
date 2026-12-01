@@ -8,7 +8,7 @@ sees too, not a leak of teacher text.
 
 ## Lead calls
 
-**To record with `keyread.py accept` (26):** X27, X28, X28b, X29, X30, X31a, X31b, X32, X33, X34, X34b, X38a to
+**To record with `keyread.py accept` (25):** X27, X28, X28b, X29, X30, X31a, X31b, X32, X33, X34, X34b, X38a to
 X38h, E1 to E6. Each blind answer agrees with the key as it now stands, and none of these items' tasks changed. Where
 only the key changed to agree with the reader, the read still counts (keyread.py: "A key that changed to agree with
 the answer is fine").
