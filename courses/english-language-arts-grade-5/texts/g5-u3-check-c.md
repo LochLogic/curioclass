@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Garden Storm and Two School Proposals
 
 ## C1. The Gardener
@@ -26,6 +27,7 @@ I wrote this on Wednesday after inspecting those beds damaged in Tuesday’s sto
 ## C3. By the School Gate
 
 The school should add a second bicycle rack by the school gate. At present twelve bikes share one rack, so riders lean the rest against the fence. It should also paint lines on the pavement by the same gate. Two cars stopped on the crossing last week. Lines would show drivers where children walk.
+<!-- reading-text:end -->
 
 ## C4. Teacher Read-Aloud: The Class Rabbit
 

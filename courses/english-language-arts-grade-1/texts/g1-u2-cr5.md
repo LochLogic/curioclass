@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam's Box
+<!-- reading-text:end -->
 
 - title: Sam's Box
 - text_id: g1-u2-cr5
@@ -13,6 +15,7 @@
 - patterns: short o (box, pot, mop, dog, on, not, nod); x as two sounds in box; short a review (Sam, mad); no clusters and no endings
 - note: Cycle 5 on its first reading day (35): short o is mapped on day 34 with j, w and x. No -ed, -ing, action -s or clusters. Uses none of the cycle's reserved words (fox, job). The title "Sam's Box" is adult-read (the apostrophe is not taught). Written new by us for the plan's cycle 5 reader.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam has a box.
@@ -32,6 +35,7 @@
 
 6. Sam is not mad. Sam and the dog nod.
    Picture: Sam smiles and nods; the dog nods too.
+<!-- reading-text:end -->
 
 ## Words checked
 

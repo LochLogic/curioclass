@@ -23,9 +23,11 @@ Words checked against the patterns taught by day 9:
 
 <!-- text -->
 
+<!-- reading-text:start -->
 # May and Dale
 
 May and Dale play in the rain. A cat sits on a rail. Dale waits and May stays. The rain stops at last.
+<!-- reading-text:end -->
 
 ## Sources
 

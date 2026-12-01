@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Forest and Story Word Cards
 
 ## Microclimate
@@ -46,6 +47,7 @@ rights_checked: "2026-11-27"
 **Meaning** To build something again.
 
 **Word part** Re means again. Construct means build.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

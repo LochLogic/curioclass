@@ -13,11 +13,13 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Caption by the Door
 
 *Invented for practice.*
 
 Tomás turned the caption so a reader could see it from the doorway. It said that his class had made a collection of favorite sounds. Underneath, a visitor could write which sound they recognized first. At closing time the class found three slips by the display. Each one named the bell from the bicycle picture.
+<!-- reading-text:end -->
 
 ## Teacher notes
 
