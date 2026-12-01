@@ -20,4 +20,4 @@ A 30-year record of rainy July days. M runs from 14 to 26 days. N runs from 1 to
 
 ## Your task
 
-Describe the usual conditions of M and N. Compare their ranges. Show how the years change. Link each claim to its card.
+Describe the usual conditions of M and N. Compare their ranges. Use the selected years to show how the number of rainy July days can change. Link each claim to its card.

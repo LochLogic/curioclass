@@ -12,15 +12,15 @@ Each card says "invented for practice" in small letters at the bottom. Plain lin
 
 ## Day 69
 
-Invented for practice. A cold, windy place with no trees and a short summer. A low mat plant grows well in short, cool summers. A banana plant needs warm weather all year. Which can live here? Say why.
+Invented for practice. The ground is frozen most of the year. In summer it thaws for two months and stays cool. A low mat plant needs one month of thawed ground to grow. A banana plant needs warm weather all year. Which plant could live here? Use a need of the plant and a fact about the place.
 
 ## Day 70
 
-Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well? Which plant does poorly, and what tells you? Which does poorly?
+Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well? Which plant does poorly? What do you see on that plant that tells you?
 
 ## Day 71
 
-Invented for practice. A cranberry plant needs damp, sour soil. A dry, sandy hill has none. Would it do well on the hill? Say why.
+Invented for practice. A cranberry plant needs damp, sour soil. The ground on a sandy hill stays dry. Would the plant do well on this hill? Use a fact about the hill to explain.
 
 ## Day 72
 

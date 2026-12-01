@@ -16,7 +16,7 @@ A steel bolt lies on a smooth tray. A magnet is held close, with a small gap mar
 
 ## Day 18
 
-A nut hangs on string beside a magnet, with a ruler behind. Pat wants to know if a different kind of string changes the lean. Pat also moves the magnet closer. A strip below has three empty lines: change, keep the same, watch.
+Two different kinds of string cut to the same length. A nut hangs on one string beside a magnet, with a ruler behind. Pat wants to know if a different kind of string changes the lean. Pat also moves the magnet closer. A strip below has three empty lines: change, keep the same, watch.
 
 ## Day 19
 
