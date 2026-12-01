@@ -13,8 +13,10 @@ New picture pair, never used in teaching (rule 4). Printed "invented for practic
 
 **Picture B.** The same two puppets and table. The table is bare. Every card is inside the open envelope, standing on its edge ready, and one puppet holds the envelope toward the next pair, two puppets at the edge of the picture reaching to take it.
 
-**Picture C (not respectful).** One puppet takes a shape card from the other puppet's paw without asking while the other puppet's mouth is open round.
+**Picture C.** One puppet takes a shape card from the other puppet's paw without asking while the other puppet's mouth is open round.
 
 ## Key (teacher)
 
-Token goes on Picture B. Picture C is a talking picture for error H, never a trap.
+## Marking notes (teacher only)
+
+Token goes on Picture B. Picture C (not respectful) is a talking picture for error H, never a trap.
