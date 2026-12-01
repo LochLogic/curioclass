@@ -9,11 +9,11 @@ credit: ours
 
 Print "invented for practice" in small letters at the bottom of each card. Plain black line on white. Each answer is written; the day's six are also heard.
 
-## Day 1: Sign Card
+## Day 1: Bridge Card
 
 Rae lives by the old bridge. People walked past it and did not know its stories. Rae asked the neighbors for the bridge's stories and put them on a sign at the bridge. After the sign went up, visitors stopped to read.
 
-Ask: What did Rae do about the old bridge? What changed at the old bridge after the sign went up?
+Ask: What did Rae do about the old bridge? What changed at the old bridge after Rae's work?
 
 ## Day 2: Bike Rack Card
 

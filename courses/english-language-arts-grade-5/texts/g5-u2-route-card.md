@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Route Card
 
 *Fiction set in El Yunque. The walk and the route card are invented.*
@@ -48,6 +49,7 @@ He had left the middle of his own box open. I looked at my long line and then at
 At the triangle, Inés spread the cards on a shelf under a roof. She picked two at random and asked partners to try reading each other's marks. Raúl tapped the crooked stem in my first box. He could point to the leaf from the path, he said, even if there was no drop on it when we went back. At the half circle he could tell exactly where we'd stood. I turned my card toward him so he could see the empty space above the two marks.
 
 Back at school our teacher asked for one detail to put on a display. I put my pencil on the stem in the first box. Then I lifted the card and held the second box up to the classroom light. The faint letters were just visible from the back. I copied the two shoe marks onto the display card and left the space above them as wide as I could.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

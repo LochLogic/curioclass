@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # At the Display Table
 
 *Invented for practice.*
@@ -24,6 +25,7 @@ Nora lifted a stack of labels from the drying rack. She put them in order and ca
 ## A quicker opening
 
 After sorting the dry labels, Nora carried them to the display table.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # The Pond Reopening and Two Garden Proposals
 
 ## D1. The Pupil’s Note
@@ -26,6 +27,7 @@ I wrote this on Friday after checking the platform. The pond reopened on Monday.
 ## D3. Seeds and Flowers
 
 Store the garden seeds in dry jars because moisture can spoil them. The seeds in a damp envelope grew mold. Keep some flowers through autumn because insects still need food. Bees visited the last blooms after the vegetable harvest.
+<!-- reading-text:end -->
 
 ## D4. Teacher Read-Aloud: The Garden Path
 

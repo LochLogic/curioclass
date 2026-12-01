@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Reading Under the Tree
+<!-- reading-text:end -->
 
 - text_id: gk-u4-01-b
 - author: Curio Class
@@ -10,6 +12,7 @@
 - read on: day 122 (whole), day 124 (returned to, the quiet place), then returns on days 123, 125 to 128, 141, 144 to 145, 148 to 150 and 153 to 154
 - what it must carry: one character, Ben, who reads under a school tree; noise that interrupts and a changed plan; he moves and finds a quieter shaded place with classmates; pleasure and a changed plan, set against story A (Lina waits and the rain changes her plan; Ben moves himself); one feeling left for the listener to infer (frustration, then ease); words: book, path, branch, bench, shade, root, trunk, bark. Two scenes are kept out of teaching and used only in the checks: Ben invites a classmate to feel the bark (page 3) and Ben gives that classmate a drawing of the trunk (page 9)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -78,6 +81,7 @@ That day, the three of them sat together under the branches, and the whole tree 
 Picture: Ben, Tomas, and Mei sit side by side on the bench in the shade, reading, the playground path beyond them.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts the story rests on; the story itself is Curio Class's own invention)
 - Trees give shade in a community: US Forest Service, "Urban Forests", https://www.fs.usda.gov/managing-land/urban-forests , checked: 2026-11-19

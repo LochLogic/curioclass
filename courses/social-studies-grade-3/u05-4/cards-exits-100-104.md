@@ -11,7 +11,7 @@ Print "made up, for practice" on invented cards. The teacher reads each stem alo
 
 ## Day 100: Passenger Comparison (made up)
 
-Ann belonged to a church that was not allowed to pray in its own way in England. Her church sailed across the sea to start over. Bo was hired to work on the ship.
+Ann belonged to a church that was not allowed to pray in its own way in England. Her church sailed across the sea to start over. Bo belonged to a different church. He went along because the ship's captain hired him to work.
 
 Ask 1: Passenger Comparison, invented. Why did Ann cross?
 Ask 2: Passenger Comparison. Why was Bo not a Pilgrim?
@@ -20,13 +20,13 @@ Ask 2: Passenger Comparison. Why was Bo not a Pilgrim?
 
 A list of four signers of the Compact: John Carver, William Bradford, Edward Winslow, Myles Standish. Forty-one names are signed in all. (Avalon text, U5P.)
 
-Ask: Compact Exit Card. These men signed to make and obey their own laws. Write what self-government means.
+Ask: Compact Exit Card. What does self-government mean? Tell who makes the rules and who follows them.
 
 ## Day 102: Winter Care Card (made up)
 
 A family card: in a cold winter, four in a family fall sick. One is left to gather wood, carry water and care for the others.
 
-Ask: Winter Care Card. How does sickness make a family's work harder?
+Ask: Winter Care Card. How does sickness make this family's work harder? Name one job in your answer.
 
 ## Day 103: Later Relations Exit Card
 

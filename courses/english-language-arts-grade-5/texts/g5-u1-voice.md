@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # A Place for a Voice
 
 *Invented for practice.*
@@ -26,6 +27,7 @@ and mine was all I let us sow.
 then heard what I had left unheard.  
 I moved my chair and made a space;  
 our work began with your first word.
+<!-- reading-text:end -->
 
 ## Use notes
 

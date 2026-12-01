@@ -18,7 +18,7 @@ Ask 2: Clinic Needs Card. Why does that group need to know?
 
 ## Day 50: Potter and Plumber Card
 
-A potter makes mugs and sells them at a stall. A plumber fixes sinks in people's homes.
+Customers pay a potter for mugs. Customers pay a plumber for fixing sinks.
 
 Ask 1: Potter and Plumber Card, invented. Which one sells a good?
 Ask 2: Potter and Plumber Card. Which one does a service?
@@ -34,7 +34,7 @@ Exit box, extra: Repairer Card. Which one is the human resource?
 
 ## Day 52: Book Team Card
 
-In one workshop a writer, an illustrator and a binder each do one task on the same book. A shop down the street only repairs books.
+In one workshop a writer, an illustrator and a binder each do one task on the same book. At a shop down the street, one customer brings a book with a torn cover and another brings a book with loose pages. The shop fixes both.
 
 Ask 1: Book Team Card, invented. Which one divides the work of one book?
 Ask 2: Book Team Card. Explain what makes the repair shop a specialist.

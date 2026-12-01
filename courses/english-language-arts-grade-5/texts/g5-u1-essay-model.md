@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Parts of a Literary Essay
 
 ## Observation and focus
@@ -44,6 +45,7 @@ Ed follows the address rule, while Maren asks for a way to reach each owner.
 
 The change keeps the need to reach people at the center.
 It leaves room for people who may move.
+<!-- reading-text:end -->
 
 ## Use notes
 
