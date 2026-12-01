@@ -645,8 +645,8 @@ s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything c
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
 s06-X78c,Nothing changed in Eddyford.,,,F,only the newcomers taken to change
-s06-X79,The token is on the Orsas saying the street's words.,,,F,a change in the newcomers taken for something kept
-s06-X79,The token is on the neighbors singing the new song.,,,F,a change in the place taken for something kept
+s06-X79,"When the Orsas moved, nothing changed, because they kept their songs.",,,F,a change in the newcomers taken for something kept
+s06-X79,"When the Orsas moved, the street stayed the same.",,,F,a change in the place taken for something kept
 s06-X79b,I think everything changed because I like it.,,,H,a claim with no named evidence
 s06-X79b,The Orsa card shows the Orsas were sad.,,,H,a claim the card does not support
 s06-X81,The token is on the neighbors' words.,,,F,the direction of a change mixed up: what the writer learned taken for what was brought

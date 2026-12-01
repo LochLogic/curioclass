@@ -12,6 +12,7 @@ days: 157
 
 Teacher note. Cold. Same author and characters as chapter 1 (g3-c2-pair1).
 
+<!-- reading-text:start -->
 # The Bus Stop Shelf (Pip, chapter 2)
 
 Chapter 2: The Bus Stop Shelf
@@ -23,3 +24,4 @@ That afternoon the wind blew hard. Books flew across the sidewalk. Pip's face fe
 "Try again," said Gran.
 
 Pip found a strap and tied the books down. A bus driver stopped and read the sign. He took a book with a blue cover and smiled. Pip stood tall.
+<!-- reading-text:end -->

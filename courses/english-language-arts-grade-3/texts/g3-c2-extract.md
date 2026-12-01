@@ -12,6 +12,7 @@ days: 157
 
 Teacher note. Cold. Scene 1 and Scene 2 are labeled. The narrator tells what Rob will not say.
 
+<!-- reading-text:start -->
 # The Club Table (two scenes)
 
 Scene 1: The school library, morning
@@ -29,3 +30,4 @@ Three children sat down with books. Rob stood far off and watched. He tapped his
 Then he slid a chair closer. "Maybe one page," he said.
 
 Rob did not want anyone to see he was curious.
+<!-- reading-text:end -->

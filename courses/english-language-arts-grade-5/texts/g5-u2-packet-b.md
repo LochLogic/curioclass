@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # A Research Route
 
 *Invented for practice.*
@@ -28,6 +29,7 @@ Both paper notes and audio notes can preserve an observer's words. Paper notes c
 ## B3. Protecting observations
 
 A gust lifted loose recording sheets from a clipboard. An observer caught them before they left the shelter. The team fastened the sheets under the clip and put completed sheets into a closed folder. These steps addressed the risk of losing notes; they did not prove that every record was accurate. The guide still checked the written entries against the original observations.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

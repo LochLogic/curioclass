@@ -17,6 +17,6 @@ I care about ______________________.
 
 ______________________ 's reason was ______________________.
 
-My partner says my reason was said right:   yes   /   not yet
+My partner says I told their reason the way they meant it:   yes   /   not yet
 
 You may write, draw or tell the teacher at the side table. Nothing from home.

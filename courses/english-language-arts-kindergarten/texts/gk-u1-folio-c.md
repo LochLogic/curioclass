@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Play Lines (Folio C)
+<!-- reading-text:end -->
 
 - **title:** Play Lines (Folio C)
 - **text_id:** gk-u1-folio-c
@@ -17,6 +19,7 @@
 - **adult-read words (outside the mapped inventory):** is, pal, sits, with. Say them without cueing the five mapped words.
 - **rhymes:** pat, hat, cat, mat. "pal" does not rhyme with pat (the item's wrong choice Q).
 
+<!-- reading-text:start -->
 Invented for practice. Print "invented for practice" on every card and booklet. Not a teaching example: its words and idea stay out of teaching days.
 
 ---
@@ -30,6 +33,7 @@ The cat is at a mat.
 Page 2:
 A pal sits
 with me.
+<!-- reading-text:end -->
 
 (Three lines over two pages with a line break inside the second page, for the track item.)
 
@@ -37,6 +41,8 @@ Pictures (plain line each):
 - Page 1: a child pats a hat on her head; a cat sits on a mat.
 - Page 2: two children sit side by side on a rug.
 
+<!-- reading-text:start -->
 Measure: 15 words. Verse, no numerical measure; repetition of -at supports shared print, not guessing.
+<!-- reading-text:end -->
 
 Fresh word-order strips for the letter-sequence item: "pat" and "tap" on two strips (to make).
