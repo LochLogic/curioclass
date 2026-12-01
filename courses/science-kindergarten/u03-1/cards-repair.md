@@ -12,7 +12,7 @@ Plain black line drawings on white. The cases here are for teaching the repair. 
 ## Day 23: errors C and E
 
 - **Two lanes.** Two taped lanes on the rug from one line. A gentle push and a harder push roll side by side; the class watches which leaves ahead. Then the stopping dots are laid beside the lanes. Said aloud: "Farther is where it stopped. Faster is how it started."
-- **Want and result match.** One want picture (a ball at the foot of the tower) and three result pictures: stopped short, reached, rolled past. The child lays each result beside the want and touches yes or no: did it do what we wanted. The ball stopped short is no, the ball at the foot is yes, rolled past is no.
+- **Want and result match.** One want picture (a ball at the foot of the tower) and three result pictures: stopped short, reached, rolled past. The child lays each result beside the want and touches yes or no: did it do what we wanted.
 
 ## Day 24: error F
 

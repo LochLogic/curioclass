@@ -16,12 +16,12 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-20
 
 ## Day 21
 
-- Spoken: the car stops short of the garage; we want it to reach the garage. "Build a longer ramp" said instead of the problem is error A. A fact the problem cannot use, such as the car's color, is not an error: record shown with help.
+- Spoken: the car stops short of the garage; we want it to reach the garage. "Build a longer ramp" said instead of the problem is error A. A fact the problem cannot use, such as the car's color, is not an error: record not yet seen, or shown with help after a prompt.
 
 ## Day 22 (three questions)
 
 - Spoken 22a: we cannot tell. Yes, or "it went farther", is error C.
-- Spoken 22b: the ramp card on one or two book cards, its low end toward the cup. A tall stack or a ramp pointing away is not an error: record shown with help.
+- Spoken 22b: the ramp card on one or two book cards, its low end toward the cup. A tall stack or a ramp pointing away is not an error: record not yet seen, or shown with help after a prompt.
 - Spoken 22c: the cup. The stickers or the ramp, "it looks good", is error E.
 
 ## Day 23
