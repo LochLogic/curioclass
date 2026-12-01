@@ -13,9 +13,11 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # A Report on Water Storage
 
 This report concerns water storage. In 2021, Trujillo reported low levels at two reservoirs. Stored water behind the dams had fallen during the drought. The date matters when we describe those levels.
+<!-- reading-text:end -->
 
 ## Teacher copy
 

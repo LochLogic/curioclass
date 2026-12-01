@@ -13,6 +13,6 @@ I heard ______________________ 's reason.
 
 I said it back: ______________________________________________.
 
-I voted once.
+In each round I turned in one ballot:   yes   /   not yet
 
 My partner says I said it back fairly:   yes   /   not yet

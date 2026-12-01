@@ -11,7 +11,7 @@ Print "invented for practice" on each card except Notices A and B. Each answer i
 
 ## Day 28: Job Card
 
-Brynn is a state lawmaker. Cole is the governor. Tali is a judge in a state court.
+Brynn serves in the state legislature. Cole is the governor. Tali is a judge in a state court.
 
 Ask 1: Who makes the state's laws: Brynn, Cole or Tali?
 Ask 2: Who carries out the state's laws?
@@ -35,7 +35,7 @@ Ask 2: Who leads the daily running of all the schools?
 
 A made-up state collects a tax. It gives some to a town to fix the town hall's heating. A child says the repair was free.
 
-Ask 1: Who spent the state's money on the heating?
+Ask 1: Which government used the money to fix the heating?
 Ask 2: A child says the repair was free. What paid for it?
 
 ## Day 32: Town Exit Notices
@@ -44,7 +44,7 @@ Notice A (our town; the teacher replaces this default). Notice of Meeting. The A
 
 Notice B (the comparison town; the teacher replaces this default). Notice of Town Meeting. The voters of Fenn Town will gather Saturday at 10 am in the school gym. The voters will vote on the budget and on a new rule for the town pool. Anyone may watch.
 
-Ask 1: Notice A. Name the body in this notice that votes on rules.
+Ask 1: Notice A. Which group will vote on the new rule?
 Ask 2: Notices A and B. Write one way the two towns differ in who votes on rules.
 
 Teacher key: key-exits-28-32.md. Not for children.

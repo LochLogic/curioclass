@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Sam's Rock
+<!-- reading-text:end -->
 
 - title: Sam's Rock
 - text_id: g1-u2-cr8
@@ -13,6 +15,7 @@
 - patterns: ck (rock, sock, deck, tick, tock); wh (which); action -s (digs); short e, o, i, a, u review (red, tan, hid, hug)
 - note: Cycle 8 on its first reading day (50): wh and -ck are mapped that day. -ed said /t/ is not taught until day 53, so no -ed word is used. The name Nell (a doubled -ll, cycle 9) is not used; the friend is Jan. Avoids whip and peck (the day 53 sample words) and kick, kicked. The title is adult-read only for its apostrophe.
 
+<!-- reading-text:start -->
 ## Pages
 
 1. Sam has a rock. Sam has a red sock and a tan sock.
@@ -35,6 +38,7 @@
 
 7. Jan and Sam hug.
    Picture: Jan and Sam hug on the deck, the rock in the middle.
+<!-- reading-text:end -->
 
 ## Words checked
 

@@ -28,7 +28,7 @@ Read the whole sheet aloud once, neutrally, a source strip first and then each s
 ## Sheet, item 2 (Page I only)
 
 Three supporting-question cards: "What land and water are here?" "What resources support people's work?" "How do people live today, and what varies?"
-1. Underline two facts on Page I.
+1. Underline two facts on Page I that answer two different cards.
 2. Put a token on the card the first underlined fact answers.
 3. Put a token on the card the second underlined fact answers.
 4. Write or tell one line: How could those answers help us decide what matters about life in Iceland?
@@ -50,7 +50,7 @@ Mark the picture of the part you want to look at again: the land and water map; 
 ## TEACHER ONLY: day 92 key (detach before copying; never printed on a child's sheet)
 
 Item 2: two facts, one from "Catching, preparing and selling" (people catch fish; other people prepare fish; Iceland sells fish products) and one from "People today" (most people live in or near Reykjavík). The work fact answers the resources and work card; the Reykjavík fact answers the people today card. A fact may answer more than one card if the child explains. The line: both answers help us see that fish work and city life matter there. "Both answers are Iceland" is A.
-Item 3: Page I. Who made it: Curio Class, from pages made by Statistics Iceland (Statistics Iceland gathered the records); Postcard P's maker is an invented visitor. A helping part: the heading "Catching, preparing and selling" or the source strip. Two relevant facts: fish catching and fish preparing or selling. Choosing the postcard for its picture, or underlining the mountain line, is B. Score the stated maker-and-feature reason; the facts count toward relevance only.
+Item 3: Page I. Who made it: Curio Class, from pages made by Statistics Iceland (Statistics Iceland gathered the records); Postcard P's maker is an invented visitor. A helping part: the heading "Catching, preparing and selling" or the source strip. Two relevant facts: any two of fish catching, preparing and selling. Choosing the postcard for its picture, or underlining the mountain line, is B. Score the stated maker-and-feature reason; the facts count toward relevance only.
 Sources: rows 92A, 92B. The population page gives about 63 percent in Greater Reykjavik on 1 January 2024; the sheet says "most", never a number.
 Marking scale: shown, shown with help, not yet seen.
 

@@ -13,7 +13,9 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Unit 1 Glossary
+<!-- reading-text:end -->
 
 ## Day 4 lookup
 
@@ -40,6 +42,7 @@ Adjective. Having the right to get or do something.
 
 The rules say each player is entitled to one turn.
 
+<!-- reading-text:start -->
 ## Day 9 only
 
 **residence**  
@@ -51,6 +54,7 @@ Noun. A place where someone lives.
 **livelihood**  
 LIVE-li-hood  
 Noun. Means of supporting life.
+<!-- reading-text:end -->
 
 ## Use notes
 
