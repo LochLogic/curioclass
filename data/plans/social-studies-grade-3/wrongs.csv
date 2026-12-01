@@ -398,7 +398,7 @@ s03-P50c,Needs means needs.,,,x,an answer that misses the point of the item (no 
 s03-P50d,I like it.,,,x,an answer that misses the point of the item (no register letter fits)
 s03-P50e,A good.,,,V,a good and a service taken as the same kind of output
 s03-P50f,The boat.,,,U,manufactured equipment taken for a natural resource
-s03-E51,The water.,,,A,equipment confused with money
+s03-E51,The water.,,,U,a natural resource chosen instead of the tool used to fix carts
 s03-E51b,"The wrench, because it is metal.",,,U,manufactured equipment taken for a natural resource
 s03-E51c,The wrench.,,,x,an answer that misses the point of the item (no register letter fits)
 s03-P51a,Flour is natural.,,,x,an answer that misses the point of the item (no register letter fits)
