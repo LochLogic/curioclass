@@ -24,4 +24,4 @@ Teacher only. Do not print for children.
 
 ## Day 4 exit card: the corner and the tray
 
-**Key (teacher):** The path sloping to the dip with water in it, the same mark in the dip and between the tray hills, and a key saying the mark means the water collected.
+**Key (teacher):** The path sloping to the dip with water in it, a mark in the dip, and a key saying the mark means the water collected in a low place, as it did between the tray hills. A matching mark on the tray record is welcome but not required.

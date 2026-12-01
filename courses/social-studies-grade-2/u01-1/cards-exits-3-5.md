@@ -25,4 +25,4 @@ Each card is marked by every child (circle or point), then one spoken question i
 
 **Picture:** A map of a lake edge with five numbered places: 1 a boat ramp with a fish stall beside it; 2 garden steps cut into a hillside; 3 a bare hill; 4 open water; 5 a rock. The card has all four parts: a title strip (Lake Edge), a key box that gives a small symbol for each numbered place, a compass rose and a scale bar.
 
-**Mark:** Circle two places where people use or change the land or water. **Spoken:** "How do people use it?" Then: "Point to the part of the card that tells you what the garden steps symbol stands for."
+**Mark:** Circle the two places where people built something to use the land or water. **Spoken:** "Pick one place you circled. What do people do there?" Then: "Point to the part of the card that tells you what the garden steps symbol stands for."
