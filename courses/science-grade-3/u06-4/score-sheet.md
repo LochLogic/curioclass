@@ -26,13 +26,13 @@ Repair mark, not the score: beside each point, mark the revised earlier product 
 7. Gathers evidence from both the atlas card and the station card, each named.
 8. Describes M using both sources.
 9. Describes N using both sources.
-10. Compares M and N with the evidence.
+10. Uses the July rainy-day ranges to compare M and N.
 11. Shows year-to-year change with the selected years.
 12. Keeps one day's or one year's weather apart from climate.
 
 ## Day 116 wind screen (product H components), 6 points
 
-13. Makes a merit claim for the screen.
+13. Makes a claim about the screen and uses the trial results to say whether it met the goal of keeping at least 7 of 9 markers in place.
 14. Uses the repeated counts with and without the screen.
 15. Checks the cost against the 13-token limit.
 16. Checks the goal of at least 7 of 9 markers in every trial.

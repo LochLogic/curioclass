@@ -24,7 +24,7 @@ Invented for practice. Region V: the atlas says desert. The station says 0 month
 
 ## Day 106
 
-Invented for practice. Atlas card: Region M is a cold, high plateau. Station card: over 30 years, M has 7 months below freezing and 2 wet months. This year it had 3 wet months. Write one sentence about M's climate that uses both cards. Use the station's numbers. Does this year change it? Why?
+Invented for practice. Atlas card: Region M is a cold, high plateau. Station card: the station kept records for 30 years. In a usual year, 7 months are below freezing and 2 months are wet. This year there were 3 wet months. Write one sentence about M's climate that uses both cards. Use the station's numbers. Does this year change it? Why?
 
 ## Day 107
 
