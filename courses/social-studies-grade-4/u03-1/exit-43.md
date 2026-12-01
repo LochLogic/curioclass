@@ -28,7 +28,7 @@ Invented diagrams.
 
 <img class="slip-image" src="dig-exit43.svg" alt="Dig contexts">
 
-Use the drawing. Which came first in U, the charcoal layer or the floor?
+Which came first in U, the charcoal layer or the floor? Explain how you can tell.
 
 <div class="response"></div>
 

@@ -34,6 +34,8 @@ Samples: The footprints are earlier than the reported corridor conditions, so th
 
 ## s03-A1c
 
+Record this component under MA.4.T2.3, archaeological methods.
+
 The original order of L and R cannot be recovered from their current depths alone. The pit cuts through the earlier layers, and L lies inside its fill. Accept another accurate observation of the cut and why L's original layer is unknown.
 
 Look for: Explains why the drawn cut makes relative order uncertain from depth alone.
@@ -54,41 +56,43 @@ Samples: Mesa Verde: Southwest; Cahokia: Eastern Woodlands. | The two groups for
 
 ## s03-A2b
 
-A shaped stone point or tool; tapered shape, worked edge or another accurate visible detail supports the identification.
+A2b through A2e each have two independent components, the name and the visible detail. On C, “a pottery jar with two handles” shows the name. The photo shows no two handles, so mark the detail not yet seen. An accurate detail can also earn credit with the wrong name.
 
-Look for: Supported identification | Accurate visible detail.
+A shaped stone point or tool. Credit the name independently of a tapered shape, worked edge or another accurate visible detail.
 
-Shape: Identify a held stone object with visible evidence.
+Look for: Accurate object name | Accurate visible detail.
+
+Shape: Name a held stone object and describe a visible feature.
 
 Samples: Stone points with tapered tips. | It proves everyone's beliefs.
 
 ## s03-A2c
 
-A jar, pot or clay vessel; curved rim, round body or another accurate visible detail supports the identification. A design is unnecessary.
+A jar, pot or clay vessel. Credit the name independently of a curved rim, round body or another accurate visible detail.
 
-Look for: Supported identification | Accurate visible detail.
+Look for: Accurate object name | Accurate visible detail.
 
-Shape: Identify a held vessel with visible evidence.
+Shape: Name a held vessel and describe a visible feature.
 
 Samples: A pot with a round body. | It proves everyone's beliefs.
 
 ## s03-A2d
 
-Raised earth and a terraced form support identifying an earthwork or mound. Accept another accurate visible feature.
+An earthwork or mound. Credit the name independently of the raised shape, sloping sides or another accurate visible detail.
 
-Look for: Supported identification | Accurate visible detail.
+Look for: Accurate structure name | Accurate visible detail.
 
-Shape: Identify a held earthwork with visible evidence.
+Shape: Name a held structure and describe a visible feature.
 
-Samples: A mound with broad raised terraces. | It proves everyone's beliefs.
+Samples: A mound with sloping sides. | It proves everyone's beliefs.
 
 ## s03-A2e
 
-Joined stone walls and openings support identifying masonry rooms or a stone building. Accept cliff dwelling with a visible feature. The cropped view is not required to show an overhang.
+Masonry rooms, a stone building or a cliff dwelling. Credit the name independently of joined stone walls, openings or another accurate visible detail. The crop need not show an overhang.
 
-Look for: Supported identification | Accurate visible detail.
+Look for: Accurate structure name | Accurate visible detail.
 
-Shape: Identify a held masonry structure with visible evidence.
+Shape: Name a held structure and describe a visible feature.
 
 Samples: Stone rooms with rectangular openings. | It proves everyone's beliefs.
 

@@ -14,27 +14,27 @@ Use shown, shown with help, or not yet seen for each record.md component. Record
 
 ## s03-A4a
 
-Mesa Verde preserves Ancestral Pueblo homes; Cahokia preserves built earthworks. These sites show earlier Native life before European arrivals. Accept a supported account of homes, building, communities or other relevant life at each place. An exact period, formal site name or farming inference is unnecessary.
+The Mesa Verde homes show how people made living spaces under a cliff. The Cahokia earthworks show how a community reshaped land on a large scale. Together the sites document distinct Native communities in America before European arrivals. Credit other supported inferences about community life and historical importance. A structure name alone earns no point. Judge each idea against the child's own description, and do not mark a wrong structure name again. Do not score the work inference from A2f again.
 
-Look for: Mesa Verde's preserved contribution | Cahokia's preserved contribution | Connects the sites to earlier Native life in American history.
+Look for: Mesa Verde structure linked to earlier community life | Cahokia structure linked to earlier community life | Connects both sites to earlier Native life in American history.
 
 Shape: Explain each held site's historical contribution.
 
-Samples: Mesa Verde keeps Ancestral Pueblo homes. Cahokia keeps earthworks people built. Both show Native people lived and built communities here long before Europeans arrived. | History began with European arrivals.
+Samples: The homes show that people built places to live under cliffs. The earthworks show how another community changed the land. Both help tell the story of Native life before Europeans arrived. | History began with European arrivals.
 
 ## s03-A4b
 
-Keeping evidence in context supports accurate learning. Living descendants have continuing relationships with ancestral places, such as the Osage connection identified in the source. Accept a supported explanation and another valid preservation reason.
+Keeping the evidence in place lets people study it in context. The Mesa Verde National Park film record says descendants of the builders speak about Mesa Verde. A supported explanation can connect this to the place's importance as an ancestral home. Accept another valid preservation reason or supported interpretation of the action.
 
-Look for: Evidence preservation linked to a valid reason | Explains why an ancestral place matters to living descendants.
+Look for: Evidence preservation linked to a valid reason | Uses the film record to explain why Mesa Verde matters to living descendants.
 
 Shape: Explain preservation and living connections from the paired site information.
 
-Samples: Keeping material in place lets people check how it was used. Cahokia matters to Osage descendants because it is part of their history. | The people vanished, so take objects.
+Samples: Keeping material in place lets people check how it was used. Descendants speak about Mesa Verde because their ancestors built it. | The people vanished, so take objects.
 
 ## s03-A5a
 
-Give a defensible claim about how we know, connect each submitted detail to that claim and give a justified limit. The reasoning cell scores the links only. A5b independently scores maker and detail. Do not reduce either source cell for a missing link.
+Give a defensible claim about how we know, connect each submitted detail to the claim, and give a justified limit. The Mesa Verde National Park film record may support a claim about learning from descendants about ancestral places. The card does not give a speaker's words or establish an archaeological date. Score links only here. A5b scores maker and detail separately.
 
 Look for: Claim answers how we know | Reasoning connects both details | Justified limit.
 
@@ -44,7 +44,7 @@ Samples: Records and dates tell us about earlier people. Pigati's footprints sho
 
 ## s03-A5b
 
-Each of two different makers supplies a distinct, accurately attributed detail relevant to answering the unit question. Credit these source components even when a connection is missing. Judge links in A5a only.
+Credit a distinct relevant detail accurately attributed to each of two different makers. Accept Mesa Verde National Park for its film record about descendants speaking about Mesa Verde. The film record and the park's picture label do not count as different makers. Judge links in A5a only. Credit each maker-and-detail component even when its link is missing.
 
 Look for: First named maker with a relevant detail | Different second named maker with a distinct relevant detail.
 
@@ -70,13 +70,25 @@ Samples: The camp was there before the valley opened. It was on the north side, 
 
 ## s03-R2
 
-Record the layer or depth for each cataloged sample. Accept measured vertical position, a labeled cross-section or an equivalent record that identifies the layer of each sample.
+Record a layer label or description for each sample, or link its depth to a profile that identifies its layer. Credit another record that identifies the deposit for each sample. Depth alone cannot match deposits across squares.
 
-Look for: Identifies a layer or depth record linked to each sample.
+Look for: Proposes a record linked to each sample that identifies its deposit.
 
 Shape: Complete a missing field in the held sample catalog.
 
-Samples: Write down each sample's layer next to its ID. | One opinion is enough.
+Samples: Write down each sample's layer next to its ID. | Write only how deep each was.
+
+## s03-R2K
+
+We cannot tell which was left first from these positions. The animal moved the bead into its tunnel, and we do not know the original position of the bead.
+
+Look for: Uses the recorded movement to explain why the finds cannot be ordered from their present positions.
+
+## s03-R2D
+
+No. The dots mark a similarity in roof shapes. That grouping does not identify a government or tell whether the towns have the same government.
+
+Look for: Uses what the map key groups to explain why the dots do not identify a government.
 
 ## s03-R3
 
@@ -102,4 +114,4 @@ Shape: Explain a reader's need for accurate evidence from a held maintenance rec
 
 Samples: The caretaker might repair over the old marks and cover them up. Then people could not study them. | Old rooms are interesting.
 
-Inspect six retries during day 59 Reflection. Mark the remaining papers after class. Return them with a private written move in the first minute of day 60 Return and repair. If N is the selected priority, give R4N alone. Otherwise give one matching strip.
+Inspect six retries during day 59 Reflection. Mark the remaining papers after class. Return them with a private written move in the first minute of day 60 Return and repair. Use retry-bank.md to match a strip to the component. Leave any unobserved retry cell blank and keep an unmatched original component unresolved.

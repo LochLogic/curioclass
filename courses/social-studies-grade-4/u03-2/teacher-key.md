@@ -42,7 +42,7 @@ Was ice blocking the passage? Accept a relevant question about southern ice, foo
 
 Look for: Names a condition needing separate evidence.
 
-Samples: Was ice blocking the passage? Accept a relevant question about southern ice, food or passage. | The land connection answers every southern question.
+Samples: the answer above. | The land connection answers every southern question.
 
 ## s03-P45-R
 
@@ -104,7 +104,7 @@ Every, from the statement about every stage. Accept trace with a relevant explan
 
 Look for: Identifies language claiming a complete journey without evidence.
 
-Samples: Every, from the statement about every stage. Accept trace with a relevant explanation. | Dated proves the full trip.
+Samples: the answer above. | Dated proves the full trip.
 
 ## s03-P46-R
 
@@ -118,7 +118,7 @@ Molly Rosbach; 2022; public readers. Accept the university research report as ma
 
 Look for: Names the report maker, publication year and public audience rather than a journey witness.
 
-Samples: Molly Rosbach; 2022; public readers. Accept the university research report as maker attribution. | A traveler recording every journey stage.
+Samples: the answer above. | A traveler recording every journey stage.
 
 ## s03-X46a
 
@@ -232,7 +232,7 @@ A Beringia crossing could precede coastal travel; neither segment is proved by t
 
 Look for: Permits a land-plus-coast sequence without claiming actual use.
 
-Samples: A Beringia crossing could precede coastal travel; neither segment is proved by this report. | Coastal travel makes Beringia impossible.
+Samples: the answer above. | Coastal travel makes Beringia impossible.
 
 ## s03-P48-G
 
@@ -260,11 +260,11 @@ Samples: Made objects support presence at their recorded location. | My favorite
 
 ## s03-X48a
 
-Presence on that coast by 10,000 years ago; neither route uniquely. Both were possible then.
+The net tied to a post records human activity on that coast by 10,000 years ago. Both routes remain possible. The net gives no route or proof of travel by boat.
 
-Look for: Recognizes underdetermination.
+Look for: Uses the dated human trace to distinguish presence by then from proof of a route.
 
-Samples: Both routes remain possible. | Coastal find proves boat arrival.
+Samples: People were on that coast by 10,000 years ago. The net does not tell how they got there. | Coastal find proves boat arrival.
 
 ## s03-X48b
 

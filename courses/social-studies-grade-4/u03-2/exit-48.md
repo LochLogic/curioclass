@@ -16,7 +16,7 @@ Invented: inland passage usable by 13,000 years ago; coastal travel also possibl
 
 Name: __________________
 
-Which route claim does the new date support?
+What does the dated net show about people and their routes?
 
 ________________________________________________________
 

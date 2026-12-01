@@ -18,7 +18,7 @@ body.student .source-credit { font-size: 12pt; margin-top: .025in; }
 body.student .response { height: .52in; box-sizing: border-box; border-bottom: 1px solid #000; }
 body.student .response::before { content: ""; display: block; height: .26in; box-sizing: border-box; border-bottom: 1px solid #000; }
 body.student .foot { font-size: 7pt; margin-top: .06in; padding-top: .02in; }
-body.student .slip-image { display: block; width: 6.25in; max-width: 100%; height: auto; }
+body.student .slip-image { display: block; width: 5.7in; max-width: 100%; height: auto; }
 </style>
 
 <p class="slip-name">Name: __________________</p>
@@ -31,6 +31,6 @@ Tell how the crossing changed and how that affected walking between continents.
 
 <div class="response"></div>
 
-What do the two drawings not tell us about travel farther south?
+Use one detail from either drawing. What remains unknown about travel farther south?
 
 <div class="response"></div>

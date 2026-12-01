@@ -30,7 +30,9 @@ Ancestral Pueblo homes and farming describe earlier Native life.
 
 ## s03-X55a
 
-The fire pit date about 14,200 years ago supports earlier activity or presence, not a complete route.
+The human-made fire pit shows that people used the place. Its reported age of about 14,200 years helps date that activity. Credit any accurate detail with a supported inference about human activity, including where it occurred. The card gives no complete route.
+
+Look for: Selects a detail from the fire pit record | Connects it to knowledge of past activity.
 
 ## s03-X55b
 
@@ -92,13 +94,15 @@ Observation of a visible condition; no private belief is supplied.
 
 ## s03-X57a
 
-Presence on that coast by about 8,000 years ago; no exact route or first arrival.
+The carved comb and matching scraps record human activity on that coast by about 8,000 years ago. The date does not establish a route or the first arrival.
+
+Look for: Uses the dated human trace to distinguish presence by then from proof of a route.
 
 ## s03-X57b
 
-The park wrote to the Pueblo about a plan for Mesa Verde, and the Pueblo sent comments. The Pueblo is a living community that has taken part in talks about plans for the place. Accept an equivalent explanation that uses the letter or the comments. The record does not give the Pueblo's comments or say whether they changed the plan.
+The park sought the Pueblo of Santa Clara's input on a plan for Mesa Verde. The Pueblo took part by sending comments. Credit either explaining the park's outreach from the letter or explaining the Pueblo's participation from the reply. The record gives neither the comments nor their effect on the plan.
 
-Look for: Uses the letter or the comments to explain the Pueblo's recent part in plans for Mesa Verde.
+Look for: Uses the letter to explain the park's outreach to the Pueblo or the reply to explain the Pueblo's participation.
 
 Shape: Explain a living community's part in plans for a place, using a held record.
 
@@ -114,7 +118,7 @@ Names a specific evidence, attribution, chronology or reasoning change, or a rem
 
 ## s03-P59-M
 
-Square and layer record context.
+Marks the recorded position beside a floor crack in square K.
 
 ## s03-P59-S
 

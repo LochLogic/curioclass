@@ -10,12 +10,16 @@ credit: Curio Class original text.
 
 Teacher only. Use student Side 2 of d059.md as the cut master. Keep it covered during Response groups. During Fresh attempt give each child exactly one complete strip.
 
-| Priority | Strip |
-|---|---|
-| Chronology or routes | R1 |
-| Evidence or methods | R2 |
-| Continuity | R3 |
-| Multiple-source support | R4 |
-| N, another person's need for accuracy | R4N |
+| Missed component | Strip | Record the evidence the strip checks |
+|---|---|---|
+| Date order (A) or whether dated evidence supports a crossing | R1 | Compares the camp date with the opening. Uses the location to judge the crossing claim. |
+| Find context needed to compare deposits (F) | R2 | Identifies a record for each deposit, linked to the sample. |
+| Relative order after disturbance (K) | R2K | Explains what the moved find's position leaves uncertain. |
+| Culture grouping versus government (D) | R2D | Uses the given key to explain what the grouping can show. |
+| Continuing self-government (G) | R3 | Uses a named authority of the Council to explain continuity. |
+| Linking source details to a claim (H) or using two relevant details (I) | R4 | Connects each record's detail to the supplied claim. |
+| Why accuracy matters to the reader (N) | R4N | Explains how the inaccurate record could affect the named reader's action. |
 
-Include the record on the chosen strip. Give R4N by itself when N is the priority. The child answers on the strip or directs a scribe. Retain the response with the private feedback and record. Use assessment-answer-key-2.md to mark the retry.
+Include the complete record on the chosen strip. The child answers on the strip or directs a scribe. Retain the response with the private feedback and record. Use assessment-answer-key-2.md to mark the retry.
+
+Some priorities require evidence beyond these strips, including first arrival, combining route segments, testing a date with another specialist, or independently naming a reader. Give the child their private next move for an unmatched priority. Keep that component unresolved and leave unobserved retry cells blank. Record only what the assigned response shows.

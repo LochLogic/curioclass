@@ -28,7 +28,7 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-X46a | 1: Reports presence by a period. | _____ | _____ | _____ |
 | s03-X46b | 1: States a relevant route uncertainty. | _____ | _____ | _____ |
 | s03-X47 | 1: Pairs both makers with a detail distinctive to each held account. | _____ | _____ | _____ |
-| s03-X48a | 1: Recognizes underdetermination. | _____ | _____ | _____ |
+| s03-X48a | 1: Uses the dated human trace to distinguish presence by then from proof of a route. | _____ | _____ | _____ |
 | s03-X48b | 1: A proposed find and a logically supported tentative route claim about that find. | _____ | _____ | _____ |
 | s03-X49a | 1: Matches M to Eastern Woodlands by its pattern. | _____ | _____ | _____ |
 | s03-X49a | 2: Leaves R unnamed because no pattern covers it. | _____ | _____ | _____ |
@@ -46,30 +46,30 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-X54a | 1: Identifies loss of in-place relationships or the ability to check the original arrangement. Do not require a claim that every location record vanished. | _____ | _____ | _____ |
 | s03-X54b | 1: Relevant user or role | _____ | _____ | _____ |
 | s03-X54b | 2: Concrete need for the student's evidence. Do not re-score the accuracy of X54a. | _____ | _____ | _____ |
-| s03-X55a | 1: Selects dated pit | _____ | _____ | _____ |
+| s03-X55a | 1: Selects a detail from the fire pit record | _____ | _____ | _____ |
 | s03-X55a | 2: Connects it to knowledge of past activity. | _____ | _____ | _____ |
 | s03-X55b | 1: Uses an actual activity from the card to state present-day evidence | _____ | _____ | _____ |
 | s03-X55b | 2: Identifies relevant evidence needed to test a past connection. | _____ | _____ | _____ |
 | s03-X56 | 1: Supported claim | _____ | _____ | _____ |
 | s03-X56 | 2: Relevant detail from each maker | _____ | _____ | _____ |
 | s03-X56 | 3: Justified limit. | _____ | _____ | _____ |
-| s03-X57a | 1: Distinguishes presence from route proof. | _____ | _____ | _____ |
-| s03-X57b | 1: Uses the letter or the comments to explain the Pueblo's recent part in plans for Mesa Verde. | _____ | _____ | _____ |
+| s03-X57a | 1: Uses the dated human trace to distinguish presence by then from proof of a route. | _____ | _____ | _____ |
+| s03-X57b | 1: Uses the letter to explain the park's outreach to the Pueblo or the reply to explain the Pueblo's participation. | _____ | _____ | _____ |
 | s03-A1a | 1: Footprints range correctly plotted | _____ | _____ | _____ |
 | s03-A1a | 2: Corridor date correctly plotted. | _____ | _____ | _____ |
 | s03-A1b | 1: Relative order used in the inland comparison, accepting the student's own A1a plot | _____ | _____ | _____ |
 | s03-A1b | 2: Explains what the dated conditions mean for the proposed inland route | _____ | _____ | _____ |
 | s03-A1b | 3: Explains what these dates can and cannot establish about coastal travel. Do not score an A1a plotting error again. | _____ | _____ | _____ |
-| s03-A1c | 1: Explains why the drawn cut makes relative order uncertain from depth alone. | _____ | _____ | _____ |
+| s03-A1c | 1: MA.4.T2.3, methods. Explains why the drawn cut makes relative order uncertain from depth alone. | _____ | _____ | _____ |
 | s03-A2a | 1: Mesa Verde: Southwest | _____ | _____ | _____ |
 | s03-A2a | 2: Cahokia: Eastern Woodlands. | _____ | _____ | _____ |
-| s03-A2b | 1: Supported identification | _____ | _____ | _____ |
+| s03-A2b | 1: Accurate object name | _____ | _____ | _____ |
 | s03-A2b | 2: Accurate visible detail. | _____ | _____ | _____ |
-| s03-A2c | 1: Supported identification | _____ | _____ | _____ |
+| s03-A2c | 1: Accurate object name | _____ | _____ | _____ |
 | s03-A2c | 2: Accurate visible detail. | _____ | _____ | _____ |
-| s03-A2d | 1: Supported identification | _____ | _____ | _____ |
+| s03-A2d | 1: Accurate structure name | _____ | _____ | _____ |
 | s03-A2d | 2: Accurate visible detail. | _____ | _____ | _____ |
-| s03-A2e | 1: Supported identification | _____ | _____ | _____ |
+| s03-A2e | 1: Accurate structure name | _____ | _____ | _____ |
 | s03-A2e | 2: Accurate visible detail. | _____ | _____ | _____ |
 | s03-A2f | 1: Supported inference about work from one of the structures, using the student's own identification. Do not score a mistaken identification a second time. | _____ | _____ | _____ |
 | s03-A2g | 1: Explains from the given key why the map cannot identify a government. | _____ | _____ | _____ |
@@ -82,11 +82,11 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-A3d | 2: Connects it plausibly to longer residence. | _____ | _____ | _____ |
 | s03-A3e | 1: Compares the recorded directions | _____ | _____ | _____ |
 | s03-A3e | 2: Gives a qualified interpretation with a limit, or explains why the evidence is insufficient. | _____ | _____ | _____ |
-| s03-A4a | 1: Mesa Verde's preserved contribution | _____ | _____ | _____ |
-| s03-A4a | 2: Cahokia's preserved contribution | _____ | _____ | _____ |
-| s03-A4a | 3: Connects the sites to earlier Native life in American history. | _____ | _____ | _____ |
+| s03-A4a | 1: Mesa Verde structure linked to earlier community life | _____ | _____ | _____ |
+| s03-A4a | 2: Cahokia structure linked to earlier community life | _____ | _____ | _____ |
+| s03-A4a | 3: Connects both sites to earlier Native life in American history. | _____ | _____ | _____ |
 | s03-A4b | 1: Evidence preservation linked to a valid reason | _____ | _____ | _____ |
-| s03-A4b | 2: Explains why an ancestral place matters to living descendants. | _____ | _____ | _____ |
+| s03-A4b | 2: Uses the film record to explain why Mesa Verde matters to living descendants. | _____ | _____ | _____ |
 | s03-A5a | 1: Claim answers how we know | _____ | _____ | _____ |
 | s03-A5a | 2: Reasoning connects both details | _____ | _____ | _____ |
 | s03-A5a | 3: Justified limit. | _____ | _____ | _____ |
@@ -96,7 +96,9 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-A5c | 2: Accuracy linked to their need. | _____ | _____ | _____ |
 | s03-R1 | 1: Correct comparison of camp date and valley opening | _____ | _____ | _____ |
 | s03-R1 | 2: Uses location to explain why the camp cannot establish a crossing. | _____ | _____ | _____ |
-| s03-R2 | 1: Identifies a layer or depth record linked to each sample. | _____ | _____ | _____ |
+| s03-R2 | 1: Proposes a record linked to each sample that identifies its deposit. | _____ | _____ | _____ |
+| s03-R2K | 1: Uses the recorded movement to explain why the finds cannot be ordered from their present positions. | _____ | _____ | _____ |
+| s03-R2D | 1: Uses what the map key groups to explain why the dots do not identify a government. | _____ | _____ | _____ |
 | s03-R3 | 1: Links the Council's stated negotiating power to a continuing, self-governing Hopi nation. | _____ | _____ | _____ |
 | s03-R4 | 1: Repair detail connected | _____ | _____ | _____ |
 | s03-R4 | 2: Later use detail connected. | _____ | _____ | _____ |

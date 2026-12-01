@@ -22,7 +22,7 @@ body.student .foot { font-size: 7pt; margin-top: .06in; padding-top: .02in; }
 
 <p class="slip-name">Name: __________________</p>
 
-Firepit Research: Researchers report a fire pit about 14,200 years old at Nipéhe.
+Firepit Research: Researchers report a fire pit people made at Nipéhe. It is about 14,200 years old.
 
 <p class="source-credit">Molly Rosbach research report, 2022; original summary, 55E.</p>
 

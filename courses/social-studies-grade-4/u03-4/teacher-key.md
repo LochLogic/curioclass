@@ -46,11 +46,11 @@ Samples: About 275 kilometers. | 2750 kilometers.
 
 ## s03-X52a
 
-Stone rooms and wall openings at Spruce Tree House, Mesa Verde.
+Surviving stone walls, openings or the tall square tower at Mesa Verde. Accept another specific visible building remnant.
 
 Look for: Identifies visible material survival.
 
-Samples: Stone rooms remain beneath the cliff. | The view proves the people vanished.
+Samples: A tall stone tower with openings still stands. | The view proves the people vanished.
 
 Shape: Identify material survival in a held site view.
 
