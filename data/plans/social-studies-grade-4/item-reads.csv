@@ -46,23 +46,39 @@ s01-X6,7aba4d14c2df847f,826041438a3096bd,social-studies-grade-4-u01-20261130-1,2
 s01-X7,b8880682e6aad367,4c1896f26f1ae5f9,social-studies-grade-4-u01-20261130-1,2026-11-30,courses/social-studies-grade-4/u01-2/exit-07.md=16fed727e4864c1d
 s01-X8,3588296426154831,2fc9056216b387dc,social-studies-grade-4-u01-20261130-1,2026-11-30,courses/social-studies-grade-4/u01-2/exit-08.md=200286b88622eb63
 s01-X9,85e9a56b72b89a05,8e0b362d4fe92b48,social-studies-grade-4-u01-20261130-2,2026-11-30,courses/social-studies-grade-4/u01-3/exit-09.md=89c554dbfee602bc
-s03-A1a,557dad59726b5a35,0c29cfefa7c90f6a,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/assessment.md=2c23a39d184f6d94; courses/social-studies-grade-4/u03-5/chronology-context-assessment.svg=5ee581d8bf2b82af; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-A2f,a6551fdd106522ad,85657867fe2c3bba,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/assessment.md=f68b5e2a3b891b77; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-A3b,40af5356ab3ad14f,ca2d0a8289357423,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/assessment.md=2d5687a310bedc33; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-A3c,77059c8613d75c13,411b98f71129d7e9,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/assessment.md=14646dc5accfa673; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-A4b,7af271f4c1851395,f2a4f725f979e535,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/assessment.md=527db2555bafa8d4; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-A5c,863703423a5642b8,0abda7e0c61fd0b6,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/question-board.md=bdf2d3bfec501d1c; courses/social-studies-grade-4/u03-5/assessment.md=93d7f9c698b68557; courses/social-studies-grade-4/u03-5/d058.md=47aec326f44bba2b
-s03-R4,9a7cf07624b2ee59,4683cb122fe3e6b4,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/d059.md=7a27f808a45d0270; courses/social-studies-grade-4/u03-5/retry-bank.md=d37abcb9a8cb6017
-s03-X42b,88e57dc1f6c86e7c,37572a9c77a28b19,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/d042.md=5cf996da6068df3a; courses/social-studies-grade-4/u03-1/exit-42.md=b776aab3bfb61c36; courses/social-studies-grade-4/u03-1/question-board.md=bdf2d3bfec501d1c
-s03-X43b,bb8ebe918012033b,c1798eadf4caf04a,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/dig-exit43.svg=f44bf321ef1de1dc; courses/social-studies-grade-4/u03-1/exit-43.md=8d1d20f8df9bb563
-s03-X44a,9e41b89907d4f859,3f2f24263245e52c,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/exit-44.md=fe0f7005c83f9d5c; courses/social-studies-grade-4/u03-1/timeline-exit44.svg=1d32e9009166ea12
-s03-X44b,38101e7191a382e9,f6af6e97c9b8debd,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/exit-44.md=630b52c8fe665850; courses/social-studies-grade-4/u03-1/timeline-exit44.svg=1d32e9009166ea12
-s03-X46a,3dcb929f3949228b,d5a8138fb162ebb8,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-2/exit-46.md=e34d06c3b8b3114c
-s03-X46b,87da7c9377a84841,2c37a5ca8f665755,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-2/exit-46.md=cf3d175acc1b1ba7
-s03-X48a,1e16a78b026e353a,54e80bfb00bf0d19,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-2/exit-48.md=222457ad584ab40c; courses/social-studies-grade-4/u03-2/route-exit48.svg=c421327ab87f881a
-s03-X49a,d9c8388791b3b2c2,1b761a52c513f827,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-3/exit-49.md=dfd47bebfc5b9046; courses/social-studies-grade-4/u03-3/scale-exit49.svg=e91d0924eba33581
-s03-X51b,6fda3c8fd414ea61,45c8336c36a12533,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-3/exit-51.md=62e524f7f4d7bf37
-s03-X54a,e5bcc48566d511cf,ac04af0d119a5eaa,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-4/exit-54.md=85df5acf82c8261b
-s03-X55a,c8a2660f7650b189,f5890a0e1bc6a2f3,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-1/question-board.md=bdf2d3bfec501d1c; courses/social-studies-grade-4/u03-5/exit-55.md=300bc0f8f4016eee
-s03-X56,7ea5766574a8cb69,d89d137ab3d3eef6,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/exit-56.md=e57de06b8072bd7e
-s03-X57a,f2e00f8c3ddfaf99,691a3850ad716743,social-studies-grade-4-u03-20261201-3,2026-12-01,courses/social-studies-grade-4/u03-5/exit-57.md=9348978f88b3bf1a
+s03-A1a,6c0df06f46b95de4,a11a1b958540b94c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/chronology-context-assessment.svg=eea3c23cb237ad1d; courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A1b,cd6556014ec6109b,78790dfeb3f4b045,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/chronology-context-assessment.svg=eea3c23cb237ad1d; courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A2a,0b4ff9faa55cd88d,dcf6b4d9b9442355,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374; courses/social-studies-grade-4/u03-5/regions-assessment.svg=4a0ea8fc56f326aa
+s03-A2f,79f5f2a6c8380bde,fc811d748368f4f3,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A2g,9425fbe5a9167a50,3f69646e2474eca5,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374; courses/social-studies-grade-4/u03-5/regions-assessment.svg=4a0ea8fc56f326aa
+s03-A3a,7fa7073726260f1b,a378578337e02a9b,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A3b,40af5356ab3ad14f,ca2d0a8289357423,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A3c,28c1186f80229aba,5e6e97bc1c25665c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A3d,add38952a0e6fd93,0fcdaf9eb8e75692,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A3e,d167222afa19c0d5,4467db5c542e38b0,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-A5c,863703423a5642b8,0abda7e0c61fd0b6,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d058.md=6efc3ba489adc374
+s03-R1,8478f4f2890de88f,246159311dc082b1,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d059.md=eafb104ab8de1939
+s03-R3,c1a2a95aef5c0336,d2f0f6bb98ca672f,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d059.md=eafb104ab8de1939
+s03-R4,9a7cf07624b2ee59,4683cb122fe3e6b4,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d059.md=eafb104ab8de1939
+s03-R4N,2f97e630f241c250,0dedcb78d7e89f4c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/d059.md=eafb104ab8de1939
+s03-X42,3c5af882c20179be,acdd47f67aa4bc2c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-1/exit-42.md=6f0b9a637f5e1a0c; courses/social-studies-grade-4/u03-1/question-board.md=bdf2d3bfec501d1c
+s03-X42b,88e57dc1f6c86e7c,37572a9c77a28b19,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-1/exit-42.md=b776aab3bfb61c36; courses/social-studies-grade-4/u03-1/question-board.md=bdf2d3bfec501d1c
+s03-X43b,bb8ebe918012033b,c1798eadf4caf04a,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-1/dig-exit43.svg=e966e81b3015583e; courses/social-studies-grade-4/u03-1/exit-43.md=766df85e5da032b1
+s03-X44a,9e41b89907d4f859,3f2f24263245e52c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-1/exit-44.md=fe0f7005c83f9d5c; courses/social-studies-grade-4/u03-1/timeline-exit44.svg=1d32e9009166ea12
+s03-X44b,38101e7191a382e9,f6af6e97c9b8debd,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-1/exit-44.md=630b52c8fe665850; courses/social-studies-grade-4/u03-1/timeline-exit44.svg=1d32e9009166ea12
+s03-X45a,92026e9dee6deb4e,7671aa8bcde11c5e,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-2/beringia-exit45.svg=c4262afa41e309fa; courses/social-studies-grade-4/u03-2/exit-45.md=33f4ec7b7a58e6ef
+s03-X46a,3dcb929f3949228b,d5a8138fb162ebb8,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-2/exit-46.md=e34d06c3b8b3114c
+s03-X46b,87da7c9377a84841,2c37a5ca8f665755,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-2/exit-46.md=cf3d175acc1b1ba7
+s03-X47,3a02b0465923fb24,2c6a3467dffcfe37,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-2/exit-47.md=349b143b98c0c0f9
+s03-X48b,40ebd1ae65f46142,ff670d8b51472e26,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-2/exit-48.md=44656fdfbb6f8aae; courses/social-studies-grade-4/u03-2/route-exit48.svg=c421327ab87f881a
+s03-X49a,d9c8388791b3b2c2,1b761a52c513f827,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-49.md=4778ba1fa3256d34; courses/social-studies-grade-4/u03-3/scale-exit49.svg=8a616afc894f7a4c
+s03-X49b,50f9cb455d4bbf5d,6efe924382a0ba4d,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-49.md=084751e6863e6b65; courses/social-studies-grade-4/u03-3/scale-exit49.svg=8a616afc894f7a4c
+s03-X50a,2706b43b8db770a4,539efb7f95bd90cf,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-50.md=0f23a4b2020eac43
+s03-X50b,ba6c833dc3a2e3b4,f3f9d27214c3c340,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-50.md=6f2e6a692212325f
+s03-X51a,0402515bc7bff91e,224dcf2a36af721c,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-51.md=6dec564527067d29
+s03-X51b,6fda3c8fd414ea61,45c8336c36a12533,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-3/exit-51.md=9e5cca6d26f0541b
+s03-X53a,0385dc30cb0c0284,27d64baea9469f99,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-4/exit-53.md=40ed566e02b8d112
+s03-X54a,e5bcc48566d511cf,ac04af0d119a5eaa,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-4/exit-54.md=85df5acf82c8261b
+s03-X54b,e4880239cb802143,db8390837b15f3db,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-4/exit-54.md=6e1f046106e96c7f
+s03-X55b,c05615abd61e772b,9b99e976ed25f4a0,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/exit-55.md=5b85e34daa459e82
+s03-X56,7ea5766574a8cb69,d89d137ab3d3eef6,social-studies-grade-4-u03-20261201-4,2026-12-01,courses/social-studies-grade-4/u03-5/exit-56.md=e57de06b8072bd7e
