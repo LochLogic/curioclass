@@ -155,3 +155,5 @@ social-studies-grade-4,1,key,2026-12-01,pass,yes,docs/reviews/social-studies-gra
 science-grade-4,1,key,2026-12-01,pass,yes,docs/reviews/science-grade-4/key-review-gemini-u01-2026-12-01.md,owner-accept-science-grade-4-u1-2026-12-01,
 math-grade-2,2,key,2026-12-01,incomplete,yes,docs/reviews/math-grade-2/key-review-gemini-u02-2026-12-01.md,owner-accept-math-grade-2-u2-2026-12-01,
 math-grade-2,4,key,2026-12-01,incomplete,yes,docs/reviews/math-grade-2/key-review-gemini-u04-2026-12-01.md,owner-accept-math-grade-2-u4-2026-12-01,
+math-grade-2,4,key,2026-12-01,pass,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u04-recheck1-2026-12-01.md,math-grade-2-u04-20261201-1,
+math-grade-2,2,key,2026-12-01,fail,yes,docs/reviews/math-grade-2/key-read-math-grade-2-u02-recheck2-2026-12-01.md,math-grade-2-u02-20261201-1,"not settled: s02-S10, s02-X35"

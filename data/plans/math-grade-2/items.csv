@@ -106,7 +106,7 @@ s02-S6,2,2.4,38,end,6,2.OA.A.1,take-from,,key,How many leaves were on the displa
 s02-S7,2,2.4,38,end,7,2.OA.A.1,put-together,,key,How many shells are in the nest?,28 + 34 = □; 62 shells.,28+34,62,,,,,,
 s02-S8,2,2.4,38,end,8,2.OA.A.1,take-apart,,key,How many lockers are shut?,25 + □ = 63; 38 lockers.,63-25,38,,,,,,
 s02-S9,2,2.4,38,end,9,2.OA.A.1,take-apart,,teacher,Where could the divider go?,"One possible split is 16 and 20, since 16 + 20 = 36. Any two positive whole-number parts totaling 36 fit.",,,,,"Marks the divider between seats, labels two positive groups and gives an equation conserving all 36 seats.","Marks after seat 16, labels 16 and 20, and writes 16 + 20 = 36.|Labels 16 and 19 as all 36.",,
-s02-S10,2,2.4,38,end,10,2.OA.A.1,compare,,key,What number fits both blanks?,"24, the one gap, marked once on the strips. An equation is not required; accept 33 + □ = 57 or 57 − 33 = □.",57-33,24,,,,,,2
+s02-S10,2,2.4,38,end,10,2.OA.A.1,compare,,key,What number fits both blanks?,"24 in the One gap box. A mark on the strips or an equation is welcome, not required; accept 33 + □ = 57 or 57 − 33 = □.",57-33,24,,,,,,3
 s02-S11,2,2.4,38,end,11,2.OA.A.1,compare,,key,How many cards does Sam have?,42 + 19 = □; 61 cards.,42+19,61,,,,,,
 s02-S12,2,2.4,38,end,12,2.OA.A.1,compare,,key,How many tiles does Noor have?,□ + 21 = 68; 47 tiles.,68-21,47,,,,,,
 s02-S13,2,2.4,38,end,13,2.OA.A.1,compare,,key,How many clips does Sam have?,29 + 16 = □; 45 clips.,29+16,45,,,,,,
