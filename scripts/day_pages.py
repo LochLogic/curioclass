@@ -36,6 +36,9 @@ VIEWS = [('teach', 'Teach', 'teacher'), ('project', 'Project', 'display'), ('stu
 KIND = {'Check': 'Assessment'}
 # rows of the teacher page's header table that are for the writers, or said above the tabs already: the file paths
 # a day leans on, the version line, the At home page's file name and the day line
+# the version line's internal status in a page's foot ("signed off <date>, not ready, not yet taught"): kept on the
+# teacher-only views, dropped from what students see (2026-12-01: public pages say only "Draft")
+STATUS = re.compile(r',\s*(?:grade read \d{4}-\d\d-\d\d|signed off \d{4}-\d\d-\d\d|not ready|not yet taught)')
 INTERNAL_ROWS = re.compile(r'<tr><td>(?:Day|Leans on|Version|At home)</td><td>.*?</td></tr>', re.S)
 
 
@@ -124,6 +127,8 @@ def load(course, unit_urls):
                 if suffix:
                     views[vid] = body(built / ('%s-%s.html' % (stem, suffix)))
             views['large'] = body(built / ('%s-student-large.html' % stem))
+            for v in ('student', 'large', 'project'):
+                views[v] = STATUS.sub('', views[v])
             if views['teach']:   # the day header above the tabs already says the title, day and version
                 views['teach'] = re.sub(r'^\s*<h1>.*?</h1>\s*<p>Teacher page</p>', '', views['teach'], flags=re.S)
                 views['teach'] = INTERNAL_ROWS.sub('', views['teach'])
@@ -172,7 +177,8 @@ def copy_printables(dist, section):
         for suffix in ('student', 'student-large', 'exit', 'key'):
             f = section['built'] / ('%s-%s.html' % (d['stem'], suffix))
             if f.exists():
-                shutil.copy2(f, dest / f.name)
+                text = f.read_text(encoding='utf-8')
+                (dest / f.name).write_text(text if suffix == 'key' else STATUS.sub('', text), encoding='utf-8')
                 n += 1
     return n
 

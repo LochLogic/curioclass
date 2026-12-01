@@ -31,7 +31,7 @@
         {% if d.kind %}<li>{{ d.kind }}</li>{% endif %}
         <li>{{ c.shape.minutes }}</li>
         {% for code in d.codes %}<li>{{ code }}</li>{% endfor %}
-        {% if d.version %}<li class="dp-version">{{ d.version }}</li>{% endif %}
+        {% if 'draft' in d.version %}<li class="dp-version" title="A first draft. It has not been taught in a classroom yet.">Draft</li>{% endif %}
       </ul>
     </header>
 
