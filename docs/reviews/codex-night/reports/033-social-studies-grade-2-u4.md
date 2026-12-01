@@ -1,21 +1,102 @@
-﻿STATUS: DENIED
-Run: social-studies-grade-2-u04-20261201-2
+STATUS: EXPOSED
+Run: social-studies-grade-2-u04-20261201-3
 Course: social-studies-grade-2  Unit: 4
 
-Refused command:
-```text
-python -X utf8 scripts/keyread.py view social-studies-grade-2-u04-20261201-2 courses/social-studies-grade-2/u04-1/cards-country-a.md --for s04-E9
-```
+Opened before reveal, in order
 
-Command output: `keyread: not shown until reveal: the page may print an answer`
+The run folder was `_scratch/keyread/social-studies-grade-2-u04-20261201-3/`. Course paths below start at `courses/social-studies-grade-2/`. In the findings, a bare Markdown filename is in `u04-2/`, and `items.csv` means `data/plans/social-studies-grade-2/items.csv`. Line numbers refer to the source files as read after reveal unless marked as packet lines.
 
-Opened before reveal, in order:
+1. Ran the requested pack command. Opened `packet.md` in the run folder. Its two embedded excerpts, in order, were the student page of `u04-2/d056.md` and `u04-2/packet-assessment.md`.
+2. Viewed `u04-2/cards-exits-52-57.md` with `--for s04-X52,s04-X52b,s04-X52c,s04-X52d,s04-X53,s04-X53b,s04-X53c,s04-X53d,s04-X54,s04-X54b,s04-X55,s04-X55b,s04-X55c,s04-X57,s04-X57b,s04-X57c`.
+3. Viewed `u04-2/blank-world-map-53.md` with `--for s04-X53,s04-X53b`.
+4. Viewed `u04-2/packet-assessment.md` with `--for s04-E1,s04-E2,s04-E3,s04-E4,s04-E5,s04-E6,s04-E7,s04-E8,s04-E10,s04-E11,s04-E12,s04-E13,s04-E14,s04-E15,s04-E16,s04-E17,s04-E18,s04-E19,s04-E20,s04-E21`.
+5. Viewed `u04-2/d054.md` with `--for s04-E9`.
+6. Viewed `u04-1/blank-four-row-chart.md` with `--for s04-E9`.
+7. Requested `u04-1/cards-country-a.md` with `--for s04-E9`. Keyread refused the view.
+8. Viewed `u04-1/cards-how-chosen.md` with `--for s04-E9`.
+9. Opened the run’s `answers.csv` to read the template, filled it, and read it once more to verify 37 distinct IDs with nonempty answers and methods. Then ran reveal.
 
-1. `_scratch/keyread/social-studies-grade-2-u04-20261201-2/packet.md`, including the excerpts of `u04-2/d056.md` and `u04-2/packet-assessment.md` in that order.
-2. View of `courses/social-studies-grade-2/u04-2/cards-exits-52-57.md` for all 16 exit items.
-3. View of `courses/social-studies-grade-2/u04-2/blank-world-map-53.md` for s04-X53, s04-X53b, s04-X53c and s04-X53d.
-4. View of `courses/social-studies-grade-2/u04-2/packet-assessment.md` for s04-E1 through s04-E8 and s04-E10 through s04-E21.
-5. View of `courses/social-studies-grade-2/u04-2/d054.md` for s04-E9.
-6. View of `courses/social-studies-grade-2/u04-1/blank-four-row-chart.md` for s04-E9.
+**Exposure before reveal.** The packet included teacher-only text before reveal, starting with the spoken-group assignment at `packet.md:18`. Packet line 299 also exposed the teacher’s administration and key-storage directions. These are the affected items and source lines.
 
-Not checked: All 37 key comparisons, faults and held-back pages. The refusal stopped the run before reveal.
+- s04-E1 through s04-E21, inclusive. `u04-2/packet-assessment.md:10` gave the teacher’s read-aloud, copying and withholding directions. Lines 32–37 gave teacher timing and administration instructions. Both the embedded excerpt (packet lines 299 and 321–326) and the later view showed them. For s04-E9 specifically, line 33 told the scorer to use the retained chart. For s04-E1 and s04-E2, line 14 included a production note about undrawn art. The map legends themselves are student evidence.
+- s04-X52, s04-X52b, s04-X52c, s04-X52d, s04-X53, s04-X53b, s04-X53c, s04-X53d, s04-X54, s04-X54b, s04-X55, s04-X55b, s04-X55c, s04-X57, s04-X57b and s04-X57c. The exit-card view displayed the teacher’s printing and key-storage note at `u04-2/cards-exits-52-57.md:10`. Teacher-only group assignments also appeared at lines 15–16, 21–22, 28, 33–34 and 40. For s04-X53 and s04-X53b, `u04-2/blank-world-map-53.md:12` also exposed a production note about undrawn art.
+- s04-E9. The permitted view of `u04-1/cards-how-chosen.md:19` included directions for presenting two errors and saying the correct idea. Line 15 also included source and display instructions alongside the Japan example. The teacher key section lower on that page was withheld from the view. The scoring notice at `u04-2/d056.md:105` was on the student page itself.
+
+| item | my answer | key | PASS or FAIL | why |
+|---|---|---|---|---|
+| s04-X52 | S, a service. | S under the pattern work. | PASS | The child classifies work done for someone. |
+| s04-X52b | They need someone who can draw the pattern. | The designer has the needed skill. | FAIL | The child can repeat “nobody near it draws patterns” as the complete reason. |
+| s04-X52c | Yes. A designer abroad can send a pattern. | Yes, work can be bought across a border. | FAIL | A bare yes answers the whether question. The scoring steps also ask the child to say that the work can be bought abroad. |
+| s04-X52d | The other clay might cost less. | Lower cost, a different or better clay, or a resource unavailable nearby. | FAIL | The last option can credit “They cannot get clay here.” The case says they can, and the wrong-answer example rejects the same idea. |
+| s04-X53 | Vietnam to the United States. Map missing. | Arrow from Vietnam to the United States. | FAIL | The labels establish the direction. The exit card supplies no map on which to draw it. |
+| s04-X53b | Point from the United States to Italy. Map missing. | Finger from the United States to Italy. | FAIL | There is no map to point on. The separate exit key calls the response an arrow. |
+| s04-X53c | Maybe the buyer likes the handwoven basket. | Hand weaving, a wanted product, or lower cost. | FAIL | The buyer gives no actual motive. Price is in the key but absent from the scoring steps. |
+| s04-X53d | The user has a basket made by a weaver in Vietnam. | Name the weaver and a seller or carrier. | FAIL | This identifies the person and explains the link. The question asks for one person. |
+| s04-X54 | The atlas. | The atlas. | PASS | It ranks highest among the two choices left. |
+| s04-X54b | Still two countries. | Still two countries. | FAIL | The agreed rule is already shown between two country outlines. Counting the outlines supplies the entire scored answer. |
+| s04-X55 | The workers need help learning this repair. The Repair Card says so. | The staff have not learned the repair. Cite the Repair Card. | FAIL | The one titled card supplies the whole because clause and its own name. |
+| s04-X55b | Point to the Repair Card. | The Repair Card. | FAIL | Everyone has just completed the same source choice in X55. Repeating that choice earns credit again. |
+| s04-X55c | Advice about how to make the repair. | Advice or a skill the workshop lacks. | FAIL | A small card given to every child says workshops need “advice,” the one-word answer. |
+| s04-X57 | IN. | IN. | PASS | The place of sale makes this an arrival from the United States buyer’s point of view. |
+| s04-X57b | OUT of Kenya. | It goes out. | PASS | Changing the viewpoint changes the direction word. |
+| s04-X57c | Keep streets clean and people healthy. | Clean streets and healthy people. | PASS | This explains whom trash collection helps and how. |
+| s04-E1 | Map A, the physical map. Only its description was available. | Physical map, with its legend as the reason. | FAIL | Pointing answers the whole prompt. Scoring also requires a reason. The map is still a description. |
+| s04-E2 | Map B, the political map. Only its description was available. | Political map, with the thick border line in its legend. | FAIL | Pointing answers the whole prompt. Scoring also requires legend evidence. The map is still a description. |
+| s04-E3 | Africa is a continent. Botswana is a country in it. | Africa is a continent containing countries. Botswana is one country. | PASS | Both kinds of place and their relationship are clear. |
+| s04-E4 | Japan has its own government. | People, land with borders, government, or laws. | PASS | Government is one accepted characteristic. |
+| s04-E5 | People have safe water to drink. | Safe drinking water. | PASS | The child connects the service to a use for people. |
+| s04-E6 | No. The job passes within the leader’s family. | No and an explanation of family succession. | FAIL | The prompt asks only whether the leader is chosen by voting. “No” satisfies it. |
+| s04-E7 | The people whom the voters elect. | Elected representatives. | PASS | The Sund sequence puts the representatives between the voters and the prime minister. |
+| s04-E8 | No. Six people cannot show how everyone lives. | No and an explanation that the card shows some people. | FAIL | A correct yes-or-no response can miss the second scoring step. |
+| s04-E9 | Read the child’s revised chart. The completed rows and revision cue were unavailable. | Four supported comparisons, named cards, no claim about everyone, and maker/date or missing credit. | FAIL | The child’s page asks the child to read, then says to write nothing. The teacher is meant to read the chart after class. |
+| s04-E10 | Maybe the buyer likes the woven cap and wants to wear it. | Weaving skill, a different product, or lower price. | FAIL | The story gives no preference or comparison. The printed teacher key also omits a product preference. |
+| s04-E11 | The farm needs a pump to water its crops. | Pump-making skill, a different pump, or lower price. | FAIL | The use answers why the farm buys a pump. The printed teacher key accepts only the maker’s skill. |
+| s04-E12 | The workshop needs instructions that the pump users can read. | The translator knows the language needed. | FAIL | The read-aloud sentence states exactly what the workshop pays the translator to do. |
+| s04-E13 | Peru to the United States. Map missing. | Cap arrow from Peru to the United States. | FAIL | The route is recoverable. The page gives a sketch space and a description in place of a map. |
+| s04-E14 | United States to Peru. Map missing. | Pump arrow from the United States to Peru. | FAIL | The reverse route is recoverable, but the child has no map on which to draw it. |
+| s04-E15 | The cap comes in. | The cap. | PASS | The United States is the buyer’s country for the cap. |
+| s04-E16 | The pump goes out. | The pump. | PASS | The United States is the maker’s country for the pump. |
+| s04-E17 | The child wears a cap a weaver in Peru made. | Name the weaver and a seller, carrier, or way the cap reached the child. | FAIL | The child has explained the requested link to one person. An extra delivery link is scored. |
+| s04-E18 | People at the weaving workshop in Peru. | The workshop in Peru. | FAIL | The script reads “a cap woven by a workshop in Peru” before asking who made it. |
+| s04-E19 | People in the United States get the cap, and the farm in Peru gets the pump. | A reason about a skill, product, price, resource, or cooperation that fits the stories. | PASS | Each side gets a product the other makes. |
+| s04-E20 | Trade Stories B shows the United States workshop making a pump for the farm in Peru. | Name either card and give evidence that fits the reason. | PASS | The named scene supports the pump part of my claim. |
+| s04-E21 | We do not know. The Made by line is blank. | The card does not say, or unknown. | FAIL | The child’s page and spoken frame supply “or unknown” just before the only card with a blank credit is queried. |
+
+**Blocking faults**
+
+1. **s04-X52b.** In `cards-exits-52-57.md:15` and `items.csv:439`, replace the spoken case and question with “The workers can make plain tiles. A customer asks for stars on a tile. The workers try drawing stars three times and start over each time. The glaze pot is empty. Why might the workshop pay the designer?” The reader must now decide which need the designer can meet.
+2. **s04-X52c.** In `cards-exits-52-57.md:16` and `items.csv:440`, replace the question with “A music teacher lives in one country. A child lives in another. Could the child pay for a music lesson while both stay home? Tell or show how.” This gives the child a fresh example after the Tile Case. Replace the answer and steps at `items.csv:440` and the corresponding entry at `key-exits-52-57.md:14` with “Yes. Accept a lesson by telephone or video, or another way the teacher could teach the child from far away.”
+3. **s04-X52d.** In the answer at `items.csv:441` and the day 52 entry at `key-exits-52-57.md:14`, use “The clay from far away might cost less, or the workshop might want a kind of clay it cannot get nearby. Accept another reason that fits even though clay is available nearby.” This distinguishes a missing *kind* of clay from a place having no clay.
+4. **s04-X53 and s04-X53b.** The exit map in `cards-exits-52-57.md:20` is a description. The separate practice sheet at `blank-world-map-53.md:12` also says its art has yet to be drawn. At the exit-card line, place a printable world map with Vietnam, the United States and Italy labeled, space for marks, and no route arrows. Use these captions and directions at lines 20 and 21: “Basket. Made in Vietnam. Sold in the United States. Bowl. Made in the United States. Sold in Italy. Draw the basket’s trip on the map. Use your finger to show the bowl’s trip.” At `key-exits-52-57.md:14`, replace the bowl entry with “The child points first to the United States and then to Italy.” The printed map is part of the fix.
+5. **s04-X53c.** In `cards-exits-52-57.md:22` and `items.csv:444`, ask “What is one reason the buyer might choose this basket?” Use the scoring step “Accept a possible reason about how it is made, what the buyer wants, or what it might cost.” A child need not invent a known price.
+6. **s04-X53d and s04-E17.** Keep the questions about a link to one person. In `items.csv:445` and the basket entry at `key-exits-52-57.md:14`, use the answer and step “The user has a basket that someone in Vietnam wove. Accept one person and what that person did to make, move, or sell the user’s basket.” In `items.csv:470` and the cap entry at `key-assessment.md:14`, use “Accept one person in Peru and what that person did for the child’s cap. For example, a weaver in Peru made the cap the child wears.” A country name alone earns no credit under either wording.
+7. **s04-X54b.** The Truck Case at `cards-exits-52-57.md:28` shows the result of the agreement as two country outlines. Replace the picture instruction with “Show a box on each of two trucks. Label one truck Dova and the other Pell. Leave country borders off this card.” At that line and `items.csv:447`, ask “Dova and Pell are two countries. They agree to tie down boxes the same way on both countries’ trucks. Are they one country now or still two?” The count of trucks works equally well in either case.
+8. **s04-X55 and s04-X55c.** The Repair Card at `cards-exits-52-57.md:33` supplies the keyed reason word for word. Its companion supplies “advice” to all children under `d055.md:7`, including those asked X55c at line 48. At `cards-exits-52-57.md:32–33`, use this Repair Case text: “The wheel still rattles. A worker calls a technician in another country. The technician says, ‘Try turning the wheel slowly. Tell me where it sticks.’” Print two titled cards: “Repair Card. We put in the new screws. The wheel still rattles. We do not know what to try next. Made by Curio Class, 2026.” “Parts Card. Six new screws arrived today. Made by Curio Class, 2026.” Keep the X55 claim and citation blanks. In `items.csv:448` and at `key-exits-52-57.md:14`, use “The workshop needs help figuring out how to fix the wheel. The Repair Card shows the problem continued after the workers tried new screws.” For X55c, use “Accept help working out the repair, such as an idea for what to try next” in `items.csv:450` and the same teacher key. This also makes clear that the money buys the technician’s work.
+9. **s04-X55b.** At `cards-exits-52-57.md:33`, give the three children taking this question a fresh pair after they hand in X55: “Bell note. I checked the bell today. It will not ring. Written by the school caretaker.” “Playground talk. Someone says the bell will not ring.” Replace the question there and at `items.csv:449` with “Point to the note that tells you who checked the bell.” Use “Points to the Bell note” for the answer, step and successful example at `items.csv:449` and the entry at `key-exits-52-57.md:14`. At `d055.md:7` add “For the three taking the source question, one pair of bell notes for the teacher to show after collecting the claims.”
+10. **s04-E1 and s04-E2.** On `packet-assessment.md:14–16`, supply the two actual maps and legends. Title them “Map A” and “Map B.” Use “Dots on tan: desert. Waves: water. Grass marks: grassland.” on A and “Thick line: country border. Each shade: one country.” on B. Give each symbol its matching mark in both map and legend, and label the named features and countries. At `packet-assessment.md:32` and `items.csv:454–455`, ask “Point to the map you would use to find the Kalahari Desert. Show or tell what in its map key helped you.” Then ask “Point to the map you would use to find Botswana’s border. Show or tell what in its map key helped you.” At `packet-assessment.md:10` use the direction “Read the questions aloud. Read map labels and legend entries as printed. Leave the map choice and the reason to the child.” For the steps at `items.csv:454–455`, use “Points to the correct map and shows or names the matching legend symbol.” Reading the production descriptions at lines 15 and 16 would name the maps and explain the answers.
+11. **s04-E6 and s04-E8.** The second scored step is absent from both questions. At `packet-assessment.md:33` and in the stems at `items.csv:459` and `items.csv:461`, use “Do people vote for Ovo’s leader? Show or tell how the next leader gets the job.” and “Can these six people show how everyone in Japan lives? Tell or draw why you think so.” For the Ovo portion of `packet-assessment.md:20`, replace the explicit rule with a case the child can use: “In Ovo, Mara is the leader. Her child Lio will be the next leader because Lio is her child.” Keep the pictures of the six different people available for E8.
+12. **s04-E9.** The expanded item at `d056.md:103` comes from `items.csv:462` and addresses the child. The scoring instruction at `packet-assessment.md:33` and `d056.md:32` assigns the work to the teacher. Replace `d056.md:103–105` with “You handed in your chart on day 54. Your work on the chart is finished.” Move the item to the teacher instruction at line 32. Use this wording for the item there, at `items.csv:462`, and for the missing chart entry at `key-assessment.md:14`: “After class, read the child’s revised day 54 chart. Look for a card-supported comparison in each of the four rows, a named source for each row, and a maker and date or a note that the card does not say. Accept words or drawings. A cultural example can describe some people. If the chart is missing, record ‘not yet seen.’” The history example was modeled on the wall chart (`u04-1/d051.md:32`), so copying it alone cannot demonstrate an independent comparison.
+13. **s04-E10 and s04-E11.** At `packet-assessment.md:34` and `items.csv:463–464`, use “What is one reason the buyer might choose the cap from the workshop in Peru?” and “What is one reason the farm might choose the pump from the workshop in the United States?” Replace the two answers and their steps, including the narrower entries at `key-assessment.md:14`, with “Accept a possible reason that fits this purchase. For the cap, the buyer might like its weave, want to wear it, or like its price. For the pump, the farm might need to move water, want that kind of pump, or like its price. The child may also explain the maker’s skill.” The picture at `packet-assessment.md:24` establishes no comparison of prices.
+14. **s04-E12 and s04-E18.** At `packet-assessment.md:24`, replace the cap sentence with “In Peru, a worker passes strips of wool over and under one another to make a cap. In the United States, a shopkeeper puts the finished cap on a shelf. A buyer takes it home.” Replace the translator sentence with “The farm sends a note: ‘We cannot read the words in the pump directions.’ A translator in Peru can read the note and the directions. The United States workshop calls the translator.” The two questions can then test what the worker did and why the translator’s skill helps. At `items.csv:471` and `key-assessment.md:14`, use “The worker who wove the cap in Peru. Accept the weaver, the cap maker in Peru, or the workshop in Peru.” This gives credit to a child who identifies the person by the work shown.
+15. **s04-E13 and s04-E14.** At `packet-assessment.md:24`, place two printable outline maps with the United States and Peru clearly labeled on both. Leave the routes unmarked. Use the captions “Cap trip” and “Pump trip.” At `packet-assessment.md:35`, `items.csv:466–467` and the corresponding prompts on `d056.md:95–101`, use “On the cap map, start your arrow where the cap was made. End it where the cap was sold.” and “On the pump map, start your arrow where the pump was made. End it where the farm uses it.” Place the maps in the student’s response spaces or direct the child to the two supplied maps. Two empty sketch boxes cannot support these map actions.
+16. **s04-E21.** At `d056.md:75`, `d056.md:91` and `packet-assessment.md:37`, replace the frame ending “made by ___ or unknown” with “I think ___ because ___. The ___ card shows ___.” Keep the maker question separate: “What can you tell about who made Source Card D? Show or tell what you used on the card.” Use that question also at `items.csv:474`. At `packet-assessment.md:10`, keep directions about which card lacks a credit off the child’s copy and out of the read-aloud. Keep the two credit fields on Source Card D blank.
+
+**Small faults**
+
+- At `cards-exits-52-57.md:16` and `items.csv:441`, “buys clay from another country” uses the familiar wording already used for the designer.
+- At `cards-exits-52-57.md:34`, replace the group label with “Spoken, the other three of the six.” This matches the X55c assignment at `d055.md:48`.
+- At `items.csv:450`, replace the successful example “Advice, which the workshop did not know how to do” with “The technician tells the workers what to try next.”
+
+**Refused by keyread**
+
+`python -X utf8 scripts/keyread.py view social-studies-grade-2-u04-20261201-3 courses/social-studies-grade-2/u04-1/cards-country-a.md --for s04-E9`
+
+Exact message: `keyread: not shown until reveal: the page may print an answer`.
+
+**Held back**
+
+The reveal listed one page, `u04-1/cards-country-a.md`, against s04-E7. **Yes, students handle its Japan and Saudi Arabia cards.** Day 51 assigns a copy to each pair (`u04-1/d051.md:6–7`). The student sources occupy `u04-1/cards-country-a.md:12–24`. The teacher section at lines 30–32 belongs on a separate sheet. Day 54 uses the sources for revising the chart (`u04-2/d054.md:6–7,44`). Day 56 supplies Country Cards C for the Sund question and retains the revised chart for E9 (`u04-2/d056.md:6–7,32`). The refusal was for an E9 source request, and the held-back entry identified an overlap with E7.
+
+**Not checked**
+
+The supplied materials contained no completed individual chart, so no child’s E9 performance could be scored. The map destinations and directions were checked from the labels and descriptions. The actual map artwork, print legibility, pointing gestures, student drawings and classroom delivery could not be checked. This read covered the 37 requested items.

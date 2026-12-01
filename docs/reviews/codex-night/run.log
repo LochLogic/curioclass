@@ -102,3 +102,140 @@
 2026-12-01 05:48:57 line 51 of 222: social-studies-grade-3 unit 5, 39 items
 2026-12-01 06:00:22 line 51: EXPOSED
 2026-12-01 06:00:22 line 52 of 222: social-studies-grade-3 unit 5, 40 items
+2026-12-01 06:11:06 line 52: EXPOSED
+2026-12-01 06:11:06 STOP file found; ending
+2026-12-01 06:11:22 [23956] line 18 of 222: social-studies-grade-1 unit 3, 25 items
+2026-12-01 06:11:22 [23368] line 23 of 222: social-studies-grade-2 unit 1, 40 items
+2026-12-01 06:11:22 [6864] line 28 of 222: social-studies-grade-2 unit 2, 1 items
+2026-12-01 06:11:22 [24180] line 33 of 222: social-studies-grade-2 unit 4, 37 items
+2026-12-01 06:12:41 [6864] line 28: DONE
+2026-12-01 06:12:41 [6864] line 34 of 222: social-studies-grade-2 unit 5, 39 items
+2026-12-01 06:19:53 [24180] line 33: EXPOSED
+2026-12-01 06:19:53 [24180] line 40 of 222: social-studies-grade-3 unit 1, 27 items
+2026-12-01 06:21:02 [23368] line 23: EXPOSED
+2026-12-01 06:21:02 [23368] line 49 of 222: social-studies-grade-3 unit 4, 27 items
+2026-12-01 06:21:02 [23956] line 18: EXPOSED
+2026-12-01 06:21:02 [23956] line 53 of 222: social-studies-grade-3 unit 6, 33 items
+2026-12-01 06:21:23 [31164] line 54 of 222: social-studies-grade-3 unit 6, 12 items
+2026-12-01 06:21:23 [16948] line 55 of 222: social-studies-grade-3 unit 7, 36 items
+2026-12-01 06:21:23 [31848] line 56 of 222: social-studies-grade-3 unit 7, 23 items
+2026-12-01 06:21:23 [26192] line 57 of 222: science-grade-4 unit 2, 34 items
+2026-12-01 06:21:23 [18888] line 58 of 222: science-grade-4 unit 3, 25 items
+2026-12-01 06:21:23 [37856] line 59 of 222: science-grade-4 unit 4, 30 items
+2026-12-01 06:25:42 [6864] line 34: EXPOSED
+2026-12-01 06:25:42 [6864] line 60 of 222: science-grade-4 unit 5, 35 items
+2026-12-01 06:27:37 [31164] line 54: EXPOSED
+2026-12-01 06:27:37 [31164] line 61 of 222: science-grade-4 unit 5, 6 items
+2026-12-01 06:28:14 [24180] line 40: EXPOSED
+2026-12-01 06:28:14 [24180] line 62 of 222: science-grade-4 unit 6, 26 items
+2026-12-01 06:28:42 [31848] line 56: EXPOSED
+2026-12-01 06:28:42 [31848] line 63 of 222: science-grade-4 unit 6, 16 items
+2026-12-01 06:30:05 [23368] line 49: EXPOSED
+2026-12-01 06:30:05 [23368] line 64 of 222: science-grade-5 unit 1, 30 items
+2026-12-01 06:31:57 [16948] line 55: EXPOSED
+2026-12-01 06:31:57 [16948] line 65 of 222: science-grade-5 unit 2, 28 items
+2026-12-01 06:32:23 [31164] line 61: EXPOSED
+2026-12-01 06:32:23 [31164] line 66 of 222: science-grade-5 unit 3, 35 items
+2026-12-01 06:33:26 [23956] line 53: EXPOSED
+2026-12-01 06:33:26 [23956] line 67 of 222: science-grade-5 unit 4, 28 items
+2026-12-01 06:33:44 [26192] line 57: DONE
+2026-12-01 06:33:44 [26192] line 68 of 222: science-grade-5 unit 5, 37 items
+2026-12-01 06:33:54 [37856] line 59: DONE
+2026-12-01 06:33:54 [37856] line 69 of 222: science-grade-5 unit 6, 32 items
+2026-12-01 06:34:02 [18888] line 58: DONE
+2026-12-01 06:34:02 [18888] line 70 of 222: english-language-arts-kindergarten unit 1, 26 items
+2026-12-01 06:35:12 [18888] line 70: DONE
+2026-12-01 06:35:12 [18888] line 71 of 222: english-language-arts-kindergarten unit 1, 24 items
+2026-12-01 06:36:18 line 71: no report (exit 0); moving on. Tail: ort. This pack refusal happened before a blind read could begin, and none of the three report statuses applies.  The course owner needs to enclose the student text in each file between `<!-- reading-text:start -->` and `<!-- reading-text:end -->` before the requested run can begin. tokens used 5,598
+2026-12-01 06:36:18 [18888] line 71: FAILED
+2026-12-01 06:36:18 [18888] line 72 of 222: english-language-arts-kindergarten unit 1, 25 items
+2026-12-01 06:37:25 [31848] line 63: EXPOSED
+2026-12-01 06:37:25 [31848] line 80 of 222: english-language-arts-kindergarten unit 3, 18 items
+2026-12-01 06:37:52 line 72: no report (exit 0); moving on. Tail: sages with `<!-- reading-text:start -->` and `<!-- reading-text:end -->`, then the blind read can run.  **0 of 25 items checked.** No course page or key was opened. I left the report unwritten because none of the permitted status lines describes a pack refusal before a run exists. tokens used 13,402
+2026-12-01 06:37:52 [18888] line 72: FAILED
+2026-12-01 06:37:52 [18888] line 115 of 222: english-language-arts-grade-2 unit 3, 19 items
+2026-12-01 06:38:25 [6864] line 60: EXPOSED
+2026-12-01 06:38:25 [6864] line 72 of 222: english-language-arts-kindergarten unit 1, 25 items
+2026-12-01 06:39:11 line 72: no report (exit 0); moving on. Tail: student text in those files with `<!-- reading-text:start -->` and `<!-- reading-text:end -->` before the pack can run.  I saw no item or answer text. All 25 items remain unchecked. I left the report unwritten because none of the three permitted statuses applies to a pack failure. tokens used 11,074
+2026-12-01 06:39:11 [6864] line 72: FAILED
+2026-12-01 06:39:11 [6864] line 122 of 222: math-kindergarten unit 1, 20 items
+2026-12-01 06:39:51 [23368] line 64: EXPOSED
+2026-12-01 06:39:51 [23368] line 123 of 222: math-kindergarten unit 2, 27 items
+2026-12-01 06:41:53 [24180] line 62: EXPOSED
+2026-12-01 06:41:53 [24180] line 124 of 222: math-kindergarten unit 2, 36 items
+2026-12-01 06:42:47 [16948] line 65: DONE
+2026-12-01 06:42:47 [16948] line 125 of 222: math-kindergarten unit 3, 24 items
+2026-12-01 06:43:27 [18888] line 115: EXPOSED
+2026-12-01 06:43:27 [18888] line 126 of 222: math-kindergarten unit 3, 37 items
+2026-12-01 06:43:46 [31164] line 66: EXPOSED
+2026-12-01 06:43:46 [31164] line 127 of 222: math-kindergarten unit 3, 40 items
+2026-12-01 06:44:23 [23956] line 67: EXPOSED
+2026-12-01 06:44:23 [23956] line 128 of 222: math-kindergarten unit 3, 40 items
+2026-12-01 06:44:37 [31848] line 80: EXPOSED
+2026-12-01 06:44:37 [31848] line 129 of 222: math-kindergarten unit 3, 20 items
+2026-12-01 06:45:18 [23368] line 123: EXPOSED
+2026-12-01 06:45:18 [23368] line 130 of 222: math-kindergarten unit 4, 27 items
+2026-12-01 06:45:57 [26192] line 68: EXPOSED
+2026-12-01 06:45:57 [26192] line 131 of 222: math-kindergarten unit 5, 33 items
+2026-12-01 06:46:36 [6864] line 122: DONE
+2026-12-01 06:46:36 [6864] line 132 of 222: math-kindergarten unit 5, 28 items
+2026-12-01 06:47:01 [16948] line 125: EXPOSED
+2026-12-01 06:47:01 [16948] line 133 of 222: math-kindergarten unit 6, 39 items
+2026-12-01 06:48:43 [37856] line 69: EXPOSED
+2026-12-01 06:48:43 [37856] line 134 of 222: math-kindergarten unit 6, 40 items
+2026-12-01 06:48:58 [31164] line 127: EXPOSED
+2026-12-01 06:48:58 [31164] line 135 of 222: math-kindergarten unit 6, 3 items
+2026-12-01 06:49:14 [18888] line 126: EXPOSED
+2026-12-01 06:49:14 [18888] line 136 of 222: math-kindergarten unit 7, 17 items
+2026-12-01 06:52:12 [24180] line 124: EXPOSED
+2026-12-01 06:52:12 [24180] line 137 of 222: math-kindergarten unit 7, 36 items
+2026-12-01 06:52:57 [23956] line 128: EXPOSED
+2026-12-01 06:52:57 [23956] line 138 of 222: math-kindergarten unit 8, 21 items
+2026-12-01 06:53:03 [31848] line 129: EXPOSED
+2026-12-01 06:53:03 [31848] line 139 of 222: math-kindergarten unit 8, 24 items
+2026-12-01 06:55:13 [37856] line 134: EXPOSED
+2026-12-01 06:55:13 [37856] line 140 of 222: math-grade-1 unit 2, 29 items
+2026-12-01 06:55:15 [26192] line 131: DONE
+2026-12-01 06:55:15 [26192] line 141 of 222: math-grade-1 unit 2, 26 items
+2026-12-01 06:55:25 [16948] line 133: DONE
+2026-12-01 06:55:25 [16948] line 142 of 222: math-grade-1 unit 6, 34 items
+2026-12-01 06:55:54 [6864] line 132: EXPOSED
+2026-12-01 06:55:54 [6864] line 143 of 222: math-grade-1 unit 6, 26 items
+2026-12-01 06:57:15 [23368] line 130: EXPOSED
+2026-12-01 06:57:15 [23368] line 144 of 222: math-grade-1 unit 8, 23 items
+2026-12-01 06:57:22 [31164] line 135: EXPOSED
+2026-12-01 06:57:22 [31164] line 145 of 222: social-studies-grade-4 unit 2, 22 items
+2026-12-01 06:59:09 [18888] line 136: DONE
+2026-12-01 06:59:09 [18888] line 146 of 222: social-studies-grade-4 unit 2, 34 items
+2026-12-01 07:01:57 [24180] line 137: DONE
+2026-12-01 07:01:57 [24180] line 147 of 222: social-studies-grade-4 unit 3, 25 items
+2026-12-01 07:03:24 [23956] line 138: DONE
+2026-12-01 07:03:24 [23956] line 148 of 222: social-studies-grade-4 unit 3, 30 items
+2026-12-01 07:05:09 [37856] line 140: DONE
+2026-12-01 07:05:09 [37856] line 149 of 222: social-studies-grade-4 unit 4, 28 items
+2026-12-01 07:05:25 [26192] line 141: EXPOSED
+2026-12-01 07:05:25 [26192] line 150 of 222: social-studies-grade-4 unit 4, 28 items
+2026-12-01 07:06:11 [6864] line 143: EXPOSED
+2026-12-01 07:06:11 [6864] line 151 of 222: social-studies-grade-4 unit 5, 28 items
+2026-12-01 07:06:29 [16948] line 142: DONE
+2026-12-01 07:06:29 [16948] line 152 of 222: social-studies-grade-4 unit 5, 37 items
+2026-12-01 07:07:37 [31164] line 145: DENIED
+2026-12-01 07:07:37 [31164] stopping: DENIED
+2026-12-01 07:08:23 [37856] line 149: DENIED
+2026-12-01 07:08:23 [37856] stopping: DENIED
+2026-12-01 07:08:58 [31848] line 139: DONE
+2026-12-01 07:08:58 [31848] STOP or STOPPED.txt found; ending
+2026-12-01 07:10:14 [23368] line 144: DONE
+2026-12-01 07:10:14 [23368] STOP or STOPPED.txt found; ending
+2026-12-01 07:14:10 [23956] line 148: EXPOSED
+2026-12-01 07:14:10 [23956] STOP or STOPPED.txt found; ending
+2026-12-01 07:14:33 [18888] line 146: DONE
+2026-12-01 07:14:33 [18888] STOP or STOPPED.txt found; ending
+2026-12-01 07:14:36 [24180] line 147: EXPOSED
+2026-12-01 07:14:36 [24180] STOP or STOPPED.txt found; ending
+2026-12-01 07:16:46 [6864] line 151: DONE
+2026-12-01 07:16:46 [6864] STOP or STOPPED.txt found; ending
+2026-12-01 07:17:12 [26192] line 150: EXPOSED
+2026-12-01 07:17:12 [26192] STOP or STOPPED.txt found; ending
+2026-12-01 07:23:48 [16948] line 152: EXPOSED
+2026-12-01 07:23:48 [16948] STOP or STOPPED.txt found; ending
