@@ -237,7 +237,7 @@ One hundred Error B. Calls the thousand one hundred.
 
 ### s05-N-end-sum
 
-1000; accept 1000 + 0 + 0 + 0 or any true sum of place values equal to 1000, such as 900 + 100. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+1000; accept 1000 + 0 + 0 + 0 or any true sum of place values equal to 1000, such as 900 + 100. If the child misread the end tag, score the sum against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the sum as a true place-value sum of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
 
 1 + 0 + 0 + 0. Error D. Uses face values as addends.
 
