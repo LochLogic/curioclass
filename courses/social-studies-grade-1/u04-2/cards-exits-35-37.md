@@ -25,7 +25,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** A made-up city hall, a mayor waving, a calendar strip with an end-of-term card, and a crowd. Two choice cards, each with a circle: voters at a ballot box choosing again; a smiling mayor in the chair with a crowd holding a banner that says we like you, and no ballot box.
 
-**Mark:** Circle what happens next. **Spoken:** "Who decides whether the mayor keeps the job?"
+**Mark:** Circle what happens next. **Spoken:** "What is one thing about the mayor's work that could help people decide?"
 
 ## For the teacher
 
