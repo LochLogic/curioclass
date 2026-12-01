@@ -55,8 +55,8 @@ Name ____________
 
 - [ ] The need says who needs what so that
 - [ ] Two criteria you can check
-- [ ] A criterion changed for the one-hand users
-- [ ] The materials, time and cost limits
+- [ ] A check changed for the one-hand player, with what to watch
+- [ ] Lee's plan checked against the materials, time and cost limits
 - [ ] Magnets, not steel alone, can push the cars apart
 - [ ] The gap and which ends face
 

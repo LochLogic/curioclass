@@ -20,4 +20,4 @@ The art room needs a rack to hold six brushes upright all morning. Card 1: "Use 
 
 ## Day 33
 
-A toy tram on a short track. A marked end of the track has a small block. The tram must stop at the mark without touching the end. Allowed: two magnets, one card, one tape length, five making minutes, three tokens. One token a supply. Card 2: Pat's proposal uses two magnets, the card and the tape.
+There is a stop line just before the block at the end of a toy track. A child's tram keeps rolling past the line and hitting the block. Allowed: two magnets, one card, one tape length, five making minutes, three tokens. One token a supply. Card 2: Pat's proposal uses two magnets, the card and the tape.
