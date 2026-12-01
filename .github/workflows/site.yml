@@ -1,0 +1,121 @@
+# Gate, build and deploy curioclass.org from GitHub alone: no step needs the home PC or the S: drive.
+#
+# gate    every push to main and every pull request. Runs `gate.py --all` on this commit and on the commit that is
+#         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
+#         failing lines: the known debt (31 of 387 gates on 2026-12-01) does not block, anything worse does.
+# deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
+#         site (scripts/fetch_media.py; they are not in git), builds with the deploy flags, checks the site,
+#         uploads Front Office documents to R2 and deploys the Worker, then moves the `live` tag to this commit.
+#
+# A broken commit can land on main, but it never reaches the live site: the next clean commit deploys instead.
+# Pushes that arrive while a gate runs cancel it, so only the newest commit is gated and deployed.
+# Needs the repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (docs/SITE.md, "Deploy"); without them
+# the deploy job still builds and checks the site, warns, and deploys nothing.
+name: site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: gate-${{ github.ref }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Pick the commit to compare against
+        id: base
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$PR_BASE" ]; then base="$PR_BASE"
+          elif git rev-parse -q --verify refs/tags/live >/dev/null; then base=$(git rev-list -n1 refs/tags/live)
+          else base=$(git rev-parse HEAD~1); fi
+          echo "sha=$base" >> "$GITHUB_OUTPUT"
+          echo "comparing $(git rev-parse --short HEAD) against $(git rev-parse --short $base)"
+      - name: Gate the base commit
+        env:
+          BASE: ${{ steps.base.outputs.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          git checkout -q "$BASE"
+          python -X utf8 scripts/gate.py --all --save base || true
+          git checkout -q -f "$HEAD_SHA"
+          git clean -qfd -e build/
+      - name: Gate this commit
+        run: python -X utf8 scripts/gate.py --all --save head || true
+      - name: New failures against the base
+        run: python -X utf8 scripts/gate.py compare base head
+
+  deploy:
+    needs: gate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: deploy
+      cancel-in-progress: false
+    permissions:
+      contents: write   # only to move the `live` tag
+    environment: production
+    steps:
+      - name: Check the Cloudflare secrets
+        id: secrets
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$TOKEN" ] && [ -n "$ACCOUNT" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::warning::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set: build checked, nothing deployed"; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock wrangler@4.162.0
+      - name: Restore the Reading Room pictures
+        uses: actions/cache@v4
+        with:
+          path: library/*/art
+          key: library-art-${{ hashFiles('data/media-manifest.txt') }}
+          restore-keys: library-art-
+      - run: python scripts/fetch_media.py
+      - run: python -X utf8 scripts/build_site.py --library --closet
+      - run: python -X utf8 scripts/check_site.py
+      - if: steps.secrets.outputs.ok == 'true'
+        name: Upload new Front Office documents and pictures to R2
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python -X utf8 scripts/sync_media.py
+      - if: steps.secrets.outputs.ok == 'true'
+        name: Deploy the Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy
+      - if: steps.secrets.outputs.ok == 'true'
+        name: Mark this commit as live
+        run: |
+          git tag -f live
+          git push -f origin refs/tags/live
