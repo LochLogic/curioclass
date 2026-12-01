@@ -83,7 +83,7 @@
         <ul>
           <li><a href="{{ s.url }}print/{{ d.stem }}-student.html">Student page</a>{% if d.views.large %} · <a href="{{ s.url }}print/{{ d.stem }}-student-large.html">large print</a>{% endif %}</li>
           {% if d.exit %}<li><a href="{{ s.url }}print/{{ d.stem }}-exit.html">Exit tickets</a>, four to a sheet</li>{% endif %}
-          {% for x in d.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} (teacher only){% endif %}</li>{% endfor %}
+          {% for x in d.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} (teacher only){% endif %}{% if x.teacher_copy %} · <a href="{{ s.url }}print/{{ x.teacher_copy }}">with the key</a> (teacher only){% endif %}</li>{% endfor %}
           <li><a href="{{ s.url }}print/{{ d.stem }}-key.html">Key</a> (teacher only)</li>
         </ul>
         {% if d.materials %}<h3>Materials</h3><p>{{ d.materials }}</p>{% endif %}
@@ -109,7 +109,7 @@
   {% if s.sheets %}
   <section class="group">
     <h2>Everything to print in this section</h2>
-    <ul class="dp-sheets">{% for x in s.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} <span class="cp-pill">Teacher only</span>{% endif %}</li>{% endfor %}</ul>
+    <ul class="dp-sheets">{% for x in s.sheets %}<li><a href="{{ s.url }}print/{{ x.file }}">{{ x.title }}</a>{% if x.key %} <span class="cp-pill">Teacher only</span>{% endif %}{% if x.teacher_copy %} · <a href="{{ s.url }}print/{{ x.teacher_copy }}">with the key</a> <span class="cp-pill">Teacher only</span>{% endif %}</li>{% endfor %}</ul>
   </section>
   {% endif %}
 

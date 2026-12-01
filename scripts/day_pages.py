@@ -39,7 +39,30 @@ KIND = {'Check': 'Assessment'}
 # the version line's internal status in a page's foot ("signed off <date>, not ready, not yet taught"): kept on the
 # teacher-only views, dropped from what students see (2026-12-01: public pages say only "Draft")
 STATUS = re.compile(r',\s*(?:grade read \d{4}-\d\d-\d\d|signed off \d{4}-\d\d-\d\d|not ready|not yet taught)')
-INTERNAL_ROWS = re.compile(r'<tr><td>(?:Day|Leans on|Version|At home)</td><td>.*?</td></tr>', re.S)
+# a section of a child-facing sheet that is for the teacher (its key, look-fors, notes): cut from the copy children
+# get; the whole sheet is published beside it as <name>-teacher.html, marked teacher only (2026-12-01)
+TEACHER_HEAD = re.compile(r'^(?:key\b.*|.*\bkey \(teacher.*|teacher key|teacher only.*|teacher|for the teacher|'
+                          r'teacher note|teacher background|notes for the teacher|look-fors \(teacher\)|'
+                          r'wrong-answer letters|what the teacher needs to know|s\d+-[a-z0-9-]+-(?:key|answer)|'
+                          r'.*\(not shown to children\))$', re.I)
+TEACHER_SECTION = re.compile(r'<(h[23])>(.*?)</\1>(.*?)(?=<h[23][ >]|<div class="foot"|</body>|\Z)', re.S)
+
+
+def child_copy(text):
+    """The sheet with its teacher sections cut, and whether anything was cut."""
+    cut = [False]
+    def one(m):
+        if TEACHER_HEAD.match(html.unescape(re.sub(r'<.*?>', '', m.group(2))).strip()):
+            cut[0] = True
+            return ''
+        return m.group(0)
+    return TEACHER_SECTION.sub(one, text), cut[0]
+
+
+INTERNAL_ROWS = re.compile(r'<tr><td>(?:Day|Leans on|Version|At home|Uses when it exists)</td><td>.*?</td></tr>', re.S)
+# a source file named in a print line, "(pod-pictures.md)" or "(u06-1 record.md)": the sheet's title says it already
+MD_REF = re.compile(r'(?:(?:courses|docs)/[A-Za-z0-9/_-]*/)?(u\d\d-\d+ )?\b([A-Za-z0-9][A-Za-z0-9-]*)\.md\b')   # any other mention of a source file
+MD_NAME = re.compile(r'\s*\((?:u\d\d-\d+ )?[a-z0-9-]+\.md\)')
 
 
 def body(path):
@@ -129,14 +152,16 @@ def load(course, unit_urls):
             views['large'] = body(built / ('%s-student-large.html' % stem))
             for v in ('student', 'large', 'project'):
                 views[v] = STATUS.sub('', views[v])
+            for v in views:
+                views[v] = MD_NAME.sub('', views[v])
             if views['teach']:   # the day header above the tabs already says the title, day and version
                 views['teach'] = re.sub(r'^\s*<h1>.*?</h1>\s*<p>Teacher page</p>', '', views['teach'], flags=re.S)
                 views['teach'] = INTERNAL_ROWS.sub('', views['teach'])
             days.append(dict(n=n, stem=stem, title=re.sub(r'^Day \d+:\s*', '', title), anchor='day-%d' % n,
                              url=url + '#day-%d' % n, goal=r.get('goal', ''), kind=KIND.get(r.get('kind', ''), r.get('kind', '')),
                              codes=[c for c in re.split(r'[;\s]+', r.get('codes', '')) if c],
-                             version=version_label(h.get('version', '')), materials=h.get('materials', ''),
-                             print_line=h.get('print', ''), views=views,
+                             version=version_label(h.get('version', '')), materials=MD_NAME.sub('', h.get('materials', '')),
+                             print_line=MD_NAME.sub('', h.get('print', '')), views=views,
                              exit=(built / ('%s-exit.html' % stem)).exists(),
                              built=bool(views['teach'])))
         if not days:   # a section folder with plans or sheets but no day yet
@@ -145,12 +170,25 @@ def load(course, unit_urls):
         if built.is_dir():
             for f in sorted(built.glob('*.html')):
                 if not re.match(r'd\d{3}-', f.name):
-                    sheets.append(dict(file=f.name, title=title_of(f), key=f.name.startswith('key-'), src=f))
+                    key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name))   # key-x, teacher-key-x, x-keys
+                    cut = not key and child_copy(f.read_text(encoding='utf-8'))[1]
+                    sheets.append(dict(file=f.name, title=title_of(f), key=key, src=f,
+                                       teacher_copy=f.name[:-5] + '-teacher.html' if cut else None))
         out.setdefault(un, []).append(dict(n=sn, unit=un, folder=folder.name, url=url, days=days, sheets=sheets,
                                            built=built))
     for un in out:
         for s in out[un]:
-            for d in s['days']:   # the printables the day's print line names, matched by file name
+            files = {x['file'][:-5].replace('-student', ''): x for x in s['sheets']}
+            def sheet_link(m, s=s, files=files):
+                x = files.get(m.group(2))
+                if x and not x['key']:
+                    return '<a href="%sprint/%s">%s</a>' % (s['url'], x['file'], html.escape(x['title']))
+                return m.group(2).replace('-', ' ')   # a sheet with no page of its own: its name, in words
+            for d in s['days']:
+                for v in d['views']:
+                    d['views'][v] = MD_REF.sub(sheet_link, d['views'][v])
+                d['print_line'] = MD_REF.sub(lambda m: m.group(2).replace('-', ' '), d['print_line'])
+                d['materials'] = MD_REF.sub(lambda m: m.group(2).replace('-', ' '), d['materials'])   # the printables the day's print line names, matched by file name
                 d['sheets'] = [x for x in s['sheets'] if x['file'][:-5].replace('-student', '') in d['print_line']
                                or x['file'][:-5].replace('key-', '') in d['print_line']]
     return out
@@ -171,7 +209,12 @@ def copy_printables(dist, section):
     dest.mkdir(parents=True, exist_ok=True)
     n = 0
     for x in section['sheets']:
-        shutil.copy2(x['src'], dest / x['file'])
+        text = x['src'].read_text(encoding='utf-8')
+        if not x['key'] and x.get('teacher_copy'):
+            (dest / x['teacher_copy']).write_text(text, encoding='utf-8')
+            text = child_copy(text)[0]
+            n += 1
+        (dest / x['file']).write_text(STATUS.sub('', text) if not x['key'] else text, encoding='utf-8')
         n += 1
     for d in section['days']:
         for suffix in ('student', 'student-large', 'exit', 'key'):

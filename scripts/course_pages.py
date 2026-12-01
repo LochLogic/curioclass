@@ -475,6 +475,8 @@ def build(dist, env=None, render=None):
 def hide(dist, courses=()):
     """Keep hidden course pages out of any upload and away from search engines (see SHOWN_COURSES). Nothing shown:
     all of courses/. Some shown: each hidden course's folder."""
+    if SHOWN and not courses:
+        raise SystemExit('course_pages.hide: pass the built courses, or a shown build would hide nothing')
     hidden = ['courses/*'] if not SHOWN else ['courses/%s/*' % c['slug'] for c in courses if not c['shown']]
     ignore = os.path.join(dist, '.assetsignore')
     lines = open(ignore, encoding='utf-8').read().splitlines() if os.path.exists(ignore) else ['.assetsignore']

@@ -12,14 +12,21 @@ def resolves(url):
     return target.is_file() or (target / 'index.html').is_file() or target.with_name(target.name + '.html').is_file()
 
 
+# Pages that .assetsignore keeps out of the upload (hidden courses) never reach a visitor: an outside load there is a
+# note to fix before that course is shown, not a failure (2026-12-01).
+import fnmatch  # noqa: E402
+_ign = DIST / '.assetsignore'
+_kept_back = [p for p in (_ign.read_text(encoding='utf-8').split() if _ign.exists() else []) if p]
+external_hidden = set()
 for page in DIST.rglob('*.html'):
     if page.parent.name == page.stem:  # a tool file itself; check_tools.py covers those
         continue
     pages += 1
     html = page.read_text(encoding='utf-8')
+    hidden = any(fnmatch.fnmatchcase(page.relative_to(DIST).as_posix(), p) for p in _kept_back)
     for m in re.finditer(r'<(?:script|img|iframe|link)\b[^>]*\s(?:src|href)="(https?:)?//[^"]+"', html):
         if 'rel="canonical"' not in m.group(0):
-            external.add(m.group(0)[:120])
+            (external_hidden if hidden else external).add(m.group(0)[:120])
     for url in re.findall(r'(?:href|src)="(/[^"#?]*)', html):
         if not resolves(url):
             broken.setdefault(url, page.relative_to(DIST).as_posix())
@@ -69,4 +76,6 @@ for url, where in list(broken.items())[:20]:
     print('  broken', url, 'on', where)
 for e in external:
     print('  external', e)
+if external_hidden:
+    print(f'note: {len(external_hidden)} outside load(s) in pages kept out of the upload (hidden courses); fix before showing them')
 sys.exit(1 if broken or external or big or len(files) > 20000 else 0)

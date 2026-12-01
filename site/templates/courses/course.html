@@ -15,8 +15,8 @@
 
   {% if c.n_days_written %}
   <div class="cp-status" role="note">
-    <b>{{ c.n_units_written }} of {{ c.units | length }} units have lessons</b>
-    <p>{{ c.n_days_written }} of {{ c.days }} days are written, each with teacher, projector, student, key, print and at-home views. Units without lessons yet show their question, what students learn and their standards. Every day is a first draft that has not been taught yet.</p>
+    <b>{% if c.n_units_written == c.units | length %}Every unit has lessons{% else %}{{ c.n_units_written }} of {{ c.units | length }} units have lessons{% endif %}</b>
+    <p>{{ c.n_days_written }} of {{ c.days }} days are written, each with teacher, projector, student, key, print and at-home views.{% if c.n_units_written < c.units | length %} Units without lessons yet show their question, what students learn and their standards.{% endif %} Every day is a first draft that has not been taught in a classroom yet.</p>
   </div>
   {% if c.units[0].sections %}<p><a class="cp-start" href="{{ c.units[0].sections[0].days[0].url }}">Start at day 1</a></p>{% endif %}
   {% else %}

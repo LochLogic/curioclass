@@ -1065,5 +1065,5 @@ shutil.copyfile(ROOT / 'site' / 'funding.json', DIST / 'funding.json')
 (DIST / '.assetsignore').write_text('.assetsignore\nlibrary/*/art/*.jpg\ntopics/*/words/art/*.webp\nfront-office/docs/*\n',
                                     encoding='utf-8')
 if COURSES_LIVE:  # the hidden course pages: noindex header and kept out of the upload (written after _headers above)
-    course_pages.hide(DIST)
+    course_pages.hide(DIST, _courses)
 print(f'{pages} pages, {len(built)} built tools, {len(bench)} on the bench, {len(sitemap)} in sitemap -> dist/')
