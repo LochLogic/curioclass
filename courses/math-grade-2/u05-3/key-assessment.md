@@ -231,9 +231,9 @@ Ninety-four Error C. Drops the empty tens place.
 
 ### s05-N-end-name
 
-One thousand. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+One thousand. If the child misread the end tag, score the name against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the name as the true name of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
 
-One hundred Error B. Calls the thousand one hundred.
+One hundred thousand. Error B. Says a place word for each zero instead of reading the number.
 
 ### s05-N-end-sum
 

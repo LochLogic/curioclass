@@ -347,7 +347,7 @@ s05-N-name-sum,8 + 5 + 2,,,D,Uses face values as addends.
 s05-N-silent-name,Ninety-four,,,C,Drops the empty tens place.
 s05-N-silent-sum,90 + 4,,,C,Drops the empty tens place.
 s05-N-end,100,,,C,Drops a zero after identifying one thousand.
-s05-N-end-name,One hundred,,,B,Calls the thousand one hundred.
+s05-N-end-name,One hundred thousand,,,B,Says a place word for each zero instead of reading the number.
 s05-N-end-sum,1 + 0 + 0 + 0,,,D,Uses face values as addends.
 s05-N-sum-numeral,22,,,D,"Adds only the face values 7, 6 and 9."
 s05-N-sum-name,Twenty-two,,,D,Adds only the face values.
