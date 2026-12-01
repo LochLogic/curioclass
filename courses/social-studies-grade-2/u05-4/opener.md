@@ -29,4 +29,4 @@ Pip says each wrong idea once and the right idea is said beside it: the short on
 
 ## What stays held back
 
-The day 70 packet (the Antin cards, the Forced Case, the Example Cards, the Present Card and the world map) is printed only on day 70. The Ribbons Card and the Retelling Card (day 68 exit), the bell models (day 69 exit) and the sandcastle models (day 71 exit) are printed only on their days.
+The day 70 packet (the Antin cards, the Family Card, the Example Cards, the Present Card and the world map) is printed only on day 70. The Ribbons Card and the Retelling Card (day 68 exit), the bell models (day 69 exit) and the sandcastle models (day 71 exit) are printed only on their days.

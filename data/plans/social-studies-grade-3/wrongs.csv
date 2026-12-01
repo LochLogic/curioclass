@@ -20,7 +20,7 @@ s01-E4c,Eastern.,,,,places the dot on the wrong side of the prime meridian line
 s01-E5,3C.,,,L,"the number first, then the letter"
 s01-E5,C2.,,,L,the row counted from the north edge
 s01-E5b,Longitude.,,,,the two kinds of line swapped
-s01-E6,M.,,,,the pole and the equator swapped
+s01-E6,M.,,,,names the place the question already gives, with no sunlight reason
 s01-E6b,"Yes, the equator is always wet.",,,E,latitude alone decides rain
 s01-E7,The blue square is circled.,,,B,picks the symbol by color and not by the legend
 s01-E7b,North.,,,C,the top of the page taken as north
@@ -204,12 +204,12 @@ s02-E34,Each person may talk any time.,,,x,a freedom named in place of a duty
 s02-E34b,Only the leader's.,,,N,only the leader taken to count
 s02-E34c,"Yes, take his turns away for good.",,,M,a right taken as a prize for obeying
 s02-E35,The leaders already know everything.,,,Y,leaders taken to know every need without asking
-s02-E35,Only voters letters count.,,,D,voters taken as the only people who take part
+s02-E35,Only letters from voters count.,,,D,voters taken as the only people who take part
 s02-E36,It is always easy.,,,E,cooperation taken to be always easy
 s02-E36b,People just do not get along.,,,Z,one general difficulty named for every setting
 s02-E36b,"No difficulty, governments are easy.",,,E,cooperation taken to be always easy
 s02-E37,Tuesday's.,,,P,a vote on a matter taken for an election
-s02-E37b,Whether to change the bell schedule.,,,P,a vote on a matter taken for an election
+s02-E37b,Both votes are elections.,,,P,a vote on a matter taken for an election
 s02-P34a,The group agreed to be good.,,,x,"a wish, not a rule"
 s02-P34b,Each person's duty is to win.,,,x,a duty not tied to the rule
 s02-P34c,This protects my prize for being good.,,,M,rights taken as prizes for obeying
@@ -233,7 +233,7 @@ s02-E39b,She cares about the door.,,,x,a place in place of the value
 s02-E39c,A classmate who disagrees does not care about safety.,,,Q,a different view taken to mean a bad person
 s02-E40,"Yes, fair, because Hugo is popular.",,,O,extra ballots for a popular friend
 s02-E40,"Yes, because Hugo's friends asked the loudest.",,,F,the loudest voice taken to count
-s02-E40b,Count it three times for friends.,,,O,extra ballots for a popular friend
+s02-E40b,Because the loudest group gets to choose who speaks.,,,F,the loudest group taken to set the speaking order
 s02-T38,Nobody likes the board.,,,W,a liking that does not link to the question
 s02-T38b,The bigger group takes it.,,,F,the strongest taken to win
 s02-P39a,I want it.,,,W,a liking with no reason
@@ -398,7 +398,7 @@ s03-P50c,Needs means needs.,,,x,an answer that misses the point of the item (no 
 s03-P50d,I like it.,,,x,an answer that misses the point of the item (no register letter fits)
 s03-P50e,A good.,,,V,a good and a service taken as the same kind of output
 s03-P50f,The boat.,,,U,manufactured equipment taken for a natural resource
-s03-E51,The water.,,,A,equipment confused with money
+s03-E51,The water.,,,U,a natural resource chosen instead of the tool used to fix carts
 s03-E51b,"The wrench, because it is metal.",,,U,manufactured equipment taken for a natural resource
 s03-E51c,The wrench.,,,x,an answer that misses the point of the item (no register letter fits)
 s03-P51a,Flour is natural.,,,x,an answer that misses the point of the item (no register letter fits)

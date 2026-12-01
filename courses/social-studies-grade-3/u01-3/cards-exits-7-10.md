@@ -11,7 +11,7 @@ Print "invented for practice" at the bottom of each card. Plain black line on wh
 
 ## Day 7: Clover Court Map
 
-Title Clover Court. Legend: a ring with a dot is the fountain; a short bar is the bench; a gap in a line is the gate; a blue square is the flower bed. A north arrow points to the right edge. Bench on the upper side of the page and the fountain in the middle, two bars apart. Ask: use the legend to circle the fountain; which way is the bench from the fountain; about how many bars apart.
+Title Clover Court. Legend: a ring with a dot is the fountain; a short bar is the bench; a gap in a line is the gate; a blue square is the flower bed. A north arrow points to the right edge. The fountain in the middle and the bench straight above it on the page, two bars apart. Ask: use the legend to circle the fountain; which way is the bench from the fountain; about how many bars apart.
 
 ## Day 8: Reed Pond Card
 
@@ -23,6 +23,6 @@ A photograph card of a depot with the caption "Mill Road Depot, 1912: freight tr
 
 ## Day 10: Stone Yard Plan
 
-Words only: "Stone Yard has a gate on the west side and a well on the east side, with a path between. One grid step is 5 metres." Children draw the map and add a legend, a north arrow and a scale bar for one grid step.
+Words only: "Stone Yard has a gate on the west side and a well on the east side, with a path between. One grid step is 5 meters." Children draw the map and add a legend, a north arrow and a scale bar for one grid step.
 
 The teacher key is in key-exits-7-10.md, a separate piece. Do not give it to children.

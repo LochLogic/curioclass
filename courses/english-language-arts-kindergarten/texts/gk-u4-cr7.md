@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # A Hen Has an Egg
+<!-- reading-text:end -->
 
 - text_id: gk-u4-cr7
 - author: Curio Class
@@ -19,6 +21,7 @@
 - kept out on purpose: the words of the cycle checks and exit cards (F1 to F7 prompts and passages), and the reserved retrieval words; the sound-change teaching words are not reused as story words
 - title note: A Hen Has an Egg (adult-read; the first use of its spelling-pattern words is in the body)
 
+<!-- reading-text:start -->
 ---
 
 [page 1]
@@ -55,3 +58,4 @@ Picture: Peg sitting on her egg again, calm.
 "I like it," said Peg.
 
 Picture: Peg looks down at her egg and her face is soft.
+<!-- reading-text:end -->

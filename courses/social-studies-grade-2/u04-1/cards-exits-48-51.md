@@ -24,7 +24,7 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## Day 50 exit card: three country cards
 
-**Picture:** Three small cards. Country Brae: people mark papers; the picture shows a tally with the most marks on one side. Country Sael: the leader's younger sister takes the job when the leader steps down; the picture shows two chairs and an arrow between them. Country Tor: people drop slips in boxes; the picture shows the most slips in one box.
+**Picture:** Three small cards. Country Brae: people mark papers; the picture shows a tally with the most marks on one side. Country Sael: when the leader steps down, the job passes to the leader's younger sister because she is next in the family, with no vote; the picture shows two chairs and an arrow between them. Country Tor: people drop slips in boxes; the picture shows the most slips in one box.
 **Mark:** Circle the country whose leader was not chosen by voting.
 **Spoken, three of the six:** "In Country Mira the queen cuts ribbons and the prime minister plans the roads. Say who runs the government." **Spoken, the other three:** "In Country Dune the government puts up street lights. Say how that helps people."
 
@@ -33,4 +33,4 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 **Picture 1:** A person twisting rope in a workshop. Caption, read aloud: "Tarn rope-making. The picture shows a person twisting rope. Rope-making is the finest craft. Made by Curio Class, 2026, invented for practice."
 **Picture 2:** A person holding a broom beside a doorway. Caption: "Kelda broom-making. Made by Curio Class, invented for practice." No date is printed.
 **Mark:** On the rope caption, circle the sentence you can check on the picture. Then finish the row from the two captions: Tarn: a craft of ___. Kelda: a craft of ___.
-**Spoken, the six one at a time:** "On the broom caption, no date is printed. Say what we write for the date." **Spoken, three of the six:** "Say whether the picture shows that everyone in Tarn makes rope."
+**Spoken, the six one at a time:** "Look at the broom caption. Say what we write for the date." **Spoken, three of the six:** "Say whether the picture shows that everyone in Tarn makes rope."

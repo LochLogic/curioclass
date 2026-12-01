@@ -15,7 +15,7 @@ Task 1. The strip.
 Colony P began in 1585. Colony Q began in 1610. Colony R began in 1625. All are made up, for practice.
 Ask: On your strip, place P, Q and R.
 Ask: Colony P began in 1585. Which century is that?
-Ask: Colony Q lasted to 1650. Which years did Q and R share?
+Ask: Colony Q lasted through 1650. Colony R lasted through 1660. Which years were both colonies there?
 
 Task 2. The map.
 A printed map shows Europe, the Atlantic Ocean and North America. Voyage Card, made up. A ship left Europe in 1580 and sailed west.

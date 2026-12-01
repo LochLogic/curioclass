@@ -1,4 +1,6 @@
+<!-- reading-text:start -->
 # Tree Words
+<!-- reading-text:end -->
 
 - text_id: gk-u3-tw
 - author: Curio Class
@@ -11,6 +13,7 @@
 - what each verse carries: an opening word with a clear first letter, exactly one rhyming pair at line ends, exactly one two-syllable object (all other words are one syllable), the cycle's mapped words, an action sequence, and one true tree fact
 - kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag
 
+<!-- reading-text:start -->
 Mapped words listed are those the cycle maps by that day (to, do; at, has; is, it; was, his; or, for; be, by; are, with, will), plus the, a, in, I, you and see from earlier cycles. Every other word is heard, never decoded; children are not asked to guess them.
 
 ---
@@ -128,6 +131,7 @@ Actions: curl up; rise slowly; reach up; chirp together.
 Hooks: rhyming pair tight / light; two-syllable object sapling (sap-ling): a young tree; mapped words are, with, will; opening word You; fact: a young tree needs water and light to grow; birds rest in trees.
 
 ---
+<!-- reading-text:end -->
 
 Sources (facts checked; background only, no wording copied, no outside art):
 - Texas A&M Forest Service, How Trees Grow (roots take in water and nutrients from the soil; leaves use light to make food). https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ checked: 2026-11-19

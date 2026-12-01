@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Recording a Quiet Plot
 
 *Invented for practice. The class, plot and drawings are fictional.*
@@ -50,6 +51,7 @@ Back in class, Iris and I spread all three drawings in a row. A person reading f
 We gave the drawings a title, “Three Visits from One Bench.” Below it we put two statements we could explain. The opening above the right patch let light reach the broad leaf when the sky was clear. Watching from the same place helped us see the folded leaf change between the last two visits. Farther down, we wrote a question. Would that plant change in the same way in a darker patch? To answer it, we would need more than the drawings we already had.
 
 On the next school day another pair used our record sheets to read the drawings. They found our first two sight marks without having to ask us about them. One reader put a finger beside the two dates on the right. She could tell which leaf had opened. Then she moved her finger to our question and asked what we would have to keep the same on a new visit. I went to the drawings to look for a place to start.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

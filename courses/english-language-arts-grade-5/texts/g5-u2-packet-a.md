@@ -13,6 +13,7 @@ rights_basis: "ours"
 rights_checked: "2026-11-27"
 ---
 
+<!-- reading-text:start -->
 # Studying and Protecting a Plot
 
 *Invented for practice.*
@@ -32,6 +33,7 @@ When a branch fell, a gap opened in the canopy. More light reached the plants be
 ## A4. Keeping a record
 
 Walkers sometimes stepped on the small labels marking observation places. Without readable labels, researchers could confuse one place with another. The team moved labels beside the path and drew a location map. It then checked labels against the map before taking notes. This was a proposed solution to a record-keeping problem, not evidence that all damage to the forest had ended.
+<!-- reading-text:end -->
 
 ## Teacher notes
 

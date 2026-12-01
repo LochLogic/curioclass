@@ -17,32 +17,32 @@ Keep this packet closed and out of sight until day 67. None of it is taught befo
 
 **A globe view** with a key (a dot with a name is a city), a direction indicator labeled N pointing to the top of the page, and the dots Sapporo, Singapore and Nairobi. Tokens.
 
-**Item 1 (E1 to E3):** circle what shows the weather on each picture (snow on A, rain on B); point to the lunch words in the caption of A; circle yes or no for "Could everyone in this place live exactly like this picture?" Spoken (one, chosen by the record sheet): see items.csv.
+**Item 1 (E1 to E3):** circle one thing in each picture that shows the weather; point to the words in A that tell about school lunch, then to the words in B that tell what we do not know about lunch there; for each picture, circle yes or no for "Does this one picture show how everyone in that city lives?" Spoken (one, chosen by the record sheet): see items.csv.
 
 **Item 2 (E4, E5):** place a token on Sapporo and on Singapore; circle one cultural feature (made or learned) and one environmental feature (land, water, weather) in each picture. Spoken: which is farther north; how the weather might affect daily life.
 
 ## Item 3: four fresh symbol views (E6 to E9)
 
-- **The flag over a school yard.** A flag with fifty small stars and thirteen stripes, flying over a school yard. Caption: "A flag flies over a school yard. It has fifty small stars and thirteen stripes." Detail: the stars, one for each state, or the thirteen stripes. (62B, 62E)
-- **The Great Seal carved in a stone floor.** An eagle holds an olive branch in one foot and arrows in the other; a banner says E pluribus unum. Caption: "The Great Seal is carved in a round stone set in a floor." Detail: the olive branch, peace. (62A)
-- **The White House at dusk.** The building with its lights on. Caption: "The White House at dusk with its lights on. The president's home and offices are inside." Detail: the president's work. (62C)
-- **The Statue of Liberty with a ferry.** The statue with a ferry in front and a plaque on the base with the poem line: "I lift my lamp beside the golden door." Caption: "The Statue of Liberty with a ferry in front. The plaque has a line from the poem." Detail: the torch and the poem's welcome. (63A, 63B)
+- **The flag over a school yard.** A flag with fifty small stars and thirteen stripes, flying over a school yard. Caption: "A flag flies over a school yard. It has fifty small stars and thirteen stripes." (62B, 62E)
+- **The Great Seal carved in a stone floor.** An eagle holds an olive branch in one foot and arrows in the other; a banner says E pluribus unum. Caption: "The Great Seal is carved in a round stone set in a floor." (62A)
+- **The White House at dusk.** The building with its lights on. Caption: "The White House at dusk with its lights on. The president's home and offices are inside." Under it, three meaning pictures to circle: the president's work, any house, a hotel. (62C)
+- **The Statue of Liberty with a ferry.** The statue with a ferry in front and a plaque on the base with the poem line: "I lift my lamp beside the golden door." Caption: "The Statue of Liberty with a ferry in front. The plaque has a line from the poem." (63A, 63B)
 
-Mark: circle the part of each picture that shows what it stands for. Spoken (one symbol per child): "What does it stand for, and which detail shows it?" For the statue: "Does the statue show everyone was welcomed the same?"
+Mark: on the flag, circle a detail that helps you know what it stands for; on the seal, circle the part that makes you think of peace; under the White House, circle one meaning picture; on the statue, circle the part that stands for freedom. Spoken (one symbol per child): the ask for that symbol in items.csv.
 
 ## Item 4: a new seal view and phrase cards (E10, E11)
 
-A new seal view with the banner E pluribus unum. A phrase card "Out of many, one". The whole Pledge read aloud once as a text (64A), and a phrase card "with liberty and justice for all". Meaning pictures: freedom and fair treatment; a flag; a song.
+A new seal view with the banner E pluribus unum, and the English phrase card "Out of many, one." The child points to the matching words on the seal. The whole Pledge read aloud once as a text (64A), and a phrase card "with liberty and justice for all". Meaning pictures: freedom and fair treatment; a flag; a song.
 
 ## Item 5: two hummed passages (E12, E13)
 
-The adult hums a short passage of each tune, one after the other, for the whole class. Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens.
+Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, kept covered while the tunes are hummed: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens. With only the titles showing, the adult hums one tune; each child puts a token on the title they hear, and the choice is recorded. The same for the second tune. Then both phrase cards are uncovered together: put each words card with its song.
 
 ## Item 6: Willow Town, a Constitution line and a seal view (E14 to E16)
 
-**Source C, the Willow Town record (invented, read aloud):** "In Willow Town, neighbors speak English, Spanish and Cherokee. Some were born here; others moved here. Some follow a religion; others do not. They use public roads and live under the United States Constitution. They mark national events in different ways." **A fresh Constitution line, read aloud (59A):** "The executive Power shall be vested in a President of the United States of America." **A new seal view** with its banner.
+**Source C, the Willow Town record (invented, read aloud):** "In Willow Town, neighbors speak English, Spanish and Cherokee. Some were born here; others moved here. Some follow a religion; others do not. They use public roads and live under the United States Constitution. They mark national events in different ways." **A fresh Constitution line, read aloud (59A):** "The executive Power shall be vested in a President of the United States of America." In everyday words: the president leads the part of our government that carries out the country's laws. **A new seal view** with its banner.
 
-**Mark:** circle the detail that shows these neighbors are united; circle the detail that shows they are different; place a claim, a detail, a reason and a closing. **Spoken (one):** see items.csv.
+**Mark:** circle the detail that shows these neighbors are united; circle the detail that shows they are different; then, on four blank cards: one thing about how the neighbors can belong together and be different; two clues from the record, one they share and one way they differ; how "Out of many, one" fits the clues; an ending. A child may tell an adult what to write. **Spoken (one):** see items.csv.
 
 ## Record sheet for day 67
 
