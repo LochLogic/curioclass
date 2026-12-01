@@ -9,7 +9,7 @@ credit: ours
 
 Withheld until day 60. Nothing here is shown in teaching. Day 58 reads item 1's two scenes aloud once before the first store turn, as examples and never as models. Cards are printed "invented for practice" along the bottom edge, except the photograph, which is a federal print kept apart. The marking scale is one: shown, shown with help, not yet seen. The teacher reads each prompt aloud once. Pointing counts.
 
-Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the keys below name only making pie crusts, the worktable and the pie tins. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
+Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show everything the keys below name. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
 
 ## s06-E1 (whole)
 
@@ -25,7 +25,7 @@ The same two scenes. Spoken: Do both count as work? Why?
 
 ## s06-E4 (whole)
 
-The withheld photograph, read aloud with its maker, place and date: Making pie crusts, Bakery, San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection. The teacher also reads a new caption: These bakers make pies to sell. No child handles baking equipment or food. Spoken: What work is happening in the picture? Point to a clue.
+The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection; its title is not read. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Mark: point to a clue that shows what work is happening.
 
 ## s06-E5 (knowledge)
 
@@ -59,15 +59,15 @@ Two unseen picture choices: a paper maze and a finger puppet. The teacher says t
 
 The same two cards; the child points to the one to make. Spoken: Why did you pick that one?
 
-## s06-E13 (ask-answer)
+## s06-E13 (ask and reply)
 
 Three new scenes, invented for practice, read aloud: scene one, a person pays a shopkeeper for a blank notebook; scene two, the shopkeeper accepts the payment and hands the notebook over; scene three, one child offers a marble for another child's toy dinosaur and the other child has not answered. Spoken: Ask me one question about one scene.
 
-## s06-E14 (ask-answer)
+## s06-E14 (ask and reply)
 
 The same three scenes. Spoken: What happens if the other child says no to the swap?
 
-## s06-E15 (ask-answer)
+## s06-E15 (ask and reply)
 
 The same scenes one and two. Spoken: In the notebook scene, who is the buyer and who is the seller?
 
