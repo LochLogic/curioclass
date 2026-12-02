@@ -7,7 +7,7 @@ credit: ours
 ---
 # Check cards, days 35 to 37 (mid-year)
 
-Held back. Not shown, handled or taught from before day 35. Plain black line drawings on white, thick lines, no shading, no printed words except a date or a time, no brand names, children and grown-ups of many skin tones and abilities. Every picture case is said aloud to be invented for practice; the sound records are said aloud to be recordings of real tests made by an adult. Six table sets.
+Held back. Not shown, handled or taught from before day 35. Plain black line drawings on white, thick lines, no shading, no printed words except a date or a time, no brand names, children and grown-ups of many skin tones and abilities. Every drawn picture case is said aloud to be invented for practice, and the day 36 bison photograph is said aloud to be a real photograph; the sound records are said aloud to be recordings of real tests made by an adult. Six table sets.
 
 ## Day 35: sky and parts
 
@@ -21,7 +21,11 @@ Held back. Not shown, handled or taught from before day 35. Plain black line dra
 ## Day 36: resemblance and sound
 
 - **Linden blades.** Three life-size paper blades with heart shapes and toothed edges, the parent's longest, one young blade shortest, the other between. A small parent-plant picture sits at the base of the parent blade so the parent can be found. Tape line for laying them. Two touch cards: fits; does not fit.
-- **Goat family and hen.** A goat and two kids, one with a brown ear and one with a white ear, a second adult goat, and a hen with feathers and a beak. Two touch cards: fits; does not fit.
+- **Bison photograph.** A real photograph, not invented, printed in color: photo-36-bison.jpg. The caption from the person who took it says this is a bison with her calf. Print under it, read aloud: "A mother bison and her calf." Another adult bison stands at the right edge, behind the mother. Two touch cards: fits; does not fit.
+
+  <img src="photo-36-bison.jpg" alt="A mother bison and her orange-brown calf, with another adult bison" style="width:5in;height:auto;">
+
+  Photograph: Casey McPeak, U.S. Fish and Wildlife Service, Fort Niobrara National Wildlife Refuge, public domain (fws.gov/media/bison-calf-fort-niobrara-nwr). Resized by Curio Class.
 - **Sound records, taken by an adult.** A few paper confetti bits on a paper plate beside the teacher's speaker: sound off; sound on; sound on with a hand on the plate; sound on with a hand held near the plate. A metal baking tray hung on a string: tapped; tapped then gently held. The class sound chart with its three arrows is laid beside them. Nothing is invented as a result: with no valid record leave that case out. Each finished record is a dated three-frame card (before, during, after): the confetti or tray drawn still or with short motion lines as the adult saw it, and a printed sound on or sound off label in each frame. Until the finished cards exist, the adult runs the trials before day 35 and draws each card by hand with its date.
 
 ## Day 37: fresh exit cards
@@ -33,7 +37,7 @@ Held back. Not shown, handled or taught from before day 35. Plain black line dra
 
 ## Feedback cue cards (days 35 and 36, for day 37)
 
-One picture cue card for each mark that most children need to fix: a finger sliding along a path; a day card beside a night card; a root with water going in; two sill pictures with an arrow; frog eyes then tongue; an arch beside a picture card; three blades with the tips marked; a goat family and a hen; a tray held still; confetti off and on; sound-off beside sound-on. Cue cards say nothing in words.
+One picture cue card for each mark that most children need to fix: a finger sliding along a path; a day card beside a night card; a root with water going in; two sill pictures with an arrow; frog eyes then tongue; an arch beside a picture card; three blades with the tips marked; the bison mother and calf; a tray held still; confetti off and on; sound-off beside sound-on. Cue cards say nothing in words.
 
 ## Check before use
 

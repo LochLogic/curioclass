@@ -165,13 +165,13 @@ s03-E26d,Rings the other adult and says it is a different kind.,,,B,treats a dif
 s03-E26e,Puts an X on the small young oak because it is smaller.,,,B,treats a difference as making a different kind
 s03-E26f,"Yes, they are copies because they all have leaves.",,,A,treats a shared feature as identity
 s03-E26f,"No, the small ones are not its young, plants cannot have young.",,,C,limits young to animals; the seed path is drawn on the card
-s03-E26g,Joins the rabbit parent to the fish.,,,x,a line to another kind; shown with help
+s03-E26g,Joins the mother pig to the turtle.,,,x,a line to another kind; shown with help
 s03-E26h,Rings nothing and says they are copies.,,,A,treats a shared feature as identity
-s03-E26i,Rings nothing and says the two young are the same.,,,A,treats a shared feature as identity
-s03-E26j,Says the rabbit with the white ear tip is not a rabbit.,,,B,treats a difference as making a different kind
-s03-E26k,Puts an X on the young rabbit with the white muzzle.,,,B,treats a difference as making a different kind
+s03-E26i,Rings nothing and says the two piglets are the same.,,,A,treats a shared feature as identity
+s03-E26j,Says the pink pig is not a pig.,,,B,treats a difference as making a different kind
+s03-E26k,Puts an X on a reddish brown piglet.,,,B,treats a difference as making a different kind
 s03-E26l,"Yes, they are exact copies, they all look the same.",,,A,treats a shared feature as identity
-s03-E26l,A different patch means it cannot be a rabbit.,,,B,treats a difference as making a different kind
+s03-E26l,A different color means it cannot be a pig.,,,B,treats a difference as making a different kind
 s04-X28,Touches the finger and says the finger makes the sound.,,,x,Pip's first idea; the finger has let go and is not the part moving while the sound is heard; shown with help
 s04-X28,Touches the wall.,,,x,the wall is not moving that the child can see; shown with help
 s04-X29,Touches the comb lying still with the plucked teeth.,,,x,a still comb does not test the idea that moving makes sound; shown with help
@@ -328,7 +328,7 @@ c1-C35b,Draws a cover and no dish.,,,x,the problem object is left out
 c1-C35c,Circles all three without sliding the marker.,,,x,the check was not carried out; stays incomplete
 c1-C35d,Says the snail picture on the cover keeps the branch off.,,,G,a picture is taken to make the design work
 c1-L36a,"Touches fits, because they all have the same leaf shape.",,,H,young are taken to be exact copies of their parent
-c1-L36b,Touches fits: a white ear means a different kind.,,,I,a visible difference is taken to make a different kind
+c1-L36b,Touches fits: an orange calf means a different kind.,,,I,a visible difference is taken to make a different kind
 c1-V36a,Circles the hand on the plate with sound on as a sound test.,,,L,a touch is taken to be a fair sound-only test
 c1-V36a,Circles only the sound on record.,,,x,no comparison record is chosen; stays incomplete
 c1-V36b,Says the held tray still sounds.,,,J,a source is taken to keep sounding after its shaking is stopped

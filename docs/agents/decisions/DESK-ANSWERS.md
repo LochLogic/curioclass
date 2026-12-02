@@ -2536,3 +2536,14 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   apart: Codex and Gemini both work on Lemay's PC, so a reader's name in a stamp is information only.
 - Edited in place: AGENTS.md (Course chain), CONTRIBUTING.md, HANDOFF.md, data/homes.csv (stamps.csv),
   scripts/stamp.py, scripts/gate.py (self-test), .github/workflows/site.yml (lock step), .github/workflows/chain.yml.
+
+## 2026-12-02: Real parent and young photographs in grade 1 science (Lemay, in threads)
+
+- Grade 1 unit 3 (1-LS3-1) uses real, credited, open-licensed photographs for the animal parent and young, with
+  parentage from the photographer's own caption: day 24 adds a doe and fawn to the drawn teaching cases, day 26's
+  animal check is a sow and her piglets, another adult and a turtle, and day 36's is a bison mother and calf.
+  Lemay chose "animals now, plant when grown": no open-licensed photograph documents a plant beside young grown from
+  its own seeds, so the plant masters stay invented until Curio Class grows and photographs its own dated record.
+- Edited in place: docs/courses/science-grade-1/scope-and-sequence.md (unit 3 evidence rule), s03.md fields 5, 8 and
+  10, u03-1.md; the day 24, 26 and 36 pages, cards and keys; items, wrongs, handbacks, errors, sources, materials and
+  ledger rows. Blind re-read: docs/reviews/science-grade-1/key-read-claude-photos-u03-u04-2026-12-02.md.
