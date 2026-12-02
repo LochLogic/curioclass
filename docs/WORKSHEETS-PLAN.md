@@ -28,8 +28,8 @@ Cory chose "by class" (2026-11-01): a list for each class a teacher actually tea
 |---|---|---|
 | ELA, Health, PE, Visual Arts, Music, Theater, Dance, Media Arts, Computer Science, SEL, ELD, Library | grade, K-12 | 156 |
 | Math, Science, Social Studies | grade, K-8 (grade 6-8 Social Studies is its course: World Geography, World History, US History to 1877) | 27 |
-| High school courses | course: Algebra I, Geometry, Algebra II, Precalculus, Statistics, Calculus; Earth and Space, Biology, Chemistry, Physics, Environmental; World History, US History since 1877, Government, Economics, Psychology | 16 |
-| CTE | grade 6-8 (Career Exploration), then course: Career Pathways, Personal Finance | 5 |
+| High school courses | course: Algebra I, Geometry, Algebra II, Precalculus, Statistics, Calculus; Earth and Space, Biology, Chemistry, Physics, Environmental; World History, US History since 1877, Government, Economics, Economics' Personal Finance list (units 8 and 9), Psychology | 17 |
+| CTE | grade 6-8 (Career Exploration), then course: Career Pathways | 4 |
 | World Languages | proficiency level, not grade: Spanish and ASL Novice (K-5), Novice (6-12), Intermediate, Advanced; French Novice, Intermediate, Advanced | 11 |
 | **Total** | | **215 classes, 7,116 worksheets** (8,947 before the 2026-11-04 trim) |
 
