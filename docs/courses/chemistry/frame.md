@@ -50,7 +50,7 @@ Biology hands on bond energy, the carbon cycle, the computational model, feedbac
 | s7-climate-change-evidence (Science grade 7): evidence of rising global temperature | Unit 9, chem-climate-forecast | content revisited, checked earlier in the unit: retrieval |
 | s7-resource-distribution (Science grade 7): resources are unevenly distributed | Unit 11, chem-resources-hazards-climate-human | content revisited, idle two grades: readiness check, one-lesson reteach if missed |
 | s7-resource-distribution (Science grade 7): resources are unevenly distributed and used up | Unit 11, chem-resource-cost-benefit | content revisited, checked earlier in the unit: retrieval |
-| s6-state-change (Science grade 6): particle motion and attraction in states of matter | Unit 2, chem-bulk-properties-forces | idle two or more grades: readiness check, one-lesson reteach if missed |
+| s6-state-change (Science grade 6): particle identity, spacing and motion through changes of state | Unit 2, chem-bulk-properties-forces | idle two or more grades: readiness check, one-lesson reteach if missed |
 | s6-rock-cycle (Science grade 6): the rock cycle | Unit 3, chem-water-earth-materials | idle two or more grades: readiness check, one-lesson reteach if missed |
 | s6-water-cycle-energy (Science grade 6): the water cycle driven by energy | Unit 3, chem-water-earth-materials | idle two or more grades: readiness check, one-lesson reteach if missed |
 | s6-particle-temperature (Science grade 6): energy transfer by particle collisions | Unit 5, chem-thermal-equilibrium | last used in grade 8: readiness before unit 5, one-lesson reteach if missed |
@@ -58,7 +58,7 @@ Biology hands on bond energy, the carbon cycle, the computational model, feedbac
 | s6-particle-temperature (Science grade 6): temperature as average particle motion | Unit 6, chem-reaction-rates | used earlier this year (unit 5): retrieval |
 | s6-particle-temperature (Science grade 6): temperature as average particle motion | Unit 6, chem-equilibrium-design | used earlier this year: retrieval |
 | s6-insulator-design (Science grade 6): designing a device that controls thermal energy | Unit 7, chem-energy-device-design | last used in grade 7: readiness before unit 7, repair inside its insulation sub-problem work |
-| s6-air-masses-weather (Science grade 6): air flows from high to low pressure and rising moist air makes storms | Unit 9, chem-earth-energy-climate | idle two or more grades: readiness check, one-lesson reteach if missed |
+| s6-air-masses-weather (Science grade 6): pressure differences drive air from higher toward lower pressure; rising moist air can cool to saturation and form clouds, some of which develop into storms | Unit 9, chem-earth-energy-climate | idle two or more grades: readiness check, one-lesson reteach if missed |
 | s6-climate-circulation (Science grade 6): uneven heating drives air and ocean circulation | Unit 9, chem-earth-energy-climate | last used in grade 7: readiness check, one-lesson reteach if missed |
 | s6-hazard-forecast (Science grade 6): natural hazard data and forecasting | Unit 11, chem-resources-hazards-climate-human | idle two or more grades: readiness check, one-lesson reteach if missed |
 
