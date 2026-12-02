@@ -66,8 +66,13 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   data/plans/stamps.csv). Never stamp by hand: the lead files a passing report under docs/reviews/<course>/ and runs
   `stamp.py accept <report> --reader ...`, which refuses a report without its read-hashes footer or one whose files
   changed since the read. A section is green only with a key pass recorded by `scripts/keyread.py`.
-- **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), changed since
-  its read (orange), passed (green), on file from before (blue).
+- **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), triaged (wine),
+  fix PR open (teal), fix merged and waiting for a re-read (indigo), changed since its read (orange), passed (green),
+  on file from before (blue). Triaged, fix PR open and fix merged come from the triage files, open PRs and file hashes
+  (`stamp.work()`); none of them is a pass.
+- **Failed reads file themselves.** A committed runner report that says STATUS: FAIL shows red without `accept`: the
+  work board at curioclass.org/ops records it in its build (`stamp.py sweep`), and `stamp.py sweep --write` files it
+  in stamps.csv. A pass still needs `accept`.
 - **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v4, in the project's shared files) runs
   two pools: `--only progression` and `--only other`. Cross-grade `progx` reads are advisory and are never stamped.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
