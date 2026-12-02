@@ -12,7 +12,7 @@ credit: ours
 
 ## Teacher
 
-Teacher only: day 41's last ten minutes, four per item and two to collect. Reuse the existing course-level item identifiers. Neither item has unit 3 achievement points. Send both causal-direction components to day 43's Older-row response. Do not diagnose them with wave/code letters.
+Teacher only: day 41's last ten minutes, two minutes per vibration direction, four for the message-device sketch and two to collect. Record the three components separately and route gaps to day 43. No unit 3 achievement points.
 
 ## Items
 
@@ -22,6 +22,10 @@ ________________________________________________________________
 
 ________________________________________________________________
 [[C-R41-receiver]]
+
+{small}
+
+[[C-R41-signal]]
 
 ________________________________________________________________
 

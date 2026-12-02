@@ -12,9 +12,9 @@ Invented for practice. Keep sealed until day 71.
 
 Use only when the apparatus cannot provide a resolved reading after one retry. These are supplied measurements, not your measurements. Keep unresolved live cells blank. You may use these numbers to explain records.
 
-All conditions, including water, match except slope. Each distance begins at a marked starting patch.
+The original table below gives downstream travel and can show transport only. A separate invented bank record uses identical source banks, matched water delivery and equal observation times. Local bank retreat in centimeters: trial A, gentle 2 and steep 5; trial B, gentle 2 and steep 4. Use only the bank record for the rate comparison. Missing live measurements stay missing.
 
-| Repeat | Gentle distance, cm | Steep distance, cm |
+| Repeat | Gentle downstream travel, cm | Steep downstream travel, cm |
 |---|---|---|
 | A | 14 | 20 |
 | B | 15 | 21 |
