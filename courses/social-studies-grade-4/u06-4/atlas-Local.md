@@ -9,11 +9,11 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Use the source layers to make one new map. Include title, north, key and matching scale.
 
-![One source layer](atlas-Local-public places.svg)
+![One source layer](atlas-Local-layer1.svg)
 
-![One source layer](atlas-Local-water.svg)
+![One source layer](atlas-Local-layer3.svg)
 
-![One source layer](atlas-Local-river.svg)
+![One source layer](atlas-Local-layer2.svg)
 
 ![Blank response](atlas-Local-response.svg)
 

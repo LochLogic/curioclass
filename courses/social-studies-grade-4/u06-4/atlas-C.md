@@ -11,13 +11,13 @@ Use the source layers to make one new map. Include title, north, key and matchin
 
 Soil dot: documented sample. Corn-use area: illustrative, not a surveyed farm or soil zone.
 
-![One source layer](atlas-C-water.svg)
+![One source layer](atlas-C-layer4.svg)
 
-![One source layer](atlas-C-soil.svg)
+![One source layer](atlas-C-layer3.svg)
 
-![One source layer](atlas-C-farming.svg)
+![One source layer](atlas-C-layer1.svg)
 
-![One source layer](atlas-C-processing.svg)
+![One source layer](atlas-C-layer2.svg)
 
 ![Blank response](atlas-C-response.svg)
 

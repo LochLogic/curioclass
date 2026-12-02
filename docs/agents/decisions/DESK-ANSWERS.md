@@ -2479,6 +2479,23 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   no course is live, and the grade close and course finish nodes already carry it. A progression grade's stamp hashes
   only that grade's rows. The un-green cells became 956 Codex read lines (`stamp.py queue`), science K to 3 first.
 
+## 2026-12-01: Merging, orphans, FIRM and the re-baseline (Lemay, in threads)
+
+- **Merging our own work:** the lead merges any of our pull requests once the gate shows 0 new failures, with admin
+  override of main's review rule ("the security is intended for others, not our own work"). Going live and repository
+  settings still need Lemay's word. Edited in place: AGENTS.md ("Who commits", Merge).
+- **Orphans:** a lane pull request whose only new gate failures are orphans (pieces whose days are not written yet)
+  merges. Since main's own gate then failed on every push and nothing deployed after 19:15 UTC, `gate.py compare`
+  now lists new orphans without failing on them.
+- **FIRM in plan reads is a hard fault only** (decision card in "Fix science K and grade 3 read failures"); exit-design
+  preferences are SOFT. Edited in place: AGENTS.md ("Reads and stamps"), the runner's PLAN_PROMPT.
+- **Page length:** a report-only count of picture pieces that may print past two sides (scripts/page_length.py, in
+  the gate's shared checks). It never fails, un-greens or un-stamps.
+- **Personal Finance** stays folded into Economics (units 8 and 9); its stale done frame row in flow-status.csv was
+  dropped. The catalogue retag (later.csv L90 part 2) is still open.
+- **Re-baseline:** HANDOFF.md states only the current state; the older entries moved to
+  docs/reviews/handoff-history-2026-12-01.md. GREEN-PLAN.md is superseded by the read stamps.
+
 ## 2026-12-02: Open work for outside workers goes on GitHub Issues (Lemay, in chat)
 
 - Outside workers (people, or an AI agent such as Gemini with no repository context) find work on the GitHub issues

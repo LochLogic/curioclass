@@ -1,5 +1,9 @@
 # Green plan: clear the yellow cells and cut the cost
 
+**Superseded 2026-12-01 by read stamps (later.csv L182; AGENTS.md, "Reads and stamps").** Green now comes only from
+a passing read stamped on the exact files, and the reads run on the Codex runner from `stamp.py queue`. Its token
+tests (Step 0) are not scheduled: ask Cory before starting them. Kept as the record of the 2026-11-30 plan.
+
 Written 2026-11-30 at Cory's request. **Cory approved Step 0, and the trial if its tests pass (2026-11-30). Nothing has
 started: it waits for the usage reset and Cory's word.** Begin at "Start here". Token numbers are estimates unless they say measured. The order of work stays in ROADMAP.md,
 the stages in COURSE-RUN.md, and the reads to resume in pipeline/HELD-READS.md. A cell turns green only when its real

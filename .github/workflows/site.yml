@@ -2,7 +2,8 @@
 #
 # gate    every push to main and every pull request. Runs `gate.py --all` on this commit and on the commit that is
 #         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
-#         failing lines: the known debt (31 of 387 gates on 2026-12-01) does not block, anything worse does.
+#         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
+#         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
 #         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
