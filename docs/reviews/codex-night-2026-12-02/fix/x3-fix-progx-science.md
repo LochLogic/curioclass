@@ -1,0 +1,281 @@
+STATUS: DONE
+Counts: applied 81, skipped 72, ripple edits 21, ripple left 89.
+
+Applied:
+- t3#1, edit 1, data/progressions/science.csv:79, Set the tap-water limit to 40 °C.
+- t3#1, edit 2, data/progressions/science.csv:80, Set the design water limit and retain the glass restriction.
+- t3#1, edit 3, data/progressions/science.csv:169, Set the thermal-equilibrium water limit.
+- t3#1, edit 4, docs/courses/science-grade-6/scope-and-sequence.md:71, Set the tap-water and cup rules.
+- t3#1, edit 5, docs/courses/chemistry/frame.md:11, Specify the unit 5 heat source.
+- t3#1, edit 6, data/plans/chemistry/days.csv:65, Set the day 64 tap-water rule.
+- t3#1, edit 7, data/plans/chemistry/days.csv:66, Set the day 65 tap-water rule.
+- t3#1, edit 8, data/plans/chemistry/days.csv:67, Specify how to warm the metal.
+- t3#2, edit 1, data/progressions/science.csv:78, Use flashlights for the ray investigation.
+- t3#2, edit 2, data/progressions/science.csv:113, Use supplied vibration observations.
+- t3#2, edit 3, docs/courses/science-grade-8/frame.md:51, Remove the laser exception.
+- t3#2, edit 4, docs/courses/science-grade-8/frame.md:55, Remove the laser safety-read reference.
+- t3#3, edit 1, data/progressions/science.csv:187, Require the current-limited circuit.
+- t3#3, edit 2, docs/courses/physics/frame.md:125, Require the current-limited circuit.
+- t3#4, edit 1, data/progressions/science.csv:93, Use ration-heater records and retain the cup trials.
+- t3#4, edit 2, docs/courses/science-grade-7/frame.md:62, Update the demonstration list.
+- t3#4, edit 3, docs/courses/science-grade-7/frame.md:63, Remove the ration heater from the list.
+- t3#4, edit 4, docs/courses/science-grade-7/frame.md:148, Use supplied ration-heater observations.
+- t3#4, edit 5, docs/courses/science-grade-7/frame.md:197, Introduce the supplied observations.
+- t3#4, edit 6, docs/courses/science-grade-7/frame.md:198, Update the photo or video wording.
+- t3#4, edit 7, docs/courses/science-grade-7/scope-and-sequence.md:29, Use supplied heater observations.
+- t3#4, edit 8, data/plans/science-grade-7/days.csv:25, Use day 24 observation records.
+- t3#5, edit 1, data/progressions/science.csv:64, Keep the written sugar comparison.
+- t3#5, edit 2, data/progressions/science.csv:64, Prohibit lab tasting.
+- t3#5, edit 3, data/progressions/science.csv:98, Use maple records and prohibit tasting.
+- t3#5, edit 4, docs/courses/science-grade-5/frame.md:47, Prohibit lab tasting.
+- t3#5, edit 5, docs/courses/science-grade-5/frame.md:48, Keep the food-safe account.
+- t3#5, edit 6, docs/courses/science-grade-5/frame.md:144, Use the food-safe account for sweetness.
+- t3#5, edit 7, docs/courses/science-grade-5/frame.md:144, Prohibit lab tasting.
+- t3#5, edit 8, docs/courses/science-grade-7/frame.md:150, Use maple records and prohibit tasting.
+- t3#5, edit 9, docs/courses/science-grade-7/scope-and-sequence.md:55, Prohibit tasting sap or syrup.
+- t3#6, edit 1, data/progressions/science.csv:95, Specify starch records and controlled glucose strips.
+- t3#6, edit 2, data/progressions/science.csv:95, Exclude iodine and give the records fallback.
+- t3#7, edit 1, data/progressions/science.csv:121, Use sky records and the indoor model.
+- t3#7, edit 2, docs/courses/science-grade-8/frame.md:146, Use sky records and the indoor model.
+- t3#8, edit 1, data/progressions/science.csv:207, Restrict discharge measurement to the bank.
+- t3#8, edit 2, docs/courses/earth-and-space-science/frame.md:13, Require bank-only discharge measurement.
+- t3#8, edit 3, docs/courses/earth-and-space-science/frame.md:136, Specify bank and gauge conditions.
+- t3#8, edit 4, data/plans/earth-and-space-science/days.csv:60, Specify the bank or gauge task.
+- t3#8, edit 5, data/plans/earth-and-space-science/days.csv:60, Specify the bank and records safety rule.
+- t3#9, edit 1, data/progressions/science.csv:203, Add the day 26 parent-fraction example.
+- t3#9, edit 2, data/plans/earth-and-space-science/days.csv:27, Add the worked example to the day note.
+- t3#9, edit 3, docs/courses/earth-and-space-science/scope-and-sequence.md:18, Qualify retrieval for concurrent students.
+- t3#9, edit 4, docs/courses/earth-and-space-science/scope-and-sequence.md:36, Place the example within day 26.
+- t3#9, edit 5, docs/courses/earth-and-space-science/frame.md:40, Specify when the example is taught.
+- t3#9, edit 6, docs/courses/earth-and-space-science/frame.md:237, Add the half-life table for concurrent students.
+- t3#9, edit 7, docs/courses/earth-and-space-science/frame.md:29, Qualify the default grade 12 entry.
+- t3#9, edit 8, docs/courses/earth-and-space-science/scope-and-sequence.md:52, Set out the days 25 to 29 sequence.
+- t3#10, edit 1, data/progressions/science.csv:218, Supply host-star inputs for transit calculations.
+- t3#10, edit 2, data/progressions/science.csv:218, Specify orbital distance and its units.
+- t3#10, edit 3, docs/courses/earth-and-space-science/frame.md:141, Specify the stellar inputs.
+- t3#10, edit 4, docs/courses/earth-and-space-science/frame.md:157, Clarify the light-curve evidence.
+- t3#10, edit 5, docs/courses/earth-and-space-science/scope-and-sequence.md:126, Supply host-star inputs for assessment.
+- t3#10, edit 7, data/plans/earth-and-space-science/days.csv:150, Supply the host inputs for the seven planets.
+- t3#10, edit 8, data/plans/earth-and-space-science/days.csv:151, Supply the inputs for practice.
+- t3#10, edit 9, data/plans/earth-and-space-science/days.csv:155, Supply the inputs for assessment.
+- t3#10, edit 10, data/plans/earth-and-space-science/days.csv:155, Update the day 154 assessment note.
+- t3#11, edit 1, data/progressions/science.csv:116, Separate mass and speed effects on kinetic energy.
+- t3#12, edit 1, docs/courses/science-grade-8/frame.md:144, Distinguish vibration from restoring force.
+- t3#13, edit 1, data/progressions/science.csv:78, Distinguish oblique and perpendicular transmission.
+- t3#13, edit 2, data/progressions/science.csv:78, Update the assessment wording.
+- t3#13, edit 3, docs/courses/science-grade-6/frame.md:143, Describe both ray paths.
+- t3#14, edit 1, data/progressions/science.csv:93, Use matched trials and separate reaction evidence.
+- t3#14, edit 2, docs/courses/science-grade-7/frame.md:148, Separate dissolution data from reaction evidence.
+- t3#15, edit 1, data/progressions/science.csv:98, Distinguish carbon source from fresh mass.
+- t3#15, edit 2, docs/courses/science-grade-7/frame.md:150, Identify carbon source and mass basis.
+- t3#16, edit 1, data/progressions/science.csv:92, Include molecules and extended structures.
+- t3#16, edit 2, docs/courses/science-grade-7/frame.md:147, Describe atom conservation in both structures.
+- t3#17, edit 1, data/progressions/science.csv:194, Include neutron-capture sources of heavier nuclei.
+- t3#18, edit 1, data/progressions/science.csv:160, Trace the atom model through Biology.
+- t3#18, edit 2, data/progressions/science.csv:165, Trace conservation through Biology.
+- t3#18, edit 3, data/progressions/science.csv:179, Connect nuclear work to current-year atomic structure.
+- t3#19, edit 1, data/progressions/science.csv:189, Trace wave and photon prerequisites.
+- t3#20, edit 1, data/progressions/science.csv:191, Retrieve the grade 6 digital-signal comparison.
+- t3#21, edit 1, data/progressions/science.csv:157, Identify the grade 8 plate-model gap.
+- t4#3, edit 3, docs/courses/science-grade-8/frame.md:50, Specify supplied displacement observations, images or data.
+- t4#10, edit 6, data/plans/earth-and-space-science/days.csv:148, Calculate planet radius from depth and stellar radius.
+- t4#10, edit 10, docs/courses/earth-and-space-science/scope-and-sequence.md:124, Specify the inputs for days 147 to 149.
+- t4#12, edit 3, data/progressions/science.csv:93, Label the temperature graph by trial.
+- t4#19, edit 2, data/progressions/science.csv:188, Retrieve grade 8 sound and light waves.
+- t4#19, edit 3, data/progressions/science.csv:190, Retrieve the light and absorption prerequisites.
+
+Skipped:
+- t3#10, edit 6, data/plans/earth-and-space-science/days.csv:148, replacement requires quoting the unquoted goal cell. Applied t4#10, edit 6, at this location.
+- t4#1, edit 1, data/progressions/science.csv:207, text not found after an earlier edit.
+- t4#1, edit 2, docs/courses/earth-and-space-science/frame.md:13, text not found after an earlier edit.
+- t4#1, edit 3, docs/courses/earth-and-space-science/frame.md:136, text not found after an earlier edit.
+- t4#1, edit 4, data/plans/earth-and-space-science/days.csv:60, text not found after an earlier edit.
+- t4#1, edit 5, data/plans/earth-and-space-science/days.csv:60, text not found after an earlier edit.
+- t4#2, edit 1, data/progressions/science.csv:121, text not found after an earlier edit.
+- t4#2, edit 2, docs/courses/science-grade-8/frame.md:146, text not found after an earlier edit.
+- t4#3, edit 1, data/progressions/science.csv:78, text not found after an earlier edit.
+- t4#3, edit 2, data/progressions/science.csv:113, text not found after an earlier edit.
+- t4#3, edit 4, docs/courses/science-grade-8/frame.md:51, text not found after an earlier edit.
+- t4#3, edit 5, docs/courses/science-grade-8/frame.md:55, text not found after an earlier edit.
+- t4#4, edit 1, data/progressions/science.csv:93, text not found after an earlier edit.
+- t4#4, edit 2, docs/courses/science-grade-7/frame.md:148, text not found after an earlier edit.
+- t4#4, edit 3, docs/courses/science-grade-7/frame.md:62, text not found after an earlier edit.
+- t4#4, edit 4, docs/courses/science-grade-7/frame.md:63, text not found after an earlier edit.
+- t4#4, edit 5, docs/courses/science-grade-7/frame.md:197, text not found after an earlier edit.
+- t4#4, edit 6, docs/courses/science-grade-7/frame.md:198, text not found after an earlier edit.
+- t4#4, edit 7, docs/courses/science-grade-7/scope-and-sequence.md:29, text not found after an earlier edit.
+- t4#4, edit 8, data/plans/science-grade-7/days.csv:25, text not found after an earlier edit.
+- t4#5, edit 1, data/progressions/science.csv:187, text not found after an earlier edit.
+- t4#5, edit 2, docs/courses/physics/frame.md:125, text not found after an earlier edit.
+- t4#6, edit 1, data/progressions/science.csv:79, text not found after an earlier edit.
+- t4#6, edit 2, data/progressions/science.csv:80, text not found after an earlier edit.
+- t4#6, edit 3, data/progressions/science.csv:169, text not found after an earlier edit.
+- t4#6, edit 4, docs/courses/science-grade-6/scope-and-sequence.md:71, text not found after an earlier edit.
+- t4#6, edit 5, docs/courses/chemistry/frame.md:11, text not found after an earlier edit.
+- t4#6, edit 6, data/plans/chemistry/days.csv:65, text not found after an earlier edit.
+- t4#6, edit 7, data/plans/chemistry/days.csv:66, text not found after an earlier edit.
+- t4#6, edit 8, data/plans/chemistry/days.csv:67, text not found after an earlier edit.
+- t4#7, edit 1, data/progressions/science.csv:64, text not found after an earlier edit.
+- t4#7, edit 2, data/progressions/science.csv:64, text not found after an earlier edit.
+- t4#7, edit 3, data/progressions/science.csv:98, text not found after an earlier edit.
+- t4#7, edit 4, docs/courses/science-grade-5/frame.md:47, text not found after an earlier edit.
+- t4#7, edit 5, docs/courses/science-grade-5/frame.md:48, text not found after an earlier edit.
+- t4#7, edit 6, docs/courses/science-grade-5/frame.md:144, text not found after an earlier edit.
+- t4#7, edit 7, docs/courses/science-grade-5/frame.md:144, text not found after an earlier edit.
+- t4#7, edit 8, docs/courses/science-grade-7/frame.md:150, text not found after an earlier edit.
+- t4#7, edit 9, docs/courses/science-grade-7/scope-and-sequence.md:55, text not found after an earlier edit.
+- t4#8, edit 1, data/progressions/science.csv:95, text not found after an earlier edit.
+- t4#8, edit 2, data/progressions/science.csv:95, text not found after an earlier edit.
+- t4#9, edit 1, data/progressions/science.csv:203, owner option not selected.
+- t4#9, edit 2, data/plans/earth-and-space-science/days.csv:27, owner option not selected.
+- t4#9, edit 3, docs/courses/earth-and-space-science/frame.md:40, owner option not selected.
+- t4#9, edit 4, docs/courses/earth-and-space-science/frame.md:237, owner option not selected.
+- t4#9, edit 5, docs/courses/earth-and-space-science/scope-and-sequence.md:36, owner option not selected.
+- t4#10, edit 1, data/progressions/science.csv:218, text not found after an earlier edit.
+- t4#10, edit 2, data/progressions/science.csv:218, text not found after an earlier edit.
+- t4#10, edit 3, docs/courses/earth-and-space-science/frame.md:141, text not found after an earlier edit.
+- t4#10, edit 4, docs/courses/earth-and-space-science/frame.md:157, text not found after an earlier edit.
+- t4#10, edit 5, docs/courses/earth-and-space-science/scope-and-sequence.md:126, text not found after an earlier edit.
+- t4#10, edit 7, data/plans/earth-and-space-science/days.csv:150, text not found after an earlier edit.
+- t4#10, edit 8, data/plans/earth-and-space-science/days.csv:151, text not found after an earlier edit.
+- t4#10, edit 9, data/plans/earth-and-space-science/days.csv:155, text not found after an earlier edit.
+- t4#11, edit 1, data/progressions/science.csv:116, text not found after an earlier edit.
+- t4#12, edit 1, data/progressions/science.csv:93, text not found after an earlier edit.
+- t4#12, edit 2, docs/courses/science-grade-7/frame.md:148, text not found after an earlier edit.
+- t4#13, edit 1, data/progressions/science.csv:92, text not found after an earlier edit.
+- t4#13, edit 2, docs/courses/science-grade-7/frame.md:147, text not found after an earlier edit.
+- t4#14, edit 1, data/progressions/science.csv:98, text not found after an earlier edit.
+- t4#14, edit 2, docs/courses/science-grade-7/frame.md:150, text not found after an earlier edit.
+- t4#15, edit 1, data/progressions/science.csv:78, text not found after an earlier edit.
+- t4#15, edit 2, data/progressions/science.csv:78, text not found after an earlier edit.
+- t4#15, edit 3, docs/courses/science-grade-6/frame.md:143, text not found after an earlier edit.
+- t4#16, edit 1, docs/courses/science-grade-8/frame.md:144, text not found after an earlier edit.
+- t4#17, edit 1, data/progressions/science.csv:194, text not found after an earlier edit.
+- t4#18, edit 1, data/progressions/science.csv:160, text not found after an earlier edit.
+- t4#18, edit 2, data/progressions/science.csv:165, text not found after an earlier edit.
+- t4#18, edit 3, data/progressions/science.csv:179, text not found after an earlier edit.
+- t4#19, edit 1, data/progressions/science.csv:189, text not found after an earlier edit.
+- t4#20, edit 1, data/progressions/science.csv:191, text not found after an earlier edit.
+- t4#21, edit 1, data/progressions/science.csv:157, text not found after an earlier edit.
+
+Ripple edits:
+- data/progressions/parts/sci-68.csv:3, t3#1, edit 1.
+- data/progressions/parts/sci-68.csv:4, t3#1, edit 2.
+- data/progressions/parts/sci-hs.csv:35, t3#1, edit 3.
+- data/progressions/parts/sci-68.csv:2, t3#2, edit 1.
+- data/progressions/parts/sci-hs.csv:53, t3#3, edit 1.
+- data/progressions/parts/sci-68.csv:17, t3#4, edit 1.
+- docs/courses/science-grade-7/s02.md:172, t3#4, edit 8.
+- data/progressions/parts/sci-35.csv:31, t3#5, edit 1.
+- data/progressions/parts/sci-35.csv:31, t3#5, edit 2.
+- data/progressions/parts/sci-68.csv:22, t3#5, edit 3.
+- data/progressions/parts/sci-68.csv:19, t3#6, edit 2.
+- data/progressions/parts/sci-68.csv:45, t3#7, edit 1.
+- data/progressions/parts/sci-68.csv:40, t3#11, edit 1.
+- data/progressions/parts/sci-68.csv:2, t3#13, edit 1.
+- data/progressions/parts/sci-68.csv:17, t3#14, edit 1.
+- data/progressions/parts/sci-68.csv:22, t3#15, edit 1.
+- data/progressions/parts/sci-68.csv:16, t3#16, edit 1.
+- data/progressions/parts/sci-hs.csv:60, t3#17, edit 1.
+- data/progressions/parts/sci-hs.csv:57, t3#20, edit 1.
+- data/progressions/parts/sci-68.csv:17, t4#12, edit 3.
+- data/progressions/parts/sci-hs.csv:54, t4#19, edit 2.
+
+Ripple left:
+- data/plans/environmental-science/days.csv:43, t3#8 no exact repeat.
+- data/progressions/parts/sci-35.csv:31, t4#7 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:2, t4#3, t4#15 exact wording already changed at this location. t3#13, t4#15 no exact repeat of the assessment wording.
+- data/progressions/parts/sci-68.csv:3, t4#6 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:4, t4#6 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:16, t4#13 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:17, t4#4 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:19, t4#8 exact wording already changed at this location. t3#6, t4#8 no exact repeat of the indicator-test sentence.
+- data/progressions/parts/sci-68.csv:22, t4#7, t4#14 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:40, t4#11 exact wording already changed at this location.
+- data/progressions/parts/sci-68.csv:45, t4#2 exact wording already changed at this location.
+- data/progressions/parts/sci-hs-edges.md:69, t3#19, t4#19 no exact repeat.
+- data/progressions/parts/sci-hs-edges.md:70, t3#19, t4#19 no exact repeat.
+- data/progressions/parts/sci-hs-edges.md:71, t4#19 no exact repeat.
+- data/progressions/parts/sci-hs-edges.md:72, t4#20 no exact repeat.
+- data/progressions/parts/sci-hs.csv:35, t4#6 exact wording already changed at this location.
+- data/progressions/parts/sci-hs.csv:53, t4#5 exact wording already changed at this location.
+- data/progressions/parts/sci-hs.csv:54, t3#19 no exact repeat.
+- data/progressions/parts/sci-hs.csv:57, t4#20 exact wording already changed at this location.
+- data/progressions/parts/sci-hs.csv:60, t4#17 exact wording already changed at this location.
+- data/progressions/science.csv:161, t3#18 no exact repeat.
+- data/progressions/science.csv:162, t3#18 no exact repeat.
+- data/progressions/science.csv:164, t3#18 no exact repeat.
+- data/progressions/science.csv:188, t3#19 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:468, t3#16, t4#13 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:476, t3#16, t4#13 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:493, t3#16, t4#13 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:582, t4#15 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:1181, t4#17 no exact repeat.
+- data/standards/ngss-pe-dimensions.csv:1193, t4#17 no exact repeat.
+- docs/courses/environmental-science/frame.md:13, t3#8 no exact repeat.
+- docs/courses/environmental-science/frame.md:121, t3#8 no exact repeat.
+- docs/courses/environmental-science/scope-and-sequence.md:173, t3#8 no exact repeat.
+- docs/courses/science-grade-7/s02.md:172, t4#4 exact wording already changed at this location.
+- docs/courses/science-grade-8/frame.md:50, t3#2 no exact repeat.
+- docs/reviews/claude-fix-science-grade-6-s02-2026-11-17.md:9, t4#6 skipped, forbidden path.
+- docs/reviews/claude-fix-science-grade-6-s02-2026-11-17.md:15, t4#6 skipped, forbidden path.
+- docs/reviews/claude-fix-science-grade-6-s03-2026-11-17.md:17, t4#6 skipped, forbidden path.
+- docs/reviews/claude-lens-sequence-science-grade-6-s02-2026-11-17.md:2, t3#1, t4#6 skipped, forbidden path.
+- docs/reviews/claude-lens-sequence-science-grade-6-s03-2026-11-17.md:6, t3#1, t4#6 skipped, forbidden path.
+- docs/reviews/claude-lens-sources-science-grade-6-s02-2026-11-17.md:2, t4#6 skipped, forbidden path.
+- docs/reviews/claude-lens-sources-science-grade-6-s03-2026-11-17.md:6, t3#1, t4#6 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:3931, t4#17 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:3932, t4#17 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:4700, t3#1, t4#6 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:4836, t3#6, t4#8 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:4926, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/census.csv:4942, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:22, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:23, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:404, t3#6, t4#8 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:537, t4#17 skipped, forbidden path.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:538, t4#17 skipped, forbidden path.
+- docs/reviews/DIGEST.md:220, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5046, t3#13, t4#15 skipped, forbidden path.
+- docs/reviews/frame-computer-science-grade-7-codex-2026-11-25.md.log:6501, t3#4, t3#14, t4#4, t4#12 skipped, forbidden path.
+- docs/reviews/frame-computer-science-grade-7-codex-2026-11-25.md.log:7626, t3#16, t4#13 skipped, forbidden path.
+- docs/reviews/frame-computer-science-grade-7-codex-2026-11-25.md.log:7627, t3#4, t3#14, t4#4, t4#12 skipped, forbidden path.
+- docs/reviews/frame-computer-science-grade-7-codex-2026-11-25.md.log:7629, t3#5, t3#15, t4#7, t4#14 skipped, forbidden path.
+- docs/reviews/frame-dance-grades-3-to-5-codex-2026-11-25.md.log:5576, t3#5, t4#7 skipped, forbidden path.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4720, t3#13, t4#15 skipped, forbidden path.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4728, t3#16, t4#13 skipped, forbidden path.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4729, t3#14, t4#12 skipped, forbidden path.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4731, t3#15, t4#14 skipped, forbidden path.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5940, t3#5, t4#7 skipped, forbidden path.
+- docs/reviews/frame-physical-education-grades-6-to-8-codex-2026-11-25.md.log:3131, t3#16, t4#13 skipped, forbidden path.
+- docs/reviews/frame-physical-education-grades-6-to-8-codex-2026-11-25.md.log:3132, t3#4, t3#14, t4#4, t4#12 skipped, forbidden path.
+- docs/reviews/frame-physical-education-grades-6-to-8-codex-2026-11-25.md.log:3134, t3#5, t3#15, t4#7, t4#14 skipped, forbidden path.
+- docs/reviews/frame-physics-2026-11-14.md:111, t3#3, t4#5 skipped, forbidden path.
+- docs/reviews/frame-science-6-8-fixes-2026-11-14.md:101, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/frame-science-6-8-fixes-2026-11-14.md:216, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/frame-science-grade-6-2026-11-14.md:107, t3#2, t4#3 skipped, forbidden path.
+- docs/reviews/frame-science-grade-8-codex-rerun-2026-11-14.md:158, t3#2 skipped, forbidden path.
+- docs/reviews/lead-list-lens-pass-2026-11-17.md:1210, t4#6 skipped, forbidden path.
+- docs/reviews/lead-list-lens-pass-2026-11-17.md:1217, t4#6 skipped, forbidden path.
+- docs/reviews/lead-list-lens-pass-2026-11-17.md:1224, t4#6 skipped, forbidden path.
+- docs/reviews/progression-science-codex-2026-11-13.md:154, t3#6, t4#8 skipped, forbidden path.
+- docs/reviews/sample-read-loop-2026-11-16.md:38, t3#4, t4#4 skipped, forbidden path.
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:84, t3#8, t4#1 skipped, forbidden path.
+- docs/reviews/sequence-earth-and-space-science-fixes-2026-11-24.md:20, t3#8, t4#1 skipped, forbidden path.
+- docs/reviews/sequence-earth-and-space-science-fixes-2026-11-24.md:46, t4#1 skipped, forbidden path.
+- docs/reviews/sequence-physics-2026-11-14.md:56, t4#17 skipped, forbidden path.
+- docs/reviews/units-read-science-grade-6-2026-11-24.md:120, t4#6 skipped, forbidden path.
+- docs/reviews/units-read-science-grade-6-2026-11-24.md:121, t4#6 skipped, forbidden path.
+- docs/reviews/units-read-science-grade-6-2026-11-24.md:142, t4#6 skipped, forbidden path.
+- docs/reviews/units-structure-pass-science-2026-11-24.md:96, t4#6 skipped, forbidden path.
+- docs/reviews/units-structure-pass-science-2026-11-24.md:178, t4#6 skipped, forbidden path.
+- scripts/course_pages.py:135, t3#2, t4#3 no exact repeat.
+- scripts/course_pages.py:136, t3#2, t4#3 no exact repeat.
+
+
+## Runner
+- Branch: lead/fix-progx-science
+- Changed files kept: 18
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/303
+- Auto-merge: on
