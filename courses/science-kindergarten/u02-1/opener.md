@@ -30,7 +30,7 @@ Each day is 30 minutes. Day 10 has no warm-up: the hook, a short retrieval of th
 - **A:** "Afternoons are always warmer." The class has seen only some days. Lay a chart row where the afternoon was cooler or the same beside a row where it was warmer, and say "it varies, so we check each day".
 - **B:** "Five rainy days" when a square was touched twice. Touch each square once and slide it into the box.
 - **C:** "Two days, because it is in two rows." Put the same date square into both rows and say "one day, two rows".
-- **Not a letter:** a pointed guess without a reason, or a matching slip, is marked "shown with help". No child is the example of a mistake. Wrong answers are voiced by Pip or "someone might say".
+- **Not a letter:** a pointed guess without a reason, or a matching slip, is not yet seen, or shown with help after a prompt. Reading a card aloud or enlarging a picture is access, not help. No child is the example of a mistake. Wrong answers are voiced by Pip or "someone might say".
 
 ## Safety
 

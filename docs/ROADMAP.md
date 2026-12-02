@@ -1,6 +1,6 @@
 # Roadmap
 
-Reworked 2026-11-22, brought current 2026-11-25, to match docs/PRODUCTION-PATH.md and docs/HANDOFF.md. The text it replaced is in
+Reworked 2026-11-22, brought current 2026-11-25 (state line 2026-12-01), to match docs/PRODUCTION-PATH.md and docs/HANDOFF.md. The text it replaced is in
 docs/archive/ROADMAP-history-2026-11-22.md (older history: docs/archive/ROADMAP-history-2026-11-11.md); nothing in
 either archive is current.
 
@@ -29,6 +29,10 @@ Tools by step: docs/BUILD-BOARD.md (`python -X utf8 scripts/board.py`). By stage
 Parked work: data/plans/later.csv. In one line, on 2026-11-25: all 52 core courses are planned down to units, days are
 written for kindergarten to grade 3 in science, social studies and ELA (science K to 3 signed off), Codex draft days
 for six more courses wait unread (L105), the consolidation's architecture work is done, and the site is live but not marketed.
+
+On 2026-12-01: work lands only by pull request (unit, lane and lead branches), every passing push to main deploys,
+green now means a passing read stamped on the exact files (L182), Codex reads every layer from `stamp.py queue` with
+science K to 3 first (the go-live pilot), and the math and science writing lanes run whenever Codex usage allows.
 
 ## The course work: the order
 

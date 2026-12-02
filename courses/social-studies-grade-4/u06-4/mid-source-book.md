@@ -15,23 +15,23 @@ Locators are generalized; dotted halos are not legal boundaries. Arrows connect 
 
 ## atlas-A
 
-![Separate source layer](atlas-A-cities.svg)
+![Separate source layer](atlas-A-layer1.svg)
 
-![Separate source layer](atlas-A-water.svg)
+![Separate source layer](atlas-A-layer3.svg)
 
-![Separate source layer](atlas-A-mountains.svg)
+![Separate source layer](atlas-A-layer2.svg)
 
 ![Response outline](atlas-A-response.svg)
 
 ## atlas-D
 
-![Separate source layer](atlas-D-places.svg)
+![Separate source layer](atlas-D-layer4.svg)
 
-![Separate source layer](atlas-D-exploration.svg)
+![Separate source layer](atlas-D-layer3.svg)
 
-![Separate source layer](atlas-D-dated land.svg)
+![Separate source layer](atlas-D-layer2.svg)
 
-![Separate source layer](atlas-D-confinement.svg)
+![Separate source layer](atlas-D-layer1.svg)
 
 ![Response outline](atlas-D-response.svg)
 

@@ -32,8 +32,8 @@ Each day is 30 minutes. Groups of five each have their own pairs, so nobody queu
 
 ## Safety
 
-The teacher checks every surface with the back of a hand before any child does, and replaces a surface that is hot or uncertain with the dated record. Never look at the sun. Give shade and water breaks on warm days. The teacher alone fills trays and handles soil and sand; no tasting, no sniffing, wash hands after soil. Cardboard edges and small pieces are checked on day 47.
+The teacher checks every surface with the back of a hand before any child does, and replaces a surface that is hot or uncertain with the reserve cards. Sunny pavement and dirt can reach about 60 °C on a hot afternoon. Never look at the sun. Give shade and water breaks on warm days. The teacher alone fills trays and handles soil and sand; no tasting, no sniffing, wash hands after soil. Cardboard edges and small pieces are checked on day 47.
 
 ## Supplies
 
-Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, hand wipes. A room with nothing uses the dated matched records and a lamp shadow over the toy animal, and says so aloud.
+Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, hand wipes. A room with nothing uses the morning reserve cards (published bus-stop records) and a lamp shadow over the toy animal, and says so aloud.
