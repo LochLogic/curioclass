@@ -1,6 +1,52 @@
 {% extends "base.html" %}
-{% block title %}Not found · Curio Class{% endblock %}
+{% block title %}Page not found · Curio Class{% endblock %}
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 {% block main %}
-<div class="wrap"><div class="page-head"><h1>That drawer is empty.</h1><p>We couldn't find that page. Try <a href="/search/">searching</a>, or <a href="/">head back to the cabinet</a>.</p></div></div>
+<div class="wrap">
+  <section class="not-found" aria-labelledby="nf-heading">
+    <div class="not-found-hero">
+      <svg class="not-found-art" viewBox="0 0 120 120" width="96" height="96" aria-hidden="true">
+        <rect x="12" y="18" width="96" height="84" rx="14" fill="#2a2f3a"/>
+        <rect x="20" y="26" width="80" height="30" rx="8" fill="#353b48"/>
+        <rect x="20" y="62" width="80" height="32" rx="8" fill="#fbf8f1" stroke="#e4dccb" stroke-width="2"/>
+        <rect x="50" y="38" width="20" height="5" rx="2.5" fill="#e4dccb"/>
+        <rect x="50" y="75" width="20" height="5" rx="2.5" fill="#e4572e"/>
+        <circle cx="88" cy="34" r="14" fill="#1d5c63"/>
+        <circle cx="88" cy="34" r="7" fill="none" stroke="#fbf8f1" stroke-width="2.5"/>
+        <line x1="93" y1="39" x2="99" y2="45" stroke="#fbf8f1" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p class="eyebrow">404 · Page not found</p>
+      <h1 id="nf-heading">That drawer is empty.</h1>
+      <p class="not-found-lede">We could not find that page. The link may be old, or the page may have moved. Try searching below, or pick a place to go.</p>
+      <form class="search not-found-search" role="search" action="/search/" method="get">
+        <label class="sr-only" for="not-found-q">Search Curio Class</label>
+        <input id="not-found-q" name="q" type="search" placeholder="Try fractions, volcano, chess or Grade 3">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <nav class="not-found-links" aria-label="Main sections">
+      <a class="nf-card nf-home" href="/">
+        <span class="nf-title">Home</span>
+        <span class="nf-desc">Start at the front page and pick a grade or subject.</span>
+      </a>
+      <a class="nf-card nf-tools" href="/tools/">
+        <span class="nf-title">Tools</span>
+        <span class="nf-desc">Explore hands-on activities ready to play right now.</span>
+      </a>
+      {% if recess_live %}
+      <a class="nf-card nf-recess" href="/recess/">
+        <span class="nf-title">Recess</span>
+        <span class="nf-desc">Play original puzzle, strategy and thinking games.</span>
+      </a>
+      {% endif %}
+      {% if library_live %}
+      <a class="nf-card nf-library" href="/library/">
+        <span class="nf-title">Reading Room</span>
+        <span class="nf-desc">Read illustrated stories, myths and speeches.</span>
+      </a>
+      {% endif %}
+    </nav>
+  </section>
+</div>
 {% endblock %}
