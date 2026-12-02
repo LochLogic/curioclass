@@ -75,6 +75,22 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
 - **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
 
+## Deferred is not locked
+
+- **Deferred** means not a focus now. Deferred files (the tool catalog, the Word Wall, the worksheets and topic pages
+  under data/closet/) are editable when a plan or Cory needs it; nothing gates them. "Frozen" is retired as a policy
+  word (Cory, 2026-12-02: "hold off" meant not now, never locked).
+- **Locks that stay, each for a technical reason:**
+  - The kit (briefs, templates, gates) does not change while a stage's or grade's jobs run (COURSE-RUN.md), so every
+    job in a run is judged by the same rules. Change it between stages or grades.
+  - Files a running lane writes are that lane's until it finishes ("Who commits", above).
+  - Do not rerun scripts/build_db.py until its errors are repaired (later.csv L95): it would overwrite the hand-kept
+    data/modules.csv.
+  - Social studies output of unit_skeleton.py is a regression baseline; changing it breaks the comparison.
+  - Recorded voices in voices/ (voicebank.py) are fixed so a tool never needs Gemini again.
+  - A folder a Codex reader is reading (S:\CurioClass during a read run) is not edited until the run ends.
+  - never-touch, state and blind rows in data/homes.csv (private, credential, script-owned or blind files).
+
 ## Rules that bind every job
 
 - Never use em dashes (use a comma, a colon, a period or "to"). Write "Curio Class" in full, never "Curio" alone.
