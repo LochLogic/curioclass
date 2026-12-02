@@ -6,7 +6,7 @@ Seven units retain the frame's order, ownership and lengths: 14, 31, 24, 23, 14,
 
 ## Prerequisites and last use
 
-This ledger uses actual teaching and assessment days in the current Algebra I and Geometry day maps. Count by grade number: a row last taught or assessed in grade g gets retrieval in grade g+1 and readiness in grade g+2 or later. A retrieval opening or passing reference does not reset last use. Geometry days 86 and 106 retrieve function notation, day 86 retrieves inverses, and day 99 retrieves piecewise graphs. Its current day 101 separately assesses the piecewise/absolute-value cases, so that row has grade 10 assessment evidence. Completing the square is taught on days 110 to 111 and assessed on day 125. Geometry's area-model return does not renew all quadratic graph features. The progression has no grade 12 math rows.
+This ledger uses actual teaching and assessment days in the current Algebra I and Geometry day maps. Count by grade number: a row last taught or assessed in grade g gets retrieval in grade g+1 and readiness in grade g+2 or later. A retrieval opening or passing reference does not reset last use. Geometry days 86 and 106 retrieve function notation, day 86 retrieves inverses, and day 99 retrieves piecewise graphs. Its current day 101 separately assesses the piecewise/absolute-value cases, so that row has grade 10 assessment evidence. Completing the square is taught on days 110 to 111 and assessed on day 125. Geometry's area-model return does not renew all quadratic graph features. The three grade 12 math electives have progression rows. For example, pc-inverse-functions builds on Algebra I linear inverses and Algebra II nonlinear examples.
 
 | Earlier row | Last teaching or assessment use | Treatment here |
 |---|---|---|
