@@ -54,7 +54,7 @@ misses are known: unresolved relations (289, all marked new); status (125) and o
 item; 130 open alignment defects; one review claim with no match; and 1,779 days with no grade-close read. Run the full
 gate again before fixing any, because these counts are old. I didn't count every bar in Quality, Tools or Saved for
 later, so **1,278 is the plan-flow count, not every yellow item on the dashboard.** Step 0 counts the rest. Of the 809
-tools, 92 are live. Most of the others haven't been built, and the tool catalog is frozen while curriculum comes first. Those
+tools, 92 are live. Most of the others haven't been built, and the tool catalog is deferred while curriculum comes first. Those
 colors wait for the tool track. A Saved for later row closes when its own trigger is met.
 
 ## 2. Cost and prompts

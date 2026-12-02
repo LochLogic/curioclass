@@ -74,7 +74,7 @@ AGENTS.md first.
 Put helper files only in `_scratch/l87/tmp/{course}-fix-u{unit}/`. If it already has files, add `-2`, then `-3`. Never
 run git, start another agent or work around a blocked command: report it.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/closet/words/, closet/words/, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 
 Your last message, under 200 words: what you fixed, what you left and why, the lead's changes, the ids to solve again,
 both gate results, and what you did not check.
