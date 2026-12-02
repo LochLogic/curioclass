@@ -48,7 +48,22 @@ The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issu
 labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
 on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
 labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first. Writing a layer
-does not turn it green: a read does, filed with `scripts/stamp.py accept`.
+does not turn it green: a read does, by a reader who did not write that layer.
+
+Filing a read:
+
+1. `python -X utf8 scripts/stamp.py line "<line>"` (the line comes from the issue or `scripts/chain.py queue`, for
+   example `prog arts-and-music K,1,2 mu`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
+   `STATUS: FAIL` and ends with `<!-- read-hashes <that nodes JSON> -->`. A small-change read (`delta <node>`) also
+   says `RIPPLE: none` or `RIPPLE: yes` and ends with `<!-- read-kind delta -->`.
+2. `python -X utf8 scripts/stamp.py accept <report> --reader "<who read it>"` copies the report to docs/reviews/
+   (`progressions/` for a progression line, else the course's folder) and appends a row per node to
+   data/plans/stamps.csv. Never write either by hand.
+3. Commit both, the filed report and the stamps.csv change, in one pull request with no other edits. The first chain
+   read also rewrites the stamps.csv header (three new columns); that is expected. stamps.csv is appended by every
+   read, so merge a fresh main before you push and keep every row from both sides.
+4. A spelling or punctuation fix needs no read: `python -X utf8 scripts/chain.py regreen <node>` appends the row
+   itself; commit stamps.csv.
 
 ## How decisions are made
 
