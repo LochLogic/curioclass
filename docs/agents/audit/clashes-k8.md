@@ -52,7 +52,7 @@ and shape-family-tree (skill only, grades 3 and 5, a spiral), pattern-painter an
 fact-check-desk and five 6-8 assemblies (setting only).
 
 Module check: every reshape keeps its module's codes taught in full. Bead Slider covers 1.NBT.4 to 1.NBT.6 (the idea
-card's 34 + 25 was a grade 2 sum and is dropped); Pattern Block Windows keeps K.G.5 (sticks and clay balls) and K.G.6;
+card's 34 + 25 was a grade 2 sum and is dropped); Pattern Block Windows keeps K.G.5 (large blunt paper strips and large folded paper joins prepared by the teacher) and K.G.6;
 Shape Sieve keeps 5.G.3 and 5.G.4 with triangles; Transformation Dock keeps the 8.G.A angle-sum step from the idea
 card; Bike Lane Briefing keeps RI.8.9 and RI.8.8; net-folder keeps 6.G.2 to 6.G.4 (the rest of 6.G.1 still moves to the
 grade 6 sign shop).
