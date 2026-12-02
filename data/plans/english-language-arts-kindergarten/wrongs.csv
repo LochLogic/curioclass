@@ -522,7 +522,7 @@ s04-T143cv2,asks no question,,,X,no detail question
 s04-T143dv2,says at our school,,,Y,a detail the page contradicts
 s04-T143ev2,says it is in the middle of the sea,,,Y,a detail the page contradicts
 s04-T143fv2,does not ask,,,W,no request for clarification
-s04-R148,leaves the questioned detail unchanged,,,M,no revision after the question
+s04-R148,leaves a relevant peer question unanswered and cannot show the answer already in the draft,,,M,no response to the peer's question
 s04-C3a,says Both wear a shirt,,,A,"compares clothing, not what each does"
 s04-C3b,says Lina has braids and Ben does not,,,A,"compares looks, not what each does"
 s04-T150a,names no character,,,Z,no character

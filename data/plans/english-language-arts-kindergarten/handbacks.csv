@@ -13,18 +13,18 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s01-X13,reopen,4,W,demonstrate two contrasting motions and have the child say which is which
 14,15,s01-X14v2,reopen,4,K,"one repair, the more common of K and W: topic above, details below"
 15,16,s01-X15,reopen,4,L,a puppet says a toy sentence beside a preference sentence; each child adds a preference
-20,21,s01-X20v2,reopen,5,B,put the catch picture and the dinosaur picture beside the reread sentence and point to the action it names
+20,21,s01-X20v2,reopen,5,B,"Reread Mira Makes a Road, page 8. Set the lion-on-the-road picture beside the zoo game. Ask what Mira does when Kiko comes."
 20,21,cycle 2 check,response,10,O,"hear the sound, choose the letter, then write it; the first ten minutes of day 21 foundations"
-21,22,s01-X21v2,reopen,5,B,set the falling truck and the parked truck beside the sentence
-22,23,s01-X22v2,reopen,5,A,reread the card and point to the words I like
+21,22,s01-X21v2,reopen,5,B,"Reread the last sentence of Mira Makes a Road, page 3. Compare Mira thinking beside the road with the road alone."
+22,23,s01-X22v2,reopen,5,A,"Reread Mira Makes a Road, page 9. Point to “She hummed her tune” as Mira adds a block."
 22,23,n and c practice,response,10,N,"say the name, then the sound with the letter card"
-23,24,s01-X23v2,reopen,5,A,reread the last line of the card and point to what Ana says
+23,24,s01-X23v2,reopen,5,A,"Reread The Magic Bow, page 8. Point to the child stacking blocks and the friend helping, then to “asked each other for help.”"
 24,25,s01-X24,reopen,5,E,the teacher models one question that gets the missing help; children echo it
 25,26,s01-X25cv2,reopen,5,I,"one repair, the most common of I, J and AC: match word and picture labels to real credit lines, or close the booklet and find the outside back"
 26,27,s01-X26,reopen,5,E,model one question that asks what a word means; children echo it
 26,27,cycle 3 check,response,10,N,"say the name, then the sound with the letter card; the first ten minutes of day 27 foundations"
-27,28,s01-X27,reopen,5,K,lay the labels beside their facts; put two different details under the topic picture
-29,30,s01-I3,reopen,5,D,"one repair, the most common of C, D and E: model a follow-up question"
+27,30,s01-X27,reopen,0,K,"Alternative within the five minutes budgeted on the day 29 to 30 interview row. If E27 is the most frequent miss, put the label beside the facts and two details under the topic."
+29,30,s01-I3,reopen,5,D,"One five-minute repair in total. Choose the most frequent E27 or interview miss: model a topic and its details, a pause, a follow-up or a question as appropriate."
 30,31,s01-P1,reopen,5,M,add one fact the picture shows to the named topic
 31,32,s01-X31v2,reopen,5,R,"one repair, the more common of R and B: say the whole word and tap its beats, or lay the picture beside the sentence"
 32,33,s01-X32,reopen,5,W,demonstrate two contrasting motions; each child says which is which

@@ -25,6 +25,17 @@ Cell colors, in workflow order (plan_flow.py states; since 2026-12-01, later.csv
 passed (`c`, orange), read passed on this exact text (`d`, green), on file from before the plan (`e`, blue). Counters
 keep `a` as all work under way and `w`, `f`, `c` as its parts; `stateSegs()` splits them for the bars.
 
+## The work board at curioclass.org/ops
+
+Since 2026-12-02 the site workflow also publishes the Dashboard at curioclass.org/ops after every deploy:
+`scripts/ops_board.py dist` runs `stamp.py sweep` (failed runner reports not filed yet show red), the four stats
+scripts, and writes desk.html with a snap.json that says `ops: true`, so the Questions tab is hidden and no question
+card leaves the Desk. noindex by meta tag and X-Robots-Tag, linked from nowhere. Open fix PRs come from the GitHub API
+(`CURIO_OPEN_PRS`). After a failed read, a node shows t (triaged, a triage under docs/reviews/**/triage/ names its
+report), p (an open PR names it in `<!-- nodes: ... -->` or its branch is lead/fix-<read name>) or r (its text changed
+since the failed read, so a fix landed: waiting for a re-read). The pace strip adds reads filed, reads failed, triages
+and fix PRs merged per day.
+
 ## Refreshing and publishing
 
 1. Stats: `python -X utf8 scripts/plan_flow.py <out>.json` (writes `<out>.json.parts/plan-c0..c5.json`) and

@@ -134,11 +134,11 @@ Hand back: day 60, Return.
 
 ## s04-P59-plan (day 59)
 
-Answer: Change only the water amount. Keep slope, sand, moisture and pouring position the same. Measure how far the sediment front travels from its start mark, in centimeters.
+Answer: Change only the water volume. Match slope, initial bank shape, sand, moisture, pour position and observation time. Measure retreat from the bank's starting line in centimeters.
 
-Look-fors: Changes only the water amount. | Keeps slope, sand, moisture and pouring position matched. | Measures the sediment front from its start mark in centimeters.
+Look-fors: Changes only the water amount. | Keeps slope, sand, moisture and pouring position matched. | Measures local bank retreat at a fixed cross section over equal times.
 
-Meets: I will use one cup, then two cups. The slopes, sand, dampness and pouring spot stay the same. I will measure the sand front from the start mark in centimeters. | Does not meet: Change slope and water to prove water caused it. (error C).
+Meets: I will use one cup, then two cups. The slopes, sand, dampness and pouring spot stay the same. I will measure how far the bank edge moves back at the same marked place in the same time. | Does not meet: Change slope and water to prove water caused it. (error C).
 
 Hand back: day 60, Return.
 

@@ -12,14 +12,14 @@ Name: ____ Date: ____ Group: ____
 
 Record your own observations. Do not copy a predicted result.
 
-| Condition | Start, cm | End, cm | Travel, cm | Observed grain movement |
+| Condition | Bank start, cm | Bank end, cm | Retreat in equal time, cm | Observed grain movement |
 |---|---|---|---|---|
 | Gentle slope | | | | |
 | Steep slope | | | | |
 
-Whole centimeters only. Travel is end minus start. If travel is less than one ruler step, write: less than 1 cm, unresolved.
+Whole centimeters only. On the uphill scale, bank retreat is end minus start. If retreat is less than one ruler step, write: less than 1 cm, unresolved.
 
-| Other group repeat | Gentle travel, cm | Steep travel, cm |
+| Other group repeat | Gentle bank retreat, cm | Steep bank retreat, cm |
 |---|---|---|
 | | | |
 | | | |
