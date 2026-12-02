@@ -22,11 +22,11 @@ Change: ____ Keep matched, with equal slopes: ____
 
 Date: ____ Observer: ____ Trial: ____
 
-| Water amount | Start, cm | End, cm | Travel, cm |
+| Water amount | Bank start, cm | Bank end, cm | Retreat in equal time, cm |
 |---|---|---|---|
 | Smaller | | | |
 | Larger | | | |
 
 Reading unresolved: ____ Reason: ____
 
-Whole centimeters only. Travel is end minus start.
+Use whole centimeters. On the fixed uphill scale, bank retreat is the end mark minus the start mark.
