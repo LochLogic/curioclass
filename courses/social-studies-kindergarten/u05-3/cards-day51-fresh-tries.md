@@ -11,7 +11,7 @@ A changed picture or question for each missed part, with the same content. Print
 
 ## Holiday (A, H, G)
 
-A pretend town hall notice board with two notices: a folded flag labeled Memorial Day and a poster of children's handprints around the word Thank you, labeled Veterans Day. Mark: put a token on the notice that remembers people who died while serving. Spoken: a puppet says we remember Juneteenth because the people were the best; with the Juneteenth card ("the day in 1865 when enslaved people in Texas learned they were free"), "What could we say, using the card?"
+A pretend town hall notice board with two notices: a folded flag labeled Memorial Day and a poster of children's handprints around the word Thank you, labeled Veterans Day. Mark: put a token on the notice that remembers people who died while serving. Spoken: a puppet says we remember Juneteenth because the people were the best; with the Juneteenth card ("Juneteenth remembers June 19, 1865, when Union soldiers in Galveston announced that enslaved people in Texas were free."), "What could we say, using the card?"
 
 ## Book evidence (B, I) and symbols (C, D, E, J, K, L, N)
 
