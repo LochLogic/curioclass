@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep separate from student copies.
 
+For X33, give the separate reading-033.md leaf with the half slip for the first time at Exit.
+
 ## s01-X33
 
 Source: g4-u1-01, October 5 commentary after opening verse, through left the poem open.

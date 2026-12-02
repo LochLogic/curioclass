@@ -41,9 +41,9 @@ What number does this card name?
 
 ## s06-AN-more
 
-What is ten more than 96?
+What is ten more than 96? After the answer, ask how the child knows. Record the reason here.
 
-**Answer.** 106. Record the spoken result. No ten-strip is in view.
+**Answer.** 106. Adding one ten to nine tens gives ten tens, and the six ones stay. After the answer, ask how the child knows. Record the reason once. Keep the ten-strip out of view.
 
 - 97 because ten adds one single. Error K. Adds a ten as one one.
 

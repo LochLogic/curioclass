@@ -1,0 +1,155 @@
+STATUS: DONE
+Counts: applied 33, skipped 78, ripple edits 0, ripple left 25.
+
+Applied:
+- t8-triage-v11-prog-science-6.md, finding 1, data/progressions/science.csv:81, s6-state-change (notes). Added the site check, printed fallback and teacher-only dry ice controls.
+- t8-triage-v11-prog-science-6.md, finding 1, docs/courses/science-grade-6/frame.md:145, Added the site check, printed fallback and teacher-only dry ice controls.
+- t8-triage-v11-prog-science-6.md, finding 1, docs/courses/science-grade-6/scope-and-sequence.md:87, Added the site check, printed fallback and teacher-only dry ice controls.
+- t8-triage-v11-prog-science-6.md, finding 2, data/progressions/science.csv:79, s6-particle-temperature (notes). Set the 40 °C ceiling and specified goggles and spill cleanup.
+- t8-triage-v11-prog-science-6.md, finding 2, docs/courses/science-grade-6/scope-and-sequence.md:71, Set the 40 °C ceiling and specified goggles and spill cleanup.
+- t8-triage-v11-prog-science-6.md, finding 3, data/progressions/science.csv:78, s6-light-paths (notes). Specified battery flashlights and beam placement.
+- t8-triage-v11-prog-science-6.md, finding 4, data/progressions/science.csv:83, s6-air-masses-weather (notes). Added the weather check, supervision and indoor observation options.
+- t8-triage-v11-prog-science-6.md, finding 6, data/progressions/science.csv:83, s6-air-masses-weather (notes). Specified student selection and collection of weather observations.
+- t8-triage-v11-prog-science-6.md, finding 7, data/progressions/science.csv:91, s6-cells-body-systems (notes). Added specimen history, life processes and repeated sampling.
+- t8-triage-v11-prog-science-6.md, finding 7, docs/courses/science-grade-6/frame.md:148, Added specimen history, life processes and repeated sampling.
+- t8-triage-v11-prog-science-6.md, finding 8, data/progressions/science.csv:78, s6-light-paths (notes). Distinguished oblique and perpendicular entry.
+- t8-triage-v11-prog-science-6.md, finding 8, data/progressions/science.csv:78, s6-light-paths (notes). Distinguished oblique and perpendicular entry.
+- t8-triage-v11-prog-science-6.md, finding 8, docs/courses/science-grade-6/frame.md:143, Distinguished oblique and perpendicular entry.
+- t8-triage-v11-prog-science-6.md, finding 9, data/progressions/science.csv:83, s6-air-masses-weather (notes). Qualified the conditions for cloud or storm formation.
+- t8-triage-v11-prog-science-6.md, finding 9, data/progressions/science.csv:172, chem-earth-energy-climate (notes). Qualified the conditions for cloud or storm formation.
+- t8-triage-v11-prog-science-6.md, finding 9, data/progressions/science.csv:209, ess-atmosphere-moisture (notes). Qualified the conditions for cloud or storm formation.
+- t8-triage-v11-prog-science-6.md, finding 9, docs/courses/chemistry/frame.md:61, Qualified the conditions for cloud or storm formation.
+- t8-triage-v11-prog-science-6.md, finding 9, docs/courses/science-grade-6/frame.md:145, Qualified the conditions for cloud or storm formation.
+- t8-triage-v11-prog-science-6.md, finding 12, data/progressions/science.csv:161, chem-bulk-properties-forces (notes). Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, data/progressions/science.csv:161, chem-bulk-properties-forces (notes). Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, docs/courses/chemistry/frame.md:53, Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, docs/courses/chemistry/s02.md:36, Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, docs/courses/chemistry/s02.md:21, Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, data/plans/chemistry/days.csv:19, day 18 (goal). Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 12, docs/courses/chemistry/s02.md:175, Distinguished the grade 6 particle model from the Chemistry introduction to attraction.
+- t8-triage-v11-prog-science-6.md, finding 13, data/progressions/science.csv:83, s6-air-masses-weather (notes). Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/frame.md:88, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/frame.md:145, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/scope-and-sequence.md:24, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/scope-and-sequence.md:83, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, data/plans/science-grade-6/days.csv:52, day 51 (note). Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/s02.md:243, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+- t8-triage-v11-prog-science-6.md, finding 13, docs/courses/science-grade-6/s03.md:37, Clarified the grade 3 weather records and grade 4 erosion graphing handoff.
+
+Skipped:
+- t8-triage-v11-prog-science-6.md, finding 5, edit 1, data/progressions/science.csv:79 (s6-particle-temperature, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 2, data/progressions/science.csv:79 (s6-particle-temperature, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 3, data/progressions/science.csv:117 (s8-energy-transfer-argument, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 4, data/progressions/science.csv:116 (s8-kinetic-energy-graphs, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 5, docs/courses/science-grade-6/frame.md:104, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 6, docs/courses/science-grade-6/frame.md:144, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 7, docs/courses/science-grade-6/scope-and-sequence.md:63, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 8, docs/courses/science-grade-6/scope-and-sequence.md:71, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 9, docs/courses/science-grade-6/scope-and-sequence.md:145, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 10, docs/courses/science-grade-6/scope-and-sequence.md:145, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 11, data/plans/science-grade-6/days.csv:44 (day 43, goal), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 12, docs/courses/science-grade-6/s02.md:235, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 13, docs/courses/science-grade-6/s02.md:77, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 14, docs/courses/science-grade-6/s02.md:91, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 15, docs/courses/science-grade-6/s02.md:98, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 16, docs/courses/science-grade-6/s02.md:28, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 17, docs/courses/science-grade-6/scope-and-sequence.md:67, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 5, edit 18, docs/courses/science-grade-6/scope-and-sequence.md:67, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 1, data/progressions/science.csv:87 (s6-plate-evidence, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 2, docs/courses/science-grade-6/frame.md:91, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 3, docs/courses/science-grade-6/frame.md:146, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 4, docs/courses/science-grade-6/scope-and-sequence.md:29, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 5, docs/courses/science-grade-6/scope-and-sequence.md:99, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 6, docs/courses/science-grade-6/scope-and-sequence.md:99, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 7, docs/courses/science-grade-6/scope-and-sequence.md:216, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 8, docs/courses/science-grade-6/s04.md:31, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 9, data/plans/science-grade-6/days.csv:92 (day 91, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 10, docs/courses/science-grade-6/s04.md:36, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 11, data/plans/science-grade-6/days.csv:92 (day 91, goal), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 12, docs/courses/science-grade-6/s04.md:40, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 13, docs/courses/science-grade-6/s04.md:41, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 14, docs/courses/science-grade-6/s04.md:43, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 15, docs/courses/science-grade-6/s04.md:52, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 16, docs/courses/science-grade-6/s04.md:52, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 17, docs/courses/science-grade-6/s04.md:183, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 18, data/plans/science-grade-6/days.csv:95 (day 94, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 19, data/plans/science-grade-6/days.csv:94 (day 93, goal), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 20, docs/courses/science-grade-6/s04.md:182, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 21, data/plans/science-grade-6/days.csv:94 (day 93, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 22, docs/courses/science-grade-6/s04.md:182, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 23, data/plans/science-grade-6/days.csv:94 (day 93, skills), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 24, data/plans/science-grade-6/source-map.csv:50 (OSE 6.4 L1 / days 92 94, why), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 25, data/plans/science-grade-6/source-map.csv:92 (ours / days 93, title), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 10, edit 26, data/plans/science-grade-6/source-map.csv:92 (ours / days 93, goals), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 1, data/progressions/science.csv:90 (s6-digital-signals, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 2, docs/courses/science-grade-6/frame.md:93, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 3, docs/courses/science-grade-6/frame.md:147, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 4, docs/courses/science-grade-6/scope-and-sequence.md:32, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 5, docs/courses/science-grade-6/scope-and-sequence.md:99, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 6, docs/courses/science-grade-6/scope-and-sequence.md:113, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 7, docs/courses/science-grade-6/scope-and-sequence.md:119, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 8, docs/courses/science-grade-6/scope-and-sequence.md:216, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 9, data/plans/science-grade-6/days.csv:116 (day 115, goal), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 10, docs/courses/science-grade-6/s04.md:57, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 11, docs/courses/science-grade-6/s04.md:204, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 12, data/plans/science-grade-6/days.csv:116 (day 115, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 13, docs/courses/science-grade-6/s04.md:204, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 14, docs/courses/science-grade-6/s05.md:38, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 15, docs/courses/science-grade-6/s04.md:91, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 16, docs/courses/science-grade-6/s05.md:33, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 17, docs/courses/science-grade-6/s05.md:42, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 18, docs/courses/science-grade-6/s05.md:44, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 19, docs/courses/science-grade-6/s05.md:54, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 20, docs/courses/science-grade-6/s05.md:178, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 21, data/plans/science-grade-6/days.csv:129 (day 128, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 22, data/plans/science-grade-6/days.csv:118 (day 117, goal), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 23, docs/courses/science-grade-6/s05.md:167, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 24, data/plans/science-grade-6/days.csv:118 (day 117, note), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 25, docs/courses/science-grade-6/s05.md:167, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 26, data/plans/science-grade-6/days.csv:118 (day 117, skills), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 27, data/plans/science-grade-6/source-map.csv:63 (OSE 6.4 L14 / days 114 115, why), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 28, data/plans/science-grade-6/source-map.csv:64 (OSE 6.5 L1 / days 116, why), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 29, data/plans/science-grade-6/source-map.csv:93 (ours / days 111 113 115, goals), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 30, data/plans/science-grade-6/source-map.csv:94 (ours / days 117, title), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 11, edit 31, data/plans/science-grade-6/source-map.csv:94 (ours / days 117, goals), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 14, edit 1, data/progressions/science.csv:91 (s6-cells-body-systems, notes), owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 14, edit 2, docs/courses/science-grade-6/frame.md:251, owner finding with no separate owner decision in the job instructions.
+- t8-triage-v11-prog-science-6.md, finding 14, edit 3, docs/courses/science-grade-6/frame.md:252, owner finding with no separate owner decision in the job instructions.
+
+Ripple edits:
+None.
+
+Ripple left:
+- data/progressions/parts/sci-68.csv:5 (finding 1), forbidden path because the folder name parts contains arts.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5048 (finding 1), forbidden path under docs/reviews/.
+- docs/reviews/frame-science-grade-6-2026-11-14.md:107 (finding 1), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-68.csv:3 (finding 2), forbidden path because the folder name parts contains arts.
+- docs/reviews/claude-lens-sequence-science-grade-6-s02-2026-11-17.md:2 (finding 2), forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4700 (finding 2), forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sequence-science-grade-6-s03-2026-11-17.md:6 (finding 2), forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sources-science-grade-6-s03-2026-11-17.md:6 (finding 2), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-68.csv:2 (finding 3), forbidden path because the folder name parts contains arts.
+- docs/reviews/frame-science-grade-6-2026-11-14.md:107 (finding 3), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-68.csv:7 (finding 4), forbidden path because the folder name parts contains arts.
+- data/progressions/parts/sci-68.csv:7 (finding 6), forbidden path because the folder name parts contains arts.
+- data/progressions/parts/sci-68.csv:15 (finding 7), forbidden path because the folder name parts contains arts.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5051 (finding 7), forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4725 (finding 7), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-68.csv:2 (finding 8), forbidden path because the folder name parts contains arts.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5046 (finding 8), forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4720 (finding 8), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-68.csv:7 (finding 9), forbidden path because the folder name parts contains arts.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5048 (finding 9), forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4722 (finding 9), forbidden path under docs/reviews/.
+- data/progressions/parts/sci-hs.csv:27 (finding 12), forbidden path because the folder name parts contains arts.
+- docs/reviews/sequence-science-grade-6-fixes-2026-11-15.md:76 (finding 13), forbidden path under docs/reviews/.
+- docs/reviews/frame-computer-science-grade-6-codex-2026-11-25.md.log:5048 (finding 13), forbidden path under docs/reviews/.
+- docs/reviews/sequence-science-grade-6-2026-11-14.md:45 (finding 13), forbidden path under docs/reviews/.
+
+
+## Runner
+- Branch: lead/fix-prog-science-6
+- Changed files kept: 9
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/294
+- Auto-merge: on

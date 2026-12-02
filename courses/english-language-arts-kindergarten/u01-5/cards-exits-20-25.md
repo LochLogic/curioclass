@@ -37,7 +37,7 @@ Each card or strip is marked by every child and goes with a spoken question hear
 
 **Read:** page 8 of The Magic Bow, aloud again.
 
-**Picture:** three pictures in a row, each in a ring: a child stacking blocks while a friend points to help; the people with their heads down; the empty stool.
+**Picture:** three pictures in a row, each in a ring: the page 8 illustration of a child stacking blocks while a friend points to help, with the bow absent; the people with their heads down; the empty stool.
 
 **Mark:** circle the picture that shows the people after the story turns. **Spoken, to the day's six:** "What do the people do now that the bow is gone?"
 
@@ -65,7 +65,7 @@ Each card or strip is marked by every child and goes with a spoken question hear
 
 ## Key (teacher)
 
-- Day 20: Mira and Kiko with the lion on the road. Spoken: "his mouth fell open" or "wow". Not yet: the zoo picture (B); "Kiko is sad" with no word from the page (A).
+- Day 20: Mira and Kiko with the lion. Accept a question about what Mira does, says or feels on page 8. “Why does Mira let Kiko play?” The zoo game is B and “Mira is nice” without a question is E.
 - Day 21: Mira with her tongue poking out. Spoken: "her tongue poked out" or "thinking hard". Not yet: the road with no one there (B); "Mira is crying" (A).
 - Day 22: Mira laying a new block. Spoken: "she hummed her tune" or "began a new bit at the end". Not yet: the zoo group (B); "Mira does not like her friends" (A).
 - Day 23: the child stacking blocks with a friend. Spoken: they keep trying, or they ask each other for help. Not yet: the people with heads down (B); "they get the bow back" (A).

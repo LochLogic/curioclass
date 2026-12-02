@@ -1,0 +1,194 @@
+STATUS: DONE
+Counts: applied 147, skipped 0, ripple edits 0, ripple left 27.
+
+Applied:
+- t11 #1, data/progressions/science.csv:207 (skill_id=ess-streams-floods, notes), Bank-only discharge measurement and gauge fallback.
+- t11 #1, docs/courses/earth-and-space-science/frame.md:13, Bank-only field rule.
+- t11 #1, docs/courses/earth-and-space-science/frame.md:136, Adult supervision, stop conditions and gauge fallback.
+- t11 #1, docs/courses/earth-and-space-science/scope-and-sequence.md:148, Day 59 bank measurement and fallback.
+- t11 #1, data/plans/earth-and-space-science/days.csv:60 (day=59, goal), Measure from the bank.
+- t11 #1, data/plans/earth-and-space-science/days.csv:60 (day=59, safety), Bank-only safety and gauge fallback.
+- t11 #2, data/progressions/science.csv:224 (skill_id=env-water-quality, notes), Screen the site and distinguish water and animal sampling.
+- t11 #2, docs/courses/environmental-science/frame.md:121, Pole collection and animal sampling conditions.
+- t11 #2, data/plans/environmental-science/days.csv:43 (day=42, goal), Use the pole for water and a safe animal sample.
+- t11 #2, data/plans/environmental-science/days.csv:43 (day=42, supplies), Add the pole sampler.
+- t11 #2, docs/courses/environmental-science/frame.md:13, Distinguish water and animal equipment.
+- t11 #2, docs/courses/environmental-science/frame.md:137, Specify each sampling tool and its use.
+- t11 #2, data/plans/environmental-science/days.csv:43 (day=42, safety), Set collection and fallback conditions.
+- t11 #3, docs/courses/earth-and-space-science/frame.md:13, Specify the teacher-checked bottle and warm tap water.
+- t11 #3, docs/courses/earth-and-space-science/frame.md:22, Identify the warm-water setup.
+- t11 #3, docs/courses/earth-and-space-science/frame.md:22, Check the bottle before handing it to students.
+- t11 #3, docs/courses/earth-and-space-science/frame.md:137, Use warm tap water and the recorded fallback.
+- t11 #3, docs/courses/earth-and-space-science/scope-and-sequence.md:148, Identify the teacher-checked setup.
+- t11 #3, data/plans/earth-and-space-science/days.csv:76 (day=75, note), Demonstrate with the same warm tap water.
+- t11 #3, data/plans/earth-and-space-science/days.csv:76 (day=75, safety), Check the filled bottle before squeezing.
+- t11 #3, data/plans/earth-and-space-science/days.csv:76 (day=75, supplies), Specify an intact bottle and warm tap water.
+- t11 #4, data/progressions/science.csv:221 (skill_id=env-soil-properties, notes), Add soil-test and infiltration-ring safety.
+- t11 #4, data/progressions/science.csv:222 (skill_id=env-soil-conservation, notes), Use the simulation or supplied erosion records.
+- t11 #5, data/progressions/science.csv:201 (skill_id=ess-rocks-minerals, notes), Protect eyes and keep the edge-taped scratch plate flat.
+- t11 #6, data/progressions/science.csv:234 (skill_id=env-urban-heat, notes), Disable a fitted aiming laser.
+- t11 #6, docs/courses/environmental-science/frame.md:126, Aim only at the target and stop at thunder.
+- t11 #6, data/plans/environmental-science/days.csv:121 (day=120, safety), Disable a fitted laser on day 120.
+- t11 #6, data/plans/environmental-science/days.csv:122 (day=121, safety), Disable a fitted laser on day 121.
+- t11 #7, docs/courses/environmental-science/frame.md:139, Require a dated Nation release for a mine count.
+- t11 #7, docs/courses/environmental-science/scope-and-sequence.md:179, Condition the count on the Nation release.
+- t11 #7, data/plans/environmental-science/days.csv:73 (day=72, note), Credit the Navajo Nation release.
+- t11 #7, docs/courses/environmental-science/frame.md:123, Qualify the historical mine count.
+- t11 #7, docs/courses/environmental-science/scope-and-sequence.md:100, Require a credited release for the count.
+- t11 #7, docs/courses/environmental-science/frame.md:139, Source Nation-specific claims to the Nation.
+- t11 #8, data/progressions/science.csv:228 (skill_id=env-exposure-risk, notes), Match concentration and dose comparisons to their benchmarks.
+- t11 #8, data/plans/environmental-science/days.csv:76 (day=75, goal), Calculate dose and compare it with compatible evidence.
+- t11 #8, docs/courses/environmental-science/frame.md:123, Distinguish drinking-water limits from dose-response records.
+- t11 #9, data/progressions/science.csv:206 (skill_id=ess-cascadia-hazard, notes), State the stationary Poisson assumptions and formula.
+- t11 #9, docs/courses/earth-and-space-science/frame.md:135, Make the chance conditional on the model.
+- t11 #9, data/standards/curio-science-electives.txt:14, Require a stated probability model.
+- t11 #9, docs/courses/earth-and-space-science/scope-and-sequence.md:62, Use the supplied formula for the 50-year estimate.
+- t11 #9, docs/courses/earth-and-space-science/scope-and-sequence.md:137, Assess the chance under the supplied model.
+- t11 #9, data/plans/earth-and-space-science/days.csv:44 (day=43, goal), Calculate the conditional 50-year estimate.
+- t11 #9, data/plans/earth-and-space-science/days.csv:47 (day=46, goal), Supply dated intervals, formula and assumptions.
+- t11 #9, data/plans/earth-and-space-science/days.csv:105 (day=104, goal), Estimate the chance and explain its limits.
+- t11 #9, data/plans/earth-and-space-science/days.csv:105 (day=104, note), Score the conditional estimate.
+- t11 #9, data/plans/earth-and-space-science/days.csv:50 (day=49, note), Include the model limits in the advice.
+- t11 #9, docs/courses/earth-and-space-science/frame.md:168, Supply the formula with dated recurrence intervals.
+- t11 #9, data/progressions/science.csv:206 (skill_id=ess-cascadia-hazard, notes), Use the model-based chance in the hazard map.
+- t11 #10, data/progressions/science.csv:204 (skill_id=ess-earthquake-location, notes), Distinguish corrected amplitude, radiated energy and local shaking.
+- t11 #10, data/progressions/science.csv:204 (skill_id=ess-earthquake-location, cross_subject), Name the corrected amplitude ratio.
+- t11 #10, data/standards/curio-science-electives.txt:12, Specify local-magnitude scaling.
+- t11 #10, docs/courses/earth-and-space-science/frame.md:135, Separate magnitude from shaking at a site.
+- t11 #10, docs/courses/earth-and-space-science/frame.md:214, Specify corrected amplitude in the cross-subject link.
+- t11 #10, data/plans/earth-and-space-science/days.csv:39 (day=38, goal), Compare earthquakes using corrected amplitude and energy.
+- t11 #11, data/progressions/science.csv:205 (skill_id=ess-plate-motion-gps, notes), Compare an interior and a coastal station in one frame.
+- t11 #11, docs/courses/earth-and-space-science/frame.md:135, Separate plate motion from coastal deformation.
+- t11 #11, docs/courses/earth-and-space-science/scope-and-sequence.md:62, Assign the two stations to days 39 and 40.
+- t11 #11, data/plans/earth-and-space-science/days.csv:40 (day=39, goal), Fit east and north displacements at the interior station.
+- t11 #11, data/plans/earth-and-space-science/days.csv:41 (day=40, goal), Compare the coastal station with the interior station.
+- t11 #11, docs/courses/earth-and-space-science/frame.md:151, Supply an interior record and coastal velocity.
+- t11 #11, docs/courses/earth-and-space-science/scope-and-sequence.md:64, Specify both station inputs for assessment.
+- t11 #11, data/plans/earth-and-space-science/days.csv:51 (day=50, goal), Fit the interior record and interpret coastal velocity.
+- t11 #11, data/plans/earth-and-space-science/days.csv:105 (day=104, goal), Use coastal velocity to explain the locked boundary.
+- t11 #12, data/progressions/science.csv:218 (skill_id=ess-stars-exoplanets, notes), Specify radius, period and orbital semimajor axis.
+- t11 #12, data/progressions/science.csv:218 (skill_id=ess-stars-exoplanets, notes), Supply the transit model, stellar inputs and formulas.
+- t11 #12, docs/courses/earth-and-space-science/frame.md:141, Use stellar radius and mass in the transit calculation.
+- t11 #12, docs/courses/earth-and-space-science/frame.md:157, Specify assessment inputs and orbital quantities.
+- t11 #12, docs/courses/earth-and-space-science/scope-and-sequence.md:124, Connect the stellar inputs with radius, period and orbit.
+- t11 #12, docs/courses/earth-and-space-science/scope-and-sequence.md:126, Supply the host properties and repeated dips.
+- t11 #12, data/plans/earth-and-space-science/days.csv:148 (day=147, goal), Find radius from fractional depth and stellar radius.
+- t11 #12, data/plans/earth-and-space-science/days.csv:150 (day=149, note), Supply stellar inputs and identify dips by planet.
+- t11 #12, data/plans/earth-and-space-science/days.csv:151 (day=150, goal), Practice all three quantities on a new light curve.
+- t11 #12, data/plans/earth-and-space-science/days.csv:155 (day=154, supplies), Add a transit card with the stellar inputs.
+- t11 #12, data/plans/earth-and-space-science/days.csv:155 (day=154, note), Score radius, period and orbital semimajor axis.
+- t11 #12, docs/courses/earth-and-space-science/frame.md:141, Include stellar radius and repeated dips in the question.
+- t11 #13, data/progressions/science.csv:212 (skill_id=ess-enso, notes), Explain both phases against the seasonal baseline.
+- t11 #13, docs/courses/earth-and-space-science/frame.md:138, Describe the feedback in each phase.
+- t11 #13, docs/courses/earth-and-space-science/scope-and-sequence.md:94, Sequence both phases, buoy readings and rainfall effects.
+- t11 #13, data/plans/earth-and-space-science/days.csv:95 (day=94, goal), Compare both phases and their feedback.
+- t11 #14, docs/courses/earth-and-space-science/frame.md:137, Separate track and intensity uncertainty.
+- t11 #14, docs/courses/earth-and-space-science/frame.md:153, Assess cyclone energy and both forecast uncertainties.
+- t11 #14, docs/courses/earth-and-space-science/frame.md:168, Identify the track-only uncertainty sample.
+- t11 #14, docs/courses/earth-and-space-science/scope-and-sequence.md:86, Supply both track and intensity information.
+- t11 #14, docs/courses/earth-and-space-science/scope-and-sequence.md:137, Label the energy and track-cone sample.
+- t11 #14, data/plans/earth-and-space-science/days.csv:83 (day=82, goal), Read track and intensity from distinct advisory information.
+- t11 #14, data/plans/earth-and-space-science/days.csv:88 (day=87, goal), Assess both forecasts and their uncertainties.
+- t11 #14, data/plans/earth-and-space-science/days.csv:88 (day=87, note), Score energy, track and intensity.
+- t11 #14, data/plans/earth-and-space-science/days.csv:88 (day=87, supplies), Supply the track cone and intensity information.
+- t11 #14, data/plans/earth-and-space-science/days.csv:106 (day=105, note), Label the shorter assessment sample.
+- t11 #15, data/progressions/science.csv:233 (skill_id=env-air-pollution, notes), Ask what matched ozone and heat observations establish.
+- t11 #15, docs/courses/environmental-science/frame.md:126, Use a question tied to actual monitors and dates.
+- t11 #15, docs/courses/environmental-science/scope-and-sequence.md:136, Limit the comparison to sampled locations.
+- t11 #15, data/plans/environmental-science/days.csv:119 (day=118, note), Ask what monitor records show.
+- t11 #15, data/plans/environmental-science/days.csv:133 (day=132, goal), Test the heat and ozone question before proposing changes.
+- t11 #16, data/plans/environmental-science/days.csv:107 (day=106, goal), Compare repeat road counts and account for survey effort.
+- t11 #16, data/plans/environmental-science/days.csv:107 (day=106, note), Use matched routes and the printed survey range.
+- t11 #16, data/plans/environmental-science/days.csv:107 (day=106, tools), Name the road-survey tool.
+- t11 #16, data/plans/environmental-science/days.csv:107 (day=106, supplies), Supply matched-route survey tables.
+- t11 #16, data/plans/environmental-science/days.csv:107 (day=106, safety), Use the paper-task safety entry.
+- t11 #16, data/plans/environmental-science/days.csv:110 (day=109, goal), Test a rival explanation on unseen road counts.
+- t11 #16, data/plans/environmental-science/days.csv:113 (day=112, tools), Name the road-survey tool.
+- t11 #16, docs/courses/environmental-science/frame.md:13, Remove beans from the equipment list.
+- t11 #16, docs/courses/environmental-science/frame.md:125, Describe safety for records and paper.
+- t11 #16, docs/courses/environmental-science/frame.md:125, Specify the road-survey tool and paper tables.
+- t11 #16, docs/courses/environmental-science/frame.md:141, Compare counts by route and effort before testing removal rates.
+- t11 #16, docs/courses/environmental-science/frame.md:141, Update the unit printing cost.
+- t11 #16, docs/courses/environmental-science/frame.md:145, Update the class total to $835.
+- t11 #16, docs/courses/environmental-science/frame.md:259, Tie the source chapters to matched road surveys.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:124, Use matched road counts on day 106.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:124, Practice a rival explanation on day 109.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:173, Remove day 106 from the bench schedule.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:175, Rename the tool in the equipment list.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:177, Update unit 7 and annual costs.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:177, Remove beans from the purchasing list.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:195, Use matched counts and effort to test a rival.
+- t11 #16, docs/courses/environmental-science/scope-and-sequence.md:226, Update the unit 7 activity table.
+- t11 #16, data/plans/environmental-science/source-map.csv:19 (source=Harris 4.1, why), Link day 106 to road counts, effort and detection.
+- t11 #16, data/plans/environmental-science/source-map.csv:19 (source=Harris 4.1, harms_learning), Describe contextual interpretation of population records.
+- t11 #16, data/plans/environmental-science/source-map.csv:20 (source=Harris 4.2, why), Link day 106 to road counts, effort and detection.
+- t11 #16, data/plans/environmental-science/source-map.csv:20 (source=Harris 4.2, harms_learning), Describe contextual interpretation of population records.
+- t11 #16, data/plans/environmental-science/source-map.csv:21 (source=Harris 4.3, harms_learning), Describe contextual interpretation of population records.
+- t11 #16, data/plans/environmental-science/source-map.csv:22 (source=Harris 4.4, harms_learning), Describe contextual interpretation of population records.
+- t11 #17, data/progressions/science.csv:228 (skill_id=env-exposure-risk, standard), Remove the inherited-variation credit.
+- t11 #17, data/progressions/science.csv:228 (skill_id=env-exposure-risk, notes), Distinguish acquired lung-cell changes from inherited variation.
+- t11 #17, docs/courses/environmental-science/frame.md:123, Retain Biology background and the Chemistry mining connection.
+- t11 #17, data/plans/environmental-science/days.csv:77 (day=76, note), Use Biology background for the radon case.
+- t11 #18, data/progressions/science.csv:210 (skill_id=ess-weather-maps-forecast, standard), Remove the climate energy-flow credit.
+- t11 #18, data/progressions/science.csv:210 (skill_id=ess-weather-maps-forecast, notes), Use upper-air evidence and verify the short-range forecast.
+- t11 #18, docs/courses/earth-and-space-science/frame.md:137, Distinguish the moisture revisit from the weather outcome.
+- t11 #19, data/progressions/science.csv:226 (skill_id=env-energy-transition, standard), Remove the climate-forecast credit.
+- t11 #19, data/progressions/science.csv:226 (skill_id=env-energy-transition, notes), Treat the forecast as background for historical evidence.
+- t11 #19, docs/courses/environmental-science/frame.md:122, Retain the resource-choice and mitigation standards.
+- t11 #19, data/plans/environmental-science/days.csv:62 (day=61, note), Use Chemistry as prior context for measured records.
+- t11 #20, data/progressions/science.csv:217 (skill_id=ess-sky-observation, standard), Remove the orbital-model credit from sky observation.
+- t11 #20, data/progressions/science.csv:217 (skill_id=ess-sky-observation, notes), Assign the sky log and parallax to this skill.
+- t11 #20, docs/courses/earth-and-space-science/frame.md:141, Assign orbital calculations to the exoplanet skill.
+- t11 #21, data/progressions/science.csv:238 (skill_id=env-policy-pathways, standard), Remove the engineering-comparison credit from policy pathways.
+- t11 #21, data/progressions/science.csv:238 (skill_id=env-policy-pathways, notes), Use the design comparison to choose an authority and route.
+- t11 #21, docs/courses/environmental-science/frame.md:127, Assign the ranked design comparison to env-solution-design.
+- t11 #22, data/progressions/science.csv:206 (skill_id=ess-cascadia-hazard, notes), Name January 1700 and its independent evidence.
+- t11 #22, data/standards/curio-science-electives.txt:14, Use past earthquake in the generic outcome.
+- t11 #22, docs/courses/earth-and-space-science/frame.md:135, Name the January 1700 event and its sources.
+- t11 #23, data/progressions/science.csv:229 (skill_id=env-human-population, notes), Record Chemistry day 131 and the grade 12 readiness schedule.
+- t11 #23, data/plans/environmental-science/days.csv:86 (day=85, note), Distinguish the Chemistry and Biology retrieval histories.
+- t11 #24, data/progressions/science.csv:223 (skill_id=env-nutrient-pollution, notes), Introduce the watershed outline on day 36.
+- t11 #24, data/progressions/science.csv:224 (skill_id=env-water-quality, notes), Retrieve the day 36 outline in water quality.
+
+Skipped:
+None.
+
+Ripple edits:
+None.
+
+Ripple left:
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:82, forbidden historical review path (t11 #1).
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:84, forbidden historical review path (t11 #1).
+- docs/reviews/sequence-earth-and-space-science-fixes-2026-11-24.md:20, forbidden historical review path (t11 #1).
+- docs/reviews/sequence-earth-and-space-science-fixes-2026-11-24.md:46, forbidden historical review path (t11 #1).
+- docs/reviews/frame-environmental-science-2026-11-16.md:57, forbidden historical review path (t11 #2).
+- docs/reviews/sequence-environmental-science-gemini-2026-11-24.md:111, forbidden historical review path (t11 #7).
+- docs/reviews/sequence-environmental-science-gemini-2026-11-24.md:145, forbidden historical review path (t11 #7).
+- docs/reviews/gemini-fixes-sequence-environmental-science-2026-11-24.md:44, forbidden historical review path (t11 #7).
+- docs/reviews/frame-english-language-development-grades-9-to-12-codex-2026-11-25.md.log:7011, forbidden historical review path (t11 #9, t11 #10, t11 #11, t11 #22).
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:36, forbidden historical review path (t11 #9, t11 #14).
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:60, forbidden historical review path (t11 #9).
+- docs/reviews/frame-english-language-development-grades-9-to-12-codex-2026-11-25.md.log:7012, forbidden historical review path (t11 #11).
+- docs/reviews/frame-earth-and-space-science-fixes-2026-11-16.md:40, forbidden historical review path (t11 #12).
+- docs/reviews/frame-earth-and-space-science-2026-11-16.md:235, forbidden historical review path (t11 #12).
+- docs/reviews/frame-earth-and-space-science-2026-11-16.md:239, forbidden historical review path (t11 #12).
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:32, forbidden historical review path (t11 #14).
+- docs/reviews/sequence-earth-and-space-science-2026-11-24.md:40, forbidden historical review path (t11 #14).
+- docs/reviews/frame-environmental-science-2026-11-16.md:160, forbidden historical review path (t11 #15).
+- docs/reviews/frame-environmental-science-fixes-2026-11-16.md:36, forbidden historical review path (t11 #15).
+- docs/reviews/sequence-environmental-science-2026-11-24.md:132, forbidden historical review path (t11 #16).
+- docs/reviews/sequence-environmental-science-gemini-2026-11-24.md:24, forbidden historical review path (t11 #16).
+- docs/reviews/sequence-environmental-science-gemini-2026-11-24.md:102, forbidden historical review path (t11 #16).
+- docs/reviews/frame-environmental-science-fixes-2026-11-16.md:78, forbidden historical review path (t11 #16).
+- docs/reviews/frame-environmental-science-2026-11-16.md:110, forbidden historical review path (t11 #17).
+- docs/reviews/frame-environmental-science-2026-11-16.md:124, forbidden historical review path (t11 #17).
+- docs/reviews/frame-environmental-science-fixes-2026-11-16.md:34, forbidden historical review path (t11 #17).
+- docs/reviews/frame-environmental-science-fixes-2026-11-16.md:40, forbidden historical review path (t11 #24).
+
+
+## Runner
+- Branch: lead/fix-prog-science-12
+- Changed files kept: 9
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/298
+- Auto-merge: on

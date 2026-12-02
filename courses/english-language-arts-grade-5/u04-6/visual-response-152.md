@@ -8,7 +8,7 @@ teacher_note: Issue with the day 152 reserved passage and image only. Keep the f
 ---
 # An illustration and its story
 
-How does the picture add meaning, tone and beauty?
+How does one detail in the new illustration contribute to the passage’s meaning, tone or beauty? Choose one row below.
 
 | Effect | Picture detail and what it adds |
 |---|---|
