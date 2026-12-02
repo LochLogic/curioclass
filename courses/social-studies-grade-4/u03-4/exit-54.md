@@ -25,6 +25,6 @@ What evidence is lost when the visitor takes this stone?
 
 ________________________________________________________
 
-Explain why one named person needs this evidence.
+Who could use this evidence? Explain what it would help them find out.
 
 ________________________________________________________

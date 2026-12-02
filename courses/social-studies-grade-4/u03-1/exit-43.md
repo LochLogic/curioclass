@@ -9,18 +9,29 @@ teacher_note: Half-sheet master. Print two copies per US Letter sheet at actual 
 ---
 # Day 43 exit ticket
 
-<style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.12; } body.student p { margin:.14em 0; } body.student h1 { font-size:16pt; margin:0 0 .15em; } body.student hr { margin:.22em 0 .30em; } body.student .foot { font-size:7pt; margin-top:.3em; padding-top:.2em; }</style>
+<style>
+@page { size: 7.15in 4.75in; margin: .15in .24in; }
+body.student { position: relative; max-width: 6.67in; font-size: 14pt; line-height: 1.12; }
+body.student h1 { font-size: 16pt; line-height: 1.05; margin: 0 0 .07in; }
+body.student p { margin: .045in 0 0; }
+body.student .slip-name { position: absolute; top: 0; right: 0; margin: 0; }
+body.student .source-credit { font-size: 12pt; }
+body.student .response { height: .56in; box-sizing: border-box; border-bottom: 1px solid #000; }
+body.student .response::before { content: ""; display: block; height: .28in; box-sizing: border-box; border-bottom: 1px solid #000; }
+body.student .foot { font-size: 7pt; margin-top: .06in; padding-top: .02in; }
+body.student .slip-image { display: block; width: 6.4in; max-width: 100%; height: auto; }
+</style>
+
+<p class="slip-name">Name: __________________</p>
 
 Invented diagrams.
 
-![Dig contexts](dig-exit43.svg)
+<img class="slip-image" src="dig-exit43.svg" alt="Dig contexts">
 
-Name: __________________
+Which came first in U, the charcoal layer or the floor? Explain how you can tell.
 
-Explain how one diagram supports ordering layers by depth.
-
-________________________________________________________
+<div class="response"></div>
 
 Explain why recording a find's location and layer helps another researcher.
 
-________________________________________________________
+<div class="response"></div>
