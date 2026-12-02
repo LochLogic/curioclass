@@ -99,6 +99,7 @@ No row of the progression is handed on: Algebra II is the last core course. The 
 | coordinate-plane | Introduced in grade 5 (m5-coordinate-system); last carried by geo-rigid-motion-definitions and later Geometry units | Unit 6 (reactivated) | none |
 | dot-plot | Introduced in grade 2 (m2-line-plots); last carried by alg1-data-displays (Algebra I), unused in Geometry | Unit 7 (reactivated) | none |
 | histogram | Introduced in grade 6 (m6-data-displays); last carried by alg1-data-displays (Algebra I), unused in Geometry | Unit 7 (reactivated) | none |
+| normal-curve | Introduced here (alg2-normal-distributions): a normal density with its mean, standard deviation and shaded area marked; carried to Statistics (stat-position-normal) | Unit 7 | none |
 
 ## Units
 
