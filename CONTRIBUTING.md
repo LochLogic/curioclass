@@ -34,6 +34,13 @@ context, this section is your whole brief.
 
 Not sure? Ask on the issue before you build. A question costs less than a rewrite.
 
+### Found a bug?
+
+If you find a bug outside your issue's files (a script that crashes, a broken page, a check that fails on a fresh
+clone), open a new issue for it. You do not need to ask first, and do not fix it in your pull request. Say what you
+ran, what you expected, what happened, and paste the error. Then carry on with your own issue, and mention the new
+issue in your pull request. We will triage it: label it `outside-ok` for anyone to take, or keep it for the core team.
+
 ## How decisions are made
 
 Curio Class has one editor: Cory (GitHub: LochLogic). Cory sets the direction, approves every change and is the only
