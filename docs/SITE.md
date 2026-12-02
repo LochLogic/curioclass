@@ -4,15 +4,62 @@ A static site generated from the catalog data. No server, no database, no npm.
 
 ## Build and check
 
-```
-python scripts/build_db.py       # topics + standards database (after editing data/modules)
-python scripts/check_concepts.py --write   # tool concepts catalog (after editing data/concepts)
-python scripts/check_tools.py    # every built tool meets docs/TOOL-CONTRACT.md
-python scripts/build_site.py     # writes dist/ (about 1,550 pages)
-python scripts/check_site.py     # no broken internal links, nothing loaded from other hosts
-```
+### Run it on your computer
 
-Needs Python with `jinja2` and `markdown`. `dist/` is generated and not committed.
+These steps work from a fresh clone on Windows, macOS or Linux. You need Python 3.13 (the version used in `.github/workflows/site.yml`) and git.
+
+1. Create and activate a virtual environment:
+
+   ```bash
+   # macOS / Linux
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+   ```powershell
+   # Windows (PowerShell)
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   ```
+
+2. Install the Python packages (`jinja2` and `markdown`, pinned in `requirements.txt`):
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Fetch the Reading Room pictures:
+
+   ```bash
+   python -X utf8 scripts/fetch_media.py
+   ```
+
+   `library/*/art/` is not in git (6,605 pictures, about 383 MB). Without those pictures, `scripts/build_site.py` stops with `FileNotFoundError` when it builds the offline Reading Room story bundles (even if you omit `--library`). Word Wall art is already in git. Run `python -X utf8 scripts/fetch_media.py --check` to see what is missing without downloading.
+
+4. Build and check the site (`dist/` is generated and not committed; `-X utf8` keeps file encoding consistent on Windows):
+
+   ```bash
+   python -X utf8 scripts/build_site.py --library --closet
+   python -X utf8 scripts/check_site.py
+   ```
+
+   To include course pages too (matching the CI deploy build), run `python -X utf8 scripts/lesson.py build` first and pass `--courses` to `build_site.py`.
+
+5. Preview locally at `http://127.0.0.1:8411/` (matches production URLs and the 404 page; pass a port number to use another port):
+
+   ```bash
+   python scripts/serve.py
+   ```
+
+### Other build and check commands
+
+```
+python scripts/check_concepts.py --write   # tool concepts catalog (after editing data/concepts)
+python scripts/check_tools.py              # every built tool meets docs/TOOL-CONTRACT.md
+python scripts/check_safety.py             # no outside scripts, fonts, images or tracking
+python scripts/build_site.py               # core site only -> dist/
+python scripts/check_site.py               # no broken internal links, nothing loaded from other hosts
+```
 
 ## Layout
 
