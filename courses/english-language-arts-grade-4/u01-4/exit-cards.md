@@ -33,7 +33,9 @@ __________________________________________________
 
 Name: ____________________    Date: ____________________
 
-Plan a paragraph explaining Ben's changing observations for a reader unfamiliar with him.
+Read September 15 and May 6.
+Plan a paragraph about Ben's changing observations for a reader new to Ben.
+Name your topic and group details from the entries.
 
 Response: ________________________________________
 

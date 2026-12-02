@@ -75,13 +75,13 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 rev
 
 Prompt: Sentence-opening capital, 36b: scored from your convention slips. Write nothing here.
 
-Answer: capitalizes sentence openings. These teacher-only illustrations are not practice prompts.
+Answer: Repairs the opening capital in the supplied sentence while preserving its meaning.
 
-Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
+Look for: Check the opening capital in C24-opening's supplied sentence. Accept a repair that keeps its meaning. A substitute sentence gives no evidence of this repair. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: His poem uses short lines. | his poem uses short lines.
+Samples: The page rests beside a lamp. | the page rests beside a lamp.
 
-Wrong: his poem uses short lines. (AF).
+Wrong: the page rests beside a lamp. (AF).
 
 ## s01-A36b-speech-comma
 

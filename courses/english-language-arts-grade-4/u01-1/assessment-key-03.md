@@ -47,13 +47,13 @@ Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; prepared source not
 
 Prompt: Discussion 38, assigned role: recorded from your exchange. Write nothing here.
 
-Answer: carries out the assigned role action. Record actual speaker, date, behavior and support; paper cannot prove speech.
+Answer: Performs the assigned action: facilitator invites the next speaker, evidence-finder locates the requested words, or questioner invites a peer to ask a question. Record actual speaker, date, behavior and support.
 
-Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
+Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score only the assigned action. A questioner's own follow-up belongs under the question item. Reuse role evidence only when it shows the current assigned action.
 
-Samples: Observer: carries out the assigned role action. | Leaves the assigned invitation undone.
+Samples: Observer: the questioner invites a peer to ask about what was said. | The questioner asks a follow-up but never invites a peer to ask.
 
-Wrong: Leaves the assigned invitation undone. (AK).
+Wrong: The questioner asks a follow-up but never invites a peer to ask. (AK).
 
 ## s01-A38b-question
 
@@ -61,13 +61,13 @@ Text: g4-u1-01 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; prepared source not
 
 Prompt: Discussion 38, specific follow-up: recorded from your exchange. Write nothing here.
 
-Answer: asks about a peer's source detail. Record actual speaker, date, behavior and support; paper cannot prove speech.
+Answer: Asks a specific follow-up about a peer's stated idea, reading, writing or visual. A generic page request does not qualify. Record actual speaker, date, behavior and support.
 
-Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
+Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score how the child's own question clarifies a specific preceding contribution, regardless of role.
 
-Samples: Observer: asks about a peer's source detail. | Poses no specific question.
+Samples: Observer: the child asks which part of the peer's visual shows the detail just described. | The child asks only what page it is.
 
-Wrong: Poses no specific question. (AH).
+Wrong: The child asks only what page it is. (AH).
 
 ## s01-A38b-answer
 
@@ -113,14 +113,14 @@ Wrong: My first answer is best; nothing else matters. (M).
 
 ## s01-A09-RF-purpose
 
-Text: g4-u1-01 g4-u1-08; retained successive prose/verse readings; taught N9/P9 only after day 9 collection
+Text: g4-u1-08 g4-u1-07 g4-u1-03; The Missing Line first-person paragraph 1 and verse stanza 1; eligible earlier dated taught prose or verse observations, e.g. Williams profile paragraph 1 and XXII.
 
-Prompt: Reading 9, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 9, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
+Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
 
-Samples: I read to understand the change. Mina helps before he joins cleanup. | He runs away from the spill.
+Samples: The Missing Line prose: I read to find what Ben wants. He hopes Mina will pass without seeing his unfinished poem. Verse: I read to find what is missing. His ending still needs words. Earlier Williams profile: I read to learn about his work. He wrote and cared for patients. Earlier XXII: I read to picture the scene. A wet red wheelbarrow is beside white chickens. | Ben has finished his poem already.
 
-Wrong: He runs away from the spill. (O).
+Wrong: Ben has finished his poem already. (O).

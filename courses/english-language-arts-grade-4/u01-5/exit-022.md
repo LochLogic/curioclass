@@ -11,7 +11,8 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
-Explain each sentence's job in this paragraph.
+Plan a paragraph using these notes.
+Start with one topic sentence. Sort the details into two groups.
 
 Response: ________________________________________
 

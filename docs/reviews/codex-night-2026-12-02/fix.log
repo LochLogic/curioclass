@@ -1,0 +1,238 @@
+2026-12-02 12:59:32 [55396] line x1 of 34: fix prog-science-4 (t1-triage-v9-prog-science-4.md) in S:\CurioClass-fix-1
+2026-12-02 12:59:32 [25488] line x2 of 34: fix prog-science-5 (t2-triage-v10-prog-science-5.md) in S:\CurioClass-fix-6
+2026-12-02 12:59:33 [46060] line x3 of 34: fix progx-science (t3-triage-v1-progx-science.md t4-triage-v1-progx-science.md) in S:\CurioClass-fix-2
+2026-12-02 12:59:33 [7632] line x4 of 34: fix unit-english-language-arts-kindergarten-1 (t5-triage-p3-unit-english-language-arts-kindergarten-1.md) in S:\CurioClass-fix-5
+2026-12-02 12:59:34 [25888] line x5 of 34: fix unit-english-language-arts-kindergarten-2 (t6-triage-p4-unit-english-language-arts-kindergarten-2.md) in S:\CurioClass-fix-3
+2026-12-02 12:59:35 [7632] line x4: error RuntimeError("git checkout -q --no-track -B lead/fix-unit-english-language-arts-kindergarten-1 origin/main: fatal: 'lead/fix-unit-english-language-arts-kindergarten-1' is already used by worktree at 'S:/CurioClass-fix-4'")
+2026-12-02 12:59:35 [7632] line x4: FAILED
+2026-12-02 12:59:35 [7632] line x6 of 34: fix prog-science-6 (t8-triage-v11-prog-science-6.md) in S:\CurioClass-fix-5
+2026-12-02 12:59:35 [47276] line x7 of 34: fix prog-science-7 (t9-triage-v12-prog-science-7.md) in S:\CurioClass-fix-4
+2026-12-02 13:00:57 [25888] line x5: DONE, 0 files kept, no commit
+2026-12-02 13:00:57 [25888] line x5: NOCHANGE
+2026-12-02 13:00:57 [25888] line x4 of 34: fix unit-english-language-arts-kindergarten-1 (t5-triage-p3-unit-english-language-arts-kindergarten-1.md) in S:\CurioClass-fix-3
+2026-12-02 13:02:40 [7632] line x6: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/294
+2026-12-02 13:02:40 [7632] line x6: DONE
+2026-12-02 13:02:40 [7632] line x8 of 35: fix prog-science-10 (t10-triage-v15-prog-science-10.md) in S:\CurioClass-fix-5
+2026-12-02 13:02:49 [47276] line x7: DONE, 15 files, PR https://github.com/LochLogic/curioclass/pull/295
+2026-12-02 13:02:49 [47276] line x7: DONE
+2026-12-02 13:02:50 [47276] line x9 of 35: fix prog-science-12 (t11-triage-v17-prog-science-12.md) in S:\CurioClass-fix-4
+2026-12-02 13:03:08 [55396] line x1: DENIED, 0 files kept, no commit
+2026-12-02 13:03:08 [55396] line x1: DENIED
+2026-12-02 13:03:09 [46060] line x3: DENIED, 0 files kept, no commit
+2026-12-02 13:03:09 [46060] line x3: DENIED
+2026-12-02 13:03:15 [25488] line x2: DONE, 13 files, PR https://github.com/LochLogic/curioclass/pull/296
+2026-12-02 13:03:15 [25488] line x2: DONE
+2026-12-02 13:03:15 [25488] STOP found; ending
+2026-12-02 13:04:13 [25888] line x4: DENIED, 1 files kept, no commit
+2026-12-02 13:04:13 [25888] line x4: DENIED
+2026-12-02 13:04:27 [47276] line x9: DENIED, 0 files kept, no commit
+2026-12-02 13:04:27 [47276] line x9: DENIED
+2026-12-02 13:04:49 [7632] line x8: DONE, 2 files, PR https://github.com/LochLogic/curioclass/pull/297
+2026-12-02 13:04:49 [7632] line x8: DONE
+2026-12-02 13:04:49 [7632] STOP found; ending
+2026-12-02 13:09:00 [52864] line x1 of 39: fix prog-science-4 (t1-triage-v9-prog-science-4.md) in S:\CurioClass-fix-2
+2026-12-02 13:09:00 [30360] line x3 of 39: fix progx-science (t3-triage-v1-progx-science.md t4-triage-v1-progx-science.md) in S:\CurioClass-fix-1
+2026-12-02 13:09:00 [4024] line x4 of 39: fix unit-english-language-arts-kindergarten-1 (t5-triage-p3-unit-english-language-arts-kindergarten-1.md) in S:\CurioClass-fix-3
+2026-12-02 13:09:00 [9900] line x5 of 39: fix unit-english-language-arts-kindergarten-2 (t6-triage-p4-unit-english-language-arts-kindergarten-2.md) in S:\CurioClass-fix-5
+2026-12-02 13:09:01 [23580] line x9 of 39: fix prog-science-12 (t11-triage-v17-prog-science-12.md) in S:\CurioClass-fix-4
+2026-12-02 13:09:01 [55408] line x10 of 39: fix prog-science-8 (t12-triage-v13-prog-science-8.md) in S:\CurioClass-fix-6
+2026-12-02 13:14:50 [23580] line x9: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/298
+2026-12-02 13:14:50 [23580] line x9: DONE
+2026-12-02 13:14:53 [23580] line x11 of 41: fix prog-science-9 (t13-triage-v14-prog-science-9.md) in S:\CurioClass-fix-4
+2026-12-02 13:15:00 [55408] line x10: DONE, 10 files, PR https://github.com/LochLogic/curioclass/pull/299
+2026-12-02 13:15:00 [55408] line x10: DONE
+2026-12-02 13:15:04 [55408] line x12 of 41: fix prog-math-K (t14-triage-v18-prog-math-K.md) in S:\CurioClass-fix-6
+2026-12-02 13:17:19 [9900] line x5: DONE, 58 files, PR https://github.com/LochLogic/curioclass/pull/300
+2026-12-02 13:17:19 [9900] line x5: DONE
+2026-12-02 13:17:24 [9900] line x13 of 43: fix prog-math-1 (t15-triage-v19-prog-math-1.md) in S:\CurioClass-fix-5
+2026-12-02 13:18:17 [52864] line x1: DONE, 39 files, PR https://github.com/LochLogic/curioclass/pull/301
+2026-12-02 13:18:17 [52864] line x1: DONE
+2026-12-02 13:18:23 [52864] line x14 of 44: fix scope-english-language-arts-kindergarten (t16-triage-p2-scope-english-language-arts-kindergarten.md) in S:\CurioClass-fix-2
+2026-12-02 13:18:50 [23580] line x11: DONE, 11 files, PR https://github.com/LochLogic/curioclass/pull/302
+2026-12-02 13:18:50 [23580] line x11: DONE
+2026-12-02 13:18:56 [23580] line x15 of 44: fix prog-math-2 (t17-triage-v20-prog-math-2.md) in S:\CurioClass-fix-4
+2026-12-02 13:19:11 [30360] line x3: DONE, 18 files, PR https://github.com/LochLogic/curioclass/pull/303
+2026-12-02 13:19:11 [30360] line x3: DONE
+2026-12-02 13:19:17 [30360] line x16 of 44: fix prog-science-11 (t18-triage-v16-prog-science-11.md) in S:\CurioClass-fix-1
+2026-12-02 13:20:12 [4024] line x4: DONE, 51 files, PR https://github.com/LochLogic/curioclass/pull/304
+2026-12-02 13:20:12 [4024] line x4: DONE
+2026-12-02 13:20:12 [4024] https://github.com/LochLogic/curioclass/pull/294 merged; re-read pending: prog science 6
+2026-12-02 13:20:19 [4024] line x17 of 45: fix prog-math-3 (t19-triage-v21-prog-math-3.md) in S:\CurioClass-fix-3
+2026-12-02 13:22:01 [23580] line x15: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/305
+2026-12-02 13:22:01 [23580] line x15: DONE
+2026-12-02 13:22:09 [23580] line x18 of 45: fix prog-math-6 (t20-triage-v24-prog-math-6.md) in S:\CurioClass-fix-4
+2026-12-02 13:22:57 [30360] line x16: DONE, 6 files, PR https://github.com/LochLogic/curioclass/pull/306
+2026-12-02 13:22:57 [30360] line x16: DONE
+2026-12-02 13:23:05 [30360] line x19 of 45: fix prog-math-7 (t21-triage-v25-prog-math-7.md) in S:\CurioClass-fix-1
+2026-12-02 13:23:13 [9900] line x13: DONE, 17 files, PR https://github.com/LochLogic/curioclass/pull/307
+2026-12-02 13:23:13 [9900] line x13: DONE
+2026-12-02 13:23:22 [9900] line x20 of 45: fix prog-math-8 (t22-triage-v26-prog-math-8.md) in S:\CurioClass-fix-5
+2026-12-02 13:24:21 [55408] line x12: DONE, 24 files, PR https://github.com/LochLogic/curioclass/pull/308
+2026-12-02 13:24:21 [55408] line x12: DONE
+2026-12-02 13:24:30 [55408] line x21 of 46: fix prog-math-9 (t23-triage-v27-prog-math-9.md) in S:\CurioClass-fix-6
+2026-12-02 13:24:35 [52864] line x14: DONE, 18 files, PR https://github.com/LochLogic/curioclass/pull/309
+2026-12-02 13:24:35 [52864] line x14: DONE
+2026-12-02 13:24:44 [52864] line x22 of 46: fix prog-math-10 (t24-triage-v28-prog-math-10.md) in S:\CurioClass-fix-2
+2026-12-02 13:26:14 [23580] line x18: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/310
+2026-12-02 13:26:14 [23580] line x18: DONE
+2026-12-02 13:26:25 [23580] line x23 of 47: fix prog-math-5 (t25-triage-v23-prog-math-5.md) in S:\CurioClass-fix-4
+2026-12-02 13:27:22 [9900] line x20: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/311
+2026-12-02 13:27:22 [9900] line x20: DONE
+2026-12-02 13:27:33 [9900] line x24 of 47: fix prog-math-4 (t26-triage-v22-prog-math-4.md) in S:\CurioClass-fix-5
+2026-12-02 13:27:41 [30360] line x19: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/312
+2026-12-02 13:27:41 [30360] line x19: DONE
+2026-12-02 13:27:52 [30360] line x25 of 47: fix prog-math-12 (t27-triage-v30-prog-math-12.md) in S:\CurioClass-fix-1
+2026-12-02 13:29:17 [23580] line x23: DONE, 5 files, PR https://github.com/LochLogic/curioclass/pull/313
+2026-12-02 13:29:17 [23580] line x23: DONE
+2026-12-02 13:29:27 [23580] line x26 of 49: fix prog-math-11 (t28-triage-v29-prog-math-11.md) in S:\CurioClass-fix-4
+2026-12-02 13:29:49 [55408] line x21: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/314
+2026-12-02 13:29:49 [55408] line x21: DONE
+2026-12-02 13:29:55 [52864] line x22: DONE, 7 files, PR https://github.com/LochLogic/curioclass/pull/315
+2026-12-02 13:29:55 [52864] line x22: DONE
+2026-12-02 13:30:01 [55408] line x27 of 49: fix prog-english-language-arts-K (t29-triage-v31-prog-english-language-arts-K.md) in S:\CurioClass-fix-6
+2026-12-02 13:30:07 [52864] line x28 of 49: fix prog-english-language-arts-1 (t31-triage-v32-prog-english-language-arts-1.md) in S:\CurioClass-fix-2
+2026-12-02 13:30:52 [9900] line x24: DONE, 7 files, PR https://github.com/LochLogic/curioclass/pull/316
+2026-12-02 13:30:52 [9900] line x24: DONE
+2026-12-02 13:31:05 [9900] line x29 of 50: fix prog-english-language-arts-5 (t32-triage-v36-prog-english-language-arts-5.md) in S:\CurioClass-fix-5
+2026-12-02 13:31:51 [4024] line x17: DONE, 12 files, PR https://github.com/LochLogic/curioclass/pull/317
+2026-12-02 13:31:51 [4024] line x17: DONE
+2026-12-02 13:32:04 [4024] line x30 of 50: fix prog-english-language-arts-8 (t33-triage-v39-prog-english-language-arts-8.md) in S:\CurioClass-fix-3
+2026-12-02 13:35:22 [30360] line x25: DONE, 15 files, PR https://github.com/LochLogic/curioclass/pull/318
+2026-12-02 13:35:22 [30360] line x25: DONE
+2026-12-02 13:35:22 [30360] STOP found; ending
+2026-12-02 13:35:50 [4024] line x30: DONE, 9 files, PR https://github.com/LochLogic/curioclass/pull/320
+2026-12-02 13:35:50 [4024] line x30: DONE
+2026-12-02 13:35:50 [4024] STOP found; ending
+2026-12-02 13:35:50 [23580] line x26: DONE, 16 files, PR https://github.com/LochLogic/curioclass/pull/319
+2026-12-02 13:35:50 [23580] line x26: DONE
+2026-12-02 13:35:50 [23580] STOP found; ending
+2026-12-02 13:36:38 [55408] line x27: DONE, 15 files, PR https://github.com/LochLogic/curioclass/pull/321
+2026-12-02 13:36:38 [55408] line x27: DONE
+2026-12-02 13:36:38 [55408] STOP found; ending
+2026-12-02 13:38:53 [52864] line x28: DONE, 43 files, PR https://github.com/LochLogic/curioclass/pull/322
+2026-12-02 13:38:53 [52864] line x28: DONE
+2026-12-02 13:38:53 [52864] STOP found; ending
+2026-12-02 13:39:26 [9900] line x29: DONE, 27 files, PR https://github.com/LochLogic/curioclass/pull/323
+2026-12-02 13:39:26 [9900] line x29: DONE
+2026-12-02 13:39:26 [9900] STOP found; ending
+2026-12-02 13:39:31 [48144] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:31 [35204] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:31 [57028] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:31 [42224] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:31 [26368] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:31 [46912] https://github.com/LochLogic/curioclass/pull/299 merged; re-read pending: prog science 8
+2026-12-02 13:39:32 [57028] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:33 [48144] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:33 [42224] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:33 [35204] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:33 [26368] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:33 [46912] https://github.com/LochLogic/curioclass/pull/302 merged; re-read pending: prog science 9
+2026-12-02 13:39:34 [57028] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:34 [48144] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:35 [26368] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:35 [42224] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:35 [35204] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:35 [46912] https://github.com/LochLogic/curioclass/pull/305 merged; re-read pending: prog math 2
+2026-12-02 13:39:44 [57028] line x31 of 55: fix prog-english-language-arts-4 (t34-triage-v35-prog-english-language-arts-4.md) in S:\CurioClass-fix-3
+2026-12-02 13:39:45 [42224] line x32 of 55: fix prog-english-language-arts-3 (t35-triage-v34-prog-english-language-arts-3.md) in S:\CurioClass-fix-2
+2026-12-02 13:39:45 [26368] line x33 of 55: fix prog-english-language-arts-6 (t36-triage-v37-prog-english-language-arts-6.md) in S:\CurioClass-fix-6
+2026-12-02 13:39:45 [35204] line x34 of 55: fix prog-english-language-arts-7 (t37-triage-v38-prog-english-language-arts-7.md) in S:\CurioClass-fix-4
+2026-12-02 13:39:45 [46912] line x35 of 55: fix prog-social-studies-K (t38-triage-v44-prog-social-studies-K.md) in S:\CurioClass-fix-5
+2026-12-02 13:40:03 [48144] line x36 of 55: fix prog-english-language-arts-2 (t30-triage-v33-prog-english-language-arts-2.md) in S:\CurioClass-fix-1
+2026-12-02 13:42:51 [57028] line x31: DENIED, 1 files kept, no commit
+2026-12-02 13:42:51 [57028] line x31: DENIED
+2026-12-02 13:43:18 [26368] line x33: DONE, 8 files, PR https://github.com/LochLogic/curioclass/pull/324
+2026-12-02 13:43:18 [26368] line x33: DONE
+2026-12-02 13:43:18 [26368] STOP found; ending
+2026-12-02 13:46:59 [35204] line x34: DONE, 15 files, PR https://github.com/LochLogic/curioclass/pull/326
+2026-12-02 13:46:59 [35204] line x34: DONE
+2026-12-02 13:46:59 [35204] STOP found; ending
+2026-12-02 13:47:59 [48144] line x36: DENIED, 0 files kept, no commit
+2026-12-02 13:47:59 [48144] line x36: DENIED
+2026-12-02 13:48:05 [46912] line x35: DONE, 16 files, PR https://github.com/LochLogic/curioclass/pull/327
+2026-12-02 13:48:05 [46912] line x35: DONE
+2026-12-02 13:48:05 [46912] STOP found; ending
+2026-12-02 13:49:30 [42224] line x32: BLOCKED, 15 files kept, no commit
+2026-12-02 13:49:30 [42224] line x32: BLOCKED
+2026-12-02 13:49:30 [42224] STOP found; ending
+2026-12-02 13:51:02 [19332] https://github.com/LochLogic/curioclass/pull/301: gate failed (run 46961786877); repair line queued for 13 FAIL-NEW line(s)
+2026-12-02 13:51:05 [19332] https://github.com/LochLogic/curioclass/pull/304: gate failed (run 46962141733); repair line queued for 13 FAIL-NEW line(s)
+2026-12-02 13:51:12 [53756] line x31 of 62: fix prog-english-language-arts-4 (t34-triage-v35-prog-english-language-arts-4.md) in S:\CurioClass-fix-2
+2026-12-02 13:51:13 [40068] line x36 of 62: fix prog-english-language-arts-2 (t30-triage-v33-prog-english-language-arts-2.md) in S:\CurioClass-fix-3
+2026-12-02 13:51:13 [56572] https://github.com/LochLogic/curioclass/pull/296 merged; re-read pending: prog science 5
+2026-12-02 13:51:14 [55088] line x37 of 63: fix prog-english-language-arts-12 (t39-triage-v43-prog-english-language-arts-12.md) in S:\CurioClass-fix-4
+2026-12-02 13:51:15 [6656] line x38 of 63: fix prog-english-language-arts-9 (t40-triage-v40-prog-english-language-arts-9.md) in S:\CurioClass-fix-5
+2026-12-02 13:51:16 [50676] line x32: resumed by the lead in S:\CurioClass-fix-salv (BLOCKED on a check its edit caused)
+2026-12-02 13:51:16 [57200] line x39 of 63: fix prog-social-studies-6 (t42-triage-v50-prog-social-studies-6.md) in S:\CurioClass-fix-6
+2026-12-02 13:51:18 [56572] https://github.com/LochLogic/curioclass/pull/306 merged; re-read pending: prog science 11
+2026-12-02 13:51:21 [56572] https://github.com/LochLogic/curioclass/pull/311 merged; re-read pending: prog math 8
+2026-12-02 13:51:22 [56572] https://github.com/LochLogic/curioclass/pull/313 merged; re-read pending: prog math 5
+2026-12-02 13:51:36 [48640] line x56: repair run by the lead in S:\CurioClass-fix-rep1
+2026-12-02 13:51:37 [28660] line x57: repair run by the lead in S:\CurioClass-fix-rep2
+2026-12-02 13:51:47 [56572] https://github.com/LochLogic/curioclass/pull/310: brought up to date with main (merged origin/main; data/progressions/math.csv merged cell by cell)
+2026-12-02 13:52:06 [56572] https://github.com/LochLogic/curioclass/pull/300: gate failed (run 46961611191); repair line queued for 4 FAIL-NEW line(s)
+2026-12-02 13:52:17 [56572] https://github.com/LochLogic/curioclass/pull/307: gate failed (run 46962710850); repair line queued for 2 FAIL-NEW line(s)
+2026-12-02 13:52:21 [56572] https://github.com/LochLogic/curioclass/pull/308: gate failed (run 46962924584); repair line queued for 5 FAIL-NEW line(s)
+2026-12-02 13:52:24 [56572] https://github.com/LochLogic/curioclass/pull/309: gate failed (run 46962963877); repair line queued for 13 FAIL-NEW line(s)
+2026-12-02 13:52:33 [36860] line x64: repair runner rep3 takes lead/fix-unit-english-language-arts-kindergarten-2
+2026-12-02 13:52:38 [56572] https://github.com/LochLogic/curioclass/pull/321: gate failed (run 46965216686); repair line queued for 3 FAIL-NEW line(s)
+2026-12-02 13:52:43 [56572] line x40 of 68: fix prog-social-studies-2 (t41-triage-v46-prog-social-studies-2.md) in S:\CurioClass-fix-1
+2026-12-02 14:46:51 [55088] line x37: usage limit, waiting 30 minutes
+2026-12-02 14:46:51 [57200] line x39: no fix output
+2026-12-02 14:46:51 [6656] line x38: usage limit, waiting 30 minutes
+2026-12-02 14:46:51 [56572] line x40: no fix output
+2026-12-02 14:46:51 [56572] line x40: FAILED
+2026-12-02 14:46:51 [53756] line x31: usage limit, waiting 30 minutes
+2026-12-02 14:46:51 [40068] line x36: no fix output
+2026-12-02 14:46:51 [40068] line x36: FAILED
+2026-12-02 14:46:51 [57200] line x41 of 68: fix prog-english-language-arts-10 (t45-triage-v41-prog-english-language-arts-10.md) in S:\CurioClass-fix-6
+2026-12-02 14:46:52 [56572] https://github.com/LochLogic/curioclass/pull/295 merged; re-read pending: prog science 7
+2026-12-02 14:46:52 [40068] line x42 of 69: fix prog-social-studies-1 (t44-triage-v45-prog-social-studies-1.md) in S:\CurioClass-fix-3
+2026-12-02 14:46:53 [56572] https://github.com/LochLogic/curioclass/pull/297 merged; re-read pending: prog science 10
+2026-12-02 14:46:59 [56572] https://github.com/LochLogic/curioclass/pull/312 merged; re-read pending: prog math 7
+2026-12-02 14:47:00 [56572] https://github.com/LochLogic/curioclass/pull/315 merged; re-read pending: prog math 10
+2026-12-02 14:47:01 [56572] https://github.com/LochLogic/curioclass/pull/316 merged; re-read pending: prog math 4
+2026-12-02 14:47:02 [56572] https://github.com/LochLogic/curioclass/pull/318 merged; re-read pending: prog math 12
+2026-12-02 14:47:02 [56572] https://github.com/LochLogic/curioclass/pull/320 merged; re-read pending: prog english-language-arts 8
+2026-12-02 14:47:04 [56572] https://github.com/LochLogic/curioclass/pull/322 merged; re-read pending: prog english-language-arts 1
+2026-12-02 14:47:05 [56572] https://github.com/LochLogic/curioclass/pull/324 merged; re-read pending: prog english-language-arts 6
+2026-12-02 14:47:06 [56572] https://github.com/LochLogic/curioclass/pull/327 merged; re-read pending: prog social-studies K
+2026-12-02 14:47:20 [56572] https://github.com/LochLogic/curioclass/pull/310: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/progressions/math.csv, data/progressions/parts/math-68.csv)
+2026-12-02 14:47:51 [56572] https://github.com/LochLogic/curioclass/pull/314: gate failed (run 46963936463); repair line queued for 3 FAIL-NEW line(s)
+2026-12-02 14:47:55 [56572] https://github.com/LochLogic/curioclass/pull/319: gate failed (run 46965069266); repair line queued for 25 FAIL-NEW line(s)
+2026-12-02 14:47:59 [56572] line x43 of 72: fix prog-social-studies-8 (t46-triage-v52-prog-social-studies-8.md) in S:\CurioClass-fix-1
+2026-12-02 15:07:44 [57200] line x41: BLOCKED, 0 files kept, no commit
+2026-12-02 15:07:44 [57200] line x41: BLOCKED
+2026-12-02 15:07:44 [57200] STOP found; ending
+2026-12-02 15:11:37 [36860] line x64: repair pushed to lead/fix-unit-english-language-arts-kindergarten-2 (https://github.com/LochLogic/curioclass/pull/300), 0 gate line(s) left
+2026-12-02 15:11:37 [36860] line x64: DONE
+2026-12-02 15:11:37 [36860] repair runner rep3: no repair lines left
+2026-12-02 15:11:47 [56572] line x43: DONE, 11 files, PR https://github.com/LochLogic/curioclass/pull/328
+2026-12-02 15:11:47 [56572] line x43: DONE
+2026-12-02 15:11:47 [56572] STOP found; ending
+2026-12-02 15:13:49 [28660] line x57: repair pushed to lead/fix-unit-english-language-arts-kindergarten-1 (https://github.com/LochLogic/curioclass/pull/304), 2 gate line(s) left
+2026-12-02 15:13:49 [28660] line x57: DONE
+2026-12-02 15:18:32 [40068] line x42: DONE, 5 files, PR https://github.com/LochLogic/curioclass/pull/329
+2026-12-02 15:18:32 [40068] line x42: DONE
+2026-12-02 15:18:32 [40068] STOP found; ending
+2026-12-02 15:19:35 [50676] line x32: DONE, 15 files, PR https://github.com/LochLogic/curioclass/pull/330
+2026-12-02 15:19:35 [50676] line x32 (resumed): DONE
+2026-12-02 15:21:25 [53756] line x31: usage limit, waiting 30 minutes
+2026-12-02 15:21:31 [48640] line x56-r2: usage limit, waiting 30 minutes
+2026-12-02 15:21:32 [55088] line x37: usage limit, waiting 30 minutes
+2026-12-02 15:22:58 [25312] https://github.com/LochLogic/curioclass/pull/298: brought up to date with main (merged origin/main; data/progressions/science.csv merged cell by cell)
+2026-12-02 15:23:04 [25312] https://github.com/LochLogic/curioclass/pull/301: brought up to date with main (merged origin/main; data/progressions/science.csv merged cell by cell)
+2026-12-02 15:23:07 [25312] https://github.com/LochLogic/curioclass/pull/303: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/plans/science-grade-7/days.csv, data/progressions/parts/sci-68.csv, data/progressions/parts/sci-hs.csv, data/progressions/science.csv, docs/courses/physics/frame.md, docs/courses/science-grade-5/frame.md, docs/courses/science-grade-6/frame.md, do)
+2026-12-02 15:23:13 [25312] https://github.com/LochLogic/curioclass/pull/310: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/progressions/math.csv, data/progressions/parts/math-68.csv)
+2026-12-02 15:23:19 [25312] https://github.com/LochLogic/curioclass/pull/314: brought up to date with main (merged origin/main; data/progressions/math.csv merged cell by cell)
+2026-12-02 15:23:25 [25312] https://github.com/LochLogic/curioclass/pull/317: brought up to date with main (merged origin/main; data/progressions/math.csv merged cell by cell)
+2026-12-02 15:23:28 [25312] https://github.com/LochLogic/curioclass/pull/319: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/progressions/math.csv, data/progressions/parts/math-hs.csv)
+2026-12-02 15:23:30 [25312] https://github.com/LochLogic/curioclass/pull/321: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/progressions/ela.csv, data/progressions/parts/ela-k2.csv)
+2026-12-02 15:23:33 [25312] https://github.com/LochLogic/curioclass/pull/323: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/progressions/ela.csv, data/progressions/parts/ela-35.csv)
+2026-12-02 15:23:36 [25312] https://github.com/LochLogic/curioclass/pull/326: conflicts with main left for the lead (data/progressions/ela.csv: row 231 (e7-text-response-writing): column(s) notes changed differently on both sides)
+2026-12-02 15:24:12 [30276] https://github.com/LochLogic/curioclass/pull/303: conflicts with main left for the lead (conflicts outside the plan and progression CSVs: data/plans/science-grade-7/days.csv, data/progressions/parts/sci-68.csv, data/progressions/parts/sci-hs.csv, data/progressions/science.csv, docs/courses/physics/frame.md, docs/courses/science-grade-5/frame.md, docs/courses/science-grade-6/frame.md, do)
+2026-12-02 15:24:21 [30276] https://github.com/LochLogic/curioclass/pull/310: brought up to date with main (merged origin/main; data/progressions/math.csv merged cell by cell; data/progressions/parts/math-68.csv merged cell by cell)
+2026-12-02 15:24:30 [30276] https://github.com/LochLogic/curioclass/pull/319: brought up to date with main (merged origin/main; data/progressions/math.csv merged cell by cell; data/progressions/parts/math-hs.csv merged cell by cell)
+2026-12-02 15:24:35 [30276] https://github.com/LochLogic/curioclass/pull/321: brought up to date with main (merged origin/main; data/progressions/ela.csv merged cell by cell; data/progressions/parts/ela-k2.csv merged cell by cell)
+2026-12-02 15:24:37 [30276] https://github.com/LochLogic/curioclass/pull/323: conflicts with main left for the lead (data/progressions/ela.csv: row 172 (e5-narrative): column(s) notes changed differently on both sides)
+2026-12-02 15:24:40 [30276] https://github.com/LochLogic/curioclass/pull/326: conflicts with main left for the lead (data/progressions/ela.csv: row 231 (e7-text-response-writing): column(s) notes changed differently on both sides)

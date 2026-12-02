@@ -14,4 +14,4 @@ credit: ours
 5. At that moment, Mira stopped moving; she was unsure.
 6. Inside lay books pencils and paper.
 7. Yes Tomas the box is heavy isn't it?
-8. In The Open Door, the evidense shows that dignaty means more than sheltr.
+8. In the short story A Shelf for Everyone, the evidense shows that dignaty means more than sheltr.

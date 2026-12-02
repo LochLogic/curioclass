@@ -1,0 +1,182 @@
+STATUS: DONE
+Counts: applied 88, skipped 0, ripple edits 22, ripple left 49.
+
+Applied:
+
+- t37#1, docs/courses/english-language-arts-grade-7/s01.md:74, Set installment eight at 3,000 words and split the reading across the two class blocks.
+- t37#1, docs/courses/english-language-arts-grade-7/s01.md:271, Reserved 25 minutes for reading and 15 for response on day 16.
+- t37#1, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:51, Scheduled the first 1,250 and final 1,750 words of installment eight.
+- t37#1, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:63, Specified the day 16 allocation on the 40-minute route.
+- t37#1, data/plans/english-language-arts-grade-7/days.csv:15, day 14 (note). Scheduled 1,250 words in 18 existing reading minutes by day 14.
+- t37#1, data/plans/english-language-arts-grade-7/days.csv:17, day 16 (note). Reserved 15 minutes for feedback and response and 25 for reading.
+- t37#2, data/progressions/ela.csv:236, e7-word-strategies (notes). Identified demo- in both example words and gave its Greek source and meaning.
+- t37#2, data/progressions/ela.csv:265, e8-word-strategies (notes). Named demo- in the grade 8 retrieval note.
+- t37#2, docs/courses/english-language-arts-grade-7/frame.md:149, Named demo- in the frame's word-part list.
+- t37#2, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:204, Named demo- in the sequence's word-part list.
+- t37#2, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:204, Named demo- in the day 88 introduction.
+- t37#2, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:268, Named demo- in the three-minute slot.
+- t37#2, docs/courses/english-language-arts-grade-7/s03.md:38, Introduced demo- as a combining form.
+- t37#2, docs/courses/english-language-arts-grade-7/s03.md:132, Named demo- in the list of forms still to come.
+- t37#2, docs/courses/english-language-arts-grade-7/s03.md:367, Named demo- in the deferred word work.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:30, Named demo- in the language objective.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:128, Named demo- in the day 88 teaching direction.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:128, Named demo- in the meaning clue.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:128, Named demo- in the whole-definition example.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:142, Named demo- in the inference about demographic.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:179, Updated both quoted statements about using demo- with context.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:251, Named demo- in the question about demographic.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:251, Distinguished the meaning of demo- from the meaning supplied by context.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:287, Traced demo- to Greek dēmos in the three-minute teaching block.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:302, Named demo- in the contextual retrieval.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:307, Named demo- in the source-context practice.
+- t37#2, docs/courses/english-language-arts-grade-7/s04.md:325, Named demo- in the retrieval direction.
+- t37#2, docs/courses/english-language-arts-grade-7/s05.md:318, Named demo- in the three-minute retrieval.
+- t37#2, docs/courses/english-language-arts-grade-7/s05.md:342, Specified three minutes to retrieve demo-.
+- t37#2, docs/courses/english-language-arts-grade-7/s05.md:353, Named demo- in the democracy and demographic notes.
+- t37#2, docs/courses/english-language-arts-grade-8/frame.md:148, Named demo- in the grade 7 retrieval list.
+- t37#2, docs/courses/english-language-arts-grade-8/scope-and-sequence.md:216, Named demo- in the retrieval with logy.
+- t37#2, docs/courses/english-language-arts-grade-8/s03.md:54, Named demo- in the day 66 skill entry.
+- t37#2, docs/courses/english-language-arts-grade-8/s03.md:54, Named demo- in the day 66 explanation prompt.
+- t37#2, docs/courses/english-language-arts-grade-8/s03.md:279, Traced demo- in democracy to Greek dēmos, meaning people.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:89, day 88 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:104, day 103 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:109, day 108 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:114, day 113 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:121, day 120 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:129, day 128 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:134, day 133 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-7/days.csv:160, day 159 (note). Named demo- in the word-work note.
+- t37#2, data/plans/english-language-arts-grade-8/days.csv:67, day 66 (note). Named demo- in the word-work note.
+- t37#3, data/progressions/ela.csv:232, e7-collab-discussion (notes). Specified the four discussion behaviors in SL.7.1a to d.
+- t37#3, data/progressions/ela.csv:232, e7-collab-discussion (notes). Made changing a view depend on the new evidence.
+- t37#3, docs/courses/english-language-arts-grade-7/frame.md:147, Specified how students use prepared text in discussion.
+- t37#3, docs/courses/english-language-arts-grade-7/frame.md:147, Asked students to explain whether new information warrants changing a view.
+- t37#3, docs/courses/english-language-arts-grade-7/s01.md:18, Asked each student whether the new evidence warrants modifying a view.
+- t37#3, docs/courses/english-language-arts-grade-7/s02.md:122, Made modifying a view conditional on new information.
+- t37#3, docs/courses/english-language-arts-grade-7/s04.md:146, Included reasons for retaining or modifying views in the seminar.
+- t37#3, docs/courses/english-language-arts-grade-7/s06.md:324, Asked whether new evidence warrants changing the claim and why.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:10, day 9 (note). Recorded questions, responses, new information and any warranted change.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:27, day 26 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:37, day 36 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:43, day 42 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:60, day 59 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:82, day 81 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:93, day 92 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:97, day 96 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:112, day 111 (note). Asked whether new information warrants changing a view.
+- t37#3, data/plans/english-language-arts-grade-7/days.csv:120, day 119 (note). Asked whether new information warrants changing a view.
+- t37#3, data/progressions/ela.csv:261, e8-collab-discussion (notes). Carried warranted changes of view into the grade 8 discussion note.
+- t37#4, data/progressions/ela.csv:226, e7-informative-writing (notes). Clarified organizational choices and when formatting, graphics or multimedia help.
+- t37#4, data/progressions/ela.csv:226, e7-informative-writing (notes). Specified that grade 8 adds broader categories.
+- t37#5, data/progressions/ela.csv:233, e7-present-salient (notes). Added eye contact, adequate volume and clear pronunciation.
+- t37#6, docs/courses/english-language-arts-grade-7/s04.md:31, Specified the grade 7 and grade 8 expectations for opposing claims.
+- t37#7, data/progressions/ela.csv:231, e7-text-response-writing (notes). Set evidence expectations for analysis and brief craft responses.
+- t37#7, docs/courses/english-language-arts-grade-7/frame.md:127, Specified several lines of evidence per analytical point.
+- t37#7, docs/courses/english-language-arts-grade-7/frame.md:147, Distinguished evidence for reading analysis from evidence for a local craft choice.
+- t37#8, docs/courses/english-language-arts-grade-7/scope-and-sequence.md:204, Added days 71, 92 and 123 to the practice schedule.
+- t37#8, data/plans/english-language-arts-grade-7/days.csv:72, day 71 (note). Used three minutes of existing word work to verify immun-.
+- t37#8, data/plans/english-language-arts-grade-7/days.csv:93, day 92 (note). Used three preparation minutes for demo- in demographic.
+- t37#8, data/plans/english-language-arts-grade-7/days.csv:124, day 123 (note). Used three opening minutes for demographic and the Games audience.
+- t37#8, docs/courses/english-language-arts-grade-7/s03.md:348, Placed the immun- check within the six minutes for words.
+- t37#8, docs/courses/english-language-arts-grade-7/s03.md:381, Added the day 71 return to immun-.
+- t37#8, docs/courses/english-language-arts-grade-7/s04.md:291, Placed the demographic check in the three-minute preparation block.
+- t37#8, docs/courses/english-language-arts-grade-7/s04.md:325, Added day 92 to the retrieval list.
+- t37#8, docs/courses/english-language-arts-grade-7/s05.md:318, Added day 123 to the retrieval list.
+- t37#8, docs/courses/english-language-arts-grade-7/s05.md:332, Placed demographic retrieval in the opening before staging the scenes.
+- t37#9, data/progressions/ela.csv:216, e7-fiction-and-history (notes). Paired the whole Dust Bowl story with a coherent historical excerpt.
+- t37#9, data/progressions/ela.csv:219, e7-interactions (notes). Included the two federal selections of up to 600 words each.
+- t37#10, data/progressions/ela.csv:223, e7-evaluate-argument (notes). Set 1,200 words across four print arguments and about 400 for the hearing.
+- t37#11, data/progressions/ela.csv:230, e7-research-questions (cross_subject). Cleared the outgoing research reference from cross_subject.
+- t37#11, data/progressions/ela.csv:230, e7-research-questions (notes). Recorded the later social studies research use in notes.
+- t37#11, data/progressions/ela.csv:236, e7-word-strategies (cross_subject). Cleared the outgoing word-part reference from cross_subject.
+- t37#11, data/progressions/ela.csv:236, e7-word-strategies (notes). Recorded the later social studies word-part use in notes.
+- t37#12, data/progressions/ela.csv:215, e7-text-vs-film (notes). Named the scheduled media comparisons and made the speech optional.
+
+Skipped:
+
+No direct edits skipped. Forbidden ripple locations are listed under Ripple left.
+
+Ripple edits:
+
+- docs/courses/english-language-arts-grade-7/s01.md:314, t37#1.
+- docs/courses/english-language-arts-grade-7/s01.md:316, t37#1.
+- docs/courses/english-language-arts-grade-7/s04.md:222, t37#2.
+- docs/courses/english-language-arts-grade-7/s04.md:237, t37#2.
+- docs/courses/english-language-arts-grade-7/s04.md:242, t37#2.
+- docs/courses/english-language-arts-grade-7/s05.md:220, t37#2.
+- docs/courses/english-language-arts-grade-7/s05.md:227, t37#2.
+- docs/courses/english-language-arts-grade-7/s05.md:235, t37#2.
+- docs/courses/english-language-arts-grade-7/s05.md:240, t37#2.
+- docs/courses/english-language-arts-grade-8/s03.md:251, t37#2.
+- docs/courses/english-language-arts-grade-7/s01.md:309, t37#3.
+- docs/courses/english-language-arts-grade-7/s01.md:326, t37#3.
+- docs/courses/english-language-arts-grade-7/s02.md:244, t37#3.
+- docs/courses/english-language-arts-grade-7/s02.md:250, t37#3.
+- docs/courses/english-language-arts-grade-7/s03.md:286, t37#3.
+- docs/courses/english-language-arts-grade-7/s04.md:226, t37#3.
+- docs/courses/english-language-arts-grade-7/s04.md:230, t37#3.
+- docs/courses/english-language-arts-grade-7/s05.md:226, t37#3.
+- data/plans/english-language-arts-grade-7/ledger.csv:65, t37#7.
+- docs/courses/english-language-arts-grade-7/s03.md:276, t37#8.
+- docs/courses/english-language-arts-grade-7/s04.md:226, t37#8.
+- docs/courses/english-language-arts-grade-7/s05.md:230, t37#8.
+
+Ripple left:
+
+- docs/courses/english-language-arts-grade-7/scope-and-sequence.md:257, t37#1. No exact repeat, including across line wraps.
+- docs/courses/english-language-arts-grade-7/scope-and-sequence.md:263, t37#1. No exact repeat, including across line wraps.
+- docs/reviews/claude-lens-sequence-english-language-arts-grade-7-s01-2026-11-17.md:17, t37#1. Skipped, forbidden historical record.
+- docs/reviews/codex-write-lens-sequence-english-language-arts-grade-7-s01-2026-11-16.md:1, t37#1. Skipped, forbidden historical record.
+- docs/reviews/units-read-english-language-arts-grade-7-2026-11-24.md:59, t37#1. Skipped, forbidden historical record.
+- docs/reviews/units-structure-pass-english-language-arts-2026-11-24.md:133, t37#1. Skipped, forbidden historical record.
+- docs/courses/world-geography-and-ancient-civilizations-ii/s11.md:151, t37#2. No exact repeat, including across line wraps.
+- docs/reviews/claude-fix-english-language-arts-grade-7-s04-2026-11-17.md:12, t37#2. Skipped, forbidden historical record.
+- docs/reviews/claude-lens-assessment-english-language-arts-grade-7-s04-2026-11-17.md:7, t37#2. Skipped, forbidden historical record.
+- docs/reviews/claude-lens-sequence-english-language-arts-grade-7-s04-2026-11-17.md:1, t37#2. Skipped, forbidden historical record.
+- docs/reviews/DIGEST.md:739, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-computer-science-grade-8-codex-2026-11-25.md.log:5439, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4869, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4877, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:5879, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-library-and-research-skills-grades-6-to-8-codex-2026-11-25.md.log:4668, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-library-and-research-skills-grades-6-to-8-codex-2026-11-25.md.log:4674, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-social-and-emotional-learning-grades-6-to-8-codex-2026-11-25.md.log:5325, t37#2. Skipped, forbidden historical record.
+- docs/reviews/frame-social-and-emotional-learning-grades-6-to-8-codex-2026-11-25.md.log:5329, t37#2. Skipped, forbidden historical record.
+- docs/reviews/lead-list-lens-pass-2026-11-17.md:587, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-7-2026-11-15.md:70, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-7-2026-11-15.md:76, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-7-fixes-2026-11-15.md:32, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-7-fixes-2026-11-15.md:76, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-8-2026-11-15.md:75, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-8-2026-11-15.md:210, t37#2. Skipped, forbidden historical record.
+- docs/reviews/sequence-english-language-arts-grade-8-fixes-2026-11-15.md:83, t37#2. Skipped, forbidden historical record.
+- docs/reviews/structure-pass-ela-2026-11-15.md:35, t37#2. Skipped, forbidden historical record.
+- docs/reviews/units-read-english-language-arts-grade-7-2026-11-24.md:42, t37#2. Skipped, forbidden historical record.
+- docs/reviews/units-read-english-language-arts-grade-7-2026-11-24.md:62, t37#2. Skipped, forbidden historical record.
+- data/progressions/parts/ela-68.csv:54, t37#3. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:83, t37#3. Skipped, forbidden path containing ela-6.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:4867, t37#3, t37#7. Skipped, forbidden historical record.
+- docs/reviews/frame-library-and-research-skills-grades-6-to-8-codex-2026-11-25.md.log:4666, t37#3, t37#7. Skipped, forbidden historical record.
+- docs/reviews/frame-media-arts-grades-6-to-8-codex-2026-11-25.md.log:5897, t37#3, t37#7. Skipped, forbidden historical record.
+- docs/reviews/frame-social-and-emotional-learning-grades-6-to-8-codex-2026-11-25.md.log:5324, t37#3, t37#7. Skipped, forbidden historical record.
+- data/progressions/ela.csv:255, t37#4. No exact repeat, including across line wraps.
+- data/progressions/parts/ela-68.csv:48, t37#4. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:77, t37#4. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:55, t37#5. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:53, t37#7. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:38, t37#9. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:41, t37#9. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:45, t37#10. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:52, t37#11. Skipped, forbidden path containing ela-6.
+- data/progressions/parts/ela-68.csv:58, t37#11. Skipped, forbidden path containing ela-6.
+- docs/reviews/consolidation/step4-E2/census.csv:1520, t37#11. Skipped, forbidden historical record.
+- docs/reviews/consolidation/step4-E2/census.csv:1541, t37#11. Skipped, forbidden historical record.
+- data/progressions/parts/ela-68.csv:37, t37#12. Skipped, forbidden path containing ela-6.
+
+
+## Runner
+- Branch: lead/fix-prog-english-language-arts-7
+- Changed files kept: 15
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/326
+- Auto-merge: on

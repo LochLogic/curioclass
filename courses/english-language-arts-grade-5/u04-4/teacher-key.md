@@ -13,7 +13,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 Independent check. Illustration and recording score, both measurements.
 
-Ruler placement in the pail clarifies what Leena measured. Pale dawn light makes the picture calm. Parallel marks give the image balance. In audio, two pauses clarify the repeated checks, the even voice suggests patience, and steady pulses make rhythm. Require one detail with each effect.
+Ruler placement in the pail clarifies what Leena measured. Pale dawn light makes the picture calm. Parallel marks give the image balance. In audio, two pauses clarify the repeated checks, the even voice suggests patience, and steady pulses make rhythm. For 140a, credit one image detail with its explained effect.
 
 - Error I. There is a pail, a ruler and a tube.
 
@@ -46,7 +46,7 @@ The water in the pail was two inches deep, so the storm brought rain. The tube l
 
 Independent check. Three views at dawn; separate six-line audio score.
 
-Separate panels distinguish pail and tube; the drop shows the faulty instrument leaked. The brightening sky suggests hope. Alternating short and long marks make a visual pattern. Stress on “cracked” highlights the cause. Rising pitch on “see” signals discovery. Repeated three-beat lines give musical balance.
+Separate panels distinguish pail and tube; the drop shows the faulty instrument leaked. The brightening sky suggests hope. Alternating short and long marks make a visual pattern. Stress on “cracked” highlights the cause. Rising pitch on “see” signals discovery. Repeated three-beat lines give musical balance. For 141a, credit one performance detail with its explained effect.
 
 - Error I. There are marks and a sky.
 

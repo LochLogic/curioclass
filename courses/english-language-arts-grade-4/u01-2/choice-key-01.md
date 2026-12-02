@@ -21,7 +21,7 @@ Prompt: Before the pocket passage, choose the comparison using like: treasure ch
 
 Answer: Treasure chest is the explicit comparison; a real ship is absent.
 
-Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: recognize one supplied comparison, not an explanation
+Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: recognize one supplied comparison, not an explanation | collect independently with the first November 12 span before any answer-bearing comparison practice or example
 
 Samples: Treasure chest is the explicit comparison; a real ship is absent. | A real ship.
 
