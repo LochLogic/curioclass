@@ -95,3 +95,7 @@ The vibrating ruler produces sound. Stopping its vibration stops its sound. Retu
 ## C-R41-receiver
 
 The untouched receiver moves during sound and rests during silence on separate supports. This comparison suggests sound causes vibration; a shared support leaves a direct contact route. Return day 43 Older-row response, five minutes per causal direction.
+
+## C-R41-signal
+
+The sender operates a light or sound device. The distant receiver detects its signal and interprets the agreed message. Use the final five minutes of day 43 for a missing link.

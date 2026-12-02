@@ -16,7 +16,11 @@ The older dated entries are in [reviews/handoff-history-2026-12-01.md](reviews/h
   New orphans never fail the gate. Every passing push to main deploys (.github/workflows/site.yml); no course is
   shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go live first, on Cory's word.
 - **Green means read.** Read stamps are on (later.csv L182; AGENTS.md, "Reads and stamps"). Each layer turns green
-  only from a passing read stamped on its exact files, and the Dashboard shows the seven workflow colors.
+  only from a passing read stamped on its exact files, and the Dashboard shows the workflow colors, plus triaged, fix PR
+  open and fix merged after a failed read (2026-12-02).
+- **Work board** (2026-12-02): curioclass.org/ops is the Desk Dashboard, Stage by stage included, rebuilt from main on
+  every deploy (scripts/ops_board.py, noindex, unlisted, no question cards). It needs no hand refresh; the Desk
+  itself still does. The night run's 308 unfiled failed reads were filed with `stamp.py sweep --write`.
   [GREEN-PLAN.md](GREEN-PLAN.md) is superseded by this.
 - **Course chain test: Arts and Music** (2026-12-02, AGENTS.md "Course chain", scripts/chain.py). Its 20 courses
   run top down from their progression slices; the gate locks layers below one that is not green, and the chain
