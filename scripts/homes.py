@@ -7,7 +7,7 @@
 
 Patterns are globs over repository paths: `*` stays inside one folder, `**` crosses folders, `?` is one character,
 `[...]` a character class. The first row that matches wins, so specific rows come before general ones.
-Kinds: source, generated-ignored, generated-committed, state, frozen, never-touch, blind (never opened by any writer),
+Kinds: source, generated-ignored, generated-committed, state, never-touch, blind (never opened by any writer),
 pilot (the math 4 pilot: blind to the plan briefs, open to math course runs), stray (inside a course home but not one
 of its kinds of file: a layout line until it is moved).
 Readers: lint.py (never-touch and generated guards), the index's layout report, turn.py (never-touch), and the
@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / 'data' / 'homes.csv'
-KINDS = ('source', 'generated-ignored', 'generated-committed', 'state', 'frozen', 'never-touch', 'blind', 'pilot',
+KINDS = ('source', 'generated-ignored', 'generated-committed', 'state', 'never-touch', 'blind', 'pilot',
          'stray')
 
 
@@ -165,8 +165,8 @@ def self_test():
     assert not bad, 'unknown kinds: %s' % [r['pattern'] for r in bad]
     for path, want in [('courses/math-grade-3/u01-1/d001.md', 'source'), ('docs/courses/math-4/DEFAULTS.md', 'pilot'),
                        ('docs/courses/biology/section-skeletons/s01.md', 'generated-ignored'),
-                       ('closet/words/a.html', 'never-touch'), ('data/media-manifest.txt', 'state'),
-                       ('data/modules/x.json', 'frozen'), ('docs/reviews/ela-6-x.md', 'blind'),
+                       ('docs/Return/a.md', 'never-touch'), ('data/media-manifest.txt', 'state'),
+                       ('data/modules/x.json', 'source'), ('docs/reviews/ela-6-x.md', 'blind'),
                        ('docs/BUILD-BOARD.md', 'generated-committed'), ('README.md', 'source')]:
         assert kind(path) == want, (path, kind(path), want)
     assert row_of('courses/biology/u01-1/d012a.md')['note'].startswith("a day's teaching")

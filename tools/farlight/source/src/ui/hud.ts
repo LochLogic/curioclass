@@ -19,6 +19,7 @@ export interface HudCallbacks {
   onToggleMute(): void;
   onTogglePhotoMode(): void;
   onToggleTouch(): void;
+  onToggleReducedMotion(): void;
   onLaunchGame(): void;
   onSelectQuality(tier: QualityTier): void;
 }
@@ -51,6 +52,7 @@ export class Hud {
   private campBtn!: HTMLButtonElement;
   private muteBtn!: HTMLButtonElement;
   private touchToggleBtn!: HTMLButtonElement;
+  private motionBtn!: HTMLButtonElement;
   private titleScreenEl!: HTMLElement;
   private gravityEl!: HTMLElement;
   private solarLabelEl!: HTMLElement;
@@ -104,6 +106,7 @@ export class Hud {
           <div class="sys-pills" style="justify-content:flex-end;margin-top:8px;" id="hud-qual-pills">
             <button class="pill-btn" id="btn-touch" title="Toggle Touch Controls">🎮</button>
             <button class="pill-btn" id="btn-photo" title="Photo Mode (H)">📸</button>
+            <button class="pill-btn" id="btn-motion" aria-pressed="false" title="Toggle Reduced Motion">Motion: Full</button>
             <button class="pill-btn" id="btn-mute">🔊 Sound</button>
           </div>
         </div>
@@ -149,6 +152,7 @@ export class Hud {
     this.campBtn = root.querySelector('#btn-camp')!;
     this.muteBtn = root.querySelector('#btn-mute')!;
     this.touchToggleBtn = root.querySelector('#btn-touch')!;
+    this.motionBtn = root.querySelector('#btn-motion')!;
     this.titleScreenEl = root.querySelector('#title-screen')!;
     this.gravityEl = root.querySelector('#hud-gravity')!;
     this.solarLabelEl = root.querySelector('#hud-solar-lbl')!;
@@ -158,6 +162,7 @@ export class Hud {
       callbacks.onLaunchGame();
     });
     this.touchToggleBtn.addEventListener('click', () => callbacks.onToggleTouch());
+    this.motionBtn.addEventListener('click', () => callbacks.onToggleReducedMotion());
     root.querySelector('#btn-photo')!.addEventListener('click', () => callbacks.onTogglePhotoMode());
     this.controlsEl = root.querySelector('#hud-controls')!;
 
@@ -207,6 +212,13 @@ export class Hud {
 
   setTouchActive(enabled: boolean): void {
     this.touchToggleBtn.classList.toggle('active', enabled);
+  }
+
+  setReducedMotion(enabled: boolean): void {
+    this.root.classList.toggle('reduced-motion', enabled);
+    this.motionBtn.textContent = enabled ? 'Motion: Calm' : 'Motion: Full';
+    this.motionBtn.classList.toggle('active', enabled);
+    this.motionBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
   }
 
   isTitleVisible(): boolean {

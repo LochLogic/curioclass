@@ -11,7 +11,7 @@ item_ids: s03-P53-compare
 
 Name: __________ Date: __________
 
-Complete evidence notes for both criteria and conditions, including one failure-linked possible change.
+Compare both codes in both conditions using accuracy, time, and the limits. Say what remains unknown. If a run failed, suggest a change that addresses it. Explain how to test it. If all passed, name and justify a new condition to test.
 
 Both systems:
 
@@ -20,10 +20,8 @@ Both systems:
 | Accuracy | | |
 | Duration | | |
 
-Failure: ____________________ Change: ____________________
+Limit of our tests: ____________________
 
-Why: ____________________
-
-Further test: ____________________
+Next test and why: ____________________
 
 Peer's question: ____________________ My response: ____________________

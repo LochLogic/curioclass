@@ -12,7 +12,7 @@ exit: half
 
 Name: ____________________
 
-Invented for practice. A desk sender needs WAIT and COME messages across a room. Only paper and one flashlight are available. The receiver distinguishes shapes but cannot count repeated displays. Draw two complete visual solutions meeting this limit.
+Invented for practice. A desk sender needs to send WAIT and COME across a room. Only paper and one flashlight are available. The receiver can tell shapes apart. The receiver cannot count repeated displays. Draw two complete visual codes. Show how the receiver knows one message has ended before the next begins.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

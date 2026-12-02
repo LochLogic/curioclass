@@ -12,21 +12,27 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 ## s03-X42
 
-Show local spot motion at two moments and a separate onward pattern arrow. Accept tentative mechanisms; do not score initial accuracy.
+The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented.
 
-Diagnostic letters: A.
+Mark whether the spot and the pattern are each shown at two moments. | Use shown, shown with help, or not yet seen for each. | Record initial motion ideas separately for feedback. | Shape: one initial two-moment rope model.
+
+Meets: The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented. | Does not meet: Only one moment or only the spot is drawn; the missing feature is not yet seen.
 
 ## s03-X43
 
-B has greater amplitude and wavelength than A. Its float moves farther up/down locally. Pattern and energy pass; the float stays near its marker.
+B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel.
 
-Diagnostic letters: A, B.
+Show both feature contrasts in the drawings. | Distinguish local float motion from traveling energy and cite an observation from the frames. | Shape: paired evidence-linked water models.
+
+Meets: B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X44
 
 Keep equal amplitude from rest and different peak spacing. Show local tag motion separately from onward pattern and energy.
 
-Diagnostic letters: A, B.
+Equal amplitude, unequal wavelength. | Local tag motion and separate traveling pattern and energy. | Shape: repair a comparative rope model.
+
+Meets: Keep equal amplitude from rest and different peak spacing. Show local tag motion separately from onward pattern and energy. | Does not meet: Wider peak spacing always makes waves taller. (error B).
 
 ## s03-P42-observe
 

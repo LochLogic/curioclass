@@ -47,10 +47,11 @@ REVIEWS = ROOT / 'docs' / 'reviews' / 'consolidation'
 PY = [sys.executable, '-X', 'utf8']
 NOISE = re.compile(r'\b\d+(\.\d+)?\s*(s|sec|seconds|ms)\b|elapsed|took ', re.I)
 FAILING = re.compile(r'\bFAIL\b|^(catalog|never-touch|generated|layout|style) ')
+ORPHAN = re.compile(r'\bFAIL orphans: ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes', 'stamp')
+             'plan_facts', 'homes', 'stamp', 'chain', 'page_length')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -86,7 +87,8 @@ def shared():
     return [('frame', ['scripts/frame.py', 'check']), ('index-reports', ['scripts/index.py', '--reports']),
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
             ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
-            ('plan-links', ['scripts/plan_facts.py', 'links'])]   # homes.py check runs inside index-reports (the layout report)
+            ('plan-links', ['scripts/plan_facts.py', 'links']),
+            ('page-length', ['scripts/page_length.py'])]   # report only: pictures that may print long, never FAIL   # homes.py check runs inside index-reports (the layout report)
 
 
 def selftests():
@@ -201,7 +203,7 @@ def exits(d):
 
 def compare_dirs(da, db, label, out_file=None, show=40):
     """Print what is new in run db against run da; return the number of failing findings."""
-    out, fails, notes = [], 0, 0
+    out, fails, notes, orphans = [], 0, 0, 0
     ea, eb = exits(da), exits(db)
     for g in sorted(set(ea) - set(eb)):
         out.append('== %s: GATE GONE (it ran in the baseline, not now)' % g)
@@ -212,10 +214,14 @@ def compare_dirs(da, db, label, out_file=None, show=40):
             fails += ea[g] == '0'
     for f in sorted(db.glob('*.txt')):
         before, now = lines(da / f.name), lines(f)
-        ca = sum(1 for l in before if FAILING.search(l))
-        cb = sum(1 for l in now if FAILING.search(l))
+        # an orphan (a piece no day leans on yet) never blocks: section runs write pieces before their days, so
+        # orphans are expected debt (orphan-merge rule, 2026-12-01). They are still listed, as "orphan" lines.
+        ca = sum(1 for l in before if FAILING.search(l) and not ORPHAN.search(l))
+        cb = sum(1 for l in now if FAILING.search(l) and not ORPHAN.search(l))
         extra = sorted(now - before)
-        bad = [l for l in extra if FAILING.search(l)]
+        bad = [l for l in extra if FAILING.search(l) and not ORPHAN.search(l)]
+        orph = [l for l in extra if ORPHAN.search(l)]
+        orphans += len(orph)
         head = []
         if cb > ca:
             head.append('failing lines %d -> %d' % (ca, cb))
@@ -224,12 +230,14 @@ def compare_dirs(da, db, label, out_file=None, show=40):
         if not extra and not head:
             continue
         fails += len(bad) + (1 if cb > ca and not bad else 0)
-        notes += len(extra) - len(bad)
+        notes += len(extra) - len(bad) - len(orph)
         out.append('== %s (%d new line(s), %d failing)%s%s' % (
             f.stem, len(extra), len(bad), '' if (da / f.name).exists() else ' [no baseline file]',
             ('; ' + '; '.join(head)) if head else ''))
-        out += ['  FAIL-NEW ' + l if FAILING.search(l) else '  note ' + l for l in extra]
-    out.append('%s: %d failing finding(s), %d new note line(s)' % (label, fails, notes))
+        out += ['  orphan ' + l if ORPHAN.search(l) else '  FAIL-NEW ' + l if FAILING.search(l) else '  note ' + l
+                for l in extra]
+    out.append('%s: %d failing finding(s), %d new note line(s), %d new orphan(s), not blocking'
+               % (label, fails, notes, orphans))
     if out_file:
         out_file.parent.mkdir(parents=True, exist_ok=True)
         out_file.write_text('\n'.join(out) + '\n', encoding='utf-8')

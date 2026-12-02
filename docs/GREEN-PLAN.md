@@ -1,5 +1,9 @@
 # Green plan: clear the yellow cells and cut the cost
 
+**Superseded 2026-12-01 by read stamps (later.csv L182; AGENTS.md, "Reads and stamps").** Green now comes only from
+a passing read stamped on the exact files, and the reads run on the Codex runner from `stamp.py queue`. Its token
+tests (Step 0) are not scheduled: ask Cory before starting them. Kept as the record of the 2026-11-30 plan.
+
 Written 2026-11-30 at Cory's request. **Cory approved Step 0, and the trial if its tests pass (2026-11-30). Nothing has
 started: it waits for the usage reset and Cory's word.** Begin at "Start here". Token numbers are estimates unless they say measured. The order of work stays in ROADMAP.md,
 the stages in COURSE-RUN.md, and the reads to resume in pipeline/HELD-READS.md. A cell turns green only when its real
@@ -50,7 +54,7 @@ misses are known: unresolved relations (289, all marked new); status (125) and o
 item; 130 open alignment defects; one review claim with no match; and 1,779 days with no grade-close read. Run the full
 gate again before fixing any, because these counts are old. I didn't count every bar in Quality, Tools or Saved for
 later, so **1,278 is the plan-flow count, not every yellow item on the dashboard.** Step 0 counts the rest. Of the 809
-tools, 92 are live. Most of the others haven't been built, and the tool catalog is frozen while curriculum comes first. Those
+tools, 92 are live. Most of the others haven't been built, and the tool catalog is deferred while curriculum comes first. Those
 colors wait for the tool track. A Saved for later row closes when its own trigger is met.
 
 ## 2. Cost and prompts

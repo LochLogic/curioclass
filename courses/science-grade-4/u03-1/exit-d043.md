@@ -12,9 +12,7 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
-
-Invented for practice. Use water records A and B. Draw both wave patterns with evidence labels about the float's movement.
+Invented for practice. Use the water records your teacher uncovers. Draw both patterns, marking height and peak spacing. Label how each float moves and what travels. Which observation supports your explanation?
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

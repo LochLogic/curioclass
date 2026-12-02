@@ -1,0 +1,86 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+1,2,s01-X1,Return,5,B,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+2,3,s01-X2,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+2,3,s01-X2,Return,5,B,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+3,4,s01-X3,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+3,4,s01-X3,Return,5,A,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+3,4,s01-X3,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+4,5,s01-X4,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+4,5,s01-X4,Return,5,A,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+4,5,s01-X4,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+5,6,s01-X5,Opening,5,,Pass back private cues face down. Hold the worked correction until both independent graphs have been collected.
+5,6,s01-X5,Compare,5,A,Use the distinct compare-scales case after the independent graph pair is collected.
+5,6,s01-X5,Compare,5,B,Use the distinct compare-scales case after the independent graph pair is collected.
+6,7,s01-X6,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+6,7,s01-X6,Return,5,A,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+6,7,s01-X6,Return,5,B,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+7,8,s01-X7,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+7,8,s01-X7,Return,5,A,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+7,8,s01-X7,Return,5,C,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+8,9,s01-X8,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+8,9,s01-X8,Return,5,A,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+8,9,s01-X8,Return,5,C,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+9,10,s01-X9,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+9,10,s01-X9,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+9,10,s01-X9,Return,5,F,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+10,11,s01-X10,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+10,11,s01-X10,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+10,11,s01-X10,Return,5,F,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+11,12,s01-X11,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+11,12,s01-X11,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+11,12,s01-X11,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+12,13,s01-X12,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+12,13,s01-X12,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+12,13,s01-X12,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+13,14,s01-X13,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+13,14,s01-X13,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+13,14,s01-X13,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+14,15,s01-X14,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+14,15,s01-X14,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+14,15,s01-X14,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+15,16,s01-X15,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+15,16,s01-X15,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+15,16,s01-X15,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+16,17,s01-X16,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+16,17,s01-X16,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+16,17,s01-X16,Return,5,F,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+17,18,s01-X17,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+17,18,s01-X17,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+17,18,s01-X17,Return,5,F,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+18,19,s01-X18,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+18,19,s01-X18,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+18,19,s01-X18,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+19,20,s01-X19,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+19,20,s01-X19,Return,5,D,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+19,20,s01-X19,Return,5,E,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
+20,22,s01-X20,Private,0,,Include the cue in the five-minute day 21 feedback packet return.
+20,22,s01-X20,Groups,0,,Include E20 in the same traced array used for the D/E/F rotation.
+1,2,Grade 2 graph retrieval cues,Return,5,C,Align the fresh comparison bars and isolate the unmatched part.
+4,5,Practice picture graph,Warm-up,0,,"Students keep their graph. Use a spare only where the original is missing, then extend the same record in Practice."
+6,7,Independent graph pair,feedback,5,,Return both dated originals with written cues prepared after class. Supply a private first attempt in Practice after absence.
+7,8,Independent graph pair with written feedback,Revision,10,,"Return a missed written cue privately, revise and retain the original, cue and dated revision."
+8,21,Independent graph pair with written feedback and revision,assessment,0,,Score both saved forms after class on day 21. Preserve missing evidence as a gap.
+19,20,s01-P19a and s01-P19b,Return,0,,Give the private story and array cue with the s01-X19 slip in the same five-minute distribution.
+21,22,End-of-unit assessment feedback,Private,5,,"One private packet includes the graph portfolio feedback, comparison and product checks and the day 20 cue."
+22,23,Fresh transfer written cue and hearing roster,Opening,5,,Return the private cue prepared after class. Prioritize waiting names when the first unit 2 partner practice starts; hear up to six at 45 seconds each.
+1,2,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+2,3,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+3,4,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+4,5,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+5,6,Practice hearing roster,Defense,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+6,7,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+7,8,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+8,9,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+9,10,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+10,11,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+11,12,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+12,13,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+13,14,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+14,15,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+15,16,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+16,17,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+17,18,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+18,19,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+19,20,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
+20,22,Practice hearing roster,Groups,0,,"Take two waiting names into each ten-minute rotation, 45 seconds each, and log only actual turns."

@@ -7,7 +7,7 @@
   "stage": "built",
   "recess": true,
   "sources": [
-    "Lichess puzzle database, https://database.lichess.org/#puzzles. Database exports are released under the Creative Commons CC0 license. The 45 puzzle IDs, FENs and UCI lines are exactly the set recorded in spec.md.",
+    "Lichess puzzle database, https://database.lichess.org/#puzzles. Database exports are released under the Creative Commons CC0 license. All 225 shipped puzzle IDs, FENs and UCI lines (9 classic acts, 9 themed acts and daily pool) are verified offline.",
     "Lichess/chess-puzzles, https://huggingface.co/datasets/Lichess/chess-puzzles. Licence at source: CC0 1.0. The spec's selection query used this official mirror.",
     "FIDE Laws of Chess, https://handbook.fide.com/chapter/E012023. Classic game rules, with original game wording. Automatic threefold and fifty-move draws follow the Recess spec.",
     "Illustrations generated with OpenAI gpt-image, edited for Curio Class",

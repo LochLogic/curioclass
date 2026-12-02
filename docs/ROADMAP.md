@@ -1,6 +1,6 @@
 # Roadmap
 
-Reworked 2026-11-22, brought current 2026-11-25, to match docs/PRODUCTION-PATH.md and docs/HANDOFF.md. The text it replaced is in
+Reworked 2026-11-22, brought current 2026-11-25 (state line 2026-12-01), to match docs/PRODUCTION-PATH.md and docs/HANDOFF.md. The text it replaced is in
 docs/archive/ROADMAP-history-2026-11-22.md (older history: docs/archive/ROADMAP-history-2026-11-11.md); nothing in
 either archive is current.
 
@@ -29,6 +29,10 @@ Tools by step: docs/BUILD-BOARD.md (`python -X utf8 scripts/board.py`). By stage
 Parked work: data/plans/later.csv. In one line, on 2026-11-25: all 52 core courses are planned down to units, days are
 written for kindergarten to grade 3 in science, social studies and ELA (science K to 3 signed off), Codex draft days
 for six more courses wait unread (L105), the consolidation's architecture work is done, and the site is live but not marketed.
+
+On 2026-12-01: work lands only by pull request (unit, lane and lead branches), every passing push to main deploys,
+green now means a passing read stamped on the exact files (L182), Codex reads every layer from `stamp.py queue` with
+science K to 3 first (the go-live pilot), and the math and science writing lanes run whenever Codex usage allows.
 
 ## The course work: the order
 
@@ -129,7 +133,7 @@ docs/agents/decisions/BASELINE.md.
 - **State.** Held since 2026-11-10: no Build, Refine or Codex queue builds, Community Plot Planner included. Live
   tools stay live as free-standing tools and claim no course coverage (BASELINE rule 26). The one exception is a fix
   that holds whatever happens (a wrong fact, a broken control on a live tool).
-- **Waits on.** The tool catalog is frozen until consolidation step 5 items 2 to 4 and 6 (CONSOLIDATION-PLAN.md), curriculum first: a course's key tools are built
+- **Waits on.** The tool catalog is deferred (not a focus, still editable) until consolidation step 5 items 2 to 4 and 6 (CONSOLIDATION-PLAN.md), curriculum first: a course's key tools are built
   or rebuilt at its finish (COURSE-RUN stage 7) for the sections that name them, live and verified, with print
   covering the rest. No tool is built or refined until a section plan names its job (FOUNDATION section 6). Science K to 3
   reached stage 7 and was signed off 2026-11-23 with print covering its tools.

@@ -1,5 +1,5 @@
 // Curio Class Recess shell: what every Recess game does the same way, and nothing else (docs/GAMES.md).
-// Inlined by scripts/bundle_tool.py from <script src="kit:recess"></script> with <link rel="stylesheet" href="kit:recess">.
+// Inlined by scripts/bundle_tool.py from kit:recess (script and stylesheet tokens).
 // The game owns its whole world (board, art, motion, sound design). The shell owns only: the corner controls (Undo,
 // Restart, Sound, Motion, Scores), stars and personal bests per level, the 3-letter local high score board, the
 // win card, a seeded daily puzzle, a few synth sounds and a particle burst. Everything saves on this device only.
@@ -145,18 +145,42 @@ const Recess = (() => {
   }
 
   // ---------- cards: win, initials, scores ----------
-  let lastFocus = null;
+  let lastFocus = null, inerted = [];
   function card(build) {
     close();
     lastFocus = document.activeElement;
     const veil = el('div', 'rc-veil'), c = el('div', 'rc-card'); c.setAttribute('role', 'dialog'); c.setAttribute('aria-modal', 'true');
-    build(c); veil.append(c); document.body.append(veil);
-    veil.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    build(c); veil.append(c);
+    inerted = [...document.body.children].filter(n => !n.inert);
+    inerted.forEach(n => { n.inert = true; });
+    document.body.append(veil);
+    veil.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key === 'Tab') {
+        const items = [...c.querySelectorAll('button,input,select,textarea,a[href],[tabindex]:not([tabindex="-1"])')]
+          .filter(n => !n.disabled && n.getClientRects().length);
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (!c.contains(document.activeElement) || (!e.shiftKey && document.activeElement === last)) {
+          e.preventDefault(); first.focus({preventScroll: true});
+        } else if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault(); last.focus({preventScroll: true});
+        }
+      }
+    });
     veil.addEventListener('click', e => { if (e.target === veil) close(); });
     const f = c.querySelector('[data-first]') || c.querySelector('button'); if (f) f.focus();
     return c;
   }
-  function close() { const v = document.querySelector('.rc-veil'); if (v) { v.remove(); if (lastFocus && lastFocus.focus) lastFocus.focus(); } }
+  function close() {
+    const v = document.querySelector('.rc-veil');
+    if (v) {
+      v.remove();
+      inerted.forEach(n => { n.inert = false; });
+      inerted = [];
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+  }
   const starRow = n => { const r = el('div', 'rc-starrow'); r.setAttribute('aria-label', `${n} of 3 stars`); for (let i = 0; i < 3; i++) { const s = el('span', i < n ? 'on' : '', '★'); s.style.setProperty('--i', i); r.append(s); } return r; };
 
   function win({score, stars: n = 0} = {}) {

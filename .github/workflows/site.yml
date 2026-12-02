@@ -2,7 +2,8 @@
 #
 # gate    every push to main and every pull request. Runs `gate.py --all` on this commit and on the commit that is
 #         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
-#         failing lines: the known debt (31 of 387 gates on 2026-12-01) does not block, anything worse does.
+#         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
+#         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
 #         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
@@ -25,6 +26,9 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: read
+      pull-requests: read   # only to read the chain-override label
     concurrency:
       group: gate-${{ github.ref }}
       # a pull request: a new push replaces the old run. main: the running gate finishes and only the newest waiting
@@ -41,6 +45,24 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
+      - name: Course chain lock
+        # Arts and Music (the chain test, scripts/chain.py): a change may reach a layer only while every layer above
+        # it is green on the base. A pull request is checked against its base, a push to main against the commit
+        # before it (two pull requests that each passed can still race; the push check catches that one). The label
+        # chain-override (the owner's call, for a safety fix) turns a refusal into a report.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$PR_BASE" ]; then base="$PR_BASE"; else base="$BEFORE"; fi
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
+            echo "chain lock: no base commit; skipped"; exit 0; fi
+          flag=""
+          if [ -n "$PR" ] && gh api "repos/${{ github.repository }}/issues/$PR/labels" --jq '.[].name' | grep -qx chain-override; then
+            flag="--report-only"; fi
+          python -X utf8 scripts/chain.py lock --base "$base" $flag
       - name: Pick the commit to compare against
         id: base
         env:

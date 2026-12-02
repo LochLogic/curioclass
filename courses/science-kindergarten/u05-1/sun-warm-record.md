@@ -19,12 +19,14 @@ The teacher sets out the afternoon pairs after the lesson, photographs them and 
 
 ## When there is no sun, or a surface is too hot
 
-Use the dated records alone and say aloud that they are records of another day, weaker than touching because the hand cannot feel a picture. A surface that feels hot or uncertain to the teacher is never offered to a child. The teacher checks first and replaces it with the record.
+Show the morning halves of the published reserve cards (concrete, dirt, grass and a metal bench seat; cards 1 to 4 in cards-assessment-warmth.md) and say aloud that someone else measured them with a heat reader, and that a picture is weaker than touching. Sand and water are compared only on a live sunny day: they wait for the next sunny look. A surface that feels hot or uncertain to the teacher is never offered to a child; the teacher checks first and uses the reserve cards instead.
 
-## Day 52: the class surface-observation records
+## Day 52
 
-The class records from days 44 to 48 are kept unchanged on the wall and read back in the closing explanation. The unfamiliar dated cards for the held-back items are separate and are made from a place withheld from teaching (see cards-assessment-warmth.md).
+The class records from days 44 to 48 stay unchanged on the wall and are read back in the closing explanation. The held-back cards for the end-of-unit items are the afternoon halves of the same published cards, with cards U and T, never shown in teaching.
 
 ## Teacher background
 
-Sunlight reaching a surface warms it. Surfaces differ and the hand tells only warmer, cooler or about the same. A shaded sample is warmed less because the sunlight is blocked, not because it is cold. Dark and hard surfaces in direct sun, such as pavement or metal, can burn even on a mild day (read 2026-11-19, CPSC playground burn fact sheet), so the teacher touches first and children touch briefly.
+Sunlight reaching a surface warms it. The hand tells only warmer, cooler or about the same. A shaded sample is warmed less because the sunlight is blocked, not because it is cold. Dark and hard surfaces in direct sun can burn even on a mild day (read 2026-11-19, CPSC playground burn fact sheet): in the published bus-stop records, sunny dirt, concrete and pavement reached about 60 °C in the afternoon. That is why the teacher touches first and children touch only cleared surfaces, briefly, with the back of a hand.
+
+**Source.** Dzyuban, Y., Hondula, D. M., Coseo, P. J. and others (2022). "Public transit infrastructure and heat perceptions in hot and dry climates." International Journal of Biometeorology 66, 345 to 356. https://doi.org/10.1007/s00484-021-02074-4. CC BY 4.0. Table 3, mean surface temperatures in sun and shade. We turned the temperatures into warmer and cooler and dropped asphalt, which has no shade value.

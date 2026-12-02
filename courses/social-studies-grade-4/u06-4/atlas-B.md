@@ -9,9 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Use the source layers to make one new map. Include title, north, key and matching scale.
 
-![One source layer](atlas-B-water.svg)
+![One source layer](atlas-B-layer1.svg)
 
-![One source layer](atlas-B-wetland.svg)
+![One source layer](atlas-B-layer2.svg)
 
 ![Blank response](atlas-B-response.svg)
 
