@@ -11,7 +11,7 @@ TEACHER ONLY. Keep off child pages and displays. Hypothetical cases and supplied
 
 Write feedback before day 41. After revision, record each component as shown, shown with help or not yet seen. Shown means independent explanation meeting its components; content coaching means shown with help. Note unavailable opportunities separately. No total or second scale. Keep day 36 observations and portfolio unchanged. Allow thirty minutes for day 39 feedback, twenty for day 40, twenty for revised components.
 
-Routing: errors A to D, motion; E to H, O and P, paths; I to L, resources. More than ten of thirty prioritizes the existing visit, no added meeting. One priority group and one main repair per child. Readiness M/N use day 43's reserved five minutes per direction. Review the written grade 1 models and reteach individual gaps. The ruler demonstrates vibration producing sound, separate-support records sound producing vibration.
+Routing: errors A to D, motion; E to H, O and P, paths; I to L, resources. More than ten of thirty prioritizes the existing visit, no added meeting. One priority group and one main repair per child. Readiness M/N use day 43's reserved five minutes per direction. Review the written grade 1 models and reteach individual gaps. The ruler demonstrates vibration producing sound, separate-support records sound producing vibration. For C-R41-signal, look for a sender operating a light or sound device and a distant receiver interpreting its agreed meaning. A gap selects the final five-minute day 43 response.
 
 
 
