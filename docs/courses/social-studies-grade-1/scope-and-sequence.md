@@ -78,7 +78,7 @@ full); the writing row three.
 
 Why groups need a fair way to decide, with talk to agreement and a vote compared on two class cases (day 32), and what
 an election is (33), then a secret-ballot class election of a leader for a pretend class job from two made-up
-candidates, weighed by unit 3's qualities (34). An election always chooses a leader; a vote on a matter is a vote. Elected leaders, government and its services, terms and re-election, and Native nations'
+candidates, weighed by unit 3's qualities (34). In these two cases the class elects a captain and takes a vote on an activity. A public election can also decide a ballot question. Elected leaders, government and its services, terms and re-election, and Native nations'
 elected leaders today follow (35 to 37), then a re-election judgment and the written answer to the compelling
 question, choosing a fair way for a given situation (38 and 39).
 
