@@ -463,7 +463,7 @@ s03-A4b,Take objects to save context.,,,F,Removal can break location association
 s03-A5a,My favorite route must be right.,,,H,Preference is not evidence.
 s03-A5b,Two titles are enough.,,,I,Each maker contributes a relevant detail.
 s03-A5b,Two details from Pigati count as two makers.,,,I,One maker is not multiple sources.
-s03-A5c,I like old things.,,,N,Interest does not explain another person's need.
+s03-A5c,I like old things.,,,N,Personal interest does not explain how the unit question could help someone else.
 s03-R1,"12,350 years ago is earlier than 16,800 years ago.",,,A,The camp date is farther back in time than the date the valley opened.
 s03-R1,The find identifies its path.,,,B,Presence north of the valley does not show a crossing through it.
 s03-R2,Keep the best-looking sample.,,,F,Every sample needs context.
@@ -548,7 +548,7 @@ s03-P59-M,Only the title.,,,F,Contrast with the specific recorded detail or labe
 s03-P59-C,Every nation has one author.,,,L,Contrast with the specific recorded detail or label; descriptive feedback.
 s03-P59-S,Notice is the detail.,,,I,Contrast with the specific recorded detail or label; descriptive feedback.
 s03-P59-F,Everything is perfect.,,,H,Contrast with the specific recorded detail or label; descriptive feedback.
-s03-R4N,Old rooms are interesting.,,,N,Interest does not explain how a wrong location could affect protecting evidence during repair.
+s03-R4N,Old rooms are interesting.,,,N,Interest alone gives no reason the caretaker needs to know how people used the hall.
 s04-X60-1,Which ship looks prettiest?,,,R,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
 s04-X60-2,I like ships.,,,R,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
 s04-X61-1,The nail tells everyone's thoughts.,,,B,"Predicted, untested. Judge evidence separately from spelling; permit dictation."

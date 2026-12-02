@@ -104,11 +104,11 @@ Look for: Uses a visible reference in this photograph to explain the earthwork's
 
 Shape: Explain the scale of the held earthwork using a visible feature.
 
-Samples: The people are tiny beside the earthwork, so I can tell it rises far above them. | It names every builder's nation.
+Samples: The long stairs rise from low ground to the top of the earthwork, so it must be very tall. | It names every builder's nation.
 
 ## s03-X53b
 
-Hunter's public account links Osage ancestors to the Cahokia and St. Louis area, so the place is part of the nation's ancestral history. Accept a supported paraphrase credited to Hunter or the Osage Nation.
+Hunter's public account links Osage ancestors to the Cahokia and St. Louis area, so the place is part of the nation's ancestral history. Accept a supported paraphrase credited to Hunter or the Osage Nation. Credit the ancestral connection on its own. Treat any claim that the Osage are the only descendants of Cahokia's builders as unsupported by this account.
 
 Look for: Explains the Osage ancestral relationship using the detail in Hunter's account.
 

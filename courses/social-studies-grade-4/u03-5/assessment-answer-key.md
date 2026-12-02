@@ -58,6 +58,8 @@ Samples: Mesa Verde: Southwest; Cahokia: Eastern Woodlands. | The two groups for
 
 A2b through A2e each have two independent components, the name and the visible detail. On C, “a pottery jar with two handles” shows the name. The photo shows no two handles, so mark the detail not yet seen. An accurate detail can also earn credit with the wrong name.
 
+For images B to E, read only their printed labels. Offer enlargement or verbatim scribing. Record any detail an adult supplies as content help.
+
 A shaped stone point or tool. Credit the name independently of a tapered shape, worked edge or another accurate visible detail.
 
 Look for: Accurate object name | Accurate visible detail.
@@ -78,7 +80,7 @@ Samples: A pot with a round body. | It proves everyone's beliefs.
 
 ## s03-A2d
 
-An earthwork or mound. Credit the name independently of the raised shape, sloping sides or another accurate visible detail.
+An earthwork or mound. Credit the name independently of sloping sides, a broad top or another accurate visible detail.
 
 Look for: Accurate structure name | Accurate visible detail.
 

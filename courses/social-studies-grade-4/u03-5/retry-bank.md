@@ -18,7 +18,7 @@ Teacher only. Use student Side 2 of d059.md as the cut master. Keep it covered d
 | Culture grouping versus government (D) | R2D | Uses the given key to explain what the grouping can show. |
 | Continuing self-government (G) | R3 | Uses a named authority of the Council to explain continuity. |
 | Linking source details to a claim (H) or using two relevant details (I) | R4 | Connects each record's detail to the supplied claim. |
-| Why accuracy matters to the reader (N) | R4N | Explains how the inaccurate record could affect the named reader's action. |
+| Why a historical question matters to someone else (N) | R4N | Explains one concrete reason knowing how people used the hall long ago matters to the caretaker. |
 
 Include the complete record on the chosen strip. The child answers on the strip or directs a scribe. Retain the response with the private feedback and record. Use assessment-answer-key-2.md to mark the retry.
 

@@ -16,7 +16,7 @@ Great Rivers Country; date not supplied; public domain.
 
 Osage Geography: Hunter's account links Osage ancestors with the Cahokia/St. Louis area.
 
-Source 53E, 2013; original secular summary, not exclusive descent.
+Source 53E, 2013; original summary.
 
 Name: __________________
 

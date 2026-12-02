@@ -21,7 +21,7 @@ Source 52A; original summary of the Pueblo's own page.
 
 Name: __________________
 
-What material evidence survives in this site view?
+What material evidence survives in this Mesa Verde photo?
 
 ________________________________________________________
 

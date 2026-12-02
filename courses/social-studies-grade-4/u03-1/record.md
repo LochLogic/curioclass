@@ -88,12 +88,12 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-A4b | 1: Evidence preservation linked to a valid reason | _____ | _____ | _____ |
 | s03-A4b | 2: Uses the film record to explain why Mesa Verde matters to living descendants. | _____ | _____ | _____ |
 | s03-A5a | 1: Claim answers how we know | _____ | _____ | _____ |
-| s03-A5a | 2: Reasoning connects both details | _____ | _____ | _____ |
+| s03-A5a | 2: Reasoning links the details given; leave any missing detail's link unobserved | _____ | _____ | _____ |
 | s03-A5a | 3: Justified limit. | _____ | _____ | _____ |
 | s03-A5b | 1: First named maker with a relevant detail | _____ | _____ | _____ |
 | s03-A5b | 2: Different second named maker with a distinct relevant detail. | _____ | _____ | _____ |
-| s03-A5c | 1: Another user named | _____ | _____ | _____ |
-| s03-A5c | 2: Accuracy linked to their need. | _____ | _____ | _____ |
+| s03-A5c | 1: Person or group named | _____ | _____ | _____ |
+| s03-A5c | 2: Specific use for knowing how we learn about earlier people. | _____ | _____ | _____ |
 | s03-R1 | 1: Correct comparison of camp date and valley opening | _____ | _____ | _____ |
 | s03-R1 | 2: Uses location to explain why the camp cannot establish a crossing. | _____ | _____ | _____ |
 | s03-R2 | 1: Proposes a record linked to each sample that identifies its deposit. | _____ | _____ | _____ |
@@ -102,7 +102,7 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-R3 | 1: Links the Council's stated negotiating power to a continuing, self-governing Hopi nation. | _____ | _____ | _____ |
 | s03-R4 | 1: Repair detail connected | _____ | _____ | _____ |
 | s03-R4 | 2: Later use detail connected. | _____ | _____ | _____ |
-| s03-R4N | 1: Explains one concrete effect of an inaccurate location on the caretaker's decision. | _____ | _____ | _____ |
+| s03-R4N | 1: Explains one concrete reason knowing how people used the hall long ago matters to the caretaker. | _____ | _____ | _____ |
 
 Observation rotation: names 1 to 6; 7 to 12; 13 to 18; 19 to 24; 25 to 30. Record the date and any passed public turn. Everyone submits paper. Six single 45-second observations take 4.5 minutes; parallel pairs need 1.5 minutes for one turn each.
 

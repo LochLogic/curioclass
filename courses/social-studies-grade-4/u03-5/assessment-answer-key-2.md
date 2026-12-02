@@ -10,7 +10,7 @@ credit: Curio Class original text; image credits accompany images.
 
 Teacher only. Keep separate from child packets.
 
-Use shown, shown with help, or not yet seen for each record.md component. Record access separately from content help; leave unobserved cells blank. Never total labels. Full look-fors and two samples per item remain in the item data and daily generated answer keys.
+For each record.md component, use shown, shown with help, or not yet seen. Leave unobserved cells blank. Record access separately from content help. Never total labels.
 
 ## s03-A4a
 
@@ -34,9 +34,9 @@ Samples: Keeping material in place lets people check how it was used. Descendant
 
 ## s03-A5a
 
-Give a defensible claim about how we know, connect each submitted detail to the claim, and give a justified limit. The Mesa Verde National Park film record may support a claim about learning from descendants about ancestral places. The card does not give a speaker's words or establish an archaeological date. Score links only here. A5b scores maker and detail separately.
+Give a defensible claim about how we know and a justified limit. Judge each detail's link even if its maker is missing. Leave a missing detail's link unobserved. With no details, leave reasoning blank. The film record can support learning from descendants about ancestral places. It gives neither a speaker's words nor an archaeological date. A5b alone scores makers and details.
 
-Look for: Claim answers how we know | Reasoning connects both details | Justified limit.
+Look for: Claim answers how we know | Reasoning links the details given; leave any missing detail's link unobserved | Justified limit.
 
 Shape: Make and explain a bounded claim from held evidence.
 
@@ -44,7 +44,7 @@ Samples: Records and dates tell us about earlier people. Pigati's footprints sho
 
 ## s03-A5b
 
-Credit a distinct relevant detail accurately attributed to each of two different makers. Accept Mesa Verde National Park for its film record about descendants speaking about Mesa Verde. The film record and the park's picture label do not count as different makers. Judge links in A5a only. Credit each maker-and-detail component even when its link is missing.
+Credit one distinct, relevant detail accurately attributed to each of two makers. Count the Mesa Verde National Park film record and photo as one maker. Score each missing maker or detail once here. Credit each complete maker-and-detail component even if its link is missing. A5a scores links.
 
 Look for: First named maker with a relevant detail | Different second named maker with a distinct relevant detail.
 
@@ -54,9 +54,15 @@ Samples: Pigati's team reports dated footprints. Pedersen's team reports when th
 
 Worked marking example. “Dated records help us learn who was here. Pigati reports old footprints, which show that people were there then. Pedersen reports later food-supporting conditions. Neither traces a whole journey.” A5a shows the claim and limit, but leaves the reasoning cell not yet seen: the paragraph does not connect Pedersen's detail to the claim. A5b shows both maker-and-detail cells. Other defensible links and limits earn credit.
 
+With one attributed detail and a sound link, A5b shows one cell and marks the other not yet seen. In A5a, the given link is shown and the missing detail's link is unobserved.
+
 ## s03-A5c
 
-Names a descendant, teacher, writer or learner and an evidence-based need for accuracy.
+Accept any person or group and a specific use for knowing how we learn about earlier people. General praise for accuracy does not explain that use.
+
+Look for: Person or group named | Specific use for knowing how we learn about earlier people.
+
+Samples: A museum guide can explain to visitors how objects help us learn about earlier people. | I like old things.
 
 ## s03-R1
 
@@ -106,12 +112,12 @@ Replaced beams and later usable rooms together support continued use, not every 
 
 ## s03-R4N
 
-A wrong location could send the caretaker to the wrong section or lead to covering marks left by earlier people. Accept any concrete consequence for protecting or checking the wall marks during repair.
+Accept any concrete use the caretaker could make of knowing how earlier people used the hall. For example, the answer could help the caretaker choose which features to protect during repairs or explain the hall's history to visitors.
 
-Look for: Explains one concrete effect of an inaccurate location on the caretaker's decision.
+Look for: Explains one concrete reason knowing how people used the hall long ago matters to the caretaker.
 
-Shape: Explain a reader's need for accurate evidence from a held maintenance record.
+Shape: Explain why a held historical question matters to the caretaker.
 
-Samples: The caretaker might repair over the old marks and cover them up. Then people could not study them. | Old rooms are interesting.
+Samples: Knowing how people used the hall could help the caretaker decide which features to preserve during repairs. | Old rooms are interesting.
 
-Inspect six retries during day 59 Reflection. Mark the remaining papers after class. Return them with a private written move in the first minute of day 60 Return and repair. Use retry-bank.md to match a strip to the component. Leave any unobserved retry cell blank and keep an unmatched original component unresolved.
+Use retry-bank.md to assign strips. Check six retries during Reflection and the rest after class. Return papers with a private written move at day 60 Return and repair. Keep unmatched components unresolved.
