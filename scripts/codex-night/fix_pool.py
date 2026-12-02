@@ -627,6 +627,22 @@ def allowed_files(reports, align=True, owner=()):
     return files
 
 
+def read_nodes(reports):
+    """The stamp nodes the triaged reads covered (each triage's Source report, its read-hashes footer), for the PR body's
+    <!-- nodes: ... --> line that the Dashboard (stamp.open_prs) uses to show the fix PR as open on those nodes."""
+    import json
+    out = []
+    for name in reports:
+        t = (REPORTS / name).read_text(encoding='utf-8-sig', errors='replace')
+        m = re.search(r'^Source:\s*(\S+)', t, re.M)
+        src = REPORTS / re.split(r'[\\/]', m.group(1).strip())[-1] if m else None
+        if src and src.exists():
+            f = re.search(r'<!-- read-hashes (\{.*\}) -->', src.read_text(encoding='utf-8-sig', errors='replace'))
+            if f:
+                out += [n for n in json.loads(f.group(1)) if n not in out]
+    return out
+
+
 def worktree(k):
     wt = Path(r'S:\CurioClass-fix-%s' % k)
     if not (wt / '.git').exists():
@@ -795,6 +811,9 @@ def run_fix(tag, row, k, resume=False):
                           % (what, ', '.join(reports), source, tag,
                              ('\n\nOwner items applied (decided by Claude under Lemay\'s delegation, 2026-12-02):\n' + '\n'.join('- ' + d for d in dec_lines)) if dec_lines else '',
                              rep.name, len(kept), ', '.join(reverted) or 'none'))
+        nodes = read_nodes(reports)
+        if nodes:
+            pr_body += '\n<!-- nodes: %s -->\n' % ', '.join(nodes)
         code, url = gh('pr', 'create', '--base', 'main', '--head', branch, '--title',
                        'Progression fixes (%s): %s' % (what, source), '--body', pr_body, cwd=wt)
         url = (re.findall(r'https://github\.com/\S+/pull/\d+', url) or [url])[-1]
