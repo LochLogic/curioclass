@@ -3,6 +3,9 @@
 Read this first, whatever model you are. Curio Class is a free K-12 curriculum and tools site. Several workers
 (Codex, Claude on more than one account, people) work in this one repository.
 
+Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
+that bind every job; the rest of this page is for the lead and the course lanes.
+
 ## The gate
 
 One command checks a course: `python -X utf8 scripts/gate.py --course <course>`. It runs the plan, lesson, unit

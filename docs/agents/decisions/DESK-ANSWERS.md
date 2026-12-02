@@ -2478,3 +2478,12 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   and on file from before the plan (desk/desk.html legend, plan_flow.py docstring). "Live" is not a cell color yet:
   no course is live, and the grade close and course finish nodes already carry it. A progression grade's stamp hashes
   only that grade's rows. The un-green cells became 956 Codex read lines (`stamp.py queue`), science K to 3 first.
+
+## 2026-12-02: Open work for outside workers goes on GitHub Issues (Lemay, in chat)
+
+- Outside workers (people, or an AI agent such as Gemini with no repository context) find work on the GitHub issues
+  board, label `outside-ok`, because that is where a stranger looks and it sits beside the code. Each issue names its
+  goal, files in scope, what is off-limits and when it is done; the worker branches `outside/<n>-<name>` from a fresh
+  main and opens a pull request saying "Closes #n". The rules live in CONTRIBUTING.md, "Taking an issue". Course
+  content and lane work are never outside tasks; later.csv stays the lead's list, and an item moves to an issue only
+  when it is self-contained.

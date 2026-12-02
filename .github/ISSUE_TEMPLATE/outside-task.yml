@@ -1,0 +1,48 @@
+name: Outside task
+description: A self-contained piece of work someone new (a person or an AI agent) can pick up.
+labels: ["outside-ok"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write it for a stranger with no context. Anyone who takes it follows CONTRIBUTING.md, "Taking an issue".
+        Never file course content (courses/, data/plans/, library/) or lane work as an outside task.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is done, and why it matters. Two or three sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Files in scope
+      description: The exact paths or globs the work may change. Anything not listed is off-limits.
+      placeholder: "tools/ripple/source/src/**"
+    validations:
+      required: true
+  - type: textarea
+    id: offlimits
+    attributes:
+      label: Off-limits
+      description: Anything near the scope that must not change (in addition to the list in CONTRIBUTING.md).
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Read first
+      description: Files or docs to read before starting.
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checkable acceptance criteria, including which commands must pass.
+      placeholder: |
+        - [ ] ...
+        - [ ] python scripts/check_safety.py passes
+    validations:
+      required: true
