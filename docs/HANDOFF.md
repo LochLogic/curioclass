@@ -18,6 +18,11 @@ The older dated entries are in [reviews/handoff-history-2026-12-01.md](reviews/h
 - **Green means read.** Read stamps are on (later.csv L182; AGENTS.md, "Reads and stamps"). Each layer turns green
   only from a passing read stamped on its exact files, and the Dashboard shows the seven workflow colors.
   [GREEN-PLAN.md](GREEN-PLAN.md) is superseded by this.
+- **Course chain test: Arts and Music** (2026-12-02, AGENTS.md "Course chain", scripts/chain.py). Its 20 courses
+  run top down from their progression slices; the gate locks layers below one that is not green, and the chain
+  workflow keeps one issue per course with a sub-issue per layer. Lemay works it with Gemini as the writer, one pull
+  request at a time, starting at the progressions; reads come from Codex or Claude. Arts and Music lines come from
+  `chain.py queue`, not `stamp.py queue`.
 - **Codex reads.** The runner (night_reads.py v4, RUN-v4.md, in the project's shared files under
   curriculum/codex-night/) runs two pools on Cory's PC: `--only progression` (88 progression lines; findings go to
   Cory before any progression row changes) and `--only other` (key reads from queue.txt, then the go-live and plan
