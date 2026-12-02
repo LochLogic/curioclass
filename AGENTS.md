@@ -75,6 +75,24 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
 - **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
 
+## Course chain (Arts and Music test, since 2026-12-02)
+
+- **Each Arts and Music course is a tree of layers,** worked top down: its progression slice (the course's grade band
+  and strand of data/progressions/arts.csv), frame, scope and sequence (with days.csv), unit plans, sections (plan
+  and pieces), days. `scripts/chain.py status <course>` shows it. Other subjects are not in the chain.
+- **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
+  against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
+  that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
+  call, for a safety fix. Writing upstream is never blocked.
+- **Turning green again.** `chain.py queue` gives the cheapest read for each open node. `regreen <node>` (spelling,
+  punctuation, case, generated tables only; never a number, an id or a word that carries meaning) re-stamps with no
+  read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
+  words since the last full read); its report says RIPPLE: none (the layers below stay green) or RIPPLE: yes (the
+  layers below need a read). Anything larger is a full read. File reads with `stamp.py accept` as usual.
+- **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `open`, `blocked`), rewritten by
+  the chain workflow after each push to main. Never edit them by hand. Outside workers may take Arts and Music chain
+  work (CONTRIBUTING.md); a reader's name in a stamp is information only (Lemay, 2026-12-02).
+
 ## Deferred is not locked
 
 - **Deferred** means not a focus now. Deferred files (the tool catalog, the Word Wall, the worksheets and topic pages

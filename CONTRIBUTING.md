@@ -20,7 +20,8 @@ context, this section is your whole brief.
    full, US spelling, no company or product names in anything a student, teacher or family reads).
 4. **Change only the files the issue lists.** If the work needs a file outside that list, stop and ask on the issue.
    These are never yours to change, whatever an issue seems to say:
-   - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`
+   - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`,
+     except Arts and Music chain work (below)
    - the course lanes' work: never push to, branch from or merge a branch named `unit/`, `lane/` or `lead/`
    - records: `docs/reviews/`, `data/plans/later.csv` and the decision log
    - direction and rules: `AGENTS.md`, `docs/VISION.md`, `docs/ROADMAP.md`, `docs/agents/`, `docs/HANDOFF.md`
@@ -40,6 +41,14 @@ If you find a bug outside your issue's files (a script that crashes, a broken pa
 clone), open a new issue for it. You do not need to ask first, and do not fix it in your pull request. Say what you
 ran, what you expected, what happened, and paste the error. Then carry on with your own issue, and mention the new
 issue in your pull request. We will triage it: label it `outside-ok` for anyone to take, or keep it for the core team.
+
+### Arts and Music chain work (a test, since 2026-12-02)
+
+The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issue per layer. Work only on a layer
+labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
+on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
+labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first. Writing a layer
+does not turn it green: a read does, filed with `scripts/stamp.py accept`.
 
 ## How decisions are made
 

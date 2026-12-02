@@ -674,3 +674,16 @@ kbd {
 @media (max-width: 600px) {
   #ui-root.touch-active .bottom-bar { padding-bottom: 172px; }
 }
+
+/* Reduced motion: disable UI transitions, animations and button movement */
+#ui-root.reduced-motion *,
+#ui-root.reduced-motion *::before,
+#ui-root.reduced-motion *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+#ui-root.reduced-motion .pill-btn:hover:not(:disabled),
+#ui-root.reduced-motion .touch-btn.pressed {
+  transform: none;
+}

@@ -2522,3 +2522,17 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   data/homes.csv, scripts/homes.py, scripts/tool_bins.py (TOOL-BINS.md regenerated), HANDOFF.md, ROADMAP.md,
   GREEN-PLAN.md, RUNBOOK.md, PRODUCTION-PATH.md, CONSOLIDATION-PLAN.md, FOUNDATION.md, BASELINE.md rule 26 (c),
   later.csv L95.
+
+
+## 2026-12-02: Course chain, tested on Arts and Music (Lemay, in threads)
+
+- Each course is a tree of layers (progression slice, frame, scope and sequence, unit plans, sections, days); only a
+  layer whose layers above are all green may change. The gate enforces it from the read stamps (scripts/chain.py
+  lock); GitHub issues only mirror it (one per course, a sub-issue per layer). A tree per course, not a straight line,
+  and the whole Arts and Music subject from the progressions down, not one course.
+- A small upstream change re-greens cheaply: a mechanical check (spelling, punctuation, case, generated tables) or a
+  small-change read that says whether it ripples; the layers below reopen only on a ripple.
+- Outside workers may take Arts and Music chain work, as part of the test. The writer and reader are not checked
+  apart: Codex and Gemini both work on Lemay's PC, so a reader's name in a stamp is information only.
+- Edited in place: AGENTS.md (Course chain), CONTRIBUTING.md, HANDOFF.md, data/homes.csv (stamps.csv),
+  scripts/stamp.py, scripts/gate.py (self-test), .github/workflows/site.yml (lock step), .github/workflows/chain.yml.
