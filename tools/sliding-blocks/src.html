@@ -601,6 +601,55 @@
     *, *::before, *::after { transition: none !important; animation: none !important; }
   }
 
+  /* ==================== ACCESSIBILITY: FOCUS & PIECE OVERLAY ==================== */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  button:focus-visible,
+  .hold-card:focus-visible {
+    outline: 3px solid #ffe484;
+    outline-offset: 2px;
+  }
+
+  .board-a11y {
+    position: fixed;
+    z-index: 8;
+    pointer-events: none;
+  }
+
+  .piece-a11y {
+    position: absolute;
+    background: transparent;
+    border: 0;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+    pointer-events: none;
+    color: transparent;
+    font-size: 1px;
+  }
+
+  .piece-a11y:focus-visible {
+    outline: 3.5px solid #ffe484;
+    outline-offset: -1px;
+    box-shadow: 0 0 0 6px rgba(10, 6, 3, 0.72), 0 0 18px rgba(255, 224, 120, 0.75);
+  }
+
+  .piece-a11y.grabbed {
+    outline: 3.5px solid #fff2b2;
+    outline-offset: -1px;
+    box-shadow: 0 0 0 6px rgba(232, 168, 56, 0.55), 0 0 22px rgba(255, 224, 120, 0.9);
+  }
+
   /* ==================== RESPONSIVE ADJUSTMENTS ==================== */
   @media (max-width: 820px) {
     .makers-plate .brand-long { display: none; }
@@ -614,53 +663,59 @@
 </head>
 <body class="screen-splash">
 
-<canvas id="stage"></canvas>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<!-- Keyboard & Screen-Reader Piece Overlay (transparent, pointer-events: none so mouse/touch hit canvas) -->
+<div class="board-a11y" id="boardA11y" role="region" aria-label="Cargo Hold board"></div>
+
+<!-- Screen-Reader Live Announcements -->
+<div class="sr-only" id="srAnnounce" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <!-- Engraved Brass Maker's Plate -->
-<button class="makers-plate" id="btnPlate" title="Back to the title card">
-  <span class="rivet"></span>
+<button class="makers-plate" id="btnPlate" title="Back to the title card" aria-label="Back to Cargo Hold title screen">
+  <span class="rivet" aria-hidden="true"></span>
   <span class="brand-long">CURIO CLASS</span>
-  <span class="sep brand-long">·</span>
+  <span class="sep brand-long" aria-hidden="true">·</span>
   <span>CARGO HOLD</span>
-  <span class="rivet"></span>
+  <span class="rivet" aria-hidden="true"></span>
 </button>
 
 <!-- Top-Center Hold & Par HUD -->
-<div class="level-pill" id="levelPill">
-  <button class="level-nav" id="btnPrev" title="Previous Hold">‹</button>
+<div class="level-pill" id="levelPill" role="region" aria-label="Current hold status">
+  <button class="level-nav" id="btnPrev" title="Previous Hold" aria-label="Previous hold">‹</button>
   <div class="level-meta">
     <span class="level-num" id="hudNum">01</span>
     <span class="level-title" id="hudTitle">First Hatch</span>
   </div>
-  <span class="pill-sep"></span>
+  <span class="pill-sep" aria-hidden="true"></span>
   <div class="moves-readout" title="Slides used vs. Par">
     <span class="val" id="hudMoves">0</span>
     <span class="par" id="hudPar">/ 3</span>
   </div>
   <div class="stars-hud" id="hudStars" aria-label="Projected stars">
-    <span class="star lit">★</span>
-    <span class="star lit">★</span>
-    <span class="star lit">★</span>
+    <span class="star lit" aria-hidden="true">★</span>
+    <span class="star lit" aria-hidden="true">★</span>
+    <span class="star lit" aria-hidden="true">★</span>
   </div>
-  <button class="level-nav" id="btnNext" title="Next Hold">›</button>
+  <button class="level-nav" id="btnNext" title="Next Hold" aria-label="Next hold">›</button>
 </div>
 
 <!-- Top-Right Utility Controls -->
-<div class="controls-bar" id="controlsBar">
-  <button class="hud-btn" id="btnUndo" title="Undo last slide (Z)" disabled>
-    <span>↶</span><span class="btn-lbl">Undo</span><span class="key-hint">Z</span>
+<div class="controls-bar" id="controlsBar" role="toolbar" aria-label="Hold controls">
+  <button class="hud-btn" id="btnUndo" title="Undo last slide (Z)" aria-label="Undo last slide" disabled>
+    <span aria-hidden="true">↶</span><span class="btn-lbl">Undo</span><span class="key-hint" aria-hidden="true">Z</span>
   </button>
-  <button class="hud-btn" id="btnReset" title="Reset hold (R)">
-    <span>↺</span><span class="btn-lbl">Reset</span><span class="key-hint">R</span>
+  <button class="hud-btn" id="btnReset" title="Reset hold (R)" aria-label="Reset hold">
+    <span aria-hidden="true">↺</span><span class="btn-lbl">Reset</span><span class="key-hint" aria-hidden="true">R</span>
   </button>
-  <button class="hud-btn" id="btnHint" title="Lantern hint: shows one good next slide (H)">
-    <span>✦</span><span class="btn-lbl">Hint</span><span class="key-hint">H</span>
+  <button class="hud-btn" id="btnHint" title="Lantern hint: shows one good next slide (H)" aria-label="Show lantern hint">
+    <span aria-hidden="true">✦</span><span class="btn-lbl">Hint</span><span class="key-hint" aria-hidden="true">H</span>
   </button>
-  <button class="hud-btn" id="btnManifest" title="Hold Manifest (Esc)">
-    <span>☰</span><span class="btn-lbl">Holds</span>
+  <button class="hud-btn" id="btnManifest" title="Hold Manifest (Esc)" aria-label="Open Hold Manifest">
+    <span aria-hidden="true">☰</span><span class="btn-lbl">Holds</span>
   </button>
-  <button class="hud-btn active" id="btnSound" title="Toggle Sound (M)">
-    <span id="soundIcon">♪</span>
+  <button class="hud-btn active" id="btnSound" title="Toggle Sound (M)" aria-label="Sound" aria-pressed="true">
+    <span id="soundIcon" aria-hidden="true">♪</span>
   </button>
 </div>
 
@@ -668,10 +723,10 @@
 <div class="hold-caption" id="holdCaption"></div>
 
 <!-- Level Clear Banner -->
-<div class="clear-banner" id="clearBanner" role="dialog" aria-live="polite">
+<div class="clear-banner" id="clearBanner" role="dialog" aria-labelledby="clearTitle" aria-hidden="true" inert>
   <div class="clear-kicker" id="clearKicker">CHEST HAULED CLEAR</div>
   <h2 id="clearTitle">First Hatch</h2>
-  <div class="clear-stars" id="clearStars">
+  <div class="clear-stars" id="clearStars" aria-hidden="true">
     <span class="s">★</span><span class="s">★</span><span class="s">★</span>
   </div>
   <div class="clear-stats" id="clearStats">3 slides · Par 3</div>
@@ -683,14 +738,14 @@
 </div>
 
 <!-- Splash Screen -->
-<div class="splash-overlay active" id="splashOverlay">
+<div class="splash-overlay active" id="splashOverlay" role="dialog" aria-modal="true" aria-labelledby="splashTitle">
   <div class="splash-card">
     <div class="splash-crest">
-      <span class="rivet"></span>
+      <span class="rivet" aria-hidden="true"></span>
       <span>CURIO CLASS RECESS</span>
-      <span class="rivet"></span>
+      <span class="rivet" aria-hidden="true"></span>
     </div>
-    <h1 class="splash-title">Cargo Hold</h1>
+    <h1 class="splash-title" id="splashTitle">Cargo Hold</h1>
     <p class="splash-sub">
       Slide the crates and barrels around the ship's hold until the brass-bound sea chest sits in the square of daylight under the hatch.
     </p>
@@ -703,10 +758,10 @@
 </div>
 
 <!-- Hold Manifest (Level Picker) -->
-<div class="manifest-overlay" id="manifestOverlay">
+<div class="manifest-overlay" id="manifestOverlay" role="dialog" aria-modal="true" aria-labelledby="manifestTitle" aria-hidden="true" inert>
   <div class="manifest-panel">
     <div class="manifest-header">
-      <h2>Hold Manifest</h2>
+      <h2 id="manifestTitle">Hold Manifest</h2>
       <span class="manifest-total" id="manifestTotal">0 / 114 ★</span>
       <button class="btn-secondary" id="btnManifestClose" style="padding:6px 14px;font-size:12px;">Close</button>
     </div>
@@ -1715,6 +1770,160 @@
   let deckCache = null;
   let deckCacheKey = '';
 
+  // Keyboard & screen-reader overlay state
+  const boardA11y = document.getElementById('boardA11y');
+  const srAnnounce = document.getElementById('srAnnounce');
+  let grabbedIdx = -1;
+  const pieceButtons = new Map();
+  let lastAnnounceTimer = 0;
+
+  function announce(msg) {
+    if (!srAnnounce) return;
+    clearTimeout(lastAnnounceTimer);
+    srAnnounce.textContent = '';
+    lastAnnounceTimer = setTimeout(() => { srAnnounce.textContent = msg; }, 20);
+  }
+
+  function pieceKindName(p) {
+    if (p.kind === 'chest') return 'Brass Sea Chest';
+    if (p.kind === 'barrel') return 'Barrel';
+    if (p.kind === 'bale') return 'Canvas Bale';
+    if (p.kind === 'spar') return 'Long Spar';
+    if (p.kind === 'mast') return 'Iron Mast';
+    if (p.label) {
+      const pretty = p.label.charAt(0).toUpperCase() + p.label.slice(1).toLowerCase();
+      return `${pretty} Crate`;
+    }
+    return 'Wooden Crate';
+  }
+
+  function openDirectionsText(pieceIdx) {
+    const p = pieces[pieceIdx];
+    if (!p || p.fixed) return 'Fixed in place.';
+    const b = getSlideBounds(pieceIdx);
+    const dirs = [];
+    if (b.minX < p.x) dirs.push(`left ${p.x - b.minX}`);
+    if (b.maxX > p.x) dirs.push(`right ${b.maxX - p.x}`);
+    if (b.minY < p.y) dirs.push(`up ${p.y - b.minY}`);
+    if (b.maxY > p.y) dirs.push(`down ${b.maxY - p.y}`);
+    return dirs.length ? `Can slide ${dirs.join(', ')}.` : 'Boxed in.';
+  }
+
+  function describePiece(p, includeMoves = true) {
+    const pos = `column ${p.x + 1}, row ${p.y + 1}`;
+    const size = `${p.w} by ${p.h}`;
+    const picked = grabbedIdx === p.idx ? 'Picked up. ' : '';
+    const goal = p.kind === 'chest'
+      ? ` Goal: daylight hatch at column ${curLevel.hatch[0] + 1}, row ${curLevel.hatch[1] + 1}.`
+      : '';
+    const mov = includeMoves ? ' ' + openDirectionsText(p.idx) : '';
+    return `${picked}${pieceKindName(p)}, ${size}, at ${pos}.${goal}${mov}`;
+  }
+
+  function syncBoardA11yLayout() {
+    if (!boardA11y || !curLevel) return;
+    boardA11y.style.left = board.x + 'px';
+    boardA11y.style.top = board.y + 'px';
+    boardA11y.style.width = board.w + 'px';
+    boardA11y.style.height = board.h + 'px';
+
+    const masts = pieces.filter(p => p.fixed);
+    const mastNote = masts.length
+      ? ' Fixed iron masts at ' + masts.map(m => `column ${m.x + 1} row ${m.y + 1}`).join(' and ') + '.'
+      : '';
+    boardA11y.setAttribute(
+      'aria-label',
+      `Hold ${curLevel.id}, ${curLevel.name}, ${curLevel.w} by ${curLevel.h} grid. Daylight hatch at column ${curLevel.hatch[0] + 1}, row ${curLevel.hatch[1] + 1}.${mastNote}`
+    );
+
+    const c = board.cell;
+    for (const [idx, btn] of pieceButtons) {
+      const p = pieces[idx];
+      if (!p) continue;
+      btn.style.left = Math.round(p.x * c + 2) + 'px';
+      btn.style.top = Math.round(p.y * c + 2) + 'px';
+      btn.style.width = Math.max(8, Math.round(p.w * c - 4)) + 'px';
+      btn.style.height = Math.max(8, Math.round(p.h * c - 4)) + 'px';
+      btn.setAttribute('aria-label', describePiece(p, true));
+      btn.setAttribute('aria-pressed', grabbedIdx === idx ? 'true' : 'false');
+      btn.classList.toggle('grabbed', grabbedIdx === idx);
+    }
+  }
+
+  function rebuildBoardA11y() {
+    if (!boardA11y) return;
+    boardA11y.innerHTML = '';
+    pieceButtons.clear();
+    for (const p of pieces) {
+      if (p.fixed) continue;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'piece-a11y';
+      btn.dataset.pieceIdx = String(p.idx);
+      btn.addEventListener('focus', () => {
+        if (grabbedIdx !== -1 && grabbedIdx !== p.idx) {
+          grabbedIdx = -1;
+          selectedIdx = -1;
+          syncBoardA11yLayout();
+        }
+      });
+      btn.addEventListener('click', () => {
+        if (screenMode !== 'play' || haulAnim) return;
+        AudioFX.ensure();
+        if (grabbedIdx === p.idx) {
+          grabbedIdx = -1;
+          selectedIdx = -1;
+          syncBoardA11yLayout();
+          announce(`Put down ${pieceKindName(p)} at column ${p.x + 1}, row ${p.y + 1}.`);
+        } else {
+          grabbedIdx = p.idx;
+          selectedIdx = p.idx;
+          syncBoardA11yLayout();
+          announce(`Picked up ${pieceKindName(p)}, ${p.w} by ${p.h}, at column ${p.x + 1}, row ${p.y + 1}. ${openDirectionsText(p.idx)} Use arrow keys to slide, Escape to put down.`);
+        }
+      });
+      boardA11y.appendChild(btn);
+      pieceButtons.set(p.idx, btn);
+    }
+    syncBoardA11yLayout();
+  }
+
+  function focusPieceButton(idx) {
+    const btn = pieceButtons.get(idx);
+    if (btn) btn.focus();
+  }
+
+  function movePieceFocus(fromIdx, dx, dy) {
+    const movs = pieces.filter(p => !p.fixed);
+    if (!movs.length) return;
+    const cur = pieces[fromIdx] || movs[0];
+    const cx = cur.x + cur.w * 0.5;
+    const cy = cur.y + cur.h * 0.5;
+    let best = null;
+    let bestScore = Infinity;
+    for (const p of movs) {
+      if (p.idx === cur.idx) continue;
+      const px = p.x + p.w * 0.5;
+      const py = p.y + p.h * 0.5;
+      const vx = px - cx;
+      const vy = py - cy;
+      const along = vx * dx + vy * dy;
+      if (along <= 0.1) continue;
+      const perp = Math.abs(vx * dy - vy * dx);
+      const score = along + perp * 2.2;
+      if (score < bestScore) {
+        bestScore = score;
+        best = p;
+      }
+    }
+    if (!best) {
+      const pos = movs.findIndex(p => p.idx === cur.idx);
+      const step = (dx > 0 || dy > 0) ? 1 : -1;
+      best = movs[(pos + step + movs.length) % movs.length];
+    }
+    if (best) focusPieceButton(best.idx);
+  }
+
   function computeLayout() {
     vw = window.innerWidth;
     vh = window.innerHeight;
@@ -1736,9 +1945,10 @@
     const bx = Math.round((vw - bw) / 2);
     const by = Math.round(topPad + (availH - bh) / 2);
     board = { x: bx, y: by, w: bw, h: bh, cell };
+    syncBoardA11yLayout();
   }
 
-  function loadLevel(idx, keepScreen = false) {
+  function loadLevel(idx, keepScreen = false, announceLoad = false) {
     levelIdx = (idx + LEVELS.length) % LEVELS.length;
     curLevel = LEVELS[levelIdx];
     saveData.lastLevel = levelIdx;
@@ -1759,6 +1969,7 @@
     moves = 0;
     undoStack = [];
     selectedIdx = -1;
+    grabbedIdx = -1;
     hoverIdx = -1;
     hintMove = null;
     haulAnim = null;
@@ -1766,11 +1977,15 @@
     impactPuffs.length = 0;
 
     hideClearBanner();
+    rebuildBoardA11y();
     computeLayout();
     updateHUD();
 
     if (!keepScreen && screenMode !== 'play') {
       setScreen('play');
+    } else if (announceLoad && screenMode === 'play') {
+      announce(`Hold ${curLevel.id}, ${curLevel.name}. ${curLevel.subtitle} Par ${curLevel.par} slides.`);
+      focusPieceButton(0);
     }
   }
 
@@ -1868,27 +2083,40 @@
     p.tx = toX;
     p.ty = toY;
     hintMove = null;
+    syncBoardA11yLayout();
     updateHUD();
 
     // Check win!
     const chest = pieces[0];
     if (!fromUndo && chest.x === curLevel.hatch[0] && chest.y === curLevel.hatch[1]) {
       triggerHaulOut();
+    } else if (!fromUndo) {
+      const dirWord = dx < 0 ? 'left' : dx > 0 ? 'right' : dy < 0 ? 'up' : 'down';
+      const dist = Math.abs(dx) + Math.abs(dy);
+      announce(`Slid ${pieceKindName(p)} ${dirWord} ${dist} to column ${toX + 1}, row ${toY + 1}. ${moves} ${moves === 1 ? 'slide' : 'slides'} of par ${curLevel.par}.`);
     }
     return true;
   }
 
   function undoMove() {
-    if (haulAnim || undoStack.length === 0) return;
+    if (haulAnim || undoStack.length === 0) {
+      announce('Nothing to undo.');
+      return;
+    }
     const last = undoStack.pop();
     selectedIdx = last.pieceIdx;
+    grabbedIdx = -1;
+    const p = pieces[last.pieceIdx];
     commitMove(last.pieceIdx, last.fromX, last.fromY, true);
+    announce(`Undid slide. ${pieceKindName(p)} back at column ${p.x + 1}, row ${p.y + 1}. ${moves} ${moves === 1 ? 'slide' : 'slides'}.`);
   }
 
   function triggerHaulOut() {
     selectedIdx = -1;
+    grabbedIdx = -1;
     drag = null;
     hintMove = null;
+    syncBoardA11yLayout();
     haulAnim = { t: 0, duration: REDUCED ? 0.3 : 2.25, doneBannerShown: false };
     AudioFX.playHaulOut();
 
@@ -1902,6 +2130,7 @@
       };
       persist();
     }
+    announce(`Hold ${curLevel.id}, ${curLevel.name} cleared! Sea chest hauled out in ${moves} ${moves === 1 ? 'slide' : 'slides'}, par ${curLevel.par}. ${stars} of 3 stars.`);
   }
 
   // =========================================================================
@@ -1931,6 +2160,7 @@
     const hit = hitTestPiece(pt.x, pt.y);
 
     if (hit !== -1 && !pieces[hit].fixed) {
+      grabbedIdx = -1;
       canvas.setPointerCapture(e.pointerId);
       const p = pieces[hit];
       // Snap any in-flight animation cleanly to grid before starting drag
@@ -1950,6 +2180,7 @@
         bumpedEdge: null,
       };
       selectedIdx = hit;
+      syncBoardA11yLayout();
       return;
     }
 
@@ -2123,8 +2354,25 @@
 
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      if (screenMode === 'manifest') setScreen('play');
-      else if (screenMode === 'play') openManifest();
+      if (screenMode === 'manifest') {
+        setScreen('play');
+        btnManifest.focus();
+        return;
+      }
+      if (screenMode === 'play') {
+        if (grabbedIdx !== -1) {
+          const p = pieces[grabbedIdx];
+          grabbedIdx = -1;
+          selectedIdx = -1;
+          syncBoardA11yLayout();
+          announce(`Put down ${pieceKindName(p)} at column ${p.x + 1}, row ${p.y + 1}.`);
+          focusPieceButton(p.idx);
+          return;
+        }
+        if (!clearBanner.classList.contains('show')) {
+          openManifest();
+        }
+      }
       return;
     }
     if (screenMode !== 'play') return;
@@ -2136,7 +2384,8 @@
     }
     if (e.key === 'r' || e.key === 'R') {
       e.preventDefault();
-      loadLevel(levelIdx, true);
+      loadLevel(levelIdx, true, true);
+      announce(`Hold ${curLevel.id}, ${curLevel.name} reset. 0 slides.`);
       return;
     }
     if (e.key === 'h' || e.key === 'H') {
@@ -2151,14 +2400,6 @@
     }
     if (haulAnim) return;
 
-    if (e.key === 'Tab') {
-      e.preventDefault();
-      const movs = pieces.filter(p => !p.fixed).map(p => p.idx);
-      const pos = movs.indexOf(selectedIdx);
-      selectedIdx = movs[(pos + (e.shiftKey ? movs.length - 1 : 1)) % movs.length];
-      return;
-    }
-
     const dirMap = {
       ArrowLeft: [-1, 0], a: [-1, 0], A: [-1, 0],
       ArrowRight: [1, 0], d: [1, 0], D: [1, 0],
@@ -2167,22 +2408,35 @@
     };
     const dir = dirMap[e.key];
     if (dir) {
-      e.preventDefault();
-      AudioFX.ensure();
-      if (selectedIdx === -1) selectedIdx = 0;
-      const p = pieces[selectedIdx];
-      if (p.fixed) return;
-      const b = getSlideBounds(selectedIdx);
-      let nx = p.x, ny = p.y;
-      if (dir[0] < 0) nx = e.shiftKey ? b.minX : Math.max(b.minX, p.x - 1);
-      if (dir[0] > 0) nx = e.shiftKey ? b.maxX : Math.min(b.maxX, p.x + 1);
-      if (dir[1] < 0) ny = e.shiftKey ? b.minY : Math.max(b.minY, p.y - 1);
-      if (dir[1] > 0) ny = e.shiftKey ? b.maxY : Math.min(b.maxY, p.y + 1);
-      if (nx !== p.x || ny !== p.y) {
-        commitMove(selectedIdx, nx, ny);
-      } else {
-        AudioFX.playThud(false);
-        spawnDustPuffs(p, dir[0], dir[1]);
+      const active = document.activeElement;
+      const isPieceFocused = active && active.classList && active.classList.contains('piece-a11y');
+      // When a piece is picked up (grabbed), arrows slide it
+      if (grabbedIdx !== -1) {
+        e.preventDefault();
+        AudioFX.ensure();
+        const p = pieces[grabbedIdx];
+        if (!p || p.fixed) return;
+        const b = getSlideBounds(grabbedIdx);
+        let nx = p.x, ny = p.y;
+        if (dir[0] < 0) nx = e.shiftKey ? b.minX : Math.max(b.minX, p.x - 1);
+        if (dir[0] > 0) nx = e.shiftKey ? b.maxX : Math.min(b.maxX, p.x + 1);
+        if (dir[1] < 0) ny = e.shiftKey ? b.minY : Math.max(b.minY, p.y - 1);
+        if (dir[1] > 0) ny = e.shiftKey ? b.maxY : Math.min(b.maxY, p.y + 1);
+        if (nx !== p.x || ny !== p.y) {
+          commitMove(grabbedIdx, nx, ny);
+        } else {
+          const dirWord = dir[0] < 0 ? 'left' : dir[0] > 0 ? 'right' : dir[1] < 0 ? 'up' : 'down';
+          AudioFX.playThud(false);
+          spawnDustPuffs(p, dir[0], dir[1]);
+          announce(`Blocked. ${pieceKindName(p)} cannot slide ${dirWord}.`);
+        }
+        return;
+      }
+      // When browsing pieces (on a piece button or body), arrow keys move focus between crates
+      if (isPieceFocused || active === document.body) {
+        e.preventDefault();
+        const fromIdx = isPieceFocused ? Number(active.dataset.pieceIdx) : 0;
+        movePieceFocus(fromIdx, dir[0], dir[1]);
       }
     }
   });
@@ -3288,10 +3542,36 @@
     screenMode = mode;
     document.body.classList.remove('screen-splash', 'screen-play', 'screen-manifest');
     document.body.classList.add('screen-' + mode);
-    splashOverlay.classList.toggle('active', mode === 'splash');
-    manifestOverlay.classList.toggle('active', mode === 'manifest');
-    if (mode === 'splash') updateSplashProgress();
-    if (mode === 'manifest') renderManifest();
+    const isSplash = mode === 'splash';
+    const isManifest = mode === 'manifest';
+    const isPlay = mode === 'play';
+
+    splashOverlay.classList.toggle('active', isSplash);
+    splashOverlay.inert = !isSplash;
+    splashOverlay.setAttribute('aria-hidden', isSplash ? 'false' : 'true');
+
+    manifestOverlay.classList.toggle('active', isManifest);
+    manifestOverlay.inert = !isManifest;
+    manifestOverlay.setAttribute('aria-hidden', isManifest ? 'false' : 'true');
+
+    const playEls = [boardA11y, document.getElementById('btnPlate'), document.getElementById('levelPill'), document.getElementById('controlsBar')];
+    for (const el of playEls) {
+      if (el) el.inert = !isPlay;
+    }
+
+    if (isSplash) {
+      updateSplashProgress();
+      const playBtn = document.getElementById('btnSplashPlay');
+      if (playBtn) playBtn.focus();
+    } else if (isManifest) {
+      renderManifest();
+      const curCard = manifestOverlay.querySelector('.hold-card.current') || document.getElementById('btnManifestClose');
+      if (curCard) curCard.focus();
+    } else if (isPlay) {
+      syncBoardA11yLayout();
+      announce(`Hold ${curLevel.id}, ${curLevel.name}. ${curLevel.subtitle} ${curLevel.w} by ${curLevel.h} grid, par ${curLevel.par}. Tab or arrow keys move between pieces; Enter or Space picks a piece up.`);
+      focusPieceButton(0);
+    }
   }
 
   function showClearBanner() {
@@ -3311,6 +3591,8 @@
     const starEls = document.querySelectorAll('#clearStars .s');
     starEls.forEach(s => s.classList.remove('got'));
     clearBanner.classList.add('show');
+    clearBanner.inert = false;
+    clearBanner.setAttribute('aria-hidden', 'false');
     starEls.forEach((s, i) => {
       if (i < stars) {
         setTimeout(() => s.classList.add('got'), 120 + i * 160);
@@ -3319,10 +3601,13 @@
 
     const nextBtn = document.getElementById('btnClearNext');
     nextBtn.textContent = levelIdx < LEVELS.length - 1 ? 'Next Hold →' : 'Hold Manifest';
+    nextBtn.focus();
   }
 
   function hideClearBanner() {
     clearBanner.classList.remove('show');
+    clearBanner.inert = true;
+    clearBanner.setAttribute('aria-hidden', 'true');
   }
 
   function renderManifest() {
@@ -3331,8 +3616,9 @@
     body.innerHTML = '';
 
     for (const deck of DECKS) {
-      const sec = document.createElement('div');
-      const h = document.createElement('div');
+      const sec = document.createElement('section');
+      sec.setAttribute('aria-label', deck.title);
+      const h = document.createElement('h3');
       h.className = 'deck-heading';
       h.textContent = deck.title;
       sec.appendChild(h);
@@ -3344,11 +3630,14 @@
         const idx = LEVELS.indexOf(lv);
         const rec = saveData.completed[lv.id];
         const card = document.createElement('button');
+        card.type = 'button';
         card.className = 'hold-card' + (idx === levelIdx ? ' current' : '');
 
         const s = rec ? rec.stars : 0;
-        const starsHtml = [0, 1, 2].map(i => `<span class="${i < s ? 'lit' : 'dim'}">★</span>`).join('');
+        const starsHtml = [0, 1, 2].map(i => `<span class="${i < s ? 'lit' : 'dim'}" aria-hidden="true">★</span>`).join('');
         const bestTxt = rec ? `Best ${rec.bestMoves} · Par ${lv.par}` : `Par ${lv.par} · ${lv.w}×${lv.h}`;
+        const statusSr = rec ? `${s} of 3 stars, best ${rec.bestMoves} slides, par ${lv.par}` : `not cleared yet, par ${lv.par}, ${lv.w} by ${lv.h} grid`;
+        card.setAttribute('aria-label', `Hold ${lv.id}, ${lv.name}, ${statusSr}${idx === levelIdx ? ', current hold' : ''}`);
 
         card.innerHTML = `
           <div class="hold-card-top">
@@ -3384,8 +3673,16 @@
       hintMove = { ...best, startedAt: performance.now() };
       selectedIdx = best.pieceIndex;
       AudioFX.playHint();
+      const p = pieces[best.pieceIndex];
+      const dx = best.toX - p.x;
+      const dy = best.toY - p.y;
+      const dirWord = dx < 0 ? 'left' : dx > 0 ? 'right' : dy < 0 ? 'up' : 'down';
+      const dist = Math.abs(dx) + Math.abs(dy);
+      announce(`Hint: slide ${pieceKindName(p)} at column ${p.x + 1}, row ${p.y + 1} ${dirWord} ${dist} to column ${best.toX + 1}, row ${best.toY + 1}.`);
+      focusPieceButton(best.pieceIndex);
     } else {
       elCaption.textContent = 'Too tangled to read from here. Try Undo or Reset for a fresh start!';
+      announce('Too tangled to read from here. Try Undo or Reset for a fresh start.');
     }
   }
 
@@ -3393,9 +3690,11 @@
     saveData.sound = !saveData.sound;
     persist();
     btnSound.classList.toggle('active', saveData.sound);
+    btnSound.setAttribute('aria-pressed', saveData.sound ? 'true' : 'false');
     soundIcon.textContent = saveData.sound ? '♪' : '✕';
     AudioFX.setMuted(!saveData.sound);
     if (saveData.sound) AudioFX.ensure();
+    announce(saveData.sound ? 'Sound on.' : 'Sound off.');
   }
 
   // Wire buttons
@@ -3408,18 +3707,18 @@
     AudioFX.ensure();
     setScreen('manifest');
   });
-  document.getElementById('btnManifestClose').addEventListener('click', () => setScreen('play'));
-  btnPrev.addEventListener('click', () => { if (levelIdx > 0) loadLevel(levelIdx - 1, true); });
-  btnNext.addEventListener('click', () => { if (levelIdx < LEVELS.length - 1) loadLevel(levelIdx + 1, true); });
+  document.getElementById('btnManifestClose').addEventListener('click', () => { setScreen('play'); btnManifest.focus(); });
+  btnPrev.addEventListener('click', () => { if (levelIdx > 0) loadLevel(levelIdx - 1, true, true); });
+  btnNext.addEventListener('click', () => { if (levelIdx < LEVELS.length - 1) loadLevel(levelIdx + 1, true, true); });
   btnUndo.addEventListener('click', undoMove);
-  btnReset.addEventListener('click', () => loadLevel(levelIdx, true));
+  btnReset.addEventListener('click', () => { loadLevel(levelIdx, true, true); announce(`Hold ${curLevel.id}, ${curLevel.name} reset. 0 slides.`); });
   btnHint.addEventListener('click', requestHint);
   btnManifest.addEventListener('click', openManifest);
   btnSound.addEventListener('click', toggleSound);
 
-  document.getElementById('btnClearReplay').addEventListener('click', () => loadLevel(levelIdx, true));
+  document.getElementById('btnClearReplay').addEventListener('click', () => loadLevel(levelIdx, true, true));
   document.getElementById('btnClearNext').addEventListener('click', () => {
-    if (levelIdx < LEVELS.length - 1) loadLevel(levelIdx + 1, true);
+    if (levelIdx < LEVELS.length - 1) loadLevel(levelIdx + 1, true, true);
     else openManifest();
   });
 
@@ -3429,6 +3728,7 @@
 
   // Init sound icon state
   btnSound.classList.toggle('active', saveData.sound);
+  btnSound.setAttribute('aria-pressed', saveData.sound ? 'true' : 'false');
   soundIcon.textContent = saveData.sound ? '♪' : '✕';
 
   // Boot into splash with Hold ready behind it
