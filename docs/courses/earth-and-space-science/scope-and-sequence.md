@@ -15,7 +15,7 @@ Counted by grade number (sequence-write rule 2): a row last used in grade 11 is 
 | s6-surface-change-scales; phys-landforms-scales | Physics, grade 11 | 1 | Retrieval, day 1 |
 | s6-rock-cycle; chem-water-earth-materials; phys-earth-interior-convection | Physics, grade 11 | 1 | Retrieval, days 8, 11 and 12 |
 | s6-geologic-time; phys-crust-ages | Physics, grade 11 | 2 | Retrieval, days 19 and 25 |
-| chem-nuclear-processes; phys-early-earth-history | Physics, grade 11 | 2 | Retrieval, days 26 and 29 |
+| chem-nuclear-processes; phys-early-earth-history | Physics, grade 11 | 2 | Retrieval, days 26 and 29, for completed core work. If Chemistry unit 8 is still ahead, teach the parent-fraction example on day 26. |
 | phys-wave-math | Physics, grade 11 | 3 | Retrieval, day 36 |
 | phys-earth-interior-convection; phys-crust-ages | this year, units 1 and 2 | 3 | Retrieval, days 36 and 39 |
 | s6-plate-evidence | Physics, grade 11 | 3 | Retrieval, day 39 |
@@ -33,7 +33,7 @@ Counted by grade number (sequence-write rule 2): a row last used in grade 11 is 
 | s8-earth-sun-moon | Chemistry, grade 10 | 9 | Readiness check, last 10 minutes of day 137; reteach day 139 |
 | s8-gravity-solar-system; phys-stars-make-elements; phys-orbits | Physics, grade 11 | 9 | Retrieval, days 140, 144 and 148 |
 
-Unit 1 needs no readiness check: every row it assumes was used in Physics the year before. Every math lean falls on an earlier year and opens as retrieval on the day that uses it, named in the note (grade 7 and 8 math, Algebra I, Geometry, Algebra II); a student taking Algebra II or Physics alongside gets the printed catch-up pack the frame names inside the same retrieval task, with no added day.
+Unit 1 needs no readiness check: every row it assumes was used in Physics the year before. Every math lean falls on an earlier year and opens as retrieval on the day that uses it, named in the note (grade 7 and 8 math, Algebra I, Geometry, Algebra II); a student taking Algebra II or Physics alongside gets the printed catch-up pack inside the same retrieval task. If Chemistry unit 8 is still ahead, use a worked half-life table at the start of elective day 26, within the existing day.
 
 ## Unit 1. Reading a landscape
 
@@ -49,7 +49,7 @@ Candidate cells: the practice element "develop, revise and use a model based on 
 
 15 days, course days 19 to 33, weeks 4 to 7. Sections: 2.1, days 19 to 22, order from sections; 2.2, days 23 and 24, maps and correlation; 2.3, days 25 to 29, putting a number on time; 2.4, days 30 to 33, the record built, assessment and response.
 
-Students meet the rock evidence before any number: Siccar Point (day 19), the principles in cut-out sections (day 20), unconformities, folds and faults (day 21). Maps and correlation come next (days 23 and 24) so a section can be built from a map. Day 25 follows Hutton's argument from rates alone; only then do logarithms solve the decay relation (day 26), bracket ages (day 27) and put a measured gap on the Siccar Point contact (day 29). Load: seven days on CUR-ESS.5 and CUR-ESS.6 (days 19 to 25), four on CUR-ESS.7 (days 26 to 29), which carries the new mathematics.
+Students meet the rock evidence before any number: Siccar Point (day 19), the principles in cut-out sections (day 20), unconformities, folds and faults (day 21). Maps and correlation come next (days 23 and 24) so a section can be built from a map. Day 25 follows Hutton's argument from rates alone. Day 26 retrieves half-life or teaches the worked parent-fraction table if Chemistry unit 8 is still ahead, then uses logarithms to solve the decay relation. Students bracket ages on day 27 and put a measured gap on the Siccar Point contact on day 29. Load: seven days on CUR-ESS.5 and CUR-ESS.6 (days 19 to 25), four on CUR-ESS.7 (days 26 to 29), which carries the new mathematics.
 
 Readiness for unit 3 in the last ten minutes of day 33. End-of-unit assessment: day 32, an unseen section to order, a geologic map to section and an age bracket with its uncertainty (CUR-ESS.5 to CUR-ESS.7). Respond: day 33. Literacy practiced: RST.11-12.7, WHST.11-12.1.
 
@@ -121,9 +121,9 @@ Candidate cells: the practice element "apply techniques of algebra and functions
 
 18 days, course days 138 to 155, weeks 28 to 31. Sections: 9.1, days 138 and 139, anchor, reteach and sky log midpoint; 9.2, days 140 to 142, the sky and parallax; 9.3, days 143 to 146, stars on the diagram; 9.4, days 147 to 155, planets from light curves, assessment and response.
 
-The sky log, kept since day 124, gives the unit its own data first (day 140); parallax then gives distance (days 141 and 142), brightness and color give a star's place on the diagram (days 143 to 146), and only then do light curves and Kepler's third law in exponent form find planets (days 147 to 149). Day 151 defends a claim about TRAPPIST-1 from the class's own numbers, and the log's summary is drafted on day 152. Load: five days on CUR-ESS.24 with the log, four on CUR-ESS.25, five on CUR-ESS.26.
+The sky log, kept since day 124, gives the unit its own data first (day 140); parallax then gives distance (days 141 and 142), brightness and color give a star's place on the diagram (days 143 to 146), and days 147 to 149 use repeated dips for period, the supplied stellar radius with fractional dip depth for planet radius, and the supplied stellar mass with Kepler’s third law for orbital distance. Day 151 defends a claim about TRAPPIST-1 from the class's own numbers, and the log's summary is drafted on day 152. Load: five days on CUR-ESS.24 with the log, four on CUR-ESS.25, five on CUR-ESS.26.
 
-Readiness: given on day 137; day 139 is the reteach and collects the logs for midpoint feedback. End-of-unit assessment: the sky log and its revised summary, scored on day 153 (CUR-ESS.24); the sitting on day 154, an unseen light curve and unseen stars (CUR-ESS.25, CUR-ESS.26). Respond: day 155. Literacy practiced: RST.11-12.3, RST.11-12.7, WHST.11-12.2.
+Readiness: given on day 137; day 139 is the reteach and collects the logs for midpoint feedback. End-of-unit assessment: the sky log and its revised summary, scored on day 153 (CUR-ESS.24); the sitting on day 154, an unseen normalized light curve with the host star’s radius and mass supplied for the planet calculation, and unseen stars for classification (CUR-ESS.25, CUR-ESS.26). Respond: day 155. Literacy practiced: RST.11-12.3, RST.11-12.7, WHST.11-12.2.
 
 Candidate cells: the practice element "make and defend a claim based on evidence, including student-generated evidence" is kept on days 149 and 151; the crosscutting element "empirical evidence is needed to identify patterns" is kept on day 152. No day added. Sensitivity: no nation's star knowledge is used; claims of life elsewhere are kept to what the data show (days 138 and 149).
 
