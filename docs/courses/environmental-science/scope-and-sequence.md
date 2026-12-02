@@ -16,7 +16,7 @@ Counted by grade number from grade 12 (sequence-write rule 2): a row last used i
 |---|---|---|---|
 | bio-biodiversity-math | Biology, grade 9 | Readiness, unit 1 | 1 (after the hook), 2 |
 | bio-ecosystem-stability-change | Biology, grade 9 | Readiness, unit 1 | 1, 2 |
-| bio-population-carrying-capacity | Chemistry, grade 10 | Readiness, unit 1; retrieval in unit 6 | 1, 2; retrieval 87 |
+| bio-population-carrying-capacity | Biology, grade 9 for population limits. Chemistry day 68 retrieved the numerical update procedure only | Readiness, unit 1; retrieval in unit 6 | 1, 2; retrieval 87 |
 | chem-resource-cost-benefit | Chemistry, grade 10 | Readiness, unit 2; retrieval in units 4 and 9 | 18, 26; retrieval 59, 147 |
 | chem-water-earth-materials | Physics, grade 11 | Retrieval, unit 2 | 19 |
 | bio-evaluate-impact-solutions | Physics, grade 11 | Retrieval, units 2 and 9 | 26, 143 |
