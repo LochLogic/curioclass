@@ -3,6 +3,9 @@
 Read this first, whatever model you are. Curio Class is a free K-12 curriculum and tools site. Several workers
 (Codex, Claude on more than one account, people) work in this one repository.
 
+Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
+that bind every job; the rest of this page is for the lead and the course lanes.
+
 ## The gate
 
 One command checks a course: `python -X utf8 scripts/gate.py --course <course>`. It runs the plan, lesson, unit
@@ -37,8 +40,12 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   claim: `git ls-remote --heads origin unit/<course>-uNN` prints it while the unit is taken. If it is there, pick
   another unit. Work that is not one unit (docs/, scripts/, data/plans/later.csv) goes on a `lead/<topic>` branch.
 - **Work.** Jobs still never run git. The lead commits the unit's work to its branch only, never to main.
-- **Merge.** The lead opens a pull request from the unit branch, runs the gate for the course, merges when it passes
-  and deletes the branch, which frees the unit. Two units of one course share the course's CSVs, so their pull
+- **Merge.** The lead opens a pull request from the unit branch and merges it once the `gate` check on the pull
+  request passes (0 new failing lines against main), then the branch is deleted, which frees the unit. Main's
+  ruleset asks for a review: the lead merges its own pull requests with admin override (standing rule, Cory
+  2026-12-01). New orphans (a piece no day leans on yet) are listed by the gate but never fail it, since section runs
+  write pieces before their days. Switching a course live (course_pages.SHOWN_COURSES) or changing repository
+  settings still needs Cory's word each time. Two units of one course share the course's CSVs, so their pull
   requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
   later pull request.
 - **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` pushes to `lane/<subject>` and `scripts/section_run.py`
@@ -51,6 +58,22 @@ Agents may work side by side when each works in a different course. Two workers 
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
 courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are the lead's to change.
 `python -X utf8 scripts/turn.py status` shows the queue. The pipeline guide is docs/pipeline/README.md.
+
+## Reads and stamps
+
+- **Green means read (read stamps on since 2026-12-01, later.csv L182).** A unit plan, frame, scope and sequence,
+  progression grade or day is green only while a passing read is stamped on its exact files (scripts/stamp.py,
+  data/plans/stamps.csv). Never stamp by hand: the lead files a passing report under docs/reviews/<course>/ and runs
+  `stamp.py accept <report> --reader ...`, which refuses a report without its read-hashes footer or one whose files
+  changed since the read. A section is green only with a key pass recorded by `scripts/keyread.py`.
+- **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), changed since
+  its read (orange), passed (green), on file from before (blue).
+- **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v4, in the project's shared files) runs
+  two pools: `--only progression` and `--only other`. Cross-grade `progx` reads are advisory and are never stamped.
+- **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
+  minutes, a claim the ledger or source does not support, files that contradict each other, or a ladder gap. A
+  weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
+- **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
 
 ## Rules that bind every job
 

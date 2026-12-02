@@ -12,12 +12,12 @@ Teacher only. Never print this page; it answers the printed piece cards-exits-55
 
 ## Day 55: a paved corner and a puddle
 
-- Spoken 55a: the paper scraps (four against two bottles). Touching the bottles is a miscount, recounted with a partner, no letter.
+- Spoken 55a: four marks, one for each paper scrap. A mark for a bottle, or a scrap marked twice, is a miscount, recounted with a partner, no letter.
 - Spoken 55b: an arrow from a scrap toward the puddle, the grass, the fence or another place in the picture. "It stays where it fell" is error A.
 
 ## Day 56: a school fair
 
-- Spoken 56a: land, the bare soil; water, the bag in the pond; air, the haze; living things, the duck. Touching the bus itself instead of the haze is shown with help, no letter.
+- Spoken 56a: land, the bare soil; water, the pond (touching the bag floating in it is also accepted); air, the hazy air behind the bus; living things, the duck. Touching the bus itself instead of the haze is shown with help, no letter.
 - Spoken 56b: any feasible action that keeps litter or harm out of the pond. "Put the wrappers in the shrubs, that keeps them safe" is error C.
 
 ## Day 57: a classroom corner

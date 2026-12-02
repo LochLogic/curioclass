@@ -1,5 +1,5 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Warm-up,5,C,touch and no-touch cards; children sort them and say it moved when it was touched; a third or fewer are heard in a two-minute small group at one lane
+1,2,s01-X1,Warm-up,5,C,touch and no-touch cards; children sort them and say it moved when it was touched; a third or fewer sort with the teacher for two minutes of the warm-up
 2,3,s01-X2,Warm-up,5,A,"two pairs of cards, same object and different object; children point to the fair pair"
 3,4,s01-X3,Warm-up,5,B,two pulled objects; children show the start with their hands
 4,5,s01-X4,Warm-up,5,F,"same ball, two ways, tape marks"
@@ -11,11 +11,11 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-E3,Return and repair,0,B,"repair cards (two pulls on the same box, shown with hands) unless this is the largest group"
 8,9,s01-E4,Return and repair,0,F,"repair cards (same ball, two tape marks) unless this is the largest group"
 8,9,s01-E5,Return and repair,0,D,"repair cards (order of come close, touch, changed) unless this is the largest group"
-8,9,s01-E6,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group; the day 8 score is never changed
+8,9,s01-E6,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group; the first record is never rewritten
 8,9,s01-E2,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
 8,9,s01-E2b,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group
 8,9,s01-E3,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
-11,12,s02-X11b,Warm-up,5,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
+11,12,s02-X11b,Warm-up,4,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
 12,13,s02-X12,Warm-up,5,A,"the same repair with a second chart row; the class says it varies, so we check each day"
 13,14,s02-X13,Warm-up,5,B,five squares in a line; each child's partner slides a square into a box as it is counted; the last number says how many
 14,15,s02-X14b,Return and repair,5,C,"a small group with the teacher puts the date square into both rows of the retained live-month sheet and says one day, two rows"
@@ -72,15 +72,15 @@ from_day,to_day,what,where,minutes,error,note
 50,51,s05-X50b,Return and repair,2,E,pick the covered-and-open comparison
 51,52,s05-X51a,Return and repair,2,D,"trace the shadow edge onto the patch, one and a half minutes in the plan"
 51,52,s05-X51b,Return and repair,1,H,"same look, one and a half minutes in the plan"
-52,54,s05-W3c,Return and repair,5,A,"the record picks the two largest groups, two minutes each with the teacher (A and B go together with the paired records); everyone else revises the day 54 mat from the sticker alone, inside the same five minutes"
-52,54,s05-W2d,Return and repair,0,B,"with A, in the same five minutes; only the children whose rotation gave the water reason"
-52,54,s05-W2a,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the sand reason"
-52,54,s05-W2a,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the sand reason"
-52,54,s05-W2b,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the soil reason"
-52,54,s05-W2b,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the soil reason"
-52,54,s05-W2c,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the rock reason"
-52,54,s05-W2c,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the rock reason"
-52,54,s05-W2d,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the water reason"
+52,54,s05-W3c,Return and repair,5,A,"the record picks the two largest groups, two minutes each with the teacher (A with a sunny and shaded pair at one look); everyone else revises the day 54 mat from the sticker alone, inside the same five minutes"
+52,54,s05-W2d,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the bench reason"
+52,54,s05-W2a,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the concrete reason"
+52,54,s05-W2a,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the concrete reason"
+52,54,s05-W2b,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the dirt reason"
+52,54,s05-W2b,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the dirt reason"
+52,54,s05-W2c,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the grass reason"
+52,54,s05-W2c,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the grass reason"
+52,54,s05-W2d,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the bench reason"
 52,54,s05-W1a,Return and repair,0,C,"swap one sample for the same material, in the same five minutes"
 52,54,s05-W3c,Return and repair,0,H,"same look, in the same five minutes"
 53,54,s05-D1a,Return and repair,0,D,"placement, in the same five minutes"

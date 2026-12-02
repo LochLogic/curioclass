@@ -17,7 +17,7 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 
 ## Day 37
 
-**Picture.** A keeper's cottage on a hill, with a rain tank, a vegetable plot, a woodpile and the sea.
+**Picture.** A keeper's cottage on a hill, with a rain tank, a pipe from the tank through a filter to the kitchen tap, a vegetable plot, a woodpile and the sea.
 **Spoken 37a:** "Invented for practice. Touch where the keeper gets drinking water."
 **Spoken 37b:** "Same picture. Tell me one more thing from the land that the keeper uses."
 
@@ -30,6 +30,6 @@ Each exit has picture cards that every child marks or touches and a spoken quest
 
 ## Day 39 (section exit)
 
-**Picture.** A woodpecker at a hole in a tree trunk, two small eggs showing inside the hole, wood chips on the ground below.
-**Spoken 39a:** "Invented for practice. A woodpecker at a hole in a tree, with two eggs inside the hole and wood chips on the ground below. Say: The bird changed ___. That meets its need for ___."
+**Pictures.** First: a woodpecker pecking chips out of a tree trunk. Second: the same bird at the finished hole, two small eggs showing inside, wood chips on the ground below.
+**Spoken 39a:** "Invented for practice. A woodpecker pecks chips out of a tree; later it sits at the finished hole, with two eggs inside. Say: The bird changed ___. That meets its need for ___."
 **Spoken 39b:** "Same picture. Say: I think, because I saw."

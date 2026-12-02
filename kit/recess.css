@@ -36,7 +36,7 @@ body.recess{--rc-accent:#ffd23f;--rc-accent-ink:#1b1630;--rc-glass:rgba(20,18,38
 .rc-slots{display:flex;justify-content:center;gap:10px;margin:8px 0 12px}
 .rc-slot{display:flex;flex-direction:column;align-items:center;gap:2px}
 .rc-slot input{width:52px;height:60px;border:3px solid #1b1630;border-radius:12px;text-align:center;font:800 32px var(--rc-font);text-transform:uppercase;background:#fff;color:#1b1630}
-.rc-arr{width:44px;height:30px;border:0;border-radius:8px;background:#efeadf;color:#1b1630;font-size:13px;cursor:pointer}
+.rc-arr{width:44px;height:44px;border:0;border-radius:8px;background:#efeadf;color:#1b1630;font-size:13px;cursor:pointer}
 .rc-board{list-style:none;counter-reset:r;margin:14px 0 0;padding:0;text-align:left;font:700 17px var(--rc-font)}
 .rc-board li{counter-increment:r;display:flex;gap:12px;padding:7px 10px;border-radius:10px}
 .rc-board li:nth-child(odd){background:#f5f0e4}

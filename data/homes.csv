@@ -115,7 +115,7 @@ docs/pipeline/**,source,lead,,the pipeline guide; kit and briefs
 docs/agents/**,source,lead,,agent guides and tool specs
 docs/**,source,lead,,project docs
 scripts/**,source,lead,gate.py --all,
-tools/**,source,tool builds,check_tools.py,tool sources (tool catalog frozen until the curriculum is done)
+tools/**,source,tool builds,check_tools.py,tool sources (tool catalog frozen until the curriculum is done; Recess games are open: Lemay 2026-12-02)
 kit/**,source,tool builds,,shared tool kit
 site/**,source,lead,check_site.py,site templates and assets
 library/**,source,lead,,library texts
@@ -126,3 +126,5 @@ worker/**,source,lead,,the site Worker
 brand/**,source,lead,,
 .github/**,source,lead,,
 *,source,lead,,repository root files
+data/art/*/manifest.csv,source,scripts/art_manifest.py and the art run,,picture list for story pieces; the art run sets status
+art/**,source,art run (Codex or local),,story-piece images named in data/art/<course>/manifest.csv

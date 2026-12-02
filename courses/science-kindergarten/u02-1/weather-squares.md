@@ -14,6 +14,7 @@ Small square cards the same size as the class chart squares. One set for each gr
 - **Cloudy:** a flat gray-outlined cloud covering most of the square.
 - **Rainy:** a cloud with six short slanted rain strokes under it.
 - **Windy:** two long curved lines streaming sideways with a small leaf blowing along.
+- **Snowy:** a cloud with six small six-pointed flakes under it. A snowy day keeps its square beside its date even though it sits in none of the four graph rows.
 
 A day can have more than one sky picture. A rainy and windy day uses a rainy square and a windy square, each with the same date square clipped to it.
 

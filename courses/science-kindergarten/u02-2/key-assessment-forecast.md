@@ -13,8 +13,8 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 ## The June 21 page
 
 - First picture (F1): the page is the outlook for the day: storms in the afternoon and evening, and an outing at risk.
-- Timing picture (F2a): afternoon and evening.
-- F1 spoken: any question about what may come: when, or what to do (the page shows no strength). A question the page cannot answer (what was the weather yesterday) is kept on the not-on-this-page card, marked "shown", never an error; asking about yesterday is error E.
+- Forecast picture (F2a): storms possible in the afternoon and evening. The radar picture is this morning's observation, read aloud and not scored.
+- F1 spoken: any question about what may come: when, or what to do (the page shows no strength). A question about what may come that the page cannot answer (will the bus stop be windy) is kept on the not-on-this-page card, marked "shown", never an error; asking only about yesterday is error E.
 - F2a spoken: the clock for the afternoon and evening. "They will come" is error D; the morning clock is error E. Record "could" when the child offers it; a silent correct touch is not marked down.
 
 ## The June 2023 rows

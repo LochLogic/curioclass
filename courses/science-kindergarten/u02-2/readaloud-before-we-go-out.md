@@ -25,9 +25,9 @@ Drawing style for all pages: plain black line drawing on white, thick lines, no 
 
 ## Page 3: the helper answers with the page
 
-**Actor:** the office helper. **Picture:** The office helper at a desk holds up a single page. The page shows three pictures in a row: a cloud over flat land, a clock with its hands set for the afternoon and evening, and a small child on a slide. The helper's other hand points to the clock picture.
+**Actor:** the office helper. **Picture:** The office helper at a desk holds up a single page. The page shows three pictures in a row: a cloud over flat land, a sun and a moon for today and tonight, and a small child on a slide. The helper's other hand points to the sun and moon picture.
 
-**Read:** The office helper held up a page. "This is a forecast," said the helper. "It says storms might come this afternoon and evening. They might. They might not. Let us get ready first."
+**Read:** The office helper held up a page. "This is a forecast," said the helper. "It says storms might come today or tonight. They might. They might not. Let us get ready first."
 
 ## Page 4: the class goes inside to play
 

@@ -20,7 +20,7 @@ A strip for the wall and a strip for each pair, with two blank lines and two sma
 
 ## Model on day 38
 
-The teacher puts the eye card on the soil pile and says: "I saw a pile of soil beside the hole." Then the cloud: "I think the squirrel moved the soil." Then both: "I think the squirrel moved the soil, because I saw the pile."
+The teacher puts the eye card on the soil pile and says: "I saw a pile of soil beside the hole." Then the cloud: "I think an animal dug here." Then both: "I think an animal dug here, because I saw the pile."
 
 For the weed: "I saw a weed in a crack. Did we see the crack form? No. So we cannot say the weed made it yet." The weed stays a "not yet" case.
 

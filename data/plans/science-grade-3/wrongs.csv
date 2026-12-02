@@ -122,7 +122,7 @@ s01-P16-3,"Right, because it started on the right.",,,E,stays at the starting si
 s01-P16-4,"Exactly 17 forever, because swings are always the same.",,,F,a pattern stretched past its evidence
 s01-P16-4,"16, because I like 16.",,,G,a liking in place of the record
 s02-X17,An arrow that starts on the magnet and points at the bolt.,,,x,"the arrow starts on the thing pulled, where the pull acts; show where the bolt moved"
-s02-X17b,"Yes, the magnet has to touch the bolt to pull it.",,,A,contact taken as needed; lay a ruler across the gap and trace the arrow
+s02-X17b,The magnet has to touch the bolt to pull it.,,,A,contact taken as needed; lay a ruler across the gap and trace the arrow
 s02-X18,Watch the string.,,,x,names the changed thing as the thing watched; the watch is the lean
 s02-X18b,"Yes, moving the magnet closer shows more.",,,D,two changes accepted; cross out all but one
 s02-X19,"Yes, the gap caused the change.",,,D,two changes accepted; ask which things differed
@@ -151,7 +151,7 @@ s02-X28b,Only the materials; the tokens do not matter.,,,F,a limit ignored
 s02-X28c,Drop the token limit so it is easier.,,,F,a limit dropped to make the work easier
 s02-X29,Neither pulls unless they touch.,,,A,contact taken as needed; show the pin leaping 1 cm
 s02-X29b,"Yes, all metals are pulled.",,,B,steel taken for every metal; sort pulled and not pulled
-s02-X30,"Yes, it says what to use.",,,E,a list of equipment taken for the problem
+s02-X30,"Nothing else, it says what to use.",,,E,a list of equipment taken for the problem
 s02-X30b,Nothing else is needed.,,,F,other limits ignored
 s02-X30c,"Yes, it holds six, so it meets the problem.",,,F,a limit dropped because the design works
 s02-X33,Two magnets and tape.,,,E,a list of equipment taken for the need
@@ -163,7 +163,7 @@ s02-E3,The gap is 6 cm.,,,x,the ruler was started at the 1 mark; put zero at one
 s02-E4,Any metal on the cars will push them apart.,,,B,every metal taken to respond the same
 s02-E4,Turn a steel washer and it will push the other car away.,,,C,turning taken to make steel push
 s02-E5,"Four magnets, cardboard and tape.",,,E,a list of equipment taken for the need
-s02-E6,The limit is the four magnets only.,,,F,time and cost limits ignored
+s02-E6,"It fits, because it uses only magnets, cardboard and tape.",,,F,time and cost limits ignored
 s02-P18-1,It was warm.,,,x,a feeling instead of the row
 s02-P19-1,9 cm. 8 cm.,,,x,reads the end mark and forgets the start mark; zero is not at the gap start
 s02-P19-3,Gap 8: no force.,,,A,none seen read as no force; lay the ruler and the arrow across the gap
@@ -472,7 +472,7 @@ s06-X98,"Yes, summer weather is the same every day.",,,B,variation ignored; comp
 s06-X98b,"Mild, because one day was mild.",,,B,one day taken for the season; most of the six days were cold
 s06-X99,"6, one for every row.",,,x,"counts rows, not rainy days; read the rain column only"
 s06-X99b,"Yes, dry, because nothing was written.",,,B,a blank taken as a dry day; blank means not recorded
-s06-X100,"May 9 clouds, one for each day.",,,A,the key is ignored; one cloud is 2 days
+s06-X100,My key says one cloud is 2 rainy days. I drew 9 clouds for May.,,,A,Nine clouds at 2 days each show 18 days. May had 9 rainy days.
 s06-X100b,"4, the number of the line.",,,A,the scale is ignored; read the number printed on the line
 s06-X102,Tomorrow will be warm.,,,B,one day taken to guarantee the next; most of the 30 days were cold
 s06-X102b,"No, the usual never changes.",,,x,a rule taken as fixed; 15 of 24 days is more than half
@@ -518,7 +518,7 @@ s06-P117-7,"Yes, it was stormy.",,,B,one day taken for the season
 s06-P117-8,"Yes, last January is our climate.",,,C,one year taken as the climate
 s06-P117-9,X is cold in winter.,,,D,the station card is left out
 s06-E3,"Six squares for 6 days, though the side counts by 2.",,,A,the scale is ignored; the labels and the bars disagree
-s06-E4,No scale on the side.,,,A,the scale is not stated
+s06-E4,My graph has season names but no numbers or scale to tell how many days each bar shows.,,,A,The reader needs a scale on the number axis. That axis can run across or up the page.
 s06-E6,One rainy day means winter is always wet.,,,B,one day taken for the season
 s06-E7,Only the atlas card is used.,,,D,the second source is left out
 s06-E12,This July is the whole climate of M.,,,C,one year taken as the climate
@@ -528,7 +528,7 @@ s06-E18,It will protect every real waiting area.,,,G,a model trial taken as real
 s06-P113-1,I rubbed out my arrows and started again.,,,x,a revision keeps the first answer and adds to it
 s06-P113-3,Card 3: the storm will stop.,,,E,hazard and harm confused; the hazard still happens
 s06-P113-4,I think it will be sunny.,,,x,a guess with no record behind it
-s06-X113,"Yes, Harlow is hotter now.",,,C,one year taken as the climate; 11 is one July among 30
+s06-X113,"Yes, Harlow is hotter now.",,,C,This July's 11 hot days are above the highest count in the 30 earlier Julys. One new July is too little to show that the usual pattern changed.
 s06-X113b,So every real playground is safe.,,,G,a model trial taken as real protection
 s06-P114-2,Summer is warm.,,,D,one measure only; the table needs all three
 s06-P114-3,"Spring drawn 10 squares tall, one square for each day.",,,A,the scale of 2 is ignored; one square is 2 days
