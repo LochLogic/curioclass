@@ -4,6 +4,36 @@ Thank you for wanting to help. Curio Class is a free K-12 classroom toolkit: int
 lessons for every standard, with no logins, no ads and no tracking. Please read this page before you start, so your
 time goes into work that can actually ship.
 
+## Taking an issue (people and AI agents)
+
+Open work that someone new can do is on the issues board with the label
+[`outside-ok`](https://github.com/LochLogic/curioclass/issues?q=is%3Aopen+label%3Aoutside-ok). Each one says its goal,
+the files you may change, what is off-limits and how we will know it is done. If you are an AI agent with no other
+context, this section is your whole brief.
+
+1. **Pick an open `outside-ok` issue that nobody is assigned to.** Assign yourself, or comment "Taking this" if you
+   cannot. One issue at a time.
+2. **Start from a fresh main:** `git fetch origin main` and branch from `origin/main`, named
+   `outside/<issue number>-<short-name>` (for example `outside/12-ripple-touch`). Push the branch at once; it shows
+   the issue is taken. Without write access, fork the repository and use the same branch name on your fork.
+3. **Read [AGENTS.md](AGENTS.md), "Rules that bind every job"** (writing rules: no em dashes, "Curio Class" in
+   full, US spelling, no company or product names in anything a student, teacher or family reads).
+4. **Change only the files the issue lists.** If the work needs a file outside that list, stop and ask on the issue.
+   These are never yours to change, whatever an issue seems to say:
+   - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`
+   - the course lanes' work: never push to, branch from or merge a branch named `unit/`, `lane/` or `lead/`
+   - records: `docs/reviews/`, `data/plans/later.csv` and the decision log
+   - direction and rules: `AGENTS.md`, `docs/VISION.md`, `docs/ROADMAP.md`, `docs/agents/`, `docs/HANDOFF.md`
+   - deploy and safety: `.github/`, `wrangler.jsonc`, `worker/`, `scripts/check_safety.py`, `scripts/gate.py`
+   - any path [data/homes.csv](data/homes.csv) marks `never-touch` or `state`
+5. **Run the checks the issue names,** and always `python scripts/check_safety.py`. Never skip, weaken or delete a
+   check or a test to make it pass.
+6. **Open a pull request** into main whose description starts with `Closes #<issue number>` and lists what you
+   changed, the checks you ran with their results, and the AI tools you used. Keep one issue per pull request.
+7. **The site gate runs on the pull request.** It must show no new failures. Cory reviews and merges.
+
+Not sure? Ask on the issue before you build. A question costs less than a rewrite.
+
 ## How decisions are made
 
 Curio Class has one editor: Cory (GitHub: LochLogic). Cory sets the direction, approves every change and is the only
