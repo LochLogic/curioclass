@@ -56,7 +56,7 @@ s01-A19,/k/ as the middle sound,,,J,gives a consonant for the vowel
 s01-A20,/st/ /a/ /m/ /p/,,,K,counts the cluster as one sound
 s01-A21,sh as /s/ then /h/,,,L,sounds the digraph as two letters
 s01-A22,ship for chip,,,M,swaps sh for ch
-s01-A23,the said with a short e as in bed,,,N,reads the irregular word as if it were regular
+s01-A23,reads look with the vowel in moon,,,N,reads the irregular word as if it were regular
 s01-A24,cap for both words,,,AH,drops the plural ending
 s01-A25,b printed where d belongs,,,O,forms d as b
 s01-A26,thin for chin,,,P,spells ch with th
@@ -184,8 +184,8 @@ s02-A27,an unrelated reply about something else,,,X,an unlinked conversational r
 s02-A28,stays silent about the unclear detail,,,Y,leaves spoken confusion unquestioned
 s02-A29,"repeats ""Which drawing?"" instead of answering",,,Z,repeats the clarification question instead of answering it
 s02-A30,box,,,L,drops the ending es
-s02-A31,fster,,,M,the vowel left out
-s02-A31,fast,,,L,drops the ending er
+s02-A31,scker,,,M,the vowel left out
+s02-A31,sick,,,L,drops the ending er
 s02-A32,kick for kicked,,,L,drops the ending ed
 s02-A33,snd for sand,,,M,the vowel left out
 s02-A33,rstd for rested,,,M,the vowels left out
@@ -296,7 +296,7 @@ s03-X92b,it nests in chimneys,,,B,a claim neither source makes
 s03-X93av2,the cloud alone,,,A,a detail named as the main topic
 s03-X93b,peacocks crack nuts,,,B,a claim the card does not make
 s03-A13,tilip,,,I,a vowel guessed instead of sounded out
-s03-A14,momnt,,,M,the vowel of the second syllable left out
+s03-A14,recp,,,M,the vowel of the second syllable left out
 s03-X94a,the stork's feathers,,,B,keeps the part the card does not give the job to
 s03-X94b,and then it went home,,,F,stops with no closing that returns to the topic
 s03-X95av2,the small fish,,,A,a detail named as the main topic
@@ -343,7 +343,7 @@ s03-A41,/kl/ as the first sound,,,L,the cluster taken as one sound
 s03-A42,/pl/ /u/ /mp/,,,L,two clusters taken as single sounds
 s03-A43,wav,,,x,reads the a short and ignores the final e
 s03-A44,wv,,,M,the vowels left out
-s03-A45,"the read with a short e, as in bed",,,O,a regular short-vowel reading of a mapped irregular word
+s03-A45,"reads said to rhyme with sad",,,O,a regular short-vowel reading of a mapped irregular word
 s03-A46,th,,,M,the vowel left out
 s03-A47,drp,,,M,the vowels left out
 s03-A48,the words say the toes are brown,,,C,picture evidence treated as written information
