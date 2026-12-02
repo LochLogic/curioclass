@@ -34,7 +34,7 @@ These steps work from a fresh clone on Windows, macOS or Linux. You need Python 
    python -X utf8 scripts/fetch_media.py
    ```
 
-   `library/*/art/` is not in git (6,605 pictures, about 383 MB). Without those pictures, `scripts/build_site.py` stops with `FileNotFoundError` when it builds the offline Reading Room story bundles (even if you omit `--library`). Word Wall art is already in git. Run `python -X utf8 scripts/fetch_media.py --check` to see what is missing without downloading.
+   `library/*/art/` is not in git (6,605 pictures, about 383 MB). You need them only for `--library` builds; without them, `scripts/build_site.py --library` stops with `FileNotFoundError`. Word Wall art is already in git. Run `python -X utf8 scripts/fetch_media.py --check` to see what is missing without downloading.
 
 4. Build and check the site (`dist/` is generated and not committed; `-X utf8` keeps file encoding consistent on Windows):
 

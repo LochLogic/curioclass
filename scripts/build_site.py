@@ -961,6 +961,9 @@ for s in stories + speeches + myth_own + sacred:
     if not s['ready']:
         render('library/story.html', s['url'], s=s, index=False)
         continue
+    if not LIBRARY_LIVE:  # dist/library is removed below: skip the art and offline bundle, which need fetch_media.py
+        render('library/story.html', s['url'], s=s)
+        continue
     dest = DIST / 'library' / s['id']
     if s['art']:
         shutil.copytree(Path(s.get('folder') or LIB / s['id']) / 'art', dest / 'art')
