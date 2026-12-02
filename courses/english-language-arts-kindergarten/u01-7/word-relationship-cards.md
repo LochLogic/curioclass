@@ -15,7 +15,7 @@ Six picture cards of toys: a scarf, a ribbon and a train of blocks (long); a cra
 
 ## Opposites
 
-Two pairs of picture cards: a wet sponge and a dry sponge; a drum being struck and a sleeping child. A verb card: a hand held up in front of a rolling cart, with the word "stop" printed large.
+Make one strip per child with pictures for wet, loud and stop, plus separate, shuffled choices for dry, quiet, go and distractors. Children mark the first two matches independently and give the opposite of stop when asked.
 
 ## A new word
 

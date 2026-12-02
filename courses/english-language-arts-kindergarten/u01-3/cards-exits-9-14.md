@@ -64,6 +64,6 @@ Each exit has a card or strip every child marks and a spoken question heard from
 - Day 11: pillow and sock, shell apart. Spoken: soft. Not yet: pillow and shell together, or "They are both red" (T).
 - Day 12: on and off. Spoken: the sandpaper. Not yet: on and on (AE); the smooth paper (V).
 - Day 13: the cat on tiptoe. Spoken: firm, even marching steps. Not yet: the cat marching, or tiptoeing for the band (W).
-- Day 14: the top and the cart. Spoken: the rolling cart. Not yet: the top alone (K); the spinning top (B).
+- Day 14: the top and cart together. Accept one page 7 detail, including the top spinning in place or the cart rolling from place to place. The top alone as topic is K.
 
 Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.

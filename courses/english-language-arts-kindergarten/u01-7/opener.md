@@ -13,11 +13,11 @@ Days 31 to 34 close the unit. Children hear information texts and explain a topi
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block opens with a five-minute repair, then a few words first, a hearing or a return, a partner turn and a drawing. On days 31 and 32 you hear small groups for a minute or two each while the other children draw or make pages for the class book. The foundations block holds oral rhyme and syllables, the letters m and r, printing and mapped words, and the final battery and cycle checks.
+Each day is 120 minutes in two blocks of 60. The topic block opens with a five-minute repair, then a few words first, a hearing or a return, a partner turn and a drawing. On day 31 each group has four minutes for marks and two hearings per child. Hear one remaining Folio B item per child at the foundations teacher table on each of days 33 and 34. On day 32 you hear groups for three minutes each while the other children draw or make pages for the class book. The foundations block holds oral rhyme and syllables, the letters m and r, printing and mapped words, and the final battery and cycle checks.
 
 - Day 31 hears a new information booklet and works with detail cards; the battery for the last seven children runs in the foundations block.
 - Day 32 holds the word-relationship check and the cycle 4 check, which tests the day 28 components fresh; the oral blending check has no print.
-- Day 33 has no exit. It holds the make-up hearings, the response to the cycle 4 check, and a share of the earlier opinion drawing. Nothing new is scored.
+- Day 33 includes a separate formative recognition exit about Mo. It holds the make-up hearings, the response to the cycle 4 check, and a share of the earlier opinion drawing. Nothing new is scored.
 - Day 34 is a response day. Small groups repair their own target, then try one fresh card. Nothing is scored.
 
 ## The ideas, at an adult's level
