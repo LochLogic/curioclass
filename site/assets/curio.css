@@ -1071,3 +1071,29 @@ p.ws-note { border-left: 3px solid #b03020; padding-left: 8px; }
 .msg-send { border: 0; background: var(--accent-ink); color: #fff; }
 .msg-send:disabled { opacity: .6; cursor: wait; }
 @media (max-width: 560px) { .building p { flex-basis: 100%; } .building-actions { margin-left: 0; } }
+
+/* 404 page */
+.not-found { padding: 44px 0 64px; max-width: 780px; margin: 0 auto; }
+.not-found-hero { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.not-found-art { width: 96px; height: 96px; margin-bottom: 18px; }
+.not-found h1 { font-size: clamp(32px, 5vw, 48px); margin-top: 10px; }
+.not-found-lede { font-size: 18px; color: var(--muted); max-width: 46ch; margin: 14px 0 24px; }
+.not-found-search { width: 100%; }
+.not-found-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 34px; }
+.nf-card { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; background: var(--card);
+  border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: var(--radius);
+  text-decoration: none; box-shadow: var(--shadow); }
+.nf-card.nf-tools { border-top-color: var(--accent); }
+.nf-card.nf-recess { border-top-color: var(--science); }
+.nf-card.nf-library { border-top-color: var(--library); }
+.nf-title { font: 600 20px/1.2 var(--serif); color: var(--ink); }
+.nf-desc { font-size: 15px; color: var(--muted); }
+.nf-card:hover { border-color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .nf-card { transition: transform .18s ease, border-color .18s ease; }
+  .nf-card:hover { transform: translateY(-2px); }
+}
+@media (max-width: 600px) {
+  .not-found { padding: 28px 0 44px; }
+  .not-found-links { grid-template-columns: 1fr; }
+}
