@@ -415,8 +415,9 @@ The shelf remains unchanged and this is a Build-only draft. No commit, publicati
 
 #### What is here
 
-- `src.html`: all rules, search, 45 puzzles, rendering, motion, sound and persistence; shared Recess shell and stylesheet.
-- `lib/recess-safe.min.js`: the shared shell verbatim except its bundler-directive documentation line is omitted.
+- `src.html`: all rules, search, 225 puzzles, rendering, motion, sound and persistence; shared Recess shell and stylesheet.
+- The shared shell comes from `kit/recess.js` and `kit/recess.css`. The three shell fixes listed below (header comment,
+  focus trap and inertness in `card()`, 44 px initials arrows) landed in the kit on 2026-12-01, so `lib/recess-safe.min.js` is gone.
 - `chess.html`: generated offline file, approximately 1.36 MiB including the shell and painted assets.
 - `tool.draft.json`: built Recess metadata and sources; `notes.md`: parent and teacher note.
 - `art/`: painted theatre, board material, 12-piece atlas, 14-pose puppet atlas, programme paper and 1200x750 cover.

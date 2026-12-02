@@ -45,12 +45,14 @@ Wrong: He throws away his notebook. (O).
 
 Text: g4-u1-01; Part 1 September 15 and Part 8 May 6, already taught; new writing purpose and source pairing
 
-Prompt: Plan a paragraph explaining Ben's changing observations for a reader unfamiliar with him.
+Prompt: Read September 15 and May 6.
+Plan a paragraph about Ben's changing observations for a reader new to Ben.
+Name your topic and group details from the entries.
 
-Answer: Introduce Ben and his observations. Group Tansy's specific habits and the visitor's tired-wheel image. Select accurate details and plan a related close; no invented causal connection is required.
+Answer: The plan identifies Ben and his observations for a new reader and groups relevant details from both entries. For example, pair an early specific observation about Tansy with a later observation of a visitor's way of seeing the blue truck. Accept any defensible groups or ordering that show the change. A close is optional.
 
-Look for: Introduce Ben and his observations. Group Tansy's specific habits and the visitor's tired-wheel image. Select accurate details and plan a related close; no invented causal connection is required. | Accept other supported responses. | Shape: choose and organize evidence for an unfamiliar reader
+Look for: The plan identifies Ben and his observations for a new reader and groups relevant details from both entries. For example, pair an early specific observation about Tansy with a later observation of a visitor's way of seeing the blue truck. Accept any defensible groups or ordering that show the change. A close is optional. | Accept other supported responses. | Shape: choose and organize evidence for an unfamiliar reader
 
-Samples: Reader: someone new to Ben. Topic: Ben notices small things. Group 1: Tansy pulls one sock string. Group 2: a visitor says his truck's wheels are tired. Early: Ben notices Tansy's habits. Later: he also notices how a visitor sees a truck. Close: Ben notices what makes each thing special. | Tansy, truck, lunch, prize: one unsorted list.
+Samples: Reader: someone new to Ben. Topic: Ben notices small things. Group 1: Tansy pulls one sock string. Group 2: a visitor says his truck's wheels are tired. Early: Ben notices Tansy's habits. Later: he also notices how a visitor sees a truck. | Tansy, truck, lunch, prize: one unsorted list.
 
 Wrong: Tansy, truck, lunch, prize: one unsorted list. (N).

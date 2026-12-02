@@ -34,7 +34,7 @@ Arc: four Declaration days, four Articles and Convention days, four ratification
 Arc: five text days, six branch days, three court days, the compelling question, then assessment and respond.
 
 - Retrieval task, day 31, on grade 5's branches model (used in grade 7 and in unit 2).
-- End-of-unit assessment, day 46: the text and the Bill of Rights, two founding agreements compared (day 35's work counts), the branches and their roles, checks and balances applied to an unseen case with a prompt each on Congress's powers and leaders, a bill's path (day 37's trace counts) and the executive's build, implied powers and judicial review. Respond day 47.
+- End-of-unit assessment, day 46: the text and the Bill of Rights, two governing documents compared (day 35's work counts), the branches and their roles, checks and balances applied to an unseen case with a prompt each on Congress's powers and leaders, a bill's path (day 37's trace counts) and the executive's build, implied powers and judicial review. Respond day 47.
 - Candidate cells: none in the frame.
 
 ## Course-level check 1 (days 48 to 51, weeks 10 to 11)
@@ -43,16 +43,16 @@ Check days 48 and 49 (week 10, CALENDAR.md's target), respond days 50 and 51. Un
 
 ## Unit 4. Elections and parties (days 52 to 63, weeks 11 to 13)
 
-**Topics taught:** how members of Congress and the President are elected, primaries and general elections, the Electoral College, terms compared and the 22nd Amendment (MA.8.T3.4); how judges and executive officials are nominated and confirmed, and life tenure; the roles of parties (T3.5); how citizens take part through elections, parties, interest groups and the media (T4.5, D2.Civ.1.6-8); candidates' positions, ads and campaign finance records sourced (T4.6); voter turnout data read as tables and percents.
+**Topics taught:** how members of Congress and the President are elected, primaries and general elections, the Electoral College, terms compared and the 22nd Amendment’s limit on election after succession (MA.8.T3.4); nomination and confirmation of Article III judges and executive officials, and Article III tenure during good behavior; the roles of parties (T3.5); how citizens take part through elections, parties, interest groups and the media (T4.5, D2.Civ.1.6-8); candidates' positions, ads and campaign finance records sourced (T4.6); voter turnout data read as tables and percents.
 
 Arc: four days on how officials reach office, two on participation, three on election information, the compelling question, then assessment and respond. Examples from several parties and past elections; no student says whom anyone supports.
 
-- End-of-unit assessment, day 62: how officials reach office with terms and the two-term limit, parties' roles, ways citizens take part, the separate duties of citizens, parties, groups and the media, and unseen election information (a statement, a finance record, an ad, a news item's influence, a turnout table) each sourced and judged. Respond day 63.
+- End-of-unit assessment, day 62: how officials reach office with terms and the presidential election limit after succession, parties' roles, ways citizens take part, the separate duties of citizens, parties, groups and the media, and unseen election information (a statement, a finance record, an ad, a news item's influence, a turnout table) each sourced and judged. Respond day 63.
 - Candidate cells: none in the frame.
 
 ## Unit 5. Citizens and civic values (days 64 to 76, weeks 13 to 16)
 
-**Topics taught:** birth and naturalization (MA.8.T4.1); the naturalization civics test's public questions as review; citizens' rights and duties compared with non-citizens' (T4.2, D2.Civ.2.6-8); civic, political and private life (T4.3); core civic values (T4.4); tensions between values (T4.10) and one real issue heard from more than one view (D2.Civ.10.6-8); judging leaders by evidence (T4.7); working with elected leaders and public service careers (T4.8, T4.9); the delegate and trustee views, and political courage from more than one party and era (T4.11).
+**Topics taught:** birth and naturalization (MA.8.T4.1); the naturalization civics test's public questions as review; citizens' rights and duties compared with non-citizens' (T4.2, D2.Civ.2.6-8); civic, political and private life (T4.3); core civic values (T4.4); tensions between values (T4.10) and one real issue heard from more than one view (D2.Civ.10.6-8); judging leaders by evidence (T4.7); working with elected leaders, why public service matters, and a career and a noncareer opportunity at each of the local, state and national levels (T4.8, T4.9); the delegate and trustee views, and political courage from more than one party and era (T4.11).
 
 Arc: four citizenship days, three values days, three leadership days, the compelling question, then assessment and respond. No question asks about any student's status.
 
@@ -88,7 +88,7 @@ Arc: five federalism days (including the tribal nations and treaty days; day 100
 
 **Topics taught:** protest in a democracy and the First Amendment (MA.8.T4.12); past and present ways of seeking change, and what continued and changed (D2.Civ.14.6-8); interest groups, policy research organizations, unions, businesses and nonprofits in public debate (T4.13, D2.Civ.6.6-8); corporations, nonprofits and unions in the economy (D2.Eco.9.6-8); one policy traced from problem to law to results, and who gained and who paid (D2.Civ.13.6-8); two cases from different sides tested with the same questions.
 
-Arc: three protest days, two group days, two policy days, a comparison day, the compelling question, then assessment and respond. The teacher books unit 10's audience by day 130.
+Arc: three protest days, two group days, two policy days, a comparison day, the compelling question, then assessment and respond. The teacher books a willing outside audience by day 130 if available. The class may choose the classroom route.
 
 - End-of-unit assessment, day 129. Respond day 130.
 - Candidate cells: none in the frame.
@@ -108,11 +108,11 @@ Check days 145 and 146 (weeks 29 to 30, CALENDAR.md's target), respond days 147 
 
 ## Unit 10. Civic action (days 149 to 160, weeks 30 to 32)
 
-**Topics taught:** naming school or community problems and setting discussion norms (D4.6.6-8); deliberative procedures compared (D2.Civ.9.6-8); deliberating with civic virtues (D2.Civ.7.6-8); a problem's causes at local, regional and global levels, through two disciplines and over time, with the obstacles and opportunities facing those addressing it; levers, outcomes and the choice of action (D4.7.6-8); a proposal built from sources and rehearsed for an audience beyond the class (D4.3.6-8); presenting it, following up and the look-back (D4.8.6-8).
+**Topics taught:** naming school or community problems and setting discussion norms (D4.6.6-8); deliberative procedures compared (D2.Civ.9.6-8); deliberating with civic virtues (D2.Civ.7.6-8); a problem's causes at local, regional and global levels, through two disciplines and over time, with the obstacles and opportunities facing those addressing it; levers, outcomes and the choice of action (D4.7.6-8); a proposal built from sources for a class decision or a school-mediated presentation to a willing outside audience (external communication for D4.3.6-8). Carry out the action, document what happened and review its effect (D4.8.6-8 in the settings reached).
 
-Arc: five days to the choice of action (149 to 153), the end-of-unit assessment on day 154, its respond day 155, building the class's shared proposal on 156, rehearsal on 157, the presentation on 158, follow-up 159 and the look-back on day 160, the year's last day. Assessing before the build lets the respond day improve the one product it can, and puts rehearsal next to the presentation. Where the booked audience needs day 157, build and rehearse share day 156 and the presentation moves to 157. The class chooses the problem and the action; the course never picks a side.
+Arc: five days to the choice of action (149 to 153), the end-of-unit assessment on day 154, its respond day 155, building the class's shared proposal on 156, revision on 157, the class decision carried out or the external presentation delivered on 158, its result documented on 159 and its effect reviewed on day 160, the year's last day. Assessing before the build lets the respond day improve the one product it can, and puts revision next to the action. If the class chooses the outside presentation and its booked audience needs day 157, build and rehearse share day 156 and the presentation moves to 157. The class chooses the problem and the action; the course never picks a side.
 
-- End-of-unit assessment, day 154: an unseen local problem analyzed at three levels, through two disciplines and over time, its levers weighed and two procedures compared. The teacher's record of the day 151 deliberation counts for D2.Civ.7, and the presentation and follow-up (158, 159) for D4.3 and D4.8. Respond day 155.
+- End-of-unit assessment, day 154: an unseen local problem analyzed at three levels, through two disciplines and over time, its levers weighed and two procedures compared. The teacher's record of the day 151 deliberation counts for D2.Civ.7, and the action and follow-up (158, 159) supply D4.8 evidence for the settings actually reached. Score D4.3 external communication only when it is delivered. Otherwise record it as outstanding. Respond day 155.
 - Candidate cells: none in the frame.
 
 ## Course-level checks
@@ -138,7 +138,7 @@ The year is 160 days of 50 minutes. Two shorter routes keep every owned code, sk
 
 1. **Readiness or retrieval (settled 2026-11-14).** A row used the year before, or earlier the same year, opens as a retrieval task; a row last used two or more grades back gets a readiness check. Days 1, 31 and 100 are retrieval tasks; units 2 (without ss5-constitution, which returns on day 20) and 6 keep readiness checks, given before each unit opens in the last ten minutes of the respond day before it (days 15 and 76; Cory, 2026-11-14).
 2. **Unit 7 split (settled).** About 5/3/4/6, inside 20 days; the frame note follows.
-3. **Unit 10 order (settled).** Assessment 154, respond 155, build 156, rehearse 157, present 158; the frame's "about day 157" becomes about day 158.
+3. **Unit 10 order (settled).** Assessment 154, respond 155, build 156, revise 157, carry out the class decision or present outside on 158; the frame's "about day 157" becomes about day 158.
 4. **Topics on file.** Unchanged: only units 2 and 3 match a topic filed under us-hist-8; each unit above names its topics in full.
 
 ## For Cory

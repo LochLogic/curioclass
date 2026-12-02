@@ -273,8 +273,8 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 |---|---|---|---|---|---|
 | ED supplemental priorities comment | 3 | None | POSTED by Cory 2026-11-27, tracking mwz-y2ap-8ofp (SCALE.md, Outreach) | Done | 2026-12-07 |
 | Virginia K-12 science HQIM webinar | 2 | None | Register and attend; learn the 2027 review terms | Cory | 2026-12-14 |
-| NSF TechAccess, round 2 letter of intent | 2 | A Colorado hub lead | No Colorado lead found 2026-11-27; note to CU Boulder's Research & Innovation Office asking who leads SENT 2026-11-27. REPLIED 2026-11-30: Leif Anders passed it to the team that ran CU's spring competition; they or Leif will get back to us | Cory | 2026-12-15 (may move: NSF says a revised solicitation is coming) |
-| IES Seedlings to Scale, Phase One | 2 | A research partner already applying | Notes to CU Boulder iSAT and DU SENT 2026-11-27. A phone number correction for iSAT is drafted | Cory | 2026-12-11 |
+| NSF TechAccess, round 2 letter of intent | 2 | A Colorado hub lead | No Colorado lead found 2026-11-27; note to CU Boulder's Research & Innovation Office asking who leads SENT 2026-11-27. REPLIED 2026-11-30: Leif Anders passed it on. REPLIED 2026-12-01: Bobby Schnabel (CU Boulder computer science) is PI of the statewide proposal submitted through CU in July 2026. NSF has gone nearly silent and the next round is almost certainly delayed. The program is barely about K-12, but the hub collects and shares good materials, so he'll keep our offer in mind. No letter of intent for us to write | Watch | Delayed (NSF) |
+| IES Seedlings to Scale, Phase One | 2 | A research partner already applying | Notes to CU Boulder iSAT and DU SENT 2026-11-27. The iSAT phone correction was declined (Cory, 2026-12-01) | Cory | 2026-12-11 |
 | NLnet Restack | 1 | A European lead partner; not framed as AI | Low odds; note proposing that the Kiwix Association (Switzerland) lead offline packaging of K-3 science SENT 2026-11-27 | Cory | 2027-01-03 |
 | Tällberg-SNF-Eliasson Prize | 2 | Someone else nominates | Outline drafted (tallberg-nomination-outline.txt); Cory picks a non-family nominator; 2027 window not posted yet | Cory | Feb 2027 |
 | Yidan Prize, Education Development | 2 | 3 letters; impact evidence | Decide in February whether the facts fit; if yes, line up 3 letter writers | Cory | 2027-03-02 |
@@ -340,9 +340,9 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | UNESCO OER Dynamic Coalition | 3 | Email sent (2026-11-29); joining is a separate form (ee.kobotoolbox.org/x/TMCEsHH7) | Cory |
 | #GoOpen Michigan; Nebraska, Wyoming and Pennsylvania OER Commons hubs; OER Commons; MERLOT | 3 | Listing text for K-3 science ready; Cory makes the accounts | Claude, then Cory |
 | Digital Public Goods registry | 2, 3 | After the ownership line is on the site; Claude drafts the nine indicators | Claude, then Cory |
-| Kiwix offline copy; Kolibri channel | 3 | A GitHub issue for Kiwix; Learning Equality form submitted (2026-11-29) | Claude, then Cory |
+| Kiwix offline copy; Kolibri channel | 3 | A GitHub issue for Kiwix. Learning Equality REPLIED 2026-12-02 with how to build a Kolibri channel (below, Part 6 D) | Claude, then Cory |
 | Global Digital Library, African Storybook, StoryWeaver | 3 | African Storybook email SENT 2026-11-30. Find current contacts for the other two, and check which pieces fit early-reader formats | Claude, then Cory |
-| Peers: Oak National Academy, Learning Equality, Siyavula, African Storybook | 3 | Oak note SENT 2026-11-27; Learning Equality form SUBMITTED 2026-11-29; African Storybook note SENT 2026-11-30. Siyavula: its contact pages returned 404s, so find a current contact | Claude, then Cory |
+| Peers: Oak National Academy, Learning Equality, Siyavula, African Storybook | 3 | Oak note SENT 2026-11-27; Learning Equality REPLIED 2026-12-02 (Kolibri channel how-to); African Storybook note SENT 2026-11-30. Siyavula: its contact pages returned 404s, so find a current contact | Claude, then Cory |
 | InnEdCO, ISTE, teacher newsletters and communities | 3 | Session proposals and suggest-a-resource notes | Claude, then Cory |
 | Research partners (CU, DU) | 2, 3 | IES notes SENT 2026-11-27, replacing two retired drafts; a reply could open NSF and IES | Claude, then Cory |
 | International shortlist (OECS, Sierra Leone, Uganda, Liberia, Rwanda) | 3, then 2 | Part 4: through development partners, after the about page | Claude, then Cory |
@@ -353,7 +353,7 @@ crowdfunding for a named build (a "fund K-5 science" page), and more Colorado fa
 
 ## Part 6. Follow-up tracker
 
-Last updated 2026-11-30. SCALE.md (Outreach) lists what was sent and its status. Part 5 is the queue. This part covers
+Last updated 2026-12-02. SCALE.md (Outreach) lists what was sent and its status. Part 5 is the queue. This part covers
 who owes whom a reply, when to follow up, what we need, and what goes out next. Update it after each send, reply or
 mail check. Dates are ours unless a row says otherwise. Follow up once, in the same thread, then log "no reply" and try
 the next office up.
@@ -362,15 +362,15 @@ the next office up.
 drafts/FUNDING-HANDOFF.md (git-ignored): the working rules, private details and where each email thread is.
 
 **How to check mail:** open each outreach thread. Gmail search can miss the newest message; it missed El Pomar's second
-reply. On 2026-11-30 we opened the email threads we're waiting on (twice) and the form receipts (once), and
-searched for new senders. Searches can still miss a new thread. No bounces turned up, but that doesn't prove every
+reply. On 2026-12-02 we searched the inbox since 2026-11-30, opened every outreach thread with a new message, and
+checked Sent for new sends (none since 2026-11-30). Searches can still miss a new thread. No bounces turned up, but that doesn't prove every
 email arrived.
 
 ### A. We owe them (draft ready; Cory sends)
 
 | Who | What they need | Draft (drafts/paste-ready/) | Send by |
 |---|---|---|---|
-| CU Boulder iSAT | The right phone number | isat-phone-correction.txt | Now |
+| Middlebury Community Schools, Indiana (Jeremy Miller, Director of Technology) | A first note asking for a 20-minute call and teacher notes on the tools; their Schoology sends visits to our tools, which the email doesn't mention. On hold (Cory, 2026-12-01) | Project files: funding/middlebury-email-draft.md | 2026-12-15 |
 
 ### B. They may reply (what we're waiting for)
 
@@ -380,13 +380,13 @@ email arrived.
 | Lea DeForest, ISKME | Next steps for adding our materials to the OERColorado Hub; Mallorie has handed this to Lea | 2026-12-07 |
 | CNDC | Next steps after our reply. Its signature asks for 24 to 48 hours | 2026-12-03 |
 | DU (Peter Organisciak) | Whether anyone is applying to IES (due 2026-12-11) | 2026-12-03 |
-| CU Boulder iSAT | The same IES question | The phone correction is the follow-up |
-| CU Boulder Research & Innovation Office (Leif Anders) | The right contact for a Colorado TechAccess hub (letter due 2026-12-15, may move). Leif passed our note on; that team or Leif will reply | 2026-12-07 |
+| CU Boulder iSAT | The same IES question | None planned; the phone correction was declined (Cory, 2026-12-01) |
 | Kiwix | Whether they'd lead the NLnet idea (due 2027-01-03) | 2026-12-08 |
 | Gates Family Foundation, Rose Community Foundation, Colorado Education Initiative | A short introduction; Rose and the Colorado Education Initiative also publish phone numbers (CONTACTS.md) | 2026-12-08, by email or phone |
 | Oak National Academy, New America | A short call or a view | 2026-12-08 |
 | CaET, Lemelson, UNESCO OER Dynamic Coalition, Siemens Stiftung, Mines, UNC MAST | Answers to our questions | 2026-12-10 |
-| Learning Equality, DPS Foundation, Open Development & Education, IVMF | A reply to our form. Learning Equality and DPS Foundation sent automatic receipts | 2026-12-10 |
+| DPS Foundation, Open Development & Education, IVMF | A reply to our form. DPS Foundation sent an automatic receipt | 2026-12-10 |
+| Bobby Schnabel, CU Boulder (NSF TechAccess PI) | Nothing owed. He'll keep our offer in mind if the hub is funded; NSF's next round is delayed | Check in only when NSF posts the revised solicitation |
 | Singapore Student Learning Space | A reply to our form. Its receipt says at least two weeks | Not before 2026-12-14 |
 | CDE science, CAST, Colorado Rural Schools Alliance, Oregon, Washington, African Storybook | Answers to our 2026-11-30 emails | 2026-12-10 |
 | Creative Commons | A decision on listing us. Its automatic receipt doesn't answer that | Don't nudge; Cory could bring the question to its Community Office Hours |
@@ -417,8 +417,12 @@ suggest, so the next step is other Colorado funders (D).
 
 ### D. Where we go next
 
-1. **Send now (Cory):** the iSAT phone correction in A.
-2. **Two forms (Cory submits):** Dunn Family Foundation and the Commonwealth of Learning (items 44 and 45).
+1. **Two forms (Cory submits):** Dunn Family Foundation and the Commonwealth of Learning (items 44 and 45).
+2. **Kolibri channel (Learning Equality's steps, 2026-12-02):** Cory makes a Kolibri Studio account. Claude zips a few
+   tools as HTML5 apps (each file renamed index.html at the zip's root), tests them in a local Kolibri, and writes the
+   titles, descriptions, grade, subject, license and teacher notes. Folders go grade, then subject, then unit. Start
+   with tools only: K-3 science lesson PDFs wait for the sample-unit discussion (C). Then Share, "Submit to community
+   library". Storage is free to 500MB.
 3. **Claude drafts next:** Stand Together's proposal text (check its route first); current contacts for the Global
    Digital Library, StoryWeaver, Siyavula and Rising Academies; listing text for OER Commons, MERLOT and the state hubs,
    plus the Kiwix request; and the White House pledge, aiEDU, Code.org and Awesome Foundation drafts in the new voice.
@@ -434,7 +438,7 @@ suggest, so the next step is other Colorado funders (D).
 | 2026-12-02 | Oregon instructional materials office hours, 12:00 to 1:00pm (time zone not printed; looks meant for districts) |
 | 2026-12-11 | IES Seedlings to Scale |
 | 2026-12-14 | Virginia K-12 science webinar |
-| 2026-12-15 | NSF TechAccess letter of intent (may move) |
+| 2026-12-15 | Middlebury Community Schools email (A). The NSF TechAccess letter of intent is no longer ours to write (Part 5 A) |
 | 2027-01-03 | NLnet Restack |
 | 2027-01-15 | The Denver Foundation: write to cgp@; cycle 1 is expected to open (INDEX.md has 2027-03-01 as its close). Longview letters of inquiry due, 5pm ET |
 | Feb 2027 | Tällberg (window not posted) |

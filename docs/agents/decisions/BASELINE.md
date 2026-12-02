@@ -106,7 +106,7 @@ Bring Cory only questions these rules cannot settle and that matter (see "What g
     2026-11-13, see DESK-ANSWERS, "the build order for the core subjects").
 26. **Old tools and specs are sorted by demand.** Three bins, set by script, never by inspection: (a) named by a
     section plan, as key or light: gets course work; (b) live and passing the teaching test but not named: stays on
-    the shelf as a free-standing tool and claims no course coverage; (c) everything else: frozen, no further spend.
+    the shelf as a free-standing tool and claims no course coverage; (c) everything else: deferred, no spend until a plan asks for it.
     Spec fixing in batches has stopped. A tool moves to bin (a) only when a section plan asks for it.
 27. **A machine checks what a machine can.** Every keyed item (check items, exit questions, answers, named wrong
     answers) is kept as data, and a script recomputes every answer that can be computed. A key the script cannot

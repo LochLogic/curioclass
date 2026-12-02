@@ -1,0 +1,84 @@
+# Owner decisions. Calls delegated by Lemay to the coordinator (2026-12-02 19:56Z). Rule: rigor first, then the cheaper option.
+apply t1#12 option 1
+apply t1#14 option 1
+apply t1#15 option 1
+apply t2#9 option 1
+apply t2#10 option 1
+apply t2#11 option 1
+apply t2#17 option 1
+apply t3#5 option 1
+apply t3#8 option 1
+apply t3#9 option 1
+skip t4#9   # duplicate of t3#9
+apply t5#1 option 2   # 44 straight minutes of rotations is too long for kindergarten; spread the remaining hearings over existing foundations slots
+apply t5#4 option 1   # per its Recommend line: two purposes on days 26 and 27, missing one at interview
+apply t5#13 option 2
+apply t5#20 option 1
+apply t6#2 option 1
+apply t6#3 option 1
+apply t6#5 option 1
+apply t8#5 option 1
+apply t8#10 option 1
+apply t8#11 option 1
+apply t8#14 option 1
+apply t9#11 option 2
+apply t10#7 option 1
+apply t11#6 option 2
+apply t11#9 option 1
+apply t11#11 option 1
+apply t11#16 option 2
+apply t11#17 option 1   # inherited variation stays owned by Biology
+apply t11#18 option 1   # the climate energy-flow work stays in the later climate units
+apply t11#19 option 1   # projections stay in ess-climate-model-test
+apply t12#5 option 2
+apply t14#6 option 2
+apply t14#7 option 2
+apply t15#3 option 1
+apply t15#5 option 1
+apply t16#7 option 2
+apply t16#8 option 1
+apply t16#9 option 1
+apply t16#11 option 2
+apply t16#14 option 1
+apply t19#7 option 1
+apply t19#8 option 1
+apply t19#9 option 1
+apply t20#2 option 1
+apply t20#3 option 1
+apply t20#4 option 2   # positive inputs only; a zero input is beyond 6.NS.4 and muddies the factor/multiple idea
+apply t21#9 option 1
+apply t21#10 option 1
+apply t21#11 option 1
+apply t22#2 option 1
+apply t22#3 option 1
+apply t23#1 option 2
+apply t24#13 option 1
+apply t27#1 option 2   # fixed blunt pegs for every string ellipse: safer and simpler
+apply t27#4 option 1
+apply t27#9 option 1
+apply t27#12 option 1
+apply t27#13 option 1
+apply t27#18 option 1
+apply t28#7 option 1
+apply t29#5 option 1
+apply t29#6 option 1
+apply t29#16 option 2
+apply t31#3 option 1
+apply t31#4 option 2
+apply t31#6 option 1
+apply t32#2 per Recommend   # publish both routes; the school confirms the cohort timetable when there's no class set
+apply t32#4 option 2
+apply t32#6 option 1
+apply t33#4 option 1
+apply t33#5 option 1
+apply t34#2 option 1
+apply t34#3 option 1
+apply t34#4 option 1
+apply t35#4 option 2
+apply t35#11 option 2
+apply t36#8 option 2
+apply t37#1 option 1
+apply t37#7 option 1
+apply t37#8 option 1
+apply t37#9 option 1
+apply t37#10 option 1

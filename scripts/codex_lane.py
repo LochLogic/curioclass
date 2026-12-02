@@ -645,7 +645,7 @@ class gitlock:
 def push(log, branch):
     """Push the work to its own branch, never to main (AGENTS.md "Who commits", later.csv L179): a lane pushes
     lane/<subject>, the lead's lead-commit pushes lead/lane-commits. Main's latest is merged in first, so the branch's
-    pull request merges cleanly; the lead merges it once its gate check is green."""
+    pull request merges cleanly; its pull request auto-merges once the gate passes (auto_pr)."""
     code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
     if code:
         git('merge', '--abort')
@@ -653,6 +653,37 @@ def push(log, branch):
     code, out = git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch)
     if code:
         log('push held (the commit stays local; the next push carries it): %s' % out.strip()[:200])
+    else:
+        auto_pr(log, branch)
+
+
+def auto_pr(log, branch):
+    """Open the branch's pull request if none is open and turn on GitHub auto-merge for it: it merges on its own once
+    the required `gate` check passes (main's ruleset). Runs as the owner's gh login, so the PR starts the gate (a PR
+    opened by a workflow's token would not). A conflict waits for the next push, which merges main in first."""
+    gh = shutil.which('gh')
+    if not gh:
+        log('no gh on PATH: open the pull request for %s by hand' % branch)
+        return
+
+    def run(*args):
+        try:
+            r = subprocess.run([gh, *args], cwd=ROOT, capture_output=True, text=True, encoding='utf-8',
+                               errors='replace', timeout=120)
+            return r.returncode, (r.stdout or '') + (r.stderr or '')
+        except subprocess.TimeoutExpired:
+            return 1, 'gh timed out'
+    code, out = run('pr', 'list', '--head', branch, '--base', 'main', '--state', 'open', '--json', 'number',
+                    '--jq', '.[0].number')
+    if code == 0 and not out.strip():
+        code, out = run('pr', 'create', '--base', 'main', '--head', branch, '--title', 'Lane output: ' + branch,
+                        '--body', 'Lane output pushed by the %s run. Auto-merge is on: it merges once the gate passes.'
+                        % branch)
+        log(('opened pull request for %s: %s' if code == 0 else 'pull request for %s held: %s')
+            % (branch, out.strip()[:200]))
+    code, out = run('pr', 'merge', branch, '--auto', '--merge')
+    if code:
+        log('auto-merge for %s held: %s' % (branch, out.strip()[:200]))
 
 
 def step_units(step):

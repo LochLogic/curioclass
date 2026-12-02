@@ -52,9 +52,9 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-27 | Colorado Nonprofit Development Center | Fiscal sponsorship inquiry (formsite) | Reached CNDC's "Application Submitted" page; CNDC says it replies within one week | Submitted by Cory. Replied 2026-11-30 with three questions and its terms. Our reply is in Gmail Sent (seen 2026-11-30, from Cory's Gmail address) |
 | 2026-11-27 | GitHub Secure Open Source Fund | Application (Microsoft Form) | none shown | Submitted by Cory |
 | 2026-11-27 | Anthropic, Claude for Open Source | Application (6 months of Claude Max/Ultra), text in applications/claude-for-oss.txt | Thank-you page shown: "If approved, you'll get a link to activate Claude Max" | Submitted (page went to thank-you right after Claude pressed "Use this repository" in Cory's session) |
-| 2026-11-27 | CU Boulder iSAT (Tamara Sumner, AI Institute inbox) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address). One digit of the phone number is wrong; Cory confirmed the right one 2026-11-30. Correction drafted, not sent |
+| 2026-11-27 | CU Boulder iSAT (Tamara Sumner, AI Institute inbox) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address). One digit of the phone number is wrong; Cory confirmed the right one 2026-11-30. Correction drafted, not sent; declined by Cory 2026-12-01 |
 | 2026-11-27 | DU (Peter Organisciak) | IES Seedlings to Scale partner note | Gmail Sent | Sent by Cory (from his Gmail address) |
-| 2026-11-27 | CU Boulder Research & Innovation Office | NSF TechAccess Colorado hub partner note | Gmail Sent | Sent by Cory (from his Gmail address). Replied 2026-11-30 (Leif Anders): passed to the team that ran the spring internal competition; they or Leif will get back to us |
+| 2026-11-27 | CU Boulder Research & Innovation Office | NSF TechAccess Colorado hub partner note | Gmail Sent | Sent by Cory (from his Gmail address). Replied 2026-11-30 (Leif Anders): passed to the team that ran the spring internal competition; they or Leif will get back to us. Bobby Schnabel, the statewide proposal's PI, replied 2026-12-01: next round delayed, will keep the offer in mind |
 | 2026-11-27 | Kiwix | NLnet Restack partner idea | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
 | 2026-11-27 | Colorado Department of Education OER (Mallorie Klemm, OERColorado) | Open-library fit questions | Gmail Sent | Sent by Cory (from cory@curioclass.org). Replied 2026-11-30: asks about Colorado standards; ISKME asked to share the process. Our reply is in Gmail Sent (seen 2026-11-30, from cory@curioclass.org). Second reply the same day: Colorado alignment isn't required; Lea DeForest (ISKME) is next |
 | 2026-11-27 | Oak National Academy (England) | Peer call request on AI quality checks | Gmail Sent | Sent by Cory (from cory@curioclass.org) |
@@ -71,7 +71,7 @@ One row per send, added when Cory reports it (an unreported draft is not sent). 
 | 2026-11-29 | Siemens Stiftung Media Portal (info@ cc) | Open STEM peer questions | none | Sent by Cory |
 | 2026-11-29 | Colorado School of Mines (Christine Liebe) | View on CS tools and plans | Gmail Sent | Sent by Cory (from his Gmail address) |
 | 2026-11-29 | UNC MAST Institute | View on K-3 science | none | Sent by Cory |
-| 2026-11-29 | Learning Equality (Kolibri) | Contact form: Kolibri channel questions | none | Submitted by Cory. Automatic receipt |
+| 2026-11-29 | Learning Equality (Kolibri) | Contact form: Kolibri channel questions | none | Submitted by Cory. Automatic receipt. Replied 2026-12-02 with packaging and Community Library steps |
 | 2026-11-29 | Singapore MOE, Student Learning Space | Contact form: Whitelisting free tools | Response ID 6b0d13abf9f345b389dbe93e | Submitted by Cory. Automatic receipt: allow at least two weeks |
 | 2026-11-29 | Open Development & Education | Contact form: Request for a view on open material and evidence | none | Submitted by Cory |
 | 2026-11-29 | Denver Public Schools Foundation | Contact form: K-3 teacher review of a science unit | none | Submitted by Cory. Automatic receipt |

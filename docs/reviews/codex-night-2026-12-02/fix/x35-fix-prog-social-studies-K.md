@@ -1,0 +1,150 @@
+STATUS: DONE
+Counts: applied 37, skipped 67, ripple edits 6, ripple left 18.
+
+Applied:
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | docs/courses/social-studies-kindergarten/s05.md:16 | Updated the Juneteenth explanation.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | docs/courses/social-studies-kindergarten/u05-1.md:96 | Updated the Juneteenth explanation in the section plan.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | courses/social-studies-kindergarten/u05-1/d044.md:33 | Updated the Juneteenth explanation. Day check: 432 teacher words. The existing note about 42 in the section plan persisted.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | courses/social-studies-kindergarten/u05-1/readaloud-two-presidents.md:22 | Updated the Juneteenth read-aloud.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | courses/social-studies-kindergarten/u05-3/cards-day51-fresh-tries.md:14 | Updated the day 51 card.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | data/plans/social-studies-kindergarten/items.csv:150 (item_id=s05-X51b, stem) | Updated the card quotation in the stem.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | data/plans/social-studies-kindergarten/items.csv:150 (item_id=s05-X51b, answer) | Updated the answer about the announcement in Galveston.
+- t38-triage-v44-prog-social-studies-K.md, finding 1 | data/plans/social-studies-kindergarten/items.csv:150 (item_id=s05-X51b, samples) | Updated the sample response.
+- t38-triage-v44-prog-social-studies-K.md, finding 2 | data/progressions/social-studies.csv:9 (skill_id=ssk-position-words, notes) | Added the accessible route, supervision, and indoor alternative.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | data/plans/social-studies-kindergarten/days.csv:51 (day=50, goal) | Required both the question and the page-based answer.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | data/plans/social-studies-kindergarten/days.csv:51 (day=50, shows) | Linked both parts of the exchange to the evidence.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/s05.md:51 | Placed the exchange after the child's symbol explanation.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/s05.md:51 | Required recording both parts together.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/s05.md:51 | Placed the fresh-page exchange on both routes during days 48 to 50.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/s05.md:46 | Placed item 2 on both routes.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:122 | Named the child's question and page-based answer.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/u05-2.md:8 | Specified a fresh page on both routes during days 48 to 50.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | courses/social-studies-kindergarten/u05-2/pages-assessment-symbols.md:8 | Updated the heading for individual hearings.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | courses/social-studies-kindergarten/u05-2/pages-assessment-symbols.md:10 | Reserved each fresh page until the child's hearing.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | courses/social-studies-kindergarten/u05-3/d050.md:41 | Reassigned the extra time to unfinished turns and unscribed claims. Day check: 482 teacher words. The existing response-group note persisted.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | courses/social-studies-kindergarten/u05-3/d050.md:33 | Added the missing paired book exchange to both routes.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/u05-3.md:88 | Updated the extra-time instructions.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | docs/courses/social-studies-kindergarten/u05-3.md:86 | Added the fresh-page exchange to both routes.
+- t38-triage-v44-prog-social-studies-K.md, finding 5 | courses/social-studies-kindergarten/u05-2/pages-assessment-symbols.md:17 | Updated the prompt after the symbol explanation.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/progressions/social-studies.csv:2 (skill_id=ssk-rules-why, notes) | Specified little reminding and both question and answer about a rule.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | docs/courses/social-studies-kindergarten/s01.md:52 | Updated the observation criteria and when item 8 supplies evidence.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | docs/courses/social-studies-kindergarten/s01.md:52 | Specified a private prompting note without counts or behavior groups.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | docs/courses/social-studies-kindergarten/s01.md:58 | Limited shared evidence to an exchange about a rule's purpose.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/plans/social-studies-kindergarten/items.csv:20 (item_id=s01-E2, stem) | Updated observation and question-and-answer instructions.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/plans/social-studies-kindergarten/items.csv:20 (item_id=s01-E2, answer) | Updated the yes, no, and blank criteria.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/plans/social-studies-kindergarten/items.csv:20 (item_id=s01-E2, steps) | Specified little reminding in the observation step.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | courses/social-studies-kindergarten/u01-3/d009.md:33 | Shortened only the new item 2 wording to meet the 450-word cap. Day check: 450 teacher words. The existing response-group note persisted.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/plans/social-studies-kindergarten/days.csv:10 (day=9, shows) | Separated the general question from the rule-purpose exchange.
+- t38-triage-v44-prog-social-studies-K.md, finding 6 | data/plans/social-studies-kindergarten/days.csv:10 (day=9, goal) | Added the supported question and answer about a pictured rule.
+- t38-triage-v44-prog-social-studies-K.md, finding 9 | data/progressions/social-studies.csv:5 (skill_id=ssk-talk-together, notes) | Added a shared choice using the agreed talk rules.
+- t38-triage-v44-prog-social-studies-K.md, finding 10 | data/progressions/social-studies.csv:12 (skill_id=ssk-local-maps, notes) | Added a map-based explanation of the path around the pond.
+- t38-triage-v44-prog-social-studies-K.md, finding 11 | data/progressions/social-studies.csv:14 (skill_id=ssk-traditions, notes) | Specified teacher-read books and pictures from community accounts.
+
+Skipped:
+- Finding 3, triage line 32 | docs/courses/social-studies-kindergarten/s01.md:43 | Owner decision not supplied.
+- Finding 3, triage line 33 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 34 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 35 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 36 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 37 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 38 | docs/courses/social-studies-kindergarten/s01.md:51 | Owner decision not supplied.
+- Finding 3, triage line 39 | docs/courses/social-studies-kindergarten/s01.md:53 | Owner decision not supplied.
+- Finding 3, triage line 40 | docs/courses/social-studies-kindergarten/s01.md:113 | Owner decision not supplied.
+- Finding 3, triage line 41 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:42 | Owner decision not supplied.
+- Finding 3, triage line 42 | data/plans/social-studies-kindergarten/days.csv:9 (day=8, note) | Owner decision not supplied.
+- Finding 3, triage line 43 | data/plans/social-studies-kindergarten/days.csv:10 (day=9, check_min) | Owner decision not supplied.
+- Finding 3, triage line 44 | data/plans/social-studies-kindergarten/days.csv:10 (day=9, note) | Owner decision not supplied.
+- Finding 3, triage line 45 | data/plans/social-studies-kindergarten/days.csv:10 (day=9, note) | Owner decision not supplied.
+- Finding 3, triage line 46 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 47 | docs/courses/social-studies-kindergarten/s01.md:47 | Owner decision not supplied.
+- Finding 3, triage line 48 | docs/courses/social-studies-kindergarten/s01.md:15 | Owner decision not supplied.
+- Finding 3, triage line 49 | docs/courses/social-studies-kindergarten/s01.md:15 | Owner decision not supplied.
+- Finding 3, triage line 50 | docs/courses/social-studies-kindergarten/s01.md:74 | Owner decision not supplied.
+- Finding 3, triage line 51 | courses/social-studies-kindergarten/u01-3/d009.md:25 | Owner decision not supplied.
+- Finding 3, triage line 52 | courses/social-studies-kindergarten/u01-3/d009.md:27 | Owner decision not supplied.
+- Finding 3, triage line 53 | courses/social-studies-kindergarten/u01-3/d009.md:35 | Owner decision not supplied.
+- Finding 3, triage line 54 | docs/courses/social-studies-kindergarten/u01-3.md:88 | Owner decision not supplied.
+- Finding 3, triage line 55 | docs/courses/social-studies-kindergarten/u01-3.md:89 | Owner decision not supplied.
+- Finding 4, triage line 66 | docs/courses/social-studies-kindergarten/s05.md:36 | Owner decision not supplied.
+- Finding 4, triage line 67 | docs/courses/social-studies-kindergarten/s05.md:44 | Owner decision not supplied.
+- Finding 4, triage line 68 | docs/courses/social-studies-kindergarten/s05.md:46 | Owner decision not supplied.
+- Finding 4, triage line 69 | docs/courses/social-studies-kindergarten/s05.md:52 | Owner decision not supplied.
+- Finding 4, triage line 70 | docs/courses/social-studies-kindergarten/s05.md:53 | Owner decision not supplied.
+- Finding 4, triage line 71 | docs/courses/social-studies-kindergarten/s05.md:54 | Owner decision not supplied.
+- Finding 4, triage line 72 | docs/courses/social-studies-kindergarten/s05.md:55 | Owner decision not supplied.
+- Finding 4, triage line 73 | docs/courses/social-studies-kindergarten/s05.md:55 | Owner decision not supplied.
+- Finding 4, triage line 74 | data/plans/social-studies-kindergarten/days.csv:51 (day=50, goal) | Owner decision not supplied.
+- Finding 4, triage line 75 | data/plans/social-studies-kindergarten/days.csv:51 (day=50, shows) | Owner decision not supplied.
+- Finding 4, triage line 76 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:121 | Owner decision not supplied.
+- Finding 4, triage line 77 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:122 | Owner decision not supplied.
+- Finding 4, triage line 78 | courses/social-studies-kindergarten/u05-2/pages-assessment-symbols.md:10 | Owner decision not supplied.
+- Finding 4, triage line 79 | data/plans/social-studies-kindergarten/items.csv:169 (item_id=s05-E10, stem) | Owner decision not supplied.
+- Finding 4, triage line 80 | docs/courses/social-studies-kindergarten/u05-3.md:66 | Owner decision not supplied.
+- Finding 4, triage line 81 | docs/courses/social-studies-kindergarten/u05-3.md:77 | Owner decision not supplied.
+- Finding 4, triage line 82 | data/plans/social-studies-kindergarten/days.csv:49 (day=48, note) | Owner decision not supplied.
+- Finding 4, triage line 83 | data/plans/social-studies-kindergarten/days.csv:50 (day=49, note) | Owner decision not supplied.
+- Finding 4, triage line 84 | docs/courses/social-studies-kindergarten/s05.md:44 | Owner decision not supplied.
+- Finding 4, triage line 85 | courses/social-studies-kindergarten/u05-3/d050.md:23 | Owner decision not supplied.
+- Finding 4, triage line 86 | courses/social-studies-kindergarten/u05-3/d050.md:27 | Owner decision not supplied.
+- Finding 4, triage line 87 | courses/social-studies-kindergarten/u05-3/d050.md:30 | Owner decision not supplied.
+- Finding 4, triage line 88 | courses/social-studies-kindergarten/u05-3/d050.md:31 | Owner decision not supplied.
+- Finding 4, triage line 89 | courses/social-studies-kindergarten/u05-3/d050.md:31 | Owner decision not supplied.
+- Finding 4, triage line 90 | docs/courses/social-studies-kindergarten/s05.md:40 | Owner decision not supplied.
+- Finding 7, triage line 140 | data/progressions/social-studies.csv:3 (skill_id=ssk-jobs-helping, notes) | Owner decision not supplied.
+- Finding 7, triage line 141 | docs/courses/social-studies-kindergarten/s02.md:23 | Owner decision not supplied.
+- Finding 7, triage line 142 | docs/courses/social-studies-kindergarten/frame.md:108 | Owner decision not supplied.
+- Finding 7, triage line 143 | data/plans/social-studies-kindergarten/days.csv:12 (day=11, note) | Owner decision not supplied.
+- Finding 7, triage line 144 | docs/courses/social-studies-kindergarten/s02.md:42 | Owner decision not supplied.
+- Finding 7, triage line 145 | docs/courses/social-studies-kindergarten/u02-1.md:54 | Owner decision not supplied.
+- Finding 7, triage line 146 | courses/social-studies-kindergarten/u02-1/d011.md:43 | Owner decision not supplied.
+- Finding 8, triage line 157 | data/plans/social-studies-kindergarten/days.csv:29 (day=28, goal) | Owner decision not supplied.
+- Finding 8, triage line 158 | data/plans/social-studies-kindergarten/days.csv:29 (day=28, note) | Owner decision not supplied.
+- Finding 8, triage line 159 | data/plans/social-studies-kindergarten/days.csv:29 (day=28, shows) | Owner decision not supplied.
+- Finding 8, triage line 160 | docs/courses/social-studies-kindergarten/frame.md:109 | Owner decision not supplied.
+- Finding 8, triage line 161 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:84 | Owner decision not supplied.
+- Finding 8, triage line 162 | docs/courses/social-studies-kindergarten/scope-and-sequence.md:85 | Owner decision not supplied.
+- Finding 8, triage line 163 | courses/social-studies-kindergarten/u03-4/d028.md:33 | Owner decision not supplied.
+- Finding 8, triage line 164 | courses/social-studies-kindergarten/u03-4/maps-state-and-street.md:22 | Owner decision not supplied.
+- Finding 8, triage line 165 | docs/courses/social-studies-kindergarten/s03.md:41 | Owner decision not supplied.
+- Finding 8, triage line 166 | docs/courses/social-studies-kindergarten/u03-4.md:11 | Owner decision not supplied.
+- Finding 8, triage line 167 | docs/courses/social-studies-kindergarten/u03-4.md:110 | Owner decision not supplied.
+
+Ripple edits:
+- data/progressions/parts/ss-k2.csv:9
+- docs/courses/social-studies-kindergarten/s05.md:161
+- data/progressions/parts/ss-k2.csv:2
+- docs/courses/social-studies-kindergarten/s01.md:160
+- data/progressions/parts/ss-k2.csv:5
+- data/progressions/parts/ss-k2.csv:14
+
+Ripple left:
+- docs/reviews/plan-social-studies-kindergarten-2026-11-14.md:349-350 | Forbidden path (dated review).
+- docs/courses/social-studies-kindergarten/frame.md:109 | No exact repeat, including across line breaks.
+- data/plans/social-studies-kindergarten/days.csv:22 | No exact repeat, including across line breaks.
+- docs/courses/social-studies-kindergarten/s03.md:148 | No exact repeat, including across line breaks.
+- courses/social-studies-kindergarten/u03-1/opener.md:12 | No exact repeat, including across line breaks.
+- data/plans/social-studies-kindergarten/days.csv:51 | The route label has no exact repeat.
+- docs/courses/social-studies-kindergarten/s05.md:44 | No exact repeat, including across line breaks.
+- docs/courses/social-studies-kindergarten/u05-2.md:104 | No exact repeat, including across line breaks.
+- courses/social-studies-kindergarten/u05-3/d050.md:39 | The long-route heading has no exact repeat.
+- docs/courses/social-studies-kindergarten/s01.md:47 | No exact repeat, including across line breaks.
+- data/plans/social-studies-kindergarten/items.csv:27 | No exact repeat, including across line breaks.
+- courses/social-studies-kindergarten/u01-1/record.md:21-22 | No exact repeat, including across line breaks.
+- courses/social-studies-kindergarten/u01-3/d007.md:37 | No exact repeat, including across line breaks.
+- courses/social-studies-kindergarten/u01-3/cards-day9-check.md:44 | No exact repeat, including across line breaks.
+- docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u01-recheck3-2026-12-01.md:13,32-33,39 | Forbidden path (dated review).
+- docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u01-recheck4-2026-12-01.md:27,47-50 | Forbidden path (dated review).
+- docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u01-recheck5-2026-12-01.md:17,27 | Forbidden path (dated review).
+- data/progressions/parts/ss-k2.csv:12 | The band draft omits the graph sentence.
+
+
+## Runner
+- Branch: lead/fix-prog-social-studies-K
+- Changed files kept: 16
+- Reverted (outside the allowed files or forbidden): none
+- Day checks still failing after the edits (lesson.py check_day):
+  - FAIL NOTE courses/social-studies-kindergarten/u01-3/d009.md: end items can show error(s) A, B, D, E, F, H, I, J, L, but the respond part names no group for them
+  - FAIL NOTE courses/social-studies-kindergarten/u05-1/d044.md: the section plan's day 44 block names 42, which the day and its items never use; if the data overruled the plan, correct the plan
+  - FAIL NOTE courses/social-studies-kindergarten/u05-3/d050.md: end items can show error(s) A, B, C, D, E, F, G, J, K, L, M, N, O, but the respond part names no group for them
+- Pull request: https://github.com/LochLogic/curioclass/pull/327
+- Auto-merge: on

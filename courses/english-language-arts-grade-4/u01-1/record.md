@@ -27,13 +27,16 @@ Role samples: children 1 to 12 on day 1, 13 to 24 on day 4, and 25 to 30 on day 
 Day 10 and day 12 hear six pairs selected for missing components, twelve minutes each.
 Each two-child linked exchange takes two minutes, about 45 seconds per child plus follow-up. Give dated written component feedback.
 Day 10's exit samples children 25 to 30 at 45 seconds each.
-Hear children 1 to 12 on day 11 and 13 to 24 on day 15.
-Each window uses nine Independent reading minutes, replacing optional conferences.
-Use the actual retained January 9 source and notes, then give private written feedback.
+Hear the remaining 24 on day 11, using 18 Independent reading minutes.
+Use the retained January 9 source, Dream Variation and the children's day 10 notes.
+Give private written feedback and keep January 13 closed until every X10 exchange is complete.
 Paper notes cannot prove speech. Retain actual question, answer, role, linked comment and reflection separately.
 
 D13c: six groups of five minutes; five 45-second contributions leave 75 seconds
 for missing exchanges and notes. Reuse feedback-eligible actual samples. Unheard stays blank.
+For D13c question, answer, link and review, record the partner's actual words and the child's own move.
+Keep those four records separate from one another and from X10. Repeated card lines stay in practice.
+Leave the component blank until an eligible live attempt occurs.
 
 RF windows: five due readers at two minutes within 15 minutes on days 7, 9,
 12, 14 and 17; reuse matching ten-day evidence. Days 35/36 divide one window,

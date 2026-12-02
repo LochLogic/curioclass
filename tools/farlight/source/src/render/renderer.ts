@@ -443,6 +443,7 @@ export class FarlightRenderer {
     jumpProgress = 0,
     scanPulse = 0,
     orbital: OrbitalActivityState | null = null,
+    reducedMotion = false,
   ): void {
     const { device, width, height } = this.gpu;
     const aspect = width / Math.max(1, height);
@@ -464,7 +465,7 @@ export class FarlightRenderer {
     u.set([system.starColor[0], system.starColor[1], system.starColor[2], STAR_KIND_INDEX[system.starKind]], 16);
     u.set([system.nebulaPrimary[0], system.nebulaPrimary[1], system.nebulaPrimary[2], QUALITY_INDEX[this.gpu.quality]], 20);
     u.set([system.nebulaSecondary[0], system.nebulaSecondary[1], system.nebulaSecondary[2], system.planets.length], 24);
-    u.set([jumpProgress, scanPulse, 0, 0], 28);
+    u.set([jumpProgress, scanPulse, reducedMotion ? 1 : 0, 0], 28);
 
     // Pack up to 6 planets (camera-relative positions)
     for (let i = 0; i < Math.min(6, system.planets.length); i++) {
@@ -482,8 +483,16 @@ export class FarlightRenderer {
 
     // Pack 3D Explorer Ship uniforms (sleek, compact framing leaving wide unobstructed cosmic vista)
     const proj = perspectiveMatrix(fovRad, aspect, 0.2, 100);
-    const bob = Math.sin(timeSec * 2.1) * 0.045;
-    const model = modelMatrix(0, -1.62 + bob, -7.6 - ship.boostAmount * 0.65, visualPitch, visualBank, 0.78);
+    const bob = reducedMotion ? 0 : Math.sin(timeSec * 2.1) * 0.045;
+    const boostZoom = reducedMotion ? 0 : ship.boostAmount * 0.65;
+    const model = modelMatrix(
+      0,
+      -1.62 + bob,
+      -7.6 - boostZoom,
+      reducedMotion ? 0 : visualPitch,
+      reducedMotion ? 0 : visualBank,
+      0.78,
+    );
     const mvp = mulMat4(proj, model);
 
     // Transform star direction into camera/view space for accurate ship lighting
@@ -577,26 +586,28 @@ export class FarlightRenderer {
       orbPass.end();
     }
 
-    // Pass 2: 3D Procedural Explorer Ship onto HDR target
-    const shipPass = enc.beginRenderPass({
-      colorAttachments: [{
-        view: this.gpu.hdrTexture.createView(),
-        loadOp: 'load',
-        storeOp: 'store',
-      }],
-      depthStencilAttachment: {
-        view: this.gpu.depthTexture.createView(),
-        depthLoadOp: 'clear',
-        depthStoreOp: 'store',
-        depthClearValue: 1.0,
-      },
-    });
-    shipPass.setPipeline(this.shipPipeline);
-    shipPass.setBindGroup(0, this.shipBindGroup);
-    shipPass.setVertexBuffer(0, this.shipVertexBuf);
-    shipPass.setIndexBuffer(this.shipIndexBuf, 'uint16');
-    shipPass.drawIndexed(this.shipIndexCount);
-    shipPass.end();
+    // Pass 2: 3D Procedural Explorer Ship onto HDR target (hidden during calm reduced-motion fade)
+    if (!(reducedMotion && jumpProgress > 0.001)) {
+      const shipPass = enc.beginRenderPass({
+        colorAttachments: [{
+          view: this.gpu.hdrTexture.createView(),
+          loadOp: 'load',
+          storeOp: 'store',
+        }],
+        depthStencilAttachment: {
+          view: this.gpu.depthTexture.createView(),
+          depthLoadOp: 'clear',
+          depthStoreOp: 'store',
+          depthClearValue: 1.0,
+        },
+      });
+      shipPass.setPipeline(this.shipPipeline);
+      shipPass.setBindGroup(0, this.shipBindGroup);
+      shipPass.setVertexBuffer(0, this.shipVertexBuf);
+      shipPass.setIndexBuffer(this.shipIndexBuf, 'uint16');
+      shipPass.drawIndexed(this.shipIndexCount);
+      shipPass.end();
+    }
 
     // Pass 3: AgX Filmic Tone Mapping + HDR Bloom to swapchain
     const swapView = this.gpu.context.getCurrentTexture().createView();
@@ -658,6 +669,7 @@ export class FarlightRenderer {
     visualPitch: number,
     boostAmount: number,
     camp: CampRecord | null = null,
+    reducedMotion = false,
   ): void {
     const { device, width, height } = this.gpu;
     const aspect = width / Math.max(1, height);
@@ -674,7 +686,9 @@ export class FarlightRenderer {
     const right = vec3(cosY, 0, sinY);
     const up = vec3(-sinY * sinP, cosP, cosY * sinP);
 
-    const camY = (pf.onFoot || pf.inRover) ? pf.y + Math.sin(pf.walkBob) * (pf.inRover ? 0.08 : 0.14) : pf.y;
+    const walkOffset = reducedMotion ? 0 : Math.sin(pf.walkBob) * (pf.inRover ? 0.08 : 0.14);
+    const camY = (pf.onFoot || pf.inRover) ? pf.y + walkOffset : pf.y;
+    const reentryHeat = reducedMotion ? 0 : pf.reentryHeat;
     const sunDir = v3Norm(vec3(Math.cos(pf.sunAngle), Math.sin(pf.sunAngle), -0.45));
     const seedOx = (pf.seed % 97) * 13.7;
     const seedOz = ((pf.seed >> 4) % 89) * 17.3;
@@ -683,7 +697,7 @@ export class FarlightRenderer {
     pu.set([pf.x, camY, pf.z, timeSec], 0);
     pu.set([right.x, right.y, right.z, aspect], 4);
     pu.set([up.x, up.y, up.z, tanHalfFov], 8);
-    pu.set([forward.x, forward.y, forward.z, pf.reentryHeat], 12);
+    pu.set([forward.x, forward.y, forward.z, reentryHeat], 12);
     pu.set([sunDir.x, sunDir.y, sunDir.z, pf.seaLevel], 16);
     pu.set([
       pf.planet.atmosphereColor[0],
@@ -727,10 +741,14 @@ export class FarlightRenderer {
 
     // 3D Explorer ship OR 6-Wheel Rover in view space (hidden while walking on foot)
     const proj = perspectiveMatrix(fovRad, aspect, 0.2, 100);
-    const bob = pf.landed ? 0 : Math.sin(timeSec * 2.4) * 0.04;
+    const bob = pf.landed || reducedMotion ? 0 : Math.sin(timeSec * 2.4) * 0.04;
+    const roverBob = reducedMotion ? 0 : Math.sin(pf.walkBob) * 0.05;
+    const boostZoom = reducedMotion ? 0 : boostAmount * 0.55;
+    const bank = reducedMotion ? 0 : visualBank;
+    const pitch = reducedMotion ? 0 : visualPitch;
     const model = pf.inRover
-      ? modelMatrix(0, -1.78 + Math.sin(pf.walkBob) * 0.05, -5.6, 0.04, visualBank * 0.45, 0.72)
-      : modelMatrix(0, (pf.landed ? -1.85 : -1.64) + bob, -7.6 - boostAmount * 0.55, visualPitch, visualBank, 0.78);
+      ? modelMatrix(0, -1.78 + roverBob, -5.6, 0.04, bank * 0.45, 0.72)
+      : modelMatrix(0, (pf.landed ? -1.85 : -1.64) + bob, -7.6 - boostZoom, pitch, bank, 0.78);
     const mvp = mulMat4(proj, model);
 
     const lx = sunDir.x * right.x + sunDir.y * right.y + sunDir.z * right.z;

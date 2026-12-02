@@ -15,7 +15,7 @@ struct SpaceUniforms {
   starColor  : vec4<f32>,   // rgb, w = starKind (0..4)
   nebulaA    : vec4<f32>,   // rgb, w = quality (0=Perf, 1=High, 2=Ultra)
   nebulaB    : vec4<f32>,   // rgb, w = planetCount
-  jumpParams : vec4<f32>,   // x = jumpProgress (0..1), y = scanPulse (0..1), zw = unused
+  jumpParams : vec4<f32>,   // x = jumpProgress (0..1), y = scanPulse (0..1), z = reducedMotion (0 or 1), w = unused
   planets    : array<PlanetUniform, 6>,
 };
 
@@ -88,13 +88,14 @@ fn starBlackbody(t : f32) -> vec3<f32> {
   return select(mix(mid, cool, (t - 0.5) * 2.0), mix(warm, mid, t * 2.0), t < 0.5);
 }
 
-fn sampleBackground(dir : vec3<f32>, time : f32, octaves : i32) -> vec3<f32> {
+fn sampleBackground(dir : vec3<f32>, time : f32, octaves : i32, reducedMotion : bool) -> vec3<f32> {
   // Deep indigo-navy cosmic canvas (warmer & friendlier than pure pitch black)
   var col = vec3<f32>(0.012, 0.018, 0.038);
 
   // Milky Way band & domain-warped volumetric nebula
   let band = exp(-abs(dir.y * 2.4 + sin(dir.x * 2.0) * 0.35) * 2.6);
-  let warp = fbm(dir * 2.3 + vec3<f32>(0.0, time * 0.005, 0.0), octaves);
+  let driftTime = select(time * 0.005, 0.0, reducedMotion);
+  let warp = fbm(dir * 2.3 + vec3<f32>(0.0, driftTime, 0.0), octaves);
   let neb1 = fbm(dir * 3.1 + vec3<f32>(warp * 1.4), octaves);
   let neb2 = fbm(dir * 5.2 - vec3<f32>(warp * 1.1), max(2, octaves - 1));
 
@@ -116,7 +117,7 @@ fn sampleBackground(dir : vec3<f32>, time : f32, octaves : i32) -> vec3<f32> {
         hash31(cell + vec3<f32>(4.3, 8.9, 1.1))
       ) - 0.5;
       let d = length(f - jitter * 0.55);
-      let twinkle = 0.78 + 0.22 * sin(time * (1.8 + rnd * 4.0) + rnd * 40.0);
+      let twinkle = select(0.78 + 0.22 * sin(time * (1.8 + rnd * 4.0) + rnd * 40.0), 1.0, reducedMotion);
       let size = select(0.11, 0.16, layer == 0);
       let star = exp(-d * d / (size * size * 0.18)) * twinkle;
       let bright = select(1.4, 2.8, layer == 0) * (0.5 + 0.5 * fract(rnd * 137.0));
@@ -150,9 +151,16 @@ fn fsMain(in : VsOut) -> @location(0) vec4<f32> {
     u.camUp.xyz * (in.uv.y * tanHalfFov)
   );
 
-  // --- Hyperspace Warp Tunnel (when jumping between star systems) ---
+  // --- Hyperspace Warp Tunnel (or calm fade in reduced motion) ---
   let jp = u.jumpParams.x;
+  let reducedMotion = u.jumpParams.z > 0.5;
   if (jp > 0.001) {
+    if (reducedMotion) {
+      // Gentle dark fade with no streaks, swirl or flashing
+      let dip = 1.0 - sin(clamp(jp, 0.0, 1.0) * 3.14159265) * 0.7;
+      let calmCol = vec3<f32>(0.015, 0.022, 0.048) * dip;
+      return vec4<f32>(calmCol, 1.0);
+    }
     let p = vec2<f32>(in.uv.x * aspect, in.uv.y);
     let r = max(0.02, length(p));
     let ang = atan2(p.y, p.x);
@@ -192,7 +200,7 @@ fn fsMain(in : VsOut) -> @location(0) vec4<f32> {
     bgDir = normalize(rd - normalize(closestPt) * bend * 0.62);
   }
 
-  var color = sampleBackground(bgDir, time, octaves);
+  var color = sampleBackground(bgDir, time, octaves, reducedMotion);
   var bestT = 1e9;
 
   // --- Primary Star / Pulsar / Black Hole ---
@@ -246,14 +254,14 @@ fn fsMain(in : VsOut) -> @location(0) vec4<f32> {
 
     // Pulsar helical twin synchrotron jets (starKind == 3)
     if (starKind == 3) {
-      let spinA = time * 1.25;
+      let spinA = select(time * 1.25, 0.0, reducedMotion);
       let jetAxis = normalize(vec3<f32>(sin(spinA) * 0.35, 0.92, cos(spinA) * 0.35));
       let proj = dot(closestPt, jetAxis);
       let perp = length(closestPt - jetAxis * proj);
       let jetWidth = starRad * (0.14 + abs(proj) * 0.0012);
       let jetCore = exp(-(perp * perp) / max(1.0, jetWidth * jetWidth));
       let jetFade = exp(-abs(proj) / (starRad * 9.5));
-      let pulse = 0.75 + 0.25 * sin(abs(proj) * 0.05 - time * 7.0);
+      let pulse = select(0.75 + 0.25 * sin(abs(proj) * 0.05 - time * 7.0), 0.85, reducedMotion);
       color += vec3<f32>(0.42, 0.92, 1.0) * jetCore * jetFade * pulse * 2.8;
     }
 

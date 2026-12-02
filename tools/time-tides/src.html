@@ -467,6 +467,20 @@ body::after {
   white-space: nowrap;
 }
 .map-tooltip.show { opacity: 1; transform: translateY(0); }
+.map-tooltip.tap-active {
+  pointer-events: auto;
+  display: inline-flex; align-items: center; gap: 8px;
+  max-width: calc(100vw - 20px);
+  padding: 6px 8px 6px 11px;
+}
+.map-tooltip-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.map-tooltip-btn {
+  border: 0; border-radius: 999px;
+  background: var(--accent); color: #fff;
+  padding: 4px 10px; font-size: 11.5px; font-weight: 600;
+  font-family: var(--font-ui); cursor: pointer; flex-shrink: 0;
+}
+.map-tooltip-btn:hover { background: #853A21; }
 
 /* Omnisearch Modal */
 .modal-backdrop {
@@ -543,27 +557,59 @@ body::after {
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.35); } }
 
-/* Mobile Responsive Bottom Sheet */
+/* Mobile Responsive Bottom Sheet (portrait phones) */
 @media (max-width: 780px) {
   .brand-era, .brand-sep, .kbd, .hide-sm { display: none; }
-  .top-bar { top: 10px; left: 8px; right: 8px; gap: 6px; }
-  .brand-pill { padding: 6px 10px; }
-  .brand-title { font-size: 14px; letter-spacing: 0.09em; }
-  .date-pill { padding: 3px; }
-  .date-display { font-size: 14px; min-width: 68px; padding: 0 4px; }
-  .tools-pill { padding: 3px 4px; gap: 1px; }
-  .pill-btn { padding: 0 7px; }
+  .top-bar { top: 8px; left: 6px; right: 6px; gap: 4px; }
+  .brand-pill { padding: 5px 8px; }
+  .brand-title { font-size: 12.5px; letter-spacing: 0.06em; }
+  .date-pill { padding: 2px; }
+  .date-display { font-size: 13px; min-width: 58px; padding: 0 3px; }
+  .tools-pill { padding: 2px 4px; gap: 1px; }
+  .pill-btn { padding: 0 6px; }
   .icon-btn { width: 28px; height: 28px; }
   #btn-reset-view { display: none; }
   .inspector {
-    top: auto; left: 10px; right: 10px; bottom: 82px;
-    width: auto; height: 40vh;
+    top: auto; left: 8px; right: 8px; bottom: 80px;
+    width: auto; height: min(44vh, 360px);
   }
+  .inspector-close { width: 34px; height: 34px; }
   .inspector.collapsed { transform: translateY(calc(100% + 100px)); }
-  .legend-wrap { left: 10px; bottom: 84px; transition: opacity 0.2s; }
+  .legend-wrap { left: 8px; bottom: 82px; transition: opacity 0.2s; }
+  .legend-panel { max-width: calc(100vw - 24px); max-height: calc(100vh - 170px); overflow-y: auto; }
+  .layers-popover { right: 8px; max-width: calc(100vw - 16px); }
   body:not(.drawer-closed) .legend-wrap { opacity: 0; pointer-events: none; }
-  .timeline-dock { left: 10px; right: 10px; bottom: 10px; height: 64px; padding: 8px 10px; gap: 8px; }
-  .drawer-reopen { top: auto; bottom: 84px; right: 10px; }
+  .timeline-dock { left: 8px; right: 8px; bottom: 8px; height: 64px; padding: 8px 10px; gap: 8px; }
+  .scrubber-ticks { font-size: 9px; }
+  .drawer-reopen { top: auto; bottom: 82px; right: 8px; }
+}
+@media (max-width: 500px) {
+  .scrubber-ticks span:nth-child(even) { display: none; }
+}
+/* Short screens (phones held sideways, e.g. 844x390) */
+@media (max-height: 520px) {
+  .brand-era, .brand-sep, .kbd, .hide-sm { display: none; }
+  .top-bar { top: 6px; left: 8px; right: 8px; gap: 6px; }
+  .brand-pill { padding: 5px 10px; }
+  .brand-title { font-size: 13px; letter-spacing: 0.08em; }
+  .date-pill { padding: 2px; }
+  .date-display { font-size: 13.5px; min-width: 64px; padding: 0 4px; }
+  .tools-pill { padding: 2px 4px; gap: 1px; }
+  .pill-btn { padding: 0 7px; }
+  .icon-btn { width: 28px; height: 28px; }
+  .inspector {
+    top: 48px; bottom: 64px; right: 8px; left: auto;
+    width: min(320px, 46vw); height: auto;
+  }
+  .inspector-close { width: 34px; height: 34px; }
+  .inspector.collapsed { transform: translateX(calc(100% + 24px)); }
+  .drawer-reopen { top: 48px; right: 8px; bottom: auto; }
+  .timeline-dock { left: 8px; right: 8px; bottom: 6px; height: 50px; padding: 6px 10px; gap: 8px; }
+  .scrubber-ticks { display: none; }
+  .legend-wrap { left: 8px; bottom: 64px; opacity: 1 !important; pointer-events: auto !important; }
+  .legend-panel { max-height: calc(100vh - 130px); overflow-y: auto; }
+  .layers-popover { top: 48px; right: 8px; max-height: calc(100vh - 120px); overflow-y: auto; }
+  .follow-pill { bottom: 64px; }
 }
 </style>
 </head>
@@ -904,15 +950,20 @@ function resize() {
   offA.width = cw; offA.height = ch;
   offB.width = cw; offB.height = ch;
   // Fit Natural Earth sheet comfortably inside viewport
-  const padX = W > 900 ? 40 : 16;
-  const padY = 140;
+  const padX = W > 900 ? 40 : 12;
+  const padY = H <= 520 ? 112 : 140;
   BASE_SCALE = Math.min((W - padX * 2) / (NE_MAX_X * 2), (H - padY) / (NE_MAX_Y * 2));
+}
+
+function isCompactScreen() {
+  return window.innerWidth <= 780 || window.innerHeight <= 520;
 }
 
 function getViewportCenter() {
   const drawerOpen = !document.getElementById("inspector").classList.contains("collapsed");
-  const cx = W * 0.5 - (W > 900 && drawerOpen ? 155 : 0);
-  const cy = (W <= 780 && drawerOpen) ? H * 0.29 : H * 0.49;
+  const isPortraitSheet = W <= 780 && H > 520;
+  const cx = W * 0.5 - (!isPortraitSheet && drawerOpen && (W > 900 || H <= 520) ? Math.min(155, W * 0.2) : 0);
+  const cy = (isPortraitSheet && drawerOpen) ? H * 0.29 : H * 0.49;
   return [cx, cy];
 }
 
@@ -1463,7 +1514,7 @@ function hitTestEntity(sx, sy) {
   return null;
 }
 
-function hitTestPin(sx, sy) {
+function hitTestPin(sx, sy, radius = 13) {
   if (!state.opts.pins || !state.data) return null;
   const era = getEraDecoded(state.eraIdx);
   const story = STORIES.eraStories[era.y];
@@ -1471,10 +1522,70 @@ function hitTestPin(sx, sy) {
   for (const sh of story.shifts) {
     const [wx, wy] = projectNE(sh.lon, sh.lat);
     const [px, py] = worldToScreen(wx, wy);
-    if (Math.hypot(sx - px, sy - py) < 13) return sh;
+    if (Math.hypot(sx - px, sy - py) < radius) return sh;
   }
   return null;
 }
+
+// Map Tooltip helpers (mouse hover + tap-to-inspect on touch)
+let tapTipKey = null;
+const mapTipEl = document.getElementById("map-tooltip");
+
+function positionMapTooltip(x, y, above) {
+  mapTipEl.style.left = "0px";
+  mapTipEl.style.top = "0px";
+  const r = mapTipEl.getBoundingClientRect();
+  const margin = 10;
+  let left = above ? x - r.width / 2 : x + 14;
+  let top = above ? y - r.height - 16 : y - 12;
+  if (left + r.width > W - margin) left = W - r.width - margin;
+  if (left < margin) left = margin;
+  if (top < 54) top = y + 18;
+  if (top + r.height > H - 72) top = Math.max(54, H - 72 - r.height);
+  mapTipEl.style.left = Math.round(left) + "px";
+  mapTipEl.style.top = Math.round(top) + "px";
+}
+
+function hideMapTooltip() {
+  tapTipKey = null;
+  mapTipEl.classList.remove("show", "tap-active");
+  if (state.hoverEnt) state.hoverEnt = null;
+}
+
+function showHoverTooltip(x, y, text) {
+  tapTipKey = null;
+  mapTipEl.classList.remove("tap-active");
+  mapTipEl.textContent = text;
+  mapTipEl.classList.add("show");
+  positionMapTooltip(x, y, false);
+}
+
+function showTapTooltip(x, y, text, actionLabel, key, onAction) {
+  tapTipKey = key;
+  mapTipEl.innerHTML = "";
+  const span = document.createElement("span");
+  span.className = "map-tooltip-text";
+  span.textContent = text;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "map-tooltip-btn";
+  btn.textContent = actionLabel;
+  btn.addEventListener("pointerdown", ev => ev.stopPropagation());
+  btn.addEventListener("click", ev => {
+    ev.stopPropagation();
+    hideMapTooltip();
+    onAction();
+  });
+  mapTipEl.append(span, btn);
+  mapTipEl.classList.add("show", "tap-active");
+  positionMapTooltip(x, y, true);
+}
+
+document.addEventListener("pointerdown", e => {
+  if (tapTipKey && !mapTipEl.contains(e.target) && e.target !== canvas) {
+    hideMapTooltip();
+  }
+});
 
 // Pointer & Wheel Interactions
 let pinchDist = 0;
@@ -1485,6 +1596,7 @@ canvas.addEventListener("pointerdown", e => {
     const [a, b] = [...touchPts.values()];
     pinchDist = Math.hypot(a.x - b.x, a.y - b.y);
     state.dragMoved = true;
+    hideMapTooltip();
   }
   canvas.setPointerCapture(e.pointerId);
   state.dragging = true;
@@ -1494,7 +1606,6 @@ canvas.addEventListener("pointerdown", e => {
 });
 
 canvas.addEventListener("pointermove", e => {
-  const tip = document.getElementById("map-tooltip");
   if (touchPts.has(e.pointerId)) touchPts.set(e.pointerId, { x: e.clientX, y: e.clientY });
   if (touchPts.size === 2 && pinchDist > 0) {
     const [a, b] = [...touchPts.values()];
@@ -1508,29 +1619,29 @@ canvas.addEventListener("pointermove", e => {
     state.targetCam.zoom = newZoom;
     pinchDist = d;
     state.vel.x = 0; state.vel.y = 0;
-    tip.classList.remove("show");
+    hideMapTooltip();
     return;
   }
   if (state.dragging) {
     const dx = e.clientX - state.lastPtr.x;
     const dy = e.clientY - state.lastPtr.y;
-    if (Math.hypot(dx, dy) > 2) state.dragMoved = true;
+    if (Math.hypot(dx, dy) > 2) {
+      state.dragMoved = true;
+      hideMapTooltip();
+    }
     const s = BASE_SCALE * state.cam.zoom;
     state.targetCam.x -= dx / s;
     state.targetCam.y -= dy / s;
     state.vel.x = -dx / s * 0.45;
     state.vel.y = -dy / s * 0.45;
     state.lastPtr = { x: e.clientX, y: e.clientY };
-    tip.classList.remove("show");
     return;
   }
+  if (e.pointerType !== "mouse") return;
   const pin = hitTestPin(e.clientX, e.clientY);
   if (pin) {
     canvas.style.cursor = "pointer";
-    tip.textContent = "✦ " + pin.title;
-    tip.style.left = (e.clientX + 14) + "px";
-    tip.style.top = (e.clientY - 12) + "px";
-    tip.classList.add("show");
+    showHoverTooltip(e.clientX, e.clientY, "✦ " + pin.title);
     state.hoverEnt = null;
     return;
   }
@@ -1539,13 +1650,10 @@ canvas.addEventListener("pointermove", e => {
   if (ent) {
     canvas.style.cursor = "pointer";
     const era = getEraDecoded(state.eraIdx);
-    tip.textContent = `${ent.name} · ${era.l}`;
-    tip.style.left = (e.clientX + 14) + "px";
-    tip.style.top = (e.clientY - 12) + "px";
-    tip.classList.add("show");
+    showHoverTooltip(e.clientX, e.clientY, `${ent.name} · ${era.l}`);
   } else {
     canvas.style.cursor = "grab";
-    tip.classList.remove("show");
+    hideMapTooltip();
   }
 });
 
@@ -1560,17 +1668,39 @@ canvas.addEventListener("pointerup", e => {
   if (touchPts.size) return;
   state.dragging = false;
   if (!state.dragMoved) {
-    const pin = hitTestPin(e.clientX, e.clientY);
+    const isTouch = e.pointerType !== "mouse";
+    const pin = hitTestPin(e.clientX, e.clientY, isTouch ? 20 : 13);
     if (pin) {
-      flyTo(pin.lon, pin.lat, Math.max(state.cam.zoom, 2.8));
-      pulseAt(pin.lon, pin.lat);
-      openInspector("era");
+      const openPin = () => {
+        flyTo(pin.lon, pin.lat, Math.max(state.cam.zoom, 2.8));
+        pulseAt(pin.lon, pin.lat);
+        openInspector("era");
+      };
+      if (isTouch) {
+        const key = "pin:" + pin.title;
+        if (tapTipKey === key) { hideMapTooltip(); openPin(); }
+        else { state.hoverEnt = null; showTapTooltip(e.clientX, e.clientY, "✦ " + pin.title, "Story →", key, openPin); }
+      } else {
+        openPin();
+      }
       return;
     }
     const ent = hitTestEntity(e.clientX, e.clientY);
     if (ent) {
-      selectEntity(ent.nameId);
+      if (isTouch) {
+        const key = "ent:" + ent.nameId;
+        if (tapTipKey === key) { hideMapTooltip(); selectEntity(ent.nameId); }
+        else {
+          const era = getEraDecoded(state.eraIdx);
+          state.hoverEnt = ent;
+          showTapTooltip(e.clientX, e.clientY, `${ent.name} · ${era.l}`, "Notes →", key, () => selectEntity(ent.nameId));
+        }
+      } else {
+        selectEntity(ent.nameId);
+      }
+      return;
     }
+    if (isTouch) hideMapTooltip();
   }
 });
 
@@ -1890,23 +2020,35 @@ function initScrubber() {
     return Math.round(t * (eras.length - 1));
   }
 
+  function showScrubberTip(e, idx) {
+    const rect = wrap.getBoundingClientRect();
+    tip.textContent = `${eras[idx].l}: ${eras[idx].s}`;
+    tip.classList.add("show");
+    const half = Math.min(rect.width * 0.45, tip.offsetWidth * 0.5 + 4);
+    const x = Math.max(half, Math.min(rect.width - half, e.clientX - rect.left));
+    tip.style.left = x + "px";
+  }
+
   wrap.addEventListener("pointerdown", e => {
     scrubbing = true;
     wrap.setPointerCapture(e.pointerId);
     stopPlayback();
-    setEra(idxFromEvent(e), { fast: true });
+    const idx = idxFromEvent(e);
+    setEra(idx, { fast: true });
+    showScrubberTip(e, idx);
   });
   wrap.addEventListener("pointermove", e => {
+    if (!scrubbing && e.pointerType !== "mouse") return;
     const idx = idxFromEvent(e);
-    const rect = wrap.getBoundingClientRect();
-    const x = Math.max(24, Math.min(rect.width - 24, e.clientX - rect.left));
-    tip.style.left = x + "px";
-    tip.textContent = `${eras[idx].l}: ${eras[idx].s}`;
-    tip.classList.add("show");
+    showScrubberTip(e, idx);
     if (scrubbing && idx !== state.eraIdx) setEra(idx, { fast: true });
   });
   wrap.addEventListener("pointerup", () => { scrubbing = false; });
+  wrap.addEventListener("pointercancel", () => { scrubbing = false; });
   wrap.addEventListener("pointerleave", () => { if (!scrubbing) tip.classList.remove("show"); });
+  document.addEventListener("pointerdown", e => {
+    if (!wrap.contains(e.target)) tip.classList.remove("show");
+  });
 }
 
 function updateScrubberUI(pos = state.eraIdx) {
@@ -2057,12 +2199,14 @@ document.getElementById("btn-close-search").onclick = closeSearch;
 document.getElementById("search-modal").onclick = e => { if (e.target.id === "search-modal") closeSearch(); };
 document.getElementById("search-input").addEventListener("input", e => renderSearchResults(e.target.value));
 
-document.getElementById("btn-stories-shortcut").onclick = () => openInspector("stories");
-document.getElementById("btn-close-drawer").onclick = () => {
+function closeInspector() {
   document.getElementById("inspector").classList.add("collapsed");
   document.body.classList.add("drawer-closed");
   document.getElementById("btn-reopen-drawer").classList.add("show");
-};
+}
+
+document.getElementById("btn-stories-shortcut").onclick = () => openInspector("stories");
+document.getElementById("btn-close-drawer").onclick = closeInspector;
 document.getElementById("btn-reopen-drawer").onclick = () => openInspector();
 document.querySelectorAll(".tab-btn").forEach(b => {
   b.onclick = () => openInspector(b.dataset.tab);
@@ -2163,6 +2307,7 @@ window.addEventListener("resize", resize);
   });
 
   initScrubber();
+  if (isCompactScreen()) closeInspector();
   const startIdx = Math.max(0, state.data.eras.findIndex(e => e.y === 1815));
   setEra(startIdx, { noDiff: true, instant: true }); // Start at 1815 CE
   document.getElementById("loading-veil").classList.add("hidden");

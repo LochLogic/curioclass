@@ -21,7 +21,7 @@ Prompt: Discuss what inspires Ben's writing, using a prepared detail and a respo
 
 Answer: Hughes's movement and rest help Ben notice the kitchen chair and room for movement. Use located evidence and respond to the actual partner.
 
-Look for: Shape: prepared source-based live exchange. | Hear children 25 to 30 on day 10, 1 to 12 on day 11, 13 to 24 on day 15. | About 45 seconds per child; record a source detail and an actual response to the partner. | Paper preparation and reflection are separate, never oral evidence.
+Look for: Shape: prepared source-based live exchange. | Hear six children on day 10 and the remaining 24 on day 11. | About 45 seconds per child. Record a located detail and the actual response to the partner. | Keep January 13 covered until every actual X10 exchange is complete. Use the same rule at home. | Keep written preparation and reflection separate from oral evidence.
 
 Samples: Hughes's dancing and rest help Ben notice the kitchen chair pulled back for his arms. You noticed the tree. It also helps Ben think about making room to be still. | Hughes describes Ben's actual kitchen.
 

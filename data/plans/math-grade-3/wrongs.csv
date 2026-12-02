@@ -1,0 +1,69 @@
+item_id,shown,compute,value,error,note
+s01-X1,24 mouse tokens.,20+1+1+2,24,B,"Reads equal steps past 20 as 21, 22 and 24."
+s01-X2,"Equal spaces labeled 0, 1, 2, 3, 5.",,,B,The last step represents twice as much as each other space.
+s01-X3,1 track,1,1,A,Counts one object for each picture.
+s01-X3,7 tracks,7,7,E,Uses the number of groups as the size of one group.
+s01-X4,70 cape marks,70/1,70,A,Treats a mark as one prop even though the key is ten.
+s01-X4,Fans: 5 props per mark.,50/10,5,E,Reads the number of fan groups as the size of one group.
+s01-X5,"Bars end at 1, 15 and 19.",1|15|19,1|15|19,A,Counts one part per dot.
+s01-X5,"Equal ticks read 0, 10, 20, 40.",,,B,The scale no longer has a constant step.
+s01-X6,Neither fits because rings need 100 spaces.,100/1,100,A,Uses one space per ring under either scale.
+s01-X6,Five fits if the label after 45 is 100.,,,B,Changes the last equally spaced interval to 55.
+s01-X7,13 labels,(62-36)/2,13,A,Counts intervals as individual labels.
+s01-X7,98 labels,62+36,98,C,Adds the compared amounts.
+s01-X8,25 tabs,34/2+58/2-42/2,25,A,Uses interval counts instead of tabs; join and difference are sound for those readings.
+s01-X8,134 tabs,34+58+42,134,C,Joins the combined quantity and the gray quantity rather than comparing.
+s01-X9,3 packs of 11 labeled 3 seals in each.,,,E,Uses number of packs as pack size.
+s01-X9,"Packs of 10, 11 and 12 called equal.",10+11+12,33,F,Preserves 33 seals while using unequal group sizes.
+s01-X10,Drawing I,,,E,Uses the group count for the size.
+s01-X10,Drawing III,,,F,Accepts different group sizes.
+s01-X11,15 beads,6+9,15,D,Adds the two factors.
+s01-X11,9 loops of 6 beads,,,E,Reverses group count and group size on the given picture.
+s01-X12,15 stars,4+11,15,D,Adds the two factors.
+s01-X12,11 lights with 4 stars each.,,,E,Reverses the story's roles despite getting the same total.
+s01-X13,□ = 7 + 12,7+12,19,D,Adds the two factors.
+s01-X13,12 sleeves with 7 tokens per sleeve.,,,E,Reverses the quantities' roles in the labels.
+s01-X14,3 + 19 = 22,3+19,22,D,Adds the two factors.
+s01-X14,19 booklets; 3 dots in each.,,,E,Reverses the roles on the order tag.
+s01-X15,16 and 18 pieces,11+5|13+5,16|18,D,Adds each pair of factors.
+s01-X15,5 sleeves of 11 and 5 sleeves of 13,,,E,Uses group size as number of sleeves.
+s01-X16,Labels a single-lamp row as 12 lamps across.,,,E,Uses the number of rows as the row size.
+s01-X16,10 one-lamp rows and a two-lamp row called equal.,10+2,12,F,Preserves the total in unequal groups.
+s01-X17,Order I,,,E,Uses the row size as the number of rows.
+s01-X17,Order II,,,F,Accepts unequal row sizes.
+s01-X18,6 + 11 = 17,6+11,17,D,Adds factors.
+s01-X18,6 labeled as holes in the outlined row.,,,E,Uses row count as row size.
+s01-X19,11 + 7 = 18,11+7,18,D,Adds the factors.
+s01-X19,7 aprons with 11 pockets per apron,,,E,Reverses the factor roles.
+s01-X20,Both have 17 dots.,8+9,17,D,Uses the sum of the factors in place of the product.
+s01-X20,The turn makes 9 rows of 9.,9*9,81,E,Uses the new group count as the new group size.
+s01-E1a,20 marks for drawing under a key of five.,20/1,20,A,A mark is counted as a single choice.
+s01-E1b,"Equal ticks read 0, 10, 20, 40.",,,B,Treats equal spaces as different numerical steps.
+s01-E2a,6,(28-16)/2,6,A,Treats each interval as one.
+s01-E2a,44,28+16,44,C,Adds the compared counts instead of finding the gap.
+s01-E2d,11,(28+10-16)/2,11,A,Treats each interval as one.
+s01-E2d,54,28+10+16,54,C,Adds the compared counts instead of finding the gap.
+s01-E3a,11,7+4,11,D,Adds the factors.
+s01-E3b,Seven loose tiles beside four loose tiles.,,,D,"Describes two amounts to add, not equal groups."
+s01-E3b,Four trays hold seven tiles each.,,,E,Reverses number of groups and group size relative to the ordered product.
+s01-E3c,7 in each tray in a story about 7 trays of 4.,,,E,Gives the number of groups as the group size.
+s01-E3d,"Rows of 3, 5, 4, 4, 4, 4, 4.",3+5+5*4,28,F,Uses unequal groups despite preserving the total.
+s01-P22-A1,85 marks,85/1,85,A,Treats one mark as one rivet.
+s01-P22-A2,14 parts,14*1,14,A,Counts each space as one part.
+s01-P22-B,"44, 46, 49",,,B,Uses unequal steps between equal spaces.
+s01-P22-C1,112,64+48,112,C,Adds the amounts being compared.
+s01-P22-C2,112,64+48,112,C,Adds the amounts being compared.
+s01-P22-C3,164,52+48+64,164,C,Adds the amounts being compared.
+s01-P22-C4,164,52+48+64,164,C,Adds the amounts being compared.
+s01-P22-D1,Nine blocks beside eleven blocks.,,,D,Treats the factors as two amounts to join.
+s01-P22-D2,20 bins,9+11,20,D,Adds factors.
+s01-P22-E,11 cabinets; 9 bins per cabinet.,,,E,Reverses group count and size in the labels.
+s01-P22-F,"Seven rows of 11, one of 10, one of 12.",7*11+10+12,99,F,Preserves the total with unequal rows.
+s01-P22-G,Both counts are 21.,6+15,21,D,Adds factors instead of counting the objects.
+s01-P22-G,15 rows of 15 after turning.,,,E,Uses the new number of rows as the row size.
+s01-P19a,Five loose pencils beside six loose pencils.,,,D,Two amounts are joined where equal groups are needed.
+s01-P19b,"Rows with 5, 7, 6, 6 and 6 objects.",5+7+3*6,30,F,Keeps the total but uses unequal rows.
+s01-E2b,13,(36-10)/2,13,A,Treats each interval as one.
+s01-E2b,46,36+10,46,C,Adds the compared counts instead of finding the gap.
+s01-E2c,9,(36+10-28)/2,9,A,Treats each interval as one.
+s01-E2c,74,36+10+28,74,C,Adds the compared counts instead of finding the gap.

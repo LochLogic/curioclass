@@ -17,15 +17,15 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-tw; paragraphs 1 and 2
 
-Prompt: Make and support an inference about different readers reaching one card.
+Prompt: What problem might visitors have if the list left out one pocket number? Explain.
 
-Answer: A subject-seeker and feature-seeker can reach one poem because both list labels lead to the same numbered pocket.
+Answer: Visitors could identify the title through a label but might not know which pocket to check. They could have to search more pockets or ask for help. Accept another reasonable consequence that uses how the list and numbered pockets work. Do not require a quotation or paragraph number.
 
-Look for: supported two-label inference | same ten-minute pair | feedback 36, revise 37, score 38
+Look for: Infer a plausible effect of the missing pocket number and explain it from the text | six minutes within the ten-minute fact/inference pair | feedback 36, revise 37, score 38
 
-Samples: A rain reader and a sound reader can reach one card through its two labels. | Visitors may borrow cards overnight.
+Samples: They could find the title but might have to look through several pockets because its number is missing. | The missing number means visitors may borrow cards overnight.
 
-Wrong: Visitors may borrow cards overnight. (A).
+Wrong: The missing number means visitors may borrow cards overnight. (A).
 
 ## s01-A36a-sentence
 
@@ -115,13 +115,11 @@ Wrong: One polished page proves all eight weeks of writing. (AD).
 
 Text: Self-contained task; two reserved words and original probe sentence; no source-text interpretation
 
-Prompt: Read unworkable and reconsidering alone and in the context.
-I was reconsidering my advice. I saw it was unworkable.
-It gave no way to improve the poem.
+Prompt: Scored from your private reading of the word card. Write nothing here.
 
-Answer: un-work-a-ble; re-con-sid-er-ing. un- means not, re- means again, -able means can be; bases work/consider. Read all sounds and parts before context.
+Answer: Reads both whole words accurately, alone and in the card sentences. Record observed use of syllables, sounds and meaningful parts as diagnostic notes.
 
-Look for: Shape: actual whole-word decoding alone and in context; never infer speech from paper. | Day 29 children 1 to 5; day 31 children 6 to 10; day 32 children 11 to 15; day 33 children 16 to 20; day 34 children 21 to 25; day 37 children 26 to 30. Each later group uses five existing reading minutes, replacing optional conferences. | Earlier written feedback precedes each independently observed correction. The day 29 group corrects day 30 and is finalized day 31. Later groups remain diagnostic until actual feedback and a later correction; finalize eligible late evidence day 38, leave any missing component blank.
+Look for: Shape: actual whole-word decoding alone and in context; never infer speech from paper. | Day 29 children 1 to 5; day 31 children 6 to 10; day 32 children 11 to 15; day 33 children 16 to 20; day 34 children 21 to 25; day 37 children 26 to 30. Each later group uses five existing reading minutes, replacing optional conferences. Give the retained u01-7/probe-card.md only at the private turn. | Earlier written feedback precedes each independently observed correction. The day 29 group corrects day 30 and is finalized day 31. Each later group retries in five minutes of Word work: children 6 to 10 on day 32, 11 to 15 on day 33, 16 to 20 on day 34, 21 to 25 on day 37 and 26 to 30 on day 38. Return the written notes and card. Hear each independent retry privately for one minute. Record the word, the actual reading alone and in context, date and support. Finalize eligible late evidence after this window. Leave any missing component blank.
 
 Samples: Observer: reads both whole words accurately, alone and in the sentences, using every printed part. | Says working for unworkable without reading every part.
 

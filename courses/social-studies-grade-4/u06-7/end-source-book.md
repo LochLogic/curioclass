@@ -15,63 +15,63 @@ Locators are generalized; dotted halos are not legal boundaries. Arrows connect 
 
 ## atlas-F
 
-![Separate source layer](atlas-F-cities.svg)
+![Separate source layer](atlas-F-layer1.svg)
 
-![Separate source layer](atlas-F-water.svg)
+![Separate source layer](atlas-F-layer3.svg)
 
-![Separate source layer](atlas-F-land.svg)
+![Separate source layer](atlas-F-layer2.svg)
 
 ![Response outline](atlas-F-response.svg)
 
 ## atlas-G
 
-![Separate source layer](atlas-G-cities.svg)
+![Separate source layer](atlas-G-layer1.svg)
 
-![Separate source layer](atlas-G-water.svg)
+![Separate source layer](atlas-G-layer3.svg)
 
-![Separate source layer](atlas-G-land.svg)
+![Separate source layer](atlas-G-layer2.svg)
 
 ![Response outline](atlas-G-response.svg)
 
 ## atlas-H
 
-![Separate source layer](atlas-H-cities.svg)
+![Separate source layer](atlas-H-layer1.svg)
 
-![Separate source layer](atlas-H-water.svg)
+![Separate source layer](atlas-H-layer5.svg)
 
-![Separate source layer](atlas-H-soil.svg)
+![Separate source layer](atlas-H-layer4.svg)
 
-![Separate source layer](atlas-H-farming.svg)
+![Separate source layer](atlas-H-layer2.svg)
 
-![Separate source layer](atlas-H-processing.svg)
+![Separate source layer](atlas-H-layer3.svg)
 
 ![Response outline](atlas-H-response.svg)
 
 ## atlas-I
 
-![Separate source layer](atlas-I-physical.svg)
+![Separate source layer](atlas-I-layer4.svg)
 
-![Separate source layer](atlas-I-dated lands.svg)
+![Separate source layer](atlas-I-layer1.svg)
 
-![Separate source layer](atlas-I-forced movement.svg)
+![Separate source layer](atlas-I-layer3.svg)
 
-![Separate source layer](atlas-I-exploration.svg)
+![Separate source layer](atlas-I-layer2.svg)
 
-![Separate source layer](atlas-I-settlements.svg)
+![Separate source layer](atlas-I-layer5.svg)
 
 ![Response outline](atlas-I-response.svg)
 
 ## atlas-J
 
-![Separate source layer](atlas-J-cities.svg)
+![Separate source layer](atlas-J-layer1.svg)
 
-![Separate source layer](atlas-J-land.svg)
+![Separate source layer](atlas-J-layer2.svg)
 
-![Separate source layer](atlas-J-landmark.svg)
+![Separate source layer](atlas-J-layer3.svg)
 
-![Separate source layer](atlas-J-park.svg)
+![Separate source layer](atlas-J-layer4.svg)
 
-![Separate source layer](atlas-J-site.svg)
+![Separate source layer](atlas-J-layer5.svg)
 
 ![Response outline](atlas-J-response.svg)
 

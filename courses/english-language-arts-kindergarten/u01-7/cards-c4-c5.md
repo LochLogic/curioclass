@@ -11,11 +11,11 @@ For the teacher, one child at a time. Say aloud each time: "This card is made up
 
 ## C4: m and r
 
-- A card of printed letters: M m R r in a row. The child names each.
-- Two clean lines of handwriting paper. The child prints M, m, R and r.
-- The teacher says two sounds, /m/ and /r/. The child writes the letters.
+- After dictation, show a card of printed letters: M m R r in a row. The child names each.
+- Two clean lines of handwriting paper. After dictation, put the models away. Say the letter names and ask for both cases on separate lines.
+- Dictate /m/ and /r/ on blank lines before showing any letter models. Collect the response before printing practice.
 - The child says the sounds of the printed m and r.
-- One word card with "in" printed large, then one strip with the sentence "The cart is in the box." The adult reads the sentence aloud, and the child shows and reads in.
+- One word card with "in" printed large, then one strip with the sentence "The cart is in the box." The child reads the word card alone. On the strip, read “The cart is”, pause for the child to read “in”, then finish “the box.”
 
 **Key.** Both names and both sounds; four recognizable forms; the letters m and r for the heard sounds; in read alone and in the sentence. Not yet: a missing name, a printed form unrecognizable, a wrong letter written (O); a letter given another letter's name (AA).
 

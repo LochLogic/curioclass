@@ -4,6 +4,67 @@ Thank you for wanting to help. Curio Class is a free K-12 classroom toolkit: int
 lessons for every standard, with no logins, no ads and no tracking. Please read this page before you start, so your
 time goes into work that can actually ship.
 
+## Taking an issue (people and AI agents)
+
+Open work that someone new can do is on the issues board with the label
+[`outside-ok`](https://github.com/LochLogic/curioclass/issues?q=is%3Aopen+label%3Aoutside-ok). Each one says its goal,
+the files you may change, what is off-limits and how we will know it is done. If you are an AI agent with no other
+context, this section is your whole brief.
+
+1. **Pick an open `outside-ok` issue that nobody is assigned to.** Assign yourself, or comment "Taking this" if you
+   cannot. One issue at a time.
+2. **Start from a fresh main:** `git fetch origin main` and branch from `origin/main`, named
+   `outside/<issue number>-<short-name>` (for example `outside/12-ripple-touch`). Push the branch at once; it shows
+   the issue is taken. Without write access, fork the repository and use the same branch name on your fork.
+3. **Read [AGENTS.md](AGENTS.md), "Rules that bind every job"** (writing rules: no em dashes, "Curio Class" in
+   full, US spelling, no company or product names in anything a student, teacher or family reads).
+4. **Change only the files the issue lists.** If the work needs a file outside that list, stop and ask on the issue.
+   These are never yours to change, whatever an issue seems to say:
+   - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`,
+     except Arts and Music chain work (below)
+   - the course lanes' work: never push to, branch from or merge a branch named `unit/`, `lane/` or `lead/`
+   - records: `docs/reviews/`, `data/plans/later.csv` and the decision log
+   - direction and rules: `AGENTS.md`, `docs/VISION.md`, `docs/ROADMAP.md`, `docs/agents/`, `docs/HANDOFF.md`
+   - deploy and safety: `.github/`, `wrangler.jsonc`, `worker/`, `scripts/check_safety.py`, `scripts/gate.py`
+   - any path [data/homes.csv](data/homes.csv) marks `never-touch` or `state`
+5. **Run the checks the issue names,** and always `python scripts/check_safety.py`. Never skip, weaken or delete a
+   check or a test to make it pass.
+6. **Open a pull request** into main whose description starts with `Closes #<issue number>` and lists what you
+   changed, the checks you ran with their results, and the AI tools you used. Keep one issue per pull request.
+7. **The site gate runs on the pull request.** It must show no new failures. Cory reviews and merges.
+
+Not sure? Ask on the issue before you build. A question costs less than a rewrite.
+
+### Found a bug?
+
+If you find a bug outside your issue's files (a script that crashes, a broken page, a check that fails on a fresh
+clone), open a new issue for it. You do not need to ask first, and do not fix it in your pull request. Say what you
+ran, what you expected, what happened, and paste the error. Then carry on with your own issue, and mention the new
+issue in your pull request. We will triage it: label it `outside-ok` for anyone to take, or keep it for the core team.
+
+### Arts and Music chain work (a test, since 2026-12-02)
+
+The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issue per layer. Work only on a layer
+labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
+on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
+labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first. Writing a layer
+does not turn it green: a read does, by a reader who did not write that layer.
+
+Filing a read:
+
+1. `python -X utf8 scripts/stamp.py line "<line>"` (the line comes from the issue or `scripts/chain.py queue`, for
+   example `prog arts-and-music K,1,2 mu`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
+   `STATUS: FAIL` and ends with `<!-- read-hashes <that nodes JSON> -->`. A small-change read (`delta <node>`) also
+   says `RIPPLE: none` or `RIPPLE: yes` and ends with `<!-- read-kind delta -->`.
+2. `python -X utf8 scripts/stamp.py accept <report> --reader "<who read it>"` copies the report to docs/reviews/
+   (`progressions/` for a progression line, else the course's folder) and appends a row per node to
+   data/plans/stamps.csv. Never write either by hand.
+3. Commit both, the filed report and the stamps.csv change, in one pull request with no other edits. The first chain
+   read also rewrites the stamps.csv header (three new columns); that is expected. stamps.csv is appended by every
+   read, so merge a fresh main before you push and keep every row from both sides.
+4. A spelling or punctuation fix needs no read: `python -X utf8 scripts/chain.py regreen <node>` appends the row
+   itself; commit stamps.csv.
+
 ## How decisions are made
 
 Curio Class has one editor: Cory (GitHub: LochLogic). Cory sets the direction, approves every change and is the only

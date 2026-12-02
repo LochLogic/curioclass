@@ -2,11 +2,13 @@
 #
 # gate    every push to main and every pull request. Runs `gate.py --all` on this commit and on the commit that is
 #         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
-#         failing lines: the known debt (31 of 387 gates on 2026-12-01) does not block, anything worse does.
+#         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
+#         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
 #         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
 #         uploads Front Office documents to R2 and deploys the Worker, then moves the `live` tag to this commit.
+#         Also builds the work board at /ops (scripts/ops_board.py): the Desk Dashboard from main, noindex.
 #
 # A broken commit can land on main, but it never reaches the live site: the next clean commit deploys instead.
 # On main, a gate that is running finishes; pushes that arrive meanwhile collapse to the newest, which runs next.
@@ -25,6 +27,9 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: read
+      pull-requests: read   # only to read the chain-override label
     concurrency:
       group: gate-${{ github.ref }}
       # a pull request: a new push replaces the old run. main: the running gate finishes and only the newest waiting
@@ -41,6 +46,24 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
+      - name: Course chain lock
+        # Arts and Music (the chain test, scripts/chain.py): a change may reach a layer only while every layer above
+        # it is green on the base. A pull request is checked against its base, a push to main against the commit
+        # before it (two pull requests that each passed can still race; the push check catches that one). The label
+        # chain-override (the owner's call, for a safety fix) turns a refusal into a report.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$PR_BASE" ]; then base="$PR_BASE"; else base="$BEFORE"; fi
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
+            echo "chain lock: no base commit; skipped"; exit 0; fi
+          flag=""
+          if [ -n "$PR" ] && gh api "repos/${{ github.repository }}/issues/$PR/labels" --jq '.[].name' | grep -qx chain-override; then
+            flag="--report-only"; fi
+          python -X utf8 scripts/chain.py lock --base "$base" $flag
       - name: Pick the commit to compare against
         id: base
         env:
@@ -74,7 +97,8 @@ jobs:
       group: deploy
       cancel-in-progress: false
     permissions:
-      contents: write   # only to move the `live` tag
+      contents: write        # only to move the `live` tag
+      pull-requests: read    # the work board lists open fix PRs
     environment: production
     steps:
       - name: Check the Cloudflare secrets
@@ -86,6 +110,8 @@ jobs:
           if [ -n "$TOKEN" ] && [ -n "$ACCOUNT" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
           else echo "::warning::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set: build checked, nothing deployed"; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # the work board's pace strip counts reads, triages and fixes by day from git history
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -111,6 +137,16 @@ jobs:
           if grep -q Traceback lesson-build.log; then tail -40 lesson-build.log; exit 1; fi
       - run: python -X utf8 scripts/build_site.py --library --closet --courses
       - run: python -X utf8 scripts/check_site.py
+      - name: Build the work board at /ops (the Desk Dashboard from main; noindex, linked from nowhere)
+        # scripts/ops_board.py. Never blocks a deploy: if it fails, the site goes out without a fresh board.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURIO_OPEN_PRS: ${{ runner.temp }}/open-prs.json
+        run: |
+          gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100" \
+            --jq '[.[] | {number, url: .html_url, head: .head.ref, body}]' > "$CURIO_OPEN_PRS" || echo '[]' > "$CURIO_OPEN_PRS"
+          python -X utf8 scripts/ops_board.py dist
       - if: steps.secrets.outputs.ok == 'true'
         name: Upload new Front Office documents and pictures to R2
         env:

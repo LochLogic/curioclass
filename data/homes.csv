@@ -3,8 +3,8 @@ pattern,kind,owner,check,note
 docs/Return/**,never-touch,Cory,,Cory's private folder
 Gemini/**,never-touch,Cory,,a credential for tool work; never open
 Gemini.*,never-touch,Cory,,a credential for tool work; never open
-data/closet/words/**,never-touch,Word Wall build,,frozen Word Wall data; read-only import in 4.I
-closet/words/**,never-touch,Word Wall build,,frozen Word Wall pages
+data/closet/words/**,source,Word Wall build,check_words.py,Word Wall data; deferred (not a focus; editable when a plan needs it)
+closet/words/**,source,Word Wall build,,Word Wall pages; deferred
 data/media-manifest.txt,state,scripts/sync_media.py,,R2 media manifest; changed only by its script
 data/docs-manifest.txt,state,scripts/sync_media.py,,R2 docs manifest; changed only by its script
 **ela-6**,blind,none,,retired pilot; never opened by any writer
@@ -30,7 +30,7 @@ docs/BUILD-BOARD.md,generated-committed,scripts/board.py,,for reading on GitHub;
 docs/COURSES-STATUS.md,generated-committed,scripts/course_status.py,,for reading on GitHub; regenerated like the board
 data/plans/frames.csv,generated-committed,scripts/frame.py sync,frame.py check,join of frame.md and the course list
 data/plans/calendar.csv,generated-committed,scripts/frame.py sync,frame.py check,join of frame.md and the course list
-data/modules.csv,frozen,tool catalog,check_tools.py,generated from data/modules/; frozen with the catalog
+data/modules.csv,source,tool catalog,check_tools.py,hand-kept while build_db.py is broken (L95: do not rerun it until repaired); deferred with the catalog
 data/index-baseline.csv,generated-committed,scripts/index.py --baseline,index.py --reports,known index misses
 data/plans/goal-tests.csv,generated-committed,scripts/goal_tests.py --write,,the 16 end-goal tests as counts by date; gate.py --all --save writes it; SCALE.md and the Desk read it
 docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE-RUN.md
@@ -40,7 +40,7 @@ data/plans/flow-status.csv,source,lead,index.py --status,only what no file can s
 data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,known failing lines per course at each grade close (4.L)
 data/plans/pass-marks.csv,source,scripts/pass_marks.py add,rows.py check,reader pass marks per course at each grade close (review change 3)
 data/plans/reads.csv,source,scripts/keyread.py,keyread.py status,what each answer-key and plan read found; the latest row counts; a report file is not a pass
-data/plans/stamps.csv,source,scripts/stamp.py add,stamp.py status,"read stamps: the files a passing read of a unit plan, frame, scope, progression grade or day covered, with their hashes (L182)"
+data/plans/stamps.csv,source,scripts/stamp.py add,stamp.py status,"read stamps: the files a passing read of a unit plan, frame, scope, progression grade or day covered, with their hashes (L182); chain courses add section and progression-slice nodes, read kind, anchor and parent anchors (scripts/chain.py)"
 data/plans/*.csv,source,lead,rows.py check,cross-course plan tables
 data/plans/README.md,source,lead,,plan table formats
 data/plans/*/day-marks.csv,generated-committed,scripts/day_version.py,index.py --status,what each day was built from at its last read (upstream hash; review change 6)
@@ -66,15 +66,15 @@ data/progressions/**,source,lead,progression checks,skills; handoffs; planned wo
 data/subjects.csv,source,lead,,
 data/grades.csv,source,lead,,
 data/grade_subjects.csv,source,lead,,
-data/courses.csv,frozen,tool catalog,,catalog course list; the curriculum reads data/plans/course-list.csv
-data/sequence.csv,frozen,tool catalog,,
-data/coverage.csv,frozen,tool catalog,,
-data/tools-concepts.csv,frozen,tool catalog,,
+data/courses.csv,source,tool catalog,,catalog course list; the curriculum reads data/plans/course-list.csv; deferred with the catalog
+data/sequence.csv,source,tool catalog,,deferred with the catalog
+data/coverage.csv,source,tool catalog,,deferred with the catalog
+data/tools-concepts.csv,source,tool catalog,,deferred with the catalog
 data/tool-stages.csv,source,scripts/tool_stages.py set,tool_stages.py check,"one home of each tool's pipeline stage (consolidation step 5 item 1); written only through tool_stages.py; board.py and desk_stats.py read it"
-data/concepts/**,frozen,tool catalog,check_concepts.py,
-data/modules/**,frozen,tool catalog,,
-docs/agents/catalog/shape/**,frozen,tool catalog,,
-data/closet/**,frozen,tool catalog,,worksheets and topic pages sit inside it
+data/concepts/**,source,tool catalog,check_concepts.py,deferred with the catalog
+data/modules/**,source,tool catalog,,deferred with the catalog
+docs/agents/catalog/shape/**,source,tool catalog,,deferred with the catalog
+data/closet/**,source,tool catalog,,worksheets and topic pages sit inside it; deferred with the catalog
 data/*.csv,source,lead,,shared site and tool tables
 data/*.json,source,lead,,shared site and tool data
 data/library/**,source,lead,,library catalog
@@ -115,7 +115,7 @@ docs/pipeline/**,source,lead,,the pipeline guide; kit and briefs
 docs/agents/**,source,lead,,agent guides and tool specs
 docs/**,source,lead,,project docs
 scripts/**,source,lead,gate.py --all,
-tools/**,source,tool builds,check_tools.py,tool sources (tool catalog frozen until the curriculum is done)
+tools/**,source,tool builds,check_tools.py,tool sources (tool catalog deferred until the curriculum is done; Recess games are open: Lemay 2026-12-02)
 kit/**,source,tool builds,,shared tool kit
 site/**,source,lead,check_site.py,site templates and assets
 library/**,source,lead,,library texts
@@ -126,3 +126,5 @@ worker/**,source,lead,,the site Worker
 brand/**,source,lead,,
 .github/**,source,lead,,
 *,source,lead,,repository root files
+data/art/*/manifest.csv,source,scripts/art_manifest.py and the art run,,picture list for story pieces; the art run sets status
+art/**,source,art run (Codex or local),,story-piece images named in data/art/<course>/manifest.csv

@@ -19,4 +19,4 @@ Shape: Supported inference, separate from X18 classification.
 
 Although the second stanza uses quick commands, the first describes movement gently. Other complete, accurate meaning-preserving repairs work.
 
-Shape: Independent fragment repair, collected in Sentence control.
+Shape: Independent fragment repair, collected in the Exit box.

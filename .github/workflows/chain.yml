@@ -1,0 +1,43 @@
+# Course chain issues (Arts and Music test, scripts/chain.py): one issue per course and one sub-issue per layer
+# (progression, frame, scope and sequence, unit plans, sections, days), each labeled chain: green, open or blocked.
+# Rewritten from the stamps after every push to main that can move them; never edit these issues by hand.
+name: chain
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/plans/stamps.csv
+      - data/plans/course-list.csv
+      - data/plans/*/days.csv
+      - data/progressions/arts.csv
+      - docs/courses/**
+      - courses/**
+      - scripts/chain.py
+      - scripts/stamp.py
+      - .github/workflows/chain.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: chain-issues
+  cancel-in-progress: false
+jobs:
+  issues:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Mirror the chain on issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -X utf8 scripts/chain.py issues --apply
