@@ -14,8 +14,8 @@ How it plays:
 
 - Play the computer: seven puppets, from Mouse to Lion. All are available from the start. Takebacks are allowed and cost a star.
 - Play a friend on one device. Flip the board manually or switch on "Turn the board each move".
-- Puzzles: nine short acts of five, mate in one, mate in two and win a piece, from the Lichess puzzle database (CC0).
-- Today's puzzle draws from the same 45 checked puzzles. Daily progress belongs to the puzzle, even if the device date changes.
+- Puzzles: eighteen short acts of five (nine classic acts: mate in one, mate in two and win a piece; nine themed acts: forks, pins and skewers, and endgames), from the Lichess puzzle database (CC0).
+- Today's puzzle draws from all 225 checked puzzles. Daily progress belongs to the puzzle, even if the device date changes.
 - Hints show legal destinations and can be switched off. A Clue points to the piece and counts as a try.
 - Puzzle scoring counts the first run. Restart, reload and Undo preserve the tally. Finished acts return as Encores for fun.
 
