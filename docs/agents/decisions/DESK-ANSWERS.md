@@ -2510,6 +2510,18 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   rows now name the hanging tray and plastic mirrors that the day files already used. Only those two day marks were
   restamped (day_version.stamp), the other changed-upstream flags stand. PR #127.
 
+
+## 2026-12-02: Frozen becomes deferred (Lemay, in threads)
+
+- Cory: "my intent was to hold off work but not to lock a segment in place... i dont see any reason to keep anything
+  in that state vs just not focusing on it at the moment." Every policy freeze is now "deferred": not a focus, editable
+  when needed. The tool catalog, the Word Wall (its never-touch rule lifted) and the data/closet/ worksheets and topic
+  pages are deferred. The homes.csv kind "frozen" is retired; those rows are source. Past entries above keep their
+  wording as history.
+- Locks kept for a technical reason are listed in AGENTS.md, "Deferred is not locked". Edited in place: AGENTS.md,
+  data/homes.csv, scripts/homes.py, scripts/tool_bins.py (TOOL-BINS.md regenerated), HANDOFF.md, ROADMAP.md,
+  GREEN-PLAN.md, RUNBOOK.md, PRODUCTION-PATH.md, CONSOLIDATION-PLAN.md, FOUNDATION.md, BASELINE.md rule 26 (c),
+  later.csv L95.
 ## 2026-12-02: Personal finance fold finished in the catalogue (Lemay, in chat, on the plan's D1 to D4)
 
 - D1: personal finance stays inside Economics (units 8 and 9) for now; a standalone half-year course is parked

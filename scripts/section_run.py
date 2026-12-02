@@ -1325,7 +1325,7 @@ class SectionLane(cl.Lane):
 
 def push(log, branch):
     """Push to the section run's own branch, never to main (later.csv L179); main's latest is merged in first and the
-    lead merges the branch by pull request once its gate check is green."""
+    branch's pull request auto-merges once the gate passes (codex_lane.auto_pr)."""
     try:
         r = subprocess.run(['git', 'pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main'], cwd=ROOT,
                            capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=300)
@@ -1336,6 +1336,8 @@ def push(log, branch):
                            text=True, encoding='utf-8', errors='replace', timeout=300)
         if r.returncode:
             log('push held (the commit stays local; the next push carries it): %s' % (r.stdout + r.stderr).strip()[:200])
+        else:
+            cl.auto_pr(log, branch)
     except subprocess.TimeoutExpired:
         log('push timed out after 5 minutes (the commit stays local; the next push carries it)')
 

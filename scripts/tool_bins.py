@@ -5,7 +5,7 @@ r"""Sorts every existing tool and spec into three bins by demand, and writes doc
 The rule is BASELINE rule 26 and docs/FOUNDATION.md section 6 item 5 (Cory, 2026-11-11):
   (a) named by a unit or section plan, as key or light: gets course work;
   (b) live and passing the teaching test but not named: stays on the shelf, claims no course coverage;
-  (c) everything else: frozen, no further spend.
+  (c) everything else: deferred, no spend until a plan asks for it.
 The list is made here, never by inspection. A tool moves to (a) only when a unit or section plan asks for it.
 
 What is read (nothing is written except docs/TOOL-BINS.md):
@@ -202,7 +202,7 @@ W('| Bin | What it means | Count |')
 W('|---|---|---|')
 W('| (a) Named by a unit or section plan | Gets course work | %d in the catalog, plus %d asked for and not built |' % (len(a_exist), len(a_missing)))
 W('| (b) Live and passing, not named | Stays on the shelf as a free-standing tool. Claims no course coverage | %d |' % len(B))
-W('| (c) Everything else | Frozen. No further spend | %d |' % len(C))
+W('| (c) Everything else | Deferred. No spend until a plan asks | %d |' % len(C))
 W('| All catalog tools | | %d |' % len(concepts))
 W('')
 W('## How the script decides\n')
@@ -260,7 +260,7 @@ for t in sorted(B, key=lambda t: (subj(t), gkey(grade(t)), t)):
 W('')
 
 W('## Bin (c): everything else (%d)\n' % len(C))
-W('Frozen. No further spend until a unit or section plan asks for one of them.\n')
+W('Deferred. No spend until a unit or section plan asks for one of them.\n')
 why_n = collections.Counter(re.sub(r' \(.*', '', why) if why.startswith('not live') else why for _, _, why in C)
 st_n = collections.Counter(st for _, st, _ in C)
 W('| Why it is here | Count |')
@@ -295,7 +295,7 @@ for s in sorted(sg, key=lambda s: -sum(sg[s].values())):
 W('')
 lf = sorted((t for t, st, why in C if st == 'live'), key=lambda t: (subj(t), gkey(grade(t)), t))
 W('### The live tools in bin (c) (%d)\n' % len(lf))
-W('These stay live on the site. Frozen means no further work is spent on them.\n')
+W('These stay live on the site. Deferred means no work is spent on them until a plan asks; they are not locked.\n')
 W('| Tool | Folder | Subject | Grade | The read says |')
 W('|---|---|---|---|---|')
 for t in lf:
