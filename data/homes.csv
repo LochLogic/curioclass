@@ -30,7 +30,7 @@ docs/BUILD-BOARD.md,generated-committed,scripts/board.py,,for reading on GitHub;
 docs/COURSES-STATUS.md,generated-committed,scripts/course_status.py,,for reading on GitHub; regenerated like the board
 data/plans/frames.csv,generated-committed,scripts/frame.py sync,frame.py check,join of frame.md and the course list
 data/plans/calendar.csv,generated-committed,scripts/frame.py sync,frame.py check,join of frame.md and the course list
-data/modules.csv,source,tool catalog,check_tools.py,hand-kept while build_db.py is broken (L95: do not rerun it until repaired); deferred with the catalog
+data/modules.csv,generated-committed,scripts/build_db.py,build_db.py --check,built from data/modules/*.txt and data/courses.csv; never hand-edited (the gate fails on drift)
 data/index-baseline.csv,generated-committed,scripts/index.py --baseline,index.py --reports,known index misses
 data/plans/goal-tests.csv,generated-committed,scripts/goal_tests.py --write,,the 16 end-goal tests as counts by date; gate.py --all --save writes it; SCALE.md and the Desk read it
 docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE-RUN.md
