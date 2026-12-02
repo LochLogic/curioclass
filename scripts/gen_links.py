@@ -73,7 +73,7 @@ def links(m, has_words):
         out.append(link('code-logic', 'Coding and logic practice for this grade, each answer worked.', grade=g))
         if strand == 'Data and Analysis' and n >= 1:
             out.append(link('statistics', 'Survey plans, tallies and data summaries.', grade=g))
-    if (subj == 'cte' and strand in ('Personal Finance', 'Economics', 'Career Exploration')) or (subj == 'social-studies' and strand == 'Economics' and n is not None and n >= 6):
+    if (subj == 'cte' and strand in ('Personal Finance', 'Economics', 'Career Exploration')) or (subj == 'social-studies' and (strand == 'Personal Finance' or strand == 'Economics' and n is not None and n >= 6)):
         out.append(link('finance', 'Paychecks, budgets, interest, credit and economics, worked on the key.', grade=str(clamp(n or 9, 5, 12)), area='econ' if strand == 'Economics' else ''))
     if subj == 'arts' and n is not None:
         art = {'Dance': 'dance', 'Music': 'music', 'Theater': 'theater', 'Visual Arts': 'visual', 'Media Arts': 'media'}.get(strand, 'general')
