@@ -3077,6 +3077,28 @@ def check_piece(p, items):
     return f
 
 
+def art_in(body, course, path, out):
+    """A story piece's pictures (owner's call, 2026-12-01: made locally or with Codex): each manifest row
+    (data/art/<course>/manifest.csv, scripts/art_manifest.py) whose image exists in art/<course>/ goes in
+    front of its description, which stays under it as the fallback and the alt text's source. Copied
+    beside the page so the print and the site both carry it. No image, no change."""
+    import csv as _csv, shutil
+    man = ROOT / 'data' / 'art' / course / 'manifest.csv'
+    if not man.exists():
+        return body
+    rel = Path(path).resolve().relative_to(ROOT).as_posix()
+    for r in _csv.DictReader(open(man, encoding='utf-8')):
+        img = ROOT / r['file']
+        if r['piece'] != rel or not img.exists() or r['description'] not in body:
+            continue
+        (out / 'art').mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(img, out / 'art' / img.name)
+        tag = '<img class="art" src="art/%s" alt="%s" style="display:block;max-width:100%%;max-height:3in">' % (
+            img.name, html.escape((r['label'] + ': ' if r['label'] else '') + r['description'][:200], quote=True))
+        body = body.replace(r['description'], tag + r['description'], 1)
+    return body
+
+
 def build_piece(p, items, wrongs, errors):
     h, course = p['head'], p['head']['course']
     WORD_AT[:] = [course, None]
@@ -3089,6 +3111,8 @@ def build_piece(p, items, wrongs, errors):
     mdh = lambda t: markdown.markdown(typed_lines(t), extensions=['tables'])
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
+    if kind == 'story':
+        body = art_in(body, course, p['path'], out)
     if kind in ('opener', 'family', 'story'):   # prose for the teacher or family: a blank is never bold (sheets keep theirs)
         put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
