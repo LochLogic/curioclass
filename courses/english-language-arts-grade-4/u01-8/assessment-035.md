@@ -26,7 +26,7 @@ Response: ________________________________________
 
 __________________________________________________
 
-Describe the encounter using several details about the speaker, place, and action.
+Explain how two details help you picture where the speaker is.
 
 Response: ________________________________________
 

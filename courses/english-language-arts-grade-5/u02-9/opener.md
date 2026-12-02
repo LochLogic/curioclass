@@ -14,7 +14,7 @@ Review the writing process through dated copies and a specific response to writt
 
 ## Before class
 
-Set aside the sealed B leaves and the two complete D adventures. Prepare matching paper and accessible digital B pages. Have one functional keyboard per pupil ready for day 78’s forty-minute sitting. Use the protected class exchange and device log on day 79. Set out the closing folio inventory and Unit 2 record continuation for day 80. Give the scoring criteria and response directions at the assigned time. Use a previously released case for any demonstration.
+Set aside the sealed B leaves and the two complete D adventures. Prepare matching paper and accessible digital B pages. Have one functional keyboard per child in the booked whole-class or six-child sitting. Put each pair’s subsequent exchange on the timetable. Use the protected class exchange and device log on day 79. Set out the closing folio inventory and Unit 2 record continuation for day 80. Give the scoring criteria and response directions at the assigned time. Use a previously released case for any demonstration.
 
 ## Making and keeping evidence
 

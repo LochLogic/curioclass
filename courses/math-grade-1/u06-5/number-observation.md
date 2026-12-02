@@ -16,6 +16,6 @@ Use the same cues once per child. On day 126 hear children 1 to 15. On day 127 h
 | What number is this? | | |
 | What number is on this card? | | |
 | What number does this card name? | | |
-| What is ten more than 96? | | |
+| What is ten more than 96? After the answer, ask how the child knows. Record the reason here. | | |
 
 Keep the three written inventory slips from day 126. If the child later corrects an oral slip on paper, keep that separate from the original observation.

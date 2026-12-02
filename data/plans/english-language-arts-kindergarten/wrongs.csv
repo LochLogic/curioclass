@@ -179,10 +179,10 @@ s02-H1e,"five claps, one for each sound",,,L,sounds are counted as syllables
 s02-H1f,"m, u, d",,,M,every phoneme split instead of onset and rime
 s02-H1g,says the word the picture suggests,,,AU,the printed letters are not mapped
 s02-H1h,an unrecognizable letter form,,,AM,the form is not stable
-s02-T1av2,the bakery has cake,,,A,an answer the page does not give
-s02-T1bv2,smoke,,,A,an answer the page does not give
-s02-T1cv2,"I like rain, no topic named",,,B,the topic is omitted
-s02-T1cv2,"clouds, with no detail told",,,C,"information is missing, recorded in a separate cell"
+s02-T1av2,under the bed,,,A,an answer the page does not give
+s02-T1bv2,in a shoe,,,A,an answer the page does not give
+s02-T1cv2,"I like it, no topic named",,,B,the topic is omitted
+s02-T1cv2,"a mitten or envelope, with no detail told",,,C,"information is missing, recorded in a separate cell"
 s02-T1dv2,interrupts the speaker,,,AR,turn-taking needs support
 s02-T1ev2,stops after the first turn,,,AS,the talk does not continue
 s02-T1fv2,an answer the page does not say,,,A,"unsupported, recorded in its own cell"

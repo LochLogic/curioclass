@@ -7,16 +7,16 @@ credit: ours
 ---
 # The Open Door
 
-Mira balanced a box of donated books against her knee outside the town library. Her family had arrived only a week earlier. She wanted to prove that she could finish a job without anyone taking over. When Tomas opened the door and reached for the box, she turned away.
+[Outside the town library. Mira balances a box of donated books against her knee. A lamp shines through the open front door. Tomas reaches toward the box. Mira turns her shoulder between his hand and the books.]
 
-"I can manage," she said.
+MIRA: I can manage.
 
-The door swung shut. With it closed, the lamp light at Mira's feet disappeared. Mira carried the box around to the side entrance, but that door was locked. Through its window she could see Tomas stacking empty shelves. He was not watching to see whether she failed. He was making space for the books.
+[The front door swings closed. The lamp light at Mira’s feet disappears. At the side entrance she tries the handle twice. Locked. Through its window she sees Tomas slide a row of books aside and clear a shelf. Mira returns to the front. Tomas holds the door open and waits.]
 
-She returned to the front. This time Tomas held the door open, but kept his hands at his sides.
+TOMAS: Would you like me to lend a hand, or just keep the door unlatched?
 
-"Would you like me to lend a hand, or just keep the door unlatched?"
+MIRA: [She lowers the box.] Could you take this end?
 
-Mira lowered the box. Her wrist ached, and the top book had slipped sideways. "Could you take this end?"
+TOMAS: [They carry it inside together.] Where do you want to begin?
 
-Together they carried it inside. Tomas did not choose her shelf for her. He asked where she wanted to begin. The open door had become a bridge: she could accept help and still decide where to go.
+MIRA: That low shelf. [She guides her end toward it. Tomas follows her lead. She looks back at the doorway.] I thought that door was in my way. Now it’s a bridge.

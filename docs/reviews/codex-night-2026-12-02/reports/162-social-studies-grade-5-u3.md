@@ -1,0 +1,96 @@
+﻿STATUS: EXPOSED
+Run: social-studies-grade-5-u03-20261201-1
+Course: social-studies-grade-5  Unit: 3
+
+All 23 blind answers and methods were locked before reveal. Twelve items pass and eleven fail.
+
+**Exposure.** The permitted view of `courses/social-studies-grade-5/u03-5/fresh-slips.md:12` showed “Cut apart. Give only today slip.” This is a direction to the adult preparing the papers. The view was requested for s03-X39b, s03-X40 and s03-X41. The line belongs to the preparation of the separate s03-F39, s03-F40 and s03-F41 practice slips. It supplied no answer or scoring criterion for any of the 23 items. The answer cues on student materials are identified as item failures below.
+
+## Opened before reveal
+
+In order, with `RUN` standing for the run above and `U` for `courses/social-studies-grade-5/u03-5`. Each view below used `python -X utf8 scripts/keyread.py view RUN U/<file> --for <ids>`.
+
+1. Ran the requested `pack` command. Opened `_scratch/keyread/RUN/packet.md`. It embedded the student material from `U/d039.md`, `U/d042.md`, `U/d043.md`, `U/end-assessment.md` and `U/readiness.md`, in that order.
+2. Viewed `exit-masters.md --for s03-X39b,s03-X40,s03-X41`. The command succeeded and returned blank text.
+3. Viewed `locator-exit.svg --for s03-X39a`.
+4. Viewed `d040.md --for s03-X40`.
+5. Viewed `d041.md --for s03-X41`.
+6. Viewed `locator-end.svg --for s03-Q7a`.
+7. Opened the returned run image `pictures/5c34944362cfb4f6.png` (exit locator).
+8. Opened the returned run image `pictures/d14fd3cbf259ac62.png` (end locator).
+9. Viewed `fresh-slips.md --for s03-X39b,s03-X40,s03-X41`.
+10. Viewed `d039.md --for s03-X39a,s03-X39b`.
+11. Opened the run's `answers.csv`, filled its 23 rows, and read it back before reveal.
+
+| item | my answer | key | PASS or FAIL | why |
+|---|---|---|---|---|
+| s03-X39a | Old South Meeting House at Milk and Washington. Shooting on King Street beyond Town House. | Same two placements on the modern outline. | FAIL | Both answers are printed in the same words as the outline headings. See 1. |
+| s03-X39b | Adams used a public funeral to unite colonists against British oppression. Wheatley asked readers to extend freedom to enslaved people. | Attribute one action and its possible effect to each profile. | FAIL | The Adams profile supplies both his action and the unity claim that earns credit. See 2. |
+| s03-X40 | Resistance can be justified when officials silence opposition. Hillsborough threatened assemblies. The Boston merchants agreed to stop buying taxed goods, giving them a peaceful way to apply pressure. | Condition, two attributed details, a reason for each, and a limit on the evidence. | FAIL | The evidence describes a pledge. The key treats the boycott as carried out and scores a limit the slip never asks for. See 3. |
+| s03-X41 | Philadelphia called for steady opposition to preserve liberty. The New York group threatened to withhold trade and jobs. I would support voluntary resistance and question pressure that takes away another person's choices. | Support a condition about resistance with both city sources and reasons. Other judgments can earn credit. | PASS | The two sources support different parts of the judgment. Students can disagree with the example. |
+| s03-Q1 | Parker, militia commander, swore six days later that he ordered dispersal. Barker, British officer, wrote that day that his men fired without orders. Each wrote from his side. | For each account, give identity and date, infer audience and purpose, and support each inference with a clue. | FAIL | My notes answered the direction but never inferred Barker's intended reader. The task permits event notes while the key scores sourcing. See 4. |
+| s03-Q2a | Both report British firing and deaths. Their accounts conflict about provocation. Parker defended his command under oath. Barker wrote from the British side and admitted his men rushed without orders. | Agreement, conflict, and each participant's access and position. | PASS | The timing, roles and accounts support the comparison without deciding credibility by nationality. |
+| s03-Q2b | British troops fired and killed people at Lexington. Parker reported eight deaths and Barker reported several. The accounts leave the first shot uncertain. | Give a supported claim and recognize uncertainty about the first shot. | FAIL | My answer meets both parts. A child who gives just the supported finding has still done everything the stem asks. See 5. |
+| s03-Q3a | Britain and France competed over Ohio Valley land and trade. Native nations there pursued their own interests. | Imperial rivalry on Native homelands and Native nations' independent aims. | PASS | The answer explains why the claims collided and recognizes the nations' own interests. |
+| s03-Q3b | Britain owed money for the war and still had troops to pay. Parliament taxed goods and tightened collection to raise money. | Debt and continuing defense costs led to demands for revenue. | PASS | Both expenses and the reason for the laws are accounted for. |
+| s03-Q3c | 1763 Proclamation, 1764 Sugar, 1765 Stamp, 1767 Townshend, 1773 Tea, 1774 Intolerable. | The same six matches. Accept Townsend spelling. | FAIL | The bank gives all six answers in year order. See 6. |
+| s03-Q4a | Critics said taxes needed consent through representatives they elected. Colonists elected assemblies and had no elected members in Parliament. | Consent through colonists' own elected representatives. | PASS | The explanation identifies the disputed authority to tax. |
+| s03-Q4b | Elected assemblies had experience debating and voting on taxes. Colonists then used them to protest parliamentary taxes and petition. | Earlier development, revolutionary significance, and unequal participation. | FAIL | A correct connection can lose credit for omitting who could take part, a separate question. See 7. |
+| s03-Q5 | Congress petitioned. Sons of Liberty organized resistance. Tea Party protesters destroyed tea. Suffolk urged a boycott. Fighting opened at Lexington and Concord. Britain took Bunker Hill with heavy losses. British troops left Boston. | Seven distinct roles or outcomes, from joint petitions through British departure under siege. | PASS | Each entry gives one role or outcome as requested. |
+| s03-Q6a | 1 boycott, 2 writing, 3 business, 4 fundraising, 5 army supply. | The same five labels in that order. | FAIL | The master prints the ordered key. The day sheet names the first answer and omits the evidence that distinguishes writing from speaking. See 8. |
+| s03-Q6b | Making linen goods supplied soldiers with clothing for camp. | Any supported link between an activity and an effect, including linen supplies. | PASS | The answer identifies a beneficiary and explains what changed for that group. |
+| s03-Q7a | Day sheet: Old North Church on Salem Street and Revere House at North Square. Neither location appears on the separate end locator. | Ledger: church on Salem Street and house at North Square. Teacher key: Old South and the King Street shooting site. | FAIL | The live reference gives both answers. Following the linked teacher key would penalize both correct placements. See 9. |
+| s03-Q7b | Revere placed familiar church towers beside arriving troops. Viewers might see the arrival as a threat to their town. | Ledger: a possible effect of Revere's portrayal of arriving troops. Teacher key: Revere's portrayal of the King Street deaths. | FAIL | The teacher key identifies a different event. The stem also leaves 'figure' and the scored evidence limit unclear. See 10. |
+| s03-Q8a | Congress defended peaceful assembly and petition in R. Barker reported troops rushing and firing without orders and killing several in B. | Any two relevant attributed details from A, B or R. | FAIL | Two details from one source satisfy this key but leave the student short of the two sources required next. See 11. |
+| s03-Q8b | If a law blocks peaceful petitions, meeting despite the ban can protect a voice in government. Congress defended that right. The deaths Barker described show a danger of turning to force. | A historical condition and a reason linking each of two sources to it. Other supported judgments count. | PASS | The B and R details each do a different job in the argument. |
+| s03-Q9a | Another reader could investigate a different protest by asking whom the law affected, what choices people had and what witnesses reported. | A specific historical use for another reader. | PASS | The question guides an investigation beyond the writer's own opinion. |
+| s03-Q9b | One reader might judge what is right by whether freedom is protected. Another might judge it by whether neighbors are kept safe. | Two distinct readings of one idea. The key offers authority as an example. | PASS | Both readings interpret 'right' in the printed question. |
+| s03-R43a | Money lets the buyer pay for the basket. Five dollars is the seller's asking price for one basket. | Money enables exchange. The price is the amount asked. | PASS | Both the use of money and the meaning of this price are clear. |
+| s03-R43b | Sam borrows $8, owes $9, and pays $1 in interest for using the lender's money. | A loan, $9 repayment and $1 interest. | PASS | The difference between repayment and amount borrowed is exactly $1. |
+
+## Blocking faults
+
+File references below use `u03-5/` and `u03-1/` within `courses/social-studies-grade-5/`. The ledger is `data/plans/social-studies-grade-5/items.csv`. Quoted replacements are proposed text.
+
+1. **s03-X39a, both locations are given away.** `u03-5/d039.md:105-108` and the separately issued reference at `u03-5/map-access.md:14-15` give both site-location pairs. `u03-5/locator-exit.svg:1` repeats each location above its blank. To keep a map-reading task, replace the two student reference sentences with “Map key: □ Old South Meeting House. × Shooting site.” Replace the two text boxes on the outline with two small sketches. In the first, label the crossing streets “Milk Street” and “Washington Street” and put □ at the crossing. In the second, label the line “King Street”, mark “Town House” and put × farther along the line in the direction of a reading arrow. Replace the stem at ledger line 216 and `u03-5/exit-masters.md:26` with “Name the two streets that meet at □. Follow the arrow along King Street. Which landmark do you pass before you reach ×?” The teacher still records the modern schematic separately from historical-map reading.
+
+2. **s03-X39b, the Adams profile states the conclusion.** `u03-5/d039.md:112` gives students both public mourning and the goal of colonial unity. Repeating the sentence earns the Adams action and effect in ledger line 217. Replace line 112 with “Park funeral account: Adams helped lead public mourning for the people killed on King Street.” Replace the stem at ledger line 217 and `u03-5/exit-masters.md:32` with “What might people at the funeral have understood about liberty? What might readers of Wheatley's letter have understood? Use one detail from each profile to explain your thinking.” Children now supply the link between action and possible influence.
+
+3. **s03-X40, an agreement is scored as a completed act, and a scored limit is missing from the directions.** `u03-5/d040.md:105-108` dates a pledge and instructions. Ledger line 218 and `u03-1/key-u3.md:358-362` say merchants withheld imports. The model omits the evidence limit the teacher is asked to score. Replace the stem at ledger line 218, `u03-5/exit-masters.md:50` and `u03-1/key-u3.md:351` with “When might it be right to resist a law? Use one detail from each source, name its maker and explain how the detail supports your answer. What is one thing these sources leave uncertain?” Replace the keyed answer and meeting example with “Resistance may be justified when officials threaten people's voice in government. Hillsborough told governors to end assemblies that backed the protest letter. The Boston merchants agreed to stop buying taxed goods, which could put pressure on sellers. The agreement does not tell us who followed it. Accept other conditions and limits supported by the sources.”
+
+4. **s03-Q1, event notes satisfy the words on the page but miss the assessed task.** Ledger line 220, `u03-5/end-assessment.md:19` and `u03-1/key-u3.md:385` say only to make notes. The teacher scores audience and purpose in both accounts at `u03-1/key-u3.md:389-393`. Replace the stem with “Write a historian's source note for A and one for B. Use clues from each account to explain how it came to be written.” This identifies the job while preserving the unprompted sourcing check at `u03-5/d042.md:25`. In that day's student panel, line 68, replace “Sworn before justices.” with “I swore that this account was true.” Use the same sentence at `u03-5/end-assessment.md:15`. The oath remains evidence from which a child can infer a formal audience, without the summary naming the officials for them.
+
+5. **s03-Q2b, a supported claim alone can lose credit.** Ledger line 222 and `u03-1/key-u3.md:417-421` require uncertainty as well as a finding. “Both accounts say British troops fired and people died” is a supported claim that answers the printed request in full. Replace the stem at ledger line 222, `u03-5/end-assessment.md:27` and `u03-1/key-u3.md:413` with “Use both accounts to make one claim about how the fighting began. What, if anything, is still uncertain? Explain why.”
+
+6. **s03-Q3c, bank order gives away six matches.** At `u03-5/d042.md:68` the bank runs in year order and the years run across the rows. At `u03-5/end-assessment.md:40-46` the same order runs straight down the page. A student can fill every blank from position alone. Replace the bank in both places with “Policy bank: Tea Act, Stamp Act, Intolerable Acts, Sugar Act, Proclamation, Townshend Acts.”
+
+7. **s03-Q4b, participation is scored without being requested.** Ledger line 227 and `u03-1/key-u3.md:487-491` add unequal participation to the connection between an earlier institution and resistance. Replace the stem at ledger line 227, `u03-5/end-assessment.md:56` and `u03-1/key-u3.md:483` with “Choose a colonial assembly, town meeting or charter. Explain how it gave some colonists a voice before the Revolution and how they used that voice to resist a British policy. Name one group left out of that decision.”
+
+8. **s03-Q6a, one sheet prints the answers and the other omits a needed clue.** At `u03-5/end-assessment.md:73-81` the bank gives all five answers in target order. The day sheet actually issued, `u03-5/d042.md:72`, prints “boycott” for entry 1, gives no five-role bank, and says only that Wheatley “affirms natural rights.” A speech and a letter could both do that. Use this wording in both versions of D: “1. In 1774 Concord women signed a promise to stop buying certain goods. 2. In a public letter in 1774, Wheatley defended freedom for people held in slavery. 3. In 1775 Rathell advertised goods from her shop. Looking ahead to 1780: 4. A treasurer collected people's donations. 5. Women prepared linen for soldiers. Role bank: business, army supply, writing, boycott, fundraising.” The five matches then depend on the actions.
+
+9. **s03-Q7a, the student page supplies the pairs and the teacher key scores different places.** `u03-5/d042.md:72` pairs Old North Church with Salem Street and Revere House with North Square immediately before blanks headed by those same locations. `u03-5/end-assessment.md:89` prints the same pairs. Ledger line 231 has the current sites. The teacher reference at `u03-5/key-u3.md:11` points to `u03-1/key-u3.md:543,547`, where the answer and meeting example are the two day 39 sites. The old end locator is explicitly superseded at `u03-5/d042.md:7`, although `u03-5/map-access.md:11,21` still calls for it.
+   
+   Replace the M reference and response blanks in both student copies with “M. Modern schematic. Map key: △ Old North Church. ○ Revere House. Which street is the church on? Which square contains the house?” In M, draw △ on a line labeled “Salem Street” and ○ inside an outline labeled “North Square”. Keep the names of the sites in the legend only. At `u03-1/key-u3.md:543,547` use “Old North Church is on Salem Street. Revere House is at North Square. Credit each correct location separately. Historical-map reading is still unassessed.” Replace the day 42 preparation instruction at `u03-5/map-access.md:21` with “On day 42, give students M from the day 42 student page.” At line 11 use “Prepare the day 39 locator for day 39 and the day 42 M panel for day 42.” At `u03-5/d042.md:17`, replace the instruction about M's blank sites with “Give each student M and its symbol key.”
+
+10. **s03-Q7b, the teacher key describes another print.** P at `u03-5/d042.md:72` and `u03-5/end-assessment.md:90` describes arriving troops. `u03-1/key-u3.md:557,561` scores the King Street deaths. Replace the keyed answer and meeting example there with “Revere showed arriving British troops beside Boston's church towers. Viewers might have seen the troops as a threat to their town. Accept another possible response supported by this detail. The print alone cannot establish what any viewer actually thought.” Replace the stem at ledger line 232, `u03-5/end-assessment.md:96` and `u03-1/key-u3.md:553` with “How might Revere's choice of what to show have shaped a viewer's opinion of the arriving troops? Use a detail from P. What would you still need to know to say how a viewer actually reacted?”
+
+11. **s03-Q8a, a correct selection can prevent completion of Q8b.** At ledger lines 233-234, two details from A alone meet the first item's key, but the next item requires two sources using those selections. Replace the Q8a stem at ledger line 233, `u03-5/end-assessment.md:105` and `u03-1/key-u3.md:567` with “Choose two different sources from A, B and R. From each one, write one detail you can use to explain when resistance might be justified. Name who gave each detail.” Replace the first sentence of the keyed answer and meeting example at ledger line 233 and `u03-1/key-u3.md:571,575` with “Accept one relevant detail from each of two different sources, with its maker identified.”
+
+## Small faults
+
+- `u03-5/d042.md:68` and `u03-5/end-assessment.md:17`. In Barker's summary, “They fired first” has no named subject in his panel. Use “The militia fired first.” Keep Barker's name and diary heading with the sentence so children hear whose claim it is.
+- `u03-5/end-assessment.md:68`, ledger line 228. The Sons of Liberty were a group. “Give one role or outcome for each entry” covers all seven entries.
+- `u03-5/d042.md:72`, `u03-5/end-assessment.md:113,117`. Repeat “When is breaking a law the right thing to do?” at the start of Q9 so a child can find the question after completing Q8.
+- `u03-5/fresh-slips.md:12`. Move the cutting instruction into teacher preparation and use “Name: __________________” on each student slip.
+
+## Refused by keyread
+
+None. The blank exit-master view returned no refusal message.
+
+## Held back
+
+None. The reveal listed zero held-back pages.
+
+## Not checked
+
+Items outside the 23 requested, external historical sources, an authentic 1770s map, and the final printed page layout. Both schematic pictures were inspected. The separate end locator is not the M assigned on day 42.

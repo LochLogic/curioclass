@@ -5,7 +5,7 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 exit: half
-teacher_note: Print only the current day as a half slip. Use separate reading copies, with reserved passages released only at collection.
+teacher_note: Day 10 is a teacher-held oral prompt. Print only day 11 or 12 as a student half slip. Use separate reading copies, with reserved passages released only at response time.
 ---
 # Section 1.3 independent exit cards
 

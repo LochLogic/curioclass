@@ -1,0 +1,72 @@
+﻿fix prog-science-4 t1-triage-v9-prog-science-4.md
+fix prog-science-5 t2-triage-v10-prog-science-5.md
+fix progx-science t3-triage-v1-progx-science.md t4-triage-v1-progx-science.md
+fix unit-english-language-arts-kindergarten-1 t5-triage-p3-unit-english-language-arts-kindergarten-1.md
+fix unit-english-language-arts-kindergarten-2 t6-triage-p4-unit-english-language-arts-kindergarten-2.md
+fix prog-science-6 t8-triage-v11-prog-science-6.md
+fix prog-science-7 t9-triage-v12-prog-science-7.md
+fix prog-science-10 t10-triage-v15-prog-science-10.md
+fix prog-science-12 t11-triage-v17-prog-science-12.md
+fix prog-science-8 t12-triage-v13-prog-science-8.md
+fix prog-science-9 t13-triage-v14-prog-science-9.md
+fix prog-math-K t14-triage-v18-prog-math-K.md
+fix prog-math-1 t15-triage-v19-prog-math-1.md
+fix scope-english-language-arts-kindergarten t16-triage-p2-scope-english-language-arts-kindergarten.md
+fix prog-math-2 t17-triage-v20-prog-math-2.md
+fix prog-science-11 t18-triage-v16-prog-science-11.md
+fix prog-math-3 t19-triage-v21-prog-math-3.md
+fix prog-math-6 t20-triage-v24-prog-math-6.md
+fix prog-math-7 t21-triage-v25-prog-math-7.md
+fix prog-math-8 t22-triage-v26-prog-math-8.md
+fix prog-math-9 t23-triage-v27-prog-math-9.md
+fix prog-math-10 t24-triage-v28-prog-math-10.md
+fix prog-math-5 t25-triage-v23-prog-math-5.md
+fix prog-math-4 t26-triage-v22-prog-math-4.md
+fix prog-math-12 t27-triage-v30-prog-math-12.md
+fix prog-math-11 t28-triage-v29-prog-math-11.md
+fix prog-english-language-arts-K t29-triage-v31-prog-english-language-arts-K.md
+fix prog-english-language-arts-1 t31-triage-v32-prog-english-language-arts-1.md
+fix prog-english-language-arts-5 t32-triage-v36-prog-english-language-arts-5.md
+fix prog-english-language-arts-8 t33-triage-v39-prog-english-language-arts-8.md
+fix prog-english-language-arts-4 t34-triage-v35-prog-english-language-arts-4.md
+fix prog-english-language-arts-3 t35-triage-v34-prog-english-language-arts-3.md
+fix prog-english-language-arts-6 t36-triage-v37-prog-english-language-arts-6.md
+fix prog-english-language-arts-7 t37-triage-v38-prog-english-language-arts-7.md
+fix prog-social-studies-K t38-triage-v44-prog-social-studies-K.md
+fix prog-english-language-arts-2 t30-triage-v33-prog-english-language-arts-2.md
+fix prog-english-language-arts-12 t39-triage-v43-prog-english-language-arts-12.md
+fix prog-english-language-arts-9 t40-triage-v40-prog-english-language-arts-9.md
+fix prog-social-studies-6 t42-triage-v50-prog-social-studies-6.md
+fix prog-social-studies-2 t41-triage-v46-prog-social-studies-2.md
+fix prog-english-language-arts-10 t45-triage-v41-prog-english-language-arts-10.md
+fix prog-social-studies-1 t44-triage-v45-prog-social-studies-1.md
+fix prog-social-studies-8 t46-triage-v52-prog-social-studies-8.md
+fix prog-social-studies-4 t43-triage-v48-prog-social-studies-4.md
+fixowner owner-prog-science-6-4 t8-triage-v11-prog-science-6.md
+fix prog-social-studies-3 t47-triage-v47-prog-social-studies-3.md
+fix prog-english-language-arts-11 t48-triage-v42-prog-english-language-arts-11.md
+fix prog-social-studies-11 t50-triage-v55-prog-social-studies-11.md
+fix progx-social-and-emotional-learning t52-triage-v58-progx-social-and-emotional-learning.md
+fix prog-social-studies-9 t49-triage-v53-prog-social-studies-9.md
+fix prog-social-studies-10 t51-triage-v54-prog-social-studies-10.md
+fix prog-social-studies-5 t53-triage-v49-prog-social-studies-5.md
+fix prog-social-studies-12 t54-triage-v56-prog-social-studies-12.md
+fix progx-world-languages t55-triage-v64-progx-world-languages.md
+fix progx-computer-science t56-triage-v60-progx-computer-science.md
+repair lead/fix-prog-science-4 6f9ba2f0d https://github.com/LochLogic/curioclass/pull/301
+repair lead/fix-unit-english-language-arts-kindergarten-1 721d1e7f5 https://github.com/LochLogic/curioclass/pull/304
+fix progx-english-language-development t57-triage-v62-progx-english-language-development.md
+fix progx-library-and-research-skills t58-triage-v63-progx-library-and-research-skills.md
+fix prog-social-and-emotional-learning-K12 t59-triage-v69-prog-social-and-emotional-learning-K12.md
+fix progx-career-and-technical-education t60-triage-v61-progx-career-and-technical-education.md
+fix prog-social-and-emotional-learning-345 t62-triage-v70-prog-social-and-emotional-learning-345.md
+fixowner owner-prog-science-5-4 t2-triage-v10-prog-science-5.md
+repair lead/fix-unit-english-language-arts-kindergarten-2 473bbb28b https://github.com/LochLogic/curioclass/pull/300
+repair lead/fix-prog-math-1 4dd85772f https://github.com/LochLogic/curioclass/pull/307
+repair lead/fix-prog-math-K 3ec8a7fbd https://github.com/LochLogic/curioclass/pull/308
+repair lead/fix-scope-english-language-arts-kindergarten 69c08fde8 https://github.com/LochLogic/curioclass/pull/309
+repair lead/fix-prog-english-language-arts-K 83097a75c https://github.com/LochLogic/curioclass/pull/321
+fixowner owner-prog-science-7-1 t9-triage-v12-prog-science-7.md
+repair lead/fix-prog-math-9 ac9d6a290 https://github.com/LochLogic/curioclass/pull/314
+repair lead/fix-prog-math-11 2927946eb https://github.com/LochLogic/curioclass/pull/319
+fixowner owner-prog-science-10-1 t10-triage-v15-prog-science-10.md

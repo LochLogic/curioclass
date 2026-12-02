@@ -48,7 +48,9 @@ Source: g4-u1-05 g4-u1-01, Hope whole 1891 version; December 5 hallway-light ref
 
 Shape: Explain a source-to-response connection with one detail from each text.
 
-The bird continues singing through trouble. Ben's light also remains when someone no longer feels brave. Different images convey persistence, supported by both passages.
+The bird keeps singing even in a storm. Ben says it made him think of something that stays when someone feels less brave. That thought led to his image of a light left on. Accept any supported explanation linking a feature of Dickinson's bird to Ben's stated reason for writing about the light.
 
 - A: Both are nice.
 - O: Ben copied the bird as his own light.
+
+X32: Judge what first gave Ben the idea for his light, using both passages. March 11 revisits the light but does not identify Dickinson's bird as its source.

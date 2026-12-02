@@ -15,37 +15,37 @@ Never use these completed responses as practice models.
 
 ## s01-A09-RF-phrasing
 
-Text: g4-u1-01 g4-u1-08; retained successive prose/verse readings; taught N9/P9 only after day 9 collection
+Text: g4-u1-08 g4-u1-07 g4-u1-03; The Missing Line first-person paragraph 1 and verse stanza 1; eligible earlier dated taught prose or verse observations, e.g. Williams profile paragraph 1 and XXII.
 
-Prompt: Reading 9, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 9, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
+Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
 
-Samples: Observer: accurate successive readings; question voice and phrasing preserve sense. | Observer: ignores question and sentence boundaries.
+Samples: The Missing Line prose: phrases the description on the low step as a unit. Verse: carries meaning through Its ending waits for words. Earlier Williams profile: groups medicine and writing in the list. Earlier XXII: connects wheel and barrow across the line break. These features can be observed on accurate successive readings. | Reads word by word so the sentence or phrase loses its meaning.
 
-Wrong: Observer: ignores question and sentence boundaries. (I).
+Wrong: Reads word by word so the sentence or phrase loses its meaning. (I).
 
 ## s01-A09-RF-confirm
 
-Text: g4-u1-01 g4-u1-08; retained successive prose/verse readings; taught N9/P9 only after day 9 collection
+Text: g4-u1-08 g4-u1-07 g4-u1-03; The Missing Line first-person paragraph 1 and verse stanza 1; eligible earlier dated taught prose or verse observations, e.g. Williams profile paragraph 1 and XXII.
 
-Prompt: Reading 9, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 9, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
+Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
 
-Samples: Observer: checks scattered against letters and sentence, then rereads accurately. | Substitutes planted for scattered without checking.
+Samples: The Missing Line prose: checks unfinished against the letters and the missing ending, then rereads. Verse: checks beside against the letters and the position at the step, then rereads. Earlier Williams profile: checks careers against the letters and the named jobs. Earlier XXII: checks glazed against the letters and the rainwater, then rereads. | Keeps behind for beside without checking the letters or context.
 
-Wrong: Substitutes planted for scattered without checking. (H).
+Wrong: Keeps behind for beside without checking the letters or context. (H).
 
 ## s01-A17-RF-purpose
 
 Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
-Prompt: Reading 17, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 17, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
@@ -59,7 +59,7 @@ Wrong: Ben leaves without writing. (A).
 
 Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
-Prompt: Reading 17, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 17, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -73,7 +73,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-person prose paragraph 2; January 24 taught stanzas 1 and 2. No rehearsal of N9/N13 for this record.
 
-Prompt: Reading 17, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 17, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
@@ -87,7 +87,7 @@ Wrong: Says a quiet shuffle for a quick shuffle without checking. (H).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 27, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
@@ -101,7 +101,7 @@ Wrong: Williams always felt sure of his poems. (A).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 27, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -115,7 +115,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 27, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 

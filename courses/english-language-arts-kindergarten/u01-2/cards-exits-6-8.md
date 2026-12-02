@@ -36,7 +36,7 @@ Each exit has a card every child marks and a spoken question heard from the day'
 ## Key (teacher)
 
 - Day 6: the steadying and adding picture. Spoken: "One holds the cups" or "They take turns." Not yet: the child drinking alone (A); a name alone, "cups" or "I like cups" (M).
-- Day 7: the sorting picture. Spoken: names the shop and one action, "One child sorts the toys." Not yet: the lone toy (A); "I like it" (X).
+- Day 7: accept the child’s own drawing of one action at the shop and words naming what the drawing teaches. “One child sorts the toys” is one example. “I like it” without a topic is X.
 - Day 8: Tal passing. Spoken: "Can you help me?" Not yet: Tal holding it away (B); "I cannot do it" (E). The retry is not scored.
 
 Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.

@@ -28,7 +28,7 @@ from_day,to_day,what,where,minutes,error,note
 1,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
 4,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
 8,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
-10,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
+10,12,"actual role record, written feedback and role notes",Choice,0,,"Revise preparation from dated written feedback. Keep actual role evidence. For question, answer, link and review, keep the partner remark and the child's own live move. Repeated card lines stay in practice."
 13,14,all s01-A13 written components,Return,10,A,"Five minutes teach on different taught fragments, five independently revise. Oral record finalized separately from actual samples and revised notes."
 13,14,s01-A13c oral component record,Return,0,,"Finalize prepared record from actual observations, feedback and revised notes, not presumed speech."
 15,16,finalized day 13 written assessment,Opening,0,,Return after day 15 judgment; no second correction sitting.
@@ -70,8 +70,7 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s01-A29-word oral decoding and word-part feedback,Word,5,H,"Correction/extension uses existing ten-minute Word work, no extra screen. Remaining oral samples only in existing rotations."
 5,6,s01-K5-1 s01-P5-4 s01-P5-5 s01-P5-6 s01-P5-7 s01-P5-8,Opening,0,,Return inspected practice with existing papers. Private notebook drafts stay unjudged in folders; no extra repair time.
 6,7,s01-P6-4 s01-K6-1 s01-P6-5 s01-P6-6 s01-P6-7 s01-P6-8 s01-P6-9 s01-P6-10,Opening,0,,Return inspected practice with existing papers. Private notebook drafts stay unjudged in folders; no extra repair time.
-10,11,s01-X10 unheard oral components,Independent,9,,"Actual retained January 9 source exit turns for children 1 to 12, 45 seconds each. Replace optional missing-component conferences, never add them. Use retained preparation; record speech separately from paper and return private written feedback."
-10,15,s01-X10 unheard oral components,Independent,9,,"Actual retained January 9 source exit turns for children 13 to 24, 45 seconds each. Replace optional missing-component conferences, never add them. Use retained preparation; record speech separately from paper and return private written feedback."
+10,11,s01-X10 unheard oral components,Independent,18,,"Hear remaining 24 children at 45 seconds each. Use the retained January 9 sheet, Dream Variation and day 10 preparation. Record actual speech and return private written feedback. January 13 opens only after all X10 turns."
 3,4,s01-X03b,Opening,0,C,Return with s01-X03. One common repair only; summary needs share the existing Choice workshop group.
 19,20,finalized s01-A17 paragraph,Opening,0,,Return the retained paragraph after day 19 judgment; no new sitting.
 19,20,s01-X19,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
@@ -122,12 +121,11 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s01-P9-1 s01-P9-2 s01-P9-3 s01-P9-4,Return and repair,0,,Unjudged retrieval stays in folders; assessment first attempts and notes return in the existing route.
 10,12,day 10 role feedback sheet,Choice workshop,0,,Revise role targets in the existing day 12 Choice workshop; no added group or repair minutes.
 12,13,day 12 role feedback sheet targets,Launch,0,,Written targets returned with existing directions; no new repair or response model.
-11,12,day 11 s01-X10 actual listening feedback,Opening,0,,Private written feedback from the twelve actual turns; no extra screen.
+11,12,day 11 s01-X10 actual listening feedback,Opening,0,,Return private written feedback from day 11 actual exchanges only. Keep any unheard turn pending.
 11,12,day 9 written corrections judged after class day 11,Opening,0,,Return finalized written feedback with existing day 12 handbacks; no additional repair or screen.
 14,15,s01-P14-3 s01-P14-4 s01-P14-5 s01-K14-1 s01-K14-2,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 14,15,partner rereading actual observation notes,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 15,16,s01-P15-3 s01-K15-1 s01-K15-2 s01-P15-5,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
-15,16,s01-X10 actual oral feedback for children 13 to 24,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 16,18,s01-P16-3 s01-R8 s01-R9 s01-P16-4 s01-P16-6,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 15,16,s01-P15-6,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 16,18,s01-P16-8 s01-P16-9,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.

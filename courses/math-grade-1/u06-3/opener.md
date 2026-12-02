@@ -11,4 +11,4 @@ Count loose squares once before making tens. Ten full tens make 100. Add one sin
 
 Paper squares replace counters; folded or drawn strips replace bundled cubes. Keep long rows on a table and use a folded paper view when a joint needs a close look. Put shared counts away on day 120. Children keep their own drawings and blank mats.
 
-Error F appends the ones to 100. Build the groups and write the matching numeral in its places. Error G counts a piece twice. Move or mark once as the count advances. For error K, join the ten as one group of ten ones. Repair a gap or overlap with equal units before recounting.
+Error F appends the ones to 100. Count ten groups of ten, count on by ones and write the numeral for the whole collection. Error G counts a piece twice. Move or mark once as the count advances. For error K, join the ten as one group of ten ones. Repair a gap or overlap with equal units before recounting.
