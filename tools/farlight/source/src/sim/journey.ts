@@ -130,16 +130,18 @@ export function startJump(journey: JourneyState, ship: ShipState, target: StarRe
   return chk;
 }
 
-/** Advances the hyperspace tunnel animation; returns the newly arrived StarSystem once complete. */
+/** Advances the hyperspace transition; returns the newly arrived StarSystem once complete. */
 export function stepJump(
   journey: JourneyState,
   dt: number,
+  reducedMotion = false,
 ): { arrivedSystem: StarSystem | null; newDiscovery: boolean } {
   if (journey.jumpPhase !== 'tunnel' || !journey.targetStar) {
     return { arrivedSystem: null, newDiscovery: false };
   }
-  // 2.2-second joyful warp tunnel
-  journey.jumpProgress += dt / 2.2;
+  // Normal: 2.2-second warp tunnel; Reduced motion: calm 0.7-second fade
+  const duration = reducedMotion ? 0.7 : 2.2;
+  journey.jumpProgress += dt / duration;
   if (journey.jumpProgress < 1) {
     return { arrivedSystem: null, newDiscovery: false };
   }

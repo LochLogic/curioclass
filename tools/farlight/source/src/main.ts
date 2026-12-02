@@ -24,6 +24,11 @@ import {
 } from './sim/journey.ts';
 import { getShipHull, STORY_TRANSMISSIONS } from './sim/narrative.ts';
 import { clearJourneyLocal, loadJourneyLocal, saveJourneyLocal } from './sim/save.ts';
+import {
+  resolveReducedMotion,
+  saveMotionPreference,
+  subscribeDeviceReducedMotion,
+} from './sim/motion.ts';
 import { clamp, v3Add, v3Len, v3Norm, v3Scale, v3Sub } from './sim/math.ts';
 import { ProceduralAudioEngine } from './audio/engine.ts';
 import { Hud } from './ui/hud.ts';
@@ -54,6 +59,7 @@ async function boot(): Promise<void> {
   let visualPitch = 0;
   let scanPulse = 0;
   let photoMode = false;
+  let reducedMotion = resolveReducedMotion();
 
   let gpu: Awaited<ReturnType<typeof initWebGpu>>;
   let renderer: FarlightRenderer;
@@ -301,6 +307,23 @@ async function boot(): Promise<void> {
       hud.setTouchActive(next);
       hud.showToast(next ? '🎮 Touch controls ON!' : '🎮 Touch controls hidden.', 2.0);
     },
+    onToggleReducedMotion() {
+      audio.unlock();
+      audio.playUiTap();
+      reducedMotion = !reducedMotion;
+      saveMotionPreference(reducedMotion ? 'reduced' : 'full');
+      if (reducedMotion) {
+        visualBank = 0;
+        visualPitch = 0;
+      }
+      hud.setReducedMotion(reducedMotion);
+      hud.showToast(
+        reducedMotion
+          ? 'Reduced motion ON: calm fades, no bobbing or warp streaks.'
+          : 'Reduced motion OFF: full motion restored.',
+        3.0,
+      );
+    },
     onLaunchGame() {
       audio.unlock();
       audio.playScanDiscovery();
@@ -379,6 +402,15 @@ async function boot(): Promise<void> {
 
   hud.setSystem(currentSystem);
   hud.setQuality(gpu.quality);
+  hud.setReducedMotion(reducedMotion);
+  subscribeDeviceReducedMotion((next) => {
+    reducedMotion = next;
+    if (reducedMotion) {
+      visualBank = 0;
+      visualPitch = 0;
+    }
+    hud.setReducedMotion(reducedMotion);
+  });
 
   window.addEventListener('resize', () => {
     gpu.resize();
@@ -456,7 +488,7 @@ async function boot(): Promise<void> {
     scanPulse = Math.max(0, scanPulse - dt * 1.4);
 
     if (journey.jumpPhase === 'tunnel') {
-      const { arrivedSystem, newDiscovery } = stepJump(journey, dt);
+      const { arrivedSystem, newDiscovery } = stepJump(journey, dt, reducedMotion);
       if (arrivedSystem) {
         currentSystem = arrivedSystem;
         orbital = createOrbitalActivity(currentSystem);
@@ -493,10 +525,15 @@ async function boot(): Promise<void> {
       const boost = keys.has('ShiftLeft') || keys.has('ShiftRight') || touch.state.boost;
       const brake = keys.has('Space') || touch.state.brake;
 
-      const targetBank = Math.max(-0.42, Math.min(0.42, -yawAccum * 12 - strafe * 0.28));
-      const targetPitch = Math.max(-0.26, Math.min(0.26, -pitchAccum * 10));
-      visualBank += (targetBank - visualBank) * Math.min(1, dt * 8);
-      visualPitch += (targetPitch - visualPitch) * Math.min(1, dt * 8);
+      if (reducedMotion) {
+        visualBank = 0;
+        visualPitch = 0;
+      } else {
+        const targetBank = Math.max(-0.42, Math.min(0.42, -yawAccum * 12 - strafe * 0.28));
+        const targetPitch = Math.max(-0.26, Math.min(0.26, -pitchAccum * 10));
+        visualBank += (targetBank - visualBank) * Math.min(1, dt * 8);
+        visualPitch += (targetPitch - visualPitch) * Math.min(1, dt * 8);
+      }
 
       const { exitToOrbit } = stepPlanetFlight(
         planetFlight,
@@ -530,10 +567,15 @@ async function boot(): Promise<void> {
         brake: keys.has('Space') || touch.state.brake,
         cruise: cruiseToggle,
       };
-      const targetBank = Math.max(-0.45, Math.min(0.45, -yawAccum * 14 - input.strafe * 0.25));
-      const targetPitch = Math.max(-0.28, Math.min(0.28, -pitchAccum * 12));
-      visualBank += (targetBank - visualBank) * Math.min(1, dt * 8);
-      visualPitch += (targetPitch - visualPitch) * Math.min(1, dt * 8);
+      if (reducedMotion) {
+        visualBank = 0;
+        visualPitch = 0;
+      } else {
+        const targetBank = Math.max(-0.45, Math.min(0.45, -yawAccum * 14 - input.strafe * 0.25));
+        const targetPitch = Math.max(-0.28, Math.min(0.28, -pitchAccum * 12));
+        visualBank += (targetBank - visualBank) * Math.min(1, dt * 8);
+        visualPitch += (targetPitch - visualPitch) * Math.min(1, dt * 8);
+      }
 
       stepFlight(ship, input, dt, currentSystem.starRadius, currentSystem.planets);
 
@@ -572,7 +614,16 @@ async function boot(): Promise<void> {
       const boostVisual = keys.has('ShiftLeft') || keys.has('ShiftRight') || touch.state.boost ? 1 : cruiseToggle ? 0.65 : 0.15;
       const campKey = planetScanKey(currentSystem.ref.id, planetFlight.planet.id);
       const activeCamp = journey.camps.find((c) => c.key === campKey) ?? null;
-      renderer.renderPlanet(currentSystem, planetFlight, now * 0.001, visualBank, visualPitch, boostVisual, activeCamp);
+      renderer.renderPlanet(
+        currentSystem,
+        planetFlight,
+        now * 0.001,
+        visualBank,
+        visualPitch,
+        boostVisual,
+        activeCamp,
+        reducedMotion,
+      );
       const jetting = (planetFlight.onFoot || planetFlight.inRover) && (keys.has('Space') || keys.has('KeyR') || touch.state.brake) && planetFlight.jetpackFuel > 2;
       audio.update(
         dt,
@@ -595,6 +646,7 @@ async function boot(): Promise<void> {
         journey.jumpPhase === 'tunnel' ? journey.jumpProgress : 0,
         scanPulse,
         orbital,
+        reducedMotion,
       );
       audio.update(
         dt,
