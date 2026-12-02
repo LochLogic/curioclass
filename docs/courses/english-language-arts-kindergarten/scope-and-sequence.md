@@ -176,14 +176,14 @@ This is the course record required in the fix pass. The catalogue remains the sh
 
 | Text id and title | Author and use | Actual length / measure / manuscript | Rights and current status | Planned reading days |
 |---|---|---|---|---|
-| gk-u1-01: Story: two friends learn to share a toy | Curio Class; anchor; literary | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 2 to 8, 24, 158 to 159 |
-| gk-u1-02: Story: a child who plays her own way | Curio Class; anchor; literary | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 20 to 22, 24 to 25, 28, 32 |
-| gk-u1-03: Informational read-aloud on toys and how they move (first of two) | Curio Class; anchor; informational | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 9, 15 to 16, 18, 25 to 26, 28, 30 to 31, 34 |
-| gk-u1-04: Informational read-aloud on toys and how they move (second of two) | Curio Class; paired; informational | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 14, 16, 19, 27, 29 to 31 |
-| gk-u1-05: Attributes of Toys | EL Education; paired; informational | Held source text; adapted manuscript and measured length pending | on file; 2017 base adaptation planned; passage/image rights, credit and text read pending | 10 to 12, 32 |
-| gk-u1-06: Toy Riddles | EL Education; paired; literary | Held source text; adapted manuscript and measured length pending | on file; 2017 base adaptation planned; passage/image rights, credit and text read pending | 13, 17, 33 |
-| gk-u1-07: The Magic Bow | EL Education; paired; literary | Held source text; adapted manuscript and measured length pending | on file; 2017 base adaptation planned; passage/image rights, credit and text read pending | 23, 35, 57, 77 to 78 |
-| gk-u1-08: Weekly class poems (shared reading) and the class big book | Not selected; paired; literary | Selection pending; verse has no useful computed measure; no chosen manuscript | to choose; Choose original or public-domain verse; rights pending | 1, 7, 12, 25, 28, 32 to 34 |
+| gk-u1-01: Story: two friends learn to share a toy | Curio Class; anchor; literary | 485 words; courses/english-language-arts-kindergarten/texts/gk-u1-01.md | Written Curio Class original; art and illustrator credit pending | 2 to 8, 24, 158 to 159 |
+| gk-u1-02: Story: a child who plays her own way | Curio Class; anchor; literary | 491 words; courses/english-language-arts-kindergarten/texts/gk-u1-02.md | Written Curio Class original; art and illustrator credit pending | 20 to 22, 24 to 25, 28, 32 |
+| gk-u1-03: Informational read-aloud on toys and how they move (first of two) | Curio Class; anchor; informational | 205 words; courses/english-language-arts-kindergarten/texts/gk-u1-03.md | Written Curio Class original; art and illustrator credit pending | 9, 15 to 16, 18, 25 to 26, 28, 30 to 31, 34 |
+| gk-u1-04: Informational read-aloud on toys and how they move (second of two) | Curio Class; paired; informational | 159 words; courses/english-language-arts-kindergarten/texts/gk-u1-04.md | Written Curio Class original; art and illustrator credit pending | 14, 16, 19, 27, 29 to 31 |
+| gk-u1-05: Attributes of Toys | EL Education; paired; informational | 189 words; courses/english-language-arts-kindergarten/texts/gk-u1-05.md | Written CC BY 4.0 adaptation; art pending | 10 to 12, 32 |
+| gk-u1-06: Toy Riddles | EL Education; paired; literary | 243 words; courses/english-language-arts-kindergarten/texts/gk-u1-06.md | Written CC BY 4.0 adaptation; art pending | 13, 17, 33 |
+| gk-u1-07: The Magic Bow | EL Education; paired; literary | 201 words; courses/english-language-arts-kindergarten/texts/gk-u1-07.md | Written CC BY 4.0 adaptation; art pending | 23, 35, 57, 77 to 78 |
+| gk-u1-08: Weekly class poems (shared reading) and the class big book | Curio Class; paired; literary | 378 words; courses/english-language-arts-kindergarten/texts/gk-u1-08.md | Written poems and big book; art and constituent records pending | 1, 7, 12, 16, 25, 28, 32 to 34 |
 | gk-u2-01: Informational read-alouds on kinds of weather and weather words | Curio Class; anchor; informational | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 35 to 53, 55, 58, 73 to 74 |
 | gk-u2-02: Weather stories in which a character meets weather | Curio Class; paired; literary | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 49 to 58, 64 to 75 |
 | gk-u2-03: The snowstorm story: a child carries a package home through a snowstorm (the year's long read-aloud) | Curio Class; anchor; literary | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 59 to 63, 76 |
@@ -198,7 +198,7 @@ This is the course record required in the fix pass. The catalogue remains the sh
 | gk-u4-02: Informational texts on why trees matter to a community and how to plant one | Curio Class; paired; informational | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 129 to 133, 135, 137 to 140, 142 to 143, 146 to 148, 150 to 157 |
 | gk-u4-03: A true account of Wangari Maathai, who led people in Kenya to plant trees | Curio Class; paired; informational | Not yet written; no measured length or manuscript | to write; Original writing planned; rights and text read pending | 134 to 136, 140, 152 |
 
-The original manuscript locations are not yet available. An on-file row identifies a held source text, not a cleared Curio Class adaptation. No numerical kindergarten threshold is invented. Measure prose when a completed manuscript makes that meaningful; for verse use the qualitative record. Log the manuscript path, version, word count, timed complete reading, source credit and rights decision before use. Check every adapted decodable word against the cycle inventory before independent reading.
+The unit 1 manuscript locations are recorded above. An on-file row identifies a held source text, not a cleared Curio Class adaptation. No numerical kindergarten threshold is invented. Measure prose when a completed manuscript makes that meaningful; for verse use the qualitative record. Log the manuscript path, version, word count, timed complete reading, source credit and rights decision before use. Check every adapted decodable word against the cycle inventory before independent reading.
 
 ### Constituent selections and exact day labels
 
@@ -206,7 +206,7 @@ The following identifiers are reserved planning labels, not claims of new catalo
 
 | Catalogue entry | Constituent identifiers and placement | Manuscript location now |
 |---|---|---|
-| gk-u1-08 | gk-u1-08-p01 to p07, seven weekly shared poems for unit 1, with the class big book kept separately as gk-u1-08-book | Not selected; class writing is made during teaching |
+| gk-u1-08 | gk-u1-08-p01 to p07, seven weekly shared poems for unit 1, with the class big book kept separately as gk-u1-08-book | Written in courses/english-language-arts-kindergarten/texts/gk-u1-08.md. Children can add their own class pages during teaching. |
 | gk-u2-01 | -a weather kinds (35/36); -b warmer/cooler (37/38); -c rain/snow (39/41); -d clouds (43); -e rainbow (44); later notes name the return selection | Not written |
 | gk-u2-02 | -a first short weather story (49 to 53); -b second story (54 to 56); -a response retell (64) and model/draft returns (65 to 75) | Not written |
 | gk-u3-01 | -a living/nonliving (80/81); -b tree needs (82/83) | Not written |
