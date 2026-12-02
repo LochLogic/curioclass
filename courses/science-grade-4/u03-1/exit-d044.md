@@ -12,9 +12,7 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
-
-Invented for practice. Revise the faulty model using the rope observations about height, spacing, and tag motion.
+Invented for practice. Use the rope frames and faulty model your teacher uncovers. Repair the height, peak spacing, and tag motion. Label what travels.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

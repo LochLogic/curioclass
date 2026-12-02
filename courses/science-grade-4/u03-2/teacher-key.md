@@ -12,27 +12,35 @@ Teacher only. Keep this page away from student sheets and displays. Use each ans
 
 ## s03-X45
 
-Fabric dot moves up/down; cart dots move back/forth locally. Pattern and energy travel right through both materials.
+The fabric dot moves up and down. The cart dot moves back and forth. The pattern and energy travel right through both materials.
 
-Diagnostic letters: A.
+Two contrasting local directions. | Common onward pattern and energy. | Shape: model two kinds of local motion with onward energy travel.
+
+Meets: The fabric dot moves up and down. The cart dot moves back and forth. The pattern and energy travel right through both materials. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X46
 
-Both rings stay local. X has greater amplitude; spacing is equal. Pattern and energy travel without carrying rings to the wall.
+Both rings move near their markers. X has higher waves from rest and the same peak spacing as Y. The pattern and energy travel onward.
 
-Diagnostic letters: A, B.
+Repair both ring journeys and distinguish local motion from traveling pattern and energy. | Show greater X amplitude with equal peak spacing and cite evidence from the records. | Shape: repair two faulty ring models.
+
+Meets: Both rings move near their markers. X has higher waves from rest and the same peak spacing as Y. The pattern and energy travel onward. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X47
 
-Replace the point arrow with local up/down motion. Repeated nearby positions support this. A separate rightward arrow shows pattern and energy.
+Replace the point arrow with local up and down motion. The point changes height beside the same mark. A separate rightward arrow shows the pattern and energy traveling.
 
-Diagnostic letters: A.
+Correct the local arrow. | Cite positions beside the fixed mark and show onward pattern and energy separately. | Shape: repair a point-motion model using evidence.
+
+Meets: Replace the point arrow with local up and down motion. The point changes height beside the same mark. A separate rightward arrow shows the pattern and energy traveling. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-T46-model
 
-B and C have equal smaller amplitude than A; C alone has wider spacing. The bird stays local at both moments. Pattern and energy travel; recorded bird movement shows energy reaches its place.
+B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird.
 
-Diagnostic letters: A, B.
+Independent day 46. Revise day 47 after written feedback. First score on day 55. | Height 2: one for correct comparison of all three and one for matching marks. | Spacing 2: one for correct comparison of all three and one for matching marks. | Bird motion 2: one for each moment’s consistent local position across the model. | Energy 2: one for showing energy travels and one for tying that to the recorded bobbing. | Judge feature marks independently from the written comparisons and the energy link from the student’s stated observation.
+
+Meets: B and C have the same amplitude, lower than A’s. C alone has wider peak spacing. The bird moves locally beside its mark in both moments, less in B and C. The pattern and energy travel through the fabric. The recorded bobbing shows energy reached the bird. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-P45-motion
 

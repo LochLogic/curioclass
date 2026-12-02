@@ -208,7 +208,7 @@ C-R41-source,The ruler keeps making sound after vibration stops.,,,M,Error M: Ru
 C-R41-receiver,The silent comparison does not matter.,,,N,Error N: Silent comparison ignored in sound-caused motion.
 C-E39-heat,The cooler spoon makes its own warmth.,,,P,Error P: source-to-recipient transfer replaced by creation.
 C-P41-question,Which speed is best?,,,C,Error C: observable outcome absent.
-s03-X42,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X42,The marked material travels to the far end with a crest.,,,A,Feedback only: note the initial idea separately. It can still count as represented at both moments.
 s03-X43,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X43,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-X44,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
@@ -217,7 +217,7 @@ s03-X45,The marked material travels to the far end with a crest.,,,A,Confuses lo
 s03-X46,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X46,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-X47,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
-s03-X48,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-X48,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings. An order is needed only when several marks carry an ordered message.
 s03-X48,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
 s03-X49,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-X49,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
@@ -241,7 +241,6 @@ s03-T53-improvement,Success in one condition proves success everywhere.,,,D,Exte
 s03-T53-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T53-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-T53-voice,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E1,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
@@ -253,7 +252,6 @@ s03-E2-improvement,Success in one condition proves success everywhere.,,,D,Exten
 s03-E2-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-E2-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E2-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-E2-voice,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E3,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
 s03-E3,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E3,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
@@ -301,7 +299,7 @@ s03-P56-D,Success in one condition proves success everywhere.,,,D,Extends a clai
 s03-P56-E,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-P56-F,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-R56,Cloth stops the rain.,,,x,"Carrying diagnostic, not a unit 3 letter."
-s03-R56,Cloth is better because prettier.,,,x,"Design-evidence diagnostic, not a unit 3 letter."
+s03-R56,Cloth is better because prettier.,,,x,Design-evidence gap: gives a preference without comparing soil loss under the same rain.
 s03-K42-features,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-P43-source,No evidence is given.,,,x,Missing evidence for the named claim.
 s03-P43-receiver,No evidence is given.,,,x,Missing evidence for the named claim.
@@ -767,3 +765,11 @@ s06-X111,The beak and feathers alone do every job,,,F,Diagnose only this stated 
 s06-X112-animal,Only outside fur and legs matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X112,Only outside leaves matter,,,F,Diagnose only this stated idea; incomplete answers are not automatically this error.
 s06-X110,Our rootless cutting proves Q's root uptake,,,H,Error H: claims root uptake from a cutting that has no roots.
+s03-X50a,0010,,,E,Reads top to bottom by columns instead of left to right by rows.
+s03-X50b,A long silence separates words.,,,E,Breaks the rule that every beat has a sound.
+s03-X50b,"Tap, tap, tap.",,,E,Can be read as LOWER because there is no detectable boundary.
+s03-T53-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
+s03-E2-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
+s03-E3,All passes mean the code will work on any route.,,,D,Claims success in an untested condition instead of giving a limit and justified next test.
+s03-T53-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
+s03-E2-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
