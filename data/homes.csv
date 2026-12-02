@@ -115,7 +115,7 @@ docs/pipeline/**,source,lead,,the pipeline guide; kit and briefs
 docs/agents/**,source,lead,,agent guides and tool specs
 docs/**,source,lead,,project docs
 scripts/**,source,lead,gate.py --all,
-tools/**,source,tool builds,check_tools.py,tool sources (tool catalog frozen until the curriculum is done)
+tools/**,source,tool builds,check_tools.py,tool sources (tool catalog frozen until the curriculum is done; Recess games are open: Lemay 2026-12-02)
 kit/**,source,tool builds,,shared tool kit
 site/**,source,lead,check_site.py,site templates and assets
 library/**,source,lead,,library texts

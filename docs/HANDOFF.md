@@ -48,7 +48,7 @@ time, before more days are written.
 - **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
   published as one page per section with each day as an anchor (settled 2026-11-15, see DESK-ANSWERS).
-- **Tools**: the catalog is frozen until consolidation step 5 items 2 to 4 and 6, the Codex queue's builds included. Live tools stay live and claim no course
+- **Tools**: the catalog is frozen until consolidation step 5 items 2 to 4 and 6, the Codex queue's builds included. Recess games are not frozen (Lemay, 2026-12-02): they take outside work through `outside-ok` issues. Live tools stay live and claim no course
   coverage (BASELINE rule 26).
 
 By course: [COURSES-STATUS.md](COURSES-STATUS.md) (generated; never edit by hand). By step: the Desk Dashboard's

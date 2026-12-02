@@ -2495,3 +2495,14 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   dropped. The catalogue retag (later.csv L90 part 2) is still open.
 - **Re-baseline:** HANDOFF.md states only the current state; the older entries moved to
   docs/reviews/handoff-history-2026-12-01.md. GREEN-PLAN.md is superseded by the read stamps.
+
+## 2026-12-02: Open work for outside workers goes on GitHub Issues (Lemay, in chat)
+
+- Outside workers (people, or an AI agent such as Gemini with no repository context) find work on the GitHub issues
+  board, label `outside-ok`, because that is where a stranger looks and it sits beside the code. Each issue names its
+  goal, files in scope, what is off-limits and when it is done; the worker branches `outside/<n>-<name>` from a fresh
+  main and opens a pull request saying "Closes #n". The rules live in CONTRIBUTING.md, "Taking an issue". Course
+  content and lane work are never outside tasks; later.csv stays the lead's list, and an item moves to an issue only
+  when it is self-contained.
+- Recess games come out of the tool-catalog freeze (Lemay, "yes to all"): Tether Drift and Ripple touch are open
+  as issues. Every other tool stays frozen. Edited in place: data/homes.csv (tools/**), HANDOFF.md (Tools).
