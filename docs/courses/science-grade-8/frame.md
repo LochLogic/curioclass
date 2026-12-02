@@ -208,7 +208,7 @@ All 18 units are placed here so the three middle school frames read as one map; 
 | 6.4 Rock Cycling and Plate Tectonics | 1 to 14 | 25 | science-grade-6, unit 4 | 24 | None |
 | 6.5 Natural Hazards | 1 to 10 | 21 | science-grade-6, unit 5 | 20 | None (lesson 8, the 2022 signals lesson, is kept) |
 | 6.6 Cells and Systems | 1 to 14 | 25 | science-grade-6, unit 6 | 23 | None |
-| 7.1 Chemical Reactions and Matter | 1 to 14 | 25 | science-grade-7, unit 1 | 23 | None. Condensed: lesson 9 (2 base days to 1; its heating and gas tests become a teacher demonstration) |
+| 7.1 Chemical Reactions and Matter | 1 to 14 | 25 | science-grade-7, unit 1 | 23 | None. Condensed: lesson 9 (2 base days to 1; students interpret supplied heating and gas-test records) |
 | 7.2 Chemical Reactions and Energy | 1 to 10 | 21 | science-grade-7, unit 2 | 18 | None. Condensed: lesson 9 (3 base days to 2; the partner build from written instructions shortened) |
 | 7.3 Metabolic Reactions | 1 to 15 | 29 | science-grade-7, unit 3 | 25 | None. Condensed: lessons 7 and 12 (3 base days to 2 each; model building merged with the next lesson's opening) |
 | 7.4 Matter Cycling and Photosynthesis | 1 to 15 | 29 | science-grade-7, unit 4 | 28 | None. Added: about 1 day of synthetic-material research (MS-PS1-3) |

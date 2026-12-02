@@ -557,7 +557,7 @@ Math worksheets for Kindergarten through Grade 8 Math, then the high school cour
 | 34 | Multiply by Rotating | Practice | Polar Coordinates and Complex Plane | Multiply complex numbers in polar form and find powers with De Moivre's theorem in 8 problems. |
 | 36 | Slice the Cone | Diagram | Conic Sections | Identify the conic made by 4 plane slices of a double cone and sketch each curve. |
 | 37 | Ellipses and Hyperbolas From Equations | Practice | Conic Sections | Find the center, vertices and foci of 8 ellipses and hyperbolas and sketch 2 of them. |
-| 38 | Complete the Square to Classify | Practice | Conic Sections | Rewrite 6 general second-degree equations in standard form and classify each conic. |
+| 38 | Complete the Square to Classify | Practice | Conic Sections | Rewrite 6 second-degree equations with no xy term that represent nondegenerate real conics in standard form and classify each conic. |
 | 39 | Whispering Galleries and Satellite Dishes | Apply | Conic Sections | Use reflective focus properties to solve 4 design problems with ellipses and parabolas. |
 | 40 | Planet Orbits | Data and graphs | Conic Sections | Use real perihelion and aphelion distances for 4 planets to write ellipse equations and compute eccentricity. |
 | 41 | Precalculus Year Review | Review | Conic Sections | Solve mixed items across the course: functions, limits, trigonometry, vectors, matrices, polar form and conics. |
