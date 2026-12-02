@@ -31,7 +31,7 @@ Each day is 120 minutes in two blocks of 60. The topic block holds the reading, 
 - **A, E:** characters compared by their clothes, or two texts taken to say the same thing.
 - **AO, AP:** a vowel letter that does not match its sound, or a mapped word mis-read.
 
-Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion; there is no yard, only the class pot or the school grounds. The account names no violence, and "millions" is said in words only.
+Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion; there is no yard, only the class pot or the school grounds. The account names no violence. Describe people growing and planting seedlings together. Omit a tree count.
 
 ## Supplies
 
