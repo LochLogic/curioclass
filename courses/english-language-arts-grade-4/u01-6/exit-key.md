@@ -26,12 +26,12 @@ Source: g4-u1-01, September 7 observation from On the way home through floor was
 
 Shape: Develop an event-and-quotation explanation from a reserved literary passage.
 
-Someone shook a wet umbrella beside the bakery door. Ben imagines "a small indoor rain," making its falling water visible. Equivalent source-true explanations work. Accept paired single or double quotation marks. The source does not say that the umbrella was shaken indoors.
+A source-true event, words quoted exactly from the passage, and an explanation linking the event or quotation to the umbrella image. For example, the shaken umbrella makes drops fall on a dry floor like a little rain. Accept any supported explanation and any relevant exact quote. Missing introductory punctuation or quotation marks do not reduce this development score.
 
 - O: Ben describes an outdoor storm.
 - N: Umbrella, bakery, rain, floor.
-- W: Ben calls it "a small indoor rain.
-- AG: Ben writes "Someone shook a wet umbrella beside the bakery door."
+- O: Ben calls it "a heavy indoor rain." The wording changes the source.
+- N, partial: Ben writes "Someone shook a wet umbrella beside the bakery door." The event and exact words count. The explanation is missing.
 
 ## s01-X25
 

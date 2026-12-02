@@ -1,0 +1,162 @@
+STATUS: DONE
+Counts: applied 112, skipped 0, ripple edits 4, ripple left 27.
+
+Applied:
+- t27 #1, data/progressions/math.csv:328 [pc-conics, notes], Specified compass handling and two fixed blunt pegs for the string ellipse.
+- t27 #1, docs/courses/precalculus/frame.md:128, Specified compass handling and two fixed blunt pegs for the string ellipse.
+- t27 #1, docs/courses/precalculus/scope-and-sequence.md:85, Specified safe compass handling.
+- t27 #1, docs/courses/precalculus/scope-and-sequence.md:103, Specified two fixed blunt pegs for the string ellipse.
+- t27 #1, data/plans/precalculus/days.csv:51 [day 50, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:83 [day 82, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:133 [day 132, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:135 [day 134, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:136 [day 135, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:143 [day 142, safety], Specified safe compass handling.
+- t27 #1, data/plans/precalculus/days.csv:137 [day 136, safety], Specified two fixed blunt pegs for the string ellipse.
+- t27 #1, docs/courses/precalculus/frame.md:128, Changed the string-loop activity to use two fixed blunt pegs.
+- t27 #1, docs/courses/precalculus/frame.md:128, Changed the materials list to two fixed blunt pegs.
+- t27 #1, docs/courses/precalculus/scope-and-sequence.md:103, Changed the day 136 practice description to two fixed blunt pegs.
+- t27 #1, data/plans/precalculus/days.csv:137 [day 136, note], Changed the string-loop activity to use two fixed blunt pegs.
+- t27 #1, data/plans/precalculus/days.csv:137 [day 136, supplies], Changed the materials list to two fixed blunt pegs.
+- t27 #2, docs/courses/calculus/frame.md:111, Corrected the pair of improper integrals and the 1/x boundary case.
+- t27 #2, docs/courses/calculus/scope-and-sequence.md:124, Corrected the pair of improper integrals and the 1/x boundary case.
+- t27 #2, data/plans/calculus/days.csv:91 [day 90, goal], Corrected the comparison on [1,infinity).
+- t27 #2, data/plans/calculus/days.csv:92 [day 91, goal], Corrected the comparison on (0,1].
+- t27 #3, docs/courses/statistics/frame.md:94, Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, docs/courses/statistics/frame.md:14, Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, docs/courses/statistics/frame.md:14, Distinguished the classroom coverage target from the published survey estimate.
+- t27 #3, docs/courses/statistics/scope-and-sequence.md:5, Distinguished the classroom coverage target from the published survey estimate.
+- t27 #3, docs/courses/statistics/scope-and-sequence.md:86, Set the exact unweighted file proportion as the comparison value.
+- t27 #3, data/plans/statistics/days.csv:94 [day 93, note], Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, data/plans/statistics/days.csv:95 [day 94, note], Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, data/plans/statistics/days.csv:96 [day 95, note], Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, data/plans/statistics/days.csv:105 [day 104, note], Defined the eligible state file, random sampling, and the coverage target.
+- t27 #3, data/plans/statistics/days.csv:94 [day 93, goal], Set the exact unweighted file proportion as the comparison value.
+- t27 #3, data/plans/statistics/days.csv:96 [day 95, goal], Set the exact unweighted file proportion as the comparison value.
+- t27 #3, docs/courses/statistics/frame.md:14, Tied the two-sample comparison and conclusion to the two state files.
+- t27 #3, docs/courses/statistics/frame.md:94, Tied the two-sample comparison and conclusion to the two state files.
+- t27 #3, docs/courses/statistics/scope-and-sequence.md:151, Tied the two-sample comparison and conclusion to the two state files.
+- t27 #3, data/plans/statistics/days.csv:111 [day 110, note], Tied the two-sample comparison and conclusion to the two state files.
+- t27 #3, data/plans/statistics/days.csv:112 [day 111, note], Tied the two-sample comparison and conclusion to the two state files.
+- t27 #4, data/standards/curio-math-electives.txt:22, Added within-state and pooled comparisons using conditional percentages.
+- t27 #4, docs/courses/statistics/frame.md:88, Added within-state and pooled comparisons using conditional percentages.
+- t27 #4, docs/courses/statistics/scope-and-sequence.md:38, Added within-state and pooled comparisons using conditional percentages.
+- t27 #4, docs/courses/statistics/scope-and-sequence.md:40, Specified scoring for the two within-state comparisons, pooling, and the explanation.
+- t27 #4, data/plans/statistics/days.csv:5 [day 4, goal], Added within-state and pooled comparisons using conditional percentages.
+- t27 #4, data/plans/statistics/days.csv:17 [day 16, goal], Specified scoring for the two within-state comparisons, pooling, and the explanation.
+- t27 #5, docs/courses/statistics/frame.md:14, Specified random coin sampling within defined mint-date stocks.
+- t27 #5, docs/courses/statistics/frame.md:95, Specified random coin sampling within defined mint-date stocks.
+- t27 #5, docs/courses/statistics/scope-and-sequence.md:94, Limited one-sample t inference to the sampled stock.
+- t27 #5, docs/courses/statistics/scope-and-sequence.md:94, Specified two independent mint-date samples and the expected difference.
+- t27 #5, docs/courses/statistics/scope-and-sequence.md:98, Specified random samples for the in-class weighing days.
+- t27 #5, data/plans/statistics/days.csv:118 [day 117, note], Specified random coin sampling within defined mint-date stocks.
+- t27 #5, data/plans/statistics/days.csv:120 [day 119, note], Specified random coin sampling within defined mint-date stocks.
+- t27 #5, data/plans/statistics/days.csv:121 [day 120, note], Specified random coin sampling within defined mint-date stocks.
+- t27 #5, data/plans/statistics/days.csv:129 [day 128, note], Specified random coin sampling within defined mint-date stocks.
+- t27 #5, data/plans/statistics/days.csv:130 [day 129, note], Limited the two-sample conclusion to the sampled stocks.
+- t27 #6, data/progressions/math.csv:353 [stat-investigation-project, notes], Specified the two study designs, scope of inference, and participation safeguards.
+- t27 #7, data/plans/statistics/days.csv:105 [day 104, goal], Required comparing the test and interval using their different standard errors.
+- t27 #8, data/plans/statistics/days.csv:98 [day 97, goal], Required explaining margin differences using the survey populations and designs.
+- t27 #8, docs/courses/statistics/frame.md:14, Required explaining margin differences using the survey populations and designs.
+- t27 #9, data/progressions/math.csv:371 [calc-improper-integrals, notes], Added independent one-sided limits at an interior singularity.
+- t27 #9, docs/courses/calculus/frame.md:111, Added independent one-sided limits at an interior singularity.
+- t27 #9, docs/courses/calculus/scope-and-sequence.md:72, Added independent one-sided limits at an interior singularity.
+- t27 #9, docs/courses/calculus/scope-and-sequence.md:124, Added independent one-sided limits at an interior singularity.
+- t27 #9, data/plans/calculus/days.csv:92 [day 91, note], Added independent one-sided limits at an interior singularity.
+- t27 #9, data/plans/calculus/days.csv:93 [day 92, goal], Included an interior singularity in the assessment.
+- t27 #10, data/progressions/math.csv:368 [calc-fundamental-theorem, notes], Specified continuity and the chain rule for a moving upper limit.
+- t27 #10, data/standards/curio-math-electives.txt:57, Specified continuity and the chain rule for a moving upper limit.
+- t27 #10, docs/courses/calculus/frame.md:110, Specified continuity and the chain rule for a moving upper limit.
+- t27 #10, data/plans/calculus/days.csv:71 [day 70, goal], Added a comparison of one-sided slopes at a jump in the rate.
+- t27 #10, data/plans/calculus/days.csv:72 [day 71, goal], Specified the continuity and differentiability conditions and chain-rule factor.
+- t27 #10, data/plans/calculus/days.csv:73 [day 72, goal], Specified the continuity and differentiability conditions and chain-rule factor.
+- t27 #11, data/progressions/math.csv:382 [calc-taylor-polynomials, notes], Specified actual errors at a fixed input and accuracy justified by the remainder bound.
+- t27 #11, docs/courses/calculus/frame.md:116, Specified actual errors at a fixed input and accuracy justified by the remainder bound.
+- t27 #11, docs/courses/calculus/frame.md:20, Changed the graph or table comparison to use a fixed input across degrees.
+- t27 #11, docs/courses/calculus/frame.md:116, Changed the graph or table comparison to use a fixed input across degrees.
+- t27 #11, data/plans/calculus/days.csv:147 [day 146, goal], Changed the graph or table comparison to use a fixed input across degrees.
+- t27 #11, data/plans/calculus/days.csv:147 [day 146, note], Changed the graph or table comparison to use a fixed input across degrees.
+- t27 #12, data/progressions/math.csv:310 [pc-polynomial-complex-zeros, notes], Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, data/standards/curio-math-electives.txt:7, Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, docs/courses/precalculus/frame.md:121, Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, docs/courses/precalculus/scope-and-sequence.md:59, Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, docs/courses/precalculus/scope-and-sequence.md:115, Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, data/plans/precalculus/days.csv:22 [day 21, goal], Specified a selected cubic with a rational zero and a remaining quadratic.
+- t27 #12, data/plans/precalculus/days.csv:23 [day 22, goal], Specified a supplied nonreal zero, its conjugate, and the complete factorization.
+- t27 #12, data/plans/precalculus/days.csv:24 [day 23, goal], Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, data/plans/precalculus/days.csv:32 [day 31, goal], Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #12, data/plans/precalculus/days.csv:48 [day 47, note], Limited exact factoring tasks to cases reducible to degree at most two.
+- t27 #13, data/progressions/math.csv:328 [pc-conics, notes], Restricted classification to nondegenerate real conics with no xy term.
+- t27 #13, data/standards/curio-math-electives.txt:18, Restricted classification to nondegenerate real conics with no xy term.
+- t27 #13, docs/courses/precalculus/frame.md:128, Restricted classification to nondegenerate real conics with no xy term.
+- t27 #13, docs/courses/precalculus/scope-and-sequence.md:101, Restricted classification to nondegenerate real conics with no xy term.
+- t27 #13, data/plans/precalculus/days.csv:141 [day 140, goal], Restricted classification to nondegenerate real conics with no xy term.
+- t27 #13, data/plans/precalculus/days.csv:142 [day 141, goal], Restricted classification to nondegenerate real conics with no xy term.
+- t27 #14, data/progressions/math.csv:314 [pc-special-angles-symmetry, notes], Specified symmetry identities for real inputs and the periods of sine, cosine, and tangent.
+- t27 #14, docs/courses/precalculus/frame.md:123, Specified symmetry identities for real inputs and the periods of sine, cosine, and tangent.
+- t27 #15, data/standards/curio-math-electives.txt:11, Assigned graph features by trigonometric function, including amplitude for sine and cosine.
+- t27 #15, docs/courses/precalculus/frame.md:123, Assigned graph features by trigonometric function, including amplitude for sine and cosine.
+- t27 #15, docs/courses/precalculus/frame.md:51, Specified period, zeros, excluded inputs, and vertical asymptotes for tangent.
+- t27 #15, docs/courses/precalculus/scope-and-sequence.md:73, Assigned graph features by trigonometric function, including amplitude for sine and cosine.
+- t27 #16, data/progressions/math.csv:326 [pc-complex-polar, notes], Corrected the modulus and argument rules for positive integer powers.
+- t27 #17, docs/courses/precalculus/frame.md:15, Added model revision and reporting to the tide prediction task.
+- t27 #17, docs/courses/precalculus/frame.md:123, Added model revision and reporting to the tide prediction task.
+- t27 #17, docs/courses/precalculus/scope-and-sequence.md:71, Added model revision and reporting to the tide prediction task.
+- t27 #17, data/plans/precalculus/days.csv:64 [day 63, goal], Added model revision and reporting to the tide prediction task.
+- t27 #17, data/plans/precalculus/days.csv:64 [day 63, note], Added model revision and reporting to the tide prediction task.
+- t27 #18, data/plans/statistics/days.csv:3 [day 2, goal], Replaced measurement levels with relative-frequency denominators on day 2.
+- t27 #18, data/plans/statistics/days.csv:3 [day 2, note], Changed the day 2 source note to frequency tables and bar graphs.
+- t27 #18, docs/courses/statistics/scope-and-sequence.md:38, Replaced measurement levels with relative-frequency denominators on day 2.
+- t27 #18, docs/courses/statistics/scope-and-sequence.md:134, Replaced measurement levels with relative-frequency denominators on day 2.
+- t27 #18, data/plans/statistics/source-map.csv:4 [OS 1.3, why], Kept frequency tables and denominators and omitted measurement-level classification.
+- t27 #18, docs/courses/statistics/frame.md:156, Kept frequency tables and denominators and omitted measurement-level classification.
+- t27 #19, docs/courses/statistics/frame.md:79, Identified the Algebra II source of the normal-curve model.
+- t27 #19, docs/courses/statistics/frame.md:88, Specified normal-curve retrieval and working backward from area to cutoff.
+- t27 #19, data/plans/statistics/days.csv:13 [day 12, note], Specified normal-curve retrieval and working backward from area to cutoff.
+- t27 #20, data/progressions/math.csv:307 [pc-function-analysis, notes], Placed informal limits in Precalculus and formal limit notation in Calculus.
+
+Skipped:
+None.
+
+Ripple edits:
+- docs/courses/precalculus/frame.md:11
+- docs/worksheets/math.md:560
+- docs/agents/gap/algebra-rows.csv:98
+- docs/agents/trim/input/math.csv:560
+
+Ripple left:
+- docs/courses/precalculus/frame.md:8, t27 #1, The cleanup wording does not repeat the safety edit.
+- docs/reviews/frame-calculus-2026-11-16.md:295, t27 #2, forbidden path under docs/reviews/
+- docs/reviews/frame-calculus-2026-11-16.md:327, t27 #2, forbidden path under docs/reviews/
+- docs/reviews/gemini-fixes-sequence-calculus-2026-11-24.md:3, t27 #2, forbidden path under docs/reviews/
+- docs/reviews/sequence-calculus-gemini-2026-11-24.md:83, t27 #2, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-2026-11-16.md:63, t27 #3, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-fixes-2026-11-16.md:10, t27 #3, forbidden path under docs/reviews/
+- docs/reviews/frame-computer-science-grade-10-codex-2026-11-25.md.log:5630, t27 #4, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-2026-11-16.md:198, t27 #5, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-fixes-2026-11-16.md:16, t27 #5, forbidden path under docs/reviews/
+- docs/reviews/frame-computer-science-grade-10-codex-2026-11-25.md.log:5634, t27 #6, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-2026-11-16.md:64, t27 #8, forbidden path under docs/reviews/
+- docs/courses/precalculus/scope-and-sequence.md:61, t27 #12, The quartic practice description does not repeat an Edit line's current text.
+- docs/reviews/frame-precalculus-2026-11-16.md:123, t27 #12, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-2026-11-16.md:124, t27 #12, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-fixes-2026-11-16.md:12, t27 #12, forbidden path under docs/reviews/
+- data/plans/precalculus/source-map.csv:61, t27 #13, The source map says “the general equation,” which does not repeat an Edit line's current text.
+- docs/reviews/frame-precalculus-2026-11-16.md:70, t27 #13, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-2026-11-16.md:71, t27 #13, forbidden path under docs/reviews/
+- data/progressions/parts/math-hs.csv:78, t27 #15, The Algebra II graph description does not repeat an Edit line's current text.
+- docs/reviews/progression-math-codex-2026-11-13.md:104, t27 #15, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-2026-11-16.md:161, t27 #17, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-2026-11-16.md:162, t27 #17, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-2026-11-16.md:275, t27 #17, forbidden path under docs/reviews/
+- docs/reviews/frame-english-language-development-grades-9-to-12-codex-2026-11-25.md.log:7183, t27 #17, forbidden path under docs/reviews/
+- docs/reviews/frame-precalculus-fixes-2026-11-16.md:14, t27 #17, forbidden path under docs/reviews/
+- docs/reviews/frame-statistics-2026-11-16.md:185, t27 #19, forbidden path under docs/reviews/
+
+
+## Runner
+- Branch: lead/fix-prog-math-12
+- Changed files kept: 15
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/318
+- Auto-merge: on

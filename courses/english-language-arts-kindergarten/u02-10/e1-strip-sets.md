@@ -50,7 +50,7 @@ Thirty sentence strips, unused until day 75, for the end-mark check: each strip 
 
 ## How to use them
 
-Day 75, three prompts a child on unused strips: the teacher shows a strip, reads it aloud, and asks the child to say what the mark at the end is called. The teacher records and gives no hint.
+Day 75, three prompts per child on strips new to that child: one period, one question mark and one exclamation mark in varied order: the teacher shows a strip, reads it aloud, and asks the child to say what the mark at the end is called. The teacher records and gives no hint.
 
 ## Key (teacher)
 

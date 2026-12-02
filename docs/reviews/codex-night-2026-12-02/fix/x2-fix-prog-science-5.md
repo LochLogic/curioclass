@@ -1,0 +1,225 @@
+STATUS: DONE
+Counts: applied 56, skipped 40, ripple edits 9, ripple left 102.
+
+Applied:
+- t2-triage-v10-prog-science-5.md, finding 1, data/progressions/science.csv:64 (s5-particles, notes), Updated tasting and compression controls.
+- t2-triage-v10-prog-science-5.md, finding 1, docs/courses/science-grade-5/frame.md:47, Specified a food-only account.
+- t2-triage-v10-prog-science-5.md, finding 1, docs/courses/science-grade-5/frame.md:48, Excluded tasting investigation materials.
+- t2-triage-v10-prog-science-5.md, finding 1, docs/courses/science-grade-5/frame.md:144, Changed the sweetness example.
+- t2-triage-v10-prog-science-5.md, finding 1, docs/courses/science-grade-5/frame.md:144, Added teacher-only pumping and compression controls.
+- t2-triage-v10-prog-science-5.md, finding 2, docs/courses/science-grade-5/frame.md:48, Specified the balloon trial and open comparison.
+- t2-triage-v10-prog-science-5.md, finding 3, data/progressions/science.csv:77 (s5-design-test, notes), Specified simulated runoff and handling controls.
+- t2-triage-v10-prog-science-5.md, finding 3, data/progressions/science.csv:77 (s5-design-test, notes), Changed the catcher test to a prepared pour.
+- t2-triage-v10-prog-science-5.md, finding 3, docs/courses/science-grade-5/frame.md:49, Updated runoff, allergy and washing directions.
+- t2-triage-v10-prog-science-5.md, finding 3, docs/courses/science-grade-5/frame.md:149, Specified prepared pours and protected container edges.
+- t2-triage-v10-prog-science-5.md, finding 4, data/progressions/science.csv:66 (s5-identify-materials, notes), Specified dry circuit testing and teacher handling of warm samples.
+- t2-triage-v10-prog-science-5.md, finding 4, docs/courses/science-grade-5/frame.md:146, Added circuit, liquid and warm-sample controls.
+- t2-triage-v10-prog-science-5.md, finding 5, data/progressions/science.csv:67 (s5-new-substances, notes), Specified mixing materials and handling controls.
+- t2-triage-v10-prog-science-5.md, finding 5, docs/courses/science-grade-5/frame.md:146, Added mixing controls and a supplied iron-and-sand record.
+- t2-triage-v10-prog-science-5.md, finding 5, data/progressions/science.csv:67 (s5-new-substances, notes), Changed the iron-and-sand example to a supplied record.
+- t2-triage-v10-prog-science-5.md, finding 6, data/progressions/science.csv:68 (s5-gravity-down, notes), Added release height, soft materials and observer controls.
+- t2-triage-v10-prog-science-5.md, finding 6, docs/courses/science-grade-5/frame.md:147, Updated the plumb-line and ball demonstrations.
+- t2-triage-v10-prog-science-5.md, finding 7, data/progressions/science.csv:73 (s5-star-brightness, notes), Specified matching flashlights and a fixed screen.
+- t2-triage-v10-prog-science-5.md, finding 7, data/progressions/science.csv:73 (s5-star-brightness, notes), Added setup and lamp-swap directions.
+- t2-triage-v10-prog-science-5.md, finding 7, docs/courses/science-grade-5/frame.md:147, Changed the flashlight setup.
+- t2-triage-v10-prog-science-5.md, finding 7, docs/courses/science-grade-5/frame.md:147, Added viewing and lamp-swap controls.
+- t2-triage-v10-prog-science-5.md, finding 7, data/plans/science-grade-5/days.csv:76 (day 75, safety), Updated day 75 flashlight safety.
+- t2-triage-v10-prog-science-5.md, finding 7, data/plans/science-grade-5/days.csv:77 (day 76, safety), Updated day 76 flashlight safety.
+- t2-triage-v10-prog-science-5.md, finding 8, data/progressions/science.csv:70 (s5-plant-matter, notes), Specified protected planting and teacher-only harvest handling.
+- t2-triage-v10-prog-science-5.md, finding 8, docs/courses/science-grade-5/frame.md:145, Updated planting, harvest and compost controls.
+- t2-triage-v10-prog-science-5.md, finding 12, data/progressions/science.csv:67 (s5-new-substances, notes), Revised the property and separation comparisons.
+- t2-triage-v10-prog-science-5.md, finding 12, docs/courses/science-grade-5/frame.md:146, Revised the evidence for a new substance, including the example cited in finding 5.
+- t2-triage-v10-prog-science-5.md, finding 12, data/progressions/science.csv:67 (s5-new-substances, notes), Removed the categorical conclusion after the examples.
+- t2-triage-v10-prog-science-5.md, finding 13, data/progressions/science.csv:70 (s5-plant-matter, notes), Distinguished plant, soil and seed-yield measurements.
+- t2-triage-v10-prog-science-5.md, finding 13, docs/courses/science-grade-5/frame.md:145, Specified minerals for water-grown plants.
+- t2-triage-v10-prog-science-5.md, finding 13, docs/courses/science-grade-5/frame.md:145, Distinguished published yield from invented practice weights.
+- t2-triage-v10-prog-science-5.md, finding 14, data/progressions/science.csv:71 (s5-matter-movement, notes), Distinguished the documented case from the invented patch.
+- t2-triage-v10-prog-science-5.md, finding 14, docs/courses/science-grade-5/frame.md:145, Distinguished the documented case from the invented patch.
+- t2-triage-v10-prog-science-5.md, finding 14, data/plans/science-grade-5/days.csv:34 (day 33, goal), Updated the day 33 goal.
+- t2-triage-v10-prog-science-5.md, finding 14, data/plans/science-grade-5/days.csv:34 (day 33, shows), Updated the day 33 evidence statement.
+- t2-triage-v10-prog-science-5.md, finding 14, data/plans/science-grade-5/source-map.csv:9 (unit 2.4, days 32 33, goals), Updated the goal for days 32 and 33.
+- t2-triage-v10-prog-science-5.md, finding 15, data/progressions/science.csv:71 (s5-matter-movement, notes), Traced matter through decomposers and the environment.
+- t2-triage-v10-prog-science-5.md, finding 16, data/progressions/science.csv:72 (s5-shadows-sky, notes), Distinguished the two shadow timing methods.
+- t2-triage-v10-prog-science-5.md, finding 16, docs/courses/science-grade-5/frame.md:52, Specified a fixed stick, site and labeled method.
+- t2-triage-v10-prog-science-5.md, finding 16, docs/courses/science-grade-5/frame.md:53, Specified both timing options and the clock method limit.
+- t2-triage-v10-prog-science-5.md, finding 16, docs/courses/science-grade-5/frame.md:147, Required consistent use of the labeled method.
+- t2-triage-v10-prog-science-5.md, finding 16, docs/courses/science-grade-5/scope-and-sequence.md:171, Distinguished apparent solar noon from fixed standard time.
+- t2-triage-v10-prog-science-5.md, finding 16, docs/courses/science-grade-5/scope-and-sequence.md:171, Updated the monthly series description.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:21 (day 20, note), Updated the day 20 timing note.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:37 (day 36, note), Updated the day 36 timing note.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:54 (day 53, note), Updated the day 53 timing note.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:69 (day 68, note), Updated the day 68 timing note.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:85 (day 84, note), Updated the day 84 timing note.
+- t2-triage-v10-prog-science-5.md, finding 16, data/plans/science-grade-5/days.csv:115 (day 114, note), Updated the day 114 timing note.
+- t2-triage-v10-prog-science-5.md, finding 18, docs/courses/science-grade-5/frame.md:85, Updated the grade 3 plant investigation prerequisite.
+- t2-triage-v10-prog-science-5.md, finding 18, docs/courses/science-grade-3/frame.md:106, Updated the plant investigation description.
+- t2-triage-v10-prog-science-5.md, finding 18, docs/courses/science-grade-3/frame.md:137, Allowed an inconclusive comparison.
+- t2-triage-v10-prog-science-5.md, finding 19, data/progressions/science.csv:66 (s5-identify-materials, notes), Set the readiness check on day 44 and support on day 46.
+- t2-triage-v10-prog-science-5.md, finding 19, data/progressions/science.csv:67 (s5-new-substances, notes), Set the readiness check on day 44 and support on day 52.
+- t2-triage-v10-prog-science-5.md, finding 19, docs/courses/science-grade-5/frame.md:89, Specified day 46 for support or extension.
+- t2-triage-v10-prog-science-5.md, finding 19, docs/courses/science-grade-5/frame.md:90, Specified day 52 for support or extension before mixing.
+
+Skipped:
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/frame.md:22, edit 1 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/frame.md:23, edit 2 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/frame.md:24, edit 3 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/frame.md:194, edit 4 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/scope-and-sequence.md:196, edit 5 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 9, docs/courses/science-grade-5/scope-and-sequence.md:202, edit 6 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 10, docs/courses/science-grade-5/s03.md:165, edit 1 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 10, docs/courses/science-grade-5/s03.md:76, edit 2 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/progressions/science.csv:75 (s5-water-distribution, notes), edit 1 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/progressions/science.csv:75 (s5-water-distribution, notes), edit 2 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/frame.md:148, edit 3 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/frame.md:148, edit 4 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/scope-and-sequence.md:103, edit 5 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/scope-and-sequence.md:146, edit 6 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/s05.md:59, edit 7 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/s05.md:63, edit 8 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/s05.md:65, edit 9 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, docs/courses/science-grade-5/s05.md:69, edit 10 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/days.csv:94 (day 93, goal), edit 11 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/days.csv:94 (day 93, shows), edit 12 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/days.csv:99 (day 98, note), edit 13 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/days.csv:119 (day 118, note), edit 14 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/progressions/science.csv:75 (s5-water-distribution, notes), edit 15 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/days.csv:94 (day 93, note), edit 16 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:417 (s05-Q2a1, stem), edit 17 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:417 (s05-Q2a1, answer), edit 18 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:417 (s05-Q2a1, steps), edit 19 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:417 (s05-Q2a1, samples), edit 20 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:418 (s05-Q2a2, stem), edit 21 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:418 (s05-Q2a2, answer), edit 22 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:418 (s05-Q2a2, samples), edit 23 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:437 (s05-P93, stem), edit 24 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:437 (s05-P93, answer), edit 25 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:437 (s05-P93, steps), edit 26 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:597 (c5-E118-all, stem), edit 27 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:597 (c5-E118-all, answer), edit 28 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:597 (c5-E118-all, steps), edit 29 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 11, data/plans/science-grade-5/items.csv:597 (c5-E118-all, samples), edit 30 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 17, data/progressions/science.csv:70 (s5-plant-matter, words), edit 1 skipped: owner finding without a recorded decision.
+- t2-triage-v10-prog-science-5.md, finding 17, data/plans/science-grade-5/ledger.csv:35 (science-grade-5, s02, term, s5-plant-matter, planned, entry), edit 2 skipped: owner finding without a recorded decision.
+
+Ripple edits:
+- docs/courses/science-grade-5/s02.md:206
+- data/plans/science-grade-5/ledger.csv:78
+- docs/courses/science-grade-5/s02.md:193
+- docs/courses/science-grade-5/s02.md:209
+- docs/courses/science-grade-5/s03.md:192
+- docs/courses/science-grade-5/s04.md:195
+- docs/courses/science-grade-5/s05.md:32
+- docs/courses/science-grade-5/s06.md:209
+- docs/courses/science-grade-5/u06-5.md:77
+
+Ripple left:
+- data/progressions/parts/sci-35.csv:31, finding 1, forbidden folder name parts contains arts.
+- docs/reviews/frame-dance-grades-3-to-5-codex-2026-11-25.md.log:5576, finding 1, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5940, finding 1, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:32, finding 2, forbidden folder name parts contains arts.
+- docs/reviews/frame-science-grade-5-codex-2026-11-14.md:46, finding 2, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-3-5-fixes-2026-11-14.md:96, finding 2, forbidden path under docs/reviews/.
+- docs/courses/science-grade-5/frame.md:48, finding 3, no exact repeat, including across line wraps.
+- data/progressions/parts/sci-35.csv:44, finding 3, forbidden folder name parts contains arts.
+- docs/reviews/frame-computer-science-grade-5-codex-2026-11-25.md.log:7001, finding 3, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grades-6-to-8-codex-2026-11-25.md.log:4678, finding 3, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:33, finding 4, forbidden folder name parts contains arts.
+- data/progressions/parts/sci-35.csv:34, finding 5, forbidden folder name parts contains arts.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5944, finding 5, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:35, finding 6, forbidden folder name parts contains arts.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4479, finding 6, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5946, finding 6, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:40, finding 7, forbidden folder name parts contains arts.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4479, finding 7, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5946, finding 7, forbidden path under docs/reviews/.
+- docs/courses/science-grade-5/frame.md:49, finding 8, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/frame.md:54, finding 8, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/frame.md:55, finding 8, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/frame.md:56, finding 8, no exact repeat, including across line wraps.
+- data/progressions/parts/sci-35.csv:37, finding 8, forbidden folder name parts contains arts.
+- docs/reviews/frame-science-grade-5-2026-11-14.md:48, finding 8, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:34, finding 12, forbidden folder name parts contains arts.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5944, finding 12, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:37, finding 13, forbidden folder name parts contains arts.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4478, finding 13, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5942, finding 13, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4478, finding 14, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5942, finding 14, forbidden path under docs/reviews/.
+- data/progressions/parts/sci-35.csv:38, finding 15, forbidden folder name parts contains arts.
+- data/plans/science-grade-5/items.csv:89, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/items.csv:105, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/items.csv:128, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/items.csv:195, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/items.csv:330, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/items.csv:389, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/materials.csv:77, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/materials.csv:515, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/ledger.csv:292, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/ledger.csv:361, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/ledger.csv:450, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/ledger.csv:790, finding 16, no exact repeat, including across line wraps.
+- data/plans/science-grade-5/ledger.csv:894, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/s02.md:97, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/s03.md:98, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u02-1.md:72, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u02-1.md:110, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u02-5.md:43, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u02-5.md:117, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u03-3.md:33, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u03-3.md:93, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u06-1.md:83, finding 16, no exact repeat, including across line wraps.
+- docs/courses/science-grade-5/u06-5.md:119, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-1/d020.md:40, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-1/d020.md:109, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-1/measurement-log.md:37, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-1/practice-teacher.md:51, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/d036.md:18, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/d036.md:32, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/d036.md:108, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/harvest-log.md:32, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/harvest-log.md:38, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/teacher-keys.md:35, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/teacher-keys.md:37, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u02-5/teacher-keys.md:39, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u03-1/teacher-only-answer-keys.md:127, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u03-1/teacher-only-answer-keys.md:129, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u03-3/d053.md:28, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-1/shadow-puzzle.md:12, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-2/shadow-log.md:23, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-2/opener.md:25, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-2/teacher-only-answer-keys.md:65, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-2/teacher-only-answer-keys.md:69, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-5/d084.md:17, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-5/d084.md:33, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u04-5/check2-day84-keys.md:43, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u06-1/shadow-log.md:14, finding 16, no exact repeat, including across line wraps.
+- courses/science-grade-5/u06-5/opener.md:45, finding 16, no exact repeat, including across line wraps.
+- docs/reviews/DIGEST.md:205, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/expert-science-grade-5-u01-1-2026-11-18.md:34, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-3-5-fixes-2026-11-14.md:94, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-3-5-fixes-2026-11-14.md:142, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-3-5-fixes-2026-11-14.md:219, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-grade-5-2026-11-14.md:125, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-grade-5-2026-11-14.md:148, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/hand-list.csv:402, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4472, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4525, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4550, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4597, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4600, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/consolidation/step4-E2/census.csv:4666, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4444, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-5-codex-2026-11-25.md.log:5946, finding 16, forbidden path under docs/reviews/.
+- docs/reviews/frame-science-grade-3-2026-11-14.md:64, finding 18, forbidden path under docs/reviews/.
+- docs/reviews/frame-computer-science-grade-3-codex-2026-11-25.md.log:5390, finding 18, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-3-to-5-codex-2026-11-25.md.log:4472, finding 18, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-3-codex-2026-11-25.md.log:5546, finding 18, forbidden path under docs/reviews/.
+- docs/reviews/frame-library-and-research-skills-grade-3-codex-2026-11-25.md.log:5620, finding 18, forbidden path under docs/reviews/.
+
+
+## Runner
+- Branch: lead/fix-prog-science-5
+- Changed files kept: 13
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/296
+- Auto-merge: on

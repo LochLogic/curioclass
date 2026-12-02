@@ -1,0 +1,93 @@
+# Progression reads (runner v4, 2026-12-01). Runs after requeue.txt, ahead of every other read.
+# progx <subject> = cross-grade read, advisory (stamps nothing). prog <subject> <grade or band> = stamps each grade.
+progx science
+progx math
+progx english-language-arts
+progx social-studies
+prog science K
+prog science 1
+prog science 2
+prog science 3
+prog science 4
+prog science 5
+prog science 6
+prog science 7
+prog science 8
+prog science 9
+prog science 10
+prog science 11
+prog science 12
+prog math K
+prog math 1
+prog math 2
+prog math 3
+prog math 4
+prog math 5
+prog math 6
+prog math 7
+prog math 8
+prog math 9
+prog math 10
+prog math 11
+prog math 12
+prog english-language-arts K
+prog english-language-arts 1
+prog english-language-arts 2
+prog english-language-arts 3
+prog english-language-arts 4
+prog english-language-arts 5
+prog english-language-arts 6
+prog english-language-arts 7
+prog english-language-arts 8
+prog english-language-arts 9
+prog english-language-arts 10
+prog english-language-arts 11
+prog english-language-arts 12
+prog social-studies K
+prog social-studies 1
+prog social-studies 2
+prog social-studies 3
+prog social-studies 4
+prog social-studies 5
+prog social-studies 6
+prog social-studies 7
+prog social-studies 8
+prog social-studies 9
+prog social-studies 10
+prog social-studies 11
+prog social-studies 12
+progx arts-and-music
+progx social-and-emotional-learning
+progx health-and-pe
+progx computer-science
+progx career-and-technical-education
+progx english-language-development
+progx library-and-research-skills
+progx world-languages
+prog arts-and-music K,1,2
+prog arts-and-music 3,4,5
+prog arts-and-music 6,7,8
+prog arts-and-music 9,10,11,12
+prog social-and-emotional-learning K,1,2
+prog social-and-emotional-learning 3,4,5
+prog social-and-emotional-learning 6,7,8
+prog social-and-emotional-learning 9,10,11,12
+prog health-and-pe K,1,2
+prog health-and-pe 3,4,5
+prog health-and-pe 6,7,8
+prog health-and-pe 9,10,11,12
+prog computer-science K,1,2
+prog computer-science 3,4,5
+prog computer-science 6,7,8
+prog computer-science 9,10,11,12
+prog career-and-technical-education 8
+prog career-and-technical-education 10
+prog english-language-development K,1,2,3,4,5
+prog english-language-development 6,7,8,9,10,11,12
+prog library-and-research-skills K,1,2,3,4,5
+prog library-and-research-skills 6,7,8,9,10,11,12
+prog world-languages L1,L2
+prog world-languages L3,L4
+# Re-reads after PR #126 (science K and 1 fixes, 2026-12-02). Pull main first.
+prog science K
+prog science 1

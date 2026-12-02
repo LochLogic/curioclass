@@ -1,0 +1,31 @@
+# Cold key read, grade 4 English language arts, unit 1
+
+Run `english-language-arts-grade-4-u01-20261201-2`. I solved all 13 assigned items independently before reveal. Exposure was none. I left 0 unsolved. The locked answers agree with the content keys. Three differences in how the pages direct a teacher to administer or score the work could affect a judgment.
+
+## Findings
+
+1. **Blocking, s01-X07, page.** In `u01-2/d007.md`, the Exit directions tell the teacher to record the conventional meaning and “an action that supports it.” The exit card asks for Omar's attempts **and** Leila's help. A child could write “Practice helps you improve. Leila showed Omar a light circle” and satisfy the two marking directions while leaving out what happened when Omar practiced. The section plan and exit key use both parts. Change the teacher direction to “Record the meaning of the saying. For the evidence, look for what happened when Omar kept trying and how Leila's help changed his next attempt.” A child can give both in one sentence.
+2. **Blocking, s01-A34b-infer, data.** The prompt on day 34 lets a child use another prose detail. Both leaves are open, but the item's text reference, repeated in `u01-1/assessment-key-11.md`, names only first-person paragraph 1. A child who used Dara sliding the token for the action can then infer that Ivo feels pleased because he smiles. Only the third-person paragraph gives the smile. A marker following the printed source restriction could reject that answer. Change the reference to “both prose paragraphs” and explicitly accept a plausible feeling supported by a different detail from either version.
+3. **Blocking, s01-X07 and s01-A07-meaning, page.** Day 7's Before class directions say to keep all keys private. Its Choice workshop then directs children to use “the day answer key” to check their expression choices. At that point the exit has yet to be given, and the children still have an independent revision of the Hope response to do. The page does not identify a practice-only extract or tell the teacher which entries may be shown. The exit and assessment keys contain completed responses. Replace that workshop direction with “After the choices are saved, show only the answers to the expression choices the children just attempted. Keep the exit and poem-meaning keys with the teacher.” This concerns the conflicting directions. I did not observe a child receiving either answer.
+
+## Comparison with the locked work
+
+- **Day 6.** I saved the treasure-chest choice before opening the pocket sheet, explained how the box keeps easily lost observations, then opened the later sheet and explained both word relationships. The key accepts each response. The teacher records X06b before other examples, collects the separate X06 slip, then releases the later sheet for X06c. The relationship backup replaces the Exit box.
+- **Day 7.** My exit response used the harder pressing, Leila's light circle and the rounder but still crooked O. My two responses to Hope move from a singing bird that cheers a person to a song that endures a storm. They supply the figurative meaning and a quality supported by the poem. The actual meaning sheet has spaces for both versions and written feedback. I supplied my own responses and used no invented teacher comment.
+- **Day 9.** Mina kneeling in line 5 qualifies as an explicit action. The question in line 4 separately supports nervousness. The offer of help and the signed name support a theme about kindness and responsibility. My summary follows the spill through the speaker's decision to sign. For A09d I explained why asking about witnesses shows worry. The key judges that connection separately and assigns accuracy of the detail to A09a-infer only. The numbered N9 is in the unit plan. The class and home directions save Side 1 before the other texts.
+- **Day 34.** Giving the token and leaving the line are explicit. Gripping the token supports eagerness for another turn. Dara tells her wish, and the outside narrator adds Ivo's smile. The narration key accepts that comparison without requiring pronoun labels. Both prose responses and the comparison are collected before verse, scene or performance.
+- I compared all 13 prompts, keys, scoring steps, samples and listed wrong answers. The wrong answers miss the requested evidence, meaning or relationship. No page was withheld in the reveal, and the packet named no pictures. I found no small faults.
+
+## Blind-read record and limits
+
+Before reveal I opened `docs/pipeline/briefs/key-read.md` and this run's `packet.md` and `answers.csv` under `_scratch/keyread/english-language-arts-grade-4-u01-20261201-2/`. The job was supplied in chat. The packet included the supplied directions from `_scratch/keyread/directions-english-language-arts-grade-4-u01-held.md` and excerpts from three held readings. I did not open the directions or the held manuscripts separately.
+
+Under `courses/english-language-arts-grade-4/`, these were all the pages shown before reveal, including packet-only copies:
+
+- Through both the packet and `view --for`: `u01-2/d006.md`, `u01-2/d007.md`, `u01-2/d009.md`, `u01-2/exit-cards.md`, `u01-8/d034.md`.
+- Through `view --for`: `u01-2/reading-006.md`, `u01-2/reading-006-later.md`, `u01-2/reading-007.md`, `u01-2/meaning-record.md`, `texts/g4-u1-05.md`.
+- In the packet only: `u01-1/assessment-pages.md`, `u01-2/extra-records.md`, `u01-8/assessment-034.md`. These are replacement forms. I solved using the assigned primary forms.
+
+**Reader error.** I displayed the whole packet in one read. That displayed the later embedded passages before earlier responses were saved, contrary to the directions to read the groups in stages. I then solved and saved the groups in order. The later embedded passages contained no answer to an earlier item. I opened the separate day 6 later commentary only after saving X06 and opened the keys only after verifying the final CSV. My first attempt to save X06b had a quoting error and wrote nothing. The corrected save succeeded. I found no error in my locked content answers.
+
+This was a named-item recheck. I did not check other items, unit-wide reuse, external sources, every earlier day for passage exposure, or actual classroom performance or papers. I did not verify a rendered day answer key. No unit-level open point was supplied.

@@ -4,9 +4,9 @@ course: english-language-arts-grade-4
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only after the day 10 exit is collected. Print in 14-point type, at most two sides. Preserve source punctuation and verse line breaks. Source g4-u1-01, whole January 13.
+teacher_note: Release only after every actual X10 exchange is complete, in class or at home. The planned release is day 11. Print in 14-point type, at most two sides. Preserve source punctuation and verse line breaks. Source g4-u1-01, whole January 13.
 ---
-# Day 10 later reading
+# Later reading
 
 ## January 13: The chair pulled back
 

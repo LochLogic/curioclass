@@ -15,17 +15,17 @@ Never use these completed responses as practice models.
 
 ## s01-A34b-evidence
 
-Text: g4-u1-lt; whole set and performance
+Text: g4-u1-lt; one feature from the student's A34b-form response; prose, verse or scene
 
-Prompt: Reading evidence, 34b: scored from your saved answers. Write nothing here.
+Prompt: Explain how one feature you named helps tell the story.
 
-Answer: Accurate details from the actual prose, verse, scene or performance support the saved answers. Locations are useful but not required.
+Answer: Any defensible explanation of how the feature the child named helps present an event, character, feeling or effect in this story.
 
-Look for: same responses | no new sitting | Component record scored from saved work; students write nothing.
+Look for: Keep dated A34b-form and A34b-evidence together. Judge the explanation with the version of the form answer it addresses. If only form changes, keep an eligible explanation with the matching earlier form response. If only evidence changes, pair the independent revision with the form response it actually uses. If both change, use the revised pair when they match. Leave evidence pending when no matching eligible pair exists. | share the six-minute form block | Judge the connection to the story. Record feature accuracy only under A34b-form. | feedback 34, revise 37, score 38
 
-Samples: Direction 2 requires waiting, so the early slide changes timing. | The scene says Ivo takes the token by force.
+Samples: The scene directions show Dara gripping the token. On stage that helps us see that giving it away is hard for her. | The scene has directions. They tell us what happens in a different story.
 
-Wrong: The scene says Ivo takes the token by force. (O).
+Wrong: The scene has directions. They tell us what happens in a different story. (A).
 
 ## s01-A35-theme
 
@@ -59,13 +59,13 @@ Wrong: I enjoy snowball fights. (C).
 
 Text: g4-u1-02; reserved Dust of Snow, lines 1 to 8
 
-Prompt: Describe the encounter using several details about the speaker, place, and action.
+Prompt: Explain how two details help you picture where the speaker is.
 
-Answer: Speaker regrets day; crow shakes snow from a hemlock down onto speaker, whose mood changes. Speaker need not be poet.
+Answer: Explains how two details help locate the speaker in the encounter. Accept a supported account of the speaker's position relative to the tree, crow or falling snow.
 
-Look for: connected speaker/setting/event details | six minutes | feedback 35, revise 37, score 38
+Look for: Judge how two details work together to help locate the speaker, using the child's account. Score the main event and outcome in A35-summary only. If the same event mistake recurs, judge the descriptive connection using the child's account. | six minutes | feedback 35, revise 37, score 38
 
-Samples: The speaker regrets the day. Snow from the crow in a hemlock changes the mood. | The speaker is brave.
+Samples: Snow shakes down from the tree and lands on the speaker. Those details put the speaker below the branches. | The speaker is brave.
 
 Wrong: The speaker is brave. (D).
 
@@ -173,13 +173,13 @@ Text: g4-u1-01 g4-u1-lt g4-u1-02; literature folder and reserved poem
 
 Prompt: Reading range, 35: scored from your dated reading folder. Write nothing here.
 
-Answer: Accurate prose/drama/poetry understanding with actual support recorded; evidence toward range, never full-band certification.
+Answer: Use the dated N9, The Last Token and Dust of Snow records to identify comprehension across prose, scene and verse. Carry over component evidence, including actual support. Do not assign another error for any answer. A missing genre sample or missing support record stays pending.
 
-Look for: dated N9, D34b prose and scene, and Dust of Snow responses; accurate understanding of each form, with support recorded; locations not required | no new sitting | Component record scored from saved work; students write nothing.
+Look for: Use retained dated responses and their existing component judgments with help recorded | no new sitting | Use the dated N9, The Last Token and Dust of Snow records to identify comprehension across prose, scene and verse. Carry over component evidence, including actual support. Do not assign another error for any answer. A missing genre sample or missing support record stays pending.
 
-Samples: Observer: accurate responses across forms, with help recorded. | The crow is Ben in the classroom.
+Samples: Observer: prose, scene and verse were each understood; classroom prompts were recorded separately. | Only the poem has been read, so the folder proves all three forms.
 
-Wrong: The crow is Ben in the classroom. (A).
+Wrong: Only the poem has been read, so the folder proves all three forms. (A).
 
 ## s01-A36a-fact
 

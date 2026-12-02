@@ -17,6 +17,8 @@ States, in workflow order (the Desk colors each; stamp.STRICT is on since 2026-1
   .  to do                     a  being written (under way)       w  written, waiting for a read
   f  its latest read failed    c  changed since its read passed   d  read passed on this exact text (green)
   e  on file from before the 2026-11-13 plan (to be re-read in its turn)
+Work in flight after a failed read (2026-12-02, stamp.work()), parts of f in workflow order:
+  f  read failed, not triaged yet    t  triaged, fix to come    p  fix PR open    r  fix merged, waiting for a re-read
 A unit plan, frame, scope and sequence, progression grade or day is d only while its stamp holds (scripts/stamp.py),
 else w or c. A section is d only with a recorded key pass (keyread.py status), f when its unit's latest key read
 failed, c when items changed since a pass, w when its plan data is in but no pass is on record.
@@ -480,10 +482,35 @@ def _kind(f_):
 _by = {}
 for f_, d_ in _first.items():
     _by.setdefault(d_, {'units': 0, 'sections': 0, 'days': 0})[_kind(f_)] += 1
-history = [[d_, _by[d_]['units'], _by[d_]['sections'], _by[d_]['days']] for d_ in sorted(_by)]
+# where the read work went each day (2026-12-02): reads filed (runner reports, by the day they landed in git), how many
+# of them failed, triages filed and fix PRs merged (merge commits of lead/fix-* branches)
+_added = stamp._first_added()
+for f_, (res_, _n) in stamp.footer_reports().items():
+    if f_ in _added:
+        _w = _by.setdefault(_added[f_], {'units': 0, 'sections': 0, 'days': 0})
+        _w['reads'] = _w.get('reads', 0) + 1
+        _w['fails'] = _w.get('fails', 0) + (res_ == 'fail')
+for _t, (f_, _n) in stamp.triage().items():
+    if f_ in _added:
+        _w = _by.setdefault(_added[f_], {'units': 0, 'sections': 0, 'days': 0})
+        _w['triages'] = _w.get('triages', 0) + 1
+for _ln in subprocess.run(['git', 'log', '--merges', '--format=%cs %s'], cwd=ROOT, capture_output=True, text=True,
+                          encoding='utf-8').stdout.splitlines():
+    if re.search(r'from \S+/lead/fix-', _ln):
+        _w = _by.setdefault(_ln[:10], {'units': 0, 'sections': 0, 'days': 0})
+        _w['fixes'] = _w.get('fixes', 0) + 1
+REPO_ = 'https://github.com/LochLogic/curioclass/blob/main/'
+history = [[d_, _by[d_]['units'], _by[d_]['sections'], _by[d_]['days'], _by[d_].get('reads', 0),
+            _by[d_].get('fails', 0), _by[d_].get('triages', 0), _by[d_].get('fixes', 0)] for d_ in sorted(_by)]
+# the bubble of a node whose latest read failed: its report, triage and open fix PR
+work = {}
+for n_ in stamp.latest():
+    w_ = stamp.work_info(n_)
+    if w_:
+        work[n_] = [REPO_ + w_[0], [REPO_ + w_[1][0], w_[1][1]] if w_[1] else None, list(w_[2]) if w_[2] else None]
 REPO = 'https://github.com/LochLogic/curioclass/blob/main/'
 flinks = {n_: [v_[0], REPO + v_[1].replace(os.sep, '/')] for n_, v_ in flinks.items()}
-out = dict(names=names, links=flinks, at=datetime.datetime.now().isoformat(timespec='minutes'), bands=bands, later=later, health=health, history=history, about=ABOUT, info=info, found=found,
+out = dict(names=names, links=flinks, at=datetime.datetime.now().isoformat(timespec='minutes'), bands=bands, later=later, health=health, history=history, work=work, about=ABOUT, info=info, found=found,
            note='From docs/COURSE-RUN.md (draft 3): seven stages, the same for every subject. Day and unit counts marked "about" are estimates until each course frame sets them.')
 io.open(sys.argv[1], 'w', encoding='utf-8').write(json.dumps(strip_cells(out), separators=(',', ':')))
 # A Desk document holds at most 256 KB, so the plan also goes out as parts: <out>.parts/plan-c<i>.json, each

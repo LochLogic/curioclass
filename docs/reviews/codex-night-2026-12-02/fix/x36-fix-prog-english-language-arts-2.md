@@ -1,0 +1,318 @@
+STATUS: DENIED
+Counts: applied 0, skipped 199, ripple edits 0, ripple left 93.
+
+T30 is t30-triage-v33-prog-english-language-arts-2.md. Counts use one entry per Edit instruction and one entry per cited ripple file and line group in an align finding.
+
+The baseline day check could not import markdown. While locating another Python installation, the following read-only lookup was denied. Work stopped before the first curriculum edit.
+
+Command: Get-ChildItem -LiteralPath 'C:\Users\Cory' -Directory -Name -Force | Where-Object { $_ -match 'venv|python|conda|cache|local|uv|codex' }
+Error: Get-ChildItem : Access to the path 'C:\Users\Cory' is denied. UnauthorizedAccessException (DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand).
+
+Applied:
+None.
+
+Skipped:
+- T30, finding 1, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:29. Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/days.csv:125 (day=124, goal). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/days.csv:125 (day=124, shows). Stopped before writing after the denied command.
+- T30, finding 1, docs/courses/english-language-arts-grade-2/frame.md:173. Stopped before writing after the denied command.
+- T30, finding 1, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:137. Stopped before writing after the denied command.
+- T30, finding 1, docs/courses/english-language-arts-grade-2/s04.md:343. Stopped before writing after the denied command.
+- T30, finding 1, docs/courses/english-language-arts-grade-2/s04.md:337. Stopped before writing after the denied command.
+- T30, finding 1, courses/english-language-arts-grade-2/texts/g2-u4-04.md:15. Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, title). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, author). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, citation). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, difficulty). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, why). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, status). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/sources.csv:93 (source_id=g2-u4-04, note). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/source-map.csv:112 (source=EL G2 M4 U1 L4, why). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/source-map.csv:113 (source=EL G2 M4 U1 L5, why). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/source-map.csv:114 (source=EL G2 M4 U1 L6, why). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/days.csv:120-158 (day=119-157, note). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/days.csv:125 (day=124, note). Stopped before writing after the denied command.
+- T30, finding 1, courses/english-language-arts-grade-2/u04-2/script-in-colours-day-124.md:14. Stopped before writing after the denied command.
+- T30, finding 1, courses/english-language-arts-grade-2/u04-2/beliefs-table-day-124.md:10. Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/ledger.csv:1328 (where=u04-2, day=124, kind=text, entry). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/ledger.csv:414 (where=u04-2, day=blank, kind=text, entry). Stopped before writing after the denied command.
+- T30, finding 1, courses/english-language-arts-grade-2/u04-2/d124.md:41. Stopped before writing after the denied command.
+- T30, finding 1, courses/english-language-arts-grade-2/u04-2/d125.md:40. Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, stem). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, answer). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, steps). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, samples). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, stem). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, answer). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, steps). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, samples). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, text_ref). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:408 (item_id=s04-X124, needs_text). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, text_ref). Stopped before writing after the denied command.
+- T30, finding 1, data/plans/english-language-arts-grade-2/items.csv:409 (item_id=s04-X124b, needs_text). Stopped before writing after the denied command.
+- T30, finding 2, data/progressions/ela.csv:64 (skill_id=e2-prefixes-suffixes, notes). Stopped before writing after the denied command.
+- T30, finding 2, docs/courses/english-language-arts-grade-2/s03.md:243. Stopped before writing after the denied command.
+- T30, finding 2, docs/courses/english-language-arts-grade-2/s03.md:237. Stopped before writing after the denied command.
+- T30, finding 2, docs/courses/english-language-arts-grade-2/s03.md:239. Stopped before writing after the denied command.
+- T30, finding 2, docs/courses/english-language-arts-grade-2/s03.md:240. Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:277 (item_id=s03-A33, stem). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:277 (item_id=s03-A33, answer). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:277 (item_id=s03-A33, steps). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:277 (item_id=s03-A33, samples). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:360 (item_id=s03-A33, shown). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:360 (item_id=s03-A33, note). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:278 (item_id=s03-A34, stem). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:278 (item_id=s03-A34, answer). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:278 (item_id=s03-A34, steps). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:278 (item_id=s03-A34, samples). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:361 (item_id=s03-A34, shown). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:361 (item_id=s03-A34, note). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:287 (item_id=s03-A43, stem). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:287 (item_id=s03-A43, answer). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:287 (item_id=s03-A43, steps). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:287 (item_id=s03-A43, samples). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:372 (item_id=s03-A43, shown). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:372 (item_id=s03-A43, note). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:288 (item_id=s03-A44, stem). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:288 (item_id=s03-A44, answer). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:288 (item_id=s03-A44, steps). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:288 (item_id=s03-A44, samples). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:373 (item_id=s03-A44, shown). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:373 (item_id=s03-A44, note). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:293 (item_id=s03-A49, stem). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:293 (item_id=s03-A49, answer). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:293 (item_id=s03-A49, steps). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/items.csv:293 (item_id=s03-A49, samples). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:379 (item_id=s03-A49, shown). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:379 (item_id=s03-A49, note). Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-8/d102.md:52. Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-8/d102.md:109. Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:360 (item_id=s03-A33, error). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:361 (item_id=s03-A34, error). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:372 (item_id=s03-A43, error). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:373 (item_id=s03-A44, error). Stopped before writing after the denied command.
+- T30, finding 2, data/plans/english-language-arts-grade-2/wrongs.csv:379 (item_id=s03-A49, error). Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-5/d092.md:55. Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-5/d092.md:55. Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-5/d093.md:51. Stopped before writing after the denied command.
+- T30, finding 2, courses/english-language-arts-grade-2/u03-9/d107.md:56. Stopped before writing after the denied command.
+- T30, finding 2, docs/courses/english-language-arts-grade-2/s03.md:243. Stopped before writing after the denied command.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:145. Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:151. Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:153. Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:71. Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:123. Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, title). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, author). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, citation). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, why). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, status). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:106 (source_id=g2-u4-chk-v12, note). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, title). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, author). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, citation). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, why). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, status). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/sources.csv:111 (source_id=g2-u4-chk-v34, note). Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:170. Owner decision not supplied.
+- T30, finding 3, docs/courses/english-language-arts-grade-2/s04.md:180. Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:437 (item_id=s04-A6, stem). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:437 (item_id=s04-A6, answer). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:438 (item_id=s04-A7, stem). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:438 (item_id=s04-A7, answer). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:439 (item_id=s04-A8, stem). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:439 (item_id=s04-A8, answer). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:466 (item_id=s04-A35, stem). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:466 (item_id=s04-A35, answer). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:467 (item_id=s04-A36, stem). Owner decision not supplied.
+- T30, finding 3, data/plans/english-language-arts-grade-2/items.csv:467 (item_id=s04-A36, answer). Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:215. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:29. Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:507 (item_id=s04-A76, stem). Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:31. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:216. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:35. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:217. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:37. Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:525 (item_id=s04-A94, stem). Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:39. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:218. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:41. Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:534 (item_id=s04-A103, stem). Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-oral.md:43. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:224. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:224. Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:512 (item_id=s04-A81, stem). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:530 (item_id=s04-A99, stem). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:510 (item_id=s04-A79, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:512 (item_id=s04-A81, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:530 (item_id=s04-A99, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:510 (item_id=s04-A79, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:512 (item_id=s04-A81, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:530 (item_id=s04-A99, samples). Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:201. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:203. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:204. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr25.md:14. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr25.md:34. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr25.md:38. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr25.md:46. Owner decision not supplied.
+- T30, finding 4, docs/courses/english-language-arts-grade-2/s04.md:208. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr23.md:38. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp23.md:22. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr26.md:30. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr26.md:34. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp25.md:22. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp26.md:22. Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:513 (item_id=s04-A82, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:513 (item_id=s04-A82, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:514 (item_id=s04-A83, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:514 (item_id=s04-A83, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:531 (item_id=s04-A100, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:531 (item_id=s04-A100, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:532 (item_id=s04-A101, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:532 (item_id=s04-A101, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:541 (item_id=s04-A110, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:541 (item_id=s04-A110, samples). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:533 (item_id=s04-A102, stem). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:533 (item_id=s04-A102, answer). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:533 (item_id=s04-A102, steps). Owner decision not supplied.
+- T30, finding 4, data/plans/english-language-arts-grade-2/items.csv:533 (item_id=s04-A102, samples). Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr23.md:14. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp23.md:14. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-cr26.md:14. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp26.md:14. Owner decision not supplied.
+- T30, finding 4, courses/english-language-arts-grade-2/texts/g2-u4-fp25.md:14. Owner decision not supplied.
+- T30, finding 5, docs/courses/english-language-arts-grade-2/s02.md:125. Stopped before writing after the denied command.
+- T30, finding 5, courses/english-language-arts-grade-2/texts/g2-u2-probes.md:42. Stopped before writing after the denied command.
+- T30, finding 5, docs/courses/english-language-arts-grade-2/s02.md:125. Stopped before writing after the denied command.
+- T30, finding 6, data/progressions/ela.csv:68 (skill_id=e2-wh-questions, notes). Stopped before writing after the denied command.
+- T30, finding 7, data/progressions/ela.csv:64 (skill_id=e2-prefixes-suffixes, notes). Stopped before writing after the denied command.
+- T30, finding 8, docs/courses/english-language-arts-grade-2/s03.md:201. Stopped before writing after the denied command.
+- T30, finding 8, data/progressions/ela.csv:78 (skill_id=e2-word-strategies, notes). Stopped before writing after the denied command.
+- T30, finding 9, docs/courses/english-language-arts-grade-2/frame.md:127. Stopped before writing after the denied command.
+- T30, finding 9, docs/courses/english-language-arts-grade-2/frame.md:128. Stopped before writing after the denied command.
+- T30, finding 9, data/progressions/ela.csv:64 (skill_id=e2-prefixes-suffixes, notes). Stopped before writing after the denied command.
+- T30, finding 9, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:107. Stopped before writing after the denied command.
+- T30, finding 9, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:107. Stopped before writing after the denied command.
+- T30, finding 9, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:119. Stopped before writing after the denied command.
+- T30, finding 9, courses/english-language-arts-grade-2/texts/g2-u3-cr19.md:10. Stopped before writing after the denied command.
+- T30, finding 9, data/plans/english-language-arts-grade-2/days.csv:39-43 (day=38-42, note). Stopped before writing after the denied command.
+- T30, finding 9, data/plans/english-language-arts-grade-2/days.csv:54-58 (day=53-57, note). Stopped before writing after the denied command.
+- T30, finding 9, data/plans/english-language-arts-grade-2/days.csv:59-63 (day=58-62, note). Stopped before writing after the denied command.
+- T30, finding 9, data/plans/english-language-arts-grade-2/days.csv:109-113 (day=108-112, note). Stopped before writing after the denied command.
+- T30, finding 10, docs/courses/english-language-arts-grade-2/frame.md:129. Stopped before writing after the denied command.
+- T30, finding 10, docs/courses/english-language-arts-grade-2/scope-and-sequence.md:131. Stopped before writing after the denied command.
+- T30, finding 10, courses/english-language-arts-grade-2/texts/g2-u4-cr24.md:14. Stopped before writing after the denied command.
+- T30, finding 10, courses/english-language-arts-grade-2/texts/g2-u4-fp24.md:14. Stopped before writing after the denied command.
+- T30, finding 10, data/plans/english-language-arts-grade-2/days.csv:140-144 (day=139-143, note). Stopped before writing after the denied command.
+- T30, finding 10, courses/english-language-arts-grade-2/u04-6/d139.md:57. Stopped before writing after the denied command.
+- T30, finding 11, data/progressions/ela.csv:83 (skill_id=e2-informative, notes). Stopped before writing after the denied command.
+- T30, finding 12, data/progressions/ela.csv:77 (skill_id=e2-connections-series, notes). Stopped before writing after the denied command.
+- T30, finding 13, data/progressions/ela.csv:86 (skill_id=e2-research, notes). Stopped before writing after the denied command.
+- T30, finding 14, data/progressions/ela.csv:88 (skill_id=e2-tell-and-record, notes). Stopped before writing after the denied command.
+
+Ripple edits:
+None.
+
+Ripple left:
+- courses/english-language-arts-grade-2/texts/g2-u4-04.md:2,5,7,10-15,18-58,63 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/beliefs-table-day-124.md:10 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/cards-exits-123-125.md:14-15 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/d124.md:11,13,29,33,37,41,45,49,73,77,81-82,89,93,97 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/d125.md:10,24,36,40,44,84,86,92,96,100,110,112 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/opener.md:21 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/picture-cards-days-123-125.md:13 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-2/script-in-colours-day-124.md:14 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-8/d149.md:18 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/days.csv:120-158 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/errors.csv:100 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/handbacks.csv:171-172 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/items.csv:408-409 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/ledger.csv:414,417,1328-1329,1339 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/materials.csv:219 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/source-map.csv:112-114 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/sources.csv:93 (finding 1). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/wrongs.csv:530-531 (finding 1). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/frame.md:129,173 (finding 1). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s04.md:18,115,337,343,351-389,402,428 (finding 1). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/scope-and-sequence.md:29,137 (finding 1). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u04-2.md:11,15-16,32,40-41,51,83-87,108,125,136,140,144,149 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-10/d155.md:10 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-4/d129.md:11 (finding 1). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-4/d131.md:10 (finding 1). Stopped before writing after the denied command.
+- data/plans/defects.csv:1955 (finding 1). Stopped before writing after the denied command.
+- data/plans/ela-texts.csv:198 (finding 1). Stopped before writing after the denied command.
+- docs/reviews/claude-lens-sources-english-language-arts-grade-2-s04-2026-11-17.md:5 (finding 1). Forbidden review record.
+- docs/reviews/frame-computer-science-grade-2-codex-2026-11-25.md.log:5028 (finding 1). Forbidden review record.
+- docs/reviews/frame-ela-k-2-fixes-2026-11-14.md:95,174 (finding 1). Forbidden review record.
+- docs/reviews/frame-english-language-arts-grade-2-2026-11-14.md:198 (finding 1). Forbidden review record.
+- docs/reviews/frame-library-and-research-skills-grade-2-codex-2026-11-25.md.log:4355 (finding 1). Forbidden review record.
+- docs/reviews/frame-theater-grades-k-to-2-codex-2026-11-25.md.log:5824 (finding 1). Forbidden review record.
+- docs/reviews/sequence-english-language-arts-grade-2-2026-11-14.md:162 (finding 1). Forbidden review record.
+- docs/reviews/units-read-english-language-arts-grade-2-2026-11-24.md:24,73 (finding 1). Forbidden review record.
+- courses/english-language-arts-grade-2/u03-5/d092.md:55,94 (finding 2). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u03-5/d093.md:51 (finding 2). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u03-8/d102.md:52,109 (finding 2). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u03-9/d107.md:56 (finding 2). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/items.csv:277-278,287-288,293 (finding 2). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/wrongs.csv:360-361,372-373,379 (finding 2). Stopped before writing after the denied command.
+- data/progressions/ela.csv:64 (finding 2). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s03.md:237,239-240,243 (finding 2). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u03-5.md:31 (finding 2). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u03-8.md:33 (finding 2). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u03-9.md:33 (finding 2). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/errors.csv:75,93 (finding 2). Stopped before writing after the denied command.
+- data/progressions/parts/ela-k2.csv:64 (finding 2). Reference only in the triage report.
+- courses/english-language-arts-grade-2/texts/g2-u2-probes.md:42 (finding 5). Stopped before writing after the denied command.
+- data/progressions/parts/ela-k2.csv:68 (finding 6). Reference only in the triage report.
+- data/progressions/ela.csv:64 (finding 7). Stopped before writing after the denied command.
+- docs/reviews/DIGEST.md:608 (finding 7). Forbidden review record.
+- docs/reviews/progression-ela-2026-11-13.md:55,156 (finding 7). Forbidden review record.
+- docs/reviews/progression-ela-fixes-2026-11-13.md:11,40 (finding 7). Forbidden review record.
+- data/progressions/ela.csv:78 (finding 8). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s03.md:201 (finding 8). Stopped before writing after the denied command.
+- data/progressions/parts/ela-k2.csv:78 (finding 8). Reference only in the triage report.
+- courses/english-language-arts-grade-2/texts/g2-u3-cr19.md:10 (finding 9). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u02-2/d038.md:59 (finding 9). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u02-5/d053.md:61 (finding 9). Stopped before writing after the denied command.
+- data/plans/ela-texts.csv:175 (finding 9). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/days.csv:39-43,54-63,109-113 (finding 9). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/ledger.csv:363,1776 (finding 9). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/source-map.csv:191-195,206-215,269-273 (finding 9). Stopped before writing after the denied command.
+- data/progressions/ela.csv:64 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/frame.md:127-128 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s02.md:389-393,404-413 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s03.md:474-478 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/scope-and-sequence.md:107,119 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u02-2.md:15,82 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u03-10.md:18,186 (finding 9). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u03-9.md:17,169 (finding 9). Stopped before writing after the denied command.
+- data/progressions/parts/ela-k2.csv:64 (finding 9). Reference only in the triage report.
+- docs/reviews/frame-computer-science-grade-2-codex-2026-11-25.md.log:5026-5027 (finding 9). Forbidden review record.
+- docs/reviews/frame-library-and-research-skills-grade-2-codex-2026-11-25.md.log:4353-4354 (finding 9). Forbidden review record.
+- docs/reviews/frame-theater-grades-k-to-2-codex-2026-11-25.md.log:5823 (finding 9). Forbidden review record.
+- courses/english-language-arts-grade-2/texts/g2-u4-cr24.md:10,14 (finding 10). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/texts/g2-u4-fp24.md:14 (finding 10). Stopped before writing after the denied command.
+- courses/english-language-arts-grade-2/u04-6/d139.md:57 (finding 10). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/days.csv:140-144 (finding 10). Stopped before writing after the denied command.
+- data/plans/english-language-arts-grade-2/source-map.csv:311-315 (finding 10). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/frame.md:129 (finding 10). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/s04.md:371-375 (finding 10). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/scope-and-sequence.md:131 (finding 10). Stopped before writing after the denied command.
+- docs/courses/english-language-arts-grade-2/u04-6.md:98 (finding 10). Stopped before writing after the denied command.
+- docs/reviews/frame-computer-science-grade-2-codex-2026-11-25.md.log:5028 (finding 10). Forbidden review record.
+- docs/reviews/frame-library-and-research-skills-grade-2-codex-2026-11-25.md.log:4355 (finding 10). Forbidden review record.
+- docs/reviews/frame-theater-grades-k-to-2-codex-2026-11-25.md.log:5824 (finding 10). Forbidden review record.
+- data/progressions/parts/ela-k2.csv:83 (finding 11). Reference only in the triage report.
+- data/progressions/parts/ela-k2.csv:77 (finding 12). Reference only in the triage report.
+- data/progressions/parts/ela-k2.csv:86 (finding 13). Reference only in the triage report.
+- data/progressions/ela.csv:73 (finding 14). Stopped before writing after the denied command.
+- data/progressions/parts/ela-k2.csv:73,88 (finding 14). Reference only in the triage report.
+
+
+## Runner
+- Branch: lead/fix-prog-english-language-arts-2
+- Changed files kept: 0
+- Reverted (outside the allowed files or forbidden): none
+- No commit (nothing changed).

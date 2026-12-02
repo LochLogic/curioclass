@@ -19,13 +19,13 @@ Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1
 
 Prompt: Task, purpose and audience, 17: scored from your retained work. Write nothing here.
 
-Answer: orders/develops an informative explanation for the unfamiliar reader. Other grounded responses work.
+Answer: Orients a reader new to the notebook by identifying a source, person, or event in context where needed. Record topic, grouping, factual accuracy and conclusion in their own components.
 
-Look for: orders/develops an informative explanation for the unfamiliar reader | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: Assess unfamiliar-reader context in the shared paragraph | feedback 17, revise 18, score 19
 
-Samples: Subject and sources are named before their connection is explained. | Unintroduced scraps leave the reader guessing.
+Samples: Ben keeps a notebook of poems, and Mina is a reader who responds to one. | As you know, she liked that part.
 
-Wrong: Unintroduced scraps leave the reader guessing. (N).
+Wrong: As you know, she liked that part. (AE).
 
 ## s01-A17-evidence
 
@@ -33,19 +33,19 @@ Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1
 
 Prompt: Literary evidence, paragraph: scored from your paragraph. Write nothing here.
 
-Answer: Accurate details from both N9/N13 support inspiration.
+Answer: Each entry contributes a detail that the writer connects to what inspires Ben. Accept defensible explanations that show the influence, using the child's own details.
 
-Look for: same D17a sitting/feedback/revision schedule | accurate source references
+Look for: Use the retained paragraph, no separate task | Judge how the child's selected detail from each entry explains Ben's inspiration. Record source accuracy under A17-develop only. If the saved response omits the detail or claim needed for this judgment, leave it pending. | feedback 17, revise 18, score 19
 
-Samples: In The Tray, Mina helps gather spilled seeds. In A Whole Afternoon, her response to the seed line prompts Ben to notice ordinary details. | His teacher ordered a prize-winning poem.
+Samples: Ben writes about spilled seeds after seeing them scatter. Mina's response to his line leads him to notice the sounds and textures around him. | There were spilled seeds and Mina spoke. That proves cold weather inspires Ben.
 
-Wrong: His teacher ordered a prize-winning poem. (O).
+Wrong: There were spilled seeds and Mina spoke. That proves cold weather inspires Ben. (A).
 
 ## s01-A27-topic
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Revise your essay with precise words and a poetry word, using day 26's written feedback.
+Prompt: Revise your essay with precise words and a poetry word, using day 26's written feedback. Explain what a reader new to the sources needs to know about your examples.
 
 Answer: This row scores only the introduction: it names the subject for an unfamiliar reader. Other rows score the rest of this revision. Other grounded responses work.
 
@@ -103,9 +103,9 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete bio
 
 Prompt: Precise language, 27: scored from your retained work. Write nothing here.
 
-Answer: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. Other grounded responses work.
+Answer: Uses a precise word of any fitting part of speech and at least one correctly used poetry term.
 
-Look for: Uses precise nouns and at least one poetry word. Any fair poetry word counts, such as line, image or stanza. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
+Look for: Uses a precise word of any fitting part of speech and at least one correctly used poetry term. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
 Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
 
@@ -131,10 +131,10 @@ Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete bio
 
 Prompt: Task, purpose and audience, 27: scored from your retained work. Write nothing here.
 
-Answer: orders/develops an informative explanation for the unfamiliar reader. Other grounded responses work.
+Answer: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows.
 
-Look for: orders/develops an informative explanation for the unfamiliar reader | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
+Look for: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: Subject and sources are named before their connection is explained. | Unintroduced scraps leave the reader guessing.
+Samples: The writer explains what an unfamiliar reader needs to know about a source example. | A source example assumes that the reader already knows the poem.
 
-Wrong: Unintroduced scraps leave the reader guessing. (N).
+Wrong: A source example assumes that the reader already knows the poem. (N).
