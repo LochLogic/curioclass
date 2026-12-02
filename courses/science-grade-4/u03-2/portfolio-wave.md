@@ -12,7 +12,7 @@ item_ids: s03-T46-model
 Name: __________ Date: __________
 
 
-<svg style="width:100%;height:auto;display:block" data-source="portfolio-fabric.svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-label="Invented wave observation frames">
+<svg style="width:5.1in;max-width:100%;height:auto;display:block" data-source="portfolio-fabric.svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-label="Invented wave observation frames">
 <rect width="100%" height="100%" fill="white"/>
 <g font-family="sans-serif" font-size="22" fill="black">
 <text x="14" y="26">Invented for practice. Dashed line: rest position.</text>
@@ -64,12 +64,18 @@ Name: __________ Date: __________
 
 
 
-<svg style="width:100%;height:auto;display:block" data-source="portfolio-fault.svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 205" role="img" aria-label="Faulty model to repair"><rect width="720" height="145" fill="white"/><g font-family="Arial,sans-serif" font-size="20"><text x="15" y="28">Faulty model: bird goes to the far end.</text><path d="M 60 85 Q 105 20 150 85 T 240 85 T 330 85 T 420 85 T 510 85 T 600 85" fill="none" stroke="black" stroke-width="3"/><circle cx="160" cy="85" r="8" fill="white" stroke="black" stroke-width="2"/><path d="M 175 85 L 650 85 L 632 74 M 650 85 L 632 96" stroke="black" stroke-width="3" fill="none"/><text x="250" y="185">marked object goes to the far end</text></g></svg>
+<svg style="width:4.7in;max-width:100%;height:auto;display:block" data-source="portfolio-fault.svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 205" role="img" aria-label="Faulty model to repair"><rect width="720" height="145" fill="white"/><g font-family="Arial,sans-serif" font-size="20"><text x="15" y="28">Faulty model: bird goes to the far end.</text><path d="M 60 85 Q 105 20 150 85 T 240 85 T 330 85 T 420 85 T 510 85 T 600 85" fill="none" stroke="black" stroke-width="3"/><circle cx="160" cy="85" r="8" fill="white" stroke="black" stroke-width="2"/><path d="M 175 85 L 650 85 L 632 74 M 650 85 L 632 96" stroke="black" stroke-width="3" fill="none"/><text x="250" y="185">marked object goes to the far end</text></g></svg>
 
 
-Invented for practice. Ripples cross a long fabric display. A sewn paper bird bobs beside one floor marker. A has higher peaks. B has lower peaks with A's spacing. C has B's height with wider spacing. The bird moves equally less in B and C than in A. A faulty drawing carries the bird to the far end. Revise the two-moment model using all three records.
+Invented for practice. A paper bird is sewn to a fabric display. The hollow dot marks the bird. The broken line shows where the fabric rests. Use the frames for records A, B, and C. Revise the model to show two moments for each record. Compare the heights from rest and the spacing between peaks. Mark both features in your model. Show where the bird is at each moment. Label what travels. Which observation shows that energy reaches the bird?
 
-<div style="border:1px solid black;min-height:1.8in;margin:.15in 0"></div>
+<div style="break-before:page;page-break-before:always">Name: __________</div>
+
+| Record | Moment 1 | Moment 2 |
+|---|---|---|
+| A | <div style="min-height:1.1in"></div> | |
+| B | <div style="min-height:1.1in"></div> | |
+| C | <div style="min-height:1.1in"></div> | |
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>

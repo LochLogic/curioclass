@@ -100,7 +100,7 @@
 - module standards: K.G.B
 - standard texts (filed wording; a bare cluster is spelled out):
   - K.G.B.4: Analyze and compare two- and three-dimensional shapes, in different sizes and orientations, using informal language to describe their similarities, differences, parts (e.g., number of sides and vertices/“corners”) and other attributes (e.g., having sides of equal length).
-  - K.G.B.5: Model shapes in the world by building shapes from components (e.g., sticks and clay balls) and drawing shapes.
+  - K.G.B.5: Model shapes in the world by building shapes from components (e.g., large blunt paper strips and large folded paper joins prepared by the teacher) and drawing shapes.
   - K.G.B.6: Compose simple shapes to form larger shapes. For example, “Can you join these two triangles with full sides touching to make a rectangle?”
 - concept line: Fill stained-glass window outlines with pattern blocks (two triangles make a rhombus), build new window shapes from sticks and clay-ball corners, and count sides and corners to compare shapes.
 - old tags: skill_key=compose-shapes | action=build | setting_group=studio

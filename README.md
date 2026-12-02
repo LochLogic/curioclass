@@ -9,7 +9,7 @@ Start here: `AGENTS.md` (the rules for every worker), `docs/HANDOFF.md` (where t
 and `docs/COURSE-RUN.md` (how every course is built; PRODUCTION-PATH.md is the record of the top-down plan). `docs/ROADMAP.md` holds the order of work across every track.
 Background: `docs/VISION.md`, then TOOL-CONTRACT and SITE; history in `docs/archive/`. Funding: `docs/funding/`.
 
-Build the site: `python scripts/build_site.py` (see docs/SITE.md).
+Run the site locally: see [Run it on your computer](docs/SITE.md#run-it-on-your-computer).
 
 | Folder | What |
 |---|---|

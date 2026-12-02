@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 36, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 36, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -31,7 +31,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 36, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 36, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
@@ -45,8 +45,10 @@ Wrong: Substitutes another word without checking letters. (H).
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: Explain what inspires Ben's writing for someone unfamiliar with his notebook.
-Write one paragraph using details from both entries.
+Prompt: Explain what inspires Ben's writing for a reader new to his notebook.
+Write one paragraph. Name the topic. Group related ideas. Use details from both entries. Give the reader any background they need.
+Show how the details explain what inspires Ben.
+Use words or phrases to link ideas. Choose exact words. End with a sentence about the topic.
 
 Answer: names subject for unfamiliar reader. Other grounded responses work.
 
@@ -64,7 +66,7 @@ Prompt: Grouping and useful format, 17: scored from your retained work. Write no
 
 Answer: groups related facts; headings/visuals only if useful. Other grounded responses work.
 
-Look for: groups related facts; headings/visuals only if useful | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: groups related facts; headings/visuals only if useful | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
 Samples: Observations form one group; reader feedback forms another. | Disconnected facts copied in any order.
 
@@ -92,7 +94,7 @@ Prompt: Links, 17: scored from your retained work. Write nothing here.
 
 Answer: uses a phrase that gives the actual relationship. Other grounded responses work.
 
-Look for: uses a phrase that gives the actual relationship | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: uses a phrase that gives the actual relationship | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
 Samples: For example introduces a relevant instance. | Mina dislikes the line, so Ben volunteers.
 
@@ -106,7 +108,7 @@ Prompt: Precise language, 17: scored from your retained work. Write nothing here
 
 Answer: Precise words that fit the topic. Poetry vocabulary is useful but not required.
 
-Look for: precise words that fit the topic; poetry vocabulary is useful but not required | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: precise words that fit the topic; poetry vocabulary is useful but not required | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
 Samples: Scraping chair and rough seed coat supply details for verse. | Things do things.
 
@@ -120,7 +122,7 @@ Prompt: Conclusion, 17: scored from your retained work. Write nothing here.
 
 Answer: returns to explanation without an unrelated new topic. Other grounded responses work.
 
-Look for: returns to explanation without an unrelated new topic | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
+Look for: returns to explanation without an unrelated new topic | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
 Samples: Observations and responses give him material for poems. | Trucks are best.
 

@@ -2495,3 +2495,55 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   dropped. The catalogue retag (later.csv L90 part 2) is still open.
 - **Re-baseline:** HANDOFF.md states only the current state; the older entries moved to
   docs/reviews/handoff-history-2026-12-01.md. GREEN-PLAN.md is superseded by the read stamps.
+
+## 2026-12-02: Open work for outside workers goes on GitHub Issues (Lemay, in chat)
+
+- Outside workers (people, or an AI agent such as Gemini with no repository context) find work on the GitHub issues
+  board, label `outside-ok`, because that is where a stranger looks and it sits beside the code. Each issue names its
+  goal, files in scope, what is off-limits and when it is done; the worker branches `outside/<n>-<name>` from a fresh
+  main and opens a pull request saying "Closes #n". The rules live in CONTRIBUTING.md, "Taking an issue". Course
+  content and lane work are never outside tasks; later.csv stays the lead's list, and an item moves to an issue only
+  when it is self-contained.
+- Recess games come out of the tool-catalog freeze (Lemay, "yes to all"): Tether Drift and Ripple touch are open
+  as issues. Every other tool stays frozen. Edited in place: data/homes.csv (tools/**), HANDOFF.md (Tools).
+- Science grade 1 days 36 and 66 re-signed after plan-note-only edits (Lemay, 2026-12-02, decision card): the days.csv
+  rows now name the hanging tray and plastic mirrors that the day files already used. Only those two day marks were
+  restamped (day_version.stamp), the other changed-upstream flags stand. PR #127.
+
+
+## 2026-12-02: Frozen becomes deferred (Lemay, in threads)
+
+- Cory: "my intent was to hold off work but not to lock a segment in place... i dont see any reason to keep anything
+  in that state vs just not focusing on it at the moment." Every policy freeze is now "deferred": not a focus, editable
+  when needed. The tool catalog, the Word Wall (its never-touch rule lifted) and the data/closet/ worksheets and topic
+  pages are deferred. The homes.csv kind "frozen" is retired; those rows are source. Past entries above keep their
+  wording as history.
+- Locks kept for a technical reason are listed in AGENTS.md, "Deferred is not locked". Edited in place: AGENTS.md,
+  data/homes.csv, scripts/homes.py, scripts/tool_bins.py (TOOL-BINS.md regenerated), HANDOFF.md, ROADMAP.md,
+  GREEN-PLAN.md, RUNBOOK.md, PRODUCTION-PATH.md, CONSOLIDATION-PLAN.md, FOUNDATION.md, BASELINE.md rule 26 (c),
+  later.csv L95.
+
+
+## 2026-12-02: Course chain, tested on Arts and Music (Lemay, in threads)
+
+- Each course is a tree of layers (progression slice, frame, scope and sequence, unit plans, sections, days); only a
+  layer whose layers above are all green may change. The gate enforces it from the read stamps (scripts/chain.py
+  lock); GitHub issues only mirror it (one per course, a sub-issue per layer). A tree per course, not a straight line,
+  and the whole Arts and Music subject from the progressions down, not one course.
+- A small upstream change re-greens cheaply: a mechanical check (spelling, punctuation, case, generated tables) or a
+  small-change read that says whether it ripples; the layers below reopen only on a ripple.
+- Outside workers may take Arts and Music chain work, as part of the test. The writer and reader are not checked
+  apart: Codex and Gemini both work on Lemay's PC, so a reader's name in a stamp is information only.
+- Edited in place: AGENTS.md (Course chain), CONTRIBUTING.md, HANDOFF.md, data/homes.csv (stamps.csv),
+  scripts/stamp.py, scripts/gate.py (self-test), .github/workflows/site.yml (lock step), .github/workflows/chain.yml.
+
+## 2026-12-02: Real parent and young photographs in grade 1 science (Lemay, in threads)
+
+- Grade 1 unit 3 (1-LS3-1) uses real, credited, open-licensed photographs for the animal parent and young, with
+  parentage from the photographer's own caption: day 24 adds a doe and fawn to the drawn teaching cases, day 26's
+  animal check is a sow and her piglets, another adult and a turtle, and day 36's is a bison mother and calf.
+  Lemay chose "animals now, plant when grown": no open-licensed photograph documents a plant beside young grown from
+  its own seeds, so the plant masters stay invented until Curio Class grows and photographs its own dated record.
+- Edited in place: docs/courses/science-grade-1/scope-and-sequence.md (unit 3 evidence rule), s03.md fields 5, 8 and
+  10, u03-1.md; the day 24, 26 and 36 pages, cards and keys; items, wrongs, handbacks, errors, sources, materials and
+  ledger rows. Blind re-read: docs/reviews/science-grade-1/key-read-claude-photos-u03-u04-2026-12-02.md.

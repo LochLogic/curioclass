@@ -22,3 +22,13 @@ Plain black line drawings on white, thick lines, no shading, no brand names. Eve
 ## Spoken
 
 Nothing new is taught. Pairs repeat day 23's routine: a link line for each shared feature and a ring round each difference, and the pair replaces a vague label ("looks the same") with a named feature. The cats share triangular ears, fur, four legs and a long tail; their markings differ. Ask: "Is it still a cat if one thing is different?"
+
+## The real photograph: a doe and her fawn
+
+One large color print for the teacher, shown after the cats in the "Revise the model" step and then pinned on the class chart. It is a real photograph, not invented. The caption from the person who took it says this is a mother white-tailed deer with her young spotted fawn. Print under it, read aloud: "A mother deer and her fawn."
+
+<img src="photo-24-doe-fawn.jpg" alt="A mother deer and her spotted fawn standing in tall grass" style="width:6in;height:auto;">
+
+What it shows: a doe standing in tall grass, plain reddish brown, with big ears and a black nose; her fawn stands in the grass to the right, smaller, its legs hidden, with the same big ears, black nose and reddish brown fur and with white spots on its back. The fawn's spots are the difference; the ears, nose and fur color are the same.
+
+Photograph: James "Newt" Perdue, U.S. Fish and Wildlife Service, Red Rock Lakes National Wildlife Refuge, July 3, 2012, public domain (fws.gov/media/doe-and-fawn). Resized by Curio Class.

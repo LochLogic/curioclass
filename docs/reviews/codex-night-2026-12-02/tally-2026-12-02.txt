@@ -1,0 +1,123 @@
+PER SOURCE (align/owner/stale/disagree):
+ prog-science-4: 18/3/0/0 (t1)
+ prog-science-5: 15/4/0/0 (t2)
+ progx-science: 38/4/0/0 (t3,t4)
+ unit-english-language-arts-kindergarten-1: 18/4/0/0 (t5)
+ unit-english-language-arts-kindergarten-2: 18/3/0/0 (t6)
+ prog-science-6: 10/4/0/0 (t8)
+ prog-science-7: 12/1/0/0 (t9)
+ prog-science-10: 15/1/0/0 (t10)
+ prog-science-12: 17/7/0/0 (t11)
+ prog-science-8: 17/1/0/0 (t12)
+ prog-science-9: 7/0/0/0 (t13)
+ prog-math-K: 8/2/0/0 (t14)
+ prog-math-1: 9/2/0/0 (t15)
+ scope-english-language-arts-kindergarten: 11/5/0/0 (t16)
+ prog-math-2: 5/0/0/0 (t17)
+ prog-science-11: 7/0/0/0 (t18)
+ prog-math-3: 6/3/0/0 (t19)
+ prog-math-6: 5/3/0/1 (t20)
+ prog-math-7: 9/3/0/0 (t21)
+ prog-math-8: 2/2/0/0 (t22)
+ prog-math-9: 9/1/0/0 (t23)
+ prog-math-10: 12/1/0/0 (t24)
+ prog-math-5: 5/0/0/0 (t25)
+ prog-math-4: 9/0/0/0 (t26)
+ prog-math-12: 14/6/0/0 (t27)
+ prog-math-11: 10/1/0/0 (t28)
+ prog-english-language-arts-K: 13/3/0/0 (t29)
+ prog-english-language-arts-1: 9/3/0/0 (t31)
+ prog-english-language-arts-5: 8/3/0/0 (t32)
+ prog-english-language-arts-4: 8/3/0/0 (t34)
+ prog-english-language-arts-3: 10/2/0/0 (t35)
+ prog-english-language-arts-7: 7/5/0/0 (t37)
+TOTAL align 361, owner 80, stale 0, disagree 1
+RIPPLE files per finding: n=442 median 4.0 max 54
+TOP 5 ripple:
+  54 files | t35 v34-prog-english-language-arts-3 | 1. docs/courses/english-language-arts-grade-3/s04.md:416 e3-writing-tasks | align | Course agreement
+  40 files | t2 v10-prog-science-5 | 16. data/progressions/science.csv:72 s5-shadows-sky | align | content
+  38 files | t1 v9-prog-science-4 | 9. data/progressions/science.csv:58 s4-senses-brain | align | safety
+  34 files | t6 p4-unit-english-language-arts-kindergarten-2 | 1. docs/courses/english-language-arts-kindergarten/s02.md:88 L.K.2c / s02-C70c | align | Answers on child page
+  32 files | t31 v32-prog-english-language-arts-1 | 5. data/progressions/ela.csv:35 e1-syllables | align | phonics sequence
+KINDS: {'content': 97, 'downstream/handoff': 92, 'other': 81, 'safety': 76, 'standards': 55, 'ladder/prereq': 41}
+OWNER ITEMS (80):
+  [v9-prog-science-4] 12. Choose how fourth graders will show how quickly a bank erodes. Use a ruler to compare how far its edge retreats in equal times.
+  [v9-prog-science-4] 14. Choose when children learn that leaves take in a gas from air. Teach it alongside root water intake in grade 4 and keep the plant-mass argument in grade 5.
+  [v9-prog-science-4] 15. Choose when to check whether children can send a message with a device. Add a short sketch to day 41 so the teacher can use day 43 for the children who need help.
+  [v10-prog-science-5] Finding 9. Should schools be offered the documented 106-meeting schedule, or should a 90-meeting schedule be commissioned? Recommend publishing 106 for now.
+  [v10-prog-science-5] Finding 10. Keep a 45-second weighing turn and 17 uninterrupted writing minutes, or allow a minute per child and split the writing time? Recommend the existing 45-second rotation.
+  [v10-prog-science-5] Finding 11. Should students graph the ocean separately, or describe it while graphing salt and fresh water? Recommend a separate ocean bar with the amounts supplied.
+  [v10-prog-science-5] Finding 17. Should grade 5 students have to name carbon dioxide? Recommend keeping the familiar phrase “part of the air plants take in.”
+  [v1-progx-science] Finding 5. Keep grade 5’s written account of sweetness, or replace it with a sugar-recovery record? Keep the written account and prohibit all lab tasting.
+  [v1-progx-science] Finding 8. If discharge cannot be measured from the bank, should students use local stream records, enter the water under a school-approved rule, or use a tray? Use the records and keep the tray on day 61.
+  [v1-progx-science] Finding 9. Where should students taking both courses learn half-life in time for elective day 26? Give them the worked example in the elective.
+  [v1-progx-science] Finding 9. Should students who have not reached radioactive decay in Chemistry learn how half-life works at the start of Earth and Space Science day 26, or do the dating work later? Teach it on day 26 so they can use it the next day.
+  [p3-unit-english-language-arts-kindergarten-1] Finding 1. Should day 31 devote 44 minutes to hearing every child, or spread the interviews over additional days? Use 44 minutes on day 31.
+  [p3-unit-english-language-arts-kindergarten-1] Finding 4. May individual questions heard in practice count toward the interview? Allow them and use the interview for the missing purpose.
+  [p3-unit-english-language-arts-kindergarten-1] Finding 13. Should day 28 include a topic repair before the interviews? Move it to day 30 and use that day’s five minutes for the most common miss.
+  [p3-unit-english-language-arts-kindergarten-1] Finding 20. Which section should own the cycle 4 check? Give it to section 1.7, where its cards and administration already live.
+  [p4-unit-english-language-arts-kindergarten-2] Finding 2. Keep the whole classroom readings and use fresh short passages for the listening check, or delay parts of the books until the check. Recommend fresh passages.
+  [p4-unit-english-language-arts-kindergarten-2] Finding 3. Use the day 59 partner-map period to hear fifteen individual revisions, or keep those teacher conferences for story maps and leave the word scores open. Recommend the revision conferences.
+  [p4-unit-english-language-arts-kindergarten-2] Finding 5. Use the familiar Magic Bow story for the midyear retell, or retain the new Tia and Kai stories and decide how to credit retelling a familiar story. Recommend The Magic Bow.
+  [v11-prog-science-6] Finding 5. Should grade 6 students show where energy went when two carts changed speed, or should grade 8 first require that argument? Keep it in grade 6.
+  [v11-prog-science-6] Finding 10. Give earthquake and mountain map reading its own two minutes on day 91, or include it in the stability question? Use a separate item and practice missed skills on day 93.
+  [v11-prog-science-6] Finding 11. Give coding its own two minutes on day 115, or include it in one wave-pattern task? Use the separate item, then support missed skills on day 117.
+  [v11-prog-science-6] Finding 14. Should the cell skill include the existing accessibility-design project, or should the unit carry it separately? Include it in the cell skill as an application.
+  [v12-prog-science-7] 11. Should unit 1 formally count both grade 5 chemistry skills as used, which changes the rule for checking them again on day 41? Keep their day 1 and day 41 checks, and add the formal link only for the earlier open- and closed-bottle weighing.
+  [v15-prog-science-10] 7. Should students earn credit for building one heat-transfer model, or must they also adapt and test it for Earth's surface? Recommend scoring the first model and using it again to explain climate in Unit 9.
+  [v17-prog-science-12] 6. Require a thermometer with its aiming laser off, or retain the current rule about where students aim it. Recommend switching the laser off.
+  [v17-prog-science-12] 9. Have students calculate a 50-year chance with explicit assumptions, or interpret a published estimate and its assumptions. Recommend the calculation, with the assumptions printed on the card.
+  [v17-prog-science-12] 11. Use two stations to distinguish plate motion from coastal strain, or give students a reference plate velocity for one coastal station. Recommend comparing the two stations.
+  [v17-prog-science-12] 16. Keep the two wildlife lessons on published road counts, or make estimating a population from recaptures a new grade 12 skill. Recommend the road surveys.
+  [v17-prog-science-12] 17. Keep the radon lesson on lung-cell damage, or add a separate inheritance case to retain its genetics credit. Recommend keeping the existing lung-cell case.
+  [v17-prog-science-12] 18. Keep the short-range forecasting unit focused on weather, or add a climate energy-flow model to retain its climate credit. Recommend keeping the weather focus.
+  [v17-prog-science-12] 19. Keep the electricity unit on historical evidence, or add a climate projection to retain its forecasting credit. Recommend the historical electricity case.
+  [v13-prog-science-8] 5. Should teachers use only tape for static electricity, or keep a latex-free balloon as an option? Keep tape as the default and allow the balloon with an allergy check, goggles and teacher collection of fragments.
+  [v18-prog-math-K] Finding 6. Should every child practice continuing from a number such as 47 after hearing just the start? Recommend yes, in the existing oral counting time.
+  [v18-prog-math-K] Finding 7. Which unit should get final credit for naming and locating shapes? Recommend unit 7, with unit 3 credited for the flat-shape work.
+  [v19-prog-math-1] Finding 3. For ten more than 96, should the teacher hear the reason in the existing number check or collect it separately? Use the existing turn and record the reason once.
+  [v19-prog-math-1] Finding 5. When a child writes 1003 for 103, should grade 1 count and write the number or introduce the three digit places? Use counting and writing, and keep tens-and-ones riddles within 99.
+  [p2-scope-english-language-arts-kindergarten] 7. Collect any missing vowel sounds on day 158 or 159, or move those observations into the preceding cycle rotations.
+  [p2-scope-english-language-arts-kindergarten] 8. Keep the observation day and plan for 151 meetings, or identify room for every affected child before shortening to 150.
+  [p2-scope-english-language-arts-kindergarten] 9. Hear 15 children on each of two shorter days, or give day 64 a longer topic block.
+  [p2-scope-english-language-arts-kindergarten] 11. Move each retry to the next meeting and shorten practice there, or keep the three original response days.
+  [p2-scope-english-language-arts-kindergarten] 14. Keep the original poem children already hear, or change the lessons to teach an adaptation of the source poem.
+  [v21-prog-math-3] Finding 7. Allow children to show the break-apart strategy on 4 × 13 and 52 ÷ 4, or reserve its scored examples for one-digit factors. Recommend allowing the larger factor.
+  [v21-prog-math-3] Finding 8. Keep the 72-gram sharing problem and allow children to work out 72 ÷ 6, or use 48 grams so they can answer from a one-digit fact. Recommend keeping 72 grams.
+  [v21-prog-math-3] Finding 9. Let children explain products as groups of 10 in unit 1, or use tens only for fact practice. Recommend including groups of 10 in the explanation work.
+  [v24-prog-math-6] Finding 2. Which skill records completion of the line-and-plane standards? Use the four-quadrant skill, where students show the final part.
+  [v24-prog-math-6] Finding 3. Should grade 6 students evaluate a power such as 5⁰? Include one example in teaching and one in the existing assessment.
+  [v24-prog-math-6] Finding 4. Should grade 6 use zero in factor and multiple problems? Include one arithmetic example with zero and a positive partner, and keep the grouping and scheduling stories positive.
+  [v25-prog-math-7] Finding 9. Day 68 fractions: use the two existing word problems to record calculation and reasoning separately, or record only word-problem performance. Recommend two marks from the same work.
+  [v25-prog-math-7] Finding 10. Day 120 geometry: check three older skills, or test angle measure a second time as a fourth skill. Recommend three and revisit angle measure in the next day’s opening.
+  [v25-prog-math-7] Finding 11. Day 131 slices: keep the rectangular prism and pyramid, or use a triangular prism for one practice example as well. Recommend keeping the planned pair.
+  [v26-prog-math-8] Unit 1 readiness: Use the existing classes to reteach related skills together, or give each missed skill its own ten minutes and make room by cutting other practice. Recommend the shared blocks.
+  [v26-prog-math-8] Shorter school year: Have students revise each model in the class where they make it, or keep both next-day revision classes and shorten two other meetings. Recommend same-day feedback and revision.
+  [v27-prog-math-9] 1. Should Algebra I get credit for completing inverse functions when students learn to undo linear rules, or should Algebra II get that credit when students also undo cubic and rational rules? Recommend Algebra II.
+  [v28-prog-math-10] 13. Should Geometry offer an optional lesson on drawing a tangent from a point outside a circle? I recommend saving the construction for Precalculus and keeping the proof about the radius and tangent in Geometry.
+  [v30-prog-math-12] Finding 1. Choose who handles the ellipse pins. I recommend teacher setup, removal and counting, with blunt pegs available.
+  [v30-prog-math-12] Finding 4. Decide whether students must compare two states separately and together for credit. I recommend including all three comparisons.
+  [v30-prog-math-12] Finding 9. Decide whether a blowup inside the integration interval is required. I recommend teaching and assessing it using one example.
+  [v30-prog-math-12] Finding 12. Decide what clues an exact factoring problem may give. I recommend enough information to reach a quadratic using the methods students learned.
+  [v30-prog-math-12] Finding 13. Choose whether students must classify equations that give a point, lines or no real graph. I recommend assessing only the four familiar real curves.
+  [v30-prog-math-12] Finding 18. Decide whether naming measurement levels is a grade 12 outcome. I recommend using day 2 for bar charts and denominators.
+  [v29-prog-math-11] 7. Should the section that teaches students to build a sequence rule from two points own the assessment question, or should the section that gives the assessment own it? Choose the teaching section (1.2). Students still take the question on day 13.
+  [v31-prog-english-language-arts-K] Finding 5. Should kindergarten also assess writing qu for the two sounds at the start of quit? I recommend showing qu in reading and using single sounds for that writing check.
+  [v31-prog-english-language-arts-K] Finding 6. Should kindergarten collect all 52 written forms or use a common sample? I recommend checking both forms of twelve letters and naming all 52.
+  [v31-prog-english-language-arts-K] Finding 16. Should the library cross-reference name the kindergarten writing work? I recommend listing opinion, informational and narrative writing alongside shared reading.
+  [v32-prog-english-language-arts-1] 3. When a child works at home with only an adult, should peer work wait for the next group meeting, or should the course arrange a private exchange during the unit? Carry the peer portion forward.
+  [v32-prog-english-language-arts-1] 4. Should the class teach said, was and could before the reading checks, or test other grade 1 words already taught? Teach the three words in the existing practice time.
+  [v32-prog-english-language-arts-1] 6. Should unit 1 or unit 2 be responsible for reading words with endings? Give it to unit 1, where children first read and are checked on plural -s.
+  [v36-prog-english-language-arts-5] 2. With six keyboards for 30 children, can the school reserve five typing sessions and five paired exchanges, or can it book a room with 30 keyboards? Use confirmed school-day times.
+  [v36-prog-english-language-arts-5] 4. Should one well-explained detail earn media credit, or should all six explanations count toward a separate course target? I recommend one supported detail, with pictures and performances both sampled.
+  [v36-prog-english-language-arts-5] 6. May a student satisfy the information-gathering standard using sources alone? I recommend yes. The separate research project still requires several sources.
+  [v35-prog-english-language-arts-4] Finding 2. Compare two different stories on days 34 and 78, or make day 78 the first full check. Recommend both dates.
+  [v35-prog-english-language-arts-4] Finding 3. Score what the spoken explanation adds to the reading on day 74, or record it on day 43. Recommend day 74.
+  [v35-prog-english-language-arts-4] Finding 4. Check how each tale treats the same topic on day 115, or check it earlier on familiar tales. Recommend day 115.
+  [v34-prog-english-language-arts-3] Finding 4. Which question should the water essay answer? Recommended: let children choose which water issue the class should explain first and defend their choice.
+  [v34-prog-english-language-arts-3] Finding 11. Should grade 3 explicitly teach children’s alongside girls’? Recommended: include both forms in the existing possessives lesson.
+  [v38-prog-english-language-arts-7] Finding 1. Set the eighth novella installment at 3,000 words so students can finish it in class and still get feedback in a 40-minute period, or keep the longer installment and move more reading earlier.
+  [v38-prog-english-language-arts-7] Finding 7. Decide whether one well-chosen detail can explain a reading-aloud choice, while a reading analysis still needs several pieces of evidence.
+  [v38-prog-english-language-arts-7] Finding 8. Fill three gaps using existing word time on days 71, 92 and 123, or keep the calendar and drop the promise of practice every week.
+  [v38-prog-english-language-arts-7] Finding 9. Keep the whole Dust Bowl story and the two short histories, or replace the histories with longer readings and revise the unit’s reading budget.
+  [v38-prog-english-language-arts-7] Finding 10. Use the four shorter letters and editorials and the 400-word hearing already budgeted, or require longer selections and give the class more reading time.

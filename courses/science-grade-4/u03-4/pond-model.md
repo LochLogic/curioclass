@@ -64,7 +64,7 @@ Name: __________ Date: __________
 </svg>
 
 
-Invented for practice. Use the earlier and later pond frames. Model the pond change using evidence.
+Invented for practice. Use the earlier and later pond frames. Draw a model of the change in wave height and peak spacing. Label the raft’s motion and what travels. Which observation supports your explanation?
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

@@ -16,7 +16,7 @@ docs/courses/UNIT-PLAN.md and the writer's brief {writer_brief} first.
 
 Keep the plan's shape, voice and word cap. UTF-8, LF endings, no em dashes, "Curio Class" in full, no company names in
 student, teacher or family copy. Same blind list as the lens reads: never open courses/, nor anything on the next line. No git.
-Never open (data/homes.csv kinds never-touch, state, blind, pilot; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/closet/words/, closet/words/, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*, any path containing math-4, docs/courses/*-spine.md, docs/courses/NEXT-SPINES.md, docs/courses/math-3-5-progression*.md, docs/reviews/*science-4-spine*.
+Never open (data/homes.csv kinds never-touch, state, blind, pilot; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*, any path containing math-4, docs/courses/*-spine.md, docs/courses/NEXT-SPINES.md, docs/courses/math-3-5-progression*.md, docs/reviews/*science-4-spine*.
 
 Last message (under 200 words, plus the rejection lines): findings merged (count), fixed, per lens how many held up,
 and the gate line for s{uu}.md. Then one line per rejected finding, each starting `REJECTED:` exactly:

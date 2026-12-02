@@ -9,9 +9,9 @@ CUR-ESS.4	Classify igneous, sedimentary and metamorphic rocks by texture and mak
 CUR-ESS.5	Put the events recorded in a rock exposure or cross section in order using superposition, original horizontality, cross-cutting relations, inclusions and unconformities.
 CUR-ESS.6	Read a geologic map, draw a cross section from it, and match rock layers between distant sites with key beds and fossils.
 CUR-ESS.7	Combine the order of events with radiometric ages to bracket the age of a rock or event, solving the decay relation for time and stating the uncertainty.
-CUR-ESS.8	Locate an earthquake from the arrival times of its waves at three stations, and compare earthquakes by magnitude, where each whole step means ten times the ground motion and about thirty times the energy.
+CUR-ESS.8	Locate an earthquake from the arrival times of its waves at three stations, and compare earthquakes by magnitude. On a local-magnitude scale, one unit corresponds to ten times the distance-corrected recorded wave amplitude. A one-unit magnitude increase corresponds approximately to 32 times the radiated energy. Shaking at a site also depends on distance and ground conditions.
 CUR-ESS.9	Find the speed and direction of plate motion from satellite position records, and explain how a locked plate boundary stores strain between earthquakes.
-CUR-ESS.10	Reconstruct a prehistoric earthquake from independent lines of evidence (drowned forests, tree rings, buried soils, tsunami deposits, written and oral records) and turn a recurrence record into a stated chance of a future event.
+CUR-ESS.10	Reconstruct a past earthquake from independent lines of evidence (drowned forests, tree rings, buried soils, tsunami deposits, written and oral records) and use a recurrence record and a stated probability model to estimate the chance of a future event under that model.
 CUR-ESS.11	Read a volcano's monitoring record (earthquakes, ground swelling, gas) and its dated eruption history to state its hazard, including ash and mudflows as well as the eruption itself.
 CUR-ESS.12	Measure or read stream discharge, outline a watershed on a topographic map, and relate rainfall to how fast and how high a stream rises.
 CUR-ESS.13	Work out flood recurrence intervals and yearly chances from a gauge record, and explain how paving, drainage and lost vegetation change floods.

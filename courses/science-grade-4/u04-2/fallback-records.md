@@ -14,7 +14,7 @@ Teacher: announce the label. Use only after one unsuccessful reading inside the 
 
 ## Water amount, days 60 and 62 (R60)
 
-Equal slopes, sand, moisture and pouring position. Only the water amount changes.
+The travel table below shows transport only. For line-plot practice, use this separate invented bank record: equal slopes, matched starting banks and equal observation times, with two water amounts. Retreat in centimeters: trial 1, smaller 2 and larger 3; trial 2, smaller 1 and larger 3. Label these practice data and keep them separate from class observations.
 
 | Trial | Smaller water travel, cm | Larger water travel, cm |
 |---|---|---|

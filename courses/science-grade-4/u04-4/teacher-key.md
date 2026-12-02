@@ -16,9 +16,9 @@ Days 72 and 73 are in teacher-key-2.md.
 
 Shape: Measure one new pair of slopes unaided and mark the carrying seen.
 
-Answer: Each child's own gentle and steep movements in centimeters, each with its condition, plus the carried grains the child saw. A tie is kept. Movement under one ruler step is less than 1 centimeter, unresolved, not zero.
+Answer: Use the child's own labeled gentle- and steep-bank retreats at the marked cross section over the same time. Score the observed carrying separately. Keep ties. Record movement smaller than one ruler step as unresolved.
 
-Look-fors: M, 2 points: both own movements, each with its condition and centimeters. | T, 2 points: marks grains seen being carried, or says none were seen. | Missing readings stay blank, and no altered reading earns credit. A missing or wrong reading is a measurement gap, not error C.
+Look-fors: M, 2 points: both own bank retreats over the common interval, each labeled by slope and centimeters. | T, 2 points: marks grains seen being carried, or says none were seen. | Missing readings stay blank, and no altered reading earns credit. A missing or wrong reading is a measurement gap, not error C.
 
 Meets (illustrative invented readings only): Gentle 2 cm, steep 6 cm. I marked grains that I saw leave the patch. | Does not meet: Nothing eroded because no rock broke. (error A).
 
@@ -28,11 +28,11 @@ Hand back: day 73, Revision; day 75, assessment.
 
 Shape: Explain a slope effect from the pooled live record.
 
-Answer: Use all valid repeats. Support a slope effect only if the repeats agree. Name one matched condition, such as sand, moisture, water or pouring position, or one limit. A tray cannot give the rate for a solid-rock canyon.
+Answer: Compare all resolved repeats of bank retreat using the same observation time. Greater retreat over that time means faster local bank erosion in these trials. Similar, unresolved or inconsistent retreats do not establish a consistent difference. Identify a matched condition or a limit.
 
 Look-fors: R, 2 points: all valid repeats compared, and disagreement kept. | C, 2 points: one matched condition or one justified limit.
 
-Meets (illustrative invented readings only): Gentle 2 and 3 cm; steep 6 and 5 cm. Both repeats went farther on the steep slope, with equal water. | Does not meet: Unequal water would still isolate slope. (error C).
+Meets (illustrative invented readings only): Gentle 2 and 3 cm; steep 6 and 5 cm. The steep bank retreated farther in both equal-time trials with matched water delivery. | Does not meet: Unequal water would still isolate slope. (error C).
 
 Hand back: day 73, Revision.
 
@@ -86,4 +86,4 @@ Hand back: day 73, Revision.
 
 ## Conditional supplied-record answer
 
-Teacher only: both repeats favor steep (20 and 21 centimeters against 14 and 15), with matched water. This supplied record supports a slope effect for these trials only. Record interpretation may be credited separately, but live measurement remains not yet observed. Do not manufacture a score for missing firsthand action.
+Teacher only: the separate invented bank record shows more retreat at the steep slope (5 and 4 centimeters against 2 and 2) in equal times with matched water delivery. The original 14/20 and 15/21 travel pairs show transport only. This supplied record supports a slope effect for these trials only. Record interpretation may be credited separately, but live measurement remains not yet observed. Do not manufacture a score for missing firsthand action.

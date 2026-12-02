@@ -108,7 +108,7 @@ Decided 2026-11-11 (Cory), from the discussion recorded in docs/agents/decisions
 4. **Curiosities and Recess** are play and wonder. They claim no standard and are outside the bar (VISION).
 5. **Tools and specs made before this page are sorted by demand** (Cory, 2026-11-11; BASELINE rule 26). Named by a
    section plan: course work. Live, passing the teaching test, not named: stays on the shelf, free-standing, and
-   claims no course coverage. Everything else: frozen. A script makes the list; nobody argues a tool into a course.
+   claims no course coverage. Everything else: deferred until a plan asks for it. A script makes the list; nobody argues a tool into a course.
 
 ## 7. How the work is checked
 

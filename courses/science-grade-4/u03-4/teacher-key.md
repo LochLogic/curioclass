@@ -8,9 +8,9 @@ credit: ours
 
 # Section 3.4 teacher answer key
 
-Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Blank work receives a component note. Preserve original observations and revisions.
+Teacher only. Accept equivalent evidence. Use error letters only for evident thinking. Note blank or unrelated work by component. Keep originals and revisions.
 
-X54a is supported Anchor consensus work. X54b alone is the exit. Day 55 scores earlier evidence with assessment-answer-key.md and ../u03-1/assessment-record.md. Fresh diagnostics earn no points.
+X54a is supported. X54b is the exit. Score earlier work with assessment-answer-key.md and ../u03-1/assessment-record.md. Fresh diagnostics are unscored.
 
 ## s03-X51
 
@@ -20,21 +20,27 @@ Diagnostic letters: C.
 
 ## s03-X52
 
-Both codes meet the near criteria. In the far summary, Q alone meets both criteria; P fails accuracy. Recover every failed-message detail and complete timing, code and condition records before verifying these summaries. Successful messages alone cannot verify the trial.
+Use the original full sent and received lists for each far run, including wrong and missed messages. Use each run’s original elapsed time or its start and finish. Match entries to the far run and code. These records can verify these runs only.
 
-Diagnostic letters: D.
+Identify original sent and received entries for every far attempt, including misses or wrong messages, linked to each code. | Identify recorded elapsed time or start and finish for each far run. | A prediction of another run cannot verify these summaries.
+
+Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-X53
 
-B passes accuracy and duration in both; A fails conversation duration. Shorter A pauses might save time but blur boundaries. Retest the changed code in both conditions.
+Shorter pauses could save time but make messages harder to separate. Try the changed A in quiet and conversation. In each setting, check for all five correct within 35 seconds. Reasoning from the old times can support a prediction only.
 
-Diagnostic letters: C, D.
+Explain a possible time saving and a plausible accuracy risk. | Retest the changed code in both conditions, checking correct messages and the time limit.
+
+Does not meet: Shorter pauses guarantee success without more tests. (error D).
 
 ## s03-X54a
 
-Later waves have smaller amplitude and shorter wavelength. Show smaller local raft motion and separate onward pattern/energy arrows, linked to the frames.
+The later waves have lower heights from rest and closer peaks. The raft moves less near its mark. The frames show the raft staying nearby while the pattern and energy move onward.
 
-Diagnostic letters: A, B.
+Show lower amplitude and closer peaks. | Show smaller local raft motion and separate traveling pattern and energy. Cite an observation from the frames.
+
+Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X54b
 
@@ -56,15 +62,19 @@ Diagnostic letters: C, D.
 
 ## s03-T53-trials
 
-They are untested. Test each in shade and bright daylight, keeping every received message and duration against five correct within 40 seconds.
+Try each proposed code in both shade and daylight. For each run record each sent and received message and the total time. Check all five arrive correctly within 40 seconds.
 
-Diagnostic letters: D.
+Two points: one for testing each alternative in both conditions and one for recording accuracy and time against the criteria. A prospective plan supplies uncertainty; no separate disclaimer is needed.
+
+Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-T53-improvement
 
-A receiving hood made from allowed card could shade the light and improve contrast. Retest both conditions against accuracy and time; the improvement remains unproven.
+For example, shade the receiver’s view with a card hood so the light stands out. Try the changed code in shade and daylight. Check five correct within 40 seconds in each condition.
 
-Diagnostic letters: D, F.
+Two points: one for a feasible change addressing A’s contrast failure with allowed materials and one for a retest in both conditions against both criteria. Accept any feasible contrast repair.
+
+Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-T53-encode
 
@@ -74,15 +84,19 @@ Diagnostic letters: E.
 
 ## s03-T53-decode
 
-White-black above black-black.
+White-white above black-black.
 
-Diagnostic letters: E.
+One point: top row 00, bottom row 11.
+
+Does not meet: White-black above white-black reads down columns. (error E).
 
 ## s03-T53-voice
 
-A device encodes sound as ordered digits. A receiver decodes correctly received digits into sound with agreed rules. Digitization supports distant communication without guaranteeing flawless reception.
+The receiver’s digits-to-sound step needs attention. The same digits arrived, but the receiver played the hat request. Those digits should play the scarf request.
 
-Diagnostic letters: E.
+One point for identifying that step with matching digits and wrong playback as evidence. One point for explaining that those digits should restore the spoken scarf request. Accept equivalent wording. Score points separately. A generic voice chain earns zero.
+
+Does not meet: The receiver can play any words from those digits. (error E).
 
 ## s03-D55-wave
 
@@ -116,9 +130,11 @@ Diagnostic letters: D.
 
 ## s03-P53-compare
 
-Cite actual accuracy/duration for both systems and conditions; proposed change targets a recorded failure and needs testing.
+Use actual results for both systems and conditions. Name a limit and propose a justified next test. If a run failed, connect the change to that failure and retest it. If every run passed, justify a different condition to investigate.
 
-Diagnostic letters: C, D, F.
+Save individual notes with the test logs for first scoring on day 55. Record missing firsthand evidence as missing.
+
+Does not meet: Success in one condition proves success everywhere. (error D).
 
 ## s03-P54-anchor
 
@@ -182,9 +198,11 @@ Diagnostic letters: F.
 
 ## s03-R56
 
-Cloth cover: less soil is carried away under equal rain. It reduces soil movement rather than stopping rain.
+Cloth, because water carried away less soil from that slope under the same rain. The result favors cloth for these test conditions.
 
-Diagnostic letters: x.
+Diagnostic only. Identify a carrying gap if the child misses soil movement and a design-evidence gap if the matched comparison is absent. Six paper minutes, four to collect and sort. Return uncorrected evidence day 59.
+
+Does not meet: Cloth stops the rain. (error x).
 
 ## s03-P51-return
 

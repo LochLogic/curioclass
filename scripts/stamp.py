@@ -36,12 +36,14 @@ import hashlib
 import io
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
-COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result']   # result: pass, or fail (since 2026-12-01)
+COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result',   # result: pass, or fail (since 2026-12-01)
+        'kind', 'anchor', 'parents']   # course chain (scripts/chain.py, 2026-12-02): read kind, anchor, parent anchors
 STRICT = True
 LAYERS = ('unit', 'frame', 'ss', 'prog', 'day')
 
@@ -61,7 +63,15 @@ def files_of(node):
     if p[0] == 'frame' and len(p) == 2:
         return ['docs/courses/%s/frame.md' % p[1]]
     if p[0] == 'ss' and len(p) == 2:
-        return ['docs/courses/%s/scope-and-sequence.md' % p[1]]
+        import chain                          # a chain course's scope and sequence includes its days.csv
+        return ['docs/courses/%s/scope-and-sequence.md' % p[1]] + \
+            (['data/plans/%s/days.csv' % p[1]] if chain.is_chain(p[1]) else [])
+    if p[0] == 'prog' and len(p) == 4:                  # prog:<subject>:<band>:<strand>, a chain course's slice
+        import chain
+        return chain.slice_files(p[1], p[2], p[3])
+    if p[0] == 'section' and len(p) == 3:
+        import chain
+        return chain.section_files(p[1], p[2])
     if p[0] == 'prog' and len(p) in (2, 3):
         return ['data/progressions/%s.csv%s' % (f, '#' + p[2] if len(p) == 3 else '') for f in PROG_FILES.get(p[1], (p[1],))]
     if p[0] == 'day' and len(p) == 3 and p[2].isdigit():
@@ -81,7 +91,16 @@ def file_hash(rel):
     if not f.exists():
         return 'missing'
     data = f.read_bytes().replace(b'\r\n', b'\n')
-    if '#' in rel:
+    if '#' in rel and '=' in rel.split('#', 1)[1]:          # 'x.csv#grade=K|1|2&strand=mu': a course's slice
+        want = dict(kv.split('=', 1) for kv in rel.split('#', 1)[1].split('&'))
+        rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
+        idx = {k: rd[0].index(k) for k in want if rd and k in rd[0]}
+        keep = [r for r in rd[1:] if len(idx) == len(want) and all(
+            len(r) > idx[k] and r[idx[k]].strip() in v.split('|') for k, v in want.items())]
+        out = io.StringIO()
+        csv.writer(out, lineterminator='\n').writerows(([rd[0]] if rd else []) + keep)
+        data = out.getvalue().encode('utf-8')
+    elif '#' in rel:
         g = rel.split('#', 1)[1]
         rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
         col = rd[0].index('grade') if rd and 'grade' in rd[0] else None
@@ -158,13 +177,198 @@ def _own_state(r):
 SHOW = {'held': 'd', 'changed': 'c', 'failed': 'f', 'bare': 'w'}
 
 
+# ---- work in flight (2026-12-02, Lemay: "the dashboard should show where all the work went") --------------------------
+# A failed read is followed by a triage, a fix PR and a re-read. The Dashboard draws each step:
+#   f  read failed, not triaged yet          t  read failed and triaged (findings sorted, fix to come)
+#   p  a fix PR for it is open               r  a fix changed its text since the failed read: waiting for a re-read
+# t, p and r refine f and the old "changed since a failed read" w; they are never a pass and never move the chain lock.
+
+_reports = _triage = _prs = None
+
+
+def footer_reports():
+    """{repo-relative path: (result, {node: {file: hash}})} for every runner report (read-hashes footer) under
+    docs/reviews/. result is 'pass', 'fail' or None."""
+    global _reports
+    if _reports is None:
+        import json
+        _reports = {}
+        for f in sorted((ROOT / 'docs' / 'reviews').rglob('*.md')):
+            txt = f.read_text(encoding='utf-8-sig', errors='replace')
+            m = re.search(r'<!-- read-hashes (\{.*\}) -->', txt)
+            if not m:
+                continue
+            try:
+                nodes = json.loads(m.group(1))
+            except ValueError:
+                continue
+            head = txt.lstrip().replace('*', '').upper()
+            res = 'pass' if head.startswith('STATUS: PASS') else 'fail' if head.startswith('STATUS: FAIL') else None
+            _reports[f.relative_to(ROOT).as_posix()] = (res, nodes)
+    return _reports
+
+
+def _base(rel):
+    """A report's own name, without the stamp-read- prefix accept() gives its filed copy."""
+    b = rel.rsplit('/', 1)[-1]
+    return b[len('stamp-read-'):] if b.startswith('stamp-read-') else b
+
+
+def _first_added():
+    """{repo-relative path: date the file first landed in git} for docs/reviews (today for a file not in git yet)."""
+    out = {}
+    try:
+        log = subprocess.run(['git', 'log', '--diff-filter=A', '--name-only', '--format=@%cs', '--', 'docs/reviews'],
+                             cwd=ROOT, capture_output=True, text=True, encoding='utf-8').stdout
+    except OSError:
+        return out
+    day = ''
+    for ln in log.splitlines():
+        if ln.startswith('@'):
+            day = ln[1:]
+        elif ln:
+            out[ln] = day                  # newest first, so the last date seen is the first add
+    return out
+
+
+def sweep(write=False):
+    """Record every runner report under docs/reviews/ that says STATUS: FAIL and is not in stamps.csv yet, in place
+    (no copy), dated by the day it landed in git. A pass still needs accept(): green stays a lead's call.
+    Skips course-chain nodes (Arts and Music files its own reads), nodes whose files are gone, a read already on
+    record with the same hashes, and a read older than the node's latest record. Returns the rows; write=True appends
+    them to stamps.csv."""
+    import chain
+    have = rows()
+    seen = {(r['node'], r['report']) for r in have} | {(r['node'], _base(r['report'])) for r in have}
+    same = {(r['node'], r['hashes'], r.get('result') or 'pass') for r in have}
+    last = {}
+    for r in have:
+        last[r['node']] = max(last.get(r['node'], ''), r.get('date') or '')
+    dates, today = _first_added(), dt.date.today().isoformat()
+    order = {'g': 0, 'p': 1, 'r': 2, 'v': 3}
+
+    def key(rel):
+        b = _base(rel)
+        m = re.match(r'([a-z]*)(\d*)', b)
+        return (dates.get(rel, today), order.get(m.group(1), 4), int(m.group(2) or 0), b)
+    new = []
+    for rel in sorted(footer_reports(), key=key):
+        res, nodes = footer_reports()[rel]
+        if res != 'fail':
+            continue
+        day = dates.get(rel, today)
+        for n, fh in nodes.items():
+            fs, hs = list(fh), list(fh.values())
+            if (n, rel) in seen or (n, _base(rel)) in seen or (n, '; '.join(hs), 'fail') in same:
+                continue
+            if chain.in_chain(n) or last.get(n, '') > day or not all(_path(f).exists() for f in fs):
+                continue
+            new.append(dict(node=n, files='; '.join(fs), hashes='; '.join(hs), date=day, report=rel,
+                            reader='Codex night read' if '/codex-night-' in rel else 'runner read', result='fail',
+                            kind='', anchor='', parents=''))
+            last[n] = day
+    if write and new:
+        _migrate()
+        fresh = not STAMPS.exists()
+        with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, COLS, lineterminator='\n')
+            if fresh:
+                w.writeheader()
+            w.writerows(new)
+        global _latest
+        _latest = None
+    return new
+
+
+def triage():
+    """{report name: (repo-relative triage path, finding count)} from the triage reports (docs/reviews/**/triage/)."""
+    global _triage
+    if _triage is None:
+        _triage = {}
+        for f in sorted((ROOT / 'docs' / 'reviews').rglob('triage/*.md')):
+            txt = f.read_text(encoding='utf-8-sig', errors='replace')
+            m = re.search(r'^Source:\s*(\S+)', txt, re.M)
+            if not m:
+                continue
+            c = re.search(r'^Counts:(.*)$', txt, re.M)
+            n = sum(int(x) for x in re.findall(r'\d+', c.group(1))) if c else 0
+            _triage[re.split(r'[\\/]', m.group(1).strip())[-1]] = (f.relative_to(ROOT).as_posix(), n)
+    return _triage
+
+
+def open_prs():
+    """{node: (number, url)} for the open fix PRs listed in the JSON file $CURIO_OPEN_PRS (CI writes it from the GitHub
+    API: a list of {number, url, head, body}). A PR names its nodes in a <!-- nodes: a, b --> line, or is matched by
+    its branch lead/fix-<source> to the read report <prefix>-<source>.md."""
+    global _prs
+    if _prs is None:
+        import json
+        _prs = {}
+        p = os.environ.get('CURIO_OPEN_PRS')
+        if not p or not os.path.exists(p):
+            return _prs
+        prs = json.load(io.open(p, encoding='utf-8'))
+        by_src = {}
+        for rel, (res, nodes) in footer_reports().items():
+            m = re.match(r'[a-z]+\d+-(.+)\.md$', _base(rel))
+            if m:
+                by_src.setdefault(m.group(1), set()).update(nodes)
+        for pr in prs:
+            ns = set()
+            m = re.search(r'<!-- nodes: (.*?) -->', pr.get('body') or '')
+            if m:
+                ns |= {x.strip() for x in m.group(1).split(',') if x.strip()}
+            h = pr.get('head') or ''
+            if h.startswith('lead/fix-'):
+                ns |= by_src.get(h[len('lead/fix-'):], set())
+            for n in ns:
+                _prs.setdefault(n, (pr['number'], pr['url']))
+    return _prs
+
+
+def work(node):
+    """The work letter for a node that is not green: 'f', 't', 'p' or 'r' while a failed read is the latest record,
+    None otherwise (the node keeps its stamp state's letter)."""
+    r = latest().get(node)
+    if r and (r.get('result') or 'pass') == 'fail':
+        if node in open_prs():
+            return 'p'
+        if _own_state(r) == 'bare':
+            return 'r'
+        return 't' if _base(r['report']) in triage() else 'f'
+    p = node.split(':')
+    if p[0] == 'prog' and len(p) == 2:       # a whole subject: its most urgent grade
+        ls = [work('%s:%s' % (node, g)) for g in prog_grades(p[1])]
+        return next((x for x in 'ftpr' if x in ls), None)
+    return None
+
+
+def work_info(node):
+    """For the Dashboard bubble: [read report, triage (path, findings), (PR number, url)], or None."""
+    r = latest().get(node)
+    if not r or (r.get('result') or 'pass') != 'fail':
+        return None
+    return [r['report'], triage().get(_base(r['report'])), open_prs().get(node)]
+
+
+def _letter(node):
+    s = state(node)
+    if s in ('failed', 'bare'):
+        return work(node) or SHOW[s]
+    return SHOW[s]
+
+
 def shown(node, s_):
     """The plan-flow state to draw for a node whose state is s_ ('d' done, 'a', 'e', '.'). Off STRICT, s_ unchanged.
     On STRICT, a done node of a stamped layer is done only while its stamp holds, else 'c' (changed since its read) or
     'w' (waiting for a read)."""
-    if not STRICT or s_ != 'd' or node.split(':')[0] not in LAYERS:
+    if not STRICT or node.split(':')[0] not in LAYERS:
         return s_
-    return SHOW[state(node)]
+    if s_ == 'a' and work(node):              # under way and already read: show where its read stands
+        return work(node)
+    if s_ != 'd':
+        return s_
+    return _letter(node)
 
 
 def day_shown(course, day, written, closed):
@@ -174,10 +378,26 @@ def day_shown(course, day, written, closed):
         return None
     if not STRICT:
         return 'd' if closed else 'a'
-    return SHOW[state('day:%s:%d' % (course, day))]
+    return _letter('day:%s:%d' % (course, day))
 
 
-def add(node, report, reader, files=None, date=None, hashes=None, result='pass'):
+def _migrate():
+    """Give an older stamps.csv the current header (new columns empty on old rows)."""
+    if not STAMPS.exists():
+        return
+    with io.open(STAMPS, encoding='utf-8', newline='') as f:
+        rd = list(csv.DictReader(f))
+        head = f.seek(0) or f.readline().strip().split(',')
+    if head == COLS:
+        return
+    with io.open(STAMPS, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, COLS, lineterminator='\n')
+        w.writeheader()
+        for r in rd:
+            w.writerow({k: r.get(k) or '' for k in COLS})
+
+
+def add(node, report, reader, files=None, date=None, hashes=None, result='pass', kind='full', ripple=True):
     if not report.startswith('docs/reviews/') or not (ROOT / report).exists():
         sys.exit('stamp: the report must be a file under docs/reviews/: %s' % report)
     if not reader.strip():
@@ -188,13 +408,20 @@ def add(node, report, reader, files=None, date=None, hashes=None, result='pass')
     missing = [f for f in fs if not _path(f).exists()]
     if missing:
         sys.exit('stamp: missing: %s' % ', '.join(missing))
+    hs = list(hashes or [file_hash(x) for x in fs])
+    anchor = parents = ''
+    import chain
+    if chain.in_chain(node):
+        anchor, parents = chain.anchor_for(node, fs, hs, result, kind, ripple)
+    _migrate()
     new = not STAMPS.exists()
     with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, COLS, lineterminator='\n')
         if new:
             w.writeheader()
-        w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hashes or [file_hash(x) for x in fs]),
-                        date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result))
+        w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hs),
+                        date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result,
+                        kind=kind if kind != 'full' else '', anchor=anchor, parents=parents))
     global _latest
     _latest = None
     return state(node)
@@ -265,8 +492,11 @@ def queue():
         meta = {r['id']: r for r in csv.DictReader(f)}
     by = would_flip()
     skipped, work = [], {}
+    import chain
     for k in LAYERS:
         for n in by.get(k, []):
+            if chain.in_chain(n) or (k == 'prog' and chain.is_chain_subject(n.split(':')[1])):
+                continue                      # chain courses read top down: `chain.py queue` makes their lines
             fs = files_of(n)
             if not fs or not all(_path(x).exists() for x in fs):
                 skipped.append(n)
@@ -311,10 +541,19 @@ def line_nodes(line):
     p = line.split()
     if p[0] == 'prog' and len(p) == 3 and p[2] == 'all':
         return ['prog:%s' % p[1]], 'the %s progression, every row' % p[1]
+    if p[0] == 'delta' and len(p) == 2:          # a course chain's small-change read (scripts/chain.py)
+        return [p[1]], 'a small-change read of %s' % p[1]
+    if p[0] == 'prog' and len(p) == 4:           # one chain course's slice: prog <subject> K,1,2 <strand>
+        import chain
+        return ['prog:%s:%s:%s' % (p[1], chain.band_of(p[2].split(',')), p[3])], \
+            'the %s progression, grade %s rows of strand %s' % (p[1], p[2].replace(',', ', '), p[3])
     if p[0] == 'prog' and len(p) == 3:           # one grade, or a band "K,1,2": each grade stamps its own node
-        gs = p[2].split(',')
-        return ['prog:%s:%s' % (p[1], g) for g in gs], \
+        import chain
+        gs = p[2].split(',')                     # a chain subject's band also stamps each course slice in it
+        return ['prog:%s:%s' % (p[1], g) for g in gs] + chain.slices_for_band(p[1], gs), \
             'the %s progression, grade %s rows' % (p[1], ', '.join(gs))
+    if p[0] == 'section' and len(p) == 3:
+        return ['section:%s:%s' % (p[1], p[2])], 'section %s plan and its pieces, %s' % (p[2], p[1])
     if p[0] == 'scope' and len(p) == 2:
         return [n for n in ('frame:' + p[1], 'ss:' + p[1]) if all(_path(f).exists() for f in files_of(n))], \
             'the course frame and scope and sequence of %s' % p[1]
@@ -328,6 +567,9 @@ def line_nodes(line):
 
 
 def line_info(line):
+    if line.split()[0] == 'delta':
+        import chain
+        return chain.delta_info(line.split()[1])
     nodes, what = line_nodes(line)
     out = {}
     for n in nodes:
@@ -354,18 +596,27 @@ def accept(report, reader, date=None):
     if not m:
         sys.exit('stamp: no read-hashes footer (not a runner report): %s' % report)
     nodes = json.loads(m.group(1))
+    kind = 'delta' if re.search(r'<!-- read-kind delta -->', txt) else 'full'
+    rip = re.search(r'^\W*RIPPLE:\W*(\w+)', txt, re.M | re.I)
+    if kind == 'delta' and result == 'pass' and not rip:
+        sys.exit('stamp: a small-change read must say RIPPLE: none or RIPPLE: yes: %s' % report)
+    ripple = kind != 'delta' or rip.group(1).lower() != 'none'
     moved = ['%s %s' % (f, n) for n, fh in nodes.items() for f, h in fh.items() if file_hash(f) != h]
     if moved and result == 'pass':
         sys.exit('stamp: changed since the read, read again: %s' % '; '.join(moved))
     first = next(iter(nodes))
     course = first.split(':')[1]
     sub = course if first.split(':')[0] != 'prog' else 'progressions'
+    if kind == 'delta':
+        import chain
+        chain.delta_ready(first)              # refuses a read whose node has since drifted past the cap
     dest = ROOT / 'docs' / 'reviews' / sub / ('stamp-read-%s' % Path(report).name)
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(report, dest)
     rel = dest.relative_to(ROOT).as_posix()
     for n, fh in nodes.items():
-        add(n, rel, reader, files=list(fh), date=date, hashes=list(fh.values()), result=result)
+        add(n, rel, reader, files=list(fh), date=date, hashes=list(fh.values()), result=result, kind=kind,
+            ripple=ripple)
     return rel
 
 
@@ -435,13 +686,35 @@ def self_test():
         rep.write_text('STATUS: FAIL\nbad\n<!-- read-hashes %s -->\n' % __import__('json').dumps(info['nodes']), encoding='utf-8')
         accept(str(rep), 'tester')
         assert state('unit:demo:1') == 'failed' and day_shown('demo', 1, True, True) == 'w'
+        global _reports, _triage, _prs
+        _reports = _triage = _prs = None
         was2, STRICT = STRICT, True
         assert shown('unit:demo:1', 'd') == 'f'
-        STRICT = was2
+        tri = ROOT / 'docs' / 'reviews' / 'night' / 'triage'
+        tri.mkdir(parents=True)
+        (tri / 't1-triage-rep.md').write_text('STATUS: DONE\nSource: x\\rep.md\nCounts: align 2, owner 1.\n', encoding='utf-8')
+        _triage = None
+        assert shown('unit:demo:1', 'd') == 't' and work_info('unit:demo:1')[1][1] == 3
+        prs = ROOT / 'prs.json'
+        prs.write_text('[{"number": 7, "url": "u", "head": "x", "body": "<!-- nodes: unit:demo:1 -->"}]', encoding='utf-8')
+        os.environ['CURIO_OPEN_PRS'], _prs = str(prs), None
+        assert shown('unit:demo:1', 'd') == 'p'
+        del os.environ['CURIO_OPEN_PRS']
+        _prs = None
         f.write_text('plan, fixed\n', encoding='utf-8')
         assert state('unit:demo:1') == 'bare'           # changed since the failed read: waiting for a re-read
+        assert shown('unit:demo:1', 'd') == 'r' and shown('unit:demo:2', 'd') == 'w'
+        # sweep: a failed runner report committed under docs/reviews/ but never accepted is recorded in place
+        (ROOT / 'docs' / 'courses' / 'demo' / 's02.md').write_text('plan 2\n', encoding='utf-8')
+        info = line_info('unit demo 2')
+        (ROOT / 'docs' / 'reviews' / 'night' / 'v1-unit-demo-2.md').write_text(
+            'STATUS: FAIL\nbad\n<!-- read-hashes %s -->\n' % __import__('json').dumps(info['nodes']), encoding='utf-8')
+        _reports = None
+        got = sweep(write=True)
+        assert [r['node'] for r in got] == ['unit:demo:2'] and shown('unit:demo:2', 'd') == 'f' and sweep() == []
+        STRICT = was2
     ROOT, STAMPS = keep
-    _latest = None
+    _latest = _reports = _triage = _prs = None
     print('stamp self-test: ok')
 
 
@@ -465,6 +738,8 @@ def main(a):
     p = sub.add_parser('accept')
     p.add_argument('report')
     p.add_argument('--reader', required=True)
+    p = sub.add_parser('sweep', help='record failed runner reports not in stamps.csv yet (dry run without --write)')
+    p.add_argument('--write', action='store_true')
     p = sub.add_parser('queue')
     p.add_argument('--out', help='write the lines to this file instead of printing them')
     o = ap.parse_args(a)
@@ -482,6 +757,11 @@ def main(a):
         print(json.dumps(line_info(o.text), sort_keys=True))
     elif o.cmd == 'accept':
         print('filed and recorded: %s' % accept(o.report, o.reader))
+    elif o.cmd == 'sweep':
+        new = sweep(o.write)
+        for r in new:
+            print('%s  %s  %s' % (r['date'], r['node'], r['report']))
+        print('%d failed reads %s' % (len(new), 'recorded' if o.write else 'to record (dry run)'), file=sys.stderr)
     elif o.cmd == 'queue':
         lines, skipped = queue()
         if o.out:

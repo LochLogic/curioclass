@@ -12,16 +12,17 @@
   --accent:#c2462a; --accent-ink:#ffffff; --brand:#2f5d62;
   --ok:#2e7d4f; --ok-bg:#e3f3e8; --warn:#9a6a00; --warn-bg:#fbf0d4; --new:#1f5fae; --new-bg:#e2ecfa; --hold:#6c6a75; --hold-bg:#ecebef;
   --wait:#7a4fb8; --fail:#c0392b; --stale:#e0701e; --on-state:#ffffff;
+  --tri:#8a2246; --fixpr:#1d7f86; --reread:#3e3a9e;
   --display:'Fraunces',Georgia,'Times New Roman',serif; --body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; color-scheme:dark}}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; color-scheme:dark}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
 .page{max-width:1340px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
@@ -233,6 +234,12 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .s-w{background:var(--wait)!important;border-color:var(--wait)!important;color:var(--on-state)!important}
 .s-f{background:var(--fail)!important;border-color:var(--fail)!important;color:var(--on-state)!important}
 .s-c{background:var(--stale)!important;border-color:var(--stale)!important;color:#1a1300!important}
+/* work in flight after a failed read (2026-12-02, stamp.work()): t triaged, p fix PR open, r fix merged, waiting for a re-read */
+.s-t{background:var(--tri)!important;border-color:var(--tri)!important;color:var(--on-state)!important}
+.s-p{background:var(--fixpr)!important;border-color:var(--fixpr)!important;color:var(--on-state)!important}
+.bub ul.bwork{margin:6px 0 0;padding-left:18px}
+.bub ul.bwork a{color:inherit;text-decoration:underline}
+.s-r{background:var(--reread)!important;border-color:var(--reread)!important;color:var(--on-state)!important}
 @keyframes pulse{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 30%,transparent)}}
 .urows{display:flex;flex-direction:column;gap:3px}
 .urow{display:grid;grid-template-columns:minmax(90px,190px) 1fr;gap:8px;align-items:center;font:500 12px var(--body);color:var(--muted)}
@@ -240,7 +247,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .cells{display:flex;gap:1px;height:10px;min-width:0}
 .cells i{flex:1 1 0;min-width:0;border-radius:2px;background:color-mix(in srgb,var(--muted) 22%,transparent)}
 .cells.est i{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--muted) 30%,transparent)}
-.cells i.s-e,.cells i.s-a,.cells i.s-d,.cells i.s-w,.cells i.s-f,.cells i.s-c{box-shadow:none}
+.cells i.s-e,.cells i.s-a,.cells i.s-d,.cells i.s-w,.cells i.s-f,.cells i.s-t,.cells i.s-p,.cells i.s-r,.cells i.s-c{box-shadow:none}
 .dayrows .cells{height:8px}
 .dayrows .cells.est{gap:0;outline:1px dashed color-mix(in srgb,var(--muted) 45%,transparent);outline-offset:1px;border-radius:2px}
 .dayrows .cells.est i{box-shadow:none;background:color-mix(in srgb,var(--muted) 8%,transparent);border-radius:0}
@@ -644,16 +651,21 @@ const Folds = (() => {
 
   // plan flow (stats/plan, posted by scripts/plan_flow.py): the seven stages of docs/COURSE-RUN.md as nodes.
   // Counts are data: courses, units and days come from the repo, estimates are drawn as "about" until a frame sets them.
-  const FSTATE = {'.': 'To do', a: 'Being written', w: 'Written, waiting for a read', f: 'Its latest read failed, being fixed',
+  const FSTATE = {'.': 'To do', a: 'Being written', w: 'Written, waiting for a read', f: 'Its latest read failed, not triaged yet',
+    t: 'Read failed and triaged, fix to come', p: 'Read failed, fix PR open', r: 'Fix merged, waiting for a re-read',
     c: 'Changed since its read passed, to re-read', d: 'Read passed on this exact text', e: 'On file from before the plan, to be re-read'};
   // the workflow order of the states (legend, stacked bars). c.a in every counter is all work under way (a, w, f and c);
   // c.w, c.f and c.c are its parts, and stateSegs() splits it back out for the bars.
-  const FORDER = ['.', 'a', 'w', 'f', 'c', 'd', 'e'];
-  const stateSegs = c => [['d', c.d], ['c', c.c || 0], ['f', c.f || 0], ['w', c.w || 0], ['a', c.a - (c.w || 0) - (c.f || 0) - (c.c || 0)], ['e', c.e]].filter(x => x[1] > 0);
-  const addState = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'e') c.e++; else if ('awfc'.includes(s)) { c.a++; if (s !== 'a') c[s] = (c[s] || 0) + 1; } };
-  const parts = c => (c.a - (c.w || 0) - (c.f || 0) - (c.c || 0) ? ` · ${(c.a - (c.w || 0) - (c.f || 0) - (c.c || 0)).toLocaleString()} being written` : '')
+  // t, p and r (2026-12-02) are the steps after a failed read: triaged, fix PR open, fix merged and waiting for a re-read.
+  const FORDER = ['.', 'a', 'w', 'f', 't', 'p', 'r', 'c', 'd', 'e'];
+  const WK = ['w', 'f', 't', 'p', 'r', 'c'];
+  const wsum = c => WK.reduce((a, k) => a + (c[k] || 0), 0);
+  const stateSegs = c => [['d', c.d], ['c', c.c || 0], ['r', c.r || 0], ['p', c.p || 0], ['t', c.t || 0], ['f', c.f || 0], ['w', c.w || 0], ['a', c.a - wsum(c)], ['e', c.e]].filter(x => x[1] > 0);
+  const addState = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'e') c.e++; else if (s === 'a' || WK.includes(s)) { c.a++; if (s !== 'a') c[s] = (c[s] || 0) + 1; } };
+  const parts = c => (c.a - wsum(c) ? ` · ${(c.a - wsum(c)).toLocaleString()} being written` : '')
     + (c.w ? ` · ${c.w.toLocaleString()} waiting for a read` : '') + (c.f ? ` · ${c.f.toLocaleString()} read failed` : '')
-    + (c.c ? ` · ${c.c.toLocaleString()} changed since read` : '');
+    + (c.t ? ` · ${c.t.toLocaleString()} triaged` : '') + (c.p ? ` · ${c.p.toLocaleString()} fix PR open` : '')
+    + (c.r ? ` · ${c.r.toLocaleString()} fixed, to re-read` : '') + (c.c ? ` · ${c.c.toLocaleString()} changed since read` : '');
   // a tiny label on each small node: the grade ("K", "5"), the course ("Bio", "Alg I") or the band ("K-2")
   const TAG = {'World Geography and Ancient Civilizations I': 'Geo I', 'World Geography and Ancient Civilizations II': 'Geo II',
     'Civics: Government and Civic Life': 'Civics', 'World History I': 'WH I', 'World History II': 'WH II', 'US History I': 'US I',
@@ -722,6 +734,15 @@ const Folds = (() => {
     if (fd) { const f = el('p', 'bf'); f.append(el('b', null, fd[0] + ': '), fd[1]); bub.append(f); }
     const lk = ((plan && plan.links) || {})[id];
     if (lk) { const a = el('a', 'blink', 'Open ' + lk[0].replace(/^The /, 'the ') + ' ↗'); a.href = lk[1]; a.target = '_blank'; a.rel = 'noopener'; bub.append(a); }
+    const wk = ((plan && plan.work) || {})[id];
+    if (wk) {
+      const ul = el('ul', 'bwork'), lnk = (txt, href) => { const a = el('a', null, txt); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+      const li = (...xs) => { const l = el('li'); l.append(...xs); ul.append(l); };
+      li(lnk('Failed read report ↗', wk[0]));
+      if (wk[1]) li(lnk(`Triage, ${wk[1][1]} findings ↗`, wk[1][0])); else li('Not triaged yet');
+      if (wk[2]) li(lnk(`Fix PR #${wk[2][0]} open ↗`, wk[2][1]));
+      bub.append(ul);
+    }
     if (inf && inf[1] && !(fd && fd[0] === 'In this grade')) { const n = el('p', 'bn'); n.append(el('b', null, 'Latest: '), inf[1]); bub.append(n); }
     bub.hidden = false; place();
   }
@@ -814,7 +835,7 @@ const Folds = (() => {
     const ix = siteIndex(d), core = scope === 'core';
     document.querySelectorAll('[data-sc]').forEach(b => b.setAttribute('aria-pressed', b.dataset.sc === scope));
     const L = layersOf(ix, core), T = C0();
-    for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 'c']) T[k] += x.c[k] || 0;
+    for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 't', 'p', 'r', 'c']) T[k] += x.c[k] || 0;
     const nC = ix.days.filter(r => !core || !r.faint).length;
     // the ring: share of every piece done (green) with work under way behind it (amber)
     const R = 52, CIRC = 2 * Math.PI * R, ring = $('sring'); ring.replaceChildren();
@@ -855,9 +876,10 @@ const Folds = (() => {
     const first = day(h[0][0]).getTime(), last = Math.max(day(h[h.length - 1][0]).getTime(), day(iso(Date.now())).getTime());
     const dates = []; for (let t = first; t <= last; t += 864e5) dates.push(iso(t));
     const wk = dates.slice(-7);
-    $('spsub').textContent = `files added each day, ${fmtD(dates[0])} to ${fmtD(dates[dates.length - 1])}`;
+    $('spsub').textContent = `files added and read work done each day, ${fmtD(dates[0])} to ${fmtD(dates[dates.length - 1])}`;
     const ns = 'http://www.w3.org/2000/svg';
-    [['Unit plans', 1], ['Section plans', 2], ['Days', 3]].forEach(([label, j]) => {
+    [['Unit plans', 1], ['Section plans', 2], ['Days', 3], ['Reads filed', 4], ['Reads failed', 5], ['Triages', 6], ['Fix PRs merged', 7]].forEach(([label, j]) => {
+      if (j > 3 && !h.some(r => r[j])) return;
       const per = dates.map(t => by[t] ? by[t][j] : 0), cum = []; per.reduce((a, v, i) => (cum[i] = a + v), 0);
       const tot = cum[cum.length - 1] || 0, max = Math.max(...per, 1), n = dates.length, W = 300, H = 58;
       const card = el('div', 'pc1'), top = el('div', 'pt'); top.append(el('span', null, label), el('b', null, nf(tot))); card.append(top);
@@ -935,7 +957,7 @@ const Folds = (() => {
         const w = el('div', 'cms');
         for (const [sid, nd, ncell] of ps) {
           const st = ss.slice(cell, cell + (ncell || 1)); cell += (ncell || 1);
-          const s0 = ['f', 'c', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
+          const s0 = ['f', 't', 'p', 'r', 'c', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
           const days = ds.slice(dayAt, dayAt + nd); dayAt += nd;
           const sp = el('span', 'sec'), b = el('b', s0 !== '.' ? 's-' + s0 : null, sid); b.title = `Section ${sid}: ${FSTATE[s0]}`;
           const q = sq(days); q.setAttribute('role', 'img'); q.setAttribute('aria-label', `Section ${sid}: ${days.filter(x => x === 'd').length} of ${nd} days done`);
@@ -1281,6 +1303,11 @@ const Folds = (() => {
       if (!snap) { $('offline').hidden = false; $('list').replaceChildren(el('div', 'empty', 'The list lives on the Desk on claude.ai.')); return; }
       const wrap = r => ({id: r.id, data: () => r.data});
       $('offline').textContent = 'A read-only copy from ' + snap.at + '. Sign in on claude.ai for live data and to comment.';
+      if (snap.ops) {   // curioclass.org/ops (scripts/ops_board.py): the Dashboard built from main on every deploy, no questions
+        const q = $('tab-desk'); if (q) q.hidden = true;
+        if (tab === 'desk') { tab = 'dash'; showTab(); }
+        $('offline').textContent = 'Built from main' + (snap.sha ? ' at ' + snap.sha : '') + ', ' + snap.at + ' UTC. It rebuilds on every deploy. Questions live on the Desk on claude.ai.';
+      }
       $('offline').hidden = false;
       items = snap.items.map(r => ({id: r.id, ...r.data})); statsRender(); deskQs();
       try { statsApply(snap.stats.map(wrap)); } catch (e) { console.error(e); }

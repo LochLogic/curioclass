@@ -1,0 +1,178 @@
+STATUS: DONE
+Counts: applied 94, skipped 6, ripple edits 25, ripple left 35.
+
+Applied:
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:53, Added the classroom action and willing outside audience.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:54, Made audience booking conditional on availability.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:56, Updated the dates for the two action routes.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:58, Included the effect of a classroom decision in the look-back.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:168, Added both routes to the unit summary.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/frame.md:168, Set out booking, action, documentation and review dates.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:91, Made the unit 10 booking conditional.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:111, Named the evidence each action route can supply.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:113, Updated the sequence for days 157 to 160.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:113, Placed revision before action.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:113, Limited the alternate date to the outside route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:115, Specified when to score D4.3 and D4.8.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:141, Updated the day 157 and 158 summary.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s08.md:139, Made the outside booking optional at the unit 8 handoff.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s08.md:195, Changed the booking handoff to an availability check.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:128, Day 127 note makes booking conditional.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:154, Day 153 goal includes a decision the class can carry out.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:155, Day 154 note specifies evidence for items 3 and 6.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:157, Day 156 goal identifies an audience for each route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:157, Day 156 note applies draft feedback to both routes.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:158, Day 157 goal includes rehearsal for either route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:158, Day 157 note allows revision before either action.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:159, Day 158 goal includes the classroom decision.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:159, Day 158 note gives timing for either route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:160, Day 159 goal records the action and next step.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:160, Day 159 note identifies feedback and evidence for either route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:161, Day 160 goal includes review of the classroom effect.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, data/plans/civics-government-and-civic-life/days.csv:161, Day 160 note specifies evidence for final scoring.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:17, Included classroom results in the revision prompt.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:31, Tied print and spoken D4.3 evidence to outside delivery.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:56, Specified classroom action dates and scoring.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:60, Limited community evidence to exchanges actually held.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:62, Updated the item 3 heading and scoring condition.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:65, Included both routes in the action and listening round.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:65, Limited procedure evidence to the settings reached.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:65, Changed the item 6 heading to cover either action.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:81, Tied scores to observed participation and outside delivery.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:83, Added a classroom participation record.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:85, Limited presentation segments to the outside route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:85, Specified when print and oral delivery can be scored.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:85, Described how each route uses the shared brief.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:87, Added a record of the classroom action on day 158.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:87, Included classroom observations in the response record.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:102, Included both actions in the day 158 student task.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:102, Updated the teacher's role check for either action.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:102, Changed the day 158 table label to act.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:103, Included the classroom result in the listening round.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:136, Included classroom action in the unit overview.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:154, Made venue and safe-route checks conditional on booking.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:154, Qualified the timing of the outside booking check.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:208, Added the classroom option to the action choice.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:211, Specified brief adaptations for each audience.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:212, Specified what to rehearse on each route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:213, Included both actions in the student goal.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:213, Set out day 158 minutes for each route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:214, Added the classroom record to the feedback reading.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:214, Assigned the thank-you minutes on each route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:215, Included classroom effects in the final review.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:217, Qualified the alternate date for the outside route.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:233, Added home action, documentation and scoring directions.
+- t46-triage-v52-prog-social-studies-8.md, finding 1, docs/courses/civics-government-and-civic-life/s10.md:237, Specified how to complete the unit without an outside audience.
+- t46-triage-v52-prog-social-studies-8.md, finding 3, docs/courses/civics-government-and-civic-life/s07.md:61, Required an attributed, print-permitted tribal passage for item 5.
+- t46-triage-v52-prog-social-studies-8.md, finding 3, docs/courses/civics-government-and-civic-life/s07.md:61, Tied the printed key to the passage and governmental function.
+- t46-triage-v52-prog-social-studies-8.md, finding 3, docs/courses/civics-government-and-civic-life/s07.md:84, Specified the reserved passage and its identifying details.
+- t46-triage-v52-prog-social-studies-8.md, finding 3, docs/courses/civics-government-and-civic-life/s07.md:192, Specified packet P sourcing and a permitted substitute.
+- t46-triage-v52-prog-social-studies-8.md, finding 3, docs/courses/civics-government-and-civic-life/s07.md:193, Specified the print rights and attribution to document.
+- t46-triage-v52-prog-social-studies-8.md, finding 4, docs/courses/civics-government-and-civic-life/s07.md:93, Replaced the invented panel with public-data selection directions.
+- t46-triage-v52-prog-social-studies-8.md, finding 4, docs/courses/civics-government-and-civic-life/s07.md:93, Tied the key to values, periods and units in the selected releases.
+- t46-triage-v52-prog-social-studies-8.md, finding 4, docs/courses/civics-government-and-civic-life/s07.md:93, Assigned a second period from the same series for practice.
+- t46-triage-v52-prog-social-studies-8.md, finding 4, docs/courses/civics-government-and-civic-life/s07.md:197, Specified the data and source details to supply for day 116.
+- t46-triage-v52-prog-social-studies-8.md, finding 4, docs/courses/civics-government-and-civic-life/s07.md:290, Updated the modeled reading of the six public indicators.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, data/progressions/social-studies.csv:192, Specified federal terms, judicial tenure and the election limit after succession.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, data/plans/civics-government-and-civic-life/days.csv:54, Day 53 goal specifies elected terms and the succession rule.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, data/plans/civics-government-and-civic-life/days.csv:55, Day 54 goal distinguishes judicial and Cabinet tenure.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, data/plans/civics-government-and-civic-life/days.csv:63, Day 62 goal includes the presidential election limit after succession.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/frame.md:162, Added good-behavior tenure and the election limit after succession.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:46, Specified nominations, judicial tenure and the succession rule.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:50, Updated the assessment summary to include succession.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/s04.md:38, Updated the day 62 assessment wording.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/s04.md:64, Updated the item description to include succession.
+- t46-triage-v52-prog-social-studies-8.md, finding 5, docs/courses/civics-government-and-civic-life/s04.md:166, Specified the election limit after serving part of another term.
+- t46-triage-v52-prog-social-studies-8.md, finding 6, data/progressions/social-studies.csv:205, Qualified the revenue inference and directed students to measured receipts.
+- t46-triage-v52-prog-social-studies-8.md, finding 7, data/progressions/social-studies.csv:185, Identified Franklin's 1751 letter and the retrospective resolution.
+- t46-triage-v52-prog-social-studies-8.md, finding 8, data/progressions/social-studies.csv:196, Added the purpose of public service and six opportunities.
+- t46-triage-v52-prog-social-studies-8.md, finding 8, docs/courses/civics-government-and-civic-life/frame.md:163, Included career and noncareer opportunities at all three levels.
+- t46-triage-v52-prog-social-studies-8.md, finding 8, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:55, Included the purpose and six opportunities in the unit scope.
+- t46-triage-v52-prog-social-studies-8.md, finding 8, data/plans/civics-government-and-civic-life/days.csv:73, Day 72 goal covers the purpose and both opportunities at each level.
+- t46-triage-v52-prog-social-studies-8.md, finding 9, data/progressions/social-studies.csv:204, Named six decision settings and the criterion for comparing procedures.
+- t46-triage-v52-prog-social-studies-8.md, finding 9, data/plans/civics-government-and-civic-life/days.csv:112, Day 111 goal names six settings and their civic purposes.
+- t46-triage-v52-prog-social-studies-8.md, finding 10, data/progressions/social-studies.csv:189, Specified the five document types and the comparison of origins, purposes and effects.
+- t46-triage-v52-prog-social-studies-8.md, finding 10, data/plans/civics-government-and-civic-life/days.csv:36, Day 35 goal uses governing documents.
+- t46-triage-v52-prog-social-studies-8.md, finding 10, data/plans/civics-government-and-civic-life/days.csv:47, Day 46 goal uses governing documents.
+- t46-triage-v52-prog-social-studies-8.md, finding 10, docs/courses/civics-government-and-civic-life/scope-and-sequence.md:37, Updated the assessment summary to say governing documents.
+- t46-triage-v52-prog-social-studies-8.md, finding 10, docs/courses/civics-government-and-civic-life/s03.md:46, Updated the day 46 assessment wording to say governing documents.
+
+Skipped:
+- t46-triage-v52-prog-social-studies-8.md, finding 2, docs/courses/civics-government-and-civic-life/s06.md:64, Owner decision not supplied in the fix request.
+- t46-triage-v52-prog-social-studies-8.md, finding 2, docs/courses/civics-government-and-civic-life/s06.md:77, Owner decision not supplied in the fix request.
+- t46-triage-v52-prog-social-studies-8.md, finding 2, docs/courses/civics-government-and-civic-life/s06.md:81, Owner decision not supplied in the fix request.
+- t46-triage-v52-prog-social-studies-8.md, finding 2, docs/courses/civics-government-and-civic-life/s06.md:99, Owner decision not supplied in the fix request.
+- t46-triage-v52-prog-social-studies-8.md, finding 2, docs/courses/civics-government-and-civic-life/s06.md:237, Owner decision not supplied in the fix request.
+- t46-triage-v52-prog-social-studies-8.md, finding 2, data/plans/civics-government-and-civic-life/days.csv:88, Owner decision not supplied in the fix request.
+
+Ripple edits:
+- docs/courses/civics-government-and-civic-life/s08.md:152
+- docs/courses/civics-government-and-civic-life/s10.md:81
+- docs/courses/civics-government-and-civic-life/s10.md:164
+- docs/courses/civics-government-and-civic-life/s10.md:165
+- docs/courses/civics-government-and-civic-life/s10.md:167
+- docs/courses/civics-government-and-civic-life/s10.md:167
+- docs/courses/civics-government-and-civic-life/s10.md:168
+- docs/courses/civics-government-and-civic-life/s10.md:168
+- docs/courses/civics-government-and-civic-life/s10.md:169
+- docs/courses/civics-government-and-civic-life/s10.md:169
+- docs/courses/civics-government-and-civic-life/s10.md:170
+- docs/courses/civics-government-and-civic-life/s10.md:170
+- docs/courses/civics-government-and-civic-life/s10.md:171
+- docs/courses/civics-government-and-civic-life/s10.md:171
+- docs/courses/civics-government-and-civic-life/s04.md:147
+- docs/courses/civics-government-and-civic-life/s04.md:148
+- docs/courses/civics-government-and-civic-life/s04.md:156
+- data/progressions/parts/ss-68.csv:82
+- data/progressions/parts/ss-68.csv:62
+- data/progressions/parts/ss-68.csv:73
+- docs/courses/civics-government-and-civic-life/s05.md:162
+- data/progressions/parts/ss-68.csv:81
+- docs/courses/civics-government-and-civic-life/s07.md:225
+- docs/courses/civics-government-and-civic-life/s03.md:163
+- docs/courses/civics-government-and-civic-life/s03.md:174
+
+Ripple left:
+- data/progressions/parts/ss-68.csv:86, wording differs from the supplied current text.
+- docs/reviews/codex-write-civics-government-and-civic-life-s08-2026-11-14.md:5, forbidden path under docs/reviews/.
+- docs/reviews/DIGEST.md:91, forbidden path under docs/reviews/.
+- docs/reviews/DIGEST.md:503, forbidden path under docs/reviews/.
+- docs/reviews/frame-6-8-fixes-2026-11-13.md:77, forbidden path under docs/reviews/.
+- docs/reviews/frame-6-8-fixes-2026-11-13.md:218, forbidden path under docs/reviews/.
+- docs/reviews/frame-civics-government-and-civic-life-2026-11-13.md:74, forbidden path under docs/reviews/.
+- docs/reviews/frame-civics-government-and-civic-life-2026-11-13.md:81, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:5075, forbidden path under docs/reviews/.
+- docs/reviews/frame-social-and-emotional-learning-grades-6-to-8-codex-2026-11-25.md.log:5334, forbidden path under docs/reviews/.
+- docs/reviews/plan-civics-government-and-civic-life-2026-11-14.md:55, forbidden path under docs/reviews/.
+- docs/reviews/plan-civics-government-and-civic-life-codex-2026-11-14.md:204, forbidden path under docs/reviews/.
+- docs/reviews/plan-civics-government-and-civic-life-fixes-2026-11-14.md:26, forbidden path under docs/reviews/.
+- docs/reviews/plan-civics-government-and-civic-life-fixes-2026-11-14.md:75, forbidden path under docs/reviews/.
+- docs/reviews/sequence-6-8-fixes-2026-11-14.md:87, forbidden path under docs/reviews/.
+- docs/reviews/sequence-6-8-fixes-2026-11-14.md:124, forbidden path under docs/reviews/.
+- docs/reviews/sequence-6-8-fixes-2026-11-14.md:161, forbidden path under docs/reviews/.
+- docs/reviews/sequence-civics-government-and-civic-life-2026-11-14.md:27, forbidden path under docs/reviews/.
+- docs/reviews/sequence-civics-government-and-civic-life-2026-11-14.md:93, forbidden path under docs/reviews/.
+- docs/reviews/sequence-civics-government-and-civic-life-2026-11-14.md:168, forbidden path under docs/reviews/.
+- docs/reviews/claude-fix-civics-government-and-civic-life-s07-2026-11-17.md:11, forbidden path under docs/reviews/.
+- docs/reviews/claude-fix-civics-government-and-civic-life-s07-2026-11-17.md:17, forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sources-civics-government-and-civic-life-s07-2026-11-17.md:7, forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sources-civics-government-and-civic-life-s07-2026-11-17.md:8, forbidden path under docs/reviews/.
+- docs/reviews/claude-fix-civics-government-and-civic-life-s07-2026-11-17.md:16, forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-assessment-civics-government-and-civic-life-s07-2026-11-17.md:6, forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sources-civics-government-and-civic-life-s07-2026-11-17.md:5, forbidden path under docs/reviews/.
+- docs/reviews/frame-6-8-fixes-2026-11-13.md:83, forbidden path under docs/reviews/.
+- docs/reviews/frame-6-8-fixes-2026-11-13.md:130, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:5069, forbidden path under docs/reviews/.
+- docs/reviews/plan-civics-government-and-civic-life-2026-11-14.md:67, forbidden path under docs/reviews/.
+- docs/reviews/claude-lens-sequence-civics-government-and-civic-life-s05-2026-11-17.md:8, forbidden path under docs/reviews/.
+- docs/reviews/frame-english-language-development-grades-6-to-8-codex-2026-11-25.md.log:5070, forbidden path under docs/reviews/.
+- docs/reviews/frame-social-and-emotional-learning-grades-6-to-8-codex-2026-11-25.md.log:5331, forbidden path under docs/reviews/.
+- data/progressions/parts/ss-68.csv:66, wording differs from the supplied current text.
+
+
+## Runner
+- Branch: lead/fix-prog-social-studies-8
+- Changed files kept: 11
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/328
+- Auto-merge: on

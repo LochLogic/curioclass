@@ -12,9 +12,7 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
-
-Invented for practice. Use pool records X and Y. Revise both faulty models with evidence labels comparing the waves.
+Invented for practice. Use the pool records and faulty models your teacher uncovers. Repair both faulty models. Label the rings’ motion and what travels. Compare wave heights and peak spacing using the frames.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 
