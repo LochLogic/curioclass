@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 65 to 69
 
-Days 66 to 68 use pages of the unit's own read-alouds, read aloud again; they are not made up, so the teacher only makes their pictures. For the made-up cards (days 65 and 69), say aloud each time: "This card is made up for practice." Read each card twice with its picture. Print "invented for practice" in small letters at the foot of every made-up card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. None of these cards or pictures is shown in teaching.
+Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they are not made up, so the teacher only makes their pictures. For the made-up cards (days 65, 66 and 69), say aloud each time: "This card is made up for practice." Read each card twice with its picture. Print "invented for practice" in small letters at the foot of every made-up card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. None of these cards or pictures is shown in teaching.
 
 ## Day 65
 
@@ -32,7 +32,7 @@ Days 66 to 68 use pages of the unit's own read-alouds, read aloud again; they ar
 ## Key (teacher)
 
 - Day 65: Mina and her aunt in who; the school gate in where; they step under the tree in what happens. Not yet: the bicycle as who (G); the park as where (H); the sun alone as the event (I).
-- Day 66: a, Yusuf in the blue mittens with a red stripe; not yet: the red mittens, the mittens alone or the bus (D). b, a detail the page gives (Mama and Baba, the brown paper and string, the note, the snow outside) or one the child says is imagined; not yet: a detail added as if the page says it, such as a red coat (A).
+- Day 66: The drawing shows the gray hat and tiny umbrella. For the oral answer accept a card detail or a detail identified as imagined, such as a smile. Mark the drawing and the oral response separately (D, A).
 - Day 67: a, the kitchen window on a rainy afternoon; not yet: the sunny morning or the bus shelter (H). b, a complete sentence with where or when ("Priya kneels by the kitchen window on a rainy afternoon."); not yet: the short sentence again (AF); "kitchen window" (AE).
 - Day 68: a, Yusuf at the window, the plow pushes the snow, the flakes turn small; not yet: the orange light alone or the lamp post alone as an event (I). b, in that order; not yet: the plow before the rumble (AH).
 - Day 69: a, Ona grinning and waving; not yet: the hill alone (AG). b, a question about a missing detail ("Who does Ona wave to?"); not yet: "What is for lunch?" (AW).
