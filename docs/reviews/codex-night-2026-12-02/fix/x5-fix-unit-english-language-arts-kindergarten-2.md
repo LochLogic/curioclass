@@ -1,0 +1,464 @@
+STATUS: DONE
+Counts: applied 346, skipped 0, ripple edits 84, ripple left 15.
+
+Applied:
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-2/d039.md:115, Answers on child pages (triage line 9).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-2/d039.md:61, Answers on child pages (triage line 11).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-3/d045.md:104, Answers on child pages (triage line 13).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-3/d045.md:51, Answers on child pages (triage line 15).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-5/d052.md:112, Answers on child pages (triage line 17).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-5/d052.md:59, Answers on child pages (triage line 19).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-6/d058.md:115, Answers on child pages (triage line 21).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-6/d058.md:63, Answers on child pages (triage line 23).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-8/d065.md:125, Answers on child pages (triage line 25).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-8/d065.md:71, Answers on child pages (triage line 27).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-9/d070.md:109, Answers on child pages (triage line 29).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-9/d070.md:61, Answers on child pages (triage line 31).
+- t6, finding 1, courses/english-language-arts-kindergarten/u02-10/d075.md:43, Answers on child pages (triage line 33).
+- t6, finding 1, docs/courses/english-language-arts-kindergarten/u02-9.md:40, Answers on child pages (triage line 35).
+- t6, finding 1, docs/courses/english-language-arts-kindergarten/u02-10.md:40, Answers on child pages (triage line 37).
+- t6, finding 2, courses/english-language-arts-kindergarten/texts/gk-u2-03.md:201, Previously taught check passages (triage line 45).
+- t6, finding 2, courses/english-language-arts-kindergarten/texts/gk-u2-01.md:206, Previously taught check passages (triage line 47).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:180, Previously taught check passages (triage line 49).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:216, Previously taught check passages (triage line 51).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:220, Previously taught check passages (triage line 53).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:122, Updated stem for item_id=s02-T1av2 (triage line 55).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:122, Updated answer for item_id=s02-T1av2 (triage line 57).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:122, Updated samples for item_id=s02-T1av2 (triage line 59).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:122, Updated text_ref for item_id=s02-T1av2 (triage line 61).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:221, Previously taught check passages (triage line 63).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:123, Updated stem for item_id=s02-T1bv2 (triage line 65).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:123, Updated answer for item_id=s02-T1bv2 (triage line 67).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:123, Updated samples for item_id=s02-T1bv2 (triage line 69).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:123, Updated text_ref for item_id=s02-T1bv2 (triage line 71).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:222, Previously taught check passages (triage line 73).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:124, Updated stem for item_id=s02-T1cv2 (triage line 75).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:124, Updated answer for item_id=s02-T1cv2 (triage line 77).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:124, Updated samples for item_id=s02-T1cv2 (triage line 79).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:124, Updated text_ref for item_id=s02-T1cv2 (triage line 81).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:223, Previously taught check passages (triage line 83).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:125, Updated stem for item_id=s02-T1dv2 (triage line 85).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:125, Updated answer for item_id=s02-T1dv2 (triage line 87).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:125, Updated samples for item_id=s02-T1dv2 (triage line 89).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:125, Updated text_ref for item_id=s02-T1dv2 (triage line 91).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:224, Previously taught check passages (triage line 93).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:126, Updated stem for item_id=s02-T1ev2 (triage line 95).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:126, Updated answer for item_id=s02-T1ev2 (triage line 97).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:126, Updated samples for item_id=s02-T1ev2 (triage line 99).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:126, Updated text_ref for item_id=s02-T1ev2 (triage line 101).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:225, Previously taught check passages (triage line 103).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:127, Updated stem for item_id=s02-T1fv2 (triage line 105).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:127, Updated answer for item_id=s02-T1fv2 (triage line 107).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:127, Updated samples for item_id=s02-T1fv2 (triage line 109).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:127, Updated text_ref for item_id=s02-T1fv2 (triage line 111).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/s02.md:226, Previously taught check passages (triage line 113).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:128, Updated stem for item_id=s02-T1gv2 (triage line 115).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:128, Updated answer for item_id=s02-T1gv2 (triage line 117).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:128, Updated samples for item_id=s02-T1gv2 (triage line 119).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/items.csv:128, Updated text_ref for item_id=s02-T1gv2 (triage line 121).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/u02-8.md:19, Previously taught check passages (triage line 123).
+- t6, finding 2, docs/courses/english-language-arts-kindergarten/u02-8.md:39, Previously taught check passages (triage line 125).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d067.md:6, Previously taught check passages (triage line 127).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d067.md:7, Previously taught check passages (triage line 129).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d067.md:39, Previously taught check passages (triage line 131).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d067.md:39, Previously taught check passages (triage line 133).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d068.md:6, Previously taught check passages (triage line 135).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d068.md:7, Previously taught check passages (triage line 137).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d068.md:39, Previously taught check passages (triage line 139).
+- t6, finding 2, courses/english-language-arts-kindergarten/u02-8/d068.md:39, Previously taught check passages (triage line 141).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/wrongs.csv:182, Updated shown for item_id=s02-T1av2 (triage line 143).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/wrongs.csv:183, Updated shown for item_id=s02-T1bv2 (triage line 145).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/wrongs.csv:184, Updated shown for item_id=s02-T1cv2 (triage line 147).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/wrongs.csv:185, Updated shown for item_id=s02-T1cv2 (triage line 149).
+- t6, finding 2, data/plans/english-language-arts-kindergarten/ledger.csv:1136, Updated entry for where=u02-8, day=67, kind=case (triage line 151).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/u02-6.md:149, Missing revision hand-off (triage line 163).
+- t6, finding 3, courses/english-language-arts-kindergarten/u02-6/d058.md:35, Missing revision hand-off (triage line 165).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/u02-6.md:31, Missing revision hand-off (triage line 167).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/u02-7.md:72, Missing revision hand-off (triage line 169).
+- t6, finding 3, courses/english-language-arts-kindergarten/u02-7/d059.md:35, Missing revision hand-off (triage line 171).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/u02-7.md:73, Missing revision hand-off (triage line 173).
+- t6, finding 3, courses/english-language-arts-kindergarten/u02-7/d059.md:39, Missing revision hand-off (triage line 175).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/s02.md:499, Missing revision hand-off (triage line 177).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/s02.md:121, Missing revision hand-off (triage line 179).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/s02.md:122, Missing revision hand-off (triage line 181).
+- t6, finding 3, courses/english-language-arts-kindergarten/u02-10/d075.md:35, Missing revision hand-off (triage line 183).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/u02-7.md:68, Missing revision hand-off (triage line 185).
+- t6, finding 3, docs/courses/english-language-arts-kindergarten/s02.md:498, Missing revision hand-off (triage line 187).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/s02.md:212, Foundations evidence overstated (triage line 199).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/s02.md:234, Foundations evidence overstated (triage line 201).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/s02.md:235, Foundations evidence overstated (triage line 203).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/s02.md:163, Foundations evidence overstated (triage line 205).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/u02-8.md:40, Foundations evidence overstated (triage line 207).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/u02-8.md:121, Foundations evidence overstated (triage line 209).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/u02-8.md:187, Foundations evidence overstated (triage line 211).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-8/d067.md:67, Foundations evidence overstated (triage line 213).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-8/d068.md:71, Foundations evidence overstated (triage line 215).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:445, Updated stem for item_id=c1-M12 (triage line 217).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:445, Updated answer for item_id=c1-M12 (triage line 219).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:445, Updated steps for item_id=c1-M12 (triage line 221).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:445, Updated samples for item_id=c1-M12 (triage line 223).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-10/d077.md:31, Foundations evidence overstated (triage line 225).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:467, Updated stem for item_id=c1-M12b (triage line 227).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:467, Updated answer for item_id=c1-M12b (triage line 229).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:467, Updated steps for item_id=c1-M12b (triage line 231).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/items.csv:467, Updated samples for item_id=c1-M12b (triage line 233).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-10/d078.md:31, Foundations evidence overstated (triage line 235).
+- t6, finding 4, docs/courses/english-language-arts-kindergarten/u02-8.md:155, Foundations evidence overstated (triage line 237).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-8/d069.md:61, Foundations evidence overstated (triage line 239).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-8/d069.md:63, Foundations evidence overstated (triage line 241).
+- t6, finding 4, courses/english-language-arts-kindergarten/u02-9/d070.md:65, Foundations evidence overstated (triage line 243).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/ledger.csv:264, Updated entry for where=u02-8, day=(blank), kind=text (triage line 245).
+- t6, finding 4, data/plans/english-language-arts-kindergarten/ledger.csv:1138, Updated entry for where=u02-8, day=67, kind=routine (triage line 247).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:452, Updated stem for item_id=c1-M19 (triage line 255).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:452, Updated answer for item_id=c1-M19 (triage line 257).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:452, Updated text_id for item_id=c1-M19 (triage line 259).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:452, Updated text_ref for item_id=c1-M19 (triage line 261).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d077.md:6, Course retell hand-off (triage line 263).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d077.md:31, Course retell hand-off (triage line 265).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/cards-check-77-78.md:18, Course retell hand-off (triage line 267).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:474, Updated stem for item_id=c1-M19b (triage line 269).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:474, Updated answer for item_id=c1-M19b (triage line 271).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:474, Updated text_id for item_id=c1-M19b (triage line 273).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/items.csv:474, Updated text_ref for item_id=c1-M19b (triage line 275).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d078.md:6, Course retell hand-off (triage line 277).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d078.md:31, Course retell hand-off (triage line 279).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/cards-check-77-78.md:28, Course retell hand-off (triage line 281).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/days.csv:78, Updated note for day=77 (triage line 283).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/days.csv:79, Updated note for day=78 (triage line 285).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/cards-check-77-78.md:34, Course retell hand-off (triage line 287).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d077.md:53, Course retell hand-off (triage line 289).
+- t6, finding 5, courses/english-language-arts-kindergarten/u02-10/d078.md:53, Course retell hand-off (triage line 291).
+- t6, finding 5, docs/courses/english-language-arts-kindergarten/s02.md:53, Course retell hand-off (triage line 293).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/days.csv:58, Updated note for day=57 (triage line 295).
+- t6, finding 5, data/plans/english-language-arts-kindergarten/days.csv:65, Updated note for day=64 (triage line 297).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:109, Conflicting passage for a scored word question (triage line 309).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:121, Conflicting passage for a scored word question (triage line 311).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:124, Conflicting passage for a scored word question (triage line 313).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:191, Conflicting passage for a scored word question (triage line 315).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:192, Conflicting passage for a scored word question (triage line 317).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/u02-9.md:115, Conflicting passage for a scored word question (triage line 319).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/u02-9.md:128, Conflicting passage for a scored word question (triage line 321).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/u02-9.md:129, Conflicting passage for a scored word question (triage line 323).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/u02-9.md:43, Conflicting passage for a scored word question (triage line 325).
+- t6, finding 6, courses/english-language-arts-kindergarten/u02-9/d073.md:23, Conflicting passage for a scored word question (triage line 327).
+- t6, finding 6, data/plans/english-language-arts-kindergarten/days.csv:74, Updated note for day=73 (triage line 329).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:511, Conflicting passage for a scored word question (triage line 331).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/s02.md:498, Conflicting passage for a scored word question (triage line 333).
+- t6, finding 6, docs/courses/english-language-arts-kindergarten/u02-9.md:131, Conflicting passage for a scored word question (triage line 335).
+- t6, finding 6, courses/english-language-arts-kindergarten/u02-9/d073.md:35, Conflicting passage for a scored word question (triage line 337).
+- t6, finding 7, docs/courses/english-language-arts-kindergarten/s02.md:82, Grammar conference time (triage line 345).
+- t6, finding 7, docs/courses/english-language-arts-kindergarten/s02.md:98, Grammar conference time (triage line 347).
+- t6, finding 7, docs/courses/english-language-arts-kindergarten/s02.md:199, Grammar conference time (triage line 349).
+- t6, finding 7, docs/courses/english-language-arts-kindergarten/s02.md:199, Grammar conference time (triage line 351).
+- t6, finding 7, docs/courses/english-language-arts-kindergarten/u02-9.md:38, Grammar conference time (triage line 353).
+- t6, finding 7, data/plans/english-language-arts-kindergarten/items.csv:129, Updated stem for item_id=s02-G1a (triage line 355).
+- t6, finding 7, data/plans/english-language-arts-kindergarten/items.csv:132, Updated stem for item_id=s02-G1d (triage line 357).
+- t6, finding 7, data/plans/english-language-arts-kindergarten/items.csv:132, Updated stem for item_id=s02-G1d (triage line 359).
+- t6, finding 8, data/plans/english-language-arts-kindergarten/days.csv:71, Updated note for day=70 (triage line 367).
+- t6, finding 8, data/plans/english-language-arts-kindergarten/days.csv:76, Updated note for day=75 (triage line 369).
+- t6, finding 8, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:116, Wrong handwriting portfolio identified (triage line 371).
+- t6, finding 8, courses/english-language-arts-kindergarten/u02-10/d075.md:35, Wrong handwriting portfolio identified (triage line 373).
+- t6, finding 8, docs/courses/english-language-arts-kindergarten/u02-10.md:38, Wrong handwriting portfolio identified (triage line 375).
+- t6, finding 8, docs/courses/english-language-arts-kindergarten/u02-10.md:93, Wrong handwriting portfolio identified (triage line 377).
+- t6, finding 9, docs/courses/english-language-arts-kindergarten/s02.md:532, Unsupported text-dependence total (triage line 385).
+- t6, finding 9, docs/courses/english-language-arts-kindergarten/s02.md:534, Unsupported text-dependence total (triage line 387).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/s02.md:432, Weather comparison and retell keys (triage line 395).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/u02-5.md:31, Weather comparison and retell keys (triage line 397).
+- t6, finding 10, courses/english-language-arts-kindergarten/u02-5/cards-exits-49-53.md:44, Weather comparison and retell keys (triage line 399).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/s02.md:433, Weather comparison and retell keys (triage line 401).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/u02-5.md:32, Weather comparison and retell keys (triage line 403).
+- t6, finding 10, courses/english-language-arts-kindergarten/u02-5/cards-exits-49-53.md:45, Weather comparison and retell keys (triage line 405).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/s02.md:435, Weather comparison and retell keys (triage line 407).
+- t6, finding 10, docs/courses/english-language-arts-kindergarten/u02-5.md:34, Weather comparison and retell keys (triage line 409).
+- t6, finding 10, courses/english-language-arts-kindergarten/u02-5/cards-exits-49-53.md:47, Weather comparison and retell keys (triage line 411).
+- t6, finding 11, docs/courses/english-language-arts-kindergarten/s02.md:434, Wrong day 51 key (triage line 419).
+- t6, finding 11, docs/courses/english-language-arts-kindergarten/u02-5.md:33, Wrong day 51 key (triage line 421).
+- t6, finding 11, courses/english-language-arts-kindergarten/u02-5/cards-exits-49-53.md:46, Wrong day 51 key (triage line 423).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:420, Exit versions conflict (triage line 431).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:245, Exit versions conflict (triage line 433).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:429, Exit versions conflict (triage line 435).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:254, Exit versions conflict (triage line 437).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:437, Exit versions conflict (triage line 439).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:262, Exit versions conflict (triage line 441).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:448, Exit versions conflict (triage line 443).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:273, Exit versions conflict (triage line 445).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:449, Exit versions conflict (triage line 447).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:274, Exit versions conflict (triage line 449).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:451, Exit versions conflict (triage line 451).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:276, Exit versions conflict (triage line 453).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:34, Exit versions conflict (triage line 455).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:452, Exit versions conflict (triage line 457).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:277, Exit versions conflict (triage line 459).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:35, Exit versions conflict (triage line 461).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:453, Exit versions conflict (triage line 463).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:278, Exit versions conflict (triage line 465).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:36, Exit versions conflict (triage line 467).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:454, Exit versions conflict (triage line 469).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:279, Exit versions conflict (triage line 471).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:37, Exit versions conflict (triage line 473).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-3.md:30, Exit versions conflict (triage line 475).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:19, Exit versions conflict (triage line 477).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:51, Exit versions conflict (triage line 479).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:52, Exit versions conflict (triage line 481).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:53, Exit versions conflict (triage line 483).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:54, Exit versions conflict (triage line 485).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:55, Exit versions conflict (triage line 487).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/u02-9.md:57, Exit versions conflict (triage line 489).
+- t6, finding 12, data/plans/english-language-arts-kindergarten/ledger.csv:279, Updated entry for where=u02-9, day=(blank), kind=case (triage line 491).
+- t6, finding 12, docs/courses/english-language-arts-kindergarten/s02.md:416, Exit versions conflict (triage line 493).
+- t6, finding 13, docs/courses/english-language-arts-kindergarten/s02.md:447, Drawing goal has no drawing task (triage line 501).
+- t6, finding 13, docs/courses/english-language-arts-kindergarten/u02-8.md:35, Drawing goal has no drawing task (triage line 503).
+- t6, finding 13, courses/english-language-arts-kindergarten/u02-8/cards-exits-65-69.md:35, Drawing goal has no drawing task (triage line 505).
+- t6, finding 13, courses/english-language-arts-kindergarten/u02-8/cards-exits-65-69.md:10, Drawing goal has no drawing task (triage line 507).
+- t6, finding 13, courses/english-language-arts-kindergarten/u02-8/cards-exits-65-69.md:10, Drawing goal has no drawing task (triage line 509).
+- t6, finding 13, courses/english-language-arts-kindergarten/u02-8/d066.md:6, Drawing goal has no drawing task (triage line 511).
+- t6, finding 13, courses/english-language-arts-kindergarten/u02-8/d066.md:7, Drawing goal has no drawing task (triage line 513).
+- t6, finding 13, docs/courses/english-language-arts-kindergarten/u02-8.md:50, Drawing goal has no drawing task (triage line 515).
+- t6, finding 13, docs/courses/english-language-arts-kindergarten/u02-8.md:51, Drawing goal has no drawing task (triage line 517).
+- t6, finding 13, docs/courses/english-language-arts-kindergarten/u02-8.md:187, Drawing goal has no drawing task (triage line 519).
+- t6, finding 14, docs/courses/english-language-arts-kindergarten/s02.md:439, Capitalization evidence (triage line 527).
+- t6, finding 14, docs/courses/english-language-arts-kindergarten/s02.md:456, Capitalization evidence (triage line 529).
+- t6, finding 14, courses/english-language-arts-kindergarten/u02-10/d076.md:26, Capitalization evidence (triage line 531).
+- t6, finding 14, courses/english-language-arts-kindergarten/u02-10/d076.md:84, Capitalization evidence (triage line 533).
+- t6, finding 14, data/plans/english-language-arts-kindergarten/items.csv:161, Updated answer for item_id=s02-X56a (triage line 535).
+- t6, finding 14, courses/english-language-arts-kindergarten/u02-6/cards-exits-54-58.md:36, Capitalization evidence (triage line 537).
+- t6, finding 14, docs/courses/english-language-arts-kindergarten/u02-6.md:36, Capitalization evidence (triage line 539).
+- t6, finding 14, docs/courses/english-language-arts-kindergarten/u02-6.md:51, Capitalization evidence (triage line 541).
+- t6, finding 15, docs/courses/english-language-arts-kindergarten/s02.md:157, Punctuation scoring differs between files (triage line 549).
+- t6, finding 15, docs/courses/english-language-arts-kindergarten/u02-10.md:37, Punctuation scoring differs between files (triage line 551).
+- t6, finding 15, data/plans/english-language-arts-kindergarten/items.csv:154, Updated stem for item_id=s02-E1b (triage line 553).
+- t6, finding 15, courses/english-language-arts-kindergarten/u02-10/d075.md:31, Punctuation scoring differs between files (triage line 555).
+- t6, finding 15, courses/english-language-arts-kindergarten/u02-10/e1-strip-sets.md:53, Punctuation scoring differs between files (triage line 557).
+- t6, finding 15, data/plans/english-language-arts-kindergarten/items.csv:154, Updated steps for item_id=s02-E1b (triage line 559).
+- t6, finding 16, docs/courses/english-language-arts-kindergarten/s02.md:425, Sentence expansion is supplied (triage line 567).
+- t6, finding 16, docs/courses/english-language-arts-kindergarten/u02-2.md:31, Sentence expansion is supplied (triage line 569).
+- t6, finding 16, docs/courses/english-language-arts-kindergarten/u02-2.md:42, Sentence expansion is supplied (triage line 571).
+- t6, finding 16, docs/courses/english-language-arts-kindergarten/u02-2.md:43, Sentence expansion is supplied (triage line 573).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/s02.md:342, Foundations repair schedule (triage line 581).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:49, Updated note for day=48 (triage line 583).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:55, Updated note for day=54 (triage line 585).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:61, Updated note for day=60 (triage line 587).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:65, Updated note for day=64 (triage line 589).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:54, Updated note for day=53 (triage line 591).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:60, Updated note for day=59 (triage line 593).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:67, Updated note for day=66 (triage line 595).
+- t6, finding 17, data/plans/english-language-arts-kindergarten/days.csv:72, Updated note for day=71 (triage line 597).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-4.md:11, Foundations repair schedule (triage line 599).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-4.md:80, Foundations repair schedule (triage line 601).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-4/d048.md:55, Foundations repair schedule (triage line 603).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-6.md:16, Foundations repair schedule (triage line 605).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-6.md:82, Foundations repair schedule (triage line 607).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-6/d054.md:17, Foundations repair schedule (triage line 609).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-6/d054.md:58, Foundations repair schedule (triage line 611).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-6/d054.md:60, Foundations repair schedule (triage line 613).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-7.md:94, Foundations repair schedule (triage line 615).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-7/d060.md:49, Foundations repair schedule (triage line 617).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-7.md:160, Foundations repair schedule (triage line 619).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-7/d064.md:33, Foundations repair schedule (triage line 621).
+- t6, finding 17, courses/english-language-arts-kindergarten/u02-5/d053.md:59, Foundations repair schedule (triage line 623).
+- t6, finding 17, docs/courses/english-language-arts-kindergarten/u02-5.md:149, Foundations repair schedule (triage line 625).
+- t6, finding 18, docs/courses/english-language-arts-kindergarten/u02-6.md:147, Day 58 reporting time (triage line 633).
+- t6, finding 19, docs/courses/english-language-arts-kindergarten/s02.md:171, Incompatible marking scales (triage line 641).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:18, Text availability and sources (triage line 649).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:19, Text availability and sources (triage line 651).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:354, Text availability and sources (triage line 653).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:356, Text availability and sources (triage line 655).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:360, Text availability and sources (triage line 657).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:175, Text availability and sources (triage line 659).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:363, Text availability and sources (triage line 661).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:364, Text availability and sources (triage line 663).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:473, Text availability and sources (triage line 665).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:517, Text availability and sources (triage line 667).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:72, Text availability and sources (triage line 669).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:188, Text availability and sources (triage line 671).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:169, Text availability and sources (triage line 673).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:186, Text availability and sources (triage line 675).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/s02.md:233, Text availability and sources (triage line 677).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:36, Updated note for day=35 (triage line 679).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:37, Updated note for day=36 (triage line 681).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:38, Updated note for day=37 (triage line 683).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:39, Updated note for day=38 (triage line 685).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:40, Updated note for day=39 (triage line 687).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:41, Updated note for day=40 (triage line 689).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:42, Updated note for day=41 (triage line 691).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:43, Updated note for day=42 (triage line 693).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:44, Updated note for day=43 (triage line 695).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:45, Updated note for day=44 (triage line 697).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:46, Updated note for day=45 (triage line 699).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:47, Updated note for day=46 (triage line 701).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:48, Updated note for day=47 (triage line 703).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:49, Updated note for day=48 (triage line 705).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:50, Updated note for day=49 (triage line 707).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:51, Updated note for day=50 (triage line 709).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:52, Updated note for day=51 (triage line 711).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:53, Updated note for day=52 (triage line 713).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:54, Updated note for day=53 (triage line 715).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:55, Updated note for day=54 (triage line 717).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:56, Updated note for day=55 (triage line 719).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:57, Updated note for day=56 (triage line 721).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:58, Updated note for day=57 (triage line 723).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:59, Updated note for day=58 (triage line 725).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:60, Updated note for day=59 (triage line 727).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:60, Updated note for day=59 (triage line 729).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:61, Updated note for day=60 (triage line 731).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:61, Updated note for day=60 (triage line 733).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:62, Updated note for day=61 (triage line 735).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:62, Updated note for day=61 (triage line 737).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:63, Updated note for day=62 (triage line 739).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:63, Updated note for day=62 (triage line 741).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:64, Updated note for day=63 (triage line 743).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:64, Updated note for day=63 (triage line 745).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:65, Updated note for day=64 (triage line 747).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:66, Updated note for day=65 (triage line 749).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:67, Updated note for day=66 (triage line 751).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:68, Updated note for day=67 (triage line 753).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:69, Updated note for day=68 (triage line 755).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:70, Updated note for day=69 (triage line 757).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:71, Updated note for day=70 (triage line 759).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:72, Updated note for day=71 (triage line 761).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:73, Updated note for day=72 (triage line 763).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:74, Updated note for day=73 (triage line 765).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:75, Updated note for day=74 (triage line 767).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:76, Updated note for day=75 (triage line 769).
+- t6, finding 20, data/plans/english-language-arts-kindergarten/days.csv:77, Updated note for day=76 (triage line 771).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/u02-1.md:164, Text availability and sources (triage line 773).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/u02-2.md:155, Text availability and sources (triage line 775).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/u02-6.md:184, Text availability and sources (triage line 777).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/u02-7.md:193, Text availability and sources (triage line 779).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:185, Text availability and sources (triage line 781).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:187, Text availability and sources (triage line 783).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:188, Text availability and sources (triage line 785).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:189, Text availability and sources (triage line 787).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:210, Text availability and sources (triage line 789).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:211, Text availability and sources (triage line 791).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:46, Text availability and sources (triage line 793).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:227, Text availability and sources (triage line 795).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:44, Text availability and sources (triage line 797).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:48, Text availability and sources (triage line 799).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:201, Text availability and sources (triage line 801).
+- t6, finding 20, docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:205, Text availability and sources (triage line 803).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:20, Vocabulary calendar (triage line 811).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:24, Vocabulary calendar (triage line 813).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:25, Vocabulary calendar (triage line 815).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:26, Vocabulary calendar (triage line 817).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:27, Vocabulary calendar (triage line 819).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:28, Vocabulary calendar (triage line 821).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:29, Vocabulary calendar (triage line 823).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:30, Vocabulary calendar (triage line 825).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:31, Vocabulary calendar (triage line 827).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:32, Vocabulary calendar (triage line 829).
+- t6, finding 21, docs/courses/english-language-arts-kindergarten/s02.md:33, Vocabulary calendar (triage line 831).
+
+Skipped:
+None.
+
+Ripple edits:
+- courses/english-language-arts-kindergarten/u02-2/d041.md:114, t6 finding 1, triage line 13.
+- courses/english-language-arts-kindergarten/u02-2/d042.md:113, t6 finding 1, triage line 13.
+- courses/english-language-arts-kindergarten/u02-3/d043.md:128, t6 finding 1, triage line 13.
+- courses/english-language-arts-kindergarten/u02-3/d044.md:109, t6 finding 1, triage line 13.
+- courses/english-language-arts-kindergarten/u02-4/d047.md:113, t6 finding 1, triage line 17.
+- courses/english-language-arts-kindergarten/u02-4/d048.md:107, t6 finding 1, triage line 17.
+- courses/english-language-arts-kindergarten/u02-5/d049.md:112, t6 finding 1, triage line 17.
+- courses/english-language-arts-kindergarten/u02-5/d050.md:107, t6 finding 1, triage line 17.
+- courses/english-language-arts-kindergarten/u02-5/d051.md:112, t6 finding 1, triage line 17.
+- courses/english-language-arts-kindergarten/u02-5/d053.md:112, t6 finding 1, triage line 21.
+- courses/english-language-arts-kindergarten/u02-6/d054.md:134, t6 finding 1, triage line 21.
+- courses/english-language-arts-kindergarten/u02-6/d055.md:118, t6 finding 1, triage line 21.
+- courses/english-language-arts-kindergarten/u02-6/d056.md:118, t6 finding 1, triage line 21.
+- courses/english-language-arts-kindergarten/u02-6/d057.md:132, t6 finding 1, triage line 21.
+- courses/english-language-arts-kindergarten/u02-7/d059.md:126, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-7/d060.md:122, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-7/d061.md:125, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-7/d062.md:126, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-7/d063.md:102, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-7/d064.md:101, t6 finding 1, triage line 25.
+- courses/english-language-arts-kindergarten/u02-8/d066.md:116, t6 finding 1, triage line 29.
+- courses/english-language-arts-kindergarten/u02-8/d067.md:112, t6 finding 1, triage line 29.
+- courses/english-language-arts-kindergarten/u02-8/d068.md:125, t6 finding 1, triage line 29.
+- courses/english-language-arts-kindergarten/u02-8/d069.md:124, t6 finding 1, triage line 29.
+- docs/courses/english-language-arts-kindergarten/s02.md:392 (now line 393), t6 finding 5, triage line 295.
+- docs/courses/english-language-arts-kindergarten/s02.md:399 (now line 400), t6 finding 5, triage line 297.
+- docs/courses/english-language-arts-kindergarten/s02.md:408 (now line 409), t6 finding 6, triage line 329.
+- docs/courses/english-language-arts-kindergarten/s02.md:405 (now line 406), t6 finding 8, triage line 367.
+- docs/courses/english-language-arts-kindergarten/s02.md:410 (now line 411), t6 finding 8, triage line 369.
+- docs/courses/english-language-arts-kindergarten/s02.md:383 (now line 384), t6 finding 17, triage line 583.
+- docs/courses/english-language-arts-kindergarten/s02.md:388 (now line 389), t6 finding 17, triage line 591.
+- docs/courses/english-language-arts-kindergarten/s02.md:389 (now line 390), t6 finding 17, triage line 585.
+- docs/courses/english-language-arts-kindergarten/s02.md:394 (now line 395), t6 finding 17, triage line 593.
+- docs/courses/english-language-arts-kindergarten/s02.md:395 (now line 396), t6 finding 17, triage line 587.
+- docs/courses/english-language-arts-kindergarten/s02.md:399 (now line 400), t6 finding 17, triage line 589.
+- docs/courses/english-language-arts-kindergarten/s02.md:401 (now line 402), t6 finding 17, triage line 595.
+- docs/courses/english-language-arts-kindergarten/s02.md:406 (now line 407), t6 finding 17, triage line 597.
+- docs/courses/english-language-arts-kindergarten/s02.md:370 (now line 371), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:371 (now line 372), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:372 (now line 373), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:373 (now line 374), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:374 (now line 375), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:375 (now line 376), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:376 (now line 377), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:377 (now line 378), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:378 (now line 379), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:379 (now line 380), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:380 (now line 381), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:381 (now line 382), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:382 (now line 383), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:383 (now line 384), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:384 (now line 385), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:385 (now line 386), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:386 (now line 387), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:387 (now line 388), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:388 (now line 389), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:389 (now line 390), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:390 (now line 391), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:391 (now line 392), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:392 (now line 393), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:393 (now line 394), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:394 (now line 395), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:394 (now line 395), t6 finding 20, triage line 729.
+- docs/courses/english-language-arts-kindergarten/s02.md:395 (now line 396), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:395 (now line 396), t6 finding 20, triage line 729.
+- docs/courses/english-language-arts-kindergarten/s02.md:396 (now line 397), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:396 (now line 397), t6 finding 20, triage line 729.
+- docs/courses/english-language-arts-kindergarten/s02.md:397 (now line 398), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:397 (now line 398), t6 finding 20, triage line 729.
+- docs/courses/english-language-arts-kindergarten/s02.md:398 (now line 399), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:398 (now line 399), t6 finding 20, triage line 729.
+- docs/courses/english-language-arts-kindergarten/s02.md:399 (now line 400), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:400 (now line 401), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:401 (now line 402), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:402 (now line 403), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:403 (now line 404), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:404 (now line 405), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:405 (now line 406), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:406 (now line 407), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:407 (now line 408), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:408 (now line 409), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:409 (now line 410), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:410 (now line 411), t6 finding 20, triage line 679.
+- docs/courses/english-language-arts-kindergarten/s02.md:411 (now line 412), t6 finding 20, triage line 679.
+
+Ripple left:
+- courses/english-language-arts-kindergarten/u02-2/d040.md:117, t6 finding 1, no exact repeat.
+- data/ids-registry.csv:67981, t6 finding 2, file not found.
+- docs/courses/english-language-arts-kindergarten/s02.md:342 (now line 343), t6 finding 3, no exact repeat.
+- docs/courses/english-language-arts-kindergarten/s02.md:534 (now line 535), t6 finding 3, no exact repeat.
+- data/ids-registry.csv:67955, t6 finding 4, file not found.
+- data/ids-registry.csv:67984, t6 finding 4, file not found.
+- docs/courses/english-language-arts-kindergarten/frame.md:95, t6 finding 5, no exact repeat.
+- docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:115, t6 finding 5, no exact repeat.
+- docs/courses/english-language-arts-kindergarten/scope-and-sequence.md:132, t6 finding 5, no exact repeat.
+- data/ids-registry.csv:68016, t6 finding 12, file not found.
+- docs/reviews/answer-key-english-language-arts-kindergarten-u02-2026-11-19.md:57, t6 finding 12, forbidden path (dated review).
+- docs/reviews/answer-key-english-language-arts-kindergarten-u02-2026-11-19.md:56, t6 finding 13, forbidden path (dated review).
+- docs/reviews/answer-key-english-language-arts-kindergarten-u02-2026-11-19.md:54, t6 finding 14, forbidden path (dated review).
+- docs/courses/english-language-arts-kindergarten/u02-8.md:187, t6 finding 20, no exact repeat.
+- docs/reviews/claude-lens-assessment-english-language-arts-kindergarten-s02-2026-11-17.md:2, t6 finding 20, forbidden path (dated review).
+
+
+## Runner
+- Branch: lead/fix-unit-english-language-arts-kindergarten-2
+- Changed files kept: 58
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/300
+- Auto-merge: on

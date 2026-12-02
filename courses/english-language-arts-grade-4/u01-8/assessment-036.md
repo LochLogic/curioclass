@@ -20,7 +20,7 @@ Response: ________________________________________
 
 __________________________________________________
 
-Make and support an inference about different readers reaching one card.
+What problem might visitors have if the list left out one pocket number? Explain.
 
 Response: ________________________________________
 

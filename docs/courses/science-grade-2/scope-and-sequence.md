@@ -167,7 +167,7 @@ For 25 to 30 minute periods, keep the hook, essential teaching, safety and a chi
 
 For the shorter mid-year check, keep the two check days and sample fewer previously taught codes: day 57 retains only 2-ESS2-3 (15 minutes) and carries other unit records unchanged; day 58 retains K-2-ETS1-3 and 2-PS1-2 as one fifteen-minute matched-data/purpose task. Each has ten minutes directions/record completion. For year-end, day 74 retains the full 2-PS1-4 argument in fifteen minutes plus ten minutes directions; day 75 keeps all six plant-action groups at three minutes each plus seven minutes set-up/record completion, with plans prepared on day 74 alongside its written argument. Carry other unit records unchanged and list only the sampled codes in that shorter version. No owned part is removed from its unit assessment. Later unit plans must time the actual items before treating these minute budgets as verified task timing.
 
-A school year ten days shorter still has 150 school days, beyond this course's school day 140 finish. If ten science meetings are lost, the following ten unassessed second cases fold into neighbors, leaving 66 meetings from the frame's 76. At the 35-minute baseline each fold saves one 35-minute meeting, 350 minutes in total (400 at 40-minute meetings). Six or eight essential minutes move inside the neighbor by replacing repeated presentations/trials; the evidence, question and model revision stay.
+A school year ten days shorter still has 150 school days, beyond this course's school day 140 finish. If ten science meetings are lost, the shorter year is not available yet (owner, 2026-12-02). Day 62 cannot fold: it keeps the seed comparison and the first pollen-transfer trial. The nine remaining listed folds leave 67 meetings; a 66-meeting version needs another timed fold that preserves the teaching and assessment. At the 35-minute baseline each fold saves one 35-minute meeting, 350 minutes in total (400 at 40-minute meetings). Six or eight essential minutes move inside the neighbor by replacing repeated presentations/trials; the evidence, question and model revision stay.
 
 | Fold-in day | Neighbor | Essential work preserved | Minutes inside neighbor | Meeting minutes saved |
 |---|---|---|---|---|
@@ -178,7 +178,7 @@ A school year ten days shorter still has 150 school days, beyond this course's s
 | 34 | 33 | Protective-cover/grip hardness and texture cases | 8 | 35 to 40 |
 | 41 | 40 | Second pieces/shape set and properties account | 6 | 35 to 40 |
 | 53 | 52 | Second dated plant record, tall/pale versus healthy | 6 | 35 to 40 |
-| 62 | 61 | Smooth versus burr-like seed attachment and limitation | 6 | 35 to 40 |
+| 62 | none | Keep day 62 for seed comparison and the first pollen-transfer trial | 0 | 0 |
 | 69 | 68 | Desert/ocean-shore with pond/forest, equal-count distinction | 8 | 35 to 40 |
 | 71 | 70 | Repeated counts, evidence limits and anchor-model revision | 8 | 35 to 40 |
 

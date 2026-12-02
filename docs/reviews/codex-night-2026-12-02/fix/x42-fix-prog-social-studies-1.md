@@ -1,0 +1,270 @@
+STATUS: DONE
+Counts: applied 19, skipped 35, ripple edits 14, ripple left 184.
+
+Applied:
+- t44-triage-v45-prog-social-studies-1.md, finding 1, data/progressions/social-studies.csv:41 (ss1-community-problems.notes), Added adult screening, hazard reporting and supervised roles.
+- t44-triage-v45-prog-social-studies-1.md, finding 2, data/progressions/social-studies.csv:26 (ss1-citizens.notes), Updated citizenship at birth, later citizenship and resident rights.
+- t44-triage-v45-prog-social-studies-1.md, finding 3, data/progressions/social-studies.csv:35 (ss1-income-jobs.notes), Updated the definitions of income, wages and salary.
+- t44-triage-v45-prog-social-studies-1.md, finding 4, data/progressions/social-studies.csv:24 (ss1-voting.notes), Replaced the election definition.
+- t44-triage-v45-prog-social-studies-1.md, finding 4, data/progressions/social-studies.csv:24 (ss1-voting.notes), Qualified the two classroom votes.
+- t44-triage-v45-prog-social-studies-1.md, finding 4, docs/courses/social-studies-grade-1/scope-and-sequence.md:81, Replaced the general election claim with the two classroom cases.
+- t44-triage-v45-prog-social-studies-1.md, finding 5, data/progressions/social-studies.csv:38 (ss1-saving.notes), Updated deposits, loans and interest.
+- t44-triage-v45-prog-social-studies-1.md, finding 7, data/progressions/social-studies.csv:36 (ss1-goods-services.notes), Corrected the grade sequence for money and decimal notation.
+- t44-triage-v45-prog-social-studies-1.md, finding 7, data/plans/social-studies-grade-1/days.csv:85 (day 84.note), Updated the day 84 note on whole-dollar labels.
+- t44-triage-v45-prog-social-studies-1.md, finding 10, data/progressions/social-studies.csv:25 (ss1-elected-leaders.notes), Named government goods and services with town examples.
+- t44-triage-v45-prog-social-studies-1.md, finding 11, data/progressions/social-studies.csv:41 (ss1-community-problems.notes), Specified the problem, response and possible action at each scale.
+- t44-triage-v45-prog-social-studies-1.md, finding 12, data/progressions/social-studies.csv:29 (ss1-landforms-waters.notes), Added locating and explaining physical features.
+- t44-triage-v45-prog-social-studies-1.md, finding 13, data/progressions/social-studies.csv:23 (ss1-leaders.notes), Added questions about a leader and the people who acted together.
+- t44-triage-v45-prog-social-studies-1.md, finding 14, data/progressions/social-studies.csv:22 (ss1-group-roles.notes), Added assigning duties and giving decision authority.
+- t44-triage-v45-prog-social-studies-1.md, finding 15, data/progressions/social-studies.csv:39 (ss1-supporting-questions.notes), Added a social studies idea and how it helps answer the question.
+- t44-triage-v45-prog-social-studies-1.md, finding 16, data/progressions/social-studies.csv:33 (ss1-calendar-time.notes), Added dated evidence of a recurring event or observation.
+- t44-triage-v45-prog-social-studies-1.md, finding 17, data/progressions/social-studies.csv:27 (ss1-map-represents.notes), Added a physical model with built and natural features.
+- t44-triage-v45-prog-social-studies-1.md, finding 18, data/progressions/social-studies.csv:34 (ss1-sources-past.notes), Added source choices for both question sizes.
+- t44-triage-v45-prog-social-studies-1.md, finding 19, data/progressions/social-studies.csv:35 (ss1-income-jobs.notes), Added the worker roles and income example.
+
+Skipped:
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/progressions/social-studies.csv:30 (ss1-ways-of-living.notes), edit 1, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/days.csv:59 (day 58.goal), edit 2, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/days.csv:59 (day 58.shows), edit 3, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/days.csv:68 (day 67.goal), edit 4, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/days.csv:68 (day 67.shows), edit 5, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, docs/courses/social-studies-grade-1/scope-and-sequence.md:120, edit 6, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, docs/courses/social-studies-grade-1/s06.md:53, edit 7, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, docs/courses/social-studies-grade-1/s06.md:53, edit 8, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, docs/courses/social-studies-grade-1/s06.md:67, edit 9, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, docs/courses/social-studies-grade-1/s06.md:85, edit 10, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:145 (s06-X58.stem), edit 11, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:145 (s06-X58.answer), edit 12, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:145 (s06-X58.steps), edit 13, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:145 (s06-X58.samples), edit 14, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:164 (s06-E5.stem), edit 15, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:164 (s06-E5.answer), edit 16, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:164 (s06-E5.steps), edit 17, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 6, data/plans/social-studies-grade-1/items.csv:164 (s06-E5.samples), edit 18, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 8, data/progressions/social-studies.csv:37 (ss1-choices.hands_on), edit 1, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 8, data/progressions/social-studies.csv:59 (ss2-trade-world.assumes), edit 2, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 8, data/progressions/social-studies.csv:71 (ss3-scarcity-choice.notes), edit 3, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 8, docs/courses/social-studies-grade-3/s03.md:28, edit 4, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/progressions/social-studies.csv:36 (ss1-goods-services.notes), edit 1, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, docs/courses/social-studies-grade-1/frame.md:142, edit 2, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, docs/courses/social-studies-grade-1/frame.md:142, edit 3, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/days.csv:85 (day 84.goal), edit 4, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/days.csv:85 (day 84.shows), edit 5, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, docs/courses/social-studies-grade-1/s08.md:53, edit 6, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, docs/courses/social-studies-grade-1/s08.md:58, edit 7, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, docs/courses/social-studies-grade-1/s08.md:58, edit 8, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/items.csv:231 (s08-E2c.stem), edit 9, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/items.csv:231 (s08-E2c.answer), edit 10, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/items.csv:231 (s08-E2c.steps), edit 11, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 9, data/plans/social-studies-grade-1/items.csv:231 (s08-E2c.samples), edit 12, no owner decision supplied.
+- t44-triage-v45-prog-social-studies-1.md, finding 15, docs/reviews/sequence-social-studies-grade-1-2026-11-14.md:60, forbidden ripple path (also listed under Ripple left).
+
+Ripple edits:
+- data/progressions/parts/ss-k2.csv:26, finding 2, edit 1.
+- data/progressions/parts/ss-k2.csv:35, finding 3, edit 1.
+- data/progressions/parts/ss-k2.csv:24, finding 4, edit 1.
+- data/progressions/parts/ss-k2.csv:38, finding 5, edit 1.
+- docs/courses/social-studies-grade-1/s08.md:170, finding 7, edit 2.
+- data/progressions/parts/ss-k2.csv:25, finding 10, edit 1.
+- data/progressions/parts/ss-k2.csv:29, finding 12, edit 1.
+- data/progressions/parts/ss-k2.csv:23, finding 13, edit 1.
+- data/progressions/parts/ss-k2.csv:22, finding 14, edit 1.
+- data/progressions/parts/ss-k2.csv:39, finding 15, edit 1.
+- data/progressions/parts/ss-k2.csv:33, finding 16, edit 1.
+- data/progressions/parts/ss-k2.csv:27, finding 17, edit 1.
+- data/progressions/parts/ss-k2.csv:34, finding 18, edit 1.
+- data/progressions/parts/ss-k2.csv:35, finding 19, edit 1.
+
+Ripple left:
+- docs/courses/social-studies-grade-1/frame.md:43, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:44, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:45, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:141, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:131, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:132, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:163, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:167, finding 1, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:71, finding 1, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:75, finding 1, no exact repeat.
+- data/progressions/parts/ss-k2.csv:41, finding 1, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:141, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:162, finding 2, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:70, finding 2, no exact repeat.
+- courses/social-studies-grade-1/u07-1/d069.md:17, finding 2, no exact repeat.
+- courses/social-studies-grade-1/u07-1/opener.md:20, finding 2, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:194, finding 2, no exact repeat.
+- courses/social-studies-grade-1/u07-4/packet-day-79.md:28, finding 2, no exact repeat.
+- courses/social-studies-grade-1/u07-4/cards-fresh-tries-day-80.md:14, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/u07-4.md:26, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:136, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:137, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:138, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/u07-1.md:8, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/u07-1.md:10, finding 2, no exact repeat.
+- data/plans/social-studies-grade-1/parts.csv:72, finding 2, no exact repeat.
+- docs/courses/social-studies-grade-1/u08-1.md:15, finding 3, no exact repeat.
+- docs/courses/social-studies-grade-1/u08-1.md:82, finding 3, no exact repeat.
+- courses/social-studies-grade-1/u08-1/opener.md:20, finding 3, no exact repeat.
+- courses/social-studies-grade-1/u08-1/d081.md:27, finding 3, no exact repeat.
+- courses/social-studies-grade-1/u08-1/cards-pilar-noor-hal-day-81.md:22, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:247, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:248, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:313, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:1020, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:1021, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:1081, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:226, finding 3, no exact repeat.
+- data/plans/social-studies-grade-1/sources.csv:235, finding 3, no exact repeat.
+- courses/social-studies-grade-2/u03-3/d041.md:27, finding 3, no exact repeat.
+- data/plans/social-studies-grade-2/ledger.csv:851, finding 3, no exact repeat.
+- data/plans/social-studies-grade-3/ledger.csv:355, finding 3, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:138, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:66, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:72, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:157, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:158, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:164, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:73, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:166, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-1.md:11, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-1.md:13, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-1.md:39, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-1.md:71, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-2.md:13, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-3.md:12, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u07-2.md:9, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/u07-2.md:66, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:34, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:35, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:41, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:74, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:72, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:86, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/errors.csv:41, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:345, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:379, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:431, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:730, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:740, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:752, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:981, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/wrongs.csv:104, finding 4, no exact repeat.
+- data/plans/social-studies-grade-1/wrongs.csv:127, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u04-1/opener.md:12, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u04-1/opener.md:21, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u04-1/story-kite-club.md:27, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u04-1/cards-repairs.md:19, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u07-2/d073.md:35, finding 4, no exact repeat.
+- courses/social-studies-grade-1/u07-2/opener.md:22, finding 4, no exact repeat.
+- data/progressions/parts/ss-k2.csv:24, finding 4, the second notes edit has no exact repeat.
+- data/plans/social-studies-grade-2/ledger.csv:267, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/s02.md:36, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/u02-3.md:17, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/u02-3.md:19, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/u02-3.md:52, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/u02-3.md:129, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-3/u02-4.md:43, finding 4, no exact repeat.
+- data/plans/social-studies-grade-3/items.csv:255, finding 4, no exact repeat.
+- data/plans/social-studies-grade-3/errors.csv:36, finding 4, no exact repeat.
+- data/plans/social-studies-grade-3/ledger.csv:230, finding 4, no exact repeat.
+- data/plans/social-studies-grade-3/ledger.csv:1184, finding 4, no exact repeat.
+- courses/social-studies-grade-3/u02-3/opener.md:24, finding 4, no exact repeat.
+- courses/social-studies-grade-3/u02-3/d037.md:25, finding 4, no exact repeat.
+- courses/social-studies-grade-3/u02-4/d038.md:22, finding 4, no exact repeat.
+- docs/courses/social-studies-grade-1/s08.md:82, finding 5, no exact repeat.
+- docs/courses/social-studies-grade-1/s08.md:175, finding 5, no exact repeat.
+- docs/courses/social-studies-grade-1/u08-3.md:10, finding 5, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:90, finding 5, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:310, finding 5, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:1075, finding 5, no exact repeat.
+- data/progressions/social-studies.csv:72, finding 5, no exact repeat.
+- data/progressions/parts/ss-35.csv:14, finding 5, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:166, finding 7, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:138, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:81, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:88, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:89, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/s04.md:160, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-2.md:9, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-2.md:40, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/u04-2.md:75, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:37, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/errors.csv:59, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:369, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:372, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:381, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:756, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/ledger.csv:758, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/sources.csv:92, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/materials.csv:91, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/opener.md:23, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/opener.md:24, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/d036.md:31, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/d036.md:77, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/story-town-card-and-jar.md:20, finding 10, no exact repeat.
+- courses/social-studies-grade-1/u04-2/story-town-card-and-jar.md:30, finding 10, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:95, finding 10, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:141, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:133, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:134, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:135, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:136, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:137, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:138, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/s07.md:170, finding 11, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:78, finding 11, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:190, finding 11, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:197, finding 11, no exact repeat.
+- data/plans/social-studies-grade-1/items.csv:198, finding 11, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:139, finding 12, no exact repeat.
+- docs/courses/social-studies-grade-1/s05.md:171, finding 12, no exact repeat.
+- docs/courses/social-studies-grade-1/s05.md:172, finding 12, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:51, finding 12, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:52, finding 12, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:137, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:62, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:63, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:64, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/s03.md:164, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/u03-1.md:15, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/u03-1.md:77, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/u03-1.md:86, finding 13, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:22, finding 13, no exact repeat.
+- courses/social-studies-grade-1/u03-1/cards-pair-records.md:32, finding 13, no exact repeat.
+- courses/social-studies-grade-1/u03-1/d021.md:33, finding 13, no exact repeat.
+- courses/social-studies-grade-1/u03-1/d021.md:60, finding 13, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:135, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:28, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:29, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/s01.md:161, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/s01.md:162, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/s01.md:164, finding 14, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:7, finding 14, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:8, finding 14, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:10, finding 14, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:135, finding 15, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:27, finding 15, no exact repeat.
+- docs/courses/social-studies-grade-1/scope-and-sequence.md:28, finding 15, no exact repeat.
+- docs/courses/social-studies-grade-1/s01.md:157, finding 15, no exact repeat.
+- docs/courses/social-studies-grade-1/s01.md:164, finding 15, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:3, finding 15, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:10, finding 15, no exact repeat.
+- docs/reviews/sequence-social-studies-grade-1-2026-11-14.md:60, finding 15, forbidden path.
+- docs/courses/social-studies-grade-1/frame.md:136, finding 16, no exact repeat.
+- docs/courses/social-studies-grade-1/s02.md:149, finding 16, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:12, finding 16, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:139, finding 17, no exact repeat.
+- docs/courses/social-studies-grade-1/s05.md:167, finding 17, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:47, finding 17, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:136, finding 18, no exact repeat.
+- docs/courses/social-studies-grade-1/s02.md:153, finding 18, no exact repeat.
+- data/plans/social-studies-grade-1/days.csv:16, finding 18, no exact repeat.
+- docs/courses/social-studies-grade-1/frame.md:142, finding 19, no exact repeat.
+
+
+## Runner
+- Branch: lead/fix-prog-social-studies-1
+- Changed files kept: 5
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/329
+- Auto-merge: on

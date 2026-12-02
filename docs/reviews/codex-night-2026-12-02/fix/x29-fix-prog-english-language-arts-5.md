@@ -1,0 +1,339 @@
+STATUS: DONE
+Counts: applied 223, skipped 15, ripple edits 8, ripple left 71.
+
+Applied:
+
+- t32 #1 | docs/courses/english-language-arts-grade-5/s01.md:30 | Reserved a named passage and a written quotation for reading-day exits.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s01.md:356 | Paired the Radishes oral reading with written evidence about the move.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s01.md:363 | Added Mom?s quotation to the work-rights source note.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s01.md:385 | Added Kira?s quotation and explanation to the purpose slip.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:92 | Specified when to release the 27 reserved passages and how to use quotations.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:92 | Counted each named reading once.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:90 | Removed exit cards from the reading count.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:462 | Counted 17 whole texts and one excerpt set.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:238 | Set the reserved-passage directions for Unit 3.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:244 | Set the withheld-reading and paired-media directions for Unit 4.
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:96 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:97 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:98 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:99 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:100 | Used the reserved reading and its response key (g5-u2-01 g5-u2-03 g5-u2-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:101 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:102 | Used the reserved reading and its response key (g5-u2-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:103 | Used the reserved reading and its response key (g5-u2-03).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:104 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:105 | Used the reserved reading and its response key (g5-u2-03 g5-u2-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:106 | Used the reserved reading and its response key (g5-u2-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:107 | Used the reserved reading and its response key (g5-u2-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:108 | Used the reserved reading and its response key (g5-u2-05 g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:109 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:110 | Used the reserved reading and its response key (g5-u2-05 g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:111 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:112 | Used the reserved reading and its response key (g5-u2-05 g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:113 | Used the reserved reading and its response key (g5-u2-05 g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:114 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:115 | Used the reserved reading and its response key (g5-u2-05 g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:116 | Used the reserved reading and its response key (g5-u2-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:117 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:118 | Used the reserved reading and its response key (g5-u2-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:119 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:120 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:121 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s02.md:122 | Used the reserved reading and its response key (g5-u2-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:242 | Used the reserved reading and its response key (g5-u3-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:243 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:244 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:245 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:246 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:247 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:248 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:249 | Used the reserved reading and its response key (g5-u3-01 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:250 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:251 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:252 | Used the reserved reading and its response key (g5-u3-03 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:253 | Used the reserved reading and its response key (g5-u3-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:254 | Used the reserved reading and its response key (g5-u3-03 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:255 | Used the reserved reading and its response key (g5-u3-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:256 | Used the reserved reading and its response key (g5-u3-03 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:257 | Used the reserved reading and its response key (g5-u3-01 g5-u3-04 g5-u3-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:258 | Used the reserved reading and its response key (g5-u3-01 g5-u3-02 g5-u3-03 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:259 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:260 | Used the reserved reading and its response key (g5-u3-01 g5-u3-02 g5-u3-03 g5-u3-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:261 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:262 | Used the reserved reading and its response key (g5-u3-01 g5-u3-03).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:263 | Used the reserved reading and its response key (g5-u3-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:264 | Used the reserved reading and its response key (g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:265 | Used the reserved reading and its response key (g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:266 | Used the reserved reading and its response key (g5-u3-01 g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:267 | Used the reserved reading and its response key (g5-u3-01 g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:268 | Used the reserved reading and its response key (g5-u3-01 g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:269 | Used the reserved reading and its response key (g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s03.md:270 | Used the reserved reading and its response key (g5-u3-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:250 | Used the reserved reading and its response key (g5-u4-08).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:251 | Used the reserved reading and its response key (g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:252 | Used the reserved reading and its response key (g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:253 | Used the reserved reading and its response key (g5-u4-06 g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:255 | Used the reserved reading and its response key (g5-u4-06 g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:256 | Used the reserved reading and its response key (g5-u4-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:257 | Used the reserved reading and its response key (g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:258 | Used the reserved reading and its response key (g5-u4-07).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:259 | Used the reserved reading and its response key (g5-u4-06).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:261 | Used the reserved reading and its response key (g5-u4-01).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:262 | Used the reserved reading and its response key (g5-u4-03).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:263 | Used the reserved reading and its response key (g5-u4-04).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:264 | Used the reserved reading and its response key (g5-u4-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:267 | Used the reserved reading and its response key (g5-u4-01 g5-u4-02).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:268 | Used the reserved reading and its response key (g5-u4-01 g5-u4-05).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:272 | Used the reserved reading and its response key (u4-stormwater).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:273 | Used the reserved reading and its response key (u4-south-rim-faq).
+- t32 #1 | docs/courses/english-language-arts-grade-5/s04.md:274 | Used the reserved reading and its response key (u4-south-rim-faq).
+- t32 #1 | docs/courses/english-language-arts-grade-5/u01-1.md:26 | Added Maren?s written evidence question to the oral-reading slip.
+- t32 #1 | docs/courses/english-language-arts-grade-5/u01-2.md:27 | Added a quotation to the Green Beans source note.
+- t32 #1 | docs/courses/english-language-arts-grade-5/u01-7.md:25 | Added a quotation and phrasing explanation to the clock purpose slip.
+- t32 #2 | docs/courses/english-language-arts-grade-5/s02.md:444 | Published the whole-class route and the locally confirmed five-cohort timetable.
+- t32 #2 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:157 | Included both typing and paired-exchange schedules.
+- t32 #2 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:231 | Specified the dated sitting and publication records.
+- t32 #2 | docs/courses/english-language-arts-grade-5/s02.md:309 | Reserved 40 uninterrupted minutes per child.
+- t32 #2 | docs/courses/english-language-arts-grade-5/s02.md:317 | Scheduled each exchange after both partners type.
+- t32 #2 | docs/courses/english-language-arts-grade-5/s02.md:326 | Set verification after the sitting, exchange and feedback.
+- t32 #2 | docs/courses/english-language-arts-grade-5/u02-9.md:136 | Specified a keyboard for each child in the booked sitting.
+- t32 #2 | docs/courses/english-language-arts-grade-5/u02-9.md:148 | Placed concurrent pairs in the booked sitting or cohort.
+- t32 #2 | courses/english-language-arts-grade-5/u02-9/opener.md:17 | Added the subsequent exchange to the device timetable.
+- t32 #3 | data/progressions/ela.csv:162 | Updated notes for e5-multiple-accounts.
+- t32 #3 | docs/courses/english-language-arts-grade-5/frame.md:174 | Named the three Curio Class readings and their historical focus.
+- t32 #3 | docs/courses/english-language-arts-grade-5/frame.md:174 | Distinguished the standpoints of the debut accounts.
+- t32 #3 | docs/courses/english-language-arts-grade-5/frame.md:174 | Attributed the accounts? wording to Curio Class.
+- t32 #3 | docs/courses/english-language-arts-grade-5/frame.md:239 | Updated the credits for the testimony explanation and debut accounts.
+- t32 #3 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:73 | Identified the filed Unit 3 readings.
+- t32 #3 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:89 | Updated the entry for An Argument Against Discrimination.
+- t32 #3 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:90 | Updated the entry for Opening a Closed League.
+- t32 #3 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:91 | Updated the entry for Looking Back at 1947.
+- t32 #3 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:175 | Distinguished the two debut accounts from the testimony explanation.
+- t32 #3 | docs/courses/english-language-arts-grade-5/s03.md:420 | Identified both readings as modern secondhand accounts.
+- t32 #3 | docs/courses/english-language-arts-grade-5/s03.md:424 | Named the Curio Class game account and retrospective.
+- t32 #3 | data/plans/ela-texts.csv:419 | Updated form for g5-u3-02.
+- t32 #3 | data/plans/ela-texts.csv:419 | Updated part for g5-u3-02.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated title for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated author for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated form for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated part for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated todo for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:420 | Updated note for g5-u3-03.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated title for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated author for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated form for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated part for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated demands for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated todo for g5-u3-04.
+- t32 #3 | data/plans/ela-texts.csv:421 | Updated note for g5-u3-04.
+- t32 #3 | data/plans/english-language-arts-grade-5/ledger.csv:270 | Updated entry for s03 text g5-u3-03.
+- t32 #3 | data/plans/english-language-arts-grade-5/ledger.csv:270 | Updated note for s03 text g5-u3-03.
+- t32 #3 | data/plans/english-language-arts-grade-5/ledger.csv:271 | Updated entry for s03 text g5-u3-04.
+- t32 #3 | data/plans/english-language-arts-grade-5/ledger.csv:271 | Updated note for s03 text g5-u3-04.
+- t32 #3 | data/progressions/ela.csv:162 | Updated notes for e5-multiple-accounts.
+- t32 #4 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:215 | Set the evidence threshold and identified the three checks.
+- t32 #4 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:187 | Asked for the effect of one visual detail.
+- t32 #4 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:181 | Specified one evidenced contribution from each medium across the checks.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:89 | Set the B1 illustration prompt and scoring example.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:99 | Set the B2 performance prompt and scoring example.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:165 | Set the independent illustration prompt and scoring example.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:265 | Specified one evidenced contribution of the illustration.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:277 | Required a specific visual detail and its effect.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:707 | Updated stem for s04-A140A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:707 | Updated answer for s04-A140A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:707 | Updated steps for s04-A140A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:707 | Updated samples for s04-A140A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:711 | Updated stem for s04-A141A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:711 | Updated answer for s04-A141A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:711 | Updated steps for s04-A141A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:711 | Updated samples for s04-A141A.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:744 | Updated stem for s04-A152H.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:744 | Updated answer for s04-A152H.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:744 | Updated steps for s04-A152H.
+- t32 #4 | data/plans/english-language-arts-grade-5/items.csv:744 | Updated samples for s04-A152H.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:28 | Set one supported illustration detail as the response.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:28 | Specified the detail-and-effect response format.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:37 | Set the performance-detail requirement.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:37 | Assigned one supported explanation from the withheld audio.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:63 | Specified one detail-and-effect space for the assigned medium.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:97 | Linked one B1 picture detail to its effect.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-4.md:117 | Linked one B2 performance detail to its effect.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-6.md:63 | Linked one illustrated detail to its effect on the passage.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-6.md:63 | Specified one supported effect of the new image.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-6.md:65 | Updated the question and its response space.
+- t32 #4 | docs/courses/english-language-arts-grade-5/u04-6.md:172 | Linked one unseen illustration feature to its effect.
+- t32 #4 | courses/english-language-arts-grade-5/u04-4/teacher-key.md:16 | Set the 140a picture scoring direction.
+- t32 #4 | courses/english-language-arts-grade-5/u04-4/teacher-key.md:49 | Set the 141a performance scoring direction.
+- t32 #4 | courses/english-language-arts-grade-5/u04-6/visual-response-152.md:11 | Directed the student to choose one response row.
+- t32 #4 | courses/english-language-arts-grade-5/u04-4/media-effects-sheet.md:9 | Directed students to one box for the assigned medium.
+- t32 #4 | data/plans/english-language-arts-grade-5/days.csv:141 | Updated note for day 140.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:425 | Updated the day 140 picture check.
+- t32 #4 | data/plans/english-language-arts-grade-5/days.csv:153 | Updated note for day 152.
+- t32 #4 | docs/courses/english-language-arts-grade-5/s04.md:437 | Updated the day 152 visual check.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:83 | Identified the cold reading as a one-scene play.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:7 | Set the form to one-scene play.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:8 | Set the filed word count to 160.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:85 | Set the opening stage direction.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:87 | Formatted Mira?s opening line.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:89 | Set the lamp and side-entrance stage directions.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:91 | Gave Tomas the door offer.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:93 | Gave Mira the request for help.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:95 | Gave Tomas the shelf question.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:97 | Gave Mira the shelf choice and closing bridge line.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:25 | Set the opening stage direction.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:27 | Formatted Mira?s opening line.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:29 | Set the lamp and side-entrance stage directions.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:31 | Gave Tomas the door offer.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:33 | Gave Mira the request for help.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:35 | Gave Tomas the shelf question.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:37 | Gave Mira the shelf choice and closing bridge line.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:10 | Set the opening stage direction.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:12 | Formatted Mira?s opening line.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:14 | Set the lamp and side-entrance stage directions.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:16 | Gave Tomas the door offer.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:18 | Gave Mira the request for help.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:20 | Gave Tomas the shelf question.
+- t32 #5 | courses/english-language-arts-grade-5/u01-7/cold-scene.md:22 | Gave Mira the shelf choice and closing bridge line.
+- t32 #5 | data/plans/ela-texts.csv:389 | Updated form for g5-u1-05.
+- t32 #5 | data/plans/ela-texts.csv:389 | Updated measure for g5-u1-05.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:210 | Updated the quotation key for Mira?s request and choice.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:211 | Updated the evidence about the low shelf.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:212 | Quoted the bridge metaphor in the play prompt.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:222 | Attributed the offer to Tomas.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:315 | Updated the sample to quote the request and shelf choice.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:130 | Used A Shelf for Everyone in sentence 8.
+- t32 #5 | courses/english-language-arts-grade-5/u01-8/language-passage.md:17 | Used A Shelf for Everyone in sentence 8.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:287 | Updated the short-story title and quotation-mark key.
+- t32 #5 | docs/courses/english-language-arts-grade-5/s01.md:346 | Updated the title in the corrected sentence.
+- t32 #5 | docs/courses/english-language-arts-grade-5/u01-7.md:30 | Specified the same play and lamp direction for both readings.
+- t32 #5 | docs/courses/english-language-arts-grade-5/u01-7.md:32 | Updated the evidence for Mira?s request and choice.
+- t32 #5 | docs/courses/english-language-arts-grade-5/u01-8.md:51 | Changed the short-story title to A Shelf for Everyone.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:78 | Updated answer for s01-A38A1.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:78 | Updated steps for s01-A38A1.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:78 | Updated samples for s01-A38A1.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:157 | Updated answer for s01-A41C20.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:157 | Updated steps for s01-A41C20.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:157 | Updated samples for s01-A41C20.
+- t32 #5 | data/plans/english-language-arts-grade-5/items.csv:78 | Updated text_ref for s01-A38A1.
+- t32 #5 | data/plans/english-language-arts-grade-5/wrongs.csv:167 | Updated shown for s01-A41C20.
+- t32 #5 | courses/english-language-arts-grade-5/texts/g5-u1-05.md:42 | Credited the original one-scene play.
+- t32 #6 | data/progressions/ela.csv:175 | Updated notes for e5-research.
+- t32 #6 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:232 | Distinguished the W.5.7 project from the two W.5.8 routes.
+- t32 #6 | docs/courses/english-language-arts-grade-5/s02.md:328 | Distinguished recalled experience from print and digital evidence.
+- t32 #6 | docs/courses/english-language-arts-grade-5/s02.md:506 | Updated the requirements for W.5.7 and W.5.8.
+- t32 #7 | docs/courses/english-language-arts-grade-5/scope-and-sequence.md:219 | Tied the direction of a relationship to evidence in the text.
+- t32 #8 | data/progressions/ela.csv:172 | Updated notes for e5-narrative.
+- t32 #9 | docs/courses/english-language-arts-grade-5/s03.md:44 | Specified the reasoning expectations for grades 5, 6 and 7.
+- t32 #10 | data/progressions/ela.csv:171 | Updated notes for e5-informative.
+- t32 #11 | docs/courses/english-language-arts-grade-5/frame.md:174 | Provided separate examples of linking words, phrases and clauses.
+
+Skipped:
+
+- t32 #1 | docs/reviews/claude-fix-english-language-arts-grade-5-s02-2026-11-17.md:15 | Forbidden path under docs/reviews/.
+- t32 #1 | docs/reviews/claude-lens-assessment-english-language-arts-grade-5-s02-2026-11-17.md:14 | Forbidden path under docs/reviews/.
+- t32 #1 | docs/reviews/claude-lens-sources-english-language-arts-grade-5-s02-2026-11-17.md:13 | Forbidden path under docs/reviews/.
+- t32 #2 | docs/reviews/sequence-english-language-arts-grade-5-fixes-2026-11-15.md:66 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/claude-lens-sources-english-language-arts-grade-5-s03-2026-11-17.md:5 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/claude-lens-sources-english-language-arts-grade-5-s03-2026-11-17.md:19 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/consolidation/step4-E/skel-drift.csv:222 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/consolidation/step4-E2/census.csv:1451 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/frame-english-language-arts-grade-5-2026-11-14.md:92 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/frame-english-language-arts-grade-5-2026-11-14.md:96 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/frame-english-language-arts-grade-5-2026-11-14.md:141 | Forbidden path under docs/reviews/.
+- t32 #3 | docs/reviews/sequence-english-language-arts-grade-5-2026-11-15.md:143 | Forbidden path under docs/reviews/.
+- t32 #5 | docs/reviews/claude-lens-assessment-english-language-arts-grade-5-s01-2026-11-17.md:19 | Forbidden path under docs/reviews/.
+- t32 #5 | docs/reviews/claude-lens-assessment-english-language-arts-grade-5-s01-2026-11-17.md:25 | Forbidden path under docs/reviews/.
+- t32 #5 | docs/reviews/claude-lens-assessment-english-language-arts-grade-5-s01-2026-11-17.md:35 | Forbidden path under docs/reviews/.
+
+Ripple edits:
+
+- data/plans/english-language-arts-grade-5/items.csv:180 [answer] (t32 #1)
+- data/plans/english-language-arts-grade-5/items.csv:180 [steps] (t32 #1)
+- data/plans/english-language-arts-grade-5/items.csv:180 [samples] (t32 #1)
+- data/progressions/parts/ela-35.csv:72 [notes] (t32 #3)
+- data/plans/english-language-arts-grade-5/items.csv:157 [samples] (t32 #5)
+- data/progressions/parts/ela-35.csv:85 [notes] (t32 #6)
+- data/progressions/parts/ela-35.csv:82 [notes] (t32 #8)
+- data/progressions/parts/ela-35.csv:81 [notes] (t32 #10)
+
+Ripple left:
+
+- docs/courses/english-language-arts-grade-5/u01-1.md:27 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u01-1.md:86 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u01-2.md:139 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u01-7.md:26 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u01-7.md:93 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- data/plans/english-language-arts-grade-5/items.csv:3 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- data/plans/english-language-arts-grade-5/items.csv:4 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-1.md:123 (t32 #1) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-2.md:126 (t32 #1) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-7.md:153 (t32 #1) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-7.md:188 (t32 #1) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/u02-6.md:27 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u03-2.md:48 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u02-6/convention-strip.md:14 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u02-6/convention-strip.md:18 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u02-6/convention-strip.md:26 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u02-6/convention-strip.md:28 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u03-2/interschool-slip.md:11 (t32 #1) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/s03.md:295 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/scope-and-sequence.md:155 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:51 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:56 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:69 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:105 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:157 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u02-9.md:179 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- data/plans/english-language-arts-grade-5/days.csv:79 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- data/plans/english-language-arts-grade-5/days.csv:80 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- data/plans/english-language-arts-grade-5/days.csv:81 (t32 #2) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-1.md:126 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-2.md:167 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-3.md:159 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-4.md:157 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-5.md:156 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-6.md:158 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-7.md:165 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-8.md:97 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-8.md:98 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-8.md:99 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-8.md:178 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-9.md:146 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-9.md:168 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u03-8.md:104 (t32 #2) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u03-2.md:273 (t32 #3) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u03-3.md:173 (t32 #3) | File not found at the cited path.
+- data/ids-registry.csv:65042 (t32 #3) | File not found at the cited path.
+- data/ids-registry.csv:65043 (t32 #3) | File not found at the cited path.
+- data/progressions/parts/ela-35.csv:72 (t32 #3) | The comparison sentence ends with ?one disaster? here. Only the separate teacher note matched.
+- docs/courses/english-language-arts-grade-5/u04-4.md:9 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/u04-6.md:12 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-6/visual-response-152.md:13 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-6/visual-response-152.md:15 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-6/visual-response-152.md:16 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-6/visual-response-152.md:17 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-4/media-effects-sheet.md:11 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-4/media-effects-sheet.md:13 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- courses/english-language-arts-grade-5/u04-4/media-effects-sheet.md:15 (t32 #4) | No exact repeat at the cited line, including across line wrapping.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u04-3.md:82 (t32 #4) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u04-3.md:85 (t32 #4) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u04-3.md:92 (t32 #4) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u04-4.md:199 (t32 #4) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u04-6.md:205 (t32 #4) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-7.md:118 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-7.md:157 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-3.md:101 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-3.md:104 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-4.md:110 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-5.md:119 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u01-8.md:164 (t32 #5) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-3.md:92 (t32 #6) | File not found at the cited path.
+- docs/courses/english-language-arts-grade-5/section-skeletons/u02-9.md:194 (t32 #6) | File not found at the cited path.
+
+
+## Runner
+- Branch: lead/fix-prog-english-language-arts-5
+- Changed files kept: 27
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/323
+- Auto-merge: on

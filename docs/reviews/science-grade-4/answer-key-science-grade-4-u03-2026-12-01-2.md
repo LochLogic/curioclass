@@ -1,0 +1,85 @@
+# Cold answer-key read | Grade 4 science, unit 3
+
+Run `science-grade-4-u03-20261201-3`. Full read, 25 check items. I solved 25 cold, including all nine day 55 items. Exposure: none. Unsolved: none. Ten items have blocking faults. The two portfolios are samples for checking keys only. Their scores below are separate from the result recorded by `close`.
+
+## Findings
+
+1. **Blocking | s03-E1, s03-X46, s03-X47 and s03-X54a | Page.** The long right-facing arrow, wave, hollow dot and bottom label in the day 44 wrong example recur in the day 46 bird model, day 46 pool model and day 47 strip model. Removing just the top caption makes all four SVG files identical. A child can repeat the earlier arrow repair. Two of the bird's B curves also repeat day 43 A moments 2 and 3. All three curves in the earlier pond column repeat day 43 B, in the same order. Give the bird, pool and rubber-strip cases their own faulty drawings with different starting positions and errors to locate. Redraw the bird B and earlier pond observations with fresh positions and spacings while preserving the intended comparisons. Check each new observation against its new faulty model.
+2. **Blocking | s03-X46 | Page.** The ticket and scoring steps ask for repairs to two faulty models. The children get two *observation* records, X and Y, but one faulty drawing showing one ring and one arrow. Its caption applies one claim to both rings. A child looking for the second model loses time and may submit only one repair. Print distinct faulty X and Y models with a ring in each, label them to match the observations, and give each a response space.
+3. **Blocking | s03-X44 | Section plan and data.** The step “Equal amplitude, unequal wavelength” and its full-credit example allow a drawing that makes R wider than S. The frames show S wider than R. Specify equal rest-to-peak heights and greater peak-to-peak spacing in S in the key, steps and example. Keep the local tag and traveling-energy checks. Label the records in the faulty drawing so the child can identify which comparison needs repair.
+4. **Blocking | s03-X42 | Page.** The half slip says the frames run “from top to bottom.” Moments 1 and 2 are side by side. Moment 3 is below 1. Reading down the first column skips moment 2. Replace that sentence with “Follow the moment numbers.” Keep the initial mark about what the child represented at two moments, independent of the correctness of their initial idea.
+5. **Blocking | s03-E2-alternatives | Data.** The full-credit dock example pairs “plain GO” with “blank gaps.” A plain card and a blank card can look identical. Two consecutive GO messages can then look like one continuous blank. Specify a visible mark for GO, such as a solid star, and a blank card for the ending. Apply that correction to the day 53 feedback key and day 55 scoring example. One feasible alternative still earns its own point.
+6. **Blocking | s03-X53 | Section plan.** The scoring step requires a retest in quiet and conversation. A child can answer the printed request by designing a sound test in conversation, the only condition where A missed the time limit, and explaining both risks. The ticket never asks for both settings. Change the request to “Plan a test of the shorter pauses in quiet and with conversation. What could happen to time and accuracy?”
+7. **Blocking | s03-X49 | Section plan and data.** The separate desk-message case lists paper, one flashlight and a receiver who cannot count repeated displays. The key also restricts the light to steady use. A child could put shapes on cards and use a change in the light as a visible boundary without counting displays. The earlier class project mentions a steady-light kit, but has different messages and limits. Print the steady-light rule on this ticket if it governs scoring, for example “If you use the flashlight, keep the light steady and use the paper to show when a message ends.” Accept paper-only codes.
+8. **Blocking | s03-X51 | Section plan.** “Give one evidence-based pass judgment for these codes” leaves open whether a supported judgment on P alone suffices. P fails with four correct in 12 seconds, a sound judgment that does not identify Q as the passing code. The key names Q alone, and the meets sample names only Q. Ask “Which code passes? Use the number correct and the time to explain.” Then accept the concise Q answer given by the sample.
+9. **Blocking | s03-X54a | Page and section plan.** The no-printer route on day 54 says to conceal the copied frames and fields until exit time. The supported pond response needs those frames during the earlier Anchor consensus. The section plan also lists both the pond-model and stimulus handouts while the day uses Side 2. Direct both print routes to reveal one pond record during Anchor consensus, collect the supported response there, and hold only the separate grid slip until exit.
+10. **Small | s03-X51, s03-X52, s03-X53 and the dock trial criterion | Unit and section plans.** The scoreable cases are distinguishable, but some numbers recur under unit-plan rule 4. The earlier fallback T prints 25 and 28 seconds. The near exit reuses 25 as its cutoff and the far exit reuses 28 as S's duration. The five-message target recurs in the class test, near exit, pause exit and dock test. These isolated values cannot establish the new answers. For example, set the near test at six in 23 seconds, with P still delivering four in 12 and Q delivering six in 19. Change the far S time from 28 to 17. Use nine messages in each pause trial and eight for the dock, changing every formerly perfect count to match its new target. Keep each intended pass or failure and update the records and keys together. The 0/1 alphabet and the complete one-, two- and three-tap vocabulary have a different status under the small-set exception. The square picture arrangements change, and the new continuous-sound boundary rules out copying the practiced silence.
+11. **Small | Day 55 selection forms and section key introductions | Section plan and page.** The section 3.4 preparation list still calls for separate selection and diagnostic forms. The actual day and supplied directions expressly use one integrated page, on which points come only from earlier work. Point the preparation list to that integrated page. The section 3.1 and 3.3 key introductions each give the blank-response instruction twice. Delete the repeated sentence. Neither editorial correction changes a score.
+
+## Scoring the supplied portfolios
+
+I used the revised evidence for the first score, as directed by the assessment record. The figures in parentheses below are binary component marks in the order shown. An unchanged part of an original drawing or note still counts when the revision retains it. A correct part that a child replaced does not carry forward. The originals explain exactly where two children with the same total showed different understanding.
+
+| Revised wave model (s03-E1) | Nia | Micah |
+|---|---|---|
+| Height comparison, height marks | 1, 0. She writes A highest and B = C, but draws all three at height 2. | 0, 1. He writes C highest but draws 2, 1, 1. |
+| Spacing comparison, spacing marks | 0, 0. Her words put B widest, and she revises C's originally correct gap of 6 to 4. | 1, 1. He names C widest and revises the gaps to 4, 4, 6. |
+| Bird at its mark in moment 1, moment 2 | 1, 1. All three dots are now at the tick, high then low. | 0, 0. Both sets of dots are away from the tick and move from crest to crest. |
+| Traveling energy, observation at the bird | 1, 0. Her energy arrow travels. Her observation follows peak p. | 0, 1. His traveling arrow labels bird and bumps. He correctly cites the bird's change of height at the tick. |
+| Wave total | **4/8** | **4/8** |
+
+For comparison, the original wave pairs were Nia (1,0), (0,1), (1,0), (1,0) and Micah (0,1), (1,0), (0,1), (0,1). Judging the original and revision by taking whichever individual marks are higher would inflate both totals.
+
+| Day 53 dock work, revised on day 54 | Nia | Micah |
+|---|---|---|
+| E2-alternatives. Code 1, code 2 | (1,0). Blank ends the first. Speaking ends the second. | (0,1). Repeated first-code cards never end visibly. The line card ends the second. |
+| E2-comparison. Both criteria together, both settings | (0,1). Gives counts for both settings, drops times. Original was (1,0), shade only. | (1,0). Uses counts and times in daylight only. Original was (0,1), counts in both. |
+| E2-trials. Both new codes in both settings, accuracy and time | (1,0). Plans all four runs but writes only times. | (0,1). Plans only sun, with pairs, times and the pass test. |
+| E2-improvement. Feasible change, complete retest | (0,1). Replaces the extra light with a clap. Retains both settings, paired messages and the timing test. | (1,0). Bigger dark backing could improve contrast. Only sun and no timed criterion. |
+| E2-encode | 0/1. Revised 0111. | 0/1. Revised 0001. |
+| E2-decode | 0/1. Revised black-white above white-black. | 0/1. Revised black-white above white-white. |
+| E2-voice. Receiving step with evidence, required playback | (0,0). Blames a saved message at the sender. | (0,0). Adds a missing digit despite the intact transmission. |
+| Codes total | **4/12** | **4/12** |
+
+The independent encoding is 1101. Decoding 0011 gives two white cells above two black cells. The receiver must turn the intact digits back into “Bring the scarf.” The supplied original encoding, decoding and voice responses also earn zero for each child. The alternatives, trials and improvement points stay on the same components through revision. I scored trial plans independently of flaws in the underlying alternatives.
+
+| Earlier personal engineering evidence (s03-E3) | Nia | Micah |
+|---|---|---|
+| Dated predesign research | 1. Paragraph 1, receiver table and retained uncertain sixth reading. | 1. Paragraph 3, receiver table and retained uncertain sixth reading. |
+| Two personal proposals and peer response | 1. Card and drum rules, peer's reason, revised two-count blank. | 1. Card and drum rules, peer's reason, revised two-count silence. |
+| Interpreted firsthand tests | 1. All 20 pairs match. Cards take 19/23 seconds and drum 24/27 in quiet/conversation, with individual roles recorded. | Unscored. Two quiet runs are documented. The timer failed twice before either conversation run began. |
+| Evidence-based comparison and justified next test | 1. All four runs meet five in 30 seconds. Nia identifies where the talkers stood and proposes testing them closer. | Unscored. Micah correctly labels his fallback and proposes obtaining the missing runs. Both conversation entries in his comparison come from the supplied summary. |
+| Engineering earned / available | **4/4** | **2/2**, two components unavailable. |
+| All earlier evidence earned / available | **12/24** | **10/22** |
+
+No dock or fresh day 55 responses contribute to E3. My cold note credited Micah's reasoning about the fallback in words. The revealed steps reserve the comparison point for firsthand records, so that reasoning receives feedback and the dependent point is unscored. I made no numerical or scientific correction to the locked solutions.
+
+## Other checks
+
+- The remaining formative solutions agreed with the revealed answers, scoring steps, samples and wrong-answer rows. X43 has B taller and wider, with greater local float motion. X45 distinguishes the vertical fabric motion from the carts' local lengthwise motion. X47 uses the dot's height at a fixed position as evidence. X48 requires distinguishable marks and shared meanings, adding order when a sequence needs it.
+- X50a encodes as 0100. X50b can separate LIFT from LOOK with tap, tap, clap, tap, clap. X52 needs the original sent/received entries including misses and the original timing for each far run. For X54b, shared row order gives 1100, or the sender can use 1010 under shared column order. R56 favors cloth for the matched test because less soil washed away. These are different kinds of evidence. R56 is diagnostic for the next unit, with no unit 3 points. The course item table has no additional unit 3 item whose practice field says “Exit box.”
+- I checked the scheduled classroom and home routes on days 42 to 56. The day 46 bird and day 53 transfer sheets are withheld until their independent work periods. Later revisions are private. No reserved text was listed and no page was withheld by reveal. A targeted check of the 56 course day pages through day 56 found no earlier appearance of the distinctive dock/voice or erosion wording, square repair digits, or named observation assets searched. The repeated wave drawings in finding 1 have different file names.
+- Filtered science ledger searches covered rope, fabric, cart, rubber strip, pond, wave, dock, flashlight, tap, coded, soil and bark chips. Earlier grades use carts, cloth/fabric, lights and ponds for other investigations. The grade 2 mat-versus-seedlings erosion test shares the idea of comparing covers, but uses different materials and records. I found no earlier full dock, voice or cloth-versus-bark case. The number-only overlaps are in finding 10. The ledger check was term-filtered, as required.
+
+## Sources and limits
+
+The course rows U3-waves and U3-patterns support the interpretation of local motion, onward energy, peak spacing and height. U3-compression supports local cart motion parallel to a traveling compression. I opened the three sources. [Water waves](https://oceanservice.noaa.gov/facts/wavesinocean.html) · [Grade 4 waves](https://www.nextgenscience.org/topic-arrangement/4waves) · [Traveling waves](https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves)
+
+U3-account supplies the original day 48 reading. I checked it on the integrated page. U3-patterns and U3-images support ordered digital representations, and U3-design supports predesign research, alternatives and testing under different conditions. I opened these references. [Grade 4 waves and information](https://www.nextgenscience.org/topic-arrangement/4waves) · [Binary image transmission](https://www.nasa.gov/stem-content/classroom-activity-decoding-space-images-with-the-deep-space-network/) · [Engineering design](https://www.nextgenscience.org/pe/3-5-ets1-2-engineering-design)
+
+U4-processes and U4-erosion-readiness cover sediment carried by water and comparison of erosion-control designs on day 56. Both opened. I judged the invented cloth/bark outcome only from the stated observations. Likewise the plotted positions, device messages, elapsed seconds and sample portfolios are invented evidence. I checked their internal consistency and did not verify them as measurements. Browser checks outstanding: none. No classroom performance, physical apparatus, rendered print/PDF layout or gate was tested. No course, key or source record was edited. [Weathering and erosion](https://www.nps.gov/articles/000/weathering-erosion.htm) · [Erosion-control design comparison](https://www.nextgenscience.org/pe/2-ess2-1-earths-systems)
+
+## Blind-read file record
+
+I opened the brief `docs/pipeline/briefs/key-read.md`, then the named run's `packet.md` and `answers.csv` under `_scratch/keyread/science-grade-4-u03-20261201-3/`. The job was supplied in the conversation. I checked only the existence of `_scratch/keyread/directions-science-grade-4-u03.md` and read its contents as included in the packet. I read back all 25 completed CSV rows before the separate reveal command. No helper file was created.
+
+These course pages were displayed in the packet or through `keyread.py view`. I used the observation-sheet route and the integrated day 54 and day 55 pages named in the directions.
+
+- Under `courses/science-grade-4/u03-1/` the pages were `exit-d042.md`, `exit-d043.md`, `exit-d044.md`, `stimulus-d042.md`, `stimulus-d043.md`, `stimulus-d044.md`.
+- Under `courses/science-grade-4/u03-2/` the pages were `exit-d045.md`, `exit-d046.md`, `exit-d047.md`, `portfolio-wave.md`, `stimulus-d045.md`, `stimulus-d046.md`, `stimulus-d047.md`.
+- Under `courses/science-grade-4/u03-3/` the pages were `d048.md`, `d050.md`, `exit-d048.md`, `exit-d049.md`, `exit-d050.md`.
+- Under `courses/science-grade-4/u03-4/` the pages were `d051.md`, `d052.md`, `d053.md`, `d054.md`, `d055.md`, `end-assessment.md`, `exit-d051.md`, `exit-d052.md`, `exit-d053.md`, `exit-d054.md`, `next-readiness.md`, `pond-model.md`, `portfolio-codes.md`, `test-fallback.md`.
+
+Under `_scratch/keyread/science-grade-4-u03-20261201-3/pictures/` I opened `6bd038729d7480db.png`, `a8ed62733e2d62e0.png`, `1385a1dc7e1b1016.png`, `e12ea22d1ed7351d.png`, `6dd064011cb1c5b9.png`, `f923ac4823cff2bc.png`, `72484e12fd3d7063.png`, `8949161e4529c32b.png`, `c1a587dee285ae25.png`, `b18d65019d7808bf.png`, `3c929f3127075d1b.png`, `0d00961ef4edeb7c.png`, `f45ca4a9fc026519.png`, `d302c81551430886.png`, `b4217011b3da7f63.png`.
+
+Exposure: none. I saw the assigned observations and explicitly labeled sample work. I did not see a key, prior report, or prior session before locking the answers. No rule breach identified.
