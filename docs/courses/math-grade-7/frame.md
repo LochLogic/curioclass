@@ -53,7 +53,7 @@ Picked up from Math Grade 6 (and grade 4 and 5 threads)
 | What grade 6 (or earlier) hands on | Row it comes from | Where this course picks it up |
 |---|---|---|
 | Equivalent ratios, ratio tables, double number lines | m6-equivalent-ratios; m6-ratio-language | Unit 1 (m7-scale-drawings), unit 2 (m7-proportional-tables), unit 3 (m7-circles: pi as a ratio) |
-| Area of polygons; nets and surface area; volume with fraction edges | m6-polygon-area; m6-surface-area-nets; m6-prism-volume-fractional | Unit 1 (scaled area), unit 3 (circle area), unit 7 (m7-cross-sections, m7-area-volume-composite) |
+| Area of polygons; squares in area formulas; nets and surface area; volume with fraction edges | m6-polygon-area; m6-exponents; m6-surface-area-nets; m6-prism-volume-fractional | Unit 1 (area scales by the square of the scale factor), unit 3 (circle area uses the squared radius), unit 7 (m7-cross-sections, m7-area-volume-composite) |
 | Unit rates and conversions; fraction division | m6-unit-rate; m6-unit-conversion; m6-divide-fractions | Unit 2 (constant of proportionality); unit 4 (m7-unit-rate-fractions) |
 | Dependent variables; four quadrants | m6-dependent-variables; m6-four-quadrants | Unit 2 (m7-proportional-equations, m7-proportional-graphs) |
 | Percent; part-part-whole problems | m6-percent; m6-ratio-parts-problems | Unit 4 (m7-percent-problems); unit 5 (m7-rational-problems); unit 8 (probabilities as percents) |

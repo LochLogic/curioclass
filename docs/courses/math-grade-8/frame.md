@@ -60,7 +60,7 @@ Picked up from Math Grade 7 (and grades 4 and 6 threads)
 | Two-step equations; linear expressions; rational problems | m7-two-step-equations; m7-linear-expressions; m7-rational-problems | Unit 5 (m8-linear-equations, m8-linear-systems) |
 | Circles; composite area and volume | m7-circles; m7-area-volume-composite | Unit 6 (m8-volume-curved); unit 8 (m8-pythagorean-theorem: area proofs) |
 | Signed multiplication and division | m7-rational-multiply-divide | Unit 7 (m8-scientific-notation) |
-| Exponents (grade 6, across grade 7 on purpose) | m6-exponents | Unit 7 (m8-integer-exponents), unit 8 (m8-roots) |
+| Exponents (taught in grade 6, with squares used for area in grade 7) | m6-exponents | Unit 7 (m8-integer-exponents), unit 8 (m8-roots) |
 | Decimal expansions | m7-decimal-expansion | Unit 8 (m8-irrational-numbers) |
 | Signed addition and subtraction; four quadrants | m7-rational-add-subtract; m6-four-quadrants | Unit 8 (m8-coordinate-distance) |
 
