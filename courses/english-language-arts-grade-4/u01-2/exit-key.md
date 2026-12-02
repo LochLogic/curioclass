@@ -21,11 +21,14 @@ Prompt: Compare the poem and Ben's response, using one detail from each.
 
 Answer: The rider pauses at the woods but recalls promises. Ben thinks of his clock window and Grandma's cold bench; rereading makes the road seem longer. Other grounded comparisons work.
 
+Judge the comparison and one relevant detail from each text. A change in Ben's writing is optional.
+
 Look for: The rider pauses at the woods but recalls promises. Ben thinks of his clock window and Grandma's cold bench; rereading makes the road seem longer. Other grounded comparisons work. | Accept other supported responses. | Shape: located source-to-response comparison
 
 Samples: The rider stops at the lovely woods but remembers promises. Ben thinks of his clock window and Grandma's cold bench. When he rereads the last lines, the road seems longer. | Frost names a village party that Ben attends.
 
 Wrong: Frost names a village party that Ben attends. (O).
+
 
 ## s01-X06
 
@@ -47,11 +50,11 @@ Text: g4-u1-01; Part 4, whole December 13: A saying with a crack
 
 Prompt: Explain 'practice makes perfect' using Omar's attempts and Leila's help.
 
-Answer: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection.
+Answer: Practice can help you improve. Omar's O got worse as he kept pressing harder. Leila showed him how to start with a light circle, and his next O was rounder.
 
-Look for: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection. | Accept other supported responses. | Shape: one saying explained through context
+Look for: Record the conventional meaning, what happened as Omar kept trying, and how Leila's help changed his next attempt. Accept any supported response with all three, including a single sentence. | Shape: one saying explained through context
 
-Samples: Changing to a light circle improves his O. Repetition alone did not help when he pressed harder; the saying offers guidance rather than guaranteeing perfection. | Each attempt must already be perfect.
+Samples: Practice can help you improve. Omar's O got worse as he kept pressing harder. Leila showed him how to start with a light circle, and his next O was rounder. | Each attempt must already be perfect.
 
 Wrong: Each attempt must already be perfect. (Z).
 
@@ -68,6 +71,7 @@ Look for: Prose tells the result in sentences. Verse separates writing, lifting 
 Samples: Prose tells the result in sentences. Verse separates writing, lifting and smiling into lines. Drama brackets the lift and smile and labels speech. | All three are poems because the cards are narrow.
 
 Wrong: All three are poems because the cards are narrow. (E).
+
 
 ## s01-X06c
 
