@@ -2,6 +2,8 @@ r"""Curio Class section run. One process per subject. See docs/pipeline/SECTION-
 
     python -X utf8 scripts/section_run.py dry-run <subject> [<units>]   every stage's prompt and command, no model calls
     python -X utf8 scripts/section_run.py run <subject>                 run the lane until a stop (resumes where it stopped)
+    python -X utf8 scripts/section_run.py draft <subject> [<units>]     rough first drafts only: units with no plan and no
+                                                                        items yet; never edits a unit already started
     python -X utf8 scripts/section_run.py status                        progress, backlog, cooldown, carry and usage
 
 Codex runs texts (ELA), prep, write, crefine, texts2 (ELA) and data. Opus takes finished
@@ -567,11 +569,12 @@ def quota_guard(paths, dry):
 
 
 class SectionLane(cl.Lane):
-    def __init__(self, subj, dry=False):
+    def __init__(self, subj, dry=False, fresh=False):
         if subj not in COURSES:
             sys.exit('no section lane %r (lanes: %s)' % (subj, ', '.join(COURSES)))
         self.subj = subj
         self.dry = dry
+        self.fresh = fresh   # draft mode: only units nothing has been written for (owner, 2026-12-02)
         self.dir = RUN / subj / ('dry' if dry else '')
         self.dir.mkdir(parents=True, exist_ok=True)
         if dry:                   # a dry run keeps its own state, fresh each time
@@ -1251,6 +1254,11 @@ class SectionLane(cl.Lane):
                 work.append((u, state))
             elif any('%s:%s-start' % (u, stage) in marks for stage in ('claude', 'key')):
                 self.record_carry(u)   # also recovers a crash just after committing the pass
+        if self.fresh:
+            # rough first drafts only: a unit with any plan, any item row or any stage mark is left alone, so the run
+            # never edits existing work; the Opus review and sweep then touch only the units this run wrote
+            work = [(u, state) for u, state in work if state == 'todo' and len(u.missing_plans()) == len(u.names)
+                    and not u.has_items() and not any(m.startswith(u.key + ':') for m in marks)]
         if limit:
             sample = work[:limit]
             if self.dry and limit > 1 and sample and not any(u.missing_plans() for u, _ in sample):
@@ -1419,9 +1427,9 @@ def main(a):
     if a[:1] == ['status']:
         status()
         return 0
-    if a[:1] in (['run'], ['dry-run']) and len(a) >= 2:
+    if a[:1] in (['run'], ['dry-run'], ['draft']) and len(a) >= 2:
         dry = a[0] == 'dry-run'
-        lane = SectionLane(a[1], dry=dry)
+        lane = SectionLane(a[1], dry=dry, fresh=a[0] == 'draft')
         os.environ['GIT_TERMINAL_PROMPT'] = '0'          # a push never waits on a credential prompt
         with running(lane):
             reason = None
