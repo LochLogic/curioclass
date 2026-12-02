@@ -14,19 +14,14 @@ A reserved packet printed only on day 37. Read the directions once. Children rea
 
 Three materials: card X, sheet Y and cloth Z. All three were tested the same way.
 
-| | Card X | Sheet Y | Cloth Z |
-| --- | --- | --- | --- |
-| Water climb along a strip (cm) | 3 | 0 | 6 |
-| Drop at the middle under the same load (cm) | 1 | 5 | 3 |
-| Gentle press with a blunt stick | no dent | dent | dent |
-| Feel | rough | smooth | rough |
-| Same block on the same slope | held | slipped | held |
-| Wrapped around a curve | cracked | wrapped | wrapped |
+- **Card X.** The middle dropped 1 centimeter under the load. The block stayed put on the slope. The card felt rough. Water climbed 3 centimeters along the strip. The card cracked when we wrapped it around a curve. The stick left no dent.
+- **Sheet Y.** Water climbed 0 centimeters along the strip. The sheet wrapped around the curve. The stick left a dent. The middle dropped 5 centimeters under the load. The sheet felt smooth. The block slipped on the slope.
+- **Cloth Z.** The stick left a dent. The cloth felt rough. The middle dropped 3 centimeters under the load. The cloth wrapped around the curve. The block stayed put on the slope. Water climbed 6 centimeters along the strip.
 
 ## Tasks
 
-1. Put the water numbers and the drop numbers in the right boxes of your record.
-2. Put the press, feel, slope and curve results in the right boxes.
+1. For card X, sheet Y and cloth Z, put how far the water climbed and how far the middle dropped in the right boxes of your record.
+2. For each material, find what happened in the press, feel, slope and wrap tests. Put each result in the right box.
 3. A display ledge must not bend much. Choose a material and show what tells you.
 4. A parcel wrapper must wrap around a curve. Choose a material and show what tells you.
 5. A stamping base must not dent when it is pressed. Choose a material and show what tells you.
