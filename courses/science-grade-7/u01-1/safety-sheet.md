@@ -12,7 +12,7 @@ credit: ours
 3. Hair tied back. Sit at the set distance during a teacher-only demonstration.
 4. Wipe spills at once and tell the teacher. Waste goes where the teacher collects it.
 5. Wash hands with soap after every lab.
-6. Teacher-only: the first demonstration, anything closed in a container, and anything that heats. Why: these are the steps where splashes and pressure can surprise us. Students mix only the named household powders, in open cups, when the teacher says to begin.
+6. The teacher gives the first demonstration, handles closed apparatus and applies any external heat. A closed container can build pressure, and hot equipment can burn. We study commercial heaters from records. In unit 1, students mix only the named household powders in open cups when directed. In unit 2, students may build, test and retest the open-cup warming or cooling device with teacher-portioned salts under the teacher’s supervision and the unit’s protection and temperature limits.
 7. Write one rule in your own words and what it protects.
 
 <div style="border:2px solid #000;padding:.1in"><div style="border-bottom:1px solid #000;height:0.32in"></div><div style="border-bottom:1px solid #000;height:0.32in"></div><div style="border-bottom:1px solid #000;height:0.32in"></div><div style="border-bottom:1px solid #000;height:0.32in"></div></div>
