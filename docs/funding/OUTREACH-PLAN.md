@@ -274,7 +274,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 | ED supplemental priorities comment | 3 | None | POSTED by Cory 2026-11-27, tracking mwz-y2ap-8ofp (SCALE.md, Outreach) | Done | 2026-12-07 |
 | Virginia K-12 science HQIM webinar | 2 | None | Register and attend; learn the 2027 review terms | Cory | 2026-12-14 |
 | NSF TechAccess, round 2 letter of intent | 2 | A Colorado hub lead | No Colorado lead found 2026-11-27; note to CU Boulder's Research & Innovation Office asking who leads SENT 2026-11-27. REPLIED 2026-11-30: Leif Anders passed it to the team that ran CU's spring competition; they or Leif will get back to us | Cory | 2026-12-15 (may move: NSF says a revised solicitation is coming) |
-| IES Seedlings to Scale, Phase One | 2 | A research partner already applying | Notes to CU Boulder iSAT and DU SENT 2026-11-27. A phone number correction for iSAT is drafted | Cory | 2026-12-11 |
+| IES Seedlings to Scale, Phase One | 2 | A research partner already applying | Notes to CU Boulder iSAT and DU SENT 2026-11-27. The iSAT phone correction was declined (Cory, 2026-12-01) | Cory | 2026-12-11 |
 | NLnet Restack | 1 | A European lead partner; not framed as AI | Low odds; note proposing that the Kiwix Association (Switzerland) lead offline packaging of K-3 science SENT 2026-11-27 | Cory | 2027-01-03 |
 | Tällberg-SNF-Eliasson Prize | 2 | Someone else nominates | Outline drafted (tallberg-nomination-outline.txt); Cory picks a non-family nominator; 2027 window not posted yet | Cory | Feb 2027 |
 | Yidan Prize, Education Development | 2 | 3 letters; impact evidence | Decide in February whether the facts fit; if yes, line up 3 letter writers | Cory | 2027-03-02 |
@@ -370,7 +370,7 @@ email arrived.
 
 | Who | What they need | Draft (drafts/paste-ready/) | Send by |
 |---|---|---|---|
-| CU Boulder iSAT | The right phone number | isat-phone-correction.txt | Now |
+| Middlebury Community Schools, Indiana (Jeremy Miller, Director of Technology) | A first note asking for a 20-minute call and teacher notes on the tools; their Schoology sends visits to our tools, which the email doesn't mention. On hold (Cory, 2026-12-01) | Project files: funding/middlebury-email-draft.md | 2026-12-15 |
 
 ### B. They may reply (what we're waiting for)
 
@@ -380,7 +380,7 @@ email arrived.
 | Lea DeForest, ISKME | Next steps for adding our materials to the OERColorado Hub; Mallorie has handed this to Lea | 2026-12-07 |
 | CNDC | Next steps after our reply. Its signature asks for 24 to 48 hours | 2026-12-03 |
 | DU (Peter Organisciak) | Whether anyone is applying to IES (due 2026-12-11) | 2026-12-03 |
-| CU Boulder iSAT | The same IES question | The phone correction is the follow-up |
+| CU Boulder iSAT | The same IES question | None planned; the phone correction was declined (Cory, 2026-12-01) |
 | CU Boulder Research & Innovation Office (Leif Anders) | The right contact for a Colorado TechAccess hub (letter due 2026-12-15, may move). Leif passed our note on; that team or Leif will reply | 2026-12-07 |
 | Kiwix | Whether they'd lead the NLnet idea (due 2027-01-03) | 2026-12-08 |
 | Gates Family Foundation, Rose Community Foundation, Colorado Education Initiative | A short introduction; Rose and the Colorado Education Initiative also publish phone numbers (CONTACTS.md) | 2026-12-08, by email or phone |
@@ -417,14 +417,13 @@ suggest, so the next step is other Colorado funders (D).
 
 ### D. Where we go next
 
-1. **Send now (Cory):** the iSAT phone correction in A.
-2. **Two forms (Cory submits):** Dunn Family Foundation and the Commonwealth of Learning (items 44 and 45).
-3. **Claude drafts next:** Stand Together's proposal text (check its route first); current contacts for the Global
+1. **Two forms (Cory submits):** Dunn Family Foundation and the Commonwealth of Learning (items 44 and 45).
+2. **Claude drafts next:** Stand Together's proposal text (check its route first); current contacts for the Global
    Digital Library, StoryWeaver, Siyavula and Rising Academies; listing text for OER Commons, MERLOT and the state hubs,
    plus the Kiwix request; and the White House pledge, aiEDU, Code.org and Awesome Foundation drafts in the new voice.
-4. **Research next:** local corporate giving and crowdfunding for a named build (not searched yet), and more Colorado
+3. **Research next:** local corporate giving and crowdfunding for a named build (not searched yet), and more Colorado
    family foundations. Check every "Ruled out" list first.
-5. **After a sponsor signs:** Hughes, Hill, Dreyfus, Dunn and Stand Together, after rechecking each one's rules on
+4. **After a sponsor signs:** Hughes, Hill, Dreyfus, Dunn and Stand Together, after rechecking each one's rules on
    sponsored projects. The Denver Foundation and Longview are dated below.
 
 ### E. Dates
@@ -434,7 +433,7 @@ suggest, so the next step is other Colorado funders (D).
 | 2026-12-02 | Oregon instructional materials office hours, 12:00 to 1:00pm (time zone not printed; looks meant for districts) |
 | 2026-12-11 | IES Seedlings to Scale |
 | 2026-12-14 | Virginia K-12 science webinar |
-| 2026-12-15 | NSF TechAccess letter of intent (may move) |
+| 2026-12-15 | NSF TechAccess letter of intent (may move). Middlebury Community Schools email (A) |
 | 2027-01-03 | NLnet Restack |
 | 2027-01-15 | The Denver Foundation: write to cgp@; cycle 1 is expected to open (INDEX.md has 2027-03-01 as its close). Longview letters of inquiry due, 5pm ET |
 | Feb 2027 | Tällberg (window not posted) |

@@ -133,7 +133,7 @@ Each from the organization's own page that day. Drafts in drafts/paste-ready (se
 
 | Who | Role | Contact | Why |
 |---|---|---|---|
-| CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. IES note sent (2026-11-27); phone number correction drafted |
+| CU Boulder, NSF AI Institute for Student-AI Teaming (iSAT) | Sidney D'Mello (director), Thomas Breideband (associate director), Tamara Sumner (professor; also leads inquiryHub) | Info.AI-Institute@Colorado.edu, Tamara.Sumner@colorado.edu | AI literacy units and teacher co-design; NSF STEM K-12 lead. IES note sent (2026-11-27); phone number correction declined (2026-12-01) |
 | CU Boulder, Research & Innovation Office | Leif Anders | rio@colorado.edu | NSF TechAccess hub contact. Note sent 2026-11-27; replied 2026-11-30 (see the Log) |
 | University of Denver, Morgridge College of Education | Peter Organisciak, Associate Professor; $898k NSF award on AI and creativity in K-12 classrooms | peter.organisciak@du.edu | IES note sent (2026-11-27); NSF partner |
 | University of Northern Colorado, MAST Institute | K-12 math and science teaching research | MAST@unco.edu | Asks for a view on K-3 science. Sent (2026-11-29) |
