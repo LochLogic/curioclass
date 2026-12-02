@@ -38,11 +38,11 @@ These decisions precede day placement. The grade 6 day file explicitly assesses 
 | m6-center-variability | Grade 6 | Retrieval, day 148 |
 | m6-statistical-questions | Grade 6 | Retrieval, day 149 |
 | m6-summarize-data | Grade 6 | Retrieval, day 149 |
-| m4-angle-concepts | Grade 4 | Readiness in day 1's last 10 minutes after the hook; rebuild on day 2 before day 3's comparison. Day 120's readiness check names it again before unit 7, and day 121 rebuilds it from those results |
+| m4-angle-concepts | Grade 4 | Readiness in day 1's last 10 minutes after the hook; rebuild on day 2 before day 3's comparison. Retrieve angle measure in the day 121 hook |
 | m4-protractor | Grade 4 | Same day 1 check and day 2 rebuilding, with actual use on day 3; retrieve on days 121 and 126 |
 | m4-additive-angles | Grade 4 | Readiness in day 120's last 10 minutes; rebuild on day 122 as indicated |
-| m5-add-sub-unlike | Grade 5, used earlier this year | Retrieval in day 71's first 10 minutes; day 68's readiness check covers only m5-fraction-add-sub-problems |
-| m5-fraction-add-sub-problems | Grade 5 | Same day 68 check; same-whole and benchmark rebuilding on day 71 |
+| m5-add-sub-unlike | Grade 5, used earlier this year | Day 68 readiness: record common-denominator computation from the two fraction problems. Use both readiness marks to select support within day 71's first 10 minutes |
+| m5-fraction-add-sub-problems | Grade 5 | Same day 68 check: record contextual reasoning separately. Use both marks for the same ten-minute refresher on day 71 |
 | m5-shape-hierarchy | Grade 5 | Readiness on day 120; indicated rebuilding within day 126, before polygon construction |
 | m5-volume-additive | Grade 5 | Readiness on day 120; indicated rebuilding within day 132, before composite volume |
 | ss6-mena-maps | Grade 6, as the frame's earlier-subject seam records | Retrieve the map-reading context on day 7; explain the supplied key |
