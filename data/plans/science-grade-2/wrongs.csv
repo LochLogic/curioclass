@@ -203,7 +203,6 @@ s05-E6,"P and Q are a fair test, so the sunny place is better.",,,A,
 s05-E7,Adds a plant in the sun with no water.,,,x,"it copies Q, so it adds no comparison; ask which plant it differs from in one thing"
 s05-E8,Draws a line from P to Q.,,,A,
 s05-E9,Writes only the kind of plant.,,,,"a slip in this look-for; no register letter fits, note it on the sheet"
-s05-E10,Gives P more water than the added plant.,,,,"a slip in this look-for; no register letter fits, note it on the sheet"
 s05-E11,Measures once at the end.,,,,"a slip in this look-for; no register letter fits, note it on the sheet"
 s05-E12,"Only the height, because the tallest wins.",,,B,
 s05-E13,Writes a height with nothing else.,,,E,
@@ -330,7 +329,6 @@ s04-X39,The curve needed new cars.,,,A,the castle and boat pictures; the same pi
 s04-X43,"The corn, because cooling turns it back.",,,C,the egg before cooking and after cooking and cooling; the class says whether cooling undid the cooking
 s04-X43,"Both, because both were cooled.",,,C,cooling is not the same as a return; look at each last card against its first card
 s05-X52a,"Yes, the dark plant is the same as its control, so plants do not need light.",,,C,the day 51 Day 1 card beside the Day 12 card; touch the pale plant
-s05-X52a,"Not yet, with no comparison with the control said.",,,x,ask what the control shows on May 18
 s07-X66b,The stone is drawn on the inventory line as a living thing.,,,x,a stone is not living; ask which things on the card are alive
 s07-X66b,"A living thing the card shows is left off, or a worm is drawn that is not on the card.",,,x,a slip: lay the card beside the line and touch each living thing once
 s07-X67,"Seven pictures, one for each thing on the card.",,,A,the circle-and-count card; circle the same kind together and draw one for the circle
@@ -343,3 +341,4 @@ s02-X17,"The fence, because it looks strongest, with no numbers read.",,,C,"pick
 s02-X17,"8 centimeters, or 7 centimeters less.",,,x,lay the fence bar beside the bare bar and count the squares between the tops
 s03-X35,"Keep sheet A, because both sheets are green, so both keep the box dry.",,,B,lay the two tested sheets side by side and read what each kept dry
 s03-X35,"Change to sheet B, with no result from the test said.",,,x,ask what the box showed under each sheet
+s05-E10,Adds a sunny watered plant but gives it a different amount of water from P.,,,,"a slip in this look-for; no register letter fits, note it on the sheet"
