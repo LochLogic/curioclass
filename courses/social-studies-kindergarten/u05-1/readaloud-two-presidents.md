@@ -19,4 +19,4 @@ Say: many people call the day Presidents' Day. It is a day for remembering these
 
 - **Independence Day** (the card shows a drawing of a paper dated for July 4): "It remembers 1776, the year of a famous paper called the Declaration of Independence." Source: the National Archives page shows it dated July 4, 1776.
 - **Memorial Day** (flowers beside a row of small flags): "Memorial Day remembers people who died while serving in the military." Source: a history article read 2026-11-19. Say: Veterans Day thanks everyone who served; Memorial Day remembers those who died while serving.
-- **Juneteenth** (a calendar page with June 19 ringed): "Juneteenth remembers the day in 1865 when enslaved people in Texas learned they were free." This is the unit plan's line, said exactly. Sensitivity read with day 43.
+- **Juneteenth** (a calendar page with June 19 ringed): "Juneteenth remembers June 19, 1865, when Union soldiers in Galveston announced that enslaved people in Texas were free." This is the unit plan's line, said exactly. Sensitivity read with day 43.

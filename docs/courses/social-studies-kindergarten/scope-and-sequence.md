@@ -119,7 +119,7 @@ perspective. All four lettered parts of MA.K.T1.4 are placed on days 45 to 47; t
 
 - Assessment: observation task over days 45 to 50, completed on day 50 (a holiday and who it remembers; one
   symbol's why from a photograph not seen before and a one-sentence why for each of the other three from picture
-  cards; a question about a symbol; two traditions alike and different); respond day 51.
+  cards; the child's question about a symbol and answer from its read-aloud page; two traditions alike and different); respond day 51.
 - Candidate settled: **kept**, Washington and Lincoln named with Presidents' Day (California kindergarten), inside
   day 44 at no added day.
 - Sensitivity: days 41 to 44 (Native content, Thanksgiving from the record and from the Wampanoag nations today, hard
