@@ -2487,3 +2487,5 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   main and opens a pull request saying "Closes #n". The rules live in CONTRIBUTING.md, "Taking an issue". Course
   content and lane work are never outside tasks; later.csv stays the lead's list, and an item moves to an issue only
   when it is self-contained.
+- Recess games come out of the tool-catalog freeze (Lemay, "yes to all"): Tether Drift and Ripple touch are open
+  as issues. Every other tool stays frozen. Edited in place: data/homes.csv (tools/**), HANDOFF.md (Tools).
