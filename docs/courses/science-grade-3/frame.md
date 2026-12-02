@@ -13,9 +13,11 @@ Course `science-grade-3` (catalogue id `science-k5`), grade 3, draft frame, writ
   and 3-5-ETS1-1 in one row). A row that joins an investigation, a model revised on evidence and a written
   explanation or argument needs about six to eight 45-minute lessons, so 15 rows fill about 111 days; the full
   160-day yardstick is not needed. Each unit's days include its end-of-unit assessment and response time. A row last used in grade g gets retrieval in grade g+1 and a readiness check in grade g+2 or later. Only a day that teaches or assesses the assumed content or practice counts as use; passing retrieval does not. Readiness takes the last ten minutes before a unit opens, except unit 1's last ten minutes of day 1 after the hook. Checks are on day 1 (pushes and prediction), day 36 (parent-young resemblance), day 58 (animal parent/young survival behavior) and day 81 (harm-reducing solutions), with one-lesson support on days 2, 38, 60 and 83. Other earlier-grade rows and earlier work this year open with retrieval inside a day; the scope and sequence lists their last uses.
-  A school with about 120 minutes a week runs the year at three lessons a week across the same 30 weeks (90
-  days) by taking the shorter path the unit plans name in each unit; no expectation is dropped (Cory, Desk
-  2026-11-14: the time a day stays as picked; the frame keeps 120 days).
+  A school with about 120 minutes a week was to run the year at three lessons a week across the same 30 weeks (90
+  days) by taking the shorter path the unit plans name in each unit (Cory, Desk 2026-11-14: the time a day stays as
+  picked; the frame keeps 120 days). Status (owner, 2026-12-02): not available yet. The 120-meeting plan and a
+  110-meeting route are documented. The 90-meeting target still requires 20 timed folds and a revised calendar that
+  preserves every assessed performance, readiness slot and observation window.
 - **Standard.** The grade 3 performance expectations of data/standards/ngss-pes.txt, each taught in full (every
   clarification example the standard names has a place in the unit that owns it), plus 3-5-ETS1-1, the band's
   engineering expectation this grade owns. The bar is docs/RUBRIC-SCIENCE.md. Practices and crosscutting concepts
