@@ -41,8 +41,8 @@ Days 49 to 51, and item b of day 52, use pages of the unit's own texts, read alo
 
 ## Key (teacher)
 
-- Day 49: a, the shade; not yet: the swings or the sunny path (A). b, they have the picnic on the living room floor; not yet: "the blanket" or "the grapes" (I).
-- Day 50: a, in the air; not yet: "in the pond" or "in the ocean" (A). b, home; not yet: the park or the kitchen (H).
-- Day 51: a, any question page 3 answers ("What colors can clouds be?" "Are all clouds the same?"); not yet: "How high is the sky?" (A). b, unpacks, spreads the blanket, puts out the plates; not yet: any other order (J).
-- Day 52: a, "The wind bends the reeds." or "The ground is wet."; not yet: a whisper (E); "wet ground" alone (AE). b, Tomas packs the blanket; not yet: Tomas jumps out of bed, the first event (J).
+- Day 49: a, The sunny playground is bright and hot; on the rainy playground rain falls and puddles gather. A child may point to the two pictures as they tell it. b, Grandma Rosa has an idea: they have the picnic on the living room floor. A for an unsupported comparison, I for an object alone.
+- Day 50: a, By the big bridge there is thick fog in cool ocean air; over the school, rain falls from a dark gray cloud. b, They go home, back home, on Saturday morning, when the rain starts. A for an unsupported comparison or time, H for a wrong place.
+- Day 51: a, no, with a difference from Clouds, page 3, such as puffy versus flat or white versus gray (A). b, Tomas unpacks the basket, spreads the blanket and sets out the plates and cups. A different order shows J.
+- Day 52: a, The wind bends the reeds. The ground is wet. b, First Tomas jumps out of bed; next Grandma Rosa packs the basket; last Tomas packs the colorful blanket. Practice only. Listen for a complete audible sentence (E, AE) and events in sequence (J).
 - Day 53: a, a place and its weather ("Snow covers the grass."); not yet: no place or weather (B); "I like snow" (C). b, the gift wrapped a second time; not yet: the first wrapping or the unwrapped gift (AD).
