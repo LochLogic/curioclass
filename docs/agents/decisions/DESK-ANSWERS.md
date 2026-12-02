@@ -2506,6 +2506,10 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   when it is self-contained.
 - Recess games come out of the tool-catalog freeze (Lemay, "yes to all"): Tether Drift and Ripple touch are open
   as issues. Every other tool stays frozen. Edited in place: data/homes.csv (tools/**), HANDOFF.md (Tools).
+- Science grade 1 days 36 and 66 re-signed after plan-note-only edits (Lemay, 2026-12-02, decision card): the days.csv
+  rows now name the hanging tray and plastic mirrors that the day files already used. Only those two day marks were
+  restamped (day_version.stamp), the other changed-upstream flags stand. PR #127.
+
 
 ## 2026-12-02: Frozen becomes deferred (Lemay, in threads)
 
