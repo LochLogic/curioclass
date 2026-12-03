@@ -8,14 +8,14 @@ credit: Sources A, B and H are public domain; the fact cards are ours; rights, c
 # Days 42 to 44 sources, option a: Ghana, Mali and Songhai
 
 Keep this sheet in your folder until day 46; the option b and d sheets are there for links to other regions. Ibn
-Battuta was an outsider writing for readers at home. His 1929 translator's words stay as printed: "blacks" for the
-people of Mali, "slaves" for enslaved people. In your own writing, name people as people.
+Battuta was an outsider writing for readers at home. This sheet uses excerpts and credited paraphrases.
+In your own writing, name people as people.
 
 **Their own histories.** The peoples of Mali kept their own history. Griots (jeliw) still sing the epic of Sundiata;
 UNESCO lists the Sosso-Bala, the balafon kept by the Kouyate griots of Niagassola, as their heritage. Timbuktu's
 scholars later wrote chronicles, among them the Tarikh al-Sudan, and Timbuktu's families still keep libraries of
-manuscripts today. We have no free English text of them we could check, so this sheet quotes only visitors: that is
-its limit.
+manuscripts today. Read the credited Mande keeper’s account supplied with this sheet alongside Source H.
+What does the keeper preserve about a ruler? What could Ibn Battuta observe as a visitor, and what reaches him through someone else?
 
 **Fact card (ours).** Ghana (Wagadu), founded by Soninke people, traded gold north across the Sahara and was named
 in writing by the 800s; its capital, Koumbi Saleh, lay inland, in today's Mauritania, far from the modern country of
@@ -48,9 +48,9 @@ The sultan was Mansa Sulayman, Musa's brother.
 
 > A traveller in this country carries no provisions, whether plain food or seasonings, and neither gold nor silver.
 > He takes nothing but pieces of salt and glass ornaments, which the people call beads, and some aromatic goods.
-> When he comes to a village the womenfolk of the blacks bring out millet, milk, chickens, pulped lotus fruit, rice,
-> "funi" (a grain resembling mustard seed, from which "kuskusu" [couscous] and gruel are made), and pounded haricot
-> beans.
+
+Ibn Battuta reports that village women brought travelers grain, milk, chickens, fruit and beans
+(Gibb translation, paraphrased).
 
 Gloss: *provisions*, food for the journey; *aromatic goods*, spices and perfumes; *millet*, a grain.
 
