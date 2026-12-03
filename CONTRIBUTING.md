@@ -47,8 +47,14 @@ issue in your pull request. We will triage it: label it `outside-ok` for anyone 
 The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issue per layer. Work only on a layer
 labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
 on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
-labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first. Writing a layer
-does not turn it green: a read does, by a reader who did not write that layer.
+labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
+
+You may do everything on an open layer except turn it green: write it, read it, fix what your read finds and read
+again until your read passes. A passing read from you makes the layer ready (label `chain: final read`). Only a
+trusted final read turns it green (Claude does every final read; any other model's read, Codex's included, is a
+contributor read), and the gate enforces that: a pull request that adds a final read (`--final`)
+from anyone else fails. If the final read fails, the layer's issue opens again with the report linked. Fix what it
+found, and file your own passing read again before the next final read.
 
 Filing a read:
 
@@ -63,7 +69,8 @@ Filing a read:
    read also rewrites the stamps.csv header (three new columns); that is expected. stamps.csv is appended by every
    read, so merge a fresh main before you push and keep every row from both sides.
 4. A spelling or punctuation fix needs no read: `python -X utf8 scripts/chain.py regreen <node>` appends the row
-   itself; commit stamps.csv.
+   itself; commit stamps.csv. On a green layer it stays green.
+5. Never pass `--final`, and never edit or remove a stamps.csv row: the gate fails either.
 
 ## How decisions are made
 
