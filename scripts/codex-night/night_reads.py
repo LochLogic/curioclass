@@ -158,8 +158,10 @@ Files under read (every one of them, in full): {files}
 
 GEN_SEVERITY = r"""Severity: FIRM only for a hard fault: unsafe; wrong content or a wrong key (a right answer marked wrong, or a wrong one
 credited); a key or scored answer printed on something the child holds; a part that cannot run in its minutes (show the
-arithmetic); a claim the ledger or a source does not support; two of our files that contradict each other; or a gap or
-overlap that breaks the grade ladder. An exit or check that measures a different skill than its goal names is FIRM only
+arithmetic); a claim the ledger or a source does not support; a file under read that contradicts a layer above it (the
+progression, then frame, scope, unit plan, day: layers align up, Lemay 2026-12-03, and the fix changes the file under
+read); or a gap or overlap that breaks the grade ladder. A layer below that disagrees with the file under read is never
+FIRM here: list it under "For the lower layers". An exit or check that measures a different skill than its goal names is FIRM only
 when no reasonable reading of it fits the goal.
 SOFT = everything else: an exit or item that could be stronger, could be passed by pointing or choosing (normal for
 kindergarten to grade 2), a better case or wording, more evidence, tighter timing that still fits. When unsure, SOFT.
@@ -173,6 +175,10 @@ Write the report to {report}, in this shape:
    Read: one line per file under read: the file and a one-sentence verdict.
    | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |   (most serious first)
    Counts: FIRM and SOFT.
+   For the lower layers: file | line | what it should change to fit the file under read (none if none).
+   For the layer above: a row or page above that this layer cannot honestly fit (it cannot be reached in the minutes,
+   a grade-level class cannot do it, or it states a false fact), with the evidence from this layer. This flags the
+   layer above for its owner; it is never fixed from here and never bends this file to fit (none if none).
    Not checked: what you did not check.
 No em dashes. Write "Curio Class" in full. When the report is written, stop.
 """
@@ -290,6 +296,8 @@ Write the report to {report}, in this shape:
    (most serious first; ripple = the course files a fix would also change, by path, or "none"; REPEAT yes when an
    earlier review said this was fixed)
    For the lower layers: course page | line | what it should change to fit the row (one line each; none if none).
+   Raised from below: where a frame or scope gives evidence that a row cannot be reached or taught as written, say
+   whether the evidence holds; if it does, that is a finding on the row (FIRM only under the rules above).
    For the owner: any finding whose fix changes what a grade teaches (moves, adds or drops a skill or standard), so the
    owner can decide it before any progression is changed.
    Counts: FIRM and SOFT, by kind.
@@ -421,7 +429,8 @@ and decide one verdict:
   it changes no grade's content, timing, skill ownership or safety rule beyond what a course page already requires.
   Layers align up (Lemay, 2026-12-03): the progression is the top, then frame, scope, unit plan, day. An align edit
   changes the lower file to fit the higher one, never a progression row to fit a course page. A finding that only
-  asks a progression row to match a lower page is disagree.
+  asks a progression row to match a lower page is disagree. A "For the layer above" flag in the report is an owner
+  verdict: name it "Upward:" in the Owner list with the evidence, for the owner of the layer above to decide.
 - owner: the fix changes what a grade teaches or assesses, when, how long, who owns a standard, or a policy; or two
   defensible options exist. Name the options and recommend one in a sentence.
 - stale: the files already say what the fix asks (quote the current text).
