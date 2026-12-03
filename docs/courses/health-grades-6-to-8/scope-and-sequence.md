@@ -285,17 +285,17 @@ encouraging others to be active fits the audience choice. Family notes for units
 ### Unit 28. Dating violence and assault (sensitive, removable)
 
 Days 136 to 137, weeks 27 to 28. Leave-out extends unit 24; bridge when unit 20 was left out. Candidate cells: helping
-a friend in an unhealthy relationship, one scene.
+a friend in an unhealthy relationship, one scene. Practice of stating a boundary and seeking or giving support draws on grade 7 units 14 and 11 (NHES.S4.8.4 and NHES.S4.8.3).
 
 ### Unit 29. Suicide: warning signs and help (sensitive, removable)
 
-Days 138 to 139, weeks 28 to 29. Safe-messaging rules; leave-out extends unit 24. Candidate cells: school crisis
+Days 138 to 139, weeks 28 to 29. Practice of expressing concern and seeking or giving support draws on grade 8 unit 24 and grade 7 unit 11 (NHES.S4.8.10 and NHES.S4.8.3). Safe-messaging rules; leave-out extends unit 24. Candidate cells: school crisis
 supports on the help card.
 
 ### Unit 30. Sexual health and prevention (sensitive, removable)
 
 Days 140 to 142, weeks 30 to 31. Pregnancy and prevention (day 140), infections and services (day 141), end day 142.
-Leave-out extends unit 27. Candidate cells: talking with a trusted adult, in the family note.
+Leave-out extends unit 27. Practice of finding credible services and seeking or giving support draws on grade 7 units 13 and 11 (NHES.S3.8.3 and NHES.S4.8.3). Candidate cells: talking with a trusted adult, in the family note.
 
 ### Grade 8 year-end check
 

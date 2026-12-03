@@ -66,14 +66,14 @@ Health, grades K to 2 (units 12 to 16 of that frame); grades 4 and 5 pick up the
 | 3 | g2-phw-why-health-matters (grade 2) | retrieval, days 1 and 22 |
 | 3 | g2-phw-stopping-germs (grade 2) | retrieval, day 2 |
 | 3 | g2-pa-invite-friends-to-move (grade 2) | retrieval, day 3 |
-| 3 | g2-meh-people-are-different (grade 2) | retrieval, days 5 and 18 |
+| 3 | g2-meh-people-are-different (grade 2) | retrieval, days 5 and 18 and the respect scene on day 27 |
 | 3 | g2-fn-pick-best-snack (grade 2) | retrieval, days 6 and 12 |
 | 3 | g2-t-no-thanks-smoke (grade 2) | retrieval, day 8 |
 | 3 | g2-s-find-school-helpers (grade 2) | retrieval, day 10 |
 | 3 | g2-phw-doctor-nurse-visit; g2-s-outdoor-and-home-safety (grade 2) | retrieval, days 11 and 13 |
 | 3 | g2-meh-feelings-calm-and-talk; g2-v-settle-it-with-words; g2-v-my-limits-say-stop (grade 2) | retrieval, days 17, 19, 20 |
 | 3 | g2-phw-goal-do-it (grade 2) | retrieval, day 22 |
-| 3 | g2-v-body-safety; g2-sh-bodies-grow-respect (grade 2, sensitive) | retrieval in the leave-out bridge's form, days 25 (sensitive unit 6) and 27 (unit 7, one respect scene) |
+| 3 | g2-v-body-safety (grade 2, sensitive) | retrieval in the leave-out bridge's form, day 25 (sensitive unit 6) |
 | 4 | g3-phw-set-goal; g3-phw-grow-strengths; g3-phw-goal-alone-or-together (grade 3) | retrieval, days 31, 32 |
 | 4 | g3-pa-active-and-invite (grade 3) | retrieval, days 33 and 53 |
 | 4 | g3-phw-habits-look-closely; g3-phw-find-resources; g3-s-decide-careful (grade 3) | retrieval, days 35, 36, 37 |
@@ -107,8 +107,8 @@ runs the same weeks; health gives the why. Candidate settled: brushing and floss
 ### Unit 2. What shapes my health (days 5 to 9, weeks 5 to 9)
 
 Day 5 models the influence check on a character's case; days 6 and 7 carry it into food groups and added sugar,
-with pairs holding the card on the drink ad; day 8 states the tobacco facts and the plain-word norm and withdraws
-the card on an invented vape ad (the norm sourced to the National Youth Tobacco Survey 2025, middle school);
+with pairs holding the card on the drink ad; day 8 states the tobacco facts and the safe choice for the character and withdraws
+the card on an invented vape ad (an optional survey example describes only the middle school students in the 2025 National Youth Tobacco Survey);
 day 9 is the end-of-unit check. One skill across three topics, so the card is
 modeled, held and withdrawn inside the unit. Candidates settled: breakfast kept as one line on day 6; "secondhand
 smoke at home is never the child's fault" kept as one line on day 8; no day cost.
@@ -182,7 +182,7 @@ Candidate settled: "read the serving line on a label" kept as one item on day 48
 
 ### Unit 12. Limits, no, and speaking up (days 50 to 54, weeks 20 to 24)
 
-The heaviest grade 4 unit: limits (day 50), the refusal card from SEL with health's addition and the norm (day 51),
+The heaviest grade 4 unit: limits (day 50), the refusal card from SEL with health's addition and a safe choice for the character (day 51),
 the refusal rehearsed and heard from a third while the speak-up plan's first two steps are taught (day 52), the whole
 speak-up plan in a team ask with the refusal card withdrawn (day 53; the speak-up plan is held through it and first
 unaided at the check), and the end-of-unit check with the rest heard (day 54). SEL unit 11 (weeks 21
@@ -218,7 +218,7 @@ Candidate settled: dental and vision checkups kept as one case on day 68.
 
 ### Unit 17. Choices under pressure, online and off (days 70 to 74, weeks 10 to 13)
 
-Days 70 and 71 share week 10 (see How the band runs). Alcohol and drug facts with the norm and the refusal steps
+Days 70 and 71 share week 10 (see How the band runs). Alcohol and drug facts with a safe choice for the character and the refusal steps
 (day 70), online safety and tools for influences (day 71, S2.5.4), the full decision steps (day 72, S5.5.4), the
 look-back without the card (day 73, S5.5.5), and the end-of-unit check (day 74). After unit 16, so facts are judged
 before they are used in a choice. Candidates settled: medicine labels and doses kept as one case on day 70 (no dose
@@ -291,7 +291,7 @@ HECAT 2021 healthy behavior outcomes for the 3 to 5 column, by unit; "(s)" marks
 | Violence prevention | 1, 2, 3, 5, 7; 8, 9 (s) | 4 (1, 3), 12 (3, 7), 17 (5), 18 (1, 2), 19 (7); 6, 13, 20 (s) (8, 9) |
 | Tobacco | 1 to 4 | 2 (1 to 4), 12 (1, 4), 19 (3, 4) |
 | Alcohol and other drugs | 1 to 3 | 3 (1, 2, 3), 17 (1, 2, 3) |
-| Sexual health (s) | 1, 2, 3, 4, 6 | 7 (s) (2, 3), 14 (s) (1), 21 (s) (1, 4, 6) |
+| Sexual health | 1, 2, 3, 4, 6 | 7 (2, 3), 14 (s) (1), 21 (s) (1, 4, 6) |
 
 Every topic returns in at least two years of the band, none is a one-off. NHES standards by unit, owned indicators
 (practice in the frame's rows aside):
@@ -339,7 +339,7 @@ use, FDA survey results page, opened 2026-11-26; 12.9% ever tried any tobacco pr
 that reports it, CDC youth tobacco data, page dated 2024-10-17; days 8 and 51) and CDC
 "About bullying" (the uniform definition, page dated 2024-10-28; day 19). Browser check (the reader's fetch got 403):
 the federal stopbullying page on what bullying is (day 19) and the national survey of 8th graders (Monitoring the
-Future) results for day 70's alcohol and drug norm, which the unit planner confirms with its figure and year. Day 41
+Future) results for an optional day 70 example about grade 8 students only. Use it only after confirming the substance, time period, figure and survey year. Day 41
 names the help line by purpose: the national crisis line, call or text 988.
 
 ## Shorter path
@@ -376,8 +376,8 @@ names the help line by purpose: the national crisis line, call or text 988.
   boundary steps are made in units 3, 4, 10 and 12). A later sensitive unit after a left-out one opens with that
   card's or idea's one-step form in its first ten minutes and claims nothing from it: unit 13 and unit 20 with
   "never a child's fault, telling works"; unit 21 with the plain body-change terms if unit 14 was left out. These
-  one-step forms are also the first-day retrieval of units 6, 13, 20 and 21 (days 25, 55, 84, 86) and of unit 7
-  (day 27, one respect scene from grade 2), so they run whether or not the earlier unit ran; unit 14 opens with
+  one-step forms are also the first-day retrieval of units 6, 13, 20 and 21 (days 25, 55, 84, 86)
+  and run whether or not the earlier sensitive unit ran. Day 27 uses one ordinary respect scene from grade 2 unit 14. Grade 4 unit 14 opens with
   unit 7's respect scene as plain retrieval (day 57).
 
 ## For the lead

@@ -80,7 +80,7 @@ read; it is checked against each module's span tables when the band's units are 
 | Violence prevention (V) | 1, 3, 7; 8 in body safety (s) | 1, 2, 3, 5, 7; 8, 9 in body safety (s) | 1 to 3, 5 to 7; 4, 8, 9, 10 in a sensitive unit (s) | All; 4, 8, 9, 10 in a sensitive unit (s) |
 | Tobacco (T) | 1, 2 | 1, 2, 3, 4 | All | 1, 3 to 5 (2 met in 6 to 8) |
 | Alcohol and other drugs (AOD) | 1 (medicine safety) | 1, 2, 3 | 1 to 4, 6, 8 | All |
-| Sexual health (SH) | 1, 2, 3 (s) | 1, 2, 3, 4, 6 (s) | 1 to 10 (s) | All (s) |
+| Sexual health (SH) | 2, 3 in ordinary unit 11; 1, 2 in sensitive unit 17 (s) | 2, 3 in ordinary unit 7; 1, 4, 6 in sensitive units 14 and 21 (s) | 1 to 10 (s) | All (s) |
 
 Key: a number listed in a sensitive part of a cell is taught only in the sensitive unit. MEH 6 is not taught
 before grade 6; a grade 3 to 5 mental health unit teaches getting help for sad or worried feelings under the
@@ -129,7 +129,7 @@ without breaking the course. The rule:
 4. **No later unit assumes a sensitive unit,** except a later sensitive unit on the same topic.
 5. **Each sensitive unit has a leave-out note** on its first page: what it covers, the outcomes and indicators
    that go with it, what the course still meets without it, who is affected by leaving it out (for growing-up
-   content, children whose bodies change early), and that the school or family decides. Correct body part names
+   content, children whose bodies change early), and who decides. For a minor, follow the school or family leave-out process. A student 18 or older receives the note and makes their own choice under the school's rules, including at home. Correct body part names
    are first taught in non-sensitive terms in Personal health and wellness, K to 2, so leaving out a sexual health
    unit never removes them; this is the one place the sensitive-unit rule is eased, and the easing covers one plain
    sentence of names and the idea of private, nothing more. The row names penis, vulva, breasts and bottom (Cory,

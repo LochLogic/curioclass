@@ -42,7 +42,7 @@ That is all 33 PreK-2 indicators. A day's `codes` cell lists the owned ids it wo
 | 9 | k-pa-move-every-day; k-s-safety-gear-and-cars; k-v-kind-words-and-hands (K) | retrieval, day 46 |
 | 9 | k-s-trusted-helpers (K); k-phw-pick-a-habit (K) | retrieval, days 47 and 48 |
 | 10 (sensitive) | k-v-body-safety (K, sensitive) | retrieval where unit 5 was taught, else the bridge, day 51 |
-| 11 (sensitive) | k-v-kind-words-and-hands (K) | retrieval, day 53 |
+| 11 | k-v-kind-words-and-hands (K) | retrieval, day 53 |
 | 12 | g1-phw-my-strengths; g1-phw-daily-habits (1) | retrieval, day 57 |
 | 12 | g1-phw-stop-germs (1); g1-fn-snack-options (1) | retrieval, days 58 and 60 |
 | 13 | g1-s-ask-for-help (1) | retrieval, day 62 |
@@ -227,9 +227,9 @@ NHES standards by unit (O owns an indicator, p practices one owned elsewhere):
 | Standard | K units | Grade 1 units | Grade 2 units |
 |---|---|---|---|
 | 1 Use health information | 1 O; 2 p; 4 p | 6 O; 7 p; 8 O | 12 O; 13 p; 17 p (s) |
-| 2 Analyze influences | 2 O | 8 O; 11 p (s) | 14 O |
+| 2 Analyze influences | 2 O | 8 O; 11 p | 14 O |
 | 3 Find help and resources | 4 O; 5 p (s) | 7 O; 10 p (s) | 13 O; 16 p (s) |
-| 4 Communicate | 3 O; 4 p | 7 O; 9 p; 10 p (s); 11 p (s) | 13 p; 14 O; 16 p (s); 17 p (s) |
+| 4 Communicate | 3 O; 4 p | 7 O; 9 p; 10 p (s); 11 p | 13 p; 14 O; 16 p (s); 17 p (s) |
 | 5 Decide | 4 O | 7 O; 8 O | 12 O |
 | 6 Set goals | 2 O | 9 O | 15 O |
 | 7 Practice healthy behaviors | 1 O; 2 p | 6 O; 9 p | 12 p |

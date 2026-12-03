@@ -26,9 +26,9 @@ docs/ADOPTION-BAR-SUBJECTS.md; the lens is docs/agents/lenses/health.md. Fields 
 
 - **Understanding.** The facts a decision needs, what peers really do (a unit uses a current national survey figure
   for its age group, with its source and year; below grade 6, where no national use survey of the age exists, the
-  unit states the norm in plain words and may give the nearest figure, named for its age group (that national youth use
-  surveys begin at grade 6 is from memory, checked at the STANDARD.md section 6 read); that students tend to
-  overestimate risk behavior is from memory and not yet read), and the influences on a choice (criterion 4). Ends
+  unit practices a safe choice for a character). An optional example from older students identifies their actual grade band,
+  substance, time period, survey and year, and says that the survey describes those older students. The observation
+  that students tend to overestimate risk behavior is from memory and not yet read. Teach the influences on a choice (criterion 4). End
   in a decision or a belief, not a list of facts.
 - **Fluency.** A skill taught in the five steps the bar names: why it matters, the steps, a model, practice on
   real situations, feedback (criterion 3). Short scripted rehearsals in pairs: a refusal, an "I" statement,
@@ -62,7 +62,7 @@ about a student's own behavior, stand in for the rehearsal with people, or give 
 Every unit gives a home task (a talk with a trusted adult the student chooses, or a short list to read together); a
 student with no adult to talk with can use a school adult. Family notes are in English and Spanish, written when the
 unit is finished; a unit with a leave-out note gets the longer form (what it covers, the dates, how to opt out: in a
-school through the school, at home the parent decides).
+school through the school, at home a parent decides for a minor). A student 18 or older receives the note and makes their own choice under the school's rules, including at home.
 
 ## Sources (unit field 10)
 

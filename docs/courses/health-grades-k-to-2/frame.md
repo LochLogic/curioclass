@@ -202,14 +202,13 @@ each grade picks up the year before as below; every pick-up is a retrieval task 
 | g2-s-find-school-helpers | 13 | g3-s-which-helper; g3-phw-find-resources | Which helper fits which situation (the second help step) |
 | g2-s-outdoor-and-home-safety | 13 | g3-s-stay-safe-places; g3-aod-medicine-rules | Safety by place, online in its simplest form; medicine rules and first plain facts on alcohol |
 | g2-t-no-thanks-smoke | 13 | g3-t-tobacco-facts | What nicotine, smoke and vapor do, and what most people that age really do |
-| g2-meh-people-are-different | 14 | g3-phw-influences-on-health; g3-meh-listening | Influences on health; careful listening in several places |
+| g2-meh-people-are-different | 14 | g3-phw-influences-on-health; g3-meh-listening; g3-sh-respect-all-people | Influences on health, careful listening in several places and listening before judging in a respect scene |
 | g2-meh-feelings-calm-and-talk | 14 | g3-meh-feelings-say | The I-statement with a reason and a request |
 | g2-v-my-limits-say-stop | 14 | g3-v-my-limits-and-yours | Stating and respecting limits |
 | g2-v-settle-it-with-words | 14 | g3-v-bullying | Conflict steps used on bullying, with an upstander line |
 | g2-pa-invite-friends-to-move | 15 | g3-pa-active-and-invite | An hour of activity a day and inviting others |
 | g2-phw-goal-do-it | 15 | g3-phw-set-goal; g3-phw-goal-alone-or-together | One goal in a sentence; alone, with a helper or as a team |
 | g2-v-body-safety | 16 | g3-v-body-safety | Sensitive to sensitive |
-| g2-sh-bodies-grow-respect | 17 | g3-sh-respect-all-people | Sensitive to sensitive |
 
 Threads that end in this band with no grade 3 row (their skills return inside other grade 3 rows): k-meh-calm-body
 (returns in g2-meh-feelings-calm-and-talk), g1-phw-eyes-ears-sun, g1-phw-surroundings, g1-phw-how-things-touch-me,

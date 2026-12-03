@@ -226,7 +226,7 @@ work?* Owns g4-pass-gather (S1.5.17), g4-move-and-send (S1.5.21), g4-object-idea
 
 Arc: the hand pass to a standing partner with the baseline (91), to a moving partner with hands and feet (92), why
 each cue works (93), moving then sending (95), stations (94, 96, 98), invented pass-and-move patterns (97). Check
-days 99 (five passes in a pair to a partner moving a few steps, with the hands, then three with the feet) and 100 (dribble-and-send; why a cue helps), respond day 101. Retrieval:
+days 99 (five passes in a pair to a partner moving a few steps, with the hands to the ready partner's hands at chest height, then three with the inside of the foot along the floor to the receiving foot) and 100 (dribble-and-send; why a cue helps), respond day 101. Retrieval:
 g3-throw-roll-catch (91), g3-foot-skills (92), g3-key-parts (93), g3-hand-dribble (95). Candidate kept: pair-invented
 patterns (day 97).
 
