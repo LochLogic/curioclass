@@ -89,6 +89,13 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files that contradict each other, or a ladder gap. A
   weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
+- **Layers align up** (Lemay, 2026-12-03). The progression is the top; frame, scope and sequence, unit plans and days
+  align up to it in that order. A read of a layer may consider the layers below but never fails it for disagreeing
+  with them: that disagreement is the lower page's fault, listed for its own read, and a fix changes the lower page,
+  never the higher one. A progression read fails only on a hard fault in its own rows.
+  Evidence still flows up: a read that finds it cannot honestly fit the layer above (unreachable in the minutes, beyond
+  the grade, a false fact) lists it under "For the layer above", and triage turns it into an owner call on the higher
+  layer. Nothing below bends quietly to fit, and nothing above is edited from below.
 - **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
 
 ## Course chain (Arts and Music test, since 2026-12-02)

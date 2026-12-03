@@ -158,8 +158,10 @@ Files under read (every one of them, in full): {files}
 
 GEN_SEVERITY = r"""Severity: FIRM only for a hard fault: unsafe; wrong content or a wrong key (a right answer marked wrong, or a wrong one
 credited); a key or scored answer printed on something the child holds; a part that cannot run in its minutes (show the
-arithmetic); a claim the ledger or a source does not support; two of our files that contradict each other; or a gap or
-overlap that breaks the grade ladder. An exit or check that measures a different skill than its goal names is FIRM only
+arithmetic); a claim the ledger or a source does not support; a file under read that contradicts a layer above it (the
+progression, then frame, scope, unit plan, day: layers align up, Lemay 2026-12-03, and the fix changes the file under
+read); or a gap or overlap that breaks the grade ladder. A layer below that disagrees with the file under read is never
+FIRM here: list it under "For the lower layers". An exit or check that measures a different skill than its goal names is FIRM only
 when no reasonable reading of it fits the goal.
 SOFT = everything else: an exit or item that could be stronger, could be passed by pointing or choosing (normal for
 kindergarten to grade 2), a better case or wording, more evidence, tighter timing that still fits. When unsure, SOFT.
@@ -173,6 +175,10 @@ Write the report to {report}, in this shape:
    Read: one line per file under read: the file and a one-sentence verdict.
    | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |   (most serious first)
    Counts: FIRM and SOFT.
+   For the lower layers: file | line | what it should change to fit the file under read (none if none).
+   For the layer above: a row or page above that this layer cannot honestly fit (it cannot be reached in the minutes,
+   a grade-level class cannot do it, or it states a false fact), with the evidence from this layer. This flags the
+   layer above for its owner; it is never fixed from here and never bends this file to fit (none if none).
    Not checked: what you did not check.
 No em dashes. Write "Curio Class" in full. When the report is written, stop.
 """
@@ -195,10 +201,13 @@ PROG_CONTEXT = r"""Before judging, read once, in this order:
 - Run `python -X utf8 scripts/progression.py check {files_arg}` (read-only) and report every line it prints that names
   the grades under read. The gate settles what it checks (ids unique, assumes resolve); spend your read on what it
   cannot.
-- The courses built on these rows: data/plans/course-list.csv, whose `rows` column says which progression rows each
-  course teaches. For each such course that exists under docs/courses/<course>/: frame.md, scope-and-sequence.md and
-  DEFAULTS.md in full, and the unit plans sNN.md far enough to see which skill ids each unit places and any boundary
-  or safety rule it states. Also any docs/reviews/safety-<course>-*.md. A course with no folder yet is fine: say so.
+- The progression is the top layer (Lemay, 2026-12-03): every lower layer (frame, scope and sequence, unit plans,
+  days) aligns up to it. A lower page may inform your judgement of a row (it can show that a row cannot be reached in
+  the year, or expose a false fact), but it never sets what a row must say, and a page that disagrees with a row is
+  that page's fault, fixed in that page's own read. So read only, for each course built on these rows
+  (data/plans/course-list.csv, `rows` column) that exists under docs/courses/<course>/: frame.md and
+  scope-and-sequence.md, enough to see where each row is placed and the year's day count. Do not open unit plans,
+  days, ledgers or day CSVs, and do not audit any course page. A course with no folder yet is fine.
 Do not open earlier reviews of this progression (docs/reviews/progression-*) until your findings are written; then you
 may open the newest one to mark which of your findings repeat a finding it says was fixed (REPEAT yes)."""
 
@@ -225,13 +234,13 @@ Then check every row under read, one at a time, and the grade(s) as a whole:
    sharp, chemicals, allergens, water, outdoor, eye, body contact), and that note agrees with the course safety pages.
    Sensitive topics follow the lens and edges rules, the same stance as the grades around it, and the rule that a
    student 18 or over makes their own leave-out or consent choice.
-7. Downstream agreement. In the courses built on these rows: every row under read is placed once and in an order its
-   `assumes` allow; no frame, scope or unit plan contradicts a row's standard, boundary or safety note; no course
-   page teaches a skill that no row of this grade owns. Name the course file and line for each.
+7. For the lower layers (never FIRM, never a reason to fail this read). Where a frame or scope you read disagrees
+   with a row under read, list it once in the report's "For the lower layers" section: the course file and line and
+   what that page should change to fit the row. Never propose changing a row to fit a lower page.
 8. Models, words and leans. `model_in` comes from this grade or a lower one; each `words` entry is used no earlier
    than it is taught; each `cross_subject` lean names a skill the other subject owns at or before this grade.
 9. Load. Row count and weight against the neighbouring grades and the course's day count in its frame: can a class
-   reach every row in the year?"""
+   reach every row in the year? Judge the rows' demand, not any page's minute arithmetic."""
 
 PROG_X = r"""This is a cross-grade read of the whole {subject} progression, every grade, as one ladder. Per-grade
 readers check each row; you check what only the whole can show.
@@ -252,22 +261,29 @@ Then check, naming skill ids and grades for each finding:
 5. Stance through the grades. Sensitive and hard topics, and safety rules for recurring activities, take the same
    stance at every grade, fitted to age; nothing taught early has to be unlearned later.
 6. Load curve. A table of rows per grade per strand; name any grade far above or below its neighbours.
-7. Downstream. Across every course built on these rows: each grade's rows sit in the course of that grade, none is
-   placed in two courses as new, and no frame or scope disagrees with which grade owns a skill.
+7. For the lower layers (never FIRM). Where a course's frame or scope places a skill at a grade other than the one
+   that owns it, list it in "For the lower layers" with the file and line; the course page changes, never the row.
 
 Write the per-strand story (check 3) and the load table (check 6) as short sections after the findings table."""
 
-PROG_SEVERITY = r"""Severity (a progression fault ripples into every scope, unit plan and day below it, so name the ripple):
-FIRM only for a hard fault: a standard of a grade owned by no row and not excluded with a reason; a standard owned at
-the wrong grade, or owned twice as new; an `assumes` that points at a skill taught later or nowhere, or a needed
-prerequisite no lower grade teaches; a row that teaches as new what a lower grade owns; wrong content (a false fact,
-a wrong example or model, a standard code that does not match what the row teaches); unsafe (a named activity with a
-real hazard and no teacher note, or a note that conflicts with a course safety page); a sensitive-ground stance that
-breaks the lens or edges rules; a row a grade-level class plainly cannot reach; or a progression row and a course page
-(frame, scope, unit plan) that contradict each other.
-SOFT = everything else: clearer wording, a better boundary, richer notes, a better example, a lean worth adding,
-balance between grades that still fits. When unsure, SOFT.
-List the FIRM rows first. Keep SOFT rows to the fifteen most useful."""
+PROG_SEVERITY = r"""Severity. The question is only: are the rows under read right? (The progression is the top layer;
+lower pages align up to it and are judged in their own reads.) A FIRM finding must name a fault in a row under read, in
+its own cells, and the fix must change that row. FIRM only for a hard fault:
+- a standard of the grade owned by no row and not excluded with a reason; a standard owned at the wrong grade, or
+  owned twice as new;
+- an `assumes` that points at a skill taught later or nowhere, or a needed prerequisite no lower grade teaches; a
+  `hands_on` no row of the next grade picks up; a row that teaches as new what a lower grade owns;
+- wrong content in the row: a false fact, a wrong model or example, or a standard code that does not match what the
+  row teaches. A plain statement fitted to the grade that holds in the ordinary case is not wrong because a careful
+  adult can build an exception (for kindergarten, "a bigger push makes a bigger change" is right);
+- unsafe: an activity the row itself names with a real hazard and no teacher note;
+- a sensitive-ground stance in the row that breaks the lens or edges rules;
+- a row a grade-level class plainly cannot reach in the year.
+Never FIRM: anything about a frame, scope, unit plan, day, key, ledger or minute count (list it under "For the lower
+layers"); fallback or alternate paths; precision beyond what the grade needs; clearer wording, a better boundary,
+richer notes, a better example, a lean worth adding, balance between grades that still fits. Those are SOFT or lower
+layer notes. When unsure, SOFT.
+List the FIRM rows first. Keep SOFT rows to the ten most useful."""
 
 PROG_TAIL = r"""
 Write the report to {report}, in this shape:
@@ -279,6 +295,9 @@ Write the report to {report}, in this shape:
    | file:line | skill_id | FIRM or SOFT | kind | what is wrong | the exact fix (row, column, new value) | ripple |
    (most serious first; ripple = the course files a fix would also change, by path, or "none"; REPEAT yes when an
    earlier review said this was fixed)
+   For the lower layers: course page | line | what it should change to fit the row (one line each; none if none).
+   Raised from below: where a frame or scope gives evidence that a row cannot be reached or taught as written, say
+   whether the evidence holds; if it does, that is a finding on the row (FIRM only under the rules above).
    For the owner: any finding whose fix changes what a grade teaches (moves, adds or drops a skill or standard), so the
    owner can decide it before any progression is changed.
    Counts: FIRM and SOFT, by kind.
@@ -408,6 +427,10 @@ The report: {src}. Read it in full. For every FIRM finding in it (skip SOFT rows
 and decide one verdict:
 - align: the fix only makes a file agree with another of our files, a standard or a cited source that is already right;
   it changes no grade's content, timing, skill ownership or safety rule beyond what a course page already requires.
+  Layers align up (Lemay, 2026-12-03): the progression is the top, then frame, scope, unit plan, day. An align edit
+  changes the lower file to fit the higher one, never a progression row to fit a course page. A finding that only
+  asks a progression row to match a lower page is disagree. A "For the layer above" flag in the report is an owner
+  verdict: name it "Upward:" in the Owner list with the evidence, for the owner of the layer above to decide.
 - owner: the fix changes what a grade teaches or assesses, when, how long, who owns a standard, or a policy; or two
   defensible options exist. Name the options and recommend one in a sentence.
 - stale: the files already say what the fix asks (quote the current text).
