@@ -46,7 +46,7 @@ Grade 10 hands on band-end independence in the 9 to 10 band: whole novels and pl
 | e10-w-research (W.9-10.7, W.9-10.8): two short inquiries and a three-week sustained project, cited to the Curio Class style sheet | Unit 4, e11-research; citation retrieved in unit 2 | Four weeks (a three-day short project, then the sustained one), five sources, each source's strengths and limitations, overreliance avoided; the same style sheet |
 | e10-sl-presentation (SL.9-10.4 to 6): an 8 to 10 minute research talk | Unit 4, e11-presentation | A clear and distinct perspective, opposing views addressed, formal and informal tasks |
 | e10-ri-rhetoric (RI.9-10.6): moves working together for an audience | Unit 5, e11-info-rhetoric | Rhetoric that is particularly effective: how style and content give a text its power |
-| e10-rl-theme (RL.9-10.2): two themes pulling against each other | Unit 6, e11-lit-themes | How two or more themes interact to build a complex account |
+| e10-rl-theme (RL.9-10.2): one theme traced in detail across a whole work and a separate objective summary | Unit 6, e11-lit-themes | How two or more themes interact to build a complex account |
 | e10-rl-source-transformation (RL.9-10.9, RL.9-10.7) | Unit 6, e11-lit-american-periods; unit 9, e11-lit-interpretations | A national literature by period; several interpretations judged against the source text |
 | e10-ri-mediums (RI.9-10.7, SL.9-10.2): a five-source set on one topic | Unit 8, e11-info-multiple-sources | Integrating sources to answer a question; discrepancies among the data |
 | e10-rl-complex-characters (RL.9-10.3) | Unit 9, e11-lit-author-choices | The author's choices about setting, order and character, and their impact |
