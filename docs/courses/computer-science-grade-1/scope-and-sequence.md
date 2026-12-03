@@ -118,7 +118,7 @@ step-card comes first.
 
 **Assessments.** No readiness check. End-of-unit, day 21: lay out block cards for a new given plan (E1-PRO-PD-04,
 the laid-out program is the product), circle and move the first wrong block (E1-PRO-TR-07), a new changes-or-stays
-sort of worded picture cards (temperature, score, height, time, name, birthday), each word read aloud, with the word
+sort of worded picture cards (temperature, score, height, time, date of birth, number of sides on this triangle), each word read aloud, with the word
 on one changing card circled (E1-PRO-VD-05, which asks for terms); spoken, what a new event program does when tapped, block by block
 (E1-PRO-RD-06). Response time: respond day 22.
 
