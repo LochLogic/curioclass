@@ -27,14 +27,19 @@ Counted by grade number. Every row a unit assumes was last taught the year befor
 | g8-sc-explain | grade 8 | unit 2 | 26 | retrieval (the year before) |
 | g8-si-explain | grade 8 | unit 2 | 26 | retrieval (the year before) |
 | g9-sc-explain | grade 9 | unit 3 | 44 | retrieval (earlier this year) |
+| g8-ma-explain | grade 8 | unit 3 | 44 | retrieval (the year before) |
 | g8-sc-argue | grade 8 | unit 4 | 62 | retrieval (the year before) |
 | g8-si-argue | grade 8 | unit 4 | 62 | retrieval (the year before) |
 | g9-sc-argue | grade 9 | unit 5 | 85 | retrieval (earlier this year) |
+| g8-ma-argue | grade 8 | unit 5 | 85 | retrieval (the year before) |
 | g9-ma-argue | grade 9 | unit 6 | 101 | retrieval (earlier this year) |
+| g8-la-argue | grade 8 | unit 6 | 101 | retrieval (the year before) |
 | g8-la-inform | grade 8 | unit 7 | 118 | retrieval (the year before) |
 | g8-si-inform | grade 8 | unit 7 | 118 | retrieval (the year before) |
 | g9-si-explain | grade 9 | unit 8 | 133 | retrieval (earlier this year) |
+| g8-ss-explain | grade 8 | unit 8 | 133 | retrieval (the year before) |
 | g9-la-inform | grade 9 | unit 9 | 146 | retrieval (earlier this year) |
+| g8-ss-argue | grade 8 | unit 9 | 146 | retrieval (the year before) |
 | g9-sc-explain | grade 9 | unit 10 | 2 | retrieval (the year before) |
 | g9-si-explain | grade 9 | unit 10 | 2 | retrieval (the year before) |
 | g9-si-inform | grade 9 | unit 10 | 5 | retrieval inside the SI review day (the year's own row comes later) |
@@ -47,6 +52,7 @@ Counted by grade number. Every row a unit assumes was last taught the year befor
 | g9-ma-explain | grade 9 | unit 15 | 85 | retrieval (the year before) |
 | g9-si-explain | grade 9 | unit 15 | 85 | retrieval (the year before) |
 | g10-ma-argue | grade 10 | unit 16 | 102 | retrieval (earlier this year) |
+| g9-sc-argue | grade 9 | unit 16 | 102 | retrieval (the year before) |
 | g9-la-inform | grade 9 | unit 17 | 120 | retrieval (the year before) |
 | g9-si-inform | grade 9 | unit 17 | 120 | retrieval (the year before) |
 | g9-ss-argue | grade 9 | unit 18 | 142 | retrieval (the year before) |
@@ -332,7 +338,7 @@ Grade 10 carries the same ids at a harder text or task and picks up each grade 9
 
 *Was Brutus right, and how do the speeches move the crowd?* Host: ELA grade 10 unit 4's Julius Caesar (ELA days 61 to 85). Ids: WIDA.ELD-LA.9-12.Argue, Interpretive and Expressive (carried; owned in grade 12); SI: g10-si-argue (the unit's own SI row).
 
-**Arc.** Day 63 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 64 opens with the retrieval task, then takes apart one paragraph of Brutus's and one of Antony's funeral speech. Day 65 is a Language Dive on 'While ___ is true, ___ matters more because ___', and day 68 adds boosting modals (clearly, must). Day 67 teaches the SI move (hold a seminar on the play and Plutarch's account (two sources), citing reasons and summing up where the group agrees). Day 69 builds one argument paragraph that weighs two counterclaims with the teacher; day 72 is the first independent piece; day 71 reads Plutarch's account of the same moment; day 75 applies the forms to it; day 74 is a seminar on the host content. Day 76 changes the audience (the claim argued in seminar, then the same claim written as a program note for an audience), and day 77 is the talk-about-language and self-check day (how 'clearly' and 'must' push a listener).
+**Arc.** Day 63 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 64 opens with the retrieval task, then takes apart one paragraph of Brutus's and one of Antony's funeral speech. Day 65 is a Language Dive on 'While ___ is true, ___ matters more because ___', and day 68 adds ways to strengthen a claim: the adverb clearly and the modal verb must. Day 67 teaches the SI move (hold a seminar on the play and Plutarch's account (two sources), citing reasons and summing up where the group agrees). Day 69 builds one argument paragraph that weighs two counterclaims with the teacher; day 72 is the first independent piece; day 71 reads Plutarch's account of the same moment; day 75 applies the forms to it; day 74 is a seminar on the host content. Day 76 changes the audience (the claim argued in seminar, then the same claim written as a program note for an audience), and day 77 is the talk-about-language and self-check day (how 'clearly' and 'must' push a listener).
 
 **Why this order.** The model is taken apart before it is built with the teacher and made alone (bar item 9); each form is shown in the host text before it is rehearsed; talk comes before writing every day; the change of audience follows the first independent piece, so students have something to change and can say what they changed.
 
@@ -342,7 +348,7 @@ Grade 10 carries the same ids at a harder text or task and picks up each grade 9
 
 **Sensitive ground and home language.** An assassination is studied as drama; no role play of violence. If later: evaluating arguments returns in ELA unit 7; this unit judges the speeches' reasoning on its own. Home language: retórica and rhetoric are cognates. The unit's fresh sensitivity read, and the Spanish read of its family note, come with the unit plan.
 
-**Host-teacher note** (bar item 14): content used, ELA grade 10 unit 4's Julius Caesar (ELA days 61 to 85); language taught, argue with 'While ___ is true, ___ matters more because ___' and boosting modals (clearly, must).
+**Host-teacher note** (bar item 14): content used, ELA grade 10 unit 4's Julius Caesar (ELA days 61 to 85); language taught, argue with 'While ___ is true, ___ matters more because ___' and ways to strengthen a claim: the adverb clearly and the modal verb must.
 
 ### Unit 15. Modeling real things (days 84 to 100, weeks 17 to 20)
 
@@ -527,9 +533,9 @@ Grade 11 carries the ids again and picks up each grade 10 row. Its hosts: ELA gr
 
 ### Unit 25. Light, two ways (days 97 to 110, weeks 20 to 22)
 
-*Is light a wave or a particle, and does a published claim about radiation hold up?* Host: Physics unit 7's wave-particle question and published claims (Physics days 93 to 106). Ids: WIDA.ELD-SC.9-12.Argue, Interpretive and Expressive (carried; owned in grade 12); SI: g11-si-inform (an SI review use).
+*Which model of light better explains this observation, what evidence supports that choice, and does the published claim about radiation hold up?* Host: Physics unit 7's wave-particle question and published claims (Physics days 93 to 106). Ids: WIDA.ELD-SC.9-12.Argue, Interpretive and Expressive (carried; owned in grade 12); SI: g11-si-inform (an SI review use).
 
-**Arc.** Day 97 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 98 opens with the retrieval task, then takes apart two short published claims about radiation's effects (a government health page and an invented ad). Day 99 is a Language Dive on 'That claim might ___, although ___', and day 102 adds 'A reliable source would ___'. Day 101 uses again the SI move (write a short request to an agency for the data behind a claim). Day 103 builds an argument on whether light behaves as a wave or a particle in a given result, answering a rebuttal with the teacher; day 105 is the first independent piece. Day 106 changes the audience (the judgment in seminar, then the same judgment written as a reply on a class question board), and day 107 is the talk-about-language and self-check day (how 'might' keeps a judgment fair).
+**Arc.** Day 97 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 98 opens with the retrieval task, then takes apart two short published claims about radiation's effects (a government health page and an invented ad). Day 99 is a Language Dive on 'That claim might ___, although ___', and day 102 adds 'A reliable source would ___'. Day 101 uses again the SI move (write a short request to an agency for the data behind a claim). Day 103 builds an argument on which model of light better explains the given observation and what evidence supports that choice, answering a rebuttal with the teacher; day 105 is the first independent piece. Day 106 changes the audience (the judgment in seminar, then the same judgment written as a reply on a class question board), and day 107 is the talk-about-language and self-check day (how 'might' keeps a judgment fair).
 
 **Why this order.** The model is taken apart before it is built with the teacher and made alone (bar item 9); each form is shown in the host text before it is rehearsed; talk comes before writing every day; the change of audience follows the first independent piece, so students have something to change and can say what they changed.
 
@@ -638,7 +644,7 @@ Grade 12 is the owner year of cluster 9-12: every grade 12 unit names, in our wo
 
 **Candidate cells.** PRIME Breadth.LE, the shared host plus each student's own course: kept, 0 added days (days 42 and 44).
 
-**Sensitive ground and home language.** No task asks whether a student's home water is safe. Levels 1 and 2 use the cloze '___ contributes to ___ because ___.' with a labeled model of their own course's system. Home language: circulación and circulation, sistema and system are cognates. The unit's fresh sensitivity read, and the Spanish read of its family note, come with the unit plan.
+**Sensitive ground and home language.** No task asks whether a student's home water is safe. Levels 1 and 2 use the cloze '___ contributes to ___ because ___.' with a labeled model of their own course's system. Home language: movimiento means movement on the Cascadia route, and sistema and system are cognates. The unit's fresh sensitivity read, and the Spanish read of its family note, come with the unit plan.
 
 **Host-teacher note** (bar item 14): content used, Environmental Science unit 3's water quality (days 34 to 51), shared; Earth and Space Science unit 3 (Cascadia's earthquake) for its students; Physics unit 3 (grade 11 orbits, retrieved) for a student in no grade 12 science; language taught, explain with '___ is driven by ___' and '___ contributes to ___, which may ___'.
 
@@ -710,7 +716,7 @@ Grade 12 is the owner year of cluster 9-12: every grade 12 unit names, in our wo
 
 *Does a simple climate model explain the ice record, and what is the trade-off in an energy choice?* Host: Earth and Space Science unit 7's climate model test (days 107 to 123), shared; Environmental Science unit 4 and Physics unit 7 (grade 11) retrieved for their students. Ids: WIDA.ELD-SC.9-12.Argue, Interpretive and Expressive (owned here); SI: g12-si-argue (an SI review use).
 
-**Arc.** Day 119 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 120 opens with the retrieval task, then takes apart two short claims about whether a simple model matches the Greenland ice-core record. Day 121 is a Language Dive on 'Although ___, the evidence clearly ___', and day 124 adds 'One trade-off is ___'. Day 123 uses again the SI move (concede a fair point about uncertainty and hold the claim). Day 125 builds an argued claim with evidence, a trade-off, limits and a rebuttal, then one from the student's own course (an energy choice's trade-off for environmental science) with the teacher; day 128 is the first independent piece; day 127 reads each student's own course claim (the energy transition, or the wave-particle question); day 131 applies the forms to it; day 130 is a seminar on the host content. Day 132 changes the audience (the claim in seminar, then the same claim written as a public comment to a town energy board), and day 133 is the talk-about-language and self-check day (how 'clearly' after 'although' keeps the claim standing).
+**Arc.** Day 119 hooks on the question and names argue openly (what it is for, where the host asks for it, its stages). Day 120 opens with the retrieval task, then takes apart two short claims about whether a simple model matches the Greenland ice-core record. Day 121 is a Language Dive on 'Although ___, the evidence clearly ___', and day 124 adds 'One trade-off is ___'. Day 123 uses again the SI move (concede a fair point about uncertainty and hold the claim). Day 125 builds an argued claim with evidence, a trade-off, limits and a rebuttal, then one from the student's own course (an energy choice's trade-off for environmental science) with the teacher; day 128 is the first independent piece; day 127 reads each student's own course claim (the energy transition, or the choice of a wave or particle model for the observed light result); day 131 applies the forms to it; day 130 is a seminar on the host content. Day 132 changes the audience (the claim in seminar, then the same claim written as a public comment to a town energy board), and day 133 is the talk-about-language and self-check day (how 'clearly' after 'although' keeps the claim standing).
 
 **Why this order.** The model is taken apart before it is built with the teacher and made alone (bar item 9); each form is shown in the host text before it is rehearsed; talk comes before writing every day; the change of audience follows the first independent piece, so students have something to change and can say what they changed. On the host calendar: Day 124: Earth and Space Science closes unit 7 on its day 123; from here the unit runs just after its host on the record already read.
 
