@@ -15,7 +15,7 @@ Teacher only. Never hand to children. Score each prompt 2, 1 or 0 after class. L
 - Q2b: a storehouse burned, caused by the fight over a boundary: a different cause from A. Not "the dam caused it too" (N).
 - Q3: a servant worked a set time; an enslaved person was held for life and denied freedom. Not "enslaved workers could leave after a term" (Q).
 - Q4: water now comes from a tap; butter is made by machine or bought. Any change the drawing shows. Not "home and work are the same now" (AB).
-- Q5: no. It was legal in Massachusetts too. Not "yes, only southern colonies" (H).
+- Q5: all thirteen British mainland colonies permitted slavery by the 1750s. Massachusetts is the northern example on A5. Accept another accurate northern example. A claim that only southern colonies allowed slavery is error H.
 - Q5b: some Black people were free, like Zipporah Potter Atkins, who bought a house in 1670. Not "all were enslaved" (R).
 - Q6, Q6b: sheltered water let ships load, and work and trade gathered there. Not "the water alone built it" (W).
 - Q7: traders carried people by force and sold them at Port O. Not "everyone travelled by choice" (T).
