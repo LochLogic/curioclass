@@ -22,7 +22,7 @@ Days 1 to 10, weeks 1 to 5; Check day 9 (school day 23), Respond day 10. Groups:
 - Order: organizing first because the first weeks need it; the meter and helper choice come before health unit 2 (week 4) retrieves them.
 - Readiness: none. Day 1 opens, after the hook, with one retrieval item in three parts on g5-sm-plan-and-tidy, g5-sm-stay-on-task and g5-sa-i-can-try, then models its three sub-skills on one invented first week, one case in three parts, and quotes the goal steps card word for word (goal, steps, block and plan, check). A class without SEL 3 to 5 gets the grade 5 card forms (goal steps, four-step stop-think-choose, the four-level meter) in day 1's first ten minutes as the bridge, claiming nothing, as SEL 3 to 5 day 1 does for a class without K to 2.
 - Retrieval: g5-sm-plan-and-tidy, g5-sm-stay-on-task and g5-sa-i-can-try (day 1, then spaced again on days 2, 3 and 4), g5-soc-read-situation and g5-rel-ask-offer-help (day 5).
-- Evidence: SM3 and SA7 on day 4's class sheet; SM5 (the planner and the materials system, with the reason), SO7 and RS8 on the Check page and the watched ask rehearsal. SM3 carries AASL.V.D.1 at grade 6 depth (day 1).
+- Evidence: SM3 (a distraction strategy and a try-again step used when the work is still hard, with the reason) and SA7 on day 4's class sheet; SM5 (the planner and the materials system, with the reason), SO7 and RS8 on the Check page and the watched ask rehearsal. Given two plausible helpers for the same-sized problem, choose the reachable helper and a private way to ask in this setting. Rehearse the ask and explain both choices. SM3 carries AASL.V.D.1 at grade 6 depth (day 1).
 - Candidate cells settled: the six-class planner page is a print check at the unit plan, no day cost.
 
 ### Unit 2. Who I am in a new place
@@ -142,7 +142,7 @@ Days 161 to 171, weeks 17 to 22; Check day 170 (school day 105), Respond day 171
 
 ### Unit 17. Hard talks and fair deals
 
-Days 172 to 181, weeks 22 to 27; Check day 180 (school day 130), Respond day 181. Groups: 17.1 RS1, RS2, SO5; 17.2 RS5, RS8. Leave-out bridge (unit 4) on day 172. Evidence: RS2 and SO5 day 175; RS1, RS5 and RS8 on the Check, whose RS8 item asks both halves (the right helper for a costly ask, and an offer of help that takes real time, sized on the meter, with its cost); day 179 plans the offer and rehearses it aloud with a partner playing the friend. Candidate settled: a worrying secret sized big and routed to an adult, inside day 176.
+Days 172 to 181, weeks 22 to 27; Check day 180 (school day 130), Respond day 181. Groups: 17.1 RS1, RS2, SO5; 17.2 RS5, RS8. Leave-out bridge (unit 4) on day 172. Evidence: RS2 and SO5 day 175; RS1, RS5 and RS8 on the Check, whose RS8 item asks both halves (the right helper for a costly ask, and an offer of help that takes real time, sized on the meter, with its cost); on days 178 and 179 each student rehearses both the request and the offer, using fresh cases on day 179 and rehearses it aloud with a partner playing the friend. Candidate settled: a worrying secret sized big and routed to an adult, inside day 176.
 
 ### Unit 18. Improving our school
 
