@@ -10,10 +10,10 @@ One change from the frame's own day ranges, inside its rules: unit 3 holds one o
 
 **Topics taught:** the five social sciences and their questions; how specialists work together on one site (Ur); the deep-time timeline (era, century, millennium, circa, BCE and CE, no year zero, drawn to scale); Ice Ages, coastlines and the green and dry Sahara as the climate that let people spread.
 
-Arc: three days on the fields (meet them, sort and explain questions about Ur, one worked investigation), three on the timeline (retrieval of grade 4's to-scale timeline, BCE and CE counting, drawing the long and zoomed strips), two on climate and the spread of people, then the end-of-unit assessment and its respond day. The fields come first because every later unit names the fields its evidence comes from; the timeline comes before climate because the climate days place their dates on it. The last teaching day ends on the out-of-Africa map, the question unit 2 opens. The frame's "about 3, 4 and 3 days" become 3, 3 and 2 teaching days because the end-of-unit assessment and respond day sit inside the 10.
+Arc: three days on the fields (meet them, sort and explain questions about Ur and apply the fields to a town today, one worked investigation), three on the timeline (retrieval of grade 4's to-scale timeline, BCE and CE counting, drawing the long and zoomed strips), two on climate and the spread of people, then the end-of-unit assessment and its respond day. The fields come first because every later unit names the fields its evidence comes from; the timeline comes before climate because the climate days place their dates on it. The last teaching day ends on the out-of-Africa map, the question unit 2 opens. The frame's "about 3, 4 and 3 days" become 3, 3 and 2 teaching days because the end-of-unit assessment and respond day sit inside the 10.
 
 - Readiness: none. Grade 4's to-scale timeline (ss4-exploration) opens day 4 as a retrieval task (grade 5 used timelines, so the row is not idle two grades).
-- End-of-unit assessment, day 9: questions sorted by field with what each asks and needs, the fields combining evidence on an unseen site plan, events placed across BCE and CE with the timeline terms, one climate change explained, and a short written answer to the unit's question. Respond day 10.
+- End-of-unit assessment, day 9: questions sorted by field with what each asks and needs at the ancient site and in a present-day town, the fields combining evidence on an unseen site plan, events placed across BCE and CE with the timeline terms, one climate change explained, and a short written answer to the unit's question. Respond day 10.
 - Candidate cells: none in the frame.
 - Leans: math 6 opens negative numbers (its unit 7, days 120 to 141) after this unit; science 6 geologic time (its days 92 to 115) may reuse the class timeline. Both met.
 
@@ -65,7 +65,7 @@ Two check days (71, 72) on units 1 to 5, as the frame's table sets them, then tw
 
 ## Unit 6. Phoenicia and the alphabet (days 75 to 84, weeks 15 to 17)
 
-**Topics taught:** the ancient Mediterranean on a map; why Phoenicia became a sea-trading power, and its colonies; buyers, sellers and merchants who pool money and share risk; barter, weighed silver and coins, and money as a store of value (the personal finance touch, no added day); who did the work: sailors and craftworkers of differing legal statuses, with documented slavery and dependent labor, and rowers' status uncertain in the sources used; three ways of writing and how the alphabet spread.
+**Topics taught:** the ancient Mediterranean on a map; why Phoenicia became a sea-trading power, and its colonies; buyers, sellers and merchants who pool money and share risk; the overlapping use of barter, credit, weighed silver and coins, and money as a store of value (the personal finance touch, no added day); who did the work: sailors and craftworkers of differing legal statuses, with documented slavery and dependent labor, and rowers' status uncertain in the sources used; three ways of writing and how the alphabet spread.
 
 Arc: map, place and trade first (four days), innovation, the venture's risk and who did the work (one), then writing (three days, ending on what changed and stayed and the compelling question), then assessment and respond. Trade comes before the alphabet because the alphabet spread by the same ships.
 
@@ -76,11 +76,11 @@ Arc: map, place and trade first (four days), innovation, the venture's risk and 
 
 ## Unit 7. Judaism, Christianity and Islam at their origins (days 85 to 99, weeks 17 to 20)
 
-**Topics taught:** how faiths are taught as history; the region on a historical map; the Hebrew Bible's account of Abraham, Moses, the kingdom and the temples, beside archaeology; Judaism's ideas (MA.6.T3e.3a); the kingdom to 70 CE (3b); Judaism after 70 CE; Christianity's rise and spread (3c) and its central beliefs (3d); Mecca, Medina, Muhammad's life, the hijra and the Qur'an; Muhammad's teachings; how the three faiths relate; each community today.
+**Topics taught:** how faiths are taught as history; the region on a historical map; the Hebrew Bible's account of Abraham, Moses, the kingdom and the temples, beside archaeology; Judaism's ideas (MA.6.T3e.3a); the kingdom to 70 CE (3b); Judaism after 70 CE; Christianity's rise and spread (3c) and its central beliefs (3d); the Red Sea in relation to Mecca and Medina, Muhammad's life, the hijra and the Qur'an; Muhammad's teachings; how the three faiths relate; each community today.
 
 Arc: one framing day, four days on ancient Israel and Judaism, three on Christianity, four on Islam, one comparison day on the compelling question, then assessment and respond. The faiths come in the order they began, which is also the order in which each builds on the one before.
 
-- End-of-unit assessment, day 98: the historical map, the route and the roles of Abraham and Moses, the kingdom (David's capital at Jerusalem) to 70 CE, each part of MA.6.T3e.3 (3a to 3d), Islam's places, Muhammad and the Qur'an, how the three relate, and an unseen passage sourced as its followers' account. Respond day 99.
+- End-of-unit assessment, day 98: the historical map, the two attributed journeys and the distinct roles of Abraham and Moses, the kingdom (David's capital at Jerusalem) to 70 CE, each part of MA.6.T3e.3 (3a to 3d), Islam's places, Muhammad and the Qur'an, how the three relate, and an unseen passage sourced as its followers' account. Respond day 99.
 - Candidate settled: how Judaism continued after 70 CE (the synagogue and rabbinic learning), kept at about half of day 89, inside the unit's 15 days. It closes the Israel days honestly (the unit otherwise ends Jewish history at a destruction) and costs no day.
 
 ## Unit 8. Connections and contributions (days 100 to 113, weeks 20 to 23)
@@ -101,23 +101,23 @@ Check days 114 and 115 (week 23, CALENDAR.md's target) on units 1 to 8, weighted
 
 **Topics taught:** Africa's regions and features; countries and cities by location; map projections and Africa's true size; one student-made map (with its paper path); the regional frame with less support; drought, desertification and the Sahel; Axum; the Swahili coast and monsoon routes; ancient Ghana, gold and salt, the caravan; Islam with merchants; evidence from Arabic writers and griots.
 
-Arc: six geography days (day 121's keyed map and small graph made on paper, and on an electronic tool where a device is in the room), two on Axum and the Swahili coast (Christianity at Axum, Islam on the coast, so both halves of MA.6.T4b.1 are taught), three on West Africa, a claim day, then assessment and respond. Geography leads as in unit 3, and the trade units read the routes it maps. East Africa comes before West Africa in time (Axum from the first centuries CE, Ghana later).
+Arc: six geography days (day 121's keyed map and small graph made on paper, and on an electronic tool where a device is in the room), two on Axum and the Swahili coast (the royal adoption of Christianity at Axum and the role of later East African Muslim coastal communities in spreading Islam across the Indian Ocean toward South Asia), three on West Africa, a claim day, then assessment and respond. Geography leads as in unit 3, and the trade units read the routes it maps. East Africa comes before West Africa in time (Axum from the first centuries CE, Ghana later).
 
-- End-of-unit assessment, day 130: regions, features and an unseen political map, a projection explained, the keyed map and graph counted, the frame with drought and desertification and its conflict or cooperation, Axum, the Swahili coast, Ghana and Timbuktu, and an unseen trade source. Respond day 131.
+- End-of-unit assessment, day 130: regions, features and an unseen political map, a projection explained, the keyed map and graph counted, the regional frame applied to drought and human-caused degradation, including where access could be contested and where shared restoration could encourage cooperation, Axum, the Swahili coast, Ghana and Timbuktu, and an unseen trade source. Respond day 131.
 - Candidate cells: none in the frame.
 
 ## Unit 10. Central America and the Caribbean (days 132 to 142, weeks 27 to 29)
 
-**Topics taught:** the Taino, Kalinago, Lenca and Miskito as living peoples; the region's physical and political maps; location, volcanoes, hurricanes and resources; a keyed map built from data; ways of life tied to islands, coasts and highlands; older European accounts sourced.
+**Topics taught:** the Taino, Kalinago, Lenca and Miskito as living peoples; the region's physical and political maps; location, volcanoes, hurricanes and resources; a keyed map of a dated hurricane track and nearby settlements; ways of life tied to islands, coasts and highlands; older European accounts sourced.
 
 Arc: the peoples today open the unit (the frame's rule), then four geography days ending on the student-made keyed map, three days on the peoples (ways of life, sourcing outsiders' accounts, a comparison of highland and coast), a claim day, then assessment and respond.
 
-- End-of-unit assessment, day 141: the region's maps, settlement in one place, the student's keyed map (days 135 to 136) counted with its pattern explained, one people's way of life and identity, and an unseen account sourced for its perspective. Respond day 142.
+- End-of-unit assessment, day 141: the region's maps, settlement in one place, the student's keyed map (days 135 to 136) counted with the spatial relationship between the track and settlements explained and one limit named, one people's way of life and identity, and an unseen account sourced for its perspective. Respond day 142.
 - Candidate cells: none in the frame.
 
 ## Unit 11. South America and the Maya and Andes (days 143 to 156, weeks 29 to 32)
 
-**Topics taught:** South America's features, countries and cities; altitude and settlement; how farming, ranching and mining change the Amazon; the Maya and early Andean societies; a longer research report naming what the evidence cannot show; Maya, Quechua and Aymara peoples today.
+**Topics taught:** South America's features and oceans. Use political maps to distinguish countries, capitals and cities and add locations to a text. Explain altitude and settlement and how cultural patterns and decisions about farming, ranching or mining affect the Amazon and lives near and far; the Maya and early Andean societies; a longer research report naming what the evidence cannot show; Maya, Quechua and Aymara peoples today.
 
 Arc: four geography days, two content days (day 147 the Maya and Maya peoples today; day 148 the Moche and Nazca, evidence where no writing survives, and Quechua and Aymara peoples today), then six report days from question to hand-in, ending on a short gallery walk that answers the compelling question (day 154), then assessment and respond. Students need what each society left before they plan sources, so the shared content has two days, not one. The report is the year's longest writing and builds on unit 8's.
 
@@ -127,7 +127,7 @@ Arc: four geography days, two content days (day 147 the Maya and Maya peoples to
 
 ## Course-level check 3 (days 157 to 160, week 32)
 
-Check days 157 and 158 in the finals week, respond days 159 and 160. Unit 11's assessment falls on day 155, so the check does not repeat it: its corroboration item (day 157) takes a unit 9 or unit 10 society, not the Maya or the Andes, and its keyed map is built from a small data table.
+Check days 157 and 158 in the finals week, respond days 159 and 160. Unit 11's assessment falls on day 155, so the check does not repeat it: its corroboration item (day 157) takes a unit 9 or unit 10 society, not the Maya or the Andes, and its keyed map uses a small data table to show an environmental feature and a human pattern and explain their spatial relationship.
 
 ## Course-level checks
 
