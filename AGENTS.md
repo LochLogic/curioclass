@@ -14,7 +14,10 @@ that is new against the baseline (`--verbose` prints all of them). Run it once b
 unchanged course it stores the baseline itself. Afterwards it exits 1 only when you added a failure, and exits 2 when
 the course has changes but no baseline (it refuses `--baseline` then, so a broken course can never become the
 baseline). `--changed` checks the courses your uncommitted files touch, and
-`--all --site` is the whole repository (the lead runs it before and after each larger step). Never run plan.py
+`--all --site` is the whole repository (the lead runs it before and after each larger step). In CI a pull request
+that touches only course homes, progressions and read records runs only the gates that can see it (`gate.py plan`,
+"Pull requests" in its docstring), with the base commit gated beside it; anything else, and every push to main, runs
+every gate. The chain lock and trusted final reads always run in full (Lemay, 2026-12-03). Never run plan.py
 check or lesson.py check unfiltered on your own: the gate does it.
 
 ## Who commits, and side by side work

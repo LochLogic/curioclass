@@ -337,6 +337,20 @@ PROG_LENS = {'english-language-arts': 'ela', 'health-and-pe': 'health.md and doc
              'world-languages': 'world-languages', 'arts-and-music': 'arts'}
 
 PLAN_CHECKS = {
+    'frame': """This is a read of the course frame alone. Read docs/courses/<course>/frame.md in full; the course's row in
+data/plans/frames.csv (units, days, minutes, per_week); the course's row in data/plans/course-list.csv, whose `rows`
+column names the progression rows it owns (data/progressions/<subject>.csv: the rows of its grade, or the skill ids
+with its prefix); those progression rows in full, with the grade below and above as context; the subject lens under
+docs/agents/lenses/ and the subject's bar where one exists (math docs/RUBRIC-MATH-K8.md or RUBRIC-MATH-HS.md, ELA
+docs/RUBRIC-ELA.md, science docs/RUBRIC-SCIENCE.md, social studies docs/courses/social-studies/STANDARD.md); and the
+course's DEFAULTS.md once, for context. The progression is the only layer above the frame. Check: the frame agrees
+with itself and with frames.csv (unit count, unit names, day counts, minutes, sessions); every progression row the
+course owns is placed once, nothing another grade owns is claimed as owned, and the units run in an order the rows'
+`assumes` chain allows; each unit's goal, checks and end-of-unit assessment measure what that unit teaches; the year
+fits its days and minutes (show the arithmetic for anything you doubt); every fact, date, attribution and named
+source is right; sensitive ground follows the lens. Run `python -X utf8 scripts/frame.py check` and report any line
+that names this course. The scope and sequence, days.csv, unit plans and days are below the frame: do not open them
+and never judge the frame by them.""",
     'scope': """Check the course frame and its scope and sequence together: they agree with each other (units, day
 counts, checks); every progression row this grade owns is placed once, in a sensible order, and nothing is owned by
 another grade; each unit's goal, checks and end-of-unit assessment measure what it teaches; the days fit the school
@@ -685,7 +699,7 @@ def queue_rereads_count():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--workers', type=int, default=1, help='start this many instances, each in its own process')
-    ap.add_argument('--only', choices=('progression', 'other'),
+    ap.add_argument('--only', choices=('progression', 'other', 'frame'),
                     help='progression: take only progression-reads.txt lines; other: take every line but those')
     ap.add_argument('--no-sync', action='store_true', help='skip the start-up fetch and fast-forward of main')
     ap.add_argument('--loop', type=float, default=0, metavar='HOURS',
@@ -740,6 +754,8 @@ def main():
             files = files[1:2]
         elif a.only == 'other':
             files = files[:1] + files[2:]
+        elif a.only == 'frame':                  # frame reads (frame-reads.txt, tags f1, f2, ...) and their triage
+            files = (('f', 'frame-reads.txt'), ('t', 'triage-reads.txt'))
         for prefix, name in files:
             f = HERE / name
             if f.exists():
@@ -748,7 +764,8 @@ def main():
                 # prog lines in the go-live and plan files now run from progression-reads.txt (v4); skip them but keep
                 # every other line's number
                 lines += [('%s%d' % (prefix, i), r) for i, r in enumerate(rows, 1)
-                          if not (prefix in 'gp' and prefix and r[0] == 'prog')]
+                          if not (prefix in 'gp' and prefix and r[0] == 'prog')
+                          and not (a.only == 'frame' and prefix == 't' and not r[1].startswith('f'))]
         # hold.txt (v5): line tags to skip for now, one per line (v1, v57, ...); # starts a comment. Holding a line
         # never shifts any number, and deleting its tag from hold.txt releases it at the next pick.
         hf = HERE / 'hold.txt'
@@ -766,7 +783,7 @@ def main():
             break
         n, row = pick
         triage = row[0] == 'triage'
-        plan = not triage and (n[0] in 'gpv' or row[0] in ('scope', 'unit', 'days', 'prog', 'progx'))
+        plan = not triage and (n[0] in 'gpvf' or row[0] in ('frame', 'scope', 'unit', 'days', 'prog', 'progx'))
         course, unit = (row[1], ' '.join(row[2:]) or '-') if (plan or triage) else (row[0], row[1])
         if triage:
             log('[%d] line %s of %d: triage %s' % (me, n, len(queue), row[1]))
