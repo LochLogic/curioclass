@@ -80,7 +80,7 @@ Every grade 1 row assumes its kindergarten row and every grade 2 row its grade 1
 
 | This course hands on | Unit here | Row that picks it up (grade 3 unit) | What grade 3 does with it |
 |---|---|---|---|
-| g2-rel-talk-listen (RS1) | 13 | g3-rel-talk-listen (unit 4) | Grade 2 asked and added; saying back and listening as a named step are new. |
+| g2-rel-talk-listen (RS1) | 13 | g3-rel-talk-listen (unit 4) | Grade 3 adds saying back the partner's meaning before asking and adding. |
 | g2-sa-tell-truth (SA4) | 13 | g3-sa-tell-truth (unit 2) | Grade 2 chose truth with a cost; grade 3 ties the choice to a named value. |
 | g2-soc-fair-rules (SO6) | 13 | g3-soc-fair-rules (unit 5) | Grade 2 rewrote one unfair rule; grade 3 has a named check to use on any rule. |
 | g2-soc-read-situation (SO7) | 13 | g3-soc-read-situation (unit 4) | Grade 2 named what a situation asks and one chance it offers; grade 3 reads both with three named questions on school cases. |
@@ -93,7 +93,7 @@ Every grade 1 row assumes its kindergarten row and every grade 2 row its grade 1
 | g2-sm-calm-down (SM2) | 14 | g3-sm-calm-down (unit 1) | Bigger than grade 2's two-step plan: four steps, each with its reason. |
 | g2-sm-have-a-say (SM7) | 14 | g3-sm-have-a-say (unit 6) | Grade 2 gave a reason; grade 3 backs it with evidence. |
 | g2-sm-stay-on-task (SM3) | 14 | g3-sm-stay-on-task (unit 6) | Grade 2 used one self-talk cue; grade 3 plans for the distraction ahead of time. |
-| g2-rel-ask-offer-help (RS8) | 15 | g3-rel-ask-offer-help (unit 4) | Grade 2 decided when a problem is too big; grade 3 rehearses the asking itself. |
+| g2-rel-ask-offer-help (RS8) | 15 | g3-rel-ask-offer-help (unit 4) | Grade 3 adds the fourth size and a three-part adult request: go to the adult, say what happened, say what you need. |
 | g2-rel-friendships (RS2) | 15 | g3-rel-friendships (unit 4) | Grade 2 fixed one hurt; grade 3 adds a plan. |
 | g2-rel-lead-follow (RS7) | 15 | g3-rel-lead-follow (unit 4) | Grade 2 gave everyone a turn; grade 3 leads the group to a choice. |
 | g2-rel-settle-disagreements (RS5) | 15 | g3-rel-settle-disagreements (unit 4) | Grade 2 agreed one end; grade 3 compares two. |
