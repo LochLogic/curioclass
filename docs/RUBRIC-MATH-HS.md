@@ -73,7 +73,7 @@ sequence-algebra-ii-fixes-2026-11-15.md): qualifying minutes on the list above d
 minute counted once. Check days and respond days are left out; so are assessment and response minutes inside other
 days. Each scope and sequence states the account once, and unit plans replace planned minutes with the minutes of
 actual tasks. The course line is more than half. Planned now: Algebra I 79.74 percent, Geometry 70.59 percent,
-Algebra II 64.46 percent.
+Algebra II 63.10 percent.
 
 ## The grade 12 courses: Precalculus, Statistics and Calculus
 
