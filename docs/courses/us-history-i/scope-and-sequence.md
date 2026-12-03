@@ -31,7 +31,7 @@ The course shares one research product with ELA 11 in unit 4: the reform researc
 Arc: four days on the inquiry and its tools (two scholarly interpretations compared, supporting questions tied to them, sources chosen with an expert appraisal), six on causes, three on the Declaration, four on the war and the argument. The research habits come first because the portfolio runs all year.
 
 - Readiness: the last ten minutes of day 1, after the hook, on grade 5's French and Indian War, grade 8's road to independence and news literacy, and grade 9's significance judgment (used again on day 16 with a worked example). Day 2 retrieves grades 9 and 10's source checks and contested questions.
-- End-of-unit assessment, day 18: the causes weighed, the Declaration and the war, with a source-judging task on unseen sources; the inquiry proposal (days 2 to 4) and the source-selection rationale (day 13) are scored as its components. Respond day 19.
+- End-of-unit assessment, day 18: the causes weighed, the Declaration and the war, with a source-judging task on unseen sources. Score the revised day 17 inquiry portfolio, including the proposal and source-selection rationale developed on days 2 to 4 and 13, alongside today's unseen-source task. Respond day 19.
 - Candidate: colonial self-government before 1763, kept, part of day 1, 0 added days. Candidate: the Second Continental Congress and the Olive Branch Petition, kept, part of day 10, 0 added days.
 
 ## Unit 2. A government on trial, 1781 to 1815 (days 20 to 34, weeks 4 to 7)
@@ -96,7 +96,7 @@ Arc: five days on Jim Crow and Black responses, six on the West through treaties
 
 ## Unit 7. Industry and newcomers, 1865 to 1920 (days 110 to 122, weeks 22 to 25)
 
-**Topics taught:** the causes of industrial growth after 1865 (war demand, railroads, technology, inventors and entrepreneurs); supply and demand for steel and oil prices; trusts and the distrust of monopolies; cities, tenements, pollution and political machines; unions and the great strikes (1877, Haymarket, Homestead, Pullman) with the Triangle Shirtwaist fire of 1911 as the bridge to reform; why Germans, Irish, Italians and Eastern Europeans came, from letters; Chinese, Korean and Japanese immigrants and their work; Ellis Island, nativism, the Chinese Exclusion Act and the Rock Springs massacre; photographs and interviews as sources; who built industrial America.
+**Topics taught:** the causes of industrial growth after 1865 (war demand, railroads, technology, inventors and entrepreneurs); supply and demand for steel and oil prices; trusts and the distrust of monopolies; cities, tenements, pollution and political machines; unions and three strikes (the 1877 railroad strike, Homestead and Pullman) and the Haymarket rally during Chicago's eight-hour strikes with the Triangle Shirtwaist fire of 1911 as the bridge to reform; why Germans, Irish, Italians and Eastern Europeans came, from letters; Chinese, Korean and Japanese immigrants and their work; Ellis Island, nativism, the Chinese Exclusion Act and the Rock Springs massacre; photographs and interviews as sources; who built industrial America.
 
 Arc: six days on industry ending in one cause and consequence chain, five on immigration ending in the compelling question. Industry first because the immigrants are the workforce it drew.
 
@@ -116,7 +116,7 @@ Arc: six days on Progressivism and its limits, four on women, three on Black civ
 
 ## Unit 9. Empire, news and the First World War, 1867 to 1920 (days 140 to 155, weeks 28 to 31)
 
-**Topics taught:** expansion from 1867 to 1914 (Alaska, Hawaii's annexation, with Native Hawaiians and Alaska Native peoples today); the Spanish-American and Philippine-American Wars, Cuba, Puerto Rico and Guam; the Roosevelt Corollary, the Monroe Doctrine recalled, the Panama Canal; anti-imperialist arguments of 1898 to 1900 and a report question; news against opinion; lateral reading on one current website; assertion against verification in the Maine coverage; the empire report in three drafts; why the United States entered the First World War; its role (the Harlem Hellfighters, the home front); the influenza pandemic and the Fourteen Points; a class debate on joining the League of Nations.
+**Topics taught:** expansion from 1867 to 1914 (Alaska, Hawaii's annexation, with Native Hawaiians and Alaska Native peoples today); the Spanish-American and Philippine-American Wars, Cuba, Puerto Rico and Guam; the Roosevelt Corollary, the Monroe Doctrine recalled, the Panama Canal; anti-imperialist arguments of 1898 to 1900 and a report question; news against opinion; lateral reading on one current website; assertion against verification in the Maine coverage; the empire report in three drafts; why the United States entered the First World War; its role (credit, supplies or shipping for the Allies, the Harlem Hellfighters in combat, and the home front); the influenza pandemic and the Fourteen Points; a class debate on joining the League of Nations.
 
 Arc: four days on empire ending in the report question, three on news reading (the third is also the report's research day), then the war woven between the report's drafts, with the final draft due day 153 (week 31). The news days sit before the war so its propaganda is read with them.
 
