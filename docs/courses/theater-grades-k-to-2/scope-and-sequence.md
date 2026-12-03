@@ -120,8 +120,8 @@ technique and study days (39, 42, 43), one connecting day (44), five rehearsal d
 - Processes: create on days 40, 41 and 45; perform on days 45 to 50; respond on days 39 and 42 (the Paper Bag Players,
   Chinese shadow puppetry) and as critic on day 47; connect on days 44, 45 and 49.
 - Retrieval: day 40 opener brings back the character voice (th-k-actor, unit 2). Baseline look on day 45, the first scene played with the puppets.
-- End-of-unit assessment: day 50 (look-fors TH:Cr1.1.Kb, TH:Pr5.1.Kb) and day 51 (talk items TH:Cn10.1.Ka, with a story
-  friend or invented child offered beside own life and marked the same; TH:Cn11.1.Ka). Respond day 52.
+- End-of-unit assessment: day 50 (look-fors TH:Cr1.1.Kb, TH:Pr5.1.Kb) and day 51 (talk items TH:Cn10.1.Ka,
+  TH:Cn11.1.Ka). Respond day 52.
 - Candidate (a puppet form from Africa or the Americas beside the two works): dropped. The band meets Brazilian
   mamulengo in unit 7 and South Africa's Handspring in unit 6; a third work here would cost one of the unit's two
   making days.
@@ -208,12 +208,11 @@ the making and labeled during it, so it is scored as a plan.
   mamulengo) and as critic on day 112; connect on days 109 and 115.
 - Retrieval: day 106 opener on puppets, props and "like me" (th-k-design, th-k-world). Baseline look on day 107.
 - End-of-unit assessment: day 114 (look-for TH:Cr3.1.1c; prop-sketch items TH:Cr1.1.1b, TH:Re9.1.1b, TH:Pr5.1.1b begun
-  day 106 and labeled day 110) and day 115 (talk items TH:Cn10.1.1a, with a story friend or invented child offered
-  beside own life and marked the same; TH:Cn11.1.1a). Respond day 116.
+  day 106 and labeled day 110) and day 115 (talk items TH:Cn10.1.1a, TH:Cn11.1.1a). Respond day 116.
 - Candidate (a third object-theater work by a living maker from Africa or Asia): dropped. Both traditions studied are
   living, and the unit has one making day already; a third work would cut the rehearsal.
-- Once-a-week path, 7 sessions: 1 (105, 106), 2 (107, 108, 109), 3 making (110, with its 6-minute clean-up), 4 (111,
-  112, 113: rehearsal, critique, revision), 5 showing (114), 6 teacher's table (115), 7 respond (116).
+- Once-a-week path, 7 sessions: 1 (105, 106), 2 (107, 108, 109), 3 (110, 111), 4 (112, 113), 5 showing (114), 6
+  teacher's table (115), 7 respond (116).
 
 ### Unit 8. Stories from our community
 
@@ -300,12 +299,11 @@ four rehearsal days.
 - Retrieval: day 164 opener on planning costumes and props and feelings tied to my life (th-g1-design, th-g1-world).
   Baseline look on day 166, the first day cues are run.
 - End-of-unit assessment: day 178 (look-fors TH:Pr5.1.2b, TH:Re9.1.2b; kept set plan TH:Cr1.1.2b drawn day 171, labeled day 172) and day
-  179 (table item TH:Cr3.1.2c; talk items TH:Cn10.1.2a, with a story friend or invented child offered beside own life
-  and marked the same; TH:Cn11.1.2a). Respond day 180.
+  179 (table item TH:Cr3.1.2c; talk items TH:Cn10.1.2a, TH:Cn11.1.2a). Respond day 180.
 - Candidate (a set or light work by a living maker from Africa or Asia): dropped. Karagöz is a living tradition of
   Türkiye; a third work would take a making day.
 - Once-a-week path, 7 sessions: 1 (163, 164, 165), 2 (166 to 170, fluency 166 and 168 in the opener), 3 making (171,
-  172, 173: plan 8, build 12, prop and effect 11, clean-up 6), 4 (174 to 177: cue run, critique, revision), 5 showing (178), 6 teacher's table (179), 7 respond (180).
+  172, 173), 4 (174 to 177: cue run, critique, revision), 5 showing (178), 6 teacher's table (179), 7 respond (180).
 
 ### Unit 12. One story, many tellings
 
@@ -388,8 +386,8 @@ The checks sample 6 of 17 kindergarten ids, 7 of 24 grade 1 ids and 8 of 24 grad
 **The once-a-week path** (32 sessions a year) is written out unit by unit above: each unit keeps its study and
 demonstration, rehearsal with the critique and the revision, the showing check, a separate teacher's-table check and
 a respond session, with Fluency days folded into the openers. Sessions: year K 8, 8, 7, 5; year 1 7, 9, 7, 5; year 2
-8, 8, 7, 5 (the frame's counts, rebalanced in this fix so a making session holds only planning and making days and no session
-carries more than four teaching days); each year's two course-level checks keep 1 check session and 1 respond
+8, 8, 7, 5 (the frame's counts, rebalanced in this fix so a making day keeps a session of its own and no session
+carries more than about three teaching days); each year's two course-level checks keep 1 check session and 1 respond
 session, in weeks 17 and 26 in every year, each respond session a week later. Year K's week 17 session sits inside the
 kindergarten core weeks 14 to 18, which CALENDAR.md rule 1 allows for an arts special. A story unit's study session
 holds only its study and teaching days; its acting, critique and revision come in session 2 with the kept story map. On this path the story units' showing check is
@@ -429,11 +427,12 @@ two-ties teaching, 35); year 1 74 (into 75, the critique rehearsal, 30), 93 (int
 critique rehearsal, 30), 89 (into 90, a 15-minute drama before the choices are remembered, 25), 70 (into 69, a
 15-minute guided Turnip segment that uses the gestures just taught, 25), 87 (into 88, a 15-minute segment, 25); year 2
 138 (into 139, the critique rehearsal, 30), 171 (into 172, its first 15 minutes, where the set plan is drawn, 25), 174
-(into 176, the critique rehearsal, 30), 149 (into 150, a 10-minute segment, 30), 133 (into 134, a 15-minute segment, 25). Day 95 folds into 97 when 96 folds too, and 73 into 75 when 74
+(into 176, the critique rehearsal, 30), 149 (into 150, a 10-minute segment, 30), 155 (into 156, the critique
+rehearsal, 30), 133 (into 134, a 15-minute segment, 25). Day 95 folds into 97 when 96 folds too, and 73 into 75 when 74
 does.
 
 Total: the four named days save 140 minutes in year K, 130 in year 1 and 135 in year 2 (four sessions), leaving 60 of
-the frame's 64 sessions a year; with every spare folded too, 340, 300 and 275 minutes, leaving 54 in years K and 1 and 55 in year 2.
+the frame's 64 sessions a year; with every spare folded too, 340, 300 and 305 minutes, leaving 54.
 
 ## Logic model (one page)
 

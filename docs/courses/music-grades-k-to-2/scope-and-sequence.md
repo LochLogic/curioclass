@@ -66,7 +66,7 @@ Course days 19 to 36, school days 48 to 90, year K weeks 10 to 18. *How do singe
 
 **Arc.** Grieg's growing tune opens the unit (day 19). Voice quality (the whisper, speaking and singing voices) and the small and big voice (day 20) and the tempo in the feet (day 21) are taught and drilled (day 22), then used to decide how the lullaby fits its words (day 23). Taiko (day 24) and a pointing drill (day 25) build the hearing of a performer's change. The interests list and the listening log (day 26), the menu of three (day 27) and the log drill (day 28) teach choosing; the "I chose ___ because ___" sentence, with a reason from what the child likes, knows or can do, and the sleepy bear's option follow (day 29). Grieg and taiko side by side (day 30) close the listening. Groups pick and rehearse (day 31), drill (day 32), practice picking for a character (day 33), critique (day 34), revise (day 35) and make the kept log page (day 36). **Why this order:** both techniques come before the singing that needs them; the choosing ids come after the listening so a child has heard enough music to choose among.
 
-**Assessments.** The end-of-unit assessment is the year K mid-year check (day 37, week 19), as the frame sets: the performance item (MU:Pr4.3.Ka in three prompts: soft then loud, slow then fast, whispered then sung, the fitting way pointed to for each), two talk items (MU:Re8.1.Ka on an unseen original that gets louder at one point and faster at another, each change shown; MU:Pr4.1.Ka), the look-for on the group's way and "because" (MU:Cn10.1.Ka, a reason from tastes, knowledge or skills, or a story character's, marked the same), and the day 36 log page (MU:Re7.1.Ka), scored once from kept work. Respond day 38, with the partner-class showing.
+**Assessments.** The end-of-unit assessment is the year K mid-year check (day 37, week 19), as the frame sets: the performance item (MU:Pr4.3.Ka in three prompts: soft then loud, slow then fast, whispered then sung, the fitting way pointed to for each), two talk items (MU:Re8.1.Ka on an unseen original that gets louder at one point and faster at another, each change shown; MU:Pr4.1.Ka), the look-for on the group's way and "because" (MU:Cn10.1.Ka, a reason from tastes, knowledge or skills), and the day 36 log page (MU:Re7.1.Ka), scored once from kept work. Respond day 38, with the partner-class showing.
 
 **Processes.** Create: days 31, 35. Perform: days 20 to 23, 31, 32, 34 to 36. Respond: days 19, 24 to 28, 30, 33, 34, 36. Connect: days 19, 23, 24, 26, 29, 33.
 
@@ -106,7 +106,7 @@ Course days 65 to 80, school days 163 to 200 (year 1 school days 3 to 40), year 
 
 **Assessments.** End-of-unit assessment day 79: performance items (MU:Pr4.2.1a, beat and melody direction each prompted; MU:Pr4.2.1b), two talk items (MU:Re7.2.1a, MU:Cn11.1.1a) and the day 78 log page (MU:Re9.1.1a). Respond day 80.
 
-**Processes.** Create: days 74, 77. Perform: days 66 to 68, 70, 71, 74 to 80. Respond: days 65, 66, 69, 72, 73, 76, 78, 79. Connect: days 65, 69, 70, 73, 79.
+**Processes.** Create: days 74, 77. Perform: days 66 to 68, 70, 71, 74 to 80. Respond: days 65, 66, 69, 72, 73, 76, 78 to 80. Connect: days 65, 69, 70, 73, 79.
 
 **Candidate settled.** A fourth piece from Africa or South America with a clear beat for a purpose: dropped. Year 1 already reaches Africa (unit 6) and South America (unit 8), the end item uses an unseen recording from a culture not studied, and a fourth work would crowd a 16-day unit that also starts reading.
 
@@ -116,7 +116,7 @@ Course days 81 to 96, school days 203 to 240 (year 1 school days 43 to 80), year
 
 **Arc.** Brahms (day 81), the retrieval and one song sung two ways (days 82 and 83) and the drill (day 84). Ladysmith Black Mambazo (day 85) and a second soft song (day 86) teach naming a performer's choice, drilled on day 87. The menu for a purpose (day 88), interests and experiences (day 89) and the "we chose ___ because ___" sentence (day 90) teach choosing. Groups pick and map (day 91), drill (day 92), practice a log pick (day 93), critique (day 94), revise (day 95) and make the kept log page (day 96). **Why this order:** the purpose that unit 5's beat and pitch served grows into loudness and speed chosen for a purpose, which unit 7's reply phrases use.
 
-**Assessments.** The end-of-unit assessment is the year 1 mid-year check (day 97, week 17): the performance item (MU:Pr4.3.1a), two talk items (MU:Re8.1.1a, with a prompt for the loudness choice and one for the speed choice; MU:Re7.1.1a, with a public or story-character option, marked the same), the look-for (MU:Cn10.1.1a, own reason or a public or story character's, marked the same) and the day 96 log page (MU:Pr4.1.1a). Respond day 98, with the partner-class showing.
+**Assessments.** The end-of-unit assessment is the year 1 mid-year check (day 97, week 17): the performance item (MU:Pr4.3.1a), two talk items (MU:Re8.1.1a, with a prompt for the loudness choice and one for the speed choice; MU:Re7.1.1a), the look-for (MU:Cn10.1.1a) and the day 96 log page (MU:Pr4.1.1a). Respond day 98, with the partner-class showing.
 
 **Processes.** Create: days 91, 95. Perform: days 82 to 84, 91, 92, 94 to 96. Respond: days 81, 82, 85 to 89, 93, 94, 96. Connect: days 81, 85, 86, 89, 90.
 
@@ -156,7 +156,7 @@ Course days 129 to 144, school days 323 to 360 (year 2 school days 3 to 40), yea
 
 **Assessments.** End-of-unit assessment day 143: the table item (MU:Pr4.2.2a, tonality and meter each prompted), the performance item (MU:Pr4.2.2b, rhythm and melody), two talk items (MU:Re7.2.2a, MU:Cn11.1.2a) and the day 142 log page (MU:Re9.1.2a). Respond day 144.
 
-**Processes.** Create: day 139. Perform: days 130 to 137, 139 to 144. Respond: days 129, 131, 137, 138, 140 to 143. Connect: days 129, 136, 137, 143.
+**Processes.** Create: day 139. Perform: days 130 to 137, 139 to 144. Respond: days 129, 131, 137, 138, 140 to 144. Connect: days 129, 136, 137, 143.
 
 **Candidate settled.** A piece in threes or in minor from Africa or the Americas: dropped. Year 2 reaches Africa (unit 11), the Americas (Joplin, Shenandoah) and living makers (units 10 and 11), and unit 9 already carries three works and the new staff reading.
 
@@ -166,7 +166,7 @@ Course days 145 to 160, school days 363 to 400 (year 2 school days 43 to 80), ye
 
 **Arc.** Boléro (day 145), the retrieval and smooth and short sounds (day 146), the expression map with planned parts (day 147) and the drill (day 148). Mozart's variations (day 149), a living maker's several takes (day 150) and Shenandoah (day 151) teach how choices serve intent, drilled on day 152. Explaining a pick (day 153, opened by retrieving unit 9's conducting and major and minor cards), interests and experiences (day 154, practiced again on day 160's log page before day 161 scores it) and the "we planned ___ because ___" line (day 155) come before groups map and rehearse (day 156), drill (day 157), critique (day 158), revise (day 159) and make the kept log page and map card (day 160). **Why this order:** unit 9's named tonality and meter give the words for explaining a pick, and unit 11's patterns for a purpose use the plan made here.
 
-**Assessments.** The end-of-unit assessment is the year 2 mid-year check (day 161, week 17): the look-for (MU:Pr4.3.2a), two talk items (MU:Re8.1.2a, MU:Re7.1.2a, with a public or story-character option, marked the same) and the day 160 log page and map card (MU:Pr4.1.2a, MU:Cn10.1.2a, own reason or a public or story character's, marked the same). Respond day 162, with the partner-class showing.
+**Assessments.** The end-of-unit assessment is the year 2 mid-year check (day 161, week 17): the look-for (MU:Pr4.3.2a), two talk items (MU:Re8.1.2a, MU:Re7.1.2a) and the day 160 log page and map card (MU:Pr4.1.2a, MU:Cn10.1.2a). Respond day 162, with the partner-class showing.
 
 **Processes.** Create: days 147, 156, 159. Perform: days 146 to 148, 156 to 160. Respond: days 145, 149 to 154, 158, 160. Connect: days 145, 149 to 151, 154, 155, 160.
 

@@ -115,7 +115,7 @@ in front of a partner class, whose visitors practice the because sentence.
 
 - End-of-unit assessment, two check days (the unit owns two products of judging and a picture): day 48 (Re8.1.Ka
   talk item; Cr2.3.Ka look-for on the picture, a natural and a built thing on its ground line) and day 49 (Re9.1.Ka talk item; Cn10.1.Ka look-for on the story in
-  the picture, own life, story character or invented child, marked the same), so each child answers one talk item a day. Response time: respond day 50.
+  the picture), so each child answers one talk item a day. Response time: respond day 50.
 - Processes: create 38, 40, 42 to 46, 48, 50; present 47; respond 37, 39, 41, 43, 45, 47 to 50; connect 37, 42, 44,
   49 (a story from the child's life, a story character or an invented child, marked the same).
 - Retrieval: va-k-look (unit 1, same year) on day 39, since judging builds on look and tell.
@@ -187,16 +187,15 @@ pinch pot is shown (104) and drilled (105). Art beyond school (106) and the reas
 sheet (109) and the pot made to use (110, with the critique), revised and displayed on day 111.
 
 - End-of-unit assessment, two check days (two products): day 112 (Re8.1.1a, the child sorts two or three things in
-  an unseen work and then names its lines, shapes and colors; Cn10.1.1a talk item, public, family or invented option, marked the same; Cr2.3.1a
+  an unseen work and then names its lines, shapes and colors; Cn10.1.1a talk item; Cr2.3.1a
   look-for on the sort sheet with the pot) and day 113 (Re9.1.1a kept reasons card). Response time: respond day 114.
 - Processes: create 102, 104, 105, 109 to 111, 114; present 111; respond 101, 103, 107, 108, 110, 112 to 114; connect
   101, 103, 106, 112, 114.
 - Retrieval: va-k-design and va-k-judge on day 102; va-g1-revise (unit 6, same year) on day 103.
 - Candidate settled: **dropped.** A useful object from Africa: year 1 already studies an African work in unit 8 (the
   faience hippopotamus, Egypt), and the unit's three works fill its looking days.
-- Sensitivity: the unit plan picks a Martinez jar (day 103) whose holding museum page shows no water serpent (Avanyu)
-  design and no child copies a Pueblo design; art from the child's family is optional (day 106), with a public or
-  invented option marked the same.
+- Sensitivity: the Martinez jar (day 103) avoids the water serpent design and no child copies a Pueblo design; art
+  from the child's family is optional (day 106).
 - The year-end check follows (days 115 and 116, week 26).
 
 ### Unit 8. At the museum
@@ -278,7 +277,7 @@ action, the place behind) and drilled as a "person doing an action" drill (171) 
 the event picture gets partner feedback on day 174 before its revision and the "new from old" show (175).
 
 - End-of-unit assessment, two check days: day 176 (Re8.1.2a talk item; Cr2.3.2a look-for on the object) and day 177
-  (Re9.1.2a talk item; Cn10.1.2a look-for on the event picture, own, public or invented event, marked the same). Response time: respond day 178.
+  (Re9.1.2a talk item; Cn10.1.2a look-for on the event picture). Response time: respond day 178.
 - Processes: create 164 to 167, 169 to 171, 173 to 176, 178; present 175; respond 163, 168, 170 to 172, 174, 176 to
   178; connect 163, 168, 169, 173, 177, 178.
 - Retrieval: va-g1-design and va-g1-judge on day 164; va-g2-ideas (unit 10) on day 165 and va-g2-look (unit 9) on
@@ -330,10 +329,11 @@ four minutes each; set-up 5 and clean-up 4. No paint or clay on a check day. Eac
   end-of-unit assessment. The mid-year checks sample only the unit before it (unit 1, 5 or 9), whose end was 18 days
   earlier. The year-end checks sample units two back; where year K's year-end samples unit 3's own Cr2.3.Ka, its
   prompt is a place from unit 1's looking walk and its form (a short timed drawing) is not the unit 3 picture.
-- **Collect once.** The judging talk items (Re8.1 and Re9.1) of units 3, 7 and 11 are taken one to three days before
-  the year-end checks (days 48 and 49, 112 and 113, 176 and 177), inside the ten-day window, so sequence-write rule 2
-  ("Collect once") carries them and they are not heard again. In years 1 and 2 the freed talk slot samples Re7.1
-  instead, which no check otherwise reaches.
+- **Collect once, and a change from the frame's table.** The frame's year-end rows also hear the judging talk items
+  (Re8.1 and Re9.1) of units 3, 7 and 11. Those records were taken one to three days before (days 48 and 49, 112 and
+  113, 176 and 177), inside the ten-day window, so sequence-write rule 2 ("Collect once") carries them and they are
+  not heard again. In years 1 and 2 the freed talk slot samples Re7.1 instead, which no check otherwise reaches. The
+  frame's table is corrected under For the lead.
 - **Task forms.** No check repeats an item from the two weeks before: each mid-year check follows an end day of
   sketchbook look-fors and a choices talk, and each year-end check follows judging talks and product look-fors. In
   arts a making task or a showing is the discipline's own evidence and may follow a unit's; what may not repeat inside
@@ -421,6 +421,14 @@ baseline look moves with the drill into the neighbor's opener.
 
 ## For the lead
 
-1. **Frame For the lead items 1 to 6 are unchanged here.** The after-core week sharing (item 1) and the arts
+1. **Frame Course-level checks table, year-end rows (sequence-write rule 2, "Collect once").** The frame's year-end
+   rows for years K, 1 and 2 hear the Re8.1 and Re9.1 talk items again one to three days after units 3, 7 and 11
+   heard them. This scope carries those records instead and samples: year K, VA:Cr2.3.Ka, VA:Cr1.1.Ka, VA:Cr3.1.Ka;
+   year 1, VA:Cr1.2.1a, VA:Cr3.1.1a, VA:Re7.1.1a; year 2, VA:Cr1.1.2a, VA:Cr3.1.2a, VA:Re7.1.2a. Replacement cells for
+   the frame's "What it checks": as the table above. `frame.py calendar` is unaffected (same days and weeks).
+2. **Frame For the lead items 1 to 6 are unchanged here.** The after-core week sharing (item 1) and the arts
    discipline key in the stagger check (item 2) are the calendar pass's; the VA:Re7.1.Ka words line (item 3), the
    stale bar row (item 4), the time figures (item 5) are untouched; the supplies ceiling (item 6) is decided at $75 a class a year (Cory approved 2026-11-26, Desk q-frames-money-1).
+3. **Year 1 mid-year check and paint.** The frame's "fresh print task" sits on a check day, which the frame keeps
+   free of paint; this scope uses crayon rubbing over found objects or dry stamp pads. If the lead prefers wet prints,
+   the frame's check-day rule needs a line.

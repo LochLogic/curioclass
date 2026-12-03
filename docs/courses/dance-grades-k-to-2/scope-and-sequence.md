@@ -35,7 +35,7 @@ Nothing here has been tried with children, and Curio Class makes no claim that d
 - **Assessments.** Baseline look on day 3. Day 18 (end, showing): Pr5.1.Ka, Kb, Kc, one look-for per part (pattern in place then traveling; travel and stop in own space; body part to body part, then a recalled move). Day 19 (end, showing, a partner class invited): Pr4.1.Ka, Kb, Kc (straight and curved, high and low, big and small, the circle grown and shrunk; speed to a slow and a fast drum; quick, floppy, sharp). Response time: respond day 20.
 - **Processes.** Perform: every day. Respond (touched, no claim): days 1 and 13 (the Serpentine film), 9 (Noumenon). Create (touched): days 15 to 17. Connect (touched): days 1 and 9, each work with its maker, place and date.
 - **Candidate.** Criterion 9 on the set-up and room-back minutes in a classroom with tables pushed back: kept, 0 days; day 1 practices the 3-minute set-up and 3-minute room back as a routine, and every day's minutes include them.
-- **Once a week (10 sessions).** 1 to 3; 4 to 6; 7 and 8; 9 to 11; 12 to 14; 15; 16 and 17; 18; 19; 20.
+- **Once a week (9 sessions).** 1 to 3; 4 to 8; 9 to 11; 12 to 14; 15; 16 and 17; 18; 19; 20.
 
 ### Unit 2. Dances from ideas
 
@@ -74,7 +74,7 @@ See "Course-level checks".
 - **Assessments.** Baseline look on day 58. Day 62 (end, at the teacher's spot): Cn10.1.Ka (one talk item; the invented child's line marked the same), Cn10.1.Kb (a show item and one talk item), Cn11.1.Ka (a show item). Day 63 (end, the family showing): Pr6.1.Ka, Pr6.1.Kb (look-fors). Response time: respond day 64.
 - **Processes.** Perform: 54, 56, 58 to 61, 63. Connect: 53, 55, 57, 62. Respond (review): 53, 55. Create: 58.
 - **Candidate.** The doubled solo-with-parent version of the family dance for the home room: kept, 0 days, named on days 58 and 63.
-- **Once a week (5 sessions, as the frame sets).** 53 to 57 (the works studied, the technique shown and the dance begun); 58 to 61 (making, the critique and the change rehearsed in the same session); 62; 63; 64.
+- **Once a week (6 sessions, as the frame now sets).** 53 to 55 (the umbrella dance, the marked area, the painting); 56 to 58 (the prop, recalled moves, the dance begun); 59 to 61 (making, critique and the change rehearsed in the same session); 62; 63; 64.
 
 ## Year 1 (grade 1 ids, course days 65 to 128, school days 161 to 320)
 
@@ -124,7 +124,7 @@ See "Course-level checks".
 - **Calendar.** Course days 115 to 128, weeks 26 to 32.
 - **Arc.** The ribbon dance's movement types (115), the Peter Rabbit pictures and big ideas, danced (116, 117), a familiar experience (118), a seated audience (119), props tried and judged (120), then the story dance built from units 6 and 7, run, critiqued, changed and dress-run (121 to 125).
 - **Why this order.** A second culture's dance comes first because the dance-two-ties model starts here; the story's big ideas come before staging them; props are judged only once the dance exists.
-- **Assessments.** Baseline look on day 122. Day 126 (end, at the teacher's spot): Cn10.1.1a (child's own life or invented child's option, marked the same), Cn11.1.1a (talk items, one move shown). Day 127 (end, the family showing): Pr6.1.1a, Pr6.1.1b (a look-for and one spoken line), Cn10.1.1b. Response time: respond day 128.
+- **Assessments.** Baseline look on day 122. Day 126 (end, at the teacher's spot): Cn10.1.1a, Cn11.1.1a (talk items, one move shown). Day 127 (end, the family showing): Pr6.1.1a, Pr6.1.1b (a look-for and one spoken line), Cn10.1.1b. Response time: respond day 128.
 - **Processes.** Connect: 115 to 118, 125, 126. Perform: 119 to 127. Respond: 115. Create: 121.
 - **Candidate.** The ribbon dance's source confirmed as a Chinese cultural body's own teaching: kept, 0 days, done in the unit plan before day 115.
 - **Once a week (6 sessions).** 115 to 117; 118 to 121; 122 to 125 (the critique and the rehearsed change together); 126; 127; 128.
@@ -177,7 +177,7 @@ See "Course-level checks".
 - **Calendar.** Course days 179 to 192, weeks 26 to 32.
 - **Arc.** The hoop dance watched with its people and place (179), Kpanlogo revisited (180), set questions on a Kpanlogo excerpt with an original move (181), a personal dance (182), separate zones (183), staging extras (184), then the staged dance built from units 10 and 11, the extra readied, critiqued, changed and dress-run (185 to 189).
 - **Why this order.** Origins first, since the unit's question is where dances come from; the personal dance before staging so it can be staged; the year-end check (week 25) sits before this unit and the family showing is its own assessment.
-- **Assessments.** Baseline look on day 185, the first build in the zones (not day 183, where the zones are first taught). Day 190 (end, at the teacher's spot): Cn10.1.2b (a show item and one talk item), Cn11.1.2a (one talk item). Day 191 (end, the family showing): Pr6.1.2a, Pr6.1.2b, Cn10.1.2a (a look-for and one spoken line; personal, invented child's or public subject, marked the same). Response time: respond day 192.
+- **Assessments.** Baseline look on day 185, the first build in the zones (not day 183, where the zones are first taught). Day 190 (end, at the teacher's spot): Cn10.1.2b (a show item and one talk item), Cn11.1.2a (one talk item). Day 191 (end, the family showing): Pr6.1.2a, Pr6.1.2b, Cn10.1.2a (a look-for and one spoken line). Response time: respond day 192.
 - **Processes.** Connect: 179 to 182, 189, 190. Perform: 183 to 191. Respond: 179, 181. Create: 182, 185.
 - **Candidate.** The hoop dance's teaching confirmed from a Native-run source beside the museum's pages, and the Kpanlogo excerpt confirmed suitable for children: both kept, 0 days, done in the unit plan before days 179 and 181.
 - **Once a week (6 sessions).** 179 to 181; 182 to 185; 186 to 189 (the critique and the rehearsed change together); 190; 191; 192.
@@ -226,7 +226,7 @@ Same-year rows a unit builds on are retrieved where first needed, in the `retrie
 
 ## Shorter path
 
-- **The once-a-week path** (32 sessions a year, the frame's). Each unit's merges are in its "Once a week" line: year K units of 10, 7, 6 and 5 sessions, years 1 and 2 of 9, 7, 6 and 6, and each check keeps 1 check session and 1 respond session. Check sessions fall in the same weeks as the full path (K weeks 18 and 26; years 1 and 2 weeks 17 and 25), respond sessions one week later. Every merged session keeps the watch of a work, the step-card demonstration, a rehearsal with the critique, the showing and the respond day; fluency days fold into the warm-ups. No session holds more than four teaching days (unit 4's first merged session holds five) or two works. On the once-a-week path the retrieval task runs in the unit's first session, after the hook and the question.
+- **The once-a-week path** (32 sessions a year, the frame's). Each unit's merges are in its "Once a week" line: year K units of 9, 7, 6 and 6 sessions, years 1 and 2 of 9, 7, 6 and 6, and each check keeps 1 check session and 1 respond session. Check sessions fall in the same weeks as the full path (K weeks 18 and 26; years 1 and 2 weeks 17 and 25), respond sessions one week later. Every merged session keeps the watch of a work, the step-card demonstration, a rehearsal with the critique, the showing and the respond day; fluency days fold into the warm-ups. No session holds more than four teaching days or two works. On the once-a-week path the retrieval task runs in the unit's first session, after the hook and the question.
 - **A year about 10 school days short** loses about 4 sessions at two a week. Four fold-in days a year (lead call 1: 10 school days is about 4 sessions at two a week), each a fluency day with no baseline look, no candidate work, nothing assessed and no owned part cut, whose practice folds into the next day's warm-up: year K days 6, 11, 14, 27; year 1 days 73, 89, 103, 106; year 2 days 138, 153, 167, 170. Day 41 is not one, since it carries year K's only African work. Each saves 40 minutes: 160 minutes a year, 480 over the band, leaving 180 of the frame's 192 days.
 
 ## For the lead
