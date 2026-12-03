@@ -44,7 +44,7 @@ owned rows and day counts are unchanged.
 - **Sources.** No base text, so no source map. Every data sheet, job card, field task sheet, case and invented data set
   is Curio Class's to write; none is written yet, so every explore and field task day leans on a sheet not yet made
   (built with the unit plans). Public sources the days name: the federal outlook handbook and wage tables, the federal
-  occupational database (credit line only), the federal employment-by-demographic table (day 75), a state extension
+  occupational database (credit line only), the federal employment-by-demographic and median usual weekly earnings tables (day 75), a state extension
   service's planting calendar (day 50), a town's adopted budget (day 81), the young worker safety curriculum (day 33)
   and, for day 90, the federal young workers page (a safe workplace and who to ask, https://www.osha.gov/young-workers)
 with the federal Wage and Hour Division's Fact Sheet #43 (the hours and task limits under 16 and under 18,
@@ -147,7 +147,7 @@ across fields the class has studied, and the plan change (CD1.K5, CD1.A5) comes 
 attachment, short prompts for CD5.K1, CD5.K2, CD4.K5, ALL2.K1 and CD1.K5 (an invented worker's new interest and a
 dated outlook figure: how each could change the plan), and the data items. Respond: day 58.
 **Candidates.** Kept, no day added: the unseen outlook item (projection, not promise; national, not local) and the
-usage-table item (day 57). Check 2 also has an outlook item, 64 school days later, so no task form repeats within two
+usage-and-unit-price item with no fixed fees (day 57). Check 2 also has an outlook item, 64 school days later, so no task form repeats within two
 weeks.
 
 ## Unit 5. Money and creative work (days 59 to 68, weeks 20 to 23)
@@ -169,7 +169,7 @@ data items. Respond: day 68.
 ## Unit 6. Serving people, the pay-gap unit (days 69 to 84, weeks 23 to 28)
 
 **Arc.** Education (explore 69 and 70, the five-minute lesson 71), Healthcare and Human Services (explore 72 and 73,
-patient routing 74), the who-holds-which-jobs day (75), Hospitality, Events and Tourism (explore 76 and 77, the menu
+patient routing 74), employment and earnings comparisons with one supported claim and one limit (75), Hospitality, Events and Tourism (explore 76 and 77, the menu
 78), Public Service and Safety (explore 79 and 80, the budget line 81), then closing 82 to 84.
 **Why this order.** The frame's. The open-jobs work (73) comes before the who-holds day (75), so the student has
 studied one uncommon job through a real account before reading the gap figures; Public Service comes last so its
