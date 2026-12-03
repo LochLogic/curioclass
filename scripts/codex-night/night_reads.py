@@ -305,6 +305,32 @@ Write the report to {report}, in this shape:
 No em dashes. Write "Curio Class" in full. Edit no file but the report. When the report is written, stop.
 """
 
+DELTA = r"""This is a re-read after fixes of the {subject} progression, grade {grades} rows. An earlier read failed this
+slice; fixes have merged since. You read what changed and where its effects land, not the whole slice again.
+
+""" + PROG_CONTEXT + r"""
+
+The rows of this slice that changed since the earlier read (before and now; CSV columns as in the file):
+{changed}
+One hop: the rows, in any grade, that a changed row assumes or hands on to, and the rows that assume or hand on to a
+changed row (read these as they stand now):
+{hop}
+The earlier report, for its findings (it was written under an older rubric: judge each of its FIRM findings again under
+the severity rules below; a finding that only asks a row to match a course page is not a fault in the row):
+----
+{findings}
+----
+Then check:
+1. Each changed row in full, against checks 1 to 6 and 8 of a full read: standards, prerequisites, ladder, content,
+   age fit, safety and stance, models, words and leans.
+2. Each earlier FIRM finding: fixed, still open (FIRM under the rules below), or not a fault under them (say why).
+3. The ripple: does any one-hop row, or any course frame or scope built on a changed row, now disagree with it? A row
+   that no longer fits is a finding on that row only if it is a hard fault under the rules below; a course page that no
+   longer fits goes under "For the lower layers".
+4. Anything else in the slice you notice while reading: note it, but you are not asked to re-read every row.
+End the report with one line: RIPPLE: none (nothing outside the changed rows is affected) or RIPPLE: yes, naming the
+rows or course pages the change moves."""
+
 PROG_LENS = {'english-language-arts': 'ela', 'health-and-pe': 'health.md and docs/agents/lenses/physical-education',
              'social-and-emotional-learning': 'sel', 'english-language-development': 'eld',
              'library-and-research-skills': 'library', 'career-and-technical-education': 'career-education',
@@ -355,6 +381,14 @@ def prog_prompt(row, line, report, before, files):
                               files=', '.join(files), checks=checks, severity=PROG_SEVERITY, tail=tail)
 
 
+def delta_mod():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('delta', HERE / 'delta.py')
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def run_plan(n, row):
     line = ' '.join(row)
     report = REPORTS / ('%s-%s.md' % (tag(n), '-'.join(row).replace('/', '-').replace(',', '')))
@@ -370,6 +404,29 @@ def run_plan(n, row):
     files = sorted({f.split('#')[0] for v in before['nodes'].values() for f in v})
     if row[0] in ('prog', 'progx'):
         prompt = prog_prompt(row, line, report, before, files)
+        if row[0] == 'prog':
+            try:
+                d, why = delta_mod().plan(line, sorted({f for v in before['nodes'].values() for f in v}), REPORTS, tag(n))
+            except Exception as e:
+                d, why = None, 'delta failed: %r' % (e,)
+            if d:
+                subj = row[1]
+                stems = [Path(f).stem for f in files]
+                notes = ', '.join('data/progressions/%s%s' % (st, x) for st in stems for x in ('-edges.md', '-excluded.csv')
+                                  if (ROOT / 'data' / 'progressions' / (st + x)).exists()) or 'none beside it'
+                checks = DELTA.format(lens=PROG_LENS.get(subj, subj), notes=notes, files_arg=' '.join(stems), subject=subj,
+                                      grades=row[2].replace(',', ', '), changed=d['changed'], hop=d['hop'],
+                                      findings=d['findings'].replace('{', '{{').replace('}', '}}'))
+                checks = checks.replace('{{', '{').replace('}}', '}')
+                prompt = PLAN_PROMPT.format(root=ROOT, report=report.relative_to(ROOT), line=line,
+                                            what='what changed in ' + before['what'], files=', '.join(files),
+                                            checks='{checks}', severity=PROG_SEVERITY,
+                                            tail=PROG_TAIL.format(report=report.relative_to(ROOT), line=line)
+                                            ).replace('{checks}', checks, 1)
+                log('line %s: delta read (%d changed rows, %d one-hop rows, %.0f%% of words; earlier %s)'
+                    % (n, d['n_changed'], d['n_hop'], 100 * d['share'], d['prev']))
+            else:
+                log('line %s: full read (%s)' % (n, why))
     else:
         prompt = PLAN_PROMPT.format(root=ROOT, report=report.relative_to(ROOT), line=line, what=before['what'],
                                     files=', '.join(files), checks=PLAN_CHECKS[row[0]], severity=GEN_SEVERITY,
@@ -403,6 +460,11 @@ def run_plan(n, row):
     head = report.read_text(encoding='utf-8-sig', errors='replace').lstrip('\ufeff \t\r\n')[:200].upper().replace('*', '')
     for s_ in ('PASS', 'FAIL', 'BLOCKED', 'DENIED'):
         if head.startswith('STATUS: ' + s_):
+            if s_ in ('PASS', 'FAIL') and row[0] == 'prog':  # the next re-read diffs from this read's text
+                try:
+                    delta_mod().clear_base(line)
+                except Exception as e:
+                    log('line %s: could not clear the delta base: %r' % (n, e))
             if s_ == 'PASS' and not cross:              # auto re-read: never queue this line again on the same text
                 try:
                     rereads().record_pass(line, before['nodes'])

@@ -82,6 +82,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   Cross-grade `progx` reads are advisory and are never stamped. When a fix PR merges, the progression pool queues
   that slice's re-read itself once its sync holds the merge (scripts/codex-night/rereads.py), never for a slice that
   passed on the same text, and flags a slice that has failed three reads instead of reading it again.
+  That re-read is a delta read (scripts/codex-night/delta.py) when the fixes changed at most 15% of the slice's
+  words: the changed rows, the earlier findings, and one hop along `assumes` and `hands_on` both ways, ending
+  RIPPLE: none or yes; otherwise it is a full read. Claude's final read is always full.
 - **Only Claude turns a layer green, in every subject** (Lemay, 2026-12-03). Codex, Gemini and any other model read
   as contributors. In Arts and Music the gate enforces it ("Trusted final reads", below). Elsewhere, until the
   rollout after the next Codex week, Claude files the final read with `stamp.py accept` and the gate does not check
