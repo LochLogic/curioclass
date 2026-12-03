@@ -2938,7 +2938,7 @@ def print_sides(src):
     pdf = src.with_name(src.stem + '.printing.pdf')
     if pdf.exists():
         pdf.unlink()
-    args = ['--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--print-to-pdf=%s' % pdf, src.as_uri()]
+    args = ['--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--no-pdf-header-footer', '--print-to-pdf=%s' % pdf, src.as_uri()]
     if os.name == 'nt':  # a bare call can return with nothing written under the sandbox; Start-Process -Wait works
         ps = "Start-Process -FilePath '%s' -ArgumentList %s -Wait -PassThru | Out-Null" % (
             CHROME, ','.join("'%s'" % a for a in args))

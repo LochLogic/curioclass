@@ -395,7 +395,7 @@ def png_bytes(path):
 def screenshot(page, png):
     if os.path.exists(CHROME):
         try:
-            subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
+            subprocess.run([CHROME, '--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
                             '--user-data-dir=' + str(png.parent / 'profile'), '--window-size=1000,1000',
                             '--screenshot=' + str(png), page.as_uri()], timeout=60,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
