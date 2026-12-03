@@ -37,12 +37,12 @@ page holds the judgment. Provisional while its partial base is not loaded (later
   worked step by step: predict, run, compare, find the first place it goes wrong, change one thing, test again (CT9);
   for a student new to the elective it is first teaching. Days 17, 23 and 49
   use it by name; grade 9 retrieves it.
-- **Days outside the standards (bar C1).** One day: day 61, the year look-back, which has no progression row or
-  code. That is 1 of the 52 teaching days, about 2 percent, under the 10 percent limit. On the shorter path day 61
-  folds into respond day 64, so none of the 48 teaching days (42 with the spare list) falls outside the standards.
-  The list work past the middle school boundary (days 13, 14 and the list parts of days 16, 17 and 20) is not counted
-  here: its row uses ~MS-ALG-PS-01 and ~MS-PRO-RD-17 again, written in `codes`, so those days are standard content
-  (begun and used-again ids are standard content).
+- **Days outside the standards (bar C1).** About 4 list-day equivalents plus day 61, about 5 of 52 (9.6%) on the full path.
+  Count days 13 and 14 and the list portions of days 16, 17 and 20. Day 61 is the year look-back and has no progression code.
+  With four folds, the look-back moves to respond day 64 and the list days remain, about 4 of 48 teaching days (8.3%).
+  With all six spare folds as well, day 17 folds into days 16 and 20. Count the list minutes actually retained on each host day once.
+  Divide retained list minutes by 45 for day-equivalents and use the 42 remaining teaching days as the denominator.
+  The project also revisits ~MS-ALG-PS-01 and ~MS-PRO-RD-17. Keep both codes on the scheduled days.
 - **Base text.** Partial: the archived Teach Computing Curriculum (England, key stage 3, 2023), not yet loaded
   (L149). The days that lean on it carry its credit in the note: 3, 4 and 5 (Year 9 cybersecurity lessons 2, 4 and
   5), 13, 16, 17 and 20 (Year 9 Python sequences lessons 1 and 5), 18 (Year 8 layers lesson 6), 29 to 33 (Year 9 data

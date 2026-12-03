@@ -256,7 +256,7 @@ and cia-triangle again only where its own rows say.
 | data-table | Grade 9 (g9-simulate-data, g9-data-dictionary) | Unit 3, session 1: the weather station extract | Unit 4 (the training set's columns), unit 5 (session 4, case data) |
 | data-visualization | Grade 9 (g9-simulate-data), grade 10 (g10-visual-data) | Unit 3, session 1 | Unit 3 (sessions 2 to 9), the mid-year check |
 | training-set | Grade 9 (g9-ai-tour), grade 10 (g10-choose-ai-type) | Unit 4, session 1: the digit reader's training examples | Unit 4 (sessions 2 to 9), the year-end check (a new training-set summary) |
-| pseudocode | Grade 9 (g9-design-with-structures), grade 10 | Unit 4, session 4: the build steps (choose data, split, train, test, report) | Unit 4 (sessions 5 to 8 follow the lines) |
+| pseudocode | Grade 9 (g9-design-with-structures), grade 10 | Unit 4, session 4: the build steps (choose data, split, train, compare, freeze, final test, report) | Unit 4 (sessions 5 to 9 follow the lines) |
 | benefit-risk-chart | Grade 8 (g8-design-for-all and earlier), grades 9 and 10 | Unit 5, session 1 | Unit 5 (sessions 2 to 5), unit 6 (sessions 2, 4 and 6) |
 | system-diagram | Grade 8 (g8-design-for-all), grade 9 (g9-operating-systems) | Unit 6, session 1: the infrastructure behind one upload, drawn on a printed map | Unit 6 (session 2), the year-end check |
 | timeline | Kindergarten on; grade 10 (g10-history-policy) | Unit 6, session 3: the existing policy and the changes before it | Unit 6 (session 4, the proposal) |
@@ -314,11 +314,11 @@ Grade 12's own computer science rows lean on grade 12 English language arts (e12
    frame's "Picked up" table name the same rows, with grade 10's unit days as that frame now places them. Grade 12's
    "Picked up from Grade 11" table now cites this frame's unit numbers.
 3. **Row changes.** The four owner-row notes this frame asked for (g11-fix-security-flaw, g11-algorithm-ethics,
-   g11-multivariate-viz, g11-evaluate-generated-code) and g11-emerging-solution's "analyze" have landed. One optional
-   wording for the lead: g11-build-ml-model's notes say "split the data into training and test"; unit 4 now splits
-   into three piles (training, comparison, final test) so the final claim rests on unseen examples. Replacement
-   text if wanted: "split the data into a training set, a comparison set for judging changes and a final test set
-   kept unseen until the model is frozen".
+   g11-multivariate-viz, g11-evaluate-generated-code) and g11-emerging-solution's "analyze" have landed. The
+   g11-build-ml-model notes now match unit 4. Students split the cases
+   into training, comparison and sealed final test piles. They choose changes on the comparison cases,
+   freeze the model, then use the final cases once to test the claim
+   against previously unseen examples.
 4. **Tool asks for TOOL-ASKS.md** (the scope writer's step): a toy-system security page (settings panel and log), a
    test runner inside our own Python editor (planned cases with "yes" or "not yet"), a no-code chart tool (scatter,
    line, stacked bar, heat map), a crosswalk simulation page, and a small model-training page (three piles with the
