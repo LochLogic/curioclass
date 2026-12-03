@@ -91,7 +91,7 @@ write: Why is it better to follow the five steps than to change lines until the 
 minutes: 30
 materials: pencil, scissors, glue
 ican: I can tell whether confidentiality, integrity or availability failed in a security problem.
-directions: Every system has three locks. Confidentiality: only the right people can see the information. Integrity: the information stays correct and is not changed by the wrong people. Availability: people can use the system when they need it. Cut out the 9 cards. Glue each under the lock that broke.
+directions: Every system has three locks. Confidentiality: only the right people can see the information. Integrity: the information is protected against improper changes or deletion. Availability: people can use the system when they need it. Cut out the 9 cards. Glue each under the lock that broke.
 mistakes: Students often put every attack under confidentiality because an attacker was involved. Ask the question: did the wrong person SEE it (confidentiality), was it CHANGED (integrity), or could people not USE it (availability)? A power outage has no attacker, but availability still broke.
 notes: Three cards go under each lock. Some real events break more than one lock; on this sheet each card has one clear main failure. Protections in the stretch: confidentiality, strong passwords, locking screens and sharing settings; integrity, edit permissions, backups and checking changes; availability, backup power, extra servers and blocking floods of fake traffic.
 
