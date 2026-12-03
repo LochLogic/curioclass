@@ -129,14 +129,14 @@ without breaking the course. The rule:
 4. **No later unit assumes a sensitive unit,** except a later sensitive unit on the same topic.
 5. **Each sensitive unit has a leave-out note** on its first page: what it covers, the outcomes and indicators
    that go with it, what the course still meets without it, who is affected by leaving it out (for growing-up
-   content, children whose bodies change early), and that the school or family decides. Correct body part names
+   content, children whose bodies change early), and who receives the note and decides. Send the note directly to a student who is 18 or older. The student makes their own leave-out or consent choice, including at home, under the school's applicable rules. For a younger student, follow the school or family leave-out process. Correct body part names
    are first taught in non-sensitive terms in Personal health and wellness, K to 2, so leaving out a sexual health
    unit never removes them; this is the one place the sensitive-unit rule is eased, and the easing covers one plain
    sentence of names and the idea of private, nothing more. The row names penis, vulva, breasts and bottom (Cory,
    2026-11-21). The family note for that row lists the words first, says there are no pictures, offers preview, and
    lets a family quietly keep a child out of that one part of the day. A person reads the row and its family note
    before either is published. For a sensitive unit, a family note
-   (English and Spanish) goes home before it, with the outline and how to opt out, in the school's own process.
+   (English and Spanish) goes to the decision-maker identified above before the unit, with the outline and the applicable leave-out process.
 6. **Day counts.** A sensitive unit's days are counted as optional. A school that leaves it out has those days free;
    the scope and sequence names a non-sensitive unit to extend.
 7. **Content.** Sensitive units are medically accurate, age-matched to the tool's span expectations, inclusive,
