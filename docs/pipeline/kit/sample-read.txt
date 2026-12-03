@@ -2,6 +2,8 @@ You work in S:\CurioClass (a free K-12 lessons site). This is the READ-ONLY grad
 
 Your days ({COURSE}, set {PART}): {DAYS}
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, the frame, the scope and sequence, the unit plan and the section plan) are the reference: where this day disagrees with them, that is a finding on this day, and its fix changes this day. Where this day cannot honestly fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer above" with the evidence: it is decided on that higher layer, never fixed from here.
+
 For each day, cold, one at a time:
 1. Read the day file in full, the day before it in full (the hand-off), its section plan's `## Day N` block (docs/courses/{COURSE}/u<uu>-<n>.md; for a course-level day with no section, the unit plan docs/courses/{COURSE}/s<uu>.md lines that name the day), docs/courses/{COURSE}/DEFAULTS.md once, the day's rows of data/plans/{COURSE}/days.csv, items.csv and wrongs.csv, the unit's errors.csv rows, and every shared piece the day's `leans_on` names.
 2. Rework every exit and end item key by hand. Check every number, fact and safety claim; say which you checked against a source and which you could only judge.

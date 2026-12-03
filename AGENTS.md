@@ -90,8 +90,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   rollout after the next Codex week, Claude files the final read with `stamp.py accept` and the gate does not check
   who signed it.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
-  minutes, a claim the ledger or source does not support, files that contradict each other, or a ladder gap. A
-  weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
+  minutes, a claim the ledger or source does not support, files of the layer read that contradict each other or
+  the layer above, or a ladder gap. A weaker exit, an exit passable by pointing, or taste is SOFT and never fails a
+  read (Cory, 2026-12-01).
 - **Layers align up** (Lemay, 2026-12-03). The progression is the top; frame, scope and sequence, unit plans and days
   align up to it in that order. A read of a layer may consider the layers below but never fails it for disagreeing
   with them: that disagreement is the lower page's fault, listed for its own read, and a fix changes the lower page,

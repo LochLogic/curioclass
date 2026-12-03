@@ -11,6 +11,11 @@ plan docs/courses/{course}/s{uu}.md; the frame's row and Sensitive topics lines 
 (docs/courses/{course}/frame.md); the unit's days.csv rows (data/plans/{course}/days.csv); then every section plan
 docs/courses/{course}/u{uu}-*.md and its skeleton in section-skeletons/.
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, the frame, the scope and sequence and the unit plan) are the reference: where this section plan disagrees
+with them, that is a finding on this section plan, and its fix changes this section plan. A day that disagrees with this section plan is never a reason to fail it: list it under "For the lower layers". Where this section plan cannot honestly
+fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer
+above" with the evidence: it is decided on that higher layer, never fixed from here.
+
 Read four times, one lens at a time, finishing each before the next:
 
 1. **assessment**: checks written first; each teaching day has evidence a kindergarten teacher can see or hear; exit

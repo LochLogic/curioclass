@@ -9,6 +9,11 @@ Read first: AGENTS.md, docs/courses/UNIT-PLAN.md (the fields and their rules), t
 source-map.csv, and docs/courses/{course}/scope-and-sequence.md for this unit. Run
 `python -X utf8 scripts/unitplan.py check {course}` and include any failure or note for s{uu}.md.
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, the frame, the scope and sequence and its days.csv rows) are the reference: where this unit plan disagrees
+with them, that is a finding on this unit plan, and its fix changes this unit plan. A section plan or day that disagrees with this unit plan is never a reason to fail it: list it under "For the lower layers". Where this unit plan cannot honestly
+fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer
+above" with the evidence: it is decided on that higher layer, never fixed from here.
+
 ## The lenses
 
 **assessment** (yours if {lens} = assessment): field 5 items, field 6 error register, field 7 groups and the daily
