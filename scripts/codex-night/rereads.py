@@ -147,6 +147,14 @@ def in_checkout(sha):
                           capture_output=True).returncode == 0
 
 
+def _delta():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('delta', Path(__file__).with_name('delta.py'))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def queue_ready(dry=False, log=print):
     """Queue the re-reads that are ready. Returns {'queued', 'skipped', 'flagged', 'unsynced'} (lists)."""
     done = set(_read('rereads-queued.txt'))
@@ -166,6 +174,8 @@ def queue_ready(dry=False, log=print):
                 res['skipped'].append('%s (Arts and Music)' % line)
             elif line in waiting:
                 res['skipped'].append('%s (already waiting)' % line)
+                if not dry:
+                    _delta().set_base(line, sha)
             elif passed_on_current(line, have):
                 res['skipped'].append('%s (passed on this text)' % line)
             elif fail_count(line) >= MAX_FAILS:
@@ -176,6 +186,7 @@ def queue_ready(dry=False, log=print):
                 res['queued'].append(line)
                 waiting.add(line)
                 if not dry:
+                    _delta().set_base(line, sha)
                     _append('progression-reads.txt', line)
         if not dry:
             _append('rereads-queued.txt', url)
