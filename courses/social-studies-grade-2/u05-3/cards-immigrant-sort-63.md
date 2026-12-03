@@ -14,7 +14,7 @@ Every invented card prints "invented for practice". The teacher says aloud that 
 - **Anna** (the Anna Arrival card from day 58, with its credit line): she came from Europe to North America in 1920.
 - **Catherine** (credit line: "Catherine Hannon English, interview EI-116a, 17 November 1991, Ellis Island Oral History Collection, National Park Service. Summary by Curio Class."): "Catherine came from Poland to New York in 1920 when she was ten." Poland is in Europe, so the arrow runs Europe to North America like Anna's.
 
-Each gets the three questions and an arrow on the continent map. The teacher says: "Both cards are from Europe. Families came from every continent. Our invented cards show other continents."
+Each gets the three questions and an arrow on the continent map. The teacher says: "Both cards are from Europe. Families have come to the United States from many places. Our invented cards show other continents."
 
 ## The words (6 minutes)
 
