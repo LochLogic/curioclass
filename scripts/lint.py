@@ -80,6 +80,12 @@ QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”')
 
 
 def changed():
+    """The changed files: uncommitted and untracked, or the list in the file CURIO_CHANGED_FILES names (the gate job of
+    a pull request sets it to the pull request's files, so --changed works on committed changes too)."""
+    import os
+    if os.environ.get('CURIO_CHANGED_FILES'):
+        t = Path(os.environ['CURIO_CHANGED_FILES']).read_text(encoding='utf-8')
+        return sorted({x.strip() for x in t.splitlines() if x.strip()})
     out = subprocess.run(['git', 'diff', '--name-only', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout
     out += subprocess.run(['git', 'ls-files', '-o', '--exclude-standard'], cwd=ROOT, capture_output=True,
                           text=True).stdout

@@ -16,6 +16,15 @@
     add --save <name> to keep the run as build/gates/<name>/ with docs/reviews/consolidation/<name>/summary.csv
     python -X utf8 scripts/gate.py compare <a> <b>   new lines in run b against run a (folder names under build/gates)
     python -X utf8 scripts/gate.py list [--course <id> | --changed | --all]
+    python -X utf8 scripts/gate.py plan --base <sha>  the gates a pull request needs: "all", or one gate name per line
+    python -X utf8 scripts/gate.py --gates <file>    run the gates the file names (one per line, as `plan` prints them)
+
+Pull requests (Lemay, 2026-12-03): a change that touches only course homes (courses/<c>/, docs/courses/<c>/,
+data/plans/<c>/) and read records (docs/reviews/, data/plans/stamps.csv) runs only the gates that can see it: the
+touched courses' own gates, the shared gates, lint over the changed files, the sequence, ledger-files and course
+status gates, and the Front Office check unless the change is only day pages and read records. Anything else
+(scripts, workflows, progressions, shared data) runs every gate, and a push to main always runs every gate. The chain
+lock and the trusted final reads are separate steps of the gate job and always run in full.
 
 Per course: plan.py check, lesson_course.py, unitplan.py check, ledger.py check for its subject, frame.py check, the
 index reports (scripts/index.py) and lint (scripts/lint.py) for the course. --all adds ledger.py files, rows.py
@@ -100,9 +109,73 @@ def changed():
     return lint.changed()
 
 
+# A pull request whose every file matches SCOPED runs the scoped gates (pr_plan); RECORDS never reach the Front Office.
+SCOPED = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/courses/[a-z0-9-]+/|data/plans/[a-z0-9-]+/|docs/reviews/|'
+                    r'data/plans/stamps\.csv$|data/progressions/)')
+PROG_SUBJECT = {'health': 'health-pe', 'physical-education': 'health-pe', 'spanish': 'world-languages'}
+RECORDS = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/reviews/|data/plans/stamps\.csv$)')
+SCOPED_GLOBAL = ('lint-changed', 'sequence', 'ledger-files', 'course_status')
+
+
+def diff_files(base, head='HEAD'):
+    out = subprocess.run(['git', 'diff', '--name-only', base, head], cwd=ROOT, capture_output=True, text=True)
+    if out.returncode:
+        raise SystemExit('gate plan: git diff %s %s failed: %s' % (base, head, out.stderr.strip()))
+    return sorted({x.strip() for x in out.stdout.splitlines() if x.strip()})
+
+
+def course_subject(course):
+    with open(ROOT / 'data' / 'plans' / 'course-list.csv', encoding='utf-8', newline='') as f:
+        subj = {r['id']: r['subject'] for r in csv.DictReader(f)}
+    return subj.get(course)
+
+
+def prog_subject(path):
+    """The course-list subject of a progression file (data/progressions/[parts/]<stem>[-part].csv or .md), or None."""
+    name = path.rsplit('/', 1)[-1]
+    stems = sorted({p.stem for p in (ROOT / 'data' / 'progressions').glob('*.csv') if not p.stem.endswith('-excluded')},
+                   key=len, reverse=True)
+    for st in stems:
+        if name == st + '.csv' or name.startswith(st + '-') or name.startswith(st + '.'):
+            return PROG_SUBJECT.get(st, st)
+    return None
+
+
+def pr_plan(files):
+    """None (run every gate) or the gate names a change to these files needs (module docstring, "Pull requests")."""
+    import lint
+    if not files or any(not SCOPED.match(f) for f in files):
+        return None
+    touched = lint.courses_of(files)
+    if touched - set(courses()):
+        return None                      # a course the gate does not know yet (new, renamed): check everything
+    for f in files:                      # a progression file: every course of its subject (plan.py reads the rows)
+        if f.startswith('data/progressions/'):
+            subj = prog_subject(f)
+            if not subj:
+                return None
+            touched |= {c for c in courses() if course_subject(c) == subj}
+    names = []
+    for c in sorted(touched):
+        names += [n for n, _ in course_gates(c)]
+    names += [n for n, _ in shared()] + list(SCOPED_GLOBAL)
+    if any(not RECORDS.match(f) for f in files):
+        names.append('front-office')
+    return list(dict.fromkeys(names))
+
+
 def gates(scope, raw):
-    """[(name, args)] for a scope: ('course', id), ('changed', None) or ('all', None)."""
+    """[(name, args)] for a scope: ('course', id), ('changed', None), ('all', None) or ('names', [gate names])."""
     kind, arg = scope
+    if kind == 'names':
+        known = dict(gates(('all', None), raw))
+        for c in courses():
+            known.update(course_gates(c))
+        known['lint-changed'] = ['scripts/lint.py', '--changed']
+        missing = [n for n in arg if n not in known]
+        if missing:
+            raise SystemExit('gate: unknown gate(s): %s' % ', '.join(missing))
+        return [(n, known[n]) for n in dict.fromkeys(arg)]
     if kind == 'course':
         g = course_gates(arg) + shared()
     elif kind == 'changed':
@@ -267,6 +340,9 @@ def scope_of(a):
         return ('changed', None), 'changed'
     if '--all' in a:
         return ('all', 'site' if '--site' in a else None), 'all'
+    if '--gates' in a:
+        f = Path(a[a.index('--gates') + 1])
+        return ('names', [l.strip() for l in f.read_text(encoding='utf-8').splitlines() if l.strip()]), 'gates'
     raise SystemExit(__doc__)
 
 
@@ -319,6 +395,10 @@ def main(a):
     if a[:1] == ['compare'] and len(a) == 3:
         return 1 if compare_dirs(rawdir(a[1]), rawdir(a[2]), 'compare %s -> %s' % (a[1], a[2]),
                                  REVIEWS / a[2] / ('compare-%s.txt' % a[1])) else 0
+    if a[:1] == ['plan'] and '--base' in a:
+        names = pr_plan(diff_files(a[a.index('--base') + 1]))
+        print('\n'.join(names) if names else 'all')
+        return 0
     if a[:1] == ['list']:
         scope, _ = scope_of(a[1:] or ['--all'])
         print('\n'.join(n for n, _ in gates(scope, RAW / 'list')))
