@@ -259,11 +259,11 @@ day cost; a unit plan step, named in day 179's note.
 
 | Check | Days | Week | Samples |
 |---|---|---|---|
-| Year 6 mid-year | 37, respond 38 | 19 | Unit 2's end-of-unit assessment: MU:Re8.1.6a, MU:Re7.1.6a, MU:Cn10.1.6a written (own or an invented listener's or public option, marked the same); MU:Pr4.3.6a from day 34; MU:Pr4.1.6a from day 35; unit 1's MU:Pr4.2.6b as a growth mark |
+| Year 6 mid-year | 37, respond 38 | 19 | Unit 2's end-of-unit assessment: MU:Re8.1.6a, MU:Re7.1.6a, MU:Cn10.1.6a written; MU:Pr4.3.6a from day 34; MU:Pr4.1.6a from day 35; unit 1's MU:Pr4.2.6b as a growth mark |
 | Year 6 year-end | 63, respond 64 | 32 | Units 1 to 3: a four-bar answer phrase on a given two-chord pattern with its mood in one line and its A or B place in an ABA piece with the reason (MU:Cr1.1.6a, MU:Cr2.1.6b); a symbol set on a new score (MU:Pr4.2.6b); an unseen take judged on the teacher's criteria (MU:Re9.1.6a) |
-| Year 7 mid-year | 101, respond 102 | 19 | Unit 6's end-of-unit assessment: MU:Re8.1.7a, MU:Re7.1.7a, MU:Cn10.1.7a written (own or an invented listener's or public option, marked the same); MU:Pr4.3.7a from day 98; MU:Pr4.1.7a from day 99; unit 5's MU:Pr4.2.7b as a growth mark |
+| Year 7 mid-year | 101, respond 102 | 19 | Unit 6's end-of-unit assessment: MU:Re8.1.7a, MU:Re7.1.7a, MU:Cn10.1.7a written; MU:Pr4.3.7a from day 98; MU:Pr4.1.7a from day 99; unit 5's MU:Pr4.2.7b as a growth mark |
 | Year 7 year-end | 127, respond 128 | 32 | Units 5 to 7: one variation of a given theme over a given chord pattern, its expressive aim written at the top and one decision that carries it named, with what stays and what changes (MU:Cr1.1.7a, MU:Cr2.1.7a); an unseen take judged with criteria chosen from the teacher's list (MU:Re9.1.7a) |
-| Year 8 mid-year | 165, respond 166 | 19 | Unit 10's end-of-unit assessment: MU:Re8.1.8a, MU:Re7.1.8a, MU:Cn10.1.8a written (own or an invented listener's or public option, marked the same); MU:Pr4.3.8a from day 162; MU:Pr4.1.8a from day 163; unit 9's MU:Pr4.2.8c as a growth mark |
+| Year 8 mid-year | 165, respond 166 | 19 | Unit 10's end-of-unit assessment: MU:Re8.1.8a, MU:Re7.1.8a, MU:Cn10.1.8a written; MU:Pr4.3.8a from day 162; MU:Pr4.1.8a from day 163; unit 9's MU:Pr4.2.8c as a growth mark |
 | Year 8 year-end | 191, respond 192 | 32 | Units 9 to 11: a new eight-bar line at sight in groups at the teacher's spot (MU:Pr4.2.8b); a short introduction and coda for a given tune with its tension line, its expressive aim at the top, one coda decision that carries it named, and one line on unity, variety and where tension is released (MU:Cr1.1.8a, MU:Cr2.1.8a); an unseen take judged on criteria the student writes (MU:Re9.1.8a) |
 
 - **Weeks.** Week 19 holds no other grade 6, 7 or 8 course's mid-year check (CALENDAR.md target weeks and
