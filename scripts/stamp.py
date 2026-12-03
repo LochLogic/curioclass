@@ -43,7 +43,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
 COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result',   # result: pass, or fail (since 2026-12-01)
-        'kind', 'anchor', 'parents']   # course chain (scripts/chain.py, 2026-12-02): read kind, anchor, parent anchors
+        'kind', 'anchor', 'parents',   # course chain (scripts/chain.py, 2026-12-02): read kind, anchor, parent anchors
+        'keys']                        # day files: their hashes with the day number left out (moved, not changed)
 STRICT = True
 LAYERS = ('unit', 'frame', 'ss', 'prog', 'day')
 
@@ -122,9 +123,9 @@ _latest = None
 
 
 def latest():
-    global _latest
+    global _latest, _by_key
     if _latest is None:
-        _latest = {}
+        _latest, _by_key = {}, None
         for r in rows():
             _latest[r['node']] = r
     return _latest
@@ -161,9 +162,79 @@ def state(node):
         if r:
             return _own_state(r)
         return 'changed' if 'changed' in gs else 'bare'
-    if not r:
-        return 'bare'
-    return _own_state(r)
+    s_ = _own_state(r) if r else 'bare'
+    if p[0] == 'day' and s_ not in ('held', 'failed'):
+        m = moved(node)
+        if m:
+            return 'held' if (m.get('result') or 'pass') == 'pass' else 'failed'
+    return s_
+
+
+# ---- moved, not changed (2026-12-03, Lemay) ----------------------------------------------------------------------------
+# A unit fix that inserts or cuts a day renumbers every later day: the file moves to a new name and its `day:` line
+# changes, nothing else. A day whose text, the day number left out, matches the text a read saw (on any day of the same
+# course) keeps that read: a pass stays green, a failure stays red. Any other change still waits for a re-read.
+_DAYLINE = re.compile(rb'^day:[ \t]*\d+[ \t]*$', re.M)
+_keys = {}
+
+
+def day_key(rel):
+    """A day file's hash with its `day: N` line blanked, line endings ignored; None for any other file."""
+    if not re.fullmatch(r'courses/[^/]+/u[^/]+/d\d{3}\.md', rel):
+        return None
+    f = _path(rel)
+    if not f.exists():
+        return 'missing'
+    data = f.read_bytes().replace(b'\r\n', b'\n')
+    if (rel, data) not in _keys:
+        _keys[(rel, data)] = hashlib.sha256(_DAYLINE.sub(b'day:', data, count=1)).hexdigest()[:16]
+    return _keys[(rel, data)]
+
+
+def _keys_of(files):
+    ks = [day_key(f) for f in files]
+    return '; '.join(ks) if ks and all(ks) and 'missing' not in ks else ''
+
+
+_by_key = None
+
+
+def moved(node):
+    """The latest read of a day of this course whose text, the day number left out, is this day's text now: the
+    record that read left, or None."""
+    global _by_key
+    if _by_key is None:
+        _by_key = {}
+        for n, r in latest().items():
+            if n.startswith('day:') and r.get('keys'):
+                _by_key.setdefault((n.split(':')[1], r['keys']), r)
+    k = _keys_of(files_of(node))
+    return _by_key.get((node.split(':')[1], k)) if k else None
+
+
+def backfill_keys(write=False):
+    """Fill `keys` on day rows whose files still have the hashes the read saw (so the key is of that same text).
+    Returns how many rows it fills."""
+    rd, n = rows(), 0
+    for r in rd:
+        if r['node'].startswith('day:') and not r.get('keys'):
+            fs, hs = r['files'].split('; '), r['hashes'].split('; ')
+            if len(fs) == len(hs) and all(file_hash(f) == h for f, h in zip(fs, hs)) and _keys_of(fs):
+                r['keys'] = _keys_of(fs)
+                n += 1
+    if write and n:
+        with io.open(STAMPS, 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, COLS, lineterminator='\n')
+            w.writeheader()
+            for r in rd:
+                w.writerow({k: r.get(k) or '' for k in COLS})
+        _reset()
+    return n
+
+
+def _reset():
+    global _latest, _by_key
+    _latest = _by_key = None
 
 
 def _own_state(r):
@@ -265,7 +336,8 @@ def sweep(write=False):
                 continue
             new.append(dict(node=n, files='; '.join(fs), hashes='; '.join(hs), date=day, report=rel,
                             reader='Codex night read' if '/codex-night-' in rel else 'runner read', result='fail',
-                            kind='', anchor='', parents=''))
+                            kind='', anchor='', parents='',
+                            keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else ''))
             last[n] = day
     if write and new:
         _migrate()
@@ -330,6 +402,11 @@ def work(node):
     """The work letter for a node that is not green: 'f', 't', 'p' or 'r' while a failed read is the latest record,
     None otherwise (the node keeps its stamp state's letter)."""
     r = latest().get(node)
+    if node.startswith('day:') and (not r or _own_state(r) not in ('held', 'failed')) and moved(node):
+        r = moved(node)                       # moved, not changed: the read its text had
+        if (r.get('result') or 'pass') == 'pass':
+            return None
+        return 'p' if node in open_prs() else 't' if _base(r['report']) in triage() else 'f'
     if r and (r.get('result') or 'pass') == 'fail':
         if node in open_prs():
             return 'p'
@@ -371,7 +448,7 @@ def shown(node, s_):
 
 
 def _on_record(node):
-    if node in latest():
+    if node in latest() or (node.startswith('day:') and moved(node)):
         return True
     p = node.split(':')
     return p[0] == 'prog' and len(p) == 2 and any('prog:%s:%s' % (p[1], g) in latest() for g in prog_grades(p[1]))
@@ -427,7 +504,8 @@ def add(node, report, reader, files=None, date=None, hashes=None, result='pass',
             w.writeheader()
         w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hs),
                         date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result,
-                        kind=kind if kind != 'full' else '', anchor=anchor, parents=parents))
+                        kind=kind if kind != 'full' else '', anchor=anchor, parents=parents,
+                        keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else ''))
     global _latest
     _latest = None
     return state(node)
@@ -718,6 +796,21 @@ def self_test():
         _reports = None
         got = sweep(write=True)
         assert [r['node'] for r in got] == ['unit:demo:2'] and shown('unit:demo:2', 'd') == 'f' and sweep() == []
+        # moved, not changed: a day inserted before days 1 and 2 renumbers them; their reads move with their text
+        dd = ROOT / 'courses' / 'demo' / 'u01'
+        dd.mkdir(parents=True)
+        (dd / 'd001.md').write_text('---\nday: 1\n---\nsing\n', encoding='utf-8')
+        (dd / 'd002.md').write_text('---\nday: 2\n---\nclap\n', encoding='utf-8')
+        add('day:demo:1', 'docs/reviews/r.md', 'tester')
+        add('day:demo:2', 'docs/reviews/r.md', 'tester', result='fail')
+        (dd / 'd003.md').write_text('---\nday: 3\n---\nclap\n', encoding='utf-8')
+        (dd / 'd002.md').write_text('---\nday: 2\n---\nsing\n', encoding='utf-8')
+        (dd / 'd001.md').write_text('---\nday: 1\n---\nnew day\n', encoding='utf-8')
+        _reset()
+        assert state('day:demo:2') == 'held' and state('day:demo:3') == 'failed' and state('day:demo:1') == 'changed'  # its old read is of other text
+        assert shown('day:demo:2', 'a') == 'd' and shown('day:demo:3', 'a') == 'f'
+        (dd / 'd002.md').write_text('---\nday: 2\n---\nsing louder\n', encoding='utf-8')
+        assert state('day:demo:2') == 'bare' and not moved('day:demo:2')   # moved and edited: waits for a re-read
         STRICT = was2
     ROOT, STAMPS = keep
     _latest = _reports = _triage = _prs = None
@@ -746,6 +839,8 @@ def main(a):
     p.add_argument('--reader', required=True)
     p = sub.add_parser('sweep', help='record failed runner reports not in stamps.csv yet (dry run without --write)')
     p.add_argument('--write', action='store_true')
+    p = sub.add_parser('keys', help='fill the moved-not-changed keys on day rows that still hold (dry run without --write)')
+    p.add_argument('--write', action='store_true')
     p = sub.add_parser('queue')
     p.add_argument('--out', help='write the lines to this file instead of printing them')
     o = ap.parse_args(a)
@@ -768,6 +863,8 @@ def main(a):
         for r in new:
             print('%s  %s  %s' % (r['date'], r['node'], r['report']))
         print('%d failed reads %s' % (len(new), 'recorded' if o.write else 'to record (dry run)'), file=sys.stderr)
+    elif o.cmd == 'keys':
+        print('%d day rows %s' % (backfill_keys(o.write), 'filled' if o.write else 'to fill (dry run)'))
     elif o.cmd == 'queue':
         lines, skipped = queue()
         if o.out:
