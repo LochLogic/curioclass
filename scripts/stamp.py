@@ -359,16 +359,22 @@ def _letter(node):
 
 
 def shown(node, s_):
-    """The plan-flow state to draw for a node whose state is s_ ('d' done, 'a', 'e', '.'). Off STRICT, s_ unchanged.
-    On STRICT, a done node of a stamped layer is done only while its stamp holds, else 'c' (changed since its read) or
-    'w' (waiting for a read)."""
-    if not STRICT or node.split(':')[0] not in LAYERS:
+    """The plan-flow state to draw for a node whose hand state is s_ ('d' done, 'a', 'e', '.'). Off STRICT, s_ unchanged.
+    On STRICT, a node with a read on record shows that read's state whatever its hand state (2026-12-02: a read is the
+    truth, so a stamped frame or day in any subject shows, not only one the lead marked done); a node marked done with
+    no read on record waits for one (w)."""
+    if not STRICT or node.split(':')[0] not in LAYERS + ('section',):
         return s_
-    if s_ == 'a' and work(node):              # under way and already read: show where its read stands
-        return work(node)
-    if s_ != 'd':
-        return s_
-    return _letter(node)
+    if _on_record(node):
+        return _letter(node)
+    return 'w' if s_ == 'd' else s_
+
+
+def _on_record(node):
+    if node in latest():
+        return True
+    p = node.split(':')
+    return p[0] == 'prog' and len(p) == 2 and any('prog:%s:%s' % (p[1], g) in latest() for g in prog_grades(p[1]))
 
 
 def day_shown(course, day, written, closed):
