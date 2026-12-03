@@ -1,6 +1,6 @@
 # Course frame: Visual Arts, grades 6 to 8
 
-Course `visual-arts-grades-6-to-8` (catalog id `visual-arts-6-8`), a band course for grades 6, 7 and 8, run as three years one after another (year 6, year 7, year 8). Draft frame, written 2026-11-25; the scope and sequence sets the days later, one year at a time, and each year's part of this file is that year's frame (data/courses.csv, "one frame per grade year").
+Course `visual-arts-grades-6-to-8` (catalog id `visual-arts-6-8`), a band course for grades 6, 7 and 8, run as three years one after another (year 6, year 7, year 8). Written 2026-11-25; the scope and sequence sets the days, one year at a time, and each year's part of this file is that year's frame (data/courses.csv, "one frame per grade year").
 
 ## The course in brief
 
@@ -186,8 +186,8 @@ Course `visual-arts-grades-6-to-8` (catalog id `visual-arts-6-8`), a band course
   cards and readings, found and low-cost materials. Activities: technique taught in steps, works studied with their
   setting, making with a critique and a revision, a showing each unit. Outputs: a portfolio folder of 12 pieces over
   the band with written reflections, 12 showings, two marks a unit per student on the main look-for. Outcome claimed:
-  met marks on the year's 15 ids and growth on the look-fors. Nothing here has been tried with students, and Curio
-  Class makes no claim that arts study raises any other result (APPROACH "Sources").
+  met marks on the year's 15 ids and growth on the look-fors. Nothing here has been tried with students, and
+  Curio Class makes no claim that arts study raises any other result (APPROACH "Sources").
 
 ## Seams
 
