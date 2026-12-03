@@ -13,20 +13,28 @@ Name: __________ Date: __________
 
 Keep this day 49 version. Day 50 uses a separate fresh proposal sheet.
 
-Complete two different three-message rule tables for BEND, ROLL, and PRESS.
+Invented for practice. A quilt maker signals which piece a helper should bring.
 
-| Message | Proposal 1 pattern | Proposal 2 pattern |
+Make one card code and one tap code for EDGE, CENTER, and CORNER. Keep one card with two boxes flat on the table. Point to one box or both. Use two beats for each tap pattern. Tap gently on one beat or both.
+
+| Request | Boxes I point to | Two-beat tap pattern |
 |---|---|---|
-| BEND | | |
-| ROLL | | |
-| PRESS | | |
+| EDGE | | |
+| CENTER | | |
+| CORNER | | |
 
-Proposal 1 message boundary: _______________________
+Card ending: _______________________
 
-Proposal 2 message boundary: _______________________
+Sound ending: _______________________
 
-Allowed materials: ________________________________
+Design limits: ____________________________________
 
 Success criterion: ________________________________
 
 Both ends share these rules: _______________________
+
+Comparison: _______________________
+
+Peer suggestion: _______________________
+
+My response and reason: _______________________

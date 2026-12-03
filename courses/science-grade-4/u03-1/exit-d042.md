@@ -12,7 +12,7 @@ exit: half
 
 Name: ____________________
 
-Invented for practice. Use the rope frames your teacher uncovers. The frames run from top to bottom. Draw the marked spot and the wave pattern at two moments.
+Invented for practice. Use the rope frames your teacher uncovers. Follow the moment numbers. Draw the marked spot and the wave pattern at two moments.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

@@ -107,8 +107,8 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   - The kit (briefs, templates, gates) does not change while a stage's or grade's jobs run (COURSE-RUN.md), so every
     job in a run is judged by the same rules. Change it between stages or grades.
   - Files a running lane writes are that lane's until it finishes ("Who commits", above).
-  - Do not rerun scripts/build_db.py until its errors are repaired (later.csv L95): it would overwrite the hand-kept
-    data/modules.csv.
+  - data/modules.csv is built by scripts/build_db.py from data/modules/*.txt; never hand-edit it (the gate's
+    `build_db.py --check` fails on drift). The old "do not rerun build_db.py" lock was lifted 2026-12-02 (L95 done).
   - Social studies output of unit_skeleton.py is a regression baseline; changing it breaks the comparison.
   - Recorded voices in voices/ (voicebank.py) are fixed so a tool never needs Gemini again.
   - A folder a Codex reader is reading (S:\CurioClass during a read run) is not edited until the run ends.

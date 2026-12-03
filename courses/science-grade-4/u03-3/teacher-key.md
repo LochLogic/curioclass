@@ -8,7 +8,7 @@ credit: ours
 
 # Section 3.3 teacher answer key
 
-Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Blank work receives a component note. Preserve original observations and revisions.
+Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Preserve original observations and revisions.
 
 ## s03-X48
 
@@ -22,7 +22,7 @@ Meets: Find out whether the receiver can tell the marks apart across the room. B
 
 For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries.
 
-Show both meanings and how consecutive messages are separated for each code. | Use paper and at most one steady light. The receiver can distinguish shapes without counting repeated displays. | Shape: generate two visual codes.
+For each code, show two distinguishable meanings and an agreed, visible ending. | Accept any ending that works under the printed limits, including paper-only codes and codes using one steady light. The receiver must not need to count repeated displays. | Shape: generate two visual codes.
 
 Meets: For example, a triangle means WAIT and a circle means COME in one code. In another, a square means WAIT and a star means COME. Each shows empty paper between messages. Accept other feasible codes with distinguishable meanings and observable boundaries. | Does not meet: Any receiver understands marks without a shared rule. (error E).
 
@@ -74,25 +74,25 @@ Diagnostic letters: E.
 
 ## s03-P49-criteria
 
-Five correct messages within thirty seconds; paper cards and shared gentle sound or steady-light kit along marked route.
+The helper can identify every requested piece. Point to one box or both on one flat paper card. Each sound message uses two beats, with a gentle desk tap on one beat or both.
 
 Diagnostic letters: C, F.
 
 ## s03-P49-tap-rule
 
-BEND: one tap; ROLL: two taps; PRESS: three taps. Short gaps separate taps; long silence separates messages.
+For THREAD, the first beat is quiet and the second has a gentle tap. The end of beat two ends the message. Both partners follow the same pointed beat boxes.
 
 Diagnostic letters: E.
 
 ## s03-P49-proposals
 
-Each proposal gives distinguishable messages, meanings, feasible materials and boundaries. Use three-message tables; compare reception orally. No peer-response record is required until day 50.
+For EDGE, CENTER and CORNER, each system has three distinguishable patterns, shared meanings and clear endings. Accept any feasible pointing patterns on the flat card and two-beat tap patterns within the limits. Compare how a helper would tell them apart and keep the unscored suggestion and response.
 
 Diagnostic letters: E, F.
 
 ## s03-P50-proposals
 
-Two complete personal proposals with one named suggestion/response tied to reception. Team later selects two systems.
+Two complete personal BEND, ROLL and PRESS proposals with one recorded peer suggestion and a reasoned response tied to reception. Accept using, changing or declining the suggestion. The team later selects two systems.
 
 Diagnostic letters: E, F.
 
