@@ -57,7 +57,7 @@ LAYER_NAMES = (('prog', 'Progression'), ('frame', 'Course frame'), ('ss', 'Scope
                ('unit', 'Unit plans'), ('section', 'Sections'), ('day', 'Days'))
 DRIFT_CAP = 0.15     # a small-change read covers at most this share of changed words since the last full read
 MECH_CAP = 20        # a mechanical re-green changes at most this many words
-TRUSTED_LOGINS = ('claude',)   # GitHub accounts whose verified (signed) commits may add a final read (Lemay, 2026-12-03)
+TRUSTED_LOGINS = ('claude',)   # signed commits that may add a final read: Claude does every final read (Lemay, 2026-12-03)
 NEGATIONS = {'not', 'no', 'never', 'none', 'nor', 'cannot', 'can', 'cant', 'dont', 'do', 'does', 'doesnt', 'must',
              'should', 'may', 'might', 'always', 'only', 'without', 'all', 'any', 'some', 'more', 'less', 'most',
              'least', 'before', 'after', 'above', 'below', 'yes', 'add', 'odd', 'even'}

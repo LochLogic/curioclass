@@ -51,7 +51,8 @@ labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads
 
 You may do everything on an open layer except turn it green: write it, read it, fix what your read finds and read
 again until your read passes. A passing read from you makes the layer ready (label `chain: final read`). Only a
-trusted final read turns it green, and the gate enforces that: a pull request that adds a final read (`--final`)
+trusted final read turns it green (Claude does every final read; any other model's read, Codex's included, is a
+contributor read), and the gate enforces that: a pull request that adds a final read (`--final`)
 from anyone else fails. If the final read fails, the layer's issue opens again with the report linked. Fix what it
 found, and file your own passing read again before the next final read.
 

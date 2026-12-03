@@ -107,8 +107,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
   `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
   the node shows red, its layer issue reopens with the report linked, and the next final read waits until the
-  contributor's own read passes again, so a final reader never pays twice for one mistake. Codex joins as a final
-  reader once its runner commits under its own signed account (added to TRUSTED_LOGINS by the lead). `chain.py carry`
+  contributor's own read passes again, so a final reader never pays twice for one mistake. Claude does every final read and
+  orchestrates; every other model (Gemini, Codex, any other) works blind and its reads count only as contributor
+  reads, so a Codex runner never passes `--final` (Lemay, 2026-12-03). `chain.py carry`
   (the owner's call) counts a contributor read on file as final with no new read: it carried 19 of the 20 Arts and
   Music progression slices read before this rule; Music 3 to 5 waits for its final read.
 - **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `final read`, `open`, `blocked`),
