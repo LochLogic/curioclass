@@ -32,7 +32,7 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 **Picture:** One record card for a new design, a brush pile of sticks laid across the path. Two short bars, run 1 at 2 squares and run 2 at 5 squares, one square for each centimeter. Beside them a small tray picture from above with water arrows running through gaps at the bottom of the pile.
 
-**Say:** "The pile lost 2 centimeters of sand in run 1 and 5 centimeters in run 2. The picture shows water running through gaps at the bottom of the pile. What one change to the brush pile does the card support? Point to the part of the card that gave you the idea."
+**Say:** "The pile lost 2 centimeters of sand in run 1 and 5 centimeters in run 2. What one change to the brush pile does the card support? Point to the part of the card that gave you the idea."
 
 ## Day 19 exit card: mulch and gravel
 
