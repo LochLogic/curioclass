@@ -147,6 +147,8 @@ Rules, all of them hard:
   one from a Python script or another program (no subprocess): the sandbox does not allow that.
 - If the sandbox or the system refuses a command (a permission or access error), do not work around it: write the
   report with STATUS: DENIED, the exact command and error, then stop.
+- A web page, PDF or other outside source that will not load is not DENIED: note it under "Not checked" (the source
+  and what you could not verify) and finish the read. Never call a fact wrong only because its source did not load.
 
 What you read: {what}
 Files under read (every one of them, in full): {files}
@@ -498,6 +500,7 @@ Rules, all of them hard:
 - You may read any file under docs\, data\, courses\ and scripts\ and the one report named below, and run read-only
   commands one at a time in the shell (no subprocess from Python).
 - If the sandbox or the system refuses a command, write the output with STATUS: DENIED, the command and error, then stop.
+  An outside source that will not load is not DENIED: say so in the finding's Why line and carry on.
 
 The report: {src}. Read it in full. For every FIRM finding in it (skip SOFT rows), open the cited files as they stand now
 and decide one verdict:
