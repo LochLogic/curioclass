@@ -196,7 +196,7 @@ before the first device turn.
 | This course hands on | Unit here | Row that picks it up | What it does with it |
 |---|---|---|---|
 | g1-responsible-use: why device rules exist, my part, the consequences | 1 | g2-benefits-harms | A benefit-risk chart: how one tool helps and how it can hurt |
-| g1-hardware-parts: parts named and their purposes | 1 | g2-io-parts | Parts sorted as input or output on a system diagram |
+| g1-hardware-parts: parts named and their purposes | 1 | g2-io-parts | Parts sorted by role in the pictured action on a system diagram: input, output or both |
 | g1-keep-safe: password as a private key, signing out | 1 | g2-online-consequences | What is posted or sent is seen by real people and can be kept |
 | g1-split-task: a task broken into parts and step-cards | 2 | g2-algorithm-loops | An algorithm with a sequence, an event and a repeat |
 | g1-change-steps: a change to the steps changes the result | 2 | g2-algorithm-peers | A game's rules as an algorithm that works well for some and not others |
