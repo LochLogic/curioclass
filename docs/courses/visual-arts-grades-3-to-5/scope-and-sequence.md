@@ -116,9 +116,9 @@ Course id visual-arts-grades-3-to-5. Grades 3 to 5, three years in one file. Dra
 
 - **Order.** Mogao and keeping art (115), technologies past to emerging (116), Begay and inference (117 to 118), venues (119), showing in two places (120), the community tradition (121), making (122), making with the critique (123), revision, label and plan card (124), the wall and slide-set showing (125), end-of-unit assessment over two days (126, 127), respond (128).
 - **Processes.** Creating 122 to 124; presenting 115, 116, 119, 120, 124, 125; responding 117, 118, 123, 126, 127; connecting 115, 117, 121 to 125.
-- **Checks.** End-of-unit days 126 and 127; the showing's look-fors scored from the kept work after day 125.
+- **Checks.** End-of-unit days 126 and 127 (VA:Cn10.1.4a look-for on the tradition piece: community, public or invented tradition, marked the same); the showing's look-fors scored from the kept work after day 125.
 - **Candidate settled.** Kept as a unit plan task: the community source list checked open and free for the school's town (day 121 note); no day cost.
-- **Sensitivity.** Mogao is sacred, looked at only (115); no Dine design copied (117); no child explains their own family's culture or religion, no sacred practice imitated (121).
+- **Sensitivity.** Mogao is sacred, looked at only (115); no Dine design copied (117); no child explains their own family's culture or religion, no sacred practice imitated, and a public or invented tradition is offered and marked the same (121).
 - **Leave-out (frame).** A unit the course page names: a school or family may leave out a work or the unit for its community's reasons (Buddhist cave temples studied by looking only, and a piece on a community tradition). Swapping a work keeps the unit, its showing and its ids; if the unit is left out, the course page and the family note name the ids not claimed that year: VA:Pr4.1.4a, VA:Pr5.1.4a, VA:Pr6.1.4a, VA:Cn11.1.4a, VA:Cn10.1.4a. It is never a short-year or time cut.
 - **Once a week.** 6 sessions: 1-2 / 3-5 / 6-8 / 9-10 / 12-13 / 14. The wall and slide-set showing (local day 11, day 125) is hung at the end of session 9-10 and visited outside art time; the two check days (12-13) take one session as in unit 3.
 
