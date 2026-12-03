@@ -101,9 +101,9 @@ catalogue, typical grade 8) and `cte-pathways` (grades 9 to 12, typical grade 10
 set to 8 and 10 (Cory, 2026-11-21, Desk q-fix-career-1); a frame may place a course a year earlier with a reason
 (section 7). Personal finance is
 not a course (Economics, 2026-11-14). The progression file is data/progressions/cte.csv (subject code `cte`). The
-catalogue's personal finance row and the five tool modules tagged to Exploration (three personal finance, two
-economics) are retagged to Economics, and "personal finance" leaves the subject description (Cory, 2026-11-21);
-that catalogue edit is a later step (data/plans/later.csv L90).
+catalogue's six personal finance topics sit with Economics (grade 12, strand Personal Finance, ids kept) and the
+subject description no longer names personal finance. The five money tool topics tagged to Exploration (three
+personal finance, two economics) stay in Exploration as tool topics no Exploration day leans on (Cory, 2026-12-02).
 
 **Ownership** (settled by the expert reader, ours, untested). The progression has one row per owned item. For the gate,
 a course's owner grade is its typical grade (Exploration 8, Pathways 10), as health and physical education use the

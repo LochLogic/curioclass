@@ -277,3 +277,72 @@ fill:
 write: Which plan would you choose for a renter whose belongings are worth about $30,000? Use the numbers to explain the trade-off.
   lines: 3
   key: Model: Plan C. It costs $144 a year more than Plan A in a quiet year, but its $40,000 limit covers a total loss, so a fire costs the renter only $514 instead of $15,120. Insurance is for the rare, large loss the renter could not afford, not for saving money in a quiet year.
+
+
+# 43. Paying for College in Senior Year
+minutes: 45
+materials: pencil, calculator
+ican: I can put the senior-year college aid steps in order and compare two aid offers by net price.
+directions: Read the passage about paying for college in senior year and answer the questions. Then compare two invented aid offers. Net price = cost of attendance - grants and scholarships. Loans and work-study help pay the net price; they do not lower it.
+mistakes: Students often treat every dollar of an aid offer as a discount; only grants and scholarships lower the price, while a loan is repaid with interest and work-study is pay earned during the year. Watch for offers compared by the total aid figure instead of the net price. Some students think the federal aid form waits until a college accepts them; it opens in the fall, and some state and college aid goes to early filers.
+notes: A fall sheet for grade 12, so seniors meet these steps while they still count; Economics unit 9 (day 72) carries the same method to aid offers in the spring. The timeline is general: the federal aid form usually opens October 1, state and college deadlines vary, and many colleges ask for a decision by May 1. Check the federal student aid site and the state's aid agency for this year's dates before teaching. No student is asked about their own or their family's money; the student and both offers are invented. Math: net price A = $31,000 - $18,000 = $13,000; B = $24,000 - $9,500 = $14,500; A is $1,500 a year less; 4 years: A $52,000, B $58,000; still to pay this year after work-study and the loan: A $13,000 - $2,500 - $5,500 = $5,000, B $14,500 - $5,500 = $9,000. Total aid listed: A $26,000, B $15,000.
+
+## Read
+passage: Paying for College in Senior Year | numbered
+  Many colleges and training programs give students aid, but only to students who ask the right way and on time. The main key is the Free Application for Federal Student Aid (FAFSA). It is free to file, and it is used for federal grants, work-study and federal student loans, and by many states and colleges to award their own aid.
+  The form usually opens on October 1 of senior year. Most students fill it in with a parent or guardian, using tax information from two years earlier, so it can be done before a student has applied to any college. Some state grants and college aid go to students who file early, while the money lasts, so filing in the fall matters.
+  After a college accepts a student, it sends an aid offer. The offer lists the cost of attendance for one year: tuition and fees, housing and food, books, travel and personal costs. Then it lists the aid in three kinds. Grants and scholarships are gift aid that does not have to be repaid. Work-study is a chance to earn money at a campus job during the year. Loans must be repaid, with interest.
+  To compare offers, subtract only the gift aid from the cost of attendance. What is left is the net price, the real price of a year. Work-study and loans can help pay the net price, but work-study must be earned, and a loan is paid back later with interest.
+  Many colleges ask students to decide by May 1. A student who compares offers before then can choose by real price, not by the biggest number on the page. If an offer seems too low, a student can ask the college's aid office to review it, especially when a family's situation has changed.
+  Aid offers are for one year. Students usually file the form again each year, and the aid can change.
+
+## Warm up
+match: Match each aid word to its meaning.
+  - Cost of attendance = The full price of one year: tuition, housing, food, books and more
+  - Grant = Gift aid that does not have to be repaid
+  - Work-study = Money earned at a campus job during the year
+  - Net price = Cost of attendance minus grants and scholarships
+  - Aid offer = A college's letter listing its price and the aid it gives
+
+## Main: Questions
+choice: When does the federal aid form usually open?
+  - After a college accepts you
+  * October 1 of senior year
+  - May 1 of senior year
+  - The summer after graduation
+choice: Which part of an aid offer lowers the real price of a year?
+  - Loans
+  - Work-study
+  * Grants and scholarships
+  - All of the aid together
+choice: Why does paragraph 2 say filing in the fall matters?
+  - The form closes in December
+  * Some aid goes to early filers while the money lasts
+  - Colleges do not accept students who file late
+  - Filing in the fall costs less
+write: Paragraph 5 says to choose "by real price, not by the biggest number on the page." Explain what that means.
+  lines: 3
+  key: The total aid on an offer can include work-study and loans, which do not lower the price. The real price is the net price (cost of attendance minus grants and scholarships), so the college with the lower net price costs less even if its total aid looks smaller.
+
+## Main: Two invented aid offers
+text: **Rosa** has two aid offers for her first year of college. All figures are invented.
+table: Offer | College A | College B
+  - Cost of attendance | $31,000 | $24,000
+  - Grants and scholarships | $18,000 | $9,500
+  - Work-study | $2,500 | $0
+  - Federal student loan | $5,500 | $5,500
+  - Total aid listed | $26,000 | $15,000
+fill:
+  - College A net price: $31,000 - $18,000 = {$13,000}
+  - College B net price: {$14,500}
+  - The lower net price is at {College A}, by {$1,500} a year.
+  - If the net prices stayed the same for 4 years, College A would cost {$52,000} and College B {$58,000}.
+  - After work-study and the loan, Rosa would still need {$5,000} this year for College A and {$9,000} for College B.
+write: Rosa's friend says College A is "$11,000 cheaper" because it lists $11,000 more aid. Is the friend right? Use your numbers.
+  lines: 3
+  key: No. The $26,000 at College A counts $2,500 of work-study Rosa must earn and a $5,500 loan she must repay, and College A's cost of attendance is $7,000 higher. By net price, College A ($13,000) costs only $1,500 a year less than College B ($14,500).
+
+## Stretch: Plan the year
+write: List four money steps for paying for college in senior year, in order, with when each happens.
+  lines: 4
+  key: October (or soon after): file the federal aid form and note the state's and each college's aid deadlines. Winter: fix anything the form flags and apply for scholarships. When offers arrive (often March to April): work out each offer's net price. By May 1: compare net prices, ask for a review if an offer seems too low, and decide.

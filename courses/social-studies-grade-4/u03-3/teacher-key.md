@@ -64,13 +64,13 @@ Shape: Read two settlements' culture regions from a map key.
 
 ## s03-X49b
 
-Approximate cultural grouping differs from political territory.
+The district map. Its dashed line marks a district boundary and separates M and R. The culture map groups places by culture.
 
-Look for: Distinguishes grouping and government territory.
+Look for: Identifies the district map and explains what the dashed line between M and R means.
 
-Samples: The key groups cultures, not one government. | One color means one nation.
+Shape: Choose the usable map for a specific boundary question and read its symbol.
 
-Shape: Explain why cultural shading is not a national border.
+Samples: The district map: a dashed boundary separates M from R. | The shade marks one nation.
 
 ## s03-P50-R
 
@@ -130,23 +130,23 @@ Samples: Curved rim marked. | Every person's job named.
 
 ## s03-X50a
 
-The shaped point and flaked edges support stone toolmaking; not every person's job/belief.
+A tapered shape or flaked edge suggests someone shaped stone into a tool. Accept another accurate feature with a supported making inference.
 
-Look for: Visible shaped/flaked feature | Connection to skilled stone shaping.
-
-Samples: The chipped point suggests skilled stone shaping. | Every resident shaped stone.
+Look for: Visible shaped or flaked feature, or other accurate detail | Supported connection to what the maker did.
 
 Shape: Infer stone making from a held visible feature.
 
+Samples: The small chips along the edge suggest someone removed bits of stone to shape it. | Everyone made points.
+
 ## s03-X50b
 
-Formed curved rim and textured clay surface support pottery making; not every occupation.
+A formed rim, curve or clay surface suggests someone shaped a clay vessel. Accept another accurate feature with a supported making inference.
 
-Look for: Visible rim/curve/texture | Connection to pottery making.
-
-Samples: The curved rim suggests people shaped clay containers. | The pattern proves every belief.
+Look for: Visible rim, curve or other accurate feature | Supported connection to what the maker did.
 
 Shape: Infer pottery making from a held visible feature.
+
+Samples: The curved rim suggests someone shaped the top of a clay container. | The surface proves beliefs.
 
 ## s03-P51-R
 
@@ -198,13 +198,13 @@ Samples: The stepped outline is traced. | A ruler or belief is assigned.
 
 ## s03-X51a
 
-Stored food could support residence between harvests and longer stays.
+Credit the late-winter gap: fresh food ran out before the spring harvest, so the stored dried crops could feed people through that gap and help them stay. Accept equivalent seasonal reasoning from the record.
 
-Look for: Connects food availability over time to longer residence.
+Look for: Links a specific gap in the held record to food availability and staying.
 
-Samples: Stored crops provide food between harvests. | Walls prove everyone farmed.
+Shape: Use a held seasonal record to explain how storage supports settlement.
 
-Shape: Explain storage as support for longer residence.
+Samples: Fresh food ran out in late winter. The dried crops could feed people until spring. | Every resident farmed because walls survive.
 
 ## s03-X51b
 
