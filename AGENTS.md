@@ -76,8 +76,14 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **Moved, not changed** (2026-12-03, Lemay). Renumbering days is fine: a day whose text, its `day:` line left out,
   matches what a read saw on any day of the same course keeps that read (stamps.csv `keys`, `stamp.moved()`). Any
   other edit to a moved day still waits for a re-read. `stamp.py keys --write` fills keys on older rows that still hold.
-- **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v4, in the project's shared files) runs
-  two pools: `--only progression` and `--only other`. Cross-grade `progx` reads are advisory and are never stamped.
+- **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v5, in the project's shared files,
+  RUN-v5.md) runs two pools, `--only progression` and `--only other`, skips the tags in hold.txt and starts only after
+  scripts/codex-night/pc_sync.py has set local edits aside and fast-forwarded the PC checkout to origin/main.
+  Cross-grade `progx` reads are advisory and are never stamped.
+- **Only Claude turns a layer green, in every subject** (Lemay, 2026-12-03). Codex, Gemini and any other model read
+  as contributors. In Arts and Music the gate enforces it ("Trusted final reads", below). Elsewhere, until the
+  rollout after the next Codex week, Claude files the final read with `stamp.py accept` and the gate does not check
+  who signed it.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files that contradict each other, or a ladder gap. A
   weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).

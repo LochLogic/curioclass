@@ -31,7 +31,9 @@ context, this section is your whole brief.
    check or a test to make it pass.
 6. **Open a pull request** into main whose description starts with `Closes #<issue number>` and lists what you
    changed, the checks you ran with their results, and the AI tools you used. Keep one issue per pull request.
-7. **The site gate runs on the pull request.** It must show no new failures. Cory reviews and merges.
+7. **The site gate runs on the pull request** (about 25 minutes). It must show no new failures. Cory reviews and
+   merges. Workers with write access to the repository (Gemini included) turn on auto-merge when they open the pull
+   request, so it lands as soon as the gate passes.
 
 Not sure? Ask on the issue before you build. A question costs less than a rewrite.
 
@@ -65,9 +67,10 @@ Filing a read:
 2. `python -X utf8 scripts/stamp.py accept <report> --reader "<who read it>"` copies the report to docs/reviews/
    (`progressions/` for a progression line, else the course's folder) and appends a row per node to
    data/plans/stamps.csv. Never write either by hand.
-3. Commit both, the filed report and the stamps.csv change, in one pull request with no other edits. The first chain
-   read also rewrites the stamps.csv header (three new columns); that is expected. stamps.csv is appended by every
-   read, so merge a fresh main before you push and keep every row from both sides.
+3. Commit both, the filed report and the stamps.csv change, in a pull request with no other edits. Batch: when you
+   have several reads ready, file them all in one pull request instead of one each. stamps.csv is appended by every
+   read, so each separate pull request conflicts with the next, and with a 25-minute gate a stack of them waits for
+   hours. Merge a fresh main before you push and keep every row from both sides; turn on auto-merge.
 4. A spelling or punctuation fix needs no read: `python -X utf8 scripts/chain.py regreen <node>` appends the row
    itself; commit stamps.csv. On a green layer it stays green.
 5. Never pass `--final`, and never edit or remove a stamps.csv row: the gate fails either.
