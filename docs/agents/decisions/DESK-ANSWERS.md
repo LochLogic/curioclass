@@ -2562,3 +2562,14 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   docs/ADOPTION-BAR-SUBJECTS.md (section 8 title).
 - D4: a fall sheet for seniors, Paying for College in Senior Year (personal-finance 43), because Economics day 72
   lands in mid-May; the day 72 teacher note waits for the next unit 9 edit (later.csv L200).
+
+## 2026-12-03: Trusted final reads in the course chain (Lemay, in chat)
+
+- Anyone working from an open issue may write, read and fix, but not turn a layer green; only a trusted final read
+  does, so Claude spends one read per node and contributors carry the write, read and fix loop. Enforced in git: the
+  gate's "Trusted final reads" step accepts a final stamp only from a commit GitHub verifies as signed by a trusted
+  account: `claude` only. Claude does every final read and orchestrates; every other model, Codex included, works
+  blind and its reads are contributor reads. A failed final read reopens the layer's issue
+  with the report, and the contributor's own read must pass again first. The 19 Arts and Music progression slices read
+  before the rule were carried as final (`chain.py carry`); Music 3 to 5, which Claude's spot check failed, waits for
+  its final read. Edited in place: AGENTS.md ("Course chain"), CONTRIBUTING.md ("Arts and Music chain work").
