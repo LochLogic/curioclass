@@ -1,4 +1,4 @@
-# Course chain issues (Arts and Music test, scripts/chain.py): one issue per course and one sub-issue per layer
+# Course chain issues (scripts/chain.py; the subjects in chain.ON, Arts and Music first): one issue per course and one sub-issue per layer
 # (progression, frame, scope and sequence, unit plans, sections, days), each labeled chain: green, open or blocked.
 # Rewritten from the stamps after every push to main that can move them; never edit these issues by hand.
 name: chain
@@ -9,7 +9,7 @@ on:
       - data/plans/stamps.csv
       - data/plans/course-list.csv
       - data/plans/*/days.csv
-      - data/progressions/arts.csv
+      - data/progressions/*.csv
       - docs/courses/**
       - courses/**
       - scripts/chain.py
