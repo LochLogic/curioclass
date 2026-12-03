@@ -72,7 +72,7 @@ and Now)
 | ss3-money-saving (grade 3, content revisited across grade 4) | What money and a price are; banks, loans and interest | Unit 4, ss5-independence-war: inflation, deflation and debt after the war, opening with a readiness check |
 | ss3-levels-of-government (maintained by ss4-national-capital and ss4-disasters-response), ss3-rules-rights (content revisited), ss4-states-and-statehood, ss4-national-capital | The levels, the branches by name (named in grade 3, their buildings in grade 4), what a rule is for, statehood | Unit 5, ss5-constitution |
 | ss4-westward-growth, ss4-political-map | The country's growth mapped; latitude and longitude in degrees | Unit 6, ss5-republic-growth; unit 7, ss5-native-sovereignty-removal and ss5-slavery-expansion |
-| ss4-trade-north-america | Why nations trade, who gains | Unit 6, ss5-new-england-industry |
+| ss4-trade-north-america | How trade increases mutual reliance, how a delay affects trading partners, and who gains | Unit 6, ss5-new-england-industry |
 | ss4-mexico-lands | Mexico's northern lands and the war of 1846 to 1848 | Unit 8, ss5-civil-war (slavery's spread into the new lands) |
 | ss4-canada-mexico-research | Sources chosen for a given topic | Unit 10, ss5-civil-rights-research |
 | ss4-disasters-response; ss3-deliberation (grade 3, content revisited) | Grade 4's action cycle; deliberation | Unit 10, ss5-informed-action |

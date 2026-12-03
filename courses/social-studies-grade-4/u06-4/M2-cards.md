@@ -5,7 +5,7 @@ unit: 6.4
 version: draft, not yet taught
 credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
-# M2 unseen admission cards
+# M2 unseen ratification and admission cards
 
 Pennsylvania: 1787
 
