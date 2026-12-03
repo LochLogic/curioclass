@@ -26,7 +26,7 @@ Response: ________________________________________
 
 __________________________________________________
 
-Compare what these narrators reveal, using a detail from each prose version.
+Read the boy's first-person account in The Tray. Compare it with the third-person account in The Last Token. What does each narrator reveal, and what detail shows it?
 
 Response: ________________________________________
 
