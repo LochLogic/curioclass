@@ -77,7 +77,18 @@ def fid(c): return c['course']   # the course id from data/plans/course-list.csv
 def units_of(c):
     f = frames.get(fid(c), (None, None))[0]
     return (f, False) if f else ((c['units_total'], False) if c.get('units_total') else (EST_UNITS, True))
+def day_rows(c):
+    """The course's real day count: the rows of data/plans/<course>/days.csv (the scope and sequence's day list), or None."""
+    p_ = os.path.join(ROOT, 'data', 'plans', fid(c), 'days.csv')
+    if not os.path.exists(p_):
+        return None
+    with io.open(p_, encoding='utf-8') as f_:
+        return sum(1 for _ in csv.DictReader(f_)) or None
 def days_of(c):
+    """(day count, estimated?): days.csv first, so the strip follows a unit fix that adds or cuts days on the next
+    build; then frames.csv; then the course facts; then an estimate, drawn dashed."""
+    if day_rows(c):
+        return day_rows(c), False
     f = frames.get(fid(c), (None, None))[1]
     return (f, False) if f else ((c['days_total'], False) if c.get('days_total') else (EST_DAYS, True))
 
@@ -135,11 +146,51 @@ stage('pre', '1. Pre-work', 'Once per subject: the standard in our own words, th
 ] + [dict(title=t, faint=True, nodes=[N(f'pre:{i}', 'Pre-work')]) for i, t, cs, pre in AFTER if pre])
 
 # 2. Progression
+# A subject outside the core four gets one cell per course's slice of its progression (2026-12-02, Lemay: a cell is
+# what one read stamps, no finer and no coarser): a course chain subject's slice node (prog:<subject>:<band>:<strand>,
+# Arts and Music), else the course's grade or band, green once every grade in it holds its stamp. A subject whose
+# courses name no rows keeps one cell for the whole progression.
+_ROWS = {r['id']: r.get('rows') or '' for r in csv.DictReader(io.open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8'))}
+WORST = 'ftprcw'
+def agg(ls):
+    """One cell for several: green only when all are, else the most urgent state among them."""
+    if ls and all(x == 'd' for x in ls): return 'd'
+    for x in WORST + 'aed':
+        if x in ls: return 'a' if x == 'd' else x
+    return '.'
+def prog_slices(i, t, cs):
+    """[node, label, state] per progression slice of subject i's courses, in course order. Courses that share a slice
+    (Health and PE: one read stamps both files' grade rows) share its cell, labelled by the band."""
+    import chain
+    order, by = [], {}
+    for c in cs:
+        want = dict(kv.split(':', 1) for kv in _ROWS.get(fid(c), '').split('&') if ':' in kv)
+        gs = [g for g in want.get('grade', '').split('|') if g]
+        if not gs:
+            continue
+        band = chain.band_of(gs)
+        if want.get('strand') and chain.is_chain_subject(i):
+            nid = f'prog:{i}:{band}:{want["strand"]}'
+        else:
+            nid = f'prog:{i}:{gs[0]}' if len(gs) == 1 else f'progband:{i}:{band}'
+        if nid not in by:
+            order.append(nid); by[nid] = (gs, [])
+        by[nid][1].append(c['title'])
+    out = []
+    for nid in order:
+        gs, titles = by[nid]
+        label = titles[0] if len(titles) == 1 else '%s, %s' % (t, 'grade %s' % gs[0] if len(gs) == 1 else 'grades %s to %s' % (gs[0], gs[-1]))
+        if nid.startswith('progband:'):
+            out.append([nid, label, agg([st(f'prog:{i}:{g}', led.get(f'prog:{i}', '.')) for g in gs])])
+        else:
+            out.append(N(nid, label, led.get(f'prog:{i}', '.')))
+    return out or [N(f'prog:{i}', 'Progression')]
+
 stage('prog', '2. Progression', 'Once per subject, all grades: what every grade owns, assumes from the grade before and hands on, written blind by band, then stitched and read. The subject ledger is seeded here.', [
     dict(title=sname(n), nodes=[N(f'prog:{slug(n)}:{g}', f'{sname(n)}, grade {g}', prog_default(n, g)) for g in GRADES]
          + [N(f'prog-review:{slug(n)}', f'{sname(n)}: expert read')]) for n in SUBJ_ORDER
 ] + [dict(title='Across subjects', nodes=[N('prog-review:all', 'One read across all four')])]
-  + [dict(title=t, faint=True, nodes=[N(f'prog:{i}', 'Progression')]) for i, t, cs, pre in AFTER if pre])
+  + [dict(title=t, faint=True, nodes=prog_slices(i, t, cs)) for i, t, cs, pre in AFTER if pre])
 
 # 3. Course frames, then scopes and sequences
 lanes3 = []
@@ -256,7 +307,8 @@ def section_cells(c):
             continue
         f = os.path.join(ROOT, 'docs', 'courses', fid(c), 'u%02d-%s.md' % (int(a), b))
         s = (keys.get(int(a), 'w') if u in data else 'a') if os.path.exists(f) else '.'
-        cells += section_state(s, led.get(f'section:{k}:{u}'))
+        sn = f'section:{k}:{u}'
+        cells += stamp.shown(sn, 'a') if stamp._on_record(sn) else section_state(s, led.get(sn))   # a chain section read
         parts.append([u, n_d, 1])
     if not secs:
         cells, est = '.' * round(days_of(c)[0] / 5), True
@@ -272,7 +324,11 @@ for n in SUBJ_ORDER:
         srows.append(dict(title=c['title'], k=fid(c), group=sname(n), est=est, cells=cells, secs=SECS.get(fid(c), [])))
 for i, t, cs, pre in AFTER:
     for c in cs:
-        srows.append(dict(title=c['title'], k=fid(c), group=t, est=True, faint=True, cells='.' * round(days_of(c)[0] / 5)))
+        if day_rows(c):            # its scope and sequence has split the days into sections: draw the real ones
+            cells, est = section_cells(c)
+            srows.append(dict(title=c['title'], k=fid(c), group=t, est=est, faint=True, cells=cells, secs=SECS.get(fid(c), [])))
+        else:
+            srows.append(dict(title=c['title'], k=fid(c), group=t, est=True, faint=True, cells='.' * round(days_of(c)[0] / 5)))
 bands.append(dict(type='rows', id='sections', title='5. Section plans, plan data and keys', noun='sections', tip='row:sections',
                   sub='Per grade, units in order: section plans, then plan data (items, wrong answers, sources, pieces), then a fresh key read per unit. In a subject\'s first grade, unit 1 goes all the way through days first (the probe). Then the kit is frozen for the grade.',
                   lanes=[dict(title='Unit 1 probes', nodes=[N(f'probe:{slug(n)}', sname(n)) for n in SUBJ_ORDER])], rows=srows))
