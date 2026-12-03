@@ -142,7 +142,7 @@ Days 161 to 171, weeks 17 to 22; Check day 170 (school day 105), Respond day 171
 
 ### Unit 17. Hard talks and fair deals
 
-Days 172 to 181, weeks 22 to 27; Check day 180 (school day 130), Respond day 181. Groups: 17.1 RS1, RS2, SO5; 17.2 RS5, RS8. Leave-out bridge (unit 4) on day 172. Evidence: RS2 and SO5 day 175; RS1, RS5 and RS8 on the Check, whose RS8 item asks both halves (the right helper for a costly ask, and an offer of help that takes real time, sized on the meter, with its cost); day 179 plans the offer. Candidate settled: a worrying secret sized big and routed to an adult, inside day 176.
+Days 172 to 181, weeks 22 to 27; Check day 180 (school day 130), Respond day 181. Groups: 17.1 RS1, RS2, SO5; 17.2 RS5, RS8. Leave-out bridge (unit 4) on day 172. Evidence: RS2 and SO5 day 175; RS1, RS5 and RS8 on the Check, whose RS8 item asks both halves (the right helper for a costly ask, and an offer of help that takes real time, sized on the meter, with its cost); day 179 plans the offer and rehearses it aloud with a partner playing the friend. Candidate settled: a worrying secret sized big and routed to an adult, inside day 176.
 
 ### Unit 18. Improving our school
 
