@@ -22,11 +22,11 @@ g9-modular, g9-structures-program, g9-design-with-structures, g9-optimize-proced
 g9-security-measures, g9-data-dictionary, g9-simulate-data, g9-algorithm-impacts, g9-career-interests,
 g9-emerging-differences and g9-computing-history: retrieval inside the named day for students who took grade 9;
 because grade 9 is an elective, the same items are a ten-minute readiness check before each unit for students who did
-not (frame, Course order), with a worked example in the retrieving lesson. Every student sits the readiness items: for a student who took grade 9 they are the year-before retrieval, and the teacher reads them to find who needs the worked example (a teacher cannot always tell who took grade 9). The review threads g9-operating-systems
+not (frame, Course order), with a worked example in the retrieving lesson. Every student sits the readiness items: for a student who took grade 9 the items drawn from that course are year-before retrieval, and the teacher reads them to find who needs the worked example (a teacher cannot always tell who took grade 9). The review threads g9-operating-systems
 (day 22) and g9-det-vs-prob (day 7) are review, with a worked example inside the day for students who did not take
 grade 9, not readiness items. From grade 8, two grades back: g8-evaluate-ai-code and g8-attribution (readiness for every student,
-day 1). g8-network-failure was last used on grade 9 day 49, so it is a year-before row: the packet-strip item on day
-20 is a retrieval for a student who took grade 9 and readiness for the rest. Readiness days: 1, 11, 20,
+day 1). Grade 9 day 49 retrieved routing on a network diagram. The packet-strip was last used in grade 8.
+Give every student the short packet-strip readiness item on day 20 before tracing packets between networks on day 24. Readiness days: 1, 11, 20,
 31, 41 and 53, each the previous unit's last day or the respond day between units.
 
 ## Unit 1: Reading code closely (course days 1 to 11, weeks 1 to 6)

@@ -37,12 +37,12 @@ page holds the judgment. Provisional while its partial base is not loaded (later
   worked step by step: predict, run, compare, find the first place it goes wrong, change one thing, test again (CT9);
   for a student new to the elective it is first teaching. Days 17, 23 and 49
   use it by name; grade 9 retrieves it.
-- **Days outside the standards (bar C1).** One day: day 61, the year look-back, which has no progression row or
-  code. That is 1 of the 52 teaching days, about 2 percent, under the 10 percent limit. On the shorter path day 61
-  folds into respond day 64, so none of the 48 teaching days (42 with the spare list) falls outside the standards.
-  The list work past the middle school boundary (days 13, 14 and the list parts of days 16, 17 and 20) is not counted
-  here: its row uses ~MS-ALG-PS-01 and ~MS-PRO-RD-17 again, written in `codes`, so those days are standard content
-  (begun and used-again ids are standard content).
+- **Days outside the standards (bar C1).** About 4 list-day equivalents plus day 61, about 5 of 52 (9.6%) on the full path.
+  Count days 13 and 14 and the list portions of days 16, 17 and 20. Day 61 is the year look-back and has no progression code.
+  With four folds, the look-back moves to respond day 64 and the list days remain, about 4 of 48 teaching days (8.3%).
+  With all six spare folds as well, day 17 folds into days 16 and 20. Count the list minutes actually retained on each host day once.
+  Divide retained list minutes by 45 for day-equivalents and use the 42 remaining teaching days as the denominator.
+  The project also revisits ~MS-ALG-PS-01 and ~MS-PRO-RD-17. Keep both codes on the scheduled days.
 - **Base text.** Partial: the archived Teach Computing Curriculum (England, key stage 3, 2023), not yet loaded
   (L149). The days that lean on it carry its credit in the note: 3, 4 and 5 (Year 9 cybersecurity lessons 2, 4 and
   5), 13, 16, 17 and 20 (Year 9 Python sequences lessons 1 and 5), 18 (Year 8 layers lesson 6), 29 to 33 (Year 9 data
@@ -95,16 +95,16 @@ g8-ai-tool-day (unit 4) are the bridge for every student.
 
 ## Unit 1: Systems that hold up (days 1 to 12, weeks 1 to 6)
 
-**Arc.** A cut link on an invented district map opens the year: trace the failure, then redraw the map with a
-backup link (days 1 and 2). The fake password message beside the map becomes the security days: attacks matched to
-the side of the triangle they hurt (day 3), the toy inbox and preventions (day 4), a protection plan (day 5). Day 6
+**Arc.** A cut link on an invented district map opens the year: trace any surviving path to a working server or mark it unreachable. Compare this with stopping the only server on an intact network. For a cut that disconnects a working server, redraw the map with a
+backup link (days 1 and 2). The fake password message beside the map becomes the security days: students use incident outcomes to identify
+the security goals harmed (day 3), justify preventive safeguards and distinguish recovery in the toy inbox (day 4), then write a protection plan (day 5). Day 6
 compares two systems against another group's requirements. The sign-up page then carries the design days: find the
 barrier against four stated needs (day 7), a team design change (day 8), test it (day 9), revise and retest (day 10).
 **Why this order.** Network paths before attacks, since an attack's entry point is read on the map; attacks before
 preventions; the barrier is found on the device before any team designs a change, and the test precedes the revision.
 Day 1 is first because it sets the year's device and toy-page rules.
 **Assessments.** End-of-unit assessment day 11 (paper, about 35 minutes, unseen): a new map and failure, three new
-attacks with side, prevention and reason (SE-33, both attacks and preventions), a design change for two stated needs
+incidents with the goals harmed and a preventive safeguard justified from each outcome (SE-33, both attacks and preventions), a design change for two stated needs
 with its test (IM-36), and a short justification recorded for the HW-30 thread. Day 10 is observed (`observe`) for the
 "collaborate" part of IM-36, with look-fors on the team product: the change on the system-diagram, which stated need
 each part serves, the day 9 test record, the revision and retest, and each member's named role; IM-36 is scored on day
@@ -167,7 +167,7 @@ revision method.
 42), read its test results as a table (day 43), name the feature behind the errors and its limits (day 44) and check
 its model card (day 45). The lottery rule is traced and its harm named (day 46), then changed and retested (day 47).
 A generated output is judged on the teacher's one screen (day 48); a saved generated sample for the unit 2 game is
-traced with its first wrong line named (day 49), four samples are judged (day 50), and a written verdict picks one
+traced with its first wrong line named (day 49), four samples are judged from expected and observed results, naming a first incorrect step for a failing sample and judging usability separately (day 50), and a written verdict picks one
 for the project (day 51).
 **Why this order.** A model's patterned errors are met where students can see them before they judge a tool's code;
 trace before modify for the lottery rule; the worked trace on day 49 comes before the four-sample judgment.
@@ -211,7 +211,7 @@ member's job.
 | Check | Days (school days, weeks) | What it covers |
 |---|---|---|
 | Mid-year | 26 and 27 (65 and 68, weeks 13 and 14); respond 28 (70, week 14) | Day 26: unit 2 in full (trace, PD-14, TR-20 from two given feedback lines), about 25 minutes. Day 27: unit 1 sampled with short new items (SE-33, IM-36; IM-36's collaborate part carried from day 10's observation), about 20 minutes. Unit 2's rubric score from day 25 reported, not rescored. |
-| Year-end | 62 and 63 (155 and 158, weeks 31 and 32); respond 64 (160, week 32) | Day 62: unit 5 in full (ET-41, ET-42), about 30 minutes. Day 63: units 3 and 4 sampled with four short new items, each part asked (DI-25 prediction and judgment; IM-29 one decision and what it does to a chart and a model; ML-08 one feature and one limit; RD-18 the first wrong line and one usability fault), about 30 minutes. |
+| Year-end | 62 and 63 (155 and 158, weeks 31 and 32); respond 64 (160, week 32) | Day 62: unit 5 in full (ET-41, ET-42), about 30 minutes. Day 63: units 3 and 4 sampled with four short new items, each part asked (DI-25 prediction and judgment; IM-29 one decision and what it does to a chart and a model; ML-08 one feature and one limit; RD-18 the first wrong line and one usability fault in a sample supplied with both faults), about 30 minutes. |
 
 Each check's second lesson draws its items from earlier units, not the unit just ended, so it does not repeat that
 unit's assessment. Off every grade 8 core check day (civics 48, 49, 96, 97, 145, 146; ELA 89, 90, 125, 126; math 70,

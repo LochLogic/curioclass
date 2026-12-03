@@ -21,6 +21,12 @@ Judge, before a single day is written:
 - does the unit pick up what the unit before promised (its last day file's Tomorrow line and its plan's carried
   list) and hand on cleanly to the next.
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, the frame, the scope and sequence) are the reference: where this plan disagrees
+with them, that is a finding on this plan, and its fix changes this plan. A day that disagrees with the plan is never a reason to fail it: list
+it under "For the lower layers". Where this plan cannot honestly
+fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer
+above" with the evidence: it is an owner call on the higher layer, never fixed from here.
+
 Write docs/reviews/plan-s{uu}-{date}.md: what you read; a verdict (2 to 4 sentences); findings, most serious
 first, each with what is wrong, why it matters and the exact fix; a table "Settled by the expert" for item-level
 choices you decide; a short list "For Cory" (scope, money, people or audience only). Tag each finding LAYER (plan

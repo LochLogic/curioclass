@@ -22,7 +22,7 @@ the weeks the frame and the CALENDAR.md table give.
 How every unit runs (the CSV names each day): day 1 hook with the unit question; day 2 the retrieval task (grades 1 and
 2, rule 2: the earlier year's rows, by grade number) or the SI routine; then text level, sentence level (the Language
 Dive routine adapted from EL Education K-5 Language Arts, 2017, CC BY 4.0, credited on the day) and word level; the SI
-row; the model built with the teacher; first application day (frames off for entry points 5 and 6 from the next day);
+row; the model built with the teacher; first scheduled Application for each row (entry points 5 and 6 use that row without its sentence frame from the next practice onward);
 the change of audience and noticing what changed; the self-check page (from unit 2); make alone (frames off for entry
 points 3 and 4; 1 and 2 keep the picture word bank and lose the cloze frame); oral rehearsal; two end-of-unit
 assessment days (about 15 one-minute talk tasks each, for a class of 30); one respond day. Fluency is 30 percent of
@@ -34,22 +34,22 @@ check.
 ## Kindergarten
 
 ### Unit 1. Toys and our classroom
-Days 1 to 30, weeks 1 to 6. Host: ELA grade K unit 1, Toys and play. Arc: knee-to-knee partners (days 1 to 3), topic
+Days 1 to 30, weeks 1 to 6. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SI Inform after band day 11. LA Inform after band day 16. Host: ELA grade K unit 1, Toys and play. Arc: knee-to-knee partners (days 1 to 3), topic
 and two facts on the text map (days 4 and 5), "It has", "It can" (days 6 to 8), SI Inform describing and directions
-(days 9, 11 to 13), find-it game, all-about page with the teacher (day 16), first application day 19, hidden-object
+(days 9, 11 to 13), find-it game, all-about page with the teacher (day 16), second toy page on day 19, hidden-object
 audience change day 20. Mid-unit assessment day 15 (describe a new object), with ten minutes of regrouping on day 16.
 End-of-unit assessment days 28 and 29, respond day 30. Candidates settled: California 1.26 (all four domains) on days
 4, 19; PRIME Match.LE on day 28; bar item 12 oral self-check day 22; 0 days added.
 
 ### Unit 2. Weather stories
-Days 31 to 61, weeks 7 to 13. Bridge: ELA reads its weather stories from day 49, so days 31 to 48 use class events and
+Days 31 to 61, weeks 7 to 13. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SI Narrate after band day 42. LA Narrate after band day 47. Bridge: ELA reads its weather stories from day 49, so days 31 to 48 use class events and
 ELA unit 1's toy story. Arc: two-step class telling (SI Narrate), story map (day 35), story stages named (day 36), past
 tense and "and then" (days 38 to 41), audience change (days 42 and 43), feeling words, weather story taken apart from
 day 49, own story with a character from day 52. Mid-unit assessment day 46. End days 59 and 60, respond 61. Candidates
 settled: PRIME Depth.KLU day 36; bar item 12 self-check page first use day 56; 0 days added.
 
 ### Unit 3. Weather and living things
-Days 62 to 85, weeks 13 to 17. Host: science K weather watch (retrieved), then living things from day 73. Day 63
+Days 62 to 85, weeks 13 to 17. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Inform after band day 69. Host: science K weather watch (retrieved), then living things from day 73. Day 63
 retrieves unit 1's text map; SI Narrate review day 66 (three parts, one step harder than unit 2); "because" begun day
 68. End days 83 and 84, respond 85 (see For the lead, item 1). Candidates settled: bar item 10 family audience day 80;
 PRIME Breadth.LE on the end-of-unit assessment; 0 days added. Its record is carried unscored into the mid-year check.
@@ -58,13 +58,13 @@ PRIME Breadth.LE on the end-of-unit assessment; 0 days added. Its record is carr
 Days 86 and 87 (week 18), respond day 88. See "Course-level checks".
 
 ### Unit 4. Pushes, pulls and the sun
-Days 89 to 113, weeks 18 to 23. Hosts: science K pushes and pulls (retrieved), sun from day 100. Arc: how-to and why
+Days 89 to 113, weeks 18 to 23. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Explain after band day 97. SI Explain after band day 104. Hosts: science K pushes and pulls (retrieved), sun from day 100. Arc: how-to and why
 (SI Explain), recount of the push test (SI Narrate review day 92), cause chain (day 94), "When ___, ___ because ___"
-(day 95), comparing two tries, sun and shade from day 100, first application day 103. End days 111 and 112, respond 113.
+(day 95), comparing two tries, sun and shade from day 100, partner explanation on day 103. End days 111 and 112, respond 113.
 Candidates settled: California 3.3 language or learning need note day 89; PRIME Depth.ELD day 95; 0 days added.
 
 ### Unit 5. Helpers and work
-Days 114 to 135, weeks 23 to 27. Host: social studies K doing our part, then goods and services from day 122 (no prices
+Days 114 to 135, weeks 23 to 27. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Inform after band day 118. SI Argue after band day 125. Host: social studies K doing our part, then goods and services from day 122 (no prices
 or coins). Arc: helper descriptions on the text map, SI Argue choice with a reason (day 120), claim chart (day 124),
 practice vote (day 125), class vote (day 128). End days 133 and 134, respond 135. Candidate settled: bar item 4 class
 vote days 125 and 128; 0 days added. Its record is carried unscored into the year-end check.
@@ -73,31 +73,31 @@ vote days 125 and 128; 0 days added. Its record is carried unscored into the yea
 Days 136 and 137 (week 28), respond day 138.
 
 ### Unit 6. Shapes and groups
-Days 139 to 160, weeks 28 to 32. Host: math K solid shapes and comparing groups (within 20). SI Argue review day 147
+Days 139 to 160, weeks 28 to 32. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. MA Inform after band day 145. Host: math K solid shapes and comparing two groups (at most 10 objects in each). SI Argue review day 147
 (defend a sort). End days 158 and 159, respond 160; the record goes on to grade 1. Candidate settled: PRIME
 Match.ELD.2-5 day 149 and the end task; 0 days added.
 
 ## Grade 1
 
 ### Unit 7. Tools and fact pages
-Grade 1 days 1 to 24 (band 161 to 184), weeks 1 to 5. Host: ELA grade 1 unit 1. "Tell and ask" days 1 to 3; day 2
-retrieves kindergarten's topic and two facts. Heading, caption, closing; two-step directions (SI Inform). First
-application day 15, audience change days 16 and 17. End days 22 and 23, respond 24. Candidate settled: bar item 3 (text,
+Grade 1 days 1 to 24 (band 161 to 184), weeks 1 to 5. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. LA Inform after band day 171. SI Inform after band day 176. Host: ELA grade 1 unit 1. "Tell and ask" days 1 to 3; day 2
+retrieves kindergarten's topic and two facts. Heading, caption, closing; two-step directions (SI Inform). Partner
+fact page on day 15, audience change days 16 and 17. End days 22 and 23, respond 24. Candidate settled: bar item 3 (text,
 sentence, word) days 5, 6, 9; 0 days added.
 
 ### Unit 8. Stories with a lesson
-Days 25 to 46 (band 185 to 206), weeks 5 to 10. Bridge: days 25 to 33 use the class event and unit 1's characters; the
+Days 25 to 46 (band 185 to 206), weeks 5 to 10. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. LA Narrate after band day 196. SI Narrate has no scheduled Application in this unit and uses the picture word bank alone at rehearsal on band day 203. Bridge: days 25 to 33 use the class event and unit 1's characters; the
 ELA tale from day 34. Day 26 retrieves kindergarten narrate. Lesson as a story stage day 35. End days 44 and 45 (Aesop,
 "The Bear and the Two Travelers", retold), respond 46. Candidate settled: PRIME Depth.KLU day 35; 0 days added.
 
 ### Unit 9. Fair choices
-Days 47 to 66 (band 207 to 226), weeks 10 to 14. Hosts: social studies grade 1 leaders and choosing together. Day 48
+Days 47 to 66 (band 207 to 226), weeks 10 to 14. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Argue after band day 215. SI Argue after band day 218. Hosts: social studies grade 1 leaders and choosing together. Day 48
 retrieves kindergarten's vote and helper descriptions. Fact and opinion, "should ... because / so", claim chart fed by a
 text map, group agreement day 58, class vote day 60. End days 64 and 65, respond 66. Candidate settled: bar item 4 day
 58; 0 days added.
 
 ### Unit 10. Sound and light
-Days 67 to 85 (band 227 to 245), weeks 14 to 17. Days 67 to 78 sound, light from day 79. Day 68 retrieves the
+Days 67 to 85 (band 227 to 245), weeks 14 to 17. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Explain after band day 233. SI Explain after band day 236. Days 67 to 78 sound, light from day 79. Day 68 retrieves the
 kindergarten cause chain. End days 83 and 84, respond 85 (it also reteaches the review forms this tight unit left
 there). Carried unscored into the mid-year check.
 
@@ -105,12 +105,12 @@ there). Carried unscored into the mid-year check.
 Days 86 and 87 (week 18), respond day 88.
 
 ### Unit 11. Land, water and roles
-Days 89 to 112 (band 249 to 272), weeks 18 to 23. Host: social studies grade 1 maps and places. Day 90 retrieves
+Days 89 to 112 (band 249 to 272), weeks 18 to 23. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Inform after band day 253. Host: social studies grade 1 maps and places. Day 90 retrieves
 kindergarten helpers; heading and caption return day 96 (unit 7); SI Narrate review day 98 (four steps). End days 110
 and 111, respond 112. Candidate settled: PRIME Match.ELD.2-5 day 102 and the end task; 0 days added.
 
 ### Unit 12. Parents, young and the sky
-Days 113 to 135 (band 273 to 295), weeks 23 to 27. Days 113 to 117 work on retrieved likeness and sky patterns; signal
+Days 113 to 135 (band 273 to 295), weeks 23 to 27. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Inform after band day 277. Days 113 to 117 work on retrieved likeness and sky patterns; signal
 and response from day 118 (animals and plants only, never "How are you like your parents?"). SI Explain review day 123.
 End days 133 and 134, respond 135. Candidate settled: bar item 11 day 126; 0 days added. Carried unscored into the
 year-end check.
@@ -119,29 +119,29 @@ year-end check.
 Days 136 and 137 (week 28), respond day 138.
 
 ### Unit 13. Shapes and charts
-Days 139 to 160 (band 299 to 320), weeks 28 to 32. Host: math grade 1 geometry and the three-category chart. SI Argue
+Days 139 to 160 (band 299 to 320), weeks 28 to 32. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. MA Inform after band day 303. Host: math grade 1 geometry and the three-category chart. SI Argue
 review day 147. End days 158 and 159, respond 160; the record goes on to grade 2. Candidate settled: PRIME Depth.LE day
 149 and the end task; 0 days added.
 
 ## Grade 2
 
 ### Unit 14. Schools and paragraphs
-Grade 2 days 1 to 19 (band 321 to 339), weeks 1 to 4. Host: ELA grade 2 unit 1. "Tell, answer, retell" days 1 and 2
+Grade 2 days 1 to 19 (band 321 to 339), weeks 1 to 4. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. LA Inform after band day 329. SI Inform after band day 332. Host: ELA grade 2 unit 1. "Tell, answer, retell" days 1 and 2
 (and day 16); day 2 retrieves grade 1's fact page. Topic sentence, "also", "another", conclusion. End days 17 and 18,
 respond 19. Candidate settled: bar item 3 (paragraph) days 3 and 9; 0 days added.
 
 ### Unit 15. Explaining strategies
-Days 20 to 38 (band 340 to 358), weeks 4 to 8. Host: math grade 2 adding and subtracting within 100. Day 21 retrieves
+Days 20 to 38 (band 340 to 358), weeks 4 to 8. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. MA Explain after band day 344. SI Explain after band day 349. Host: math grade 2 adding and subtracting within 100. Day 21 retrieves
 grade 1 explain and chart facts; "so" between steps day 22. End days 36 and 37 (spot the skipped step), respond 38.
 Candidate settled: PRIME Depth.ELD day 22; 0 days added.
 
 ### Unit 16. Using the land
-Days 39 to 58 (band 359 to 378), weeks 8 to 12. Bridge days 39 to 44 on social studies unit 2's maps; living with the
+Days 39 to 58 (band 359 to 378), weeks 8 to 12. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Explain after band day 366. Bridge days 39 to 44 on social studies unit 2's maps; living with the
 land from day 45. Day 40 retrieves grade 1 place descriptions; the chain of steps returns from unit 15 (day 44); SI
 Inform review day 47. End days 56 and 57, respond 58. Candidate settled: PRIME Breadth.KLU days 49 to 55; 0 days added.
 
 ### Unit 17. Materials and changes
-Days 59 to 80 (band 379 to 400), weeks 12 to 16. Hosts: science grade 2 materials, then heating and cooling from day 65
+Days 59 to 80 (band 379 to 400), weeks 12 to 16. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Explain after band day 383. SC Argue after band day 390. Hosts: science grade 2 materials, then heating and cooling from day 65
 (host data and photos only; no testing in ELD). Two rows: SC Explain, then SC Argue from day 65 ("the data shows"). SI
 Argue review day 68. End days 78 and 79, respond 80. Candidate settled: bar item 9 day 65; 0 days added. Carried
 unscored into the mid-year check.
@@ -150,12 +150,12 @@ unscored into the mid-year check.
 Days 81 and 82 (week 17), respond day 83.
 
 ### Unit 18. Comparing numbers
-Days 84 to 105 (band 404 to 425), weeks 17 to 21. Host: math grade 2 numbers to 1,000. Day 85 retrieves grade 1
+Days 84 to 105 (band 404 to 425), weeks 17 to 21. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. MA Argue after band day 408. Host: math grade 2 numbers to 1,000. Day 85 retrieves grade 1
 claims; answering a claim days 90 and 91. End days 103 and 104, respond 105. Candidate settled: PRIME Depth.KLU day 90;
 0 days added.
 
 ### Unit 19. Two accounts
-Days 106 to 132 (band 426 to 452), weeks 22 to 27. Host: social studies grade 2 people on the move (two accounts day
+Days 106 to 132 (band 426 to 452), weeks 22 to 27. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Argue already uses the chart alone (first Application on band day 435). SI Argue after band day 436. Host: social studies grade 2 people on the move (two accounts day
 107; ELA opinion from 119). Sensitive: the family note previews it and offers the alternative pair (two class reports of
 one field day); no student is asked about their own arrival. Mid-unit assessment day 118 (a claim from one source).
 End days 130 and 131, respond 132. Candidate settled: bar item 10 day 123; 0 days added. Carried unscored into the
@@ -165,7 +165,7 @@ year-end check.
 Days 133 and 134 (week 27), respond day 135.
 
 ### Unit 20. Fables and folktales
-Days 136 to 160 (band 456 to 480), weeks 28 to 32. Host: ELA grade 2 unit 4's fables and folktales. Day 137 retrieves
+Days 136 to 160 (band 456 to 480), weeks 28 to 32. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. LA Narrate after band day 463. SI Narrate after band day 471. Host: ELA grade 2 unit 4's fables and folktales. Day 137 retrieves
 grade 1's story with a lesson. Problem and solution, irregular past. End days 158 and 159 (Aesop, "The Fox and the
 Goat", retold), respond 160; the record goes on to grade 3, which owns these ids.
 

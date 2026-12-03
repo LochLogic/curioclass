@@ -64,7 +64,7 @@ line for each owned one in data/standards/ncdg-2024-words.txt.
 | Course | Clusters | Practices | Plan and tasks |
 |---|---|---|---|
 | Career Exploration, typically grade 8 | All 14 clusters surveyed, with a sub-cluster in each studied through real jobs and data | All 12 introduced, each practiced in a task | An interest and strengths inventory, a first education and career plan, a job study with labor market figures, a short interview practice |
-| Career Pathways, typically grade 10 | Three clusters per student, studied at sub-cluster depth: two shared clusters the class chooses and one of the student's own through a self-guided packet, narrowing to one sub-cluster and one named job, with its program of study (courses, training, credentials) | All 12 practiced on field tasks | A study in depth of the student's chosen job, a full plan to its first credential, a resume, a mock interview, a portfolio, an applied project from the chosen job's field defended with data |
+| Career Pathways, typically grade 10 | Three clusters per student on the 96-session path or two on the 64-session path, studied at sub-cluster depth: the shared cluster or clusters chosen by the class and one of the student's own through a self-guided packet, narrowing to one sub-cluster and one named job, with its program of study (courses, training, credentials) | All 12 practiced on field tasks | A study in depth of the student's chosen job, a full plan to its first credential, a resume, a mock interview, a portfolio, an applied project from the chosen job's field defended with data |
 
 Settled 2026-11-16 (Cory, Desk card q-later-cs-career-library): each course is one year (Career Exploration in
 grade 7 or 8, Career Pathways in grade 9 or 10), at two or three sessions a week. The typical grades are 8 and 10
@@ -73,15 +73,15 @@ grade 7 or 8, Career Pathways in grade 9 or 10), at two or three sessions a week
 **Pathways' width** (Cory, 2026-11-21: go broad, so students see more of what is open to them, even though it is
 harder to keep current; Cory, 2026-11-22, Desk q-prog-cte-1: the class studies two clusters together and each
 student adds one of their own). Pathways builds field tasks and a dated data sheet for all 14 clusters. Each student
-meets three: two shared clusters the class chooses together, and one cluster of the student's own, any of the other
-twelve, through a self-guided packet. Any of the 72 sub-clusters stays open through its cluster's field tasks, the
+on the 96-session path meets three: two shared clusters the class chooses together, and one cluster of the student's own, any of the other
+twelve clusters on the full path or thirteen on the short path, through a self-guided packet. Any of the 72 sub-clusters stays open through its cluster's field tasks, the
 packet and the course's task template. Each data sheet carries its date and a line telling the teacher to check the
 figures that year. Each training route on a job card is checked against the federal job outlook handbook's typical
 entry level for that school year.
 
 **Broad to narrow** (Cory, 2026-11-22, Desk q-prog-cte-1: students should be able to follow their interests from very
 broad to narrow jobs; the path is ours, untested). Every student goes from a cluster, to a sub-cluster, to one named
-job studied in depth. From any of their three clusters the student picks one sub-cluster, then one named job in it,
+job studied in depth. From any cluster studied on their path the student picks one sub-cluster, then one named job in it,
 the job they choose, and studies its tasks, its training route and its pay and outlook figures (each with its source
 and year), with one plan step toward it. The full plan (`g10-all2-full-plan`) narrows to that job's first credential,
 and the applied project (`g10-prac-12-academic-skills`) takes its problem from that job's field. No job is the default,
@@ -94,7 +94,7 @@ model, so a packet stands alone for each of the 14 clusters. The frame sets pack
 in its own packets at once, and check-in days within them, when the teacher meets each student briefly (the step
 done, one figure, the next step, logged on the packet's check-in line). Skill days (resume, interview, the plan) and
 the applied project are whole-class. On the 64-session short path the class studies one shared cluster instead of
-two and keeps the own-cluster packet and the path to a named job. A frame may change the split with a reason.
+two and keeps the own-cluster packet, chosen from the other thirteen. On either path compare at least two jobs, chart their data and select one job from a studied cluster. A frame may change the split with a reason.
 
 **Course list** (settled by the expert reader, 2026-11-20). Two courses: `cte-explore` (grades 6 to 8 in the
 catalogue, typical grade 8) and `cte-pathways` (grades 9 to 12, typical grade 10). The catalogue's typical grades are
@@ -112,7 +112,7 @@ sub-clusters, one per cluster, fixed in the frame (Cory, 2026-11-21: a smaller n
 given somewhere). Pathways gives the breadth: it owns the other 58 sub-clusters, each met through its cluster's field
 tasks and data sheet, so no sub-cluster is excluded (Cory, 2026-11-21). Owned here
 means the course supplies each sub-cluster's teaching, task and check for the students who meet its cluster, shared
-or through the packet; one student meets the sub-clusters of their three clusters ("Pathways' width"), and the course
+or through the packet; one student meets the sub-clusters of the clusters studied on their path ("Pathways' width"), and the course
 page says so. The 12 practices
 are owned by Exploration, where each is first taught in a task, and Pathways carries each as a `~` row with the field
 task that practices it at higher demand. Placement rule for the learner goals (Cory, 2026-11-21, Desk q-fix-career-1),
@@ -186,11 +186,11 @@ The course page says this plainly. A school adds:
 - Learner-goal indicators written only for adults already at work: CD3.R6, CD4.R7, CD5.R1, CD5.R2, CD5.R3, each with
   its reason (section 3, "Learner goal placement"). The guidelines' Social Emotional Learning goals are leans, not
   owned (section 2).
-- What a school or family may leave out (Cory, 2026-11-21, Desk q-fix-career-1), as for SEL, physical education
-  and the arts: a unit on a sensitive sub-cluster (Military and National Security, Behavioral and Mental Health,
+- Sensitive activities a school, family or student 18 or older may leave out (Cory, 2026-11-21, Desk q-fix-career-1), as for SEL, physical education
+  and the arts: a session or packet step on a sensitive sub-cluster (Military and National Security, Behavioral and Mental Health,
   Emergency Response, Judicial Systems, Public Safety, Resource Extraction). Every cluster has other sub-clusters, so
-  a swap to one of the same cluster is offered; leaving out a unit means the course page and the unit's family note
-  name its ids as not claimed that year.
+  the note goes to the family, or directly to students 18 or older who make their own choice, before the activity. Offer another task in the same cluster and continue the other sessions. The course page and family note
+  name the omitted skill ID as unclaimed for the affected student or class. School rules apply.
 
 ## 6. Sensitive ground
 

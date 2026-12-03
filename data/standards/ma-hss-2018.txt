@@ -470,7 +470,7 @@ MA.USI.T1.3	Explain Britain's colonial policies, such as the Proclamation of 176
 MA.USI.T1.4	Describe Patriot responses to British taxation, such as "no taxation without representation," the Sons of Liberty and the Boston Tea Party, and the roles of Massachusetts people.
 MA.USI.T1.5	Explain the Declaration of Independence's main argument, the reasons for seeking independence, and its ideas on equality, liberty, natural rights and the rule of law.
 MA.USI.T1.6	Describe the key battles of the Revolution, such as Lexington, Concord, Saratoga and Yorktown, the Valley Forge encampment, and key Continental Army leaders and participants.
-MA.USI.T1.7	Explain why the Articles of Confederation were adopted in 1781, evaluate their weaknesses and failure, and show how Shays' Rebellion led to the Constitutional Convention.
+MA.USI.T1.7	Explain why Congress adopted the Articles of Confederation in 1777 and how final state ratification brought them into force in 1781. Evaluate their weaknesses and failure, and show how Shays' Rebellion led to the Constitutional Convention.
 MA.USI.T1.8	Describe the Constitutional Convention, the roles of figures like Franklin, Hamilton, Madison and Washington, and the conflicts and compromises over representation, slavery, the executive and ratification.
 MA.USI.T2	Democratization and expansion
 MA.USI.T2.1	Evaluate the major policies and political developments of the Washington, Adams and Jefferson presidencies and their effects on federal power and foreign policy, including the first political parties.

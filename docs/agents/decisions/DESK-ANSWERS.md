@@ -2573,3 +2573,22 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   with the report, and the contributor's own read must pass again first. The 19 Arts and Music progression slices read
   before the rule were carried as final (`chain.py carry`); Music 3 to 5, which Claude's spot check failed, waits for
   its final read. Edited in place: AGENTS.md ("Course chain"), CONTRIBUTING.md ("Arts and Music chain work").
+
+## 2026-12-03: Moved, not changed; one more Codex week before the rollout (Lemay, in threads)
+
+- Renumbered days keep their reads when their text, the `day:` line left out, matches a read on file (stamps.csv
+  `keys`), chosen over a rule against renumbering (PR #355). Stage by stage shows one cell per read unit (PR #354).
+  Edited in place: AGENTS.md ("Reads and stamps").
+- The gate enforces trusted final reads for Arts and Music only. One more Codex week runs first, top down through the
+  runner script with no GitHub issue steps outside Arts and Music; Claude still does every final read, outside the
+  gate. After that week the open-issue workflow and the gated final read roll out to every subject, opening only each
+  course's workable layer and carrying the existing greens over. Edited in place: AGENTS.md ("Reads and stamps"),
+  docs/HANDOFF.md.
+- The daily triage check of outside issues is on hold until there are outside workers.
+
+## 2026-12-03: Contributor pull requests turn on auto-merge and batch stamp rows (the lead)
+
+- Every read appends to stamps.csv, so one pull request per read conflicts with the next, and with a 25-minute gate
+  Gemini's chained pull requests (#357 to #378) waited for hours. Workers with write access turn on auto-merge when
+  they open a pull request and file reads that are ready together in one pull request. Edited in place:
+  CONTRIBUTING.md (steps 7 and "Filing a read").

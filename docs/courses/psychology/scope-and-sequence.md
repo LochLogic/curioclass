@@ -55,7 +55,7 @@ Arc: transduction and receptors, psychophysics on a class task, vision and heari
 
 Arc: states of consciousness and implicit processing, meditation and hypnosis, the circadian rhythm and the teenage shift, sleep stages, theories of sleep and dreams, sleep disorders, then drug categories and effects and drug action at the synapse with addiction through the biopsychosocial model. Sleep follows consciousness because it is the state students know best; drugs come last so they build on the synapse and the sleep-wake systems.
 
-- Readiness: none (bio-homeostasis-feedback is retrieved on day 39). The family note for the drug days goes home on day 42.
+- Readiness: none (bio-homeostasis-feedback is retrieved on day 39). Give the notice for the drug days on day 42. For a student under 18, use the school's family-notice process. A student 18 or older receives the notice directly and makes their own leave-out or consent choice under school rules.
 - End-of-unit assessment, day 45: an unseen sleep record or sleep study, drug items on made-up people only. Respond day 46.
 - Candidate: the teenage sleep shift and school start times, kept, 0 added days, inside CON.2.1 on day 39.
 
@@ -77,7 +77,7 @@ Arc: encoding, storage and retrieval on a neutral word-list task, the memory sys
 
 ## Unit 7. Thinking and language (days 63 to 71, weeks 13 to 15)
 
-Arc: concepts and schemas, problem solving and decisions, the biases, convergent and divergent thinking with framing and anchoring, then language structure with signed languages, language and thought with acquisition, and the brain's language areas. Thinking builds on unit 6's schemas; language closes the unit because it ties back to unit 2's brain areas.
+Arc: concepts and schemas, problem solving and decisions, the biases, convergent and divergent thinking with framing and anchoring, then language structure with signed languages, language and thought with acquisition, and the brain's language areas. Retrieve reconstructive memory from unit 6. Introduce schema on day 63 as an organized framework of knowledge and apply it to a new judgment. Language closes the unit because it ties back to unit 2's brain areas.
 
 - Readiness: none.
 - End-of-unit assessment, day 70: an unseen judgment study and decision and language items invented for practice. Respond day 71.
@@ -107,7 +107,7 @@ Arc: biology and environment together with continuity and stability, the designs
 
 Arc: influences on motivation (drive reduction, arousal, incentives, the hierarchy of needs), culture, achievement and affiliation, hunger and sexual motivation as biology and research, intrinsic and extrinsic motivation and self-determination beside growth mindset on its evidence; then emotion's parts and theories, basic-emotion research from two studies the student weighs, facial feedback with its replications, culture and gender in expression, and negative and positive emotions. Motivation comes first because emotion's theories use arousal.
 
-- Readiness: none. The family note for day 95 goes home on day 93.
+- Readiness: none. Give the notice for day 95 on day 93. For a student under 18, use the school's family-notice process. A student 18 or older receives the notice directly and makes their own leave-out or consent choice under school rules.
 - End-of-unit assessment, day 102: one unseen study with its replication record and a prompt for each of the 12 targets. Respond day 103.
 - Candidate: growth mindset with its small and mixed effects, kept, 1 day (day 96), inside MOT.2.2; the day also holds intrinsic and extrinsic motivation and self-determination (MOT.1.1), moved from the crowded day 93 (the unit plan confirms the fit).
 
@@ -131,7 +131,7 @@ Arc: attribution, attitudes and dissonance, stereotypes and implicit bias with t
 
 Arc: culture defined, culture and identity, acculturation, power and privilege, measured effects with theme D, then sex, gender identity and orientation, and minority stress with the 1973 history. The culture rows come first and build on unit 12's prejudice; the gender rows follow so minority stress closes the unit and hands on to unit 14.
 
-- Readiness: none. Counselor told and family note sent on day 121.
+- Readiness: none. Tell the counselor and give the unit 13 notice on day 121. For a student under 18, use the school's family-notice process. A student 18 or older receives the notice directly and makes their own leave-out or consent choice under school rules.
 - End-of-unit assessment, day 129: an unseen study of culture or identity; no item asks about the student's identity. Respond day 130.
 - Candidate: acculturation and bicultural identity, kept, 1 day (day 124), inside MCG.1.2.
 
@@ -148,7 +148,7 @@ Arc: stress as a response, its sources, its health results, coping, resilience w
 
 Arc: what counts as a disorder and culture's part, the medical and biopsychosocial models, stigma and effects with dated prevalence, classification and why diagnosis is hard, then the main categories on four days (anxiety, obsessive-compulsive and trauma; mood; schizophrenia, dissociative and personality; eating and neurodevelopmental). Perspectives and classification come before categories so no symptom is met without the limits of a label.
 
-- Readiness: none. Counselor told and family note sent on day 140.
+- Readiness: none. Tell the counselor and give the unit 15 notice on day 140. For a student under 18, use the school's family-notice process. A student 18 or older receives the notice directly and makes their own leave-out or consent choice under school rules.
 - End-of-unit assessment, day 149: an unseen study of diagnosis or prevalence, items on made-up people, never a diagnosis. Respond day 150.
 - Candidate: neurodevelopmental disorders and neurodiversity views, kept, 0 added days, inside DIS.2.3 on day 148.
 

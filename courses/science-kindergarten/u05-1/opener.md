@@ -36,4 +36,4 @@ The teacher checks every surface with the back of a hand before any child does, 
 
 ## Supplies
 
-Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, hand wipes. A room with nothing uses the morning reserve cards (published bus-stop records) and a lamp shadow over the toy animal, and says so aloud.
+Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, hand wipes. A room with nothing uses the morning bus-stop cards for the slide or bench example, dated records of the four named materials for the sample comparisons, and a lamp shadow over the toy animal, and says so aloud.

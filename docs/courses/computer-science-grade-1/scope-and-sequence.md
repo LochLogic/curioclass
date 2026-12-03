@@ -118,7 +118,7 @@ step-card comes first.
 
 **Assessments.** No readiness check. End-of-unit, day 21: lay out block cards for a new given plan (E1-PRO-PD-04,
 the laid-out program is the product), circle and move the first wrong block (E1-PRO-TR-07), a new changes-or-stays
-sort of worded picture cards (temperature, score, height, time, name, birthday), each word read aloud, with the word
+sort of worded picture cards (temperature, score, height, time, date of birth, number of sides on this triangle), each word read aloud, with the word
 on one changing card circled (E1-PRO-VD-05, which asks for terms); spoken, what a new event program does when tapped, block by block
 (E1-PRO-RD-06). Response time: respond day 22.
 
@@ -133,8 +133,8 @@ Owns g1-two-kinds-data and g1-data-questions (E1-DAT-DC-08, E1-DAT-DI-09, E1-DAT
 measuring, watching and asking (day 23); groups answer the plant question with the mix (day 24, make). Then the
 questions themselves (day 25): questions we answer by collecting data, counting, measuring, looking or asking everyone
 (which window do most of us like best), and questions answered another way, by one person's own idea or feeling
-(which window do I like best), imagination or asking someone who knows. A class survey of feelings is data, as in
-kindergarten and day 23; one person's feeling is not. Then questions people in the school and
+(which window do I like best), imagination or asking someone who knows. I can say which window I like by choosing one.
+If the class records my choice, it is one answer in the class data. To find which window our class likes most, we collect and compare choices across the class. Then questions people in the school and
 town ask to meet a need, who each helps and how one word changes it (day 26). **Why this order:** collecting first
 gives children the experience the question sort needs; the community questions build on the sort.
 

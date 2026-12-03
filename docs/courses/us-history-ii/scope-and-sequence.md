@@ -20,10 +20,10 @@ Settled rule 1: a row used the year before (US History I) or earlier this year (
 | 4 | Day 41, last ten minutes: wh2-totalitarian-regimes, wh2-road-to-war, wh2-wwii-war-and-diplomacy, wh2-holocaust; reteach station day 44, targeted support days 46 and 51 | Day 42: us1-wwi |
 | 5 | Day 56, last ten minutes: wh2-atomic-bombs; reteach station day 61 | Day 57: us1-women-work-suffrage, us1-immigration |
 | 6 | Day 66, last ten minutes: wh2-cold-war-blocs; reteach station day 68 | Day 75: wh2-industrial-cities (US History I used it) |
-| 7 | none | Day 86: ss8-civil-rights-laws (Government's unit 2 checked it this fall), us1-civil-rights-1900s, us1-jim-crow; day 93: us1-reconstruction |
+| 7 | If Government unit 2 has not checked this learner, score day 86 for readiness and repair a missed law/enforcement distinction on day 87. | Day 86: ss8-civil-rights-laws if already checked, plus us1-civil-rights-1900s and us1-jim-crow for everyone. Day 93: us1-reconstruction |
 | 8 | Day 102, last ten minutes: wh2-cold-war-world; reteach station day 104 | none |
 | 9 | Day 113, last ten minutes: ss8-protest-change, wh2-decolonization; reteach station day 115 | Day 116: us1-native-west; day 120: us1-reform-movements |
-| 10 | none | Day 130: wh2-soviet-collapse (Economics' unit 1 readiness check checked it this spring) |
+| 10 | If Economics unit 1 has not checked this learner, score day 130 for readiness and give the ten-minute causal-card repair for a miss. | Day 130: wh2-soviet-collapse if already checked |
 | 11 | Day 134, last ten minutes: wh2-terrorism; reteach station day 140 | Day 136: us1-immigration |
 | 12 | none | Day 148: us1-research-inquiry, us1-argument-writing |
 
@@ -48,7 +48,7 @@ Each end-of-unit assessment is a composite: an unseen task for what one sitting 
 
 ## Unit 1. The economic toolkit (days 1 to 12, weeks 1 to 3)
 
-**Topics taught:** scarcity and trade-offs; the goals of economic policy and why they conflict; supply and demand on a simple graph and what moves it; profit and risk; financial markets, investment and a made-up asset tracked on paper; asset prices and returns; national income, employment and prices with GDP and supplied indicators; banks and the panics of 1907, 1933 and 2008; the Federal Reserve since 1913, its structure and tools; wars and technologies in business cycles (the Civil War, canals and railroads, the space age, the internet); government's roles in a market economy; fiscal and monetary policy in the 1930s, 1970s and 2008 (first pass).
+**Topics taught:** scarcity and trade-offs; the goals of economic policy, why they conflict and how two systems give them different weight; supply and demand on a simple graph and what moves it; profit and risk; financial markets, investment and a made-up asset tracked on paper; asset prices and returns; national income, employment and prices with GDP and supplied indicators; banks and the panics of 1907, 1933 and 2008; the Federal Reserve since 1913, its structure and tools; wars and technologies in business cycles (the Civil War, canals and railroads, the space age, the internet); government's roles in a market economy; fiscal and monetary policy in the 1930s, 1970s and 2008 (first pass).
 
 Arc: six toolkit days (choice, goals with government's roles as the categories policies fall into, the graph, profit and investment, asset prices tracked across several years of a made-up series, the whole economy), then four on money and government (banks and panics, the Fed, business cycles, policy at work and an argument on who should steer). The tools come before the history that uses them; the Fed follows the panics that made it.
 
@@ -92,7 +92,7 @@ Arc: four days from isolation to Pearl Harbor, four on the war's course (map, ro
 
 ## Unit 5. The home front and the bomb (days 57 to 66, weeks 12 to 14)
 
-**Topics taught:** wartime growth and the second Great Migration; Randolph and the 1941 order; women in munitions and military jobs and the first programmers; the incarceration of Japanese Americans and Japanese Canadians, Korematsu and its 2018 repudiation, the 1988 redress; two wars and civil rights demands; the Bracero program and the Zoot Suit riots; the bomb's domestic decision record, survivors' accounts, the nuclear debate to the early 1960s and the 1995 exhibit dispute.
+**Topics taught:** wartime growth and the second Great Migration; Randolph and the 1941 order; women working in munitions, women serving in uniform as clerks and nurses, and women in civilian defense roles, including ferry pilots and early ENIAC programmers; the incarceration of Japanese Americans and Japanese Canadians, Korematsu and its 2018 repudiation, the 1988 redress; two wars and civil rights demands; the Bracero program and the Zoot Suit riots; the bomb's domestic decision record, survivors' accounts, the nuclear debate to the early 1960s and the 1995 exhibit dispute.
 
 Arc: four home front days, three on the bomb, then the argument on what winning cost. The home front closes the war at home; the nuclear debate hands to the Cold War.
 
@@ -116,11 +116,11 @@ Day 84 is the mid-year checkpoint after unit 6, on units 1 to 6, weighted to 4 t
 
 ## Unit 7. The civil rights movement and its laws (days 86 to 102, weeks 18 to 21)
 
-**Topics taught:** the movement's roots and goals; King, Parks, Baker, Hamer, Malcolm X; the NAACP, SNCC and CORE; Mendez v. Westminster and Mexican American civil rights; Brown, Massive Resistance and Emmett Till; Montgomery, Little Rock and Eisenhower's record; nonviolence, Gandhi, the sit-ins and Freedom Rides; Birmingham, the March on Washington, Selma and King's assassination; how the 1964 and 1965 acts were won; demographic data from 1964 to 2010; fair housing, affirmative action and the 2023 ruling, Shelby County, the Warren Court in brief; gaps in education, health, wealth and incarceration and Obama's election; Massachusetts leaders, METCO and the 1974 Boston order; Detroit, Denver and Charlotte compared.
+**Topics taught:** the movement's roots and goals; King, Parks, Baker, Hamer, Malcolm X; the NAACP, SNCC and CORE; Mendez v. Westminster and Mexican American civil rights; Brown, Massive Resistance and Emmett Till; Montgomery, Little Rock and Eisenhower's record; nonviolence, Gandhi, the sit-ins and Freedom Rides; Birmingham, the March on Washington, Selma and King's assassination; how the 1964 and 1965 acts were won; demographic data from 1964 to 2010; fair housing, affirmative action and the 2023 ruling, Shelby County, the Warren Court in brief; gaps in education, health, wealth and incarceration and Obama's election; Massachusetts leaders, voluntary METCO, the 1974 Boston order and Springfield's separate state-law case; Detroit, Denver and Charlotte compared.
 
 Arc: seven days on the movement (roots, people, Mendez, Brown, Montgomery, nonviolence, the great campaigns), four on its laws and what followed in data, three on the Boston case beside other regions, and the argument. The movement first, then its laws, then a Northern case, so the law is read as the movement's result and its limits.
 
-- Readiness: none. Day 86 opens with a retrieval task on civil rights law (ss8-civil-rights-laws, checked in Government's unit 2 this fall), early organizing and Jim Crow.
+- If Government unit 2 has not checked this learner, score day 86 for readiness and repair a missed law/enforcement distinction on day 87. Otherwise retrieve civil rights law. Everyone retrieves early organizing and Jim Crow.
 - End-of-unit assessment, day 101: an unseen protest document and an unseen court excerpt, with day 94's data reading, day 99's comparison and day 100's argument scored and a short prompt on each lettered part. Respond day 102.
 - Candidate: Mendez v. Westminster, kept, 1 day (day 88). The Warren Court rulings, kept in brief inside the T4.9 day (day 95), 0 added days.
 
@@ -150,7 +150,7 @@ Arc: three survey days (women's and LGBTQ movements; disability and environmenta
 
 Arc: two days on liberalism, the 1970s as the hinge, two on conservatism, a day weighing both, then three on the Cold War's end. Each tradition is explained in terms its supporters accept before it is weighed. Part of day 128 goes to each student's capstone source set.
 
-- Readiness: none. Day 130 opens the Cold War's end with a retrieval task on the Soviet collapse (Economics' unit 1 readiness check checked it this spring; the items are printed for a student not taking Economics).
+- If Economics unit 1 has not checked this learner, score day 130 for readiness and give the ten-minute causal-card repair for a miss. Otherwise retrieve the Soviet collapse. Supply the printed items on either route.
 - End-of-unit assessment, day 133: two unseen sources, one liberal and one conservative, then a causal judgment on the Cold War's end from internal and external evidence. Respond day 134.
 - Paired with ELA 12: day 132's exit routine adds one source that argues against the capstone claim to the shared set.
 - Candidate: the 1970s, kept, 1 day (day 126).

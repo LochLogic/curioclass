@@ -1,52 +1,65 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-02 (Codex pool spent; clean slate for the reset). The reasons behind decisions are in the decision log,
+Where the work stands and what to do next, as of 2026-12-03 (Codex paused after the rubric rewrite; Arts and Music frames at final read). The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
-## State now (re-baselined 2026-12-01)
+## State now (re-baselined 2026-12-03)
 
-The older dated entries are in [reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md).
+The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and
+[reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md).
 
 - **How work lands.** Nothing pushes to main. Units are claimed with a `unit/<course>-uNN` branch, lanes push
-  `lane/<subject>` and `lane/sections-<subject>`, other lead work goes on `lead/<topic>`; each merges by pull request
-  once its `gate` check shows 0 new failures (AGENTS.md, "Who commits"). The lead merges with admin override.
-  New orphans never fail the gate. Every passing push to main deploys (.github/workflows/site.yml); no course is
+  `lane/<subject>` and `lane/sections-<subject>`, other lead work goes on `lead/<topic>`, outside work on
+  `outside/<issue>-<name>`; each merges by pull request once its `gate` check shows 0 new failures (AGENTS.md, "Who
+  commits"). Open pull requests with auto-merge on; the gate takes about 25 minutes. The lead merges with admin
+  override when the review rule blocks. Every passing push to main deploys (.github/workflows/site.yml); no course is
   shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go live first, on Cory's word.
-- **Green means read.** Read stamps are on (later.csv L182; AGENTS.md, "Reads and stamps"). Each layer turns green
-  only from a passing read stamped on its exact files, and the Dashboard shows the workflow colors, plus triaged, fix PR
-  open and fix merged after a failed read (2026-12-02).
-- **Work board** (2026-12-02): curioclass.org/ops is the Desk Dashboard, Stage by stage included, rebuilt from main on
-  every deploy (scripts/ops_board.py, noindex, unlisted, no question cards). It needs no hand refresh; the Desk
-  itself still does. The night run's 308 unfiled failed reads were filed with `stamp.py sweep --write`.
-  [GREEN-PLAN.md](GREEN-PLAN.md) is superseded by this.
-- **Course chain test: Arts and Music** (2026-12-02, AGENTS.md "Course chain", scripts/chain.py). Its 20 courses
-  run top down from their progression slices; the gate locks layers below one that is not green, and the chain
-  workflow keeps one issue per course with a sub-issue per layer. Lemay works it with Gemini as the writer, one pull
-  request at a time, starting at the progressions. Gemini and Codex reads are contributor reads (a passing one makes
-  a node ready); Claude does every final read, the only kind that turns a chain node green (AGENTS.md, "Trusted
-  final reads"). Arts and Music lines come from
-  `chain.py queue`, not `stamp.py queue`.
-- **Codex, 2026-12-02 burn (stopped).** The token pool was spent on purpose before the reset. Every PC task
-  (CurioReads-prog, -other, -extra, CurioFix, CurioLane-math, -ela, CurioSupervisor) is disabled, not deleted.
-  Results: 81 of 90 progression lines read, all FAIL with findings; 62 triages (361 align, 80 owner, 1 disagree);
-  83 owner calls decided by Claude under Cory's delegation (owner-decisions.txt), none foundational. Fix PRs:
-  #294 to #330, applied by the fix pool. Every report, triage, fix report and the runner scripts are in
-  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/) and scripts/codex-night/ (PR #331).
+- **Green means read** (AGENTS.md, "Reads and stamps"). Each layer turns green only from a passing read stamped on
+  its exact files. Renumbered days keep their reads when their text is unchanged (PR #355).
+- **Only Claude turns a layer green** (Lemay, 2026-12-03, PR #361). Every other model (Gemini, Codex, outsiders)
+  writes, reads and fixes up to "ready for final read" (Dashboard blue q); Claude's final read turns it green, and a
+  failed final read reopens the issue. The gate enforces this (signed commits, `chain.py trust`) for Arts and Music
+  only. In every other subject Claude still does the final reads, by `stamp.py accept`, outside the gate, until the
+  rollout (Next steps, 2).
+- **Work board:** curioclass.org/ops is the Desk Dashboard, rebuilt from main on every deploy (scripts/ops_board.py,
+  noindex, unlisted). Stage by stage has one cell per read unit (PR #354). It needs no hand refresh; the Desk itself
+  still does.
+- **Arts and Music chain** (AGENTS.md, "Course chain"; Gemini writes and reads, Claude final-reads). All 20
+  progression slices are green (19 carried, Music 3 to 5 final-read PASS in PR #366). Frames: Gemini's reads landed
+  in PRs #357 to #378; 15 frames are ready for Claude's final read, and 5 failed Gemini's read and are open for its
+  fix (media arts K to 2, 3 to 5 and 9 to 12, theater 3 to 5 and 6 to 8). `chain.py queue --final` lists the ready
+  ones. The arts lens Cn10 line and the VA 6 to 8 frame's Benin fact landed in PR #356; the same Benin wording in VA
+  6 to 8 scope-and-sequence.md (line 86) and days.csv (day 65) waits until that frame is green.
+- **Codex: paused 2026-12-03, rubric rewritten.** Round one (Dec 3, 07:02 to 11:14 Denver) ran with auto re-read
+  (PR #392): fix PRs #393 to #428, 29 progression re-reads, 0 PASS. Cause: the progression rubric failed a slice for
+  any course-page mismatch and fresh readers never converged. PR #436 rewrote it: layers align up (AGENTS.md), a
+  progression read fails only on a hard fault in its own rows, course-page mismatches go under "For the lower
+  layers", and lower reads flag "For the layer above" as owner calls. Science K got a Claude final read (PASS, branch
+  `lead/final-reads-progressions`). STOP, STOP-FIX and STOPPED.txt are in place; CurioReads-prog, -other and CurioFix
+  are disabled; hold.txt holds the plan lines and second-round re-reads. Before a restart: set aside
+  _scratch/codex-night/failed.txt (its fail counts are from the old rubric and would flag slices at 3), and get
+  Lemay's typed OK in the thread. The Dec 2 burn results are in
+  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/); branch `lead/fix-progx-science` is kept.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
-- **Writing lanes** stay off. `section_run.py draft <subject>` (PR #292) drafts only units with nothing written;
-  it is not used after the reset (top-down only).
-- **Science K, the go-live pilot.** Plan-read findings fixed under the hard-fault rule (PRs #91 to #107). Open:
-  picture art (manifest data/art/science-kindergarten/manifest.csv, made on the PC by Codex from
-  art-brief-science-k.md; `scripts/page_length.py` reports picture pieces that may print past two sides, report only).
-- **Science grade 2 key fixes** (PRs #29 #33 #36 #39 #43 #45) are held: each waits for a blind re-read of its fixed
-  items, then the lead restamps those days and merges.
+- **Writing lanes** stay off; top down only after the reset.
+- **Science K, the go-live pilot.** Plan-read fixes and the K and 1 progression fixes are merged (PRs #91 to #107,
+  #126, #127). Open: the K and 1 progression re-reads (v89, v90, queued for the reset) and the picture art (manifest
+  data/art/science-kindergarten/manifest.csv, 369 pictures; the Codex art run from art-brief-science-k.md has not
+  run, and no art is on main).
+- **Science grade 2:** PR #129 merged, every fixed item re-read and passed, days restamped. Left: s06-X61c, s07-X69a
+  and s07-X69b need drawn cards before a blind read (issue #353, `outside-ok`).
+- **Accessibility:** scripts/a11y (PR #380) scans the key pages in CI (PR #384). The contrast tokens and the library
+  reader labels were fixed (PR #383, issue #382 closed), so the scan now runs `--strict`: the a11y job turns red on
+  any violation, but it is not a required check.
+- **Outside work** comes through `outside-ok` issues (CONTRIBUTING.md). The daily triage check is on hold until there
+  are outside workers.
 - **Funding outreach** is active: [funding/OUTREACH-PLAN.md](funding/OUTREACH-PLAN.md), Part 6. Cory sends everything.
 - **Parked:** later.csv, open rows. Older paused work (the local-model pilot L147, the consolidation steps 5 and 6,
-  the probes) is described in the history file.
+  the probes) is described in the history files.
 
 Courses run by [COURSE-RUN.md](COURSE-RUN.md); [PRODUCTION-PATH.md](PRODUCTION-PATH.md) is the record of why the four core subjects were planned top down, one layer at a
 time, before more days are written.
@@ -74,19 +87,29 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); PRODUCTION-PATH.md is the record of why the core was planned
 top down.
 
-1. **After the Codex reset, top down and slow** (Cory, 2026-12-02). Small pools, about 4 workers, progression
-   only, no lanes, no supervisor; pause if usage passes about 70 percent before mid-week. Order:
-   1. Sync S:\CurioClass to main. Land or repair any fix PR still open (repairs first, Codex fix pool at 2 workers).
-   2. Re-read every progression a fix PR changed (rereads-pending.txt in the night folder: science 5 to 11, math 2,
-      4, 5, 7, 8, 10, 12, ELA 1, 6, 8, social studies K, plus whatever merged after it). PASS lines get stamped.
-   3. Re-run the fix lines left open at the limit (the progx science line, whose PR #303 was closed for conflicts,
-      and the lines listed open in fix-prs.txt), then the 9 unread progression lines (SEL 9 to 12, health and PE
-      K to 8; Arts and Music stays with Gemini) and the 17 open triage lines.
-   4. Only when a subject's progression is green do its scope reads start (the tree rule).
-2. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
+1. **Arts and Music frames.** Claude final-reads the 15 ready frames (`chain.py queue --final`), filed from a cloud
+   session with `stamp.py accept --final`; Gemini fixes and re-reads the 5 failed ones. Each green frame opens its
+   scope; fix the VA 6 to 8 Benin wording once that frame is green.
+2. **One more Codex week, then the rollout** (Lemay, 2026-12-02). After the reset, Codex runs top down through the
+   runner script (night_reads.py v5, project shared files, RUN-v5.md), with no GitHub issue steps outside Arts and
+   Music; Claude does the final reads outside the gate. Small pools, about 4 workers, no lanes, no supervisor; pause
+   if usage passes about 70 percent before mid-week; run fixes beside reads from the start and size readers to what
+   fixes and re-reads can absorb. Order:
+   1. Lemay's typed OK. Then, from S:\CurioClass with nothing running, the one-time bootstrap (the PC's `_scratch`
+      copies predate pc_sync.py): `git fetch origin main && git show origin/main:scripts/codex-night/pc_sync.py >
+      _scratch\codex-night\pc_sync.py && python -X utf8 _scratch\codex-night\pc_sync.py --install`. It sets local
+      edits aside (generated files reset, the rest stashed), fast-forwards main and copies every runner script and
+      wrapper from scripts/codex-night/ (pools at 2 workers). From then on every pool wrapper runs pc_sync.py first and
+      starts only on a checkout at origin/main. Then remove `STOP` and enable the tasks.
+   2. Re-read every progression a fix PR changed (rereads-pending.txt in the night folder, plus v89 and v90), then
+      re-run the open fix lines (progx science from `lead/fix-progx-science`, the lines open in fix-prs.txt), the 9
+      unread progression lines (SEL 9 to 12, health and PE K to 8) and the 17 open triage lines.
+   3. A subject's scope reads start only once its progression is green.
+   After that week: roll the open-issue workflow and the gate-enforced final read out to every subject, opening only
+   each course's workable layer and carrying the existing greens over.
+3. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-3. **Progression findings**: align fixes land by PR once the gate passes; owner calls are Claude's (above).
-4. **Science grade 2:** blind re-reads of the fixed items, restamp those days, merge the six held PRs.
+4. **Science grade 2:** draw the three cards in issue #353, blind-read them, restamp.
 5. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
 ## How to start

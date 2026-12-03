@@ -15,4 +15,4 @@ Teacher only. Keep apart from the packet (packet-day23.md); show on day 24 after
 - C: P and Q are warmer than R because they get more direct sunlight; P and Q grow different plants because P gets more rain than Q.
 - R: the class's own region. Northeast sample: Hudson River, Lake Champlain, the Appalachian Mountains, Cape Cod and Cape Cod Bay, every Northeast state in the five-region key.
 - P1 and P2: salmon are woven into the tribe's culture (P2); the tribe is a partner that helped free the river (P1); dam removal 2011 to 2014; the tribe counts returning salmon today.
-- Flood Garden: gardens moved above the flood line. Boat Parade: moved from the water to the bridge; still held every year.
+- Flood Garden: the families chose one higher plot to stay above the flood and continue gardening together. Boat Parade: moved from the water to the bridge; still held every year.
