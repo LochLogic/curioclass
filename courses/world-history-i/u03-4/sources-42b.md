@@ -8,7 +8,7 @@ credit: Sources C and I are public domain; the fact cards are ours; rights, cita
 # Days 42 to 44 sources, option b: the Swahili city-states, with Axum before them
 
 Keep this sheet in your folder until day 46; the option a and d sheets are there for links to other regions. Ibn
-Battuta was an outsider writing for readers at home, and his 1929 translator's words stay as printed. In your own
+Battuta was an outsider writing for readers at home. This sheet excerpts his 1929 translation. In your own
 writing, name people as people.
 
 **Their own histories.** Kilwa kept its own history of its kings, the Kilwa Chronicle, which survives in an Arabic
