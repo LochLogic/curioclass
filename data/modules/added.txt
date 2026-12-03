@@ -31,14 +31,14 @@ k-2|eld-k-2|Language for Social Studies|My Community Words|Places, people and jo
 9-12|eld-9-12|Language for Social Studies|Analyzing Historical Arguments|Language of causation, evidence and evaluation|WIDA.ELD-5;WIDA.Argue
 9-12|eld-9-12|Social and Instructional Language|College and Career Language|Emails, interviews and formal registers|WIDA.ELD-1;WIDA.Inform
 # Library and research skills (AASL National School Library Standards 2018: six Shared Foundations)
-k-2|library|Research|Finding a Book|How the library is organized; fiction and nonfiction|AASL.Explore;AASL.Curate
-k-2|library|Research|Asking Good Questions|Wonder, ask and look for answers|AASL.Inquire;D1.5.K-2
-3-5|library|Research|Search Like a Pro|Keywords, catalogs and kid-safe search|AASL.Curate;AASL.Inquire
-3-5|library|Research|Giving Credit|Why and how to credit sources|AASL.Engage
-6-8|library|Research|Is It Reliable?|Evaluate websites, authors and evidence; spot misinformation|AASL.Curate;AASL.Engage;W.6.8;W.7.8;W.8.8;D3.2.6-8
-6-8|library|Research|The Research Process|Plan, gather, organize and present research|AASL.Inquire;AASL.Collaborate;AASL.Engage;W.6.7;W.7.7;W.8.7;D1.5.6-8;D3.1.6-8
-9-12|library|Research|Databases and Advanced Search|Academic databases, Boolean search and primary sources|AASL.Curate;W.9-10.8;W.11-12.8
-9-12|library|Research|Citation, Copyright and Fair Use|Citation styles, plagiarism, copyright and Creative Commons|AASL.Engage;AASL.Include;MA:Cn11
+k-2|library-k|Research|Finding a Book|How the library is organized; fiction and nonfiction|AASL.Explore;AASL.Curate
+k-2|library-k|Research|Asking Good Questions|Wonder, ask and look for answers|AASL.Inquire;D1.5.K-2
+3-5|library-3|Research|Search Like a Pro|Keywords, catalogs and kid-safe search|AASL.Curate;AASL.Inquire
+3-5|library-3|Research|Giving Credit|Why and how to credit sources|AASL.Engage
+6-8|library-6-8|Research|Is It Reliable?|Evaluate websites, authors and evidence; spot misinformation|AASL.Curate;AASL.Engage;W.6.8;W.7.8;W.8.8;D3.2.6-8
+6-8|library-6-8|Research|The Research Process|Plan, gather, organize and present research|AASL.Inquire;AASL.Collaborate;AASL.Engage;W.6.7;W.7.7;W.8.7;D1.5.6-8;D3.1.6-8
+9-12|library-9-12|Research|Databases and Advanced Search|Academic databases, Boolean search and primary sources|AASL.Curate;W.9-10.8;W.11-12.8
+9-12|library-9-12|Research|Citation, Copyright and Fair Use|Citation styles, plagiarism, copyright and Creative Commons|AASL.Engage;AASL.Include;MA:Cn11
 
 # Gap fill 2026-10-27 (ela): see docs/agents/gapfill/ela/notes.md
 k-2|eld-k-2|Language for Social Studies|Choosing and Giving Reasons|Pick between two options and say why with because; agree or disagree politely|WIDA.ELD-5;WIDA.Argue
@@ -46,8 +46,25 @@ k-2|eld-k-2|Language for Social Studies|Choosing and Giving Reasons|Pick between
 9-12|eld-9-12|Language for Language Arts|Telling Stories and Experiences|Narrate events in order with time words and past-tense verbs|WIDA.ELD-2;WIDA.Narrate
 
 # Gap fill 2026-10-27 (social): see docs/agents/gapfill/social/notes.md
-k-2|library|Community|Many Voices Book|Make one class book together where everyone is in|AASL.Include;AASL.Collaborate
-3-5|library|Reading|Windows and Mirrors Shelf|Reading widely: books like my life and books about other lives|AASL.Include;AASL.Explore
-6-8|library|Research|Rabbit Hole Notebook|Following curiosity; how questions grow during research|AASL.Explore;D1.4.6-8
-9-12|library|Research|Enduring Questions|Turning curiosity into a question that reflects an enduring issue|AASL.Explore;D1.1.9-12;D1.2.9-12;D1.3.9-12
-9-12|library|Research|Source Portfolio|Gathering sources across views; judging authority and corroboration|AASL.Curate;D1.5.9-12;D3.1.9-12;D3.2.9-12
+k-2|library-k|Community|Many Voices Book|Make one class book together where everyone is in|AASL.Include;AASL.Collaborate
+3-5|library-3|Reading|Windows and Mirrors Shelf|Reading widely: books like my life and books about other lives|AASL.Include;AASL.Explore
+6-8|library-6-8|Research|Rabbit Hole Notebook|Following curiosity; how questions grow during research|AASL.Explore;D1.4.6-8
+9-12|library-9-12|Research|Enduring Questions|Turning curiosity into a question that reflects an enduring issue|AASL.Explore;D1.1.9-12;D1.2.9-12;D1.3.9-12
+9-12|library-9-12|Research|Source Portfolio|Gathering sources across views; judging authority and corroboration|AASL.Curate;D1.5.9-12;D3.1.9-12;D3.2.9-12
+
+# Topics a structure pass wrote straight into data/modules.csv (2026-11-14), backported so a rebuild keeps them (2026-12-02)
+9|world-hist-hs|History|How Societies Meet|Trade, ideas, migration, alliance and conquest, and who gained or lost|D2.His.1.9-12;D2.Geo.7.9-12;D2.Geo.11.9-12
+9|world-hist-hs|History|Faiths and Empires to 1400|Six faiths in their followers' words, and how they spread|D2.His.1.9-12;D2.His.3.9-12;D2.Geo.6.9-12
+9|world-hist-hs|History|African Kingdoms and the Mongol World|Ghana, Mali and Songhai, and the Mongol empire across Eurasia|D2.His.1.9-12;D2.Geo.7.9-12;D2.Eco.15.9-12
+9|world-hist-hs|History|Song, Kamakura and the American Empires|Song China, Kamakura Japan, and the Aztec and Inca empires|D2.His.1.9-12;D2.His.2.9-12
+9|world-hist-hs|History|Knowledge on the Move|Scholars, translators and the first universities|D2.His.3.9-12;D2.His.14.9-12
+9|world-hist-hs|History|Slavery and the Black Death|Slavery across the medieval world, and the plague on the trade routes|D2.His.14.9-12;D2.Geo.6.9-12
+9|world-hist-hs|History|Ottoman and Mughal Empires|Rise, rule and rivalry of two great empires|D2.His.1.9-12;D2.His.2.9-12
+9|world-hist-hs|History|The Atlantic Slave Trade|The trade, its scale and the people who resisted it|D2.His.4.9-12;D2.His.14.9-12;D2.Geo.5.9-12
+9|world-hist-hs|History|Trade, Science and Empire in the 1600s|Joint-stock companies, the new science and empires mapped|D2.His.14.9-12;D2.Eco.15.9-12
+9|world-hist-hs|Civics|Reason, Rights and Rulers|England's revolutions, absolute rule and Enlightenment ideas of government|D2.Civ.8.9-12;D2.His.5.9-12
+12|us-hist-hs|Economics|The Economic Toolkit|Scarcity, supply and demand, markets and policy goals, for reading US history|D2.Eco.1.9-12;D2.Eco.4.9-12;D2.Eco.8.9-12
+12|us-hist-hs|History|Presidents and the War in Vietnam|From Eisenhower to Nixon: commitment, escalation and the war at home|D2.His.1.9-12;D2.His.14.9-12
+12|us-hist-hs|History|Rights Movements Since the 1960s|Women's, LGBTQ, disability, Latino and Native rights movements and what made them succeed|D2.His.3.9-12;D2.Civ.14.9-12
+10|world-hist-2|History|Genocide and Terror Since 1945|The Genocide Convention, cases since 1945, and how the world responded|D2.His.1.9-12;D2.His.14.9-12;D2.Civ.14.9-12
+10|world-hist-2|Inquiry|Global Problems Research|A research question on a global problem, from a judged source list|D1.5.9-12;D3.1.9-12;D4.7.9-12

@@ -18,6 +18,8 @@ Original secular summaries, 47E and 47F; undated and 2013.
 
 Name: __________________
 
-How should a museum label identify these two accounts?
+Make a label for each account. Name its maker and give one detail from it.
+
+________________________________________________________
 
 ________________________________________________________

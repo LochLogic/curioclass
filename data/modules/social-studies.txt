@@ -82,6 +82,13 @@ k|ss-k5|Civics|Symbols and Holidays|National symbols and why we celebrate holida
 12|economics|Economics|Money and the Federal Reserve|Banking, monetary and fiscal policy|D2.Eco.12.9-12
 12|economics|Economics|Property Rights and the Rule of Law|How institutions such as property rights and the rule of law shape a market economy|D2.Eco.9.9-12
 12|economics|Economics|Global Trade|Comparative advantage, exchange rates and trade policy|D2.Eco.14.9-12;D2.Eco.15.9-12
+# Personal finance, taught in Economics units 8 and 9 (NSPFE 2021); folded from the Personal Finance course, ids kept (2026-12-02)
+12|economics|Personal Finance|Earning Income and Paychecks|Gross vs net pay, taxes and benefits|NSPFE.Earning Income
+12|economics|Personal Finance|Budgeting and Spending|Build a budget; needs vs wants|NSPFE.Spending
+12|economics|Personal Finance|Saving and Compound Interest|Emergency funds and the power of compounding|NSPFE.Saving
+12|economics|Personal Finance|Credit and Debt|Credit scores, loans, interest and student debt|NSPFE.Managing Credit
+12|economics|Personal Finance|Investing Basics|Stocks, bonds, index funds and risk|NSPFE.Investing
+12|economics|Personal Finance|Insurance and Protecting Yourself|Insurance types; identity theft and scams|NSPFE.Managing Risk
 12|psychology|Psychology|Brain and Behavior|Neurons, brain structures and the nervous system|APA.Biological
 12|psychology|Psychology|Sensation, Perception and Memory|How we sense, perceive and remember|APA.Biological;APA.Cognition
 12|psychology|Psychology|Learning and Development|Classical, operant and observational learning|APA.Development and Learning

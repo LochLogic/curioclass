@@ -10,7 +10,7 @@ credit: Curio Class original text; image credits accompany images.
 
 <style>@page { size:8.5in 5.5in; margin:.25in .4in; } body.student { font-size:14pt; line-height:1.12; } body.student p { margin:.14em 0; } body.student h1 { font-size:16pt; margin:0 0 .15em; } body.student hr { margin:.22em 0 .30em; } body.student .foot { font-size:7pt; margin-top:.3em; padding-top:.2em; }</style>
 
-![Grouping Map](scale-exit49.svg)
+![Two maps with different keys](scale-exit49.svg)
 
 Name: __________________
 
@@ -18,6 +18,6 @@ Use the key to name what the map shows about each settlement's culture region.
 
 ________________________________________________________
 
-Explain why the shading does not define a nation's border.
+Which map shows whether M and R share a district? Explain using its key.
 
 ________________________________________________________

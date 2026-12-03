@@ -16,10 +16,10 @@ Invented: inland passage usable by 13,000 years ago; coastal travel also possibl
 
 Name: __________________
 
-Which route claim does the new date support?
+What does the dated net show about people and their routes?
 
 ________________________________________________________
 
-What further evidence could help distinguish the routes?
+What new find could help you favor a route? Explain how it would change your claim.
 
 ________________________________________________________

@@ -16,7 +16,9 @@ Evidence already shown: __________________________________
 
 One next move: __________________________________
 
-Fresh response assigned: __________
+Fresh response assigned, if any: __________
+
+Component this strip checks: __________________________________
 
 My fresh response: _______________________________________________________
 
