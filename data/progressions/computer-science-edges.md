@@ -49,7 +49,7 @@ One file for all grades, so every handoff is written in the csv (assumes and han
 - g8-cyber-attacks gives g9-security-measures
 - g8-design-for-all gives g11-infrastructure-impact
 - g8-choose-a-system gives g9-operating-systems, g9-device-limits
-- g8-network-failure gives g9-network-sketch
+- g8-network-failure gives g9-network-sketch, g10-network-of-networks
 - g8-text-project gives g9-structures-program, g9-design-with-structures, g9-optimize-procedures, g9-modular
 - g8-history-case gives g9-computing-history
 - g8-career-sketch gives g9-career-interests
