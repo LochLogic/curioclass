@@ -153,7 +153,7 @@ needs the move again.
 | g1-story-or-fact-book: the information book chosen for a question, and why | 1 | g2-kinds-of-sources | More kinds of source matched to a question; owns AASL.IV.A.2 |
 | g1-find-in-a-book: cover, contents, headings, pictures and labels to find the answering page | 2 | g2-catalog-lookup; g2-fact-sort; g2-two-books-differ | The book found by catalog and shelf order; found facts sorted into boxes; two books compared |
 | g1-device-stop-rule: only the page the teacher opened, the stop rule, never typing a name or school | 2 | g2-catalog-lookup | The stop rule on any device day of the catalog unit |
-| g1-author-and-title: "I found this in the book (title) by (author)", copied with help | 3 | g2-who-made-it; g2-credit-line | Who made a book or page and why; a credit line written alone, owning AASL.VI.B.2 |
+| g1-author-and-title: "I found this in the book (title) by (author)", copied with help | 3 | g2-who-made-it; g2-credit-line | Who made a book or page and why; a credit line written alone and a pictured example of using the fact in one’s own words with credit, together checking AASL.VI.B.2 |
 | g1-group-helpers: pictured jobs (finder, holder, teller), swapped, what each helper added | 3 | g2-group-research | A group plans two questions to ask a person and names what each member added |
 | g1-class-book: a class information book, one page per child (research-cycle) | 4 | g2-research-share | A pair poster with two found facts, a picture and a credit line |
 | g1-star-and-wish: one star and one wish on a classmate's page | 4 | g2-research-share | Saying back what another pair's poster taught them, and the spoken look-back |
