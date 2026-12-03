@@ -68,7 +68,7 @@ because the sources explain the gaps the count shows.
 - Readiness: day 1, last ten minutes after the hook (grade 11 items, for students without grade 11).
 - End-of-unit: day 10, a 40-minute sitting (about 35 task minutes) with unseen items on all three ids, a prompt per
   part: accuracy, bias and harm for HS-ALG-PS-05 (about 12 minutes); counted errors and their sources for S1-AIN-HR-09
-  (about 10); for HS-SOC-HU-44, one difference between human and artificial intelligence the case turns on, what it
+  (about 10 minutes). Record S1-AIN-HR-09 as part met for a student who analyzes a supplied model in place of one they helped create. HS-ALG-PS-05 can still be met in full. For HS-SOC-HU-44, ask for one difference between human and artificial intelligence the case turns on, what it
   means for a claim about consciousness, and who is responsible on what ethical ground (about 13); response on day 11.
 - Practices: CT9 (days 2, 6), ESR1 (day 3), HCD12 (day 5), CT6 and IC3 (day 8). Concept areas: algorithms and design
   (machine learning), computing and society.
@@ -191,7 +191,7 @@ CE-45 first because its log comes from unit 3; CE-46 last because its portfolio 
 | Id | Taught (course days) | Assessed |
 |---|---|---|
 | HS-ALG-PS-05 | 1, 2, 3, 4 (half), 6 | 10; 24; 55 |
-| S1-AIN-HR-09 | 4 (half), 5 | 10; 24 |
+| S1-AIN-HR-09 | 4 (half), 5 | 10 and 24 (part met for a student who analyzes a supplied model in place of one they helped create) |
 | HS-SOC-HU-44 | 7, 8, 9 | 10; 24 |
 | HS-ALG-IM-11 | 12, 13, 14, 22 | 23 |
 | HS-SYS-IM-36 | 15, 16, 17, 22 | 23 |
