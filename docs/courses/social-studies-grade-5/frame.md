@@ -72,7 +72,7 @@ and Now)
 | ss3-money-saving (grade 3, content revisited across grade 4) | What money and a price are; banks, loans and interest | Unit 4, ss5-independence-war: inflation, deflation and debt after the war, opening with a readiness check |
 | ss3-levels-of-government (maintained by ss4-national-capital and ss4-disasters-response), ss3-rules-rights (content revisited), ss4-states-and-statehood, ss4-national-capital | The levels, the branches by name (named in grade 3, their buildings in grade 4), what a rule is for, statehood | Unit 5, ss5-constitution |
 | ss4-westward-growth, ss4-political-map | The country's growth mapped; latitude and longitude in degrees | Unit 6, ss5-republic-growth; unit 7, ss5-native-sovereignty-removal and ss5-slavery-expansion |
-| ss4-trade-north-america | Why nations trade, who gains | Unit 6, ss5-new-england-industry |
+| ss4-trade-north-america | How trade increases mutual reliance, how a delay affects trading partners, and who gains | Unit 6, ss5-new-england-industry |
 | ss4-mexico-lands | Mexico's northern lands and the war of 1846 to 1848 | Unit 8, ss5-civil-war (slavery's spread into the new lands) |
 | ss4-canada-mexico-research | Sources chosen for a given topic | Unit 10, ss5-civil-rights-research |
 | ss4-disasters-response; ss3-deliberation (grade 3, content revisited) | Grade 4's action cycle; deliberation | Unit 10, ss5-informed-action |
@@ -94,7 +94,7 @@ Handed on to World Geography and Ancient Civilizations I (grade 6), and where th
 | ss5-independence-war | 4 | ss8-declaration (grade 8) |
 | ss5-civil-war, ss5-reconstruction-amendments | 8 | ss8-amendments-civil-war (grade 8); us1-civil-war (US History I) |
 | ss5-civil-rights-movements | 9 | ss8-civil-rights-laws (grade 8) |
-| ss5-informed-action | 10 | ss8-civic-action (grade 8); grade 6's own action cycle is in ss6-mena-settlement |
+| ss5-informed-action | 10 | ss6-mena-settlement (grade 6 retrieves the routine) and ss8-civic-action (grade 8) |
 | ss5-slavery-colonies | 2 | wh1-atlantic-slave-trade (World History I) |
 | ss5-first-presidents, ss5-war-of-1812, ss5-native-sovereignty-removal, ss5-slavery-expansion, ss5-abolition, ss5-womens-suffrage, ss5-jim-crow | 6, 7, 9 | US History I (us1-early-republic, us1-westward-expansion, us1-jackson-removal, us1-native-west, us1-slavery-economy, us1-reform-movements, us1-women-work-suffrage, us1-jim-crow, us1-civil-rights-1900s), each reteaching at its own depth |
 

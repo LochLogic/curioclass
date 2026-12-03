@@ -27,7 +27,7 @@ P is near the equator, warm and wet. Q is near the equator, warm and dry. R is n
 
 ## R: reference maps
 
-R is a physical map and a political map of the United States with the five-region key. The overlay for each class is its own region.
+R contains a physical map of North America, a US political map with the five-region key, and a satellite image of the feature shown on L’s map and photograph. The overlay for each class is its own region.
 
 ## P1: Elwha River restoration (National Park Service, source 23B)
 
@@ -39,7 +39,7 @@ The Elwha Tribe's fisheries page says, in its own words, that salmon are "intric
 
 ## Flood Garden Card (invented for practice)
 
-A made-up street of gardens beside a stream flooded each spring. The families moved their gardens above the flood line.
+In this made-up village, families have long grown food together in one shared garden. When the stream flooded each spring, they chose one higher plot where they could keep gardening together.
 
 ## Boat Parade Card (invented for practice)
 

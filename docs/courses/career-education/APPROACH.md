@@ -99,7 +99,7 @@ answers off the device, score a person, or tell a student what job to do.
 ## Sensitive ground
 
 See STANDARD.md section 6: what no task asks, the paths, the clusters that touch other subjects, the steps when a
-student tells you something, the family note's question, and the reads. What a school or family may leave out, with
+student tells you something, the family note's question, and the reads. What a school, a family or a student 18 or older may leave out, with
 the same-cluster swap, is STANDARD.md section 5.
 
 ## Pacing

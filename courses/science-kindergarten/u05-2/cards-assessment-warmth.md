@@ -24,7 +24,7 @@ Each caption names a pair and says how it measured, for example: "Researchers at
 - **Card U, the unlike pair.** A sunny bench and shaded grass at the afternoon look, for W1a. Caption: "The sunny bench measured warmer than the shaded grass."
 - **Card T, the time record.** For each of the four sunny samples, the morning look and the afternoon look side by side, each with its caption, for W3a.
 
-The morning halves of cards 1 to 4 are the no-sun reserve for teaching days (sun-warm-record.md). Card U, card T and the afternoon halves are held back for today.
+The morning halves of cards 1 to 4 are a no-sun reserve for the slide or bench and shade examples. For sand, soil, rock and water, use the separate dated records in sun-warm-record.md. Card U, card T and the afternoon halves are held back for today.
 
 ## W1a to W3c
 
