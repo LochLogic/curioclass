@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 205" role="img" aria-label="Faulty model to repair"><rect width="720" height="145" fill="white"/><g font-family="Arial,sans-serif" font-size="20"><text x="15" y="28">Faulty model: both rings go to the wall.</text><path d="M 60 85 Q 105 20 150 85 T 240 85 T 330 85 T 420 85 T 510 85 T 600 85" fill="none" stroke="black" stroke-width="3"/><circle cx="160" cy="85" r="8" fill="white" stroke="black" stroke-width="2"/><path d="M 175 85 L 650 85 L 632 74 M 650 85 L 632 96" stroke="black" stroke-width="3" fill="none"/><text x="250" y="185">marked object goes to the far end</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 152" role="img" aria-label="Faulty pool models. X has lower peaks and wider gaps. In X the ring slides to the wall. In Y the ring sinks.">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="22" fill="black">
+<text x="12" y="23">Faulty model X</text>
+<text x="373" y="23">Faulty model Y</text>
+<path d="M 353 8 v 135" stroke="#777" stroke-width="2"/>
+<path d="M 12 83 Q 47 53 82 83 T 152 83 T 222 83 T 292 83 L 331 83 M 372 75 Q 396 25 420 75 T 468 75 T 516 75 T 564 75 T 612 75 T 660 75 T 708 75" fill="none" stroke="black" stroke-width="2.5"/>
+<path d="M 331 55 v 61 M 58 69 L 300 81 M 444 107 v 20" fill="none" stroke="#666" stroke-width="2.5" stroke-dasharray="5 5"/>
+<ellipse cx="47" cy="68" rx="10" ry="6" fill="white" stroke="black" stroke-width="2.5"/>
+<ellipse cx="310" cy="82" rx="10" ry="6" fill="white" stroke="black" stroke-width="2.5"/>
+<ellipse cx="444" cy="100" rx="10" ry="6" fill="white" stroke="black" stroke-width="2.5"/>
+<ellipse cx="444" cy="133" rx="10" ry="6" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="26" y="111">1</text><text x="287" y="112">2</text>
+<text x="462" y="107">1</text><text x="462" y="141">2</text>
+<text x="104" y="140">Ring slides to wall</text>
+<text x="524" y="135">Ring sinks</text>
+</g>
+</svg>

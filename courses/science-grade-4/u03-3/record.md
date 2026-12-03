@@ -12,6 +12,8 @@ Teacher only. One category per look-for: shown, shown with help, or not yet seen
 
 Day: ____ Component: ____
 
+Label day 49 records quilt-piece practice. Keep them separate from the day 50 BEND, ROLL and PRESS proposals and each child's reasoned response to a suggestion.
+
 | Child | Name | Category | Error/note | Public turn | Return day |
 |---|---|---|---|---|---|
 | 1 | | | | | |
