@@ -109,7 +109,12 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 
 - **Each Arts and Music course is a tree of layers,** worked top down: its progression slice (the course's grade band
   and strand of data/progressions/arts.csv), frame, scope and sequence (with days.csv), unit plans, sections (plan
-  and pieces), days. `scripts/chain.py status <course>` shows it. Other subjects are not in the chain.
+  and pieces), days. `scripts/chain.py status <course>` shows it. Every subject can run as a chain;
+  `chain.ON` names the ones that do (only Arts and Music today; the others switch on one subject at a time after the
+  Codex frame test, Lemay 2026-12-03). Outside arts a course hangs from its grade's progression node
+  (prog:<subject>:<grade>); a course over several grades hangs from a band node, green only while every grade in it
+  is. Switching a subject on is the owner's call; its progression grades Claude already final-read (PR 439) are then
+  carried as final (`chain.py carry`) from a cloud session.
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's

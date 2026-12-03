@@ -52,7 +52,17 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 import stamp  # noqa: E402
 
-CHAIN = {'arts': 'arts-and-music'}    # course-list subject -> plan-flow subject slug (stamp.PROG_FILES)
+# course-list subject -> plan-flow subject slug (stamp.PROG_FILES): every subject can run as a chain
+CHAIN = {'arts': 'arts-and-music', 'math': 'math', 'science': 'science', 'social-studies': 'social-studies',
+         'ela': 'english-language-arts', 'computer-science': 'computer-science', 'health-pe': 'health-and-pe',
+         'library': 'library-and-research-skills', 'sel': 'social-and-emotional-learning',
+         'eld': 'english-language-development', 'cte': 'career-and-technical-education',
+         'world-languages': 'world-languages'}
+# the subjects whose courses run as chains now (the lock, the issues, final reads). Arts and Music is the test; the
+# others switch on one at a time after the Codex frame test (Lemay, 2026-12-03). Outside arts a course hangs from the
+# grade nodes of its subject's progression (prog:<slug>:<grade>); a course over several grades hangs from a band
+# node (prog:<slug>:<first>-<last>) that is green only while every grade in it is green.
+ON = {'arts'}
 LAYER_NAMES = (('prog', 'Progression'), ('frame', 'Course frame'), ('ss', 'Scope and sequence'),
                ('unit', 'Unit plans'), ('section', 'Sections'), ('day', 'Days'))
 DRIFT_CAP = 0.15     # a small-change read covers at most this share of changed words since the last full read
@@ -77,30 +87,47 @@ def _meta():
 
 
 def chain_courses():
-    return [c for c, r in _meta().items() if r['subject'] in CHAIN and r.get('status', 'active') == 'active']
+    return [c for c, r in _meta().items() if r['subject'] in ON and r.get('status', 'active') == 'active']
 
 
 def is_chain(course):
     r = _meta().get(course)
-    return bool(r and r['subject'] in CHAIN)
+    return bool(r and r['subject'] in ON)
 
 
 def is_chain_subject(slug):
-    return slug in CHAIN.values()
+    return slug in {CHAIN[s] for s in ON if s in CHAIN}
 
 
 def in_chain(node):
     p = node.split(':')
     if p[0] == 'prog':
-        return len(p) == 4 and is_chain_subject(p[1])
+        if len(p) == 4:
+            return p[1] == CHAIN['arts'] and is_chain_subject(p[1])
+        return len(p) == 3 and p[1] != CHAIN['arts'] and is_chain_subject(p[1])
     return len(p) >= 2 and is_chain(p[1])
 
 
+def is_band(node):
+    """A band node outside arts (prog:<slug>:K-2): no stamp of its own, green while every grade node in it is."""
+    p = node.split(':')
+    return p[0] == 'prog' and len(p) == 3 and p[1] != CHAIN['arts'] and '-' in p[2]
+
+
+def members(node):
+    """The grade nodes of a band node; the node itself otherwise."""
+    if not is_band(node):
+        return [node]
+    slug, band = node.split(':')[1:]
+    return ['prog:%s:%s' % (slug, g) for g in _band_grades(slug, band)]
+
+
 def _course_filter(course):
-    """('K-2', ['K', '1', '2'], 'mu') from the course list's rows column (grade:K|1|2&strand:mu)."""
+    """('K-2', ['K', '1', '2'], 'mu') from the course list's rows column (grade:K|1|2&strand:mu). A course named by
+    a skill prefix (prefix:alg1-) takes its grade from the grade column."""
     r = _meta()[course]
-    want = dict(kv.split(':', 1) for kv in r['rows'].split('&'))
-    gs = want['grade'].split('|')
+    want = dict(kv.split(':', 1) for kv in r['rows'].split('&') if ':' in kv)
+    gs = (want.get('grade') or r['grade']).split('|')
     return band_of(gs), gs, want.get('strand', '')
 
 
@@ -140,7 +167,8 @@ def slices_for_band(slug, grades):
 
 def prog_node(course):
     b, _, st = _course_filter(course)
-    return 'prog:%s:%s:%s' % (CHAIN[_meta()[course]['subject']], b, st)
+    slug = CHAIN[_meta()[course]['subject']]
+    return 'prog:%s:%s:%s' % (slug, b, st) if slug == CHAIN['arts'] else 'prog:%s:%s' % (slug, b)
 
 
 def _sec_dir(sec):
@@ -220,7 +248,10 @@ def _rows_of(node):
 
 
 def latest_anchor(node):
-    """The anchor of the node's latest row when it passed, else ''."""
+    """The anchor of the node's latest row when it passed, else '' (a band node: its grades' anchors, joined)."""
+    if is_band(node):
+        got = [latest_anchor(m) for m in members(node)]
+        return ' | '.join(got) if got and all(got) else ''
     r = stamp.latest().get(node)
     return (r.get('anchor') or '') if r and (r.get('result') or 'pass') == 'pass' else ''
 
@@ -253,6 +284,9 @@ def green(node):
     read."""
     if node in _green:
         return _green[node]
+    if is_band(node):
+        _green[node] = bool(members(node)) and all(green(m) for m in members(node))
+        return _green[node]
     ok = stamp.state(node) == 'held' and stamp.is_final(stamp.held_row(node))
     p = parent_of(node)
     if ok and p:
@@ -266,6 +300,9 @@ def chain_state(node):
     node above is green: work and reads may happen here); blocked."""
     if green(node):
         return 'green'
+    if is_band(node):
+        st = [chain_state(m) for m in members(node)]
+        return 'ready' if st and all(x in ('green', 'ready') for x in st) else 'open'
     if not all(green(a) for a in ancestors(node)):
         return 'blocked'
     p = parent_of(node)
@@ -276,6 +313,9 @@ def chain_state(node):
 def carry(node, why):
     """Carry a ready node's contributor read over as final with no new read (a 'carried' row, the owner's call for reads
     on file before final reads began). It is a final row like any other: only a trusted commit may add it."""
+    if is_band(node):
+        out = [carry(m, why) for m in members(node) if not green(m)]
+        return all(ok for ok, _ in out), '; '.join(w for _, w in out) or 'green already'
     if chain_state(node) != 'ready':
         return False, 'not ready (%s)' % chain_state(node)
     r = stamp.held_row(node)
@@ -586,6 +626,8 @@ def delta_info(node):
 
 def full_line(node):
     p = node.split(':')
+    if p[0] == 'prog' and len(p) == 3:
+        return 'prog %s %s' % (p[1], p[2])
     if p[0] == 'prog':
         return 'prog %s %s %s' % (p[1], ','.join(_band_grades(p[1], p[2])), p[3])
     if p[0] in ('frame', 'ss'):
@@ -618,7 +660,7 @@ def queue(final=False):
     lines = []
     for c in chain_courses():
         days = []
-        for n, _ in tree(c):
+        for n in [m for x, _ in tree(c) for m in members(x)]:
             if chain_state(n) != ('ready' if final else 'open'):
                 continue
             ln = full_line(n) if final else next_line(n)
@@ -647,15 +689,15 @@ def nodes_of_path(path, base_root):
     if path.startswith('data/progressions/') and path.endswith('.csv'):
         name = p[-1][:-4]
         for c in chain_courses():
-            n = prog_node(c)
-            fs = stamp.files_of(n)
-            if not any(f.split('#')[0] == path for f in fs):
-                continue
-            now = [stamp.file_hash(f) for f in fs]
-            with at_root(base_root):
-                was = [stamp.file_hash(f) for f in fs]
-            if now != was and n not in out:
-                out.append(n)
+            for n in members(prog_node(c)):
+                fs = stamp.files_of(n)
+                if not any(f.split('#')[0] == path for f in fs):
+                    continue
+                now = [stamp.file_hash(f) for f in fs]
+                with at_root(base_root):
+                    was = [stamp.file_hash(f) for f in fs]
+                if now != was and n not in out:
+                    out.append(n)
         del name
         return out
     course = None
@@ -835,7 +877,7 @@ def layers(course):
     t = tree(course)
     out = []
     for k, title in LAYER_NAMES:
-        ns = [(n, chain_state(n), stamp.state(n)) for n, _ in t if layer_of(n) == k]
+        ns = [(m, chain_state(m), stamp.state(m)) for n, _ in t if layer_of(n) == k for m in members(n)]
         st = 'green' if ns and all(s == 'green' for _, s, _ in ns) else \
             'open' if any(s == 'open' for _, s, _ in ns) else \
             'final read' if ns and all(s in ('green', 'ready') for _, s, _ in ns) else 'blocked'
@@ -1130,7 +1172,56 @@ def self_test():
             (R / 'data/plans/stamps.csv').write_text(''.join(rows_[:2] + rows_[3:]), encoding='utf-8')
             subprocess.run(g + ['commit', '-qam', 'drop a row'], check=True)
             assert any('append-only' in x for x in trust_check(b3, trusted=yes))
+    band_self_test()
     print('chain self-test: ok')
+
+
+def band_self_test():
+    """A subject outside arts once switched on: a course over two grades hangs from a band node of grade nodes."""
+    import tempfile
+    global ON
+    import chain as mod                  # stamp.py imports chain; run as a script, this file is __main__
+    keep = ON
+    ON = mod.ON = keep | {'sel'}
+    try:
+        with tempfile.TemporaryDirectory() as t:
+            R = Path(t)
+            for d in ('data/plans/demo-sel', 'data/progressions', 'docs/courses/demo-sel', 'docs/reviews'):
+                (R / d).mkdir(parents=True)
+            (R / 'docs/reviews/r.md').write_text('ok\n', encoding='utf-8')
+            (R / 'data/plans/course-list.csv').write_text(
+                'id,title,subject,grade,core,catalog_id,catalog_key,rows,term,weeks,pins,legacy_plan_id,status\n'
+                'demo-sel,"Demo SEL",sel,k-1,,x,x,grade:K|1,year,,,,active\n'
+                'demo-math,"Demo math",math,1,,x,x,grade:1,year,,,,active\n', encoding='utf-8')
+            (R / 'data/progressions/sel.csv').write_text('strand,grade,skill_id\nsa,K,a\nsa,1,b\nsa,2,c\n',
+                                                         encoding='utf-8')
+            (R / 'data/plans/demo-sel/days.csv').write_text('day,stretch,unit\n1,1,1.1\n', encoding='utf-8')
+            (R / 'docs/courses/demo-sel/frame.md').write_text('frame\n', encoding='utf-8')
+            with at_root(t):
+                pn = prog_node('demo-sel')
+                assert pn == 'prog:social-and-emotional-learning:K-1' and is_band(pn), pn
+                assert members(pn) == ['prog:social-and-emotional-learning:K', 'prog:social-and-emotional-learning:1']
+                assert in_chain('prog:social-and-emotional-learning:K') and not in_chain('prog:math:1')
+                assert not is_chain('demo-math') and chain_courses() == ['demo-sel']
+                assert queue() == ['prog social-and-emotional-learning K', 'prog social-and-emotional-learning 1']
+                stamp.add(members(pn)[0], 'docs/reviews/r.md', 'contributor')
+                reset()
+                assert chain_state(pn) == 'open' and chain_state('frame:demo-sel') == 'blocked'
+                stamp.add(members(pn)[1], 'docs/reviews/r.md', 'contributor')
+                reset()
+                assert chain_state(pn) == 'ready' and not green(pn)
+                assert carry(pn, 'test')[0] and green(pn) and chain_state('frame:demo-sel') == 'open'
+                stamp.add('frame:demo-sel', 'docs/reviews/r.md', 'Claude', trust='final')
+                reset()
+                assert green('frame:demo-sel') and recorded_parent('frame:demo-sel') == latest_anchor(pn)
+                (R / 'data/progressions/sel.csv').write_text('strand,grade,skill_id\nsa,K,a\nsa,1,b2\nsa,2,c\n',
+                                                             encoding='utf-8')
+                reset()
+                assert not green(pn) and chain_state('frame:demo-sel') == 'blocked'
+    finally:
+        ON = mod.ON = keep
+        reset()
+        _metas.clear()
 
 
 def main(a):
