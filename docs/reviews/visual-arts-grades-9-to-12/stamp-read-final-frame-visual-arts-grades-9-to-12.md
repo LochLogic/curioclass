@@ -1,0 +1,37 @@
+STATUS: FAIL
+Line: frame visual-arts-grades-9-to-12 (trusted final read, align up)
+
+Read the whole frame, its frames.csv row, the 28 va rows for grades 9 to 12 in data/progressions/arts.csv, the arts lens, STANDARD.md 3.2 and the named APPROACH sections, and the 6 to 8 frame's Units table for the seam. The arithmetic, placement, check weeks and facts all hold. The frame fails on two Cn10 tasks that tie art to the student's own life with no invented or public option beside them, though the frame's own prose (line 191) says those tasks offer one.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+| --- | --- | --- | --- | --- |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:274 | FIRM | Cn10 own-life option missing; self-contradiction | Unit 4's VA:Cn10.1.Ia task (the dated idea log for a change to "one school space" the team uses) has no invented or public option. Line 191 lists "the Cn10 ids in units 4, 9 and 14" as offering one marked the same, and the lens's Across the arts rule covers every Cn10 row. | In unit 4's "What students learn", after "keep an idea log from first sketch to final proposal, each step dated", add: "the space may be one the student uses, or a public place or an invented one (a station, a park, a place in a story), marked the same". Repeat "(or a public or invented place, marked the same)" in the VA:Cn10.1.Ia evidence look-for. |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:288 | FIRM | Cn10 own-life option missing; self-contradiction | Unit 18 requires the guide to "name the social, cultural, historical and personal knowledge that steered the making (VA:Cn10.1.IIIa)". The invented option covers only the audience, not the personal knowledge. Line 191 says the Level 4 project offers an invented or public option marked the same. | Change the clause to "name the social, cultural, historical and personal knowledge (the student's own, or an invented or public person's, marked the same) that steered the making (VA:Cn10.1.IIIa)". This matches unit 14's wording at line 284. |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:279 | SOFT | Cn10 option not restated | The invented option sits on the issue (Cr2.3.IIa) and in the teacher notes. The VA:Cn10.1.IIa research-page line does not repeat it. | Add "(on the chosen or invented issue, marked the same)" after "a subject new to the student". |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:275 | SOFT | id action drift | The VA:Pr6.1.Ia sitting item asks how a room plan shapes "a visitor's awareness". The id (words file line 1116) asks about the student's own awareness. | Change it to "how an unseen exhibit's room plan and labels shape the student's own awareness of a social or political question". |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:274 | SOFT | object title | The Art Institute's page (api.artic.edu artwork 102611) now titles the object "Veranda Post (Òpó Ògògá)", 1910-14, from Ikere. The frame uses the older title. Date, maker and public-domain status are confirmed. | Use the museum's current title and add Ikere, or let the unit plan take the title from the holding page. |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:160 | SOFT | prose vs table | Line 160 says "Units 3 and 7 offer a photo walk or photo log". Unit 7's row (line 277) has a walk on school grounds but no photo log or viewfinder path. | Add the photo log or viewfinder option to unit 7's VA:Re7.1.IIa task, or change line 160 to "Unit 3 offers". |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:272 | SOFT | content note | APPROACH "Sensitive ground" requires a content note to families when a studied work shows violence or a killing. The Migration Series (unit 2), Guernica (unit 14, line 284) and América Tropical (unit 15, line 285) are named for sensitivity reads, and line 145 offers a leave-out, but no row names a content note. | Add "content note to families (to the student at 18)" to the teacher notes of units 2, 14 and 15. |
+| docs/courses/visual-arts-grades-9-to-12/frame.md:272 | SOFT | return not named | Line 77 says the Migration Series, met in grade 3, is named as a return with its new task. Unit 2's works cell does not say it is a return. | Add "(met in Visual Arts, grades 3 to 5; new task: the VA:Re7.1.Ia hypothesis)" to the Lawrence entry. |
+
+Counts: 2 FIRM, 6 SOFT.
+
+Checked:
+- frames.csv row: 19 units, 640 days, 45 minutes, 5 a week. The Units table sums to 156 per level, 624 in all, plus 4 check and respond days per level, which gives 640. Unit counts per level are 5, 5, 5 and 4, matching the prose.
+- Progression slice: all 28 rows (va-g9 to va-g11, 8 each; va-g12, 4) are placed once in the right level. Each level's 15 owned ids are placed once in the right level (.Ia in Level 1, .IIa in Level 2, .IIIa in Level 3), and Level 4 claims none, per STANDARD.md 3.2. Level 4's "assesses again" lists match the ~ ids of va-g12-studio, -purpose, -exhibit and -criticism.
+- Each id's task was checked against its words-file line.
+- Check weeks, recomputed. Level 1: 12+32+34=78, so days 79 and 80 fall in week 16. Levels 2 and 3: 6+34+36=76, so days 77 and 78 fall in week 16. Level 4: 50+28=78, so days 79 and 80 fall in week 16. Year-end checks are on days 159 and 160 (week 32). The seam table's band days (13 to 44, 45 to 78, 81 to 120, 121 to 158) and unit 17's days 51 to 78 all agree.
+- Short path: each level's units sum to 76, plus 4, giving 80. The mid checks land in week 8 (days 38, 37 and 40). The bridge is 6/80 and 12/160, both 7.5 percent.
+- Minutes: a check day is 3+38+4=45. The shortest paired unit is 8+5+14+1+1+2+1=32.
+- Cn10: unit 14 shows the invented or public option, marked the same. Units 4 and 18 do not (FIRM above).
+- Facts checked: Dürer (1514, Met); van Gogh's Bedroom (1889, AIC); the Migration Series (Phillips and MoMA); Frankenthaler; El-Salahi; Mutu's NewOnes (2019); the Erechtheion caryatid; Xie He; Lin's memorial (1981 and 1982) and What Is Missing?; The Gates (2005); the Olowe post (confirmed on the AIC API: 1910-14, public domain); Mining the Museum (1992 to 1993); NMAI's Americans (2018); Sunflower Seeds (2010); Lange (1936, LOC); Fairey (2008, settled 2011); The Oxbow (1836); Butler (2018); Hung Liu (1988; 1948 to 2021); Gates's Arts Bank (2015); Luger (2016); Red Star (2014); Sherald (2018); Shonibare (2010); Douglas (1934, Schomburg); Warhol v. Goldsmith (2023); Quick-to-See Smith (1992, NGA; died 2025); Thomas's Unbranded; Guernica; Reihana and Dufour; the Night Watch project (2019); América Tropical; Detroit Industry; Monet; Ojih Odutola (Barbican); Las Meninas (1656); Project Row Houses (1993); Watt's Blanket Stories (first shown 2004, web-checked); Marshall's Mastry; Hearts of Our People (2019).
+- Safety rules in the frame match APPROACH "Safe use": no blades for students, no heat, water-based media, adults hang work.
+- Ladder: all eight grade 8 rows are taught in the 6 to 8 frame (units 9 to 12). No course follows this one.
+- scripts/frame.py check: "frame visual-arts-grades-9-to-12: 0 failure(s)", with notes of 156 unit days per level and 19 units, 640 days. scripts/progression.py check arts: 0 failures, and no line names this course.
+
+For the layer below (not judged): none.
+
+Not checked:
+- scope and sequence, days.csv and every layer below (align up)
+
+<!-- read-hashes {"frame:visual-arts-grades-9-to-12": {"docs/courses/visual-arts-grades-9-to-12/frame.md": "5cb74ca7e3fb42d2"}} -->

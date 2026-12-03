@@ -47,8 +47,9 @@ Course `dance-grades-6-to-8` (catalogue id `dance-6-8`), a band course for grade
   but units 2, 6 and 10 (whose written day keeps a session of its own), the written check day has no session; its
   items run as one or two timed blocks of about 12 minutes, each at the close of a later rehearsal session after the
   part it assesses is taught (the unseen phrase danced at the block's start), one prompt per part, scored after the
-  session like a kept product, so nothing assessed is cut. In units 4, 8 and 12 the research card begins in the last
-  ten minutes of the opening session, after the hook (fix pass, 2026-11-26).
+  session like a kept product, so nothing assessed is cut. In units 4, 8 and 12 the research card begins in the first
+  ten minutes of teaching in the unit's second session (these units have 6 sessions, two above the four kept), so the
+  opening session keeps its demonstration and dance study (fix pass, 2026-11-26).
 - **Standard.** National Core Arts Standards, 2014, dance performance standards, by id only, each named with its
   line in data/standards/ncas-performance-standards-words.txt, never quoted (STANDARD.md 2). The band-year rule
   binds (STANDARD.md 3.1): year 6 claims only the 21 grade 6 ids (`.6a`, `.6b`, `.6c`), year 7 only the 21 grade 7
