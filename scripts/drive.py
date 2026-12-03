@@ -48,7 +48,7 @@ def ensure_chrome(prof):
     # the second try adds the flags a sandboxed builder's Chrome needs (Codex, 2026-10-28: GPU process and sandbox
     # could not start there); a normal desktop starts on the first
     for extra in ([], ['--in-process-gpu', '--no-sandbox']):
-        CHROME_PROC = subprocess.Popen([CHROME, '--headless=new', '--mute-audio', '--disable-gpu', '--hide-scrollbars', f'--remote-debugging-port={PORT}',
+        CHROME_PROC = subprocess.Popen([CHROME, '--headless=new', '--disable-extensions', '--log-level=3', '--mute-audio', '--disable-gpu', '--hide-scrollbars', f'--remote-debugging-port={PORT}',
                           f'--user-data-dir={prof}', '--no-first-run', '--autoplay-policy=no-user-gesture-required', *extra, 'about:blank'],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for _ in range(50):

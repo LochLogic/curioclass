@@ -311,7 +311,7 @@ if __name__ == '__main__':
     prof.mkdir(parents=True, exist_ok=True)
     if up(a.port):
         sys.exit(f'port {a.port} is already in use by another Chrome: not touching it')
-    proc = subprocess.Popen([CHROME, '--headless=new', '--mute-audio', '--disable-gpu', f'--remote-debugging-port={a.port}',
+    proc = subprocess.Popen([CHROME, '--headless=new', '--disable-extensions', '--log-level=3', '--mute-audio', '--disable-gpu', f'--remote-debugging-port={a.port}',
                              f'--user-data-dir={prof}', '--no-first-run', '--autoplay-policy=no-user-gesture-required',
                              '--allow-file-access-from-files', 'about:blank'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:

@@ -3165,7 +3165,7 @@ def rasterize(svgs, dest):
         page = tmp / 'sheet.html'
         page.write_text(html, encoding='utf-8')
         png = tmp / 'sheet.png'
-        subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1', f'--window-size={cols * SIZE},{rows * SIZE}',
+        subprocess.run([CHROME, '--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1', f'--window-size={cols * SIZE},{rows * SIZE}',
                         f'--screenshot={png}', page.as_uri()], check=True, capture_output=True)
         im = Image.open(png).convert('RGB')
         for i, k in enumerate(batch):
