@@ -31,5 +31,5 @@ Each exit has picture cards every child touches and a spoken stem read once. The
 **Say (a):** "Pip counted five kinds. Touch the right number of kinds."
 **Key (teacher):** two. Error A is touching five or three.
 **Picture b:** a ditch picture showing two identical reed clumps and three identical frogs. Two cards: yes and no.
-**Say (b):** "Pip says the park and the ditch show the same kinds because both have two. Touch yes or no."
+**Say (b):** "Pip says the park and the ditch show all the same kinds. Touch yes or no."
 **Key (teacher):** no; the park shows grass and ants, and the ditch shows reeds and frogs. Error B is touching yes.

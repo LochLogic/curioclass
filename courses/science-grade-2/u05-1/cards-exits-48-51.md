@@ -17,9 +17,9 @@ Each exit has picture cards every child touches and a spoken stem read once. Dra
 **Say:** "Join two pairs of pots that make a fair test: one pair for light and one pair for water."
 **Key (teacher):** P1 with P2 for light, P1 with P3 for water. Error A is joining P2 with P3.
 
-**Picture (b):** a lawn after a bucket that lay upside down on it for a week was lifted: a round pale patch where the bucket was, green grass all around.
+**Picture (b):** a lawn after a bucket that lay upside down on it for a week was lifted: a round patch of pale yellow grass where the bucket was, green grass all around. On a black-and-white copy, draw the patch light (thin, sparse lines) and the grass around it dark (thick, close lines).
 **Say (b):** "A bucket lay on the grass for a week. Say what you see."
-**Key (teacher):** a pale or yellow patch where the bucket was, and green grass around it. A cause ("it was cold") answers a different question.
+**Key (teacher):** a pale, yellow or lighter patch where the bucket was, and green or darker grass around it. A cause ("it was cold") answers a different question.
 
 ## Day 49 exit: three bean cups, dated February 6
 
@@ -31,7 +31,7 @@ Each exit has picture cards every child touches and a spoken stem read once. Dra
 
 ## Day 50 exit: a tomato ruler photograph, dated March 3
 
-**Picture:** a ruler standing in soil with zero at the soil, the plant's top at 8, three green upright leaves, a label "sunlight with water", and a dated table with one empty line.
+**Picture:** a ruler standing in soil with zero at the soil, the plant's top at 8, three green upright leaves, a date label "March 3", a label "sunlight with water", and a dated table with one empty line.
 **Say:** "Fill in this line of the dated table."
 **Key (teacher):** March 3, sunlight with water, 8 centimeters, three green upright leaves drawn and labeled. Error E is a height with nothing else.
 

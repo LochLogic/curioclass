@@ -10,7 +10,7 @@ credit: ours
 
 Teacher only. Do not print for children.
 
-- **Land and water.** Meadow: land and the ground. Stream edge: water and its banks. Marsh: shallow water and plants. Meadow has no water: land only is right. A usable method is any named order or two-pass way (left to right, top to bottom, plants first then animals) that draws each plant kind and each animal kind once.
+- **Land and water.** Meadow: land and the ground. Stream edge: water and its banks. Marsh: shallow water (marking its plants too is fine). Meadow has no water: land only is right. A usable method is any way the child shows or tells (an order, two passes, pointing or moving counters) that checks the whole scene and draws each plant kind and each animal kind once.
 - **Inventories.** Meadow: plants grass, clover; animals butterfly, ant. Stream edge: plants grass, willow; animals frog, snail. Marsh: plant reed; animals duck, frog. Each kind counts once.
 - **Counts.** Meadow four kinds, stream edge four, marsh three. A graph with one picture for each kind shows 4, 4 and 3. Ten kinds for the meadow comes from counting all ten pictures (error A).
 - **Comparing.** Meadow and stream edge are equal at four. They share grass. Only the meadow shows clover, a butterfly or an ant; only the stream edge shows willow, a frog or a snail. For alike, a shared kind, the same count or "both have plants and animals" counts; for different, one kind must be named. Equal counts do not mean identical kinds (error B). The marsh has the fewest.
