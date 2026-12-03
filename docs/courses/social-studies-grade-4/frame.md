@@ -59,7 +59,7 @@ Picked up from Grade 3: Communities Then and Now
 | ss3-map-skills | A town map read and drawn, scale counted in whole bar lengths | Unit 1, ss4-map-scale (ruler, parts of a bar, miles and kilometres); unit 6, ss4-state-maps; unit 5, ss4-westward-growth |
 | ss3-globe-grid | Equator, prime meridian, grid; latitude and longitude named as lines | Unit 1, ss4-political-map: places found by latitude and longitude in whole degrees |
 | ss3-inquiry-questions, ss3-claim-evidence, ss3-biography | The arc as a class; a short claim from given sources; a short biography | Unit 2, ss4-canada-mexico-research; unit 3, ss4-first-peoples-evidence (claim from evidence) |
-| ss3-world-trade, ss3-scarcity-choice | Goods travel between countries; opportunity cost | Unit 2, ss4-trade-north-america; unit 6, ss4-regions-resources |
+| ss3-world-trade, ss3-scarcity-choice | Repeated purchases and sales make two trading partners depend on each other; opportunity cost | Unit 2, ss4-trade-north-america; unit 6, ss4-regions-resources |
 | ss3-first-nations-region, ss3-timeline | The nations of the student's region; timelines in centuries | Unit 3, ss4-first-peoples-evidence and ss4-native-nations-sites |
 | ss3-primary-secondary | Primary and secondary by relation to the question | Unit 4, ss4-primary-source adds for whom and why |
 | ss3-first-meetings, ss3-early-colonies | Explorers on more than one coast; early colonies and their Native neighbors | Unit 4, ss4-exploration (the earlier voyages and conquest); unit 5, ss4-choice-and-force |
