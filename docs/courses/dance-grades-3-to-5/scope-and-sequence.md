@@ -163,7 +163,7 @@ day 29.
 days that study a dance; research comes after the class has watched the dance it asks about, and the research moves
 join the making days.
 **Assessments.** Baseline look on day 19. End: day 30, showing (DA:Cr1.1.3a, DA:Cr1.1.3b, DA:Cn10.1.3b, with the
-starting-point and research cards); day 31, written (DA:Cn10.1.3a, own life or an invented child's, marked the same; DA:Cn11.1.3a on unseen described dances, the
+starting-point and research cards); day 31, written (DA:Cn10.1.3a, DA:Cn11.1.3a on unseen described dances, the
 invented-child option marked the same). Response on day 32.
 **Candidate settled.** Kept: a research card set that keeps the issue a question a grade 3 student answers from two
 short cards; inside days 24 and 25, no day added.
@@ -234,7 +234,7 @@ reflection and art-form lines (91) (DA:Cn10.1.4b).
 **Why this order.** The idea card and invented challenge come first because the topic dance uses both; the dances
 are studied before the research so the class has seen facts become movement.
 **Assessments.** Baseline look on day 83. End: day 94, showing (DA:Cr1.1.4a idea card, DA:Cr1.1.4b, DA:Cn10.1.4b);
-day 95, written (DA:Cn10.1.4a, own experience or an invented child's, marked the same; DA:Cn11.1.4a). Response on day 96.
+day 95, written (DA:Cn10.1.4a, DA:Cn11.1.4a). Response on day 96.
 **Candidate settled.** Kept: the source cards checked against the science course's readings fact by fact, a unit plan
 step before day 88; no day.
 **Leans.** Science grade 4 units 1 and 2 are taught by week 10 (calendar.csv); day 88 falls in week 12 while science
