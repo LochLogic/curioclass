@@ -46,7 +46,7 @@ Grade 10 hands on band-end independence in the 9 to 10 band: whole novels and pl
 | e10-w-research (W.9-10.7, W.9-10.8): two short inquiries and a three-week sustained project, cited to the Curio Class style sheet | Unit 4, e11-research; citation retrieved in unit 2 | Four weeks (a three-day short project, then the sustained one), five sources, each source's strengths and limitations, overreliance avoided; the same style sheet |
 | e10-sl-presentation (SL.9-10.4 to 6): an 8 to 10 minute research talk | Unit 4, e11-presentation | A clear and distinct perspective, opposing views addressed, formal and informal tasks |
 | e10-ri-rhetoric (RI.9-10.6): moves working together for an audience | Unit 5, e11-info-rhetoric | Rhetoric that is particularly effective: how style and content give a text its power |
-| e10-rl-theme (RL.9-10.2): two themes pulling against each other | Unit 6, e11-lit-themes | How two or more themes interact to build a complex account |
+| e10-rl-theme (RL.9-10.2): one theme traced in detail across a whole work and a separate objective summary | Unit 6, e11-lit-themes | How two or more themes interact to build a complex account |
 | e10-rl-source-transformation (RL.9-10.9, RL.9-10.7) | Unit 6, e11-lit-american-periods; unit 9, e11-lit-interpretations | A national literature by period; several interpretations judged against the source text |
 | e10-ri-mediums (RI.9-10.7, SL.9-10.2): a five-source set on one topic | Unit 8, e11-info-multiple-sources | Integrating sources to answer a question; discrepancies among the data |
 | e10-rl-complex-characters (RL.9-10.3) | Unit 9, e11-lit-author-choices | The author's choices about setting, order and character, and their impact |
@@ -64,7 +64,7 @@ Grade 12 owns every 11 to 12 code. Each grade 11 row hands on to the grade 12 ro
 | Unit 1, e11-routine-writing | e12-routine-writing, unit 1 | One-sitting essays on two texts at once (W.11-12.9a and 9b together) |
 | Unit 1, e11-seminar | e12-seminar, unit 1 | Seminars led by students from the first week, ending on what research would settle a disagreement |
 | Unit 1, e11-reading-band | e12-reading-band, unit 1 | Supports fade across the year to independent reading at the high end of the band |
-| Unit 1, e11-word-strategies | e12-word-strategies, unit 2 | Early Modern and legal vocabulary |
+| Unit 1, e11-word-strategies | e12-word-strategies, unit 1 day 3 for word changes and unit 2 for the full row | Early Modern and legal vocabulary |
 | Unit 1, e11-syntax-effect | e12-syntax-effect, unit 2 | Revising a whole paragraph for one effect; reading Shakespeare's syntax for sense |
 | Unit 1, e11-academic-words | e12-academic-words, unit 1 | Students build the research project's word list themselves |
 | Unit 2, e11-info-central-ideas | e12-info-central-ideas, unit 5 | Two central ideas found alone in essays whose structure does not signal them (Du Bois, Woolf) |

@@ -113,17 +113,17 @@ Wrong: Narrow print alone makes a poem. (E).
 
 ## s01-A34b-narrate
 
-Text: g4-u1-lt; both prose paragraphs
+Text: g4-u1-01 g4-u1-lt; The Tray (N9), lines 1 to 8, and The Last Token, third-person prose paragraph 1
 
-Prompt: Compare what these narrators reveal, using a detail from each prose version.
+Prompt: Read the boy's first-person account in The Tray. Compare it with the third-person account in The Last Token. What does each narrator reveal, and what detail shows it?
 
 Answer: The version told by Dara gives her wish for another turn. The version about Dara adds Ivo's smile and leaves out that wish. Accept any accurate comparison of access using a detail from each telling. Pronoun labels are optional.
 
 Look for: compare information available in the two actual tellings | name or clearly identify each telling | pronoun labels optional | four minutes with only both prose leaves before release of the other versions
 
-Samples: I reveals wanting another turn. Third person adds Ivo smiling, without the private wish. | Dara must be the real author because it says I.
+Samples: The boy asks who saw the spill. The other narrator shows Ivo smiling after Dara gives him the token. | The boy must be the real author because he says I.
 
-Wrong: Dara must be the real author because it says I. (F).
+Wrong: The boy must be the real author because he says I. (F).
 
 ## s01-A34b-oral
 
