@@ -80,7 +80,7 @@ Arc: four Europe days, three time-zone days, then assessment (which also answers
 
 **Topics taught:** Greece and its colonies on a historical map; why mountains made city-states and the sea made traders; the polis (MA.7.T4b.3a), citizens and the vote (3b), assemblies and councils (3c), a written constitution (3d), the rule of law (3e); direct and representative government; one structured deliberation and the year's informed action; life in Athens and Sparta, women, enslaved people and helots; perspective.
 
-Arc: two map days, three democracy days, three action days (three deliberative procedures compared before the class deliberation, for D2.Civ.9, choosing the action, carrying it out), three Athens and Sparta days, a claim day, then assessment and respond. The look-back is day 120, four weeks after the action, held as the frame sets. Democracy comes before the action because the deliberation uses the assembly's rules; Athens and Sparta come after so the comparison can test "was Athens a democracy?" against who was shut out.
+Arc: two map days, three democracy days, three action days (three deliberative procedures compared before the class deliberation, for D2.Civ.9, choosing an action with a classroom-only route, carrying it out and recording what happened), three Athens and Sparta days, a claim day, then assessment and respond. The look-back is day 120, four weeks after the action, held as the frame sets. Democracy comes before the action because the deliberation uses the assembly's rules; Athens and Sparta come after so the comparison can test "was Athens a democracy?" against who was shut out.
 
 - End-of-unit assessment, day 99: the map and Greece's reach, location and trade, the five democratic ideas, two deliberative procedures compared, Athens and Sparta compared, and an unseen source read for perspective. Respond day 100.
 - Candidate cells: none in the frame.
@@ -112,7 +112,7 @@ Arc: four Republic days, four days on the turn to empire (day 125 names the land
 
 ## Unit 11. What held Rome together (days 134 to 144, weeks 27 to 29)
 
-**Topics taught:** what Roman taxes paid for and who paid (MA.7.T4c.3b); one currency, roads and the Pax Romana (3c); customs duties; inflation from debased coins; who is hurt by inflation, deflation and unemployment, and savings kept as coins (the personal finance touch, no added day); roads, aqueducts, the arch and concrete; Latin, the Romance languages and word roots.
+**Topics taught:** what Roman taxes paid for and who paid (MA.7.T4c.3b); one currency, roads and the Pax Romana (3c); customs duties; how debasement could contribute to inflation; who is hurt by inflation, deflation and unemployment, and savings kept as coins (the personal finance touch, no added day); roads, aqueducts, the arch and concrete; Latin, the Romance languages and word roots.
 
 Arc: five economy days, two engineering days, two language days, then assessment (which also answers the compelling question) and respond. The economy leads because unit 12's internal causes need it.
 
