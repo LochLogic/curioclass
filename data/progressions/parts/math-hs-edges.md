@@ -1,6 +1,6 @@
 # Math grades 9 to 11: edges with other bands
 
-Written blind on 2026-11-13 from the standards, the Progressions documents and the base text's high school course order (Algebra I, Geometry, Algebra II). Rows are in math-hs.csv; excluded (+) codes in math-hs-excluded.csv.
+Written blind on 2026-11-13 from the standards, the Progressions documents and the base text's high school course order (Algebra I, Geometry, Algebra II). The original band rows and band exclusions are in math-hs.csv and math-hs-excluded.csv. The combined progression in data/progressions/math.csv gives current elective ownership.
 
 ## Needs from earlier grades
 
@@ -41,7 +41,7 @@ Models the 6 to 8 band must hand on (used at grade 9 or 10 without being introdu
 
 ## Hands on to later grades
 
-None in core math. There is no core math course in grade 12; Precalculus, Statistics and Calculus are electives with no rows. The (+) standards in math-hs-excluded.csv are what those electives teach. What grade 11 hands on to them, for whoever plans the electives later: alg2-unit-circle-radians and alg2-trig-functions-graphs (trigonometric functions, toward the excluded F-TF (+) codes), alg2-complex-numbers (toward the N-CN (+) codes), alg2-logarithms (toward logarithms as inverse functions, F-BF.B.5), alg2-sample-estimates-margin and alg2-experiments-significance (toward formal inference and S-MD).
+Algebra II is the last core course. Its 25 linked rows have 48 handoffs to 37 Precalculus, Statistics and Calculus rows, including alg2-normal-distributions to calc-riemann-sums. The Algebra II frame lists the links by thread. Algebra II owns (+) F-IF.C.7d and Geometry owns (+) S-CP.B.8. Of the elective (+) codes and subcodes, Precalculus owns 42 in algebra, functions, geometry, and number and quantity. Statistics owns ten in S-CP and S-MD. Calculus owns G-GMD.A.2. The individual owners are recorded in data/progressions/math.csv.
 
 Skips inside the band: Algebra II rows assume Algebra I rows directly in 18 handoffs, because Geometry carries no algebra or functions unit (base-text course order Algebra I, Geometry, Algebra II). Each skipping row says so in its notes.
 
@@ -54,5 +54,5 @@ Skips inside the band: Algebra II rows assume Algebra I rows directly in 18 hand
 1. F-IF.C.7d (+, rational functions with asymptotes) is owned by alg2-rational-functions: the base text teaches asymptotes and end behaviour in Algebra II unit 2 lessons 16 to 19 but tags only F-IF.C.7. My pick: keep it owned (it is taught); the alternative is excluding it and treating those lessons as F-IF.C.7 only.
 2. S-CP.B.8 (+, general Multiplication Rule) is owned by geo-conditional-independence: Geometry unit 8 lesson 8 uses it, though the Progressions overview lists it among the plus standards. My pick: keep it owned.
 3. F-BF.B.4a (find an inverse by solving f(x) = c) is owned in Algebra I with linear functions only; the standard's own examples are nonlinear (2x cubed, a rational function). My pick: one applying day in Algebra II with cube roots (alg2-rational-exponents), not a new row.
-4. F-TF.A.3 and F-TF.A.4 (+) are touched (unit-circle symmetry, special angles) in Algebra II unit 6 but excluded, since no lesson names them. My pick: keep excluded.
+4. Algebra II unit 6 introduces the unit circle. Precalculus owns F-TF.A.3 and F-TF.A.4 in pc-special-angles-symmetry.
 5. Many Algebra I rows carry only ~codes for widely applicable prerequisite clusters (A-SSE, A-CED, A-REI.A, F-IF.C) because the base text completes those codes in Algebra II. Grade 9 still teaches them heavily; anyone counting owned major work per grade will see Algebra I look lighter than it is. My pick: leave ownership as written and count ~codes when judging balance.

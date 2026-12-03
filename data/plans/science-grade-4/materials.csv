@@ -7,7 +7,7 @@ tape,1,1 2 3 85,classroom,room,Marks and containment.,no
 table-edge guard,1,1 2 3,classroom,room,Used with catch barrier on floor lane.,no
 catch barrier,1,1 2 3 7 8 9 11,classroom,room,Stops escaped rolls.,no
 impact eye protection,1,1 2 3 7 8 9 11,classroom,room,Existing stock for everyone; otherwise use invented record. No purchase decision.,no
-wipes,1,1 2 3 7 8 9 11 17 18 19 36 104 107 108,classroom,room,Cleaning protection.,no
+wipes,1,1 2 3 7 8 9 11 17 18 19 36 42 43 44 45 104 107 108,classroom,room,Cleaning protection.,no
 storage bags,1,1 2 3 7 8 9 11 17 36,classroom,room,Store protection.,no
 question board,1,1 2 3 4 5 6 7 8 13 16 27 35 57 58 94 97 98 99 103 104,classroom,room,Teacher retains.,no
 class record book,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,classroom,room,One marking scale and heard roster.,no
@@ -113,7 +113,7 @@ original anchor drawing,1,16,retained unit 1 class records,room,Original marble/
 unit 3 paper packet,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56,unit 3 folder,student,"14 point; at most 350 student words per day. Issue only the named day portion of each shared sheet. Keep teacher keys separate. Family note on day 42; separate half-slip exit, no duplicate diagnostic printing.",yes 55
 adult demonstration kit,42,42 43 44 45,adult equipment store,room,"Tub/float/cloth/table cover days 42/43; secured ruler day 43; nonlatex rope days 44/45; inspected coil/tag day 45. Adult goggles, soap/water. Adult only inside clear splash/recoil zone. No food, soil, plants or latex.",no
 question board and pattern chart,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56,wall,room,"Keep notices, questions and evidence tags; distinguish physical repetition from chosen meaning.",no
-observation sheet and fallback W,42,42 43 44 47 54 56,unit 3 folder,student,observation-sheet.md and water-fallback.md. Label invented records; actual records keep collector/date/conditions.,no
+observation sheet and fallback W,42,42 43 44 46 47 54 56,unit 3 folder,student,observation-sheet.md and water-fallback.md. Label invented records; actual records keep collector/date/conditions.,no
 correct teaching feature strips,44,44 45 46 47 56,unit 3 folder,student,"courses/science-grade-4/u03-1/wave-strips.md holds isolated correct features. Day 46 adds courses/science-grade-4/u03-2/guided-water-model.md, a supported single-case model in five Correct-feature comparisons minutes. No held fabric or pool case.",no
 fallback C and motion record,45,45 46,unit 3 folder,student,coil-fallback.md and motion-record.md; invented paper never called firsthand.,no
 sealed wave response sheets,42,42 43 44 45 46 47 54 55,teacher sealed unit 3 file,student,Reserved observation stimuli and responses are issued on the named day only. Independent fabric work: courses/science-grade-4/u03-2/portfolio-wave.md. Pond anchor evidence is supported on day 54; the grid repair alone is its exit.,yes
@@ -125,7 +125,7 @@ test and role logs,51,51 52 53 54 55 56,unit 3 folder,student,"test-log.md, send
 fallback T,51,51 52 53 56,unit 3 folder,student,"test-fallback.md; invented analysis separate from trials, no firsthand credit.",no
 personal comparison notes,53,53 54 55 56,unit 3 folder,student,comparison-notes.md separates criterion/evidence and recorded-failure/proposed-change lines.,yes
 sealed dock transfer packet,53,53 54 55,teacher sealed unit 3 file,student,"portfolio-codes.md: original day 53, private revision day 54, first score day 55.",yes
-earlier evidence selection sheet,55,55,unit 3 folder,student,courses/science-grade-4/u03-4/end-assessment.md selects earlier evidence. courses/science-grade-4/u03-4/fresh-diagnostics.md is unscored. The adult uses courses/science-grade-4/u03-1/assessment-record.md and courses/science-grade-4/u03-4/assessment-answer-key.md.,no
+earlier evidence selection sheet,55,55,unit 3 folder,student,courses/science-grade-4/u03-4/d055.md is the single two-sided student page for unscored fresh diagnostics and earlier evidence selection. The adult uses courses/science-grade-4/u03-1/assessment-record.md and courses/science-grade-4/u03-4/assessment-answer-key.md.,no
 parallel repair packets,56,56,unit 3 folder,student,"wave-repair.md, comparison-repair.md, key-repair.md, failure-repair.md. Three selected five-minute moves maximum; four teacher visits, three minutes each plus three routing minutes.",no
 unit 4 readiness sheet,56,56,unit 3 folder,student,"next-readiness.md: six paper minutes, four collect/sort. No other erosion practice in unit 3.",no
 next-readiness.md,56,56,teacher envelope until named day; student folder after use,student,"courses/science-grade-4/u03-4/next-readiness.md; integrated fields, no extra sheet.",no
@@ -308,3 +308,4 @@ Individual s02-X28-retest record,28,28,section 2.3 folder: x28-retest-record.md,
 modeling clay and large tokens,67,67 68,labeled unit 4 storage; originals in class folder,group,"Check ingredients/allergies; three tokens per stack, counted out and back. Adult cuts before day 68 class; no cutter at tables.",no
 blunt slicer,68,68,"adult-only storage, away from children",room,Adult only. Every cut is made before day 68 class; stored before children handle stacks.,no
 exit-58.svg,58,58,named-day teacher envelope; then student folder,student,Original vector in courses/science-grade-4/u04-1/; held diagrams opened only on named day.,no
+family.md,42,42,family folder,student,courses/science-grade-4/u03-1/family.md; English and Spanish unit 3 note. Give it directly to any student 18 or older.,no

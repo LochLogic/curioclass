@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 205" role="img" aria-label="Faulty model to repair"><rect width="720" height="145" fill="white"/><g font-family="Arial,sans-serif" font-size="20"><text x="15" y="28">Faulty model: S is taller; its tag goes onward.</text><path d="M 60 85 Q 105 20 150 85 T 240 85 T 330 85 T 420 85 T 510 85 T 600 85" fill="none" stroke="black" stroke-width="3"/><circle cx="160" cy="85" r="8" fill="white" stroke="black" stroke-width="2"/><path d="M 175 85 L 650 85 L 632 74 M 650 85 L 632 96" stroke="black" stroke-width="3" fill="none"/><text x="250" y="185">marked object goes to the far end</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 152" role="img" aria-label="Faulty rope model. R and S have the same peak spacing. S is taller, and its tag traces a larger loop.">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="22" fill="black">
+<text x="12" y="23">Faulty rope model</text>
+<text x="12" y="70">R</text>
+<text x="370" y="70">S</text>
+<path d="M 47 84 h 280 M 405 94 h 280" stroke="#666" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M 49 84 Q 77 48 105 84 T 161 84 T 217 84 T 273 84 T 329 84 M 407 94 Q 435 30 463 94 T 519 94 T 575 94 T 631 94 T 687 94" fill="none" stroke="black" stroke-width="3"/>
+<path d="M 340 65 a 7 18 0 1 1 -0.1 0 m -5 5 l 5 -5 l 5 5 M 702 61 a 10 30 0 1 1 -0.1 0 m -5 5 l 5 -5 l 5 5" fill="none" stroke="black" stroke-width="2.5"/>
+<circle cx="77" cy="66" r="7" fill="white" stroke="black" stroke-width="2.5"/>
+<circle cx="435" cy="62" r="7" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="106" y="142">R tag loops</text>
+<text x="473" y="148">S tag loops</text>
+</g>
+</svg>
