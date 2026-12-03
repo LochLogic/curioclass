@@ -31,9 +31,16 @@ The data you must check, row by row where it says so:
 - **Stale notes.** Run `python -X utf8 scripts/stale.py check`; it catches marked ones. Look for the rest: any
   note, plan note or review result that says something is not yet done, placed, written or decided when the
   repository shows it is. Each is a finding (LAYER process, the fix is the rewritten note).
+**Layers align up** (AGENTS.md). The progression is the top layer. Fail it only on a hard fault in its own rows
+(ownership, prerequisites, false content, an unsafe activity a row names, unreachable). Where a course page disagrees
+with a row, the course page changes: list it under "For the lower layers", never as a finding on the row, and never
+propose changing a row to fit a lower page. Where a frame or scope gives evidence that a row cannot be reached or
+taught as written, weigh that evidence on the row itself.
+
 Write docs/reviews/progression-{subject}-{date}.md: what you read (files, row counts); a verdict (2 to 4
 sentences); findings, most serious first, each with the skill ids, what is wrong, why it matters and the exact fix
-(a row edit where possible); a table "Settled by the expert" for choices you decide; a short list "For Cory"
+(a row edit where possible); a table "Settled by the expert" for choices you decide; a short list "For the lower layers" (course page, line, what
+it should change to fit the row); a short list "For Cory"
 (anything that changes what a grade teaches, scope, money, people or audience). Tag each finding LAYER
 (progression, standard, base text or process) and REPEAT (yes if the same kind as an earlier read in
 docs/reviews/, else new).

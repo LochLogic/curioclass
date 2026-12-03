@@ -17,7 +17,10 @@ afterwards.
 6. The decisions: docs/agents/decisions/DESK-ANSWERS.md, entries dated 2026-11-12 and 2026-11-13 for {subject}.
 7. What the progression reads left for the frames: the "For the course frames" sections of
    docs/reviews/progression-cross-2026-11-13.md and docs/reviews/progression-cross-codex-2026-11-13.md, and the
-   progression reviews for {subject} (docs/reviews/progression-{subject}-*2026-11-13.md).
+   progression reviews for {subject} (docs/reviews/progression-{subject}-*2026-11-13.md), and the "For the lower
+   layers" sections of the newer progression reports in docs/reviews/progressions/ for {subject}. The frame aligns
+   up to the progression rows (AGENTS.md, "Layers align up"): where a row cannot be fitted honestly, write it in
+   the frame's notes as "For the layer above" with the reason, and do not bend the row's meaning to fit.
 8. {extra}
 
 ## The file

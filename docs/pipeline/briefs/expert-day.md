@@ -18,6 +18,11 @@ learn the day's goal, and does the exit really measure it; do the minutes, mater
 pages and figures show what they claim and print legibly in black and white; does it meet the rubric; does it hand
 off cleanly both ways; is it in plain words a busy teacher reads fast.
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, frame, scope and sequence and unit plan) are the reference: where this day disagrees
+with them, that is a finding on this day, and its fix changes this day. Where this day cannot honestly
+fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer
+above" with the evidence: it is an owner call on the higher layer, never fixed from here.
+
 Write docs/reviews/day-NNN-<date>.md: what you read; a verdict (2 to 4 sentences); findings, most serious first,
 each with what is wrong, why it matters and the exact fix; a table "Settled by the expert" for item-level choices
 you decide; a short list "For Cory" only for scope, money, people or audience questions.
