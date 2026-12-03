@@ -117,7 +117,7 @@ that help a group (day 2) to the student's own semester goal (day 3), so the fir
 Days by load: the goal row owns three indicators and gets the fuller day 3; each wellness indicator gets a day. No
 readiness check (all rows are grade 8 rows: retrieval on day 1). End-of-unit check day 4: an unseen case with a prompt
 for each part of the five codes (a strength that helps the character and one that helps a group; the factors that would
-help or block the character's goal); the student's own goal sheet scored on its parts only. Candidate (teen sleep amounts): kept,
+help or block the character's goal, how the behavior could support health and well-being, and how one factor could change that result); the student's own goal sheet scored on its parts only. Candidate (teen sleep amounts): kept,
 one sourced line inside day 1, no day cost.
 
 ### Unit 2. What gets in the way
@@ -153,13 +153,13 @@ habit card on day 16.
 
 Course days 19 to 22, weeks 4 to 5. How information skill shapes results (day 19) comes before rating sources on the
 protein powder question (day 20), so students know why the rating matters; disinformation (day 21) follows rating, since
-a counter needs a traced source. Check day 22 has a prompt for each of the four codes. Candidate (energy drinks and
+a counter needs a traced source. On day 22 students rate all three, answer from a trustworthy source, use a product label to choose, and use a service directory to choose help and rehearse how to request it on paper. The clarity and disinformation prompts stay. Candidate (energy drinks and
 caffeine): dropped here, because day 20's packet keeps one question for its reading load; its sourced line moves to unit
 7 day 23, where caffeine is already an influence on the character's week (no day cost).
 
 ### Unit 7. Influences and my plan
 
-Course days 23 to 26, weeks 5 to 6. Judge the influences (day 23), design the plan (day 24), use one school resource on a
+Course days 23 to 26, weeks 5 to 6. Judge the influences (day 23), rehearse on the character and privately plan one school-day action using a resource (day 24), use one school resource on a
 step (day 25, a doing record). Check day 26 (goal slot 5; a 30-minute sitting) carries the day 25 record. SEL's coping
 unit (weeks 6 to 11) comes just after: health names it and does not teach it. Candidate (stress management): kept, one
 line inside day 24.
@@ -248,7 +248,7 @@ record and each student's written assessment. Candidate (tobacco-free policy): k
 
 Course days 69 to 72, weeks 14 to 15. Consent first (day 69), then prevention facts (day 70), then confidential services
 (day 71), so the facts sit between the relationship skill and getting care. Check day 72, with one facts-in-use item
-from day 70 (how a method prevents infection or pregnancy). Owns no indicator; practices
+from day 70 (which pregnancy or sexually transmitted infection risk a method addresses and how). Owns no indicator; practices
 NHES.S4.12.4 and NHES.S3.12.1. Candidate (reproductive rights and state laws): kept, one line on day 70 that the school
 adds its state's rules.
 
@@ -356,7 +356,7 @@ neighbor's minutes:
 | 10 (fairness by level, S2.12.3) | day 9, whose data cards are read on the five-level map | one of the two places is studied as a class | 45 |
 | 13 (who can be reached, S3.12.1) | day 14: the town map and the access cards on one sheet | the school list is filled in as a class | 45 |
 | 19 (information skill, S1.12.5) | day 20: the clear and the confusing handout are the packet's first two sources | the label comparison | 45 |
-| 24 (design the plan, S2.12.4) | day 25: the plan is designed with its resource step | the private plan becomes optional homework kept by the student | 45 |
+| 24 (design the plan, S2.12.4) | day 25: rehearse one character example, then each student privately chooses an ordinary school-day influence, a resource and one manageable action before using the resource; the teacher checks the steps with the content covered | replace the second character rehearsal with the in-class private plan | 45 |
 | 28 (relationships, S4.12.2) | day 27: the channel templates are written to a friend, a manager and a doctor's office | the post template | 45 |
 | 32 (negotiation, S4.12.8) | day 33: the values scenes are negotiated, then reworded | the 15-minute pair rehearsal is 8 | 45 |
 | 38 (boundary rehearsal, Fluency) | days 37 and 39: 10 minutes of scripted rehearsal on each | one scenario on each day | 45 |

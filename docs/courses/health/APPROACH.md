@@ -61,8 +61,8 @@ about a student's own behavior, stand in for the rehearsal with people, or give 
 
 Every unit gives a home task (a talk with a trusted adult the student chooses, or a short list to read together); a
 student with no adult to talk with can use a school adult. Family notes are in English and Spanish, written when the
-unit is finished; a unit with a leave-out note gets the longer form (what it covers, the dates, how to opt out: in a
-school through the school, at home the parent decides).
+unit is finished; a unit with a leave-out note gets the longer form (what it covers, the dates, how to opt out).
+Send the note directly to a student who is 18 or older. The student makes their own leave-out or consent choice, including at home, under the school's applicable rules. For a younger student, follow the school or family leave-out process.
 
 ## Sources (unit field 10)
 
