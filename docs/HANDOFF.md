@@ -1,6 +1,6 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-03 (Codex stopped until the reset; Arts and Music frames at final read). The reasons behind decisions are in the decision log,
+Where the work stands and what to do next, as of 2026-12-03 (Codex paused after the rubric rewrite; Arts and Music frames at final read). The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
 
@@ -33,12 +33,16 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   fix (media arts K to 2, 3 to 5 and 9 to 12, theater 3 to 5 and 6 to 8). `chain.py queue --final` lists the ready
   ones. The arts lens Cn10 line and the VA 6 to 8 frame's Benin fact landed in PR #356; the same Benin wording in VA
   6 to 8 scope-and-sequence.md (line 86) and days.csv (day 65) waits until that frame is green.
-- **Codex: stopped, one more week planned.** The 2026-12-02 burn spent the pool; every PC task (CurioReads-prog,
-  -other, -extra, CurioFix, CurioLane-math, -ela, CurioSupervisor) is disabled, not deleted, and `STOP` is in place.
-  The weekly limit resets Dec 8, 9:48 PM Denver (a post said it may come earlier). Restart needs Lemay's typed OK
-  in the thread. Burn results (81 progression reads, all FAIL; 62 triages; fix PRs #294 to #330) are in
-  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/). The closed fix PR #303 (progx science) is kept
-  as branch `lead/fix-progx-science` for its re-run.
+- **Codex: paused 2026-12-03, rubric rewritten.** Round one (Dec 3, 07:02 to 11:14 Denver) ran with auto re-read
+  (PR #392): fix PRs #393 to #428, 29 progression re-reads, 0 PASS. Cause: the progression rubric failed a slice for
+  any course-page mismatch and fresh readers never converged. PR #436 rewrote it: layers align up (AGENTS.md), a
+  progression read fails only on a hard fault in its own rows, course-page mismatches go under "For the lower
+  layers", and lower reads flag "For the layer above" as owner calls. Science K got a Claude final read (PASS, branch
+  `lead/final-reads-progressions`). STOP, STOP-FIX and STOPPED.txt are in place; CurioReads-prog, -other and CurioFix
+  are disabled; hold.txt holds the plan lines and second-round re-reads. Before a restart: set aside
+  _scratch/codex-night/failed.txt (its fail counts are from the old rubric and would flag slices at 3), and get
+  Lemay's typed OK in the thread. The Dec 2 burn results are in
+  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/); branch `lead/fix-progx-science` is kept.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Writing lanes** stay off; top down only after the reset.

@@ -68,7 +68,7 @@ Concept area: algorithms and design. Day 7 shows the choice card worked and trac
 base), day 8 modifies a working game algorithm, day 9 makes the pair's own, and day 10 compares two algorithms for one
 job by their effect on people, on unit 1's benefit-risk-chart. That is trace, modify, make on g3-algorithm-combo
 (three days for the row that carries unit 3), then one day for g3-algorithm-effects. Day 9's card sets, with their
-authors named, are the programs unit 3 builds.
+teacher-assigned author codes, are the programs unit 3 builds.
 
 - **End-of-unit assessment:** the mid-year course-level check on day 11 stands for it (frame Days), and day 12 is its
   respond day. See "For the lead" 1 on the gate.
@@ -90,8 +90,8 @@ days); the other three rows take one each.
   and a two-minute feedback item scoring E3-PRO-PD-05 (a new short program and a partner's look-for form with one
   suggestion: the change the child would make and what they would test), with each child's five-minute solo build at
   the pair's device scoring E3-PRO-PD-04 on a short rubric (each structure present, it runs, it matches the
-  algorithm, credit line present). The solo build codes a student-created algorithm: the child's own day 11
-  field-day algorithm, returned with its marks on day 12, or a classmate pair's day 9 card set with its authors named;
+  algorithm, both codes present in the credit line). Use a teacher-assigned author code on either source for the solo build: the child's own day 11
+  field-day algorithm, returned with its marks on day 12, or a classmate pair's day 9 card set with its teacher-assigned author code;
   Curio Class supplies none, since E3-PRO-PD-04 says student-created. The day 16 line and the pair program are
   supporting evidence. With few devices the solo turns run at stations through day 20 and the first half of day 21;
   on one screen through days 20 and 21 as time allows, with those not reached recorded on the no-device path.
@@ -162,7 +162,7 @@ is scored on day 31).
 
 **A shorter session (30 minutes).** The retrieval trace stays at three minutes and the device close at four, so a
 session teaches about 23 minutes: each teaching day keeps its one worked example and its exit ticket and drops its
-second example (the second sorting-tree group on day 7, the second read program on day 17, the fourth buggy program on
+second example (the second sorting-tree group on day 7, the second read program on day 17, one isolated bug example after the combined program on
 day 19, the third case on days 28 and 30); the check and end sittings keep one prompt per id at about 20 minutes, with
 the day 20 solo builds unchanged.
 

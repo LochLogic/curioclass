@@ -19,7 +19,7 @@ The teacher sets out the afternoon pairs after the lesson, photographs them and 
 
 ## When there is no sun, or a surface is too hot
 
-Show the morning halves of the published reserve cards (concrete, dirt, grass and a metal bench seat; cards 1 to 4 in cards-assessment-warmth.md) and say aloud that someone else measured them with a heat reader, and that a picture is weaker than touching. Sand and water are compared only on a live sunny day: they wait for the next sunny look. A surface that feels hot or uncertain to the teacher is never offered to a child; the teacher checks first and uses the reserve cards instead.
+For the slide or bench hook, the morning bus-stop cards show what someone else measured with a heat reader. For sand, soil, rock and water, use completed teaching records for those materials: a morning and an afternoon comparison for each, and a second site's set for day 48. Each card identifies the source, observer, date, place, look time, matched starting conditions, equal exposure interval and observed result. Read the actual comparison aloud, including about the same. A surface that feels hot or uncertain to the teacher is never offered to a child; the teacher checks first and uses the reserve cards instead.
 
 ## Day 52
 

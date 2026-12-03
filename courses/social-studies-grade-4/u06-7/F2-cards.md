@@ -5,7 +5,7 @@ unit: 6.7
 version: draft, not yet taught
 credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
-# F2 unseen admission cards
+# F2 unseen ratification and admission cards
 
 New Jersey: 1787
 

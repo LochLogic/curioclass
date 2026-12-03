@@ -195,8 +195,8 @@ day 168 (week 20), Respond day 169. Candidate settled, no day cost: the step-bac
 Course days 170 to 179, weeks 21 to 26, then the year-end check. Three groups, the second with two Application
 sessions: propose and start (170 to 172), keep everyone in (173 to 176, day 175 the moved session of improvement work),
 speak up and thank (177 to 179). Teaches AASL.III.D.2 (day 173). End-of-unit evidence is the grade 5 year-end check on
-day 180 (week 26), Respond day 181 (week 27). Candidate cells settled, no day cost: the classroom-only version where the
-principal or council cannot host the proposal (day 170); the habits case from a cited source, a third place (day 173).
+day 180 (week 26), Respond day 181 (week 27). If a meeting is unavailable, send the written proposal through the teacher to the
+principal or student council. Carry out a school-facing part the class can complete in its room (day 170). The habits case uses a cited source from a third place (day 173).
 
 ### Unit 18. Choices with reach
 

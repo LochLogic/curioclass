@@ -99,7 +99,7 @@ rule and the school's device rules; the printed catalog cards do the same job in
 day 8 and pointed at on day 11.
 
 Assessment: end-of-unit assessment on day 11, about 15 minutes: the named book circled from a catalog entry, then
-one other kind of source circled to try if that book does not answer (~AASL.IV.B.1, more than one kind), four fiction
+one other kind of source circled to try if that book does not answer (~AASL.IV.B.1, preparation for grade 4), four fiction
 spines in order by the author's letters, a credit line for a new cover (AASL.VI.B.2, marked from the page) and the
 pointing item "point at the one who respects the maker" (two pictured children, one copying a book's sentence as their
 own, one writing the fact with a credit line; VI.B.2's rights half), the stop steps pointed in order (~AASL.VI.A.1).
@@ -133,8 +133,8 @@ explains why the two differ (different kinds of turtle live different lengths; d
 different sizes), so the lesson is "check, and see why", not "one book was wrong"; every figure is true of a named
 kind, checked at the days' accuracy read. Retrieval: day 16 opens with a credit line said for the two turtle covers,
 which leads into "who made it" (the teacher finds the differing pages herself); day 17 opens with the answering page
-found by its heading, the first practice round. Leans: ela:e2-author-purpose (weeks 10
-to 12) and social-studies:ss2-source-maker (weeks 2 to 8) come before. Two leans come later than the frame's table
+found by its heading, the first practice round. Leans: ela:e2-author-purpose (what the author wants the text to do, weeks 10
+to 12) and social-studies:ss2-source-maker (who made the source, from its label, weeks 2 to 8) come before. Library combines these moves on books and invented pages. Two leans come later than the frame's table
 says for one of them: social-studies:ss2-two-accounts is taught in weeks 22 to 23 (the frame said 18 to 23,
 overlapping) and ela:e2-compare-texts in weeks 25 to 32, so day 16 carries the frame's "if later" bridge for both: the
 unit shows the same-and-different compare itself, one neutral fact at a time, and borrows no social studies case.
@@ -157,9 +157,9 @@ company; invented pages on paper, no open search. Whose voices (C12): recorded b
 Arc: a pretend poster, the template, and planning two questions for a person shown (day 21); the questions checked
 in passing, then a whole-class interview of a visiting staff member, each group asking one question and one follow-up
 (about 50 seconds a group), and what each member added said (day 22: retrieval 3, finishing questions 4, interview 8,
-member-added round 3 minutes; if no staff member can visit, the teacher reads Curio Class's written first-person
-answer card as "our school's gardener", APPROACH.md Sensitive ground item 8); a book fact found, facts sorted and the
-poster drafted with credit lines, after a two-minute class book retrieval (day 23); the star and wish frame said once,
+member-added round 3 minutes; if no staff member can visit, the teacher introduces the fictional card and reads the
+printed credit aloud: "Practice gardener interview, written by Curio Class", APPROACH.md Sensitive ground item 8); a book fact found, facts sorted and the
+poster drafted with credit lines, using the printed credit for the practice card or the consenting speaker’s role for an actual interview, after a two-minute class book retrieval (day 23); the star and wish frame said once,
 then the pair share, say-back, one fix and the spoken look-back (day 24); the
 end-of-unit assessment (day 25); the poster wall, self-check and reteach (day 26). Asking comes before the poster so
 the person's answers are among the facts sorted. Load: g2-group-research days 21, 22 and the station on 25;
@@ -186,7 +186,7 @@ before the drafting on day 23; asking another to explain an idea and offering on
 question on day 22. Day 22's group round opens with the shared talk turn card's two pictures in SEL's words, "eyes
 look, wait my turn" (SEL STANDARD section 7): where the school runs SEL, a reminder; where it does not, taught there.
 Sensitivity: interviews by APPROACH.md Sensitive ground item 8 (day 22's note lists the limits);
-the person credited by job, never a full name; groups mixed by the teacher. Whose voices (C12): recorded by the unit
+a live speaker credited by job and the practice card by its printed title and maker; groups mixed by the teacher. Whose voices (C12): recorded by the unit
 plan.
 
 ## Course-level checks
@@ -203,8 +203,8 @@ settled.
 
 **Codes and checks.** Both owned codes are sampled on a check: AASL.IV.A.2 on both, AASL.VI.B.2 (both halves, the
 credit line and the respect item) on the year-end. Of the carried codes, ~AASL.I.A.1, ~AASL.IV.B.4 and ~AASL.II.B.2
-are sampled. Not sampled on a check, by design: ~AASL.IV.B.1 (more than one kind of source; asked in full on day 11,
-the lookup and a second kind circled; the year-end's single catalog item is one kind, so it stays as
+are sampled. Not sampled on a check, by design: ~AASL.IV.B.1 (day 11 practices
+one catalog lookup. Naming another kind is preparation for the grade 4 search across kinds. The year-end lookup stays as
 g2-catalog-lookup evidence and claims no code); ~AASL.IV.B.3 (who made it; the year-end's 18 minutes hold the two
 owned codes and the catalog, sort and differ items, and the maker question returns in grade 3,
 g3-source-kinds-and-makers); ~AASL.VI.A.1 (the stop rule, pointed at

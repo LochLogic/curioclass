@@ -36,13 +36,13 @@ map table holds the placement until the store folder is made (For the lead 3).
 
 ## Unit 1. Inputs, outputs and our choices online (days 1 to 6, weeks 1 to 6)
 
-Concept area: systems and security. Arc: the parts of a device by name, sorted input or output, and the system-diagram
+Concept area: systems and security. Arc: the parts of a device by name, sorted by role in the pictured action (input, output or both), and the system-diagram
 (day 1); one real press traced from input to output on a device (day 2); the benefit-risk-chart for one pictured tool
 (day 3); what happens to a post on a paper pretend page, placed on the chart (day 4). The diagram comes before the device
 so the trace has a picture to land on, and the chart comes before online consequences because it is that row's model_in.
 Practices: IC3 (days 2, 3, 4), ESR1 (day 3), ESR2 (day 4, the copied-picture card), IC5 (day 2 pair roles).
 
-Assessment: the end-of-unit assessment on day 5 (sort new part cards and place a new action on the diagram; one benefit,
+Assessment: the end-of-unit assessment on day 5 (sort new part cards by their pictured action and place a new action on the diagram; one benefit,
 one harm and a remedy for a new tool; spoken, what happens next to a new post). E2-SYS-HW-11's spoken part, how the parts
 work together for an unseen action, is heard during the partner work of days 3 and 4, fifteen children each, about six
 minutes, after days 1 and 2 taught it: each child explains one new action card (a press, the part, what changes) to the
@@ -55,7 +55,7 @@ harms (day 3, no home questions).
 ## Unit 2. Steps that repeat (days 7 to 10, weeks 7 to 10)
 
 Concept area: algorithms and design. Arc: trace a worked step-card dance with a start card and a repeat card (day 7),
-modify one card and predict (day 8), make a pair algorithm another pair follows (day 9), then judge a classroom rule for
+modify one card and predict (day 8), make a pair algorithm another pair follows (day 9), then use two pictured players and tokens at the desk to judge a first-turn rule for
 fairness (day 10). Trace, modify, make in that order on one construct; the fairness day sits with the algorithm it judges
 and gives unit 4 its first words for "left out". Days follow load: three sessions for the repeat row, one for the
 fairness row. Practices: CT6 (day 7), CT8 and IC3 (day 9), ESR1 (day 10).
@@ -67,7 +67,7 @@ and changed when it went wrong. The repeat count stays at 2 to 4, counted pass b
 27 to 29).
 
 Candidate settled: kept, a drawing algorithm (a square) beside the dance on day 9, zero added days. Sensitivity: day 10's
-fast-runner rule (disability; NCDJ wording from the sensitivity read).
+pictured first-turn rule (disability; NCDJ wording from the sensitivity read).
 
 ## Unit 3. Programs that repeat (days 13 to 20, weeks 13 to 20)
 
@@ -123,7 +123,7 @@ Assessment: the end-of-unit assessment on day 31 (match two new machines; place 
 tool solved or what idea it helped its people share; spoken, an interest and a computing job), response time day 32.
 Each case card on the timeline is a span, not a point: from the earliest use its source documents to today where the
 source says it is still used. The Computer History Museum's abacus page gives no origin date (used for centuries,
-still common today), so the abacus is drawn as the longest span; khipu as the Smithsonian National Museum of the
+still common today). Give the abacus card an open left edge labeled ‘earlier use, start unknown’. Mark documented periods without ranking spans with unknown endpoints. Show khipu as the Smithsonian National Museum of the
 American Indian page words it (the Inka period and earlier Andean peoples; that page is a "browser check" for the
 lead); braille from the 1820s to today (Library of Congress). Braille and khipu carry E2-SOC-HI-14's "express ideas"
 part (reading and writing, records), the abacus its problem part. Week 31 is a core check week; this is a unit assessment
