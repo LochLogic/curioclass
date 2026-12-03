@@ -39,7 +39,7 @@ Grade 11 started every 11 to 12 code on American texts, with the topic area, the
 | e11-lit-interpretations (RL.11-12.7): Trifles in two versions | Unit 2, e12-lit-interpretations | The Shakespeare part: versions of Hamlet judged against the text |
 | e11-word-strategies (L.11-12.4): a historical dictionary on old words | e12-word-strategies. Unit 1 day 3 retrieves grade 11 word changes before teaching the reflect family (L.4b). Unit 2 owns the full L.4 row and retrieves the remaining strategies on days 16 to 19. | Early Modern and legal vocabulary, the four strategies chosen flexibly |
 | e11-syntax-effect (L.11-12.3): varied syntax, one sentence a week | Unit 2, e12-syntax-effect | Shakespeare's inverted syntax read for sense; a paragraph revised for one effect |
-| e11-argument (W.11-12.1): one counterclaim fitted to the audience | Unit 2, e12-argument | Claims and counterclaims developed fairly and thoroughly in a discipline's norms (literary, then legal) |
+| e11-argument (W.11-12.1): a counterclaim developed and weighed for the intended audience | Unit 2, e12-argument | Apply that work first to literary criticism, then to a new legal case, using the conventions of each |
 | e11-lit-irony (RL.11-12.6): short satire with the gap flagged | Unit 3, e12-lit-irony | Sustained satire whose persona never breaks |
 | e11-lit-structure (RL.11-12.5): single structural choices in short texts | Unit 3, e12-lit-structure | A tragic and a comic resolution compared across two whole plays |
 | e11-figurative-nuance (L.11-12.5): paradox and hyperbole in Thoreau | Unit 3, e12-figurative-nuance | Figures whose role is dramatic or comic; near-synonyms with weight |
