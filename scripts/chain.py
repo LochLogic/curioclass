@@ -574,8 +574,9 @@ def delta_info(node):
                 pdiff.append(_udiff(old or '', text_at(f, h) or '', f))
     brief = ('A small-change read. The node was read in full and passed (%s). Read only what changed: its own diff '
              'and the diff of its parent since it was read. Answer: STATUS: PASS or STATUS: FAIL (hard faults only, '
-             'AGENTS.md), then RIPPLE: none (nothing below this node is affected) or RIPPLE: yes (name what below '
-             'needs a look). Keep the read-hashes and read-kind footers.' % full['report'])
+             'AGENTS.md; a disagreement with a layer below is listed under "For the lower layers", never failed), '
+             'then RIPPLE: none (nothing below this node is affected) or RIPPLE: yes (name what below needs a look). '
+             'Keep the read-hashes and read-kind footers.' % full['report'])
     return {'nodes': {node: {f: stamp.file_hash(f) for f in fs}}, 'what': 'a small-change read of %s' % node,
             'kind': 'delta', 'drift': round(d, 3), 'brief': brief, 'diff': ''.join(diffs), 'parent_diff': ''.join(pdiff),
             'footer': '<!-- read-kind delta -->'}
