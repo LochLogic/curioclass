@@ -79,12 +79,12 @@ k|science-k5|Earth and Space Science|Living Things Change Their Environment|Anim
 9|biology|Life Science|Evolution|Evidence for common ancestry; natural selection and adaptation|HS-LS4-1;HS-LS4-2;HS-LS4-3;HS-LS4-4;HS-LS4-5
 9|biology|Life Science|Ecology and Populations|Carrying capacity, energy flow and ecosystem dynamics|HS-LS2-1;HS-LS2-2;HS-LS2-4;HS-LS2-6
 9|biology|Life Science|Biodiversity and Human Impact|Reduce human impact on ecosystems; group behavior|HS-LS2-7;HS-LS2-8;HS-LS4-6
-9|earth-space|Earth and Space Science|Stars and the Big Bang|Life cycle of stars; origin of the universe and elements|HS-ESS1-1;HS-ESS1-2;HS-ESS1-3
-9|earth-space|Earth and Space Science|Orbits and Earth's History|Kepler's laws; age of Earth and plate history|HS-ESS1-4;HS-ESS1-5;HS-ESS1-6
-9|earth-space|Earth and Space Science|Earth's Systems and Feedback|Internal and surface processes; feedback loops|HS-ESS2-1;HS-ESS2-2;HS-ESS2-3;HS-ESS2-7
-9|earth-space|Earth and Space Science|Water and Earth Materials|Properties of water shape surface processes|HS-ESS2-5
-9|earth-space|Earth and Space Science|Climate Systems|Energy flow and climate change; carbon cycle|HS-ESS2-4;HS-ESS2-6;HS-ESS3-5;HS-ESS3-6
-9|earth-space|Earth and Space Science|Resources and Sustainability|Natural resources, hazards and sustainable management|HS-ESS3-1;HS-ESS3-2;HS-ESS3-3;HS-ESS3-4
+12|earth-space|Earth and Space Science|Stars and the Big Bang|Life cycle of stars; origin of the universe and elements|HS-ESS1-1;HS-ESS1-2;HS-ESS1-3
+12|earth-space|Earth and Space Science|Orbits and Earth's History|Kepler's laws; age of Earth and plate history|HS-ESS1-4;HS-ESS1-5;HS-ESS1-6
+12|earth-space|Earth and Space Science|Earth's Systems and Feedback|Internal and surface processes; feedback loops|HS-ESS2-1;HS-ESS2-2;HS-ESS2-3;HS-ESS2-7
+12|earth-space|Earth and Space Science|Water and Earth Materials|Properties of water shape surface processes|HS-ESS2-5
+12|earth-space|Earth and Space Science|Climate Systems|Energy flow and climate change; carbon cycle|HS-ESS2-4;HS-ESS2-6;HS-ESS3-5;HS-ESS3-6
+12|earth-space|Earth and Space Science|Resources and Sustainability|Natural resources, hazards and sustainable management|HS-ESS3-1;HS-ESS3-2;HS-ESS3-3;HS-ESS3-4
 10|chemistry|Physical Science|Atomic Structure and the Periodic Table|Atomic structure predicts properties; periodic patterns|HS-PS1-1
 10|chemistry|Physical Science|Bonding and Intermolecular Forces|Ionic and covalent bonds; structure determines properties|HS-PS1-3;HS-PS2-6
 10|chemistry|Physical Science|Chemical Reactions and Equations|Predict products; balance equations|HS-PS1-2;HS-PS1-7

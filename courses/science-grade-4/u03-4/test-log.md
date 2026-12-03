@@ -17,10 +17,9 @@ Receiver position: __________ Code-key version: __________
 
 Use one copy per system and condition. Keep every trial and any repeated timing.
 
-The receiver leaves Sent covered until every received message is recorded.
-Copy Sent from the private sender card afterward.
+Cover Sent until the receiver records what arrived. Then check the private sender card.
 
-Record each sent and received message for both systems in quiet.
+Record both quiet runs, including what happened to every message. If time runs out, keep the pairs so far. Mark Cut off for a message still in progress. List each message you never started as Not sent. Mark completed messages the receiver did not detect as Missed.
 
 | Run message | Sent | Received | Whole message correct? |
 |---|---|---|---|
@@ -32,7 +31,9 @@ Record each sent and received message for both systems in quiet.
 
 Correct out of five: ____ Duration, whole seconds: ____
 
-Reading: clear / unclear   Repeat reason: __________
+Result: Finished / Timed out (last boundary missing) / Unclear / Unmeasured
+
+Reason: __________
 
 Repeat duration: ____ Original retained: ____
 

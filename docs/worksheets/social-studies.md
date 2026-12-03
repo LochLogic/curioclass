@@ -1,6 +1,6 @@
 # Worksheets: Social Studies
 
-Covers Kindergarten through Grade 5 Social Studies by grade, the three middle school courses (World Geography, World History, US History to 1877) and the five high school courses (World History, US History since 1877, Government, Economics, Psychology). Each list follows the C3 Framework and runs in teaching order through the year, with review sheets at natural checkpoints.
+Covers Kindergarten through Grade 5 Social Studies by grade, the three middle school courses (World Geography, World History, US History to 1877) and the five high school courses (World History, US History since 1877, Government, Economics, Psychology), with Economics' Personal Finance list (units 8 and 9) as a unit of its own, every dollar figure invented and never a student's own or family finances. Each list follows the C3 Framework and runs in teaching order through the year, with review sheets at natural checkpoints.
 
 ## ss-k: Kindergarten Social Studies
 
@@ -511,6 +511,54 @@ Covers Kindergarten through Grade 5 Social Studies by grade, the three middle sc
 | 40 | Tariff Case Study | Source analysis | Global Trade | Analyze research findings on the 2018 steel tariffs and identify who gained, who paid and the net effect. |
 | 41 | Trade Balance Data | Data and graphs | Global Trade | Graph US imports and exports with 5 partners and explain what a trade deficit does and does not mean. |
 | 42 | Economics Course Review | Review | Global Trade | Answer 15 mixed questions across the course and write one paragraph applying supply and demand to a current event. |
+
+## personal-finance: Personal Finance
+
+| # | Worksheet | Type | Module | Students |
+|---|---|---|---|---|
+| 1 | Gross to Net | Practice | Earning Income and Paychecks | Compute net pay for 6 invented paychecks after federal, state, Social Security and Medicare withholding. |
+| 2 | Pay Stub Draw and Label | Diagram | Earning Income and Paychecks | Label an invented pay stub (gross, deductions, year-to-date, net) and answer 8 questions about it. |
+| 3 | Hourly, Salary and Overtime | Apply | Earning Income and Paychecks | Compute weekly pay for 5 invented workers, including overtime at 1.5 times after 40 hours. |
+| 4 | Two Job Offers | Organizer | Earning Income and Paychecks | Compare 2 invented job offers by salary, health insurance, retirement match and paid time off. |
+| 5 | Form W-4 in Plain Words | Read and respond | Earning Income and Paychecks | Read a plain-language guide to Form W-4 and answer questions about how withholding works. |
+| 6 | Simple Tax Return | Apply | Earning Income and Paychecks | Complete a simplified invented tax calculation with a standard deduction and brackets to find the refund or amount owed. |
+| 7 | Find the Pay Stub Errors | Review | Earning Income and Paychecks | Find and fix 6 mistakes in an invented pay stub, then compare it to a second job offer. |
+| 8 | Needs, Wants or Savings? | Practice | Budgeting and Spending | Sort 15 invented expenses into needs, wants and savings, and defend 3 tricky choices. |
+| 9 | The 50/30/20 Budget | Apply | Budgeting and Spending | Build a 50/30/20 budget for an invented $2,800 monthly net income and adjust it when rent rises. |
+| 10 | First Apartment Budget | Planner | Budgeting and Spending | Plan an invented first apartment budget of $2,400 for rent, utilities, food, transport and fun. |
+| 11 | Two-Week Spending Log | Log | Budgeting and Spending | Total an invented character's 2-week spending log by category and compare it to the budget. |
+| 12 | Unit Price Showdown | Apply | Budgeting and Spending | Compare unit prices for 8 invented grocery items and compute the monthly savings from switching. |
+| 13 | Budget Circle Graph | Data and graphs | Budgeting and Spending | Turn an invented budget into a circle graph with percentages and identify one change to save more. |
+| 14 | Fix the Budget Mistakes | Review | Budgeting and Spending | Find 6 math and planning errors in an invented monthly budget, correct them, and rebalance it. |
+| 15 | Emergency Fund Goals | Apply | Saving and Compound Interest | Compute 3-month and 6-month emergency funds for 3 invented workers and how long each takes to build. |
+| 16 | The Compound Interest Formula | Practice | Saving and Compound Interest | Use A = P(1 + r/n)^(nt) to compute balances for 6 invented savings accounts. |
+| 17 | Start at 16 or 26? | Data and graphs | Saving and Compound Interest | Compare 2 invented savers putting in $50 a month at 5% from ages 16 and 26, and graph their balances. |
+| 18 | Annual, Monthly or Daily? | Apply | Saving and Compound Interest | Compare one invented deposit compounded annually, monthly and daily over 10 years. |
+| 19 | Savings Options Compared | Organizer | Saving and Compound Interest | Compare 3 invented savings options (basic savings, CD, high-yield) on APY, access and minimums. |
+| 20 | Beating Inflation | Apply | Saving and Compound Interest | Compute the real return for 4 invented accounts when inflation is 3% and decide which grow buying power. |
+| 21 | Compound Interest Cross-Number | Review | Saving and Compound Interest | Fill a cross-number puzzle whose answers are compound interest, emergency fund and real return calculations. |
+| 22 | Credit Score Factors | Data and graphs | Credit and Debt | Read a circle graph of credit score factors and rank 8 actions that raise or lower a score. |
+| 23 | Credit Card Statement | Diagram | Credit and Debt | Label an invented card statement and compute the interest charged on the balance. |
+| 24 | The Minimum Payment Trap | Apply | Credit and Debt | Track an invented $2,000 balance at 22% APR paying the minimum versus $150 a month. |
+| 25 | Car Loan Amortization | Data and graphs | Credit and Debt | Complete the first 6 rows of an invented car loan amortization table and estimate the total interest. |
+| 26 | Student Loan Types | Read and respond | Credit and Debt | Read about subsidized, unsubsidized and private loans and calculate interest for 2 invented borrowers. |
+| 27 | Four Years of Credit Choices | Timeline | Credit and Debt | After The Credit Card Diaries tool, trace an invented young adult's 6 credit decisions and their effects on score and debt. |
+| 28 | Credit and Debt Review | Review | Credit and Debt | Compute card interest, read an amortization row, and rank credit actions. |
+| 29 | Stocks, Bonds and Index Funds | Organizer | Investing Basics | Compare stocks, bonds and index funds on risk, return, fees and diversification. |
+| 30 | Risk and Return History | Data and graphs | Investing Basics | Read historical average yearly returns and worst years for stocks, bonds and cash and describe the trade-off. |
+| 31 | Fees Matter | Apply | Investing Basics | Compute the 30-year growth of an invented $10,000 at 7% with a 0.1% fee versus a 1% fee. |
+| 32 | Diversification Check | Practice | Investing Basics | Rate 5 invented portfolios for diversification and explain the risk in the least diversified one. |
+| 33 | Retirement Accounts and Matches | Read and respond | Investing Basics | Read about 401(k)s, IRAs and employer matches and compute the match for 3 invented workers. |
+| 34 | Too Good to Be True | Source analysis | Investing Basics | Analyze 4 invented investment pitches for red flags like guaranteed returns and pressure to act fast. |
+| 35 | Investing Basics Review | Review | Investing Basics | Compare investment types, compute a fee effect, and spot a red flag in a pitch. |
+| 36 | Insurance Words Cloze | Vocabulary | Insurance and Protecting Yourself | Complete a cloze passage about an invented renter's claim using premium, deductible, copay, coinsurance, claim and policy. |
+| 37 | Quiet Year, Theft Year, Fire Year | Data and graphs | Insurance and Protecting Yourself | Compare 3 invented renters plans' yearly cost in a quiet year, a theft year and a fire year. |
+| 38 | Health Plan Costs | Apply | Insurance and Protecting Yourself | Compute out-of-pocket costs for 3 invented medical events under 2 health plans. |
+| 39 | Which Coverage Pays? | Practice | Insurance and Protecting Yourself | Match 6 invented car accidents to liability, collision or comprehensive coverage and explain each. |
+| 40 | Safe or Risky Habits | Practice | Insurance and Protecting Yourself | Sort 12 habits into safe and risky for protecting personal information and fix 4 risky ones. |
+| 41 | Spot the Scam | Source analysis | Insurance and Protecting Yourself | Analyze 5 invented texts and emails for scam signs and write the safe response to each. |
+| 42 | Protecting Yourself Review | Review | Insurance and Protecting Yourself | Compute plan costs, match coverage types, and identify a scam with evidence. |
+| 43 | Paying for College in Senior Year | Apply | Credit and Debt | Order the senior-year aid steps and compare 2 invented aid offers by net price, not total aid, before a May 1 decision. |
 
 ## psychology: Psychology
 

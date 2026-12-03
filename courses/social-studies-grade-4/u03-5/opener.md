@@ -14,7 +14,7 @@ Days 55 to 59, forty minutes each. Day 55 organizes taught evidence. Day 56 repa
 
 ## Before class
 
-Print the named masters below and teacher-key.md. Keep keys separate. Every teaching day uses `exit: half`, thirty paper slips. Use the source records and local photos, never a live visit as a hinge. Dates without a supplied source date stay undated. Read original captions neutrally. Do not show completed check answers or held photographs early.
+Print the named masters below and teacher-key.md. For day 58, use assessment-answer-key.md for Q1 to Q3 and assessment-answer-key-2.md for Q4 to Q5. Use assessment-answer-key-2.md for the day 59 retries. Keep keys separate. Every teaching day uses `exit: half`, thirty paper slips. Use the source records and local photos, never a live visit as a hinge. Dates without a supplied source date stay undated. Read original captions neutrally. Do not show completed check answers or held photographs early.
 
 - writing-headings.md
 - recall-cards.md
@@ -22,7 +22,7 @@ Print the named masters below and teacher-key.md. Keep keys separate. Every teac
 
 ## Errors and repair
 
-Priority letters: F/G/H/I/E/B/N. Use the unit record and teacher key. One scale: shown, shown with help, not yet seen. Keep each component separate; never total labels. Access supports are not content help. Blank means unobserved, not failure. Record content prompting.
+Priority letters: F/G/H/I/E/B/N. Use the unit record and the key for the work you mark. One scale: shown, shown with help, not yet seen. Keep each component separate; never total labels. Access supports are not content help. Blank means unobserved, not failure. Record content prompting.
 
 Return each exit next day, except 57 returns for content repair on 59. Five Return and repair minutes plus the first five work minutes hold one priority per child. Alternatives share these slots. If more than ten of thirty miss, use the contrast with the class; otherwise meet the priority group while others follow written moves. Retry a fresh partial component. Papers and written moves reach everyone.
 

@@ -401,7 +401,7 @@ National Career Development Guidelines, 2024) are in data/standards/ncdg-2024.tx
 **Scope and sequence states:** the fields studied. **Section plan fills:** the applied task and its data source.
 **Confidence:** thin.
 
-### 8. Personal finance, grades 9 to 12
+### 8. Personal finance, inside Economics (grades 11 to 12)
 
 **Rests on.** The Consumer Financial Protection Bureau's review tool (2015), read in part by the writer only.
 

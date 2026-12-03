@@ -2547,3 +2547,18 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
 - Edited in place: docs/courses/science-grade-1/scope-and-sequence.md (unit 3 evidence rule), s03.md fields 5, 8 and
   10, u03-1.md; the day 24, 26 and 36 pages, cards and keys; items, wrongs, handbacks, errors, sources, materials and
   ledger rows. Blind re-read: docs/reviews/science-grade-1/key-read-claude-photos-u03-u04-2026-12-02.md.
+
+## 2026-12-02: Personal finance fold finished in the catalogue (Lemay, in chat, on the plan's D1 to D4)
+
+- D1: personal finance stays inside Economics (units 8 and 9) for now; a standalone half-year course is parked
+  (later.csv L199). No page says Economics meets a standalone personal finance credit.
+- D2: the five grade 6 to 8 money tool topics stay in Career Exploration; social studies 6 to 8 is not reopened for
+  them. Edited in place: docs/courses/career-education/STANDARD.md.
+- D3: "frozen" was meant as "not now", not a lock, so the catalogue was edited for this. The six personal finance
+  topics moved to Economics with ids kept, the personal-finance catalogue course row was removed, and the Personal
+  Finance worksheet list became a part of Economics (unit id kept, so no URL changed). Before that, the catalogue was
+  made rebuildable (15 topics backported, builder errors fixed, `build_db.py --check` in the gate). later.csv L90
+  closed. Edited in place: docs/WORKSHEETS-PLAN.md, docs/worksheets/cte.md and social-studies.md,
+  docs/ADOPTION-BAR-SUBJECTS.md (section 8 title).
+- D4: a fall sheet for seniors, Paying for College in Senior Year (personal-finance 43), because Economics day 72
+  lands in mid-May; the day 72 teacher note waits for the next unit 9 edit (later.csv L200).

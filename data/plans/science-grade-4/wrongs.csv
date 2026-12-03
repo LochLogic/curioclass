@@ -211,55 +211,55 @@ C-P41-question,Which speed is best?,,,C,Error C: observable outcome absent.
 s03-X42,The marked material travels to the far end with a crest.,,,A,Feedback only: note the initial idea separately. It can still count as represented at both moments.
 s03-X43,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X43,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X44,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
+s03-X44,Wider peak spacing always makes waves taller.,,,B,Treats height and spacing as inseparable. The repair must keep equal heights and show wider spacing in S.
 s03-X44,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-X45,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
-s03-X46,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X46,The marked material travels to the far end with a crest.,,,A,Confuses local ring motion with onward pattern and energy. Compare both observed ring positions before judging either repair.
 s03-X46,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X47,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X47,The marked material travels to the far end with a crest.,,,A,Treats the painted point as traveling with the pattern. Check up and down positions against its fixed mark.
 s03-X48,Any receiver understands marks without a shared rule.,,,E,Omits shared meanings. An order is needed only when several marks carry an ordered message.
 s03-X48,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-X49,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-X49,Any receiver understands marks without a shared rule.,,,E,"Omits shared meanings or an agreed visible ending. A visible ending can use an empty hand, paper or another signal that meets the printed limits."
 s03-X49,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-X50a,Digits can be read in any order.,,,E,Disregards agreed order.
 s03-X50b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-X51,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
+s03-X51,The fastest code wins even with wrong messages.,,,C,Chooses the shorter duration and ignores the six-correct requirement.
 s03-X52,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-X53,Choose B for speed; correct messages are unnecessary.,,,C,"Error C: explicitly discards the accuracy criterion, even though the chosen system is B. A bare B is insufficient evidence of comparing both criteria."
-s03-X53,Shorter pauses guarantee success without more tests.,,,D,Error D: extends the old test evidence to an untested changed system.
-s03-X54a,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
+s03-X53,Choose B for speed; correct messages are unnecessary.,,,C,Ignores accuracy when planning how to judge the retest.
+s03-X53,Shorter pauses guarantee success without more tests.,,,D,Extends the old test evidence to the changed code without retesting in both settings.
+s03-X54a,The marked material travels to the far end with a crest.,,,A,Confuses the raft changing height near its mark with the peaks moving onward.
 s03-X54a,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-X54b,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-T46-model,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
-s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-X54b,Any receiver understands marks without a shared rule.,,,E,Treats the given colors as enough by themselves. A clear shared order earns repair credit. Full credit also needs both correct rows.
+s03-T46-model,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
+s03-T46-model,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable. Judge each feature’s comparison and model marks independently.
+s03-T53-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-T53-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-T53-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-T53-comparison,The fastest code wins even with wrong messages.,,,C,Uses time alone. In daylight A finishes within 40 seconds but gets fewer than eight right.
+s03-T53-comparison,Success in one condition proves success everywhere.,,,D,A correct judgment in shade cannot establish the daylight result. Judge each code on accuracy and time from each condition's own record.
 s03-T53-trials,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-T53-improvement,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-T53-improvement,Success in one condition proves success everywhere.,,,D,A promising change needs new accuracy and time records in both shade and daylight. Keep the feasibility of the change and the completeness of the retest separate.
 s03-T53-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-T53-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-T53-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-E1,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
-s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
-s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-E1,The marked material travels to the far end with a crest.,,,A,Tracks the crest instead of comparing the bird positions beside each fixed mark.
+s03-E1,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable. Judge each feature’s comparison and model marks independently.
+s03-E2-alternatives,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or a visible ending that separates repeated messages. A blank card is one possible ending.
 s03-E2-alternatives,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-E2-comparison,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-E2-comparison,The fastest code wins even with wrong messages.,,,C,Uses time alone. In daylight A finishes within 40 seconds but gets fewer than eight right.
+s03-E2-comparison,Success in one condition proves success everywhere.,,,D,A correct judgment in shade cannot establish the daylight result. Judge each code on accuracy and time from each condition's own record.
 s03-E2-trials,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-E2-improvement,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-E2-improvement,Success in one condition proves success everywhere.,,,D,A promising change needs new accuracy and time records in both shade and daylight. Keep the feasibility of the change and the completeness of the retest separate.
 s03-E2-improvement,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-E2-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-E2-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-E3,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-E3,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-E3,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
+s03-E3,Success in one condition proves success everywhere.,,,D,Extends a claim beyond both firsthand conditions. A measured timeout supplies a failed result; fallback T cannot fill a gap in firsthand trials.
+s03-E3,Any receiver understands marks without a shared rule.,,,E,Omits agreed meanings or boundaries in a personal code.
+s03-E3,The prettier system performs better.,,,F,Substitutes appearance for reception evidence. A reasoned decision to keep a design can satisfy the peer-response requirement.
 s03-D55-wave,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-D55-wave,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-D55-codes,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
 s03-D55-codes,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-D55-picture,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-D55-picture,Any receiver understands marks without a shared rule.,,,E,Omits or reverses the printed color meanings or reading order.
 s03-P42-observe,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-P42-question,No evidence is given.,,,x,"Incomplete evidence; component feedback, no unit error diagnosis."
 s03-P43-table,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
@@ -273,19 +273,19 @@ s03-P48-research,Success in one condition proves success everywhere.,,,D,Extends
 s03-P48-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-P48-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-P48-voice,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P49-criteria,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-P49-criteria,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-P49-tap-rule,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P49-proposals,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P49-proposals,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
-s03-P50-proposals,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P50-proposals,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
+s03-P49-criteria,The fastest code wins even with wrong messages.,,,C,Ignores the quilt maker's reception criterion. This practice asks whether the helper can identify every request.
+s03-P49-criteria,The prettier system performs better.,,,F,Substitutes appearance for correct identification of the requested piece.
+s03-P49-tap-rule,Any receiver understands marks without a shared rule.,,,E,"Ignores shared beat order, tap timing or the end of the second beat."
+s03-P49-proposals,Any receiver understands marks without a shared rule.,,,E,"Omits a shared pattern, meaning or ending for a quilt-piece request."
+s03-P49-proposals,The prettier system performs better.,,,F,Uses appearance instead of the helper's ability to distinguish patterns.
+s03-P50-proposals,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings or endings from the BEND, ROLL and PRESS designs."
+s03-P50-proposals,The prettier system performs better.,,,F,"Substitutes appearance for reception. A reasoned choice to use, adapt or decline a suggestion can meet the task."
 s03-P50-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
 s03-P50-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P51-log,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
-s03-P52-log,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-P51-log,Success in one condition proves success everywhere.,,,D,Claims outcomes in another setting without its actual evidence. Keep measured timeouts and unavailable readings distinct.
+s03-P52-log,Success in one condition proves success everywhere.,,,D,Claims outcomes in another setting without its actual evidence. Keep measured timeouts and unavailable readings distinct.
 s03-P53-compare,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
-s03-P53-compare,Success in one condition proves success everywhere.,,,D,Extends a claim beyond complete tested conditions.
+s03-P53-compare,Success in one condition proves success everywhere.,,,D,Claims outcomes in another setting without its actual evidence. Keep measured timeouts and unavailable readings distinct.
 s03-P53-compare,The prettier system performs better.,,,F,Substitutes appearance for performance evidence.
 s03-P54-anchor,The marked material travels to the far end with a crest.,,,A,Confuses local material motion with traveling pattern and energy.
 s03-P54-anchor,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
@@ -303,7 +303,7 @@ s03-R56,Cloth is better because prettier.,,,x,Design-evidence gap: gives a prefe
 s03-K42-features,Wider peak spacing always makes waves taller.,,,B,Treats amplitude and wavelength as inseparable.
 s03-P43-source,No evidence is given.,,,x,Missing evidence for the named claim.
 s03-P43-receiver,No evidence is given.,,,x,Missing evidence for the named claim.
-s03-P43-signal,No evidence is given.,,,x,Missing evidence for the named claim.
+s03-P43-signal,The child names a different message or leaves the answer blank.,,,x,A report that the signal was missed is valid. Do not infer reception.
 s03-P44-travel,The marked material travels to the far end with a crest.,,,A,Confuses the named wave features or motions.
 s03-P45-energy,The marked material travels to the far end with a crest.,,,A,Confuses the named wave features or motions.
 s03-P48-return,The coil material travels to the far end.,,,A,Confuses local material motion and traveling pattern.
@@ -771,5 +771,5 @@ s03-X50b,"Tap, tap, tap.",,,E,Can be read as LOWER because there is no detectabl
 s03-T53-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
 s03-E2-decode,White-black above white-black.,,,E,Reads down columns and reverses the middle two positions.
 s03-E3,All passes mean the code will work on any route.,,,D,Claims success in an untested condition instead of giving a limit and justified next test.
-s03-T53-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
-s03-E2-voice,The receiver can play any words from those digits.,,,E,The ordered digits should restore the matching voice message under the shared rule.
+s03-T53-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.
+s03-E2-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.

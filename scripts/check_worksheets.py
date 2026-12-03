@@ -34,7 +34,8 @@ COUNT = (30, 45)  # trimmed 2026-11-04: about 30 hand-written sheets a class, ge
 MIN_PER_MODULE = 1  # was 2; the trim left 97 ELA modules with one sheet (docs/ROADMAP.md, thin areas after the trim)
 WORDS = 30  # max words in the Students cell
 
-# file -> [(course_id, mode)]; mode: 'grades' (one unit per grade), 'course' (one unit), 'levels' (language levels)
+# file -> [(course_id, mode)]; mode: 'grades' (one unit per grade), 'course' (one unit), 'levels' (language levels),
+# 'part' (a unit id from PARTS: one strand of another course)
 FILES = {
     'math': [('math-k8', 'grades'), ('algebra-1', 'course'), ('geometry', 'course'), ('algebra-2', 'course'),
              ('precalculus', 'course'), ('statistics', 'course'), ('calculus', 'course')],
@@ -44,7 +45,8 @@ FILES = {
     'social-studies': [('ss-k5', 'grades'), ('world-geo-6', 'course'), ('world-hist-7', 'course'),
                        ('us-hist-8', 'course'), ('world-hist-hs', 'course'), ('world-hist-2', 'course'),
                        ('us-hist-1', 'course'), ('us-hist-hs', 'course'),
-                       ('government', 'course'), ('economics', 'course'), ('psychology', 'course')],
+                       ('government', 'course'), ('economics', 'course'), ('personal-finance', 'part'),
+                       ('psychology', 'course')],
     'visual-arts': [('visual-arts-k-2', 'grades'), ('visual-arts-3-5', 'grades'), ('visual-arts-6-8', 'grades'), ('visual-arts-9-12', 'grades')], 'media-arts': [('media-arts-k-2', 'grades'), ('media-arts-3-5', 'grades'), ('media-arts-6-8', 'grades'), ('media-arts-9-12', 'grades')],
     'music': [('music-k-2', 'grades'), ('music-3-5', 'grades'), ('music-6-8', 'grades'), ('music-9-12', 'grades')], 'theater': [('theater-k-2', 'grades'), ('theater-3-5', 'grades'), ('theater-6-8', 'grades'), ('theater-9-12', 'grades')], 'dance': [('dance-k-2', 'grades'), ('dance-3-5', 'grades'), ('dance-6-8', 'grades'), ('dance-9-12', 'grades')],
     'health': [('health-k-2', 'grades'), ('health-3-5', 'grades'), ('health-6-8', 'grades'), ('health-9-12', 'grades')],
@@ -54,8 +56,12 @@ FILES = {
     'sel': [('sel-k-2', 'grades'), ('sel-3-5', 'grades'), ('sel-6-8', 'grades'), ('sel-9-12', 'grades')],
     'eld': [('eld-k-2', 'grades'), ('eld-3-5', 'grades'), ('eld-6-8', 'grades'), ('eld-9-12', 'grades')],
     'world-languages': [('spanish', 'levels'), ('french', 'levels'), ('asl', 'levels')],
-    'cte': [('cte-explore', 'grades'), ('cte-pathways', 'course'), ('personal-finance', 'course')],
+    'cte': [('cte-explore', 'grades'), ('cte-pathways', 'course')],
 }
+# A part is a unit of its own inside a course: its own list, page and ids, drawing one strand of that course's modules,
+# which the course's own unit then leaves out. Personal Finance is taught in Economics units 8 and 9 (Cory,
+# 2026-11-26); its worksheet unit keeps the id personal-finance, so its Supply Closet links stay (2026-12-02).
+PARTS = {'personal-finance': ('economics', 'Personal Finance')}
 LEVELS = [('novice-k5', 'Novice, grades K-5', 'Novice', 'k-5'), ('novice', 'Novice, grades 6-12', 'Novice', '6-12'),
           ('intermediate', 'Intermediate', 'Intermediate', '6-12'), ('advanced', 'Advanced', 'Advanced', '9-12')]
 
@@ -73,10 +79,17 @@ def units():
     courses = {r['course_id']: r for r in csv.DictReader(open(ROOT / 'data' / 'courses.csv', encoding='utf-8'))}
     mods = list(csv.DictReader(open(ROOT / 'data' / 'modules.csv', encoding='utf-8')))
     out = {}
+    claimed = set(PARTS.values())
     for f, parts in FILES.items():
         for cid, mode in parts:
+            if mode == 'part':
+                base, strand = PARTS[cid]
+                c = courses[base]
+                out[cid] = dict(label=strand, file=f, course=base, grade=c['typical_grade'] or c['grades'],
+                                modules=[m['title'] for m in mods if m['course_id'] == base and m['strand'] == strand])
+                continue
             c = courses[cid]
-            mine = [m for m in mods if m['course_id'] == cid]
+            mine = [m for m in mods if m['course_id'] == cid and (cid, m['strand']) not in claimed]
             if f == 'library':  # per-grade K to 5 courses share their band's modules (2026-11-21, Desk q-fix-library-1)
                 mine = [m for m in mods if m['subject'] == 'library' and span(m['grade']) & span(c['grades'])]
             if mode == 'course':
