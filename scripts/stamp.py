@@ -664,6 +664,8 @@ def line_nodes(line):
             'the %s progression, grade %s rows' % (p[1], ', '.join(gs))
     if p[0] == 'section' and len(p) == 3:
         return ['section:%s:%s' % (p[1], p[2])], 'section %s plan and its pieces, %s' % (p[2], p[1])
+    if p[0] == 'frame' and len(p) == 2:          # the frame alone (a course frame read, 2026-12-03)
+        return ['frame:' + p[1]], 'the course frame of %s' % p[1]
     if p[0] == 'scope' and len(p) == 2:
         return [n for n in ('frame:' + p[1], 'ss:' + p[1]) if all(_path(f).exists() for f in files_of(n))], \
             'the course frame and scope and sequence of %s' % p[1]
