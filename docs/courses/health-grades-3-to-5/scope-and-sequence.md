@@ -27,8 +27,8 @@ docs/courses/health-grades-3-to-5/frame.md, whose units, owned rows and day coun
   at the unit 12 check (day 54). The shared cards are quoted word for word in the grades 3 to 5 form, cited as "SEL 3
   to 5 frame, from STANDARD section 7" (SEL STANDARD section 7 itself gives the K to 2 and 6 to 12 forms): the
   I-statement "I feel ___ when ___ because ___. I need ___."; the calm-down card "stop, breathe, name it, choose";
-  SEL's refusal card "stop and think, say no clearly, give a reason, offer something else or walk away", then
-  health's own line after it, "a reason is optional, and leaving is always allowed"; the talk turn card's first three
+  SEL's refusal card "stop and think, say no clearly, give a reason or none, offer something else or walk away; if it comes again: say it, say it again, move away, tell", with
+  the reminder that leaving is always allowed; the talk turn card's first three
   steps "listen, say back, ask a question" as the listening steps; the goal steps card's rungs "goal, steps, block and
   plan, check" inside health's goal plan.
 - **End-of-unit checks.** Unseen short written scenarios read aloud on request, scored on the skill steps with a
