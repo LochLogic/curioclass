@@ -469,3 +469,15 @@ ss:theater-grades-k-to-2,data/plans/theater-grades-k-to-2/days.csv; docs/courses
 frame:visual-arts-grades-k-to-2,docs/courses/visual-arts-grades-k-to-2/frame.md,99122a11471c752e,2026-12-03,docs/reviews/visual-arts-grades-k-to-2/stamp-read-final-visual-arts-grades-k-to-2.md,Claude,fail,,,,,final
 ss:visual-arts-grades-k-to-2,data/plans/visual-arts-grades-k-to-2/days.csv; docs/courses/visual-arts-grades-k-to-2/scope-and-sequence.md,fca386e697048ec2; 6471f686ae412eac,2026-12-03,docs/reviews/visual-arts-grades-k-to-2/stamp-read-final-visual-arts-grades-k-to-2.md,Claude,fail,,,,,final
 prog:science:K,data/progressions/science.csv#K,cce26ac701748c1c,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-K-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:1,data/progressions/science.csv#1,3763dff7b54a5688,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-1-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:2,data/progressions/science.csv#2,37a2b9b756ecbf16,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-2-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:3,data/progressions/science.csv#3,6ca4b0dbd1d8d92b,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-3-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:4,data/progressions/science.csv#4,5afdcc94d4bbc2d2,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-4-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:5,data/progressions/science.csv#5,d456380660656ab5,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-5-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:6,data/progressions/science.csv#6,dfe5a1ce9d5a1cd2,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-6-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:7,data/progressions/science.csv#7,f95f2e926d9f88e1,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-7-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:8,data/progressions/science.csv#8,51a8b5fbefaa9ccc,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-8-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:9,data/progressions/science.csv#9,7493c17559232ad3,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-9-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:10,data/progressions/science.csv#10,a2ec83d3fd9e66e6,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-10-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:11,data/progressions/science.csv#11,1c996a98ceb9a1a6,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-11-2026-12-03.md,Claude final read,pass,,,,,
+prog:science:12,data/progressions/science.csv#12,e483e384aa84b847,2026-12-03,docs/reviews/progressions/stamp-read-final-read-prog-science-12-2026-12-03.md,Claude final read,pass,,,,,
