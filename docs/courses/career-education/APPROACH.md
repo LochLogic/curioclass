@@ -57,7 +57,7 @@ equipment follows STANDARD.md section 6 ("Hands-on tasks").
   card, the plan page), one question about a person's own work, to ask a family member or instead any trusted adult,
   or to answer for an invented worker or from a public interview or profile, so no student is made to reveal a
   family's work status (Cory, 2026-11-21, Desk q-fix-career-1); a line that sharing is the student's choice; and,
-  for a unit the school leaves out, its ids not claimed that year (STANDARD.md section 5).
+  for a sensitive section or packet step left out, its sub-cluster ID as not claimed that year for the affected student or class. A student 18 or older receives the note and makes their own choice under school rules (STANDARD.md section 5).
 - Unit field 10 (sources): a sources table (read status, what is from memory), the data sources with their year, and
   a line that no study stands behind the course and that the logic model is on the course page (C16).
 - Section field 1: the id of the cluster, sub-cluster, practice or learner goal, the share of it the section carries,
