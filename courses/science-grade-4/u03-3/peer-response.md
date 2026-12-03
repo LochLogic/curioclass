@@ -11,7 +11,7 @@ item_ids: s03-P50-proposals
 
 Name: __________ Date: __________
 
-Complete two fresh three-message proposals with a peer-response note.
+Make a card code and a gentle tap code for BEND, ROLL, and PRESS. Show how each message ends. Record a peer's suggestion and your decision with a reason.
 
 | Message | Fresh proposal 1 | Fresh proposal 2 |
 |---|---|---|
@@ -25,6 +25,6 @@ Materials and criterion: ___________________________
 
 Peer suggestion: __________________________________
 
-My response and reason: ___________________________
+I decided to ___ because ________________________________________.
 
 Partner 1: 45 seconds. Partner 2: 45 seconds.

@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="6.6667in" height="1.6667in" viewBox="0 0 640 160"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" font-size="19" fill="#111" transform="translate(0 -25)"><text x="85" y="55">U: undisturbed</text><text x="360" y="55">V: later pit</text><path d="M30 85H290M30 130H290M350 85H610M350 130H610" stroke="black" fill="none"/><text x="45" y="80">floor</text><circle cx="150" cy="110" r="6"/><text x="40" y="175">charcoal below floor</text><path d="M450 62V150H510V62" stroke="black" fill="white"/><path d="M545 112L485 74" stroke="black"/><circle cx="485" cy="74" r="6"/><text x="350" y="175">older material moved upward</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="6.6667in" height="1.56in" viewBox="0 0 640 150">
+  <rect width="640" height="150" fill="white"/>
+  <g font-family="Arial,sans-serif" font-size="19" fill="#111">
+    <text x="30" y="24">U</text><text x="350" y="24">V</text>
+    <path d="M30 58H290 M30 90H290 M30 125H290 M350 58H610 M350 90H610 M350 125H610" fill="none" stroke="#222" stroke-width="2"/>
+    <text x="40" y="52">Floor</text>
+    <path d="M38 105H103" stroke="#222" stroke-width="4" stroke-dasharray="3 4"/>
+    <text x="114" y="111">Charcoal layer</text>
+    <path d="M447 43V119Q480 136 513 119V43Z" fill="#eee" stroke="none"/>
+    <path d="M447 43V119Q480 136 513 119V43" fill="none" stroke="#222" stroke-width="2"/>
+    <circle cx="481" cy="78" r="5"/>
+    <path d="M488 76L531 54" stroke="#222"/>
+    <text x="534" y="52">Find</text>
+  </g>
+</svg>

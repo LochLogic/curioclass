@@ -107,7 +107,7 @@ k-12|spanish|Novice|Food and Ordering|Foods, likes and dislikes, restaurants|ACT
 6-12|spanish|Intermediate|Cultures of the Spanish-Speaking World|Countries, traditions and perspectives|WRS.Cultures;ACTFL.Intermediate Mid
 9-12|spanish|Advanced|Subjunctive and Opinions|Express wishes, doubts and recommendations|ACTFL.Intermediate High
 9-12|spanish|Advanced|Current Events and Debate|Discuss and defend positions on issues|ACTFL.Advanced Low;WRS.Communities;WRS.Connections
-# CTE (Advance CTE Career Clusters 2024) and Personal Finance (National Standards for Personal Financial Education 2021)
+# CTE (Advance CTE Career Clusters 2024); personal finance topics sit with Economics in social-studies.txt (2026-12-02)
 6-8|cte-explore|Career Exploration|Career Clusters|The 14 career clusters (2024 framework) and the jobs inside them|CTE.Career Clusters
 6-8|cte-explore|Career Exploration|Interests and Skills|Match interests and strengths to careers|CTE.Career Clusters
 6-8|cte-explore|Career Exploration|Workplace Skills|Communication, teamwork and professionalism|CTE.Career Ready Practices
@@ -116,12 +116,6 @@ k-12|spanish|Novice|Food and Ordering|Foods, likes and dislikes, restaurants|ACT
 9-12|cte-pathways|Career Pathways|Entrepreneurship|Business plans, startup costs and pitching|CTE.Career Clusters
 9-12|cte-pathways|Career Pathways|Engineering and Design Process|Prototype, test and iterate|CTE.Career Clusters
 9-12|cte-pathways|Career Pathways|Healthcare and Human Services Careers|Medical terminology and careers in care|CTE.Career Clusters
-9-12|personal-finance|Personal Finance|Earning Income and Paychecks|Gross vs net pay, taxes and benefits|NSPFE.Earning Income
-9-12|personal-finance|Personal Finance|Budgeting and Spending|Build a budget; needs vs wants|NSPFE.Spending
-9-12|personal-finance|Personal Finance|Saving and Compound Interest|Emergency funds and the power of compounding|NSPFE.Saving
-9-12|personal-finance|Personal Finance|Credit and Debt|Credit scores, loans, interest and student debt|NSPFE.Managing Credit
-9-12|personal-finance|Personal Finance|Investing Basics|Stocks, bonds, index funds and risk|NSPFE.Investing
-9-12|personal-finance|Personal Finance|Insurance and Protecting Yourself|Insurance types; identity theft and scams|NSPFE.Managing Risk
 # SEL (CASEL five competencies)
 k-2|sel-k-2|SEL|Naming Feelings|Recognize and name emotions|CASEL.Self-Awareness
 k-2|sel-k-2|SEL|Calm Down Strategies|Breathing and self-regulation tools|CASEL.Self-Management
@@ -218,7 +212,7 @@ k-2|media-arts-k-2|Media Arts|Media Messages|Find the parts and messages in medi
 k-2|health-k-2|Health|Health Goals at Home|Pick a health goal, notice what helps or gets in the way, and name who can help|NHES.S2;NHES.S3;NHES.S6
 k-2|pe-k-2|Physical Education|Cooperative Games|Work together, take turns and follow rules in parachute games; notice how moving feels|SHAPE.S3;SHAPE.S4
 3-5|pe-3-5|Physical Education|Juggling and Practice Habits|Learn scarf juggling in steps, check yourself against cues and keep practicing|SHAPE.S1;SHAPE.S4
-6-12|pe-6-8|Physical Education|Peer Skill Coaching|Analyze a partner's skill against cues and give respectful feedback|SHAPE.S1;SHAPE.S3
+6-8|pe-6-8|Physical Education|Peer Skill Coaching|Analyze a partner's skill against cues and give respectful feedback|SHAPE.S1;SHAPE.S3
 9-12|pe-9-12|Physical Education|Peer Skill Coaching|Analyze a partner's skill against cues and give respectful feedback|SHAPE.S1;SHAPE.S3
 k-2|sel-k-2|SEL|Making and Keeping Friends|Ask to join, share, take turns and fix small friend problems|CASEL.Relationship Skills
 9-12|sel-9-12|SEL|Bias and First Impressions|Notice snap judgments, take others' perspectives and check your own biases|CASEL.Self-Awareness;CASEL.Social Awareness

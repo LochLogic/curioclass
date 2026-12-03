@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="6.6667in" height="2.25in" viewBox="0 0 640 216" role="img" aria-label="Grouping Map with two patterned patches, made-up settlements M and R, and a key"><defs><pattern id="sw49" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#eee"/><circle cx="4" cy="4" r="1.8" fill="#111"/></pattern><pattern id="ew49" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#eee"/><path d="M0 0V8" stroke="#111" stroke-width="2.4"/></pattern></defs><rect width="100%" height="100%" fill="white"/><g transform="translate(-58 -12) scale(0.82)"><path d="M80 65L110 40L220 55L270 45L330 75L400 80L500 115L560 110L580 155L530 170L490 210L440 225L380 200L290 210L230 185L170 170L125 135Z" fill="#fff" stroke="#555" stroke-width="1.5"/><ellipse cx="245" cy="155" rx="62" ry="35" fill="url(#sw49)"/><ellipse cx="450" cy="145" rx="70" ry="38" fill="url(#ew49)"/><rect x="432" y="124" width="46" height="26" fill="white"/><circle cx="442" cy="137" r="6" fill="#111"/><circle cx="158" cy="106" r="6" fill="#111"/></g><g font-family="Arial,sans-serif" font-size="18" fill="#111"><text x="318" y="106">M</text><text x="80" y="81">R</text><text x="432" y="40" font-size="19">Key</text><rect x="432" y="54" width="40" height="26" fill="url(#sw49)" stroke="#111"/><text x="482" y="73">Southwest</text><rect x="432" y="92" width="40" height="26" fill="url(#ew49)" stroke="#111"/><text x="482" y="104" font-size="17">Eastern</text><text x="482" y="122" font-size="17">Woodlands</text><circle cx="452" cy="146" r="5"/><text x="482" y="152">settlement</text><text x="14" y="206" font-size="16">Approximate culture regions. Other regions are left out. M and R are made up.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="6.6667in" height="2.05in" viewBox="0 0 640 197" role="img" aria-label="Two maps of made-up settlements M and R, each with its own key">
+  <defs>
+    <pattern id="sw49" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#eee"/><circle cx="4" cy="4" r="1.5" fill="#111"/></pattern>
+    <pattern id="ew49" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eee"/><path d="M0 0V7" stroke="#111" stroke-width="2"/></pattern>
+    <path id="outline49" d="M20 54L78 39L156 50L218 43L295 65L282 99L243 121L158 114L87 125L43 100Z"/>
+  </defs>
+  <rect width="640" height="197" fill="white"/>
+  <g font-family="Arial,sans-serif" fill="#111" font-size="17">
+    <text x="20" y="25" font-weight="bold">Culture map</text><text x="345" y="25" font-weight="bold">District map</text>
+    <use href="#outline49" fill="white" stroke="#555"/>
+    <use href="#outline49" transform="translate(325)" fill="white" stroke="#555"/>
+    <ellipse cx="134" cy="96" rx="32" ry="17" fill="url(#sw49)"/>
+    <ellipse cx="235" cy="85" rx="37" ry="18" fill="url(#ew49)"/>
+    <path d="M487 50L478 83L490 114" stroke="#111" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/>
+    <circle cx="70" cy="77" r="4"/><circle cx="235" cy="84" r="4"/>
+    <circle cx="395" cy="77" r="4"/><circle cx="560" cy="84" r="4"/>
+    <text x="79" y="81">R</text><text x="243" y="90" stroke="white" stroke-width="3" paint-order="stroke">M</text>
+    <text x="404" y="81">R</text><text x="569" y="90">M</text>
+    <rect x="20" y="137" width="25" height="16" fill="url(#sw49)" stroke="#555"/><text x="52" y="151">Southwest</text>
+    <rect x="20" y="160" width="25" height="16" fill="url(#ew49)" stroke="#555"/><text x="52" y="174">Eastern Woodlands</text>
+    <path d="M345 145H381" stroke="#111" stroke-width="2.5" stroke-dasharray="7 5"/><text x="389" y="151">District boundary</text>
+    <circle cx="353" cy="168" r="4"/><text x="389" y="174">Settlement</text>
+    <text x="20" y="192" font-size="14">M and R and the districts are made up.</text>
+  </g>
+</svg>

@@ -11,14 +11,14 @@ item_ids: s03-P53-compare
 
 Name: __________ Date: __________
 
-Compare both codes in both conditions using accuracy, time, and the limits. Say what remains unknown. If a run failed, suggest a change that addresses it. Explain how to test it. If all passed, name and justify a new condition to test.
+Compare both codes in quiet and conversation. Use each run's correct count and time result. Say what remains unknown. For a failed run, suggest a change and explain how to test it. If all passed, name and justify a new condition to test. Label any missing result.
 
 Both systems:
 
 | Criterion | Quiet | Conversation |
 |---|---|---|
 | Accuracy | | |
-| Duration | | |
+| Time result | | |
 
 Limit of our tests: ____________________
 
