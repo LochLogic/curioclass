@@ -32,7 +32,7 @@ Every grade 9 row assumes its grade 8 row, the owner year of SEL 6 to 8, taught 
 
 | Grade 8 row (SEL 6 to 8 unit) | Sub-skill | Grade 9 row (unit here) | What grade 9 does with it |
 |---|---|---|---|
-| g8-rel-ask-offer-help (SEL 6 to 8 unit 17, Hard talks and fair deals) | RS8 (CASEL.Relationship Skills.8) | g9-rel-ask-offer-help (1) | From planning one costly ask to designing a map of where help is. |
+| g8-rel-ask-offer-help (SEL 6 to 8 unit 17, Hard talks and fair deals) | RS8 (CASEL.Relationship Skills.8) | g9-rel-ask-offer-help (1) | From rehearsing a costly request and offer to designing a map of where help is. |
 | g8-sa-i-can-try (SEL 6 to 8 unit 14, Values that cost) | SA7 (CASEL.Self-Awareness.7) | g9-sa-i-can-try (1) | Belief turned into a designed plan with its own test. |
 | g8-sa-what-interests-me (SEL 6 to 8 unit 14, Values that cost) | SA9 (CASEL.Self-Awareness.9) | g9-sa-what-interests-me (1) | From weighing one interest's worth to designing a small test of interests. |
 | g8-sm-plan-and-tidy (SEL 6 to 8 unit 15, Heavy weeks) | SM5 (CASEL.Self-Management.5) | g9-sm-plan-and-tidy (1) | From cutting and moving clashing commitments to building and testing a whole system. |

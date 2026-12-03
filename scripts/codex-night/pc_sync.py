@@ -26,6 +26,7 @@ import os
 import shutil
 import subprocess
 import sys
+import re
 import time
 from pathlib import Path
 
@@ -61,7 +62,8 @@ def live_claims():
         return []
     now, live = time.time(), []
     for c in claims.iterdir():
-        if not c.is_dir() or '.stale-' in c.name or (done / c.name).exists():
+        # fix lines (x<n>) work in their own worktrees, never in this checkout, so they do not hold a sync back
+        if not c.is_dir() or '.stale-' in c.name or (done / c.name).exists() or re.fullmatch(r'x\d+', c.name):
             continue
         try:
             if now - c.stat().st_mtime < STALE:

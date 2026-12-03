@@ -135,7 +135,7 @@ s01-A34a,I changed the border but kept the unexplained claim.,,,S,Assign only fo
 s01-A34b-action,She pushes the child.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-infer,She is angry because Ivo insults her.,,,A,Use A for an observed unsupported inference. Accept a distinct supporting detail from either prose version.
 s01-A34b-form,Narrow print alone makes a poem.,,,E,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A34b-narrate,Dara must be the real author because it says I.,,,F,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A34b-narrate,The boy must be the real author because he says I.,,,F,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-oral,The reader stresses the stolen prize in the prose.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-stage,Sliding early follows the direction to wait.,,,G,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A34b-evidence,The scene has directions. They tell us what happens in a different story.,,,A,Use A for a weak connection in a matched eligible pair. Record feature accuracy under A34b-form only. An unavailable match stays pending.

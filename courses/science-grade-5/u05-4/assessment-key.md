@@ -57,19 +57,19 @@ Meets: Cliff grains move after wave strikes; this supports water carrying land m
 
 ## s05-Q2a1: 3 points
 
-Endpoints 975 and 25 (2); all-water units and whole (1).
+Award two points for three correct endpoints, one for one or two correct endpoints. Award one point for model units and the all-water whole.
 
-Look-fors: endpoints 2 | all-water whole 1
+Look-fors: three endpoints 2 | model milliliters and all-water whole 1
 
-Meets: Bars end at 975 salt and 25 fresh per 1,000 all-water shares. | Not yet: Endpoints do not match the supplied 975 and 25. Descriptive copying feedback; no letter inferred.
+Meets: Oceans reach 965.4 mL, other salt water 9.6 mL, and fresh water 25 mL. The whole is a 1,000 mL model of all Earth's water. | Not yet: A bar misses its supplied endpoint. Give feedback on the copied amount.
 
 ## s05-Q2a2: 1 points
 
-Replace ocean with salt. Salt dominates but includes non-ocean saline stores (1).
+Oceans hold the most water. The saline total also includes the water in salty lakes and groundwater. Award one point for the correction and explanation.
 
 Look-fors: corrected category and dominance 1
 
-Meets: Salt dominates, including inland saline stores. | Not yet: All salt water is ocean water. (D)
+Meets: Oceans hold about 965 of 1,000 mL in this model. Other saline stores account for about 10 more. | Not yet: All salt water is ocean water. (D)
 
 ## s05-Q2b1: 4 points
 

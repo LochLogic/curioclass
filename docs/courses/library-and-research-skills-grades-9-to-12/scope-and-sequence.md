@@ -85,7 +85,7 @@ in data/plans/library-and-research-skills-grades-9-to-12/days.csv; this page hol
   32, 41, 64) carries the stop rule in its note; day 56, a practice day, runs on the closed invented set only. Interview days (23, 45, 47) carry APPROACH.md Sensitive ground
   item 8. Library's own case sets touch no cultural, Native, hard-history, health or disability content; a host task's
   own frame notes apply where a unit runs on it (day 47 names ELA grade 11 unit 8's).
-- **Supplies and safe use of space.** Paper only: printed invented source sets, results pages, "other tabs" sheets,
+- **Supplies and safe use of space.** Paper only: printed invented sets, the two attributable night-shift accounts for unit 6, results pages, "other tabs" sheets,
   dated captures, the research notebook and license labels, about $8 to $12 a unit at about 5 cents a page (frame).
   At most a shared device for a pair on an open-search day. No field work or trip; interviews outside school are
   arranged through the school or a family in a public or supervised setting.
@@ -122,7 +122,7 @@ evidence) runs across days 4 to 7.
 *How do we make a case that is fair to every side and honest about whose work it uses?* Owned: AASL.II.B.3,
 AASL.III.A.3, AASL.VI.C.1. Rows: g9-fair-sides, g9-group-shapes-solution, g9-open-licenses.
 
-Arc: two show-me days (each view at its strongest; licenses, fair use and the permission request), one practice day
+Arc: two show-me days (each view at its strongest; rights status, actual license terms, fair use and the permission request), one practice day
 on both, then four inquiry days that carry one group decision memo from evidence to draft to feedback and revision to
 presentation, ending with each student's change line and the self-check. Fair sides come first because the memo
 needs them; licenses before the memo because the memo is the first product that uses other people's images and
@@ -202,7 +202,7 @@ id; it revisits IV.B.1, VI.A.3 and IV.D.1. Rows: g11-advanced-search, g11-latera
 Arc: two rows in five days (both build on grade 10 moves already practiced, so one practice day serves the search
 row and the inquiry days serve the news row). Day 37 shows reports, data sets and primary data, the primary-and-news contrast and the sponsored placement, with
 the saved search modeled in 2 minutes (its minute split is in the note); day 38 practices them, the saved search
-included; day 39 shows holding judgment and degrees of slant;
+included; day 39 shows how to judge the degree and direction of slant and separately examine the evidence of deliberate persuasion;
 day 40 follows the bridge case through four captures; day 41 puts both on the student's own question and closes.
 
 - **Readiness:** none. Retrievals: days 37, 39.
@@ -220,7 +220,7 @@ AASL.IV.D.3, AASL.II.D.1, AASL.VI.C.2, AASL.VI.D.2. Rows: g11-method-note, g11-l
 g11-publish-for-audience, g11-honesty-review.
 
 Arc: the method note and one full style are shown (day 44), then learning across difference (day 45), then citations
-practiced (day 46); the interview or first-person set (day 47) comes before drafting so it shapes the note and the
+practiced (day 46); the supervised interview or a choice of two attributable accounts from people who have worked different night shifts, cleared for classroom printing (day 47) comes before drafting so it shapes the note and the
 published work; the note and the interview or first-person report (one paragraph: what I expected, what the person's experience
 showed, what changed) are drafted with written feedback (day 48); day 49 shows choosing a form (about 12 minutes,
 a sort of the four format cards, since ELA grade 11 unit 4 taught presenting) and models the honesty review on a
@@ -270,13 +270,13 @@ Rows: g12-capstone-decision, g12-community-stand, g12-lateral-capstone.
 Arc: one show-me day models the decision and the communities map; on day 64 each student names their own
 decision and drafts their own communities map (first 10 minutes), then runs the search on their own system; day 65
 drafts the recommendation with its method note and the "where I stand and what follows" paragraph; a practice day audits a classmate's source list
-(66), and one's own capstone is fixed from that audit, the map included (67); the published form is made (68) and shared (69); day 70
+(66), and one's own capstone is fixed from that audit, the map included (67); the public recommendation and map are prepared (68) and shared (69). The student gives the reflection to the teacher separately and chooses whether to publish any excerpt. Day 70
 scores it. The capstone is the band's long product (six of eight days).
 
 - **Readiness:** none. Retrievals: days 63, 64, 66, 68.
 - **End-of-unit assessment:** day 70 (kind Check, assess `end`), inside the unit in week 29, so the score stands if
   seniors leave early: the capstone on its rubric plus a short sitting on the student's own capstone (an unseen source audited, and
-  where they stand and what follows; no upstream trace, which check 8 uses). Response time:
+  a private response about where they stand and what follows, which may refer to the separate reflection; no upstream trace, which check 8 uses). Response time:
   written feedback with the result, and day 72 where it runs.
 - **Hosts:** ELA grade 12 unit 8's senior research (weeks 25 to 32) and US History II unit 12 (weeks 30 to 32) are
   later than most of the unit; the unit runs the capstone on its own question, one question serves both where the
@@ -310,8 +310,8 @@ labeled "units 1 and 4", and day 70 traces no claim upstream, so no form repeats
 the whole of each id or row they claim: the operator string (days 8 and 17) adds database or open web and why, the
 license item (day 17) a credit line, the starting-point item (day 26) an invented reader's before note and findings
 with whether the start shaped the reading, the fast-news item (day 42) which log entry changes after the fourth
-capture, the honesty item (day 53) one source summarized against its own conclusion, and the guide item (day 61) an
-all-rights-reserved image reused without permission. A `~` code on a later year's check is a one-item sample of an
+capture, the honesty item (day 53) one source summarized against its own conclusion, and the guide item (day 61) a correction to the advice that
+credit alone authorizes copying a whole image, with one fair-use consideration and a suitable alternative or permission request. A `~` code on a later year's check is a one-item sample of an
 id an earlier year owns, not a claim on the whole id. Each check is one sitting of about 35 of the 39 working minutes, alone, without the card;
 a product scored with a check was drafted, given written feedback and revised inside the unit's days. No task form
 repeats one given in the two weeks before.

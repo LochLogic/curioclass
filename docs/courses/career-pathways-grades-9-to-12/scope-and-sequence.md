@@ -89,8 +89,8 @@ student who took them and are taught on the day for one who did not; library 9 t
 
 ## Unit 1. Where my plan stands (days 1 to 12)
 
-Compelling question: "What do I know now about myself and the world of work, and which three clusters will I study?"
-The plan is reopened or begun, and the class chooses its two shared clusters. Why the days fall in this order: the self
+Compelling question: "What do I know now about myself and the world of work, and which clusters will I study?"
+The plan is reopened or begun, and the class chooses its shared clusters (two on the full path, one on the short path). Why the days fall in this order: the self
 comes before the world of work (the lens's order), and the plan, goals, values and sorts come before the ballot because
 the choice of clusters uses them all.
 
@@ -105,10 +105,10 @@ the choice of clusters uses them all.
 
 ## Unit 2. Three clusters, broad to narrow (days 13 to 41)
 
-Compelling question: "What work is done in each of my three clusters, how do people train for it, and which part of it
+Compelling question: "What work is done in each of my studied clusters, how do people train for it, and which part of it
 could be mine?" Day 13 opens with it (two minutes); the readiness reteach is on day 14. Why the days fall in this order:
 the two shared blocks come before the packet, so the routine is taught twice with the teacher before a student runs it
-alone, and the unit comes before the pay-gap unit and the job pick because a student meets real work in three fields
+alone, and the unit comes before the pay-gap unit and the job pick because a student meets real work in the fields studied on their path
 before judging who does it or narrowing to one job.
 
 Two shared cluster blocks (block 1 days 13 to 21, block 2 days 22 to 30), then each student's own cluster packet (days 31
@@ -122,7 +122,7 @@ Learner rows ride on fixed sessions in every block and the packet:
 - Session 4: several ideas, two combined against the field's constraint (practice 8).
 - Session 5: the learning strategy judged (ALL1.R4).
 - Plan days: steering habits rated (CD1.R4), a piece improved and the next step (ALL1.R2), the skills log judged (CD4.R3),
-  and the goals reread with one that shifted changed and its reason on the change log (CD1.R3 carried; days 20 and 29).
+  one step that moved the plan forward marked, and the goals reread with any shift and its reason on the change log (CD1.R3 carried, days 20, 29 and 39 on the full path, days 20 and 39 retained on the short path). The full CD1.R1 reflection stays in unit 4.
 - Practice 9 runs on every explore day and every task with a budget.
 
 Slot table: which sub-cluster's field task falls in which session. A repeated name takes two sessions.
@@ -163,10 +163,10 @@ on three figures (pay, training time and cost, outlook); hours and conditions ar
 
 ## Course-level check 1 (days 42 and 43)
 
-Day 42 gives a new job card from a cluster outside each student's three. The prepared cards are Travel and Leisure,
-Marine Transportation, Insurance, and Ecological Research and Development. The student places the job on the cluster map
-by training level, then answers "which of the three groupings (cluster, training level, work setting) helps you most to
-see where this job fits a plan, and why" (CD3.R4), and reads its route, pay and outlook. Two dated data items cover a
+Day 42 gives a new job card from a cluster outside each student's studied clusters. The prepared cards are Travel and Leisure,
+Marine Transportation, Insurance, and Ecological Research and Development. Give this direction: “Place the job in a cluster using its tasks.
+Sort the same card separately by its entry training and its work setting. Which grouping helps this worker’s plan most,
+and why?” (CD3.R4). The student also reads its route, pay and outlook. Two dated data items cover a
 rate and a percent (practice 9). The decision steps are run both ways on an invented choice of program and defended with
 one figure, then "which method suited this choice better, and why" (CD2.R2). Check 1 samples units 1 and 2's two shared
 blocks; the packet was assessed on day 40, so no packet item is set (the non-repeat rule). Day 43 is the respond day,
@@ -195,11 +195,11 @@ from them at the unit plan.
 ## Unit 4. One job, the full plan (days 55 to 67)
 
 Compelling question: "Which one job will I study in depth, and what is my plan to its first credential?" One
-sub-cluster from the three clusters and one named job in it, studied in depth and planned to the first credential. Why
+sub-cluster from the clusters studied on this path and one named job in it, studied in depth and planned to the first credential. Why
 the days fall in this order: the pick and the job study come before the routes, the routes before the trade-offs and the
 fallback, and all of them before the full plan is drafted, because each is a line of the plan.
 
-- Day 55 the three-cluster comparison table and chart, and the pick (practice 5). Days 56 and 57 the job study and the
+- Day 55 the comparison table for at least two jobs across the clusters studied and chart, and the pick (practice 5). Days 56 and 57 the job study and the
   fact matrix (CD3.R2). Device turns run on days 55 to 57.
 - Day 58 at least three routes (CD2.R4); no route is the default, and the military is one real route from dated federal
   pages. Day 59 the steps taken on a route against another (ALL2.A5, R5).
@@ -277,7 +277,7 @@ Day 96 is the respond day; the plan and portfolio go home.
 
 ## Owned codes the course-level checks do not sample, and why
 
-- Sub-cluster ids and the cluster rows beyond CD3.R4: a student meets only three clusters, so each is assessed in unit
+- Sub-cluster ids and the cluster rows beyond CD3.R4: a student meets three clusters on the full path or two on the short path, so each is assessed in unit
   2's mids and end.
 - Private reflections (CD2.A5, R5, ALL2.A2, R2, CD3.R5, ALL1.R1, ALL1.R6): read only by the teacher, not for a check.
 - Performances already scored in their unit with no short-item form: CD2.A7, R7, CD3.A6, CD4.A1, R1, A4, R4, A6, R6,
@@ -316,15 +316,15 @@ all ten. Readiness checks and every plan, assessment, panel and respond day stay
 **The 64-session path (two a week).** The frame's "Shorter path, unit by unit" table sets each short session; by day,
 32 days fold:
 - Unit 1: days 2, 4, 7, 9 (the dated goals and the learner moments into day 3 with values, all private plan pages, so
-  session 1 holds the hook, the models and the readiness check; the sorts and the field task each in one day).
+  session 1 holds the hook, the models and the readiness check; the sorts and the field task each in one day, with one shared cluster on the ballot and the own cluster chosen from the other thirteen).
 - Unit 2: block 2, whole (days 22 to 30). One shared cluster block and the packet stay (Desk q-prog-cte-1, 2026-11-22);
   block 1's mid on day 21 is the unit's mid-unit assessment. On this path a student meets two clusters: the second
-  shared cluster's rows are named as not claimed, and check 1 samples the one block.
+  shared cluster's rows are named as not claimed, and check 1 samples the one shared block. For the unit 2 assessment use the plan lines from the one shared cluster and the packet.
 - Unit 3: days 45, 47, 49, 50 (the earnings comparison into day 44, the uncommon-job decision into day 46, trends and
   moving into day 48).
 - Unit 4: days 57, 59, 60, 62, 64 (the fact matrix into day 56, steps and school results into day 58, the fallback into
   day 61, which then follows the draft, one field task day). Device turns stay over the short path's first three
-  sessions, five pairs each.
+  sessions, five pairs each. For the unit 4 assessment, compare at least two jobs, chart their data and choose one job from the two studied clusters.
 - Unit 5: days 69, 71, 73, 74, 76 (self-employment into day 70, outside class into day 72). With day 76 folded, the
   teacher's hearings of each student run over the second half of the interview day (day 75) and the first half of the
   plan day (day 77), about 20 minutes each, so every student has written interview feedback before day 79.

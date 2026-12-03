@@ -220,7 +220,7 @@ sessions 1 to 3, which read text beside blocks before any student writes text.
 | g6-data-about-people: a first look at what a record about a person holds, on invented cards | 3 | g7-personal-data | MS-DAT-IM-28 owned in full |
 | g6-ml-hypothesis: a hypothesis for how a classifier decides, tested with chosen examples | 4 | g7-pick-approach; g7-improve-training-data | When a learned approach fits; training data built and improved |
 | g6-hcd-evaluate: design principles marked present or missing in a technology, with evidence | 4 | g7-examine-algorithm-harm | Everyday algorithms examined for benefit and harm with two views |
-| g6-packets: a message split into packets, encoded, routed and rebuilt, with loss and its causes | 5 | g7-internet-resilience | A node or link removed and packets finding another path |
+| g6-packets: a message split into packets, encoded, routed and rebuilt, with loss and its causes | 5 | g7-internet-resilience | Trace a surviving path after a transit node or link is removed, or mark the destinations cut off |
 | g6-cia-practice: problems sorted to the side of the triangle they hurt | 5 | g7-cia-effects | MS-SYS-SE-32 owned: the effects of ignoring a side |
 | g6-compare-systems: two systems compared for users, requirements and impacts of each kind | 6 | g7-access-differences; g7-system-requirements | Access to one system by ability, internet, language, cost and place; requirements written for a budget |
 | g6-devices-industry: industry devices on system-diagrams with their jobs | 6 | g7-access-differences | Who can and cannot reach a system |
