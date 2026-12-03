@@ -71,7 +71,7 @@ its event, repeat and choice lines), modify (day 8: the pattern algorithm rewrit
 choice), make (day 9: each pair's own algorithm, followed word for word by another pair and fixed). Day 10 needs two
 algorithms students can read and run, so it comes last, with unit 1's benefit-risk-chart. Day 8 carries the math bridge
 (math's pattern unit is weeks 20 to 22; students only follow the given rule). Day 10 is sensitive ground (being chosen
-last, disability): invented case-card people only, no team picked in the room, no food.
+last, disability). Use one documented case comparing two access rules, with a dated source for the organizer’s view and one for an affected user’s view. Run both rules on invented case-card people only. No team is picked in the room and no food is used.
 
 Assessments: the mid-year check (day 11) stands for this unit's end-of-unit assessment, as the frame sets. Each pair's fixed
 algorithm from day 9 is collected and read beside day 11; it is practice, not scored. Response on day 12. Candidate kept, zero days: a reading-aloud partner step on day 9.
