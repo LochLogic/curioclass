@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path.cwd()
 HERE = ROOT / '_scratch' / 'codex-night'
 MAX_FAILS = 3                      # the first read plus two re-reads after fixes
-SKIP_SUBJECTS = ('arts', 'music')
+SKIP_SUBJECTS = ('arts-and-music', 'arts', 'music', 'dance', 'theater', 'visual-arts', 'media-arts')
 
 
 def _read(name):
@@ -162,7 +162,7 @@ def queue_ready(dry=False, log=print):
             continue
         for line in lines:
             subj = line.split()[1] if len(line.split()) > 1 else ''
-            if subj in SKIP_SUBJECTS:
+            if subj in SKIP_SUBJECTS or subj.startswith(('music-', 'dance-', 'theater-', 'visual-arts-', 'media-arts-')):
                 res['skipped'].append('%s (Arts and Music)' % line)
             elif line in waiting:
                 res['skipped'].append('%s (already waiting)' % line)
