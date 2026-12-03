@@ -451,7 +451,7 @@ def triage_reports():
         if not m or int(m.group(1)) == 0:
             continue
         src = f.name.split('-triage-', 1)[1][:-3]           # v34-prog-english-language-arts-3
-        key = re.sub(r'^[vpgr]\d+-', '', src)               # prog-english-language-arts-3
+        key = re.sub(r'^[vpgrf]\d+-', '', src)              # prog-english-language-arts-3, frame-math-grade-3
         out.setdefault(key, []).append(f.name)
     return out
 
