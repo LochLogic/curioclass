@@ -33,6 +33,9 @@ every other read, since a progression fault ripples into scopes, unit plans and 
 `stamp.py accept` refuses) and "prog <subject> <grade>" or "prog <subject> K,1,2" (a grade or grade band, PROG_GRADE;
 a PASS stamps each grade's node). prog lines left in golive-reads.txt and plan-reads.txt are skipped (their numbers
 stay put). --only progression starts instances that take only progression lines; --only other, every line but those.
+Auto re-read (2026-12-03): a progression pool queues the re-read of every merged fix PR its checkout holds (rereads.py,
+beside this file; never a line that passed on the same text), and --loop HOURS keeps it syncing and reading such
+re-reads as more fixes merge.
 Create _scratch\codex-night\STOP to end every instance after its current line. Do not pull or change the
 checkout while instances run: a page that changes mid-run spoils that run.
 """
@@ -381,6 +384,11 @@ def run_plan(n, row):
     head = report.read_text(encoding='utf-8-sig', errors='replace').lstrip('\ufeff \t\r\n')[:200].upper().replace('*', '')
     for s_ in ('PASS', 'FAIL', 'BLOCKED', 'DENIED'):
         if head.startswith('STATUS: ' + s_):
+            if s_ == 'PASS' and not cross:              # auto re-read: never queue this line again on the same text
+                try:
+                    rereads().record_pass(line, before['nodes'])
+                except Exception as e:
+                    log('line %s: could not record the pass in passed.txt: %r' % (n, e))
             return s_
     return 'DONE?'
 
@@ -566,21 +574,71 @@ def sync_main():
     return True
 
 
+def rereads():
+    """rereads.py, beside this file: auto re-read of progression lines after their fix PR merges (2026-12-03)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import rereads as r
+    return r
+
+
+def queue_rereads():
+    try:
+        rereads().queue_ready(log=log)
+    except Exception as e:
+        log('rereads: could not queue re-reads: %r' % e)
+
+
+def queue_rereads_count():
+    """Queue what is ready now; the number of lines queued."""
+    try:
+        return len(rereads().queue_ready(log=log)['queued'])
+    except Exception as e:
+        log('rereads: could not queue re-reads: %r' % e)
+        return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--workers', type=int, default=1, help='start this many instances, each in its own process')
     ap.add_argument('--only', choices=('progression', 'other'),
                     help='progression: take only progression-reads.txt lines; other: take every line but those')
     ap.add_argument('--no-sync', action='store_true', help='skip the start-up fetch and fast-forward of main')
+    ap.add_argument('--loop', type=float, default=0, metavar='HOURS',
+                    help='when the lines run out, sync again every 15 minutes and read the re-reads of fix PRs merged '
+                         'since; end after HOURS with nothing new to read')
+    ap.add_argument('--child', action='store_true', help=argparse.SUPPRESS)
     a = ap.parse_args()
     if not a.no_sync and not sync_main():
         return
-    if a.workers > 1:
-        extra = (['--only', a.only] if a.only else []) + ['--no-sync']
-        procs = [subprocess.Popen([sys.executable, '-X', 'utf8', __file__] + extra, cwd=ROOT) for _ in range(a.workers)]
-        for p in procs:
-            p.wait()
-        return
+    rereading = a.only in (None, 'progression') and not a.child
+    if a.workers > 1 or a.loop:
+        extra = (['--only', a.only] if a.only else []) + ['--no-sync', '--child']
+        idle_since = None
+        while True:
+            if rereading:
+                queue_rereads()
+            procs = [subprocess.Popen([sys.executable, '-X', 'utf8', __file__] + extra, cwd=ROOT)
+                     for _ in range(max(a.workers, 1))]
+            for p in procs:
+                p.wait()
+            if not a.loop:
+                return
+            # The lines ran out. Fix PRs merged since the last sync bring re-reads: wait, sync once no pool is
+            # reading the checkout (pc_sync refuses while one is), queue them and go again.
+            idle_since = idle_since or time.time()
+            while True:
+                if (HERE / 'STOP').exists() or (HERE / 'STOPPED.txt').exists():
+                    log('loop: STOP or STOPPED.txt found; ending')
+                    return
+                if time.time() - idle_since > a.loop * 3600:
+                    log('loop: nothing new to read for %.1f hours; ending' % a.loop)
+                    return
+                time.sleep(900)
+                if rereading and sync_main() and queue_rereads_count():
+                    idle_since = None
+                    break
+    if rereading:
+        queue_rereads()
     for d in (REPORTS, HERE / 'claims', HERE / 'done'):
         d.mkdir(parents=True, exist_ok=True)
     done_f = HERE / 'done.txt'
