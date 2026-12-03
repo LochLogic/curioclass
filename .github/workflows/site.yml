@@ -4,7 +4,7 @@
 #         live now (the `live` tag; a pull request uses its base), then `gate.py compare`. It fails only on NEW
 #         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
 #         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
-# a11y    every push to main and every pull request: the accessibility scan of the key pages, report only (#381).
+# a11y    every push to main and every pull request: the accessibility scan of the key pages, strict, not required (#381).
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
 #         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
@@ -100,11 +100,12 @@ jobs:
         run: python -X utf8 scripts/gate.py compare base head
 
   a11y:
-    # Accessibility scan (scripts/a11y, WCAG 2.1 AA, issue #381). Report only: it never fails on what it finds and is
-    # not a required check, so it never blocks a merge. Runs beside the gate on pull requests and on main. Builds the
+    # Accessibility scan (scripts/a11y, WCAG 2.1 AA, issue #381). Strict since the key pages came clean (PR #383): the
+    # job fails on any violation, but it is not a required check, so it never blocks a merge. Runs beside the gate on
+    # pull requests and on main. Builds the
     # site with the Reading Room (the key pages include one book page), scans the key pages in a local Chromium that
     # blocks every request off the machine, writes the summary to the job page and keeps build/a11y.json as an
-    # artifact. Turn on --strict once the key pages are clean (issue #382).
+    # artifact.
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -143,8 +144,11 @@ jobs:
       - name: Scan the key pages
         working-directory: scripts/a11y
         run: |
-          node scan.mjs | tee scan.txt
-          { echo '### Accessibility scan (WCAG 2.1 AA, report only)'; echo '```'; cat scan.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rc=0
+          node scan.mjs --strict > scan.txt 2>&1 || rc=$?
+          cat scan.txt
+          { echo '### Accessibility scan (WCAG 2.1 AA, strict)'; echo '```'; cat scan.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
       - uses: actions/upload-artifact@v4
         if: always()
         with:

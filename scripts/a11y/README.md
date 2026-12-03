@@ -2,7 +2,7 @@
 
 Local, report-only accessibility scanner for the built Curio Class site in `dist/`. It runs axe-core inside Playwright's local Chromium browser and blocks all non-localhost network requests so nothing leaves your machine.
 
-CI runs it too: the `a11y` job in `.github/workflows/site.yml` scans the key pages on every pull request and push to main, report only (it never blocks a merge). The summary is on the job page and `build/a11y.json` is the run's `a11y-report` artifact.
+CI runs it too: the `a11y` job in `.github/workflows/site.yml` scans the key pages on every pull request and push to main with `--strict` (the job fails on any violation, but it is not a required check, so it never blocks a merge). The summary is on the job page and `build/a11y.json` is the run's `a11y-report` artifact.
 
 ## Rule set
 
