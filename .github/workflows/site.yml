@@ -64,6 +64,16 @@ jobs:
           if [ -n "$PR" ] && gh api "repos/${{ github.repository }}/issues/$PR/labels" --jq '.[].name' | grep -qx chain-override; then
             flag="--report-only"; fi
           python -X utf8 scripts/chain.py lock --base "$base" $flag
+      - name: Trusted final reads
+        # Arts and Music chain (scripts/chain.py trust, Lemay 2026-12-03): only a trusted final read turns a node green.
+        # Every final pass row a pull request adds to stamps.csv must come from a commit GitHub verifies as signed by a
+        # chain.TRUSTED_LOGINS account (or be a mechanical re-green of a final read); rows on file are never edited.
+        # Pull requests only: main takes changes through gated pull requests.
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: python -X utf8 scripts/chain.py trust --base "$PR_BASE"
       - name: Pick the commit to compare against
         id: base
         env:

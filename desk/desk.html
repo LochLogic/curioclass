@@ -12,17 +12,17 @@
   --accent:#c2462a; --accent-ink:#ffffff; --brand:#2f5d62;
   --ok:#2e7d4f; --ok-bg:#e3f3e8; --warn:#9a6a00; --warn-bg:#fbf0d4; --new:#1f5fae; --new-bg:#e2ecfa; --hold:#6c6a75; --hold-bg:#ecebef;
   --wait:#7a4fb8; --fail:#c0392b; --stale:#e0701e; --on-state:#ffffff;
-  --tri:#8a2246; --fixpr:#1d7f86; --reread:#3e3a9e;
+  --tri:#8a2246; --fixpr:#1d7f86; --reread:#3e3a9e; --ready:#2f6fb5;
   --display:'Fraunces',Georgia,'Times New Roman',serif; --body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; color-scheme:dark}}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; --ready:#7db7f0; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#16191f; --card:#1f232b; --ink:#ece8df; --muted:#a3a7b3; --line:#323844;
   --accent:#e06a4c; --accent-ink:#1a0d08; --brand:#7fb6bb;
-  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; color-scheme:dark}
+  --ok:#7fd39f; --ok-bg:#1d3326; --warn:#f0c35a; --warn-bg:#3a3018; --new:#8fb8f2; --new-bg:#1d2a3d; --hold:#b4b2bc; --hold-bg:#2a2a31; --wait:#c3a3f0; --fail:#ff8a7a; --stale:#ffa25c; --on-state:#16191f; --tri:#f07fa6; --fixpr:#6fd3d9; --reread:#a9a4ff; --ready:#7db7f0; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
 .page{max-width:1340px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
@@ -240,6 +240,8 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .bub ul.bwork{margin:6px 0 0;padding-left:18px}
 .bub ul.bwork a{color:inherit;text-decoration:underline}
 .s-r{background:var(--reread)!important;border-color:var(--reread)!important;color:var(--on-state)!important}
+/* q (2026-12-03, Arts and Music chain): a contributor's read passed; waits for the trusted final read to turn green */
+.s-q{background:var(--ready)!important;border-color:var(--ready)!important;color:var(--on-state)!important}
 @keyframes pulse{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 30%,transparent)}}
 .urows{display:flex;flex-direction:column;gap:3px}
 .urow{display:grid;grid-template-columns:minmax(90px,190px) 1fr;gap:8px;align-items:center;font:500 12px var(--body);color:var(--muted)}
@@ -247,7 +249,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .cells{display:flex;gap:1px;height:10px;min-width:0}
 .cells i{flex:1 1 0;min-width:0;border-radius:2px;background:color-mix(in srgb,var(--muted) 22%,transparent)}
 .cells.est i{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--muted) 30%,transparent)}
-.cells i.s-e,.cells i.s-a,.cells i.s-d,.cells i.s-w,.cells i.s-f,.cells i.s-t,.cells i.s-p,.cells i.s-r,.cells i.s-c{box-shadow:none}
+.cells i.s-e,.cells i.s-a,.cells i.s-d,.cells i.s-w,.cells i.s-f,.cells i.s-t,.cells i.s-p,.cells i.s-r,.cells i.s-q,.cells i.s-c{box-shadow:none}
 .dayrows .cells{height:8px}
 .dayrows .cells.est{gap:0;outline:1px dashed color-mix(in srgb,var(--muted) 45%,transparent);outline-offset:1px;border-radius:2px}
 .dayrows .cells.est i{box-shadow:none;background:color-mix(in srgb,var(--muted) 8%,transparent);border-radius:0}
@@ -653,19 +655,21 @@ const Folds = (() => {
   // Counts are data: courses, units and days come from the repo, estimates are drawn as "about" until a frame sets them.
   const FSTATE = {'.': 'To do', a: 'Being written', w: 'Written, waiting for a read', f: 'Its latest read failed, not triaged yet',
     t: 'Read failed and triaged, fix to come', p: 'Read failed, fix PR open', r: 'Fix merged, waiting for a re-read',
+    q: 'Contributor read passed, waiting for the final read',
     c: 'Changed since its read passed, to re-read', d: 'Read passed on this exact text', e: 'On file from before the plan, to be re-read'};
   // the workflow order of the states (legend, stacked bars). c.a in every counter is all work under way (a, w, f and c);
   // c.w, c.f and c.c are its parts, and stateSegs() splits it back out for the bars.
   // t, p and r (2026-12-02) are the steps after a failed read: triaged, fix PR open, fix merged and waiting for a re-read.
-  const FORDER = ['.', 'a', 'w', 'f', 't', 'p', 'r', 'c', 'd', 'e'];
-  const WK = ['w', 'f', 't', 'p', 'r', 'c'];
+  const FORDER = ['.', 'a', 'w', 'f', 't', 'p', 'r', 'c', 'q', 'd', 'e'];
+  const WK = ['w', 'f', 't', 'p', 'r', 'c', 'q'];
   const wsum = c => WK.reduce((a, k) => a + (c[k] || 0), 0);
-  const stateSegs = c => [['d', c.d], ['c', c.c || 0], ['r', c.r || 0], ['p', c.p || 0], ['t', c.t || 0], ['f', c.f || 0], ['w', c.w || 0], ['a', c.a - wsum(c)], ['e', c.e]].filter(x => x[1] > 0);
+  const stateSegs = c => [['d', c.d], ['q', c.q || 0], ['c', c.c || 0], ['r', c.r || 0], ['p', c.p || 0], ['t', c.t || 0], ['f', c.f || 0], ['w', c.w || 0], ['a', c.a - wsum(c)], ['e', c.e]].filter(x => x[1] > 0);
   const addState = (c, s) => { c.n++; if (s === 'd') c.d++; else if (s === 'e') c.e++; else if (s === 'a' || WK.includes(s)) { c.a++; if (s !== 'a') c[s] = (c[s] || 0) + 1; } };
   const parts = c => (c.a - wsum(c) ? ` · ${(c.a - wsum(c)).toLocaleString()} being written` : '')
     + (c.w ? ` · ${c.w.toLocaleString()} waiting for a read` : '') + (c.f ? ` · ${c.f.toLocaleString()} read failed` : '')
     + (c.t ? ` · ${c.t.toLocaleString()} triaged` : '') + (c.p ? ` · ${c.p.toLocaleString()} fix PR open` : '')
-    + (c.r ? ` · ${c.r.toLocaleString()} fixed, to re-read` : '') + (c.c ? ` · ${c.c.toLocaleString()} changed since read` : '');
+    + (c.r ? ` · ${c.r.toLocaleString()} fixed, to re-read` : '') + (c.c ? ` · ${c.c.toLocaleString()} changed since read` : '')
+    + (c.q ? ` · ${c.q.toLocaleString()} waiting for the final read` : '');
   // a tiny label on each small node: the grade ("K", "5"), the course ("Bio", "Alg I") or the band ("K-2")
   const TAG = {'World Geography and Ancient Civilizations I': 'Geo I', 'World Geography and Ancient Civilizations II': 'Geo II',
     'Civics: Government and Civic Life': 'Civics', 'World History I': 'WH I', 'World History II': 'WH II', 'US History I': 'US I',
@@ -835,7 +839,7 @@ const Folds = (() => {
     const ix = siteIndex(d), core = scope === 'core';
     document.querySelectorAll('[data-sc]').forEach(b => b.setAttribute('aria-pressed', b.dataset.sc === scope));
     const L = layersOf(ix, core), T = C0();
-    for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 't', 'p', 'r', 'c']) T[k] += x.c[k] || 0;
+    for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 't', 'p', 'r', 'c', 'q']) T[k] += x.c[k] || 0;
     const nC = ix.days.filter(r => !core || !r.faint).length;
     // the ring: share of every piece done (green) with work under way behind it (amber)
     const R = 52, CIRC = 2 * Math.PI * R, ring = $('sring'); ring.replaceChildren();
@@ -957,7 +961,7 @@ const Folds = (() => {
         const w = el('div', 'cms');
         for (const [sid, nd, ncell] of ps) {
           const st = ss.slice(cell, cell + (ncell || 1)); cell += (ncell || 1);
-          const s0 = ['f', 't', 'p', 'r', 'c', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
+          const s0 = ['f', 't', 'p', 'r', 'c', 'q', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
           const days = ds.slice(dayAt, dayAt + nd); dayAt += nd;
           const sp = el('span', 'sec'), b = el('b', s0 !== '.' ? 's-' + s0 : null, sid); b.title = `Section ${sid}: ${FSTATE[s0]}`;
           const q = sq(days); q.setAttribute('role', 'img'); q.setAttribute('aria-label', `Section ${sid}: ${days.filter(x => x === 'd').length} of ${nd} days done`);
