@@ -1,0 +1,33 @@
+STATUS: FAIL
+Line: frame music-grades-9-to-12 (trusted final read, align up)
+
+I read the whole frame, its frames.csv row, the 28 music Level 1 to 4 rows of arts.csv, the lens, STANDARD.md 3.2 to 3.4 and the named APPROACH sections, and I skimmed the music 6 to 8 grade 8 units. The ids, totals, check weeks, short path and Cn10 options all hold. Two FIRM faults remain: one wrong fact about a work's form, and one unit over 25 days that has no mid-unit assessment, which the frame's own Days rule requires.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+| --- | --- | --- | --- | --- |
+| docs/courses/music-grades-9-to-12/frame.md:273 | FIRM | wrong fact (a work's form) | Unit 3 calls W. C. Handy's St. Louis Blues "a twelve-bar cyclical form". The work combines twelve-bar blues strains with a contrasting 16-bar strain in habanera (tango) rhythm (Wikipedia, "St. Louis Blues (song)", checked 2026-12-03). A form unit that teaches the whole work as one twelve-bar cycle teaches its form wrongly. | Replace "a twelve-bar cyclical form" with "twelve-bar blues strains (a cyclical form) with a contrasting 16-bar habanera strain; the unit studies a twelve-bar strain as its cycle". |
+| docs/courses/music-grades-9-to-12/frame.md:288 (against :18-19) | FIRM | prose versus Units table (evidence days) | The Days bullet says every unit over 25 days includes a mid-unit assessment, and units of 42 days or more include two. Unit 18 (Capstone) has 32 days (course days 561 to 592) and names no mid-unit assessment or checkpoint. Units 16 and 19 each name two. | In unit 18's cell, after "draft, critique and revision on earlier days.", add "Mid-unit checkpoint: the capstone plan with its first draft, near day 576." |
+| docs/courses/music-grades-9-to-12/frame.md:274, :192-193 | SOFT | sensitive ground (content note) | Bonds's Montgomery Variations traces the civil rights movement through the 1963 Sixteenth Street Baptist Church bombing in Birmingham (Cambridge University Press book summary, checked 2026-12-03). APPROACH "Sensitive ground" requires a content note to families when a studied work's subject includes a killing, even when the killing is only described. Unit 4 names the hard history plainly but gives no content note. | Add to unit 4's last cell: "The work's subject includes the 1963 Birmingham church bombing, so a content note goes to families (to the student at 18 or over) before the unit (APPROACH Sensitive ground)." Have the sensitivity agent decide whether Black, Brown and Beige (unit 14) and Voiceless Mass (unit 12) need one too. |
+| docs/courses/music-grades-9-to-12/frame.md:92, :279, :281 | SOFT | prose versus Units table (technique ladder) | The "Techniques that get harder" bullet puts modulation in Level 3. Unit 9 (Level 2) teaches "modulation to the dominant", and unit 11 lists it as a Level 2 technique. | At :92, change "seventh chords, secondary dominants and modulation (Level 3)" to "diatonic chords by Roman numeral, the four cadences and modulation to the dominant (Level 2); seventh chords, secondary dominants and modulation to other keys (Level 3)", and move the Level 2 items to match. |
+| docs/courses/music-grades-9-to-12/frame.md:285 | SOFT | equity of evidence | Unit 15 assesses MU:Re9.1.C.IIIb on a "three-level feedback trail" and asks how feedback shaped the student's composing "across the levels". A student placed straight into Level 3 has no Level 1 or 2 trail. | Use "the feedback trail across the levels the student has taken (Level 3 alone for a placed student)". |
+| docs/courses/music-grades-9-to-12/frame.md:58-61, :276 | SOFT | aligns with STANDARD.md 3.2 | STANDARD.md 3.2 says a placement showing is scored against the previous level's end-of-course assessment. The frame uses a "checklist of prerequisites" and never ties that checklist to the year-end check. | Add to the units 6 and 11 placement text: "the checklist is the previous level's year-end check guide". |
+
+Counts: 2 FIRM, 4 SOFT.
+
+Checked:
+- frames.csv row: 19 units and 640 days, 45 minutes, 5 a week, 128 weeks. The frame agrees: 156 unit days and 4 check days in each level. Level 1: 12+36+30+36+42. Levels 2 and 3: 6+36+36+36+42. Level 4: 56+22+32+46. frame.py reports 0 failures for this course and progression.py reports 0 failures for arts; neither prints anything else that names this course.
+- Every one of the 28 rows (mu-g9 to mu-g12) is placed once, in the right level, and each of the 63 `.C` ids is owned once: 21 a level, in units 2 to 5, 7 to 10 and 12 to 15. Level 4 rows sit in units 16 to 19 with the `~` ids, which are applied again, not claimed. The Seams table day spans match the unit order.
+- Check weeks recomputed: the mid-year check after the level's third unit falls on level days 79 and 80 (week 16), and the year-end check on 159 and 160 (week 32), in all four levels. The short path is 76+4 in each level and its checks fall on days 39 and 40 and 79 and 80. Concert showings in weeks 30 and 31 fall inside units 5, 10, 15 and 19.
+- Mid-unit assessments sit near the middle, or near the thirds for units of 42 or more days, in every unit except unit 18 (FIRM above). A check day runs 3+5+35+2 = 45 minutes. The bridge is 12/160 = 7.5 percent.
+- The Cn10 tasks in units 2, 7, 12 and 18 each have an invented or public option marked the same.
+- Readiness and retrieval placements match the prose. All eight grade 8 hand-ons from music 6 to 8 (units 9 to 12) are picked up. This is the last music course, so nothing is handed on.
+- Facts checked on the web: Lecuona's Malagueña was published 1928 and is public domain in the US (IMSLP). Ballard's Devil's Promenade dates from 1973 (allclassical.org). The Montgomery Variations' spiritual and its history (Cambridge). St. Louis Blues's form (see FIRM). Other dates and makers matched what I know and looked plausible, so I did not flag them: Joplin 1899, Mussorgsky 1874, Miyagi 1929, Frank 2001, the Petzold minuet, Shaw 2012/2013, Revueltas 1938, León 2019/2021, K. 331, Chopin Op. 28 No. 15, Gonzaga 1877, Enta Omri 1964, Still 1930, Chou 1949, Chacon 2021/2022, Saariaho 1986, Pärt 1978, Op. 13 1798, Chen Yi 1999, Ali Akbar Khan 1922 to 2009, Dvořák 1893, Ellington 1943, Hamza El Din 1971.
+- No work repeats across the music bands, apart from the revisits the frame names. Maple Leaf Rag in music K to 2 is a cross-reference only.
+
+For the layer below (not judged): none.
+
+Not checked:
+- scope and sequence, days.csv and every layer below (align up)
+- docs/reviews/ (blind)
+
+<!-- read-hashes {"frame:music-grades-9-to-12": {"docs/courses/music-grades-9-to-12/frame.md": "c9188004966c3783"}} -->
