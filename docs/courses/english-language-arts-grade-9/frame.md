@@ -74,7 +74,7 @@ Grade 10 owns every band code started here. It reads longer whole works (Franken
 | Unit 1, e9-sl-discussion | e10-sl-seminar (SL.9-10.1) | Student-led seminars |
 | Unit 1, e9-l-word-strategies | e10-l-word-strategies (L.9-10.4; L.9-10.6) | The student's own word log |
 | Unit 1, e9-l-word-strategies | e10-ri-word-choice (RI.9-10.4) | Register and cumulative impact across texts on one event |
-| Unit 2, e9-rl-theme | e10-rl-theme (RL.9-10.2) | Two themes in tension across a long text |
+| Unit 2, e9-rl-theme | e10-rl-theme (RL.9-10.2) | One theme traced in detail across a whole novel or play, with a separate objective summary |
 | Unit 2, e9-rl-myth-retold | e10-rl-source-transformation (RL.9-10.9; RL.9-10.7) | Julius Caesar against Plutarch, line by line; a scene in two mediums |
 | Unit 2, e9-w-narrative | e10-w-narrative (W.9-10.3) | Two points of view or plot lines |
 | Unit 2, e9-w-process | e10-w-process (W.9-10.4; W.9-10.5; W.9-10.6) | Independent revision goals; a teacher conference |
