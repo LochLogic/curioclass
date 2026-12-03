@@ -94,7 +94,7 @@ Handed on to World Geography and Ancient Civilizations I (grade 6), and where th
 | ss5-independence-war | 4 | ss8-declaration (grade 8) |
 | ss5-civil-war, ss5-reconstruction-amendments | 8 | ss8-amendments-civil-war (grade 8); us1-civil-war (US History I) |
 | ss5-civil-rights-movements | 9 | ss8-civil-rights-laws (grade 8) |
-| ss5-informed-action | 10 | ss8-civic-action (grade 8); grade 6's own action cycle is in ss6-mena-settlement |
+| ss5-informed-action | 10 | ss6-mena-settlement (grade 6 retrieves the routine) and ss8-civic-action (grade 8) |
 | ss5-slavery-colonies | 2 | wh1-atlantic-slave-trade (World History I) |
 | ss5-first-presidents, ss5-war-of-1812, ss5-native-sovereignty-removal, ss5-slavery-expansion, ss5-abolition, ss5-womens-suffrage, ss5-jim-crow | 6, 7, 9 | US History I (us1-early-republic, us1-westward-expansion, us1-jackson-removal, us1-native-west, us1-slavery-economy, us1-reform-movements, us1-women-work-suffrage, us1-jim-crow, us1-civil-rights-1900s), each reteaching at its own depth |
 

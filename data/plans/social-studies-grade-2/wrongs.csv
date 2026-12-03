@@ -481,7 +481,7 @@ s05-X69,One is circled.,,,G,independent tellers not yet met
 s05-X69b,Both are true because I like them.,,,H,a liking taken for a fact
 s05-X71,Three is circled.,,,G,a copy counted as a teller
 s05-X71b,It is the prettiest.,,,H,an opinion taken for a checkable part
-s05-E1,Forced is pointed to.,,,O,a hard but chosen move called forced
+s05-E1,"They traveled, so they must have been free to stay.",,,C,infers free choice from travel alone
 s05-E2,Chosen is pointed to.,,,C,a forced move called chosen
 s05-E3,A ship took them.,,,K,no line of the account named
 s05-E3,I think so.,,,K,no line of the account named
@@ -511,8 +511,8 @@ s05-E21,Mary felt excited is pointed to.,,,K,a detail only one card says
 s05-E22,Father met them in Boston is pointed to.,,,K,a shared detail taken for the extra
 s05-E23,Yes is pointed to.,,,G,a retelling taken for a second witness
 s05-E23,Antin B lied.,,,F,leaving out taken for lying
-s05-E24,No is pointed to.,,,G,an eyewitness not recognized
-s05-E25,Antin A with Antin B is pointed to.,,,G,a copy counted as a second teller
+s05-E24,The dock worker on D.,,,G,treats an invented account as a real witness
+s05-E25,Jo and the child who copied Jo.,,,G,a copy counted as a second teller
 s05-E26,Three tellers wrote them.,,,G,copies counted as witnesses
 s05-E26,Two tellers wrote them.,,,G,copies counted as witnesses
 s05-P58-1,She left North America and arrived in Europe.,,,I,the route reversed

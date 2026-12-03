@@ -51,7 +51,7 @@ grade 8 already hands it on; if it does, add it to that row's model_in.
 - e10-ri-unfolding-ideas: comparing how authors order ideas, for RI.11-12.3 and RI.11-12.5 (evaluating the effectiveness of a structure).
 - e10-ri-word-choice: register and cumulative impact, for RI.11-12.4 (how a key term is refined over a text).
 - e10-ri-rhetoric: rhetoric for an audience, for RI.11-12.6 (style and content contributing to power and persuasiveness).
-- e10-ri-seminal-documents: a set of seminal U.S. documents on one theme, for RI.11-12.8 and RI.11-12.9 (constitutional principles, eighteenth to twentieth century foundational documents).
+- e10-ri-seminal-documents: a set of seminal U.S. documents on one theme, for RI.11-12.8 and RI.11-12.9 (constitutional principles for RI.11-12.8, and 17th-, 18th- and 19th-century foundational U.S. documents analyzed for themes, purposes and rhetorical features for RI.11-12.9).
 - e10-ri-argument-evaluate: full evaluation of arguments and speakers, for RI.11-12.8 and SL.11-12.3 (premises, links among ideas).
 - e10-ri-mediums: integrating and judging source sets across media, for RI.11-12.7 and SL.11-12.2 (informed decisions, discrepancies among data).
 - e10-w-argument: claims and counterclaims weighed fairly for an audience, for W.11-12.1 (significance of claims, the full range of counterclaims).
