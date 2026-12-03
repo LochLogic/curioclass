@@ -8,6 +8,11 @@ docs/courses/CALENDAR.md and data/plans/calendar.csv for the grade. Run `python 
 `python -X utf8 scripts/frame.py calendar` first; the gates settle what they check (day numbers and totals, unit day
 counts, kinds, an assessment per unit, respond days, owned skills placed), so spend your read on what they cannot.
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression and the frame) are the reference: where this scope and sequence disagrees
+with them, that is a finding on this scope and sequence, and its fix changes this scope and sequence. A unit plan, section plan or day that disagrees with this scope and sequence is never a reason to fail it: list it under "For the lower layers". Where this scope and sequence cannot honestly
+fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer
+above" with the evidence: it is decided on that higher layer, never fixed from here.
+
 The data you must check:
 - **Order inside each unit:** each day builds on the days before it; nothing is used before it is taught; the arc
   reaches the unit's compelling question or performance task.

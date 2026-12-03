@@ -50,6 +50,9 @@ The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issu
 labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
 on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
 labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
+A read judges its layer against itself and the layers above it (AGENTS.md, "Layers align up"): a lower layer that
+disagrees is listed under "For the lower layers" for its own read, never a reason to fail this one, and what cannot
+honestly fit the layer above goes under "For the layer above".
 
 You may do everything on an open layer except turn it green: write it, read it, fix what your read finds and read
 again until your read passes. A passing read from you makes the layer ready (label `chain: final read`). Only a

@@ -4,6 +4,8 @@ Read: course {COURSE}, units {UNITS} ({SUBJWORD}, grade plans). For each unit re
 
 {GRADENOTE}
 
+**Layers align up** (AGENTS.md). The layers above this one (the progression, the frame, the scope and sequence and the unit plan) are the reference: where this section plan disagrees with them, that is a finding on this section plan, and its fix changes this section plan. A day that disagrees with this section plan is never a reason to fail it: list it under "For the lower layers". Where this section plan cannot honestly fit a layer above (unreachable in its time, beyond the grade, a false fact), say so in a section "For the layer above" with the evidence: it is decided on that higher layer, never fixed from here.
+
 For every section plan check, and quote file and line for each fault:
 1. One ask: every exit and check item in field 3 asks one thing. Two-part questions are faults.
 2. Exit measures the goal: a new case, not the worked case in new numbers; no stem, caption or picture that gives the answer; not passable by elimination; the exit kind matches the goal's verb (produce or recognize).
@@ -17,7 +19,7 @@ For every section plan check, and quote file and line for each fault:
 
 {SUBJNOTE}
 
-Write docs/reviews/{COURSE}/plan-read-{COURSE}-{PART}-{DATE}.md: one line per section plan read (file, verdict); findings as a table, most serious first: file:line | severity (FIRM = a wrong key, an exit that does not measure the goal, a claim the ledger does not support, a part that cannot run in its minutes, unsafe; SOFT = weaker but teachable) | kind | what is wrong | the exact fix | stage that made it (unit plan, section plan, ledger, brief or template); then counts by severity and kind. For every fault whose stage that made it is NOT the section plan, say so: the lead fixes it there and sweeps.
+Write docs/reviews/{COURSE}/plan-read-{COURSE}-{PART}-{DATE}.md: one line per section plan read (file, verdict); findings as a table, most serious first: file:line | severity (FIRM = a wrong key, an exit that does not measure the goal, a claim the ledger does not support, a part that cannot run in its minutes, unsafe; SOFT = weaker but teachable) | kind | what is wrong | the exact fix | stage that made it (unit plan, section plan, ledger, brief or template); then counts by severity and kind. For every fault whose stage that made it is NOT the section plan, say so under "For the layer above": it is fixed on that layer, never bent into the section plan from here.
 
 {COMMON}
 
