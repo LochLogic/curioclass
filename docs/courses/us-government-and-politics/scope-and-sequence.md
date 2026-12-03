@@ -43,7 +43,7 @@ Arc: the Declaration read for its ideas, then the Constitution beside a state co
 
 ## Unit 3. Federalism and sovereignty (days 16 to 22, weeks 4 to 5)
 
-Arc: unitary, confederal and federal systems and the grants and limits of power, then enumerated and implied powers with McCulloch, the modern Commerce Clause cases, the student's own state and its towns with fiscal federalism, and tribal nations as a third sovereign. Tribal sovereignty closes the unit so it is studied as a full sovereign beside the others.
+Arc: unitary, confederal and federal systems and the grants and limits of power, then enumerated and implied powers with McCulloch, the modern Commerce Clause cases, Massachusetts city and town governments and their legal, fiscal and operating relationships with the state, compared with the student's state, and tribal nations as a third sovereign. Tribal sovereignty closes the unit so it is studied as a full sovereign beside the others.
 
 - Readiness: day 15's last ten minutes (see the table). The reteach is a station on day 17.
 - End-of-unit assessment, day 21: an unseen dispute over who decides (a state law, a town rule or a tribal court's reach), covering T2.1 to T2.5 and D2.Civ.1 (national, state, local and tribal part). Respond day 22.
@@ -89,7 +89,7 @@ Arc: how nations deal with each other and why they clash, then the foreign affai
 
 ## Unit 8. Policy in the news (days 64 to 71, weeks 13 to 15)
 
-Arc: one past and one current policy debate, then the two compared by intended and unintended results, a current local issue chosen by each team with the body that decides it and the date of its next public meeting, the coverage taken apart, information gathered and synthesized (searches, an interview, a peer survey or an information request to the named office sent through an adult), and a factual report and an editorial, each with a captioned visual. The team's issue carries into unit 9; the information request sent on day 68 and the meeting found on day 66 come back on days 77 and 80.
+Arc: one past and one current policy debate, then the two compared by intended and unintended results, a current local issue chosen by each team with the body that decides it and the date of its next public meeting, the coverage taken apart, information gathered and synthesized (searches, an interview, a peer survey or an information request to the named office sent through an adult), and a factual report and an editorial, each with a captioned visual. The team's issue carries into unit 9; the meeting found on day 66 and any information request the team chose to send on day 68 come back on days 77 and 80.
 
 - Readiness: none. Day 64 retrieves judging election information (kept in use through grade 11), day 65 civic groups and day 67 news reading from US History I.
 - Digital and paper routes: the digital route runs a student-directed search with an organized source record and synthesis on day 68 and a digital visual on a shared device on day 69. The paper route uses printed clippings and a drawn visual; on it NML.T5.1 and T5.3 are met in part, said plainly to the teacher, in the same way as T5.4 and T5.5 in unit 9.
@@ -103,9 +103,9 @@ Day 72 is the final check on units 1 to 8, weighted to units 5 to 8: an unseen n
 
 ## Unit 9. Local action (days 74 to 80, weeks 15 to 16)
 
-Arc: weigh views on the local issue and learn how to contact officials and comment at a public meeting, then draft position papers and plan the portfolio, build it with contributors, take the action, and present it. Then the end-of-unit assessment and a respond day that holds the look back on the day 68 request and the day 77 action. This is the year's informed action.
+Arc: weigh views on the local issue and learn how to contact officials and comment at a public meeting, then draft position papers and plan the portfolio, build it with contributors, take the action, and present it. Then the end-of-unit assessment and a respond day that holds the look back on the day 77 action and any request the team chose to send on day 68. This is the year's informed action.
 
-Both routes run in the same seven days. The digital route makes a portfolio, site or podcast on a shared classroom device and an adult's account. The paper route makes a printed portfolio and is complete on its own. The outside expert is optional: the teacher arranges one through school staff or a teaching parent, and the team exchanges drafts with them through an adult. Without one, the team writes to a named office by letter through an adult and works with classmates, and NML.T5.5 is met in part, said plainly to the teacher. On the paper route NML.T5.4 is also met in part, said the same way. Where the deciding body's meeting falls outside weeks 15 and 16, the day 77 action is a written public comment where the body accepts one, or a letter.
+Both routes run in the same seven days. The digital route makes a portfolio, site or podcast on a shared classroom device and an adult's account. The paper route makes a printed portfolio and is complete on its own. The outside expert is optional: the teacher arranges one through school staff or a teaching parent, and the team exchanges drafts with them through an adult. Without an outside exchange, the team works with classmates. A letter through an adult is optional. Record NML.T5.5 as met in part. On the paper route NML.T5.4 is also met in part, said the same way. Where the deciding body's meeting falls outside weeks 15 and 16, an outside action may be a written public comment where accepted, or a letter. A student may deliver an evidence-checked information piece to consenting classmates, use their feedback and reflect without external contact. Score this completed classroom action. Record the out-of-school part of D4.8 as partial when it was not demonstrated.
 
 - Readiness: none; day 73 confirms each team's readiness.
 - End-of-unit assessment, day 79: an unseen local policy case to judge and propose a compromise on, with the team portfolio scored on the same rubric, covering T4.8, NML.T5.4, NML.T5.5, D2.Civ.5, D2.Civ.7 and D4.8. Respond day 80, with the look back.
@@ -129,7 +129,7 @@ For a class that loses days (no day is cut from the plan; this is the teacher's 
 1. Fold the Commerce Clause day (18) into day 17's McCulloch lesson as one case.
 2. Fold Congress day 2 (24) into day 23, keeping the bill's path as a diagram.
 3. Fold the Electoral College day (50) into day 49 as a short state-rules reading.
-4. Run one rights case on day 41 instead of the three-day pair, keeping Gideon.
+4. Keep the paired rights-case research and presentation. Use shorter excerpts from Betts and Gideon if time is tight. Take any further day cut from a check-set addition.
 5. Keep every end-of-unit, check and respond day, the unit 8 products and all of unit 9: they carry the scored codes.
 
 ## For the lead

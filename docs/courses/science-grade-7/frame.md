@@ -84,7 +84,7 @@ Picked up from Science, Grade 6 (and grade 1, 3, 4 and 5 skills that grade 6 doe
 | What an earlier grade hands on | Row it comes from | Where this course picks it up |
 |---|---|---|
 | Particle model, temperature as average particle kinetic energy, and evidence for energy transfer in thermal and moving-cart cases | s6-particle-temperature | Unit 1 (s7-reactions-atoms) and unit 2 (s7-reaction-energy), opened with a retrieval task on the particle drawings (grade 6, the grade before) |
-| Particle models of state change | s6-state-change | Unit 1 (s7-reactions-atoms: heating water, base lesson 9) |
+| Particle models of state change | s6-state-change | Unit 1 (s7-reactions-atoms: heating records, base lesson 9). Day 5 also retrieves s5-conserve-weight from grade 5 through grade 6 state change. Day 1 checks s5-identify-materials and s5-new-substances, with follow-up on days 7 and 10. |
 | A design tested against criteria; a model used to test a change | s6-insulator-design | Unit 2 (s7-reaction-energy, s7-design-optimize completes MS-ETS1-4) |
 | Cells; tissues and organs in healing | s6-cells-body-systems | Unit 3 (s7-body-systems-food completes MS-LS1-3; s7-cell-respiration-growth) and unit 4 (s7-photosynthesis) |
 | Criteria and constraints, two options compared | s6-hazard-forecast | Unit 5 (s7-define-design-problem completes MS-ETS1-1) and unit 6 (s7-human-impact-design) |

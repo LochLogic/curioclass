@@ -310,8 +310,8 @@ labeled "units 1 and 4", and day 70 traces no claim upstream, so no form repeats
 the whole of each id or row they claim: the operator string (days 8 and 17) adds database or open web and why, the
 license item (day 17) a credit line, the starting-point item (day 26) an invented reader's before note and findings
 with whether the start shaped the reading, the fast-news item (day 42) which log entry changes after the fourth
-capture, the honesty item (day 53) one source summarized against its own conclusion, and the guide item (day 61) an
-all-rights-reserved image reused without permission. A `~` code on a later year's check is a one-item sample of an
+capture, the honesty item (day 53) one source summarized against its own conclusion, and the guide item (day 61) a correction to the advice that
+credit alone authorizes copying a whole image, with one fair-use consideration and a suitable alternative or permission request. A `~` code on a later year's check is a one-item sample of an
 id an earlier year owns, not a claim on the whole id. Each check is one sitting of about 35 of the 39 working minutes, alone, without the card;
 a product scored with a check was drafted, given written feedback and revised inside the unit's days. No task form
 repeats one given in the two weeks before.
