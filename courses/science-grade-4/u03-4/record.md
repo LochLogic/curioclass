@@ -12,6 +12,8 @@ Teacher only. One category per look-for: shown, shown with help, or not yet seen
 
 For day 53 voice feedback, record the step with supporting evidence and what the step should do with the message.
 
+For days 51 and 52, file measured timeouts with the actual logs. Keep unclear attempts and any retry with the original record. File supplied fallback work separately. For day 53 comparison feedback, distinguish a timeout from an unavailable timing result.
+
 Day: ____ Component: ____
 
 | Child | Name | Category | Error/note | Public turn | Return day |

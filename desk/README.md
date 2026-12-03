@@ -36,6 +36,11 @@ report), p (an open PR names it in `<!-- nodes: ... -->` or its branch is lead/f
 since the failed read, so a fix landed: waiting for a re-read). The pace strip adds reads filed, reads failed, triages
 and fix PRs merged per day.
 
+One cell is what one read stamps (2026-12-02): a core progression grade, a non-core course's progression slice (Arts
+and Music: band x art form, the chain's slice node; Health and PE: one band covers both files), a frame, a scope, a
+unit, a section, a day. Any node with a read on record shows that read's state whatever its flow-status row says.
+Day strips take their length from data/plans/<course>/days.csv, then frames.csv, then an estimate drawn dashed.
+
 ## Refreshing and publishing
 
 1. Stats: `python -X utf8 scripts/plan_flow.py <out>.json` (writes `<out>.json.parts/plan-c0..c5.json`) and
