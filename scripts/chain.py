@@ -2,9 +2,12 @@ r"""Course chain: each course of a chain subject is a tree of layers, and only w
 change (Lemay, 2026-12-02; the test runs on Arts and Music only).
 
     python -X utf8 scripts/chain.py status [<course>] [--all]    the tree: every node's own stamp state and chain state
-    python -X utf8 scripts/chain.py queue                        the next read line for every workable node
+    python -X utf8 scripts/chain.py queue [--final]              the next read line for every workable node (--final:
+                                                                 the trusted final reads that are ready)
     python -X utf8 scripts/chain.py regreen <node> [--dry-run]   a spelling or punctuation edit turns a node green again
     python -X utf8 scripts/chain.py lock --base <sha>            fail when a change reaches below a layer that is not green
+    python -X utf8 scripts/chain.py trust --base <sha>           fail when a change adds a final stamp no trusted commit made
+    python -X utf8 scripts/chain.py carry <node>... --why "..."  the owner's call: a contributor read on file counts as final
     python -X utf8 scripts/chain.py issues [--apply]             mirror the tree on GitHub issues (the chain workflow)
     python -X utf8 scripts/chain.py --self-test
 
@@ -23,6 +26,14 @@ The lock: a node may change only while every node above it is green (on the base
 every pull request and every push to main; the label `chain-override` on a pull request (the owner's call, for a
 safety fix) turns a failure into a report. Paths outside a chain course never fail it. The reader's name in a stamp
 is information only: nothing checks that the reader is not the writer (Lemay, 2026-12-02).
+
+Trusted final reads (Lemay, 2026-12-03): anyone working from an open issue may write, read and fix a node, but their
+passing read only makes it ready (chain state `ready`, the Dashboard's q): green needs a final read, a stamp row with
+trust=final (`stamp.py accept --final`). The gate's `trust` step enforces that in git, not by name: every final pass
+row a pull request adds must come from a commit GitHub verifies as signed by a TRUSTED_LOGINS account (the signed
+commits of Claude's cloud sessions), or be a mechanical re-green of a node whose last pass was final; rows on file may
+not be edited or removed. A final read that fails records the failure: the node shows red and its layer issue opens
+again with the report linked, and the next final read waits until the contributor's own read passes again.
 """
 import argparse
 import csv
@@ -46,6 +57,7 @@ LAYER_NAMES = (('prog', 'Progression'), ('frame', 'Course frame'), ('ss', 'Scope
                ('unit', 'Unit plans'), ('section', 'Sections'), ('day', 'Days'))
 DRIFT_CAP = 0.15     # a small-change read covers at most this share of changed words since the last full read
 MECH_CAP = 20        # a mechanical re-green changes at most this many words
+TRUSTED_LOGINS = ('claude',)   # signed commits that may add a final read: Claude does every final read (Lemay, 2026-12-03)
 NEGATIONS = {'not', 'no', 'never', 'none', 'nor', 'cannot', 'can', 'cant', 'dont', 'do', 'does', 'doesnt', 'must',
              'should', 'may', 'might', 'always', 'only', 'without', 'all', 'any', 'some', 'more', 'less', 'most',
              'least', 'before', 'after', 'above', 'below', 'yes', 'add', 'odd', 'even'}
@@ -237,10 +249,11 @@ _green = {}
 
 
 def green(node):
-    """True when the node's own stamp holds and its parent is green and unmoved since this node was read."""
+    """True when the node's own stamp holds from a final read and its parent is green and unmoved since this node was
+    read."""
     if node in _green:
         return _green[node]
-    ok = stamp.state(node) == 'held'
+    ok = stamp.state(node) == 'held' and stamp.is_final(stamp.held_row(node))
     p = parent_of(node)
     if ok and p:
         ok = green(p) and bool(latest_anchor(p)) and recorded_parent(node) == latest_anchor(p)
@@ -249,10 +262,44 @@ def green(node):
 
 
 def chain_state(node):
-    """green; open (every node above is green: work and reads may happen here); blocked."""
+    """green; ready (every node above is green and a contributor's read passed: the final read is next); open (every
+    node above is green: work and reads may happen here); blocked."""
     if green(node):
         return 'green'
-    return 'open' if all(green(a) for a in ancestors(node)) else 'blocked'
+    if not all(green(a) for a in ancestors(node)):
+        return 'blocked'
+    p = parent_of(node)
+    held = stamp.state(node) == 'held' and (not p or recorded_parent(node) == latest_anchor(p))
+    return 'ready' if held else 'open'
+
+
+def carry(node, why):
+    """Carry a ready node's contributor read over as final with no new read (a 'carried' row, the owner's call for reads
+    on file before final reads began). It is a final row like any other: only a trusted commit may add it."""
+    if chain_state(node) != 'ready':
+        return False, 'not ready (%s)' % chain_state(node)
+    r = stamp.held_row(node)
+    stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=r['files'].split('; '),
+              hashes=r['hashes'].split('; '), result='pass', kind='carried', trust='final')
+    reset()
+    return True, 'green, carried from %s' % r['report']
+
+
+def final_ready(nodes):
+    """Refuse a final read (stamp.accept --final) unless every node is a chain node whose latest record is a
+    contributor's own passing read of the very text the final read saw (nodes: {node: {file: hash}})."""
+    bad = []
+    for n, fh in nodes.items():
+        r = stamp.held_row(n) if in_chain(n) else None
+        if not r:
+            bad.append('%s: no contributor read has passed on this text yet' % n if in_chain(n) else
+                       '%s: not a chain node' % n)
+        elif stamp.is_final(r):
+            bad.append('%s: already green from a final read' % n)
+        elif dict(zip(r['files'].split('; '), r['hashes'].split('; '))) != dict(fh):
+            bad.append('%s: the final read saw other text than the contributor read' % n)
+    if bad:
+        sys.exit('stamp: not ready for a final read: %s' % '; '.join(bad))
 
 
 def reset():
@@ -467,7 +514,8 @@ def regreen(node, dry=False):
             return False, '%s: %s' % (f, w)
         why.append('%s: %s' % (f, w))
     if not dry:
-        stamp.add(node, r['report'], 'mechanical re-green (chain.py)', files=fs, result='pass', kind='mechanical')
+        stamp.add(node, r['report'], 'mechanical re-green (chain.py)', files=fs, result='pass', kind='mechanical',
+                  trust=r.get('trust') or '')
         reset()
     return True, '; '.join(why)
 
@@ -563,14 +611,16 @@ def next_line(node):
     return full_line(node)
 
 
-def queue():
+def queue(final=False):
+    """Read lines for the open nodes (a contributor's read), or with final the full lines for the ready nodes (the
+    trusted final reads)."""
     lines = []
     for c in chain_courses():
         days = []
         for n, _ in tree(c):
-            if chain_state(n) != 'open':
+            if chain_state(n) != ('ready' if final else 'open'):
                 continue
-            ln = next_line(n)
+            ln = full_line(n) if final else next_line(n)
             if ln and ln.startswith('days '):
                 days.append(n)
             elif ln and ln not in lines:
@@ -678,6 +728,99 @@ def lock(base, head='HEAD'):
         _git('worktree', 'remove', '--force', t)
 
 
+# ---------------------------------------------------------------- trusted final reads
+
+STAMPS_REL = 'data/plans/stamps.csv'
+
+
+def _rows_at(rev):
+    """[(line number, row)] of stamps.csv at a commit (the header is line 1)."""
+    txt = _git('show', '%s:%s' % (rev, STAMPS_REL)).decode('utf-8-sig', 'replace')
+    lines = txt.splitlines()
+    if not lines:
+        return []
+    head = next(csv.reader([lines[0]]))
+    out = []
+    for i, ln in enumerate(lines[1:], 2):
+        if ln.strip():
+            v = next(csv.reader([ln]))
+            out.append((i, dict(zip(head, v + [''] * (len(head) - len(v))))))
+    return out
+
+
+def _row_key(r):
+    # every column but keys (stamp.py keys --write fills it on older rows) and with absent new columns read as empty
+    return tuple((r.get(k) or '') for k in stamp.COLS if k != 'keys')
+
+
+def _blame(rev):
+    """{line number: commit sha} for stamps.csv at a commit."""
+    out = {}
+    for ln in _git('blame', '-l', '-s', rev, '--', STAMPS_REL).decode('utf-8', 'replace').splitlines():
+        m = re.match(r'\^?([0-9a-f]{40})\s+(\d+)\)', ln)
+        if m:
+            out[int(m.group(2))] = m.group(1)
+    return out
+
+
+def github_trusted(sha):
+    """(trusted, why) for one commit from the GitHub API: signed, verified, and both its author and committer accounts
+    in TRUSTED_LOGINS. A name or an email in the commit proves nothing; GitHub's verification does."""
+    try:
+        c = _gh('repos/%s/commits/%s' % (REPO, sha))
+    except RuntimeError as e:
+        return False, 'GitHub could not say who made %s (%s)' % (sha[:8], e)
+    v = (c.get('commit') or {}).get('verification') or {}
+    a, m = (c.get('author') or {}).get('login'), (c.get('committer') or {}).get('login')
+    if v.get('verified') and a in TRUSTED_LOGINS and m in TRUSTED_LOGINS:
+        return True, ''
+    return False, '%s by %s, %s' % (sha[:8], a or 'an unknown account', 'signed' if v.get('verified') else 'not signed')
+
+
+def _mechanical_carry(row, before):
+    """A final row with no trusted commit of its own is still fine when it is a mechanical re-green whose previous pass
+    on that node was final and whose files moved only mechanically since (chain.regreen's own test, run again)."""
+    prev = next((r for r in reversed(before) if r['node'] == row['node']), None)
+    if row.get('kind') != 'mechanical' or not prev or (prev.get('result') or 'pass') != 'pass' or \
+            not stamp.is_final(prev) or prev['files'] != row['files'] or prev['report'] != row['report']:
+        return False
+    for f, h0, h1 in zip(prev['files'].split('; '), prev['hashes'].split('; '), row['hashes'].split('; ')):
+        if h0 == h1:
+            continue
+        a, b = text_at(f, h0), text_at(f, h1)
+        if a is None or b is None or not mechanical(a, b)[0]:
+            return False
+    return True
+
+
+def trust_check(base, head='HEAD', trusted=None):
+    """Problems with the chain rows of stamps.csv a change makes: a final pass row no trusted commit added (and that
+    is no mechanical carry), or a row on file edited or removed. trusted(sha) -> (bool, why); GitHub by default."""
+    trusted = trusted or github_trusted
+    old, new = _rows_at(base), _rows_at(head)
+    from collections import Counter
+    was = Counter(_row_key(r) for _, r in old if in_chain(r['node']))
+    now = Counter(_row_key(r) for _, r in new if in_chain(r['node']))
+    bad = ['%s: a stamp row on file was edited or removed (stamps.csv is append-only)' % k[0] for k in was - now]
+    added = now - was
+    blame, seen, before = None, {}, []
+    for ln, r in new:
+        k = _row_key(r)
+        if added.get(k):
+            added[k] -= 1
+            if stamp.is_final(r) and (r.get('result') or 'pass') == 'pass':
+                blame = blame if blame is not None else _blame(head)
+                sha = blame.get(ln, '')
+                if sha not in seen:
+                    seen[sha] = trusted(sha) if sha else (False, 'no commit found')
+                ok, why = seen[sha]
+                if not ok and not _mechanical_carry(r, before):
+                    bad.append('%s: a final read added by %s; only a trusted final reader may turn a node green'
+                               % (r['node'], why))
+        before.append(r)
+    return bad
+
+
 # ---------------------------------------------------------------- status and issues
 
 def layer_of(node):
@@ -686,13 +829,15 @@ def layer_of(node):
 
 def layers(course):
     """[(layer, title, state, [(node, chain state, own state)])] for one course; a layer is green when every node in
-    it is, open when any node in it is open, blocked otherwise (an empty layer below the scope is blocked)."""
+    it is, open when any node in it is open, final read when its nodes are all green or ready, blocked otherwise (an
+    empty layer below the scope is blocked)."""
     t = tree(course)
     out = []
     for k, title in LAYER_NAMES:
         ns = [(n, chain_state(n), stamp.state(n)) for n, _ in t if layer_of(n) == k]
         st = 'green' if ns and all(s == 'green' for _, s, _ in ns) else \
-            'open' if any(s == 'open' for _, s, _ in ns) else 'blocked'
+            'open' if any(s == 'open' for _, s, _ in ns) else \
+            'final read' if ns and all(s in ('green', 'ready') for _, s, _ in ns) else 'blocked'
         out.append((k, title, st, ns))
     return out
 
@@ -701,6 +846,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'LochLogic/curioclass')
 LABELS = {'chain': ('5319e7', 'Course chain: a course layer (Arts and Music test)'),
           'chain: green': ('0e8a16', 'Every node in this layer is read and green'),
           'chain: open': ('fbca04', 'The highest layer that is not green: work and reads happen here'),
+          'chain: final read': ('1d76db', 'Contributor reads passed: waits for the trusted final read'),
           'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green')}
 
 
@@ -730,10 +876,21 @@ def _body(course, title, ln, row=None):
     lines = ['%s of **%s**: **%s**.' % (name, title, st), '']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
+    elif st == 'final read':
+        lines.append('Every contributor read here passed. It waits for the trusted final read (CONTRIBUTING.md, '
+                     '"Arts and Music chain work"); nothing to do on this issue until then.')
     elif st == 'open':
         lines.append('Next reads (`scripts/chain.py queue` lists them for every course):')
         nx = [next_line(n) for n, s, _ in ns if s == 'open']
         lines += ['- `%s`' % x for x in dict.fromkeys(x for x in nx if x)][:30] or ['- (nothing written yet to read)']
+        fails = [(n, r) for n, s, _ in ns if s == 'open' for r in [stamp.latest().get(n)]
+                 if r and stamp.is_final(r) and r.get('result') == 'fail']
+        if fails:
+            lines += ['', 'The final read failed here. Fix what its report finds, then your own read must pass again '
+                      'before the next final read:']
+            lines += ['- `%s`: [%s](https://github.com/%s/blob/main/%s)' % (n, r['report'].rsplit('/', 1)[-1], REPO,
+                                                                            r['report'])
+                      for n, r in fails[:30]]
     lines += ['', '| Node | Chain | Own stamp |', '|---|---|---|']
     lines += ['| `%s` | %s | %s |' % (n, s, o) for n, s, o in ns[:200]]
     if len(ns) > 200:
@@ -768,7 +925,7 @@ def issues(apply=False):
         title = meta[c]['title']
         ln = layers(c)
         want = [('%s:course' % c, 'Course chain: %s' % title, _body(c, title, ln),
-                 'green' if all(x[2] == 'green' for x in ln) else 'open')]
+                 'green' if all(x[2] == 'green' for x in ln) else 'open')]   # the course issue: green or open
         for row in ln:
             want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row), row[2]))
         made = {}
@@ -866,10 +1023,17 @@ def self_test():
             assert chain_state(pn) == 'open' and chain_state('frame:demo-k-2') == 'blocked'
             assert queue()[0] == 'prog arts-and-music K,1,2 mu'
             assert pn in stamp.line_nodes('prog arts-and-music K,1,2')[0]
+            stamp.add(pn, 'docs/reviews/r.md', 'contributor')                    # a contributor's read: ready, not green
+            reset()
+            assert chain_state(pn) == 'ready' and chain_state('frame:demo-k-2') == 'blocked'
+            assert queue() == [] and queue(final=True) == ['prog arts-and-music K,1,2 mu']
+            assert stamp._letter(pn) == 'q'
+            assert carry(pn, 'test')[0] and green(pn) and not carry(pn, 'again')[0]
             for n in (pn, 'frame:demo-k-2', 'ss:demo-k-2', 'unit:demo-k-2:1', 'section:demo-k-2:1.1', 'day:demo-k-2:1'):
-                stamp.add(n, 'docs/reviews/r.md', 'tester')
+                stamp.add(n, 'docs/reviews/r.md', 'tester', trust='final')
                 reset()
             assert green('day:demo-k-2:1') and chain_state('day:demo-k-2:2') == 'open'
+            assert stamp._letter(pn) == 'd'
             # a va row changes: the music slice does not move
             (R / 'data' / 'progressions' / 'arts.csv').write_text(
                 'strand,grade,skill_id,notes\nmu,K,a,sing\nmu,1,b,clap\nmu,2,d,hum\nva,K,c,paint\n', encoding='utf-8')
@@ -903,7 +1067,16 @@ def self_test():
             except SystemExit:
                 pass
             rep.write_text(rep.read_text(encoding='utf-8').replace('<!-- read-kind delta -->\n', ''), encoding='utf-8')
-            stamp.accept(str(rep), 'tester')                                      # a full read: the anchor moves
+            try:
+                stamp.accept(str(rep), 'tester', final=True)
+                raise AssertionError('a final read with no contributor read before it was accepted')
+            except SystemExit:
+                pass
+            stamp.accept(str(rep), 'contributor')                                 # a full read: the anchor moves
+            reset()
+            assert chain_state('unit:demo-k-2:1') == 'ready' and chain_state('section:demo-k-2:1.1') == 'blocked'
+            assert [x[2] for x in layers('demo-k-2')][3] == 'final read'
+            stamp.accept(str(rep), 'tester', final=True)                          # the trusted final read
             reset()
             assert green('unit:demo-k-2:1') and chain_state('section:demo-k-2:1.1') == 'open'
             assert next_line('section:demo-k-2:1.1') == 'delta section:demo-k-2:1.1'   # confirm against the new unit
@@ -923,6 +1096,39 @@ def self_test():
             ls = layers('demo-k-2')
             assert [x[2] for x in ls] == ['green', 'green', 'green', 'green', 'open', 'open'], [x[2] for x in ls]
             assert len(issues(apply=False)) == 7
+            # trusted final reads: a final pass row needs a trusted commit; a contributor row or a re-green does not
+            yes, no = (lambda sha: (True, '')), (lambda sha: (False, 'a contributor'))
+            assert trust_check(base, trusted=no) == []                          # this PR added no stamp row
+            stamp.add('section:demo-k-2:1.1', 'docs/reviews/r.md', 'contributor')
+            subprocess.run(g + ['commit', '-qam', 'contributor read'], check=True)
+            assert trust_check(base, trusted=no) == []
+            stamp.add('section:demo-k-2:1.1', 'docs/reviews/r.md', 'Claude', trust='final')
+            subprocess.run(g + ['commit', '-qam', 'final read'], check=True)
+            assert trust_check(base, trusted=yes) == []
+            assert len(trust_check(base, trusted=no)) == 1
+            subprocess.run(g + ['reset', '-q', '--hard', 'HEAD~1'], check=True)
+            reset()
+            (R / 'docs/courses/demo-k-2/frame.md').write_text('frame, with a typo fixd\n', encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'frame'], check=True)
+            (R / 'docs/courses/demo-k-2/frame.md').write_text('frame, with a typo fixed\n', encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'frame typo'], check=True)
+            b2 = _git('rev-parse', 'HEAD').decode().strip()
+            reset()
+            stamp.add('frame:demo-k-2', 'docs/reviews/r.md', 'tester', trust='final')
+            subprocess.run(g + ['commit', '-qam', 'final read of the frame'], check=True)
+            reset()
+            (R / 'docs/courses/demo-k-2/frame.md').write_text('frame, with a typo fixed.\n', encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'punctuation'], check=True)
+            b3 = _git('rev-parse', 'HEAD').decode().strip()
+            reset()
+            assert regreen('frame:demo-k-2')[0] and green('frame:demo-k-2')    # the re-green carries trust=final
+            subprocess.run(g + ['commit', '-qam', 'regreen'], check=True)
+            assert trust_check(b3, trusted=no) == [], trust_check(b3, trusted=no)
+            assert len(trust_check(b2, trusted=no)) == 1                       # the final read itself still needs trust
+            rows_ = (R / 'data/plans/stamps.csv').read_text(encoding='utf-8').splitlines(True)
+            (R / 'data/plans/stamps.csv').write_text(''.join(rows_[:2] + rows_[3:]), encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'drop a row'], check=True)
+            assert any('append-only' in x for x in trust_check(b3, trusted=yes))
     print('chain self-test: ok')
 
 
@@ -934,13 +1140,19 @@ def main(a):
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
     p.add_argument('--all', action='store_true', help='list every node, not only the open ones')
-    sub.add_parser('queue')
+    p = sub.add_parser('queue')
+    p.add_argument('--final', action='store_true', help='the trusted final reads that are ready')
     p = sub.add_parser('regreen')
     p.add_argument('node')
     p.add_argument('--dry-run', action='store_true')
     p = sub.add_parser('lock')
     p.add_argument('--base', required=True)
     p.add_argument('--report-only', action='store_true', help='print what the lock refuses but exit 0 (override)')
+    p = sub.add_parser('trust')
+    p.add_argument('--base', required=True)
+    p = sub.add_parser('carry')
+    p.add_argument('nodes', nargs='+')
+    p.add_argument('--why', required=True)
     p = sub.add_parser('issues')
     p.add_argument('--apply', action='store_true')
     o = ap.parse_args(a)
@@ -949,12 +1161,12 @@ def main(a):
             print(c)
             for k, title, st, ns in layers(c):
                 g = sum(1 for x in ns if x[1] == 'green')
-                print('  %-20s %-8s %d of %d green' % (title, st, g, len(ns)))
+                print('  %-20s %-10s %d of %d green' % (title, st, g, len(ns)))
                 for n, s, own in ns:
-                    if o.all or s == 'open':
+                    if o.all or s in ('open', 'ready'):
                         print('    %-50s %-8s %s' % (n, s, own))
     elif o.cmd == 'queue':
-        print('\n'.join(queue()))
+        print('\n'.join(queue(final=o.final)))
     elif o.cmd == 'regreen':
         ok, why = regreen(o.node, dry=o.dry_run)
         print('%s: %s%s' % (o.node, 'green again' if ok and not o.dry_run else 'mechanical' if ok else 'no', ': ' + why))
@@ -969,6 +1181,18 @@ def main(a):
         print('chain lock: %d chain nodes touched, %d refused%s' % (n, len(bad), ' (override: report only)'
                                                                   if bad and o.report_only else ''))
         return 1 if bad and not o.report_only else 0
+    elif o.cmd == 'trust':
+        if not _git('rev-parse', '-q', '--verify', o.base + '^{commit}').strip():
+            print('trusted final reads: base %s is not a commit here; skipped' % o.base)
+            return 0
+        bad = trust_check(o.base)
+        for b in bad:
+            print('trusted final reads: %s' % b)
+        print('trusted final reads: %d problems' % len(bad))
+        return 1 if bad else 0
+    elif o.cmd == 'carry':
+        for n in o.nodes:
+            print('%s: %s' % (n, carry(n, o.why)[1]))
     elif o.cmd == 'issues':
         for x in issues(apply=o.apply):
             print(x)
