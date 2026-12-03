@@ -133,7 +133,7 @@ docs/agents/decisions/BASELINE.md.
 - **State.** Held since 2026-11-10: no Build, Refine or Codex queue builds, Community Plot Planner included. Live
   tools stay live as free-standing tools and claim no course coverage (BASELINE rule 26). The one exception is a fix
   that holds whatever happens (a wrong fact, a broken control on a live tool).
-- **Waits on.** The tool catalog is frozen until consolidation step 5 items 2 to 4 and 6 (CONSOLIDATION-PLAN.md), curriculum first: a course's key tools are built
+- **Waits on.** The tool catalog is deferred (not a focus, still editable) until consolidation step 5 items 2 to 4 and 6 (CONSOLIDATION-PLAN.md), curriculum first: a course's key tools are built
   or rebuilt at its finish (COURSE-RUN stage 7) for the sections that name them, live and verified, with print
   covering the rest. No tool is built or refined until a section plan names its job (FOUNDATION section 6). Science K to 3
   reached stage 7 and was signed off 2026-11-23 with print covering its tools.

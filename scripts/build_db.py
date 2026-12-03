@@ -1,9 +1,11 @@
 """Build data/modules.csv and data/curioclass.db from data/modules/*.txt and the catalog CSVs.
 
 Run from the repo root:  python scripts/build_db.py
-Fails loudly on bad rows so the data stays clean.
+Fails loudly on bad rows so the data stays clean, and writes nothing when it fails.
+`python scripts/build_db.py --check` writes nothing and exits 1 when data/modules.csv or data/grade_subjects.csv
+differ from a fresh build (data/modules/*.txt is the source; never edit data/modules.csv by hand).
 """
-import csv, re, sqlite3, sys
+import csv, io, re, sqlite3, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -44,13 +46,21 @@ def read_csv(name):
 
 courses = {c['course_id']: c for c in read_csv('courses.csv')}
 
-# grade_subjects.csv is derived from courses.csv
-with open(DATA / 'grade_subjects.csv', 'w', newline='', encoding='utf-8') as f:
-    w = csv.writer(f)
-    w.writerow(['grade', 'subject', 'course_id', 'core'])
-    for c in courses.values():
-        for g in expand(c['grades']):
-            w.writerow([g, c['subject'], c['course_id'], c['core']])
+CHECK = '--check' in sys.argv[1:]
+
+
+def csv_text(header, rows):
+    """CSV text with LF line ends, so a rebuild on any machine is byte-stable."""
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator='\n')
+    w.writerow(header)
+    w.writerows(rows)
+    return buf.getvalue()
+
+
+# grade_subjects.csv is derived from courses.csv (written below, only once every module row passes)
+grade_subjects = csv_text(['grade', 'subject', 'course_id', 'core'],
+                          [[g, c['subject'], c['course_id'], c['core']] for c in courses.values() for g in expand(c['grades'])])
 errors, modules, seen = [], [], set()
 
 for path in sorted((DATA / 'modules').glob('*.txt')):
@@ -68,7 +78,10 @@ for path in sorted((DATA / 'modules').glob('*.txt')):
             continue
         try:
             grades = expand(grade)
-            if not set(grades) <= set(expand(courses[course]['grades'])):
+            cgrades = set(expand(courses[course]['grades']))
+            # library has one course per grade K to 5: a band topic sits on its band's first-grade course
+            fits = grades[0] in cgrades if courses[course]['subject'] == 'library' else set(grades) <= cgrades
+            if not fits:
                 errors.append(f'{where}: grade {grade} outside course {course} ({courses[course]["grades"]})')
         except ValueError as e:
             errors.append(f'{where}: {e}')
@@ -90,14 +103,21 @@ for path in sorted((DATA / 'modules').glob('*.txt')):
                             frameworks=';'.join(dict.fromkeys(frameworks)), source=path.name))
 
 if errors:
-    print('\n'.join(errors))
+    print('\n'.join('FAIL build_db ' + e for e in errors))
     sys.exit(1)
 
 fields = ['module_id', 'subject', 'grade', 'course_id', 'strand', 'title', 'description', 'standards', 'frameworks', 'source']
-with open(DATA / 'modules.csv', 'w', newline='', encoding='utf-8') as f:
-    w = csv.DictWriter(f, fieldnames=fields)
-    w.writeheader()
-    w.writerows(modules)
+built = {'modules.csv': csv_text(fields, [[m[k] for k in fields] for m in modules]), 'grade_subjects.csv': grade_subjects}
+if CHECK:
+    stale = [n for n, text in built.items() if (DATA / n).read_text(encoding='utf-8') != text]
+    if stale:
+        print('FAIL build_db --check: ' + ', '.join(f'data/{n}' for n in stale) + ' differ from data/modules/*.txt and '
+              'data/courses.csv; run python scripts/build_db.py and commit the result')
+        sys.exit(1)
+    print(f'build_db --check: {len(modules)} topics, data/modules.csv and data/grade_subjects.csv match their sources')
+    sys.exit(0)
+for n, text in built.items():
+    (DATA / n).write_text(text, encoding='utf-8', newline='')
 
 db_path = DATA / 'curioclass.db'
 db_path.unlink(missing_ok=True)

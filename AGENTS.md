@@ -66,14 +66,53 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   data/plans/stamps.csv). Never stamp by hand: the lead files a passing report under docs/reviews/<course>/ and runs
   `stamp.py accept <report> --reader ...`, which refuses a report without its read-hashes footer or one whose files
   changed since the read. A section is green only with a key pass recorded by `scripts/keyread.py`.
-- **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), changed since
-  its read (orange), passed (green), on file from before (blue).
+- **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), triaged (wine),
+  fix PR open (teal), fix merged and waiting for a re-read (indigo), changed since its read (orange), passed (green),
+  on file from before (blue). Triaged, fix PR open and fix merged come from the triage files, open PRs and file hashes
+  (`stamp.work()`); none of them is a pass.
+- **Failed reads file themselves.** A committed runner report that says STATUS: FAIL shows red without `accept`: the
+  work board at curioclass.org/ops records it in its build (`stamp.py sweep`), and `stamp.py sweep --write` files it
+  in stamps.csv. A pass still needs `accept`.
 - **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v4, in the project's shared files) runs
   two pools: `--only progression` and `--only other`. Cross-grade `progx` reads are advisory and are never stamped.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files that contradict each other, or a ladder gap. A
   weaker exit, an exit passable by pointing, or taste is SOFT and never fails a read (Cory, 2026-12-01).
 - **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
+
+## Course chain (Arts and Music test, since 2026-12-02)
+
+- **Each Arts and Music course is a tree of layers,** worked top down: its progression slice (the course's grade band
+  and strand of data/progressions/arts.csv), frame, scope and sequence (with days.csv), unit plans, sections (plan
+  and pieces), days. `scripts/chain.py status <course>` shows it. Other subjects are not in the chain.
+- **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
+  against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
+  that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
+  call, for a safety fix. Writing upstream is never blocked.
+- **Turning green again.** `chain.py queue` gives the cheapest read for each open node. `regreen <node>` (spelling,
+  punctuation, case, generated tables only; never a number, an id or a word that carries meaning) re-stamps with no
+  read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
+  words since the last full read); its report says RIPPLE: none (the layers below stay green) or RIPPLE: yes (the
+  layers below need a read). Anything larger is a full read. File reads with `stamp.py accept` as usual.
+- **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `open`, `blocked`), rewritten by
+  the chain workflow after each push to main. Never edit them by hand. Outside workers may take Arts and Music chain
+  work (CONTRIBUTING.md); a reader's name in a stamp is information only (Lemay, 2026-12-02).
+
+## Deferred is not locked
+
+- **Deferred** means not a focus now. Deferred files (the tool catalog, the Word Wall, the worksheets and topic pages
+  under data/closet/) are editable when a plan or Cory needs it; nothing gates them. "Frozen" is retired as a policy
+  word (Cory, 2026-12-02: "hold off" meant not now, never locked).
+- **Locks that stay, each for a technical reason:**
+  - The kit (briefs, templates, gates) does not change while a stage's or grade's jobs run (COURSE-RUN.md), so every
+    job in a run is judged by the same rules. Change it between stages or grades.
+  - Files a running lane writes are that lane's until it finishes ("Who commits", above).
+  - data/modules.csv is built by scripts/build_db.py from data/modules/*.txt; never hand-edit it (the gate's
+    `build_db.py --check` fails on drift). The old "do not rerun build_db.py" lock was lifted 2026-12-02 (L95 done).
+  - Social studies output of unit_skeleton.py is a regression baseline; changing it breaks the comparison.
+  - Recorded voices in voices/ (voicebank.py) are fixed so a tool never needs Gemini again.
+  - A folder a Codex reader is reading (S:\CurioClass during a read run) is not edited until the run ends.
+  - never-touch, state and blind rows in data/homes.csv (private, credential, script-owned or blind files).
 
 ## Rules that bind every job
 

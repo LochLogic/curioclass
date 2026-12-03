@@ -1,6 +1,6 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-01. The reasons behind decisions are in the decision log,
+Where the work stands and what to do next, as of 2026-12-02 (Codex pool spent; clean slate for the reset). The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
 
@@ -16,15 +16,27 @@ The older dated entries are in [reviews/handoff-history-2026-12-01.md](reviews/h
   New orphans never fail the gate. Every passing push to main deploys (.github/workflows/site.yml); no course is
   shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go live first, on Cory's word.
 - **Green means read.** Read stamps are on (later.csv L182; AGENTS.md, "Reads and stamps"). Each layer turns green
-  only from a passing read stamped on its exact files, and the Dashboard shows the seven workflow colors.
+  only from a passing read stamped on its exact files, and the Dashboard shows the workflow colors, plus triaged, fix PR
+  open and fix merged after a failed read (2026-12-02).
+- **Work board** (2026-12-02): curioclass.org/ops is the Desk Dashboard, Stage by stage included, rebuilt from main on
+  every deploy (scripts/ops_board.py, noindex, unlisted, no question cards). It needs no hand refresh; the Desk
+  itself still does. The night run's 308 unfiled failed reads were filed with `stamp.py sweep --write`.
   [GREEN-PLAN.md](GREEN-PLAN.md) is superseded by this.
-- **Codex reads.** The runner (night_reads.py v4, RUN-v4.md, in the project's shared files under
-  curriculum/codex-night/) runs two pools on Cory's PC: `--only progression` (88 progression lines; findings go to
-  Cory before any progression row changes) and `--only other` (key reads from queue.txt, then the go-live and plan
-  read lines from `stamp.py queue`, science K to 3 first). FIRM is a hard fault only (AGENTS.md). Passing reports are
-  filed under docs/reviews/<course>/ and recorded with `stamp.py accept` or `keyread.py accept`.
-- **Writing lanes.** The math section lane (lane/sections-math) and the science lane (lane/science) write through
-  Codex; ELA restarts at grade 4 when its claims clear. Lanes pause whenever Codex usage runs out.
+- **Course chain test: Arts and Music** (2026-12-02, AGENTS.md "Course chain", scripts/chain.py). Its 20 courses
+  run top down from their progression slices; the gate locks layers below one that is not green, and the chain
+  workflow keeps one issue per course with a sub-issue per layer. Lemay works it with Gemini as the writer, one pull
+  request at a time, starting at the progressions; reads come from Codex or Claude. Arts and Music lines come from
+  `chain.py queue`, not `stamp.py queue`.
+- **Codex, 2026-12-02 burn (stopped).** The token pool was spent on purpose before the reset. Every PC task
+  (CurioReads-prog, -other, -extra, CurioFix, CurioLane-math, -ela, CurioSupervisor) is disabled, not deleted.
+  Results: 81 of 90 progression lines read, all FAIL with findings; 62 triages (361 align, 80 owner, 1 disagree);
+  83 owner calls decided by Claude under Cory's delegation (owner-decisions.txt), none foundational. Fix PRs:
+  #294 to #330, applied by the fix pool. Every report, triage, fix report and the runner scripts are in
+  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/) and scripts/codex-night/ (PR #331).
+- **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
+  option; only foundational ones (course structure, what a course is for, policy) go to Cory.
+- **Writing lanes** stay off. `section_run.py draft <subject>` (PR #292) drafts only units with nothing written;
+  it is not used after the reset (top-down only).
 - **Science K, the go-live pilot.** Plan-read findings fixed under the hard-fault rule (PRs #91 to #107). Open:
   picture art (manifest data/art/science-kindergarten/manifest.csv, made on the PC by Codex from
   art-brief-science-k.md; `scripts/page_length.py` reports picture pieces that may print past two sides, report only).
@@ -48,7 +60,7 @@ time, before more days are written.
 - **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
   published as one page per section with each day as an anchor (settled 2026-11-15, see DESK-ANSWERS).
-- **Tools**: the catalog is frozen until consolidation step 5 items 2 to 4 and 6, the Codex queue's builds included. Recess games are not frozen (Lemay, 2026-12-02): they take outside work through `outside-ok` issues. Live tools stay live and claim no course
+- **Tools**: the catalog is deferred (not a focus now, editable when a plan needs it) until consolidation step 5 items 2 to 4 and 6, the Codex queue's builds included. Recess games are active (Lemay, 2026-12-02): they take outside work through `outside-ok` issues. Live tools stay live and claim no course
   coverage (BASELINE rule 26).
 
 By course: [COURSES-STATUS.md](COURSES-STATUS.md) (generated; never edit by hand). By step: the Desk Dashboard's
@@ -60,11 +72,18 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); PRODUCTION-PATH.md is the record of why the core was planned
 top down.
 
-1. **When Codex usage returns:** restart both read pools on the PC, then the lanes. File each passing report and
-   stamp it; re-queue failures after their hard faults are fixed (`stamp.py queue` rebuilds the lines).
+1. **After the Codex reset, top down and slow** (Cory, 2026-12-02). Small pools, about 4 workers, progression
+   only, no lanes, no supervisor; pause if usage passes about 70 percent before mid-week. Order:
+   1. Sync S:\CurioClass to main. Land or repair any fix PR still open (repairs first, Codex fix pool at 2 workers).
+   2. Re-read every progression a fix PR changed (rereads-pending.txt in the night folder: science 5 to 11, math 2,
+      4, 5, 7, 8, 10, 12, ELA 1, 6, 8, social studies K, plus whatever merged after it). PASS lines get stamped.
+   3. Re-run the fix lines left open at the limit (the progx science line, whose PR #303 was closed for conflicts,
+      and the lines listed open in fix-prs.txt), then the 9 unread progression lines (SEL 9 to 12, health and PE
+      K to 8; Arts and Music stays with Gemini) and the 17 open triage lines.
+   4. Only when a subject's progression is green do its scope reads start (the tree rule).
 2. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-3. **Progression findings** go to Cory sorted by severity, each with its ripple, before any progression row changes.
+3. **Progression findings**: align fixes land by PR once the gate passes; owner calls are Claude's (above).
 4. **Science grade 2:** blind re-reads of the fixed items, restamp those days, merge the six held PRs.
 5. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
@@ -111,7 +130,7 @@ Each rule lives in one doc. Dated reports go in docs/reviews/; retired docs are 
 | docs/CURIOSITIES.md, docs/LESSON-PLANS.md | Curiosities (the second shape); tool lesson plans |
 | docs/TOOL-CONTRACT.md | What every tool must do, and the Polish checklist |
 | docs/KIT.md, docs/families/, docs/ART.md | The shared kit, family engines, the art pipeline |
-| docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Tool build waves; the tool bins (generated; the tool catalog is frozen) |
+| docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Tool build waves; the tool bins (generated; the tool catalog is deferred) |
 | docs/agents/*.md | Briefs for each agent role (SPEC, BUILD, REFINE, CODEX-*, DAY-WRITER and others) |
 | docs/funding/ | Funding: OUTREACH-PLAN.md (plan, queue, tracker), SCALE.md (counts and sends), CONTACTS.md, PROSPECTS.md, LEGAL-HOME.md |
 | docs/CONSOLIDATION-PLAN.md | The consolidation, steps 0 to 6 (reports in docs/reviews/consolidation/) |

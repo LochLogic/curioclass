@@ -12,7 +12,7 @@ exit: half
 
 Name: ____________________
 
-Invented for practice. The square picture is black-white above white-black. Use 1 for black and 0 for white. Read each row left to right, top row first. Encode this picture.
+Invented for practice. The top row is white-black. The bottom row is white-white. Use 1 for black and 0 for white. Read each row left to right, top row first. Encode this picture.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>

@@ -20,7 +20,7 @@
 Per course: plan.py check, lesson_course.py, unitplan.py check, ledger.py check for its subject, frame.py check, the
 index reports (scripts/index.py) and lint (scripts/lint.py) for the course. --all adds ledger.py files, rows.py
 check, the marker guard, sequence.py check, the self-tests (the skeletons, rows.py, safe_write.py, ledger.py,
-index.py), lesson.py check, front_office.py check, check_tools.py, check_safety.py, tool_stages.py check,
+index.py), lesson.py check, front_office.py check, build_db.py --check (the catalogue), check_tools.py, check_safety.py, tool_stages.py check,
 tool_record.py check, board.py, course_status.py and
 desk_stats.py. board.py and course_status.py rewrite docs/BUILD-BOARD.md and docs/COURSES-STATUS.md; commit or
 restore them.
@@ -51,7 +51,7 @@ ORPHAN = re.compile(r'\bFAIL orphans: ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes', 'stamp', 'page_length')
+             'plan_facts', 'homes', 'stamp', 'chain', 'page_length')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -122,6 +122,7 @@ def gates(scope, raw):
         g += [('ledger-files', ['scripts/ledger.py', 'files']), ('sequence', ['scripts/sequence.py', 'check']),
               ('lint-all', ['scripts/lint.py', '--all']), ('lesson-check', ['scripts/lesson.py', 'check']),
               ('front-office', ['scripts/front_office.py', 'check']),
+              ('catalogue', ['scripts/build_db.py', '--check']),
               ('check_tools', ['scripts/check_tools.py']), ('check_safety', ['scripts/check_safety.py']),
               ('tool-stages', ['scripts/tool_stages.py', 'check']), ('tool-record', ['scripts/tool_record.py', 'check']),
               ('board', ['scripts/board.py']), ('course_status', ['scripts/course_status.py']),

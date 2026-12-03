@@ -12,11 +12,7 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
-
-Frames run in time order from top to bottom.
-
-Invented for practice. Use these three rope frames. Draw an initial two-moment model of the motion.
+Invented for practice. Use the rope frames your teacher uncovers. Follow the moment numbers. Draw the marked spot and the wave pattern at two moments.
 
 <div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
 

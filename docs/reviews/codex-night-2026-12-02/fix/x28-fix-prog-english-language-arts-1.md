@@ -1,0 +1,228 @@
+STATUS: DONE
+Counts: applied 158, skipped 5, ripple edits 10, ripple left 37.
+
+Applied:
+- t31 #1, data/progressions/ela.csv:47, e1-connections, notes. Use in-class sun pictures or ground-shadow records.
+- t31 #1, data/progressions/ela.csv:54, e1-narrative, notes. Use in-class sun pictures or ground-shadow records.
+- t31 #1, data/progressions/ela.csv:56, e1-shared-research, notes. Use in-class sun pictures or ground-shadow records.
+- t31 #1, data/progressions/ela.csv:58, e1-describe-present, notes. Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/frame.md:131, Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/scope-and-sequence.md:108, Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/s02.md:278, Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/s02.md:312, Use in-class sun pictures or ground-shadow records.
+- t31 #1, data/plans/english-language-arts-grade-1/days.csv:51, 50, note. Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/u02-5.md:17, Use in-class sun pictures or ground-shadow records.
+- t31 #1, docs/courses/english-language-arts-grade-1/u02-6.md:18, Use in-class sun pictures or ground-shadow records.
+- t31 #2, docs/courses/english-language-arts-grade-1/s02.md:158, Use sicker for day 63 dictation.
+- t31 #2, data/plans/english-language-arts-grade-1/items.csv:147, s02-A31, stem. Use sicker for day 63 dictation.
+- t31 #2, data/plans/english-language-arts-grade-1/items.csv:147, s02-A31, answer. Use sicker for day 63 dictation.
+- t31 #2, data/plans/english-language-arts-grade-1/items.csv:147, s02-A31, samples. Use sicker for day 63 dictation.
+- t31 #2, data/plans/english-language-arts-grade-1/wrongs.csv:187, s02-A31 / M, shown. Use scker for error M.
+- t31 #2, data/plans/english-language-arts-grade-1/wrongs.csv:188, s02-A31 / L, shown. Use sick for error L.
+- t31 #2, docs/courses/english-language-arts-grade-1/u02-8.md:31, Reserve sicker for day 63.
+- t31 #2, docs/courses/english-language-arts-grade-1/u02-8.md:185, Reserve sicker for day 63.
+- t31 #2, courses/english-language-arts-grade-1/texts/g1-u2-cr10.md:16, Reserve sicker for day 63.
+- t31 #2, courses/english-language-arts-grade-1/u02-8/d063.md:90, Use scker for error M.
+- t31 #3, data/progressions/ela.csv:57, e1-discussion, notes. Record peer and adult discussion settings.
+- t31 #3, data/progressions/ela.csv:55, e1-revise-publish, notes. Record revision and publishing with a peer.
+- t31 #3, docs/courses/english-language-arts-grade-1/s01.md:504, Record the adult exchange and carry peer participation forward.
+- t31 #3, docs/courses/english-language-arts-grade-1/s02.md:466, Record observed work and carry peer components forward.
+- t31 #3, docs/courses/english-language-arts-grade-1/s03.md:423, Record observed work and carry peer components forward.
+- t31 #3, docs/courses/english-language-arts-grade-1/s04.md:451, Record observed work and carry peer components forward.
+- t31 #4, docs/courses/english-language-arts-grade-1/s01.md:95, Check look and like using the mapped pronunciations.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:43, s01-A23, stem. Check look and like using the mapped pronunciations.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:43, s01-A23, answer. Check look and like using the mapped pronunciations.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:43, s01-A23, steps. Check look and like using the mapped pronunciations.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:43, s01-A23, samples. Check look and like using the mapped pronunciations.
+- t31 #4, data/plans/english-language-arts-grade-1/wrongs.csv:59, s01-A23 / N, shown. Score look pronounced with the vowel in moon as N.
+- t31 #4, courses/english-language-arts-grade-1/u01-6/card-f-and-item-cards-day27.md:26, Present look and like for the reading check.
+- t31 #4, courses/english-language-arts-grade-1/u01-6/d027.md:65, Present look and like for the reading check.
+- t31 #4, courses/english-language-arts-grade-1/u01-7/d028.md:67, Present look and like for the reading check.
+- t31 #4, courses/english-language-arts-grade-1/u01-7/d029.md:71, Present look and like for the reading check.
+- t31 #4, courses/english-language-arts-grade-1/u01-7/d030.md:59, Present look and like for the reading check.
+- t31 #4, courses/english-language-arts-grade-1/u01-7/d031.md:59, Present look and like for the reading check.
+- t31 #4, docs/courses/english-language-arts-grade-1/s01.md:291, Remap oo in look for error N.
+- t31 #4, docs/courses/english-language-arts-grade-1/s03.md:132, Read said and dictate the separately.
+- t31 #4, docs/courses/english-language-arts-grade-1/s03.md:132, Score reading said separately from spelling the.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:298, s03-A45, stem. Use said for the unit 3 reading check.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:298, s03-A45, answer. Use said for the unit 3 reading check.
+- t31 #4, data/plans/english-language-arts-grade-1/items.csv:298, s03-A45, samples. Use said rhyming with sad for error O.
+- t31 #4, data/plans/english-language-arts-grade-1/wrongs.csv:346, s03-A45 / O, shown. Use said rhyming with sad for error O.
+- t31 #4, courses/english-language-arts-grade-1/u03-9/d113.md:59, Use wave and said as reading cards.
+- t31 #4, courses/english-language-arts-grade-1/u03-9/d113.md:59, Use said rhyming with sad for error O.
+- t31 #4, courses/english-language-arts-grade-1/u03-9/d114.md:59, Remap ai in said.
+- t31 #4, docs/courses/english-language-arts-grade-1/u03-9.md:42, Use wave and said as reading cards.
+- t31 #4, docs/courses/english-language-arts-grade-1/u03-9.md:42, Separate the reading and spelling evidence.
+- t31 #4, docs/courses/english-language-arts-grade-1/u03-9.md:50, Use said rhyming with sad for error O.
+- t31 #4, data/plans/english-language-arts-grade-1/materials.csv:128, cycle 18 sample words, note. Separate reading cards and dictation words.
+- t31 #4, data/plans/english-language-arts-grade-1/errors.csv:15, 1 / N, example. Use the look pronunciation error for N.
+- t31 #4, data/plans/english-language-arts-grade-1/errors.csv:15, 1 / N, if_many. Remap oo in look for error N.
+- t31 #4, data/plans/english-language-arts-grade-1/handbacks.csv:36, s01-A23 / 27 to 33, note. Remap oo in look for error N.
+- t31 #5, data/progressions/ela.csv:35, e1-syllables, notes. Revise syllable examples and definitions.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:283, s03-A30, stem. Use humid in the day 116 word set.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:283, s03-A30, steps. Use humid in the day 116 word set.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:284, s03-A31, stem. Use humid in the day 116 word set.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:284, s03-A31, answer. Use humid in the day 116 word set.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:284, s03-A31, samples. Use humid in the day 116 word set.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:89, Use humid in the day 116 word set.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:90, Use humid in the day 116 word set.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:98, Use lunchbox, bobcat and flagpole for day 117.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:99, Use lunchbox, bobcat and flagpole for day 117.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:107, Use sunhat, windmill and mudslide for day 118.
+- t31 #5, docs/courses/english-language-arts-grade-1/s03.md:108, Use sunhat, windmill and mudslide for day 118.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:86, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:87, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:99, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:100, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:113, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:114, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:125, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:126, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:137, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:138, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:146, Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/s04.md:147, Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:429, s04-A32, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:429, s04-A32, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:430, s04-A33, answer. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:441, s04-A44, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:441, s04-A44, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:442, s04-A45, answer. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:458, s04-A61, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:458, s04-A61, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:459, s04-A62, answer. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:465, s04-A68, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:465, s04-A68, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:466, s04-A69, answer. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:472, s04-A75, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:472, s04-A75, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:473, s04-A76, answer. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:475, s04-A78, stem. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:475, s04-A78, steps. Use starfish in the syllable check.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:476, s04-A79, answer. Use starfish in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-9.md:30, Use humid in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-9.md:30, Use humid in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-10.md:28, Use humid in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-10.md:28, Use humid in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-10.md:50, Use humid in the syllable check.
+- t31 #5, courses/english-language-arts-grade-1/u03-10/d116.md:59, Use humid in the syllable check.
+- t31 #5, courses/english-language-arts-grade-1/u03-10/d119.md:6, Use humid in the syllable check.
+- t31 #5, courses/english-language-arts-grade-1/u03-10/d119.md:23, Use humid in the syllable check.
+- t31 #5, docs/courses/english-language-arts-grade-1/u04-7.md:30, Use starfish in the word list.
+- t31 #5, docs/courses/english-language-arts-grade-1/u04-7.md:115, Use starfish in the word list.
+- t31 #5, courses/english-language-arts-grade-1/u04-7/d150.md:17, Use starfish in the word list.
+- t31 #5, courses/english-language-arts-grade-1/u04-7/d150.md:59, Use starfish in the word list.
+- t31 #5, docs/courses/english-language-arts-grade-1/u03-4.md:38, Use recap for dictation.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:254, s03-A14, stem. Use recap for dictation.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:254, s03-A14, answer. Use recap for dictation.
+- t31 #5, data/plans/english-language-arts-grade-1/items.csv:254, s03-A14, samples. Use recap for dictation.
+- t31 #5, data/plans/english-language-arts-grade-1/wrongs.csv:299, s03-A14 / M, shown. Use recp for the missed vowel.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr12.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr13.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr14.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr15.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr16.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr17.md:24, Reserve recap for the sample.
+- t31 #5, courses/english-language-arts-grade-1/texts/g1-u3-cr18.md:24, Reserve recap for the sample.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:130, Assign e1-inflections to unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:130, List RF.1.3f under unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:131, Remove e1-inflections from unit 2 ownership.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:131, Remove RF.1.3f from unit 2 ownership.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:131, Describe continued inflections work in unit 2.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:132, Credit RF.1.3f to unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:34, Set the CVC decoding handoff to unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:43, Set the word-parts handoff to unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:91, Set the suffix handoff to unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/frame.md:119, Introduce the word-parts model in unit 1.
+- t31 #6, docs/courses/english-language-arts-grade-1/scope-and-sequence.md:41, Record first retrieval on day 21.
+- t31 #6, docs/courses/english-language-arts-grade-1/scope-and-sequence.md:106, Describe day 34 as a revisit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1796, s02/skill/e1-inflections, where. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1796, s02/skill/e1-inflections, note. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1797, s02/term/-s, where. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1797, s02/term/-s, note. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1803, s02/term/base word, where. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1803, s02/term/base word, note. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1810, s02/model/word-parts, where. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/ledger.csv:1810, s02/model/word-parts, note. Record unit 1 as the first unit.
+- t31 #6, data/plans/english-language-arts-grade-1/source-map.csv:198, EL G1 M2 C10 L51, why. Describe the lesson as continued inflections work.
+- t31 #6, data/plans/english-language-arts-grade-1/source-map.csv:199, EL G1 M2 C10 L52, why. Describe the lesson as continued inflections work.
+- t31 #6, data/plans/english-language-arts-grade-1/source-map.csv:200, EL G1 M2 C10 L53, why. Describe the lesson as continued inflections work.
+- t31 #6, data/plans/english-language-arts-grade-1/source-map.csv:201, EL G1 M2 C10 L54, why. Describe the lesson as continued inflections work.
+- t31 #6, data/plans/english-language-arts-grade-1/source-map.csv:202, EL G1 M2 C10 L55, why. Describe the lesson as continued inflections work.
+- t31 #7, data/progressions/ela.csv:33, e1-short-vowels, notes. Match the short-vowel sequence to cycles 1 to 11.
+- t31 #7, data/progressions/ela.csv:34, e1-long-vowels, notes. Specify the release order for the long-vowel spellings.
+- t31 #7, docs/courses/english-language-arts-grade-1/frame.md:130, Match the cycle 5 to 11 phonics sequence.
+- t31 #7, docs/courses/english-language-arts-grade-1/frame.md:131, Match the cycle 5 to 11 phonics sequence.
+- t31 #7, docs/courses/english-language-arts-grade-1/scope-and-sequence.md:104, Match the cycle 5 to 11 phonics sequence.
+- t31 #8, data/progressions/ela.csv:47, e1-connections, notes. Compare the sun's apparent position in dated pictures.
+- t31 #9, data/progressions/ela.csv:40, e1-key-details, notes. Accept relevant details heard, seen or read.
+- t31 #10, data/progressions/ela.csv:42, e1-characters, notes. Identify who tells each part of the story.
+- t31 #10, data/progressions/ela.csv:42, e1-characters, notes. Distinguish the speaker from the storyteller.
+- t31 #11, data/progressions/ela.csv:45, e1-compare-two, notes. Distinguish the bird stories from informational texts.
+- t31 #12, docs/courses/english-language-arts-grade-1/scope-and-sequence.md:216, Place ou instruction in grade 1 and retrieval in grade 2.
+
+Skipped:
+- t31 #4, docs/courses/english-language-arts-grade-1/s01.md:22, Option 1 teaching change. The owner chose option 2, which uses words already mapped.
+- t31 #4, courses/english-language-arts-grade-1/u01-4/d018.md:57, Option 1 teaching change. The owner chose option 2, which uses words already mapped.
+- t31 #4, courses/english-language-arts-grade-1/u01-5/d022.md:57, Option 1 teaching change. The owner chose option 2, which uses words already mapped.
+- t31 #4, courses/english-language-arts-grade-1/u03-8/d110.md:53, Option 1 teaching change. The owner chose option 2, which uses words already mapped.
+- t31 #4, courses/english-language-arts-grade-1/u03-4/d090.md:53, Option 1 teaching change. The owner chose option 2, which uses words already mapped.
+
+Ripple edits:
+- data/progressions/parts/ela-k2.csv:47 (t31 #1)
+- data/progressions/parts/ela-k2.csv:54 (t31 #1)
+- data/progressions/parts/ela-k2.csv:56 (t31 #1)
+- data/progressions/parts/ela-k2.csv:58 (t31 #1)
+- data/progressions/parts/ela-k2.csv:35 (t31 #5)
+- data/progressions/parts/ela-k2.csv:47 (t31 #8)
+- data/progressions/parts/ela-k2.csv:40 (t31 #9)
+- data/progressions/parts/ela-k2.csv:42 (t31 #10)
+- data/progressions/parts/ela-k2.csv:42 (t31 #10)
+- data/progressions/parts/ela-k2.csv:45 (t31 #11)
+
+Ripple left:
+- courses/english-language-arts-grade-1/texts/g1-u2-01.md:15 (t31 #1), Existing sun warning uses different wording.
+- docs/reviews/frame-library-and-research-skills-grade-1-codex-2026-11-25.md.log:5273 (t31 #1), Forbidden historical review path.
+- docs/courses/english-language-arts-grade-1/s02.md:159 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- data/plans/english-language-arts-grade-1/items.csv:148 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- data/plans/english-language-arts-grade-1/ledger.csv:915 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- docs/courses/english-language-arts-grade-1/u02-9.md:75 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- courses/english-language-arts-grade-1/u02-9/cycle-11-progress-sample-day68.md:10 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- courses/english-language-arts-grade-1/u02-9/d068.md:17 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- courses/english-language-arts-grade-1/u02-9/d068.md:59 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- courses/english-language-arts-grade-1/texts/g1-u2-cr11.md:16 (t31 #2), Finding 2 explicitly retains the day 68 wording.
+- data/progressions/parts/ela-k2.csv:55 (t31 #3), No exact repeat, including across line breaks.
+- data/progressions/parts/ela-k2.csv:57 (t31 #3), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-4/d090.md:53 (t31 #4), Option 2 keeps said at its existing teaching date.
+- docs/courses/english-language-arts-grade-1/u03-4.md:86 (t31 #5), No exact repeat, including across line breaks.
+- docs/courses/english-language-arts-grade-1/u03-1.md:87 (t31 #5), No exact repeat, including across line breaks.
+- docs/courses/english-language-arts-grade-1/u04-8.md:106 (t31 #5), No exact repeat, including across line breaks.
+- data/plans/english-language-arts-grade-1/sources.csv:114 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-1/d080.md:59 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-1/d080.md:67 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-1/d082.md:63 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-1/d083.md:63 (t31 #5), No exact repeat, including across line breaks.
+- docs/courses/english-language-arts-grade-1/u04-7.md:130 (t31 #5), No exact repeat, including across line breaks.
+- docs/courses/english-language-arts-grade-1/u04-7.md:131 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u04-7/d151.md:51 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u04-7/d151.md:55 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u04-7/syllable-cards-day150.md:10 (t31 #5), No exact repeat, including across line breaks.
+- data/plans/english-language-arts-grade-1/ledger.csv:1560 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-3/d089.md:51 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-4/d091.md:61 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-4/d091.md:65 (t31 #5), No exact repeat, including across line breaks.
+- courses/english-language-arts-grade-1/u03-4/d093.md:53 (t31 #5), No exact repeat, including across line breaks.
+- docs/reviews/frame-english-language-arts-grade-1-2026-11-14.md:161 (t31 #6), Forbidden historical review path.
+- docs/reviews/frame-english-language-arts-grade-1-codex-2026-11-14.md:50 (t31 #6), Forbidden historical review path.
+- data/progressions/parts/ela-k2.csv:33 (t31 #7), No exact repeat, including across line breaks.
+- data/progressions/parts/ela-k2.csv:34 (t31 #7), No exact repeat, including across line breaks.
+- data/progressions/parts/ela-k2.csv:34 (t31 #12), The older grade 2 wording differs from the specified text.
+- docs/reviews/sequence-english-language-arts-grade-1-fixes-2026-11-15.md:77 (t31 #12), Forbidden historical review path.
+
+
+## Runner
+- Branch: lead/fix-prog-english-language-arts-1
+- Changed files kept: 43
+- Reverted (outside the allowed files or forbidden): none
+- Pull request: https://github.com/LochLogic/curioclass/pull/322
+- Auto-merge: on

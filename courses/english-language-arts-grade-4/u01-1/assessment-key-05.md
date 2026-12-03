@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 34, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 34, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
@@ -31,7 +31,7 @@ Wrong: Gives a claim absent from the assigned passage. (A).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 34, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 34, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -45,7 +45,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 34, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 34, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
@@ -59,7 +59,7 @@ Wrong: Substitutes another word without checking letters. (H).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 35, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 35, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
@@ -73,7 +73,7 @@ Wrong: Gives a claim absent from the assigned passage. (A).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 35, phrasing: recorded from your reading. Write nothing here.
+Prompt: Reading 35, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -87,7 +87,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 35, confirm: recorded from your reading. Write nothing here.
+Prompt: Reading 35, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
@@ -101,7 +101,7 @@ Wrong: Substitutes another word without checking letters. (H).
 
 Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line first-person paragraph 1; actual eligible observations only.
 
-Prompt: Reading 36, purpose: recorded from your reading. Write nothing here.
+Prompt: Reading 36, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 

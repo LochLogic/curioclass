@@ -8,15 +8,15 @@ credit: ours
 
 # Unit 3 assessment record
 
-Teacher only. First score after day 55, from earlier revised records only. Each stated component receives 1 if complete and correct, 0 otherwise. An absence or missing firsthand trial is unscored, not zero. No points for day 55 additions. Do not score item 2 again as item 3.
+Teacher only. First score after day 55, from earlier revised records only. Each stated component receives 1 if complete and correct, 0 otherwise. Mark absent or unavailable firsthand evidence unscored. In each column, report earned / available and list the unscored components. Reduce available points by the number of unscored components. No points for day 55 additions. Do not score item 2 again as item 3.
 
 Wave components, two points each: all-three height comparison/matching marks; all-three spacing comparison/matching marks; two corrected local positions; energy travel/evidence link. Total 8.
 
-Code components: two feasible alternatives, 2; both-criteria/both-condition comparison, 2; untested status/both-condition trials, 2; failure-linked improvement/retest, 2; encode, 1; decode, 1; sound-to-digits/digits-to-sound, 2. Total 12.
+Code components: two feasible alternatives, 2; comparison, 1 for the first qualifying set of judgments and 1 for completing all remaining judgments in both conditions; both-condition trials/accuracy and duration records, 2; failure-linked improvement/retest, 2; encode, 1; decode, 1; voice troubleshooting, 1 for identifying the receiver’s digits-to-sound step using the sender’s successful scarf check, the same digits arriving in order and the receiver’s hat playback and 1 for what it should do with the received digits. Total 12.
 
-Engineering: earlier research, 1; two feasible proposals with peer response, 1; complete interpreted practical tests across systems/conditions, 1; evidence-based comparison and improvement, 1. Total 4. Invented fallback analysis cannot earn the practical-performance component.
+Engineering: earlier research, 1; two feasible proposals with peer response, 1; complete interpreted practical tests across systems/conditions, 1; comparison using recorded evidence and a limit, with a justified next test, 1. Total 4. Invented fallback analysis cannot earn the practical-performance component.
 
-| Child | Name | Wave /8 | Codes /12 | Engineering /4 | Total /24 | Unscored components |
+| Child | Name | Wave earned / available | Codes earned / available | Engineering earned / available | Total earned / available | Unscored components |
 |---|---|---|---|---|---|---|
 | 1 | | | | | | |
 | 2 | | | | | | |

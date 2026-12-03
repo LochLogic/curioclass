@@ -77,7 +77,7 @@ Picked up from English Language Arts, Grade 3
 
 | From the course before | What it hands on | Where grade 4 picks it up |
 |---|---|---|
-| e3-text-questions | Answers pointed to their place in the text | Unit 1, e4-evidence-inference (adds inference and W.4.9) |
+| e3-text-questions | Answers supported by particular words the reader identifies in the text | Unit 1, e4-evidence-inference (adds inference and W.4.9) |
 | e3-central-message | The message of fables, folktales and myths | Unit 1, e4-theme-summary; unit 3, e4-traditional-tales |
 | e3-character-actions | Character traits and how actions drive events | Unit 1, e4-character-depth |
 | e3-literal-nonliteral | Literal and nonliteral language | Unit 1, e4-lit-word-meaning |

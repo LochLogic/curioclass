@@ -77,7 +77,7 @@ Prompt: In November 12, choose the literal object: display box; treasure chest.
 
 Answer: Display box is the real object; the treasure chest is an imagined comparison.
 
-Look for: Display box is the real object; the treasure chest is an imagined comparison.
+Look for: Display box is the real object; the treasure chest is an imagined comparison. | Give this practice only after collecting X06b.
 
 Samples: Display box is the real object; the treasure chest is an imagined comparison. | The class has actual treasure in a chest.
 

@@ -12,10 +12,11 @@ exit: half
 
 Name: ____________________
 
-Use the separately supplied reserved observation card.
+Invented for practice. Use the pool records and faulty models your teacher uncovers. Repair each model in its labeled box. Label how each ring moves and what travels. Show how the heights and peak spacing compare. Use details from the frames to support your repairs.
 
-Invented for practice. Use pool records X and Y. Revise both faulty models with evidence labels comparing the waves.
-
-<div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
+<table style="width:100%;table-layout:fixed;break-inside:avoid">
+<tr><th scope="col">X repair</th><th scope="col">Y repair</th></tr>
+<tr><td style="border:1px solid black;height:1.1in"></td><td style="border:1px solid black;height:1.1in"></td></tr>
+</table>
 
 Evidence labels: __________________________________

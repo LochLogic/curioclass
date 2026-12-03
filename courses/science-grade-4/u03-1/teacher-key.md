@@ -8,25 +8,31 @@ credit: ours
 
 # Section 3.1 teacher answer key
 
-Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Blank work receives a component note. Preserve original observations and revisions.
+Teacher only. Keep this page away from student sheets and displays. Use each answer statement as the look-fors and accept equivalent evidence. A: material rides with the crest. B: height and spacing must change together. C: speed overrides accuracy. D: one condition proves all conditions. E: no shared meaning, order or boundary rule. F: decoration proves improvement. Use a letter only when that thinking is evident. Unrelated or blank work gets a component note. Preserve original observations and revisions.
 
 ## s03-X42
 
-Show local spot motion at two moments and a separate onward pattern arrow. Accept tentative mechanisms; do not score initial accuracy.
+The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented.
 
-Diagnostic letters: A.
+Mark whether the spot and the pattern are each shown at two moments. | Use shown, shown with help, or not yet seen for each. | Record initial motion ideas separately for feedback. | Use the same reserved rope frames in either print route. | Shape: one initial two-moment rope model.
+
+Meets: The drawing represents the marked spot and the wave pattern at two moments. An initial idea that the spot travels with a crest still counts as represented. | Does not meet: Only one moment or only the spot is drawn; the missing feature is not yet seen.
 
 ## s03-X43
 
-B has greater amplitude and wavelength than A. Its float moves farther up/down locally. Pattern and energy pass; the float stays near its marker.
+B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel.
 
-Diagnostic letters: A, B.
+Show both feature contrasts in the drawings. | Distinguish local float motion from traveling energy and cite an observation from the frames. | Use the same three moments per float in either print route. | Shape: paired evidence-linked water models.
+
+Meets: B has higher waves from rest and wider peak spacing than A. Its float moves farther up and down. The frames show the float staying by its marker while the pattern and energy travel. | Does not meet: The marked material travels to the far end with a crest. (error A).
 
 ## s03-X44
 
-Keep equal amplitude from rest and different peak spacing. Show local tag motion separately from onward pattern and energy.
+Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward.
 
-Diagnostic letters: A, B.
+Show equal rest-to-peak heights and greater peak-to-peak spacing in S. | Show local tag motion and separate traveling pattern and energy. | Use the same two moments per rope and the same faulty model in either print route. | Shape: repair a comparative rope model.
+
+Meets: Draw equal heights from rest, with wider peak spacing in S than in R. Show the tags moving locally by their marks and the pattern and energy traveling onward. | Does not meet: Wider peak spacing always makes waves taller. (error B).
 
 ## s03-P42-observe
 
@@ -89,3 +95,7 @@ The vibrating ruler produces sound. Stopping its vibration stops its sound. Retu
 ## C-R41-receiver
 
 The untouched receiver moves during sound and rests during silence on separate supports. This comparison suggests sound causes vibration; a shared support leaves a direct contact route. Return day 43 Older-row response, five minutes per causal direction.
+
+## C-R41-signal
+
+The sender operates a light or sound device. The distant receiver detects its signal and interprets the agreed message. Use the final five minutes of day 43 for a missing link.

@@ -1,0 +1,94 @@
+STATUS: DONE
+Run: english-language-arts-grade-5-u01-20261202-2
+Course: english-language-arts-grade-5  Unit: 1
+
+## Opened before reveal
+
+1. Read `_scratch/keyread/english-language-arts-grade-5-u01-20261202-2/packet.md`.
+2. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/cold-scene.md --for s01-A38A1,s01-A38A2,s01-A38B1,s01-A38B2,s01-A38C1,s01-A38H1,s01-A38I1,s01-A38I2,s01-A38I3,s01-A38K1,s01-A38K3`
+3. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/cold-poem.md --for s01-A38B3,s01-A38B4,s01-A38C2,s01-A38D3,s01-A38H2,s01-A38I3,s01-A38K1,s01-A38K3`
+4. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/article-25-leaf.md --for s01-A38E1,s01-A38E2,s01-A38F1,s01-A38F2,s01-A38G4,s01-A38J1,s01-A38K2`
+5. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/article-25-explainer.md --for s01-A38F1,s01-A38F2,s01-A38G1,s01-A38J1,s01-A38K2`
+6. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/reference-day38.md --for s01-A38F1,s01-A38G3,s01-A38G4,s01-A38K2`
+7. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-01.md --for s01-A38D1,s01-A38J1,s01-A38K3`
+8. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-04.md --for s01-A38D2,s01-A38K3`
+9. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/program-components.md --for s01-A38J1,s01-A38J2`
+10. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/exit-leaf-37.md --for s01-A38J1,s01-A38J2`
+11. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-7/source-tags.md --for s01-A38J1,s01-A38J2`
+12. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/u01-6/speech-plan.md --for s01-A38J1,s01-A38J2`
+13. Read `_scratch/keyread/english-language-arts-grade-5-u01-20261202-2/answers.csv` (blank template).
+14. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-glossary.md --for s01-A38G3,s01-A38G4,s01-A38K2`
+15. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-03.md --for s01-A38F1,s01-A38F2,s01-A38G1,s01-A38J1,s01-A38K2`
+16. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-02.md --for s01-A38E1,s01-A38E2,s01-A38F1,s01-A38F2,s01-A38G4,s01-A38J1,s01-A38K2`
+17. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-05.md --for s01-A38A1,s01-A38A2,s01-A38B1,s01-A38B2,s01-A38C1,s01-A38H1,s01-A38I1,s01-A38I2,s01-A38I3,s01-A38K1,s01-A38K3`
+18. `python -X utf8 scripts/keyread.py view english-language-arts-grade-5-u01-20261202-2 courses/english-language-arts-grade-5/texts/g5-u1-voice.md --for s01-A38B3,s01-A38B4,s01-A38C2,s01-A38D3,s01-A38H2,s01-A38I3,s01-A38K1,s01-A38K3`
+19. Filled `_scratch/keyread/english-language-arts-grade-5-u01-20261202-2/answers.csv`.
+20. Reread `_scratch/keyread/english-language-arts-grade-5-u01-20261202-2/answers.csv` and verified all 29 answers and methods before reveal.
+
+## Item results
+
+23 PASS, 6 FAIL. The table summarizes the answers locked before reveal. The full program note and each method are in the run’s `answers.csv`. Course paths below start at `courses/english-language-arts-grade-5/`. The item ledger is `data/plans/english-language-arts-grade-5/items.csv`.
+
+| item | my answer | key | PASS or FAIL | why |
+|---|---|---|---|---|
+| s01-A38A1 | “Mira lowered the box.” | Mira lowers the box or asks Tomas to take one end. Exact quotation required. | PASS | My quotation records Mira’s own action after her return. |
+| s01-A38A2 | She goes from “I can manage” to “Could you take this end?” She can share the lifting and still choose where to begin. | Refuses help at first, then asks for help on her own terms. Support the change with exact words. | PASS | The two quotations show the change at the same doorway. |
+| s01-A38B1 | You can accept help and still make your own choices. Mira asks Tomas to take one end and gets to choose where to begin. | Accepting help can leave a person in charge of decisions. Connect that theme to Mira’s choice. | FAIL | The student scene states the theme in nearly the same words at `u01-7/cold-scene.md:22`. |
+| s01-A38B2 | Mira refuses help carrying donated books. At the locked side door she sees Tomas making room for them. She returns, accepts help and chooses where to begin. | Initial refusal, locked door, discovery, return and shared carrying. | PASS | The summary gives the problem, the turning point and the outcome. |
+| s01-A38B3 | One person doing all the talking can silence good ideas. The speaker learns that working together takes listening and giving someone else a turn. | Working together starts with listening. The speaker recognizes the interruption and makes room. | PASS | The change in the speaker’s behavior supports the theme. |
+| s01-A38B4 | The speaker talks over someone, notices the unheard idea, moves a chair and lets the other person start their work together. | Summarize the change from talking over someone to making room and working together. | PASS | Both stanzas contribute to the summary. |
+| s01-A38C1 | The door is a bridge between Mira and Tomas. She can trust him to help and still have a say. | The door connects them. Mira accepts help while keeping her choices. | FAIL | The student scene explains the metaphor immediately after the word “bridge” at `u01-7/cold-scene.md:22`. |
+| s01-A38C2 | The idea could grow into something useful if the other person had a chance to speak. | The thought waits for room to develop while the speaker talks. | PASS | The reading accounts for the seed image and what happens once the speaker listens. |
+| s01-A38D1 | In “Radishes,” Maren saves the height marks as her family prepares to leave. Later she asks what other hall users need and helps them share the shelves. She grows from trying to keep part of her old home to helping others make a place. | Connect specific earlier and later actions and explain what changes as the story develops. | PASS | The key allows another supported pair of actions. These show what starting over comes to mean for Maren. |
+| s01-A38D2 | Kira lacks the start time and the driver is leaving. She will check his receipt against Amos’s memory, then move the clock for the next crew. | Scene 1 establishes the missing time and deadline. Scene 2 turns that problem into a plan using the receipt and Amos. | PASS | Each part of the immediate plan answers a problem from the first scene. |
+| s01-A38D3 | The first stanza shuts out a voice. In the second, the speaker makes space and the other person’s first word starts their joint work. | The second stanza turns the speaker’s saying into action and resolves the exclusion in the first. | PASS | The answer explains how the stanzas fit together. |
+| s01-A38E1 | “medical care” | Accept any exact protection named in Article 25. | PASS | Paragraph 1 lists these exact words. The key accepts examples beyond its two samples. |
+| s01-A38E2 | No. Paragraph 1 covers everyone and names unemployment. Paragraph 2 calls for special care for mothers and children and equal protection for all children. | No. The proposed limit leaves out protection during unemployment and the protection owed to children. | PASS | The answer identifies a group the limit misses in each paragraph. |
+| s01-A38F1 | A livelihood is how someone supports themselves, such as work that pays for food and housing. | A means of supporting life, such as income from work. | FAIL | The student explainer prints the definition as a full sentence at `u01-7/article-25-explainer.md:10`. Copying it completes the item. |
+| s01-A38F2 | Security means being able to count on help with basic needs if circumstances beyond your control stop you from earning a living. | Support or protection when the means of meeting basic needs is lost. | PASS | The examples of illness and lost work support this meaning. |
+| s01-A38G1 | Essential means necessary. Food, clothing, housing and medical care are things people need to live and stay well. | Needed for living. Use the listed examples of basic needs. | PASS | The prompt asks for a context clue, and the answer explains how the examples work as a clue. |
+| s01-A38G2 | Spect means look or watch. A spectator is a person who watches an event. | Spect means look. A spectator watches or looks on. | FAIL | “The spectator watched the game” supplies the root meaning and the person’s role in the stem at `items.csv:94`. |
+| s01-A38G3 | LIVE-li-hood, with stress on LIVE. | Stress the first syllable. | PASS | Reading the entry’s stress mark is the requested reference skill. |
+| s01-A38G4 | A means of support. Losing work can make it harder to pay for necessities. | A means of support. Losing one may make daily needs harder to meet. | FAIL | The choice at `items.csv:96` repeats the definition given in the earlier explainer at `u01-7/article-25-explainer.md:10`. A student can answer from F1 without consulting the reference or applying it to the article. |
+| s01-A38H1 | Tomas offers to help carry the box of books. | Help someone, here by carrying part of the load. | PASS | What Tomas does with the box fits the idiom. |
+| s01-A38H2 | A shared job gets easier. When the speaker listens, the other person can contribute. | Sharing work makes it easier. The speaker lets someone else take part. | PASS | The answer explains both the proverb and its use in the poem. |
+| s01-A38I1 | Both words mean Mira can get through the doorway. An unlatched door can be pushed open even when it rests shut. | Both make entry possible. An unlatched door need not be standing open. | PASS | The common meaning fits the scene and preserves the difference between the two door positions. |
+| s01-A38I2 | An open door leaves a clear way through. A closed door is shut across the opening and cuts off the lamp light. | Open leaves a clear way through. Closed blocks the opening until the door moves. | PASS | The answer uses the front door in both positions. |
+| s01-A38I3 | “Light work” means work that takes less effort. “Lamp light” means brightness from the lamp. | Easy or requiring less effort in the poem. Illumination in the scene. | PASS | Each sense fits its own phrase and text. |
+| s01-A38J1 | My note sets Maren on the kitchen steps in “Radishes.” Mom says rent at the purple door would take most of her pay. Article 13(1) protects “freedom of movement and residence.” The explainer describes a move within one country. The family can move to Minnesota, but rent and the one-month term shape its choices. | Set the scene for a new listener. Distinguish the novel detail, the article’s protection and the explainer’s evidence. Use released sources. | FAIL | The stem at `items.csv:102` asks only how a right connects to the setting. A writer can do that accurately with the novel and article and miss the separately scored explainer evidence. |
+| s01-A38J2 | “However” introduces the rent limit, “Moreover” adds the one-month limit, and “residence” names where people live. | Use however for contrast, moreover for a related addition and a precise word that fits the source. | PASS | Both transitions and the topic word do those jobs in the locked note. |
+| s01-A38K1 | Teacher record. A2 compares Mira’s two remarks. B3 explains why the speaker makes room for the other voice. Independence depends on the conditions of the original work. | Use saved A through C responses from both genres. Record assistance separately. No new response. | PASS | The saved work gives an example from each genre. The teacher can record help separately. |
+| s01-A38K2 | Teacher record. E2 tests the proposed restriction against both paragraphs. G1 uses examples in the explainer to explain “essential.” Record reading assistance separately. | Use saved E through G responses for both paragraphs and for language choices. Record assistance separately. | PASS | E2 and G1 supply article and explainer evidence. The spectator item is unnecessary for this judgment. |
+| s01-A38K3 | Teacher record. The doorstep quotations, the speaker’s chair, Maren’s choices at the hall, and the receipt and Amos’s memory each support a literary interpretation. | Use saved A through D responses. Look for exact words or accurate details linked to an interpretation. No new response. | PASS | The cited details are already in the work for all four literary texts. |
+
+## Blocking faults
+
+1. **s01-A38B1 and s01-A38C1.** At `u01-7/cold-scene.md:22` and `texts/g5-u1-05.md:37`, the clause after “bridge” tells the student that Mira can accept help and still decide where to go. That clause supplies both the theme B1 asks the student to derive and the interpretation C1 asks the student to make. At both locations, replace only the final sentence with “The open door had become a bridge.” The preceding actions still show who carries the box and who chooses the shelf.
+2. **s01-A38F1.** At `u01-7/article-25-explainer.md:10` and `texts/g5-u1-03.md:72`, the student reads “A livelihood is a means of supporting life.” That is the complete answer to `items.csv:91`, even with the day 38 glossary covered. At `items.csv:91`, replace the stem with “What does ‘adequate’ tell you about the standard of living in Article 25(1)? Use one example from the paragraph.” Replace the keyed answer and matching sample with “Adequate means enough to meet a need. For example, people need enough food to stay healthy. Accept another example from paragraph 1 that explains ‘enough.’” An example of an incorrect answer for the revised item is “Adequate means having the most expensive food.”
+3. **s01-A38G2.** At `items.csv:94` (packet line 139), “watched” does the work of the root in the very sentence used to test the root. Replace the stem with “One spectator left a scarf in the top row after the game. What does the root ‘spect’ mean, and what does it tell you a spectator does?” The existing key fits this wording.
+4. **s01-A38G4.** At `items.csv:96` (packet line 154), the correct option closely repeats the sentence at `u01-7/article-25-explainer.md:10` and the answer the student has already given for F1. The glossary lookup itself is appropriate for this item. Give it work of its own. Replace the stem with “Look up ‘livelihood’ in the day 38 glossary. Copy the part of speech. Use the entry to explain how losing a livelihood could affect one need named in Article 25(1).” Replace the keyed answer and matching sample with “Noun. For example, losing the work that supports a family can make it harder to pay for housing. Accept another need from paragraph 1 linked to losing a way of supporting oneself.” Set `needs_text` to `yes` for the revised task.
+5. **s01-A38J1.** At `items.csv:102` (packet lines 202 and 204), the source locator names the three texts. The stem itself does not tell the writer to use evidence from the explainer, although the key requires it. A note could accurately connect the right to the monologue using only the novel and the article. Replace the stem with “Write a program note for someone who has not heard your monologue. Use your day 37 notes. Give a setting detail from the novel, name the right in the article, and use a detail from the explainer to show how that right connects to the setting. Name each source as you use it.”
+
+## Small faults
+
+- **s01-A38G3.** In `reveal.md:396`, the explanation for stressing “hood” describes a word-meaning error. The mistake is in reading the stress mark. Suggested wording is “The capital letters in LIVE-li-hood mark the first syllable as stressed.” The scoring answer is correct.
+
+## Adult text seen (no answer)
+
+- In `packet.md`, lines 1 and 3 identify the run and explain the blind procedure. The day, check and text identifiers in lines 9 to 235 are administrative labels. The source locators are on lines 13, 21, 29, 37, 45, 53, 61, 69, 77, 85, 93, 101, 109, 117, 125, 133, 140, 148, 156, 164, 172, 180, 188, 196, 204, 211, 219, 227, 235. Line 13 quotes the landmark “She returned to the front.” This locates the return already named in the stem. The requested action and request follow later in the passage. Lines 217, 219, 225, 227, 233 and 235 identify saved work for the three teacher records. Lines 237 to 333 list available pages and texts.
+- `u01-7/article-25-leaf.md:15` is the source credit. `texts/g5-u1-01.md`, lines 1507, 1509, 1533 and 1538, label the separate day 22 practice passage and its lines. `texts/g5-u1-05.md`, lines 17 and 19, give the day 38 label and the fiction notice. `texts/g5-u1-voice.md:19` gives the fiction notice.
+- `texts/g5-u1-glossary.md`, lines 46 and 52, label the day 9 and day 38 entries. `texts/g5-u1-03.md`, lines 25, 31, 39, 47, 54, 62, 64, 68 and 70, identify first-read days, a classroom display and reserved readings. Lines 37, 45 and 60 label practice situations. The explanations themselves are student reading.
+- `texts/g5-u1-04.md`, lines 23 to 32, 42, 48, 52 to 56, 66 and 70, identify the cast, setting, scene changes and visible or audible actions. The students read or hear Kira and Amos’s exchange.
+- `u01-7/program-components.md`, lines 8 to 23, shows a practice program-note fragment about “Kale” and credits the novel. It supplies no right or connection for the writer’s own note. `u01-7/source-tags.md`, view lines 1 to 23, and `u01-6/speech-plan.md`, view lines 1 to 19, contain blank planning fields and directions. Neither contains a student’s completed work.
+
+## Refused by keyread
+
+None.
+
+## Held back
+
+None. The revealed held-back list was empty.
+
+## Not checked
+
+The packet contained no individual student’s monologue, day 37 source notes or record of reading assistance. For J1 and J2 I chose “Radishes” and Article 13 and wrote one program note. The Article 13 explainer carries a day 9 label. I could not verify that a particular writer had retained it in their day 37 notes. For K1 through K3 I checked the saved responses from this run. Classroom independence and the amount of assistance a particular child received were unobserved. The review covers the 29 requested items.

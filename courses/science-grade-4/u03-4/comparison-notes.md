@@ -11,19 +11,17 @@ item_ids: s03-P53-compare
 
 Name: __________ Date: __________
 
-Complete evidence notes for both criteria and conditions, including one failure-linked possible change.
+Compare both codes in quiet and conversation. Use each run's correct count and time result. Say what remains unknown. For a failed run, suggest a change and explain how to test it. If all passed, name and justify a new condition to test. Label any missing result.
 
 Both systems:
 
 | Criterion | Quiet | Conversation |
 |---|---|---|
 | Accuracy | | |
-| Duration | | |
+| Time result | | |
 
-Failure: ____________________ Change: ____________________
+Limit of our tests: ____________________
 
-Why: ____________________
-
-Further test: ____________________
+Next test and why: ____________________
 
 Peer's question: ____________________ My response: ____________________

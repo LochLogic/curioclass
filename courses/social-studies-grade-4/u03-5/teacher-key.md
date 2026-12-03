@@ -30,11 +30,19 @@ Ancestral Pueblo homes and farming describe earlier Native life.
 
 ## s03-X55a
 
-The fire pit date about 14,200 years ago supports earlier activity or presence, not a complete route.
+The human-made fire pit shows that people used the place. Its reported age of about 14,200 years helps date that activity. Credit any accurate detail with a supported inference about human activity, including where it occurred. The card gives no complete route.
+
+Look for: Selects a detail from the fire pit record | Connects it to knowledge of past activity.
 
 ## s03-X55b
 
-Present artists demonstrating work record living cultural activity, not every earlier practice.
+The demonstrations show present cultural work. To test whether a practice existed earlier, look for related dated works or records, or ask living makers for a public account connecting the practice across time. Credit a justified limit identifying what would need to be checked.
+
+Look for: Uses an actual activity from the card to state present-day evidence | Identifies relevant evidence needed to test a past connection.
+
+Shape: Bound an inference about past practice from a held present-day source.
+
+Samples: Artists demonstrate their work today. I would compare it with a dated object or ask a maker what past work it draws on. | Every past practice stayed identical.
 
 ## s03-P56
 
@@ -86,91 +94,19 @@ Observation of a visible condition; no private belief is supplied.
 
 ## s03-X57a
 
-Presence on that coast by about 8,000 years ago; no exact route or first arrival.
+The carved comb and matching scraps record human activity on that coast by about 8,000 years ago. The date does not establish a route or the first arrival.
+
+Look for: Uses the dated human trace to distinguish presence by then from proof of a route.
 
 ## s03-X57b
 
-Living Pueblo descendants maintain ancestral-place connections.
+The park sought the Pueblo of Santa Clara's input on a plan for Mesa Verde. The Pueblo took part by sending comments. Credit either explaining the park's outreach from the letter or explaining the Pueblo's participation from the reply. The record gives neither the comments nor their effect on the plan.
 
-## s03-A1a
+Look for: Uses the letter to explain the park's outreach to the Pueblo or the reply to explain the Pueblo's participation.
 
-A spans 21 to 23 thousand years ago; B is at 12.6. A is earlier than the 15 marker and B.
+Shape: Explain a living community's part in plans for a place, using a held record.
 
-## s03-A1b
-
-The reported corridor bottleneck conditions are later than the footprints. This weakens that passage as their route then; it does not prove coastal travel. Later inland use remains possible.
-
-## s03-A1c
-
-No; the later pit disturbed layers and moved earlier material. Further dating evidence is needed.
-
-## s03-A2a
-
-Mesa Verde: Southwest. Cahokia: Eastern Woodlands. Broad approximate categories only.
-
-## s03-A2b
-
-Shaped points and flaked edges support stone toolmaking.
-
-## s03-A2c
-
-A curved rim and hollow clay vessel support pottery making.
-
-## s03-A2d
-
-Raised earth and a terraced form supports mound-building. Accept other accurate visible features.
-
-## s03-A2e
-
-Joined stone walls beneath a cliff overhang supports cliff dwellings. Accept other accurate visible features.
-
-## s03-A2f
-
-Coordinated skilled work; not every worker, occupation, ruler or belief.
-
-## s03-A2g
-
-No; approximate broad cultural groupings differ from political territory.
-
-## s03-A3a
-
-Positions, layers and associations connect finds with context so interpretations can be checked.
-
-## s03-A3b
-
-Made objects show skilled activity; organic traces such as seeds inform food/environment. Neither records every life.
-
-## s03-A3c
-
-Environmental evidence tests past conditions; different dating methods independently test an age. Collaboration can reveal errors or alternatives.
-
-## s03-A3d
-
-House floors with pottery and stored crops may suggest longer residence/food storage, not everyone's work.
-
-## s03-A3e
-
-Repeated building/sunrise alignment may suggest seasonal sky observation, not certain intention or sacred meaning.
-
-## s03-A4a
-
-Mesa Verde National Park preserves Ancestral Pueblo homes; Cahokia Mounds State Historic Site preserves constructed earthworks. Both contribute earlier Native history to American history. Accept farming if supported by retained knowledge; do not require it from the photograph.
-
-## s03-A4b
-
-Context supports accurate learning; living descendants retain relationships with ancestral places. Connections are not exclusive lists of builders.
-
-## s03-A5a
-
-Defensible explanation of how material/dated/community evidence builds knowledge, with relevant reasons and a justified limit.
-
-## s03-A5b
-
-In the same paragraph: two distinct relevant source-linked details with reasons, from different makers. Do not score the claim twice.
-
-## s03-A5c
-
-Names a descendant, teacher, writer or learner and an evidence-based need for accuracy.
+Samples: The park wrote to the Pueblo, and the Pueblo sent comments. It takes part in talks about plans there. | Only stones remain; the people vanished.
 
 ## s03-P59-C
 
@@ -182,7 +118,7 @@ Names a specific evidence, attribution, chronology or reasoning change, or a rem
 
 ## s03-P59-M
 
-Square and layer record context.
+Marks the recorded position beside a floor crack in square K.
 
 ## s03-P59-S
 
@@ -191,25 +127,3 @@ Loose handrail is the detail, not the notice title.
 ## s03-P59-T
 
 Toward the larger years-ago labels on the retained teaching line.
-
-## s03-R1
-
-No: 9,000 is later than usability by 12,000 years ago; it does not trace a route.
-
-## s03-R2
-
-Each sample's layer/depth, with disturbance where relevant.
-
-## s03-R3
-
-A Council negotiating with other governments is present self-government, evidence of a living Hopi nation.
-
-## s03-R4
-
-Replaced beams and later usable rooms together support continued use, not every occupant's experience.
-
-## s03-R4N
-
-The caretaker needs reliable repair information to decide whether a room can reopen safely; inaccurate information could mislead that decision.
-
-Inspect six retries during day 59 Reflection. Mark remaining papers after class; return all with a private written move in the first minute of day 60 Return and repair. R4N is an optional separate importance component within the same ten-minute Fresh attempt.

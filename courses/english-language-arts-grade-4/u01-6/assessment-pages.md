@@ -14,7 +14,7 @@ Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________
 
-Revise your essay with precise words and a poetry word, using day 26's written feedback.
+Revise your essay with precise words and a poetry word, using day 26's written feedback. Explain what a reader new to the sources needs to know about your examples.
 
 Response: ________________________________________
 

@@ -14,16 +14,6 @@ Work independently. Keep your versions and written feedback.
 
 Name: ____________________    Date: ____________________
 
-Revise how your presentation connects a source to your poem, using day 33's written feedback.
-
-Write your revision on lined folder pages. Keep both versions, written feedback and your visual.
-
-Explain how one change from your feedback makes your reading-to-poem connection clearer.
-
-Response: ________________________________________
-
-__________________________________________________
-
 Explain one explicit action in The Last Token, using the prose.
 
 Response: ________________________________________
@@ -36,17 +26,27 @@ Response: ________________________________________
 
 __________________________________________________
 
+Compare what these narrators reveal, using a detail from each prose version.
+
+Response: ________________________________________
+
+__________________________________________________
+
+Your teacher saves the three reading answers above before giving you the verse and scene.
+
 Explain how the prose, verse, and scene differ through their structural features.
 
 Response: ________________________________________
 
 __________________________________________________
 
-Compare what these narrators reveal, using a detail from each prose version.
+Explain how one feature you named helps tell the story.
 
 Response: ________________________________________
 
 __________________________________________________
+
+Wait for the oral reading and staging.
 
 Connect the oral reading to a description in the prose.
 
@@ -55,6 +55,16 @@ Response: ________________________________________
 __________________________________________________
 
 Explain how the staging relates to a printed direction.
+
+Response: ________________________________________
+
+__________________________________________________
+
+Revise how your presentation connects a source to your poem, using day 33's written feedback.
+
+Write your revision on lined folder pages. Keep both versions, written feedback and your visual.
+
+Explain how one change from your feedback makes your reading-to-poem connection clearer.
 
 Response: ________________________________________
 

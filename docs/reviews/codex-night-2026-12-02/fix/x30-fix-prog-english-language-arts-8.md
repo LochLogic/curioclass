@@ -1,0 +1,246 @@
+STATUS: DONE
+Counts: applied 62, skipped 0, ripple edits 10, ripple left 152.
+
+Applied:
+
+- t33, finding 1, data/plans/english-language-arts-grade-8/days.csv:155, Offer visiting-class and private audiences in the day 154 goal.
+- t33, finding 1, data/plans/english-language-arts-grade-8/days.csv:155, Record the private talk option, consent choice and observed evidence in the day 154 note.
+- t33, finding 1, data/plans/english-language-arts-grade-8/days.csv:150, Offer both audiences when students draft on day 149.
+- t33, finding 1, data/plans/english-language-arts-grade-8/days.csv:153, Allow private rehearsal and observation on day 152.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/s05.md:106, Update the day 154 assessment goal.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/s05.md:110, Include the private audience in the SL.8.4 performance.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/s05.md:383, Include the private route in day 152 rehearsal.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/s05.md:385, Offer the private route in day 154 directions.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/s05.md:405, Specify home and school audience choices, consent and delivery evidence.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/scope-and-sequence.md:105, State the public and private audience choices and consent terms.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/scope-and-sequence.md:105, Tie the chosen audience to the observed segment.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/scope-and-sequence.md:130, Offer the private day 154 talk in the audience plan.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/frame.md:17, Include the private speaking option in the unit 5 frame.
+- t33, finding 1, docs/courses/english-language-arts-grade-8/frame.md:150, Update the audience description for the formal argument talk.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:322, Use the reserved novella opening for E1.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s04.md:254, Use a reserved modern Persephone passage for E93.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:322, Use the reserved federal height passage for E129.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:288, Use a reserved unit passage and reference for E66.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:318, Identify the unit 1 ticket sources and pending keys.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:311, Update the credit for unit 1 miniatures and ticket sources.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:253, Specify how to reserve and key unit 2 passage questions.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:277, Identify the unit 3 planning cards and passage requirements.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s04.md:250, Identify the unit 4 planning cards and production evidence.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:318, Identify unit 5 planning cards and the required source evidence.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:277, Limit the unit 5 practice-text credit to the named materials.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:328, Pair the reserved Kells paragraph with a novella clue for E7.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:347, Use a reserved unit reading for the E30 repair.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:233, Name both sources in the day 7 task.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:355, Relabel the trolley keys as practice.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:276, Use the reserved Jones and Allen warning for E51.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:279, Connect the draft clause to the reserved warning for E54.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:280, Use Clarkson's letter for E55 feedback.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:281, Use the reserved warning to compare draft organization for E56.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:282, Ground the E57 conclusion in the unpaid-burials passage.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:283, Use the reserved page 7 quotation for E58 editing.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:293, Keep the E71 history contrast and require a verified prefix example.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:303, Compare the Act clause with its use in a draft for E82.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:306, Use reserved unit evidence for the E88 repair.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:309, Relabel the exhibition cases as practice.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:331, Use the wheat report and method passage for E138.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:338, Use federal food-label evidence for E148.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:188, Update the day 148 argument-planning description.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s01.md:455, Record 79 planned prompts and require a fresh text-dependent count.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s02.md:360, Record 90 planned prompts and require a fresh text-dependent count.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s03.md:426, Record 74 planned prompts and require a fresh text-dependent count.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s04.md:376, Record 86 planned prompts and require a fresh text-dependent count.
+- t33, finding 2, docs/courses/english-language-arts-grade-8/s05.md:393, Record 87 planned prompts and require a fresh text-dependent count.
+- t33, finding 3, data/progressions/ela.csv:263, Clarify verbal functions and inappropriate shifts in the skill notes.
+- t33, finding 4, data/progressions/ela.csv:254, Count three main arguments and distinguish the additional day 126 check.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/scope-and-sequence.md:218, Add the four weekly returns to the calendar.
+- t33, finding 5, data/plans/english-language-arts-grade-8/days.csv:87, Use three day 86 status minutes for serv retrieval.
+- t33, finding 5, data/plans/english-language-arts-grade-8/days.csv:124, Use three day 123 review minutes for the unscored return.
+- t33, finding 5, data/plans/english-language-arts-grade-8/days.csv:134, Use three minutes of the day 133 opener for serv.
+- t33, finding 5, data/plans/english-language-arts-grade-8/days.csv:154, Use three day 153 collection minutes for serv after the scored responses are collected.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s03.md:94, Specify the day 86 retrieval and two remaining status minutes.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s04.md:101, Place the day 123 retrieval after A123.2 collection.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s05.md:364, Add the day 101 preserve sentence to the day 133 opener.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s05.md:88, Allocate three day 153 minutes to retrieval after collection.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s05.md:104, Replace the V1 retained card with the packet P preserved item.
+- t33, finding 5, docs/courses/english-language-arts-grade-8/s05.md:156, Update the V1 key for preserved.
+- t33, finding 6, data/plans/english-language-arts-grade-8/days.csv:124, Credit e8-word-strategies in the day 123 skills cell.
+- t33, finding 7, docs/courses/english-language-arts-grade-8/frame.md:171, Align the editorial bridge with ELA days 38 to 41 and civics unit 9.
+
+Skipped:
+None.
+
+Ripple edits:
+
+- docs/courses/english-language-arts-grade-8/s05.md:307, t33 finding 1, day 149 note.
+- docs/courses/english-language-arts-grade-8/s05.md:310, t33 finding 1, day 152 note.
+- docs/courses/english-language-arts-grade-8/s05.md:312, t33 finding 1, day 154 goal.
+- docs/courses/english-language-arts-grade-8/s05.md:312, t33 finding 1, day 154 note.
+- data/progressions/parts/ela-68.csv:85, t33 finding 3, e8-verbals-voice-mood notes.
+- data/progressions/parts/ela-68.csv:76, t33 finding 4, e8-argument-writing notes.
+- docs/courses/english-language-arts-grade-8/s03.md:271, t33 finding 5, day 86 note.
+- docs/courses/english-language-arts-grade-8/s04.md:245, t33 finding 5, day 123 note.
+- docs/courses/english-language-arts-grade-8/s05.md:291, t33 finding 5, day 133 note.
+- docs/courses/english-language-arts-grade-8/s05.md:311, t33 finding 5, day 153 note.
+
+Ripple left:
+
+- docs/reviews/sequence-lead-calls-2026-11-15.md:69, t33 finding 1. Forbidden path under docs/reviews/.
+- docs/reviews/sequence-english-language-arts-grade-8-fixes-2026-11-15.md:38, t33 finding 1. Forbidden path under docs/reviews/.
+- docs/reviews/sequence-english-language-arts-grade-8-fixes-2026-11-15.md:76, t33 finding 1. Forbidden path under docs/reviews/.
+- docs/courses/english-language-arts-grade-8/s01.md:227, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:323, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:324, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:325, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:326, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:327, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:329, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:330, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:331, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:332, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:333, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:334, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:335, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:336, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:337, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:338, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:339, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:340, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:341, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:342, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:343, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:344, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:345, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:346, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:353, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:354, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:356, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:357, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:358, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:359, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:360, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:361, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:362, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:363, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:364, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s01.md:365, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:157, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:289, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:294, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:295, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:298, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:299, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:300, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:301, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:302, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:304, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:305, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:310, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:311, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:312, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:313, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:314, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:315, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:316, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:317, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:318, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:319, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:320, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:321, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:322, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:323, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:324, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:325, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:326, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:327, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:328, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:329, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:330, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:331, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:332, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:333, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:334, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:335, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:336, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:337, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:338, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:339, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:340, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:341, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:342, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:343, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:344, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:345, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:346, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:347, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:348, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:349, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:350, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:351, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:352, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:131, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:256, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:257, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:258, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:259, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:260, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:261, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:262, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:263, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:264, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:265, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:266, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:267, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:268, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:269, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:270, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:271, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:272, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:273, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:274, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:275, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:276, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:277, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:278, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:279, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:280, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:281, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:309, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:354, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:172, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:323, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:324, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:325, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:326, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:327, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:328, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:329, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:330, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:332, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:333, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:334, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:335, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:336, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:337, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:339, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:340, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:341, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:342, t33 finding 2. No exact or line-wrapped repeat of the finding's current text.
+- docs/reviews/codex-write-english-language-arts-grade-8-s01-2026-11-16.md:5, t33 finding 2. Forbidden path under docs/reviews/.
+- docs/reviews/codex-write-english-language-arts-grade-8-s02-2026-11-16.md:5, t33 finding 2. Forbidden path under docs/reviews/.
+- docs/reviews/codex-write-fix-english-language-arts-grade-8-s01-2026-11-16.md:3, t33 finding 2. Forbidden path under docs/reviews/.
+- docs/reviews/codex-write-fix-english-language-arts-grade-8-s04-2026-11-16.md:7, t33 finding 2. Forbidden path under docs/reviews/.
+- docs/reviews/codex-write-fix-english-language-arts-grade-8-s05-2026-11-16.md:5, t33 finding 2. Forbidden path under docs/reviews/.
+- docs/courses/english-language-arts-grade-8/frame.md:146, t33 finding 3. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/scope-and-sequence.md:67, t33 finding 3. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/scope-and-sequence.md:230, t33 finding 4. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s03.md:91, t33 finding 5. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s04.md:59, t33 finding 5. No exact or line-wrapped repeat of the finding's current text.
+- docs/courses/english-language-arts-grade-8/s05.md:384, t33 finding 5. No exact or line-wrapped repeat of the finding's current text.
+
+
+## Runner
+- Branch: lead/fix-prog-english-language-arts-8
+- Changed files kept: 9
+- Reverted (outside the allowed files or forbidden): data/progressions/parts/ela-68.csv
+- Pull request: https://github.com/LochLogic/curioclass/pull/320
+- Auto-merge: on

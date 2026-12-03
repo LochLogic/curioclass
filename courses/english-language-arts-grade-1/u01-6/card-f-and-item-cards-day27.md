@@ -23,5 +23,5 @@ Print each on its own card, large, black on white.
 |---|---|
 | s01-A21 | th, ch, sh (three cards, shown one at a time) |
 | s01-A22 | chip, shut |
-| s01-A23 | the, is |
+| s01-A23 | look, like |
 | s01-A24 | cap, caps |

@@ -55,9 +55,9 @@ The pattern order below is explicit instruction, followed by reading and spellin
 | Weeks | Reading and spelling focus |
 |---|---|
 | 1 to 2 | Screen and retrieve the six syllable types, vowel teams and two-syllable division; map current irregular words |
-| 3 to 4 | un-, re-, dis- and their meanings; read a base before adding a prefix |
-| 5 to 6 | pre-, mis-, -ful and -less; compare meaning before and after the affix |
-| 7 to 8 | -ness, -ly and -able; retrieve suffix spelling rules, possessives and dictionary checks |
+| 3 to 4 | Briefly retrieve un-, re- and dis- and their meanings on known bases, then read them on longer bases |
+| 5 to 6 | Teach pre- and mis-. Recall the oral meanings of -ful and -less and teach reading and spelling their longer derivatives |
+| 7 to 8 | Introduce -ness and -ly. Retrieve -able before applying it to a longer base. Retrieve suffix spelling rules, possessives and dictionary checks |
 | 9 to 10 | Retrieve -tion and -sion, then teach them on new longer bases with their meanings |
 | 11 to 12 | -ment and -ous with meanings; contrast suffixes on related bases |
 | 13 to 14 | Read and spell mixed Latin suffixes in sentences; double, drop silent e or change y where appropriate |
@@ -179,7 +179,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 
 | Sampled code | Assessment day(s) | Evidence that demonstrates all demands |
 |---|---|---|
-| L.3.1a | 113, 115, 131, 157 | Explain noun, pronoun, verb, adjective AND adverb functions in specific sentences. |
+| L.3.1a | 113, 115, 131, 157 | Explain the general function of nouns, pronouns, verbs, adjectives and adverbs, then explain the job of an example of each in a particular sentence. |
 | L.3.1b | 75, 145, 152, 157 | Form AND use regular AND irregular plurals in sentences. |
 | L.3.1c | 75, 145, 152, 157 | Use an abstract noun in a sentence. |
 | L.3.1d | 51, 75, 157 | Form AND use regular AND irregular verbs. |
@@ -240,7 +240,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 | SL.3.4 | 119, 153, 156 | Give appropriate facts AND descriptive details, speaking clearly at an understandable pace. |
 | SL.3.5 | 35, 51, 76 | Use the child's fluent story/poem recording with a display where it clarifies details. An informational announcement cannot stand for this code. |
 | SL.3.6 | 119, 153, 156 | Use complete spoken sentences to supply requested detail/clarification. |
-| W.3.10 | 24, 37, 52, 152 | Use this short product with extended-writing records; do not demand another extended performance. |
+| W.3.10 | 24, 37, 52, 152 | Use the short product and existing extended-writing records to show routine writing for different subject tasks, purposes and audiences. |
 | W.3.1a | 106, 115, 144, 145, 158 | Introduce topic/text, state opinion AND organize the reasons. |
 | W.3.1b | 106, 115, 144, 145, 158 | Give reasons supporting that opinion. |
 | W.3.1c | 106, 115, 144, 145, 158 | Link opinion and reasons with connecting words/phrases. |
@@ -253,7 +253,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 | W.3.3b | 52, 76, 113 | Use dialogue AND descriptions of actions, thoughts and feelings. |
 | W.3.3c | 52, 76, 113 | Signal event order with temporal words/phrases. |
 | W.3.3d | 52, 76, 113 | Give a sense of closure. |
-| W.3.4 | 24, 37, 52, 152 | Use the named individual product to judge development/organization for task AND purpose. |
+| W.3.4 | 24, 37, 52, 152 | Use the named individual product to judge how development and organization fit task and purpose with adult guidance and support. |
 | W.3.5 | 37, 74, 106, 113, 145, 152 | Use the product's plan, peer/adult feedback, revision AND editing trail; no replacement full draft. |
 | W.3.6 | 75, 153 | Use the individual typed contribution AND digital interaction/collaboration log from classroom rotations. |
 | W.3.7 | 60, 74, 144 | Use the completed short research project to show topic knowledge gained. |
@@ -297,7 +297,7 @@ No actual quantitative measures or final qualitative text judgments exist for th
 
 ## Grade 3 word-part inventory
 
-Meaning/application instruction is spread across common affixes: retrieve the grade 2 reading/meaning of un-, re- and dis-, then extend them to longer bases; teach pre-, mis-, -ful, -less, -ness and -ly, plus -ment and the meanings/longer-base applications of the Latin suffixes. Retrieve grade 2 -able, -tion, -sion and -ous before new-base application; do not allocate a reteach week to a secure pattern. Weeks 3 and 4 retrieve un-/re-/dis- briefly before longer-base and meaning applications; week 5 and 6 teach pre-/mis-/-ful/-less; week 7 and 8 retrieve -able while adding -ness/-ly; week 9 and 10 apply retrieved -tion/-sion to longer bases; week 11 and 12 add -ment and extend -ous. Familiar English root-word families care/careful/careless and help/helpful/helpless recur on days 7 and 11 for L.3.4c. No new Greek or Latin root list is introduced before grade 4. Hand on exact patterns taught, secure versus supported reading, and remaining gaps on day 160.
+Meaning/application instruction is spread across common affixes: retrieve the grade 2 reading/meaning of un-, re- and dis-, then extend them to longer bases; teach pre-, mis-, -ness, -ly and -ment. Retrieve the familiar oral meanings of -ful and -less and teach reading and spelling their longer derivatives. Teach the meanings and longer-base applications of the Latin suffixes. Retrieve grade 2 -able, -tion, -sion and -ous before new-base application; do not allocate a reteach week to a secure pattern. Weeks 3 and 4 retrieve un-/re-/dis- briefly before longer-base and meaning applications; weeks 5 and 6 teach pre- and mis- and extend -ful and -less to reading and spelling longer derivatives; weeks 7 and 8 introduce -ness and -ly and retrieve -able before applying it to a longer base; week 9 and 10 apply retrieved -tion/-sion to longer bases; week 11 and 12 add -ment and extend -ous. Familiar English root-word families care/careful/careless and help/helpful/helpless recur on days 7 and 11 for L.3.4c. No new Greek or Latin root list is introduced before grade 4. Hand on exact patterns taught, secure versus supported reading, and remaining gaps on day 160.
 
 ## Weekly vocabulary reservations
 

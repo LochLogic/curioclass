@@ -17,7 +17,7 @@ Invented for practice. These are supplied summaries, not tests your team perform
 | Conversation | Card | 5 | 25 |
 | Conversation | Tap | 3 | 28 |
 
-Use these only after one failed timing retry. Keep the failed actual reading separately.
+Use these when a timing retry still leaves no clear reading, or equipment is unavailable. Keep any actual attempts separately. Keep a measured timeout on your own test log.
 
 Actual reading that failed: ________________________
 

@@ -72,7 +72,7 @@ Samples: Books on a shelf. | The log has a title.
 
 What dated objects were found inside the building? Accept another focused, answerable question about evidence of occupants' lives.
 
-Look for: A focused evidence-seeking question, not a guessed life story.
+Practice feedback: note whether the question seeks evidence. Do not score it.
 
 Samples: What dated objects were found inside the building? | Old buildings are fun.
 
@@ -176,13 +176,13 @@ Samples: The writer needs evidence to avoid inventing earlier lives. | Old build
 
 ## s03-X43a
 
-U: undisturbed layers. V contains material moved by a later pit.
+The charcoal layer came first. It sits below the floor in continuous layers, with no later cut reaching the two marks.
 
-Look for: U's undisturbed layers permit relative ordering; V's later pit moves material. Naming U alone is insufficient.
+Look for: Correct order supported by the drawn position of the charcoal layer below the floor.
 
-Samples: U; the layers were not mixed. | V; deepest always means oldest.
+Shape: Read relative order from the held drawing.
 
-Shape: Explain a depth-ordering judgment using the held undisturbed-layer detail.
+Samples: The charcoal layer came first. It is below the floor in U. | The floor came first because it sits higher.
 
 ## s03-X43b
 
