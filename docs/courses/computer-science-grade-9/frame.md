@@ -185,7 +185,7 @@ readiness check on the course day named, with the worked examples of Course orde
 | Grade 8 row (grade 8 unit) | What it hands on | Grade 9 row | Unit here | Retrieval for a student who took grade 8 | Readiness check for a student who did not: course day |
 |---|---|---|---|---|---|
 | g8-text-project (2) | a multi-week text project: flowchart and pseudocode, variables, a list and a procedure | g9-structures-program; g9-design-with-structures; g9-optimize-procedures; g9-modular | 1, 2 | Retrieval trace of a grade 8 style program (a list and a procedure) on day 1 and day 15 | Day 1 (unit 1); day 13 (unit 2) |
-| g8-ml-evaluate (4) | a trained classifier's test results, where it fails | g9-det-vs-prob; g9-ai-tour | 3 | Days 26 and 29: an output that differs and errs | Day 25 |
+| g8-ml-evaluate (4) | a trained classifier's test results, where it fails | g9-det-vs-prob; g9-ai-tour | 3 | Days 26 and 29: a fixed classifier can repeat the same wrong prediction | Day 25 |
 | g8-modify-for-bias (4) | a rule traced on cases, a harm named, the rule changed | g9-algorithm-impacts | 3 | Day 31 | Day 25 |
 | g8-relationships (3) | a relationship among variables found with a tool | g9-simulate-data | 4 | Day 38: a table's variables and their ranges | Day 35 |
 | g8-investigation-summary (3) | a written summary of an investigation with its limits | g9-data-dictionary | 4 | Day 36: what a field in a summary's table means | Day 35 |
