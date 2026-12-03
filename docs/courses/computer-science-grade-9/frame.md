@@ -192,7 +192,7 @@ readiness check on the course day named, with the worked examples of Course orde
 | g8-biased-decisions (3) | the stages of a dataset and where bias enters | g9-data-and-people | 4 | Day 41 | Day 35 |
 | g8-choose-a-system (1) | choosing a system from requirements, with an energy and ethics note | g9-operating-systems; g9-device-limits | 5 | Days 44 and 47 | Day 43 |
 | g8-network-failure (1) | a packet's path traced through a map with a failure | g9-network-sketch | 5 | Day 49 | Day 43 |
-| g8-cyber-attacks (1) | attacks matched to the cia-triangle side they harm | g9-security-measures | 5 | Day 50 | Day 43 |
+| g8-cyber-attacks (1) | security goals harmed by an incident and a safeguard justified from its outcome | g9-security-measures | 5 | Day 50 | Day 43 |
 | g8-history-case (5) | a history case reread for what a rule could have done | g9-computing-history | 6 | Day 55 | Day 54 |
 | g8-emerging-design; g8-emerging-debate (5) | how a design choice in an emerging technology changes users' experience; a backed debate | g9-emerging-differences | 6 | Day 59 | Day 54 |
 | g8-career-sketch (5) | one career path sketched, kept at the level of ideas | g9-career-interests | 6 | Day 61 | Day 54 |
