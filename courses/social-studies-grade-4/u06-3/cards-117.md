@@ -22,7 +22,7 @@ The Navajo Nation has a living government today.
 ## Separate map layers
 
 New Mexico includes dry plateau country, mountains and the Rio Grande.
-Coronado's expedition entered this region in 1540. Albuquerque became a Spanish settlement in 1706.
+Anza left Tubac in 1774 and traveled west toward California. Trace his exploration route on its own sketch. Albuquerque became a Spanish settlement in 1706.
 Native peoples and governments were already there.
 
 Use the separate practice layers. No marching role play, sacred designs or imagined removal.

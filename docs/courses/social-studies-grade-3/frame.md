@@ -96,9 +96,9 @@ Handed on to Grade 4: North America, Its Land and Peoples
 | ss3-levels-of-government, ss3-taking-part: the three levels; how people take part | 2 | ss4-national-capital (the buildings of the three branches); ss4-disasters-response (government and citizen responses) |
 | ss3-state-constitution: every state has a constitution; the national plan's three parts named (branches-of-government) | 2 | ss4-states-and-statehood: why statehood beat being a colony; ss4-national-capital: the buildings of the three branches |
 | ss3-founding-ideas: unfair treatment, representation, consent of the governed | 6 | ss4-states-and-statehood: why statehood beat being a British colony, opening with a short retrieval task |
-| ss3-goods-services, ss3-scarcity-choice, ss3-world-trade | 3 | ss4-regions-resources (specialization); ss4-trade-north-america (why nations trade, who gains) |
+| ss3-goods-services, ss3-scarcity-choice, ss3-world-trade | 3 | ss4-regions-resources (specialization); ss4-trade-north-america (growing reliance in a supply chain, the effect of a delayed delivery, and who gains) |
 | ss3-first-nations-region: the nations of the student's region, past and present | 4 | ss4-first-peoples-evidence and ss4-native-nations-sites across the continent |
-| ss3-primary-secondary: primary and secondary by relation to the question | 4 | ss4-primary-source adds for whom and why |
+| ss3-primary-secondary: primary and secondary by relation to the question | 4 | Unit 2 retrieves all four label fields. In unit 4, ss4-primary-source infers audience and purpose from internal clues with prompts |
 | ss3-timeline: years, decades, centuries on one line | 5 | ss4-exploration draws to scale and compares events at the same time; ss4-first-peoples-evidence, ss4-westward-growth, ss4-states-and-statehood use it |
 | ss3-first-meetings, ss3-early-colonies | 5 | ss4-exploration (earlier voyages and conquest); ss4-choice-and-force |
 | ss3-slavery-colonies | 5 | ss4-choice-and-force: brought by force, and the division that led to war |
