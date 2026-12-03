@@ -6,7 +6,7 @@ r"""Read stamps: a passed read is tied to the exact text of the files it read, t
     python -X utf8 scripts/stamp.py would-flip              the done cells whose stamp does not hold (not green under STRICT)
     python -X utf8 scripts/stamp.py queue                   those cells as read-queue lines, go-live order (see queue())
     python -X utf8 scripts/stamp.py line "<queue line>"     JSON: the nodes a line stamps and the hash of each file now
-    python -X utf8 scripts/stamp.py accept <report> --reader "who"   file a runner report that passed and stamp it
+    python -X utf8 scripts/stamp.py accept <report> --reader "who" [--final]   file a runner report and stamp it
     python -X utf8 scripts/stamp.py --self-test
 
 Owner, 2026-12-01: only sections were green on a check tied to the text; days, unit plans, frames, scopes and
@@ -44,7 +44,8 @@ ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
 COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result',   # result: pass, or fail (since 2026-12-01)
         'kind', 'anchor', 'parents',   # course chain (scripts/chain.py, 2026-12-02): read kind, anchor, parent anchors
-        'keys']                        # day files: their hashes with the day number left out (moved, not changed)
+        'keys',                        # day files: their hashes with the day number left out (moved, not changed)
+        'trust']                       # chain nodes: 'final' for a trusted final read (chain.py, 2026-12-03), else ''
 STRICT = True
 LAYERS = ('unit', 'frame', 'ss', 'prog', 'day')
 
@@ -170,6 +171,23 @@ def state(node):
     return s_
 
 
+def held_row(node):
+    """The stamp row that makes a node held (its latest row, or for a moved day the read its text had), or None."""
+    r = latest().get(node)
+    if r and _own_state(r) == 'held':
+        return r
+    if node.startswith('day:') and (not r or _own_state(r) != 'failed'):
+        m = moved(node)
+        if m and (m.get('result') or 'pass') == 'pass':
+            return m
+    return None
+
+
+def is_final(r):
+    """A row recorded by a trusted final read (chain.py, "Trusted final reads")."""
+    return bool(r) and (r.get('trust') or '') == 'final'
+
+
 # ---- moved, not changed (2026-12-03, Lemay) ----------------------------------------------------------------------------
 # A unit fix that inserts or cuts a day renumbers every later day: the file moves to a new name and its `day:` line
 # changes, nothing else. A day whose text, the day number left out, matches the text a read saw (on any day of the same
@@ -253,6 +271,7 @@ SHOW = {'held': 'd', 'changed': 'c', 'failed': 'f', 'bare': 'w'}
 #   f  read failed, not triaged yet          t  read failed and triaged (findings sorted, fix to come)
 #   p  a fix PR for it is open               r  a fix changed its text since the failed read: waiting for a re-read
 # t, p and r refine f and the old "changed since a failed read" w; they are never a pass and never move the chain lock.
+#   q  (a chain node, 2026-12-03) a contributor's own read passed: ready for the trusted final read, not green yet
 
 _reports = _triage = _prs = None
 
@@ -337,7 +356,7 @@ def sweep(write=False):
             new.append(dict(node=n, files='; '.join(fs), hashes='; '.join(hs), date=day, report=rel,
                             reader='Codex night read' if '/codex-night-' in rel else 'runner read', result='fail',
                             kind='', anchor='', parents='',
-                            keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else ''))
+                            keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else '', trust=''))
             last[n] = day
     if write and new:
         _migrate()
@@ -432,7 +451,14 @@ def _letter(node):
     s = state(node)
     if s in ('failed', 'bare'):
         return work(node) or SHOW[s]
+    if s == 'held' and _chain_node(node) and not is_final(held_row(node)):
+        return 'q'                            # a contributor's read passed: ready for the trusted final read
     return SHOW[s]
+
+
+def _chain_node(node):
+    import chain
+    return chain.in_chain(node)
 
 
 def shown(node, s_):
@@ -480,7 +506,7 @@ def _migrate():
             w.writerow({k: r.get(k) or '' for k in COLS})
 
 
-def add(node, report, reader, files=None, date=None, hashes=None, result='pass', kind='full', ripple=True):
+def add(node, report, reader, files=None, date=None, hashes=None, result='pass', kind='full', ripple=True, trust=''):
     if not report.startswith('docs/reviews/') or not (ROOT / report).exists():
         sys.exit('stamp: the report must be a file under docs/reviews/: %s' % report)
     if not reader.strip():
@@ -505,7 +531,7 @@ def add(node, report, reader, files=None, date=None, hashes=None, result='pass',
         w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hs),
                         date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result,
                         kind=kind if kind != 'full' else '', anchor=anchor, parents=parents,
-                        keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else ''))
+                        keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else '', trust=trust))
     global _latest
     _latest = None
     return state(node)
@@ -664,7 +690,7 @@ def line_info(line):
     return {'nodes': out, 'what': what}
 
 
-def accept(report, reader, date=None):
+def accept(report, reader, date=None, final=False):
     """File a runner report (with its read-hashes footer) under docs/reviews/<course>/ and record every node it covers
     against the hashes the read saw. STATUS: PASS stamps them green, and only if every file still has that hash;
     STATUS: FAIL records the failure, so the node shows red until its text changes (then it waits for a re-read).
@@ -691,6 +717,9 @@ def accept(report, reader, date=None):
     first = next(iter(nodes))
     course = first.split(':')[1]
     sub = course if first.split(':')[0] != 'prog' else 'progressions'
+    if final:
+        import chain
+        chain.final_ready(nodes)              # a final read follows a contributor's own passing read of the same text
     if kind == 'delta':
         import chain
         chain.delta_ready(first)              # refuses a read whose node has since drifted past the cap
@@ -700,7 +729,7 @@ def accept(report, reader, date=None):
     rel = dest.relative_to(ROOT).as_posix()
     for n, fh in nodes.items():
         add(n, rel, reader, files=list(fh), date=date, hashes=list(fh.values()), result=result, kind=kind,
-            ripple=ripple)
+            ripple=ripple, trust='final' if final else '')
     return rel
 
 
@@ -837,6 +866,8 @@ def main(a):
     p = sub.add_parser('accept')
     p.add_argument('report')
     p.add_argument('--reader', required=True)
+    p.add_argument('--final', action='store_true',
+                   help='a trusted final read of chain nodes (only a trusted commit may add it: chain.py trust)')
     p = sub.add_parser('sweep', help='record failed runner reports not in stamps.csv yet (dry run without --write)')
     p.add_argument('--write', action='store_true')
     p = sub.add_parser('keys', help='fill the moved-not-changed keys on day rows that still hold (dry run without --write)')
@@ -857,7 +888,7 @@ def main(a):
         import json
         print(json.dumps(line_info(o.text), sort_keys=True))
     elif o.cmd == 'accept':
-        print('filed and recorded: %s' % accept(o.report, o.reader))
+        print('filed and recorded: %s' % accept(o.report, o.reader, final=o.final))
     elif o.cmd == 'sweep':
         new = sweep(o.write)
         for r in new:

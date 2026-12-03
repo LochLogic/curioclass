@@ -25,7 +25,9 @@ The older dated entries are in [reviews/handoff-history-2026-12-01.md](reviews/h
 - **Course chain test: Arts and Music** (2026-12-02, AGENTS.md "Course chain", scripts/chain.py). Its 20 courses
   run top down from their progression slices; the gate locks layers below one that is not green, and the chain
   workflow keeps one issue per course with a sub-issue per layer. Lemay works it with Gemini as the writer, one pull
-  request at a time, starting at the progressions; reads come from Codex or Claude. Arts and Music lines come from
+  request at a time, starting at the progressions. Gemini and Codex reads are contributor reads (a passing one makes
+  a node ready); Claude does every final read, the only kind that turns a chain node green (AGENTS.md, "Trusted
+  final reads"). Arts and Music lines come from
   `chain.py queue`, not `stamp.py queue`.
 - **Codex, 2026-12-02 burn (stopped).** The token pool was spent on purpose before the reset. Every PC task
   (CurioReads-prog, -other, -extra, CurioFix, CurioLane-math, -ela, CurioSupervisor) is disabled, not deleted.
