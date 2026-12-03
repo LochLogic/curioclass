@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Read before class. Keep directions separate from student readings.
 
-Day 34: print only the Text portion of g4-u1-lt, in four separate leaves. Give only the two prose leaves first. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions.
+Day 34: print the Text portion of g4-u1-lt in four leaves. Print the familiar eight lines of The Tray (N9, g4-u1-01) on the back of the third-person leaf for the narration comparison. Give only the two prose leaves first. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions.
 Read first-person prose exactly, stressing last token and pausing before stepped out.
 Stage with willing readers or teacher-operated paper figures.
 Follow direction 1. Slide the token before the question ends, contrary to direction 2.
