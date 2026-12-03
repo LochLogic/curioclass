@@ -74,6 +74,10 @@ class. Plans put the doing with people and the tool in a supporting role.
 
 ### Across the arts
 
+- A frame, unit or day whose task ties art to the student's own life (any Cn10 id) with no invented or public option
+  beside it, marked the same (APPROACH.md, "Ties to the student's own life"). The rule covers every Cn10 row of
+  data/progressions/arts.csv whether or not the row's notes repeat it, so a progression read never fails a row for
+  leaving it out; the layers that teach the row must show the option.
 - The five disciplines planned as one: each has its own techniques, words and works.
 - A dance unit that double-teaches what PE teaches in its dance units, or a music unit that teaches fractions
   instead of leaning on math (STANDARD.md 6).
