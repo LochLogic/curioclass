@@ -44,7 +44,7 @@ owned rows and day counts are unchanged.
 - **Sources.** No base text, so no source map. Every data sheet, job card, field task sheet, case and invented data set
   is Curio Class's to write; none is written yet, so every explore and field task day leans on a sheet not yet made
   (built with the unit plans). Public sources the days name: the federal outlook handbook and wage tables, the federal
-  occupational database (credit line only), the federal employment-by-demographic table (day 75), a state extension
+  occupational database (credit line only), the federal employment-by-demographic table for representation and a separate dated earnings table with comparable group pay measures (day 75), a state extension
   service's planting calendar (day 50), a town's adopted budget (day 81), the young worker safety curriculum (day 33)
   and, for day 90, the federal young workers page (a safe workplace and who to ask, https://www.osha.gov/young-workers)
 with the federal Wage and Hour Division's Fact Sheet #43 (the hours and task limits under 16 and under 18,
@@ -169,7 +169,7 @@ data items. Respond: day 68.
 ## Unit 6. Serving people, the pay-gap unit (days 69 to 84, weeks 23 to 28)
 
 **Arc.** Education (explore 69 and 70, the five-minute lesson 71), Healthcare and Human Services (explore 72 and 73,
-patient routing 74), the who-holds-which-jobs day (75), Hospitality, Events and Tourism (explore 76 and 77, the menu
+administrative clinic-task matching with the three day 72 role cards on day 74), the who-holds-which-jobs day (75), Hospitality, Events and Tourism (explore 76 and 77, the menu
 78), Public Service and Safety (explore 79 and 80, the budget line 81), then closing 82 to 84.
 **Why this order.** The frame's. The open-jobs work (73) comes before the who-holds day (75), so the student has
 studied one uncommon job through a real account before reading the gap figures; Public Service comes last so its
@@ -271,7 +271,7 @@ CD4.K5, 61 ALL1.K6, 77 CD2.K8, 80 CD1.K4), that row moves with it into the neigh
 sessions, 450 minutes, so 86 days against the frame's 96. No fold-in is a field task, plan, assessment or respond
 day.
 
-**Leave-out.** No unit is a sensitive sub-cluster unit, so no unit is left out; a school may swap any section on
+**Leave-out.** No unit is a sensitive sub-cluster unit, so no unit is left out; under school rules, a school, family or student aged 18 or over may swap any section on
 Military and National Security, Behavioral and Mental Health, Emergency Response, Judicial Systems, Public Safety or
 Resource Extraction for another job card of the same cluster (days 51, 72, 79 and any unit 7 packet), every owned id
 still claimed. No later unit uses a card such a swap removes, so no leave-out bridge is needed.
