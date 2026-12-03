@@ -13,8 +13,8 @@ text no longer matches) and their exact-text ripples, never runs git. The python
 allowed files, commits, merges origin/main, pushes, opens the PR with auto-merge and writes reports\x<n>-fix-<source>.md.
 Owner, stale and disagree findings are never applied. Never: Arts and Music files, docs/reviews/ (records),
 data/plans/stamps.csv, data/plans/*/day-marks.csv.
-Merged PRs are listed in rereads-pending.txt (the re-read line for that source); they are NOT queued yet, because the
-readers read S:\CurioClass, which runs --no-sync and still holds the old text. Queue them after main is synced.
+Merged PRs are listed in rereads-pending.txt (the re-read line for that source). The progression pool queues each one
+itself (rereads.py) once its sync brings the merge into S:\CurioClass, unless that line already passed on that text.
 Create _scratch\codex-night\STOP-FIX to end every fix worker after its current line.
 """
 import argparse
