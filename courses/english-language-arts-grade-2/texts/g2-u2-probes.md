@@ -39,7 +39,7 @@
 - Key: It was soft and needed to dry.
 - Target word to confirm: patting
 
-**Cycle 10.** Max jumped over a puddle on the path. His bag fell in the water. He picked it up and checked inside. The bag was wet, but his book was dry.
+**Cycle 10.** Max jumped over a pool on the path. His bag fell in the water. He picked it up and checked inside. The bag was wet, but his book was dry.
 
 - Purpose: Read to find what happened to the book.
 - Key: It stayed dry inside the bag.

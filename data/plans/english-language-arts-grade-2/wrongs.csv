@@ -357,8 +357,8 @@ s03-A30,resett,,,Y,the taught final spelling is not written
 s03-A31,He buys a new lamp.,,,C,the answer contradicts the card
 s03-A32,mimick,,,Y,the draft is copied back unchanged
 s03-A32,Writes mimic after looking at a neighbor.,,,J,"the spelling is copied, not checked in the entry"
-s03-A33,Un- adds nothing to the word.,,,AL,the prefix is treated as meaningless
-s03-A34,Re- is just the first part of the word.,,,AL,the prefix is treated as meaningless
+s03-A33,Reads un- in unplug with the long u sound in use.,,,T,the vowel in the printed affix is misread
+s03-A34,Reads re- in restart to rhyme with day.,,,T,the vowel in the printed affix is misread
 s03-A35,nuge,,,Y,the final spelling is left out
 s03-A36,bulj,,,Y,the final spelling is left out
 s03-A37,On a bird.,,,C,the answer contradicts the card
@@ -369,14 +369,14 @@ s03-A40,cruch,,,Y,the final spelling is left out
 s03-A41,On a chick.,,,C,the answer contradicts the card
 s03-A42,punsh,,,Y,the draft is copied back unchanged
 s03-A42,Copies the spelling from a partner.,,,J,"the spelling is copied, not checked in the entry"
-s03-A43,-er is just letters at the end.,,,AL,the ending is treated as meaningless
-s03-A44,-est is just letters at the end.,,,AL,the ending is treated as meaningless
+s03-A43,Reads -er in darker to rhyme with air.,,,T,the vowel in the printed affix is misread
+s03-A44,Reads -est in loudest to rhyme with east.,,,T,the vowel in the printed affix is misread
 s03-A45,edibel,,,AN,the last letters of the ending are out of order
 s03-A46,terribel,,,AN,the last letters of the ending are out of order
 s03-A47,We throw them away.,,,C,the answer contradicts the card
 s03-A48,edibel,,,AN,the draft is copied back unchanged
 s03-A48,Copies the spelling from a partner.,,,J,"the spelling is copied, not checked in the entry"
-s03-A49,-able means nothing.,,,AL,the ending is treated as meaningless
+s03-A49,"Reads -able in stackable as “ay-bull,” stressing a long a.",,,T,the vowel in the printed affix is misread
 s03-A50,jau,,,AO,a vowel-team spelling is swapped for another with the same sound
 s03-A51,sawce,,,AO,a vowel-team spelling is swapped for another with the same sound
 s03-A52,The saucer.,,,C,the answer contradicts the card
