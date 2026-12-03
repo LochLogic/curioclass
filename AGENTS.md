@@ -97,9 +97,24 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
   words since the last full read); its report says RIPPLE: none (the layers below stay green) or RIPPLE: yes (the
   layers below need a read). Anything larger is a full read. File reads with `stamp.py accept` as usual.
-- **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `open`, `blocked`), rewritten by
-  the chain workflow after each push to main. Never edit them by hand. Outside workers may take Arts and Music chain
-  work (CONTRIBUTING.md); a reader's name in a stamp is information only (Lemay, 2026-12-02).
+- **Trusted final reads (Lemay, 2026-12-03).** Anyone working from an open issue (Gemini, outside contributors) may
+  write, read and fix a node, but their passing read only makes it ready (chain state `ready`, the Dashboard's q,
+  layer label `chain: final read`). Green needs a final read filed with `stamp.py accept <report> --reader ... --final`,
+  which refuses a node whose latest record is not a contributor's passing read of that same text. The gate's "Trusted
+  final reads" step (`chain.py trust`) enforces it in git, not by name: every final pass row a pull request adds must
+  come from a commit GitHub verifies as signed by a `chain.TRUSTED_LOGINS` account, today only `claude` (Claude's cloud
+  sessions sign their commits; a Remote Control session on the PC does not, so final reads are filed from the cloud).
+  A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
+  `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
+  the node shows red, its layer issue reopens with the report linked, and the next final read waits until the
+  contributor's own read passes again, so a final reader never pays twice for one mistake. Codex joins as a final
+  reader once its runner commits under its own signed account (added to TRUSTED_LOGINS by the lead). `chain.py carry`
+  (the owner's call) counts a contributor read on file as final with no new read: it carried 19 of the 20 Arts and
+  Music progression slices read before this rule; Music 3 to 5 waits for its final read.
+- **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `final read`, `open`, `blocked`),
+  rewritten by the chain workflow after each push to main. Never edit them by hand. Outside workers may take Arts and
+  Music chain work (CONTRIBUTING.md); a reader's name in a stamp is information only (Lemay, 2026-12-02): trust comes
+  from the signed commit.
 
 ## Deferred is not locked
 
