@@ -8,18 +8,18 @@ credit: P1, F1 and F2 are public domain; the P2 caption translation is CC BY (Br
 # Day 45 source packet
 
 Reserved for the end-of-unit assessment: do not show it before day 45. F1 and F2 are cut out as separate cards and
-folded shut; open only the one you choose for A5b. The packet comes back to you on day 46. The 1929 translation's words ("negroes", "Negrolands", "slaves") stay as printed.
+folded shut; open only the one you choose for A5b. The packet comes back to you on day 46. The excerpt preserves the translator’s account. Ellipses mark omissions.
 
 **P1. Ibn Battuta, Taghaza, 1352.** Ibn Battuta crossed the Sahara from Sijilmasa (in today's Morocco) to Mali and
 dictated his travels in 1355, for readers in Morocco; translated by H. A. R. Gibb (1929), pp. 317 to 323. Public domain.
 
 > After twenty-five days [from Sijilmasa] we reached Taghaza, an unattractive village, with the curious feature that
-> its houses and mosques are built of blocks of salt, roofed with camel skins. ... No one lives at Taghaza except the
-> slaves of the Massufa tribe, who dig for the salt; they subsist on dates imported from Dar'a and Sijilmasa, camels'
-> flesh, and millet imported from the Negrolands. The negroes come up from their country and take away the salt from
-> there. At Iwalatan a load of salt brings eight to ten mithqals; in the town of Malli [Mali] it sells for twenty to
-> thirty, and sometimes as much as forty. The negroes use salt as a medium of exchange, just as gold and silver is
-> used [elsewhere]; they cut it up into pieces and buy and sell with it.
+> its houses and mosques are built of blocks of salt, roofed with camel skins. ...
+> At Iwalatan a load of salt brings eight to ten mithqals; in the town of Malli [Mali] it sells for twenty to
+> thirty, and sometimes as much as forty.
+
+Ibn Battuta also describes enslaved people mining salt for the Massufa and food brought in from outside Taghaza.
+He says pieces of salt were used to buy and sell goods (Gibb translation, pp. 317 to 323, paraphrased).
 
 Gloss: *subsist on*, live on; *Massufa*, an Amazigh (Berber) people of the desert who guided caravans; the salt diggers were people the Massufa
 held in slavery; *mithqal*, a weight of
@@ -42,11 +42,11 @@ distant mapmakers associated Mali with gold.
 
 - - - - - - - - - - fold here - - - - - - - - - -
 
-**F1 (cut out and fold shut). Ibn Battuta, arriving at Walata, 1352.** Same book and translation, pp. 317 to 323. Public domain.
+**F1 (cut out and fold shut). Ibn Battuta, arriving at Walata, 1352.** Same book and translation, pp. 317 to 323. Public domain. Ibn Battuta says the merchants left their goods under guard in the square before visiting the deputy (paraphrase).
 
-> Iwalatan is the northernmost province of the negroes, and the sultan's representative there was one Farba Husayn,
-> "farba" meaning deputy [in their language]. When we arrived there, the merchants deposited their goods in an open
-> square, where the blacks undertook to guard them, and went to the farba. He was sitting on a carpet under an
+> ... the sultan's representative there was one Farba Husayn,
+> "farba" meaning deputy [in their language]. ...
+> He was sitting on a carpet under an
 > archway, with his guards before him carrying lances and bows in their hands, and the headmen of the Massufa behind
 > him.
 

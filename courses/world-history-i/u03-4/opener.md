@@ -55,12 +55,12 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
   his book in 1355, years after his journeys. Polo told his book to Rustichello for European readers. Ibn al-Athir,
   a historian in Mosul, wrote for Muslim readers about a disaster to his own world; he did not see these events and
   heard them from people who fled. Ask every day: who made it, when, for whom, and what can it not show?
-- **Their own histories.** Griots' songs, the Tarikh al-Sudan, the Kilwa Chronicle and Ezana's inscriptions are
-  named, not quoted: we found no free English text to check; say so as those sheets' limit. The Secret History of
+- **Their own histories.** Compare the credited Mande keeper’s account with Ibn Battuta’s report of the poets.
+  The sheets name the Tarikh al-Sudan, the Kilwa Chronicle and Ezana’s inscriptions as background. The Secret History of
   the Mongols has one; option d quotes it as Source K.
-- **Translators' words.** They stay printed. Reading aloud, read each once, say what it means and why we do not use
-  it, then use its substitute: "blacks" and "negroes", the people of Mali; "Negrolands", the lands of Mali;
-  "slaves", enslaved people; "Tartars" (outsiders' name for the Mongols), the Mongols.
+- **Translators' words.** Use the edited excerpts and credited paraphrases on the sheets.
+  Identify the peoples and places in each account by name where the evidence permits.
+  Use “enslaved people” in course prose and explain that “Tartars” was an outsider’s name for the Mongols.
 - **Slavery named plainly.** Sources A and P1 show enslaved people: armed men at the court and salt miners at
   Taghaza. Source C records raids on inland neighbors; raids like these often took captives, but the passage does
   not say so. Never treat people as one more good; their own voices do not survive here.
