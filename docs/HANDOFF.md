@@ -91,8 +91,12 @@ top down.
    Music; Claude does the final reads outside the gate. Small pools, about 4 workers, no lanes, no supervisor; pause
    if usage passes about 70 percent before mid-week; run fixes beside reads from the start and size readers to what
    fixes and re-reads can absorb. Order:
-   1. Lemay's typed OK, then remove `STOP`; the runner syncs S:\CurioClass to main at start. Sync the PC's
-      `_scratch` copy of fix_pool.py from the repo.
+   1. Lemay's typed OK. Then, from S:\CurioClass with nothing running, the one-time bootstrap (the PC's `_scratch`
+      copies predate pc_sync.py): `git fetch origin main && git show origin/main:scripts/codex-night/pc_sync.py >
+      _scratch\codex-night\pc_sync.py && python -X utf8 _scratch\codex-night\pc_sync.py --install`. It sets local
+      edits aside (generated files reset, the rest stashed), fast-forwards main and copies every runner script and
+      wrapper from scripts/codex-night/ (pools at 2 workers). From then on every pool wrapper runs pc_sync.py first and
+      starts only on a checkout at origin/main. Then remove `STOP` and enable the tasks.
    2. Re-read every progression a fix PR changed (rereads-pending.txt in the night folder, plus v89 and v90), then
       re-run the open fix lines (progx science from `lead/fix-progx-science`, the lines open in fix-prs.txt), the 9
       unread progression lines (SEL 9 to 12, health and PE K to 8) and the 17 open triage lines.

@@ -551,26 +551,18 @@ def claim(n):
 
 
 def sync_main():
-    """v5: bring the checkout up to origin/main before any line runs, so nobody has to pull by hand. Fast-forward
-    only: if the checkout has its own commits, sits on another branch or a local edit would be overwritten, log it
-    and stop rather than guess. Untracked files and local edits main does not touch are left alone."""
-    def git(*args):
-        return subprocess.run(['git', '-C', str(ROOT)] + list(args), capture_output=True, text=True)
-    br = git('rev-parse', '--abbrev-ref', 'HEAD').stdout.strip()
-    if br != 'main':
-        log('sync: checkout is on %r, not main; not syncing. Switch to main or pass --no-sync.' % br)
+    """Bring the checkout up to origin/main before any line runs (pc_sync.py, beside this file): local edits are set
+    aside (generated files reset, the rest stashed), then main fast-forwards. If that fails, or a pool is already
+    reading an older checkout, nothing starts, so no line is ever read on stale text."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try:
+        import pc_sync
+    except ImportError:
+        log('sync: pc_sync.py is missing beside night_reads.py; not starting (copy it from scripts/codex-night/)')
         return False
-    f = git('fetch', 'origin', 'main')
-    if f.returncode:
-        log('sync: git fetch failed; not starting. %s' % f.stderr.strip()[-300:])
+    if not pc_sync.sync():
+        log('sync: failed, see sync.log; not starting')
         return False
-    before = git('rev-parse', '--short', 'HEAD').stdout.strip()
-    m = git('merge', '--ff-only', 'origin/main')
-    if m.returncode:
-        log('sync: main cannot fast-forward to origin/main; not starting. %s' % (m.stderr or m.stdout).strip()[-300:])
-        return False
-    after = git('rev-parse', '--short', 'HEAD').stdout.strip()
-    log('sync: main %s' % ('already at %s' % after if before == after else '%s -> %s' % (before, after)))
     return True
 
 
