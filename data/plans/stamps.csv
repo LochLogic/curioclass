@@ -388,3 +388,4 @@ prog:world-languages:L3,data/progressions/spanish.csv#L3,a19c32f853756408,2026-1
 prog:world-languages:L4,data/progressions/spanish.csv#L4,c4a7fbc8bb253bca,2026-12-02,docs/reviews/codex-night-2026-12-02/reports/v88-prog-world-languages-L3L4.md,Codex night read,fail,,,
 prog:science:K,data/progressions/science.csv#K,44117367bd0d02f0,2026-12-02,docs/reviews/codex-night-2026-12-02/reports/v89-prog-science-K.md,Codex night read,fail,,,
 prog:science:1,data/progressions/science.csv#1,3763dff7b54a5688,2026-12-02,docs/reviews/codex-night-2026-12-02/reports/v90-prog-science-1.md,Codex night read,fail,,,
+prog:arts-and-music:6-8:th,data/progressions/arts.csv#grade=6|7|8&strand=th,c7410c77e8c60d80,2026-12-02,docs/reviews/progressions/stamp-read-prog-arts-and-music-6-8-th.md,Antigravity,pass,,data/progressions/arts.csv#grade=6|7|8&strand=th@c7410c77e8c60d80,
