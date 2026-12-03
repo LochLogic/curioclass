@@ -64,7 +64,7 @@ Grade 12 owns every 11 to 12 code. Each grade 11 row hands on to the grade 12 ro
 | Unit 1, e11-routine-writing | e12-routine-writing, unit 1 | One-sitting essays on two texts at once (W.11-12.9a and 9b together) |
 | Unit 1, e11-seminar | e12-seminar, unit 1 | Seminars led by students from the first week, ending on what research would settle a disagreement |
 | Unit 1, e11-reading-band | e12-reading-band, unit 1 | Supports fade across the year to independent reading at the high end of the band |
-| Unit 1, e11-word-strategies | e12-word-strategies, unit 2 | Early Modern and legal vocabulary |
+| Unit 1, e11-word-strategies | e12-word-strategies, unit 1 day 3 for word changes and unit 2 for the full row | Early Modern and legal vocabulary |
 | Unit 1, e11-syntax-effect | e12-syntax-effect, unit 2 | Revising a whole paragraph for one effect; reading Shakespeare's syntax for sense |
 | Unit 1, e11-academic-words | e12-academic-words, unit 1 | Students build the research project's word list themselves |
 | Unit 2, e11-info-central-ideas | e12-info-central-ideas, unit 5 | Two central ideas found alone in essays whose structure does not signal them (Du Bois, Woolf) |
