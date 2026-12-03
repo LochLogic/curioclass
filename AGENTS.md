@@ -73,6 +73,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **Failed reads file themselves.** A committed runner report that says STATUS: FAIL shows red without `accept`: the
   work board at curioclass.org/ops records it in its build (`stamp.py sweep`), and `stamp.py sweep --write` files it
   in stamps.csv. A pass still needs `accept`.
+- **Moved, not changed** (2026-12-03, Lemay). Renumbering days is fine: a day whose text, its `day:` line left out,
+  matches what a read saw on any day of the same course keeps that read (stamps.csv `keys`, `stamp.moved()`). Any
+  other edit to a moved day still waits for a re-read. `stamp.py keys --write` fills keys on older rows that still hold.
 - **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v4, in the project's shared files) runs
   two pools: `--only progression` and `--only other`. Cross-grade `progx` reads are advisory and are never stamped.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
