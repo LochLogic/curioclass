@@ -45,10 +45,10 @@ Grade 9 started every 9 to 10 band code with scaffolding at the high end, on the
 | e9-w-argument (~W.9-10.1): one counterclaim | Unit 4, e10-w-argument (several counterclaims, 1b in full) |
 | e9-ri-purpose-rhetoric (~RI.9-10.6; ~RI.9-10.9): named moves on speeches on union | Unit 5, e10-ri-rhetoric |
 | e9-ri-purpose-rhetoric (~RI.9-10.6; ~RI.9-10.9): two seminal documents | Unit 6, e10-ri-seminal-documents |
-| e9-ri-unfolding-ideas (~RI.9-10.4): technical words in context | Unit 6, e10-ri-word-choice |
+| e9-ri-unfolding-ideas (~RI.9-10.4): contextual meanings and the effect of one choice or a pair | Unit 6, e10-ri-word-choice |
 | e9-l-word-strategies (~L.9-10.4) | Unit 6, e10-ri-word-choice |
 | e9-ri-argument-evaluate (~RI.9-10.8; ~SL.9-10.3): four fallacies on op-eds | Unit 7, e10-ri-argument-evaluate |
-| e9-ri-mediums (~RI.9-10.7; ~SL.9-10.2): a print and a filmed life | Unit 7, e10-ri-mediums (a judged source set) |
+| e9-ri-mediums (~RI.9-10.7; ~SL.9-10.2): a memoir compared with an intertitle and staged film stills | Unit 7, e10-ri-mediums (a judged source set) |
 | e9-w-informative (~W.9-10.2): no graphics | Unit 7, e10-w-informative (a figure the writer makes) |
 | e9-w-short-research (~W.9-10.7; ~W.9-10.8) | Unit 7, e10-w-research (one sustained project) |
 | e9-sl-presentation (~SL.9-10.4; ~SL.9-10.5; ~SL.9-10.6): a three to five minute talk | Unit 7, e10-sl-presentation (8 to 10 minutes with questions) |
