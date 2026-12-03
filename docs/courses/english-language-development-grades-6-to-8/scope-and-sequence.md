@@ -211,7 +211,7 @@ day 296 (bar item 3).
 Days 305 to 317, weeks 29 to 32. Host: social studies grade 7 unit 12 (days 145 to 156), Silk Roads retrieved.
 Skills: g7-ss-explain (SI narrate review, day 311). Two causes weighed with "not only ... but also". End days 315 and
 316, respond 317; the record goes on unscored. Sensitivity: invasion and the end of a state; family note, and the Silk
-Road host may carry the unit.
+Road host may carry the unit, including its check on two factors that spread goods or ideas.
 
 ### Grade 7 year-end check
 Days 318 and 319, respond 320, week 32 (finals week). Samples units 12 to 16: SC Explain (label the unseen step),
@@ -318,11 +318,11 @@ before use. Its days are planned with the unit plans, not in this file.
 - **A shorter period.** Where the ELD period is under 45 minutes, the end-of-unit talk task runs over three days (10
   students a day) and the respond day's groups drop to three; no unit day is cut.
 - **A leave-out unit.** The frame names none: every grade 8 unit owns an id and every grade 6 and 7 unit carries an
-  assessed row. If a school must leave one out, the leave-out bridge rule applies: the next unit that uses the left
-  out unit's card (the cause chain from unit 3, the claim chart from unit 2, the story map from unit 1) teaches its
-  one-step form in its first ten minutes, and the left-out unit's row is assessed on that unit's end-of-unit task.
-- **Mixed-grade groups.** A school with one ELD group across 6 to 8 runs the year matching the most students' grade;
-  the other grades' units are met through the retrieval tasks the following year.
+  assessed row. If a school must leave one out, the receiving unit teaches the model move it needs in the first ten minutes.
+  The course page and family note identify the omitted unit and the ids or parts left unclaimed for that year.
+  A text swap keeps the original unit's language goals and assessment.
+- **Mixed-grade groups.** A mixed-grade group uses the year of its youngest grade, as the frame specifies.
+  Record which grade-year rows were taught. Retrieval counts only for rows already taught.
 
 ## Sources not loaded
 
