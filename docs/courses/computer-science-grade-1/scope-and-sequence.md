@@ -133,8 +133,8 @@ Owns g1-two-kinds-data and g1-data-questions (E1-DAT-DC-08, E1-DAT-DI-09, E1-DAT
 measuring, watching and asking (day 23); groups answer the plant question with the mix (day 24, make). Then the
 questions themselves (day 25): questions we answer by collecting data, counting, measuring, looking or asking everyone
 (which window do most of us like best), and questions answered another way, by one person's own idea or feeling
-(which window do I like best), imagination or asking someone who knows. A class survey of feelings is data, as in
-kindergarten and day 23; one person's feeling is not. Then questions people in the school and
+(which window do I like best), imagination or asking someone who knows. I can say which window I like by choosing one.
+If the class records my choice, it is one answer in the class data. To find which window our class likes most, we collect and compare choices across the class. Then questions people in the school and
 town ask to meet a need, who each helps and how one word changes it (day 26). **Why this order:** collecting first
 gives children the experience the question sort needs; the community questions build on the sort.
 

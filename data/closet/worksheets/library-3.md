@@ -2,8 +2,8 @@
 minutes: 25
 materials: pencil, highlighter (optional)
 ican: I can pick out the keywords in a research question.
-directions: Underline the keywords in each question: the words that tell what you want to know about. Cross out the small words a search does not need. Then write your search words in the box.
-mistakes: Students often keep question words (how, what, why) and small words (the, do, a) in their search. Others drop a word that matters, like "fall" in question C or "children" in question G, which changes the topic. Ask: "If you took this word out, would you still find what you need?"
+directions: Underline the keywords in each question: the words that tell what you want to know about. Cross out a word only if the search still asks the same thing. Keep or rephrase words that change the meaning. Then write your search words in the box.
+mistakes: Students sometimes keep words their particular search can do without. Others drop a word that matters, like "fall" in question C or "children" in question G, which changes the topic. Ask: "If you took this word out, would you still find what you need?"
 notes: Search tools match the important words, so a short search of 2 to 4 keywords usually works better than a whole question. The key shows one good search for each question; accept any search that keeps the topic and the specific thing asked (for example "cheetah top speed" or "cheetah running speed"). Word order does not matter.
 
 ## Warm up: Watch me do one

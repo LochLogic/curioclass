@@ -60,7 +60,7 @@ This file covers Computer Science for Kindergarten through Grade 12, one class p
 | 14 | Picture Password Builder | Apply | Parts of a Computer | Circle the stronger picture password in 5 pairs, then cut and glue a 4-picture secret code for a pretend account. |
 | 16 | Computer Parts Review | Review | Parts of a Computer | Label 4 parts, match 3 jobs, and circle the safest picture password. |
 | 17 | Name That Box: Apple Count | Practice | Signs and Changing Values | Track a box named Apples as a story adds and takes away apples in 5 steps, writing the number each time. |
-| 18 | Stays the Same or Changes? | Organizer | Signs and Changing Values | Sort 10 cards about the character Kit, like Kit's name, the weather and Kit's lunch, into stays or changes. |
+| 18 | Stays the Same or Changes? | Organizer | Signs and Changing Values | Compare two pictures of Kit's class several weeks apart. Sort 10 cards, including the number of corners on the same square card, the weather and the lunch shown, into stays or changes. |
 | 19 | Secret Shape Code | Puzzle | Signs and Changing Values | Use a key of 6 shapes that stand for letters to decode 4 short words and draw what each word says. |
 | 20 | Pixel Picture by Code | Puzzle | Signs and Changing Values | Follow row codes like "2 white, 3 black" to fill an 8 by 8 grid and reveal a hidden animal. |
 | 21 | Where Does the Frog Stop? | Practice | What the Code Does | Read 5 short picture programs and write the number of the lily pad where the frog stops. |
