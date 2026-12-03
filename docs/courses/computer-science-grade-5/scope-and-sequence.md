@@ -53,8 +53,8 @@ page holds the judgment. Standards: 2026 CSTA PK-12 Computer Science Standards (
   built yet (later.csv L148), so days 22 and 23 run on the paper path for now and E5-ALG-ML-02 stays part met until it
   exists. On the paper path the model is a partner (or a card procedure) who may look only at the training cards and
   labels each test card by the training card it matches most closely on stated features (size, number of corners,
-  line thickness, tilt), never by knowing the shape, so the day 20 anchor (small tilted triangles mislabeled) and day
-  23's changed count both happen on paper.
+  line thickness, tilt), never by knowing the shape. For day 20’s worked example, use the supplied feature rule, tie rule and cards that produce the demonstrated error. For days 22 and
+  23, record the actual labels and both counts on the same ten held-out drawings. Explain any change or why the count stayed the same.
 - **Sources not yet loaded** (later.csv L149). The partial base, the archived Teach Computing Curriculum 2023 Year 6,
   is placed from its public unit pages only. Days that lean on it: 3, 6, 7, 11, 12, 15, 16, 17, 20, 28 and 30
   (the frame's Source map; no source-map.csv until the base is loaded, L149). Each stays provisional until the store folder exists and its third-party check is done.
@@ -129,7 +129,7 @@ ESR1, ESR2.
 
 Arc: collect and organize (day 20), see that repeated measures differ (day 21), train and test a model on training and test sets each pair
 builds, splits and names the features for (day 22; grade 3 day 25 used a set the teacher supplied), retrain after finding what is missing (day 23), then weigh the benefits and risks of tools that learn from collected
-data (day 24), right after students have made a model that was wrong for some shapes. Until the trainer exists the
+data (day 24), after students have checked their own labels and examined the worked model’s error. Until the trainer exists the
 model on days 20, 22 and 23 is the paper partner model (On the first page, Devices).
 
 Assessments: the year-end check (day 25) stands for the end-of-unit assessment, with day 23's model record scored there
