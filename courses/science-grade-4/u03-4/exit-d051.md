@@ -12,7 +12,7 @@ exit: half
 
 Name: ____________________
 
-Invented for practice. All five messages must arrive correctly within 25 seconds. Near log: P, four correct in 12 seconds; Q, five in 19. Give one evidence-based pass judgment for these codes.
+Invented for practice. All six messages must arrive correctly within 23 seconds. Near log: P got four correct in 12 seconds. Q got six correct in 19 seconds. Which code passes? Use the number correct and the time to explain.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>

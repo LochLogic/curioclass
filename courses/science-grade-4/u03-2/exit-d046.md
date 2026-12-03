@@ -12,8 +12,11 @@ exit: half
 
 Name: ____________________
 
-Invented for practice. Use the pool records and faulty models your teacher uncovers. Repair both faulty models. Label the rings’ motion and what travels. Compare wave heights and peak spacing using the frames.
+Invented for practice. Use the pool records and faulty models your teacher uncovers. Repair each model in its labeled box. Label how each ring moves and what travels. Show how the heights and peak spacing compare. Use details from the frames to support your repairs.
 
-<div style="border:1px solid black;min-height:1.1in;margin:.15in 0"></div>
+<table style="width:100%;table-layout:fixed;break-inside:avoid">
+<tr><th scope="col">X repair</th><th scope="col">Y repair</th></tr>
+<tr><td style="border:1px solid black;height:1.1in"></td><td style="border:1px solid black;height:1.1in"></td></tr>
+</table>
 
 Evidence labels: __________________________________

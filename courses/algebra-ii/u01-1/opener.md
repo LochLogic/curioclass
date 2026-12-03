@@ -37,8 +37,8 @@ unit's record sheet. No timer is ever shown to a student. A student who prefers 
   is 3 and the term is 8.
 - **Its graph is separate dots.** Nothing happens between stage 2 and stage 3, so a line is never drawn. Mark the
   allowed integers on an input line and the dots follow.
-- **Recursive and explicit are two ways to give one function.** A recursive rule starts from a given term and builds
-  each term from the one before. An explicit rule gives the output from the input alone. Day 2 gives the explicit
+- **Recursive and explicit are two ways to give one function.** A recursive rule gives one or more initial terms and builds
+  each later term from one or more earlier terms. An explicit rule gives the output from the input alone. Day 2 gives the explicit
   geometric form, day 5 the recursive form. Translating between them is for days 8 and 9, in section 1.2.
 - **A recurrence alone does not define a sequence.** The rule m(n) = m(n-1) + 6 fits 4, 10, 16 and also 20, 26, 32.
   The start is part of the definition.

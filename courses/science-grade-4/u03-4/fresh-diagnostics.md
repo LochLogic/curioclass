@@ -68,7 +68,7 @@ Invented for practice. A courier sends STOP or GO using cloth shapes. Five messa
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Invented for practice. Received digits: 1010. Use 1 black, 0 white. Read rows left to right, top first. Decode the digits into a two-by-two picture.
+Invented for practice. Received digits: 1011. Use 1 for black and 0 for white. Read rows left to right, top first. Decode the digits into a two-by-two picture.
 
 <table style="width:2.8in;table-layout:fixed;break-inside:avoid;page-break-inside:avoid">
 <tr><th></th><th>Left</th><th>Right</th></tr>
