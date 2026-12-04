@@ -83,7 +83,7 @@ Picked up from Math Grade 2
 
 Three grade 2 rows pass over grade 3 to grade 4 on purpose and are not grade 3's to teach: m2-unit-size (to
 m4-unit-conversion), m2-money (to m4-decimal-notation, where cents are written as hundredths, and m4-measurement-problems) and the circle half of m2-halves-thirds-fourths (to
-m4-angle-concepts). Grade 3 keeps money out of its own problems except as a context that needs no new skill.
+m4-angle-concepts). Grade 3 keeps money out of its own problems except as a context that needs no new skill. Two more grade 2 rows also feed grade 4 directly, m2-three-digit-place-value and m2-compare-three-digit (to m4-read-compare-large), but these are grade 3's too: unit 3 retrieves them for m3-round.
 
 Handed on to Math Grade 4
 
