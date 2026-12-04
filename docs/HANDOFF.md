@@ -111,6 +111,14 @@ top down.
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
 4. **Science grade 2:** draw the three cards in issue #353, blind-read them, restamp.
 5. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
+6. **At the pause after the math frames** (Lemay, 2026-12-04; background in the thread "Assess alignment to K-12
+   architecture papers"):
+   1. **One source for answers, pilot on science K.** Turn the 39 key-*.md pages into item rows in
+      data/plans/science-kindergarten/items.csv and build the key pages at build time; where a key and its day disagree,
+      the key is changed to agree. Measure the effort before any other course.
+   2. **Shared word list, the other bands.** Science K-2 is seeded (band k2, 130 rows, later.csv L130). Seed 3-5, 6-8 and
+      9-12 the same way (course ledger term rows plus the Word Wall, one sense per word, light check), then math K-2.
+      Word marks still go into a day only at its next edit or read.
 
 ## How to start
 
