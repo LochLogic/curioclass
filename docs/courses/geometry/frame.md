@@ -27,7 +27,7 @@ Algebra I (grade 9) has no geometry unit. The grade 8 plane-geometry rows theref
 |---|---|---|
 | m7-triangle-conditions (grade 7): IM 7.7, lessons 6 to 10 | Unit 1, geo-constructions | skip, revisited |
 | m8-rigid-motions (grade 8): IM 8.1 (Rigid Transformations and Congruence), lessons 1 to 10 | Unit 1, geo-rigid-motion-definitions | skip, recall required |
-| m8-transformations-coordinates (grade 8): IM 8.1, lessons 6 to 7, and IM 8.2, lessons 1 to 5 | Unit 1, geo-rigid-motion-definitions | skip, recall required |
+| m8-transformations-coordinates (grade 8): IM 8.1, lessons 5 to 6, and IM 8.2, lessons 1 to 5 | Unit 1, geo-rigid-motion-definitions | skip, recall required |
 | m8-rigid-motions (grade 8): IM 8.1 (Rigid Transformations and Congruence), lessons 1 to 10 | Unit 1, geo-symmetry | skip, recall required |
 | m8-angle-facts (grade 8): IM 8.1, lessons 14 to 16, and IM 8.2, lessons 6 to 9 | Unit 1, geo-angle-line-proofs | skip, recall required |
 | m8-congruence (grade 8): IM 8.1, lessons 11 to 14 | Unit 2, geo-congruence-rigid-motions | skip, recall required |
@@ -40,7 +40,7 @@ Algebra I (grade 9) has no geometry unit. The grade 8 plane-geometry rows theref
 | m8-pythagorean-theorem (grade 8): IM 8.8, lessons 6 to 10 | Unit 4, geo-right-triangle-trig | incoming grade 8 skip; retrieve the explicit unit 3 proof and calculation work here |
 | m8-dilations-similarity (grade 8): IM 8.2 (Dilations, Similarity, and Introducing Slope), lessons 1 to 9 | Unit 4, geo-right-triangle-trig | incoming grade 8 skip; retrieve the explicitly taught unit 3 dilation/similarity work here |
 | m8-pythagorean-theorem (grade 8): IM 8.8, lessons 6 to 10 | Unit 4, geo-solving-right-triangles | incoming grade 8 skip; retrieve the explicit unit 3 proof and calculation work here |
-| m7-cross-sections (grade 7): IM 7.7, lessons 11 to 12 | Unit 5, geo-cross-sections-solids | skip, revisited |
+| m7-cross-sections (grade 7): IM 7.7, lesson 11 | Unit 5, geo-cross-sections-solids | skip, revisited |
 | alg1-piecewise-absolute-value (Algebra I): Graph and interpret piecewise-defined functions (parking and postage rates as step functions) and absolute value functions | Unit 5, geo-scaling-area-volume | next grade, direct |
 | alg1-inverse-functions (Algebra I): Find the inverse of a linear function: describe in words the rule that takes an output back to its input, solve f(x) = c for x | Unit 5, geo-scaling-area-volume | next grade, direct |
 | m8-dilations-similarity (grade 8): IM 8.2 (Dilations, Similarity, and Introducing Slope), lessons 1 to 9 | Unit 5, geo-scaling-area-volume | incoming grade 8 skip; retrieve the explicitly taught unit 3 dilation/similarity work here |
