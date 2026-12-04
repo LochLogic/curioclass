@@ -713,3 +713,7 @@ frame:math-grade-8,docs/courses/math-grade-8/frame.md,4a52cb2c40764310,2026-12-0
 prog:math:9,data/progressions/math.csv#9,41eb0e4505e6489f,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-9-delta.md,Claude final read,pass,,,,,
 frame:algebra-ii,docs/courses/algebra-ii/frame.md,dfe92f03b2975c33,2026-12-04,docs/reviews/algebra-ii/stamp-read-algebra-ii-frame-final.md,Claude final read,pass,,,,,
 prog:math:11,data/progressions/math.csv#11,7630d34023b4db86,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-11-delta.md,Claude final read,pass,,,,,
+frame:precalculus,docs/courses/precalculus/frame.md,77144e4374cb29c9,2026-12-04,docs/reviews/precalculus/stamp-read-precalculus-frame-final.md,Claude final read,pass,,,,,
+prog:math:12,data/progressions/math.csv#12,1e033913e087fc74,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-12-delta.md,Claude final read,pass,,,,,
+frame:geometry,docs/courses/geometry/frame.md,1e8bb411c13c8dc3,2026-12-04,docs/reviews/geometry/stamp-read-geometry-frame-final.md,Claude final read,pass,,,,,
+frame:algebra-i,docs/courses/algebra-i/frame.md,dbae171e732b5a12,2026-12-04,docs/reviews/algebra-i/stamp-read-algebra-i-frame-final.md,Claude final read,pass,,,,,
