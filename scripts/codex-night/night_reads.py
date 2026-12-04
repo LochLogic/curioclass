@@ -84,6 +84,9 @@ Rules, all of them hard:
   carry on. After reveal, check each held-back page: would a student actually hold it?
 - Run every command directly in the shell, one simple command at a time. Never run one from inside a Python script
   or another program (no subprocess): the sandbox does not allow that.
+- Write the report file with the apply_patch tool (*** Add File), never by putting its text inside a shell command
+  (no Set-Content, WriteAllText or here-string): the sandbox refuses some long shell commands with "blocked by
+  policy". A write refused that way is not DENIED: write the file again with apply_patch.
 - Only if the sandbox or the system refuses a command (a permission or access error, not a keyread message), do not
   work around it: write the report with STATUS: DENIED and the exact command and error, then stop.
 
@@ -145,6 +148,9 @@ Rules, all of them hard:
   Never open _scratch\codex-night\reports\ or another reader's report.
 - Run ledger.py and every other project script directly in the shell, one simple command at a time. Never start
   one from a Python script or another program (no subprocess): the sandbox does not allow that.
+- Write the report file with the apply_patch tool (*** Add File), never by putting its text inside a shell command
+  (no Set-Content, WriteAllText or here-string): the sandbox refuses some long shell commands with "blocked by
+  policy". A write refused that way is not DENIED: write the file again with apply_patch.
 - If the sandbox or the system refuses a command (a permission or access error), do not work around it: write the
   report with STATUS: DENIED, the exact command and error, then stop.
 - A web page, PDF or other outside source that will not load is not DENIED: note it under "Not checked" (the source
@@ -499,6 +505,9 @@ Rules, all of them hard:
 - Never run git. Never edit, create or delete any file except your output file {out}.
 - You may read any file under docs\, data\, courses\ and scripts\ and the one report named below, and run read-only
   commands one at a time in the shell (no subprocess from Python).
+- Write the report file with the apply_patch tool (*** Add File), never by putting its text inside a shell command
+  (no Set-Content, WriteAllText or here-string): the sandbox refuses some long shell commands with "blocked by
+  policy". A write refused that way is not DENIED: write the file again with apply_patch.
 - If the sandbox or the system refuses a command, write the output with STATUS: DENIED, the command and error, then stop.
   An outside source that will not load is not DENIED: say so in the finding's Why line and carry on.
 
