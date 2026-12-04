@@ -4,8 +4,8 @@ Course `math-grade-1` (catalogue id `math-k8`), grade 1. Draft frame, 2026-11-13
 
 ## The course in brief
 
-- **Units.** 8, Illustrative Mathematics Grade 1's eight units in its own order, with no unit moved: the base text's
-  order already teaches each model and skill before its first use (the reasons are in the Units table).
+- **Units.** 8 units. Curio Class keeps all base units in their published order.
+  The source map identifies the lessons Curio Class adapts for the grade 1 progression.
 - **Days.** 160 course days: 153 in units (units 1 to 7 include a separate end-of-unit assessment day; unit 8 owns no row and closes with an embedded observation of riddle reasoning, then response, without another assessment day), 4 for course-level checks
   (2 after unit 4, 2 after unit 7) and 3 respond days (one after the mid-year check, two after the year-end check). Math is daily: one lesson of 60
   minutes a day, five days a week, 32 weeks, the base text's own lesson length (warm-up, activities, lesson
@@ -186,7 +186,7 @@ every exit ticket is Curio Class's own. The day-level source map comes with the 
 | Base unit | Base lessons | Curio Class unit | Decision | Reason |
 |---|---|---|---|---|
 | 1.1 Adding, Subtracting, and Working with Data | 1 to 15 (15 optional) | 1 | Keep all | The unit as written; the optional lesson 15 is a data story that practices the questions of 1.MD.C.4 |
-| 1.2 Addition and Subtraction Story Problems | 1 to 22 (22 optional) | 2 | Keep all | Lesson 22 is more practice with situation equations, which unit 2 owns |
+| 1.2 Addition and Subtraction Story Problems | 1 to 22 (22 optional) | 2 | Keep all. Adapt selected stories for the grade 1 progression. | Lessons 2.4 and 2.15 extend selected stories to totals of 11 to 20. In lesson 2.20, children act out and discuss their first start-unknown stories with support. Grade 2 owns proficiency on these stories. Lesson 22 is more practice with situation equations, which unit 2 owns |
 | 1.3 Adding and Subtracting Within 20 | 1 to 28 (28 optional) | 3 | Keep all | Lesson 28 practices strategies within 20 around the room |
 | 1.4 Numbers to 99 | 1 to 23 (12 and 23 optional) | 4 | Keep all | Lesson 12 (mentally add and subtract tens) serves 1.NBT.C.5 and C.6; lesson 23 finds two-digit numbers in the world |
 | 1.5 Adding Within 100 | 1 to 14 (14 optional) | 5 | Keep all | Lesson 14 (food drive) practices adding within 100; a book drive context is offered |
