@@ -66,7 +66,8 @@ def block(course, ids):
         if r['day'] != day:
             day = r['day']
             out += ['', '## Day %s' % day, '']
-        out.append('- **%s**: %s' % (i.split('-', 1)[-1], tidy(r['answer'])))
+        out.append('- **%s** asks: %s' % (i.split('-', 1)[-1], tidy(r['stem'])))
+        out.append('  - Answer: %s' % tidy(r['answer']))
         for w in wrongs.get(i, []):
             said = tidy(w.get('shown') or w.get('value'))
             if not said:

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key: Change sequences and the kite card (day 43)
 
-Teacher only. Never print this page; it answers the printed piece cards-assessment-argument.
+Teacher only. Never print this page; it answers the printed piece [cards-assessment-argument](cards-assessment-argument.md).
 
 ## Card notes
 
@@ -17,17 +17,24 @@ Teacher only. Never print this page; it answers the printed piece cards-assessme
 
 ## Day 43
 
-- **C1a**: The picture with the soil pushed aside. Touching the cloud or the kite is not yet seen, no letter. Saying nothing changed, or that plants cannot change places, is error G.
+- **C1a** asks: Invented for practice. Pictures: a young plant beside a stone with soil packed around it; the same plant later with its roots grown and the soil pushed aside toward damp ground; a card of a cloud. Touch the picture that shows the roots changed the place.
+  - Answer: The picture with the soil pushed aside. Touching the cloud or the kite is not yet seen, no letter. Saying nothing changed, or that plants cannot change places, is error G.
   - Wrong: Says nothing changed because plants cannot change places. (error G, misses a plant change)
-- **C1b**: Water, or the damp ground: the roots grew toward it.
-- **C2a**: The soil pile or the finished bank with the den opening: both show the change the animal made. Saying only people change things is error H.
+- **C1b** asks: What does the plant reach?
+  - Answer: Water, or the damp ground: the roots grew toward it.
+- **C2a** asks: Invented for practice. Pictures of a bank: a fox starts to dig; soil comes out in a pile; the bank has a den opening. Touch the picture that shows the change the animal made.
+  - Answer: The soil pile or the finished bank with the den opening: both show the change the animal made. Saying only people change things is error H.
   - Wrong: Says only people change things. (error H, leaves animals out of the changes)
-- **C2b**: A safe place to be. Saying the animal changed nothing is error H.
+- **C2b** asks: What does the animal get from that?
+  - Answer: A safe place to be. Saying the animal changed nothing is error H.
   - Wrong: Nothing, because only people change things. (error H, leaves animals out of the changes)
-- **C3a**: The channel, then a finger from the stream along the channel to the food garden.
-- **C3b**: The route across the bare strip. Touching the other route, or saying they are the same, is error J.
+- **C3a** asks: Invented for practice. Pictures: a dry garden of food plants; people digging a channel from a stream; water running along the channel to a green garden. Touch what the people made, then trace with a finger where its water goes.
+  - Answer: The channel, then a finger from the stream along the channel to the food garden.
+- **C3b** asks: Two routes for the channel bring the same water. One crosses a bare strip. The other crosses a patch of plants. Touch the route that leaves more living things in place.
+  - Answer: The route across the bare strip. Touching the other route, or saying they are the same, is error J.
   - Wrong: Touches the route through the plants, or says both routes are the same. (error J, ignores the pictured difference in what is left)
-- **C3c**: It leaves the plants standing. Saying I like it is error I.
+- **C3c** asks: Why that one?
+  - Answer: It leaves the plants standing. Saying I like it is error I.
   - Wrong: I like it. (error I, a liking offered as the reason)
 
 <!-- end keys -->

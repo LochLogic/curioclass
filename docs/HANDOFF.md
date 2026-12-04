@@ -105,7 +105,8 @@ top down.
       science-kindergarten/key-pages.csv; gate: keypages-check). Only card notes stay hand-written. No item row,
       day or stamped file changed, so no key read reopened. Left: the 15 activity-card keys (order, touch cards,
       park pond and the like) answer cards that have no item row; converting them needs new practice item rows.
-      Next course only after Lemay looks at the pilot.
+      Lemay approved the approach (2026-12-04): convert each other course when it reaches key reads, not as a sweep
+      that competes with a run. Each built answer shows the item's question, and the page links its printed piece.
    2. **Shared word list, the other bands: done 2026-12-04.** Bands 3-5, 6-8, 9-12 and math K-2 are seeded from the
       ledger term rows marked student_word yes (1,465 rows in all, later.csv L130). Courses with no yes rows yet get
       rows when their term rows are judged. Word marks still go into a day only at its next edit or read.
