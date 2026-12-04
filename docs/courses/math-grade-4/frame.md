@@ -114,7 +114,7 @@ Handed on to Math Grade 5
 
 Where threads skip grade 5: m4-angle-concepts, m4-protractor and m4-additive-angles (unit 9) go to grade 7
 (m7-angle-relationships, m7-triangle-conditions; m4-protractor also to m7-scale-drawings, where scale drawings keep their angles), and m4-symmetry (unit 9) to grade 8 (m8-rigid-motions); grades 5
-and 6 have no angle-measure or symmetry standard. m4-factors-multiples also goes on to m6-gcf-lcm.
+and 6 have no angle-measure standard. Grade 6 uses reflections across coordinate axes to relate signed ordered pairs. Grade 8 studies reflections of figures as rigid motions. m4-factors-multiples also goes on to m6-gcf-lcm.
 
 ## Models carried
 
