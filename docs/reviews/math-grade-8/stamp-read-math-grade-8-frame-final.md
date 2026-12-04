@@ -1,0 +1,36 @@
+STATUS: PASS
+Line: frame math-grade-8 (trusted final read)
+
+Read docs/courses/math-grade-8/frame.md in full against its frames.csv and course-list.csv rows, all 24 grade 8 rows of data/progressions/math.csv, the grade 4, 6 and 7 rows they assume, the grade 9 to 11 rows they hand on to, the math lens, RUBRIC-MATH-K8.md, AGENTS.md "Reads and stamps" and DEFAULTS.md. No hard fault found: units, days, minutes, row placement, standards coverage and unit order all hold; the frame passes with eight SOFT notes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+| --- | --- | --- | --- | --- |
+| docs/courses/math-grade-8/frame.md:18-19 | SOFT | completeness | The list of standards begun in an earlier unit leaves out 8.G.A.3, which unit 1 begins (IM 8.1.5 to 8.1.6, line 104) and unit 2 owns. | Change "(8.G.A.5 in units 1 and 2;" to "(8.G.A.5 in units 1 and 2; 8.G.A.3 in units 1 and 2;". |
+| docs/courses/math-grade-8/frame.md:111 | SOFT | standard wording | 8.EE.A.2 also asks students to use the root symbols and to evaluate square roots of small perfect squares and cube roots of small perfect cubes; the cell names neither. IM 8.8 does both, so this is wording, not missing content. | After "solving x squared = p and x cubed = p" add ", written with root symbols, and evaluating square roots of small perfect squares and cube roots of small perfect cubes". |
+| docs/courses/math-grade-8/frame.md:110 | SOFT | standard wording | 8.EE.A.3 asks students to estimate very large or very small quantities; "comparing them" covers only "how many times as much". | Change "numbers as a single digit times a power of ten and comparing them" to "very large and very small quantities estimated as a single digit times a power of ten, and how many times as much one is than the other". |
+| docs/courses/math-grade-8/frame.md:107 | SOFT | standard wording | 8.SP.A.3 asks students to use a linear model's equation to solve problems; the cell says only "interpreted in context". The lesson 8 predictions in the source map (line 176) do this. | Change "a linear model's slope and intercept interpreted in context (8.SP.A.3)" to "a linear model's equation used to solve problems, its slope and intercept interpreted in context (8.SP.A.3)". |
+| docs/courses/math-grade-8/frame.md:97 | SOFT | model ledger | place-value-chart is "used again in Unit 8 (decimal expansions)", but m8-irrational-numbers lists only number-line as model_in. | Change the cell to "Unit 8 (decimal expansions, beside the number line)" or drop "Unit 8 (decimal expansions)"; leave the progression row as it is. |
+| docs/courses/math-grade-8/frame.md:37 and 180 | SOFT | clarity | Day 105 "rebuilds and assesses powers before volume". Unit 6 has 19 IM lessons and 4 days of our own (mid-unit assessment, respond day, assessment, respond day), so no day is set aside for this. The frame does not say which day type carries it: a respond day, or a 5-minute opening on an IM lesson day. With no day stated, it cannot be shown to fail on minutes. | Add to line 37: "day 105 is unit 6's mid-unit respond day" (or whichever day it is), so the minutes can be checked. |
+| docs/courses/math-grade-8/frame.md:119 | SOFT | wording | "a ten-minute untimed ... fluency station" reads as self-contradictory beside line 36 ("No tool shows a countdown timer"). | Change to "a fluency station of about ten minutes of class time, with no timer shown to students". |
+| docs/courses/math-grade-8/frame.md:177 and 180 | SOFT | layout | The day tallies for unit 4 (14) and unit 6 (23) sit on the "cut" rows (8.6.11 and 8.5.17, 18, 22), not on the "keep" rows for those units, unlike units 1 to 3, 5, 7 and 8. | Move "Unit 4: 10 IM + 4 ours ... = 14" to the 8.6 lessons 1 to 10 row, and "Unit 6: 19 IM + 4 ours ... = 23" to the 8.5 lessons 1 to 16, 19 to 21 row. |
+
+Counts: 0 FIRM, 8 SOFT.
+
+For the layer above: none.
+
+Checked:
+- frames.csv row (8 units, 160 days, 50 to 50 minutes, 5 a week, 32 weeks): 32 x 5 = 160. The frame agrees at lines 7, 12, 13 and 187: units 20 + 16 + 19 + 14 + 21 + 23 + 20 + 20 = 153, plus check days 1 + 1 + 2 = 4 and respond days 3, which is 7, for a total of 160. The unit tables and source map tallies agree: 17+3, 13+3, 14+5, 10+4, 16+5, 19+4, 16+4 and 16+4. The day ranges at lines 123 to 125 run 1 to 160 with no gap or overlap. scripts/frame.py check gives "frame math-grade-8: 0 failure(s)" with the note "8 units, 160 days (153 in units, 7 for checks and respond days)".
+- Minutes: a 45-minute IM lesson plus a 5-minute opening fills 50 minutes. The 10-minute readiness slots on days 1 and 92 sit on launch or respond days.
+- All 24 grade 8 rows are placed exactly once (3+2+3+3+2+5+2+4 = 24). No row of another grade is claimed as owned. Each unit's owned-standards column matches its rows' standard fields. The 36 codes (12 G, 13 EE, 5 F, 2 NS, 4 SP) are each owned once. The tilde codes on m8-linear-relationships (~8.F.B.4, ~8.F.A.3) are described as in use in unit 3 and owned in unit 6.
+- Order: no grade 8 row assumes another grade 8 row. Every assumes target is a grade 4, 6 or 7 row, so no unit order is forbidden. The unit 4 move needs only unit 3's lines.
+- Seams: all 21 assumed earlier rows are named, each against a grade 8 row that does assume it. Every hands_on target of every grade 8 row appears in the hand-off table, and m8-scientific-notation is correctly shown with no outgoing core row. The 44 high school rows that assume a grade 8 row agree with those hand-offs.
+- Models: the "new here" models (transformation, graph-of-function, scatter-plot, two-way-table) have no earlier-grade source in model_out. The "comes from" rows output or use the named models. place-value-chart is model_in of m7-decimal-expansion, checked twice.
+- Standards text: every cell was checked against data/standards/ccss-math-standards.txt: 8.G.A.1 to 5, 8.G.B.6 to 8, 8.G.C.9, 8.EE.A to C (7a, 7b, 8a to 8c), 8.F.A.1 to 3, 8.F.B.4 to 5, 8.NS.A.1 to 2 and 8.SP.A.1 to 4. 8.G.A.5 runs across units 1 and 2 and the frame says so.
+- Cluster weights match data/standards/ccss-math-focus.csv. Major work reaches about 75 percent of days (units 1, 2, 3, 5 and 7 give 96 days, plus most of units 6 and 8), above the 65 percent rubric line.
+- Practices: all eight MPs listed at lines 30 to 31 match the C3 column of each unit.
+- IM grade 8 lesson counts total 131: 17 + 13 + 14 + 16 + 22 + 11 + 16 + 16 + 6, checked from knowledge of the 1st edition. The 8.5 keep and cut lists sum to 22.
+- The course-level check reuse days (68, 114, 156) are the unit assessment days. The cross-subject leans on s8-gravity-mass and s8-growth-factors (8.SP.A.1) and on chem-conservation-mole (8.EE.A.4) match those rows. later.csv L15 exists as cited.
+
+Not checked: scope and sequence, days.csv, unit plans, days. The IM lesson contents (for example the account-balance task in IM 8.3.14, and which 8.5 lessons IM marks optional) were not checked against IM pages, because the source store is not mounted here. The receiving-unit numbers of Algebra I and Geometry frames were not checked, nor were the other courses' day numbers.
+
+<!-- read-hashes {"frame:math-grade-8": {"docs/courses/math-grade-8/frame.md": "4a52cb2c40764310"}} -->

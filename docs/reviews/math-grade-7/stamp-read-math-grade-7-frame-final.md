@@ -1,0 +1,34 @@
+STATUS: PASS
+Line: frame math-grade-7 (trusted final read)
+
+I read docs/courses/math-grade-7/frame.md in full against its frames.csv and course-list.csv rows, all 23 grade 7 rows of data/progressions/math.csv (with the grade 4 to 6 rows they assume and the grade 8 and high school rows that assume them), CCSS grade 7 text, ccss-math-focus.csv, the math lens, RUBRIC-MATH-K8.md and AGENTS.md "Reads and stamps". I found no hard fault. Every count, day range, ownership claim, cluster weight and hand-off checks out, so the frame passes with soft notes only.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+| --- | --- | --- | --- | --- |
+| docs/courses/math-grade-7/frame.md:11, :35, :169 | SOFT | minutes stated | Line 11 says an IM lesson needs a period of at least 45 minutes. Day 1 holds a kept IM 7.1.1 plus the hook plus a 10-minute readiness check, which leaves at most 40 minutes for the lesson (50 - 10). The frame gives no budget for that day, unlike the two merge rows (5 + 30 + 5 + 5 = 45 and 5 + 15 + 15 + 5 + 5 = 45). Day 122, which holds lesson 1's continued part, IM 7.7.2 and the m4-additive-angles rebuild, has the same gap. The cite key "ms-teacher-guide" appears in no ledger in the repo. | Add the budget to the 7.1 keep row and the 7.7 split row, for example "Day 1: hook and IM 7.1.1 in 40 minutes, no opening practice, 10-minute readiness". Or soften line 11 to "is designed for about 45 minutes", as the grade 6 frame does, and point the cite to its BASE-TEXTS.md entry. |
+| docs/courses/math-grade-7/frame.md:35 | SOFT | readiness vs retrieval | m5-add-sub-unlike is assumed by m6-divide-fractions, and m5-shape-hierarchy by m6-surface-area-nets. Under the one-hop use rule in sequence-write.md, both count as last used in grade 6, so they would get retrieval in grade 7, not readiness. The frame follows the progression rows' own re-entry notes, and an extra readiness check does no harm. | Add a clause such as "m5-add-sub-unlike and m5-shape-hierarchy keep a readiness check by their progression rows' re-entry notes, though grade 6 rows assume them." |
+| docs/courses/math-grade-7/frame.md:110 | SOFT | content wording | The 7.NS.A.2b entry names "division with signs and -(p/q) = (-p)/q". It leaves out that every quotient of integers with a nonzero divisor is rational, the p/(-q) form and interpreting quotients in context. The owning row (m7-rational-multiply-divide) covers all of these. | Write "division with signs: a quotient of integers with nonzero divisor is rational, -(p/q) = (-p)/q = p/(-q), quotients read in context (7.NS.A.2b)". |
+| docs/courses/math-grade-7/frame.md:113 | SOFT | content wording | The unit 8 content names 7.SP.C.7a and 7.SP.C.7b but not the parent 7.SP.C.7 clause: compare model probabilities with observed frequencies and explain a poor fit. m7-probability-models covers it. | After "(7.SP.C.7b)", add "; comparing a model with observed frequencies and explaining a poor fit (7.SP.C.7)". |
+| docs/courses/math-grade-7/frame.md:32 | SOFT | fluency list | "7.NS.A.1 to 7.NS.A.3" names 7.NS.A.3, which is real-world problem solving. The usual grade 7 fluency list is 7.NS.A.1 and 7.NS.A.2 (signed arithmetic) plus 7.EE.B.4a. In the CCSS text, only 7.EE.B.4a says "fluently". | Change it to "7.NS.A.1 and 7.NS.A.2 and 7.EE.B.4a". |
+| docs/courses/math-grade-7/frame.md:10 | SOFT | wording | "Every unit has an end-of-unit assessment window and one response allocation". The next sentence gives units 2, 4, 5 and 6 a second respond day after their mid-unit assessment, so "one" can read as a contradiction. | Write "one response allocation after its end-of-unit assessment". |
+| docs/courses/math-grade-7/frame.md:19, :152 | SOFT | major-work line | Counting the major-cluster units alone (2, 4, 5, 6) gives 4/8 units and 93/160 days (58%), under the rubric's 65% line. Reaching 65% depends on connected minutes in units 1, 3, 7 and 8, which the frame leaves to the scope and sequence. The frame makes no false claim, because it asks that unestablished numerators be named, but the risk is real. | None needed in the frame. The scope and sequence read should check the three-way count. |
+
+Counts: 0 FIRM, 7 SOFT.
+
+For the layer above: none. A note only, not a fit problem: the re-entry notes for m7-rational-add-subtract and m7-triangle-conditions say their grade 5 rows are assumed "across grade 6 on purpose". But m6-divide-fractions assumes m5-add-sub-unlike, and m6-surface-area-nets assumes m5-shape-hierarchy. The owner may want to reword those notes.
+
+Checked:
+- Unit count 8, days 160 = 153 in units (12+21+11+22+23+27+18+19) + 7 course-level days (1+1+2 check, 3 respond), 50 minutes, 5 a week, 32 weeks: matches frames.csv (8, 160, 50, 50, 5, 32) and the course-list row.
+- Day ranges in the Cross-subject section, unit tables, source map, course-check table and every day number cited (45/46, 68, 71, 119/120, 121, 122, 126, 132, 136/137, 146, 154, 155, 158/159/160) agree with each other.
+- Source map: IM grade 7 has 145 lessons (13+15+11+16+17+23+17+20+13), and every lesson has a decision. Per-unit arithmetic: 10+2, 15+6, 9+2, 16+6, 17+6, 23+4, 16+2, 16+3. Merge budgets sum to 45 minutes. Check sessions sum to 40 minutes.
+- Ownership: each of the 23 grade 7 rows is placed exactly once. The owned codes are exactly the 43 grade 7 CCSS codes in data/standards/ccss-math-standards.txt. No other grade's row owns a grade 7 code, and each unit's owned-standards list matches its rows.
+- `assumes` chain: no grade 7 row assumes another grade 7 row, so the unit order is unconstrained. All assumed rows are grades 4 to 6 and are named in the Seams table.
+- Hand-offs: every "Handed on" row matches the rows that assume the m7 row (checked both ways). Grade 8 unit numbers match the grade 8 frame's Units table. Science 7 day ranges match the science 7 frame.
+- Every skill id in the frame exists in the progressions at the stated grade. Cross-subject leans match the rows' cross_subject columns.
+- Cluster weights match ccss-math-focus.csv. The practice placement summary matches the C3 column. The unit 8 example arithmetic holds (12/40 = 0.3; 180 of 600; 225 of 750; 45 more). The IM 7.3.1 diagonal claim is correct (perimeter = 2 * sqrt(2) * d; area = d^2 / 2).
+- Standards coverage: each listed code checked against the stated content and the CCSS text.
+- `python -X utf8 scripts/frame.py check`: "frame math-grade-7: 0 failure(s)", note 8 units, 160 days (153 in units, 7 for checks and respond days).
+
+Not checked: scope and sequence, days.csv, unit plans, days (including data/plans/math-grade-7/source-map.csv), the social studies 7 day ranges, and the ms-teacher-guide source itself (it is in the external source store).
+
+<!-- read-hashes {"frame:math-grade-7": {"docs/courses/math-grade-7/frame.md": "e0eaaf33e81d4328"}} -->
