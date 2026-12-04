@@ -106,9 +106,9 @@ top down.
       day or stamped file changed, so no key read reopened. Left: the 15 activity-card keys (order, touch cards,
       park pond and the like) answer cards that have no item row; converting them needs new practice item rows.
       Next course only after Lemay looks at the pilot.
-   2. **Shared word list, the other bands.** Science K-2 is seeded (band k2, 130 rows, later.csv L130). Seed 3-5, 6-8 and
-      9-12 the same way (course ledger term rows plus the Word Wall, one sense per word, light check), then math K-2.
-      Word marks still go into a day only at its next edit or read.
+   2. **Shared word list, the other bands: done 2026-12-04.** Bands 3-5, 6-8, 9-12 and math K-2 are seeded from the
+      ledger term rows marked student_word yes (1,465 rows in all, later.csv L130). Courses with no yes rows yet get
+      rows when their term rows are judged. Word marks still go into a day only at its next edit or read.
 
 ## How to start
 
