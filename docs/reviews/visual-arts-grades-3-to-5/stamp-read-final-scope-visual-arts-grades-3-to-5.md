@@ -1,0 +1,39 @@
+STATUS: PASS
+Line: scope visual-arts-grades-3-to-5 (trusted final read, align up)
+
+I read scope-and-sequence.md (208 lines) and days.csv (192 rows) in full against the green frame, the frames.csv row, the va grade 3 to 5 progression rows, the arts lens, STANDARD.md 3.4 and the APPROACH sections. The structure, ids, checks, school days and once-a-week counts all match the frame, and I found no FIRM fault. The SOFT items are stale For the lead entries, unit titles that drift from the frame, and a few rows that should repeat an option that already sits on an earlier row.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+| --- | --- | --- | --- | --- |
+| docs/courses/visual-arts-grades-3-to-5/scope-and-sequence.md:204 | SOFT | stale lead item | For the lead 1 says the frame's year-end check cells still repeat the end items. The frame's Course-level checks table (frame.md:282, 284, 286) already has the comparison, fairness and standard-tested forms. | Drop item 1, or reword it to "Done: the frame's year-end cells now match this scope (frame.md Course-level checks)." |
+| docs/courses/visual-arts-grades-3-to-5/scope-and-sequence.md:206; data/plans/visual-arts-grades-3-to-5/days.csv:56 | SOFT | stale lead item | Item 3 says the frame's unit 4 row still links the winter count to media arts and does not mention Hine's music link. The frame (frame.md:330) now says both. Day 55's note still points to this item. | Drop item 3. In day 55's note, replace "a planned link to media arts 3 to 5 is stale (see For the lead)" with "no link to media arts (media arts 3 to 5 unit 12 dropped the winter count)". |
+| scope-and-sequence.md:32, 43, 55, 66, 91, 102, 113, 149, 160 (titles) and 34, 45, 57, 68, 93, 104, 115, 151, 162 (questions) | SOFT | drift from frame | Nine unit titles and most compelling questions differ from the frame's Units table. Examples: "Art detectives" vs "Art detectives in the studio", "Invented worlds" vs "Growing an idea", "Seeing freshly" vs "Places that matter, eyes that judge". What is taught does not change. | Use the frame's unit titles and compelling questions word for word. |
+| data/plans/visual-arts-grades-3-to-5/days.csv:169 (day 168) and :174 (day 173) | SOFT | own-life option on the row | Day 168 has a child draw places or objects that matter to them (VA:Cr2.3.5a). Day 173 makes a work from those labels (VA:Cn10.1.5a). Neither row repeats the public or invented option. Day 166 carries it, so this is SOFT. | Add "; a public or invented place is marked the same" to the notes of day 168 and day 173. |
+| scope-and-sequence.md:157 | SOFT | own-life option in scope line | Unit 11's Sensitivity line says places that matter are "invited, never required" but does not name the public or invented option marked the same (frame unit 11, day 166). | After "invited, never required" add ", with a public or invented place marked the same". |
+| scope-and-sequence.md:121 | SOFT | own-life option in scope line | Unit 8's Sensitivity line leaves out the public or invented tradition option, marked the same. Day 121 and the frame carry it. | After "no child explains their own family's culture or religion" add "; a public or invented tradition is marked the same". |
+| scope-and-sequence.md:41 | SOFT | once-a-week observations | Observations for VA:Cr2.2.3a are put on sessions 12 and 13. The frame puts them on the last two making days, which on this path are sessions 13 and 14-16. On the full path they fall on days 14 and 15. | Change to "Observations for VA:Cr2.2.3a run on sessions 13 and 14-16 (the last two making sessions), and in session 18 for any child not yet seen." |
+| scope-and-sequence.md:76, 111, 64 (and 191) | SOFT | tight merged sessions | Some once-a-week sessions are very tight. Unit 4 session 1-4 and unit 7 session 1-4: set-up 3 + retrieval 10 + clean-up 3 = 16, which leaves 24 minutes for two or three works (and in unit 7 a step-card demonstration). Unit 3 session 4-6 holds the grounds walk, the map and the box-model demonstration. Line 191 says no merge has been shown to fit yet. Each one can still run, so none is FIRM. | In each Once-a-week line, name which part becomes the next session's five-minute opener. Examples: unit 4, the Bayeux work card moves to the opener of session 5-6; unit 7, the building-sketch drill (day 102) moves to the opener of session 5-6. |
+| data/plans/visual-arts-grades-3-to-5/days.csv:29 (day 28) | SOFT | wording | The goal says the partner talk is "not a new card", but the note says "the card's turn-taking rules are shown anyway". The frame's Tools list a partner talk card. | Replace "(not a new card)" with "(on the partner talk card)". |
+
+Counts: 0 FIRM, 9 SOFT.
+
+Checked:
+- days.csv: 192 rows, and each year has 60 unit days plus 2 checks and 2 respond days. Unit day counts are 18/16/14/12, 16/16/14/14 and 16/18/14/12, in the frame's order. These match frames.csv (12 units, 192 days, 40 minutes, 2 a week, 96 weeks).
+- Every unit's codes are exactly the frame's owned ids. Each year claims only its own 15 ids (.3a, .4a, .5a), and every id is assessed in its own unit's "end" rows. Every progression row's ids are placed in its grade's year.
+- No ladder gaps. Every assessed id was taught on an earlier non-check day of its unit. The course checks sample ids taught earlier that year.
+- Every school_day matches the scope's formula. The checks fall on course days 35/36 and 51/52 (weeks 18 and 26) in year 3, 33/34 and 49/50 (weeks 17 and 25) in year 4, and 35/36 and 51/52 (weeks 18 and 26) in year 5. The scope's school days 87, 127, 242, 282, 407 and 447 match.
+- The course check codes and forms match the frame's Course-level checks table. The 17 sampled and 28 carried codes add to 45.
+- Check-day minutes: 3+5+15+12+4 = 39. Product-only checks (days 33, 95, 161): 3+10+20+4 = 37. The two-check once-a-week session: 3+25+8+4 = 40. Shorter sessions: 29. No paint, ink or clay on any check day.
+- Once-a-week session counts are 9/8/6/5, 8/8/6/6 and 8/9/6/5, and each year adds up to 32 with the checks in the frame's weeks. No merge drops a critique, revision or respond day.
+- Making-day observations sit on the last two making days in units 1, 5 and 9 (days 14-15, 76-77, 140-141), with the unit 5 gate on day 71. Kept cards are made on the last making days.
+- Cn10 rows: unit 3's Cn10 is a walk on the school grounds (class-shared). Day 121 (unit 8) carries the public or invented tradition option. Unit 11's Cn10 rows build on day 166's option and the school-grounds walk.
+- Retrieval: every unit's day 2 retrieves the right rows from one grade back, day 167 retrieves m4-symmetry (which exists in math.csv), and the same-year warm-ups on days 21, 43, 90, 103, 122, 150 and 171 match the scope.
+- Shorter-path fold days are all Fluency days.
+- Safety rules (blunt scissors in year 3, the gate before pointed tools, adult-only blades, no heat, washable ink, allergy check) are consistent with the frame.
+- Works and facts: Bearden 1971, Catlett 1952 at the AIC, Rousseau about 1907, Hamzanama, Pissarro 1897, Lawrence 1940-41, Bayeux, van Gogh 1889, WPA 1936-43, Chicano Park 1973, Canaletto, Qingming, Mogao, Rivera 1935, Merian 1705, Iznik, Qian Xuan, Morisot 1872/1874, Hine, Moran, Hazoume born 1962. All are consistent with the frame. I checked Te Taiao (opened May 2019) and Catlett's Sharecropper at the AIC by web search. The scope and days.csv contain no URLs.
+- Scripts: frame.py check reports 0 failures for this course. frame.py calendar, stale.py check and check_safety.py print no line naming this course.
+
+Not checked:
+- unit plans, sections and days pages (below; align up)
+
+<!-- read-hashes {"ss:visual-arts-grades-3-to-5": {"data/plans/visual-arts-grades-3-to-5/days.csv": "f81636022ea09ed7", "docs/courses/visual-arts-grades-3-to-5/scope-and-sequence.md": "9b714b4671b6eaf2"}} -->
