@@ -699,3 +699,5 @@ frame:math-grade-3,docs/courses/math-grade-3/frame.md,07a599d9694885ec,2026-12-0
 prog:math:3,data/progressions/math.csv#3,0510c8868ee400fe,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-3-delta.md,Claude final read,pass,,,,,
 frame:math-grade-2,docs/courses/math-grade-2/frame.md,693300e2efa22b03,2026-12-04,docs/reviews/math-grade-2/stamp-read-math-grade-2-frame-final.md,Claude final read,pass,,,,,
 frame:math-grade-4,docs/courses/math-grade-4/frame.md,cb655a9f5a845dcc,2026-12-04,docs/reviews/math-grade-4/stamp-read-math-grade-4-frame-final.md,Claude final read,pass,,,,,
+prog:math:4,data/progressions/math.csv#4,6887c04d0bee1ca9,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-4-delta.md,Claude final read,pass,,,,,
+prog:math:8,data/progressions/math.csv#8,372136139ab58882,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-8-delta.md,Claude final read,pass,,,,,
