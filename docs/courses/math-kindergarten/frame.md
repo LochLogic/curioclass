@@ -166,7 +166,7 @@ within a unit are set in each subject's scope and sequence; a named bridge cover
 | ssk-goods-services-money (social studies) | K.CC.B.5, count tokens to pay a price | Units 1, 2 | By week 9 | Its unit 6 store is about week 28: prices 1 to 5 tokens; no coins (coin values are grade 2, 2.MD.C.8) |
 | ek-word-relationships (ELA) | K.MD.B.3, sorting objects into categories | Unit 2 | About week 8 | Its unit 1 (about week 3) sorts toys by one attribute and says which group has more by matching, with no counting beyond that |
 | sk-weather-watch, sk-living-needs (science) | K.MD.B.3, sort and count each group | Unit 2 | About week 8 | Weather (its unit 2, about week 6) comes first: picture squares in rows compared by length, counted with the teacher. Living things (its unit 4, about week 17) come after this unit |
-| sk-push-pull, sk-ramp-design, sk-sun-warms, sk-shade-design (science) | K.MD.A.2, compare two things directly | Unit 3 | About weeks 12 and 13 | Push and pull (week 2) and ramps (about week 11) come first and run on science's bridge: "farther" and "faster" compared two at a time by tape marks, no numbers. Warmer and cooler (about week 22) come after this unit |
+| sk-push-pull, sk-ramp-design, sk-sun-warms, sk-shade-design (science) | K.MD.A.2, compare two things directly | Unit 3 | About weeks 12 and 13 | Push and pull (week 2) and ramps (about week 11) come first and run on science's bridge: use tape marks where the balls stop to see which went farther. To see which went faster over a short distance, start two matching balls together at the same line and watch which reaches a nearby finish line first. Neither comparison needs numbers. Warmer and cooler (about week 22) come after this unit |
 
 ## For the lead
 
