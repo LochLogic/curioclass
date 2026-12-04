@@ -711,3 +711,5 @@ prog:math:8,data/progressions/math.csv#8,cfd7bd91309ad9bd,2026-12-04,docs/review
 frame:math-grade-7,docs/courses/math-grade-7/frame.md,e0eaaf33e81d4328,2026-12-04,docs/reviews/math-grade-7/stamp-read-math-grade-7-frame-final.md,Claude final read,pass,,,,,
 frame:math-grade-8,docs/courses/math-grade-8/frame.md,4a52cb2c40764310,2026-12-04,docs/reviews/math-grade-8/stamp-read-math-grade-8-frame-final.md,Claude final read,pass,,,,,
 prog:math:9,data/progressions/math.csv#9,41eb0e4505e6489f,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-9-delta.md,Claude final read,pass,,,,,
+frame:algebra-ii,docs/courses/algebra-ii/frame.md,dfe92f03b2975c33,2026-12-04,docs/reviews/algebra-ii/stamp-read-algebra-ii-frame-final.md,Claude final read,pass,,,,,
+prog:math:11,data/progressions/math.csv#11,7630d34023b4db86,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-11-delta.md,Claude final read,pass,,,,,
