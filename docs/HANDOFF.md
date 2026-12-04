@@ -1,12 +1,12 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-03 (Codex paused after the rubric rewrite; Arts and Music frames at final read). The reasons behind decisions are in the decision log,
+Where the work stands and what to do next, as of 2026-12-04 (all math frames green; Codex paused; PC tidied). The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
-## State now (re-baselined 2026-12-03)
+## State now (re-baselined 2026-12-04)
 
 The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and
 [reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md).
@@ -28,21 +28,22 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   noindex, unlisted). Stage by stage has one cell per read unit (PR #354). It needs no hand refresh; the Desk itself
   still does.
 - **Arts and Music chain** (AGENTS.md, "Course chain"; Gemini writes and reads, Claude final-reads). All 20
-  progression slices are green (19 carried, Music 3 to 5 final-read PASS in PR #366). Frames: Gemini's reads landed
-  in PRs #357 to #378; 15 frames are ready for Claude's final read, and 5 failed Gemini's read and are open for its
-  fix (media arts K to 2, 3 to 5 and 9 to 12, theater 3 to 5 and 6 to 8). `chain.py queue --final` lists the ready
-  ones. The arts lens Cn10 line and the VA 6 to 8 frame's Benin fact landed in PR #356; the same Benin wording in VA
-  6 to 8 scope-and-sequence.md (line 86) and days.csv (day 65) waits until that frame is green.
-- **Codex: paused 2026-12-03, rubric rewritten.** Round one (Dec 3, 07:02 to 11:14 Denver) ran with auto re-read
-  (PR #392): fix PRs #393 to #428, 29 progression re-reads, 0 PASS. Cause: the progression rubric failed a slice for
-  any course-page mismatch and fresh readers never converged. PR #436 rewrote it: layers align up (AGENTS.md), a
-  progression read fails only on a hard fault in its own rows, course-page mismatches go under "For the lower
-  layers", and lower reads flag "For the layer above" as owner calls. Science K got a Claude final read (PASS, branch
-  `lead/final-reads-progressions`). STOP, STOP-FIX and STOPPED.txt are in place; CurioReads-prog, -other and CurioFix
-  are disabled; hold.txt holds the plan lines and second-round re-reads. Before a restart: set aside
-  _scratch/codex-night/failed.txt (its fail counts are from the old rubric and would flag slices at 3), and get
-  Lemay's typed OK in the thread. The Dec 2 burn results are in
-  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/); branch `lead/fix-progx-science` is kept.
+  progression slices and all 20 frames are green (PRs #366, #444, #448). Scopes: Music 3 to 5 and VA 3 to 5 green
+  (PR #457); the other 18 are with Gemini on issue #456, which also carries the Theater 9 to 12 frame's Laterna Magika
+  fix (premiered Brussels, Expo 58). The VA 6 to 8 Benin wording (scope line 86, days.csv day 65) is fixed at the scope.
+- **All progressions are green** (PR #439, under the "layers align up" rubric of PR #436).
+- **Math frames: all 15 green** (2026-12-04). Codex read and fixed each frame on the PC, at most 3 rounds, then
+  Claude's final read (PRs #460, #467, #475, #486, #489, #499, #507, #511). Final reads still failed 5 of 15 frames
+  after Codex's rounds, on hard faults Claude then fixed, so the final read stays. Open items, other-layer findings and
+  accepted SOFTs: [reviews/math-frames-open-items-2026-12-04.md](reviews/math-frames-open-items-2026-12-04.md).
+- **Codex: paused 2026-12-04, PC tidied.** Scheduled tasks left, all disabled: CurioMathFrames (driver
+  _scratch\codex-math-frames\driver.py) and three older CurioClass-Codex tasks (removal offered to Lemay). The Dec 1 to 4 run records are archived in
+  S:\CurioClass-archive\codex-night-2026-12-01to04\; the Dec 2 results stay in
+  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/). Local-only key-read work was pushed as
+  `lead/sci4-u03-keyread-rescue` and `lead/ss4-u03-keyread-rescue` (check against main when the work reaches key
+  reads). Held on the PC: write-ela and write-math (1 uncommitted file each), the reports and rubric worktrees.
+  The PC's Remote Control session idles after each turn, so every run step lives in the scheduled driver; Codex writes
+  reports with apply_patch (PR #490). Any restart needs Lemay's typed OK in the thread.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Writing lanes** stay off; top down only after the reset.
@@ -87,26 +88,12 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); PRODUCTION-PATH.md is the record of why the core was planned
 top down.
 
-1. **Arts and Music frames.** Claude final-reads the 15 ready frames (`chain.py queue --final`), filed from a cloud
-   session with `stamp.py accept --final`; Gemini fixes and re-reads the 5 failed ones. Each green frame opens its
-   scope; fix the VA 6 to 8 Benin wording once that frame is green.
-2. **One more Codex week, then the rollout** (Lemay, 2026-12-02). After the reset, Codex runs top down through the
-   runner script (night_reads.py v5, project shared files, RUN-v5.md), with no GitHub issue steps outside Arts and
-   Music; Claude does the final reads outside the gate. Small pools, about 4 workers, no lanes, no supervisor; pause
-   if usage passes about 70 percent before mid-week; run fixes beside reads from the start and size readers to what
-   fixes and re-reads can absorb. Order:
-   1. Lemay's typed OK. Then, from S:\CurioClass with nothing running, the one-time bootstrap (the PC's `_scratch`
-      copies predate pc_sync.py): `git fetch origin main && git show origin/main:scripts/codex-night/pc_sync.py >
-      _scratch\codex-night\pc_sync.py && python -X utf8 _scratch\codex-night\pc_sync.py --install`. It sets local
-      edits aside (generated files reset, the rest stashed), fast-forwards main and copies every runner script and
-      wrapper from scripts/codex-night/ (pools at 2 workers). From then on every pool wrapper runs pc_sync.py first and
-      starts only on a checkout at origin/main. Then remove `STOP` and enable the tasks.
-   2. Re-read every progression a fix PR changed (rereads-pending.txt in the night folder, plus v89 and v90), then
-      re-run the open fix lines (progx science from `lead/fix-progx-science`, the lines open in fix-prs.txt), the 9
-      unread progression lines (SEL 9 to 12, health and PE K to 8) and the 17 open triage lines.
-   3. A subject's scope reads start only once its progression is green.
-   After that week: roll the open-issue workflow and the gate-enforced final read out to every subject, opening only
-   each course's workable layer and carrying the existing greens over.
+1. **Arts and Music scopes.** Gemini fixes and re-reads the 18 scopes on issue #456; Claude final-reads each ready
+   one (`chain.py queue --final`, filed from a cloud session with `stamp.py accept --final`).
+2. **Frames for the other core subjects** (science, ELA, social studies), on Lemay's go: the math pattern (Codex on
+   the PC, two frames at a time, at most 3 read-fix rounds, then Claude's final read, about 130K tokens a high school
+   frame). Frame fixes stay in the frame's folder (scripts/codex-night/fix_pool.py). After that: roll the open-issue
+   workflow and the gate-enforced final read out to every subject (`chain.ON`, PR #452), carrying the greens over.
 3. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
 4. **Science grade 2:** draw the three cards in issue #353, blind-read them, restamp.
