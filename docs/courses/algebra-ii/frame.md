@@ -22,7 +22,7 @@ Course `algebra-ii` (catalogue id `algebra-2`), grade 11 (data/courses.csv lists
 
 ### Picked up from Algebra I and Geometry, and earlier returns
 
-Algebra I threads usually skip Geometry and reopen here with readiness; the verified ledger identifies actual grade 10 teaching and assessment exceptions and same-year retrieval. Geometry hands on trigonometry, radians, the unit circle, scaling with roots, transformations as rules and sample spaces directly (next course). Random sampling returns from grade 7 since grade 7 and is rebuilt.
+Algebra I threads usually skip Geometry and reopen here with readiness; the verified ledger identifies actual grade 10 teaching and assessment exceptions and same-year retrieval. Geometry hands on trigonometry, radians, the unit circle, scaling with roots, transformations as rules and sample spaces directly (next course). Random sampling, last used in grade 7, is rebuilt.
 
 | Handed on (row, course) | Picked up here (unit, row) | Kind of handoff |
 |---|---|---|
@@ -188,7 +188,7 @@ Physics' own math leans (A-CED.A.4, F-IF.B.6, S-ID.B.6, alg1-writing-equations-c
 4. **Elective owners.** Algebra II owns (+) F-IF.C.7d and Geometry owns (+) S-CP.B.8. Of the elective (+) codes and subcodes, Precalculus owns 42 in algebra, functions, geometry, and number and quantity. Statistics owns ten in S-CP and S-MD. Calculus owns G-GMD.A.2. The individual owners are recorded in data/progressions/math.csv. The Seams table lists the direct handoffs.
 5. **High school focus.** The high school rubric was filed on 2026-11-15 (L25). The scope and sequence records 4,095 qualifying minutes out of 6,490 counted instructional minutes, or 63.10 percent. Unit plans check the planned allocations against the minutes of actual tasks.
 6. **The accelerated path.** Settled 2026-11-14 (Cory: not now): parked in data/plans/later.csv L15. If it opens later, Algebra II falls in grade 10 and the grade 11 Physics lean (unit 6) becomes a later-year lean.
-7. **F-IF.C.9 revisits and A-CED.A.1 are settled.** F-IF.C.9 stays owned by Algebra I and is revisited here inside existing days (base lessons Alg2.2.10, Alg2.4.15, Alg2.6.17) with one item on the year-end check; A-CED.A.1's rational case is taught in unit 2 and its exponential case finished in unit 4. No day change.
+7. **F-IF.C.9 revisits and A-CED.A.1 are settled.** F-IF.C.9 stays owned by Algebra I and is revisited here as a Curio Class task added to existing days (base lessons Alg2.2.10, Alg2.4.15, Alg2.6.17, which do not include it) with one item on the year-end check; A-CED.A.1's rational case is taught in unit 2 and its exponential case finished in unit 4. No day change.
 8. **Course id.** The mapping is already explicit in data/plans/frames.csv: course algebra-ii, catalog_id algebra-2. Keep the folder/course id and catalogue id in their existing roles when generating links; no rename is needed.
 
 ## Source map
