@@ -2592,3 +2592,10 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   Gemini's chained pull requests (#357 to #378) waited for hours. Workers with write access turn on auto-merge when
   they open a pull request and file reads that are ready together in one pull request. Edited in place:
   CONTRIBUTING.md (steps 7 and "Filing a read").
+
+## 2026-12-04: Stable ids, facts in CSV rows (Lemay, in chat)
+
+- Published ids are never renamed or reused, only retired; facts live in CSV rows, not only in prose. Cheap now and
+  keeps later exports, cross-subject concept ids, local versions and student results open. Generated keys from
+  items.csv are to be tried later on one course; the sensitivity table is parked. Edited in place: AGENTS.md
+  ("Rules that bind every job").
