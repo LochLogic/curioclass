@@ -211,7 +211,7 @@ the making and labeled during it, so it is scored as a plan.
   day 106 and labeled day 110) and day 115 (talk items TH:Cn10.1.1a, TH:Cn11.1.1a). Respond day 116.
 - Candidate (a third object-theater work by a living maker from Africa or Asia): dropped. Both traditions studied are
   living, and the unit has one making day already; a third work would cut the rehearsal.
-- Once-a-week path, 7 sessions: 1 (105, 106), 2 (107, 108, 109), 3 (110, 111), 4 (112, 113), 5 showing (114), 6
+- Once-a-week path, 7 sessions: 1 (105, 106), 2 (107, 108, 109), 3 making (110, with its 6-minute clean-up), 4 (111, 112, 113: rehearsal, critique, revision), 5 showing (114), 6
   teacher's table (115), 7 respond (116).
 
 ### Unit 8. Stories from our community
