@@ -9,17 +9,30 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-10-12.
 
-
-## Day 10 cards: one place, two times
+## Card notes
 
 - Pair 10: the morning 81, the afternoon 98, the afternoon is warmer.
-- Spoken: card 10a. A touch on 10b or 10c has no register letter: record "not yet seen", and the unit 1 recording repair follows.
 
-## Day 11 cards: the swing set and two pretend days
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-- Spoken (invented for practice): pair 11a. Pair 11b changes the place as well as the time: no register letter, record "not yet seen", or "shown with help" once keep, change, watch is said back.
-- Spoken (invented for practice): the left square. "Both days" is error A; the right square is read the wrong way round (not yet seen, no letter).
+## Day 10
 
-## Day 12 cards: Pip's pretend picnic table
+- **X10**: Which time was warmer. Only this question is answered by the pair of pictures; the other two ask about times the pictures do not show.
+  - Wrong: Touches the card about last year. (no letter, asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows)
+  - Wrong: Touches the card about next week. (no letter, asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows)
 
-- Spoken (invented for practice, a pretend picnic table): no, this table was cooler in the afternoon. "Yes, afternoons are warm" is error A; a bare "yes" with no reason has no letter (ask again with the two marks pointed out).
+## Day 11
+
+- **X11a**: The plan with the same swing set at both times: the place is kept and only the time changes.
+  - Wrong: Touches the swing set in the morning and the pond in the afternoon. (no letter, changes the place as well as the time; no register letter fits, record not yet seen, or shown with help once keep, change, watch is said back)
+- **X11b**: The left square: its afternoon dot has rays and its morning dot is plain, so the afternoon was warmer. The right square is the other way round.
+  - Wrong: Says on both days the afternoon was warmer. (error A, states the rule from the first square and does not read the second)
+  - Wrong: Points to the right square. (no letter, reads the dots the wrong way round; no register letter fits, record not yet seen, or shown with help once the two squares are laid side by side)
+
+## Day 12
+
+- **X12**: No: this table was cooler in the afternoon, so it does not say every table is warmer then.
+  - Wrong: Touches yes and says afternoons are warm. (error A, gives the rule in place of the marks)
+  - Wrong: Touches yes and gives no reason. (no letter, a guess at which picture; ask again with the two marks pointed out; no error A follows unless a rule is said)
+
+<!-- end keys -->

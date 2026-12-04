@@ -9,13 +9,20 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-40-43.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 40
 
-- Spoken 40a: the flowers stay, and bees can still visit. "Nothing is left", or "the same on both spots", is error J.
-- Spoken 40b: it leaves the flowers and the bees. "I like it" is error I.
+- **X40a**: The wildflowers stay, and bees can still visit them: a rack on the paved corner leaves them. Saying nothing is left, or that it is the same on both spots, is error J.
+  - Wrong: Says nothing is left, or that it is the same on both spots. (error J, ignores the pictured difference in what is left)
+- **X40b**: Spot 1 (the paved corner), because the flowers and the bees stay. Saying I like it is error I.
+  - Wrong: I like it. (error I, a liking offered as the reason)
 
-## Day 43 (section exit, response, not scored)
+## Day 43
 
-- Spoken 43a: the ground, now covered with leaves. "Nothing changed because plants cannot change things" is error G.
-- Spoken 43b: a claim naming the tree and a picture, such as "I think the tree covered the ground with leaves, because I saw leaves under it." "Only people change places" is error H.
+- **X43a**: The ground, now covered with leaves. Saying nothing changed because plants cannot change things is error G. This exit is response and is not scored.
+  - Wrong: Says nothing changed because plants cannot change things. (error G, misses a plant change)
+- **X43b**: A claim naming the tree and a picture, such as I think the tree covered the ground with leaves, because I saw leaves under it. Saying only people change places is error H. Not scored.
+  - Wrong: Only people change places. (error H, leaves plants and animals out of the changes)
+
+<!-- end keys -->

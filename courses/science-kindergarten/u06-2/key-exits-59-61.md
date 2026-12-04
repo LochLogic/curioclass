@@ -9,13 +9,20 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-59-61.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-## Day 59: two corners, before and after
+## Day 59
 
-- Spoken 59a: the first corner (two against four). Touching the second is a miscount, recounted with a partner, no letter.
-- Spoken 59b: "Both went down, even without a reminder; we cannot tell it was only the reminder." "The reminder did it, the numbers went down" is error E.
+- **X59a**: The first corner: two wrappers, against four at the second. Touching the second corner is a miscount with no stated belief; it is recounted with a partner and has no letter.
+  - Wrong: Touches the second corner. (no letter, a miscount with no stated belief; recounted with a partner, no letter)
+- **X59b**: Both went down, even without a reminder, so we cannot tell it was only the reminder. Saying the reminder did it because the numbers went down is error E. Saying the reminder had no effect is also not the key.
+  - Wrong: The reminder did it, the numbers went down. (error E, takes a smaller count as proof of cause)
 
-## Day 61 (section exit, response, not scored): a spilling bin
+## Day 61
 
-- Spoken 61a: the grown-up closing the lid. Paper tucked under the shrubs is error C.
-- Spoken 61b: "If we ___, then less paper reaches the water." "A nice border shows people what to do" is error D.
+- **X61a**: The grown-up closing the lid. Not scored. The paper tucked under the shrubs is error C.
+  - Wrong: Touches the paper tucked under the shrubs. (error C, moves the harm to living things)
+- **X61b**: If we close the lid, then less paper reaches the water. Not scored. Saying a nice border shows people what to do is error D.
+  - Wrong: A nice border shows people what to do. (error D, takes decoration for the action)
+
+<!-- end keys -->

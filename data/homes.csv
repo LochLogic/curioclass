@@ -49,6 +49,7 @@ data/plans/*/ledger.csv,source,course runs,ledger.py check,what was taught when;
 data/plans/*/days.csv,source,course runs,plan.py check,
 data/plans/*/items.csv,source,course runs,plan.py check,
 data/plans/*/wrongs.csv,source,course runs,plan.py check,
+data/plans/*/key-pages.csv,source,lead,keypages.py check,which items each teacher key page answers; the page's answers are built from items.csv (one-source pilot)
 data/plans/*/parts.csv,source,course runs,plan.py check,
 data/plans/*/materials.csv,source,course runs,plan.py check,
 data/plans/*/handbacks.csv,source,course runs,plan.py check,

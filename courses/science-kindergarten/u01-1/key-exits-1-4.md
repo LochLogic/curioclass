@@ -9,19 +9,32 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-1-4.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-## Day 1 cards: the cushion
+## Day 1
 
-- Spoken: card 1a. Wrong 1b or 1c is error C (the motion begins with no touch).
+- **X1**: The card where the hand touches the cushion. The teacher scribes any wonder the child adds; no correct cause is asked for beyond the touch.
+  - Wrong: It slid by itself. (error C, leaves out the touch)
+  - Wrong: Touches the card with the hand held away. (error C, the motion begins with no touch)
+  - Wrong: Touches the cushion alone with the curved arrow. (error C, the motion begins with no touch)
 
-## Day 2 cards: two prams
+## Day 2
 
-- Spoken: the push is what changes; the same pram, start or way is kept. Wrong is error A (a different pram, or nothing kept).
+- **X2**: The push is what changes (gentle, then harder); the same pram, start and way are kept.
+  - Wrong: Use the big pram for the hard push. (error A, changes the pram as well as the push)
+  - Wrong: Says what changes but names nothing kept the same. (no letter, names nothing kept; no register letter fits without a proposed extra change, record not yet seen)
 
-## Day 3 cards: pulling and pushing
+## Day 3
 
-- Spoken: the harder pull, the farther stop. A child who says a pull does not move the wagon is error B.
+- **X3**: The harder (stronger) pull moved it farther: its stopping place is farther from the same start.
+  - Wrong: Says the gentle pull moved it farther. (no letter, reads the two stopping places the wrong way round; no register letter fits, record not yet seen, or shown with help once the strips are laid side by side)
+  - Wrong: A pull does not move the wagon. (error B, no link from a pull to motion)
 
-## Day 4 cards: the tray and the gap
+## Day 4
 
-- Spoken: the broom, on the side, at the bend. Wrong is error D (the box near the path) or F (a different ball).
+- **X4**: The broom touched the ball's side at the bend, so it turned toward the X.
+  - Wrong: The box near the path turned it. (error D, a near object, not touching, is named as the cause)
+  - Wrong: Says the ball turned by itself. (no letter, names no touch; no register letter fits, record not yet seen)
+  - Wrong: Says a different ball turned toward the X. (error F, a different object offered in place of a push direction)
+
+<!-- end keys -->

@@ -9,23 +9,34 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-55-58.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-## Day 55: a paved corner and a puddle
+## Day 55
 
-- Spoken 55a: four marks, one for each paper scrap. A mark for a bottle, or a scrap marked twice, is a miscount, recounted with a partner, no letter.
-- Spoken 55b: an arrow from a scrap toward the puddle, the grass, the fence or another place in the picture. "It stays where it fell" is error A.
+- **X55a**: Four marks, one for each of the four paper scraps. A mark for a bottle, or a scrap marked twice, is a miscount with no stated belief and is recounted with a partner, no letter.
+  - Wrong: Makes six marks, counting the bottles too. (no letter, a miscount with no stated belief; recounted with a partner, no letter)
+- **X55b**: An arrow from one scrap toward the puddle, the grass strip, the fence or another place in the picture. Saying it stays where it fell is error A.
+  - Wrong: Says it stays where it fell. (error A, treats the first place as permanent)
 
-## Day 56: a school fair
+## Day 56
 
-- Spoken 56a: land, the bare soil; water, the pond (touching the bag floating in it is also accepted); air, the hazy air behind the bus; living things, the duck. Touching the bus itself instead of the haze is shown with help, no letter.
-- Spoken 56b: any feasible action that keeps litter or harm out of the pond. "Put the wrappers in the shrubs, that keeps them safe" is error C.
+- **X56a**: Land: the bare rutted soil. Water: the pond; touching the bag floating in it is also accepted. Air: the hazy air behind the bus. Living things: the duck. Each child is asked one part. Touching the bus itself instead of the haze is shown with help and has no letter.
+  - Wrong: Asked for air, touches the bus. (no letter, takes the vehicle for the haze; shown with help, no letter)
+- **X56b**: Any feasible school action that keeps litter or harm out of the pond, such as a helper who picks up after lunch or a lid on the bin. Putting the wrappers in the shrubs to keep them safe is error C.
+  - Wrong: Draws the litter pushed into the shrubs and says that keeps it safe. (error C, moves the harm to living things)
 
-## Day 57: a classroom corner
+## Day 57
 
-- Spoken 57a: the part the chosen action changes: the three cups on the floor (pick-up), the half-used sheets (reuse), or the cups and sheets the school bin takes (recycle). The gap behind the cupboard, as a place to put the litter, is error C.
-- Spoken 57b: "If we ___, then ___" naming an affected part. If the class chose to reuse paper, "reusing paper does not change how much new paper we need" is error B.
+- **X57a**: The part the class's chosen action changes: the three cups on the floor (pick-up), the half-used sheets (reuse) or the cups and sheets the school bin takes (recycle). Touching the gap behind the cupboard as a place to put the litter is error C.
+  - Wrong: Touches the gap behind the cupboard. (error C, moves the harm out of sight)
+- **X57b**: If we do the chosen action, then less of one affected part is harmed: land, water, air or a living thing. If the class chose to reuse paper, saying that reusing paper does not change how much new paper we need is error B.
+  - Wrong: Reusing paper does not change how much new paper we need. (error B, misses the resource link)
 
-## Day 58 (section exit): bottles by a puddle
+## Day 58
 
-- Spoken 58a: fewer bottles beside the puddle in the second drawing. Saying the puddle changed is shown with help, no letter.
-- Spoken 58b: an arrow from the action to less harm to the water or the living things near the puddle. "Every bottle goes to be recycled everywhere" is error F.
+- **X58a**: There are fewer bottles beside the puddle in the second drawing. Saying the puddle changed is shown with help and has no letter.
+  - Wrong: Says the puddle changed. (no letter, looks at the water, not the bottles; shown with help, no letter)
+- **X58b**: An arrow from the action to less harm to the water or the living things near the puddle. Saying every bottle goes to be recycled everywhere is error F.
+  - Wrong: Says every bottle goes to be recycled everywhere. (error F, assumes every place collects the same things)
+
+<!-- end keys -->
