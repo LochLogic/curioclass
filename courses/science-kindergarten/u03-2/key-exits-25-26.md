@@ -9,13 +9,23 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-25-26.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-## Day 25 (two questions)
+## Day 25
 
-- Spoken 25a: 25a, the box standing. A touch on the wide shelf is error B.
-- Spoken 25b: one thing to look at on the box or the shelf, such as how far the box hangs over the edge, or how wide the shelf is. "Build a shelf now" is error A. A question about something else is not an error: record not yet seen, or shown with help after a prompt.
+- **X25a**: The box standing on the shelf: what the people want. The wide shelf is a fix, not the want.
+  - Wrong: Touches the wide new shelf. (error B, a favorite fix is named in place of the want)
+- **X25b**: Any thing to watch or look at on the box or the shelf, such as how far the box sits over the edge or how wide the shelf is.
+  - Wrong: Says build a shelf now. (error A, builds before finding out)
+  - Wrong: Asks about something that has nothing to do with the box. (no letter, record not yet seen, or shown with help after a prompt; the question goes on the not-on-this-page card)
 
-## Day 26 (two questions)
+## Day 26
 
-- Spoken 26a: did not, because the tractor ended outside the square. A yes, "the guide is neat and strong", is error E.
-- Spoken 26b: the place where the guide touches the tractor. A spot before the touch, near the guide, is error D.
+- **X26a**: The guide did not do what Pip wanted: the tractor ended outside the barn square, so the wanted result was not shown.
+  - Wrong: Says the guide did what Pip wanted. (error E, lets the look of the guide outweigh the result)
+  - Wrong: Says the guide is neat and strong. (error E, ignores the result picture)
+  - Wrong: Says it did not, with no picture as the reason. (no letter, no reason from the result; no register letter fits, record shown with help once the picture is pointed to)
+- **X26b**: The place where the card guide touches the tractor.
+  - Wrong: Touches a spot before the touch, near the guide. (error D, places the turn before the contact)
+
+<!-- end keys -->

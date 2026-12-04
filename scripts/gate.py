@@ -96,6 +96,7 @@ def shared():
     return [('frame', ['scripts/frame.py', 'check']), ('index-reports', ['scripts/index.py', '--reports']),
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
             ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
+            ('keypages-check', ['scripts/keypages.py', 'check']),
             ('plan-links', ['scripts/plan_facts.py', 'links']),
             ('page-length', ['scripts/page_length.py'])]   # report only: pictures that may print long, never FAIL   # homes.py check runs inside index-reports (the layout report)
 

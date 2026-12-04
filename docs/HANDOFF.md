@@ -100,9 +100,12 @@ top down.
 5. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 6. **At the pause after the math frames** (Lemay, 2026-12-04; background in the thread "Assess alignment to K-12
    architecture papers"):
-   1. **One source for answers, pilot on science K.** Turn the 39 key-*.md pages into item rows in
-      data/plans/science-kindergarten/items.csv and build the key pages at build time; where a key and its day disagree,
-      the key is changed to agree. Measure the effort before any other course.
+   1. **One source for answers, pilot on science K: done 2026-12-04.** 24 of the 39 key pages (every exit and
+      assessment key) are built from items.csv and wrongs.csv by scripts/keypages.py (map: data/plans/
+      science-kindergarten/key-pages.csv; gate: keypages-check). Only card notes stay hand-written. No item row,
+      day or stamped file changed, so no key read reopened. Left: the 15 activity-card keys (order, touch cards,
+      park pond and the like) answer cards that have no item row; converting them needs new practice item rows.
+      Next course only after Lemay looks at the pilot.
    2. **Shared word list, the other bands.** Science K-2 is seeded (band k2, 130 rows, later.csv L130). Seed 3-5, 6-8 and
       9-12 the same way (course ledger term rows plus the Word Wall, one sense per word, light check), then math K-2.
       Word marks still go into a day only at its next edit or read.

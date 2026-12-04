@@ -9,9 +9,17 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exit-19.
 
-
-## Items
+## Card notes
 
 - Page: afternoon storms with strong gusty wind and little rain.
-- 19a spoken: card 1. A touch on card 2 is error E.
-- 19b spoken: so children are somewhere safe when the storm comes. "Wait for thunder and then get ready" is error F. Not scored.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 19
+
+- **X19a**: When might outdoor play be unsafe: the page tells about later in the day, not about last week.
+  - Wrong: Touches the card about last week. (error E, asks the forecast about the past)
+- **X19b**: So children are somewhere safe when the storm comes. Saying the school waits for thunder before getting ready is error F. This exit is response and is not scored.
+  - Wrong: Says the school waits for thunder and then gets ready. (error F, waits for the danger before getting ready)
+
+<!-- end keys -->
