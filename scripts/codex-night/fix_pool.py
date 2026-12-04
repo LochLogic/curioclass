@@ -608,6 +608,12 @@ No em dashes. Write "Curio Class" in full. When the file is written, stop.
 """
 
 
+def frame_home(source):
+    """docs/courses/<course>/ for a frame fix line (source frame-<course> or frame-<course>-r<N>), else None."""
+    m = re.match(r'^frame-(.+?)(?:-r\d+)?$', source)
+    return 'docs/courses/%s/' % m.group(1) if m else None
+
+
 def allowed_files(reports, align=True, owner=()):
     """Files named in the Edit and Ripple lines of the align findings (align=True) and of the decided owner findings
     (owner: {(triage tag, finding number)}), repository-relative with forward slashes."""
@@ -699,6 +705,11 @@ def run_fix(tag, row, k, resume=False):
     else:
         scope = ('Apply every finding whose verdict is "align", and the owner findings decided below (if any). Skip '
                  'every other owner finding, and every stale and disagree finding.')
+    home = frame_home(source)
+    if home:
+        scope += (' This is a course frame fix: make Edit and Ripple changes only under %s. A Ripple or Edit in any other '
+                  'file (another course, the course\'s data/plans files, a progression or its parts) is not made: list it '
+                  'under "Ripple left" with the reason "outside the frame\'s home".' % home)
     owner = ''
     if dec_lines:
         owner = ('\nOwner decisions (from the lead, for the owner). Each names a triage report tag, a finding number and '
@@ -746,6 +757,9 @@ def run_fix(tag, row, k, resume=False):
                  'gate repair passes below handle it.)\n')
     # guard: revert anything outside the allowed files or on a forbidden path
     allowed = allowed_files(reports, align=True, owner=decided)
+    home = frame_home(source)
+    if home:                                     # a frame fix stays inside its course folder (Codex math frames run)
+        allowed = {f for f in allowed if f.startswith(home)}
     changed = [ln[3:].strip().strip('"') for ln in git(wt, 'status', '--porcelain').stdout.splitlines()]
     changed = [c for c in changed if not c.startswith('_scratch/')]
     reverted = []
