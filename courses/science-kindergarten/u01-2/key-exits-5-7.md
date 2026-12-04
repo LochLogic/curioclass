@@ -9,15 +9,24 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece cards-exits-5-7.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-## Day 5 cards: two toy buses
+## Day 5
 
-- Spoken: it began to roll when it was touched. Wrong is error D (it moved before the touch); "nothing happened" is not yet seen.
+- **X5**: The bus that sat still began to roll (it moved) when the rolling bus touched it.
+  - Wrong: The second bus rolled when it saw the first bus. (error D, puts the cause before the touch)
+  - Wrong: Says nothing happened to the bus sitting still. (no letter, leaves out that a bump can start a resting object; no register letter fits, record not yet seen; shown with help only if, once the touch card is placed, the child says the bus started at the touch)
 
-## Day 6 picture: the try
+## Day 6
 
-- Spoken: one change, how hard the pull is (which way does not test Pip's claim); the sled, start and way kept; the gentle-pull try kept. Wrong is error A (two changes) or E (the try thrown away).
+- **X6**: One thing changes, how hard the pull is (which way does not test the claim); the same sled, start and way are kept, and the gentle-pull try is kept too.
+  - Wrong: Says Pip changes the sled and the pull. (error A, changes two things, so the test is not fair)
+  - Wrong: Throw away the gentle-pull try, Pip was right. (error E, drops a result that disagrees with the guess)
 
-## Day 7 cards: two ropes
+## Day 7
 
-- Spoken: it did not move; the gentle pull left it at the start tape. Wrong is error E (says it moved, passing over the try that stayed at the start) or A.
+- **X7**: It did not move: the gentle pull left the loaded cart at the start tape. The harder pull moved it only a short way.
+  - Wrong: Says the loaded cart moved on the gentle pull, like the empty cart. (error E, passes over the gentle try that did not start the loaded cart)
+  - Wrong: Says the loaded cart needs a different rope. (error A, changes the object as well as the pull)
+
+<!-- end keys -->
