@@ -3,7 +3,9 @@
 The chain is stated once in docs/CONSOLIDATION-PLAN.md ("Words: from the days"): a word is planned by skill in the
 progressions, introduced on a day in the course ledger (`term` rows), and defined for students here.
 
-No new features until its first real user (later.csv L129, L130; close review, 4.L row 8 (e)).
+First real user (Lemay, 2026-12-04): the science K-2 seed, band k2, 130 rows drawn from the course ledgers' term rows
+and the Word Wall (later.csv L130). Definitions there had a light check, not a full read. Marks go into a day only when
+that day is next edited or read, so no green day reopens for a word.
 
     data/plans/vocabulary.csv   sense, word, band, definition, fun_fact, fun_fact_source, status, from
         sense            the word plus a meaning tag, lower case with hyphens: cell-biology, cell-table, family-arts
@@ -261,8 +263,8 @@ def self_test():
     assert grades('k-2') == ['k', '1', '2'] and grades('6-8') == ['6', '7', '8'] and grades('K') == ['k']
     assert band('science-grade-2') == 'k2' and band('math-grade-4') == '35'
     assert 'cells' in forms('cell') and 'cell' in forms('cells')
-    t = 'Plants are made of [[word:cell-biology|cells]] and [[word:root-plant]].'
-    assert render(t, 'science-grade-2') == 'Plants are made of cells and root.'   # no rows yet: plain text
+    t = 'Plants are made of [[word:zzcell-selftest|cells]] and [[word:zzroot-selftest]].'
+    assert render(t, 'science-grade-2') == 'Plants are made of cells and zzroot.'   # no row: plain text
     assert not SENSE.match('Cell_biology') and SENSE.match('cell-biology')
     print('vocabulary self-test: all passed')
     return 0
