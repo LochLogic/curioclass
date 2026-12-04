@@ -133,6 +133,14 @@ Every cross_subject lean of the 28 rows, and every lean from another subject ont
 
 Chemistry's other math leans (A-CED.A.4; S-ID.B.6; S-ID.C.7; S-ID.C.9; F-LE.A.1c, alg1-writing-equations-constraints) are Algebra I codes taught the year before; they need retrieval only.
 
+### English language development and social and emotional learning, grade 9
+
+| Partner row and timing | Algebra I work available | Worked example if the partner course comes first |
+|---|---|---|
+| g9-ma-explain, English language development unit 3, days 43 to 60 (weeks 9 to 12) | Unit 2, weeks 4 to 10: alg1-equation-reasoning and alg1-linear-equation-graphs. The partner starts during the last four days of unit 2. Unit 3 supplies fitted lines in weeks 10 to 12. | Show that 2x + 3 = 11 gives 2x = 8 and x = 4. On the graph of y = 2x + 3, (4, 11) verifies the result. Ask the student to explain each step. |
+| g9-ma-argue, English language development unit 5, days 84 to 99 (weeks 17 to 20) | Unit 3, weeks 10 to 12: alg1-correlation-causation is already taught. Unit 5, weeks 17 to 22: alg1-linear-vs-exponential runs alongside the partner unit. | Compare outputs 2, 4, 6 with 2, 4, 8 at equal input steps. The first adds 2 and the second doubles. If two quantities rise together, that observation alone cannot tell which caused the change. |
+| g9-rds-check-facts, social and emotional learning unit 5, first used in session 46 (week 23 at two meetings a week) | Unit 1, weeks 1 to 4: alg1-data-displays supplies comparison of distributions. | Supply two dot plots for wait times in minutes, with dots at 2, 3, 4 and at 3, 4, 5. Both include 3 and 4, so the claim that every wait in the second group is longer fails. |
+
 ### Earlier years (retrieval only)
 
 | This course needs (row, unit) | The lean | Taught by |
