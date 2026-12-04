@@ -213,7 +213,7 @@ sequence.
 
 | Base unit | Base lessons | Curio Class unit | Decision | Reason |
 |---|---|---|---|---|
-| 2.1 Adding, Subtracting, and Working with Data | 1 to 11, 13 to 18 (6, 17, 18 optional) | 1 | Keep | Center days 6 and 17 practice fluency and compare problems; lesson 18 is the class survey |
+| 2.1 Adding, Subtracting, and Working with Data | 1 to 11, 13 to 18 (6, 17, 18 optional) | 1 | Keep | Lesson 1.6 practices addition and subtraction within 10 or 20 and addition within 50. Lessons 1.13 to 1.16 move from comparing bars to solving Compare stories with tape diagrams. In 1.17, students count collections, then choose arithmetic or graphing practice. Lesson 1.18 is the class survey. |
 | 2.1 | 12 (Center Day 2, optional) | none | Cut | Optional practice cut for time. Lesson 1.12 practices graphing, addition and subtraction within 10 or 20, and addition within 50. Its games move into warm-ups. |
 | Ours | 1 lesson | 1 | Ours | Compare problems with opposite language, to proficiency |
 | 2.2 Adding and Subtracting within 100 | 1 to 16 (4, 10, 15, 16 optional) | 2 | Keep all | Center days practice the fluency target 2.NBT.B.5; lesson 16 is a two-step problem day |
@@ -228,6 +228,6 @@ sequence.
 | Ours | 2 lessons | 7 | Ours | Subtracting across a zero; comparing two written methods |
 | 2.8 Equal Groups | 1 to 5, 7 to 12 (5 optional) | 8 | Keep | Lesson 5 (patterns with odd and even) sets up grade 3 patterns |
 | 2.8 | 6, 13 (center days, optional) | none | Cut | Optional practice cut for time. Move skip-counting and addition and subtraction within 1,000 into warm-ups. The kept lessons teach 2.OA.C.3, C.4 and 2.G.A.2 in full. |
-| 2.9 Putting It All Together | 1 to 13 | 9 | Keep all | The unit as written |
+| 2.9 Putting It All Together | 1 to 13 | 9 | Keep all | Keep all 13 lessons in order. Use a fictional or school map in 9.3, observe the story product on day 159, and open day 160 with response. |
 
 Totals: 146 base lessons, 139 placed, 7 cut; 6 Curio Class lessons; 8 separate assessment days; unit 9 embeds its closing observation and response in the last two of its 13 lessons. Seven course-level check/respond days bring the total to 160.
