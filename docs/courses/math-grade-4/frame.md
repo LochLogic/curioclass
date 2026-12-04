@@ -20,12 +20,12 @@ Course `math-grade-4` (catalogue id `math-k8`), grade 4, draft frame, written 20
   rows are the contract; each unit names the rows it owns. Math has no check set: the standard is used as written.
   The C3 column names the unit's practices; the "Check set adds" column names, as candidates, the Progressions check
   for the unit (the rows cite the Progressions documents by page) and one extension for students ready for more. Eureka Math is a reference for sequence and models only, never copied.
-- **Major work.** Count once by minutes on major-cluster codes over instructional minutes, excluding assessment
-  and respond days. The single figure and day-level task ledger are in the scope and sequence, Focus; older unit-
-  and day-share estimates are retired. Unit 1 earns no credit simply for preparing equivalence. Supporting work
-  counts only for an identified major-code task and exit on that day. Units 6 to 9 must report actual major-code
-  minutes at unit-plan stage, and all units reconcile to that ledger. The current reservation is close to the
-  required line; it is not a measured classroom result.
+- **Major work.** The scope and sequence reserves 5,100 major-code minutes out of 7,620 on 127 days as an instructional planning measure.
+  The course target is at least 6,240 major-code minutes, 65 percent of all 9,600 class minutes (160 days at 60 minutes).
+  Count each minute of grade 4 major-code work once, including work during assessments, response and mixed teaching and assessment days. Unit 1 earns no credit simply for preparing equivalence. A supporting lesson
+  earns credit only for minutes on its identified major-code task and exit. Units 6 to 9 must report actual major-code
+  minutes at unit-plan stage, and all units reconcile to the day-level ledger. The four course check days budget 175 major-code minutes and their four response days reserve at least 180 more.
+  Together with the 5,100 minutes on the 127 days, that accounts for at least 5,455 planned minutes. Tally the remaining 25 days and state the full numerator before judging proximity to 6,240.
 - **Base text.** Illustrative Mathematics K-12, 1st edition, grade 4 (CC BY 4.0), adapted into our days with a
   credit line on each (docs/sources/BASE-TEXTS.md; the store is S:\CurioClass-sources\illustrative-math\grade-4, and
   its scripted lesson list im-g4-lessons.csv). Its order is kept; the source map at the end places every lesson. Only
@@ -189,8 +189,8 @@ Earlier-grade leans: none of grade 4's rows lean on another subject's earlier gr
 1. **Time a day.** Settled 2026-11-14 (Cory: yes, as picked): 160 days of about 60 minutes, the base text's lesson
    length;
    the scope and sequence marks which activity in each lesson can move to the next day for a shorter block.
-2. **The major-work line.** Use the single instructional-minute calculation and day-level ledger in the scope and
-   sequence. Supporting preparation alone earns no credit; unit plans preserve named major-code tasks and check
+2. **The major-work line.** Use 5,100 of 7,620 minutes as an instructional planning measure. For the course comparison, report the full major-code numerator over 9,600 minutes.
+   Also list which units and lessons address major work and give each count out of its total, including assessments in both calculations. Supporting preparation alone earns no credit. Unit plans preserve named major-code tasks and check
    their actual minutes, especially in units 6 to 9.
 3. **Unit edges that differ from the base text (item level, settled here).** Its unit 3 section C (tenths and
    hundredths) joins its unit 4 section A (decimals) as unit 4; its unit 6 is split at division; its units 7 and 8
@@ -226,7 +226,7 @@ throughout. Decisions: keep, split (one base lesson over multiple days), merge (
 | 4.6 | 13 to 24 | 8 | keep | Section C multi-digit division, D problem solving with large numbers |
 | 4.6 | 25 (optional, Paper Flower Decorations) | none | cut | An application day; multistep problems close unit 8 |
 | 4.7 Angles and Angle Measurement | 1 to 15 | 9 | keep and merge | 1 and 2, 3 and 4 each taught in one day (15 lessons in 13 days); 13, 14 and 15 keep a day each, since 14 and 15 carry the equation work of 4.MD.C.7. The 1 and 2 day keeps a short describe-and-draw task, the vocabulary sort and selected drawing; the 3 and 4 day keeps the parallel and intersecting lines investigations and selected drawing |
-| 4.7 | 16 (optional, Guess the Figure) | none | cut | A game day; the major-work line is tight in grade 4 |
+| 4.7 | 16 (optional, Guess the Figure) | none | cut | An optional game outside the 160-day plan |
 | 4.8 Properties of Two-dimensional Shapes | 1 to 5, 7, 8 | 9 | keep | Classifying, symmetry, and two lessons finding unknown lengths with fractions (practice for unit 3); joined to 4.7 as one unit |
 | 4.8 | 6 (optional, All Kinds of Attributes), 9 (optional, Symmetry in Action), 10 (optional, Ways to Find Angle Measurements) | none | cut | Practice days for additional work; time goes to major work |
 | 4.9 Putting It All Together | 1 and 2 (merged), 3, 4, 5, 6, 7 and 8 (merged), 9 | Course level (year review) | merge | Nine lessons in seven days: fractions, whole-number operations, multiplication and division problems. The 1 and 2 day keeps fraction multiplication, addition and subtraction tasks; the 7 and 8 day keeps the comparison and remainder-interpretation problems, with lesson 7's country cost tables replaced by prices of school items in two named towns |
