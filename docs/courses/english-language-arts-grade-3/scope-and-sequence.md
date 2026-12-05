@@ -144,7 +144,7 @@ There is no readiness check on day 80 or 81: grade 2 rows are retrieved inside t
 
 Social studies claim-and-evidence work was taught in its unit 1 by school day 24, before this unit. Day 98 still teaches ELA's opinion/reason structure directly. The series must have one author and recurring characters; the five-chapter book 2 selection must support all three comparison dimensions. The optional independent classic is optional, never evidence that all students read book 1. The contemporary conflict is handled gently and previewed by the teacher.
 
-Candidate cells: keep 2a through book 1 read whole on days 81 to 92, commissioned near the lower end of the frame's length range, about 10,000 to 12,000 words; keep 2j through the explicit speaking model on day 108, rehearsals and the split performances on days 117 to 119. Cost: the existing twelve reading days and presentation lessons, no extra day. The whole book's actual complexity and reading time remain unverified until it is written.
+Candidate cells: keep 2a through book 1 read whole on days 81 to 92, commissioned near the lower end of the frame's length range, about 10,000 to 12,000 words; use the book-recommendation discussions on days 98 and 106 for 2j. Listen for a student answering a peer's reason with a detail from the book. The whole-book reading uses twelve scheduled days, and the discussions use existing book-recommendation lessons. The whole book's actual complexity and reading time remain unverified until it is written.
 
 ## Unit 4. Water around the world
 
