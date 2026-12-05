@@ -39,6 +39,6 @@ Not checked: scope and sequence, days.csv, unit plans, days. Also the cross-grad
 ## Fixed and re-checked
 - FIRM, frame.md:148: check 1's day 2 now holds a cold literary-nonfiction passage of about 500 to 700 words with three or four questions, recorded as the unscored entry observation (about 15 minutes), then the timed analytic paragraph (about 30 minutes): 45 of 50 minutes. Lines 11, 144 and 148 now agree.
 - SOFT, frame.md:140 (safety wording) also applied: "The literary argument weighs the feud, the adults' choices and chance; no task asks whether the suicides were right or justified as a choice."
-- For the layer above: the e9-rl-range-scaffolded note was corrected under the standing OK for note fixes (see stamp-read-prog-ela-9-delta.md). The other three row-note suggestions stay logged here.
+- For the layer above: the e9-rl-range-scaffolded note was corrected under the standing OK for note fixes (see stamp-read-prog-english-language-arts-9-delta.md). The other three row-note suggestions stay logged here.
 `frame.py check`: 0 failures. Status flipped to PASS.
 <!-- read-hashes {"frame:english-language-arts-grade-9": {"docs/courses/english-language-arts-grade-9/frame.md": "d356da7bb9857fe7"}} -->
