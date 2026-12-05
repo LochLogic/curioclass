@@ -1,0 +1,5 @@
+STATUS: PASS
+Line: prog ela 1 (Claude delta re-check after a note fix)
+
+e1-inflections said the base text's order puts "plural -s first in cycle 4". The repository's lesson-by-lesson source map (data/plans/english-language-arts-grade-1/source-map.csv, cycle 2 lessons 7 and 8) shows the base text reads plural and action -s in cycle 2; cycle 4 is where Curio Class makes plural -s the focus. The note now reads "The base text introduces plural -s in grade 1 cycle 2 with words such as pans. Curio Class adds each ending as the base words it fits are taught (plural -s first in cycle 4, ...". Raised on all three Codex reads of the grade 1 frame (t203#6, t205#2, t208#5) and confirmed by the frame's Claude final read; fixed under Lemay's standing OK for note fixes. What the row requires is unchanged. RIPPLE: source-map.csv:168-172, days.csv:22-26, s01.md:373-377, scope-and-sequence.md:88, ela-texts.csv:65 and texts/g1-u1-cr4.md:16 align at their own reads.
+<!-- read-hashes {"prog:ela:1": {"data/progressions/ela.csv#1": "3c14baf4b8f5a419"}} -->
