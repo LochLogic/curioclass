@@ -53,7 +53,7 @@ A grade 11 taker sits each readiness check with the class; rows last used in Che
 
 **Readiness:** day 1, last ten minutes after the hook, on bio-biodiversity-math, bio-ecosystem-stability-change and bio-population-carrying-capacity; repair in day 2's first 15 minutes.
 
-**End-of-unit assessment, two end days.** The field sampling report (CUR-ENV.1, CUR-ENV.2) is drafted on day 13; pairs argue a Park Grass prediction on day 14 and close the question board on day 15, and written feedback comes back at the end of day 15, two nights after the draft; day 16 is the revision lesson, and the revised report is scored. Day 17 is the sitting on an unseen long-term grassland experiment (CUR-ENV.3). The frame names the sitting for the last day; it sits on day 17 so the response, day 18, stays inside the unit. Day 18 responds to both once, then gives unit 2's readiness check.
+**End-of-unit assessment, two end days.** The field sampling report (CUR-ENV.1, CUR-ENV.2) is drafted on day 13; pairs argue a Park Grass prediction on day 14 and close the question board on day 15, and written feedback comes back at the end of day 15, two nights after the draft; day 16 is the revision lesson, and the revised report is scored. Day 17 is the sitting on an unseen long-term grassland experiment (CUR-ENV.3). It sits on the unit's last teaching day, before its respond day, as the frame sets, so the response, day 18, stays inside the unit. Day 18 responds to both once, then gives unit 2's readiness check.
 
 **Candidates settled, both kept, no days added.** The planning element (individual and collaborative, deciding kind, amount and accuracy of data) is day 2 and days 4 to 5. The nature of science element (diverse methods) is day 9, revisited on day 12.
 
@@ -73,7 +73,7 @@ A grade 11 taker sits each readiness check with the class; rows last used in Che
 
 ## Unit 3. The water you drink
 
-**Days 34 to 51, weeks 7 to 11, 18 days.** About 400,000 people around Toledo were told not to drink their tap water in August 2014. Section 3.1 (days 34 to 39) follows the nutrients: cycles as stocks and flows (35), the watershed part-lesson (36), blooms, low oxygen and why some blooms make toxins that boiling does not remove (37), Lake Erie's load against bloom size (38) and a predicted load cut (39). Section 3.2 (days 40 to 44) teaches the tests and the tolerance index in class before the stream day (42) so field time is for sampling, then scores the stream (43). Section 3.3 (days 45 to 51) turns to supply: where water comes from and flow toward wells (45), the Aral Sea (46), treatment and its failure points (47), and the whole Toledo chain on day 48, the model revision, with the bloom's toxin as the link that reached the taps.
+**Days 34 to 51, weeks 7 to 11, 18 days.** About 400,000 people around Toledo were told not to drink their tap water in August 2014. Section 3.1 (days 34 to 39) follows the nutrients: cycles as stocks and flows (35), the watershed part-lesson (36), blooms, low oxygen and why some blooms make toxins that boiling does not remove (37), Lake Erie's load against bloom size (38) and a predicted load cut (39). Section 3.2 (days 40 to 44) teaches the tests and the tolerance index in class before the stream day (42) so field time is for sampling, then scores the stream (43). Section 3.3 (days 45 to 51) turns to supply: where water comes from and how pumping draws a well down, from a well water-level record (45; flow toward wells is unit 5's part-lesson), the Aral Sea (46), treatment and its failure points (47), and the whole Toledo chain on day 48, the model revision, with the bloom's toxin as the link that reached the taps.
 
 **Readiness:** bio-carbon-cycle, chem-human-earth-systems and s7-human-impact-design on day 33; repaired on days 35 and 40.
 
@@ -99,7 +99,7 @@ A grade 11 taker sits each readiness check with the class; rows last used in Che
 
 **Days 70 to 85, weeks 14 to 17, 16 days.** Abandoned uranium mines remain on the Navajo Nation. Give a count only with a credited public release by the Nation. Section 5.1 (days 70 to 74) traces a mined material and its pathways, with the groundwater part-lesson (72), the leaching model (73, the model revision: the pathway model of day 70 gains speed and distance in sand) and a town's own waste (74: reduce, reuse, recycle, a lined and watched landfill, electronic waste). Section 5.2 (days 75 to 78) judges exposure and dose (75), dose-response, biomagnification and each pathway's own harm (76), cause against correlation in health studies (77) and who decides the cleanup (78). Section 5.3 (days 79 to 85) writes the evidence report, practices dose (80) and meets town waste again in a landfill leak case (83). Pathways come before risk because a dose needs a route; town waste sits with the material-tracing days; the decision day comes after the risk so the class knows what the choices weigh.
 
-**Readiness:** s7-resource-distribution (and, for a grade 11 taker, bio-sources-of-variation) on day 69; repaired on day 71. chem-nuclear-processes and bio-sources-of-variation are retrieval (71, 75).
+**Readiness:** s7-resource-distribution (and, for a grade 11 taker, bio-sources-of-variation) on day 69; repaired on day 71. chem-nuclear-processes and bio-sources-of-variation are retrieval (71, 76).
 
 **End-of-unit assessment, two end days.** The evidence report on one mine's pathway and risk (CUR-ENV.10, CUR-ENV.11) is drafted on day 79, feedback returns at the end of day 81, two nights later, and day 82 is the revision lesson; the revised report is scored. It is due school day 82, off ELA 12's check days 83 to 85. Day 83's practice case is a town landfill leak (a lined, watched landfill against an unlined one). Day 84 is the sitting on an unseen hazardous-waste case (Love Canal, its facts rewritten as our own items) with a prompt per part: the pathway, exposure and dose, a dose-response reading, a persistent substance moving up a food chain (a fish advisory item), how a lined and watched landfill would have changed the outcome, who bears the risk and one cleanup choice weighed. Day 85 responds to both once and gives unit 6's readiness check.
 
@@ -129,7 +129,7 @@ A grade 11 taker sits each readiness check with the class; rows last used in Che
 
 **Candidates settled, both kept, no days added.** Weighing alternative explanations is days 107 and 108; evaluating a solution on prioritized criteria and trade-offs is day 113.
 
-**Sensitivity:** days 104 and 111 (removal programs kill animals; released pets; students who keep reptiles).
+**Sensitivity:** days 104 and 111 (removal programs kill animals; released pets; students who keep reptiles); on days 114 and 116 each student privately chooses a removal or a habitat-restoration case, no reason asked, both scored on the same criteria.
 
 ## Unit 8. The hottest blocks
 
