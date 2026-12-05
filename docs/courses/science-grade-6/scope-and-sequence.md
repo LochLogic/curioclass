@@ -92,7 +92,7 @@ The source map identifies the condensed anchor and lessons 2, 3, 4, 5, 11, 14, 2
 
 **Calendar:** days 92 to 115, weeks 19 to 23, 24 days. Sections: 4.1 days 92 to 96, 4.2 days 97 to 101, 4.3 days 102 to 107, 4.4 days 108 to 112, 4.5 days 113 to 115. Base unit 6.4, lessons 1 to 14.
 
-A marine fossil on a rising mountain starts the inquiry. Earthquake, elevation and interior evidence develops plate and rock-process models together. Melting and new seafloor come before reconstructing older plate positions. Rock formations and fossils then supply relative order, and a scaled history makes sense of inland mountain belts and erosion. Day 113 explicitly links microscopic limestone dissolution and caves with larger landforms, water, ice and wind, slow change and sudden events. Day 114 finishes the rock cycle with compaction, deformation, uplift and erosion, driven by interior and solar energy. A complete cycle is never an opening prerequisite.
+Measurements of Mount Everest's changing height and position, compared with other mountains, start the inquiry; the exposed marine fossil near its summit waits for lesson 14 on day 114. Earthquake, elevation and interior evidence develops plate and rock-process models together. Melting and new seafloor come before reconstructing older plate positions. Rock formations and fossils then supply relative order, and a scaled history makes sense of inland mountain belts and erosion. Day 113 explicitly links microscopic limestone dissolution and caves with larger landforms, water, ice and wind, slow change and sudden events. Day 114 finishes the rock cycle with compaction, deformation, uplift and erosion, driven by interior and solar energy. A complete cycle is never an opening prerequisite.
 
 The four rows share evidence but carry distinct loads: mechanism, past plate movement, contrasting spatial and temporal scales, and relative-age explanation. The days therefore concentrate on coupled models and evidence analysis before the late timeline. Math rates and ratios are already available by days 51 and 59; ELA informative writing is available by day 86; social studies' timeline was taught on days 1 to 10. Days 96, 103, 111 and 112 retrieve these. If those subjects run late, use the frame's per-year multiplication, supplied timeline scale and local explanation frame inside those days.
 
@@ -179,12 +179,12 @@ The minute ledger below prevents a source lesson, original addition and response
 | 1 | 810 | 760 | 90 | 850 |
 | 2 | 1665 | 1555 | 145 | 1700 |
 | 3 | 1890 | 1740 | 160 | 1900 |
-| 4 | 1125 | 1100 | 100 | 1200 |
+| 4 | 1170 | 1100 | 100 | 1200 |
 | 5 | 945 | 835 | 165 | 1000 |
 | 6 | 1125 | 1025 | 125 | 1150 |
-| Total | 7560 | 7015 | 785 | 7800 |
+| Total | 7605 | 7015 | 785 | 7800 |
 
-The 200 course-level minutes are outside this unit ledger, giving the 8,000-minute year. The source reduction is 545 minutes; the original additions and response use 785, producing the frame's net 240-minute margin. This makes the condensations visible without claiming every original source minute survived.
+The 200 course-level minutes are outside this unit ledger, giving the 8,000-minute year. The source reduction is 590 minutes; the original additions and response use 785, producing the frame's net 195-minute margin. This makes the condensations visible without claiming every original source minute survived.
 
 The no-kit data paths must identify real observations and their sources; generated demonstration values must never be presented as measured. Use original descriptions and licensed or public-domain images, and place the required changed-adaptation credit on the eventual adapted lessons. The days name the safety controls needed for planning; unit and section plans still supply quantities, set-up, clean-up, protocols and the required safety and sensitivity reads.
 
