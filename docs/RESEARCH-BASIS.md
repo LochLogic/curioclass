@@ -175,7 +175,7 @@ Quality is assured by independent readers working from the top layer downward, s
 
 **Authors misjudge difficulty.** Preservice teachers with more advanced mathematics were more likely to treat symbolic equations as a prerequisite for story problems, "in contrast with students' actual performance patterns" ([Nathan and Petrosino, 2003](https://core.ac.uk/display/79899049)). An author's own sense of difficulty is not reliable evidence.
 
-**Automated readers are capable and biased.** Strong language-model judges reach "over 80% agreement" with human preferences, comparable to agreement among humans, while showing "position, verbosity, and self-enhancement biases" ([Zheng et al., 2023](https://arxiv.org/abs/2306.05685)). Models can recognize their own output, and that ability correlates with a preference for it ([Panickssery, Bowman and Feng, 2024](https://arxiv.org/abs/2404.13076v1)). Separating the writer from the final reader follows directly.
+**Authors cannot be their own final readers.** The blind spot that leads an author to misjudge difficulty also hides the author's errors from the author. A reader who did not write the work, and who judges it against the layer above rather than against the author's intent, catches what the author cannot. Separating the writer from the final reader follows directly.
 
 **Review proceeds in gated order.** Independent review of instructional materials establishes alignment before it considers usability (Section 4), which anchors every quality judgment to the purpose the materials serve.
 
@@ -312,8 +312,6 @@ Nickow, A., Oreopoulos, P., and Quan, V. (2020). [The impressive effects of tuto
 
 Northwestern University School of Education and Social Policy. (2020). [OpenSciEd releases free science teaching materials](https://sesp.northwestern.edu/news-events/sesp-news/2020/openscied-releases-free-science-teaching-materials.html).
 
-Panickssery, A., Bowman, S. R., and Feng, S. (2024). [LLM evaluators recognize and favor their own generations](https://arxiv.org/abs/2404.13076v1). arXiv:2404.13076.
-
 Pashler, H., et al. (2007). [Organizing instruction and study to improve student learning](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf). Institute of Education Sciences.
 
 Recht, D. R., and Leslie, L. (1988). Effect of prior knowledge on good and poor readers' memory of text. Journal of Educational Psychology, 80(1), 16-20. [Secondary account](https://en.wikipedia.org/wiki/Baseball_Study).
@@ -349,5 +347,3 @@ Wiggins, G., and McTighe, J. (1998). Understanding by design. ASCD. [Summary](ht
 Wiley, D. (2020). [Open educational resources: Undertheorized research and untapped potential](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703722). Educational Technology Research and Development.
 
 Woodward, J., et al. (2012). [Improving mathematical problem solving in grades 4 through 8](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/MPS_PG_043012.pdf). Institute of Education Sciences.
-
-Zheng, L., et al. (2023). [Judging LLM-as-a-judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). NeurIPS Datasets and Benchmarks.
