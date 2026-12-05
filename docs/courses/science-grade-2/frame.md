@@ -155,7 +155,7 @@ All eight go on to grade 3.
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| Course-level check, mid-year (week 20) | 5 | 2 | 1 | Days 57/58 sample previously taught parts from units 1 to 4 on fresh cases: day 57 develops an unfamiliar land/water model (2-ESS2-2), chooses and combines water-source information including solid/liquid states (2-ESS2-3), and argues from heating/cooling and attempted-return records (2-PS1-4). Day 58 explains fast/slow events from several sources (2-ESS1-1), analyses both strengths and weaknesses of two barriers for the same problem (K-2-ETS1-3), and chooses a material from length-only data for a new erosion purpose (2-PS1-2), applying unit 3 skills to earlier unit 2 content. The recent unit 5 planning/conducting records are carried unchanged, never collected or re-scored again. No new plant test or recent task form repeats. Respond on day 59 once. |
+| Course-level check, mid-year (week 20) | 5 | 2 | 1 | Days 57/58 sample previously taught parts from units 1 to 4 on fresh cases: day 57 develops an unfamiliar land/water model (2-ESS2-2), chooses and combines water-source information including solid/liquid states (2-ESS2-3), and argues from heating/cooling and attempted-return records (2-PS1-4). Day 58 explains fast/slow events from several sources (2-ESS1-1), analyzes both strengths and weaknesses of two barriers for the same problem (K-2-ETS1-3), and chooses a material from length-only data for a new erosion purpose (2-PS1-2), applying unit 3 skills to earlier unit 2 content. The recent unit 5 planning/conducting records are carried unchanged, never collected or re-scored again. No new plant test or recent task form repeats. Respond on day 59 once. |
 | Course-level check, year-end (week 28) | 7 | 2 | 1 | Day 74 samples 2-PS1-3 with an observed-image account of same pieces/new whole and properties suiting use, and 2-PS1-4 with unfamiliar wax, toast and slowly frozen/thawed soft-fruit images including heating AND cooling, reversible AND lasting changes and attempted returns. Day 75 samples only 2-LS2-1: each child plans two single-factor comparisons, conducts/records a baseline measurement and condition observation, and interprets later supplied evidence for BOTH light and water needs. Carry the identified unit 5 longitudinal record, unit 6 model record and recent day 72 habitat record without another collection or re-scoring; no repeated inventory or new model build, and those codes are not newly claimed. Respond on day 76 once and pass original evidence/response gains to grade 3. |
 
 **Assessment windows and class size.** One teacher, 30 children, six groups of five, own paper items with sentence
@@ -209,7 +209,7 @@ below; unit 4's account (W.2.8, week 14) and argument (W.2.1, week 15) both prec
 | s2-land-water-model | ss1-landforms-waters (social studies grade 1, the year before: landform and water words, the map key) | Unit 1 | Taught the year before; a short word and key review opens the model work |
 
 Social studies grade 2 (ss2-continents-features) leans on 2-ESS2-2 from about week 6; this course teaches it in
-unit 1, weeks 1 to 4, which honours it.
+unit 1, weeks 1 to 4, which honors it.
 
 The fossil texts in ELA unit 2 share the slow-change topic with science unit 2 (2-ESS1-1). ELA teaches fossil formation from its own texts.
 In ELA unit 3, children use provided texts to sequence the steps of pollination around week 16. Around week 18 they research pollinators using provided sources and class observations.
