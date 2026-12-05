@@ -2599,3 +2599,9 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   keeps later exports, cross-subject concept ids, local versions and student results open. Generated keys from
   items.csv are to be tried later on one course; the sensitivity table is parked. Edited in place: AGENTS.md
   ("Rules that bind every job").
+
+## 2026-12-04: Research basis on the Teacher Desk (Lemay, in chat)
+
+- The research behind the design is written once, as a research paper in docs/RESEARCH-BASIS.md, and published from
+  that file as /closet/teacher-desk/research/ on every deploy. It is written in a timeless voice and makes no claim
+  about when it was written or about student results. Edited in place: docs/HANDOFF.md (doc map).

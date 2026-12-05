@@ -553,7 +553,7 @@ CLOSET = [  # slug, label, what it holds
     ('research-cards', 'Research Cards', 'A first taste of research for grades K to 2: a person, place, thing or animal '
      'on two printed pages, a short read with facts on the first and a page for the young researcher on the second.'),
     ('teacher-desk', 'Teacher Desk', 'Helpers for running the room, made for the projector: a timer, classroom sounds, a '
-     'noise meter and a group maker.'),
+     'noise meter and a group maker, and the research the curriculum is built on.'),
 ]
 # Printables shelf: each item is one page drawn by site/assets/printables.js (data-kind = id). Add a kind there first.
 PRINTABLES = [  # heading, blurb, [(id, title, blurb)]
@@ -583,6 +583,26 @@ PRINTABLES = [  # heading, blurb, [(id, title, blurb)]
         ('certificate', 'Certificates', 'An award with your own heading, name, reason and signature line. Print in color or black.'),
     ]),
 ]
+def research_paper():
+    """docs/RESEARCH-BASIS.md as a web page: '# title', a one-line subtitle, then '## ' sections (each gets an id and a
+    contents entry). The markdown file is the one source; the page is rebuilt from it on every deploy."""
+    lines = (ROOT / 'docs' / 'RESEARCH-BASIS.md').read_text(encoding='utf-8').splitlines()
+    title = lines[0].removeprefix('# ').strip()
+    subtitle = next(l.strip() for l in lines[1:] if l.strip() and not l.startswith('<!--'))
+    body = '\n'.join(lines[lines.index(next(l for l in lines if l.startswith('## '))):])
+    body = re.sub(r'<!--.*?-->', '', body, flags=re.S)
+
+    def slug(text, sep):
+        s = re.sub(r'^\d+\.\s*', '', text).strip().lower()
+        return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    md = markdown.Markdown(extensions=['tables', 'toc'], extension_configs={'toc': {'slugify': slug}})
+    html = md.convert(body)
+    toc = [(t['id'], t['name']) for t in md.toc_tokens if t['level'] == 2]
+    refs = sum(1 for l in body.split('## References', 1)[-1].splitlines() if re.match(r'\S.*\(\d{4}|\S.*\(n\.d\.\)', l))
+    return dict(title=title, subtitle=subtitle, html=html, toc=toc, sections=sum(1 for i, _ in toc if i not in ('abstract', 'references')),
+                refs=refs, minutes=max(1, round(len(re.sub(r'<[^>]+>', ' ', html).split()) / 230)))
+
+
 DESK_COMING = [  # planned Teacher Desk pieces (docs/ROADMAP.md, Track 2 item 7)
     ('Quiz Show Board', 'A projector game board for review games: teams, points and a big reveal for each question.'),
 ]
@@ -753,6 +773,7 @@ for sid, label, what in CLOSET:
         render('closet/teacher-desk.html', '/closet/teacher-desk/', label=label, what=what, coming=DESK_COMING)
         render('closet/desk-dock.html', '/closet/teacher-desk/dock/')
         render('closet/music.html', '/closet/teacher-desk/music/')
+        render('closet/research.html', '/closet/teacher-desk/research/', paper=research_paper())
     elif sid == 'game-night' and games:
         render('closet/game-night.html', '/closet/game-night/', label=label, what=what, sections=game_sections)
     elif sid == 'break-box' and breaks:
