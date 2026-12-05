@@ -731,3 +731,5 @@ frame:science-grade-5,docs/courses/science-grade-5/frame.md,c817540f07c2c1e1,202
 frame:science-grade-6,docs/courses/science-grade-6/frame.md,183e1197ad2e06f0,2026-12-05,docs/reviews/science-grade-6/stamp-read-science-grade-6-frame-final.md,Claude final read,pass,,,,,
 prog:science:6,data/progressions/science.csv#6,e6a2cd4a293e25b2,2026-12-05,docs/reviews/progressions/stamp-read-prog-science-6-delta.md,Claude final read,pass,,,,,
 frame:science-grade-8,docs/courses/science-grade-8/frame.md,321460f65b4dd318,2026-12-05,docs/reviews/science-grade-8/stamp-read-science-grade-8-frame-final.md,Claude final read,pass,,,,,
+frame:science-grade-7,docs/courses/science-grade-7/frame.md,da0b6ddf806fbe5e,2026-12-05,docs/reviews/science-grade-7/stamp-read-science-grade-7-frame-final.md,Claude final read,pass,,,,,
+prog:science:7,data/progressions/science.csv#7,99056bb3bbb90522,2026-12-05,docs/reviews/progressions/stamp-read-prog-science-7-delta.md,Claude final read,pass,,,,,
