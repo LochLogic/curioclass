@@ -722,3 +722,5 @@ frame:statistics,docs/courses/statistics/frame.md,0c877812e13a4f3b,2026-12-04,do
 prog:math:12,data/progressions/math.csv#12,1cd757aa86881a41,2026-12-04,docs/reviews/progressions/stamp-read-prog-math-12-delta2.md,Claude final read,pass,,,,,
 frame:science-kindergarten,docs/courses/science-kindergarten/frame.md,4834917a6e92357b,2026-12-04,docs/reviews/science-kindergarten/stamp-read-science-kindergarten-frame.md,Claude final read,pass,,,,,
 frame:science-grade-3,docs/courses/science-grade-3/frame.md,5c777497b84fe212,2026-12-05,docs/reviews/science-grade-3/stamp-read-science-grade-3-frame-final.md,Claude final read,pass,,,,,
+frame:science-grade-1,docs/courses/science-grade-1/frame.md,e44a361bbdba9b80,2026-12-05,docs/reviews/science-grade-1/stamp-read-science-grade-1-frame-final.md,Claude final read,pass,,,,,
+prog:science:1,data/progressions/science.csv#1,56aae45cef70a00e,2026-12-05,docs/reviews/progressions/stamp-read-prog-science-1-delta.md,Claude final read,pass,,,,,
