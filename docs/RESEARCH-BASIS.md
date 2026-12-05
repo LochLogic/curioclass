@@ -2,7 +2,7 @@
 
 The evidence behind a coherent, open K-12 curriculum.
 
-<!-- This file is published as /closet/teacher-desk/research/ by scripts/build_site.py. Write it as a research paper: formal, third person, every claim linked to a source. -->
+<!-- This file is published as /front-office/research/ by scripts/build_site.py. Write it as a research paper: formal, third person, every claim linked to a source. -->
 
 ## Abstract
 
