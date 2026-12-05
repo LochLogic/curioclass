@@ -745,3 +745,4 @@ prog:science:12,data/progressions/science.csv#12,486524eaefc2fc42,2026-12-05,doc
 frame:english-language-arts-grade-1,docs/courses/english-language-arts-grade-1/frame.md,6ece36020f2a3e59,2026-12-05,docs/reviews/english-language-arts-grade-1/stamp-read-english-language-arts-grade-1-frame-final.md,Claude final read,pass,,,,,
 frame:english-language-arts-grade-3,docs/courses/english-language-arts-grade-3/frame.md,3332243a425fc6f1,2026-12-05,docs/reviews/english-language-arts-grade-3/stamp-read-english-language-arts-grade-3-frame-final.md,Claude final read,pass,,,,,
 prog:ela:1,data/progressions/ela.csv#1,3c14baf4b8f5a419,2026-12-05,docs/reviews/progressions/stamp-read-prog-ela-1-delta.md,Claude final read,pass,,,,,
+frame:english-language-arts-grade-2,docs/courses/english-language-arts-grade-2/frame.md,8690094f0b102ede,2026-12-05,docs/reviews/english-language-arts-grade-2/stamp-read-english-language-arts-grade-2-frame-final.md,Claude final read,pass,,,,,
