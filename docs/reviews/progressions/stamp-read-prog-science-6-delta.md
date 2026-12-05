@@ -1,0 +1,5 @@
+STATUS: PASS
+Line: prog science 6 (Claude delta re-check after note fixes)
+
+Three note fixes in grade 6 rows, under Lemay's standing OK for note fixes. s6-particle-temperature: "particles speed up as energy is added" was false during a change of state; it now says molecules of liquid water move faster on average as it warms without changing state, and pure ice at its melting point can absorb energy and melt at constant temperature (Codex t181#4). s6-climate-circulation: the base unit's second anchor is a winter storm forecast, and Curio Class opens the regional rainfall question on day 84 (Codex t181#6, raised on all three reads); "sunlight strike" corrected to "strikes". The science grade 6 frame's final read checked frame.md:145-146 against the new notes. Parts copy parts/sci-68.csv synced. Open for the owner (a link change, not a note): s6-hazard-forecast starts MS-ETS1-2 but its hands_on omits s8-design-evaluate, the owner. RIPPLE: grade 6 scope, s03 and plan data align at their own reads.
+<!-- read-hashes {"prog:science:6": {"data/progressions/science.csv#6": "e6a2cd4a293e25b2"}} -->
