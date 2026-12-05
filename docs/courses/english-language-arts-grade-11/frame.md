@@ -50,7 +50,7 @@ Grade 10 hands on band-end independence in the 9 to 10 band: whole novels and pl
 | e10-rl-source-transformation (RL.9-10.9, RL.9-10.7) | Unit 6, e11-lit-american-periods; unit 9, e11-lit-interpretations | A national literature by period; several interpretations judged against the source text |
 | e10-ri-mediums (RI.9-10.7, SL.9-10.2): a five-source set on one topic | Unit 8, e11-info-multiple-sources | Integrating sources to answer a question; discrepancies among the data |
 | e10-rl-complex-characters (RL.9-10.3) | Unit 9, e11-lit-author-choices | The author's choices about setting, order and character, and their impact |
-| e10-rl-world-literature (RL.9-10.6): cultural point of view | Unit 9, e11-lit-irony | Stated against meant; opens with a retrieval example of grade 8 dramatic irony and its reteach (the row's note) |
+| e10-rl-world-literature (RL.9-10.6): cultural point of view | Unit 9, e11-lit-irony | Retrieve grade 10 cultural point of view. Model dramatic irony for everyone by showing what the reader knows and the character does not. Then use clues in the text to distinguish stated from intended meaning. |
 | e10-w-narrative (W.9-10.3): two narrators, a reflective close | Unit 9, e11-narrative | Two plot lines toward a tone and an outcome, a problem and its significance |
 
 ### Handed on to English Language Arts Grade 12
@@ -72,7 +72,7 @@ Grade 12 owns every 11 to 12 code. Each grade 11 row hands on to the grade 12 ro
 | Unit 2, e11-figurative-nuance | e12-figurative-nuance, unit 3 | Figures whose role is dramatic or comic; near-synonyms with legal weight |
 | Unit 2, e11-informative | e12-informative, unit 6 | A complex idea from another course explained to a general reader |
 | Unit 2, e11-process | e12-process, unit 1 | Students plan their own revision, try a new approach, keep a portfolio |
-| Unit 3, e11-info-founding-reasoning | e12-info-seminal-reasoning, unit 7 | Legal reasoning: The Federalist, majority opinions and dissents |
+| Unit 3, e11-info-founding-reasoning | e12-info-seminal-reasoning, unit 7 | Extends public advocacy to The Federalist and adds constitutional and legal reasoning through Supreme Court majority opinions and dissents |
 | Unit 3, e11-info-founding-documents | e12-info-founding-documents, unit 7 | Later documents that reuse the core set's words for a new purpose |
 | Unit 3, e11-info-structure | e12-info-structure, unit 5 | Unfamiliar and long structures, effective for one audience and not another |
 | Unit 3, e11-usage-conventions | e12-usage-conventions, unit 1 | Contested usage chosen and defended in the student's own formal writing |
@@ -136,7 +136,7 @@ Collect once: reuse recent individual or small-group records taken within ten da
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
 | Check 1 | 4 | 2 | 1 | Weeks 16 to 17. Two days: a cold nineteenth-century essay at band (an Emerson or Paine passage not read) with text-dependent questions on evidence and uncertainty, central ideas, a key term, structure and a premise judged; the first one-sitting essay, informative (explain the passage's argument to a reader who has not read it). One respond day: the two weakest items retaught, an extension for the rest. |
-| Check 2 | 6 | 3 | 1 | Week 24. Three days: a cold speech or narrative passage and a cold short story, with questions across units 1 to 6, with the day 115 theme and same-period comparison record reused without recollection or rescoring; the second one-sitting essay, an argument on the speech; a seminar on the cold texts, observed against the look-for sheet. One respond day. |
+| Check 2 | 6 | 3 | 1 | Week 24. Three days: a cold public speech and a cold short story on every form, with questions across units 1 to 6, with the day 115 theme and same-period comparison record reused without recollection or rescoring; the second one-sitting essay, in which students defend a judgment about the speech's argument with evidence from the speech; a seminar on the cold texts, observed against the look-for sheet. One respond day. |
 | Check 3 | 9 | 3 | 2 | Week 32. Three days at year end: a cold read in the 11-CCR band, with documented scaffolding as needed at the high end (the standard's grade 11 line); supports keep the reading being assessed and never supply answers; supported proficiency is recorded, and an optional independent read without routine supports is recorded apart as an extension and a readiness note for grade 12; questions across RL and RI; the third one-sitting essay, a literary analysis applying W.11-12.9a (last recorded day 114), with day 150 narrative evidence carried forward without recollection or rescoring; day 153 author-choice and irony evidence also carried forward; the reading-log conference. Two respond days: one on the cold read and essay, one on each student's portfolio of process pieces and summer reading for grade 12. |
 
 Check and respond days: 12. Days in units: 148. Total: 160.
@@ -164,7 +164,7 @@ US History I's weeks are from its frame. Each line says which unit here uses it,
 
 | This course needs (row, unit) | The lean | Taught by | Note |
 |---|---|---|---|
-| e11-info-multiple-sources, unit 8 | math:S-ID.B.5 (retrieve how to choose the reference group on a practice frequency table) | alg1-two-way-tables, Algebra 1, grade 9 | Used again in grade 10 Geometry days 147, 152 and 156: retrieval on day 130, not a readiness check. No number work beyond reading the table |
+| e11-info-multiple-sources, unit 8 | math:S-ID.B.5 (retrieve how to choose the reference group on a practice frequency table) | alg1-two-way-tables, Algebra 1, grade 9 | Used again in grade 10 Geometry days 147, 152 and 156: after the Riis hook on day 131, use the existing retrieval and inquiry time for a brief, unmarked prompt on choosing the reference group in a practice frequency table. Reuse the response on day 133 before students interpret census mortality rates. No number work beyond reading the table |
 
 ### Leans other courses place on this one
 
