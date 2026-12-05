@@ -181,7 +181,7 @@ ruler unit and keeps its bridge; the plant and seed measuring comes after.
 
 | Row | Lean | Used here | Needed by | Bridge if math teaches it later |
 |---|---|---|---|---|
-| s2-erosion-solutions | 2.MD.A.1 (measure length with a ruler; how much sand washed away in centimeters) | Unit 2 | Week 6 | Students mark how far the land wore back on a paper strip; the teacher shows the ruler reading and the class compares the strips directly; the unit teaches reading a ruler from 0 to whole centimeters itself if math has not |
+| s2-erosion-solutions | 2.MD.A.1 (measure length with a ruler; how far the bank edge moved back from its starting mark, in whole centimeters) | Unit 2 | Week 6 | Students mark how far the land wore back on a paper strip; the teacher shows the ruler reading and the class compares the strips directly; the unit teaches reading a ruler from 0 to whole centimeters itself if math has not |
 | s2-compare-designs | 2.MD.D.10 (a bar graph to compare two designs) | Unit 2 | Week 7 | The teacher draws the two-bar graph with the class from the strips |
 | s2-best-material | 2.MD.D.10 (draw a bar graph of the test results) | Unit 3 | Week 11 | Bar graph on squared paper with a scale of one; the class makes the first one together |
 | s2-plant-needs-test | 2.MD.A.1 (plant height with a ruler); m2-picture-bar-graphs (compare whole-unit heights on one selected day) | Unit 5 | Weeks 17 to 19 | Math units 1 and 3 teach both first; heights to the nearest whole centimeter only |
