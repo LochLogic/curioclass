@@ -115,7 +115,7 @@ Social studies writing systems ends day 84, before this unit. Day 92's alphabet 
 
 Grade 5 figurative meaning returns on day 113, whole structure on 116, narrator influence on 119, cross-text comparison on 122 and reading against media on 124. No readiness or required mid-unit assessment. **End evidence part 1 is the observed read-versus-performance comparison on day 132**, in small groups, with an observer route for non-actors. **Day 134 is the cold end task**, short prompts and one comparison paragraph on a new storm story and poem, covering RL.6.4 to 6 and 9, L.6.5a and c and a retrieved word-relationship prompt for b. RL.6.7 uses day 132's performance evidence. **Day 135 responds once**. The single scene revision is practice, not another full process piece or another end assessment.
 
-**Candidate decisions:** keep the play's qualitative text record, zero days; keep the performance speaking look-for inside days 130 to 132, three existing rehearsal, discussion and performance days, zero added days. It supports observation and feedback without adding a theatre-technique standard.
+**Candidate decisions:** keep the play's qualitative text record, zero days; collect the speaking observation during the day 131 text discussion and use the day 132 performance for the reading comparison, zero added days. It supports observation and feedback without adding a theatre-technique standard.
 
 Sensitivity: storm fear and an unwell neighbor, no death or student playing a harmed person. Recorded and live versions give access without compelled acting. Science weather teaching ended day 89; no later science prerequisite is assumed.
 
