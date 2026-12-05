@@ -736,3 +736,4 @@ prog:science:7,data/progressions/science.csv#7,99056bb3bbb90522,2026-12-05,docs/
 frame:chemistry,docs/courses/chemistry/frame.md,44c5437e944e891e,2026-12-05,docs/reviews/chemistry/stamp-read-chemistry-frame-final.md,Claude final read,pass,,,,,
 frame:biology,docs/courses/biology/frame.md,82c432c998e08a8e,2026-12-05,docs/reviews/biology/stamp-read-biology-frame-final.md,Claude final read,pass,,,,,
 prog:science:9,data/progressions/science.csv#9,f7a3c45501f62c00,2026-12-05,docs/reviews/progressions/stamp-read-prog-science-9-delta.md,Claude final read,pass,,,,,
+frame:physics,docs/courses/physics/frame.md,91ff2ba529febf6b,2026-12-05,docs/reviews/physics/stamp-read-physics-frame-final.md,Claude final read,pass,,,,,
