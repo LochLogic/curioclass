@@ -22,7 +22,7 @@ Course `science-grade-4` (catalogue id `science-k5`), grade 4, draft frame, writ
   units 2 to 6; one-lesson responses are inside days 18, 43, 59, 78 and 95, preserving hook days. Unit 1 has no
   readiness rows; where a unit 1 check is needed, it follows the hook in day 1's last ten minutes. Math leans use
   retrieval by the lead's rule, with a bridge for untaught same-year math.
-  A school with about 120 minutes a week runs the year at three lessons a week across the same 30 weeks (90
+  A school with about 135 minutes a week (three 45-minute lessons) runs the year at three lessons a week across the same 30 weeks (90
   days) by taking the shorter path the unit plans name in each unit; no expectation is dropped (Cory, Desk
   2026-11-14: the time a day stays as picked; the frame keeps 120 days).
 - **Standard.** The grade 4 performance expectations of data/standards/ngss-pes.txt, each taught in full, plus
@@ -212,7 +212,7 @@ Earlier-grade mathematics: retrieve 2.MD.A.1 whole-length measurement and 2.MD.D
 ## For the lead
 
 1. **Time a week.** Settled (Cory, Desk 2026-11-14, "yes, as picked"): 120 science days of 45 minutes, four a
-   week, with a shorter path named in each unit plan for a school with about 120 minutes a week (see Days). The
+   week, with a shorter path named in each unit plan for a school with about 135 minutes a week, three 45-minute lessons (see Days). Open for the owner: the Desk answer said about 120 minutes, which gives only 80 lessons of 45 minutes over 30 weeks; no path is named for a school held to 120 minutes. The
    2026-11-11 grade 4 draft's 90-session cuts (docs/reviews/frame-science-grade-4-reconcile-2026-11-14.md) are a
    starting point for those shorter paths.
 2. **Unit 6 is last, after ELA's animal-defense unit.** Two seams pull against each other: social studies grade 4

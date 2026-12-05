@@ -2605,3 +2605,5 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
 - The research behind the design is written once, as a research paper in docs/RESEARCH-BASIS.md, and published from
   that file as /closet/teacher-desk/research/ on every deploy. It is written in a timeless voice and makes no claim
   about when it was written or about student results. Edited in place: docs/HANDOFF.md (doc map).
+- 2026-12-05 (Lemay): moved to the Front Office, beside Show Your Work, at /front-office/research/ (noindex). The
+  Teacher Desk card and path are gone; the old path was never deployed, so no redirect.

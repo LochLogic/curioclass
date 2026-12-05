@@ -141,7 +141,7 @@ Each rule lives in one doc. Dated reports go in docs/reviews/; retired docs are 
 | docs/PRODUCTION-PATH.md | Why the core was planned top down, layer by layer (a record; COURSE-RUN.md is how courses run now) |
 | docs/COURSE-RUN.md, docs/pipeline/ | Running a course through the pipeline; the pipeline kit and guide |
 | docs/APPROACH.md, APPROACH-MATH/ELA.md | How Curio Class teaches; which standards and why; per-subject approach |
-| docs/RESEARCH-BASIS.md | The research behind the design, as a paper; published on the Teacher Desk (/closet/teacher-desk/research/) |
+| docs/RESEARCH-BASIS.md | The research behind the design, as a paper; published in the Front Office (/front-office/research/) |
 | docs/APPROACH-SOURCES.md | The sources behind the approach and their access notes |
 | docs/ADOPTION-BAR.md, ADOPTION-BAR-SUBJECTS.md | The adoption bar and each subject's standing against it |
 | docs/RUBRIC-*.md | The rubrics the reads score against |

@@ -553,7 +553,7 @@ CLOSET = [  # slug, label, what it holds
     ('research-cards', 'Research Cards', 'A first taste of research for grades K to 2: a person, place, thing or animal '
      'on two printed pages, a short read with facts on the first and a page for the young researcher on the second.'),
     ('teacher-desk', 'Teacher Desk', 'Helpers for running the room, made for the projector: a timer, classroom sounds, a '
-     'noise meter and a group maker, and the research the curriculum is built on.'),
+     'noise meter and a group maker.'),
 ]
 # Printables shelf: each item is one page drawn by site/assets/printables.js (data-kind = id). Add a kind there first.
 PRINTABLES = [  # heading, blurb, [(id, title, blurb)]
@@ -773,7 +773,6 @@ for sid, label, what in CLOSET:
         render('closet/teacher-desk.html', '/closet/teacher-desk/', label=label, what=what, coming=DESK_COMING)
         render('closet/desk-dock.html', '/closet/teacher-desk/dock/')
         render('closet/music.html', '/closet/teacher-desk/music/')
-        render('closet/research.html', '/closet/teacher-desk/research/', paper=research_paper())
     elif sid == 'game-night' and games:
         render('closet/game-night.html', '/closet/game-night/', label=label, what=what, sections=game_sections)
     elif sid == 'break-box' and breaks:
@@ -1043,6 +1042,8 @@ if COURSES_LIVE:
 # on every build (Cory, 2026-11-17: live as a draft), six files, noindex and out of the sitemap, search and menus.
 import front_office  # noqa: E402
 front_office.build(DIST, env=env, render=render)
+# The Research Basis paper (docs/RESEARCH-BASIS.md) sits in the Front Office beside Show Your Work, noindex like it.
+render('front-office/research.html', '/front-office/research/', index=False, paper=research_paper())
 (DIST / 'search-index.json').write_text(json.dumps(index, separators=(',', ':')), encoding='utf-8')
 render('search.html', '/search/', index=False)
 # Recess: the shelf (noindex and out of the nav until a game is live), each live game's page and its playable file,
