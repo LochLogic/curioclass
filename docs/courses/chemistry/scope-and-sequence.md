@@ -161,7 +161,7 @@ Candidate cell: stability and change and evidence-based refinement with trade-of
 
 Four protected physical days, plus the analysis between trials, carry the two performances in one owned row. Biology criteria/trade-offs and unit 5 accounting are retrieval. Thermal-insulation design is checked on day 87 and repaired in the first ten minutes of day 89, inside its counted sub-problem lesson. No mid-unit assessment is required. Day 98 assesses HS-PS3-3 with the build-test-refine portfolio and an unseen need, and HS-ETS1-2 through explicit decomposition and recombination. Supplied test data alone cannot complete the device standard. The days 89 to 97 decomposition and device record carries both practical performances; day 98 does not add a rebuild or a second complete design cycle. Day 99 responds; the following course-level fault diagnosis draws on earlier units 5 and 6 rather than repeat this solar-device assessment.
 
-Candidate cell: both kept. Decomposition is explicit on day 89 and supported through the build cycle; dependence on technological systems and whose needs they meet is discussed on days 88 to 90. Cost: three existing planning days, followed by the already-counted practical cycle, zero additional days.
+Candidate cell: both kept. Students break the problem into smaller problems on day 89 and test their solutions through the build cycle. In the day 97 report, they use their prototype measurements and an energy-conversion principle to justify one design choice against ranked criteria and explain the trade-off. Days 88 to 90 address dependence on technological systems and whose needs they meet. Cost: three existing planning days, followed by the already-counted practical cycle, zero additional days.
 
 ## Unit 8. Inside the nucleus
 
