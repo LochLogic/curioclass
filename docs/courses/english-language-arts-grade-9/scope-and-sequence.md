@@ -197,7 +197,7 @@ All assessed parts, day 33 mid-unit assessment, day 50 readiness and each course
 
 The course text record below is the authorized home for the frame's requested record, not a missing texts.csv. Counts on existing local copies are reproducible; missing texts/media have explicit limits, not invented actual counts. Before a unit is written, secure the missing copies, verify edition/translation and US rights, finish the quantitative/qualitative reader-task record, replace commissioning caps by actual counts, and test the stated period budgets. No claim of a tested classroom fit is made. No unit, owned row or day count changed. Biology's day 139 report deadline is resolved.
 
-All 16 Candidate additions are settled: nine kept within twelve existing day cells, seven dropped with reasons. Ovid and Tennyson carry source transformation; no religious anchor is required. Any later religious passage is read as literature or history, never as scripture, and no student states or performs a belief.
+All 16 Candidate additions are settled: nine kept within twelve existing day cells, seven dropped with reasons. Homer and Tennyson supply the source-transformation comparison. Ovid and the Icarus painting supply the comparison across media. No religious anchor is required. Any later religious passage is read as literature or history, never as scripture, and no student states or performs a belief.
 
 ## Word-family progression used here
 
