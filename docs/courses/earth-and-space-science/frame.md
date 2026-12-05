@@ -265,7 +265,7 @@ How sections become days: a section is not a lesson. Days are ours, each written
 | 7 Metamorphism and Metamorphic Rocks | 7.1 to 7.5 | 1 (the anchor's metamorphic summit) | None left out; 7.3 to 7.5 kept to inferring a setting. |
 | Interlude: Review of Minerals and Rocks | whole | 1 | Used as the unit's review reading. |
 | 8 Measuring Geological Time | 8.1 to 8.6 | 2 (hold the Cascadia passage in 8.5 until unit 3, after students interpret the tree-ring and tsunami records). For unit 7 ice dating, use the annual-layer method in Greenland Ice Core Chronology 2005, NOAA study 2494, and a section of the underlying seasonal measurements in Rasmussen and colleagues (2023). | None left out. |
-| 9 Earth's Interior | 9.1 | 3 (seismic waves, retrieval of Physics unit 9) | 9.2 to 9.4 (interior heat, the magnetic field, isostasy) left out: taught in Physics unit 9 (the convecting interior, magnetic stripes in crust ages); not an outcome here. |
+| 9 Earth's Interior | 9.1 | 3 (seismic waves, retrieval of Physics unit 9) | 9.2 and 9.3 (interior heat, the magnetic field) left out: taught in Physics unit 9 (the convecting interior, magnetic stripes in crust ages). 9.4 (isostasy) left out: not an outcome here. |
 | 10 Plate Tectonics | 10.4, 10.5 | 3 (10.4, plates, motions and boundaries, retrieval of grade 6 and Physics unit 9, since the locked boundary is 12.1's; 10.5 retrieval only) | 10.1 to 10.3 (the history of the idea) left out: taught in grade 6 and Physics unit 9. |
 | 11 Earthquakes | 11.1 to 11.5 | 3 | None left out. |
 | 12 Geological Structures | 12.1; 12.2, 12.3 | 3 (12.1: stress and strain at a locked boundary); 2 (12.2, 12.3: simple folds and faults in sections) | 12.4 (measuring strike and dip) left out: needs an instrument the course does not use; field mapping keeps to pacing and bearings. |
@@ -288,7 +288,7 @@ How sections become days: a section is not a lesson. Days are ours, each written
 | 1 Science and the Universe | 1.4 | 8 (numbers in astronomy; returns in unit 9) | 1.1 to 1.3 (the nature of science) left out: taught on purpose in the core courses and in units 2, 3 and 7 here. 1.5 to 1.9 (the tour of the universe) left out: Physics unit 8. |
 | 2 Observing the Sky | 2.1 (observing geometry only) | 9 | Use 19.2 for parallax. Leave the rest of 2.1 and all of 2.2 out of student readings to keep the unit within its stated observing scope. 2.3 (astrology) left out: testing claims is taught in the core courses. 2.4 (the birth of modern astronomy) left out: Physics unit 3 and World History I. |
 | 3 Orbits and Gravity | 3.1 to 3.3; 3.4 | 9 (retrieval of Physics unit 3, then Kepler's third law in exponent form); 8 (3.4) | 3.5 and 3.6 (spacecraft and many-body motion) left out: not outcomes. |
-| 4 Earth, Moon, and Sky | 4.1, 4.2, 4.5, 4.7 | 9 (4.2, 4.5 and 4.7 retrieval of grade 8, then observed; 4.7 with the course's Sun rule) | 4.3 and 4.4 (timekeeping and calendars) left out: not outcomes. 4.6 (tides) left out: grade 8. |
+| 4 Earth, Moon, and Sky | 4.1, 4.2, 4.5, 4.7 | 9 (4.2, 4.5 and 4.7 retrieval of grade 8, then observed; 4.7 with the course's Sun rule) | 4.3 and 4.4 (timekeeping and calendars) left out: not outcomes. 4.6 (tides) left out: not an outcome here, and no earlier course teaches it. |
 | 5 Radiation and Spectra | 5.1 to 5.3 | 8 (5.1 and 5.2 for the energy balance, revisited in unit 9). In unit 9 use 5.2 for thermal radiation and 17.2 for estimating surface temperature from star color. Use 5.3 as spectroscopy background on absorption and emission lines. | 5.4 and 5.5 (the atom and spectral lines) left out: Chemistry unit 8 and Physics units 7 and 8. 5.6 (the Doppler effect) left out: unit 9 uses the transit method only. |
 | 6 Astronomical Instruments | 6.5 | 9 (observing from space for transits) | 6.1 to 6.4 and 6.6 (telescopes and detectors) left out: instruments are not an outcome. |
 | 7 Other Worlds | 7.1 to 7.3 | 8 (7.3 retrieval of Physics unit 10's crater dating) | 7.4 (origin of the solar system) left out: Physics unit 10. |
@@ -316,7 +316,7 @@ How sections become days: a section is not a lesson. Days are ours, each written
 | Section | Lessons | Unit here | Notes, and what is left out and why |
 |---|---|---|---|
 | 1 The Atmosphere | Layers; Air Pressure; Transfer of Heat Energy; Precipitation; Hydrologic Cycle; Energy Balance | 5 (layers, pressure, heat transfer, precipitation); 4 (hydrologic cycle, retrieval); 7 (energy balance; returns in unit 8) | None left out. |
-| 2 The Ocean | Layers of the Ocean; Sea Water; Ocean Circulations; The Sea Breeze; The Marine Layer | 6 (layers, sea water, circulation); 5 (sea breeze and marine layer, as local circulation) | Waves, Tides and Rip Currents left out: waves are Physics unit 6, tides grade 8, rip currents not an outcome. |
+| 2 The Ocean | Layers of the Ocean; Sea Water; Ocean Circulations; The Sea Breeze; The Marine Layer | 6 (layers, sea water, circulation); 5 (sea breeze and marine layer, as local circulation) | Waves, Tides and Rip Currents left out: waves are Physics unit 6, tides not an outcome, rip currents not an outcome. |
 | 3 Global Weather | Global Atmospheric Circulations; The Jet Stream; Climate vs. Weather; Climate Zones | 5 (circulation, jet stream); 7 (climate and weather, climate zones) | None left out. |
 | 4 Clouds | all | 5 | None left out. |
 | 5 The Upper Air | Parcel Theory; Stability-Instability; Radiosondes | 5 | Skew-T diagrams left out beyond the temperature line read as a temperature-height graph (the row's boundary). |
@@ -345,7 +345,7 @@ How sections become days: a section is not a lesson. Days are ours, each written
 | 8 Oceans and Climate | 8.1 to 8.5 | 6 (8.1 to 8.3, heat budget, winds); 5 (8.4, hurricanes, a second reading for CUR-ESS.16); 7 (8.5) | None left out. |
 | 9 Ocean Circulation | 9.1 to 9.3; 9.5, 9.6, 9.8 | 6 (9.3 qualitative only); 7 (9.8, the ocean's overturning in an abrupt change) | 9.4 (western intensification) and 9.7 (Langmuir circulation) left out: past the row's boundary (no Coriolis equations). |
 | 10 Waves | 10.4 | 3 (tsunamis) | 10.1 to 10.3 left out: wave math is Physics unit 6. |
-| 11 Tides | none | none | Left out: grade 8. |
+| 11 Tides | none | none | Left out: not an outcome here. |
 | 12 Ocean Sediments | none | none | Left out as student reading: teacher background for unit 7's sediment cores; sediment classification is not an outcome. |
 | 13 Coastal Oceanography | 13.7 | 7 (sea level change) | 13.1 to 13.6 left out: coastal landforms and estuaries are not outcomes. |
 | 14 Ice | 14.3 | 7 (ice and climate change) | 14.1 and 14.2 left out: not outcomes. |
