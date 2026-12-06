@@ -120,6 +120,16 @@ funding. CNDC can't guarantee a date. Our reply (sent 2026-11-30) chooses Model 
 worldwide site and emails abroad, and how the project would move to its own nonprofit. It doesn't ask about paid
 contractors abroad, so (b) is still open.
 
+**CNDC's second reply (Desiree Coscia, 2026-12-04): Exploratory Partnership offered instead of Model A.** Under Model A
+the project isn't legally separate from CNDC, so IP ownership, licensing and a later asset transfer would need legal
+work before onboarding, and we have no committed funding yet. CNDC suggests its Exploratory Partnership: up to one
+year to raise at least $15,000, at a 5 percent shared administrative contribution; then a possible move to Model A
+(review and approval; the other 5 percent is charged on transfer). Includes 501(c)(3) status, donation and grant
+intake in all 50 states, tax letters, accounting, audit and 990. Not included: program insurance, expense payments,
+consulting, HR. The catch: **no programmatic activities or paid program expenses during the partnership.** Our four
+questions of 2026-11-30 were not answered point by point. If it doesn't fit, CNDC points to fiscalsponsordirectory.org.
+Cory decides; nothing sent yet.
+
 **Fiscal sponsors that allow international work (fallbacks to CNDC):**
 
 | Sponsor | Fee | International (quoted) | Fits Curio Class? | Source |
