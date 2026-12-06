@@ -79,7 +79,7 @@ The pilot's day 6 cold short flood myth has a separate assessment-text planning 
 
 Sensitivity: flood damage, moving and money worries, no personal disclosure or death on the page. Yu is a story from a living Chinese tradition. Language variation is considered in relation to purpose and setting; home dialect is never labeled wrong in itself.
 
-## Unit 2: The first written laws: Hammurabi's code
+## Unit 2: Laws on stone in ancient Babylon
 
 **Days 33 to 58, weeks 7 to 12.** The two original features build knowledge on days 33 to 36. Purpose is modeled on a present-day editorial on day 37, before application to the prologue on day 44. Written and heard arguments are traced before A1, the sustained literary-analysis argument on the scribe-school story. Day 42 reads the complete story, models a claim about how choices convey a theme and plans two evidence-supported body paragraphs; day 43 gives 45 minutes to a 500 to 650-word analysis and five to self-check; feedback opens day 44. This is one extended on-demand piece with an opening, developed body and conclusion, not another full-process cycle. The epilogue and about 25 laws then supply a supported application, not the first encounter with argument or purpose. Days 48 to 56 carry the full argument about posting town rules. Five owned rows receive unequal time: central idea and words in the features, purpose and tracing across print and audio, and nine days for planning, drafting, feedback, revising and submitting A2. No day is added for a second ancient-justice essay.
 
@@ -115,7 +115,7 @@ Social studies writing systems ends day 84, before this unit. Day 92's alphabet 
 
 Grade 5 figurative meaning returns on day 113, whole structure on 116, narrator influence on 119, cross-text comparison on 122 and reading against media on 124. No readiness or required mid-unit assessment. **End evidence part 1 is the observed read-versus-performance comparison on day 132**, in small groups, with an observer route for non-actors. **Day 134 is the cold end task**, short prompts and one comparison paragraph on a new storm story and poem, covering RL.6.4 to 6 and 9, L.6.5a and c and a retrieved word-relationship prompt for b. RL.6.7 uses day 132's performance evidence. **Day 135 responds once**. The single scene revision is practice, not another full process piece or another end assessment.
 
-**Candidate decisions:** keep the play's qualitative text record, zero days; collect the speaking observation during the day 131 text discussion and use the day 132 performance for the reading comparison, zero added days. It supports observation and feedback without adding a theatre-technique standard.
+**Candidate decisions:** keep the play's qualitative text record, zero days; collect the speaking observation during the day 131 text discussion and use the day 132 performance for the reading comparison, zero added days. It supports observation and feedback without adding a theater-technique standard.
 
 Sensitivity: storm fear and an unwell neighbor, no death or student playing a harmed person. Recorded and live versions give access without compelled acting. Science weather teaching ended day 89; no later science prerequisite is assumed.
 
