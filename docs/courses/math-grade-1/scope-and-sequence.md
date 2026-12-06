@@ -2,7 +2,7 @@
 
 Course `math-grade-1`, grade 1. Draft, 2026-11-15.
 
-The frame's eight units keep their order, owned rows and 153 days. Four course-level check days and three respond days make 160 course days, one 60-minute meeting each school day over 32 weeks. Course day and school day are identical, so `school_day` stays empty. The authoritative daily goals, kinds, skills, codes, materials and timing notes are in `data/plans/math-grade-1/days.csv`. Sections are not divided here: each unit uses `<unit>.1` until its unit plan sets sections.
+The frame's eight units keep their order, owned rows and 153 days. Four course-level check days and three respond days make 160 course days, one 60-minute meeting each school day over 32 weeks. Course day and school day are identical, so `school_day` stays empty. The authoritative daily goals, kinds, skills, codes, materials and timing notes are in `data/plans/math-grade-1/days.csv`. Sections are set by the unit plans; the `unit` column carries their ids (unit 3 runs 3.1 to 3.6).
 
 The source map places all 146 public first-edition base lessons in their original order, one per teaching day. Fourteen additional `ours` rows account for the seven original unit assessment days and seven course-level check/respond days. Unit 8's closing observation stays inside its tenth base lesson. No login-gated assessment, answer key or exit ticket is used. The map's source name and lesson titles identify credit, not classroom routine names. Adapted lessons will carry their own credit line at the lesson-writing stage.
 
@@ -47,7 +47,7 @@ A closing record joins independent written or drawn products to one observation 
 
 End-of-unit response is allocated once: units 1, 2, 3, 5 and 6 use ten minutes in the next two lessons' center time; unit 4 shares day 95 with the mid-year response; unit 7 shares days 149 to 150 with year-end response; unit 8 uses the last ten minutes of day 160. Unit 3's mid-unit response is fifteen minutes on day 58. These slots replace repeat practice, not the next unit's hook. Every response ends with a short new transfer task rather than another full assessment.
 
-Five-minute mixed warm-ups revisit taught addition and subtraction facts throughout the year, with an earlier story or place-value idea from unit 3 onward. Unit 7 reserves fifteen minutes per base lesson for number work, including its warm-up. Unit 8 targets the year-end response record. Within 20, students use strategies; grade 2 owns fluency within 20. No number line, fraction notation or standard algorithm is introduced here. Ten-frames precede ten-as-unit; towers become sticks tied to numerals; labeled tape diagrams follow matching comparisons in unit 6. Drawn tools are listed by model name. Physical materials and no-kit alternatives are in `supplies`; no digital tool or student account is needed. Math's `safety` cells remain empty as specified.
+Five-minute mixed warm-ups revisit taught addition and subtraction facts throughout the year, with an earlier story or place-value idea from unit 3 onward. Unit 7 reserves fifteen minutes per base lesson for number work, including its warm-up. Unit 8 targets the year-end response record. Within 20, students use strategies; grade 2 owns fluency within 20. No number line, fraction notation or standard algorithm is introduced here. Ten-frames precede ten-as-unit; towers become sticks tied to numerals; labeled tape diagrams follow matching comparisons in unit 6. Drawn tools are listed by model name. Physical materials and no-kit alternatives are in `supplies`; no digital tool or student account is needed. The `safety` cells carry the frame's and progression rows' loose-piece controls (adult-cut large pieces on trays and out of mouths, supervised cubes, measuring rows clear of walkways) on every day that hands out pieces.
 
 Focus is counted once as minutes on major-cluster codes divided by instructional minutes, with assessment and respond days excluded. Begin with 144 instructional days at 60 minutes: exclude seven separate unit assessment days, the mid-unit assessment day, four course-level check days, three respond days and day 160's embedded closure. Subtract 411 scheduled observation minutes inside instructional days and 115 response minutes inside later lessons, each once. Retained instructional products remain instruction, with no second assessment time added. Data lessons count only their five-minute number warm-up as major work; unit 7 preserves fifteen number-work minutes per teaching day. Other data and geometry/time minutes are outside major work. The allocation is 7,011 / 8,114 instructional minutes, 86.4 percent, above the K to 2 line of 75 percent. Unit plans must preserve this allocation and verify actual lesson-part minutes.
 
@@ -58,7 +58,7 @@ Focus is counted once as minutes on major-cluster codes divided by instructional
 | 3 | 1,525 | 1,525 |
 | 4 | 1,300 | 1,300 |
 | 5 | 810 | 810 |
-| 6 | 906 | 906 | 60 |
+| 6 | 906 | 906 |
 | 7 | 255 | 893 |
 | 8 | 540 | 540 |
 | Total | 7,011 | 8,114 |
