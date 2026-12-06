@@ -190,7 +190,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 | L.3.1i | 75, 157 | Produce simple, compound AND complex sentences. |
 | L.3.2a | 106, 115, 157 | Capitalize appropriate title words. |
 | L.3.2b | 152, 157 | Place commas in an address. |
-| L.3.2c | 52, 76, 157 | Use dialogue commas AND quotation marks. |
+| L.3.2c | 52, 76, 113, 157 | Use dialogue commas AND quotation marks. |
 | L.3.2d | 37, 157 | Form AND use possessives. |
 | L.3.2e | 37, 75, 157 | Spell studied/high-frequency words AND suffix additions. |
 | L.3.2f | 37, 75, 157 | Apply a spelling generalization in the named product/brief editing sample. |
@@ -240,7 +240,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 | SL.3.4 | 119, 153, 156 | Give appropriate facts AND descriptive details, speaking clearly at an understandable pace. |
 | SL.3.5 | 35, 51, 76 | Use the child's fluent story/poem recording with a display where it clarifies details. An informational announcement cannot stand for this code. |
 | SL.3.6 | 119, 153, 156 | Use complete spoken sentences to supply requested detail/clarification. |
-| W.3.10 | 24, 37, 52, 152 | Use the short product and existing extended-writing records to show routine writing for different subject tasks, purposes and audiences. |
+| W.3.10 | 24, 37, 52, 106, 152 | Use the short product and existing extended-writing records to show routine writing for different subject tasks, purposes and audiences. |
 | W.3.1a | 106, 115, 144, 145, 158 | Introduce topic/text, state opinion AND organize the reasons. |
 | W.3.1b | 106, 115, 144, 145, 158 | Give reasons supporting that opinion. |
 | W.3.1c | 106, 115, 144, 145, 158 | Link opinion and reasons with connecting words/phrases. |
@@ -253,7 +253,7 @@ Day 9 discussion does not establish independent literature/information reading. 
 | W.3.3b | 52, 76, 113 | Use dialogue AND descriptions of actions, thoughts and feelings. |
 | W.3.3c | 52, 76, 113 | Signal event order with temporal words/phrases. |
 | W.3.3d | 52, 76, 113 | Give a sense of closure. |
-| W.3.4 | 24, 37, 52, 152 | Use the named individual product to judge how development and organization fit task and purpose with adult guidance and support. |
+| W.3.4 | 24, 37, 52, 106, 152 | Use the named individual product to judge how development and organization fit task and purpose with adult guidance and support. |
 | W.3.5 | 37, 74, 106, 113, 145, 152 | Use the product's plan, peer/adult feedback, revision AND editing trail; no replacement full draft. |
 | W.3.6 | 75, 153 | Use the individual typed contribution AND digital interaction/collaboration log from classroom rotations. |
 | W.3.7 | 60, 74, 144 | Use the completed short research project to show topic knowledge gained. |
