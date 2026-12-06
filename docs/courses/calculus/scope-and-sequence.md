@@ -69,7 +69,7 @@ Assessment: day 80 on CUR-CA.14 to CUR-CA.16; response on day 81. Readiness (day
 
 ## Unit 6. More ways to integrate
 
-Course days 85 to 93, weeks 17 to 19. Parts, partial fractions with division first, completing the square and the squares of sine and cosine (days 85 to 88), then day 89, an Application day that first teaches choosing a method from the form of the integrand (a CUR-CA.17 clause), so it is not typed Fluency; the choice stays in the openings from day 90. Improper integrals follow the methods that evaluate them (days 90 and 91, including independent one-sided limits at an interior singularity on day 91) and come before unit 10's integral test.
+Course days 85 to 93, weeks 17 to 19. Parts, partial fractions with division first, completing the square and the squares of sine and cosine (days 85 to 88), then day 89, an Understanding day that first teaches choosing a method from the form of the integrand (a CUR-CA.17 clause), so it is not typed Fluency; the choice stays in the openings from day 90. Improper integrals follow the methods that evaluate them (days 90 and 91, including independent one-sided limits at an interior singularity on day 91) and come before unit 10's integral test.
 
 Assessment: day 92 on CUR-CA.17 and CUR-CA.18; response on day 93. Candidate kept: the choose-the-method sort inside day 89, no day added. Trigonometric substitution stays an extension.
 
@@ -123,7 +123,7 @@ Each check comes right after a unit's end-of-unit assessment (units 5, 8 and 11)
 |---|---|---|
 | 91 (improper integrals, unbounded integrand) | Day 90, combine the unbounded-interval and endpoint examples with 1/x on [−1,1], split at zero and checked by independent one-sided limits; compare x^(-1/2) and x^(-2) on (0,1] (2 and divergent) and [1,infinity) (divergent and 1). Use 1/x as the case that diverges at both ends | 50 |
 | 117 (arc length practice) | Day 116 and the openings of days 118 to 119 | 50 |
-| 142 (mixed series practice) | The openings of days 143 to 147 | 50 |
+| 142 (mixed series practice) | The openings of days 138 to 141, before the day 143 assessment | 50 |
 | 2 (review of the informal picture) | Days 1 and 3 and the openings of days 3 to 5 | 50 |
 | 7 (choosing a rewrite for 0/0 limits) | Day 6 and the openings of days 8 to 10 | 50 |
 | 19 (derivative practice by definition) | Day 18 and the openings of days 20 to 22 | 50 |
