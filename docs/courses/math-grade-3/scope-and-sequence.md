@@ -21,7 +21,7 @@ Every directly assumed earlier-grade row was taught or assessed in grade 2 again
 | m2-subtract-within-1000 | 2 | Retrieval, day 39; decomposition and an unknown addend |
 | m2-fluency-within-100 | 2 | Retrieval, day 39; a short written strategy sample |
 | m2-explain-strategies | 2 | Retrieval, day 20 for the array argument; again days 40 and 70 as explanations change context |
-| m2-odd-even | 2 | Retrieval, day 40; again day 70 for the multiplication table |
+| m2-odd-even | 2 | Retrieval, day 15: an even count as a double before products of 2; again day 40, and day 70 for the multiplication table |
 | m2-compare-three-digit | 2 | Retrieval, day 50; adjacent endpoints and distances |
 | m2-number-line | 2 | Retrieval, day 41 for open-line addition; again days 50 and 97 as the line changes use |
 | m2-one-step-problems | 2 | Retrieval, day 7 for comparisons; day 10 reconnects the tape diagram; again day 54 for additive stories |
