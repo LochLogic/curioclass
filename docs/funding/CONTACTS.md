@@ -23,7 +23,8 @@ should know about Curio Class, and the people funders listen to.
 ### 2. Colorado Nonprofit Development Center (fiscal sponsor) - call first
 
 Unlocks almost every grant below. Desiree Coscia replied 2026-11-30 with three questions and CNDC's terms
-(LEGAL-HOME.md). Our reply was sent that day.
+(LEGAL-HOME.md). Our reply was sent that day. On 2026-12-04 CNDC offered its Exploratory Partnership
+instead of Model A (LEGAL-HOME.md); Cory decides.
 
 - Phone: **(720) 855-0501** · Email: info@cndc.org · Mail: P.O. Box 18770, Denver, CO 80218
 - Staff (cndc.org Staff & Board, 2026-11-27): **Nicki Leszman**, Director of Fiscal Sponsorship; Desiree Coscia,
@@ -209,3 +210,8 @@ Next steps and follow-up dates are in OUTREACH-PLAN.md, Part 6.
 | 2026-11-30 | OERColorado (Mallorie Klemm) | Second email reply | Colorado alignment isn't required, and the Hub has no materials designed as aligned to it; users are told to check with their district or school. The Hub does mark out NGSS (science) and Common Core (ELA and math) materials: oercolorado.org/curated-collections. CDE's Standards and Instructional Support team can help with alignment questions. Lea has the next steps | No reply needed; wait for Lea, follow up 2026-12-07 |
 | 2026-11-30 | Creative Commons | Automatic receipt | Very small team; can't answer individual license questions. Suggests its newsletter and Community Office Hours | No nudge; the office hours are an option for Cory |
 | 2026-11-30 | OECS Commission (oecs@oecs.int) | Email reply | Passed to Lisa Sargusingh-Terrance, who should reach out | Wait for Lisa |
+| 2026-12-02 | DU (Peter Organisciak) | Email reply | Back from leave; not applying to IES and can't take on new work | Thank-you sent 2026-12-03. Closed |
+| 2026-12-02 | Learning Equality | Email reply | How to build a Kolibri channel and submit it to the Community Library (OUTREACH-PLAN Part 6 D) | Cory makes a Kolibri Studio account |
+| 2026-12-02 | Bobby Schnabel, CU Boulder (NSF TechAccess PI) | Email reply | Program isn't really K-12; NSF's next round is delayed; will keep our offer in mind | Thank-you sent 2026-12-03; he acknowledged 2026-12-03. Nothing owed |
+| 2026-12-03 | Singapore MOE SLS | Email reply | Can review the whole site or named tools; submit the whitelisting form | Cory submits the form (Part 6 D) |
+| 2026-12-04 | CNDC (Desiree Coscia) | Email reply, with "Exploratory Partnership.pdf" | Model A raises IP and legal questions and we have no committed funding, so it offers the Exploratory Partnership: one year to raise $15,000 at 5 percent, no program activity or paid program expenses meanwhile, then maybe Model A (LEGAL-HOME.md) | Cory chose 2026-12-06 to look at other sponsors (LEGAL-HOME.md) |

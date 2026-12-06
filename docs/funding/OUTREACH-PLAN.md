@@ -285,7 +285,7 @@ PROSPECTS.md under the name shown. Status moves from open to drafted, sent, then
 
 | Prospect | Path | Next step | Who |
 |---|---|---|---|
-| CNDC fiscal sponsorship | all | Inquiry SUBMITTED by Cory 2026-11-27 (SCALE.md, Outreach). REPLIED 2026-11-30 with three questions; our reply choosing Model A is SENT (terms in LEGAL-HOME.md). Board is Cory, Sara and two independents | Cory |
+| CNDC fiscal sponsorship | all | Inquiry SUBMITTED by Cory 2026-11-27 (SCALE.md, Outreach). REPLIED 2026-11-30 with three questions; our reply choosing Model A is SENT (terms in LEGAL-HOME.md). REPLIED 2026-12-04: Model A needs IP and legal work first and we have no committed funding, so it offers the Exploratory Partnership (one year to raise $15,000 at 5 percent, no program activity meanwhile). Cory decides. Board is Cory, Sara and two independents | Cory |
 | Emergent Ventures | 1 | Facts under each real form question ready (emergent-ventures-facts.txt); Cory writes every word | Cory |
 | Awesome Foundation | 1 | Drafted for Montana awesome (every Colorado chapter is inactive); a long shot | Cory |
 | GitHub Secure Open Source Fund | 1 | SUBMITTED by Cory 2026-11-27 (SCALE.md, Outreach). Wait for their reply | Cory |
@@ -353,7 +353,7 @@ crowdfunding for a named build (a "fund K-5 science" page), and more Colorado fa
 
 ## Part 6. Follow-up tracker
 
-Last updated 2026-12-02. SCALE.md (Outreach) lists what was sent and its status. Part 5 is the queue. This part covers
+Last updated 2026-12-06. SCALE.md (Outreach) lists what was sent and its status. Part 5 is the queue. This part covers
 who owes whom a reply, when to follow up, what we need, and what goes out next. Update it after each send, reply or
 mail check. Dates are ours unless a row says otherwise. Follow up once, in the same thread, then log "no reply" and try
 the next office up.
@@ -363,7 +363,8 @@ drafts/FUNDING-HANDOFF.md (git-ignored): the working rules, private details and 
 
 **How to check mail:** open each outreach thread. Gmail search can miss the newest message; it missed El Pomar's second
 reply. On 2026-12-02 (twice) we searched the inbox since 2026-11-30, opened every outreach thread with a new message, and
-checked Sent for new sends (none since 2026-11-30). Searches can still miss a new thread. No bounces turned up, but that doesn't prove every
+checked Sent for new sends (none since 2026-11-30). On 2026-12-06 we did the same since 2026-11-28: the only new reply was CNDC's (2026-12-04);
+Sent since 2026-12-02 holds only the thank-yous to Schnabel and Organisciak (2026-12-03). Searches can still miss a new thread. No bounces turned up, but that doesn't prove every
 email arrived.
 
 ### A. We owe them (draft ready; Cory sends)
@@ -378,7 +379,7 @@ email arrived.
 |---|---|---|
 | OECS (Lisa Sargusingh-Terrance) | Their email; the main office passed ours on | 2026-12-10 |
 | Lea DeForest, ISKME | Next steps for adding our materials to the OERColorado Hub; Mallorie has handed this to Lea | 2026-12-07 |
-| CNDC | Next steps after our reply. Its signature asks for 24 to 48 hours | 2026-12-03 |
+| CNDC | REPLIED 2026-12-04: offers the Exploratory Partnership instead of Model A (LEGAL-HOME.md). Cory chose 2026-12-06 to look at other sponsors (LEGAL-HOME.md); a polite answer to CNDC is still owed | When the new sponsor is picked |
 | CU Boulder iSAT | The same IES question | None planned; the phone correction was declined (Cory, 2026-12-01) |
 | Kiwix | Whether they'd lead the NLnet idea (due 2027-01-03) | 2026-12-08 |
 | Gates Family Foundation, Rose Community Foundation, Colorado Education Initiative | A short introduction; Rose and the Colorado Education Initiative also publish phone numbers (CONTACTS.md) | 2026-12-08, by email or phone |

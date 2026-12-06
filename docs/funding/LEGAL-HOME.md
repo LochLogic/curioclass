@@ -120,6 +120,37 @@ funding. CNDC can't guarantee a date. Our reply (sent 2026-11-30) chooses Model 
 worldwide site and emails abroad, and how the project would move to its own nonprofit. It doesn't ask about paid
 contractors abroad, so (b) is still open.
 
+**CNDC's second reply (Desiree Coscia, 2026-12-04): Exploratory Partnership offered instead of Model A.** Under Model A
+the project isn't legally separate from CNDC, so IP ownership, licensing and a later asset transfer would need legal
+work before onboarding, and we have no committed funding yet. CNDC suggests its Exploratory Partnership: up to one
+year to raise at least $15,000, at a 5 percent shared administrative contribution; then a possible move to Model A
+(review and approval; the other 5 percent is charged on transfer). Includes 501(c)(3) status, donation and grant
+intake in all 50 states, tax letters, accounting, audit and 990. Not included: program insurance, expense payments,
+consulting, HR. The catch: **no programmatic activities or paid program expenses during the partnership.** Our four
+questions of 2026-11-30 were not answered point by point. If it doesn't fit, CNDC points to fiscalsponsordirectory.org.
+Cory chose (2026-12-06) to look at other sponsors rather than accept it.
+
+**Other sponsors, checked 2026-12-06 against CNDC's offer:**
+
+| Sponsor | Cost | Up-front | Program work now? | Fit |
+|---|---|---|---|---|
+| Social Good Fund | 8% (Model A), 6.5% (domestic Model C); $29 a month, refunded for 2026 if the project raises $5,000 (from 2027-03-01: $67 a month, $10,000 threshold) | None found | Yes; Model C funds go to "allowable 501(c)(3) expenses" for an approved mission | **Best fit now.** Online sign-up, no minimum found. Not taking new government grants. Ask: one-person projects, board, IP, Colorado funders' acceptance |
+| Players Philanthropy Fund | 6% on deposits | $5,000 opening deposit (seen 2026-11-27) | Yes, once accepted; payments need proof first | Good once $5,000 is in hand; replies to applications in 3-5 business days; 60-day exit |
+| Code for Science & Society | 15% | Selective | Yes | Costly; better if the work is framed as open infrastructure |
+| Educopia | 15% (A), 10% (C) | Needs $150,000 a year in revenue | Yes | Not now |
+
+Sources: https://socialgoodfund.gitbook.io/project-handbook/social-good-fund-sponsorship-admin-cost,
+https://socialgoodfund.gitbook.io/project-handbook/usd29-social-good-fund-refundable-monthly-admin-cost,
+https://socialgoodfund.gitbook.io/project-handbook/terminating-your-sponsorship-agreement,
+https://players-philanthropy-fund.squarespace.com/faq, https://educopia.org/fiscal-sponsorship/,
+https://www.codeforsociety.org/fsp/about.
+
+**The IP question follows us to any Model A sponsor.** Under Model A the sponsor legally owns the project's work. Because
+everything is already CC BY 4.0 and MIT, ownership changes little in practice, but ask any sponsor in writing for (1) a
+license from Cory instead of an assignment, or (2) an assignment that returns the IP on exit, before signing. A
+domestic Model C (Social Good Fund) avoids the question, since Cory keeps the IP and receives re-granted funds; ask
+whether an individual can be the Model C grantee. The own-nonprofit track still ends the question for good.
+
 **Fiscal sponsors that allow international work (fallbacks to CNDC):**
 
 | Sponsor | Fee | International (quoted) | Fits Curio Class? | Source |
