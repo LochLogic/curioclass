@@ -379,7 +379,7 @@ email arrived.
 |---|---|---|
 | OECS (Lisa Sargusingh-Terrance) | Their email; the main office passed ours on | 2026-12-10 |
 | Lea DeForest, ISKME | Next steps for adding our materials to the OERColorado Hub; Mallorie has handed this to Lea | 2026-12-07 |
-| CNDC | REPLIED 2026-12-04: offers the Exploratory Partnership instead of Model A (LEGAL-HOME.md). We owe the answer, once Cory decides | Cory decides; no date set |
+| CNDC | REPLIED 2026-12-04: offers the Exploratory Partnership instead of Model A (LEGAL-HOME.md). Cory chose 2026-12-06 to look at other sponsors (LEGAL-HOME.md); a polite answer to CNDC is still owed | When the new sponsor is picked |
 | CU Boulder iSAT | The same IES question | None planned; the phone correction was declined (Cory, 2026-12-01) |
 | Kiwix | Whether they'd lead the NLnet idea (due 2027-01-03) | 2026-12-08 |
 | Gates Family Foundation, Rose Community Foundation, Colorado Education Initiative | A short introduction; Rose and the Colorado Education Initiative also publish phone numbers (CONTACTS.md) | 2026-12-08, by email or phone |
