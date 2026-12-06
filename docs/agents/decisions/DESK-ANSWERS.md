@@ -2607,3 +2607,11 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   about when it was written or about student results. Edited in place: docs/HANDOFF.md (doc map).
 - 2026-12-05 (Lemay): moved to the Front Office, beside Show Your Work, at /front-office/research/ (noindex). The
   Teacher Desk card and path are gone; the old path was never deployed, so no redirect.
+
+
+## 2026-12-06: Scope fixes that reach signed-off days (Lemay, decision card)
+
+- When a scope final read fixes a days.csv row of a signed-off day, the day is checked against its new row: a
+  matching day's upstream mark is restamped (day_version.stamp, stage kept); a day that needs a small change is fixed
+  in its file and waits for its own re-read; a day that needs new pieces is filed red with a failed day check. Ripple
+  logs: docs/reviews/science-grade-{1,2,3}/scope-final-ripple-2026-12-06.md.
