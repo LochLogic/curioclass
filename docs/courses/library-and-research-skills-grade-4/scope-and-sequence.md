@@ -126,7 +126,8 @@ mid-year check so the observation runs between sessions in the middle of the yea
   what the week offers at three set spots (where frost, puddles or snow last longest), or works from the printed
   schoolyard picture sequence in class; the steps and the tally are the same. Soil after rain stays the case.
 - Sensitivity: survey and interview rules on days 16 to 20 (APPROACH Sensitive ground item 8); answers by role,
-  never by name; the observation from a window or a set spot with the teacher.
+  never by name; the observation from a window or together from one dry, stable place with the teacher, at three
+  visible spots the teacher selects, the printed picture sequence replacing any spot that cannot be viewed safely.
 - Candidates: group research to a shared result, **kept** as one class tally chart on day 19 (about 3 minutes);
   restating another's idea accurately, **kept** on day 17 and in the day 20 exchange (about 2 minutes on day 17).
 
@@ -176,13 +177,17 @@ added this pass (expert read finding 9; the trade is a structure pass item).
 - **A shorter session (30 minutes, about 26 working minutes).** Teaching days cut the opening retrieval and the exit
   ticket to about 3 minutes each. Assessment days skip both, with the setup cut to 2 minutes at each end; on sitting
   days (5, 12, 14, 27, 29) the papers are on the desks before the class arrives, so the opening setup is about 1
-  minute and the 27-minute sittings (days 12 and 29) fit. Day 20's observed part runs at about 60 seconds a pair (its
-  written part stays about 10 minutes), and day 27's hand-in time shrinks to about 9 minutes.
+  minute and the 27-minute sittings (days 12 and 29) fit. Inquiry and respond days keep every step and trim the
+  self-check to about 2 minutes and the partner share or gallery by about 1 (day 4 about 25, day 11 about 24, day 28
+  about 26), and day 30's reteach runs about 17 minutes beside its 9-minute reflect. Day 20's observed part runs at
+  about 60 seconds a pair (its written part stays about 10 minutes), and day 27's hand-in time shrinks to about 9
+  minutes.
 - **A year about 10 school days short (two weekly sessions lost).** Two fold-in days are named; nothing assessed
   and no owned part is cut, and day 10 stays, so unit 2 keeps its practice before the day 12 sitting:
   1. Day 3 (unit 1 practice), about 29 minutes saved: one narrowing try moves to day 1's exit ticket (already
      there), one three-way search try to day 2's exit ticket, and day 3's grade 3 retrieval
-     (g3-research-questions) to day 4's opening.
+     (g3-research-questions) into day 4's plan step, one of the plan's questions marked thick (about 1 minute, so
+     day 4 holds about 29).
   2. Day 13 (unit 2 respond), about 29 minutes saved: unit 2's regrouped reteach joins the mid-year respond day (day
      15), which already works from unit 2's class count.
   Total about 58 minutes, two sessions, leaving 28 of the frame's 30 days; the check weeks move with the school's

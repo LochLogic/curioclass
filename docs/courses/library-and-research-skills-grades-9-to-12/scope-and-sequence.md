@@ -43,13 +43,13 @@ in data/plans/library-and-research-skills-grades-9-to-12/days.csv; this page hol
   | Assumed row | Last used | Treatment |
   |---|---|---|
   | g8-test-assumptions; g8-research-product | Library 6 to 8, grade 8 (optional course) | Retrieval day 2 |
-  | g8-multiple-views-gather | Grade 8 | Retrieval days 2 and 10 (day 10 for unit 2's use, views for a decision) |
+  | g8-multiple-views-gather | Grade 8 | Retrieval days 2 and 12 (day 12 for unit 2's use, views for a decision) |
   | g8-news-lateral | Grade 8 | Retrieval day 3 |
   | g8-compare-wikis | Grade 8 | Retrieval day 4 |
   | g8-fair-use-basics | Grade 8 | Retrieval day 11 |
   | g8-diverse-team | Grade 8 | Retrieval day 13 |
   | g7-citation-style (the set citation style g10-label-own-work uses) | Library grade 8 (6 to 8 days 42 and 53, an optional course), two grades back; ELA grade 9 unit 4 taught the works-cited format (e9-w-short-research) | Readiness, last ten minutes of day 27 (check 3's respond day): one source cited in the set style; a miss gets a ten-minute reteach on day 28 or 29 |
-| g9 rows (unit 3 and 4 assumptions) | Grade 9 | Retrieval: days 19 (g9-fair-sides), 20, 22, 28, 30, 33 |
+  | g9 rows (unit 3 and 4 assumptions) | Grade 9 | Retrieval: days 19 (g9-fair-sides), 20, 22, 28, 30, 33 |
   | g10 rows (unit 5 and 6 assumptions) | Grade 10 | Retrieval: days 37, 39, 44, 45, 49, 51 |
   | g11 rows (unit 7 and 8 assumptions) | Grade 11 | Retrieval: days 55, 57, 63, 66 |
 
@@ -62,7 +62,7 @@ in data/plans/library-and-research-skills-grades-9-to-12/days.csv; this page hol
   respond time. Grades 10 to 12 have one readiness check, day 27's citation style (above, last used in library grade 8,
   two grades back, in an optional course); every other row they assume was taught inside this band the year before.
   Rows used earlier the same year also come back in the
-  `retrieves` column (the lateral routine on days 10, 15 and 23, the log on days 12, 21, 25 and 40, the database
+  `retrieves` column (the lateral routine on days 10, 15 and 23, the log on days 21, 25 and 40, the database
   move on day 29, the synthesis map on day 38, the advanced search on day 46, the fast-news check on day 56, the
   system on day 64).
 - **Lateral reading time** (frame bullet; the course's one time figure). Grades 9 and 10 hold nine sessions whose main
@@ -128,7 +128,7 @@ presentation, ending with each student's change line and the self-check. Fair si
 needs them; licenses before the memo because the memo is the first product that uses other people's images and
 quotes. The memo takes four days because it holds two owned rows (III.A.3's change line, II.B.3's fair views).
 
-- **Retrieval:** days 10 (g8-multiple-views-gather), 11 (g8-fair-use-basics) and 13 (g8-diverse-team). No readiness
+- **Retrieval:** days 10 (the unit 1 lateral routine), 11 (g8-fair-use-basics), 12 (g8-multiple-views-gather) and 13 (g8-diverse-team). No readiness
   check.
 - **End-of-unit assessment:** the year-end check, day 17, with the day 16 change line scored as the III.A.3 item.
   Response time: day 18.
@@ -364,7 +364,7 @@ says so in its note, inside the unit's days.
 
 None open.
 
-Settled in the group fix pass (2026-11-26): the grade 8 rows are retrievals only (days 2, 3, 4, 10, 11, 13) with the
+Settled in the group fix pass (2026-11-26): the grade 8 rows are retrievals only (days 2, 3, 4, 11, 12, 13) with the
 reteach-for-all line, by the lead call on a band year's first day; the readiness checks on days 1 and 9 are gone. The
 lateral routine card (day 3) is the band's end form, and day 3 names how the grade 5 and 6 to 8 cards map to it. Talk
 days 13, 22 and 24 open with SEL's grades 9 to 12 talk turn card. The frame now states the school-day formula (fix pass, lead call 4); unit 8's owned codes on day 70 and unit 5's

@@ -72,8 +72,8 @@ Course `library-and-research-skills-grades-6-to-8` (catalog id `library-6-8`), g
   Library is not a core course and a school may not run grade 5 (lesson 32), so each retrieval carries the line "a
   class that did not take library grade 5 gets the ten-minute reteach from that unit's show-me case for every
   student", as the K to 5 courses do: unit 1's on days 2, 3 and 4; unit 2's on days 7 and 8; unit 3's on day 15. Grade 7 and 8 rows assume this course's rows of the year before or earlier the
-  same year, so each opens as a five-minute retrieval task at the start of the unit's day 2 (day 1 stays clean for the
-  hook and the question). Each unit row names its items.
+  same year, so each opens as a five-minute retrieval task at the start of the unit's day 2, or of day 3 for the second
+  set in units 5, 6, 7 and 9 (day 1 stays clean for the hook and the question). Each unit row names its items.
 - **Evidence.** Daily: an exit ticket that asks the student to do the skill once on a new case, with error letters
   for the usual slips, on show-me and practice days; the research log on inquiry days (APPROACH.md). End-of-unit
   assessment: a sitting of about 30 to 35 minutes on an unseen invented case (a search planned, a page judged, a

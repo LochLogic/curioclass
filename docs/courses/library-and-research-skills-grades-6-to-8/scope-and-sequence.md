@@ -192,8 +192,8 @@ path on day 43 (card withdrawn); pages finished and shared on day 44.
 ### Unit 9. Read the news, research as a team (days 47 to 52, weeks 20 to 29)
 
 Arc: report and opinion, the outlet check and tracing a claim on day 47, with first answers written and teams formed
-from them; the question sort by kind shown on day 48 (Understanding: the frame calls it practice, but the sort is new
-here) while four news items are checked and the exchange planned; research and findings sent to the partner class on
+from them; the question sort by kind shown on day 48 (Understanding: the frame's show-me and practice day, and the sort is
+new here) while four news items are checked and the exchange planned; research and findings sent to the partner class on
 day 49 (card withdrawn); the other class's findings built on and the product drafted on day 50; comments answered and
 the product revised after teacher feedback on day 51; the product shared with its real audience and the change lines
 written on day 52.
@@ -224,8 +224,9 @@ written on day 52.
 | 6, year-end, grade 8 | 53 | 31 | 54, week 32 (band reflect) | Unit 9 in full; units 7 and 8 |
 
 Every check is the end-of-unit assessment of the unit just before it, so its own unit's items are new cases, not a
-repeat; the earlier units it samples are sat on new cases 8 to 23 weeks after their sittings (8 to 11
-weeks at the mid-year checks, about 22 to 23 at the year-end checks), so no task form repeats
+repeat; the earlier units it samples are sat on new cases 8 to 23 weeks after they were last assessed (8 to 11
+weeks at the mid-year checks; at the year-end checks 22 to 23 for units 1, 4 and 7 and 11 to 15 for units 2, 5 and 8,
+after their mid-year checks), so no task form repeats
 inside two weeks. Every owned code is sampled on at least one check day: II.C.1 through day 27's record sheet, counted
 at check 3. The checks sit on the frame's weeks and on the target weeks the end table of CALENDAR.md gives (20 and 31,
 18 and 31, 16 and 31), off every core check week. By school day (rule 3, mid-year checks), day 11 is school day 98

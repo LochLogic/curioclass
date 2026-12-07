@@ -80,7 +80,7 @@ Course `library-and-research-skills-grade-1` (catalog id `library-1`), grade 1. 
   student account.
 - **Devices.** None per student. One shared class device (the teacher's) is used in unit 2 for g1-device-stop-rule:
   the teacher opens one page and children use only that page, then practice the stop rule on pretend cases. No owned
-  code needs technology; the carried AASL.VI.A.1 is met in full on the paper path, where the pretend screen cards
+  code needs technology; grade 1's with-help part of AASL.VI.A.1 (owned by g3-safe-searching) is taught in full on the paper path, where the pretend screen cards
   hold the same cases and the teacher opens a printed "page" in a card frame. A projector may show a read-aloud page
   bigger; the printed page does the same job in full.
 - **Safety read.** No hands-on materials beyond books, paper, crayons and sticky notes, no field work and no trip, so

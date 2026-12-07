@@ -153,10 +153,10 @@ their nests?" Skill card withdrawn on day 18.
 
 *What can our class find out together, and how do we make each page better?*
 
-Arc: a finished pretend class book and the page template (day 21); each child picks a wonder from a picture menu of
+Arc: a finished pretend class book and the page template, the teacher saying what one page taught them (day 21); each child picks a wonder from a picture menu of
 6 to 8 wonders the source set answers (their own where it is on the menu) and finds the answering page (day 22; the
-source set is written so each menu wonder has one answering page, so every child has a found fact by day 23); drafts a page with a sticky-note source line (day 23); star and wish modeled (day 24); stars and
-wishes in pairs and each maker revises (day 25); the book shared on day 27 after the end-of-unit assessment. The
+source set is written so each menu wonder has one answering page, so every child has a found fact by day 23); drafts a page with a sticky-note source line (day 23); star and wish modeled (day 24); in pairs, what
+the draft taught them, a star and a wish, and each maker revises (day 25); the book shared on day 27 after the end-of-unit assessment. The
 page is drafted before feedback is shown so the star and wish have real work to land on. Seven days by load: the
 product needs draft, advice and revision (the frame's reason). Host: science:s1-parent-offspring (science grade 1
 unit 7, weeks 24 to 26) or caring for birds in ELA grade 1 unit 4 (weeks 24 to 32); stand-alone: "How do animal
