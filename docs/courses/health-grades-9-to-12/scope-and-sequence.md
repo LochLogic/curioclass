@@ -33,8 +33,9 @@ unit. The slots practice NHES.S6.12.4 and NHES.S6.12.5, owned by unit 16; they a
 second self-check (the student rates their use of the steps and names a next step, bar criterion 8; the first sits on
 an earlier day of the unit, named in its note), and the marked sheets come back on the next unit's second day with a
 five-minute re-try of one not-yet step on a new line. The course-level respond days (36 and 80) re-rehearse the rest.
-In the spoken units (8, 9, 10 and 12) every student is heard on a class record sheet across the unit's last two days, at
-two or three short pair stations the teacher moves between, half on each day; any student may write or use a card.
+In the spoken units (8, 10 and 12) every student is heard on a class record sheet across the unit's last two days, at
+two or three short pair stations the teacher moves between, half on each day; any student may write or use a card. In
+unit 9 the teacher records each student's teamwork and negotiation moves team by team on the check day.
 
 ## Earlier-grade rows and their treatment
 
@@ -107,8 +108,9 @@ Each unit's last teaching-day note says "Card withdrawn". In unit 10 the boundar
 the conflict card, modeled that day, for its last task. Kinds follow GLOSSARY "teaching day": a day that
 carries an indicator for its first time in the course is Understanding, even where students apply the steps on it, so
 most teaching days are Understanding (51); the Fluency days (38, 77) practice what the day before taught; the
-Application days (71, 74) use taught steps on new cases in the sensitive units. Every day names its behavior outcomes
-(HECAT) in the note.
+Application days (71, 74) use taught steps on new cases in the sensitive units. Each unit names its behavior outcomes
+(HECAT) across its day notes, and every day ties to its unit's. The sensitive units list the codes they practice as
+`~` partial codes: they own none.
 
 ### Unit 1. Wellness and a goal
 
@@ -173,7 +175,7 @@ line card names 988 by purpose. Candidate (help a friend reach a counselor): kep
 ### Unit 9. Teams and other views
 
 Course days 31 to 34, week 7. Teamwork roles (day 31; teams formed for units 17 and 18), negotiation (day 32), adapting a
-message to other views (day 33). The teamwork record runs over days 33 and 34, half the teams each day; check day 34 adds
+message to other views (day 33). The teamwork record is taken team by team on check day 34, which adds
 an unseen written scenario per student. Candidate (respect differences): kept, one scene on day 33.
 
 ### Unit 10. Limits, consent and conflict
@@ -210,7 +212,7 @@ Course days 52 to 54, week 11. Day 52 opens on the readiness results, judges gro
 on a budget from the invented flyer (the judgment of time, money and who cooks that NHES.S7.12.2 asks); day 53 is the
 station day only: several distinct practices, each recorded per student (soap and towels from school stock, reusable
 trays, the optional no-cook items about $45; allergies checked first, no knives, clean-up five minutes; eating
-optional). Where the room has no sink, hand washing runs at the nearest sink in turns or the food stations move to a
+optional, and a food-free station always open). Where the room has no sink, hand washing runs at the nearest sink in turns or the food stations move to a
 room with one; sanitizer does not stand in for hand washing before food handling. Check day 54 carries the station
 record and holds goal slot 10 (a 30-minute sitting). Candidate (food safety at home): kept, one line at day 53's
 hand-washing station.

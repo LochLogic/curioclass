@@ -40,7 +40,8 @@ build/scope-writes/scratch/physical-education-grades-k-to-2/make_days.py, then f
 - **Safe space and equipment in every note.** Every movement day's note names its space, its equipment and the
   no-equipment path (the frame's low-equipment version: rolled socks, paper-plate paddles, tape and chalk, string
   ropes), the water break and shade on warm outdoor days where the unit runs outside, and the Required access items
-  (a soft surface in units 2, 9 and 15; real child life jackets in unit 22). The wet-weather version of every unit is
+  (a soft surface in units 2, 9 and 15; real child life jackets in unit 22). Every balloon (units 3, 5, 11 and the
+  checks after them) is in a cloth cover, never bare (choking risk under age 8), after a latex allergy check. The wet-weather version of every unit is
   the cleared room with the same stations; units 14 and 20, which want the most space, shrink the play area and keep
   the no-one-out rule.
 
@@ -111,7 +112,8 @@ watch; respond day 23.
 Days 24 to 34 (weeks 10 to 14). The equipment rules open the unit with the roll because this is the first unit
 with a ball a pair; catching follows (day 26), then the partner toss (day 29) once both are in hand. Candidate
 settled: roll-to-the-pins is kept as a station (day 28; on the shorter path it folds into day 31's stations).
-Checks days 32 and 33; respond 34. Balloon allergy check before any balloon.
+Checks days 32 and 33; respond 34. Balloons in a cloth cover only, never bare (choking risk under age 8), and a
+latex allergy check before any balloon.
 
 ### Unit 4. Feet on the ball
 
@@ -128,7 +130,9 @@ Days 46 to 59 (weeks 19 to 24). Paddle striking first (balloon, then tee), then 
 owned later (bounce, toss, rope), then choice stations with the goal steps card's first rung: the child needs
 stations to choose from before choosing. The early tries are marked as growth only. Candidate settled: the balloon
 keep-up count against the child's own first try is kept (day 55), the count private. Checks days 57 and 58; respond
-59. Safety read (striking tools).
+59. Safety read (striking tools). Balloons in a cloth cover only, never bare, after a latex allergy check. Ropes
+are one station of 8 (the frame's $16 purchase if the school has none, counted in unit 18's 30), so the rope
+tries run as a station the class takes turns at; string ropes make up the rest.
 
 ### Unit 6. Moving makes me strong
 
@@ -173,7 +177,8 @@ and 111; respond 112.
 Days 113 to 122 (weeks 14 to 17). Bouncing first, then the calm-down card in its grade 1 form (SEL K to 2 unit 8
 has taught it, weeks 5 to 8), then the hand strike, so a missed balloon is the first real use of the calm step.
 Candidate settled: the calm-step card in a pocket of the child's own sheet is kept (day 119). One check day (121)
-with the balloon mark carried from day 120; respond 122. Sensitive: emotions.
+with the balloon mark carried from day 120; respond 122. Sensitive: emotions. Balloons in a cloth cover only, never bare (choking risk under age 8), after a
+latex allergy check.
 
 **Grade 1 mid-year check:** days 123 and 124 (week 18), respond day 125.
 
@@ -296,7 +301,7 @@ One page a year, the same shape for each.
 
 | | Kindergarten | Grade 1 | Grade 2 |
 |---|---|---|---|
-| Inputs | 80 sessions of 30 minutes; cue cards, picture task cards, record sheet; soft balls, balloons, paddles, cones, ropes, scarves (or the no-equipment path); a soft surface | The same, plus mats (unit 9), beanbags and playground balls, a music track or drum | The same, plus long-handled bats or noodles, ropes matched to height, a long rope, real child life jackets |
+| Inputs | 80 sessions of 30 minutes; cue cards, picture task cards, record sheet; soft balls, balloons in cloth covers, paddles, cones, one station of 8 ropes, scarves (or the no-equipment path); a soft surface | The same, plus mats (unit 9), beanbags and playground balls, a music track or drum | The same, plus long-handled bats or noodles, ropes matched to height, a long rope, real child life jackets |
 | Activities | Units 1 to 7: own space and signals, balances and in-place moves, roll and catch, kick and tap, striking and early tries with choice stations, body changes, moving and feeling | Units 8 to 14: traveling ways and movement words, weight shifts and rope, send and receive with kind partners, bounce and hand strike with calm steps, heart and feet and tools, dances, games from many places | Units 15 to 22: sequences and stretching, overhand throw with goals, ball stations with team talk, rope with food and drink, long-handled striking with rules and fairness, chase and flee, dance sequences, water safety and looking back |
 | Outcomes | Kindergarten outcome per standard (band section above), checked by unit checks and two course-level checks | Grade 1 outcome per standard, checked the same way | Grade 2 outcome per standard, checked the same way, records handed to grades 3 to 5 |
 
