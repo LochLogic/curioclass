@@ -579,10 +579,50 @@ def drift(node):
     return ch / max(tot, 1)
 
 
+def tracked(node):
+    """A node a small-change read may cover: any chain node, or a course node (frame down) of any subject. Outside the
+    chains a delta read only saves reading: nothing is locked and RIPPLE turns no layer below green or red (Lemay's
+    efficiency ask, 2026-12-07)."""
+    if in_chain(node):
+        return True
+    p = node.split(':')
+    return p[0] in ('frame', 'ss', 'unit', 'section', 'day') and len(p) >= 2 and p[1] in _meta()
+
+
+def parent_text(p):
+    """files@hashes of a parent node as it stands: a chain node's anchor, else its files (a band's grades) now."""
+    if in_chain(p):
+        return latest_anchor(p)
+    fs = [f for m in members(p) for f in stamp.files_of(m)]
+    return _fh(fs, [stamp.file_hash(f) for f in fs]) if fs and all(stamp._path(f).exists() for f in fs) else ''
+
+
+def parent_record(node):
+    """The parents value a passing read of a course node outside the chains records: its parent's text as read."""
+    p = parent_of(node)
+    t = parent_text(p) if p else ''
+    return '%s=%s' % (p, t) if t else ''
+
+
+def _parent_then(node, full):
+    """The parent text a node was last read against: recorded with the read, else (reads filed before 2026-12-07) the
+    parent's latest passing stamps on or before that read's date."""
+    rec = recorded_parent(node)
+    if rec:
+        return _unfh(rec)
+    out = {}
+    for m in members(parent_of(node)):
+        rows = [r for r in _rows_of(m) if (r.get('result') or 'pass') == 'pass' and r['date'] <= full['date']]
+        if not rows:
+            return None
+        out.update(zip(rows[-1]['files'].split('; '), rows[-1]['hashes'].split('; ')))
+    return out
+
+
 def delta_ready(node):
     d = drift(node)
-    if not in_chain(node):
-        sys.exit('chain: %s is not in a chain course' % node)
+    if not tracked(node):
+        sys.exit('chain: %s is not a course node a small-change read can cover' % node)
     if d is None:
         sys.exit('chain: %s has no full passing read whose text git still holds: read it in full' % node)
     if d > DRIFT_CAP:
@@ -605,18 +645,25 @@ def delta_info(node):
     for f, h in zip(full['files'].split('; '), full['hashes'].split('; ')):
         diffs.append(_udiff(text_at(f, h) or '', text_now(f), f))
     p = parent_of(node)
-    pdiff = []
+    pdiff, unknown = [], False
     if p:
-        was, now = _unfh(recorded_parent(node)), _unfh(latest_anchor(p))
-        for f, h in now.items():
-            if was.get(f) != h:
-                old = text_at(f, was[f]) if f in was else ''
-                pdiff.append(_udiff(old or '', text_at(f, h) or '', f))
+        was = _unfh(recorded_parent(node)) if in_chain(node) else _parent_then(node, full)
+        now = _unfh(parent_text(p))
+        if was is None:
+            unknown = True
+        else:
+            for f, h in now.items():
+                if was.get(f) != h:
+                    old = text_at(f, was[f]) if f in was else ''
+                    pdiff.append(_udiff(old or '', (text_at(f, h) if in_chain(node) else text_now(f)) or '', f))
     brief = ('A small-change read. The node was read in full and passed (%s). Read only what changed: its own diff '
              'and the diff of its parent since it was read. Answer: STATUS: PASS or STATUS: FAIL (hard faults only, '
              'AGENTS.md; a disagreement with a layer below is listed under "For the lower layers", never failed), '
              'then RIPPLE: none (nothing below this node is affected) or RIPPLE: yes (name what below needs a look). '
              'Keep the read-hashes and read-kind footers.' % full['report'])
+    if unknown:
+        brief += (' The parent text this node was read against is not on record: check the changed lines against '
+                  'the parent (%s) as it stands.' % p)
     return {'nodes': {node: {f: stamp.file_hash(f) for f in fs}}, 'what': 'a small-change read of %s' % node,
             'kind': 'delta', 'drift': round(d, 3), 'brief': brief, 'diff': ''.join(diffs), 'parent_diff': ''.join(pdiff),
             'footer': '<!-- read-kind delta -->'}
@@ -1218,6 +1265,26 @@ def band_self_test():
                                                              encoding='utf-8')
                 reset()
                 assert not green(pn) and chain_state('frame:demo-sel') == 'blocked'
+                # outside the chains (math is off): a small-change read of a course node, with its parent's diff
+                (R / 'data/progressions/math.csv').write_text('strand,grade,skill_id,notes\nn,1,m1,count\n',
+                                                              encoding='utf-8')
+                (R / 'docs/courses/demo-math').mkdir(parents=True)
+                fr = R / 'docs/courses/demo-math/frame.md'
+                fr.write_text(' '.join('word%d' % i for i in range(40)) + '\n', encoding='utf-8')
+                g = ['git', '-C', t, '-c', 'user.name=t', '-c', 'user.email=t@t']
+                subprocess.run(['git', 'init', '-q', t], check=True)
+                subprocess.run(g + ['add', '-A'], check=True)
+                subprocess.run(g + ['commit', '-qm', 'math'], check=True)
+                assert tracked('frame:demo-math') and not tracked('prog:math:1') and not in_chain('frame:demo-math')
+                stamp.add('frame:demo-math', 'docs/reviews/r.md', 'Claude')
+                assert recorded_parent('frame:demo-math').startswith('data/progressions/math.csv#')
+                fr.write_text(fr.read_text(encoding='utf-8').replace('word3 ', 'wordthree '), encoding='utf-8')
+                (R / 'data/progressions/math.csv').write_text('strand,grade,skill_id,notes\nn,1,m1,count to 20\n',
+                                                              encoding='utf-8')
+                reset()
+                info = delta_info('frame:demo-math')
+                assert 'wordthree' in info['diff'] and 'count to 20' in info['parent_diff'], info
+                assert 'not on record' not in info['brief']
     finally:
         ON = mod.ON = keep
         reset()
