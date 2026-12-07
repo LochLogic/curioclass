@@ -1,0 +1,48 @@
+STATUS: PASS
+Line: frame us-history-i (trusted final read)
+
+I read docs/courses/us-history-i/frame.md in full, cold, against its frames.csv and course-list.csv rows (grade:11), all 27 grade 11 rows of data/progressions/social-studies.csv (the excluded list has no grade 11 entry), the one-hop rows its assumes, hands_on and seams name, the social studies lens, DEFAULTS.md, the AGENTS.md rules, and the codes it names in ma-hss-2018, c3-indicators and ccss-literacy-6-12. As found, the read FAILED on three FIRM faults. (1) Seams left out three hands_on handoffs (psy-research-methods, psy-data-analysis and psy-science-of-mind), and frame.py check noted the gap. (2) Unit 4's "Why" said reform closes the unit, but the frame's own Cross-subject calendar puts the reform context in week 11 and the project question in week 12. (3) Units 5, 6 and 8 each send the sensitivity agent to communities "as listed under Sensitivity reads", but that list did not name them, so the agent's study list was incomplete. The arithmetic, the unit week ranges, every day reference, row placement, the assumes seams and the standard codes all hold. All three FIRMs are fixed in frame.md, so the read now passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| frame.md:74-99 | FIRM | ladder / layers above | Handed-on table omits the hands_on handoffs us1-research-inquiry to psy-research-methods, us1-argument-writing to psy-data-analysis, us1-news-reading to psy-science-of-mind (frame.py note "Seams does not name psy-..."). | Heading "Handed on to US History II and Psychology", one sentence on Psychology in line 76, three table rows added (done). |
+| frame.md:131 | FIRM | self-contradiction (sequence) | Unit 4 "Why": "reform closes the unit", against the Cross-subject pick (reform context week 11, question week 12, the first two weeks of unit 4). | "reform's context opens in week 11 and its research project (weeks 12 to 15, see Cross-subject) closes the unit, leading to the sectional crisis through abolition." (done) |
+| frame.md:16 | FIRM | sensitivity control / self-contradiction | Units 5, 6 and 8 name communities "as listed under Sensitivity reads" (Native nations for the 1862 land laws; Chinese American and Mexican American for the citizenship cases; Yankton Dakota and other Native nations) that the list omits. | Added each to the unit 5, 6 and 8 entries of line 16 (done). |
+| frame.md:76 | SOFT (fixed with FIRM 1, same line) | dangling reference | "the For the lead list names the overlap", but For the lead says "None open". | Now "The course in brief names the overlap (US Government in the same year)." |
+| frame.md:166-177 | SOFT | incomplete inbound list | "Leans from the other subjects" lists ELA only. Also leaning on us1 rows: computer science g11-policy-change, ELD g11-ss-explain and g11-ss-argue, SEL g11-rds-ask-questions, g11-soc-why-rules and g11-soc-fair-rules, library g11-method-note, g11-learn-across-difference and g11-lateral-news. | Add those rows, or retitle the table "from ELA 11". |
+| frame.md:9 | SOFT | precision | "every USI code is owned by one row": MA.USI.T4.2a to T4.2e sit in no row's standard (covered through T4.2, whose row has students research one whole lettered part). | "every USI code is owned by one row (T4.2a to e through T4.2)". |
+| frame.md:8 | SOFT | wording | The general rule "any other earlier-grade row ... last used two or more grades back opens with a readiness check" would catch the grade 9 wh1 rows, which the rows (and the seams) open with retrieval. The parenthetical enumeration is right. | State that grade 9 content rows open with retrieval. |
+| frame.md:114 | SOFT | model table | corroboration "first used Unit 1": no unit 1 row carries it in model_in or model_out (it appears there only as the five checks' "corroborative value"). | "Unit 1 (inside the five source checks)" or first use unit 2. |
+| frame.md:129 | SOFT | wording | Unit 2 C3 cell reads "None owned here. None owned; ..." (duplicate). It also calls branches-of-government "the grade 8 model", while the Models table says introduced in grade 3 and last carried in grade 9. | "None owned here; review of corroboration and of the branches-of-government model (last carried grade 9)." |
+| frame.md:130 | SOFT | wording | "the Monroe Doctrine of 1823 as owned background": no row owns it (us1-empire only recalls it). | "taught as background". |
+| frame.md:133 | SOFT | one-hop claim | "Brown was met in grade 5 and grade 8's civil rights laws": ss5-civil-rights-movements names Brown; ss8-civil-rights-laws does not. | "Brown was met in grade 5". |
+| frame.md:7 | SOFT | precision | "the Senate's vote on the League of Nations": the Senate voted on the Versailles Treaty, which held the League covenant. | "the Senate's votes on the Versailles Treaty and the League". |
+| frame.md:3 | SOFT | US spelling | "catalogue id". | "catalog id". |
+| frame.md:136 | SOFT | runnability (tight) | Unit 9 holds a survey, a research report written as a several-page argument in three drafts, news reading, the whole war, a debate day, the end-of-unit assessment and a respond day in 16 days. It runs only if drafting is partly home work. | Name where the drafts are written (class or home) in the unit 9 row. |
+
+Counts: 3 FIRM, 11 SOFT (one of them fixed in passing).
+
+For the layer above: none.
+
+For the layers below:
+- s04 runs the reform survey on days 55 and 56 and the project question on day 56, and hands in the paper on day 69 (week 14). The frame's milestone calendar puts the essay and talk in week 15, and only day 71 of unit 4 falls in week 15. The scope and sequence and the ELA 11 milestone calendar should agree on the hand-in week.
+- The scope and sequence and the unit plans should carry the three Psychology handoffs and the added sensitivity-read communities (units 5, 6, 8) where they list them.
+
+Checked:
+- frames.csv: 9 units, 160 days, 50 minutes, 5 a week, 32 weeks, year: all match. Unit days 19+15+13+21+21+13+13+17+16 = 148; checks 3+4+5 = 12; total 160. No unit is over 25 days.
+- Day layout: U1 1-19, U2 20-34, U3 35-47, check 1 48-50 (week 10), U4 51-71, U5 72-92, check 2 93-96 (weeks 19-20), U6 97-109, U7 110-122, U8 123-139, U9 140-155, check 3 156-160 (week 32). Every unit's stated week range matches. Day refs 1, 4, 16, 35, 38, 97, 107, 113, 132, 135, 144 each fall in the unit named.
+- All 27 owned rows are placed once. Every earlier-grade assumes pair appears in Seams (scripted check: none missing, none extra), and the handoff kinds match the rows. There are no intra-grade assumes. All 15 later rows that assume us1 rows are named after the fix.
+- Every MA.USI code T1.1 to T7.8 is owned by a grade 11 row, and the unit columns match the rows. The NML split (T1.5, T2.1, T2.2, T3.2, T4.1 to T4.3 here; the rest in gov rows) is right. The C3 and CCSS RH/WHST 11-12 codes exist and match the rows' lit: leans.
+- Models table: first-grade and last-grade-10 carriers match the progression, and the later-unit lists match the rows (corroboration noted above).
+- Facts: Pontiac's War (May 1763) before the Proclamation (October 1763); the MA, VA and NY ratifying conventions with recommended amendments; the 1801 transfer; Worcester (1832), McGirt (2020), Sioux Nation (1980); the Gadsden Purchase (1853); about a million people moved by the domestic slave trade; Colfax (1873); the 1877 statehouse withdrawals; Elk (1884), Yick Wo (1886), Wong Kim Ark (1898); the 2022 boarding school report; Rock Springs (1885); the Red Summer (1919); Schenck (1919); Government's unit 9 local action and its fall term (Government frame).
+- No em dashes, "Curio Class" in full, and no product names. The college-level framework is unnamed in this frame.
+- frame.py check: 0 failures for us-history-i, and the Seams note is gone after the fix.
+
+Not checked: scope and sequence, days.csv, unit plans, days. (Since Time Immemorial's internal unit and level numbering was not checked against the source.)
+
+## Fixed and re-checked
+1. Seams (lines 74 to 99): heading now "### Handed on to US History II and Psychology". Line 76 adds: "Psychology (grade 11 or 12, its rows at grade 12 in the data) picks up the research cycle, the argument and lateral reading; a grade 11 student taking it the same year meets each as a short teach." Three rows were added: "| Unit 1, us1-research-inquiry | psy-research-methods (Psychology (grade 12)) | The research cycle retrieved for study design: question, sample, design, measure and ethics |", "| Unit 5, us1-argument-writing | psy-data-analysis (Psychology (grade 12)) | The history argument retrieved for claims about a study: claim, evidence, counterclaim and limit |", "| Unit 9, us1-news-reading | psy-science-of-mind (Psychology (grade 12)) | Lateral reading and checking a claim's sponsor, retrieved on the first claim-checking day |". In the same line, "the For the lead list names the overlap" now reads "The course in brief names the overlap (US Government in the same year)".
+2. Unit 4 "Why this unit, here" (line 131): "reform's context opens in week 11 and its research project (weeks 12 to 15, see Cross-subject) closes the unit, leading to the sectional crisis through abolition."
+3. Sensitivity reads (line 16). Unit 5 adds "and the pages of the Native nations named for the 1862 land laws". Unit 6 adds "and Chinese American and Mexican American scholarship on the citizenship cases". Unit 8 adds "and the Yankton Dakota and other Native nations' own pages on citizenship and voting".
+`frame.py check`: 0 failures. Status flipped to PASS.
+<!-- read-hashes {"frame:us-history-i": {"docs/courses/us-history-i/frame.md": "724e16d73e77e28c"}} -->

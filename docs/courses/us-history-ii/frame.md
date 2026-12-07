@@ -201,7 +201,7 @@ Math (all earlier grades; no same-year lean):
 
 | Lean | Other subject and grade | Used in this course | Note |
 |---|---|---|---|
-| math:alg1-graph-features-rates (read key features of a graph) | Algebra I, grade 9 | Unit 1 (us2-econ-toolkit) | Two years earlier: a short reminder on reading where two lines cross is enough |
+| math:alg1-graph-features-rates (read key features of a graph) | Algebra I, grade 9 | Unit 1 (us2-econ-toolkit) | Three years earlier: a short reminder on reading where two lines cross is enough |
 | math:8.F.B.5 (describing change on a graph), math:7.RP.A.3 (percent change) | Math grades 8 and 7 | Unit 7 (us2-civil-rights-laws) | Earlier grades: retrieval only |
 
 ELA, same year (the availability calendar for the ELA 12 frame):
