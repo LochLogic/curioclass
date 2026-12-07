@@ -18,9 +18,10 @@ scope and sequence sets the days later.
   on wh2-globalization inside day 1; comparative advantage worked (2); tariffs, quotas and the free-trade argument (1); balances of trade
   and payments and exchange rates (1); productivity and globalization's effects from data (1); end-of-unit assessment
   (1); respond day (1). Unit 8, 9 days: retrieval task and job choice, with targeted ss8-public-budget support that
-  day (1); the labor market, income risk and the first-year budget, pay stub and withholding inside it (1); a
-  first tax return, which opens identity protection (1); advertising evidence, ways to pay and consumer protection (1);
-  insurance quotes, identity protection finished (1); the informed action (2); assessment (1); respond day (1). The tightest unit: if day 4 overruns,
+  day (1); the labor market, income risk and the first-year budget, pay stub and withholding inside it (1);
+  advertising evidence, ways to pay and consumer protection (1); the informed action (2); a first tax return, which
+  opens identity protection (1, day 64, as econ-earning-income sets); insurance quotes, identity protection finished
+  (1); assessment (1); respond day (1). The tightest unit: if day 3 overruns,
   consumer protection is finished in the action days, which check public consumer-protection advice. Unit 9, 11 days:
   retrieval task, banks, simple and compound interest, real and nominal rates (1); saving policies investigated (1);
   credit as one running case on one made-up offer, its terms, report and disclosure (1); the results of not repaying

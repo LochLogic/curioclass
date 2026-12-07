@@ -12,7 +12,7 @@ days later.
   32 weeks. Each unit's days include its end-of-unit assessment and one respond day (a unit over 25 days also holds a
   mid-unit assessment; none here is over 20); a unit that assumes an earlier grade's row last used two or more grades
   back gets a readiness check before it opens (units 2 and 6, on grade 5 rows unused in grades 6 and 7), and a
-  row used the year before (or earlier this year) opens as a retrieval task inside a day (units 1, 3 and 7).
+  row used the year before (or earlier this year) opens as a retrieval task inside a day (units 1, 2, 3 and 7).
 - **Standard.** Massachusetts 2018 grade 8 (MA.8.T1 to MA.8.T7) is the content anchor: every one of its 56 codes
   sits with one of the 27 grade 8 progression rows, so every code sits in one unit below. Parent codes carry their
   lettered parts where the rows cite only the parent: MA.8.T5.6 carries MA.8.T5.6a to MA.8.T5.6c (unit 6: each
@@ -46,8 +46,8 @@ days later.
   plan, runs the C3 arc, and ends with an end-of-unit assessment that includes a task from an unseen source.
   Content is taught directly: foundations, founding, structure, then participation, rights, the levels of
   government, change and the press.
-- **Founding documents lens.** The Declaration, the Constitution and the Bill of Rights are read seven times across
-  Curio Class (ELA 8, this course, ELA 9, ELA 11, US History I, ELA 12, Government). Here the lens is what each
+- **Founding documents lens.** The Declaration, the Constitution and the Bill of Rights are read again and again across
+  Curio Class (after grades 3 and 5: ELA 8, this course, World History I, ELA 10, ELA 11, US History I, ELA 12, Government). Here the lens is what each
   document does: its claims, its structure and powers, and what it left out; rhetoric belongs to ELA.
 - **Informed action.** Unit 10, the year's last: the class deliberates on a school or community problem, compares
   deliberative procedures, chooses an action itself and carries it out in class or through a school-mediated presentation to a willing audience beyond the class. Action is the
@@ -110,8 +110,8 @@ taught in grade 5, since grades 6 and 7 are world geography and ancient civiliza
 | The Civil War; the Reconstruction amendments | ss5-civil-war; ss5-reconstruction-amendments (content revisited) | Unit 6 (ss8-amendments-civil-war), opened with a readiness check |
 | The civil rights movements | ss5-civil-rights-movements (content revisited) | Unit 6 (ss8-civil-rights-laws), in the same readiness check |
 
-Handed on to World History I (grade 9), then US History I (grade 11), US History II (grade 12), and US Government and
-Politics and Economics (grade 11 or 12)
+Handed on to World History I (grade 9), World History II (grade 10), US History I (grade 11), US History II (grade 12),
+and US Government and Politics and Economics (grade 12)
 
 | What this course hands on | Row here | What the next course does with it |
 |---|---|---|
@@ -133,7 +133,7 @@ Politics and Economics (grade 11 or 12)
 | Federalism, tribal nations as governments (one worked example), state rights documents, state and local government | ss8-federal-state-powers; ss8-state-rights-documents; ss8-state-local-government | gov-federalism (builds the third-sovereign law on grade 8's worked example); gov-rights-cases |
 | The civic action cycle | ss8-civic-action | wh2-global-problems; gov-local-action |
 
-Thread ends: grade 8 is the last year that teaches civics as its own course before Government in grade 11 or 12; the
+Thread ends: grade 8 is the last year that teaches civics as its own course before Government in grade 12; the
 grade 9 to 11 history courses carry its source and argument skills.
 
 ## Models carried
@@ -191,7 +191,7 @@ Grade 8, same year (the availability calendar):
 
 Earlier grades (assumed): math 7.RP.A.3 (m7-percent-problems, units 4 and 7: turnout, polls, tax and interest) and
 7.SP.A.1 (m7-random-samples, unit 4: a poll's sample). Later grades that build on this course: ELA 9
-e9-ri-purpose-rhetoric (the Declaration), ELA 10 e10-ri-seminal-documents (the founding documents).
+e9-ri-purpose-rhetoric (seminal US speeches), ELA 10 e10-ri-seminal-documents (the Declaration in its liberty set).
 
 Paired care with math 8 and science 8 (the cross read asks the grade 8 frames to be built side by side): this
 course needs nothing from math 8 or science 8 in the same year and assumes only grade 7 math; math 8's two-way

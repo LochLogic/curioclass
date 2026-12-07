@@ -92,17 +92,17 @@ Picked up from grade 8 Civics, with grade 7 and grades 9 and 10 (no US History I
 | wh1-philosophies-of-government (9) | Enlightenment and other theories of government | Unit 1, gov-foundations: readiness check, day 1 (last used in grade 10) |
 | ss8-interest-groups-policy (8) | civic groups and policy | Unit 1 (gov-civic-associations: readiness check, day 1), then retrieval tasks in unit 6 (gov-interest-groups) and unit 8 (gov-policy-debates) |
 | ss8-declaration, ss8-articles-convention, ss8-ratification-debate (8) | the founding documents and the ratification fight | Unit 2, gov-founding-documents: retrieval task inside day 7 (US History I used them the year before; the passages are printed, so a grade 11 taker is not lost), then read for central ideas and Federalist against Brutus |
-| ss8-civil-rights-laws (8) | civil rights law | Unit 2, gov-ideals-gap: readiness check, day 7, reteach station day 12 |
+| ss8-civil-rights-laws (8) | civil rights law | Unit 2, gov-ideals-gap: readiness check in day 6's last ten minutes, before the unit opens; reteach station day 12 |
 | ss8-federal-state-powers, ss8-state-local-government (8) | federalism, state and local government; tribal nations as governments, one worked example (Medicine Creek Treaty nations) | Unit 3, gov-federalism: readiness check, one-lesson reteach; the third-sovereign law builds on the worked example |
 | ss8-three-branches (8) | the three branches; a bill through committees, hearings and votes; congressional leaders; the Cabinet, agencies and armed services | Unit 4, gov-executive and gov-checks-balances: readiness check, which may test the bill's path and the executive's structure; the Congress opening builds on it |
 | ss8-courts-review (8) | courts and judicial review | Unit 4, gov-courts: retrieval task (US History I used it the year before) |
 | wh2-research-argument (10) | the researched argument | Unit 4, gov-limited-government: retrieval |
 | ss8-state-rights-documents (8) | state declarations of rights | Unit 5, gov-rights-cases: readiness check |
-| wh2-wwii-consequences (10) | the postwar order and human rights | Unit 5 (gov-rights-cases: the Universal Declaration; readiness check, day 38, last used in grade 10), then retrieval in unit 7 (gov-international-orgs) |
+| wh2-wwii-consequences (10) | the postwar order and human rights | Unit 5 (gov-rights-cases: the Universal Declaration; readiness check in day 37's last ten minutes, before the unit opens, last used in grade 10), then retrieval in unit 7 (gov-international-orgs) |
 | ss8-press-freedom (8) | press freedom (8.T7) | Unit 5, gov-free-press: retrieval task (US History I used it the year before) |
 | ss8-elections-parties (8) | parties and elections | Unit 6, gov-parties-elections: readiness check |
 | ss8-editorial-analysis (8) | reading an editorial for claim and evidence | Unit 6, gov-media-democracy (kept in use through grades 9 to 11) |
-| wh2-middle-east-since-1980 (10) | a region's conflicts and US involvement | Unit 7, gov-world-affairs: readiness check, day 56 (last used in grade 10) |
+| wh2-middle-east-since-1980 (10) | a region's conflicts and US involvement | Unit 7, gov-world-affairs: readiness check in day 55's last ten minutes, before the unit opens; reteach station day 56 (last used in grade 10) |
 | ss8-election-info (8) | judging election information | Unit 8, gov-policy-news: retrieval task, day 64 (a maintained skill, kept in use through grade 11) |
 | ss8-news-literacy (8) | news against opinion, lateral reading, credibility | Unit 8, gov-policy-news: retrieval task (US History I's news reading used it the year before; the routine is printed in the task) |
 | ss8-civic-action (8), wh2-global-problems (10) | the informed action cycle | Unit 9, gov-local-action: retrieval (kept in use through grade 11) |
@@ -121,7 +121,7 @@ No new model: each row's model_in equals its model_out.
 
 | Model | Where it comes from | First used here | Used again in |
 |---|---|---|---|
-| branches-of-government | grade 4 (ss4-national-capital), built in grades 5 and 8 | Unit 1 (gov-foundations) | Units 2, 3, 4, 7 |
+| branches-of-government | grade 3 (ss3-state-constitution), built in grades 4, 5 and 8 | Unit 1 (gov-foundations) | Units 2, 3, 4, 7 |
 | perspective | kindergarten (ssk-talk-together) | Unit 1 (gov-civic-associations) | Units 2, 6, 7, 8, 9 |
 | claim-evidence-reasoning | kindergarten (ssk-i-think-because) | Unit 2 | Units 4, 5, 6, 7, 8, 9 |
 | continuity-change | kindergarten (ssk-long-ago-today) | Unit 5 (gov-rights-cases) | Unit 8 (gov-policy-debates) |
