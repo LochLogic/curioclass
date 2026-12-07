@@ -34,7 +34,7 @@ Arc: four days on interpretation (the map, kinds of evidence, a newer view again
 
 Arc: four map days, four days on settlement (the regional frame, climate graphs, resources, change over time, the last ending on a short written claim answering the unit's question), three action days (pick a question and gather facts, decide a step, share it), then assessment and respond. The look-back is day 55, about three and a half weeks after the share day, held as the frame sets. Maps come first because the regional frame reads them; the action comes after the change-over-time day so its facts are read with the same tools.
 
-- Readiness: none. Grade 5's scale, latitude and longitude (ss5-republic-growth) open day 26 as a retrieval task.
+- Readiness: none. Grade 5's scale, latitude and longitude (ss5-republic-growth) open day 26 as a retrieval task; grade 5's regions (ss5-colonial-regions) open day 30 and its action routine (ss5-informed-action) opens day 35, each as a retrieval task.
 - End-of-unit assessment, day 37: the physical features and an unseen political map, location in degrees and by scale used to add to a text, a climate graph, the frame on an unseen city, and two dated images of one place read for environmental change and settlement. Respond day 38.
 - Candidate cells: none in the frame.
 - Leans: science 6's climate unit (days 52 to 89) and math 6's four quadrants (days 120 to 141) both come after day 28. Met. The climate-graph day (31) assumes no grade 6 math graphing.

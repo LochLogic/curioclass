@@ -52,7 +52,7 @@ Arc: three days on causes and spread, three on effects from data and testimony, 
 
 Arc: one day on unification, three on causes and justifications, three on impact, two on culture and writing, then two on the answers of the ruled and the compelling question. Causes before impact; the ruled answer last so they have the final word. The Herero and Nama genocide and Adwa sit on day 36 among the answers to empire, so a genocide is not a fifth of a crowded Africa day (day 32 keeps African states before the scramble, Berlin and the Congo).
 
-- Readiness: none. Days 28, 29 and 31 retrieve World History I's empire map and slave trade rows.
+- Readiness: none. Days 28 and 29 retrieve World History I's empire map, graphic display and slave trade rows, and day 33 its colonial Americas row.
 - End-of-unit assessment, day 38: unification, the causes and impact of empire and its cultural effects, with an unseen source on context and writers' views. The two-scale map is tested once, in check 1 (day 41). Respond day 39, with review of units 1 to 3.
 - Candidate: the Taiping Rebellion and self-strengthening, kept, part of day 31, 0 added days. Candidate: the Ottoman Tanzimat, dropped: no day free; Ottoman decline returns as background to the fall of empires (day 50), which does not teach the Tanzimat. Candidate: indentured labour from India and China, dropped: no day free; US History I carries Asian migration.
 
@@ -78,7 +78,7 @@ Arc: two days on Russia, three on the Depression, four on the dictatorships endi
 
 - Readiness: none.
 - End-of-unit assessment, day 71: the Russian revolutions, the Depression, the totalitarian regimes and the road to war, with a dated-evidence task on unseen sources. Respond day 72.
-- Candidate: the three roads to war as the frame for Japan's militarism, kept, the frame of days 68 to 70, 0 added days. Candidate: Gandhi's interwar campaigns and the Salt March, dropped: unit 8's India option carries Gandhi (day 109) and no day is free.
+- Candidate: the three roads to war as the frame for Japan's militarism, kept, the frame of days 68 to 70, 0 added days. Candidate: Gandhi's interwar campaigns and the Salt March, dropped: unit 8's background on India's independence carries Gandhi (day 108) and no day is free.
 
 ## Unit 6. The Second World War and the Holocaust, 1939 to 1945 (days 73 to 88, weeks 15 to 18)
 
@@ -106,7 +106,7 @@ Arc: two days on the blocs, two on Europe, three on the wider world, one in dept
 
 ## Unit 8. Independence and equal rights after 1945 (days 108 to 121, weeks 22 to 25)
 
-**Topics taught:** nationalist movements in Asia, Africa, the Middle East and Latin America, with Congo's independence and Patrice Lumumba; one movement in depth (India and partition, Ghana, Kenya, Algeria or Vietnam); the means movements used, then and now; apartheid as its government defended it, and South Africans' resistance to the negotiated end (Sharpeville, Soweto, the ANC, Mandela, sanctions); Zionism, Jewish immigration and antisemitism as background; the 1947 partition vote and the war of 1948 from more than one account (the War of Independence and the Nakba; the Arab states' rejection and invasion; Palestinians' loss of land and homes through expulsion by Israeli forces and flight from the fighting; Jewish refugees from Arab countries); the wars since 1948; the region's cultures and faiths today and the peace attempts; late 20th century movements (feminism, LGBTQ rights, environmentalism, racial equality) with the UN Declaration on the Rights of Indigenous Peoples (2007).
+**Topics taught:** nationalist movements in Asia, Africa, the Middle East and Latin America, with Congo's independence and Patrice Lumumba; India's independence and the 1947 partition as background; one movement in depth (Ghana, Kenya, Algeria or Vietnam); the means movements used, then and now; apartheid as its government defended it, and South Africans' resistance to the negotiated end (Sharpeville, Soweto, the ANC, Mandela, sanctions); Zionism, Jewish immigration and antisemitism as background; the 1947 partition vote and the war of 1948 from more than one account (the War of Independence and the Nakba; the Arab states' rejection and invasion; Palestinians' loss of land and homes through expulsion by Israeli forces and flight from the fighting; Jewish refugees from Arab countries); the wars since 1948; the region's cultures and faiths today and the peace attempts; late 20th century movements (feminism, LGBTQ rights, environmentalism, racial equality) with the UN Declaration on the Rights of Indigenous Peoples (2007).
 
 Arc: three days on decolonization, two on South Africa, four on Israel and Palestine, then three on social movements ending in the compelling question about means. Every contested event carries more than one account; students are never asked to state a side.
 
@@ -169,7 +169,7 @@ All three match the frame and data/plans/calendar.csv. CALENDAR.md's named targe
 | 3 | Ottoman Tanzimat | dropped: no day; Ottoman decline on day 50 is background, not the Tanzimat | | |
 | 3 | Indentured labour migration | dropped: no day; US History I carries Asian migration | | |
 | 4 | Balfour and Sykes-Picot | kept | 51 | 0 added |
-| 5 | Gandhi and the Salt March | dropped: unit 8's India option carries Gandhi; day 108's survey pages name the Salt March in one line for students who pick another movement | | |
+| 5 | Gandhi and the Salt March | dropped: unit 8's background on India's independence carries Gandhi (day 108); day 108's survey teaches the Salt March as background to India's independence | | |
 | 5 | Three roads to war | kept | 68 to 70 | 0 added |
 | 6 | Forced labour and "comfort women" | kept | 75 | 0 added |
 | 7 | The space race | kept | 96 | 0 added |
