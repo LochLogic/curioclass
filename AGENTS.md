@@ -88,6 +88,10 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   That re-read is a delta read (scripts/codex-night/delta.py) when the fixes changed at most 15% of the slice's
   words: the changed rows, the earlier findings, and one hop along `assumes` and `hands_on` both ways, ending
   RIPPLE: none or yes; otherwise it is a full read. Claude's final read is always full.
+- **Late leans go into ELD and library reads** (Lemay, 2026-12-07). Every read of an English language development or
+  library course carries `python -X utf8 scripts/school_year.py pack <course>` (codex_read.py and night_reads.py
+  append it; a Claude brief runs it too), and the report answers each in a "Late leans" section. A lean ruled to
+  stand goes in data/plans/lean-rulings.csv. Other courses' flags are background at curioclass.org/ops/year/.
 - **Only Claude turns a layer green, in every subject** (Lemay, 2026-12-03). Codex, Gemini and any other model read
   as contributors. In Arts and Music the gate enforces it ("Trusted final reads", below). Elsewhere, until the
   rollout after the next Codex week, Claude files the final read with `stamp.py accept` and the gate does not check

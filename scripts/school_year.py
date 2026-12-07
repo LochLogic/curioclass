@@ -4,6 +4,7 @@ r"""The reference school year: one default year per grade, used to check our own
     python -X utf8 scripts/school_year.py check          warnings and notes (always exits 0; the gate runs it)
     python -X utf8 scripts/school_year.py budget         each grade's default week, course by course
     python -X utf8 scripts/school_year.py page DIR       write DIR/index.html, the presentable view (ops/year/)
+    python -X utf8 scripts/school_year.py pack COURSE    the late-lean block a read of COURSE carries (READ_FEEDS)
 
 What it reads (it writes no data):
 - data/plans/calendar.csv, the school calendar (docs/courses/CALENDAR.md): which weeks each course's units fall in,
@@ -23,7 +24,12 @@ What it checks, all soft (a warning is information for a later read, never a fai
    progression.py already fails a lean to a later grade. This adds the week: `warn late-lean` when, in the same grade,
    the host unit that teaches the leaned-on skill starts after the leaning unit ends; `note overlap-lean` when it
    starts during it. The leaning row should then lower its demand, repoint, or say "Just in time:" in its notes; the
-   check only reports. A lean that names a standard code is matched to the earliest unit whose rows own that code.
+   check only reports.
+3. Into the reads (Lemay, 2026-12-07). For the courses in READ_FEEDS (English language development and library), every
+   read carries the course's open flagged leans (`pack`, appended by codex_read.py and night_reads.py; Claude's own
+   briefs run it too), and the reader says per lean what applies. A lean ruled to stand goes into
+   data/plans/lean-rulings.csv (skill_id, lean, ruling, report) and leaves the open count; a fixed one drops out on
+   its own. stamp.py accept warns when such a course's report has no "Late leans" section. A lean that names a standard code is matched to the earliest unit whose rows own that code.
 """
 import csv
 import html
@@ -38,6 +44,8 @@ PLANS = ROOT / 'data' / 'plans'
 PROG = ROOT / 'data' / 'progressions'
 GRADES = ['K'] + [str(i) for i in range(1, 13)]
 WEEKS = 32
+READ_FEEDS = ('english-language-development-', 'library-and-research-skills-')   # Lemay 2026-12-07: their reads
+                                                                                 # take up the flagged leans
 DAY_LIMIT = 360          # teaching minutes a day, on average over a week (5 days), before a grade is flagged
 SUBJECT_NAMES = {'ela': 'ELA', 'math': 'Math', 'science': 'Science', 'social-studies': 'Social studies',
                  'computer-science': 'Computer science', 'library': 'Library', 'health': 'Health',
@@ -248,11 +256,50 @@ def leans():
                 what = '%s (%s unit %d, weeks %d-%d, grade %s) leans on %s:%s, first taught in %s unit %d in week %d' % (
                     sid, mc, mu, ua, ub, me[0], host_subj, ref, hc, hu, ha)
                 if ha > ub:
-                    out.append(('warn', 'warn late-lean: ' + what + ', after the unit ends' + jit, mc))
+                    out.append(('warn', 'warn late-lean: ' + what + ', after the unit ends' + jit, mc, sid, '%s:%s' % (host_subj, ref)))
                 elif ha > me[1]:
                     out.append(('note', 'note overlap-lean: ' + what + ', during the unit (first used in week %d)' % me[1]
-                                + jit, mc))
-    return sorted(set(out), key=lambda t: (t[0] != 'warn', t[1]))
+                                + jit, mc, sid, '%s:%s' % (host_subj, ref)))
+    rules = rulings()
+    out = [t for t in set(out) if (t[3], t[4]) not in rules]
+    return sorted(out, key=lambda t: (t[0] != 'warn', t[1]))
+
+
+def rulings():
+    """{(skill_id, lean): ruling} from data/plans/lean-rulings.csv: a read's call that a flagged lean stands as written
+    (or was handled another way). A ruled lean leaves the open count and the read packs."""
+    p = PLANS / 'lean-rulings.csv'
+    if not p.exists():
+        return {}
+    return {(r['skill_id'].strip(), r['lean'].strip()): r['ruling'] for r in read(p)}
+
+
+def feeds_reads(course):
+    """True for a course whose flagged leans go into its reads (READ_FEEDS)."""
+    return any(course.startswith(p) for p in READ_FEEDS)
+
+
+def read_pack(course):
+    """The block every read of a READ_FEEDS course carries (codex_read.py, night_reads.py and Claude's own briefs
+    append it): the course's open flagged leans and what the reader does with each. Empty for other courses and for
+    a course with none open."""
+    if not feeds_reads(course):
+        return ''
+    mine = [t for t in leans() if t[2] == course]
+    if not mine:
+        return ''
+    L = ['', '## Cross-subject links that come late on the reference year (scripts/school_year.py, Lemay 2026-12-07)',
+         '',
+         'On the reference school year (docs/courses/CALENDAR.md), these leans in this course point at another '
+         "subject's lesson that is first taught later in the same grade. A lean is \"nice if they've had it\", never a "
+         'requirement, so a late lean is not a FIRM fault on its own. For each one that falls inside the files you '
+         'read, say in a "Late leans" section of the report, one line each, which applies: (a) lower the demand so the '
+         'row stands without the host lesson; (b) repoint to an earlier skill; (c) add a "Just in time:" teach to the '
+         'row\'s notes; (d) it stands as written (a two-way link, or the host is reviewed, not first taught). Call it '
+         'FIRM only where the row or day cannot run without the host lesson. Skip any that fall outside your files.', '']
+    for t in mine:
+        L.append('- ' + t[1])
+    return '\n'.join(L) + '\n'
 
 
 # ------------------------------------------------------------------------------------------------ the page
@@ -286,15 +333,20 @@ def page(dist):
     warns = [l for l in ls if l[0] == 'warn']
     notes = [l for l in ls if l[0] == 'note']
     by = {}
-    for k, l, c in ls:
+    for k, l, c, _, _ in ls:
         by.setdefault(c, []).append((k, l.split(': ', 1)[1]))
+    counts = ''.join('<tr%s><td>%s</td><td>%d</td><td>%d</td><td>%s</td></tr>' % (
+        ' class="feed"' if feeds_reads(c) else '', e(c), sum(k == 'warn' for k, _ in v), sum(k == 'note' for k, _ in v),
+        'in its reads' if feeds_reads(c) else 'background')
+        for c, v in sorted(by.items(), key=lambda kv: (not feeds_reads(kv[0]), -len(kv[1]))))
+    ruled = len(rulings())
     lean_html = ''.join(
         '<details><summary><b>%s</b> %d after the unit, %d during it</summary><ul>%s</ul></details>' % (
             e(c), sum(k == 'warn' for k, _ in v), sum(k == 'note' for k, _ in v),
             ''.join('<li%s>%s</li>' % (' class="w"' if k == 'warn' else '', e(t)) for k, t in v))
         for c, v in sorted(by.items(), key=lambda kv: -sum(k == 'warn' for k, _ in kv[1])))
     doc = TEMPLATE % dict(rows=''.join(rows), grids=''.join(grids), limit=DAY_LIMIT, limith=hm(DAY_LIMIT),
-                          nw=len(warns), nn=len(notes), leans=lean_html or '<p>None.</p>')
+                          nw=len(warns), nn=len(notes), counts=counts, ruled=ruled, leans=lean_html or '<p>None.</p>')
     out = Path(dist)
     out.mkdir(parents=True, exist_ok=True)
     (out / 'index.html').write_text(doc, encoding='utf-8')
@@ -328,7 +380,7 @@ details{border-bottom:1px solid #e5e5e5;padding:.4rem 0}summary{cursor:pointer;d
 summary b{width:7.5rem}.heat{display:inline-flex;gap:1px}.heat i{width:12px;height:14px;background:hsl(210 70%% calc(95%% - var(--h)*50%%))}
 table.c{margin:.5rem 0 .8rem;font-size:13px}.wk{white-space:nowrap}.wk i{display:inline-block;width:6px;height:10px;margin-right:1px;background:#eee}
 .wk i.on{background:#3a7bd5}tr.el td{color:#666}small{color:#777}li{margin:.25rem 0}li.w{color:#a40000}
-.key{font-size:13px;color:#555}</style></head><body>
+.key{font-size:13px;color:#555}tr.feed td{font-weight:600}</style></head><body>
 <h1>The reference school year</h1>
 <p class="lede">One default year for every grade, built from each course's own plan: 160 teaching days in 32 weeks.
 It is the year we check our own work against. A school keeps its own calendar, its own bell schedule and its own
@@ -345,7 +397,10 @@ only at the high end, yellow.</p>
 <p class="key">A course may point to another subject's lesson ("nice if they've had it"). These are links where, on the
 reference year, the other lesson comes later in the same grade: %(nw)d after the unit ends (red), %(nn)d during it.
 None of them blocks a course; each is a note for that course's next read. A two-way link (each lesson
-points at the other) will always show one side here.</p>
+points at the other) will always show one side here. English language development and library courses take
+their flags into every read (bold rows); a lean a read rules to stand leaves the count (%(ruled)d ruled so far).</p>
+<table class="c"><tr><th>Course</th><th>After the unit</th><th>During it</th><th>Where it goes</th></tr>%(counts)s</table>
+<p class="key">Open a course for its list.</p>
 %(leans)s
 </body></html>"""
 
@@ -367,6 +422,9 @@ def main(argv):
                                                                  len(c['weeks'])))
             for c in b[g]['el']:
                 print('  %-48s %-14s %s min a week (English learners)' % (c['course'], perweek(c), rng(c['lo'], c['hi'])))
+        return 0
+    if cmd == 'pack':
+        sys.stdout.write(read_pack(argv[1]) if len(argv) > 1 else '')
         return 0
     if cmd == 'page':
         print(page(argv[1] if len(argv) > 1 else ROOT / 'build' / 'year'))
