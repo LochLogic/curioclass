@@ -86,7 +86,8 @@ and g4-pulse-body and g4-reasons-strengths (used by grade 5 rows) on days 25 and
 ### Unit 1. Break down the throw
 
 Course days 1 to 13, school days 2 to 21, weeks 1 to 5. Codes S2.8.18, S1.8.6, S3.8.6, S3.8.7. Day 1 sets the class
-rules, the one throwing direction and the fetch signal, and holds the readiness check; day 2 has each student read
+rules, the one throwing direction and the fetch signal, names the buddy rule and what to do near water (health's outcome
+6, staying safe while active, begins here), and holds the readiness check; day 2 has each student read
 the grade 5 skill sheet, where the school kept it, and circle one cue. Order: roll and underhand
 (day 2), sidearm and overhand (day 3), stations and analysis pairs (4, 5, 7), target and roll games (6, 8), closure
 watch of the roll and underhand (9), conduct (10). Check: day 11 the overhand throw (3 of 5) and the knowledge task,
@@ -254,7 +255,7 @@ Year-day numbers below are of the year (day 1 is course day 193).
 
 ### Unit 15. My test, my goal, my tools
 
-Course days 193 to 202 (year days 1 to 10, school days 2 to 16, weeks 1 to 4), then its held check on course day 239
+Course days 193 to 202 (year days 1 to 10, school days 2 to 15, weeks 1 to 3), then its held check on course day 239
 (year day 47, school day 70, week 14) and its respond day on 240 (year day 48, school day 72). Codes S2.8.10, S2.8.19,
 S4.8.6, S4.8.7. Choosing a test (1), the private baseline (2), goals and obstacles on the goal steps card (3), tool
 cards (5), plan practice and the private plot (4 to 10). From day 11 to day 46 each warm-up holds about 3 minutes of
@@ -301,9 +302,9 @@ baseline and retrieval of grade 6 catching (kept live in units 8 and 11) (53), s
 ### Unit 20. Outdoors with good form
 
 Course days 256 to 267, school days 101 to 121, weeks 21 to 25. Codes S1.8.1, S2.8.21. Hiking form and safety steps
-(64, health's outcome 6), orienteering with the "map to the ground" baseline (65), paddling on land or a low traverse
-on the school's own wall (66), legs, hikes and courses (67 to 72), closure watch of the third activity (71), the
-full course with a hike leg and conduct (72). Check days 73 and 74. Respond day 75 holds the readiness check
+(64, health's outcome 6), orienteering with the "map to the ground" baseline (65), paddling strokes on dry land or a
+low traverse on the school's own wall or bar with its trained staff, never higher (66), legs, hikes and courses (67 to
+72), closure watch of the third activity (71), the full course with a hike leg and conduct (72). Check days 73 and 74. Respond day 75 holds the readiness check
 g5-water-skills for unit 21.
 
 ### Unit 21. Safe near water

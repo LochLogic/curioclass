@@ -59,28 +59,29 @@ docs/courses/health-grades-3-to-5/frame.md, whose units, owned rows and day coun
 
 No readiness check: every earlier-grade row any unit assumes was last used the grade before, so each opens as a
 five-minute retrieval task inside the day that needs it (the `retrieves` column). Grade 3 picks up grade 2 rows of
-Health, grades K to 2 (units 12 to 16 of that frame); grades 4 and 5 pick up the band's own earlier year.
+Health, grades K to 2 (units 12 to 16 of that frame); grades 4 and 5 pick up the band's own earlier year, and unit 14
+also picks up grade 2's g2-sh-bodies-grow-respect (K to 2 unit 17), sensitive to sensitive only.
 
 | Year | Earlier row, last used | Treatment, day |
 |---|---|---|
 | 3 | g2-phw-why-health-matters (grade 2) | retrieval, days 1 and 22 |
 | 3 | g2-phw-stopping-germs (grade 2) | retrieval, day 2 |
 | 3 | g2-pa-invite-friends-to-move (grade 2) | retrieval, day 3 |
-| 3 | g2-meh-people-are-different (grade 2) | retrieval, days 5 and 18 |
+| 3 | g2-meh-people-are-different (grade 2) | retrieval, days 5, 18 and 27 (unit 7, grown into one respect scene) |
 | 3 | g2-fn-pick-best-snack (grade 2) | retrieval, days 6 and 12 |
 | 3 | g2-t-no-thanks-smoke (grade 2) | retrieval, day 8 |
 | 3 | g2-s-find-school-helpers (grade 2) | retrieval, day 10 |
 | 3 | g2-phw-doctor-nurse-visit; g2-s-outdoor-and-home-safety (grade 2) | retrieval, days 11 and 13 |
 | 3 | g2-meh-feelings-calm-and-talk; g2-v-settle-it-with-words; g2-v-my-limits-say-stop (grade 2) | retrieval, days 17, 19, 20 |
 | 3 | g2-phw-goal-do-it (grade 2) | retrieval, day 22 |
-| 3 | g2-v-body-safety; g2-sh-bodies-grow-respect (grade 2, sensitive) | retrieval in the leave-out bridge's form, days 25 (sensitive unit 6) and 27 (unit 7, one respect scene) |
+| 3 | g2-v-body-safety (grade 2, sensitive) | retrieval in the leave-out bridge's form, day 25 (sensitive unit 6) |
 | 4 | g3-phw-set-goal; g3-phw-grow-strengths; g3-phw-goal-alone-or-together (grade 3) | retrieval, days 31, 32 |
 | 4 | g3-pa-active-and-invite (grade 3) | retrieval, days 33 and 53 |
 | 4 | g3-phw-habits-look-closely; g3-phw-find-resources; g3-s-decide-careful (grade 3) | retrieval, days 35, 36, 37 |
 | 4 | g3-meh-feelings-say; g3-s-which-helper (grade 3) | retrieval, day 40 |
 | 4 | g3-phw-influences-on-health; g3-fn-added-sugar-drinks (grade 3) | retrieval, days 46, 47 |
 | 4 | g3-v-my-limits-and-yours; g3-meh-listening; g3-t-tobacco-facts; g3-v-bullying (grade 3) | retrieval, days 50, 51, 52 |
-| 4 | g3-v-body-safety (grade 3, sensitive); g3-sh-respect-all-people (grade 3) | retrieval in the bridge's form, day 55; retrieval, day 57 |
+| 4 | g3-v-body-safety (grade 3, sensitive); g3-sh-respect-all-people (grade 3); g2-sh-bodies-grow-respect (grade 2, sensitive, skipping grade 3) | retrieval in the bridge's form, day 55; retrieval, day 57; retrieval in the bridge's form, day 57 (if K to 2 unit 17 was left out, the one idea it needs is stated) |
 | 5 | g4-phw-goal-plan; g4-meh-calm-stress (grade 4) | retrieval, day 61 |
 | 5 | g4-pa-warm-up (grade 4; g5-pa-habit-practice assumes it) | retrieval, day 61 (one line) and day 62 |
 | 5 | g4-fn-food-claims-source-check; g4-phw-how-things-affect-us; g4-phw-routines-and-conditions (grade 4) | retrieval, days 65, 67, 68 |
@@ -135,8 +136,8 @@ show care when a friend is upset" kept inside day 18's scenes, no day cost.
 
 Day 22 grows a strength and writes a goal sentence (S1.5.1, S6.5.1), day 23 sorts alone, helper or team (S6.5.2),
 day 24 is the end-of-unit check on the student's own goal or a character's, with its own item on how to grow a
-strength. The family note for unit 6 goes home on day 23 (two weeks ahead), so it does not ride on a
-removable unit's day. Candidate settled: "name a person who can help with a goal" kept inside day 23's sort.
+strength. The family note for unit 6 goes home on day 23 (two weeks ahead), with the one for unit 7's removable
+section, so neither rides on a removable unit's day. Candidate settled: "name a person who can help with a goal" kept inside day 23's sort.
 
 ### Unit 6. Telling more than one adult (sensitive, removable; days 25 and 26, weeks 25 and 26)
 
@@ -146,9 +147,12 @@ a reason to tell, kept as one telling scene on day 25.
 
 ### Unit 7. Respect for every person (days 27 and 28, weeks 27 and 28)
 
-Day 27 is a story read aloud and the healthy-friendship signs; day 28 the end-of-unit check. An
-ordinary unit, the way SEL's models show families of every kind: it holds no body or relationship-history
-content, so it has no leave-out note and no longer family note (Cory, 2026-11-26, Desk q-health-family-1). Candidate settled: "families differ and all deserve respect" is already in day 27.
+Day 27 opens with grade 2's "people are different" grown into one respect scene, then a story read aloud and the
+healthy-friendship signs; day 28 the end-of-unit check. A core unit, not removable, with no puberty, body or
+relationship-history content (owner decision 2026-12-03). Its one short section on respect whatever a person's gender
+or who they like is removable: the leave-out note comes before it, its family note (English and Spanish) went home on
+day 23, the disclosure steps are as in unit 6, and the day 28 check never samples it. Candidate settled: "families
+differ and all deserve respect" is already in day 27.
 
 ## Grade 4 (course days 31 to 60, weeks 1 to 30)
 
@@ -183,9 +187,9 @@ Candidate settled: "read the serving line on a label" kept as one item on day 48
 ### Unit 12. Limits, no, and speaking up (days 50 to 54, weeks 20 to 24)
 
 The heaviest grade 4 unit: limits (day 50), the refusal card from SEL with health's addition and the norm (day 51),
-the refusal rehearsed and heard from a third while the speak-up plan's first two steps are taught (day 52), the whole
-speak-up plan in a team ask with the refusal card withdrawn (day 53; the speak-up plan is held through it and first
-unaided at the check), and the end-of-unit check with the rest heard (day 54). SEL unit 11 (weeks 21
+the refusal rehearsed in pairs while the speak-up plan's first two steps are taught (day 52), the whole
+speak-up plan in a team ask with the refusal card withdrawn and the refusal heard from a third (day 53; the speak-up
+plan is held through it and first unaided at the check), and the end-of-unit check with the rest heard (day 54). SEL unit 11 (weeks 21
 to 25) runs beside it. The family notes for units 13 and 14 go home together on day 53. Candidate settled: secondhand smoke and
 smoke-free places kept as one line on day 51.
 
@@ -226,8 +230,8 @@ math); gaming chat kept as one case on day 71, no app named.
 
 ### Unit 18. Getting along (days 77 to 79, weeks 17 to 19)
 
-The full conflict steps, heard from half the class (day 77, S4.5.6), kindness when we disagree with the rest heard
-(day 78, S4.5.7), and the end-of-unit check (day 79). SEL unit 16 runs beside it. Candidate settled: one online
+The full conflict steps modeled and rehearsed (day 77, S4.5.6), kindness when we disagree with the conflict steps
+heard from half the class (day 78, S4.5.7), and the end-of-unit check with the rest heard (day 79). SEL unit 16 runs beside it. Candidate settled: one online
 conflict script kept on day 77.
 
 ### Unit 19. Speaking up for health (days 80 to 83, weeks 20 to 23)
@@ -239,7 +243,7 @@ and revision days come before the scored delivery, inside the unit's four days. 
 
 ### Unit 20. Signs and helpers (sensitive, removable; days 84 and 85, weeks 24 and 25)
 
-Day 84 teaches the signs and helpers a step deeper than grade 4; day 85 practices the telling line and holds the
+Day 84 teaches the signs and helpers a step deeper than grade 4 (practicing S4.5.4 and S3.5.1, owned in units 12 and 3); day 85 practices the telling line and holds the
 end-of-unit check. If left out, its days extend unit 18. Candidate settled in its narrow form: "a request to keep a
 secret or send a picture is a reason to tell", no grooming detail.
 
@@ -361,7 +365,7 @@ names the help line by purpose: the national crisis line, call or text 988.
 - **A shorter period** (20 to 25 minutes). The opener drops to three minutes and the pair rehearsal to five. A
   course-level check gives its facts-in-use and valuing items in the first ten minutes of the respond day before the
   re-rehearsal, and its scenes on the check day. An end-of-unit check gives those items at the start of the check day
-  and shortens its scenario set by one card, so the day before (often a hearing-station day: 20, 42, 52, 77) is not
+  and shortens its scenario set by one card, so the day before (often a hearing-station day: 20, 42, 53, 78) is not
   squeezed and no check lands on another check's day. Nothing is cut either way.
 - **Twice a week for half a year** (the frame's other path). Same order and checks; the school puts the mid-year and
   year-end checks on its own weeks off its core check weeks. Unit 15's log still runs four school weeks: its days 62
@@ -370,15 +374,15 @@ names the help line by purpose: the national crisis line, call or text 988.
 - **A left-out sensitive unit.** Its days extend the unit its row names (6 to unit 4, 13 to unit 12, 14 to unit 11,
   20 to unit 18, 21 to unit 19), or a short year takes them as its slack (up to four days a year); no
   check changes. The freed days stay in their weeks as practice days on that unit's cards, with no new items, so no
-  check moves. Every sensitive unit's family note goes home on a non-removable unit's day (day 23 for unit 6,
-  day 53 for units 13 and 14, day 82 for units 20 and 21), so a left-out unit never takes the next unit's note with
+  check moves. Every sensitive unit's family note goes home on a non-removable unit's day (day 23 for unit 6
+  and unit 7's removable section, day 53 for units 13 and 14, day 82 for units 20 and 21), so a left-out unit never takes the next unit's note with
   it. Leave-out bridge: no non-sensitive unit uses a card a sensitive unit makes (the help-steps and
   boundary steps are made in units 3, 4, 10 and 12). A later sensitive unit after a left-out one opens with that
   card's or idea's one-step form in its first ten minutes and claims nothing from it: unit 13 and unit 20 with
   "never a child's fault, telling works"; unit 21 with the plain body-change terms if unit 14 was left out. These
-  one-step forms are also the first-day retrieval of units 6, 13, 20 and 21 (days 25, 55, 84, 86) and of unit 7
-  (day 27, one respect scene from grade 2), so they run whether or not the earlier unit ran; unit 14 opens with
-  unit 7's respect scene as plain retrieval (day 57).
+  one-step forms are also the first-day retrieval of units 6, 13, 20 and 21 (days 25, 55, 84, 86), so they run
+  whether or not the earlier unit ran; unit 14 opens with unit 7's respect scene as plain retrieval and grade 2's
+  bodies-grow idea in the bridge's form (day 57).
 
 ## For the lead
 

@@ -85,7 +85,8 @@ days live in data/plans/physical-education-grades-3-to-5/days.csv.
   5 mid-year check (day 203, week 18) the grade 5 form "stop, calm down, each says their side, find a fair way, or walk away and get help" (health 3 to 5 day 77, unit 18, week 17).
 - **Equipment and safe use.** The supplies columns are math and science only, so every movement day's note ends
   with its unit's space line: the safe space, the equipment, the no-equipment path and the wet-day path (every day
-  names one), plus water and shade on warm outdoor days. Mats come from the school's stock, inspected and
+  names one), plus water and shade on warm outdoor days. Mats (units 3, 13, 14, 22, the mat parts of units 15 and 24
+  and of the grade 3 and 4 year-end checks, days 64 and 143) come from the school's stock, inspected and
   placed as the school's policy says; where there are no mats, no roll or hands-down task is done and the standing
   version is recorded as an adaptation. No inverted balances. Money: the band's ceiling is about $480 of new buys
   (decided by Cory 2026-11-26), grade 3 about $220, grade 4 about $115, grade 5 about $145.
@@ -97,7 +98,7 @@ days live in data/plans/physical-education-grades-3-to-5/days.csv.
 - **Sensitivity.** Cultural dances and games (Virginia Reel and Alunelul in unit 8, La Bastringue in unit 15, jianzi
   and Pilolo in unit 16) are candidates until the sensitivity agent confirms each at the community's own
   institution or a public folklife archive; the days say so, and any school or family may swap one. Emotions (units
-  6 and 24), food (unit 20) and water (unit 23) carry the frame's flags on the day. Every teacher page carries
+  6, 11 and 24), food (unit 20) and water (unit 23) carry the frame's flags on the day. Every teacher page carries
   health's "If a student tells you something" steps.
 
 ## Year 3 (grade 3 rows, course days 1 to 80)
