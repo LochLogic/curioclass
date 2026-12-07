@@ -1,0 +1,50 @@
+STATUS: PASS
+Line: frame english-language-development-grades-3-to-5 (trusted final read)
+
+Read docs/courses/english-language-development-grades-3-to-5/frame.md in full, cold. Judged it against its frames.csv and course-list.csv rows, all 38 grade 3 to 5 rows of data/progressions/eld.csv (plus the grade 2 and grade 6 rows its seams name), the ELD lens, STANDARD.md, APPROACH.md, eld-edges.md, the AGENTS.md read rules, data/standards/wida-2020.txt, and the host frames' unit tables and calendar.csv for host days and weeks. As found, the read was FAIL. The structure is sound: 25 units and 480 days, each year 154 unit days plus 6 check days, every owned row placed once, and every WIDA code real and correctly owned or carried. Four hard faults were found. (1) The frame said the grade 4 rows name grade 3 clozes to withdraw, but no grade 4 row does. (2) Unit 25's days 141 to 146 were described two ways that contradict each other: as social studies unit 9 work, and as days 141 to 144 on social studies plus 145 and 146 on math. (3) Unit 24's level 1 and 2 cloze fixed the answer as "smaller", which is mathematically wrong for fractions of 1 or more and departs from the row's three-way cloze and from the task the other levels do. (4) Unit 14's sensitivity line left the Mohawk off the Haudenosaunee Nations whose lands the canal crossed, though the host names them. All four are fixed in frame.md, so the read now passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| frame.md:100-101 | FIRM | claim the source does not support | "grade 4 removes the grade 3 clozes named in each row for levels 3 and 4": no grade 4 row in eld.csv names a grade 3 cloze withdrawn (only g4-la-argue fades grade 3's text map) | "grade 4 gives levels 3 and 4 its own new frames in place of grade 3's (its rows name no grade 3 cloze withdrawn); grade 5 removes the grade 4 clozes its rows name" |
+| frame.md:272, 426 (and 61) | FIRM | frame contradicts itself | Unit 25's host cell ("just studied for days 141 to 146") and Cross-subject ("days 141 to 146 work from social studies grade 5 unit 9") contradict the unit's own "Days 141 to 144 run on social studies unit 9's sources ... Days 145 and 146 are an MA Argue return". Line 61 also said "first six days after" unit 9, which ends on day 142 | 141 to 146 changed to 141 to 144 in both places. Line 426 adds "and days 145 and 146 are unit 24's shape-placement return". Line 61 now reads "unit 25's first four days at the end of and just after social studies grade 5 unit 9" |
+| frame.md:271 | FIRM | wrong content; levels change the task; row disagreement | Unit 24 argues only "larger or smaller", and gives levels 1 and 2 the cloze "It gets smaller because ___." That fixes the claim, is false for fractions of 1 or more, and differs from g5-ma-argue's "It gets [larger/smaller/the same] because ___." | "makes a number larger, smaller or keeps it the same"; cloze "It gets [larger/smaller/the same] because ___." |
+| frame.md:261 | FIRM | fact; sensitivity control | Unit 14: "no claim treats the Oneida, Onondaga, Cayuga or Seneca Nations as an obstacle" leaves out the Mohawk, whose valley homeland the canal crossed and whom the ELA grade 4 host names among the five Nations | "the Mohawk, Oneida, Onondaga, Cayuga or Seneca Nations" |
+| frame.md:340 (and 253) | SOFT | precision | Unit 6 is called "just after" science grade 3 unit 4, but the host ends on school day 98 and ELD day 96 starts the unit, so they overlap by 3 days (line 61 fixed while editing it) | "Overlaps the host's last three school days, then just after" |
+| frame.md:61, 332 | SOFT | precision | Unit 7 is "after" math grade 3 unit 6, but its day 114 is that unit's last day | "from the last day of" |
+| frame.md:437 | SOFT | stale note | For the lead item 5 omits computer science grade 5 (check week 18), which `frame.py calendar` now lists beside ELD in grade 5 week 18 | add "computer science" to the grade 5 week 18 list, or drop the list and point to `frame.py calendar` |
+| frame.md:260 | SOFT | row drift | Unit 13's level 1 and 2 cloze is "Water moves ___. It carries ___."; the row's is "Energy moves from ___ to ___." The unit also explains energy transfer | carry both clozes, one per route |
+| frame.md:266 | SOFT | row drift | Unit 19's argue cloze "Plants get matter from ___ because ___." differs from the row's "Most of the material the plant added came from ___. The evidence is ___." | use the row's cloze |
+| frame.md:255, 90 | SOFT | row drift | The routine has "a third student" retell; g3-si-narrate has the listener retell the telling back | name the row's version, or note that the third retell is an addition |
+| frame.md:283 | SOFT | check design | The grade 5 year-end check's "a new page on a made-up charter" is the same kind of item as unit 21's end-of-unit "made-up town charter", so it is close to seen content | name a different structure of power (a club's or a school council's rules) |
+| frame.md:267 | SOFT | precision | "Puerto Rico, part of the United States" | "a United States territory" |
+| frame.md:251 | SOFT | safety wording | SI Explain has groups "setting up the force test again from the record", which could read as a new student test. The Safety bullet allows only the host's own step under the host's controls | "retelling how the force test was set up, from the record" |
+
+Counts: 4 FIRM, 9 SOFT.
+
+For the layer above: none.
+
+For the layers below: none found (scope and sequence and below not opened). When the scope and sequence for grade 5 is written, it should follow the corrected unit 24 cloze and the corrected unit 25 day split (141 to 144 social studies, 145 and 146 shape placement).
+
+Checked:
+- frames.csv row: 25 units, 480 days, 30 minutes, 5 a week, 96 weeks, year. The frame agrees: 160 days a year for 3 years, 32 weeks, 80 hours a year. course-list `rows` = grade:3|4|5.
+- Units add up: grade 3 21+17+19+19+16+18+19+25 = 154; grade 4 17+18+18+18+18+17+17+16+15 = 154; grade 5 21+25+19+20+17+17+15+20 = 154. Every day range is contiguous and matches its day count. Check days are 93 to 95 and 133 to 135 (grade 3), 72 to 74 and 143 to 145 (grade 4), 86 to 88 and 138 to 140 (grade 5). Every stated week equals ceil(day/5). Each unit's end-of-unit assessment and respond day sit inside it (for example unit 5's record on days 90 and 91). No unit is over 25 days.
+- Rows: 12 + 13 + 13 = 38, each placed once. Ids: 20 grade 3 + 4 grade 4 + 18 grade 5 = 42 owned, and the Owned standards cells match the owner rule (SI 4-12 owned in grade 4; ~ carried ids not claimed). All 42 codes exist in wida-2020.txt, and clusters 2-3 and 4-5 have no MA, SC or SS Inform, as the newcomer bullet says. No intra-grade assumes. g4-la-argue's assumes (g3-si-argue, g3-la-inform) are named in unit 14's retrieval.
+- Seams: the K to 2 grade 2 unit numbers (14 to 20) match the K to 2 frame. Every grade 4 and 5 row's assumes is in the Inside-the-band table, and the hands_on to grade 6 match the g6 rows.
+- The SI review list (units 2, 5, 6, 7, 10, 14, 15, 16, 17, 19, 21, 24, 25) is exactly the units with no own SI row. The key-language-use spine and the Models carried units match the Units table.
+- Hosts: all 61 cross_subject codes sit in the host units the frame names (ELA, math, science and social studies grades 3 to 5). Host day ranges and science weeks match the host frames and calendar.csv, including science grade 5's uneven weeks and the school-day ranges in Cross-subject. The "If later" and "just after" day claims were checked; two precision SOFTs are listed above.
+- Course-level check weeks (19/27, 15/29, 18/28) avoid every core check or respond week in calendar.csv. The core-week lists in Weeks are exact. Each check's sampled units are taught before it, and the unscored carried records are named correctly.
+- Facts: the packhorse librarians (1930s); the Erie Canal 1816 memorial and opposing speech; Haudenosaunee Nations per the host; the grade 5 novel's plot per the ELA host; El Yunque and the coquí; Jackie Robinson's 1949 testimony; the Boston engraving of 1770 and testimony; plants' matter mainly from air and water; the balanced and unbalanced force outcomes; "every square is a rectangle"; the decimal comma; the Spanish cognate and false-friend notes (research and investigación, derechos and rights, compromiso, fuerza, cuadrado, capítulo, razón, ejemplo).
+- Safety and sensitivity: no immigration, citizenship, voting or family-move questions; no translating; own-story prompts allow an invented character. Previews and an other-text route exist for loss, war and disaster units (18, 21, 17). Paper path, no student accounts, no voice recording. US spelling, no em dashes, "Curio Class" in full.
+- `python -X utf8 scripts/frame.py check`: 0 failures for this course, before and after the fixes.
+
+Not checked: scope and sequence, days.csv, unit plans, days.
+
+## Fixed and re-checked
+1. Entry points bullet (lines 100 to 101): now "grade 4 gives levels 3 and 4 its own new frames in place of grade 3's (its rows name no grade 3 cloze withdrawn); grade 5 removes the grade 4 clozes its rows name (California 4.1)".
+2. Unit 25 day split: host cell now "just studied for days 141 to 144". Cross-subject line 426 now "days 141 to 144 work from social studies grade 5 unit 9 (days 127 to 142), just studied, and days 145 and 146 are unit 24's shape-placement return". Line 61 now "unit 25's first four days at the end of and just after social studies grade 5 unit 9". The same line's SOFT is also fixed: "unit 6 from the last three days of science grade 3 unit 4".
+3. Unit 24: now "argue whether multiplying by a fraction makes a number larger, smaller or keeps it the same", with the cloze "It gets [larger/smaller/the same] because ___."
+4. Unit 14: now "no claim treats the Mohawk, Oneida, Onondaga, Cayuga or Seneca Nations as an obstacle".
+
+`frame.py check`: 0 failures. Status flipped to PASS.
+
+<!-- read-hashes {"frame:english-language-development-grades-3-to-5": {"docs/courses/english-language-development-grades-3-to-5/frame.md": "2ac5300207c58ba0"}} -->
