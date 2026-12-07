@@ -98,7 +98,9 @@ def shared():
             ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
             ('keypages-check', ['scripts/keypages.py', 'check']),
             ('plan-links', ['scripts/plan_facts.py', 'links']),
-            ('page-length', ['scripts/page_length.py'])]   # report only: pictures that may print long, never FAIL   # homes.py check runs inside index-reports (the layout report)
+            ('page-length', ['scripts/page_length.py']),    # report only: pictures that may print long, never FAIL
+            ('school-year', ['scripts/school_year.py', 'check'])]   # report only: day budget and late leans, never FAIL
+    # homes.py check runs inside index-reports (the layout report)
 
 
 def selftests():
