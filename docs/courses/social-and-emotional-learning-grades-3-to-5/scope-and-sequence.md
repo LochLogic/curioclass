@@ -50,8 +50,8 @@ written by build/scope-writes/scratch/social-and-emotional-learning-grades-3-to-
 
 ## The shared cards (SEL STANDARD section 7, the grades 3 to 5 form)
 
-Quoted as the frame grows STANDARD section 7's cards for grades 3 to 5 (section 7 itself gives a grades 3 to 5 form only for the I-statement), so a child meets one card in SEL, health and PE:
-- **Talk turn card:** "listen, say back, ask a question, add your idea" (day 33; health uses the first three steps as
+Quoted as STANDARD section 7 ("Shared steps", grades 3 to 5) and the frame give them, so a child meets one card in SEL, health and PE:
+- **Talk turn card:** "listen, say back what you heard, ask a question, add your idea" (day 33; health uses the first three steps as
   its listening steps).
 - **Calm-down steps:** "stop, breathe, name it, choose", with three body tools (slow breaths, a stretch, counting back
   from ten) (day 4).
@@ -77,9 +77,9 @@ health 3 to 5's calm tools (day 4).
 
 ### Unit 2. Who I am and what I bring
 
-Course days 12 to 19, weeks 6 to 9, then the mid-year check. Two groups with two Fluency days each: who I am (days 12
+Course days 12 to 19, weeks 6 to 10, then the mid-year check. Two groups with two Fluency days each: who I am (days 12
 to 15), what I stand for and bring (days 16 to 19). Identity and strengths come before honesty and praise because the
-shout-out names a strength. The private interest log runs days 12 to 19. End-of-unit evidence is the grade 3 mid-year
+shout-out names a strength. The private interest log runs two weeks from day 12 (school days 29 to 38); day 16 picks an entry and day 19 closes it with its purpose named. End-of-unit evidence is the grade 3 mid-year
 check on day 20 (week 10), Respond day 21 (week 11). Candidate cells settled, no day cost: model webs checked for range
 (day 12); the log's look-for is "steps followed" only (day 16).
 
@@ -111,7 +111,7 @@ cases checked against health's refusal card (day 43); the coat-hook test runs on
 
 Course days 54 to 64, weeks 27 to 32. Three groups: plan the stretch (54 to 56), our class plan (57 to 59), step up
 together (60 to 62). Last in the year because it uses every earlier card (goal steps, talk turn, stop-think-choose) and
-hands the grade 3 rows on to grade 4. The three-week goal and practice record run days 54 to 63. Check day 63, Respond
+hands the grade 3 rows on to grade 4. The three-week goal and practice record start on day 54 and end before the Check (day 63); the record's skill is multiplication facts in class or a jump-rope count during supervised PE only. Check day 63, Respond
 day 64. Candidate cells settled, no day cost: the class vote is group 2's Application so its two weeks end before the
 Check (day 59); the welcome kit from paper the class has (day 60).
 
@@ -128,7 +128,7 @@ is the point (day 68).
 
 Course days 75 to 84, weeks 6 to 10. Two groups with two Fluency days each: a shared plan (75 to 78), two paths and
 focus (79 to 82). Day 79's opening carries the grade 3 if-then plan item (moved from the mid-year check by the frame).
-The two-week team project, a class guide to our routines for a substitute teacher day (reusing unit 7's substitute-day case, so it does not repeat grade 3's welcome kit), runs days 75 to 82. Check day 83, Respond day 84. Candidate cells settled, no day cost: the
+The team project, a class guide to our routines for a substitute teacher day (reusing unit 7's substitute-day case, so it does not repeat grade 3's welcome kit), runs days 75 to 82, four weeks, because it carries both groups (For the lead 4). Check day 83, Respond day 84. Candidate cells settled, no day cost: the
 project ends before the Check (day 75); the try-again step worded as in units 6 and 14 (day 79).
 
 ### Unit 9. Many ways to be
@@ -293,3 +293,9 @@ written this run:
 3. **Once-a-week form for units 12 and 17.** The frame's six-session three-group form adds one Fluency session, but
    units 12 and 17 carry an extra Application (the moved sessions, days 122 and 175). This sequence follows the frame;
    the lead may prefer the six-session form keep the moved Application instead.
+4. **Two trackers run longer than the frame's two weeks.** The frame starts unit 3's gratitude wall and unit 8's team
+   project on the unit's first session and gives each two weeks, but unit 3 teaches the three-part gratitude note in
+   group 3 (days 28 to 30) and unit 8's project carries group 2 (days 79 to 82), both after the two weeks end. This
+   sequence runs the wall days 22 to 30 and the project days 75 to 82, each closing before its Check. The frame's fix
+   would be to call them unit-long, or to move the start; the interest log (unit 2) and the grade 4 practice record
+   (unit 12) keep their two weeks.

@@ -29,7 +29,7 @@ words; the framework's ids are named, its wording is not used, and no alignment 
 - **Talk routines.** Grade 6 learns the role circle (days 1 to 4), grade 7 build or question (unit 9, days 161 to
   163), grade 8 the student-led round (unit 18, days 321 to 323). Each is kept all year; a class new to the band
   learns the earlier routine in the same week.
-- **Language Dive.** Each unit takes one host sentence or paragraph apart in a Language Dive; the note on that day
+- **Language Dive.** Each unit but unit 16 takes one host sentence or paragraph apart in a Language Dive; the note on that day
   credits it: Language Dive routine adapted from EL Education K-5 Language Arts (2017 edition, CC BY 4.0).
 - **New texts on checks.** Every end-of-unit and course-level check uses a new Curio Class text, invented for
   practice and checked unused in docs/ and data/ (section plans and items.csv too) before it is written in.
@@ -83,8 +83,8 @@ over two Check days and one Respond day inside the unit. End day 1: the interpre
 class, and the talk task for half the class (about two minutes a student, 15 a day, about 30 minutes for a class of
 30). End day 2: the writing task and the talk task for the other half. The respond day reteaches in up to four groups
 by form and entry point. Fluency is about a fifth of teaching days; no Fluency day drafts, edits or introduces.
-Candidate cells (bar items, California 1.26, PRIME as a planning reference only) are all kept inside existing days at
-no day cost; each unit names its day.
+Candidate cells (bar items, California 1.26, PRIME as a planning reference only) that a unit keeps sit inside
+existing days at no day cost, and the unit names its day; no candidate adds a day.
 
 ## Grade 6 (band days 1 to 160)
 
@@ -104,14 +104,14 @@ evidence and "according to"; the claim chart's counterclaim stage; a role-circle
 days 45 and 46, respond 47. Sensitivity: punishments and slavery are not ranked; enslaved people are framed as
 people. Candidate: self-check page, day 42 (bar item 12).
 
-### Unit 3. Why the first cities grew
+### Unit 3. The first cities and the Nile
 Days 48 to 63, weeks 10 to 13. Host: social studies grade 6 unit 4 (to day 54), then unit 5, Egypt and Kush, from day
 56. Skills: g6-ss-explain, g6-si-explain. The cause chain with one unseen step, surplus and the Nile flood, a
 deadline plan explained to a partner and to a family. End days 61 and 62, respond 63. Bridge: if the Egypt unit
 starts later, the Nile chain moves to the respond day (day 56 note). Candidate: the change of audience to a family,
 day 54 (bar item 10).
 
-### Unit 4. Water, weather and the unseen step
+### Unit 4. Water and weather
 Days 64 to 80, weeks 13 to 16. Host: science grade 6 unit 3 (days 52 to 89). Skills: g6-sc-explain (with the SI
 narrate review, day 69). The water cycle's mechanism with its unseen step, air masses, the week's weather recounted.
 End days 78 and 79, respond 80; the record goes to the mid-year check unscored. Candidate: PRIME Depth.LE, the unseen
@@ -123,13 +123,13 @@ Days 81 and 82, respond 83, week 17. Samples units 1 to 3 on new content: LA Nar
 record is carried unscored; the talk and writing avoid unit 4's explanation so no task form repeats within two
 weeks.
 
-### Unit 5. How a text is built
+### Unit 5. Forecasts and writing systems
 Days 84 to 100, weeks 17 to 20. Host: ELA grade 6 unit 3 to day 86 (the forecasters text), then ELA grade 6 unit 4
 (the scripts text) from day 87. Skills: g6-la-inform, g6-si-inform. Sections and a central idea, the classifying
 sentence, clear pronouns, an informative section for a class display. End days 98 and 99, respond 100. Candidate:
 PRIME Match.LE, the classifying sentence on new text, day 97.
 
-### Unit 6. Why historians disagree
+### Unit 6. How we know the past
 Days 101 to 115, weeks 21 to 23. Host: social studies grade 6 unit 8 (days 100 to 113). Skills: g6-ss-argue (SI
 argue review, day 108). Two interpretations weighed, a research claim citing two sources. End days 113 and 114,
 respond 115.
@@ -140,7 +140,7 @@ retrieved for the shorter claim (day 124). Skills: g6-sc-argue (SI inform review
 from fossil and rock data. End days 129 and 130, respond 131. Sensitivity: hazards from the host's data only; the age
 of Earth as the evidence shows, beliefs respected. Candidate: PRIME Match.LE, day 128.
 
-### Unit 8. Ratios, equations and claims
+### Unit 8. Ratios, equations and data
 Days 132 to 157, weeks 27 to 32. Host: math grade 6 unit 6 (just before), unit 7 to day 141, unit 8 from day 142.
 Days 132 to 141 work the explain row and equivalence claims; statistical questions from day 142. Skills:
 g6-ma-explain, g6-ma-argue (SI explain review, day 145). Mid-unit assessment day 146 (a ratio method explained, a
@@ -158,23 +158,24 @@ weather mechanism explanation (SC Explain expressive). Unit 8's record is carrie
 Days 161 to 185, weeks 1 to 5. Host: ELA grade 7 unit 1 (days 1 to 30); science grade 7's first labs for the
 recount. Skills: g7-la-narrate, g7-si-narrate. Build or question (days 161 to 163), setting that changes a character,
 speech verbs, a lab recount with each member's part kept straight. End days 183 and 184, respond 185. Bridge:
-e7-present-salient comes later; the unit teaches its own order-and-audience moves (day 168). Sensitivity: Karuk and
-Yurok families in their own names, the river's place as present. Candidate: California 1.26, all four domains, day
+e7-present-salient comes later; the unit teaches its own order-and-audience moves (day 168). Sensitivity: the
+novella's family is not written as Karuk or Yurok; the river is the Karuk and Yurok nations' own, named as the host
+names them, its place in their life present, and the unit speaks for no nation. Candidate: California 1.26, all four domains, day
 182.
 
-### Unit 10. Alike and different
+### Unit 10. The Dust Bowl
 Days 186 to 208, weeks 6 to 10. Host: science labs for days 186 to 190 (the SI plan report), then the Dust Bowl text
 (ELA grade 7 unit 2) from day 191. Skills: g7-la-inform, g7-si-inform. Comparing and classifying paragraphs, "unlike"
 and "which means". End days 206 and 207, respond 208. Unused lean: e7-text-organization comes later (day 194).
 Sensitivity: families forced to move for work stay in the text. Candidate: PRIME Depth.KLU, day 195.
 
-### Unit 11. What each part means
+### Unit 11. Proportions and percents
 Days 209 to 226, weeks 10 to 14. Host: math grade 7 unit 4 (days 47 to 68), unit 2 retrieved. Skills: g7-ma-explain
 (SI narrate review, day 216). "Represents" for each part of a proportional or percent equation, if-then steps. End
 days 224 and 225, respond 226. Bridge: two-step equations come later and return in unit 16. Candidate: one worked
 page at three entry points, day 213 (bar item 3).
 
-### Unit 12. Where food comes from
+### Unit 12. Where does food come from?
 Days 227 to 244, weeks 14 to 17. Host: days 227 and 228 work from science grade 7 unit 3's respiration model; the
 photosynthesis unit (science grade 7 unit 4) alongside from day 229. Skills: g7-sc-explain, g7-si-explain. A process
 with its unseen step, a lab procedure with a reason for each step. End days 242 and 243, respond 244; the record goes
@@ -190,7 +191,7 @@ Days 248 to 263, weeks 18 to 21. Host: ELA grade 7 unit 4 (days 87 to 108). Skil
 evidence enough, a counterclaim answered, a structured debate on a class issue. End days 261 and 262, respond 263.
 Unused lean: e7-evaluate-argument comes later (day 251). Candidate: PRIME Match.LE, day 260.
 
-### Unit 14. Greek claims
+### Unit 14. Greek wars, myths and works
 Days 264 to 278, weeks 21 to 24. Host: social studies grade 7 unit 9 (days 101 to 115). Skills: g7-ss-argue (SI argue
 review, day 269). Comparison claims with "whereas", a research claim answering another reading. End days 276 and
 277, respond 278.
@@ -200,21 +201,21 @@ Days 279 to 291, weeks 24 to 27. Host: science grade 7 unit 5 (to day 128), unit
 (day 285). Skills: g7-sc-argue (SI inform review, day 283). Evidence linked to a claim with reasoning. End days 289
 and 290, respond 291. Tight unit: review forms go to the respond day.
 
-### Unit 16. Is it always true?
+### Unit 16. Triangles and chance
 Days 292 to 304, weeks 27 to 29. Host: math grade 7 unit 7, triangles, to day 138 (band 298); chance experiments
 from day 139 (band 299). Skills: g7-ma-argue, g7-si-explain. Triangle conditions, the required two-step-equation
 return with an exit ticket (day 294), chance claims with an exit ticket (day 300). End days 302 and 303, respond 304.
 Unused lean: m7-compare-populations (sampling) comes after the unit. Candidate: the condition at three entry points,
 day 296 (bar item 3).
 
-### Unit 17. Why Rome fell
+### Unit 17. Rome's fall and the spread of ideas
 Days 305 to 317, weeks 29 to 32. Host: social studies grade 7 unit 12 (days 145 to 156), Silk Roads retrieved.
 Skills: g7-ss-explain (SI narrate review, day 311). Two causes weighed with "not only ... but also". End days 315 and
 316, respond 317; the record goes on unscored. Sensitivity: invasion and the end of a state; family note, and the Silk
 Road host may carry the unit, including its check on two factors that spread goods or ideas.
 
 ### Grade 7 year-end check
-Days 318 and 319, respond 320, week 32 (finals week). Samples units 12 to 16: SC Explain (label the unseen step),
+Days 318 and 319, respond 320, week 32 (finals week). Samples units 12 to 16: SC Explain (order the chain),
 LA and SS Argue (is the evidence enough), SC and MA Argue (which claim the data supports), a build-or-question turn
 as the talk task (SI Argue, LA Argue expressive) and a written argument from data (SC Argue expressive). Unit 17's
 record is carried unscored.
@@ -228,7 +229,7 @@ informative section. End days 338 and 339, respond 340. Unused lean: e8-paragrap
 wartime loss and a parent living apart, with the family note and the other text. Candidate: PRIME Match.LE and
 California 1.26, day 337.
 
-### Unit 19. Prove it
+### Unit 19. Congruent and similar
 Days 341 to 356, weeks 5 to 8. Host: math grade 8 unit 1 (just before) and unit 2 (alongside). Skills: g8-ma-argue
 (SI inform review, day 346). Owns MA Argue. A congruence argument from definitions, the triangle angle sum, a critique
 naming a gap. End days 354 and 355, respond 356. Candidate: judging another's and one's own argument, day 352 (bar
@@ -239,13 +240,13 @@ Days 357 to 378, weeks 8 to 12. Host: ELA grade 8 unit 2 (days 31 to 62). Skills
 Argue. Counterclaims from credible sources, reporting verbs, leading a group decision. End days 376 and 377, respond
 378. Sensitivity: slavery, Banneker, yellow fever. Candidate: PRIME Match.LE, day 375.
 
-### Unit 21. What the data shows
+### Unit 21. Energy from data
 Days 379 to 401, weeks 12 to 17. Host: science grade 8 unit 3 to day 74 (band 394); from day 395 the unit works from
 its completed records. Skills: g8-sc-argue, g8-si-explain. Owns SC Argue. Arguments from energy and collision data,
 explaining how a group disagreement was solved. End days 399 and 400, respond 401. Unused lean: s8-gravity-mass comes
 after the unit. Candidate: bar item 12 and PRIME Depth.LE, day 393.
 
-### Unit 22. What the graph shows
+### Unit 22. Lines and functions
 Days 402 to 417, weeks 17 to 20. Host: math grade 8 unit 5 to day 92 (band 412), function table and graph days 93 and
 94 (band 413 to 414). Skills: g8-ma-explain (SI argue review, day 409). Owns MA Explain. Each step with its reason,
 what the slope represents. End days 415 and 416, respond 417; the record goes to the mid-year check unscored. Unused
@@ -266,19 +267,21 @@ Days 438 to 451, weeks 24 to 27. Host: social studies grade 8 unit 7 to day 119 
 440). Skills: g8-ss-explain (SI explain review, day 442). Owns SS Explain. How power divides and why a check works.
 End days 449 and 450, respond 451. Sensitivity: civics, never status.
 
-### Unit 25. The press and the other side
+### Unit 25. A free press
 Days 452 to 464, weeks 27 to 29. Host: social studies grade 8 unit 9 (days 131 to 144). Skills: g8-ss-argue (SI
 narrate review, day 458). Owns SS Argue. The ratification debate in two parts (days 453 and 454), editorials and
-their other side. End days 462 and 463, respond 464. Sensitivity: local matters only, never status.
+their other side. End days 462 and 463, respond 464. Sensitivity: local matters only, never status; how the
+Constitution protected slavery and the Declaration's anti-Native language are kept plain, and no slavery debate is
+role-played.
 
-### Unit 26. How it works: natural selection
+### Unit 26. Natural selection and motion
 Days 465 to 477, weeks 29 to 32. Host: science grade 8 unit 6 (days 132 to 158). Skills: g8-sc-explain (SI inform
 review, day 471). Owns SC Explain. A mechanism tied to evidence. End days 475 and 476, respond 477; the record goes
 on unscored to grade 9. Sensitivity: beliefs respected; no student states a belief.
 
 ### Grade 8 year-end check
 Days 478 and 479, respond 480, week 32 (finals week). Samples units 22 to 25: MA Explain (both modes), LA Narrate, SS
-Explain (name the unseen step) and SS Argue (both modes, the talk task arguing the editorial's other side, SI Argue).
+Explain (order the check) and SS Argue (both modes, the talk task arguing the editorial's other side, SI Argue).
 Unit 26's record is carried unscored.
 
 ## Course-level checks and what they sample
@@ -293,7 +296,7 @@ Unit 26's record is carried unscored.
 | Grade 8 year-end | 478, 479; respond 480 | 32 | MA Explain I and E, LA Narrate I, SS Explain I, SS Argue I and E; SI Argue | Unit 26 |
 
 Rules each check keeps: a check right after a unit's end carries that unit's record unscored and samples earlier
-units (collect once); no task form repeats within two weeks of the unit before it; the talk task is about two minutes
+units (collect once); the talk and writing tasks avoid the carried unit's own talk and writing forms; the talk task is about two minutes
 a student, 15 a day over the two days for a class of 30. **Owned ids no grade 8 check samples:** SC Explain (unit 26
 sits right before the year-end check, so its record is carried, not re-collected), and the expressive modes of MA
 Argue, LA Argue and LA Narrate, and SS Explain expressive. Each is assessed in both modes in its own unit's
@@ -341,10 +344,9 @@ frame. Host texts and models are named by host unit; their section plans are rea
    representations, days 405 and 413; unit 23, theme and word choice, days 425 and 432; unit 24, experts compared and
    interacting causes, days 443 and 446; unit 25, source purpose and credibility, days 456 and 459; unit 26, an
    investigable question and variable relationships from supplied records, days 467 and 470.
-3. **Two check items differ from the frame's table.** The grade 7 year-end process item labels the unseen step
-   instead of ordering the chain, and the grade 8 year-end council item names the unseen step instead of ordering the
-   check, because units 17 and 26 used ordering on their end-of-unit tasks within the last two weeks. The frame's
-   table could be updated to match.
+3. **Two check items follow the frame's table.** The grade 7 year-end process item orders the chain and the grade
+   8 year-end council item orders the check, as the frame gives them, though units 17 and 26 used ordering on their
+   end-of-unit tasks two weeks before. Labeling the unseen step instead would be a frame change.
 4. **After-core calendar pass.** The check days are as the frame gives them (For the lead item 4); the grade 6 PE
    overlap the second read found (day 82) no longer shows in calendar.csv. See the calendar result in the report.
 5. **Frame note.** The frame's Units table writes "None" in the owned-standards column for units 1 to 17, which

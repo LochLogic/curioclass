@@ -1,0 +1,48 @@
+STATUS: PASS
+Line: ss social-and-emotional-learning-grades-9-to-12 (trusted final read)
+
+Read cold: docs/courses/social-and-emotional-learning-grades-9-to-12/scope-and-sequence.md in full and every row of data/plans/social-and-emotional-learning-grades-9-to-12/days.csv (scope columns only), against the green frame (frame.md, frames.csv, course-list.csv), the 160 progression rows of grades 9 to 12 in data/progressions/sel.csv and their grade 8 `assumes` rows, with the health 9 to 12 calendar rows to settle one week claim. The structure is sound: 24 units in the frame's order, with the frame's names, day counts, skills, groups, check days, sampled items, carry-outs, family activities and grade 12 evidence points. Codes match each row's standard (`~` in grades 9 to 11, owned in grade 12 with the three AASL ids), school days follow the stated formula, and every row is taught before it is assessed. The read found 4 FIRM, all safety-control or scope/days agreement faults. All 4 are fixed in the scope's home, so the read passes.
+
+| file:line (or days.csv day N) | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| days.csv day 137 | FIRM | safety (identity, disclosure) | The unit 13 Check page's identity prompt asks about the student's own life ("Name one part of who you are that a group pushed you to hide, and what you did"), with the invented student only as an option. This contradicts the frame (feelings in a check are a character's, never the student's own; the check is an unseen page on an invented case) and g11-sa-who-i-am ("invented character first"). | goal: prompt now reads "Name one part of who this student is that a group pushed them to hide, and what they did", answered for the invented student; note: "SA1: the identity prompt is about the invented student only, so no student has to disclose." |
+| days.csv day 14 | FIRM | wrong fact | The note says health unit 21 (suicide and self-harm help) runs in "weeks 15 and 16". The frame and data/plans/calendar.csv put it in week 16 only. | "health unit 21, week 16)" |
+| days.csv days 129 to 138 and 235 to 245 | FIRM | safety (disclosure) | Units 13 and 23 carried no disclosure line on any day. That breaks the frame's Disclosure bullet ("Every unit follows health's steps") and the scope's "Every unit carries health's disclosure steps". Unit 23 is one of the frame's health-adjacent units (refusal, honesty). | Added the standard line (health's steps: the school's reporting route and the counselor) to the notes of day 129 (unit 13's first Understanding) and day 235 (unit 23's first Understanding). |
+| scope-and-sequence.md:19 | FIRM | scope vs days.csv | The scope says each unit's first Understanding day carries the disclosure line. In units 1, 2, 4, 11, 14 and 17, days.csv places it on a later Understanding day (days 5, 14, 38, 113, 145, 174). | Reworded: "Each unit carries the disclosure line (health's steps) on an Understanding day: its first, or in units 1, 2, 4, 11, 14 and 17 the one whose group comes nearest a disclosure (days 5, 14, 38, 113, 145 and 174);" |
+| scope-and-sequence.md:9 | SOFT | precision | The text "the `~` codes in the codes column ... the three AASL ids ride with SM3, SA8 and RS4" reads as though grades 9 to 11 code the begun AASL ids. They are named in notes only (frame, Standard; For the lead 4). | none (accepted) |
+| days.csv day 163 | SOFT | lean fit | The PE grade 11 unit 15 (lead a session) lean sits on the SO1/SO2/SO7 group. The frame places that lean on g11-rel-lead-follow (unit 18, day 185, which also carries it). | none (accepted) |
+| days.csv days 19, 40, 104, 115, 136, 147, 168, 179 and others | SOFT | evidence record | A unit's last Application marks the Check's watched rehearsal for a sub-skill that is not in that day's skills column (for example, day 40 marks the RS6 refusal). This follows the frame's evidence design but leaves the day's codes silent on it. | none (accepted, recurring) |
+| days.csv day 166 | SOFT | source | The Deaf-Hearing Communication Centre page is cited but was "not loaded this run". The unit plan opens it. | none (accepted) |
+
+Counts: 4 FIRM, 4 SOFT.
+
+For the layer above: none. (The gate's one standing lint line, UK spelling "centre" in frame.md, is the frame's own and was there before this read. It is not a scope matter.)
+For the layers below: none.
+
+Checked:
+- days.csv: 256 rows numbered 1 to 256 with no gaps. Kinds: Understanding 64, Fluency 80, Application 64, Check 24, Respond 24. Two-group units run U, F, F, A per group (16 groups) and three-group units run U, F, A (48 groups). Stretch and unit values match the scope's 24 units plus C.
+- Unit day counts match the frame's Units table: grade 9 runs 10, 11, 8, 11, 11, 9 (grades 11 and 12 the same pattern), grade 10 runs 10, 10, 9, 11, 11, 9. With 16 check and respond days that gives 60 + 4 = 64 a year and 256 in all, 40 minutes, 2 a week, 32 weeks. frames.csv: 24 units, 256 days, 40 minutes, 2 a week, 128 weeks.
+- School day: 160 x (grade - 9) + 5 x (week - 1) + 2 or 4 holds on all 256 rows. Course-level checks fall on days 30/31 (weeks 15/16) and 63/64 (week 32) of each year, matching the frame.
+- Each unit heading's course days and weeks, its arc groups (sub-skills in order), its retrieval list (equal to the union of the unit's `retrieves` cells) and its evidence-start days all match days.csv for all 24 units.
+- All 160 owned rows (grades 9 to 12) are placed. Every Understanding day's `retrieves` equals the union of its rows' `assumes`. Day 11 also retrieves g9-sm-plan-and-tidy, a same-year row, as the frame's unit 2 says. Every grade 8 or band unit cited in a retrieval note matches the frame's seam tables.
+- Codes on every day equal the progression `standard` cells: `~` in grades 9 to 11, owned in grade 12. The AASL ids are coded only in grade 12 (units 20 and 21). Begun AASL ids are named in the notes of units 1, 2, 6, 11, 12, 14 and 16, as the frame's Library table says.
+- Check days and sampled items match the scope's Assessment lines and the Course-level checks table, and match the frame's "What it checks" column for all 8 course-level checks. 12 owned codes are on the grade 12 checks and 31 are not, for 43 (40 CASEL plus 3 AASL), and the scope lists match. Each grade 12 owned row has a named Application or Check evidence point after its teaching.
+- Session minutes: unit Check 5 + 20 + 10 + 5 = 40. Course-level check 5 + 12 + 4 + 4 + 10 + 5 = 40. Short-path check 5 + 15 + 13 + 7 = 40. 30-minute session 3 + 20 + 5 + 2 = 30. Once-a-week paths: 6, 5, 6, 5, 5, 5 and 6, 6, 5, 5, 5, 5 both total 32, and the mid-year check lands in session 17. Fold-in days are the 16 second-Fluency days: 256 - 16 = 240.
+- Carry-out and family activity for every unit match the frame word for word (unit 23 reads "running between sessions" against the frame's "carried out").
+- Facts: Mendez v. Westminster (1947, appeals court upheld; Mexican American children; the Mendez family's Mexican and Puerto Rican heritage). Brown v. Board (1954). Morgan v. Virginia (1946, interstate buses). Heart of Atlanta (1964, upheld the Civil Rights Act's public accommodations ban).
+- Cross-subject weeks: health units 1, 2, 7, 8, 9, 10, 12 and 19 to 21 (calendar.csv). PE units 1, 2, 6, 8, 9, 15, 21, 22 and 23. CS g9 unit 6, g10 unit 6, g11 unit 5 and g12 units 3 and 5. ELA, World History II unit 8 (weeks 22 to 25), US History I units 6 and 9, US History II unit 7, and Economics unit 1 in spring (weeks 17 and 18). All match the frame.
+- Safety controls: role-play (no student plays the pusher), health topics named and not taught, private SA7/SA9 pages, invented cases, no product names, pilot and service tasks inside school with the safety read, cleanup controls (no sharps or glass), and students 18 or over.
+- Scripts: sequence.py check reports 0 failures before and after the fixes. frame.py check reports 0 failures for this course.
+
+Not checked: unit plans, section plans, days, items.
+
+The read found 4 FIRM. Fixed in the scope and re-checked:
+1. days.csv day 137: the identity prompt on the Check page is now about the invented student only (goal and note).
+2. days.csv day 14: health unit 21 is now "week 16".
+3. days.csv days 129 and 235: the disclosure line (health's steps) was added, so units 13 and 23 carry it.
+4. scope-and-sequence.md line 19: the disclosure carrier sentence now names the days it actually sits on.
+SOFT fixes applied: none. Other SOFTs accepted. sequence.py check: 0 failures; gate: 0 new failing lines. No baseline existed, so one was stored from the unchanged files first, and the compare after the fixes shows 0 failing findings and 0 new lines; the one standing line is frame.md UK spelling "centre". Result after fixes: PASS.
+
+Final message to the lead: STATUS PASS. 4 FIRM (all fixed), 4 SOFT (accepted). Changed: data/plans/social-and-emotional-learning-grades-9-to-12/days.csv (days 14, 129, 137, 235) and docs/courses/social-and-emotional-learning-grades-9-to-12/scope-and-sequence.md (line 19). The fixes: the unit 13 Check identity prompt is now about the invented student only, the health unit 21 week is corrected to 16, disclosure lines are added to units 13 and 23, and the scope's disclosure-carrier sentence matches the days. sequence.py check 0 failures. The gate had no baseline: one was stored from the unchanged files, then 0 new failing lines. The one standing line is frame.md UK spelling "centre".
+
+<!-- read-hashes {"ss:social-and-emotional-learning-grades-9-to-12": {"docs/courses/social-and-emotional-learning-grades-9-to-12/scope-and-sequence.md": "6899cdf43e1586ae", "data/plans/social-and-emotional-learning-grades-9-to-12/days.csv": "b953b6f2e2efb9dd"}} -->
