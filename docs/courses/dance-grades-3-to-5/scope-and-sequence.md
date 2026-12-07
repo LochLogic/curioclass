@@ -234,7 +234,7 @@ reflection and art-form lines (91) (DA:Cn10.1.4b).
 **Why this order.** The idea card and invented challenge come first because the topic dance uses both; the dances
 are studied before the research so the class has seen facts become movement.
 **Assessments.** Baseline look on day 83. End: day 94, showing (DA:Cr1.1.4a idea card, DA:Cr1.1.4b, DA:Cn10.1.4b);
-day 95, written (DA:Cn10.1.4a, DA:Cn11.1.4a). Response on day 96.
+day 95, written (DA:Cn10.1.4a with the invented-child option marked the same, DA:Cn11.1.4a). Response on day 96.
 **Candidate settled.** Kept: the source cards checked against the science course's readings fact by fact, a unit plan
 step before day 88; no day.
 **Leans.** Science grade 4 units 1 and 2 are taught by week 10 (calendar.csv); day 88 falls in week 12 while science
@@ -407,7 +407,7 @@ days fold into the warm-ups.
 
 Sessions a year: 8 + 8 + 7 + 5 + 4 = 32 (years 3 and 4); 9 + 8 + 6 + 5 + 4 = 32 (year 5). A merged session never
 drops a critique, a rehearsal before a showing or a respond day; on the merged path the rehearsal follows the critique
-inside the same session. The national figure is at least 90 minutes of dance a week in grades 3 to 5; the full path
+inside the same session (units 1, 3 to 5, 7, 8 and 10 to 12) or at the start of the next (units 2, 6 and 9). The national figure is at least 90 minutes of dance a week in grades 3 to 5; the full path
 gives 80 (10 short) and this path 40 (50 short). A school can add time.
 
 ## Shorter path
