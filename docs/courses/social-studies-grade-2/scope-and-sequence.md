@@ -24,8 +24,9 @@ one supported try and its named evidence; extra examples, longer discussion and 
 minutes. No owned standard, change comparison, assessment or respond day is optional. Each unit plan names its core
 sources and its optional parts.
 
-**Readiness.** Every grade 1 row grade 2 builds on was used the year before, so no unit holds a readiness check
-(frame-write lesson 16); each opens with a retrieval task inside its first day, named in the day's note.
+**Readiness.** Every grade 1 row grade 2 builds on was used the year before, so no unit after unit 1 holds a readiness
+check (frame-write lesson 16); day 1 alone carries the start-of-year readiness check in its last ten minutes, after the
+hook. Each unit opens with a retrieval task inside its first day, named in the day's note.
 
 **A full year (later.csv L8).** Grade 2 handed the rest of the shared economics topic (MA.2.T5.4 to MA.2.T5.9) to
 grade 1, and Ghana, Canada and Mexico to grades 3 and 4. The year stays full inside the frame's units and days: each
@@ -71,8 +72,9 @@ Order: continents, features and oceans (days 17 to 20), then climate and regions
 
 - Assessment: day 28, from a map and a photograph not seen before (all continents and oceans placed from a word bank,
   a feature of two continents, why oceans matter, climate and plants and why, how they shape people's lives, a claim
-  naming its source), with the observation of days 17 to 27 (a feature for each continent on map and globe, the two
-  changes at two dates); respond day 29.
+  naming its source, physical and cultural change from an unseen pair of sources), with the revised location records
+  of days 21 to 27 (a feature for each continent on map and globe; first placements on days 18 to 20 are practice);
+  respond day 29.
 - Candidate settled: **none to keep**; no check state names an addition, and present-day photographs of people and
   places on each continent are a Curio Class illustration inside days 18 and 19, not an addition.
 - Leans: 2-ESS2-2 (science unit 1, already taught). W.2.1 (ELA unit 4, weeks 24 to 32, later): days 26 and 27 carry the
@@ -97,8 +99,9 @@ standards and the action cycle), ss2-resources-industries four, ss2-people-resou
 - Assessment: day 44, from a source set not seen before about a pictured place (changed or adapted to the land and
   why people settled there; needs met from near and far; a resource, its industry and jobs, renewable or not; a good
   or service made there and one made elsewhere, and a cost of making a good; a tool and a learned skill; a claim
-  naming its source), with the observation of the action cycle and of days 33 to 36 for how a disaster affects
-  people (no written disaster item); respond day 45.
+  naming its source), with the observation of the action cycle and the revised explanations of days 35 and 36 for
+  how a disaster affects people (no written disaster item; first responses on days 33 and 34 are practice); respond
+  day 45.
 - Candidates settled: **kept**, urban, suburban and rural communities compared (New York 2.1), inside day 32 at no
   added day; **kept**, one food from farm to table (California 2.4.1), one day (day 39), present-day only: California's
   historical comparison is not added, since the day serves the unit's resources-and-work question. Resource-industry
@@ -122,8 +125,8 @@ the written answer (55).
 
 - Assessment: day 56, from a physical and a political map not seen before and a set of product labels (physical or
   political; what makes a country and one thing a government does; whether every country votes for its leaders; one
-  good in and one out, and why each country trades for it; a claim naming its source), with day 55's written answer
-  scored for its two countries compared and its reasons countries trade; respond day 57.
+  good in and one out, and why each country trades for it; a claim naming its source), with day 54's revised
+  comparison of two countries scored (day 55's written answer is practice with feedback); respond day 57.
 - Candidates settled: **kept**, countries working together through trade agreements and treaties (California
   2.3.2), inside day 54 at no added day. Maps and trade (Tennessee 2.07, 2.08, 2.11) are met by the owned days, no
   cost.
@@ -171,8 +174,9 @@ and what changes, with one possible shared community goal, supported by the supp
 
 - Assessment: day 80, from a short memory and a photograph not seen before (a question about the source, what it can
   and cannot tell, two elements of culture, what the newcomers brought, how place and newcomers changed, how all of a
-  community's people enrich it, a claim naming the source), with the observation of the interviews (days 73 to 76)
-  and of days 77 and 78; respond day 81.
+  community's people enrich it, a claim naming the source), with the observation of the day 75 interviews and the
+  day 79 revised interview records, timeline and community explanations (first attempts on days 73, 74, 77 and 78
+  are practice); respond day 81.
 - Candidates settled: **kept**, a class history time line from sources (California 2.1.1), inside day 76 at no added
   day. Tennessee 2.01 (customs compared) and 2.02 (shared goals) inform days 77 and 78, inside
   those days; they are not claimed as met by the row alone.
@@ -194,7 +198,8 @@ supporting question (85 to 87), the claim (88), drafting, finishing and presenti
   part is taught; the printed report is the paper path.
 
 - Assessment: day 92, the report scored (physical features, resources and people; a claim with two facts from named
-  sources; print, spoken and digital presentation), the source choices of days 84 to 87 scored, plus two facts found
+  sources; print, spoken and digital presentation), the source choices of days 85 to 87 scored after day 89's
+  revision (day 84 is practice), plus two facts found
   on a short source page not seen before about a country off the menu, each matched to its supporting question and
   tied to the big question; respond day 93.
 - Candidate settled: **none to keep**; MA.2.T4.3 is met by the report itself.
@@ -212,7 +217,7 @@ Each check falls right after a unit's assessment (units 3 and 7), so its items f
 from earlier units: check 1's living-with-the-land claim uses a unit 2 region, check 2's source-and-claim items a
 place from units 2 to 6. Every check item asks about each part of each code its day lists. Both are on CALENDAR.md's
 targets (14 and 31); `frame.py calendar` shows no stagger break for grade 2 (ELA weeks 15
-and 16 and 32, math 18 and 19 and 29, science 17 and 28).
+and 16 and 32, math 18 and 19 and 29, science 20 and 28).
 
 ## Shorter path
 

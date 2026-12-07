@@ -4,7 +4,7 @@ Course `world-geography-and-ancient-civilizations-ii` (catalogue id `world-hist-
 
 The course meets every school day (50 minutes; a timer only where it has a grounded purpose), so course day n is school day n and the `school_day` column is blank. Week = (day - 1) // 5 + 1. Every unit closes with a one-day end-of-unit assessment that includes a task from an unseen source, and the next day is its respond day (the response time, counted once). No unit is over 25 days, so none holds a mid-unit assessment. Every unit's first day carries its sensitivity flag in the note column, and the days with Native, faith, caste or slavery content carry their own; the sensitivity agent's read (docs/pipeline/briefs/sensitivity-read.md) comes with each unit plan. Literacy codes (RH, WHST) are also-met and sit only in notes. Every end-of-unit assessment and course-level check asks about each part of each code it lists (a short prompt per part, no day added); where a product (a map, a report, a research portfolio, a comparison) stands for a code, the day's goal says so. A unit opens with a readiness check on an earlier grade's row last used two or more grades back; a row used the year before, or earlier this year, opens as a retrieval task inside a day. Fixed after the expert and Codex reads of 2026-11-14 (docs/reviews/sequence-6-8-fixes-2026-11-14.md).
 
-One change from the frame's own day ranges, inside its rules: unit 8 holds one of its 15 days for the informed action look-back, which the frame places at the start of unit 10. Unit 8 therefore runs days 87 to 100, unit 9 days 101 to 115, course-level check 2 days 116 to 119, the look-back day 120, and unit 10 keeps days 121 to 133. Every unit keeps its day count; check 2 moves one day earlier inside its target week.
+One placement the frame sets: unit 8 holds one of its 15 days for the informed action look-back, which the frame places at the start of unit 10. Unit 8 therefore runs days 87 to 100, unit 9 days 101 to 115, course-level check 2 days 116 to 119, the look-back day 120, and unit 10 keeps days 121 to 133. Every unit keeps its day count; check 2 moves one day earlier inside its target week.
 
 ## Unit 1. South Asia: land and first cities (days 1 to 11, weeks 1 to 3)
 
@@ -50,7 +50,7 @@ Arc: four Qin days, three route days (the Han's side, the geography, India's lin
 
 Arc: three days on Buddhism east and Japan (day 53 traces Buddhism's growth in Japan from its arrival through Korea to the Pure Land and Zen schools of the 13th century, beside Shinto and the Heian court), then six comparison days (parallel timelines, India judged, China judged, how to compare fairly, a draft comparison, the compelling question), then assessment and respond. The India and China days carry every lettered part of MA.7.T1b.2 (2a to 2g) and MA.7.T2b.2 (2a to 2f), as the frame draws them together here.
 
-- End-of-unit assessment, day 61: Buddhism's spread and growth in Japan, Japan's contributions, East Asian encounters, and a comparison from unseen sources; the India and China comparisons of days 56 and 57 count for MA.7.T1b.2 and MA.7.T2b.2. Respond day 62.
+- End-of-unit assessment, day 61: Buddhism's spread and growth in Japan, Japan's contributions, East Asian encounters, and a comparison from unseen sources; the India and China comparisons, practiced on days 56 and 57 and written independently on day 59, count for MA.7.T1b.2 and MA.7.T2b.2. Respond day 62.
 - Candidate cells: none in the frame.
 
 ## Course-level check 1 (days 63 to 66, weeks 13 to 14)
@@ -80,7 +80,7 @@ Arc: four Europe days, three time-zone days, then assessment (which also answers
 
 **Topics taught:** Greece and its colonies on a historical map; why mountains made city-states and the sea made traders; the polis (MA.7.T4b.3a), citizens and the vote (3b), assemblies and councils (3c), a written constitution (3d), the rule of law (3e); direct and representative government; one structured deliberation and the year's informed action; life in Athens and Sparta, women, enslaved people and helots; perspective.
 
-Arc: two map days, three democracy days, three action days (three deliberative procedures compared before the class deliberation, for D2.Civ.9, choosing an action with a classroom-only route, carrying it out and recording what happened), three Athens and Sparta days, a claim day, then assessment and respond. The look-back is day 120, four weeks after the action, held as the frame sets. Democracy comes before the action because the deliberation uses the assembly's rules; Athens and Sparta come after so the comparison can test "was Athens a democracy?" against who was shut out.
+Arc: two map days, three democracy days, three action days (three deliberative procedures compared before the class deliberation, for D2.Civ.9, choosing an action with a classroom-only route, carrying it out and recording what happened), three Athens and Sparta days, a claim day, then assessment and respond. The look-back is day 120, five weeks after the action (day 94), held as the frame sets. Democracy comes before the action because the deliberation uses the assembly's rules; Athens and Sparta come after so the comparison can test "was Athens a democracy?" against who was shut out.
 
 - End-of-unit assessment, day 99: the map and Greece's reach, location and trade, the five democratic ideas, two deliberative procedures compared, Athens and Sparta compared, and an unseen source read for perspective. Respond day 100.
 - Candidate cells: none in the frame.
@@ -98,7 +98,7 @@ Arc: three war days, one war each (the Persian Empire retrieved from grade 6 and
 
 ## Course-level check 2 (days 116 to 119, week 24)
 
-Check days 116 and 117 (week 24, CALENDAR.md's target), respond days 118 and 119. The frame's calendar shows 117 to 118; the look-back day moves it one day earlier inside the same week. Grade 7 math's check is day 119, ELA's days 109 to 110: no shared school day. Unit 9's assessment falls on day 114, so the check does not repeat it: its ranked causes (day 117) take the Qin's unification (unit 4), not the Greek wars.
+Check days 116 and 117 (week 24, CALENDAR.md's target), respond days 118 and 119. The frame sets these days: the look-back on day 120 moves check 2 one day earlier inside the same week. Grade 7 math's check is day 119, ELA's days 109 to 110: no shared school day. Unit 9's assessment falls on day 114, so the check does not repeat it: its ranked causes (day 117) take the Qin's unification (unit 4), not the Greek wars.
 
 ## Unit 10. The Roman Republic and its end (days 121 to 133, weeks 25 to 27)
 
@@ -154,6 +154,6 @@ The year is 160 days of 50 minutes. Two shorter routes keep every owned code, sk
 
 ## For the lead
 
-1. **Look-back day and the generated calendar (settled 2026-11-14).** The held look-back stays on day 120, so unit 9 runs days 101 to 115 and check 2 days 116 to 117 here, inside week 24; data/plans/calendar.csv follows days.csv once the structure pass makes frame.py read it.
+1. **Look-back day and the generated calendar (settled 2026-11-14).** The held look-back stays on day 120, so unit 9 runs days 101 to 115 and check 2 days 116 to 117 here, inside week 24; data/plans/calendar.csv shows the same days.
 2. **Readiness or retrieval (settled 2026-11-14).** A row used the year before, or earlier the same year, opens as a retrieval task; every other earlier-grade row (last used two or more grades back) gets a readiness check before its unit opens. ss5-constitution was not used in grade 6, so unit 10's readiness check stays, now in the last ten minutes of day 119.
 3. **Topics on file.** Units 6 (Oceania) and 7 (Europe's geography and time zones) have no topic on file; their topic lines above name what each teaches.

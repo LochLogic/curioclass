@@ -61,7 +61,7 @@ Day 35 (school day 115, week 23, the frame's target) is the midpoint check on un
 Arc: the circular flow, GDP and growth, then unemployment and inflation (with the types of unemployment), causes of inflation and aggregate supply and demand on their own graph, current indicators, national income as the result of choices, and business cycles with an earlier banking crisis retrieved. This is the turn from one market to the whole economy. The circular flow opens on day 37 and the aggregate graph on day 39; both are used after.
 
 - Readiness: none. Day 37 opens with a retrieval task on the Great Depression (grade 10, used earlier this year in US History II unit 3).
-- End-of-unit assessment, day 43: an unseen set of current indicators (source and date given) with a forward inference, covering T5.1 to T5.6, D2.Eco.10 (its spending and production parts) and D2.Eco.11. D2.Eco.10's money supply part is taught on day 49 and checked on day 50, after unit 6 defines the money supply. Respond day 44.
+- End-of-unit assessment, day 43: an unseen set of current indicators (source and date given) with a forward inference, covering T5.1 to T5.6, D2.Eco.10 (its spending and production parts) and D2.Eco.11. D2.Eco.10's money supply part, met on day 42 after the banking-crisis retrieval, is developed on day 49 and checked on day 50, after unit 6 defines the money supply. Respond day 44.
 - Candidate: types of unemployment (frictional, structural, cyclical), kept inside T5.2 on day 38, 0 added days.
 
 ## Unit 6. Money, banks and policy (days 45 to 51, school days 125 to 131, weeks 25 to 27)
@@ -94,7 +94,7 @@ Arc: banks, interest and real and nominal rates, then saving policies investigat
 
 - Readiness: none. Day 68 opens with a retrieval task on grade 8's interest, checked in the day 1 readiness check; targeted support on day 69.
 - The portfolio is read from a printed made-up price series dated across several years, built on published long-run returns of broad asset classes, on days 74 to 76; the record is scored with the assessment.
-- End-of-unit assessment, day 77: an unseen made-up credit offer and savings goal on given figures, covering PFL.T2.1 to T2.6, PFL.T3.1 to T3.10, ECON.T2.11, T6.5 and T6.6, with the saving-policy conclusion (day 69), the not-repaying report (day 71), the matrix and plan (day 76) and the portfolio record scored on the same rubric. Respond day 78.
+- End-of-unit assessment, day 77: an unseen made-up credit offer and savings goal on given figures, covering PFL.T2.1 to T2.6, PFL.T3.1 to T3.10, ECON.T2.11, T6.5 and T6.6, with fresh items on the saving policies, not repaying, the services matrix and the goal plan (the day 69, 71 and 76 products are practice) and the portfolio record, after feedback on day 75 and revision on day 76, scored on the same rubric. Respond day 78.
 - Candidate: paying for college, kept at 0 added days: it rides inside the credit plan (day 72, the same comparison method on two aid offers) and the savings plan (day 76, college as one goal).
 
 Check set additions with no home code: 1 of the 4 allowed days used (the tax return).
