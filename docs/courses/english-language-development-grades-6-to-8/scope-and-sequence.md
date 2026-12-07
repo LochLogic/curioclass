@@ -205,7 +205,7 @@ and 290, respond 291. Tight unit: review forms go to the respond day.
 Days 292 to 304, weeks 27 to 29. Host: math grade 7 unit 7, triangles, to day 138 (band 298); chance experiments
 from day 139 (band 299). Skills: g7-ma-argue, g7-si-explain. Triangle conditions, the required two-step-equation
 return with an exit ticket (day 294), chance claims with an exit ticket (day 300). End days 302 and 303, respond 304.
-Unused lean: m7-compare-populations (sampling) comes after the unit. Candidate: the condition at three entry points,
+Chance lean: m7-chance-probability, alongside on days 299 and 300. Candidate: the condition at three entry points,
 day 296 (bar item 3).
 
 ### Unit 17. Rome's fall and the spread of ideas
@@ -243,14 +243,14 @@ Argue. Counterclaims from credible sources, reporting verbs, leading a group dec
 ### Unit 21. Energy from data
 Days 379 to 401, weeks 12 to 17. Host: science grade 8 unit 3 to day 74 (band 394); from day 395 the unit works from
 its completed records. Skills: g8-sc-argue, g8-si-explain. Owns SC Argue. Arguments from energy and collision data,
-explaining how a group disagreement was solved. End days 399 and 400, respond 401. Unused lean: s8-gravity-mass comes
-after the unit. Candidate: bar item 12 and PRIME Depth.LE, day 393.
+explaining how a group disagreement was solved. End days 399 and 400, respond 401. One science lean:
+s8-energy-transfer-argument. Candidate: bar item 12 and PRIME Depth.LE, day 393.
 
 ### Unit 22. Lines and functions
 Days 402 to 417, weeks 17 to 20. Host: math grade 8 unit 5 to day 92 (band 412), function table and graph days 93 and
 94 (band 413 to 414). Skills: g8-ma-explain (SI argue review, day 409). Owns MA Explain. Each step with its reason,
-what the slope represents. End days 415 and 416, respond 417; the record goes to the mid-year check unscored. Unused
-lean: m8-function-model. Candidate: one worked page at three entry points, day 406 (bar item 3).
+what the slope represents. End days 415 and 416, respond 417; the record goes to the mid-year check unscored. Function
+lean: m8-function-define (days 413 and 414). Candidate: one worked page at three entry points, day 406 (bar item 3).
 
 ### Grade 8 mid-year check
 Days 418 and 419, respond 420, week 20. Samples units 18 to 21: LA Inform (both modes, the spoken briefing standing
