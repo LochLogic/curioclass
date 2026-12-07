@@ -58,7 +58,7 @@ Course `library-and-research-skills-kindergarten` (catalog id `library-k`), kind
   plan shows: a circle round (each child takes a turn while the others listen, about 30 seconds a child, about 15
   minutes for 30); a whisper walk (the teacher reads once to the circle, then walks round and each child whispers
   the answer, about 15 to 25 seconds a child, so no child repeats a neighbor); or a station of three to five
-  children (about 2 to 2.5 minutes a group, about 15 minutes for 30) while the others do the book-corner task. A
+  children (about 30 seconds a child: about 1.5 minutes for a group of three or 2.5 for five, about 15 minutes for 30) while the others do the book-corner task. A
   pointing item every child can do at once (point at a picture on a strip, or at a name on a cover) is scanned across
   the circle in about 2 minutes. Each unit names its forms and total below; no unit assessment or course-level check
   spills into its respond day. The teacher marks the class checklist. It is scored on a day after the move was
@@ -72,8 +72,10 @@ Course `library-and-research-skills-kindergarten` (catalog id `library-k`), kind
   show a read-aloud page bigger; the printed page does the same job in full. The stop rule (close, tell, no blame) is
   taught in unit 2 as three pictured words on pretend picture cards, so it is in place for any device day a school
   adds and for home.
-- **Safety read.** No hands-on materials beyond books, paper and crayons, no field work and no trip, so no
-  laboratory or field guide applies. The screen-safety side is the stop rule, checked by the sensitivity read
+- **Safety read.** No hands-on materials beyond books, paper and crayons, and unit 1's seeds (a large seed such as a
+  soaked bean, never a nut or peanut; the teacher holds them and alone cuts one open, children look and do not handle
+  or taste them, and the teacher puts them away after), no field work and no trip, so no laboratory or field guide
+  applies. The screen-safety side is the stop rule, checked by the sensitivity read
   (APPROACH.md, Sensitive ground, item 2).
 - **Sensitivity reads.** Every unit gets the fresh sensitivity agent's read (docs/pipeline/briefs/sensitivity-read.md,
   kind `sensitivity`) on its case set at the unit plan and again at the days; no outside human reader is planned
