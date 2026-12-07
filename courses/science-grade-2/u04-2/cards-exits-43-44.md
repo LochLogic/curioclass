@@ -13,9 +13,9 @@ Each exit has picture cards every child touches and a spoken stem read once. Dra
 
 ## Day 43 exit cards: a corn kernel
 
-**Picture:** Two rows of three cards, each laid left to right and labeled first, then, last. Series A: a hard dry corn kernel; the kernel popped, soft and white, with small heat lines; the popped corn cooled on a plate, small snow marks. Series B: a hard stick of butter; the butter melted in a pan, small heat lines, a grown-up's hand on the handle; the melted butter cooled hard again in a dish, small snow marks. Under them, two circles: series A, series B.
+**Picture:** Two rows of three cards, each laid left to right and labeled first, then, last. Series A: a hard dry corn kernel; the kernel popped, soft and white, with small heat lines; the popped corn cooled on a plate, small snow marks. Series B: a jar of hard white coconut oil; the oil melted clear in the jar, small heat lines, a grown-up's hand on the jar; the melted oil cooled hard and white again in the jar, small snow marks. Under them, two circles: series A, series B.
 **Say:** "How do you know which series ended where it started?"
-**Key (teacher):** Series B, the butter, with the words that it is hard again; the popped corn stays popped. Choosing the corn, or both, because they were cooled, is error C.
+**Key (teacher):** Series B, the coconut oil, with the words that it is hard again; the popped corn stays popped. Choosing the corn, or both, because they were cooled, is error C.
 
 ## Day 44 exit cards: a glue stick
 

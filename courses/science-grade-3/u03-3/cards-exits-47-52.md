@@ -32,4 +32,4 @@ Pot A: 2 plants on a sunny sill. Pot B: 8 plants on a dim shelf. A's plants are 
 
 ## Day 52 (exit ticket, on its own sheet)
 
-Same-kind mint cuttings trace to parent M, which has toothed leaves. Every cutting keeps toothed leaves. Age, water, light, soil, container size and temperature are matched. Spaced cuttings reach 14 and 15 centimeters. Crowded cuttings reach 8 and 9.
+Same-kind mint seedlings were grown from the seeds of parent M, which has toothed leaves. Every seedling has toothed leaves. Age, water, light, soil, container size and temperature are matched. Spaced seedlings reach 14 and 15 centimeters. Crowded seedlings reach 8 and 9.
