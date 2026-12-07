@@ -356,11 +356,11 @@ Course day 191 (grade 8 school day 158, band 478, week 32), written day; respond
 
 | Check | Course day (school day, week) | Kind | Samples | Respond |
 |---|---|---|---|---|
-| Year 6 mid-year | 33 (83, week 17) | Showing | DA:Pr4.1.6a, DA:Pr4.1.6b, DA:Pr5.1.6a (frame), DA:Pr4.1.6c (show item, this scope) | 34 (85) |
+| Year 6 mid-year | 33 (83, week 17) | Showing | DA:Pr4.1.6a, DA:Pr4.1.6b, DA:Pr5.1.6a (frame), DA:Pr4.1.6c (frame) | 34 (85) |
 | Year 6 year-end | 63 (158, week 32) | Written | DA:Pr5.1.6b, DA:Cr1.1.6b, DA:Re9.1.6a, DA:Re7.1.6a | 64 (160) |
-| Year 7 mid-year | 97 (83, week 17) | Showing | DA:Pr4.1.7a, DA:Pr4.1.7b (frame), DA:Pr5.1.7a (show item, this scope) | 98 (85) |
+| Year 7 mid-year | 97 (83, week 17) | Showing | DA:Pr4.1.7a, DA:Pr4.1.7b (frame), DA:Pr5.1.7a (frame) | 98 (85) |
 | Year 7 year-end | 127 (158, week 32) | Written | DA:Pr4.1.7c, DA:Cr2.1.7b, DA:Re8.1.7a, DA:Re7.1.7a | 128 (160) |
-| Year 8 mid-year | 161 (83, week 17) | Showing | DA:Pr4.1.8a, DA:Pr5.1.8a, DA:Pr4.1.8b (frame), DA:Pr4.1.8c (look-for, this scope) | 162 (85) |
+| Year 8 mid-year | 161 (83, week 17) | Showing | DA:Pr4.1.8a, DA:Pr5.1.8a, DA:Pr4.1.8b (frame), DA:Pr4.1.8c (frame) | 162 (85) |
 | Year 8 year-end | 191 (158, week 32) | Written | DA:Pr5.1.8b, DA:Cr2.1.8b, DA:Re9.1.8a, DA:Re8.1.8a | 192 (160) |
 
 School days are each grade's own year. The weeks are CALENDAR.md's for this course in each of grades 6, 7 and 8:
@@ -390,7 +390,7 @@ and English language development (days 81 and 82) sit on other days. Week 32 is 
   dance, and their effect (DA:Cr2.1.8b); how two elements in two named moments create the phrase's expression, a
   prompt of its own apart from the judgment (DA:Re8.1.8a).
 - **Added samples.** The frame allows one show item per student and three to five look-fors; this scope fills that room
-  with one more owned code in each mid-year check (marked "this scope"), so more codes are sampled at the course level.
+  with one more owned code in each mid-year check (now named in the frame), so more codes are sampled at the course level.
 - **Codes not sampled at a course-level check, and why** (rule 3). Each was taught and assessed in its own unit.
 
 | Year | Codes | Why not |
@@ -455,8 +455,8 @@ below count from the unit's first day.
   Unit 5: block A (the habit card) closes session 5, block B (the qualities compared) closes session 6. Units 3, 7
   and 11: block A closes session 3 (unit days 8 and 9), block B session 4 (unit days 10 and 11). Units 4, 8 and 12:
   block A (the like-me or linking item) closes session 3, block B (the work card or cultures item) session 4.
-- **Units 4, 8 and 12: the research card starts in session 1.** Its first ten minutes (days 52, 116 and 180) move to
-  the last ten minutes of session 1, after the hook, so the card is not begun and planned in one quarter session.
+- **Units 4, 8 and 12: the research card begins in session 2.** Its first ten minutes (days 52, 116 and 180) open the
+  teaching of session 2, so session 1 keeps its retrieval, demonstration and dance study (frame, once-a-week bullet).
 
 **A shorter period.** On a period of 30 to 39 minutes, set-up and room back stay; the warm-up drops to 3 minutes, the
 teaching shortens, and a drill runs twice instead of three times. A showing day keeps all six groups by cutting the
@@ -467,8 +467,8 @@ spot in that opening. Nothing assessed moves out of its unit.
 call 1, 2026-11-26). Each year folds in four Fluency days, each saving 40 minutes; nothing on them is assessed and no
 owned part is cut, because their runs move into the named next day's warm-up and opening. The folds sit in the
 18-day units and the making units, which hold three or four Fluency days each, so the revising units keep their only
-notation drill and every dress run stays (in year 8 one revising-unit fold is kept, day 169, because units 9 and 10
-then keep one Fluency day each). Where a fold day carries the baseline look, its last rotating group is observed in
+notation drill and every dress run stays (in year 8 one revising-unit fold is kept, day 169, because unit 10 then
+keeps one Fluency day (152) and unit 9's two left (133, 136) carry its baseline look). Where a fold day carries the baseline look, its last rotating group is observed in
 the next day's opener.
 
 | Year | Fold-in days (their work goes to) | Minutes saved |
