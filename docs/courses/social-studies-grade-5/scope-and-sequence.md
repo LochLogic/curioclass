@@ -35,7 +35,7 @@ Days 1 to 14, weeks 1 to 3. Codes: MA.5.T1.1 to 4.
 
 Relations first (days 2 to 6: disease and land, treaties, the two wars, the nations today), because they answer the unit question most directly; then why colonies were founded and why English ideas won out (7 to 9); then the colonial regions and labor (10 to 12), whose labor map leads straight into unit 2.
 
-- End-of-unit assessment: day 13, every owned code: early relations from two unseen sources, two colonies' founding compared with the founder researched, why English ideas won out, the colonies, crops and labor from an unseen map, and a claim. Respond: day 14.
+- End-of-unit assessment: day 13, every owned code: early relations from two unseen sources, two colonies' founding compared with the founder researched, why English ideas won out, the colonies, crops and labor from an unseen map, a claim, and why the unit question matters to others (D1.1). Respond: day 14.
 - Candidate (California grade 5, religion and religious freedom): kept, inside day 7.
 
 ## Unit 2. Slavery in the colonies. "How did enslaved and free Africans shape the colonies, and how did they seek freedom?"
@@ -45,7 +45,7 @@ Days 15 to 26, weeks 3 to 6. Codes: MA.5.T1.5, MA.5.T1.6, MA.5.T1.7, MA.5.T1.7a 
 How slavery began and spread (16 to 18), then lives compared and resistance (19 to 20), then days 21 to 23 distinguish labor arrangements and legal status, then examine different ways people sought or obtained freedom: skilled work and being hired out did not themselves end enslavement (21); a completed indenture or term of service, an owner's grant, and freedom suits in court, with Prince Hall's petitions kept apart from the Freeman and Walker cases (22); gradual emancipation and free Black communities (23). The unit ends on freedom sought and won, which the Revolution's language of liberty is read against in units 3 and 4.
 
 - Readiness: the last ten minutes of day 14 (unit 1's respond day) on grade 3's ss3-sea-trade (the Triangular Trade); reteach in a small group in day 16.
-- End-of-unit assessment: day 25, every owned code and lettered part: slavery's origins, legality and how common it was; the Triangular Trade and the Middle Passage; lives compared and the revolts; hired-out artisans; the routes to freedom told apart; gradual emancipation and free Black life; and a claim. Respond: day 26.
+- End-of-unit assessment: day 25, every owned code and lettered part: slavery's origins, legality and how common it was; the Triangular Trade and the Middle Passage; lives compared and the revolts; hired-out artisans; the routes to freedom told apart; gradual emancipation and free Black life; a claim; and why the unit question matters to others (D1.1). Respond: day 26.
 - Candidate (California grade 5, resistance in the southern colonies): kept, inside day 20.
 
 ## Unit 3. The road to revolution. "When is breaking a law the right thing to do?"
@@ -54,7 +54,7 @@ Days 27 to 43, weeks 6 to 9. Codes: MA.5.T2.1, MA.5.T2.1a to d, MA.5.T2.2, MA.5.
 
 The unit runs in two passes on one shared timeline. The first pass is an overview: the war, its debts and the Proclamation (28 to 29), the Acts from 1764 to 1774 (30), and taxation and representation with how colonial legislatures, town meetings and charters grew (31). The second pass returns to the colonial responses in time order, each return marked on the timeline: the Stamp Act Congress and the Sons of Liberty, 1765 (32); the two-source skill where the timeline reaches 1770 (33 to 35: sourcing unprompted, the King Street shooting in two accounts, weighing them); then the Tea Party, the Suffolk Resolves and the First Continental Congress (36) and the fighting, ending when the British leave Boston (37), with women's roles and the Boston map after (38 to 39).
 
-- End-of-unit assessment: day 42, every owned code and lettered part: an unseen document sourced unprompted, two accounts weighed with a claim, the chain from war debt to fighting with the Acts on it, the slogan, colonial government's part, the Congress, the Sons of Liberty, the Tea Party, the Suffolk Resolves and the first battles, women's roles, and the Boston map and its people. Respond: day 43.
+- End-of-unit assessment: day 42, every owned code and lettered part: an unseen document sourced unprompted, two accounts weighed with a claim, the chain from war debt to fighting with the Acts on it, the slogan, colonial government's part, the Congress, the Sons of Liberty, the Tea Party, the Suffolk Resolves and the first battles, women's roles, the Boston map and its people, and why the unit question matters to others and an idea in it read two ways (D1.1, D1.2). Respond: day 43.
 - Candidate (Tennessee and New York, the First Continental Congress): kept, inside day 36.
 - Leans: ELA RI.5.3 (ELA unit 2, days 42 to 80) and RI.5.6 (ELA unit 3, days 84 to 123) come later; day 29 brings the unit's own cause-and-effect organizer and day 34 models comparing two accounts before the claim.
 
@@ -65,7 +65,7 @@ Days 44 to 59, weeks 9 to 12. Codes: MA.5.T2.4 to 9, MA.5.T2.5a to c; D2.Eco.11.
 The Declaration and who it left out (45 to 46), the war's later events on a map and why the Americans won (47 to 49), who fought on each side and the leaders, in brief profiles with one focused comparison (50 to 51), then the Articles, the postwar economy and Shays' Rebellion (52 to 55), which is the reason unit 5 exists.
 
 - Readiness: the last ten minutes of day 43 (unit 3's respond day) on grade 3's ss3-money-saving (money, price, loan), so a reteach falls before day 54; the founding ideas open as a retrieval task on day 44.
-- End-of-unit assessment: day 58, every owned code and lettered part: the Declaration and who it left out, the four later events and why the Americans won, Loyalists, neutrals and those on both sides, two leaders compared, the Articles' adoption, weakness and failure, inflation, deflation and unemployment, Shays' Rebellion, and a claim. Respond: day 59.
+- End-of-unit assessment: day 58, every owned code and lettered part: the Declaration and who it left out, the four later events and why the Americans won, Loyalists, neutrals and those on both sides, two leaders compared, the Articles' adoption, weakness and failure, inflation, deflation and unemployment, Shays' Rebellion, a claim, and why the unit question matters to others (D1.1). Respond: day 59.
 - Candidates (California grade 5): help from Spain and the Netherlands, kept, inside day 49; the Northwest Ordinance, kept, inside day 52.
 
 ## Unit 5. The Constitution. "How did the Constitution try to keep power from growing too strong, and whose rights did it protect?"

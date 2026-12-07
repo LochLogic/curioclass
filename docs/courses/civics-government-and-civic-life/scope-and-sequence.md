@@ -34,7 +34,7 @@ Arc: four Declaration days, four Articles and Convention days, four ratification
 Arc: five text days, six branch days, three court days, the compelling question, then assessment and respond.
 
 - Retrieval task, day 31, on grade 5's branches model (used in grade 7 and in unit 2).
-- End-of-unit assessment, day 46: the text and the Bill of Rights, two governing documents compared (day 35's work counts), the branches and their roles, checks and balances applied to an unseen case with a prompt each on Congress's powers and leaders, a bill's path (day 37's trace counts) and the executive's build, implied powers and judicial review. Respond day 47.
+- End-of-unit assessment, day 46: the text and the Bill of Rights, two governing documents compared on unseen cards, the branches and their roles, checks and balances applied to an unseen case with a prompt each on Congress's powers and leaders, a bill's path on an unseen case and the executive's build, implied powers and judicial review. Respond day 47.
 - Candidate cells: none in the frame.
 
 ## Course-level check 1 (days 48 to 51, weeks 10 to 11)
