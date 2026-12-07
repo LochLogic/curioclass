@@ -6,7 +6,7 @@ which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
-## State now (re-baselined 2026-12-04)
+## State now (re-baselined 2026-12-04, updated 2026-12-07)
 
 The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and
 [reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md).
@@ -32,6 +32,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   (PR #457); the other 18 are with Gemini on issue #456, which also carries the Theater 9 to 12 frame's Laterna Magika
   fix (premiered Brussels, Expo 58). The VA 6 to 8 Benin wording (scope line 86, days.csv day 65) is fixed at the scope.
 - **All progressions are green** (PR #439, under the "layers align up" rubric of PR #436).
+- **Frames and scopes, every core and after-core subject, are green** (2026-12-04 to 12-07): math, science, ELA, social studies, library, health and PE, computer science, CTE, SEL and ELD, by Claude cloud final reads. Small-change reads (`stamp.py line "delta <node>"`) now work for any course node of every subject (PR #623).
 - **Math frames: all 15 green** (2026-12-04). Codex read and fixed each frame on the PC, at most 3 rounds, then
   Claude's final read (PRs #460, #467, #475, #486, #489, #499, #507, #511). Final reads still failed 5 of 15 frames
   after Codex's rounds, on hard faults Claude then fixed, so the final read stays. Open items, other-layer findings and
@@ -71,7 +72,7 @@ time, before more days are written.
 - **Scopes and sequences** (steps 3 and 5): all 52 written, read by the expert and by Codex, fixed and through a
   structure pass (docs/courses/<course>/scope-and-sequence.md, data/plans/<course>/days.csv). The scope gate prints
   no rule 2 notes (social studies fixed 2026-11-15, later.csv L28).
-- **Unit plans**: all 259 science, ELA and math units have skeletons (scripts/unit_skeleton.py); social studies has 138 plans, read twice, fixed and through a structure pass. Judgement fields are filled at each course's run, and the ladder grades (K to 3) are done (math Goal maps: later.csv L102).
+- **Unit plans**: social studies (138) and science (88) are green from Claude final reads (2026-12-07; PRs #623, #629, #635, #637 and the grades 1 to 3 ripple PR), and their layer-above notes are fixed with small-change reads. ELA is next, then math. Brief template: project files curriculum/ss-unit-reads/BRIEF.md (science: science-unit-reads/BRIEF.md). Open items: [reviews/unit-reads-open-items-2026-12-07.md](reviews/unit-reads-open-items-2026-12-07.md).
 - **Section plans and days**: the ladder runs wrote section plans and days for science K to 3 (328 days) and social studies and ELA K to 3 (1,056 days), all fixed and gated (above); the probe sections (US History I 5.2, World History I 3.4, science grade 5, Algebra II, ELA grade 11, science grade 7) have section plans only or a few days. Grade 4 math's older plans and 48 days, made under the retired pilot plan, are held for math's units (PRODUCTION-PATH; rework list in L13). The Codex draft days (math kindergarten, science grades 4 and 5, social studies grades 4 and 5, part of ELA grade 4) are on main and unread (L105, paused).
 - **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
