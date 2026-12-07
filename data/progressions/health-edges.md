@@ -6,7 +6,7 @@ One file for all grades, so every handoff is written in the csv (assumes and han
 - g2-phw-why-health-matters gives g3-phw-grow-strengths, g3-phw-wellness-actions, g3-phw-habits-look-closely
 - g2-phw-stopping-germs gives g3-phw-habits-look-closely
 - g2-phw-doctor-nurse-visit gives g3-phw-find-resources
-- g2-meh-people-are-different gives g3-phw-influences-on-health, g3-meh-listening
+- g2-meh-people-are-different gives g3-phw-influences-on-health, g3-meh-listening, g3-sh-respect-all-people
 - g2-s-find-school-helpers gives g3-s-which-helper, g3-phw-find-resources
 - g2-v-my-limits-say-stop gives g3-v-my-limits-and-yours
 - g2-fn-pick-best-snack gives g3-fn-food-groups, g3-fn-added-sugar-drinks, g3-s-decide-careful
@@ -17,7 +17,7 @@ One file for all grades, so every handoff is written in the csv (assumes and han
 - g2-meh-feelings-calm-and-talk gives g3-meh-feelings-say
 - g2-v-settle-it-with-words gives g3-v-bullying
 - g2-v-body-safety gives g3-v-body-safety
-- g2-sh-bodies-grow-respect gives g3-sh-respect-all-people
+- g2-sh-bodies-grow-respect gives g4-sh-body-changes
 
 ## 3-5 to 6-8
 - g4-phw-prevent-illness-injury gives g6-phw-prevent-illness-injury
@@ -38,6 +38,8 @@ One file for all grades, so every handoff is written in the csv (assumes and han
 - g5-s-speak-up-for-safety gives g6-s-speak-up-for-others
 - g5-meh-mind-habits gives g6-phw-strengths-and-wellness, g6-meh-stress-coping
 - g5-fn-help-others-eat-well gives g6-fn-eating-patterns
+- g5-fn-claims-that-hurt gives g7-fn-judge-claims
+- g5-s-online-safety gives g7-s-online-boundaries
 - g5-v-body-safety gives g6-v-unwanted-touch-and-help
 - g5-sh-consent-and-health gives g6-sh-puberty-and-health
 
