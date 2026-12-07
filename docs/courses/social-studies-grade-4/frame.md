@@ -91,7 +91,8 @@ Handed on to Grade 5: The United States to the Civil War, and the Fight for Civi
 
 ss4-regional-cultures hands on no row; its continuity-change and region models go on in grade 5 (ss5-colonial-regions,
 ss5-reconstruction-amendments). Grade 4 keeps the founding ideas in use in unit 6 (ss4-states-and-statehood) and
-teaches no money or slavery-trade content; grade 5 picks up ss3-founding-ideas, ss3-levels-of-government,
+teaches no banking content and no slave-trade routes (unit 6's pay split between needs, wants and saving is a light
+touch, no added day); grade 5 picks up ss3-founding-ideas, ss3-levels-of-government,
 ss3-rules-rights, ss3-deliberation, ss3-sea-trade and ss3-money-saving from grade 3. Unit 6's ss4-national-capital
 keeps the levels of government in use between.
 
