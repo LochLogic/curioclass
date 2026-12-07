@@ -13,7 +13,8 @@ Course `social-studies-grade-3` (catalogue id `ss-k5`), grade 3, draft frame, wr
   unit 5's third colony and unit 1's school-grounds map) for a school on a shorter block (Cory, 2026-11-14: as
   picked). Each unit's days include its end-of-unit assessment (a task done from sources not seen before) and one
   respond day; unit 5, the one unit over 25 days, also holds a mid-unit assessment inside its days. A unit that
-  assumes an earlier grade's row opens with a readiness check inside its days.
+  assumes an earlier grade's row opens with a readiness check, in its first days or in the last ten minutes of
+  the respond day just before it (day 24 for unit 2, day 48 for unit 3, day 124 for unit 6).
 - **Standard.** C3 for skills (the 3 to 5 band, data/standards/c3-indicators.txt); Massachusetts 2018 is the
   content anchor, but grade 3 is the year the anchor's own-state content is replaced (STANDARD.md section 2,
   adoption bar item 13). Each unit cites the anchor codes its rows hold, taught in general form: the student's own
