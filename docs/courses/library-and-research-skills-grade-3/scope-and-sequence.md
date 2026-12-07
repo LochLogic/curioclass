@@ -54,7 +54,7 @@ Day 3 adds the judge step the codex read asked for: a one-minute maker-and-purpo
   g2-who-made-it.
 - End-of-unit assessment: day 4, written sitting about 20 minutes, a new topic (how camels live in hot deserts; not birds' nests, which library grade 1 unit 3 asked): three research
   questions labeled thin or thick, one circled with its reason, four sort items. Response time: day 5 (pair shares
-  about ten minutes, then the regrouped reteach).
+  and the unit's self-check, about ten minutes, then the regrouped reteach).
 - Host: social studies grade 3 unit 1 (ss3-inquiry-questions), the same weeks 1 to 5 in calendar.csv: in step. ELA's
   e3-short-research comes later (weeks 8 to 16), so unit 1 teaches research questions itself. Stand-alone: "How do
   spiders catch their food?" Spider pictures (days 1 and 3) show webs and silk, no prey being eaten.
@@ -133,7 +133,7 @@ eight days, the year's heaviest unit.
 Arc: day 21 models the team meeting; day 22 finds facts on subquestions and ends with an unscored practice meeting;
 day 23 observes and scores the team skill; day 24 models a product from notes and the source list, with practice
 fixing two lists; day 25 drafts the product; day 26 is the gallery walk (model, pair practice, independent notes on
-one assigned product, self-check); day 27 revises from the notes; day 28 is the written sitting.
+one assigned product, self-check); day 27 revises from the notes, ending with the look-back line; day 28 is the written sitting.
 
 - Retrieval: day 22, what each of three sample team members added (g2-group-research); day 23, a credit line for one
   cover (g2-credit-line) and saying back one sample poster (g2-research-share). The frame puts the day 23 items on
@@ -196,8 +196,8 @@ year-end check.
   1. Day 2 (unit 1 practice) into day 3. The g2-question-to-research retrieval becomes the first of the student's
      three questions (written with a question word); the three questions are then sorted both ways on the same
      sheet (thin or thick, then know it, look it up or nobody can, about 3 minutes); the say-back stays. Day 3's
-     budget: background 5, judge 1, predict 1, three questions 5, both sorts 3, pick and find 7, say-back 3,
-     self-check 3 = 28 minutes. Day 1 is unchanged.
+     budget: background 5, judge 1, predict 1, three questions 5, both sorts 3, pick and find 7, say-back 3
+     = 25 minutes (the self-check stays on day 5). Day 1 is unchanged.
   2. Day 12 (unit 2 respond) into day 14: unit 2's regrouped reteach joins the mid-year respond day, whose groups
      already come by name from day 11's record sheet.
   3. Only if a third session is lost, day 9 (unit 2 scenario-card practice): the turn routine is practiced live on

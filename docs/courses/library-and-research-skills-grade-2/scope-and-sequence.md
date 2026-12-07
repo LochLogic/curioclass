@@ -84,7 +84,7 @@ unit plan records the makers of the read-aloud, pages and pictures.
 
 Arc: the catalog card and call number shown on a fossil book the class needs, the teacher saying what the label's
 number tells about where the topic sits and finding the book by the number, then the letters (day 7; the printed
-catalog holds 6 to 8 fossil and earth books, and the teacher finds one); lookups, one nonfiction book by its number,
+catalog and the shelf hold the 6 to 8 printed fossil and earth mini-books, and the teacher finds one); lookups, one nonfiction book by its number,
 and a mixed-up fiction shelf put in order by the author's letters (day 8); the credit line shown from a cover and a
 page and tried in pairs on three covers (day 9); the cycle with the card withdrawn, each pair on a different title or
 author: lookup, shelf, answering page, fact with credit line, book put back, and one other source-kind card pointed at
@@ -134,9 +134,9 @@ different sizes), so the lesson is "check, and see why", not "one book was wrong
 kind, checked at the days' accuracy read. Retrieval: day 16 opens with a credit line said for the two turtle covers,
 which leads into "who made it" (the teacher finds the differing pages herself); day 17 opens with the answering page
 found by its heading, the first practice round. Leans: ela:e2-author-purpose (what the author wants the text to do, weeks 10
-to 12) and social-studies:ss2-source-maker (who made the source, from its label, weeks 2 to 8) come before. Library combines these moves on books and invented pages. Two leans come later than the frame's table
-says for one of them: social-studies:ss2-two-accounts is taught in weeks 22 to 23 (the frame said 18 to 23,
-overlapping) and ela:e2-compare-texts in weeks 25 to 32, so day 16 carries the frame's "if later" bridge for both: the
+to 12) and social-studies:ss2-source-maker (who made the source, from its label, weeks 2 to 8) come before. Library combines these moves on books and invented pages. Two leans come later, as the frame's table
+says: social-studies:ss2-two-accounts is taught in weeks 22 to 23 and ela:e2-compare-texts in weeks 25 to 32 (ELA unit
+4 by its days), so day 16 carries the frame's "if later" bridge for both: the
 unit shows the same-and-different compare itself, one neutral fact at a time, and borrows no social studies case.
 
 Assessment: end-of-unit assessment on day 19, about 17 minutes: four fact cards glued into boxes and, for one card,
@@ -197,7 +197,7 @@ plan.
 | 2, year-end | 27 (27) | 28 (28), 29 (29) | Units 1 to 3 on new cases, about 18 minutes: AASL.IV.A.2 (two questions, kind and "because", 4), AASL.VI.B.2 (credit line with the respect pointing item, 4), the catalog item (3, g2-catalog-lookup evidence, no code claimed), ~AASL.IV.B.4 (three fact cards with one "because", 4) and ~AASL.II.B.2 (the passages, 3). It comes right after unit 4's assessment (day 25), so it draws from units 1 to 3; unit 4's class count is carried, unscored. Day 29 is the year's reflect step on the unnamed class chart, and the class-level note to grade 3 |
 
 Both weeks are the frame's and CALENDAR.md's (weeks 13 and 27), and neither holds a grade 2 core check. Week 27 also
-holds the ELD, health and physical education grade 2 year-end checks and two arts courses' checks; library is a
+holds the ELD, health and physical education grade 2 year-end checks and one arts course's check (theater); library is a
 special, so it does not count in the stagger (CALENDAR.md rule 1, kept by Cory 2026-11-26) and the shared week is
 settled.
 

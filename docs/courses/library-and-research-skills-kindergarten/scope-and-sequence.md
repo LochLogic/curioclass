@@ -54,6 +54,9 @@ science kindergarten unit 1 (sk-push-pull, weeks 1 to 5, in step with days 3 and
 seed?". The board is shared with social studies kindergarten unit 1's wonder wall, running the same weeks.
 
 - **Readiness:** none (no earlier row).
+- **Safety:** the seeds are large seeds such as soaked beans, never a nut or peanut; the teacher holds them and alone
+  cuts one open (day 4), children look and do not handle or taste them, and the teacher puts them away after (day 1's
+  note).
 - **End-of-unit assessment:** day 5, circle round, about 15 minutes for 30: the four cycle pictures in order with
   each step's word (k-class-inquiry) and one question about an unseen picture (k-wonder, AASL.V.C.1). The day 4
   drawing (one found fact, labeled or dictated) is k-class-inquiry's observed performance for the find and use
@@ -151,8 +154,10 @@ day 30 is the year's reflect step on the wonder board and the class-level note t
 kindergarten core check.
 
 **Codes sampled.** AASL.V.C.1, the one owned code, is sampled on days 13 and 27. Every carried id that a check day
-lists is sampled there by its row's move; I.B.3, I.C.1, III.D.1, II.A.1 and VI.B.2 (units 1 and 4's begun ids) are
-not owned here and sit only in the end-of-unit assessments and the reused class counts.
+lists is sampled there by its row's move. I.B.3, I.C.1, III.D.1, II.A.1 and VI.B.2 are not owned here and no
+course-level check samples them: III.D.1, II.A.1 and VI.B.2 sit in unit 4's end-of-unit assessment (day 25) and its
+reused class count; I.B.3 and I.C.1 sit only on the days that begin them (I.B.3 on days 3, 4, 10, 17 and 23; I.C.1 on
+days 6 and 24).
 
 ## Shorter path
 
