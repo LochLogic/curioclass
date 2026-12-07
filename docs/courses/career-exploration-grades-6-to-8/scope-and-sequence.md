@@ -243,21 +243,23 @@ assessment and respond days, and nothing assessed or owned is cut:
   sessions the 66-session path adds. Day 1 still holds the hook, the inventory, the values cards and the readiness
   check: the tightest session in the course.
 - Unit 2 (14 to 9): days 18, 21 and 26 into 17, 20 and 25 (job cards split across table groups and shared); day 22's
-  planning into 20 and the stand run and priced on day 23; day 24 into 20 (the owners' accounts) and 27 (the wage
-  against costs).
+  planning into 20 and the stand run and priced on day 23; day 24 into 20 (the owners' accounts) and 25 (the wage
+  against costs, practice 9's second half, on Marketing and Sales' explore session as the frame sets it).
 - Unit 3 (15 to 9): days 32, 36 and 39 into 31, 35 and 38; day 33's planning into 31 and the line run and retried on
   day 34; day 41 into 35 (the routes, ALL2.K5, ALL1.K7); day 42 into 38 and 40 (trade-offs and options, with the plan's
   changed lines drafted on 40).
 - Unit 4 (11 to 7): days 49 and 52 into 48 and 51; day 54 into 48; day 55 into 51 and 53 (the plan line an outlook
   changed drafted on 53).
-- Unit 5 (10 to 7): days 61 and 64 into 59 and 63; day 60 into 59 (the habit begun there, the habit note on plan day
-  66, four sessions and two weeks later); day 61's ALL1.K6 opening (the two invented bookkeepers) moves into 59 with it.
+- Unit 5 (10 to 7): days 61 and 64 into 59 and 63; day 60 into 59 (ALL1.K2 and K3, the habit begun there, A3, the habit note on plan day
+  66, four sessions and two weeks later) and 63 (ALL1.K4 and ALL2.K2); day 61's ALL1.K6 opening (the two invented
+  bookkeepers) moves into 63 with them, as the frame's table sets it.
 - Unit 6 (16 to 11): days 70, 73, 77 and 80 into 69, 72, 76 and 79; day 75 into 72.
 - Unit 7 (10 to 8): day 85 into 87 (the invented worker's two plans open the first packet day); day 86 into 89 (the
-  move to high school opens the second packet day).
+  move to high school and its programs, ALL2.K4, K6, open the second packet day) and 91 (next year's course choices
+  drafted with the school plan as the plan's changed lines, ALL2.A4).
 - The scope read (2026-11-26, finding 6) found unit 1's short sessions over-full; Cory picked 66 sessions (two more
   for unit 1, above) over one cluster fewer, which would leave an owned sub-cluster unscored. Unit 7's course-choice
-  rows still fold into day 89 on this path; a school whose registration falls earlier teaches them in its own
+  rows still fold into days 89 and 91 on this path; a school whose registration falls earlier teaches them in its own
   registration week (below).
 - Calendar: on two sessions a week check 1 is sessions 30 and 31; CALENDAR.md tool (a) places them on school days 77
   and 79 (week 16), with the sessions before and after spread evenly, and check 2 on school days 159 and 160.

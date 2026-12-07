@@ -102,7 +102,7 @@ Course `computer-science-grade-7` (catalog id `cs-k12`), grade 7, one year. Draf
   retrieval traces that open sessions). Application is a make, design or society session: design and build a program
   against look-fors, improve a training set and measure again, or make a claim about a real case with two views and
   dated sources (unit 1 sessions 7 and 8, unit 2 sessions 17 to 20, unit 3 sessions 25, 29 and 30, unit 4 sessions 38
-  and 41, unit 5 sessions 48, 51 and 52, unit 6 session 61). Check is an end-of-unit assessment or a course-level check;
+  and 41, unit 5 sessions 48, 50, 51 and 52, unit 6 sessions 58 and 61). Check is an end-of-unit assessment or a course-level check;
   Respond acts on it by error letter. Inside a unit: understanding before modify before make, and no make day before
   a trace or modify day on the same construct.
 - **Evidence.** Trace and predict sessions end in an exit ticket with a short program and "what happens?", answered

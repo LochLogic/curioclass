@@ -82,7 +82,7 @@ The move to computer-controlled telephone exchanges is traced on a two-arrow tim
 
 Since each check stands for the unit just ended, no end-of-unit assessment comes right before it, and the second lesson draws only on earlier units with forms not given in the last two weeks. Calendar: grades 6 to 8 stagger mid-year checks by school day (CALENDAR.md rule 3); school days 78 and 80 hold no other grade 7 mid-year check in calendar.csv (physical education 76 and 77, SEL 75, health 84, dance 83, ELD 85 and 86, library 89). Year-end checks sit in week 32 with the rest.
 
-**Owned codes on no course-level check** (rule 3), each scored on its own end-of-unit day and carried unscored, because the frame fixes each second lesson at about 30 minutes, one ten-minute item per id: MS-ALG-PS-04 and MS-ALG-IM-10 (day 42), MS-SYS-SE-32 and MS-SYS-IM-37 (day 53), and MS-PRO-PD-13 (scored in the day 20 product; its full look-for needs a device). Kept as is (expert read 2026-11-26): each is scored on an unseen end-of-unit sitting, and a six-minute item on day 63 would be too short to ask each part of MS-ALG-IM-10 or MS-SYS-SE-32.
+**Owned codes on no course-level check** (rule 3), each scored on its own end-of-unit day and carried unscored, because the frame fixes each second lesson's short items (about 25 minutes mid-year, about 30 year-end, about ten minutes per id): MS-ALG-PS-04 and MS-ALG-IM-10 (day 42), MS-SYS-SE-32 and MS-SYS-IM-37 (day 53), and MS-PRO-PD-13 (scored in the day 20 product; its full look-for needs a device). Kept as is (expert read 2026-11-26): each is scored on an unseen end-of-unit sitting, and a six-minute item on day 63 would be too short to ask each part of MS-ALG-IM-10 or MS-SYS-SE-32.
 
 ## Shorter path
 

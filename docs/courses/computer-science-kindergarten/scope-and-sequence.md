@@ -18,7 +18,8 @@ Course `computer-science-kindergarten` (catalog id `cs-k12`), kindergarten, draf
   so a session teaches for about 23 minutes. The floor-grid and device safety lines are copied into each such day's
   note, as the frame asks, and each day the frame flags for sensitivity carries its line in the note.
 - **Trace, modify, make.** Inside each unit, understanding before modify before make: unit 2 teaches the step-card
-  (day 7), modifies a working set (day 8, Fluency) and makes a set (day 11, Application); unit 3 teaches signs, the
+  (day 7), modifies a working set (day 8, Understanding: it first teaches k-people-steps) and makes a set (day 11,
+  Application); unit 3 teaches signs, the
   arrow-card program, the picture-block program, tracing and the first wrong step (days 14 to 18), modifies a path
   (day 19, Fluency) and makes one (day 20, Application). Driver and navigator roles switch at the halfway signal on
   days 15 and 20.
@@ -33,7 +34,7 @@ Course `computer-science-kindergarten` (catalog id `cs-k12`), kindergarten, draf
   29), k-device-manners (3, 4, 7), k-public-private (6, 20), k-follow-steps (9, 10, 14, 32),
   k-sort-attributes (11, 13, 16, 23), k-people-steps (18), the unit 3 rows (15, 17, 19 and 22 inside the unit,
   where each day builds on the one before; 24 and 26 in unit 4), the unit 4 rows (25, 28) and k-devices-places (30).
-  Inside unit 3, days 16, 18, 20 and 21 bring back units 1 and 2. Check days (5, 12, 21, 27, 31) open with settling and
+  Inside unit 3, days 14, 16, 18 and 20 bring back units 1 and 2. Check days (5, 12, 21, 27, 31) open with settling and
   instructions, not a retrieval task: day 5's spoken "what is this tool's job" with the mystery bag stays as
   instructions, not scored, and is not the card match it scores.
 - **Evidence.** Kindergarten answers by pointing, sorting, ordering or saying aloud; the teacher notes by exception on
@@ -71,18 +72,18 @@ before the first device turn, which the base text's own order (rules last) would
   (EK-SYS-HW-11) and a new public-and-private sort
   (EK-SYS-SE-12) on paper, and one class rule said with its reason (EK-SYS-IM-13) in the spoken groups. Respond day 6.
 - **Candidate, settled:** kept, a station rotation plan for a room with three devices on day 3, zero added days.
-- **Sensitivity:** days 1 and 3 (tools some people use, never about a classmate; no child is asked what is at home);
+- **Sensitivity:** days 1, 3, 5 and 6 (tools some people use, never about a classmate; no child is asked what is at home);
   days 4, 5 and 6 (online safety and personal information; health's "If a student tells you something" steps on the
-  teacher page). The public-and-private cards come back on days 12, 13, 27 and 28, which carry the same line.
+  teacher page). The public-and-private cards come back on days 12, 13, 20 (retrieval), 27 and 28, which carry the same line.
 
 ## Unit 2. Step by step
 
 Days 7 to 11, weeks 7 to 11. *How do we tell someone exactly what to do, and who decides the steps?*
 
 The mixed-up handwashing routine hooks day 7, which teaches the step-card and names an algorithm in context. Day 8
-modifies a working game set one card at a time (Fluency: it practices day 7's following and ordering). Day 9 is the
-think-aloud on how a person makes an algorithm and who made a game, the first teaching of k-people-steps (EK-ALG-IM-03,
-EK-SOC-HU-15). Day 10 sorts by one attribute and places a new card (EK-ALG-ML-02), the sorting rule unit 4's graph
+modifies a working game set one card at a time and names that a person made the game's steps, so a person can change
+them: the first teaching of k-people-steps (EK-SOC-HU-15), so Understanding (frame, Day kinds). Day 9 is the
+think-aloud on how a person makes an algorithm and who made a game (EK-ALG-IM-03, EK-SOC-HU-15). Day 10 sorts by one attribute and places a new card (EK-ALG-ML-02), the sorting rule unit 4's graph
 reuses. Day 11 is the make: pairs make a game's step-cards and a classmate follows them, opening with a re-sort of day
 10's cards as retrieval.
 
@@ -93,7 +94,7 @@ reuses. Day 11 is the make: pairs make a game's step-cards and a classmate follo
 - **Lean:** k-sort-attributes on day 10 (week 10) leans on math kindergarten's mk-sort-count, taught in its unit 2
   (weeks 4 to 9 in data/plans/calendar.csv): met before; the day's note keeps the frame's bridge for a late math year.
 - **Sensitivity:** school routines first, home examples only as a child's offer (days 7 to 9); food on picture cards
-  only (day 9).
+  only (days 7 and 9).
 
 ## Unit 3. Robot paths
 
@@ -156,7 +157,7 @@ only to grade 1.
 - **Candidate, settled:** dropped, a visit by a school worker who uses a device: the pictures carry both rows and a
   visit needs the school's own arrangement, zero days.
 - **Sensitivity:** no child is asked about a family member's job or the devices at home; older devices shown with
-  respect (days 29 to 31).
+  respect (days 29 to 32).
 - **Swap or leave out:** a school may leave unit 5 out (frame); EK-SOC-CE-16 and EK-SOC-HI-14 are then not claimed.
 
 ## Course-level checks

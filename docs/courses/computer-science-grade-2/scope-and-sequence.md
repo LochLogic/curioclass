@@ -4,8 +4,8 @@ Course `computer-science-grade-2`, grade 2, draft, 2026-11-26. Written from docs
 
 **Calendar.** 32 course days, one 30-minute session a week, so course day n falls in week n. `school_day` is filled as
 5n (the last school day of week n), so week = (school_day - 1) // 5 + 1 = n for every day. Computer science is a
-special in grade 2 and does not count against the classroom teacher's stagger (CALENDAR.md rule 1). Every session from
-day 1 opens with a three-minute retrieval task (day 1's is grade 1's part names, as the frame's Seams table sets), and
+special in grade 2 and does not count against the classroom teacher's stagger (CALENDAR.md rule 1). Every teaching and
+respond session from day 1 opens with a three-minute retrieval task (day 1's is grade 1's part names, as the frame's Seams table sets), and
 card and device sessions keep their last four minutes to put cards, desk mats and devices away.
 
 **Readiness and retrieval.** Every earlier-grade row the course assumes is a grade 1 row (the frame's Seams table:
@@ -21,7 +21,8 @@ editor mode (event block, counted repeat, step-through), which is queued with to
 exist yet: until it does, those days run on their paper path. The paper path is a printed desk mat per pair (a small
 grid with a paper token as the robot) for movement programs such as the square; for dance programs the partner acts
 the cards out at the desk, seated or standing in place. The taped floor grid is used only by the teacher at the front
-(the day 13 anchor, the day 16 worked bug, the day 19 sample act-outs), so no pair waits for a turn on it, and the
+(the day 13 anchor, the day 16 worked bug, the day 19 sample act-outs), in a cleared space with tape that lies flat, and a
+child who walks it in a demonstration walks (no running, no blindfolds); no pair waits for a turn on it, and the
 four put-away minutes return cards and mats to the pair envelope. On day 14 the program's score is a labeled cup
 "score" by the mat whose value card the teacher changes after each run (labeled, not coded). The frame shows that path meets E2-PRO-PD-04, E2-PRO-TR-07 and E2-PRO-RD-06 in full, so
 no grade 2 id is part met for lack of a device. Day 25's optional one-screen sorter is the on-device sorter trainer
@@ -145,8 +146,8 @@ E2-SYS-SE-12 is sampled on the mid-year check only: the year-end check drops it 
 **How each assessment day runs** (days 5, 11, 19, 26 and 31). Not at once: first the paper items, read aloud to the
 whole class together, about 10 minutes, collected from every child; then the day's one spoken item heard in five
 groups of six, about 3 minutes a group (about 15 minutes), while the rest of the class does a quiet unscored picture
-task (draw your own step-card, or color the next unit's anchor card). With the three-minute retrieval that is 28 of 30
-minutes, so the retrieval stays only while the paper part keeps to 10 minutes.
+task (draw your own step-card, or color the next unit's anchor card). The sitting opens with settling and instructions,
+not a retrieval task: with them that is about 27 to 28 of 30 minutes, and the last minutes put the picture task away.
 
 Neither check follows a separate end-of-unit assessment: each is its unit's end-of-unit assessment, so its unit items
 are unseen and its earlier-unit items are new forms, never the cards of days 5 or 19 (both more than two weeks before).
@@ -166,7 +167,9 @@ is a special, so rule 1 does not count it (For the lead 2).
 **A shorter period (25 minutes).** The three-minute retrieval and the four put-away minutes stay; the cut comes from
 practice time. Device days keep about 8 to 15 minutes at the keys (day 2 and days 14 to 18), the worked example and its
 trace are never cut, and the five assessment days (5, 11, 19, 26, 31) open with settling and instructions, not a
-retrieval task, at every length: 10 minutes of paper items read aloud, then 15 minutes of spoken groups.
+retrieval task, at every length. At 25 minutes, two minutes of settling, 10 minutes of paper items read aloud and four
+spoken groups (12 minutes) fill the sitting; the fifth group of six is heard at the respond day's opening in place of
+its retrieval.
 
 **A year about 10 school days short (two weeks, two sessions).** Two fold-in days, both Fluency, nothing assessed and no
 owned part on them alone:
@@ -176,8 +179,9 @@ owned part on them alone:
 | 8 (modify the dance) | Day 9's opening: each pair changes one card of the worked dance and predicts before writing its own | 30 |
 | 15 (modify the program) | Day 16's opening: change the repeat count of the worked program, run, compare, before the bugs | 30 |
 
-Each fold-in replaces the host day's three-minute retrieval opening and takes about five minutes in all (one card or
-one block changed, predicted and run), so the host day keeps its own teaching. That is 2 of the frame's 32 days (30
+Each fold-in takes about five minutes in all (one card or one block changed, predicted and run). Day 9's replaces its
+three-minute retrieval opening, so day 9 keeps its own teaching; day 16 keeps its retrieval of grade 1's debugging
+words (the seam that opens g2-debug-loops) and the fold-in comes from its practice time. That is 2 of the frame's 32 days (30
 kept), 60 minutes. E2-ALG-PS-01 stays on days 7, 9 and 11; E2-PRO-PD-04 on days 14, 17 and 19. The shorter-year rule, the same from kindergarten to grade 5: a respond day after an end-of-unit sitting may fold into the next day's opener with a self-check; a respond day after a course-level check never folds; check days keep their weeks, and a lost week before a check moves the teaching days, never the check. The course-level checks keep weeks 11 and 26.
 
 ## For the lead

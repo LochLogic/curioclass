@@ -13,8 +13,8 @@ Course `computer-science-grade-2` (catalog id `cs-k12`), grade 2, one year. Draf
 - **Days.** 32 course days: 28 in units, 2 for course-level checks (1 after unit 2, 1 after unit 4) and 2 respond
   days (one after each check). One lesson a week of about 30 minutes, 32 weeks: the computer science default for
   kindergarten to grade 2 (docs/courses/computer-science/STANDARD.md section 2, Cory, Desk q-fix-cs-1), a specials
-  rotation, so course day n falls in week n. The 30 minutes hold set-up, clean-up and collecting work: a session opens
-  with a three-minute retrieval task from the second session on (APPROACH.md, Pacing), and card and device
+  rotation, so course day n falls in week n. The 30 minutes hold set-up, clean-up and collecting work: every teaching
+  and respond session opens with a three-minute retrieval task (APPROACH.md, Pacing), and card and device
   sessions keep four minutes at the end to put cards, desk mats and devices away, so a session teaches for about 23
   minutes. Each unit's days include its end-of-unit assessment and end with a respond day (APPROACH.md, Pacing), with
   the pilot's one shape for a unit that a course-level check follows directly: in units 2 and 4 the check stands for
@@ -85,8 +85,9 @@ Course `computer-science-grade-2` (catalog id `cs-k12`), grade 2, one year. Draf
   cards for a new algorithm, circle the first wrong block, sort new data cards), read aloud to the whole class
   together, about 10 minutes, collected from every child; then one spoken answer a child, heard in five groups of six
   (about three minutes a group: about 20 seconds a child, plus the change-over and the checklist mark; about 15
-  minutes), while the rest of the class does a quiet unscored picture task. With the three-minute retrieval that is 28
-  of 30 minutes, so the retrieval stays only while the paper part keeps to 10 minutes. A unit's other spoken or individual look-fors are gathered earlier, on
+  minutes), while the rest of the class does a quiet unscored picture task. The sitting opens with two minutes of
+  settling and instructions, not a retrieval task (APPROACH.md, "How a day opens"), and the cards are collected inside
+  the paper part's 10 minutes, so 2, 10 and 15 make 27 of 30 and the last three put the picture task away. A unit's other spoken or individual look-fors are gathered earlier, on
   unseen items, during independent or partner work in the unit's teaching sessions after the row was first taught,
   and the unit or check cell names the sessions, the children heard in each and the minutes; partner talk alone is
   never a child's scored record. Each owned id has its own
@@ -234,7 +235,8 @@ after, so each opens there as retrieval.
 | training-set | New in grade 2 (g2-ai-training-data, model_out) | Unit 4 session 4: labeled example cards the class sorter learns from | Unit 4 session 5 (an unbalanced set), the year-end check; grade 3 (g3-ml-new-data) |
 | timeline | Kindergarten (k-then-now), carried by grade 1 (g1-then-and-now) | Not new: unit 5 session 2, lengthened from two cards to a strip of several times | Unit 5's end-of-unit; grade 3 (g3-why-build) |
 
-All ten go on to grade 3.
+Nine go on to grade 3; attribute-cards ends in unit 4 session 4, where the labeled cards become the training set (no
+grade 3 row takes attribute-cards).
 
 ## Units
 

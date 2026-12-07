@@ -47,7 +47,7 @@ Course `computer-science-kindergarten` (catalogue id `cs-k12`), kindergarten, on
   computer science, the concept area each unit teaches and the CSTA practices it teaches inside the content, by code
   and our label (STANDARD.md section 3), as bar items 1 and 2 ask. Each unit plan names the practice's day and task.
   Across the year: CT6 define the problem (units 2, 3, 4), CT8 build and plan (units 2, 3), CT9 test, debug and
-  refine (unit 3), CT7 find patterns (units 2, 4), IC3 explain and give feedback (units 2, 3, 4), IC5 be a reliable
+  refine (unit 3), CT7 find patterns (units 2, 4), IC3 explain and give feedback (units 2, 3, 4, 5), IC5 be a reliable
   teammate (units 1, 3, pair roles), HCD10 learn from and include different users (units 1, 5), ESR1 weigh who gains
   (units 2, 4, 5), ESR2 respect people and protect information (unit 1). Dispositions are named in the unit plans,
   not here.
@@ -69,8 +69,8 @@ Course `computer-science-kindergarten` (catalogue id `cs-k12`), kindergarten, on
 - **Day kinds.** As docs/GLOSSARY.md (row "teaching day") defines them, in computer science's words (APPROACH.md):
   Understanding is an unplugged or trace session, the first teaching of a construct or idea (arrow cards on a floor
   grid, a card sort, a picture program predicted before it runs). Fluency is a modify session: change one card or one
-  block of a working set or path and check it; kindergarten has little of it (unit 2 session 2, unit 3 session 6, and
-  the retrieval openings). Application is a make or design session: plan a step-card set or a path to a goal, test it
+  block of a working set or path and check it; kindergarten has little of it (unit 3 session 6 and
+  the retrieval openings; unit 2 session 2 is a modify task but first teaches k-people-steps, so it is Understanding). Application is a make or design session: plan a step-card set or a path to a goal, test it
   and fix it (unit 2 session 5, unit 3 session 7), or run a small investigation and use its graph to make a real
   choice (unit 4 session 4; session 3 first teaches k-data-decide, so it is Understanding). Check is the end-of-unit assessment or a course-level check; Respond acts on it by
   error letter. Inside a unit: understanding before modify before make, and no make day before a trace or modify day
@@ -220,7 +220,7 @@ following a partner's cards, posing a class question) are practiced here, not ow
 
 1. **After-core check weeks (calendar pass).** This course's checks sit in weeks 12 and 27, off the kindergarten core
    check weeks 14 to 17 and 29 to 32. `frame.py calendar` shows grade K week 12 shared with health and week 27 with
-   health and library; they stay for the lead's one calendar pass across the after-core frames. Pick for that pass:
+   health, library and an arts course; they stay for the lead's one calendar pass across the after-core frames. Pick for that pass:
    an after-core check avoids another after-core subject's check week where a free week sits within two weeks, and
    an overlap with none nearby is accepted, named, and reported by `frame.py calendar` as a note, not a break.
    Grades 1 to 5 take from this frame only the core-week rule and the closing unit after a year-end check when the

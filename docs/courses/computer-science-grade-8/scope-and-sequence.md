@@ -16,7 +16,7 @@ page holds the judgment. Provisional while its partial base is not loaded (later
   pinned to the frame's school days to keep off grade 8 core check days (CALENDAR.md rule 3): day 26 on 65, day 27 on
   68, day 28 on 70, day 62 on 155, day 63 on 158, day 64 on 160. Every unit and check sits in the frame's weeks
   (checked 2026-11-26): unit 1 weeks 1 to 6, unit 2 weeks 7 to 13, the mid-year check weeks 13 and 14, unit 3 weeks
-  15 to 21, unit 4 weeks 21 to 27, unit 5 weeks 27 to 30, the year-end check weeks 31 and 32 (week 32 the finals
+  15 to 21, unit 4 weeks 21 to 27, unit 5 weeks 27 to 31, the year-end check weeks 31 and 32 (week 32 the finals
   week). A school may use any two days of the week; the weeks are what count.
 - **The 45 minutes.** Every day from day 2 opens with the three-minute retrieval trace (APPROACH.md "How a day
   opens"); the `retrieves` column names the row where it reaches back to an earlier unit or grade 7, and a blank means
@@ -37,11 +37,11 @@ page holds the judgment. Provisional while its partial base is not loaded (later
   worked step by step: predict, run, compare, find the first place it goes wrong, change one thing, test again (CT9);
   for a student new to the elective it is first teaching. Days 17, 23 and 49
   use it by name; grade 9 retrieves it.
-- **Days outside the standards (bar C1).** About 4 list-day equivalents plus day 61, about 5 of 52 (9.6%) on the full path.
+- **Days outside the standards (bar C1).** About 4 list-day equivalents plus day 61, about 5 of 51 (9.8%) on the full path.
   Count days 13 and 14 and the list portions of days 16, 17 and 20. Day 61 is the year look-back and has no progression code.
-  With four folds, the look-back moves to respond day 64 and the list days remain, about 4 of 48 teaching days (8.3%).
+  With four folds, the look-back moves to respond day 64 and the list days remain, about 4 of 47 teaching days (8.5%).
   With all six spare folds as well, day 17 folds into days 16 and 20. Count the list minutes actually retained on each host day once.
-  Divide retained list minutes by 45 for day-equivalents and use the 42 remaining teaching days as the denominator.
+  Divide retained list minutes by 45 for day-equivalents and use the 41 remaining teaching days as the denominator.
   The project also revisits ~MS-ALG-PS-01 and ~MS-PRO-RD-17. Keep both codes on the scheduled days.
 - **Base text.** Partial: the archived Teach Computing Curriculum (England, key stage 3, 2023), not yet loaded
   (L149). The days that lean on it carry its credit in the note: 3, 4 and 5 (Year 9 cybersecurity lessons 2, 4 and

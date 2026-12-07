@@ -6,7 +6,7 @@ Course `computer-science-grade-11`, grade 11, draft scope and sequence, 2026-11-
 
 64 course days, two 45-minute lessons a week for 32 weeks. Course days 2k-1 and 2k sit in week k, on the week's second and fourth school days: `school_day = 5 * (ceil(n / 2) - 1) + 2` for an odd day n and `+ 4` for an even one, so week = (school_day - 1) // 5 + 1 = ceil(n / 2). Every unit and check falls in the frame's weeks: unit 1 days 1 to 9 (weeks 1 to 5), unit 2 days 10 to 22 (weeks 5 to 11), unit 3 days 23 to 32 (weeks 12 to 16), the mid-year check days 33 and 34 (week 17) with its respond day 35 (week 18), unit 4 days 36 to 47 (weeks 18 to 24), unit 5 days 48 to 54 (weeks 24 to 27), unit 6 days 55 to 61 (weeks 28 to 31), the year-end check days 62 (week 31) and 63 (week 32, the finals week) with its respond day 64 (week 32).
 
-Every lesson from day 2 on opens with a retrieval trace or predict task of at most five minutes. Device lessons keep 3 minutes to open the page and 4 to save or print work and close devices. Each device day's note names its four paths (one device per pair, stations, one screen, no device) and its paper version; the toy-system, test-runner, chart, simulation and model-training tools do not exist yet (frame For the lead 4), so every device day runs on its paper path meanwhile, with HS-ALG-ML-08 and HS-DAT-DI-25 part met without a device. Security days (1 to 8 and day 34's flaw item) and device days carry the frame's Safety lines in their notes: the toy system or described case only; no scanning, no attack steps, no test of a real school or home system; a student who knows of a real flaw tells the teacher privately and never tries it.
+Every lesson from day 2 on opens with a retrieval trace or predict task of at most five minutes. Device lessons keep 3 minutes to open the page and 4 to save or print work and close devices. Each device day's note names its four paths (one device per pair, stations, one screen, no device) and its paper version; the toy-system, test-runner, chart, simulation and model-training tools do not exist yet (frame For the lead 4), so every device day runs on its paper path meanwhile, with HS-ALG-ML-08 and HS-DAT-DI-25 part met without a device. Security days (1 to 9, day 32's unit 1 items, day 34's flaw item and day 35's repeat of it) and device days carry the frame's Safety lines in their notes: the toy system or described case only; no scanning, no attack steps, no test of a real school or home system; a student who knows of a real flaw tells the teacher privately and never tries it.
 
 **Elective entry.** Grade 11 never assumes grade 10 was taken. Each grade 10 row opens as a retrieval task for students who took it and is given as a ten-minute readiness check, before its unit, for students who did not: day 1 (last ten minutes, after the hook), day 9, day 22, day 35, day 47 and day 54. The session that first uses the row carries a short worked example for the students the check flags, inside its own minutes. Rows from two or more grades back get a readiness check for every student: g9-data-and-people on day 47, g8-design-for-all and grade 8's data center debate on day 54. Readiness rows are named by id in those days' notes.
 
@@ -21,7 +21,7 @@ The arc runs from a toy club sign-up page with two flaws to a flaw report studen
 - **Readiness:** day 1, last ten minutes (g10-breach-causes, for every student; for a student who took grade 10 they are the year-before retrieval, and the teacher reads them to find who needs the worked example).
 - **End-of-unit assessment, day 8:** a new printed toy system with an unseen flaw to find, rate and solve, and one unseen threat to rate; a prompt for each part of HS-SYS-SE-33 and S1-CYB-TS-08. Response: day 9.
 - **Candidate:** kept, a station plan for a room with four devices on days 4 and 5, zero added days.
-- **Sensitivity:** days 1 and 6 carry health's "If a student tells you something" steps; no real password is typed. Days 1 to 8 carry the Safety line.
+- **Sensitivity:** days 1 and 6 carry health's "If a student tells you something" steps; no real password is typed. Days 1 to 9 carry the Safety line.
 
 ## Unit 2. Does it do what was asked? (days 10 to 22, weeks 5 to 11)
 
@@ -30,6 +30,7 @@ The specification test comes first (days 10 to 16), so the generated samples (da
 - **Readiness:** day 9, last ten minutes (g10-analyze-code, g10-apis-docs, for every student; for a student who took grade 10 they are the year-before retrieval, and the teacher reads them to find who needs the worked example).
 - **End-of-unit assessment, day 21:** a new short program and specification: a test plan of every kind (the one full performance), three tests run by trace, a judgment against the specification, one unseen generated sample judged for reliability and fit, with an ownership note and either a failing case or the tests passed and one testing limit, and two supplied generated test suggestions kept, changed or dropped with the reason; covers HS-PRO-TR-19, S1-SWD-TR-07, HS-PRO-RD-18. Response: day 22.
 - **Candidate:** kept, a printed hand-trace version of the test runner for days 15, 18 and 20 (the frame's sessions 6, 9 and 11), zero added days.
+- **Sensitivity:** days 10 and 16 (the privacy value on the overdue list) carry health's "If a student tells you something" steps; the values talk is about the program's users, never a classmate, and no real borrower data is used.
 
 ## Unit 3. Charts that let us decide (days 23 to 32, weeks 12 to 16)
 
@@ -42,7 +43,7 @@ Making a chart comes before judging other people's, and the conventions sit betw
 
 ## Course-level check, mid-year (days 33 to 35, weeks 17 and 18)
 
-Day 33 scores unit 3 in full on a 40-minute paper sitting: a new chart and simulation run judged (HS-DAT-DI-26) with one broken convention redrawn (S1-DSC-VZ-11), about 25 minutes, and each student's own caption, about 10 minutes, with day 28's chart scored outside the sitting (HS-DAT-DI-25). Day 34 samples units 1 and 2 with short new items in forms not given on day 8 or day 21 (six and eleven weeks earlier): an unseen flaw rated and fixed, with the Safety line (HS-SYS-SE-33, S1-CYB-TS-08), a function with a generated variant tested against its requirement (HS-PRO-RD-18), and four test cases for a short specification, one unit and one integration (HS-PRO-TR-19, S1-SWD-TR-07). Day 35 responds by error letter and holds unit 4's readiness check in its last ten minutes. Week 17 holds no grade 11 core check.
+Day 33 scores unit 3 in full on a 40-minute paper sitting: a new chart and simulation run judged (HS-DAT-DI-26) with one broken convention redrawn (S1-DSC-VZ-11), about 25 minutes, and each student's own caption, about 10 minutes, with day 28's chart scored outside the sitting (HS-DAT-DI-25). Day 34 samples units 1 and 2 with short new items in forms not given on day 8 or day 21 (thirteen and six weeks earlier): an unseen flaw rated and fixed, with the Safety line (HS-SYS-SE-33, S1-CYB-TS-08), a function with a generated variant tested against its requirement (HS-PRO-RD-18), and four test cases for a short specification, one unit and one integration (HS-PRO-TR-19, S1-SWD-TR-07). Day 35 responds by error letter and holds unit 4's readiness check in its last ten minutes. Week 17 holds no grade 11 core check.
 
 ## Unit 4. What did the model learn? (days 36 to 47, weeks 18 to 24)
 
@@ -79,7 +80,7 @@ Day 62 (week 31) scores unit 6 in full on a 40-minute paper sitting: a new infra
 
 ## Shorter path
 
-**A shorter period (40 minutes).** The opening stays at three minutes and the device minutes stay at seven, so a device lesson teaches about 28 minutes and an unplugged one about 33. Each day's exit ticket moves into the next day's opening. On the four check days the retrieval opening is dropped so the 40-minute sitting keeps its full time.
+**A shorter period (40 minutes).** The opening stays at three minutes and the device minutes stay at seven, so a device lesson teaches about 28 minutes and an unplugged one about 33. Each day's exit ticket moves into the next day's opening. On the eight check days (days 8, 21, 33, 34, 46, 53, 62 and 63) the retrieval opening is dropped so the 40-minute sitting keeps its full time.
 
 **A year about 10 school days short** (two weeks, four sessions at two a week). Fold in the four marked "10 school days" in the table: days 6, 27, 32 and 43, 180 minutes, 64 to 60 days. The other six (days 11, 13, 20, 25, 37 and 56) are a named spare list for a year shorter still (450 minutes in all, 64 to 54 days). Each fold-in has nothing assessed and no owned part cut, 45 minutes each:
 
@@ -102,7 +103,7 @@ The two folds that save the most real work are days 13 and 43; a school cutting 
 
 ## For the lead
 
-1. **Tool asks for TOOL-ASKS.md** (frame For the lead 4): the toy-system page (days 4, 5), the test runner (days 13 to 15, 18, 20), the chart tool (days 25, 26, 28), the crosswalk simulation (day 29), the model-training page (days 40 to 43). I did not write TOOL-ASKS.md (not my file).
+1. **Tool asks for TOOL-ASKS.md** (frame For the lead 4): the toy-system page (days 4, 5), the test runner (days 13 to 15, 18, 20), the chart tool (days 25, 26, 28), the crosswalk simulation (day 29), the model-training page (days 40 to 44). I did not write TOOL-ASKS.md (not my file).
 2. **Sources to add to docs/APPROACH-SOURCES.md:** chapter 70A.500 RCW (checked 2026-11-26); The Dalles case: WaterWatch of Oregon and OPB (2026-01-15, 2026-01-23), by search only, to be opened at the unit plan (unit 6 above); the EEOC technical assistance dated as issued May 2023 and removed from eeoc.gov 2025-01-27 (Cooley 2025-02-21, National Law Review 2026, by search only); the US Office of Personnel Management's structured interview guide (2008, from memory) as day 50's second view, to be opened. The rest are the frame's list.
 3. **Calendar.** frame.py calendar reports grades K to 8 only; grade 11's checks sit in weeks 17 and 31 to 32 as the frame set, off every grade 11 core check week except the shared finals week (CALENDAR.md rule 4). Week 17 also holds ELD's grade 11 mid-year check, which is for the after-core pass.
 4. **Rule 2 notes.** sequence.py printed no rule 2 notes for this course. The skeleton may not count computer science yet, so the readiness rows were counted by hand from the frame's Seams table.

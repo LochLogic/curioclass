@@ -12,7 +12,7 @@ the mid-year course-level check on day 11 (week 11) and the year-end on day 26 (
 weeks 12 and 27. Unit 3's end-of-unit assessment (day 20) sits in core check week 20 and unit 5's (day 31) in core
 check week 31; both are unit assessments, not course-level checks.
 
-**Every session** from day 2 on opens with the three-minute retrieval trace (day 1 opens with its hook, then its
+**Every teaching session** from day 2 on opens with the three-minute retrieval trace (day 1 opens with its hook, then its
 grade 2 retrieval); device sessions keep their last four minutes to save or print, shut devices and collect papers,
 and carry the frame's safety line (two hands, cords behind the table). Every device day has its paper path named in its
 note; the three editor modes queued in later.csv L148 are not needed in grade 3, where the paper path meets every id
@@ -28,7 +28,7 @@ unit has a readiness check:
 
 | Grade 2 row | Last used | Treatment | Day |
 |---|---|---|---|
-| g2-io-parts | grade 2 unit 1 | retrieval | 1, 2 |
+| g2-io-parts | grade 2 unit 1 | retrieval | 1 (day 2 retrieves day 1's system-diagram) |
 | g2-online-consequences | grade 2 unit 1 | retrieval | 3 |
 | g2-benefits-harms | grade 2 unit 1 | retrieval | 4 |
 | g2-algorithm-loops | grade 2 unit 2 | retrieval | 7 |
@@ -43,8 +43,9 @@ unit has a readiness check:
 | g2-interests-careers | grade 2 unit 5 | retrieval | 28 |
 | g2-people-solve | grade 2 unit 5 | retrieval | 29 |
 
-Other sessions retrieve an earlier grade 3 unit (the system-diagram trace on days 8 and 16, the network-diagram on
-day 9, a choice card on days 14, 15 and 20, a trace-table on day 23, the sorter on day 30, two algorithms on day 31).
+Other sessions retrieve earlier grade 3 work (the system-diagram trace on days 2, 8 and 16, the network-diagram on
+day 9, the benefit-risk-chart on days 10 and 30, a choice card on days 14 and 15, a trace-table on day 23, two
+algorithms on day 24, the sorter on day 30). The end-of-unit sittings (days 5, 20 and 31) open with settling, not retrieval.
 
 ## Unit 1. Software, the internet and what we share (days 1 to 6, weeks 1 to 6)
 
@@ -94,7 +95,8 @@ days); the other three rows take one each.
   field-day algorithm, returned with its marks on day 12, or a classmate pair's day 9 card set with its teacher-assigned author code;
   Curio Class supplies none, since E3-PRO-PD-04 says student-created. The day 16 line and the pair program are
   supporting evidence. With few devices the solo turns run at stations through day 20 and the first half of day 21;
-  on one screen through days 20 and 21 as time allows, with those not reached recorded on the no-device path.
+  on one screen one child at a time through days 20 and 21, and the turns left during the paper work of unit 4's
+  days 22 to 25 (frame).
   Response time: day 21, at the device.
 - **Pairs:** driver and navigator switch at the halfway signal on every pair device day (day 20's solo turns
   excepted). Each device day names its paper path: paper block cards with if and else cards, the printed

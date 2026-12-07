@@ -340,7 +340,7 @@ No row leans on math or science. Writing and speaking are practiced here, not ow
 6. **A model of their own (decided, Cory 2026-11-26, Desk q-frames-scope-1).** S1-AIN-HR-09 asks students to analyze a model they
    helped create. A student without grade 11 has none, so unit 1 uses a supplied model and records the id part met.
    Decided: keep it part met, with no added build day;
-   adding a small model build would take a day from the 0.7 left under bar C1 and the row's notes keep building out.
+   adding a small model build would take a day from the about 0.4 left under bar C1 (5.2 less 4.77) and the row's notes keep building out.
 7. **Adoption bar wording (shared doc).** docs/ADOPTION-BAR-SUBJECTS.md lines 20 and 21 say layer 3 needs an approach
    page and "none exists", though computer science's approach is approved (2026-11-20). Replacement text: "This page
    sets the adoption bar. Subject approach pages describe teaching methods; their current completion and approval
