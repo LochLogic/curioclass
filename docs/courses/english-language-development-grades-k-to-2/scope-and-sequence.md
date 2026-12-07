@@ -37,9 +37,9 @@ check.
 Days 1 to 30, weeks 1 to 6. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SI Inform after band day 11. LA Inform after band day 16. Host: ELA grade K unit 1, Toys and play. Arc: knee-to-knee partners (days 1 to 3), topic
 and two facts on the text map (days 4 and 5), "It has", "It can" (days 6 to 8), SI Inform describing and directions
 (days 9, 11 to 13), find-it game, all-about page with the teacher (day 16), second toy page on day 19, hidden-object
-audience change day 20. Mid-unit assessment day 15 (describe a new object), with ten minutes of regrouping on day 16.
+audience change day 21. Mid-unit assessment day 15 (describe a new object), with ten minutes of regrouping on day 16.
 End-of-unit assessment days 28 and 29, respond day 30. Candidates settled: California 1.26 (all four domains) on days
-4, 19; PRIME Match.LE on day 28; bar item 12 oral self-check day 22; 0 days added.
+4, 19; PRIME Match.LE on day 28; bar item 12 oral self-check day 23; 0 days added.
 
 ### Unit 2. Weather stories
 Days 31 to 61, weeks 7 to 13. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SI Narrate after band day 42. LA Narrate after band day 47. Bridge: ELA reads its weather stories from day 49, so days 31 to 48 use class events and
@@ -51,7 +51,7 @@ settled: PRIME Depth.KLU day 36; bar item 12 self-check page first use day 56; 0
 ### Unit 3. Weather and living things
 Days 62 to 85, weeks 13 to 17. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SC Inform after band day 69. Host: science K weather watch (retrieved), then living things from day 73. Day 63
 retrieves unit 1's text map; SI Narrate review day 66 (three parts, one step harder than unit 2); "because" begun day
-68. End days 83 and 84, respond 85 (see For the lead, item 1). Candidates settled: bar item 10 family audience day 80;
+68. End days 83 and 84, respond 85 (see For the lead, item 1). Candidates settled: bar item 10 family audience day 79;
 PRIME Breadth.LE on the end-of-unit assessment; 0 days added. Its record is carried unscored into the mid-year check.
 
 ### Kindergarten mid-year check
@@ -158,7 +158,7 @@ claims; answering a claim days 90 and 91. End days 103 and 104, respond 105. Can
 Days 106 to 132 (band 426 to 452), weeks 22 to 27. **Help withdrawn.** For levels 5 and 6, remove the named sentence frame from the next practice onward. SS Argue already uses the chart alone (first Application on band day 435). SI Argue after band day 436. Host: social studies grade 2 people on the move (two accounts day
 107; ELA opinion from 119). Sensitive: the family note previews it and offers the alternative pair (two class reports of
 one field day); no student is asked about their own arrival. Mid-unit assessment day 118 (a claim from one source).
-End days 130 and 131, respond 132. Candidate settled: bar item 10 day 123; 0 days added. Carried unscored into the
+End days 130 and 131, respond 132. Candidate settled: bar item 10 day 122; 0 days added. Carried unscored into the
 year-end check.
 
 ### Grade 2 year-end check

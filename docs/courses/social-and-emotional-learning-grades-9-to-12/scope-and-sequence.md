@@ -16,7 +16,7 @@ Course `social-and-emotional-learning-grades-9-to-12`, grades 9, 10, 11 and 12 (
 - **Role play.** A partner never plays the unkind, pushing or abusive part: the teacher or a scene card plays it, and no real classmate is cast. Every unit carries health's disclosure steps (docs/courses/health/APPROACH.md, "If a student tells you something").
 - **Settled cases.** One court case a year for SO6 (Mendez in unit 5, Brown in unit 9, Morgan in unit 18, Heart of Atlanta in unit 22), none repeated inside the band. The arc runs schools (Mendez, whose arguments were later used in Brown, then Brown), then travel (Morgan), then public places (Heart of Atlanta), each a different community or setting.
 - **Students 18 or over.** A grade 12 student 18 or over gets the family note themselves and makes their own leave-out or consent choice; the school's own rules still apply (Cory, 2026-11-22, Desk q-prog-sel-1).
-- **Carriers on the days.** Each unit's first Understanding day carries the disclosure line (health's steps); the carry-out cue and family activity sit on the unit's days or, for units 3, 6, 9, 12, 15, 18, 21 and 24, on the course-level check and Respond days after them; the health unit and core link sit on the day that leans on them.
+- **Carriers on the days.** Each unit carries the disclosure line (health's steps) on an Understanding day: its first, or in units 1, 2, 4, 11, 14 and 17 the one whose group comes nearest a disclosure (days 5, 14, 38, 113, 145 and 174); the carry-out cue and family activity sit on the unit's days or, for units 3, 6, 9, 12, 15, 18, 21 and 24, on the course-level check and Respond days after them; the health unit and core link sit on the day that leans on them.
 
 ## Grade 9 (year 1): course days 1 to 64
 
