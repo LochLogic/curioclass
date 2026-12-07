@@ -320,7 +320,8 @@ half of day 184 and the conditions take its second half. On the first making day
   days 181, 182, 184, 189; connect days 181 to 183, 185.
 - Assessments: rotation days 185 to 187 (the MA:Cn10.1.2b talk item). End day 188, the screening (MA:Pr4.1.2,
   MA:Pr6.1.2a with its kept card, MA:Cn10.1.2a with the source card: three picture boxes, I know, I like, I read,
-  and an example line; met = the "I read" box, one of the other two and the example). End day 189, the MA:Pr6.1.2b talk item. Respond
+  and an example line (the I know and I like boxes may be filled for a story character or an invented maker instead,
+  marked the same); met = the "I read" box, one of the other two and the example). End day 189, the MA:Pr6.1.2b talk item. Respond
   day 190.
 - Candidate (a public domain or openly licensed tale collection from more than one region): kept, no day added; the
   tales are chosen from it on day 183.
