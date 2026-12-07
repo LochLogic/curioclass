@@ -243,7 +243,8 @@ and 320 (level days 159 and 160).
 - **Processes:** creating 251 to 254, 259 to 262, 271, 275 to 278, 282; performing 254, 276 to 278; responding 243 to
   250, 255 to 257, 263 to 274, 279; connecting 243 (the 1913 audience), 246, 247, 268, 269.
 - **Sensitivity:** the Rite stages an invented sacrificial rite: watched and read only, no role play (days 243 and
-  245); the unit may be left out.
+  245); the story ends in a sacrificial death, so the family note carries a content note (APPROACH "Sensitive
+  ground"); the unit may be left out.
 - **Candidate:** a fourth dance from the Americas: **dropped**. Four works already carry 40 days, and Level 2 has the
   Americas in units 7, 8 and 10.
 

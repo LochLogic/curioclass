@@ -24,8 +24,8 @@ this page holds the judgment.
   docs/courses/CALENDAR.md give (checked day by day, 2026-11-26). This filled column wins over frame.py's even spread;
   data/plans/calendar.csv is regenerated from it by the lead, so it is not re-counted to match (lead calls 5 and 8).
 - **Dance here, motor skill in physical education.** This course teaches the art; dance steps as motor skill are
-  physical education's. Dance assumes no physical education instruction (units 1, 5 and 9 name the lean in day 1's
-  connection).
+  physical education's. Dance assumes no physical education instruction (units 1, 5 and 9 name the lean in their Leans
+  lines below).
 
 ## The calendar
 

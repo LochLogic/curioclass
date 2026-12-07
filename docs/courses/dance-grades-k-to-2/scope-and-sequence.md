@@ -124,7 +124,7 @@ See "Course-level checks".
 - **Calendar.** Course days 115 to 128, weeks 26 to 32.
 - **Arc.** The ribbon dance's movement types (115), the Peter Rabbit pictures and big ideas, danced (116, 117), a familiar experience (118), a seated audience (119), props tried and judged (120), then the story dance built from units 6 and 7, run, critiqued, changed and dress-run (121 to 125).
 - **Why this order.** A second culture's dance comes first because the dance-two-ties model starts here; the story's big ideas come before staging them; props are judged only once the dance exists.
-- **Assessments.** Baseline look on day 122. Day 126 (end, at the teacher's spot): Cn10.1.1a, Cn11.1.1a (talk items, one move shown). Day 127 (end, the family showing): Pr6.1.1a, Pr6.1.1b (a look-for and one spoken line), Cn10.1.1b. Response time: respond day 128.
+- **Assessments.** Baseline look on day 122. Day 126 (end, at the teacher's spot): Cn10.1.1a, Cn11.1.1a (talk items, one move shown; the invented child's option for Cn10.1.1a marked the same). Day 127 (end, the family showing): Pr6.1.1a, Pr6.1.1b (a look-for and one spoken line), Cn10.1.1b. Response time: respond day 128.
 - **Processes.** Connect: 115 to 118, 125, 126. Perform: 119 to 127. Respond: 115. Create: 121.
 - **Candidate.** The ribbon dance's source confirmed as a Chinese cultural body's own teaching: kept, 0 days, done in the unit plan before day 115.
 - **Once a week (6 sessions).** 115 to 117; 118 to 121; 122 to 125 (the critique and the rehearsed change together); 126; 127; 128.
@@ -177,7 +177,7 @@ See "Course-level checks".
 - **Calendar.** Course days 179 to 192, weeks 26 to 32.
 - **Arc.** The hoop dance watched with its people and place (179), Kpanlogo revisited (180), set questions on a Kpanlogo excerpt with an original move (181), a personal dance (182), separate zones (183), staging extras (184), then the staged dance built from units 10 and 11, the extra readied, critiqued, changed and dress-run (185 to 189).
 - **Why this order.** Origins first, since the unit's question is where dances come from; the personal dance before staging so it can be staged; the year-end check (week 25) sits before this unit and the family showing is its own assessment.
-- **Assessments.** Baseline look on day 185, the first build in the zones (not day 183, where the zones are first taught). Day 190 (end, at the teacher's spot): Cn10.1.2b (a show item and one talk item), Cn11.1.2a (one talk item). Day 191 (end, the family showing): Pr6.1.2a, Pr6.1.2b, Cn10.1.2a (a look-for and one spoken line). Response time: respond day 192.
+- **Assessments.** Baseline look on day 185, the first build in the zones (not day 183, where the zones are first taught). Day 190 (end, at the teacher's spot): Cn10.1.2b (a show item and one talk item), Cn11.1.2a (one talk item). Day 191 (end, the family showing): Pr6.1.2a, Pr6.1.2b, Cn10.1.2a (a look-for and one spoken line; a dance about an invented child's or a public subject marked the same). Response time: respond day 192.
 - **Processes.** Connect: 179 to 182, 189, 190. Perform: 183 to 191. Respond: 179, 181. Create: 182, 185.
 - **Candidate.** The hoop dance's teaching confirmed from a Native-run source beside the museum's pages, and the Kpanlogo excerpt confirmed suitable for children: both kept, 0 days, done in the unit plan before days 179 and 181.
 - **Once a week (6 sessions).** 179 to 181; 182 to 185; 186 to 189 (the critique and the rehearsed change together); 190; 191; 192.
