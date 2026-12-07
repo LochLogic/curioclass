@@ -127,7 +127,7 @@ Arc: five economy days, two engineering days, two language days, then assessment
 
 Arc: three cause days, four argument days (the debate, the explanation, the counterclaim, the draft), two days on ideas, a day finishing the argument on the compelling question, then assessment and respond.
 
-- End-of-unit assessment, day 155: a multi-cause argument with causes and effects and the counterclaim named, and the ideas map. Respond day 156.
+- End-of-unit assessment, day 155: a multi-cause argument with causes and effects and the counterclaim named, the ideas map, and Rome compared in words with India, Mesopotamia or Egypt (the frame's comparison thread; Han China is compared on day 153). Respond day 156.
 - Candidate settled: the Han and Rome comparison, kept inside day 153 at no added day, on the closing map where it fits.
 - Lean: ELA 7's argument unit (days 87 to 108) comes before. Met.
 

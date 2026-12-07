@@ -9,7 +9,7 @@ Course `social-studies-grade-3` (catalogue id `ss-k5`), grade 3, draft frame, wr
   days). It assumes one social studies lesson of about 40 minutes every school day. The year owns 27 progression
   rows, more than any other elementary grade (grade 2 has 18, grade 4 has 17), and runs seven inquiry arcs, a
   community project and the year's informed action, so it takes the full-year yardstick; it does not share the
-  day the way kindergarten to grade 2 may. The scope and sequence marks about 20 days as compressible (for example
+  day the way kindergarten to grade 2 may. The scope and sequence marks 16 days as compressible (for example
   unit 5's third colony and unit 1's school-grounds map) for a school on a shorter block (Cory, 2026-11-14: as
   picked). Each unit's days include its end-of-unit assessment (a task done from sources not seen before) and one
   respond day; unit 5, the one unit over 25 days, also holds a mid-unit assessment inside its days. A unit that

@@ -124,7 +124,7 @@ Arc: three days on Iberia and the voyages, four on the Americas ending in one gl
 Arc: three days on Dutch trade, four on the Scientific Revolution as a change in evidence, then the empire map, a discussion of the compelling question and a short report on a first-hand account. Trade comes first so the Dutch money behind the microscope and the ships behind the maps can be seen.
 
 - Readiness: none. Day 126 opens with a retrieval task on grade 7's Silk Road trade and the supply-demand model (unit 5); day 129 on grade 8 science's earth, sun and moon.
-- End-of-unit assessment, day 136: Dutch trade and its support for art and science, the method, instruments, theory, two figures and the ships, and the 1600s empire map, with day 135's report scored and an unseen first-hand account to source. Respond day 137.
+- End-of-unit assessment, day 136: Dutch trade and its support for art and science, the method, instruments, theory, two figures and the ships, and the 1600s empire map, with a short report on an unseen first-hand account sourced and scored (day 135's report is practice). Respond day 137.
 - Base: ETSU chapters 3 and 5 on days 128, 129, 131 and 133 (source map).
 - Candidate: Tokugawa Japan's and Qing China's limits on European trade, kept, one account set on day 135 (moved from the crowded map day 133), 0 added days.
 

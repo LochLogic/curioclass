@@ -65,7 +65,9 @@ Course `world-geography-and-ancient-civilizations-i` (catalogue id `world-geo-6`
   and Maya and Andean scholars).
 - **Paper path.** Every source, map, data set and task has a printed version; no day needs a device, an internet
   connection or a student account. Unit 9's electronic map has its paper path (the same keyed map traced and colored
-  by hand); where a unit uses an online map or archive, the teacher prints the pages from it.
+  by hand); where a unit uses an online map or archive, the teacher prints the pages from it. In a room with no
+  device, the paper path meets D2.Geo.3.6-8's digital part by decision; where a device is in the room, the
+  electronic route runs.
 - **Literacy standards (also met).** The unit work also meets these Common Core literacy standards for history and
   social studies (data/standards/ccss-literacy-6-12.txt; the rows' notes name them), with no added days: unit 1:
   RH.6-8.7; unit 2: RH.6-8.9; unit 3: RH.6-8.7; unit 4: RH.6-8.1, RH.6-8.6; unit 8: RH.6-8.1, WHST.6-8.7, WHST.6-8.8,

@@ -187,8 +187,9 @@ and what changes, with one possible shared community goal, supported by the supp
 
 *What matters most about how people live in the country I chose?* Anchor MA.2.T4.3; C3 D1.4, D3.1, D4.3.
 
-Topics taught in full: choosing a country from a menu of about 16 (at least two from each inhabited continent; not
-Ghana, Canada or Mexico); supporting questions tied to the big one; picking sources for what they are and how they are
+Topics taught in full: choosing a country from a menu of about 16 (at least two from each inhabited continent,
+counting Australia with the wider Oceania region; not Ghana, Canada or Mexico); supporting questions tied to the big one;
+picking sources for what they are and how they are
 built; facts on land and water, resources and work, and people today; one custom compared with the student's own
 community; a claim backed by two facts from named sources; a short report with a map, presented.
 

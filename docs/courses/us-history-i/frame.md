@@ -109,7 +109,7 @@ Every model used here comes in from earlier grades; none is new. Each returns wi
 |---|---|---|---|
 | branches-of-government | Introduced in grade 3 by ss3-state-constitution. Grade 4 connects branches to buildings. Last carried by wh1-constitutional-democracy in grade 9. | Unit 2 | 3 (day 38, court authority and executive enforcement) |
 | cause-effect-chain | Introduced in grade 2 (ss2-why-people-move); last carried by wh2-terrorism (grade 10) | Unit 1 | 2, 3, 4, 5, 6, 7, 8, 9 |
-| claim-evidence-reasoning | Introduced in grade K (ssk-i-think-because); last carried by wh2-research-argument (grade 10) | Unit 1 | 4, 5, 8, 9 |
+| claim-evidence-reasoning | Introduced in grade K (ssk-i-think-because); last carried by wh2-research-argument (grade 10) | Unit 1 | 2, 4, 5, 7, 8, 9 |
 | continuity-change | Introduced in grade K (ssk-long-ago-today); last carried by wh2-social-movements (grade 10) | Unit 4 | 5 |
 | corroboration | Introduced in grade 2 (ss2-two-accounts); last carried by wh2-research-argument (grade 10) | Unit 1 (retrieved before the first source-selection task) | 2, 4, 5, 9 |
 | map-scale | Introduced in grade 2 (ss2-map-parts); last carried by wh2-middle-east-since-1980 (grade 10) | Unit 1 | 3, 4, 5, 6, 9 |
