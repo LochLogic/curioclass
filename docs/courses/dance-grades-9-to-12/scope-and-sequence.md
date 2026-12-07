@@ -84,7 +84,7 @@ Units 1 to 5, with the mid-year check on days 85 and 86 and the year-end check o
 
 - **Days:** 13 to 50 (level days 13 to 50, weeks 3 to 10). 38 days, six owned ids, three performed live.
 - **Arc:** accents, syncopation, cues and breath first (DA:Pr4.1.Ib), then energy through the whole body on Gula
-  Matari (DA:Pr4.1.Ic), a small-group section, and the invented dancer's habits plan (DA:Pr5.1.Ib) drafted and revised
+  (DA:Pr4.1.Ic), a small-group section, and the invented dancer's habits plan (DA:Pr5.1.Ib) drafted and revised
   around the mid-unit showing. The second half teaches low balances and transitions (DA:Pr4.1.Ia), the 32-count phrase
   (DA:Pr5.1.Ia) and rehearsal planning with an observer's sheet (DA:Pr5.1.Ic), then the partner and group section,
   the critique (day 42), the revision (day 43) and the end showing.
@@ -343,7 +343,9 @@ and 480 (level days 159 and 160).
 ### Unit 15. Two stages and a life in dance
 
 - **Days:** 443 to 478 (level days 123 to 158, weeks 25 to 32). 36 days, five owned ids.
-- **Arc:** River and staging for a place, the growth review across the portfolio (DA:Cn10.1.IIIa), Rooms and dances
+- **Arc:** River and staging for a place, the growth review across the portfolio (DA:Cn10.1.IIIa; own-life option: a
+  supplied invented choreographer's portfolio or a public maker's change over time from the band's works, marked the
+  same on the guide), Rooms and dances
   across eras (DA:Cn11.1.IIIa), the mid-unit assessment; leading rehearsals and the process portfolio (DA:Pr6.1.IIIa),
   two venues designed (DA:Pr6.1.IIIb), dance careers and the capstone (DA:Cn10.1.IIIb), the critique (day 462), the
   revision (day 463), rehearsals and technical runs in both venues, the led rehearsal, the two concerts and the record.
@@ -418,7 +420,9 @@ guide with a higher bar. Checkpoint 1 is days 551 and 552 (level days 71 and 72,
 ### Unit 19. The capstone
 
 - **Days:** 619 to 640 (level days 139 to 160, weeks 28 to 32). 22 days.
-- **Arc:** an era and a community's view chosen, research notes, growth traced, the written link to context, the talk
+- **Arc:** an era and a community's view chosen, research notes, growth traced (own portfolio, or a supplied invented
+  choreographer's portfolio or a public maker's change over time from the band's works, marked the same on the guide),
+  the written link to context, the talk
   card, an answer phrase made for the talk, the checkpoint; the talk drafted, practiced, critiqued (day 632), revised
   (day 633), rehearsed and given.
 - **Retrieval:** day 620: Level 3's growth review and career capstone, and the unit 16 series (`retrieves`
@@ -436,9 +440,9 @@ guide with a higher bar. Checkpoint 1 is days 551 and 552 (level days 71 and 72,
 | Check | Days (level days) | Week | Samples | Respond |
 |---|---|---|---|---|
 | Level 1 mid-year | 85 (85) | 17 | Unit 2 only, because unit 3 ended the day before: DA:Pr5.1.Ib, DA:Pr5.1.Ic | 86 (week 18) |
-| Level 1 year-end | 159 (159) | 32, finals | Unit 4 (unit 3 carried), because unit 5 ended with its concert: DA:Re7.1.Ia, DA:Re7.1.Ib (one short item on a described dance with its stated setting), DA:Re9.1.Ia, DA:Re8.1.Ia, DA:Cr3.1.Ib | 160 |
+| Level 1 year-end | 159 (159) | 32, finals | Units 3 and 4 (unit 3's statements carried), because unit 5 ended with its concert: DA:Re7.1.Ia, DA:Re9.1.Ia, DA:Re8.1.Ia, DA:Cr3.1.Ib | 160 |
 | Level 2 mid-year | 241 (81) | 17 | Unit 7 only: DA:Pr5.1.IIb, DA:Pr5.1.IIc | 242 |
-| Level 2 year-end | 319 (159) | 32, finals | Unit 9 (unit 8 carried): DA:Re7.1.IIa, DA:Re7.1.IIb (one short item on a described dance with its stated setting), DA:Re8.1.IIa, DA:Re9.1.IIa, DA:Cr3.1.IIb | 320 |
+| Level 2 year-end | 319 (159) | 32, finals | Unit 9 (unit 8 carried): DA:Re7.1.IIa, DA:Re8.1.IIa, DA:Re9.1.IIa, DA:Cr3.1.IIb | 320 |
 | Level 3 mid-year | 401 (81) | 17 | Unit 12 only: DA:Pr5.1.IIIa, DA:Pr5.1.IIIb | 402 |
 | Level 3 year-end | 479 (159) | 32, finals | Unit 14 (unit 13 carried): DA:Re7.1.IIIa, DA:Re7.1.IIIb, DA:Re8.1.IIIa, DA:Re9.1.IIIa | 480 |
 | Level 4 checkpoint 1 | 551 (71) | 15 | Unit 16's end: DA:Cr1.1.IIIa, DA:Cr2.1.IIIa, DA:Cr3.1.IIIa | 552, a critique day |
@@ -464,9 +468,9 @@ critique (day 617) after unit 18's showings (days 613 and 614) meets the rule.
 - **The production unit's connecting ids** (the unit ends with its concert the day before the year-end sitting, so the
   frame's checks draw from the two units before it): Level 1 DA:Cn10.1.Ia, Ib, DA:Cn11.1.Ia; Level 2 DA:Cn10.1.IIa,
   IIb, DA:Cn11.1.IIa; Level 3 DA:Cn10.1.IIIa, IIIb, DA:Cn11.1.IIIa.
-- **Written ids the frame's year-end sitting left out:** none now. Level 1 DA:Re7.1.Ib and Level 2 DA:Re7.1.IIb are
-  sampled by one short item on a described dance with its stated setting on days 159 and 319 (no day added); the
-  frame's Course-level checks cells get the same words in the structure pass.
+- **Written ids the frame's year-end sitting left out:** Level 1 DA:Re7.1.Ib (unit 4 mid, day 102) and Level 2
+  DA:Re7.1.IIb (unit 9 end, day 279). Both are already scored in their own units, and the frame's Course-level checks
+  cells do not include them (see For the lead 4).
 
 ## Shorter path
 
@@ -480,12 +484,12 @@ revision after it, the rehearsal before a showing, any mid-unit or end-of-unit d
 before it. A kept piece's first version and its revision from written feedback never share a merged lesson; at least
 one lesson lies between them. The bridge's 6 days are 7.5 percent of 80. Level 4 has no 80-day path (STANDARD.md 3.2).
 
-- Unit 1 (12 to 6): fold 4; merge 1+2; 3+5; 6+7; 8+9+10.
+- Unit 1 (12 to 6): fold 4; merge 1+2; 3+5; 6+7+8+9 (day 10 stays whole).
 - Unit 2 (38 to 18): fold 17, 20, 27, 34, 37; 48 handed in on 47; merge 15+16+18+19+21; 22+23+24+25; 26+28; 32+33;
-  35+36+38; 39+40+41; 44+45.
-- Unit 3 (34 to 16): fold 57, 66, 74; 81 on 80; merge 53+54+55; 56+58+59+60+61; 64+65+67; 68+69+70+71; 72+73; 77+78;
+  35+36+38+39; 40+41+44 (day 45 stays whole).
+- Unit 3 (34 to 16): fold 57, 66, 74; 81 on 80; merge 53+54+55+56+58; 59+60+61; 64+65+67; 68+69+70+71; 72+73; 77+78;
   83+84.
-- Unit 4 (38 to 19): fold 92, 98, 106, 113; merge 89+90+91; 93+94+95; 96+97+99; 100+101; 104+105+107+108; 109+110;
+- Unit 4 (38 to 19): fold 92, 98, 106, 113; merge 89+90+91; 93+94+95; 96+97+99; 100+101; 104+105+107; 108+109+110;
   111+112; 116+117; 122+123+124.
 - Unit 5 (34 to 17): fold 144; 155 on 154; merge 127+128+129; 130+131+132+133; 136+137+138+139; 140+141+142+143;
   147+148; 149+150+151; 157+158.
@@ -546,9 +550,10 @@ them is assessed and no owned part is cut, so each level runs in 150 days agains
    the gate's rule 2 check prints nothing for this course. Here every owning unit retrieves its earlier-level rows on
    day 2 (`retrieves` filled), as the frame and rule 2 ask by level. Pick: the skeleton reads a band course's level
    from the Year column (Level n as grade 8 + n), as frame.py already does for the calendar.
-4. **Two written ids no year-end check sampled.** Taken in the fix pass: days 159 and 319 carry one short item on a
-   described dance with its stated setting (DA:Re7.1.Ib, DA:Re7.1.IIb); the frame's Course-level checks cells for the
-   Level 1 and Level 2 year-end checks need the same words (structure pass).
+4. **Two written ids no year-end check sampled.** Level 1 DA:Re7.1.Ib (unit 4 mid, day 102) and Level 2 DA:Re7.1.IIb
+   (unit 9 end, day 279) are already scored in their own units and are not named in the frame's Course-level checks
+   cells. Frame ask: if the year-end sittings should sample them, add one short setting item to the frame's Level 1 and
+   Level 2 year-end cells first, then carry it to days 159 and 319.
 5. **"None" read as a code.** `sequence.py` prints "standard None is on no day" for units 1, 6, 11 and 16 to 19, whose
    Owned standards cell is "None". Pick: sequence.py skips "None" as frame.py does (frame For the lead 1 is the same
    question for the Skills cell).
@@ -556,6 +561,8 @@ them is assessed and no owned part is cut, so each level runs in 150 days agains
    mixed-room calendar, day by day, is a course page item.
 7. **CALENDAR.md's cut labels.** docs/courses/CALENDAR.md's four 9 to 12 dance rows print truncated labels ("Level 1
    mid-year (week 1 week 17"); the generated label column needs fixing (not this scope).
+8. **Unit 16 first-dance checkpoint timing.** Day 510 sits on unit day 30 so dances two and three keep their studio
+   days; frame ask: update the frame's "about day 40" to "unit day 30" if keeping day 510.
 
 Unsure: the short-path merge lists come from a fixed rule (fold Fluency, hand in kept pieces on the showing day, merge
 the smallest neighbors); a unit plan may swap a merge for a better pair if it keeps the protected days whole.
