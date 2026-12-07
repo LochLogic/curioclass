@@ -124,6 +124,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
   words since the last full read); its report says RIPPLE: none (the layers below stay green) or RIPPLE: yes (the
   layers below need a read). Anything larger is a full read. File reads with `stamp.py accept` as usual.
+  Outside the chains (2026-12-07) every course node, frame down, of every subject may take a delta read too
+  (`stamp.py line "delta <node>"`): it gives the node's diff since its last full read and its parent's diff since
+  then. There it only saves reading: RIPPLE is recorded but nothing below is locked or turned green by it.
 - **Trusted final reads (Lemay, 2026-12-03).** Anyone working from an open issue (Gemini, outside contributors) may
   write, read and fix a node, but their passing read only makes it ready (chain state `ready`, the Dashboard's q,
   layer label `chain: final read`). Green needs a final read filed with `stamp.py accept <report> --reader ... --final`,

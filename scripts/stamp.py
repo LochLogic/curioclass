@@ -522,6 +522,8 @@ def add(node, report, reader, files=None, date=None, hashes=None, result='pass',
     import chain
     if chain.in_chain(node):
         anchor, parents = chain.anchor_for(node, fs, hs, result, kind, ripple)
+    elif result == 'pass' and chain.tracked(node):   # outside the chains: the parent text read against, for delta reads
+        parents = chain.parent_record(node)
     _migrate()
     new = not STAMPS.exists()
     with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
