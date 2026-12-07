@@ -120,7 +120,10 @@ without breaking the course. The rule:
    6 to 12); suicide and self-harm (MEH 6, V 10; 6 to 12). Respect for families of every structure is not
    sensitive: it is taught in ordinary units, the way SEL's models show families of every kind (K to 2 unit 11,
    3 to 5 unit 7), and a leave-out stays only for body or relationship-history content (Cory, 2026-11-26, Desk q-health-family-1).
-   No sensitive content sits inside a non-sensitive unit.
+   No sensitive content sits inside a non-sensitive unit, with one named exception (owner decision, 2026-12-03,
+   row g3-sh-respect-all-people): 3 to 5 unit 7 is a core unit that holds one short removable section on respect
+   whatever a person's gender or who they like. That section has its own leave-out note and family note before
+   it, the disclosure steps, and no puberty content, and no check samples it.
 2. **No skill lives only in a sensitive unit.** Each NHES indicator claimed in a sensitive unit is also claimed
    in a non-sensitive unit of the same band. A sensitive unit practices a skill already taught elsewhere.
 3. **Getting help is taught twice.** How to tell a trusted adult and where to find help is taught in a
