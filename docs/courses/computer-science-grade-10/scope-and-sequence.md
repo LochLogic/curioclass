@@ -137,8 +137,9 @@ lesson trims its practice by five minutes, and a check lesson holds its one scor
 **A year about 10 school days short** (two weeks, four sessions at two a week). Fold in the four marked "10 school
 days" in the table: days 18, 28, 52 and 57, 180 minutes, leaving 60 of 64 days. The other six (days 5, 6, 14, 16, 37
 and 39) are a named spare list for a year shorter still (450 minutes in all, 64 days to 54). Each fold-in removes one
-45-minute lesson; the neighbor takes 10 to 15 minutes of the folded work, nothing assessed or owned is cut, and no
-fold-in removes a modify day or the only practice of a scored performance (days 4, 7, 56 and 60 stay whole; day 6's
+45-minute lesson; the neighbor takes 10 to 15 minutes of the folded work, nothing assessed or owned is cut, no
+marked fold-in removes a modify day (the spare list's day 16, the clarity modify, folds into day 15, the unit's other
+modify lesson), and no fold-in removes the only practice of a scored performance (days 4, 7, 56 and 60 stay whole; day 6's
 page read moves into day 7's first minutes, since day 7 is now the modify lesson on library calls):
 
 | Fold-in day | Folds into | Minutes saved |

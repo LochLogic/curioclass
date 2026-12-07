@@ -48,7 +48,7 @@ and the unit's first understanding day carries a worked example of the grade 11 
 | 3 | g11-multivariate-viz | grade 11 | Retrieval day 29; readiness day 25 |
 | 3 | g9-modular, g9-design-with-structures, g9-det-vs-prob | grade 9 | Readiness for every student on day 22 (last ten minutes of unit 2's last day); acted on by gap on day 28; retrieved on days 32, 34, 37, 41, 44 |
 | 4 | g11-evaluate-generated-code, g11-evaluate-vs-spec | grade 11 (and unit 3 here) | Retrieval days 47, 49, 51; readiness day 46 |
-| 5 | g11-career-plan | grade 11 | Retrieval days 58, 59, 61; readiness day 56 |
+| 5 | g11-career-plan | grade 11 | Retrieval days 58, 59, 60, 61; readiness day 56 |
 
 The grade 9 readiness check sits on day 22, four course days before unit 3 opens (the frame's placement, so day 25
 holds only the grade 11 items, review M7); days.csv marks day 25 as unit 3's readiness day and day 22's note carries the
@@ -198,7 +198,7 @@ CE-45 first because its log comes from unit 3; CE-46 last because its portfolio 
 | HS-DAT-IM-28 | 18 to 22 | 23; 55 |
 | S1-DSC-PP-13 | 18 (half), 21 (half) | 23 |
 | HS-PRO-PD-15 | 26 to 44 | program scored after 43; 45; 55 |
-| S1-SWD-PP-08 | 29 (part), 30 (part), 31 | 45; 55 (version control part met) |
+| S1-SWD-PP-08 | 29 (part), 30 (part), 31 | 45; 55 (review part sampled; the version control part stays part met) |
 | HS-PRO-PD-14 | 47, 48 | 54 |
 | HS-PRO-TR-20 | 50 to 53 | product 53; 54 |
 | S1-SWD-UX-05 | 49 (and the user lens of 50 to 53) | product 53; 54 |

@@ -176,7 +176,9 @@ specials in week 18 are the lead's calendar pass (frame For the lead 1).
 - **A shorter period (30 minutes).** The retrieval trace stays at three minutes and device put-away at four, so about
   23 minutes teach. Device days run the station path (fewer devices out, shorter set-up). Days 15 to 17 are the
   tightest: day 16's unfinished components carry into day 17's first ten minutes, and day 17's project note is finished
-  on paper. The check days drop their opening and keep their written and rotation minutes; nothing assessed is cut.
+  on paper. The check days keep their written and rotation minutes, which do not fit one 30-minute session with
+  put-away: days 18 and 25 hold settling and the written part (about 23 and 21 minutes), and their device rotation
+  (10 and 12 minutes, with put-away) opens respond days 19 and 26 before the reteach; nothing assessed is cut.
 - **A year about 10 school days short (two weekly sessions).** Named fold-in days, nothing assessed and no owned part
   cut:
   1. Day 12 (modify variables, Fluency) folds into day 11's last eight minutes and day 13's opening trace (a modified

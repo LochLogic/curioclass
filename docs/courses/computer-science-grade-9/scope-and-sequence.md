@@ -16,7 +16,8 @@ mid-year check days 33 and 34 (week 17) with its respond day 35 (week 18), unit 
 (week 27), and the year-end check days 62 (week 31) and 63 (week 32, the finals week) with its respond day 64 (week 32).
 Grades 9 to 12 have no stagger rule but the finals week (CALENDAR.md rule 4); these weeks also miss every grade 9 core
 check week (ELA 13, 20, 32; Algebra I 12 to 13, 22, 32; Biology 9, 16, 32; World History I 10, 18 to 19, 32) except week
-32, which every course shares, and day 35, a respond day in World History I's week 18. Week 17 is shared with ELD's
+32, which every course shares, day 24 (unit 2's end-of-unit assessment, not a course-level check) in Algebra I's week
+12, and day 35, a respond day in World History I's week 18. Week 17 is shared with ELD's
 grade 9 mid-year check (frame For the lead 1, the lead's calendar pass).
 
 ## Earlier-grade rows and their treatment

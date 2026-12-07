@@ -65,10 +65,10 @@ before the device match, and the sign-out seen on day 3 is the concrete moment d
 
 **Assessments.** No readiness check (all assumed rows are kindergarten's). Observation on days 3 and 4: half the
 class each day says why the rule on a new rule scene matters and what happens if it is broken (E1-SYS-IM-13), heard
-during partner work after day 1 taught it, so day 5 holds only two spoken prompts. End-of-unit, day 5: a new
-part-and-job match, a new rule scene with its consequence circled, a new pretend login with the secret and the
-sign-out circled; spoken, one part and its job (E1-SYS-HW-11) and what to do if someone asks for the password
-(E1-SYS-SE-12). Response time: respond day 6.
+during partner work after day 1 taught it, so day 5 holds one spoken prompt. End-of-unit, day 5: a new
+part-and-job match on paper, read aloud (E1-SYS-HW-11), a new rule scene with its consequence circled, a new pretend
+login with the secret and the sign-out circled; spoken, what to do if someone asks for the password
+(E1-SYS-SE-12, the one spoken item). Response time: respond day 6.
 
 **Candidate settled.** Kept: a station rotation plan for a room with three devices, on day 3, zero added days.
 
@@ -207,7 +207,9 @@ the unit writer. The base lessons left out stay as the frame's Source map gives 
 **A shorter period** (25 minutes, not 30): the three-minute retrieval opening and the four put-away minutes stay, so
 teaching drops from about 23 to about 18 minutes. Teaching days keep the worked example and the trace and drop the
 second practice round; device days keep one device turn per pair with the switch at the halfway signal; check days
-keep the 15-minute paper task with the spoken groups heard during it. Nothing assessed and no owned part is cut.
+keep the 15-minute paper task with the spoken groups heard during it, except that on days 13 and 27 the five
+read-aloud minutes leave room for four groups, so the fifth group is heard during the respond day's three-minute
+retrieval opening, on a new item of the same kind, before any reteaching. Nothing assessed and no owned part is cut.
 
 **A year about 10 school days short** is two weeks, so two sessions. Fold-in days, nothing assessed on them and no
 owned part cut:
@@ -224,9 +226,8 @@ owned row or holds an assessment, so a year short by more than two weeks would n
 
 1. **No source-map.csv.** Waits on L149: the base is not loaded, so the base lessons' landing days stay under Sources
    not yet loaded and the frame's Source map until the store folder is made.
-2. **Unit 1's spoken load (item-level, decided here).** The frame's day 5 lists three spoken prompts (HW-11, IM-13,
-   SE-12), more than a 30-minute sitting holds for 30 children. E1-SYS-IM-13's spoken why is heard on days 3 and 4
-   (half the class each, after day 1 taught it); day 5 keeps two short spoken prompts.
+2. **Unit 1's spoken load.** As the frame sets: E1-SYS-HW-11 is met on paper, E1-SYS-IM-13's spoken why is heard
+   on days 3 and 4 (half the class each, after day 1 taught it), and day 5 keeps one spoken prompt (E1-SYS-SE-12).
 3. **Device share until L148.** The frame states 5 device sessions of 32 (about 40 minutes a child). Until the
    picture-block mode exists, days 16, 17, 19 and 20 run on the paper path, so the year's real device time is day 3
    alone (about 10 minutes a pair). The frame's For the lead 6 proposed APPROACH line covers the share once the mode

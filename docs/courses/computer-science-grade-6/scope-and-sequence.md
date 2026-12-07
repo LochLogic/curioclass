@@ -23,9 +23,9 @@ page holds the judgment.
   5 modify, 6 makes; procedures trace on 7, modify on 8, make on 9; the team program makes on 11 to 13 after day 10's
   plan. Pairs are assigned and switch driver and navigator at the halfway signal on every pair device day; the team days
   (11 to 13) run teams of four on one device, with driver, navigator, tester and recorder rotating every eight minutes
-  (on paper the recorder writes and the same rotation holds). Day 49 (predict, then watch) is Understanding, since it
-  makes nothing.
-- **Kinds.** 30 Understanding, 3 Fluency, 17 Application, 8 Check, 6 Respond. The Fluency days (8, 18, 42) practice a
+  (on paper the recorder writes and the same rotation holds). Days 21 (given programs run on chosen inputs) and 49
+  (predict, then watch) are Understanding, since they make nothing.
+- **Kinds.** 31 Understanding, 3 Fluency, 16 Application, 8 Check, 6 Respond. The Fluency days (8, 18, 42) practice a
   pattern a named earlier day taught and write no draft; no other day is Fluency because every other teaching day
   either first-teaches or makes.
 - **Devices and paper.** Every device day is written with its paper path in the note. The grade 6 side-by-side editor
@@ -184,7 +184,8 @@ on units 3, 4 and 5 (data, design, the triangle).
 
 - **Mid-year, days 37 and 38 (school days 87 and 89, week 18; respond day 39, school day 92, week 19).** Lesson one
   scores unit 3 in full with unseen items (MS-DAT-DC-21 to 24, the DC-21 item asking for one effect on accuracy beside
-  the storage cost and the question answered; about 6, 6, 16 and 12 minutes, the DC-23 table at most 15 rows) and
+  the storage cost and the question answered; about 5, 5, 14 and 10 minutes, about 34 in all inside the device set-up and shut-down, the DC-23 table at most
+  15 rows) and
   stands for its end-of-unit assessment. Lesson two
   samples units 1 and 2 with five short new items (MS-PRO-VD-16, MS-PRO-PD-12, MS-ALG-PS-02, MS-ALG-PS-03,
   MS-SOC-CE-44), drawn as new items, not the unit 1 and 2 end-of-unit forms (both given more than four weeks earlier).
@@ -202,8 +203,9 @@ on units 3, 4 and 5 (data, design, the triangle).
 ## Shorter path
 
 - **A shorter period (40 minutes).** The opening retrieval holds to three minutes, device days keep their three minutes
-  to open and four to shut down, and the teaching block runs about 28 minutes; the exit ticket shrinks to one question. Check days keep
-  their 40 minutes by starting at the bell with materials on desks.
+  to open and four to shut down, and the teaching block runs about 28 minutes; the exit ticket shrinks to one question. Check days start at
+  the bell with materials on desks: paper checks keep their 40 minutes, and day 37 trims its device items to about
+  33 minutes inside the set-up and shut-down.
 - **A year about 10 school days short** (two weeks, four sessions at two a week). Fold in the four marked
   "10 school days" below: days 8, 24, 49 and 57, about 140 minutes, leaving 60 of the frame's 64 course days. The
   other six (days 2, 4, 18, 21, 29 and 36) are a named spare list for a year shorter still; day 2, the first editor

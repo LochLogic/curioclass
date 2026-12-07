@@ -61,7 +61,7 @@ Course `computer-science-grade-5` (catalog id `cs-k12`), grade 5, one year. Draf
   Across the year: CT6 define the problem (units 1, 2, 5), CT7 find patterns and make reusable parts (units 1, 2, 3,
   4), CT8 build and plan (units 2, 3, 4), CT9 test, debug and refine (units 3, 4), HCD10 learn from and include
   different users (units 2, 5), HCD11 prototype and test for use (unit 3), HCD12 keep users informed and in control
-  (units 1, 5), IC3 explain and give feedback (units 1 to 5), IC4 run a project with shared tasks and documented work
+  (units 1, 5), IC3 explain and give feedback (units 1, 2, 4, 5), IC4 run a project with shared tasks and documented work
   (unit 3), IC5 be a reliable teammate (unit 3, driver and navigator), ESR1 weigh who gains and who is harmed (units
   2, 4, 5), ESR2 credit others' work and protect information (units 1, 3, 4). Dispositions are named in the unit
   plans, not here.
@@ -82,7 +82,7 @@ Course `computer-science-grade-5` (catalog id `cs-k12`), grade 5, one year. Draf
   Understanding is a session that first teaches a row or first shows a method, even where its second half is a make,
   and any predict-and-watch or trace session (students acting as the parts of a computer, a given flowchart traced on
   a trace-table, a given block program traced before it runs, a teacher-modeled training cycle predicted and changed).
-  So the first sessions of every row are Understanding: unit 2 sessions 1 and 3, unit 3 sessions 1, 3, 4 (the third
+  So the first sessions of every row are Understanding: unit 1 sessions 1 to 3, unit 2 sessions 1 and 3, unit 3 sessions 1, 3, 4 (the third
   strategy first shown), 5 and 6 (the first days of the remix and team ids), unit 4 sessions 1, 2, 3 (training first
   taught) and 5, and unit 5 sessions 1 to 4. Fluency is a modify session on a row already taught: change one value,
   one decision or one block of a working flowchart or program and check it (unit 3 session 2, unit 4 session 4, and
@@ -242,7 +242,7 @@ grade 5 is the year before.
 | Model | Where it comes from | Introduced or first used here | Used again here |
 |---|---|---|---|
 | system-diagram | Grade 3 on (grade 4 unit 1, g4-troubleshoot) | Unit 1 session 1: grows to four parts, input, processing, storage and output (g5-hardware-software) | Unit 1 sessions 2 and 3 (where the network joins; which part a threat hits), mid-year check |
-| network-diagram | Grade 3 on (grade 4 unit 1, g4-wired-wireless) | Unit 1 session 2: device, cable, switch, router, access point and modem labeled (g5-network-parts) | Unit 1 session 3 (g5-cia-triad, model_in: where a message can be read, changed or blocked), mid-year check |
+| network-diagram | Grade 3 on (grade 4 unit 1, g4-wired-wireless) | Unit 1 session 2: device, cable, switch, router, access point and modem labeled (g5-network-parts) | Unit 1 session 3 (g5-cia-triad, model_in: where a message can be read, changed or blocked), year-end check |
 | cia-triangle | New in grade 5 (g5-cia-triad, model_out) | Unit 1 session 3: one side a need, a story for each | Unit 4 session 5 (a data risk named by its side, as review), mid-year check; handed to g6-cia-practice |
 | step-card | Grade 3 on (grade 4 unit 2, g4-written-algorithm, numbered sentences) | Unit 2 session 1 (g5-visual-algorithm, model_in): the written steps become boxes | Not used again; replaced by the flowchart |
 | flowchart | New in grade 5 (g5-visual-algorithm, model_out) | Unit 2 session 1: start event, boxes, decision diamonds, a repeat arrow and a variable box; index cards with branches do the same job | Unit 2 session 2 (students make one), unit 3 session 6 (the team's plan), mid-year check; handed to g6 |
@@ -254,7 +254,7 @@ grade 5 is the year before.
 | data-table | Grade 3 on (grade 4 unit 3, g4-table-tool) | Unit 4 session 1 (g5-collect-tools): columns labeled numeric or descriptive, sorted and grouped | Unit 4 sessions 2 and 5 (g5-variability, g5-data-benefits-risks), year-end check |
 | data-visualization | New in grade 4 (unit 3, g4-data-explain) | Unit 4 session 2 (g5-variability): a given dot chart of repeated times, the outlier marked | Year-end check |
 | training-set | Grade 3 on (grade 4 unit 5, g4-ml-learning) | Unit 4 session 3 (g5-train-model): labeled drawings, with a separate test set | Unit 4 session 4 (retrained), year-end check; handed to g6-ml-hypothesis |
-| benefit-risk-chart | Grade 3 on (grade 4 units 1, 2 and 5) | Unit 2 session 3 (g5-human-centered) | Unit 4 session 5 (g5-data-benefits-risks), unit 5 sessions 1 to 3 (g5-who-included, g5-use-or-not), year-end check |
+| benefit-risk-chart | Grade 3 on (grade 4 units 1, 2 and 5) | Unit 2 session 3 (g5-human-centered) | Unit 4 session 5 (g5-data-benefits-risks), unit 5 sessions 1 to 3 (g5-who-included, g5-use-or-not); the year-end check asks its questions in sentence frames, not the chart |
 | timeline | Grade 3 on (grade 4 unit 5, g4-history-limits) | Unit 5 session 1 (g5-who-included): inclusion and exclusion cases placed | Unit 5 session 2 (culture and work changes placed); handed to g6-computing-eras |
 
 ## Units
@@ -303,8 +303,8 @@ two views of a case are practiced here, not owned.
 
 1. **After-core check weeks (calendar pass).** This course's checks sit in weeks 18 and 25, off the grade 5 core
    check weeks 10, 11, 16, 17, 21, 22 and 29 to 32. docs/courses/CALENDAR.md shows grade 5 week 18 already holding the
-   mid-year checks of dance, media arts, theater, visual arts, physical education and ELD, and week 25 media arts' year-end
-   check. They stay for the lead's one calendar pass, under the pick in the kindergarten frame's
+   mid-year checks of dance, media arts, theater, visual arts, physical education and ELD; week 25 holds no other grade 5
+   check (media arts' year-end check is week 32). They stay for the lead's one calendar pass, under the pick in the kindergarten frame's
    For the lead 1. If the pass needs week 18 freed, week 19 or 20 works by moving one unit 3 session ahead of the
    check, and the frame says which; weeks 12 to 15 would need the check after unit 2 and a new unit split.
 2. **Year 6 of the partial base.** The pilot maps Year 1 to kindergarten, so Year 6 is mapped here to grade 5. The

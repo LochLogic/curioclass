@@ -300,7 +300,7 @@ Speaking, listening and writing (explaining an algorithm, the data report, comme
 2. **Year 5 of the partial base.** The pilot maps Year 1 to kindergarten, so Year 5 is mapped here to grade 4. The
    Year 5 lessons were placed from their titles and unit overviews on the archived pages (2026-11-25), not from the
    lesson files; the placement is checked when the store folder is made (pilot For the lead 4). Selection, the main
-   construct of the two Year 5 programming units, is grade 3's here (g3-algorithm-combo, E3-PRO-PD-04), so "Selection
+   construct of the two Year 5 programming units, is grade 3's here (g3-make-improve, E3-PRO-PD-04), so "Selection
    in quizzes" is used for its quiz-building and testing order, with selection as review; "Selection in physical
    computing" is left out (it needs a microcontroller board, and its idea is grade 3's). "Flat-file databases" lesson
    4 (search tools with conditions) is offered to the grade 6 frame (g6-sort-filter-tool).
