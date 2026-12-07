@@ -8,8 +8,8 @@ source map.
 **How the year sits on the calendar.** The course meets about twice a week, so `school_day` is filled. Unit 5's three
 on-the-day holiday lessons (course days 41 to 43) are taught on their dates, inside units 2, 3 and 4 (about weeks
 7, 12 and 19), so their school days run ahead of their course-day numbers; every other day is in course-day order.
-Before the mid-year check the course runs a little over two lessons a week (32 lessons in weeks 1 to 14), after it
-a little under two (26 lessons in weeks 17 to 29). The course-level checks sit on the target weeks, 15 and 30.
+Before the mid-year check the course runs a little over two lessons a week (31 lessons in weeks 1 to 14), after it
+about two (26 lessons in weeks 17 to 29). The course-level checks sit on the target weeks, 15 and 30.
 
 **What holds every day.** Every source is a printed photograph, object, picture card or read-aloud: a day assumes at
 most one shared classroom device and always has a paper path. Every unit opens on the wonder wall with its
@@ -78,8 +78,8 @@ example states, never a child's own address.
 
 - Assessment: observation task on day 29 (position words, the key and what is next to what on a picture map not
   seen before; one way a map and a globe are alike and one way they differ, and with help a difference between the
-  two world maps; the parts of the school's address; the school's town on the state map), with the maps and models
-  of days 25 and 26 and each child's day 28 location work; respond day 30.
+  two world maps; the parts of the school's address; the school's town on the state map), with the revised model and
+  graph of day 26 and the redrawn map of day 28 (day 28 location work is practice); respond day 30.
 - Candidates settled: **kept**, map symbols (California K.4.3) and locating familiar places (New York K.6), inside days
   24 to 26 at no added day, since they reinforce the owned rows. **Kept as an extension**, finding our state on a
   United States map, a few minutes of day 28, not assessed and not owned.
@@ -93,7 +93,7 @@ MA.K.T3.3b; C3 D2.His.1, D2.His.2, D2.His.10.
 
 Sequence words with the school day's own time words (morning, afternoon, night; yesterday, today, tomorrow) on
 day 34, then the rest of MA.K.T3.3b on day 35, then the picture-strip timeline from a story and an
-informational read-aloud (days 34 to 36), so that the then-and-now days (37 and 38) can place old photographs and
+informational read-aloud (day 36), so that the then-and-now days (37 and 38) can place old photographs and
 objects in time. Sources are open archive photographs, each with "who made it, is it old or new".
 
 - Assessment: observation task over days 36 to 39, completed on day 39 (picture cards not seen before from a school
@@ -111,7 +111,7 @@ objects in time. Sources are open archive photographs, each with "who made it, i
 
 The three on-the-day lessons come first in the unit's numbering and are taught on their dates; day 44 gathers them
 with Presidents' Day on the school-year strip (unit 4's timeline) about the time of Presidents' Day; Independence
-Day and Memorial Day join as picture cards with one sentence each, to keep the lesson to four holidays in full.
+Day, Memorial Day and Juneteenth join as picture cards with one sentence each, to keep the lesson to four holidays in full.
 Day 45's flag is taught from the record: thirteen stripes from the 1777 flag law, a star for each state since 1818,
 fifty today. Then one day each for the flag, the bald eagle, and the anthem with the Pledge (days 45 to 47), each with the
 spoken "the record says" or "people say it means" sort, and two days on traditions (48 and 49) using unit 1's
@@ -123,7 +123,7 @@ perspective. All four lettered parts of MA.K.T1.4 are placed on days 45 to 47; t
 - Candidate settled: **kept**, Washington and Lincoln named with Presidents' Day (California kindergarten), inside
   day 44 at no added day.
 - Sensitivity: days 41 to 44 (Native content, Thanksgiving from the record and from the Wampanoag nations today, hard
-  history for Martin Luther King Jr. Day) and days 48 and 49 (traditions) are flagged for the sensitivity read.
+  history for Martin Luther King Jr. Day, the Juneteenth card) and days 48 and 49 (traditions) are flagged for the sensitivity read.
 - Lean: RI.K.1 (ELA unit 1, already taught).
 
 ## Unit 6. Work and trade (days 52 to 61, weeks 25 to 29)
@@ -161,7 +161,7 @@ code its day lists. Both are on CALENDAR.md's targets, and `frame.py calendar` s
 The year is 64 lessons of 20 to 30 minutes, about two a week. Two shorter routes keep every owned code, skill and assessment, every observation note and every respond day; the unit plans check them against real minutes, so neither is yet shown to fit.
 
 - **20-minute lessons, same 64 lessons.** The 20-minute route above: each lesson keeps its source or model, one supported try and the closing "because"; extra examples and repeated whole-class sharing go first.
-- **About 54 lessons.** These lessons fold into the one before or after, because each code or skill they carry is taught on another lesson too, and the work moves with them: 4 (rules outside school, into 3), 7 (two points of view, into 8's spoken claim), 15 (fair and caring characters, into 16's folktale), 23 (two world maps, into 22, as one look), 26 (the drawn picture map, into 25's block model), 28 (the town and state maps, into 27), 36 (the picture-strip timeline, into 35), 46 (the bald eagle, into 45 with the flag), 55 (choosing, into 54's needs and wants) and 56 (goods and services, into 57's class store). No observation, check, respond or on-the-day lesson folds.
+- **About 54 lessons.** These lessons fold into the one before or after, and the work moves with them, so each code or skill they carry is still taught: 4 (rules outside school, into 3), 7 (two points of view, into 8's spoken claim), 15 (fair and caring characters, into 16's folktale), 23 (two world maps, into 22, as one look), 26 (the drawn picture map, into 25's block model), 28 (the town and state maps, into 27), 36 (the picture-strip timeline, into 35), 46 (the bald eagle, into 45 with the flag), 55 (choosing, into 54's needs and wants) and 56 (goods and services, into 57's class store). No observation, check, respond or on-the-day lesson folds.
 
 ## For the lead
 

@@ -67,7 +67,8 @@ full); the writing row three.
   table records any it finds.
 - Leans: RI.1.3 (ELA unit 2 from week 7, on time). W.1.1 (ELA unit 4, weeks 24 to 32, later): days 27 to 29 carry the
   frame's bridge, shared writing with a sentence frame before any independent writing.
-- Sensitivity: days 22, 24 and 25 (slavery, the farm workers' movement, the Cherokee Nation today).
+- Sensitivity: days 22, 24, 25 and 30 (slavery, the farm workers' movement, the Cherokee Nation today, Hull House's
+  immigrant neighbors).
 - Dolores Huerta is the farm workers' movement's case on day 24 (settled 2026-11-14): published 2026 statements by
   Huerta and the movement's foundation make Cesar Chavez an exemplar a grade 1 "good leader" lesson cannot
   carry; the movement, the day and the standard are unchanged.
@@ -116,13 +117,13 @@ life is not the only one; then how Americans are united and diverse, with a clai
 then the symbols, the motto, the Pledge and the songs, each explained for its meaning with evidence (62 to 65), and
 the answer that ties them together (66). Every lettered part of MA.1.T3.2 has its own day.
 
-- Assessment: observation task over days 62 to 67, completed on day 67 (from a photograph and a short text not seen
-  before, a way of living and how land or weather explains it; the meaning of a symbol, a phrase and a song, one from
+- Assessment: observation task on day 67, with days 62 to 66 as practice, not scored (from a photograph and a short
+  text not seen before, a way of living and how land or weather explains it; the meaning of a symbol, a phrase and a song, one from
   the new source, so every lettered part of MA.1.T3.2 is asked; a claim with evidence that Americans are both united
   and diverse); respond day 68.
 - Candidate settled: **kept**, the varied backgrounds of people in the student's own community (California grade 1),
   from open town data inside day 60, at no added day; no child is asked about their background.
-- Sensitivity: days 56, 60 (cultures, Native nations today).
+- Sensitivity: days 56, 60, 63 and 67 (cultures, Native nations today, immigrants' welcome and exclusion).
 
 ## Unit 7. Helping our community (days 69 to 80, weeks 23 to 26)
 
@@ -135,8 +136,8 @@ same problem elsewhere (75 to 77), and the look back on day 78, six school days 
 
 - Assessment: observation task on day 79 (a read-aloud not seen before about a community helper: the problem, where
   else it is found, how the helper worked on it, whether that is what a good community member does; two ways a
-  person can be a citizen and how a non-citizen still belongs, with made-up people), with day 77's comparisons noted;
-  respond day 80.
+  person can be a citizen and how a non-citizen still belongs, with made-up people); day 77's comparisons are practice,
+  not scored; respond day 80.
 - Candidate settled: **kept**, a school or neighborhood helper as a short local case (New York grades 1 and 2), inside
   day 76 at no added day.
 - Sensitivity: day 69 (citizenship; never a question about status, Plyler v. Doe).
@@ -151,7 +152,7 @@ choose, with opportunity cost and values-based choices (85 to 87), save, with ba
 the written answer (91). Four rows that grow kindergarten's ideas share eleven teaching days by their standards
 (choices and saving three each). This is the course's personal finance, inside the row's days, none added.
 
-- Assessment: observation task over days 87 to 92, completed on day 92 (a flyer and story not seen before: goods and
+- Assessment: observation task over days 84 to 92, completed on day 92 (a flyer and story not seen before: goods and
   services, two prices compared, employed, income, wages and salary, a choice's benefit, cost and what is given up,
   a values-based choice between two shops, two reasons to save compared, where money is kept safe); respond day 93.
 - Candidate settled: **kept**, specialized jobs and why people specialize (California grade 1), inside day 82 at no
