@@ -1,0 +1,38 @@
+STATUS: PASS
+Line: days science-grade-3 119-119 (full read after the real-data fix)
+
+I read d119.md cold, along with the Tucson section of cards-check-118-119.md (and its file header), items c3-E119a to c3-E119g, the day 119 row of days.csv, the check 3 rows of the frame and the scope, the s3-weather-data progression row and the LESSON-DAY check-day and credit rules. I checked every number on the card against the sources. All twelve card values are right. Temperatures: weather.gov/twc 1991-2020 monthly means, averaged by season, then °F to °C: spring 68.9 °F = 20.5 °C, so 21; summer 87.1 = 30.6, so 31; autumn 72.3 = 22.4, so 22; winter 54.3 = 12.4, so 12. Rainy days: the monthly means on Wikipedia match the card and sum to 6.1, 18.9, 9.8 and 12.6, so 6, 19, 10 and 13. Wind: WeatherSpark gives west from Feb 18 to Sep 11 and east from Sep 11 to Feb 18, so spring and summer are west and autumn and winter are east. The faulty table and graph have exactly the faults the keys name, and the minutes add up to 45. As found, the read had 3 FIRM faults. First, the credit header failed the gate. Second, the cards file header tells the printer to put "invented for practice" under every card, which would mislabel the real Tucson card, and the printed card did not carry its date or place. Third, the E119f steps left out wind, which the day's note requires. I fixed all three. The gate now shows 0 failures, and the only remaining NOTE is about the X/Y respond groups.
+
+| file:line | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| courses/science-grade-3/u06-4/d119.md:8 | FIRM (fixed) | The header was `credit: ours; Tucson temperatures ... WeatherSpark`. lesson.py check FAILs on it, and LESSON-DAY rule 9 says a day that adapts nothing uses `credit: ours` exactly. | Header set to `credit: ours`. The sources now go in the Credit section (line 73), which says the Tucson numbers are public records and not adapted: NOAA normals, and NASA MERRA-2 via WeatherSpark. |
+| courses/science-grade-3/u06-4/cards-check-118-119.md:11 and 40 | FIRM (fixed) | The file header says to print "invented for practice" under each card. The Tucson card is real, and the day tells children so. The printed card also showed no place or dates, while the frame wants dated, located records. | Added a line to the Tucson section (line 40): this card does not carry "invented for practice". Beneath it, print "Real records: Tucson, Arizona, airport, long-term averages 1991 to 2020 (NOAA; wind from NASA)." |
+| data/plans/science-grade-3/items.csv:870 (c3-E119f) | FIRM (fixed) | The answer includes the west wind, but the steps have only temperature and rainy days, and the only sample leaves wind out. A child who leaves out wind would be marked shown, yet the days.csv note requires an expectation for temperature, precipitation and wind. | Added the step ` \| gives the west wind`. The sample now reads "I expect hot weather, about 31, about 19 rainy days and a west wind." |
+| courses/science-grade-3/u06-4/d119.md:83 | SOFT | The table's Temperature column gives no unit. The card says degrees Celsius. | Change the header to "Temperature (°C)". |
+| courses/science-grade-3/u06-4/d119.md:100 | SOFT | The graph has no labels and the line does not say which bar is which season. A child has to infer spring, summer, autumn, winter from the table's order. | Change to "Its bars, left to right, are spring, summer, autumn and winter, and reach 6, 9, 10 and 13 rainy days." |
+| data/plans/science-grade-3/items.csv:867-868 (E119c, E119d) | SOFT | The bars are redrawn in E119c before a scale exists in E119d. The E119d stem also names all three missing parts (title, labels, scale), so the audit is partly given away. | Swap the order (scale first), or change the E119d stem to "Find what the graph is missing and add it. The scale counts by 2." |
+| courses/science-grade-3/u06-4/d119.md:43 | SOFT | "X or Y" is not explained on the page. The teacher cannot tell that X means the scale and labels gap (E119d) and Y means "one day decides the season" (E119g). | Change to "X (no scale or labels, item 4) or Y (one season fixes every day, item 7)". |
+| courses/science-grade-3/u06-4/d119.md:27 | SOFT | days.csv and the frame link this check to the Sonoran desert, to day 71's cactus needs, and to the weather-log routine of units 1 to 5. The day mentions none of them. | Add to Directions: "Tucson is in the Sonoran desert, where the day 71 cactus grows. These are the same kinds of numbers as our weather log." |
+
+Counts: 3 FIRM, 5 SOFT.
+
+For the layer above: (1) In the days.csv day 119 row, the note says "Thirty minutes audit/correction, ten minutes explanation and five minutes directions/cleanup = 45", but check_min says Directions 5, Audit 25, Explanation 10, Clean-up 5. The day follows check_min. The note should match it. (2) The days.csv `shows` field lists c3-E119a to c3-E119f but not c3-E119g, which the day uses and handbacks.csv sends back (letter Y). Add c3-E119g to "justify the expected weather".
+
+For the layers below: data/plans/science-grade-3/wrongs.csv lines 612, 614 and 617 still have the old invented numbers. They are outside this read's edit scope, but they need fixing because they are marking keys. Line 612 "Spring 22 is crossed out and 12 is written." should be Spring 21. Line 614 "Bars at 4, 8, 5 and 6, as drawn." should be "Bars at 6, 9, 10 and 13, as drawn." Line 617 "exactly 34 and rainy" should be 31. Also, the cards file header (line 11, outside the Tucson section) could say "except a card marked real".
+
+Checked:
+- weather.gov/twc 1991-2020 monthly mean °F: Jan 53.6, Feb 56.2, Mar 61.9, Apr 68.1, May 76.8, Jun 86.1, Jul 88.2, Aug 86.9, Sep 82.8, Oct 72.6, Nov 61.5, Dec 53.0. Season °C: 20.5, 30.6, 22.4, 12.4, rounded to 21, 31, 22, 12, which match the card. All months are above freezing.
+- Wikipedia's Tucson climate box, precipitation days ≥ 0.01 in: 4.2, 4.0, 3.1, 1.6, 1.4, 1.6, 8.8, 8.5, 4.4, 2.9, 2.5, 4.4, which match the card. Season sums are 6.1, 18.9, 9.8 and 12.6, rounded to 6, 19, 10, 13. NCEI could not be reached directly (the proxy blocked it). The card already says so honestly.
+- WeatherSpark (MERRA-2): west Feb 18 to Sep 11 and east Sep 11 to Feb 18. Autumn is mostly east (Sep 11 to Nov) and winter is east.
+- The faulty table has exactly three wrong cells (summer temperature 13, summer rainy days 9, autumn wind west). The faulty graph is 6, 9, 10, 13 with no title, labels or scale. Keys E119a to E119d mark exactly those. The "not yet" samples use the new numbers.
+- E119e to E119g follow from the corrected table. Summer has 19 rainy days, the most of the four seasons. 92 summer days (30 + 31 + 31) is correct.
+- Minutes: 5 + 25 (3 + 6 + 6 + 5 + 5) + 10 (5 + 5) + 5 = 45. At home: 40 + 5 = 45. The days.csv opens, holds, by_hand and goal fields agree with the day. Day 115 and 116 records are kept unchanged.
+- lesson.py check: before the fixes, 1 failure (credit) and 1 NOTE (X/Y). After the fixes, 0 failures and the same NOTE. Day 120 does name group 4 for letters X and Y.
+- items.csv still parses, with 19 columns on every row.
+
+The read found 3 FIRM. Fixed and re-checked:
+1. d119.md:8 is now `credit: ours`, and the sources are named in the Credit section. The gate shows 0 failures.
+2. cards-check-118-119.md:40: the real-records line replaces "invented for practice" for the Tucson card and gives place and dates.
+3. items.csv c3-E119f: added the west wind step and a sample that includes the wind. The CSV parses.
+
+<!-- read-hashes {"day:science-grade-3:119": {"courses/science-grade-3/u06-4/d119.md": "c4df744996af3a42"}} -->

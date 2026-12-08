@@ -990,11 +990,47 @@ LABELS = {'chain': ('5319e7', 'Course chain: a course layer (every subject outsi
           'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green'),
           'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first')}
 # The open issue workflow (Lemay, 2026-12-08). A layer issue is outside work (label outside-ok) only while it is the
-# course's open layer, the grade below in its family has finished that layer, and the layer has a brief an outsider
-# can follow. BRIEFS: (subject, layer) -> the brief. HOLD: subject -> the pilot issue that runs first; its layer issues
-# stay off outside-ok until the lead drops the entry (the pilot passed its final reads and the brief was tightened).
-BRIEFS = {('arts', 'unit'): 'docs/pipeline/briefs/plan-arts.md'}
-HOLD = {'arts': 658}
+# course's open layer, the grade below in its family has finished that layer, and the kit is ready for it: the
+# subject's profile in data/kits/subjects.csv passes scripts/kit.py's checks for that layer and the subject's pilot
+# course has finished the layer (green). The pilot course is the lead's (or its pilot issue's); nothing here is a
+# hand entry any more (BRIEFS and HOLD were retired for the kit, 2026-12-08).
+_kit_cache = {}
+
+
+def _kit_subject(course):
+    import kit
+    try:
+        return kit.subject_of(course)
+    except SystemExit:
+        return None                    # not a frames.csv course (the self-test's demo courses): no kit
+
+
+def kit_brief(course, k):
+    """The command that prints this layer's brief for the course, or None when the kit has none for the layer."""
+    import kit
+    subj = _kit_subject(course)
+    if subj is None:
+        return None
+    key = (subj, k)
+    if key not in _kit_cache:
+        _kit_cache[key] = kit.ready(subj, k)[0]
+    return ('python -X utf8 scripts/kit.py brief %s write %s <unit>' % (k, course)) if _kit_cache[key] else None
+
+
+def pilot_pending(course, k, cache=None):
+    """(pilot course, its issue) while the subject's pilot has not finished layer k; None once it has."""
+    import kit
+    subj = _kit_subject(course)
+    if subj is None:
+        return None
+    prof = kit.profiles()[subj]
+    pc = prof.get('pilot_course', '')
+    if not pc or pc not in _meta() or not is_chain(pc):
+        return None
+    st = {kk: s for kk, _, s, _ in issue_layers(pc, cache)}.get(k)
+    return None if st == 'green' else (pc, prof.get('pilot_issue', ''))
+
+
 # What a layer's work may change ("Files in scope", scripts/outside_scope.py), besides the read records.
 SCOPE = {'prog': (), 'frame': ('docs/courses/{c}/frame.md',),
          'ss': ('docs/courses/{c}/scope-and-sequence.md', 'data/plans/{c}/days.csv'),
@@ -1043,9 +1079,11 @@ def issue_layers(course, cache=None):
     return out
 
 
-def outside_ok(course, k, st):
-    subj = _meta()[course]['subject']
-    return st == 'open' and (subj, k) in BRIEFS and subj not in HOLD
+def outside_ok(course, k, st, cache=None):
+    if st != 'open' or not kit_brief(course, k):
+        return False
+    p = pilot_pending(course, k, cache)
+    return p is None
 
 
 def _gh(*a, data=None):
@@ -1060,7 +1098,7 @@ def _gh(*a, data=None):
     return json.loads(r.stdout) if r.stdout.strip() else None
 
 
-def _body(course, title, ln, row=None):
+def _body(course, title, ln, row=None, cache=None):
     k, name, st, ns = row if row else (None, None, None, None)
     mark = '<!-- chain-node: %s:%s -->' % (course, k or 'course')
     if row is None:
@@ -1073,7 +1111,6 @@ def _body(course, title, ln, row=None):
             lines.append('| %s | %s | %d | %d |' % (n2, s2, sum(1 for x in ns2 if x[1] == 'green'), len(ns2)))
         return '\n'.join(lines + ['', mark])
     lines = ['%s of **%s**: **%s**.' % (name, title, st), '']
-    subj = _meta()[course]['subject']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
     elif st == 'queued':
@@ -1082,14 +1119,20 @@ def _body(course, title, ln, row=None):
     elif st == 'final read':
         lines.append('Every contributor read here passed. It waits for the trusted final read (CONTRIBUTING.md, '
                      '"Course chain work"); nothing to do on this issue until then.')
-    if st == 'open' and outside_ok(course, k, st):
-        lines += ['**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief: '
-                  '`%s`, with `{course}` = `%s`.' % (BRIEFS[(subj, k)], course), '']
-    elif st == 'open' and subj in HOLD and (subj, k) in BRIEFS:
-        lines += ['**Pilot first.** This layer opens to outside work once the pilot, #%d, has passed its final reads '
-                  'and its brief is tightened.' % HOLD[subj], '']
+    pilot = pilot_pending(course, k, cache) if st == 'open' and kit_brief(course, k) else None
+    if st == 'open' and outside_ok(course, k, st, cache):
+        lines += ['**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief '
+                  'prints with `%s` (one unit or a few of this course).' % kit_brief(course, k), '']
+    elif pilot and pilot[0] == course:
+        lines += ['**Pilot.** This course proves the kit\'s %s brief for its subjects%s; the lead runs it, and the '
+                  'layer opens to outside work in the other courses once it is green.'
+                  % (name.lower(), ' (#%s)' % pilot[1] if pilot[1] else ''), '']
+    elif pilot:
+        lines += ['**Pilot first.** This layer opens to outside work once the pilot course, %s%s, has finished it '
+                  '(green) and the brief has taken its lessons.' % (pilot[0], ' (#%s)' % pilot[1] if pilot[1] else ''), '']
     elif st == 'open':
-        lines += ['**No outside brief for this layer yet,** so the lead does it or writes the brief first.', '']
+        lines += ['**No outside brief for this layer yet,** so the lead does it, or the kit gets a template for it '
+                  '(scripts/kit.py).', '']
     if st == 'open':
         lines.append('Next reads (`scripts/chain.py queue` lists them for every course):')
         nx = [next_line(n) for n, s, _ in ns if s == 'open']
@@ -1144,10 +1187,10 @@ def issues(apply=False):
         want = [('%s:course' % c, 'Course chain: %s' % title, _body(c, title, ln),
                  'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued')]
         for row in ln:
-            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row), row[2]))
+            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row, cache), row[2]))
         made = {}
         for key, ttl, body, st in want:
-            labels = ['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(c, key.split(':')[1], st) else [])
+            labels = ['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(c, key.split(':')[1], st, cache) else [])
             i = have.get(key)
             lazy = not live if key.endswith(':course') else st in ('blocked', 'queued', 'green')
             if not i and lazy:

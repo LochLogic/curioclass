@@ -77,6 +77,7 @@ data/modules/**,source,tool catalog,,deferred with the catalog
 docs/agents/catalog/shape/**,source,tool catalog,,deferred with the catalog
 data/closet/**,source,tool catalog,,worksheets and topic pages sit inside it; deferred with the catalog
 data/*.csv,source,lead,,shared site and tool tables
+data/kits/*.csv,source,lead,kit.py check,subject profiles the kit generator reads (scripts/kit.py)
 data/*.json,source,lead,,shared site and tool data
 data/library/**,source,lead,,library catalog
 data/pipeline/**,source,lead,,pipeline data

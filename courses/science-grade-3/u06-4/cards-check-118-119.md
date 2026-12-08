@@ -33,10 +33,12 @@ Goal: at least 8 of 10 iris patches in flower and at least 6 of 10 net scoops wi
 
 ## Tucson cards (day 119)
 
-Numbers invented for practice, written to look like a tidy weather summary for Tucson, Arizona. Say aloud that the numbers are made up for this check.
+Real long-term records for Tucson, Arizona (Tucson International Airport). Temperatures and rainy days: NOAA 1991 to 2020 Climate Normals, each season the average of its three months (spring March to May, summer June to August, autumn September to November, winter December to February), temperature turned from Fahrenheit to Celsius and rounded; a rainy day has at least 0.01 inch of rain (monthly means 4.2, 4.0, 3.1, 1.6, 1.4, 1.6, 8.8, 8.5, 4.4, 2.9, 2.5, 4.4 days, January to December, added by season and rounded). Wind: the direction the wind most often comes from, from NASA's MERRA-2 reanalysis as summarized by WeatherSpark (west from mid February to mid September, east from mid September to mid February). Source to check: the rainy-day counts and the wind against NOAA's own station tables (NCEI was not reachable from the cloud, 2026-12-08).
 
-Source card, by season: spring 22 degrees Celsius, 4 rainy days in the season, west wind. Summer 34, 12 rainy days in the season, south wind. Autumn 26, 5, south wind. Winter 14, 6, east wind.
+Source card, by season: spring 21 degrees Celsius, 6 rainy days in the season, west wind. Summer 31, 19 rainy days in the season, west wind. Autumn 22, 10, east wind. Winter 12, 13, east wind.
 
-Faulty table: summer temperature 24, summer rainy days 8, autumn wind north; every other cell right.
+This card is real, so it does not carry "invented for practice". Print beneath it instead: "Real records: Tucson, Arizona, airport, long-term averages 1991 to 2020 (NOAA; wind from NASA)."
 
-Faulty graph: bars at 4, 8, 5 and 6 rainy days with no title, no labels and no scale.
+Faulty table: summer temperature 13, summer rainy days 9, autumn wind west; every other cell right.
+
+Faulty graph: bars at 6, 9, 10 and 13 rainy days with no title, no labels and no scale.
