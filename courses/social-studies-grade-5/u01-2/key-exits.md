@@ -10,27 +10,28 @@ credit: All ours. Factual summaries credited individually.
 
 Before class, separate from student pages.
 
-## s01-X4
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-English forces burned Mystic and killed Pequot people. Survivors contradict disappearance.
+## Day 4
 
-Look for: Attack explained using both accounts | Survival corrects erasure.
+- **X4** asks: Underhill, 1638: English soldiers burned the Pequot settlement at Mystic. Mashantucket Pequot history describes the massacre and survivors. Explain the attack and what survival evidence corrects.
+  - Answer: English forces burned Mystic and killed Pequot people. Survivors contradict disappearance.
+  - Wrong: Every Native community disappeared. (error B, Anticipated pattern, diagnose only if expressed. Correct: English forces burned Mystic and killed Pequot people. Survivors contradict disappearance)
+  - Wrong: Every nation had identical allies and experiences. (error C, Anticipated pattern, diagnose only if expressed. Correct: English forces burned Mystic and killed Pequot people. Survivors contradict disappearance)
 
-Meets / not yet: Both describe an attack killing Pequot people. Survivors show the nation did not disappear. | The Pequot nation vanished.
+## Day 5
 
-## s01-X5
+- **X5** asks: Narragansett history links the 1675 war to reclaiming land. Survivors left the area; some were forced into slavery. Explain one land pressure and one consequence in this account.
+  - Answer: Struggle to recover land under colonization; displacement or enslavement.
+  - Wrong: Every nation had identical allies and experiences. (error C, Anticipated pattern, diagnose only if expressed. Correct: Struggle to recover land under colonization; displacement or enslavement)
+  - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Struggle to recover land under colonization; displacement or enslavement)
+  - Wrong: The Pequot War and King Philip's War were one event. (error M, Anticipated pattern, diagnose only if expressed. Correct: Struggle to recover land under colonization; displacement or enslavement)
 
-Struggle to recover land under colonization; displacement or enslavement.
+## Day 6
 
-Look for: Land recovery pressure | One attributed consequence.
+- **X6** asks: Narragansett monitors water quality in two tribal ponds. Aquinnah develops capacity for environmental programs on tribal lands and beyond. Explain how these activities challenge an all-past account of Native nations.
+  - Answer: Narragansett monitors pond water; Aquinnah works to maintain environmental-program capacity. These present activities document continuing nations. The Aquinnah purpose does not establish a measured result.
+  - Wrong: Every Native community disappeared. (error B, Anticipated, not observed. Present activities document continuing nations; Aquinnah states program capacity, not a measured result)
+  - Wrong: Every nation had identical allies and experiences. (error C, Anticipated, not observed. Present activities document continuing nations; Aquinnah states program capacity, not a measured result)
 
-Meets / not yet: Narragansett people sought land recovery. Some survivors were displaced or enslaved. | This Pequot War account describes every nation.
-
-## s01-X6
-
-Both named nations maintain environmental programs now; communities continue. Aquinnah states a purpose, not a measured outcome.
-
-Look for: Two named present activities | Current activities demonstrate continuity.
-
-Meets / not yet: These nations work on environmental protection today. They are living communities. | One vanished people represents every Native nation.
-
+<!-- end keys -->

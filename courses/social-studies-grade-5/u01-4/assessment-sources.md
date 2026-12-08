@@ -8,6 +8,8 @@ credit: All ours.
 ---
 # Assessment source sheet, day 13
 
+Printed per child: this sheet with the card 5 map; children label footprints, circle a symbol and underline details on it.
+
 ## Sources
 
 1. Aquinnah, modern history: disease devastated villages; communal practices conflicted with English private claims.

@@ -10,35 +10,30 @@ credit: All ours. Factual summaries credited individually.
 
 Before class, separate from student pages.
 
-## s01-X7a
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Protection for beliefs and investment profit are different founding aims.
+## Day 7
 
-Look for: Accurate contrast.
+- **X7a** asks: Pennsylvania protected certain religious beliefs. Virginia investors sought profit. Compare these founding aims.
+  - Answer: Protection for beliefs and investment profit are different founding aims.
+  - Wrong: All colonies had identical founding aims. (error D, Anticipated pattern, diagnose only if expressed. Correct: Protection for beliefs and investment profit are different founding aims)
+- **X7b** asks: Massachusetts Bay banished Anne Hutchinson after a religious dispute. Explain what this shows about religious freedom there.
+  - Answer: Dissent could be punished; religious freedom was limited.
+  - Wrong: Religious dissent was protected equally everywhere. (error I, Anticipated pattern, diagnose only if expressed. Correct: Dissent could be punished; religious freedom was limited)
 
-Meets / not yet: One protected beliefs; the other sought investor profit. | Their aims were identical.
+## Day 8
 
-## s01-X7b
+- **X8** asks: Penn, Frame of Government, 1682, II/III: freemen chose council members. Yearly elections replaced one third. Freemen means eligible voters here, not everyone. Write a research question and a sourced finding from these selections.
+  - Answer: Accept an answerable question and supported finding with Penn, title and II/III.
+  - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Accept an answerable question and supported finding with Penn, title and II/III)
+  - Wrong: Everyone voted. (error H, The stem limits freemen to eligible voters, not everyone)
 
-Dissent could be punished; religious freedom was limited.
+## Day 9
 
-Look for: Connect banishment with limits on dissent.
+- **X9** asks: Massachusetts charter, 1629: officers took oaths. Governors could administer allegiance oaths to newcomers. Explain how these practices could sustain English language and government.
+  - Answer: Repeated official English and allegiance to English authority could sustain practices. No universal-rights inference.
+  - Wrong: First arrival alone explains English influence. (error E, Anticipated pattern, diagnose only if expressed. Correct: Repeated official English and allegiance to English authority could sustain practices. No universal-rights inference)
+  - Wrong: Influence proves English superiority. (error L, Anticipated pattern, diagnose only if expressed. Correct: Repeated official English and allegiance to English authority could sustain practices. No universal-rights inference)
+  - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Repeated official English and allegiance to English authority could sustain practices. No universal-rights inference)
 
-Meets / not yet: Authorities punished disagreement, limiting freedom. | Every dissenter was protected.
-
-## s01-X8
-
-Accept an answerable question and supported finding with Penn, title and II/III.
-
-Look for: Answerable question | Detail supports finding | Author/title/section identified.
-
-Meets / not yet: How was the council renewed? Penn's Frame, III, provides yearly replacement of one third. | Everyone voted.
-
-## s01-X9
-
-Repeated official English and allegiance to English authority could sustain practices. No universal-rights inference.
-
-Look for: Repeated official use linked to continuity.
-
-Meets / not yet: Official oaths repeatedly used English and recognized English authority, sustaining those practices. | England arrived first, so its people were superior and everyone gained rights.
-
+<!-- end keys -->

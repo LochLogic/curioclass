@@ -77,7 +77,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q6a.** Name and explain each condition in F.
+**Q6a.** For each condition in F, in order, write its name and meaning.
 
 ________________________________________________
 

@@ -1,5 +1,6 @@
 ---
 piece: teacher
+audience: teacher
 course: social-studies-grade-5
 unit: 3.1
 stretch: 3

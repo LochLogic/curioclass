@@ -14,6 +14,7 @@ Teacher: cut by day. Hide tickets until their exit part.
 
 Name: ____________________
 
+<!-- item: s01-X7a -->
 ### s01-X7a
 
 Pennsylvania protected certain religious beliefs. Virginia investors sought profit. Compare these founding aims.

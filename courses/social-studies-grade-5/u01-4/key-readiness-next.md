@@ -10,26 +10,18 @@ credit: All ours. Factual summaries credited individually.
 
 Separate from student pages before class. Diagnostic; no points or threshold.
 
-## s02-R1a
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe.
+## Day 14
 
-Look for: Three directed labeled routes; one simplified network only.
+- **R1a** asks: Connect Europe, West Africa, and the Caribbean on the route sheet. Label English goods, forced transportation, and sugar on their routes.
+  - Answer: Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe.
+  - Wrong: People moved voluntarily. (error B, Diagnostic only, teach as new on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe)
+- **R1b** asks: Explain why transporting enslaved people differs from shipping goods.
+  - Answer: People have rights and were forced; goods are objects.
+  - Wrong: People moved voluntarily. (error B, Diagnostic only, teach as new on 16. People have rights and were forced; goods are objects)
+- **R2** asks: Use the made-up sheltered harbor map. Explain how it supports two shown jobs and attracts traders.
+  - Answer: Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage.
+  - Wrong: Water alone explains every job. (error H, Diagnostic only, teach as new on 16. Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage)
 
-Meets / not yet: Goods to West Africa; forced people to Caribbean; sugar to Europe. | All arrows reversed.
-
-## s02-R1b
-
-People have rights and were forced; goods are objects.
-
-Look for: People distinguished from goods | Coercion named.
-
-Meets / not yet: People were forced away from home; they are not objects. | People are just another cargo.
-
-## s02-R2
-
-Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage.
-
-Look for: Two map-linked job needs | Reason for traders to stop.
-
-Meets / not yet: Repairers reach boats at the dock. Warehouse workers move stored goods. Traders need both services. | There is water.
+<!-- end keys -->

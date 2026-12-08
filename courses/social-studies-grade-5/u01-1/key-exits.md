@@ -10,35 +10,29 @@ credit: All ours. Factual summaries credited individually.
 
 Before class, separate from student pages.
 
-## s01-X1a
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Two relevant, answerable questions; no preferred position required.
+## Day 1
 
-Look for: Two answerable supporting questions.
+- **X1a** asks: Made-up town: a shared meadow may become a storage yard. Write two questions for investigating this decision.
+  - Answer: Two relevant, answerable questions; no preferred position required.
+  - Wrong: The yard is better. No questions are given. (error H, A conclusion replaces answerable supporting questions; error H only when expressed)
+- **X1b** asks: The made-up town may replace its shared meadow. Explain why this matters to meadow users.
+  - Answer: Users could lose activity space; accept a supported consequence.
+  - Wrong: Only decision makers have a stake. (error P, Anticipated pattern, diagnose only if expressed. Correct: Users could lose activity space; accept a supported consequence)
 
-Meets / not yet: Who uses the meadow? What would change? | The yard is better.
+## Day 2
 
-## s01-X1b
+- **X2** asks: Pequot history: European diseases devastated Pequot communities. Mashpee history: a 1725 system treated tribal members as collective landowners. An English charter granted inheritable private claims. Explain one disease effect and one land-practice difference.
+  - Answer: Disease harmed Pequot communities. Mashpee members held land collectively, unlike inheritable private English grants; both involve rights.
+  - Wrong: Every Native community disappeared. (error B, Anticipated pattern, diagnose only if expressed. Correct: Disease harmed Pequot communities. Mashpee held land for the tribe, unlike inheritable private English grants; both involve rights)
+  - Wrong: Shared use means no land authority. (error A, Anticipated pattern, diagnose only if expressed. Correct: Disease harmed Pequot communities. Mashpee held land for the tribe, unlike inheritable private English grants; both involve rights)
 
-Users could lose activity space; accept a supported consequence.
+## Day 3
 
-Look for: Affected users connected to a consequence.
+- **X3** asks: Made-up councils: Cedar and Harbor agree to repair a dock after storms. Explain the promise and its limit as evidence of land consent.
+  - Answer: Shared storm repairs are promised. No consent to later land transfers is established.
+  - Wrong: Shared use means no land authority. (error A, Anticipated pattern, diagnose only if expressed. Correct: Shared storm repairs are promised. No consent to later land transfers is established)
+  - Wrong: The repair promise proves consent to every later land transfer. (error H, The promise supplies no evidence of later land consent; error H only when expressed)
 
-Meets / not yet: Users could lose space for games. | Only the council cares.
-
-## s01-X2
-
-Disease harmed Pequot communities. Mashpee members held land collectively, unlike inheritable private English grants; both involve rights.
-
-Look for: Disease harms communities | Distinguish collective tribal holding from private inheritable claims without erasing rights.
-
-Meets / not yet: Disease harmed Pequot communities. Mashpee members held land collectively; the English grant created private inheritable claims. | Disease erased everyone, so tribal land had no rights.
-
-## s01-X3
-
-Shared storm repairs are promised. No consent to later land transfers is established.
-
-Look for: Shared repair promise | Limit on land-transfer inference.
-
-Meets / not yet: They promise repairs, not later land sales. | Every later land claim is approved.
-
+<!-- end keys -->
