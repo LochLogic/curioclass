@@ -1,0 +1,15 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 7.1 against its own diff (exit card 69 and E69) and the s07 diff (item 1 adds "a state in our country"; day 69 row adds that Sol goes to our public school; day 75 record and item 2 wording, and the day 79 timing, which are not 7.1's). E69 now matches the day 69 row of s07 word for word on the three cases: Mia born here and a citizen, Omar born in another country and a citizen now, Sol lives here, is not a citizen, goes to our public school and helps hang cards. The card's read-aloud gives every fact the mark and both spoken asks need (who became a citizen later, the school detail behind "rights at school", and "by following the steps the law sets"), and the E69 key follows from it. The new printed names and "point to each person" make the circle mark solvable without changing what is taught or scored. Item 1 (owned here) is unchanged in substance; "a state in our country" only makes "born here" checkable. The limits in field 1 still hold: no status is asked, birth abroad is paired with a citizen, and two routes are said not to be all routes. Day 69 (courses/social-studies-grade-1/u07-1/d069.md:43, 58-59) already prints the new card and key, so nothing below needs a look.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| courses/social-studies-grade-1/u07-1/cards-exits-69-71.md:14 | SOFT | The card prints the names in a fixed order, left to right, while field 1 of u07-1.md:10 says the three cards are shuffled each time they are shown. That line is about the teaching mats and sort cards, and the exit card is shown once, so the two do not collide, but a reader could take the shuffle rule to cover the exit card. | None needed. If wanted, add "(teaching and sort cards)" after "the three cards" in u07-1.md:10. |
+
+For the lower layers
+- courses/social-studies-grade-1/u07-1/d069.md:43 gives the exit mark 2 minutes (2 + 3 = 5 minutes), while u07-1.md:58 gives it 1 minute plus 3 minutes inside the same 5. Both fit the 5 minutes. This is only a wording difference for day 69's own read.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-1:7.1": {"courses/social-studies-grade-1/u07-1/cards-exits-69-71.md": "2bb1f3a3730a51b8", "courses/social-studies-grade-1/u07-1/cards-library-and-three-mats-day-69.md": "4673a5e068a57d63", "courses/social-studies-grade-1/u07-1/cards-music-note-and-statements-day-71.md": "eff88387be9ee113", "courses/social-studies-grade-1/u07-1/cards-notice-and-guess-day-70.md": "fefc106c27ede309", "courses/social-studies-grade-1/u07-1/cards-repairs-section-7-1.md": "67d6534be7af6fb8", "courses/social-studies-grade-1/u07-1/family.md": "13c8961072d2ba73", "courses/social-studies-grade-1/u07-1/opener.md": "0838cd736a4abdc8", "courses/social-studies-grade-1/u07-1/record.md": "6020f6758485cb79", "courses/social-studies-grade-1/u07-1/sheet-baseline-record-day-70.md": "8520b72cc2ff1797", "courses/social-studies-grade-1/u07-1/sheet-helper-web-day-71.md": "ad6cc38fbcbe05f8", "docs/courses/social-studies-grade-1/u07-1.md": "1f1a43c93e3c67ec"}} -->

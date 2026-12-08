@@ -21,8 +21,8 @@ The End columns are the day 92 observation, one cell a look-for: 2 when the chil
 - Item 1, My Earning Page: a worker paid by the hour marked wages, a worker paid a salary marked salary, income on a paid box, and a worker drawn with the thing they make and sell.
 - Item 2, My Flyer Page (flyer two: a stamp 8, a notebook 11, a clay lesson 9): good circled for the stamp and the notebook, service for the clay lesson, each price written beside its offer, and the notebook circled as the higher price.
 - Item 3, My Choice Mat (Ines has 7 tokens; a bell 5, a button card 4, a sticker sheet 4): one thing chosen with its cost in tokens, two prices together shown to be more than 7, and the second-ranked card as what is given up, not the tokens.
-- Item 4, My Two Shops Page (Shop C and Shop D, both 9): a buyer for each shop with a different reason from its card, neither buyer called bad, and the same price, 9, written or said.
+- Item 4, My Two Shops Page (Shop C and Shop D, both 9): a buyer for each shop with a different reason from its card, and neither buyer called bad. The same price, 9, written or said, is a strong extra, not a needed part.
 - Item 5, My Saving Page: a later purchase, a gift and an emergency, each in its box, and the emergency circled as the one that cannot wait.
-- Item 6, My Bank Page: the saver's amount on the record card, and a loan drawn with money coming back.
+- Item 6, My Bank Page: the saver's amount on the record card, and a loan drawn with money coming back. For a child who marks the day 92 fresh bank card, that circle decides the saver step instead, whatever the page shows.
 
 For day 93, a zero column per error letter picks at most four groups, the most-missed letter first. The daily exits and first tries of days 81 to 91 are practice, not scored; the revised records are the scored evidence for items 1 to 6. A child may pass. Never write a count of reminders, never post this sheet where it ranks children, and never record a child's home, family, money, body, belief or background; nobody is asked.
