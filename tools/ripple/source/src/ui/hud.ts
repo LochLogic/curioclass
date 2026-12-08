@@ -4,7 +4,8 @@ import {
 } from '../core/music';
 import {
   STARTERS, StageSetup, StageShape, ThemeId, chordDegNow, chordLabel, createString,
-  getStoredSetups, saveStoredSetups, snapshotSetup, stageSize, starterToSetup, state, transport,
+  getSavedReducedMotion, getStoredSetups, saveReducedMotion, saveStoredSetups,
+  snapshotSetup, stageSize, starterToSetup, state, transport,
 } from '../core/state';
 import { initAudio, setMasterVolume, setMixLevels, setReverbAmount } from '../audio/engine';
 import {
@@ -13,7 +14,7 @@ import {
 import { downloadBlob, recorder, RecordingTake } from '../export/recorder';
 import { renderStemsZip } from '../export/wavZip';
 import { THEME_ORDER, THEMES } from '../graphics/themes';
-import { clearStrings, closeMenu, endHold, forgetPointer } from '../input/strings';
+import { clearStrings, closeMenu, endHold, forgetPointer, undoEdit } from '../input/strings';
 import { endFx } from '../input/pointer';
 
 const $ = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -224,6 +225,19 @@ export function refreshUI(): void {
   strumBtn.textContent = state.settings.strumMode === 'hover' ? 'Hover-Strum' : 'Click-Strum';
   strumBtn.classList.toggle('on', state.settings.strumMode === 'hover');
 
+  const drawBtn = document.querySelector<HTMLButtonElement>('#drawBtn');
+  if (drawBtn) {
+    drawBtn.classList.toggle('on', state.drawMode);
+    drawBtn.setAttribute('aria-pressed', String(state.drawMode));
+    drawBtn.textContent = state.drawMode ? 'Drawing...' : '+ String';
+  }
+  const undoStrBtn = document.querySelector<HTMLButtonElement>('#undoStrBtn');
+  if (undoStrBtn) {
+    undoStrBtn.disabled = state.undoStack.length === 0;
+  }
+
+  document.body.classList.toggle('reduced-motion', state.settings.reducedMotion);
+
   $('#themeBtn').textContent = THEMES[state.settings.theme].name.split(' ')[0];
   $('#shapeBtn').textContent = state.shape === 'vertical' ? '9:16' : '16:9';
   $('#recMode').textContent = recorder.mode === 'video' ? 'Video + sound' : 'Sound only';
@@ -280,9 +294,16 @@ export function refreshUI(): void {
   });
 
   // Subtle bottom hint
-  $('#hint').textContent = state.settings.strumMode === 'hover'
-    ? 'Sweep across strings to play · Drag empty space to create · Right-click & slide to sustain · A to \' keys play focused string'
-    : 'Hold Left-Click & sweep to strum · Alt+Drag to create a string · Right-click & slide to sustain · M for Hover-Strum';
+  const isTouch = window.matchMedia?.('(pointer: coarse)').matches;
+  if (state.drawMode) {
+    $('#hint').textContent = 'Draw mode: drag across the water to stretch a new string';
+  } else if (isTouch) {
+    $('#hint').textContent = 'Sweep across strings to play · Tap + String to draw · Tap center badge to edit · Press and hold a string to sustain';
+  } else {
+    $('#hint').textContent = state.settings.strumMode === 'hover'
+      ? 'Sweep across strings to play · Drag empty space to create · Right-click & slide to sustain · A to \' keys play focused string'
+      : 'Hold Left-Click & sweep to strum · Alt+Drag to create a string · Right-click & slide to sustain · M for Hover-Strum';
+  }
 
   // Sync Settings inputs
   $<HTMLSelectElement>('#sTheme').value = state.settings.theme;
@@ -292,6 +313,8 @@ export function refreshUI(): void {
   $<HTMLInputElement>('#sVol').value = String(state.settings.volume);
   $<HTMLInputElement>('#sQuant').checked = state.settings.quantize;
   $<HTMLInputElement>('#sLabels').checked = state.settings.labels;
+  const sMotion = document.querySelector<HTMLInputElement>('#sMotion');
+  if (sMotion) sMotion.checked = state.settings.reducedMotion;
 }
 
 export function updateLiveHud(): void {
@@ -384,10 +407,32 @@ function renderMixerModal(): void {
   addRow('Live strings', state.mix.live, v => { state.mix.live = v; setMixLevels(); });
   addRow('Backing beat', state.mix.beat, v => { state.mix.beat = v; setMixLevels(); });
   transport.layers.forEach((L, idx) => {
-    addRow(`Loop layer ${idx + 1}`, L.vol, v => {
+    const row = document.createElement('div');
+    row.className = 'mixRow';
+    const sp = document.createElement('span');
+    sp.textContent = `Loop layer ${idx + 1}`;
+    const inp = document.createElement('input');
+    inp.type = 'range'; inp.min = '0'; inp.max = '1.3'; inp.step = '0.02';
+    inp.value = String(L.vol);
+    inp.setAttribute('aria-label', `Loop layer ${idx + 1} volume`);
+    const num = document.createElement('code');
+    num.textContent = `${Math.round(L.vol * 100)}%`;
+    inp.oninput = () => {
+      const v = parseFloat(inp.value);
+      num.textContent = `${Math.round(v * 100)}%`;
       L.vol = v;
       if (L.gainNode) L.gainNode.gain.value = v;
-    });
+    };
+    const remBtn = document.createElement('button');
+    remBtn.textContent = 'Remove';
+    remBtn.setAttribute('aria-label', `Remove loop layer ${idx + 1}`);
+    remBtn.onclick = () => {
+      removeLayer(L.id);
+      renderMixerModal();
+      refreshUI();
+    };
+    row.append(sp, inp, num, remBtn);
+    box.appendChild(row);
   });
 }
 
@@ -435,6 +480,88 @@ export function initHud(cb: HudCallbacks): void {
     const sp = document.createElement('span');
     if (i === 0) sp.className = 'down';
     leds.appendChild(sp);
+  }
+
+  // Inject touch-friendly + String and Undo buttons into top bar
+  const clearBtn = $('#clearBtn');
+  if (!document.querySelector('#drawBtn')) {
+    const drawBtn = document.createElement('button');
+    drawBtn.id = 'drawBtn';
+    drawBtn.className = 'chip';
+    drawBtn.textContent = '+ String';
+    drawBtn.title = 'Tap then drag across the water to draw a new string';
+    drawBtn.setAttribute('aria-pressed', 'false');
+    drawBtn.onclick = () => {
+      state.drawMode = !state.drawMode;
+      refreshUI();
+      if (state.drawMode) toast('Drag across the water to draw a new string');
+    };
+    clearBtn.parentElement?.insertBefore(drawBtn, clearBtn);
+
+    const undoStrBtn = document.createElement('button');
+    undoStrBtn.id = 'undoStrBtn';
+    undoStrBtn.textContent = 'Undo';
+    undoStrBtn.title = 'Undo last string change (Ctrl+Z)';
+    undoStrBtn.onclick = () => {
+      if (!undoEdit()) toast('Nothing to undo');
+      refreshUI();
+    };
+    clearBtn.parentElement?.insertBefore(undoStrBtn, clearBtn);
+  }
+
+  // Inject Reduced Motion toggle into Settings modal
+  const setGrid = document.querySelector('#setModal .set');
+  if (setGrid && !document.querySelector('#sMotion')) {
+    const lbl = document.createElement('label');
+    lbl.htmlFor = 'sMotion';
+    lbl.innerHTML = 'Reduced motion<small>Turns off water waves, string shaking, particles, and flashing. Sound is unchanged.</small>';
+    const chk = document.createElement('input');
+    chk.id = 'sMotion';
+    chk.type = 'checkbox';
+    chk.checked = state.settings.reducedMotion;
+    chk.onchange = () => {
+      state.settings.reducedMotion = chk.checked;
+      saveReducedMotion(chk.checked);
+      refreshUI();
+      toast(chk.checked ? 'Reduced motion on' : 'Reduced motion off');
+    };
+    setGrid.append(lbl, chk);
+  }
+
+  // Follow device prefers-reduced-motion changes unless the user chose a setting
+  try {
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    mq.addEventListener('change', e => {
+      if (getSavedReducedMotion() === null) {
+        state.settings.reducedMotion = e.matches;
+        refreshUI();
+      }
+    });
+  } catch { /* ignore */ }
+
+  // Add Touch controls section to Help modal and update Welcome modal copy
+  const helpCard = document.querySelector('#helpModal .card');
+  const helpActions = helpCard?.querySelector('.actions');
+  if (helpCard && helpActions && !helpCard.querySelector('#touchHelp')) {
+    const h3 = document.createElement('h3');
+    h3.id = 'touchHelp';
+    h3.textContent = 'Touch screen';
+    const ul = document.createElement('ul');
+    ul.innerHTML = [
+      '<li><b>Pluck / Strum:</b> Tap a string or sweep one or more fingers across strings to play.</li>',
+      '<li><b>Create string:</b> Tap <b>+ String</b> in the top bar, then drag across the water.</li>',
+      '<li><b>Sustain / Bow / Roll:</b> Press and hold a string, then slide along it.</li>',
+      '<li><b>Edit / Move / Resize:</b> Tap a string\'s center badge to change instrument, scale, key, octave, voicing, or delete; drag the badge to move; drag either end to resize.</li>',
+      '<li><b>Loop layers:</b> Tap a layer chip to mute or unmute; open <b>Mixer</b> to adjust volume or remove any layer.</li>',
+    ].join('');
+    helpCard.insertBefore(h3, helpActions);
+    helpCard.insertBefore(ul, helpActions);
+  }
+
+  const startSteps = document.querySelectorAll('#startModal .steps li span:last-child');
+  if (startSteps.length >= 2) {
+    startSteps[0].innerHTML = '<b>Sweep to Play.</b> Move your mouse or sweep a finger across any string to pluck it. Faster sweeps are brighter and louder.';
+    startSteps[1].innerHTML = '<b>Stretch &amp; Shape.</b> Drag empty space (or tap <b>+ String</b> on touch) to create a string. Tap or click a string\'s center badge to pick from <b>30 instruments</b>, <b>12 scales</b>, and chord voicings.';
   }
 
   // Top bar buttons

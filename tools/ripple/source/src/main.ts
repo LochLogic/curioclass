@@ -54,7 +54,7 @@ function boot(): void {
     fgCanvas,
   });
 
-  initPointer(fgCanvas, toast);
+  initPointer(fgCanvas, toast, refreshUI);
   initKeyboard({
     toggleRec,
     toggleFilm: startFilm,
