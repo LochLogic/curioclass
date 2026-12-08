@@ -23,9 +23,9 @@ Keep this packet closed and out of sight until day 54. None of it is taught befo
 
 ## Map C: the Reed region (invented)
 
-**Picture:** a region from above. A key box: a blue band with small arrows is a river, a blue oval is a lake, brown rings are a mountain, grouped squares are a town, stripes are fields, a single line is a road, a double line is a bridge. A direction indicator labeled N with its arrow pointing to the right edge of the page.
+**Picture:** a region from above. A key box: a blue wavy line is a river, a blue oval, an enclosed water shape, is a lake, a brown triangle is a mountain, grouped squares are a town, stripes are fields, a single line is a road, a double line is a bridge. A direction indicator labeled N with its arrow pointing to the right edge of the page.
 
-On the map, in page terms: brown rings for a mountain at the top left. A river from the foot of the mountain runs right, then turns down the page along the middle, and at the bottom turns left into a blue oval lake in the lower left. The town of Reed, grouped squares labeled Reed, sits in the left half level with the middle of the river, directly below the mountain and directly above the lake. A single line, the road, leaves Reed to the right and crosses the river on a double line, the bridge, and ends in a block of stripes, the fields, on the right side of the page. The only printed name on the map is Reed.
+On the map, in page terms: a brown triangle for a mountain at the top left. A river from the foot of the mountain runs right, then turns down the page along the middle, and at the bottom turns left into a blue oval lake in the lower left, then leaves the lake and runs on down to the bottom edge of the page. The town of Reed, grouped squares labeled Reed, sits in the left half level with the middle of the river, directly below the mountain and directly above the lake. A single line, the road, leaves Reed to the right and crosses the river on a double line, the bridge, and ends in a block of stripes, the fields, on the right side of the page. The only printed name on the map is Reed.
 
 **Record for map C (invented, read aloud):** "People brought food along the road and across this bridge to Reed's market. More shops opened there."
 

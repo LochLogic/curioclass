@@ -1,0 +1,15 @@
+STATUS: PASS
+RIPPLE: yes (day 54: courses/social-studies-grade-1/u05-3/d054.md:35 still reads "Map B: Los Angeles"; items.csv s05-E12 and the packet now say New York City)
+
+Read the own diffs (key-packet E12 and E16, packet map B, u05-3.md source note) and the parent s05 diff. E12 and E16 match items.csv word for word. Map B now prints New York City with no population caption, as s05 field 5 asks. The Oregon answer rests on 48C and 48F, both checked rows. The parent removed the ocean from map C, and the packet has none. The parent's C paragraph sets the key (wavy line river, triangle mountain) and has the river run on east past the lake. The packet gave the river as a blue band, the mountain as brown rings, and ended the river in the lake. That contradicts the layer above, so it is a FIRM, fixed in the packet. Day 55 is 5+10+10+3+2, which matches the parent.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| courses/social-studies-grade-1/u05-3/packet-day54.md:26 | FIRM | Map C key used a blue band for the river and brown rings for the mountain; s05 field 5 gives a wavy line and a triangle | a blue wavy line is a river, a blue oval (an enclosed water shape) is a lake, a brown triangle is a mountain (done) |
+| courses/social-studies-grade-1/u05-3/packet-day54.md:28 | FIRM | The river ended in the lake; s05 says it runs through the lake and then on to the east (down the page, with north at the right) | rings changed to a triangle; the river leaves the lake and runs on down to the bottom edge (done) |
+
+Fixed and re-checked
+- packet-day54.md:26 and :28 as above. The directions in E9 to E11 still hold (the mountain is west of the lake, the farmland north of Reed, Reed south of the fields). unitplan.py check, printday.py check and keypages.py check are clean. gate.py --course social-studies-grade-1 shows 0 failing findings against the baseline and no new failing lines.
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-1:5.3": {"courses/social-studies-grade-1/u05-3/cards-exits-52-55.md": "21eb85c45ae36f16", "courses/social-studies-grade-1/u05-3/cards-repairs-and-fresh-tries.md": "034207beb4dbfa4e", "courses/social-studies-grade-1/u05-3/key-map-another-place-and-feedback-cards.md": "821b776553b5e969", "courses/social-studies-grade-1/u05-3/key-packet-day54.md": "b6d3446e0e101ff7", "courses/social-studies-grade-1/u05-3/key-pictures-park-set-and-map-page.md": "586d8b90ff95cfdf", "courses/social-studies-grade-1/u05-3/key-sheet-claim-frame-unit5.md": "63c9e3ffcbb061e3", "courses/social-studies-grade-1/u05-3/map-another-place-and-feedback-cards.md": "447167e9cb943ba1", "courses/social-studies-grade-1/u05-3/opener.md": "8016d0a023a4b961", "courses/social-studies-grade-1/u05-3/packet-day54.md": "4f0f97e7c094a87d", "courses/social-studies-grade-1/u05-3/pictures-park-set-and-map-page.md": "bd34200cce41155e", "courses/social-studies-grade-1/u05-3/sheet-claim-frame-unit5.md": "cd1945fd4dbc0b3f", "docs/courses/social-studies-grade-1/u05-3.md": "97738dafbc2db1dc"}} -->
