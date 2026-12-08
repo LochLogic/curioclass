@@ -373,7 +373,7 @@ record the card names (4); six group slots of 3 minutes, each performance at mos
 units and never collects that unit's evidence again. A check is a showing that may follow the unit's showing inside
 two weeks: it is on earlier-unit work from a fresh card with its own items, so no item repeats (rule 2, lead call 6
 of 2026-11-26; each check day's note says so). No check re-asks an item a unit gave one to three days before: the
-nearest sampled item was last given at least ten weeks earlier. On the once-a-week path the year keeps only its
+nearest sampled item was last given at least nine weeks earlier. On the once-a-week path the year keeps only its
 year-end check (week 26, respond week 27); the mid-year check is dropped there (Shorter path).
 
 **Codes no course-level check samples, and why** (sequence-write rule 3). Each is assessed id by id in its own unit's

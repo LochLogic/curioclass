@@ -246,7 +246,7 @@ builder (103) come before the shot list is written (104); stressing an element i
 the critique (107) and the revision log (108, 109). The pieces are shown on day 110.
 
 - Processes: responding days 99, 102, 103, 107 and 111; creating days 100, 101, 104 to 110; producing day 106;
-  presenting day 110; connecting practiced on day 102's setting card (Calcutta in 1964, a rich boy and a poor boy), no
+  presenting day 110; connecting practiced on day 102's setting card (Bengal, India, in 1964, a rich boy and a poor boy), no
   id claimed.
 - Beside ELA: English language arts grade 7 unit 4 (text against film, RL.7.7) uses the same shot words in about the
   same weeks; practiced, not owned, and neither course waits on the other.
@@ -400,7 +400,7 @@ a unit's trial or showing, since what may not repeat inside two weeks is the sam
 same work), and each check day's note says so (lead call 6).
 
 **Collect once.** No check re-asks items a unit gave one to three days before: each mid-year check draws from the
-unit that ended about five weeks earlier (unit 1, 5 or 9) and carries the just-assessed unit's records unscored; each
+unit that ended about ten weeks earlier (unit 1, 5 or 9) and carries the just-assessed unit's records unscored; each
 year-end check draws from units 2 and 3 (6 and 7, 10 and 11), whose items were given four or more weeks before, with
 new prompts and unseen pieces, and carries the screening unit's record (lead call 7).
 
@@ -429,7 +429,7 @@ holds its folded fluency opener, so the path keeps two marks a unit.
 | 1, 5, 9 (7) | 1: days 1 to 3 (the work opens the step card demonstration, retrieval in the opener); 2: days 4, 5 and 7 (the two works merged with the ethics or rules or license card); 3: days 6 and 8 (the written practice and the plan); 4: days 9 to 11 (making with the critique, the drill in the opener); 5: day 12 (revision and showing); 6: day 13 (check); 7: day 14 (respond) |
 | 2, 6, 10 (9) | 1: days 15 to 17 (hook, method, aims); 2: days 18 to 20 (the step card demonstration opened by the second work, drill in the opener); 3: days 21 and 22 (portfolio, storyboard and mockup); 4: days 23 to 25 (roles, constraint, production 1); 5: days 26 and 27 (production with the critique); 6: day 28 (revision); 7: days 29 and 30 (screening, records finished); 8: day 31 (check); 9: day 32 (respond). The production look-fors run over sessions 4 to 6, ten students each |
 | 3, 7, 11 (6) | 1: days 35 to 38 (both works open the step card demonstration, drill in the opener); 2: days 39 to 42 (approaches or shot list or style sheet, criteria, first making); 3: day 43 (making with the critique); 4: days 44 to 46 (revision log, refinement, showing); 5: day 47 (check); 6: day 48 (respond) |
-| 4, 8, 12 (6) | 1: days 49 to 53 (study the works, the source log, the technique demonstrated, drill in the opener); 2: days 54, 55 and 57 (research from a teacher-prepared archive packet, the pair piece made, the trial in pairs with the critique and the review frame); 3: days 56, 58 and 59 (the showing formats on the showing plan, the revision that puts the review's improvement in place, the run-through and records finished; in unit 12, session 2 holds days 182, 183 and 185, the research, the screen version and the second format with the critique, and session 3 days 184, 186 and 187, the showing plan, the trial with audience feedback and the counted revision); 4: day 60 (the scored screening); 5: day 61 (written items and self-check); 6: day 62 (respond). This moves the research and the draft out of session 1; the frame's six sessions stay, see For the lead item 7 |
+| 4, 8, 12 (6) | 1: days 49 to 53 (study the works, the source log, the technique demonstrated, drill in the opener); 2: days 54, 55 and 57 (research from a teacher-prepared archive packet, the pair piece made, the trial in pairs with the critique and the review frame); 3: days 56, 58 and 59 (the showing formats on the showing plan, the revision that puts the review's improvement in place, the run-through and records finished; in unit 12, session 2 holds days 182, 183 and 186, the research, the screen version and the trial with audience feedback, and session 3 days 184, 185 and 187, the showing plan, the second format with the critique and the counted revision); 4: day 60 (the scored screening); 5: day 61 (written items and self-check); 6: day 62 (respond). This moves the research and the draft out of session 1; the frame's six sessions stay, see For the lead item 7 |
 
 **A year about 10 days short.** Ten school days is about four sessions at two a week (lead call 1). Four fold-in days a
 year, each a fluency day whose drill moves into the next day's opener as a 5-minute warm-up (and, where it holds the baseline look, the look

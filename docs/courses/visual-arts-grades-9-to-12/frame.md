@@ -95,9 +95,11 @@ Course `visual-arts-grades-9-to-12` (catalog id `visual-arts-9-12`), a band cour
   making and writing with some choice, drafting and editing included; the second making week holds the unit's one
   critique (describe, ask, suggest), and the revision days after it are application too. Check: the mid-unit and
   end-of-unit assessments and the course-level checks. Respond: a second try at the part marked "not yet". The
-  shortest paired unit (32 days) runs: 8 understanding, 5 fluency, 14 application with the critique and the
-  revision, 1 mid-unit check and 1 respond, 2 end check days, 1 respond; longer units add understanding, fluency and
-  application days by their making and research load.
+  shortest paired unit (32 days) runs about: 8 to 10 understanding, 5 or 6 fluency, 11 to 14 application with the
+  critique and the revision, 1 mid-unit check and 1 respond, 2 end check days, 1 respond; a unit with more works,
+  hazard cards or techniques to first-teach takes the top of the understanding range and fewer application days
+  (unit 2 runs 10, 6 and 11); longer units add understanding, fluency and application days by their making and
+  research load.
 - **Scored evidence.** Every owned id has an end-of-unit item or a look-for on the unit's guide, named id by id in
   the unit's "End-of-unit evidence" line. A progression row's "Assessed by" note names one form for the row, not one
   item for each id, so it is never the whole line. Items come in four kinds: a look-for on the product's guide (three

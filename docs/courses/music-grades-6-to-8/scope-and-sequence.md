@@ -139,8 +139,8 @@ describes and links it. It gives year 6 a living woman maker (its only other wom
 
 Days 39 to 50, weeks 20 to 25. Three ids, one product drafted, critiqued and revised. The ABA model (39) and the
 question-and-answer phrase (40) come before the chords (41, sung over the grade 5 I and V triads, music 3 to 5 days
-146 and 163) and the notation ladder (42), so day 43's brief examples in AB and ABA use all three. Day 44 drafts the
-A section, with the drills as its opener, and day 45 develops one piece; critique 46, revision 47, showing 48. Day 49 is the
+146 and 163) and the notation ladder (42), so day 43's brief examples in AB and ABA use all three. Day 44 is the unit's
+fluency day (drills, then drafting the A section), and day 45 develops one piece; critique 46, revision 47, showing 48. Day 49 is the
 end-of-unit assessment: another pair plays four bars from each score (MU:Cr1.1.6a, MU:Cr2.1.6a, MU:Cr2.1.6b on the
 guide); day 50 responds. Processes: creating 40 to 49; responding 39, 41 (works studied, review); performing 48, 49;
 connecting 41 (each student writes one line on how Libertango's repeated phrase fits the dance it was made for,
@@ -193,7 +193,7 @@ Wu Man (living, Asia) in unit 5, and another take would cost a day.
 ### Unit 7. Theme and variations
 
 Days 103 to 114, weeks 20 to 25. Same shape as unit 3: the four ways to vary a theme (104) and the four-chord pattern
-(105) come before unity and variety on a score (106), then the theme and first variation (107, drafted on the score on 108), the second variation
+(105) come before unity and variety on a score (106), then the theme and first variation (107; day 108 is the unit's fluency day: drills, then drafting the theme and first variation on the score), the second variation
 and notation (109), critique 110, revision 111, showing 112. Day 113 is the end-of-unit assessment (MU:Cr1.1.7a,
 MU:Cr2.1.7a, MU:Cr2.1.7b); day 114 responds. Processes: creating 104 to 113; responding 103, 106; performing 112, 113;
 connecting 103 (the tune's two national uses, told), 106 (each student says how Umoja's title, unity, shows in
@@ -238,7 +238,7 @@ Candidate (a program by a living woman composer from Africa or Asia): dropped. Y
 ### Unit 11. Intro to coda
 
 Days 167 to 178, weeks 20 to 25. Same shape as unit 3: the expanded form (168), the four ways to build tension
-(169) and the accompaniment notation (170) come before composing (171, 172, 173). Critique 174, revision 175, showing
+(169) and the accompaniment notation (170) come before composing (171; day 172 is the unit's fluency day: drills, then drafting the introduction and sections; 173). Critique 174, revision 175, showing
 176. Day 177 is the end-of-unit assessment (MU:Cr1.1.8a, MU:Cr2.1.8a, MU:Cr2.1.8b, eight bars played by another
 pair); day 178 responds. Processes: creating 168 to 177; responding 167, 169; performing 176, 177; connecting 167
 (Finlandia's later uses, told), 168 (students match each part of the expanded form to a moment in the Butterfly
@@ -267,8 +267,9 @@ day cost; a unit plan step, named in day 179's note.
 | Year 8 year-end | 191, respond 192 | 32 | Units 9 to 11: a new eight-bar line at sight in groups at the teacher's spot (MU:Pr4.2.8b); a short introduction and coda for a given tune with its tension line, its expressive aim at the top, one coda decision that carries it named, and one line on unity, variety and where tension is released (MU:Cr1.1.8a, MU:Cr2.1.8a); an unseen take judged on criteria the student writes (MU:Re9.1.8a) |
 
 - **Weeks.** Week 19 holds no other grade 6, 7 or 8 course's mid-year check (CALENDAR.md target weeks and
-  data/plans/calendar.csv, read 2026-11-26); the other arts electives' week 17 counts with music as one (CALENDAR.md
-  rule 3). Week 32 is the finals week. `frame.py calendar` reports no break.
+  data/plans/calendar.csv, read 2026-11-26); the other arts electives (visual arts, media arts, theater, dance) hold
+  their mid-year checks in week 17, which counts with music as one (CALENDAR.md rule 3) and does not touch music's
+  week 19. Week 32 is the finals week. `frame.py calendar` reports no break.
 - **The mid-year checks do not repeat a unit assessment.** Each is the end-of-unit assessment of the unit just
   ended (units 2, 6 and 10), as the frame sets it, so its items for that unit are the unit's own, given once; its
   only earlier-unit item is a growth mark from the year's first unit, not a second claim. The year-end checks come
@@ -311,9 +312,9 @@ Minute budgets for the merged sittings, so no assessed part shrinks:
   5-minute self-check moves to the respond session. Items, each recording played twice: symbols 5, culture and
   history 4, elements and structure 6, three short setting excerpts 5 (all three kept, so several genres, cultures
   and eras stay in the item), a take judged 6, connection map 4.
-- **Unit 9 (days 144+145).** The listening items come first with the whole class (14 minutes); then six groups
-  sight-read at the teacher's spot (15 minutes) while the others write the MU:Pr4.2.8c item and the connection map
-  with no playback, so no group is heard while the room works to a recording.
+- **Unit 9 (days 144+145).** The listening items come first with the whole class (11 minutes); then six groups
+  sight-read at the teacher's spot (18 minutes, about three minutes a group) while the others write the MU:Pr4.2.8c
+  item and the connection map with no playback, so no group is heard while the room works to a recording.
 - **Units 3, 7 and 11 (days 48+49, showing and check).** The showing is to the partner pair only (10 minutes), then
   the check; the class hears the pieces in the respond session.
 
@@ -329,8 +330,8 @@ adds 128).
 | 23 | Fluency drills | the next day's opener; the baseline look moves into that day's first practice time, rotating groups as written | 35 |
 | 56 | Fluency drills | the next day's opener; the baseline look moves into that day's first practice time, rotating groups as written | 35 |
 
-Day 56 replaced day 44 as the fourth fold-in day (scope group read, 2026-11-26): day 44 is now one of each
-composing unit's three making days before the critique, so it is not folded. Total: 140 minutes a year saved, four of 64 course days (60
+Day 56 replaced day 44 as the fourth fold-in day (scope group read, 2026-11-26): day 44 stays a fluency day,
+but is not folded because it carries drafting. Total: 140 minutes a year saved, four of 64 course days (60
 left), 12 of 192 over the band.
 
 Spares, for a year shorter still (same rule):
@@ -347,25 +348,25 @@ The same holds in years 7 and 8: on every folded fluency day that carries the un
 133, 151, 184 and their year 6 twins), the look moves into the next day's first practice time, so each unit keeps its
 two marks a student.
 
-**A shorter session (30 minutes).** The days hold: the opener drops to 3 minutes, a listening study plays its work
-once instead of twice (sittings still twice), and a written sitting moves its 5-minute self-check into the next day's
-opener; performance days hear five groups of six for about four minutes each.
+**A shorter session (30 minutes).** The teaching days hold: the opener drops to 3 minutes and a listening study plays
+its work once instead of twice (sittings still twice). A written sitting moves its 5-minute self-check into the next
+day's opener and still needs 33 minutes (set-up 2, sitting 28, collecting 3), so on that timetable each sitting day
+takes a full period the school gives it; performance days hear five groups of six for about four minutes each and
+move their self-check into the next day's opener too.
 
 ## For the lead
 
-1. **Showing days 34, 98 and 162.** The frame calls each an application day whose mark is kept for the mid-year
-   check. GLOSSARY puts an end-of-unit assessment on a Check day with `assess` = `end`, and the gate asks for one in
-   every unit, so these three days are Check / end here (the performance item of the unit's end-of-unit assessment),
-   with no day count changed. Fix for the frame: in Scored evidence, read "heard and marked at the unit's showing (a
-   check day, the mark kept for the mid-year check)".
+1. **Showing days 34, 98 and 162.** Settled: the frame's Scored evidence now reads "heard and marked at the unit's
+   showing (a check day, the mark kept for the mid-year check)", which matches these three days, Check / end here
+   (the performance item of the unit's end-of-unit assessment, as GLOSSARY places it), with no day count changed.
 2. **Codes not sampled on a course-level check** (rule 3, L107) are listed above with the reason. If every code must
    be sampled, each year-end check needs a second session or a check task per unit, which the frame's one check day
    cannot hold.
-3. **The once-a-week path's mid-year check is in week 17** (the frame's choice). Health 6 to 8 holds its grade 6, 7 and
-   8 mid-year checks in week 17, and ELD grades 6 and 7 too; CALENDAR.md rule 3 counts every course by school day, and
-   calendar.csv does not carry the once-a-week path, so frame.py cannot see it. A school on that path picks a meeting
-   day that week apart from those checks; the frame's line "weeks 17 and 31 hold no core check" is true but not the
-   whole rule.
+3. **The once-a-week path's mid-year check is in week 17** (the frame's choice). Settled: the frame now places the
+   check sessions on school days 83 and 153, "clear of the other courses' checks those weeks (CALENDAR.md rule 3
+   counts every course, the arts electives as one: health and ELD check in week 17, computer science and library in
+   week 31)". calendar.csv does not carry the once-a-week path, so frame.py cannot see it; the Shorter path table's
+   check sessions (weeks 17 and 31) agree.
 4. **Year 6 retrieval of grade 5 rows.** Checked against Music 3 to 5's scope (2026-11-26): every mu-g5 row is
    last used in year 5 (respond and choose day 144, express and invent day 158, document and revise day 176, read and
    perform day 192); retrieval holds.

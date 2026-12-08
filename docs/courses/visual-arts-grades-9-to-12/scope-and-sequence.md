@@ -49,7 +49,7 @@ changes none of the frame's units, owned rows or day counts.
 | va-g8-look, va-g8-craft | Grade 8 | Unit 1 (days 3, 9) and unit 2 day 2 (course day 14) | Retrieval (one grade back); the bridge reteaches the techniques for a student new to visual arts, standing in for the readiness check (frame) |
 | va-g8-ideas, va-g8-revise | Grade 8 | Unit 1 (day 10, before its critique), unit 3 day 2 (day 46) | Retrieval |
 | va-g8-design, va-g8-judge | Grade 8 | Unit 4 day 2 (day 82) | Retrieval |
-| va-g8-show, va-g8-museum | Grade 8 | Unit 1 day 9, unit 5 day 2 (day 122) | Retrieval |
+| va-g8-show, va-g8-museum | Grade 8 | Unit 1 day 9 (va-g8-museum), unit 5 day 2 (day 122) | Retrieval |
 | va-g9-ideas, va-g9-judge | Earlier in Level 1 | Unit 4 day 2, unit 5 day 2 | Retrieval (same year) |
 | va-g9 rows (all eight) | Level 1 | Unit 6 days 2 to 4, then day 2 of units 7 to 10 | Retrieval; the unit 6 placement sitting and checklist stand as the readiness check for a student who placed in or skipped a year (frame) |
 | va-g10 rows (all eight) | Level 2 | Unit 11 days 2 to 4, then day 2 of units 12 to 15 | Retrieval; the unit 11 placement stands as readiness |
@@ -110,7 +110,8 @@ scale drawing; the scale ruler card (day 6) before any plan; the model technique
 the jury reading (day 14) before the standards are drafted. Mid: day 20 (course day 100), the idea log and first
 plan. Critique day 26, revision day 27. End: day 38 (sitting, Re8.1 and Re9.1) and day 39 (panel showing; model,
 rationale and log from kept work); response day 40. Candidate (a team-design case from Asia or Latin America):
-kept, 15 minutes inside day 3. Sensitivity: the memorial lists the dead (day 1). Math lean: grade 7 scale drawing,
+kept, 15 minutes inside day 3. Sensitivity: the memorial lists the dead (day 1); the idea log (Cn10.1) may follow
+the student's own place, or a public or invented one, marked the same (days 4, 33). Math lean: grade 7 scale drawing,
 carried by the ruler card (day 6). Processes: create 2, 4 to 8, 11 to 13, 16, 17, 20 to 24, 26 to 28, 32, 37, 39,
 40; present 31, 34, 35, 39; respond 1, 3, 9, 10, 14, 15, 18, 19, 25, 26, 29, 30, 36, 38; connect 1 to 5, 8,
 9, 11, 14, 15, 17, 20, 27, 33.

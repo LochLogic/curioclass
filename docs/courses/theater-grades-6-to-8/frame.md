@@ -227,8 +227,10 @@ Course `theater-grades-6-to-8` (catalog id `theater-6-8`), a band course for gra
 - **Content notes to families.** A studied work gets a content note to families (to the student at 18 or over) when
   its subject includes violence against a person, a killing, sexual violence or drug use, even when only described;
   other hard history is named plainly with no note (group read of the theater scopes, 2026-11-26, finding 6; the lead
-  states the same line once in docs/courses/arts/APPROACH.md "Sensitive ground"). Woza Albert! (unit 12, day 179: the
-  apartheid state's violence against people, described) carries the note; the housing covenant case (day 73) and the
+  states the same line once in docs/courses/arts/APPROACH.md "Sensitive ground"). The chalk circle plays (unit 10, days
+  147 and 151: a poisoning in Li Xingdao's The Chalk Circle and a governor killed in Brecht's The Caucasian Chalk
+  Circle, both described only) and Woza Albert! (unit 12, day 179: the apartheid state's violence against people,
+  described) carry the note; the housing covenant case (day 73) and the
   government stopping Kamiriithu (day 118) are hard history named plainly with no note.
 - **Logic model (one page in the scope and sequence).** Inputs: two 40-minute sessions a week, a clear floor, step
   cards, adapted scenes, research and object cards, found and low-cost materials. Activities: the actor's tools,
@@ -407,8 +409,8 @@ No unit uses number work beyond counting beats and minutes (lesson 13).
    The Days bullet now gives the figure and the gap under a labeled 45-minutes-a-day assumption. Pick: the lead
    confirms the page in a browser and puts the same line in STANDARD.md 3.4 (a shared file, not this job's).
 3. **Arts disciplines in the stagger check.** Done: scripts/frame.py keys after-core courses on their course slug
-   (stagger_key), so each arts course counts on its own. School day 83 still holds after-core clashes in grades 6, 7
-   and 8 (dance, media arts, physical education, visual arts); the lead's calendar pass resolves them.
+   (stagger_key), except that the grade 6 to 8 arts electives count as one, since a student takes one at a time
+   (CALENDAR.md rule 3, lead calendar pass 2026-11-26). `frame.py calendar` shows no clash in grades 6 to 8.
 4. **Row notes.** The eighteen grade 6 to 8 notes were expanded on 2026-11-25 and aligned on 2026-11-26 with the
    corrected id-by-id evidence lines, each grade's notes naming only its own grade; the frame's evidence lines govern.
 5. **ELA anchor plays.** No ELA anchor play is used in this band: Romeo and Juliet, Antigone, Trifles, Hamlet and The

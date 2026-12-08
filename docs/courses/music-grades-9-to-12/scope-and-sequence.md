@@ -13,7 +13,7 @@ Which NCAS standards fall in which level:
 - **Level 3:** NCAS composition and theory high school advanced (.IIIa and .IIIb ids), 21 ids, rows mu-g11-*.
 - **Level 4:** no new ids: the four mu-g12-* rows apply the advanced (.III) ids again on self-directed work, scored against Level 3's bar with a higher bar for independence.
 
-Readiness and retrieval. Level 1 is open to students with no K to 8 music, so every Level 1 unit has a readiness check on the grade 8 rows it builds on, with its ten-minute reteach, which takes the warm-up of the unit's day 2, before its study, so the hook day stays clean (frame For the lead 2); the gate's count by grade number may print notes for it. In Levels 2 to 4 each unit's day 2 or day 3 opener retrieves the rows of the level before (the `retrieves` column), and day 1 of every unit stays clean for its hook. Each retrieval day's note gives the opener's minutes (five a row) and where a reteach goes: ten minutes a row missed, in the next day's warm-up and first minutes, whole class if more than a third missed, otherwise a small group (UNIT-PLAN rule 6). A student placed into Level 2 or 3 meets the same tasks.
+Readiness and retrieval. Level 1 is open to students with no K to 8 music, so every Level 1 unit has a readiness check on the grade 8 rows it builds on, with its ten-minute reteach in the warm-up of the unit's day 2; the check itself takes the last ten minutes of day 1 (unit 1) or of the day before the unit, so the hook day stays clean (frame For the lead 2); the gate's count by grade number may print notes for it. In Levels 2 to 4 each unit's day 2 opener (a third row on day 3) retrieves the rows of the level before (the `retrieves` column), and day 1 of every unit stays clean for its hook. Each retrieval day's note gives the opener's minutes (five a row) and where a reteach goes: ten minutes a row missed, in the next day's warm-up and first minutes, whole class if more than a third missed, otherwise a small group (UNIT-PLAN rule 6). A student placed into Level 2 or 3 meets the same tasks.
 
 The four processes (create, perform, respond, connect) are listed per unit below by course day, counted from what each day has students do. Each level holds all four, and each unit touches at least the processes its frame row names; a unit need not claim all four, and no day claims an id outside its unit's owned rows. Where a process is practiced without a claim (unit 17's performing), the day's note says "practiced, not claimed". Every unit with a showing has one critique day and a revision day before its end-of-unit assessment. Equipment, safe use of space, the device-free path, recording consent and sensitivity flags sit in each day's note; the course uses no tools, supplies or safety columns.
 
@@ -122,7 +122,7 @@ Processes: create 161 to 163, 166; perform 164 to 166; respond 161, 163 to 166; 
 
 Course days 167 to 202 (36 days), level weeks 2 to 9.
 
-Three studied works come first (listening and score study with their setting), with the motif and register techniques taught on step cards before the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
+Three studied works come first (listening and score study with their setting), with text setting, minor keys with interval quality and compound meter taught on step cards before the idea bank that needs them, and leaps added to sight-singing; the text score comes inside the bank. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
 
 Critique day 193; revision day 194.
 
@@ -192,7 +192,7 @@ Processes: create 321 to 323, 326; perform 324 to 326; respond 321, 323 to 326; 
 
 Course days 327 to 362 (36 days), level weeks 2 to 9.
 
-Three studied works come first (listening and score study with their setting), with the motif and register techniques taught on step cards before the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
+Three studied works come first (listening and score study with their setting), with graphic notation, a drone and slow change with mixed and changing meter, and modes taught on step cards around the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
 
 Critique day 353; revision day 354.
 
@@ -220,7 +220,7 @@ Candidate (a complex form from Africa or the Americas): kept, one day (day 368),
 
 Course days 401 to 436 (36 days), level weeks 17 to 24.
 
-Interpretation studies come first, each with the composer's words or setting, then the harmony and expression techniques, then the expression map (the mid-unit evidence). Criteria come before judging; the critique and a revision come before the setting and medium, the final version, the showing and the sitting.
+Interpretation studies come first, each with the composer's words or setting, then the scoring techniques (orchestrating for the class's sounds; a full score layout with the alto and tenor clefs), then the expression map, scored at the end; the mid-unit evidence is the defended reading. Criteria come before judging; the critique and a revision come before the setting and medium, the final version, the showing and the sitting.
 
 Critique day 420; revision day 421.
 
@@ -347,8 +347,8 @@ For a senior whose school ends early (a level taken in grade 12, any level), the
 
 ## For the lead
 
-1. **Unit 18 mid-unit assessment.** The frame names no mid-unit assessment for unit 18 (32 days), and the gate asks one of every unit over 25 days. This scope adds a checkpoint on the capstone plan and sketch on day 574 (unit day 14), with its critique on day 575, inside the unit's days. Fix for the frame: name that checkpoint in unit 18's check set.
+1. **Unit 18 mid-unit assessment.** The frame's unit 18 mid-unit checkpoint (the capstone plan with its first draft, near day 576) falls on day 574 (unit day 14), with its critique on day 575, inside the unit's days.
 2. **Level 1 readiness by grade number** (frame For the lead 2): kept as the frame picks; the gate's count from grade 9 may print rule 2 notes on Level 1 units.
 3. **Supplies ceiling** (frame For the lead 7): $40 a class a level (Cory approved 2026-11-26, Desk q-frames-money-1); nothing in this scope buys anything, and every day has a device-free and plain-paper path.
 4. **Level 4 codes on days.** The frame's Owned standards cell for units 16 to 19 is None; the days carry the .IIIa codes they apply again, so a reader sees what each day scores. If a later gate counts these as owned, the frame's "applied again" wording is the reason.
-5. **Browser checks.** Works described and linked (Miyagi, Frank, Bonds, Ballard, Shaw, Sowande, Revueltas, Oliveros, Leon, Umm Kulthum, Still, Esmail, Chou, Saariaho, Chacon, Part, Khan, Chen Yi, Ellington, Hamza El Din) need their linked pages opened at unit-plan time; the scope adds none.
+5. **Browser checks.** Works described and linked (Miyagi, Frank, Bonds, Ballard, Shaw, Sowande, Revueltas, Oliveros, Leon, Umm Kulthum, Still, Esmail, Chou, Saariaho, Chacon, Pärt, Khan, Chen Yi, Ellington, Hamza El Din) need their linked pages opened at unit-plan time; the scope adds none.
