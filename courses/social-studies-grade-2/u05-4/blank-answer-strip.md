@@ -9,16 +9,17 @@ credit: ours
 
 Name ______________________
 
-Circle one in each row.
+Circle in each row. The teacher reads each row's question.
 
 | Row | Circle |
 |---|---|
-| Had to leave (item 1) | Family Card   Gardener Card |
-| Could stay (item 1) | Family Card   Gardener Card |
-| Antin A is better for | joining Father   seeing new sights |
-| Both say | Father met them in Boston   Mary felt excited |
-| Only Antin A says | Father met them in Boston   Mary felt excited |
-| The teller of Antin B had their own way of knowing | yes   no |
-| A second real witness to Mary meeting Father | B   C   D   none |
+| Family Card (item 1) | had to leave   could stay |
+| Gardener Card (item 1) | had to leave   could stay |
+| Reasons Antin A gives (item 3, circle two) | to join Father   to find gold   to make the family's life better   everyone moves for work |
+| Antin A is better for (item 4) | joining Father   seeing new sights |
+| Both say (item 7) | Father met them in Boston   Mary felt excited |
+| Only Antin A says (item 7) | Father met them in Boston   Mary felt excited |
+| The teller of Antin B had their own way of knowing (item 7) | yes   no |
+| A second real witness to Mary meeting Father (item 7) | B   C   D   none |
 
-Use: day 70, the answer strip.
+Use: day 70, the answer strip, one per child.
