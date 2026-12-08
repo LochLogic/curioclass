@@ -31,4 +31,4 @@ Teacher only. Keep apart from the child page (pages-day60-assessment.md); never 
 - s06-E18: From work: the adult earns money by working and uses some to pay. Money saved or given also meets, since it came from someone's work. Look for: says the money comes from work, earned or paid, or saved or given; not that money just appears.
 - s06-E19: A claim about why people work, for example: People work to help others. A claim about caring or earning also meets. Score the claim only; the card and what it shows are scored by s06-E20 and s06-E20b.
 - s06-E20: Names a source card. Look for: names a source card.
-- s06-E20b: One detail on the card that joins the claim. Look for: names a detail it shows.
+- s06-E20b: One true detail on the card that shows a reason people work (helping, caring, earning). Judged apart from the claim in s06-E19: a claim marked not yet does not lower it.
