@@ -1,0 +1,39 @@
+STATUS: PASS
+Line: section social-studies-grade-4 5.3 (trusted final read)
+
+I read the section plan docs/courses/social-studies-grade-4/u05-3.md in full, along with every piece in courses/social-studies-grade-4/u05-3/ except the day files: cards-087 to 090, claim-test, exit-087 to 090 with their stimulus and sources pages, opener, practice-087 to 090 and teacher-key. I also looked at the exit image exit87-overlay.png. I judged them against s05.md, the days.csv rows for days 87 to 90, and the items.csv and wrongs.csv rows for s05-X87 to X90 and P87 to P90. The plan agrees with the unit plan on days, kinds (3 understanding, 1 application), codes, exits, owned items (Q6, Q7), the day 89 made-up notice model, and day 90 recalling criteria with no new model. Minutes come to 40 on every day (day 90: 5+5+20+5+5). As found, the read was a FAIL with 2 FIRM, and both are fixed. (1) Plan day 89 introduces, and day 90's 20-minute Evidence work weighs, Slidell negotiation summaries (Polk's failed peace effort, Gutiérrez's purchase offer worsening relations), as the unit plan's day 90 practice shape requires. No piece printed them, so the plan and pieces contradicted each other and the core block could not run from them. (2) The opener's day 102 marking time contradicted days.csv.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/social-studies-grade-4/u05-3/cards-089.md:10; cards-090.md:10 | FIRM | pieces do not say what the plan says; day cannot run from plan and pieces | The plan (days 89 and 90, E90 shape) and s05's goal map ("Marks evidence for each side in separate negotiation summaries") need negotiation summaries. The cards had none. | cards-089 gains "Negotiation summaries, used again on day 90", a 45-word Slidell summary with Polk's and Gutiérrez's emphases, plus a Polk source line. cards-090 gains a short task to reuse those summaries and mark support for each emphasis. (fixed) |
+| courses/social-studies-grade-4/u05-3/opener.md:38 | FIRM | contradicts days.csv and s05 | "Day 102 marking takes about sixty minutes for thirty". days.csv says 120. | Now reads "about four minutes a child, 120 minutes for thirty, untested." (fixed) |
+| courses/social-studies-grade-4/u05-3/exit-090-stimulus.md:14 | SOFT | key may miss a reasoned limit | The card says the Sloat order "is described in Gutiérrez's essay". A child taught "a copy adds nothing" may give non-independence as the limit. The key credits only the condition. A historian reporting an archival order is not circular, so this is SOFT. | See For the layer above. |
+| docs/courses/social-studies-grade-4/u05-3.md:23 | SOFT | plan copy differs from data | The E87 part 1 wrong answer printed is P87-1's ("Every modern outline is an old national border"). wrongs.csv gives "Arizona is east of New Mexico." Both are error E. | Copy the data wrong answer. |
+| docs/courses/social-studies-grade-4/u05-3.md:25, 35, 128, 132 | SOFT | stale notes | The plan asks to update E89 items and the day 88 goal wording, but items.csv (version 2) and days.csv already have both. | Delete those data-owner notes. |
+| courses/social-studies-grade-4/u05-3/exit-087-stimulus.md | SOFT | exit map has no key | The overlay has fills but no legend, so a child must recall which fills were Mexican from teaching. | Add a fill legend that does not name the later strip, or accept recall. |
+| courses/social-studies-grade-4/u05-3/cards-088.md:10 | SOFT | source to check | The cards source Navarro (supported independence) and Carlos de la Garza (opposed it) only to Gutiérrez's NPS essay. Both facts are right, but the page returned 403 here, so whether the essay names de la Garza is a browser check. | The lead opens the page in a browser. |
+| docs/courses/social-studies-grade-4/u05-3.md:48 | SOFT | error day | The plan shows N on 90. s05's wrong-and-right comparisons place N on 101. This does not conflict, but it is undeclared. | Say "N previewed on 90; s05 owns it on 101". |
+
+Counts: 2 FIRM, 6 SOFT.
+
+Items whose printed task or key changed: none (only teaching cards changed; no item stem, picture or key changed).
+For the layer above: (a) items.csv s05-P88-3 wrong "All Tejanos supported independence" carries error D, gender determines motive. It should be x, or a non-gender letter, because D's diagnosis does not fit. (b) Optional, for s05-X90-1 steps: "Also credit as the limit: the order is reported in Gutiérrez's own essay, so it is not independent of his account." The s05 E90 answer would need the same phrase.
+For the layers below: d090.md has no Slidell negotiation work; its Evidence work uses troop movement, a town register and treaty context. It should add the day 89 and day 90 negotiation summaries now on cards-089 and cards-090, per the plan. d089.md was not opened; check it introduces them.
+
+Checked:
+- Header, days 87 to 90, kinds, codes and owned items (Q6, Q7) against s05 and days.csv.
+- Exit stems and keys against items.csv and wrongs.csv, and the built key block.
+- Facts: Texas independence 1836, annexation 1845, war 1846 to 1848, treaty 1848, Gadsden 1853 to 1854; only part of Colorado Mexican; Republic of Hawaii proclaimed 1894; Polk message May 11, 1846; Sloat's conditional port orders; Slidell mission 1845, refused by Mexico.
+- Exit overlay against the plan.
+- Sensitivity: slavery named plainly as a cause; no role play; no ancestry questions; Native nations not erased; Gutiérrez labeled as later scholarship.
+- Minutes, repair routes into 88 to 91, and the 18-plus family-note rule.
+
+Not checked: day files (except d090.md, opened to confirm the negotiation finding).
+
+The read found 2 FIRM. Fixed and re-checked:
+1. cards-089.md and cards-090.md: added the sourced Slidell negotiation summaries and the day 90 marking task the plan requires.
+2. opener.md: the day 102 marking time now matches days.csv.
+
+Checks: unitplan.py PASS for u05-3.md. plan.py shows no FAIL line naming days 87 to 90 or u05-3. printday.py and keypages.py checks are clean. gate.py: 0 failing findings against baseline, no "changed upstream" line. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-4:5.3": {"courses/social-studies-grade-4/u05-3/cards-087.md": "a2299b4ec94978ee", "courses/social-studies-grade-4/u05-3/cards-088.md": "6ef54ed4e42a301e", "courses/social-studies-grade-4/u05-3/cards-089.md": "6ba62395bcc5560a", "courses/social-studies-grade-4/u05-3/cards-090.md": "77c901fefad859ef", "courses/social-studies-grade-4/u05-3/claim-test.md": "a0314fac07dd5b17", "courses/social-studies-grade-4/u05-3/exit-087-sources.md": "5112711f2f1015a6", "courses/social-studies-grade-4/u05-3/exit-087-stimulus.md": "1ac2eb4d95be92b0", "courses/social-studies-grade-4/u05-3/exit-087.md": "610471b8c91d080e", "courses/social-studies-grade-4/u05-3/exit-088-sources.md": "67d2758801dca527", "courses/social-studies-grade-4/u05-3/exit-088.md": "3a1a62db0d42f744", "courses/social-studies-grade-4/u05-3/exit-089-sources.md": "49c814932495d94b", "courses/social-studies-grade-4/u05-3/exit-089.md": "6032206bcbef80c4", "courses/social-studies-grade-4/u05-3/exit-090-sources.md": "298725ddd300f4a8", "courses/social-studies-grade-4/u05-3/exit-090-stimulus.md": "f49f313f132bbfb6", "courses/social-studies-grade-4/u05-3/exit-090.md": "572e75ae9bfd119b", "courses/social-studies-grade-4/u05-3/opener.md": "dd48bf8597a1878e", "courses/social-studies-grade-4/u05-3/practice-087.md": "e4e06a31833f9617", "courses/social-studies-grade-4/u05-3/practice-088.md": "c462c57e2a92d27f", "courses/social-studies-grade-4/u05-3/practice-089.md": "8ce25e8d66b7ca23", "courses/social-studies-grade-4/u05-3/practice-090.md": "d114a6a01d6d62b0", "courses/social-studies-grade-4/u05-3/teacher-key.md": "b5d42f05341893c1", "docs/courses/social-studies-grade-4/u05-3.md": "3f51a61507d41f39"}} -->

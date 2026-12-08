@@ -67,6 +67,8 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-E6a, 2: Specific E and G details attributed | _____ | _____ | _____ |
 | s04-E6a, 3: Reasons connect evidence to change and continuity | _____ | _____ | _____ |
 | s04-E6a, 4: Bounded wording. Score claim and source support separately. | _____ | _____ | _____ |
+| s04-E6c, 1: Score the same Q6 paragraph, not a second task: distinct named E and G details | _____ | _____ | _____ |
+| s04-E6c, 2: Each detail supports the argument through reasoning. | _____ | _____ | _____ |
 | s04-E6b, 1: Another audience and an evidence-related need, without personal disclosure. | _____ | _____ | _____ |
 | s04-R79-1, 1: Requests the find location or context; does not treat it as proof of every voyage story. | _____ | _____ | _____ |
 | s04-R79-2, 1: Bounded access consequence. | _____ | _____ | _____ |

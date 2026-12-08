@@ -12,9 +12,9 @@ Name: ____________________
 
 ## Card 1
 
-Separate place tiles: coast, Tlaxcala, Tenochtitlan.
+Location words: inland; coastal.
 
-Order the inland journey labels.
+Circle the word meaning away from the coast.
 
 ________________________________________________________________
 
@@ -22,9 +22,9 @@ ________________________________________________________________
 
 ## Card 2
 
-Actor labels: Tlaxcalteca allies; Mexica defenders; Spanish forces.
+Roles: ally; defender. Actions: helps another force; resists an attack.
 
-Match Mexica defenders to resisting attack.
+Match each action to a role.
 
 ________________________________________________________________
 

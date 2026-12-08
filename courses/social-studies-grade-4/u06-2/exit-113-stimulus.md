@@ -11,6 +11,5 @@ Record B: Massachusetts public events.
 
 Independence declaration: 1776.
 Constitution ratification: February 6, 1788.
-Our region key places Massachusetts in the Northeast.
 
 State: ______  Region: ______  Membership record: ______

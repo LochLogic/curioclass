@@ -17,8 +17,8 @@ Lowell lies beside the Merrimack River in Massachusetts.
 ## S: historical account
 
 Maker: National Park Service. Purpose: explain Lowell's industrial history.
-Workers built canals to power textile machines. Mills and paid work helped the city grow.
-Raw cotton arrived for cloth production. Cloth moved to buyers.
-Enslaved people were forced to produce cotton. People also resisted slavery and sought freedom.
+Waterpower account: Investors chose the Merrimack falls for waterpower. Workers built canals that directed water to textile mills. Mill jobs brought workers and helped Lowell grow. Water provided power, but people, tools and investment were also needed.
+
+Trade and labor context: Cotton came from the South, where enslaved people grew it before the Civil War. Mills made cloth for sale elsewhere. People also resisted slavery and sought freedom.
 
 The accounts establish neither every job nor a real soil zone. They show no exact shipping route.

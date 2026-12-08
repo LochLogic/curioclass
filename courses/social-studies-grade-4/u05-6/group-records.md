@@ -9,17 +9,17 @@ credit: All ours.
 
 All cases are made up. Use one component only. These are teaching records, never the fresh attempt.
 
-Access: a ferry links two workshops.
+Consent and coercion (B, L, I, P): in Source F, mark one word or phrase about force and one about choice.
 
-Sources: two notices independently describe the same closed gate.
+Mechanism and order (A, C, E, F, H, O, T): a ferry links two workshops.
 
-Residence: a new boundary surrounds an unchanged school.
+Sources and claims (D, G, K, Q): two notices independently describe the same closed gate.
 
-Continuity: a dated public garden schedule lists current meetings.
+Effects (J, R): in Source E, mark one place and one group or action.
+
+Written moves (N, M, S, U): Residence: a new boundary surrounds an unchanged school. Continuity: a dated public garden schedule lists current meetings.
 
 Private written move: name the missing evidence in your assigned record.
-
-Error I: in Source F, mark one word or phrase about force and one about choice. Error J: in Source E, mark one place and one group or action.
 
 Evidence: ________________________________________
 

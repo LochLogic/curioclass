@@ -14,7 +14,7 @@ Name: ____________________
 
 The Taíno confederation states that Taíno people are here today.
 
-Choose the time shown: present or vanished.
+Choose the time shown: past or present.
 
 ________________________________________________________________
 
@@ -24,7 +24,7 @@ ________________________________________________________________
 
 The Nahua institute lists instructors teaching Nahuatl today.
 
-Underline the present-time action word.
+Underline the word showing the action happens now.
 
 ________________________________________________________________
 

@@ -28,4 +28,4 @@ __________________________________________________
 __________________________________________________
 
 Question cards: How long was the trip? When did the event happen?
-Evidence cards: route/journey record; dated event record.
+Evidence cards: journey record with departure and arrival times; dated event record.

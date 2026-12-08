@@ -12,7 +12,7 @@ Name: ____________________
 
 ## Card 1
 
-Journal prologue, 1492: Columbus describes keeping a daily voyage account. Later, Las Casas recorded an abstract.
+Journal prologue, 1492: Columbus describes keeping a daily voyage account. Later, Las Casas recorded an abstract (source to check).
 
 Identify the voyage observer rather than the later recorder.
 

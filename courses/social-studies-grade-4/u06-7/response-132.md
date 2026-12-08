@@ -17,13 +17,13 @@ Records: 1920, 1940, 1950.
 
 ![New equal-year line](retry-line.svg)
 
-Place the records. Label the earliest-to-latest span.
+Place the records.
 
 ________________________________________________
 
 ## Public work
 
-A national judge decides a case. A governor leads a state.
+One of the nine national justices decides a case. A governor leads a state.
 A town record dates a bridge repair.
 
 Match the national worker to a building and branch.

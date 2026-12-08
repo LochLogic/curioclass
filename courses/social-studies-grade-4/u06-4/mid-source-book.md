@@ -37,6 +37,4 @@ Locators are generalized; dotted halos are not legal boundaries. Arrows connect 
 
 ## D captions
 
-Anza left Tubac to explore a route in 1774. Tubac and Prescott are settlement sites.
-Navajo homeland, forced confinement and present land locators have different dates and meanings.
-The confinement arrow continues into New Mexico. Bosque Redondo is not inside Arizona.
+Layer 1's arrow ends at Bosque Redondo, in New Mexico, not inside Arizona.

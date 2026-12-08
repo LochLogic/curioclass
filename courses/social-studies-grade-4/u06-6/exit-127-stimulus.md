@@ -7,6 +7,6 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Day 127 held source record
 
-The Washington Monument honors George Washington in the nation's capital.
+The Washington Monument stands in the nation's capital. Its subject is George Washington.
 
 Use the caption and the congressional-status facts taught in class.

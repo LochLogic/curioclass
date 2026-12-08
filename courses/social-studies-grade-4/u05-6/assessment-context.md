@@ -10,7 +10,7 @@ credit: All ours.
 
 Teacher only. Hold all selections until day 102. Read each source context inside its question's minutes. Repeat neutrally when requested. Never explain an inference during the check. The printed response sheet carries only source labels and short questions. The map sheets are separate sources, not extra response pages.
 
-A: Use the new outline arrangement, not the teaching locator. Dated place labels: Louisiana 1803, Oregon 1846, Alaska 1867, Puerto Rico 1898. Mixed method cards may repeat: purchase; agreement; war and treaty cession. Students supply the national parties. The border overlay separates modern outlines from historical claims and the later southern strip. Do not name the events or dates on that overlay.
+A: Use the new outline arrangement, not the teaching locator. Dated place labels: Louisiana, France's claim, 1803; Oregon, 1846; Alaska, Russia's claim, 1867; Puerto Rico, 1898. Mixed method cards may repeat: purchase; agreement with Britain; war with Spain ended by the Treaty of Paris. The border overlay separates modern outlines from historical claims and the later southern strip. Do not name the events or dates on that overlay.
 
 Q8 reserved context, read only in Q8's four minutes: Farmers west of the Appalachians shipped goods along the Mississippi River. New Orleans linked river goods to ocean ships. Leaders sought control of this route. The national claim reached west toward the Rocky Mountains. Settlers gained access, while Native nations faced land loss and forced relocation over time. The Osage Nation records land treaties beginning after the purchase. A national purchase alone does not establish Native consent. These effects unfolded over time; the purchase did not instantly transfer Native ownership.
 

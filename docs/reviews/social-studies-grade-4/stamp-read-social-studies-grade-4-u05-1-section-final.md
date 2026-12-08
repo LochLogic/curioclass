@@ -1,0 +1,43 @@
+STATUS: PASS
+Line: section social-studies-grade-4 5.1 (trusted final read)
+
+I read the section plan docs/courses/social-studies-grade-4/u05-1.md in full, along with every piece in courses/social-studies-grade-4/u05-1/ except the day files: canal-outline, cards-080 to 083, exit-080 to 083 with their stimulus and sources pages, family, growth-map, opener, practice-080 to 083, question-board, record, source-log, teacher-key and timeline. I also looked at the exit images exit81-northeast.png, exit82-line.svg and exit83-route.svg. I judged them against s05.md, the days.csv rows for days 80 to 83, and the items.csv and wrongs.csv rows for s05-X80 to X83 and P80 to P83. The plan agrees with the unit plan on days, kinds, codes, exits, errors, retrieval and owned items (Q1 and Q2, shared). Timings come to 40 minutes on every day. As found, the read was a FAIL with 3 FIRM, and all 3 are fixed: (1) the E80 exit piece printed a "Visitor Case" with a "larger border", which contradicts the plan and s05 ("Harbor Town Display", "new harbor boundary"). The plan also names this case as distinct from unit 1's Visitor Case. (2) The P80-3 evidence card did not match its key. (3) The opener gave a day 102 marking time that contradicts days.csv.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/social-studies-grade-4/u05-1/exit-080.md:9-11 | FIRM | piece contradicts plan and unit plan | Titled "Visitor Case" with "A visitor map shows a larger border". The plan's E80 and s05's E80 are the Harbor Town Display, where a visitor sees only a new harbor boundary. Plan field 11 says this case is distinct from unit 1's Visitor Case (rule 4). | Title is now "Day 80: Harbor Town Display, made up". The text is now "A visitor to the Harbor Town display sees only a new harbor boundary. The display leaves out residents' accounts." (fixed) |
+| courses/social-studies-grade-4/u05-1/practice-080.md:31 | FIRM | key does not match piece | The only duration card said "route/journey record". The key answer is "a record with departure and arrival times", and its wrong answer is "A route without times gives the journey duration" (U). A child who correctly matched the only card offered could be marked U. | The card now reads "journey record with departure and arrival times; dated event record." (fixed) |
+| courses/social-studies-grade-4/u05-1/opener.md:38 | FIRM | contradicts days.csv and s05 | "Day 102 marking takes about sixty minutes for thirty". days.csv day 102 says four minutes per child, 120 for thirty, and that this replaces the shorter estimate. | Now reads "about four minutes a child, 120 minutes for thirty, untested." (fixed) |
+| docs/courses/social-studies-grade-4/u05-1.md:23 | SOFT | stale note | "replace s05's conflicting numerical cells and secure/partial labels": s05 now uses shown, shown with help and not yet seen only. | Delete that clause. |
+| courses/social-studies-grade-4/u05-1/practice-081.md:14 | SOFT | practice given away | The compass prints "West ← School", so P81-1 (direction left) is answered by its picture. It is ungraded retrieval. | Print only the North arrow, as in s05's retrieval. |
+| courses/social-studies-grade-4/u05-1/practice-082.md, cards-082.md | SOFT | practice stimulus missing | P82-2 asks children to classify "the Louisiana treaty label", but no piece prints that label. The NPS Lewis and Clark source is cited but not used. | Add a one-line label to cards-082, for example "Louisiana treaty, 1803: made by France and the United States." |
+| docs/courses/social-studies-grade-4/u05-1.md:104; cards-083.md | SOFT | plan names a piece detail that is missing | Day 83 practice "inspect a single barge-loading step", but no card prints a loading step. | Add a one-line loading-step card or drop the phrase. |
+| courses/social-studies-grade-4/u05-1/source-log.md:10 | SOFT | review fields | Plan field 5 lists "format", which the log omits. | Add a Format field. |
+| courses/social-studies-grade-4/u05-1/exit-083-stimulus.md | SOFT | exit passable by reading labels | The inset labels every stop and "Oneida homelands", so X83-1 is mostly read off the picture. | Accept as designed, or remove the stop labels except the endpoints. |
+
+Counts: 3 FIRM, 6 SOFT.
+
+Items whose printed task or key changed: s05-X80-1 (exit stimulus only; stem and key unchanged), s05-P80-3 (evidence card wording; stem and key unchanged).
+For the layer above: none
+For the layers below: d080.md calls the exit "the made-up visitor case" (lines 35, 48, 60) and should name the Harbor Town display. In d081.md line 34, the read-aloud orientation "Vermont lies between New York and New Hampshire" gives away X81-1. The d081 and d082 materials lines do not list the exit stimulus card as per child, though the first mark goes on it.
+
+Checked:
+- Header, days, kinds, codes, owned items (Q1, Q2 shared) and exits against s05 and days.csv.
+- E80 to E83 stems, answers and wrongs against items.csv and wrongs.csv (they match word for word). Built key block in teacher-key.md, plus the plan's error rows and repair routes.
+- Minutes: each day 40, and 6 public turns x 45 s = 4.5 min.
+- Retrieval tasks for 80 and 81, including the 1650 placement and the 30 km bar answers.
+- Facts: Vermont admitted 1791; Louisiana 1803; Oregon 1846; Alaska 1867; Hawaii and Puerto Rico 1898; Erie Canal 1825; Lake Erie to Hudson route across Oneida homelands; National Road freight wagons over the Alleghenies.
+- Sources: each card and exit has named source links. Living-nation framing, no sacred content, no role play.
+- Family note: English and Spanish, no disclosure asks, and the 18-plus rule.
+- Exit images: the locator does not label Vermont, and the timeline has equal 10-year gaps.
+
+Not checked: day files.
+
+The read found 3 FIRM. Fixed and re-checked:
+1. exit-080.md: title and case text now match the Harbor Town Display.
+2. practice-080.md: the duration evidence card now names departure and arrival times, matching the P80-3 key.
+3. opener.md: the day 102 marking time now matches days.csv (120 minutes for thirty).
+
+Checks: unitplan.py PASS for u05-1.md. plan.py shows no FAIL line naming days 80 to 83 or u05-1, only notes. printday.py check: every check item prints on its day. keypages.py check: 0 lines. gate.py: 0 failing findings against baseline, no "changed upstream" line, and new note lines only. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-4:5.1": {"courses/social-studies-grade-4/u05-1/canal-outline.md": "c3a44e5677378d06", "courses/social-studies-grade-4/u05-1/cards-080.md": "c39a83c58dccd890", "courses/social-studies-grade-4/u05-1/cards-081.md": "897f8bc99405fb44", "courses/social-studies-grade-4/u05-1/cards-082.md": "485ea2eeeb08e41c", "courses/social-studies-grade-4/u05-1/cards-083.md": "18acab760d7caae3", "courses/social-studies-grade-4/u05-1/exit-080-sources.md": "8c2d793f6f4307f8", "courses/social-studies-grade-4/u05-1/exit-080.md": "ac4242b8c44aa29f", "courses/social-studies-grade-4/u05-1/exit-081-sources.md": "f5509cd71f2635ed", "courses/social-studies-grade-4/u05-1/exit-081-stimulus.md": "44a656110f6e47de", "courses/social-studies-grade-4/u05-1/exit-081.md": "35d0eb3795c4dfea", "courses/social-studies-grade-4/u05-1/exit-082-sources.md": "65793ab7ce328087", "courses/social-studies-grade-4/u05-1/exit-082-stimulus.md": "12a7450546a94280", "courses/social-studies-grade-4/u05-1/exit-082.md": "3b74f3c693462286", "courses/social-studies-grade-4/u05-1/exit-083-sources.md": "a7b808189632e9e6", "courses/social-studies-grade-4/u05-1/exit-083-stimulus.md": "6c2cc5e6714603af", "courses/social-studies-grade-4/u05-1/exit-083.md": "7e35c421cee2580e", "courses/social-studies-grade-4/u05-1/family.md": "6d1f07c8b004c2e7", "courses/social-studies-grade-4/u05-1/growth-map.md": "1b9657e14f8cfc7f", "courses/social-studies-grade-4/u05-1/opener.md": "c61c624423b1ea30", "courses/social-studies-grade-4/u05-1/practice-080.md": "e28907620ae04a8e", "courses/social-studies-grade-4/u05-1/practice-081.md": "693982210abc2664", "courses/social-studies-grade-4/u05-1/practice-082.md": "05c85a2aa0d0ddf2", "courses/social-studies-grade-4/u05-1/practice-083.md": "569f0d9adec3db48", "courses/social-studies-grade-4/u05-1/question-board.md": "d12d4488a7937be8", "courses/social-studies-grade-4/u05-1/record.md": "b47b2d25f9ed5f84", "courses/social-studies-grade-4/u05-1/source-log.md": "e52ed7050c9309aa", "courses/social-studies-grade-4/u05-1/teacher-key.md": "b9de456b7b5e7126", "courses/social-studies-grade-4/u05-1/timeline.md": "2ce1ba17fef68d1d", "docs/courses/social-studies-grade-4/u05-1.md": "4eb2013ff16d7d68"}} -->

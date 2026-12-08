@@ -24,6 +24,8 @@ ________________________________________________________________
 
 The museum records Cartier taking Donnacona and other captives to France in 1536.
 
+Made-up notice: a visiting council declares that this land now belongs to its distant king.
+
 Does a land claim by itself establish these people's agreement?
 
 ________________________________________________________________

@@ -24,7 +24,7 @@ ________________________________________________________________
 
 The two bars have different place labels.
 
-Complete one time-and-place sentence about these bars.
+Name Cartier's region from its bar label.
 
 ________________________________________________________________
 

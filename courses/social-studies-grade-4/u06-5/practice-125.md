@@ -21,13 +21,8 @@ ________________________________________________
 
 ________________________________________________
 
-Identify a next-best choice given up in this new allocation.
+Revise the counter groups and label what changes now and later.
 
 ________________________________________________
 
 ________________________________________________
-
-| Actor | Reason | Sells | Buys |
-|---|---|---|---|
-| Inez | ______ | ______ | ______ |
-| Mill | ______ | ______ | ______ |
