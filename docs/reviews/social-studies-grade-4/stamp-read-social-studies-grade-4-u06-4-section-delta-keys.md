@@ -1,0 +1,10 @@
+STATUS: PASS
+RIPPLE: none
+
+The only change is the u06-4 key-teacher answer for M1f. The parent diff is empty. The new answer gives D.C. between Maryland and Virginia on the Potomac, Puerto Rico as dot 3 (west) and the Virgin Islands as dot 5 (east). This matches u06-4/M-ocean.svg (dot 3 at x=125, dot 5 at x=180), items.csv s06-M1f and the s06.md day 120 key ("Potomac capital district, northeastern Caribbean islands"). The plan line u06-4.md:46 points to s06 and the item row for the key, so the plan needs no change. The Shape and wrong (M) are unchanged.
+
+No findings.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-4:6.4": {"courses/social-studies-grade-4/u06-4/M1-locations.md": "de2f7a817de1dd4b", "courses/social-studies-grade-4/u06-4/M2-cards.md": "1be65e03a6570d7e", "courses/social-studies-grade-4/u06-4/atlas-B.md": "fdcf60c507e39c5e", "courses/social-studies-grade-4/u06-4/atlas-C.md": "c66b0d7f219356a0", "courses/social-studies-grade-4/u06-4/atlas-E.md": "ffa6fe6bfb0611a0", "courses/social-studies-grade-4/u06-4/atlas-Local.md": "b4fd0e3f660fad7e", "courses/social-studies-grade-4/u06-4/cards-119.md": "44a40eebf26f80c7", "courses/social-studies-grade-4/u06-4/checklist-119.md": "c5c9cbf788529468", "courses/social-studies-grade-4/u06-4/exit-119-stimulus.md": "cec9769eb1b9edc4", "courses/social-studies-grade-4/u06-4/exit-119.md": "f875f8e1a56bed45", "courses/social-studies-grade-4/u06-4/key-teacher.md": "b3b570653d19761b", "courses/social-studies-grade-4/u06-4/mid-assessment.md": "27b2301c1c4c70ae", "courses/social-studies-grade-4/u06-4/mid-source-book.md": "6b9d3f1cdbe43e16", "courses/social-studies-grade-4/u06-4/northeast-cards.md": "716c3f4d1a29edae", "courses/social-studies-grade-4/u06-4/opener.md": "3a63a6875d9810eb", "courses/social-studies-grade-4/u06-4/practice-119.md": "bcbcf33d4689e9ba", "courses/social-studies-grade-4/u06-4/teacher-key.md": "ed9515258fb6b41b", "docs/courses/social-studies-grade-4/u06-4.md": "e563a15a876f43b4"}} -->
