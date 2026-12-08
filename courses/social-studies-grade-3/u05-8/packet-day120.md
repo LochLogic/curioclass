@@ -7,7 +7,7 @@ credit: ours
 ---
 # End-of-unit sheet: two dossiers
 
-Print two pages for the teacher and a half-page strip for each child. The teacher reads the card a task names, aloud, just before that task. Pencil only. No talk. Every card is made up unless it says real. The key is in key-day120.md.
+Print two pages for the teacher and a half-page strip for each child. The teacher reads the card a task names, aloud, just before that task. Pencil only. No talk. Every card is made up unless it says real; on the Triangular Trade card the trade is real and only the port names are made up. The key is in key-day120.md.
 
 ## Strip: short prompts S1 to S8
 
@@ -17,7 +17,7 @@ Items: [[s05-S1]] [[s05-S2]] [[s05-S3]] [[s05-S4]] [[s05-S5]] [[s05-S6]] [[s05-S
 
 ## Dossier A: Harbor Town Record
 
-Made up, for practice. The law card and the company report card are real.
+Made up, for practice. The law card and the company report card are real. The Triangular Trade card shows a real trade; only its port names are made up.
 
 Card A1. Governor T led a made-up colony. In a hard year, ships from a rival colony sailed near. He ordered a fort built at the harbor.
 Ask: Governor T's card. Why did he make this choice for his colony?
@@ -39,7 +39,7 @@ Card A7. Port Y has a sheltered river mouth. Ships load at its quay. Net makers 
 Ask: Dossier A, Port X caption. Why did Port X grow around a harbor?
 Ask: Dossier A, Port Y caption. Why did Port Y grow around a harbor?
 
-Card A8. The Triangular Trade, a simplified network. The port names are made up: Port M in New England, Port N on the west coast of Africa, Port O on a Caribbean island. Port M to Port N: tools. Port N to Port O, across the Atlantic: enslaved Africans carried by force and sold. Port O to Port M: tobacco grown by enslaved people.
+Card A8. The Triangular Trade, a simplified network, real; only the port names are made up: Port M in New England, Port N on the west coast of Africa, Port O on a Caribbean island. Port M to Port N: rum. Port N to Port O, across the Atlantic: enslaved Africans carried by force and sold. Port O to Port M: sugar and molasses made by enslaved people.
 Ask: The Triangular Trade diagram, port names made up. What happened to people on the Port N to Port O leg?
 
 Card A9. Company report card, real. Edward Waterhouse wrote this report in 1622 for the Virginia Company. It was written to defend the colony. It gives the colony's side, not the voice of every English person. In our words: before 1622, the colonists' houses stood open to Powhatan visitors. The visitors were welcomed at English tables. (Waterhouse, 1622, page 12.)

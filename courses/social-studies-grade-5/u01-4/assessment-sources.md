@@ -28,6 +28,8 @@ Summaries; Easton mediates leaders' complaints.
 
 ![Assessment map](map-assessment.svg)
 
+Colony 2 has two separate parts on the map; both parts are labeled 2.
+
 | Name bank |
 |---|
 | Connecticut |

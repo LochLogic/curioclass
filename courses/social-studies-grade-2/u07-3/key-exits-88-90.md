@@ -15,8 +15,8 @@ Teacher only. Keep apart from the child cards (cards-exits-88-90.md); never hand
 
 - **X88** asks: Invented for practice. Three fact cards from the Alder Ford page: Boats carry vegetables to town. Children fish in the river for supper. The river is long. Finish the claim with two facts that answer the question: The river matters for living in Alder Ford because ___ and ___.
   - Answer: The river matters for living in Alder Ford because boats carry vegetables to town and children fish in the river for supper.
-  - Wrong: The token is on the first card. (error D, a fact taken for a claim)
-  - Wrong: The token is on card 1. (error D, a fact taken for a claim)
+  - Wrong: The river matters because boats carry vegetables to town and the river is long. (error D, a fact that says nothing about living there)
+  - Wrong: The river matters because the river is long and children fish in the river for supper. (error D, a fact that says nothing about living there)
 - **X88b** asks: Say how your claim helps us learn what matters about living there.
   - Answer: Boats carrying vegetables means the river helps people get food.
   - Wrong: Boats carry vegetables. (error D, the fact repeated, with no answer to the question)
