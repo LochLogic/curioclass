@@ -30,19 +30,19 @@ Summaries; Easton mediates leaders' complaints.
 
 | Name bank |
 |---|
-| New Hampshire |
-| Massachusetts |
-| Rhode Island |
 | Connecticut |
-| New York |
-| New Jersey |
-| Pennsylvania |
 | Delaware |
-| Maryland |
-| Virginia |
-| North Carolina |
-| South Carolina |
 | Georgia |
+| Maryland |
+| Massachusetts |
+| New Hampshire |
+| New Jersey |
+| New York |
+| North Carolina |
+| Pennsylvania |
+| Rhode Island |
+| South Carolina |
+| Virginia |
 
 
 New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco.
@@ -57,10 +57,10 @@ Tobacco must mature before frost.
 
 | Meanings box |
 |---|
-| A. servants bound for a term |
-| B. family members work a farm |
-| C. people forced to work under slavery |
-| D. workers earn wages |
+| A. people who agreed to serve a master for a set number of years, often to repay their passage |
+| B. relatives working their own farm or shop |
+| C. people held as property and forced to work without pay, for life |
+| D. workers paid money for each day or week of work |
 
 Open circle: enslaved labor. Symbols show presence.
 

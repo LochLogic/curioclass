@@ -9,7 +9,7 @@ credit: Curio Class original work, CC BY 4.0. Historical summaries credited belo
 # End-of-unit assessment, day 25
 Name: __________________
 How did enslaved and free Africans shape the colonies? How did they seek freedom?
-Use the separate source sheet and teacher-read context.
+Use the separate source sheet. Panels M2, M5 and M6 are printed beside their questions.
 
 ## Side 1, Q1 to Q3
 Map M3 is not to scale. Real voyages varied.
@@ -23,6 +23,8 @@ ________________________________________________
 [[s02-Q1b]]
 
 ________________________________________________
+
+**M2.** 1703: 42 percent of New York City households enslaved someone. Charleston's was higher. These are not all-colony counts.
 
 [[s02-Q1c]]
 
@@ -50,6 +52,8 @@ ________________________________________________
 
 ## Side 2, Q4 to Q9
 
+**M5, work panel.** Thomas Fell's 1770 tailoring notice seeks two skilled enslaved men. Their wages went to their enslavers.
+
 [[s02-Q4a]]
 
 Mark the source sheet.
@@ -61,6 +65,8 @@ ________________________________________________
 [[s02-Q5]]
 
 ________________________________________________
+
+**M6, made-up records.** A service term ended. A grant frees someone now. A court declares someone free. Lawmakers have an unanswered petition.
 
 [[s02-Q6a]]
 

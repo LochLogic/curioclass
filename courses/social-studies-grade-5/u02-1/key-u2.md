@@ -166,8 +166,8 @@ Different supported claims are accepted. Summaries are not quotations.
   - Answer: A: heat, confinement, lack of air, sickness/death. B: denied control of children/property or request for relief. Require relevance.
   - Wrong: A has ships. B has words. (error H, Diagnose only if expressed. A: heat, confinement, lack of air, sickness/death. B: denied control of children/property or request for relief. Require relevance)
 - **Q8b** asks: Write an argument connecting both attributed details to your claim. Use the work panel too.
-  - Answer: Link forced suffering in Falconbridge, petitioning in Felix and skilled contribution in work panel. Accept other supported arguments.
-  - Wrong: They were important because they were important. (error H, Diagnose only if expressed. Link forced suffering in Falconbridge, petitioning in Felix and skilled contribution in work panel. Accept other supported arguments)
+  - Answer: Credit any supported claim that links an attributed A detail, an attributed B detail and the work panel's skilled work through reasoning, for example forced suffering in Falconbridge, petitioning in Felix and skilled tailoring in the work panel.
+  - Wrong: They were important because they were important. (error H, Diagnose only if expressed. Credit any supported claim that links an attributed A detail, an attributed B detail and the work panel's skilled work through reasoning, for example forced suffering in Falconbridge, petitioning in Felix and skilled tailoring in the work panel)
 - **Q9** asks: Explain why this inquiry matters to a local-history curator.
   - Answer: A curator can identify Black contributions and freedom-seeking otherwise omitted.
   - Wrong: It matters because it is important. (error R, Diagnose only if expressed. A curator can identify Black contributions and freedom-seeking otherwise omitted)

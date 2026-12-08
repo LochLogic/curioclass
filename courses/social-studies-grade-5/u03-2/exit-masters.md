@@ -26,9 +26,7 @@ Name: __________________
 
 Name the Act described by each notice.
 
-________________________________________________
-
-________________________________________________
+A: ______ B: ______ C: ______ D: ______ E: ______
 
 Explain why D could cause protest despite cheaper tea.
 

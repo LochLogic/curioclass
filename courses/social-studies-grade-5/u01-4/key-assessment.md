@@ -33,8 +33,8 @@ Use record.md's one descriptive scale, no points.
   - Wrong: All colonies had identical founding aims. (error D, Anticipated pattern, diagnose only if expressed. Correct: Massachusetts Bay enforced conformity; Rhode Island protected peaceful disagreement)
   - Wrong: Religious dissent was protected equally everywhere. (error I, Anticipated pattern, diagnose only if expressed. Correct: Massachusetts Bay enforced conformity; Rhode Island protected peaceful disagreement)
 - **Q2b** asks: Check your retained Penn finding against card 6. Cite your research source.
-  - Answer: Confirm or qualify a supported preface finding; identify Penn, Frame of Government, preface. Laws show limits on equality.
-  - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Confirm or qualify a supported preface finding; identify Penn, Frame of Government, preface. Laws show limits on equality)
+  - Answer: Confirm or qualify a cited finding from the kept day 8 Penn notes (a preface detail, or the II/III council finding); identify Penn, Frame of Government and the section noted. Laws show limits on equality.
+  - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Confirm or qualify a cited finding from the kept day 8 Penn notes (a preface detail, or the II/III council finding); identify Penn, Frame of Government and the section noted. Laws show limits on equality)
 - **Q3** asks: Use card 4. Explain English influence despite other nations' exploration.
   - Answer: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages; other influences remained.
   - Wrong: First arrival alone explains English influence. (error E, Anticipated pattern, diagnose only if expressed. Correct: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages; other influences remained)
