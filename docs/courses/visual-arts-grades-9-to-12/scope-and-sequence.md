@@ -49,7 +49,7 @@ changes none of the frame's units, owned rows or day counts.
 | va-g8-look, va-g8-craft | Grade 8 | Unit 1 (days 3, 9) and unit 2 day 2 (course day 14) | Retrieval (one grade back); the bridge reteaches the techniques for a student new to visual arts, standing in for the readiness check (frame) |
 | va-g8-ideas, va-g8-revise | Grade 8 | Unit 1 (day 10, before its critique), unit 3 day 2 (day 46) | Retrieval |
 | va-g8-design, va-g8-judge | Grade 8 | Unit 4 day 2 (day 82) | Retrieval |
-| va-g8-show, va-g8-museum | Grade 8 | Unit 1 day 9, unit 5 day 2 (day 122) | Retrieval |
+| va-g8-show, va-g8-museum | Grade 8 | Unit 1 day 9 (va-g8-museum), unit 5 day 2 (day 122) | Retrieval |
 | va-g9-ideas, va-g9-judge | Earlier in Level 1 | Unit 4 day 2, unit 5 day 2 | Retrieval (same year) |
 | va-g9 rows (all eight) | Level 1 | Unit 6 days 2 to 4, then day 2 of units 7 to 10 | Retrieval; the unit 6 placement sitting and checklist stand as the readiness check for a student who placed in or skipped a year (frame) |
 | va-g10 rows (all eight) | Level 2 | Unit 11 days 2 to 4, then day 2 of units 12 to 15 | Retrieval; the unit 11 placement stands as readiness |
