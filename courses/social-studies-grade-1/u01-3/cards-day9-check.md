@@ -32,7 +32,7 @@ Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b,
 
 **The photograph.** The teacher's enlarged print of the Group Volunteering photograph, with its caption read aloud (row 9A). It is real and the summary is ours.
 
-The print is shown for interest. E5's key rests on the caption alone (volunteers take a close look on the trail), not on what the print shows.
+The print is shown for interest.
 
 <!-- item: s01-E4 -->
 **E4:** Mark: circle the picture card that shows what belonging to this group means: members looking closely at the trail together, or members who all look the same.
@@ -44,9 +44,9 @@ The print is shown for interest. E5's key rests on the caption alone (volunteers
 **E4c:** Mark: draw a useful rule for this group, then set it beside the purpose card that gives its reason: everyone can hear and learn, or the plants we keep stay safe.
 
 <!-- item: s01-E5 -->
-**E5:** Mark: draw two volunteers on the caption card, then draw a line from each to the task card that tells how that volunteer helps: shows a plant, looks closely to learn, or points out a plant to another.
+**E5:** (Non-native species: plants that came from far away.) Mark: draw two volunteers on the caption card, then draw a line from each to the task card that tells how that volunteer helps: builds a fence, looks closely to learn, or drives a park truck.
 
-**Caption card and task cards:** the caption, "Group volunteers take a close look at non-native species in the Coastal Trail.", over an empty box for two drawn volunteers; three task cards, each with a small picture: shows a plant (a hand holding up a leaf), looks closely to learn (a face with a magnifying glass over a plant), points out a plant to another (one figure pointing at a plant beside a second figure).
+**Caption card and task cards:** the caption, "Group volunteers take a close look at non-native species in the Coastal Trail.", with the gloss read after it, (non-native species: plants that came from far away), over an empty box for two drawn volunteers; three task cards, each with a small picture: builds a fence (a hammer and a fence post), looks closely to learn (a face with a magnifying glass over a plant), drives a park truck (a small truck).
 
 **The invented park case (row 9B).** Read it aloud once for E6 and again for E7. Say first: "This is made up."
 

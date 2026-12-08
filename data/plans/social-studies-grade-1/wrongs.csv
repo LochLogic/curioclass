@@ -30,6 +30,7 @@ s01-E3b,My job is just wearing the helper badge.,,,H,a badge in place of what th
 s01-E4,Circles the members who all look the same.,,,D,appearance defines membership
 s01-E4c,Draws a boss pointing and sets it beside no purpose card.,,,B,a rule with no purpose
 s01-E5,Joins one volunteer to a card and leaves the other with none.,,,C,the other member's contribution is left out
+s01-E5,Joins a volunteer to builds a fence or drives a park truck.,,,E,"a task the caption does not give, in place of what the caption says"
 s01-E6,Joins the worker to every card.,,,C,the other members' contributions are left out
 s01-E7b,Circles Sam and Noor.,,,C,the person in charge is mixed up with the volunteers
 s01-E8,Groups are good because I like them.,,,E,a preference with no detail from the sources
@@ -101,8 +102,9 @@ s03-E5,First the streets were clean. Then Addams was born.,,,C,events out of ord
 s03-E5,Addams did it all alone and made the streets clean.,,,D,one person given all the credit and a result the summary does not state
 s03-E6,What is your favorite color?,,,E,a preference question in place of a question about what was done
 s03-E6,Did you like Hull House?,,,E,a liking question about the house
-s03-E7,I like blue.,,,M,a reply that does not answer the question asked
-s03-E7,Says the partner's question again and gives no answer.,,,M,a question repeated and the partner's question left unanswered
+s03-E7,Do you like the color blue?,,,E,a liking question in place of a question about the explanation
+s03-E7b,I like blue.,,,M,a reply that does not answer the question asked
+s03-E7b,Says the partner's question again and gives no answer.,,,M,a question repeated and the partner's question left unanswered
 s04-X32,The loudest member picks.,,,Q,the loudest voice allowed to decide for everyone
 s04-X32,"They vote at once, because talking never helps.",,,R,talking taken never to end a disagreement
 s04-X33,Both are elections.,,,A,a vote on a matter taken for an election
@@ -146,7 +148,7 @@ s04-E9,"Government is only one person, so a captain is a government.",,,K,one pe
 s04-E10,Government is only the council leader.,,,K,one official taken to be the whole government
 s04-E11,A toy shop.,,,S,a shop taken for a government good
 s04-E11,A neighbor's swing.,,,S,a family's thing taken for a government good
-s04-E12,The rubbish workers sell toys.,,,S,selling taken for a government service
+s04-E12,The trash workers sell toys.,,,S,selling taken for a government service
 s04-E13,The bridge appears for free.,,,L,a public good taken to cost nothing
 s04-E13,Nobody pays for it.,,,L,a public good taken to cost nothing
 s04-E14,Only people who vote belong.,,,N,belonging taken to need voting
@@ -157,6 +159,7 @@ s04-E17,Choose Nell because I like Nell.,,,F,a preference in place of a deed
 s04-E17,Re-elect Nell because everybody says so.,,,F,a say-so in place of a deed
 s04-E18,Nell is great because everybody says so.,,,F,a say-so in place of why the deed matters
 s04-E18,I like Nell.,,,F,a preference in place of why the deed matters
+s04-E18,That is why I choose Nell again.,,,F,the choice said again with no reason why the deed matters
 s05-X44,Circles the side view of one shelf.,,,N,a side view taken for a map of the room
 s05-X44,"The map is the room, you can sit on it.",,,A,the map taken to be the place itself
 s05-X45,Circles the pond: a circle is a pond because it is round.,,,B,a shape taken to mean the same on every map

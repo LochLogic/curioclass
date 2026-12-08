@@ -16,7 +16,7 @@ For asking and answering about a partner's explanation. Four large cards with a 
 - **So what changed?** (a before and an after)
 - **Who helped?** (two figures side by side)
 
-**Day 30 strip, for the Addams summary only:** two cards the summary can answer, **Who did the group help?** (two figures side by side) and **What did the group start?** (a house with an open door). The four cards above are not used on day 30.
+**Day 30 strip, for the Addams summary only, handed out only after item 4 (s03-E6) is answered and collected:** two cards the summary can answer, **Who did the group help?** (two figures side by side) and **What did the group start?** (a house with an open door). The four cards above are not used on day 30.
 
 ## How a pair uses them
 
