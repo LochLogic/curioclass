@@ -7,7 +7,7 @@ credit: ours; every case is made up
 ---
 # Day 40 packet: the observation (read aloud, closed until day 40)
 
-Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Show and read each card when its questions come up, and again when asked. Give the tally questions before showing Nell's term record, and give the two questions about a mayor's term before reading case 3. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written.
+Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Read every card aloud once during the directions, and show and read it again when its item comes up or when asked. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written unless the day 34 class election was seven and four; then use eight and five, and update the marks and key.
 
 ## Case 1: the nature-display group
 
@@ -27,10 +27,10 @@ A made-up town with a council table, a narrow bridge and workers emptying trash 
 
 ## The four item sheets
 
-1. **Item 1 sheet.** The tally picture. Circle the winner. Circle the group that held an election. Pointing, drawing and dictation count for the spoken parts.
-2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote.
-3. **Item 3 sheet.** Two office pictures to match to their jobs; the town card with a circle for a good and a circle for a service.
-4. **Item 4 sheet.** Circle one: vote for Nell again or vote for someone else. Write, draw or tell your choice, a reason from Nell's record and a last thought.
+1. **Item 1 sheet.** The tally picture. Circle the winner. Circle the group that held an election. Pointing, drawing and dictation count for the spoken parts. Collect every item 1 sheet before group 1 is heard.
+2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote: a child telling the two counters, a child with a finger on their lips, or a thumbs-up beside the extra vote.
+3. **Item 3 sheet.** Two office pictures, the President and the governor, and three job pictures: leads the country, leads the work of the state, drives the school bus. Draw a line from each office to its job.
+4. **Item 4 sheet.** Circle one, printed on the student page's line 6, each with a picture: vote for Nell again (Nell's name card) or vote for someone else (a blank name card). Draw one thing in Nell's record that helped you decide. Then draw or dictate a last thought: why does that deed matter?
 
 ## Record sheet
 

@@ -1,0 +1,37 @@
+STATUS: PASS
+Line: section social-studies-grade-1 3.3 (trusted final read)
+
+Read cold: the section plan docs/courses/social-studies-grade-1/u03-3.md in full and its nine pieces in courses/social-studies-grade-1/u03-3/ (cards-exit-31, cards-exits-27-29, cards-fresh-tries, cards-pair-questions, cards-repairs, frame-claim-reason-closing, opener, packet-day30, story-lost-coats), against s03.md (field 5 in full), days.csv days 27 to 31 (day 30 check_min) and items.csv s03-X27 to s03-X31c and s03-E1 to s03-E7b. Minutes fit: 27 (5+2+7+5+7+4), 28 (5+2+7+7+5+4), 29 (5+2+11+8+4, six dictations at 1.5 minutes = 9), 30 (5+14+11, as check_min), 31 (5+10+10+5). The Addams summary matches the unit plan's word for word and is labeled a modern summary; the two invented cases match. As found: three plan exits did not match the cards and data (E28, E29's spoken ask, E31 missing its quality and action asks); day 30 scored a child who dictated beyond the fourth as "shown with help" and let day 31 finish items scored only at the day 30 sitting; and the day 30 packet's item 2 sheet left out s03-E3's ask, which unit item 2 requires. Five FIRM, fixed.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/social-studies-grade-1/u03-3.md:37 | FIRM | plan against piece and data | E28 is a choir leader choosing a song; the exit card and s03-X28 are a cooking-club leader choosing a recipe. | Done: "an invented cooking-club leader asks the quieter members for ideas before choosing a recipe." |
+| docs/courses/social-studies-grade-1/u03-3.md:38 | FIRM | plan against piece and data | E29's spoken ask, named as s03-X29b, read "Say a closing that goes back to The leader was fair"; the data and card ask for a last sentence back to the child's own claim. | Done: spoken and answer copied from s03-X29b. |
+| docs/courses/social-studies-grade-1/u03-3.md:39 | FIRM | plan against piece and data; goal unchecked | E31 had only the order ask; s03-X31b and s03-X31c (name a quality; name an action) are on the card and carry day 31's MA.1.T1.4. | Done: both asks, answers and errors (H, Q) added. |
+| docs/courses/social-studies-grade-1/u03-3.md:103 | FIRM | unfair scoring; contradicts the unit plan | A fifth or later child needing dictation was "marked shown with help" or finished on day 31; s03.md assesses content apart from handwriting and scores items 2 and 4 only from the day 30 sitting. | Done: "any further child dictates to a helper who writes only the child's words. A scribe alone is not help: content is scored apart from handwriting, and items 2 and 4 only from this sitting." |
+| courses/social-studies-grade-1/u03-3/packet-day30.md:33 | FIRM | piece missing an item | The item 2 sheet asked only for the frame; s03-E3 (one quality all three leaders show, with an action of each), required by unit item 2 and printed on day 30, was absent. | Done: added s03-E3's stem as printed in items.csv before the frame. |
+| docs/courses/social-studies-grade-1/u03-3.md:104 | SOFT | layer above | Item 4's exchange: six pairs heard on day 30, four on day 31, about twenty children in all; s03.md has five groups of six on day 30 (15 minutes). The plan follows days.csv (Item 4 11). | None here; see "For the layer above". |
+| courses/social-studies-grade-1/u03-3/cards-exit-31.md:16 | SOFT | two asks in one | The second spoken ask joins s03-X31b and s03-X31c in one sentence. | Ask them as two questions. |
+| courses/social-studies-grade-1/u03-3/cards-fresh-tries.md:30 | SOFT | near-copy of the exit | Day 31's fresh try (a leader asks a quiet member, then changes a plan) is close to E31 (hears a worry, changes a route) the same day. | Use a fresh-try case with a different action. |
+| docs/courses/social-studies-grade-1/u03-3.md:38 | SOFT | every child marks | E29's mark is for "the other twenty-four"; s03.md says every child marks. | Let the six mark the card after dictating. |
+| courses/social-studies-grade-1/u03-3/packet-day30.md:34 | SOFT | item 3 wording | Item 3 sheet omits unit item 3's "Explain how that helped neighbors". | Add "Explain how that helped neighbors." |
+
+Counts: 5 FIRM, 5 SOFT.
+
+Items whose printed task or key changed: s03-E3 (its task now printed in packet-day30.md; wording copied from items.csv, key unchanged).
+For the layer above: (1) Day 30 item 4: s03.md field 5 (five groups of six, three minutes each, scribing 10 minutes) against days.csv day 30 check_min "Items 1 to 3 14; Item 4 11"; set check_min to "Orient 5; Items 1 to 3 10; Item 4 15", or change s03.md to about twenty heard by day 31 with the rest "not yet seen". (2) s03.md field 5 day 28 exit is a choir leader choosing a song; items.csv s03-X28 is a cooking-club leader choosing a recipe (and u03-2's day 26 repair already uses a choir); bring the unit plan to the data. (3) s03.md day 29 spoken "Say a closing that goes back to The leader was fair" against s03-X29b; align. (4) s03-E3 (unit 3.2) and s03-E6 (unit 3.1) against s03.md's "3.3 owns items 2 to 4"; align the unit column or the unit plan.
+For the layers below: d030.md line 27 still says a further child "finishes on day 31"; drop it so items 2 and 4 are scored only from day 30 (it already says a scribe alone is not help).
+
+Checked:
+- Days 27 to 31 against days.csv and s03.md: goals, kinds, codes, check_min, model covering on day 29, models covered on day 30, day 31 groups A, F, G; B, H, I; C, D; E, M.
+- Exits E27, E28, E29, E31 and items E1 to E7b against items.csv, the cards and the packet; keys credit every defensible quality; partial credit for a claimed result in item 3.
+- The Addams summary and invented cases against s03.md word for word; labels; no Addams before day 30.
+- Safety and sensitivity: no family or home questions; Hull House neighbors told in the summary's words; access and dictation.
+- Minutes for about 30 children; dictation and hearing arithmetic.
+- unitplan.py, plan.py, printday.py, keypages.py, gate.py.
+Not checked: day files (d030.md opened only to confirm where s03-E3 prints).
+
+The read found 5 FIRM. Fixed and re-checked: 1. u03-3.md:37, E28 to the cooking club. 2. u03-3.md:38, E29 spoken to s03-X29b. 3. u03-3.md:39, E31 gains the quality and action asks. 4. u03-3.md:103, dictation is not "help" and items 2 and 4 score only on day 30. 5. packet-day30.md:33, s03-E3's ask added to the item 2 sheet.
+Checks: unitplan.py PASS for u03-3.md; plan.py lines for u03-3.md are the four baseline "shape-note" lines (days 27, 28, 29, 31), unchanged; printday.py "every check item prints on a page of its own day"; keypages.py 0 lines; gate.py against baseline: 0 failing findings, no "changed upstream" line. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-1:3.3": {"courses/social-studies-grade-1/u03-3/cards-exit-31.md": "6b43635eb5260eb2", "courses/social-studies-grade-1/u03-3/cards-exits-27-29.md": "f398ad883e5117ea", "courses/social-studies-grade-1/u03-3/cards-fresh-tries.md": "4be0076e51ac6395", "courses/social-studies-grade-1/u03-3/cards-pair-questions.md": "1d91b28471117e2e", "courses/social-studies-grade-1/u03-3/cards-repairs.md": "ab9410c32156f090", "courses/social-studies-grade-1/u03-3/frame-claim-reason-closing.md": "18edfea6a1148900", "courses/social-studies-grade-1/u03-3/opener.md": "f82669279dd6f1d2", "courses/social-studies-grade-1/u03-3/packet-day30.md": "a90f9aab798fe7b9", "courses/social-studies-grade-1/u03-3/story-lost-coats.md": "120ba7440b4f8d9d", "docs/courses/social-studies-grade-1/u03-3.md": "0c7b67427842518f"}} -->

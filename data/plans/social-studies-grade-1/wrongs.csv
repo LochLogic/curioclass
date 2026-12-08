@@ -8,26 +8,31 @@ s01-X2,Shows the geography card.,,,F,a place word in the question taken for the 
 s01-X2,Shows the history card.,,,F,a subject chosen from a word with no idea behind it
 s01-X2b,The hallway.,,,F,a place name with no link to before
 s01-X2b,The wall.,,,F,a place name with no link to before
-s01-X3,Matching shirts make the group.,,,D,looking alike is taken for belonging
-s01-X3,They all look the same.,,,D,looking alike is taken for belonging
-s01-X4,Because a grown-up says.,,,B,a command with no purpose
+s01-X3b,Matching shirts make the group.,,,D,looking alike is taken for belonging
+s01-X3b,They all look the same.,,,D,looking alike is taken for belonging
+s01-X3,Circles the people in matching shirts.,,,D,looking alike is taken for belonging
+s01-X4b,Because a grown-up says.,,,B,a command with no purpose
+s01-X4,Circles the grown-up pointing.,,,B,a command with no purpose
 s01-X5,Keep it in the cupboard.,,,I,a rule that keeps members out of the telescope
 s01-X5,Because it is a rule.,,,I,no reason tied to joining
-s01-X6,The guide is the one who matters.,,,C,only the leader contributes
-s01-X6,The guide.,,,C,only the leader contributes
-s01-X7,The greeter points.,,,C,names only the person in charge
+s01-X6b,The guide is the one who matters.,,,C,only the leader contributes
+s01-X6b,The guide.,,,C,only the leader contributes
+s01-X6,Circles the guide leading while two children only watch.,,,C,only the leader contributes
+s01-X7b,The greeter points.,,,C,names only the person in charge
+s01-X7,Circles the greeter pointing while two children only watch.,,,C,only the person in charge is seen as doing a job
 s01-X8,The counter wears a badge.,,,H,a job title or badge in place of what the duty does
 s01-X8,He is the counter.,,,H,a title with no action
 s01-X10,Keep voices low.,,,I,a rule card with no reason
-s01-X10,Is it fun?,,,G,a question that needs no fact to find
-s01-E1,"History, because it is a long question.",,,F,a subject label with no idea that fits
-s01-E2,Is field day fun? Do I like it?,,,G,preference questions that need no supporting information
-s01-E3,My job is just wearing the helper badge.,,,H,a badge in place of what the duty does
-s01-E4,They all look the same.,,,D,appearance defines membership
-s01-E4,Do whatever the boss says.,,,B,a rule with no purpose
-s01-E5,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
-s01-E6,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
-s01-E7,The volunteers are the bosses.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
+s01-X10b,Is it fun?,,,G,a question that needs no fact to find
+s01-E1,Circles history and prices.,,,F,a subject label with no idea that fits
+s01-E2,Circles Is field day fun?,,,G,preference questions that need no supporting information
+s01-E3b,My job is just wearing the helper badge.,,,H,a badge in place of what the duty does
+s01-E4,Circles the members who all look the same.,,,D,appearance defines membership
+s01-E4c,Draws a boss pointing and sets it beside no purpose card.,,,B,a rule with no purpose
+s01-E5,Joins one volunteer to a card and leaves the other with none.,,,C,the other member's contribution is left out
+s01-E5,Joins a volunteer to builds a fence or drives a park truck.,,,E,"a task the caption does not give, in place of what the caption says"
+s01-E6,Joins the worker to every card.,,,C,the other members' contributions are left out
+s01-E7b,Circles Sam and Noor.,,,C,the person in charge is mixed up with the volunteers
 s01-E8,Groups are good because I like them.,,,E,a preference with no detail from the sources
 s02-X11,Both wind pictures on one square.,,,A,both pictures placed on one date
 s02-X11,It is windy every day in November.,,,G,two noted dates are taken for every day
@@ -42,8 +47,8 @@ s02-X15,"The lunch menu, because I like it.",,,D,a liking in place of what the s
 s02-X15,A photograph of another school's yard shows ours.,,,J,another school's record taken for ours
 s02-X16,Nothing stayed the same.,,,E,no continuing feature found
 s02-X16,Every school changed in this way.,,,K,two drawings taken for all schools
-s02-X17,"The photograph, because I like it.",,,M,a liking with no link to lessons
-s02-X17,Cedar's photograph shows our gate.,,,J,another school's record taken for ours
+s02-X17b,"The photograph, because I like it.",,,M,a liking with no link to lessons
+s02-X17,The recording is circled.,,,D,"a source that tells about lessons, not one that shows the gate"
 s02-X19a,Both repair pictures on one square.,,,A,both pictures placed on one date
 s02-X19a,Every day.,,,G,two noted dates are taken for every day
 s02-X19b,"The photograph card, because it is on paper.",,,C,a letter taken for a photograph because it is on paper
@@ -97,13 +102,14 @@ s03-E5,First the streets were clean. Then Addams was born.,,,C,events out of ord
 s03-E5,Addams did it all alone and made the streets clean.,,,D,one person given all the credit and a result the summary does not state
 s03-E6,What is your favorite color?,,,E,a preference question in place of a question about what was done
 s03-E6,Did you like Hull House?,,,E,a liking question about the house
-s03-E7,I like blue.,,,M,a reply that does not answer the question asked
-s03-E7,Says the partner's question again and gives no answer.,,,M,a question repeated and the partner's question left unanswered
+s03-E7,Do you like the color blue?,,,E,a liking question in place of a question about the explanation
+s03-E7b,I like blue.,,,M,a reply that does not answer the question asked
+s03-E7b,Says the partner's question again and gives no answer.,,,M,a question repeated and the partner's question left unanswered
 s04-X32,The loudest member picks.,,,Q,the loudest voice allowed to decide for everyone
 s04-X32,"They vote at once, because talking never helps.",,,R,talking taken never to end a disagreement
 s04-X33,Both are elections.,,,A,a vote on a matter taken for an election
-s04-X33,Friends should get extra votes.,,,I,extra votes for some voters
-s04-X33,It is fair if the chair is kind.,,,I,a kind chair taken to excuse unequal votes
+s04-X33b,Friends should get extra votes.,,,I,extra votes for some voters
+s04-X33b,It is fair if the chair is kind.,,,I,a kind chair taken to excuse unequal votes
 s04-X34,Private means nobody counts it.,,,B,private marking taken for a secret count
 s04-X34,"Say nothing, because disagreeing is not allowed.",,,J,accepting a result taken to forbid disagreement
 s04-X35,The governor is in charge of a city.,,,M,the governor placed over the wrong place
@@ -125,24 +131,24 @@ s04-X41,Keep the leader because the leader is nice.,,,O,popularity taken to canc
 s04-E1,Lio wins because I like that name.,,,T,"a name chosen by liking, not the higher total"
 s04-E1,Lio wins because the name is first.,,,T,"a name chosen by position, not the higher total"
 s04-E2,Both votes are elections.,,,A,a vote on a matter taken for an election
-s04-E3,The loudest person chooses.,,,Q,the loudest voice allowed to decide
-s04-E3,"Voting is always the best way, so skip talking.",,,H,voting taken always to beat agreement
-s04-E3,"Talking always settles it, so no vote is ever needed.",,,R,talking taken always to end a difference
+s04-E3b,The loudest person chooses.,,,Q,the loudest voice allowed to decide
+s04-E3b,"Voting is always the best way, so skip talking.",,,H,voting taken always to beat agreement
+s04-E3b,"Talking always settles it, so no vote is ever needed.",,,R,talking taken always to end a difference
 s04-E4,Secret means nobody counts it.,,,B,private marking taken for a secret count
 s04-E5,The captain's friends get an extra vote.,,,I,extra votes for some voters
 s04-E5,Older members get two votes.,,,I,extra votes for some voters
 s04-E6,We must never question the count.,,,J,accepting a result taken to forbid questioning
 s04-E6,The winner can do anything now.,,,C,winning taken to permit any order
-s04-E7,Keep quiet about the extra vote.,,,J,questioning an unfair count taken to be forbidden
-s04-E7,An extra vote for a friend is fine.,,,I,extra votes for some voters
-s04-E8,The governor leads every country.,,,M,an office placed over the wrong place
-s04-E8,The bus driver and the librarian are elected offices.,,,D,hired helpers taken for elected offices
+s04-E7,Circles the child with a finger on their lips.,,,J,questioning an unfair count taken to be forbidden
+s04-E7,Circles the thumbs-up beside the extra vote.,,,I,extra votes for some voters
+s04-E8,Joins the governor to leads the country and the President to the state.,,,M,an office placed over the wrong place
+s04-E8,Joins an office to drives the school bus.,,,D,a hired helper's job taken for an elected office's
 s04-E9,A captain rules the country.,,,M,an office placed over the wrong place
 s04-E9,"Government is only one person, so a captain is a government.",,,K,one person taken to be the whole government
 s04-E10,Government is only the council leader.,,,K,one official taken to be the whole government
 s04-E11,A toy shop.,,,S,a shop taken for a government good
 s04-E11,A neighbor's swing.,,,S,a family's thing taken for a government good
-s04-E12,The rubbish workers sell toys.,,,S,selling taken for a government service
+s04-E12,The trash workers sell toys.,,,S,selling taken for a government service
 s04-E13,The bridge appears for free.,,,L,a public good taken to cost nothing
 s04-E13,Nobody pays for it.,,,L,a public good taken to cost nothing
 s04-E14,Only people who vote belong.,,,N,belonging taken to need voting
@@ -151,8 +157,9 @@ s04-E15,Only people who vote belong.,,,N,belonging taken to need voting
 s04-E16,A leader stays forever.,,,O,a leader taken to keep office forever
 s04-E17,Choose Nell because I like Nell.,,,F,a preference in place of a deed
 s04-E17,Re-elect Nell because everybody says so.,,,F,a say-so in place of a deed
-s04-E18,I choose Nell because everybody says Nell is great.,,,F,a say-so in place of a deed from the record
-s04-E18,I choose Nell because I like Nell.,,,F,a preference in place of a deed from the record
+s04-E18,Nell is great because everybody says so.,,,F,a say-so in place of why the deed matters
+s04-E18,I like Nell.,,,F,a preference in place of why the deed matters
+s04-E18,That is why I choose Nell again.,,,F,the choice said again with no reason why the deed matters
 s05-X44,Circles the side view of one shelf.,,,N,a side view taken for a map of the room
 s05-X44,"The map is the room, you can sit on it.",,,A,the map taken to be the place itself
 s05-X45,Circles the pond: a circle is a pond because it is round.,,,B,a shape taken to mean the same on every map
@@ -179,12 +186,14 @@ s05-X55,"Token on the clinic to the right of the well, because the page right fe
 s05-X55,It matters because it matters.,,,K,a reason with no clue from the record
 s05-E1,Every line on any map is a road.,,,B,one line shape taken to mean the same on every map
 s05-E1,"The double line is a road, like every line.",,,B,a symbol read without this map's key
+s05-E1b,"The line is a river, because rivers are long lines.",,,B,a symbol read without this map's key
 s05-E2,The squares are tiny real buildings.,,,A,a symbol taken for the real thing
 s05-E2,The map is the place itself.,,,A,the map taken to be the place
 s05-E3,A continent is a country.,,,D,a continent taken to be a country
 s05-E3,A continent is a state.,,,D,a continent taken to be a political place
-s05-E4,An ocean is a big lake.,,,E,an ocean taken for a lake
-s05-E4,An ocean is a river.,,,E,an ocean taken for a river
+s05-E4,Circles a continent as the ocean.,,,E,land taken for an ocean
+s05-E4b,An ocean is a big lake.,,,E,an ocean taken for a lake
+s05-E4b,An ocean is a river.,,,E,an ocean taken for a river
 s05-E5,The lake is a mountain.,,,E,feature names taken as interchangeable
 s05-E5,"The river and the lake are the same, both blue.",,,E,two water features taken as one
 s05-E6,"A globe has no cities, only land and water.",,,I,a globe taken to have no human places
@@ -213,8 +222,8 @@ s05-E17,I added a pond because parks have ponds.,,,P,a feature added that the pl
 s05-E17,"It is my favorite place, with no water.",,,P,a drawing not checked against the photographs
 s05-E18,This star is the park here and a dog there.,,,O,one symbol given two meanings
 s05-E18,These are just my favorite things.,,,O,marks with no place or symbol meaning
-s05-E19,North is the top of the paper.,,,C,north taken as the page top
-s05-E19,"The gate is on the right, so it is east.",,,C,east taken from the page right
+s05-E19,North is the top of the paper (said of a map whose arrow points to a side or down).,,,C,"north taken as the page top while the child's arrow points another way; when the arrow points up, this is full credit"
+s05-E19,"The gate is on the right, so it is east (said of a map whose arrow does not point up).",,,C,"east taken from the page right while the child's arrow points another way; when the arrow points up, this is full credit"
 s05-E20,Cities are there because cities are there. That is my reason.,,,T,a claim repeated as its own reason
 s05-E20,Every city grew because of a bridge.,,,U,one cause taken for every city
 s05-E20,Reed grew because people like shops.,,,K,an opinion in place of a clue from the record
@@ -266,41 +275,44 @@ s06-X68,Circles a decoration.,,,D,a symbol taken for decoration
 s06-X68,Circles the river.,,,D,a symbol taken for the place it stands beside
 s06-X68b,They all greet the same.,,,C,belonging taken to need sameness
 s06-X68b,I like the bridge.,,,G,a preference taken for evidence
-s06-E1,Everyone in Japan lives in snow.,,,A,one picture taken to show a whole country
-s06-E1,Both signs are in the same language.,,,,two signs read as one: look at the writing again
-s06-E2,B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
+s06-E1,Boxes the snow in A as a thing people do or use.,,,I,a natural feature taken for something people do or use
+s06-E1,Joins both signs to the same language card.,,,,two signs read as one: look at the writing again
+s06-E2,Circles no for B: B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
 s06-E3,Circles yes.,,,A,one picture taken to show everyone
 s06-E3,Everyone in Japan lives in snow and eats the same food.,,,A,one picture taken to show a whole country
-s06-E4,Japanese writing is weather.,,,I,something people learned taken for a natural feature
-s06-E4,Circles the snow as a cultural feature.,,,I,a weather feature taken for something people made
-s06-E4,Singapore is farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
-s06-E5,Snow makes everyone speak Japanese.,,,B,weather taken as the cause of a language
+s06-E4,Marks an X on the rain in B as the cultural feature.,,,I,a weather feature taken for something people made
+s06-E4,Marks an X on the snow as a cultural feature.,,,I,a weather feature taken for something people made
+s06-E4,Circles Singapore as farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
+s06-E5,Draws a line from the snow to the Japanese sign.,,,B,weather taken as the cause of a language
 s06-E5,Circles the sign as an environmental feature.,,,I,something people made taken for a natural feature
-s06-E6,The flag is a decoration.,,,D,a symbol taken for decoration
-s06-E6,The flag is cloth on a pole.,,,D,a name taken for the meaning
+s06-E6,Circles the school yard.,,,,"the setting circled, not the flag: look at the flag again"
+s06-E6b,The flag is a decoration.,,,D,a symbol taken for decoration
+s06-E6b,The flag is cloth on a pole.,,,D,a name taken for the meaning
 s06-E7,An eagle is just a bird.,,,D,a name taken for the meaning
 s06-E7,The olive branch is a decoration.,,,D,a detail taken for decoration
 s06-E8,Circles any house.,,,D,a name taken for the meaning
 s06-E8,It is any white house.,,,D,a name taken for the meaning
 s06-E9,The statue proves everyone was welcomed.,,,K,an ideal of welcome taken for equal treatment
 s06-E9,The torch is just a light.,,,D,a name taken for the meaning
-s06-E10,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
-s06-E11,People who stay silent do not belong.,,,E,saying the Pledge taken for belonging
+s06-E10,Circles the eagle.,,,,the picture taken for the words: look at the banner again
+s06-E10b,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
+s06-E10b,Circles the crowd all thinking the same thought.,,,C,belonging taken to need identical beliefs
+s06-E11,Circles yes: someone must say the Pledge to belong.,,,E,saying the Pledge taken for belonging
 s06-E11,Circles a song.,,,,"a phrase matched to the wrong picture: read the phrase card again, no letter"
-s06-E12,I recognize the tune but cannot explain the words.,,,D,recognition taken for meaning
-s06-E12,Both songs mean everyone must sing.,,,E,singing taken for belonging
-s06-E13,I recognize the tune but cannot explain the words.,,,D,recognition taken for meaning
-s06-E13,The song just says flag.,,,D,a name given with no detail
-s06-E14,"They all speak English, so they belong.",,,C,belonging taken to need one language
-s06-E14,I like Willow Town.,,,G,a preference taken for evidence
-s06-E15,The Constitution alone shows both unity and diversity.,,,M,one detail taken to show both sides
+s06-E12,"Matches the tune and title, then circles the flag.",,,D,recognition taken for meaning
+s06-E12,Circles people singing.,,,E,singing taken for belonging
+s06-E13,Circles America the Beautiful.,,,,"the tune not yet told apart: hum both again, title cards showing"
+s06-E13b,Circles the flag pinned on a wall as a decoration.,,,D,a symbol taken for decoration
+s06-E14,Circles the languages as what unites them.,,,C,belonging taken to need one language
+s06-E14,Draws a heart for liking Willow Town and circles no detail.,,,G,a preference taken for evidence
+s06-E15,Circles the Constitution as what shows they are different.,,,M,one detail taken to show both sides
 s06-E16,"I like the picture, which proves my claim.",,,G,a preference taken for evidence
 s06-E16,The Constitution alone shows both unity and diversity.,,,M,one detail taken to show both sides
 s06-E16,"They all speak English, so they belong.",,,C,belonging taken to need sameness
-s07-X69,"Only citizens have rights, so Sol has none.",,,N,rights taken to need citizenship
-s07-X69,Sol cannot help because Sol is not a citizen.,,,A,belonging taken to need citizenship
-s07-X69,Omar became a citizen because he helped the most.,,,F,helping taken to earn citizenship
 s07-X69,Circles Mia.,,,,born here taken for became one later: read the cards again
+s07-X69b,"Only citizens have rights, so Sol has none.",,,N,rights taken to need citizenship
+s07-X69b,Sol cannot help because Sol is not a citizen.,,,A,belonging taken to need citizenship
+s07-X69b,Omar became a citizen because he helped the most.,,,F,helping taken to earn citizenship
 s07-X70,Circles the favorite color card.,,,M,a preference taken for a problem
 s07-X70,What is your favorite color?,,,M,a preference question taken for a fact to find out
 s07-X70,Who forgot their boots?,,,,a guess that names a person: a problem is a place or a thing
@@ -321,7 +333,7 @@ s07-X76,Places the posts painted card first.,,,,order reversed: long ago comes b
 s07-X77,People far away cannot help themselves.,,,C,people elsewhere taken as helpless
 s07-X77,Places all three cards on near.,,,O,all problems taken as ours alone
 s07-X78,Circles the sign made the chalk come back.,,,E,the action necessarily solved the problem
-s07-X80,It is good because they should.,,,B,a judgment with no reason from the record
+s07-X80b,It is good because they should.,,,B,a judgment with no reason from the record
 s07-X80,They always kept the shelf in the garage and nothing changed.,,,L,efforts taken never to change
 s07-X80,Places the shed picture first.,,,,order reversed: the garage came first; the tools moved to the shed later
 s07-E1,Ren does not belong.,,,A,belonging taken to need citizenship
@@ -330,9 +342,10 @@ s07-E1,Ren will become a citizen by helping.,,,F,helping taken to earn citizensh
 s07-E2,The helper is good because I like the story.,,,B,a liking taken for a judgment with a detail
 s07-E2,Circles the farms were far apart.,,,,a fact about the place taken for a deed that shows a quality
 s07-E3,They always used the same wagon and nothing changed.,,,L,efforts taken never to change
-s07-E3,Places the motor picture first.,,,,order reversed: the wagon came first
-s07-E4,Only our town has problems.,,,O,problems taken to be only here
-s07-E4,The invitation proves the park is clean.,,,J,an invitation taken for a record of the work done
+s07-E3,Glues the motor picture in the long ago box.,,,,order reversed: the wagon came first
+s07-E4,"Circles what people do, not the problem, in a box.",,,,the help taken for the problem: look at the two pictures again
+s07-E4b,Only our town has problems.,,,O,problems taken to be only here
+s07-E4b,The invitation proves the park is clean.,,,J,an invitation taken for a record of the work done
 s07-E5,Children should go into the river to fetch the trash.,,,H,a child taken to act alone and unsafely
 s07-E5,Our class can fix every problem everywhere.,,,P,one class taken to fix every problem in every place
 s07-E6,They should because they should.,,,B,a claim with no reason from A
@@ -401,6 +414,7 @@ s08-E5b,Every future expense has a known date.,,,O,an emergency taken to have a 
 s08-E5b,People save only to buy treats.,,,E,saving taken to be for personal shopping only
 s08-E6,Banks give anyone free money.,,,F,a loan taken for a gift
 s08-E6,Savings disappear when the bank lends.,,,R,a saver's record taken to vanish when the bank lends
+s08-E6,Circles the saver's money kept as the bank's own.,,,Q,a deposit taken for the bank's property
 s08-E7,Put 11 tokens in every jar.,,,P,one token counted in several jars
 s08-E7,Spend 6 and keep the same 6 in save too.,,,P,one token counted twice
 s08-E8,Buy it because buy it.,,,G,a repeated claim taken for a reason
@@ -413,10 +427,10 @@ sc1-E2,A map.,,,J,the kind of source mixed up
 sc1-E2,A recording.,,,J,the kind of source mixed up
 sc1-E2,Everybody then sat on porches with apples.,,,K,one photograph stretched to everyone in the past
 sc1-E2,A dog sleeping by the chair.,,,L,a detail that the photograph does not show
-sc1-E3a,"Kesi hung the card first, and then asked each player.",,,D,the two deeds told out of order
-sc1-E3a,Kesi asked each player.,,,E,only one deed told
-sc1-E3b,Kesi is a good leader because I like Kesi.,,,F,"a liking given as the reason, not a deed"
-sc1-E3b,Kesi is a good leader.,,,G,a claim with no reason
+sc1-E3a,"Tubman led other people to freedom first, and then escaped from slavery.",,,D,the two deeds told out of order
+sc1-E3a,Tubman escaped from slavery.,,,E,only one deed told
+sc1-E3b,Tubman was a good leader because I like her.,,,F,"a liking given as the reason, not a deed"
+sc1-E3b,Tubman was a good leader.,,,G,a claim with no reason
 sc1-E4,Picture two.,,,I,calling out loud while watched taken as the fairer way
 sc1-E4,So nobody counts the slips.,,,H,secret taken to mean uncounted
 sc1-E4,So the teacher decides who wins.,,,x,a decider outside the vote; ask what the counters do

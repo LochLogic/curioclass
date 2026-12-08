@@ -30,9 +30,9 @@ Picture: a leader holding a task list stands inside a ring of seated club member
 ## The four item sheets
 
 1. **Item 1 sheet.** The puppet-club picture, with a circle for each person. Mark: circle the puppet leader among the members. Draw one thing the leader does for the group. Spoken or dictated: "What does the puppet leader do for the group?" Also asked: "Tell one job the bus monitor does on the school safety team."
-2. **Item 2 sheet.** The three-box frame, blank, with the three pictures along the top. Write or dictate a claim, a reason that is an action from the cases, and a closing. Directions: "What makes a good leader?"
+2. **Item 2 sheet.** The three-box frame, blank, with the three pictures along the top. First, spoken or dictated, with a drawing of each action: "Name one quality that all three leaders show, and say one action of each that shows it." Then write or dictate a claim, a reason that is an action from the cases, and a closing. Directions: "What makes a good leader?"
 3. **Item 3 sheet.** The three Addams pictures out of order. Mark: put the pictures in order. Tell or dictate what the group did first and what followed, and say a fact from the summary.
-4. **Item 4 sheet.** A blank space for a drawn question, and the pair question cards on a strip. Pairs exchange explanations and questions.
+4. **Item 4 sheet and the strip.** The sheet is a blank space for a drawn question; collect it before the strip is handed out. The strip, on its own card, is handed out only after item 4 is answered: the two day 30 pair question cards, read aloud: "Who did the group help?" (two figures side by side) and "What did the group start?" (a house with an open door). The summary answers both. "What happened next?" and "So what changed?" stay off this strip. Pairs exchange explanations and questions.
 
 ## Record sheet
 
@@ -40,4 +40,4 @@ Names down the side; a column for each item part; a "heard" column for item 4. U
 
 ## For the teacher
 
-Do not use Addams or this episode in any earlier teaching. Do not say the neighbors could not help themselves. The summary says Addams worked to make streets cleaner and places to play safer; it does not say they became clean or safe. An answer that claims a result is partly shown. The Hull House neighbors are people who moved from other countries; say so once, in the summary's words, and ask no child about their own family or home. The two made-up cases are not the principal hook or the play leader story. Any quality the actions support may meet, such as working with others, listening or caring.
+Do not use Addams or this episode in any earlier teaching. Do not say the neighbors could not help themselves. The summary says Addams worked to make streets cleaner and places to play safer; it does not say they became clean or safe. An answer that claims a result is shown with help. The Hull House neighbors are people who moved from other countries; say so once, in the summary's words, and ask no child about their own family or home. The two made-up cases are not the principal hook or the play leader story. Any quality the actions support may meet, such as working with others, listening or caring.

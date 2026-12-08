@@ -19,7 +19,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** At the top, the words "How did our school's yard change?" and a drawing of a schoolyard with a fence. Below, two ringed choices. Left: three small old-looking photographs of a yard. Right: today's lunch menu with a few drawn items.
 
-**Mark:** Circle the more helpful source. **Spoken:** "Why?"
+**Mark:** Circle the more helpful source. **Spoken,** after the child marks a choice: "What could old photographs of our school's yard show us about the yard long ago?"
 
 ## Day 16 exit card: two classrooms
 
@@ -29,9 +29,15 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 17 exit card: Cedar School
 
-**Picture:** Two cards side by side. Left: a drawing of a school gate with a post on each side and a date in the corner. Right: a recording icon beside a drawing of a made-up person with a speech mark, labeled "a former Cedar pupil." Under both: "Cedar School."
+**Picture:** Two cards side by side. Left: a photograph of a school gate, with a post on each side and a date in the corner. Right: a recording icon beside a drawing of a made-up person with a speech mark, labeled "went to Cedar long ago." Under both: "Cedar School."
 
-**Mark:** Circle the source for the question "What did Cedar's gate look like?" **Spoken:** "Which source could help us find out what lessons at Cedar were like long ago, and why?"
+Read each card aloud: "a photograph of Cedar's gate, with its date" and "a recording of a person who went to Cedar School long ago."
+
+<!-- item: s02-X17 -->
+**Mark:** Circle the source for the question "What did Cedar's gate look like?"
+
+<!-- item: s02-X17b -->
+**Spoken:** "Which source could help us find out what lessons at Cedar were like long ago, and how do you know?"
 
 ## Day 19 exit cards
 

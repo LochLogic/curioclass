@@ -13,7 +13,7 @@ Nine unused invented cards, A to I, one for each error letter. They are kept clo
 - **B (command or reason).** "Wait at the door because someone said" beside "Wait at the door so no one is bumped." Ask: which says why?
 - **C (only the guide matters).** A class parade: one child waves the flag, two carry the banner, one plays the drum. Ask: how does each part help the parade?
 - **D (matching things make the group).** A chess club and a gardening group, different ages and hats, each doing one thing together. Ask: what makes each a group?
-- **E (a liking, not a detail).** "I like the park" beside "The caption shows a worker with plants." Ask: which uses a detail?
+- **E (a liking, not a detail).** "I like the park" beside "The caption says the volunteers take a close look." Ask: which uses a detail?
 - **F (a subject label with no idea).** The question "How did our school bell change?" with an old bell and a new bell. Ask: which picture helps, and what do we need to find out?
 - **G (a question with no fact to find).** "How can a lost-and-found box work well?" Ask for a smaller question and a fact it needs.
 - **H (a badge instead of an action).** The lights helper turns the lights off at recess. Ask: what does the job help the class do?

@@ -25,7 +25,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** A club leader holds a hat of folded names while members sit in a circle, and one member takes the next turn. Two action cards each with a circle: "gave each member a turn" and "is famous." A claim card above reads "The leader was fair."
 
-**Mark (the other twenty-four):** Circle the action card that supports "The leader was fair." **Spoken (the six, a separate ask, taken in the dictated piece):** "Say a last sentence that goes back to what you said about a good leader."
+**Mark (the other twenty-four):** Circle the action card that supports "The leader was fair." **Spoken (the six, a separate ask, taken in the dictated piece):** "Say a last sentence that goes back to what you said about a good leader." The six answer from their own day 29 page, with this card's claim and action cards covered.
 
 ## For the teacher
 

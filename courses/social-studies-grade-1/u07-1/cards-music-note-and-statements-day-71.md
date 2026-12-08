@@ -13,7 +13,7 @@ Say aloud: "This note is made up." Print "invented for practice" on it. Plain bl
 
 Dated: March 6 (invented). From: the music teacher. "Two drum skins split last week. I mended both on Tuesday. The shelf drums are next."
 
-Routine questions, one at a time: Who made it? When? What is it good for? (kind, maker, date, use; review of unit 3.)
+Routine questions, one at a time: Who made it? When? What is it good for? (kind, maker, date, use; review of unit 6.)
 
 ## Two-sided card (large)
 

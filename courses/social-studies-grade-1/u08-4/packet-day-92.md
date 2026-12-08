@@ -9,9 +9,11 @@ credit: ours
 
 Held by the teacher. Never rehearsed, never shown before day 92. Read aloud in short parts with pictures. Say first: "These people and shops are made up." Print "invented for practice" on every card. Source questions: who made it, when, what for. Tokens are paper, each worth one dollar.
 
+Printed per child: the jar outlines and the three boxes (items 7 and 8); the packet question sheets only for each child heard. Each child marks their own.
+
 ## Part 1: the story of three workers
 
-Dara cuts hair at a salon and is paid by the hour, so her pay depends on her hours. Lee works at a library; his job agreement sets his pay for the year, and he is paid a part of it each month. Uma grows vegetables and sells them at a stall; nobody pays her wages or a salary.
+Dara repairs bicycles and is paid by the hour, so her pay depends on her hours. Lee works at a library; his job agreement sets his pay for the year, and he is paid a part of it each month. Uma grows vegetables and sells them at a stall; nobody pays her wages or a salary.
 
 ## Part 2: the flyer
 
@@ -31,12 +33,12 @@ One person saves for a picnic blanket. Another saves tokens to give to a communi
 
 ## Part 6: a fresh bank card
 
-A made-up bank card: "We accept savings and write down how much each saver has. We pay savers a little interest. We also lend money, and borrowers repay it." A picture of a record page, a picture of gifts handed out, a picture of money given to anyone.
+A made-up bank card: "We accept savings and write down how much each saver has. We pay savers a little interest. We also lend money, and borrowers repay it." Three pictures, each label read aloud: the saver's money kept for the saver, with how much written beside the saver's name; the saver's money kept as the bank's own; the saver's money gone once the bank lends.
 
 ## Item sheets
 
 - **Item 7:** three jar outlines and 11 tokens. Place all 11, each once. Draw or say what the save jar is for and what is given up or waits now.
 - **Item 8:** three boxes. Claim, reason from the packet, closing, for the question: should Robin buy the kite now or save all the money?
-- **Packet questions** (marks by picture, one ask each, as items.csv lists): pay cards for Dara and Lee; circle who earns by selling; tokens on goods; circle the service; point to and compare prices; enough or not enough for Robin's 11; what Robin gives up; shops joined to buyers; the gift and what cannot wait; the bank record.
+- **Packet questions** (marks by picture, one ask each, as items.csv lists): pay cards for Dara and Lee; circle who earns by selling; tokens on goods; circle the service; point to and compare prices; enough or not enough for Robin's 11; what Robin gives up; shops joined to buyers; the gift and what cannot wait; what the bank does with a saver's money.
 
 Scoring rides on items.csv, the revised records, and the answer key read by another worker.

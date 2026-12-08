@@ -24,7 +24,7 @@ Day 69: reopen (3), hook (6), teaching (8), pairs sort (5), belonging talk (3), 
 - **"Right" has two meanings in this course** (the right side, a right a person has). Say which one every time and never put both on one card.
 - **Noticing is not guessing.** "I see drooping leaves" is noticing. "Someone forgot" is guessing, and it blames a person. A problem is a place or a thing, never a child.
 - **A note shows some things and not others.** A dated note that adults are checking a leak shows work underway. It does not show the leak is mended.
-- **Unit 4's word "citizen"** meant a member under a town's rules. Here it is the legal tie. If a child says "citizens vote," say: adults vote in elections; our class votes are open to every child in the class.
+- **Unit 4's word "citizen"** meant a member under a town's rules. Here it is the legal tie. If a child says "citizens vote," say: adult citizens vote in government elections; our class votes are open to every child in the class.
 
 ## The errors, in plain words
 

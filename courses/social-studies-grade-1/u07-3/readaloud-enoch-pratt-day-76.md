@@ -15,7 +15,7 @@ Long ago, a businessman named Enoch Pratt lived in the city of Baltimore. He wan
 
 ## Three-picture strip (before, what the founder did, now)
 
-1. **Before:** a city with no free library; people with empty hands.
+1. **Before:** the city long ago, before the Pratt library opened; people wishing for books to borrow.
 2. **What he did:** Enoch Pratt and a new library with its door open; shelves of books.
 3. **Now:** people borrowing books at a library in the same city.
 

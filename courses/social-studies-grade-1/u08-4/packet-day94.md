@@ -9,6 +9,8 @@ credit: ours; every case is made up except the world view
 
 Nothing here is taught before day 94. Cover every completed teaching map in the room; leave blank map pages and the unit 5 key words if they are up. Read each prompt aloud once, again when asked. Say aloud: "Hollin Bay, Dunmore and Brindle Vale are made up. The world view is real." Print "invented for practice" on each made-up map. Thick lines, large print. Accept a point, token, drawing, dictation or familiar-language speech. Judge spatial meaning, not drawing skill.
 
+Printed per child: the map sheets (Hollin Bay, Dunmore, the fresh world view, Brindle Vale); each child marks their own. Item 7 is the child's own day 52 map.
+
 ## Map 1: Hollin Bay (items 1 and 2)
 
 A town seen from above. Key box: a triangle is the station, a square is the school, a circle is the market, wavy lines are water. An arrow marked N points to the top of the page. In page terms: the triangle in the middle, the square to its right, the circle above it, and a wavy pond to its left. Only the key names the marks.

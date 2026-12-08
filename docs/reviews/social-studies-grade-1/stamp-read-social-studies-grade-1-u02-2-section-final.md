@@ -1,0 +1,46 @@
+STATUS: PASS
+Line: section social-studies-grade-1 2.2 (trusted final read)
+
+Read cold: the section plan docs/courses/social-studies-grade-1/u02-2.md in full and its eleven pieces in courses/social-studies-grade-1/u02-2/ (cards-day18-packet, cards-day19-fresh-tries, cards-exits-14-19, cards-kinds, cards-questions-sources, cards-repairs, opener, sheet-source-claim, sheet-then-now-chart, sheet-washing-pair, summary-webster-bus), against s02.md, the days.csv rows for days 14 to 19, items.csv and wrongs.csv rows s02-X14 to X19b and E1 to E5b, materials.csv, the progression row ss1-sources-past and the frame and scope lines for unit 2. Verdict as found: six FIRM, all copies that contradict the data or the unit plan: the E17 wrong answers swapped against wrongs.csv (the known drift); E15 naming a shopping list where the item and the printed card say today's lunch menu; E19b calling the card "a real old school letter" where the item and card are an invented drawing; the day 18 plan's item 3 and item 5 spoken prompts differing from s02-E3b and s02-E5b (item 5 dropped "lessons", so the key, which credits only kinds that fit lessons, could mark a fair answer to the plan's wording wrong); and the day 18 plan and packet leaving out paper parts that s02.md field 5 requires of every child (item 1 ring the dates and circle the pattern card; item 4 draw one thing the photograph shows and circle real or practice; item 5 circle a second kind and draw what it might tell), so 24 of 30 children gave no day 18 evidence on those look-fors. All fixed; PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/social-studies-grade-1/u02-2.md:32-33 | FIRM | contradicts data | E17a gave wrong M and E17b wrong J; wrongs.csv gives X17 J ("Cedar's photograph shows our gate") and X17b M ("The photograph, because I like it") | Swapped to match wrongs.csv. Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:28 | FIRM | contradicts data and own piece | E15a "old yard photographs or a shopping list"; items.csv s02-X15 and the day 15 exit card say "today's lunch menu" | Changed to "old photographs of the yard or today's lunch menu"; wrong "the lunch menu, because it is liked (D)". Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:35 | FIRM | contradicts data and itself | E19b "a real old school letter"; s02-X19b and the card are an invented drawing, and the section says all exit cards are invented | Changed to "a drawing of an old folded paper with a stamp and a name on its front, invented for practice". Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:115 | FIRM | contradicts data and packet | Item 3 spoken "Which came before the assembly?"; s02-E3b and the packet ask a new case (spelling bee October 3, field trip March 20) | Replaced with the s02-E3b case and prompt. Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:117 | FIRM | key marks a right answer wrong | Item 5 spoken prompt omitted "to find out what lessons at our school were like"; s02-E5b's key credits only kinds that fit lessons | Prompt replaced with the s02-E5b stem word for word. Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:113,116,117 and cards-day18-packet.md:18,30,38 | FIRM | contradicts the layer above | s02.md field 5 says every child does each item's paper part, including item 1's ringed dates and pattern card, item 4's drawn detail and real-or-practice circle, and item 5's second kind card and drawing; the plan and packet had these only as spoken parts for six | Added the paper parts to the plan lines and to the packet (pattern cards "every week" or "every day"; a box to draw one thing the photograph shows and "real" or "pretend" to circle; five kind cards, not photograph, to circle and a box to draw what it might tell about lessons). Done. |
+| docs/courses/social-studies-grade-1/u02-2.md:68 and cards-kinds.md:22-23 | SOFT | plan and piece differ | Plan: the object is "a real older object the teacher borrows", the map "today's yard"; piece: a drawn worn ruler (a real object optional), a map of the reading corner | Make the plan say what the piece says. |
+| courses/social-studies-grade-1/u02-2/cards-day19-fresh-tries.md:17 | SOFT | not an unused card | "a drawn map of a village green" repeats the day 14 pair card and the day 15 repair card | Use another map, such as a drawn map of a harbor. |
+| courses/social-studies-grade-1/u02-2/cards-day19-fresh-tries.md:19 | SOFT | undefined card | "the Linden School front steps card" is not described anywhere | Describe it: a drawing of school front steps with the caption "Linden School, 1930". |
+| courses/social-studies-grade-1/u02-2/cards-kinds.md:25 | SOFT | clarity | "made up; the maker is known; old in the telling" is muddled for a teacher | "made up; the teller is known, Ms. Dale; she tells about long ago". |
+| courses/social-studies-grade-1/u02-2/cards-day18-packet.md:26 | SOFT | label | The first item 3 card says only "December 8", the others name the event | Print "music day, December 8". |
+| docs/courses/social-studies-grade-1/u02-2.md:62-129 | SOFT | check script | plan.py shape-note fails on days 14 to 17 and 19; course-wide (83 lines), in the gate baseline | Add a Shared shape note per day in a course-wide pass. |
+
+Counts: 6 FIRM, 6 SOFT.
+
+Items whose printed task or key changed: s02-E1, s02-E4, s02-E5b (paper parts added to their printed task in cards-day18-packet.md; stems and keys in items.csv unchanged).
+For the layer above: s02.md field 5 exit table, day 15: "a shopping list" should read "today's lunch menu" (s02-X15); day 16: the slate and paper case should read the hanging lamp, ceiling light and teacher's table case (s02-X16); day 19: "Would a real old school letter be..." should name the invented folded-paper drawing (s02-X19b). s02.md field 5 item 5 look-fors say "A relevant map, object, building record or letter with a reason also meets" while s02-E5b's key requires a kind that fits lessons; suggest one rule in both (for example, any non-photograph kind with what it might tell about lessons).
+For the layers below: d018.md (courses/social-studies-grade-1/u02-2/d018.md) prints only two student-page boxes and gives items 1, 4 and 5 their pattern, detail and second-kind parts as spoken for the third six only; it should add the paper parts now in the packet (pattern card, drawn photograph detail with real or pretend circle, circled kind card with drawing for lessons).
+
+Checked:
+- Days 14 to 19 kinds, goals, codes, school days, the day 14 retrieval, and the day 18 minutes (5, 5, 6, 4, 5, 5) against days.csv check_min and s02.md fields 4, 5 and 7.
+- Exits E14 to E19 and day 18 items against items.csv and wrongs.csv; exit cards and packet against the items.
+- Minutes per part (each day 30) and the rotating six inside supported work.
+- Packet photograph: Library of Congress record 96525653, "Grade school children posed in classroom, with teacher standing in back of room, Washington, D.C.", 1899?; the dog photograph record 2001703662.
+- Safety and sensitivity: no family photographs or home questions; invented cards labeled; no looks-based claims; the fairness line accurate and limited; no simulated exclusion.
+- Webster bus summary against the plan's 1928 Iowa caption reference (image not reproduced).
+- unitplan.py, plan.py, printday.py, keypages.py and gate.py.
+Not checked: day files.
+
+The read found 6 FIRM. Fixed and re-checked:
+1. u02-2.md lines 32-33: E17a wrong now J, E17b wrong now M, as wrongs.csv.
+2. u02-2.md line 28: E15a now "old photographs of the yard or today's lunch menu", wrong "the lunch menu".
+3. u02-2.md line 35: E19b now the invented folded-paper drawing.
+4. u02-2.md line 115: item 3 spoken now the s02-E3b case.
+5. u02-2.md line 117: item 5 spoken now the s02-E5b stem word for word.
+6. u02-2.md lines 113, 116, 117 and cards-day18-packet.md lines 18, 30, 38: paper parts for items 1, 4 and 5 added, as s02.md field 5.
+Checks: unitplan.py PASS for s02.md, u02-1.md, u02-2.md; plan.py only the course-wide shape-note lines (baseline); printday.py "every check item prints on a page of its own day"; keypages.py 0 lines; gate.py 0 failing findings against its baseline, no "changed upstream" line. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-1:2.2": {"courses/social-studies-grade-1/u02-2/cards-day18-packet.md": "9b148850c8d9d78d", "courses/social-studies-grade-1/u02-2/cards-day19-fresh-tries.md": "4a18c635bd181683", "courses/social-studies-grade-1/u02-2/cards-exits-14-19.md": "97a7fcc6d04955ab", "courses/social-studies-grade-1/u02-2/cards-kinds.md": "85df681ef2d40a70", "courses/social-studies-grade-1/u02-2/cards-questions-sources.md": "7cda511701bc2521", "courses/social-studies-grade-1/u02-2/cards-repairs.md": "f374dd7221cfc209", "courses/social-studies-grade-1/u02-2/opener.md": "bd28a3fdb19fd4c7", "courses/social-studies-grade-1/u02-2/sheet-source-claim.md": "4b5ad0ccb833ed57", "courses/social-studies-grade-1/u02-2/sheet-then-now-chart.md": "400f334ff6e861fa", "courses/social-studies-grade-1/u02-2/sheet-washing-pair.md": "f570bac3179e82bb", "courses/social-studies-grade-1/u02-2/summary-webster-bus.md": "b46488e12ff8e837", "docs/courses/social-studies-grade-1/u02-2.md": "5798c252cbbcadf4"}} -->

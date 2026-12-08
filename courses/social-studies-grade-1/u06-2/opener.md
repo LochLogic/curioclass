@@ -13,7 +13,7 @@ Three days, 59 to 61, of 30 minutes. Unit 6 asks: what holds a country of so man
 
 ## How the days run
 
-Day 59: return and repair (5), retrieval (3), teaching (7), supported work (10), exit (3), look back (2). Day 60: return and repair (5), teaching (9), supported work (10), exit (3), look back (3). Day 61: return and repair (5), model a sourced claim (5), supported work (12), exit (3), co-write (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Day 59: return and repair (5), retrieval (3), teaching (8), supported work (9), exit (3), look back (2). Day 60: return and repair (5), teaching (9), supported work (10), exit (3), look back (3). Day 61: return and repair (5), model a sourced claim (5), supported work (12), exit (3), co-write (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
 
 ## The ideas, at an adult's level
 

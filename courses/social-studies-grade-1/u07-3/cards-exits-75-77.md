@@ -13,7 +13,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture A:** two scenes side by side, one actor each. Left: a character returns a lost lunch bag to a child. Right: a character stands beside the most toys. Read aloud: "One character returns a lost lunch bag. Another character owns the most toys."
 
-**Picture B, a record read aloud:** "Class 1B put all the crayons in one shared tub so everyone can reach them, and wrote the day on the lid."
+**Picture B, a record read aloud:** "Class 1B put all the crayons in one shared tub so everyone can reach them."
 
 **Mark:** Circle the action that shows a good community member. **Spoken:** "Pick a quality in the record and say the detail."
 
@@ -27,4 +27,4 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Cards, read aloud:** "At the school across our street, children wait a long time at the sink. The grown-ups make a chart to show whose turn is next." "People in several towns around us need help finding their way on foot. Workers share walking maps." "At a school across the ocean, children crowd around the gate. The grown-ups make a place to wait."
 
-**Mark:** Place each card on near, region or far. **Spoken:** "Say what the staff do at the far school."
+**Mark:** Place each card on near, region or far. **Spoken:** "Say what the grown-ups do at the far school."

@@ -287,6 +287,51 @@ def file_hash(f):
     return hashlib.sha256(b.replace(b'\r\n', b'\n') if Path(f).suffix != '.png' else b).hexdigest()[:16]
 
 
+ITEM_MARK = re.compile(r'<!--\s*item:\s*([\w.-]+)\s*-->')
+BLOCK_END = re.compile(r'<!--\s*item:|^#{1,6} ', re.M)
+
+
+def item_block(text, item_id):
+    """Item item_id's own block in a page's raw text: from each of its <!-- item: id --> marks to the next item mark or
+    heading, comments dropped, flattened. '' when the page carries no mark for it (the page is then all context)."""
+    text = (text or '').replace('\r\n', '\n')
+    out = []
+    for m in ITEM_MARK.finditer(text):
+        if m.group(1) != item_id:
+            continue
+        rest = text[m.end():]
+        e = BLOCK_END.search(rest)
+        out.append(re.sub(r'<!--.*?-->', '', rest[:e.start()] if e else rest, flags=re.S))
+    return ' '.join(' '.join(html.unescape(card_text(b)).split()) for b in out)
+
+
+def block_hash(p, r):
+    """The item's own block, and the pictures the page links (a picture is checked by looking, not by a delta read)."""
+    if Path(p).suffix != '.md' or not Path(p).exists():
+        return sha('')
+    t = Path(p).read_text(encoding='utf-8', errors='replace')
+    return sha(item_block(t, r['item_id']), *[file_hash(f) for f in links(p)])
+
+
+def mark_hash(p, r, every):
+    """What a read of item r on page p rests on (2026-12-08, per-item stamps): b<its own block>.<the whole page>. A change
+    to the block sends the item back to a reader; a change only around it waits for a delta read of the page."""
+    if Path(p).suffix != '.md':
+        return page_hash(p, r, every)                  # a picture or other file: any change sends the item back
+    return 'b%s.%s' % (block_hash(p, r), page_hash(p, r, every))
+
+
+def mark_state(p, r, every, saved):
+    """'same'; 'context' (only the page around the item changed); or 'item' (its own block changed, or an old
+    whole-page mark no longer matches)."""
+    if saved.startswith('b') and '.' in saved:
+        b, _, pg = saved[1:].partition('.')
+        if not Path(p).exists() or b != block_hash(p, r):
+            return 'item'
+        return 'same' if pg == page_hash(p, r, every) else 'context'
+    return 'same' if saved == page_hash(p, r, every) else 'item'
+
+
 def no_text(p):
     """True for a reading text with no student text that can be told apart from its teacher notes, or with unmarked
     sections under headings this script does not know, which it would leave out."""
@@ -690,7 +735,7 @@ def pack(course, unit, ids=None, changed=False, directions=''):
                                    encoding='utf-8')
     st = dict(run=run, course=course, unit=unit, date=stamp.strftime('%Y-%m-%d'), items=[r['item_id'] for r in items],
               task={r['item_id']: task_hash(course, r) for r in items},
-              pages={p: {r['item_id']: page_hash(ROOT / p, r, every) for r in items if r['item_id'] in i}
+              pages={p: {r['item_id']: mark_hash(ROOT / p, r, every) for r in items if r['item_id'] in i}
                      for p, i in shown.items()},
               withheld=withheld, viewed=[], directions=said)
     save(st)
@@ -719,7 +764,7 @@ def view(run, path, used=()):
     if rel(p).split('/')[2] != 'texts':                # a text counts through its item's text_id
         for r in chosen(st):
             if r['item_id'] in used:
-                h = page_hash(p, r, every)
+                h = mark_hash(p, r, every)
                 if st['pages'].setdefault(rel(p), {}).setdefault(r['item_id'], h) != h:
                     sys.exit('keyread: that page changed since you first saw it; start a new run')
     save(st)
@@ -803,7 +848,7 @@ def close(run, report, bad=(), still='', exposed=(), unsolved=()):
     redo = {i for i in st['items'] if i not in now or task_hash(course, now[i]) != st['task'][i]}
     every = unit_items(course, unit)
     for p, v in st['pages'].items():
-        redo |= {i for i, h in v.items() if i not in now or page_hash(ROOT / p, now[i], every) != h}
+        redo |= {i for i, h in v.items() if i not in now or mark_state(ROOT / p, now[i], every, h) == 'item'}
     for p, on in student_pages(course, unit, list(now.values()))[0].items():
         redo |= {i for i in on if i not in st['pages'].get(p, {})}         # a page this reader was not shown
     redo |= set(exposed) | set(unsolved)
@@ -868,7 +913,7 @@ def accept(course, unit, ids, report, reader, extra=(), still=''):
         old = {r['item_id']: r for r in read_csv(path)}
         for i, r in now.items():
             old[i] = dict(item_id=i, task=task_hash(course, r), key=key_hash(r), run=run, date=today,
-                          pages='; '.join('%s=%s' % (p, page_hash(ROOT / p, r, every))
+                          pages='; '.join('%s=%s' % (p, mark_hash(ROOT / p, r, every))
                                           for p in sorted(on) if i in on[p]))
         safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
     left = unread(course, unit)
@@ -901,9 +946,148 @@ def unread(course, unit):
         if any(r['item_id'] in on and p not in seen for p, on in printed.items()):
             return False                                   # a page that prints it was added after the read
         return m and m['task'] == task_hash(course, r) and m['key'] == key_hash(r) and all(
-            page_hash(ROOT / x.rpartition('=')[0], r, every) == x.rpartition('=')[2]
+            mark_state(ROOT / x.rpartition('=')[0], r, every, x.rpartition('=')[2]) != 'item'
             for x in (m.get('pages') or '').split('; ') if x)
     return [r['item_id'] for r in every if not same(r)]
+
+
+def context(course, unit):
+    """{page: {'context': [ids], 'edited': [ids]}} that wait for a delta read (2026-12-08, Lemay: two-way, whole page).
+    context: items still read on their own block whose page changed around them; edited: items whose own block changed
+    on a page that also prints read items, so the page around the edit is checked too."""
+    marks = {r['item_id']: r for r in read_csv(plans(course) / 'item-reads.csv')}
+    every = unit_items(course, unit)
+    left = set(unread(course, unit))
+    out = {}
+    for r in every:
+        m = marks.get(r['item_id'])
+        for x in ((m or {}).get('pages') or '').split('; '):
+            if not x:
+                continue
+            p, _, h = x.rpartition('=')
+            st = mark_state(ROOT / p, r, every, h)
+            if st == 'context' and r['item_id'] not in left:
+                out.setdefault(p, {'context': [], 'edited': []})['context'].append(r['item_id'])
+            elif st == 'item' and h.startswith('b'):
+                out.setdefault(p, {'context': [], 'edited': []})['edited'].append(r['item_id'])
+    return {p: v for p, v in out.items() if v['context']}
+
+
+def git(*a):
+    r = subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, text=True, encoding='utf-8', errors='replace')
+    return r.stdout if r.returncode == 0 else None
+
+
+def base_text(p, r, every, page):
+    """(commit, text) of the newest committed version of page p whose page hash for item r is `page`, or (None, None)."""
+    path = Path(p)
+    for c in (git('log', '--format=%H', '-n', '40', '--', rel(path)) or '').split():
+        t = git('show', '%s:%s' % (c, rel(path)))
+        if t is None:
+            continue
+        keep = path.read_bytes()
+        try:
+            path.write_text(t, encoding='utf-8')
+            if page_hash(path, r, every) == page:
+                return c, t
+        finally:
+            path.write_bytes(keep)
+    return None, None
+
+
+def ctx_list(course, unit):
+    """What a delta reader needs: each waiting page, its items, and the diff since the read (whole page given too)."""
+    every = {r['item_id']: r for r in unit_items(course, unit)}
+    marks = {r['item_id']: r for r in read_csv(plans(course) / 'item-reads.csv')}
+    for p, v in sorted(context(course, unit).items()):
+        i = v['context'][0]
+        saved = dict(x.rpartition('=')[::2] for x in marks[i]['pages'].split('; ') if x)[p]
+        c, _ = base_text(ROOT / p, every[i], list(every.values()), saved[1:].partition('.')[2] if saved.startswith('b') else saved)
+        print('## %s\ncontext items: %s\nedited items: %s\nread at: %s\n' % (
+            p, ', '.join(v['context']), ', '.join(v['edited']) or 'none', c or 'not found: read the whole page'))
+        if c:
+            print('```diff\n%s```\n' % (git('diff', c, '--', p) or '(no diff in git: the change is uncommitted)\n'))
+
+
+def ctx_settle(course, unit, page, report, reopen=()):
+    """Record a delta read of one page: its context items keep their read at the page as it now stands; items named in
+    reopen lose their mark and go back to a blind reader."""
+    page = page.replace('\\', '/')
+    if not (ROOT / report).is_file() or not report.replace('\\', '/').startswith('docs/reviews/'):
+        sys.exit('keyread: no report at %s (it belongs in docs/reviews/<course>/)' % report)
+    v = context(course, unit).get(page)
+    if not v:
+        sys.exit('keyread: no delta read is due on %s' % page)
+    if set(reopen) - set(v['context']) - set(v['edited']):
+        sys.exit('keyread: --reopen names items not on that page: ' + ', '.join(sorted(set(reopen) - set(v['context']))))
+    every = unit_items(course, unit)
+    rows = {r['item_id']: r for r in every}
+    path = plans(course) / 'item-reads.csv'
+    with safe_write.lock(path):
+        old = {r['item_id']: r for r in read_csv(path)}
+        for i in v['context']:
+            if i in reopen:
+                old.pop(i, None)
+                continue
+            ps = [x.rpartition('=') for x in old[i]['pages'].split('; ') if x]
+            old[i]['pages'] = '; '.join('%s=%s' % (q, mark_hash(ROOT / q, rows[i], every) if q == page else h)
+                                        for q, _, h in ps)
+        safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
+    append(ROOT / 'data' / 'plans' / 'context-reads.csv', ['course', 'unit', 'page', 'date', 'kept', 'reopened', 'report'], [dict(
+        course=course, unit=unit_name(unit), page=page, date=datetime.date.today().isoformat(),
+        kept=' '.join(i for i in v['context'] if i not in reopen), reopened=' '.join(reopen), report=report)])
+    print('%s: %d items keep their read, %d reopened' % (page, len(v['context']) - len(set(reopen) & set(v['context'])),
+                                                        len(reopen)))
+
+
+def migrate(course, dry=False):
+    """One time (2026-12-08): rewrite old whole-page marks as per-item marks. A mark whose page is unchanged gets its
+    block added. A mark whose page changed is matched to the committed page text it was read on; if the item's own
+    block is the same today, it becomes a context mark (a delta read is due); otherwise it stays old and unread."""
+    path = plans(course) / 'item-reads.csv'
+    every_by_unit = {}
+    for r in read_csv(plans(course) / 'items.csv'):
+        if is_check(r):
+            every_by_unit.setdefault(r.get('stretch'), []).append(r)
+    days = {d['day']: (d.get('unit') or '').split('.')[0] for d in read_csv(plans(course) / 'days.csv')}
+    counts = dict(same=0, context=0, item=0)
+    with safe_write.lock(path):
+        marks = read_csv(path)
+        for m in marks:
+            r, every = None, None
+            for u, ev in every_by_unit.items():
+                hit = [x for x in ev if x['item_id'] == m['item_id']]
+                if hit:
+                    r = hit[0]
+                    every = unit_items(course, u if u != 'C' else days.get(r.get('day'), ''))
+                    break
+            if r is None:
+                continue
+            out = []
+            for x in (m.get('pages') or '').split('; '):
+                if not x:
+                    continue
+                p, _, h = x.rpartition('=')
+                if h.startswith('b') and '.' in h:
+                    out.append(x)
+                    continue
+                q = ROOT / p
+                if page_hash(q, r, every) == h:
+                    counts['same'] += 1
+                    out.append('%s=b%s.%s' % (p, block_hash(q, r), h))
+                    continue
+                c, t = base_text(q, r, every, h) if q.suffix == '.md' else (None, None)
+                if t is not None and sha(item_block(t, r['item_id']), *[file_hash(f) for f in links(q)]) == block_hash(q, r):
+                    counts['context'] += 1
+                    out.append('%s=b%s.%s' % (p, block_hash(q, r), h))
+                else:
+                    counts['item'] += 1
+                    out.append(x)
+            m['pages'] = '; '.join(out)
+        if not dry:
+            safe_write.replace(path, dump(MARKS, marks))
+    print('%s: %d pages unchanged, %d now wait for a delta read, %d stay reopened' % (
+        course, counts['same'], counts['context'], counts['item']))
 
 
 def status(course, unit):
@@ -921,6 +1105,9 @@ def status(course, unit):
         left = unread(course, unit)
         if left:
             return 'changed', '%d items changed or added since the read' % len(left)
+        ctx = context(course, unit)
+        if ctx:
+            return 'changed', '%d pages changed around read items; a delta read of each is due (keyread.py ctx)' % len(ctx)
     return 'pass', r['report']
 
 
@@ -1259,7 +1446,8 @@ def self_test():
         card.write_text(face.replace('than one', 'than two'), encoding='utf-8')
         assert unread(c, 1) == ['X2']
         card.write_text(face.replace('than one', 'than two') + 'A new hint.\n', encoding='utf-8')
-        assert unread(c, 1) == ['X1', 'X2']
+        assert unread(c, 1) == ['X2']                                    # text around X1 only: a delta read, not a reread
+        assert context(c, 1) == {rel(card): {'context': ['X1'], 'edited': []}}
         rows[1]['stem'] = 'What is one more than one?'
         write()
         card.write_text(face, encoding='utf-8')
@@ -1353,15 +1541,16 @@ def self_test():
         assert unread(c, '1') and settle(c, 1, 'Second point.', s) == 'incomplete'      # an unread item stays unread
         append(reads, COLS, [dict(row, result='fail', open='Second point.')])
         assert refused(settle, c, 1, 'Second point.', s)                 # a failed read needs a new one
-        seen = globals()['unread']
+        seen, seen_ctx = globals()['unread'], globals()['context']
         globals()['unread'] = lambda *a: []
+        globals()['context'] = lambda *a: {}
         try:
             append(reads, COLS, [dict(row, cold='partial', open='Second point.')])
             assert settle(c, 1, 'Second point.', s) == 'incomplete'      # not fully cold
             append(reads, COLS, [dict(row, open='Second point.')])
             assert settle(c, 1, 'Second point.', s) == 'pass' and passed(c, 1)
         finally:
-            globals()['unread'] = seen
+            globals()['unread'], globals()['context'] = seen, seen_ctx
 
         # The same mixed card can enter through a printed item, a view, or draw's cache scan.
         ask = '**Ask:** "Which turn reaches the pond?"'
@@ -1478,6 +1667,14 @@ def main():
     p.add_argument('--reader', required=True)
     p.add_argument('--pages', default='')
     p.add_argument('--open', default='')
+    p = sub.add_parser('ctx')
+    p.add_argument('what', choices=('list', 'settle', 'migrate'))
+    p.add_argument('course')
+    p.add_argument('unit', nargs='?', default='')
+    p.add_argument('--page', default='')
+    p.add_argument('--report', default='')
+    p.add_argument('--reopen', default='')
+    p.add_argument('--dry-run', action='store_true')
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
     a = ap.parse_args()
@@ -1498,6 +1695,13 @@ def main():
         accept(a.course, a.unit, ids(a.ids), a.report, a.reader, ids(a.pages), a.open)
     elif a.cmd == 'settle':
         settle(a.course, a.unit, a.point, a.report)
+    elif a.cmd == 'ctx':
+        if a.what == 'list':
+            ctx_list(a.course, a.unit)
+        elif a.what == 'settle':
+            ctx_settle(a.course, a.unit, a.page, a.report, ids(a.reopen))
+        else:
+            migrate(a.course, a.dry_run)
     else:
         for c in sorted({r['course'] for r in records()} if not a.course else {a.course}):
             us = sorted({(r.get('unit') or '').split('.')[0] for r in read_csv(plans(c) / 'days.csv')} - {''},
