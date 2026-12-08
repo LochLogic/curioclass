@@ -666,8 +666,8 @@ s04-Q1,Both are gone.,,,K,nations taken to be gone
 s04-Q1b,The town runs it.,,,F,a tribal government taken for a town department
 s04-Q2,"Maine, Rhode Island and Massachusetts.",,,A,state names given for nations
 s04-Q2,"Cherokee, Navajo and Maine.",,,S,far-away worked nations given for regional ones
-s04-Q3,The state border.,,,B,the state border taken as the edge of the shaded town land (the area mark read as a line)
-s04-Q3b,All the shading around the bay.,,,T,the one-place town hall mark taken to cover all the shaded town land
+s04-Q3,The whole state circled.,,,B,"the state border taken as the edge of the Narragansett homeland (the whole state circled, not the bay-shore dot)"
+s04-Q3b,"Dot 2, the homeland dot.",,,T,the homeland place taken for where the tribe's offices are today (the past homeland and today's one place read as the same)
 s04-Q4,Winter.,,,x,a season the record does not give
 s04-Q4b,There is a creek.,,,L,a feature listed with no activity
 s04-Q4b,Only the creek decided.,,,C,the feature alone taken to decide the place

@@ -26,12 +26,12 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
   - Answer: Any three distinct Native nations of the region studied. For New England, examples include the Penobscot Nation, the Narragansett Indian Tribe and the Wampanoag Tribe of Gay Head (Aquinnah). A familiar short name counts.
   - Wrong: Maine, Rhode Island and Massachusetts. (error A, state names given for nations)
   - Wrong: Cherokee, Navajo and Maine. (error S, far-away worked nations given for regional ones)
-- **Q3** asks: Record A. Circle the Gull Bay town land.
-  - Answer: The shaded area around the bay.
-  - Wrong: The state border. (error B, the state border taken as the edge of the shaded town land (the area mark read as a line))
-- **Q3b** asks: Record A. Circle where the town has its offices today.
-  - Answer: The square, the town hall.
-  - Wrong: All the shading around the bay. (error T, the one-place town hall mark taken to cover all the shaded town land)
+- **Q3** asks: Record A. Point to the dot where the Narragansett homeland is.
+  - Answer: Dot 2, on the shore of Narragansett Bay.
+  - Wrong: The whole state circled. (error B, the state border taken as the edge of the Narragansett homeland (the whole state circled, not the bay-shore dot))
+- **Q3b** asks: Record A. Mark the place where the tribe's offices are today.
+  - Answer: The square at Charlestown.
+  - Wrong: Dot 2, the homeland dot. (error T, the homeland place taken for where the tribe's offices are today (the past homeland and today's one place read as the same))
 - **Q4** asks: Record C. In which season do people use the sugar camp?
   - Answer: Spring.
   - Wrong: Winter. (error x, a season the record does not give)

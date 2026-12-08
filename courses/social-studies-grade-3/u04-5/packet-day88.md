@@ -3,34 +3,41 @@ piece: story
 course: social-studies-grade-3
 unit: 4.5
 version: draft, not yet taught
-credit: ours; Packet B facts from the Narragansett Indian Tribe's own website, Packet D from the Menominee Indian Tribe of Wisconsin's own website (full names and links in sources.csv U4G, U4H, U4O, U4P, teacher only)
+credit: ours; Packet A and B facts from the Narragansett Indian Tribe's own website (Early History, Tribal Government, Education Department), Packet D from the Menominee Indian Tribe of Wisconsin's own website (full names and links in sources.csv U4F, U4G, U4H, U4O, U4P, teacher only)
 ---
 # Day 88 packet
 
 Teacher reads Record A, B, C and D aloud once, then each prompt aloud once at its start. Pages are each under 350 words. No keys on any page. Records A, B, C and D are not taught or reviewed before today.
 
-## Page 1: Record A, Regional Record (made up, for practice)
+## Page 1: Record A, Narragansett Map
 
-A map of two made-up towns. Read it with the key. Print "made up, for practice" on the map.
+An outline map of part of our region, drawn by Curio Class in black and white. Print "not to scale" on it. Dot 1 is by a river, outside the state; dot 2 is on the shore of Narragansett Bay; dot 3 is on an island. The square, labeled Charlestown, is on the south coast. No dot is named. Draw no border of any nation and no shading.
 
 ```
-   PINE LANDING (town)                      GULL BAY (town)
-   +- - - - - - - - - - - -+               +- - - - - - - - - - - - - - -+
-   |  ::::::::::::::::::   |               |      ::::::::::::           |
-   |  ~~~~ river ~~~~~~~   |               |    :::  bay  :::::          |
-   |  ::::::::::::::::::   |               |      ::::::[#]:::           |
-   +- - - - - - - - - - - -+               +- - - - - - - - - - - - - - -+
+                   ~~~~~~~~ river ~~~~~~~~ (1)
+   - - - - - - - - - - - - - - - - - - - - - - - - -
+   :              RHODE ISLAND                     :
+   :                    ~~~~~~~~~~                 :
+   :                (2) ~~ NARRAGANSETT ~          :
+   :                    ~~~~ BAY ~~~~~~~           :
+   :                                               :
+   :   [#] Charlestown                             :
+   - - - - - - - - - - - - - - - - - - - - - - - - -
+               O C E A N            .-----.
+                                    : (3) :  island
+                                    '-----'
 ```
 
-Map symbols: :::: means town land. [#] means town hall. - - - means state border.
+Map symbols: (1), (2) and (3) are places, shown as dots. [#] is a building in the town of Charlestown. - - - is the state border. ~~~ is water.
 
-Pine Landing lies along a river.
-Gull Bay lies around a bay.
+The Narragansett people have lived in the land that is now Rhode Island for a very long time. Long ago, visitors to Narragansett Bay found many Native people living there. This land around Narragansett Bay is the Narragansett homeland. Today the tribe's offices are in Charlestown, Rhode Island.
+
+Facts from the Narragansett Indian Tribe's own website, its Early History and Tribal Government pages, in our words. Map drawn by Curio Class.
 
 Ask: Write the names of three Native nations of our region.
 Ask: Records B and D. Name one way the two nations differ.
-Ask: Record A. Circle the Gull Bay town land.
-Ask: Record A. Circle where the town has its offices today.
+Ask: Record A. Point to the dot where the Narragansett homeland is.
+Ask: Record A. Mark the place where the tribe's offices are today.
 
 ## Page 2: Record B, Narragansett Record
 
