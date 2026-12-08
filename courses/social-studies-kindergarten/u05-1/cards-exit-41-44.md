@@ -15,7 +15,7 @@ A pretend school bulletin board headed with the day's local name, read aloud. Fo
 
 ## Day 42
 
-Two cards: a grown-up in a uniform visiting a classroom while children wave; children in costumes at a front door at night. Circle the card that helps explain Veterans Day. Spoken, rotating group: "Why do we have Veterans Day?" Then, with a new record paper drawn for the exit (a ribbon, a basket and the words autumn, 1621, no people shown; not the teaching card): "Who was at the harvest meal in 1621?"
+Two cards: a grown-up in a military uniform, a small flag on the sleeve, visiting a classroom while children wave; children in costumes at a front door at night. Circle the card that helps explain Veterans Day. Spoken, rotating group: "Why do we have Veterans Day?" Then, with a new record paper drawn for the exit (a ribbon, a basket and the words autumn, 1621, no people shown; not the teaching card): "Who was at the harvest meal in 1621?"
 
 ## Day 43
 

@@ -23,4 +23,4 @@ Say veteran and honor with the pictures. Ask once: "What does the wall do?" Take
 
 ## Not here
 
-The exit card of day 42 (a visiting veteran and a harvest table) and the practice cards are on their own sheets. This story shows a wall, a roll of paper and cards, never a visiting veteran or a harvest table.
+The exit cards of day 42 (cards-exit-41-44.md) and the practice cards are on their own sheets. This story shows a wall, a roll of paper and cards only.
