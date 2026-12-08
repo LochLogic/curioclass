@@ -95,4 +95,4 @@ The same card and the same claim. Spoken: Which picture on your card helped you 
 
 ## s06-E20b (whole)
 
-The same card and the same claim. Spoken: What does that picture show? If no picture on the card was named, or only "my card", the teacher first points to the three pictures and says: Pick one, and tell me what it shows.
+The same card and the same claim. Spoken: What does that picture show about why people work? If no picture on the card was named, or only "my card", the teacher first points to the three pictures and says: Pick one, and tell me what it shows about why people work.
