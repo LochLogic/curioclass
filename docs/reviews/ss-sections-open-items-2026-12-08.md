@@ -97,8 +97,9 @@ Owner or data calls (small, not blocking):
   a private collection; the Leventhal exhibit image is the 1635 printing, not 1624. sources.csv now records it as
   public domain (a faithful scan of a 1600s map adds no US copyright) with the license noted. **Lemay's call** if a
   stricter rule is wanted. Any printed crop must name the printing shown.
-- **Grade 3 day 159 packet B photo, still open.** Candidates: the NPS photo of the Hayden House, 66 Phillips Street
-  (nps.gov/places/lewis-and-harriet-hayden-house.htm, "NPS Photo", no date on the page; Commons says 2018), and the NPS
-  page's Lewis Hayden portrait (credited "Public Domain", the State Library album dates it 1873). The goal asks for a
-  dated photograph, so the date needs confirming (loc.gov blocked a bot check from the PC too). Then the section 7.5
-  piece, day 159 and the Q1 items follow, with a key reread.
+- **Grade 3 day 159 packet B photo: done.** loc.gov's bot check blocked the PC's built-in browser and Chrome alike (not
+  bypassed). Commons, read in the PC browser, gives the NPS photo of the Lewis and Harriet Hayden House taken May 31,
+  2018 (NPGallery, public domain): sources.csv U7HP, card B, s07.md:74 and the s07-Q1b key follow. Section 7.5 and
+  unit 7 re-read and pass; the blind reread of Q1, Q1b, Q1c and Q3 passes. Small, for the next edit: the packet prints
+  its own wording of Q1, Q1b and Q3 (match d159); Q1b's example list could add the later families; "this town" could
+  say Boston.
