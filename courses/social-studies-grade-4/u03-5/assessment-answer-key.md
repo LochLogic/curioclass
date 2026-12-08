@@ -24,6 +24,9 @@ Use shown, shown with help, or not yet seen for each record.md component. Record
   - Wrong: Land proves the entire corridor. (error C, Crossing and corridor conditions differ)
   - Wrong: The footprints prove arrival by boat. (error B, Dated presence does not trace a journey)
   - Wrong: Boats exclude Beringia. (error J, Land and coast can join)
+- **A1d** asks: How could crossing Beringia fit either route south?
+  - Answer: People could cross Beringia first, then go south along the coast or, once it was open, through the inland corridor. Accept either route named, as long as the crossing comes first.
+  - Wrong: Going by the coast means nobody crossed Beringia. (error J, Land and coast can join in one route)
 - **A1c** asks: Can depth tell which find was left first? Explain using the drawing.
   - Answer: The original order of L and R cannot be recovered from their current depths alone. The pit cuts through the earlier layers, and L lies inside its fill. Accept another accurate observation of the cut and why L's original layer is unknown.
   - Wrong: Deepest always means oldest. (error K, The pit cuts earlier layers. L's present depth may differ from its original depth)
