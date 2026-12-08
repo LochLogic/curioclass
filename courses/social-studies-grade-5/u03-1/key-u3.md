@@ -241,11 +241,11 @@ What each card or record shows, and how the task differs from practice. These ar
 ## Day 35
 
 - **X35a** asks: Compare these sources' information about trade.
-  - Answer: Both connect continuing the Stamp Act with harm to British trade. Franklin predicts reduced purchases; Parliament cites commercial damage. Agreement does not establish the only cause.
+  - Answer: Both connect continuing the Stamp Act with harm to British trade. Franklin predicts reduced purchases; Parliament cites commercial damage.
   - Wrong: Agreement proves every detail. (error D, Assign only for this expressed misconception, never blank work. Separate a shared fact from a disputed detail)
   - Wrong: Nationality determines accuracy. (error R, Assign only for this expressed misconception, never blank work. Compare access and evidence rather than nationality)
 - **X35b** asks: Develop a repeal claim using both attributed sources and reasoning.
-  - Answer: Trade concerns supported repeal. Franklin predicted lost purchases, threatening sales. Parliament cited commercial harm, showing lawmakers considered trade. These passages cannot establish the sole cause.
+  - Answer: Trade concerns supported repeal. Franklin predicted lost purchases, threatening sales. Parliament cited commercial harm, showing lawmakers considered trade.
   - Wrong: An argument needs no evidence-based reasoning. (error E, Assign only for this expressed misconception, never blank work. Connect one attributed detail to a claim)
   - Wrong: A source with a purpose is useless. (error M, Assign only for this expressed misconception, never blank work. Name a useful bounded question and a limit)
 - **P35** asks: Complete one detail-to-claim reasoning arrow on the display.
@@ -367,7 +367,7 @@ What each card or record shows, and how the task differs from practice. These ar
   - Answer: Critics claimed taxes required consent through their own elected representatives, not abolition of all taxes.
   - Wrong: Representation means abolishing taxes. (error I, Assign only for this expressed misconception, never blank work. Distinguish elected consent from no taxes)
 - **Q4b** asks: Connect one institution's earlier development with resistance.
-  - Answer: Assemblies developed lawmaking and tax-approval experience before independence; parliamentary taxes challenged their claimed authority. Alternatively charters granted powers defended later, or established town meetings enabled organized resistance. Participation was restricted.
+  - Answer: Assemblies developed lawmaking and tax-approval experience before independence; parliamentary taxes challenged their claimed authority. Alternatively charters granted powers defended later, or established town meetings enabled organized resistance.
   - Wrong: Colonial governments began in 1776. (error G, Assign only for this expressed misconception, never blank work. Place an institution before independence)
   - Wrong: Colonial governments represented everyone. (error P, Assign only for this expressed misconception, never blank work. Identify eligibility restrictions)
 - **Q5** asks: Give each timeline event's role or outcome.
@@ -387,7 +387,7 @@ What each card or record shows, and how the task differs from practice. These ar
   - Wrong: A map establishes intentions. (error L, Assign only for this expressed misconception, never blank work. Separate location from evidence of purpose)
   - Wrong: The two new sites are interchanged. (error x, Unsupported response; use a written component cue, never diagnose silence)
 - **Q7b** asks: Explain P's figure's influence.
-  - Answer: Revere shaped a public portrayal of the British arrival, emphasizing church towers beside soldiers. This could influence how viewers understood the town and troops; the description cannot establish a measured audience response.
+  - Answer: Revere shaped a public portrayal of the British arrival, emphasizing church towers beside soldiers. This could influence how viewers understood the town and troops.
   - Wrong: Attucks death proves his private intentions. (error O, Assign only for this expressed misconception, never blank work. Distinguish later remembrance from private intention)
   - Wrong: An engraving is a photograph. (error K, Assign only for this expressed misconception, never blank work. Identify one maker choice in a constructed image)
   - Wrong: A print proves every event and every viewer agreed. (error K, Confuses a selected public portrayal with complete observation and measured audience response)

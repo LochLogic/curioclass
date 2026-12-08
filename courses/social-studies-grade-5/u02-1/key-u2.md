@@ -61,7 +61,7 @@ Different supported claims are accepted. Summaries are not quotations.
   - Wrong: Anne has guaranteed equality. (error O, Diagnose only if expressed. Both sew and have families. Ruth lacks labor control and family security; Anne has greater control without equality)
 - **X19b** asks: Use Ruth's made-up record. Explain the restrictions she faces.
   - Answer: Sale threatens family security; her enslaver blocks learning and punishes escape.
-  - Wrong: She has an ordinary job she can leave. (error B, This response does not establish the intended distinction; coercion is missed)
+  - Wrong: She has an ordinary job she can leave. (error G, This response does not establish the intended distinction; coercion is missed)
 
 ## Day 20
 
@@ -122,8 +122,8 @@ Different supported claims are accepted. Summaries are not quotations.
   - Answer: Common but not universal; proportions differed. It is not an all-colony count.
   - Wrong: Every household enslaved someone. (error K, Diagnose only if expressed. Common but not universal; proportions differed. It is not an all-colony count)
 - **Q1d** asks: Name one early national leader who enslaved people.
-  - Answer: George Washington or Thomas Jefferson.
-  - Wrong: No early leader enslaved anyone. (error S, Diagnose only if expressed. George Washington or Thomas Jefferson)
+  - Answer: George Washington or Thomas Jefferson; accept any other documented early national leader who enslaved people, such as James Madison or Benjamin Franklin.
+  - Wrong: No early leader enslaved anyone. (error S, Diagnose only if expressed. George Washington or Thomas Jefferson; accept any other documented early national leader who enslaved people, such as James Madison or Benjamin Franklin)
 - **Q2a** asks: Label the three map arrows, including the Middle Passage.
   - Answer: Goods Europe to Africa; people forced Africa to Americas, Middle Passage; plantation goods Americas to Europe.
   - Wrong: People moved willingly for jobs. (error B, Diagnose only if expressed. Goods Europe to Africa; people forced Africa to Americas, Middle Passage; plantation goods Americas to Europe)
@@ -137,8 +137,8 @@ Different supported claims are accepted. Summaries are not quotations.
   - Wrong: Enslaved people had no skills. (error Q, Diagnose only if expressed. Both built families and worked. Slavery threatened separation and denied labor/pay control; freedom gave greater control without equality)
   - Wrong: Free people had equal treatment everywhere. (error O, Diagnose only if expressed. Both built families and worked. Slavery threatened separation and denied labor/pay control; freedom gave greater control without equality)
 - **Q3b** asks: Explain how B seeks freedom.
-  - Answer: Felix petitions the governor and provincial legislature for relief from slavery; not a court ruling.
-  - Wrong: B is a court order freeing everyone. (error N, Diagnose only if expressed. Felix petitions the governor and provincial legislature for relief from slavery; not a court ruling)
+  - Answer: Felix petitions the governor and provincial legislature for relief from slavery.
+  - Wrong: B is a court order freeing everyone. (error N, Diagnose only if expressed. Felix petitions the governor and provincial legislature for relief from slavery)
 - **Q4a** asks: Underline four restrictions in the made-up Mara record.
   - Answer: Sale away from family; blocked reading; beating; threatened punishment for escape. Bowl making is not a restriction.
   - Wrong: Only making bowls is a restriction. (error x, This answer identifies no restriction; it does not establish a fixed-term-service misconception)

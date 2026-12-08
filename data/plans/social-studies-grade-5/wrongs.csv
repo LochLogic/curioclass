@@ -124,7 +124,7 @@ s02-X18b,Only southern colonies permitted slavery.,,,C,Diagnose only if expresse
 s02-X19a,Enslaved people had no families.,,,D,Diagnose only if expressed. Both sew and have families. Ruth lacks labor control and family security; Anne has greater control without equality.
 s02-X19a,Ruth cannot do skilled work.,,,Q,Diagnose only if expressed. Both sew and have families. Ruth lacks labor control and family security; Anne has greater control without equality.
 s02-X19a,Anne has guaranteed equality.,,,O,Diagnose only if expressed. Both sew and have families. Ruth lacks labor control and family security; Anne has greater control without equality.
-s02-X19b,She has an ordinary job she can leave.,,,B,This response does not establish the intended distinction; coercion is missed.
+s02-X19b,She has an ordinary job she can leave.,,,G,This response does not establish the intended distinction; coercion is missed.
 s02-X20a,They took an ordinary trip for jobs.,,,B,"Diagnose only if expressed. Organized southward movement toward Florida to escape bondage. B is inherited testimony, not eyewitness reporting."
 s02-X20a,There was no resistance.,,,E,"Diagnose only if expressed. Organized southward movement toward Florida to escape bondage. B is inherited testimony, not eyewitness reporting."
 s02-X20b,Only fighting counts as resistance.,,,L,Diagnose only if expressed. People sought escape from control of their lives; resistance included flight as well as revolt.
@@ -142,14 +142,14 @@ s02-Q1a,Baptism automatically freed an enslaved person.,,,x,The 1667 law denied 
 s02-Q1a,Status followed the father.,,,I,Diagnose only if expressed. 1662 follows maternal status; 1667 blocks freedom through baptism.
 s02-Q1b,Only southern colonies ever permitted it.,,,C,"Diagnose only if expressed. 1751, when Georgia permitted slavery."
 s02-Q1c,Every household enslaved someone.,,,K,Diagnose only if expressed. Common but not universal; proportions differed. It is not an all-colony count.
-s02-Q1d,No early leader enslaved anyone.,,,S,Diagnose only if expressed. George Washington or Thomas Jefferson.
+s02-Q1d,No early leader enslaved anyone.,,,S,"Diagnose only if expressed. George Washington or Thomas Jefferson; accept any other documented early national leader who enslaved people, such as James Madison or Benjamin Franklin."
 s02-Q2a,People moved willingly for jobs.,,,B,"Diagnose only if expressed. Goods Europe to Africa; people forced Africa to Americas, Middle Passage; plantation goods Americas to Europe."
 s02-Q2a,Every ship completed the triangle.,,,J,"Diagnose only if expressed. Goods Europe to Africa; people forced Africa to Americas, Middle Passage; plantation goods Americas to Europe."
 s02-Q2b,Passengers chose safe conditions.,,,B,Diagnose only if expressed. Heat and lack of fresh air caused illness and deaths in confined space.
 s02-Q3a,Enslaved people had no families.,,,D,Diagnose only if expressed. Both built families and worked. Slavery threatened separation and denied labor/pay control; freedom gave greater control without equality.
 s02-Q3a,Enslaved people had no skills.,,,Q,Diagnose only if expressed. Both built families and worked. Slavery threatened separation and denied labor/pay control; freedom gave greater control without equality.
 s02-Q3a,Free people had equal treatment everywhere.,,,O,Diagnose only if expressed. Both built families and worked. Slavery threatened separation and denied labor/pay control; freedom gave greater control without equality.
-s02-Q3b,B is a court order freeing everyone.,,,N,Diagnose only if expressed. Felix petitions the governor and provincial legislature for relief from slavery; not a court ruling.
+s02-Q3b,B is a court order freeing everyone.,,,N,Diagnose only if expressed. Felix petitions the governor and provincial legislature for relief from slavery.
 s02-Q4a,Only making bowls is a restriction.,,,x,This answer identifies no restriction; it does not establish a fixed-term-service misconception.
 s02-Q4b,Enslaved people accepted bondage.,,,E,Diagnose only if expressed. Denied control and threatened violence or separation could motivate collective freedom-seeking.
 s02-Q5,Hiring made the tailors free.,,,F,Diagnose only if expressed. Tailoring requires skill; wages go to enslavers; hiring does not grant freedom.
