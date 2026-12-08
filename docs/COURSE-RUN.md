@@ -97,9 +97,25 @@ time: a grade's section plans, then its days, then a retool, then the next grade
   alone is never a pass. A source page an agent could not open
   (a 403 or bot wall) is kept as "browser check", and the lead opens every such page in Claude in Chrome at the
   grade's close (standing rule, 2026-11-22).
-- **Fix:** one fix job after the plan read. It corrects the unit plans as well as the section plans. After a key read
-  that does not pass, the lead reviews the report and one fix job corrects every place the item appears. Then a
-  different fresh reader solves each changed item again. This repeats until the unit passes.
+- **Fix:** one fix job after the plan read. It corrects the unit plans as well as the section plans.
+- **Key loop** (social studies K to 4, 2026-12-08; measures and lessons in reviews/key-read-efficiency.md):
+  1. Prep before any read: printed items and keys built from items.csv (scripts/keypages.py), each item printed on its
+     own day's per-child page (scripts/printday.py), the blind-read prep checks (scripts/keyprep.py), a dry
+     `keyread.py pack` per unit, and a `--directions` sample for any item that scores a real record. Add the course to
+     each script's COURSES so the gate keeps it clean.
+  2. Round 1 reads every item (`all`), one fresh reader per unit (small runs batched two or three units to an agent).
+     Every job carries the blocking bar from round 1: a fault blocks only if the key marks right wrong or wrong right,
+     the task cannot be done from what is given, or something gives an answer away; overlap, edge cases and wording are
+     small. Readers use the Read tool and the named commands only, and solve art described in words from its words.
+  3. The lead reviews the report; one fix job corrects every copy of each item (scripts/itemcopy.py), quoting the
+     days.csv goal and plan line before changing what an item scores (never align down).
+  4. A page delta read of the fix diff, both ways (`keyread.py ctx`), before any blind reread: it catches most
+     fix-induced faults and settles the pages, so per-item stamps keep every item the fix did not touch.
+  5. A fresh reader solves only the changed and unread items. Repeat 3 to 5 until the unit passes. A unit still
+     failing after round 3 gets a lead review of its open faults (a tripwire, not a cap): taste-level calls become
+     small faults with reasons, real faults are fixed and re-read.
+  6. At the end, re-green the unit and section plans the fixes touched, once, by delta reads (`stamp.py line "delta
+     <node>"`), not after every round.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
 - **Days wait:** a unit's first day job starts only after the unit's recorded pass. scripts/codex_lane.py
   holds the lane until then, and `done` cannot skip it.

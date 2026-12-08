@@ -93,9 +93,10 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   words: the changed rows, the earlier findings, and one hop along `assumes` and `hands_on` both ways, ending
   RIPPLE: none or yes; otherwise it is a full read. Claude's final read is always full.
 - **Only Claude turns a layer green, in every subject** (Lemay, 2026-12-03). Codex, Gemini and any other model read
-  as contributors. In Arts and Music the gate enforces it ("Trusted final reads", below). Elsewhere, until the
-  rollout after the next Codex week, Claude files the final read with `stamp.py accept` and the gate does not check
-  who signed it.
+  as contributors. In every chain subject (all subjects outside the core four, since 2026-12-08) the gate enforces it
+  ("Trusted final reads", below). In math, science, ELA and social studies Claude files the final read with
+  `stamp.py accept` and the gate does not check who signed it. How final reads run, file and cost:
+  docs/pipeline/FINAL-READS.md.
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files of the layer read that contradict each other or
   the layer above, or a ladder gap. A weaker exit, an exit passable by pointing, or taste is SOFT and never fails a
@@ -108,17 +109,38 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   the grade, a false fact) lists it under "For the layer above", and triage turns it into an owner call on the higher
   layer. Nothing below bends quietly to fit, and nothing above is edited from below.
 - **Progressions** sit above everything else: get Cory's OK before changing a progression row, then re-read that line.
+  Notes on a row (citations, wording, a fact) may be fixed during a run with a delta read and listed; what a row
+  requires (limits, standards, links) stays the owner's call (Lemay, 2026-12-03).
+- **Serially up through the grades, always** (Lemay, 2026-12-08). Layer work in a family of courses (a subject, an
+  arts strand, health or PE) goes lowest grade or band first; the next grade starts that layer only once the grade
+  below has finished it (green, or waiting only for Claude's final read). Lessons from each grade go into the kit
+  before the next. The chain issues show it (`chain: queued`).
+- **Fixes never align down.** A fix makes the lower page fit the higher one. Before a fix changes what an item, day or
+  plan line tests, quote the days.csv goal and the plan line above it; if the fix would make it test less, change how
+  it is printed instead or stop and list it for the lead (key reads, social studies grades 2 to 4).
+- **Key reads** (the blind solve of every check item, scripts/keyread.py) run as a loop per unit, recipe in
+  COURSE-RUN.md stage 5: prep checks first (printday, keypages, keyprep), round 1 reads every item with the blocking
+  bar, fixes go through a page delta read before the blind reread of only the changed items, a unit still failing
+  after round 3 gets a lead review (a tripwire, not a cap), and the plans above are re-greened once at the end.
+  Per-item stamps keep an item's read when only other text on its page changes. Measures and lessons per grade:
+  docs/reviews/key-read-efficiency.md.
+- **Scale reads only as fast as fixes land** (the Codex run of 2026-12-02: a week's tokens in a day, little turned
+  green). Run fixes beside reads from the start, size reader pools to what fixes and re-reads can absorb, and sync the
+  PC to main often so re-reads see the fixes. Long runs live in scheduled tasks, never in a session that can end, and
+  each Codex run gets its own temp folder. Raise this before any scale-up.
 
-## Course chain (Arts and Music test, since 2026-12-02)
+## Course chain (every subject outside the core four, since 2026-12-08)
 
-- **Each Arts and Music course is a tree of layers,** worked top down: its progression slice (the course's grade band
-  and strand of data/progressions/arts.csv), frame, scope and sequence (with days.csv), unit plans, sections (plan
-  and pieces), days. `scripts/chain.py status <course>` shows it. Every subject can run as a chain;
-  `chain.ON` names the ones that do (only Arts and Music today; the others switch on one subject at a time after the
-  Codex frame test, Lemay 2026-12-03). Outside arts a course hangs from its grade's progression node
-  (prog:<subject>:<grade>); a course over several grades hangs from a band node, green only while every grade in it
-  is. Switching a subject on is the owner's call; its progression grades Claude already final-read (PR 439) are then
-  carried as final (`chain.py carry`) from a cloud session.
+- **Each chain course is a tree of layers,** worked top down: its progression node, frame, scope and sequence (with
+  days.csv), unit plans, sections (plan and pieces), days. `scripts/chain.py status <course>` shows it. `chain.ON`
+  names the subjects that run as chains: Arts and Music since 2026-12-02 (the test), and since 2026-12-08 every
+  subject outside math, science, ELA and social studies (Lemay: the open issue workflow covers all work outside the
+  core four; world languages stay shelved). An arts course hangs from its band and strand of
+  data/progressions/arts.csv; any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
+  band node over several grades, green only while every grade in it is. Switching a subject on is the owner's call;
+  Claude's final reads on file are then carried as final (`chain.py carry`, from a cloud session). A frame or scope
+  read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
+  for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
@@ -144,12 +166,19 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   contributor's own read passes again, so a final reader never pays twice for one mistake. Claude does every final read and
   orchestrates; every other model (Gemini, Codex, any other) works blind and its reads count only as contributor
   reads, so a Codex runner never passes `--final` (Lemay, 2026-12-03). `chain.py carry`
-  (the owner's call) counts a contributor read on file as final with no new read: it carried 19 of the 20 Arts and
-  Music progression slices read before this rule; Music 3 to 5 waits for its final read.
-- **Issues.** One issue per course and a sub-issue per layer (labels `chain: green`, `final read`, `open`, `blocked`),
-  rewritten by the chain workflow after each push to main. Never edit them by hand. Outside workers may take Arts and
-  Music chain work (CONTRIBUTING.md); a reader's name in a stamp is information only (Lemay, 2026-12-02): trust comes
-  from the signed commit.
+  (the owner's call) counts a read on file as final with no new read: it carried 19 of the 20 Arts and Music
+  progression slices read before this rule, and on 2026-12-08 the progression grades, frames and scopes of the six
+  subjects then switched on (139 nodes, all Claude's final reads).
+- **Issues** (the open issue workflow, Lemay 2026-12-08). The chain workflow (.github/workflows/chain.yml,
+  `chain.py issues`) keeps one issue per course and a sub-issue per layer, rewritten after each push to main; never
+  edit them by hand. They are made lazily, so the tree never floods: a course issue appears when the course has a
+  workable layer, a layer issue when its layer does. Only the highest layer that is not green is workable (`chain:
+  open`, or `chain: final read` once contributor reads passed); layers below are `chain: blocked`, and an open layer
+  whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
+  scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open
+  and its (subject, layer) has a brief in `chain.BRIEFS` and no pilot in `chain.HOLD`; otherwise the lead does it or
+  writes the brief first. A pilot issue (Music K to 2 unit plans, #658) runs before a layer opens across a subject.
+  A reader's name in a stamp is information only (Lemay, 2026-12-02): trust comes from the signed commit.
 
 ## Deferred is not locked
 
@@ -184,7 +213,9 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   pacing only: never copy its problems, wording or images into a Curio Class page.
 - A source page that refuses automated reads (a 403, a bot wall) is never fetched another way: try one other solid
   source, and if none opens, keep the fact with the url and status "browser check" and list it in your report. The
-  lead opens those pages in Claude in Chrome (standing rule, 2026-11-22).
+  lead opens those pages in Claude in Chrome (standing rule, 2026-11-22), or a local Claude session on the PC when the
+  cloud cannot. Whenever the cloud blocks work (a host, a refused command), try it locally on the PC first (Lemay,
+  2026-12-07).
 - **Ids are stable once published** (Lemay, 2026-12-04). A published id (skill, unit, section, day, item, error
   letter) is never renamed or reused: retire it and mint a new one.
 - **Facts live in CSV rows, not only in prose** (Lemay, 2026-12-04). Prose may explain a fact; a CSV row must hold it.

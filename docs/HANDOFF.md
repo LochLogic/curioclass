@@ -1,67 +1,65 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-04 (all math frames green; Codex paused; PC tidied). The reasons behind decisions are in the decision log,
+Where the work stands and what to do next, as of 2026-12-08 (every frame, scope and core unit plan green; social
+studies sections K to 4 green; the open issue workflow covers every subject outside the core four). The reasons behind
+decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
-## State now (re-baselined 2026-12-04, updated 2026-12-07)
+## State now (re-baselined 2026-12-08)
 
 The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and
-[reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md).
+[reviews/handoff-history-2026-12-01.md](reviews/handoff-history-2026-12-01.md); the 2026-12-04 state is in git.
 
 - **How work lands.** Nothing pushes to main. Units are claimed with a `unit/<course>-uNN` branch, lanes push
-  `lane/<subject>` and `lane/sections-<subject>`, other lead work goes on `lead/<topic>`, outside work on
-  `outside/<issue>-<name>`; each merges by pull request once its `gate` check shows 0 new failures (AGENTS.md, "Who
-  commits"). Open pull requests with auto-merge on; the gate takes about 25 minutes. The lead merges with admin
-  override when the review rule blocks. Every passing push to main deploys (.github/workflows/site.yml); no course is
-  shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go live first, on Cory's word.
-- **Green means read** (AGENTS.md, "Reads and stamps"). Each layer turns green only from a passing read stamped on
-  its exact files. Renumbered days keep their reads when their text is unchanged (PR #355).
-- **Only Claude turns a layer green** (Lemay, 2026-12-03, PR #361). Every other model (Gemini, Codex, outsiders)
-  writes, reads and fixes up to "ready for final read" (Dashboard blue q); Claude's final read turns it green, and a
-  failed final read reopens the issue. The gate enforces this (signed commits, `chain.py trust`) for Arts and Music
-  only. In every other subject Claude still does the final reads, by `stamp.py accept`, outside the gate, until the
-  rollout (Next steps, 2).
-- **Work board:** curioclass.org/ops is the Desk Dashboard, rebuilt from main on every deploy (scripts/ops_board.py,
-  noindex, unlisted). Stage by stage has one cell per read unit (PR #354). It needs no hand refresh; the Desk itself
-  still does.
-- **Arts and Music chain** (AGENTS.md, "Course chain"; Gemini writes and reads, Claude final-reads). All 20
-  progression slices and all 20 frames are green (PRs #366, #444, #448). Scopes: Music 3 to 5 and VA 3 to 5 green
-  (PR #457); the other 18 are with Gemini on issue #456, which also carries the Theater 9 to 12 frame's Laterna Magika
-  fix (premiered Brussels, Expo 58). The VA 6 to 8 Benin wording (scope line 86, days.csv day 65) is fixed at the scope.
-- **All progressions are green** (PR #439, under the "layers align up" rubric of PR #436).
-- **Frames and scopes, every core and after-core subject, are green** (2026-12-04 to 12-07): math, science, ELA, social studies, library, health and PE, computer science, CTE, SEL and ELD, by Claude cloud final reads. Small-change reads (`stamp.py line "delta <node>"`) now work for any course node of every subject (PR #623).
-- **Math frames: all 15 green** (2026-12-04). Codex read and fixed each frame on the PC, at most 3 rounds, then
-  Claude's final read (PRs #460, #467, #475, #486, #489, #499, #507, #511). Final reads still failed 5 of 15 frames
-  after Codex's rounds, on hard faults Claude then fixed, so the final read stays. Open items, other-layer findings and
-  accepted SOFTs: [reviews/math-frames-open-items-2026-12-04.md](reviews/math-frames-open-items-2026-12-04.md).
-- **Codex: paused 2026-12-04, PC tidied.** Scheduled tasks left, all disabled: CurioMathFrames (driver
-  _scratch\codex-math-frames\driver.py) and three older CurioClass-Codex tasks (removal offered to Lemay). The Dec 1 to 4 run records are archived in
-  S:\CurioClass-archive\codex-night-2026-12-01to04\; the Dec 2 results stay in
-  [reviews/codex-night-2026-12-02/](reviews/codex-night-2026-12-02/). Local-only key-read work was pushed as
-  `lead/sci4-u03-keyread-rescue` and `lead/ss4-u03-keyread-rescue` (check against main when the work reaches key
-  reads). Held on the PC: write-ela and write-math (1 uncommitted file each), the reports and rubric worktrees.
-  The PC's Remote Control session idles after each turn, so every run step lives in the scheduled driver; Codex writes
-  reports with apply_patch (PR #490). Any restart needs Lemay's typed OK in the thread.
+  `lane/<subject>` and `lane/sections-<subject>`, other lead work goes on `lead/<topic>` or a session's `claude/`
+  branch, outside work on `outside/<issue>-<name>`; each merges by pull request once its `gate` check shows 0 new
+  failures (AGENTS.md, "Who commits"). Open pull requests with auto-merge on; the gate takes about 25 minutes. The
+  lead merges with admin override when the review rule blocks. Every passing push to main deploys
+  (.github/workflows/site.yml); no course is shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go
+  live first, on Cory's word.
+- **Green means read, and only Claude turns a layer green** (AGENTS.md, "Reads and stamps"; how final reads run:
+  [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)). Layers align up. Layer work goes serially up through the
+  grades, lowest first (Lemay, 2026-12-08).
+- **Every progression, frame and scope and sequence of every active course is green** (2026-12-03 to 12-08), by
+  Claude final reads. World languages stay shelved (no ASL reviewer; the NCSSFL/ACTFL paraphrase question unasked).
+- **Unit plans of the four core subjects are all green** (2026-12-07 and 12-08): social studies 138, science 88, ELA
+  73, math 98 (PRs #623, #629, #635 to #639, #651). Open items:
+  [reviews/unit-reads-open-items-2026-12-07.md](reviews/unit-reads-open-items-2026-12-07.md).
+- **Social studies section plans, K to 5, one grade at a time** (thread "Green the social studies K-5 section
+  plans"): K to 4 green with every unit's key read passing (PRs #654, #659, #663, #664, #665); grade 5 is running.
+  The key loop and its prep checks are in COURSE-RUN.md stage 5; measures in
+  [reviews/key-read-efficiency.md](reviews/key-read-efficiency.md); open items in
+  [reviews/ss-sections-open-items-2026-12-08.md](reviews/ss-sections-open-items-2026-12-08.md).
+- **The open issue workflow covers all work outside the core four** (Lemay, 2026-12-08). Every subject outside math,
+  science, ELA and social studies runs as a course chain (`chain.ON`; AGENTS.md, "Course chain"); its issues are made
+  lazily and serially, each with "Files in scope", and carry `outside-ok` once their layer has a brief. Outside pull
+  requests merge on the gate alone; its "Outside scope" step (PR #662) fails any file the issue does not list.
+  Tools, Recess and site work take hand-written `outside-ok` issues.
+- **Arts and Music unit plans: the pilot is Music K to 2** (issue #658; Gemini writes, Claude final-reads; kit in PR
+  #657). The other arts K to 2 courses open after it, then 3 to 5 and up. The other chain subjects have no unit-plan
+  kit yet (`unit_skeleton.py` covers core and arts only), so their unit layers wait for the lead.
+- **Codex: paused, PC idle.** The frames drivers are stopped (STOP flags in _scratch); the weekly cap resets
+  2026-12-10, and nothing is queued for it. The PC stays on, for local work and browser checks the cloud cannot make.
+  Any Codex restart needs Lemay's typed OK in the thread.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
-- **Writing lanes** stay off; top down only after the reset.
-- **Science K, the go-live pilot.** Plan-read fixes and the K and 1 progression fixes are merged (PRs #91 to #107,
-  #126, #127). Open: the K and 1 progression re-reads (v89, v90, queued for the reset) and the picture art (manifest
-  data/art/science-kindergarten/manifest.csv, 369 pictures; the Codex art run from art-brief-science-k.md has not
-  run, and no art is on main).
-- **Science grade 2:** PR #129 merged, every fixed item re-read and passed, days restamped. Left: s06-X61c, s07-X69a
-  and s07-X69b need drawn cards before a blind read (issue #353, `outside-ok`).
-- **Accessibility:** scripts/a11y (PR #380) scans the key pages in CI (PR #384). The contrast tokens and the library
-  reader labels were fixed (PR #383, issue #382 closed), so the scan now runs `--strict`: the a11y job turns red on
-  any violation, but it is not a required check.
-- **Outside work** comes through `outside-ok` issues (CONTRIBUTING.md). The daily triage check is on hold until there
-  are outside workers.
+- **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,
+  scripts/school_year.py the report-only day budget and late cross-subject lean flags, shown at /ops/year/. Never a
+  gate.
+- **Shared word list** (data/plans/vocabulary.csv): seeded for every band (later.csv L130); word marks go into a day
+  only at its next edit or read.
+- **One source for answers:** science K's exit and assessment keys are built from items.csv (scripts/keypages.py);
+  other courses convert when they reach key reads (social studies K to 4 done).
+- **Science K, the go-live pilot:** open are the K and 1 progression re-reads and the picture art (manifest
+  data/art/science-kindergarten/manifest.csv, 369 pictures; none on main yet). **Science grade 2:** three drawn cards
+  for a blind read (issue #353, `outside-ok`).
+- **Work board:** curioclass.org/ops, rebuilt from main on every deploy (scripts/ops_board.py, noindex, unlisted).
+- **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
 - **Funding outreach** is active: [funding/OUTREACH-PLAN.md](funding/OUTREACH-PLAN.md), Part 6. Cory sends everything.
-- **Parked:** later.csv, open rows. Older paused work (the local-model pilot L147, the consolidation steps 5 and 6,
-  the probes) is described in the history files.
+- **Parked:** later.csv, open rows. Older paused work is described in the history files.
 
 Courses run by [COURSE-RUN.md](COURSE-RUN.md); [PRODUCTION-PATH.md](PRODUCTION-PATH.md) is the record of why the four core subjects were planned top down, one layer at a
 time, before more days are written.
@@ -72,7 +70,7 @@ time, before more days are written.
 - **Scopes and sequences** (steps 3 and 5): all 52 written, read by the expert and by Codex, fixed and through a
   structure pass (docs/courses/<course>/scope-and-sequence.md, data/plans/<course>/days.csv). The scope gate prints
   no rule 2 notes (social studies fixed 2026-11-15, later.csv L28).
-- **Unit plans**: social studies (138) and science (88) are green from Claude final reads (2026-12-07; PRs #623, #629, #635, #637 and the grades 1 to 3 ripple PR), and their layer-above notes are fixed with small-change reads. ELA is next, then math. Brief template: project files curriculum/ss-unit-reads/BRIEF.md (science: science-unit-reads/BRIEF.md). Open items: [reviews/unit-reads-open-items-2026-12-07.md](reviews/unit-reads-open-items-2026-12-07.md).
+- **Unit plans**: all four core subjects green (2026-12-07 and 12-08, above). Brief templates: project files curriculum/<subject>-unit-reads/BRIEF.md ([pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)).
 - **Section plans and days**: the ladder runs wrote section plans and days for science K to 3 (328 days) and social studies and ELA K to 3 (1,056 days), all fixed and gated (above); the probe sections (US History I 5.2, World History I 3.4, science grade 5, Algebra II, ELA grade 11, science grade 7) have section plans only or a few days. Grade 4 math's older plans and 48 days, made under the retired pilot plan, are held for math's units (PRODUCTION-PATH; rework list in L13). The Codex draft days (math kindergarten, science grades 4 and 5, social studies grades 4 and 5, part of ELA grade 4) are on main and unread (L105, paused).
 - **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
@@ -86,31 +84,20 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 ## Next steps, in order
 
-Every course runs by [COURSE-RUN.md](COURSE-RUN.md); PRODUCTION-PATH.md is the record of why the core was planned
-top down.
+Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
-1. **Arts and Music scopes.** Gemini fixes and re-reads the 18 scopes on issue #456; Claude final-reads each ready
-   one (`chain.py queue --final`, filed from a cloud session with `stamp.py accept --final`).
-2. **Frames for the other core subjects** (science, ELA, social studies), on Lemay's go: the math pattern (Codex on
-   the PC, two frames at a time, at most 3 read-fix rounds, then Claude's final read, about 130K tokens a high school
-   frame). Frame fixes stay in the frame's folder (scripts/codex-night/fix_pool.py). After that: roll the open-issue
-   workflow and the gate-enforced final read out to every subject (`chain.ON`, PR #452), carrying the greens over.
-3. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
+1. **Social studies sections, grade 5,** then the grade's wrap-up (its thread).
+2. **Section plans for the other core subjects,** grade by grade from K, with the key loop and its prep checks from
+   the start (science, ELA, math), on Lemay's go.
+3. **Arts and Music unit plans:** the Music K to 2 pilot (#658), Claude's final reads, the brief tightened, then
+   `chain.HOLD` dropped so the other K to 2 courses open to outside work.
+4. **Unit-plan kit for the other chain subjects** (computer science, health and PE, library, SEL, ELD, CTE): an
+   adapter in unit_skeleton.py and a brief per subject, then an entry in `chain.BRIEFS`. Until then the lead does
+   their unit plans. Three frames read before the switch-on (health K to 2, PE K to 2, SEL 3 to 5) need a delta
+   read against their changed progression rows first.
+5. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-4. **Science grade 2:** draw the three cards in issue #353, blind-read them, restamp.
-5. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
-6. **At the pause after the math frames** (Lemay, 2026-12-04; background in the thread "Assess alignment to K-12
-   architecture papers"):
-   1. **One source for answers, pilot on science K: done 2026-12-04.** 24 of the 39 key pages (every exit and
-      assessment key) are built from items.csv and wrongs.csv by scripts/keypages.py (map: data/plans/
-      science-kindergarten/key-pages.csv; gate: keypages-check). Only card notes stay hand-written. No item row,
-      day or stamped file changed, so no key read reopened. Left: the 15 activity-card keys (order, touch cards,
-      park pond and the like) answer cards that have no item row; converting them needs new practice item rows.
-      Lemay approved the approach (2026-12-04): convert each other course when it reaches key reads, not as a sweep
-      that competes with a run. Each built answer shows the item's question, and the page links its printed piece.
-   2. **Shared word list, the other bands: done 2026-12-04.** Bands 3-5, 6-8, 9-12 and math K-2 are seeded from the
-      ledger term rows marked student_word yes (1,465 rows in all, later.csv L130). Courses with no yes rows yet get
-      rows when their term rows are judged. Word marks still go into a day only at its next edit or read.
+6. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
 ## How to start
 
