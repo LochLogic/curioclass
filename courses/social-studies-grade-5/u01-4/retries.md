@@ -75,3 +75,11 @@ Made-up town: library hours may shrink. Readers ask to keep the hours. Explain t
 ________________________________________________
 
 ________________________________________________
+
+## s01-R14i
+
+Made-up town: residents share a field. Council records set its use hours. Explain how both records show shared use with authority.
+
+________________________________________________
+
+________________________________________________

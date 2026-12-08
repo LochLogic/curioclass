@@ -37,7 +37,7 @@ Q3b Explain war costs leading to revenue laws.
 ________________________________________________
 
 C
-Bank: Proclamation; Sugar; Stamp; Townshend; Tea; Intolerable.
+Bank: Tea; Stamp; Intolerable; Proclamation; Townshend; Sugar.
 1763 western settlement limited: _____
 1764 customs enforcement: _____
 1765 printed-paper tax: _____
@@ -70,13 +70,13 @@ Q5 Give each timeline event's role or outcome.
 ________________________________________________
 
 D
-1 Concord women sign purchasing boycott, 1774.
+1 Concord women sign an agreement to stop British purchases, 1774.
 2 Wheatley defends enslaved people's freedom, 1774.
 3 Rathell advertises shop stock sale, 1775.
 1780 preview:
 4 Treasurer receives donations.
 5 Women prepare soldiers' linen.
-Roles: boycott; writing; business; fundraising; army supply.
+Roles: fundraising; business; army supply; boycott; writing.
 
 Q6a Label D with the five roles.
 

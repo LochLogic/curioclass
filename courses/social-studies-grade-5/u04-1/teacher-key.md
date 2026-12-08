@@ -8,7 +8,7 @@ credit: Curio Class original writing, CC BY 4.0.
 # Unit 4 teacher-only answer key
 
 Teacher only. Before class, separate this file from every student source, form and display.
-Use shown, shown with help, not yet seen for each look-for. Never total components.
+Use shown, shown with help, not yet seen for each daily look-for; day 58 components are 1 or 0. Never total components.
 Access support alone is not content help. A language gap does not establish a history gap.
 
 ## Card notes

@@ -11,7 +11,7 @@ Read and annotate one record at a time.
 
 ## G, Georgia chronology
 Georgia attempted to ban slavery from 1735 through 1750.
-Permission began in 1751. All thirteen colonies then permitted slavery.
+Permission began in 1751.
 Record date and place: ______________________________
 
 ## W, Washington list

@@ -17,7 +17,7 @@ Days 47 to 51, forty minutes daily. Teach four distinct events with separate dat
 
 Teaching selections and recording labels are in this folder. Print only today's teaching block.
 The teacher-only answer key is in u04-1/teacher-key.md. Held exits stay covered until their part.
-Use half-sheet exits; never make an item spoken to save space. Only day 54 has an additional covered Exit box.
+Use half-sheet exits; never make an item spoken to save space. Days 44, 45, 47 to 50 and 54 also judge a covered Exit box item, revealed with the half slip.
 Every child submits individual paper. Do not display held answers during teaching or repair.
 
 ## Common errors and response

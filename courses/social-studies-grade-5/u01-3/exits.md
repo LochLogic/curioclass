@@ -23,13 +23,7 @@ ________________________________________________
 
 ________________________________________________
 
-### s01-X7b
-
-Massachusetts Bay banished Anne Hutchinson after a religious dispute. Explain what this shows about religious freedom there.
-
-________________________________________________
-
-________________________________________________
+s01-X7b is in the covered student-page Exit box, not on this slip.
 
 ## Day 8
 

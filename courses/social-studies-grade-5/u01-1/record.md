@@ -23,10 +23,10 @@ Student: __________________ Date: __________________
 |---|---|---|---|---|
 | X1a/b | questions; stake | | | |
 | X2 | Pequot disease; collective/private rights | | | |
-| X3 | promise; limit | | | |
+| X3/X3b | promise; limit; trade arrow | | | |
 | X4 | attack; survival | | | |
 | X5 | pressure; consequence | | | |
-| X6 | two programs; continuity | | | |
+| X6/X6b | two programs; continuity; two government records | | | |
 | X7a/b | aims; dissent | | | |
 | X8 | question; finding; source | | | |
 | X9 | mechanism | | | |

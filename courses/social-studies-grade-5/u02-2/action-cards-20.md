@@ -11,7 +11,7 @@ Original summaries, not quotations.
 
 ## Locator, not to scale
 Carolina plantations → Florida: St. Augustine, with Fort Mose nearby.
-Fort Mose was established in 1738 by people who escaped enslavement.
+Fort Mose was established in 1738 for people who escaped enslavement.
 Spanish freedom required service to the king and religious conversion.
 This is historical context. No one acts out these events or performs religious activities.
 

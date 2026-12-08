@@ -71,7 +71,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: 1855, the year the Vermont map's imprint prints on Card 3.
   - Wrong: Says a year that is not printed. (error M, guesses a date)
 - **E17** asks: Where was it made? On line 16, write or point to the place each map prints: the Vermont map, then Card 4.
-  - Answer: Vermont map: New York, the place printed in the imprint. Card 4: a school office.
+  - Answer: Vermont map: New York, the place printed in the imprint (the street address as printed, 172 William Street, New York, also counts; published there counts as made there). Card 4: a school office.
   - Wrong: Says Vermont, because the map shows Vermont. (error J, takes the place shown for the place made)
 - **E18** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: Which statement can be checked on the map?
   - Answer: The path runs from the gate to the shed. The other statement, nicest, is what someone thinks.

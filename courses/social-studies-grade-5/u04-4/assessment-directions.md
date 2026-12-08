@@ -18,7 +18,7 @@ Q1 five minutes; Q2 seven; Q3 three; Q4 two; Q5a four; Q5b three; Q6 three; Q7 n
 Q7a is one minute; Q7b-e share one paragraph in eight minutes, not four paragraphs.
 Allow phrases, arrows, large print and private dictation. Neutral reading fits each item's minutes.
 Collect after thirty-six minutes of work and four minutes of rereading/collection.
-No self-marking or answer display before day 59. Mark all components with the single record scale.
+No self-marking or answer display before day 59. Record each component 1 or 0 (unit plan); never total.
 The full history sample is demanding; the review must trial the thirty-six-minute allocation.
 Use the compact two-side print master assessment-print.html; assessment.md holds the same stems and source panel.
 The packet is original writing; public-domain primary meanings and modern reference facts only.

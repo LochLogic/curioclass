@@ -22,13 +22,7 @@ ________________________________________________
 
 ________________________________________________
 
-### s01-X1b
-
-The made-up town may replace its shared meadow. Explain why this matters to meadow users.
-
-________________________________________________
-
-________________________________________________
+s01-X1b is in the covered student-page Exit box, not on this slip.
 
 ## Day 2
 

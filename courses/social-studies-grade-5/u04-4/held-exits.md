@@ -17,7 +17,7 @@ Name: __________________
 Pair E56, original renderings, not quotations.
 Congress, July 1776, public Declaration: government exists to protect life and liberty.
 Onondaga Nation, present timeline about 1779: attacks burned Onondaga villages and crops.
-The attacks began at Onondaga Lake; this timeline is not a contemporary eyewitness account.
+The attacks began at Onondaga Lake.
 Credits: s04-X56D, public-domain original; s04-X56O, modern facts only.
 
 Using Pair E56, connect one promise to the event it can test.
@@ -39,7 +39,7 @@ Name: __________________
 Pair E57, original renderings, not quotations.
 Congress, July 1776, Declaration: people have equal standing and inherent rights.
 Abigail Adams to John Adams, March 31, 1776: consider women's protection in future laws.
-She opposes unlimited power for husbands. Her letter comes before July independence.
+She opposes unlimited power for husbands.
 Credits: s04-X57D; s04-X57A. Public-domain originals, selected meaning rendered in our words.
 
 Answer the unit question using Pair E57. Attribute one detail per source, explaining each detail's support.

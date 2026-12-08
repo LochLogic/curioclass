@@ -35,7 +35,7 @@ ________________________________________________
 
 ## Day 28 source card, reveal with the exit
 
-Use ohio-exit.svg. Claims are not ownership. Oneida Nation describes fur-trade rivalry and differing alliances. Delaware Nation identifies Lenape sovereignty and homeland.
+Use ohio-exit.svg. Claims are not ownership. Oneida Nation describes fur-trade rivalry and differing alliances. Delaware Tribe of Indians identifies a Lenape homeland and a Lenape government today.
 
 ## Day 28 half slip
 

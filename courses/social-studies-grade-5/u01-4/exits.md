@@ -38,13 +38,7 @@ Soil and human choices also matter.
 
 Name: ____________________
 
-### s01-X11a
-
-Made-up colonial records: New England relatives farm together. A Middle craftsperson earns wages. A Southern servant owes a bound term. A New England household enslaves someone. Name the four labor arrangements.
-
-________________________________________________
-
-________________________________________________
+The four made-up records and s01-X11a are in the covered student-page Exit box. Keep them visible for this slip.
 
 <!-- item: s01-X11b -->
 ### s01-X11b

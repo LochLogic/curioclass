@@ -23,7 +23,7 @@ Washington's 1799 list and Jefferson's 1774 Farm Book record people they enslave
 **M3.** Three arrows connect Europe, West Africa, and the Americas; route labels are withheld.
 **M4.** Read the made-up Mara record neutrally.
 
-**M5.** A 1770 notice seeks two enslaved men skilled in making clothes and offers wages.
+**M5, the work panel.** Say its name aloud: "This is the work panel." A 1770 notice seeks two enslaved men skilled in making clothes and offers wages.
 Separate modern context: The wages went to enslavers who hired them out.
 The notice is by Thomas Fell. Do not explain its legal effect for students.
 
