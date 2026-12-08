@@ -110,7 +110,8 @@ scale drawing; the scale ruler card (day 6) before any plan; the model technique
 the jury reading (day 14) before the standards are drafted. Mid: day 20 (course day 100), the idea log and first
 plan. Critique day 26, revision day 27. End: day 38 (sitting, Re8.1 and Re9.1) and day 39 (panel showing; model,
 rationale and log from kept work); response day 40. Candidate (a team-design case from Asia or Latin America):
-kept, 15 minutes inside day 3. Sensitivity: the memorial lists the dead (day 1). Math lean: grade 7 scale drawing,
+kept, 15 minutes inside day 3. Sensitivity: the memorial lists the dead (day 1); the idea log (Cn10.1) may follow
+the student's own place, or a public or invented one, marked the same (days 4, 33). Math lean: grade 7 scale drawing,
 carried by the ruler card (day 6). Processes: create 2, 4 to 8, 11 to 13, 16, 17, 20 to 24, 26 to 28, 32, 37, 39,
 40; present 31, 34, 35, 39; respond 1, 3, 9, 10, 14, 15, 18, 19, 25, 26, 29, 30, 36, 38; connect 1 to 5, 8,
 9, 11, 14, 15, 17, 20, 27, 33.

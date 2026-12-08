@@ -64,7 +64,7 @@ Arc: the room's routines come first (the set-up, the agreements card, the freeze
 adding on to a classmate, then groups choose a place card, rehearse, take the critique, revise and show it to a
 partner class. The order follows the frame: no child is asked to use voice, props or a tale before they can play
 safely in a shared place. Days by load: five ids and the year's routines learned for the first time; four days on
-technique and routine (1 to 4), five on the ideas, questions and adding on (5 to 10), five on rehearsal, critique and
+technique and routine (1 to 4), six on the ideas, questions and adding on (5 to 10), five on rehearsal, critique and
 revision (11 to 15).
 
 - Processes: create on days 4, 6, 8 to 15; perform on days 9 and 11 to 16 (showing 16); respond to another artist's
@@ -180,7 +180,8 @@ Arc: Marceau's Bip opens; the feelings warm-up, still-then-moving and the mirror
 Handspring horse and two contrasting characters follow; then a guided drama of changing feelings, and four
 responding days (remember a choice, preference, comparing self and a character, what two characters went through)
 before the groups plan, rehearse, take the critique, revise and show a "no words" scene. Days by load: the longest
-year 1 unit, eight ids in two threads; nine teaching days, then nine rehearsal days.
+year 1 unit, eight ids in two threads; nine teaching days among days 81 to 92 (with fluency on 83 and 86 and
+the guided drama on 89), then seven rehearsal and practice days (93 to 99).
 
 - Processes: create on days 88 and 94; perform on days 82 to 89 and 94 to 100; respond on days 81, 87 and 91 (Marceau,
   the Handspring horse, the teacher's show), 90 and 92, and as critic on day 97; connect on days 92 and 99.
@@ -264,7 +265,7 @@ Days 145 to 160, weeks 9 to 16 of year 2. *How do small changes in voice and mov
 Arc: Peking opera opens; the three-ways drill and think-move-speak are taught; Marceau's The Mask Maker and the
 teacher's scene played twice make performers' choices visible; problems characters face, others' feelings and the
 child's own reactions follow; groups build one character in three moods, adjust them with the teacher's side-coaching
-(155), take the unit's one critique (156), revise and show. Days by load: seven ids, nine teaching days, five rehearsal
+(155), take the unit's one critique (156), revise and show. Days by load: seven ids, nine teaching days, four rehearsal
 days.
 
 - Processes: create on days 155 to 157 (adjusting movements and sounds; the critique only on 156); perform on days 146 to 158; respond on days
@@ -290,7 +291,8 @@ Days 163 to 180, weeks 18 to 26 of year 2. *How can a sheet, a light and a box m
 
 Arc: Basil Twist's light and fabric open; the bird's-eye set plan, Karagöz and the light-and-sound cue, an object
 alone as many things, a prop that shows a place, and the two-ties card are taught first (163 to 170); then the group
-draws its kept set plan (171), labels it with the teacher as it builds over two making days (172, 173), rehearses in
+draws its kept set plan (171), labels it with the teacher on the first making day (172), before the set is built, builds it over
+the two making days (172, 173), rehearses in
 the set, takes the critique and revises with each child's "what we changed" line. Days by load: the longest year 2 unit; scenery joins props and the cue needs rehearsal, so two making days and
 four rehearsal days.
 

@@ -348,9 +348,11 @@ The same holds in years 7 and 8: on every folded fluency day that carries the un
 133, 151, 184 and their year 6 twins), the look moves into the next day's first practice time, so each unit keeps its
 two marks a student.
 
-**A shorter session (30 minutes).** The days hold: the opener drops to 3 minutes, a listening study plays its work
-once instead of twice (sittings still twice), and a written sitting moves its 5-minute self-check into the next day's
-opener; performance days hear five groups of six for about four minutes each.
+**A shorter session (30 minutes).** The teaching days hold: the opener drops to 3 minutes and a listening study plays
+its work once instead of twice (sittings still twice). A written sitting moves its 5-minute self-check into the next
+day's opener and still needs 33 minutes (set-up 2, sitting 28, collecting 3), so on that timetable each sitting day
+takes a full period the school gives it; performance days hear five groups of six for about four minutes each and
+move their self-check into the next day's opener too.
 
 ## For the lead
 

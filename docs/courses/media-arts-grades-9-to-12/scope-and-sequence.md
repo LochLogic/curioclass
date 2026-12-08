@@ -375,8 +375,8 @@ Level 4: day 557 samples MA:Cr2.1.III; days 637 and 638 sample MA:Pr5.1.IIIa and
 **A year 10 days short.** Each level names ten fold-in days, all Fluency days with nothing assessed and no owned part cut; each one's drill moves into the next day's opener as a 5-minute warm-up and saves 40 minutes, except days 114, 274 and 434, whose drill opens the written critique the day before (days 113, 273, 433), so the sittings on days 115, 275 and 435 keep their slack. Ten school days is ten course days here, since the course meets daily. Ten a level: 150 days against the frame's 160 (600 against 640 across the band).
 
 - Level 1 fold-in days: 17, 21, 37, 46, 68, 92, 101, 114, 121, 139 (10 days, 400 minutes).
-- Level 2 fold-in days: 171, 175, 185, 202, 227, 243, 252, 267, 281, 299 (10 days, 400 minutes).
-- Level 3 fold-in days: 331, 335, 345, 362, 387, 403, 412, 427, 441, 459 (10 days, 400 minutes).
+- Level 2 fold-in days: 171, 175, 185, 202, 227, 243, 252, 274, 281, 299 (10 days, 400 minutes).
+- Level 3 fold-in days: 331, 335, 345, 362, 387, 403, 412, 434, 441, 459 (10 days, 400 minutes).
 - Level 4 fold-in days: 486, 498, 512, 519, 544, 547, 550, 572, 583, 603 (10 days, 400 minutes).
 
 Where seniors leave before week 32, the days that fold first are unit 5's, 10's, 15's or 19's merged short-path days (never a critique, a revision or a respond day), and the year-end check moves no earlier than the frame allows.
