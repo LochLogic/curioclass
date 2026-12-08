@@ -367,7 +367,18 @@
         background: transparent;
         -webkit-tap-highlight-color: transparent;
       }
-      .square:focus-visible {
+      .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.square:focus-visible {
         outline: none;
       }
       .puck {
@@ -990,6 +1001,7 @@
         <h2 class="player-name"><i id="your-mark" class="side-mark"></i><span id="your-name">Amber</span></h2>
         <div id="your-tray" class="tray" aria-label="Your captured pucks"></div>
         <div class="prompt"><p id="prompt" aria-live="polite">Tap a puck, then a glowing square.</p></div>
+        <div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
         <p id="progress" hidden></p>
         <nav class="side-actions" aria-label="Table controls">
           <button class="action" id="menu-button" title="Menu (P)">Menu</button>
@@ -2325,6 +2337,14 @@ onmessage=e=>{
         return onTable && G && !busy && !G.result && !G.won && !document.querySelector('.rc-veil') &&
           (G.mode === 'friend' || G.position.side === G.human);
       }
+      function announce(text) {
+        const el = $('sr-announce');
+        if (!el || !text) return;
+        el.textContent = '';
+        requestAnimationFrame(() => {
+          el.textContent = text;
+        });
+      }
       function pick(s) {
         if (!canAct()) return;
         const list = E.moves(G.position),
@@ -2337,7 +2357,10 @@ onmessage=e=>{
           selected = null;
           chain = [];
           if (finish.length === 1) attempt(finish[0]);
-          else render();
+          else {
+            render();
+            announce('Selection cleared.');
+          }
           return;
         }
         if (selected !== null) {
@@ -2354,6 +2377,7 @@ onmessage=e=>{
             chain.push(s);
             render();
             $('prompt').textContent = 'Keep jumping with this puck.';
+            announce(`Jumped to square ${s + 1}. Keep jumping with this puck.`);
             return;
           }
         }
@@ -2363,6 +2387,9 @@ onmessage=e=>{
           clueSquare = null;
           Recess.play('tap');
           render();
+          const v = G.position.b[s];
+          const dests = new Set(list.filter((m) => m.from === s).map((m) => m.path.at(-1)));
+          announce(`Selected ${sideName(Math.sign(v)).toLowerCase()} ${Math.abs(v) === 2 ? 'king' : 'man'} on square ${s + 1}, ${dests.size} legal ${dests.size === 1 ? 'destination' : 'destinations'}.`);
           return;
         }
         const square = $('board').querySelector(`[data-s="${s}"]`);
@@ -2383,6 +2410,7 @@ onmessage=e=>{
           selected = null;
           chain = [];
           render();
+          announce('Selection cleared.');
           return;
         }
         if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(key)) {
@@ -2390,6 +2418,10 @@ onmessage=e=>{
           let to = s;
           if (key === 'ArrowLeft' || key === 'ArrowRight') {
             diagonal = key === 'ArrowLeft' ? -1 : 1;
+            const step = (key === 'ArrowRight' ? 1 : -1) * (G.flip ? -1 : 1);
+            const r = E.row(s), c = E.col(s) + step * 2;
+            const sameRow = E.square(r, c);
+            if (sameRow >= 0) to = sameRow;
           } else if (key === 'Home' || key === 'End') {
             const ms = E.moves(G.position);
             to = key === 'Home' ? ms[0]?.from : ms.at(-1)?.from;
@@ -2515,12 +2547,28 @@ onmessage=e=>{
         } else if (!checkEnd() && G.mode === 'cpu') computer();
       }
       function commit(m) {
+        const moverVal = G.position.b[m.from];
+        const moverSide = sideName(Math.sign(moverVal));
+        const moverKind = Math.abs(moverVal) === 2 ? 'king' : 'man';
         G.position = E.apply(G.position, m);
         G.last = [m.from, ...m.path];
         const k = E.key(G.position);
         G.reps[k] = (G.reps[k] || 0) + 1;
         if (isPuzzle()) G.ply++;
         if (G.mode === 'friend' && G.autoFlip) G.flip = G.position.side === 1;
+        const toSq = m.path.at(-1) + 1;
+        const caps = m.cap?.length || 0;
+        let msg = caps
+          ? `${moverSide} ${moverKind} jumps from square ${m.from + 1} to square ${toSq}, captures ${caps} ${caps === 1 ? 'puck' : 'pucks'}`
+          : `${moverSide} ${moverKind} moves from square ${m.from + 1} to square ${toSq}`;
+        if (m.promote) msg += ', crowned king';
+        const out = !isPuzzle() ? E.outcome(G.position, G.reps) : null;
+        if (out) {
+          msg += out.winner ? `. ${sideName(out.winner)} wins.` : '. Draw.';
+        } else {
+          msg += `. ${sideName(G.position.side)} to move.`;
+        }
+        announce(msg);
       }
       async function bookReply() {
         if (!onTable || !isPuzzle() || G.result || G.position.side === G.human || busy) return;
@@ -2848,6 +2896,11 @@ onmessage=e=>{
         }
       });
       addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.querySelector('.rc-veil')) {
+          e.preventDefault();
+          Recess.close();
+          return;
+        }
         if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,select,textarea,.rc-veil') || !onTable) return;
         const k = e.key.toLowerCase();
         if (k === 'h') {

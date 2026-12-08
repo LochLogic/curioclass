@@ -5533,7 +5533,8 @@ function lift(index, pointer = null) {
   $('stars').append(nodes.stars[index]);
   if (pointer === null) nodes.stars[index].focus({ preventScroll: true });
   Recess.play('tap');
-  announce('Lifted. Arrow keys move it.');
+  const crossed = state.report.perStar[index];
+  announce(`Lifted Star ${index + 1}, ${crossed} ${crossed === 1 ? 'line' : 'lines'} crossed. Arrow keys move, Shift plus arrow nudges, Enter drops, Escape puts back.`);
   draw();
 }
 
@@ -5623,11 +5624,16 @@ function starKey(event, index) {
     announce('Put back.');
   } else if (event.key.startsWith('Arrow') && state.held?.index === index) {
     event.preventDefault();
+    const prevCount = state.report.count;
     const step = event.shiftKey ? 4 : 16;
     const delta = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }[event.key];
     const p = pixels()[index];
     setPoint(index, [limit(p[0] + delta[0], 12, state.width - 12), limit(p[1] + delta[1], 12, state.height - 12)]);
-    queueDraw();
+    draw();
+    if (state.report.count !== prevCount) {
+      const n = state.report.count;
+      announce(n ? `${n} ${n === 1 ? 'crossing' : 'crossings'}` : 'No crossings, press Enter to drop');
+    }
   } else if (event.key === 'Tab' && state.held) {
     cancelLift();
   }
@@ -5974,6 +5980,11 @@ $('chart').addEventListener('cancel', event => { event.preventDefault(); closeCh
 $('chart').addEventListener('keydown', event => {
   event.stopPropagation();
   const key = event.key, grid = $('chart-grid');
+  if (key === 'Escape') {
+    event.preventDefault();
+    closeChart();
+    return;
+  }
   if (key === 'PageDown' || key === 'PageUp') {
     event.preventDefault();
     turnPage(key === 'PageDown' ? 1 : -1);
@@ -6054,6 +6065,11 @@ document.addEventListener('keydown', event => {
   }
 }, true);
 addEventListener('keydown', event => {
+  if (event.key === 'Escape' && document.querySelector('.rc-veil')) {
+    event.preventDefault();
+    Recess.close();
+    return;
+  }
   if (event.ctrlKey || event.metaKey || event.altKey || event.target.closest('input,textarea') || $('chart').open) return;
   if (event.key.toLowerCase() === 'c') {
     event.preventDefault();

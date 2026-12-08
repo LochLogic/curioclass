@@ -19,7 +19,7 @@ place?" "How did you trap the king?"
 House rules: many families play that jumps are optional. Here jumps are required, as in tournaments, and the board
 glows to show when a jump is waiting.
 
-Everything stays on this device. No accounts, no ads, no data collected. Best scores use three-letter initials only.
+Everything stays on this device. No accounts, no ads, no data collected. Best scores use three-letter initials only. Good to know: Checkers is playable by keyboard alone (Tab to the board, arrow keys and Home or End to move across squares, Enter or Space to pick up and land, H for hints, F to flip, C for clue, P for menu, Escape to clear selection or close dialogs) and announces selected pucks, moves, jumps, captures, kings and turns to screen readers.
 
 The first puzzle run counts. Each clue or wrong try adds one Move and one try; after three tries the answer plays
 with one star. Undo and Restart keep those costs. Later Encores are for fun and do not replace the first score.
