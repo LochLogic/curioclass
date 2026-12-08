@@ -13,7 +13,7 @@ Three days, 66 to 68, of 30 minutes. Unit 6 asks: what holds a country of so man
 
 ## How the days run
 
-Day 66: return and repair (5), reopen (3), step back (4), independent work (12), exit (3), look back (3). Day 67: orientation (5), then item 6 (5), item 3 (5), item 1 (4), item 2 (3), item 4 (4) and item 5 (4); five groups of six are heard in about three minutes each. Day 68: return evidence (5), reteach by component (10), fresh attempt with the exit (10), compare work (5). Every child marks the exit; the teacher hears the spoken part from one rotating six on days 66 and 68.
+Day 66: return and repair (5), reopen (3), step back (4), independent work (12), exit (3), look back (3). Day 67: orientation (5), then item 6 (5), item 3 (5), item 1 (4), item 2 (3), item 4 (4) and item 5 (4); each child gives at most one spoken ask, six in item 3's working minutes and twenty-four in those of items 1, 2, 4 and 5, about fourteen minutes of hearing in all. Day 68: return evidence (5), reteach by component (10), fresh attempt with the exit (10), compare work (5). Every child marks the exit; the teacher hears the spoken part from one rotating six on days 66 and 68.
 
 ## The ideas, at an adult's level
 

@@ -19,7 +19,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** At the top, the words "How did our school's yard change?" and a drawing of a schoolyard with a fence. Below, two ringed choices. Left: three small old-looking photographs of a yard. Right: today's lunch menu with a few drawn items.
 
-**Mark:** Circle the more helpful source. **Spoken:** "Why?"
+**Mark:** Circle the more helpful source. **Spoken,** after the child marks a choice: "What could the source you chose show us about our school's yard long ago?"
 
 ## Day 16 exit card: two classrooms
 
