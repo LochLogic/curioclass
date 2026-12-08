@@ -373,7 +373,9 @@ def unit_dir(unit):
     return 'u%02d-*' % int(unit) if unit.isdigit() else 'u*'
 
 
-CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+CHROME = next((c for c in (os.environ.get('KEYREAD_CHROME', ''), r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+                           '/opt/pw-browsers/chromium') if c and os.path.exists(c)),
+              r'C:\Program Files\Google\Chrome\Application\chrome.exe')   # cloud sessions: Playwright's Chromium (2026-12-08)
 NOTEXT = ('keyread cannot tell its student text from its teacher notes (put the student text between '
           'reading-text:start and reading-text:end comments first)')
 LONG = re.compile(r'(\sd=")([^"]{400,})(")')
@@ -440,7 +442,7 @@ def png_bytes(path):
 def screenshot(page, png):
     if os.path.exists(CHROME):
         try:
-            subprocess.run([CHROME, '--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
+            subprocess.run([CHROME, '--headless=new'] + ([] if os.name == 'nt' else ['--no-sandbox']) + ['--disable-extensions', '--log-level=3', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
                             '--user-data-dir=' + str(png.parent / 'profile'), '--window-size=1000,1000',
                             '--screenshot=' + str(png), page.as_uri()], timeout=60,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
