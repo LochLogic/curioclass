@@ -65,7 +65,7 @@ def upstream(days, items):
         d = int(r['day'])
         parts = ['\x1f'.join('%s=%s' % (k, r[k]) for k in sorted(r) if k and r[k])]   # a blank new column: no change
         for it in sorted(by.get(d, []), key=lambda x: x.get('item_id', '')):
-            parts.append('\x1f'.join('%s=%s' % (k, it[k]) for k in sorted(it) if k and it[k]))
+            parts.append('\x1f'.join('%s=%s' % (k, it[k]) for k in sorted(it) if k and it[k] and k != 'skill'))   # skill ids are a tag, not day content
         out[d] = hashlib.sha1('\x1e'.join(parts).encode('utf-8')).hexdigest()[:16]
     return out
 

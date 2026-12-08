@@ -60,7 +60,8 @@ ORPHAN = re.compile(r'\bFAIL orphans: ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits')
+             'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
+             'skills')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -95,6 +96,9 @@ def course_gates(c):
     import keyprep
     if c in keyprep.COURSES:       # blind-read prep checks (opt-in per course, 2026-12-08)
         g.append(('keyprep-' + c, ['scripts/keyprep.py', 'check', c]))
+    import skills
+    if c not in skills.SKIP and (skills.PLANS / c / 'items.csv').exists():   # every item names its skill id (L54)
+        g.append(('skills-' + c, ['scripts/skills.py', 'check', c]))
     return g
 
 

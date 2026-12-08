@@ -81,7 +81,7 @@ COURSE-RUN stage 7 checks every item; no step may call a course done on tools al
 7. The agent reads (answer key, safety, sensitivity, rights, Spanish), each by a fresh agent.
 8. Honest public claims: taught, practiced or shown per the ledger, never more.
 9. A cold read of the whole course by the curriculum expert.
-10. Accessibility conformance to a named level, for tools and print.
+10. Accessibility conformance to WCAG 2.1 AA (the level scripts/a11y scans), for the site, tools and print.
 11. A versioning and errata rule for a live course.
 12. A course-level teacher guide with pacing options, the shorter path among them.
 13. A state alignment document (one worked crosswalk on the first finished course).

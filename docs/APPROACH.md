@@ -162,7 +162,9 @@ WIDA 2020). Universal Design for Learning asks for more than one way in, more th
 2024); we treat it as a design framework, not a proven method. *Rule:* every section plan fills three hooks: an
 unaided check, English learner supports, and access. Extension goes deeper on the same standard. For each
 readiness gap the plan gives a ten-minute reteach and the earlier-grade tool or page. Curio Class is not an
-intervention program, and a student two or more years behind needs more than it offers.
+intervention program, and a student two or more years behind needs more than it offers. Every item names the
+progression skill it checks, and each teacher page lists the day's evidence by skill ("IEP fit"), so a student's IEP
+goal can be matched to the day's checks. Site and tool pages are built to WCAG 2.1 AA.
 
 **10. Motivation comes from success and purpose.**
 Students work harder when they feel they belong, have some control and see themselves improving; rewards for
