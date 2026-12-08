@@ -1012,6 +1012,7 @@ table { border-collapse: collapse; width: 100%; margin: .4em 0; } th, td { borde
 .slip { border: 1px dashed #000; height: 4.75in; width: 48%; display: inline-block; box-sizing: border-box; padding: .18in; margin: 0 1% .15in 0; vertical-align: top; font-size: 12pt; line-height: 1.3; overflow: hidden; } .slip.half { width: 98%; } .slip p { margin: .22em 0; } .slip .foot { font-size: 7pt; line-height: 1.25; margin-top: .3em; padding-top: .2em; }
 .screen { min-height: 90vh; font-size: 30pt; line-height: 1.35; page-break-after: always; padding: .3in; border-bottom: 2px solid #000; }
 .warn { border: 2px solid #000; padding: .4em; font-weight: bold; }
+.iep { font-size: .9em; border-top: 1px solid #000; padding-top: .3em; }
 .screen svg { display: block; max-width: 100%; margin: .3em 0; } .screen li { color: #555; } .screen li.now { color: #000; font-weight: bold; }
 .pair { display: flex; gap: .4in; } .pair > div { flex: 1; border: 2px solid #000; padding: .2in; }
 .sketch.work { height: 0.8in; } .sketch.small { height: 0.5in; } .sketch.tall { height: 1.5in; } .slip .sketch { height: 1.0in; } .slip .sketch.tall { height: 1.1in; } .slip .fig svg { max-height: 1.2in; }
@@ -2171,6 +2172,25 @@ def home_html(d, row, items, warn, foot):
                                                   for a, b in meta), body, qs, foot))
 
 
+def iep_fit(row, rows):
+    """The IEP fit line (L54 option A, 2026-12-08): which items of the day give evidence on which progression skill,
+    so a teacher can match a student's IEP goal to the day's checks. Built from items.csv `skill` (scripts/skills.py);
+    nothing is written into the day file, so no day mark moves."""
+    by = {}
+    for i in rows:
+        if i['check'] in ('exit', 'end') and (i.get('skill') or '-') != '-':
+            by.setdefault(i['skill'], []).append(i['item_id'])
+    if not by:
+        return ''
+    ev = '; '.join('%s (%s)' % (s, ', '.join(sorted(v, key=nkey_id))) for s, v in sorted(by.items()))
+    return ('<p class="iep"><b>IEP fit.</b> Goal: %s. Evidence by skill: %s. An IEP goal on one of these skills can '
+            'use these items as progress data.</p>' % (html.escape(row.get('goal', '').strip().rstrip('.')), html.escape(ev)))
+
+
+def nkey_id(x):
+    return [int(t) if t.isdigit() else t for t in re.split(r'(\d+)', x)]
+
+
 def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     h = d['head']
     WORD_AT[:] = [course, h.get('day')]
@@ -2206,8 +2226,9 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     gone = missing(d)
     warn = ('<p class="warn">Not ready to teach: %s missing.</p>' % html.escape(', '.join(gone))) if gone else ''
     side = branch_only(d, mine) if not end else set()
-    tb = '<h1>%s</h1><p>Teacher page</p>%s%s%s%s' % (html.escape(title), warn, header_table(d, row, parts, tt, side),
-                                                     md(teacher_prose(d), items, teacher=True), foot)
+    tb = '<h1>%s</h1><p>Teacher page</p>%s%s%s%s%s' % (html.escape(title), warn, header_table(d, row, parts, tt, side),
+                                                       md(teacher_prose(d), items, teacher=True), iep_fit(row, end or mine),
+                                                       foot)
     put(out / (name + '-teacher.html'), page(title + ': teacher page', tb, 'teacher'), encoding='utf-8')
     sb = student_html(d, course, items)
     put(out / (name + '-student.html'), page(title + ': student page', sb, 'student'), encoding='utf-8')
