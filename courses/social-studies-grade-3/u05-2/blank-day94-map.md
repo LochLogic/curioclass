@@ -20,7 +20,7 @@ Mark these on the map:
 - A dot at New York Bay, labeled New York Bay.
 - Plymouth, labeled with a dot, near Cape Cod.
 - A dot near the top of the coast, north of Plymouth, labeled New France (Quebec).
-- A dot at New York Bay, labeled New Netherland (New Amsterdam), south of Plymouth.
+- A dot at New York Bay, labeled New Netherland (New Amsterdam), southwest of Plymouth.
 
 No route line is drawn. A loop of tracing paper goes over the map; the child draws the arrow on the tracing paper.
 

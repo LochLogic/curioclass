@@ -19,7 +19,7 @@ Detail Y: Each year neighbors vote on new park rules at the meeting.
 
 Ask 1: Detail Card. Which detail answers the question, X or Y?
 
-Ask 2: Detail Card. Write a claim that answers the question, using that detail.
+Ask 2: Detail Card. Write a claim that answers the question, using a detail from the card.
 
 ## Day 134: Overlap Card (made up, for practice)
 

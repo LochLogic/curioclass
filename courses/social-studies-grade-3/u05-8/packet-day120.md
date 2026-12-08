@@ -7,7 +7,13 @@ credit: ours
 ---
 # End-of-unit sheet: two dossiers
 
-Print two pages. The teacher reads the card a task names, aloud, just before that task. Pencil only. No talk. Every card is made up unless it says real. The key is in key-day120.md.
+Print two pages for the teacher and a half-page strip for each child. The teacher reads the card a task names, aloud, just before that task. Pencil only. No talk. Every card is made up unless it says real. The key is in key-day120.md.
+
+## Strip: short prompts S1 to S8
+
+One half page for each child. The teacher reads each prompt aloud once, one a minute. Each child answers on the strip with one mark, word, line or arrow. Every card on the strip is invented for practice. Beside S3, print a small outline map: Europe on the right with a dot labeled the Netherlands, the Atlantic in the middle, the Northeast coast on the left with one river.
+
+Items: [[s05-S1]] [[s05-S2]] [[s05-S3]] [[s05-S4]] [[s05-S5]] [[s05-S6]] [[s05-S7]] [[s05-S8]]
 
 ## Dossier A: Harbor Town Record
 

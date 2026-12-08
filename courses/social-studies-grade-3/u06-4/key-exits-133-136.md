@@ -18,7 +18,7 @@ Card note: on the E133 card, X only lists the rules.
 - **E133** asks: Detail Card. Which detail answers the question, X or Y?
   - Answer: Y.
   - Wrong: X, because it is a fact. (error G, a fact with no link to the claim is taken as evidence)
-- **E133b** asks: Detail Card. Write a claim that answers the question, using Detail Y.
+- **E133b** asks: Detail Card. Write a claim that answers the question, using a detail from the card.
   - Answer: The people of Willow Park have a say about the park, because each year neighbors vote on new park rules.
   - Wrong: The park should be kind to people. (error Q, agreement is taken to mean kindness)
 
