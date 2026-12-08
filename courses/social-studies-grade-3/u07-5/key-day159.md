@@ -19,7 +19,7 @@ Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Pr
   - Answer: Any two supported groups: business owners such as Hayden (B); Irish, Jewish and Italian neighbors (C); Latino and Asian families who came later (C). A child who names people forced to make sugar and molasses (B) is also right.
   - Wrong: Founders reached empty land. (error A, founding is taken to begin all life there)
 - **Q1b** asks: Cards B and C. Write what a card says about a group you named.
-  - Answer: Anything a card says: people were forced to make sugar and molasses (B); Hayden ran a clothing store and housed people seeking freedom (B); the neighborhood was Irish, Jewish and Italian and the synagogue is now a parking lot (C).
+  - Answer: Anything a card says: people were forced to make sugar and molasses (B); Hayden ran a clothing store and housed people seeking freedom (B); the photograph shows the Haydens' house in Boston (B); the neighborhood was Irish, Jewish and Italian and the synagogue is now a parking lot (C).
   - Wrong: Everyone who worked there was paid and free. (error J, enslaved people are taken to be free workers)
 - **Q1c** asks: Card C. Name one change in who lived there.
   - Answer: Later, Latino and Asian families came to live there too.
