@@ -31,7 +31,7 @@ Teacher only. Keep apart from the exit cards (cards-exits-7-10.md); never hand t
 - **E8b** asks: Reed Pond Card. Name one physical feature on the card.
   - Answer: The pond, the creek or the hill: land or water that nature made.
   - Wrong: The gate. (no letter, names something people made)
-- **E8c** asks: Reed Pond Card. Which part of the map told you what that symbol stands for?
+- **E8c** asks: Reed Pond Card. Which part of the map told you what the pond's symbol stands for?
   - Answer: The legend.
   - Wrong: It is the blue one. (error B, color taken as the meaning)
   - Wrong: The title. (no letter, the title given the legend's job)

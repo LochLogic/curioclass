@@ -51,7 +51,7 @@ Source: the Narragansett Indian Tribe's own website.
 
 Ask: Record B. Who leads the Narragansett Indian Tribe today?
 Ask: Record B. Describe one thing the Narragansett Indian Tribe shares.
-Ask: Whose website tells about the tutoring, counseling and workshops?
+Ask: Record B. Whose website tells about the thing you described?
 Our unit question is "How have the Native nations of our region shaped this place, then and now?" Today we compare an example from our region with one from Wisconsin.
 Ask: Records B and D. How have Native nations shaped places in the past and today? Write one claim that fits both records.
 Ask: Record D. Give one detail from D that supports the part of your claim about the past.

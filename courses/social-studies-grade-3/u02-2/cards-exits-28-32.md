@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 28 to 32
 
-Print "invented for practice" on each card except the day 30 excerpts and Notices A and B. Each answer is written; some are also heard.
+Print "invented for practice" on each card except the day 30 official excerpts and Notices A and B. Each answer is written; some are also heard.
 
 ## Day 28: Job Card
 
@@ -26,7 +26,9 @@ Ask 2: Write one way Quill Town's form is different from Boston's.
 
 ## Day 30: District half sheet
 
-Not invented. Fresh official excerpts, not used in teaching: our district, an elected board, an appointed board. The asks print on day 30's half sheet.
+Fresh official excerpts, not used in teaching: our district, an elected board, an appointed board. The asks print on day 30's half sheet.
+
+Our district (default, made up by Curio Class for a class without its own district excerpt; print "invented for practice" on it; the teacher replaces this default). Alder Public Schools. The school committee sets policy for all the schools. Voters elect its members. The committee hires the superintendent, who leads the daily work of the schools.
 
 ## Day 31: Town Hall Card
 

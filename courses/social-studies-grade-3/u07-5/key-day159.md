@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from packet-day159.md. Marking: the teacher scores each row 2, 1 or 0 after class, with the missing part and its error letter (unit plan field 5); nothing is self-marked. R items score earlier records from the folder.
 
-Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
+Card notes: map A, Buell's 1784 map, shows Massachusetts and present Maine together; that is the Q2 answer, so never say it aloud. For packet E, choose a record with a dated line about who did what work here, such as a mill hiring weavers in a named year. For Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -58,7 +58,7 @@ Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, t
   - Answer: Scored from the work handed in: a named person beyond the class and a reason.
   - Wrong: Only I care because I like it. (error I, an opinion with no one else in it)
 - **R2** asks: Day 142 note, revised. What does the nation's page say about its people?
-  - Answer: Scored from the work handed in: the nation by its own name and one thing the page says, in the present tense where the page does.
+  - Answer: Scored from the work handed in: one thing the nation's page says about its people, in the present tense where the page does.
   - Wrong: The town began when it was founded, so nobody was here before. (error A, founding is taken as the start of all life there)
 - **R2b** asks: Day 146 record, revised. Are the speaker and both dates named?
   - Answer: Scored from the work handed in: the speaker, the interview date and the time remembered.

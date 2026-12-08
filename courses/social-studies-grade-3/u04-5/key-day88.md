@@ -43,7 +43,7 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
   - Answer: Its Education Department offers tutoring, counseling and workshops, including for children of other federally recognized tribes.
   - Wrong: Native peoples gave nothing useful. (error U, contributions denied)
   - Wrong: Corn and beans, from every nation. (error G, contributions treated as belonging to every nation with no source)
-- **Q5b** asks: Whose website tells about the tutoring, counseling and workshops?
+- **Q5b** asks: Record B. Whose website tells about the thing you described?
   - Answer: The Narragansett Indian Tribe's website. Accept "the tribe's own website" when the child has named the tribe.
   - Wrong: A book. (error x, no source named from the packet)
 - **Q6** asks: Record C. Where does the sugar camp stand?

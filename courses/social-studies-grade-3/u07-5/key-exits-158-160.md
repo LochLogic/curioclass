@@ -28,10 +28,10 @@ For E158b, a so line is one such added line.
   - Answer: 1940 to 1960.
   - Wrong: The library replaced the bus route in 1940. (error K, a new development is taken to end the older one)
 - **E160b** asks: Bus Card. Say how the stop may have helped people reach the library.
-  - Answer: How the stop may have helped riders reach the library, such as a shorter walk, said with may or could.
+  - Answer: How the stop may have helped riders reach the library, such as a shorter walk.
   - Wrong: The library proves everyone rode the bus. (error D, one record is taken as everyone's experience)
 - **E160c** asks: Bus Card. What evidence is needed before calling the route a cause?
-  - Answer: Route records and library records, such as who rode and who visited.
+  - Answer: Evidence that links riding the route to library visits, such as route and library records, or library visitors saying they came by bus.
   - Wrong: The stop proves the route caused it. (error x, an overlap is taken as proof of cause; no register letter fits)
 
 <!-- end keys -->

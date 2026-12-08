@@ -68,7 +68,7 @@ Teacher only. Never given to children.
 - **Q6** asks: State card. When was our state's constitution adopted?
   - Answer: The year on the overlay for our state (Massachusetts: 1780).
   - Wrong: Every state adopted it in 1780. (error R, one state year taken for every state)
-- **Q6b** asks: State card. What is one right it protects?
+- **Q6b** asks: What right does the State card say it protects?
   - Answer: The right on the overlay (default, Massachusetts Article XIV: protection from unreasonable searches).
   - Wrong: You must earn the right. (error M, a right taken as a prize for obeying)
 - **Q7** asks: State card. Name one part of our state government and its job.

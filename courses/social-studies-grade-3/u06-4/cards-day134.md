@@ -23,4 +23,10 @@ The teacher writes one cue on each strip: order, spacing or overlap. Revise on a
 
 ## Records to revise (student page)
 
-Read the teacher's one-line note on each record from days 125, 128 and 131. Write a new line for each. Do not copy the note. Item: [[s06-P134b]]
+Read the teacher's one-line note on each record from days 125, 128 and 131. Write a new line for each. Do not copy the note.
+
+- 125: Who else cares about the big question? Why?
+- 128: Who drafted the national plan? Who approved it?
+- 131: Fix your sort. Then: does being denied a vote make someone not a citizen? Why?
+
+Item: [[s06-P134b]]

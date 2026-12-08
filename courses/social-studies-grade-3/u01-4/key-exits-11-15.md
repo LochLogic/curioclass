@@ -41,7 +41,7 @@ Teacher only. Keep apart from the exit cards (cards-exits-11-15.md); never hand 
 - **E14** asks: Fenmark Panel, invented for practice. Use the key: what kind of feature is place A?
   - Answer: A cape: land that sticks out into water, as the key shows.
   - Wrong: A bay. (error F, a cape called a bay)
-  - Wrong: It is the green one. (error B, color in place of the key)
+  - Wrong: It is the brown one. (error B, color in place of the key)
 - **E14b** asks: On the Fenmark Panel, what kind of feature is place B?
   - Answer: A bay: water that curves into the land, as the key shows.
   - Wrong: A cape. (error F, a bay called a cape)
@@ -63,7 +63,7 @@ Teacher only. Keep apart from the exit cards (cards-exits-11-15.md); never hand 
 
 Teacher example, not shown to children: Massachusetts touches New Hampshire, Vermont, New York, Connecticut and Rhode Island (source 12B).
 
-Drawing notes for the Fenmark Panel (for whoever prints it): A is land that sticks out into the water; B is water that curves into the land; C is a row of brown triangles; D is a wavy blue line. The key says brown triangles are mountains and a wavy blue line is a river.
+Drawing notes for the Fenmark Panel (for whoever prints it): A is land that sticks out into the water; B is water that curves into the land; C is a row of brown triangles; D is a wavy blue line. The key says brown triangles are mountains, a wavy blue line is a river, a cape is land that sticks out into water and a bay is water that curves into the land. The exit card (cards-exits-11-15.md) carries the same placements and key.
 
 ## Practice card keys (teacher only)
 

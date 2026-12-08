@@ -15,7 +15,7 @@ The teacher builds L from the current town map, the early town map and a photogr
 
 ## G: park map (invented for practice)
 
-A made-up park on a grid of three columns A to C west to east and three rows 1 to 3 south to north. Words: "The park entrance is in the southwest corner. The pond is in the northwest corner. The pavilion is in the northeast corner. North is up. One square is 15 meters." Children place the three places and add a key, a north arrow, a scale bar and a title.
+A made-up park, Aspen Park, on a grid of three columns A to C west to east and three rows 1 to 3 south to north. Words: "This is Aspen Park. The park entrance is in the southwest corner. The pond is in the northwest corner. The pavilion is in the northeast corner. North is up. One square is 15 meters." Children place the three places and add a key, a north arrow, a scale bar and a title.
 
 ## W: world grid
 

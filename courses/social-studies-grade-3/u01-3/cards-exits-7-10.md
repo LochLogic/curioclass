@@ -15,7 +15,7 @@ Title Clover Court. Legend: a ring with a dot is the fountain; a short bar is th
 
 ## Day 8: Reed Pond Card
 
-A map with a pond, a creek, a hill and a gate, with the pond and gate four bars apart. Ask: about how many bars apart are pond and gate; name one physical feature on the card; which part told you what that symbol stands for.
+A map with a pond, a creek, a hill and a gate, and a legend with a symbol for each, with the pond and gate four bars apart. Ask: about how many bars apart are pond and gate; name one physical feature on the card; which part told you what the pond's symbol stands for.
 
 ## Day 9: Landmark Exit Caption
 

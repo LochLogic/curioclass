@@ -46,8 +46,10 @@ Card note, day 63 locator: shape A is shaded on the southern coast; shape B lies
 ## Day 64
 
 - **E64** asks: Marsh End and Dunmore cards. Write one likeness, with a detail from each.
-  - Answer: Both set aside space for trading: Marsh End has covered stalls and Dunmore has shared bays.
+  - Answer: Both set aside space for trading: Marsh End has covered stalls and Dunmore has shared spaces where sellers lay out cloth.
   - Wrong: Both are markets. (error K, no detail from the source; a liking or a title only)
   - Wrong: All markets have covered stalls. (error J, one source or market taken to speak for everyone)
 
 <!-- end keys -->
+
+Drawing notes for the Ghana Exit Locator (for whoever prints it; not shown to children): A is the outline of Ghana today, on the coast of the Gulf of Guinea; B stands where the old Ghana Empire lay, far to the northwest; C is the outline of Burkina Faso, north of Ghana. Print only the letters on the card.

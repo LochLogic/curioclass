@@ -38,7 +38,7 @@ Teacher only. Keep apart from the packet (packet-day23.md); show on day 24 after
   - Answer: A bar labeled 15 meters for one square.
   - Wrong: A bar marked 15 steps. (error D, a ground distance read as footsteps)
 - **Q2e** asks: Give your map a title that names the place.
-  - Answer: A title such as A Made-up Park.
+  - Answer: A title that names the park, such as Aspen Park or Aspen Park Map.
   - Wrong: Map. (no letter, a title that does not name the place)
 - **Q2f** asks: Revised school-grounds map: are four features in the right place?
   - Answer: Four features each in the right place, with direction and about how far. Judged from the day 10 map revised on day 22.
