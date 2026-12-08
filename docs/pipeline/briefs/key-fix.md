@@ -20,6 +20,11 @@ AGENTS.md first.
    - **This job also fixes the unit plan** (`s*.md`). If a change affects a goal, code, part, day or number of days,
      check it against scope-and-sequence.md first. If they disagree, change nothing there and list it for the lead.
      When the goal is right and the question does not match it, change the question.
+   - **Never align a goal down** (2026-12-08: three fixes in grades 2 to 4 made an item test less than its days.csv
+     goal, and one also edited the plan to match). Before changing what an item tests, quote the days.csv goal and the
+     plan line for it. If removing a fault would make the item test less than either, keep what it tests and change
+     how it is printed instead (another sheet, another order, a reworded later line); if you cannot, stop and list it
+     for the lead. Never edit a plan line so that it asks for less than the days.csv goal.
    - Change plan CSVs only with `scripts/rows.py` (run it with --help first).
    - Never edit item-reads.csv, reads.csv, the ledger, defects.csv, later.csv, sources.csv, scope-and-sequence.md,
      texts/, scripts/, other docs/ or another course. Never edit generated files: section skeletons, day skeletons or

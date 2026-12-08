@@ -96,11 +96,27 @@ Run each on your own day before you hand in. The cheap read uses this list too.
     product scored from collected work prints "Scored from the work you handed in. Write nothing here."; Words and
     supports holds only words the day uses; no reserved source is named before its day.
 
+18. **Key-ready items** (the faults blind key reads found most, social studies K to 4, 2026-12-08). The key scores
+    only what the stem asks: no step, "and" clause or required detail beyond it (turn an extra into a note on a wrong
+    letter). The key credits every right answer a child could give from what is printed, including another correct
+    description of the same thing. One ask per item. One printed form of each item and each source: when a sheet is
+    folded into the student page, say so and print it nowhere else. No label, legend, grid line, caption or a later
+    question on the same side gives an answer away (no pre-drawn bars on a grid the child fills in; a later stem does
+    not name an earlier answer). Dots, insets and places the key names are labeled or numbered on the child's copy.
+    Each child has their own sheet for every item scored from paper. An item that depends on something read aloud
+    has that text in the teacher page's words, to be read word for word.
+19. **Pages a blind reader can see** (`scripts/keyprep.py check <course>` finds these). A page that is teacher-only
+    says `audience: teacher` in its front matter. A child's page has no title or heading with teacher, key, answer,
+    score or private in it, and no file name with key, answer, teacher, record or log in it. An exit ticket's
+    [[ids]] are check items ("Exit box" in the practice column). A card whose printed text is the answer carries
+    `<!-- keyread: choices <ids> -->`.
+
 ## Gates (run until 0 failures for your day)
 
     python -X utf8 scripts/plan.py check
     python -X utf8 scripts/lesson.py check
     python -X utf8 scripts/lesson.py build
+    python -X utf8 scripts/keyprep.py check <course> <unit>      (blind-read prep: rules 18 and 19)
 
 Read the notes for your day too: each one is a question to answer, in the file or in your report. Open the built
 `dNNN-teacher.html` and `dNNN-home.html` once and read them as the teacher and the parent would. Failures in
