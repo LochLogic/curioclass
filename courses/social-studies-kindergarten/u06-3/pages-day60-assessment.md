@@ -87,12 +87,12 @@ The same two cards, and a picture of an adult at paid work. Spoken: The owner wa
 
 ## s06-E19 (whole)
 
-The wonder wall and the child's day 59 source card are before the child (one card, three pictures: Work Around Us, Jobs Book, Our Store Record). Spoken: Why do people work? Say I think people work ___. The teacher scribes the claim; the card and what it shows are asked next.
+The wonder wall and the child's day 59 source card are before the child (one card, three pictures: Work Around Us, Jobs Book, Our Store Record). Spoken: Why do people work? Say I think people work ___. The teacher scribes the claim; the picture and what it shows are asked next.
 
 ## s06-E20 (whole)
 
-The same cards and the same claim. Spoken: Which card helped you decide?
+The same card and the same claim. Spoken: Which picture helped you decide?
 
 ## s06-E20b (whole)
 
-The same cards and the same claim. Spoken: What does that card show? If no card was named, the teacher first points to the three pictures and says: Pick one, and tell me what it shows.
+The same card and the same claim. Spoken: What does that picture show? If no picture was named, the teacher first points to the three pictures and says: Pick one, and tell me what it shows.
