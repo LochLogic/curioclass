@@ -1,0 +1,15 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 3.4 (own diff: the day 63 exit locator card and its new drawing notes, the Techiman Record credit and title, the E64 Dunmore detail; parent diff: s03 day 64 exit row and the Techiman paragraph). The day 63 card now letters three unnamed shapes by position only (A on the coast, B far northwest, C just north), and the drawing notes in the key (A is Ghana, B the old Ghana Empire, C Burkina Faso) agree with the card, the key's card note, the E63 key (shape A, the coastal one) and s03's day 63 row; the geography is right (the old empire lay in present Mauritania and Mali, northwest of Ghana; Burkina Faso borders Ghana on the north). The Record card and its title now print "reported in a Ghanaian newspaper, 24 June 2023" with no paper name, which is what both u03-4.md field 1 and the revised s03 field 6 require (the name stays in sources.csv U3J; d063 says the same). s03 now says the Assembly pages are not used; u03-4.md already says they are not used on days 63 to 65 and stay unused (field 11). E64's "shared spaces where sellers lay out cloth" matches the card text, the key, the section plan field 3 and the K row in field 4, and s03's day 64 row. The s03 changes to Q6, days 56 and 57 belong to other sections and do not reach 3.4. No hard fault.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| courses/social-studies-grade-3/u03-4/cards-exits-61-64.md:28 | SOFT | The card's description line ends "Drawing notes are in key-exits-61-64.md", a printer note inside a child-facing card description; harmless if the build prints only the drawn card. | None needed; optionally move the pointer into the key's card note. |
+| docs/courses/social-studies-grade-3/u03-4.md:16 | SOFT | Field 1 says the newspaper is named "only in sources.csv U3J"; s03 field 6 now says the name stays in sources.csv and in the unit plan for teacher and lead. Not a contradiction (both keep it off every student and family page), just looser wording. | Optionally align the phrase with s03 at the next edit. |
+
+For the lower layers: none.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:3.4": {"courses/social-studies-grade-3/u03-4/blank-cue-sheet.md": "bfc638530bd8afa7", "courses/social-studies-grade-3/u03-4/blank-day61-map-legend.md": "309a89e6e90ec321", "courses/social-studies-grade-3/u03-4/blank-day62-arrows.md": "372b1f3dee30b33e", "courses/social-studies-grade-3/u03-4/blank-day64-compare.md": "ef62b8cd7d9a4c73", "courses/social-studies-grade-3/u03-4/cards-day61.md": "67b052ec4429c5ed", "courses/social-studies-grade-3/u03-4/cards-day62.md": "c3bc03491e7fe182", "courses/social-studies-grade-3/u03-4/cards-day64.md": "c5317dac9651fc11", "courses/social-studies-grade-3/u03-4/cards-exits-61-64.md": "ab9cf60879cbaae2", "courses/social-studies-grade-3/u03-4/cards-techiman-record.md": "c373a9b16e53f291", "courses/social-studies-grade-3/u03-4/key-exits-61-64.md": "14ffb787406253eb", "courses/social-studies-grade-3/u03-4/opener.md": "80bc2494fcf417f0", "docs/courses/social-studies-grade-3/u03-4.md": "dd39860fa93548a1"}} -->

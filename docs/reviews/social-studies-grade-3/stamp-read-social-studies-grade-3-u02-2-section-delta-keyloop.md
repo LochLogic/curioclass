@@ -1,0 +1,13 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of the day 30 exit card and key (parent diff none). The half sheet now labels the boards Board A and Board B, never by selector. It also prints made-up defaults (Alder Public Schools, Birch Valley Schools, Stone River Schools), each marked to print "invented for practice" and to be replaced by the teacher's own excerpts. The E30b key gives the default answers (voters; voters; the mayor of Stone River). The removed wrong answer was off-ask for E30b. d030.md already uses the Board A and Board B labels and the defaults. No hard fault.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| docs/courses/social-studies-grade-3/u02-2.md:5 | SOFT | The list of made-up places omits the new day 30 defaults (Alder Public Schools, Birch Valley Schools, Stone River Schools). | Add them to the header list. |
+| docs/courses/social-studies-grade-3/u02-2.md:32 | SOFT | E30 still says "fresh official excerpts" and "the elected board / the appointed board", without the Board A and B labels or the made-up default fallback that the card and day page now carry. | Mention the labels and the default fallback in the E30 line. |
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:2.2": {"courses/social-studies-grade-3/u02-2/blank-committee-boxes.md": "89c5b3ad6cc36ea3", "courses/social-studies-grade-3/u02-2/blank-local-record-class-edition.md": "c5db1f87ff2e6de0", "courses/social-studies-grade-3/u02-2/blank-nation-card.md": "c1a5e85a7b6b1a41", "courses/social-studies-grade-3/u02-2/blank-our-towns-chart.md": "31e6979e415d3fc3", "courses/social-studies-grade-3/u02-2/blank-strip-collect-spend.md": "410dc3103e5965eb", "courses/social-studies-grade-3/u02-2/blank-town-packet-frame.md": "2c6f36e38639f8e7", "courses/social-studies-grade-3/u02-2/cards-bayview.md": "d324bf100096b0e3", "courses/social-studies-grade-3/u02-2/cards-exits-28-32.md": "fc877ce38036294e", "courses/social-studies-grade-3/u02-2/cards-role-forms.md": "5cd9bc0a71399f82", "courses/social-studies-grade-3/u02-2/cards-school-decisions.md": "b6b4add7683010ae", "courses/social-studies-grade-3/u02-2/cards-service-costs.md": "4defba0baea80421", "courses/social-studies-grade-3/u02-2/cards-tax-fee.md": "56c5eaa2f310b2cc", "courses/social-studies-grade-3/u02-2/cards-three-jobs.md": "246ad58840f01307", "courses/social-studies-grade-3/u02-2/cards-town-forms.md": "8356e88c48c6ced4", "courses/social-studies-grade-3/u02-2/key-exits-28-32.md": "8881c6f2d98fdbec", "courses/social-studies-grade-3/u02-2/opener.md": "361b7e02d682eb4a", "docs/courses/social-studies-grade-3/u02-2.md": "b35c3ee2fe8ae3fa"}} -->

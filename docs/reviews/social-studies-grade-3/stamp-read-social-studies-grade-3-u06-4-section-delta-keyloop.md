@@ -1,0 +1,13 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 6.4 (own diff: the day 134 "Records to revise" page now prints one prompt for each of the 125, 128 and 131 records; E133b's stem changed from "using that detail" to "using a detail from the card" in the exit card, its key and u06-4.md field 3; parent diff: s06 field 5 rows for days 125 and 127 to 133, the day 132 timing paragraph and a defaults line). The three printed revision prompts match the items they feed on day 135: 125 to s06-R1 (who else cares, and why), 128 to s06-R2 and R2b (who drafted and who approved the national plan), 131 to s06-R3 (does being denied a vote make someone not a citizen). They match u06-4.md day 134 (importance to others; who drafted and approved; the sort), and s06's day 128 row now names the origins part as R2, R2b. Because these records are revised after written feedback, printing the questions they will be scored on is by design, not a giveaway. The E133b stem now matches s06's day 133 row word for word, and s06's reason (E133b names no detail, so it does not give away E133) holds on the card and key. The s06 rows for 125, 127 to 132 and the day 132 timing belong to 6.1 to 6.3; nothing in them changes what 6.4 teaches or scores. No hard fault and no SOFT findings.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+
+For the lower layers: none.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:6.4": {"courses/social-studies-grade-3/u06-4/cards-day133.md": "1da3279835acd9d4", "courses/social-studies-grade-3/u06-4/cards-day134.md": "33c5626663ac9db6", "courses/social-studies-grade-3/u06-4/cards-day136-fresh.md": "23a107554058f9b5", "courses/social-studies-grade-3/u06-4/cards-day139.md": "61bf56df8a4d6f29", "courses/social-studies-grade-3/u06-4/cards-day140.md": "41cfb5c03c6c3b26", "courses/social-studies-grade-3/u06-4/cards-exits-133-136.md": "3a9c2213747865ed", "courses/social-studies-grade-3/u06-4/key-check3.md": "6d82f008beae2914", "courses/social-studies-grade-3/u06-4/key-day135.md": "075809fbfc408952", "courses/social-studies-grade-3/u06-4/key-exits-133-136.md": "3ac385994016ad5d", "courses/social-studies-grade-3/u06-4/key-exits-139.md": "f779d028c75dc01a", "courses/social-studies-grade-3/u06-4/key-exits-140.md": "3c9847f37e226619", "courses/social-studies-grade-3/u06-4/opener.md": "47a216fd8c182772", "courses/social-studies-grade-3/u06-4/packet-check3.md": "b9eb7b0cdc028d81", "courses/social-studies-grade-3/u06-4/packet-day135.md": "45d7fe09a402db0d", "courses/social-studies-grade-3/u06-4/written-moves-day136.md": "78fd68dc39483717", "docs/courses/social-studies-grade-3/u06-4.md": "a9790b3ec3a8e6dd"}} -->
