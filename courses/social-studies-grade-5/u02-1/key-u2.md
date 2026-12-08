@@ -119,7 +119,7 @@ Different supported claims are accepted. Summaries are not quotations.
   - Answer: 1751, when Georgia permitted slavery.
   - Wrong: Only southern colonies ever permitted it. (error C, Diagnose only if expressed. 1751, when Georgia permitted slavery)
 - **Q1c** asks: Compare slavery in the two cities; name one thing M2 cannot show.
-  - Answer: Common but not universal; proportions differed. Name one true limit of the evidence, such as: it is not an all-colony count, it covers one year, or it counts households rather than people.
+  - Answer: Slavery was common in both: 42 percent of New York City households, so not all, and a higher share of households in Charleston. Name one true limit of M2, such as: it is not an all-colony count, it covers one year, or it counts households rather than people.
   - Wrong: Every household enslaved someone. (error K, Diagnose only if expressed. Common but not universal; proportions differed. It is not an all-colony count)
 - **Q1d** asks: Name one early national leader who enslaved people.
   - Answer: George Washington or Thomas Jefferson; accept any other documented early national leader who enslaved people, such as James Madison or Benjamin Franklin.
