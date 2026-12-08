@@ -12,7 +12,7 @@ Before class, separate this key and all overlays from student masters.
 
 Timing: Q1a/b/c six; Q2a/b four; Q3 three; Q4a/b/c/d twelve; Q5 one; Q6 six; Q7 two minutes. Total 34.
 
-Use record.md's one descriptive scale, no points.
+Use record.md's one descriptive scale: shown, shown with help, not yet seen, which the unit plan records as 2 secure, 1 developing, 0 missing.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
