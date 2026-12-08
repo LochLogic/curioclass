@@ -27,7 +27,7 @@ Each card names the country by its own name, in the present tense where it lives
 
 ## Said aloud
 
-The three questions of unit 1 asked of each card: "Who made it? Curio Class. When? 2026. Where made? In our class, from named public pages." The teacher fills the history row for both. Pip says E on day 51: "Everyone in Japan does puppet theater." The right idea is said beside it: "The card shows one thing some people do; it does not say everyone."
+The three questions of unit 1 asked of each card: "Who made it? Curio Class. When? 2026. Where made? In our class, from named public pages." Pip says E on day 51: "Everyone in Japan does puppet theater." The right idea is said beside it: "The card shows one thing some people do; it does not say everyone."
 
 ## Key (teacher)
 

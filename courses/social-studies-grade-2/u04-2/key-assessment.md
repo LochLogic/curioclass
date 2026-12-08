@@ -44,8 +44,8 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E8** asks: On the Japan people card, write or draw whether the six pictured people show that everyone in Japan lives the same way.
   - Answer: No, they show some people, not everyone.
   - Wrong: Yes, everyone in Japan does these things. (error E, examples taken for everyone)
-- **E9** asks: Teacher, after class: read the child's day 54 revised chart, the culture, language and government rows (the teacher filled the history row).
-  - Answer: Each of the three rows holds a supported contrast with a card pointed to, and none says everyone does one thing.
+- **E9** asks: Teacher, after class: read the child's day 54 revised chart, the history, culture, language and government rows.
+  - Answer: Each row holds a supported contrast with a card pointed to, and none says everyone does one thing.
   - Wrong: Japan has puppets and Saudi Arabia has none. (error E, a culture row that gives one country none or everyone one thing)
   - Wrong: Government: they are different because I think so. (error K, a row with no card pointed to)
 - **E10** asks: On Trade Stories B, write or draw one reason the buyer in the United States might choose a cap made in Peru.
