@@ -9,9 +9,11 @@ credit: ours; every case is made up
 
 Nothing here is taught before day 95. Read each card aloud once, again when asked. Say first: "Cottonwood and Tamsin Bay are made up." Print "invented for practice" on each. Pointing, drawing and dictation count.
 
+Printed per child: the Cottonwood letter pictures; each child marks their own. Our Decision Record is a picture copy per pair.
+
 ## The Cottonwood letter (items 8 and 9)
 
-Read aloud, once: "Cottonwood is a made-up town in the United States. Our town has bakers, bus drivers and boat builders. We speak different languages at home and keep different festivals. Every spring the grown citizens of Cottonwood mark a ballot for mayor and drop it in the same kind of box. Everyone in town follows the same laws, such as stopping at the red light." Two pictures: a ballot box with a slip, and two festival lanterns. Nobody is asked about their own home or language.
+Read aloud, once: "Cottonwood is a made-up town in the United States. Our town has bakers, bus drivers and boat builders. We speak different languages at home and keep different festivals. Every spring the grown citizens of Cottonwood mark a ballot for mayor and drop it in the same kind of box. Everyone in town follows the same laws, such as stopping at the red light." Three pictures: a ballot box with a slip, two festival lanterns, and a baker, a bus driver and a boat builder at work. Nobody is asked about their own home or language.
 
 ## Our Decision Record (items 10 and 11)
 

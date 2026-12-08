@@ -9,6 +9,8 @@ credit: ours
 
 Keep this packet closed and out of sight until day 54. None of it is taught before then. Cover every completed teaching example and every model in the room on day 54; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Reed is made up. The United States map is real." Print "invented for practice" on map C and its record. Thick lines, large print. Accept a point, token, drawing, dictation or familiar-language speech. Judge spatial meaning, not drawing skill.
 
+Printed per child: the item sheets with maps A, B and C; each child marks their own.
+
 ## Map A: the world and two globe views
 
 **Picture:** a flat world map with the seven continents in gray and the five oceans in blue, each with its name printed: Asia, Africa, North America, South America, Antarctica, Europe, Australia; Pacific, Atlantic, Indian, Southern, Arctic. Beside it, two round globe views of the Earth. One globe view shows the land with a dot labeled Washington, D.C. A key box: gray is land, blue is water, a dot is a city. Drawn fresh for this packet.

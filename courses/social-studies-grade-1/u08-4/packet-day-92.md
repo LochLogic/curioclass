@@ -9,6 +9,8 @@ credit: ours
 
 Held by the teacher. Never rehearsed, never shown before day 92. Read aloud in short parts with pictures. Say first: "These people and shops are made up." Print "invented for practice" on every card. Source questions: who made it, when, what for. Tokens are paper, each worth one dollar.
 
+Printed per child: the jar outlines and the three boxes (items 7 and 8); the packet question sheets only for each child heard. Each child marks their own.
+
 ## Part 1: the story of three workers
 
 Dara repairs bicycles and is paid by the hour, so her pay depends on her hours. Lee works at a library; his job agreement sets his pay for the year, and he is paid a part of it each month. Uma grows vegetables and sells them at a stall; nobody pays her wages or a salary.
