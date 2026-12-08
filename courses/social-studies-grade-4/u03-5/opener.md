@@ -18,7 +18,7 @@ Print the named masters below and teacher-key.md. For day 58, use assessment-ans
 
 - writing-headings.md
 - recall-cards.md
-- feedback.md
+- next-move-slip.md
 
 ## Errors and repair
 

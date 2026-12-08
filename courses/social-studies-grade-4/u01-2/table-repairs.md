@@ -50,3 +50,5 @@ ________________________________________
 Repair this strip's ground unit: 224 centimeters. The strip matches two practice bars.
 
 ________________________________________
+
+<!-- keyread: choices s01-P7-R (each answer is a line children choose among or quote; nothing marks it) -->

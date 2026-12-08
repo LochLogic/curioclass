@@ -10,74 +10,45 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X155
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Town Emergency Office; 10 May 2020.
+## Day 155
 
-Look for: Town Emergency Office; 10 May 2020.
+- **X155** asks: Use the advice card. Identify this advice's author and date.
+  - Answer: Town Emergency Office; 10 May 2020.
+  - Wrong: No author or date can be found. (error R, The office and date are explicitly printed on the source label)
+- **RET155** asks: Before choosing help for a public problem, what should a class compare?
+  - Answer: Evidence of need, existing advice, alternatives and consequences before choosing fairly.
+  - Wrong: Guess without evidence. (error H, Evidence of need, existing advice, alternatives and consequences before choosing fairly)
+- **P155** asks: Choose a school record. Mark a need, a limit and a possible next step.
+  - Answer: Either choice works. Window: interrupted assembly, limited preparation time, a conditional indoor-location message. Courtyard: lost courtyard use, limited wall space, a conditional room notice. Actual town advice is unknown.
+  - Wrong: I like posters, so the town must need them. (error H, Preference does not establish a public need)
+  - Wrong: Every place must copy this step. (error G, Check local conditions and authority first)
+- **X155b** asks: Use the class choice. Explain what evidence would help the class choose.
+  - Answer: Check current route/advice accuracy and whether readers can use print or links before choosing.
+  - Wrong: Choose because our favorite format is enough evidence. (error H, A favorite format does not show what readers can use)
 
-Samples: Town Emergency Office; 10 May 2020. | No author or date can be found.
+## Day 156
 
-## s07-X156
+- **X156** asks: Made-up brief. Reader: town event coordinator. Record: Festival programs omit the reading tent. Visitors cannot find its schedule. Draft a proposal opening for this reader using the brief's evidence.
+  - Answer: For example: Event coordinator, please add reading-tent times because visitors cannot find its schedule. Accept another workable, evidence-based opening for this reader.
+  - Wrong: Please change the programs because I like the reading tent. (error H, Liking replaces the need shown in the brief)
+  - Wrong: The programs are already printed, so nothing could help. (error Q, Names no supported need and treats a limit as the end of any improvement)
+- **P156** asks: Use your source notes. Write three separate draft parts: your reader, action and supporting detail. Do not join them yet.
+  - Answer: Three parts stand apart: the chosen reader, one workable action and a source detail that supports it. The other headings hold policy evidence or an honest gap, location and authority, a limit and a possible improvement.
+  - Wrong: The leader already approved my action because I wrote it. (error F, A draft is not approval)
+  - Wrong: Limited space means nothing can improve. (error Q, A smaller workable action may still help)
 
-For example: Event coordinator, please add reading-tent times because visitors cannot find its schedule. Accept another workable, evidence-based opening for this reader.
+## Day 157
 
-Look for: Addresses the event coordinator, makes a workable request and links it to evidence in the brief.
+- **X157** asks: Made-up proposal line: Make the park better because I like it. Record: The park notice has faded. Visitors cannot read its opening times. Cue: Replace liking with evidence of a specific need. Revise the proposal line using the criterion cue and record.
+  - Answer: For example: Replace the faded notice so visitors can read the opening times. Accept another revision that uses the need in the record.
+  - Wrong: Make the park much better because I really like it. (error H, Repeats the liking and uses no need from the record)
+- **P2-product** asks: Scored from the work you handed in. Write nothing here.
+  - Answer: Student-chosen revised proposal supports a feasible response with attributed evidence, policy evidence or honest gaps, location/authority, challenge/opportunity and a reasoned revision.
+  - Wrong: A letter makes the request adopted policy. (error F, Reader/hazard | attributed evidence/currentness or conditional fallback | documented process or missing-stage honesty | geographic/civic challenge/opportunity | feasible step and limit | justified revision after feedback)
+- **P157** asks: Use your written feedback to revise your action or make it more feasible. Mark one change and explain its evidence.
+  - Answer: The change answers an actual feedback cue about the action or what is feasible, using policy-stage or source evidence. The chosen reader, honest policy gaps and local difference stay. Sending remains optional.
+  - Wrong: I sent my request, so it is now approved. (error F, Delivery supplies no evidence of adoption)
 
-Samples: Event coordinator, please add reading-tent times because visitors cannot find its schedule. | Please change the programs because I like the reading tent.
-
-## s07-X157
-
-For example: Replace the faded notice so visitors can read the opening times. Accept another revision that uses the need in the record.
-
-Look for: The revised line makes a request and uses the need in the record: a faded notice, or opening times visitors cannot read. Liking is no longer the reason.
-
-Samples: Replace the faded notice so visitors can read the opening times. | Make the park much better because I really like it.
-
-## s07-P2-product
-
-Student-chosen revised proposal supports a feasible response with attributed evidence, policy evidence or honest gaps, location/authority, challenge/opportunity and a reasoned revision.
-
-Look for: Reader/hazard | attributed evidence/currentness or conditional fallback | documented process or missing-stage honesty | geographic/civic challenge/opportunity | feasible step and limit | justified revision after feedback.
-
-Samples: Made-up courtyard: I ask the school leader to check a small indoor-room notice. Standing water blocks the courtyard; the record offers an indoor alternative. Wall space limits notice size. I revised my draft to request approval before posting. Actual advice remains unknown. | I sent it, so it is already policy.
-
-## s07-RET155
-
-Evidence of need, existing advice, alternatives and consequences before choosing fairly.
-
-Look for: Evidence of need, existing advice, alternatives and consequences before choosing fairly.
-
-Samples: Evidence of need, existing advice, alternatives and consequences before choosing fairly. | Guess without evidence.
-
-## s07-P155
-
-Window fallback: wind interruption, school leader message authority, limited preparation time. Courtyard fallback: standing water, indoor alternative, limited wall space. A source-specific conditional request may use either; actual town advice is unknown.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Window fallback: wind interruption, school leader message authority, limited preparation time. Courtyard fallback: standing water, indoor alternative, limited wall space. A source-specific conditional request may use either; actual town advice is unknown.
-
-Samples: Window fallback: wind interruption, school leader message authority, limited preparation time. Courtyard fallback: standing water, indoor alternative, limited wall space. A source-specific conditional request may use either; actual town advice is unknown. | One source describes everybody.
-
-## s07-P156
-
-Three parts stand apart: the chosen reader, one workable action and a source detail that supports it. The other headings hold policy evidence or an honest gap, location and authority, a limit and a possible improvement.
-
-Look for: Each part sits under its own heading, with no joined opening. The detail comes from the chosen source and fits the action. Policy evidence is shown, or unknown stages are marked. One useful principle from FL2 or JP has a local difference. Keep the parts for written feedback.
-
-Samples: Reader: school leader. Action: consider a small indoor-room notice. Detail: standing water blocks the courtyard. Adoption history unknown. Principle from JP: planning helps. Difference: our request is a notice, not housing. | The leader already approved my action because I wrote it.
-
-## s07-P157
-
-The change answers an actual feedback cue about the action or what is feasible, using policy-stage or source evidence. The chosen reader, honest policy gaps and local difference stay. Sending remains optional.
-
-Look for: Compare draft and revision. Find the feedback cue and the changed action or feasibility part. Check the detail and its link. Keep uncorrected gaps open. Judge the revised work, not agreement or delivery.
-
-Samples: I shortened my proposed room notice because the courtyard record limits wall space. I kept school-leader review as a condition. | I sent my request, so it is now approved.
-
-## s07-X155b
-
-Check current route/advice accuracy and whether readers can use print or links before choosing.
-
-Look for: Check current route/advice accuracy and whether readers can use print or links before choosing.
-
-Samples: Check current route/advice accuracy and whether readers can use print or links before choosing. | Choose because our favorite format is enough evidence.
+<!-- end keys -->

@@ -10,6 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## Day 158: s07-X158a
 
+<!-- item: s07-X158a -->
 Use records L and V. Write a claim supported by both records.
 
 ________________________________________________
@@ -18,6 +19,7 @@ ________________________________________________
 
 ## Day 158: s07-X158b
 
+<!-- item: s07-X158b -->
 Explain how one detail from each record supports your claim.
 
 ________________________________________________

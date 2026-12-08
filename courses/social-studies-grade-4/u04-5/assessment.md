@@ -6,7 +6,7 @@ stretch: 4
 version: draft, not yet taught
 credit: Curio Class original summaries; reference sources and rights recorded separately.
 ---
-# Assessment answers
+# Assessment response sheet
 
 Name: ____________________
 

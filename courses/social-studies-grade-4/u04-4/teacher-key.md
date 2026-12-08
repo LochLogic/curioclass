@@ -12,164 +12,80 @@ Teacher only. Before class, print this key separately. Never display held answer
 
 Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
-## s04-X71-1
-
-Answer: Upriver from Stadacona, through Lake Saint-Pierre, to Hochelaga.
-
-Look for: Follows the river upstream from Stadacona, through Lake Saint-Pierre, to Hochelaga.
-
-Samples: The line follows the river from Stadacona, across the lake, to Hochelaga. | A straight line crosses the land.
-
-## s04-X71-2
-
-Answer: Rapids block the route beyond Hochelaga. Reaching the village does not show a way farther west.
-
-Look for: Uses the rapids beyond Hochelaga to limit the westward claim.
-
-Samples: Rapids stop the route west of Hochelaga, so it was not open. | Ships can sail every part of the river freely.
-
-## s04-X72-1
-
-Answer: East from Hawikuh to Tiguex.
-
-Look for: Draws the leg east from Hawikuh to Tiguex.
-
-Samples: The line goes east from Hawikuh to Tiguex. | The line goes back toward Compostela.
-
-## s04-X72-2
-
-Answer: It also occupied an existing settlement and used it as a food-stocked base.
-
-Look for: Uses the headquarters or food detail, not only the taught aim or displacement; does not guess every resident's later experience.
-
-Samples: They also took over a town with food and used it as their base. | Seeking wealth benefited everyone.
-
-## s04-X73-1
-
-Answer: An 8-centimeter line; 1350 is 2 centimeters from 1300, and 1475 is 7.
-
-Look for: Equal century lengths; offsets within 2 millimeters; markers are not historical events.
-
-Samples: An 8-centimeter line; 1350 is 2 centimeters from 1300, and 1475 is 7. | Every event gets equal gaps.
-
-## s04-X74-1
-
-Answer: Elm: 1460 to 1464; Bay: 1462 to 1465, on the 1458 to 1467 grid.
-
-Look for: Elm offsets 2 to 6 centimeters; Bay 4 to 7; within 5 millimeters.
-
-Samples: Elm: 1460 to 1464; Bay: 1462 to 1465, on the 1458 to 1467 grid. | Both activities fill the entire grid.
-
-## s04-X74-2
-
-Answer: Shipbuilding in Port Elm and warehouse building in Port Bay overlap from 1462 to 1464.
-
-Look for: Shared years, distinct places/activities; overlap proves no causal link.
-
-Samples: Shipbuilding in Port Elm and warehouse building in Port Bay overlap from 1462 to 1464. | Both happened in one port.
-
-## s04-P71-1
-
-Answer: France, Newfoundland, Gulf of St. Lawrence.
-
-Look for: Departure, island, then gulf; no inland tracing.
-
-Samples: France, Newfoundland, Gulf of St. Lawrence. | Gulf, France, Newfoundland.
-
-## s04-P71-2
-
-Answer: No. An outside claim is not agreement evidence.
-
-Look for: Distinguishes documented action from consent.
-
-Samples: No. An outside claim is not agreement evidence. | A claim proves consent.
-
-## s04-P71-3
-
-Answer: The present.
-
-Look for: No exclusive ancestry inference from current governance.
-
-Samples: The present. | All historical towns belonged to this one modern nation.
-
-
-## s04-P71-6
-
-Answer: St. Lawrence Iroquoian communities.
-
-Look for: Historical community name, without an exclusive modern ancestry claim.
-
-Samples: St. Lawrence Iroquoian communities. | Only French newcomers lived there.
-
-## s04-P72-1
-
-Answer: Compostela, Culiacán.
-
-Look for: Source-based early route segment only.
-
-Samples: Compostela, Culiacán. | Only one person made the whole journey.
-
-## s04-P72-2
-
-Answer: Aim.
-
-Look for: Separates intention from consequence.
-
-Samples: Aim. | It proves everyone gained wealth.
-
-## s04-P72-3
-
-Answer: Today.
-
-Look for: Recognizes A:shiwi government in the present.
-
-Samples: Today. | The community vanished.
-
-
-## s04-P72-6
-
-Answer: A:shiwi people, also called Zuni.
-
-Look for: Names the A:shiwi people; accepts Zuni.
-
-Samples: A:shiwi people. | Nobody lived there.
-
-## s04-P73-1
-
-Answer: Three centimeters.
-
-Look for: Reads the supplied scale.
-
-Samples: Three centimeters. | Every event has a full-century gap.
-
-## s04-P73-2
-
-Answer: 1.5 centimeters.
-
-Look for: Half of a three-centimeter century; no full line construction.
-
-Samples: 1.5 centimeters. | Three centimeters because every event needs a full interval.
-
-## s04-P73-3
-
-Answer: Around 1000: origin. Cartier 1534: 16.02 centimeters from 1000. Coronado 1540: 16.2 centimeters from 1000. Choose one event only.
-
-Look for: Marks one source-supported event on the supplied three-centimeter-per-century strip; around 1000 remains approximate. Accept within 2 millimeters for dated positions.
-
-Samples: I chose Cartier 1534, 16.02 centimeters from 1000. | Space every event equally.
-
-## s04-P74-1
-
-Answer: 1541 to 1542.
-
-Look for: Reads preprinted bars; no bar construction.
-
-Samples: 1541 to 1542. | Same years prove same place.
-
-## s04-P74-2
-
-Answer: Both expeditions ran during 1541 to 1542 in different regions.
-
-Look for: Shared interval and separate regions; does not infer cause.
-
-Samples: Both expeditions ran during 1541 to 1542 in different regions. | Shared years prove one caused the other.
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 71
+
+- **X71-1** asks: Trace Cartier's next river leg, using the travel note.
+  - Answer: Upriver from Stadacona, through Lake Saint-Pierre, to Hochelaga.
+  - Wrong: A straight line crosses the land. (error x, Route follows land, not the river; reread the travel note)
+- **X71-2** asks: Explain how the inset limits a claim of an open westward sailing route.
+  - Answer: Rapids block the route beyond Hochelaga. Reaching the village does not show a way farther west.
+  - Wrong: Ships can sail every part of the river freely. (error N, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P71-1** asks: Order these three outer-route labels.
+  - Answer: France, Newfoundland, Gulf of St. Lawrence.
+  - Wrong: Gulf, France, Newfoundland. (error x, Predicted, untested. This response addresses the actual ask)
+- **P71-2** asks: Does a land claim by itself establish these people's agreement?
+  - Answer: No. An outside claim is not agreement evidence.
+  - Wrong: The declaration proves agreement. (error N, Predicted, untested. This response addresses the actual ask)
+- **P71-3** asks: Which time does this government account describe?
+  - Answer: The present.
+  - Wrong: Only the distant past. (error O, Predicted, untested. This response addresses the actual ask)
+- **P71-6** asks: Name the historical communities whose homeland this route entered.
+  - Answer: St. Lawrence Iroquoian communities.
+  - Wrong: Only French newcomers lived there. (error C, Predicted, untested; judge the requested component only)
+
+## Day 72
+
+- **X72-1** asks: Trace the army's next leg, using the travel note.
+  - Answer: East from Hawikuh to Tiguex.
+  - Wrong: The line goes back toward Compostela. (error x, Reads the leg backward; reread the travel note and north arrow)
+- **X72-2** asks: How does this detail challenge describing the expedition as only a search for wealth?
+  - Answer: It also occupied an existing settlement and used it as a food-stocked base.
+  - Wrong: Seeking wealth benefited everyone. (error E, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P72-1** asks: Order these two departure-stage labels.
+  - Answer: Compostela, Culiacán.
+  - Wrong: Culiacán, Compostela. (error x, Predicted, untested. This response addresses the actual ask)
+- **P72-2** asks: Classify this statement as aim or observed effect.
+  - Answer: Aim.
+  - Wrong: Observed effect: everyone became wealthy. (error E, Predicted, untested. This response addresses the actual ask)
+- **P72-3** asks: Choose the time word supported by this account.
+  - Answer: Today.
+  - Wrong: The community vanished. (error O, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P72-6** asks: Name the people whose town was Hawikuh.
+  - Answer: A:shiwi people, also called Zuni.
+  - Wrong: Nobody lived there. (error C, Predicted, untested; judge the requested component only)
+
+## Day 73
+
+- **X73-1** asks: Draw 1300 to 1500 at four centimeters per century, placing 1350 and 1475.
+  - Answer: An 8-centimeter line; 1350 is 2 centimeters from 1300, and 1475 is 7.
+  - Wrong: Every event gets equal gaps. (error F, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: Put 1475 at the 1500 endpoint. (error T, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P73-1** asks: How long is one century interval on this strip?
+  - Answer: Three centimeters.
+  - Wrong: One centimeter regardless of the supplied scale. (error x, Predicted, untested. This response addresses the actual ask)
+- **P73-2** asks: Find its distance after 1100.
+  - Answer: 1.5 centimeters.
+  - Wrong: Three centimeters because every event needs a full interval. (error T, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P73-3** asks: Place the supplied event on your separate century-tick strip.
+  - Answer: Cartier 1534 is 1.02 centimeters after 1500, or 16.02 centimeters after 1000.
+  - Wrong: Put 1534 at the 1600 tick. (error T, Predicted, untested. This response addresses the actual ask)
+
+## Day 74
+
+- **X74-1** asks: Draw both activity bars on the supplied grid.
+  - Answer: Elm: 1460 to 1464; Bay: 1462 to 1465, on the 1458 to 1467 grid.
+  - Wrong: Both activities fill the entire grid. (error T, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **X74-2** asks: Compare what happened during their overlapping years.
+  - Answer: Shipbuilding in Port Elm and warehouse building in Port Bay overlap from 1462 to 1464.
+  - Wrong: Both happened in one port. (error G, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: The shipyard caused warehouses because their years overlap. (error P, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P74-1** asks: Mark columns containing years shared by the two supplied bars.
+  - Answer: 1541 to 1542.
+  - Wrong: 1540 to 1542. (error x, Predicted, untested. This response addresses the actual ask)
+- **P74-2** asks: Name Cartier's region from its bar label.
+  - Answer: St. Lawrence.
+  - Wrong: Southwest. (error G, Predicted, untested. This response addresses the actual ask)
+
+<!-- end keys -->

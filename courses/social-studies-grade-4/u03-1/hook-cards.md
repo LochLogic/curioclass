@@ -26,3 +26,5 @@ Supplied evidence: a dated building record; an unrelated color preference.
 Match the supplied building-date question to its needed evidence. __________________
 
 Mark the supplied question that is too broad to answer from these records. __________
+
+<!-- keyread: choices s03-P42e (each answer is a line children choose among or quote; nothing marks it) -->

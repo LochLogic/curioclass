@@ -10,66 +10,45 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X142
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-An African American woman also helped build community institutions, beyond mining. This caption concerns Mason, not everyone.
+## Day 142
 
-Look for: An African American woman also helped build community institutions, beyond mining. This caption concerns Mason, not everyone.
+- **X142** asks: Biddy Mason was once enslaved. In Los Angeles, she owned property and supported community institutions. How does this change a Gold Rush account that lists miners alone?
+  - Answer: Mason owned property and supported community institutions. Community building included work beyond mining. The caption describes Mason, not every resident.
+  - Wrong: Only miners shaped Western communities. (error A, Mason supported institutions as well as owning property. Add this supported work beyond miners; no unstated identity required)
+- **P142** asks: Use the West fragments and law note. Mark source labels and evidence; separate dates and limits.
+  - Answer: PR-T dates Spanish garrison founding to 1776. PM-T distinguishes later Mexican authority. PICO is an Afro-Latino civic example; CH-T identifies Chinese railroad/farm/town contributions. The 1882 law restricted rights, not a measure of anyone's contribution.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Samples: An African American woman also helped build community institutions, beyond mining. This caption concerns Mason, not everyone. | Only miners shaped Western communities.
+## Day 143
 
-## s07-X143
+- **X143** asks: Japanese American families built flower businesses in Richmond, California. In 1942, the government forced them into confinement. Explain how force changed this community contribution.
+  - Answer: Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move.
+  - Wrong: They freely chose new jobs. (error B, Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move)
+  - Wrong: Confinement protected the growers. (error K, The caption establishes force and confinement, not protection. Removal disrupted their businesses and denied choice)
+  - Wrong: All Asian American communities had this same history. (error V, This caption describes the named Richmond Japanese American community)
+- **P143** asks: Use the JA-T, IN-T and FI-T fragments. Mark source labels and evidence, then dates or limits.
+  - Answer: JA-T dates urban gardening to the period after 1920 restrictions and apology to 1988. IN-T identifies forced 1942 confinement. FI-T dates institutional origins to 1935. These histories differ.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move.
+## Day 144
 
-Look for: Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move.
+- **X144** asks: D: Duwamish people created a Longhouse and Cultural Center in Seattle. It shares their history and culture. W: Seattle's Wing Luke Museum uses a community-developed exhibit process. It presents Asian American, Native Hawaiian and Pacific Islander histories. Describe the public-history contributions shown by these two cards.
+  - Answer: D shows Duwamish public history and cultural learning. W shows community participation in exhibits. W concerns several communities.
+  - Wrong: Seattle has just one culture. (error A, The cards name Duwamish people and several other communities)
+  - Wrong: These show every Seattle resident's work. (error I, Each card describes particular contributions, not every resident)
+- **P144** asks: Use the MT or FI-T public-source fragment. Mark its source label, evidence and one limit.
+  - Answer: MT identifies a living Makah community, not every West resident. FI-T identifies youth/senior services in a particular Filipino organization. Either may locate public community evidence without a two-card synthesis.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Samples: Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move. | They freely chose new jobs.
+## Day 145
 
-## s07-X144
+- **X145** asks: Made-up Pass Diagram. In 1850, a mountain pass connects towns; books and wool travel through. In 2020, its road carries medicine; arrivals join relatives. Explain continuity and change using land and community ties.
+  - Answer: The mountain pass still connects towns. Listed goods change from books and wool to medicine. The pass offers a route; relatives provide community ties for arrivals. The later entry does not show when family ties began.
+  - Wrong: The pass alone made people move. (error D, Connect the continuing pass and changed listed goods with terrain access and relatives. Earlier vehicles and the beginning of family ties are not shown)
+- **P145** asks: Match each route fragment to its date and evidence type. Challenge a land-only claim with one social detail.
+  - Answer: Northeast 1820: people; Southeast 2020: people; Midwest 1820: goods; Southwest 2020: ideas; West 1820: pottery goods; West 2020: weaving ideas. The Southwest neighbor exchange shows a social connection. Dates belong to invented records, not historical patterns.
+  - Wrong: Land alone explains every movement. (error D, The made-up Southwest record explicitly includes neighbors exchanging advice; terrain is not the sole connection)
 
-D shows Duwamish public history and cultural learning. W shows community participation in exhibits. W concerns several communities.
-
-Look for: Row D: Duwamish public history and cultural learning. Row W: community participation in making exhibits. Judge each row separately. No limit is asked for or scored.
-
-Samples: D: Duwamish people share their history and culture. W: Communities help develop museum exhibits. | Seattle has just one culture.
-
-## s07-X145
-
-The pass still connects towns; transport and recorded goods differ. Terrain offers access; relatives help arrivals settle. Books carry ideas. The dates do not show when family networks began.
-
-Look for: The pass still connects towns; transport and recorded goods differ. Terrain offers access; relatives help arrivals settle. Books carry ideas. The dates do not show when family networks began.
-
-Samples: The pass still connects towns; transport and recorded goods differ. Terrain offers access; relatives help arrivals settle. Books carry ideas. The dates do not show when family networks began. | The pass alone made people move.
-
-## s07-P142
-
-PR-T dates Spanish garrison founding to 1776. PM-T distinguishes later Mexican authority. PICO is an Afro-Latino civic example; CH-T identifies Chinese railroad/farm/town contributions. The 1882 law restricted rights, not a measure of anyone's contribution.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. PR-T dates Spanish garrison founding to 1776. PM-T distinguishes later Mexican authority. PICO is an Afro-Latino civic example; CH-T identifies Chinese railroad/farm/town contributions. The 1882 law restricted rights, not a measure of anyone's contribution.
-
-Samples: PR-T dates Spanish garrison founding to 1776. PM-T distinguishes later Mexican authority. PICO is an Afro-Latino civic example; CH-T identifies Chinese railroad/farm/town contributions. The 1882 law restricted rights, not a measure of anyone's contribution. | One source describes everybody.
-
-## s07-P143
-
-JA-T dates urban gardening to the period after 1920 restrictions and apology to 1988. IN-T identifies forced 1942 confinement. FI-T dates institutional origins to 1935. These histories differ.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. JA-T dates urban gardening to the period after 1920 restrictions and apology to 1988. IN-T identifies forced 1942 confinement. FI-T dates institutional origins to 1935. These histories differ.
-
-Samples: JA-T dates urban gardening to the period after 1920 restrictions and apology to 1988. IN-T identifies forced 1942 confinement. FI-T dates institutional origins to 1935. These histories differ. | One source describes everybody.
-
-## s07-P144
-
-MT identifies a living Makah community, not every West resident. FI-T identifies youth/senior services in a particular Filipino organization. Either may locate public community evidence without a two-card synthesis.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. MT identifies a living Makah community, not every West resident. FI-T identifies youth/senior services in a particular Filipino organization. Either may locate public community evidence without a two-card synthesis.
-
-Samples: MT identifies a living Makah community, not every West resident. FI-T identifies youth/senior services in a particular Filipino organization. Either may locate public community evidence without a two-card synthesis. | One source describes everybody.
-
-## s07-P145
-
-Northeast masons are people; Midwest cloth is goods; Southwest repair advice is ideas. The Southwest neighbor exchange contradicts a land-only explanation. Dates describe these invented records, not historical regional patterns.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Northeast masons are people; Midwest cloth is goods; Southwest repair advice is ideas. The Southwest neighbor exchange contradicts a land-only explanation. Dates describe these invented records, not historical regional patterns.
-
-Samples: Northeast masons are people; Midwest cloth is goods; Southwest repair advice is ideas. The Southwest neighbor exchange contradicts a land-only explanation. Dates describe these invented records, not historical regional patterns. | One source describes everybody.
+<!-- end keys -->

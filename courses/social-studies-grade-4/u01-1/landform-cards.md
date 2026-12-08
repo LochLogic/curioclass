@@ -115,3 +115,5 @@ Nunavut is one of its regions. Nunavut is also a Canadian territory.
 Source 3I: https://itk.ca/about-canadian-inuit/
 
 Original paraphrase; no source wording or images copied.
+
+<!-- keyread: choices s01-F3-1 (each answer is a line children choose among or quote; nothing marks it) -->

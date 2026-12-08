@@ -6,7 +6,7 @@ unit: 7.6
 version: draft, not yet taught
 credit: Original Curio Class text; factual credits in sources.csv.
 ---
-# Private reflection and handoff
+# My reflection and handoff
 
 Name: ____________________
 

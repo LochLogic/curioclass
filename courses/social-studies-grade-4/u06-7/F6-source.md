@@ -7,6 +7,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Reserved national capital record
 
+Printed per child: each child writes in this sheet's table and lines.
+
 **Held record.** Federal act, 1872. National Archives. The Secretary of the Interior must make rules for the park's care.
 
 **Question.** Who received authority to make the park's care rules?

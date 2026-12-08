@@ -12,122 +12,60 @@ Teacher only. Before class, print this key separately. Never display held answer
 
 Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
-## s04-X68-1
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Answer: It added a food crop there.
+## Day 68
 
-Look for: Links maize to an added food crop, without an equal-benefit claim.
+- **X68-1** asks: Explain one effect of maize moving to other places in this diagram.
+  - Answer: It added a food crop there.
+  - Wrong: All groups gained equally. (error E, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **X68-2** asks: Explain one effect of introduced smallpox in this record.
+  - Answer: It caused severe illness and Native losses. It does not explain every loss.
+  - Wrong: Disease caused every loss. (error L, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P68-1** asks: Mark this movement on the direction sheet.
+  - Answer: Americas toward Europe.
+  - Wrong: Europe toward Americas. (error x, Predicted, untested. Other response; diagnose from the actual work)
+- **P68-2** asks: Sort the two labels by their supplied direction.
+  - Answer: Both go Europe toward Americas.
+  - Wrong: Both go Americas toward Europe. (error x, Predicted, untested. Other response; diagnose from the actual work)
+- **P68-3** asks: Complete one effect link for this action.
+  - Answer: Boats cannot enter that inlet while the gate is closed.
+  - Wrong: Every resident benefits equally. (error E, Predicted, untested. Judge the stated evidence, not spelling)
 
-Samples: People in other places gained another food crop. | All groups gained equally.
+## Day 69
 
-## s04-X68-2
+- **X69-1** asks: Trace the route, using the travel note.
+  - Answer: Tlaxcala to Cholula, then to Tenochtitlan.
+  - Wrong: The line goes straight from Tlaxcala to Tenochtitlan and misses Cholula. (error x, Missed stop; reread the travel note. Judge the route separately from what the child knows about the forces)
+- **X69-2** asks: Explain how this record limits the claim that Tlaxcalteca leaders all agreed.
+  - Answer: Xicoténcatl II opposed the alliance, while other leaders supported it. This shows different positions within the confederacy.
+  - Wrong: Every Native community had one position. (error Q, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P69-1** asks: Circle the word meaning away from the coast.
+  - Answer: Inland.
+  - Wrong: Coastal. (error x, Predicted, untested. Other response; diagnose from the actual work)
+- **P69-2** asks: Match each action to a role.
+  - Answer: Helps another force: ally. Resists an attack: defender.
+  - Wrong: Helps another force: defender. Resists an attack: ally. (error Q, Predicted, untested. Judge the stated evidence, not spelling)
+- **P69-3** asks: Name the actor and the action in this note.
+  - Answer: Mexica defenders; resisted.
+  - Wrong: Every Native community resisted. (error Q, Predicted, untested. Judge the stated evidence, not spelling)
 
-Answer: It caused severe illness and Native losses. It does not explain every loss.
+## Day 70
 
-Look for: Links smallpox to severe illness or Native losses, without a single-cause claim.
+- **X70-1** asks: Give one present-day activity from the Taíno community card.
+  - Answer: Taíno artists maintain artistic traditions.
+  - Wrong: The people vanished. (error O, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **X70-2** asks: Give one present-day activity from Eduardo de la Cruz's card.
+  - Answer: Writing books in Nahuatl.
+  - Wrong: Nahua people vanished. (error O, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P70-1** asks: Choose the time shown: past or present.
+  - Answer: Present.
+  - Wrong: Past only. (error O, Predicted, untested. Judge the stated evidence, not spelling)
+- **P70-2** asks: Underline the word showing the action happens now.
+  - Answer: Today.
+  - Wrong: Instructors. (error x, Predicted, untested. Other response; diagnose from the actual work)
+- **P70-3** asks: Choose the evidence detail rather than the title alone.
+  - Answer: The sentence about people teaching now.
+  - Wrong: The title alone is evidence. (error J, Predicted, untested. Judge the stated evidence, not spelling)
 
-Samples: Smallpox made many Native people very ill, and many died. | Disease caused every loss.
-
-## s04-X69-1
-
-Answer: Tlaxcala to Cholula, then to Tenochtitlan.
-
-Look for: Draws the two parts in order: Tlaxcala to Cholula, then Cholula to Tenochtitlan.
-
-Samples: The line goes from Tlaxcala to Cholula, then to Tenochtitlan. | The line goes straight from Tlaxcala to Tenochtitlan and misses Cholula.
-
-## s04-X69-2
-
-Answer: Xicoténcatl II opposed the alliance, while other leaders supported it. This shows different positions within the confederacy.
-
-Look for: Uses both the named opposition and other leaders' support to show different positions.
-
-Samples: Xicoténcatl II was against it, but other leaders were for it. They did not all agree. | Every Native community had one position.
-
-## s04-X70-1
-
-Answer: Taíno artists maintain artistic traditions.
-
-Look for: Links a present artistic activity to the Taíno card.
-
-Samples: Artists keep their artistic traditions going. | The people vanished.
-
-## s04-X70-2
-
-Answer: Writing books in Nahuatl.
-
-Look for: Links writing Nahuatl books to Eduardo de la Cruz's card.
-
-Samples: He writes books in Nahuatl. | Nahua people vanished.
-
-## s04-P68-1
-
-Answer: Americas toward Europe.
-
-Look for: Uses supplied origin/direction, without the held opposite-flow effect pair.
-
-Samples: Americas toward Europe. | Every movement benefited everyone equally.
-
-## s04-P68-2
-
-Answer: Both go Europe toward Americas.
-
-Look for: Groups entries by supported direction; people never in goods columns.
-
-Samples: Both go Europe toward Americas. | People can be sorted as goods.
-
-## s04-P68-3
-
-Answer: Boats cannot enter that inlet while the gate is closed.
-
-Look for: A single bounded direct effect.
-
-Samples: Boats cannot enter that inlet while the gate is closed. | Every resident benefits equally.
-
-## s04-P69-1
-
-Answer: Coast, Tlaxcala, Tenochtitlan.
-
-Look for: Place ordering only, not the held trace-plus-actors task.
-
-Samples: Coast, Tlaxcala, Tenochtitlan. | Cortés acted alone.
-
-## s04-P69-2
-
-Answer: Mexica defenders.
-
-Look for: Names a specific role without a single Native side.
-
-Samples: Mexica defenders. | All Native communities took one side.
-
-## s04-P69-3
-
-Answer: Mexica defenders; resisted.
-
-Look for: Names both the actor and its recorded action, without a claim about every community.
-
-Samples: Mexica defenders resisted. | Every Native community resisted.
-
-## s04-P70-1
-
-Answer: Present.
-
-Look for: Uses the community's self-description.
-
-Samples: Present. | Vanished.
-
-## s04-P70-2
-
-Answer: Teaching.
-
-Look for: Uses the secular present-tense detail, not held book authorship.
-
-Samples: Teaching. | Only taught long ago.
-
-## s04-P70-3
-
-Answer: The sentence about people teaching now.
-
-Look for: Distinguishes detail from citation label.
-
-Samples: The sentence about people teaching now. | The title alone is evidence.
+<!-- end keys -->

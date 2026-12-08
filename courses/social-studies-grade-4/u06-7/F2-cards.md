@@ -7,6 +7,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # F2 unseen ratification and admission cards
 
+Printed per child: each child marks the line and writes the span on this sheet.
+
 New Jersey: 1787
 
 Maryland: 1788

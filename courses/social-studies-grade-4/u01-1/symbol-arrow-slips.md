@@ -8,7 +8,7 @@ teacher_note: Cut into separate slips. Fresh day 3 key: dots mean hills. Keep do
 ---
 # Symbol and arrow slips
 
-## Practice key
+## Practice map legend
 Hatching: lake. Triangle: high land. Solid curved line: river.
 
 Tag: hatching, river.

@@ -10,202 +10,101 @@ credit: ours
 Teacher only. Keep out of student packets.
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
-## s02-X30
-
-More jar orders require more lids from the other producer. Lid sellers increasingly rely on those jar makers' purchases.
-
-Look for: Explains increasing deliveries and purchases in both directions.
-
-Samples, shown then needing work: Jar makers need more lids; lid sellers need the growing purchases. | Glass jars and metal lids.
-
-## s02-X31
-
-Canada exports oats; Mexico imports the same shipment.
-
-Look for: Correctly interprets the same arrow as export at origin and import at destination.
-
-Samples, shown then needing work: Canada exports oats and Mexico imports them. | Mexico exports oats to Canada.
-
-## s02-X32
-
-Bakers gain reliable inputs; redirected purchases reduce local millers' orders.
-
-Look for: Both mechanisms within country.
-
-Samples, shown then needing work: Bakers keep baking; millers sell less because purchases moved abroad. | Everyone wins.
-
-## s02-X33
-
-Repairers gain customers as costs fall; replacement sellers lose purchases through substitution.
-
-Look for: Both effects explained through changed purchases.
-
-Samples, shown then needing work: Repairers gain work; replacement sellers lose orders as customers choose cheaper repairs. | All sellers gain.
-
-## s02-P30
-
-Paper input; notebook customers buyers. Component labels only.
-
-Look for: Performs named component using supplied evidence; written feedback; content separate from grammar.
-
-Samples, shown then needing work: Paper: input. Customers: buyers. | Paper is the buyer.
-
-## s02-P31
-
-Wheat: Canada; vegetables: Mexico. Origins only.
-
-Look for: Performs named component using supplied evidence; written feedback; content separate from grammar.
-
-Samples, shown then needing work: Wheat starts in Canada. | Arrowhead marks origin.
-
-## s02-P32
-
-Canadian shop: another notebook order adds work. Mexican supplier: more paper requested. United States buyer: lower offered price. Canadian rival: customer switches away. Mexican rival: order goes elsewhere. United States rival: buyers choose another supplier. Explain each separately using that card only.
-
-Look for: Names each specific group and its own changed purchase, price or order. Does not infer every resident has the same result.
-
-Samples, shown then needing work: A printing shop gets another order. | All change alike.
-
-## s02-P33
-
-The farm sells less because its buyer changes produce supplier. The national total does not identify this farm or buyer.
-
-Look for: Replaces the false national-total cause with the supplied buyer switch, citing the farm diagram.
-
-Samples, shown then needing work: The buyer switches supplier, so this farm loses its orders. | The national goods total proves this farm sells less.
-
-## s02-P30a
-
-Poster paper.
-
-Look for: Names the delivered good; no real trade route is asserted.
-
-Samples, shown then needing work: Poster paper crosses. | Nothing crosses.
-
-## s02-P30b
-
-Chalk, the next-best choice given up.
-
-Look for: Names the next-best alternative, not the price.
-
-Samples, shown then needing work: Chalk. | The price of paper.
-
-## s02-P30-R
-
-The circle means tape, according to the chart.
-
-Look for: Names tape and cites the chart, rather than choosing a preferred label.
-
-Samples, shown then needing work: The chart says tape. | Paint sounds nicer.
-
-## s02-P30-R2
-
-Chalk, its next-best alternative.
-
-Look for: Names chalk, not the purchased poster or a price.
-
-Samples, shown then needing work: Chalk. | The poster.
-
-## s02-K30-K
-
-The shop needs the paper delivery to make notebooks.
-
-Look for: Point to the supplier-to-shop link. Paper is an input used in production. The shop needs that delivery.
-
-Samples, shown then needing work: The paper delivery supplies an input. | The customers deliver paper.
-
-## s02-P30-L
-
-The paper-supplier-to-printing-shop link.
-
-Look for: Marks the input delivery link, showing how an interruption can affect production.
-
-Samples, shown then needing work: Paper supplier to printing shop. | Notebook customers to shop.
-
-## s02-P31-R
-
-Bristles.
-
-Look for: Identifies the needed input rather than an unrelated good.
-
-Samples, shown then needing work: Bristles. | Signs.
-
-## s02-K31-K
-
-Export: the wheat goes out of Canada.
-
-Look for: Follow wheat from the tail in Canada. It leaves Canada. From this viewpoint it is an export.
-
-Samples, shown then needing work: Canada exports wheat. | Canada imports wheat.
-
-## s02-K31-Kb
-
-Import: the vegetables come into Canada.
-
-Look for: Follow vegetables toward the arrowhead in Canada. They enter Canada. From this viewpoint they are an import.
-
-Samples, shown then needing work: Canada imports vegetables. | Canada exports vegetables.
-
-## s02-P31-B
-
-2024; goods values in millions of nominal United States dollars, not seasonally adjusted.
-
-Look for: Finds 2024, goods values and the dollar unit. Does not interpret values as jobs or counts of goods.
-
-Samples, shown then needing work: 2024 goods values, in millions of United States dollars. | Numbers of workers.
-
-## s02-P32-R2
-
-Buyers purchasing candles from the seller.
-
-Look for: Identifies needed purchases rather than merely naming goods.
-
-Samples, shown then needing work: Buyers need to order candles. | Candles and wax.
-
-## s02-P32-R
-
-Town Vale.
-
-Look for: Uses the tail as origin, following the supplied key.
-
-Samples, shown then needing work: Town Vale. | Town Beck.
-
-## s02-K32-K
-
-Customers place another notebook order, so the printing shop has more work.
-
-Look for: Identify the named shop. Customers place another order. That purchase gives this shop more work; it says nothing about all residents.
-
-Samples, shown then needing work: Another customer order brings this shop work. | Everyone in Canada gets more work.
-
-## s02-P33-F
-
-The buyer opens another packing line.
-
-Look for: Marks buyer expansion as the source of more packaging orders, without a national employment claim.
-
-Samples, shown then needing work: Another packing line brings orders. | A large national total brings orders.
-
-## s02-P33-R
-
-The sewing shop receives more costume orders because the theater buys more.
-
-Look for: Links this shop's orders to the theater's purchases; no country-wide conclusion.
-
-Samples, shown then needing work: The theater buys more, so this shop gets more orders. | Every shop gains.
-
-## s02-P33-S
-
-Canada's foreign affairs department: country-relations article highlighting two-way trade and selected goods. United States Census Bureau: goods table with annual export/import values.
-
-Look for: Distinguishes makers, article/table formats and selected-goods versus value emphasis. Both concern Mexico and 2025.
-
-Samples, shown then needing work: The article highlights goods; the table gives values. | Both are individual farm records.
-
-## s02-P33-B
-
-A national total aggregates goods values. The invented farm record, not that total, supplies its buyer switch.
-
-Look for: Separates national scope from the fictional farm's purchase mechanism.
-
-Samples, shown then needing work: The total does not identify this farm or its buyer. | A large total proves its loss.
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 30
+
+- **X30** asks: Made-up case: one country specializes in glass jars. Another specializes in metal lids. Jar orders rise. Explain how rising jar orders increase reliance between these producers.
+  - Answer: More jar orders require more lids from the other producer. Lid sellers increasingly rely on those jar makers' purchases.
+  - Wrong: Glass jars and metal lids. (error E, Listing goods explains reliance. Compare the stimulus; judge content separately from English grammar)
+  - Wrong: Each makes everything alone. (error O, Specialized producers make everything alone. Compare the stimulus; judge content separately from English grammar)
+- **P30** asks: Label the input and buyer on the made-up printing chain.
+  - Answer: Paper input; notebook customers buyers. Component labels only.
+  - Wrong: Paper is the buyer. (error x, Cold-checked against the printed stimulus and the complete item key)
+- **P30a** asks: A made-up town buys poster paper across a border. Name what crosses the border.
+  - Answer: Poster paper.
+  - Wrong: Nothing crosses. (error x, Cold-checked against the printed stimulus and the complete item key)
+- **P30b** asks: A made-up class chooses poster paper. Chalk was its next-best choice. Name the opportunity cost.
+  - Answer: Chalk, the next-best choice given up.
+  - Wrong: The price of paper. (error x, The price is not the next-best choice given up; chalk is. Cold-answered from the printed made-up choice)
+- **P30-R** asks: Made-up supply chart: circle means tape. A note says the circle means paint. Correct the note using the chart.
+  - Answer: The circle means tape, according to the chart.
+  - Wrong: Paint sounds nicer. (error H, Cold-solved against supplied case; content separate from grammar)
+  - Wrong: The circle means paint, according to the chart. (error D, Contradicts the supplied symbol key; the chart says tape)
+- **P30-R2** asks: Made-up choice: a class can buy a poster or chalk. Chalk is its next-best choice. It buys the poster. Name what it gives up.
+  - Answer: Chalk, its next-best alternative.
+  - Wrong: The poster. (error x, Cold-solved against supplied case; content separate from grammar)
+- **K30-K** asks: Use the made-up printing input card. Which delivery does the printing shop need?
+  - Answer: The shop needs the paper delivery to make notebooks.
+  - Wrong: The customers deliver paper. (error x, Cold-solved against supplied case; content separate from grammar)
+- **P30-L** asks: Use the made-up printing input card. Paper delivery stops. Mark the link that could slow notebook making.
+  - Answer: The paper-supplier-to-printing-shop link.
+  - Wrong: Notebook customers to shop. (error x, Cold-solved against supplied case; content separate from grammar)
+
+## Day 31
+
+- **X31** asks: Use the made-up trade map. Explain what the oats arrow means for both countries.
+  - Answer: Canada exports oats; Mexico imports the same shipment.
+  - Wrong: Oats. (error E, Listing goods explains reliance. Compare the stimulus; judge content separately from English grammar)
+  - Wrong: Mexico exports oats to Canada. (error D, Reverses the supplied arrow; Canada is origin, Mexico destination)
+- **P31** asks: Mark the origin of each teaching-map arrow.
+  - Answer: Wheat: Canada; vegetables: Mexico. Origins only.
+  - Wrong: The arrowhead is the origin. (error D, Cold-checked against the printed stimulus and the complete item key)
+  - Wrong: Arrowhead marks origin. (error D, Cold-checked from the supplied map key: the tail is the origin, not the arrowhead)
+- **P31-R** asks: Made-up brush shop: bristle deliveries stop. Underline the supply it still needs: bristles or signs.
+  - Answer: Bristles.
+  - Wrong: Signs. (error x, Cold-solved against supplied case; content separate from grammar)
+- **K31-K** asks: Use the teaching map. From Canada's viewpoint, label the wheat flow.
+  - Answer: Export: the wheat goes out of Canada.
+  - Wrong: Canada imports wheat. (error D, Cold-solved against supplied case; content separate from grammar)
+- **K31-Kb** asks: Use the teaching map. From Canada's viewpoint, label the vegetable flow.
+  - Answer: Import: the vegetables come into Canada.
+  - Wrong: Canada exports vegetables. (error D, Cold-solved against supplied case; content separate from grammar)
+- **P31-B** asks: Use the day 31 national table. Mark its year and what its numbers measure.
+  - Answer: 2024; goods values in millions of nominal United States dollars, not seasonally adjusted.
+  - Wrong: Numbers of workers. (error D, Cold-solved against supplied case; content separate from grammar)
+
+## Day 32
+
+- **X32** asks: Made-up case: a country buys more imported flour. Bakers get steady supplies. Local millers lose orders. Explain the different effects on bakers and local millers.
+  - Answer: Bakers gain reliable inputs; redirected purchases reduce local millers' orders.
+  - Wrong: Everyone wins. (error F, Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar)
+- **P32** asks: Annotate one group's changed purchase on the printing cards.
+  - Answer: Canadian shop: another notebook order adds work. Mexican supplier: more paper requested. United States buyer: lower offered price. Canadian rival: customer switches away. Mexican rival: order goes elsewhere. United States rival: buyers choose another supplier. Explain each separately using that card only.
+  - Wrong: All groups gain alike. (error F, Cold-checked against the printed stimulus and the complete item key)
+  - Wrong: All change alike. (error F, The separately supplied group cards show distinct purchase, price and order changes, not one uniform effect)
+- **P32-R2** asks: Made-up record: yarn arrives from another country. Label this flow from the receiving country's viewpoint.
+  - Answer: Import: yarn comes into this country.
+  - Wrong: Yarn. (error E, Names only goods, omitting the receiving-country viewpoint. Cold answer: import, because yarn comes in)
+  - Wrong: Export: yarn goes out. (error D, Reverses the receiving-country viewpoint; the record states yarn arrives from another country)
+- **P32-R** asks: Made-up diagram: Town Vale sends rope to Town Beck. Key: arrow points toward delivery. Mark the origin.
+  - Answer: Town Vale.
+  - Wrong: Town Beck. (error D, Cold-solved against supplied case; content separate from grammar)
+- **K32-K** asks: Use the Canadian printing-shop card. Explain its changed order.
+  - Answer: Customers place another notebook order, so the printing shop has more work.
+  - Wrong: Everyone in Canada gets more work. (error F, Cold-solved against supplied case; content separate from grammar)
+
+## Day 33
+
+- **X33** asks: Made-up case: cheaper imported parts lower repair costs. More customers choose repairs instead of replacement tools. Explain the effects on repair services and replacement-tool sellers.
+  - Answer: Repairers gain customers as costs fall; replacement sellers lose purchases through substitution.
+  - Wrong: Everyone gains. (error F, Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar)
+  - Wrong: Imported parts; repairs; replacement tools. (error E, Lists case features without tracing changed customer purchases to either business effect)
+  - Wrong: All sellers gain. (error F, The record shifts purchases toward repairs and away from replacement sellers; this sample wrongly gives every seller the same gain)
+- **P33** asks: Correct one supplied causal link in the factory-or-farm diagram.
+  - Answer: The farm sells less because its buyer changes produce supplier. The national total does not identify this farm or buyer.
+  - Wrong: The national goods total proves this farm sells less. (error D, A national value does not establish the invented farm buyer switch; use the case record)
+- **P33-F** asks: Use the factory diagram. Mark the buyer change that brings factory orders.
+  - Answer: The buyer opens another packing line.
+  - Wrong: A large national total brings orders. (error D, Cold-solved against supplied case; content separate from grammar)
+- **P33-R** asks: Made-up case: a theater orders more costumes from one sewing shop. Explain that shop's change.
+  - Answer: The sewing shop receives more costume orders because the theater buys more.
+  - Wrong: Every shop gains. (error F, Cold-solved against supplied case; content separate from grammar)
+- **P33-S** asks: Use the two day 33 national records. Describe each maker's format and emphasis.
+  - Answer: Canada's foreign affairs department: country-relations article highlighting two-way trade and selected goods. United States Census Bureau: goods table with annual export/import values.
+  - Wrong: Both are individual farm records. (error D, Cold-solved against supplied case; content separate from grammar)
+- **P33-B** asks: Use the made-up farm diagram. Explain why a national goods total cannot prove this farm's loss.
+  - Answer: A national total aggregates goods values. The invented farm record, not that total, supplies its buyer switch.
+  - Wrong: A large total proves its loss. (error D, Cold-solved against supplied case; content separate from grammar)
+
+<!-- end keys -->

@@ -23,3 +23,5 @@ Make a label for each account. Name its maker and give one detail from it.
 ________________________________________________________
 
 ________________________________________________________
+
+<!-- keyread: choices s03-P47-3 s03-P48-R s03-P53 (each answer is a line children choose among or quote; nothing marks it) -->
