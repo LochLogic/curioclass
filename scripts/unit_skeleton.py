@@ -8,9 +8,11 @@
     python -X utf8 scripts/unit_skeleton.py --day-lists <course>  rewrite only the Day list table in each written unit
                                                                   plan from days.csv (run it after days.csv changes)
 
-One shared core builds every skeleton; a small adapter per subject (the `if subj ==` blocks in build(), the SUBJECT
-table below) adds what that subject's unit plan needs mechanically. Social studies output is frozen: its lines come
-from the shared core alone. --data-dir DIR reads DIR/<course>/days.csv, source-map.csv, materials.csv and
+One shared core builds every skeleton. A subject's words, standards files and judgement lines come from its kit
+profile (data/kits/subjects.csv, scripts/kit.py); the core four and arts keep a small adapter (the `if subj ==` blocks
+in build()), and every other subject builds from the shared core and its profile (the generic adapter, 2026-12-08).
+Social studies output is frozen: its lines come from the shared core alone, and every core and arts skeleton was
+rebuilt byte for byte the same when the profiles replaced the old tables. --data-dir DIR reads DIR/<course>/days.csv, source-map.csv, materials.csv and
 DIR/calendar.csv instead of data/plans (for tests, so synthetic data never sits in data/plans); the frame, the
 progression and the standards still come from the repository.
 
@@ -65,19 +67,19 @@ PLANS = ROOT / 'data' / 'plans'
 DOCS = ROOT / 'docs' / 'courses'
 STD = ROOT / 'data' / 'standards'
 PROGS = ROOT / 'data' / 'progressions'
-SUBJECTS = ['social-studies', 'math', 'ela', 'science',   # the four core subjects, then the after-core ones whose
-            'sel', 'health', 'physical-education', 'library', 'cte', 'eld']   # frames.csv subject names a progression file
-# Subjects built and checked by course or by name, kept out of SUBJECTS so the all-courses defaults (unitplan.py check
-# with no course, sequence.py's rule 2 notes) stay as they were: Arts and Music, written by outside contributors
-# (docs/pipeline/briefs/plan-arts.md, 2026-12-08).
-PLAN_ONLY = ['arts']
-SUBJECT_STD = {   # standards files read for own-word lines and lettered parts, per subject (social studies frozen)
-    'social-studies': ('ma-hss-2018.txt', 'c3-indicators.txt', 'ccss-literacy-6-12.txt'),
-    'math': ('ccss-math-standards.txt',),
-    'ela': ('ccss-ela-standards-full.txt', 'ccss-literacy-6-12.txt'),
-    'science': ('ngss-pes.txt', 'ccss-literacy-6-12.txt'),
-    'arts': ('ncas-performance-standards-words.txt',),
-}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import subjects as _subjects  # noqa: E402  (data/kits/subjects.csv, the kit profiles)
+_PROF = _subjects.profiles()
+# The subjects built by course, from the kit profiles (data/kits/subjects.csv). SUBJECTS are the ones the all-courses
+# defaults walk (unitplan.py check with no course, sequence.py's rule 2 notes), in profile order: the four core
+# subjects, then the after-core ones whose frames.csv subject names a progression file. PLAN_ONLY are built and
+# checked by course or by name only, with no facts link: Arts and Music, written by outside contributors
+# (docs/pipeline/briefs/plan-arts.md, 2026-12-08). BUILDABLE is every profiled subject (computer science included).
+SUBJECTS = [s for s, r in _PROF.items() if r['listed'] == 'yes']
+PLAN_ONLY = [s for s, r in _PROF.items() if r['adapter'] == 'arts']
+BUILDABLE = list(_PROF)
+# standards files read for own-word lines and lettered parts, per subject (social studies frozen)
+SUBJECT_STD = {s: tuple(r['standards'].split()) for s, r in _PROF.items() if r['standards'].split()}
 DATA_DIR = None                     # --data-dir: days.csv, source-map.csv, materials.csv, calendar.csv read from here
 SUBJ = 'social-studies'             # the subject of the course being built or checked (set_subject)
 OPEN = '<!-- skel -->'              # lines between these markers are mechanical copies of data and do not count toward the word cap
@@ -676,39 +678,17 @@ WAPNOTE = ('prerequisite means "wap" in the focus file, a widely applicable prer
            'courses lean on, still this course\'s own content')
 
 # The judgement-line wording that differs by subject. Social studies is frozen: its entries are the original text.
-TXT = {
-    'social-studies': {
-        'hook': 'Hook for day 1 (what students meet first, tied to the question; sources named in field 10).',
-        'supq': 'Supporting questions (the ones the class writes together, with the day each is answered).',
-        'claim': 'The closing claim: what students claim, from which named sources, on which day it is written.',
-        'carried': 'Carried: for each model above, what happens to it over the unit (read and returned to, tied, revised or withdrawn), and the day.',
-    },
-    'math': {
-        'hook': 'Hook for day 1 (the task or question students meet first, tied to the compelling question; its source named in field 10).',
-        'supq': 'Supporting questions (the ones the class asks and answers, with the day each is answered).',
-        'claim': 'The closing claim: what students can say, show or solve at the end of the unit, from which named tasks, and the day it is checked.',
-        'carried': 'Carried: for each model above, the day it is tied to the written form, the day it is withdrawn, and what happens to it in between (UNIT-PLAN.md rule 12).',
-    },
-    'science': {
-        'hook': 'Hook for day 1: the anchoring phenomenon or design problem as students first meet it (what they see, hear or handle), tied to the compelling question; its source named in field 10.',
-        'supq': '',     # the question board is asked once, in the Storyline line (spot check 2026-11-15)
-        'claim': 'The closing explanation: what students explain about the phenomenon, from which evidence they gathered or read, and the day the class writes it.',
-        'carried': 'Carried: for each model above, how it is revised over the unit (the day of the initial model, each revision with the evidence that caused it, and the consensus model).',
-    },
-    'ela': {
-        'hook': 'Hook for day 1: the first text or text moment and how it opens the compelling question; sources named in field 10.',
-        'supq': 'Supporting questions (text-dependent questions that move from what the text says, to how it says it, to what it means beside the other texts; the day each is answered).',
-        'claim': 'The closing claim: what students claim in the main piece of writing or talk, from which named texts, and the day it is written.',
-        'carried': 'Carried: for each model above, what is read and returned to (the day it first appears, each text it returns to, and the day it is last used).',
-    },
-    # Arts and Music (docs/courses/arts/APPROACH.md, unit field 2 and "What is carried")
-    'arts': {
-        'hook': 'Hook for day 1: the look or listen at a work, or the demonstration, that students meet first, tied to the compelling question (no prior knowledge asked; the work named in field 10).',
-        'supq': 'Supporting questions (the ones the class answers by looking, listening, making and performing, with the day each is answered).',
-        'claim': 'The closing claim: what each student makes and shows or performs, and says about another artist\'s work, from which named works, and the day it is shown.',
-        'carried': 'Carried: for each model above, and for the technique\'s step card, the day it is shown, the days it is carried with the card, the day the card is withdrawn and the day students use the steps from memory (before the check).',
-    },
+# The judgement-line wording that differs by subject, from the kit profiles. Social studies is frozen: its entries
+# are the original text. A subject whose profile leaves a line empty gets the generic line (supq '' stays empty only
+# where the profile is a core one that asks it once elsewhere, as science does in its Storyline line).
+GENERIC_TXT = {
+    'hook': 'Hook for day 1 (what students meet first, tied to the compelling question; its source named in field 10).',
+    'supq': 'Supporting questions (the ones the class answers, with the day each is answered).',
+    'claim': 'The closing claim: what each student says, shows, makes or does at the end of the unit, from which named sources or tasks, and the day it is checked.',
+    'carried': 'Carried: for each model above, the day it is shown, the day it is withdrawn and the day students first do it alone.',
 }
+TXT = {s: {k: (r[k] if (r[k] or r['adapter'] == 'core') else GENERIC_TXT[k]) for k in GENERIC_TXT}
+       for s, r in _PROF.items()}
 
 # Arts safety and care words in day notes (APPROACH.md, "Safe use"): the days are listed, the notes stay in the day list.
 ARTSAFE = re.compile(r'\b(safe\w*|hazard\w*|volume|loud|hearing|voice rest|clean floor|footwear|bare feet|soft-soled|'
@@ -2127,6 +2107,14 @@ def build(course, unit):
               % (MARK, runs_text(teach)))
     else:
         w('%s: Teacher-judged items: look-fors, and two sample answers (one that meets them, one that does not). One line on accommodations.' % MARK)
+        teach = [int(r['day']) for r in rows if r['kind'].lower() not in ('check', 'respond') and r['assess'] not in ('end', 'mid')]
+        if _PROF[subj]['adapter'] == 'generic' and teach:
+            # a generic subject's plan meets unitplan.py's exit-kind and practice-shape gates as arts does (kit, 2026-12-08)
+            w('')
+            w('%s: Goal map: under a line "Goal map. One row for each teaching day:", a table | Day | Goal verb | Exit kind | '
+              'Exit shape | Practice shape | with one row for each teaching day (%s): the goal verb from the day\'s goal; exit '
+              'kind produce or recognize, agreeing with the verb; the exit\'s shape and a practice shape that differs from it.'
+              % (MARK, runs_text(teach)))
     w('')
 
     # ---- field 6: error register
@@ -2241,11 +2229,13 @@ def build(course, unit):
                            'reference only and never copied), and public data sets with their rights lines'),
                'ela': 'each text with its author, rights line and place in the unit',
                'arts': ('each work with its maker and the page (url) where its facts and rights line were checked, any recording, '
-                        'image or score used with its license, and the community\'s own sources for any tradition studied')}[subj]
+                        'image or score used with its license, and the community\'s own sources for any tradition studied')}.get(subj) \
+            or _PROF[subj]['sources'] or 'each source with its rights line and what was read'
         w('%s: Sources chosen for the unit (named, with license and what was read): %s.' % (MARK, src))
         more = {'math': '', 'science': ' Name the hazards and chemicals the safety read checks against published guidance.',
                 'ela': ' Name each original text the text agent reads.',
-                'arts': ' Name each work and tradition the sensitivity read studies, and the hands-on hazards the safety read checks.'}[subj]
+                'arts': ' Name each work and tradition the sensitivity read studies, and the hands-on hazards the safety read checks.'}.get(subj,
+                (' ' + _PROF[subj]['reads']) if _PROF[subj]['reads'] else '')
         w('%s: What the sensitivity agent (docs/pipeline/briefs/sensitivity-read.md) must study for this unit, the community\'s own sources first; '
           'or one line saying the unit has no cultural, Native, hard-history, faith, health or disability content.%s' % (MARK, more))
     w('%s: What was not seen, and what is still to make. Mark anything written from memory "from memory".' % MARK)
@@ -2548,8 +2538,8 @@ def main(a):
         return refresh_day_lists(a[1])
     if a[:1] == ['--list'] and len(a) <= 2:
         subj = a[1] if len(a) == 2 else None
-        if subj and subj not in SUBJECTS + PLAN_ONLY:
-            raise SystemExit('subject must be one of: %s' % ', '.join(SUBJECTS + PLAN_ONLY))
+        if subj and subj not in BUILDABLE:
+            raise SystemExit('subject must be one of: %s' % ', '.join(BUILDABLE))
         for c in courses_of(subj):
             set_subject(subject_of(c))
             try:
@@ -2589,9 +2579,10 @@ def main(a):
         if p.exists():
             print('plan exists, kept:', p)
             continue
-        # the facts link opens the Front Office, which shows the core courses only: an arts starter goes without it
+        # the facts link opens the Front Office, which shows the core courses only: any other starter goes without it
         # (plan_facts.py <course> sNN.md still shows the plan with its facts)
-        body = plan_facts.strip(text) if SUBJ in PLAN_ONLY else plan_facts.with_link(course, p.name, plan_facts.strip(text))
+        core = _PROF[SUBJ]['adapter'] == 'core'
+        body = plan_facts.with_link(course, p.name, plan_facts.strip(text)) if core else plan_facts.strip(text)
         p.write_text(body, encoding='utf-8', newline='\n')
         print('wrote', p, '(the starter plan: headings and writer markers; its facts render from data)')
     return 0

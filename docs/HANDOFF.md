@@ -92,11 +92,13 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
 2. **Section plans for the other core subjects,** grade by grade from K, with the key loop and its prep checks from
    the start (science, ELA, math), on Lemay's go.
 3. **Arts and Music unit plans:** the Music K to 2 pilot (#658), Claude's final reads, the brief tightened, then
-   `chain.HOLD` dropped so the other K to 2 courses open to outside work.
-4. **Unit-plan kit for the other chain subjects** (computer science, health and PE, library, SEL, ELD, CTE): an
-   adapter in unit_skeleton.py and a brief per subject, then an entry in `chain.BRIEFS`. Until then the lead does
-   their unit plans. Three frames read before the switch-on (health K to 2, PE K to 2, SEL 3 to 5) need a delta
-   read against their changed progression rows first.
+   the other K to 2 courses open to outside work by themselves once music K to 2's unit plans are green.
+4. **Unit plans for the other chain subjects** (computer science, health and PE, library, SEL, ELD, CTE): the kit is
+   built (data/kits/subjects.csv, scripts/kit.py, the generic adapter; every course's skeleton builds). Next: the
+   pilot, library and research skills K unit plans, written with `kit.py brief unit write` and final-read with
+   `kit.py brief unit final`; its lessons go into docs/pipeline/kits/; once it is green the layer opens to outside
+   work in the other generic subjects by itself. The health K to 2, PE K to 2 and SEL 3 to 5 frames are green again
+   (delta reads, PR 687).
 5. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
 6. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.

@@ -102,7 +102,7 @@ def readable(patterns_):
 
 BRIEF_LINE = re.compile(r'^Never open \(data/homes\.csv kinds ([a-z, -]+); scripts/homes\.py briefs keeps this line\): .*$',
                         re.M)
-BRIEF_DIRS = ['docs/pipeline/briefs/*.md', 'docs/pipeline/kit/*.txt']
+BRIEF_DIRS = ['docs/pipeline/briefs/*.md', 'docs/pipeline/kit/*.txt', 'docs/pipeline/kits/*.md']
 
 
 def brief_line(kinds):

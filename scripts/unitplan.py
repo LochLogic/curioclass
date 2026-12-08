@@ -423,6 +423,8 @@ def subject_checks(course, unit, rows, lines, spans, bad):
             bad(0, 'field 2 names no anchoring phenomenon or design problem')
     elif sk.SUBJ == 'arts':
         arts_checks(codes, lines, spans, bad)
+    elif sk._PROF[sk.SUBJ]['adapter'] == 'generic':
+        named_checks(sk._PROF[sk.SUBJ], lines, spans, bad)
     elif sk.SUBJ == 'ela':
         for key in sorted({sk.strand_of(c)[0] for c in codes}):
             if '(%s)' % key not in f2:
@@ -438,6 +440,40 @@ def subject_checks(course, unit, rows, lines, spans, bad):
     for r in sk.source_rows(course, unit):
         if r['source'] not in f10:
             bad(0, 'source-map.csv row %s is not named in field 10' % r['source'])
+
+
+def _prose(lines, spans, f):
+    """Field f's writer prose: the rendered skel blocks left out, so data never stands in for the plan's words."""
+    if f not in spans:
+        return ''
+    s, e = spans[f][0]
+    return re.sub(r'<!-- skel -->.*?<!-- /skel -->', ' ', '\n'.join(lines[s:e]), flags=re.S)
+
+
+# Named checks a kit profile switches on (data/kits/subjects.csv `checks`, 2026-12-08): what a generic subject's
+# APPROACH.md asks every unit plan to carry, found by its words in the writer's prose. A new rule goes here once and any
+# profile may name it; scripts/kit.py check refuses a profile naming a rule that is not here.
+def _rule_look_fors(lines, spans, bad, prof):
+    if not re.search(r'look-fors?', _prose(lines, spans, 5), re.I):
+        bad(0, 'field 5 names no look-fors (%s)' % prof['approach'])
+
+
+def _rule_spanish_note(lines, spans, bad, prof):
+    if 9 in spans and not re.search(r'spanish|espa\u00f1ol', _prose(lines, spans, 9), re.I):
+        bad(spans[9][0][0] + 1, 'field 9 has no Spanish family note (%s; label it "Spanish:")' % prof['approach'])
+
+
+def _rule_withdrawn(lines, spans, bad, prof):
+    if not re.search(r'withdraw|goes away|taken away', _prose(lines, spans, 2), re.I):
+        bad(0, 'field 2 does not say the day the carried model or card is withdrawn (%s, "What is carried")' % prof['approach'])
+
+
+RULES = {'look-fors': _rule_look_fors, 'spanish-note': _rule_spanish_note, 'withdrawn': _rule_withdrawn}
+
+
+def named_checks(prof, lines, spans, bad):
+    for name in prof['checks'].split():
+        RULES[name](lines, spans, bad, prof)
 
 
 def arts_checks(codes, lines, spans, bad):
@@ -581,7 +617,7 @@ def main(a):
         a = a[:i] + a[i + 2:]
     courses = []
     for x in a:
-        courses.extend(sk.courses_of(x) if x in sk.SUBJECTS + sk.PLAN_ONLY else [x])
+        courses.extend(sk.courses_of(x) if x in sk.BUILDABLE else [x])
     courses = courses or sk.courses_of(None)
     bad_any = False
     seen = 0

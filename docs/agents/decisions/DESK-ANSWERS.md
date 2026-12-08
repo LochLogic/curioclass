@@ -2661,8 +2661,8 @@ card (q-ss-sections) the same day; where both asked, the social studies card's a
   to wait. L89: she reads the row on its own Desk card (q-closeout-6).
 - John Smith map U5AK: public domain with the license noted; credit the Leventhal Center; any printed crop names the
   1635 printing.
-- Grade 3 day 159 packet B: the 1873 Lewis Hayden portrait; a person confirms the date before print (a local PC session
-  if the cloud cannot).
+- Grade 3 day 159 packet B: the 2018 NPS photo of the Hayden House, chosen on the SS sections card (PR 686, confirmed
+  public domain from the PC browser). The close-out card's portrait pick yields to it.
 - Grade 2 day 91: a first digital entry on day 91 is practice and the child's next entry is scored; the two showing
   circles run in turn, not at once on one device.
 - Grade 2 s01-E15/E17: the unit plan follows the keys (Colton, New York); new facts always replace old "unknowns".
