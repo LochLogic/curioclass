@@ -83,7 +83,7 @@ Samples VA:Cr1.2.6a (a new planning page for a question the student picks from t
 - **Retrieval.** Day 66 opener retrieves va-g6-look and va-g6-craft.
 - **Four processes.** Create 66 to 70, 72 to 77, 81; present 78; respond 65, 67, 71, 72, 78 to 81; connect 65, 66, 71, 76, 79; respond day 82. Critique day 72, revision day 73.
 - **Candidate.** Kept: a living maker's work shown online and in a gallery, day 79.
-- **Leave-out (frame).** A unit the course page names (the Benin plaques include objects made for royal ancestral altars, studied by looking only). A school or family may swap a work, which keeps the unit, its showing and its ids, or leave the unit out for its community's reasons; then the course page and the family note name the ids not claimed that year: VA:Re7.1.7a, VA:Re7.2.7a, VA:Cr2.1.7a, VA:Cr2.2.7a. Never a short-year or time cut.
+- **Leave-out (frame).** A unit the course page names (the Benin plaques, made for the royal palace and taken in 1897, studied by looking only). The unit plan decides whether a content note to families is needed for the 1897 taking (APPROACH). A school or family may swap a work, which keeps the unit, its showing and its ids, or leave the unit out for its community's reasons; then the course page and the family note name the ids not claimed that year: VA:Re7.1.7a, VA:Re7.2.7a, VA:Cr2.1.7a, VA:Cr2.2.7a. Never a short-year or time cut.
 - **Once a week (9 sessions).** Check and respond stay whole; 65 and 66, 67 and 68, 69 and 70, 71 and 72 merge in pairs; 73 to 75 merge (day 74's drill is day 75's opener); 76 and 77 merge; 78 and 79 merge (the living maker's two displays studied at the showing); day 80 (practice, nothing scored) is dropped.
 
 ### Unit 6. Perspective, aims and criteria (days 83 to 96, weeks 10 to 16)
@@ -108,7 +108,7 @@ Samples VA:Re7.1.7a, VA:Re7.2.7a and VA:Cr2.2.7a (a new sharing plan). It draws 
 - **Retrieval.** Day 100 opener retrieves va-g6-design and va-g6-judge; day 104 va-g7-look; day 105 va-g7-ideas (unit 6's criteria card, which the unit uses).
 - **Four processes.** Create 101 to 103, 105, 106, 108, 109, 111; present 110; respond 99, 104, 107, 108, 110, 111; connect 99 to 101, 104, 110, 111; respond day 112. Critique day 108, revision day 109.
 - **Candidate.** Dropped: 14 days, two products.
-- **Once a week (6 sessions).** Check and respond stay whole; 99 to 101, 102 to 104, 105 to 107, and 108 to 110 merge.
+- **Once a week (6 sessions).** Check and respond stay whole; 99 to 101, 102 to 104, 105 to 107, and 108 to 110 merge. Minard's map shows the army's losses; the unit plan decides whether a content note to families is needed (APPROACH).
 
 ### Unit 8. Technology, venues and the ledger drawing (days 113 to 126, weeks 25 to 31)
 
@@ -208,7 +208,7 @@ Each lean still carries its own frame or step card, and the item never scores th
 ## Shorter path
 
 - **Shorter periods.** A 30-minute session keeps the day's order and drops the opener's drill first, then shortens the making. A check day runs self-check on the session before, then set-up 2, sitting 25, collecting 3; every prompt per part is kept and sized to the 25 minutes.
-- **Once a week.** The frame's path: 32 sessions a year (year 6: 8, 8, 6, 6; year 7: 9, 7, 6, 6; year 8: 9, 7, 7, 5), the mid-year check in session 17 and its response in 18, the year-end check in 31 and its response in 32. Each unit's merges are named in its section: check and respond days stay whole (unit 11's two check days merge into one); drills fold into the making they serve; the showing joins the last making day. A practice day marked "nothing scored" (days 30, 80, 144, 158, 175) is dropped, never folded into a check day, which has only 2 spare minutes; no session holds more than three days (units 3 and 7 keep their three-day critique, revision and showing session, as the expert read settled).
+- **Once a week.** The frame's path: 32 sessions a year (year 6: 8, 8, 6, 6; year 7: 9, 7, 6, 6; year 8: 9, 7, 7, 5), the mid-year check in session 17 and its response in 18, the year-end check in 31 and its response in 32. Each unit's merges are named in its section: check and respond days stay whole (unit 11's two check days merge into one); drills fold into the making they serve; the showing joins the last making day. A practice day marked "nothing scored" (days 30, 80, 144, 158, 175) is dropped, never folded into a check day, which has only 2 spare minutes; no session holds more than four days (unit 12's 182 to 185; elsewhere at most three, and units 3 and 7 keep their three-day critique, revision and showing session, as the expert read settled).
 - **A year 10 school days short.** At two sessions a week that loses 4 sessions a year (160 minutes). Four named days a year come out, 64 days become 60, and no assessed day is touched: drill days fold into the day after them, and practice days marked "nothing scored" are dropped, never folded into a check. None of these days holds a unit's baseline look (days 3, 20, 39, 52, 67, 84, 102, 116, 131, 149, 164, 183), so no rotating group goes unobserved:
   - Year 6: days 10 (value drills into 11), 24 (collage drills into 25), 30 (practice, dropped), 53 (label drills into 54; its chart practice moves to 54's opener).
   - Year 7: days 74 (wash drills into 75), 80 (practice, dropped), 103 (lettering drills into 104), 117 (mount drills into 118).
