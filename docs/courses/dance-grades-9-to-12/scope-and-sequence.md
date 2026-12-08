@@ -376,7 +376,7 @@ guide with a higher bar. Checkpoint 1 is days 551 and 552 (level days 71 and 72,
 - **Retrieval:** day 482: Level 3's risk-taking, viewpoint statement and revision record (`retrieves` da-g11-ideas;
   da-g11-form; da-g11-revise); for a returning student the same block is the readiness check on the Level 3 guide.
 - **Assessments:** mid checkpoints day 490 (the proposal approved after written feedback) and day 510 (the first dance
-  shown, unit day 30: the frame says "about day 40"; it comes earlier so dance two and three keep their studio days);
+  shown, unit day 30, the frame's "about day 30", so dance two and three keep their studio days);
   respond days 491 and 511. Day 550 collects the kept pieces (`assess` = `end`), and checkpoint 1 on day 551 scores them
   once with the series showing, the frame's single end-of-unit assessment (For the lead 1).
 - **Processes:** creating 481 to 550; performing 506, 509, 510, 537, 546 to 550; responding 481, 483, 507; connecting
@@ -562,8 +562,8 @@ them is assessed and no owned part is cut, so each level runs in 150 days agains
    mixed-room calendar, day by day, is a course page item.
 7. **CALENDAR.md's cut labels.** docs/courses/CALENDAR.md's four 9 to 12 dance rows print truncated labels ("Level 1
    mid-year (week 1 week 17"); the generated label column needs fixing (not this scope).
-8. **Unit 16 first-dance checkpoint timing.** Day 510 sits on unit day 30 so dances two and three keep their studio
-   days; frame ask: update the frame's "about day 40" to "unit day 30" if keeping day 510.
+8. **Unit 16 first-dance checkpoint timing.** Settled: the frame now reads "the first dance shown, about day 30",
+   which matches day 510 (unit day 30), so dances two and three keep their studio days.
 
 Unsure: the short-path merge lists come from a fixed rule (fold Fluency, hand in kept pieces on the showing day, merge
 the smallest neighbors); a unit plan may swap a merge for a better pair if it keeps the protected days whole.

@@ -1,6 +1,6 @@
 # Course frame: Theater, grades 9 to 12
 
-Course `theater-grades-9-to-12` (catalogue id `theater-9-12`), a band course for high school run as four levels one after another (Level 1 Proficient, Level 2 Accomplished, Level 3 Advanced at honors depth, Level 4 optional, a production year the student leads). A level is not a grade: a student new to theater starts at Level 1 in any grade (STANDARD.md 3.2). Draft frame, written 2026-11-25; the scope and sequence sets the days later, one level at a time, and each level's part of this file is that level's frame.
+Course `theater-grades-9-to-12` (catalog id `theater-9-12`), a band course for high school run as four levels one after another (Level 1 Proficient, Level 2 Accomplished, Level 3 Advanced at honors depth, Level 4 optional, a production year the student leads). A level is not a grade: a student new to theater starts at Level 1 in any grade (STANDARD.md 3.2). Draft frame, written 2026-11-25; the scope and sequence sets the days later, one level at a time, and each level's part of this file is that level's frame.
 
 ## The course in brief
 
@@ -171,8 +171,8 @@ Course `theater-grades-9-to-12` (catalogue id `theater-9-12`), a band course for
   operator, sound made live or from the school's one playback device, a set as a scale model of card. A paper-path
   student meets every id in full. Recordings stay on the school's, student's or family's device (APPROACH "Kept
   work").
-- **Paper path.** Every day runs on the floor, the voice, paper scripts, printed cards and found objects; any Curio
-  Class tool a unit plan adds (a cue-sheet practice tool, a stage-directions drill, a script-markup page) has a
+- **Paper path.** Every day runs on the floor, the voice, paper scripts, printed cards and found objects; any
+  Curio Class tool a unit plan adds (a cue-sheet practice tool, a stage-directions drill, a script-markup page) has a
   printed version that does the same job and needs no student account.
 - **Reading load.** Scripts are read aloud in rehearsal before they are studied alone; a scene for study is at most
   six pages, a research reading at most two pages of Curio Class's own text a day, at the level of the student's ELA
@@ -221,7 +221,11 @@ Course `theater-grades-9-to-12` (catalogue id `theater-9-12`), a band course for
   its subject includes violence against a person, a killing, sexual violence or drug use, even when only described;
   other hard history is named plainly with no note (group read of the theater scopes, 2026-11-26, finding 6; the lead
   states the same line once in docs/courses/arts/APPROACH.md "Sensitive ground"). Twilight: Los Angeles, 1992 (unit 3,
-  day 68), Sweat (unit 8, day 224) and Sovereignty (unit 14, days 417 to 432) carry the note.
+  day 68), The Rez Sisters (unit 4, day 102: a described rape and a death), The Pot of Gold (unit 8, day 220: its plot
+  turns on a rape before the play begins), Sweat (unit 8, day 224), Macbeth and Les Atrides (unit 12, days 327 and
+  328: killings), The Rover (unit 13, day 362: a threatened assault), Sovereignty (unit 14, days 417 to 432),
+  Fuenteovejuna (unit 15, day 434: the abuse of village women and a killing) and A View from the Bridge (unit 17, day
+  519: a killing) carry the note, sent on the first day named, even where the scene is never read or staged.
 - **Logic model (one page in the scope and sequence).** Inputs: a 45-minute lesson five days a week, step cards,
   scene and problem cards, public domain and student-written scripts, found materials. Activities: technique taught
   in steps, works studied with their setting, rehearsal with a critique and a revision, a showing each unit, a
