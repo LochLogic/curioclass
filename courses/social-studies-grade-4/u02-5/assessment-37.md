@@ -97,7 +97,7 @@ Complete the effects table using D and E.
 
 **14.**
 
-Explain the countries' connections using one detail each from D and E.
+Write a claim about how the three countries are tied together in this case. Support it with one detail each from D and E.
 
 _________________________________________________________________
 

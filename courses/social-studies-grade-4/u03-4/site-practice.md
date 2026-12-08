@@ -22,7 +22,7 @@ Source 47A: Andrea A. Hunter writes public history for the Osage Nation.
 
 | Separate task | Your note |
 |---|---|
-| Underline the government source's maker. | __________ |
+| Underline the source's maker. | __________ |
 | Tag the site statement as earlier or present. | __________ |
 | Tag the public-history author. | __________ |
 

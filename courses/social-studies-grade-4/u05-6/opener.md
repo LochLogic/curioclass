@@ -31,7 +31,7 @@ New distinctions receive plain explanations before use: territory is land govern
 - B: Foreign transfer proves resident consent. Repair: Seek the affected nation’s own agreement.
 - C: Transport itself adds territory. Repair: Transport changes access for movement and trade.
 - D: Gender determines motives. Repair: Use each person’s documented purpose.
-- E: Requested map places or historical and modern boundaries are conflated. Repair: Check location and distinguish dated national lines from modern state lines.
+- E: Modern state boundaries match Mexico's former boundaries. Repair: Distinguish dated national lines from modern state lines.
 - F: Independence annexation and war happened together. Repair: Name distinct events and dates.
 - G: All accounts are equally established. Repair: Test each assertion against independent evidence.
 - H: Dates alone prove cause. Repair: Explain a mechanism with evidence.

@@ -13,7 +13,7 @@ Complete the mechanic and farm specialization, sales and purchases table.
 
 Write in the source sheet's table.
 
-The mechanic chooses saving over a notebook. Name the opportunity cost.
+The mechanic ranks saving first, a notebook second and a snack third, and chooses saving. Name the opportunity cost.
 
 ________________________________________________
 

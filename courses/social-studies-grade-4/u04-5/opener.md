@@ -12,7 +12,7 @@ Days 75 to 79, forty minutes each. All work is a draft, untested with children.
 
 ## Ideas and continuity
 
-Review the grade 3 claim sheet and reasoning: how a detail supports a claim. Two details from one source remain one source; distinct makers alone do not guarantee independence. Days 75 and 76 apply already taught work. Day 76 writes two linked paragraphs about an account's emphasis; the shorter assessment argument is separate. Day 77 is retrieval, not new teaching. Day 78 checks unseen evidence. Day 79 responds with one priority and a fresh component, rather than repeating returned answers.
+Review the grade 3 claim sheet and reasoning: how a detail supports a claim. Two details from one source remain one source; distinct makers alone do not guarantee independence. Days 75 and 76 apply already taught work. Day 76 repairs two supplied linked paragraphs under the supplied claim "Different source kinds answer different questions"; the shorter assessment argument is separate. Day 77 is retrieval, not new teaching. Day 78 checks unseen evidence. Day 79 responds with one priority and a fresh component, rather than repeating returned answers.
 
 ## Before class
 

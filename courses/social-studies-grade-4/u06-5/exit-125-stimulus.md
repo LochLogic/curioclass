@@ -13,7 +13,7 @@ This exchange and choice are made up.
 
 A mechanic has repair tools and skills.
 A grain farm has land and farming skills.
-The mechanic chooses saving over a notebook.
+The mechanic ranks saving first, a notebook second and a snack third, and chooses saving.
 
 | Actor | Reason | Sells | Buys |
 |---|---|---|---|
