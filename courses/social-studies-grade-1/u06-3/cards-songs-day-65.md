@@ -7,7 +7,7 @@ credit: ours
 ---
 # Song cards, day 65
 
-Say aloud first: "Singing is a choice. You may listen or hum." Plain black line drawing on white, thick lines, large print. Lyrics are public domain. No score is printed in this course: the adult hums each tune. If an adult does not know a tune, the class listens to the words read aloud instead and the tune match is recorded as not yet seen, not as a miss.
+Say aloud first: "Singing is a choice. You may listen or hum." Plain black line drawing on white, thick lines, large print. Lyrics are public domain. The adult hums each tune from the public-domain printed music (still to make) or from memory. If an adult does not know a tune, the class listens to the words read aloud instead and the tune match is recorded as not yet seen, not as a miss.
 
 ## The two taught songs
 

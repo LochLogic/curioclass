@@ -11,7 +11,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 85 exit card
 
-**Pictures:** Neri with 5 tokens; a show card, 3 tokens; a puzzle card, 4 tokens; a happy Neri with the puzzle. **Read aloud:** "Neri has 5 tokens. The show costs 3. The puzzle costs 4." **Mark:** circle yes or no, can Neri pay for both. **Spoken (one ask, chosen by the record sheet), with a new case, Nia with 6 tokens, a book at 2 and a game at 5:** "Can Nia pay for both? Count the tokens to show how you know." or "What does Nia get and what does it cost if Nia picks the book?"
+**Pictures:** Neri with 5 tokens; a show card, 3 tokens; a puzzle card, 4 tokens. **Read aloud:** "Neri has 5 tokens. The show costs 3. The puzzle costs 4." **Mark:** circle yes or no, can Neri pay for both. **Spoken (one ask, chosen by the record sheet), with a new case, Nia with 6 tokens, a book at 2 and a game at 5:** "Can Nia pay for both? Count the tokens to show how you know." or "What does Nia get and what does it cost if Nia picks the book?"
 
 ## Day 86 exit card
 

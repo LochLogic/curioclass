@@ -10,7 +10,7 @@ rows: 32
 ---
 # Unit 5 record sheet: maps and places
 
-Write each child's name down the left. The spoken why of each daily exit is heard from a rotating six: the first six on days 44, 48 and 52, the second six on days 45, 49 and 53, the third six on days 46, 50 and 55, the fourth six on days 47 and 51. Keep a column naming which six each child is in. Each E column is one exit: one tick when the child marks the card, by pointing, circling, placing, coloring or drawing, and a note when the spoken part was heard. On days 50 and 51 the sheet also names which of the two spoken asks each child in the six was given, so the other ask is used the next time.
+Write each child's name down the left. The spoken why of each daily exit is heard from a rotating six: the first six on days 44 and 48, the second six on days 45, 49 and 53, the third six on days 46 and 50, the fourth six on days 47 and 51, the fifth six on days 52 and 55, so all thirty children are heard. Keep a column naming which six each child is in. Each E column is one exit: one tick when the child marks the card, by pointing, circling, placing, coloring or drawing, and a note when the spoken part was heard. On days 50 and 51 the sheet also names which of the two spoken asks each child in the six was given, so the other ask is used the next time.
 
 The retrieval prompts of days 44, 46 and 47 go here as teaching notes, one mark each: shown, shown with help, not yet seen. They are never scored. The day 47 mini map and the day 51 labeled drawing are judged on three look-fors each (the place sits where it was; the direction word fits the indicator; the symbol matches the key; or, for the drawing, the label matches the drawn feature) and are not scored.
 

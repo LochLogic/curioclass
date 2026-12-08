@@ -15,7 +15,7 @@ Frances Benjamin Johnston, Library of Congress, about 1899. The teacher prints i
 
 ## Item 1: the October page
 
-An October month page, large, seven columns headed by weekday names, the squares numbered 1 to 31 and empty. Three small pictures to place, each a drawing of a leaf. The teacher reads: "A class drew leaves on October 6, on October 13 and on October 20."
+An October month page, large, seven columns headed by weekday names, the squares numbered 1 to 31 and empty. Three small pictures to place, each a drawing of a leaf. The teacher reads: "A class drew leaves on October 6, on October 13 and on October 20." Paper part: the child places the three, rings the three dates and circles one of two pattern cards, "every week" (the same column, three rows) or "every day" (a whole row filled).
 
 ## Item 2: yesterday, today and tomorrow
 
@@ -27,7 +27,7 @@ A blank year strip. Three cards, read in this order: a drawing of music notes, "
 
 ## Item 4: the photograph and a letter
 
-The Johnston photograph above, and one practice card in a letter's shape: "Dear Teacher, our class used a bell to begin lessons. From Lee." For each source, the child circles a camera picture or an envelope picture. For the bell question, the teacher records the child's answer and reason.
+The Johnston photograph above, and one practice card in a letter's shape: "Dear Teacher, our class used a bell to begin lessons. From Lee." For each source, the child circles a camera picture or an envelope picture. Under the photograph, a blank box: the child draws one thing the photograph shows. Beside the letter, two words to circle, read aloud: "real" or "pretend". For the bell question, the teacher records the child's answer and reason.
 
 ## Item 5: the front sign and the lunch recording
 
@@ -35,4 +35,4 @@ The Johnston photograph above, and one practice card in a letter's shape: "Dear 
 These are described sources, not records that exist. Two ringed pictures: a drawing of a school front sign beside a dated photograph frame, and a recording icon beside a drawing of a lunch tray. The teacher reads the question. Then a blank box to draw a reason.
 
 <!-- item: s02-E5b -->
-Spoken, no card: "To find out what lessons at our school were like long ago, name a different kind of source, not a photograph, that you would look for, and say what it might tell us."
+Paper part: five small kind cards in a row, read aloud (letter, object, map, building, story people tell); the child circles one and draws in a blank box what it might tell about lessons. Spoken: "To find out what lessons at our school were like long ago, name a different kind of source, not a photograph, that you would look for, and say what it might tell us."

@@ -30,7 +30,7 @@ Ask: "How could talking help everyone agree? Give a reason." The teacher listens
 
 ## The two ways, with puppets (day 32 teaching)
 
-Puppet Pip and puppet Dot speak one line at a time. For the reading corner, Pip says, "I want cushions by the window, because the light is good." Dot says, "I want the shelf there, because the books are close." Then both say, "We can do both." For the storybooks, the class votes with blocks in a closed cup, or passes, and the teacher counts aloud five and three. The choice with more votes wins and the other reason stays on Our Decision Record.
+Puppet Pip and puppet Dot speak one line at a time. For the reading corner, Pip says, "I want cushions by the window, because the light is good." Dot says, "I want the shelf there, because the books are close." Then both say, "We can do both." For the storybooks, the class votes with blocks in a closed cup, or passes, and the teacher counts the blocks aloud. The choice with more votes wins and the other reason stays on Our Decision Record.
 
 ## Six sort cards (two hoops: talk can find a way for both; only one can happen, so vote if still apart)
 

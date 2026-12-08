@@ -11,7 +11,7 @@ Held by the teacher. Never rehearsed, never shown before day 92. Read aloud in s
 
 ## Part 1: the story of three workers
 
-Dara cuts hair at a salon and is paid by the hour, so her pay depends on her hours. Lee works at a library; his job agreement sets his pay for the year, and he is paid a part of it each month. Uma grows vegetables and sells them at a stall; nobody pays her wages or a salary.
+Dara repairs bicycles and is paid by the hour, so her pay depends on her hours. Lee works at a library; his job agreement sets his pay for the year, and he is paid a part of it each month. Uma grows vegetables and sells them at a stall; nobody pays her wages or a salary.
 
 ## Part 2: the flyer
 

@@ -21,4 +21,4 @@ Say aloud first: "Meadow Valley is made up." Print "invented for practice" on th
 
 ## The paper relief
 
-One low folded-paper relief of Meadow Valley, shared by the six tables, two minutes per pair: a raised hill in folded brown paper, blue paper for the water, cut paper stripes for the fields and cut small squares for the houses glued flat. A different relief is used on day 51.
+One low folded-paper relief of Meadow Valley, passed table to table, about a minute and a half at each of the six tables, the pairs at a table looking together: a raised hill in folded brown paper, blue paper for the water, cut paper stripes for the fields and cut small squares for the houses glued flat. A different relief is used on day 51.

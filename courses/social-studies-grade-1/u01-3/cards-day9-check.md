@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 9 check cards
 
-Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, about three minutes each; children mark, circle, match or draw. Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, about three minutes for each of the unit plan's items 1, 2, 4 and 5 (twelve minutes in all); children mark, circle, match or draw. Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
 
 ## Items E1 and E2: the school field day
 

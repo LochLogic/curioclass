@@ -21,7 +21,7 @@ Read these aloud; no child reads them. Before each, say what the source is, who 
 
 *Source to name:* the nations' own pages, made by the nations, to tell their own history in their own words. They help because Lenape people tell about their own homelands.
 
-"Lenape people lived in this place long before the ships came. Their homelands include the land around New York Bay, which they call Manahatta, and villages along the rivers and the coast. Later, colonists took land, and over many years many Lenape people were forced to move far away, to the west. Many were forced to leave. Lenape nations live today. They are the Delaware Nation, the Delaware Tribe of Indians and the Stockbridge-Munsee Community, which includes Munsee people, who are Lenape. Each tells its own history on its own pages."
+"Lenape people lived in this place long before the ships came. Their homelands include this island, Manahatta, and the land around New York Bay, with villages along the rivers and the coast. Later, colonists took land, and over many years many Lenape people were forced to move far away, to the west. Many were forced to leave. Lenape nations live today. They are the Delaware Nation, the Delaware Tribe of Indians and the Stockbridge-Munsee Community, which includes Munsee people, who are Lenape. Each tells its own history on its own pages."
 
 *Say the name:* Manahatta, Man-uh-HAT-uh. After the sentence "Many were forced to leave," say: "That was not fair." Stop for a breath, then ask the question.
 

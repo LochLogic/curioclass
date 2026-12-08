@@ -31,4 +31,4 @@ Each repair card puts a wrong idea beside a right one. The wrong idea is spoken 
 
 ## M: one detail shows both sides
 
-**Pip:** "The park shows they are different too." **Right:** "Name a separate detail for each." **Retry (day 62):** a fresh card, Briar Fields, invented: neighbors speak many languages and share one fire station. "What shows united? What shows different?"
+**Pip:** "The crossing rule shows they are different too." **Right:** "Name a separate detail for each." **Retry (day 62):** a fresh card, Briar Fields, invented: neighbors speak many languages and share one fire station. "What shows united? What shows different?"

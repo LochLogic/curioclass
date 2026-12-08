@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 67 packet (withheld)
 
-Keep this packet closed and out of sight until day 67. None of it is taught before then. Cover every completed teaching example and every model in the room on day 67; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Willow Town is made up. The Sapporo and Singapore streets are drawings of places that are real. The symbols are real." Print "invented for practice" on the Willow Town record. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Five groups of six are heard for two minutes a group in the working minutes of items 1, 2 and 4; items 3 and 6 are heard from the rotation.
+Keep this packet closed and out of sight until day 67. None of it is taught before then. Cover every completed teaching example and every model in the room on day 67; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Willow Town is made up. The Sapporo and Singapore streets are drawings of places that are real. The symbols are real." Print "invented for practice" on the Willow Town record. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Five groups of six are heard for about three minutes a group in the working minutes of items 1, 2 and 4 and after the humming in item 5; items 3 and 6 are heard from the rotation, and a child not reached is heard first on day 68.
 
 ## Sources A and B: two streets (items 1 and 2)
 

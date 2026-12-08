@@ -15,7 +15,7 @@ A team of children with a ball; a city street with tall buildings; the outline o
 
 ## Office cards (four)
 
-Team captain, mayor, governor, President. Each is chosen by voters in an election, as the garden captain was. A note for the teacher: in many cities voters choose the mayor directly; in some, the city council chooses the mayor. Say "many" and never "all".
+Team captain, mayor, governor, President. Each can be chosen by voters in an election, as the garden captain was. A note for the teacher: in many cities voters choose the mayor directly; in some, the city council chooses the mayor. Say "many" and never "all".
 
 ## Job pictures (four, read aloud)
 

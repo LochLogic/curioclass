@@ -7,7 +7,7 @@ credit: ours; every case is made up
 ---
 # Day 40 packet: the observation (read aloud, closed until day 40)
 
-Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Show and read each card when its questions come up, and again when asked. Give the tally questions before showing Nell's term record, and give the two questions about a mayor's term before reading case 3. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written.
+Nothing here is taught before day 40. Cover completed teaching models; leave blank frames and rereading available. Read every card aloud once during the directions, and show and read it again when its item comes up or when asked. Say first: "These groups are made up." Print "invented for practice" under each case. Plain black line drawing on white, thick lines. No tally in the unit's teaching or exits is seven and four (the repair cards use six and four, day 39 uses five and four), so the tally below stands as written unless the day 34 class election was seven and four; then use eight and five, and update the marks and key.
 
 ## Case 1: the nature-display group
 
