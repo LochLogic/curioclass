@@ -356,19 +356,17 @@ move their self-check into the next day's opener too.
 
 ## For the lead
 
-1. **Showing days 34, 98 and 162.** The frame calls each an application day whose mark is kept for the mid-year
-   check. GLOSSARY puts an end-of-unit assessment on a Check day with `assess` = `end`, and the gate asks for one in
-   every unit, so these three days are Check / end here (the performance item of the unit's end-of-unit assessment),
-   with no day count changed. Fix for the frame: in Scored evidence, read "heard and marked at the unit's showing (a
-   check day, the mark kept for the mid-year check)".
+1. **Showing days 34, 98 and 162.** Settled: the frame's Scored evidence now reads "heard and marked at the unit's
+   showing (a check day, the mark kept for the mid-year check)", which matches these three days, Check / end here
+   (the performance item of the unit's end-of-unit assessment, as GLOSSARY places it), with no day count changed.
 2. **Codes not sampled on a course-level check** (rule 3, L107) are listed above with the reason. If every code must
    be sampled, each year-end check needs a second session or a check task per unit, which the frame's one check day
    cannot hold.
-3. **The once-a-week path's mid-year check is in week 17** (the frame's choice). Health 6 to 8 holds its grade 6, 7 and
-   8 mid-year checks in week 17, and ELD grades 6 and 7 too; CALENDAR.md rule 3 counts every course by school day, and
-   calendar.csv does not carry the once-a-week path, so frame.py cannot see it. A school on that path picks a meeting
-   day that week apart from those checks; the frame's line "weeks 17 and 31 hold no core check" is true but not the
-   whole rule.
+3. **The once-a-week path's mid-year check is in week 17** (the frame's choice). Settled: the frame now places the
+   check sessions on school days 83 and 153, "clear of the other courses' checks those weeks (CALENDAR.md rule 3
+   counts every course, the arts electives as one: health and ELD check in week 17, computer science and library in
+   week 31)". calendar.csv does not carry the once-a-week path, so frame.py cannot see it; the Shorter path table's
+   check sessions (weeks 17 and 31) agree.
 4. **Year 6 retrieval of grade 5 rows.** Checked against Music 3 to 5's scope (2026-11-26): every mu-g5 row is
    last used in year 5 (respond and choose day 144, express and invent day 158, document and revise day 176, read and
    perform day 192); retrieval holds.
