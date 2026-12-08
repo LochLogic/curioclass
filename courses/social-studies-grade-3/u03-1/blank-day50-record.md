@@ -15,7 +15,11 @@ ______________________________________________________________
 
 **A fact my question needs:** ______________________________________
 
-**People may read the word** ______________ **two ways:** ______________ **or** ______________.
+**People may read the word** ______________ **two ways.**
+
+**One way:** ______________ **because** ______________.
+
+**Another way:** ______________ **because** ______________.
 
 **This helps answer our big question because** ______________________________.
 

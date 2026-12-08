@@ -12,6 +12,7 @@ Teacher only. Each group meets the teacher for five minutes by its letter; the o
 - C: a fresh card about a complaint with a taxation feel; ask what the people wanted instead, and link it to a voice, not to no rules.
 - T: a fresh invented ruler who asks and one who only commands; ask whose agreement is missing.
 - E: three fresh details to sort to the Declaration, the Constitution and the Bill of Rights.
+- O: a fresh invented rights clause; say what it stops the government from doing, so a right is a limit on government, not a gift it can take back.
 - D: two fresh cases sorted into citizenship or voting.
 - J: two new cases, one before 1807 and one after, in a state where property decided the vote.
 - S: four fresh phrases sorted into what a person does, what a government follows and a feeling.

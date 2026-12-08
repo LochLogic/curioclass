@@ -17,3 +17,5 @@ Invented for practice. Print "invented for practice" on every card. Sort each ca
 6. Appointed by the council to carry out its policies.
 
 Then answer: Does every town do it the same way? Use the chart.
+
+<!-- keyread: choices s02-P29e (each answer is a line children choose among or quote; nothing marks it) -->

@@ -17,6 +17,10 @@ Three pictures: a flag on a pole; a tall stone memorial tower in a capital city;
 
 A pencil box and a flag of the country. Which one stands for the country?
 
+## Eagle card
+
+A fresh picture: an eagle with wide, strong wings on a seal. The caption says: "The eagle's strong wings stand for strength and freedom." Ask: what does the eagle stand for, and which words in the caption tell you? Right: strength and freedom, from the caption. Not yet: "That is a bald eagle" (B).
+
 ## Banner card
 
 A town banner with a heron and no caption. Ask: write a caption that gives the heron a meaning, such as "The heron is patient and calm, like our town." The meaning is an idea, not the name of the bird. (Item: [[s06-P126b]])

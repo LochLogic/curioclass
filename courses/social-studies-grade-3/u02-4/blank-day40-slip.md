@@ -9,6 +9,10 @@ credit: ours
 
 Name: ______________________
 
+My reason (or the reason card I chose): ______________________________.
+
+My view held   /   changed
+
 I heard ______________________ 's reason.
 
 I said it back: ______________________________________________.

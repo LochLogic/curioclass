@@ -13,7 +13,7 @@ Print "made up, for practice" on every card. The teacher reads each stem aloud o
 
 Big question: Could two families share one garden? Source 1, a bed chart made by the garden club: the garden has four beds. Source 2, a note written by the Cho family: the Reyes family and the Cho family each need two beds.
 
-Ask: Inquiry Link Card. For each source, write its maker and how it helps answer the big question.
+Ask: Inquiry Link Card. The supporting question asks how many beds each family needs. How does its answer help answer the big question?
 
 ## Day 119: Overlap Card (made up)
 
@@ -24,7 +24,7 @@ Ask 2: Overlap Card. Say the years.
 
 ## Day 119: fresh timeline records (teaching, made up)
 
-Market hall ran from 1690 to 1730. Rope walk ran from 1710 to 1750. Dock opened in 1760 and still runs. Place all three bands on the paper strip with ten-year marks. Which two overlapped? The market hall and the rope walk, from 1710 to 1730.
+Market hall ran from 1690 to 1730. Rope walk ran from 1710 to 1750. Dock opened in 1760 and still runs. Place all three bands on the paper strip with ten-year marks. Which two overlapped, and for which years? (The answer is in key-exits-117-121.md, teacher only.)
 
 ## Day 121: Fresh Passages (exit, made up)
 
@@ -35,7 +35,9 @@ Passage B. Made up. A poster for Gull Harbor says: Visit our calm bay! A town lo
 Passage C. Made up. A flood washed out a bridge in a valley town. The town voted to build a ferry. The ferry owner then raised the fare.
 Passage D. Made up. A church book of 1700 lists: Edith, free. Tom, enslaved by a merchant. Hal, a servant for seven years. The book lists only those baptized.
 
+<!-- item: s05-E121 -->
 Ask 1: Fresh Passage. A missed idea is marked. Fix your answer with evidence.
+<!-- item: s05-E121b -->
 Ask 2: Fresh Passage. Write in your own words why the fix is right.
 
 The keys are in key-exits-117-121.md. Do not give them to children.

@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Six days, 19 to 24. Day 19 writes a claim from two sources, a map and a photograph, with the claim frame. Day 20 writes supporting questions and a question record. Day 21 writes a claim using four sources on the Source Table, and the compelling question closes. Day 22 returns written feedback and the children revise the day 10 map, the day 2 record and the day 20 question record, then a fresh map exit. Day 23 is the check: a withheld packet, not seen before, answered alone. Day 24 hands back what the check showed and gives parallel redo items for each missed component.
+Six days, 19 to 24. Day 19 writes a claim from two sources, a map and a photograph, with the claim frame. Day 20 writes supporting questions and a question record. Day 21 writes a claim with a detail from each of two sources, the Local Current Map and the early map, with no frame, and the compelling question closes. Day 22 returns written feedback and the children revise the day 10 map, the day 2 record and the day 20 question record, then a fresh map exit. Day 23 is the check: a withheld packet, not seen before, answered alone. Day 24 hands back what the check showed and gives parallel redo items for each missed component.
 
 ## How the days run
 

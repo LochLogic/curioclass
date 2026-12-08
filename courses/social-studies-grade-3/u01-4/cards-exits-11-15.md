@@ -23,7 +23,7 @@ A new Southwest outline with an eight-word bank: Oklahoma, Texas, New Mexico, Ar
 
 ## Day 14: Fenmark Panel
 
-Invented for practice. A made-up panel with four places marked A to D and a key. The key shows a row of brown triangles and a wavy blue line, and names the shapes of land and water in words. Drawing notes are in key-exits-11-15.md. Ask: use the key to say what kind of feature each place is.
+Invented for practice. A made-up panel of land and water with four places marked A to D and a key. A marks a piece of land that sticks out into the water; B marks water that curves into the land; C marks a row of brown triangles; D marks a wavy blue line. The key has four entries: brown triangles, mountains; a wavy blue line, river; cape, land that sticks out into water; bay, water that curves into the land. Ask: use the key to say what kind of feature each place is.
 
 ## Day 15: Hillford Map and Photo
 

@@ -9,8 +9,26 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-44-46.md); never hand to children.
 
-## Key
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-- Day 44: 31 of the 40 people on the dock after school were children, from Record 2. Not the sign's hours, which do not say who uses it (W); not "I like it, so children should decide" (V).
-- Day 45: the council decides (Card A gives it the power) after hearing residents; Card B shows a need, the door is too narrow for wheelchairs. Not "Card A and Card B say it" (J); not "the mayor, because I like him" (V).
-- Day 46: the council. Neighbors speak to it. Not "everyone who spoke" (K).
+## Day 44
+
+- **E44** asks: Cedarbank Card, invented. Write the detail that answers the supporting question and the record it came from.
+  - Answer: 31 of the 40 people on the dock after school were children, from Record 2, the harbor keeper's count.
+  - Wrong: The dock has many boards. (error W, a fact with no link to the question)
+  - Wrong: I like the dock, so children should decide. (error V, a liking in place of a link)
+
+## Day 45
+
+- **E45** asks: Write one sentence: who decides the rink's rules? Use a detail from each card.
+  - Answer: The council decides, as Card A says, after hearing residents. Card B shows a need: the door is too narrow for wheelchairs.
+  - Wrong: Card A and Card B say it. (error J, two titles with no details)
+  - Wrong: I think the mayor, because I like him. (error V, a liking in place of a claim)
+
+## Day 46
+
+- **E46** asks: Ferndale Card, invented. Who has the final say on the dog park?
+  - Answer: The council, which votes. Neighbors speak to it.
+  - Wrong: Everyone who spoke. (error K, a person who speaks taken to cast the deciding vote)
+
+<!-- end keys -->

@@ -7,20 +7,24 @@ credit: ours
 ---
 # Day 96 cards: an early map and a new one
 
-Print "made up, for practice" on every map. No real early map is used until a map page is read.
+The worked pair is a real early map. Print "made up, for practice" on every other map.
 
 ## Repair (C from day 95), made up
 
 A flyer for Lantern Beach and the town's own page for the same beach. Pairs say what each says and what each leaves out.
 
-## Worked map pair: Kettle Sound, made up
+## Worked map pair: Smith's map beside a current map
 
-Early map labels: Great Water; Kettle Bay; Two Rivers; Marsh End (a drawn town of nine houses); a blank space inland.
-Current map labels: Kettle Sound; Kettle Bay; Two Rivers; Harbor Street; a blank space inland.
+Early map: a crop of John Smith's map of New England. It was made for his 1616 book; this copy was printed in 1624. (Leventhal Map and Education Center, sources.csv U5AK.) Caption, read aloud: John Smith, a visitor, made this map for readers in England. He wanted people to come and settle.
+Current map: the same coast today, from Massachusetts Bay to Maine.
 
-Lay the early map over the current one. Shared: the bay and the two rivers. Changed: Great Water is now Kettle Sound. Marsh End, a drawn town, is gone from the new map.
+Lay the early map over the current one. Shared: the Charles River. Changed: Smith put English names on the coast; he put Cambridge near today's Portland, Maine. He drew English-style villages that were not there. He drew only a few wigwams by the Charles River.
 
-Say "north" if the early map is turned.
+Ask: does a map with few homes drawn show that few people lived there? No. The map shows what Smith chose to draw.
+
+Each child writes one shared feature and one changed label on the relationship strip.
+
+Say "north" if the early map is turned. Check the scan's rights line in a browser before printing.
 
 ## Pairs: Ferry Bay, made up
 

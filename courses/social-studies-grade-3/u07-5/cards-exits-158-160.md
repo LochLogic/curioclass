@@ -17,7 +17,7 @@ Ask 2: Write the change you made.
 
 ## Day 160: Bus Card (made up, for practice)
 
-On a strip, a bus route band runs 1940 to 1960. A library band runs 1930 to 1990. The library has a stop on the route.
+On a strip, a bus route band runs 1930 to 1960. In 1940 a library opened beside one of its stops. The library band runs 1940 to 1990.
 
 Ask 1: Bus Card. In which years did the bus route and the library both run?
 

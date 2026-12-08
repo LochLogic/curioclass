@@ -34,3 +34,5 @@ Source A. The Treaty of Neah Bay, made on January 31, 1855, by the United States
 Source B. The Makah Tribe's own page, About our History, 2025, written for readers today. In our words: The Makah made the treaty to keep their whaling rights and to protect the health, education and welfare of their people. Government agents, missionaries and teachers tried to change Makah ways of life. (Source C2B.)
 
 Items: [[sc2-E3]] [[sc2-E3b]] [[sc2-E3c]] [[sc2-E4]] [[sc2-E4b]] [[sc2-E4c]]
+
+<!-- keyread: choices sc2-E3b sc2-E4c (each answer is a line children choose among or quote; nothing marks it) -->

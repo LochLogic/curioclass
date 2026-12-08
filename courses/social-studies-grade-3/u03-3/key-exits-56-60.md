@@ -9,8 +9,54 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-56-60.md); never hand to children.
 
-- Day 56, ask 1: The beds look neat. Ask 2: Repotting the herbs. Accept "earning $6 by repotting"; if a child names only the $6, ask which job would pay it (D).
-- Day 57, ask 1: The shelf: it was ranked second, next best after the cushions. Not "the whole list" (Z). Ask 2: It was ranked second, the next best after the cushions. Not "it costs the most" (D).
-- Day 58, ask 1: The $3 charge for a late canoe. Not the free paddle (Q). Ask 2: one possible choice, such as bring the canoe back on time or pick a stand with no fee. Some may still pay it. Not "everyone will" (E).
-- Day 59, ask 1: Its members, the people who joined. Not "the bank that owns it" (W). Ask 2: It pays for the losses its agreement lists. Not "it saves it for them" (AA).
-- Day 60, ask 1: Bank Fir. Ask 2: $2 more. Extra, in the Exit box: Payment for using money. Not "the whole balance" (H).
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 56
+
+- **E56** asks: Gardener Card, invented. Name one benefit of weeding.
+  - Answer: The beds look neat.
+  - Wrong: It costs $6. (error D, the money price taken as the opportunity cost)
+- **E56b** asks: Gardener Card. If she weeds, which other job does she give up?
+  - Answer: Repotting the herbs. Accept "earning $6 by repotting." If a child names only the $6, ask which job would pay it.
+  - Wrong: Nothing, she can do both. (error Y, limited time or money taken to allow every option)
+
+## Day 57
+
+- **E57** asks: Reading Corner Card, invented. Cushions are chosen. What is the opportunity cost?
+  - Answer: The shelf: it was ranked second, next best after the cushions.
+  - Wrong: The shelf, the plant and the lamp. (error Z, every rejected choice taken as the opportunity cost)
+- **E57b** asks: Reading Corner Card. How do you know?
+  - Answer: It was ranked second, the next best after the cushions.
+  - Wrong: The shelf costs the most. (error D, the money price taken as the opportunity cost)
+
+## Day 58
+
+- **E58** asks: Canoe Card, invented. Which one is a penalty?
+  - Answer: The $3 charge for a late canoe.
+  - Wrong: The free paddle. (error Q, a reward and a penalty mixed up)
+- **E58b** asks: Canoe Card. What might the penalty make a renter do?
+  - Answer: Return the canoe on time, choose a stand without the fee, or another choice the charge could explain. Some may still pay it.
+  - Wrong: It makes every renter come back. (error E, an incentive taken to guarantee what people do)
+
+## Day 59
+
+- **E59** asks: Sedge Credit Union Card, invented. Who owns Sedge Credit Union?
+  - Answer: Its members, the people who joined.
+  - Wrong: The bank. (error W, a credit union taken to belong to someone other than its members)
+- **E59b** asks: Tern Insurance Card. What does Tern do with the money people pay?
+  - Answer: It pays for the losses its agreement lists.
+  - Wrong: It keeps your savings for you. (error AA, insurance taken as a savings account)
+
+## Day 60
+
+- **E60** asks: Bank Oak pays $1 a year on $100. Bank Fir pays $3. Which pays more?
+  - Answer: Bank Fir.
+  - Wrong: Bank Oak. (error x, an answer that misses the point of the item (no register letter fits))
+- **E60b** asks: Same $100, same year. How much more does the better bank pay?
+  - Answer: $2 more.
+  - Wrong: $103. (error H, the whole balance taken as the interest)
+- **E60c** asks: What is interest?
+  - Answer: Payment for using money.
+  - Wrong: A free gift from the bank. (error AB, interest taken as a free gift with no payer)
+
+<!-- end keys -->

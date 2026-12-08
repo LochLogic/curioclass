@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Four days of 40 minutes, days 7 to 10. Day 7 teaches the legend and reads a made-up map, then the real town map. Day 8 teaches the north arrow and the scale bar and uses them to say which way and about how far, in whole bars; the bar is counted, never measured in a number. Day 9 reads a landmark photograph with its caption and sorts statements into what a source shows, what it might suggest and what it cannot tell. Day 10 asks each child to draw a map of four places on the school grounds with all four parts. That map is kept for written feedback and revised on day 22.
+Four days of 40 minutes, days 7 to 10. Day 7 reviews the four parts on a made-up map, then reads the real town map: the title, the legend, the north arrow and the scale bar, counted in whole bars. Day 8 practices which way and about how far, in whole bars, and finds the town's physical features; the bar is counted, never measured in a number. Day 9 reads a landmark photograph with its caption and sorts statements into what a source shows, what it might suggest and what it cannot tell. Day 10 asks each child to draw a map of four places on the school grounds with all four parts. That map is kept for written feedback and revised on day 22.
 
 ## How the days run
 
@@ -29,7 +29,7 @@ Short repair, worked example on an invented map or the town map, pairs work with
 - **C:** the top of the page is always north.
 - **D:** a scale bar means footsteps.
 - **G:** a visible feature does not prove a conclusion the source does not support.
-- **I:** unmarked land was not empty.
+- **L:** a grid place is read in the wrong order or on the wrong side (day 10's drawn map).
 
 Wrong ideas are read from "someone might say" cards.
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Written moves, day 89
 
-One for each of four groups. At most eight children in a group. Six minutes each, with one minute to move. One diagnosed letter for each child.
+One for each of four groups. At most eight children in a group. Five minutes each, with one minute to move, inside the 25 repair minutes. One diagnosed letter for each child.
 
 1. **Nations and maps** (A, B, S, T, J, K): the adult goes over the Name Bank Card, the Reed Park Map and the Pair Card.
 2. **Land, place and removal** (C, L, I, P): the adult goes over the Fish Camp. Card 1 of the day 78 Cherokee cards is read aloud once, plainly, with no detail. A child may pass.

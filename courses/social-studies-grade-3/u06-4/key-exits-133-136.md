@@ -9,8 +9,32 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-133-136.md. Marking: shown, shown with help, not yet seen.
 
-- E133: Y. Not X, "because it is a fact" (G).
-- E133b: a claim such as "the people of Willow Park have a say, because each year neighbors vote on new park rules"; X only lists the rules. Not "the park should be kind to people" (Q).
-- E134: from 1815 to 1840; both ran then. Not "the canal replaced the mill" (M).
-- E136: no. Officials answer to the people, but the plan still limited who could vote. Not "yes, power from the people means every person voted" (R).
-- E136b: both glosses used: the first says where power comes from, the second says the plan set who may elect. Not "only the first counts, so everyone voted" (R).
+Card note: on the E133 card, X only lists the rules.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 133
+
+- **E133** asks: Detail Card. Which detail answers the question, X or Y?
+  - Answer: Y.
+  - Wrong: X, because it is a fact. (error G, a fact with no link to the claim is taken as evidence)
+- **E133b** asks: Detail Card. Write a claim that answers the question, using a detail from the card.
+  - Answer: The people of Willow Park have a say about the park, because each year neighbors vote on new park rules.
+  - Wrong: The park should be kind to people. (error Q, agreement is taken to mean kindness)
+
+## Day 134
+
+- **E134** asks: Overlap Card. When did the mill and the canal run together?
+  - Answer: From 1815 to 1840; both ran then.
+  - Wrong: The canal replaced the mill, so they never ran together. (error M, a new development is taken to end the older one)
+
+## Day 136
+
+- **E136** asks: Gloss Cards. Do these two statements prove everyone could vote?
+  - Answer: No. Officials answer to the people, but the plan still limited who could vote.
+  - Wrong: Yes, power from the people means every person voted. (error R, power from the people is taken to mean everyone voted)
+- **E136b** asks: Gloss Cards. Use both glosses to explain your answer.
+  - Answer: One gloss says officials answer to the people; the other says only people who meet the plan's voting rules may elect.
+  - Wrong: Only the first gloss counts, so everyone voted. (error R, power from the people is taken to mean everyone voted)
+
+<!-- end keys -->

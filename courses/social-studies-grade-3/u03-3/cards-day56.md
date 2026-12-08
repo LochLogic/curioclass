@@ -21,6 +21,11 @@ Each pair has eight counters. Card 1: a set of markers, five counters. Card 2: a
 
 What do I get? What does it cost in money? What do I give up?
 
-## Sentence card
+## Sentence cards (four)
 
-The baker is lazy. A limit comes from time or money, not from laziness. The pair says whether the card names a limit.
+1. The baker is lazy.
+2. The shelf has room for six trays.
+3. The baker has one hour before the shop opens.
+4. There is no flour anywhere in the world.
+
+The class says whether each card names a limit. Teacher only: cards 2 and 3 name limits. A limit comes from time, money or space, not from laziness (card 1, C). Card 4 is not true: there is flour in the store, only so much shelf (X).

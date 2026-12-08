@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Five days, 11 to 15. Day 11 sorts states into the classroom's five regions with the key (Northeast, Southeast, Midwest, Southwest, West), starting with our state and one beside it. Day 12 places the states that touch our state on an outline of our region. Day 13 labels all of a region's states and rejects names that do not belong. Day 14 reads a physical map with its own key for rivers, lakes, mountains, shoreline, capes and bays, then reads our town on it. Day 15 asks how land and water explain where a town is, using the town map, a satellite view and a made-up pass.
+Five days, 11 to 15. Day 11 sorts states into the classroom's five regions with the key (Northeast, Southeast, Midwest, Southwest, West), starting with our state and one beside it. Day 12 models New England's six states, then places every state of our region on an outline, starting from the states that touch ours. Day 13 labels all of a region's states and rejects names that do not belong. Day 14 reads a physical map with its own key for rivers, lakes, mountains, shoreline, capes and bays, then reads our town on it. Day 15 asks how land and water explain where a town is, using the town map, a satellite view and a made-up pass.
 
 ## How the days run
 

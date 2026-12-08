@@ -9,6 +9,24 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-111-112.md. Marking: shown, shown with help, not yet seen.
 
-- E111: no. Boston is a northern place. Not "yes, slavery was only in the South" (H).
-- E111b: enslaved people worked in a northern town, so slavery was not only southern.
-- E112: they wrote a petition and asked the lawmakers to pass a law; the petition was for freedom, as taught on day 112, but the fragment alone does not say so, so a child who names the petition and the law is right. Not "they did nothing" and not "they were silent".
+For E112, the petition was for freedom, as taught on day 112, but the fragment alone does not say so, so a child who names the petition and the law is right.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 111
+
+- **E111** asks: Charlestown Labor Card. Does it support "slavery was only in the South"?
+  - Answer: No. Boston is a northern place.
+  - Wrong: Yes, only the southern colonies had it. (error H, slavery is taken to exist only in the southern colonies)
+- **E111b** asks: Use one potter's name to explain your answer.
+  - Answer: Jack or Acton was enslaved in Charlestown, Massachusetts. This northern example disproves the claim.
+  - Wrong: Because the South had it. (error H, slavery is taken to exist only in the southern colonies)
+
+## Day 112
+
+- **E112** asks: Petition Exit Fragment. What did the writers do to resist?
+  - Answer: They wrote a petition asking the lawmakers to pass a law, for freedom.
+  - Wrong: They accepted it and did nothing. (error S, enslaved people are taken to have accepted it without resistance)
+  - Wrong: They stayed quiet. (error S, enslaved people are taken to have accepted it without resistance)
+
+<!-- end keys -->

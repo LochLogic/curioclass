@@ -16,3 +16,5 @@ Each is one example, never its whole region. Say: homelands cross state lines, a
 5. **Makah Tribe, West.** The Tribe's page tells how people at Deah made canoes and fished. The Tribe is at Neah Bay today.
 
 Then place three nations of our region on the New England outline from day 75: the Penobscot Nation, the Narragansett Indian Tribe and the Wampanoag Tribe of Gay Head (Aquinnah). The board answers "Why settle here?"
+
+<!-- keyread: choices s04-P75d (each answer is a line children choose among or quote; nothing marks it) -->

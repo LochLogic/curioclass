@@ -33,3 +33,5 @@ Ask 1: Boat Photo and Harbor Note, invented. Ask one question about both sources
 Ask 2: Boat Photo and Harbor Note. Which came first, the photograph or the note?
 
 The teacher key is in key-exits-83-85.md, a separate piece. Do not give it to children.
+
+<!-- keyread: choices s04-E83b (each answer is a line children choose among or quote; nothing marks it) -->

@@ -18,3 +18,5 @@ Read each card aloud. Each names its nation and its source. Present tense. Say: 
 **Card 4. Wild rice.** David Grignon, the tribal historic preservation officer of the Menominee Indian Tribe of Wisconsin, says in a 2014 interview that in the fall they had wild rice. Source: Wisconsin Public Television, 25 August 2014.
 
 The before, action, after boxes are filled on the board for the River card and the Dana card.
+
+<!-- keyread: choices s04-E83b (each answer is a line children choose among or quote; nothing marks it) -->

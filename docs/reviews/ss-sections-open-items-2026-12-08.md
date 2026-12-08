@@ -37,3 +37,20 @@ Items left open by the section reads, key reads and re-green reads. None blocks 
 ## Efficiency notes
 
 See docs/reviews/key-read-efficiency.md.
+
+## Grade 3 (added 2026-12-08, all sections, units and key reads green)
+
+Needs a person:
+- Day 159 map A: confirm the printed crop of Buell's 1784 map (Library of Congress) shows "Province of Main" with the
+  Massachusetts edging and no western claim, as packet-day159.md describes (read from the zoomable scan, labels small).
+- Day 159 packet B: s07.md (unit 7 full read) now says B holds a labeled photograph, as the day 159 goal asks; the packet
+  still has an original summary. Needs a real photograph with a rights line, then the section and day follow.
+- Smith's 1616 map scan (sources.csv U5AK): rights line is still a browser check.
+
+Owner or data calls (small, not blocking):
+- days.csv day 88 goal says "its lands today"; the test now locates the homeland and today's offices (Charlestown).
+- days.csv day 159 goal asks two questions about a person; the scope asks one plus revised notes.
+- days.csv notes for days 99 and 112, and sources.csv U5U, U5O, U5R4 notes, are stale after the fixes.
+- days.csv day 135 and day 159 codes could add D1.1.3-5 and D2.His.1.3-5 (records scored there).
+- s07-Q4c asks for one result where it may mean one for each option.
+- d118 may still say "stands for" about Winslow's account (now printed in Mourt's Relation).

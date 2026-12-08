@@ -1,0 +1,11 @@
+STATUS: PASS
+RIPPLE: none
+Delta read of section 1.4 against the layer-above changes to s01.md. No own file changed. E13 in the unit plan now matches items.csv and this section. It uses a Southwest outline with a bank holding Colorado, Arkansas, "Southwest" and "Rocky Mountains"; the key is Oklahoma, Texas, New Mexico and Arizona; a Southwest class uses the West outline instead. That agrees with cards-exits-11-15.md, key-exits-11-15.md and the plan's E13 line. E14 is now the Fenmark Panel, with A a cape and B a bay. That matches the card and the key (E14, E14b), and the plan's E14, which also asks C and D. The day 14 goal-map row ("names a cape and a bay ... from its key") fits the exit. No unit 1 item rows changed.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| docs/courses/social-studies-grade-3/u01-4.md:37 | SOFT | The plan's E14 says "the bank holds river, lake, mountains, bay, cape, shoreline", but the printed Fenmark card has no word bank | Print the bank on the card, or drop the sentence from the plan |
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:1.4": {"courses/social-studies-grade-3/u01-4/blank-feature-card.md": "aea4a6556d0b9e50", "courses/social-studies-grade-3/u01-4/blank-our-town-card.md": "3ad9b62db398e2f0", "courses/social-studies-grade-3/u01-4/blank-region-card.md": "2c53abd29c1293d1", "courses/social-studies-grade-3/u01-4/cards-exits-11-15.md": "2e4b6a46affdb721", "courses/social-studies-grade-3/u01-4/cards-five-regions.md": "e6ece1cb00003532", "courses/social-studies-grade-3/u01-4/cards-gull-cove.md": "5fb626892640baac", "courses/social-studies-grade-3/u01-4/cards-land-water-pictures.md": "fd5c0b445e85f460", "courses/social-studies-grade-3/u01-4/cards-outlines-and-banks.md": "493ded67aae1eb16", "courses/social-studies-grade-3/u01-4/cards-saddle-notch.md": "b239f4c84ac63391", "courses/social-studies-grade-3/u01-4/cards-state-cards.md": "4cc6329168afd40e", "courses/social-studies-grade-3/u01-4/key-exits-11-15.md": "ba25f8f6b629ccf1", "courses/social-studies-grade-3/u01-4/opener.md": "f811557ef8342d67", "courses/social-studies-grade-3/u01-4/overlay-answer-sample.md": "65ec9bd7b32b8f92", "docs/courses/social-studies-grade-3/u01-4.md": "85525ff21720381b"}} -->

@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-COURSES = ('science-kindergarten', 'social-studies-grade-1', 'social-studies-grade-2')   # add a course once its key pages are mapped
+COURSES = ('science-kindergarten', 'social-studies-grade-1', 'social-studies-grade-2', 'social-studies-grade-3')   # add a course once its key pages are mapped
 START = '<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->'
 END = '<!-- end keys -->'
 BLOCK = re.compile(re.escape(START) + r'\n.*?' + re.escape(END), re.S)

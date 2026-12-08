@@ -35,6 +35,6 @@ Copy the cards large by hand. Use three paper pockets labeled citizenship, votin
 
 ## Unsettled facts for the day writers
 
-- Packet C's New Jersey account is held for day 135; teaching uses a free Black man in 1802 and a woman in 1810, both made up. Packet C has no invented persons.
+- Packet C's New Jersey account is held for day 135; teaching uses a free Black man in 1802 and a woman in 1810, both made up. Packet C's own cases (a free woman and a free Black man before 1807, an enslaved man, a Native nation) are different and are never used in teaching.
 - Day 130 and 131 are the sensitivity days: who was left out is stated plainly; no child is asked about home, family, money or religion; no student role play.
 - Interim review: grade 2 country reports are named as earlier work; claim it only if the ledger lists it at stage written, otherwise teach as new and list.

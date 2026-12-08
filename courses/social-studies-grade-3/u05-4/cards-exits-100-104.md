@@ -24,7 +24,7 @@ Ask: Compact Exit Card. What does self-government mean? Tell who makes the rules
 
 ## Day 102: Winter Care Card (made up)
 
-A family card: in a cold winter, four in a family fall sick. One is left to gather wood, carry water and care for the others.
+A family card: in a cold winter, sickness keeps the grown-ups from gathering wood. A child helps carry water. A caregiver tends the sick.
 
 Ask: Winter Care Card. How does sickness make this family's work harder? Name one job in your answer.
 

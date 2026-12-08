@@ -24,7 +24,7 @@ Day 44 and 45 open with a five-minute return and repair; the exits are in cards-
 
 ## Marking day 47
 
-Items Q1 to Q8 are marked on the key (key-day47.md): shown, shown with help or not yet seen. Eleven records (days 26, 34, 36, 37, 39, 40, 41, 43, 44) are scored from the revision and the day 40 slip by part on one scale: 2 (look-for present), 1 (partly), 0 (missing). Nothing is self-marked. Plan about three minutes a child after class; about ninety minutes in all (ours, untested). Written advice cannot stand in for the day 40 retry.
+Items Q1 to Q8 are marked on the key (key-day47.md), each part on its own: 2 (accurate with evidence), 1 (partly accurate, a link missing), 0 (missing or contradicted). The eleven record rows Q9 to Q19 (from the records of days 26, 34, 36, 37, 39, 40, 41, 43, 44) are scored from the revision and the day 40 slip by part on the same scale: 2 (look-for present), 1 (partly), 0 (missing). Nothing is self-marked. Plan about three minutes a child after class; about ninety minutes in all (ours, untested). Written advice cannot stand in for the day 40 retry.
 
 ## The errors in plain words
 

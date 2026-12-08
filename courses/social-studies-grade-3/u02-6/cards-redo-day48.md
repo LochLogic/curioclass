@@ -16,3 +16,5 @@ Invented for practice. Print "invented for practice" on every card. One item for
 **Class Pet Card.** Two children disagree about a class pet's name. One says the other's idea is silly. Ask: What next? How should the class decide?
 
 **Club Plan Card.** A made-up club plan says: Members may speak at meetings. The president may not spend over ten dollars alone. Ask: Name one power. Name one limit.
+
+<!-- keyread: choices s02-F48g s02-F48h (each answer is a line children choose among or quote; nothing marks it) -->

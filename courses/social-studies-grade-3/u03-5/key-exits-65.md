@@ -9,4 +9,12 @@ credit: ours
 
 Teacher only. Never hand to children.
 
-- Day 65: a claim such as "a town gets what it needs from places that bring goods and services to people", with the plums from a farm and the depot's bus tickets. Not a title or a liking with no detail (K).
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 65
+
+- **E65** asks: Greengrocer and Depot cards, invented. Write a claim: how does a town get what it needs? Use a detail from each card.
+  - Answer: A town gets what it needs from places that bring goods and services to people: the greengrocer sells plums from a farm, and the depot sells bus tickets.
+  - Wrong: Both are places. (error K, no detail from the source; a liking or a title only)
+
+<!-- end keys -->

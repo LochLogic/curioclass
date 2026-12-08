@@ -7,7 +7,7 @@ credit: ours
 ---
 # Parallel redo items (day 24)
 
-Invented for practice. A fresh quarter page for each missed component. The case is new; the shape matches the check component. Not scored; for the child to try again.
+Invented for practice. A fresh quarter page for each missed component. The case is new; the shape matches the check component. Scored separately on the record sheet; it does not change the day 23 score.
 
 - Map parts: Pebble Lane Map. A legend says a square is a hut. Circle the hut. Which way is the hut from the tree if the arrow points down?
 - Place on Earth: a dot on a card marks a city; is it north or south, east or west?

@@ -7,6 +7,8 @@ credit: ours
 ---
 # Mid-unit sheet: three tasks
 
+Printed per child: this sheet, one paper timeline strip (1500 to 1700, ten-year marks), the map of Europe, the Atlantic Ocean and North America, and the route map with dots for France and Quebec and a blank route line. Each child marks their own strip and maps.
+
 Print on one page. The teacher reads the directions aloud once. Pencil only. No talk. Every colony and voyage on this page is made up unless it says Champlain. The key is in key-day105.md.
 
 Name: __________
@@ -19,7 +21,7 @@ Ask: Colony Q lasted through 1650. Colony R lasted through 1660. Which years wer
 
 Task 2. The map.
 A printed map shows Europe, the Atlantic Ocean and North America. Voyage Card, made up. A ship left Europe in 1580 and sailed west.
-Ask: Point to North America, Europe and the Atlantic on the map.
+Ask: Label North America, Europe and the Atlantic on your map.
 Ask: Voyage Card. Give one reason Europeans sailed west.
 
 Task 3. The route.

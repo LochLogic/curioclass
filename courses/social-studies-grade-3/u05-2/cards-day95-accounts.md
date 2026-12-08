@@ -36,3 +36,5 @@ The Massachusett Tribe at Ponkapoag is a nation that lives today. (sources.csv U
 ## The two-column strip
 
 Left column: Smith. Right column: the Massachusett Tribe. Rows: what it shows about the land and people; what it leaves out.
+
+<!-- keyread: choices s05-P95d (each answer is a line children choose among or quote; nothing marks it) -->

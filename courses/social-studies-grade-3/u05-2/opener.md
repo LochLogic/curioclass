@@ -14,9 +14,9 @@ Four days of 40 minutes. Day 93: where Europe, the Atlantic and North America ar
 ## The ideas, at an adult's level
 
 - **Why sail west.** Trade, riches, land and religious goals are the reasons the standard names. A reason is a hope, not a promise. Say aloud that people already lived on every coast. The word "discovered" is not used.
-- **A route** is a line with a tail at the start and a head at the end. Verrazzano sailed in 1524 for the king of France along the coast from Florida to New Brunswick (sources.csv U5L). Henry Hudson reached New York Bay in 1609 (U5T). On day 94 the class names "New France" and "New Netherland" as map labels only (Quebec 1608, U5L; New Amsterdam 1625, U5T).
+- **A route** is a line with a tail at the start and a head at the end. Verrazzano sailed in 1524 for the king of France along the coast from Florida to Newfoundland (sources.csv U5L). Henry Hudson reached New York Bay in 1609 (U5T). On day 94 the class names "New France" and "New Netherland" as map labels only (Quebec 1608, U5L; New Amsterdam 1625, U5T).
 - **Sourcing.** Who made it, when, and why. John Smith was a visitor writing in 1616 for readers at home who might invest or settle (U5N). The Massachusett Tribe at Ponkapoag is a nation that lives today and keeps its own records (U5H).
-- **An old map beside a new one.** Shared features stay; labels change. A new label or a blank space does not mean nobody lived there.
+- **An old map beside a new one.** Day 96's worked pair is a crop of John Smith's map of New England (1616, in its 1624 printing, U5AK) beside a current map. Shared features stay (the Charles River); labels change (Smith put English names such as Cambridge near today's Portland, Maine, and drew English-style villages). His map shows few signs of the nations who lived there. A new label, a blank space or few signs does not mean nobody lived there.
 
 ## The errors in plain words
 
@@ -32,7 +32,7 @@ Draw the coast on the board and use chalk arrows. Hold two pages to a window for
 
 ## Unsettled facts for the day writers
 
-- The plan names Smith's 1616 map and Smith's 1614 voyage. Neither was read (the map has no image page found; the voyage is not on a page read). Day 94 teaches Verrazzano and Hudson instead, and day 96 uses invented map pairs until a map page is read.
+- Smith's 1614 voyage is not on a page read, so day 94 teaches Verrazzano and Hudson. Smith's 1616 map was read on the Leventhal Map and Education Center page (U5AK) and is day 96's worked pair; check the scan's rights line in a browser before a crop is printed. The pairs part and the exit use made-up map pairs.
 - Spell it Verrazzano on the cards (the plan spells it Verrazano). Cabot is only on the day 94 exit, and Cabot's exact landfall is cut (disputed).
 - Smith's teaching lines are exact in sources.csv U5N. Do not use the "thirtie habitations" line, which is the exit line.
 - No Native nation is made up anywhere. Invented towns are labeled made up.

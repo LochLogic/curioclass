@@ -30,7 +30,7 @@ Sort the six cards into church members, hired workers and families. Name each gr
 
 ## The crossing
 
-The Mayflower left Plymouth, England on 16 September 1620 and anchored near the tip of Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Pairs trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
+The Mayflower left Plymouth, England in September 1620 and anchored near the tip of Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Pairs trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
 
 ## Record card (kept in the folder)
 
@@ -93,7 +93,7 @@ Place 1621 on the wall strip. One mark from 1620.
 
 ## Samoset and Ousamequin
 
-Samoset was an Abenaki sagamore from Maine. He greeted Plymouth in English in March 1621. (Wikipedia, Samoset, U5K.)
+Samoset was an Abenaki sagamore from Maine. He greeted Plymouth in English in March 1621. (Pilgrim Hall Museum, Samoset, U5K.)
 Ousamequin was the Great Sachem of the Wampanoag. English records call him Massasoit. In summer 1621 two colonists visited his town, Pokanoket, with a guide, to cement an alliance. (Pilgrim Hall, U5I.)
 
 Alliance: two groups agree to help each other. Two clubs, made up, agree to share a pool.
@@ -103,6 +103,8 @@ Leader cards. Ousamequin: Wampanoag; Great Sachem; decision: made an alliance wi
 ## The harvest gathering
 
 In autumn 1621 a harvest gathering lasted three days at Plymouth. Edward Winslow, a colonist, wrote that Massasoit came with some ninety men. The only eyewitness account we have was written from the English side. (Plimoth Patuxet Museums and Pilgrim Hall Museum, U5Y.) It is not called the first Thanksgiving. No costume and no play-acting. The Wampanoag live today and tell their own history.
+
+From Wampanoag people today: in 2021 Earl Mills Sr., also called Chief Flying Eagle, was chief of the Mashpee Wampanoag. He said his people give thanks for everything, every day. He also said, "we're still here." (NPR, 25 November 2021, U5AJ.)
 
 ## Later relations: the Wabanaki
 

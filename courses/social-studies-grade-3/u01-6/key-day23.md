@@ -10,9 +10,154 @@ credit: ours; sources 23A to 23D
 Teacher only. Keep apart from the packet (packet-day23.md); show on day 24 after the packets are handed in. Sources checked 2026-11-21.
 
 - L overlay (teacher builds from the town map pair): for Q1, the landmark symbol; Q1b the direction; Q1c the nearest whole bar count; Q6 the one crossing or road by water in all three views; Q8 and Q8b a change and a stayed feature with the dates of their maps.
-- G: entrance A1, pond A3, pavilion C3; north up; one square 15 meters.
-- W: Maputo is Africa; southern; eastern; cell D2 (Wikipedia coordinates, source 23A).
-- C: P and Q are warmer than R because they get more direct sunlight; P and Q grow different plants because P gets more rain than Q.
-- R: the class's own region. Northeast sample: Hudson River, Lake Champlain, the Appalachian Mountains, Cape Cod and Cape Cod Bay, every Northeast state in the five-region key.
-- P1 and P2: salmon are woven into the tribe's culture (P2); the tribe is a partner that helped free the river (P1); dam removal 2011 to 2014; the tribe counts returning salmon today.
-- Flood Garden: the families chose one higher plot to stay above the flood and continue gardening together. Boat Parade: moved from the water to the bridge; still held every year.
+- W: Maputo's place is from its coordinates (source 23A).
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 23
+
+- **Q1** asks: Use the legend to circle the historic landmark.
+  - Answer: The symbol the legend names as the historic landmark, not a mark picked by color. Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: The red mark is circled. (error B, a mark picked by color and not by the legend)
+- **Q1b** asks: Use the arrow. Which direction leads from the physical feature to the landmark?
+  - Answer: The direction on the overlay (sample: east of the river bend). Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: Up is north. (error C, the top of the page taken as north)
+- **Q1c** asks: About how many whole bars separate the landmark and feature?
+  - Answer: The nearest whole-bar count on the overlay (sample: about 3 bars). Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: About 9 steps. (error D, bars read as footsteps)
+- **Q2** asks: On the grid, map G's entrance, pond and pavilion.
+  - Answer: Entrance in A1 (southwest), pond in A3 (northwest), pavilion in C3 (northeast).
+  - Wrong: Entrance A3, pond A1, pavilion C1. (error L, rows or positions reversed)
+- **Q2b** asks: Make a key for your symbols.
+  - Answer: A key that names the entrance, pond and pavilion symbols in words.
+  - Wrong: A key of three colors with no words. (error B, color alone as the meaning)
+- **Q2c** asks: Add a north arrow.
+  - Answer: An arrow marked N pointing up the page, as card G says north is up.
+  - Wrong: No arrow is drawn. (error C, direction left to chance)
+- **Q2d** asks: Draw a scale bar: one square equals 15 meters.
+  - Answer: A bar labeled 15 meters for one square.
+  - Wrong: A bar marked 15 steps. (error D, a ground distance read as footsteps)
+- **Q2e** asks: Give your map a title that names the place.
+  - Answer: A title that names the park, such as Aspen Park or Aspen Park Map.
+  - Wrong: Map. (no letter, a title that does not name the place)
+- **Q2f** asks: Revised school-grounds map: are four features in the right place?
+  - Answer: Four features each in the right place, with direction and about how far. Judged from the day 10 map revised on day 22.
+  - Wrong: Features piled in one corner. (error L, positions not placed by direction and distance)
+- **Q2g** asks: Revised school-grounds map: are all four map parts there and used?
+  - Answer: A title naming the place, a legend explaining each symbol, a north arrow and a bar with its length.
+  - Wrong: No bar and no arrow. (error D, scale and direction left off)
+- **Q3** asks: W: Which continent holds Maputo?
+  - Answer: Africa.
+  - Wrong: Southern. (error A, a hemisphere given as a continent)
+  - Wrong: Indian Ocean. (error A, an ocean given as a continent)
+- **Q3b** asks: Is Maputo in the northern or southern hemisphere?
+  - Answer: Southern: the dot is below the equator line.
+  - Wrong: Northern. (error A, the two halves swapped)
+  - Wrong: Africa. (error A, a continent given as a hemisphere)
+- **Q3c** asks: Is Maputo in the eastern or western hemisphere?
+  - Answer: Eastern: the dot is right of the prime meridian.
+  - Wrong: Western. (no letter, the two halves swapped)
+- **Q3d** asks: Which grid cell holds Maputo?
+  - Answer: D2: the column letter first, then the row number.
+  - Wrong: 2D. (error L, the number first, then the letter)
+- **Q3e** asks: C: Why are P and Q warmer than R?
+  - Answer: P and Q are near the equator, so they get more direct sunlight than R near the North Pole.
+  - Wrong: They get more rain. (error E, rain given as the reason for warmth)
+- **Q3f** asks: Why do P and Q grow different plants?
+  - Answer: P and Q get different amounts of rain, though both are warm. Q gets less rain.
+  - Wrong: They are at the same latitude, so they get the same rain. (error E, same latitude taken as same rain)
+- **Q4** asks: Circle your region on the physical map.
+  - Answer: The class's own region on R (Northeast sample: from Maine down to Maryland). Local: the overlay for the class's region governs.
+  - Wrong: One state is circled as the region. (error F, a state taken for a region)
+- **Q4b** asks: Name one river in your region.
+  - Answer: A river the printed map labels in the region (Northeast sample: Hudson River). Local: the overlay governs.
+  - Wrong: The Appalachians. (error F, mountains named as a river)
+- **Q4c** asks: Name one lake in your region.
+  - Answer: A lake the printed map labels in the region (Northeast sample: Lake Champlain). Local: the overlay governs.
+  - Wrong: Cape Cod. (error F, a cape named as a lake)
+- **Q4d** asks: Trace your sea or lake shore, or write “no coast.”.
+  - Answer: The shoreline where land meets the sea or a lake, or no coast where the region has none (Northeast sample: the Atlantic shoreline). Local: the overlay governs.
+  - Wrong: A state line is traced. (error F, a border taken for a shoreline)
+- **Q4e** asks: Name your region's mountains.
+  - Answer: The mountains the printed map labels in the region (Northeast sample: the Appalachian Mountains). Local: the overlay governs.
+  - Wrong: Vermont. (error F, a state named as a mountain range)
+- **Q4f** asks: Name a cape or bay in your region, or write “no coast.”.
+  - Answer: A cape or bay the printed map labels, or no coast where true (Northeast sample: Cape Cod, a cape; Cape Cod Bay, a bay). Local: the overlay governs.
+  - Wrong: Cape Cod is a bay. (error F, a cape called a bay)
+- **Q5** asks: Label every state in your region using R's map and name bank.
+  - Answer: Every state on the region's list in the five-region key, each in its right place (Northeast list: ME NH VT MA RI CT NY NJ PA DE MD; the six New England states are Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut).
+  - Wrong: A region name or landform is written on a state. (error F, a region or landform used as a state)
+  - Wrong: Five states are labeled and the rest are left. (error S, some states named and then stops)
+- **Q6** asks: Circle the same waterside road on the map, photo and satellite image.
+  - Answer: The one crossing or road by water that all three views show, circled in each. Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: A different place is circled in each. (no letter, the views not matched to one feature)
+- **Q6b** asks: How did land or water shape that road?
+  - Answer: A relationship the views support, such as the road crosses the river at a bridge. Not a list of features and not a claim about why every resident came. Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: There is a river, a bridge and a hill. (error P, a list of features with no link)
+  - Wrong: Everyone came because of the water. (error G, the map taken to prove why every resident came)
+- **Q7** asks: P2: What does the Lower Elwha Klallam Tribe say about salmon?
+  - Answer: The tribe's own page says salmon are intricately woven into the culture of the Elwha Tribe, and its history page says much of the salmon fishing was done in the Elwha River.
+  - Wrong: All Native nations treat the land the same way. (error N, one nation's practice taken for every nation)
+  - Wrong: Native people never change the land. (error Q, people shown as making no change)
+- **Q7b** asks: P1: How did the tribe help restore the river?
+  - Answer: The tribe is one of the partners that helped free the river.
+  - Wrong: The tribe only watched. (no letter, the tribe left out of the work)
+- **Q7c** asks: Flood Garden: How did the families’ custom shape their flood plan?
+  - Answer: They chose one higher plot above the flood line so they could keep growing food together.
+  - Wrong: They did nothing. (error Q, people shown as making no change)
+- **Q8** asks: On L, name one change with its map date.
+  - Answer: A change on the overlay with the date of the later map (sample: a road was added by the later map). Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: Nothing was here before the roads. (error I, a blank place taken as empty land)
+- **Q8b** asks: What stayed the same on L? Give both dates.
+  - Answer: A feature on both maps (sample: a stream is on both). Local: the teacher's overlay for the withheld map L governs; the sample is one town only.
+  - Wrong: New roads ended all ways of life. (error R, a development taken to end everything before)
+- **Q8c** asks: P1: What changed on the Elwha River?
+  - Answer: Two dams were removed: removal began in September 2011 and the last dam was gone in 2014.
+  - Wrong: The river was new. (error R, a change taken to make everything new)
+- **Q8d** asks: P2: What stayed the same for the tribe?
+  - Answer: Its tie to salmon and the river: the tribe fished the Elwha River long ago, and salmon are still woven into its culture today.
+  - Wrong: The tribe left the river. (error R, a change taken to end the tribe's ties)
+- **Q8e** asks: P1 or P2: Who works on the river today?
+  - Answer: The Lower Elwha Klallam Tribe (or the park service), which work on the river now.
+  - Wrong: Only people in the past lived along the river. (error M, a nation placed only in the past)
+- **Q8f** asks: Boat Parade: What changed about the parade?
+  - Answer: The parade moved from the water to the bridge; it now crosses on foot.
+  - Wrong: Nothing changed. (error R, a custom shown as unchanged)
+- **Q8g** asks: What stayed the same about the parade?
+  - Answer: The parade is still held every year.
+  - Wrong: The parade ended when the bridge came. (error R, a new development taken to end the custom)
+- **Q9** asks: Why did people change the Elwha River? Write your claim.
+  - Answer: A claim that land or water matters and so do people's ties and choices, with one accurate detail (dams removed from 2011 to 2014; the tribe's ties to the river and salmon).
+  - Wrong: I like rivers. (error K, a preference with no detail from a source)
+- **Q9b** asks: Name your two sources.
+  - Answer: P1, the park service page, and P2, the tribe's page.
+  - Wrong: P1 only. (error K, two sources named but evidence from one)
+- **Q9c** asks: How does P1 support your claim?
+  - Answer: A detail only P1 gives, such as the dams blocked salmon from swimming upriver, or the removals ran from 2011 to 2014.
+  - Wrong: P1 says it. (error K, a title with no detail)
+- **Q9d** asks: How does P2 support your claim?
+  - Answer: The tribe's tie to the river and its salmon, in the tribe's own words.
+  - Wrong: P2 says it. (error K, a title with no detail)
+- **Q10** asks: From your day 2 record: who besides you might care why our town is here?
+  - Answer: Another person or group, such as planners thinking about floods.
+  - Wrong: I do. (error O, no other person named)
+- **Q10b** asks: From your day 2 record: why might they care?
+  - Answer: A use for that group, such as water affects where roads can cross.
+  - Wrong: I like it. (error O, a liking and no use)
+- **Q11** asks: From your day 2 record: how might people mean two things by a good place?
+  - Answer: One geographic idea with two readings, such as near water, or safe from floods.
+  - Wrong: North could be south if I want. (error J, a map direction taken as an opinion)
+- **Q12** asks: From your day 20 record: what supporting question did you pick?
+  - Answer: A supporting question about why the town is here (for example, which crossing best connects people).
+  - Wrong: What is my favorite color? (error O, an unrelated question)
+- **Q12b** asks: From the same record: what two facts does your question need?
+  - Answer: Two facts that would help answer it (for example, routes and distances).
+  - Wrong: We need crayons. (error O, an unrelated need)
+- **Q12c** asks: From the same record: what idea in it could people read two ways?
+  - Answer: A word with two readings, such as best: shortest, or easiest to reach in a wheelchair.
+  - Wrong: Favorite color. (error O, an unrelated preference)
+- **Q13** asks: From your day 20 record: how does that question help explain our place?
+  - Answer: A link to location, resources or human choices, such as knowing the crossings explains where people could travel and build.
+  - Wrong: It helps because it helps. (error O, a question named as a question with no link)
+
+<!-- end keys -->

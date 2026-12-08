@@ -3,7 +3,7 @@ piece: story
 course: social-studies-grade-3
 unit: 3.5
 version: draft, not yet taught
-credit: ours; Packet B: facts from a Ghanaian newspaper (2023), in our own words, not quoted (full name and link in sources.csv U3K, teacher only)
+credit: ours; Packet B: facts from a Ghanaian newspaper report, 24 June 2023, in our own words, not quoted (full name and link in sources.csv U3K, teacher only)
 ---
 # Day 67 packet
 
@@ -29,7 +29,7 @@ Packet A. At the tag price, how much does a bench leave after costs?
 Packet A. At the tag price, how much does a box leave after costs?
 Packet A. What might Lee make more of? Use the money left after a sale to explain.
 
-## Page 2: Packet B, facts from a Ghanaian newspaper (2023)
+## Page 2: Packet B, facts from a Ghanaian newspaper report, 24 June 2023
 
 Our own words, not quoted. Techiman is a market in Ghana. It began in 1944 as a small market next to a chief's palace. Women are the main ones who run it today. They work in groups, one group for each kind of goods.
 
@@ -64,5 +64,5 @@ Day 66 record: keep your revised sheet here. Your teacher scores the work you al
 Which offer pays more?
 Same $100, same year. How much more does the better offer pay?
 Day 66 sheet. What is interest?
-Day 49 record, revised. Who else needs an answer, and why?
+Day 49 record, revised. Why would a group beyond our class need an answer? Name the group.
 Day 50 record, revised. Name two things people could mean by "needs", with a reason for each.

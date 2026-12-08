@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 28 to 32
 
-Print "invented for practice" on each card except Notices A and B. Each answer is written; some are also heard.
+Print "invented for practice" on each card except the day 30 official excerpts and Notices A and B. Each answer is written; some are also heard.
 
 ## Day 28: Job Card
 
@@ -24,12 +24,15 @@ In Quill Town, voters chose Ezra. Ezra votes on town laws. Marit was hired to ru
 Ask 1: Which person is the town manager?
 Ask 2: Write one way Quill Town's form is different from Boston's.
 
-## Day 30: School Card
+## Day 30: District half sheet
 
-Residents elected Tess and six others. They vote on the school budget. They hired Ormond to oversee all the schools. Rex runs one school building.
+Fresh official excerpts, not used in teaching: our district, Board A and Board B (one board elected, one appointed; a label never says who chooses). The asks print on day 30's half sheet.
 
-Ask 1: Who is on the school committee?
-Ask 2: Who leads the daily running of all the schools?
+Our district (default, made up by Curio Class for a class without its own district excerpt; print "invented for practice" on it; the teacher replaces this default). Alder Public Schools. The school committee sets policy for all the schools. Voters elect its members. The committee hires the superintendent, who leads the daily work of the schools.
+
+Board A (default, made up by Curio Class for a class without its own board excerpts; print "invented for practice" on it; the teacher replaces this default). Birch Valley Schools. The school board sets policy for all the schools. Voters elect its five members.
+
+Board B (default, made up by Curio Class for a class without its own board excerpts; print "invented for practice" on it; the teacher replaces this default). Stone River Schools. The school board sets policy for all the schools. The mayor of Stone River appoints its five members.
 
 ## Day 31: Town Hall Card
 

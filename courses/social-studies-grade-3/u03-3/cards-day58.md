@@ -15,7 +15,7 @@ A cafe gives a free cookie after ten coffees. A rink charges $2 for keeping skat
 
 ## Eight cards for the pairs to sort
 
-Card 3: Plums cost less on Saturday. Card 4: The rink charges $5 for a lost skate. Cards 1, 2 and 5 to 8 are fresh cards the teacher makes in the same style. Each pair sorts into reward and penalty and writes one "might" for each.
+Card 1: The pool gives a free swim after five visits. Card 2: The bus charges $4 if you ride without a ticket. Card 3: Plums cost less on Saturday. Card 4: The rink charges $5 for a lost skate. Card 5: The bakery gives a free roll to early shoppers. Card 6: The garden charges $3 for a broken flower pot. Card 7: The bookshop takes $1 off for bringing your own bag. Card 8: The lot charges $6 if you park past the time on your ticket. Rewards: 1, 3, 5, 7. Penalties: 2, 4, 6, 8. Each pair sorts into reward and penalty and writes one "might" for each.
 
 ## Frame
 

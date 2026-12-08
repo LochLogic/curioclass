@@ -1,0 +1,14 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 4.5 (own diff: Record A on the day 88 packet replaced by the Narragansett map with three unnamed dots and a Charlestown square, its caption and credit, the Q3 and Q3b stems and keys, the Q5b stem, the Q8 wrong example; the day 88 directions line in u04-5.md; no parent diff). The new Record A, Q3 and Q3b match s04 field 5 (Record A described at s04.md:71; Q3 row at s04.md:82 and the key table at s04.md:97): point to dot 2 on the bay shore for the homeland, mark the Charlestown square for today's offices, B for the whole state circled, T for the homeland dot marked as the offices. The caption gives the facts the asks need (homeland around Narragansett Bay; offices in Charlestown), the map draws no nation border or shading as s04 asks, and Charlestown as the tribe's office seat is right. The credit now lists U4F for the Early History page. Q5b now points back to the child's own Q5 answer from Record B, with the same key. Q8's wrong "B and D prove my answer" now matches the records Q8 names and the section's own limits line (u04-5.md:13). The day 88 directions line in u04-5.md:89 and d088 both name the Narragansett map; d088 says only C is made up, which is now true. Q3 is owned in 4.2 and only run here, so nothing this section teaches changes. No hard fault.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| docs/courses/social-studies-grade-3/u04-5.md:52 | SOFT | The T row's wrong example ("The square is the whole homeland") runs the other way from Q3b's new T wrong (the homeland dot marked as the offices). Both are T (past homeland and today's one place read as the same), and the row is for E87, so it is not a contradiction. | Optionally add Q3b's form beside it at the next edit. |
+
+For the lower layers: none.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:4.5": {"courses/social-studies-grade-3/u04-5/cards-day86-frame.md": "8803b89fdedfce09", "courses/social-studies-grade-3/u04-5/cards-day87-review.md": "3fc0481688acac45", "courses/social-studies-grade-3/u04-5/cards-exits-86-87.md": "a20c318d1d822d17", "courses/social-studies-grade-3/u04-5/cards-redo-day89.md": "d2bd39d43d0c8066", "courses/social-studies-grade-3/u04-5/key-day87-review.md": "bc151c72f32753fb", "courses/social-studies-grade-3/u04-5/key-day88.md": "da7f044ce060c218", "courses/social-studies-grade-3/u04-5/key-day89.md": "a0617a3023f7360b", "courses/social-studies-grade-3/u04-5/key-exits-86-87.md": "e918b37bdcc360af", "courses/social-studies-grade-3/u04-5/opener.md": "833a8d1dcf677ede", "courses/social-studies-grade-3/u04-5/packet-day88.md": "927515c6af036c8d", "courses/social-studies-grade-3/u04-5/written-moves-day89.md": "78caee503a5530ab", "docs/courses/social-studies-grade-3/u04-5.md": "1760d71f0c9903b5"}} -->

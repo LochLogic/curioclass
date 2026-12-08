@@ -11,7 +11,7 @@ Print "made up, for practice" on invented cards. Read every line aloud once.
 
 ## Day 113 repair (S from day 112, and retrieval from day 53)
 
-S: a fresh made-up petition detail: a town's tenants ask the landlord to fix a roof. Name the action and the purpose.
+S: one more request from the same 1774 petition, not the clause read on day 112: "that we may obtain our Natural right our freedoms." Summary: we ask to get our natural right to be free. (Founders' Constitution, U5Q.) Name the action and the purpose.
 Retrieval: A fisher wants bread, but the baker does not want fish. How could money help? Money is accepted by everyone, so the wants need not match.
 
 ## Fishing
@@ -28,7 +28,7 @@ Barter is a trade of goods or services with no money. Clare the sailmaker, made 
 
 ## Link card (made up)
 
-Fen Barrel Works makes barrels. Seth packs salted cod in them. Dora sells the barrels of cod at the dock. Pairs link the barrel maker, the packer and the seller (AD).
+Fen Boat Yard builds boats. Seth fishes from a Fen boat. Dora sells his cod at the dock. Pairs link the builder, the fisher and the seller (AD).
 
 ## Day 114 repair
 
@@ -40,7 +40,7 @@ A map with three dots: New England, the Caribbean and West Africa. Goods arrows:
 
 ## Goods and people
 
-Goods: fish, lumber, sugar, molasses. Say separately, never in the same list: people are never goods; Africans were taken from their homes and forced onto ships. (T.)
+Goods: fish, lumber, sugar, molasses. Say separately, never in the same list: people are never goods; Africans were taken from their homes, forced onto ships, carried across the Atlantic to the Caribbean and the mainland colonies, and sold. (U5AB.) (T.) Historians call this simplified picture the Triangular Trade.
 
 ## Who made the sugar
 
@@ -80,4 +80,6 @@ In 1764 the schooner Pembroke came back to Salem from Dominica, a Caribbean isla
 
 ## Record
 
-Why did ships and goods gather at ports? Sea access and trading skills; and some people were also moved by force.
+Why did goods and workers gather at ports?
+
+<!-- keyread: choices s05-P115b (each answer is a line children choose among or quote; nothing marks it) -->

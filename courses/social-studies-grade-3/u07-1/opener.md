@@ -16,7 +16,7 @@ Five days of 40 minutes. Day 141 opens "Who has made our community what it is?" 
 - **A founding date is not the start of all life there** (A). A town's record says when the town was made. A Native nation's own page says who lived there before and who lives there now. Native nations are named by their own names, in the present tense, and the teacher supplies the local page. No child speaks for a nation.
 - **A map sheet shows only what its title and edge say** (C). A map from one date may leave a district out, and a state's outline has changed (Q). Massachusetts is a worked case: Maine was part of Massachusetts until 1820 (sources.csv U7M).
 - **Water alone does not explain growth** (O). Ports and rivers mattered with trade, jobs and roads.
-- **People moved for different reasons.** Some chose to move. Enslaved people were people who were forced to move, and they were not paid (B, J).
+- **People moved for different reasons.** Some chose to move. Enslaved people were forced to work and were not paid; many were forced to move (B, J).
 
 ## The errors in plain words
 
