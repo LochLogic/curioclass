@@ -11,7 +11,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 88 exit card
 
-**Pictures:** a garden gate broken by a storm; a puppet-show ticket for next month; a new shelf for spring. **Read aloud** each. **Spoken (one ask), heard first, before the mark is read:** "How are the two reasons different, the gate and the ticket?" or "The ticket is for next month. How can someone get ready to pay for it?" **Mark, read after the spoken asks:** circle the reason to save for something nobody planned.
+**Pictures:** a garden gate broken by a storm; a puppet-show ticket for next month; a new shelf for spring. **Read aloud** each. **Mark, read first:** circle the reason to save for something nobody planned; collect the cards. **Spoken (one ask), heard after the cards are collected:** "How are the two reasons different, the gate and the ticket?" or "The ticket is for next month. How can someone get ready to pay for it?"
 
 ## Day 89 exit card
 
