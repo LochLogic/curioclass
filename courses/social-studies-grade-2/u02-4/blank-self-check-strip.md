@@ -19,3 +19,5 @@ Make one mark in each row.
 | My choice and my source | &nbsp; | &nbsp; | &nbsp; |
 
 Point to one piece of my work that shows a mark.
+
+One part of my day 28 answer I fixed or checked today: ______________________

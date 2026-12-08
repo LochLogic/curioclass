@@ -36,7 +36,7 @@ Teacher only. Keep apart from the child cards (cards-exits-85-87.md); never hand
 
 - **X87** asks: Invented for practice. A caption says: Some neighbors meet to tell stories. A card from our school says: Our class hears a story at the rug each Friday. Finish the line: There, ___; here, our class ___.
   - Answer: There, some neighbors meet to tell stories; here, our class hears a story at the rug each Friday.
-  - Wrong: The token is on everyone. (error E, one example taken for everyone)
+  - Wrong: There, everyone tells stories. (error E, one example taken for everyone)
 - **X87b** asks: Say what we can say about the people there.
   - Answer: Some neighbors meet to tell stories; we cannot say everyone does.
   - Wrong: Everyone there tells stories. (error E, one example taken for everyone)

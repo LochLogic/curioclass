@@ -38,14 +38,17 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
 
 ## Day 65
 
-- **X65** asks: On the Cookie Card, Anna remembers being so hungry for cookies that she took four big cookies the next morning. Her mother told her not to be embarrassed and to eat all she wanted. Anna came to America in 1920. Circle what Anna wanted in her memory: cookies, a hat, a boat. Then put an A on the timeline at the year she came.
-  - Answer: Cookies. The A is at 1920 on the timeline.
+- **X65** asks: On the Cookie Card, Anna remembers being so hungry for cookies that she took four big cookies the next morning. Her mother told her not to be embarrassed and to eat all she wanted. Circle what Anna wanted in her memory: cookies, a hat, a boat.
+  - Answer: Cookies.
   - Wrong: A boat is circled. (error E, travel in place of what she wanted)
   - Wrong: A hat is circled. (error K, a choice with no line of the card)
 - **X65b** asks: Invented for practice. On the Newcomer Card, Zeb is new in town. Zeb asks a cousin, Could we play together after school? I would like that. Say what you think Zeb hopes will happen with the cousin.
   - Answer: Playing together, spending time together or becoming friends.
   - Wrong: He came by plane. (error E, travel in place of what he hopes)
   - Wrong: The same as Anna. (error L, two different hopes taken for one feeling)
+- **X65c** asks: On the Cookie Card, Anna came to America in 1920. Put an A on the timeline at the year she came.
+  - Answer: The A is at 1920 on the timeline.
+  - Wrong: The A is at 1991. (error x, the telling taken for the move)
 
 ## Day 66
 
@@ -60,7 +63,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
 
 - **X67** asks: On the two Arrival Voices paragraphs, circle what Catherine pictured before she reached New York: clean streets, crowded ships, or a farm.
   - Answer: Clean streets.
-  - Wrong: Crowded ships is circled. (error L, two tellers taken for one)
+  - Wrong: Crowded ships is circled. (error K, a choice with no line of the card)
 - **X67b** asks: Say what Rahaf said in her 2018 interview about going back to Syria.
   - Answer: If Syria were safer, she would probably go back to visit, but not to live there again.
   - Wrong: She expected the city to be beautiful and clean. (error L, the other teller statement)

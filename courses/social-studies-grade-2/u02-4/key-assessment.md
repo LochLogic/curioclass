@@ -12,7 +12,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 ## Card notes
 
 - Packet items: item 1 is E1 to E3; item 2 is E4 to E6; item 3 is E7 to E11; item 4 is E12 to E16; item 5 is E17 to E24 and E29; item 6 is E25 to E28.
-- On World Map B the Himalayas are the star dot and the Great Lakes the circle dot; the Pacific takes numbers 1 and 6, the Atlantic 2, the Indian 3, the Arctic 4 and the Southern 5.
+- On World Map B the letters are AA North America, BB South America, CC Europe, DD Africa, EE Asia, FF Australia, GG Antarctica; Egypt has no shape. The Himalayas are the star dot and the Great Lakes the circle dot; the Pacific takes numbers 1 and 6, the Atlantic 2, the Indian 3, the Arctic 4 and the Southern 5.
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -20,7 +20,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 ## Day 28
 
 - **E1** asks: On fresh World Map B, which has seven lettered shapes and a word bank of eight words, write the letter of each continent beside its name.
-  - Answer: Each continent name gets its shape letter; the word Egypt is not used.
+  - Answer: Each continent name gets its shape letter (AA North America, BB South America, CC Europe, DD Africa, EE Asia, FF Australia, GG Antarctica); the word Egypt is not used.
   - Wrong: Egypt is matched to the shape for Africa. (error A, puts a country where a continent belongs)
 - **E2** asks: On World Map B, which has four marked dots in Asia and nearby, circle the dot where the Himalayas lie.
   - Answer: The dot in the south of Asia.
@@ -30,7 +30,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: The circle dot, on the border of Canada and the United States.
   - Wrong: The dot in South America is circled. (error J, puts the feature on another continent)
 - **E4** asks: On World Map B, write each ocean shape's number beside its ocean's name. A name may get more than one number.
-  - Answer: The Pacific takes the two edge shapes; the Atlantic, Indian, Arctic and Southern each take one.
+  - Answer: The Pacific takes the two edge shapes, 1 and 6; the Atlantic takes 2, the Indian 3, the Arctic 4 and the Southern 5.
   - Wrong: One Pacific edge shape is left blank. (error B, treats the map edge as the end of the Pacific)
   - Wrong: The shape round Antarctica is left blank. (error M, omits an ocean)
 - **E5** asks: Circle yes or no. Is the water of the Indian Ocean joined to the water of the Atlantic Ocean?
@@ -101,10 +101,10 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E26** asks: Said to a partner, then written in the frame: Say a reason for your choice that the card shows.
   - Answer: A reason tied to something the card shows, such as the forest or the rain on the wet slope, or the dry valley and its farmer.
   - Wrong: I choose it because it is best. (error I, gives a liking, not a reason from a source)
-- **E27** asks: Write the name of the source that shows your reason.
-  - Answer: Names the Coast and Ridge card as the source of the reason.
+- **E27** asks: In the frame, after The, write the name of the source that shows your reason.
+  - Answer: Names the Coast and Ridge card as the source of the reason, in the frame blank after The.
   - Wrong: A book. (error I, names no source from the sitting)
-- **E28** asks: Write who made the Coast and Ridge card.
+- **E28** asks: In the frame, after made by, write who made the Coast and Ridge card.
   - Answer: Curio Class.
   - Wrong: The teacher. (error I, guesses a maker the card does not print)
 - **E29** asks: On Change Pair B, circle whether the smaller lake is a physical change or a cultural change: physical or cultural.

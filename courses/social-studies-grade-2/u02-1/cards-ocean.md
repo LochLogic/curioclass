@@ -31,4 +31,4 @@ Four cards, ours, each with a drawing and a one-sentence label read aloud. Credi
 
 ## Key (teacher)
 
-The four reasons rest on NOAA's ocean facts pages and the USGS water cycle page (sources.csv). The exit on day 26 uses a different Ocean Life Card with a harbour ship; the shared writing on day 26 uses cards 3 and 4 only.
+The four reasons rest on NOAA's ocean facts pages and the USGS water cycle page (sources.csv). The exit on day 26 uses a different Ocean Life Card with a harbor ship; the shared writing on day 26 uses cards 3 and 4 only.

@@ -22,8 +22,8 @@ Teacher only. Keep apart from the child pieces (cards-fresh-tasks-day-29.md); ne
 - **X29** asks: On the fresh Place Card Sunny Reach, an invented place, circle one picture that supports a choice to live there.
   - Answer: Any pictured feature that bears on a reason for the choice, such as the orchard, the stream, the footpath or the sunny hillside.
   - Wrong: The label is circled. (no letter, no picture circled; record not yet seen)
-- **X29b** asks: Heard from the day 29 six at the teacher's table, one at a time: What did you do to your day 28 answer?
-  - Answer: The child names a part they checked, kept or changed, in their own words.
+- **X29b** asks: Heard from the day 29 six at the teacher's table, one at a time: Which part of your day 28 answer did you fix or check today on your strip?
+  - Answer: The child names the part of the day 28 answer they fixed or checked on the self-check strip, in their own words.
   - Wrong: I did not look at it. (no letter, no part named; record not yet seen)
 - **X29c** asks: Heard from the day 29 six at the teacher's table, one at a time: Say a because sentence about one picture on the Sunny Reach card.
   - Answer: A reason linked to a picture on the card.

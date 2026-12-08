@@ -11,7 +11,7 @@ Read each item once, neutrally, and no more. One copy of each card for each chil
 
 ## Card 1: World Map B
 
-**Picture:** The world, Atlantic in the middle, a north arrow top left. Seven shapes lettered AA, BB, CC, DD, EE, FF, GG. Six numbered ocean shapes, 1 to 6. Marked dots: four in Asia and nearby, each a different sign: a star in the south of Asia, a square in the far north of Asia, a cross on the east coast of Asia and a triangle in the west of Asia; four in the Americas and Europe, each a different sign: a circle at the Great Lakes, on the border of Canada and the United States, a moon in the south of North America, a diamond in South America and a bar in Europe.
+**Picture:** The world, Atlantic in the middle, a north arrow top left. Seven shapes lettered, with no names printed: AA on North America, BB on South America, CC on Europe, DD on Africa, EE on Asia, FF on Australia, GG on Antarctica. Six numbered ocean shapes, with no names printed: 1 on the Pacific at the left edge, 2 on the Atlantic, 3 on the Indian, 4 on the Arctic, 5 on the Southern round Antarctica, 6 on the Pacific at the right edge. Marked dots: four in Asia and nearby, each a different sign: a star in the south of Asia, a square in the far north of Asia, a cross on the east coast of Asia and a triangle in the west of Asia; four in the Americas and Europe, each a different sign: a circle at the Great Lakes, on the border of Canada and the United States, a moon in the south of North America, a diamond in South America and a bar in Europe.
 **Word bank 1:** North America, South America, Europe, Africa, Asia, Australia, Antarctica, Egypt.
 **Word bank 2:** Pacific, Atlantic, Indian, Arctic, Southern.
 
@@ -127,7 +127,7 @@ Spoken, a third at a time: "What printed words tell why the lake is smaller?"
 "Say a reason for your choice that the card shows." Then record it in the frame: I choose ______ because ______. The ______ shows ______, made by ______.
 
 <!-- item: s02-E27 -->
-"Write the name of the source that shows your reason."
+"In the frame, after The, write the name of the source that shows your reason."
 
 <!-- item: s02-E28 -->
-"Write who made the Coast and Ridge card."
+"In the frame, after made by, write who made the Coast and Ridge card."

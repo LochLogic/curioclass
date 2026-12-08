@@ -48,7 +48,7 @@ The teacher reads each question once. Circle, draw or write a few words. You may
 <!-- item: s04-E17 -->
 14. The child and Peru: ______________________
 <!-- item: s04-E18 -->
-15. Made the cap: ______________________
+15. Wove the cap: ______________________
 
 **Source Card D**
 

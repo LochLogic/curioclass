@@ -59,7 +59,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-48-51.md); never han
   - Answer: The sentence about the person twisting rope. Tarn: rope-making. Kelda: broom-making.
   - Wrong: The sentence about the finest craft is circled. (error Q, a printed opinion taken for a checkable fact)
 - **X51b** asks: Heard from the day 51 six, one at a time. Look at the Kelda broom caption. Say what we write for the date.
-  - Answer: The card does not say.
+  - Answer: The card does not say, or unknown.
   - Wrong: It is 2020. (error P, a missing date guessed)
 - **X51c** asks: Heard from three of the day 51 six. On the Tarn rope caption, say whether the picture shows that everyone in Tarn makes rope.
   - Answer: No, it shows one person.

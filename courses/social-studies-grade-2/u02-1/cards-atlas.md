@@ -15,13 +15,13 @@ Each page has a drawing, one key, and a label of at most three short sentences r
 
 ## North America
 
-**Picture:** A harbour city with tall buildings, a wheat farm with a barn in the foreground, and a snowy mountain range far behind. Triangles run down the west of the page. Blue lake shapes lie along a line across the north.
+**Picture:** A harbor city with tall buildings, a wheat farm with a barn in the foreground, and a snowy mountain range far behind. Triangles run down the west of the page. Blue lake shapes lie along a line across the north.
 **Label:** North America lies in the northwest of the globe. The Rocky Mountains run down its west. The Great Lakes lie along the border of the United States and Canada.
 
 ## South America
 
 **Picture:** A city on a hillside beside a market square, a terraced farm, and a wide river across the north, bordered by green forest. Triangles run down the west edge.
-**Label:** South America lies south of North America. The Andes run along its west. The Amazon river crosses its north.
+**Label:** South America lies south of North America. The Andes run along its west. The Amazon River crosses its north.
 
 ## Europe
 
@@ -40,7 +40,7 @@ Each page has a drawing, one key, and a label of at most three short sentences r
 
 ## Australia
 
-**Picture:** A coastal city with a harbour and houses, a farm with sheep, a dry red plain in the middle, and a ring of coral in the sea off the northeast.
+**Picture:** A coastal city with a harbor and houses, a farm with sheep, a dry red plain in the middle, and a ring of coral in the sea off the northeast.
 **Label:** Australia lies south of Asia. The Outback is the dry land in its middle. The Great Barrier Reef lies in the sea off its northeast.
 
 ## Antarctica

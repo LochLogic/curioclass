@@ -108,6 +108,7 @@ from_day,to_day,what,where,minutes,error,note
 64,65,s05-X64b,Pairs,4,J,small group: six arrivals sorted into chose and brought by force; the same group takes s05-X64c (M)
 65,66,s05-X65b,Return,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
 65,66,s05-X65,Pairs,4,K,small group: a choice with the line of the card pointed to
+65,66,s05-X65c,Return,5,x,"handed back with s05-X65; the move and the telling are two dates"
 66,67,s05-X66,Return,4,N,a chosen voyage beside an imposed hold
 66,67,s05-X66b,Return,4,L,two tellers' stated hopes compared on fresh cards
 67,68,s05-X67c,Return,5,E,a fresh pair of cards with what each hoped or felt underlined in two colors; the repair for the letter most missed of E and L

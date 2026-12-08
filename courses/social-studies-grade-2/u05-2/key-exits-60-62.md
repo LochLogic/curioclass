@@ -40,7 +40,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-60-62.md); never han
 - **X62** asks: Invented for practice. On the Route Card, a family fled Syria to Jordan, then flew to Luxembourg. On the world map, draw the route.
   - Answer: An arrow from Syria to Jordan, then an arrow from Jordan to Luxembourg.
   - Wrong: The arrows run from Luxembourg back to Syria. (error I, the route reversed)
-  - Wrong: An arrow runs from Syria to Luxembourg only. (no letter, the middle stop in Jordan missed; record not yet seen)
+  - Wrong: An arrow runs from Syria to Luxembourg only. (error I, the middle stop in Jordan missed; record not yet seen)
 - **X62b** asks: Invented for practice. On the Route Card, say why the family left Syria.
   - Answer: War made staying unsafe.
   - Wrong: They went to see Luxembourg. (error A, a reason the card does not give)

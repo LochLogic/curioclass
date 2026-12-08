@@ -23,6 +23,7 @@ Each map prints its letter, Map A or Map B, and its own key.
 ## Card 3: Trade Stories B
 
 **Picture:** A map of the United States and Peru. Three scenes, one actor each. A cap woven by a workshop in Peru and sold to a buyer in the United States. A pump made by a workshop in the United States and used on a farm in Peru. A translator in Peru paid by a workshop in the United States to put its instructions into another language.
+The teacher writes each child's name on the child's own Trade Stories B card. Item 4's arrows are drawn on that card's map, the only place they are drawn, and the card is collected with the response page for scoring.
 
 ## Card 4: Source Card D
 
@@ -94,10 +95,10 @@ The same for the pump: "On the Trade Stories B map, draw an arrow for the pump f
 "A child in the United States uses the cap. Write or draw how that child is linked to a person in Peru."
 
 <!-- item: s04-E18 -->
-"On Trade Stories B, write who made the cap."
+"On Trade Stories B, write who wove the cap."
 
 <!-- item: s04-E19 -->
-**Item 6 (4 minutes).** Said to a partner for a minute, then recorded on the student page: "I think ___ because ___. The ___ shows ___, made by ___ or unknown."
+**Item 6 (4 minutes).** Each child, alone, writes on the student page or says it quietly to the teacher or scribe: "I think ___ because ___. The ___ shows ___, made by ___ or unknown."
 
 "With Trade Stories B and Source Card D, write why these countries need each other."
 

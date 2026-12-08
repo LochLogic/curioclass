@@ -11,7 +11,7 @@ Each card is marked by every child (circle, box, write), then the spoken asks ar
 
 ## Day 17 exit card: World Outline Card F
 
-**Picture:** The world, Atlantic in the middle, seven shapes lettered P, Q, R, S, T, U, V, a north arrow in the top left. No names are printed.
+**Picture:** The world, Atlantic in the middle, seven shapes lettered Q, R, S, T, U, V, W, a north arrow in the top left. No names are printed.
 
 **Mark:** Circle Africa. Draw a box round the land that lies north of Africa. **Spoken (the six, at the globe):** "Show me Antarctica." "Is Antarctica north or south of Africa?" "What is Africa?"
 

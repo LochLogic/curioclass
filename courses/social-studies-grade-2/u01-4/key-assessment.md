@@ -13,7 +13,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 - Turned rose (item s01-E22): the table's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
 - Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; the teacher reads each child's counter once.
-- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York (provisional until the imprint is read off the full image). Card 4, the signed classroom map, gives the maker (Curio Class) and the making place (a school office) for any part the Vermont map leaves unknown; the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
+- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York (provisional until the imprint is read off the full image). Card 4, the signed classroom map, prints its own maker (Curio Class) and making place (a school office); the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
 - Collect the pages at the end. The teacher scores the revised map and graph after class.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -46,7 +46,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Wrong: Nothing; it is useless. (error K, throws out a map for every job)
   - Wrong: Nothing; it keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E9** asks: On the same cards, ask: What does the Peters map change about the world?
-  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another.
+  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on item 8, accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); item 8 carries that error.
   - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E10** asks: On the same cards, ask: Which map helps you compare how big South America and Europe are?
   - Answer: The Peters map, because it keeps sizes.
@@ -58,20 +58,20 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: What the chosen map gets wrong: the Peters map stretches shapes. If the child chose the Mercator map on item 10, the Mercator answer (lands far from the middle drawn too big) is right here; item 10 carries that error.
   - Wrong: Nothing; it is just right. (error G, takes a flat map as keeping everything the globe does)
 - **E13** asks: Scored on day 15 from the revised Familiar Place Map made on day 14, not asked again: look for a title, a usable key, a compass rose set by the wall north, a scale counted in whole paces, and features in their observed places.
-  - Answer: A recognizable map of the room or school part with all four working parts and features where they were seen. Accessible participation counts equally.
+  - Answer: A recognizable map of the room or school part with all four working parts and features where they were seen. The sheet has no rose box: the filled line North is the ______ wall, naming the room's real north wall, or a north arrow drawn on the map counts as the rose. Accessible participation counts equally.
   - Wrong: A picture of a room with no key or rose. (error P, a decorated picture without working parts)
   - Wrong: Features set in any order that looks nice. (error I, feature positions that were not seen)
 - **E14** asks: Scored on day 15 from revised work on day 14. Use your graph to choose the feature you counted more often. If the counts tie, choose either. Use your map key to mark one place we can find it.
   - Answer: One mark per counted feature, the more frequent kind (either on a tie), and a keyed mark at an observed location for that kind.
   - Wrong: Equal rows of marks for unequal counts. (error O, marks that do not match the counts)
-- **E15** asks: Point to the publisher on the Vermont map. If the map does not name the cartographer, say unknown and point to the maker on the signed classroom map.
-  - Answer: The publisher as printed in the verified imprint. Accept unknown for the cartographer if unstated, and the actual maker named on the classroom map.
-  - Wrong: Points to the archive that holds it. (error E, takes the keeper for the maker)
-- **E16** asks: Point to the publication year in the verified imprint.
-  - Answer: The publication year as printed. If the imprint gives only a copyright year, accept that distinction and use the signed classroom map for a making date.
+- **E15** asks: Who made it? On line 14, write or point to the maker each map prints: the Vermont map, then Card 4.
+  - Answer: Vermont map: J. H. Colton (or Colton), the name printed in the imprint. Card 4: Curio Class.
+  - Wrong: Vermont map: the teacher, who brought the card. (error E, takes the keeper for the maker)
+- **E16** asks: When? On line 15, write or point to the year printed on the Vermont map.
+  - Answer: 1855, the year the Vermont map's imprint prints on Card 3.
   - Wrong: Says a year that is not printed. (error M, guesses a date)
-- **E17** asks: Point to the place of publication on the Vermont map. If the drawing place is missing, say unknown and point to the drawing place on the signed classroom map.
-  - Answer: The place of publication as printed. Accept unknown for where the historical map was drawn if unstated, and the drawing place named on the classroom map.
+- **E17** asks: Where was it made? On line 16, write or point to the place each map prints: the Vermont map, then Card 4.
+  - Answer: Vermont map: New York, the place printed in the imprint. Card 4: a school office.
   - Wrong: Says Vermont, because the map shows Vermont. (error J, takes the place shown for the place made)
 - **E18** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: Which statement can be checked on the map?
   - Answer: The path runs from the gate to the shed. The other statement, nicest, is what someone thinks.

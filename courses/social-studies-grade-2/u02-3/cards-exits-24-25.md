@@ -11,7 +11,7 @@ Every card prints "invented for practice". Plain black line drawing on white. Cr
 
 ## Day 24: the forest, in Europe
 
-**Picture:** Two panels side by side, a small map of Europe with a dot above them. Left panel, dated 1995: a hill with a path and a few small trees. Right panel, dated 2015: the same hill and path with many rows of trees.
+**Picture:** Two panels side by side, a small map of Europe with a dot above them. Left panel, dated 1995: a hill with a path and a few small trees. Right panel, dated 2015: the same hill and path with many young trees scattered unevenly across the hill, in no rows, at different sizes.
 **Caption under the pair:** Wetter years let young trees grow back across the hill.
 
 **Mark:** Circle one thing that changed between the two pictures. **Spoken:** "What stayed the same?" "What printed words tell us why the trees changed?" "Is the change in the forest pictures physical or cultural?" "Which picture is nearer to today?" "Show me this continent on the globe."

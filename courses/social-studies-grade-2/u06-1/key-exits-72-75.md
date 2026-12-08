@@ -43,7 +43,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-72-75.md); never han
   - Answer: The first note, the one that holds only bus and job.
   - Wrong: The note about a big factory is circled. (error C, a detail the teller never said)
   - Wrong: The note about a train is circled. (error C, a detail changed from what the teller said)
-- **X74b** asks: Invented for practice. Mr. Quill said he came to this town for a job. Ask him one follow-up question about that.
+- **X74b** asks: Invented for practice. Mr. Quill said he came for a job. Ask him one follow-up question about that.
   - Answer: A question about the job, such as What kind of job? or Could you explain that part?
   - Wrong: What is your favorite food? (error D, a question about something the teller did not say)
   - Wrong: How old are you? (error D, a question about something the teller did not say)

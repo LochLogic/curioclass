@@ -20,4 +20,4 @@ Put a finger on the card for each row. Write a word or draw a picture or a short
 
 Made by ______________________ , when ______________________ .
 
-This chart is a draft. The teacher writes a cue on each chart and it comes back on day 52.
+This chart is a draft. The teacher writes a cue on each chart and it comes back on day 54.

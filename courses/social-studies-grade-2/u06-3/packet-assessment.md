@@ -11,14 +11,14 @@ Read the whole packet aloud once, neutrally, inside each item, and no more. One 
 
 ## Memory M
 
-Label: "A Curio Class retelling based on Mary Antin, The Promised Land, 1912. Memories, not a complete account of every family member."
-**Text:** "After we reached Boston, we had to learn English. In Chelsea, my mother worked in the family store. She learned English while helping customers. Father subscribed to Yiddish newspapers. At school I wrote a poem and read it to my classmates. Later a Boston newspaper printed my poem."
-**Context caption (ours):** "Mary Antin's family moved from Polotzk, then in Russia, to Massachusetts in the 1890s." The place of writing is not established here.
+Label: "A Curio Class retelling based on Mrs. L.'s memories, told to Victoria Langlois for a government writers' project in New Hampshire in the late 1930s. Memories, not a complete account of every family member."
+**Text:** "My family spoke French. We left our farm in Canada and moved to a mill town in New Hampshire. When I was eighteen, I began work in the cotton mills there. My young cousin went to school here, and I learned to read English from her. Later I read the town's English newspaper and went to the public library. On a visit to Canada, I wove a long, colorful rug. It covered the floor of our parlor, which we called le salon, in French."
+**Context caption (ours):** "Mrs. L. had lived in New Hampshire for a little more than fifty years when she told these memories." Her full name and the town are not given in the source.
 
 ## Photograph P
 
-The school-group photograph on the plate opposite printed page 230 of the same 1912 book. Caption for children: "Public school children in Chelsea, Massachusetts." The original caption is kept in the source record. Photographer and date of exposure: unknown; published 1912. Do not say it shows Mary Antin, her poem reading or what anyone said. It shows a visible group of children together at a school.
-**Picture:** the plate itself, public domain, shown in large print. Planned only, not yet written: a person must look at the image and write a plain description for any child who cannot see it, before layout.
+A photograph taken by Marion Post Wolcott for a United States government office, in Berlin, New Hampshire, in March 1939 or March 1940. Caption for children: "Children of mill workers carry groceries home in a New Hampshire mill town, about 1940." The original caption is kept in the source record. Do not say it shows Mrs. L.'s family or what anyone said. It shows two children on a snowy street.
+**Picture:** the photograph itself, public domain, shown in large print. What it shows, for any child who cannot see it: two children in winter coats and hats walk away from the camera up a snowy sidewalk; one carries a large cloth sack on their back; wooden houses with porches and outside stairs line the street; snowy hills rise behind the town.
 
 ## The Oneida card (real, for item 18)
 

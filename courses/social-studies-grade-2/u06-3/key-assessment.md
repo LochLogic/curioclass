@@ -12,7 +12,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 ## Card notes
 
 - Packet items: item 1 is E1 to E7, read after class from the retained day 75 round and the day 79 revised record, with no day 80 minutes; item 2 is E8 to E10; item 3 is E11 to E20. Read the community part of items 16 to 19 also from the revised day 79 explanation.
-- Memory M is a Curio Class retelling of Mary Antin, The Promised Land, 1912; each fact is matched to its chapter before layout (source to check). The Oneida card is a summary from the Oneida Nation of Wisconsin's own pages (source to check).
+- Memory M is a Curio Class retelling of Mrs. L.'s memories in Victoria Langlois, Portrait of a Franco-American Grandmother, New Hampshire Federal Writers' Project, late 1930s, Library of Congress; each sentence is matched to the typescript (source 80E). Photograph P is Marion Post Wolcott's 1939 or 1940 photograph for the Farm Security Administration, Library of Congress (source 80F). The Oneida card is a summary from the Oneida Nation of Wisconsin's own pages (source to check).
 - Marking scale: shown, shown with help, not yet seen. Scores stay apart: each topic, the question, what it can tell, what it cannot, each element, each change, the claim.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -47,33 +47,33 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Wrong: The later date is placed first on the strip. (error J, events put in the wrong order by date)
   - Wrong: An event is placed after a later one. (error J, events put in the wrong order by date)
 - **E8** asks: Memory M and Photograph P. Ask one question about M or P that helps us learn about life after moving.
-  - Answer: A question about the chosen source that bears on life after the move, such as Who took P, and when? or What did the store sell?
+  - Answer: A question about the chosen source that bears on life after the move, such as What was in the sack in P? or What did she make in the mill?
   - Wrong: What is your favorite color? (error D, a question that does not ask about the source or the move)
   - Wrong: Why do people like poems? (error D, a question that does not ask about the source or the move)
 - **E9** asks: Memory M and Photograph P. Say one thing your chosen source can tell us.
-  - Answer: For M: the family had to learn English, the mother worked in a store, the father subscribed to Yiddish newspapers, or the writer's poem was printed. For P: it shows a group of schoolchildren together at a public school in Chelsea, Massachusetts.
+  - Answer: For M: the family spoke French, she worked in the cotton mills, she learned to read English, she read the town's English newspaper or went to the public library, or she wove a rug for the parlor. For P: it shows two children carrying a sack home along a snowy street of houses in a New Hampshire mill town.
   - Wrong: P shows what the children said. (error I, more taken from the photograph than it shows)
   - Wrong: M tells how everyone in the family felt. (error I, more taken from the memory than it says)
 - **E10** asks: Memory M and Photograph P. Say one thing your chosen source cannot tell us.
-  - Answer: For M: how everyone felt, what neighbors said, or what other family members remember. For P: what the children said, which language they spoke, how they felt, who took it or when it was taken.
+  - Answer: For M: how everyone felt, what neighbors said, or what other family members remember. For P: what the children said, which language they spoke, where their families came from, how they felt, or what was in the sack.
   - Wrong: P proves the children spoke English. (error I, spoken language taken from a photograph)
   - Wrong: It can tell us everything. (error I, no limit of the source named)
 - **E11** asks: Memory M. Name one part of culture in M.
-  - Answer: Language (Yiddish, English) or art (a poem).
-  - Wrong: The store. (error A, a place named instead of a part of culture)
+  - Answer: Language (French, English) or art (weaving: the rug she wove).
+  - Wrong: The mill. (error A, a place named instead of a part of culture)
   - Wrong: A suitcase. (error A, an object named instead of a part of culture)
 - **E12** asks: Memory M. Name a different part of culture in M.
-  - Answer: The other of language (Yiddish, English) or art (a poem).
-  - Wrong: The store. (error A, a place named instead of a part of culture)
+  - Answer: The other of language (French, English) or art (weaving: the rug she wove).
+  - Wrong: The mill. (error A, a place named instead of a part of culture)
   - Wrong: A bag or a trunk. (error A, an object named instead of a part of culture)
 - **E13** asks: Memory M. Say one part of the family's culture that they kept in their new place.
-  - Answer: Their language: the father subscribed to Yiddish newspapers.
+  - Answer: Their language: they called the parlor le salon, in French. Or weaving: she wove a rug for their parlor.
   - Wrong: A bag and a trunk. (error A, only objects counted as what people bring)
 - **E14** asks: Memory M. Say one way the newcomers in M changed.
-  - Answer: They learned English.
+  - Answer: She learned to read English, or she began work in the cotton mills.
   - Wrong: They did not change. (error F, one-sided change; the newcomers seen as unchanged)
 - **E15** asks: Memory M. Say one way the place changed because of the family in M.
-  - Answer: The family's store served neighbors, or the writer's poem was printed in a newspaper for readers.
+  - Answer: The town's cotton mills gained a worker, or the town gained a family that spoke French.
   - Wrong: The place did not change. (error F, only the newcomers taken to change)
 - **E16** asks: Say one thing newcomers can add to a town.
   - Answer: Any real addition, such as foods, songs, words, work or a store.

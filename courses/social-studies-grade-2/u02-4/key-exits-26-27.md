@@ -18,7 +18,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-26-27.md); never han
 
 ## Day 26
 
-- **X26** asks: On the new Ocean Life Card, which has one panel of a fish home and one panel of a ship at a harbour, circle the picture that shows oceans as homes for living things.
+- **X26** asks: On the new Ocean Life Card, which has one panel of a fish home and one panel of a ship at a harbor, circle the picture that shows oceans as homes for living things.
   - Answer: The fish home.
   - Wrong: The ship is circled. (no letter, names trade, not homes; no letter: record not yet seen)
 - **X26b** asks: Heard from the day 26 six at the globe, one at a time: Say a because sentence about one picture on the Ocean Life Card.

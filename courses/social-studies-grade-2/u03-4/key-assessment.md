@@ -43,7 +43,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: Tall homes close together in the city, fields on the farm.
   - Wrong: They are the same. (no letter, no letter in the register; recorded as not yet seen)
 - **E9** asks: Scored on days 35 and 36 from the revised explanation of the Recovery Card 2 caption, not asked again: look for an effect on people's day, not only a damaged thing.
-  - Answer: An effect on a person's day, such as homes and shops damaged by floodwater or mail served by a mobile postal unit.
+  - Answer: An effect on people's day, such as people could not go into the shops, or got mail from a van.
   - Wrong: A drawing of a wet building and the word bad. (error D, damage with no effect on people)
 - **E10** asks: Scored from the same revised explanation of the Recovery Card 2 caption, not asked again: look for one way people helped.
   - Answer: One help the card shows, such as volunteers coming or a mobile postal unit.

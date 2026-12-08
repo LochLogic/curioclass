@@ -19,7 +19,7 @@ Read each item once, neutrally. One copy of Cards 1, 3 and 4 for each table of a
 
 ## Card 2: Map X and Map Y
 
-**Picture:** Two world cards made from public domain coastlines, side by side, each pointable, with Greenland and Africa labeled on both; they differ by pattern, not color, and neither projection is named. Map X: Greenland looks about as big as Africa. Map Y: Greenland takes up much less space than Africa, and Africa looks long and narrow.
+**Picture:** Two world cards made from public domain coastlines, side by side, each pointable, with Greenland, Africa, South America and Europe labeled on both; they differ by pattern, not color, and neither projection is named. Map X: Greenland looks about as big as Africa. Map Y: Greenland takes up much less space than Africa, and Africa looks long and narrow.
 
 ## Card 3: the Vermont map
 
@@ -27,4 +27,4 @@ Read each item once, neutrally. One copy of Cards 1, 3 and 4 for each table of a
 
 ## Card 4: the signed classroom map
 
-**Picture:** An invented map of a classroom, never the children's own room: a door, a window, rows of desks and a shelf, with a title (Room 9), a key, a compass rose and a scale bar. **Signed margin:** Drawn by Curio Class, 2026, made in a school office. It is used only with the Vermont map: where the Vermont map does not print who drew it or where it was drawn, children say unknown for the Vermont map and point to the maker and the making place here.
+**Picture:** An invented map of a classroom, never the children's own room: a door, a window, rows of desks and a shelf, with a title (Room 9), a key, a compass rose and a scale bar. **Signed margin:** Drawn by Curio Class, 2026, made in a school office. It is used only with the Vermont map: on lines 14 and 16, children write who made each map and where each was made, as each one prints it.

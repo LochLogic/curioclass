@@ -30,7 +30,8 @@ Credit: "Anna Zagar Klarich, interview EI-89, 12 September 1991, Ellis Island Or
 **Cookie Card:** "Anna remembers being so hungry for cookies that she took four big cookies the next morning. Her mother told her not to be embarrassed and to eat all she wanted."
 **Line:** "Anna came to America in 1920."
 **Timeline:** a strip from 1900 to 2000 with a tick every 20 years.
-**Mark:** Circle what Anna wanted in her memory: cookies, a hat, a boat. Then put an A on the timeline at the year she came.
+**Mark 1:** Circle what Anna wanted in her memory: cookies, a hat, a boat.
+**Mark 2:** Put an A on the timeline at the year she came.
 **Newcomer Card (invented for practice):** "Zeb is new in town. Zeb asks a cousin, 'Could we play together after school? I'd like that.'"
 **Spoken, the six one at a time:** "On the Newcomer Card, what do you think Zeb hopes will happen with the cousin?"
 

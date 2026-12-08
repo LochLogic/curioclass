@@ -45,7 +45,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-17-20.md); never han
 - **X18b** asks: Heard from the day 18 six at the globe, one at a time: On a globe turned a new way: Show me the Amazon River.
   - Answer: The long river across the north of South America.
   - Wrong: Points to a river in Africa. (error J, puts the feature on another continent)
-- **X18c** asks: Heard from the day 18 six at the globe, one at a time: Is the Amazon in the north or the south of South America?
+- **X18c** asks: Heard from the day 18 six at the globe, one at a time: Is the Amazon River in the north or the south of South America?
   - Answer: The north.
   - Wrong: South. (error J, misplaces the feature within its continent)
 - **X18d** asks: Heard from the day 18 six at the globe, one at a time: On a globe turned a new way: Show me the Rocky Mountains.
@@ -76,7 +76,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-17-20.md); never han
   - Wrong: The thin left-hand shape is left unnamed. (error B, treats the map edge as the end of the Pacific)
   - Wrong: Only four oceans are named. (error M, omits an ocean)
 - **X20c** asks: Heard from the day 20 six at the globe, one at a time: Tell me one way oceans help living things.
-  - Answer: Homes, food, rain, or the air we breathe (tiny ocean living things make oxygen).
+  - Answer: Homes, food, rain, or the air we breathe (tiny ocean living things make oxygen). Ships carry food or goods people need: credit it and close wordings (ships bring people things they need), since people are living things.
   - Wrong: We go to the beach on holiday. (error C, names only a holiday use)
 - **X20d** asks: Heard from the day 20 six at the globe, one at a time: Are the five oceans joined or apart?
   - Answer: Joined, one salt water all round the globe.

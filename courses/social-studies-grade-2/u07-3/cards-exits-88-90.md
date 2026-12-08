@@ -20,13 +20,13 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 **Fact card:** "The lake gives people water." Its source label: "Lake Page, made by Curio Class."
 **Part box:** one empty part box of the report with a label slot under it.
 **Mark:** Fill the part box: write the fact, then write its page name in the label slot.
-**Digital turn (the day's fifteen, not the exit card), three asks:** "Say your claim for the adult to enter." "Say your two facts for the adult to enter." "Point to your entry on the screen and say if it is right."
+**Digital turn (the day's seven, not the exit card), three asks:** "Say your claim for the adult to enter." "Say your two facts for the adult to enter." "Point to your entry on the screen and say if it is right."
 
 ## Day 90 exit card: two panels
 
 **Panel 1:** only a country name and a drawing. **Panel 2:** a claim and two facts with labels.
 **Mark:** Put a token on the panel that tells what matters, with a reason.
-**Digital turn (the day's remaining fifteen), the same three asks.**
+**Digital turn (the day's nine), the same three asks.** The other fourteen direct their entry at their day 91 showing.
 
 <!-- TEACHER-ONLY BLOCK: begins -->
 

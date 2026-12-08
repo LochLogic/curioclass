@@ -76,7 +76,7 @@ s01-E12,Nothing; it is just right.,,,G,takes a flat map as keeping everything th
 s01-E13,A picture of a room with no key or rose.,,,P,a decorated picture without working parts
 s01-E13,Features set in any order that looks nice.,,,I,feature positions that were not seen
 s01-E14,Equal rows of marks for unequal counts.,,,O,marks that do not match the counts
-s01-E15,Points to the archive that holds it.,,,E,takes the keeper for the maker
+s01-E15,"Vermont map: the teacher, who brought the card.",,,E,takes the keeper for the maker
 s01-E16,Says a year that is not printed.,,,M,guesses a date
 s01-E17,"Says Vermont, because the map shows Vermont.",,,J,takes the place shown for the place made
 s01-E18,Both are facts because they are printed.,,,F,treats everything printed as checkable
@@ -452,7 +452,7 @@ s05-X60b,Smith chose it.,,,C,imposed work called chosen
 s05-X61,Chosen is circled.,,,C,a forced move called chosen
 s05-X61b,The Seminole Nation is gone.,,,M,a living nation treated as past
 s05-X62,The arrows run from Luxembourg back to Syria.,,,I,the route reversed
-s05-X62,An arrow runs from Syria to Luxembourg only.,,,,the middle stop in Jordan missed; record not yet seen
+s05-X62,An arrow runs from Syria to Luxembourg only.,,,I,the middle stop in Jordan missed; record not yet seen
 s05-X62b,They went to see Luxembourg.,,,A,a reason the card does not give
 s05-X62b,They chose to go.,,,C,unsafe staying called a choice
 s05-X63,Native is circled.,,,D,an arrival from abroad called Native
@@ -464,9 +464,10 @@ s05-X65,A boat is circled.,,,E,travel in place of what she wanted
 s05-X65,A hat is circled.,,,K,a choice with no line of the card
 s05-X65b,He came by plane.,,,E,travel in place of what he hopes
 s05-X65b,The same as Anna.,,,L,two different hopes taken for one feeling
+s05-X65c,The A is at 1991.,,,x,the telling taken for the move
 s05-X66,Lin's wish is circled.,,,N,being held taken for part of choosing
 s05-X66b,Lin came by ship and she came by plane.,,,E,travel in place of hopes
-s05-X67,Crowded ships is circled.,,,L,two tellers taken for one
+s05-X67,Crowded ships is circled.,,,K,a choice with no line of the card
 s05-X67b,She expected the city to be beautiful and clean.,,,L,the other teller statement
 s05-X67b,She came by plane.,,,E,travel in place of what she said
 s05-X67c,"Ships then, planes now.",,,E,travel in place of hopes
@@ -507,7 +508,7 @@ s05-E19,A plane ride is circled.,,,E,travel in place of what she wanted; the car
 s05-E20,They felt the same.,,,L,two tellers taken for one feeling
 s05-E20,"Ships then, planes now.",,,E,travel in place of wants
 s05-E21,Mary felt excited is circled.,,,K,a detail only one card says
-s05-E22,Father met them in Boston is circled.,,,K,a shared detail taken for the extra
+s05-E22,They sailed on a ship is circled.,,,K,a shared detail taken for the extra
 s05-E23,Yes is circled.,,,G,a retelling taken for a second witness
 s05-E24,D is circled.,,,G,treats an invented account as a real witness
 s05-E25,Jo and the child who copied Jo are circled.,,,G,a copy counted as a second teller
@@ -637,8 +638,8 @@ s06-X77b,The folktale came in her bag.,,,A,only things in a bag taken to travel
 s06-X77b,The neighbors already knew it before she came.,,,H,a claim the card does not support
 s06-X77c,The folktale is better than the cooking.,,,K,one practice ranked above another
 s06-X77c,Only the cook has culture; the neighbor just lives there.,,,M,culture seen only in the newcomer
-s06-X78,The token is on card 1.,,,,"a card that shows another group, not the Seneca Nation; record not yet seen"
-s06-X78,The token is on card 2.,,,,"a card that shows another group, not the Seneca Nation; record not yet seen"
+s06-X78,The token is on card 1.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
+s06-X78,The token is on card 2.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
 s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything chosen
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
@@ -669,9 +670,9 @@ s06-E9,P shows what the children said.,,,I,more taken from the photograph than i
 s06-E9,M tells how everyone in the family felt.,,,I,more taken from the memory than it says
 s06-E10,P proves the children spoke English.,,,I,spoken language taken from a photograph
 s06-E10,It can tell us everything.,,,I,no limit of the source named
-s06-E11,The store.,,,A,a place named instead of a part of culture
+s06-E11,The mill.,,,A,a place named instead of a part of culture
 s06-E11,A suitcase.,,,A,an object named instead of a part of culture
-s06-E12,The store.,,,A,a place named instead of a part of culture
+s06-E12,The mill.,,,A,a place named instead of a part of culture
 s06-E12,A bag or a trunk.,,,A,an object named instead of a part of culture
 s06-E13,A bag and a trunk.,,,A,only objects counted as what people bring
 s06-E14,They did not change.,,,F,one-sided change; the newcomers seen as unchanged
@@ -728,7 +729,7 @@ s07-X85b,A river is always wavy.,,,G,the key ignored; a looks-like meaning used
 s07-X85c,I just wrote it.,,,H,no source named for the fact
 s07-X86,The token is on the chair.,,,I,the made thing taken for the resource
 s07-X86b,The chair is the resource.,,,I,the made thing taken for the resource
-s07-X87,The token is on everyone.,,,E,one example taken for everyone
+s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
 s07-X88,The token is on the first card.,,,D,a fact taken for a claim
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
@@ -757,11 +758,11 @@ s07-E9,Both answers are Iceland.,,,A,the place named with no link to the big que
 s07-E10,Postcard P is circled for the picture.,,,B,chosen for color or picture
 s07-E11,The picture is pointed to.,,,B,a picture taken for the maker
 s07-E12,The colors are circled.,,,B,a color taken for a helping part
-s07-E13,The mountain line is underlined.,,,B,"an irrelevant fact, chosen from the wrong source"
+s07-E13,The mountain line is underlined.,,,B,an irrelevant fact
 s07-E14,A country title is pointed to.,,,D,a topic title taken for a claim
 s07-E15,One fact is pointed to.,,,D,one fact for two
 s07-E16,I just wrote it.,,,H,attribution missing
-s07-E17,My country is the best.,,,D,a ranking in place of an answer backed by facts
+s07-E17,"Only the facts are said, with no claim.",,,D,facts said with no claim
 s07-E18,The page says there is a river.,,,D,the fact repeated with no link to the claim
 s07-E19,I watched Mo's screen.,,,F,watching another child taken for a digital entry
 s07-X88,The token is on card 1.,,,D,a fact taken for a claim

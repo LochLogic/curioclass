@@ -29,7 +29,7 @@ Invented for practice. Write a few words or draw. A scribe may write what you sa
 | Work Card and Inlet Map: how the forest connects to boatbuilding | ______________________ |
 | Inlet Map: how the sheltered bay connects to boatbuilding | ______________________ |
 | Connections Map: where the blankets were made | ______________________ |
-| Connections Map: one thing boat builders pay for | ______________________ |
+| Work Card: one thing boat builders pay for | ______________________ |
 | Learning B: what the potter invented | ______________________ |
 | Learning B: what the invention helped make | ______________________ |
 | My choice at Cedar Inlet: circle one | change the land   adapt   both |

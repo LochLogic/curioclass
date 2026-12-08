@@ -96,6 +96,12 @@ def set_field(course, item, field, new, dry=False):
         lines.append('old text is also a choice printed in the stem; check copies by hand (2026-12-08: an answer '
                      'replace rewrote a printed choice)')
         exact = []
+    import re
+    label = re.compile(r'(?<![\w-])(%s|%s)(?![\w])' % (re.escape(item), re.escape(item.split('-', 1)[-1])))
+    stray = [(p, n) for p, n in exact if not label.search(p.read_text(encoding='utf-8'))]
+    exact = [(p, n) for p, n in exact if (p, n) not in stray]
+    for p, n in stray:      # 2026-12-08: a unit 5 answer replace rewrote the same words on unit 2 cards
+        lines.append('check by hand (holds the old text but never names the item): %s' % p.relative_to(ROOT).as_posix())
     for p, n in exact:
         if not dry:
             t = p.read_text(encoding='utf-8')
@@ -131,7 +137,10 @@ def main(a):
     if a[:1] == ['set'] and len(a) >= 5:
         dry = '--dry-run' in a
         a = [x for x in a if x != '--dry-run']
-        print('\n'.join(set_field(a[1], a[2], a[3], ' '.join(a[4:]), dry)))
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import safe_write                       # parallel fixers: one read-modify-write of items.csv at a time
+        with safe_write.lock(items_path(a[1])):
+            print('\n'.join(set_field(a[1], a[2], a[3], ' '.join(a[4:]), dry)))
         return 0
     raise SystemExit(__doc__)
 

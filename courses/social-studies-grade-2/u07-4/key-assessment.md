@@ -33,11 +33,11 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E6** asks: Underline two facts on Page I that answer two different cards.
   - Answer: One fact from the work heading and one from the people today heading, such as People in Iceland catch fish and Most people in Iceland live in or near Reykjavík.
   - Wrong: Only the title is underlined. (error A, a title taken for a fact; the place named with no link to the questions)
-- **E7** asks: Make a pencil mark on the supporting-question card the first fact you underlined answers.
-  - Answer: The card the first underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+- **E7** asks: Write 1 beside the first fact you underlined, and write 1 on the supporting-question card that fact answers.
+  - Answer: The card marked 1 is the card the fact marked 1 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
   - Wrong: A fish fact is matched to the land and water card. (error A, the supporting question not linked to the fact)
-- **E8** asks: Make a pencil mark on the supporting-question card the second fact you underlined answers.
-  - Answer: The card the second underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+- **E8** asks: Write 2 beside the second fact you underlined, and write 2 on the supporting-question card that fact answers.
+  - Answer: The card marked 2 is the card the fact marked 2 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
   - Wrong: A fish fact is matched to the people today card. (error A, the supporting question not linked to the fact)
 - **E9** asks: Write or say one line: How could those answers help us decide what matters about life in Iceland?
   - Answer: A line that says both answers show something that matters, such as fish work and city life both matter there.
@@ -46,14 +46,14 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
   - Answer: Page I.
   - Wrong: Postcard P is circled for the picture. (error B, chosen for color or picture)
 - **E11** asks: Mark who made the one you circled.
-  - Answer: A mark on the maker in the circled page's source strip (Curio Class).
+  - Answer: A mark on a maker in the circled source's strip. For Page I, Curio Class (it wrote the page) or Statistics Iceland (it made the two pages Curio Class wrote from); for Postcard P, Curio Class.
   - Wrong: The picture is pointed to. (error B, a picture taken for the maker)
-- **E12** asks: Circle one heading or feature on it that helps.
-  - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, or the source strip.
+- **E12** asks: Circle one heading or feature on Page I that helps.
+  - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, the source strip, or the fish and boat illustration, which shows fishing work. The People today heading does not help with the work question.
   - Wrong: The colors are circled. (error B, a color taken for a helping part)
-- **E13** asks: Underline two facts on it that answer the work question.
+- **E13** asks: Underline two facts on Page I that answer the work question.
   - Answer: On Page I, two of: people catch fish, others prepare fish for sale, Iceland sells fish products to other countries.
-  - Wrong: The mountain line is underlined. (error B, an irrelevant fact, chosen from the wrong source)
+  - Wrong: The mountain line is underlined. (error B, an irrelevant fact)
 - **E14** asks: On your paper summary, point to your claim.
   - Answer: A claim that answers the big question, not a topic title.
   - Wrong: A country title is pointed to. (error D, a topic title taken for a claim)
@@ -63,9 +63,9 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E16** asks: Say where one of those facts came from.
   - Answer: The page and maker named on its label.
   - Wrong: I just wrote it. (error H, attribution missing)
-- **E17** asks: Say your claim aloud.
-  - Answer: A claim that answers the big question, said at the child's showing (day 91).
-  - Wrong: My country is the best. (error D, a ranking in place of an answer backed by facts)
+- **E17** asks: At your showing on day 91, say your claim aloud.
+  - Answer: The child says their claim aloud at the day 91 showing, as the day 91 record sheet shows. What the claim says is scored in E14 only.
+  - Wrong: Only the facts are said, with no claim. (error D, facts said with no claim)
 - **E18** asks: Say why one of your facts supports your claim.
   - Answer: A because that ties the fact to the claim.
   - Wrong: The page says there is a river. (error D, the fact repeated with no link to the claim)

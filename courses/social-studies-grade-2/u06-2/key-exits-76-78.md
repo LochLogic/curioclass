@@ -52,8 +52,8 @@ Teacher only. Keep apart from the child pieces (cards-exits-76-78.md); never han
 
 - **X78** asks: Four cards. Cards 1, 2 and 4 are about Eddyford, an invented town. Card 1: a family that came this year started a night market for foods. Card 2: families who have always lived in Eddyford keep the old orchard open to all. Card 3 is real, from the Seneca Nation of Indians' own pages: the Seneca Nation is a government whose constitution was established in 1848, and its language departments offer Seneca language classes. Card 4: the town hall bell rings at noon. Put a token on the card that shows what the Seneca Nation adds today.
   - Answer: Card 3.
-  - Wrong: The token is on card 1. (no letter, a card that shows another group, not the Seneca Nation; record not yet seen)
-  - Wrong: The token is on card 2. (no letter, a card that shows another group, not the Seneca Nation; record not yet seen)
+  - Wrong: The token is on card 1. (error L, a card that shows another group, not the Seneca Nation; the living nation's addition today not seen)
+  - Wrong: The token is on card 2. (error L, a card that shows another group, not the Seneca Nation; the living nation's addition today not seen)
   - Wrong: The token is on card 4. (error H, a card that shows no group adding anything chosen)
 - **X78b** asks: Look again at the four cards. Say what the families who have always lived in Eddyford added to the town.
   - Answer: They keep the old orchard open to all.
