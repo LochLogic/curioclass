@@ -28,4 +28,4 @@ The listener picks one card and asks it. The speaker answers using a word from t
 
 ## For the teacher
 
-M: an answer that does not respond to the question ("I like blue") is not wrong because of the content; ask the question again and point to the picture it asks about. Any relevant question counts. Day 30 uses only the two-card strip above, because the Addams summary gives no order after its first step and no result.
+M: an answer that does not respond to the question ("I like blue") is not wrong because of the content; ask the question again and point to the picture it asks about. Any relevant question counts. Day 30 uses only the two-card strip above.
