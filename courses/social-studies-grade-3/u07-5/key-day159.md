@@ -48,7 +48,7 @@ Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Pr
 - **Q5b** asks: Packet E. Name one detail from E that supports your claim.
   - Answer: A detail taken from E.
   - Wrong: E is a source. (error I, a source title is taken as a detail)
-- **Q5c** asks: Our interview or the nation's page. Name one detail for your claim.
+- **Q5c** asks: An interview or the nation's page. Name one detail for your claim.
   - Answer: A detail that fits the claim from the class interview, the child's own take-home interview or the nation's page.
   - Wrong: The interview is my source. (error I, a source title is taken as a detail)
 - **Q5d** asks: Explain how your two details support your claim.

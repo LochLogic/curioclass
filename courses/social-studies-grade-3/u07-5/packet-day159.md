@@ -59,7 +59,7 @@ Q5. Write a claim: who besides the founders has made our community what it is?
 
 Q5b. Name one detail from E that supports your claim.
 
-Q5c. Our interview or the nation's page. Name one detail for your claim.
+Q5c. An interview or the nation's page. Name one detail for your claim.
 
 Q5d. Explain how your two details support your claim.
 
