@@ -32,7 +32,7 @@ Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b,
 
 **The photograph.** The teacher's enlarged print of the Group Volunteering photograph, with its caption read aloud (row 9A). It is real and the summary is ours.
 
-Before day 9 the teacher looks at the print and writes on the key the two actions the people in it show; the keys rest on the caption (volunteers take a close look on the trail) and on that look.
+The print is shown for interest. E5's key rests on the caption alone (volunteers take a close look on the trail), not on what the print shows.
 
 <!-- item: s01-E4 -->
 **E4:** Mark: circle the picture card that shows what belonging to this group means: members looking closely at the trail together, or members who all look the same.
@@ -44,7 +44,9 @@ Before day 9 the teacher looks at the print and writes on the key the two action
 **E4c:** Mark: draw a useful rule for this group, then set it beside the purpose card that gives its reason: everyone can hear and learn, or the plants we keep stay safe.
 
 <!-- item: s01-E5 -->
-**E5:** Mark, by the route the room has: draw a line from each of two people in the photograph to the task card that tells how that person helps (shows a plant, looks closely to learn, or points out a plant to another). With the caption alone, draw two volunteers on the caption card and join each to a task card.
+**E5:** Mark: draw two volunteers on the caption card, then draw a line from each to the task card that tells how that volunteer helps: shows a plant, looks closely to learn, or points out a plant to another.
+
+**Caption card and task cards:** the caption, "Group volunteers take a close look at non-native species in the Coastal Trail.", over an empty box for two drawn volunteers; three task cards, each with a small picture: shows a plant (a hand holding up a leaf), looks closely to learn (a face with a magnifying glass over a plant), points out a plant to another (one figure pointing at a plant beside a second figure).
 
 **The invented park case (row 9B).** Read it aloud once for E6 and again for E7. Say first: "This is made up."
 

@@ -37,7 +37,7 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s02-X16,Return,2,E,find a stayed row for a new then-and-now pair
 16,17,s02-X16,Return,2,K,add the unknown column to the chart for the new pair
 17,19,s02-X17b,Move,1,M,"add a detail from a picture to the claim frame, with a new teaching case"
-17,19,s02-X17,Move,1,J,"read a caption aloud and ask whose school is this, with a new card"
+17,19,s02-X17,Move,1,D,"match a new question to the source that shows it, with a new card pair"
 18,19,s02-E1,Move,1,G,point to the recorded dates and to an empty square; the record does not say; a new teaching case
 18,19,s02-E3,Move,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
 18,19,s02-E3b,Move,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"

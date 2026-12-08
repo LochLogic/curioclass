@@ -29,7 +29,9 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 17 exit card: Cedar School
 
-**Picture:** Two cards side by side. Left: a drawing of a school gate with a post on each side and a date in the corner. Right: a recording icon beside a drawing of a made-up person with a speech mark, labeled "a former Cedar pupil." Under both: "Cedar School."
+**Picture:** Two cards side by side. Left: a photograph of a school gate, with a post on each side and a date in the corner. Right: a recording icon beside a drawing of a made-up person with a speech mark, labeled "went to Cedar long ago." Under both: "Cedar School."
+
+Read each card aloud: "a photograph of Cedar's gate, with its date" and "a recording of a person who went to Cedar School long ago."
 
 <!-- item: s02-X17 -->
 **Mark:** Circle the source for the question "What did Cedar's gate look like?"
