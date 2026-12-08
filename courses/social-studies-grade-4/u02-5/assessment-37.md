@@ -9,6 +9,8 @@ credit: ours
 
 Use Sources A to F.
 
+## Sheet 1
+
 **Q1.**
 
 Explain Halifax's location and cargo connection using A and B.
@@ -21,9 +23,13 @@ Name two source kinds for deciding whether bicycle trade helps everyone.
 
 _________________________________________________________________
 
-Explain how D and E together show more viewpoints than F.
+Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with its group.
 
 _________________________________________________________________
+
+## Sheet 2
+
+**Q2, continued.**
 
 Gather one useful detail each from D and E.
 

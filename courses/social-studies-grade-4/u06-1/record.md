@@ -98,7 +98,7 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-F1c: Ohio; Columbus at approximately 40.0 N, 83.0 W. State position follows the new political outline.
 - s06-F1d: Arizona; Phoenix at approximately 33.4 N, 112.1 W. State position follows the new political outline.
 - s06-F1e: Montana; Helena at approximately 46.6 N, 112.0 W. State position follows the new political outline.
-- s06-F1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); in the Caribbean inset, Puerto Rico is dot 3 (the western dot) and the United States Virgin Islands dot 5 (the eastern dot). Labels swapped are not yet seen.
+- s06-F1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); in the Caribbean inset, Puerto Rico is dot 4 (the western dot) and the United States Virgin Islands dot 2 (the eastern dot). Labels swapped are not yet seen.
 - s06-F1g: American Samoa south of equator; Guam and Northern Mariana Islands western Pacific; Midway central North Pacific; Wake west of Midway. Use numbered source table.
 - s06-M2a: Pennsylvania 1787; Florida 1845; Texas 1845; Iowa 1846; Utah 1896. Equal years have equal spaces; same-year cards share a year.
 - s06-M2b: 109 years; 1896 - 1787 = 109.

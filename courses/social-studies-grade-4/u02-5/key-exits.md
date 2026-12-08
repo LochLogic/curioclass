@@ -75,9 +75,9 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **E2a** asks: Name two source kinds for deciding whether bicycle trade helps everyone.
   - Answer: Order records plus affected buyer/producer accounts; accept complementary relevant kinds.
   - Wrong: Pretty pictures only. (error J, Decoration determines usefulness. Compare the stimulus; judge content separately from English grammar)
-- **E2b** asks: Explain how D and E together show more viewpoints than F.
-  - Answer: D gives a Canadian workshop's and suppliers' view; E gives United States buyers' and rival assemblers' views, so together they show gains and losses. F gives only the seller's side and omits losses.
-  - Wrong: Only agreeing promotions matter. (error A, Only agreeing views count. Compare the stimulus; judge content separately from English grammar)
+- **E2b** asks: Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with its group.
+  - Answer: D and E: D speaks for a Canadian workshop and its suppliers, E for United States buyers and rival assemblers, and both give maker, kind and date. Any pair with F fails: F is undated and gives only the seller's side.
+  - Wrong: F and D, because both say trade helps. (error A, Only agreeing views count. Compare the stimulus; judge content separately from English grammar)
 - **E2c** asks: Gather one useful detail each from D and E.
   - Answer: D: imported components, order growth or group effects. E: buyer prices or rival assembler losses. Name each.
   - Wrong: D and E. (error N, Source titles replace details. Compare the stimulus; judge content separately from English grammar)
