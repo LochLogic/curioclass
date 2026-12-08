@@ -19,7 +19,7 @@ Keep this packet closed and out of sight until day 54. None of it is taught befo
 
 **Picture:** an outline of the United States, a real map. A star on Washington, D.C., labeled. A star on the class's own state capital, labeled and checked on the state's government page. A dot on New York City, labeled. No caption about how many people live in any city is printed or read. A dot on one other city in the class's state, labeled and checked. A key: a star is a capital, a dot is another city. A direction indicator. The labels are read aloud; no child reads them.
 
-**Items on map B:** item 3 (On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?); item 4 (no mark: the stars were circled in item 3; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not. Teacher only, not read aloud: if the class lives in Oregon, say Texas.).
+**Items on map B:** item 3 (On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?); item 4 (no mark: the stars were circled in item 3; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; Spoken: Is the city with the most people in a state always its capital? Use a state you know, such as Oregon, to say why or why not. Teacher only, not read aloud: if the class lives in Oregon, say Texas.).
 
 ## Map C: the Reed region (invented)
 

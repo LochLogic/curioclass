@@ -9,6 +9,8 @@ credit: ours
 
 Keep this packet closed and out of sight until day 67. None of it is taught before then. Cover every completed teaching example and every model in the room on day 67; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Willow Town is made up. The Sapporo and Singapore streets are drawings of places that are real. The symbols are real." Print "invented for practice" on the Willow Town record. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Each child gives at most one spoken ask, and the record sheet names the child and the ask: item 6's ending (E16), one symbol from item 3 (E6b, E7, E8 or E9) or item 1's limit (E3b). Every other part is scored from the child's paper. Six children are heard in item 3's working minutes, and twenty-four in the working minutes of items 1, 2 and 4 and after the humming in item 5; a child not reached is heard first on day 68.
 
+**Item sheets, one set per child.** Print as each child's own item sheets every picture, record and card a child boxes, circles, joins or puts a token on: sources A and B with the language and lunch cards, the globe view, the four symbol views with their meaning pictures, the new seal view with its meaning pictures and the yes and no card, the item 5 title cards and meaning pictures, and the Willow Town record. Each child marks only their own sheets, and the sheets are kept for scoring. The teacher's packet is the copy read aloud and shown.
+
 ## Sources A and B: two streets (items 1 and 2)
 
 **Source A, Sapporo (drawing):** a street with apartment buildings, snow piled beside them, a cleared path, people in warm coats, and a street sign in Japanese writing. Caption, read aloud: "Snow lies beside these apartment buildings. People clear paths and wear warm coats. Japanese appears on this street sign. The city of Sapporo says its city schools serve a school lunch." Sources 67A (the city's own school lunch page, in our words) and 56A.
@@ -44,7 +46,21 @@ Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, 
 
 ## Item 6: Willow Town, a Constitution line and a seal view (E14 to E16)
 
-**Source C, the Willow Town record (invented, read aloud):** "In Willow Town, neighbors speak English, Spanish and Cherokee. Some were born here; others moved here. Some follow a religion; others do not. They use public roads and live under the United States Constitution. They all mark national events. Each family marks them in its own way." **A fresh Constitution line, read aloud (59A):** "The executive Power shall be vested in a President of the United States of America." In everyday words: the president leads the part of our government that carries out the country's laws. **A new seal view** with its banner.
+**Source C, the Willow Town record (invented, read aloud).** Print one sentence on each line, with space between the lines:
+
+"In Willow Town, neighbors speak English, Spanish and Cherokee."
+
+"Some were born here; others moved here."
+
+"Some follow a religion; others do not."
+
+"They use public roads and live under the United States Constitution."
+
+"They all mark national events."
+
+"Each family marks them in its own way."
+
+**A fresh Constitution line, read aloud (59A):** "The executive Power shall be vested in a President of the United States of America." In everyday words: the president leads the part of our government that carries out the country's laws. **A new seal view** with its banner.
 
 **Mark, scored from paper:** circle the detail that shows these neighbors are united (E14); circle the detail that shows they are different (E15); then, on four blank cards, draw or write: one thing about how the neighbors can belong together and be different; two clues from the record, one thing they share and one way they differ; how Out of many, one fits the clues; and an ending (E16). A child may tell an adult what to write. **Spoken, asked only of the children the record sheet names:** "Tell me your ending in your own words."
 

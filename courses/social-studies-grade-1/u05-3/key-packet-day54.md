@@ -85,8 +85,8 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: Our state government.
   - Wrong: The national government. (error Q, the national government taken for the state one)
   - Wrong: Our town government. (error Q, one level of government taken for another)
-- **E16** asks: Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not.
-  - Answer: No. A capital is the city where the government is centered, and a bigger city may not be the capital. In Oregon the capital is Salem, and Portland is the largest city. In Texas the capital is Austin, and Houston is the largest city. Teacher note, not read aloud: if the class lives in Oregon, say Texas.
+- **E16** asks: Spoken: Is the city with the most people in a state always its capital? Use a state you know, such as Oregon, to say why or why not.
+  - Answer: No. A capital is the city where the government is centered, and the city with the most people may not be the capital. In Oregon the capital is Salem, and Portland has more people. In Texas the capital is Austin, and Houston has more people. Teacher note, not read aloud: if the class lives in Oregon, say Texas.
   - Wrong: Yes, the biggest city is always the capital. (error G, size taken as the reason for a capital)
   - Wrong: It is the capital because it has the most people. (error G, size taken as the reason for a capital)
 - **E17** asks: The revised day 52 map is handed in. Spoken: Show the land and the water on your map, and tell which place you mapped.
