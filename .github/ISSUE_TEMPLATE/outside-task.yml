@@ -18,7 +18,7 @@ body:
     id: scope
     attributes:
       label: Files in scope
-      description: The exact paths or globs the work may change. Anything not listed is off-limits.
+      description: The exact paths or globs the work may change, one per line. Anything not listed is off-limits, and the gate fails a pull request that touches it (scripts/outside_scope.py). ** crosses folders, * does not.
       placeholder: "tools/ripple/source/src/**"
     validations:
       required: true
