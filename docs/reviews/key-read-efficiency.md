@@ -191,3 +191,34 @@ two small rereads).
 2. Key fixers may not edit a unit or section plan; a needed plan change goes to the lead with the days.csv goal quoted.
 3. Writers get the recurring-fault list (keys scoring only what the stem asks, one printed form per item, no answer in a
    label or picture, per-child sheets) so fewer of these are written in the first place.
+
+## Social studies grade 5, units 1 to 3 (2026-12-08)
+
+Scope (Lemay's choice): all 43 section plans read and fixed; key reads for units 1 to 3 only, since units 4 to 10 have
+few or no day pages yet. The first grade written and read with keyprep in the gate from the start.
+
+Rounds until each unit's key read passed: u1 2, u3 3, u2 7. Round 1 read 114 items; 103 passed cold. Unit 2's last four
+rounds were one item (s02-Q1c); every other item passed by round 3.
+
+Tokens (subagent, rounded): day alignment 0.25M; key loop about 1.4M (round 1 readers 0.45M, one fixer 0.2M, two page
+delta reads 0.25M, six small reread rounds 0.5M); re-green after the loop 0.26M (9 plan nodes by delta, all pass).
+About a third of grade 4's key loop for a third of its units, so the prep checks held the per-item cost.
+
+### What cost rounds this time
+
+- **Setup:** zero prep faults reached a reader (keyprep caught them before round 1). The only setup miss was read-aloud
+  panels on a teacher page with no directions file (4 items unsolved in round 1).
+- **Real faults in round 1:** map numbers that follow the printed name bank (two maps), meanings that repeat their
+  own word, a key scoring a step the stem never asks (two), an exit printed on the back of the sheet that answers it
+  (two). All are on the writer's fault list; the writing briefs now carry it, so units 4 to 10 should start cleaner.
+- **One item, four rounds (s02-Q1c):** each fix exposed the next mismatch between a stem and its steps (a giveaway
+  removed, then a step the stem never asked, then a too-narrow step, then a step the panel could not support). The
+  lesson: when a stem is reworded, rewrite stem, answer, steps and sample together against the printed panel, not one
+  field at a time.
+- **Reader variance:** the reader brief still said "if you aren't sure, it is blocking", against the blocking bar in the
+  job file. Folded into key-read.md now (with Read-tool-only, described art and the directions rule).
+
+### Recommended next
+
+1. Units 4 to 10 of grade 5: day writing first (DAY-WRITER rules 18 and 19), then keyprep, then key reads.
+2. A fixer rewording an item rewrites its whole row at once and checks it against what is printed beside it.

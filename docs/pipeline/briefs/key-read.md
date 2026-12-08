@@ -90,7 +90,10 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
      is used.
    - Each page reveal says was withheld really is a teacher or key page. One that children see is a fault.
    Report every real fault, and call each one **blocking** or **small** (Cory, 2026-11-30). It is blocking if it could
-   affect a score, give away an answer or confuse a child. **If you aren't sure, it is blocking.** Everything else is
+   affect a score, give away an answer or confuse a child. **The blocking bar** (Lemay, 2026-12-08): a fault blocks
+   only when the key marks a right answer wrong or a wrong answer right, a child cannot do the task from what is
+   printed or said, or something gives an answer away. Overlap between items testing related steps, edge cases the
+   unit's not-yet-seen rule covers, and wording you would prefer are small: log them with a reason. Everything else is
    small. A small fault goes in the report, never in `--bad` or `--open`, so it doesn't keep a unit from passing.
    Never call a fault small just to let a unit pass.
 6. **Full reads only.** After reveal, also check these:
@@ -115,6 +118,12 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
    - `--open "..."`: each point in {open}, plus any other unit-level point that should stop a pass, each in one plain
      sentence. Never leave one out to get a pass.
    Never run `record`. Never edit reads.csv or item-reads.csv by hand.
+
+**Reading rules (2026-12-08):** open files with the Read tool only (no grep, cat, ls or awk); run only keyread.py
+commands and the `ledger.py show` filter of step 6. Art described in words (planned, not drawn) is what the check
+gives you: solve from the description. An item that scores class data or a child's earlier work is solved with a
+made-up sample labeled "Sample for checking keys only. Not class data."; the lead puts read-aloud panels and teacher
+words in a `--directions` file, word for word, never with an answer or how it is scored.
 
 Run one simple command at a time. If a command is denied, stop and report it. Never run git, start another agent or
 work around a blocked command.

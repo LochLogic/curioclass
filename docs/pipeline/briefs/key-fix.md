@@ -17,8 +17,9 @@ AGENTS.md first.
    say why.
 2. Edit only this course's pages (courses/{course}/), plans (docs/courses/{course}/) and data (data/plans/{course}/),
    and {directions}.
-   - **This job also fixes the unit plan** (`s*.md`). If a change affects a goal, code, part, day or number of days,
-     check it against scope-and-sequence.md first. If they disagree, change nothing there and list it for the lead.
+   - **Plans: copies only** (2026-12-08, grade 4 recommendation 2). Update every plan copy of an item's text
+     (`s*.md`, `uNN-M.md`) so it matches items.csv; never change what a plan says an item or day tests. A fault that
+     needs that goes to the lead, who decides it and re-reads the plan node.
      When the goal is right and the question does not match it, change the question.
    - **Never align a goal down** (2026-12-08: three fixes in grades 2 to 4 made an item test less than its days.csv
      goal, and one also edited the plan to match). Before changing what an item tests, quote the days.csv goal and the

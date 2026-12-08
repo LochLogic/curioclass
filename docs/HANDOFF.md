@@ -29,7 +29,8 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   73, math 98 (PRs #623, #629, #635 to #639, #651). Open items:
   [reviews/unit-reads-open-items-2026-12-07.md](reviews/unit-reads-open-items-2026-12-07.md).
 - **Social studies section plans, K to 5, one grade at a time** (thread "Green the social studies K-5 section
-  plans"): K to 4 green with every unit's key read passing (PRs #654, #659, #663, #664, #665); grade 5 is running.
+  plans"): K to 5 green (PRs #654, #659, #663, #664, #665 and grade 5's PR); every unit's key read passes in K to 4 and in grade 5
+  units 1 to 3. Grade 5 units 4 to 10 wait for day writing before their key reads (Lemay's choice).
   The key loop and its prep checks are in COURSE-RUN.md stage 5; measures in
   [reviews/key-read-efficiency.md](reviews/key-read-efficiency.md); open items in
   [reviews/ss-sections-open-items-2026-12-08.md](reviews/ss-sections-open-items-2026-12-08.md).
@@ -86,7 +87,8 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
-1. **Social studies sections, grade 5,** then the grade's wrap-up (its thread).
+1. **Grade 5 social studies days, units 4 to 10** (DAY-WRITER rules 18 and 19, keyprep in the gate), then their key
+   reads; the grade 3 day 159 photograph (open items).
 2. **Section plans for the other core subjects,** grade by grade from K, with the key loop and its prep checks from
    the start (science, ELA, math), on Lemay's go.
 3. **Arts and Music unit plans:** the Music K to 2 pilot (#658), Claude's final reads, the brief tightened, then
