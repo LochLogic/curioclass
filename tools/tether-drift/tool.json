@@ -1,0 +1,11 @@
+{
+  "id": "tether-drift",
+  "recess": true,
+  "status": "beta",
+  "updated": "2026-12-08",
+  "sources": [
+    "A Curio Class Recess game, originally built as a single file (preserved untouched in source/tether-drift.html) and finished in src.html for the Recess design rules.",
+    "All visuals are drawn on an HTML5 Canvas and all sounds are synthesized with Web Audio; no external scripts, fonts, images, or requests."
+  ],
+  "third_party": []
+}
