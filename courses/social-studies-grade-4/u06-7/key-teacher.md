@@ -97,7 +97,7 @@ Teacher only. Hold this file apart from student sources, cards and responses. Us
   - Answer: Montana; Helena at approximately 46.6 N, 112.0 W. State position follows the new political outline.
   - Wrong: A larger city replaces the capital. (error K, Predicted response; one error only. Shape: One regional state/capital record on an unseen multi-region outline)
 - **F1f** asks: On F-locator and F-ocean, locate D.C. and the two Caribbean territories.
-  - Answer: D.C. at Potomac capital district; Puerto Rico and United States Virgin Islands in Caribbean inset.
+  - Answer: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); Puerto Rico and United States Virgin Islands in Caribbean inset.
   - Wrong: D.C. is a state. (error M, Predicted response; one error only. Shape: Three-location district and Caribbean record on new outline)
 - **F1g** asks: On F-ocean, match the five Pacific names to the new numbered dots.
   - Answer: 7: American Samoa; 6: Guam; 3: Northern Mariana Islands; 1: Midway Islands; 5: Wake Island.

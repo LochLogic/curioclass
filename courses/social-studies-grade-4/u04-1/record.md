@@ -41,7 +41,7 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-X72-2, 1: Uses the headquarters or food detail, not only the taught aim or displacement; does not guess every resident's later experience. | _____ | _____ | _____ |
 | s04-X73-1, 1: Equal century lengths; offsets within 2 millimeters; markers are not historical events. | _____ | _____ | _____ |
 | s04-X74-1, 1: Elm offsets 2 to 6 centimeters; Bay 4 to 7; within 5 millimeters. | _____ | _____ | _____ |
-| s04-X74-2, 1: Shared years, distinct places/activities; overlap proves no causal link. | _____ | _____ | _____ |
+| s04-X74-2, 1: Shared years, distinct places/activities. Do not credit a claim that the overlap shows one caused the other (error P). | _____ | _____ | _____ |
 | s04-X75-1, 1: Shared detail and explicit provenance explain one underlying account. | _____ | _____ | _____ |
 | s04-X76-1, 1: Bounded claim uses a detail from each record; consent and actual opinions remain unestablished. | _____ | _____ | _____ |
 | s04-X77-1, 1: Replaces false independence with an origin check. | _____ | _____ | _____ |
@@ -62,7 +62,7 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-E4c, 1: Shared interval, different activities/places; overlap does not prove cause. | _____ | _____ | _____ |
 | s04-E5a, 1: Uses document metadata, not later printing or adapter. | _____ | _____ | _____ |
 | s04-E5b-audience, 1: Links a ruler to the words your authority; a name is not required. | _____ | _____ | _____ |
-| s04-E5b-purpose, 1: Links reporting or defending conquest to the towns taken by force; does not credit asking for support. | _____ | _____ | _____ |
+| s04-E5b-purpose, 1: Links reporting or defending conquest or royal authority to an inside clue (towns submitted to your authority, or towns taken by force); does not credit asking for support. | _____ | _____ | _____ |
 | s04-E6a, 1: A defensible claim | _____ | _____ | _____ |
 | s04-E6a, 2: Reasons connect the claim to change and continuity | _____ | _____ | _____ |
 | s04-E6a, 3: Bounded wording. Source details are scored in E6c. | _____ | _____ | _____ |

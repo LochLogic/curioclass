@@ -31,11 +31,11 @@ ____________________________
 
 ____________________________
 
-**F1f** Locate D.C. and both Caribbean territories.
+**F1f** On F-locator and F-ocean, locate D.C. and the two Caribbean territories.
 
 ____________________________
 
-**F1g** Match the five Pacific names to their ocean dots.
+**F1g** On F-ocean, match the five Pacific names to the new numbered dots.
 
 ____________________________
 

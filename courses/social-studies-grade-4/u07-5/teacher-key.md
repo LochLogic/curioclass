@@ -25,7 +25,7 @@ Before class: keep keys separate from child pages.
   - Wrong: I like posters, so the town must need them. (error H, Preference does not establish a public need)
   - Wrong: Every place must copy this step. (error G, Check local conditions and authority first)
 - **X155b** asks: Use the class choice. Explain what evidence would help the class choose.
-  - Answer: Check current route/advice accuracy and whether readers can use print or links before choosing.
+  - Answer: Any one fitting piece of evidence for the card's choice and how it helps the choice, such as whether the 2020 route and advice are still current, or whether readers can use print or links.
   - Wrong: Choose because our favorite format is enough evidence. (error H, A favorite format does not show what readers can use)
 
 ## Day 156

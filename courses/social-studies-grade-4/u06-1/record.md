@@ -91,14 +91,14 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-M1c: Missouri; Jefferson City at approximately 38.6 N, 92.2 W. State position follows the new political outline.
 - s06-M1d: Texas; Austin at approximately 30.3 N, 97.7 W. State position follows the new political outline.
 - s06-M1e: Idaho; Boise at approximately 43.6 N, 116.2 W. State position follows the new political outline.
-- s06-M1f: D.C. at Potomac capital district; Puerto Rico and United States Virgin Islands in Caribbean inset.
+- s06-M1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); Puerto Rico and United States Virgin Islands in Caribbean inset.
 - s06-M1g: American Samoa south of equator; Guam and Northern Mariana Islands western Pacific; Midway central North Pacific; Wake west of Midway. Use numbered source table.
 - s06-F1a: New Jersey; Trenton at approximately 40.2 N, 74.7 W. State position follows the new political outline.
 - s06-F1b: Maryland; Annapolis at approximately 39.0 N, 76.5 W. State position follows the new political outline.
 - s06-F1c: Ohio; Columbus at approximately 40.0 N, 83.0 W. State position follows the new political outline.
 - s06-F1d: Arizona; Phoenix at approximately 33.4 N, 112.1 W. State position follows the new political outline.
 - s06-F1e: Montana; Helena at approximately 46.6 N, 112.0 W. State position follows the new political outline.
-- s06-F1f: D.C. at Potomac capital district; Puerto Rico and United States Virgin Islands in Caribbean inset.
+- s06-F1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); Puerto Rico and United States Virgin Islands in Caribbean inset.
 - s06-F1g: American Samoa south of equator; Guam and Northern Mariana Islands western Pacific; Midway central North Pacific; Wake west of Midway. Use numbered source table.
 - s06-M2a: Pennsylvania 1787; Florida 1845; Texas 1845; Iowa 1846; Utah 1896. Equal years have equal spaces; same-year cards share a year.
 - s06-M2b: 109 years; 1896 - 1787 = 109.

@@ -78,7 +78,7 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
   - Answer: Elm: 1460 to 1464; Bay: 1462 to 1465, on the 1458 to 1467 grid.
   - Wrong: Both activities fill the entire grid. (error T, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **X74-2** asks: Compare what happened during their overlapping years.
-  - Answer: Shipbuilding in Port Elm and warehouse building in Port Bay overlap from 1462 to 1464.
+  - Answer: Shipbuilding in Port Elm and warehouses in Port Bay overlap from 1462 to 1464.
   - Wrong: Both happened in one port. (error G, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: The shipyard caused warehouses because their years overlap. (error P, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P74-1** asks: Mark columns containing years shared by the two supplied bars.
