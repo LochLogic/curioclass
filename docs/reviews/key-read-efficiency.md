@@ -121,3 +121,41 @@ Grade 1's 4.9M counted rounds 3-9 only, so the two are not directly comparable; 
    "answer" is a printed choice gets the `choices` declaration before readers start.
 3. Prep: file names under courses/<c>/ must not match keyread's key-page pattern unless they are key pages.
 4. Fixers: before changing what an item scores, quote the unit plan line for it in the change list.
+
+## Social studies grade 3 (2026-12-08)
+
+Rounds until each unit's key read passed: u1 2, u2 3, u3 2, u4 2, u5 3, u6 2, u7 4 (grade 2: 3 to 8). Round 1 read
+all 498 items; 443 passed cold, with 16 blocking faults, 8 unsolved and 3 exposed.
+
+Tokens (subagent, rounded): key loop about 2.7M (round 1 readers 1.2M, rereads 0.65M, 2 fixer rounds 0.5M, 2 page delta
+reads of the fixes 0.37M); re-green after the loop about 0.95M (3 unit deltas, 1 full unit read, 12 section deltas, one
+unit 7 page delta read). Before the loop, after the section reads: second layer-above pass, unit and scope re-reads,
+the unit 4 day 88 fix and re-read, and day alignment, about 2.2M.
+
+### What worked (keep)
+
+- **Grade 2's recommendations 1 to 3.** The blocking bar in every job from round 1, a dry `pack` per unit before round 1
+  (0 held pages in all 7 units), and no key-pattern file names. No round was lost to the tool or the setup.
+- **Page delta read of each fix diff before the reread.** It caught 2 fix-induced faults (a stale E64 sample; a map
+  description a fixer had hidden from readers) and its reports settled 8 `ctx` pages with no extra reads.
+- **Lead calls written into the fix job,** each with the unit plan line quoted before a scoring change (grade 2's
+  recommendation 4). No call was reversed.
+- **Batching small rereads,** 2 or 3 units per agent: 4 agents for round 2 instead of 7.
+
+### What still cost rounds
+
+- **Real-record items** (unit 7 Packet E, a teacher's real local record; map A, a real map the project does not hold).
+  Readers could not solve them until the job gave a labeled sample (`--directions`) and the page described the map
+  in words. Write the sample directions file in round 1 for any item that scores a real record.
+- **Teacher-only words in a child-facing heading** ("chosen by the teacher") made `pack` drop a whole packet section, so
+  3 items went unsolved. Prep check: no child-facing heading contains teacher, key, answer or score.
+- **Practice items printed on an exit ticket** (s04-P86i) are not check items to `keyread` unless their practice column
+  says "Exit box". Prep check: every [[id]] on an exit-ticket line is a check item.
+- **Layer-above "align down".** The first layer-above pass changed the day 88 test to a made-up town, so no item located
+  a real nation's homeland any more; the unit re-read caught it and a fix and re-read followed (about 0.3M).
+  Grade 2's lesson applies to layer-above fixers too: quote the days.csv goal before changing an item.
+
+### Recommended next (grade 4 onward)
+
+1. Prep adds the two checks above (headings, exit-ticket ids) and a directions file with samples for real-record items.
+2. Layer-above fix jobs quote the days.csv goal and the unit plan line before changing what an item tests.
