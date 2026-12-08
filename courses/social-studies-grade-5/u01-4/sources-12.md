@@ -14,7 +14,7 @@ Narragansett Early History, modern tribal public history.
 
 In 1636, Williams acquired Providence land-use rights from Narragansett sachems.
 Founding Providence, modern federal public history:
-Williams negotiated with sachems Cononicus and Miantonomo for land.
+Williams negotiated with sachems Canonicus and Miantonomo for land.
 The account connects the agreement to access to English trade goods.
 Keep these accounts' descriptions distinct.
 Both describe Native authority and negotiation, not vacant land.

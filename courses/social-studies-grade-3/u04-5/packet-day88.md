@@ -35,7 +35,7 @@ The Narragansett people have lived in the land that is now Rhode Island for a ve
 Facts from the Narragansett Indian Tribe's own website, its Early History and Tribal Government pages, in our words. Map drawn by Curio Class.
 
 Ask: Write the names of three Native nations of our region.
-Ask: Records B and D. Name one way the two nations differ.
+Ask: Records A and B. Name one way the Narragansett differ from another nation of our region we studied.
 Ask: Record A. Point to the dot where the Narragansett homeland is.
 Ask: Record A. Mark the place where the tribe's offices are today.
 

@@ -12,7 +12,7 @@ Before class, separate this key and all overlays from student masters.
 
 Timing: Q1a/b/c six; Q2a/b four; Q3 three; Q4a/b/c/d twelve; Q5 one; Q6 six; Q7 two minutes. Total 34.
 
-Use record.md's one descriptive scale, no points.
+Use record.md's one descriptive scale: shown, shown with help, not yet seen, which the unit plan records as 2 secure, 1 developing, 0 missing.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -36,9 +36,9 @@ Use record.md's one descriptive scale, no points.
   - Answer: Confirm or qualify a cited finding from the kept day 8 Penn notes (a preface detail, or the II/III council finding); identify Penn, Frame of Government and the section noted. Laws show limits on equality.
   - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Confirm or qualify a cited finding from the kept day 8 Penn notes (a preface detail, or the II/III council finding); identify Penn, Frame of Government and the section noted. Laws show limits on equality)
 - **Q3** asks: Use card 4. Explain English influence despite other nations' exploration.
-  - Answer: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages; other influences remained.
-  - Wrong: First arrival alone explains English influence. (error E, Anticipated pattern, diagnose only if expressed. Correct: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages; other influences remained)
-  - Wrong: Influence proves English superiority. (error L, Anticipated pattern, diagnose only if expressed. Correct: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages; other influences remained)
+  - Answer: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages, so English ways lasted where exploration alone did not.
+  - Wrong: First arrival alone explains English influence. (error E, Anticipated pattern, diagnose only if expressed. Correct: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages, so English ways lasted where exploration alone did not)
+  - Wrong: Influence proves English superiority. (error L, Anticipated pattern, diagnose only if expressed. Correct: Repeated English-language government, assemblies and English-law limits sustained practices beyond voyages, so English ways lasted where exploration alone did not)
 - **Q4a** asks: Label card 5's thirteen numbered footprints.
   - Answer: 1 New Hampshire; 2 Massachusetts including Maine; 3 Rhode Island; 4 Connecticut; 5 New York; 6 New Jersey; 7 Pennsylvania; 8 Delaware; 9 Maryland; 10 Virginia; 11 North Carolina; 12 South Carolina; 13 Georgia.
   - Wrong: Modern state boundaries always fit colonial maps. (error F, Anticipated pattern, diagnose only if expressed. Correct: 1 New Hampshire; 2 Massachusetts including Maine; 3 Rhode Island; 4 Connecticut; 5 New York; 6 New Jersey; 7 Pennsylvania; 8 Delaware; 9 Maryland; 10 Virginia; 11 North Carolina; 12 South Carolina; 13 Georgia)
@@ -50,9 +50,9 @@ Use record.md's one descriptive scale, no points.
 - **Q4c** asks: Match the four labor words to card 5's meanings.
   - Answer: Family=B; wage=D; bound term=A; enslaved=C.
   - Wrong: Term service and slavery were ordinary freely paid jobs. (error K, Anticipated pattern, diagnose only if expressed. Correct: Family=B; wage=D; bound term=A; enslaved=C)
-- **Q4d** asks: Circle one northern enslavement symbol on card 5.
-  - Answer: Circle the open-circle labor symbol in Massachusetts.
-  - Wrong: Slavery existed only in Southern colonies. (error G, Anticipated pattern, diagnose only if expressed. Correct: Circle the open-circle labor symbol in Massachusetts)
+- **Q4d** asks: Circle one New England enslavement symbol on card 5.
+  - Answer: Circle the open-circle enslaved-labor symbol in Massachusetts.
+  - Wrong: Slavery existed only in Southern colonies. (error G, Anticipated pattern, diagnose only if expressed. Correct: Circle the open-circle enslaved-labor symbol in Massachusetts)
 - **Q5** asks: Underline one detail per card, 1 and 2, answering our land question.
   - Answer: Card 1: conflicting communal/private practices; card 2: disputed documents.
   - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Card 1: conflicting communal/private practices; card 2: disputed documents)

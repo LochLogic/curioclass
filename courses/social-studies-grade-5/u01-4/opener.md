@@ -38,7 +38,7 @@ If printing fails, hand-copy short summaries with their source identities before
 ## Evidence and repair
 
 Each child answers on paper, including dictation.
-Use shown, shown with help, not yet seen; support is recorded separately.
+Use shown, shown with help, not yet seen (2, 1, 0 in the unit plan); support is recorded separately.
 Blank evidence does not establish an error letter.
 Handbacks.csv routes every judged batch to a receiving part with minutes.
 Return one priority in ten minutes: five for explanation and five for fresh evidence.
@@ -76,22 +76,5 @@ Sources were actually read on November 24, 2026, not backdated to the requested 
 Oats replaces unverified northern corn suitability. Metacom's narrower leadership title is omitted.
 The Pequot history's war range runs 1636 to 1638; the Mystic attack is 1637.
 Keys, samples and worked cases were solved in this data pass; a fresh answer-key read still follows.
-The unit plan's older numerical marking prose is not the scale on the record master.
 Use shown, shown with help, not yet seen throughout.
-
-## Data handoff for the fresh reader
-
-X10a is judged paper in exit-box-10.md, not an extra item squeezed onto the half-slip.
-X10b remains the half-slip. Both return as one ten-minute batch on day 11.
-Assessment-sources.md is the separate source piece; assessment.md is the two-sided response master.
-The source sheet and response text together remain below 350 student words, including map labels.
-The first independent X2 uses Pequot disease, Mashpee collective owners in 1725, and an English private grant.
-It avoids the lower-grade Mashpee deed and holds Aquinnah's land-practice clause for day 13.
-No source depends on an unopened photo or blocked page.
-The alternate heritage history supports the day 14 route facts after the archive page refused a read.
-Sources were actually read on November 24, 2026, not backdated to the requested November 22 label.
-Oats replaces unverified northern corn suitability. Metacom's narrower leadership title is omitted.
-The Pequot history's war range runs 1636 to 1638; the Mystic attack is 1637.
-Keys, samples and worked cases were solved in this data pass; a fresh answer-key read still follows.
-The unit plan's older numerical marking prose is not the scale on the record master.
-Use shown, shown with help, not yet seen throughout.
+The unit plan records them as 2 secure, 1 developing, 0 missing.

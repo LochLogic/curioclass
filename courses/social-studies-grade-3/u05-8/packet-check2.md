@@ -7,7 +7,7 @@ credit: ours
 ---
 # Course check 2: the cards for days 122 and 123
 
-Print each card on its own page. The Lantern Bay cards are made up, for practice: print that at the bottom. The teacher reads each card aloud once, just before its questions. The key is in key-check2.md (teacher only).
+Print each card on its own page. The Lantern Bay card (card 1) is made up, for practice: print that at its bottom. Card 2 is real, and cards 3 and 4 are real. The teacher reads each card aloud once, just before its questions. The key is in key-check2.md (teacher only).
 
 ## Day 122, card 1: the bridge sources
 
@@ -19,9 +19,9 @@ Source B. A museum label, written in 2021, for visitors. "Lantern Bay's first br
 
 Items: [[sc2-E1]] [[sc2-E1d]] [[sc2-E1b]] [[sc2-E1e]] [[sc2-E1c]]
 
-## Day 122, card 2: the Lantern Bay Timeline
+## Day 122, card 2: the Timeline Card
 
-A line of years with four marks: 1887, Lantern Bay is founded. 1926, the first bridge opens. 1958, the library opens. 2021, the museum label is written. A decade is ten years. A century is one hundred years.
+A line of years with three real marks. 1630: English colonists found Boston, the city of the day 1 park (source U5Z). 1838: the United States forces the Cherokee people to leave their homelands; the Cherokee Nation governs in eastern Oklahoma today (unit 4, source U4K). 1878: Frederick Law Olmsted is asked to design the Back Bay Fens, a park in Boston (unit 1, source 1D). A decade is ten years. A century is one hundred years.
 
 Items: [[sc2-E2]] [[sc2-E2b]] [[sc2-E2c]]
 

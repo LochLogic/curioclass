@@ -22,6 +22,8 @@ Made up. A flyer for Elm Quay says: Come to Elm Quay! Safe docks and busy market
 
 Made up. A hard frost killed the wheat in a river town. The town voted to buy grain from a nearby town. Then a lord claimed the town's grain store as his own.
 
+Fresh port record, made up. Fern Harbor has a sheltered cove where boats tie up. Rope makers and fish sellers work by the water. Ships bring salt and carry dried fish away.
+
 
 ## Fresh passage (Group D)
 

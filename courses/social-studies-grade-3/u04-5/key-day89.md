@@ -14,11 +14,11 @@ Teacher only. Never given to children.
 ## Day 89
 
 - **F89a** asks: Pair Card. Name one way the two homelands differ.
-  - Answer: The Mashpee Wampanoag homeland is in Massachusetts and eastern Rhode Island; the Cherokee homeland was much of the Southeast.
+  - Answer: The Mashpee Wampanoag homeland is in Massachusetts and eastern Rhode Island; the Penobscot homeland is along the rivers of Maine.
   - Wrong: They are all alike. (error J, nations taken to be the same)
   - Wrong: Both are gone. (error K, nations taken to be gone)
 - **F89b** asks: Pair Card. Name one way one nation governs itself today.
-  - Answer: The Mashpee Wampanoag Tribe lists a Tribal Council, or the Cherokee Nation exercises sovereign authority over its reservation.
+  - Answer: The Mashpee Wampanoag Tribe lists a Tribal Council, or the Penobscot Nation has a Chief and a Council.
   - Wrong: Both are town departments. (error F, a tribal government taken for a town department)
 - **F89c** asks: Name Bank Card. Circle three nations of our region.
   - Answer: Mashpee Wampanoag, Penobscot and Narragansett.
@@ -63,7 +63,7 @@ Teacher only. Never given to children.
   - Answer: The Mashpee Wampanoag Tribe runs a Language department.
   - Wrong: Card 1. (error H, a title only)
 - **F89p** asks: Two nation cards. Give a different detail from card 2.
-  - Answer: The Cherokee Nation exercises sovereign authority over its reservation.
+  - Answer: The Penobscot Nation has a Chief and a Council.
   - Wrong: A second detail from card 1. (error V, two details from one source counted as two sources)
 - **F89q** asks: Park Display, invented. Who else needs the answer to our big question?
   - Answer: A named group, such as families or visitors.

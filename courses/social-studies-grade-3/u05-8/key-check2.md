@@ -32,15 +32,15 @@ Teacher only. Keep apart from packet-check2.md. Score each part once: 2 when eve
 - **E1c** asks: Write one question you could ask Source A.
   - Answer: Any question the diary page could help answer, such as who helped build the bridge or why it was built.
   - Wrong: The bridge is nice. (error x, a statement given instead of a question)
-- **E2** asks: Timeline Card. Which decade did the bridge open?
-  - Answer: The 1920s.
-  - Wrong: The 1900s. (error x, decade and century mixed)
-- **E2b** asks: In which century was Lantern Bay founded?
-  - Answer: The 1800s (the nineteenth century).
-  - Wrong: The 1900s. (error x, century named from the year digits, 1887 taken as 1900s)
-- **E2c** asks: Write the founding, the bridge and the library in order, earliest first.
-  - Answer: Founding (1887), bridge (1926), library (1958).
-  - Wrong: Library, bridge, founding. (error x, order of events reversed)
+- **E2** asks: Timeline Card. In which decade was Olmsted asked to design the Back Bay Fens?
+  - Answer: The 1870s.
+  - Wrong: The 1800s. (error x, decade and century mixed)
+- **E2b** asks: In which century was Boston founded?
+  - Answer: The 1600s (the seventeenth century).
+  - Wrong: The sixteenth century. (error x, century named from the year digits, 1630 taken as the sixteenth century)
+- **E2c** asks: Write in order, earliest first: Boston founded, Cherokee forced move, Back Bay Fens.
+  - Answer: Boston's founding (1630), the Cherokee people forced to leave (1838), the Back Bay Fens (1878).
+  - Wrong: The Fens, the Cherokee move, Boston. (error x, order of events reversed)
 
 ## Day 123
 

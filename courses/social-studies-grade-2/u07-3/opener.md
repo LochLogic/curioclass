@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Three days, 88 to 90, of 35 minutes. Day 88 teaches the step from a list of facts to a claim: one answer to the big question, two facts from named sources, and a "because" that links them. The model is Japan, using only the three facts taught on day 82 and one reason said aloud as thinking. Day 89 drafts the report (the map with its key, a fact and sticker in each of three boxes, and the claim card) and the first fifteen children take a one-minute turn at the shared device. Day 90 finishes the report, practices presenting it in pairs, and the other fifteen take their turn. Completed claim examples come off the wall on day 89; only the blank frame stays.
+Three days, 88 to 90, of 35 minutes. Day 88 teaches the step from a list of facts to a claim: one answer to the big question, two facts from named sources, and a "because" that links them. The model is Japan, using only the three facts taught on day 82 and one reason said aloud as thinking. Day 89 drafts the report (the map with its key, a fact and sticker in each of three boxes, and the claim card) and seven children take a turn of about 2.5 minutes at the shared device. Day 90 finishes the report, practices presenting it in pairs, and nine more take their turn. The other fourteen direct their first entry at their day 91 showing (7.4); for them it is practice, and a second short turn on day 92, before scoring, is the entry scored for item 4. Completed claim examples come off the wall on day 89; only the blank frame stays.
 
 ## How the days run
 

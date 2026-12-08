@@ -11,7 +11,7 @@ Print "made up, for practice" on invented cards. Read each line aloud once.
 
 ## Repair (W from day 116)
 
-A fresh made-up port record, Pike Cove: a long beach, a market and a boat yard. Connect harbor, labor and trade.
+A fresh made-up port record, Quill Cove: a tidal creek, a net loft and a Saturday market. Fill the three blanks: creek, loft, market. Connect harbor, labor and trade.
 
 ## Retrieval
 

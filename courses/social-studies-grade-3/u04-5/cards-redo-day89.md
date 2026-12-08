@@ -3,7 +3,7 @@ piece: story
 course: social-studies-grade-3
 unit: 4.5
 version: draft, not yet taught
-credit: ours; the Language Card and the Pair Card use the Mashpee Wampanoag Tribe's own home page and the Cherokee Nation's History page in our words (sources.csv U4X, U4K)
+credit: ours; the Language Card and the Pair Card use the Mashpee Wampanoag Tribe's own home page and the Penobscot Nation's own pages in our words (sources.csv U4X, U4A, U4D)
 ---
 # Fresh redo cards, day 89
 
@@ -13,7 +13,7 @@ Made up, for practice, unless a card names a nation's own page. Print "made up, 
 
 **Card 1. The Mashpee Wampanoag Tribe.** The Mashpee Wampanoag Tribe is also called the People of the First Light. Its people have lived in what is now Massachusetts and eastern Rhode Island for more than 12,000 years. The Tribe's office is in Mashpee, Massachusetts. The Tribe runs a Language department. It holds a weekly lunch and language event. Source: the Tribe's own website. The page lists a Tribal Council.
 
-**Card 2. The Cherokee Nation.** The Cherokee Nation once held a large territory across much of the Southeast. Today the Cherokee Nation uses its treaty rights and its own authority over the Cherokee Nation Reservation in eastern Oklahoma. Source: the Cherokee Nation's own page.
+**Card 2. The Penobscot Nation.** The Penobscot Nation's own pages call the Penobscot River the heart of Penobscot culture. For thousands of years the Penobscots have relied on the rivers of Maine for food, drinking water and travel. Today the Nation has a Chief and a Council, and its offices are at Indian Island, Maine. Source: the Penobscot Nation's own pages.
 
 Ask: Pair Card. Name one way the two homelands differ.
 Ask: Pair Card. Name one way one nation governs itself today.

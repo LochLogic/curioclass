@@ -28,6 +28,8 @@ Summaries; Easton mediates leaders' complaints.
 
 ![Assessment map](map-assessment.svg)
 
+Colony 2 has two separate parts on the map; both parts are labeled 2.
+
 | Name bank |
 |---|
 | Connecticut |
@@ -45,7 +47,7 @@ Summaries; Easton mediates leaders' complaints.
 | Virginia |
 
 
-New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco.
+New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco and rice.
 Tobacco must mature before frost.
 
 | Labor word bank |
@@ -57,10 +59,10 @@ Tobacco must mature before frost.
 
 | Meanings box |
 |---|
-| A. people who agreed to serve a master for a set number of years, often to repay their passage |
+| A. people who served a master for a set number of years, often to repay their passage |
 | B. relatives working their own farm or shop |
 | C. people held as property and forced to work without pay, for life |
 | D. workers paid money for each day or week of work |
 
-Open circle: enslaved labor. Symbols show presence.
+Map key. Crops: star, oats; plus, wheat; filled leaf, tobacco; three bars, rice. Labor: open square, family labor; open diamond, wage labor; open triangle, bound term labor; open circle, enslaved labor. Each region's footprints show its crops and all four labor symbols. Symbols show presence.
 

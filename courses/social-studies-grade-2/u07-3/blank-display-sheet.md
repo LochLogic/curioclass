@@ -7,7 +7,9 @@ credit: ours
 ---
 # Display sheet (the paper twin of the offline display)
 
-One prepared offline page with four boxes, for a child to direct an adult to fill. No account, no network, no upload.
+One prepared offline page with a name box and four boxes, for a child to direct an adult to fill. No account, no network, no upload.
+
+**My name:** [box]
 
 **My claim:** [box]
 

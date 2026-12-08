@@ -732,7 +732,7 @@ s07-X86,The token is on the chair.,,,I,the made thing taken for the resource
 s07-X86b,The chair is the resource.,,,I,the made thing taken for the resource
 s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
-s07-X88,The token is on the first card.,,,D,a fact taken for a claim
+s07-X88,The river matters because boats carry vegetables to town and the river is long.,,,D,a fact that says nothing about living there
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
 s07-X89,The token is on the border.,,,H,a decoration taken for a source label
 s07-X89b,My country has a flag.,,,D,a fact with no answer to the big question
@@ -766,7 +766,7 @@ s07-E16,I just wrote it.,,,H,attribution missing
 s07-E17,"Only the facts are said, with no claim.",,,D,facts said with no claim
 s07-E18,The page says there is a river.,,,D,the fact repeated with no link to the claim
 s07-E19,I watched Mo's screen.,,,F,watching another child taken for a digital entry
-s07-X88,The token is on card 1.,,,D,a fact taken for a claim
+s07-X88,The river matters because the river is long and children fish in the river for supper.,,,D,a fact that says nothing about living there
 s07-X90,The token is on panel 1.,,,D,a title and a drawing taken for an answer
 s07-P82-1,It is another question.,,,A,"a question counted as helping for being a question, with no link to how people live"
 s07-P82-2,A drawing of the flag.,,,A,"a flag drawn, which does not ask about land, work or people"

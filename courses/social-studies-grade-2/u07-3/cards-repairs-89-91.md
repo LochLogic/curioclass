@@ -15,7 +15,7 @@ A card for Birchwood (invented): "A well. A pond. A school." Link two details to
 
 ## Day 90: H (add the label)
 
-Three unlabeled facts on small cards: "Roads here are narrow." "A school stands by the pond." "Fish are sold at the dock." Add a label to each: page name and who made it.
+Three unlabeled facts on small cards: "Roads here are narrow." "A school stands by the pond." "Fish are sold at the dock." Beside them, the page they came from: "Pond Town Page, made by Curio Class" (invented for practice), holding all three sentences. Find each fact on the page, then add its label to each card: page name and who made it. A label is copied from the page, never made up.
 
 ## Day 91: F (direct your own entry)
 
