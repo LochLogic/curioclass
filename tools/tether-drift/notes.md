@@ -1,9 +1,7 @@
-# Tether Drift
+Tether Drift is a lantern-swinging arcade puzzle game: guide a firefly across moonlit skies by latching onto hanging lanterns, swinging in a circle, and letting go at the right moment to glide straight into the moon blossom. Kids can play through 10 handcrafted levels across three chapters, collect up to three stars per level, or build their own lantern courses in Sandbox mode.
 
-- **What it is:** a Recess game, not ready (Cory, 2026-11-24). A side project, finished when Recess work resumes
-  (later.csv L112). Not in data/recess.json and not on the site.
-- **Stage:** Build, not yet self-checked (consolidation step 1, 2026-11-24). No tool.json, src.html or bundle yet.
-- **Origin:** built in Google Antigravity as a single file (its title still says "Curio Class Curiosities") and left in
-  S:\CurioClass-agy. source/tether-drift.html is that file untouched (hash-checked copy); the original goes to the
-  archive in consolidation step 3.
-- **Safety scan:** clean (check_safety.scan, 2026-11-24).
+**Things to notice together.** When the firefly lets go of a lantern, it does not curve anymore; it flies straight along the direction it was moving at the moment of release (the tangent to the circle). From level 7 onward, reeling in the tether pulls the firefly closer to the lantern and makes it spin faster, the same way a figure skater speeds up when pulling their arms in. Shorter swings and faster speeds also pull harder on the tether, so waiting too long can snap the cord.
+
+**How to play.** Click, tap, or hold Space to latch onto the nearest lantern in range; release to glide straight along the dotted arrow. From level 7 onward (and in Sandbox), hold Up arrow, W, or the on-screen Reel In button while tethered to pull closer and gain speed. Press Z or tap Undo to step back to your last swing, R or Retry for an instant restart, and M or the speaker button to toggle sound.
+
+**Good to know.** It works offline with a mouse, keyboard, or touch screen on Chromebooks, tablets, and phones. Stars, cleared levels, sound and motion preferences, and the local top-10 best-scores board (with three-letter initials only) stay on the device in local storage; nothing is sent anywhere, and there are no ads, accounts, or tracking. Reduced motion follows your device setting by default and can be toggled with the Motion button, stopping screen shake, twinkling, swaying, and particle bursts while keeping gameplay and sound unchanged.
