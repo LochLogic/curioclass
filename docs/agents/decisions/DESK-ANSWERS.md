@@ -2659,6 +2659,12 @@ card (q-ss-sections) the same day; where both asked, the social studies card's a
 - The 16 "close now" items close. The 19 workable parked rows are worked serially, overdue reads first (L68, L104),
   then L158 before non-core unit plans, then the rest. L52, L55 and L183 are done now unless there is a good reason
   to wait. L89: she reads the row on its own Desk card (q-closeout-6).
+- Health K body names (L89, card q-closeout-6): the row reads right as written (penis, vulva, breasts and bottom said
+  once, plainly, words only; the teacher note; the family note's promise of a preview and a quiet opt-out). Lemay reads
+  the family note when health K unit 1 writes it.
+- Housekeeping (q-closeout-3), done 2026-12-08: issue #4 closed with thanks. The two rescue branches
+  (lead/ss4-u03-keyread-rescue, lead/sci4-u03-keyread-rescue) hold no commit main lacks (0 ahead), so they have no
+  value; the cloud cannot delete branches, so Lemay deletes them on GitHub.
 - John Smith map U5AK: public domain with the license noted; credit the Leventhal Center; any printed crop names the
   1635 printing.
 - Grade 3 day 159 packet B: the 2018 NPS photo of the Hayden House, chosen on the SS sections card (PR 686, confirmed
