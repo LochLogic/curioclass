@@ -16,3 +16,5 @@ The teacher says it once: "Sovereignty is a nation's right to govern itself." Na
 **Our town and our state.** The teacher uses the class's unit 2 cards.
 
 The table compares four governments: who leads, who decides, who it speaks for. Do not impose a pattern. The class says what each page says.
+
+<!-- keyread: choices s04-P84a (each answer is a line children choose among or quote; nothing marks it) -->

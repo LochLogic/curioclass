@@ -9,4 +9,13 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-149.md.
 
-- E149: a question about the neighbors' action, such as "How did the neighbors keep the library open?" Not one about looks or a name, like A or B (P).
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 149
+
+- **E149** asks: Reading Room Card. Write a better question, one about what the neighbors did.
+  - Answer: A question about the neighbors' action, such as "How did the neighbors keep the library open?"
+  - Wrong: A, what color did the neighbors paint the hall? (error P, a question about looks is taken as a question about action)
+  - Wrong: B, what was the first name of the neighbor who led the group? (error P, a question about a name is taken as a question about action)
+
+<!-- end keys -->

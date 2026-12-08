@@ -22,3 +22,5 @@ Print "made up, for practice" on every card. Every card here is invented and use
 - N. A 1800 rule raises the ferry fee. Mina rides the ferry; Jo is its captain. Ask: who cares about the rule, and why?
 - H and M. A well was used from 1795 to 1830. A pump was added in 1815. Draw both bands to scale and say when both were used.
 - R. In made-up Cedar State's plan, one clause says all power belongs to the people. Another says adults who own land may elect the council. Ask: where does power come from, and who may elect? Are those the same question?
+
+<!-- keyread: choices s02-T41b (each answer is a line children choose among or quote; nothing marks it) -->

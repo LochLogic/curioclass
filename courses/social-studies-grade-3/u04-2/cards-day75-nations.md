@@ -16,3 +16,5 @@ Teacher reads each card aloud twice with its credit. Each nation is named by its
 **Card 3. The Wampanoag Tribe of Gay Head (Aquinnah).** The Wampanoag Tribe of Gay Head (Aquinnah) is on the island of Noepe. Many people call the island Martha's Vineyard. Wampanoag ancestors have lived at Aquinnah and across Noepe for at least 10,000 years. The Tribe's lands today are at the southwestern end of the island. Credit: the Tribe's own page.
 
 Nations: Penobscot, Narragansett, Wampanoag. States: Maine, Rhode Island, Massachusetts.
+
+<!-- keyread: choices s04-P75d (each answer is a line children choose among or quote; nothing marks it) -->

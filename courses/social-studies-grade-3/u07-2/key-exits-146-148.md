@@ -9,9 +9,35 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-146-148.md. Marking: shown, shown with help, not yet seen.
 
-- E146: earlier; she says she was a girl, and the recording came later. Not "in 2015" (N).
-- E146b: an open question about her memory, such as "What was skating on the pond like?" Not a yes or no question such as "Did you skate?"
-- E147: what the procession meant to the people in it. Not "it shows everyone believes the same thing" (D).
-- E147b: no; only the people in the picture. Not "yes, everyone was there" (D).
-- E148: 1920 to 1935. Not "1905 to 1950" (K).
-- E148b: changed, horse trams gave way to electric trams; stayed, trams ran the whole time. Not "nothing changed" (K).
+For E146b, a yes or no question such as "Did you skate?" is not yet an open question.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 146
+
+- **E146** asks: Interview Dates Card. Was the skating in 2015 or earlier?
+  - Answer: Earlier. She says she was a girl; the recording came later.
+  - Wrong: In 2015, because that is the date. (error N, the recording date is taken as the date remembered)
+- **E146b** asks: Interview Dates Card. Write one open question to ask her next about the pond.
+  - Answer: An open question about her memory, not a yes or no one, such as "What was skating on the pond like?"
+  - Wrong: Yes, every child skated there. (error D, one memory is taken to be everyone's)
+
+## Day 147
+
+- **E147** asks: Procession Card. What does the photograph need the community's own account to explain?
+  - Answer: What the procession meant to the people in it, such as why they walked or what the banners meant.
+  - Wrong: It shows everyone in town believes the same thing. (error D, one image is taken to show everyone's beliefs)
+- **E147b** asks: Procession Card. Does it show that everyone in town joined?
+  - Answer: No. It shows only the people in the picture.
+  - Wrong: Yes, everyone was there. (error D, one image is taken to show everyone)
+
+## Day 148
+
+- **E148** asks: Strip Card. In which years did both trams run?
+  - Answer: 1920 to 1935.
+  - Wrong: 1905 to 1950. (error K, the two bands are merged into one long run)
+- **E148b** asks: Strip Card. Write one thing that changed and one that stayed.
+  - Answer: Changed: horse trams gave way to electric trams. Stayed: trams ran the whole time.
+  - Wrong: Yes, the electric tram took its place. (error K, a new development is taken to end the older one at once)
+
+<!-- end keys -->

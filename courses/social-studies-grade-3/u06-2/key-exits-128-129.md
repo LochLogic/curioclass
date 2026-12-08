@@ -9,7 +9,27 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-128-129.md. Marking: shown, shown with help, not yet seen.
 
-- E128: decides cases. Not "makes laws" because the judge writes the law (K).
-- E128b: the courts; "judges" also counts. Not "the President" (K).
-- E129: people may practice their religion without Congress stopping them. No child is asked what they believe. Not "the government can pick one faith to give rights to" (O).
-- E129b: it lists a right. Not "it sets up Congress" or "it explains independence" (E).
+For E129, no child is asked what they believe.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 128
+
+- **E128** asks: Kestrel Isle Card. Which job is it: makes laws, carries out laws or decides cases?
+  - Answer: Decides cases.
+  - Wrong: Makes laws, because the judge writes the law. (error K, one person is taken to do every job of government)
+- **E128b** asks: Kestrel Isle Card. In our national plan, who does that job?
+  - Answer: The courts (judges).
+  - Wrong: The President. (error K, the President is taken to make every decision for the courts)
+
+## Day 129
+
+- **E129** asks: Phrase Card. What does this phrase protect?
+  - Answer: People may practice their religion without Congress stopping them.
+  - Wrong: The government can pick one faith to give rights to. (error O, a right is taken to be a gift the government can direct)
+- **E129b** asks: Phrase Card. Does it set up Congress, list a right or explain independence?
+  - Answer: It lists a right.
+  - Wrong: It sets up Congress. (error E, the Bill of Rights is taken to do the Constitution's job)
+  - Wrong: It explains independence. (error E, the Bill of Rights is taken to do the Declaration's job)
+
+<!-- end keys -->

@@ -58,7 +58,7 @@ Task 8 uses this card.
 Task 8. Could the colonists and the Native nations have shared the land?
 Ask: Write a claim.
 Ask: Give one detail from A and one from B.
-Ask: Name both sources and say how each supports your claim.
+Ask: For each of your two sources, write its name and how it supports your claim.
 Ask: How did a supporting question help you answer the big question?
 
 Check that every task has an answer. Hand in the sheet and the folder.

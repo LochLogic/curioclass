@@ -19,7 +19,7 @@ Which pays more? ______________ How much more, for the same $100 and the same ye
 
 Interest is ______________________
 
-Revise your day 49 record: Who else needs an answer, and why?
+Revise your day 49 record: Why would a group beyond our class need an answer? Name the group.
 
 Revise your day 50 record: How could people mean "needs" in two ways?
 

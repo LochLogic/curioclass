@@ -64,5 +64,5 @@ Day 66 record: keep your revised sheet here. Your teacher scores the work you al
 Which offer pays more?
 Same $100, same year. How much more does the better offer pay?
 Day 66 sheet. What is interest?
-Day 49 record, revised. Who else needs an answer, and why?
+Day 49 record, revised. Why would a group beyond our class need an answer? Name the group.
 Day 50 record, revised. Name two things people could mean by "needs", with a reason for each.

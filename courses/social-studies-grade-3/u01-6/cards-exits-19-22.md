@@ -30,3 +30,5 @@ A fresh bar map with two marked places five bars apart. Ask: how many whole bars
 Invented. A map of a farm with a barn, a well on the lower side of the page from the barn, and a north arrow that points to the left edge. Ask: which way is the well from the barn? Use the arrow.
 
 The teacher key is in key-exits-19-22.md, a separate piece. Do not give it to children.
+
+<!-- keyread: choices s01-E19b (each answer is a line children choose among or quote; nothing marks it) -->

@@ -43,7 +43,7 @@ Q4. Name one thing you could do alone.
 
 Q4b. Name one thing a group could do.
 
-Q4c. Say a likely result of one action, and why.
+Q4c. Say one action's likely result, with its reason.
 
 ## Packet E (made up, for practice)
 

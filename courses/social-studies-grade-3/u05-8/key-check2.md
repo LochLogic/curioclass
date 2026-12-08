@@ -10,14 +10,57 @@ credit: ours
 Teacher only. Keep apart from packet-check2.md. Score each part once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part by name (sources, timeline, treaty, claim), not a total. Spelling and handwriting are not scored.
 
 - Day 122 read-aloud notes. Primary means made at the time by someone who was there; secondary means made later by someone telling about it. A source is primary or secondary for a question by when it was made and by whom, not by how old it is.
-- E1: primary. E1d: written in 1926 by the builder, who was there. Not "it is old".
-- E1b: secondary. E1e: written in 2021, long after. Not "it is about the bridge".
-- E1c: any question the page could help answer, such as who helped build the bridge or why it was built.
-- E2: the 1920s. E2b: the 1800s, the nineteenth century. E2c: founding, bridge, library.
 - Day 123 read-aloud notes. A treaty is an agreement between nations. Cede means give up. The nation is named by its own name, the Makah Tribe, and it lives at Neah Bay today. Say plainly that Source A is our wording of the 1855 treaty and Source B is our wording of the Makah Tribe's own page.
-- E3: land, their rights to land. Not "whaling rights", which they kept.
-- E3b: to fish and to hunt whales and seals at their usual places. Not a right to make laws.
-- E3c: Makah ways of life. A child may say how this changed Makah life, in the card's words.
-- E4: a claim that answers: they kept the right to fish and to hunt whales and seals at their usual places. Not "I like whales".
-- E4b: a detail from Source A, the right to fish and hunt whales and seals at usual places. Not "the treaty is old".
-- E4c: a detail from Source B, that the Makah made the treaty to keep whaling rights, or to protect their people's health, education and welfare. Not a detail from Source A only.
+- For E3c, a child may say how this changed Makah life, in the card's words.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 122
+
+- **E1** asks: Source A. Is it primary or secondary for the bridge question?
+  - Answer: Primary.
+  - Wrong: Secondary. (error x, a source taken as secondary by its age)
+- **E1d** asks: Source A, the bridge. Write why you chose that.
+  - Answer: The builder wrote it in 1926, when the bridge was built.
+  - Wrong: It is old. (error x, old taken to mean secondary instead of when it was made)
+- **E1b** asks: Source B. Is it primary or secondary for the bridge question?
+  - Answer: Secondary.
+  - Wrong: Primary. (error x, a source about the topic taken as primary whatever its date)
+- **E1e** asks: Source B, the bridge. Write why you chose that.
+  - Answer: The museum wrote it in 2021, long after the bridge was built.
+  - Wrong: It is about the bridge. (error x, a source about the topic taken as primary whatever its date)
+- **E1c** asks: Write one question you could ask Source A.
+  - Answer: Any question the diary page could help answer, such as who helped build the bridge or why it was built.
+  - Wrong: The bridge is nice. (error x, a statement given instead of a question)
+- **E2** asks: Timeline Card. Which decade did the bridge open?
+  - Answer: The 1920s.
+  - Wrong: The 1900s. (error x, decade and century mixed)
+- **E2b** asks: In which century was Lantern Bay founded?
+  - Answer: The 1800s (the nineteenth century).
+  - Wrong: The 1900s. (error x, century named from the year digits, 1887 taken as 1900s)
+- **E2c** asks: Write the founding, the bridge and the library in order, earliest first.
+  - Answer: Founding (1887), bridge (1926), library (1958).
+  - Wrong: Library, bridge, founding. (error x, order of events reversed)
+
+## Day 123
+
+- **E3** asks: Source A. What did the Makah give up in the treaty?
+  - Answer: Their rights to land; the United States agreed to pay for it.
+  - Wrong: Their whaling rights. (error x, what was kept named as what was given up)
+- **E3b** asks: Source A. What right did the Makah keep?
+  - Answer: The right to fish and to hunt whales and seals at their usual places.
+  - Wrong: To make laws for the United States. (error x, a right not in the source)
+- **E3c** asks: Source B. What did agents, missionaries and teachers try to change?
+  - Answer: Makah ways of life.
+  - Wrong: The weather. (error x, a fact not in the source)
+- **E4** asks: Write a claim: what did the Makah want to keep in the treaty?
+  - Answer: They kept the right to fish and to hunt whales and seals at their usual places.
+  - Wrong: I like whales. (error x, a liking given as a claim)
+- **E4b** asks: Name one detail from Source A that supports your claim.
+  - Answer: The treaty says the Makah keep the right to fish and hunt whales and seals at their usual places.
+  - Wrong: The treaty is old. (error x, a detail that does not support the claim)
+- **E4c** asks: Name one detail from Source B that supports your claim.
+  - Answer: The Makah made the treaty to keep their whaling rights.
+  - Wrong: Congress agreed in 1859. (error x, a detail that does not support the claim)
+
+<!-- end keys -->

@@ -9,8 +9,40 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-83-85.md); never hand to children.
 
-- Day 83, ask 1: In the Nation's Homeland unit, students study maps with place names in Penobscot and learn what they mean, then use what they learn to find their way along the river. Not "every nation shared the same thing" (G); not "Native peoples gave nothing useful" (U); not "they shared names long ago, and that is all" (O). Ask 2: The Penobscot Nation's own curriculum page.
-- Day 84, ask 1: Its leaders spoke for the people to state officials. Not "a tribal government is a town department" (F). Ask 2: two separate governments that meet and speak with each other, government to government. Not "the tribe is part of the state" (F).
-- Day 85, ask 1: A question about the boats, such as why more boats were at the dock later. Not a question about which picture is prettier (Q); not "I asked why, so I know why" (E). Ask 2: The photograph (the dates, 2 May and 4 May, are a plus). Neither proves why.
+On day 85, neither record proves why more boats came.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 83
+
+- **E83** asks: Contribution Card. What contribution does the Nation's page document?
+  - Answer: Sharing Penobscot place names and meanings in its school lessons, so students learn to find their way along the river.
+  - Wrong: All nations shared the same things. (error G, contributions treated as belonging to every nation)
+  - Wrong: Native peoples shared nothing, so no source. (error U, contributions denied)
+  - Wrong: They shared names long ago, and that is all. (error O, a contribution taken to be past only)
+- **E83b** asks: Contribution Card. Name the source that shows it.
+  - Answer: The Penobscot Nation's own curriculum page.
+  - Wrong: A book. (error G, no source named from the card)
+
+## Day 84
+
+- **E84** asks: Eastern Band Notice. What shows the Eastern Band is acting as a government?
+  - Answer: Its leaders speak for its people to state officials.
+  - Wrong: It is a department of the town or state. (error F, a tribal government taken for a town department)
+- **E84b** asks: Eastern Band Notice. How do the Eastern Band and North Carolina's state government work with each other?
+  - Answer: They are separate governments that meet and speak with each other; the tribe's leaders speak for their own people, government to government.
+  - Wrong: Yes, a law changed. (error x, a claim the notice does not support)
+
+## Day 85
+
+- **E85** asks: Boat Photo and Harbor Note, invented. Ask one question about both sources.
+  - Answer: A question about the boats, such as why more boats were at the dock later.
+  - Wrong: Which picture is prettier? (error Q, a question about looks alone)
+  - Wrong: I asked why, so I know why. (error E, asking taken as corroborating without comparing the evidence)
+- **E85b** asks: Boat Photo and Harbor Note. Which came first, the photograph or the note?
+  - Answer: The photograph, dated 2 May, shows two boats before the note, dated 4 May, counts five.
+  - Wrong: The note came first, because it counts more boats. (error x, the note taken as earlier because it holds more boats)
+
+<!-- end keys -->
 
 Marking: shown, shown with help, or not yet seen. The day 83 written task (two cards and one sentence) is read with the key. The day 85 written feedback is returned before day 86 where possible.

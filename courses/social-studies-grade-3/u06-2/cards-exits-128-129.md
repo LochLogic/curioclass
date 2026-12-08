@@ -26,3 +26,5 @@ Words to know: prohibiting means stopping. Exercise here means to practice or li
 Ask 1: Phrase Card. What does this phrase protect?
 
 Ask 2: Phrase Card. Does it set up Congress, list a right or explain independence?
+
+<!-- keyread: choices s02-T41b (each answer is a line children choose among or quote; nothing marks it) -->

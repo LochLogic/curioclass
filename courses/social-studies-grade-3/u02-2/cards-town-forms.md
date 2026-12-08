@@ -20,3 +20,5 @@ City of Boulder website, read 2026-11-21. Boulder has a council-manager form of 
 ## Card 3: Lexington, Massachusetts (Select Board and Town Meeting)
 
 Town of Lexington website, read 2026-11-21. An elected five-member Select Board makes policy and oversees the town. A full-time Town Manager, appointed by the Select Board, runs daily work. About 200 elected members of the Town Meeting appropriate funds and revise bylaws.
+
+<!-- keyread: choices s02-P29e (each answer is a line children choose among or quote; nothing marks it) -->

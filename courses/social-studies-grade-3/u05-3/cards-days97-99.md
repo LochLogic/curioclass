@@ -82,3 +82,5 @@ Paper 1, by the library staff, says the reading room should stay silent. Paper 2
 ## Board
 
 Add "two sides, two papers" to the question board.
+
+<!-- keyread: choices s05-P97e (each answer is a line children choose among or quote; nothing marks it) -->

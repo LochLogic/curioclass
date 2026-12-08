@@ -9,6 +9,33 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-53-55.md); never hand to children.
 
-- Day 53, ask 1: She sells the pumpkins for money and pays the bootmaker. Not "money means nobody gives anything up" (B). Ask 2: No. It is kept in the jar; the club gave up spending it now. Not "it disappeared" (AD).
-- Day 54, ask 1: The pears: $7 less $3 leaves $4. The stew leaves $12 less $9, which is $3. Not "stew, because it sells for more" (M). Ask 2: the pears, which leave $1 more after costs; hoping for profit, she picks what leaves more. Not "the stew, because it sells for $12" (F).
-- Day 55, ask 1: A service: work done for someone. Not "a good". Ask 2: The workbench: equipment people made; the repairer uses it to fix clocks. Not "the skill" (a skill is human).
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 53
+
+- **E53** asks: Farmer Card, invented. How can money help her get the boots?
+  - Answer: She sells the pumpkins for money and pays the bootmaker.
+  - Wrong: Money makes the boots free. (error B, money taken to mean nobody gives anything up)
+- **E53b** asks: Savings Card, invented. A club saves $30 in a jar. Is it gone?
+  - Answer: No. It is kept in the jar; the club gave up spending it now.
+  - Wrong: Yes, it disappeared. (error AD, saved money taken to be gone)
+
+## Day 54
+
+- **E54** asks: Market Card, invented. Which leaves more money after costs, stew or pears?
+  - Answer: The pears: $7 less $3 leaves $4. The stew leaves $12 less $9, which is $3.
+  - Wrong: The stew, because it sells for $12. (error M, the highest sale price taken to give the best result)
+- **E54b** asks: Market Card. She wants to keep the most money after costs from one sale. Write which one she would sell, and the reason.
+  - Answer: The pears, because they leave $4 after costs and the stew leaves $3; hoping for profit, she picks what leaves more.
+  - Wrong: $12. (error F, sales taken as profit; costs left out)
+
+## Day 55
+
+- **E55** asks: Clock Repair Card, invented. Is clock repair a good or a service?
+  - Answer: A service: work done for someone.
+  - Wrong: A good. (error V, a good and a service taken as the same kind of output)
+- **E55b** asks: Clock Repair Card. Which is the capital resource: the skill or the workbench?
+  - Answer: The workbench: equipment people made; the repairer uses it to fix clocks.
+  - Wrong: The skill. (error x, an answer that misses the point of the item (no register letter fits))
+
+<!-- end keys -->

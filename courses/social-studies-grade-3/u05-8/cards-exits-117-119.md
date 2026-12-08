@@ -35,7 +35,9 @@ Passage B. Made up. A poster for Gull Harbor says: Visit our calm bay! A town lo
 Passage C. Made up. A flood washed out a bridge in a valley town. The town voted to build a ferry. The ferry owner then raised the fare.
 Passage D. Made up. A church book of 1700 lists: Edith, free. Tom, enslaved by a merchant. Hal, a servant for seven years. The book lists only those baptized.
 
+<!-- item: s05-E121 -->
 Ask 1: Fresh Passage. A missed idea is marked. Fix your answer with evidence.
+<!-- item: s05-E121b -->
 Ask 2: Fresh Passage. Write in your own words why the fix is right.
 
 The keys are in key-exits-117-121.md. Do not give them to children.

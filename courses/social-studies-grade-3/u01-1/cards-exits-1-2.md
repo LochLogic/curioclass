@@ -22,3 +22,5 @@ The class wants to put a bike rack at the school. The class says: "We want the r
 Ask: Who besides students might care where the rack goes? Why might that person or group care? Which word in "the best spot" could two people read two ways?
 
 The teacher key is in key-exits-1-2.md, a separate piece. Do not give it to children.
+
+<!-- keyread: choices s01-E1 (each answer is a line children choose among or quote; nothing marks it) -->
