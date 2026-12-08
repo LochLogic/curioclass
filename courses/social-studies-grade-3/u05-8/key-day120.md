@@ -41,10 +41,10 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
   - Answer: Some Black people were free, like Zipporah Potter Atkins, who bought a house in 1670.
   - Wrong: All Africans were enslaved. (error R, every person of African descent is taken to be enslaved)
 - **Q6** asks: Dossier A, Port X caption. Why did Port X grow around a harbor?
-  - Answer: Sheltered water let ships load, and work and trade gathered there.
+  - Answer: Its deep, sheltered water let ships load at its docks, and shipwrights and traders worked there.
   - Wrong: The water alone built it. (error W, water is taken to explain port growth by itself)
 - **Q6b** asks: Dossier A, Port Y caption. Why did Port Y grow around a harbor?
-  - Answer: Sheltered water let ships load, and work and trade gathered there.
+  - Answer: Its sheltered river mouth let ships load at its quay, and net makers and sellers worked there.
   - Wrong: The harbor alone made the town. (error W, water is taken to explain port growth by itself)
 - **Q7** asks: Trade diagram, made up. What happened to people on the Port N to Port O leg?
   - Answer: Traders carried people by force and sold them at Port O.

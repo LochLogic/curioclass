@@ -17,7 +17,7 @@ For E158b, a so line is one such added line.
 
 - **E158** asks: Name one rubric criterion you worked on when you changed your work.
   - Answer: A named criterion, such as a reason that joins an action to a change.
-  - Wrong: I left it as it was. (error E, a biography with no action-to-change link is left as it was)
+  - Wrong: I left it as it was. (error x, no criterion named: the child says the work was left unchanged)
 - **E158b** asks: Write the change you made.
   - Answer: The new line or detail the child added.
   - Wrong: The claim still names two sources and no details. (error I, a claim with source titles and no details is left as it was)

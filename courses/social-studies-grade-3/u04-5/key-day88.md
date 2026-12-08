@@ -28,10 +28,10 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
   - Wrong: Cherokee, Navajo and Maine. (error S, far-away worked nations given for regional ones)
 - **Q3** asks: Record A. Circle the Gull Bay town land.
   - Answer: The shaded area around the bay.
-  - Wrong: The state border. (error B, the state border taken as the homeland edge)
+  - Wrong: The state border. (error B, the state border taken as the edge of the shaded town land (the area mark read as a line))
 - **Q3b** asks: Record A. Circle where the town has its offices today.
   - Answer: The square, the town hall.
-  - Wrong: All the shading around the bay. (error T, today's place taken to cover the whole homeland)
+  - Wrong: All the shading around the bay. (error T, the one-place town hall mark taken to cover all the shaded town land)
 - **Q4** asks: Record C. In which season do people use the sugar camp?
   - Answer: Spring.
   - Wrong: Winter. (error x, a season the record does not give)
@@ -74,7 +74,7 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
   - Wrong: Because it is long. (error x, an answer that misses the point of the item (no register letter fits))
 - **Q8** asks: Records B and D. How have Native nations shaped places in the past and today? Write one claim that fits both records.
   - Answer: A claim that fits both places and addresses the past and today, such as Native nations shaped places by making agreements and shape them today by helping people.
-  - Wrong: A and B prove my answer. (error H, a claim with no relevant detail)
+  - Wrong: B and D prove my answer. (error H, a claim with no relevant detail)
 - **Q8b** asks: Record D. Give one detail from D that supports the part of your claim about the past.
   - Answer: A detail from D, such as the treaty was made at the Falls of Wolf River in 1854, or the tribe made seven treaties in the 1800s.
   - Wrong: The title of D. (error H, a title only, no detail)

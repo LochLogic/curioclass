@@ -666,8 +666,8 @@ s04-Q1,Both are gone.,,,K,nations taken to be gone
 s04-Q1b,The town runs it.,,,F,a tribal government taken for a town department
 s04-Q2,"Maine, Rhode Island and Massachusetts.",,,A,state names given for nations
 s04-Q2,"Cherokee, Navajo and Maine.",,,S,far-away worked nations given for regional ones
-s04-Q3,The state border.,,,B,the state border taken as the homeland edge
-s04-Q3b,All the shading around the bay.,,,T,today's place taken to cover the whole homeland
+s04-Q3,The state border.,,,B,the state border taken as the edge of the shaded town land (the area mark read as a line)
+s04-Q3b,All the shading around the bay.,,,T,the one-place town hall mark taken to cover all the shaded town land
 s04-Q4,Winter.,,,x,a season the record does not give
 s04-Q4b,There is a creek.,,,L,a feature listed with no activity
 s04-Q4b,Only the creek decided.,,,C,the feature alone taken to decide the place
@@ -684,7 +684,7 @@ s04-Q7c,Because it must be true.,,,M,primary taken to mean always true
 s04-Q7d,Which page looks nicer?,,,Q,a question about looks alone
 s04-Q7e,"Primary, because it is online.",,,D,format taken as the reason for primary
 s04-Q7f,Because it is long.,,,x,an answer that misses the point of the item (no register letter fits)
-s04-Q8,A and B prove my answer.,,,H,a claim with no relevant detail
+s04-Q8,B and D prove my answer.,,,H,a claim with no relevant detail
 s04-Q8b,The title of D.,,,H,"a title only, no detail"
 s04-Q8c,A second detail from D.,,,V,two details from one source counted as two sources
 s04-Q9,Only the teacher.,,,R,only the teacher is named; no other group needs the answer
@@ -1057,7 +1057,7 @@ s07-E149,"B, what was the first name of the neighbor who led the group?",,,P,a q
 s07-E153,A group poster will fix the whole problem.,,,G,one action is taken to solve the whole problem
 s07-E153b,I could stand in the shade by myself.,,,x,"one person alone is named, not a group"
 s07-P153d,The group will win because we want it.,,,L,a wish is taken for a result
-s07-E158,I left it as it was.,,,E,a biography with no action-to-change link is left as it was
+s07-E158,I left it as it was.,,,x,no criterion named: the child says the work was left unchanged
 s07-E158b,The claim still names two sources and no details.,,,I,a claim with source titles and no details is left as it was
 s07-P158d,"We finished, so it worked.",,,M,finishing is taken as proof of impact
 s07-E160,The library replaced the bus route in 1940.,,,K,a new development is taken to end the older one
