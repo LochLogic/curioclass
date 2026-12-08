@@ -27,3 +27,5 @@ Underline each teller on its own line.
 Do not rank accounts as a test of anyone's beliefs.
 
 Sources: 42C, 42D, 47A. Secular original summaries only.
+
+<!-- keyread: choices s03-P47-3 s03-P48-R s03-P53 (each answer is a line children choose among or quote; nothing marks it) -->

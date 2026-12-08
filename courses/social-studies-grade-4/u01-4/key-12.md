@@ -11,38 +11,36 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P12-R
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-County lies inside the example state. Cherokee Nation governs today and need not be an independent country.
+## Day 12
 
-Look for: Accept the correction matching the assigned record; never put nation on the containment ladder.
+- **P12-R** asks: Repair one record using its reference.
+  - Answer: County lies inside the example state. Cherokee Nation governs today and need not be an independent country.
+  - Wrong: The county contains the state. (error E, Accept equivalent supported wording. Accept the correction matching the assigned record; never put nation on the containment ladder)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Cherokee Nation has no government today. (error F, The printed reference describes present government)
+  - Wrong: Every nation must be an independent country. (error L, Self-government does not require independent-country status)
+- **P12-1** asks: Circle both zero lines. Shade cell D2 on the letter grid.
+  - Answer: Equator and prime meridian circled; column D, row 2 shaded.
+  - Wrong: Prime meridian is the only zero line. (error P, Accept equivalent supported wording. Zero lines are equator and prime meridian)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **K12-1** asks: Read star A: latitude first, then longitude.
+  - Answer: 10 degrees north, 70 degrees west.
+  - Wrong: 70 degrees west, 10 degrees north. (error G, Accept equivalent supported wording. Follow A horizontally to its latitude label: 10 degrees north)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P12-2** asks: Read stars B and C: latitude first, then longitude.
+  - Answer: B: 30 degrees north, 80 degrees west. C: 10 degrees south, 20 degrees east.
+  - Wrong: B: 80 degrees west, 30 degrees north. (error G, Accept equivalent supported wording. Reads the two crossing lines for each existing star; preserves hemisphere and order)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P12-3** asks: Match each measurement description to latitude or longitude.
+  - Answer: North or south from equator: latitude. East or west from prime meridian: longitude.
+  - Wrong: Latitude measures from the prime meridian. (error P, Accept equivalent supported wording. Distinguishes direction a line runs from direction its number measures)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **X12** asks: Mark X at 40 degrees north, 120 degrees west on Exit Grid.
+  - Answer: X at the crossing of the 40N parallel and 120W meridian.
+  - Wrong: X placed using longitude as latitude. (error G, Accept equivalent supported wording. Marks the intersection, not a neighboring cell)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Uses prime meridian as the north/south zero line. (error P, Latitude starts at the equator, not the prime meridian)
 
-## s01-P12-1
-
-Equator and prime meridian circled; column D, row 2 shaded.
-
-Look for: Ungraded retrieval: identifies the two zero lines and letter-number cell.; Record access and retrieval gaps without awarding a score.
-
-## s01-K12-1
-
-10 degrees north, 70 degrees west.
-
-Look for: Follow A horizontally to its latitude label: 10 degrees north.; Follow A vertically to its longitude label: 70 degrees west.; Name latitude first. A is a crossing, not a cell.
-
-## s01-P12-2
-
-B: 30 degrees north, 80 degrees west. C: 10 degrees south, 20 degrees east.
-
-Look for: Reads the two crossing lines for each existing star; preserves hemisphere and order.
-
-## s01-P12-3
-
-North or south from equator: latitude. East or west from prime meridian: longitude.
-
-Look for: Distinguishes direction a line runs from direction its number measures.
-
-## s01-X12
-
-X at the crossing of the 40N parallel and 120W meridian.
-
-Look for: Marks the intersection, not a neighboring cell.; Reads north from equator and west from prime meridian; latitude first.
+<!-- end keys -->

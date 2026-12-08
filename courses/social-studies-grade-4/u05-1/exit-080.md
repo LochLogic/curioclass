@@ -6,9 +6,9 @@ version: draft, not yet taught
 credit: All ours.
 exit: half
 ---
-# Day 80: Visitor Case, made up
+# Day 80: Harbor Town Display, made up
 
-A visitor map shows a larger border. It leaves out residents’ accounts.
+A visitor to the Harbor Town display sees only a new harbor boundary. The display leaves out residents’ accounts.
 
 1. Write one question about the residents' gains or losses.
 

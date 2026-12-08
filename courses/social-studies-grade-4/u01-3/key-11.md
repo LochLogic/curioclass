@@ -11,50 +11,42 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P11-R
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-A Mexican state is a division within Mexico.
+## Day 11
 
-Look for: Uses the state/country distinction in a fresh generic record.
+- **P11-R** asks: Repair this boundary record: A Mexican state lies outside Mexico.
+  - Answer: A Mexican state is a division within Mexico.
+  - Wrong: The division is a separate country. (error E, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **P11-1** asks: Underline one detail from each practice map supporting the supplied claim.
+  - Answer: Map L places Reed County within State R. Map M places Alder City within Reed County.
+  - Wrong: The maps are good because I like them. (error H, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **K11-1** asks: Find the reversed arrow in the supplied diagram.
+  - Answer: State R → Reed County is reversed. Correct: Reed County → State R.
+  - Wrong: State R is inside Reed County. (error E, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **P11-2** asks: Repair the other reversed arrow using Map M.
+  - Answer: Correct Reed County → Alder City to Alder City → Reed County.
+  - Wrong: Reed County is inside Alder City. (error E, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **P11-3** asks: Underline the government detail. Cross out the unsupported past-only statement.
+  - Answer: Underline Cherokee Nation has executive, legislative and judicial branches today. Cross out Cherokee Nation has no government today.
+  - Wrong: Cherokee Nation has no government today. (error F, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **P11-4** asks: Explain one correction to your partner using the arrow key or source.
+  - Answer: The arrow means is inside, so Alder City points toward Reed County. Accept a source-based present-government correction.
+  - Wrong: The larger place must point inside the smaller one. (error E, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **X11** asks: Write the Tucson inset's city-to-continent chain with each place's kind.
+  - Answer: Tucson, Pima County, Arizona, United States, North America. Kinds: city, county, state, country, continent.
+  - Wrong: Pima County contains Arizona. (error E, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+- **P11-E** asks: Explain whether Card N's nation must be an independent country.
+  - Answer: No. Citizen Potawatomi Nation has its own government today within the United States.
+  - Wrong: Every nation must be an independent country. (error L, Does not meet the geographic or source look-for)
+  - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
+  - Wrong: Citizen Potawatomi Nation has government only in the past. (error F, Card N describes government today, not only the past)
 
-## s01-P11-1
-
-Map L places Reed County within State R. Map M places Alder City within Reed County.
-
-Look for: Links a different visible detail from each map to the supplied containment claim.
-
-## s01-K11-1
-
-State R → Reed County is reversed. Correct: Reed County → State R.
-
-Look for: Read the arrow key: is inside.; Compare Map L.; Reverse only the unsupported arrow.
-
-## s01-P11-2
-
-Correct Reed County → Alder City to Alder City → Reed County.
-
-Look for: Uses is inside consistently; repairs an arrow rather than generating the exit explanation.
-
-## s01-P11-3
-
-Underline Cherokee Nation has executive, legislative and judicial branches today. Cross out Cherokee Nation has no government today.
-
-Look for: Uses the current government source as evidence. Marks present branches, not an unsupported past-only claim.
-
-## s01-P11-4
-
-The arrow means is inside, so Alder City points toward Reed County. Accept a source-based present-government correction.
-
-Look for: Two simultaneous 45-second turns; collected and returned day 12.
-
-## s01-X11
-
-Tucson, Pima County, Arizona, United States, North America. Kinds: city, county, state, country, continent.
-
-Look for: Completes the nested chain in containment order.; Uses the place kinds consistently; no second explanation required.
-
-## s01-P11-E
-
-No. Citizen Potawatomi Nation has its own government today within the United States.
-
-Look for: Says no and explains that the nation governs itself within the United States.; Any understandable words count. The child need not name the card, the reference or today.
+<!-- end keys -->

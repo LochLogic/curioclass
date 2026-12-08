@@ -37,11 +37,11 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-X70-2, 1: Links writing Nahuatl books to Eduardo de la Cruz's card. | _____ | _____ | _____ |
 | s04-X71-1, 1: Follows the river upstream from Stadacona, through Lake Saint-Pierre, to Hochelaga. | _____ | _____ | _____ |
 | s04-X71-2, 1: Uses the rapids beyond Hochelaga to limit the westward claim. | _____ | _____ | _____ |
-| s04-X72-1, 1: Draws the leg east from Hawikuh to Tiguex. | _____ | _____ | _____ |
+| s04-X72-1, 1: Draws the leg from Hawikuh to Tiguex; accept east or north-east, as the inset shows Tiguex east and a little north. | _____ | _____ | _____ |
 | s04-X72-2, 1: Uses the headquarters or food detail, not only the taught aim or displacement; does not guess every resident's later experience. | _____ | _____ | _____ |
 | s04-X73-1, 1: Equal century lengths; offsets within 2 millimeters; markers are not historical events. | _____ | _____ | _____ |
 | s04-X74-1, 1: Elm offsets 2 to 6 centimeters; Bay 4 to 7; within 5 millimeters. | _____ | _____ | _____ |
-| s04-X74-2, 1: Shared years, distinct places/activities; overlap proves no causal link. | _____ | _____ | _____ |
+| s04-X74-2, 1: Shared years, distinct places/activities. Do not credit a claim that the overlap shows one caused the other (error P). | _____ | _____ | _____ |
 | s04-X75-1, 1: Shared detail and explicit provenance explain one underlying account. | _____ | _____ | _____ |
 | s04-X76-1, 1: Bounded claim uses a detail from each record; consent and actual opinions remain unestablished. | _____ | _____ | _____ |
 | s04-X77-1, 1: Replaces false independence with an origin check. | _____ | _____ | _____ |
@@ -55,18 +55,20 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-E2c, 1: Location or identity limit; does not deny all encounters. | _____ | _____ | _____ |
 | s04-E3a, 1: Both routes in correct order/direction; separate record cells. | _____ | _____ | _____ |
 | s04-E3b, 1: Links Taíno people to the Caribbean arrival. | _____ | _____ | _____ |
-| s04-E3c, 1: Chooses resources with clue-based reason; another aim needs specific support. | _____ | _____ | _____ |
+| s04-E3c, 1: Chooses resources, or wealth or gold, with the seek gold clue as reason; another aim needs specific support. | _____ | _____ | _____ |
 | s04-E3d, 1: Contrasts intended gain with sourced human consequence; never infers consent. | _____ | _____ | _____ |
 | s04-E4a, 1: Equal centuries; positions within 2 millimeters. Score historical placements and scale separately. | _____ | _____ | _____ |
 | s04-E4b, 1: 1515 origin, 1 centimeter per year; endpoint pairs within 5 millimeters. | _____ | _____ | _____ |
 | s04-E4c, 1: Shared interval, different activities/places; overlap does not prove cause. | _____ | _____ | _____ |
 | s04-E5a, 1: Uses document metadata, not later printing or adapter. | _____ | _____ | _____ |
 | s04-E5b-audience, 1: Links a ruler to the words your authority; a name is not required. | _____ | _____ | _____ |
-| s04-E5b-purpose, 1: Links reporting or defending conquest to the towns taken by force; does not credit asking for support. | _____ | _____ | _____ |
+| s04-E5b-purpose, 1: Links reporting or defending the conquest, or seeking the ruler's approval of it, to an inside clue (towns submitted to your authority, or towns taken by force); does not credit a request for troops, money or supplies. | _____ | _____ | _____ |
 | s04-E6a, 1: A defensible claim | _____ | _____ | _____ |
-| s04-E6a, 2: Specific E and G details attributed | _____ | _____ | _____ |
-| s04-E6a, 3: Reasons connect evidence to change and continuity | _____ | _____ | _____ |
-| s04-E6a, 4: Bounded wording. Score claim and source support separately. | _____ | _____ | _____ |
+| s04-E6a, 2: Reasons connect the claim to change and continuity | _____ | _____ | _____ |
+| s04-E6a, 3: Bounded wording. Source details are scored in E6c. | _____ | _____ | _____ |
+| s04-E6c, 1: Score the same Q6 paragraph, not a second task: a specific detail named from E | _____ | _____ | _____ |
+| s04-E6c, 2: a specific detail named from G | _____ | _____ | _____ |
+| s04-E6c, 3: each detail supports the argument. | _____ | _____ | _____ |
 | s04-E6b, 1: Another audience and an evidence-related need, without personal disclosure. | _____ | _____ | _____ |
 | s04-R79-1, 1: Requests the find location or context; does not treat it as proof of every voyage story. | _____ | _____ | _____ |
 | s04-R79-2, 1: Bounded access consequence. | _____ | _____ | _____ |

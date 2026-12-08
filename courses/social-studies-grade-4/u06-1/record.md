@@ -76,7 +76,7 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-X123: C links grain processing and nearby homes; D links forest logs to boards shipped away. Paterson also uses resources for work; no record determines everyone's job.
 - s06-X124: Fisher: boats/skills, sells fish, buys bread. Bakery: ovens/skills, sells bread, buys fish for workers' meals. Money-mediated exchange accepted.
 - s06-X125a: Mechanic uses repair skills/tools, sells repairs and buys grain for food. Farm uses land/skills, sells grain and buys repairs.
-- s06-X125b: The notebook, the next-best current choice forgone.
+- s06-X125b: The notebook, the next-best current choice forgone; the snack, ranked third, is not the opportunity cost.
 - s06-X126a: Supreme Court: justices/judicial. Capitol: Congress/legislative. White House: president/executive.
 - s06-X126b: A governor leads a state, not the national government.
 - s06-X127a: People can remember George Washington or learn about him and public commemoration.
@@ -91,14 +91,14 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-M1c: Missouri; Jefferson City at approximately 38.6 N, 92.2 W. State position follows the new political outline.
 - s06-M1d: Texas; Austin at approximately 30.3 N, 97.7 W. State position follows the new political outline.
 - s06-M1e: Idaho; Boise at approximately 43.6 N, 116.2 W. State position follows the new political outline.
-- s06-M1f: D.C. at Potomac capital district; Puerto Rico and United States Virgin Islands in Caribbean inset.
+- s06-M1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); in the Caribbean inset, Puerto Rico is dot 3 (the western dot) and the United States Virgin Islands dot 5 (the eastern dot). Labels swapped are not yet seen.
 - s06-M1g: American Samoa south of equator; Guam and Northern Mariana Islands western Pacific; Midway central North Pacific; Wake west of Midway. Use numbered source table.
 - s06-F1a: New Jersey; Trenton at approximately 40.2 N, 74.7 W. State position follows the new political outline.
 - s06-F1b: Maryland; Annapolis at approximately 39.0 N, 76.5 W. State position follows the new political outline.
 - s06-F1c: Ohio; Columbus at approximately 40.0 N, 83.0 W. State position follows the new political outline.
 - s06-F1d: Arizona; Phoenix at approximately 33.4 N, 112.1 W. State position follows the new political outline.
 - s06-F1e: Montana; Helena at approximately 46.6 N, 112.0 W. State position follows the new political outline.
-- s06-F1f: D.C. at Potomac capital district; Puerto Rico and United States Virgin Islands in Caribbean inset.
+- s06-F1f: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); in the Caribbean inset, Puerto Rico is dot 4 (the western dot) and the United States Virgin Islands dot 2 (the eastern dot). Labels swapped are not yet seen.
 - s06-F1g: American Samoa south of equator; Guam and Northern Mariana Islands western Pacific; Midway central North Pacific; Wake west of Midway. Use numbered source table.
 - s06-M2a: Pennsylvania 1787; Florida 1845; Texas 1845; Iowa 1846; Utah 1896. Equal years have equal spaces; same-year cards share a year.
 - s06-M2b: 109 years; 1896 - 1787 = 109.

@@ -1,0 +1,12 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 5.5 after the layer-above pass. In wrongs.csv, s05-P96-4, F97-5 and F97-6 went from F to x. The rebuilt teacher-key.md lines 67, 115 and 118 match the rows exactly. This settles the full read's SOFT note and its note for the layer above: F is the Texas sequence and did not fit. The plan never tagged these items with F. Its error table (J, O, B, T, A, M) and the opener's expected errors (A, B, J, M, O, T) name no F, so nothing in the section now disagrees with the rows. The unit plan diff touches only day 98. Days 95 to 97 in s05 are unchanged and still agree with E95a/b, E96 and E97. No FIRM.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| courses/social-studies-grade-4/u05-5/teacher-key.md:113-118 | SOFT | F97-5 and F97-6 are "priority repair" order cards. The plan routes only A and B into 97 (u05-5.md:95), so these two cards serve no named priority now that they carry x. | Optional: name them in the plan as an x ordering retry, or retire them at the item layer. |
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-4:5.5": {"courses/social-studies-grade-4/u05-5/cards-095.md": "abdbf730dfd6b483", "courses/social-studies-grade-4/u05-5/cards-096.md": "13359e97c8b7d625", "courses/social-studies-grade-4/u05-5/cards-097.md": "efcedb111939f443", "courses/social-studies-grade-4/u05-5/exit-095-sources.md": "aa87a65ac53e8103", "courses/social-studies-grade-4/u05-5/exit-095.md": "46df07b3a41908d4", "courses/social-studies-grade-4/u05-5/exit-096-sources.md": "46145b08ab663e63", "courses/social-studies-grade-4/u05-5/exit-096-stimulus.md": "eca264401b2c8c04", "courses/social-studies-grade-4/u05-5/exit-096.md": "21cd7cb056b3d66a", "courses/social-studies-grade-4/u05-5/exit-097-sources.md": "7a827905300725e1", "courses/social-studies-grade-4/u05-5/exit-097-stimulus.md": "cae7dbad38be2903", "courses/social-studies-grade-4/u05-5/exit-097.md": "0afb3b89f5e0c393", "courses/social-studies-grade-4/u05-5/living-peoples.md": "02b2392c20cdbe96", "courses/social-studies-grade-4/u05-5/opener.md": "1fc9440646f0f275", "courses/social-studies-grade-4/u05-5/practice-095.md": "40c4a72be6e69537", "courses/social-studies-grade-4/u05-5/practice-096.md": "61ed47dcc9212893", "courses/social-studies-grade-4/u05-5/practice-097.md": "1907e73cfef819c8", "courses/social-studies-grade-4/u05-5/teacher-key.md": "280ba671dc9dee64", "docs/courses/social-studies-grade-4/u05-5.md": "0a530985898bac13"}} -->

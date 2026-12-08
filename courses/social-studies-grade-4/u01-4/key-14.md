@@ -11,38 +11,35 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P14-R
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Latitude comes first and measures north/south from equator; longitude measures east/west from prime meridian.
+## Day 14
 
-Look for: Corrects assigned ordering or zero-line statement without reading or plotting an assessment point.
+- **P14-R** asks: Repair the assigned grid reference statement.
+  - Answer: Latitude comes first and measures north/south from equator; longitude measures east/west from prime meridian.
+  - Wrong: Longitude comes first. (error G, Accept equivalent supported wording. Corrects assigned ordering or zero-line statement without reading or plotting an assessment point)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P14-1** asks: Underline evidence in the supplied paragraph. Circle words linking evidence to its claim.
+  - Answer: Evidence: A marks Mississippi River; B bounds Mexico. Link: so their details differ.
+  - Wrong: Only the titles are evidence. (error H, Accept equivalent supported wording. Identifies source-linked details and the inference linking them to the given claim)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P14-2** asks: Mark the mismatched detail in Link Card A.
+  - Answer: The country-boundary detail from B cannot establish that A shows water features.
+  - Wrong: A and B are nice. (error H, Accept equivalent supported wording. Uses a relevant detail from A, identifies A and links it to the supplied claim)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P14-3** asks: Mark the mismatched detail in Link Card B.
+  - Answer: The Lake Superior detail from A cannot establish that B shows country boundaries.
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: A lake detail proves that B shows country boundaries. (error H, The detail belongs to the wrong source and feature category)
+- **P14-4** asks: Explain why one marked link fails.
+  - Answer: The named map and the claimed information do not match the supplied detail. Accept either specific mismatch.
+  - Wrong: It supports it because I wrote it. (error H, Accept equivalent supported wording. Explains the link rather than repeating the detail alone)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **X14** asks: Explain how both Park Maps serve different needs, using each map and one limit.
+  - Answer: Walking Map shows paths beside the pond. Region Map locates the park beside a town. The views answer different questions; Region Map cannot guide path turns.
+  - Wrong: They are useful because they have titles. (error H, Accept equivalent supported wording. Makes a comparative claim with reasoning)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Walking Map shows paths and a pond; no Region Map detail. (error I, A detail from each named map is required)
+  - Wrong: Both maps show everything about the park. (error N, Region Map omits paths; neither map establishes all human information)
 
-## s01-P14-1
-
-Evidence: A marks Mississippi River; B bounds Mexico. Link: so their details differ.
-
-Look for: Identifies source-linked details and the inference linking them to the given claim.
-
-## s01-P14-2
-
-The country-boundary detail from B cannot establish that A shows water features.
-
-Look for: Critiques a supplied claim/detail link without adding evidence or writing a new argument.
-
-## s01-P14-3
-
-The Lake Superior detail from A cannot establish that B shows country boundaries.
-
-Look for: Critiques the second supplied link; no missing-evidence completion.
-
-## s01-P14-4
-
-The named map and the claimed information do not match the supplied detail. Accept either specific mismatch.
-
-Look for: Explains one mismatch using the actual source and detail; no completed usefulness argument.
-
-## s01-X14
-
-Walking Map shows paths beside the pond. Region Map locates the park beside a town. The views answer different questions; Region Map cannot guide path turns.
-
-Look for: Makes a comparative claim with reasoning.; Gives one relevant detail from each named map.; Names one limit supported by what a map omits or by the note that the drawings are not for measuring.
+<!-- end keys -->

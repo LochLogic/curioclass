@@ -12,321 +12,111 @@ Teacher only. Print separately from student pages, source cards and response sli
 Use the current item keys below. Accept supported alternatives where the look-fors allow them.
 Access support alone is not content help. Use shown, shown with help or not yet seen per component.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
 ## Day 107
 
-### s06-X107a
-
-Write a question that helps the worker choose a place.
-
-Key: A researchable question comparing the two possible work locations; for example, which place needs boat repairs?
-
-Look for: A researchable question comparing the two possible work locations; for example, which place needs boat repairs?
-
-Samples: A researchable question comparing the two possible work locations; for example, which place needs boat repairs? | Which picture is prettiest?
-
-### s06-X107b
-
-Explain why your question matters to this worker.
-
-Key: Its answer helps the worker find customers or needed resources before choosing a place.
-
-Look for: Its answer helps the worker find customers or needed resources before choosing a place.
-
-Samples: Its answer helps the worker find customers or needed resources before choosing a place. | I like blue.
-
-### s06-P107-1
-
-Which supplied question needs a map?
-
-Key: The question asking where the states and territories are.
-
-Look for: The question asking where the states and territories are.
-
-Samples: The question asking where the states and territories are. | A response missing the named relationship or source position.
-
-### s06-P107-2
-
-Match each supplied question to its evidence heading.
-
-Key: Location: map; statehood: constitution and government records; maps: atlas key; work: resource and trade accounts; capital: public records.
-
-Look for: Location: map; statehood: constitution and government records; maps: atlas key; work: resource and trade accounts; capital: public records.
-
-Samples: Location: map; statehood: constitution and government records; maps: atlas key; work: resource and trade accounts; capital: public records. | Statehood: a date list alone.
-
-### s06-R107a
-
-What does consent mean?
-
-Key: People agreeing to how decisions are made, including choosing representatives.
-
-Look for: People agreeing to how decisions are made, including choosing representatives.
-
-Samples: People agreeing to how decisions are made, including choosing representatives. | Everyone must like every law.
-
-### s06-R107b
-
-Why did the Declaration complain about taxes without consent?
-
-Key: The writers objected to being taxed without agreeing through representation.
-
-Look for: The writers objected to being taxed without agreeing through representation.
-
-Samples: The writers objected to being taxed without agreeing through representation. | They said every person already had an equal vote.
-
-### s06-K107-hook
-
-Which diagram shows water powering machines?
-
-Key: The Paterson water-channel diagram.
-
-Steps: Read Source A: people directed water through channels to power mill machinery.; Trace river, channel and mill in our diagram.; The made-up farm picture gives no evidence about real soil.
-
-Samples: The Paterson water-channel diagram. | The farm diagram proves real soil quality.
-
-### s06-K107-map
-
-Which evidence heading fits the question about map parts?
-
-Key: Atlas key.
-
-Steps: Read the supplied map-parts question.; Choose an atlas key to learn what symbols mean.; A date list cannot explain the symbols. An answer could help a map reader interpret a route.
-
-Samples: Atlas key. | Dated records.
-
-### s06-P107-3
-
-Improve one supplied question by naming evidence it needs.
-
-Key: A researchable revision of one board question plus a relevant evidence type.
-
-Look for: A researchable revision of one board question plus a relevant evidence type.
-
-Samples: A researchable revision of one board question plus a relevant evidence type. | Which picture do I like best?
+- **X107a** asks: Write a question that helps the worker choose a place.
+  - Answer: A researchable question comparing the two possible work locations; for example, which place needs boat repairs?
+  - Wrong: Which picture is prettiest? (error X, Predicted response; one error only. Shape: Produce a decision-relevant question for an unseen worker-choice record)
+- **X107b** asks: Explain why your question matters to this worker.
+  - Answer: Its answer helps the worker find customers or needed resources before choosing a place.
+  - Wrong: I like blue. (error X, Predicted response; one error only. Shape: Explain another person's practical need for the answer)
+- **P107-1** asks: Which supplied question needs a map?
+  - Answer: The question asking where the states and territories are.
+  - Wrong: A response missing the named relationship or source position. (error X, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P107-2** asks: Match each supplied question to its evidence heading.
+  - Answer: Location: map; statehood: constitution and government records; maps: atlas key; work: resource and trade accounts; capital: public records.
+  - Wrong: Statehood: a date list alone. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **R107a** asks: What does consent mean?
+  - Answer: People agreeing to how decisions are made, including choosing representatives.
+  - Wrong: Everyone must like every law. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **R107b** asks: Why did the Declaration complain about taxes without consent?
+  - Answer: The writers objected to being taxed without agreeing through representation.
+  - Wrong: They said every person already had an equal vote. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **K107-hook** asks: Which diagram shows water powering machines?
+  - Answer: The Paterson water-channel diagram.
+  - Wrong: The farm diagram proves real soil quality. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **K107-map** asks: Which evidence heading fits the question about map parts?
+  - Answer: Atlas key.
+  - Wrong: Dated records. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **P107-3** asks: Improve one supplied question by naming evidence it needs.
+  - Answer: A researchable revision of one board question plus a relevant evidence type.
+  - Wrong: Which picture do I like best? (error X, Cold-solved for the day; one predicted error, not an observed rate)
 
 ## Day 108
 
-### s06-X108a
-
-Locate Connecticut and Hartford on the outline.
-
-Key: Connecticut in southern New England; Hartford inland near 41.8 N, 72.7 W.
-
-Look for: Connecticut in southern New England; Hartford inland near 41.8 N, 72.7 W.
-
-Samples: Connecticut in southern New England; Hartford inland near 41.8 N, 72.7 W. | Rhode Island labeled Connecticut.
-
-### s06-X108b
-
-Use the river strip to explain Hartford's position.
-
-Key: Hartford is inland beside the Connecticut River.
-
-Look for: Hartford is inland beside the Connecticut River.
-
-Samples: Hartford is inland beside the Connecticut River. | The largest coastal dot must be the capital.
-
-### s06-P108-1
-
-Use the atlas to fill one missing entry on each strip.
-
-Key: Connecticut: Hartford; Maine: Augusta; Massachusetts: Boston; New Hampshire: Concord; New Jersey: Trenton; New York: Albany; Pennsylvania: Harrisburg; Rhode Island: Providence; Vermont: Montpelier. Trace each row to its separate S/C map marks.
-
-Look for: Connecticut: Hartford; Maine: Augusta; Massachusetts: Boston; New Hampshire: Concord; New Jersey: Trenton; New York: Albany; Pennsylvania: Harrisburg; Rhode Island: Providence; Vermont: Montpelier. Trace each row to its separate S/C map marks.
-
-Samples: Connecticut: Hartford; Maine: Augusta; Massachusetts: Boston; New Hampshire: Concord; New Jersey: Trenton; New York: Albany; Pennsylvania: Harrisburg; Rhode Island: Providence; Vermont: Montpelier. Trace each row to its separate S/C map marks. | Maine: Boston.
-
-### s06-P108-2
-
-Identify the capital symbol in this atlas entry.
-
-Key: C3 points to the capital dot for Boston; the reference title defines C as capital.
-
-Look for: C3 points to the capital dot for Boston; the reference title defines C as capital.
-
-Samples: C3 points to the capital dot for Boston; the reference title defines C as capital. | S3 marks the capital because the state is larger.
-
-### s06-R108-consent
-
-A made-up council lets residents choose decision makers. Does this show consent?
-
-Key: Yes. Residents agree to the way decisions are made by choosing representatives.
-
-Look for: Yes. Residents agree to the way decisions are made by choosing representatives.
-
-Samples: Yes. Residents agree to the way decisions are made by choosing representatives. | No, unless everyone likes every decision.
-
-### s06-R108-evidence
-
-Which could explain a made-up mill's power: a channel plan or a paint sample?
-
-Key: A channel plan can show how water reaches the machinery.
-
-Look for: A channel plan can show how water reaches the machinery.
-
-Samples: A channel plan can show how water reaches the machinery. | A paint sample, because I like its color.
-
-### s06-K108-1
-
-Use the Massachusetts entry to find its map codes.
-
-Key: S3 is Massachusetts; C3 is Boston, its capital.
-
-Steps: Review the index: a list linking names to map locations.; Find Massachusetts in the Northeast table: row 3.; Trace S3 to the state and C3 to its capital dot.; The reference says C means capital. Boston lies beside the coast.
-
-Samples: S3 is Massachusetts; C3 is Boston, its capital. | S3 is a capital and C3 is a state.
+- **X108a** asks: Locate Connecticut and Hartford on the outline.
+  - Answer: Connecticut in southern New England; Hartford inland near 41.8 N, 72.7 W.
+  - Wrong: Rhode Island labeled Connecticut. (error L, Predicted response; one error only. Shape: Produce one state and its capital from a new outline)
+- **X108b** asks: Use the river strip to explain Hartford's position.
+  - Answer: Hartford is inland beside the Connecticut River.
+  - Wrong: The largest coastal dot must be the capital. (error K, Predicted response; one error only. Shape: Infer a capital's position from a separate river strip)
+- **P108-1** asks: Use the atlas to fill one missing entry on each strip.
+  - Answer: Connecticut: Hartford; Maine: Augusta; Massachusetts: Boston; New Hampshire: Concord; New Jersey: Trenton; New York: Albany; Pennsylvania: Harrisburg; Rhode Island: Providence; Vermont: Montpelier. Trace each row to its separate S/C map marks.
+  - Wrong: Maine: Boston. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **P108-2** asks: Identify the capital symbol in this atlas entry.
+  - Answer: C3 points to the capital dot for Boston; the reference title defines C as capital.
+  - Wrong: S3 marks the capital because the state is larger. (error K, Cold-solved for the day; one predicted error, not an observed rate)
+- **R108-consent** asks: A made-up council lets residents choose decision makers. Does this show consent?
+  - Answer: Yes. Residents agree to the way decisions are made by choosing representatives.
+  - Wrong: No, unless everyone likes every decision. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **R108-evidence** asks: Which could explain a made-up mill's power: a channel plan or a paint sample?
+  - Answer: A channel plan can show how water reaches the machinery.
+  - Wrong: A paint sample, because I like its color. (error X, Cold-solved for the day; one predicted error, not an observed rate)
+- **K108-1** asks: Use the Massachusetts entry to find its map codes.
+  - Answer: S3 is Massachusetts; C3 is Boston, its capital.
+  - Wrong: S3 is a capital and C3 is a state. (error K, Cold-solved for the day; one predicted error, not an observed rate)
 
 ## Day 109
 
-### s06-X109a
-
-Complete Delaware's state, capital and region record on the outline.
-
-Key: Delaware on the Atlantic coast; Dover centrally placed; Southeast in this classroom key.
-
-Look for: Delaware on the Atlantic coast; Dover centrally placed; Southeast in this classroom key.
-
-Samples: Delaware on the Atlantic coast; Dover centrally placed; Southeast in this classroom key. | Delaware in the Northeast.
-
-### s06-X109b
-
-Complete Michigan's state, capital and region record on the outline.
-
-Key: Michigan beside the Great Lakes; Lansing in the southern Lower Peninsula; Midwest.
-
-Look for: Michigan beside the Great Lakes; Lansing in the southern Lower Peninsula; Midwest.
-
-Samples: Michigan beside the Great Lakes; Lansing in the southern Lower Peninsula; Midwest. | Lansing in the Upper Peninsula.
-
-### s06-P109-1
-
-Check each missing Southeast entry against the atlas.
-
-Key: Alabama: Montgomery; Arkansas: Little Rock; Delaware: Dover; Florida: Tallahassee; Georgia: Atlanta; Kentucky: Frankfort; Louisiana: Baton Rouge; Maryland: Annapolis; Mississippi: Jackson; North Carolina: Raleigh; South Carolina: Columbia; Tennessee: Nashville; Virginia: Richmond; West Virginia: Charleston. Trace each separate S/C pair to its source position.
-
-Look for: Alabama: Montgomery; Arkansas: Little Rock; Delaware: Dover; Florida: Tallahassee; Georgia: Atlanta; Kentucky: Frankfort; Louisiana: Baton Rouge; Maryland: Annapolis; Mississippi: Jackson; North Carolina: Raleigh; South Carolina: Columbia; Tennessee: Nashville; Virginia: Richmond; West Virginia: Charleston. Trace each separate S/C pair to its source position.
-
-Samples: Alabama: Montgomery; Arkansas: Little Rock; Delaware: Dover; Florida: Tallahassee; Georgia: Atlanta; Kentucky: Frankfort; Louisiana: Baton Rouge; Maryland: Annapolis; Mississippi: Jackson; North Carolina: Raleigh; South Carolina: Columbia; Tennessee: Nashville; Virginia: Richmond; West Virginia: Charleston. Trace each separate S/C pair to its source position. | Alabama: Jackson.
-
-### s06-P109-2
-
-Check each missing Midwest entry against the atlas.
-
-Key: Illinois: Springfield; Indiana: Indianapolis; Iowa: Des Moines; Kansas: Topeka; Michigan: Lansing; Minnesota: Saint Paul; Missouri: Jefferson City; Nebraska: Lincoln; North Dakota: Bismarck; Ohio: Columbus; South Dakota: Pierre; Wisconsin: Madison. Trace each separate S/C pair to its source position.
-
-Look for: Illinois: Springfield; Indiana: Indianapolis; Iowa: Des Moines; Kansas: Topeka; Michigan: Lansing; Minnesota: Saint Paul; Missouri: Jefferson City; Nebraska: Lincoln; North Dakota: Bismarck; Ohio: Columbus; South Dakota: Pierre; Wisconsin: Madison. Trace each separate S/C pair to its source position.
-
-Samples: Illinois: Springfield; Indiana: Indianapolis; Iowa: Des Moines; Kansas: Topeka; Michigan: Lansing; Minnesota: Saint Paul; Missouri: Jefferson City; Nebraska: Lincoln; North Dakota: Bismarck; Ohio: Columbus; South Dakota: Pierre; Wisconsin: Madison. Trace each separate S/C pair to its source position. | Illinois: Indianapolis.
-
-### s06-R109-key
-
-Use Maine's entry to identify its capital code.
-
-Key: C2 marks Augusta.
-
-Look for: C2 marks Augusta.
-
-Samples: C2 marks Augusta. | S2 marks the capital.
-
-### s06-R109-boundary
-
-Find Vermont's S mark within its boundary.
-
-Key: S9 is inside Vermont; the state boundary encloses the state.
-
-Look for: S9 is inside Vermont; the state boundary encloses the state.
-
-Samples: S9 is inside Vermont; the state boundary encloses the state. | C9 alone marks the whole state.
-
-### s06-K109-dc
-
-Classify Washington, D.C.: state or capital district.
-
-Key: Capital district, the national capital; it is not a state.
-
-Steps: Capital district, the national capital; it is not a state.
-
-Samples: Capital district, the national capital; it is not a state. | State.
-
-### s06-K109-lookup
-
-Find Alabama's source number.
-
-Key: Row 1 in the Southeast index.
-
-Steps: Read the Southeast heading first.; Find Alabama in row 1.; Trace S1 within its boundary and C1 to Montgomery.; Read the region heading separately from the state boundary.
-
-Samples: Row 1 in the Southeast index. | Row 1 from the Midwest index.
+- **X109a** asks: Complete Delaware's state, capital and region record on the outline.
+  - Answer: Delaware on the Atlantic coast; Dover centrally placed; Southeast in this classroom key.
+  - Wrong: Delaware in the Northeast. (error L, Predicted response; one error only. Shape: Produce one complete state/capital/region combination on a fresh numbered outline)
+- **X109b** asks: Complete Michigan's state, capital and region record on the outline.
+  - Answer: Michigan beside the Great Lakes; Lansing in the southern Lower Peninsula; Midwest.
+  - Wrong: Lansing in the Upper Peninsula. (error L, Predicted response; one error only. Shape: Produce the second state/capital/region combination without a completed reference response)
+- **P109-1** asks: Check each missing Southeast entry against the atlas.
+  - Answer: Alabama: Montgomery; Arkansas: Little Rock; Delaware: Dover; Florida: Tallahassee; Georgia: Atlanta; Kentucky: Frankfort; Louisiana: Baton Rouge; Maryland: Annapolis; Mississippi: Jackson; North Carolina: Raleigh; South Carolina: Columbia; Tennessee: Nashville; Virginia: Richmond; West Virginia: Charleston. Trace each separate S/C pair to its source position.
+  - Wrong: Alabama: Jackson. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **P109-2** asks: Check each missing Midwest entry against the atlas.
+  - Answer: Illinois: Springfield; Indiana: Indianapolis; Iowa: Des Moines; Kansas: Topeka; Michigan: Lansing; Minnesota: Saint Paul; Missouri: Jefferson City; Nebraska: Lincoln; North Dakota: Bismarck; Ohio: Columbus; South Dakota: Pierre; Wisconsin: Madison. Trace each separate S/C pair to its source position.
+  - Wrong: Illinois: Indianapolis. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **R109-key** asks: Use Maine's entry to identify its capital code.
+  - Answer: C2 marks Augusta.
+  - Wrong: S2 marks the capital. (error K, Cold-solved for the day; one predicted error, not an observed rate)
+- **R109-boundary** asks: Find Vermont's S mark within its boundary.
+  - Answer: S9 is inside Vermont; the state boundary encloses the state.
+  - Wrong: C9 alone marks the whole state. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **K109-dc** asks: Classify Washington, D.C.: state or capital district.
+  - Answer: Capital district, the national capital; it is not a state.
+  - Wrong: State. (error M, Cold-solved for the day; one predicted error, not an observed rate)
+- **K109-lookup** asks: Find Alabama's source number.
+  - Answer: Row 1 in the Southeast index.
+  - Wrong: Row 1 from the Midwest index. (error L, Cold-solved for the day; one predicted error, not an observed rate)
 
 ## Day 110
 
-### s06-X110a
+- **X110a** asks: Locate Oklahoma, Oklahoma City, Colorado, Denver, Puerto Rico and Guam.
+  - Answer: Oklahoma and its central capital; Colorado and its Front Range capital; Puerto Rico Caribbean; Guam western Pacific.
+  - Wrong: Puerto Rico in the Pacific. (error L, Predicted response; one error only. Shape: Produce a mainland and ocean location record on a fresh inset arrangement)
+- **X110b** asks: Explain why these islands need different ocean insets.
+  - Answer: Puerto Rico and Guam lie in different oceans; adjacent page boxes do not imply geographic neighbors.
+  - Wrong: The touching boxes mean the islands are neighbors. (error B, Predicted response; one error only. Shape: Explain page arrangement versus ocean positions for the unseen island pair)
+- **P110-1** asks: Check each missing Southwest and West entry.
+  - Answer: Arizona: Phoenix; New Mexico: Santa Fe; Oklahoma: Oklahoma City; Texas: Austin; Alaska: Juneau; California: Sacramento; Colorado: Denver; Hawaii: Honolulu; Idaho: Boise; Montana: Helena; Nevada: Carson City; Oregon: Salem; Utah: Salt Lake City; Washington: Olympia; Wyoming: Cheyenne. Trace separate S/C marks to their source positions.
+  - Wrong: New Mexico: Phoenix. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **P110-2** asks: Classify one supplied place using its status label.
+  - Answer: Wake Island: other Pacific island location, not a state; it remains a United States territory.
+  - Wrong: Wake Island is a state because it has a map dot. (error M, Cold-solved for the day; one predicted error, not an observed rate)
+- **R110-1** asks: Use Ohio's source row to find its capital mark.
+  - Answer: Midwest row 10 leads to C10, Columbus, inside Ohio.
+  - Wrong: A nearby dot outside Ohio is enough. (error L, Cold-solved for the day; one predicted error, not an observed rate)
+- **K110-inset** asks: What does the separate Alaska view change: page size or state status?
+  - Answer: It changes the size of the displayed view, not Alaska's status as a state.
+  - Wrong: A place in a separate box becomes a territory. (error M, Cold-solved for the day; one predicted error, not an observed rate)
+- **K110-ocean** asks: Use American Samoa's source row to find its hemispheres.
+  - Answer: South of the equator and west of the zero meridian; Pacific.
+  - Wrong: North of the equator in the Caribbean. (error L, Cold-solved for the day; one predicted error, not an observed rate)
 
-Locate Oklahoma, Oklahoma City, Colorado, Denver, Puerto Rico and Guam.
-
-Key: Oklahoma and its central capital; Colorado and its Front Range capital; Puerto Rico Caribbean; Guam western Pacific.
-
-Look for: Oklahoma and its central capital; Colorado and its Front Range capital; Puerto Rico Caribbean; Guam western Pacific.
-
-Samples: Oklahoma and its central capital; Colorado and its Front Range capital; Puerto Rico Caribbean; Guam western Pacific. | Puerto Rico in the Pacific.
-
-### s06-X110b
-
-Explain why these islands need different ocean insets.
-
-Key: Puerto Rico and Guam lie in different oceans; adjacent page boxes do not imply geographic neighbors.
-
-Look for: Puerto Rico and Guam lie in different oceans; adjacent page boxes do not imply geographic neighbors.
-
-Samples: Puerto Rico and Guam lie in different oceans; adjacent page boxes do not imply geographic neighbors. | The touching boxes mean the islands are neighbors.
-
-### s06-P110-1
-
-Check each missing Southwest and West entry.
-
-Key: Arizona: Phoenix; New Mexico: Santa Fe; Oklahoma: Oklahoma City; Texas: Austin; Alaska: Juneau; California: Sacramento; Colorado: Denver; Hawaii: Honolulu; Idaho: Boise; Montana: Helena; Nevada: Carson City; Oregon: Salem; Utah: Salt Lake City; Washington: Olympia; Wyoming: Cheyenne. Trace separate S/C marks to their source positions.
-
-Look for: Arizona: Phoenix; New Mexico: Santa Fe; Oklahoma: Oklahoma City; Texas: Austin; Alaska: Juneau; California: Sacramento; Colorado: Denver; Hawaii: Honolulu; Idaho: Boise; Montana: Helena; Nevada: Carson City; Oregon: Salem; Utah: Salt Lake City; Washington: Olympia; Wyoming: Cheyenne. Trace separate S/C marks to their source positions.
-
-Samples: Arizona: Phoenix; New Mexico: Santa Fe; Oklahoma: Oklahoma City; Texas: Austin; Alaska: Juneau; California: Sacramento; Colorado: Denver; Hawaii: Honolulu; Idaho: Boise; Montana: Helena; Nevada: Carson City; Oregon: Salem; Utah: Salt Lake City; Washington: Olympia; Wyoming: Cheyenne. Trace separate S/C marks to their source positions. | New Mexico: Phoenix.
-
-### s06-P110-2
-
-Classify one supplied place using its status label.
-
-Key: Wake Island: other Pacific island location, not a state; it remains a United States territory.
-
-Look for: Wake Island: other Pacific island location, not a state; it remains a United States territory.
-
-Samples: Wake Island: other Pacific island location, not a state; it remains a United States territory. | Wake Island is a state because it has a map dot.
-
-### s06-R110-1
-
-Use Ohio's source row to find its capital mark.
-
-Key: Midwest row 10 leads to C10, Columbus, inside Ohio.
-
-Look for: Midwest row 10 leads to C10, Columbus, inside Ohio.
-
-Samples: Midwest row 10 leads to C10, Columbus, inside Ohio. | A nearby dot outside Ohio is enough.
-
-### s06-K110-inset
-
-What does the separate Alaska view change: page size or state status?
-
-Key: It changes the size of the displayed view, not Alaska's status as a state.
-
-Steps: Review Alaska as a state in the West index.; An inset is a separate map view, often enlarged.; The view shows Alaska separately so its features can be read.; A box changes the display, not the place's status or location.
-
-Samples: It changes the size of the displayed view, not Alaska's status as a state. | A place in a separate box becomes a territory.
-
-### s06-K110-ocean
-
-Use American Samoa's source row to find its hemispheres.
-
-Key: South of the equator and west of the zero meridian; Pacific.
-
-Steps: Review latitude first, longitude second, from day 12.; Read the source as about 14 south, 171 west in whole degrees.; On a global grid, trace south from the equator and west from zero.; Label this one point American Samoa; its source says Pacific. Erase before the next island.
-
-Samples: South of the equator and west of the zero meridian; Pacific. | North of the equator in the Caribbean.
-
+<!-- end keys -->

@@ -10,28 +10,7 @@ credit: ours
 Use returned report feedback. Use separate peer order and missing-detail slips.
 Only the flagged component is revised before the repeated finding.
 
-**s02-P29**
-
-Suggest an order change on your partner's report.
-
-______________________________________________________________________
-
-______________________________________________________________________
-
-
-**s02-P29b**
-
-Name one missing detail in your partner's report.
-
-______________________________________________________________________
-
-______________________________________________________________________
-
-
-**s02-P29q**
-
-Record your listener's question and revised evidence-based reply.
-
-______________________________________________________________________
-
-______________________________________________________________________
+Write your order suggestion (s02-P29) on the peer order slip.
+Write your missing detail (s02-P29b) on the peer missing-detail slip.
+Record your listener exchange (s02-P29q) on the Listener question and reply slip.
+Write each answer in one place only. Your teacher keeps those slips.

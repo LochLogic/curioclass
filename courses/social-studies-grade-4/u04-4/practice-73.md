@@ -34,7 +34,9 @@ ________________________________________________________________
 
 Class event labels: Norse camp around 1000; Cartier voyage 1534; Coronado expedition 1540.
 
-Choose one event for a separate century-tick strip.
+Supplied event: Cartier voyage 1534.
+
+Place the supplied event on your separate century-tick strip.
 
 ________________________________________________________________
 

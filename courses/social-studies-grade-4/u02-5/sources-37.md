@@ -22,12 +22,12 @@ Prince Rupert is in British Columbia. Prince Rupert is the nicest city.
 Order table for production.
 Mexican tubes + United States wheels → Canadian bicycles.
 United States orders: 4 → 7 weekly.
-Canadian workshop: more shifts; rival assemblers: fewer orders.
-Mexican suppliers: more orders; rival tube makers: fewer sales.
+Canadian workshop: more shifts; rival Canadian assemblers: fewer orders.
+Mexican suppliers: more orders; rival Mexican tube makers: fewer sales.
 
 ## E: United States buyers, 2026
 Purchase comparison.
-Buyers pay less; rival bicycle assemblers lose orders.
+Buyers pay less; rival United States bicycle assemblers lose orders.
 
 ## F: Seller, undated
 Promotion: More bicycle trade helps everybody. Buy more bicycles!

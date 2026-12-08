@@ -37,7 +37,7 @@ New distinctions receive plain explanations before use: territory is land govern
 
 ## Feedback
 
-Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave a blank for work not observed. Neutral reading, a scribe or home-language rehearsal alone is access, not content help. Never average components. Mark exits after class, about one minute per child, thirty minutes for thirty, untested. Every ticket and judged practice page returns the next named day. All paper reaches children not heard publicly. Day 102 marking takes about sixty minutes for thirty, untested. Day 103 returns one priority cue and assigns a fresh component, with same-day final feedback.
+Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave a blank for work not observed. Neutral reading, a scribe or home-language rehearsal alone is access, not content help. Never average components. Mark exits after class, about one minute per child, thirty minutes for thirty, untested. Every ticket and judged practice page returns the next named day. All paper reaches children not heard publicly. Day 102 marking takes about four minutes per child, 120 minutes for thirty, untested. Day 103 returns one priority cue and assigns a fresh component, with same-day final feedback.
 
 ## Print and fallback
 

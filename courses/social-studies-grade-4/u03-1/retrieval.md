@@ -24,3 +24,5 @@ Made-up note: a class log records books on a shelf.
 Claim: the shelf held reading materials.
 
 Underline the detail supporting this claim.
+
+<!-- keyread: choices s03-P42c (each answer is a line children choose among or quote; nothing marks it) -->

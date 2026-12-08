@@ -12,282 +12,102 @@ Teacher only. Print separately from all student sources and response pages.
 Use shown, shown with help, not yet seen for each component.
 These entries match the current item rows.
 
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
 ## Day 114
 
-### s06-X114a
-
-Make the Vermont inset from the strip, including all map parts.
-
-Key: Burlington by Lake Champlain; Montpelier inland; Green Mountains in central Vermont; title, north, matching scale, consistent key.
-
-Look for: Burlington by Lake Champlain; Montpelier inland; Green Mountains in central Vermont; title, north, matching scale, consistent key.
-
-Samples: Burlington by Lake Champlain; Montpelier inland; Green Mountains in central Vermont; title, north, matching scale, consistent key. | Capital uses the key's water symbol.
-
-### s06-X114b
-
-Explain how your scale matches the source.
-
-Key: Source and response are the same size; the copied bar represents the same distance.
-
-Look for: Source and response are the same size; the copied bar represents the same distance.
-
-Samples: Source and response are the same size; the copied bar represents the same distance. | Enlarge only the map while retaining its old scale.
-
-### s06-P114-1
-
-Compare the two resized bars.
-
-Key: A doubled map needs the doubled bar.
-
-Look for: A doubled map needs the doubled bar.
-
-Samples: A doubled map needs the doubled bar. | The doubled map keeps its original bar.
-
-### s06-P114-2
-
-Annotate the capital on the separate practice layer.
-
-Key: Locate Boston at the eastern Massachusetts source dot; label it with a matching capital key.
-
-Look for: Locate Boston at the eastern Massachusetts source dot; label it with a matching capital key.
-
-Samples: Locate Boston at the eastern Massachusetts source dot; label it with a matching capital key. | The key calls the capital dot a lake.
-
-### s06-R114
-
-Made-up key: dots form Region A; stars form Region B. Circle the region for stars.
-
-Key: Region B.
-
-Look for: Region B.
-
-Samples: Region B. | Region A.
-
-### s06-F114
-
-Made-up record: agreement, 1810; admission, 1814. Circle the admission year.
-
-Key: 1814; agreement and admission label different events.
-
-Look for: 1814; agreement and admission label different events.
-
-Samples: 1814; agreement and admission label different events. | 1810.
+- **X114a** asks: Make the Vermont inset from the strip, including all map parts.
+  - Answer: Burlington by Lake Champlain; Montpelier inland; Green Mountains in central Vermont; title, north, matching scale, consistent key.
+  - Wrong: Capital uses the key's water symbol. (error E, Predicted response; one error only. Shape: Construct a compact city/capital/water/mountain inset from unseen evidence)
+- **X114b** asks: Explain how your scale matches the source.
+  - Answer: Source and response are the same size; the copied bar represents the same distance.
+  - Wrong: Enlarge only the map while retaining its old scale. (error Q, Predicted response; one error only. Shape: Justify source-to-response calibration after constructing the fresh inset)
+- **P114-1** asks: Compare the two resized bars.
+  - Answer: A doubled map needs the doubled bar.
+  - Wrong: The doubled map keeps its original bar. (error Q, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P114-2** asks: Annotate the capital on the separate practice layer.
+  - Answer: Locate Boston at the eastern Massachusetts source dot; label it with a matching capital key.
+  - Wrong: The key calls the capital dot a lake. (error E, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **R114** asks: Made-up key: dots form Region A; stars form Region B. Circle the region for stars.
+  - Answer: Region B.
+  - Wrong: Region A. (error L, Fresh component task; no held source arrangement)
+- **F114** asks: Made-up record: agreement, 1810; admission, 1814. Circle the admission year.
+  - Answer: 1814; agreement and admission label different events.
+  - Wrong: 1810. (error N, Fresh component task; no held source arrangement)
 
 ## Day 115
 
-### s06-X115
-
-Complete the Georgia inset using the source and map parts.
-
-Key: Augusta beside Savannah River; Blue Ridge in northern Georgia; distinct symbols, title, north, matching bar and key.
-
-Look for: Augusta beside Savannah River; Blue Ridge in northern Georgia; distinct symbols, title, north, matching bar and key.
-
-Samples: Augusta beside Savannah River; Blue Ridge in northern Georgia; distinct symbols, title, north, matching bar and key. | Mountains at the river mouth.
-
-### s06-P115-1
-
-Annotate one water feature on the practice layer.
-
-Key: Retain the Chattahoochee line beside the western Georgia boundary, following the source.
-
-Look for: Retain the Chattahoochee line beside the western Georgia boundary, following the source.
-
-Samples: Retain the Chattahoochee line beside the western Georgia boundary, following the source. | The line follows the eastern boundary.
-
-### s06-P115-2
-
-Check the symbol against this separate key.
-
-Key: A wavy line means river in the separate supplied key.
-
-Look for: A wavy line means river in the separate supplied key.
-
-Samples: A wavy line means river in the separate supplied key. | The wavy line means city.
-
-### s06-R115
-
-A triangle means hill in this made-up key. Label the triangle.
-
-Key: Hill.
-
-Look for: Hill.
-
-Samples: Hill. | River.
+- **X115** asks: Complete the Georgia inset using the source and map parts.
+  - Answer: Augusta beside Savannah River; Blue Ridge in northern Georgia; distinct symbols, title, north, matching bar and key.
+  - Wrong: Mountains at the river mouth. (error L, Predicted response; one error only. Shape: Finish an unseen bounded city/river/mountain inset with conventions)
+- **P115-1** asks: Annotate one water feature on the practice layer.
+  - Answer: Retain the Chattahoochee line beside the western Georgia boundary, following the source.
+  - Wrong: The line follows the eastern boundary. (error L, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P115-2** asks: Check the symbol against this separate key.
+  - Answer: A wavy line means river in the separate supplied key.
+  - Wrong: The wavy line means city. (error E, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **R115** asks: A triangle means hill in this made-up key. Label the triangle.
+  - Answer: Hill.
+  - Wrong: River. (error E, Fresh component task; no held source arrangement)
 
 ## Day 116
 
-### s06-X116
-
-Map the four features on the grid with map parts.
-
-Key: River x=0; soil square from (1,1) to (3,3); wheat at (2,2); flour mill at (0,1). Four distinct key entries, north, title; full width represents 40 km.
-
-Look for: River x=0; soil square from (1,1) to (3,3); wheat at (2,2); flour mill at (0,1). Four distinct key entries, north, title; full width represents 40 km.
-
-Samples: River x=0; soil square from (1,1) to (3,3); wheat at (2,2); flour mill at (0,1). Four distinct key entries, north, title; full width represents 40 km. | The flour mill is the soil resource.
-
-### s06-P116-1
-
-Sort each source feature as natural or built.
-
-Key: Kansas River is natural; Topeka is a built settlement.
-
-Look for: Kansas River is natural; Topeka is a built settlement.
-
-Samples: Kansas River is natural; Topeka is a built settlement. | Topeka is a natural resource.
-
-### s06-P116-2
-
-Annotate the single Kansas source layer.
-
-Key: Retain the Kansas River line across northeastern Kansas, following the source.
-
-Look for: Retain the Kansas River line across northeastern Kansas, following the source.
-
-Samples: Retain the Kansas River line across northeastern Kansas, following the source. | The river follows the southern boundary.
-
-### s06-R116
-
-A made-up map doubles in width. Choose a bar: unchanged or doubled.
-
-Key: Doubled.
-
-Look for: Doubled.
-
-Samples: Doubled. | Unchanged.
-
-### s06-P116
-
-Made-up cards: water; orchard growing pears; kitchen canning pears. Label resource, farming, processing.
-
-Key: Water: resource; orchard: farming; kitchen: processing.
-
-Look for: Water: resource; orchard: farming; kitchen: processing.
-
-Samples: Water: resource; orchard: farming; kitchen: processing. | The kitchen is the natural resource.
-
-### s06-P116-3
-
-Shade each source area on its separate outline. Add a label and matching key.
-
-Key: Resource: salt under central/south-central Kansas. Farming: soybeans more common in eastern Kansas. Industry: salt mining in central Kansas. Each on a separate outline with matching label/key; broad areas, not parcel boundaries.
-
-Look for: Keep salt resource, soybean farming and mining industry on three different outlines. Use each stated source area; accept approximate shading rather than exact borders.
-
-Samples: Central salt resource; eastern soybean farming; central salt mining industry, separately located and keyed. | All three layers show only a dot labeled Topeka.
+- **X116** asks: Map the four features on the grid with map parts.
+  - Answer: River x=0; soil square from (1,1) to (3,3); wheat at (2,2); flour mill at (0,1). Four distinct key entries, north, title; full width represents 40 km.
+  - Wrong: The flour mill is the soil resource. (error T, Predicted response; one error only. Shape: Transfer an invented resource/production arrangement onto a blank four-by-four grid)
+- **P116-1** asks: Sort each source feature as natural or built.
+  - Answer: Kansas River is natural; Topeka is a built settlement.
+  - Wrong: Topeka is a natural resource. (error T, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P116-2** asks: Annotate the single Kansas source layer.
+  - Answer: Retain the Kansas River line across northeastern Kansas, following the source.
+  - Wrong: The river follows the southern boundary. (error L, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **R116** asks: A made-up map doubles in width. Choose a bar: unchanged or doubled.
+  - Answer: Doubled.
+  - Wrong: Unchanged. (error Q, Fresh component task; no held source arrangement)
+- **P116** asks: Made-up cards: water; orchard growing pears; kitchen canning pears. Label resource, farming, processing.
+  - Answer: Water: resource; orchard: farming; kitchen: processing.
+  - Wrong: The kitchen is the natural resource. (error T, Fresh component task; no held source arrangement)
+- **P116-3** asks: Shade each source area on its separate outline. Add a label and matching key.
+  - Answer: Resource: salt under central/south-central Kansas. Farming: soybeans more common in eastern Kansas. Industry: salt mining in central Kansas. Each on a separate outline with matching label/key; broad areas, not parcel boundaries.
+  - Wrong: All three layers show only a dot labeled Topeka. (error R, Locations are source areas, not the earlier city reminder)
 
 ## Day 117
 
-### s06-X117a
-
-Add the forced route using the inset's key.
-
-Key: A directional forced-movement arrow from the northwest homeland locator toward Bosque Redondo in eastern New Mexico; not an exploration route.
-
-Look for: A directional forced-movement arrow from the northwest homeland locator toward Bosque Redondo in eastern New Mexico; not an exploration route.
-
-Samples: A directional forced-movement arrow from the northwest homeland locator toward Bosque Redondo in eastern New Mexico; not an exploration route. | A solid exploration line replaces the dashed forced-movement arrow.
-
-### s06-X117b
-
-Explain why one undated boundary would mislead.
-
-Key: Homeland before removal, forced confinement in 1864 to 1868 and present reservation lands represent different times and relationships.
-
-Look for: Homeland before removal, forced confinement in 1864 to 1868 and present reservation lands represent different times and relationships.
-
-Samples: Homeland before removal, forced confinement in 1864 to 1868 and present reservation lands represent different times and relationships. | All three dated land relationships are identical.
-
-### s06-P117-1
-
-Identify the date and relationship on this single land layer.
-
-Key: Before 1863: Mescalero homeland; 1863 to 1865: forced confinement; present: Mescalero reservation land. Label each separate locator.
-
-Look for: Before 1863: Mescalero homeland; 1863 to 1865: forced confinement; present: Mescalero reservation land. Label each separate locator.
-
-Samples: Before 1863: Mescalero homeland; 1863 to 1865: forced confinement; present: Mescalero reservation land. Label each separate locator. | All three locators show the present reservation.
-
-### s06-P117-2
-
-Distinguish the exploration line from the settlement dot.
-
-Key: Coronado 1540 line represents expedition movement; Albuquerque 1706 dot represents settlement location.
-
-Look for: Coronado 1540 line represents expedition movement; Albuquerque 1706 dot represents settlement location.
-
-Samples: Coronado 1540 line represents expedition movement; Albuquerque 1706 dot represents settlement location. | The settlement dot is the expedition route.
-
-### s06-R117
-
-Made-up cards: sand; a building. Circle what nature supplied.
-
-Key: Sand.
-
-Look for: Sand.
-
-Samples: Sand. | Building.
-
-### s06-P117
-
-Copy the climate label onto its own New Mexico outline.
-
-Key: Dry northwest plateau, located on the northwest climate layer; no statewide climate claim.
-
-Look for: Dry northwest plateau, located on the northwest climate layer; no statewide climate claim.
-
-Samples: Dry northwest plateau, located on the northwest climate layer; no statewide climate claim. | All New Mexico has one identical climate.
-
-### s06-F117
-
-Copy the Rio Grande line onto its own outline.
-
-Key: A north-south line following the supplied New Mexico source.
-
-Look for: A north-south line following the supplied New Mexico source.
-
-Samples: A north-south line following the supplied New Mexico source. | A line following the eastern state boundary.
+- **X117a** asks: Add the forced route using the inset's key.
+  - Answer: A directional forced-movement arrow from the northwest homeland locator toward Bosque Redondo in eastern New Mexico; not an exploration route.
+  - Wrong: A solid exploration line replaces the dashed forced-movement arrow. (error E, Predicted response; one error only. Shape: Annotate a forced route on an unseen Navajo dated-land locator)
+- **X117b** asks: Explain why one undated boundary would mislead.
+  - Answer: Homeland before removal, forced confinement in 1864 to 1868 and present reservation lands represent different times and relationships.
+  - Wrong: All three dated land relationships are identical. (error F, Predicted response; one error only. Shape: Explain temporal land relationships rather than copy a boundary)
+- **P117-1** asks: Identify the date and relationship on this single land layer.
+  - Answer: Before 1863: Mescalero homeland; 1863 to 1865: forced confinement; present: Mescalero reservation land. Label each separate locator.
+  - Wrong: All three locators show the present reservation. (error F, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P117-2** asks: Distinguish the exploration line from the settlement dot.
+  - Answer: Anza 1774 line represents expedition movement; Albuquerque 1706 dot represents settlement location.
+  - Wrong: The settlement dot is the expedition route. (error E, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **R117** asks: Made-up cards: sand; a building. Circle what nature supplied.
+  - Answer: Sand.
+  - Wrong: Building. (error T, Fresh component task; no held source arrangement)
+- **P117** asks: Copy the climate label onto its own New Mexico outline.
+  - Answer: Dry northwest plateau, located on the northwest climate layer; no statewide climate claim.
+  - Wrong: All New Mexico has one identical climate. (error L, Fresh component task; no held source arrangement)
+- **F117** asks: Copy the Rio Grande line onto its own outline.
+  - Answer: A north-south line following the supplied New Mexico source.
+  - Wrong: A line following the eastern state boundary. (error L, Fresh component task; no held source arrangement)
 
 ## Day 118
 
-### s06-X118
+- **X118** asks: Make the Washington inset with four features and matching map parts.
+  - Answer: Columbia River, Space Needle at Seattle, Olympic National Park on Olympic Peninsula, Fort Vancouver by Columbia; distinct symbols and title/north/key/scale.
+  - Wrong: Only a place list outside an unchanged outline. (error R, Predicted response; one error only. Shape: Construct a new four-category regional inset)
+- **P118-1** asks: Classify the features on the separate Oregon layers.
+  - Answer: Crater Lake National Park: park; Fort Clatsop: historic site; made-up coast rock: landmark example.
+  - Wrong: Fort Clatsop is a river. (error E, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **P118-2** asks: Annotate one physical source layer without adding the other categories.
+  - Answer: Retain the Crater Lake locator in southern Oregon, or the Snake River line along the eastern border; label the feature at its source position.
+  - Wrong: Crater Lake is on the northern boundary. (error L, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
+- **R118** asks: The Mescalero present-land locator shows which time: present or 1863 confinement?
+  - Answer: Present; confinement is a separate dated relationship.
+  - Wrong: 1863 confinement. (error F, Fresh component task; no held source arrangement)
 
-Make the Washington inset with four features and matching map parts.
-
-Key: Columbia River, Space Needle at Seattle, Olympic National Park on Olympic Peninsula, Fort Vancouver by Columbia; distinct symbols and title/north/key/scale.
-
-Look for: Columbia River, Space Needle at Seattle, Olympic National Park on Olympic Peninsula, Fort Vancouver by Columbia; distinct symbols and title/north/key/scale.
-
-Samples: Columbia River, Space Needle at Seattle, Olympic National Park on Olympic Peninsula, Fort Vancouver by Columbia; distinct symbols and title/north/key/scale. | Only a place list outside an unchanged outline.
-
-### s06-P118-1
-
-Classify the features on the separate Oregon layers.
-
-Key: Crater Lake National Park: park; Fort Clatsop: historic site; made-up coast rock: landmark example.
-
-Look for: Crater Lake National Park: park; Fort Clatsop: historic site; made-up coast rock: landmark example.
-
-Samples: Crater Lake National Park: park; Fort Clatsop: historic site; made-up coast rock: landmark example. | Fort Clatsop is a river.
-
-### s06-P118-2
-
-Annotate one physical source layer without adding the other categories.
-
-Key: Retain the Crater Lake locator in southern Oregon; label the water feature at its source position.
-
-Look for: Retain the Crater Lake locator in southern Oregon; label the water feature at its source position.
-
-Samples: Retain the Crater Lake locator in southern Oregon; label the water feature at its source position. | Crater Lake is on the northern boundary.
-
-### s06-R118
-
-The Mescalero present-land locator shows which time: present or 1863 confinement?
-
-Key: Present; confinement is a separate dated relationship.
-
-Look for: Present; confinement is a separate dated relationship.
-
-Samples: Present; confinement is a separate dated relationship. | 1863 confinement.
+<!-- end keys -->

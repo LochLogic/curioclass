@@ -54,3 +54,19 @@ Owner or data calls (small, not blocking):
 - days.csv day 135 and day 159 codes could add D1.1.3-5 and D2.His.1.3-5 (records scored there).
 - s07-Q4c asks for one result where it may mean one for each option.
 - d118 may still say "stands for" about Winslow's account (now printed in Mourt's Relation).
+
+## Grade 4 (added 2026-12-08, all sections, units and key reads green)
+
+Needs a person:
+- Day 102 Source A river inset (u05-6/assessment-a-river.md): a USGS credit links to a census.gov page; check the link.
+- Gutiérrez essay (NPS "Empires, Wars, Revolutions", sources for day 102 D) answered 403 from the cloud: confirm wording.
+
+Owner or data calls (small, not blocking):
+- days.csv day 122 lists soil as "none"; the day uses a soil layer. Data note only.
+- Nixon's date (1907 or 1910) differs between a source row and a day page; confirm from the source.
+- s05-E6-3 now accepts any correct description of the 1848 land (California included); s05.md's Q6 meets-line names
+  "much of Arizona and New Mexico". Fine as scored; the plan line could add "or another correct description".
+- Small key-read faults kept for the next edit of these files (each logged in its key-read report): stale assessment.md
+  / sources-78.md copies of the day 78 sheet (d078 replaces both), E6a/E6c overlap, s04-E3b could accept "Lucayan
+  (Taíno)", P48-2 practice answer close to the reserved s03-A1d answer, F-ocean reuses M-ocean's dot layout, d037 sheets
+  have no name line, s02-E1 steps could name "Nova Scotia or the Atlantic".

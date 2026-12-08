@@ -12,112 +12,68 @@ Teacher only. Keep separate from child packets.
 
 For each record.md component, use shown, shown with help, or not yet seen. Leave unobserved cells blank. Record access separately from content help. Never total labels.
 
-## s03-A4a
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-The Mesa Verde homes show how people made living spaces under a cliff. The Cahokia earthworks show how a community reshaped land on a large scale. Together the sites document distinct Native communities in America before European arrivals. Credit other supported inferences about community life and historical importance. A structure name alone earns no point. Judge each idea against the child's own description, and do not mark a wrong structure name again. Do not score the work inference from A2f again.
+## Day 58
 
-Look for: Mesa Verde structure linked to earlier community life | Cahokia structure linked to earlier community life | Connects both sites to earlier Native life in American history.
+- **A4a** asks: Explain what each structure tells about earlier community life. Why do both belong in American history?
+  - Answer: The Mesa Verde homes show how people made living spaces under a cliff. The Cahokia earthworks show how a community reshaped land on a large scale. Together the sites document distinct Native communities in America before European arrivals. Credit other supported inferences about community life and historical importance. A structure name alone earns no point. Judge each idea against the child's own description, and do not mark a wrong structure name again. Do not score the work inference from A2f again.
+  - Wrong: History began with European arrivals. (error M, Earlier Native societies belong in American history)
+- **A4b** asks: Why protect this evidence? Use the film record to explain why Mesa Verde matters to descendants.
+  - Answer: Keeping the evidence in place lets people study it in context. The Mesa Verde National Park film record says descendants of the builders speak about Mesa Verde. A supported explanation can connect this to the place's importance as an ancestral home. Accept another valid preservation reason or supported interpretation of the action.
+  - Wrong: The people vanished. (error G, The film record describes living descendants speaking about Mesa Verde)
+  - Wrong: Take objects to save context. (error F, Removal can break location associations)
+- **A5a** asks: Answer our unit question. Link both details to your claim. Give a limit.
+  - Answer: Give a defensible claim about how we know and a justified limit. Judge each detail's link even if its maker is missing. Leave a missing detail's link unobserved. With no details, leave reasoning blank. The film record can support learning from descendants about ancestral places. It gives neither a speaker's words nor an archaeological date. A5b alone scores makers and details.
+  - Wrong: My favorite route must be right. (error H, Preference is not evidence)
+- **A5b** asks: Same paragraph: name two makers. Give one different relevant detail from each.
+  - Answer: Credit one distinct, relevant detail accurately attributed to each of two makers. Count the Mesa Verde National Park film record and photo as one maker. Score each missing maker or detail once here. Credit each complete maker-and-detail component even if its link is missing. A5a scores links.
+  - Wrong: Two titles are enough. (error I, Each maker contributes a relevant detail)
+  - Wrong: Two details from Pigati count as two makers. (error I, One maker is not multiple sources)
+- **A5c** asks: How could knowing how we study earlier people help someone you name?
+  - Answer: Accept any person or group and a specific use for knowing how we learn about earlier people. General praise for accuracy does not explain that use.
+  - Wrong: I like old things. (error N, Personal interest does not explain how the unit question could help someone else)
 
-Shape: Explain each held site's historical contribution.
+## Day 59
 
-Samples: The homes show that people built places to live under cliffs. The earthworks show how another community changed the land. Both help tell the story of Native life before Europeans arrived. | History began with European arrivals.
+- **R1** asks: Compare both dates. Does the camp's location show a crossing? Explain.
+  - Answer: The camp was already there before the recorded opening, and is north of the valley. Its date and location do not show a crossing to the south. Accept other wording that distinguishes presence on the near side from crossing the blocked segment.
+  - Wrong: 12,350 years ago is earlier than 16,800 years ago. (error A, The camp date is farther back in time than the date the valley opened)
+  - Wrong: The find identifies its path. (error B, Presence north of the valley does not show a crossing through it)
+- **R2** asks: A researcher wants to know if both samples came from the same soil deposit. What would you add to each catalog entry to help them tell?
+  - Answer: Record a layer label or description for each sample, or link its depth to a profile that identifies its layer. Credit another record that identifies the deposit for each sample. Depth alone cannot match deposits across squares.
+  - Wrong: Keep the best-looking sample. (error F, Every sample needs context)
+  - Wrong: One opinion is enough. (error O, Layer comparison needs records)
+  - Wrong: Write only how deep each was. (error F, Depth alone cannot identify a layer across squares without a profile or another way to match deposits)
+- **R2K** asks: Which find was left first? Explain what the animal's digging lets you tell.
+  - Answer: We cannot tell which was left first from these positions. The animal moved the bead into its tunnel, and we do not know the original position of the bead.
+  - Wrong: The bead was first because it is lower. (error K, The bead was moved, so current positions do not order the original finds)
+- **R2D** asks: Can the dots tell who governs both towns? Explain using the key.
+  - Answer: No. The dots mark a similarity in roof shapes. That grouping does not identify a government or tell whether the towns have the same government.
+  - Wrong: The same dots show one government. (error D, The key groups places by roof shape and supplies no information about government)
+- **R3** asks: Use the Council's power to explain why the claim is wrong.
+  - Answer: The Council can negotiate with other governments. A current council with this authority acts for the Hopi Tribe, which shows the nation continues. Accept a supported explanation of present self-government using the specific power.
+  - Wrong: The nation vanished. (error G, Current self-government contradicts disappearance)
+- **R4** asks: Support the supplied claim using one connected detail from each record.
+  - Answer: Replaced beams and later usable rooms together support continued use, not every occupant's experience.
+  - Wrong: Titles are enough. (error I, Use actual distinct details)
+  - Wrong: Everyone was happy. (error H, The records do not show every experience)
+- **R4N** asks: Why must the caretaker learn how people used this hall long ago?
+  - Answer: Accept any concrete use the caretaker could make of knowing how earlier people used the hall. For example, the answer could help the caretaker choose which features to protect during repairs or explain the hall's history to visitors.
+  - Wrong: Old rooms are interesting. (error N, Interest alone gives no reason the caretaker needs to know how people used the hall)
 
-## s03-A4b
+<!-- end keys -->
 
-Keeping the evidence in place lets people study it in context. The Mesa Verde National Park film record says descendants of the builders speak about Mesa Verde. A supported explanation can connect this to the place's importance as an ancestral home. Accept another valid preservation reason or supported interpretation of the action.
+## Notes kept by hand
 
-Look for: Evidence preservation linked to a valid reason | Uses the film record to explain why Mesa Verde matters to living descendants.
+These notes say what a card, map or record shows, or how to record a mark. They are not answers.
 
-Shape: Explain preservation and living connections from the paired site information.
-
-Samples: Keeping material in place lets people check how it was used. Descendants speak about Mesa Verde because their ancestors built it. | The people vanished, so take objects.
-
-## s03-A5a
-
-Give a defensible claim about how we know and a justified limit. Judge each detail's link even if its maker is missing. Leave a missing detail's link unobserved. With no details, leave reasoning blank. The film record can support learning from descendants about ancestral places. It gives neither a speaker's words nor an archaeological date. A5b alone scores makers and details.
-
-Look for: Claim answers how we know | Reasoning links the details given; leave any missing detail's link unobserved | Justified limit.
-
-Shape: Make and explain a bounded claim from held evidence.
-
-Samples: Records and dates tell us about earlier people. Pigati's footprints show presence then. Pedersen's dates help test one possible passage. Neither record traces a whole journey. | My favorite route must be right.
-
-## s03-A5b
-
-Credit one distinct, relevant detail accurately attributed to each of two makers. Count the Mesa Verde National Park film record and photo as one maker. Score each missing maker or detail once here. Credit each complete maker-and-detail component even if its link is missing. A5a scores links.
-
-Look for: First named maker with a relevant detail | Different second named maker with a distinct relevant detail.
-
-Shape: Attribute two distinct details in the same argument.
-
-Samples: Pigati's team reports dated footprints. Pedersen's team reports when the sampled passage could support food. | Two details from Pigati count as two makers.
+### Note on s03-A5b
 
 Worked marking example. “Dated records help us learn who was here. Pigati reports old footprints, which show that people were there then. Pedersen reports later food-supporting conditions. Neither traces a whole journey.” A5a shows the claim and limit, but leaves the reasoning cell not yet seen: the paragraph does not connect Pedersen's detail to the claim. A5b shows both maker-and-detail cells. Other defensible links and limits earn credit.
 
 With one attributed detail and a sound link, A5b shows one cell and marks the other not yet seen. In A5a, the given link is shown and the missing detail's link is unobserved.
 
-## s03-A5c
-
-Accept any person or group and a specific use for knowing how we learn about earlier people. General praise for accuracy does not explain that use.
-
-Look for: Person or group named | Specific use for knowing how we learn about earlier people.
-
-Samples: A museum guide can explain to visitors how objects help us learn about earlier people. | I like old things.
-
-## s03-R1
-
-The camp was already there before the recorded opening, and is north of the valley. Its date and location do not show a crossing to the south. Accept other wording that distinguishes presence on the near side from crossing the blocked segment.
-
-Look for: Correct comparison of camp date and valley opening | Uses location to explain why the camp cannot establish a crossing.
-
-Shape: Weigh a crossing claim using the time and location in a held record.
-
-Samples: The camp was there before the valley opened. It was on the north side, so finding it does not show a crossing. | The find identifies its path.
-
-## s03-R2
-
-Record a layer label or description for each sample, or link its depth to a profile that identifies its layer. Credit another record that identifies the deposit for each sample. Depth alone cannot match deposits across squares.
-
-Look for: Proposes a record linked to each sample that identifies its deposit.
-
-Shape: Complete a missing field in the held sample catalog.
-
-Samples: Write down each sample's layer next to its ID. | Write only how deep each was.
-
-## s03-R2K
-
-We cannot tell which was left first from these positions. The animal moved the bead into its tunnel, and we do not know the original position of the bead.
-
-Look for: Uses the recorded movement to explain why the finds cannot be ordered from their present positions.
-
-## s03-R2D
-
-No. The dots mark a similarity in roof shapes. That grouping does not identify a government or tell whether the towns have the same government.
-
-Look for: Uses what the map key groups to explain why the dots do not identify a government.
-
-## s03-R3
-
-The Council can negotiate with other governments. A current council with this authority acts for the Hopi Tribe, which shows the nation continues. Accept a supported explanation of present self-government using the specific power.
-
-Look for: Links the Council's stated negotiating power to a continuing, self-governing Hopi nation.
-
-Shape: Refute a disappearance claim using an attributed power of government.
-
-Samples: The Council can negotiate for the Hopi Tribe today. That shows the nation still governs. | The nation vanished.
-
-## s03-R4
-
-Replaced beams and later usable rooms together support continued use, not every occupant's experience.
-
-## s03-R4N
-
-Accept any concrete use the caretaker could make of knowing how earlier people used the hall. For example, the answer could help the caretaker choose which features to protect during repairs or explain the hall's history to visitors.
-
-Look for: Explains one concrete reason knowing how people used the hall long ago matters to the caretaker.
-
-Shape: Explain why a held historical question matters to the caretaker.
-
-Samples: Knowing how people used the hall could help the caretaker decide which features to preserve during repairs. | Old rooms are interesting.
+### Note on s03-R4N
 
 Use retry-bank.md to assign strips. Check six retries during Reflection and the rest after class. Return papers with a private written move at day 60 Return and repair. Keep unmatched components unresolved.

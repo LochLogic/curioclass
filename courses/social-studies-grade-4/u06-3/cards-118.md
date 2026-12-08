@@ -9,7 +9,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 ## Separate Oregon layers
 
-The Columbia is a river. Crater Lake National Park is a park.
+The Snake River is a river. Crater Lake National Park is a park.
 Fort Clatsop is a historic site. An original coast-rock sketch illustrates a landmark category.
 The coast-rock sketch is made up. It does not identify a real rock.
 

@@ -10,82 +10,49 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X151
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Port closure reduced inland fruit deliveries. Bridge closure changed delivery routes and traffic in another county. No price change is stated.
+## Day 151
 
-Look for: Port closure reduced inland fruit deliveries. Bridge closure changed delivery routes and traffic in another county. No price change is stated.
+- **X151** asks: Made up: A storm closed a fruit port; inland shops received less fruit. A factory accident closed a bridge; deliveries detoured through another county. Explain each event's distant effect.
+  - Answer: Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed.
+  - Wrong: Only the port and bridge places were affected. (error E, Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed)
+- **P151** asks: Read Wind and Fire separately. Label evidence of unusable housing or changed work. Mark available receiving services.
+  - Answer: Wind: unusable apartment rooms; another district offers temporary rooms. Fire: closed workplaces; another town records job inquiries. Neither proves everyone moved.
+  - Wrong: Every worker moved homes. (error N, Wind: unusable apartment rooms; another district offers temporary rooms. Fire: closed workplaces; another town records job inquiries. Neither proves everyone moved)
 
-Samples: Port closure reduced inland fruit deliveries. Bridge closure changed delivery routes and traffic in another county. No price change is stated. | Only the port and bridge places were affected.
+## Day 152
 
-## s07-X152
+- **X152** asks: Use the flood record. Identify the decision-maker for each service.
+  - Answer: Town officials: shelter. County officials: buses. National agency: repair funding. These responsibilities are stipulated, not universal.
+  - Wrong: One national body controls every service. (error O, The record assigns town, county and national responsibilities separately)
+- **RET152** asks: Review: level of government and taking part. Name one public service and one way residents participate.
+  - Answer: Accept a public service, such as a warning or library, and attending a meeting, volunteering or staying informed. This is retrieval, not a claim about universal responsibility.
+  - Wrong: Only national officials can do public work. (error O, Accept a public service, such as a warning or library, and attending a meeting, volunteering or staying informed. This is retrieval, not a claim about universal responsibility)
+- **P152** asks: Use each source separately. Mark responsibility words, participation words or a policy-stage clue. Label missing evidence.
+  - Answer: AID: eligibility limits; other help may exist. FL1: weaknesses, study commission and code taking effect. FL2: public comments show participation; technical recommendations inform changes. Request: asking, not adoption. The notices name their responsible bodies. Today's cards do not say who adopted the code.
+  - Wrong: One source establishes every authority and stage. (error x, Each source gives only some responsibilities, participation or stage clues)
+- **X152b** asks: In this made-up flood case, explain one way residents could participate.
+  - Answer: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief.
+  - Wrong: Residents must wait because government does everything. (error O, Residents can also take part)
 
-Town officials: shelter. County officials: buses. National agency: repair funding. These responsibilities are stipulated, not universal.
+## Day 153
 
-Look for: Town officials: shelter. County officials: buses. National agency: repair funding. These responsibilities are stipulated, not universal.
+- **X153** asks: Made-up school rule: A blocked music-room doorway delayed class entry. Students sent the school board a doorway survey. The board heard evidence and approved a clear-doorway rule. Later entry checks led the board to add a storage shelf. Complete the rule's problem, proposer, decision and later-revision chain.
+  - Answer: Problem: a blocked doorway delayed entry. Proposer: students, with a survey. Decision: the board heard evidence and approved the rule. Later revision: entry checks led the board to add a shelf.
+  - Wrong: The students' request alone adopted the rule. (error F, The board approved the rule after hearing evidence)
+- **P153** asks: Place separate document tags under the policy headings. Mark absent evidence instead of inventing an actor.
+  - Answer: FL1: the 1992 weaknesses show a problem. The 1996 commission began work; the 2002 code taking effect is implementation. FL2: the study commission, as a group, recommended one code. The Legislature adopted the recommendations and authorized the code. Later editions show continued change. No individual author or particular enacted change is named.
+  - Wrong: The study commission's recommendation was already the adopted code. (error F, A recommendation is a proposal. The Legislature adopted it)
 
-Samples: Town officials: shelter. County officials: buses. National agency: repair funding. These responsibilities are stipulated, not universal. | One national body controls every service.
+## Day 154
 
-## s07-X153
+- **X154** asks: Made-up island country: Cyclone flooding closed a coastal market. Council moved it uphill; stall funds remain short. Made-up United States: Flooding closed a market. Officials approved raised-ground reopening; only some stalls have funding. Compare a challenge and an opportunity.
+  - Answer: Both records show limited stall funding. Moving the market or approving a raised reopening site offers a place for trading to resume. Higher sites may reduce flood exposure, but neither record proves safety or full reopening.
+  - Wrong: Copy the same plan everywhere. (error G, Both records show limited stall funding. Moving the market or approving a raised reopening site offers a place for trading to resume. Higher sites may reduce flood exposure, but neither record proves safety or full reopening)
+  - Wrong: Short funding means no improvement is possible. (error Q, Funding remains a challenge; relocation or approved reopening still offers a limited improvement)
+- **P154** asks: Read JP, then FL2 separately. Label each response and its limits. Mark a possible improvement or missing evidence.
+  - Answer: JP: planning and temporary housing address a large rebuilding task; some higher-land relocation was underway. Better-protected housing is an opening, not proof every home is safe. FL2: public and technical input offer a way to improve rules; the record does not establish every building is safe.
+  - Wrong: The same response must work everywhere. (error G, JP: planning and temporary housing address a large rebuilding task; some higher-land relocation was underway. Better-protected housing is an opening, not proof every home is safe. FL2: public and technical input offer a way to improve rules; the record does not establish every building is safe)
 
-Problem: a blocked doorway delayed entry. Proposer: students, with a survey. Decision: the board heard evidence and approved the rule. Later revision: entry checks led the board to add a shelf.
-
-Look for: Judge four stages separately: blocked doorway; students with a survey; board hearing and approval; later checks that led to the shelf. Labeled phrases or arrows are enough.
-
-Samples: Blocked doorway -> students sent a survey -> the board heard evidence and approved the rule -> entry checks led the board to add a shelf. | The students' request alone adopted the rule.
-
-## s07-X154
-
-Both lack stall funds. Higher sites offer less flood exposure and continued trading, without ending risk. Each needs its own decisions and conditions.
-
-Look for: Both lack stall funds. Higher sites offer less flood exposure and continued trading, without ending risk. Each needs its own decisions and conditions.
-
-Samples: Both lack stall funds. Higher sites offer less flood exposure and continued trading, without ending risk. Each needs its own decisions and conditions. | Copy the same plan everywhere.
-
-## s07-RET152
-
-Town: shelter rule. State: statewide building rule. National office: aid. Actual powers need actual sources.
-
-Look for: Town: shelter rule. State: statewide building rule. National office: aid. Actual powers need actual sources.
-
-Samples: Town: shelter rule. State: statewide building rule. National office: aid. Actual powers need actual sources. | Guess without evidence.
-
-## s07-P151
-
-Orchard power failure connects lost crates, bakery order and a stated higher quote. Higher cost is explicit only in this invented record. Residence/service words elsewhere require their own evidence.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Orchard power failure connects lost crates, bakery order and a stated higher quote. Higher cost is explicit only in this invented record. Residence/service words elsewhere require their own evidence.
-
-Samples: Orchard power failure connects lost crates, bakery order and a stated higher quote. Higher cost is explicit only in this invented record. Residence/service words elsewhere require their own evidence. | One source describes everybody.
-
-## s07-P152
-
-AID: eligibility limits; other help may exist. FL1: weaknesses, study commission and code taking effect. FL2: public comments show participation; technical recommendations inform changes. Request: asking, not adoption. The notices name their responsible bodies. Today's cards do not say who adopted the code.
-
-Look for: Accept accurate, separate marks of responsibility, participation or policy-stage words, with evidence the card lacks labeled as missing. A request is participation, not adoption.
-
-Samples: FL2: public comments show participation. FL1: the code took effect in 2002; who adopted it is missing. | One source establishes every authority and stage.
-
-## s07-P153
-
-FL1: the 1992 weaknesses show a problem. The 1996 commission began work; the 2002 code taking effect is implementation. FL2: the study commission, as a group, recommended one code. The Legislature adopted the recommendations and authorized the code. Later editions show continued change. No individual author or particular enacted change is named.
-
-Look for: Accept separate tags: 1992 at problem; the study commission as a group at proposer; the Legislature in 1998 and 2000 at authorized adoption; later editions at later revision. Keep 2002 beside adoption as implementation. Mark the particular enacted change and any individual author as missing. No joined account is needed.
-
-Samples: FL2, 1998: the Legislature adopted recommendations, so adoption. FL2: later editions, so revision; the particular change is missing. | The study commission's recommendation was already the adopted code.
-
-## s07-P154
-
-JP shows a large planning/resource task and some higher-ground relocation. FL2 separately shows technical/public review. Neither proves every home or building became safe.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. JP shows a large planning/resource task and some higher-ground relocation. FL2 separately shows technical/public review. Neither proves every home or building became safe.
-
-Samples: JP shows a large planning/resource task and some higher-ground relocation. FL2 separately shows technical/public review. Neither proves every home or building became safe. | One source describes everybody.
-
-## s07-X152b
-
-Residents could submit evidence about needs, attend a public meeting or join authorized adult relief.
-
-Look for: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief.
-
-Samples: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief. | Residents must wait because government does everything.
+<!-- end keys -->

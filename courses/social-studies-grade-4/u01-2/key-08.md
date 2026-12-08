@@ -11,38 +11,29 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P8-R
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Reed Road.
+## Day 8
 
-Look for: Uses the fresh town and wider windows; ungraded repair of selection.
+- **P8-R** asks: Circle the road label missing from the wider repair window.
+  - Answer: Reed Road.
+  - Wrong: Every wider map has every road. (error D, Predicted response; score the geographic idea separately from spelling)
+- **P8-1** asks: Find one detail contradicting the supplied statement.
+  - Answer: The continent view has no road lines, though the town view does.
+  - Wrong: I like this map. (error H, Predicted response; score the geographic idea separately from spelling)
+- **P8-2** asks: Annotate what the supplied weather-map choice cannot display.
+  - Answer: The town view cannot display both separated weather stations in the state view.
+  - Wrong: Town views cover the entire state. (error D, Predicted response; score the geographic idea separately from spelling)
+- **P8-3** asks: Mark the detail that disproves the supplied water-inventory claim.
+  - Answer: The local pond is drawn on the town view but omitted from the continent view.
+  - Wrong: Every pond must be on the continent map. (error N, Predicted response; score the geographic idea separately from spelling)
+- **P8-4** asks: Replace the unsupported statement with one supported map detail.
+  - Answer: The town view shows Reed Road. Accept another directly visible detail.
+  - Wrong: The map shows every person. (error H, Predicted response; score the geographic idea separately from spelling)
+- **X8** asks: Which map best supports this walk? Use mapped features to explain your choice.
+  - Answer: The town view supports the made-up walk. It shows the garden, the hall, the dashed route along streets between them and the Elliott Bay shoreline.
+  - Wrong: I like this map. (error H, Predicted response; score the geographic idea separately from spelling)
+  - Wrong: The continent map gives every street. (error D, Expects local detail on the broad view)
+  - Wrong: The shoreline alone locates every street turn. (error H, The justification does not use the mapped street information)
 
-## s01-P8-1
-
-The continent view has no road lines, though the town view does.
-
-Look for: Points to actual mapped information rather than map size or preference.
-
-## s01-P8-2
-
-The town view cannot display both separated weather stations in the state view.
-
-Look for: Critiques the supplied choice using its coverage; no new navigation or walk case.
-
-## s01-P8-3
-
-The local pond is drawn on the town view but omitted from the continent view.
-
-Look for: Uses actual pond depiction and its omission to challenge the claim.
-
-## s01-P8-4
-
-The town view shows Reed Road. Accept another directly visible detail.
-
-Look for: Writes a supported replacement tied to a named view.
-
-## s01-X8
-
-The town view supports the made-up walk. It shows the garden, the hall, the dashed route along streets between them and the Elliott Bay shoreline.
-
-Look for: Selects the town view.; Explains the choice with mapped features of the walk, such as places, streets, the route or the shoreline; no separate limit response.
+<!-- end keys -->

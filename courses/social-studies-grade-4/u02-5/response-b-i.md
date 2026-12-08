@@ -13,7 +13,7 @@ An advertisement says: We opened May 6. We have the best seats.
 
 **s02-P38b-I**
 
-Explain which theater these records describe.
+Do these records show that every theater opened May 6? Explain.
 
 _________________________________________________________________
 

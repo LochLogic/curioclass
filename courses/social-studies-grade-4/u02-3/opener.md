@@ -31,7 +31,7 @@ Private desk findings use the same roster. Retain parallel listener replies; E8b
 Day 38 holds four sequential five-minute groups, one priority per student.
 
 ## Supplies and access
-report-frame; source logs; feedback-slips; listener-slips; speaking-roster; individual draft and revision; teacher-only component record; separate X27/X28 half slips and X29 paper.
+report-frame; source logs; report-slips; listener-slips; speaking-roster; individual draft and revision; teacher-only component record; separate X27/X28 half slips and X29 paper.
 Read selected sources neutrally. Use enlarged maps, dictation and labeled drawings without reasoning hints.
 Forty minutes; 600 teacher words and 350 student words at most; student sentences at most 15 words.
 Prepared print and original diagrams replace screens, visitors and unopened photographs.

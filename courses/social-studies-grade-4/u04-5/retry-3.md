@@ -10,7 +10,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Made-up diagram: 1508 is written over a marker halfway between 1500 and 1510.
+Made-up diagram: someone wrote 1508 over this marker.
 
 ![Faulty supplied marker label](retry-3-line.svg)
 

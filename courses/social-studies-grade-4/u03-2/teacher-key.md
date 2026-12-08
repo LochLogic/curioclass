@@ -1,5 +1,5 @@
 ---
-piece: opener
+piece: story
 course: social-studies-grade-4
 unit: 3.2
 stretch: 3
@@ -12,264 +12,133 @@ Teacher only. Keep separate from child pages.
 
 One scale: shown; shown with help; not yet seen. Record access separately from content help. Leave unobserved cells blank; never average labels.
 
-## s03-K45-1
-
-Crossing between Asia and North America.
-
-Look for: Find the exposed-land label. | Match it to the crossing question. | Keep the southern passage question separate.
-
-Samples: Crossing between Asia and North America. | The whole southern passage is proved.
-
-## s03-P45-1
-
-crossing
-
-Look for: Classifies the label by the route question it addresses.
-
-Samples: crossing | This proves every part of a journey.
-
-## s03-P45-2 and s03-P45-3
-
-southern passage
-
-Look for: Classifies the label by the route question it addresses.
-
-Samples: southern passage | This proves every part of a journey.
-
-## s03-P45-Q
-
-Was ice blocking the passage? Accept a relevant question about southern ice, food or passage.
-
-Look for: Names a condition needing separate evidence.
-
-Samples: the answer above. | The land connection answers every southern question.
-
-## s03-P45-R
-
-12,000 years ago.
-
-Look for: Identifies the larger years-ago count as farther back, using today as the reference.
-
-Samples: 12,000 years ago. | 2,000 years ago.
-
-## s03-X45a
-
-About 20,000 years ago, dry land joined Asia and North America, so walking across was possible. About 11,000 years ago, the sea flooded that land, so later people could not walk across it. Neither drawing proves anyone crossed, and the student does not need to say so.
-
-Look for: Reads the change from dry land to sea and explains its effect on walking across.
-
-Samples: First there was land to walk on. Later the sea covered it, so people could not walk across there. | It proves the whole inland journey.
-
-## s03-X45b
-
-The first drawing shows ice farther south. The later drawing gives no information there. Neither shows when a way south was open or whether people could use it. Accept another accurate missing detail about the south, linked to a drawing.
-
-Look for: Names missing evidence about the way south and links it to what a drawing shows or leaves out.
-
-Samples: The later drawing has no information farther south, so it cannot show when a path opened. | The drawings prove the way south was open.
-
-## s03-K46-1
-
-stone points
-
-Look for: Locate the object words in the report. | Mark stone points, without tracing a journey.
-
-Samples: Stone points. | A complete journey.
-
-## s03-P46-1
-
-observation of what the report states
-
-Samples: observation of what the report states | The complete route is proved.
-
-## s03-P46-2
-
-possibility
-
-Look for: Identifies a possible combination of route segments, without claiming use.
-
-Samples: possibility | The complete route is proved.
-
-## s03-P46-3
-
-overreach
-
-Look for: Identifies a complete-journey conclusion unsupported by the reported points.
-
-Samples: overreach | The complete route is proved.
-
-## s03-P46-Q
-
-Every, from the statement about every stage. Accept trace with a relevant explanation.
-
-Look for: Identifies language claiming a complete journey without evidence.
-
-Samples: the answer above. | Dated proves the full trip.
-
-## s03-P46-R
-
-Food traces.
-
-Samples: Food traces. | Continent names.
-
-## s03-P46-S
-
-Molly Rosbach; 2022; public readers. Accept the university research report as maker attribution.
-
-Look for: Names the report maker, publication year and public audience rather than a journey witness.
-
-Samples: the answer above. | A traveler recording every journey stage.
-
-## s03-X46a
-
-Reported presence by about 15,500 years ago, not first arrival.
-
-Look for: Reports presence by a period.
-
-Samples: People were there by about 15,500 years ago. | The first people arrived exactly then.
-
-## s03-X46b
-
-It does not trace a route, prove boats or rule out a Beringia segment.
-
-Look for: States a relevant route uncertainty.
-
-Samples: The points do not trace their journey. | Coastal travel rules out Beringia.
-
-## s03-K47-1
-
-Hopi Tribe.
-
-Look for: Keep that name attached to this public introduction.
-
-Samples: Hopi Tribe. | Every Native nation.
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 45
+
+- **K45-1** asks: A label says land was exposed. Which question needs it: crossing or southern passage?
+  - Answer: Crossing between Asia and North America.
+  - Wrong: The whole southern passage is proved. (error C, Crossing between Asia and North America)
+- **P45-1** asks: Classify "exposed land" as crossing or southern passage evidence.
+  - Answer: crossing.
+  - Wrong: This proves every part of a journey. (error C, Match one evidence label to one question, without inferring a complete route)
+- **P45-2** asks: Classify "ice distribution" as crossing or southern passage evidence.
+  - Answer: southern passage.
+  - Wrong: This proves every part of a journey. (error C, Match one evidence label to one question, without inferring a complete route)
+- **P45-3** asks: Classify "food-supporting conditions" as crossing or southern passage evidence.
+  - Answer: southern passage.
+  - Wrong: This proves every part of a journey. (error C, Match one evidence label to one question, without inferring a complete route)
+- **P45-Q** asks: Write one question about conditions south of the land connection.
+  - Answer: Was ice blocking the passage? Accept a relevant question about southern ice, food or passage.
+  - Wrong: The land connection answers every southern question. (error C, Was ice blocking the passage? Accept a relevant question about southern ice, food or passage)
+- **P45-R** asks: Made-up dates: 12,000 and 2,000 years ago. Which reaches farther into the past?
+  - Answer: 12,000 years ago.
+  - Wrong: 2,000 years ago. (error A, 12,000 years ago)
+- **X45a** asks: Tell how the crossing changed and how that affected walking between continents.
+  - Answer: About 20,000 years ago, dry land joined Asia and North America, so walking across was possible. About 11,000 years ago, the sea flooded that land, so later people could not walk across it. Neither drawing proves anyone crossed, and the student does not need to say so.
+  - Wrong: It proves the whole inland journey. (error C, A crossing does not establish conditions farther south)
+- **X45b** asks: Use one detail from either drawing. What remains unknown about travel farther south?
+  - Answer: The first drawing shows ice farther south. The later drawing gives no information there. Neither shows when a way south was open or whether people could use it. Accept another accurate missing detail about the south, linked to a drawing.
+  - Wrong: The drawings prove the way south was open. (error C, The drawings do not show an open way south)
+
+## Day 46
+
+- **K46-1** asks: Mark the report words that name a made object.
+  - Answer: stone points.
+  - Wrong: Yes, it records the complete journey. (error B, No. It reports dated points at one place)
+- **P46-1** asks: Classify this supplied statement: "The report describes dated points."
+  - Answer: observation of what the report states.
+  - Wrong: The complete route is proved. (error B, A dated find does not record every travel stage)
+- **P46-2** asks: Classify this supplied statement: "People could combine land and coastal segments."
+  - Answer: possibility.
+  - Wrong: The complete route is proved. (error B, A dated find does not record every travel stage)
+- **P46-3** asks: Classify this supplied statement: "These points trace every stage of a journey."
+  - Answer: overreach.
+  - Wrong: The complete route is proved. (error B, A dated find does not record every travel stage)
+- **P46-Q** asks: Copy one word from a supplied statement that claims too much.
+  - Answer: Every, from the statement about every stage. Accept trace with a relevant explanation.
+  - Wrong: Dated proves the full trip. (error B, Every, from the statement about every stage. Accept trace with a relevant explanation)
+- **P46-R** asks: Investigate food along a passage. Choose a useful label: food traces or continent names.
+  - Answer: Food traces.
+  - Wrong: Continent names. (error C, Food traces)
+- **P46-S** asks: Record Source 46A's maker, date and audience in your source log.
+  - Answer: Molly Rosbach; 2022; public readers. Accept the university research report as maker attribution.
+  - Wrong: A traveler recording every journey stage. (error B, Molly Rosbach; 2022; public readers. Accept the university research report as maker attribution)
+- **X46a** asks: What does the Friedkin finding establish about people there?
+  - Answer: Reported presence by about 15,500 years ago, not first arrival.
+  - Wrong: The first people arrived exactly then. (error B, A dated find is not a first-arrival record)
+- **X46b** asks: What does this finding leave unknown about a coastal journey?
+  - Answer: It does not trace a route, prove boats or rule out a Beringia segment.
+  - Wrong: It proves arrival only by boat. (error B, Presence does not identify a journey)
+  - Wrong: Coastal travel rules out Beringia. (error J, Land and coast can join)
+
+## Day 47
+
+- **K47-1** asks: Which words on label 1 name its teller?
+  - Answer: Hopi Tribe.
+  - Wrong: Every Native nation. (error L, Hopi Tribe)
+- **P47-1** asks: Underline the teller on public label 1.
+  - Answer: Hopi Tribe.
+  - Wrong: One teller speaks for all nations. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-2** asks: Underline the teller on public label 2.
+  - Answer: Indian Pueblo Cultural Center.
+  - Wrong: One teller speaks for all nations. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-3** asks: Underline the teller on public label 3.
+  - Answer: Andrea A. Hunter, Osage Nation.
+  - Wrong: One teller speaks for all nations. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-4** asks: Classify this question: "Who tells this account?"
+  - Answer: named public account.
+  - Wrong: A belief test. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-5** asks: Classify this question: "How was this sample dated?"
+  - Answer: archaeological methods.
+  - Wrong: A belief test. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-6** asks: Classify this question: "What does the author say about movement?"
+  - Answer: named public account.
+  - Wrong: A belief test. (error L, Attribute the public statement and identify the question focus without testing beliefs)
+- **P47-Q** asks: Underline the named nation on the separate public-history label.
+  - Answer: Osage Nation.
+  - Wrong: One teller speaks for everyone. (error L, The name identifies whose account it is, without making it speak for everyone)
+- **P47-RB** asks: Made-up field record: people left a camp trace. Its date is missing. Underline the missing information.
+  - Answer: Its date is missing.
+  - Wrong: The record gives the exact first arrival. (error B, Its date is missing)
+- **P47-RJ** asks: Choose a possible sequence: land then coast, or land never with coast.
+  - Answer: Land then coast.
+  - Wrong: Land never with coast. (error J, Land then coast)
+- **X47** asks: Make a label for each account. Name its maker and give one detail from it.
+  - Answer: Credit the Hopi Tribe for the account of ties to Hopitutskwa, and Andrea A. Hunter or the Osage Nation for the account of Ohio Valley origins or movement. Accept accurate wording from the held summaries.
+  - Wrong: One Native story for everyone. (error L, Distinct nations have distinct accounts)
+
+## Day 48
+
+- **P48** asks: Correct this supplied link: "The points prove one complete journey."
+  - Answer: The reported points support presence by a period, not a traced complete journey.
+  - Wrong: The points prove all stages. (error B, A dated location does not trace every journey stage)
+- **P48-2** asks: Revise this supplied argument: Coastal travel rules out a Beringia crossing.
+  - Answer: A Beringia crossing could precede coastal travel; neither segment is proved by this report.
+  - Wrong: Coastal travel makes Beringia impossible. (error J, A Beringia crossing could precede coastal travel; neither segment is proved by this report)
+- **P48-G** asks: Review the Nipéhe summary. Choose the supported statement: dated presence or every journey stage.
+  - Answer: Dated presence.
+  - Wrong: Every journey stage. (error B, Dated presence)
+- **P48-R** asks: Separate label: Public history. Teller: Andrea A. Hunter, Osage Nation. Underline the teller.
+  - Answer: Andrea A. Hunter, Osage Nation.
+  - Wrong: All Native nations. (error L, Andrea A. Hunter, Osage Nation)
+- **P48-W** asks: Replace one unsupported reason in the supplied Nipéhe argument.
+  - Answer: The report describes made objects at a dated location, supporting presence there. It does not trace the full journey.
+  - Wrong: I like the coast, so it is proved. (error H, Source 46A reports dated points at Nipéhe. Made objects support presence there; the full journey remains unknown. Accept a cautious combined-route possibility linked to the evidence limit)
+- **X48a** asks: What does the dated net show about people and their routes?
+  - Answer: The net tied to a post records human activity on that coast by 10,000 years ago. Both routes remain possible. The net gives no route or proof of travel by boat.
+  - Wrong: Coastal find proves boat arrival. (error B, A coastal location does not trace a journey)
+  - Wrong: An open inland route proves use. (error C, Usability does not establish use)
+- **X48b** asks: What new find could help you favor a route? Explain how it would change your claim.
+  - Answer: Propose a specific find and explain how its date, location or type would support a tentative route claim. Credit a justified change in confidence or showing why a route is less likely. This scores a claim about possible new evidence, separately from X48a's reading of the current record.
+  - Wrong: Choose the route we like. (error H, Preference is not evidence)
+
+<!-- end keys -->
+
+## Notes kept by hand
+
+These notes say what a card, map or record shows, or how to record a mark. They are not answers.
+
+### Note on s03-K47-1
 
 For P47-1 to P47-3, look for the named teller underlined on each label.
-
-## s03-P47-1
-
-Hopi Tribe
-
-Samples: Hopi Tribe | One teller speaks for all nations.
-
-## s03-P47-2
-
-Indian Pueblo Cultural Center
-
-Samples: Indian Pueblo Cultural Center | One teller speaks for all nations.
-
-## s03-P47-3
-
-Andrea A. Hunter, Osage Nation
-
-Samples: Andrea A. Hunter, Osage Nation | One teller speaks for all nations.
-
-## s03-P47-4
-
-named public account
-
-Look for: Classifies the focus of the question, without ranking whole accounts.
-
-Samples: named public account | A belief test.
-
-## s03-P47-5
-
-archaeological methods
-
-Look for: Classifies the focus of the question, without ranking whole accounts.
-
-Samples: archaeological methods | A belief test.
-
-## s03-P47-6
-
-named public account
-
-Look for: Classifies the focus of the question, without ranking whole accounts.
-
-Samples: named public account | A belief test.
-
-## s03-P47-Q
-
-Osage Nation.
-
-Look for: Finds the attribution on a single supplied label, without generating a joint-label rule.
-
-Samples: Osage Nation. | Every nation.
-
-## s03-P47-RB
-
-Its date is missing.
-
-Samples: Its date is missing. | The record gives the exact first arrival.
-
-## s03-P47-RJ
-
-Land then coast.
-
-Look for: Allows land and coast in one possible sequence, without claiming actual travel.
-
-Samples: Land then coast. | Land never with coast.
-
-## s03-X47
-
-Credit the Hopi Tribe for the account of ties to Hopitutskwa, and Andrea A. Hunter or the Osage Nation for the account of Ohio Valley origins or movement. Accept accurate wording from the held summaries.
-
-Look for: Pairs both makers with a detail distinctive to each held account.
-
-Samples: Hopi Tribe: longstanding ties to Hopitutskwa. Andrea A. Hunter for the Osage Nation: origins in the Ohio Valley and movement. | One Native story for everyone.
-
-## s03-P48
-
-The reported points support presence by a period, not a traced complete journey.
-
-Look for: Corrects the complete-journey overclaim while preserving reported presence.
-
-Samples: Points support presence; the full route remains uncertain. | The points prove all stages.
-
-## s03-P48-2
-
-A Beringia crossing could precede coastal travel; neither segment is proved by this report.
-
-Look for: Permits a land-plus-coast sequence without claiming actual use.
-
-Samples: the answer above. | Coastal travel makes Beringia impossible.
-
-## s03-P48-G
-
-Dated presence.
-
-Look for: Uses the report to separate presence from a traced journey.
-
-Samples: Dated presence. | Every journey stage.
-
-## s03-P48-R
-
-Andrea A. Hunter, Osage Nation.
-
-Look for: Underlines the named author and nation on this single label.
-
-Samples: Andrea A. Hunter, Osage Nation. | All Native nations.
-
-## s03-P48-W
-
-The report describes made objects at a dated location, supporting presence there. It does not trace the full journey.
-
-Look for: Repairs one evidence-to-reason link under the supplied claim; does not compose a complete argument.
-
-Samples: Made objects support presence at their recorded location. | My favorite route is proved.
-
-## s03-X48a
-
-The net tied to a post records human activity on that coast by 10,000 years ago. Both routes remain possible. The net gives no route or proof of travel by boat.
-
-Look for: Uses the dated human trace to distinguish presence by then from proof of a route.
-
-Samples: People were on that coast by 10,000 years ago. The net does not tell how they got there. | Coastal find proves boat arrival.
-
-## s03-X48b
-
-Propose a specific find and explain how its date, location or type would support a tentative route claim. Credit a justified change in confidence or showing why a route is less likely. This scores a claim about possible new evidence, separately from X48a's reading of the current record.
-
-Look for: A proposed find and a logically supported tentative route claim about that find.
-
-Samples: A campsite along the coast older than known inland passage would make me favor coastal travel. | Choose the route we like.

@@ -60,6 +60,7 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-A1b | 1: Relative order used in the inland comparison, accepting the student's own A1a plot | _____ | _____ | _____ |
 | s03-A1b | 2: Explains what the dated conditions mean for the proposed inland route | _____ | _____ | _____ |
 | s03-A1b | 3: Explains what these dates can and cannot establish about coastal travel. Do not score an A1a plotting error again. | _____ | _____ | _____ |
+| s03-A1d | 1: Explains that a crossing of Beringia could come first and lead to either the coastal or the inland route south. Follow the child's own A1a plot where used; do not score an A1a or A1b error again. | _____ | _____ | _____ |
 | s03-A1c | 1: MA.4.T2.3, methods. Explains why the drawn cut makes relative order uncertain from depth alone. | _____ | _____ | _____ |
 | s03-A2a | 1: Mesa Verde: Southwest | _____ | _____ | _____ |
 | s03-A2a | 2: Cahokia: Eastern Woodlands. | _____ | _____ | _____ |

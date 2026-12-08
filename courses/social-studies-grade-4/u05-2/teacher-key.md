@@ -10,50 +10,30 @@ credit: All ours.
 
 Teacher only. This key covers the four exit items. Use the current generated item key for practice, repairs and models. Keep separate from student printing. Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave a blank for work not observed. Neutral reading, a scribe or home-language rehearsal alone is access, not content help. Never average components.
 
-## s05-X84-1
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Explain two railway effects using the two arrow symbols.
+## Day 84
 
-Answer: Grain reaches eastern buyers; passengers reach the western town.
+- **X84-1** asks: Explain two railway effects using the two arrow symbols.
+  - Answer: Grain reaches eastern buyers; passengers reach the western town.
+  - Wrong: Tracks themselves bought the West. (error C, One predicted content diagnosis; equivalent supported wording accepted)
+  - Wrong: Tracks prove nobody lived there. (error L, Separate predicted content error; no compound diagnosis)
 
-Look for: Grain reaches eastern buyers; passengers reach the western town. Record each named component separately; content help is separate from reading support.
+## Day 85
 
-Examples, meeting then not meeting: Grain reaches eastern buyers; passengers reach the western town. | Tracks themselves bought the West.
+- **X85-1** asks: Compare the two groups' purposes in these captions.
+  - Answer: Some hoped to gain wealth and return; others intended permanent farms.
+  - Wrong: All women wanted homes; all men wanted gold. (error D, One predicted content diagnosis; equivalent supported wording accepted)
+- **X85-2** asks: Give one trail-life detail from the load caption.
+  - Answer: Travelers discarded belongings when wagons were too heavily loaded.
+  - Wrong: The wagons never needed supplies. (error x, Cold-solved: this response contradicts or fails to identify the printed detail; do not infer another error)
 
-Sources: s05-RAIL.
+## Day 86
 
-## s05-X85-1
+- **X86-1** asks: Explain one reason settlers moved and one unequal effect on residents.
+  - Answer: Farmland attracted settlers; continued trail intrusion pressured Cayuse, Umatilla and Walla Walla lands/resources.
+  - Wrong: Everybody gained equally. (error R, One predicted content diagnosis; equivalent supported wording accepted)
+  - Wrong: The later reservation caused earlier arrivals. (error O, Separate predicted content error; no compound diagnosis)
+  - Wrong: Two dates alone prove cause. (error H, Separate predicted content error; no compound diagnosis)
 
-Compare the two groups' purposes in these captions.
-
-Answer: Some hoped to gain wealth and return; others intended permanent farms.
-
-Look for: Some hoped to gain wealth and return; others intended permanent farms. Record each named component separately; content help is separate from reading support.
-
-Examples, meeting then not meeting: Some hoped to gain wealth and return; others intended permanent farms. | All women wanted homes; all men wanted gold.
-
-Sources: s05-TRAIL.
-
-## s05-X85-2
-
-Give one trail-life detail from the load caption.
-
-Answer: Travelers discarded belongings when wagons were too heavily loaded.
-
-Look for: Travelers discarded belongings when wagons were too heavily loaded. Record each named component separately; content help is separate from reading support.
-
-Examples, meeting then not meeting: Travelers discarded belongings when wagons were too heavily loaded. | The wagons never needed supplies.
-
-Sources: s05-TRAIL.
-
-## s05-X86-1
-
-Explain one reason settlers moved and one unequal effect on residents.
-
-Answer: Farmland attracted settlers; continued trail intrusion pressured Cayuse, Umatilla and Walla Walla lands/resources.
-
-Look for: Farmland attracted settlers; continued trail intrusion pressured Cayuse, Umatilla and Walla Walla lands/resources. Record each named component separately; content help is separate from reading support.
-
-Examples, meeting then not meeting: Farmland attracted settlers; continued trail intrusion pressured Cayuse, Umatilla and Walla Walla lands/resources. | Everybody gained equally.
-
-Sources: s05-TRIBAL.
+<!-- end keys -->

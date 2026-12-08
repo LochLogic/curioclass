@@ -12,7 +12,7 @@ Original summaries of real records, not quotations.
 
 ## A
 
-L'Anse aux Meadows: bronze cloak pin in a dwelling's cooking pit. Later-recorded Norse sagas report regional encounters and conflict.
+Parks Canada: Norse bronze cloak pin in a dwelling's cooking pit, L'Anse aux Meadows. Later-recorded Norse sagas report regional encounters and conflict.
 
 s04-CAMP/SAGA: paraphrase only.
 
@@ -42,11 +42,11 @@ s04-CORTES: paraphrase only.
 
 ## F
 
-Columbus: Spain, Canaries, Bahamas, 1492. Cartier: France, Gulf, St. Lawrence.
+Columbus: Spain, Canaries, Bahamas; landed 1492. Cartier: France, Gulf, St. Lawrence.
 
-Commission: seek gold and riches. Cartier took captives to France.
+Cartier's commission: seek gold and riches. Cartier took captives to France.
 
-Tenochtitlan conquest: 1521. Cortés: 1519 to 1521, Mexico. Magellan-Elcano expedition: 1519 to 1522, oceans.
+Tenochtitlan conquered, 1521. Cortés: 1519 to 1521, Mexico. Magellan-Elcano expedition: 1519 to 1522, oceans.
 
 s04-LOC/CARTIER/MEXICO/MAGELLAN: paraphrase only.
 

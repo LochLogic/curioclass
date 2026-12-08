@@ -25,6 +25,7 @@ This is our classroom grouping. Other atlases may group states differently.
 | 12 | Tennessee | Nashville | 36.2 N, 86.8 W |
 | 13 | Virginia | Richmond | 37.6 N, 77.5 W |
 | 14 | West Virginia | Charleston | 38.3 N, 81.6 W |
+| D | Washington, D.C. (not a state) | National capital district, between Maryland and Virginia on the Potomac | 38.9 N, 77.0 W |
 
 Use one entry at a time. The capital symbol follows the source classification.
 

@@ -11,62 +11,40 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P1-1
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-A shows water features; B shows country borders.
+## Day 1
 
-Look for: Names a visible detail on each map.
+- **P1-1** asks: Name one visible difference between Map A and Map B.
+  - Answer: A shows water features; B shows country borders.
+  - Wrong: Both show everything. (error J, Predicted response; use look-fors, not spelling)
+- **P1-2** asks: Circle the four map parts on Trail Map.
+  - Answer: Title, legend, north arrow and scale bar circled.
+  - Wrong: Only the title is a map part. (error A, Predicted response; use look-fors, not spelling)
+- **P1-3** asks: What does Trail Map’s dotted line mean?
+  - Answer: Walking trail.
+  - Wrong: River. (error A, Predicted response; use look-fors, not spelling)
+- **P1-4** asks: The route uses 4 whole bars. Each bar represents 50 meters. How far is it?
+  - Answer: 200 meters, because 4 times 50 is 200.
+  - Wrong: 4 meters. (error C, Predicted response; use look-fors, not spelling)
+- **P1-5** asks: On Trail Map, which direction is page-up?
+  - Answer: East: north points left, so east points up.
+  - Wrong: North. (error B, Predicted response; use look-fors, not spelling)
+- **K1-1** asks: Match the map-parts question to its information strip.
+  - Answer: How do map parts help us locate features? matches Map parts.
+  - Wrong: Which pencil is prettiest? (error M, Predicted response; use look-fors, not spelling)
+- **P1-6** asks: Sort the strips into needed information and unrelated information.
+  - Answer: Needed: map parts, distance, scale, boundaries, grid. Unrelated: pencil.
+  - Wrong: The pencil strip answers the map question. (error M, Predicted response; use look-fors, not spelling)
+- **P1-7** asks: Annotate one useful detail on Map A or Map B.
+  - Answer: One visible detail annotated with a defensible use.
+  - Wrong: It is useful only because it is my favorite. (error M, Predicted response; use look-fors, not spelling)
+- **X1** asks: Why might the two readers ask different map questions?
+  - Answer: The student needs a walking route. The traveler needs country locations to compare countries. Their different purposes call for different map details.
+  - Wrong: Both readers always need identical map details. (error J, Ignores how the stated walking and country-comparison purposes need different details)
+  - Wrong: Only my favorite map is useful. (error M, States a preference without either reader's need)
+- **X1b** asks: Write one supporting question for one of these readers.
+  - Answer: A focused question for one reader that a map could help answer, such as: Which path leads to the school?
+  - Wrong: Which pencil color is prettiest? (error M, The question fits neither reader's need, and a map cannot help answer it)
 
-## s01-P1-2
-
-Title, legend, north arrow and scale bar circled.
-
-Look for: All four parts found; ungraded retrieval.
-
-## s01-P1-3
-
-Walking trail.
-
-Look for: Uses the printed legend; ungraded retrieval.
-
-## s01-P1-4
-
-200 meters, because 4 times 50 is 200.
-
-Look for: Counts four represented lengths; ungraded retrieval.
-
-## s01-P1-5
-
-East: north points left, so east points up.
-
-Look for: Uses the arrow rather than the page edge; ungraded retrieval.
-
-## s01-K1-1
-
-How do map parts help us locate features? matches Map parts.
-
-Look for: Recall: a supporting question helps answer the big question.; Read the supplied question.; Match it to Map parts; do not generate a two-reader question.
-
-## s01-P1-6
-
-Needed: map parts, distance, scale, boundaries, grid. Unrelated: pencil.
-
-Look for: Five map-information strips together; pencil strip apart.
-
-## s01-P1-7
-
-One visible detail annotated with a defensible use.
-
-Look for: Points to a printed feature or border.; Names what that detail helps a reader find.
-
-## s01-X1
-
-The student needs a walking route. The traveler needs country locations to compare countries. Their different purposes call for different map details.
-
-Look for: Explains how the two stated purposes lead to different needed map information. Accept another supported comparison.
-
-## s01-X1b
-
-A focused question for one reader that a map could help answer, such as: Which path leads to the school?
-
-Look for: Writes one focused question that fits one named reader.; A map could help answer it. Accept another focused question.
+<!-- end keys -->

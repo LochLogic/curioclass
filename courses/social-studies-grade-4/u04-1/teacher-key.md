@@ -12,162 +12,80 @@ Teacher only. Before class, print this key separately. Never display held answer
 
 Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
-## s04-X60-1
-
-Answer: How did voyages change control of land already inhabited?
-
-Look for: An evidence-seeking question connects arrivals with people already living there.
-
-Samples: How did voyages change control of land already inhabited? | Which ship looks prettiest?
-
-## s04-X60-2
-
-Answer: They need accurate labels about their ancestors and living communities.
-
-Look for: Names another reader and a specific accuracy need.
-
-Samples: They need accurate labels about their ancestors and living communities. | I like ships.
-
-## s04-X61-1
-
-Answer: The nail supports repair activity; the journal records winds reported by the crew.
-
-Look for: Connects each record to a distinct contribution.
-
-Samples: The nail supports repair activity; the journal records winds reported by the crew. | The nail tells everyone's thoughts.
-
-## s04-X62-1
-
-Answer: Rope supplier, from Your store.
-
-Look for: Audience inference rests on an inside clue.
-
-Samples: A rope supplier, because it says Your store. | Our class is the audience.
-
-## s04-X62-2
-
-Answer: Requesting stronger rope, from Send stronger rope.
-
-Look for: Purpose inference rests on an inside clue.
-
-Samples: Asking for better rope, because it says Send stronger rope. | The title alone proves purpose.
-
-## s04-X63-1
-
-Answer: Map: Keep clear of this shoal. Drawing: Help pay for repairs.
-
-Look for: Marks navigation warning and repair appeal, or equivalent visible details.
-
-Samples: Map: Keep clear of this shoal. Drawing: Help pay for repairs. | The dates show purpose.
-
-## s04-P60-1
-
-Answer: How did arrivals change land control?
-
-Look for: Selects the evidence-seeking question.
-
-Samples: How did arrivals change land control? | Which flag looks nicest?
-
-## s04-P60-2
-
-Answer: The museum editor.
-
-Look for: Connects accuracy with another person's work.
-
-Samples: The museum editor. | Only someone who likes sails needs history.
-
-## s04-P60-3
-
-Answer: Lee's note: firsthand; author's explanation: later.
-
-Look for: Distinguishes witnessing from later interpretation.
-
-Samples: Lee's note: firsthand; author's explanation: later. | Both were eyewitnesses.
-
-## s04-P60-4
-
-Answer: The Taíno community account; Columbus also described inhabitants.
-
-Look for: Uses attributed inhabited-place evidence.
-
-Samples: The Taíno community account; Columbus also described inhabitants. | Nobody lived there.
-
-## s04-P61-1
-
-Answer: What tools were used or maintained at the site?
-
-Look for: Connects bounded material use to a question.
-
-Samples: What tools were used or maintained at the site? | It reveals everyone's thoughts.
-
-## s04-P61-2
-
-Answer: What did residents think about the voyage?
-
-Look for: Question exceeds the map's geographic information.
-
-Samples: What did residents think about the voyage? | The map tells every opinion.
-
-## s04-P61-3
-
-Answer: The artist heard the story later and imagined the scene.
-
-Look for: Uses access evidence rather than age alone.
-
-Samples: The artist heard the story later and imagined the scene. | Any old drawing is eyewitness evidence.
-
-## s04-P62-1
-
-Answer: Columbus was the voyage observer; Las Casas was the later recorder.
-
-Look for: Separates observer and recorder.
-
-Samples: Columbus was the voyage observer; Las Casas was the later recorder. | The later recorder saw every event.
-
-## s04-P62-2
-
-Answer: Later explanation.
-
-Look for: Recognizes secondary interpretation without calling it worthless.
-
-Samples: Later explanation. | The modern author traveled with Coronado.
-
-## s04-P62-3
-
-Answer: Dock crews.
-
-Look for: Uses the addressed group.
-
-Samples: Dock crews. | Our class.
-
-## s04-P62-4
-
-Answer: Track supplies or arrange replacement lids.
-
-Look for: Purpose supported by inventory/request, with bounded alternatives.
-
-Samples: Track supplies or arrange replacement lids. | Its title proves every purpose.
-
-## s04-P63-1
-
-Answer: Guide repairs.
-
-Look for: Selects supported purpose.
-
-Samples: Guide repairs. | Record rainfall.
-
-## s04-P63-2
-
-Answer: Mapmaker.
-
-Look for: Matches internal reader clue.
-
-Samples: Mapmaker. | Our class.
-
-## s04-P63-3
-
-Answer: Reported conditions.
-
-Look for: Bounds journal usefulness.
-
-Samples: Reported conditions. | Everyone's opinion.
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 60
+
+- **X60-1** asks: Write a supporting question for this exhibit.
+  - Answer: How did voyages change control of land already inhabited?
+  - Wrong: Which ship looks prettiest? (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **X60-2** asks: Explain why answering your question matters to these descendants.
+  - Answer: They need accurate labels about their ancestors and living communities.
+  - Wrong: I like ships. (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P60-1** asks: Choose the question that could help our inquiry.
+  - Answer: How did arrivals change land control?
+  - Wrong: Which flag looks nicest? (error I, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P60-2** asks: Choose the reader who needs accurate historical information.
+  - Answer: The museum editor.
+  - Wrong: Only someone who likes sails needs history. (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P60-3** asks: Sort the records as firsthand or later explanation.
+  - Answer: Lee's note: firsthand; author's explanation: later.
+  - Wrong: Both were eyewitnesses. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P60-4** asks: Name whose account challenges the idea that the islands were empty.
+  - Answer: The Taíno community account; Columbus also described inhabitants.
+  - Wrong: Nobody lived there. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+
+## Day 61
+
+- **X61-1** asks: Explain how the repair object and wind journal add different voyage evidence.
+  - Answer: The nail supports repair activity; the journal records winds reported by the crew.
+  - Wrong: The nail tells everyone's thoughts. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: Naming object and journal explains their contributions. (error S, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P61-1** asks: Which question could this object help answer?
+  - Answer: What tools were used or maintained at the site?
+  - Wrong: It reveals everyone's thoughts. (error B, Object and find context support tool use, not thoughts. Accept other relevant tool-use questions)
+- **P61-2** asks: Name one question this map leaves unanswered.
+  - Answer: What did residents think about the voyage?
+  - Wrong: The map tells every opinion. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P61-3** asks: Explain why its date alone cannot show the artist witnessed the wreck.
+  - Answer: The artist heard the story later and imagined the scene.
+  - Wrong: Any old drawing is eyewitness evidence. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+
+## Day 62
+
+- **X62-1** asks: Infer the letter's audience, using an inside clue.
+  - Answer: Rope supplier, from Your store.
+  - Wrong: Our class is the audience. (error H, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **X62-2** asks: Infer its purpose, using an inside clue.
+  - Answer: Requesting stronger rope, from Send stronger rope.
+  - Wrong: The title alone proves purpose. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P62-1** asks: Identify the voyage observer rather than the later recorder.
+  - Answer: Columbus was the voyage observer; Las Casas was the later recorder.
+  - Wrong: The later recorder saw every event. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P62-2** asks: Classify this as a voyage participant account or a later explanation.
+  - Answer: Later explanation.
+  - Wrong: The modern author traveled with Coronado. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P62-3** asks: Name the intended audience from the notice.
+  - Answer: Dock crews.
+  - Wrong: Our class. (error H, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P62-4** asks: Name a purpose suggested by this record.
+  - Answer: Track supplies or arrange replacement lids.
+  - Wrong: Its title proves every purpose. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+
+## Day 63
+
+- **X63-1** asks: Underline one inside clue suggesting purpose in each image.
+  - Answer: Map: Keep clear of this shoal. Drawing: Help pay for repairs.
+  - Wrong: The dates show purpose. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: Both were made for our class. (error H, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P63-1** asks: Choose the purpose best supported by the notice.
+  - Answer: Guide repairs.
+  - Wrong: Record rainfall. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P63-2** asks: Choose the reader: mapmaker or present-day class.
+  - Answer: Mapmaker.
+  - Wrong: Our class. (error H, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P63-3** asks: Choose its contribution: reported conditions or every resident's opinion.
+  - Answer: Reported conditions.
+  - Wrong: Everyone's opinion. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+
+<!-- end keys -->

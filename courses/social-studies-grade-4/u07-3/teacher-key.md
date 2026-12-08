@@ -10,90 +10,58 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
-## s07-X146
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water.
+## Day 146
 
-Look for: Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water.
+- **X146** asks: Made-up Southeast: A storm damaged drinking-water pipes. Officials supplied clean water. Residents delivered it where requested. Explain how both responses addressed the damage.
+  - Answer: Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water.
+  - Wrong: A storm happened. (error S, Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water)
+  - Wrong: Officials did everything. (error O, Residents delivered the supplied water)
+- **P146** asks: For each Side 2 record, mark the effect and each actor separately. Add one source limit.
+  - Answer: Harbor Roof: roof damage; town crews; adult volunteers. Meadow Library: damaged books; public reading space; residents. Each is an invented local record, not evidence for every resident.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Samples: Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water. | A storm happened.
+## Day 147
 
-## s07-X147
+- **X147** asks: Made-up Midwest: A dry growing season reduced harvests. Officials offered farm assistance. Residents organized food collections. Explain how both responses addressed the effect.
+  - Answer: Water shortage reduced crops. Assistance addressed farm losses; food collections addressed resulting food needs.
+  - Wrong: There was drought. (error S, Water shortage reduced crops. Assistance addressed farm losses; food collections addressed resulting food needs)
+  - Wrong: The shortage lasted only minutes. (error M, The record describes a dry growing season)
+- **P147** asks: Label each desk record with its effect. Mark duration evidence separately. Add one limit to JO.
+  - Answer: Wind: damaged clinic sign; flood: closed park field; drought: postponed nursery planting. In these invented strips the rainfall shortage lasts longest. JO shows school shelters, not every recovery action.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Water shortage reduced crops. Assistance addressed farm losses; food collections addressed resulting food needs.
+## Day 148
 
-Look for: Water shortage reduced crops. Assistance addressed farm losses; food collections addressed resulting food needs.
+- **X148a** asks: Southwest record: Explain how both responses addressed the effect.
+  - Answer: Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption.
+  - Wrong: One national body did everything. (error O, Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption)
+  - Wrong: A hurricane happened. (error S, Connect interrupted travel with both responses)
+- **X148b** asks: West record: Explain how sharing and using supplies addressed the water shortage.
+  - Answer: Officials shared water, and residents used the shared supply. Both responses addressed the limited water.
+  - Wrong: Sharing water creates rainfall. (error T, Sharing changes who can use water, not the weather)
+- **P148** asks: Claim: The watering rule creates rainfall. Mark each record's effect or action separately. Underline the clearance rule. Mark the unsupported weather claim.
+  - Answer: Southwest: garden closure after hurricane runoff; delayed planting during drought. West: low stream habitat, monitoring, smoke-disrupted performance and indoor performance. Water limits change use, not rainfall. Reopening needs official clearance.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Samples: Water shortage reduced crops. Assistance addressed farm losses; food collections addressed resulting food needs. | There was drought.
+## Day 149
 
-## s07-X149
+- **X149** asks: Made up: A storm hit a town. A bridge support had a construction defect. The bridge collapsed, closing the hospital road. Why does "only weather" leave out a cause?
+  - Answer: The construction defect is another possible cause of collapse. Weather alone leaves out the built weakness.
+  - Wrong: Human construction could not matter. (error C, The built defect also contributed to failure. Storm and structural weakness both mattered. Road loss disrupted a connection; legal blame is not established)
+- **P149** asks: Mark built-system evidence in JOF. Mark one fact it leaves unknown. Label each invented inventory separately.
+  - Answer: JOF names South Fork Dam failure and warning communications that became impossible. It does not establish any person's later move or a specific dam alteration. Windstorm and industrial-fire inventories are invented.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-The built defect also contributed to failure. Storm and structural weakness both mattered. Road loss disrupted a connection; legal blame is not established.
+## Day 150
 
-Look for: The built defect also contributed to failure. Storm and structural weakness both mattered. Road loss disrupted a connection; legal blame is not established.
+- **X150** asks: Made-up Spill Diagram. Before: occupied district; two towns have available halls. After: spill closes district; arrows lead to both halls, now temporary housing. Explain settlement changes, including receiving places.
+  - Answer: People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown.
+  - Wrong: Where people lived did not change. (error N, People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown)
+  - Wrong: Only the closed district changed. (error E, Both receiving towns gained temporary residents)
+- **P150** asks: Mark residence words in each testimony. Locate each receiving place separately.
+  - Answer: Coastal-wind testimony: now sleep in Bay Room. Industrial-fire testimony: moved to Pine Borough guesthouse. These separately show changed residence and receiving places; neither establishes permanent residence.
+  - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
-Samples: The built defect also contributed to failure. Storm and structural weakness both mattered. Road loss disrupted a connection; legal blame is not established. | Human construction could not matter.
-
-## s07-X150
-
-People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown.
-
-Look for: People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown.
-
-Samples: People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown. | Where people lived did not change.
-
-## s07-X148a
-
-Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption.
-
-Look for: Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption.
-
-Samples: Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption. | One national body did everything.
-
-## s07-X148b
-
-Officials shared water, and residents used the shared supply. Both responses addressed the limited water.
-
-Look for: Connects sharing water and using the shared supply to the limited water. Do not score what happened to the ramp.
-
-Samples: Officials shared water and residents used it, so people had some water during the shortage. | Sharing water creates rainfall.
-
-## s07-P146
-
-Harbor Roof names town repair crews and adult tool sorting. Meadow Library names temporary public reading space and requested dry-book donations. Accept correct separate actor/relevance marks, not a complete chain.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Harbor Roof names town repair crews and adult tool sorting. Meadow Library names temporary public reading space and requested dry-book donations. Accept correct separate actor/relevance marks, not a complete chain.
-
-Samples: Harbor Roof names town repair crews and adult tool sorting. Meadow Library names temporary public reading space and requested dry-book donations. Accept correct separate actor/relevance marks, not a complete chain. | One source describes everybody.
-
-## s07-P147
-
-The short wind strip differs from a several-month rainfall shortage. Clinic sign, park access and nursery planting are separate effects. The Joplin card supports shelters only, not every recovery action.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. The short wind strip differs from a several-month rainfall shortage. Clinic sign, park access and nursery planting are separate effects. The Joplin card supports shelters only, not every recovery action.
-
-Samples: The short wind strip differs from a several-month rainfall shortage. Clinic sign, park access and nursery planting are separate effects. The Joplin card supports shelters only, not every recovery action. | One source describes everybody.
-
-## s07-P148
-
-Garden closure, delayed planting, monitoring and indoor performance are supported. Water-use restrictions do not create rain. A closure remains until official clearance, not until a pupil thinks it looks quiet.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Garden closure, delayed planting, monitoring and indoor performance are supported. Water-use restrictions do not create rain. A closure remains until official clearance, not until a pupil thinks it looks quiet.
-
-Samples: Garden closure, delayed planting, monitoring and indoor performance are supported. Water-use restrictions do not create rain. A closure remains until official clearance, not until a pupil thinks it looks quiet. | One source describes everybody.
-
-## s07-P149
-
-JOF supports dam failure and lost warning communications. It does not establish each person's permanent move or every alteration. The industrial-fire record is invented, not a historical witness.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. JOF supports dam failure and lost warning communications. It does not establish each person's permanent move or every alteration. The industrial-fire record is invented, not a historical witness.
-
-Samples: JOF supports dam failure and lost warning communications. It does not establish each person's permanent move or every alteration. The industrial-fire record is invented, not a historical witness. | One source describes everybody.
-
-## s07-P150
-
-Coastal-wind testimony: now sleep in Bay Room. Industrial-fire testimony: moved to Pine Borough guesthouse. These are residence evidence and distinct receiving places; permanence is unknown.
-
-Look for: Accept one accurate source-specific annotation meeting the printed task. Coastal-wind testimony: now sleep in Bay Room. Industrial-fire testimony: moved to Pine Borough guesthouse. These are residence evidence and distinct receiving places; permanence is unknown.
-
-Samples: Coastal-wind testimony: now sleep in Bay Room. Industrial-fire testimony: moved to Pine Borough guesthouse. These are residence evidence and distinct receiving places; permanence is unknown. | One source describes everybody.
+<!-- end keys -->

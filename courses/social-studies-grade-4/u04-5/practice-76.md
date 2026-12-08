@@ -12,9 +12,15 @@ Name: ____________________
 
 ## Card 1
 
-Choose two taught sources, excluding all held exits and the assessment packet.
+Supplied claim: Different source kinds answer different questions.
 
-Write two linked paragraphs explaining how these sources change an account's emphasis.
+Paragraph 1, an archaeological record: The park's recorded whetstone shows tool maintenance at the Norse site, so a material record answers what people did there. The museum's Cartier commission records a search for riches.
+
+Paragraph 2, a written record: A written record matters too, because every record tells the whole story.
+
+Repair the two supplied paragraphs under the claim "Different source kinds answer different questions." Replace one misplaced detail and one unsupported reason.
+
+________________________________________________________________
 
 ________________________________________________________________
 
@@ -36,4 +42,8 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-All cases on this page are made up for practice.
+The two paragraphs are made up for practice; their details come from the taught sources below.
+
+Source CAMP: Parks Canada, Culture and history, 2024. [Reference](https://www.parcs.canada.ca/lhn-nhs/nl/meadows/culture). Original factual summary; no source image or modern wording reproduced.
+
+Source CARTIER: Canadian Museum of History, Jacques Cartier 1534-1542, undated. [Reference](https://www.historymuseum.ca/virtual-museum-of-new-france/the-explorers/jacques-cartier-1534-1542/). Original factual summary; no source image or modern wording reproduced.

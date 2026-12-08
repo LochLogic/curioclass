@@ -60,7 +60,7 @@ ORPHAN = re.compile(r'\bFAIL orphans: ')
 SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
-             'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday')
+             'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -92,6 +92,9 @@ def course_gates(c):
     import printday
     if c in printday.COURSES:      # each item prints on a page of its own day (opt-in per course, 2026-12-08)
         g.append(('printday-' + c, ['scripts/printday.py', 'check', c]))
+    import keyprep
+    if c in keyprep.COURSES:       # blind-read prep checks (opt-in per course, 2026-12-08)
+        g.append(('keyprep-' + c, ['scripts/keyprep.py', 'check', c]))
     return g
 
 

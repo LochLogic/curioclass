@@ -21,7 +21,7 @@ ________________________________________________
 
 ________________________________________________
 
-Map this fresh source fragment using its key.
+Map this fresh source fragment with a key.
 
 ________________________________________________
 

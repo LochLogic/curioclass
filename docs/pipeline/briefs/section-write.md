@@ -123,6 +123,8 @@ The job names it when it is one (the kit in docs/pipeline/kit/). Continuity acro
 
 `python -X utf8 scripts/unitplan.py check {course}` must pass for your files (the caps and the letter gate).
 Search your files for "TODO(writer)" and for the em dash character: none may remain.
+Each check item's plan line asks for exactly what its key will score, one ask per item, and names where every source
+the child needs is printed or read aloud (docs/agents/DAY-WRITER.md rules 18 and 19 list what blind key reads fail).
 
 Do not commit or push. Last message (under 250 words): files written with word counts; plan points you decided;
 anything a reader should look at first.

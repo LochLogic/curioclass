@@ -11,62 +11,50 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
-## s01-P16-R
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Chooses the comparison for symbols/scale, political terms, grid/extent, or evidence.
+## Day 16
 
-Look for: Matches an assigned priority gap to a supplied example comparison.; Does not repair the held record before Fresh attempt.
+- **P16-R** asks: Match your private cue to the comparison that addresses it.
+  - Answer: Chooses the comparison for symbols/scale, political terms, grid/extent, or evidence.
+  - Wrong: Selects a comparison unrelated to the private cue. (error x, The comparison does not address the named priority gap)
+- **P16-1** asks: Repair the dashed-line label using Record A's key.
+  - Answer: River.
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Solid line is river because it looks like water. (error A, Appearance replaces the key, which gives the dashed line to rivers)
+- **P16-1-direction** asks: Repair the page-right label using Record A's north arrow.
+  - Answer: West.
+  - Wrong: Page-right is east despite the downward north arrow. (error B, Direction depends on the printed north arrow, not the page edge)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P16-2** asks: Build a strip representing 156 kilometers using this new bar.
+  - Answer: 9 centimeters, or one and a half 6-centimeter bars: 104 + 52 = 156 kilometers.
+  - Wrong: A 1.5-centimeter strip. (error C, Confuses the bar count with centimeters. The fresh bar measures 6 centimeters and represents 104 kilometers; one and a half bars measure 9 centimeters)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P16-3** asks: Repair Record B using the inset key.
+  - Answer: Yucatán is a state within Mexico, not a country containing Mexico.
+  - Wrong: Mexico lies inside the country Yucatán. (error E, Accept equivalent supported wording. Corrects political category and containment using the new inset; Saskatchewan is reminder only)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P16-4** asks: Repair Record C using the government reference.
+  - Answer: Native nations can govern themselves within the United States today.
+  - Wrong: A Native nation must be a United States state. (error L, Accept equivalent supported wording. Corrects the general nation/country confusion, without inventing a Native nation or asking about a child)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Native nations have no government today. (error F, The government reference describes present self-government)
+- **P16-5** asks: Repair Record D using its zero-line diagram.
+  - Answer: Latitude measures north/south from equator. Longitude measures east/west from prime meridian.
+  - Wrong: Latitude measures east/west from prime meridian. (error P, Accept equivalent supported wording. Repairs reference labels without reproducing an assessment point)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P16-6** asks: Repair Record E using the map windows.
+  - Answer: The wider window leaves out the street shown in the close view.
+  - Wrong: The wider view has every street. (error D, Accept equivalent supported wording. Uses visible omission; a wider area does not require every local detail)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+- **P16-7** asks: Add the missing map detail to the market claim.
+  - Answer: V places stalls beside the well, supporting the claim about water access.
+  - Wrong: The market has many visitors because both maps exist. (error I, Accept equivalent supported wording. Adds the missing map-specific evidence and its link; no invented attendance figure)
+  - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
+  - Wrong: Both titles prove everyone attends the market. (error H, Titles do not supply evidence about attendance)
+  - Wrong: These maps establish every visitor's needs. (error N, The maps establish selected spatial details, not all human needs)
+- **P16-S** asks: Mark the part you changed. Name the reference that helped.
+  - Answer: Identifies a real correction and its relevant reference; no self-awarded score.
+  - Wrong: Awards points without describing a change. (error x, Accept equivalent supported wording. Reflection only, retained in folder; not a second scored record)
 
-## s01-P16-1
-
-River.
-
-Look for: Uses Record A's key: the dashed line is a river.; Scored only when this repair was assigned.
-
-## s01-P16-1-direction
-
-West.
-
-Look for: Uses the printed arrow: north points down, so page-right is west.; Scored only when this repair was assigned.
-
-## s01-P16-2
-
-9 centimeters, or one and a half 6-centimeter bars: 104 + 52 = 156 kilometers.
-
-Look for: Constructs a 9-centimeter strip at actual size.; Links one whole 104-kilometer bar and its half to 156 kilometers.
-
-## s01-P16-3
-
-Yucatán is a state within Mexico, not a country containing Mexico.
-
-Look for: Corrects political category and containment using the new inset; Saskatchewan is reminder only.
-
-## s01-P16-4
-
-Native nations can govern themselves within the United States today.
-
-Look for: Corrects where Native nations can govern, using the reference; statehood or independence need not be mentioned, without inventing a Native nation or asking about a child.
-
-## s01-P16-5
-
-Latitude measures north/south from equator. Longitude measures east/west from prime meridian.
-
-Look for: Repairs the two incorrect headings on the fresh diagram.; Uses the printed zero-line references.
-
-## s01-P16-6
-
-The wider window leaves out the street shown in the close view.
-
-Look for: Uses visible omission; a wider area does not require every local detail.
-
-## s01-P16-7
-
-V places stalls beside the well, supporting the claim about water access.
-
-Look for: Adds the missing V detail and its link to the given market claim.; Another U detail or an attendance count does not fill the gap.
-
-## s01-P16-S
-
-Identifies a real correction and its relevant reference; no self-awarded score.
-
-Look for: Reflection only, retained in folder; not a second scored record.
+<!-- end keys -->

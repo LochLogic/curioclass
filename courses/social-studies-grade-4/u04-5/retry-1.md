@@ -10,7 +10,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Made-up register: clay lamp fragment; find location missing.
+Made-up register: clay lamp fragment, listed by size and color only.
 
 What missing record would help connect it to a camp?
 
