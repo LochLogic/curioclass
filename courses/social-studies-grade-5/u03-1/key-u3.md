@@ -163,7 +163,7 @@ What each card or record shows, and how the task differs from practice. These ar
 ## Day 30
 
 - **X30a** asks: Name the Act described by each notice.
-  - Answer: A Sugar; B Stamp; C Townshend; D Tea; E Intolerable. Accept Townsend spelling.
+  - Answer: A Sugar; B Stamp; C Townshend; D Tea; E Intolerable (also called the Coercive Acts). Accept Townsend spelling; accept Coercive Acts for E.
   - Wrong: The Tea Act introduced all colonial taxes. (error B, Assign only for this expressed misconception, never blank work. Contrast earlier duties with the retained duty)
 - **X30b** asks: Explain why D could cause protest despite cheaper tea.
   - Answer: The duty remained and critics disputed taxes without locally elected consent. Lower prices did not settle authority.

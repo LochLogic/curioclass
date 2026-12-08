@@ -24,7 +24,7 @@ ________________________________________________
 
 ________________________________________________
 
-**M2.** 1703: 42 percent of New York City households enslaved someone. Charleston's was higher. These are not all-colony counts.
+**M2.** 1703: 42 percent of New York City households enslaved someone. Charleston's was higher.
 
 [[s02-Q1c]]
 

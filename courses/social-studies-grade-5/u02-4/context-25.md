@@ -19,7 +19,7 @@ Students retrieve each law's effect from teaching; do not supply that explanatio
 
 **M2, with Q1b to Q1d (questions 2 to 4).** Spoken lead-in, with Q1b and Q1d: Georgia's prohibition lasted from 1735 through 1750.
 Washington's 1799 list and Jefferson's 1774 Farm Book record people they enslaved.
-Printed beside question 3 (Q1c): "1703: 42 percent of New York City households enslaved someone. Charleston's was higher. These are not all-colony counts."
+Printed beside question 3 (Q1c): "1703: 42 percent of New York City households enslaved someone. Charleston's was higher."
 
 **M3, printed with Q2a (question 5).** Three arrows connect Europe, West Africa, and the Americas; route labels are withheld.
 
