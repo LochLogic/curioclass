@@ -48,7 +48,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
   - Wrong: The same as Anna. (error L, two different hopes taken for one feeling)
 - **X65c** asks: On the Cookie Card, Anna came to America in 1920. Put an A on the timeline at the year she came.
   - Answer: The A is at 1920 on the timeline.
-  - Wrong: The A is at 1991. (error x, the telling taken for the move)
+  - Wrong: The A is at 1991. (error K, the telling year in place of the card's line)
 
 ## Day 66
 

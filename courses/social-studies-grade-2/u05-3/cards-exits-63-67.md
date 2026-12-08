@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 63 to 67
 
-Reserved: print each only on the exit of its day. The key is on the teacher's sheet only and is never printed on a child's card. One judged paper row on each quarter page; the other asks are spoken and heard from the rotating six. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Reserved: print each only on the exit of its day. The key is on the teacher's sheet only and is never printed on a child's card. One judged paper row on each quarter page, two on day 65's (Mark 1, s05-X65, and Mark 2, s05-X65c); the other asks are spoken and heard from the rotating six. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 ## Day 63 exit card: Wei Card
 

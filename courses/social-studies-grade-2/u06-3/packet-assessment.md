@@ -17,7 +17,7 @@ Label: "A Curio Class retelling based on Mrs. L.'s memories, told to Victoria La
 
 ## Photograph P
 
-A photograph taken by Marion Post Wolcott for a United States government office, in Berlin, New Hampshire, in March 1939 or March 1940. Caption for children: "Children of mill workers carry groceries home in a New Hampshire mill town, about 1940." The original caption is kept in the source record. Do not say it shows Mrs. L.'s family or what anyone said. It shows two children on a snowy street.
+A photograph taken by Marion Post Wolcott for a United States government office, in Berlin, New Hampshire, in March 1939 or March 1940. Caption for children: "Children of mill workers carry a sack home in a New Hampshire mill town, about 1940." The original caption is kept in the source record. Do not say it shows Mrs. L.'s family or what anyone said. It shows two children on a snowy street.
 **Picture:** the photograph itself, public domain, shown in large print. What it shows, for any child who cannot see it: two children in winter coats and hats walk away from the camera up a snowy sidewalk; one carries a large cloth sack on their back; wooden houses with porches and outside stairs line the street; snowy hills rise behind the town.
 
 ## The Oneida card (real, for item 18)

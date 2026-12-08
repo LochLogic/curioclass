@@ -50,7 +50,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E9** asks: Circle the reason Antin A supports better: joining Father, or seeing new sights.
   - Answer: Joining Father.
   - Wrong: Seeing new sights is circled. (error K, chosen with no line of the account)
-- **E10** asks: Underline the line of Antin A that shows Father sent for the family.
+- **E10** asks: Underline the line of Antin A that shows the reason you just circled.
   - Answer: After three years, he sent for us.
   - Wrong: No line is underlined. (error K, no line of the account named)
 - **E11** asks: Circle who first told the story in Antin A: Mary Antin, Curio Class, or the card does not say.
@@ -89,9 +89,9 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E21** asks: On Antin A and Antin B, circle a detail both say: Father met them in Boston, or Mary felt excited.
   - Answer: Father met them in Boston.
   - Wrong: Mary felt excited is circled. (error K, a detail only one card says)
-- **E22** asks: On Antin A and Antin B, circle a detail only Antin A says: they sailed on a ship, or they waited three years.
+- **E22** asks: On Antin A and Antin B, find a detail only Antin A says. On the answer strip, write it: they sailed on a ship, or they waited three years.
   - Answer: They waited three years.
-  - Wrong: They sailed on a ship is circled. (error K, a shared detail taken for the extra)
+  - Wrong: They sailed on a ship is written. (error K, a shared detail taken for the extra)
 - **E23** asks: Did the teller of Antin B have their own way of knowing? Circle yes or no.
   - Answer: No. Antin B copied Antin A.
   - Wrong: Yes is circled. (error G, a retelling taken for a second witness)
