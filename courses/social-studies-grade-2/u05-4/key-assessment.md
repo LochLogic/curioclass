@@ -47,11 +47,11 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E8** asks: On the same row of the answer strip, circle a second reason Antin A gives for the family's move.
   - Answer: The other of the two reasons Antin A gives (joining Father, or making the family's life better).
   - Wrong: Everyone moves for work is circled. (error A, one reason taken for all)
-- **E9** asks: Circle the reason Antin A supports better: joining Father, or seeing new sights.
+- **E9** asks: On the answer strip, circle the reason Antin A supports better: joining Father, or seeing new sights.
   - Answer: Joining Father.
   - Wrong: Seeing new sights is circled. (error K, chosen with no line of the account)
 - **E10** asks: Underline the line of Antin A that shows the reason you just circled.
-  - Answer: After three years, he sent for us.
+  - Answer: Any line of Antin A that shows the family going to join Father: My father went to America first. We waited, and after three years, he sent for us. My father met us in Boston.
   - Wrong: No line is underlined. (error K, no line of the account named)
 - **E11** asks: Circle who first told the story in Antin A: Mary Antin, Curio Class, or the card does not say.
   - Answer: Mary Antin.
@@ -86,13 +86,13 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: A supported likeness or difference, such as both hoped the move would help, but they wanted different things.
   - Wrong: They felt the same. (error L, two tellers taken for one feeling)
   - Wrong: Ships then, planes now. (error E, travel in place of wants)
-- **E21** asks: On Antin A and Antin B, circle a detail both say: Father met them in Boston, or Mary felt excited.
+- **E21** asks: On the answer strip, circle a detail Antin A and Antin B both say: Father met them in Boston, or Mary felt excited.
   - Answer: Father met them in Boston.
   - Wrong: Mary felt excited is circled. (error K, a detail only one card says)
 - **E22** asks: On Antin A and Antin B, find a detail only Antin A says. On the answer strip, write it: they sailed on a ship, or they waited three years.
   - Answer: They waited three years.
   - Wrong: They sailed on a ship is written. (error K, a shared detail taken for the extra)
-- **E23** asks: Did the teller of Antin B have their own way of knowing? Circle yes or no.
+- **E23** asks: On the answer strip, circle yes or no: did the teller of Antin B have their own way of knowing?
   - Answer: No. Antin B copied Antin A.
   - Wrong: Yes is circled. (error G, a retelling taken for a second witness)
 - **E24** asks: On the answer strip, circle the card that adds a second real witness to Mary meeting Father: B, C, D or none.

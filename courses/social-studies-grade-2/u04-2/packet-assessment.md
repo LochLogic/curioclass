@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 56 packet (kept back until day 56)
 
-Read the whole packet aloud once, neutrally, and no more. One copy of each card for each child, laid flat, one pencil each. Do not teach, hint or confirm. No answer map is visible. Every card prints "invented for practice" in small letters, and every card except Source Card D also prints "Made by Curio Class", and each real country is a model: "This is a model story, not a record of real shipments or of what a country is known for." Plain black line drawing on white. No answer is discussed. Held back and unseen until day 56. The key is on the teacher's sheet only. Each child answers on their own response page (blank-response-page), except item 4's arrows, drawn on their named Trade Stories B card, and items s04-E19 and s04-E20, written on the student page (s04-E21 goes on response page line 16): a circle, a drawing or a few words, never said aloud to the class.
+Read each ask aloud once, neutrally, and no more, as printed under "The items, read aloud"; read each card's printed words aloud once; teacher notes and card notes are not read aloud. One copy of each card for each child, laid flat, one pencil each. Do not teach, hint or confirm. No answer map is visible. Every card prints "invented for practice" in small letters, and every card except Source Card D also prints "Made by Curio Class", and each real country is a model: "This is a model story, not a record of real shipments or of what a country is known for." Plain black line drawing on white. No answer is discussed. Held back and unseen until day 56. The key is on the teacher's sheet only. Each child answers on their own response page (blank-response-page), except item 4's arrows, drawn on their named Trade Stories B card, and items s04-E19 and s04-E20, written on the student page (s04-E21 goes on response page line 16): a circle, a drawing or a few words, never said aloud to the class.
 
 ## Card 1: Africa Map Pair B
 
@@ -103,7 +103,7 @@ The same for the pump: "On the Trade Stories B map, draw an arrow for the pump f
 "With Trade Stories B and Source Card D, write why these countries need each other."
 
 <!-- item: s04-E20 -->
-"Write a card you used and what it shows."
+"Write which card, Trade Stories B or Source Card D, you used for your claim and what it shows."
 
 <!-- item: s04-E21 -->
 "Write who the card says made Source Card D."

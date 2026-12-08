@@ -104,7 +104,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E27** asks: In the frame, after The, write the name of the source that shows your reason.
   - Answer: Names the Coast and Ridge card as the source of the reason, in the frame blank after The.
   - Wrong: A book. (error I, names no source from the sitting)
-- **E28** asks: In the frame, after made by, write who made the Coast and Ridge card.
+- **E28** asks: In the frame, after made by, write who made that card.
   - Answer: Curio Class.
   - Wrong: The teacher. (error I, guesses a maker the card does not print)
 - **E29** asks: On Change Pair B, circle whether the smaller lake is a physical change or a cultural change: physical or cultural.

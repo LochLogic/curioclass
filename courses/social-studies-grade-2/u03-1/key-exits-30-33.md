@@ -29,7 +29,7 @@ For the teacher only. Never print this page for children; the exit cards carry n
 - **X31** asks: Invented for practice. On the Windy Shore Card, circle one picture that shows people adapting to the wind. Then finish the line: They adapt by ___.
   - Answer: The cap with ear flaps or the scarf. They adapt by wearing things that cover their ears or face from the cold wind.
   - Wrong: The bridge is circled. (error A, changing the land taken for adapting)
-- **X31b** asks: Heard from the day 31 six, one at a time. Invented for practice: a school in a rainy place builds a covered walkway between two buildings, and the children also keep rain boots by the door. Did the school adapt, change the land, or both?
+- **X31b** asks: Heard from the day 31 six, one at a time. Invented for practice: a school in a rainy place paves a new path across its muddy field, and the children also keep rain boots by the door. Did the school adapt, change the land, or both?
   - Answer: Both.
   - Wrong: It only adapted. (error A, only one of the two)
 

@@ -392,7 +392,7 @@ s04-E12,You cannot pay for work from another country.,,,G,only objects thought t
 s04-E13,The arrow starts in the United States.,,,H,where it is sold taken for where it was made
 s04-E14,The arrow runs from Peru to the United States.,,,O,the direction reversed
 s04-E15,The pump.,,,O,in and out reversed
-s04-E16,The cap.,,,O,in and out reversed
+s04-E16,"The cap, also circled for comes in.",,,O,in and out mixed: one good circled for both
 s04-E17,The cap comes from Peru.,,,R,a place name taken for the link
 s04-E18,The shop in the United States made it.,,,I,the seller taken for the maker
 s04-E19,I like trade.,,,K,a liking taken for a reason
@@ -676,7 +676,7 @@ s06-E12,The mill.,,,A,a place named instead of a part of culture
 s06-E12,A bag or a trunk.,,,A,an object named instead of a part of culture
 s06-E13,A bag and a trunk.,,,A,only objects counted as what people bring
 s06-E14,They did not change.,,,F,one-sided change; the newcomers seen as unchanged
-s06-E15,The place did not change.,,,F,only the newcomers taken to change
+s06-E15,They brought nothing.,,,F,the town taken to gain nothing from the newcomers
 s06-E16,Newcomers only learn from the town and add nothing.,,,F,one-sided change; newcomers seen as adding nothing
 s06-E17,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-E17,Only the newcomers have culture.,,,M,culture seen only in the newcomers
@@ -743,14 +743,14 @@ s07-X90c,One fact only.,,,D,one fact given for two
 s07-X90d,I watched Mo's screen.,,,F,watching taken for making a digital entry
 s07-X91,The token is on the paper color question.,,,H,a question that does not ask where a fact came from
 s07-X91,The token is on the talk length question.,,,H,a question that does not ask where a fact came from
-s07-X91b,It asks about the paper.,,,H,attribution not seen as the reason
+s07-X91b,It makes the report longer.,,,H,attribution not seen as the reason
 s07-X93,The token is on the flower picture.,,,B,chosen because it is the nicest picture
 s07-X93b,People grow pears.,,,D,one fact given as a claim
 s07-E1,The fact is about the animals I like.,,,C,a report of animals only
 s07-E2,The fact names a bowl as the resource.,,,I,a made thing taken for the resource
 s07-E3,Everyone there does this.,,,E,one practice taken for everyone
 s07-E4,The fact has no source named.,,,H,attribution missing
-s07-E5,A symbol is chosen because it looks like water.,,,G,the key ignored
+s07-E5,Water is drawn with a mark that is not in the key.,,,G,the key ignored
 s07-E6,Only the title is underlined.,,,A,a title taken for a fact; the place named with no link to the questions
 s07-E7,A fish fact is matched to the land and water card.,,,A,the supporting question not linked to the fact
 s07-E8,A fish fact is matched to the people today card.,,,A,the supporting question not linked to the fact
@@ -759,7 +759,7 @@ s07-E10,Postcard P is circled for the picture.,,,B,chosen for color or picture
 s07-E11,The picture is pointed to.,,,B,a picture taken for the maker
 s07-E12,The colors are circled.,,,B,a color taken for a helping part
 s07-E13,The mountain line is underlined.,,,B,an irrelevant fact
-s07-E14,A country title is pointed to.,,,D,a topic title taken for a claim
+s07-E14,The My claim line holds only the country's name.,,,D,a topic title taken for a claim
 s07-E15,One fact is pointed to.,,,D,one fact for two
 s07-E16,I just wrote it.,,,H,attribution missing
 s07-E17,"Only the facts are said, with no claim.",,,D,facts said with no claim

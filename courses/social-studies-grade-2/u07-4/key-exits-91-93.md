@@ -18,8 +18,8 @@ Teacher only. Keep apart from the child cards (cards-exits-91-93.md); never hand
   - Wrong: The token is on the paper color question. (error H, a question that does not ask where a fact came from)
   - Wrong: The token is on the talk length question. (error H, a question that does not ask where a fact came from)
 - **X91b** asks: Say how that question helps the report.
-  - Answer: It shows where the fact came from, so a reader can check it.
-  - Wrong: It asks about the paper. (error H, attribution not seen as the reason)
+  - Answer: Where did that fact come from? shows where the fact came from, so a reader can check it. If the child's token was on another question, point to Where did that fact come from? and ask about that one; X91 carries the error.
+  - Wrong: It makes the report longer. (error H, attribution not seen as the reason)
 
 ## Day 93
 

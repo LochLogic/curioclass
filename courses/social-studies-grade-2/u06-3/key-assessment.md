@@ -72,9 +72,9 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E14** asks: Memory M. Say one way the newcomers in M changed.
   - Answer: She learned to read English, or she began work in the cotton mills.
   - Wrong: They did not change. (error F, one-sided change; the newcomers seen as unchanged)
-- **E15** asks: Memory M. Say one way the place changed because of the family in M.
-  - Answer: The town's cotton mills gained a worker, or the town gained a family that spoke French.
-  - Wrong: The place did not change. (error F, only the newcomers taken to change)
+- **E15** asks: Memory M. Say one thing the family in M brought to the town.
+  - Answer: The French language (my family spoke French; le salon), or the long, colorful rug she wove in Canada. Mill work is credited in E14 only.
+  - Wrong: They brought nothing. (error F, the town taken to gain nothing from the newcomers)
 - **E16** asks: Say one thing newcomers can add to a town.
   - Answer: Any real addition, such as foods, songs, words, work or a store.
   - Wrong: Newcomers only learn from the town and add nothing. (error F, one-sided change; newcomers seen as adding nothing)

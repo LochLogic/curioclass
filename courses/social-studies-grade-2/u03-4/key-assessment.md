@@ -88,7 +88,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: In the farming community, far away.
   - Wrong: Cedar Inlet makes them all. (error M, goods taken to be made only nearby)
 - **E24** asks: Write or draw one thing the boat builders pay for to make a boat.
-  - Answer: Timber, saws or workers' time.
+  - Answer: Timber, saws or workers' time. Coal also counts: the Work Card says coal is burned in the yard stove, so the yard uses it up while it works.
   - Wrong: What the buyer pays for the boat. (error I, the buyer's price taken for the making cost)
 - **E25** asks: On Learning B, circle the picture that shows what the potter learned.
   - Answer: The first picture, the potter studying the clay with the thought bubble (what the potter learned).
@@ -102,7 +102,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E28** asks: On Learning B, write or draw what the potter's invention helped the potter make.
   - Answer: Round bowls, more of them.
   - Wrong: The stand knows how to make bowls. (error J, a tool taken to hold the knowing)
-- **E29** asks: On the Inlet Map, should people at Cedar Inlet change the land, adapt, or do both? Circle one.
+- **E29** asks: On the response page row My choice at Cedar Inlet: should people at Cedar Inlet change the land, adapt, or do both? Circle one.
   - Answer: Any one of the three.
   - Wrong: Nothing is circled. (no letter, no choice made; no letter)
 - **E30** asks: Write a reason for your choice that names a card from the packet and what it shows.

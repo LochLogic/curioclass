@@ -130,4 +130,4 @@ Spoken, a third at a time: "What printed words tell why the lake is smaller?"
 "In the frame, after The, write the name of the source that shows your reason."
 
 <!-- item: s02-E28 -->
-"In the frame, after made by, write who made the Coast and Ridge card."
+"In the frame, after made by, write who made that card."

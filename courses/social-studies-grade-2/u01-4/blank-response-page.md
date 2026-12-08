@@ -40,7 +40,7 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 <!-- item: s01-E8 -->
 9. The Mercator map changes ______________________
 <!-- item: s01-E9 -->
-10. The Peters map changes ______________________
+10. The Peters map changes from the globe: ______________________
 <!-- item: s01-E10 -->
 11. To compare how big two lands are, use: X Y
 <!-- item: s01-E11 -->

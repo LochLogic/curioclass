@@ -39,13 +39,13 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: Two actions, such as growing beds beside the water barrels and putting a bridge over the stream.
   - Wrong: There is a stream. (error D, names a feature and no action)
 - **E7** asks: On Map X and Map Y, two world cards (X: Greenland looks about as big as Africa; Y: Greenland looks much smaller than Africa, and Africa looks long and narrow), ask: Point to one thing that shows which map is the Mercator map.
-  - Answer: Map X is the Mercator map: the child points to lands near the top or bottom drawn too big (the clue the unit taught); the other is the Peters map.
+  - Answer: Map X is the Mercator map: the child points to lands near the top or bottom drawn too big on Map X (the clue the unit taught), or to a Peters clue on Map Y (a land drawn long and narrow) and names the other map, X, as the Mercator map; the other is the Peters map.
   - Wrong: They are the same map. (error G, takes every flat map as keeping the same things)
 - **E8** asks: On the same cards, ask: How does a Mercator map change how big far-north and far-south lands look next to lands near the equator?
   - Answer: Lands far from the equator are drawn too big; it keeps the shapes of small places.
   - Wrong: Nothing; it is useless. (error K, throws out a map for every job)
   - Wrong: Nothing; it keeps everything the globe does. (error G, takes a flat map as keeping everything)
-- **E9** asks: On the same cards, ask: What does the Peters map change about the world?
+- **E9** asks: On the same cards, ask: What does the Peters map change from the globe?
   - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on item 7, accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); item 7 carries that error.
   - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E10** asks: On the same cards, ask: Which map helps you compare how big South America and Europe are?

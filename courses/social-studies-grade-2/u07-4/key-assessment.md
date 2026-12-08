@@ -27,17 +27,17 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E4** asks: Pick any fact on your report. Point to where it came from.
   - Answer: The source label or sticker on that fact.
   - Wrong: The fact has no source named. (error H, attribution missing)
-- **E5** asks: On your map, use the key to show where the water is.
-  - Answer: The child finds the water symbol in the key, then shows that symbol on the map.
-  - Wrong: A symbol is chosen because it looks like water. (error G, the key ignored)
+- **E5** asks: Check the map on the child's kept report page: its key box shows a water symbol, and that symbol marks the water on the map.
+  - Answer: The map's key box shows a water symbol, and the same symbol marks the water on the map.
+  - Wrong: Water is drawn with a mark that is not in the key. (error G, the key ignored)
 - **E6** asks: Underline two facts on Page I that answer two different cards.
-  - Answer: One fact from the work heading and one from the people today heading, such as People in Iceland catch fish and Most people in Iceland live in or near Reykjavík.
+  - Answer: Two facts that answer two different cards: one from the work heading and one from the people today heading, such as People in Iceland catch fish and Most people in Iceland live in or near Reykjavík.
   - Wrong: Only the title is underlined. (error A, a title taken for a fact; the place named with no link to the questions)
 - **E7** asks: Write 1 beside the first fact you underlined, and write 1 on the supporting-question card that fact answers.
-  - Answer: The card marked 1 is the card the fact marked 1 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+  - Answer: The card marked 1 is the card the fact marked 1 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card. Follow through from the child's own E6 underlines: judge only whether the card marked 1 is the one the fact marked 1 answers; an underline error is scored in E6 only.
   - Wrong: A fish fact is matched to the land and water card. (error A, the supporting question not linked to the fact)
 - **E8** asks: Write 2 beside the second fact you underlined, and write 2 on the supporting-question card that fact answers.
-  - Answer: The card marked 2 is the card the fact marked 2 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+  - Answer: The card marked 2 is the card the fact marked 2 answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card. Follow through from the child's own E6 underlines: judge only whether the card marked 2 is the one the fact marked 2 answers; an underline error is scored in E6 only.
   - Wrong: A fish fact is matched to the people today card. (error A, the supporting question not linked to the fact)
 - **E9** asks: Write or say one line: How could those answers help us decide what matters about life in Iceland?
   - Answer: A line that says both answers show something that matters, such as fish work and city life both matter there.
@@ -54,17 +54,17 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E13** asks: Underline two facts that answer the work question on the one you circled.
   - Answer: On Page I, two of: people catch fish, others prepare fish for sale, Iceland sells fish products to other countries. If the child circled Postcard P on item 10, also credit a child who says or shows that no fact on Postcard P answers the work question, or who underlines two of these on Page I; item 10 carries that error.
   - Wrong: The mountain line is underlined. (error B, an irrelevant fact)
-- **E14** asks: On your paper summary, point to your claim.
+- **E14** asks: Check the My claim line on the child's kept report page: it holds a claim that answers the big question.
   - Answer: A claim that answers the big question, not a topic title.
-  - Wrong: A country title is pointed to. (error D, a topic title taken for a claim)
+  - Wrong: The My claim line holds only the country's name. (error D, a topic title taken for a claim)
 - **E15** asks: Point to the two facts on your paper that back your claim.
   - Answer: Two facts from named sources.
   - Wrong: One fact is pointed to. (error D, one fact for two)
 - **E16** asks: Say where one of those facts came from.
   - Answer: The page and maker named on its label.
   - Wrong: I just wrote it. (error H, attribution missing)
-- **E17** asks: At your showing on day 91, say your claim aloud.
-  - Answer: The child says their claim aloud at the day 91 showing, as the day 91 record sheet shows. What the claim says is scored in E14 only.
+- **E17** asks: On your showing day, say your claim aloud.
+  - Answer: The child says their claim aloud at the showing on their showing day, as the record sheet shows. What the claim says is scored in E14 only.
   - Wrong: Only the facts are said, with no claim. (error D, facts said with no claim)
 - **E18** asks: Say why one of your facts supports your claim.
   - Answer: A because that ties the fact to the claim.

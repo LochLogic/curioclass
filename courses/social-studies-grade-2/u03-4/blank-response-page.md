@@ -17,7 +17,7 @@ Invented for practice. Write a few words or draw. A scribe may write what you sa
 | Inlet Map: the water is low at noon; one way a crew could adapt | ______________________ |
 | Inlet Map: what the pier changed for the boats | ______________________ |
 | Inlet Map: what the pier changed for the marsh | ______________________ |
-| Inlet Map: circle one | adapt   change the land   both |
+| Inlet Map: did people adapt, change the land, or both? circle one | adapt   change the land   both |
 | Community B: the farm gets from far away | ______________________ |
 | Community B: the city gets from nearby | ______________________ |
 | Community B: how the city uses land, not as the farm does | ______________________ |

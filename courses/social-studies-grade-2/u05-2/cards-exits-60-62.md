@@ -30,7 +30,7 @@ Credit line: "Seminole Nation of Oklahoma, Our Story page, and National Park Ser
 Printed: "Invented for practice. Made by Curio Class in 2026. This is a model of a family's flight, not a record of a real family."
 **Card line:** "War made staying unsafe. A family fled Syria to Jordan, then flew to Luxembourg."
 **Picture:** The world map with Syria, Jordan and Luxembourg marked and labeled, nothing else drawn.
-**Mark:** On the world map, draw the route.
+**Mark:** On the world map, draw arrows for the route, from where the family started to where it ended.
 **Spoken, the six one at a time:** "On the Route Card, say why the family left Syria."
 
 <!-- keyread: choices s05-X60 (each answer is a line children choose among or quote; nothing marks it) -->

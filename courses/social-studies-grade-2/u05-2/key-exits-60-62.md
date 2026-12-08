@@ -37,7 +37,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-60-62.md); never han
 
 ## Day 62
 
-- **X62** asks: Invented for practice. On the Route Card, a family fled Syria to Jordan, then flew to Luxembourg. On the world map, draw the route.
+- **X62** asks: Invented for practice. On the Route Card, a family fled Syria to Jordan, then flew to Luxembourg. On the world map, draw arrows for the route, from where the family started to where it ended.
   - Answer: An arrow from Syria to Jordan, then an arrow from Jordan to Luxembourg.
   - Wrong: The arrows run from Luxembourg back to Syria. (error I, the route reversed)
   - Wrong: An arrow runs from Syria to Luxembourg only. (error I, the middle stop in Jordan missed; record not yet seen)

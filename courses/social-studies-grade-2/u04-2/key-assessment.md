@@ -67,8 +67,8 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: The cap.
   - Wrong: The pump. (error O, in and out reversed)
 - **E16** asks: Seen from the United States, circle which good goes out.
-  - Answer: The pump.
-  - Wrong: The cap. (error O, in and out reversed)
+  - Answer: The pump. If the child circled the pump for comes in (s04-E15, line 12), the cap here follows from that choice and is credited; s04-E15 carries that error.
+  - Wrong: The cap, also circled for comes in. (error O, in and out mixed: one good circled for both)
 - **E17** asks: A child in the United States uses the cap. Write or draw how that child is linked to a person in Peru.
   - Answer: Accept one person in Peru and what that person did for the child's cap, such as a weaver in Peru made the cap the child wears.
   - Wrong: The cap comes from Peru. (error R, a place name taken for the link)
@@ -78,7 +78,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E19** asks: With Trade Stories B and Source Card D, write why these countries need each other.
   - Answer: Any reason that is a skill, product, price, resource or cooperation, and fits the stories.
   - Wrong: I like trade. (error K, a liking taken for a reason)
-- **E20** asks: Write a card you used and what it shows.
+- **E20** asks: Write which card, Trade Stories B or Source Card D, you used for your claim and what it shows.
   - Answer: Names Trade Stories B or Source Card D and what it shows.
   - Wrong: I just know it. (error K, a say-so taken for a source)
 - **E21** asks: Write who the card says made Source Card D.
