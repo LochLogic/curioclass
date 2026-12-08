@@ -15,7 +15,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 89 exit card
 
-**Pictures:** card one, a bank record page with Kemal's tokens; card two, a bank handing out gifts without end; card three, a bank giving tokens to anyone and keeping no record. **Mark:** circle what a bank can do. **Spoken (one ask):** "Who owns the tokens Kemal keeps at the bank?" or "What is the record page for?"
+**Pictures:** card one, a bank record page with Kemal's tokens; card two, a bank handing out gifts without end; card three, a bank giving tokens to anyone and keeping no record. **Read aloud:** "Card one: a bank keeps a record page that says how many tokens a saver, Kemal, put in. Card two: a bank hands out gifts without end. Card three: a bank gives tokens to anyone who asks and keeps no record." **Mark:** circle what a bank can do. **Spoken (one ask):** "Who owns the tokens Kemal keeps at the bank?" or "What is the record page for?"
 
 ## Day 90 exit card
 

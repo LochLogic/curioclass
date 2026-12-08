@@ -19,7 +19,7 @@ Keep this packet closed and out of sight until day 54. None of it is taught befo
 
 **Picture:** an outline of the United States, a real map. A star on Washington, D.C., labeled. A star on the class's own state capital, labeled and checked on the state's government page. A dot on New York City, labeled. No caption about how many people live in any city is printed or read. A dot on one other city in the class's state, labeled and checked. A key: a star is a capital, a dot is another city. A direction indicator. The labels are read aloud; no child reads them.
 
-**Items on map B:** item 3 (On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?); item 4 (circle the stars that are capitals; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not.).
+**Items on map B:** item 3 (On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?); item 4 (no mark: the stars were circled in item 3; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon (or Texas), to say why or why not.).
 
 ## Map C: the Reed region (invented)
 
@@ -29,7 +29,7 @@ On the map, in page terms: a brown triangle for a mountain at the top left. A ri
 
 **Record for map C (invented, read aloud):** "People brought food along the road and across this bridge to Reed's market. More shops opened there."
 
-**Items on map C:** item 1 (circle Reed and the bridge using the key; say what the double line stands for; say what C is a map of and how a map is different from the real place); item 2 (circle the river, the lake and the mountain; say how the river is different from the lake; say what C tells about how people use the place); item 3 (place a token on the lake; say which direction the mountain is from the lake; circle what lies north of Reed; say how north was found; say which direction Reed is from the fields); item 6 (give a reason and a closing).
+**Items on map C:** item 1 (circle Reed and the bridge using the key; say what the single line stands for; say what C is a map of and how a map is different from the real place); item 2 (circle the river, the lake and the mountain; say how the river is different from the lake; say what C tells about how people use the place); item 3 (place a token on the lake; say which direction the mountain is from the lake; circle what lies north of Reed; say how north was found; say which direction Reed is from the fields); item 6 (give a reason and a closing).
 
 ## Item 2: a new paper relief
 

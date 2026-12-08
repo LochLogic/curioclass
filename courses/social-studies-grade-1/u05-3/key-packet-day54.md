@@ -23,8 +23,9 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: Reed is circled by its grouped squares and the bridge by its double line.
   - Wrong: Every line on any map is a road. (error B, one line shape taken to mean the same on every map)
   - Wrong: The double line is a road, like every line. (error B, a symbol read without this map's key)
-- **E1b** asks: On map C, with the key: Spoken: What does the double line stand for?
-  - Answer: The double line stands for the bridge in the story. The grouped squares stand for the town, and a single line stands for a road. The key says so on this map. Teacher note: ask 3 to 4 children.
+- **E1b** asks: On map C, with the key: Spoken: What does the single line stand for?
+  - Answer: The single line stands for a road on this map. The key says so: the single line is a road, and the double line is the bridge. Teacher note: ask 3 to 4 children.
+  - Wrong: The line is a river, because rivers are long lines. (error B, a symbol read without this map's key)
 - **E2** asks: Spoken: What is map C a map of, and how is a map different from the real place?
   - Answer: It is a map of a made-up region, seen from above and made small enough to see all at once. The squares stand for the town's buildings; they are not tiny buildings.
   - Wrong: The squares are tiny real buildings. (error A, a symbol taken for the real thing)
@@ -35,10 +36,11 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Wrong: A continent is a state. (error D, a continent taken to be a political place)
 - **E4** asks: Mark: on map A, circle one ocean.
   - Answer: A named ocean is circled.
-  - Wrong: An ocean is a big lake. (error E, an ocean taken for a lake)
-  - Wrong: An ocean is a river. (error E, an ocean taken for a river)
+  - Wrong: Circles a continent as the ocean. (error E, land taken for an ocean)
 - **E4b** asks: Spoken: What is an ocean?
   - Answer: A huge connected body of salt water. Teacher note: ask 3 to 4 children.
+  - Wrong: An ocean is a big lake. (error E, an ocean taken for a lake)
+  - Wrong: An ocean is a river. (error E, an ocean taken for a river)
 - **E5** asks: Mark: on map C, circle the river, the lake and the mountain. Spoken: How is the river different from the lake?
   - Answer: The river flows, here from the mountain toward the lake. The lake is water with land all around it. The mountain is very high land.
   - Wrong: The lake is a mountain. (error E, feature names taken as interchangeable)
@@ -71,7 +73,7 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: South. The fields are north of Reed, so Reed is south of the fields.
   - Wrong: West, because Reed is on the left. (error C, a page side taken for a direction)
   - Wrong: North, because Reed is at the top. (error C, north taken as the page top)
-- **E13** asks: Mark: on map B, circle the stars that are capitals. Spoken: Why are the starred places capitals?
+- **E13** asks: On map B. Spoken: Why are the starred places capitals?
   - Answer: A capital is a city where a state's or a nation's government is centered. The stars mark those cities.
   - Wrong: A capital is the government building. (error L, a capital taken to be a building)
   - Wrong: A capital is a big house for the leader. (error L, a capital taken to be a building)
@@ -83,7 +85,7 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: Our state government.
   - Wrong: The national government. (error Q, the national government taken for the state one)
   - Wrong: Our town government. (error Q, one level of government taken for another)
-- **E16** asks: Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not.
+- **E16** asks: Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon (or Texas), to say why or why not.
   - Answer: No. A capital is the city where the government is centered, and a bigger city may not be the capital. In Oregon the capital is Salem, and Portland is the largest city.
   - Wrong: Yes, the biggest city is always the capital. (error G, size taken as the reason for a capital)
   - Wrong: It is the capital because it has the most people. (error G, size taken as the reason for a capital)

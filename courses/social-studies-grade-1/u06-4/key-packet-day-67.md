@@ -22,9 +22,9 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
 
 ## Day 67
 
-- **E1** asks: Source A is a drawing of a street in Sapporo, with its caption read aloud: Snow lies beside these apartment buildings. People clear paths and wear warm coats. Japanese appears on this street sign. The city of Sapporo says its city schools serve a school lunch. Source B is a drawing of a street in Singapore: Singapore is warm and rainy. A roof covers a walkway beside apartments. The sign uses English and Tamil. Singapore's government says people keep their own mother languages and use English together. This picture does not tell us what school lunches are like there. Mark, all scored from paper: on each picture, circle one thing that shows the weather, and box one thing people do or use there that the other picture does not show. Then draw a line from each street sign to its language card, read aloud: Japanese, or English and Tamil. No spoken ask.
-  - Answer: Snow is circled on A and rain on B. A box goes on the cleared path or the warm coats in A, and on the roof over the walkway in B. A's sign joins the Japanese card; B's sign joins the English and Tamil card.
-  - Wrong: Circles the street sign as the weather. (error I, something people learned taken for a natural feature)
+- **E1** asks: Source A is a drawing of a street in Sapporo, with its caption read aloud: Snow lies beside these apartment buildings. People clear paths and wear warm coats. Japanese appears on this street sign. The city of Sapporo says its city schools serve a school lunch. Source B is a drawing of a street in Singapore: Singapore is warm and rainy. A roof covers a walkway beside apartments. The sign uses English and Tamil. Singapore's government says people keep their own mother languages and use English together. This picture does not tell us what school lunches are like there. Mark, all scored from paper: on each picture, box one thing people do or use there that the other picture does not show. Then draw a line from each street sign to its language card, read aloud: Japanese, or English and Tamil. No spoken ask.
+  - Answer: A box goes on the cleared path or the warm coats in A, and on the roof over the walkway in B. A's sign joins the Japanese card; B's sign joins the English and Tamil card. The captions name each language aloud; matching a sign from its caption counts as reading the source.
+  - Wrong: Boxes the snow in A as a thing people do or use. (error I, a natural feature taken for something people do or use)
   - Wrong: Joins both signs to the same language card. (no letter, two signs read as one: look at the writing again)
 - **E2** asks: Use A and B again. Mark, all scored from paper: in A's caption, circle the line that tells about school lunch. In B's caption, circle the line that says what the picture does not tell. Then, for B, circle one card, yes, no, or the picture does not tell, for "Do children in B eat a school lunch?" No spoken ask.
   - Answer: A's line is circled: the city of Sapporo says its city schools serve a school lunch. B's line that the picture does not tell about school lunches is circled, and the picture does not tell is circled. Not telling is not the same as having none.
@@ -46,10 +46,11 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Wrong: Circles the sign as an environmental feature. (error I, something people made taken for a natural feature)
 - **E6** asks: Fresh view and caption, read aloud: a flag flies over a school yard. It has fifty small stars and thirteen stripes. Mark: circle the part of the picture that shows what the flag stands for.
   - Answer: The stars or the stripes are circled.
-  - Wrong: The flag is a decoration. (error D, a symbol taken for decoration)
-  - Wrong: The flag is cloth on a pole. (error D, a name taken for the meaning)
+  - Wrong: Circles the school yard. (no letter, the setting circled, not the flag: look at the flag again)
 - **E6b** asks: Fresh view and caption, read aloud: a flag flies over a school yard. It has fifty small stars and thirteen stripes. Spoken, one ask chosen by the record sheet: What does the flag stand for? Or: Which detail shows it?
   - Answer: The flag stands for the country and its states. The detail is the stars, one for each state, or the thirteen stripes, one for each first state. Teacher note: ask 3 to 4 children.
+  - Wrong: The flag is a decoration. (error D, a symbol taken for decoration)
+  - Wrong: The flag is cloth on a pole. (error D, a name taken for the meaning)
 - **E7** asks: Fresh view, read aloud: the Great Seal carved in a round stone set in a floor. An eagle holds an olive branch in one foot and arrows in the other, and a banner says E pluribus unum. Mark: circle the part of the picture that suggests peace. Spoken, one ask chosen by the record sheet: What does the eagle on the seal stand for? Or: What do the arrows suggest?
   - Answer: The eagle on the seal stands for the country. The olive branch, circled, suggests peace, and the arrows suggest the power to defend.
   - Wrong: An eagle is just a bird. (error D, a name taken for the meaning)
@@ -58,25 +59,26 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Answer: The president's work is circled. The White House stands for the presidency, and the president lives and works there.
   - Wrong: Circles any house. (error D, a name taken for the meaning)
   - Wrong: It is any white house. (error D, a name taken for the meaning)
-- **E9** asks: Fresh view and caption, read aloud: the Statue of Liberty with a ferry in front, and a plaque with the poem line I lift my lamp beside the golden door. Mark: circle the part of the picture that stands for liberty. Spoken, one ask chosen by the record sheet: What does the poem line say about the statue? Or: Does the statue show everyone was welcomed the same?
+- **E9** asks: Fresh view and caption, read aloud: the Statue of Liberty with a ferry in front, and a plaque with the poem line I lift my lamp beside the golden door. Mark: circle the part of the picture that stands for liberty, which is freedom. Spoken, one ask chosen by the record sheet: What does the poem line say about the statue? Or: Does the statue show everyone was welcomed the same?
   - Answer: The torch is circled. The torch stands for liberty, which is freedom. The poem line says the statue welcomes newcomers. The statue shows a hope of welcome, and not everyone who came was welcomed the same.
   - Wrong: The statue proves everyone was welcomed. (error K, an ideal of welcome taken for equal treatment)
   - Wrong: The torch is just a light. (error D, a name taken for the meaning)
 - **E10** asks: A new seal view. Say: The words we are looking for mean Out of many, one. Mark: point to those words on the seal.
   - Answer: The banner words are pointed to.
-  - Wrong: One means everyone must have the same beliefs. (error C, belonging taken to need identical beliefs)
+  - Wrong: Points to the eagle. (no letter, the picture taken for the words: look at the banner again)
 - **E10b** asks: A seal with the banner words Out of many, one, read aloud. Mark, scored from paper: circle the picture that shows what Out of many, one means: many states and people joined as one country, a crowd all thinking the same thought, or one state alone. No spoken ask.
   - Answer: Many states and people joined as one country is circled. Out of many, one means many states join as one country, and many people make one country. It does not mean everyone must have the same beliefs.
+  - Wrong: One means everyone must have the same beliefs. (error C, belonging taken to need identical beliefs)
   - Wrong: Circles the crowd all thinking the same thought. (error C, belonging taken to need identical beliefs)
 - **E11** asks: The whole Pledge is read aloud once as a text, and a phrase card shows with liberty and justice for all. Mark, all scored from paper: circle what the phrase says belongs to everyone: freedom and fair treatment, a flag, or a song. Then circle yes or no on the card "Must someone say the Pledge to belong?" No spoken ask.
   - Answer: Freedom and fair treatment is circled, and no is circled. The Pledge describes loyalty to the country and freedom and fair treatment for everyone. Saying it is a choice; a person may choose not to say it and still belongs.
   - Wrong: Circles yes: someone must say the Pledge to belong. (error E, saying the Pledge taken for belonging)
   - Wrong: Circles a song. (no letter, a phrase matched to the wrong picture: read the phrase card again, no letter)
-- **E12** asks: Only the two title cards show; the phrase cards are covered. The adult hums a short passage of one tune. Mark: put a token on the title you hear. Then, with both phrase cards uncovered (amber waves of grain with a picture of fields; our flag was still there with a flag in the morning), put the amber waves of grain words card with its song. Then circle what this song admires: the country's fields and land, a flag, or people singing. All scored from paper; no spoken ask.
+- **E12** asks: Only the two title cards show; the phrase cards are covered. The adult hums a short passage of America the Beautiful (title not said). Mark: put a token on the title you hear. Then, with both phrase cards uncovered (amber waves of grain with a picture of fields; our flag was still there with a flag in the morning), put the amber waves of grain words card with its song. Then circle what this song admires: the country's fields and land, a flag, or people singing. All scored from paper; no spoken ask.
   - Answer: The tune and the amber waves of grain words belong to America the Beautiful. The fields and land picture is circled: the song admires the country's fields and landscape, and the words amber waves of grain are the detail.
   - Wrong: Matches the tune and title, then circles the flag. (error D, recognition taken for meaning)
   - Wrong: Circles people singing. (error E, singing taken for belonging)
-- **E13** asks: With only the title cards showing, the adult hums a short passage of the other tune. Mark: put a token on the title you hear. After both phrase cards are uncovered, put the our flag was still there words card with its song.
+- **E13** asks: With only the title cards showing, the adult then hums a short passage of The Star-Spangled Banner (title not said). Mark: put a token on the title you hear. After both phrase cards are uncovered, put the our flag was still there words card with its song.
   - Answer: The tune and the words our flag was still there both match The Star-Spangled Banner.
   - Wrong: I recognize the tune but cannot explain the words. (error D, recognition taken for meaning)
   - Wrong: The song just says flag. (error D, a name given with no detail)

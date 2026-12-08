@@ -19,4 +19,4 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 87 exit card
 
-**Pictures:** two plum stalls, each with a card it made itself. Stall A: "Our price is 6 dollars. We plant trees." Stall B: "Our price is 4 dollars." A buyer who likes trees and a buyer who wants the lowest price stand between the stalls. **Read aloud** both cards and say the stalls and cards are made up. **Mark:** circle the buyer who might still pick Stall A. **Spoken (one ask):** "Why might another buyer pick Stall B?" or "Does Stall A's card prove it plants trees?"
+**Pictures:** two plum stalls, each with a card it made itself. Stall A: "Our price is 6 dollars. We plant a tree for every basket we sell." Stall B: "Our price is 4 dollars." A buyer who likes trees and a buyer who wants the lowest price stand between the stalls. **Read aloud** both cards and say the stalls and cards are made up. **Mark:** circle the buyer who might still pick Stall A. **Spoken (one ask):** "Why might another buyer pick Stall B?" or "Does Stall A's card prove it plants trees?"

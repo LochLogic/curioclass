@@ -183,12 +183,14 @@ s05-X55,"Token on the clinic to the right of the well, because the page right fe
 s05-X55,It matters because it matters.,,,K,a reason with no clue from the record
 s05-E1,Every line on any map is a road.,,,B,one line shape taken to mean the same on every map
 s05-E1,"The double line is a road, like every line.",,,B,a symbol read without this map's key
+s05-E1b,"The line is a river, because rivers are long lines.",,,B,a symbol read without this map's key
 s05-E2,The squares are tiny real buildings.,,,A,a symbol taken for the real thing
 s05-E2,The map is the place itself.,,,A,the map taken to be the place
 s05-E3,A continent is a country.,,,D,a continent taken to be a country
 s05-E3,A continent is a state.,,,D,a continent taken to be a political place
-s05-E4,An ocean is a big lake.,,,E,an ocean taken for a lake
-s05-E4,An ocean is a river.,,,E,an ocean taken for a river
+s05-E4,Circles a continent as the ocean.,,,E,land taken for an ocean
+s05-E4b,An ocean is a big lake.,,,E,an ocean taken for a lake
+s05-E4b,An ocean is a river.,,,E,an ocean taken for a river
 s05-E5,The lake is a mountain.,,,E,feature names taken as interchangeable
 s05-E5,"The river and the lake are the same, both blue.",,,E,two water features taken as one
 s05-E6,"A globe has no cities, only land and water.",,,I,a globe taken to have no human places
@@ -270,7 +272,7 @@ s06-X68,Circles a decoration.,,,D,a symbol taken for decoration
 s06-X68,Circles the river.,,,D,a symbol taken for the place it stands beside
 s06-X68b,They all greet the same.,,,C,belonging taken to need sameness
 s06-X68b,I like the bridge.,,,G,a preference taken for evidence
-s06-E1,Circles the street sign as the weather.,,,I,something people learned taken for a natural feature
+s06-E1,Boxes the snow in A as a thing people do or use.,,,I,a natural feature taken for something people do or use
 s06-E1,Joins both signs to the same language card.,,,,two signs read as one: look at the writing again
 s06-E2,Circles no for B: B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
 s06-E3,Circles yes.,,,A,one picture taken to show everyone
@@ -280,15 +282,17 @@ s06-E4,Circles the snow as a cultural feature.,,,I,a weather feature taken for s
 s06-E4,Circles Singapore as farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
 s06-E5,Draws a line from the snow to the Japanese sign.,,,B,weather taken as the cause of a language
 s06-E5,Circles the sign as an environmental feature.,,,I,something people made taken for a natural feature
-s06-E6,The flag is a decoration.,,,D,a symbol taken for decoration
-s06-E6,The flag is cloth on a pole.,,,D,a name taken for the meaning
+s06-E6,Circles the school yard.,,,,"the setting circled, not the flag: look at the flag again"
+s06-E6b,The flag is a decoration.,,,D,a symbol taken for decoration
+s06-E6b,The flag is cloth on a pole.,,,D,a name taken for the meaning
 s06-E7,An eagle is just a bird.,,,D,a name taken for the meaning
 s06-E7,The olive branch is a decoration.,,,D,a detail taken for decoration
 s06-E8,Circles any house.,,,D,a name taken for the meaning
 s06-E8,It is any white house.,,,D,a name taken for the meaning
 s06-E9,The statue proves everyone was welcomed.,,,K,an ideal of welcome taken for equal treatment
 s06-E9,The torch is just a light.,,,D,a name taken for the meaning
-s06-E10,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
+s06-E10,Points to the eagle.,,,,the picture taken for the words: look at the banner again
+s06-E10b,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
 s06-E10b,Circles the crowd all thinking the same thought.,,,C,belonging taken to need identical beliefs
 s06-E11,Circles yes: someone must say the Pledge to belong.,,,E,saying the Pledge taken for belonging
 s06-E11,Circles a song.,,,,"a phrase matched to the wrong picture: read the phrase card again, no letter"
@@ -303,10 +307,10 @@ s06-E15,Circles the Constitution as what shows they are different.,,,M,one detai
 s06-E16,"I like the picture, which proves my claim.",,,G,a preference taken for evidence
 s06-E16,The Constitution alone shows both unity and diversity.,,,M,one detail taken to show both sides
 s06-E16,"They all speak English, so they belong.",,,C,belonging taken to need sameness
-s07-X69,"Only citizens have rights, so Sol has none.",,,N,rights taken to need citizenship
-s07-X69,Sol cannot help because Sol is not a citizen.,,,A,belonging taken to need citizenship
-s07-X69,Omar became a citizen because he helped the most.,,,F,helping taken to earn citizenship
 s07-X69,Circles Mia.,,,,born here taken for became one later: read the cards again
+s07-X69b,"Only citizens have rights, so Sol has none.",,,N,rights taken to need citizenship
+s07-X69b,Sol cannot help because Sol is not a citizen.,,,A,belonging taken to need citizenship
+s07-X69b,Omar became a citizen because he helped the most.,,,F,helping taken to earn citizenship
 s07-X70,Circles the favorite color card.,,,M,a preference taken for a problem
 s07-X70,What is your favorite color?,,,M,a preference question taken for a fact to find out
 s07-X70,Who forgot their boots?,,,,a guess that names a person: a problem is a place or a thing
@@ -337,8 +341,9 @@ s07-E2,The helper is good because I like the story.,,,B,a liking taken for a jud
 s07-E2,Circles the farms were far apart.,,,,a fact about the place taken for a deed that shows a quality
 s07-E3,They always used the same wagon and nothing changed.,,,L,efforts taken never to change
 s07-E3,Places the motor picture first.,,,,order reversed: the wagon came first
-s07-E4,Only our town has problems.,,,O,problems taken to be only here
-s07-E4,The invitation proves the park is clean.,,,J,an invitation taken for a record of the work done
+s07-E4,"Circles what people do, not the problem, in a box.",,,,the help taken for the problem: look at the two pictures again
+s07-E4b,Only our town has problems.,,,O,problems taken to be only here
+s07-E4b,The invitation proves the park is clean.,,,J,an invitation taken for a record of the work done
 s07-E5,Children should go into the river to fetch the trash.,,,H,a child taken to act alone and unsafely
 s07-E5,Our class can fix every problem everywhere.,,,P,one class taken to fix every problem in every place
 s07-E6,They should because they should.,,,B,a claim with no reason from A

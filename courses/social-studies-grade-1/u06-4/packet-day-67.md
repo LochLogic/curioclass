@@ -21,7 +21,7 @@ Keep this packet closed and out of sight until day 67. None of it is taught befo
 
 **Lunch cards for B:** three cards, read aloud: yes; no; the picture does not tell.
 
-**Item 1 (E1 to E3b):** on each picture, circle one thing that shows the weather, and box one thing people do or use there that the other picture does not show; draw a line from each street sign to its language card (E1). In A's caption, circle the line that tells about school lunch; in B's caption, circle the line that says what the picture does not tell; then, for B, circle one lunch card for "Do children in B eat a school lunch?" (E2). For each picture, circle yes or no for "Does this one picture show how everyone in that city lives?" (E3). All scored from paper. Spoken, only for the children the record sheet names: the E3b ask in items.csv.
+**Item 1 (E1 to E3b):** on each picture, box one thing people do or use there that the other picture does not show; draw a line from each street sign to its language card (E1). In A's caption, circle the line that tells about school lunch; in B's caption, circle the line that says what the picture does not tell; then, for B, circle one lunch card for "Do children in B eat a school lunch?" (E2). For each picture, circle yes or no for "Does this one picture show how everyone in that city lives?" (E3). All scored from paper. Spoken, only for the children the record sheet names: the E3b ask in items.csv.
 
 **Item 2 (E4, E5):** place a token on Sapporo and on Singapore; circle one cultural feature (made or learned) in each picture; using the north indicator, circle the name of the place that is farther north, Sapporo or Singapore (E4). Circle one environmental feature (land, water, weather) in each picture, then draw a line from it to one thing people wear, do or built because of it (E5). All scored from paper; no spoken ask.
 
@@ -32,7 +32,7 @@ Keep this packet closed and out of sight until day 67. None of it is taught befo
 - **The White House at dusk.** The building with its lights on. Caption: "The White House at dusk with its lights on. The president's home and offices are inside." Under it, three meaning pictures to circle: the president's work, any house, a hotel. (62C)
 - **The Statue of Liberty with a ferry.** The statue with a ferry in front and a plaque on the base with the poem line: "I lift my lamp beside the golden door." Caption: "The Statue of Liberty with a ferry in front. The plaque has a line from the poem." (63A, 63B)
 
-Mark: on the flag, circle a detail that helps you know what it stands for; on the seal, circle the part that makes you think of peace; under the White House, circle one meaning picture; on the statue, circle the part that stands for freedom. Spoken, only for the children the record sheet names, one symbol a child: the ask for that symbol in items.csv.
+Mark: on the flag, circle the part of the picture that shows what the flag stands for (E6); on the seal, circle the part of the picture that suggests peace (E7); under the White House, circle what the building stands for: the president's work, any house, or a hotel (E8); on the statue, circle the part of the picture that stands for liberty, which is freedom (E9). Spoken, only for the children the record sheet names, one symbol a child: the ask for that symbol in items.csv.
 
 ## Item 4: a new seal view and phrase cards (E10, E11)
 
@@ -40,7 +40,7 @@ A new seal view with the banner E pluribus unum, and the English phrase card "Ou
 
 ## Item 5: two hummed passages (E12, E13)
 
-Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, kept covered while the tunes are hummed: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens. With only the titles showing, the adult hums one tune; each child puts a token on the title they hear, and the choice is recorded. The same for the second tune. Then both phrase cards are uncovered together: put each words card with its song. Two rows of meaning pictures to circle. For America the Beautiful (E12): the country's fields and land; a flag; people singing. For The Star-Spangled Banner, hummed again (E13b): a flag still flying in the morning after the night; a flag pinned on a wall as a decoration; a crowd singing. All scored from paper; no spoken ask.
+Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, kept covered while the tunes are hummed: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens. With only the titles showing, the adult first hums America the Beautiful, without saying its title; each child puts a token on the title they hear, and the choice is recorded. The same for The Star-Spangled Banner, hummed second. Then both phrase cards are uncovered together: put each words card with its song. Two rows of meaning pictures to circle. For America the Beautiful (E12): the country's fields and land; a flag; people singing. For The Star-Spangled Banner, hummed again (E13b): a flag still flying in the morning after the night; a flag pinned on a wall as a decoration; a crowd singing. All scored from paper; no spoken ask.
 
 ## Item 6: Willow Town, a Constitution line and a seal view (E14 to E16)
 
