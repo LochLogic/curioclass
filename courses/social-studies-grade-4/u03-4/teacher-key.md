@@ -19,7 +19,7 @@ One scale: shown; shown with help; not yet seen. Record access separately from c
 - **P52-R** asks: Two records: a doorway photograph; a written crop-storage report. Underline the crop record.
   - Answer: The written crop-storage report, not the doorway photograph.
   - Wrong: The doorway proves everyone farmed. (error P, Compare the response with the supplied record; address this component only)
-- **P52a** asks: Underline the government source's maker.
+- **P52a** asks: Underline the source's maker.
   - Answer: Indian Pueblo Cultural Center, publisher of the statement about distinct Pueblo tribes. The publisher is not itself a tribal government.
 - **P52b** asks: Tag the site statement as earlier or present.
   - Answer: Earlier: it describes Ancestral Pueblo communities farming/building at Mesa Verde.

@@ -31,7 +31,7 @@ Before class: keep keys separate from child pages.
   - Wrong: Only national officials can do public work. (error O, Accept a public service, such as a warning or library, and attending a meeting, volunteering or staying informed. This is retrieval, not a claim about universal responsibility)
 - **P152** asks: Use each source separately. Mark responsibility words, participation words or a policy-stage clue. Label missing evidence.
   - Answer: AID: eligibility limits; other help may exist. FL1: weaknesses, study commission and code taking effect. FL2: public comments show participation; technical recommendations inform changes. Request: asking, not adoption. The notices name their responsible bodies. Today's cards do not say who adopted the code.
-  - Wrong: One source establishes every authority and stage. (error I, Each source gives only some responsibilities, participation or stage clues)
+  - Wrong: One source establishes every authority and stage. (error x, Each source gives only some responsibilities, participation or stage clues)
 - **X152b** asks: In this made-up flood case, explain one way residents could participate.
   - Answer: Residents could submit evidence about needs, attend a public meeting or join authorized adult relief.
   - Wrong: Residents must wait because government does everything. (error O, Residents can also take part)

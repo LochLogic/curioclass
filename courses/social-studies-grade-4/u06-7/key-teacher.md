@@ -30,8 +30,8 @@ Teacher only. Hold this file apart from student sources, cards and responses. Us
 - **W128-2** asks: Which question can the town record answer?
   - Answer: When the fountain was repaired, in May; not its height.
   - Wrong: How tall is the fountain? (error W, Cold-solved original anticipated response; one error)
-- **P128-3** asks: Link two selected notes to a possible answer with arrows.
-  - Answer: Resource use and human choices can influence work. Arrows link actual details from different makers.
+- **P128-3** asks: Mark which part of the supplied question each of two records addresses, and one gap.
+  - Answer: Two records from different makers each address a different part of the supplied question, and one unresolved gap is marked. No tentative answer is composed.
   - Wrong: The pictures look nicest, so that proves the claim. (error X, Cold-solved original anticipated response; one error)
 
 ## Day 129

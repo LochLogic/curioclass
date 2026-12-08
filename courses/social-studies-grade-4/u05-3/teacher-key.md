@@ -40,7 +40,7 @@ Teacher only. Keep separate from student printing. Shown: the child demonstrates
   - Wrong: Enslaved people freely chose the work. (error I, Cold-solved content diagnosis)
 - **P88-3** asks: Sort the Tejano choices by their stated positions.
   - Answer: Navarro supported independence; de la Garza opposed it.
-  - Wrong: All Tejanos supported independence. (error D, Cold-solved content diagnosis)
+  - Wrong: All Tejanos supported independence. (error x, Overgeneralizes one group's position from the card; D (gender) does not fit, and no register letter does)
 
 ## Day 89
 

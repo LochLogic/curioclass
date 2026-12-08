@@ -49,7 +49,7 @@ Before class: keep keys separate from child pages.
   - Answer: Somali Bantu farmers: Maine community farming; source NE5.
   - Wrong: Everyone in this group had one job. (error I, Accurate, source-linked phrase about these particular people)
 - **C2-1** asks: SE1:.
-  - Answer: Cherokee scholar Sequoyah: Cherokee syllabary; source SE1.
+  - Answer: Cherokee silversmith Sequoyah: Cherokee syllabary; source SE1.
   - Wrong: Everyone in this group had one job. (error I, Accurate, source-linked phrase about these particular people)
 - **C2-2** asks: SE2:.
   - Answer: African American educator Mary McLeod Bethune: Florida school; source SE2.
@@ -125,7 +125,7 @@ Before class: keep keys separate from child pages.
   - Wrong: One national body carried out both named responses. (error O, The record names officials and residents as different actors)
 - **M1** asks: Explain land, culture, movement, continuity and change.
   - Answer: River towns stay connected. Earlier rail carries grain and newspapers. Later produce and teachers travel; relatives draw arrivals. River/rail routes shape movement; social ties influence settlement and ideas. The maps do not date the start of those ties.
-  - Wrong: Only weather moves people; no ideas move. (error N, Rail and river routes, social ties, teachers and newspapers supply other evidence)
+  - Wrong: Only weather moves people; no ideas move. (error D, Rail and river routes, social ties, teachers and newspapers supply other evidence)
 - **M2a** asks: Explain both settlement changes. Give one limit.
   - Answer: Flood makes lowland homes unusable; people move uphill or to the neighboring city. Defective wall failure displaces riverside people to another town. Both change origin and receiving settlements; permanence is unknown.
   - Wrong: Damage did not move anyone. (error N, Flood makes lowland homes unusable; people move uphill or to the neighboring city. Defective wall failure displaces riverside people to another town. Both change origin and receiving settlements; permanence is unknown)
@@ -166,7 +166,7 @@ Before class: keep keys separate from child pages.
   - Wrong: Native nations exist only in the past. (error J, An elected council governs the Lummi Nation today)
 - **R160-H** asks: Made up: Hail damaged a public greenhouse roof. Town staff repaired it. Residents supplied requested plant covers. Explain how both responses addressed the damage.
   - Answer: Staff repaired the damaged roof. Requested covers could protect exposed plants while repairs were needed; the record does not establish the outcome.
-  - Wrong: Naming hail explains every response. (error S, Staff repaired the structure; covers protected exposed plants during repairs)
+  - Wrong: Naming hail explains every response. (error S, Staff repaired the structure; covers could protect exposed plants during repairs)
 - **P160** asks: Locate one document feature named in your feedback.
   - Answer: Locate the particular date, actor, evidence position or scope limit named in actual feedback. This is unscored feature practice, not a new answer to the returned item.
   - Wrong: I copy the returned answer without locating the feature. (error R, Locate the feature named by the feedback, not a copied answer)

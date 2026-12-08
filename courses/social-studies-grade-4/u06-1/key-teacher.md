@@ -72,10 +72,10 @@ Access support alone is not content help. Use shown, shown with help or not yet 
 
 - **X109a** asks: Complete Delaware's state, capital and region record on the outline.
   - Answer: Delaware on the Atlantic coast; Dover centrally placed; Southeast in this classroom key.
-  - Wrong: Delaware in the Northeast. (error L, Predicted response; one error only. Shape: Recognize one complete state/capital/region combination on a fresh numbered outline)
+  - Wrong: Delaware in the Northeast. (error L, Predicted response; one error only. Shape: Produce one complete state/capital/region combination on a fresh numbered outline)
 - **X109b** asks: Complete Michigan's state, capital and region record on the outline.
   - Answer: Michigan beside the Great Lakes; Lansing in the southern Lower Peninsula; Midwest.
-  - Wrong: Lansing in the Upper Peninsula. (error L, Predicted response; one error only. Shape: Recognize the second state/capital/region combination without a completed reference response)
+  - Wrong: Lansing in the Upper Peninsula. (error L, Predicted response; one error only. Shape: Produce the second state/capital/region combination without a completed reference response)
 - **P109-1** asks: Check each missing Southeast entry against the atlas.
   - Answer: Alabama: Montgomery; Arkansas: Little Rock; Delaware: Dover; Florida: Tallahassee; Georgia: Atlanta; Kentucky: Frankfort; Louisiana: Baton Rouge; Maryland: Annapolis; Mississippi: Jackson; North Carolina: Raleigh; South Carolina: Columbia; Tennessee: Nashville; Virginia: Richmond; West Virginia: Charleston. Trace each separate S/C pair to its source position.
   - Wrong: Alabama: Jackson. (error L, Cold-solved for the day; one predicted error, not an observed rate)

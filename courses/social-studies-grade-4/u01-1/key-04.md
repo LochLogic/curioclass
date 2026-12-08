@@ -29,7 +29,7 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Wrong: One continuous straight belt joins the continents. (error Q, Predicted response; use look-fors, not spelling)
 - **P4-4** asks: Annotate one difference between the two mountain belts.
   - Answer: The Andes form a longer north-to-south belt on this locator; the Rockies slant southeast. Accept visible shape differences.
-  - Wrong: Both maps show every landform. (error x, Predicted response; use look-fors, not spelling)
+  - Wrong: Both maps show every landform. (error N, Predicted response; use look-fors, not spelling)
 - **P4-E** asks: Label the Canadian Shield and Amazon Basin on Exit Hemisphere Map.
   - Answer: Shield: patterned region 1 around the northern inland sea. Basin: dotted region 2 in northern South America.
   - Wrong: Both regions are in South America. (error E, Predicted response; use look-fors, not spelling)

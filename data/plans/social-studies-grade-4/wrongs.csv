@@ -28,7 +28,7 @@ s01-P4-R,No school label means no school.,,,K,"Predicted response; use look-fors
 s01-P4-1,Western means northern.,,,E,"Predicted response; use look-fors, not spelling."
 s01-P4-2,The belts cross the ocean between continents.,,,Q,"Predicted response; use look-fors, not spelling."
 s01-P4-3,One continuous straight belt joins the continents.,,,Q,"Predicted response; use look-fors, not spelling."
-s01-P4-4,Both maps show every landform.,,,x,"Predicted response; use look-fors, not spelling."
+s01-P4-4,Both maps show every landform.,,,N,"Predicted response; use look-fors, not spelling."
 s01-P4-E,Both regions are in South America.,,,E,"Predicted response; use look-fors, not spelling."
 s01-X4,Canada and Brazil.,,,E,"Predicted response; use look-fors, not spelling."
 s01-P2-RC,3 meters.,,,C,"Predicted response; use look-fors, not spelling."
@@ -400,7 +400,7 @@ C1-P41-D,The right location proves quietest.,,,C,A location detail cannot establ
 C1-P41-B,210 kilometers,210,210,M,Omits the half-bar portion.
 C1-X41,The bridge is south because the card says so.,,,D,Repeats the card instead of checking the separate map and north arrow.
 s03-X42,Old buildings are fun.,,,N,"This is a preference, not an answerable supporting question about evidence."
-s03-X43a,The floor came first because it sits higher.,,,K,In U the charcoal layer sits underneath the floor in a continuous sequence.
+s03-X43a,The floor came first because it sits higher.,,,x,In U the charcoal layer sits underneath the floor in a continuous sequence.
 s03-X43b,Only record attractive finds.,,,F,Every context matters.
 s03-X43b,Nobody else needs to check.,,,O,Research needs checkable records.
 s03-X44a,"Place 18,000 two ticks from today.",,,A,"Read the years-ago labels, not elapsed ticks from the left."
@@ -780,12 +780,12 @@ s05-E2-5,Purchases prove Native agreement.,,,B,Separate predicted content error;
 s05-E2-5,The land was empty.,,,L,Separate predicted content error; no compound diagnosis.
 s05-E7-2,Treaty payment proves a freely chosen sale.,,,N,Separate predicted content error; no compound diagnosis.
 s05-E9-1,Everyone benefited equally.,,,R,Separate predicted content error; no compound diagnosis.
-s05-P80-1,At 1700.,,,F,Task-specific cold-solved diagnosis; retrieval stays ungraded.
+s05-P80-1,At 1700.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P80-2,Any settlement is a colony.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P80-3,A route without times gives the journey duration.,,,U,Task-specific cold-solved diagnosis; retrieval stays ungraded.
-s05-P81-1,East.,,,E,Task-specific cold-solved diagnosis; retrieval stays ungraded.
+s05-P81-1,East.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P81-2,30 kilometers.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
-s05-P81-3,Alaska 1898.,,,F,Task-specific cold-solved diagnosis; retrieval stays ungraded.
+s05-P81-3,Alaska 1898.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P82-1,Nobody lived there.,,,L,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P82-2,A statement made by all Native nations.,,,B,Task-specific cold-solved diagnosis; retrieval stays ungraded.
 s05-P83-1,Canal boat on the mountain road.,,,x,Task-specific cold-solved diagnosis; retrieval stays ungraded.
@@ -803,7 +803,7 @@ s05-P87-1,Every gray outline is an old national border.,,,E,Cold-solved content 
 s05-P87-2,Oregon.,,,E,Cold-solved content diagnosis.
 s05-P88-1,Both events belong at 1836.,,,F,Cold-solved content diagnosis.
 s05-P88-2,Enslaved people freely chose the work.,,,I,Cold-solved content diagnosis.
-s05-P88-3,All Tejanos supported independence.,,,D,Cold-solved content diagnosis.
+s05-P88-3,All Tejanos supported independence.,,,x,"Overgeneralizes one group's position from the card; D (gender) does not fit, and no register letter does."
 s05-P89-1,An unnamed historian wrote it.,,,G,Cold-solved content diagnosis.
 s05-P89-2,All three are eyewitness war accounts.,,,G,Cold-solved content diagnosis.
 s05-P89-3,Texas independence ended this war in 1836.,,,F,Cold-solved content diagnosis.
@@ -830,9 +830,9 @@ s05-P96-3,Admission and annexation both mean statehood.,,,A,Specific independent
 s05-P97-1,A purchase from Russia.,,,T,Specific independently solved content diagnosis; equivalent correct wording accepted.
 s05-P97-2,These peoples no longer have public activities.,,,M,Specific independently solved content diagnosis; equivalent correct wording accepted.
 s05-P97-3,Puerto Rico had no local government before invasion.,,,L,Specific independently solved content diagnosis; equivalent correct wording accepted.
-s05-P98-1,"Evenly space the five events, ignoring the gaps in years.",,,H,Cold check: Place 1803 three tenths after 1800; 1846 six tenths after 1840; 1867 seven tenths after 1860; both 1898 labels eight tenths after 1890.
+s05-P98-1,"Evenly space the five events, ignoring the gaps in years.",,,x,Cold check: Place 1803 three tenths after 1800; 1846 six tenths after 1840; 1867 seven tenths after 1860; both 1898 labels eight tenths after 1890.
 s05-P98-2,Four bars represent 25 kilometers altogether.,,,x,Cold check: Count four equal whole bars; 25 + 25 + 25 + 25 = 100 kilometers.
-s05-P98-3,Hawaii belongs in the Caribbean inset.,,,E,Cold check: Accept a label beside the island chain; never place it in the Caribbean or on the mainland.
+s05-P98-3,Hawaii belongs in the Caribbean inset.,,,x,Cold check: Accept a label beside the island chain; never place it in the Caribbean or on the mainland.
 s05-P99-1,The agreement proves all Native residents consented.,,,B,Cold check: Link the boundary agreement to changed outside-government claims. The agreement alone does not establish Native consent.
 s05-P99-2,The purchased land had no residents.,,,L,Cold check: Connect the purchase with access to northern Pacific territory. Do not infer empty land or universal benefit.
 s05-P100-1,A page title proves all residents agree.,,,K,"Cold check: Connect one listed public institution to continuing government, naming the source."
@@ -848,15 +848,15 @@ s05-P80-4,Travel will be answered on day 103.,,,U,Cold-solved task-specific misc
 s05-P80-5,My favorite color proves the answer.,,,U,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F81-1,The cover color shows duration.,,,U,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F81-2,No people use the unshaded yard.,,,L,Cold-solved task-specific misconception. Accept equivalent supported wording.
-s05-F81-3,1600.,,,F,Cold-solved task-specific misconception. Accept equivalent supported wording.
+s05-F81-3,1600.,,,x,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F81-4,Independent country.,,,x,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-P81-4,The shaded area had no residents.,,,L,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F82-1,Opening a road makes a new state.,,,A,Cold-solved task-specific misconception. Accept equivalent supported wording.
-s05-F82-2,West.,,,E,Cold-solved task-specific misconception. Accept equivalent supported wording.
+s05-F82-2,West.,,,x,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F82-3,30 kilometers.,,,x,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-P82-3,The new map proves the land was empty.,,,L,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F83-1,All dock users made it.,,,B,Cold-solved task-specific misconception. Accept equivalent supported wording.
-s05-F83-2,1740.,,,F,Cold-solved task-specific misconception. Accept equivalent supported wording.
+s05-F83-2,1740.,,,x,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F83-3,The bridge opening.,,,A,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-F83-4,Unshaded land has no users.,,,L,Cold-solved task-specific misconception. Accept equivalent supported wording.
 s05-P83-4,A bigger border proves everyone benefited.,,,C,Cold-solved task-specific misconception. Accept equivalent supported wording.
@@ -947,8 +947,8 @@ s05-F97-1,State admission.,,,A,"One priority repair, fresh case; equivalent corr
 s05-F97-2,Every park user's choice.,,,B,"One priority repair, fresh case; equivalent correct wording accepted."
 s05-F97-3,"Yes, every boundary change creates a state.",,,A,"One priority repair, fresh case; equivalent correct wording accepted."
 s05-F97-4,Every swimmer's choice.,,,B,"One priority repair, fresh case; equivalent correct wording accepted."
-s05-F97-5,Lunch.,,,F,"One priority repair, fresh case; equivalent correct wording accepted."
-s05-F97-6,Doors open.,,,F,"One priority repair, fresh case; equivalent correct wording accepted."
+s05-F97-5,Lunch.,,,x,"Order slip in a made-up sequence; F is the Texas sequence, so no register letter fits."
+s05-F97-6,Doors open.,,,x,"Order slip in a made-up sequence; F is the Texas sequence, so no register letter fits."
 s05-F98-1,Every transfer is a purchase.,,,T,Cold answer check: Gift; no payment is stated.
 s05-F98-2,The club no longer exists.,,,M,Cold answer check: Members meet weekly in 2026.
 s05-F100-1,The date caused the smears.,,,H,Cold answer check: Wet ink causes smearing.
@@ -991,8 +991,8 @@ s06-X107a,Which picture is prettiest?,,,X,Predicted response; one error only. Sh
 s06-X107b,I like blue.,,,X,Predicted response; one error only. Shape: Explain another person's practical need for the answer.
 s06-X108a,Rhode Island labeled Connecticut.,,,L,Predicted response; one error only. Shape: Produce one state and its capital from a new outline.
 s06-X108b,The largest coastal dot must be the capital.,,,K,Predicted response; one error only. Shape: Infer a capital's position from a separate river strip.
-s06-X109a,Delaware in the Northeast.,,,L,Predicted response; one error only. Shape: Recognize one complete state/capital/region combination on a fresh numbered outline.
-s06-X109b,Lansing in the Upper Peninsula.,,,L,Predicted response; one error only. Shape: Recognize the second state/capital/region combination without a completed reference response.
+s06-X109a,Delaware in the Northeast.,,,L,Predicted response; one error only. Shape: Produce one complete state/capital/region combination on a fresh numbered outline.
+s06-X109b,Lansing in the Upper Peninsula.,,,L,Predicted response; one error only. Shape: Produce the second state/capital/region combination without a completed reference response.
 s06-X110a,Puerto Rico in the Pacific.,,,L,Predicted response; one error only. Shape: Produce a mainland and ocean location record on a fresh inset arrangement.
 s06-X110b,The touching boxes mean the islands are neighbors.,,,B,Predicted response; one error only. Shape: Explain page arrangement versus ocean positions for the unseen island pair.
 s06-X111a,Two equally spaced event boxes without year positions.,,,C,Predicted response; one error only. Shape: Construct two date positions on a new equal-year line.
@@ -1016,7 +1016,7 @@ s06-X122b,The titles say Map and Grower.,,,J,Predicted response; one error only.
 s06-X123,Every Western resident cuts trees.,,,G,Predicted response; one error only. Shape: Compare new regional models with a previously taught Northeast case.
 s06-X124,Only the bakery exchanges anything.,,,H,Predicted response; one error only. Shape: Construct a two-actor reason/sale/purchase record for unseen specialists.
 s06-X125a,Both supply every need alone.,,,V,Predicted response; one error only. Shape: Follow unseen worker/business exchanges in a complete table.
-s06-X125b,Saving destroys the money.,,,x,"Choice note, no error group: name the next-best current choice forgone. The catchall x records an individual misconception without inventing a unit error letter."
+s06-X125b,Saving destroys the money.,,,x,"Separate saving misconception, filed under x; Z covers naming every unchosen option."
 s06-X126b,The governor works at the White House.,,,I,Predicted response; one error only. Shape: Explain exclusion of a state office from a national-building set.
 s06-X127b,No resident votes in any election.,,,x,Predicted response; one error only. Shape: State a precise congressional limit alongside the new public-resource case.
 s06-X128,Map A and Notice B are my evidence.,,,J,Predicted response; one error only. Shape: Qualify an evidence-based tentative answer using an unseen map and employer notice.
@@ -1252,7 +1252,7 @@ s07-X147,There was drought.,,,S,Water shortage reduced crops. Assistance address
 s07-X149,Human construction could not matter.,,,C,The built defect also contributed to failure. Storm and structural weakness both mattered. Road loss disrupted a connection; legal blame is not established.
 s07-X150,Where people lived did not change.,,,N,People left unusable district housing. Both receiving towns gained temporary residents. Permanence and return remain unknown.
 s07-X152,One national body controls every service.,,,O,"The record assigns town, county and national responsibilities separately."
-s07-X155,No author or date can be found.,,,R,The office and date are explicitly printed on the source label.
+s07-X155,The class's liking proves the advice.,,,H,Liking is not evidence; the office and date are printed on the source label.
 s07-X148a,One national body did everything.,,,O,Flooding blocked travel. Officials redirected travel; residents supported supply access during disruption.
 s07-C1-1,Everyone in this group had one job.,,,I,"Accurate, source-linked phrase about these particular people."
 s07-C1-2,Everyone in this group had one job.,,,I,"Accurate, source-linked phrase about these particular people."
@@ -1286,7 +1286,7 @@ s07-P2-product,A letter makes the request adopted policy.,,,F,Reader/hazard | at
 s07-R160-G,Distance prevents effects.,,,E,The failed freezer disrupted a connected medicine delivery.
 s07-R160-P,Requests adopted it.,,,F,Requests/hearing preceded approval; later heat evidence led to an hours revision.
 s07-R160-A,Liking is evidence.,,,H,Communities adapt shared places to sustain activities: repair keeps shared cooking possible; moved lessons sustain learning during smoke. Accept other supported links.
-s07-R160-H,Naming hail explains every response.,,,S,Staff repaired the structure; covers protected exposed plants during repairs.
+s07-R160-H,Naming hail explains every response.,,,S,Staff repaired the structure; covers could protect exposed plants during repairs.
 s07-RET137,A ramp appeared because I like ramps.,,,H,A preference does not establish the change. The recent drawing shows the ramp.
 s07-RET155,Guess without evidence.,,,H,"Evidence of need, existing advice, alternatives and consequences before choosing fairly."
 s07-P137,One source speaks for everyone.,,,I,"Check the actual source location, date, actor and scope; unscored practice."
@@ -1364,7 +1364,7 @@ s07-K156-R,Purple is the evidence of need.,,,H,"Use a detail about access, not p
 s07-F156,Liking glitter shows the public need.,,,H,The absent label shows the need.
 s07-K157-R,A full board makes every improvement impossible.,,,Q,A smaller card could fit.
 s07-C3-4,Every Hmong person has the same job.,,,I,"MW4 is a particular contribution, not a description of every member."
-s07-M1,Only weather moves people; no ideas move.,,,N,"Rail and river routes, social ties, teachers and newspapers supply other evidence."
+s07-M1,Only weather moves people; no ideas move.,,,D,"Rail and river routes, social ties, teachers and newspapers supply other evidence."
 s07-P1,The petition itself adopted the rule.,,,F,Council approval follows the request.
 s07-P2,Every place should copy exactly the same policy.,,,G,"Cost, authority, location and local needs differ."
 s07-K160-C,The caption describes everyone.,,,I,One person does not represent everyone.
@@ -1449,7 +1449,7 @@ s04-P69-3,Every Native community resisted.,,,Q,"Predicted, untested. Judge the s
 s04-X70-1,The people vanished.,,,O,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
 s04-X70-2,Nahua people vanished.,,,O,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
 s04-X71-1,A straight line crosses the land.,,,x,"Route follows land, not the river; reread the travel note."
-s04-X71-2,Ships can sail every part of the river freely.,,,N,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
+s04-X71-2,Ships can sail every part of the river freely.,,,x,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
 s04-P71-6,Only French newcomers lived there.,,,C,"Predicted, untested; judge the requested component only."
 s04-X72-1,The line goes back toward Compostela.,,,x,Reads the leg backward; reread the travel note and north arrow.
 s04-X72-2,Seeking wealth benefited everyone.,,,E,"Predicted, untested. Judge evidence separately from spelling; permit dictation."
@@ -1468,13 +1468,13 @@ s05-X95-1,Buying the claim made Alaska a state right away.,,,A,One predicted con
 s05-X95-1,This was war with Russia.,,,T,Separate predicted content error; no compound diagnosis.
 s05-X95-2,Paying Russia proves Tlingit consent.,,,B,One predicted content diagnosis; equivalent supported wording accepted.
 s05-X96-1,"When one country's control ends, the land automatically becomes a United States state.",,,A,One predicted content diagnosis; equivalent supported wording accepted.
-s05-P96-4,Both were one event in 1893.,,,F,One predicted content diagnosis; equivalent supported wording accepted.
+s05-P96-4,Both were one event in 1893.,,,x,"Merges the 1893 overthrow with 1898 annexation; F is the Texas sequence, so no register letter fits."
 s05-P96-5,"Yes, annexation made Hawaii a state right away.",,,A,One predicted content diagnosis; equivalent supported wording accepted.
-s05-X98-1,The islands are in the Pacific Ocean.,,,E,One predicted content diagnosis; equivalent supported wording accepted.
+s05-X98-1,The islands are in the Pacific Ocean.,,,x,"Map location misread; E (Mexico's former borders) does not fit, and no register letter does."
 s05-X98-1,1917 is marked halfway along the line.,,,x,Use equal gaps for equal years.
-s05-F99-1,West Bay.,,,E,Check the key before placing a mark.
+s05-F99-1,West Bay.,,,x,Check the key before placing a mark.
 s05-F99-2,Halfway along the line.,,,x,Use equal gaps for equal years.
-s05-F99-3,South of the lake.,,,E,Check the key before placing a mark.
+s05-F99-3,South of the lake.,,,x,Check the key before placing a mark.
 s05-F99-4,Halfway along the line.,,,x,Use equal gaps for equal years.
 s05-X99-1,The date alone proves the cause.,,,H,One predicted content diagnosis; equivalent supported wording accepted.
 s05-X99-1,Later deliveries caused the earlier bridge.,,,O,Separate predicted content error; no compound diagnosis.
@@ -1504,7 +1504,7 @@ s07-P158,Claim B needs no reason because its label is FL.,,,R,A label does not e
 s07-P158,Claim C is right because I like safe buildings.,,,H,Liking does not show that every building is safe.
 s07-C5-6,Everyone in this group had one job.,,,I,"WE6 describes a Southern California federation opposing the 1955 licensing proposal, not everyone's job."
 s07-R160-C,Native nations exist only in the past.,,,J,An elected council governs the Lummi Nation today.
-s07-P152,One source establishes every authority and stage.,,,I,"Each source gives only some responsibilities, participation or stage clues."
+s07-P152,One source establishes every authority and stage.,,,x,"Each source gives only some responsibilities, participation or stage clues."
 s07-P153,The study commission's recommendation was already the adopted code.,,,F,A recommendation is a proposal. The Legislature adopted it.
 s07-P157,"I sent my request, so it is now approved.",,,F,Delivery supplies no evidence of adoption.
 s07-K158-R,"One singer likes blue paper, so blue paper is needed.",,,H,Liking a color does not show a need.

@@ -82,7 +82,7 @@ One scale: shown; shown with help; not yet seen. Record access separately from c
   - Answer: Credit the late-winter gap: fresh food ran out before the spring harvest, so the stored dried crops could feed people through that gap and help them stay. Accept equivalent seasonal reasoning from the record.
   - Wrong: Every resident farmed because walls survive. (error P, Use the seasonal food record to explain the gap. Walls do not show everyone's work)
 - **X51b** asks: What further evidence would connect this building with farming?
-  - Answer: Associated crop remains or a recorded food-storage context linked to the building.
+  - Answer: Associated crop remains or a recorded food-storage context linked to the building. Accept another find recorded with the building, such as grinding tools or farming tools.
   - Wrong: The rooms prove everyone farmed. (error P, Buildings do not establish every job)
 
 <!-- end keys -->

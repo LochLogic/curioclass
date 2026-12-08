@@ -16,7 +16,7 @@ Before class: keep keys separate from child pages.
 
 - **X155** asks: Use the advice card. Identify this advice's author and date.
   - Answer: Town Emergency Office; 10 May 2020.
-  - Wrong: No author or date can be found. (error R, The office and date are explicitly printed on the source label)
+  - Wrong: The class's liking proves the advice. (error H, Liking is not evidence; the office and date are printed on the source label)
 - **RET155** asks: Before choosing help for a public problem, what should a class compare?
   - Answer: Evidence of need, existing advice, alternatives and consequences before choosing fairly.
   - Wrong: Guess without evidence. (error H, Evidence of need, existing advice, alternatives and consequences before choosing fairly)

@@ -64,7 +64,7 @@ Practice and repair responses receive descriptive feedback. Return them with the
   - Wrong: Admission and annexation both mean statehood. (error A, Specific independently solved content diagnosis; equivalent correct wording accepted)
 - **P96-4** asks: Match each Hawaii event to its year.
   - Answer: Overthrow, 1893; annexation, 1898.
-  - Wrong: Both were one event in 1893. (error F, One predicted content diagnosis; equivalent supported wording accepted)
+  - Wrong: Both were one event in 1893. (error x, Merges the 1893 overthrow with 1898 annexation; F is the Texas sequence, so no register letter fits)
 - **P96-5** asks: Tell whether annexation made Hawaii a state.
   - Answer: No. Annexation added Hawaii to claimed control. It was not admission as a state.
   - Wrong: Yes, annexation made Hawaii a state right away. (error A, One predicted content diagnosis; equivalent supported wording accepted)
@@ -112,9 +112,9 @@ Practice and repair responses receive descriptive feedback. Return them with the
   - Wrong: Every swimmer's choice. (error B, One priority repair, fresh case; equivalent correct wording accepted)
 - **F97-5** asks: Made up: lunch follows cleanup. Circle the earlier event.
   - Answer: Cleanup.
-  - Wrong: Lunch. (error F, One priority repair, fresh case; equivalent correct wording accepted)
+  - Wrong: Lunch. (error x, Order slip in a made-up sequence; F is the Texas sequence, so no register letter fits)
 - **F97-6** asks: Made up: doors open before visitors enter. Circle the later event.
   - Answer: Visitors enter.
-  - Wrong: Doors open. (error F, One priority repair, fresh case; equivalent correct wording accepted)
+  - Wrong: Doors open. (error x, Order slip in a made-up sequence; F is the Texas sequence, so no register letter fits)
 
 <!-- end keys -->

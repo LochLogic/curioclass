@@ -80,7 +80,7 @@ One scale: shown; shown with help; not yet seen. Record access separately from c
   - Wrong: Three years. (error A, Does not meet the stated evidence or record requirement)
 - **X43a** asks: Which came first in U, the charcoal layer or the floor? Explain how you can tell.
   - Answer: The charcoal layer came first. It sits below the floor in continuous layers, with no later cut reaching the two marks.
-  - Wrong: The floor came first because it sits higher. (error K, In U the charcoal layer sits underneath the floor in a continuous sequence)
+  - Wrong: The floor came first because it sits higher. (error x, In U the charcoal layer sits underneath the floor in a continuous sequence)
 - **X43b** asks: Explain why recording a find's location and layer helps another researcher.
   - Answer: Context lets others check associations and interpretations.
   - Wrong: Only record attractive finds. (error F, Every context matters)

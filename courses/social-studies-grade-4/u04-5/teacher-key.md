@@ -68,8 +68,8 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Wrong: Map and record are evidence, with no details. (error J, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: I like the ruler. (error I, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: The residents certainly opposed the ruler. (error N, Absence of recorded consent does not establish actual opposition; accept only bounded inference)
-- **P76-1** asks: Write two linked paragraphs explaining how these sources change an account's emphasis.
-  - Answer: A ships-only account misses work and aims. The park's recorded whetstone shows tool maintenance at the Norse site. This material detail adds everyday activity to a voyage story. The museum's Cartier commission records a search for riches. This changes the emphasis toward rulers' aims. Neither record gives every resident's view.
+- **P76-1** asks: Repair the two supplied paragraphs under the claim "Different source kinds answer different questions." Replace one misplaced detail and one unsupported reason.
+  - Answer: Paragraph 1, an archaeological record: the park's recorded whetstone shows tool maintenance at the Norse site, so a material record answers what people did there. Paragraph 2, a written record: the museum's Cartier commission records a search for riches, so a ruler's order answers what a voyage was meant to gain. The misplaced detail moves to the paragraph for its own source kind, and the unsupported reason is replaced by one tying the detail to the question that kind answers. Neither record gives every resident's view. Accept a repair using taught map or journal notes that keeps each detail with its own source kind and maker.
   - Wrong: Source titles alone prove my claim. (error J, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P76-2** asks: Record each source's origin on the audit sheet.
   - Answer: Actual maker/institution and source label for each.

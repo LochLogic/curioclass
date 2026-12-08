@@ -78,9 +78,9 @@ Teacher only. Keep this key apart from student pages and held records. Use one s
 - **X125a** asks: Complete the mechanic and farm specialization, sales and purchases table.
   - Answer: Mechanic uses repair skills/tools, sells repairs and buys grain for food. Farm uses land/skills, sells grain and buys repairs.
   - Wrong: Both supply every need alone. (error V, Predicted response; one error only. Shape: Follow unseen worker/business exchanges in a complete table)
-- **X125b** asks: The mechanic chooses saving over a notebook. Name the opportunity cost.
-  - Answer: The notebook, the next-best current choice forgone.
-  - Wrong: Saving destroys the money. (error x, Choice note, no error group: name the next-best current choice forgone. The catchall x records an individual misconception without inventing a unit error letter)
+- **X125b** asks: The mechanic ranks saving first, a notebook second and a snack third, and chooses saving. Name the opportunity cost.
+  - Answer: The notebook, the next-best current choice forgone; the snack, ranked third, is not the opportunity cost.
+  - Wrong: Saving destroys the money. (error x, Separate saving misconception, filed under x; Z covers naming every unchosen option)
   - Wrong: Every choice not taken is the opportunity cost. (error Z, Predicted response; one error only. Shape: Name the next-best choice given up)
 - **P125-1** asks: Fill Inez's and the mill's exchange arrows.
   - Answer: Inez sells work and buys food or clothing; the mill sells flour and buys grain or maintenance. Accept separate arrows with opposite payments.

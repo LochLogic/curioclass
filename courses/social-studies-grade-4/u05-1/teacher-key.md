@@ -22,7 +22,7 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Wrong: Why was nobody living there? (error L, Separate predicted content error; no compound diagnosis)
 - **P80-1** asks: Place 1650 on the equal-century line.
   - Answer: Halfway between 1600 and 1700.
-  - Wrong: At 1700. (error F, Task-specific cold-solved diagnosis; retrieval stays ungraded)
+  - Wrong: At 1700. (error x, Task-specific cold-solved diagnosis; retrieval stays ungraded)
 - **P80-2** asks: What makes a settlement a colony?
   - Answer: A settlement far from the home country, which claims it.
   - Wrong: Any settlement is a colony. (error x, Task-specific cold-solved diagnosis; retrieval stays ungraded)
@@ -49,13 +49,13 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Wrong: Both immediately make states. (error A, One predicted content diagnosis; equivalent supported wording accepted)
 - **P81-1** asks: Name the direction left on the practice map.
   - Answer: West.
-  - Wrong: East. (error E, Task-specific cold-solved diagnosis; retrieval stays ungraded)
+  - Wrong: East. (error x, Task-specific cold-solved diagnosis; retrieval stays ungraded)
 - **P81-2** asks: Find the length of two scale bars.
   - Answer: 60 kilometers.
   - Wrong: 30 kilometers. (error x, Task-specific cold-solved diagnosis; retrieval stays ungraded)
 - **P81-3** asks: Match each separate growth label to its date card.
   - Answer: Louisiana 1803; Oregon 1846; Alaska 1867; Hawaii and Puerto Rico 1898.
-  - Wrong: Alaska 1898. (error F, Task-specific cold-solved diagnosis; retrieval stays ungraded)
+  - Wrong: Alaska 1898. (error x, Task-specific cold-solved diagnosis; retrieval stays ungraded)
 - **F81-1** asks: Choose a record for trip duration: timed log or blue cover.
   - Answer: The timed log supplies departure and arrival times.
   - Wrong: The cover color shows duration. (error U, Cold-solved task-specific misconception. Accept equivalent supported wording)
@@ -64,7 +64,7 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Wrong: No people use the unshaded yard. (error L, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F81-3** asks: Mark the middle year between 1400 and 1600.
   - Answer: 1500, halfway between the endpoints.
-  - Wrong: 1600. (error F, Cold-solved task-specific misconception. Accept equivalent supported wording)
+  - Wrong: 1600. (error x, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F81-4** asks: Classify an overseas settlement claimed by its home country.
   - Answer: Colony.
   - Wrong: Independent country. (error x, Cold-solved task-specific misconception. Accept equivalent supported wording)
@@ -94,7 +94,7 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Wrong: Opening a road makes a new state. (error A, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F82-2** asks: With north up, name the direction from school to the pond.
   - Answer: East, because the pond is right of the school.
-  - Wrong: West. (error E, Cold-solved task-specific misconception. Accept equivalent supported wording)
+  - Wrong: West. (error x, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F82-3** asks: Find the distance across three whole practice bars.
   - Answer: 90 kilometers, from three bars of 30 kilometers each.
   - Wrong: 30 kilometers. (error x, Cold-solved task-specific misconception. Accept equivalent supported wording)
@@ -124,7 +124,7 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Wrong: All dock users made it. (error B, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F83-2** asks: Name the year halfway between 1720 and 1740.
   - Answer: 1730.
-  - Wrong: 1740. (error F, Cold-solved task-specific misconception. Accept equivalent supported wording)
+  - Wrong: 1740. (error x, Cold-solved task-specific misconception. Accept equivalent supported wording)
 - **F83-3** asks: Which notice grants state membership: admission or a bridge opening?
   - Answer: Admission.
   - Wrong: The bridge opening. (error A, Cold-solved task-specific misconception. Accept equivalent supported wording)

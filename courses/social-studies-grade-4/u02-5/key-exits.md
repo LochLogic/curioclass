@@ -110,7 +110,7 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **E5b** asks: Complete the effects table using D and E.
   - Answer: Canada: workshop workers gain shifts, rival assemblers lose orders. Mexico: supplying workers gain orders, rival tube makers lose sales. United States: buyers pay less, rival assemblers lose orders. Link each to changed purchases.
   - Wrong: Every person in Canada gains. (error F, Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar)
-- **E6** asks: Explain the countries' connections using one detail each from D and E.
+- **E6** asks: Write a claim about how the three countries are tied together in this case. Support it with one detail each from D and E.
   - Answer: Bounded argument for shared reliance or unequal effects; D's components/orders and E's buyer/rival effects linked. Score claim/reasoning here once; source support separately E10.
   - Wrong: True because I like it. (error G, Preference replaces supported claim. Compare the stimulus; judge content separately from English grammar)
   - Wrong: This evidence proves an unrelated claim. (error D, Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar)
@@ -161,7 +161,7 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
   - Answer: It could interrupt making and delivering envelopes because the producers need that imported input.
   - Wrong: The makers produce every input themselves. (error O, Anticipated error in the assigned fresh component; use the single named look-for)
 - **P38d-H** asks: Suggest one missing detail that would strengthen the given explanation.
-  - Answer: Add that the freight record lists resumed deliveries. This supports actual use after reopening; merely praising the sentence does not improve its evidence.
+  - Answer: Add that the freight record lists resumed deliveries. This supports actual use after reopening; merely praising the sentence does not improve its evidence. Accept the repair log's record that the canal reopens as the missing detail.
   - Wrong: It is good because it is short. (error H, Anticipated error in the assigned fresh component; use the single named look-for)
 - **P38d-P** asks: Explain why a freight planner might need these records.
   - Answer: The planner needs evidence about an open passage and resumed deliveries to understand a possible freight route.

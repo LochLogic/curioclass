@@ -21,7 +21,7 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
   - Wrong: A straight line crosses the land. (error x, Route follows land, not the river; reread the travel note)
 - **X71-2** asks: Explain how the inset limits a claim of an open westward sailing route.
   - Answer: Rapids block the route beyond Hochelaga. Reaching the village does not show a way farther west.
-  - Wrong: Ships can sail every part of the river freely. (error N, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: Ships can sail every part of the river freely. (error x, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P71-1** asks: Order these three outer-route labels.
   - Answer: France, Newfoundland, Gulf of St. Lawrence.
   - Wrong: Gulf, France, Newfoundland. (error x, Predicted, untested. This response addresses the actual ask)

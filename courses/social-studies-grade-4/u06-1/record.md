@@ -76,7 +76,7 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-X123: C links grain processing and nearby homes; D links forest logs to boards shipped away. Paterson also uses resources for work; no record determines everyone's job.
 - s06-X124: Fisher: boats/skills, sells fish, buys bread. Bakery: ovens/skills, sells bread, buys fish for workers' meals. Money-mediated exchange accepted.
 - s06-X125a: Mechanic uses repair skills/tools, sells repairs and buys grain for food. Farm uses land/skills, sells grain and buys repairs.
-- s06-X125b: The notebook, the next-best current choice forgone.
+- s06-X125b: The notebook, the next-best current choice forgone; the snack, ranked third, is not the opportunity cost.
 - s06-X126a: Supreme Court: justices/judicial. Capitol: Congress/legislative. White House: president/executive.
 - s06-X126b: A governor leads a state, not the national government.
 - s06-X127a: People can remember George Washington or learn about him and public commemoration.

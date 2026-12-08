@@ -19,17 +19,17 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 
 - **X98-1** asks: Complete the Virgin Islands location and date record using the supplied source.
   - Answer: Location: the shaded Virgin Islands, which are United States islands today, in the Caribbean Sea. Date: 1917, at the seventeenth year mark after 1900.
-  - Wrong: The islands are in the Pacific Ocean. (error E, One predicted content diagnosis; equivalent supported wording accepted)
+  - Wrong: The islands are in the Pacific Ocean. (error x, Map location misread; E (Mexico's former borders) does not fit, and no register letter does)
   - Wrong: 1917 is marked halfway along the line. (error x, Use equal gaps for equal years)
 - **P98-1** asks: Restore the separate place/date labels on the blank timeline.
   - Answer: Louisiana 1803; Oregon 1846; Alaska 1867; Hawaii and Puerto Rico 1898. Equal years have equal lengths.
-  - Wrong: Evenly space the five events, ignoring the gaps in years. (error H, Cold check: Place 1803 three tenths after 1800; 1846 six tenths after 1840; 1867 seven tenths after 1860; both 1898 labels eight tenths after 1890)
+  - Wrong: Evenly space the five events, ignoring the gaps in years. (error x, Cold check: Place 1803 three tenths after 1800; 1846 six tenths after 1840; 1867 seven tenths after 1860; both 1898 labels eight tenths after 1890)
 - **P98-2** asks: Measure the invented route using the supplied scale bar.
   - Answer: Four bars of 25 kilometers give 100 kilometers.
   - Wrong: Four bars represent 25 kilometers altogether. (error x, Cold check: Count four equal whole bars; 25 + 25 + 25 + 25 = 100 kilometers)
 - **P98-3** asks: Match the Hawaii label to its locator inset.
   - Answer: The Hawaii label belongs beside the Hawaiian island chain in the Pacific inset.
-  - Wrong: Hawaii belongs in the Caribbean inset. (error E, Cold check: Accept a label beside the island chain; never place it in the Caribbean or on the mainland)
+  - Wrong: Hawaii belongs in the Caribbean inset. (error x, Cold check: Accept a label beside the island chain; never place it in the Caribbean or on the mainland)
 - **F98-1** asks: Made-up record: A town receives a park as a gift. Label the transfer method.
   - Answer: Gift; no payment is stated.
   - Wrong: Every transfer is a purchase. (error T, Cold answer check: Gift; no payment is stated)
@@ -60,13 +60,13 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
   - Wrong: The purchased land had no residents. (error L, Cold check: Connect the purchase with access to northern Pacific territory. Do not infer empty land or universal benefit)
 - **F99-1** asks: Made-up key: Pine Island is in East Bay. A mark is in West Bay. Name the right bay.
   - Answer: East Bay, as the key says.
-  - Wrong: West Bay. (error E, Check the key before placing a mark)
+  - Wrong: West Bay. (error x, Check the key before placing a mark)
 - **F99-2** asks: Made-up garden opened in 2003. Mark its year on the line.
   - Answer: The third mark after 2000.
   - Wrong: Halfway along the line. (error x, Use equal gaps for equal years)
 - **F99-3** asks: Made-up key: Fern Town is north of Blue Lake. A mark is south. Name the right side.
   - Answer: North, as the key says.
-  - Wrong: South of the lake. (error E, Check the key before placing a mark)
+  - Wrong: South of the lake. (error x, Check the key before placing a mark)
 - **F99-4** asks: Made-up shop opened in 1958. Mark its year on the line.
   - Answer: The eighth mark after 1950.
   - Wrong: Halfway along the line. (error x, Use equal gaps for equal years)

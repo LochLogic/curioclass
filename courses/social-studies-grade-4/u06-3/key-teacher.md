@@ -104,7 +104,7 @@ These entries match the current item rows.
   - Answer: Crater Lake National Park: park; Fort Clatsop: historic site; made-up coast rock: landmark example.
   - Wrong: Fort Clatsop is a river. (error E, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
 - **P118-2** asks: Annotate one physical source layer without adding the other categories.
-  - Answer: Retain the Crater Lake locator in southern Oregon; label the water feature at its source position.
+  - Answer: Retain the Crater Lake locator in southern Oregon, or the Snake River line along the eastern border; label the feature at its source position.
   - Wrong: Crater Lake is on the northern boundary. (error L, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
 - **R118** asks: The Mescalero present-land locator shows which time: present or 1863 confinement?
   - Answer: Present; confinement is a separate dated relationship.
