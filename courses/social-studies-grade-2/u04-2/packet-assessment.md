@@ -103,7 +103,7 @@ The same for the pump: "On the Trade Stories B map, draw an arrow for the pump f
 "With Trade Stories B and Source Card D, write why these countries need each other."
 
 <!-- item: s04-E20 -->
-"Write which card, Trade Stories B or Source Card D, you used for your claim and what it shows."
+"Write which card, Trade Stories B or Source Card D, backs your claim and what it shows."
 
 <!-- item: s04-E21 -->
 "Write who the card says made Source Card D."

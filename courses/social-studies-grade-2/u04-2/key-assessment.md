@@ -44,8 +44,8 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E8** asks: On the Japan people card, write or draw whether the six pictured people show that everyone in Japan lives the same way.
   - Answer: No, they show some people, not everyone.
   - Wrong: Yes, everyone in Japan does these things. (error E, examples taken for everyone)
-- **E9** asks: Teacher, after class: read the child's day 54 revised chart, the history, culture, language and government rows.
-  - Answer: Each row holds a supported contrast with a card pointed to, and none says everyone does one thing.
+- **E9** asks: Teacher, after class: read the child's day 54 revised chart, the culture, language and government rows (the teacher filled the history row).
+  - Answer: Each of the three rows holds a supported contrast with a card pointed to, and none says everyone does one thing.
   - Wrong: Japan has puppets and Saudi Arabia has none. (error E, a culture row that gives one country none or everyone one thing)
   - Wrong: Government: they are different because I think so. (error K, a row with no card pointed to)
 - **E10** asks: On Trade Stories B, write or draw one reason the buyer in the United States might choose a cap made in Peru.
@@ -78,9 +78,10 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E19** asks: With Trade Stories B and Source Card D, write why these countries need each other.
   - Answer: Any reason that is a skill, product, price, resource or cooperation, and fits the stories.
   - Wrong: I like trade. (error K, a liking taken for a reason)
-- **E20** asks: Write which card, Trade Stories B or Source Card D, you used for your claim and what it shows.
-  - Answer: Names Trade Stories B or Source Card D and what it shows.
+- **E20** asks: Write which card, Trade Stories B or Source Card D, backs your claim and what it shows.
+  - Answer: Names Trade Stories B and what it shows that backs the claim (goods or work going both ways between the United States and Peru). Source Card D shows only a cap, so it does not back the claim.
   - Wrong: I just know it. (error K, a say-so taken for a source)
+  - Wrong: Source Card D shows a cap. (error K, a card that does not show the reason in the claim)
 - **E21** asks: Write who the card says made Source Card D.
   - Answer: The card does not say.
   - Wrong: A farmer in Peru made it. (error P, a missing maker guessed)

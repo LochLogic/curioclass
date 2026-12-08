@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 80 packet (kept back until day 80)
 
-Read the whole packet aloud once, neutrally, inside each item, and no more. One copy of each card for each child, laid flat, one pencil each; large-print copies for any child who needs them. Do not teach, hint or confirm. No answer map is visible and no timers are shown. Every card prints its maker, date, place and how it knows. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Read the whole packet aloud once, neutrally, inside each item, and no more. One copy of each card for each child, laid flat, one pencil each; large-print copies for any child who needs them. Do not teach, hint or confirm. For items 11 to 15 each child writes the item number beside each line they underline on Memory M. No answer map is visible and no timers are shown. Every card prints its maker, date, place and how it knows. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 ## Memory M
 

@@ -12,7 +12,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 ## Card notes
 
 - Turned rose (item s01-E22): the table's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
-- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; the teacher reads each child's counter once.
+- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; the teacher reads each child's counter once and ticks that child's clue on the record sheet (or the scribe writes the clue's name on line 8) before the next question, so the clue is kept for scoring.
 - Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York (provisional until the imprint is read off the full image). Card 4, the signed classroom map, prints its own maker (Curio Class) and making place (a school office); the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
 - Collect the pages at the end. The teacher scores the revised map and graph after class.
 
@@ -46,7 +46,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Wrong: Nothing; it is useless. (error K, throws out a map for every job)
   - Wrong: Nothing; it keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E9** asks: On the same cards, ask: What does the Peters map change from the globe?
-  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on item 7, accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); item 7 carries that error.
+  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on line 8 (s01-E7), accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); s01-E7 carries that error.
   - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E10** asks: On the same cards, ask: Which map helps you compare how big South America and Europe are?
   - Answer: The Peters map, because it keeps sizes.

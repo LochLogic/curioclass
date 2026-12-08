@@ -397,6 +397,7 @@ s04-E17,The cap comes from Peru.,,,R,a place name taken for the link
 s04-E18,The shop in the United States made it.,,,I,the seller taken for the maker
 s04-E19,I like trade.,,,K,a liking taken for a reason
 s04-E20,I just know it.,,,K,a say-so taken for a source
+s04-E20,Source Card D shows a cap.,,,K,a card that does not show the reason in the claim
 s04-E21,A farmer in Peru made it.,,,P,a missing maker guessed
 s04-F48-1,Yes.,,,A,Africa taken for a country
 s04-F49-1,Yes.,,,C,a flag taken for enough
@@ -662,6 +663,7 @@ s06-E4,No line for when and nothing written.,,,B,the topic when not covered
 s06-E5,Where are you from? That is all.,,,B,one question taken to cover all four topics
 s06-E6,A question about something the teller did not say.,,,D,a follow-up that does not follow the teller's words
 s06-E6,No follow-up question recorded.,,,D,no follow-up asked
+s06-E6,Could you explain that part?,,,D,the model prompt with no part of the teller's words named
 s06-E7,The later date is placed first on the strip.,,,J,events put in the wrong order by date
 s06-E7,An event is placed after a later one.,,,J,events put in the wrong order by date
 s06-E8,What is your favorite color?,,,D,a question that does not ask about the source or the move
