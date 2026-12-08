@@ -37,6 +37,8 @@ A low folded-paper relief of Tern Bay: a raised hill in folded brown paper, a bl
 
 **Items on the relief:** ask: "Think about the place this model shows. Point to one thing people built or planted. Now point to one part of nature that was already there."
 
+**Items on the child's own map:** item 5 (E17 to E19), on each child's revised day 52 map.
+
 ## Items 1 to 6
 
 The answers are in key-packet-day54.md (teacher only).
