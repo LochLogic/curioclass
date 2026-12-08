@@ -48,7 +48,19 @@ Summaries; Easton mediates leaders' complaints.
 New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco.
 Tobacco must mature before frost.
 
-Labor words: family; wage; bound term; enslaved.
-Meanings: A, limited service term; B, relatives' work; C, forced under slavery; D, paid employment.
+| Labor word bank |
+|---|
+| family |
+| wage |
+| bound term |
+| enslaved |
+
+| Meanings box |
+|---|
+| A. servants bound for a term |
+| B. family members work a farm |
+| C. people forced to work under slavery |
+| D. workers earn wages |
+
 Open circle: enslaved labor. Symbols show presence.
 
