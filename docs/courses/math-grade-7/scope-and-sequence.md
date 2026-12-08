@@ -2,7 +2,7 @@
 
 Course `math-grade-7`, grade 7, draft, 2026-11-15.
 
-The frame's eight units retain their order, ownership and 153 days. Seven course-level days bring the year to 160 days of 50 minutes, five meetings a week. Course day and school day are identical, so `school_day` is blank. The authoritative daily purposes, skills, standards, kinds, tools, supplies and reservations are in `data/plans/math-grade-7/days.csv`. Section planning has not begun: each unit temporarily uses `<unit>.1`.
+The frame's eight units retain their order, ownership and 153 days. Seven course-level days bring the year to 160 days of 50 minutes, five meetings a week. Course day and school day are identical, so `school_day` is blank. The authoritative daily purposes, skills, standards, kinds, tools, supplies and reservations are in `data/plans/math-grade-7/days.csv`. Days.csv records each unit's sections; section plans are not yet written.
 
 The source map accounts for all 145 open base lessons: 125 retained lessons occupy 122 days because three pairs merge, 20 lessons are cut, and 38 original allocations supply the remaining unit and course-level days. Only open first-edition pages inform the adaptation. All goals, notes and mapping judgments are written afresh. Assessment listings behind a login supply no items, answer keys or exit tickets. The unit plans will write that evidence and its standard labels and response guidance.
 

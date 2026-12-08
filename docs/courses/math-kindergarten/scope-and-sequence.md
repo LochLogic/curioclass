@@ -27,11 +27,11 @@ Each observation or check code is a coverage obligation: retain a prompt or obse
 | Unit 5 (subtract 11.25 + 22.5 for turns before closing and 10 + 20 + 10 for papers on days 99 to 101) | 886.25 | 886.25 |
 | Unit 6 (subtract 24 + 24 + 24 + 18 for turns and 5 for the separate day 114 equation check) | 805 | 805 |
 | Unit 7 (subtract 2 × 16 + 5 × 22 for positions, 3 × 17 for the first names, 15 + 3 × 20 for final turns, and 9 + 4 + 4 for separate papers) | 555 | 160 to 312 |
-| Unit 8 (exclude day 151, then 3 × 30 counting minutes and 2 × 35 fluency-station minutes. Retain 42 nonmajor minutes) | 800 | 758 |
+| Unit 8 (exclude day 151, then 3 × 30 counting minutes and 2 × 35 fluency-station minutes. Retain 62 nonmajor minutes) | 800 | 738 |
 | Course-level review | 300 | 300 |
-| Total | 7174.25 | 6023.75 to 6175.75 |
+| Total | 7174.25 | 6003.75 to 6155.75 |
 
-The reservation gives **6023.75 to 6175.75 major minutes out of 7174.25**, or **84.0 to 86.1 percent** rounded. Both ends clear the 75 percent planning line. The range reflects the overlap in unit 7; it describes planned time. For unit 7, a conservative credit is 6 × 40 less the 120 early position minutes, plus eight later five-minute counting warm-ups. The upper bound is 2 × 40 + 4 × 38 + 8 × 10: the 22-minute position roster on days 122 to 125 leaves at most 38 minutes apiece. Supporting work connects units deliberately: sorting uses cardinality and comparison, composed shapes become equation stories in unit 7, and teen numbers connect decompositions to the grade 1 handoff.
+The reservation gives **6003.75 to 6155.75 major minutes out of 7174.25**, or **83.7 to 85.8 percent** rounded. Both ends clear the 75 percent planning line. The range reflects the overlap in unit 7; it describes planned time. For unit 7, a conservative credit is 6 × 40 less the 120 early position minutes, plus eight later five-minute counting warm-ups. The upper bound is 2 × 40 + 4 × 38 + 8 × 10: the 22-minute position roster on days 122 to 125 leaves at most 38 minutes apiece. Supporting work connects units deliberately: sorting uses cardinality and comparison, composed shapes become equation stories in unit 7, and teen numbers connect decompositions to the grade 1 handoff.
 
 ## Unit 1. Math in our world
 
@@ -132,7 +132,7 @@ For a year **about ten math meetings short**, the following ten unassessed days 
 | 92 | 93 | Retrieve total-unknown stories before both-addends-unknown stories | 60 |
 | 107 | 106 | Explain why moving the same objects keeps the count while counting in a different order | 60 |
 
-Each fold removes one separate sixty-minute meeting by replacing repeated center choices and task repetition in its neighbour, while retaining the named content. Ten folds save **600 minutes**, leaving **150 meetings / 9,000 minutes** against the frame's **160 meetings / 9,600 minutes**. Day 27's first structured 5-frame stays; day 56's moved capacity lesson stays. All fold-in days are outside observation windows and carry no assessment or response slot. These figures describe the sixty-minute shorter-year route; the 55-minute shorter-period route is a separate option, not an additional reduction to stack on it.
+Each fold removes one separate sixty-minute meeting by replacing repeated center choices and task repetition in its neighbour, while retaining the named content. Ten folds save **600 minutes**, leaving **150 meetings / 9,000 minutes** against the frame's **160 meetings / 9,600 minutes**. Day 26's first structured 5-frame and day 27's frame rehearsal stay; day 56's moved capacity lesson stays. All fold-in days are outside observation windows and carry no assessment or response slot. These figures describe the sixty-minute shorter-year route; the 55-minute shorter-period route is a separate option, not an additional reduction to stack on it.
 
 Use freed meetings to absorb interruptions before compressing assessment windows. These are baseline day references, not a replacement calendar. If the entire school year has 150 school days, the lead must coordinate all four subjects' check weeks and five-day gaps on that calendar; the stagger result below applies to the baseline 160-day plan.
 
