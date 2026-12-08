@@ -43,7 +43,7 @@ Student: __________________ Date: __________________
 | s02-X24 | Defensible claim; N detail and reasoning; V detail and reasoning | | | |
 | s02-Q1a | Maternal inheritance; Baptism route blocked | | | |
 | s02-Q1b | 1751 | | | |
-| s02-Q1c | Common and uneven; Limit of the evidence | | | |
+| s02-Q1c | Common in both, not universal, higher in Charleston; Limit of the evidence | | | |
 | s02-Q1d | Supported named leader | | | |
 | s02-Q2a | Three labels; Forced crossing named | | | |
 | s02-Q2b | Two conditions; Consequence | | | |
