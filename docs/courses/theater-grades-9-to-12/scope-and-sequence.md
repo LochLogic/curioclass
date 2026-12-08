@@ -187,7 +187,7 @@ Each level works all four processes, as the bar asks of the course (ARTS-FIX lea
 
 ### Course-level checks, Level 2
 
-- **Level 2 mid-year**, band days 237 and 238 (level days 77 and 78, week 16), after unit 8. A sitting on an unseen described classic scene, drawing on unit 7 because unit 8 has just ended in its own assessment: which distinctive choices would keep it believable and consistent from start to end, one belief of the student's own that could skew how they read a given research note and how they would test it, and two customs that would shape its look. Codes sampled: TH:Pr4.1.IIa, TH:Cn11.2.IIb, TH:Cr1.1.IIa. Respond on day 238.
+- **Level 2 mid-year**, band days 237 and 238 (level days 77 and 78, week 16), after unit 8. A sitting on an unseen described classic scene, drawing on unit 7 because unit 8 has just ended in its own assessment: which distinctive choices would keep it believable and consistent from start to end, one belief of the student's own (or an invented reader's, marked the same) that could skew how they read a given research note and how they would test it, and two customs that would shape its look. Codes sampled: TH:Pr4.1.IIa, TH:Cn11.2.IIb, TH:Cr1.1.IIa. Respond on day 238.
 - **Level 2 year-end**, band days 319 and 320 (level days 159 and 160, week 32), after unit 10. A sitting drawing on units 7 to 9: customs that would shape an unseen play's look, proof and a standard behind a choice, and how an unseen scene communicates to its intended audience and serves its purpose; it is also the written component of placement for Level 3. Codes sampled: TH:Cr1.1.IIa, TH:Re8.1.IIa, TH:Re9.1.IIc. Respond on day 320.
 
 ## Level 3 (band days 321 to 480): Advanced, the .III ids
@@ -361,7 +361,7 @@ The merge map follows these rules (expert read finding 1, settled):
 | 3 | 333, 336, 350, 368, 372, 385, 405, 409, 440, 443 | 450 |
 | 4 | 490, 514, 528, 552, 566, 579, 590, 601, 614, 634 | 450 |
 
-**Seniors leaving two weeks early** (frame candidate, Grade 12 calendar). A senior in the last level they take folds ten days of that level's last unit (units 5, 10, 15 or 20): its Fluency days first, then plain work days, no critique, revision, observation or check day, and in Level 4 each run keeps its first session and its peer feedback round. The unit then ends on level day 148, the year-end check moves to level day 149 and its respond day to 150, inside the senior's last week.
+**Seniors leaving two weeks early** (frame candidate, Grade 12 calendar). A senior in the last level they take folds ten days of that level's last unit (units 5, 10, 15 or 20): its Fluency days first, then plain work days, no critique, revision, observation or check day, and in Level 4 each run keeps its peer feedback round and at least one other session. The unit then ends on level day 148, the year-end check moves to level day 149 and its respond day to 150, inside the senior's last week.
 
 | Unit | Senior fold days (band days) |
 |---|---|
