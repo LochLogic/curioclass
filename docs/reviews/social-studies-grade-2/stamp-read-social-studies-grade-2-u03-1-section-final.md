@@ -1,0 +1,36 @@
+STATUS: PASS
+Line: section social-studies-grade-2 3.1 (trusted final read)
+
+Read cold: the section plan docs/courses/social-studies-grade-2/u03-1.md in full and its fifteen pieces (opener, hook and retrieval pictures, Marlow and Gap Town maps, Changing Land Cards, six picture cards, Place Cards, four community cards, frame strip, disaster cards, practice explanation sheet, repair cards, exit cards, exit key, record sheet, family note), against s03.md, days.csv rows 30 to 33, items.csv and wrongs.csv rows s03-X30 to X33b and the P, K and F rows of days 30 to 33, sources.csv rows 30A to 33H, DEFAULTS.md, UNIT-PLAN.md and the lens. As found, the section failed on two FIRMs: day 33's practice explanation asked every child for a help "from the Flood Card", which shows none (the help is on Recovery Card 1, as item s03-P33-4 says), and day 32's six answered X32b ("which thing comes from far away?" on the Hill Farm Card) before marking X32, whose far blank is the same answer. Both are fixed in the plan and pieces; the read passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-1.md:104, 105, 107, 114; u03-1/blank-practice-explanation.md:16; u03-1/cards-disasters-day-33.md:42 | FIRM | contradiction, task cannot be done | The practice explanation asks for "one help from the Flood Card" and the calm close reads "the help line of the Flood Card", but the Flood Card (picture and caption) shows no help; the help is on Recovery Card 1, and s03-P33-4 says so | Done: the help is taken from Recovery Card 1 in the day 33 row, shared-shape note, written task and sheet ("Recovery Card 1 shows ___ (a help)"), and the close reads Recovery Card 1's help line |
+| u03-1.md:90-91 | FIRM | answer heard before the mark | X32b uses the reserved Hill Farm Card and is asked of the six in supported work, before they mark X32; the spoken answer (the cloth, from far) is X32's far blank | Done: each of the six marks X32 at the table first, then is asked X32b; the exit row says the six marked theirs at the table |
+| u03-1/key-exits-30-33.md:40 (wrongs.csv s03-X32) | SOFT | wrong does not fit the item | "The oats field is circled" on a fill-in item that asks for no circle | For the layer above (below) |
+| u03-1.md:31 and u03-1/cards-exits-30-33.md:26 | SOFT | plan and piece differ | Plan: two arrows "of equal length"; card: "of equal width", with the orchard one square and the town twelve squares away | Say one thing in both: arrows of equal width, the distance read from the map squares |
+| u03-1.md:29-32 (X30, X31, X33) | SOFT | two asks in a stem | Each mark is "circle ... then finish the line", two asks in one stem (DEFAULTS: one ask) | Keep the circle as the exit; hear the finished line from the six, or split into two items |
+| u03-1.md:115 | SOFT | sample beyond the card | The Meets sample is "a closed road with a child turned away"; no day 33 card shows a closed road (sources.csv 33C: no card says a road closed in Montpelier) | Use "a closed shop with a person turned away", as s03-P33-3 does |
+| u03-1/cards-place-cards.md:26; u03-1.md:68 | SOFT | spelling | "levelled" (UK) | "leveled" |
+| u03-1/family.md:18 | SOFT | translation gap | The Spanish leaves out "which ones can grow again" | Add "cuáles pueden volver a crecer" after "recursos naturales" |
+
+Counts: 2 FIRM, 6 SOFT.
+
+Items whose printed task or key changed: s03-P33-4 (the practice sheet now prints "Recovery Card 1 shows ___ (a help)", matching its stem). No exit or end item changed.
+For the layer above: (1) wrongs.csv s03-X32: shown "Hill Farm gets oats from near and nothing from far away.", error C, note "a farm taken to need nothing from elsewhere". (2) s03.md field 5, "Day 33 teaching cards": the earthquake card's advice line is Ready.gov Earthquakes (sources.csv 33F: the US Geological Survey page did not load), so name that page. (3) s03.md field 5, item 4 Meets: "The Flood Card says roads flooded" is not on any card; use "The Flood Card shows water in the street and closed shops, so people could not use the shops." (4) s03.md field 5 exit rows for days 30 to 33 still show the replaced exits (Riverbend City and Pass Town, steep roof and cut road, long arrow); align to items.csv s03-X30 to X33b. (5) s03.md field 7 "marks each scored component 0 or 1" against DEFAULTS' three-step scale used by record.md (2, 1, 0). (6) s03.md fields 2 and 10 call the Terraced Field a photograph; the section uses a Curio Class drawing because no checked photograph was read.
+For the layers below: day 32's day file: the six mark X32 at the table before X32b. Day 33's day file: the help on the practice explanation comes from Recovery Card 1, and the close reads Recovery Card 1's help line.
+
+Checked:
+- Days, kinds, goals, codes, minutes (36, 36, 36, 38) and item ownership against days.csv and s03.md.
+- Every exit stem, answer and wrong against items.csv, wrongs.csv and the built key; exit cards against the plan; shared-shape claims against the practice pieces.
+- Montpelier facts (21-foot crest, 1,700 tons, volunteers) and the Ready.gov lines against sources.csv 33A, 33B, 33E, 33F.
+- Calm telling, no hurt person pictured, no child's own story, quiet task offered; no community ranked.
+- Six heard plus small group fit each supported-work block (10 of 11 minutes).
+Not checked: day files.
+
+The read found 2 FIRM. Fixed and re-checked:
+1. u03-1.md day 33 row, close, shared-shape note and written task; blank-practice-explanation.md; cards-disasters-day-33.md: the help comes from Recovery Card 1.
+2. u03-1.md day 32 supported work and exit: the six mark X32 before X32b.
+Checks: unitplan.py PASS for u03-1.md; plan.py prints only notes for days 30 to 33 (no line names a 3.1 file); printday.py and keypages.py clean; gate.py 0 new failing lines, no "changed upstream" line. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-2:3.1": {"courses/social-studies-grade-2/u03-1/blank-frame-strip-day-32.md": "77142b3589e29ef7", "courses/social-studies-grade-2/u03-1/blank-practice-explanation.md": "79bf73f126807609", "courses/social-studies-grade-2/u03-1/cards-changing-land.md": "39e9ce8178c8d6d2", "courses/social-studies-grade-2/u03-1/cards-communities-day-32.md": "68330810ae9df3a2", "courses/social-studies-grade-2/u03-1/cards-disasters-day-33.md": "c3943b5d67cc805b", "courses/social-studies-grade-2/u03-1/cards-exits-30-33.md": "3d0b9a66fa4bd467", "courses/social-studies-grade-2/u03-1/cards-hook-day-30.md": "163db5c84dd14d43", "courses/social-studies-grade-2/u03-1/cards-place-cards.md": "ddf5a9c664b34f25", "courses/social-studies-grade-2/u03-1/cards-practice-day-30.md": "69303f85b325af6f", "courses/social-studies-grade-2/u03-1/cards-repairs-30-33.md": "5a7841dae669da7c", "courses/social-studies-grade-2/u03-1/cards-settlement-maps.md": "7bbeb35b07f4f228", "courses/social-studies-grade-2/u03-1/family.md": "c35ecc3582cd8bcf", "courses/social-studies-grade-2/u03-1/key-exits-30-33.md": "aff3624fb5c5b07a", "courses/social-studies-grade-2/u03-1/opener.md": "3cc3714907d81ebc", "courses/social-studies-grade-2/u03-1/record.md": "df318e6a09938fee", "docs/courses/social-studies-grade-2/u03-1.md": "62d7c4caf10af8b1"}} -->

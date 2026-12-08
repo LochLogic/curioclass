@@ -23,7 +23,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-48-51.md); never han
   - Wrong: A box is drawn round the whole crop. (error A, a continent-sized area taken for the country)
 - **X48b** asks: On the Nigeria Crop, finish the line: The physical map shows the river; the political map shows ___.
   - Answer: The borders of the countries: Nigeria and its neighbors, each in its own shade.
-  - Wrong: The dashed border line is circled. (error B, a border line taken for a river; the key was not read)
+  - Wrong: The political map shows more colors. (error B, color taken for the key)
 - **X48c** asks: Heard from three of the day 48 six. Is Europe a country or a continent?
   - Answer: A continent.
   - Wrong: A country. (error A, a continent taken for a country)

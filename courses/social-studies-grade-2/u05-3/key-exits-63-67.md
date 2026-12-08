@@ -54,7 +54,6 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
   - Wrong: Lin's wish is circled. (error N, being held taken for part of choosing)
 - **X66b** asks: Invented for practice. Lin hoped to find work. A new girl hopes to join her mother. Say how their hopes are alike.
   - Answer: Both hoped coming would bring something good: work for Lin, her mother for the girl. Any likeness that rests on the two hopes.
-  - Wrong: Lin chose to be held. (error N, being held taken for part of choosing)
   - Wrong: Lin came by ship and she came by plane. (error E, travel in place of hopes)
 
 ## Day 67

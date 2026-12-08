@@ -23,7 +23,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-17-20.md); never han
   - Answer: Africa, the shape the card key lists as Africa.
   - Wrong: A shape in Asia is circled. (no letter, lands swapped; no letter in the register: record not yet seen and repair with the north arrow on day 18)
 - **X17b** asks: On the same card, draw a box round the land that lies north of Africa.
-  - Answer: Europe, the shape just north of Africa.
+  - Answer: Europe, the shape just north of Africa; also credit Asia, whose west lies north of Egypt across the sea.
   - Wrong: The box is round Africa. (no letter, repeats the first mark; no letter: record not yet seen, repair with the arrow)
   - Wrong: The box is round the land south of Africa. (no letter, north and south reversed; no letter in the register: repair with the arrow)
 - **X17c** asks: Heard from the day 17 six at the globe, one at a time: Show me Antarctica.

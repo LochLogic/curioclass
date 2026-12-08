@@ -19,32 +19,32 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Day 80
 
-- **E1** asks: On your interview record, point to the line where the teller said where the move began. If the teller passed or did not know, point to the word passed or unknown.
+- **E1** asks: From the child's day 75 record and day 79 revision, find the line where the teller said where the move began, or the word passed or unknown.
   - Answer: A line in the teller's own words about where, or the word passed or unknown.
   - Wrong: A place the teller did not say is written. (error C, an answer invented to fill the box)
   - Wrong: No line for where and nothing written. (error B, the topic where not covered)
-- **E2** asks: On your interview record, point to the line where the teller said how they got here. If the teller passed or did not know, point to the word passed or unknown.
+- **E2** asks: From the child's day 75 record and day 79 revision, find the line where the teller said how they got here, or the word passed or unknown.
   - Answer: A line in the teller's own words about how, or the word passed or unknown.
   - Wrong: A way of traveling the teller did not say is written. (error C, an answer invented to fill the box)
   - Wrong: No line for how and nothing written. (error B, the topic how not covered)
-- **E3** asks: On your interview record, point to the line where the teller said why they moved. If the teller passed or did not know, point to the word passed or unknown.
+- **E3** asks: From the child's day 75 record and day 79 revision, find the line where the teller said why they moved, or the word passed or unknown.
   - Answer: A line in the teller's own words about why, or the word passed or unknown.
   - Wrong: A reason the teller did not say is written. (error C, an answer invented to fill the box)
   - Wrong: No line for why and nothing written. (error B, the topic why not covered)
-- **E4** asks: On your interview record, point to the line where the teller said when they came. If the teller passed or did not know, point to the word passed or unknown.
+- **E4** asks: From the child's day 75 record and day 79 revision, find the line where the teller said when they came, or the word passed or unknown.
   - Answer: A line in the teller's own words about when, or the word passed or unknown.
   - Wrong: A year the teller did not say is written. (error C, an answer invented to fill the box)
   - Wrong: No line for when and nothing written. (error B, the topic when not covered)
-- **E5** asks: On your interview record, point to the question you asked for your own topic.
+- **E5** asks: From the child's day 75 record, find the question the child asked for their own topic.
   - Answer: A question that asks the child's topic of the teller's move.
   - Wrong: Where are you from? That is all. (error B, one question taken to cover all four topics)
-- **E6** asks: On your interview record, point to the follow-up question you wrote.
+- **E6** asks: From the child's day 75 record, find the follow-up question the child wrote.
   - Answer: A question about something the teller said.
   - Wrong: A question about something the teller did not say. (error D, a follow-up that does not follow the teller's words)
   - Wrong: No follow-up question recorded. (error D, no follow-up asked)
-- **E7** asks: On your dated strip, point to your event and to the other event on it. Then point to the one with the earlier date.
-  - Answer: The one with the earlier date, with your event placed by its date.
-  - Wrong: The later date is pointed to. (error J, events put in the wrong order by date)
+- **E7** asks: On the child's revised dated strip, check that the child's event sits by its date and that the earlier date comes first.
+  - Answer: The child's event placed by its date, with the earlier date first.
+  - Wrong: The later date is placed first on the strip. (error J, events put in the wrong order by date)
   - Wrong: An event is placed after a later one. (error J, events put in the wrong order by date)
 - **E8** asks: Memory M and Photograph P. Ask one question about M or P that helps us learn about life after moving.
   - Answer: A question about the chosen source that bears on life after the move, such as Who took P, and when? or What did the store sell?

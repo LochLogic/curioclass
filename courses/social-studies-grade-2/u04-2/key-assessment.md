@@ -80,7 +80,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E20** asks: Write a card you used and what it shows.
   - Answer: Names Trade Stories B or Source Card D and what it shows that fits the reason.
   - Wrong: I just know it. (error K, a say-so taken for a source)
-- **E21** asks: Write who made Source Card D.
+- **E21** asks: Write who the card says made Source Card D.
   - Answer: The card does not say.
   - Wrong: A farmer in Peru made it. (error P, a missing maker guessed)
 

@@ -33,10 +33,10 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E6** asks: Underline two facts on Page I that answer two different cards.
   - Answer: One fact from the work heading and one from the people today heading, such as People in Iceland catch fish and Most people in Iceland live in or near Reykjavík.
   - Wrong: Only the title is underlined. (error A, a title taken for a fact; the place named with no link to the questions)
-- **E7** asks: Put a token on the supporting-question card the first fact you underlined answers.
+- **E7** asks: Make a pencil mark on the supporting-question card the first fact you underlined answers.
   - Answer: The card the first underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
   - Wrong: A fish fact is matched to the land and water card. (error A, the supporting question not linked to the fact)
-- **E8** asks: Put a token on the supporting-question card the second fact you underlined answers.
+- **E8** asks: Make a pencil mark on the supporting-question card the second fact you underlined answers.
   - Answer: The card the second underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
   - Wrong: A fish fact is matched to the people today card. (error A, the supporting question not linked to the fact)
 - **E9** asks: Write or say one line: How could those answers help us decide what matters about life in Iceland?
@@ -46,7 +46,7 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
   - Answer: Page I.
   - Wrong: Postcard P is circled for the picture. (error B, chosen for color or picture)
 - **E11** asks: Mark who made the one you circled.
-  - Answer: Curio Class made both classroom pages. Page I draws on records gathered by Statistics Iceland. Curio Class invented the visitor on Postcard P. The work heading and the evidence behind Page I make it useful for our work question.
+  - Answer: A mark on the maker in the circled page's source strip (Curio Class).
   - Wrong: The picture is pointed to. (error B, a picture taken for the maker)
 - **E12** asks: Circle one heading or feature on it that helps.
   - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, or the source strip.
@@ -64,7 +64,7 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
   - Answer: The page and maker named on its label.
   - Wrong: I just wrote it. (error H, attribution missing)
 - **E17** asks: Say your claim aloud.
-  - Answer: A claim that answers the big question, said at the child's showing (day 91 or 92).
+  - Answer: A claim that answers the big question, said at the child's showing (day 91).
   - Wrong: My country is the best. (error D, a ranking in place of an answer backed by facts)
 - **E18** asks: Say why one of your facts supports your claim.
   - Answer: A because that ties the fact to the claim.

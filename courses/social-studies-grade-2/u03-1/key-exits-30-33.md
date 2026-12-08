@@ -37,7 +37,7 @@ For the teacher only. Never print this page for children; the exit cards carry n
 
 - **X32** asks: Invented for practice. Hill Farm's own field grows oats. On the Hill Farm Card, finish the line: Hill Farm gets ___ from near and ___ from far away.
   - Answer: Hill Farm gets pears from near and cloth from far away; its oats come from its own field.
-  - Wrong: The oats field is circled. (error C, a farm taken to need nothing from elsewhere)
+  - Wrong: Hill Farm gets oats from near and nothing from far away. (error C, a farm taken to need nothing from elsewhere)
 - **X32b** asks: Heard from the day 32 six, one at a time. On the Hill Farm Card, which thing comes from far away?
   - Answer: The cloth, because the map shows its town far off.
   - Wrong: None of it, it is all from near. (error C, all of it taken to come from near)

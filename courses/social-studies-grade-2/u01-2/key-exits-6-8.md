@@ -38,7 +38,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-6-8.md); never hand 
 
 - **X8** asks: Invented for practice. A new photograph card has a credit line printed under it: Photograph by Dana Whitfield, 2026, made in a school lobby. Two statements are printed under it: A window sits beside a door. This is our best room. Mark: Circle who made it.
   - Answer: The maker named in the credit line, Dana Whitfield.
-  - Wrong: The label that says where it is kept is circled. (error E, takes the keeper for the maker)
+  - Wrong: A name that is not on the card is written. (error M, guesses a maker that is not printed)
 - **X8b** asks: On the same card, mark: Put the token I can check this on the picture on the statement that can be checked.
   - Answer: A window sits beside a door.
   - Wrong: The check token is on both statements. (error F, treats everything printed as checkable)

@@ -26,19 +26,19 @@ Teacher only. Keep apart from the child pieces (cards-fresh-tasks-day-45.md); ne
   - Wrong: It is a wall. (error P, names the thing and not what it did)
 - **X45c** asks: On the Meadow Farm Card, point to the arrow that shows something the farm gets from far away.
   - Answer: The arrow that brings the seed bags.
-  - Wrong: The milk jug arrow is circled. (error C, direction and distance mixed up)
+  - Wrong: The milk jug arrow is pointed to. (error C, direction and distance mixed up)
 - **X45d** asks: Invented for practice. Heard from the day 45 group, one at a time. Room 9's record shows a vote, a message hung up and one slip that says I read it. What can Room 9 say about its message?
   - Answer: That it was hung up and at least one person read it; it cannot say everyone read it.
   - Wrong: It worked for everyone, because we voted. (error E, the vote taken for the outcome, or one slip taken for everyone)
 - **X45e** asks: On the Cotton Town Card, point to the one that can be grown again each year.
   - Answer: The cotton.
-  - Wrong: The coal pile is circled. (error G, renewable taken to mean it cannot run out)
+  - Wrong: The coal pile is pointed to. (error G, renewable taken to mean it cannot run out)
 - **X45f** asks: On the Cotton Town Card, point to what the weaver learned.
   - Answer: The thought bubble, knows how threads cross.
-  - Wrong: The loom is circled. (error J, a tool taken for the learning)
+  - Wrong: The loom is pointed to. (error J, a tool taken for the learning)
 - **X45g** asks: On the Valley Road Card, point to the claim that names its source.
   - Answer: The second claim, with the Valley Road Card named.
-  - Wrong: The first claim is circled. (error K, a liking taken for evidence)
+  - Wrong: The first claim is pointed to. (error K, a liking taken for evidence)
 - **X45h** asks: Heard from the day 45 group, one at a time. What did you change from your first try?
   - Answer: Names one change in the child's own work.
   - Wrong: Nothing. (no letter, no letter in the register; tag the day 44 letter that was repaired)

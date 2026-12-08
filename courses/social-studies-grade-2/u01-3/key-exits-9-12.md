@@ -36,7 +36,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-9-12.md); never hand
 - **X10c** asks: Heard from the day 10 group, one at a time, on the new Mercator card: What does this kind of map keep right?
   - Answer: The shapes of very small places, such as the places near us. Also accept that a route on one steady compass direction is drawn straight. It does not keep the sizes of lands far from the middle.
   - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
-  - Wrong: It keeps all the sizes right. (error x, takes the Mercator map for the map that keeps sizes)
+  - Wrong: It keeps all the sizes right. (error G, takes the Mercator map as keeping what a flat map cannot)
 
 ## Day 11
 

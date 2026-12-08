@@ -29,7 +29,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-72-75.md); never han
 ## Day 73
 
 - **X73** asks: Invented for practice. School cook Ms. Dale remembers her move to this town in 2018; interviewed today. Three question cards ask why she came here, how she got here and what year she came to this town. Circle the question that asks when.
-  - Answer: What year did you come to this town?
+  - Answer: The third card, the question that asks what year she came.
   - Wrong: The card Why did you come here? is circled. (error B, the four topics mixed up; a why question taken for a when question)
   - Wrong: The card How did you get here? is circled. (error B, the four topics mixed up; a how question taken for a when question)
 - **X73b** asks: Invented for practice. School cook Ms. Dale remembers her move to this town. Ask Ms. Dale a question about where she lived before.
@@ -40,7 +40,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-72-75.md); never han
 ## Day 74
 
 - **X74** asks: Invented for practice. Mr. Quill says: I came to this town by bus. I came for a job. Three notes: He came by bus for a job. He came by bus for a job at a big factory. He came by train for a job. Circle the note that holds only what Mr. Quill said.
-  - Answer: He came by bus for a job.
+  - Answer: The first note, the one that holds only bus and job.
   - Wrong: The note about a big factory is circled. (error C, a detail the teller never said)
   - Wrong: The note about a train is circled. (error C, a detail changed from what the teller said)
 - **X74b** asks: Invented for practice. Mr. Quill said he came to this town for a job. Ask him one follow-up question about that.

@@ -21,7 +21,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-52-57.md); never han
   - Answer: S, the pattern work is a service.
   - Wrong: G is written under the pattern work. (error G, work taken for an object)
 - **X52b** asks: Heard from the day 52 six, one at a time. On the Tile Case, the workshop has all the clay it needs, its glaze pot is empty, and nobody near it draws patterns. Say why the workshop pays the designer.
-  - Answer: The designer's skill.
+  - Answer: The designer's skill, or that nobody nearby can draw patterns.
   - Wrong: The glaze pot is empty. (error F, a missing thing taken for the only reason)
 - **X52c** asks: Heard from three of the day 52 six. Say whether a tile workshop can buy a designer's pattern work from another country.
   - Answer: Yes, work can be bought across a border.
@@ -60,7 +60,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-52-57.md); never han
 
 - **X55** asks: Invented for practice. On the Repair Case, finish the claim: The workshop pays a technician in another country because ___. The ___ card says so.
   - Answer: The workshop pays a technician in another country because its staff have not learned this repair. The Repair Card says so.
-  - Wrong: The screws are circled. (error G, the object taken for the only thing traded)
+  - Wrong: The workshop pays a technician in another country because it needs screws. (error G, the object taken for the only thing traded)
 - **X55b** asks: Heard from three of the day 55 six. The workshop needs advice. On the two small cards, point to the card that gives a source for that.
   - Answer: The Repair Card.
   - Wrong: Points to the card that says everyone knows. (error K, an unsupported saying taken for a source)

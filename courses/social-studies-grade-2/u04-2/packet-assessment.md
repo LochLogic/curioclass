@@ -105,4 +105,4 @@ The same for the pump: "On the Trade Stories B map, draw an arrow for the pump f
 "Write a card you used and what it shows."
 
 <!-- item: s04-E21 -->
-"Write who made Source Card D."
+"Write who the card says made Source Card D."

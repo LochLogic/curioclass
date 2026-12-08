@@ -19,13 +19,13 @@ Teacher only. Keep apart from the child pieces (cards-exits-37-41.md); never han
 
 - **X37** asks: Invented for practice. On the Fresh Cards, draw a line from the river reeds to the worker whose job uses them.
   - Answer: The basket maker.
-  - Wrong: The line ends at the baker. (error O, a resource joined to the wrong job)
+  - Wrong: The line ends at the baker. (no letter, a resource joined to the wrong job; record not yet seen)
 - **X37b** asks: Heard from the day 37 six, one at a time. On the Fresh Cards, point to the worker whose job uses the sheep wool.
   - Answer: The knitter.
-  - Wrong: The stonecutter is pointed to. (error O, a resource joined to the wrong job)
+  - Wrong: The stonecutter is pointed to. (no letter, a resource joined to the wrong job; record not yet seen)
 - **X37c** asks: Heard from the day 37 six, one at a time. On the Fresh Cards, which worker's job uses the quarry stone?
   - Answer: The stonecutter.
-  - Wrong: The baker. (error O, a resource joined to the wrong job)
+  - Wrong: The baker. (no letter, a resource joined to the wrong job; record not yet seen)
 - **X37d** asks: Heard from the day 37 six, one at a time. A place has lots of river reeds. What jobs might people there do?
   - Answer: Making baskets, and other jobs too.
   - Wrong: They all make baskets. (error F, a place taken to decide every job)
@@ -46,7 +46,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-37-41.md); never han
 
 - **X39** asks: Invented for practice. On the apple-juice chain, write G under who grows the apples and B under who buys the juice.
   - Answer: G under the orchard; B under the family.
-  - Wrong: The orchard is circled. (error M, a near stage taken for the far one)
+  - Wrong: G is under the pressing plant and B is under the shop. (no letter, a maker and a seller taken for the grower and the buyer; record not yet seen)
 - **X39b** asks: Heard from the day 39 six, one at a time. Say how the juice gets from the orchard to the shop, from the arrows.
   - Answer: From the orchard to the far plant, then to the shop.
   - Wrong: The orchard makes it all, in town. (error C, everything taken to be made in one place)
