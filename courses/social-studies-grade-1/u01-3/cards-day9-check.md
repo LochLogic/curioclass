@@ -16,7 +16,7 @@ Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b,
 <!-- item: s01-E1 -->
 **E1:** Mark: circle the subject picture that helps answer it (history, geography, civics or economics), then circle the idea card that subject would study (rules and roles, a map of the hall, old photographs, or prices).
 
-**Subject pictures:** history (a clock and an old photograph), geography (a globe), civics (people at a meeting), economics (coins). **Idea cards:** rules and roles (a rule card beside a helper badge); a map of the hall; old photographs; prices (a price tag).
+**Subject pictures:** the four small subject cards from day 2 (u01-1, cards-subjects): history (an arrow curving back over a wall), geography (a pin on a classroom map), civics (two hands held together), economics (a hand holding crayons). **Idea cards:** rules and roles (a rule card beside a helper badge); a map of the hall; old photographs; prices (a price tag).
 
 <!-- item: s01-E2 -->
 **E2:** Three picture question cards are read aloud: "Who sets out the cones?", "How do racers know when to start?" and "Is field day fun?" Mark: circle the two questions that help answer the big question. Beside each, draw the fact it needs and put one of our five word cards that fits.
@@ -65,7 +65,7 @@ A park has an area where tall weeds are crowding out the small plants. A park wo
 **E7:** Mark: circle the task they all share: clearing the weeds from the patch, or going to the park.
 
 <!-- item: s01-E7b -->
-**E7b:** Mark: circle who assigns the areas and checks that it is safe: the park worker, Ivy, or Sam and Noor.
+**E7b:** Mark: circle who is in charge of the group: the park worker, Ivy, or Sam and Noor.
 
 <!-- item: s01-E7c -->
 **E7c:** Mark: draw a line from Ivy, from Sam and from Noor to the task card that tells what each does: pulls the weeds, or puts the weeds in bags.

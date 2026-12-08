@@ -28,9 +28,9 @@ A made-up town with a council table, a narrow bridge and workers emptying trash 
 ## The four item sheets
 
 1. **Item 1 sheet.** The tally picture. Circle the winner. Circle the group that held an election. Pointing, drawing and dictation count for the spoken parts.
-2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote.
-3. **Item 3 sheet.** Two office pictures to match to their jobs; the town card with a circle for a good and a circle for a service.
-4. **Item 4 sheet.** Circle one: vote for Nell again or vote for someone else. Write, draw or tell your choice, a reason from Nell's record and a last thought.
+2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote: a child telling the two counters, a child with a finger on their lips, or a thumbs-up beside the extra vote.
+3. **Item 3 sheet.** Two office pictures, the President and the governor, and three job pictures: leads the country, leads the work of the state, drives the school bus. Draw a line from each office to its job.
+4. **Item 4 sheet.** Circle one: vote for Nell again or vote for someone else. Draw one thing in Nell's record that helped you decide. Then draw or dictate a last thought: why does that deed matter?
 
 ## Record sheet
 

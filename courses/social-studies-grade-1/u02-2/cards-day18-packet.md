@@ -23,7 +23,7 @@ Three picture cards in a row, headed "yesterday," "today" and "tomorrow": a draw
 
 ## Item 3: the year strip
 
-A blank year strip. Three cards, read in this order: a drawing of music notes, "December 8"; a drawing of a row of chairs, "first assembly, September 15"; a drawing of two books swapping hands, "book swap, April 11". Under them: "All in one year." Spoken, a new case: a spelling bee on October 3 and a field trip on March 20, "Which came first? Show or tell how you know."
+A blank year strip. Three cards, read in this order: a drawing of music notes, "December 8"; a drawing of a table of cupcakes, "bake sale, September 15"; a drawing of two books swapping hands, "book swap, April 11". Under them: "All in one year." Spoken, a new case: a spelling bee on October 3 and a field trip on March 20, "Which came first? Show or tell how you know."
 
 ## Item 4: the photograph and a letter
 

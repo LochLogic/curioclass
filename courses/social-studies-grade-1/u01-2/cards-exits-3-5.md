@@ -19,7 +19,7 @@ Each exit has a picture card that every child marks (circle or point) and a spok
 
 **Picture:** Two ringed pictures side by side. On the left, a table where a puzzle is half done and its box of pieces sits on a mat beside it. On the right, a grown-up standing and pointing a finger at a table where pieces are scattered on the floor.
 
-**Mark:** Circle the picture that shows a rule that helps the club finish its puzzle. **Spoken:** "Why does the club keep that rule?"
+**Mark:** Circle the picture that shows a rule that helps the club finish its puzzle. **Spoken:** "Why does the club keep its pieces on a mat?"
 
 ## Day 5 exit card: a telescope club
 

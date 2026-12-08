@@ -8,18 +8,22 @@ s01-X2,Shows the geography card.,,,F,a place word in the question taken for the 
 s01-X2,Shows the history card.,,,F,a subject chosen from a word with no idea behind it
 s01-X2b,The hallway.,,,F,a place name with no link to before
 s01-X2b,The wall.,,,F,a place name with no link to before
-s01-X3,Matching shirts make the group.,,,D,looking alike is taken for belonging
-s01-X3,They all look the same.,,,D,looking alike is taken for belonging
-s01-X4,Because a grown-up says.,,,B,a command with no purpose
+s01-X3b,Matching shirts make the group.,,,D,looking alike is taken for belonging
+s01-X3b,They all look the same.,,,D,looking alike is taken for belonging
+s01-X3,Circles the people in matching shirts.,,,D,looking alike is taken for belonging
+s01-X4b,Because a grown-up says.,,,B,a command with no purpose
+s01-X4,Circles the grown-up pointing.,,,B,a command with no purpose
 s01-X5,Keep it in the cupboard.,,,I,a rule that keeps members out of the telescope
 s01-X5,Because it is a rule.,,,I,no reason tied to joining
-s01-X6,The guide is the one who matters.,,,C,only the leader contributes
-s01-X6,The guide.,,,C,only the leader contributes
-s01-X7,The greeter points.,,,C,names only the person in charge
+s01-X6b,The guide is the one who matters.,,,C,only the leader contributes
+s01-X6b,The guide.,,,C,only the leader contributes
+s01-X6,Circles the guide leading while two children only watch.,,,C,only the leader contributes
+s01-X7b,The greeter points.,,,C,names only the person in charge
+s01-X7,Circles the greeter pointing while two children only watch.,,,C,only the person in charge is seen as doing a job
 s01-X8,The counter wears a badge.,,,H,a job title or badge in place of what the duty does
 s01-X8,He is the counter.,,,H,a title with no action
 s01-X10,Keep voices low.,,,I,a rule card with no reason
-s01-X10,Is it fun?,,,G,a question that needs no fact to find
+s01-X10b,Is it fun?,,,G,a question that needs no fact to find
 s01-E1,Circles history and prices.,,,F,a subject label with no idea that fits
 s01-E2,Circles Is field day fun?,,,G,preference questions that need no supporting information
 s01-E3,My job is just wearing the helper badge.,,,H,a badge in place of what the duty does
@@ -27,7 +31,7 @@ s01-E4,Circles the members who all look the same.,,,D,appearance defines members
 s01-E4c,Draws a boss pointing and sets it beside no purpose card.,,,B,a rule with no purpose
 s01-E5,Joins only the worker to a card and leaves the others with none.,,,C,the other members' contributions are left out
 s01-E6,Joins the worker to every card.,,,C,the other members' contributions are left out
-s01-E7b,Circles Sam and Noor.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
+s01-E7b,Circles Sam and Noor.,,,C,the person in charge is mixed up with the volunteers
 s01-E8,Groups are good because I like them.,,,E,a preference with no detail from the sources
 s02-X11,Both wind pictures on one square.,,,A,both pictures placed on one date
 s02-X11,It is windy every day in November.,,,G,two noted dates are taken for every day
@@ -133,10 +137,10 @@ s04-E5,The captain's friends get an extra vote.,,,I,extra votes for some voters
 s04-E5,Older members get two votes.,,,I,extra votes for some voters
 s04-E6,We must never question the count.,,,J,accepting a result taken to forbid questioning
 s04-E6,The winner can do anything now.,,,C,winning taken to permit any order
-s04-E7,Keep quiet about the extra vote.,,,J,questioning an unfair count taken to be forbidden
-s04-E7,An extra vote for a friend is fine.,,,I,extra votes for some voters
-s04-E8,The governor leads every country.,,,M,an office placed over the wrong place
-s04-E8,The bus driver and the librarian are elected offices.,,,D,hired helpers taken for elected offices
+s04-E7,Circles the child with a finger on their lips.,,,J,questioning an unfair count taken to be forbidden
+s04-E7,Circles the thumbs-up beside the extra vote.,,,I,extra votes for some voters
+s04-E8,Joins the governor to leads the country and the President to the state.,,,M,an office placed over the wrong place
+s04-E8,Joins an office to drives the school bus.,,,D,a hired helper's job taken for an elected office's
 s04-E9,A captain rules the country.,,,M,an office placed over the wrong place
 s04-E9,"Government is only one person, so a captain is a government.",,,K,one person taken to be the whole government
 s04-E10,Government is only the council leader.,,,K,one official taken to be the whole government
@@ -151,8 +155,8 @@ s04-E15,Only people who vote belong.,,,N,belonging taken to need voting
 s04-E16,A leader stays forever.,,,O,a leader taken to keep office forever
 s04-E17,Choose Nell because I like Nell.,,,F,a preference in place of a deed
 s04-E17,Re-elect Nell because everybody says so.,,,F,a say-so in place of a deed
-s04-E18,I choose Nell because everybody says Nell is great.,,,F,a say-so in place of a deed from the record
-s04-E18,I choose Nell because I like Nell.,,,F,a preference in place of a deed from the record
+s04-E18,Nell is great because everybody says so.,,,F,a say-so in place of why the deed matters
+s04-E18,I like Nell.,,,F,a preference in place of why the deed matters
 s05-X44,Circles the side view of one shelf.,,,N,a side view taken for a map of the room
 s05-X44,"The map is the room, you can sit on it.",,,A,the map taken to be the place itself
 s05-X45,Circles the pond: a circle is a pond because it is round.,,,B,a shape taken to mean the same on every map

@@ -13,15 +13,21 @@ Teacher only. Keep apart from cards-exits-6-10.md; never hand to children.
 
 ## Day 6
 
-- **X6** asks: Invented for practice: a class picnic. Mark: circle the picture where the picnic gets done, the guide leads and the cup carrier hands out cups, or the guide leads while two children only watch. Spoken: How does the cup carrier help?
-  - Answer: The first picture. Cups let people drink.
+- **X6** asks: Invented for practice: a class picnic. Mark: circle the picture where the picnic gets done, the guide leads and the cup carrier hands out cups, or the guide leads while two children only watch.
+  - Answer: The first picture, where the guide leads and the cup carrier hands out cups.
+  - Wrong: Circles the guide leading while two children only watch. (error C, only the leader contributes)
+- **X6b** asks: Invented for practice: a class picnic with a guide and a cup carrier. Spoken: How does the cup carrier help?
+  - Answer: Cups let people drink. Teacher note: hear the day's rotating six.
   - Wrong: The guide is the one who matters. (error C, only the leader contributes)
   - Wrong: The guide. (error C, only the leader contributes)
 
 ## Day 7
 
-- **X7** asks: Invented for practice: a school science night. Mark: circle the picture where everyone is doing a job, the greeter points while two children only watch, or the greeter points and two children hold the arrow signs. Spoken: What are the helpers trying to do together, and how do the children help?
-  - Answer: The picture where the two children hold the arrow signs. Visitors find the right rooms, and the children's signs show the way.
+- **X7** asks: Invented for practice: a school science night. Mark: circle the picture where everyone is doing a job, the greeter points while two children only watch, or the greeter points and two children hold the arrow signs.
+  - Answer: The picture where the two children hold the arrow signs.
+  - Wrong: Circles the greeter pointing while two children only watch. (error C, only the person in charge is seen as doing a job)
+- **X7b** asks: Invented for practice: at a school science night, a greeter points the way and two children hold arrow signs. Spoken: What are the helpers trying to do together, and how do the children help?
+  - Answer: Visitors find the right rooms, and the children's signs show the way. Teacher note: hear the day's rotating six.
   - Wrong: The greeter points. (error C, names only the person in charge)
 
 ## Day 8
@@ -35,9 +41,11 @@ Teacher only. Keep apart from cards-exits-6-10.md; never hand to children.
 
 ## Day 10
 
-- **X10** asks: Invented for practice: a bird-watching club wants to work well. Mark: circle the rule card with a reason, Keep voices low so the birds stay near, or Keep voices low. Spoken: Say a smaller question for How can a bird-watching club work well?
-  - Answer: The first card. A smaller question with a fact to find, such as Where do we sit to watch? or Who keeps the list of birds?
+- **X10** asks: Invented for practice: a bird-watching club wants to work well. Mark: circle the rule card with a reason, Keep voices low so the birds stay near, or Keep voices low.
+  - Answer: The first card, Keep voices low so the birds stay near.
   - Wrong: Keep voices low. (error I, a rule card with no reason)
+- **X10b** asks: Invented for practice: a bird-watching club. Spoken: Say a smaller question for How can a bird-watching club work well?
+  - Answer: A smaller question with a fact to find, such as Where do we sit to watch? or Who keeps the list of birds? Teacher note: hear the children not heard on day 9.
   - Wrong: Is it fun? (error G, a question that needs no fact to find)
 
 <!-- end keys -->
