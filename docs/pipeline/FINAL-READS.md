@@ -1,0 +1,56 @@
+# Final reads: how Claude turns a layer green
+
+Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is how the final reads of 2026-12-03 to
+12-08 ran (every progression, frame, scope and sequence and core unit plan), so the next layer runs the same way.
+
+## The job
+
+- **One fresh agent per course** for frames and scopes, **per two to four units** of one course for unit plans, in a
+  cloud session (the gate trusts only Claude's signed commits). Fetch main right before launching: a fix that lands
+  mid-read makes the read stale.
+- **The brief** is one template per layer and subject family, kept in the project's shared files
+  (`curriculum/<subject>-<layer>-reads/BRIEF.md`; placeholders such as `{course}`, `{units}`, `{rows}`, `{rubric}`).
+  Every brief carries: read cold (no reviews, earlier reports, shared files or git history); the layer read and the
+  green layers above it, which are never edited; layers align up ("For the layer above", "For the layers below");
+  the FIRM list (AGENTS.md, "What a read fails on") with at most about eight SOFTs; fix every FIRM in the layer's own
+  home only, the smallest change; then the output shape below.
+- **Output:** `STATUS: PASS` or `STATUS: FAIL` on line 1, the line read, a findings table (file:line, FIRM or SOFT,
+  what is wrong, the exact fix), "For the layer above", "For the layers below", what was checked and not, and a "fixed
+  and re-checked" list. The lead adds the read-hashes footer at the very end.
+
+## Filing
+
+- Footers come from `stamp.py line "<line>"` (`frame <c>`, `unit <c> <n>`, `delta <node>`). A chain scope's node
+  covers scope-and-sequence.md and days.csv: build its footer over both.
+- Stage reports under a scratch name such as `/tmp/x/<c>-frame-final.md`, never `stamp-read-*`: `stamp.py accept`
+  copies the report to `docs/reviews/<c>/stamp-read-<name>`.
+- Never hand-edit a stamp hash: file a delta read on the new hash instead. A progression row cannot be the first or
+  only node of a delta report: file a progression-only change as a full read.
+- **In a chain subject** `accept --final` refuses text no contributor read passed. When the final reader fixes FIRMs:
+  file the final read as FAIL on the contributor's hashes (`--final`), file the same read as a non-final PASS on the
+  new text ("Claude (final-read fix pass)"), then a short `--final` re-check of the diff. `chain.py trust` passes only
+  once the signed commit is pushed.
+- stamps.csv merges by union (.gitattributes). A branch carrying an older header unions the whole old file in and
+  the gate's append-only check fails: rebuild it as main's file plus only the new rows. Batch reads into one pull
+  request; to land several contributors' read PRs, merge their heads into one lead branch and open one pull request.
+
+## Cost and common faults (2026-12-03 to 12-08, subagent tokens)
+
+| Layer | Tokens per read | Faults found most |
+|---|---|---|
+| Frame | 100K to 150K (K-8), 130K to 230K (high school) | timing overflows, self-contradictions, wrong dates and facts about named works, wrong citations |
+| Scope and sequence | 110K to 255K | frame-versus-scope counts, day-level options missing, readiness checks the frame does not place |
+| Unit plan | 55K to 160K a unit | day list drifted from days.csv (copy word for word), items owned by the wrong section, end tests not fitting the minutes, invented readiness checks |
+
+Codex frame rounds (at most three) did not replace the final read: it still failed 5 of 15 math frames on hard
+faults. Scope reads often surface frame slips: fix them with a short delta read of the frame, filed as
+`-frame-final-r2`.
+
+## Gotchas
+
+- `pip install -r requirements.txt` first: the gate needs `markdown`.
+- A days.csv edit quoted by a day's `shows` field, or adding a code to a day whose unit plan has no item for it, trips
+  the gate: revert it and log it for the lower layer.
+- ELA's progression node is `prog english-language-arts <grade>`, never `prog ela`.
+- Signed-off days hit by a layer-above fix follow the ripple rule in DESK-ANSWERS (2026-12-06): check each flagged
+  day against its new row, restamp the matches, fix small things in the day file, file the rest red.

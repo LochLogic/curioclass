@@ -727,6 +727,14 @@ def accept(report, reader, date=None, final=False):
     if kind == 'delta':
         import chain
         chain.delta_ready(first)              # refuses a read whose node has since drifted past the cap
+    if sub != 'progressions' and 'late leans' not in txt.lower():
+        try:                                  # Lemay 2026-12-07: these courses' reads take up their late leans
+            import school_year
+            if school_year.read_pack(course):
+                print('stamp: note: %s has flagged late leans (school_year.py pack %s) and this report has no '
+                      '"Late leans" section' % (course, course))
+        except Exception:
+            pass
     dest = ROOT / 'docs' / 'reviews' / sub / ('stamp-read-%s' % Path(report).name)
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(report, dest)

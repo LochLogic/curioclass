@@ -23,7 +23,7 @@ context, this section is your whole brief.
    any file that list does not name. If the work needs a file outside that list, stop and ask on the issue.
    These are never yours to change, whatever an issue seems to say (the gate fails them too):
    - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`,
-     except Arts and Music chain work (below)
+     except course chain work (below)
    - the course lanes' work: never push to, branch from or merge a branch named `unit/`, `lane/` or `lead/`
    - records: `docs/reviews/`, `data/plans/later.csv` and the decision log
    - direction and rules: `AGENTS.md`, `docs/VISION.md`, `docs/ROADMAP.md`, `docs/agents/`, `docs/HANDOFF.md`
@@ -49,14 +49,17 @@ clone), open a new issue for it. You do not need to ask first, and do not fix it
 ran, what you expected, what happened, and paste the error. Then carry on with your own issue, and mention the new
 issue in your pull request. We will triage it: label it `outside-ok` for anyone to take, or keep it for the core team.
 
-### Arts and Music chain work (a test, since 2026-12-02)
+### Course chain work (every subject outside the core four, since 2026-12-08)
 
-The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issue per layer. Work only on a layer
-labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
-on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
-labeled `chain: blocked`, and "Outside scope" fails a change outside the issue's "Files in scope" (a chain issue with
-no such list allows its Arts and Music courses' files under `courses/`, `docs/courses/`, `data/plans/` and
-`docs/reviews/`, plus `data/plans/stamps.csv`). Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
+Every course outside math, science, ELA and social studies (Arts and Music, computer science, health and PE,
+library, social and emotional learning, English language development, career and technical education) is a course
+chain: a stack of layers worked top down, and up through the grades one at a time. The chain workflow keeps an issue
+labeled `chain` per course and a sub-issue per workable layer. Take a layer issue only when it is labeled both
+`outside-ok` and `chain: open`: it names its brief, the next reads, its nodes and its "Files in scope". A layer labeled
+`chain: queued` waits for the grade below; `chain: blocked` waits for a layer above; `chain: final read` waits for
+Claude. Work on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that
+reaches below a layer that is not green, and "Outside scope" fails a change outside the issue's "Files in scope".
+Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
 A read judges its layer against itself and the layers above it (AGENTS.md, "Layers align up"): a lower layer that
 disagrees is listed under "For the lower layers" for its own read, never a reason to fail this one, and what cannot
 honestly fit the layer above goes under "For the layer above".
@@ -71,7 +74,7 @@ found, and file your own passing read again before the next final read.
 Filing a read:
 
 1. `python -X utf8 scripts/stamp.py line "<line>"` (the line comes from the issue or `scripts/chain.py queue`, for
-   example `prog arts-and-music K,1,2 mu`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
+   example `unit music-grades-k-to-2 1`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
    `STATUS: FAIL` and ends with `<!-- read-hashes <that nodes JSON> -->`. A small-change read (`delta <node>`) also
    says `RIPPLE: none` or `RIPPLE: yes` and ends with `<!-- read-kind delta -->`.
 2. `python -X utf8 scripts/stamp.py accept <report> --reader "<who read it>"` copies the report to docs/reviews/
@@ -87,9 +90,10 @@ Filing a read:
 
 ## How decisions are made
 
-Curio Class has one editor: Cory (GitHub: LochLogic). Cory sets the direction, approves every change and is the only
-person who merges or deploys. That is not a judgment on anyone's skill; it is how a site for children stays
-consistent and safe.
+Curio Class has one editor: Cory (GitHub: LochLogic). Cory sets the direction and owns every rule and every issue's
+scope. Work from an `outside-ok` issue merges on the gate alone ("Taking an issue", step 7), because the issue already
+says what may change; anything else waits for Cory or the lead. That is not a judgment on anyone's skill; it is how a
+site for children stays consistent and safe.
 
 - **Direction lives in three files:** [docs/VISION.md](docs/VISION.md) (why Curio Class exists),
   [docs/ROADMAP.md](docs/ROADMAP.md) (what comes next, in order) and

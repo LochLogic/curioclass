@@ -7,15 +7,17 @@ Runs in the gate (.github/workflows/site.yml, "Outside scope") on every pull req
 collateral-damage review. A pull request is outside work when its branch is `outside/<issue>-<name>` (CONTRIBUTING.md,
 "Taking an issue"); a pull request from a fork must use such a branch. For outside work it fails when:
 
-- the issue does not exist, is a pull request, lacks the label `outside-ok`, or was not written by the owner or a
-  collaborator (only they can set what an outside task may change);
+- the issue does not exist, is a pull request, lacks the label `outside-ok`, or was not written by the owner, a
+  collaborator or the chain workflow (github-actions, which only this repository's own workflows on main can act as;
+  only they can set what an outside task may change);
 - the pull request touches a protected file, whatever the issue lists: `.github/`, any script already in `scripts/`
   (every gate check is a script; a new script the issue names by its exact path is fine, unless its name would
   shadow a Python module the gate imports), `requirements.txt` (CI installs it), deploy (`wrangler.jsonc`, `worker/`), the rules (AGENTS.md, CLAUDE.md,
   CONTRIBUTING.md, docs/agents/, docs/VISION.md, docs/ROADMAP.md, docs/HANDOFF.md), data/plans/later.csv, or a path
   data/homes.csv marks `never-touch` or `state`;
 - it touches curriculum (`courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`)
-  outside a `chain` issue, or in a course that does not run as a chain (scripts/chain.py ON: Arts and Music today).
+  outside a `chain` issue, or in a course that does not run as a chain (scripts/chain.py ON: every subject outside
+  the four core ones, Lemay 2026-12-08).
   The chain lock and trusted final reads still judge which layer may change;
 - it touches any file the issue's "Files in scope" does not list. A `chain` issue with no such list may change its
   chain courses' files under courses/, docs/courses/, data/plans/ and docs/reviews/, plus data/plans/stamps.csv.
@@ -37,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REPO = 'LochLogic/curioclass'
 TRUSTED_AUTHORS = {'OWNER', 'MEMBER', 'COLLABORATOR'}
+WORKFLOW_BOT = 'github-actions[bot]'    # the chain workflow writes the layer issues (scripts/chain.py issues)
 OVERRIDE = 'scope-override'
 PROTECTED = ('.github/**', 'scripts/**', 'requirements.txt', 'wrangler.jsonc', 'worker/**', 'AGENTS.md', 'CLAUDE.md',
              'CONTRIBUTING.md', 'LICENSE', 'LICENSE-CONTENT.md', 'docs/agents/**', 'docs/VISION.md', 'docs/ROADMAP.md',
@@ -156,7 +159,9 @@ def judge(files, issue, chain_courses, protected, new=()):
         return ['#%s is a pull request, not an issue' % issue.get('number')], notes
     if 'outside-ok' not in labels:
         problems.append('issue #%s is not labeled outside-ok' % issue.get('number'))
-    if issue.get('author_association') not in TRUSTED_AUTHORS:
+    user = issue.get('user') or {}
+    bot = user.get('login') == WORKFLOW_BOT and user.get('type') == 'Bot'
+    if issue.get('author_association') not in TRUSTED_AUTHORS and not bot:
         problems.append('issue #%s was written by %s (%s), not the owner or a collaborator: its file list cannot '
                         'grant scope' % (issue.get('number'), (issue.get('user') or {}).get('login'),
                                          issue.get('author_association')))
@@ -178,7 +183,7 @@ def judge(files, issue, chain_courses, protected, new=()):
         elif f.startswith(CURRICULUM) and f not in SHARED_CHAIN and not (
                 is_chain and f.split('/')[2 if f.startswith(('docs/courses/', 'data/plans/')) else 1]
                 in chain_courses):
-            problems.append('%s: curriculum outside an open Arts and Music chain issue' % f)
+            problems.append('%s: curriculum outside an open chain issue of a chain course' % f)
         elif f in SHARED_CHAIN and not is_chain:
             problems.append('%s: read records belong to chain issues' % f)
         elif not matches(f, scope):
@@ -280,6 +285,10 @@ def self_test():
     assert len(p) == 5, p
     stranger = dict(ok, author_association='NONE')
     assert judge(['tools/ripple/source/src/x.ts'], stranger, set(), prot)[0]
+    workflow = dict(stranger, user={'login': WORKFLOW_BOT, 'type': 'Bot'})
+    assert judge(['tools/ripple/source/src/x.ts'], workflow, set(), prot)[0] == []
+    fake = dict(stranger, user={'login': WORKFLOW_BOT, 'type': 'User'})
+    assert judge(['tools/ripple/source/src/x.ts'], fake, set(), prot)[0]
     unlabeled = dict(ok, labels=[])
     assert judge(['tools/ripple/source/src/x.ts'], unlabeled, set(), prot)[0]
     chain_issue = {'number': 2, 'labels': ['outside-ok', 'chain'], 'author_association': 'OWNER', 'state': 'open',

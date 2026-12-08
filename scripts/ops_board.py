@@ -10,6 +10,7 @@ is rebuilt from git by the site workflow, after the site is built and checked:
 2. plan_flow.py, course_status.py, desk_stats.py and desk_roadmap.py write the Desk's stats documents.
 3. desk/desk.html goes to <dist>/ops/index.html with snap.json beside it (ops: true hides the Questions tab; question
    cards never leave the Desk). The page is noindex (meta tag and an X-Robots-Tag header) and linked from nowhere.
+4. scripts/school_year.py writes the reference school year (day budget and early cross-subject links) to <dist>/ops/year/.
 Open fix PRs come from $CURIO_OPEN_PRS (a JSON list the workflow writes from the GitHub API; see stamp.open_prs).
 plan_flow.py needs the full git history for the pace strip (fetch-depth 0).
 """
@@ -60,6 +61,11 @@ def main(argv):
     html = html.replace('<head>', '<head>' + head, 1) if '<head>' in html else head + html
     (out / 'index.html').write_text(html, encoding='utf-8')
     (out / 'snap.json').write_text(json.dumps(snap, separators=(',', ':'), ensure_ascii=False), encoding='utf-8')
+    try:                                       # the reference school year (scripts/school_year.py), at /ops/year/
+        import school_year
+        print('ops: %s' % school_year.page(out / 'year'))
+    except Exception as e:                     # the board still ships without it
+        print('ops: year page skipped: %s' % e)
     hdr = dist / '_headers'
     rule = '/ops/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: no-store\n'
     if hdr.exists() and rule not in hdr.read_text(encoding='utf-8'):
