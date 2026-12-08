@@ -1,8 +1,8 @@
 from_day,to_day,what,where,minutes,error,note
-3,4,s01-R2,Return,3,B,readiness bridge: compare waiting and crowding at a doorway and give a fresh rule's reason; a small group takes the rest
+3,4,s01-R2,Rule cards on purpose cards,3,B,readiness bridge: compare waiting and crowding at a doorway and give a fresh rule's reason; a small group takes the rest
 6,7,s01-R3,Return,4,H,"readiness bridge: act out a paper collector's job and connect it to a ready workspace, then explain another job"
 1,2,s01-X1,Reopen,4,A,"one repair for the day 1 exit and the readiness look s01-R1: read three cards, stand for a question and sit for a statement, then turn one statement about a school bag into a question; a small group takes the rest in the sort"
-1,2,s01-X1b,Reopen,4,A,"one repair for the day 1 exit and the readiness look s01-R1: read three cards, stand for a question and sit for a statement, then turn one statement about a school bag into a question; a small group takes the rest in the sort"
+1,2,s01-X1b,Reopen,0,A,"one repair for the day 1 exit and the readiness look s01-R1: read three cards, stand for a question and sit for a statement, then turn one statement about a school bag into a question; a small group takes the rest in the sort"
 2,3,s01-X2,Return,4,F,a before card and an after card for a door; a small group takes the rest in the sort
 2,3,s01-X2b,Return,0,F,a before card and an after card for a door; a small group takes the rest in the sort
 3,4,s01-X3,Return,3,D,two invented groups of different ages doing one thing together
@@ -127,9 +127,9 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s04-E16,Reteach,1,O,mark the end of a term; item 4 group
 40,41,s04-E16b,Reteach,1,O,mark the end of a term; item 4 group
 44,45,s05-X44,Reopen,2,A,a tray of objects beside its drawing; say stands for
-44,45,s05-X44b,Reopen,2,A,a tray of objects beside its drawing; say stands for
+44,45,s05-X44b,Reopen,0,A,a tray of objects beside its drawing; say stands for
 44,45,s05-X44,Reopen,1,N,the same cup from the side and from above
-44,45,s05-X44b,Reopen,1,N,the same cup from the side and from above
+44,45,s05-X44b,Reopen,0,N,the same cup from the side and from above
 45,46,s05-X45,Retrieval,1,B,"one shape, two keys; trace symbol to key"
 46,47,s05-X46,Retrieval,0,S,"small group; paired views again, from the written repair card"
 46,47,s05-X46,Retrieval,0,R,small group; sort made by people and already there
@@ -147,9 +147,9 @@ from_day,to_day,what,where,minutes,error,note
 50,51,s05-X50,Reopen,1,D,a continent is a very large land area; our country is on one
 50,51,s05-X50,Reopen,1,E,"picture cards for river, lake and ocean"
 51,52,s05-X51,Return,2,J,where water is and whether to drink it
-51,52,s05-X51b,Return,2,J,where water is and whether to drink it
+51,52,s05-X51b,Return,0,J,where water is and whether to drink it
 51,52,s05-X51,Return,1,E,"river, lake, ocean and mountain cards"
-51,52,s05-X51b,Return,1,E,"river, lake, ocean and mountain cards"
+51,52,s05-X51b,Return,0,E,"river, lake, ocean and mountain cards"
 51,52,"label drawing, day 51",Return,1,,"the labeled drawing comes back; judged on three look-fors, not scored"
 52,53,s05-X52,Return,2,O,Pip's two-star map; one meaning for each symbol
 52,53,s05-X52,Return,1,P,the photograph beside the map
@@ -164,12 +164,12 @@ from_day,to_day,what,where,minutes,error,note
 54,55,s05-E17 s05-E18 s05-E19,Reteach,1,O,item 5 group; one meaning for each symbol; P goes to the same group
 54,55,s05-E20 s05-E21,Reteach,1,T,item 6 group; a claim joined to a source detail
 56,57,s06-X56,Return,4,A,"section 6.1 plan: repair A at the whole class, one new street picture"
-56,57,s06-X56b,Return,4,A,"section 6.1 plan: repair A at the whole class, one new street picture"
+56,57,s06-X56b,Return,0,A,"section 6.1 plan: repair A at the whole class, one new street picture"
 57,58,s06-X57,Return,3,H,read the speaker's words first; retry with a fresh greeting card
 57,58,s06-X57,Return,2,I,two bins; sort four new cards
 58,59,s06-X58,Return,5,B,"weather changes a coat, not a word; sort three new cards"
 59,60,s06-X59,Return,5,C,the Hazel Town cards again; a fresh town
-59,60,s06-X59b,Return,5,C,the Hazel Town cards again; a fresh town
+59,60,s06-X59b,Return,0,C,the Hazel Town cards again; a fresh town
 60,61,s06-X60,Return,2,F,a new calm line from the nation's page in our words
 60,61,s06-X60,Return,2,J,forced removal said plainly once; no picture
 60,61,s06-X60,Return,1,L,a new strip: what a count can show
@@ -177,7 +177,7 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s06-X61,Return,2,M,"a fresh card, a separate detail for each side"
 62,63,s06-X62,Return,5,D,find the detail behind a meaning; retry with a fresh symbol
 63,64,s06-X63,Return,5,K,a hope and not equal for all; sort three statements
-63,64,s06-X63b,Return,5,K,a hope and not equal for all; sort three statements
+63,64,s06-X63b,Return,0,K,a hope and not equal for all; sort three statements
 64,65,s06-X64,Return,3,C,"belonging is shared country, not sameness"
 64,65,s06-X64,Return,2,E,the choice line; a fresh case with no words said
 65,66,s06-X65,Return,5,D,"say the words, find the detail, say what it expresses; retry with a taught phrase"

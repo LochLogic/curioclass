@@ -13,7 +13,7 @@ Teacher only. Keep apart from cards-exits-3-5.md; never hand to children.
 
 ## Day 3
 
-- **X3** asks: Invented for practice: a cooking club. Mark: circle the picture that shows people doing a job together, people in matching shirts who do nothing together or members cooking together. Spoken: What could members get from belonging to the cooking club?
+- **X3** asks: Invented for practice: a cooking club. Mark: circle the picture that shows people doing a job together, people in matching shirts standing in a row or members cooking together. Spoken: What could members get from belonging to the cooking club?
   - Answer: Members cooking together. Help, friendship, learning or shared work.
   - Wrong: Matching shirts make the group. (error D, looking alike is taken for belonging)
   - Wrong: They all look the same. (error D, looking alike is taken for belonging)

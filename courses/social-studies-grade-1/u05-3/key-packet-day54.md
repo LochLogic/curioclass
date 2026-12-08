@@ -55,7 +55,7 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: People built a bridge and a town, and they farm the fields. The river, the lake and the mountain were already there.
   - Wrong: The river built the bridge. (error R, a human feature credited to a natural one)
   - Wrong: The lake made the town. (error R, a human feature credited to a natural one)
-- **E12** asks: On map B, circle Los Angeles, Washington, D.C., and our state capital (on the Chicago version, Chicago in place of Los Angeles). Spoken: How did you tell which place is our state capital?
+- **E12** asks: On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?
   - Answer: The labels and the key. B is a real locator, and its key says a star is a capital; our state capital is the starred place with that label.
   - Wrong: It is the biggest dot. (error G, size taken as the sign of a capital)
   - Wrong: It is the first city I saw. (error G, a choice with no key or label)
@@ -83,8 +83,8 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Answer: Our state government.
   - Wrong: The national government. (error Q, the national government taken for the state one)
   - Wrong: Our town government. (error Q, one level of government taken for another)
-- **E16** asks: Spoken: The reader points to the big-city dot and reads its caption: this city has more people than Washington, D.C. Is the biggest city always the capital? Use map B, or a state you know, to say why or why not.
-  - Answer: No. A capital is the city where the government is centered, and a bigger city in the same state may be a dot, not a star.
+- **E16** asks: Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not.
+  - Answer: No. A capital is the city where the government is centered, and a bigger city may not be the capital. In Oregon the capital is Salem, and Portland is the largest city.
   - Wrong: Yes, the biggest city is always the capital. (error G, size taken as the reason for a capital)
   - Wrong: It is the capital because it has the most people. (error G, size taken as the reason for a capital)
 - **E17** asks: The revised day 52 map is handed in. Spoken: Show the land and the water on your map, and tell which place you mapped.
