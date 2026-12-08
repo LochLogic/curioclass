@@ -35,7 +35,7 @@ Q1 four; Q2 four; Q3 four; Q4 three; Q5 two; Q6 three; Q7 three; Q8 six; Q9 one.
 Subletters separate asks within those allocations. Q8 selection and argument share one response.
 The historical source sheet prints separately. Prompts and response space fit two student sides.
 Read remaining context panels neutrally within their item allocation; never supply the reasoning.
-Students retrieve law effects, Georgia's year, and abolition effects from instruction.
+Students retrieve law effects, Georgia's place as last colony, and abolition effects from instruction.
 Withhold all assessment wording, sources and map layout until day 25.
 Mark after collection, about ninety minutes for thirty papers, an untested estimate.
 
