@@ -15,8 +15,8 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
 
 ## Day 88
 
-- **Q1** asks: Records B and D. Name one way the two nations differ.
-  - Answer: The Narragansett Indian Tribe is in Rhode Island; the Menominee Indian Tribe of Wisconsin is in Wisconsin.
+- **Q1** asks: Records A and B. Name one way the Narragansett differ from another nation of our region we studied.
+  - Answer: One accurate difference between two nations of our region, such as: the Narragansett homeland is around Narragansett Bay in Rhode Island (Record A), and the Penobscot Nation's homeland is along the Penobscot River in Maine (day 77). Each regional edition sets its own key.
   - Wrong: They are all alike. (error J, nations taken to be the same)
   - Wrong: Both are gone. (error K, nations taken to be gone)
 - **Q1b** asks: Record B. Who leads the Narragansett Indian Tribe today?

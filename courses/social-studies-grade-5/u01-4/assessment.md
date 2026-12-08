@@ -86,7 +86,7 @@ ________________________________________________
 
 ### s01-Q4d
 
-Circle one northern enslavement symbol on card 5.
+Circle one New England enslavement symbol on card 5.
 
 ________________________________________________
 

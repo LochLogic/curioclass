@@ -28,6 +28,6 @@ Exit day 10 is s01-X10a; assessment day 13 is s01-Q4a.
 
 <!-- end keys -->
 
-Match each number to the footprint in the student map. Massachusetts has two linked areas bearing one number. Do not count its Maine area as an extra colony. The open-circle labor mark belongs in the southern Massachusetts area, not Maine.
+Match each number to the footprint in the student map. Massachusetts has two linked areas bearing one number. Do not count its Maine area as an extra colony. Card 5 symbols: New England has oats, family, wage and bound term labor in the Maine area and the one New England open circle (enslaved labor) in the southern Massachusetts area, not Maine; Middle has wheat, family and wage labor in New York and wheat, bound term and enslaved labor in Pennsylvania; Southern has bound term labor in Maryland, tobacco and enslaved labor in Virginia, family and wage labor in North Carolina, rice and enslaved labor in South Carolina, and rice in Georgia. For s01-Q4d only the southern Massachusetts circle is right; a Pennsylvania, Virginia or South Carolina circle is outside New England.
 
 Source reference: s01-10-atlas. Original simplified drawings, no scan copied. These depict eastern areas only; western territorial claims and Native boundaries are not adjudicated.

@@ -39,8 +39,8 @@ Card A7. Port Y has a sheltered river mouth. Ships load at its quay. Net makers 
 Ask: Dossier A, Port X caption. Why did Port X grow around a harbor?
 Ask: Dossier A, Port Y caption. Why did Port Y grow around a harbor?
 
-Card A8. A simplified trade diagram, made up. Port M to Port N: tools. Port N to Port O: people carried by force and sold. Port O to Port M: tobacco grown by enslaved people.
-Ask: Trade diagram, made up. What happened to people on the Port N to Port O leg?
+Card A8. The Triangular Trade, a simplified network. The port names are made up: Port M in New England, Port N on the west coast of Africa, Port O on a Caribbean island. Port M to Port N: tools. Port N to Port O, across the Atlantic: enslaved Africans carried by force and sold. Port O to Port M: tobacco grown by enslaved people.
+Ask: The Triangular Trade diagram, port names made up. What happened to people on the Port N to Port O leg?
 
 Card A9. Company report card, real. Edward Waterhouse wrote this report in 1622 for the Virginia Company. It was written to defend the colony. It gives the colony's side, not the voice of every English person. In our words: before 1622, the colonists' houses stood open to Powhatan visitors. The visitors were welcomed at English tables. (Waterhouse, 1622, page 12.)
 Task 8 uses this card.

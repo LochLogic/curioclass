@@ -45,7 +45,7 @@ Summaries; Easton mediates leaders' complaints.
 | Virginia |
 
 
-New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco.
+New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco and rice.
 Tobacco must mature before frost.
 
 | Labor word bank |
@@ -62,5 +62,5 @@ Tobacco must mature before frost.
 | C. people held as property and forced to work without pay, for life |
 | D. workers paid money for each day or week of work |
 
-Open circle: enslaved labor. Symbols show presence.
+Map key. Crops: star, oats; plus, wheat; filled leaf, tobacco; three bars, rice. Labor: open square, family labor; open diamond, wage labor; open triangle, bound term labor; open circle, enslaved labor. Each region's footprints show its crops and all four labor symbols. Symbols show presence.
 

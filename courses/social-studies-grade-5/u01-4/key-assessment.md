@@ -50,9 +50,9 @@ Use record.md's one descriptive scale, no points.
 - **Q4c** asks: Match the four labor words to card 5's meanings.
   - Answer: Family=B; wage=D; bound term=A; enslaved=C.
   - Wrong: Term service and slavery were ordinary freely paid jobs. (error K, Anticipated pattern, diagnose only if expressed. Correct: Family=B; wage=D; bound term=A; enslaved=C)
-- **Q4d** asks: Circle one northern enslavement symbol on card 5.
-  - Answer: Circle the open-circle labor symbol in Massachusetts.
-  - Wrong: Slavery existed only in Southern colonies. (error G, Anticipated pattern, diagnose only if expressed. Correct: Circle the open-circle labor symbol in Massachusetts)
+- **Q4d** asks: Circle one New England enslavement symbol on card 5.
+  - Answer: Circle the open-circle enslaved-labor symbol in Massachusetts.
+  - Wrong: Slavery existed only in Southern colonies. (error G, Anticipated pattern, diagnose only if expressed. Correct: Circle the open-circle enslaved-labor symbol in Massachusetts)
 - **Q5** asks: Underline one detail per card, 1 and 2, answering our land question.
   - Answer: Card 1: conflicting communal/private practices; card 2: disputed documents.
   - Wrong: An unrelated detail proves the claim. (error H, Anticipated pattern, diagnose only if expressed. Correct: Card 1: conflicting communal/private practices; card 2: disputed documents)

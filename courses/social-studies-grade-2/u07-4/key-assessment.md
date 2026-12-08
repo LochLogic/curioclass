@@ -69,8 +69,8 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E18** asks: Say why one of your facts supports your claim.
   - Answer: A because that ties the fact to the claim.
   - Wrong: The page says there is a river. (error D, the fact repeated with no link to the claim)
-- **E19** asks: On the shared device, point to your own entry.
-  - Answer: The child's own scored entry: made on day 89 or 90 and checked on day 91, or, for a child whose first entry was made on day 91 (practice), their next entry.
+- **E19** asks: On the shared device, check your own entry: say right or show one thing to change.
+  - Answer: The child's own scored entry, checked by the child on the screen (own entry checked on the rotation sheet): made on day 89 or 90 and checked on day 91, or, for a child whose first entry was made on day 91 (practice), their next entry, made in a second short turn on day 92 before scoring.
   - Wrong: I watched Mo's screen. (error F, watching another child taken for a digital entry)
 
 <!-- end keys -->

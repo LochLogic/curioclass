@@ -37,7 +37,7 @@ The historical source sheet prints separately. Prompts and response space fit tw
 Read remaining context panels neutrally within their item allocation; never supply the reasoning.
 Students retrieve law effects, Georgia's place as last colony, and abolition effects from instruction.
 Withhold all assessment wording, sources and map layout until day 25.
-Mark after collection, about ninety minutes for thirty papers, an untested estimate.
+Mark after collection, about 120 minutes for thirty papers (about four minutes each), an untested estimate.
 
 Return E24 and assessment privately on 26. Identify one priority and retain other needs.
 Twenty repair minutes hold at most four five-minute adult groups; others use written cues.

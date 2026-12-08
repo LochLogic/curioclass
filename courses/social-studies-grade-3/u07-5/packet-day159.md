@@ -51,7 +51,7 @@ Q4. Name one thing you could do alone.
 
 Q4b. Name one thing a group could do.
 
-Q4c. Say each action's likely result, with a reason.
+Q4c. Write each action's likely result, with a reason.
 
 ## Packet E (a real local record from our town)
 

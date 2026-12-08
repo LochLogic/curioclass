@@ -46,8 +46,8 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
 - **Q6b** asks: Dossier A, Port Y caption. Why did Port Y grow around a harbor?
   - Answer: Its sheltered river mouth let ships load at its quay, and net makers and sellers worked there.
   - Wrong: The harbor alone made the town. (error W, water is taken to explain port growth by itself)
-- **Q7** asks: Trade diagram, made up. What happened to people on the Port N to Port O leg?
-  - Answer: Traders carried people by force and sold them at Port O.
+- **Q7** asks: The Triangular Trade diagram, port names made up. What happened to people on the Port N to Port O leg?
+  - Answer: Enslaved Africans were carried by force across the Atlantic and sold at Port O in the Caribbean.
   - Wrong: Everyone traveled by choice. (error T, all movement is taken to be voluntary)
 - **Q8** asks: Could the colonists and the Native nations have shared the land? Write a claim.
   - Answer: A claim that stays inside the evidence, such as sharing was tried before 1622 (A: colonists' houses stood open and Powhatan visitors were welcomed at English tables) but the land was later divided (B: the 1646 treaty line at the York River).
