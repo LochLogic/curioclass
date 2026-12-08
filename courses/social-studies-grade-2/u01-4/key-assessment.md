@@ -46,7 +46,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Wrong: Nothing; it is useless. (error K, throws out a map for every job)
   - Wrong: Nothing; it keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E9** asks: On the same cards, ask: What does the Peters map change about the world?
-  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on item 8, accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); item 8 carries that error.
+  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another. If the child circled Y as the Mercator map on item 7, accept the change Map X makes, read from that choice (lands near the top and bottom drawn too big); item 7 carries that error.
   - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
 - **E10** asks: On the same cards, ask: Which map helps you compare how big South America and Europe are?
   - Answer: The Peters map, because it keeps sizes.

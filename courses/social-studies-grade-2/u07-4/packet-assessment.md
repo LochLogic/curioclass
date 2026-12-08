@@ -27,7 +27,7 @@ Read the whole sheet aloud once, neutrally, a source strip first and then each s
 
 ## Sheet, item 2 (Page I only)
 
-Side 1 prints Page I beside these steps. Three supporting-question cards: "What land and water are here?" "What resources support people's work?" "How do people live today, and what varies?"
+Side 1 prints Page I and the three supporting-question cards beside these steps, so each child writes on their own cards: "What land and water are here?" "What resources support people's work?" "How do people live today, and what varies?"
 1. Underline two facts on Page I that answer two different cards.
 2. Write 1 beside the first fact you underlined, and write 1 on the supporting-question card that fact answers.
 3. Write 2 beside the second fact you underlined, and write 2 on the supporting-question card that fact answers.
@@ -40,8 +40,8 @@ Side 2 prints Page I and Postcard P again beside these steps, so the item 3 mark
 For our work question, "What resources support people's work?":
 1. Circle Page I or Postcard P.
 2. Mark who made the one you circled.
-3. Circle one heading or feature on Page I that helps.
-4. Underline two facts on Page I that answer the work question.
+3. Circle one heading or feature that helps on the one you circled.
+4. Underline two facts that answer the work question on the one you circled.
 
 ## Reflection (not scored)
 

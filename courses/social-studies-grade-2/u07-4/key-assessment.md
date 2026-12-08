@@ -48,11 +48,11 @@ Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand
 - **E11** asks: Mark who made the one you circled.
   - Answer: A mark on a maker in the circled source's strip. For Page I, Curio Class (it wrote the page) or Statistics Iceland (it made the two pages Curio Class wrote from); for Postcard P, Curio Class.
   - Wrong: The picture is pointed to. (error B, a picture taken for the maker)
-- **E12** asks: Circle one heading or feature on Page I that helps.
-  - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, the source strip, or the fish and boat illustration, which shows fishing work. The People today heading does not help with the work question.
+- **E12** asks: Circle one heading or feature that helps on the one you circled.
+  - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, the source strip, or the fish and boat illustration, which shows fishing work. The People today heading does not help with the work question. If the child circled Postcard P on item 10, also credit a child who says or shows that nothing on Postcard P helps, or who circles one of these on Page I; item 10 carries that error.
   - Wrong: The colors are circled. (error B, a color taken for a helping part)
-- **E13** asks: Underline two facts on Page I that answer the work question.
-  - Answer: On Page I, two of: people catch fish, others prepare fish for sale, Iceland sells fish products to other countries.
+- **E13** asks: Underline two facts that answer the work question on the one you circled.
+  - Answer: On Page I, two of: people catch fish, others prepare fish for sale, Iceland sells fish products to other countries. If the child circled Postcard P on item 10, also credit a child who says or shows that no fact on Postcard P answers the work question, or who underlines two of these on Page I; item 10 carries that error.
   - Wrong: The mountain line is underlined. (error B, an irrelevant fact)
 - **E14** asks: On your paper summary, point to your claim.
   - Answer: A claim that answers the big question, not a topic title.
