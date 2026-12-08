@@ -75,7 +75,7 @@ Component records use the existing dated line or constructed map, without anothe
   - Answer: Idaho; Boise at approximately 43.6 N, 116.2 W. State position follows the new political outline.
   - Wrong: A larger city replaces the capital. (error K, Predicted response; one error only. Shape: One regional state/capital record on an unseen multi-region outline)
 - **M1f** asks: Locate D.C. and both Caribbean territories.
-  - Answer: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); Puerto Rico and United States Virgin Islands in Caribbean inset.
+  - Answer: D.C. marked at the capital district between Maryland and Virginia, on the Potomac (accept a mark between Maryland and Virginia); in the Caribbean inset, Puerto Rico is dot 3 (the western dot) and the United States Virgin Islands dot 5 (the eastern dot). Labels swapped are not yet seen.
   - Wrong: D.C. is a state. (error M, Predicted response; one error only. Shape: Three-location district and Caribbean record on new outline)
 - **M1g** asks: Match the five Pacific names to their ocean dots.
   - Answer: 1: American Samoa; 7: Guam; 4: Northern Mariana Islands; 6: Midway Islands; 2: Wake Island.

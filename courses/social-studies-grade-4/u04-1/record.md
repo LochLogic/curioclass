@@ -62,7 +62,7 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-E4c, 1: Shared interval, different activities/places; overlap does not prove cause. | _____ | _____ | _____ |
 | s04-E5a, 1: Uses document metadata, not later printing or adapter. | _____ | _____ | _____ |
 | s04-E5b-audience, 1: Links a ruler to the words your authority; a name is not required. | _____ | _____ | _____ |
-| s04-E5b-purpose, 1: Links reporting or defending conquest or royal authority to an inside clue (towns submitted to your authority, or towns taken by force); does not credit asking for support. | _____ | _____ | _____ |
+| s04-E5b-purpose, 1: Links reporting or defending the conquest, or seeking the ruler's approval of it, to an inside clue (towns submitted to your authority, or towns taken by force); does not credit a request for troops, money or supplies. | _____ | _____ | _____ |
 | s04-E6a, 1: A defensible claim | _____ | _____ | _____ |
 | s04-E6a, 2: Reasons connect the claim to change and continuity | _____ | _____ | _____ |
 | s04-E6a, 3: Bounded wording. Source details are scored in E6c. | _____ | _____ | _____ |

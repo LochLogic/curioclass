@@ -193,7 +193,7 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
   - Answer: Texas declared independence from Mexico in 1836; joined United States in 1845.
   - Wrong: Both events happened in 1836. (error F, One predicted content diagnosis; equivalent supported wording accepted)
 - **E6-3** asks: Explain the war transfer and later southern strip, including their dates.
-  - Answer: Required: treaty 1848 transferred much of Arizona/New Mexico after the war; later southern strip 1853 or 1854 (Gadsden signed 1853, finalized 1854); either date earns credit. War years 1846 to 1848 are accepted, not required.
+  - Answer: Required: the 1848 treaty after the war transferred a large part of Mexico's northern lands (accept any correct description of that region, such as much of today's Southwest, California, or much of Arizona and New Mexico); later southern strip 1853 or 1854 (Gadsden signed 1853, finalized 1854); either date earns credit. War years 1846 to 1848 are accepted, not required.
   - Wrong: All Arizona and New Mexico came in 1836. (error F, One predicted content diagnosis; equivalent supported wording accepted)
 - **E7-1** asks: Locate California, Utah and Mexico's former part of Colorado on A.
   - Answer: California coast; Utah east of Nevada; only former Mexican portion of Colorado.

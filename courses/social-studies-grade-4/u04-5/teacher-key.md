@@ -176,7 +176,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: A ruler, from your authority.
   - Wrong: Today's students were the intended audience. (error H, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E5b-purpose** asks: Infer the letter's purpose using an inside clue.
-  - Answer: Reporting or defending conquest or royal authority, from the towns submitted to your authority or taken by force. It does not ask for support.
+  - Answer: Reporting or defending his conquest, or seeking the ruler's approval of it, from an inside clue (the towns submitted to your authority, or the towns taken by force). It does not ask for troops, money or supplies.
   - Wrong: The title alone proves purpose. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E6a** asks: Explain change and continuity in one paragraph, using E and G.
   - Answer: Voyages threatened Native control without ending Native community life. E reports Cortés taking towns by conquest. G describes Carlos Cerecedo Cruz assisting language-revitalization research today. These show coercive change alongside present Native agency.
