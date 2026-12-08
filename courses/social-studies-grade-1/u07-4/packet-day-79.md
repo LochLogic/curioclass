@@ -9,7 +9,7 @@ credit: ours
 
 Keep this packet closed and out of sight until day 79. None of it is taught before then. Cover every completed teaching example and every model in the room on day 79; only blank frames stay up. Read each item aloud once, without hints; every source is read aloud. Say aloud: "The people in the first three cards are made up. The sources A and B are about real places. The comparison cards are made up." Print "invented for practice" on the made-up cards. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Five groups of six are heard for three minutes a group during the paper minutes; a child not heard is heard on day 80.
 
-Printed per child: the six item sheets, with the wagon and motor pictures; each child marks their own.
+Printed per child: the six item sheets, with the wagon and motor pictures cut apart and a glue stick for the strip; each child marks their own.
 
 ## Source A: a book wagon (read aloud; credited to Kathryn Miller, NIST, March 20, 2024, in our words)
 
