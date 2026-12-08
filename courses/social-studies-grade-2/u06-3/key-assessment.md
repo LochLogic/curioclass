@@ -11,7 +11,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Card notes
 
-- Packet items: item 1 is E1 to E7, read after class from the retained day 75 round and the day 79 revised record (E5 and E6 from the day 75 record with any day 79 changes), with no day 80 minutes; item 2 is E8 to E10; item 3 is E11 to E20. E16 is scored from the day 80 box only. Read the community part of items 17 to 19 also from the revised day 79 explanation.
+- Packet items: item 1 is E1 to E7, read after class from the retained day 75 round and the day 79 revised record (E5 and E6 from the day 75 record with any day 79 changes; a child first heard later is read from that turn, and a child with no turn yet is not yet seen, not an error), with no day 80 minutes; item 2 is E8 to E10; item 3 is E11 to E20. E16 is scored from the day 80 box only. Read the community part of items 17 to 19 also from the revised day 79 explanation.
 - Memory M (E9 and E11 to E15): each child writes the item number beside each line they underline, so each underline is read for its own item.
 - Memory M is a Curio Class retelling of Mrs. L.'s memories in Victoria Langlois, Portrait of a Franco-American Grandmother, New Hampshire Federal Writers' Project, late 1930s, Library of Congress; each sentence is matched to the typescript (source 80E). Photograph P is Marion Post Wolcott's 1939 or 1940 photograph for the Farm Security Administration, Library of Congress (source 80F). The Oneida card is a summary from the Oneida Nation of Wisconsin's own pages (source to check).
 - Marking scale: shown, shown with help, not yet seen. Scores stay apart: each topic, the question, what it can tell, what it cannot, each element, each change, the claim.
