@@ -2635,3 +2635,36 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
 - 2026-12-08: all layer work goes serially up through the grades, lowest grade or band first, always.
 - 2026-12-08: the open issue workflow covers all work outside the four core subjects: every other subject runs as a
   course chain (`chain.ON`), with lazily made, serial layer issues (AGENTS.md, "Course chain").
+
+## 2026-12-08: open items close-out plan (Lemay, Desk cards q-closeout-1 to 5)
+
+The plan: https://claude.ai/artifact/SYFboEN6z6bXy68HnisVe2. Her answers, reconciled with the social studies sections
+card (q-ss-sections) the same day; where both asked, the social studies card's answer is the one applied.
+
+- Credits: name the base texts' creators (CC BY 4.0), with the full list in one place only, the right place for the
+  site's structure; the lead recommends where.
+- Approach pages for science and social studies (L27): write them, without reopening or adding issues to done work.
+- Students with disabilities, special education and far-below-grade (L54): take it up now, before section runs spread
+  to three more subjects; the lead drafts options first.
+- L166 and L167 move to a Roadmap ideas line and close; the Roadmap gets a fresh rewrite.
+- Codex draft days (L105, L127, L161) are retired as drafts: each grade's section run writes and reads its days fresh;
+  the drafts stay in git; L174, L175, L194, L195, L196 close with them.
+- Who writes days (L63, L147): Codex writes the four core subjects' days where its tokens allow; work never slows to
+  wait for tokens (Claude writes when Codex cannot). L147 closes.
+- The answer-key eyeball closes (social studies K to 5 run on built keys).
+- Issue #4 closes with a thank-you, reopened if Abi returns.
+- PC: remove the four disabled scheduled tasks; check the held worktrees and reports for needed work before removing
+  them (PC steps still need her typed OK in the PC thread).
+- Rescue branches: check each for value; delete if none; if unknown, wait and check again later.
+- The 16 "close now" items close. The 19 workable parked rows are worked serially, overdue reads first (L68, L104),
+  then L158 before non-core unit plans, then the rest. L52, L55 and L183 are done now unless there is a good reason
+  to wait. L89: she reads the row on its own Desk card (q-closeout-6).
+- John Smith map U5AK: public domain with the license noted; credit the Leventhal Center; any printed crop names the
+  1635 printing.
+- Grade 3 day 159 packet B: the 1873 Lewis Hayden portrait; a person confirms the date before print (a local PC session
+  if the cloud cannot).
+- Grade 2 day 91: a first digital entry on day 91 is practice and the child's next entry is scored; the two showing
+  circles run in turn, not at once on one device.
+- Grade 2 s01-E15/E17: the unit plan follows the keys (Colton, New York); new facts always replace old "unknowns".
+- World Geography I offline map tool: build it. It goes on the Roadmap with a detailed requirements issue; the
+  progression row's wording is switched when that issue closes.
