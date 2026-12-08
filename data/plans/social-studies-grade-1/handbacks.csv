@@ -92,7 +92,7 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s04-X32,Warm-up,2,Q,"two puppets: the loud one, then equal turns"
 32,33,s04-X32,Warm-up,2,R,"replay the scenery and costumes case, where talk found both"
 33,34,s04-X33,Warm-up,2,A,"sort four cards, person or thing"
-33,34,s04-X33,Warm-up,1,I,line up one mark each under two names
+33,34,s04-X33b,Warm-up,1,I,line up one mark each under two names
 34,35,s04-X34,Warm-up,2,B,re-run one covered box with six ballots
 34,35,s04-X34,Warm-up,2,J,two puppets say the pair of sentences
 35,36,s04-X35,Warm-up,2,M,match three office cards to three place cards

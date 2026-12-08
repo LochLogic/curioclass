@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 67 packet (withheld)
 
-Keep this packet closed and out of sight until day 67. None of it is taught before then. Cover every completed teaching example and every model in the room on day 67; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Willow Town is made up. The Sapporo and Singapore streets are drawings of places that are real. The symbols are real." Print "invented for practice" on the Willow Town record. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Five groups of six are heard for about three minutes a group in the working minutes of items 1, 2 and 4 and after the humming in item 5; items 3 and 6 are heard from the rotation, and a child not reached is heard first on day 68.
+Keep this packet closed and out of sight until day 67. None of it is taught before then. Cover every completed teaching example and every model in the room on day 67; only blank frames stay up. Read each item aloud; every source is read aloud. Say aloud: "Willow Town is made up. The Sapporo and Singapore streets are drawings of places that are real. The symbols are real." Print "invented for practice" on the Willow Town record. Plain black line drawing on white, thick lines, large print. Accept a point, a token, a drawing, dictation or familiar-language speech. Judge meaning and evidence, not drawing skill. Each child gives at most one spoken ask, and the record sheet names the child and the ask: item 6's ending (E16), one symbol from item 3 (E6b, E7, E8 or E9) or item 1's limit (E3b). Every other part is scored from the child's paper. Six children are heard in item 3's working minutes, and twenty-four in the working minutes of items 1, 2 and 4 and after the humming in item 5; a child not reached is heard first on day 68.
 
 ## Sources A and B: two streets (items 1 and 2)
 
@@ -17,9 +17,13 @@ Keep this packet closed and out of sight until day 67. None of it is taught befo
 
 **A globe view** with a key (a dot with a name is a city), a direction indicator labeled N pointing to the top of the page, and the dots Sapporo, Singapore and Nairobi. Tokens.
 
-**Item 1 (E1 to E3):** circle one thing in each picture that shows the weather; point to the words in A that tell about school lunch, then to the words in B that tell what we do not know about lunch there; for each picture, circle yes or no for "Does this one picture show how everyone in that city lives?" Spoken (one, chosen by the record sheet): see items.csv.
+**Language cards:** two cards, read aloud: "Japanese"; "English and Tamil".
 
-**Item 2 (E4, E5):** place a token on Sapporo and on Singapore; circle one cultural feature (made or learned) and one environmental feature (land, water, weather) in each picture. Spoken: which is farther north; how the weather might affect daily life.
+**Lunch cards for B:** three cards, read aloud: yes; no; the picture does not tell.
+
+**Item 1 (E1 to E3b):** on each picture, circle one thing that shows the weather, and box one thing people do or use there that the other picture does not show; draw a line from each street sign to its language card (E1). In A's caption, circle the line that tells about school lunch; in B's caption, circle the line that says what the picture does not tell; then, for B, circle one lunch card for "Do children in B eat a school lunch?" (E2). For each picture, circle yes or no for "Does this one picture show how everyone in that city lives?" (E3). All scored from paper. Spoken, only for the children the record sheet names: the E3b ask in items.csv.
+
+**Item 2 (E4, E5):** place a token on Sapporo and on Singapore; circle one cultural feature (made or learned) in each picture; using the north indicator, circle the name of the place that is farther north, Sapporo or Singapore (E4). Circle one environmental feature (land, water, weather) in each picture, then draw a line from it to one thing people wear, do or built because of it (E5). All scored from paper; no spoken ask.
 
 ## Item 3: four fresh symbol views (E6 to E9)
 
@@ -28,22 +32,22 @@ Keep this packet closed and out of sight until day 67. None of it is taught befo
 - **The White House at dusk.** The building with its lights on. Caption: "The White House at dusk with its lights on. The president's home and offices are inside." Under it, three meaning pictures to circle: the president's work, any house, a hotel. (62C)
 - **The Statue of Liberty with a ferry.** The statue with a ferry in front and a plaque on the base with the poem line: "I lift my lamp beside the golden door." Caption: "The Statue of Liberty with a ferry in front. The plaque has a line from the poem." (63A, 63B)
 
-Mark: on the flag, circle a detail that helps you know what it stands for; on the seal, circle the part that makes you think of peace; under the White House, circle one meaning picture; on the statue, circle the part that stands for freedom. Spoken (one symbol per child): the ask for that symbol in items.csv.
+Mark: on the flag, circle a detail that helps you know what it stands for; on the seal, circle the part that makes you think of peace; under the White House, circle one meaning picture; on the statue, circle the part that stands for freedom. Spoken, only for the children the record sheet names, one symbol a child: the ask for that symbol in items.csv.
 
 ## Item 4: a new seal view and phrase cards (E10, E11)
 
-A new seal view with the banner E pluribus unum, and the English phrase card "Out of many, one." The child points to the matching words on the seal. The whole Pledge read aloud once as a text (64A), and a phrase card "with liberty and justice for all". Meaning pictures: freedom and fair treatment; a flag; a song.
+A new seal view with the banner E pluribus unum, and the English phrase card "Out of many, one." The child points to the matching words on the seal (E10). Meaning pictures for the motto, to circle: many states and people joined as one country; a crowd all thinking the same thought; one state alone (E10b). The whole Pledge read aloud once as a text (64A), and a phrase card "with liberty and justice for all". Meaning pictures: freedom and fair treatment; a flag; a song. A yes and no card, read aloud: "Must someone say the Pledge to belong?" (E11). All scored from paper; no spoken ask.
 
 ## Item 5: two hummed passages (E12, E13)
 
-Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, kept covered while the tunes are hummed: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens. With only the titles showing, the adult hums one tune; each child puts a token on the title they hear, and the choice is recorded. The same for the second tune. Then both phrase cards are uncovered together: put each words card with its song.
+Title cards: "America the Beautiful"; "The Star-Spangled Banner". Phrase cards, kept covered while the tunes are hummed: "amber waves of grain" with a picture of fields; "our flag was still there" with a picture of a flag flying in the morning. Tokens. With only the titles showing, the adult hums one tune; each child puts a token on the title they hear, and the choice is recorded. The same for the second tune. Then both phrase cards are uncovered together: put each words card with its song. Two rows of meaning pictures to circle. For America the Beautiful (E12): the country's fields and land; a flag; people singing. For The Star-Spangled Banner, hummed again (E13b): a flag still flying in the morning after the night; a flag pinned on a wall as a decoration; a crowd singing. All scored from paper; no spoken ask.
 
 ## Item 6: Willow Town, a Constitution line and a seal view (E14 to E16)
 
 **Source C, the Willow Town record (invented, read aloud):** "In Willow Town, neighbors speak English, Spanish and Cherokee. Some were born here; others moved here. Some follow a religion; others do not. They use public roads and live under the United States Constitution. They mark national events in different ways." **A fresh Constitution line, read aloud (59A):** "The executive Power shall be vested in a President of the United States of America." In everyday words: the president leads the part of our government that carries out the country's laws. **A new seal view** with its banner.
 
-**Mark:** circle the detail that shows these neighbors are united; circle the detail that shows they are different; then, on four blank cards: one thing about how the neighbors can belong together and be different; two clues from the record, one they share and one way they differ; how "Out of many, one" fits the clues; an ending. A child may tell an adult what to write. **Spoken (one):** see items.csv.
+**Mark, scored from paper:** circle the detail that shows these neighbors are united (E14); circle the detail that shows they are different (E15); then, on four blank cards, draw or write: one thing about how the neighbors can belong together and be different; two clues from the record, one thing they share and one way they differ; how Out of many, one fits the clues; and an ending (E16). A child may tell an adult what to write. **Spoken, asked only of the children the record sheet names:** "Tell me your ending in your own words."
 
 ## Record sheet for day 67
 
-Six rows for each child, one cell a component (see the record sheet): item 1 (difference, custom, language clue, what is unknown, limit); item 2 (two tokens, two features, weather); item 3 (four symbols, each with meaning and evidence); item 4 (motto, Pledge, choice); item 5 (two tunes, two phrases, meaning); item 6 (claim, two details, symbol, closing). A mark left blank is "not yet seen" and is picked up on day 68.
+Six rows for each child, one cell a component (see the record sheet): item 1 (difference, custom, language clue, what is unknown, limit); item 2 (two tokens, two features, weather); item 3 (four symbols, each with meaning and evidence); item 4 (motto, Pledge, choice); item 5 (two tunes, two phrases, meaning); item 6 (claim, two details, symbol, closing). One more column names each child's one spoken ask, if any, and holds what was heard; a spoken look-for is recorded only for the child asked. A mark left blank is "not yet seen" and is picked up on day 68.

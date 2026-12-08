@@ -7,22 +7,26 @@ credit: ours
 ---
 # Day 9 check cards
 
-Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, about three minutes for each of the unit plan's items 1, 2, 4 and 5 (twelve minutes in all); children mark, circle, match or draw. Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, about three minutes for each of the unit plan's items 1, 2, 4 and 5 (twelve minutes in all); children mark, circle, match or draw, and every one of these items is scored from the child's paper, with no spoken ask (unit plan field 5: the only spoken part on day 9 is E8). Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
 
 ## Items E1 and E2: the school field day
 
 **Question (read aloud):** How can a group make a school field day work well?
 
 <!-- item: s01-E1 -->
-**E1:** Which part of social studies helps answer this question? Each child holds up one of the four subject cards (history, geography, civics, economics) and the teacher notes the card and the reason.
+**E1:** Mark: circle the subject picture that helps answer it (history, geography, civics or economics), then circle the idea card that subject would study (rules and roles, a map of the hall, old photographs, or prices).
+
+**Subject pictures:** history (a clock and an old photograph), geography (a globe), civics (people at a meeting), economics (coins). **Idea cards:** rules and roles (a rule card beside a helper badge); a map of the hall; old photographs; prices (a price tag).
 
 <!-- item: s01-E2 -->
-**E2:** Say two smaller questions. For each, what fact would we need? Show or say one of our five word cards that fits. Children draw or point to the picture cards below, then the teacher hears them.
+**E2:** Three picture question cards are read aloud: "Who sets out the cones?", "How do racers know when to start?" and "Is field day fun?" Mark: circle the two questions that help answer the big question. Beside each, draw the fact it needs and put one of our five word cards that fits.
 
-**Question cards (pictures for support):**
-1. A child beside a row of cones.
-2. A starting flag beside a row of runners.
-3. A ribbon beside a finish line.
+**Question cards (pictures, read aloud):**
+1. A child beside a row of cones: "Who sets out the cones?"
+2. A starting flag beside a row of runners: "How do racers know when to start?"
+3. A smiling child beside a heart: "Is field day fun?"
+
+**Word cards:** belong, rule, duty, role, goal.
 
 ## Items E4 to E8: the photograph and the invented park case
 
@@ -31,38 +35,40 @@ Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b,
 Before day 9 the teacher looks at the print and writes on the key the two actions the people in it show; the keys rest on the caption (volunteers take a close look on the trail) and on that look.
 
 <!-- item: s01-E4 -->
-**E4:** What does belonging to this group mean?
+**E4:** Mark: circle the picture card that shows what belonging to this group means: members looking closely at the trail together, or members who all look the same.
 
 <!-- item: s01-E4b -->
-**E4b:** What can members of this group gain?
+**E4b:** Mark: circle the picture card of what members of this group can gain: two members learning about a plant together, or an empty box.
 
 <!-- item: s01-E4c -->
-**E4c:** Suggest a useful rule for this group and say its reason.
+**E4c:** Mark: draw a useful rule for this group, then set it beside the purpose card that gives its reason: everyone can hear and learn, or the plants we keep stay safe.
 
 <!-- item: s01-E5 -->
-**E5:** Ask one question, by the route the room has. With the photograph: What two people do you see, what is each doing and how does each help? Or, with the caption alone: What are the volunteers doing together, and how could two people help each other do it?
+**E5:** Mark, by the route the room has: draw a line from each of two people in the photograph to the task card that tells how that person helps (shows a plant, looks closely to learn, or points out a plant to another). With the caption alone, draw two volunteers on the caption card and join each to a task card.
 
 **The invented park case (row 9B).** Read it aloud once for E6 and again for E7. Say first: "This is made up."
 
 A park has an area where tall weeds are crowding out the small plants. A park worker takes three volunteers, Ivy, Sam and Noor, to the area. The park worker checks which patch is safe to work in and gives each volunteer an area to start in. Ivy pulls the weeds. Sam and Noor put them in bags. They work until the patch is clear.
 
+**Park case cards:** pictures of the park worker, Ivy, Sam and Noor; task cards, each with a small picture: checks the patch is safe and gives each volunteer an area; pulls the weeds; puts the weeds in bags. Two volunteer cards: they pull the weeds and bag them; they stand and watch. Two patch pictures: the weeds still there; the patch clear. Two shared-task cards: clearing the weeds from the patch; going to the park.
+
 <!-- item: s01-E6 -->
-**E6:** What does the park worker add?
+**E6:** Mark: draw a line from the park worker to the task card that tells what the worker adds: checks the patch is safe and gives each volunteer an area, pulls the weeds, or puts the weeds in bags.
 
 <!-- item: s01-E6b -->
-**E6b:** What do the volunteers add?
+**E6b:** Mark: circle the card that tells what the volunteers add: they pull the weeds and bag them, or they stand and watch.
 
 <!-- item: s01-E6c -->
-**E6c:** Why do volunteers matter when they are not in charge?
+**E6c:** Mark: circle the picture of the patch if the volunteers had stayed home: the weeds still there, or the patch clear.
 
 <!-- item: s01-E7 -->
-**E7:** What task do they share?
+**E7:** Mark: circle the task they all share: clearing the weeds from the patch, or going to the park.
 
 <!-- item: s01-E7b -->
-**E7b:** Who assigns the areas and checks that it is safe?
+**E7b:** Mark: circle who assigns the areas and checks that it is safe: the park worker, Ivy, or Sam and Noor.
 
 <!-- item: s01-E7c -->
-**E7c:** What does each volunteer do?
+**E7c:** Mark: draw a line from Ivy, from Sam and from Noor to the task card that tells what each does: pulls the weeds, or puts the weeds in bags.
 
 ## E8: the claim
 

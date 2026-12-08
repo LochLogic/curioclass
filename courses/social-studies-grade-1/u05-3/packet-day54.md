@@ -17,9 +17,9 @@ Keep this packet closed and out of sight until day 54. None of it is taught befo
 
 ## Map B: the United States (real)
 
-**Picture:** an outline of the United States, a real map. A star on Washington, D.C., labeled. A star on the class's own state capital, labeled and checked on the state's government page. A dot on Los Angeles, labeled (if the class lives in California, use Chicago instead). The reader points to the big-city dot in use and says aloud: "This city has more people than Washington, D.C." A dot on one other city in the class's state, labeled and checked. A key: a star is a capital, a dot is another city. A direction indicator. The labels are read aloud; no child reads them.
+**Picture:** an outline of the United States, a real map. A star on Washington, D.C., labeled. A star on the class's own state capital, labeled and checked on the state's government page. A dot on New York City, labeled. No caption about how many people live in any city is printed or read. A dot on one other city in the class's state, labeled and checked. A key: a star is a capital, a dot is another city. A direction indicator. The labels are read aloud; no child reads them.
 
-**Items on map B:** item 3 (circle Los Angeles, Washington, D.C., and our state capital; on the Chicago version, circle Chicago, Washington, D.C., and our state capital; say how the capital was told from the other places); item 4 (circle the stars that are capitals; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; say whether the biggest city is always the capital).
+**Items on map B:** item 3 (On map B, circle New York City, Washington, D.C., and our state capital. Spoken: How did you tell which place is our state capital?); item 4 (circle the stars that are capitals; say why the starred places are capitals; say what government is centered in Washington, D.C.; say what government is centered in our state capital; Spoken: Is the biggest city in a state always its capital? Use a state you know, such as Oregon, to say why or why not.).
 
 ## Map C: the Reed region (invented)
 

@@ -19,7 +19,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** Two small scenes. One: a club at a table with a chess board and a ballot box with a name card. Two: a different club at a table with a calendar and a ballot box. Three choice cards, each with a circle: choosing the chair; choosing the meeting day; both.
 
-**Mark:** Circle the election. **Spoken:** "A club chair lets her friends vote two times each. What is the problem?"
+**Mark** (s04-X33, every child): Circle the election. **Spoken** (s04-X33b, the day's rotating six): "A club chair lets her friends vote two times each. What is the problem?"
 
 ## Day 34 exit card: the choir
 

@@ -20,14 +20,14 @@ s01-X8,The counter wears a badge.,,,H,a job title or badge in place of what the 
 s01-X8,He is the counter.,,,H,a title with no action
 s01-X10,Keep voices low.,,,I,a rule card with no reason
 s01-X10,Is it fun?,,,G,a question that needs no fact to find
-s01-E1,"History, because it is a long question.",,,F,a subject label with no idea that fits
-s01-E2,Is field day fun? Do I like it?,,,G,preference questions that need no supporting information
+s01-E1,Circles history and prices.,,,F,a subject label with no idea that fits
+s01-E2,Circles Is field day fun?,,,G,preference questions that need no supporting information
 s01-E3,My job is just wearing the helper badge.,,,H,a badge in place of what the duty does
-s01-E4,They all look the same.,,,D,appearance defines membership
-s01-E4c,Do whatever the boss says.,,,B,a rule with no purpose
-s01-E5,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
-s01-E6,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
-s01-E7b,The volunteers are the bosses.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
+s01-E4,Circles the members who all look the same.,,,D,appearance defines membership
+s01-E4c,Draws a boss pointing and sets it beside no purpose card.,,,B,a rule with no purpose
+s01-E5,Joins only the worker to a card and leaves the others with none.,,,C,the other members' contributions are left out
+s01-E6,Joins the worker to every card.,,,C,the other members' contributions are left out
+s01-E7b,Circles Sam and Noor.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
 s01-E8,Groups are good because I like them.,,,E,a preference with no detail from the sources
 s02-X11,Both wind pictures on one square.,,,A,both pictures placed on one date
 s02-X11,It is windy every day in November.,,,G,two noted dates are taken for every day
@@ -102,8 +102,8 @@ s03-E7,Says the partner's question again and gives no answer.,,,M,a question rep
 s04-X32,The loudest member picks.,,,Q,the loudest voice allowed to decide for everyone
 s04-X32,"They vote at once, because talking never helps.",,,R,talking taken never to end a disagreement
 s04-X33,Both are elections.,,,A,a vote on a matter taken for an election
-s04-X33,Friends should get extra votes.,,,I,extra votes for some voters
-s04-X33,It is fair if the chair is kind.,,,I,a kind chair taken to excuse unequal votes
+s04-X33b,Friends should get extra votes.,,,I,extra votes for some voters
+s04-X33b,It is fair if the chair is kind.,,,I,a kind chair taken to excuse unequal votes
 s04-X34,Private means nobody counts it.,,,B,private marking taken for a secret count
 s04-X34,"Say nothing, because disagreeing is not allowed.",,,J,accepting a result taken to forbid disagreement
 s04-X35,The governor is in charge of a city.,,,M,the governor placed over the wrong place
@@ -266,15 +266,15 @@ s06-X68,Circles a decoration.,,,D,a symbol taken for decoration
 s06-X68,Circles the river.,,,D,a symbol taken for the place it stands beside
 s06-X68b,They all greet the same.,,,C,belonging taken to need sameness
 s06-X68b,I like the bridge.,,,G,a preference taken for evidence
-s06-E1,Everyone in Japan lives in snow.,,,A,one picture taken to show a whole country
-s06-E1,Both signs are in the same language.,,,,two signs read as one: look at the writing again
-s06-E2,B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
+s06-E1,Circles the street sign as the weather.,,,I,something people learned taken for a natural feature
+s06-E1,Joins both signs to the same language card.,,,,two signs read as one: look at the writing again
+s06-E2,Circles no for B: B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
 s06-E3,Circles yes.,,,A,one picture taken to show everyone
 s06-E3,Everyone in Japan lives in snow and eats the same food.,,,A,one picture taken to show a whole country
-s06-E4,Japanese writing is weather.,,,I,something people learned taken for a natural feature
+s06-E4,Circles the rain in B as the cultural feature.,,,I,a weather feature taken for something people made
 s06-E4,Circles the snow as a cultural feature.,,,I,a weather feature taken for something people made
-s06-E4,Singapore is farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
-s06-E5,Snow makes everyone speak Japanese.,,,B,weather taken as the cause of a language
+s06-E4,Circles Singapore as farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
+s06-E5,Draws a line from the snow to the Japanese sign.,,,B,weather taken as the cause of a language
 s06-E5,Circles the sign as an environmental feature.,,,I,something people made taken for a natural feature
 s06-E6,The flag is a decoration.,,,D,a symbol taken for decoration
 s06-E6,The flag is cloth on a pole.,,,D,a name taken for the meaning
@@ -285,15 +285,17 @@ s06-E8,It is any white house.,,,D,a name taken for the meaning
 s06-E9,The statue proves everyone was welcomed.,,,K,an ideal of welcome taken for equal treatment
 s06-E9,The torch is just a light.,,,D,a name taken for the meaning
 s06-E10,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
-s06-E11,People who stay silent do not belong.,,,E,saying the Pledge taken for belonging
+s06-E10b,Circles the crowd all thinking the same thought.,,,C,belonging taken to need identical beliefs
+s06-E11,Circles yes: someone must say the Pledge to belong.,,,E,saying the Pledge taken for belonging
 s06-E11,Circles a song.,,,,"a phrase matched to the wrong picture: read the phrase card again, no letter"
-s06-E12,I recognize the tune but cannot explain the words.,,,D,recognition taken for meaning
-s06-E12,Both songs mean everyone must sing.,,,E,singing taken for belonging
+s06-E12,"Matches the tune and title, then circles the flag.",,,D,recognition taken for meaning
+s06-E12,Circles people singing.,,,E,singing taken for belonging
 s06-E13,I recognize the tune but cannot explain the words.,,,D,recognition taken for meaning
 s06-E13,The song just says flag.,,,D,a name given with no detail
-s06-E14,"They all speak English, so they belong.",,,C,belonging taken to need one language
-s06-E14,I like Willow Town.,,,G,a preference taken for evidence
-s06-E15,The Constitution alone shows both unity and diversity.,,,M,one detail taken to show both sides
+s06-E13b,Circles the flag pinned on a wall as a decoration.,,,D,a symbol taken for decoration
+s06-E14,Circles the languages as what unites them.,,,C,belonging taken to need one language
+s06-E14,Draws a heart for liking Willow Town and circles no detail.,,,G,a preference taken for evidence
+s06-E15,Circles the Constitution as what shows they are different.,,,M,one detail taken to show both sides
 s06-E16,"I like the picture, which proves my claim.",,,G,a preference taken for evidence
 s06-E16,The Constitution alone shows both unity and diversity.,,,M,one detail taken to show both sides
 s06-E16,"They all speak English, so they belong.",,,C,belonging taken to need sameness
