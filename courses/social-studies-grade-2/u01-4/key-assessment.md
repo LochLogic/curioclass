@@ -55,7 +55,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: It keeps sizes the same as on the globe, so the two lands can be compared fairly.
   - Wrong: Because it is the prettier map. (error N, chooses by looks, not by the job)
 - **E12** asks: On the same cards, ask: What is one thing the map you chose gets wrong?
-  - Answer: What the chosen map gets wrong: the Peters map stretches shapes. If the child chose the Mercator map on item 10, the Mercator answer (lands far from the middle drawn too big) is right here; item 10 carries that error.
+  - Answer: What the chosen map gets wrong: the Peters map stretches shapes. If the child chose the Mercator map on line 11 (s01-E10), the Mercator answer (lands far from the middle drawn too big) is right here; s01-E10 carries that error.
   - Wrong: Nothing; it is just right. (error G, takes a flat map as keeping everything the globe does)
 - **E13** asks: Scored on day 15 from the revised Familiar Place Map made on day 14, not asked again: look for a title, a usable key, a compass rose set by the wall north, a scale counted in whole paces, and features in their observed places.
   - Answer: A recognizable map of the room or school part with all four working parts and features where they were seen. The sheet has no rose box: the filled line North is the ______ wall, naming the room's real north wall, or a north arrow drawn on the map counts as the rose. Accessible participation counts equally.
