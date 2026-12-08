@@ -9,17 +9,104 @@ credit: ours
 
 Teacher only. Keep apart from packet-day54.md; never hand to children.
 
-## Key
+## Map C: the Reed region (invented)
 
-### Map C: the Reed region (invented)
+**Teacher note for map C.** With the arrow pointing right, north is the right edge. East is down the page and west is up the page; south is the left edge.
 
-**Teacher key for map C.** With the arrow pointing right, north is the right edge. East is down the page and west is up the page; south is the left edge.
+Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B) and E9 to E11 (map C); item 4 is E13 to E16; item 5 is E17 to E19; item 6 is E20 and E21.
 
-### Items 1 to 6, with the answer in each
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-1. **Item 1 (map C).** Circle Reed and the bridge. The double line stands for the bridge in the story; the grouped squares stand for the town; a single line is a road. Map C is a made-up region seen from above and made small, so it can be seen all at once; the squares stand for the buildings.
-2. **Item 2 (maps A and C and the relief).** Circle a continent (any of the seven named) and an ocean (any of the five named). A continent is a very large land area. An ocean is a huge connected body of salt water. On map C circle the river, the lake and the mountain; the river flows, here from the mountain toward the lake; the lake has land all around it; the mountain is very high land. A globe can show where people live: the city labeled on the globe view. On the relief, the fields, houses and pier are made by people; the hill, bay and woods were there. Map C tells that people built a bridge and a town and farm the fields.
-3. **Item 3 (maps B and C).** On map B: circle the big-city dot named in the prompt (Los Angeles or Chicago), Washington, D.C., and the class's capital; the labels and the key tell which is the capital. On map C: place a token on the lake; the mountain is west of the lake; north of Reed is the farmland; Reed is south of the fields; north was found with the indicator.
-4. **Item 4 (map B).** Circle the stars. A capital is a city where a state's or nation's government is centered. Washington, D.C. has the national government; the state capital has the state government. The biggest city is not always the capital; the starred city is where the government is centered.
-5. **Item 5.** The revised day 52 map, handed in. Look-fors: the park's land and water are where the photographs show; each symbol has one meaning in the key; north is shown; at least two places; a direction word is used for one place.
-6. **Item 6 (map C and its record).** Draw, write or dictate: a claim, a map detail, a record detail, a reason that links them and a closing. For example: food came along the road and across the bridge to Reed's market, and the record says more shops opened there; the bridge helped Reed be a place people go; that is one reason a town can grow. Other reasons from map C and its record meet if they join a map detail and a record detail. Spoken: one reason Reed became a place people go.
+## Day 54
+
+- **E1** asks: On map C, use the key to circle Reed town and the bridge.
+  - Answer: Reed is circled by its grouped squares and the bridge by its double line.
+  - Wrong: Every line on any map is a road. (error B, one line shape taken to mean the same on every map)
+  - Wrong: The double line is a road, like every line. (error B, a symbol read without this map's key)
+- **E1b** asks: On map C, with the key: Spoken: What does the double line stand for?
+  - Answer: The double line stands for the bridge in the story. The grouped squares stand for the town, and a single line stands for a road. The key says so on this map. Teacher note: ask 3 to 4 children.
+- **E2** asks: Spoken: What is map C a map of, and how is a map different from the real place?
+  - Answer: It is a map of a made-up region, seen from above and made small enough to see all at once. The squares stand for the town's buildings; they are not tiny buildings.
+  - Wrong: The squares are tiny real buildings. (error A, a symbol taken for the real thing)
+  - Wrong: The map is the place itself. (error A, the map taken to be the place)
+- **E3** asks: Mark: on map A, circle one continent. Spoken: What is a continent?
+  - Answer: A very large land area. For example, North America is a continent.
+  - Wrong: A continent is a country. (error D, a continent taken to be a country)
+  - Wrong: A continent is a state. (error D, a continent taken to be a political place)
+- **E4** asks: Mark: on map A, circle one ocean.
+  - Answer: A named ocean is circled.
+  - Wrong: An ocean is a big lake. (error E, an ocean taken for a lake)
+  - Wrong: An ocean is a river. (error E, an ocean taken for a river)
+- **E4b** asks: Spoken: What is an ocean?
+  - Answer: A huge connected body of salt water. Teacher note: ask 3 to 4 children.
+- **E5** asks: Mark: on map C, circle the river, the lake and the mountain. Spoken: How is the river different from the lake?
+  - Answer: The river flows, here from the mountain toward the lake. The lake is water with land all around it. The mountain is very high land.
+  - Wrong: The lake is a mountain. (error E, feature names taken as interchangeable)
+  - Wrong: The river and the lake are the same, both blue. (error E, two water features taken as one)
+- **E6** asks: Mark: on the globe views beside map A, circle the city that is labeled. Spoken: Can a globe show places where people live? Show one.
+  - Answer: Yes. A globe view can have a city labeled on it, and it also shows land and water.
+  - Wrong: A globe has no cities, only land and water. (error I, a globe taken to have no human places)
+  - Wrong: No, places where people live are only on flat maps. (error I, cities taken to belong only to flat maps)
+- **E7** asks: Look at the new paper relief model. Spoken: Think about the place this model shows. Point to one thing people built or planted, then to one part of nature that was already there.
+  - Answer: People made the pier, the houses and the fields. The hill, the bay and the woods were already there.
+  - Wrong: The fields grow by themselves, like the hill. (error R, what people made taken for what was already there)
+  - Wrong: People made the hill and the water. (error R, natural features taken for human ones)
+- **E8** asks: Spoken: What does map C tell about how people use this place?
+  - Answer: People built a bridge and a town, and they farm the fields. The river, the lake and the mountain were already there.
+  - Wrong: The river built the bridge. (error R, a human feature credited to a natural one)
+  - Wrong: The lake made the town. (error R, a human feature credited to a natural one)
+- **E12** asks: On map B, circle Los Angeles, Washington, D.C., and our state capital (on the Chicago version, Chicago in place of Los Angeles). Spoken: How did you tell which place is our state capital?
+  - Answer: The labels and the key. B is a real locator, and its key says a star is a capital; our state capital is the starred place with that label.
+  - Wrong: It is the biggest dot. (error G, size taken as the sign of a capital)
+  - Wrong: It is the first city I saw. (error G, a choice with no key or label)
+- **E9** asks: On map C, use its north indicator. Mark: place a token on the lake. Spoken: Which direction is the mountain from the lake?
+  - Answer: West. The indicator points toward the right edge of the page, so north is that way, and west is up the page where the mountain is.
+  - Wrong: North, because it is at the top of the page. (error C, north taken as the page top)
+  - Wrong: Up. (error C, a page direction in place of a cardinal direction)
+- **E10** asks: On map C. Mark: circle what lies north of Reed, the farmland or the lake. Spoken: How did you find north on map C?
+  - Answer: The farmland. The indicator on map C points toward the right edge of the page, so north is that way, and the farmland is on that side of Reed.
+  - Wrong: Circles the lake, because north is the top of the page. (error C, north taken as the page top)
+  - Wrong: North is always up. (error C, north taken as a page position)
+- **E11** asks: On map C. Spoken: Which direction is Reed from the fields?
+  - Answer: South. The fields are north of Reed, so Reed is south of the fields.
+  - Wrong: West, because Reed is on the left. (error C, a page side taken for a direction)
+  - Wrong: North, because Reed is at the top. (error C, north taken as the page top)
+- **E13** asks: Mark: on map B, circle the stars that are capitals. Spoken: Why are the starred places capitals?
+  - Answer: A capital is a city where a state's or a nation's government is centered. The stars mark those cities.
+  - Wrong: A capital is the government building. (error L, a capital taken to be a building)
+  - Wrong: A capital is a big house for the leader. (error L, a capital taken to be a building)
+- **E14** asks: Spoken: On map B, which government meets in Washington, D.C.?
+  - Answer: The national government, for the whole country.
+  - Wrong: Our state government. (error Q, a state government taken for the national one)
+  - Wrong: Washington, D.C. is a state. (error Q, a capital city taken for a state)
+- **E15** asks: Spoken: On map B, which government meets in our state capital?
+  - Answer: Our state government.
+  - Wrong: The national government. (error Q, the national government taken for the state one)
+  - Wrong: Our town government. (error Q, one level of government taken for another)
+- **E16** asks: Spoken: The reader points to the big-city dot and reads its caption: this city has more people than Washington, D.C. Is the biggest city always the capital? Use map B, or a state you know, to say why or why not.
+  - Answer: No. A capital is the city where the government is centered, and a bigger city in the same state may be a dot, not a star.
+  - Wrong: Yes, the biggest city is always the capital. (error G, size taken as the reason for a capital)
+  - Wrong: It is the capital because it has the most people. (error G, size taken as the reason for a capital)
+- **E17** asks: The revised day 52 map is handed in. Spoken: Show the land and the water on your map, and tell which place you mapped.
+  - Answer: The supplied park: its land and its water drawn where the photographs show them, with no water added.
+  - Wrong: I added a pond because parks have ponds. (error P, a feature added that the place does not show)
+  - Wrong: It is my favorite place, with no water. (error P, a drawing not checked against the photographs)
+- **E18** asks: The revised day 52 map. Spoken: Show your key and tell what one symbol means.
+  - Answer: A key box with each symbol and its meaning; one symbol, such as a wavy line, means the same thing everywhere on the map.
+  - Wrong: This star is the park here and a dog there. (error O, one symbol given two meanings)
+  - Wrong: These are just my favorite things. (error O, marks with no place or symbol meaning)
+- **E19** asks: The revised day 52 map. Spoken: Show where north is on your map, and tell one place that is east of another (if your map has no such pair, put a token east of one place and tell where you put it).
+  - Answer: North is the way the child's arrow points; any pair east by that arrow meets, including a token placed east of a named place.
+  - Wrong: North is the top of the paper. (error C, north taken as the page top)
+  - Wrong: The gate is on the right, so it is east. (error C, east taken from the page right)
+- **E20** asks: Using map C and its record, which says people brought food along the road and across this bridge to Reed's market, and more shops opened there, write, draw or dictate an answer to the question: Why did people build towns and cities where they did? Give a reason and a closing.
+  - Answer: A claim, a map detail, a record detail, a reason that links them and a closing. For example: Food came along the road and across the bridge to Reed's market, and the record says more shops opened there. The bridge helped Reed be a place people go. That is one reason a town can grow. Other defensible reasons from map C and its record meet.
+  - Wrong: Cities are there because cities are there. That is my reason. (error T, a claim repeated as its own reason)
+  - Wrong: Every city grew because of a bridge. (error U, one cause taken for every city)
+  - Wrong: Reed grew because people like shops. (error K, an opinion in place of a clue from the record)
+- **E21** asks: Using map C and its record, which says people brought food along the road and across this bridge to Reed's market, and more shops opened there. Spoken: What is one reason Reed became a place people go?
+  - Answer: Food was brought along the road and across the bridge to the market, and more shops opened there. The bridge and the road gave people a way to get to Reed. This is one reason, from this map and record.
+  - Wrong: The map shows a river, so Reed grew. (error F, a map clue taken alone as proof of why a place grew)
+  - Wrong: Reed grew because people like towns. (error K, an opinion in place of a clue)
+
+<!-- end keys -->
