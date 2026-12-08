@@ -159,3 +159,35 @@ the unit 4 day 88 fix and re-read, and day alignment, about 2.2M.
 
 1. Prep adds the two checks above (headings, exit-ticket ids) and a directions file with samples for real-record items.
 2. Layer-above fix jobs quote the days.csv goal and the unit plan line before changing what an item tests.
+
+## Social studies grade 4 (2026-12-08)
+
+Rounds until each unit's key read passed: u1 1, u3 1, u2 2, u7 3, u5 4, u6 4, u4 5 (grade 3: 2 to 4). Round 1 read all
+453 items; 415 passed cold. Units 1 and 3 passed cold, a first.
+
+Tokens (subagent, rounded): key loop about 2.7M (round 1 readers 0.8M, 4 reread rounds 0.95M, 4 fixer runs 0.6M, 2 page
+delta reads 0.3M); re-green after the loop about 0.95M (18 plan nodes by delta, 2 passes; one restore fix, one ctx read,
+two small rereads).
+
+### What cost rounds this time
+
+- **Setup faults readers found (about 40 item-reads):** a teacher-only page with no `audience: teacher` line was shown
+  to a reader (3 items exposed); read-aloud source contexts lived only on a teacher page, so 14 items needed a directions
+  file; a child's card named `exit-155-record.md` was refused as a teacher record; two exit cards that print their
+  answer by design needed the `choices` note; a heading "teacher-held" cut a child page. All are mechanical: prep should
+  catch them.
+- **Keys scoring beyond the stem** was again the main real fault (X74-2, P2, E2-4, X100-1, P38b-I, E6-3), with labels
+  or pictures that showed or hid an answer (pre-drawn bars on two grids, overlapping dot labels, unnamed dots).
+- **A fixer aligned down again.** The round 1 fixer removed the choice from s02-E2b to stop a giveaway and edited the
+  unit plan to match. The re-green unit read caught it against the days.csv goal and the choice went back, on a sheet
+  collected first. Quoting the plan line was not enough, because the fixer changed the plan too.
+- **One late find after a pass:** the round 4 reader noted pre-drawn bars on the day 78 grid outside its items; fixing
+  it reopened 20 items (one reread, all passed).
+
+### Recommended next (grade 5 onward, and the writing briefs)
+
+1. Prep checks as scripts (being added to the gate): teacher-only text needs `audience: teacher`; no child file named
+   like a record or key; no teacher words in child headings; exit-ticket ids are check items; held pages listed per unit.
+2. Key fixers may not edit a unit or section plan; a needed plan change goes to the lead with the days.csv goal quoted.
+3. Writers get the recurring-fault list (keys scoring only what the stem asks, one printed form per item, no answer in a
+   label or picture, per-child sheets) so fewer of these are written in the first place.
