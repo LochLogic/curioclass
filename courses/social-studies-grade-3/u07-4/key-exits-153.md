@@ -20,7 +20,7 @@ P153d is the Exit box on the card.
   - Wrong: A group poster will fix the whole problem. (error G, one action is taken to solve the whole problem)
 - **E153b** asks: Shade Card. Name one thing a group could do.
   - Answer: An action a group could take, such as many children signing one note asking the adults for shade.
-  - Wrong: The group will win because we want it. (error L, a wish is taken for a result)
+  - Wrong: I could stand in the shade by myself. (error x, one person alone is named, not a group)
 - **P153d** asks: Exit box. Shade Card: say a likely result of the group's action, and why.
   - Answer: A result joined to the action by a reason, such as children would wait out of the sun because a roof would block it.
   - Wrong: The group will win because we want it. (error L, a wish is taken for a result)

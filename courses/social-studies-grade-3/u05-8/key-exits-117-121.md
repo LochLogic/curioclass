@@ -13,8 +13,8 @@ Teacher only. Keep apart from cards-exits-117-119.md. Marking: shown, shown with
 
 ## Day 117
 
-- **E117** asks: Inquiry Link Card. For each source, write its maker and how it helps answer the big question.
-  - Answer: Source 1, the garden club's chart: the garden has four beds. Source 2, the Cho family's note: each family needs two beds. Together they show both families fit, so they could share.
+- **E117** asks: Inquiry Link Card. The supporting question asks how many beds each family needs. How does its answer help answer the big question?
+  - Answer: Each family needs two beds and the garden has four, so the answer shows both families fit and could share.
   - Wrong: It does not connect; it is just a fact. (error AH, the answer is not linked to the big question)
   - Wrong: It helps because it has words. (error AH, the answer is not linked to the big question)
 

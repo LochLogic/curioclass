@@ -52,7 +52,7 @@ For E141, any reason that belongs to someone else counts. For E145b, "for a fact
 ## Day 145
 
 - **E145** asks: Lena and Joel Cards. Which card shows a move that was chosen?
-  - Answer: Joel's card. His family took a train for a factory job. Lena was made to leave and was not allowed to go.
+  - Answer: Joel's card. His family took a train for a factory job; Lena was made to work and not allowed to leave.
   - Wrong: Lena's card, because she came to work. (error B, a forced move is taken to be a choice)
 - **E145b** asks: Lena and Joel Cards. Write why Joel's family moved to the city.
   - Answer: A factory there was hiring, so they moved for work; nobody forced them.

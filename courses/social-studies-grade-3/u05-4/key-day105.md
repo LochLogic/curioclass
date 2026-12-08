@@ -31,7 +31,7 @@ Records each prompt is scored from: M4 and M4b, the revised day 95 and day 96 re
 - **M2b** asks: Voyage Card. Give one reason Europeans sailed west.
   - Answer: To trade, to gain wealth or land, or for religious aims.
   - Wrong: The land was empty, so they went. (error Z, the land is taken to be empty before Europeans came)
-  - Wrong: To see the sea. (error x, a reason not given by the card)
+  - Wrong: To see the sea. (error x, a reason none of the four taught reasons covers)
 - **M3** asks: Champlain sailed from France in 1608 to Quebec. Trace his route with arrows.
   - Answer: Arrows cross the Atlantic westward, then follow the St. Lawrence River to Quebec.
   - Wrong: Arrows from Quebec back to France. (error B, the route runs the wrong way across the water)
@@ -47,10 +47,10 @@ Records each prompt is scored from: M4 and M4b, the revised day 95 and day 96 re
   - Wrong: Everyone had one reason. (error AF, all passengers are taken to share one reason)
   - Wrong: Every colonist was a Pilgrim. (error M, every colonist is taken to be a Pilgrim)
 - **M5b** asks: Day 103 record, revised. Name two Native nations that each have a history of their own.
-  - Answer: Scored from the work handed in, or asked and recorded if the folder has no place for it: any two nations named in this unit, such as the Wampanoag and the Abenaki.
+  - Answer: Scored from the day 104 cue answer on the day 103 record: any two nations named in this unit, such as the Wampanoag and the Abenaki.
   - Wrong: Native nations all have one history. (error L, distinct nations are taken to share one experience)
 - **M6** asks: Day 101 record, revised. Whom did the Compact not govern?
-  - Answer: Scored from the work handed in, or asked and recorded if the folder does not show it: the Wampanoag or another Native nation, who did not sign.
+  - Answer: Scored from the day 104 cue answer on the day 101 record: the Wampanoag or another Native nation, who did not sign.
   - Wrong: It governed everyone, Native nations too. (error E, the Compact is taken to govern everyone in the land)
 - **M7** asks: Day 102 record, revised. Name one hardship that a group of people faced.
   - Answer: Scored from the work handed in: any hardship in the day 102 record with the people who faced it, such as sickness and the women or children who nursed, or the Dunn family having too little flour.

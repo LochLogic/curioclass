@@ -22,7 +22,7 @@ On day 85, neither record proves why more boats came.
   - Wrong: They shared names long ago, and that is all. (error O, a contribution taken to be past only)
 - **E83b** asks: Contribution Card. Name the source that shows it.
   - Answer: The Penobscot Nation's own curriculum page.
-  - Wrong: A book. (error G, no source named from the card)
+  - Wrong: A book. (error x, no source named from the card)
 
 ## Day 84
 
@@ -31,7 +31,7 @@ On day 85, neither record proves why more boats came.
   - Wrong: It is a department of the town or state. (error F, a tribal government taken for a town department)
 - **E84b** asks: Eastern Band Notice. How do the Eastern Band and North Carolina's state government work with each other?
   - Answer: They are separate governments that meet and speak with each other; the tribe's leaders speak for their own people, government to government.
-  - Wrong: Yes, a law changed. (error x, a claim the notice does not support)
+  - Wrong: The tribe is part of the state government. (error F, a tribal government taken as part of the state government)
 
 ## Day 85
 

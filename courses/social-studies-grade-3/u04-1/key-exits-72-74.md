@@ -28,7 +28,7 @@ The day 72 card is saved and revised on day 87. On day 73 the answer is marked o
 
 - **E73** asks: Meeting Records Card, invented. For "Who came?", which record is primary?
   - Answer: Record 1, the drawing made at the meeting.
-  - Wrong: Record 2, the history. (error x, the later history chosen as primary)
+  - Wrong: Record 2, the history. (error D, the later history taken as primary for every question)
 - **E73b** asks: Meeting Records Card. Why is that record primary?
   - Answer: It was made at the meeting by a person who was there.
   - Wrong: Because it is older. (error D, age taken as the reason for primary)

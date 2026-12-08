@@ -17,7 +17,7 @@ Card note: on the E150 card, the 1912 detail and the museum are Source 1, not So
 
 - **E150** asks: Source Pair Card. Write the detail from Source 2 and name its maker.
   - Answer: In 1930 her bakery fed families for free; the Elm Street News made it.
-  - Wrong: Yes, they are two pages. (error I, pages are counted as sources whatever their maker)
+  - Wrong: 1912, she opened a bakery; the town museum. (error x, the detail and maker are taken from Source 1, not Source 2)
 
 ## Day 151
 

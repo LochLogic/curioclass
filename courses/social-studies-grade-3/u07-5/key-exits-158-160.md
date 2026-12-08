@@ -32,6 +32,6 @@ For E158b, a so line is one such added line.
   - Wrong: The library proves everyone rode the bus. (error D, one record is taken as everyone's experience)
 - **E160c** asks: Bus Card. What evidence is needed before calling the route a cause?
   - Answer: Route records and library records, such as who rode and who visited.
-  - Wrong: The stop proves the route caused it. (error M, an overlap is taken as proof of cause)
+  - Wrong: The stop proves the route caused it. (error x, an overlap is taken as proof of cause; no register letter fits)
 
 <!-- end keys -->

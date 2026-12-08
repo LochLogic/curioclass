@@ -27,11 +27,11 @@ Card notes: on the E114b route, the other way is wrong. At Reed Harbor the map s
 ## Day 114
 
 - **E114** asks: Route Card. Who grew the indigo on Isle Corra?
-  - Answer: Enslaved people.
+  - Answer: Enslaved people, or people held there by force and never paid.
   - Wrong: Paid workers who chose the job. (error T, all movement and work are taken to be voluntary)
 - **E114b** asks: Route Card. Where did the ship carry the indigo, from where to where?
   - Answer: From Isle Corra across the sea to the port of Bristow.
-  - Wrong: They chose to. (error T, all movement and work are taken to be voluntary)
+  - Wrong: From Bristow to Isle Corra. (error B, the route is read the wrong way across the water)
 
 ## Day 115
 
@@ -46,7 +46,7 @@ Card notes: on the E114b route, the other way is wrong. At Reed Harbor the map s
 
 - **E116** asks: Route Card. Write where the sugar sailed from and where it went.
   - Answer: The sugar sailed from Fennick Island north to Marlow Quay.
-  - Wrong: The shore alone explains it. (error W, geography is taken to explain a port by itself)
-  - Wrong: Because it was near water. (error W, geography is taken to explain a port by itself)
+  - Wrong: From Marlow Quay to Fennick Island. (error B, the arrow is read backward)
+  - Wrong: From Marlow Quay to Fennick Island, with the cloth. (error x, the cloth arrow is read for the sugar)
 
 <!-- end keys -->

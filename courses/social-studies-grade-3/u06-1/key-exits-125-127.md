@@ -23,7 +23,7 @@ Card note: on the E126b strip, 1774 sits four centimeters after the 1770 mark.
 ## Day 126
 
 - **E126** asks: Harbor Card. How might this help explain why they declared independence?
-  - Answer: It added to their sense of unfair treatment, so they wanted a government of their own with a say.
+  - Answer: It added to their sense of unfair treatment, so they wanted to separate and govern themselves, with a say in their own government.
   - Wrong: They wanted no government at all. (error C, independence is taken to mean rejecting every government)
 - **E126b** asks: Strip Card. Mark 1774 where it belongs on your strip.
   - Answer: Between 1770 and 1780, nearer 1770, two years before the 1776 card.

@@ -17,7 +17,7 @@ Note on A: Boston stands on a harbor. Ships carried cod and grain out and brough
 
 Q2. How did the state's reach then differ from today's outline?
 
-Q2b. Note on A. Why did Boston grow where it did?
+Q2b. Note on A. Why did Springfield grow where it did?
 
 ## Card B (an original summary)
 
@@ -53,7 +53,7 @@ Q5. Write a claim: who has made our community what it is?
 
 Q5b. Name one detail from E that supports your claim.
 
-Q5c. Card C. Name one detail from the interview that supports your claim.
+Q5c. Our interview or the nation's page. Name one detail for your claim.
 
 Q5d. Explain how your two details support your claim.
 

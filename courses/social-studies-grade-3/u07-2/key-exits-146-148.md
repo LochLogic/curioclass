@@ -20,7 +20,7 @@ For E146b, a yes or no question such as "Did you skate?" is not yet an open ques
   - Wrong: In 2015, because that is the date. (error N, the recording date is taken as the date remembered)
 - **E146b** asks: Interview Dates Card. Write one open question to ask her next about the pond.
   - Answer: An open question about her memory, not a yes or no one, such as "What was skating on the pond like?"
-  - Wrong: Yes, every child skated there. (error D, one memory is taken to be everyone's)
+  - Wrong: Did you skate on the pond? (error x, a yes or no question, not an open one)
 
 ## Day 147
 
@@ -38,6 +38,6 @@ For E146b, a yes or no question such as "Did you skate?" is not yet an open ques
   - Wrong: 1905 to 1950. (error K, the two bands are merged into one long run)
 - **E148b** asks: Strip Card. Write one thing that changed and one that stayed.
   - Answer: Changed: horse trams gave way to electric trams. Stayed: trams ran the whole time.
-  - Wrong: Yes, the electric tram took its place. (error K, a new development is taken to end the older one at once)
+  - Wrong: Nothing changed; the trams were the same. (error x, no change is named; the same kind of thing is taken to mean nothing changed)
 
 <!-- end keys -->

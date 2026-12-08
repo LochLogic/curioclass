@@ -14,7 +14,7 @@ hold no exact copy, so a person checks those by hand.
         of the old text in the course's .md files (courses/<course>/ and docs/courses/<course>/)
     python -X utf8 scripts/itemcopy.py --self-test
 
-The old text must be long enough to be unambiguous (12 characters or more); a shorter field is changed in
+The old text must be long enough to be unambiguous (30 characters or more; 2026-12-08: short phrases such as "enslaved people" were rewritten in unrelated pages); a shorter field is changed in
 items.csv only and its copies are listed for a person. Copies in CSV files other than items.csv are never edited.
 """
 import csv
@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN = 12
+MIN = 30
 
 
 def items_path(course):

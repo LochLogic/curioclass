@@ -45,7 +45,7 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
   - Wrong: Corn and beans, from every nation. (error G, contributions treated as belonging to every nation with no source)
 - **Q5b** asks: Whose website tells about the tutoring, counseling and workshops?
   - Answer: The Narragansett Indian Tribe's website. Accept "the tribe's own website" when the child has named the tribe.
-  - Wrong: A book. (error G, no source named from the packet)
+  - Wrong: A book. (error x, no source named from the packet)
 - **Q6** asks: Record C. Where does the sugar camp stand?
   - Answer: Between the maple trees and the creek.
   - Wrong: Far inland. (error x, a place the record does not give)

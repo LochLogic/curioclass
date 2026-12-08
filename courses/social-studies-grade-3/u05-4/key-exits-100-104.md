@@ -14,7 +14,7 @@ Teacher only. Keep apart from cards-exits-100-104.md. Marking: shown, shown with
 ## Day 100
 
 - **E100** asks: Passenger Comparison, invented. Why did Ann cross?
-  - Answer: To worship in her church's own way, apart from the Church of England.
+  - Answer: To worship in her church's own way, apart from the Church of England, or to start over where her church could pray in its own way.
   - Wrong: Everyone crossed for the same reason. (error AF, all passengers are taken to share one reason)
 - **E100b** asks: Passenger Comparison. Why was Bo not a Pilgrim?
   - Answer: Bo belonged to a different church; he crossed to work on the ship, not with Ann's church group.

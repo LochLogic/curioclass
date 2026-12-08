@@ -40,10 +40,10 @@ Card notes (what the cards show, not answers): on the Job Card, Tali decides cas
 
 - **E30** asks: Our district's ____ sets school policy, while its ____ leads daily work.
   - Answer: Use the local record's titles for the governing body and the daily operations leader.
-  - Wrong: Rex is on it. (error A, a building leader taken for a committee member)
+  - Wrong: Our principal sets policy for every school. (error A, a building leader taken for the body that sets policy)
 - **E30b** asks: Who chooses each board? Our district ____ / Elected board ____ / Appointed board ____.
   - Answer: Use the local record for the first answer. Voters elect one board, and the named authority appoints the other.
-  - Wrong: Rex is the superintendent. (error A, a building leader taken for the superintendent)
+  - Wrong: Voters choose all three boards. (error A, one way of choosing taken for every board)
   - Wrong: The committee runs the buses each day. (error A, policy taken for daily running)
 
 ## Day 31

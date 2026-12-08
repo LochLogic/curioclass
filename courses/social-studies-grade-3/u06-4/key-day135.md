@@ -38,8 +38,8 @@ Teacher only. Keep apart from packet-day135.md. Score each item once: 2 when eve
 - **Q2d** asks: Packet C. Who could usually vote then?
   - Answer: White men over 21 who owned property; each state set its own rules.
   - Wrong: All citizens could vote. (error D, citizenship and voting are taken to be the same)
-- **Q2e** asks: Packet C. How was New Jersey different until 1807?
-  - Answer: Some women and free Black men who met the property rules voted until 1807.
+- **Q2e** asks: Packet C. Which two of the four cases could vote in New Jersey then?
+  - Answer: Lydia and Samuel. Each met New Jersey's property and residence rules before 1807; the enslaved man could not vote, and the nation's own elections are a separate question.
   - Wrong: No woman ever voted. (error J, the New Jersey exception is erased)
 - **Q3** asks: Packet D. Name a civic virtue the petitioners showed.
   - Answer: Courage, perseverance, or working together for others: asking officials to correct an injustice.
@@ -51,7 +51,7 @@ Teacher only. Keep apart from packet-day135.md. Score each item once: 2 when eve
   - Answer: The President, who carries out the laws (Article II).
   - Wrong: Congress, because it makes laws. (error x, the lawmaking part taken for the one that carries out the laws)
 - **Q4b** asks: Pinewood card and B. Name one way the two plans differ.
-  - Answer: Pinewood has a Governor; B has a President. Or a state plan versus the country's plan.
+  - Answer: Any difference the two texts show: Pinewood has a Governor and B a President; one is a state plan and one the country's; Pinewood has one House of Delegates; B lists the right to petition.
   - Wrong: The Declaration made both plans. (error P, the Declaration is taken to have created the plans)
 - **Q5** asks: Write a claim: what does consent of the governed mean?
   - Answer: Consent means people have a voice in how they are governed.

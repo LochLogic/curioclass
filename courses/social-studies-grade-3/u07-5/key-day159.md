@@ -28,8 +28,8 @@ Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, n
   - Answer: In 1784 the state also included the District of Maine, which is a separate state today.
   - Wrong: The state always had today's outline. (error Q, a past outline is taken to be today's)
   - Wrong: The map shows only today's outline. (error C, a past map's extent is not read from its date)
-- **Q2b** asks: Note on A. Why did Boston grow where it did?
-  - Answer: It stands on a harbor, and trade came by ship: cod and grain out, sugar and molasses in.
+- **Q2b** asks: Note on A. Why did Springfield grow where it did?
+  - Answer: It stands on a major river, nearby streams gave water power, and the armory set there in 1794 drew skilled workers to make muskets.
   - Wrong: Because it has water. (error O, water is taken to explain growth alone)
 - **Q3** asks: Cards B and C. Ask one question about what a person did to change lives.
   - Answer: A question about the person's action or change, such as how Hayden's help changed what people seeking freedom could do.
@@ -48,11 +48,11 @@ Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, n
 - **Q5b** asks: Packet E. Name one detail from E that supports your claim.
   - Answer: A detail taken from E.
   - Wrong: E is a source. (error I, a source title is taken as a detail)
-- **Q5c** asks: Card C. Name one detail from the interview that supports your claim.
-  - Answer: A detail taken from card C, such as the synagogue now being a parking lot.
+- **Q5c** asks: Our interview or the nation's page. Name one detail for your claim.
+  - Answer: A detail from the class's Local Interview or Local Nation Account that fits the claim.
   - Wrong: The interview is my source. (error I, a source title is taken as a detail)
 - **Q5d** asks: Explain how your two details support your claim.
-  - Answer: The two details linked to the claim by a reason.
+  - Answer: The two details linked to the claim by a reason: people beyond one founder, such as workers or the nation, made the community.
   - Wrong: They are in the packets. (error I, source titles and no reasoning)
 - **R1** asks: Day 141 explanation, revised. Why would someone else use the answer? Name them.
   - Answer: Scored from the work handed in: a named person beyond the class and a reason.

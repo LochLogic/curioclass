@@ -183,8 +183,8 @@ s02-E29,Marit is the mayor.,,,B,a mayor-led model taken for every town
 s02-E29,Ezra is the manager.,,,A,the two jobs not told apart
 s02-E29b,She votes on town laws.,,,A,the manager given the council job
 s02-E29b,Both of them make the laws.,,,A,the two jobs not told apart
-s02-E30,Rex is on it.,,,A,a building leader taken for a committee member
-s02-E30b,Rex is the superintendent.,,,A,a building leader taken for the superintendent
+s02-E30,Our principal sets policy for every school.,,,A,a building leader taken for the body that sets policy
+s02-E30b,Voters choose all three boards.,,,A,one way of choosing taken for every board
 s02-E30b,The committee runs the buses each day.,,,A,policy taken for daily running
 s02-E31,The state spent it.,,,x,collector and spender not told apart
 s02-E31b,"Nothing, the government has its own money.",,,C,provision taken to cost nothing
@@ -559,7 +559,7 @@ s04-P73a,The pots made them.,,,x,an answer that misses the point of the item (no
 s04-P73b,Next week.,,,x,an answer that misses the point of the item (no register letter fits)
 s04-P73c,Whose seeds sprouted.,,,x,a detail neither record gives
 s04-P73d,Is it pretty?,,,Q,"a question about looks alone, not about the past"
-s04-E73,"Record 2, the history.",,,x,the later history chosen as primary
+s04-E73,"Record 2, the history.",,,D,the later history taken as primary for every question
 s04-E73b,Because it is older.,,,D,age taken as the reason for primary
 s04-E73b,Because it must be right.,,,M,primary taken to mean always true
 s04-P74e,Which card is prettiest?,,,Q,a question about looks alone
@@ -627,13 +627,13 @@ s04-P83f,I like it.,,,x,an answer that misses the point of the item (no register
 s04-E83,All nations shared the same things.,,,G,contributions treated as belonging to every nation
 s04-E83,"Native peoples shared nothing, so no source.",,,U,contributions denied
 s04-E83,"They shared names long ago, and that is all.",,,O,a contribution taken to be past only
-s04-E83b,A book.,,,G,no source named from the card
+s04-E83b,A book.,,,x,no source named from the card
 s04-P84a,A club that a town runs.,,,F,a tribal government taken for a club or town department
 s04-P84b,A town manager.,,,F,a tribal government taken for a town department
 s04-P84c,Only the town.,,,F,a tribal government taken for a town department
 s04-P84d,It is a department of the town.,,,F,a tribal government taken for a town department
 s04-E84,It is a department of the town or state.,,,F,a tribal government taken for a town department
-s04-E84b,"Yes, a law changed.",,,x,a claim the notice does not support
+s04-E84b,The tribe is part of the state government.,,,F,a tribal government taken as part of the state government
 s04-P85a,Which page is prettier?,,,Q,a question about looks alone
 s04-P85b,"Two copies agree, so it is proved.",,,x,two copies of one account taken for independent confirmation
 s04-P85c,They tell the same.,,,x,an answer that misses the point of the item (no register letter fits)
@@ -673,7 +673,7 @@ s04-Q4b,There is a creek.,,,L,a feature listed with no activity
 s04-Q4b,Only the creek decided.,,,C,the feature alone taken to decide the place
 s04-Q5,Native peoples gave nothing useful.,,,U,contributions denied
 s04-Q5,"Corn and beans, from every nation.",,,G,contributions treated as belonging to every nation with no source
-s04-Q5b,A book.,,,G,no source named from the packet
+s04-Q5b,A book.,,,x,no source named from the packet
 s04-Q6,Far inland.,,,x,a place the record does not give
 s04-Q6b,There is a creek.,,,L,resources listed with no explanation
 s04-Q6b,The creek alone decided.,,,C,the feature alone taken to decide the place
@@ -702,7 +702,7 @@ s04-F89h,The river alone decided it.,,,C,the feature alone taken to decide the p
 s04-F89h,There is a river.,,,L,a feature listed with no explanation
 s04-F89i,Native peoples gave no useful knowledge.,,,U,contributions denied
 s04-F89i,A general food list.,,,G,a general list with no nation or source
-s04-F89j,A book.,,,G,no source named from the card
+s04-F89j,A book.,,,x,no source named from the card
 s04-F89k,Is the drawing pretty?,,,Q,a question about looks alone
 s04-F89l,"Primary, it is older.",,,D,age taken as the reason for primary
 s04-F89m,It must be right.,,,M,primary taken to mean always true
@@ -776,11 +776,11 @@ s05-E113,They do not need each other.,,,AD,each kind of port work is taken to st
 s05-E113b,Wyn cannot pay without coins.,,,I,all trade is taken to need coins
 s05-E113b,Only coins buy a boat.,,,I,all trade is taken to need coins
 s05-E114,Paid workers who chose the job.,,,T,all movement and work are taken to be voluntary
-s05-E114b,They chose to.,,,T,all movement and work are taken to be voluntary
+s05-E114b,From Bristow to Isle Corra.,,,B,the route is read the wrong way across the water
 s05-E115,The water alone built the town.,,,W,water is taken to explain port growth by itself
 s05-E115b,Nothing; the harbor does it.,,,W,water is taken to explain port growth by itself
-s05-E116,The shore alone explains it.,,,W,geography is taken to explain a port by itself
-s05-E116,Because it was near water.,,,W,geography is taken to explain a port by itself
+s05-E116,From Marlow Quay to Fennick Island.,,,B,the arrow is read backward
+s05-E116,"From Marlow Quay to Fennick Island, with the cloth.",,,x,the cloth arrow is read for the sugar
 s05-E117,It does not connect; it is just a fact.,,,AH,the answer is not linked to the big question
 s05-E117,It helps because it has words.,,,AH,the answer is not linked to the big question
 s05-E119,"No, the new wharf ended the ferry.",,,K,a new development is taken to end the older one
@@ -810,7 +810,7 @@ s05-M1c,R replaced Q.,,,K,a new colony is taken to end the older one
 s05-M1c,1610 to 1625.,,,K,the span before the new colony began is taken as the overlap
 s05-M2,North America and Europe swapped.,,,x,continents confused on the map
 s05-M2b,"The land was empty, so they went.",,,Z,the land is taken to be empty before Europeans came
-s05-M2b,To see the sea.,,,x,a reason not given by the card
+s05-M2b,To see the sea.,,,x,a reason none of the four taught reasons covers
 s05-M3,Arrows from Quebec back to France.,,,B,the route runs the wrong way across the water
 s05-M3,The route ends at Plymouth.,,,AE,every route is made to end at Plymouth
 s05-M4,Smith's account tells all of it.,,,C,one account is taken as complete
@@ -849,6 +849,14 @@ s05-R7,Schools are unchanged.,,,O,schooling is taken to be identical to schoolin
 s05-R8,One leader ruled both.,,,AC,one leader is taken to rule everyone
 s05-R9,Each worked alone.,,,AD,each kind of port work is taken to stand alone
 s05-R9,Only coins pay for boats.,,,I,all trade is taken to need coins
+s05-S1,"No, Colony N replaced Colony M.",,,K,a new colony is taken to end the older one
+s05-S2,The crew found empty land.,,,Z,the coast is taken to be empty before the newcomers
+s05-S3,The arrowhead is at the Netherlands.,,,B,the route runs the wrong way across the water
+s05-S4,Nothing; the sailor tells it all.,,,C,one outside account is taken as complete
+s05-S5,"Yes, everyone was a Pilgrim.",,,M,every colonist is taken to be a Pilgrim
+s05-S6,It also ruled the nation nearby.,,,E,the agreement is taken to govern everyone in the land
+s05-S7,Only men faced hardships.,,,V,only adult men are taken to face hardships
+s05-S8,"Yes, the meal made peace forever.",,,D,one gathering is taken to settle all later relations
 s05-P90b,Share means share.,,,x,only one reading is given
 s05-P90c,Only our teacher.,,,Y,only the teacher is named
 s05-P90d,Because.,,,x,a reason that names no link to the group
@@ -1039,22 +1047,22 @@ s07-E144b,The lake.,,,O,the lake is named again as the whole reason
 s07-E145,"Lena's card, because she came to work.",,,B,a forced move is taken to be a choice
 s07-E145b,Because Lena came to work.,,,B,a forced move is taken to be a choice
 s07-E146,"In 2015, because that is the date.",,,N,the recording date is taken as the date remembered
-s07-E146b,"Yes, every child skated there.",,,D,one memory is taken to be everyone's
+s07-E146b,Did you skate on the pond?,,,x,"a yes or no question, not an open one"
 s07-E147,It shows everyone in town believes the same thing.,,,D,one image is taken to show everyone's beliefs
 s07-E147b,"Yes, everyone was there.",,,D,one image is taken to show everyone
 s07-E148,1905 to 1950.,,,K,the two bands are merged into one long run
-s07-E148b,"Yes, the electric tram took its place.",,,K,a new development is taken to end the older one at once
+s07-E148b,Nothing changed; the trams were the same.,,,x,no change is named; the same kind of thing is taken to mean nothing changed
 s07-E149,"A, what color did the neighbors paint the hall?",,,P,a question about looks is taken as a question about action
 s07-E149,"B, what was the first name of the neighbor who led the group?",,,P,a question about a name is taken as a question about action
 s07-E153,A group poster will fix the whole problem.,,,G,one action is taken to solve the whole problem
-s07-E153b,The group will win because we want it.,,,L,a wish is taken for a result
+s07-E153b,I could stand in the shade by myself.,,,x,"one person alone is named, not a group"
 s07-P153d,The group will win because we want it.,,,L,a wish is taken for a result
 s07-E158,I left it as it was.,,,E,a biography with no action-to-change link is left as it was
 s07-E158b,The claim still names two sources and no details.,,,I,a claim with source titles and no details is left as it was
 s07-P158d,"We finished, so it worked.",,,M,finishing is taken as proof of impact
 s07-E160,The library replaced the bus route in 1940.,,,K,a new development is taken to end the older one
 s07-E160b,The library proves everyone rode the bus.,,,D,one record is taken as everyone's experience
-s07-E160c,The stop proves the route caused it.,,,M,an overlap is taken as proof of cause
+s07-E160c,The stop proves the route caused it.,,,x,an overlap is taken as proof of cause; no register letter fits
 s07-Q1,Founders reached empty land.,,,A,founding is taken to begin all life there
 s07-Q1b,Everyone who worked there was paid and free.,,,J,enslaved people are taken to be free workers
 s07-Q1c,C describes everyone living there today.,,,D,one memory is taken to describe everyone
@@ -1082,7 +1090,7 @@ s07-R7,A poster fixes everything.,,,G,one action is taken to solve the whole pro
 s07-R8,The majority can silence others.,,,H,democratic procedure is reduced to winning
 s07-R8b,The majority can silence others.,,,H,democratic procedure is reduced to winning
 s07-R8c,"We finished it, so it worked.",,,M,finishing is taken as proof of impact
-s07-E150,"Yes, they are two pages.",,,I,pages are counted as sources whatever their maker
+s07-E150,"1912, she opened a bakery; the town museum.",,,x,"the detail and maker are taken from Source 1, not Source 2"
 s07-E151,"A, B, C.",,,E,the order the lines are listed is taken as time order
 s07-E152,"A, partners read to each other.",,,F,partner talk is taken as sharing beyond class
 s07-E152,"B, a poster hangs in the room.",,,F,a poster in the room is taken as sharing beyond class

@@ -50,7 +50,7 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
   - Answer: Traders carried people by force and sold them at Port O.
   - Wrong: Everyone traveled by choice. (error T, all movement is taken to be voluntary)
 - **Q8** asks: Could the colonists and the Native nations have shared the land? Write a claim.
-  - Answer: A claim that stays inside the evidence, such as sharing was possible for a time (the 1621 alliance) but broke down where relations worsened (Seloy).
+  - Answer: A claim that stays inside the evidence, such as sharing was tried before 1622 (A: colonists' houses stood open and Powhatan visitors were welcomed at English tables) but the land was later divided (B: the 1646 treaty line at the York River).
   - Wrong: Everyone should be nice because I say so. (error J, a wish is taken to prove what would have happened)
 - **Q8b** asks: Give one detail from A and one from B.
   - Answer: One detail from each dossier.
@@ -62,11 +62,11 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
 - **Q8d** asks: How did a supporting question help you answer the big question?
   - Answer: It names the evidence it gave to the unit question.
   - Wrong: It helped because it had words. (error AH, the link between the questions is missing)
-- **R1** asks: Day 90 record, revised. Who else needs the answer to our big question?
-  - Answer: Scored from the work handed in: a named group beyond the class.
+- **R1** asks: Day 90 exit, revised. Who besides the town clerk needs the answer?
+  - Answer: Scored from the revised day 90 exit (Mill Creek Dock Card): a group the dock could touch, beyond the clerk.
   - Wrong: Only the teacher. (error Y, only the teacher is named; no other group needs the answer)
-- **R1b** asks: Day 90 record, revised. Why does that group need it?
-  - Answer: Scored from the work handed in: a reason tied to the group.
+- **R1b** asks: Day 90 exit, revised. Why does that group need the answer?
+  - Answer: Scored from the revised day 90 exit: a reason tied to the group.
   - Wrong: Because. (error x, a reason that names no link to the group)
 - **R2** asks: Day 117 record, revised. How does your answer help the unit question?
   - Answer: Scored from the work handed in: it names evidence that bears on the unit question.
@@ -93,5 +93,29 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
   - Answer: Scored from the work handed in: a link each way, such as builders make boats for fishers, and fishers pay builders in fish or money.
   - Wrong: Each worked alone. (error AD, each kind of port work is taken to stand alone)
   - Wrong: Only coins pay for boats. (error I, all trade is taken to need coins)
+- **S1** asks: Strip Card, invented. Colony M ran from 1640 to 1700, and Colony N began in 1670. Were both there in 1690?
+  - Answer: Yes; they overlapped from 1670 to 1700.
+  - Wrong: No, Colony N replaced Colony M. (error K, a new colony is taken to end the older one)
+- **S2** asks: Fur Meeting Card, invented. A crew crosses the Atlantic and trades metal knives for furs with a nation on the coast. Name one effect of this meeting.
+  - Answer: The nation got metal knives and the crew got furs to sell.
+  - Wrong: The crew found empty land. (error Z, the coast is taken to be empty before the newcomers)
+- **S3** asks: Voyage Card, invented. On the outline map, draw the route from the Netherlands west across the Atlantic to a river on the Northeast coast.
+  - Answer: One arrow from the Netherlands west across the Atlantic, arrowhead at the river.
+  - Wrong: The arrowhead is at the Netherlands. (error B, the route runs the wrong way across the water)
+- **S4** asks: Two-Line Card, invented. A sailor writes that a coast is empty; the nation's own line names its cornfields and town there. What does the sailor's line leave out?
+  - Answer: The nation's people and their cornfields and town.
+  - Wrong: Nothing; the sailor tells it all. (error C, one outside account is taken as complete)
+- **S5** asks: Passenger Card, invented. A family sailed to worship in its own church, and a hired barrel maker sailed with them. Was every passenger a Pilgrim?
+  - Answer: No; the barrel maker came to work.
+  - Wrong: Yes, everyone was a Pilgrim. (error M, every colonist is taken to be a Pilgrim)
+- **S6** asks: Town Agreement Card, invented. Settlers of a new river town sign a paper promising to obey laws they choose together. What idea is this?
+  - Answer: Self-government: the signers make their own laws.
+  - Wrong: It also ruled the nation nearby. (error E, the agreement is taken to govern everyone in the land)
+- **S7** asks: Spring Card, invented. A boy and his mother plant corn in hard ground before their house has a roof. Name one hardship it shows.
+  - Answer: They had to farm and build a home at the same time.
+  - Wrong: Only men faced hardships. (error V, only adult men are taken to face hardships)
+- **S8** asks: Two-Date Card, invented. Two leaders share a harvest meal one year; thirty years later their peoples argue over land. Did the meal make lasting peace?
+  - Answer: No; later land pressure changed relations.
+  - Wrong: Yes, the meal made peace forever. (error D, one gathering is taken to settle all later relations)
 
 <!-- end keys -->

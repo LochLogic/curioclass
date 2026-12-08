@@ -46,7 +46,7 @@ Teacher only. Never given to children.
   - Wrong: A general food list. (error G, a general list with no nation or source)
 - **F89j** asks: Language Card. Name the source that shows it.
   - Answer: The Mashpee Wampanoag Tribe's own website.
-  - Wrong: A book. (error G, no source named from the card)
+  - Wrong: A book. (error x, no source named from the card)
 - **F89k** asks: Harbor Race Records, invented. Ask a question the rower's drawing could answer.
   - Answer: A question about the race, such as who took part.
   - Wrong: Is the drawing pretty? (error Q, a question about looks alone)

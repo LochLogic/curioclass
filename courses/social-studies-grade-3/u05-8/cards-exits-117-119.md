@@ -13,7 +13,7 @@ Print "made up, for practice" on every card. The teacher reads each stem aloud o
 
 Big question: Could two families share one garden? Source 1, a bed chart made by the garden club: the garden has four beds. Source 2, a note written by the Cho family: the Reyes family and the Cho family each need two beds.
 
-Ask: Inquiry Link Card. For each source, write its maker and how it helps answer the big question.
+Ask: Inquiry Link Card. The supporting question asks how many beds each family needs. How does its answer help answer the big question?
 
 ## Day 119: Overlap Card (made up)
 
