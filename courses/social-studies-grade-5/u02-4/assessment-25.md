@@ -1,11 +1,13 @@
 ---
 piece: blank
+audience: teacher
 course: social-studies-grade-5
 unit: 2.4
 stretch: 2
 version: draft, not yet taught
 credit: Curio Class original work, CC BY 4.0. Historical summaries credited below.
 ---
+Teacher's copy: children use the day 25 student page (d025.md), not this sheet.
 # End-of-unit assessment, day 25
 Name: __________________
 How did enslaved and free Africans shape the colonies? How did they seek freedom?

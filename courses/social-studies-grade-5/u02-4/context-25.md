@@ -7,7 +7,7 @@ version: draft, not yet taught
 credit: Curio Class original work, CC BY 4.0. Historical summaries credited below.
 ---
 # Teacher-only neutral context, day 25
-Each panel names the question it serves. M2, M3, M4, M5 and M6 are printed on the student sheet beside their questions; children read them.
+Each panel names the question it serves. M2, M3, M4, M5 and M6 are printed on the day 25 student page (d025.md) beside their questions; children read them.
 You may read a printed panel aloud as an option, word for word as printed, without supplying the answer.
 Read the spoken panels (M1, the M2 lead-in, M7 and M8) within their question's allocation.
 Read A and B first, within five minutes. The source sheet credits them.

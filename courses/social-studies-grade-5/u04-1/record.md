@@ -28,4 +28,4 @@ On 46, 48, 55 and 57 hear a rotating six, each for one 45-second turn.
 Record the names; peers speak concurrently. Unheard children still submit individual paper.
 Day 59: at most four five-minute meetings, each hearing at most three observations.
 Assign one fresh retry, then record unresolved components for the next teacher.
-Assessment marking allowance: 45 minutes for thirty (unit plan), untested; E57 feedback is extra.
+Assessment marking allowance: 120 minutes for thirty, about four minutes each (unit plan), untested; E57 feedback is extra.

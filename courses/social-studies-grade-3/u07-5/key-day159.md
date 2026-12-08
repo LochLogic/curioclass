@@ -39,8 +39,8 @@ Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Pr
   - Wrong: Our poster fixes every problem. (error G, one action is taken to solve the whole problem)
 - **Q4b** asks: School display card. Name one thing a group could do.
   - Answer: An action a group could take, such as sharing credited records with the school library.
-- **Q4c** asks: School display card. Say one action's likely result, with its reason.
-  - Answer: A result joined to its action by a reason; "likely" or "could" is a plus, not needed.
+- **Q4c** asks: School display card. Say each action's likely result, with a reason.
+  - Answer: For each of the child's own two actions (Q4 alone, Q4b with a group), a result joined to that action by a reason; "likely" or "could" is a plus, not needed.
   - Wrong: It will work because I want it to. (error L, a wish is taken for a result)
 - **Q5** asks: Packet E. Write a claim: who besides the founders has made our community what it is?
   - Answer: A claim naming people besides the founders who made our community, such as workers, families who came later or the nation.

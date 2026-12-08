@@ -15,7 +15,7 @@ A flyer for Lantern Beach and the town's own page for the same beach. Pairs say 
 
 ## Worked map pair: Smith's map beside a current map
 
-Early map: a crop of John Smith's map of New England. It was made for his 1616 book; this copy was printed in 1624. (Leventhal Map and Education Center, sources.csv U5AK.) Caption, read aloud: John Smith, a visitor, made this map for readers in England. He wanted people to come and settle.
+Early map: a crop of John Smith's map of New England. It was made for his 1616 book; this copy is the 1635 printing. (Leventhal Map and Education Center, sources.csv U5AK.) Caption, read aloud: John Smith, a visitor, made this map for readers in England. He wanted people to come and settle.
 Current map: the same coast today, from Massachusetts Bay to Maine.
 
 Lay the early map over the current one. Shared: the Charles River. Changed: Smith put English names on the coast; he put Cambridge near today's Portland, Maine. He drew English-style villages that were not there. He drew only a few wigwams by the Charles River.

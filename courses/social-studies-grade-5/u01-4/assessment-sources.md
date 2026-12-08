@@ -57,7 +57,7 @@ Tobacco must mature before frost.
 
 | Meanings box |
 |---|
-| A. people who agreed to serve a master for a set number of years, often to repay their passage |
+| A. people who served a master for a set number of years, often to repay their passage |
 | B. relatives working their own farm or shop |
 | C. people held as property and forced to work without pay, for life |
 | D. workers paid money for each day or week of work |
