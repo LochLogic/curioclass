@@ -36,7 +36,7 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 <!-- item: s01-E7 -->
 **Map X and Map Y**
 
-8. The Mercator map is: X Y
+8. The Mercator map is: X Y. My clue: ______________ on map X Y
 <!-- item: s01-E8 -->
 9. The Mercator map changes ______________________
 <!-- item: s01-E9 -->

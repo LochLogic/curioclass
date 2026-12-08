@@ -11,7 +11,7 @@ Name ______________________
 
 Put a finger on the card for each row. Write a word or draw a picture or a short label.
 
-| | Japan | Saudi Arabia | The card is |
+| | Japan | Saudi Arabia | Which card? Write its name. |
 |---|---|---|---|
 | History | &nbsp; | &nbsp; | &nbsp; |
 | Culture | &nbsp; | &nbsp; | &nbsp; |

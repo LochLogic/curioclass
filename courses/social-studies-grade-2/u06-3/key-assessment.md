@@ -40,7 +40,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: A question in the day 79 revised record that asks the child's topic of the teller's move.
   - Wrong: Where are you from? That is all. (error B, one question taken to cover all four topics)
 - **E6** asks: From the child's day 79 revised record of the day 75 interview, find the follow-up question the child wrote.
-  - Answer: A question in the day 79 revised record about something the teller said. The model prompt (Could you explain that part?) counts only when the child names the part, such as Could you explain the bus ride?
+  - Answer: A question in the day 79 revised record about something the teller said. The model prompt (Could you explain that part?) counts when the record shows it right after a teller's answer, or when the child names the part, such as Could you explain the bus ride?
   - Wrong: A question about something the teller did not say. (error D, a follow-up that does not follow the teller's words)
   - Wrong: No follow-up question recorded. (error D, no follow-up asked)
   - Wrong: Could you explain that part? (error D, the model prompt with no part of the teller's words named)
@@ -74,8 +74,8 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E14** asks: Memory M. Say one way the newcomers in M changed.
   - Answer: She learned to read English, or she began work in the cotton mills.
   - Wrong: They did not change. (error F, one-sided change; the newcomers seen as unchanged)
-- **E15** asks: Memory M. Say one thing the family in M brought with them from Canada.
-  - Answer: The French language (my family spoke French; le salon), or the long, colorful rug she wove in Canada, or her weaving. Mill work is credited in E14 only.
+- **E15** asks: Memory M. Say one thing from Canada that the family in M had in their new home.
+  - Answer: The French language (my family spoke French; le salon), or the long, colorful rug she wove on a visit to Canada. Mill work is credited in E14 only.
   - Wrong: They brought nothing. (error F, the town taken to gain nothing from the newcomers)
 - **E16** asks: Say one thing newcomers can add to a town.
   - Answer: Any real addition, such as foods, songs, words, work or a store.
