@@ -5,7 +5,7 @@ unit: 6.4
 version: draft, not yet taught
 credit: ours
 ---
-# End-of-unit sheet: four packets and the own-state card
+# End-of-unit sheet: four packets and the Pinewood card
 
 Print five short pages and a sheet. The teacher reads each packet aloud once, just before the prompts that name it, and reads the word notes in key-day135.md first. Pencil only. No talk. Every case marked "invented for practice" is made up. The key is in key-day135.md (teacher only). Q1 to Q5e are written on the sheet. R1 to R4b are scored from saved records; no child writes them today.
 

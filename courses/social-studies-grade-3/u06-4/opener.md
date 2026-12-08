@@ -9,14 +9,14 @@ credit: ours
 
 ## What the section does
 
-Four days of 40 minutes. Day 133: write a short claim that answers the unit question, with two details and their sources, and hear a partner. Day 134: revise the day 125, 128 and 131 records and the strip after the written notes, and meet one fresh overlap. Day 135: the end-of-unit check from four packets and an own-state card, unaided. Day 136: the response.
+Four days of 40 minutes. Day 133: write a short claim that answers the unit question, with two details and their sources, and hear a partner. Day 134: revise the day 125, 128 and 131 records and the strip after the written notes, and meet one fresh overlap. Day 135: the end-of-unit check from four packets and the Pinewood card (made up, for practice), unaided. Day 136: the response.
 
 ## The ideas, at an adult's level
 
 - **A claim needs details that bear on it** (G). A town's name is not evidence; neighbors choosing their council is. A claim is not "consent matters because the Declaration is famous".
 - **Consent is not kindness** (Q) and not liking every law (I).
 - **A timeline is drawn to scale.** 1787 and 1791 are four years apart; 1807 is much farther (H). New Jersey's wider voting went on while the Constitution and the Bill of Rights came (M).
-- **Day 135 is the check.** Packets A to D and the own-state card are used on no teaching day. Packet D's comparison and packet A's sentence on altering a harmful government are held (sources.csv U6AP, U6P). Only revised records are scored for D1.1, the origins, the three questions and the timeline.
+- **Day 135 is the check.** Packets A to D and the Pinewood card are used on no teaching day. Packet D's comparison and packet A's sentence on altering a harmful government are held (sources.csv U6AP, U6P). Only revised records are scored for D1.1, the origins, the three questions and the timeline.
 - **Day 136.** Power from the people does not mean everyone voted (R): the Massachusetts glosses say where power comes from and who may elect, and a fresh task repairs each child's missed idea (U6R).
 - **The petition** is described in words, never quoted: Prince Hall and seven other Black men, a manuscript copy dated 13 January 1777 (U6P). Four of the eight signers are known to have been free; do not say all were.
 

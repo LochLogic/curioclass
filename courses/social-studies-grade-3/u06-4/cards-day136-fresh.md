@@ -12,6 +12,7 @@ Print "made up, for practice" on every card. Every card here is invented and use
 - C. In 1768 a made-up town taxes every cart that crosses its bridge. The carters say nobody asked them. Ask: what did the carters want instead?
 - T. Mara, a made-up ruler, asks market sellers before she sets a fee. Dov, a made-up ruler, sets the fee and tells them. Ask: whose agreement is missing?
 - E. Three details: it lists complaints against a king; it names the court that decides quarrels; it says people may print newspapers. Sort each to the Declaration, the Constitution or the Bill of Rights.
+- O. Cedar State's made-up plan says: the council may not close a newspaper for what it prints. Ask: what may the council not do, and can the council take this right back when it likes?
 - D. A 1810 town book counts Ada, born in town, as one of its people. A 1810 rule says only dock-tax payers vote on the dock. Sort each to citizenship or voting.
 - J. Cedar State is made up. Until 1806 any adult with a small farm could vote there. In 1806 it let only men vote. Edith, 1800, has a small farm. Her niece, 1810, has one. Who could vote?
 - S. Sort four phrases to what a person does, what a government follows and a feeling: he went back every week until the council listened; no one may be treated worse for who they are; she felt angry; the government follows the rules it wrote down.

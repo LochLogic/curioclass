@@ -3,9 +3,9 @@ piece: story
 course: social-studies-grade-3
 unit: 3.4
 version: draft, not yet taught
-credit: Facts from a Ghanaian newspaper (2023), in our own words, not quoted (full name and link in sources.csv U3J, teacher only); U3K is reserved for day 67 and none of its facts are used here
+credit: Reported in a Ghanaian newspaper, 24 June 2023, in our own words, not quoted (full name and link in sources.csv U3J, teacher only); U3K is reserved for day 67 and none of its facts are used here
 ---
-# Techiman Traders Record, facts from a Ghanaian newspaper, 2023
+# Techiman Traders Record, reported in a Ghanaian newspaper, 24 June 2023
 
 Our own words, not quoted. Teacher reads each chunk aloud once. These are two chunks of one report; the facts on how the market began and who runs it are held back for day 67.
 

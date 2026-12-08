@@ -13,7 +13,7 @@ Used on no teaching day. Print "made up, for practice" on card D. The key is key
 
 The teacher prints Buell's 1784 map, which shows Massachusetts and present Maine together (Library of Congress map exhibit, source to check; the teacher checks the crop, title and date first), with a current outline of the state beside it. It is not Carleton's 1798 sheet, which is taught on day 143. Our note below goes on the sheet.
 
-Note on A: Boston stands on a harbor. Ships carried cod and grain out and brought sugar and molasses in. Enslaved people were forced to make the sugar and molasses.
+Note on A (our words, from the National Park Service, Springfield Armory, "Armory and City", sources.csv U7V): Springfield is a town on the Connecticut River. Small streams near it could turn mill wheels. In 1794 the United States chose Springfield for an armory, a place that made muskets. Skilled workers came there for the jobs.
 
 Q2. How did the state's reach then differ from today's outline?
 
@@ -23,9 +23,13 @@ Q2b. Note on A. Why did Springfield grow where it did?
 
 Boston's trade brought sugar and molasses in. Enslaved people were forced to make the sugar and molasses. Lewis Hayden ran a clothing store in Boston and housed people seeking freedom.
 
+Source: National Park Service pages on Peter Faneuil's trade and on Lewis Hayden, written for readers today (sources.csv U7F, U7H).
+
 ## Card C (an original summary, from a recorded memory)
 
 A woman says her East Boston neighborhood was Irish, Jewish and Italian. The synagogue is gone and is now a parking lot. Latino and Asian families came later.
+
+Source: Eva Bisceglia, a recorded interview, 1997, about the neighborhood she remembers (sources.csv U7S; facts to check against the audio).
 
 Q1. Name two groups who shaped this town.
 
@@ -37,7 +41,7 @@ Q3. Ask one question about what a person did to change lives.
 
 ## Card D: School display card (made up, for practice)
 
-A made-up school keeps a display of old photographs. Some photographs have no label.
+A made-up school keeps a history display of old photographs. It leaves out workers: the photographs of workers have no labels.
 
 Q4. Name one thing you could do alone.
 

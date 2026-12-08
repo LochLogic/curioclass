@@ -18,15 +18,15 @@ Pairs find a farm or a town in each account.
 
 ## Worked trace: Verrazzano
 
-In 1524 Giovanni da Verrazzano sailed for the king of France. He crossed the Atlantic and sailed along the coast from Florida to New Brunswick. (Dictionary of Canadian Biography, Verrazzano, sources.csv U5L.)
+In 1524 Giovanni da Verrazzano sailed for the king of France. He crossed the Atlantic and sailed along the coast from Florida to Newfoundland. (Dictionary of Canadian Biography, Verrazzano, sources.csv U5L.)
 
-Say aloud: the tail starts at France. The arrow crosses the water. It follows the coast to New Brunswick.
+Say aloud: the tail starts at France. The arrow crosses the water. It follows the coast to Newfoundland.
 
 ## Pairs trace: Henry Hudson
 
 In 1609 Henry Hudson reached New York Bay. (National Park Service, sources.csv U5T.) On the pair map, draw an arrow from the Europe dot to the New York Bay dot. Say the start, the direction and the end aloud.
 
-AE repair: Hudson's route ends at New York Bay, not at Plymouth. Verrazzano's ends at New Brunswick.
+AE repair: Hudson's route ends at New York Bay, not at Plymouth. Verrazzano's ends at Newfoundland.
 
 ## French and Dutch labels
 

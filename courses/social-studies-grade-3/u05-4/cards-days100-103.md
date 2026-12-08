@@ -104,6 +104,8 @@ Leader cards. Ousamequin: Wampanoag; Great Sachem; decision: made an alliance wi
 
 In autumn 1621 a harvest gathering lasted three days at Plymouth. Edward Winslow, a colonist, wrote that Massasoit came with some ninety men. The only eyewitness account we have was written from the English side. (Plimoth Patuxet Museums and Pilgrim Hall Museum, U5Y.) It is not called the first Thanksgiving. No costume and no play-acting. The Wampanoag live today and tell their own history.
 
+From Wampanoag people today: in 2021 Earl Mills Sr., also called Chief Flying Eagle, was chief of the Mashpee Wampanoag. He said his people give thanks for everything, every day. He also said, "we're still here." (NPR, 25 November 2021, U5AJ.)
+
 ## Later relations: the Wabanaki
 
 The Wabanaki Confederacy allied with the French. A treaty, Dummer's Treaty, was made in 1727. (A modern essay on the Sipayik Tribal Government website, U5G.) The Wabanaki nations live in Maine today. (National Park Service, Acadia, U5AF.)

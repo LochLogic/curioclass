@@ -22,7 +22,7 @@ Read again: the Spanish settled at Seloy, a Timucua town. They made its council 
 ## Worked leader cards
 
 Card 1. Name: Pedro Menendez de Aviles. Nation: Spain. Role: led the settlers. Decision: founded St. Augustine. Answered to: the Spanish crown (the page does not say; leave the box blank and say why).
-Card 2. Name: not in our record. Nation: Timucua. Role: people of Seloy, with a council house. Decision: blank. The page names no Timucua leader for Seloy.
+Card 2. Name: Seloy, principal chief of the region in 1565 (Florida Museum, U5AG). Nation: Timucua. Role: principal chief; his town had a council house. Decision: blank. The page names Seloy as principal chief but no decision he made.
 
 Discuss: a blank box is honest. The cards differ in how full they are.
 
@@ -38,12 +38,16 @@ Place 1607 on the wall strip. Jamestown is later than St. Augustine: 1565 to 160
 
 Read: In 1607 the Virginia Company founded James Fort. (U5L.)
 
-## Wahunsonacock and the Pamunkey
+## Day 98 retrieval (grade 2, a nation of immigrants)
+
+Ask: Grade 2 called this country a nation of immigrants. Name one reason a family chose to come here. Who was already here, and who was brought without a choice? Answer: work, land, safety or family; Native nations were here first; enslaved Africans were forced to come. Do not ask about anyone's own family.
+
+## Wahunsonacock and John Smith
 
 Read, from the Pamunkey's own history page: Wahunsonacock, also called Powhatan, led about thirty groups. The Pamunkey were one of six core tribes. (U5C.) Read: the Pamunkey Indian Tribe is a recognized nation today, on its own reservation. (U5D.)
 
 Card A. Name: Wahunsonacock. Nation: Powhatan; the Pamunkey were one of six core tribes. Role: led about thirty groups. Decision: blank. Interest: blank. The page names no decision or interest in our record.
-Card B. Name: the Virginia Company. Nation: England. Role: a company. Decision: founded James Fort in 1607. Interest: blank, because the page is silent.
+Card B. Name: John Smith. Nation: England. Role: a member of the colony's council; from September 1608, president of the colony. Decision: he made a rule that people who would not work would not eat. Interest: blank, because the page does not say why. Answered to: the Virginia Company, which named him to the council. (National Park Service, Historic Jamestowne, U5AH.)
 
 Say: Perspective. Two sides of one event.
 
@@ -73,7 +77,9 @@ X repair with a dock quarrel, made up: In 1990 a town built a new dock. In 1992 
 
 Paper from the Pamunkey Indian Tribe: its own history of the war, read aloud (U5C). No graphic words. Children underline one claim.
 
-Label card: Made by the Virginia Company in 1622; Edward Waterhouse wrote it as the company's official response to the 1622 fighting, to reassure investors and migrants. It is the company's side. (U5O.) Not read in full. Maker, date and purpose come first.
+Label card: Made by the Virginia Company in 1622; Edward Waterhouse wrote it as the company's official response to the 1622 fighting, to reassure investors and migrants. It is the company's side. (U5O.) Maker, date and purpose come first.
+
+Summary of one line (page 12, U5AI), read aloud: the company's report says that before the attack, the colonists thought the peace was firm. So they hardly ever wore swords. The old words are never printed; the report's harsh word for Native people is never read.
 
 ## Pairs: the quiet-room pair, made up
 

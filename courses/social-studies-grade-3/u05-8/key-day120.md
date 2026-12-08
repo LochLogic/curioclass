@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Never hand to children. Score each prompt 2, 1 or 0 after class. Letters are the error register.
 
-Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern example. For Q8, the 1621 alliance card is A9 and the Seloy card is B4; a claim with a limit is what is looked for. R1 to R9 are scored from the revised folder; the look-fors are in the unit plan and the record sheet.
+Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern example. For Q8, the Waterhouse company report card is A9 (U5R8) and the Pamunkey treaty card is B4 (U5R9); a claim with a limit is what is looked for. R1 to R9 are scored from the revised folder; the look-fors are in the unit plan and the record sheet.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

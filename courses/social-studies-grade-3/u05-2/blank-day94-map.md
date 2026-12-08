@@ -15,7 +15,7 @@ Mark these on the map:
 
 - A dot at France, labeled France.
 - A dot at the coast of Florida, labeled Florida.
-- A dot at the coast of New Brunswick, labeled New Brunswick.
+- A dot at the coast of Newfoundland, labeled Newfoundland.
 - A dot at Europe, labeled Europe (for the pairs part).
 - A dot at New York Bay, labeled New York Bay.
 - Plymouth, labeled with a dot, near Cape Cod.
