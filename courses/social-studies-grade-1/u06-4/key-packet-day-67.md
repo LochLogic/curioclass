@@ -35,10 +35,10 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Wrong: Everyone in Japan lives in snow and eats the same food. (error A, one picture taken to show a whole country)
 - **E3b** asks: Use A and B again. Spoken, one ask chosen by the record sheet: How much can this one street picture tell us about people in Sapporo? Or: How much can this one street picture tell us about people in Singapore?
   - Answer: One picture shows one street at one time; people in the same place can live in many ways, and another picture could show something else. Teacher note: ask 3 to 4 children.
-- **E4** asks: A fresh globe view with a key and a north indicator, with Sapporo, Singapore and Nairobi marked, and sources A and B again. Mark: place a token on Sapporo and a token on Singapore. Then circle one cultural feature in each picture, something people made or learned. Then, using the north indicator, circle the name of the place that is farther north, Sapporo or Singapore. All scored from paper; no spoken ask.
-  - Answer: A token sits on Sapporo and one on Singapore. A cultural feature is something people made or learned: the Japanese writing on A's sign, and the roof over the walkway or the English and Tamil sign on B. Sapporo is circled as farther north.
-  - Wrong: Circles the rain in B as the cultural feature. (error I, a weather feature taken for something people made)
-  - Wrong: Circles the snow as a cultural feature. (error I, a weather feature taken for something people made)
+- **E4** asks: A fresh globe view with a key and a north indicator, with Sapporo, Singapore and Nairobi marked, and sources A and B again. Mark: place a token on Sapporo and a token on Singapore. Then mark an X on one cultural feature in each picture, something people made or learned. Then, using the north indicator, circle the name of the place that is farther north, Sapporo or Singapore. All scored from paper; no spoken ask.
+  - Answer: A token sits on Sapporo and one on Singapore. A cultural feature is something people made or learned: an X is on the Japanese writing on A's sign, and on the roof over the walkway or the English and Tamil sign on B. Sapporo is circled as farther north.
+  - Wrong: Marks an X on the rain in B as the cultural feature. (error I, a weather feature taken for something people made)
+  - Wrong: Marks an X on the snow as a cultural feature. (error I, a weather feature taken for something people made)
   - Wrong: Circles Singapore as farther north. (no letter, the direction read from the page, not the indicator: use the indicator again)
 - **E5** asks: Use A and B again. Mark, all scored from paper: circle one environmental feature in each picture, something that is land, water or weather. Then draw a line from it to one thing people wear, do or built because of it. No spoken ask.
   - Answer: Snow in A and rain in B are circled as environmental features. A line joins the snow to the coats or the cleared path, and the rain to the roof over the walkway. Weather shapes choices; it does not decide language or customs.
@@ -63,9 +63,9 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Answer: The torch is circled. The torch stands for liberty, which is freedom. The poem line says the statue welcomes newcomers. The statue shows a hope of welcome, and not everyone who came was welcomed the same.
   - Wrong: The statue proves everyone was welcomed. (error K, an ideal of welcome taken for equal treatment)
   - Wrong: The torch is just a light. (error D, a name taken for the meaning)
-- **E10** asks: A new seal view. Say: The words we are looking for mean Out of many, one. Mark: point to those words on the seal.
-  - Answer: The banner words are pointed to.
-  - Wrong: Points to the eagle. (no letter, the picture taken for the words: look at the banner again)
+- **E10** asks: A new seal view. Say: The words we are looking for mean Out of many, one. Mark: circle those words on the seal.
+  - Answer: The banner words are circled.
+  - Wrong: Circles the eagle. (no letter, the picture taken for the words: look at the banner again)
 - **E10b** asks: A seal with the banner words Out of many, one, read aloud. Mark, scored from paper: circle the picture that shows what Out of many, one means: many states and people joined as one country, a crowd all thinking the same thought, or one state alone. No spoken ask.
   - Answer: Many states and people joined as one country is circled. Out of many, one means many states join as one country, and many people make one country. It does not mean everyone must have the same beliefs.
   - Wrong: One means everyone must have the same beliefs. (error C, belonging taken to need identical beliefs)
@@ -74,15 +74,14 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Answer: Freedom and fair treatment is circled, and no is circled. The Pledge describes loyalty to the country and freedom and fair treatment for everyone. Saying it is a choice; a person may choose not to say it and still belongs.
   - Wrong: Circles yes: someone must say the Pledge to belong. (error E, saying the Pledge taken for belonging)
   - Wrong: Circles a song. (no letter, a phrase matched to the wrong picture: read the phrase card again, no letter)
-- **E12** asks: Only the two title cards show; the phrase cards are covered. The adult hums a short passage of America the Beautiful (title not said). Mark: put a token on the title you hear. Then, with both phrase cards uncovered (amber waves of grain with a picture of fields; our flag was still there with a flag in the morning), put the amber waves of grain words card with its song. Then circle what this song admires: the country's fields and land, a flag, or people singing. All scored from paper; no spoken ask.
-  - Answer: The tune and the amber waves of grain words belong to America the Beautiful. The fields and land picture is circled: the song admires the country's fields and landscape, and the words amber waves of grain are the detail.
+- **E12** asks: Only the two title cards show; the phrase cards are covered. The adult hums a short passage of America the Beautiful (title not said). Mark: put a token on the title you hear. Then, after The Star-Spangled Banner is hummed too, both words-only phrase cards are uncovered, amber waves of grain and our flag was still there: put each words card with its song. Then circle what America the Beautiful admires: the country's fields and land, a flag, or people singing. All scored from paper; no spoken ask.
+  - Answer: The tune and the amber waves of grain words belong to America the Beautiful, and the our flag was still there words to The Star-Spangled Banner. The fields and land picture is circled: the song admires the country's fields and landscape, and the words amber waves of grain are the detail.
   - Wrong: Matches the tune and title, then circles the flag. (error D, recognition taken for meaning)
   - Wrong: Circles people singing. (error E, singing taken for belonging)
-- **E13** asks: With only the title cards showing, the adult then hums a short passage of The Star-Spangled Banner (title not said). Mark: put a token on the title you hear. After both phrase cards are uncovered, put the our flag was still there words card with its song.
-  - Answer: The tune and the words our flag was still there both match The Star-Spangled Banner.
-  - Wrong: I recognize the tune but cannot explain the words. (error D, recognition taken for meaning)
-  - Wrong: The song just says flag. (error D, a name given with no detail)
-- **E13b** asks: The adult hums the same tune again with the title cards and the words card on the table. Mark, scored from paper: circle what this song expresses: a flag still flying in the morning after the night, for hope; a flag pinned on a wall as a decoration; or a crowd singing. No spoken ask.
+- **E13** asks: With only the title cards showing, the adult then hums a short passage of The Star-Spangled Banner (title not said). Mark: put a token on the title you hear.
+  - Answer: The tune matches The Star-Spangled Banner. (The words cards are scored once, in s06-E12.).
+  - Wrong: Puts the token on America the Beautiful. (no letter, the tune not yet told apart: hum both again, title cards showing)
+- **E13b** asks: The adult hums the same tune again with the title cards and the words card on the table. Mark, scored from paper: circle what this song expresses: a flag still flying in the morning after the night; a flag pinned on a wall as a decoration; or a crowd singing. No spoken ask.
   - Answer: The flag still flying in the morning is circled. The flag was still flying after the night, which expresses hope for the country, as the words our flag was still there tell.
   - Wrong: Circles the flag pinned on a wall as a decoration. (error D, a symbol taken for decoration)
 - **E14** asks: Source C, an invented record, read aloud: In Willow Town, neighbors speak English, Spanish and Cherokee. Some were born here; others moved here. Some follow a religion; others do not. They use public roads and live under the United States Constitution. They mark national events in different ways. A fresh line from the Constitution is read: The executive Power shall be vested in a President of the United States of America. In everyday words: the president leads the part of our government that carries out the country's laws. Mark, scored from paper: circle the detail that shows these neighbors are united. No spoken ask.

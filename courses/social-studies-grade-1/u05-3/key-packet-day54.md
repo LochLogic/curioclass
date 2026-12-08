@@ -99,8 +99,8 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Wrong: These are just my favorite things. (error O, marks with no place or symbol meaning)
 - **E19** asks: The revised day 52 map. Spoken: Show where north is on your map, and tell one place that is east of another (if your map has no such pair, put a token east of one place and tell where you put it).
   - Answer: North is the way the child's arrow points; any pair east by that arrow meets, including a token placed east of a named place.
-  - Wrong: North is the top of the paper. (error C, north taken as the page top)
-  - Wrong: The gate is on the right, so it is east. (error C, east taken from the page right)
+  - Wrong: North is the top of the paper (said of a map whose arrow points to a side or down). (error C, north taken as the page top while the child's arrow points another way; when the arrow points up, this is full credit)
+  - Wrong: The gate is on the right, so it is east (said of a map whose arrow does not point up). (error C, east taken from the page right while the child's arrow points another way; when the arrow points up, this is full credit)
 - **E20** asks: Using map C and its record, which says people brought food along the road and across this bridge to Reed's market, and more shops opened there, write, draw or dictate an answer to the question: Why did people build towns and cities where they did? Give a reason and a closing.
   - Answer: A claim, a map detail, a record detail, a reason that links them and a closing. For example: Food came along the road and across the bridge to Reed's market, and the record says more shops opened there. The bridge helped Reed be a place people go. That is one reason a town can grow. Other defensible reasons from map C and its record meet.
   - Wrong: Cities are there because cities are there. That is my reason. (error T, a claim repeated as its own reason)

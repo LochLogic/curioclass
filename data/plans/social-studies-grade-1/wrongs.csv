@@ -219,8 +219,8 @@ s05-E17,I added a pond because parks have ponds.,,,P,a feature added that the pl
 s05-E17,"It is my favorite place, with no water.",,,P,a drawing not checked against the photographs
 s05-E18,This star is the park here and a dog there.,,,O,one symbol given two meanings
 s05-E18,These are just my favorite things.,,,O,marks with no place or symbol meaning
-s05-E19,North is the top of the paper.,,,C,north taken as the page top
-s05-E19,"The gate is on the right, so it is east.",,,C,east taken from the page right
+s05-E19,North is the top of the paper (said of a map whose arrow points to a side or down).,,,C,"north taken as the page top while the child's arrow points another way; when the arrow points up, this is full credit"
+s05-E19,"The gate is on the right, so it is east (said of a map whose arrow does not point up).",,,C,"east taken from the page right while the child's arrow points another way; when the arrow points up, this is full credit"
 s05-E20,Cities are there because cities are there. That is my reason.,,,T,a claim repeated as its own reason
 s05-E20,Every city grew because of a bridge.,,,U,one cause taken for every city
 s05-E20,Reed grew because people like shops.,,,K,an opinion in place of a clue from the record
@@ -277,8 +277,8 @@ s06-E1,Joins both signs to the same language card.,,,,two signs read as one: loo
 s06-E2,Circles no for B: B children have no lunch.,,,A,a gap in one picture taken for a fact about everyone
 s06-E3,Circles yes.,,,A,one picture taken to show everyone
 s06-E3,Everyone in Japan lives in snow and eats the same food.,,,A,one picture taken to show a whole country
-s06-E4,Circles the rain in B as the cultural feature.,,,I,a weather feature taken for something people made
-s06-E4,Circles the snow as a cultural feature.,,,I,a weather feature taken for something people made
+s06-E4,Marks an X on the rain in B as the cultural feature.,,,I,a weather feature taken for something people made
+s06-E4,Marks an X on the snow as a cultural feature.,,,I,a weather feature taken for something people made
 s06-E4,Circles Singapore as farther north.,,,,"the direction read from the page, not the indicator: use the indicator again"
 s06-E5,Draws a line from the snow to the Japanese sign.,,,B,weather taken as the cause of a language
 s06-E5,Circles the sign as an environmental feature.,,,I,something people made taken for a natural feature
@@ -291,15 +291,14 @@ s06-E8,Circles any house.,,,D,a name taken for the meaning
 s06-E8,It is any white house.,,,D,a name taken for the meaning
 s06-E9,The statue proves everyone was welcomed.,,,K,an ideal of welcome taken for equal treatment
 s06-E9,The torch is just a light.,,,D,a name taken for the meaning
-s06-E10,Points to the eagle.,,,,the picture taken for the words: look at the banner again
+s06-E10,Circles the eagle.,,,,the picture taken for the words: look at the banner again
 s06-E10b,One means everyone must have the same beliefs.,,,C,belonging taken to need identical beliefs
 s06-E10b,Circles the crowd all thinking the same thought.,,,C,belonging taken to need identical beliefs
 s06-E11,Circles yes: someone must say the Pledge to belong.,,,E,saying the Pledge taken for belonging
 s06-E11,Circles a song.,,,,"a phrase matched to the wrong picture: read the phrase card again, no letter"
 s06-E12,"Matches the tune and title, then circles the flag.",,,D,recognition taken for meaning
 s06-E12,Circles people singing.,,,E,singing taken for belonging
-s06-E13,I recognize the tune but cannot explain the words.,,,D,recognition taken for meaning
-s06-E13,The song just says flag.,,,D,a name given with no detail
+s06-E13,Puts the token on America the Beautiful.,,,,"the tune not yet told apart: hum both again, title cards showing"
 s06-E13b,Circles the flag pinned on a wall as a decoration.,,,D,a symbol taken for decoration
 s06-E14,Circles the languages as what unites them.,,,C,belonging taken to need one language
 s06-E14,Draws a heart for liking Willow Town and circles no detail.,,,G,a preference taken for evidence
