@@ -1,9 +1,10 @@
-"""Unit plan skeletons for the four core subjects (social studies, math, ELA, science): every mechanical field
-filled, every judgement field marked.
+"""Unit plan skeletons for the four core subjects (social studies, math, ELA, science) and Arts and Music (subject
+`arts`): every mechanical field filled, every judgement field marked.
 
     python -X utf8 scripts/unit_skeleton.py <course> [<unit>] [--force] [--out DIR] [--data-dir DIR]
     python -X utf8 scripts/unit_skeleton.py --list [<subject>]   courses and unit counts; subject is social-studies,
-                                                                  math, ela or science (default: all, social studies first)
+                                                                  math, ela, science or arts (default: the four core
+                                                                  subjects and the after-core ones, social studies first)
     python -X utf8 scripts/unit_skeleton.py --day-lists <course>  rewrite only the Day list table in each written unit
                                                                   plan from days.csv (run it after days.csv changes)
 
@@ -37,8 +38,15 @@ frame's practices and crosscutting concepts, a three-dimensions table (one row p
 data/standards/ngss-pe-dimensions.csv with the expectation lines, limits and emphases), safety and materials notes from
 the days.csv tools, supplies and safety columns, day notes and the frame, base-text rows. ELA text rows come from
 data/plans/ela-texts.csv (the word list is asked of the writer as data/plans/<course>/wordlist.csv). Math weights include
-`plus` (advanced (+) standards, outside the weighted set). Unit 1's readiness check is the last ten minutes of day 1
-(lead rule 2026-11-14); with no readiness rows the unit says "Start-of-year check: none needed; retrieval only".
+`plus` (advanced (+) standards, outside the weighted set). Arts adds (docs/courses/arts/APPROACH.md): the frame's
+year or high school level (its Units table has a Year column), its processes, anchors and works, the progression rows'
+discipline words, the unit's connecting (Cn10) ids, the days whose notes name safety, and judgement lines for the three
+things (technique, works studied with maker, place, date, purpose and rights line, the showing), the invented or public
+option beside each tie to the student's own life, look-fors with samples at two levels, safe use, the goal map and the
+family note in English and Spanish; own-word lines come from data/standards/ncas-performance-standards-words.txt; the
+starter of an arts plan has no Front Office link line (the Front Office shows core courses only). Unit 1's readiness
+check is the last ten minutes of day 1 (lead rule 2026-11-14); with no readiness rows the unit
+says "Start-of-year check: none needed; retrieval only".
 
 Left for the writer: a line that begins `TODO` followed by `(writer):` and what is needed (hook, supporting
 questions, sources chosen, limits, teaching moves, items and answers, errors, response groups, tools, family note and
@@ -59,11 +67,16 @@ STD = ROOT / 'data' / 'standards'
 PROGS = ROOT / 'data' / 'progressions'
 SUBJECTS = ['social-studies', 'math', 'ela', 'science',   # the four core subjects, then the after-core ones whose
             'sel', 'health', 'physical-education', 'library', 'cte', 'eld']   # frames.csv subject names a progression file
+# Subjects built and checked by course or by name, kept out of SUBJECTS so the all-courses defaults (unitplan.py check
+# with no course, sequence.py's rule 2 notes) stay as they were: Arts and Music, written by outside contributors
+# (docs/pipeline/briefs/plan-arts.md, 2026-12-08).
+PLAN_ONLY = ['arts']
 SUBJECT_STD = {   # standards files read for own-word lines and lettered parts, per subject (social studies frozen)
     'social-studies': ('ma-hss-2018.txt', 'c3-indicators.txt', 'ccss-literacy-6-12.txt'),
     'math': ('ccss-math-standards.txt',),
     'ela': ('ccss-ela-standards-full.txt', 'ccss-literacy-6-12.txt'),
     'science': ('ngss-pes.txt', 'ccss-literacy-6-12.txt'),
+    'arts': ('ncas-performance-standards-words.txt',),
 }
 DATA_DIR = None                     # --data-dir: days.csv, source-map.csv, materials.csv, calendar.csv read from here
 SUBJ = 'social-studies'             # the subject of the course being built or checked (set_subject)
@@ -306,8 +319,25 @@ def frame_lines(course):
     return p.read_text(encoding='utf-8').splitlines() if p.exists() else []
 
 
+def unit_table(course):
+    """Rows of the frame's Units table. An arts frame has a Year column after # (the band's year or the high school
+    level): it is dropped here, so the cells line up with the core frames' (frame_year gives it)."""
+    rows = table_rows(frame_lines(course), '| # | Unit and compelling question')
+    if rows or SUBJ != 'arts':
+        return rows
+    return [c[:1] + c[2:] for c in table_rows(frame_lines(course), '| # | Year | Unit and compelling question')]
+
+
+def frame_year(course, unit):
+    """The Year cell of an arts frame's Units table for this unit (K, 1 ... 8, or Level 1 to Level 4), '' if none."""
+    for cells in table_rows(frame_lines(course), '| # | Year | Unit and compelling question'):
+        if cells and cells[0] == str(unit) and len(cells) >= 2:
+            return cells[1]
+    return ''
+
+
 def frame_unit(course, unit):
-    for cells in table_rows(frame_lines(course), '| # | Unit and compelling question'):
+    for cells in unit_table(course):
         if cells and cells[0] == str(unit) and len(cells) >= 10:
             return cells
     return None
@@ -316,7 +346,7 @@ def frame_unit(course, unit):
 def frame_skill_units(course):
     """skill -> the first frame unit whose Skills cell lists it (cold reads 2026-11-24: owned comes from the frame)."""
     out = {}
-    for cells in table_rows(frame_lines(course), '| # | Unit and compelling question'):
+    for cells in unit_table(course):
         if cells and cells[0].isdigit() and len(cells) >= 10:
             for s in split_list(cells[3].replace('`', '')):
                 out.setdefault(s.lstrip('~'), int(cells[0]))
@@ -671,7 +701,19 @@ TXT = {
         'claim': 'The closing claim: what students claim in the main piece of writing or talk, from which named texts, and the day it is written.',
         'carried': 'Carried: for each model above, what is read and returned to (the day it first appears, each text it returns to, and the day it is last used).',
     },
+    # Arts and Music (docs/courses/arts/APPROACH.md, unit field 2 and "What is carried")
+    'arts': {
+        'hook': 'Hook for day 1: the look or listen at a work, or the demonstration, that students meet first, tied to the compelling question (no prior knowledge asked; the work named in field 10).',
+        'supq': 'Supporting questions (the ones the class answers by looking, listening, making and performing, with the day each is answered).',
+        'claim': 'The closing claim: what each student makes and shows or performs, and says about another artist\'s work, from which named works, and the day it is shown.',
+        'carried': 'Carried: for each model above, and for the technique\'s step card, the day it is shown, the days it is carried with the card, the day the card is withdrawn and the day students use the steps from memory (before the check).',
+    },
 }
+
+# Arts safety and care words in day notes (APPROACH.md, "Safe use"): the days are listed, the notes stay in the day list.
+ARTSAFE = re.compile(r'\b(safe\w*|hazard\w*|volume|loud|hearing|voice rest|clean floor|footwear|bare feet|soft-soled|'
+                     r'clear space|room to move|lifts?|partner contact|blades?|scissors|heat source\w*|ventilat\w*|non-toxic|'
+                     r'wash hands|dust|flashing|strobe|screen breaks?|props checked|weapons?|stage fights?)\b', re.I)
 
 
 def is_pe(code):
@@ -809,7 +851,7 @@ def header_weight(codes):
     return L
 
 
-def field2_extras(course, unit, rows, codes, fr, anchor):
+def field2_extras(course, unit, rows, codes, fr, anchor, owned=()):
     """Subject lines after the standards and progression blocks of field 2."""
     L = []
     c3 = clean(fr[5]) if fr else ''
@@ -908,6 +950,36 @@ def field2_extras(course, unit, rows, codes, fr, anchor):
                 L.append(CLOSE)
             L.append('')
         L.append('%s: Storyline: the question board (what students notice and wonder from the phenomenon, grouped, with the day each question is answered) and the unseen phenomenon the end-of-unit assessment uses. The model\'s path (initial, revisions, consensus) goes under Carried, once.' % MARK)
+    elif SUBJ == 'arts':
+        L.extend(arts_field2(course, unit, rows, codes, fr, owned))
+    return L
+
+
+def arts_field2(course, unit, rows, codes, fr, owned):
+    """Arts lines of field 2 (docs/courses/arts/APPROACH.md, "What the arts carry", "Works and their settings",
+    "Rights", "Ties to the student's own life", "Supports"): the frame's processes, anchors and works, the owned rows'
+    discipline words and the unit's Cn10 ids, then the judgement lines."""
+    prog = progression()
+    L = [OPEN]
+    c5 = clean(fr[5]) if fr else ''
+    if c5:
+        L.append('- **Processes, anchors and works (frame):** %s' % c5)
+    words = [(s, clean(prog[s].get('words', ''))) for s in owned if s in prog and prog[s].get('words', '').strip()]
+    if words:
+        L.append('- **Discipline words (progression, words column of the owned rows):** %s.'
+                 % '; '.join('%s: %s' % (s, w_) for s, w_ in words))
+    cn10 = [c for c in codes if ':Cn10.' in c]
+    if cn10:
+        L.append('- **Connecting ids that may tie art to the student\'s own life (Cn10):** %s.' % ', '.join(cn10))
+    L.append(CLOSE)
+    L.append('%s: Parts: for each id above, the parts it asks, one part per action, with its limit (for example "with a given pattern, not an invented one"), whether it is taught as study (an understanding day, in the day\'s evidence sentence) or as making (an application day, scored as making), and the day; every part has an end-of-unit item in field 5. Our own words only: never quote the standards\' wording.' % MARK)
+    L.append('%s: Technique: the one skill of the discipline the unit teaches, in named steps that get harder, and the earlier technique it builds on.' % MARK)
+    L.append('%s: Works studied: two to four works by other artists, one line each: the work, its maker, place, date and purpose, and its rights line (public domain, the open license, or "described and linked, not copied", with the page where it was checked). Each fact checked on a source page today, never from memory. A living maker gets "As of <month year>". A work with a sacred or ceremonial use is studied by looking and listening only, never performed or imitated; say so on its line. Note the unit\'s part in the year\'s range (living makers, regions, periods).' % MARK)
+    L.append('%s: Showing: what the class makes and shows or performs, to whom (the class, another class, families), on which day, and the way to take part without performing alone. Anything performed for families is public domain, openly licensed, a Curio Class original or written by the students.' % MARK)
+    L.append('%s: Discipline words taught in depth (three to five, from the words above or the frame), each with its picture, movement or sound and its sentence frame; a student may show or perform the word instead of saying it.' % MARK)
+    if cn10:
+        L.append('%s: For each Cn10 id above (%s): the task, and the invented or public option beside any tie to the student\'s own life (an invented person, a story character or a public figure), marked the same.' % (MARK, ', '.join(cn10)))
+    L.append('%s: Sensitive ground: each studied work whose subject includes violence against a person, a killing, sexual violence or drug use gets a content note to families (to the student at 18 or over); a sacred or ceremonial tradition is named with the community\'s own published teaching or a named practitioner\'s words; no task asks about a student\'s own diet, weight or body; or one line saying the unit has none of these.' % MARK)
     return L
 
 
@@ -976,6 +1048,10 @@ def field8_lines(course, rows, fr):
             L.append('  - Days whose notes or goals name tools or supplies (see the day list): %s.' % runs_text(nd))
         if not items and not nd:
             L.append('  - none named')
+        if SUBJ == 'arts':
+            sd = note_days(rows, ARTSAFE, goal_too=False)
+            if sd:
+                L.append('- **Days whose notes name safety, space or care (see the day list):** %s.' % runs_text(sd))
     mats = material_lines(course, rows)
     if mats:
         L.append('- **Materials (data/plans/%s/materials.csv):**' % course)
@@ -983,6 +1059,9 @@ def field8_lines(course, rows, fr):
     L.append(CLOSE)
     if SUBJ == 'math':
         L.append('%s: Tools (each with its day, mark key or light, job, verdict and a link to TOOL-ASKS.md; or "None") and the supplies list. Every task has a paper path.' % MARK)
+    elif SUBJ == 'arts':
+        L.append('%s: Supplies and instruments: the list, with a free or found-material option for anything that costs money (nothing bought is required), and the printed step card and paper path for any screen step. Tools (Curio Class software only, each with its day, mark, job and verdict and a link to TOOL-ASKS.md; or "None"): a tool may show a step and give practice on what can be checked, and never judges a finished work or a performance.' % MARK)
+        L.append('%s: Safe use: for every hands-on or moving day, the clear space, the surface, the equipment and the hazard, and the discipline\'s rules from docs/courses/arts/APPROACH.md, "Safe use" (each marked "from memory" unless a source page is named); kept work stays on the device or on paper.' % MARK)
     elif SUBJ == 'science':
         L.append('%s: Tools and materials: for each investigation the three tiers (household stand-ins, a no-kit data path said plainly to be weaker, a Curio Class simulation marked spec only), the cost to a class, each tool with its day, mark, job and verdict (link to TOOL-ASKS.md), and for every hands-on day the hazards, the controls, the eye protection and the teacher-only steps.' % MARK)
     else:
@@ -1670,7 +1749,14 @@ def build(course, unit):
     if ss:
         w('%s: Weight (major, supporting or additional) if this course uses it, otherwise one line saying it does not.' % MARK)
     else:
-        W.extend(header_weight(required_codes(rows)))
+        hw = header_weight(required_codes(rows))
+        yr = frame_year(course, unit) if subj == 'arts' else ''
+        if yr:
+            # in the weight line's block, so the merged view keeps the header within its first 12 lines (unitplan.py);
+            # a 9 to 12 header names the level, never a grade (STANDARD.md 3.2)
+            hw.insert(hw.index(CLOSE), 'Year of the band (frame): %s.'
+                      % (yr if yr.startswith('Level') else 'kindergarten' if yr == 'K' else 'grade ' + yr))
+        W.extend(hw)
     if len(sections) > 1:
         w('%s: Name each section (%s) in one line each; days.csv holds only their numbers and days.'
           % (MARK, ', '.join(k for k, _ in sections)))
@@ -1767,7 +1853,7 @@ def build(course, unit):
         w('- **Carried (frame, models carried):** the frame names no model for this unit.')
     w(CLOSE)
     if not ss:
-        W.extend(field2_extras(course, unit, rows, codes, fr, anchor))
+        W.extend(field2_extras(course, unit, rows, codes, fr, anchor, owned=fown))
     if bgn:
         w('%s: Limits (what this unit does not teach or assess, and why), and for each ~ code above the part this unit teaches and samples (%s).'
           % (MARK, ', '.join('~' + c for c in codes if c in bgn)))
@@ -2026,7 +2112,21 @@ def build(course, unit):
             w('%s: For each code just listed, name the assessment day and item, or the kept product, that gives its evidence; '
               'where none does, list it under "For the lead" (never add a day).' % MARK)
             w('')
-    w('%s: Teacher-judged items: look-fors, and two sample answers (one that meets them, one that does not). One line on accommodations.' % MARK)
+    if subj == 'arts':
+        # APPROACH.md, "Scoring creative work"; the goal map is the one unitplan.py's exit-kind and practice-shape gates read
+        w('%s: Scoring guide: three to five look-fors drawn from the unit\'s technique and words, each marked met, partly or not yet; never talent, speed, neatness, effort, the maker\'s identity or a comparison with another student, and a student\'s choice of subject is never marked down. Students score their own work with the same guide first.' % MARK)
+        w('%s: Samples at two levels beside the look-fors: a written description of a work or performance that meets them and one that does not yet (or a work the team made as an adult example).' % MARK)
+        w('%s: The check: small groups, recorded that day where the teacher cannot watch live (kept on the school\'s, family\'s or student\'s device; hands, the work or the sound only); the unseen work for a response item (public domain, openly licensed or a Curio Class original; in dance and theater a written description or a live demonstration); the baseline look at the main look-for in the first practice days and the same look at the check (growth); the portfolio piece and its one-line reflection. One line on accommodations: what a student made, showed or performed is marked separately from what they said.' % MARK)
+        teach = [int(r['day']) for r in rows if r['kind'].lower() not in ('check', 'respond') and r['assess'] not in ('end', 'mid')]
+        if teach:
+            # one line, not an empty table: unitplan.py then reports one missing goal map, not two faults a day
+            w('')
+            w('%s: Goal map: under a line "Goal map. One row for each teaching day:", a table | Day | Goal verb | Exit kind | '
+              'Exit shape | Practice shape | with one row for each teaching day (%s): the goal verb from the day\'s goal; exit '
+              'kind produce or recognize, agreeing with the verb; the exit\'s shape and a practice shape that differs from it.'
+              % (MARK, runs_text(teach)))
+    else:
+        w('%s: Teacher-judged items: look-fors, and two sample answers (one that meets them, one that does not). One line on accommodations.' % MARK)
     w('')
 
     # ---- field 6: error register
@@ -2070,7 +2170,11 @@ def build(course, unit):
     # ---- field 9
     w('## 9. Family note')
     w('')
-    w('%s: One or two sentences for the unit.' % MARK)
+    if subj == 'arts':
+        # APPROACH.md, "Family note" and "Rights"; STANDARD.md 5 (a unit a school leaves out)
+        w('%s: The family note in English and Spanish, two to four sentences each: what the unit makes and studies, the family\'s yes asked for any showing outside class (and the student\'s choice of name), any content note, and the ids not claimed that year if a school leaves the unit out. A student 18 or over gets it themselves.' % MARK)
+    else:
+        w('%s: One or two sentences for the unit.' % MARK)
     w('')
 
     # ---- field 10
@@ -2135,10 +2239,13 @@ def build(course, unit):
                            if base_text_of(course) else
                            'the references read (no base text: this grade\'s units are Curio Class\'s own, any outside unit is '
                            'reference only and never copied), and public data sets with their rights lines'),
-               'ela': 'each text with its author, rights line and place in the unit'}[subj]
+               'ela': 'each text with its author, rights line and place in the unit',
+               'arts': ('each work with its maker and the page (url) where its facts and rights line were checked, any recording, '
+                        'image or score used with its license, and the community\'s own sources for any tradition studied')}[subj]
         w('%s: Sources chosen for the unit (named, with license and what was read): %s.' % (MARK, src))
         more = {'math': '', 'science': ' Name the hazards and chemicals the safety read checks against published guidance.',
-                'ela': ' Name each original text the text agent reads.'}[subj]
+                'ela': ' Name each original text the text agent reads.',
+                'arts': ' Name each work and tradition the sensitivity read studies, and the hands-on hazards the safety read checks.'}[subj]
         w('%s: What the sensitivity agent (docs/pipeline/briefs/sensitivity-read.md) must study for this unit, the community\'s own sources first; '
           'or one line saying the unit has no cultural, Native, hard-history, faith, health or disability content.%s' % (MARK, more))
     w('%s: What was not seen, and what is still to make. Mark anything written from memory "from memory".' % MARK)
@@ -2368,6 +2475,22 @@ def self_test():
               any(m == 'food-web' and 'first used in unit 3' in h for m, h in frame_models('science-grade-7', 4)))
     finally:
         globals()['frame_lines'] = _fl
+    # arts (2026-12-08): the frame's Year column is set aside, so the cells line up with the core frames'
+    set_subject('arts')
+    globals()['frame_lines'] = lambda course: [
+        '| # | Year | Unit and compelling question | Days | Skills | Owned standards | Processes, anchors and works | '
+        'What students learn | Why this unit, here | Check set adds | Sensitive topics and teacher notes |',
+        '|---|---|---|---|---|---|---|---|---|---|---|',
+        '| 2 | Level 1 | Sound for a story. *How can a sound stand for a mood?* | 36 | mu-g9-invent | MU:Cr1.1.C.Ia | '
+        'Creating (Cr1) | a | b | c | d |']
+    try:
+        check('arts frame: Year column set aside', frame_unit('x', 2)[3] == 'mu-g9-invent' and frame_unit('x', 2)[5] ==
+              'Creating (Cr1)' and frame_year('x', 2) == 'Level 1' and frame_skill_units('x') == {'mu-g9-invent': 2})
+        set_subject('science')
+        check('a core subject never reads the Year table', frame_unit('x', 2) is None)
+    finally:
+        globals()['frame_lines'] = _fl
+    set_subject('science')
     # 4. assessed before taught; a lettered part counts its parent
     al = [dict(day=str(d), stretch='1', unit='1.1', kind=k, goal='', skills='', codes=c, assess=a, note='')
           for d, k, c, a in [(1, 'Understanding', '3-PS2-1', ''), (2, 'Check', '3-PS2-1;3-PS2-2', 'end'),
@@ -2425,8 +2548,8 @@ def main(a):
         return refresh_day_lists(a[1])
     if a[:1] == ['--list'] and len(a) <= 2:
         subj = a[1] if len(a) == 2 else None
-        if subj and subj not in SUBJECTS:
-            raise SystemExit('subject must be one of: %s' % ', '.join(SUBJECTS))
+        if subj and subj not in SUBJECTS + PLAN_ONLY:
+            raise SystemExit('subject must be one of: %s' % ', '.join(SUBJECTS + PLAN_ONLY))
         for c in courses_of(subj):
             set_subject(subject_of(c))
             try:
@@ -2466,7 +2589,10 @@ def main(a):
         if p.exists():
             print('plan exists, kept:', p)
             continue
-        p.write_text(plan_facts.with_link(course, p.name, plan_facts.strip(text)), encoding='utf-8', newline='\n')
+        # the facts link opens the Front Office, which shows the core courses only: an arts starter goes without it
+        # (plan_facts.py <course> sNN.md still shows the plan with its facts)
+        body = plan_facts.strip(text) if SUBJ in PLAN_ONLY else plan_facts.with_link(course, p.name, plan_facts.strip(text))
+        p.write_text(body, encoding='utf-8', newline='\n')
         print('wrote', p, '(the starter plan: headings and writer markers; its facts render from data)')
     return 0
 
