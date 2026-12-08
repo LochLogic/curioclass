@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Five days, 6 to 10. Day 6: three talk rules for the class circle (listen to the speaker, wait for a turn, answer what was said). Day 7: two points of view about one class question, side by side, without deciding who is right. Day 8: the spoken "I think ..., because ..." and the partner's "Why do you think that?" Day 9: the observation task, in groups of six, that is this unit's end-of-unit assessment. Day 10: small groups re-teach what the observation showed, then each child gets a brief fresh try.
+Five days, 6 to 10. Day 6: three talk rules for the class circle (listen to the speaker, wait for a turn, answer what was said). Day 7: two points of view about one class question, side by side, without deciding who is right. Day 8: the spoken "I think ..., because ..." and the partner's "Why do you think that?" Day 9: the observation task, in groups of six, that is this unit's end-of-unit assessment; its picture step opens day 10. Day 10: after the picture step, small groups re-teach what the observation showed, then each child gets a brief fresh try.
 
 ## How the days run
 
-Twenty to thirty minutes a day; the 30-minute route first, the 20-minute route in brackets. Days 6 and 7: three-minute reopen, eight-minute model, fourteen minutes of supported work, five-minute exit (2, 5, 9, 4). Day 8: four to reopen, seven to model, fourteen of partner practice, five for the exit (2, 4, 10, 4); the day 9 pictures stay in their envelope. Day 9: two minutes to start, twenty-five for five groups of six, three for a wonder wall look back (1, 17, 2). Day 10: two to reconnect, twenty for at most four groups, eight to finish children not yet heard (2, 13, 5). Notes before day 9 are practice; score only the later attempts.
+Twenty to thirty minutes a day; the 30-minute route first, the 20-minute route in brackets. Days 6 and 7: three-minute reopen, eight-minute model, fourteen minutes of supported work, five-minute exit (2, 5, 9, 4). Day 8: four to reopen, seven to model, fourteen of partner practice, five for the exit (2, 4, 10, 4); the day 9 pictures stay in their envelope. Day 9: two minutes to start, twenty-five for five groups of six, three for a wonder wall look back (1, 17, 2). Day 10: two to reconnect, twenty for the picture step of all five groups, eight for at most four groups, where children not yet heard are finished (2, 13, 5). Notes before day 9 are practice; score only the later attempts.
 
 ## The ideas, at an adult's level
 
