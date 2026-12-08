@@ -87,7 +87,7 @@ The same two cards, and a picture of an adult at paid work. Spoken: The owner wa
 
 ## s06-E19 (whole)
 
-The wonder wall and the source cards (Work Around Us, Jobs Book, Our Store Record) are before the child. Spoken: Why do people work? Say I think people work ___, because the ___ shows ___. The teacher scribes the answer beside the card the child picks.
+The wonder wall and the source cards (Work Around Us, Jobs Book, Our Store Record) are before the child. Spoken: Why do people work? Say I think people work ___. The teacher scribes the claim; the card and what it shows are asked next.
 
 ## s06-E20 (whole)
 
