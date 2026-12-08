@@ -122,7 +122,7 @@ Processes: create 161 to 163, 166; perform 164 to 166; respond 161, 163 to 166; 
 
 Course days 167 to 202 (36 days), level weeks 2 to 9.
 
-Three studied works come first (listening and score study with their setting), with the motif and register techniques taught on step cards before the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
+Three studied works come first (listening and score study with their setting), with text setting, minor keys with interval quality and compound meter taught on step cards before the idea bank that needs them, and leaps added to sight-singing; the text score comes inside the bank. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
 
 Critique day 193; revision day 194.
 
@@ -192,7 +192,7 @@ Processes: create 321 to 323, 326; perform 324 to 326; respond 321, 323 to 326; 
 
 Course days 327 to 362 (36 days), level weeks 2 to 9.
 
-Three studied works come first (listening and score study with their setting), with the motif and register techniques taught on step cards before the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
+Three studied works come first (listening and score study with their setting), with graphic notation, a drone and slow change with mixed and changing meter, and modes taught on step cards around the idea bank that needs them. The model log and its tastes and aim sentences sit between the studies and the making. The idea bank is the mid-unit evidence; the sketch, its one critique and its revision follow, then the log closes, the last making day and the sitting.
 
 Critique day 353; revision day 354.
 
@@ -220,7 +220,7 @@ Candidate (a complex form from Africa or the Americas): kept, one day (day 368),
 
 Course days 401 to 436 (36 days), level weeks 17 to 24.
 
-Interpretation studies come first, each with the composer's words or setting, then the harmony and expression techniques, then the expression map (the mid-unit evidence). Criteria come before judging; the critique and a revision come before the setting and medium, the final version, the showing and the sitting.
+Interpretation studies come first, each with the composer's words or setting, then the scoring techniques (orchestrating for the class's sounds; a full score layout with the alto and tenor clefs), then the expression map, scored at the end; the mid-unit evidence is the defended reading. Criteria come before judging; the critique and a revision come before the setting and medium, the final version, the showing and the sitting.
 
 Critique day 420; revision day 421.
 

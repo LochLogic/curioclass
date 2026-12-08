@@ -40,7 +40,7 @@ The bar asks for all four artistic processes in each course, and each year claim
 
 | Unit | Create | Perform | Respond | Connect |
 |---|---|---|---|---|
-| 1 | 3, 6, 7, 9 to 12, 14, 16 to 18 | 2, 4 to 7, 10 to 12, 14 to 16, 18 | 1, 8, 10, 13, 15, 17, 18 | touched day 8 (an artist's life, a company's setting) |
+| 1 | 3, 6, 7, 9 to 12, 14, 16, 18 | 2, 4 to 7, 10 to 12, 14 to 16, 18 | 1, 8, 10, 13, 15, 17, 18 | touched day 8 (an artist's life, a company's setting) |
 | 2 | 22 to 24, 26 to 30, 32 | 20, 23, 26, 28 to 30, 32 | touched days 21 (each student's one-line reaction to a choice in Bean's version) and 26 (critique) | 19, 21, 25, 29, 31, 32 |
 | 3 | 36, 40, 41, 43 to 46, 48 | 37, 38, 40, 41, 43, 45, 46, 48 | 35, 39, 42, 43, 45, 47, 48 | touched days 35 and 42 (works in their setting, purpose and audience) |
 | 4 | 51 to 53, 55 to 58, 60, 62 | 57 to 60, 62 | 54, 59, 61, 62 | 49, 50, 53, 55, 59 to 62 |
@@ -216,13 +216,13 @@ Total: 12 folds save 480 minutes of the frame's 192 x 40 = 7,680, leaving 180 se
 | 5 | S1: 65, 66, 67, 73; S2: 68, 70, 71 | S3: 69, 72; S4: 74, 75; S5: 76, 77; S6: 78, 79 | S7: 80 | S8: 81 | S9: 82 |
 | 6 | S1: 83, 84, 85; S2: 86, 89 | S3: 87, 88, 90; S4: 91, 92, 93 | S5: 94 | S6: 95 | S7: 96 |
 | 7 | S1: 99, 100, 101, 106 | S2: 102, 103; S3: 104 (making alone); S4: 105, 107; S5: 108, 109 | S6: 110 | S7: 111 | S8: 112 |
-| 8 | S1: 113, 114, 115, 117, 118 | S2: 116, 119, 120; S3: 121, 122, 123 | S4: 124 | S5: 125 | S6: 126 |
+| 8 | S1: 113, 114, 115, 117 | S2: 116, 119, 120; S3: 118, 121, 122, 123 | S4: 124 | S5: 125 | S6: 126 |
 | 9 | S1: 129, 130, 131, 137; S2: 132, 134, 135 | S3: 133, 136; S4: 138, 139; S5: 140, 141; S6: 142, 143 | S7: 144 | S8: 145 | S9: 146 |
 | 10 | S1: 147, 148, 151; S2: 149, 150, 153 | S3: 152, 154, 155; S4: 156, 157 | S5: 158 | S6: 159 | S7: 160 |
-| 11 | S1: 163, 164, 165, 166, 171 | S2: 167, 168; S3: 169 (making alone); S4: 170, 172; S5: 173 | S6: 174 | S7: 175 | S8: 176 |
+| 11 | S1: 163, 164, 165, 166 | S2: 167, 168; S3: 169 (making alone); S4: 170, 172; S5: 171, 173 | S6: 174 | S7: 175 | S8: 176 |
 | 12 | S1: 177, 178, 179, 180 | S2: 181, 183, 184; S3: 182, 185, 186, 187 | S4: 188 | S5: 189 | S6: 190 |
 
-The study sessions are full: on this path each study day is taught in short form, about ten minutes, with the written understanding work on the step and research cards, so no reader should take the path for the full course. A moved day keeps its order relative to what needs it (on unit 3's path the criteria card, day 39, still comes before any written judgment). The design units (3, 7, 11) now give the making its own session, with the tech rehearsals and the critique in the sessions after it. The unit plan times them.
+The study sessions are full: on this path each study day is taught in short form, about eight minutes, so a session holds at most four study days inside its set-up 3 and close 4 (32 + 7 = 39 minutes), with the written understanding work on the step and research cards, so no reader should take the path for the full course. A moved day keeps its order relative to what needs it (on unit 3's path the criteria card, day 39, still comes before any written judgment; on unit 8's, Kamiriithu, day 118, opens S3 ahead of day 122's line on it; on unit 11's, the paired judgment, day 171, sits in S5, still before the written check). The design units (3, 7, 11) now give the making its own session, with the tech rehearsals and the critique in the sessions after it. The unit plan times them.
 
 ## For the lead
 

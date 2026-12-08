@@ -116,7 +116,7 @@ Course days 81 to 96, school days 203 to 240 (year 1 school days 43 to 80), year
 
 **Arc.** Brahms (day 81), the retrieval and one song sung two ways (days 82 and 83) and the drill (day 84). Ladysmith Black Mambazo (day 85) and a second soft song (day 86) teach naming a performer's choice, drilled on day 87. The menu for a purpose (day 88), interests and experiences (day 89) and the "we chose ___ because ___" sentence (day 90) teach choosing. Groups pick and map (day 91), drill (day 92), practice a log pick (day 93), critique (day 94), revise (day 95) and make the kept log page (day 96). **Why this order:** the purpose that unit 5's beat and pitch served grows into loudness and speed chosen for a purpose, which unit 7's reply phrases use.
 
-**Assessments.** The end-of-unit assessment is the year 1 mid-year check (day 97, week 17): the performance item (MU:Pr4.3.1a), two talk items (MU:Re8.1.1a, with a prompt for the loudness choice and one for the speed choice; MU:Re7.1.1a), the look-for (MU:Cn10.1.1a) and the day 96 log page (MU:Pr4.1.1a). Respond day 98, with the partner-class showing.
+**Assessments.** The end-of-unit assessment is the year 1 mid-year check (day 97, week 17): the performance item (MU:Pr4.3.1a), two talk items (MU:Re8.1.1a, with a prompt for the loudness choice and one for the speed choice; MU:Re7.1.1a), the look-for (MU:Cn10.1.1a, a reason from what the child likes, knows or can do, or a public or story character's, marked the same) and the day 96 log page (MU:Pr4.1.1a). Respond day 98, with the partner-class showing.
 
 **Processes.** Create: days 91, 95. Perform: days 82 to 84, 91, 92, 94 to 96. Respond: days 81, 82, 85 to 89, 93, 94, 96. Connect: days 81, 85, 86, 89, 90.
 
@@ -166,7 +166,7 @@ Course days 145 to 160, school days 363 to 400 (year 2 school days 43 to 80), ye
 
 **Arc.** Boléro (day 145), the retrieval and smooth and short sounds (day 146), the expression map with planned parts (day 147) and the drill (day 148). Mozart's variations (day 149), a living maker's several takes (day 150) and Shenandoah (day 151) teach how choices serve intent, drilled on day 152. Explaining a pick (day 153, opened by retrieving unit 9's conducting and major and minor cards), interests and experiences (day 154, practiced again on day 160's log page before day 161 scores it) and the "we planned ___ because ___" line (day 155) come before groups map and rehearse (day 156), drill (day 157), critique (day 158), revise (day 159) and make the kept log page and map card (day 160). **Why this order:** unit 9's named tonality and meter give the words for explaining a pick, and unit 11's patterns for a purpose use the plan made here.
 
-**Assessments.** The end-of-unit assessment is the year 2 mid-year check (day 161, week 17): the look-for (MU:Pr4.3.2a), two talk items (MU:Re8.1.2a, MU:Re7.1.2a) and the day 160 log page and map card (MU:Pr4.1.2a, MU:Cn10.1.2a). Respond day 162, with the partner-class showing.
+**Assessments.** The end-of-unit assessment is the year 2 mid-year check (day 161, week 17): the look-for (MU:Pr4.3.2a), two talk items (MU:Re8.1.2a, MU:Re7.1.2a) and the day 160 log page and map card (MU:Pr4.1.2a; MU:Cn10.1.2a, the "we planned ___ because ___" line with a reason from what the child likes, knows or can do, or a public or story character's, marked the same). Respond day 162, with the partner-class showing.
 
 **Processes.** Create: days 147, 156, 159. Perform: days 146 to 148, 156 to 160. Respond: days 145, 149 to 154, 158, 160. Connect: days 145, 149 to 151, 154, 155, 160.
 

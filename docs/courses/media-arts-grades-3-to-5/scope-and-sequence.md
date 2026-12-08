@@ -37,12 +37,12 @@ Every earlier-grade row this course assumes, with its last use and treatment. No
 
 | Day | Row retrieved | Taught in | What the warm-up recalls |
 |---|---|---|---|
-| 41 | ma-g3-craft | unit 2 | the 24-frame flip book and spacing |
-| 58 | ma-g3-craft, ma-g3-make | units 2 and 3 | the crew roles, and the ordered frames kept from units 2 and 3 |
+| 41 | ma-g3-craft | unit 2 | the 12-frame loop in a flip book and its spacing |
+| 56 | ma-g3-craft, ma-g3-make | units 2 and 3 | the crew roles, and the ordered frames kept from units 2 and 3 |
 | 105 | ma-g4-craft | unit 6 | capture skills |
-| 120 | ma-g4-craft | unit 6 | stop-motion and the rotating roles |
+| 118 | ma-g4-craft | unit 6 | stop-motion and the rotating roles |
 | 170 | ma-g5-craft | unit 10 | capture in varied roles |
-| 186 | ma-g5-make, ma-g5-society | units 11 and 9 | emphasis for clarity, and the media-literacy checklist |
+| 184 | ma-g5-make, ma-g5-society | units 11 and 9 | emphasis for clarity, and the media-literacy checklist |
 
 ### Logic model (one page)
 
