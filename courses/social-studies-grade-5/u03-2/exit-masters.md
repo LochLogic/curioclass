@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: Curio Class original work, CC BY 4.0. Historical summaries credited below.
 ---
-# Private exit source cards and half slips
+# Exit source cards and half slips
 
 Teacher preparation: cut one half slip per student per day. Keep later slips covered.
 Copy only today source card alongside its slip. These are assessment pieces, never teaching displays.
@@ -26,9 +26,7 @@ Name: __________________
 
 Name the Act described by each notice.
 
-________________________________________________
-
-________________________________________________
+A: ______ B: ______ C: ______ D: ______ E: ______
 
 Explain why D could cause protest despite cheaper tea.
 

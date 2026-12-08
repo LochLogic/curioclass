@@ -39,11 +39,11 @@ Student: __________________ Date: __________________
 | s02-X22b | Request contrasted with operative decision | | | |
 | s02-X22c | Fixed term distinguished from hereditary status | | | |
 | s02-X23a | Delayed service; Free paid work | | | |
-| s02-X23b | Family/property evidence; Limits and discrimination | | | |
+| s02-X23b | Free parent and child; home ownership; Pennsylvania family details unknown; Discrimination and limits | | | |
 | s02-X24 | Defensible claim; N detail and reasoning; V detail and reasoning | | | |
 | s02-Q1a | Maternal inheritance; Baptism route blocked | | | |
 | s02-Q1b | 1751 | | | |
-| s02-Q1c | Common and uneven; Geographic limit | | | |
+| s02-Q1c | Uses both figures; Limit of the evidence | | | |
 | s02-Q1d | Supported named leader | | | |
 | s02-Q2a | Three labels; Forced crossing named | | | |
 | s02-Q2b | Two conditions; Consequence | | | |

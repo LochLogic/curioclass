@@ -14,6 +14,7 @@ Teacher: cut by day. Hide tickets until their exit part.
 
 Name: ____________________
 
+<!-- item: s01-X7a -->
 ### s01-X7a
 
 Pennsylvania protected certain religious beliefs. Virginia investors sought profit. Compare these founding aims.
@@ -22,13 +23,7 @@ ________________________________________________
 
 ________________________________________________
 
-### s01-X7b
-
-Massachusetts Bay banished Anne Hutchinson after a religious dispute. Explain what this shows about religious freedom there.
-
-________________________________________________
-
-________________________________________________
+s01-X7b is in the covered student-page Exit box, not on this slip.
 
 ## Day 8
 

@@ -14,9 +14,8 @@ People were confined below deck. The space grew hot without fresh air.
 Many became sick and died.
 
 ## B, Felix, petition to the Massachusetts provincial government, January 1773
-The petition describes children under others' control and a lack of secure property.
-It asks government for relief from slavery.
-These statements concern denied legal security, not the absence of family bonds.
+Our children's lives remain under others' control. We cannot securely possess property.
+We ask the province's government for relief from slavery.
 
 ## M4, made-up record
 Mara is an enslaved Black adult. Her enslaver sells her away from her family.

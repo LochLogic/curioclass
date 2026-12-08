@@ -18,6 +18,8 @@ Title: ______________________
 | Map key | Compass rose |
 |---|---|
 | ______ = ______ | North is the ______ wall |
+| ______ = ______ | |
+| ______ = ______ | |
 
 Scale: each box is ______ paces. | | | | |
 

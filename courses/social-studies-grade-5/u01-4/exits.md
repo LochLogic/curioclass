@@ -38,14 +38,9 @@ Soil and human choices also matter.
 
 Name: ____________________
 
-### s01-X11a
+The four made-up records and s01-X11a are in the covered student-page Exit box. Keep them visible for this slip.
 
-Made-up colonial records: New England relatives farm together. A Middle craftsperson earns wages. A Southern servant owes a bound term. A New England household enslaves someone. Name the four labor arrangements.
-
-________________________________________________
-
-________________________________________________
-
+<!-- item: s01-X11b -->
 ### s01-X11b
 
 Use the last made-up New England record. Explain what it shows about where slavery existed.

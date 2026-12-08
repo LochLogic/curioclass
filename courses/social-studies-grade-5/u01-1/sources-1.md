@@ -37,6 +37,12 @@ ________________________________________________
 
 ________________________________________________
 
+Name a preserved place, such as Cahokia or Mesa Verde. Which nations living today count its builders as ancestors?
+
+________________________________________________
+
+________________________________________________
+
 An invented history written in 2020 describes an agreement in 1621. Label event and account dates.
 
 ________________________________________________

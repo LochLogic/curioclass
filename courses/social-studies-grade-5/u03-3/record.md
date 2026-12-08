@@ -18,8 +18,8 @@ Student: __________________ Date: __________________
 | s03-X33 | Maker/date ; Audience/clue ; Purpose/clue | | | |
 | s03-X34a | Bounded shared fact | | | |
 | s03-X34b | Two clue-inference links | | | |
-| s03-X35a | Agreement ; Different statements ; Bounded conclusion | | | |
-| s03-X35b | Claim ; Two attributed details ; Reason for each ; Limit | | | |
+| s03-X35a | Agreement ; Different statements | | | |
+| s03-X35b | Claim ; Two attributed details ; Reason for each | | | |
 | s03-P33 | Separate metadata, addressee and request clues | | | |
 | s03-P34 | Single-source feature and limit | | | |
 | s03-P35 | One evidence-reason bridge | | | |

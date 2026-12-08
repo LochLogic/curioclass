@@ -14,6 +14,7 @@ Half-sheet ticket; no teacher key on this master.
 
 Name: __________________
 
+<!-- item: s04-X44a -->
 Made-up newsletter: Independence gave everyone equal rights in 1776. Explain why readers should investigate this claim.
 
 ________________________________________________________________
@@ -26,6 +27,7 @@ Teacher: The second judged item, s04-X44b, is on the covered student-page Exit b
 
 Name: __________________
 
+<!-- item: s04-X45a -->
 Congress, July 1776: The king controlled judges' jobs and pay. Explain the grievance's argument for separation and protection under law.
 
 ________________________________________________________________
@@ -38,6 +40,7 @@ Teacher: The second judged item, s04-X45b, is on the covered student-page Exit b
 
 Name: __________________
 
+<!-- item: s04-X46 -->
 Women took political action during the Revolution. Most could not vote; some voted in New Jersey. What promise/protection gap does this reveal?
 
 ________________________________________________________________

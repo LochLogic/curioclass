@@ -17,7 +17,7 @@ Student: __________________ Date: __________________
 |---|---|---|---|---|
 | s03-X30a | Five names | | | |
 | s03-X30b | Retained duty ; Consent | | | |
-| s03-X31 | Earlier institutions ; Local consent conflict ; Restricted participation | | | |
+| s03-X31 | Earlier governing experience ; Link to parliamentary tax conflict | | | |
 | s03-X32a | Congress petition ; Sons organized pressure | | | |
 | s03-X32b | Petition versus coercion | | | |
 | s03-P30 | Named-date ordering | | | |

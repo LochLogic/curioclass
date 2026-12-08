@@ -6,7 +6,7 @@ stretch: 2
 version: draft, not yet taught
 credit: Curio Class original work, CC BY 4.0. Historical summaries credited below.
 ---
-# Private exit work, day 17
+# Exit work, day 17
 Name: __________________
 
 Map X17: original outline without routes.
@@ -14,7 +14,7 @@ Map X17: original outline without routes.
 ![Map X17, no arrows or route bank](map-exit17.svg)
 
 
-## Exit box, student page
+## Exit box
 [[s02-X17a]]
 
 ________________________________________________

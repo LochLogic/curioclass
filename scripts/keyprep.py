@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import keyread  # noqa: E402
 
 ROOT = keyread.ROOT
-COURSES = ()   # checked by the gate; a course joins once its prep faults are cleared (before its first key read)
+COURSES = ('social-studies-grade-5',)   # checked by the gate; a course joins once its prep faults are cleared (before its first key read)
 FRONT = re.compile(r'\A---\n(.*?)\n---\n', re.S)
 PRINT = re.compile(r'^print:\s*(.*)$', re.M)
 NAMED = re.compile(r'([\w.-]+\.(?:md|svg|png))')

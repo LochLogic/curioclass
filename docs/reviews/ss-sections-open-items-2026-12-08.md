@@ -4,10 +4,9 @@ Items left open by the section reads, key reads and re-green reads. None blocks 
 
 ## Needs a person (not reachable from the cloud)
 
-- **Grade 2 unit 1, day 15 Vermont map (source 15A).** The imprint transcript (J. H. Colton, 1855, 172 William
-  Street, New York) comes from the dealer's description; Commons answered 429 and the dealer page 403. Someone must
-  read the imprint off the full-size image. Until then the unit 1 key read stays "incomplete" on this one open
-  point; settle it with `keyread.py settle` and a short report once checked. If it differs, fix items s01-E15 to E17.
+- **Grade 2 unit 1, day 15 Vermont map (source 15A): done 2026-12-08.** Read off the full image on the PC; transcript,
+  E15 to E17 and 15A follow it; the unit 1 key read passes.
+- **Grade 3 day 159 packet B photograph:** see "Browser checks" below.
 - **Grade 2 unit 6, Photograph P (source 80F, Marion Post Wolcott, Berlin NH).** Checked on loc.gov by the fixer;
   a person should look at it before printing.
 - **Grade 1 s01-E5 photo** was never checked against nps.gov.
@@ -70,3 +69,36 @@ Owner or data calls (small, not blocking):
   / sources-78.md copies of the day 78 sheet (d078 replaces both), E6a/E6c overlap, s04-E3b could accept "Lucayan
   (Taíno)", P48-2 practice answer close to the reserved s03-A1d answer, F-ocean reuses M-ocean's dot layout, d037 sheets
   have no name line, s02-E1 steps could name "Nova Scotia or the Atlantic".
+
+## Grade 5 (added 2026-12-08: all 43 sections, 10 units and the scope green; key reads pass for units 1 to 3)
+
+- **Units 4 to 10 key reads wait for day writing** (Lemay's choice "Plans all units, key reads 1-3"). Unit 4 has days
+  for sections 4.1 and 4.2 only; units 5 to 10 have none.
+- **Day 25 prints the unit 2 test in two forms** (assessment-25.md and the d025.md student page; map M3 drawn
+  differently, source sheets handed out differently). Readers logged it small three times; keep one form at the next
+  day edit.
+- **Plan notes, small:** u02-4.md:130 says Q1b reads its fact from M2, which gives Georgia's ban years, not "last
+  colony" (the child infers it); context-25.md:10 lists M3 and M4 as printed; s01.md card 5 meaning A says "agreed to
+  serve", which fits indentured servants but not convict or child servants; u01-1.md:28 quotes older Q7 wording;
+  d008.md:42 keeps only preface notes, so the Q2b finding lives on the collected X8 slip; the day 13 packet may be just
+  over 350 words (u01-4.md:255).
+- **Earlier SOFT notes from the section reads:** marking minutes (45 vs 120); errors.csv E/W text; shows practice rows;
+  the M5 panel states two of Q5's three scored facts (left: it is the source's own payment context); s02-Q8b steps;
+  s03-Q8b "Historical scope"; Q7a printed reference gives placements away; "100 for 25" should be "120 for 30";
+  u04-1.md:39 W repair "45 or 46" should say 46; the Northup quotation is still to choose; days 57/59 opens_min.
+- **Gate lines on day pages (baseline, not new):** d014's last At home part; s02-R26a/b never handed back on day 27.
+
+## Browser checks (PC, 2026-12-08)
+
+- Grade 2 15A Vermont imprint: applied; unit 1 key read passes.
+- Grade 3 U7B Buell: all five map points confirmed; the imprint has no year (1784 rests on the LOC page); noted in
+  sources.csv.
+- Grade 3 U5AK John Smith map: the scan record says "No known copyright restrictions" but also CC BY-NC-SA, location
+  a private collection; the Leventhal exhibit image is the 1635 printing, not 1624. sources.csv now records it as
+  public domain (a faithful scan of a 1600s map adds no US copyright) with the license noted. **Lemay's call** if a
+  stricter rule is wanted. Any printed crop must name the printing shown.
+- **Grade 3 day 159 packet B photo, still open.** Candidates: the NPS photo of the Hayden House, 66 Phillips Street
+  (nps.gov/places/lewis-and-harriet-hayden-house.htm, "NPS Photo", no date on the page; Commons says 2018), and the NPS
+  page's Lewis Hayden portrait (credited "Public Domain", the State Library album dates it 1873). The goal asks for a
+  dated photograph, so the date needs confirming (loc.gov blocked a bot check from the PC too). Then the section 7.5
+  piece, day 159 and the Q1 items follow, with a key reread.

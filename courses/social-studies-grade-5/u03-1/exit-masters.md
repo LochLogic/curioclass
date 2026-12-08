@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: Curio Class original work, CC BY 4.0. Historical summaries credited below.
 ---
-# Private exit source cards and half slips
+# Exit source cards and half slips
 
 Teacher preparation: cut one half slip per student per day. Keep later slips covered.
 Copy only today source card alongside its slip. These are assessment pieces, never teaching displays.
@@ -35,7 +35,7 @@ ________________________________________________
 
 ## Day 28 source card, reveal with the exit
 
-Use ohio-exit.svg. Claims are not ownership. Oneida Nation describes fur-trade rivalry and differing alliances. Delaware Nation identifies Lenape sovereignty and homeland.
+Use ohio-exit.svg. Claims are not ownership. Oneida Nation describes fur-trade rivalry and differing alliances. Delaware Tribe of Indians identifies a Lenape homeland and a Lenape government today.
 
 ## Day 28 half slip
 

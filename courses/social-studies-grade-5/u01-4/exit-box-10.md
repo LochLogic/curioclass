@@ -18,19 +18,19 @@ Use the dated exit map and name bank. Label all thirteen numbered colony footpri
 
 | Name bank |
 |---|
-| New Hampshire |
-| Massachusetts |
-| Rhode Island |
 | Connecticut |
-| New York |
-| New Jersey |
-| Pennsylvania |
 | Delaware |
-| Maryland |
-| Virginia |
-| North Carolina |
-| South Carolina |
 | Georgia |
+| Maryland |
+| Massachusetts |
+| New Hampshire |
+| New Jersey |
+| New York |
+| North Carolina |
+| Pennsylvania |
+| Rhode Island |
+| South Carolina |
+| Virginia |
 
 
 Write each name beside its map number.

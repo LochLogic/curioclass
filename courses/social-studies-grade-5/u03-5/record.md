@@ -17,7 +17,7 @@ Student: __________________ Date: __________________
 |---|---|---|---|---|
 | s03-X39a | Two locations ; Authentic-map evidence separate | | | |
 | s03-X39b | Adams action-effect ; Wheatley action-effect ; Attribution | | | |
-| s03-X40 | Condition ; Two attributed details ; Two reasons ; Evidence limits | | | |
+| s03-X40 | Condition ; Two attributed details ; Two reasons | | | |
 | s03-X41 | Condition ; Two attributed details ; Two reasons | | | |
 | s03-Q1 | Identity/date for each ; Audience/clue for each ; Purpose/clue for each | | | |
 | s03-Q2a | Agreement ; Conflict ; Access and position for each | | | |
@@ -26,12 +26,12 @@ Student: __________________ Date: __________________
 | s03-Q3b | Debt/defense ; Revenue connection | | | |
 | s03-Q3c | Six policy matches | | | |
 | s03-Q4a | Local elected consent | | | |
-| s03-Q4b | Earlier development ; Revolutionary significance ; Unequal participation | | | |
+| s03-Q4b | Earlier development ; Revolutionary significance | | | |
 | s03-Q5 | Seven distinct role/outcome judgments | | | |
 | s03-Q6a | Five roles | | | |
 | s03-Q6b | One supported effect | | | |
 | s03-Q7a | Two placements ; Authentic component separate | | | |
-| s03-Q7b | Constructed portrayal ; Public representation ; Limit | | | |
+| s03-Q7b | Constructed portrayal ; Public representation | | | |
 | s03-Q8a | Two relevant details ; Attribution | | | |
 | s03-Q8b | Condition/claim ; Reason for each detail ; Historical scope | | | |
 | s03-Q9a | Other reader ; Specific use | | | |

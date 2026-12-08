@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import keyread  # noqa: E402
 
 ROOT = keyread.ROOT
-COURSES = ('social-studies-grade-1', 'social-studies-grade-2', 'social-studies-grade-3', 'social-studies-grade-4')   # checked by the gate; add a course once its pages carry item marks
+COURSES = ('social-studies-grade-1', 'social-studies-grade-2', 'social-studies-grade-3', 'social-studies-grade-4', 'social-studies-grade-5')   # checked by the gate; add a course once its pages carry item marks
 LEANS = re.compile(r'^leans_on:\s*(.*)$', re.M)
 
 

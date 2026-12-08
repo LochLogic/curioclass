@@ -8,6 +8,8 @@ credit: All ours.
 ---
 # Assessment source sheet, day 13
 
+Printed per child: this sheet with the card 5 map; children label footprints, circle a symbol and underline details on it.
+
 ## Sources
 
 1. Aquinnah, modern history: disease devastated villages; communal practices conflicted with English private claims.
@@ -28,25 +30,37 @@ Summaries; Easton mediates leaders' complaints.
 
 | Name bank |
 |---|
-| New Hampshire |
-| Massachusetts |
-| Rhode Island |
 | Connecticut |
-| New York |
-| New Jersey |
-| Pennsylvania |
 | Delaware |
-| Maryland |
-| Virginia |
-| North Carolina |
-| South Carolina |
 | Georgia |
+| Maryland |
+| Massachusetts |
+| New Hampshire |
+| New Jersey |
+| New York |
+| North Carolina |
+| Pennsylvania |
+| Rhode Island |
+| South Carolina |
+| Virginia |
 
 
 New England: short summers/oats; Middle: longer seasons/wheat; Southern: long warmth/tobacco.
 Tobacco must mature before frost.
 
-Labor words: family; wage; bound term; enslaved.
-Meanings: A, limited service term; B, relatives' work; C, forced under slavery; D, paid employment.
+| Labor word bank |
+|---|
+| family |
+| wage |
+| bound term |
+| enslaved |
+
+| Meanings box |
+|---|
+| A. people who agreed to serve a master for a set number of years, often to repay their passage |
+| B. relatives working their own farm or shop |
+| C. people held as property and forced to work without pay, for life |
+| D. workers paid money for each day or week of work |
+
 Open circle: enslaved labor. Symbols show presence.
 
