@@ -570,3 +570,14 @@ are listed in the fix reports, not here.
 - US Copyright Office, fair use index, https://www.copyright.gov/fair-use/: opened 2026-11-26 without a block (library 9 to 12).
 - EEOC, enforcement guidance on preemployment disability-related questions and medical examinations, https://www.eeoc.gov/laws/guidance/enforcement-guidance-preemployment-disability-related-questions-and-medical: opened 2026-11-26, public domain; what an employer may ask before an offer (career pathways 9 to 12).
 - Bureau of Labor Statistics, CPS table 37, median weekly earnings, https://www.bls.gov/cps/cpsaat37.htm: opened 2026-11-26, public domain; 2025 figures are 11-month averages that exclude October (career pathways 9 to 12).
+
+## Science and social studies approach pages (2026-12-08)
+
+The sources opened for docs/APPROACH-SCIENCE.md and docs/APPROACH-SOCIAL-STUDIES.md are recorded once, in each page's
+own Sources table (address, date read, what was read). New to this file through them: the NRC Framework chapter 5,
+America's Lab Report (2006), Science and Engineering for Grades 6-12 (2019), Developing Assessments for the NGSS
+(2014), the NSTA safety position statement (2024 revision); the Fordham report (Tyner and Kabourek, 2020), the WWC
+review of Kim et al. (2022), Reisman (2012), the Library of Congress getting-started page, Learning for Justice's
+Teaching Hard History K-5 introduction and "Another Slavery Simulation", the Digital Inquiry Group history lessons
+page, and Pace, Soto-Shed and Washington (Brookings, 2022). The C3 Framework PDF could not be text-extracted from the
+cloud, so the social studies page cites it by section, not page.

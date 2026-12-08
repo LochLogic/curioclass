@@ -1059,8 +1059,10 @@ for g in RECESS:
         shutil.copy2(g['file'], dest / 'play' / 'index.html')
         render('recess-game.html', g['url'], g=g)
 render(f'pages/{ABOUT}.html', '/about/')
-for name in ['teachers', 'privacy', 'accessibility', 'license']:
+import credits as _credits  # noqa: E402  the one full credits list, shown on /license/ (scripts/credits.py)
+for name in ['teachers', 'privacy', 'accessibility']:
     render(f'pages/{name}.html', f'/{name}/')
+render('pages/license.html', '/license/', credits=_credits.build())
 render('404.html', '/404.html', index=False)
 
 (DIST / 'sitemap.xml').write_text(

@@ -102,9 +102,9 @@
   <section class="group">
     <h2>Credits</h2>
     {% if c.adapted %}
-    <p class="cp-prose">Written by Curio Class. Many of this course's days will be adapted from an openly licensed curriculum, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and changed by Curio Class; each adapted day carries its own credit line.</p>
+    <p class="cp-prose">Written by Curio Class. Many of this course's days will be adapted from an openly licensed curriculum, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and changed by Curio Class; each adapted day carries its own credit line. The full list is on the <a href="/license/#credits{% if c.shown %}-{{ c.slug }}{% endif %}">License page</a>.</p>
     {% else %}
-    <p class="cp-prose">Written by Curio Class. Where a day draws on an openly licensed or public-domain source, that day carries its own credit line.</p>
+    <p class="cp-prose">Written by Curio Class. Where a day draws on an openly licensed or public-domain source, that day carries its own credit line. The full list is on the <a href="/license/#credits{% if c.shown %}-{{ c.slug }}{% endif %}">License page</a>.</p>
     {% endif %}
   </section>
   <div class="cp-pager"><a href="/courses/">All courses</a>{% if c.units %}<a href="{{ c.units[0].url }}">Unit 1: {{ c.units[0].title }}</a>{% endif %}</div>
