@@ -9,7 +9,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Assessment source and rights notes
 
-Teacher only. Before class, print assessment.md, sources-78.md, the two diagrams and blank landscape paper. Read the descriptions neutrally; explain that they describe actual records. No historical image is reproduced. B and C use accessible catalog descriptions because reproduction rights were not established. A describes a genuine recorded pin, not a fabricated object.
+Teacher only. Before class, print day 78's combined student page (d078.md), one per child. It replaces assessment.md and sources-78.md, which are matching masters with the same source wording; do not print them too. Read the descriptions neutrally; explain that they describe actual records. No historical image is reproduced. B and C use accessible catalog descriptions because reproduction rights were not established. A describes a genuine recorded pin, not a fabricated object.
 
 A: Source CAMP: Parks Canada, Culture and history, 2024. [Reference](https://www.parcs.canada.ca/lhn-nhs/nl/meadows/culture). Original factual summary; no source image or modern wording reproduced.
 
