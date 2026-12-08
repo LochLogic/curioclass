@@ -7,11 +7,11 @@ credit: ours
 ---
 # Day 24 exit ticket
 
-Original factual summary of the three government references.
+The office records are on Side 1 of your student page.
 
 **s02-X24**
 
-Canada's prime minister leads a government needing the elected House's confidence. Mexico and the United States have presidents. Each has lawmakers and courts. Explain one government difference involving Canada's confidence requirement.
+Use the office records. Explain one way Canada's government differs from Mexico's or the United States'.
 
 _________________________________________________________________
 

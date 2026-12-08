@@ -153,7 +153,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: Taíno people.
   - Wrong: Nobody already lived there. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3c** asks: Explain which taught aim best fits F's commission clue.
-  - Answer: Seeking resources: the king wanted places reported to hold gold and riches.
+  - Answer: Seeking resources (or wealth, gold and riches): the king wanted places reported to hold gold and riches.
   - Wrong: Only harmless curiosity. (error D, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3d** asks: Contrast that aim with a documented effect on Native people.
   - Answer: Seeking resources was an aim; Cartier's seizure of captives took people from their homeland.
@@ -182,13 +182,11 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: Voyages threatened Native control without ending Native community life. E reports Cortés taking towns by conquest. G describes Carlos Cerecedo Cruz assisting language-revitalization research today. These show coercive change alongside present Native agency.
   - Wrong: I like ships best. (error I, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: Voyages happened, then more voyages happened. (error V, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-  - Wrong: E and G, with no details. (error J, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-  - Wrong: Two details from E are two sources. (error W, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E6b** asks: Why does this question matter to another reader?
   - Answer: Readers need accurate accounts of conquest and continuing Native communities.
   - Wrong: Ships are fun for me. (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E6c** asks: Scored from the work you handed in. Write nothing here.
-  - Answer: The Q6 paragraph uses distinct E and G details, with reasons supporting its argument.
+- **E6c** asks: Scored from the E and G details in your Q6 paragraph. Write nothing here.
+  - Answer: The Q6 paragraph uses a specific detail from E and a distinct one from G, each supporting its argument.
   - Wrong: E and G are two titles, with no details. (error J, Titles alone do not supply distinct source evidence. Score the same Q6 paragraph)
   - Wrong: Two details from E are two sources. (error W, Two details from one document remain one source. Score the same Q6 paragraph)
 

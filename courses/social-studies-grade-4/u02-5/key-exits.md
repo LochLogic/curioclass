@@ -75,8 +75,8 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **E2a** asks: Name two source kinds for deciding whether bicycle trade helps everyone.
   - Answer: Order records plus affected buyer/producer accounts; accept complementary relevant kinds.
   - Wrong: Pretty pictures only. (error J, Decoration determines usefulness. Compare the stimulus; judge content separately from English grammar)
-- **E2b** asks: Choose two among D, E, and F for their differing viewpoints.
-  - Answer: D and E give producers and buyers, benefits and costs. F alone omits losses. Alternative pair must acknowledge missing evidence and differing experiences.
+- **E2b** asks: Explain how D and E together show more viewpoints than F.
+  - Answer: D gives a Canadian workshop's and suppliers' view; E gives United States buyers' and rival assemblers' views, so together they show gains and losses. F gives only the seller's side and omits losses.
   - Wrong: Only agreeing promotions matter. (error A, Only agreeing views count. Compare the stimulus; judge content separately from English grammar)
 - **E2c** asks: Gather one useful detail each from D and E.
   - Answer: D: imported components, order growth or group effects. E: buyer prices or rival assembler losses. Name each.
@@ -114,7 +114,6 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
   - Answer: Bounded argument for shared reliance or unequal effects; D's components/orders and E's buyer/rival effects linked. Score claim/reasoning here once; source support separately E10.
   - Wrong: True because I like it. (error G, Preference replaces supported claim. Compare the stimulus; judge content separately from English grammar)
   - Wrong: This evidence proves an unrelated claim. (error D, Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar)
-  - Wrong: Two titles prove it. (error N, Source titles replace details. Compare the stimulus; judge content separately from English grammar)
 - **E10** asks: Scored from the work you handed in for E6. Write nothing here.
   - Answer: Only E6's multiple-source support: distinct relevant D/E details linked to claim. Do not score claim/reasoning twice.
   - Wrong: D and E are my sources. (error N, Source titles replace details. Compare the stimulus; judge content separately from English grammar)
@@ -142,8 +141,8 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **P38a-Q** asks: Explain why the poster cannot show every neighbor's experience.
   - Answer: It encourages visits and supplies a claim of quietness, not accounts or observations covering every neighbor.
   - Wrong: The club says quietest, so no neighbor is disturbed. (error Q, Anticipated error in the assigned fresh component; use the single named look-for)
-- **P38b-I** asks: Explain which theater these records describe.
-  - Answer: Elm Theater only. These records do not describe every theater.
+- **P38b-I** asks: Do these records show that every theater opened May 6? Explain.
+  - Answer: No. These records describe only Elm Theater, so they cannot show what every theater did.
   - Wrong: Every theater opened May 6. (error I, Anticipated error in the assigned fresh component; use the single named look-for)
 - **P38b-K** asks: Explain whether the seat opinion makes the recorded opening date false.
   - Answer: No. Judge each claim separately: the independent register and notice support May 6. Best seats is a preference.
@@ -160,7 +159,7 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **P38c-O** asks: Explain what a late paper delivery could interrupt.
   - Answer: It could interrupt making and delivering envelopes because the producers need that imported input.
   - Wrong: The makers produce every input themselves. (error O, Anticipated error in the assigned fresh component; use the single named look-for)
-- **P38d-H** asks: Suggest one missing detail that would strengthen the given explanation.
+- **P38d-H** asks: Suggest one detail from the records that would strengthen the given explanation.
   - Answer: Add that the freight record lists resumed deliveries. This supports actual use after reopening; merely praising the sentence does not improve its evidence. Accept the repair log's record that the canal reopens as the missing detail.
   - Wrong: It is good because it is short. (error H, Anticipated error in the assigned fresh component; use the single named look-for)
 - **P38d-P** asks: Explain why a freight planner might need these records.

@@ -34,8 +34,9 @@ ________________________________________________
 
 Brook Basin: pond (1,2); road from (0,0) to (3,0); bridge (2,0).
 Each square side represents one kilometer. North is up.
+Start at (0,0), the lower-left corner. Count east first, then north.
 
-Map the features using a consistent key.
+Map this fresh source fragment with a key.
 
 ![Blank retry grid](retry-grid.svg)
 

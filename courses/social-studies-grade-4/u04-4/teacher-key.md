@@ -38,7 +38,7 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 ## Day 72
 
 - **X72-1** asks: Trace the army's next leg, using the travel note.
-  - Answer: East from Hawikuh to Tiguex.
+  - Answer: From Hawikuh to Tiguex, east and a little north on the inset.
   - Wrong: The line goes back toward Compostela. (error x, Reads the leg backward; reread the travel note and north arrow)
 - **X72-2** asks: How does this detail challenge describing the expedition as only a search for wealth?
   - Answer: It also occupied an existing settlement and used it as a food-stocked base.

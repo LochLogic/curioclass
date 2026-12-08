@@ -37,8 +37,8 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 
 ## Day 24
 
-- **X24** asks: Canada's prime minister leads a government needing the elected House's confidence. Mexico and the United States have presidents. Each has lawmakers and courts. Explain one government difference involving Canada's confidence requirement.
-  - Answer: Canada's prime minister leads a government needing the House's confidence; Mexico and the United States have presidents. Accept another difference the card supports.
+- **X24** asks: Use the office records. Explain one way Canada's government differs from Mexico's or the United States'.
+  - Answer: Any one difference the office records support, saying which country has which: Canada's prime minister leads a government needing the elected House's support, while a president leads the executive in Mexico and the United States; Canada is a parliamentary democracy within a constitutional monarchy, while the others are federal presidential republics; or Parliament makes Canada's laws, while Congress makes them in the others.
   - Wrong: Canada's prime minister is its president. (error D, Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar)
   - Wrong: Any other unsupported or missing response. (error x, Check the printed evidence and look-fors; record the unmet component)
 - **P24** asks: Fill the government table, one office and function per row.

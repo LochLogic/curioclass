@@ -14,7 +14,7 @@ Given explanation: Reopening allowed freight again.
 
 **s02-P38d-H**
 
-Suggest one missing detail that would strengthen the given explanation.
+Suggest one detail from the records that would strengthen the given explanation.
 
 _________________________________________________________________
 

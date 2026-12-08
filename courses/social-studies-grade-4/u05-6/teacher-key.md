@@ -158,7 +158,7 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
   - Answer: Northwest inset; 1867 purchase from Russia.
   - Wrong: It immediately became a state. (error A, One predicted content diagnosis; equivalent supported wording accepted)
 - **E2-4** asks: Complete A's location, year and method row for Puerto Rico.
-  - Answer: Caribbean inset; 1898 war with Spain ended in treaty cession; territory, not state.
+  - Answer: Caribbean inset; 1898 war with Spain ended in treaty cession.
   - Wrong: It was purchased from Russia. (error T, One predicted content diagnosis; equivalent supported wording accepted)
 - **E2-5** asks: Explain how the acquisition methods in your grid differ.
   - Answer: Louisiana/Alaska purchases differ from Oregon boundary agreement and Puerto Rico war/treaty cession.
@@ -193,7 +193,7 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
   - Answer: Texas declared independence from Mexico in 1836; joined United States in 1845.
   - Wrong: Both events happened in 1836. (error F, One predicted content diagnosis; equivalent supported wording accepted)
 - **E6-3** asks: Explain the war transfer and later southern strip, including their dates.
-  - Answer: War 1846 to 1848; treaty 1848 transferred much of Arizona/New Mexico; Gadsden signed 1853, finalized 1854.
+  - Answer: War 1846 to 1848; treaty 1848 transferred much of Arizona/New Mexico; later southern strip 1853 or 1854 (Gadsden signed 1853, finalized 1854); either date earns credit.
   - Wrong: All Arizona and New Mexico came in 1836. (error F, One predicted content diagnosis; equivalent supported wording accepted)
 - **E7-1** asks: Locate California, Utah and Mexico's former part of Colorado on A.
   - Answer: California coast; Utah east of Nevada; only former Mexican portion of Colorado.

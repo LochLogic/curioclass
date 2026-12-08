@@ -5,7 +5,7 @@ unit: 5.6
 version: draft, not yet taught
 credit: All ours.
 ---
-# Source A river inset, teacher-held
+# Source A river inset, held until Q8
 
 Hold until Q8. Schematic connection, not to scale.
 

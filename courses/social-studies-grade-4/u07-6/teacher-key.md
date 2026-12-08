@@ -136,7 +136,7 @@ Before class: keep keys separate from child pages.
   - Answer: Flood-blocked access prompted residents to petition. The council heard evidence and considered costs before approving another entrance. Access-test results and comments then led to a step-free route. A request alone was not adoption.
   - Wrong: The petition itself adopted the rule. (error F, Council approval follows the request)
 - **P2** asks: Compare challenges and opportunities; relate your proposal.
-  - Answer: P faces cost/access constraints and offers a more usable entrance. J shows community ideas shaping a council draft under tight time and funding choices. Relate a planning principle and local difference to the revised proposal; neither record establishes eliminated risk.
+  - Answer: P faces cost/access constraints and offers a more usable entrance. J shows community ideas shaping a council draft under tight time and funding choices. Relate a planning principle to the revised proposal; neither record establishes eliminated risk.
   - Wrong: Every place should copy exactly the same policy. (error G, Cost, authority, location and local needs differ)
 - **A1** asks: Use West C and another source. Explain both links in one paragraph.
   - Answer: For example: People sustain community learning while adapting shared places. WE1 shows the Makah public museum maintaining access to history. P shows a council changing shelter access after evidence. Both connect community activity with public places. Accept other qualified claims with distinct details and explained links.
