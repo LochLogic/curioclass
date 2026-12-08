@@ -26,4 +26,4 @@ The class places them left to right. "The move and the telling are two dates."
 
 ## Ellis Island (8 minutes)
 
-Two plain sentences, credit National Park Service, Ellis Island history page, read November 2026: "Ellis Island was an immigration station in New York Harbor. It was open from 1892 to 1924 and was the largest and busiest in America."
+Two plain sentences, credit National Park Service, Ellis Island fact sheet, read December 2026: "Ellis Island was an immigration station in New York Harbor. It opened in 1892 and closed in 1954."

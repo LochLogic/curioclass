@@ -21,7 +21,7 @@ One printed pair for each pair of children and one for the wall. Plain line draw
 
 ## Said aloud
 
-"A physical map shows land and water. A political map shows countries and their borders. Each map has its own key." The teacher reads each key and each title; a child is never asked to count the countries. On day 49 the teacher points to the Sahara on map A and shows that it reaches across several country lines on map B: "A physical region can cross country borders." Pip says on day 48: "Africa is a country" (A), then "the map with more colours shows the borders" (B). The right idea is said beside each.
+"A physical map shows land and water. A political map shows countries and their borders. Each map has its own key." The teacher reads each key and each title; a child is never asked to count the countries. On day 49 the teacher points to the Sahara on map A and shows that it reaches across several country lines on map B: "A physical region can cross country borders." Pip says on day 48: "Africa is a country" (A), then "the map with more colors shows the borders" (B). The right idea is said beside each.
 
 ## Key (teacher)
 

@@ -25,7 +25,7 @@ Day 42: a repair, the Response Box, the Action Record, a model, supported work w
 
 ## The errors, in plain words
 
-Pip says each wrong idea once: we voted, so our poster worked (E, day 42); the tray guide knows how to bake (J, day 41, traced in a small group on day 42); I choose it because I say so (K, day 43); the walkers who skip muddy days changed nothing, so it is only adapting (A, day 43). Every letter of the unit is answered on day 45 by group.
+Pip says each wrong idea once: we voted, so our poster worked (E, day 42); the sewing machine knows how to sew (J, day 41, traced in a small group on day 42); I choose it because I say so (K, day 43); the raised house is only adapting (A, day 43). Every letter of the unit is answered on day 45 by group.
 
 ## Supplies for the section
 

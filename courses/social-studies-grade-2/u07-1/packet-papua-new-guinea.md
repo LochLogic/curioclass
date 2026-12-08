@@ -21,7 +21,7 @@ Credit strip: "Made by Curio Class, 2026, from Natural Earth public domain map d
 
 **Work.** The country sells coffee, logs and palm oil to other countries. Port Moresby is the capital, and the National Parliament is there.
 
-Credit strip: "Made by Curio Class, 2026, from Papua New Guinea's official travel site (Highlands Region; Port Moresby), read November 2026. Where made: Curio Class. What it is for: to help us learn about land and water, and work."
+Credit strip: "Made by Curio Class, 2026, from two reference encyclopedias (Papua New Guinea articles), read November 2026. Where made: Curio Class. What it is for: to help us learn about land and water, and work."
 
 ## People Today page
 
@@ -31,7 +31,7 @@ Credit strip: "Made by Curio Class, 2026, from Papua New Guinea's official trave
 
 **Everyday life.** Many people use more than one language. They may use their own language, Tok Pisin and English at different times.
 
-Credit strip: "Made by Curio Class, 2026, from Papua New Guinea's official travel site (Port Moresby; languages), read November 2026. Where made: Curio Class. What it is for: to help us learn about people today."
+Credit strip: "Made by Curio Class, 2026, from Papua New Guinea's official travel site (cities; languages) and two reference encyclopedias (Papua New Guinea articles), read November 2026. Where made: Curio Class. What it is for: to help us learn about people today."
 
 ## Illustration
 

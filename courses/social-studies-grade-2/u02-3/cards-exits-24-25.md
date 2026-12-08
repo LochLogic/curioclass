@@ -21,4 +21,4 @@ Every card prints "invented for practice". Plain black line drawing on white. Cr
 **Picture:** Two panels, a small map of South America with a dot above them. Left panel, dated 1980: a market stall, a path and a pond. Right panel, dated 2020: the same stall and path, a smaller pond and a new footbridge beside the stall.
 **Caption under the pair:** Less rain fell, so the pond is smaller.
 
-**Mark:** Circle one thing that is new in 2020. **Spoken:** "Show me this continent on the globe." "Say one thing that stayed the same on the diagram." "Which change on the diagram is physical?" "Which change on the diagram is cultural?" "What does the card say about why the pond is smaller?" "Which picture is nearer to today?"
+**Mark:** Circle one thing that is new in 2020. **Spoken:** "Show me this continent on the globe." "Say one thing that stayed the same on the diagram." "Which change on the diagram is physical?" "Which change on the diagram is cultural?" "What does the card say about why the pond is smaller?" "Which picture is nearer to today?" "Say one thing that changed on Harbor Street between the two dates."

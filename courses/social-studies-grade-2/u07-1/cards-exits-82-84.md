@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 82 to 84
 
-Every card prints "invented for practice" in small letters. Reserved: print each only on the exit of its day. One judged paper row on each quarter page; the other ask is spoken and heard from the rotating six. The teacher reads every ask aloud, one at a time. Exit and check cards are first seen at the child's own turn. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Every card prints "invented for practice" in small letters. Reserved: print each only on the exit of its day. One judged paper row on each quarter page; the other ask is spoken and heard from the rotating six. The teacher reads every ask aloud, one at a time. Exit and check cards are first seen at the child's own turn. Each of the six places their own token at the start of their turn, before the spoken ask, so the spoken ask never gives away the mark. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 ## Day 82 exit card: country card
 

@@ -11,9 +11,9 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Card notes
 
-- Turned rose (item s01-E22): after the compass rose is read, each table turns its Willow Garden card a quarter turn so the rose points to the left of the card.
-- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on the table's card; the teacher reads the counters on each table once.
-- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York.
+- Turned rose (item s01-E22): the table's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
+- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; the teacher reads each child's counter once.
+- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York (provisional until the imprint is read off the full image). Card 4, the signed classroom map, gives the maker (Curio Class) and the making place (a school office) for any part the Vermont map leaves unknown; the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
 - Collect the pages at the end. The teacher scores the revised map and graph after class.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

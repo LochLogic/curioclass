@@ -17,7 +17,7 @@ Fresh invented cards, printed "invented for practice". Not exits. The art is des
 
 ## Day 87: I (a resource and what is made from it)
 
-Six small pictures to sort into "from nature" and "made from it": a field of wheat, a loaf, a pile of stone, a wall, a flock of sheep, a scarf.
+Six small pictures to sort into "from nature" and "made from it": a field of wheat, a loaf, a flock of sheep, a scarf, a pile of sand, a glass jar.
 
 ## Day 88: E (some, many, not everyone)
 

@@ -11,7 +11,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-17-20.md); never han
 
 ## Card notes
 
-- Day 17: on World Outline Card F, Africa is shape T and Europe is shape S; Antarctica is the strip along the bottom.
+- Day 17: on World Outline Card F, Africa is shape T and Europe is shape S; Antarctica is the strip along the bottom. X17b: Europe lies straight north of Africa, but the west of Asia also lies north of Egypt across the sea, so a box round Asia is also right; record it shown.
 - Day 20: on the map centered on the Indian Ocean, shapes 1 and 2 are the Pacific, 3 the Atlantic, 4 the Indian, 5 the Arctic and 6 the Southern; the Great Lakes word is left alone.
 - Marking scale: shown, shown with help, not yet seen.
 

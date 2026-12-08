@@ -32,6 +32,4 @@ Every card prints "invented for practice" and "Made by Curio Class" in small let
 
 Group 1: underline what both notes say; say how each writer knew. Group 2: lay the pictures first and next; say the cause. Group 3: say the frame with two fact cards: I think ___ because ___ and ___. The ___ shows ___, made by ___. Group 4: say why Tolliver trades for rice; say what the drum added.
 
-## Key (teacher)
-
-Hill Fair: eight children ran for the barn; note 2 was told. Orchard Gap: three awnings. Ice Road: the pond froze, then the ferry stopped, then the farmer carried cheese. Larch Harbor: many boats at the dock; the card is named, made by Curio Class. Rice: it does not grow in dry Tolliver. Drum: a drum. Marking scale: shown, shown with help, not yet seen.
+<!-- The day 96 key is on its own teacher page, key-exits-96.md, kept apart from these cards. -->

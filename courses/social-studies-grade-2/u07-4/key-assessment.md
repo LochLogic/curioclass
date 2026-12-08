@@ -1,0 +1,76 @@
+---
+piece: story
+course: social-studies-grade-2
+unit: 7.4
+version: draft, not yet taught
+credit: ours
+---
+# Teacher key: end-of-unit assessment, day 92 (kept back until day 92)
+
+Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand to children. Items 1 and 4 (E1 to E5, E14 to E19) are scored after class from the retained portfolio, the latest versions after written feedback and revision. Items 2 and 3 (E6 to E13) are on the printed sheet: item 2 on side 1, item 3 on side 2 with its own copy of Page I and Postcard P. Marking scale: shown, shown with help, not yet seen.
+
+**Notes moved from the sheet.** Item 2: a fact may answer more than one card if the child explains. The line: both answers help us see that fish work and city life matter there; "Both answers are Iceland" is A. Item 3: score the stated maker-and-feature reason; the facts count toward relevance only. Choosing the postcard for its picture, or underlining the mountain line, is B. Sources: rows 92A, 92B. The population page gives about 63 percent in Greater Reykjavik on 1 January 2024; the sheet says "most", never a number.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 92
+
+- **E1** asks: On your report, point to one fact about land and water.
+  - Answer: A fact on the report about land or water, such as a river, a sea or a mountain.
+  - Wrong: The fact is about the animals I like. (error C, a report of animals only)
+- **E2** asks: On your report, point to one fact about resources or work.
+  - Answer: A fact about what the land or water gives or what work people do.
+  - Wrong: The fact names a bowl as the resource. (error I, a made thing taken for the resource)
+- **E3** asks: On your report, point to one fact about people today.
+  - Answer: A fact about a city or town, a language or an everyday practice, said as some or many.
+  - Wrong: Everyone there does this. (error E, one practice taken for everyone)
+- **E4** asks: Pick any fact on your report. Point to where it came from.
+  - Answer: The source label or sticker on that fact.
+  - Wrong: The fact has no source named. (error H, attribution missing)
+- **E5** asks: On your map, use the key to show where the water is.
+  - Answer: The child finds the water symbol in the key, then shows that symbol on the map.
+  - Wrong: A symbol is chosen because it looks like water. (error G, the key ignored)
+- **E6** asks: Underline two facts on Page I that answer two different cards.
+  - Answer: One fact from the work heading and one from the people today heading, such as People in Iceland catch fish and Most people in Iceland live in or near Reykjavík.
+  - Wrong: Only the title is underlined. (error A, a title taken for a fact; the place named with no link to the questions)
+- **E7** asks: Put a token on the supporting-question card the first fact you underlined answers.
+  - Answer: The card the first underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+  - Wrong: A fish fact is matched to the land and water card. (error A, the supporting question not linked to the fact)
+- **E8** asks: Put a token on the supporting-question card the second fact you underlined answers.
+  - Answer: The card the second underlined fact answers: a fish fact, the resources and work card; the Reykjavík fact, the people today card.
+  - Wrong: A fish fact is matched to the people today card. (error A, the supporting question not linked to the fact)
+- **E9** asks: Write or say one line: How could those answers help us decide what matters about life in Iceland?
+  - Answer: A line that says both answers show something that matters, such as fish work and city life both matter there.
+  - Wrong: Both answers are Iceland. (error A, the place named with no link to the big question)
+- **E10** asks: For our work question, What resources support people's work?, circle Page I or Postcard P.
+  - Answer: Page I.
+  - Wrong: Postcard P is circled for the picture. (error B, chosen for color or picture)
+- **E11** asks: Mark who made the one you circled.
+  - Answer: Curio Class made both classroom pages. Page I draws on records gathered by Statistics Iceland. Curio Class invented the visitor on Postcard P. The work heading and the evidence behind Page I make it useful for our work question.
+  - Wrong: The picture is pointed to. (error B, a picture taken for the maker)
+- **E12** asks: Circle one heading or feature on it that helps.
+  - Answer: On Page I, the title Work with fish in Iceland, the heading Catching, preparing and selling, or the source strip.
+  - Wrong: The colors are circled. (error B, a color taken for a helping part)
+- **E13** asks: Underline two facts on it that answer the work question.
+  - Answer: On Page I, two of: people catch fish, others prepare fish for sale, Iceland sells fish products to other countries.
+  - Wrong: The mountain line is underlined. (error B, an irrelevant fact, chosen from the wrong source)
+- **E14** asks: On your paper summary, point to your claim.
+  - Answer: A claim that answers the big question, not a topic title.
+  - Wrong: A country title is pointed to. (error D, a topic title taken for a claim)
+- **E15** asks: Point to the two facts on your paper that back your claim.
+  - Answer: Two facts from named sources.
+  - Wrong: One fact is pointed to. (error D, one fact for two)
+- **E16** asks: Say where one of those facts came from.
+  - Answer: The page and maker named on its label.
+  - Wrong: I just wrote it. (error H, attribution missing)
+- **E17** asks: Say your claim aloud.
+  - Answer: A claim that answers the big question, said at the child's showing (day 91 or 92).
+  - Wrong: My country is the best. (error D, a ranking in place of an answer backed by facts)
+- **E18** asks: Say why one of your facts supports your claim.
+  - Answer: A because that ties the fact to the claim.
+  - Wrong: The page says there is a river. (error D, the fact repeated with no link to the claim)
+- **E19** asks: On the shared device, point to your own entry.
+  - Answer: The child's own entry, made on day 89, 90 or 91 and checked on day 91.
+  - Wrong: I watched Mo's screen. (error F, watching another child taken for a digital entry)
+
+<!-- end keys -->

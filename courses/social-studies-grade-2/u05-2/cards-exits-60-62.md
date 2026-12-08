@@ -23,7 +23,7 @@ Credit line: "Seminole Nation of Oklahoma, Our Story page, and National Park Ser
 **Card line:** "Officers of the United States government told Seminole families to leave their homes in the Southeast, and the families were made to go west. The Seminole Nation of Oklahoma tells this history on its own website today."
 **Picture:** A homeland map with an arrow west. No people shown.
 **Mark:** Circle chosen or forced.
-**Spoken, the six one at a time, after every child has marked:** "Who tells this history today? Is the Seminole Nation gone, or here today?"
+**Spoken, the six one at a time, after every child has marked:** "The Seminole Nation of Oklahoma tells this history on its own website today. Is the Seminole Nation gone, or here today?"
 
 ## Day 62 exit card: Route Card
 

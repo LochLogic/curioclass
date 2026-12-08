@@ -7,7 +7,7 @@ credit: ours
 ---
 # Globe prompt cards (days 21 to 27)
 
-Twelve cards, ours, each with the name on it and a small drawing. At each hearing a child draws four cards and shows each place at the class globe, 15 seconds a card. Each child is heard three times across days 21 to 27, covering all seven continents (and one feature each) and the five oceans. Credit line: Drawing by Curio Class.
+Twelve cards, ours, each with the name on it and a small drawing. Each child has one globe turn across days 21 to 27, about two minutes: the teacher shuffles the twelve cards and the child shows each place at the class globe, about 10 seconds a card, covering all seven continents (and one feature each) and the five oceans. A later turn retries only the cards missed. The record sheet books the turns, five children a day. Credit line: Drawing by Curio Class.
 
 | Card | Name | Kind |
 |---|---|---|

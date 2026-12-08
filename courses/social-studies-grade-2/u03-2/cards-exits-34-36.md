@@ -26,5 +26,6 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 
 ## Day 36 exit
 
-**Mark:** On the class Action Record, each child circles the picture of the job they did, then finishes the line: I helped by ___. The teacher marks it against the job seen; a child with no circle, or a job not done, is not yet seen.
+**Picture (one strip for each child):** The Action Record's four job pictures in a row: make a panel, say a line, hold the card, keep the record. Under them: I helped by ___.
+**Mark:** On their own job strip, each child circles the picture of the job they did, then finishes the line: I helped by ___. The teacher marks it against the job seen; a child with no circle, or a job not done, is not yet seen.
 **Spoken:** "Our message is up. What could we check in two weeks to see if people read it?"

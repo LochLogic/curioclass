@@ -27,6 +27,10 @@ Read each item once, neutrally, and no more. One copy of each card for each chil
 Pair 1, a locator of Europe: Lake Fen, 1990 panel, a lake of four blue squares. 2020 panel, two blue squares. Printed explanation under the pair: Less rain reached the lake.
 Pair 2, a locator of Asia: Tamarind Street, 2000 panel, shops and a road. 2020 panel, the same shops and road and a tram on the road.
 
+## Card 4: four ocean pictures (item 2)
+
+**Picture:** A row of four small boxes of the same size, each with a picture and its words under it, in this order: a fish home (a few fish among rocks and sea grass under water), a cloud raining over the sea, a family on a beach holiday (a towel, a bucket and a sun umbrella on the sand), a sailing race (three small sailboats with numbers on their sails). No picture is larger, brighter or marked. Not the Ocean Cards or the Ocean Life Card: new drawings.
+
 ## The six items, read aloud
 
 <!-- item: s02-E1 -->

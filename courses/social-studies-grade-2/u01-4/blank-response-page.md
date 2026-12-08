@@ -20,7 +20,12 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 <!-- item: s01-E3 -->
 3. The rose tells me ______________________
 <!-- item: s01-E22 -->
-4. After the turn, north is toward the ______ of the card.
+4. This small Willow Garden Map is turned. North is now toward the ______ of the small map.
+<!-- layout, not printed or read: the box holds a small copy of the Willow Garden Map turned a quarter turn, so its rose points to the left side of this page; the title strip still reads across the page -->
+
+| Small Willow Garden Map, turned |
+|---|
+| &nbsp;<br><br><br> |
 <!-- item: s01-E4 -->
 5. One length on this map means ______________________ in the garden.
 <!-- item: s01-E5 -->
@@ -46,11 +51,11 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 <!-- item: s01-E15 -->
 **The Vermont map**
 
-14. Who made it? ______________________
+14. Who made it? Vermont map: ______________ Card 4: ______________
 <!-- item: s01-E16 -->
 15. When? ______________________
 <!-- item: s01-E17 -->
-16. Where was it made? ______________________
+16. Where was it made? Vermont map: ______________ Card 4: ______________
 
 <!-- item: s01-E18 -->
 **The caption**

@@ -17,7 +17,7 @@ Every card prints "invented for practice" where it is made up. Plain black line 
 ## Kelda island pair (error B, day 49 small group)
 
 **Picture:** The Kelda two-map pair, used as a repair. The child points to the key line, then to a border.
-**Say:** "Read the key: the dashed line is a border." Pip: "The map with more colours shows the borders."
+**Say:** "Read the key: the dashed line is a border." Pip: "The map with more colors shows the borders."
 
 ## Chess Club and Country Lune (error C, day 50)
 

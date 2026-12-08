@@ -13,7 +13,7 @@ Draw or write.
 
 The Flood Card shows ______________________ (an effect on people).
 
-It shows ______________________ (a help).
+Recovery Card 1 shows ______________________ (a help).
 
 The card I used: ______________________
 
