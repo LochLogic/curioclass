@@ -1,10 +1,10 @@
-"""Gate for written unit plans of the four core subjects (docs/courses/<course>/s{uu}.md).
+"""Gate for written unit plans of the four core subjects and Arts and Music (docs/courses/<course>/s{uu}.md).
 
     python -X utf8 scripts/unitplan.py check [<subject> | <course> ...] [--dir DIR] [--data-dir DIR] [--complete]
 
-Arguments are courses or subjects (social-studies, math, ela, science); none means all courses of all four subjects
-(a course with no days.csv yet has no units and is passed over). A course with no s{uu}.md is skipped (--complete makes
-a missing unit plan a failure). --dir DIR reads DIR/<course>/s{uu}.md instead of docs/courses; --data-dir DIR reads
+Arguments are courses or subjects (social-studies, math, ela, science, arts); none means all courses of the core and
+after-core subjects, arts not included (a course with no days.csv yet has no units and is passed over). A course with
+no s{uu}.md is skipped (--complete makes a missing unit plan a failure). --dir DIR reads DIR/<course>/s{uu}.md instead of docs/courses; --data-dir DIR reads
 days.csv, source-map.csv and calendar.csv from DIR/<course>/ (DIR/calendar.csv) instead of data/plans (both for
 tests). Prints `path:line: what` for each failure and `PASS path` or `FAIL path (n)` for each file; exit 1 on any
 failure.
@@ -31,6 +31,9 @@ Fails on:
   - ELA only: a strand of the owned codes (RL, RI, RF, W, SL, L) not named as `(RL)` and so on in field 2, or no text set;
   - ELA only, a note and never a failure: an anchor text of data/plans/ela-texts.csv for the unit that field 2 and field 10
     both leave unnamed;
+  - arts only (docs/courses/arts/APPROACH.md, outside the skel blocks): field 2 not naming the technique, the works
+    studied and the showing, or (when the unit has a Cn10 id) the invented or public option; no rights line in field 2
+    or 10; no look-fors in field 5; a field 9 family note with no Spanish;
   - math, ELA and science: a source-map.csv row of the unit whose source id field 10 does not name;
   - course data it cannot read (a days.csv or source-map.csv missing a column of its layout, a short row, a day that is
     not a whole number): one `path:-: cannot check:` line naming the file and its columns;
@@ -418,6 +421,8 @@ def subject_checks(course, unit, rows, lines, spans, bad):
                 bad(row[0], '%s: practice, core idea and crosscutting concept must each be named' % pe)
         if not re.search(r'anchor', f2, re.I):
             bad(0, 'field 2 names no anchoring phenomenon or design problem')
+    elif sk.SUBJ == 'arts':
+        arts_checks(codes, lines, spans, bad)
     elif sk.SUBJ == 'ela':
         for key in sorted({sk.strand_of(c)[0] for c in codes}):
             if '(%s)' % key not in f2:
@@ -433,6 +438,29 @@ def subject_checks(course, unit, rows, lines, spans, bad):
     for r in sk.source_rows(course, unit):
         if r['source'] not in f10:
             bad(0, 'source-map.csv row %s is not named in field 10' % r['source'])
+
+
+def arts_checks(codes, lines, spans, bad):
+    """Arts only: what APPROACH.md says every arts unit plan carries, found by its words in the writer's prose (the
+    rendered skel blocks are left out, so a frame's words never stand in for the plan's)."""
+    def prose(f):
+        if f not in spans:
+            return ''
+        s, e = spans[f][0]
+        return re.sub(r'<!-- skel -->.*?<!-- /skel -->', ' ', '\n'.join(lines[s:e]), flags=re.S)
+    f2, f5, f9, f10 = prose(2), prose(5), prose(9), prose(10)
+    for word, what in (('technique', 'the technique'), ('works studied', 'the works studied'), ('showing', 'the showing')):
+        if not re.search(word, f2, re.I):
+            bad(0, 'field 2 does not name %s ("%s"; docs/courses/arts/APPROACH.md, unit field 2)' % (what, word))
+    cn10 = [c for c in codes if ':Cn10.' in c]
+    if cn10 and not re.search(r'\binvented\b|\bpublic\b', f2, re.I):
+        bad(0, 'field 2 gives no invented or public option for %s (APPROACH.md, "Ties to the student\'s own life")' % ', '.join(cn10))
+    if not re.search(r'\brights?\b', f2 + f10, re.I):
+        bad(0, 'no rights line for the works in field 2 or 10 (APPROACH.md, "Rights")')
+    if not re.search(r'look-fors?', f5, re.I):
+        bad(0, 'field 5 names no look-fors (APPROACH.md, "Scoring creative work")')
+    if 9 in spans and not re.search(r'spanish|espa\u00f1ol', f9, re.I):
+        bad(spans[9][0][0] + 1, 'field 9 has no Spanish family note (APPROACH.md, "Family note"; label it "Spanish:")')
 
 
 # ------------------------------------------------------------------ new gates (L87 step 8, 2026-11-21)
@@ -553,7 +581,7 @@ def main(a):
         a = a[:i] + a[i + 2:]
     courses = []
     for x in a:
-        courses.extend(sk.courses_of(x) if x in sk.SUBJECTS else [x])
+        courses.extend(sk.courses_of(x) if x in sk.SUBJECTS + sk.PLAN_ONLY else [x])
     courses = courses or sk.courses_of(None)
     bad_any = False
     seen = 0

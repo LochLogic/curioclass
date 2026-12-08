@@ -11,7 +11,7 @@ docs/COURSE-RUN.md stages 1 to 4 (PRODUCTION-PATH.md is the record); its scripts
 | Progressions | `scripts/progression.py` (in `plan.py check`) | progression-write, -read, -cross-read, -reconcile | Claude writes and reads; Codex reads |
 | Course frames | `scripts/frame.py check`, `frame.py sync` (frames.csv, the calendar) | frame-write, frame-read, frame-reconcile | Claude writes and reads; Codex reads |
 | Scope and sequence | `scripts/sequence.py check`; the long run `scripts/codex_scopes.py` | sequence-write, -read, -fix, -reconcile | Codex writes and fixes; Claude expert and Codex read |
-| Unit plans | `scripts/unit_skeleton.py` (mechanical fields), `scripts/codex_units.py` (Codex fills the judgement fields), `scripts/unitplan.py check` | plan-codex (and -ela, -math, -science), plan-codex-read, plan-read | Codex writes and reads every plan; Claude expert reads and fix passes |
+| Unit plans | `scripts/unit_skeleton.py` (mechanical fields), `scripts/codex_units.py` (Codex fills the judgement fields), `scripts/unitplan.py check` | plan-codex (and -ela, -math, -science), plan-arts (Arts and Music), plan-codex-read, plan-read | Codex writes and reads every core plan; outside contributors (Gemini) write and read Arts and Music plans by pull request; Claude expert reads, fix passes and final reads |
 | Any Codex read | `scripts/codex_read.py <brief> <out>` | the read brief named | Codex, by script |
 | Sensitivity, safety, answer key, text | | sensitivity-read | Fresh agents; there are no outside human readers (settled 2026-11-14, see DESK-ANSWERS) |
 
