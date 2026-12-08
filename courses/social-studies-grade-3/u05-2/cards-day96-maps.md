@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 96 cards: an early map and a new one
 
-The worked pair is a real early map. Print "made up, for practice" on every other map.
+The worked pair is a real early map. Print "invented for practice" on every other map.
 
 ## Repair (C from day 95), made up
 

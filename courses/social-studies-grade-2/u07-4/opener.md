@@ -20,7 +20,7 @@ Three days, 91 to 93, the course's last unit. Day 91: each child shows their rep
 
 ## The errors, in plain words
 
-Pip says: I will ask what color the paper is (H, day 91); the flower picture is the nicest so I choose it (B, day 93); here are my pears, that is my claim (D, day 93). A child who needs help with an earlier idea meets it in one of four groups on day 93.
+Pip says: I will ask if it is a good report (H, day 91); the pond was lovely so I choose the visitor's note (B, day 93); a bus leaves hourly, that is my claim (D, day 93). A child who needs help with an earlier idea meets it in one of four groups on day 93.
 
 ## What stays held back
 

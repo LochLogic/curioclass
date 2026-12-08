@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 93 cards: reasons and meetings
 
-Print "made up, for practice" on every card. The teacher reads each card aloud once.
+Print "invented for practice" on every card. The teacher reads each card aloud once.
 
 ## Four reason cards
 
