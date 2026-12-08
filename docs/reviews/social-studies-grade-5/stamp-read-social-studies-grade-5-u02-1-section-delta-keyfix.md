@@ -1,0 +1,10 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of section 2.1 against its own diff (exit-17.md heading "Exit box"; u02-1.md E17 now places s02-X17a on the exit half-slip handed out after the student sheet is collected; key-u2.md Q1c, Q1d, Q3b, Q8b and X19b error letter; record.md Q1c steps) and the s02 parent diff (Q1c reworded to compare the two cities and name a limit of M2; Q8b key credits any supported claim; packet prints M2's city counts, M5 and M6 beside their questions). The plan's E17 line now matches exit-17.md and d017 (lines 7, 40, 57), which already hand out the half-slip with map X17 after the sheet is collected. key-u2.md and record.md match items.csv and wrongs.csv for every changed item; Q1c's key (42 percent of New York City households, Charleston higher, any true limit) is supported by M2, and Madison and Franklin did enslave people. Section 2.1 owns Q1a, Q2 and Q9, none changed; it says nothing about the packet's read-aloud, so the parent's printing change does not reach it.
+
+No findings.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-5:2.1": {"courses/social-studies-grade-5/u02-1/exit-15.md": "b7271d3a23dcbe29", "courses/social-studies-grade-5/u02-1/exit-16.md": "5c6475b8e3a508a2", "courses/social-studies-grade-5/u02-1/exit-17.md": "fef0906dd002b828", "courses/social-studies-grade-5/u02-1/family.md": "e1012ef6cf1ed450", "courses/social-studies-grade-5/u02-1/fresh-checks.md": "f1f6b8f25eae306b", "courses/social-studies-grade-5/u02-1/key-u2.md": "af2d866e89d22878", "courses/social-studies-grade-5/u02-1/law-slips-16.md": "b9062ce761e0d2bd", "courses/social-studies-grade-5/u02-1/network-17.md": "6d5a06dabfc83e8d", "courses/social-studies-grade-5/u02-1/opener.md": "d65a914b6e41ba2e", "courses/social-studies-grade-5/u02-1/readiness.md": "7ed62d72612d6dfd", "courses/social-studies-grade-5/u02-1/record.md": "0f86e38602cfd1fd", "courses/social-studies-grade-5/u02-1/route-harbor-16.md": "8e0cfb97229ee97d", "courses/social-studies-grade-5/u02-1/source-noticing-15.md": "fbd89b019bfa5198", "docs/courses/social-studies-grade-5/u02-1.md": "cf72df510d00cbab"}} -->
