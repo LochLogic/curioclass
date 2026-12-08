@@ -75,7 +75,7 @@ Card notes: the law card for Q5 is A5; for Q5, accept another accurate northern 
   - Answer: Scored from the work handed in: proportional spacing and the shared years, supported.
   - Wrong: A new development ended all older activity. (error K, a new development is taken to end the older one)
 - **R4** asks: Day 116 route record, revised. Why did goods and workers gather at ports?
-  - Answer: Scored from the work handed in: sea access and trading skills.
+  - Answer: Scored from the work handed in: sea access (a sheltered harbor where ships can load) and people's work or trade there (jobs, workers, a market). The forced movement line is kept, not scored.
   - Wrong: Geography alone. (error W, geography is taken to explain a port by itself)
 - **R5** asks: Day 106 record, revised. Name one reason Puritans came and one effect on a nation.
   - Answer: Scored from the work handed in: one reason the Puritans came and one effect on a nation.

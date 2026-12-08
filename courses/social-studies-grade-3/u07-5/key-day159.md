@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from packet-day159.md. Marking: the teacher scores each row 2, 1 or 0 after class, with the missing part and its error letter (unit plan field 5); nothing is self-marked. R items score earlier records from the folder.
 
-Card notes: map A, Buell's 1784 map, shows Massachusetts and present Maine together; that is the Q2 answer, so never say it aloud. For packet E, choose a record with a dated line about who did what work here, such as a mill hiring weavers in a named year. For Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
+Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Province of Main (present Maine to the Kennebec) in the same yellow; that is the Q2 answer, so never say it aloud. The map shows no western land claim for Massachusetts. For packet E, choose a record with a dated line about who did what work here, such as a mill hiring weavers in a named year. For Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -25,7 +25,7 @@ Card notes: map A, Buell's 1784 map, shows Massachusetts and present Maine toget
   - Answer: Later, Latino and Asian families came to live there too.
   - Wrong: C describes everyone living there today. (error D, one memory is taken to describe everyone)
 - **Q2** asks: Map card A. How did the state's reach then differ from today's outline?
-  - Answer: In 1784 the state also included the District of Maine, which is a separate state today.
+  - Answer: Then the state also had the land labeled Province of Main, east of New Hampshire and edged in the same yellow (today part of the state of Maine); today's outline does not. Any true reading of that difference counts, such as: it had a second part past New Hampshire, it reached farther north, or it took in Maine. The map shows no western land for the state.
   - Wrong: The state always had today's outline. (error Q, a past outline is taken to be today's)
   - Wrong: The map shows only today's outline. (error C, a past map's extent is not read from its date)
 - **Q2b** asks: Note on A. Why did Springfield grow where it did?
@@ -42,17 +42,17 @@ Card notes: map A, Buell's 1784 map, shows Massachusetts and present Maine toget
 - **Q4c** asks: School display card. Say one action's likely result, with its reason.
   - Answer: A result joined to its action by a reason; "likely" or "could" is a plus, not needed.
   - Wrong: It will work because I want it to. (error L, a wish is taken for a result)
-- **Q5** asks: Packet E. Write a claim: who has made our community what it is?
-  - Answer: A claim naming people beyond founders, such as workers or families who came later.
+- **Q5** asks: Packet E. Write a claim: who besides the founders has made our community what it is?
+  - Answer: A claim naming people besides the founders who made our community, such as workers, families who came later or the nation.
   - Wrong: Only famous people matter because I think so. (error I, an opinion is taken as a claim with evidence)
 - **Q5b** asks: Packet E. Name one detail from E that supports your claim.
   - Answer: A detail taken from E.
   - Wrong: E is a source. (error I, a source title is taken as a detail)
 - **Q5c** asks: Our interview or the nation's page. Name one detail for your claim.
-  - Answer: A detail from the class's Local Interview or Local Nation Account that fits the claim.
+  - Answer: A detail that fits the claim from the class interview, the child's own take-home interview or the nation's page.
   - Wrong: The interview is my source. (error I, a source title is taken as a detail)
 - **Q5d** asks: Explain how your two details support your claim.
-  - Answer: The two details linked to the claim by a reason: people beyond one founder, such as workers or the nation, made the community.
+  - Answer: The two details linked to the child's own claim by a reason.
   - Wrong: They are in the packets. (error I, source titles and no reasoning)
 - **R1** asks: Day 141 explanation, revised. Why would someone else use the answer? Name them.
   - Answer: Scored from the work handed in: a named person beyond the class and a reason.

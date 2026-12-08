@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-28-32.md); never hand to children.
 
-Card notes (what the cards show, not answers): on the Job Card, Tali decides cases. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 half sheet, the attached official excerpts govern (or, for Our district, the made-up Alder Public Schools default: the school committee, the superintendent, chosen by voters); mark the two titles and each selector on the teacher copy.
+Card notes (what the cards show, not answers): on the Job Card, Tali decides cases. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 half sheet, the attached official excerpts govern (or, for Our district, the made-up Alder Public Schools default: the school committee, the superintendent, chosen by voters; for Board A and Board B, the made-up Birch Valley and Stone River defaults); mark the two titles and each selector on the teacher copy.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -41,10 +41,9 @@ Card notes (what the cards show, not answers): on the Job Card, Tali decides cas
 - **E30** asks: Our district's ____ sets school policy, while its ____ leads daily work.
   - Answer: Use the local record's titles for the governing body and the daily operations leader.
   - Wrong: Our principal sets policy for every school. (error A, a building leader taken for the body that sets policy)
-- **E30b** asks: Who chooses each board? Our district ____ / Elected board ____ / Appointed board ____.
-  - Answer: Use the local record for the first answer (default excerpt: voters). Voters elect one board, and the named authority appoints the other.
+- **E30b** asks: Who chooses each board? Our district ____ / Board A ____ / Board B ____.
+  - Answer: Use the local record for the first answer (default excerpt: voters). For Board A and Board B, write who chooses as each excerpt names it (default excerpts: Board A, voters; Board B, the mayor of Stone River).
   - Wrong: Voters choose all three boards. (error A, one way of choosing taken for every board)
-  - Wrong: The committee runs the buses each day. (error A, policy taken for daily running)
 
 ## Day 31
 

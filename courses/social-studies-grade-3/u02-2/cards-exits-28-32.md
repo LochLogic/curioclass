@@ -26,9 +26,13 @@ Ask 2: Write one way Quill Town's form is different from Boston's.
 
 ## Day 30: District half sheet
 
-Fresh official excerpts, not used in teaching: our district, an elected board, an appointed board. The asks print on day 30's half sheet.
+Fresh official excerpts, not used in teaching: our district, Board A and Board B (one board elected, one appointed; a label never says who chooses). The asks print on day 30's half sheet.
 
 Our district (default, made up by Curio Class for a class without its own district excerpt; print "invented for practice" on it; the teacher replaces this default). Alder Public Schools. The school committee sets policy for all the schools. Voters elect its members. The committee hires the superintendent, who leads the daily work of the schools.
+
+Board A (default, made up by Curio Class for a class without its own board excerpts; print "invented for practice" on it; the teacher replaces this default). Birch Valley Schools. The school board sets policy for all the schools. Voters elect its five members.
+
+Board B (default, made up by Curio Class for a class without its own board excerpts; print "invented for practice" on it; the teacher replaces this default). Stone River Schools. The school board sets policy for all the schools. The mayor of Stone River appoints its five members.
 
 ## Day 31: Town Hall Card
 

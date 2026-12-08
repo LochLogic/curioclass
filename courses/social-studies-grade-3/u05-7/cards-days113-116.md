@@ -80,6 +80,6 @@ In 1764 the schooner Pembroke came back to Salem from Dominica, a Caribbean isla
 
 ## Record
 
-Why did ships and goods gather at ports?
+Why did goods and workers gather at ports?
 
 <!-- keyread: choices s05-P115b (each answer is a line children choose among or quote; nothing marks it) -->
