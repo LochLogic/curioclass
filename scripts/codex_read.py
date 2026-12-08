@@ -4,7 +4,8 @@
 
 Fills {key} slots in the brief (subject=..., date=... is added), tells Codex it reads only and that its last message
 is the whole report, runs `codex exec` in a read-only sandbox with web search on, and writes the last message to
-<out.md>. The report is Codex's; the caller files its findings as with any expert read.
+<out.md>. Given course=<slug>, a course in school_year.READ_FEEDS gets its late-lean block appended (Lemay 2026-12-07).
+The report is Codex's; the caller files its findings as with any expert read.
 """
 import datetime
 import os
@@ -41,6 +42,10 @@ def main(a):
     text = open(brief, encoding='utf-8').read()
     for k, v in slots.items():
         text = text.replace('{' + k + '}', v)
+    if slots.get('course'):                   # English language development and library reads carry their late leans
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import school_year
+        text += school_year.read_pack(slots['course'])
     codex = shutil.which('codex') or shutil.which('codex.cmd')
     if not codex:
         raise SystemExit('codex CLI not found')

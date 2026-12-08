@@ -45,6 +45,27 @@ A course-level check is a check that sits outside every unit and covers several 
 
 The frame-side moves that bring every K to 8 grade inside the rule are listed per frame in `docs/reviews/baseline-1-structure-fixes-2026-11-14.md`. They were applied on 2026-11-14 (docs/reviews/baseline-1-cleanup-2026-11-14.md), and `frame.py calendar` shows no break. Tool (a) is written as a pin in `PINS` in scripts/frame.py: a course day placed on a chosen school day, with the days before and after it spread evenly. Three core courses use one (science grade 2, social studies grade 2, science grade 5), each named in its frame's Days bullet. Since 2026-11-26 pins live in the `pins` column of data/plans/course-list.csv; the lead calendar pass added three after-core pins (physical education 6 to 8, computer science grade 6, health 3 to 5), each named in its frame's Course-level checks text.
 
+## The reference school year: day budget and lean timing (soft)
+
+Added 2026-12-07 (Lemay: soft enough not to break anything; the data is a selling point). This calendar is a reference
+year we check our own work against, never a rule for a school: a school sets its own bell schedule, drops or reorders
+courses, and picks its own electives. `python -X utf8 scripts/school_year.py check` runs in the gate and only reports
+(warn and note lines, never FAIL); `budget` prints each grade's default week; `page DIR` writes the presentable view,
+published at curioclass.org/ops/year/ with the work board.
+
+- **Day budget.** `data/plans/day-budget.csv` names each grade's default course load: one course per `slot` (one
+  arts discipline at a time from grade 6, two in K to 5; one grade 12 math and science; government and economics as
+  the grade 12 social studies), with the rest as `option` swaps and English language development as `el`, shown
+  apart. Minutes a week are lessons a week times minutes a lesson from data/plans/frames.csv, counted only in the
+  weeks the course meets under that grade on this calendar. A grade whose default load passes 360 teaching minutes a
+  day (6 hours, lunch, recess and passing time not counted) is warned; a frame's minutes stay a range.
+- **Lean timing.** A cross_subject lean is "nice if they've had it", never something a course needs. progression.py
+  already fails a lean to a later grade; this check adds the week inside a grade. It warns when the host lesson that
+  teaches the leaned-on skill (its first day in a written days.csv, else its unit's first week) comes after the
+  leaning unit ends, and notes when it comes during that unit. It found the ELD 6 to 8 leans fixed in PR 622. The fix,
+  at that course's next read, is to lower the demand, repoint to an earlier skill, or add "Just in time:" to the notes;
+  the check rewrites nothing.
+
 ## Target weeks, K to 8
 
 The weeks each course-level check falls in. A scope and sequence places its checks on these weeks.
