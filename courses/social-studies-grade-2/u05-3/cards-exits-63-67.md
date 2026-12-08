@@ -48,3 +48,5 @@ Credit: Catherine Hannon English, interview EI-116a, 17 November 1991, and Rahaf
 **Paragraph 2:** "In 2018 Rahaf said that if Syria were safer she would probably go back to visit, but not to live there again."
 **Mark:** Circle what Catherine pictured before she reached New York: clean streets, crowded ships, or a farm.
 **Spoken, the six one at a time (two asks):** "Say what Rahaf said in her 2018 interview about going back to Syria." And: "Say one way that what Catherine expected and what Rahaf said are alike or different."
+
+<!-- keyread: choices s05-X66 s05-X67b (each answer is a line children choose among or quote; nothing marks it) -->

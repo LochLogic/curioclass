@@ -24,3 +24,5 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 **Card 1 picture:** A market stall being sold and a big market town. **Line:** "Mina's family sells their stall and moves to a bigger market town to sell more."
 **Card 2 picture:** A river over the roofs of Wren Village. **Line:** "A river rises over Wren Village and the water is not safe. The families must leave tonight."
 **Mark (the one judged paper row of the day):** Circle the card that shows a chosen move: Card 1 or Card 2.
+
+<!-- keyread: choices s05-X59b (each answer is a line children choose among or quote; nothing marks it) -->

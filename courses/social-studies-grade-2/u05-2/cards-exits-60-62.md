@@ -32,3 +32,5 @@ Printed: "Invented for practice. Made by Curio Class in 2026. This is a model of
 **Picture:** The world map with Syria, Jordan and Luxembourg marked and labeled, nothing else drawn.
 **Mark:** On the world map, draw the route.
 **Spoken, the six one at a time:** "On the Route Card, say why the family left Syria."
+
+<!-- keyread: choices s05-X60 (each answer is a line children choose among or quote; nothing marks it) -->

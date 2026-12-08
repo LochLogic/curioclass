@@ -32,3 +32,5 @@ The three questions of unit 1 asked of each card: "Who made it? Curio Class. Whe
 ## Key (teacher)
 
 The four rows are history, culture, language and government for each country. The Today panel shows present-day life in each country so neither card reads as a picture of the past; it is not a row of the chart. No ranking of countries or peoples. A neutral reply to a child's question about belief: "People in every country follow many beliefs, and a card does not say what one person believes." The 1727 date and the Diriyah line of the plan are cut: no readable page supported them.
+
+<!-- keyread: choices s04-E7 (each answer is a line children choose among or quote; nothing marks it) -->

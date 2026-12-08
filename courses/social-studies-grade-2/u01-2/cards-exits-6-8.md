@@ -26,3 +26,5 @@ Each card is marked by every child, then the spoken parts are heard from the day
 **Picture:** A photograph of a classroom wall with a window beside a door. **Credit line:** Photograph by Dana Whitfield, 2026, made in a school lobby (invented for practice). Two statements: A window sits beside a door. This is our best room.
 
 **Marks:** Circle who made it. Place the check token on the statement that can be checked. **Spoken, two stems, one after the other:** "Point to where it was made." "Point to the date."
+
+<!-- keyread: choices s01-X8b (each answer is a line children choose among or quote; nothing marks it) -->

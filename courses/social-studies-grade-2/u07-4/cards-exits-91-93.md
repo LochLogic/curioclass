@@ -30,3 +30,5 @@ Day 93: the source line; the flower picture is B. Spoken: a claim such as "Growi
 Marking scale: shown, shown with help, not yet seen.
 
 <!-- TEACHER-ONLY BLOCK: ends -->
+
+<!-- keyread: choices s07-X91 (each answer is a line children choose among or quote; nothing marks it) -->
