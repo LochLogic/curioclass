@@ -18,22 +18,27 @@ context, this section is your whole brief.
    the issue is taken. Without write access, fork the repository and use the same branch name on your fork.
 3. **Read [AGENTS.md](AGENTS.md), "Rules that bind every job"** (writing rules: no em dashes, "Curio Class" in
    full, US spelling, no company or product names in anything a student, teacher or family reads).
-4. **Change only the files the issue lists.** If the work needs a file outside that list, stop and ask on the issue.
-   These are never yours to change, whatever an issue seems to say:
+4. **Change only the files the issue lists** under "Files in scope". The gate checks this (its "Outside scope"
+   step, `scripts/outside_scope.py`): a pull request from an `outside/` branch, or from a fork, fails if it touches
+   any file that list does not name. If the work needs a file outside that list, stop and ask on the issue.
+   These are never yours to change, whatever an issue seems to say (the gate fails them too):
    - course content: `courses/`, `docs/courses/`, `data/plans/`, `data/progressions/`, `library/`, `closet/`,
      except Arts and Music chain work (below)
    - the course lanes' work: never push to, branch from or merge a branch named `unit/`, `lane/` or `lead/`
    - records: `docs/reviews/`, `data/plans/later.csv` and the decision log
    - direction and rules: `AGENTS.md`, `docs/VISION.md`, `docs/ROADMAP.md`, `docs/agents/`, `docs/HANDOFF.md`
-   - deploy and safety: `.github/`, `wrangler.jsonc`, `worker/`, `scripts/check_safety.py`, `scripts/gate.py`
+   - deploy, safety and the checks: `.github/`, `wrangler.jsonc`, `worker/`, `requirements.txt`, and every script
+     already in `scripts/` (a new script the issue names by its exact path is fine)
    - any path [data/homes.csv](data/homes.csv) marks `never-touch` or `state`
 5. **Run the checks the issue names,** and always `python scripts/check_safety.py`. Never skip, weaken or delete a
    check or a test to make it pass.
 6. **Open a pull request** into main whose description starts with `Closes #<issue number>` and lists what you
    changed, the checks you ran with their results, and the AI tools you used. Keep one issue per pull request.
-7. **The site gate runs on the pull request** (about 25 minutes). It must show no new failures. Cory reviews and
-   merges. Workers with write access to the repository (Gemini included) turn on auto-merge when they open the pull
-   request, so it lands as soon as the gate passes.
+7. **The site gate runs on the pull request** (about 25 minutes). It must show no new failures and pass "Outside
+   scope". A pull request that passes merges on the gate alone, with no one reading it first: workers with write
+   access to the repository (Gemini included) turn on auto-merge when they open the pull request, so it lands as
+   soon as the gate passes. One that fails "Outside scope" waits for the lead: fix it, ask on the issue for a wider
+   "Files in scope", or the lead labels it `scope-override` after a look and re-runs the gate.
 
 Not sure? Ask on the issue before you build. A question costs less than a rewrite.
 
@@ -49,7 +54,9 @@ issue in your pull request. We will triage it: label it `outside-ok` for anyone 
 The 20 Arts and Music courses each have an issue labeled `chain` with a sub-issue per layer. Work only on a layer
 labeled `chain: open`: its issue lists the next reads and the nodes. Change only that course's files for that layer,
 on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that reaches a layer
-labeled `chain: blocked`. Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
+labeled `chain: blocked`, and "Outside scope" fails a change outside the issue's "Files in scope" (a chain issue with
+no such list allows its Arts and Music courses' files under `courses/`, `docs/courses/`, `data/plans/` and
+`docs/reviews/`, plus `data/plans/stamps.csv`). Read [AGENTS.md](AGENTS.md), "Course chain" and "Reads and stamps", first.
 A read judges its layer against itself and the layers above it (AGENTS.md, "Layers align up"): a lower layer that
 disagrees is listed under "For the lower layers" for its own read, never a reason to fail this one, and what cannot
 honestly fit the layer above goes under "For the layer above".

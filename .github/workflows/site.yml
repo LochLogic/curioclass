@@ -32,7 +32,8 @@ jobs:
     timeout-minutes: 45
     permissions:
       contents: read
-      pull-requests: read   # only to read the chain-override label
+      pull-requests: read   # only to read the chain-override and scope-override labels
+      issues: read          # only to read an outside pull request's issue (Outside scope)
     concurrency:
       group: gate-${{ github.ref }}
       # a pull request: a new push replaces the old run. main: the running gate finishes and only the newest waiting
@@ -77,6 +78,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
         run: python -X utf8 scripts/chain.py trust --base "$PR_BASE"
+      - name: Outside scope
+        # scripts/outside_scope.py (Lemay, 2026-12-08): a pull request from an outside/<issue>-<name> branch (and any
+        # pull request from a fork) may change only the files its outside-ok issue lists, never the gate, workflows,
+        # deploy or rules, and curriculum only on an Arts and Music chain issue. Replaces a person's collateral-damage
+        # review: a clean pull request merges on the gate alone. The label scope-override turns a refusal into a report.
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_REF: ${{ github.head_ref }}
+          FORK: ${{ github.event.pull_request.head.repo.full_name != github.repository }}
+        run: |
+          fork=""; if [ "$FORK" = true ]; then fork="--fork"; fi
+          python -X utf8 scripts/outside_scope.py --base "$PR_BASE" --branch "$HEAD_REF" --pr "$PR" $fork
       - name: Pick the commit to compare against
         id: base
         env:

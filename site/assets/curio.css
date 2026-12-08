@@ -505,8 +505,47 @@ section.block { padding: 56px 0 8px; }
 @page { size: letter; margin: 0.4in 0.45in; }
 @page wallcards { size: letter landscape; margin: 0.4in; }
 @media print {
-  .site-head, .site-foot, .skip, .no-print { display: none !important; }
-  body { background: #fff; }
+  /* Hide site chrome, navigation, search, filters, dialogs and interactive buttons */
+  .site-head, .site-foot, .skip, .no-print,
+  .mobile-nav, .crumbs, .browse-nav, .jump, .lang-pick, .ready-toggle,
+  .search, .search-hint, .lib-filter,
+  .building, .building-peek, dialog.msg,
+  .actions, .tabs, .stage-play, .btn,
+  button:not(.stage-card):not(.gloss) { display: none !important; }
+
+  /* Readable base ink and layout for general site pages */
+  body { background: #fff; color: #111; font-size: 10.5pt; line-height: 1.45; }
+  .wrap { max-width: none; padding: 0; }
+  .hero, .lib-hero, .page-head, .block, .group { padding-top: 10pt; padding-bottom: 10pt; }
+  .browse { display: block; }
+  .hero-grid, .tool-hero { grid-template-columns: 1fr; gap: 12pt; }
+  .exhibit, .cabinet { break-inside: avoid; page-break-inside: avoid; }
+  .cabinet { max-width: 4.4in; margin: 0 auto; }
+  .stage { max-width: 5in; box-shadow: none; border: 1px solid #ccc; }
+  .stage:has(iframe) { display: none !important; }
+  .stage iframe { display: none; }
+  .stage-card { display: block; width: 100%; border: 0; background: none; padding: 0; }
+  .specimen, .sketch, .module-card, .band, .door, .book, .style-card, .speech-shelf,
+  .tool-chip, .facts, .dedication, .desk-note, .promise, .nf-card, .panel {
+    box-shadow: none !important;
+  }
+
+  /* Sensible page breaks: no stranded headings, no split table rows or figures/cards */
+  h1, h2, h3, h4, h5, h6, .block-head, .group-head, .page-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  p, li { orphans: 3; widows: 3; }
+  table { border-collapse: collapse; width: 100%; }
+  thead { display: table-header-group; }
+  tr, img, svg, figure, pre, blockquote,
+  .facts, .specimen, .sketch, .module-card, .band, .door, .book,
+  .style-card, .speech-shelf, .tool-chip, .std, .dedication, .desk-note,
+  .promise, .nf-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .wrap img { max-width: 100%; height: auto; }
   .plan-page { max-width: none; padding: 0; font-size: 8.6pt; line-height: 1.32; }
   .plan-head { grid-template-columns: 1.25fr 1fr; gap: 14px; padding: 0; }
   .plan-head .eyebrow { font-size: 7pt; }
@@ -527,6 +566,26 @@ section.block { padding: 56px 0 8px; }
   .plan-aside { padding: 2px 10px 4px; margin: 4px 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .plan-foot { font-size: 7.5pt; margin: 6px 0 0; }
   a { color: inherit; text-decoration: none; }
+  .prose a, .notes-body a, .source-note a, .teacher-note a, .plan-link a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #555;
+    word-break: break-all;
+  }
+  .prose a[href^="/"]::after,
+  .notes-body a[href^="/"]::after,
+  .source-note a[href^="/"]::after,
+  .teacher-note a[href^="/"]::after {
+    content: " (curioclass.org" attr(href) ")";
+    font-size: 0.85em;
+    color: #555;
+    word-break: break-all;
+  }
+  .prose a.btn::after, .notes-body a.btn::after, .plan-words a::after { content: none; }
   .page-break { break-before: page; }
   .print-foot { display: block; font-size: 7.5pt; color: #555; margin-top: 8px; }
   .fmt-check, .fmt-home { padding: 0; background: none; }
