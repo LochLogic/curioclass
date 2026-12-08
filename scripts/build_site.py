@@ -603,7 +603,7 @@ def research_paper():
                 refs=refs, minutes=max(1, round(len(re.sub(r'<[^>]+>', ' ', html).split()) / 230)))
 
 
-DESK_COMING = [  # planned Teacher Desk pieces (docs/ROADMAP.md, Track 2 item 7)
+DESK_COMING = [  # planned Teacher Desk pieces (docs/ROADMAP.md, Track 2, Teacher Desk next pieces)
     ('Quiz Show Board', 'A projector game board for review games: teams, points and a big reveal for each question.'),
 ]
 # Word Wall: one page per grade span a module is written for (K to 12, and spans like 3-5 or K-12), grouped by subject.
