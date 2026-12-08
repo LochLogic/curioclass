@@ -1,0 +1,45 @@
+STATUS: PASS
+Line: section social-studies-grade-3 6.4 (trusted final read)
+
+Read cold, in full: the section plan docs/courses/social-studies-grade-3/u06-4.md and its 15 pieces (opener, cards-day133, cards-day134, cards-exits-133-136, key-exits-133-136, packet-day135, key-day135, cards-day136-fresh, written-moves-day136, and the course check 3 pieces that live in this folder: packet-check3, key-check3, cards-day139, key-exits-139, cards-day140, key-exits-140), against s06.md as changed by the layer-above pass, days.csv rows 133 to 140, the s06 item, wrong and source rows the pieces claim (U6AP, U6CP, U6DP, U6F, U6I, U6P, U6R), UNIT-PLAN.md and AGENTS.md. Facts checked: the Declaration, Constitution and First Amendment crops are word for word; New Jersey's 1776 rule and 1807 change, the January 1777 petition (Prince Hall and seven other Black men, manuscript copy, four of eight signers free per U6P) and Massachusetts Articles V and IX are right and sourced. Minutes add to 40 on every day. As found, the section failed on four FIRMs, all inside the section: the plan, opener, packet title and key note still named an "own-state card" for Q4 where the unit plan and items now use the made-up Pinewood card; the plan miscounted the day 135 asks; six children answered aloud while classmates still held their sheets; and the day 136 groups had no move or card for O, which the unit plan maps to Q2c. All four are fixed; the read passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u06-4.md:29, 95, 139; opener.md:12, 19; packet-day135.md:8; key-day135.md:12 | FIRM | contradicts layer above and own packet | Q4 and Q4b use "the own-state card"; s06 field 5 B and items s06-Q4, Q4b now use the Pinewood card, a made-up state plan; key-day135's word note glossed "good behavior", a phrase not on the Pinewood card | Done: "Pinewood card" (plan line 95 adds "(invented for practice)"); key word note now "Pinewood card: it is a made-up state; a House of Delegates is a group of lawmakers." |
+| u06-4.md:36 | FIRM | self-contradiction | "seven unaided prompts"; the sheet has 17 asks, Q1 to Q5e (3+5+2+2+5), as the plan's own day 135 rows list | Done: "seventeen unaided asks, Q1 to Q5e (unit plan field 5)" |
+| u06-4.md:97 | FIRM | spoken answer heard before others mark | During "check and collect", up to six children answer an unfinished prompt aloud while the class still holds and checks its sheets | Done: "answer an unfinished prompt quietly to the teacher at the side table, out of the class's hearing" |
+| u06-4.md:105; cards-day136-fresh.md:15; written-moves-day136.md:15 | FIRM | contradicts layer above | s06 field 7 maps Q2c to O, but day 136's letter list, fresh cards and written moves had no O, so a child who missed Q2c had no repair | Done: O added to the letter list; O card (made-up Cedar State clause: the council may not close a newspaper for what it prints) and O move (a right as a limit on government, not a gift) added |
+| cards-exits-133-136.md:22; key-exits-133-136.md:21 | SOFT | carried error | E133b "using that detail" carries an E133 miss (X) into E133b, whose key needs Y. The unit plan's row 133 sets this, so the section aligns up | See For the layer above |
+| cards-day133.md:10, and every 6.4 card | SOFT | label wording | Pieces print "made up, for practice"; the plan header and s06 say "invented for practice" (course-wide, already on the layer-above Later list) | Settle course-wide |
+| cards-day136-fresh.md:27 | SOFT | stray marker | A keyread line names s02-T41b, a unit 2 item, in a 6.4 piece. Left in place, as the brief says to keep keyread lines | Lead to check whether it belongs here |
+| u06-4.md:56 | SOFT | instrument spec | "One centimeter a year, 1770 to 1810" is a 40 cm strip, which does not fit one printed page; the student page uses ten-year marks | "half a centimeter a year" or "ten-year marks, 2 cm apart" |
+| packet-day135.md:22-29 | SOFT | thin packet | Packet B leaves out Article I's voter clause and the background card on ratification that s06 B and U6CP name (ratification is only in the teacher's word notes). Q2d's answer is a near copy of packet C's first sentence (already on the layer-above Later list) | Add a two-line background card when the packet is next edited |
+| cards-day136-fresh.md:16, 23; u06-4.md:139; cards-day140.md:16 | SOFT | wording | "A 1810" and "A 1800" should be "An"; the plan's "bridge and ferry line" is a bridge and flood on the card; Confirm Card A (course check) says "north" in words, which gives the direction away if it is printed as text and not drawn | Fix when next edited |
+
+Counts: 4 FIRM, 6 SOFT.
+
+Items whose printed task or key changed: none (no stem, picture or key changed). The O card adds to the fresh-card pool of s06-P136a, whose key is unchanged.
+For the layer above:
+- sources.csv U6R: "why" says "Day 135 own-state card" and the note says "chapters I to III for day 135 (a teacher swaps in the class state)"; day 135 now uses the Pinewood card. Change days to "128 136", why to "Day 128 origins caption; Day 136 glosses (Articles V and IX of the Declaration of Rights)", and drop "chapters I to III for day 135 (a teacher swaps in the class state)" from the note.
+- s06-E133b: stem "Detail Card. Write a claim that answers the question, using Detail Y.", printed on the slip's second half after E133 is collected; or keep the stem and add a step crediting a claim that answers the question and names its detail, so an E133 miss is not marked twice. Change the s06.md row 133 to match.
+For the layers below:
+- d135.md and d136.md: check for "own-state card" (now the Pinewood card), the Q2e and Q4b wording, and the new O group on day 136.
+- Day 120's s05-S1 to S8 are not printed on d120 yet (gate printday and lesson FAIL-NEW lines; not this section's fault).
+
+Checked:
+- Plan fields against UNIT-PLAN.md; days, kinds, codes, owned items (Q5 strands, R4, R4b), exits E133, E133b, E134, E136, E136b against items.csv and s06.md.
+- Every key block against the item rows; the day 135 packet against the items it prints.
+- Primary-source crops word for word (U6AP, U6CP, U6DP); New Jersey (U6F); petition (U6P); Massachusetts Articles V and IX (U6R); Eastern Band case (U6I).
+- Sensitivity: no child discloses status; petition described, not quoted; slavery plainly stated; Native nation in the present tense and kept apart from state voting.
+- Minutes: day 133 is 5+3+7+6+9+6+4 = 40; day 134 is 3+5+15+5+5+5+2 = 40 (the cue takes 10 s × 30 = 5 min); day 135 is 1+8+10+5+5+7+4 = 40; day 136 is 5+20+10+5 = 40 (four groups × 5).
+- The course check 3 pieces (days 137 to 140) in this folder: map directions, scale, costs, primary and secondary keys.
+Not checked: day files.
+
+The read found 4 FIRM. Fixed and re-checked:
+1. Own-state card changed to the Pinewood card in u06-4.md (lines 29, 95, 139), opener.md (12, 19), the packet-day135.md title, and the key-day135.md word note (outside the built block).
+2. u06-4.md:36 now says seventeen asks, Q1 to Q5e.
+3. u06-4.md:97: the side-table answers are now given quietly to the teacher, out of the class's hearing.
+4. O added to the u06-4.md:105 letter list, with an O card in cards-day136-fresh.md and an O move in written-moves-day136.md.
+Checks: unitplan.py check: PASS for u06-4.md. plan.py check: only shape-note FAIL lines for days 133, 134 and 136, which are in the stored baseline (91 course-wide) and unchanged by this read. printday.py and keypages.py check: no FAIL naming this section (only the known s05-S1 to S8 lines). gate.py: no new failing line from this section and no "changed upstream" line. The only FAIL-NEW lines are the known day 120 s05-S1 to S8 lines, so the gate exits 1. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-grade-3:6.4": {"courses/social-studies-grade-3/u06-4/cards-day133.md": "1da3279835acd9d4", "courses/social-studies-grade-3/u06-4/cards-day134.md": "c62379273f78a1bb", "courses/social-studies-grade-3/u06-4/cards-day136-fresh.md": "23a107554058f9b5", "courses/social-studies-grade-3/u06-4/cards-day139.md": "61bf56df8a4d6f29", "courses/social-studies-grade-3/u06-4/cards-day140.md": "41cfb5c03c6c3b26", "courses/social-studies-grade-3/u06-4/cards-exits-133-136.md": "613cf8774a658d68", "courses/social-studies-grade-3/u06-4/key-check3.md": "6d82f008beae2914", "courses/social-studies-grade-3/u06-4/key-day135.md": "075809fbfc408952", "courses/social-studies-grade-3/u06-4/key-exits-133-136.md": "e1341bae8eb09fa6", "courses/social-studies-grade-3/u06-4/key-exits-139.md": "f779d028c75dc01a", "courses/social-studies-grade-3/u06-4/key-exits-140.md": "3c9847f37e226619", "courses/social-studies-grade-3/u06-4/opener.md": "47a216fd8c182772", "courses/social-studies-grade-3/u06-4/packet-check3.md": "b9eb7b0cdc028d81", "courses/social-studies-grade-3/u06-4/packet-day135.md": "45d7fe09a402db0d", "courses/social-studies-grade-3/u06-4/written-moves-day136.md": "78fd68dc39483717", "docs/courses/social-studies-grade-3/u06-4.md": "2a93c24bc10bfb3a"}} -->
