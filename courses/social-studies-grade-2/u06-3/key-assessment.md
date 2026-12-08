@@ -11,7 +11,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Card notes
 
-- Packet items: item 1 is E1 to E7, read after class from the retained day 75 round and the day 79 revised record (E5 and E6 from the day 79 revised record only), with no day 80 minutes; item 2 is E8 to E10; item 3 is E11 to E20. E16 is scored from the day 80 box only. Read the community part of items 17 to 19 also from the revised day 79 explanation.
+- Packet items: item 1 is E1 to E7, read after class from the retained day 75 round and the day 79 revised record (E5 and E6 from the day 75 record with any day 79 changes), with no day 80 minutes; item 2 is E8 to E10; item 3 is E11 to E20. E16 is scored from the day 80 box only. Read the community part of items 17 to 19 also from the revised day 79 explanation.
 - Memory M (E9 and E11 to E15): each child writes the item number beside each line they underline, so each underline is read for its own item.
 - Memory M is a Curio Class retelling of Mrs. L.'s memories in Victoria Langlois, Portrait of a Franco-American Grandmother, New Hampshire Federal Writers' Project, late 1930s, Library of Congress; each sentence is matched to the typescript (source 80E). Photograph P is Marion Post Wolcott's 1939 or 1940 photograph for the Farm Security Administration, Library of Congress (source 80F). The Oneida card is a summary from the Oneida Nation of Wisconsin's own pages (source to check).
 - Marking scale: shown, shown with help, not yet seen. Scores stay apart: each topic, the question, what it can tell, what it cannot, each element, each change, the claim.
@@ -36,11 +36,11 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: A line in the teller's own words about when, or the word passed or unknown.
   - Wrong: A year the teller did not say is written. (error C, an answer invented to fill the box)
   - Wrong: No line for when and nothing written. (error B, the topic when not covered)
-- **E5** asks: From the child's day 79 revised record of the day 75 interview, find the question the child asked for their own topic.
-  - Answer: A question in the day 79 revised record that asks the child's topic of the teller's move.
+- **E5** asks: From the child's day 75 interview record, with any day 79 changes, find the question the child asked for their own topic.
+  - Answer: A question in the day 75 record (with any day 79 changes) that asks the child's topic of the teller's move.
   - Wrong: Where are you from? That is all. (error B, one question taken to cover all four topics)
-- **E6** asks: From the child's day 79 revised record of the day 75 interview, find the follow-up question the child wrote.
-  - Answer: A question in the day 79 revised record that follows something the teller said. The taught frame, Could you explain that part?, counts as a follow-up.
+- **E6** asks: From the child's day 75 interview record, with any day 79 changes, find the follow-up question the child wrote.
+  - Answer: A question in the day 75 record (with any day 79 changes) that follows something the teller said. The taught frame, Could you explain that part?, counts as a follow-up.
   - Wrong: A question about something the teller did not say. (error D, a follow-up that does not follow the teller's words)
   - Wrong: No follow-up question recorded. (error D, no follow-up asked)
 - **E7** asks: On the child's revised dated strip, check that the child's event sits by its date and that the earlier date comes first.
