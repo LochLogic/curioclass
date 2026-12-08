@@ -9,8 +9,44 @@ credit: ours
 
 Teacher only. Keep apart from the child pieces (cards-exits-13-14-16.md); never hand to children.
 
-## Key
+## Card notes
 
-- Day 13: two different symbols in the key, bench and tree, and the bench symbol on both benches where they stand; the observed positions stay. One symbol for both kinds is error P; any order is error I.
-- Day 14: the key. Any true thing the map leaves out, such as the paths or the gates. The title, the rose or the scale bar is error P; "it shows everything" is error N.
-- Day 16: 14 paces. Nia Okafor is the maker, a school workroom is where it was made, Heron Park is the place shown. 7 or 9 paces is error C; the keeper or the park's name as maker is error E; the park as the place made is error J.
+- Day 16: the response card's signed margin names Nia Okafor as the maker and a school workroom as where it was made; Heron Park is the place the map shows.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 13
+
+- **X13** asks: Invented for practice. A new courtyard seen from above on a three by three grid: top row tree, bench, tree; middle row tree, open space, tree; bottom row bench, tree, open space. An empty key below: Bench, Tree. Mark: In the key, draw one symbol for a bench and one for a tree. Then draw your bench symbol on each bench in the picture.
+  - Answer: Two symbols a reader can tell apart, one for a bench and one for a tree, and the bench symbol on both benches in the shown places.
+  - Wrong: No mark is added. (error O, leaves the graph unmatched to the counts)
+  - Wrong: Four marks are added. (error O, marks that do not match the counts)
+- **X13b** asks: Heard from the day 13 group: Which positions should a map of this courtyard keep?
+  - Answer: The positions that were seen, where the benches and trees really are.
+  - Wrong: Any order is fine. (error I, treats the map as decoration)
+
+## Day 14
+
+- **X14** asks: Invented for practice. A new zoo map has little pictures of an elephant, a tent and a cafe. A visitor cannot tell what the little pictures mean. Mark: Circle the part to add: title, key, compass rose or scale bar.
+  - Answer: The key.
+  - Wrong: The title is circled. (error P, misses that a key is what is missing)
+  - Wrong: The compass rose is circled. (error P, misses that a key is what is missing)
+  - Wrong: The scale bar is circled. (error P, misses that a key is what is missing)
+- **X14b** asks: Heard from a second group of six on day 14: Say one thing this zoo map leaves out.
+  - Answer: Any true thing the map does not show, such as the paths, the animals in each place, the gates or the people.
+  - Wrong: The prettiest map helps with every job. (error N, chooses by looks, not by the job)
+
+## Day 16
+
+- **X16** asks: Invented for practice. A fresh response card shows a path of two equal scale lengths, and each length stands for seven paces. Mark: Circle how far: 7, 9 or 14 paces.
+  - Answer: 14 paces.
+  - Wrong: 7 paces. (error C, counts one length and ignores the label)
+  - Wrong: 9 paces. (error C, adds the two lengths to seven)
+- **X16b** asks: Heard from the day 16 group on the same card, one at a time: Point to who made it.
+  - Answer: The maker named in the signed margin, apart from the park the map shows.
+  - Wrong: Points to the keeper's label. (error E, takes the keeper for the maker)
+- **X16c** asks: Heard from the day 16 group on the same card, one at a time: Point to where it was made.
+  - Answer: The making place in the signed margin, apart from the park the map shows.
+  - Wrong: Points to the park. (error J, takes the place shown for the place made)
+
+<!-- end keys -->

@@ -13,7 +13,7 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 
 **Picture:** Three pictures. A cup with counters in it. A message hung on a wall. A pile of slips that read I read it.
 **Mark:** Circle the picture that shows people read it.
-**Spoken:** "What would you change next time, and why?"
+**Spoken:** "Looking at the record, what would you change next time?"
 
 ## Day 43 exit card: Hill Path cases
 

@@ -9,13 +9,84 @@ credit: ours
 
 Teacher only. Keep apart from the child pieces (packet-assessment.md); never hand to children.
 
-## Key
+## Card notes
 
-- Turned rose (item s01-E22): after the compass rose is read, each table turns its Willow Garden card a quarter turn so the rose points to the left of the card. The answer is toward where the rose points; the top of the card is error B.
+- Turned rose (item s01-E22): after the compass rose is read, each table turns its Willow Garden card a quarter turn so the rose points to the left of the card.
 - Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on the table's card; the teacher reads the counters on each table once.
-- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says.
-
-- Map X is the Mercator card and Map Y the Peters card, told apart by how Greenland and Africa compare in size; the key stays on this page.
-- Willow Garden answers: it shows a garden called Willow Garden; twelve paces from gate to shed; the path statement can be checked, nicest is what someone thinks.
-- Vermont: maker J. H. Colton, date 1855, made in New York.
+- Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York.
 - Collect the pages at the end. The teacher scores the revised map and graph after class.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 15
+
+- **E1** asks: On the Willow Garden Map, an invented teaching map, ask: Look at the title on the map. What place does the map show?
+  - Answer: What the map shows: a garden called Willow Garden.
+  - Wrong: It tells me what the circle means. (error A, gives the title the key's job)
+- **E2** asks: On the Willow Garden Map, an invented teaching map, ask: What does the key tell you?
+  - Answer: What each symbol stands for: a rectangle is a planting bed and a circle is a water barrel.
+  - Wrong: The key tells me which way is north. (error A, gives the key the rose's job)
+- **E3** asks: On the Willow Garden Map, an invented teaching map, ask: What does the compass rose tell you?
+  - Answer: Which way north, south, east and west lie on the map. North is where the rose points.
+  - Wrong: North is always the top of the page. (error B, uses the page instead of the rose)
+- **E4** asks: On the Willow Garden Map, an invented teaching map, ask: Show or tell what one length on the map means in the garden.
+  - Answer: How far one length on the map stands for on the ground: here each length is four paces.
+  - Wrong: It tells how many bars there are. (error C, counts marks without reading the label)
+- **E5** asks: On the Willow Garden Map, an invented teaching map, ask: How far is it from the gate to the shed?
+  - Answer: Twelve paces: three equal lengths of four paces.
+  - Wrong: Three paces. (error C, counts the lengths and ignores the label)
+- **E6** asks: On the Willow Garden Map, an invented teaching map, ask: Show two ways people use or change the land or water on this map.
+  - Answer: Two actions, such as growing beds beside the water barrels and putting a bridge over the stream.
+  - Wrong: There is a stream. (error D, names a feature and no action)
+- **E7** asks: On Map X and Map Y, two world cards (X: Greenland looks about as big as Africa; Y: Greenland looks much smaller than Africa, and Africa looks long and narrow), ask: Point to one thing that shows which map is the Mercator map.
+  - Answer: Map X is the Mercator map: the child points to lands near the top or bottom drawn too big (the clue the unit taught); the other is the Peters map.
+  - Wrong: They are the same map. (error G, takes every flat map as keeping the same things)
+- **E8** asks: On the same cards, ask: How does a Mercator map change how big far-north and far-south lands look next to lands near the equator?
+  - Answer: Lands far from the equator are drawn too big; it keeps the shapes of small places.
+  - Wrong: Nothing; it is useless. (error K, throws out a map for every job)
+  - Wrong: Nothing; it keeps everything the globe does. (error G, takes a flat map as keeping everything)
+- **E9** asks: On the same cards, ask: What does the Peters map change about the world?
+  - Answer: The Peters map stretches some land shapes: a land can look longer, narrower, wider or flatter than on a globe. It keeps the sizes right compared with one another.
+  - Wrong: It keeps everything the globe does. (error G, takes a flat map as keeping everything)
+- **E10** asks: On the same cards, ask: Which map helps you compare how big South America and Europe are?
+  - Answer: The Peters map, because it keeps sizes.
+  - Wrong: The Mercator map, because it looks bigger. (error G, takes drawn size as proof)
+- **E11** asks: On the same cards, ask: Why is that map the one to use for comparing sizes?
+  - Answer: It keeps sizes the same as on the globe, so the two lands can be compared fairly.
+  - Wrong: Because it is the prettier map. (error N, chooses by looks, not by the job)
+- **E12** asks: On the same cards, ask: What is one thing the map you chose gets wrong?
+  - Answer: What the chosen map gets wrong: the Peters map stretches shapes. If the child chose the Mercator map on item 10, the Mercator answer (lands far from the middle drawn too big) is right here; item 10 carries that error.
+  - Wrong: Nothing; it is just right. (error G, takes a flat map as keeping everything the globe does)
+- **E13** asks: Scored on day 15 from the revised Familiar Place Map made on day 14, not asked again: look for a title, a usable key, a compass rose set by the wall north, a scale counted in whole paces, and features in their observed places.
+  - Answer: A recognizable map of the room or school part with all four working parts and features where they were seen. Accessible participation counts equally.
+  - Wrong: A picture of a room with no key or rose. (error P, a decorated picture without working parts)
+  - Wrong: Features set in any order that looks nice. (error I, feature positions that were not seen)
+- **E14** asks: Scored on day 15 from revised work on day 14. Use your graph to choose the feature you counted more often. If the counts tie, choose either. Use your map key to mark one place we can find it.
+  - Answer: One mark per counted feature, the more frequent kind (either on a tie), and a keyed mark at an observed location for that kind.
+  - Wrong: Equal rows of marks for unequal counts. (error O, marks that do not match the counts)
+- **E15** asks: Point to the publisher on the Vermont map. If the map does not name the cartographer, say unknown and point to the maker on the signed classroom map.
+  - Answer: The publisher as printed in the verified imprint. Accept unknown for the cartographer if unstated, and the actual maker named on the classroom map.
+  - Wrong: Points to the archive that holds it. (error E, takes the keeper for the maker)
+- **E16** asks: Point to the publication year in the verified imprint.
+  - Answer: The publication year as printed. If the imprint gives only a copyright year, accept that distinction and use the signed classroom map for a making date.
+  - Wrong: Says a year that is not printed. (error M, guesses a date)
+- **E17** asks: Point to the place of publication on the Vermont map. If the drawing place is missing, say unknown and point to the drawing place on the signed classroom map.
+  - Answer: The place of publication as printed. Accept unknown for where the historical map was drawn if unstated, and the drawing place named on the classroom map.
+  - Wrong: Says Vermont, because the map shows Vermont. (error J, takes the place shown for the place made)
+- **E18** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: Which statement can be checked on the map?
+  - Answer: The path runs from the gate to the shed. The other statement, nicest, is what someone thinks.
+  - Wrong: Both are facts because they are printed. (error F, treats everything printed as checkable)
+- **E19** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: What is one other thing you can find out from the map?
+  - Answer: A checkable detail the map shows besides the caption's path, such as where the beds and barrels are, or how far it is.
+  - Wrong: None of it is usable because of the opinion. (error L, throws out the whole source for one opinion)
+- **E20** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: What can this map not show us?
+  - Answer: What someone thinks, such as that the garden is the nicest; a map cannot show that, or anything not drawn on it.
+  - Wrong: It shows that everyone thinks the garden is the nicest. (error F, treats an opinion as something the map can establish)
+- **E21** asks: Heard on day 15 from the six not yet heard, and read from every child's day 14 claim sheet, not asked again: look for a map and a purpose that match, a because that points to something the map shows, and what the map leaves out or bends.
+  - Answer: A claim whose map fits its purpose, whose because points to a feature of that map, and that says what the map leaves out or bends.
+  - Wrong: I think the prettiest map is best for every job. (error N, chooses by looks, not by the job)
+- **E22** asks: On the Willow Garden Map, an invented teaching map, turned so the rose points to the left of the card, ask: Which way is north now?
+  - Answer: Toward where the rose now points; accept a point along the arrow from the child's seat.
+  - Wrong: North is the top of the card. (error B, uses the card instead of the rose)
+
+<!-- end keys -->

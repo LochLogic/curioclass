@@ -9,6 +9,67 @@ credit: ours
 
 Teacher only. Keep apart from the child pieces (cards-exits-37-41.md); never hand to children.
 
-## Key
+## Card notes
 
-Day 37: reeds to the basket maker (drawn); wool to the knitter (pointed to); the stonecutter; basket making and other jobs too. Day 38: the garden; no new metal, the same metal from the old bench; no, the fuel was already made and was moved from the drum. Day 39: G under the orchard and B under the family; orchard to far plant to shop. Day 40: bricks boxed (drawn); translation pointed to; clay, tools or workers' time. Day 41: the thought bubble; honey. Marking scale: shown, shown with help, not yet seen.
+- Marking scale: shown, shown with help, not yet seen.
+
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
+
+## Day 37
+
+- **X37** asks: Invented for practice. On the Fresh Cards, draw a line from the river reeds to the worker whose job uses them.
+  - Answer: The basket maker.
+  - Wrong: The line ends at the baker. (error O, a resource joined to the wrong job)
+- **X37b** asks: Heard from the day 37 six, one at a time. On the Fresh Cards, point to the worker whose job uses the sheep wool.
+  - Answer: The knitter.
+  - Wrong: The stonecutter is pointed to. (error O, a resource joined to the wrong job)
+- **X37c** asks: Heard from the day 37 six, one at a time. On the Fresh Cards, which worker's job uses the quarry stone?
+  - Answer: The stonecutter.
+  - Wrong: The baker. (error O, a resource joined to the wrong job)
+- **X37d** asks: Heard from the day 37 six, one at a time. A place has lots of river reeds. What jobs might people there do?
+  - Answer: Making baskets, and other jobs too.
+  - Wrong: They all make baskets. (error F, a place taken to decide every job)
+
+## Day 38
+
+- **X38** asks: Invented for practice. On the Garden and Wire Card, circle the one that is renewable.
+  - Answer: The vegetable garden.
+  - Wrong: The wire is circled. (error G, renewable taken to mean it cannot run out)
+- **X38b** asks: Heard from the day 38 six, one at a time. An old bench is melted and made into a new bench. Did the new bench need new metal dug out of the ground? Say how you know.
+  - Answer: No. It is the same metal from the old bench, used again.
+  - Wrong: Yes, new metal was dug out of the ground. (error L, reuse taken for new ore)
+- **X38c** asks: Heard from the day 38 six, one at a time. A boat owner pumps fuel from a big drum into a boat's tank at a dock. Did the dock make new fuel? Say how you know.
+  - Answer: No. The fuel was already made; it was moved from the drum to the tank.
+  - Wrong: Yes, the dock made new fuel. (error N, refilling taken for making)
+
+## Day 39
+
+- **X39** asks: Invented for practice. On the apple-juice chain, write G under who grows the apples and B under who buys the juice.
+  - Answer: G under the orchard; B under the family.
+  - Wrong: The orchard is circled. (error M, a near stage taken for the far one)
+- **X39b** asks: Heard from the day 39 six, one at a time. Say how the juice gets from the orchard to the shop, from the arrows.
+  - Answer: From the orchard to the far plant, then to the shop.
+  - Wrong: The orchard makes it all, in town. (error C, everything taken to be made in one place)
+
+## Day 40
+
+- **X40** asks: Invented for practice. On Towns A and B, draw a box round the good Town A makes.
+  - Answer: The bricks.
+  - Wrong: A box is drawn round the repairs. (error H, a service taken for a good)
+- **X40b** asks: Heard from the day 40 six, one at a time. On Towns A and B, point to the service Town B offers.
+  - Answer: The translation.
+  - Wrong: The cloth is pointed to. (error H, a good taken for a service)
+- **X40c** asks: Heard from the day 40 six, one at a time. What must brickmakers pay for to make bricks?
+  - Answer: Clay, fuel or power for the kiln, tools or workers' time.
+  - Wrong: Only what the buyer pays. (error I, the buyer's price taken for the making cost)
+
+## Day 41
+
+- **X41** asks: Invented for practice. On the Beekeeper Card, circle what the beekeeper learned.
+  - Answer: The thought bubble, knows that bees stay calm in smoke.
+  - Wrong: The smoker is circled. (error J, a tool taken for the learning)
+- **X41b** asks: Heard from the day 41 six, one at a time. What did the smoker help the beekeeper collect?
+  - Answer: Honey.
+  - Wrong: It knows how to calm bees. (error J, a tool taken to hold the knowing)
+
+<!-- end keys -->

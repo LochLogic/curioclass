@@ -7,7 +7,9 @@ credit: ours
 ---
 # Day 15 packet (kept back until day 15)
 
-Read each item once, neutrally. One copy of each card for each table of about six, laid flat where every child can see it, and one counter for each child. Do not teach, hint or confirm. Every card prints "invented for practice" in small letters, except the Vermont map, which is old and real.
+Printed per child: Card 2, Map X and Map Y, handed out with the response pages so each child's counter sits on their own card.
+
+Read each item once, neutrally. One copy of Cards 1 and 3 for each table of about six, laid flat where every child can see it; one copy of Card 2 and one counter for each child. Do not teach, hint or confirm. Every card prints "invented for practice" in small letters, except the Vermont map, which is old and real.
 
 ## Card 1: Willow Garden Map
 

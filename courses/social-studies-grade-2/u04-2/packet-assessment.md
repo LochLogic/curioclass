@@ -29,9 +29,77 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## The items, read aloud, one ask at a time
 
-**Item 1 (4 minutes).** On Africa Map Pair B: "Point to the map that helps you find the Kalahari Desert." "Point to the map that helps you find Botswana's borders." "Say why Africa and Botswana are different kinds of places."
-**Item 2 and item 2b (6 minutes).** On Country Cards C: "Say one thing that makes Japan a country." "Say how the clean water supply helps people." "Say whether the leader of Country Ovo is chosen by voting." "Say who chooses the prime minister of Country Sund." "On the people card, say whether the six pictured people show that everyone in Japan lives the same way." Item 2b is not asked: it is read from the retained day 54 revised four-row chart.
-**Item 3 (4 minutes).** On Trade Stories B: "Say why the buyer in the United States chooses a cap made in Peru." "Say why the farm in Peru buys a pump from the United States workshop." "Say why the United States workshop pays a translator in Peru."
-**Item 4 (4 minutes).** "On the Trade Stories B map, draw an arrow for the cap from where it was made to where it is sold." The same for the pump. "Seen from the United States, say which good comes in." "Seen from the United States, say which good goes out."
-**Item 5 (3 minutes).** "A child in the United States uses the cap. Say how that child is linked to a person in Peru." "On Trade Stories B, say who made the cap."
-**Item 6 (4 minutes).** Said to a partner for a minute, then recorded: "I think ___ because ___. The ___ shows ___, made by ___ or unknown." "With Trade Stories B and Source Card D, say why these countries need each other." "Say a card you used and what it shows." "Say who made Source Card D."
+<!-- item: s04-E1 -->
+**Item 1 (4 minutes).** On Africa Map Pair B:
+
+"Point to the map that helps you find the Kalahari Desert."
+
+<!-- item: s04-E2 -->
+"Point to the map that helps you find Botswana's borders."
+
+<!-- item: s04-E3 -->
+"Say why Africa and Botswana are different kinds of places."
+
+<!-- item: s04-E4 -->
+**Item 2 and item 2b (6 minutes).** On Country Cards C:
+
+"Say one thing that makes Japan a country."
+
+<!-- item: s04-E5 -->
+"Say how the clean water supply helps people."
+
+<!-- item: s04-E6 -->
+"Say whether the leader of Country Ovo is chosen by voting."
+
+<!-- item: s04-E7 -->
+"Say who chooses the prime minister of Country Sund."
+
+<!-- item: s04-E8 -->
+"On the people card, say whether the six pictured people show that everyone in Japan lives the same way."
+
+<!-- item: s04-E9 -->
+Item 2b is not asked: it is read from the retained day 54 revised four-row chart.
+
+<!-- item: s04-E10 -->
+**Item 3 (4 minutes).** On Trade Stories B:
+
+"Say why the buyer in the United States chooses a cap made in Peru."
+
+<!-- item: s04-E11 -->
+"Say why the farm in Peru buys a pump from the United States workshop."
+
+<!-- item: s04-E12 -->
+"Say why the United States workshop pays a translator in Peru."
+
+<!-- item: s04-E13 -->
+**Item 4 (4 minutes).**
+
+"On the Trade Stories B map, draw an arrow for the cap from where it was made to where it is sold."
+
+<!-- item: s04-E14 -->
+The same for the pump: "On the Trade Stories B map, draw an arrow for the pump from where it was made to where it is sold."
+
+<!-- item: s04-E15 -->
+"Seen from the United States, say which good comes in."
+
+<!-- item: s04-E16 -->
+"Seen from the United States, say which good goes out."
+
+<!-- item: s04-E17 -->
+**Item 5 (3 minutes).**
+
+"A child in the United States uses the cap. Say how that child is linked to a person in Peru."
+
+<!-- item: s04-E18 -->
+"On Trade Stories B, say who made the cap."
+
+<!-- item: s04-E19 -->
+**Item 6 (4 minutes).** Said to a partner for a minute, then recorded: "I think ___ because ___. The ___ shows ___, made by ___ or unknown."
+
+"With Trade Stories B and Source Card D, say why these countries need each other."
+
+<!-- item: s04-E20 -->
+"Say a card you used and what it shows."
+
+<!-- item: s04-E21 -->
+"Say who made Source Card D."

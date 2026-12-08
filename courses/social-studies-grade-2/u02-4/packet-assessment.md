@@ -29,9 +29,101 @@ Pair 2, a locator of Asia: Tamarind Street, 2000 panel, shops and a road. 2020 p
 
 ## The six items, read aloud
 
-**Item 1 (7 minutes).** "On World Map B, write the letter of each continent beside its name." "Circle the dot where the Himalayas lie." "Circle the dot where the Great Lakes lie."
-**Item 2 (5 minutes).** "Write each ocean shape's number beside its ocean's name. A name may get more than one number." "Circle yes or no. Is the water of the Indian Ocean joined to the water of the Atlantic Ocean?" "Circle one picture that shows why oceans matter for a livable Earth: a fish home, a cloud raining over the sea, a family on a beach holiday or a sailing race."
-**Item 3 (5 minutes).** On Coast and Ridge: "Circle the sentence that tells what usually happens on the west slope over many years: Rain falls on the west slope now. The west slope is wet year after year." Spoken, a third of the class at a time: "Using where the sea and the ridge lie, say why rain falls on the west slope today." "Using where the ridge lies, say why the east valley is drier." Paper: "Circle the plants that grow in the east valley: tall forest or scattered shrubs." "Circle yes or no. Does the card say the east valley is hot?"
-**Item 4 (5 minutes).** Spoken, a third at a time: "Say one thing people on the wet slope might need because rain falls there often." "Say one thing a farmer in the dry valley might need because little rain falls there." Paper: "Circle what the places on the west slope share: much rain, the same job or the same family." "Circle yes or no. Do all the people on the wet slope do the same work?" "Circle where a hiker needs the warmer coat: the ridge top or the foot of the slope."
-**Item 5 (4 minutes).** On Change Pair B: "Circle the continent for the lake locator: Europe, Asia or Australia." "Circle the continent for the street locator: Asia, Africa or Europe." "Circle what changed at the lake between 1990 and 2020: the lake is smaller or the lake is bigger." "Circle what is new on the street in 2020." "Draw a box round one thing that stayed the same on the street." "Circle yes or no. Does the 2000 picture of the street show the street today?" "Circle whether the tram is a physical change or a cultural change: physical or cultural." "Circle whether the smaller lake is a physical change or a cultural change: physical or cultural." Spoken, a third at a time: "What printed words tell why the lake is smaller?"
-**Item 6 (4 minutes).** "Circle the place you would choose to live in: the wet slope or the dry valley." "Say a reason for your choice that the card shows." Then record it in the frame: I choose ______ because ______. The ______ shows ______, made by ______. "Write the name of the source that shows your reason." "Write who made the Coast and Ridge card."
+<!-- item: s02-E1 -->
+**Item 1 (7 minutes).**
+
+"On World Map B, write the letter of each continent beside its name."
+
+<!-- item: s02-E2 -->
+"Circle the dot where the Himalayas lie."
+
+<!-- item: s02-E3 -->
+"Circle the dot where the Great Lakes lie."
+
+<!-- item: s02-E4 -->
+**Item 2 (5 minutes).**
+
+"Write each ocean shape's number beside its ocean's name. A name may get more than one number."
+
+<!-- item: s02-E5 -->
+"Circle yes or no. Is the water of the Indian Ocean joined to the water of the Atlantic Ocean?"
+
+<!-- item: s02-E6 -->
+"Circle one picture that shows why oceans matter for a livable Earth: a fish home, a cloud raining over the sea, a family on a beach holiday or a sailing race."
+
+<!-- item: s02-E7 -->
+**Item 3 (5 minutes).** On Coast and Ridge:
+
+"Circle the sentence that tells what usually happens on the west slope over many years: Rain falls on the west slope now. The west slope is wet year after year."
+
+<!-- item: s02-E8 -->
+Spoken, a third of the class at a time: "Using where the sea and the ridge lie, say why rain falls on the west slope today."
+
+<!-- item: s02-E9 -->
+Spoken: "Using where the ridge lies, say why the east valley is drier."
+
+<!-- item: s02-E10 -->
+Paper: "Circle the plants that grow in the east valley: tall forest or scattered shrubs."
+
+<!-- item: s02-E11 -->
+"Circle yes or no. Does the card say the east valley is hot?"
+
+<!-- item: s02-E12 -->
+**Item 4 (5 minutes).**
+
+Spoken, a third at a time: "Say one thing people on the wet slope might need because rain falls there often."
+
+<!-- item: s02-E13 -->
+Spoken: "Say one thing a farmer in the dry valley might need because little rain falls there."
+
+<!-- item: s02-E14 -->
+Paper: "Circle what the places on the west slope share: much rain, the same job or the same family."
+
+<!-- item: s02-E15 -->
+"Circle yes or no. Do all the people on the wet slope do the same work?"
+
+<!-- item: s02-E16 -->
+"Circle where a hiker needs the warmer coat: the ridge top or the foot of the slope."
+
+<!-- item: s02-E17 -->
+**Item 5 (4 minutes).** On Change Pair B:
+
+"Circle the continent for the lake locator: Europe, Asia or Australia."
+
+<!-- item: s02-E18 -->
+"Circle the continent for the street locator: Asia, Africa or Europe."
+
+<!-- item: s02-E19 -->
+"Circle what changed at the lake between 1990 and 2020: the lake is smaller or the lake is bigger."
+
+<!-- item: s02-E20 -->
+"Circle what is new on the street in 2020."
+
+<!-- item: s02-E22 -->
+"Draw a box round one thing that stayed the same on the street."
+
+<!-- item: s02-E24 -->
+"Circle yes or no. Does the 2000 picture of the street show the street today?"
+
+<!-- item: s02-E21 -->
+"Circle whether the tram is a physical change or a cultural change: physical or cultural."
+
+<!-- item: s02-E29 -->
+"Circle whether the smaller lake is a physical change or a cultural change: physical or cultural."
+
+<!-- item: s02-E23 -->
+Spoken, a third at a time: "What printed words tell why the lake is smaller?"
+
+<!-- item: s02-E25 -->
+**Item 6 (4 minutes).**
+
+"Circle the place you would choose to live in: the wet slope or the dry valley."
+
+<!-- item: s02-E26 -->
+"Say a reason for your choice that the card shows." Then record it in the frame: I choose ______ because ______. The ______ shows ______, made by ______.
+
+<!-- item: s02-E27 -->
+"Write the name of the source that shows your reason."
+
+<!-- item: s02-E28 -->
+"Write who made the Coast and Ridge card."

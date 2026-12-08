@@ -25,7 +25,7 @@ Every card prints "invented for practice" in small letters. Reserved: print each
 ## Day 90 exit card: two panels
 
 **Panel 1:** only a country name and a drawing. **Panel 2:** a claim and two facts with labels.
-**Mark:** Put a token on the panel that tells what matters and why.
+**Mark:** Put a token on the panel that tells what matters, with a reason.
 **Digital turn (the day's remaining fifteen), the same three asks.**
 
 <!-- TEACHER-ONLY BLOCK: begins -->

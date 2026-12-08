@@ -92,6 +92,10 @@ def set_field(course, item, field, new, dry=False):
     if len(old) < MIN:
         lines.append('old text too short to replace safely; check copies by hand')
         exact = []
+    elif field != 'stem' and old in r[head.index('stem')]:
+        lines.append('old text is also a choice printed in the stem; check copies by hand (2026-12-08: an answer '
+                     'replace rewrote a printed choice)')
+        exact = []
     for p, n in exact:
         if not dry:
             t = p.read_text(encoding='utf-8')

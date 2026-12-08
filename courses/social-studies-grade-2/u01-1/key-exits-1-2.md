@@ -9,7 +9,30 @@ credit: ours
 
 Teacher only. Keep apart from the child pieces (cards-exits-1-2.md); never hand to children.
 
-## Key
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-- Day 1: the trail map; it shows the paths. Choosing the world map for size or color is error N.
-- Day 2: the key; the title tells the place and what the map shows. Circling the title, the rose or the scale bar is error A.
+## Day 1
+
+- **X1** asks: Invented for practice. A new card shows a trail map of a nature preserve and a world map. Mark: Circle the map that helps you find the path to the lookout tower.
+  - Answer: The trail map.
+  - Wrong: The world map, because it is bigger. (error N, chooses by size, not by the job)
+  - Wrong: The world map, because it has more color. (error N, chooses by looks, not by the job)
+- **X1b** asks: Heard from the day 1 group, one at a time: Why does that map help?
+  - Answer: It shows the paths. It has what the job needs.
+  - Wrong: Because it is prettier. (error N, a reason about looks, not about the paths)
+- **X1c** asks: Heard from the day 1 group, one at a time: A new class wants to know which map is best for a picnic. Say one smaller question that could help them.
+  - Answer: A smaller question tied to what the picnic needs or what a map shows, such as: Does the map show where the tables are? Where is the shade? A question about how pretty a map is does not meet.
+  - Wrong: Which map is the prettiest? (error N, a question about looks, not about the job)
+
+## Day 2
+
+- **X2** asks: Invented for practice. A new card called Orchard Paths has four boxes: a title, a key, a compass rose and a scale bar, and a diamond on the map. Mark: Circle the part that tells what the diamond means.
+  - Answer: The key.
+  - Wrong: The title is circled. (error A, gives the title the key's job)
+  - Wrong: The compass rose is circled. (error A, gives the rose the key's job)
+  - Wrong: The scale bar is circled. (error A, gives the scale bar the key's job)
+- **X2b** asks: Heard from the day 2 group: What does the title tell us?
+  - Answer: The place and what the map shows (paths in an orchard).
+  - Wrong: It tells what the diamond means. (error A, gives the title the key's job)
+
+<!-- end keys -->
