@@ -293,9 +293,9 @@ written this run:
 3. **Once-a-week form for units 12 and 17.** The frame's six-session three-group form adds one Fluency session, but
    units 12 and 17 carry an extra Application (the moved sessions, days 122 and 175). This sequence follows the frame;
    the lead may prefer the six-session form keep the moved Application instead.
-4. **Two trackers run longer than the frame's two weeks.** The frame starts unit 3's gratitude wall and unit 8's team
-   project on the unit's first session and gives each two weeks, but unit 3 teaches the three-part gratitude note in
-   group 3 (days 28 to 30) and unit 8's project carries group 2 (days 79 to 82), both after the two weeks end. This
-   sequence runs the wall days 22 to 30 and the project days 75 to 82, each closing before its Check. The frame's fix
-   would be to call them unit-long, or to move the start; the interest log (unit 2) and the grade 4 practice record
-   (unit 12) keep their two weeks.
+4. **Two trackers longer than two weeks (settled in the frame).** The frame now runs unit 3's gratitude wall from the
+   unit's session 1 to session 9 (weeks 11 to 15) and unit 8's team project from session 1 to session 8 (weeks 6 to 9,
+   four weeks), because the three-part gratitude note is taught in group 3 (days 28 to 30) and the project carries
+   group 2 (days 79 to 82). This sequence matches: the wall runs days 22 to 30 and the project days 75 to 82, each
+   closing before its Check; the interest log (unit 2) and the grade 4 practice record (unit 12) keep their two weeks.
+   Nothing open.
