@@ -58,11 +58,12 @@ CHAIN = {'arts': 'arts-and-music', 'math': 'math', 'science': 'science', 'social
          'library': 'library-and-research-skills', 'sel': 'social-and-emotional-learning',
          'eld': 'english-language-development', 'cte': 'career-and-technical-education',
          'world-languages': 'world-languages'}
-# the subjects whose courses run as chains now (the lock, the issues, final reads). Arts and Music is the test; the
-# others switch on one at a time after the Codex frame test (Lemay, 2026-12-03). Outside arts a course hangs from the
-# grade nodes of its subject's progression (prog:<slug>:<grade>); a course over several grades hangs from a band
-# node (prog:<slug>:<first>-<last>) that is green only while every grade in it is green.
-ON = {'arts'}
+# the subjects whose courses run as chains now (the lock, the issues, final reads): every subject outside the four
+# core ones (Lemay, 2026-12-08: the open issue workflow covers all work outside math, science, ELA and social studies;
+# Arts and Music was the test). World languages stay shelved. Outside arts a course hangs from the grade nodes of its
+# subject's progression (prog:<slug>:<grade>); a course over several grades hangs from a band node
+# (prog:<slug>:<first>-<last>) that is green only while every grade in it is green.
+ON = {'arts', 'computer-science', 'health-pe', 'library', 'sel', 'eld', 'cte'}
 LAYER_NAMES = (('prog', 'Progression'), ('frame', 'Course frame'), ('ss', 'Scope and sequence'),
                ('unit', 'Unit plans'), ('section', 'Sections'), ('day', 'Days'))
 DRIFT_CAP = 0.15     # a small-change read covers at most this share of changed words since the last full read
@@ -310,17 +311,66 @@ def chain_state(node):
     return 'ready' if held else 'open'
 
 
+def _row_commit(r):
+    """The oldest commit whose stamps.csv holds row r, or None."""
+    key = '%s,%s,%s,' % (r['node'], r['files'], r['hashes'])
+    for c in _git('log', '--reverse', '--format=%H', '-S', r['report'], '--', STAMPS_REL).decode().split():
+        if key in _git('show', '%s:%s' % (c, STAMPS_REL)).decode('utf-8', 'replace'):
+            return c
+    return None
+
+
+def _hash_at(c, rel):
+    import hashlib
+    data = _git('show', '%s:%s' % (c, rel.split('#')[0]))
+    if not data:
+        return 'missing'
+    t = _slice_text(rel, data)
+    return hashlib.sha256(t.encode('utf-8') if '#' in rel else data.replace(b'\r\n', b'\n')).hexdigest()[:16]
+
+
+def switch_on_files(node):
+    """For a node read before its subject ran as a chain: (files, hashes) to carry when its passing read saw its
+    parent's text as it stands and every file the chain adds to it (a scope's days.csv) unchanged since; else None."""
+    r = stamp.held_row(node)
+    p = parent_of(node)
+    if not r or stamp.is_final(r) or not p or not green(p) or recorded_parent(node):
+        return None
+    c = _row_commit(r)
+    if not c:
+        return None
+    for m in members(p):
+        hr = stamp.held_row(m)
+        if not hr or any(_hash_at(c, f) != h for f, h in zip(hr['files'].split('; '), hr['hashes'].split('; '))):
+            return None
+    fs, hs = r['files'].split('; '), r['hashes'].split('; ')
+    for f in stamp.files_of(node):
+        if f not in fs:
+            if _hash_at(c, f) != stamp.file_hash(f):
+                return None
+            fs.append(f)
+            hs.append(stamp.file_hash(f))
+    return fs, hs
+
+
 def carry(node, why):
     """Carry a ready node's contributor read over as final with no new read (a 'carried' row, the owner's call for reads
-    on file before final reads began). It is a final row like any other: only a trusted commit may add it."""
+    on file before final reads began). It is a final row like any other: only a trusted commit may add it. A node read
+    before its subject ran as a chain (no parent recorded) is carried when git shows the read saw its parent's text as
+    it stands (switch_on_files)."""
     if is_band(node):
         out = [carry(m, why) for m in members(node) if not green(m)]
         return all(ok for ok, _ in out), '; '.join(w for _, w in out) or 'green already'
-    if chain_state(node) != 'ready':
-        return False, 'not ready (%s)' % chain_state(node)
     r = stamp.held_row(node)
-    stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=r['files'].split('; '),
-              hashes=r['hashes'].split('; '), result='pass', kind='carried', trust='final')
+    if chain_state(node) == 'ready':
+        fs, hs = r['files'].split('; '), r['hashes'].split('; ')
+    else:
+        got = switch_on_files(node) if chain_state(node) == 'open' else None
+        if not got:
+            return False, 'not ready (%s)' % chain_state(node)
+        fs, hs = got
+    stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=fs, hashes=hs, result='pass',
+              kind='carried', trust='final')
     reset()
     return True, 'green, carried from %s' % r['report']
 
@@ -933,11 +983,69 @@ def layers(course):
 
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'LochLogic/curioclass')
-LABELS = {'chain': ('5319e7', 'Course chain: a course layer (Arts and Music test)'),
+LABELS = {'chain': ('5319e7', 'Course chain: a course layer (every subject outside the core four)'),
           'chain: green': ('0e8a16', 'Every node in this layer is read and green'),
           'chain: open': ('fbca04', 'The highest layer that is not green: work and reads happen here'),
           'chain: final read': ('1d76db', 'Contributor reads passed: waits for the trusted final read'),
-          'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green')}
+          'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green'),
+          'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first')}
+# The open issue workflow (Lemay, 2026-12-08). A layer issue is outside work (label outside-ok) only while it is the
+# course's open layer, the grade below in its family has finished that layer, and the layer has a brief an outsider
+# can follow. BRIEFS: (subject, layer) -> the brief. HOLD: subject -> the pilot issue that runs first; its layer issues
+# stay off outside-ok until the lead drops the entry (the pilot passed its final reads and the brief was tightened).
+BRIEFS = {('arts', 'unit'): 'docs/pipeline/briefs/plan-arts.md'}
+HOLD = {'arts': 658}
+# What a layer's work may change ("Files in scope", scripts/outside_scope.py), besides the read records.
+SCOPE = {'prog': (), 'frame': ('docs/courses/{c}/frame.md',),
+         'ss': ('docs/courses/{c}/scope-and-sequence.md', 'data/plans/{c}/days.csv'),
+         'unit': ('docs/courses/{c}/s??.md',),
+         'section': ('docs/courses/{c}/u??-*.md', 'courses/{c}/u*/*.md'),
+         'day': ('courses/{c}/u*/d???.md',)}
+RECORDS = ('docs/reviews/{c}/**', 'data/plans/stamps.csv')
+GRADE_WORDS = re.compile(r'-(kindergarten|grade-\d+|grades-[k0-9]+-to-\d+)$')
+
+
+def family(course):
+    """Courses whose layers go serially up through the grades (Lemay, 2026-12-08: lowest grade or band first): an
+    arts strand, else the course id without its grade words (health, physical-education, computer-science, ...)."""
+    m = _meta()[course]
+    if m['subject'] == 'arts':
+        return 'arts:' + _course_filter(course)[2]
+    return GRADE_WORDS.sub('', course)
+
+
+def grade_rank(course):
+    g = _course_filter(course)[1][0].upper()
+    return -1 if g in ('PK', 'TK') else 0 if g == 'K' else int(g) if g.isdigit() else 99
+
+
+def issue_layers(course, cache=None):
+    """layers() as the issues show them: only the highest layer that is not green is workable (open, or final read);
+    the layers below it are blocked; an open layer whose family's grade below has not finished it is queued."""
+    cache = {} if cache is None else cache
+    if course not in cache:
+        cache[course] = layers(course)
+    ln = cache[course]
+    out, top = [], None
+    for i, (k, title, st, ns) in enumerate(ln):
+        if top is None and st != 'green':
+            top = i
+            if st == 'open':
+                below = [c for c in chain_courses() if family(c) == family(course) and grade_rank(c) < grade_rank(course)]
+                for c in below:
+                    if c not in cache:
+                        cache[c] = layers(c)
+                if any(x[2] not in ('green', 'final read') for c in below for x in cache[c][:i + 1]):
+                    st = 'queued'
+        elif top is not None:
+            st = 'blocked'
+        out.append((k, title, st, ns))
+    return out
+
+
+def outside_ok(course, k, st):
+    subj = _meta()[course]['subject']
+    return st == 'open' and (subj, k) in BRIEFS and subj not in HOLD
 
 
 def _gh(*a, data=None):
@@ -956,20 +1064,33 @@ def _body(course, title, ln, row=None):
     k, name, st, ns = row if row else (None, None, None, None)
     mark = '<!-- chain-node: %s:%s -->' % (course, k or 'course')
     if row is None:
-        lines = ['Course chain for **%s**. Work goes top down: only a layer whose layers above are all green can change '
-                 '(AGENTS.md, "Course chain"). This issue and its sub-issues are kept by the chain workflow from '
-                 '`scripts/chain.py status %s`; do not edit them by hand.' % (title, course), '',
+        lines = ['Course chain for **%s**. Work goes top down: only the highest layer that is not green is worked, and '
+                 'the grades go up one at a time in each family of courses (AGENTS.md, "Course chain"). This issue and '
+                 'its layer issues are kept by the chain workflow from `scripts/chain.py status %s`; do not edit them '
+                 'by hand. A layer issue appears when its layer becomes workable.' % (title, course), '',
                  '| Layer | State | Green | Nodes |', '|---|---|---|---|']
         for k2, n2, s2, ns2 in ln:
             lines.append('| %s | %s | %d | %d |' % (n2, s2, sum(1 for x in ns2 if x[1] == 'green'), len(ns2)))
         return '\n'.join(lines + ['', mark])
     lines = ['%s of **%s**: **%s**.' % (name, title, st), '']
+    subj = _meta()[course]['subject']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
+    elif st == 'queued':
+        lines.append('Waits for the grade below in this family of courses to finish this layer first (work goes '
+                     'serially up through the grades).')
     elif st == 'final read':
         lines.append('Every contributor read here passed. It waits for the trusted final read (CONTRIBUTING.md, '
-                     '"Arts and Music chain work"); nothing to do on this issue until then.')
+                     '"Course chain work"); nothing to do on this issue until then.')
+    if st == 'open' and outside_ok(course, k, st):
+        lines += ['**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief: '
+                  '`%s`, with `{course}` = `%s`.' % (BRIEFS[(subj, k)], course), '']
+    elif st == 'open' and subj in HOLD and (subj, k) in BRIEFS:
+        lines += ['**Pilot first.** This layer opens to outside work once the pilot, #%d, has passed its final reads '
+                  'and its brief is tightened.' % HOLD[subj], '']
     elif st == 'open':
+        lines += ['**No outside brief for this layer yet,** so the lead does it or writes the brief first.', '']
+    if st == 'open':
         lines.append('Next reads (`scripts/chain.py queue` lists them for every course):')
         nx = [next_line(n) for n, s, _ in ns if s == 'open']
         lines += ['- `%s`' % x for x in dict.fromkeys(x for x in nx if x)][:30] or ['- (nothing written yet to read)']
@@ -981,6 +1102,10 @@ def _body(course, title, ln, row=None):
             lines += ['- `%s`: [%s](https://github.com/%s/blob/main/%s)' % (n, r['report'].rsplit('/', 1)[-1], REPO,
                                                                             r['report'])
                       for n, r in fails[:30]]
+    if st in ('open', 'final read', 'queued'):
+        lines += ['', '### Files in scope', '']
+        lines += ['- `%s`' % g.format(c=course) for g in SCOPE[k] + RECORDS]
+        lines += ['', 'The gate\'s "Outside scope" step fails an `outside/` pull request that touches any other file.']
     lines += ['', '| Node | Chain | Own stamp |', '|---|---|---|']
     lines += ['| `%s` | %s | %s |' % (n, s, o) for n, s, o in ns[:200]]
     if len(ns) > 200:
@@ -1011,17 +1136,22 @@ def issues(apply=False):
                 break
             page += 1
     meta = _meta()
+    cache = {}
     for c in chain_courses():
         title = meta[c]['title']
-        ln = layers(c)
+        ln = issue_layers(c, cache)
+        live = any(x[2] in ('open', 'final read') for x in ln)
         want = [('%s:course' % c, 'Course chain: %s' % title, _body(c, title, ln),
-                 'green' if all(x[2] == 'green' for x in ln) else 'open')]   # the course issue: green or open
+                 'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued')]
         for row in ln:
             want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row), row[2]))
         made = {}
         for key, ttl, body, st in want:
-            labels = ['chain', 'chain: ' + st]
+            labels = ['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(c, key.split(':')[1], st) else [])
             i = have.get(key)
+            lazy = not live if key.endswith(':course') else st in ('blocked', 'queued', 'green')
+            if not i and lazy:
+                continue                 # issues are made lazily: only when the course or the layer becomes workable
             if not i:
                 acts.append('create %s (%s)' % (key, st))
                 if apply:
@@ -1041,13 +1171,15 @@ def issues(apply=False):
                     if closed:
                         d['state_reason'] = 'completed'
                     _gh('repos/%s/issues/%d' % (REPO, i['number']), '-X', 'PATCH', data=d)
-        if apply:
-            top = have.get('%s:course' % c) or made.get('%s:course' % c)
+        top = have.get('%s:course' % c) or made.get('%s:course' % c)
+        if apply and top:
             linked = {x['id'] for x in _gh('repos/%s/issues/%d/sub_issues?per_page=100' % (REPO, top['number']))}
             prev = None
             for k, _ in LAYER_NAMES:
                 key = '%s:%s' % (c, k)
                 i = have.get(key) or made.get(key)
+                if not i:
+                    continue
                 if i['id'] not in linked:
                     try:
                         _gh('repos/%s/issues/%d/sub_issues' % (REPO, top['number']), '-X', 'POST',
@@ -1185,7 +1317,8 @@ def self_test():
             assert n == 2
             ls = layers('demo-k-2')
             assert [x[2] for x in ls] == ['green', 'green', 'green', 'green', 'open', 'open'], [x[2] for x in ls]
-            assert len(issues(apply=False)) == 7
+            assert [x[2] for x in issue_layers('demo-k-2')] == ['green'] * 4 + ['open', 'blocked']
+            assert issues(apply=False) == ['create demo-k-2:course (open)', 'create demo-k-2:section (open)']
             # trusted final reads: a final pass row needs a trusted commit; a contributor row or a re-green does not
             yes, no = (lambda sha: (True, '')), (lambda sha: (False, 'a contributor'))
             assert trust_check(base, trusted=no) == []                          # this PR added no stamp row

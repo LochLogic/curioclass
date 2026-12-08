@@ -403,6 +403,17 @@ def prog_prompt(row, line, report, before, files):
                               files=', '.join(files), checks=checks, severity=PROG_SEVERITY, tail=tail)
 
 
+def late_leans(course):
+    """The course's late-lean block (scripts/school_year.py pack; English language development and library only, Lemay
+    2026-12-07), or '' when there is none or the script fails."""
+    try:
+        p = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'school_year.py'), 'pack', course],
+                           capture_output=True, text=True, encoding='utf-8', cwd=ROOT, timeout=120)
+        return p.stdout if p.returncode == 0 else ''
+    except Exception:
+        return ''
+
+
 def delta_mod():
     import importlib.util
     spec = importlib.util.spec_from_file_location('delta', HERE / 'delta.py')
@@ -451,7 +462,8 @@ def run_plan(n, row):
                 log('line %s: full read (%s)' % (n, why))
     else:
         prompt = PLAN_PROMPT.format(root=ROOT, report=report.relative_to(ROOT), line=line, what=before['what'],
-                                    files=', '.join(files), checks=PLAN_CHECKS[row[0]], severity=GEN_SEVERITY,
+                                    files=', '.join(files), checks=PLAN_CHECKS[row[0]] + late_leans(row[1]),
+                                    severity=GEN_SEVERITY,
                                     tail=PLAN_TAIL.format(report=report.relative_to(ROOT), line=line))
     last = HERE / 'last' / ('%s.txt' % tag(n))
     last.parent.mkdir(exist_ok=True)

@@ -2615,3 +2615,23 @@ Asked whether to prepare one K-3 science unit as a PDF, Cory: "not now, i want t
   matching day's upstream mark is restamped (day_version.stamp, stage kept); a day that needs a small change is fixed
   in its file and waits for its own re-read; a day that needs new pieces is filed red with a failed day check. Ripple
   logs: docs/reviews/science-grade-{1,2,3}/scope-final-ripple-2026-12-06.md.
+
+## 2026-12-07 and 12-08: calls recorded at the 2026-12-08 baseline (Lemay, in the project threads)
+
+- 2026-12-07: a reference school year (160 days, docs/courses/CALENDAR.md) and a per-grade minutes budget are soft,
+  report-only checks, never a gate: schools differ, and cross-subject links are "nice if they've had it".
+- 2026-12-07: world languages stay shelved: no ASL reviewer, and the NCSSFL/ACTFL paraphrase question is unasked.
+- 2026-12-07: when the cloud blocks work (a host it cannot reach, a refused command), try the work locally on the PC
+  first. Browser checks the cloud cannot make go to a local Claude session on the PC (2026-12-08).
+- 2026-12-07: before social studies grade 1 sections, printed cards and keys are built from items.csv, one-ask items
+  are cleared and each item prints on its own day's page, and fixers update every copy by script. The hard round cap
+  on key reads is replaced by a tripwire: a unit still failing after round 3 gets a lead review (COURSE-RUN.md stage 5).
+- 2026-12-08: per-item key-read stamps, with a two-way delta read of the whole page when other text on it changes.
+- 2026-12-08: key-read checks move into writing: the common-fault list and the prep scripts go into the writing
+  briefs, and the prep scripts run as gate checks. Blind readers and separate section and key reads stay.
+- 2026-12-08: outside pull requests need no person's collateral-damage review: the gate's "Outside scope" step
+  (scripts/outside_scope.py, PR #662) fails any file outside the issue's "Files in scope", and `scope-override` is
+  the lead's call after a look.
+- 2026-12-08: all layer work goes serially up through the grades, lowest grade or band first, always.
+- 2026-12-08: the open issue workflow covers all work outside the four core subjects: every other subject runs as a
+  course chain (`chain.ON`), with lazily made, serial layer issues (AGENTS.md, "Course chain").
