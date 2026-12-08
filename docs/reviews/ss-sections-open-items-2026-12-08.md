@@ -8,7 +8,7 @@ Items left open by the section reads, key reads and re-green reads. None blocks 
   E15 to E17 and 15A follow it; the unit 1 key read passes.
 - **Grade 3 day 159 packet B photograph:** see "Browser checks" below.
 - **Grade 2 unit 6, Photograph P (source 80F, Marion Post Wolcott, Berlin NH).** Checked on loc.gov by the fixer;
-  a person should look at it before printing.
+  Done: Lemay looked at it (Desk, 2026-12-08): "yes, its fine"; recorded in sources.csv 80F.
 - **Grade 1 s01-E5 photo** was never checked against nps.gov.
 - **Grade 2 art.** Units 4 to 7 describe their pictures in words ("planned, not drawn"); no picture has been
   checked against its item. Key reads solved from the descriptions.
