@@ -6,9 +6,9 @@ in one place", placed as a generated Credits section on the License page, /licen
 
 Nothing here is hand-kept. The list is built at every site build from the records that already exist:
 - base texts: the table in docs/sources/BASE-TEXTS.md ("Base texts"), the works Curio Class adapts, with their creators
-  and licences (the name appears only as a credit, never as an endorsement);
+  and licenses (the name appears only as a credit, never as an endorsement);
 - courses: every course shown on the site (course_pages.SHOWN_COURSES), the rows of data/plans/<course>/sources.csv
-  whose rights are an open licence or public domain (rows marked "ours" or "paraphrase only" put nothing of anyone
+  whose rights are an open license or public domain (rows marked "ours" or "paraphrase only" put nothing of anyone
   else's on a page, so they are not credits); each course gets an anchor, /license/#credits-<course>, which its
   course page and day credit lines can point to;
 - tools: each built tool's tool.json `sources` and `third_party`;

@@ -172,7 +172,7 @@ languages on the same engines. Growing Spanish across the site is L60.
 - **Study Oak National Academy** (Cory, 2026-11-29; was later.csv L167): its structure, self-led options, funding
   and partners, written up as one dated notes page in our own words (what we could use, what would not fit, why).
   Any change to structure, funding or partners goes to the owner first; reusing Oak material is a separate step
-  under its licences.
+  under its licenses.
 - **Beyond School:** ACT/SAT-style practice, then one trade, then certification prep; no trademarks; bar exam prep
   last, with expert review.
 - **Classroom projects by standard** (docs/agents/roadmap/CLASSROOM-PROJECTS.md), **Class Cast** live class sync

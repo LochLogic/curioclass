@@ -226,6 +226,14 @@ def self_test():
         assert p['adapter'] in ('core', 'arts', 'generic'), s
     bad = [(s, x) for s in pr for x in problems(s)]
     assert not bad, bad
+    # the core section kit (docs/pipeline/kit/notes, read by coursegen.py) has a grade note for every core course's grade
+    # and a subject note for each core subject (science grade 7 had none, PR 692)
+    import coursegen
+    notes = ROOT / 'docs' / 'pipeline' / 'kit' / 'notes'
+    missing = sorted({g for g in (coursegen.grade_token(r['course']) for r in csv.DictReader(
+        (ROOT / 'data' / 'plans' / 'frames.csv').open(encoding='utf-8')) if r['subject'] in ('math', 'ela', 'science',
+        'social-studies')) if g and not (notes / ('grade-%s.txt' % g)).exists()})
+    assert not missing, 'section kit grade notes missing: %s' % missing
     import unit_skeleton as u
     assert u.SUBJECTS[:4] == ['social-studies', 'math', 'ela', 'science'] and u.PLAN_ONLY == ['arts']
     print('kit.py self-test: ok (%d profiles)' % len(pr))
