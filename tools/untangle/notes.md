@@ -31,7 +31,7 @@ Stars depend on moves, never time. Three stars means finishing within the displa
 
 Undo removes a kept move and is free. Restart restores the same tangled start. A drag shorter than four pixels returns to its starting point and costs no move. While a star is held, the count is live, so exploring before a drop is welcome. The sky wins only after a drop with no trouble.
 
-Use Tab to focus a star; Enter or Space lifts and drops it. Arrow keys move it, Shift plus an arrow makes a smaller move, and Escape puts it back. C opens the Star chart; W inside the chart opens the world overview. The shell also provides Undo, Restart, Sound, Motion and Scores.
+Use Tab to focus a star; Enter or Space lifts and drops it. Arrow keys move it, Shift plus an arrow makes a smaller move, and Escape puts it back or closes dialogs. C opens the Star chart; W inside the chart opens the world overview. Screen readers announce each star, lifted state, crossing count changes and solves. The shell also provides Undo, Restart, Sound, Motion and Scores.
 
 The daily's final reveal shows the six straight beams that created its web. Sound can be switched off. Calm motion keeps the dashes and rings, with still artwork and a short reveal cross-fade.
 

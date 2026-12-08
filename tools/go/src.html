@@ -61,7 +61,7 @@ p { line-height: 1.5; margin: 10px 0; }
 .board-art { width: 100%; height: 100%; position: absolute; inset: 0; pointer-events: none; }
 body[data-stage=count] .board-art { filter:brightness(.88); }
 #board { position: absolute; inset: 9%; touch-action: none; outline: none; }
-#board:focus-visible { outline: 3px solid #1f3f66; outline-offset: 10px; border-radius: 2px; }
+#board:focus-visible { outline: 3px solid #f2b544; outline-offset: 8px; border-radius: 4px; }
 #grid { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .point { position: absolute; width: var(--stone); height: var(--stone); transform: translate(-50%,-50%); pointer-events: none; }
 .stone { position: absolute; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(1px 2px 2px #0008); }
@@ -74,7 +74,7 @@ body[data-stage=count] .board-art { filter:brightness(.88); }
 .white.dead::after { color: #a3341f; }
 .liberty, .cursor, .ko, .area { position: absolute; transform: translate(-50%,-50%); pointer-events: none; }
 .liberty { width: 10px; height: 10px; background: #1f3f66; border-radius: 50%; box-shadow: 0 0 7px #a9c8ea; }
-.cursor { width: var(--stone); height: var(--stone); border: 3px solid #1f3f66; border-radius: 50%; }
+.cursor { width: var(--stone); height: var(--stone); border: 3px solid #1f3f66; box-shadow: 0 0 0 2px #f2b544; border-radius: 50%; }
 .ko { width: calc(var(--stone)*.65); height: calc(var(--stone)*.65); border: 3px solid #1f3f66; border-radius: 50%; }
 .loss-ring {
   position:absolute; transform:translate(-50%,-50%); pointer-events:none; width:var(--stone); height:var(--stone);
@@ -245,6 +245,7 @@ body.calm .capture-stone { transition:opacity .2s !important; }
       <div class="bowl-label"><span>White captured</span><b id="white-captures">0</b></div></div>
     <div class="status-box"><img id="thinking" class="thinking" src="art:bloom" alt="" hidden>
       <p id="status" role="status" aria-live="polite">Your move</p>
+      <div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
       <div class="actions"><button id="pass" class="primary">Pass</button><button id="hint">Hint</button><button id="confirm" hidden>Place</button></div>
       <p id="undo-count"></p><div id="count" hidden></div>
     </div>
@@ -1404,6 +1405,9 @@ function commit(p) {
     if(!Recess.calm) bowl.animate([{transform:'translateY(0)'},{transform:'translateY(-4px)'},{transform:'translateY(0)'}],{duration:200});
   }
   if(result.removed.length) captureEffect(result.removed,old.turn,p);
+  const nextTurnText=mode==='computer'?(state.turn===1?'Your move.':titleCase(settings.level)+' is thinking.'):nameOf(state.turn)+' to play.';
+  const moveText=p<0?`${nameOf(old.turn)} passes.`:`${nameOf(old.turn)} plays ${coord(p,state.n)}${result.removed.length?`, captures ${result.removed.length} ${result.removed.length===1?'stone':'stones'}`:''}.`;
+  announce(`${moveText} ${nextTurnText}`);
   status(p<0?nameOf(old.turn)+' passes':result.removed.length?nameOf(old.turn)+' took '+result.removed.length:
     mode==='computer'?(state.turn===1?'Your move':titleCase(settings.level)+' is thinking'):nameOf(state.turn)+' to play');
   return true;
@@ -1608,6 +1612,7 @@ function toggleDead(p) {
   const g=Go.group(state.board,p,state.n), remove=dead.has(p);
   for(const q of g.stones) if(remove) dead.delete(q);else dead.add(q);
   agreements=[false,false];draw();
+  announce(`${coord(p,state.n)}, ${nameOf(state.board[p])} group marked ${remove?'alive':'dead'}.`);
 }
 function undo() {
   if(!history.length) return;
@@ -1911,25 +1916,59 @@ boardInput.addEventListener('pointerleave',e=>{
 boardInput.addEventListener('pointercancel',()=>{
   touchAim=false;downPoint=-1;ghost=-1;clearTimeout(hoverTimer);$('loupe').hidden=true;draw();
 });
+function announce(text) {
+  const el=$('sr-announce');
+  if(!el || !text) return;
+  el.textContent='';
+  requestAnimationFrame(()=>{el.textContent=text;});
+}
+function pointDescription(p) {
+  if(!state || p<0 || p>=state.board.length) return '';
+  const c=state.board[p];
+  if(!c) return coord(p,state.n)+', empty';
+  const libs=Go.group(state.board,p,state.n).libs.size;
+  return `${coord(p,state.n)}, ${nameOf(c)} stone, ${libs} ${libs===1?'liberty':'liberties'}${dead.has(p)?', marked dead':''}`;
+}
+$('board').addEventListener('focus',()=>{
+  if(!state) return;
+  cursorOn=true;draw();
+  announce(pointDescription(cursor));
+});
 $('confirm').onclick=()=>{if(ghost>=0) act(ghost);};
 $('pass').onclick=()=>act(-1);
 $('hint').onclick=hint;
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
 addEventListener('keydown',e=>{
+  if(e.key==='Escape') {
+    if(document.querySelector('.rc-veil')) {e.preventDefault();Recess.close();return;}
+    if(!$('toast').hidden) {e.preventDefault();$('toast').hidden=true;return;}
+    if(liberties.length || ghost>=0) {e.preventDefault();liberties=[];ghost=-1;draw();announce('Cleared selection');return;}
+    return;
+  }
   if(e.ctrlKey || e.metaKey || e.altKey || document.querySelector('.rc-veil') || e.target.closest('input,select,textarea,summary')) return;
   if(['1','2','3'].includes(e.key)) {e.preventDefault();setMode(['computer','friend','puzzles'][+e.key-1]);return;}
   const k=e.key.toLowerCase();
   if(k==='p') {e.preventDefault();act(-1);return;}
   if(k==='h') {e.preventDefault();hint();return;}
+  if(k==='u') {e.preventDefault();undo();return;}
   if(e.target!==$('board')) return;
-  if(k==='l') {e.preventDefault();showLiberties(cursor);return;}
-  if(e.key.startsWith('Arrow')) {
+  if(k==='l') {
+    e.preventDefault();showLiberties(cursor);
+    if(state.board[cursor]) announce(pointDescription(cursor));
+    return;
+  }
+  if(e.key.startsWith('Arrow') || e.key==='Home' || e.key==='End') {
     e.preventDefault();
     let x=cursor%state.n,y=cursor/state.n|0;
-    x+=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
-    y+=e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0;
-    x=Math.max(view.x,Math.min(view.x+view.w-1,x));y=Math.max(view.y,Math.min(view.y+view.h-1,y));
+    if(e.key==='Home') {x=view.x;y=view.y;}
+    else if(e.key==='End') {x=view.x+view.w-1;y=view.y+view.h-1;}
+    else {
+      x+=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      y+=e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0;
+      x=Math.max(view.x,Math.min(view.x+view.w-1,x));y=Math.max(view.y,Math.min(view.y+view.h-1,y));
+    }
     cursor=y*state.n+x;cursorOn=true;ghost=-1;liberties=[];draw();
+    announce(pointDescription(cursor));
   } else if(e.key==='Enter' || e.key===' ') {
     e.preventDefault();if(stage==='count') toggleDead(cursor);else act(cursor);
   }
