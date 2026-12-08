@@ -179,9 +179,17 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   workable layer, a layer issue when its layer does. Only the highest layer that is not green is workable (`chain:
   open`, or `chain: final read` once contributor reads passed); layers below are `chain: blocked`, and an open layer
   whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
-  scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open
-  and its (subject, layer) has a brief in `chain.BRIEFS` and no pilot in `chain.HOLD`; otherwise the lead does it or
-  writes the brief first. A pilot issue (Music K to 2 unit plans, #658) runs before a layer opens across a subject.
+  scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open,
+  the kit is ready for its layer (`scripts/kit.py ready <subject> <layer>`) and the subject's pilot course has
+  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music (#658), library and
+  research skills K for every generic subject (computer science, health, PE, library, SEL, ELD, CTE).
+- **Kits come from profiles (Lemay, 2026-12-08).** Each subject has one row in data/kits/subjects.csv: its files,
+  read slots, skeleton lines, named unitplan.py checks and pilot. `scripts/unit_skeleton.py` and `unitplan.py` read
+  it (adapter core, arts or generic); briefs render from docs/pipeline/kits/ with
+  `python -X utf8 scripts/kit.py brief unit <write|read|final> <course> <units>`. A new subject is a profile row, not
+  new code. Pilot lessons go into the shared templates, never one subject's brief. The core subjects' skeletons are a
+  regression baseline: a kit change must leave them byte for byte the same (rebuild and compare before merging).
+  Section, day and key kits stay in docs/pipeline/kit/ until the social studies kit lock lifts.
   A reader's name in a stamp is information only (Lemay, 2026-12-02): trust comes from the signed commit.
 
 ## Deferred is not locked

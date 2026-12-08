@@ -609,12 +609,12 @@ c3-E118j,"Only trial B, because it has 9 iris patches.",,,x,only one count is re
 c3-E118k,"Trial C, because it costs only 3 and it works.",,,V,a limit is taken to be breakable if the solution works
 c3-E118k,"Trial B, because it costs 4 and the line is clear.",,,V,"a limit taken as the whole test; B also has to meet the goal, and its tadpole count is 4 of 10"
 c3-E118l,"Yes, all of them are saved, because it worked.",,,W,a model result is taken to guarantee every living thing benefits
-c3-E119a,Spring 22 is crossed out and 12 is written.,,,x,"a right number is changed; check each number against the card, one at a time"
+c3-E119a,Spring 21 is crossed out and 12 is written.,,,x,"a right number is changed; check each number against the card, one at a time"
 c3-E119b,Only the summer rainy days are fixed. The winds are left.,,,x,the winds are not checked against the card; read each wind line
-c3-E119c,"Bars at 4, 8, 5 and 6, as drawn.",,,x,the summer bar is not corrected; read the summer rainy days again
+c3-E119c,"Bars at 6, 9, 10 and 13, as drawn.",,,x,the summer bar is not corrected; read the summer rainy days again
 c3-E119d,"The bars show it, so no scale is needed.",,,X,a graph is taken to need no stated scale
 c3-E119e,Summer is hotter than winter. (no rain or wind),,,x,only one of the three records is used; add the rainy days and the winds
-c3-E119g,Every summer day will be exactly 34 and rainy.,,,Y,one season is taken to fix every day
+c3-E119g,Every summer day will be exactly 31 and rainy.,,,Y,one season is taken to fix every day
 c3-X120d,"The bar is fine, and a graph needs no scale or title.",,,X,a graph is taken to need no stated scale
 c3-X120d,"The bar is fine. It is a winter graph, so it is right for every winter.",,,Y,one season is taken to fix every day
 c3-X120d,"Sam is right, because the canyon is dry now.",,,R,dry now is taken to mean always dry

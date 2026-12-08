@@ -112,6 +112,7 @@ def join_checks(text):
 def words(md):
     """Prose words a person reads: no ids, no blanks, no table rules, no markup, no bare numbers or signs."""
     md = FIG.sub(' ', NOTE.sub(' ', STEPS.sub(' ', REF.sub(' ', md))))
+    md = re.sub(r'<(style|script)\b[^>]*>.*?</\1\s*>', ' ', md, flags=re.S | re.I)   # CSS and script are not words (later.csv L173)
     md = re.sub(r'<!--.*?-->|</?[A-Za-z][^<>]*>', ' ', md, flags=re.S)   # HTML tags (a letter after <), not a < b comparisons
     md = re.sub(r'_{2,}|\{sketch\}|\{work\}|\{small\}|\{tall\}|^\|[-| ]+\|$|[#*|>`]', ' ', md, flags=re.M)
     return sum(1 for w in md.split() if re.search(r'[A-Za-z]', w))   # words, not numerals or signs
@@ -3561,7 +3562,20 @@ def write_known(a):
     return 0
 
 
+def self_test():
+    """words(): style and script blocks, comments and tags are not words (later.csv L173); prose and markup words are."""
+    assert words('<style>.a{color:red} body p {font-size:14pt}</style>Hello there <b>friend</b>') == 3
+    assert words('<STYLE type="text/css">\nh1 { margin: 0 }\n</STYLE >Two words') == 2
+    assert words('<script>var x = 1;</script><!-- a note -->One') == 1
+    assert words('If a < b and c > d, say so.') == 8
+    assert words('**Bold** and _____ blanks | 42 |') == 3
+    print('lesson.py self-test: ok')
+    return 0
+
+
 def main(a):
+    if a[:1] == ['--self-test']:
+        return self_test()
     if a[:1] == ['known']:
         return write_known(a)
     if not a or a[0] not in ('check', 'build'):

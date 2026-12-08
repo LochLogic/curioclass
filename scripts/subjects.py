@@ -12,6 +12,13 @@ name), the course id prefix, and the words used in prose. Grade bands come from 
 
 Readers: ledger.py (LADDER), coursegen.py (SUBJECTS), plan_flow.py (PFILE), front_office.py (PROG_FILE),
 course_status.py and defaults.py (band_of, each with its own label table; later.csv L128).
+
+Kit profiles (data/kits/subjects.csv, 2026-12-08): one row per frames.csv subject, the data every kit reads (the
+skeleton's subject words and standards files, the brief slots, the adapter, the pilot). scripts/kit.py renders and
+checks them; unit_skeleton.py reads its judgement lines and standards files from them.
+
+    subjects.profiles()                {subject: row} in file order
+    subjects.profile('library')        one row (KeyError for a subject with no profile)
 """
 import csv
 from functools import lru_cache
@@ -57,3 +64,21 @@ def band_of(grade):
         if g in gs:
             return b
     return None
+
+
+KITS = ROOT / 'data' / 'kits' / 'subjects.csv'
+
+
+@lru_cache(None)
+def _profiles():
+    with open(KITS, encoding='utf-8', newline='') as f:
+        return tuple(dict(r) for r in csv.DictReader(f))
+
+
+def profiles():
+    """subject -> profile row, in data/kits/subjects.csv order (a fresh dict each call; callers may not edit rows)."""
+    return {r['subject']: dict(r) for r in _profiles()}
+
+
+def profile(subject):
+    return profiles()[subject]

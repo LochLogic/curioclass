@@ -2,10 +2,10 @@
 
 This page says how Curio Class teaches, in every subject, and why. It is layer 3 of a course: it is built on
 [FOUNDATION.md](FOUNDATION.md) and on the standards, and every scope and sequence and section plan is built on it. Each subject
-adds its own page, which says how the subject carries out each principle. Mathematics and English language arts have pages,
-[APPROACH-MATH.md](APPROACH-MATH.md) and [APPROACH-ELA.md](APPROACH-ELA.md); for science and social studies,
-the subject lens (docs/agents/lenses/) plus its rubric stands in through the scopes and sequences and unit plans, and
-a short approach page per subject is written before days (Cory, 2026-11-14). The subjects after the core have pages
+adds its own page, which says how the subject carries out each principle. The four core subjects have pages:
+[APPROACH-MATH.md](APPROACH-MATH.md), [APPROACH-ELA.md](APPROACH-ELA.md),
+[APPROACH-SCIENCE.md](APPROACH-SCIENCE.md) and [APPROACH-SOCIAL-STUDIES.md](APPROACH-SOCIAL-STUDIES.md) (the last two
+written 2026-12-08 to describe what the green plans already do, later.csv L27). The subjects after the core have pages
 in their course folders: [health](courses/health/APPROACH.md),
 [physical education](courses/physical-education/APPROACH.md), [arts](courses/arts/APPROACH.md),
 [computer science](courses/computer-science/APPROACH.md), [social and emotional learning](courses/sel/APPROACH.md),

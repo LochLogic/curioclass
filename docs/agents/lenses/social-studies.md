@@ -42,9 +42,9 @@ respect, kindness and openness; we do not hide humanity, and LGBTQ people appear
 (d) Grade level and life experience set how and when a subject is taught.
 
 **Sensitive and hard history.** BASELINE rule 5: facts stay plain, with the human side; a hard fact is never
-softened until it is false. Rule 8: teacher notes name where the standards touch a sensitive topic. Native and
-hard-history content in a course needs the sensitivity agent's read, a fresh agent that studies the community's own
-published voice first (FOUNDATION section 7, item 3, as changed 2026-11-14; docs/pipeline/briefs/sensitivity-read.md;
+softened until it is false. Rule 8: teacher notes name where the standards touch a sensitive topic. Every unit
+gets the sensitivity agent's read (bar item 12; every frame), a fresh agent that, for Native and hard-history
+content, studies the community's own published voice first (FOUNDATION section 7, item 3, as changed 2026-11-14; docs/pipeline/briefs/sensitivity-read.md;
 REFINE.md). The grade 3 outline shows the pattern: Native nations in the present tense as well
 as the past, from their own materials, sacred or restricted knowledge left out; slavery named plainly, with
 resistance and lives built; contested origin stories taught from the record and from the people concerned today.

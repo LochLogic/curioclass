@@ -155,6 +155,32 @@ export interface StageSetup {
 export const MAX_STRINGS = 12;
 export const MAX_LAYERS = 8;
 export const SETUP_STORE = 'resonance-setups-v1';
+export const REDUCED_MOTION_STORE = 'ripple-reduced-motion';
+
+export function getSavedReducedMotion(): boolean | null {
+  try {
+    const v = localStorage.getItem(REDUCED_MOTION_STORE);
+    if (v === '1') return true;
+    if (v === '0') return false;
+  } catch { /* ignore */ }
+  return null;
+}
+
+export function getInitialReducedMotion(): boolean {
+  const saved = getSavedReducedMotion();
+  if (saved !== null) return saved;
+  try {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  } catch {
+    return false;
+  }
+}
+
+export function saveReducedMotion(on: boolean): void {
+  try {
+    localStorage.setItem(REDUCED_MOTION_STORE, on ? '1' : '0');
+  } catch { /* ignore */ }
+}
 
 export const stageSize = { w: 1280, h: 720 };
 
@@ -196,7 +222,9 @@ export const state = {
     labels: true,
     quantize: true,
     volume: 0.9,
+    reducedMotion: getInitialReducedMotion(),
   },
+  drawMode: false,
   undoStack: [] as SerializedString[][],
   redoStack: [] as SerializedString[][],
   clean: false,

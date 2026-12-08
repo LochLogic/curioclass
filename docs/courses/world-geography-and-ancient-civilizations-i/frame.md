@@ -66,8 +66,10 @@ Course `world-geography-and-ancient-civilizations-i` (catalogue id `world-geo-6`
 - **Paper path.** Every source, map, data set and task has a printed version; no day needs a device, an internet
   connection or a student account. Unit 9's electronic map has its paper path (the same keyed map traced and colored
   by hand); where a unit uses an online map or archive, the teacher prints the pages from it. In a room with no
-  device, the paper path meets D2.Geo.3.6-8's digital part by decision; where a device is in the room, the
-  electronic route runs.
+  device, the paper path meets D2.Geo.3.6-8's digital part by decision (Claude,
+  2026-12-07; kept by Lemay, 2026-12-08, with the tool asked for in issue #690); where a device is in the room, the
+  electronic route runs. Pending(tools/region-map-maker/tool.json): the Curio Class map tool for that route is
+  issue #690; until it lands, the electronic route uses a web map that needs no sign-in.
 - **Literacy standards (also met).** The unit work also meets these Common Core literacy standards for history and
   social studies (data/standards/ccss-literacy-6-12.txt; the rows' notes name them), with no added days: unit 1:
   RH.6-8.7; unit 2: RH.6-8.9; unit 3: RH.6-8.7; unit 4: RH.6-8.1, RH.6-8.6; unit 8: RH.6-8.1, WHST.6-8.7, WHST.6-8.8,

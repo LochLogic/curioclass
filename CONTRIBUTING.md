@@ -55,7 +55,7 @@ Every course outside math, science, ELA and social studies (Arts and Music, comp
 library, social and emotional learning, English language development, career and technical education) is a course
 chain: a stack of layers worked top down, and up through the grades one at a time. The chain workflow keeps an issue
 labeled `chain` per course and a sub-issue per workable layer. Take a layer issue only when it is labeled both
-`outside-ok` and `chain: open`: it names its brief, the next reads, its nodes and its "Files in scope". A layer labeled
+`outside-ok` and `chain: open`: it names the command that prints its brief (`scripts/kit.py brief ...`), the next reads, its nodes and its "Files in scope". A layer labeled
 `chain: queued` waits for the grade below; `chain: blocked` waits for a layer above; `chain: final read` waits for
 Claude. Work on a branch `outside/<issue number>-<short-name>`. The gate's course chain lock fails a change that
 reaches below a layer that is not green, and "Outside scope" fails a change outside the issue's "Files in scope".

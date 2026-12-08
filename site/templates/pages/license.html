@@ -9,5 +9,21 @@
   <p>The code inside each tool is MIT licensed, so developers can fork and improve it.</p>
   <h2>Third-party material</h2>
   <p>Some tools include open-source libraries or public-domain data. Each tool lists them under <b>Sources and license</b>, and each library keeps its own license.</p>
+  {% if credits %}
+  <h2 id="credits">Credits</h2>
+  <p>This is the full list of other people's work used on Curio Class. It is built from our records at every update. A day that uses a work also carries a short credit line beside it. Naming a work or its maker here is a credit, not a claim that they endorse Curio Class.</p>
+  <h3 id="credits-base-texts">Openly licensed curricula and books we adapt</h3>
+  <ul>{% for b in credits.base %}<li>{{ b.work }}{% if b.licence %}, {{ b.licence }}{% endif %}. Used in: {{ b.use }}.</li>{% endfor %}</ul>
+  {% for co in credits.courses %}{% if co.rows %}
+  <h3 id="credits-{{ co.id }}">{{ co.id.replace('-', ' ')|capitalize }}</h3>
+  <ul>{% for r in co.rows %}<li>{% if r.url %}<a href="{{ r.url }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}{% if r.author %}, {{ r.author }}{% endif %}{% if r.date %} ({{ r.date }}){% endif %}. {{ r.licence }}.</li>{% endfor %}</ul>
+  {% endif %}{% endfor %}
+  {% if credits.pictures %}
+  <h3 id="credits-pictures">Photographs</h3>
+  <ul>{% for p in credits.pictures %}<li>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}{% if p.author %}. {{ p.author }}{% endif %}{% if p.credit %}. {{ p.credit }}{% endif %}{% if p.licence %}. {{ p.licence }}{% endif %}.</li>{% endfor %}</ul>
+  {% endif %}
+  <h3 id="credits-tools">Tools</h3>
+  <ul>{% for t in credits.tools %}<li><a href="/tools/{{ t.id }}/">{{ t.id.replace('-', ' ')|capitalize }}</a>: {{ t['items']|join('; ') }}</li>{% endfor %}</ul>
+  {% endif %}
 </div>
 {% endblock %}

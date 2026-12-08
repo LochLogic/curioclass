@@ -29,4 +29,4 @@ or not enough pieces left to checkmate. The game declares repetition and fifty-m
 not need to know how to claim them. Checkmate on the hundredth half-move takes priority.
 
 Nothing leaves the device. There are no accounts, ads or chat. Initials on the score board are three letters only.
-A good next step for a keen child is a local chess club or a school chess program.
+A good next step for a keen child is a local chess club or a school chess program. Good to know: Chess is playable by keyboard alone (Tab to the board, arrow keys to move across squares, Enter or Space to pick up and place, 1 to 4 for promotion, P for playbill, H for hints, F to flip, C for clue, Escape to cancel or close dialogs) and announces selected pieces, moves, captures, check and turns to screen readers.

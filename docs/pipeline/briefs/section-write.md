@@ -86,6 +86,11 @@ Kindergarten to grade 2, in addition (kindergarten probe, L74):
    "insufficient evidence".
 10. **One actor per story scene,** so a child can say who did what; a puppet speaks one line at a time.
 - **One wrong answer, one letter.** Each wrong answer is tagged with exactly one error letter from the unit's register.
+  When a likely wrong answer on an exit fits no letter there, do not force it onto a near letter: add a new letter
+  after the unit's last one (one misconception, what it shows, its source, a worked example and its `if_many`
+  action), give it in the section plan's error table, and list it in your report under "Plan points" as "register
+  add". The data step writes it to errors.csv with the unit's letters; the unit plan's field 6 takes it at the unit's
+  next read (lead call, 2026-12-08, from the science grade 6 and 7 run: many exits fit no existing letter).
 - **Caps:** 1,600 words per section plan, not counting fields 3, 4 and 6 (UNIT-PLAN "Length"; cut in its order).
 - No em dashes. Write "Curio Class" in full if you name it. No company or product names in teacher-facing text.
 - Where the unit plan is wrong or silent, decide, write it in the section plan, and list it in your report under
