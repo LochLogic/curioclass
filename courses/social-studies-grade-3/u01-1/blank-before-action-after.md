@@ -13,4 +13,4 @@ One page, three boxes side by side, each about 6 cm tall, with a line at the bot
 |---|---|---|
 | What was it like? | What did the person do? | What changed? |
 
-Print the title "Before, action and after" at the top. Used on days 1 and 2 only, then withdrawn.
+Print the title "Before, action and after" at the top. Used on day 2 only (the repair), then withdrawn. Day 1's biography uses three other boxes: who, where, who cares today.

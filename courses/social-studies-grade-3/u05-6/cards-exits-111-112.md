@@ -14,7 +14,7 @@ Print "made up, for practice" only where marked. The teacher reads each stem alo
 Read aloud once. In Charlestown, near Boston, Jack and Acton were enslaved potters at the Parker pottery in 1723. (City of Boston Archaeology, U5R.)
 
 Ask 1: Charlestown Labor Card. Does it support "slavery was only in the South"?
-Ask 2: Charlestown Labor Card. Say why.
+Ask 2: Use one potter's name to explain your answer.
 
 ## Day 112: Petition Exit Fragment
 

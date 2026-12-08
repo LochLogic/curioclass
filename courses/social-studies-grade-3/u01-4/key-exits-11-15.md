@@ -68,5 +68,5 @@ Drawing notes for the Fenmark Panel (for whoever prints it): A is land that stic
 ## Practice card keys (teacher only)
 
 - Days 12 and 13, outlines and name banks: the key's lists; a name that is not on the key's list for the region is not a state of it.
-- Day 13, state cards: Oregon (West), Georgia (Southeast), Ohio (Midwest), Nevada (West), Alabama (Southeast), Iowa (Midwest).
+- Day 13, state cards: Idaho (West), Georgia (Southeast), Indiana (Midwest), Nevada (West), Alabama (Southeast), Iowa (Midwest).
 - Day 15, Saddle Notch Card: the pass lets travelers cross; the card does not say who built the inn.

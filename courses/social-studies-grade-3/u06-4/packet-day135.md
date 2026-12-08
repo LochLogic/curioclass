@@ -36,6 +36,12 @@ Each state set its own voting rules. In most states the voters were white men ov
 
 New Jersey: in 1776 its constitution gave the vote to people of full age who owned enough property and had lived in their county a year. Some women and free Black men voted. In 1807 the state limited voting to white male citizens who paid taxes.
 
+Four cases. The people are made up, invented for practice. The nation is real.
+- Case 1. Lydia, 1799, a free woman of full age in New Jersey. She owns enough property and has lived in her county two years.
+- Case 2. Samuel, 1804, a free Black man of full age in New Jersey. He owns enough property and has lived in his county three years.
+- Case 3. A man enslaved in New Jersey in 1800. The law held him as property, so he could not vote.
+- Case 4. The Eastern Band of Cherokee Indians governs itself today. It makes its own laws and holds its own elections. A nation's own elections are a separate question from a state's voting rules.
+
 Items: [[s06-Q2d]] [[s06-Q2e]]
 
 ## Page 4: Packet D, a petition, January 1777

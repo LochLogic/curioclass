@@ -7,11 +7,11 @@ credit: ours
 ---
 # Day 159 packet: map A, cards B to E and sheets
 
-Used on no teaching day. Print "made up, for practice" on card D and packet E. The key is key-day159.md (teacher only). Q1 to Q5 are on the child's sheet; the child may write or draw.
+Used on no teaching day. Print "made up, for practice" on card D. The key is key-day159.md (teacher only). Q1 to Q5 are on the child's sheet; the child may write or draw.
 
 ## Map A (a historical map of our state at one date)
 
-The teacher prints the Buell and Carleton 1784 map of Massachusetts (sources.csv U7B). Our note below goes on the sheet.
+The teacher prints Buell's 1784 map, which shows Massachusetts and present Maine together (Library of Congress map exhibit, source to check; the teacher checks the crop, title and date first), with a current outline of the state beside it. It is not Carleton's 1798 sheet, which is taught on day 143. Our note below goes on the sheet.
 
 Note on A: Boston stands on a harbor. Ships carried cod and grain out and brought sugar and molasses in. Enslaved people were forced to make the sugar and molasses.
 
@@ -45,9 +45,9 @@ Q4b. Name one thing a group could do.
 
 Q4c. Say one action's likely result, with its reason.
 
-## Packet E (made up, for practice)
+## Packet E (a real local record, chosen by the teacher)
 
-Mill Street Note. The mill hired forty weavers in 1895. Families came from far away to take the jobs. A boarding house opened for them.
+The teacher prints one unseen, dated local record: a town history page, a labeled photograph or a local newspaper notice, with its maker, date and rights line. It is kept out of the project and fixed before day 141 (unit plan field 5). It is never made up: a claim about our community rests on real evidence. For the teacher only, the shape to look for: a dated line about who did what work here, such as a mill hiring weavers in a named year.
 
 Q5. Write a claim: who has made our community what it is?
 

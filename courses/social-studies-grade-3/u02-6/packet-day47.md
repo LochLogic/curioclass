@@ -23,7 +23,7 @@ The Class Decision Record from day 40, with no names.
 
 ## Page 4: Town model (made up, for practice)
 
-Thistle Town is made up. The council votes on a new rule to keep park paths clear. The mayor sends town workers to put up signs about the rule. Two people disagree about whether someone broke the rule; a judge listens to both sides and decides. The state has a governor. The country has a President.
+Thistle Town is made up. The council votes on a new rule to keep park paths clear. The mayor sends town workers to put up signs about the rule. Two people disagree about whether someone broke the rule; a judge listens to both sides and decides.
 
 ## Page 5: Funding model (made up, for practice)
 

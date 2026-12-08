@@ -41,3 +41,5 @@ Teacher only. Keep apart from cards-exits-117-119.md. Marking: shown, shown with
 <!-- end keys -->
 
 Day 118 has no exit. Its retained claim sheet is read on day 119 with a one-line cue.
+
+Day 119 fresh timeline records (teaching, the record scored as R3 once revised): the market hall and the rope walk overlapped, from 1710 to 1730.

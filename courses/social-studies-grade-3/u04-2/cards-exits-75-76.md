@@ -21,7 +21,7 @@ Panel 1. A rough New England outline with three numbered dots. Clue words by eac
         (2) on the shore        (3) on an island
 ```
 
-Ask 1: Exit map, panel 1. Write the names of the three nations marked.
+Ask 1: Exit map, panel 1. Write the name of the nation each numbered dot marks.
 
 Panel 2. A made-up map of Pine Lake Park, a made-up town. Made up, for practice.
 

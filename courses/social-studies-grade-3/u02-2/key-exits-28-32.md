@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-28-32.md); never hand to children.
 
-Card notes (what the cards show, not answers): on the Job Card, Tali decides cases. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 card, Tess and the six others are the school committee; Ormond, hired by them, is the superintendent and leads the daily running; Rex runs one building.
+Card notes (what the cards show, not answers): on the Job Card, Tali decides cases. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 half sheet, the attached official excerpts govern; mark the two titles and each selector on the teacher copy.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

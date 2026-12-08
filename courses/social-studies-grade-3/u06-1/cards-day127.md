@@ -41,4 +41,4 @@ Principles: everyone is equal, the people agree, power comes from the people. Vi
 
 ## Claim line
 
-Finish: Government needs ___ because ___. Item: [[s06-P127c]].
+Finish: The colonists wanted a say because ___. Item: [[s06-P127c]].

@@ -17,7 +17,7 @@ A vegetable trader named Jennifer Owusu-Mensah says business is good in the mark
 
 ## Chunk 2
 
-A man named Kusi Appiah thinks it is one of the best markets in the region. He says traders still face problems: rubbish is handled badly, some women sell food without stall space, streetlights do not work, and safety is a worry. He asked the police for more patrols and asked the town's assembly to act. (Our note: big markets in any country have problems like these.)
+A man named Kusi Appiah thinks it is one of the best markets in the region. He says traders still face problems: trash is handled badly, some women sell food on the bare ground, streetlights do not work, and safety is a worry. He asked the police for more patrols and asked the town's assembly to act. (Our note: the report tells about one market at one time.)
 
 The report names two people. Not every trader is said to agree.
 

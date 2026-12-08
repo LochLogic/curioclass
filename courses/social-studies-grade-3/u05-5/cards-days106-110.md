@@ -15,7 +15,7 @@ K (5 minutes): two made-up colony bands on the wall strip, Colony T 1590 to 1640
 
 ## Why Puritans came
 
-The Winthrop Fleet carried about 1,000 colonists to Massachusetts in 1630. Puritans wanted their religious practices free from the king and the Anglican Church. By the mid-1640s more than 20,000 colonists lived there. (Britannica, Massachusetts Bay Colony, U5Z.) Pilgrims are a different group (day 100). Belief is described, not judged.
+The Winthrop Fleet carried about 1,000 colonists to Massachusetts in 1630. Puritans wanted their religious practices free from the king and the Anglican Church. By the mid-1640s more than 20,000 colonists lived there. (Britannica, Massachusetts Bay Colony, U5Z.) Pilgrims are a different group (day 100): they had left the Church of England. Puritans had not left it; they wanted to change its ways. Belief is described, not judged.
 
 Post "What undermined it?" on the question board.
 

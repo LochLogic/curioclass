@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 143 card: map frame
 
-The teacher prints a historical map of the state from a public archive (sources.csv U7B, a Massachusetts map by Buell and Carleton, 1784; the teacher checks the crop, title and date first). The frame below goes on the teaching sheet. The map for the check (map A) is used on no teaching day.
+The teacher prints a historical map of the state from a public archive (Massachusetts classes: Carleton's 1798 sheet, whose title says it leaves out Maine, with a separate Maine outline beside it; Library of Congress map exhibit, source to check; the teacher checks the crop, title and date first). The frame below goes on the teaching sheet. The map for the check (map A) is used on no teaching day.
 
 ## Map strip frame
 

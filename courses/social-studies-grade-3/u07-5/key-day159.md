@@ -7,9 +7,9 @@ credit: ours
 ---
 # Teacher key, day 159
 
-Teacher only. Keep apart from packet-day159.md. Marking: shown, shown with help, not yet seen. R items score earlier records from the folder.
+Teacher only. Keep apart from packet-day159.md. Marking: the teacher scores each row 2, 1 or 0 after class, with the missing part and its error letter (unit plan field 5); nothing is self-marked. R items score earlier records from the folder.
 
-Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, naming the people forced to make the sugar and molasses is a plus. For Q5b, card E gives details such as forty weavers hired in 1895. R1 to R8c: score the revised records from the folder, one scale: shown, shown with help, not yet seen. R8b is scored from the day 158 look-for sheet.
+Card notes: for Q1b, the fact is about a group the child named in Q1. For Q2b, naming the people forced to make the sugar and molasses is a plus. For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

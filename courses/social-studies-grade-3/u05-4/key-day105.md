@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Never hand to children. Score each prompt 2, 1 or 0 after class from the sheet and the revised folder.
 
-Records each prompt is scored from: M4 and M4b, the revised day 95 and day 96 records; M5, the day 100 record (2 for one group with its reason, 1 for a group or reason alone); M6, if the folder shows only the meaning of self-government, ask whom the Compact did not govern and record the answer; M7, the day 102 record; M8, the day 103 record (a reason to look at later evidence is a plus).
+Records each prompt is scored from: M4 and M4b, the revised day 95 and day 96 records; M5, the day 100 record (2 for one group with its reason, 1 for a group or reason alone); M6 and M5b, the answers each child wrote under the day 104 cues on the day 101 and day 103 records (nothing is asked on day 105); M7, the day 102 record; M8, the day 103 record (a reason to look at later evidence is a plus).
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

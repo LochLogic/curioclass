@@ -24,16 +24,16 @@ What the class read in grade 3 unit 1 (check with the English plan; ask only wha
 | Virginia (Jamestown) | 1607 | South | Africans were brought by force in 1619; slavery became law in Virginia in 1662. |
 | Massachusetts (Boston) | 1620 and 1630 | North | Legal. |
 
-Ask: which is in the North, which in the South? Slavery was part of life in both, and the law allowed it in both. In 1619 people were taken from their homes and brought to Virginia by force. Sources: Boston exhibit (U5R); National Park Service, African Americans at Jamestown (U5AE).
+Ask: which is in the North, which in the South? Slavery was part of life in both, and the law allowed it in both. By the 1750s slavery was legal in all thirteen British colonies on the mainland, North and South (source to check). In 1619 people were taken from their homes and brought to Virginia by force. Sources: Boston exhibit (U5R); National Park Service, African Americans at Jamestown (U5AE).
 
 ## Who was enslaved
 
-Enslaved Bostonians worked in homes, shops, farms, shipyards and at sea. Before 1700 most enslaved people in Boston were Native American. They were held against their will. (City of Boston Archaeology, U5R.)
+In Boston both African and Native American people were enslaved. Enslaved Bostonians worked in homes, shops, farms, shipyards and at sea. Before 1700 most enslaved people in Boston were Native American. They were held against their will. (City of Boston Archaeology, U5R.)
 
 ## Some Africans were free
 
-Card 1, made up: Mira lived in a made-up port. She was free. She ran a small shop.
-Card 2, made up: Tomas lived in the same port. He was enslaved. He worked on the wharf.
+Card 1, made up: Mira, a Black woman, lived in a made-up port. She was free. She ran a small shop.
+Card 2, made up: Tomas, an African man, lived in the same port. He was enslaved. He worked on the wharf.
 
 The class says which was free and which was enslaved, and that Africans in a port like this were both (R).
 
@@ -59,7 +59,7 @@ Hard words explained: naturel means natural. Depriv'd means taken away. The clas
 
 ## Lives
 
-The petitioners wrote as people with rights. Enslaved people worked in skilled crafts and at sea, as well as in homes and on farms. (U5R.) Venture Smith's own words from grade 2 come back. The lives are told as lives.
+The petitioners wrote as people with rights. Enslaved people worked in skilled crafts and at sea, as well as in homes and on farms. (U5R.) Venture Smith's own words from grade 2 come back: after he bought his own freedom, he bought freedom for his wife and children (his 1798 narrative; source to check). The lives are told as lives, families included.
 
 ## Record
 

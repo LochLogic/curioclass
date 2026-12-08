@@ -11,11 +11,11 @@ Print "made up, for practice" on both cards. Replace them, or add cards, from tw
 
 ## Card 1: Finch Street Bakery (made up)
 
-Made by Curio Class, 2026. Finch Street Bakery bakes bread from flour and sells it to neighbors. It uses an oven, a mixer and what its bakers learned.
+Made by Curio Class, 2026. Finch Street Bakery bakes bread from flour, water and salt and sells it to neighbors. It uses an oven, a mixer and what its bakers learned.
 
 ## Card 2: Alder Bike Stand (made up)
 
-Made by Curio Class, 2026. Alder Bike Stand fixes bicycle tyres for riders. It uses a pump, a tyre lever and what its mechanic learned.
+Made by Curio Class, 2026. Alder Bike Stand fixes bicycle tires for riders. It uses water to find leaks, a pump, a tire lever and what its mechanic learned.
 
 ## Table the pairs fill from each card
 

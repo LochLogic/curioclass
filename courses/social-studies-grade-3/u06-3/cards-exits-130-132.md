@@ -33,4 +33,4 @@ A town council ordered a statue in 1890. The caption says it was made "to remind
 
 Ask 1: Monument Card. Why was the statue made?
 
-Ask 2: Monument Card. Does the caption prove everyone was treated equally?
+Ask 2: Monument Card. Does the caption prove everyone was treated equally then?

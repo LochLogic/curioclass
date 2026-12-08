@@ -15,6 +15,6 @@ Two columns: our Local Production Record and the Techiman Traders Record. Rows: 
 
 ## Hardware shop and fish stall (made up)
 
-Hardware shop: it sells nails and paint to builders. Fish stall: it sells fresh fish to cooks.
+Hardware shop: it orders nails from a factory in the next state and sells them to builders. Fish stall: boats bring in fish each morning, and it sells the fish to cooks.
 
 Frame: I think ____ because the ____ shows ____.

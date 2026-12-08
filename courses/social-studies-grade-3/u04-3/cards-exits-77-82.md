@@ -18,7 +18,7 @@ Ask 2: Mattamiscontis Stream Card. Is this work in the past or now?
 
 ## Day 78: Choctaw Card
 
-The Choctaw people have called the Southeast home for centuries. In the 1830s the United States sought to remove the Choctaw from Mississippi, and many Choctaw people were forced away. Many went west to what is now Oklahoma. About 4,000 Choctaw people stayed in Mississippi. Today the Choctaw Nation of Oklahoma has its offices in Durant, Oklahoma. The Mississippi Band of Choctaw Indians governs itself in Mississippi.
+The Choctaw people have called the Southeast home for centuries. In the 1830s the United States sought to remove the Choctaw from Mississippi, and many Choctaw people were forced away. Many went west to what is now Oklahoma. About 4,000 Choctaw people stayed in Mississippi. Today the Choctaw Nation of Oklahoma has its offices in Durant, Oklahoma. The Mississippi Band of Choctaw Indians governs itself in Mississippi. Credit: the Choctaw Nation of Oklahoma's and the Mississippi Band of Choctaw Indians' own pages, in our words (the number who stayed: source to check).
 
 Ask 1: Choctaw Card. Why are the Choctaw Nation of Oklahoma lands in Oklahoma?
 Ask 2: Choctaw Card. Did every Choctaw family leave Mississippi?
@@ -35,9 +35,9 @@ Ask 2: Shawano Lake Card. Does the card show where all Menominee people lived?
 Passage: "The Navajo Nation extends into the states of Utah, Arizona and New Mexico." This is from the Navajo Nation's own History page.
 
 ```
-   Colorado    Utah
-   New Mexico  Arizona
-        (.)  presence only, no territorial boundaries
+   Utah (.)        Colorado
+   Arizona (.)     New Mexico (.)
+   (.) = presence only, no territorial boundaries
 ```
 
 Ask 1: Navajo Exit Locator. Write the states the passage names.

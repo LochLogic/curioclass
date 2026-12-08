@@ -13,7 +13,7 @@ Two days of 40 minutes. Day 1 opens the unit's big question, Why is our town whe
 
 ## How the days run
 
-Day 1: hook, biography, a before, an action and an after, the Jo Card, wonder cards, the exit. Day 2: a short repair, a worked example with the library volunteer strips, pairs sorting draft question cards, the garden question cards, the day 2 record, the exit. Each day's exit is one printed card (cards-exits-1-2.md) that every child answers in writing; the day's six are also heard.
+Day 1: hook, biography with three boxes (who, where, who cares today), wonder cards, the Jo Card, the exit. Day 2: a short repair, a worked example with the library volunteer strips, pairs sorting draft question cards, the garden question cards, the day 2 record, the exit. Each day's exit is one printed card (cards-exits-1-2.md) that every child answers in writing; the day's six are also heard.
 
 ## The ideas, at an adult's level
 
@@ -25,7 +25,7 @@ Day 1: hook, biography, a before, an action and an after, the Jo Card, wonder ca
 
 ## The errors in plain words
 
-None of the unit's error letters is taught on these two days. If a child names only the feature and no action, ask what the person did and what changed. Wrong ideas are read from "someone might say" cards, never from a named child.
+These two days meet errors H (a name or quality in place of an action), O (a liking in place of a person and a use) and J (a direction treated as an opinion). If a child names only the feature and no action, ask what the person did and what changed. Wrong ideas are read from "someone might say" cards, never from a named child.
 
 ## Supplies for the section
 

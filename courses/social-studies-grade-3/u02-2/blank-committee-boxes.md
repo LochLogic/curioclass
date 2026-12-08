@@ -7,7 +7,7 @@ credit: ours; source 2J
 ---
 # Committee and superintendent (day 30)
 
-The state school advisory says the school committee sets goals and policies for the district and can select and end the superintendent's job. It says day-to-day running of the school system is the superintendent's job.
+Worked example, Massachusetts: the Massachusetts state school advisory says the school committee sets goals and policies for the district and can select and end the superintendent's job. It says day-to-day running of the school system is the superintendent's job.
 
 The committee ______________________________________________
 

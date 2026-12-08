@@ -23,4 +23,4 @@ D is thinking one memory or picture shows everyone. K is thinking a new thing en
 
 ## Supplies
 
-Paper, pencils, rulers, the class wall strip, the exit cards in cards-exits-146-148.md and the key in key-exits-146-148.md (teacher only). The supplied interview and the old photographs are teacher-supplied; the interview is a transcript (sources.csv U7S, a neighborhood oral history, rights unclear, so print only the short facts the teacher has checked).
+Paper, pencils, rulers, the class wall strip, the exit cards in cards-exits-146-148.md and the key in key-exits-146-148.md (teacher only). The supplied interview and the old photographs are teacher-supplied; the interview is the Local Interview transcript, checked against its recording before use. The day 159 card C interview is reserved and is never used here.

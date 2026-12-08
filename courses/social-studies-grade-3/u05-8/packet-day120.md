@@ -13,7 +13,7 @@ Print two pages. The teacher reads the card a task names, aloud, just before tha
 
 Made up, for practice. The law card and the alliance card are real.
 
-Card A1. Governor T led a made-up colony. In a hard year he ordered a fort built to protect the colony.
+Card A1. Governor T led a made-up colony. In a hard year, ships from a rival colony sailed near. He ordered a fort built at the harbor.
 Ask: Governor T's card. Why did he make this choice for his colony?
 
 Card A2. A new mill dam raised the river. The water covered the town's cornfield.
@@ -25,7 +25,7 @@ Ask: Dossier A, work record. How was a servant's life different from an enslaved
 Card A4. A drawing of a kitchen in a made-up colony in 1650. A girl hauls up water in a bucket from the well. A woman churns butter by hand.
 Ask: Dossier A, drawing. Name one thing about work or home that has changed since then.
 
-Card A5. Law card, real. In 1641 Massachusetts made slavery legal. Georgia ended its ban in 1751. By the 1750s all thirteen British mainland colonies permitted slavery.
+Card A5. Law card, real. In 1641 Massachusetts made slavery legal. Georgia ended its ban in 1751. By the 1750s all thirteen British mainland colonies permitted slavery. (City of Boston Archaeology, 1641; the Georgia chronology of grade 5 unit 2, 1751; the thirteen: source to check.)
 Ask: Law card. Which British mainland colonies allowed slavery by the 1750s? Include a northern example.
 
 Card A6. Port X has deep, sheltered water. Ships load at its docks. Shipwrights and traders work there.

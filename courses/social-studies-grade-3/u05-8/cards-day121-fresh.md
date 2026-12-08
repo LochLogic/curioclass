@@ -11,7 +11,7 @@ Print "made up, for practice" on every card. None of these is in a dossier or a 
 
 ## Fresh strip (Group A)
 
-Salt house: 1670 to 1710. Cooper's yard: began 1690 and ran on. Place both on a ten-year strip. They share 1690 to 1710.
+Salt house: 1670 to 1710. Cooper's yard: began 1690 and ran on. Place both on a ten-year strip. Which years do they share?
 
 ## Fresh passage (Group B)
 

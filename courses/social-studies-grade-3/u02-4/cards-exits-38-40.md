@@ -18,7 +18,7 @@ Ask 2: Give your own reason about recess. Use because.
 
 ## Day 39: Book Box Card
 
-Zoe wants the class book box moved near the door. She says, "Last week I tripped on a bag walking to it. I want everyone to reach books safely."
+Zoe wants the class book box moved near the door. She says, "Last week I tripped on a bag walking to it. Near the door, no bags are in the way."
 
 Ask 1: What happened to Zoe?
 Ask 2: What does Zoe care about?

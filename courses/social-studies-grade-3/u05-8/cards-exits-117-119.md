@@ -24,7 +24,7 @@ Ask 2: Overlap Card. Say the years.
 
 ## Day 119: fresh timeline records (teaching, made up)
 
-Market hall ran from 1690 to 1730. Rope walk ran from 1710 to 1750. Dock opened in 1760 and still runs. Place all three bands on the paper strip with ten-year marks. Which two overlapped? The market hall and the rope walk, from 1710 to 1730.
+Market hall ran from 1690 to 1730. Rope walk ran from 1710 to 1750. Dock opened in 1760 and still runs. Place all three bands on the paper strip with ten-year marks. Which two overlapped, and for which years? (The answer is in key-exits-117-121.md, teacher only.)
 
 ## Day 121: Fresh Passages (exit, made up)
 

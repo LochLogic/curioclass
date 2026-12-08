@@ -17,7 +17,7 @@ The Bill of Rights is the first ten amendments, added to the Constitution after 
 
 First Amendment, read aloud: "abridging the freedom of speech, or of the press". Plain words: the government may not stop people from speaking or printing their ideas. Pairs say one thing the clause lets a person do. Each child then answers the speech card on the student page (made up case). Item: [[s06-P129a]]
 
-## Right and limit card (Longer extension, teacher board)
+## Right and limit card (class card, teacher board)
 
 | The right | What it stops the government from doing |
 |---|---|
@@ -25,7 +25,7 @@ First Amendment, read aloud: "abridging the freedom of speech, or of the press".
 
 A right in the Bill of Rights limits what government may do. A right on paper and a right protected for everyone were not always the same; day 130 asks who.
 
-Not an item: this card is only a Longer extension.
+Not an item: the class fills this card together in the five-minute "a right is a limit" part; it is the day's right and limit record.
 
 ## Three documents: detail cards (student page, made up, for practice)
 
@@ -37,4 +37,4 @@ Sort each detail to independence, a government plan or a list of rights.
 5. It says what government may not do to people.
 6. It says all are created equal.
 
-Each child sorts three. Item: [[s06-P129b]]
+The teacher hears a rotating six sort one detail card each. Then each child draws the three documents on the strip by year and writes each one's job. Item: [[s06-P129b]]

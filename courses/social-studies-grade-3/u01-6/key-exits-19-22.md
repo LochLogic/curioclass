@@ -54,4 +54,4 @@ Teacher only. Keep apart from the exit cards (cards-exits-19-22.md); never hand 
 
 ## Practice card keys (teacher only)
 
-- Day 22, retrieval cards: the triangle; the lower side; about 3 bars; Southeast; a lake; the ford, or the wagon ruts.
+- Day 22, retrieval cards: the triangle; the lower side; about 3 bars; Southeast; a lake; B4 (the letter first, then the number).

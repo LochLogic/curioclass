@@ -13,7 +13,7 @@ Every card is made up, for practice; print that at the bottom. Group A is map an
 
 Practice card, Fox Pond Map. The north arrow points to the right edge of the page. The pond is on the left side of the page from the farm. Ask (spoken): [[sc1-P71a]]
 
-Exit Card A. Larch Lake Map. The arrow points up. Legend: a flag is the post office; a diamond is the old school, a landmark; a wavy line is the lake. The school is 2 bars from the post office. The card also holds a world outline with the grid of card 2 and one dot for Cape Town, South Africa, in column D, row 1 (source 4F).
+Exit Card A. Larch Lake Map. The arrow points up. Legend: a flag is the post office; a diamond is the old school, a landmark; a wavy line is the lake. The school is 2 bars up the page from the post office. The card also holds a world outline with the grid of card 2 and one dot for Cape Town, South Africa, in column D, row 1 (source 4F).
 
 ## Group B: leaders
 

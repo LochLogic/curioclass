@@ -11,7 +11,7 @@ Teacher only. Each group works from its written move on a fresh case (cards-day1
 
 ## Group A: timeline and centuries (A, AA, K)
 
-Read the strip. Mark each band with its years. Say which years two bands share. Fix any missed idea on the fresh strip.
+Read the strip. Mark each band with its years. Say which years two bands share. Fix any missed idea on the fresh strip. (Teacher only: the salt house and the cooper's yard share 1690 to 1710.)
 
 ## Group B: sources and claims (C, J, AG, AH)
 

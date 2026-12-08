@@ -80,7 +80,7 @@ Ask: Record D. Say why the history page is that kind.
 
 ## Page 5: the revised card
 
-The child's own revised day 72 card, returned on this day.
+The child's own revised day 72 card, returned on this day. For the teacher: Q9 and Q9b are scored from the card as the child revised it on day 87; the child writes nothing new for them today, and no packet minutes go to them.
 
 Ask: Day 72 record, revised. Who else needs the answer to our big question?
 Ask: Day 72 record, revised. Why does that group need it?

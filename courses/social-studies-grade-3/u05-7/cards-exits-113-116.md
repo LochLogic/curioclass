@@ -32,7 +32,7 @@ Ask 2: Two-Harbor Exit Map. What do the people at each harbor do?
 
 ## Day 116: Route Card (made up)
 
-A map with a compass rose. Goods gather at Marlow Quay, a made-up port with deep water and a long dock. An arrow labeled sugar runs north from Fennick Island to Marlow Quay. An arrow labeled cloth runs south from Marlow Quay to Fennick Island.
+For the map maker, not printed or read aloud: a map with a compass rose. Goods gather at Marlow Quay, a made-up port with deep water and a long dock. An arrow labeled sugar runs north from Fennick Island to Marlow Quay. An arrow labeled cloth runs south from Marlow Quay to Fennick Island. The slip shows the map only, with its place names and arrow labels.
 
 Ask: Route Card. Write where the sugar sailed from and where it went.
 
