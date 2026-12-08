@@ -103,3 +103,31 @@ Owner or data calls (small, not blocking):
   unit 7 re-read and pass; the blind reread of Q1, Q1b, Q1c and Q3 passes. Small, for the next edit: the packet prints
   its own wording of Q1, Q1b and Q3 (match d159); Q1b's example list could add the later families; "this town" could
   say Boston.
+
+## Desk answers applied (q-ss-sections, 2026-12-08)
+
+All 13 answers applied in grades 2, 3 and 5 (answer 12, no day writing yet, needs nothing; answer 13 is its own Desk
+question, q-ss-photo-p). Every plan node they touched was re-read and passes (filed as stamp-read-*-desk*-2026-12-08);
+every item they changed passes a blind key read; changed pages settle by ctx reads. Fixes the reads asked for, beyond
+the answers: grade 2 day 92 second device turn for the 14 day-91 children (so "next entry is scored" has a slot), a
+sample-entry directions file for s07-E19, s07-X88 wrong answers; grade 3 s04-Q1 two nations of our region, s05-Q7
+names the Triangular Trade (port names made up, goods as taught), new item s07-R4c (day 159's second person question,
+from the day 149 sheet as revised on day 158), check 2 timeline on real unit 1 and 4 events, day 89 redo card uses the
+Penobscot Nation; grade 5 card 5 map shows every labor kind and crop per region (s01-Q4d asks for New England),
+s01-Q1c and s01-Q3 steps score only what the stems ask, marking 120 minutes for 30 in every plan, Canonicus spelling.
+
+Left for a later edit (small, none blocking):
+- ledger.csv still carries old estimates: grade 5 marking (u05-4, u06-5, u07-4, u08-4) and grade 3 "Lantern Bay
+  Timeline". Update through ledger.py.
+- days.csv notes that unit plans quote, so they wait for a plan edit: grade 3 day 44 ("Question Link Card", now the
+  Cedarbank Card; s02.md day 44 row), day 99 ("Conflict Source Labels", now the Pier Rule Pair; s05.md day 99 row),
+  day 126 (allow a whole-class reteach; s06.md); grade 5 day 43 ("grade 4 carries no money content", but grade 4 day
+  125 has a saving split; s04.md:41).
+- Grade 2: s07.md day 89 and 90 rows differ from items X89 and X90 in wording; materials.csv rotation-sheet note still
+  says fifteen names at one minute; d089 lacks Pip's H line.
+- Grade 3: Q4 keeps 4 minutes though Q4c now asks two written results; u07-3.md's owned list omits R4c; days 135 and
+  159 notes could say the added D1.1 and D2.His.1 are judged from revised records.
+- Grade 5: card 2 could name the Wampanoag leaders and King Philip's War; card 4 could carry a "lasted over a century"
+  detail for Q3.
+- Tooling: `stamp.py line "delta <node>"` refuses after a squash merge drops the text of a node's last full read, so
+  seven nodes needed full reads today. A delta base that falls back to the latest delta read on main would save that.
