@@ -275,6 +275,17 @@ button:disabled {
 .square.dragging .piece {
   opacity: 0.28;
 }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 .square:focus-visible {
   outline: 3px solid #fff4e0;
   outline-offset: -4px;
@@ -1169,6 +1180,7 @@ button:disabled {
       <p class="eyebrow" id="act-label">A new show awaits</p>
       <div class="fallen" id="your-fallen" aria-label="Your captured pieces"></div>
       <div class="prompt" id="prompt" role="status" aria-live="polite">Choose a show from the playbill.</div>
+      <div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
       <p class="review-ribbon" id="review-ribbon" role="status" hidden></p>
       <button class="stage-button" id="review-return" hidden>Back to the game</button>
       <details class="move-book" id="move-book" open hidden>
@@ -3624,6 +3636,36 @@ const PUZZLES = [
   function snapshot() {
     return { fen: pos.fen(), captured: game.captured.slice(), last: lastMove, kingMoved: game.kingMoved?.slice() };
   }
+  function announce(text) {
+    const el = $('sr-announce');
+    if (!el || !text) return;
+    el.textContent = '';
+    requestAnimationFrame(() => {
+      el.textContent = text;
+    });
+  }
+  function describeChessMove(a, t, p, cap, m) {
+    const who = sideName(p);
+    const piece = PIECE_NAMES[Math.abs(p)];
+    const fromSq = E.square(a);
+    const toSq = E.square(t);
+    const promo = E.promotion(m);
+    let msg;
+    if (Math.abs(p) === 6 && Math.abs(t - a) === 2) {
+      msg = `${who} castles ${t > a ? 'kingside' : 'queenside'}`;
+    } else if (cap) {
+      msg = `${who} ${piece} from ${fromSq} takes ${PIECE_NAMES[Math.abs(cap)]} on ${toSq}`;
+    } else {
+      msg = `${who} ${piece} from ${fromSq} to ${toSq}`;
+    }
+    if (promo) msg += `, promotes to ${PIECE_NAMES[promo]}`;
+    const res = pos.result(game.keys);
+    if (res === 'mate') msg += `, checkmate. ${who} wins.`;
+    else if (res) msg += `, draw.`;
+    else if (pos.check()) msg += `, check. ${sideName(pos.side)} to move.`;
+    else msg += `. ${sideName(pos.side)} to move.`;
+    return msg;
+  }
   function apply(m, record = true) {
     clearMarks();
     if (record) {
@@ -3653,6 +3695,7 @@ const PUZZLES = [
     cursor = t;
     render();
     if (pos.check()) paperSound('check');
+    announce(describeChessMove(a, t, p, cap, m));
   }
   function animateMove(a, t, p, cap, capSq, m) {
     if (reviewIndex !== null) return;
@@ -3950,11 +3993,14 @@ const PUZZLES = [
       selected = s;
       paperSound('rustle');
       render();
+      const count = legal.filter((m) => E.from(m) === s).length;
+      announce(`Selected ${sideName(p).toLowerCase()} ${PIECE_NAMES[Math.abs(p)]} on ${E.square(s)}, ${count} legal ${count === 1 ? 'move' : 'moves'}.`);
       return;
     }
     if (selected === s) {
       selected = -1;
       render();
+      announce('Selection cleared.');
       return;
     }
     let target = s;
@@ -3964,6 +4010,8 @@ const PUZZLES = [
       selected = s;
       paperSound('rustle');
       render();
+      const count = legal.filter((m) => E.from(m) === s).length;
+      announce(`Selected ${sideName(p).toLowerCase()} ${PIECE_NAMES[Math.abs(p)]} on ${E.square(s)}, ${count} legal ${count === 1 ? 'move' : 'moves'}.`);
       return;
     }
     const choices = legal.filter((m) => E.from(m) === selected && E.to(m) === target);
@@ -4749,6 +4797,7 @@ const PUZZLES = [
       selected = -1;
       clearMarks();
       render();
+      announce('Selection cleared.');
     }
   });
   $('promotion').addEventListener('keydown', (e) => {
@@ -4891,6 +4940,11 @@ const PUZZLES = [
     }
   };
   document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && document.querySelector('.rc-veil')) {
+      e.preventDefault();
+      Recess.close();
+      return;
+    }
     if (
       e.ctrlKey ||
       e.metaKey ||

@@ -28,4 +28,4 @@ always pick the same winner. A good next step for a keen child is a local Go clu
 teach on the same small 9x9 board.
 
 Nothing leaves the device. There are no accounts, no ads and no chat. Initials on the score board are three letters
-only.
+only. Good to know: Go is playable by keyboard alone (Tab to the board, arrow keys to aim, Enter or Space to place, P to pass, L for liberties, H for a hint, U to undo, Escape to close dialogs) and announces points, moves, captures and turns to screen readers.
