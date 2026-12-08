@@ -19,6 +19,12 @@ Assembly: a lawmaking body.
 Maker: modern federal history of Virginia government.
 Source: s01-09-continuity. Original summary.
 
+## Another colonial power
+
+New Netherland was a Dutch colony in 1642.
+Source: s01-09-dutch, modern federal history, location paragraph. Original summary.
+Other European nations explored and built colonies too.
+
 ## Individual work
 
 Sequence the dated Virginia government labels.
