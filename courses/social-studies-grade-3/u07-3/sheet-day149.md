@@ -13,9 +13,11 @@ The teacher lists six questions about Tomas Reyes, a baker (made up, for practic
 
 ## Questions about my person
 
-My person or group: ______
+My person: ______
 
 A question about my person's action or change: ______
+
+This first question is about my person. I may rewrite it on day 158 after the teacher's note. Day 159 counts it as one of my two questions about a person.
 
 A question about a group my person belonged to or led: ______
 

@@ -77,8 +77,8 @@ Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Pr
 - **R4b** asks: Day 150 notes, revised. Does a question ask about change or continuity?
   - Answer: Scored from the work handed in: a question about what changed or went on.
   - Wrong: What year was she born? (error P, a question about a date)
-- **R4c** asks: Day 149 person questions, revised.
-  - Answer: Scored from the work handed in: a question about the chosen person that asks what they did or what it changed.
+- **R4c** asks: Day 149 person question, revised day 158.
+  - Answer: Scored from the work handed in (the day 149 sheet, revised on day 158 after the written note): the question about the chosen person asks what they did or what it changed.
   - Wrong: What did she look like? (error P, a question about looks)
 - **R5** asks: Biography, revised. Is it in time order with dated details from both sources?
   - Answer: Scored from the work handed in: events in time order (the sources may come in either order) and a dated detail from each of two named sources.
