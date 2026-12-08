@@ -164,9 +164,17 @@ button, select, input[type="text"] {
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.11);
   border-radius: 8px;
-  padding: 5px 10px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 11px;
   cursor: pointer;
+  touch-action: manipulation;
   transition: background 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+}
+
+button:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 button:hover, select:hover {
@@ -178,9 +186,15 @@ button:active {
   transform: scale(0.97);
 }
 
+button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+
 button.sq {
-  padding: 2px 7px;
-  min-width: 22px;
+  padding: 4px 8px;
+  min-width: 44px;
+  min-height: 44px;
   font-weight: 700;
   background: transparent;
   border-color: transparent;
@@ -226,8 +240,10 @@ button.primary-soft.on {
 }
 
 button.chip {
-  padding: 4px 9px;
-  font-size: 12px;
+  padding: 6px 12px;
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 12.5px;
   border-radius: 999px;
 }
 button.chip.on {
@@ -495,11 +511,16 @@ code {
 }
 .set input[type="range"] {
   width: 150px;
+  height: 44px;
   accent-color: var(--accent);
 }
 .set input[type="checkbox"] {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
+  padding: 10px;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
   accent-color: var(--accent);
   justify-self: end;
 }
@@ -560,4 +581,66 @@ code {
 
 .hide {
   display: none !important;
+}
+
+/* Touch and narrow screen responsiveness */
+@media (max-width: 960px), (pointer: coarse) {
+  #top {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding: 6px 8px;
+  }
+  #top::-webkit-scrollbar,
+  #dock .row::-webkit-scrollbar {
+    display: none;
+  }
+  #top > *,
+  #dock .row > * {
+    flex-shrink: 0;
+  }
+  #dock {
+    padding: 6px 8px;
+    gap: 5px;
+  }
+  #dock .row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  #dock .chips {
+    flex-wrap: nowrap;
+  }
+  #hint {
+    display: none;
+  }
+  .mixRow input[type="range"] {
+    width: 120px;
+    height: 44px;
+  }
+}
+
+/* Reduced motion */
+body.reduced-motion *,
+body.reduced-motion *::before,
+body.reduced-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+body.reduced-motion button:active {
+  transform: none;
+}
+body.reduced-motion #leds span.on,
+body.reduced-motion #leds span.down.on {
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #recBtn.on .dot,
+  #layerBtn.on .dot {
+    animation: none;
+  }
 }
