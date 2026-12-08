@@ -31,4 +31,8 @@ The Johnston photograph above, and one practice card in a letter's shape: "Dear 
 
 ## Item 5: the front sign and the lunch recording
 
+<!-- item: s02-E5 -->
 These are described sources, not records that exist. Two ringed pictures: a drawing of a school front sign beside a dated photograph frame, and a recording icon beside a drawing of a lunch tray. The teacher reads the question. Then a blank box to draw a reason.
+
+<!-- item: s02-E5b -->
+Spoken, no card: "To find out what lessons at our school were like long ago, name a different kind of source, not a photograph, that you would look for, and say what it might tell us."

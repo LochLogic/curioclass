@@ -19,4 +19,6 @@ Use the three marks only: shown, shown with help, not yet seen. Write nothing ab
 
 ## On day 9
 
-Item E3 is scored from this chart, not from a new attempt: note whether the child did the agreed duty and kept the agreed rule, and what the child said or drew for how the duty helps. In E8 children may point to something on the chart as their second detail; show the chart without any child's mistake called out.
+<!-- item: s01-E3 -->
+<!-- item: s01-E3b -->
+Items E3 and E3b are scored from this chart, not from a new attempt: note whether the child did the agreed duty and kept the agreed rule (E3), and what the child said or drew for how the duty helps (E3b). In E8 children may point to something on the chart as their second detail; show the chart without any child's mistake called out.

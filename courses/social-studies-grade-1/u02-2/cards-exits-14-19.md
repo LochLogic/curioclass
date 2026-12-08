@@ -31,7 +31,11 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** Two cards side by side. Left: a drawing of a school gate with a post on each side and a date in the corner. Right: a recording icon beside a drawing of a made-up person with a speech mark, labeled "a former Cedar pupil." Under both: "Cedar School."
 
-**Mark:** Circle the source for the question "What did Cedar's gate look like?" **Spoken:** "Which source could help us find out what lessons at Cedar were like long ago, and why?"
+<!-- item: s02-X17 -->
+**Mark:** Circle the source for the question "What did Cedar's gate look like?"
+
+<!-- item: s02-X17b -->
+**Spoken:** "Which source could help us find out what lessons at Cedar were like long ago, and how do you know?"
 
 ## Day 19 exit cards
 

@@ -37,7 +37,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** Two pictures. Left: a leader closes a field gate. Right: another leader sets out water bottles on a blanket. Between them, a short line with a circle at each end, one marked "join" and one marked "apart."
 
-**Mark:** Can both show the same quality, care? Join the two pictures or keep them apart. **Spoken:** "What does each leader do that made you choose?"
+**Mark:** Join the two pictures if both show the same quality, care, or keep them apart if not. **Spoken:** "What does each leader do that made you choose?"
 
 ## For the teacher
 

@@ -36,7 +36,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s02-X15b,Return,2,J,read a caption aloud and ask whose school is this for two new cards
 16,17,s02-X16,Return,2,E,find a stayed row for a new then-and-now pair
 16,17,s02-X16,Return,2,K,add the unknown column to the chart for the new pair
-17,19,s02-X17,Move,1,M,"add a detail from a picture to the claim frame, with a new teaching case"
+17,19,s02-X17b,Move,1,M,"add a detail from a picture to the claim frame, with a new teaching case"
 17,19,s02-X17,Move,1,J,"read a caption aloud and ask whose school is this, with a new card"
 18,19,s02-E1,Move,1,G,point to the recorded dates and to an empty square; the record does not say; a new teaching case
 18,19,s02-E3,Move,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
@@ -110,8 +110,8 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s04-E1,Reteach,1,T,line up the marks for a new pair of names; item 1 group
 40,41,s04-E2,Reteach,0,A,"sort person or thing; item 1 group, from the written move card"
 40,41,s04-E2b,Reteach,0,A,"sort person or thing; item 1 group, from the written move card"
-40,41,s04-E3,Reteach,0,Q,"loud one then equal turns; item 1 group, from the written move card"
-40,41,s04-E3,Reteach,1,H,"talk finds a way, or only a vote can; item 1 group"
+40,41,s04-E3b,Reteach,0,Q,"loud one then equal turns; item 1 group, from the written move card"
+40,41,s04-E3b,Reteach,1,H,"talk finds a way, or only a vote can; item 1 group"
 40,41,s04-E4,Reteach,1,B,covered box and counters; item 2 group
 40,41,s04-E5,Reteach,0,I,"one mark each, equal; item 2 group, from the written move card"
 40,41,s04-E6,Reteach,0,C,"the job card bounds the captain; item 2 group, from the written move card"

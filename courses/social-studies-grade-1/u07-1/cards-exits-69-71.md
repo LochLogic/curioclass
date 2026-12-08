@@ -13,7 +13,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 **Picture:** three people side by side, one actor each. Read aloud: "Mia was born here. Omar followed the steps the law sets, as an adult, and became a citizen. Sol lives here, goes to our public school and is not a citizen. Sol helps hang cards for the school art show."
 
-**Mark:** Circle who became a citizen later. **Spoken (one, chosen by the record sheet):** "Does Sol have rights at school? Why?" Or: "In the story, how did a grown-up become a citizen?"
+**Mark:** Circle who became a citizen later. **Spoken (one, chosen by the record sheet):** "Does Sol have rights at school, and how do you know?" Or: "In the story, how did a grown-up become a citizen?"
 
 ## Day 70 exit card: boots at the door
 

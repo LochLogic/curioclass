@@ -24,10 +24,10 @@ s01-E1,"History, because it is a long question.",,,F,a subject label with no ide
 s01-E2,Is field day fun? Do I like it?,,,G,preference questions that need no supporting information
 s01-E3,My job is just wearing the helper badge.,,,H,a badge in place of what the duty does
 s01-E4,They all look the same.,,,D,appearance defines membership
-s01-E4,Do whatever the boss says.,,,B,a rule with no purpose
+s01-E4c,Do whatever the boss says.,,,B,a rule with no purpose
 s01-E5,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
 s01-E6,Only the worker matters; the others just stand there.,,,C,the other members' contributions are left out
-s01-E7,The volunteers are the bosses.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
+s01-E7b,The volunteers are the bosses.,,,C,"the worker's checking and assigning, and the volunteers' part, are mixed up"
 s01-E8,Groups are good because I like them.,,,E,a preference with no detail from the sources
 s02-X11,Both wind pictures on one square.,,,A,both pictures placed on one date
 s02-X11,It is windy every day in November.,,,G,two noted dates are taken for every day
@@ -42,7 +42,7 @@ s02-X15,"The lunch menu, because I like it.",,,D,a liking in place of what the s
 s02-X15,A photograph of another school's yard shows ours.,,,J,another school's record taken for ours
 s02-X16,Nothing stayed the same.,,,E,no continuing feature found
 s02-X16,Every school changed in this way.,,,K,two drawings taken for all schools
-s02-X17,"The photograph, because I like it.",,,M,a liking with no link to lessons
+s02-X17b,"The photograph, because I like it.",,,M,a liking with no link to lessons
 s02-X17,Cedar's photograph shows our gate.,,,J,another school's record taken for ours
 s02-X19a,Both repair pictures on one square.,,,A,both pictures placed on one date
 s02-X19a,Every day.,,,G,two noted dates are taken for every day
@@ -125,9 +125,9 @@ s04-X41,Keep the leader because the leader is nice.,,,O,popularity taken to canc
 s04-E1,Lio wins because I like that name.,,,T,"a name chosen by liking, not the higher total"
 s04-E1,Lio wins because the name is first.,,,T,"a name chosen by position, not the higher total"
 s04-E2,Both votes are elections.,,,A,a vote on a matter taken for an election
-s04-E3,The loudest person chooses.,,,Q,the loudest voice allowed to decide
-s04-E3,"Voting is always the best way, so skip talking.",,,H,voting taken always to beat agreement
-s04-E3,"Talking always settles it, so no vote is ever needed.",,,R,talking taken always to end a difference
+s04-E3b,The loudest person chooses.,,,Q,the loudest voice allowed to decide
+s04-E3b,"Voting is always the best way, so skip talking.",,,H,voting taken always to beat agreement
+s04-E3b,"Talking always settles it, so no vote is ever needed.",,,R,talking taken always to end a difference
 s04-E4,Secret means nobody counts it.,,,B,private marking taken for a secret count
 s04-E5,The captain's friends get an extra vote.,,,I,extra votes for some voters
 s04-E5,Older members get two votes.,,,I,extra votes for some voters
