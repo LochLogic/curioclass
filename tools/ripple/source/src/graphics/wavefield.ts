@@ -264,6 +264,7 @@ export class WavefieldRenderer {
   private simW = 512;
   private simH = 288;
   private ok = false;
+  private clearedForReduced = false;
 
   // Fallback 2D ripples when WebGL2 float FBO is unavailable
   private fallbackRipples: Array<{ x: number; y: number; r: number; maxR: number; amp: number; color: string }> = [];
@@ -415,6 +416,43 @@ export class WavefieldRenderer {
     const gl = this.gl;
     const aspect = this.canvas.width / Math.max(1, this.canvas.height);
 
+    if (state.settings.reducedMotion) {
+      if (!this.clearedForReduced) {
+        for (const fbo of this.fbos) {
+          gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+          gl.viewport(0, 0, this.simW, this.simH);
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT);
+        }
+        this.clearedForReduced = true;
+      }
+      const theme = THEMES[state.settings.theme];
+      gl.bindVertexArray(this.vao);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      gl.viewport(0, 0, this.canvas.width, this.canvas.height);
+      gl.useProgram(this.renderProg);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, this.texs[this.curIdx]);
+      gl.uniform1i(gl.getUniformLocation(this.renderProg, 'uWave'), 0);
+      gl.uniform2f(gl.getUniformLocation(this.renderProg, 'uTexel'), 1 / this.simW, 1 / this.simH);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uTime'), 0);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uAspect'), aspect);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uIntensity'), 0);
+      gl.uniform3f(gl.getUniformLocation(this.renderProg, 'uBands'), 0, 0, 0);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uRms'), 0);
+      gl.uniform3fv(gl.getUniformLocation(this.renderProg, 'uBgTop'), theme.bgTop);
+      gl.uniform3fv(gl.getUniformLocation(this.renderProg, 'uBgBot'), theme.bgBot);
+      gl.uniform3fv(gl.getUniformLocation(this.renderProg, 'uCausticTint'), theme.causticTint);
+      gl.uniform3fv(gl.getUniformLocation(this.renderProg, 'uAccentGlow'), theme.accentGlow);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uContourStr'), 0);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uCausticStr'), 0);
+      gl.uniform1f(gl.getUniformLocation(this.renderProg, 'uChromaStr'), 0);
+      gl.uniform2f(gl.getUniformLocation(this.renderProg, 'uAirPad'), 0, 0);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      return;
+    }
+    this.clearedForReduced = false;
+
     // Pack impulses + active continuous emitters (up to MAX_IMPULSES)
     const segData = new Float32Array(MAX_IMPULSES * 4);
     const metaData = new Float32Array(MAX_IMPULSES * 4);
@@ -526,6 +564,11 @@ export class WavefieldRenderer {
     gr.addColorStop(1, toCss(theme.bgBot));
     g.fillStyle = gr;
     g.fillRect(0, 0, W, H);
+
+    if (state.settings.reducedMotion) {
+      this.fallbackRipples.length = 0;
+      return;
+    }
 
     for (const imp of impulses) {
       this.fallbackRipples.push({

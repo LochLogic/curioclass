@@ -1,11 +1,24 @@
 import { clamp, dist } from '../core/music';
-import { Vec2, nowS, pushHistory, stageSize, state } from '../core/state';
+import { StageString, Vec2, nowS, pushHistory, stageSize, state } from '../core/state';
 import { initAudio, setFx } from '../audio/engine';
 import {
   addString, chooseMenuItem, closeMenu, endHold, forgetPointer, hitMenuItem,
-  moveHold, nearestBadge, nearestBody, nearestEndpoint, openMenu, projectOnString,
-  pullString, releasePull, startHold, sweepPointer, updateStringOrient,
+  moveHold, nearestBadge, nearestBody, nearestEndpoint, openMenu, pluck,
+  projectOnString, pullString, releasePull, startHold, sweepPointer, updateStringOrient,
 } from './strings';
+
+interface TouchGesture {
+  id: number;
+  type: 'new' | 'end' | 'dot' | 'move' | 'strum' | 'bow';
+  from: Vec2;
+  moved: boolean;
+  s?: StageString;
+  end?: 'a' | 'b';
+  u?: number;
+  origA?: Vec2;
+  origB?: Vec2;
+  holdTimer?: number;
+}
 
 export function moveFx(from: Vec2, to: Vec2): void {
   const dx = to.x - from.x;
@@ -33,8 +46,13 @@ function snapEndpoint(a: Vec2, b: Vec2): Vec2 {
   return { x: a.x + Math.cos(snapped) * L, y: a.y + Math.sin(snapped) * L };
 }
 
-export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => void): void {
+export function initPointer(
+  canvas: HTMLCanvasElement,
+  toast: (msg: string) => void,
+  onUiChange?: () => void,
+): void {
   const m = state.mouse;
+  const touches = new Map<number, TouchGesture>();
 
   const toStage = (e: PointerEvent | WheelEvent): Vec2 => {
     const r = canvas.getBoundingClientRect();
@@ -44,11 +62,86 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
     };
   };
 
+  const clearTouchTimer = (g: TouchGesture) => {
+    if (g.holdTimer != null) {
+      window.clearTimeout(g.holdTimer);
+      g.holdTimer = undefined;
+    }
+  };
+
   canvas.addEventListener('contextmenu', e => e.preventDefault());
 
   canvas.addEventListener('pointerdown', e => {
     initAudio();
     const p = toStage(e);
+
+    if (e.pointerType === 'touch') {
+      try { canvas.setPointerCapture(e.pointerId); } catch { /* ignore */ }
+      m.inside = false;
+
+      if (state.menu) {
+        const hit = hitMenuItem(p);
+        if (hit) chooseMenuItem(hit);
+        else closeMenu();
+        return;
+      }
+
+      if (state.drawMode) {
+        touches.set(e.pointerId, { id: e.pointerId, type: 'new', from: p, moved: false });
+        return;
+      }
+
+      // 1. Endpoint drag (generous touch radius)
+      const ep = nearestEndpoint(p, 28);
+      if (ep) {
+        pushHistory();
+        state.selectedId = ep.s.id;
+        touches.set(e.pointerId, { id: e.pointerId, type: 'end', from: p, moved: false, s: ep.s, end: ep.end });
+        return;
+      }
+
+      // 2. Center badge -> tap to open radial menu, drag to move string
+      const badge = nearestBadge(p, 30);
+      if (badge) {
+        state.selectedId = badge.id;
+        touches.set(e.pointerId, {
+          id: e.pointerId,
+          type: 'dot',
+          from: p,
+          moved: false,
+          s: badge,
+          origA: { ...badge.a },
+          origB: { ...badge.b },
+        });
+        return;
+      }
+
+      // 3. Strum / tap-pluck / press-and-hold sustain on string
+      const pid = `touch-${e.pointerId}`;
+      forgetPointer(pid);
+      const body = nearestBody(p, 24);
+      const gesture: TouchGesture = {
+        id: e.pointerId,
+        type: 'strum',
+        from: p,
+        moved: false,
+        s: body?.s,
+        u: body?.u,
+      };
+      if (body) {
+        state.selectedId = body.s.id;
+        gesture.holdTimer = window.setTimeout(() => {
+          const cur = touches.get(e.pointerId);
+          if (!cur || cur.type !== 'strum' || cur.moved || !cur.s || cur.u == null) return;
+          cur.type = 'bow';
+          startHold(cur.s, pid, cur.u);
+        }, 360);
+      }
+      touches.set(e.pointerId, gesture);
+      sweepPointer(pid, p, nowS());
+      return;
+    }
+
     m.x = m.px = p.x;
     m.y = m.py = p.y;
     m.inside = true;
@@ -96,6 +189,11 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
     if (e.button !== 0) return;
     m.down = true;
 
+    if (state.drawMode) {
+      m.drag = { type: 'new', from: p };
+      return;
+    }
+
     // 1. Endpoint drag (resize / rotate)
     const ep = nearestEndpoint(p, 16);
     if (ep) {
@@ -106,7 +204,7 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
     }
 
     // 2. Center badge -> click to open menu, drag to move entire string
-    const badge = nearestBadge(p, 18);
+    const badge = nearestBadge(p, 22);
     if (badge) {
       state.selectedId = badge.id;
       m.drag = {
@@ -149,6 +247,41 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
   canvas.addEventListener('pointermove', e => {
     const p = toStage(e);
     const t = nowS();
+
+    if (e.pointerType === 'touch') {
+      const g = touches.get(e.pointerId);
+      if (!g) return;
+      const pid = `touch-${e.pointerId}`;
+      if (dist(p, g.from) > 10) {
+        g.moved = true;
+        clearTouchTimer(g);
+      }
+
+      if (g.type === 'new' && dist(p, g.from) > 12) {
+        state.preview = { a: g.from, b: p, snapped: false };
+      } else if (g.type === 'end' && g.s && g.end) {
+        g.s[g.end] = { ...p };
+        g.s.touched = t;
+      } else if (g.type === 'dot' && g.s && g.origA && g.origB) {
+        if (dist(p, g.from) > 12) {
+          pushHistory();
+          g.type = 'move';
+        }
+      } else if (g.type === 'move' && g.s && g.origA && g.origB) {
+        const dx = p.x - g.from.x;
+        const dy = p.y - g.from.y;
+        g.s.a = { x: g.origA.x + dx, y: g.origA.y + dy };
+        g.s.b = { x: g.origB.x + dx, y: g.origB.y + dy };
+        g.s.touched = t;
+      } else if (g.type === 'bow' && g.s) {
+        const pr = projectOnString(p, g.s);
+        moveHold(g.s, pid, clamp(pr.u, 0.02, 0.98));
+      } else if (g.type === 'strum') {
+        sweepPointer(pid, p, t);
+      }
+      return;
+    }
+
     const dt = Math.max(0.004, t - lastMoveT);
     lastMoveT = t;
     m.speed = Math.hypot(p.x - m.x, p.y - m.y) / dt;
@@ -213,6 +346,35 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
 
   const handleUp = (e: PointerEvent) => {
     const p = toStage(e);
+
+    if (e.pointerType === 'touch') {
+      const g = touches.get(e.pointerId);
+      if (!g) return;
+      touches.delete(e.pointerId);
+      clearTouchTimer(g);
+      const pid = `touch-${e.pointerId}`;
+      forgetPointer(pid);
+
+      if (g.type === 'new') {
+        const pv = state.preview;
+        state.preview = null;
+        if (pv && dist(pv.a, pv.b) >= 60) {
+          addString(pv.a, pv.b);
+          state.drawMode = false;
+          onUiChange?.();
+        }
+      } else if (g.type === 'end' && g.s) {
+        updateStringOrient(g.s);
+      } else if (g.type === 'dot' && g.s && dist(p, g.from) <= 14) {
+        openMenu(g.s, 'hub');
+      } else if (g.type === 'bow' && g.s) {
+        endHold(g.s, pid);
+      } else if (g.type === 'strum' && !g.moved && g.s && g.u != null) {
+        pluck(g.s, g.u, 0.72, false, false);
+      }
+      return;
+    }
+
     const d = m.drag;
     if (e.button === 2) {
       m.rightDown = false;
@@ -233,6 +395,10 @@ export function initPointer(canvas: HTMLCanvasElement, toast: (msg: string) => v
       state.preview = null;
       if (pv && dist(pv.a, pv.b) >= 60) {
         addString(pv.a, pv.b);
+        if (state.drawMode) {
+          state.drawMode = false;
+          onUiChange?.();
+        }
       }
     } else if (d.type === 'end' && d.s) {
       updateStringOrient(d.s);

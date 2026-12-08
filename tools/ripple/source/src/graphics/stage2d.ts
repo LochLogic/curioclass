@@ -224,12 +224,14 @@ function drawString(g: CanvasRenderingContext2D, s: StageString, t: number): voi
   let nx = -uy, ny = ux;
   if (ny > 0) { nx = -nx; ny = -ny; }
 
+  const reduced = state.settings.reducedMotion;
   const age = t - s.vib.t0;
   const hasHold = Object.keys(s.holds).length > 0;
   const decayRate = inst.sustain ? 1.85 : 2.9;
-  const baseAmp = s.vib.amp * Math.exp(-age * decayRate);
-  const amp = hasHold ? Math.max(baseAmp, 7.5 + Math.sin(t * 9) * 1.5) : baseAmp;
-  const live = amp > 0.25;
+  const baseAmp = reduced ? 0 : s.vib.amp * Math.exp(-age * decayRate);
+  const amp = reduced ? 0 : (hasHold ? Math.max(baseAmp, 7.5 + Math.sin(t * 9) * 1.5) : baseAmp);
+  const live = !reduced && amp > 0.25;
+  const recentPlay = age < 0.45 || hasHold;
   const n = zoneCount(s);
   const selected = state.selectedId === s.id;
 
@@ -276,7 +278,9 @@ function drawString(g: CanvasRenderingContext2D, s: StageString, t: number): voi
   g.save();
   g.lineCap = 'round';
   g.globalCompositeOperation = 'lighter';
-  const glow = live ? clamp(amp / 15, 0.25, 1.0) : (s.near || selected ? 0.22 : 0.05);
+  const glow = reduced
+    ? (recentPlay ? 0.34 : (s.near || selected ? 0.22 : 0.06))
+    : (live ? clamp(amp / 15, 0.25, 1.0) : (s.near || selected ? 0.22 : 0.05));
 
   // Outer caustic halo
   trace(1);
@@ -325,15 +329,15 @@ function drawString(g: CanvasRenderingContext2D, s: StageString, t: number): voi
     }
   }
 
-  // Active zone flash along the string
+  // Active zone highlight along the string
   const fa = t - s.flash.t;
   if (s.flash.z >= 0 && fa < 0.42) {
     const u0 = s.flash.z / n;
     const u1 = (s.flash.z + 1) / n;
     g.save();
-    g.globalCompositeOperation = 'lighter';
-    g.strokeStyle = hexA(col, 0.85 * (1 - fa / 0.42));
-    g.lineWidth = 5.5;
+    if (!reduced) g.globalCompositeOperation = 'lighter';
+    g.strokeStyle = hexA(col, reduced ? 0.42 : 0.85 * (1 - fa / 0.42));
+    g.lineWidth = reduced ? 4.5 : 5.5;
     g.lineCap = 'round';
     g.beginPath();
     g.moveTo(s.a.x + dx * u0, s.a.y + dy * u0);
@@ -371,8 +375,8 @@ function drawString(g: CanvasRenderingContext2D, s: StageString, t: number): voi
   // Center instrument badge
   const mx = (s.a.x + s.b.x) * 0.5;
   const my = (s.a.y + s.b.y) * 0.5;
-  const fresh = clamp(1 - (t - s.born) / 0.55, 0, 1);
-  const dr = 15 + fresh * 8 + (s.near || selected ? 1.8 + Math.sin(t * 5) * 0.8 : 0);
+  const fresh = reduced ? 0 : clamp(1 - (t - s.born) / 0.55, 0, 1);
+  const dr = 15 + fresh * 8 + (s.near || selected ? (reduced ? 2.0 : 1.8 + Math.sin(t * 5) * 0.8) : 0);
 
   g.save();
   g.fillStyle = 'rgba(9, 12, 20, 0.88)';
@@ -414,7 +418,7 @@ function drawPreview(g: CanvasRenderingContext2D, t: number): void {
   g.strokeStyle = pv.snapped ? 'rgba(130, 235, 255, 0.85)' : 'rgba(255, 245, 220, 0.72)';
   g.lineWidth = 2;
   g.setLineDash([7, 6]);
-  g.lineDashOffset = -t * 36;
+  g.lineDashOffset = state.settings.reducedMotion ? 0 : -t * 36;
   g.beginPath();
   g.moveTo(pv.a.x, pv.a.y);
   g.lineTo(pv.b.x, pv.b.y);
@@ -456,7 +460,7 @@ function drawFxPad(g: CanvasRenderingContext2D, t: number): void {
   g.stroke();
   g.fillStyle = '#9eeaff';
   g.beginPath();
-  g.arc(p.x, p.y, 7 + Math.sin(t * 10) * 1.2, 0, Math.PI * 2);
+  g.arc(p.x, p.y, state.settings.reducedMotion ? 7 : 7 + Math.sin(t * 10) * 1.2, 0, Math.PI * 2);
   g.fill();
 
   drawLabel(g, 'AIR / THIN', o.x, o.y - R - 14, 10, 'rgba(200,225,255,0.75)');
@@ -472,6 +476,10 @@ function drawFxPad(g: CanvasRenderingContext2D, t: number): void {
 
 function drawParticles(g: CanvasRenderingContext2D, dt: number): void {
   const list = state.particles;
+  if (state.settings.reducedMotion) {
+    list.length = 0;
+    return;
+  }
   if (!list.length) return;
   g.save();
   g.globalCompositeOperation = 'lighter';
@@ -497,23 +505,25 @@ function drawParticles(g: CanvasRenderingContext2D, dt: number): void {
 
 function drawPops(g: CanvasRenderingContext2D, t: number): void {
   const list = state.pops;
+  const reduced = state.settings.reducedMotion;
+  const maxAge = reduced ? 0.65 : 0.85;
   for (let i = list.length - 1; i >= 0; i--) {
     const p = list[i];
     const age = t - p.t0;
-    if (age > 0.85) {
+    if (age > maxAge) {
       list.splice(i, 1);
       continue;
     }
-    const k = 1 - age / 0.85;
+    const k = reduced ? 1 : 1 - age / maxAge;
     g.save();
     g.globalAlpha = k;
-    drawLabel(g, p.text, p.x, p.y - age * 34, 13.5, p.color, 'center', 700);
+    drawLabel(g, p.text, p.x, reduced ? p.y : p.y - age * 34, 13.5, p.color, 'center', 700);
     g.restore();
   }
 }
 
 function drawMenu(g: CanvasRenderingContext2D, M: MenuState, t: number): void {
-  const openAnim = clamp((t - M.openedAt) / 0.14, 0, 1);
+  const openAnim = state.settings.reducedMotion ? 1 : clamp((t - M.openedAt) / 0.14, 0, 1);
   g.save();
   g.globalAlpha = openAnim;
 

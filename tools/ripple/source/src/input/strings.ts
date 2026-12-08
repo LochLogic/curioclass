@@ -22,6 +22,7 @@ export function setInteractionCallbacks(
 }
 
 export function burst(p: Vec2, color: string, n = 10, speed = 135): void {
+  if (state.settings.reducedMotion) return;
   for (let i = 0; i < n; i++) {
     const ang = Math.random() * Math.PI * 2;
     const sp = speed * (0.35 + Math.random() * 0.85);
@@ -410,7 +411,7 @@ export function openMenu(s: StageString, kind: MenuState['kind']): void {
       { id: null, label: 'Follow Stage' },
       ...SCALE_ORDER.map(id => ({ id, label: SCALES[id].name })),
     ];
-    const cols = 3, cw = 132, ch = 40, gap = 7;
+    const cols = 3, cw = 136, ch = 44, gap = 7;
     const rows = Math.ceil(list.length / cols);
     const totalW = cols * cw + (cols - 1) * gap;
     const totalH = rows * ch + (rows - 1) * gap;
@@ -435,7 +436,7 @@ export function openMenu(s: StageString, kind: MenuState['kind']): void {
       { v: -1, label: 'Stage' },
       ...Array.from({ length: 12 }, (_, k) => ({ v: k, label: spell(k, k, 'minor') })),
     ];
-    const cols = 4, cw = 76, ch = 40, gap = 7;
+    const cols = 4, cw = 76, ch = 44, gap = 7;
     const rows = Math.ceil(list.length / cols);
     const totalW = cols * cw + (cols - 1) * gap;
     const totalH = rows * ch + (rows - 1) * gap;
