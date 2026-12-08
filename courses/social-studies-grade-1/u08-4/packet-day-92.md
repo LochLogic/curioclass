@@ -31,12 +31,12 @@ One person saves for a picnic blanket. Another saves tokens to give to a communi
 
 ## Part 6: a fresh bank card
 
-A made-up bank card: "We accept savings and write down how much each saver has. We pay savers a little interest. We also lend money, and borrowers repay it." A picture of a record page, a picture of gifts handed out, a picture of money given to anyone.
+A made-up bank card: "We accept savings and write down how much each saver has. We pay savers a little interest. We also lend money, and borrowers repay it." Three pictures, each label read aloud: the saver's money kept for the saver, with how much written beside the saver's name; the saver's money kept as the bank's own; the saver's money gone once the bank lends.
 
 ## Item sheets
 
 - **Item 7:** three jar outlines and 11 tokens. Place all 11, each once. Draw or say what the save jar is for and what is given up or waits now.
 - **Item 8:** three boxes. Claim, reason from the packet, closing, for the question: should Robin buy the kite now or save all the money?
-- **Packet questions** (marks by picture, one ask each, as items.csv lists): pay cards for Dara and Lee; circle who earns by selling; tokens on goods; circle the service; point to and compare prices; enough or not enough for Robin's 11; what Robin gives up; shops joined to buyers; the gift and what cannot wait; the bank record.
+- **Packet questions** (marks by picture, one ask each, as items.csv lists): pay cards for Dara and Lee; circle who earns by selling; tokens on goods; circle the service; point to and compare prices; enough or not enough for Robin's 11; what Robin gives up; shops joined to buyers; the gift and what cannot wait; what the bank does with a saver's money.
 
 Scoring rides on items.csv, the revised records, and the answer key read by another worker.

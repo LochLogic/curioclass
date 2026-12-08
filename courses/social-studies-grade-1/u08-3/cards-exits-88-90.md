@@ -11,7 +11,7 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 88 exit card
 
-**Pictures:** a garden gate broken by a storm; a puppet-show ticket for next month; a new shelf for spring. **Read aloud** each. **Spoken (one ask), heard first, before the mark is read:** "How are the two reasons different, the gate and the ticket?" or "Which of the three cannot wait?" **Mark, read after the spoken asks:** circle the reason to save for something nobody planned.
+**Pictures:** a garden gate broken by a storm; a puppet-show ticket for next month; a new shelf for spring. **Read aloud** each. **Spoken (one ask), heard first, before the mark is read:** "How are the two reasons different, the gate and the ticket?" or "The ticket is for next month. How can someone get ready to pay for it?" **Mark, read after the spoken asks:** circle the reason to save for something nobody planned.
 
 ## Day 89 exit card
 
@@ -19,4 +19,4 @@ Each exit has a paper card every child marks and a spoken question heard from th
 
 ## Day 90 exit card
 
-**Pictures:** Pat with 10 tokens in three jars, 5 in spend, 3 in save, 2 in share; Pat is saving for a watering can; a snack costs 6 tokens today and the spend jar holds 5. **Mark:** circle the jar that holds the watering can money. **Spoken (one ask):** "Why does Pat not use the save jar for the snack today?" or "What does Pat give up today to keep saving?"
+**Pictures:** Pat with 10 tokens in three jars, 5 in spend, 3 in save, 2 in share; Pat is saving for a watering can; a snack costs 6 tokens today and the spend jar holds 5. **Read aloud:** "Pat is made up. Pat has 10 tokens in three jars: 5 in spend, 3 in save and 2 in share. Pat is saving for a watering can. A snack costs 6 tokens today, and the spend jar holds only 5." **Mark:** circle the jar that holds the watering can money. **Spoken (one ask):** "Why does Pat not use the save jar for the snack today?" or "What does Pat give up today to keep saving?"

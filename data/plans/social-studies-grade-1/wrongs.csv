@@ -414,6 +414,7 @@ s08-E5b,Every future expense has a known date.,,,O,an emergency taken to have a 
 s08-E5b,People save only to buy treats.,,,E,saving taken to be for personal shopping only
 s08-E6,Banks give anyone free money.,,,F,a loan taken for a gift
 s08-E6,Savings disappear when the bank lends.,,,R,a saver's record taken to vanish when the bank lends
+s08-E6,Circles the saver's money kept as the bank's own.,,,Q,a deposit taken for the bank's property
 s08-E7,Put 11 tokens in every jar.,,,P,one token counted in several jars
 s08-E7,Spend 6 and keep the same 6 in save too.,,,P,one token counted twice
 s08-E8,Buy it because buy it.,,,G,a repeated claim taken for a reason
