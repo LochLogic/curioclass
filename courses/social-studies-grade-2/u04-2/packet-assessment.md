@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 56 packet (kept back until day 56)
 
-Read the whole packet aloud once, neutrally, and no more. One copy of each card for each child, laid flat, one pencil each. Do not teach, hint or confirm. No answer map is visible. Every card prints "invented for practice" in small letters, and every card except Source Card D also prints "Made by Curio Class", and each real country is a model: "This is a model story, not a record of real shipments or of what a country is known for." Plain black line drawing on white. No answer is discussed. Held back and unseen until day 56. The key is on the teacher's sheet only. Each child answers on their own response page (blank-response-page), except item 4's arrows, drawn on their named Trade Stories B card, and item 6, written on the student page: a circle, a drawing or a few words, never said aloud to the class.
+Read the whole packet aloud once, neutrally, and no more. One copy of each card for each child, laid flat, one pencil each. Do not teach, hint or confirm. No answer map is visible. Every card prints "invented for practice" in small letters, and every card except Source Card D also prints "Made by Curio Class", and each real country is a model: "This is a model story, not a record of real shipments or of what a country is known for." Plain black line drawing on white. No answer is discussed. Held back and unseen until day 56. The key is on the teacher's sheet only. Each child answers on their own response page (blank-response-page), except item 4's arrows, drawn on their named Trade Stories B card, and items s04-E19 and s04-E20, written on the student page (s04-E21 goes on response page line 16): a circle, a drawing or a few words, never said aloud to the class.
 
 ## Card 1: Africa Map Pair B
 
@@ -31,7 +31,7 @@ The teacher writes each child's name on the child's own Trade Stories B card. It
 
 ## The items, read aloud, one ask at a time
 
-After each ask, every child marks or writes the answer on their own response page (item 4's arrows on their named Trade Stories B card, item 6 on the student page), alone; no answer is said aloud to the class. A scribe may write a child's words.
+After each ask, every child marks or writes the answer on their own response page (item 4's arrows on their named Trade Stories B card, s04-E19 and s04-E20 on the student page, s04-E21 on response page line 16), alone; no answer is said aloud to the class. A scribe may write a child's words.
 
 <!-- item: s04-E1 -->
 **Item 1 (4 minutes).** On Africa Map Pair B:
