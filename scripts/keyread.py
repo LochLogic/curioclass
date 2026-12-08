@@ -1033,7 +1033,7 @@ def ctx_settle(course, unit, page, report, reopen=()):
             old[i]['pages'] = '; '.join('%s=%s' % (q, mark_hash(ROOT / q, rows[i], every) if q == page else h)
                                         for q, _, h in ps)
         safe_write.replace(path, dump(MARKS, [old[i] for i in sorted(old)]))
-    append(plans(course) / 'context-reads.csv', ['course', 'unit', 'page', 'date', 'kept', 'reopened', 'report'], [dict(
+    append(ROOT / 'data' / 'plans' / 'context-reads.csv', ['course', 'unit', 'page', 'date', 'kept', 'reopened', 'report'], [dict(
         course=course, unit=unit_name(unit), page=page, date=datetime.date.today().isoformat(),
         kept=' '.join(i for i in v['context'] if i not in reopen), reopened=' '.join(reopen), report=report)])
     print('%s: %d items keep their read, %d reopened' % (page, len(v['context']) - len(set(reopen) & set(v['context'])),
