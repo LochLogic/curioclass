@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Two days, 24 and 25, of about 40 minutes. The class looks at a place at two dates and says what changed, what stayed the same and, if the source says, why. On day 24 the place is a glacier in the Alps of Europe, seen in two satellite images, and an invented lake, Pine Cove. On day 25 it is an invented street, Harbor Street in Stone Landing, in North America. Children sort changes into physical (land, water, plants) and cultural (what people built or made), and each child learns to read the date and say which picture is nearer to today. A twelve-minute supported-work block each day hears about six children at the globe while the rest revise their maps.
+Two days, 24 and 25, of about 40 minutes. The class looks at a place at two dates and says what changed, what stayed the same and, if the source says, why. On day 24 the place is a glacier in the Alps of Europe, seen in two satellite images, and an invented cove, Pine Cove. On day 25 it is an invented street, Harbor Street in Stone Landing, in North America. Children sort changes into physical (land, water, plants) and cultural (what people built or made), and each child learns to read the date and say which picture is nearer to today. A twelve-minute supported-work block each day hears about six children at the globe while the rest revise their maps.
 
 ## How the days run
 

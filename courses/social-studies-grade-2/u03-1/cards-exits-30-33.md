@@ -19,7 +19,7 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 
 **Picture:** Three pictures. A cap with ear flaps. A person with a scarf wound round the face. A bridge over a creek.
 **Mark:** Circle one picture that shows people adapting to the wind. Then finish the line: They adapt by ___.
-**Spoken, with a new card:** A school in a rainy place builds a covered walkway between two buildings. "Did the school adapt, change the land, or both?"
+**Spoken, with a new card:** A school in a rainy place paves a new path across its muddy field, and the children also keep rain boots by the door. "Did the school adapt, change the land, or both?"
 
 ## Day 32 exit card: Hill Farm Card
 

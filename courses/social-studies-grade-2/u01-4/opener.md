@@ -13,7 +13,7 @@ Four days, 13 to 16, of 35, 35, 33 and 30 minutes. On day 13 the class plans a m
 
 ## How the days run
 
-Day 13: a repair, the question What should our map show, the wall pace, count and graph, the draft, the exit. Day 14: return the drafts with cues, working time, the closing claim, what our map leaves out, the exit. Day 15: set-up, twenty minutes of independent items, five minutes to hear children not yet heard, collect. Day 16: return findings, targeted teaching, a fresh task, review with a self-check strip.
+Day 13: a repair, the question What should our map show, the wall pace, count and graph, the draft, the exit. Day 14: return the drafts with cues, working time, the closing claim, what our map leaves out, the exit. Day 15: set-up, twenty-two minutes of independent items, five minutes to hear children not yet heard, collect. Day 16: return findings, targeted teaching, a fresh task, review with a self-check strip.
 
 ## The ideas, at an adult's level
 

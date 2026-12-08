@@ -11,7 +11,7 @@ Each card is marked by every child (circle, box, write), then the spoken asks ar
 
 ## Day 17 exit card: World Outline Card F
 
-**Picture:** The world, Atlantic in the middle, seven shapes lettered P, Q, R, S, T, U, V, a north arrow in the top left. No names are printed.
+**Picture:** The world, Atlantic in the middle, seven shapes lettered Q, R, S, T, U, V, W, a north arrow in the top left. No names are printed.
 
 **Mark:** Circle Africa. Draw a box round the land that lies north of Africa. **Spoken (the six, at the globe):** "Show me Antarctica." "Is Antarctica north or south of Africa?" "What is Africa?"
 
@@ -31,4 +31,4 @@ Each card is marked by every child (circle, box, write), then the spoken asks ar
 
 **Picture:** The world with the Indian Ocean in the middle. Six shapes numbered: 1 the large water on the right, 2 the thin water on the left edge, 3 the water left of Africa, 4 the water in the middle, 5 the water across the top, 6 the water across the bottom. A north arrow in the top left. A word bank of six words: Pacific, Atlantic, Indian, Arctic, Southern, Great Lakes.
 
-**Mark:** Write each ocean shape's number beside its ocean's name. A name may get more than one number. **Spoken (the six, in supported work):** "Tell me one way oceans help living things." "Are the five oceans joined or apart?" "Does the ocean or all the other water on Earth together hold more?" "A ship sails from one land to a harbor in another land. What is it carrying?"
+**Mark:** Write each ocean shape's number beside its ocean's name. A name may get more than one number. **Spoken (the six, at the globe; the last two during pairs work):** "Tell me one way oceans help living things." "Are the five oceans joined or apart?" "Does the ocean or all the other water on Earth together hold more?" "A ship sails from one land to a harbor in another land. What is it carrying?"

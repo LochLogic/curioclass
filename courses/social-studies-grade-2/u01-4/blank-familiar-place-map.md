@@ -15,7 +15,7 @@ Title: ______________________
 |---|
 | &nbsp;<br><br><br><br><br><br><br><br> |
 
-| Key | Compass rose |
+| Map key | Compass rose |
 |---|---|
 | ______ = ______ | North is the ______ wall |
 

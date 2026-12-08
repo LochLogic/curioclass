@@ -11,7 +11,7 @@ Fresh invented cards, printed "invented for practice". Not exits. The art is des
 
 ## Day 89: D (a claim, not a list)
 
-A card for Birchwood (invented): "A well. A garden. A school." Link two details to a claim with "because": for example "I think water matters because a well and a garden are here."
+A card for Birchwood (invented): "A well. A pond. A school." Link two details to a claim with "because": for example "I think water matters because a well and a pond are here."
 
 ## Day 90: H (add the label)
 

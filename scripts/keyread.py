@@ -505,7 +505,21 @@ def view_page(p, course, every):
         return body, None, []
     text = student_copy(p, body) if p.suffix == '.md' else body
     # A page already withheld for printing a full answer still needs review after reveal.
-    return text, None, prints(body, every) or (prints(text, every) if text != body else [])
+    leak = prints(body, every) or (prints(text, every) if text != body else [])
+    said = choices(p)
+    return text, None, [i for i in leak if i not in said]
+
+
+CHOICES = re.compile(r'<!--\s*keyread:\s*choices\s+([^>]*?)-->')
+
+
+def choices(p):
+    """Items whose answer the page prints as one of the lines a child chooses among (declared on the page by the
+    lead, and listed at reveal so the reader checks that nothing on the page marks it as the answer)."""
+    if p.suffix != '.md' or not p.exists():
+        return set()
+    return {i for m in CHOICES.findall(p.read_text(encoding='utf-8', errors='replace'))
+            for i in re.split(r'[\s,]+', m.strip()) if i}
 
 
 def photo_refusal(p, st, every):
@@ -818,6 +832,13 @@ def reveal(run):
         out.append('')
     out.append('## Pages held back because they print an answer (check each: would a student hold it?)\n')
     out += ['- %s: %s' % (p, ', '.join(i)) for p, i in st['withheld'].items()] or ['(none)']
+    said = {}
+    for name in sorted(set(st['pages']) | set(st['viewed'])):
+        ids = choices(ROOT / name) & set(st['items'])
+        if ids:
+            said[name] = sorted(ids)
+    out.append('\n## Pages shown though they print an answer as a choice (check each: does anything on it mark the answer?)\n')
+    out += ['- %s: %s' % (p, ', '.join(i)) for p, i in said.items()] or ['(none)']
     (d / 'reveal.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
     print('answers locked; keys in ' + rel(d / 'reveal.md'))
 

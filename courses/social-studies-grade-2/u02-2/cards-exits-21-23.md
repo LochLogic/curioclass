@@ -19,10 +19,10 @@ Each card is marked by every child, then the spoken asks are heard from the day'
 
 **Picture:** A mountain with two towns. High Birch near the top and Low Birch in the valley, each with its name printed and a worker in it. No weather words, no thermometers, no numbers.
 
-**Mark:** Circle the town where a worker needs the warmer coat. **Spoken:** "Why does the worker in that town need the warmer coat?" "Can a desert be cold?" "Is every place beside the sea rainy?"
+**Mark:** Circle the town where a worker needs the warmer coat. **Spoken:** "Why does the worker in that town need the warmer coat?" "Can a desert be cold?" "Is every place beside the sea rainy?" "Is it often warm or cold on low land near the equator?"
 
 ## Day 23 exit cards: Dune Flat and Salt Plain
 
 **Picture:** Two cards. Dune Flat, a sand flat with scattered low shrubs and a nearly empty rain gauge. Salt Plain, a white flat with scattered grasses and a nearly empty rain gauge. Three words in a row under both cards: region, country, continent.
 
-**Mark:** Circle the word for an area that shares something like this. **Spoken:** "Does the card tell us every person's job there?" "What do the two cards share?"
+**Mark:** Circle the word for an area that shares something like this. **Spoken:** "Does the card tell us every person's job there?" "What do the two cards share?" "On Dune Flat, say one thing a farmer might do because little rain falls there."

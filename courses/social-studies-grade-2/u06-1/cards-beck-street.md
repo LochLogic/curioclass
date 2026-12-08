@@ -7,7 +7,7 @@ credit: ours
 ---
 # Beck's street cards (invented, the pair sort of day 72)
 
-Every card prints "invented for practice". Each pair gets eight small cards and sorts them onto the culture chart. The rotating six are asked, one at a time: "Where does this one go?" The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Every card prints "invented for practice". Each pair gets eight small cards and sorts them onto the culture chart. While the pairs sort, the rotating six are heard one at a time on the day 72 spoken exit ask (on the exit cards, days 72 to 75), not on these cards. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 | Card (a label of one to three words, read aloud) | Chart place (teacher sheet only) |
 |---|---|

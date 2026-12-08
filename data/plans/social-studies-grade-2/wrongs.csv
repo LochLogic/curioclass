@@ -33,7 +33,7 @@ s01-X6c,Points to the classroom in the picture.,,,J,takes the place shown for th
 s01-X6c,Says it was made in the library.,,,M,names a place that is not printed
 s01-X7,The check token is on both statements.,,,F,treats everything printed as checkable
 s01-X7b,It cannot help because it has an opinion on it.,,,L,throws out the card because of the opinion
-s01-X8,The label that says where it is kept is circled.,,,E,takes the keeper for the maker
+s01-X8,A name that is not on the card is written.,,,M,guesses a maker that is not printed
 s01-X8b,The check token is on both statements.,,,F,treats everything printed as checkable
 s01-X8c,Points to the room in the picture.,,,J,takes the place shown for the place made
 s01-X8c,Says it was made in a library.,,,M,names a place that is not printed
@@ -49,16 +49,16 @@ s01-X12,North America is written at the country arrow.,,,H,takes the continent f
 s01-X12,Brazil is written at the country arrow.,,,H,takes a word from another continent for a country on this one
 s01-X12,Amazon River is written at the river arrow.,,,H,takes a river from another continent for one on this one
 s01-X12b,The triangles are the river.,,,A,reads one symbol as another feature
-s01-X13,No mark is added.,,,O,leaves the graph unmatched to the counts
-s01-X13,Four marks are added.,,,O,marks that do not match the counts
+s01-X13,The same symbol is drawn for bench and tree in the key.,,,P,a key that cannot tell features apart
+s01-X13,The bench symbol is drawn on trees or in a row along the top.,,,I,positions not seen
 s01-X13b,Any order is fine.,,,I,treats the map as decoration
 s01-X14,The title is circled.,,,P,misses that a key is what is missing
 s01-X14,The compass rose is circled.,,,P,misses that a key is what is missing
 s01-X14,The scale bar is circled.,,,P,misses that a key is what is missing
-s01-X14b,The prettiest map helps with every job.,,,N,"chooses by looks, not by the job"
+s01-X14b,It shows everything in the zoo.,,,,takes the map to leave nothing out; record not yet seen
 s01-X16,7 paces.,,,C,counts one length and ignores the label
 s01-X16,9 paces.,,,C,adds the two lengths to seven
-s01-X16b,Points to the keeper's label.,,,E,takes the keeper for the maker
+s01-X16b,Points to the park's name.,,,J,takes the place shown for the maker
 s01-X16c,Points to the park.,,,J,takes the place shown for the place made
 s01-E1,It tells me what the circle means.,,,A,gives the title the key's job
 s01-E2,The key tells me which way is north.,,,A,gives the key the rose's job
@@ -76,14 +76,14 @@ s01-E12,Nothing; it is just right.,,,G,takes a flat map as keeping everything th
 s01-E13,A picture of a room with no key or rose.,,,P,a decorated picture without working parts
 s01-E13,Features set in any order that looks nice.,,,I,feature positions that were not seen
 s01-E14,Equal rows of marks for unequal counts.,,,O,marks that do not match the counts
-s01-E15,Points to the archive that holds it.,,,E,takes the keeper for the maker
+s01-E15,"Vermont map: the teacher, who brought the card.",,,E,takes the keeper for the maker
 s01-E16,Says a year that is not printed.,,,M,guesses a date
 s01-E17,"Says Vermont, because the map shows Vermont.",,,J,takes the place shown for the place made
 s01-E18,Both are facts because they are printed.,,,F,treats everything printed as checkable
 s01-E19,None of it is usable because of the opinion.,,,L,throws out the whole source for one opinion
 s01-E20,It shows that everyone thinks the garden is the nicest.,,,F,treats an opinion as something the map can establish
 s01-X10c,It keeps everything the globe does.,,,G,takes a flat map as keeping everything
-s01-X10c,It keeps all the sizes right.,,,x,takes the Mercator map for the map that keeps sizes
+s01-X10c,It keeps all the sizes right.,,,G,takes the Mercator map as keeping what a flat map cannot
 s01-X8d,Says it was made a long time ago.,,,M,guesses a date that is not printed
 s01-E21,I think the prettiest map is best for every job.,,,N,"chooses by looks, not by the job"
 s01-E22,North is the top of the card.,,,B,uses the card instead of the rose
@@ -203,7 +203,7 @@ s03-X30,The pink sunset is circled.,,,B,a view taken for a reason
 s03-X30b,It is a field.,,,P,names the thing and not what it did
 s03-X31,The bridge is circled.,,,A,changing the land taken for adapting
 s03-X31b,It only adapted.,,,A,only one of the two
-s03-X32,The oats field is circled.,,,C,a farm taken to need nothing from elsewhere
+s03-X32,Hill Farm gets oats from near and nothing from far away.,,,C,a farm taken to need nothing from elsewhere
 s03-X32b,"None of it, it is all from near.",,,C,all of it taken to come from near
 s03-X33,The wet library floor is circled.,,,D,"damage only, no effect on a person"
 s03-X33b,The bridge is broken.,,,D,"names the damaged thing, not a person"
@@ -213,14 +213,14 @@ s03-X35,The third line is circled.,,,K,a line on a nearby topic
 s03-X35b,How many voted for it.,,,E,a choice taken for an outcome
 s03-X36,No picture is circled.,,,,a record of what happened with no wrong answer; a child with no circle is not yet seen
 s03-X36b,We already voted.,,,E,the vote taken for the outcome
-s03-X37,The line ends at the baker.,,,O,a resource joined to the wrong job
-s03-X37b,The stonecutter is pointed to.,,,O,a resource joined to the wrong job
-s03-X37c,The baker.,,,O,a resource joined to the wrong job
+s03-X37,The line ends at the baker.,,,,a resource joined to the wrong job; record not yet seen
+s03-X37b,The stonecutter is pointed to.,,,,a resource joined to the wrong job; record not yet seen
+s03-X37c,The baker.,,,,a resource joined to the wrong job; record not yet seen
 s03-X37d,They all make baskets.,,,F,a place taken to decide every job
 s03-X38,The wire is circled.,,,G,renewable taken to mean it cannot run out
 s03-X38b,"Yes, new metal was dug out of the ground.",,,L,reuse taken for new ore
 s03-X38c,"Yes, the dock made new fuel.",,,N,refilling taken for making
-s03-X39,The orchard is circled.,,,M,a near stage taken for the far one
+s03-X39,G is under the pressing plant and B is under the shop.,,,,a maker and a seller taken for the grower and the buyer; record not yet seen
 s03-X39b,"The orchard makes it all, in town.",,,C,everything taken to be made in one place
 s03-X40,A box is drawn round the repairs.,,,H,a service taken for a good
 s03-X40b,The cloth is pointed to.,,,H,a good taken for a service
@@ -229,17 +229,17 @@ s03-X41,The smoker is circled.,,,J,a tool taken for the learning
 s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
-s03-X43,"I think they should adapt because I like walking.",,,A,a reason not from the card
+s03-X43,I think they should adapt because I like walking.,,,K,"a liking, not the card"
 s03-X43b,Change is circled.,,,A,adapting taken for changing the land
 s03-X43c,Change is circled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
 s03-X45,The rainbow is circled.,,,B,a view taken for a reason
 s03-X45b,It is a wall.,,,P,names the thing and not what it did
-s03-X45c,The milk jug arrow is circled.,,,C,direction and distance mixed up
+s03-X45c,The milk jug arrow is pointed to.,,,C,direction and distance mixed up
 s03-X45d,"It worked for everyone, because we voted.",,,E,"the vote taken for the outcome, or one slip taken for everyone"
-s03-X45e,The coal pile is circled.,,,G,renewable taken to mean it cannot run out
-s03-X45f,The loom is circled.,,,J,a tool taken for the learning
-s03-X45g,The first claim is circled.,,,K,a liking taken for evidence
+s03-X45e,The coal pile is pointed to.,,,G,renewable taken to mean it cannot run out
+s03-X45f,The loom is pointed to.,,,J,a tool taken for the learning
+s03-X45g,The first claim is pointed to.,,,K,a liking taken for evidence
 s03-X45h,Nothing.,,,,no letter in the register; tag the day 44 letter that was repaired
 s03-E1,Because it is pretty.,,,B,a view taken for a reason
 s03-E2,They dig the bay deeper.,,,,a change to the land given for a change in travel; no letter
@@ -346,7 +346,7 @@ s03-K41-2,Equipment.,,,J,a learned skill taken for equipment
 s03-F41-1,"Yes, the machine knows how.",,,J,a tool taken to hold the knowing
 s03-P41-5,A tractor in the first box.,,,J,a tool put where the learning goes
 s04-X48,A box is drawn round the whole crop.,,,A,a continent-sized area taken for the country
-s04-X48b,The dashed border line is circled.,,,B,a border line taken for a river; the key was not read
+s04-X48b,The political map shows more colors.,,,B,color taken for the key
 s04-X48c,A country.,,,A,a continent taken for a country
 s04-X48d,Points to the map with more colors.,,,B,color taken for the key
 s04-X49,Trail Club is circled.,,,C,a flag and members taken for a country
@@ -370,7 +370,7 @@ s04-X53d,The shop made it.,,,I,the seller taken for the maker
 s04-X54,The poster is circled.,,,J,the least wanted taken for the best other thing
 s04-X54,All three are circled.,,,J,everything wanted taken for the one given up
 s04-X54b,They are one country now.,,,L,a shared rule taken for a union
-s04-X55,The screws are circled.,,,G,the object taken for the only thing traded
+s04-X55,The workshop pays a technician in another country because it needs screws.,,,G,the object taken for the only thing traded
 s04-X55b,Points to the card that says everyone knows.,,,K,an unsupported saying taken for a source
 s04-X55c,Screws.,,,G,the object taken for what the payment buys
 s04-X57,OUT is circled.,,,O,the direction reversed
@@ -392,11 +392,12 @@ s04-E12,You cannot pay for work from another country.,,,G,only objects thought t
 s04-E13,The arrow starts in the United States.,,,H,where it is sold taken for where it was made
 s04-E14,The arrow runs from Peru to the United States.,,,O,the direction reversed
 s04-E15,The pump.,,,O,in and out reversed
-s04-E16,The cap.,,,O,in and out reversed
+s04-E16,"The cap, also circled for comes in.",,,O,in and out mixed: one good circled for both
 s04-E17,The cap comes from Peru.,,,R,a place name taken for the link
 s04-E18,The shop in the United States made it.,,,I,the seller taken for the maker
 s04-E19,I like trade.,,,K,a liking taken for a reason
 s04-E20,I just know it.,,,K,a say-so taken for a source
+s04-E20,Source Card D shows a cap.,,,K,a card that does not show the reason in the claim
 s04-E21,A farmer in Peru made it.,,,P,a missing maker guessed
 s04-F48-1,Yes.,,,A,Africa taken for a country
 s04-F49-1,Yes.,,,C,a flag taken for enough
@@ -452,7 +453,7 @@ s05-X60b,Smith chose it.,,,C,imposed work called chosen
 s05-X61,Chosen is circled.,,,C,a forced move called chosen
 s05-X61b,The Seminole Nation is gone.,,,M,a living nation treated as past
 s05-X62,The arrows run from Luxembourg back to Syria.,,,I,the route reversed
-s05-X62,An arrow runs from Syria to Luxembourg only.,,,I,the middle stop missed
+s05-X62,An arrow runs from Syria to Luxembourg only.,,,I,the middle stop in Jordan missed; record not yet seen
 s05-X62b,They went to see Luxembourg.,,,A,a reason the card does not give
 s05-X62b,They chose to go.,,,C,unsafe staying called a choice
 s05-X63,Native is circled.,,,D,an arrival from abroad called Native
@@ -464,10 +465,10 @@ s05-X65,A boat is circled.,,,E,travel in place of what she wanted
 s05-X65,A hat is circled.,,,K,a choice with no line of the card
 s05-X65b,He came by plane.,,,E,travel in place of what he hopes
 s05-X65b,The same as Anna.,,,L,two different hopes taken for one feeling
+s05-X65c,The A is at 1991.,,,K,the telling year in place of the card's line
 s05-X66,Lin's wish is circled.,,,N,being held taken for part of choosing
-s05-X66b,Lin chose to be held.,,,N,being held taken for part of choosing
 s05-X66b,Lin came by ship and she came by plane.,,,E,travel in place of hopes
-s05-X67,Crowded ships is circled.,,,L,two tellers taken for one
+s05-X67,Crowded ships is circled.,,,K,a choice with no line of the card
 s05-X67b,She expected the city to be beautiful and clean.,,,L,the other teller statement
 s05-X67b,She came by plane.,,,E,travel in place of what she said
 s05-X67c,"Ships then, planes now.",,,E,travel in place of hopes
@@ -481,40 +482,39 @@ s05-X69,One is circled.,,,G,independent tellers not yet met
 s05-X69b,Both are true because I like them.,,,H,a liking taken for a fact
 s05-X71,Three is circled.,,,G,a copy counted as a teller
 s05-X71b,It is the prettiest.,,,H,an opinion taken for a checkable part
-s05-E1,"They traveled, so they must have been free to stay.",,,C,infers free choice from travel alone
-s05-E2,Chosen is pointed to.,,,C,a forced move called chosen
-s05-E3,A ship took them.,,,K,no line of the account named
-s05-E3,I think so.,,,K,no line of the account named
-s05-E4,They wanted to go.,,,C,a forced move called chosen
-s05-E5,An arrow runs from Boston to Europe.,,,I,the route reversed
-s05-E5,An arrow runs from Europe to Hamburg only.,,,I,the ocean crossing and Boston left out
-s05-E6,They flew.,,,K,a way the account does not give
-s05-E7,To find gold.,,,A,a reason the account does not give
-s05-E7,Everyone moves for work.,,,A,one reason taken for all
-s05-E8,Everyone moves for work.,,,A,one reason taken for all
-s05-E9,Seeing new sights is pointed to.,,,K,chosen with no line of the account
-s05-E10,I think so.,,,K,no line of the account named
-s05-E11,The card does not say.,,,K,the maker not read off the card
-s05-E12,"Father met them, so they sailed.",,,B,the chain runs backward
-s05-E13,The Ned card is pointed to.,,,P,a visitor counted as an immigrant
-s05-E13,The Cleo card is pointed to.,,,P,a person born here counted as an immigrant
-s05-E14,The Cleo card is pointed to.,,,P,a person born here counted as an immigrant
-s05-E14,The Ned card is pointed to.,,,P,a visitor counted as an immigrant
-s05-E15,The Mary Antin card is pointed to.,,,D,an arrival from abroad taken for a nation that was here first
-s05-E16,The Tao card is pointed to.,,,J,a chosen arrival taken for a forced one
+s05-E1,They were free to stay is circled.,,,C,a choice the account does not give
+s05-E2,Could stay is circled for the Family Card.,,,C,a forced move called chosen
+s05-E3,The line about the ship is boxed.,,,K,a line that does not answer
+s05-E3,No line is boxed.,,,K,no line of the account named
+s05-E4,"Nothing is circled, and they wanted to go is written beside the card.",,,C,a forced move called chosen
+s05-E5,The pencil line runs from Boston to Europe.,,,I,the route reversed
+s05-E5,The pencil line runs from Europe to Hamburg only.,,,I,the ocean crossing and Boston left out
+s05-E6,By plane is circled.,,,K,a way the account does not give
+s05-E7,To find gold is circled.,,,A,a reason the account does not give
+s05-E7,Everyone moves for work is circled.,,,A,one reason taken for all
+s05-E8,Everyone moves for work is circled.,,,A,one reason taken for all
+s05-E9,Seeing new sights is circled.,,,K,chosen with no line of the account
+s05-E10,No line is underlined.,,,K,no line of the account named
+s05-E11,The card does not say is circled.,,,K,the maker not read off the card
+s05-E12,Father met them is in the first box and sailing in the second.,,,B,the chain runs backward
+s05-E13,I is written on the Ned card.,,,P,a visitor counted as an immigrant
+s05-E13,I is written on the Cleo card.,,,P,a person born here counted as an immigrant
+s05-E14,I is written on the Cleo card.,,,P,a person born here counted as an immigrant
+s05-E14,I is written on the Ned card.,,,P,a visitor counted as an immigrant
+s05-E15,H is written on the Mary Antin card.,,,D,an arrival from abroad taken for a nation that was here first
+s05-E16,F is written on the Tao card.,,,J,a chosen arrival taken for a forced one
 s05-E17,Everyone freely came.,,,J,forced arrival and prior nations erased
-s05-E18,She came by ship.,,,E,travel in place of what she wanted
-s05-E19,She came by plane.,,,E,travel in place of what she wanted; the card does not say how she traveled
+s05-E18,To ride on a ship is circled.,,,E,travel in place of what she wanted
+s05-E19,A plane ride is circled.,,,E,travel in place of what she wanted; the card does not say how she traveled
 s05-E20,They felt the same.,,,L,two tellers taken for one feeling
 s05-E20,"Ships then, planes now.",,,E,travel in place of wants
-s05-E21,Mary felt excited is pointed to.,,,K,a detail only one card says
-s05-E22,Father met them in Boston is pointed to.,,,K,a shared detail taken for the extra
-s05-E23,Yes is pointed to.,,,G,a retelling taken for a second witness
-s05-E23,Antin B lied.,,,F,leaving out taken for lying
-s05-E24,The dock worker on D.,,,G,treats an invented account as a real witness
-s05-E25,Jo and the child who copied Jo.,,,G,a copy counted as a second teller
-s05-E26,Three tellers wrote them.,,,G,copies counted as witnesses
-s05-E26,Two tellers wrote them.,,,G,copies counted as witnesses
+s05-E21,Mary felt excited is circled.,,,K,a detail only one card says
+s05-E22,They sailed on a ship is written.,,,K,a shared detail taken for the extra
+s05-E23,Yes is circled.,,,G,a retelling taken for a second witness
+s05-E24,D is circled.,,,G,treats an invented account as a real witness
+s05-E25,Jo and the child who copied Jo are circled.,,,G,a copy counted as a second teller
+s05-E26,Three is circled.,,,G,copies counted as witnesses
+s05-E26,Two is circled.,,,G,copies counted as witnesses
 s05-P58-1,She left North America and arrived in Europe.,,,I,the route reversed
 s05-P58-2,Everyone moves for work.,,,A,one reason treated as the only reason
 s05-P58-2,"Juno moved for a better life, because I think so.",,,K,no line of the card named
@@ -639,8 +639,8 @@ s06-X77b,The folktale came in her bag.,,,A,only things in a bag taken to travel
 s06-X77b,The neighbors already knew it before she came.,,,H,a claim the card does not support
 s06-X77c,The folktale is better than the cooking.,,,K,one practice ranked above another
 s06-X77c,Only the cook has culture; the neighbor just lives there.,,,M,culture seen only in the newcomer
-s06-X78,The token is on card 1.,,,L,the nation passed over; its present-day work not seen
-s06-X78,The token is on card 2.,,,L,the nation passed over; its present-day work not seen
+s06-X78,The token is on card 1.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
+s06-X78,The token is on card 2.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
 s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything chosen
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
@@ -663,7 +663,7 @@ s06-E4,No line for when and nothing written.,,,B,the topic when not covered
 s06-E5,Where are you from? That is all.,,,B,one question taken to cover all four topics
 s06-E6,A question about something the teller did not say.,,,D,a follow-up that does not follow the teller's words
 s06-E6,No follow-up question recorded.,,,D,no follow-up asked
-s06-E7,The later date is pointed to.,,,J,events put in the wrong order by date
+s06-E7,The later date is placed first on the strip.,,,J,events put in the wrong order by date
 s06-E7,An event is placed after a later one.,,,J,events put in the wrong order by date
 s06-E8,What is your favorite color?,,,D,a question that does not ask about the source or the move
 s06-E8,Why do people like poems?,,,D,a question that does not ask about the source or the move
@@ -671,13 +671,13 @@ s06-E9,P shows what the children said.,,,I,more taken from the photograph than i
 s06-E9,M tells how everyone in the family felt.,,,I,more taken from the memory than it says
 s06-E10,P proves the children spoke English.,,,I,spoken language taken from a photograph
 s06-E10,It can tell us everything.,,,I,no limit of the source named
-s06-E11,The store.,,,A,a place named instead of a part of culture
+s06-E11,The mill.,,,A,a place named instead of a part of culture
 s06-E11,A suitcase.,,,A,an object named instead of a part of culture
-s06-E12,The store.,,,A,a place named instead of a part of culture
+s06-E12,The mill.,,,A,a place named instead of a part of culture
 s06-E12,A bag or a trunk.,,,A,an object named instead of a part of culture
 s06-E13,A bag and a trunk.,,,A,only objects counted as what people bring
 s06-E14,They did not change.,,,F,one-sided change; the newcomers seen as unchanged
-s06-E15,The place did not change.,,,F,only the newcomers taken to change
+s06-E15,They brought nothing.,,,F,the town taken to gain nothing from the newcomers
 s06-E16,Newcomers only learn from the town and add nothing.,,,F,one-sided change; newcomers seen as adding nothing
 s06-E17,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-E17,Only the newcomers have culture.,,,M,culture seen only in the newcomers
@@ -730,7 +730,7 @@ s07-X85b,A river is always wavy.,,,G,the key ignored; a looks-like meaning used
 s07-X85c,I just wrote it.,,,H,no source named for the fact
 s07-X86,The token is on the chair.,,,I,the made thing taken for the resource
 s07-X86b,The chair is the resource.,,,I,the made thing taken for the resource
-s07-X87,The token is on everyone.,,,E,one example taken for everyone
+s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
 s07-X88,The token is on the first card.,,,D,a fact taken for a claim
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
@@ -744,14 +744,14 @@ s07-X90c,One fact only.,,,D,one fact given for two
 s07-X90d,I watched Mo's screen.,,,F,watching taken for making a digital entry
 s07-X91,The token is on the paper color question.,,,H,a question that does not ask where a fact came from
 s07-X91,The token is on the talk length question.,,,H,a question that does not ask where a fact came from
-s07-X91b,It asks about the paper.,,,H,attribution not seen as the reason
+s07-X91b,It makes the report longer.,,,H,attribution not seen as the reason
 s07-X93,The token is on the flower picture.,,,B,chosen because it is the nicest picture
 s07-X93b,People grow pears.,,,D,one fact given as a claim
 s07-E1,The fact is about the animals I like.,,,C,a report of animals only
 s07-E2,The fact names a bowl as the resource.,,,I,a made thing taken for the resource
 s07-E3,Everyone there does this.,,,E,one practice taken for everyone
 s07-E4,The fact has no source named.,,,H,attribution missing
-s07-E5,A symbol is chosen because it looks like water.,,,G,the key ignored
+s07-E5,Water is drawn with a mark that is not in the key.,,,G,the key ignored
 s07-E6,Only the title is underlined.,,,A,a title taken for a fact; the place named with no link to the questions
 s07-E7,A fish fact is matched to the land and water card.,,,A,the supporting question not linked to the fact
 s07-E8,A fish fact is matched to the people today card.,,,A,the supporting question not linked to the fact
@@ -759,11 +759,11 @@ s07-E9,Both answers are Iceland.,,,A,the place named with no link to the big que
 s07-E10,Postcard P is circled for the picture.,,,B,chosen for color or picture
 s07-E11,The picture is pointed to.,,,B,a picture taken for the maker
 s07-E12,The colors are circled.,,,B,a color taken for a helping part
-s07-E13,The mountain line is underlined.,,,B,"an irrelevant fact, chosen from the wrong source"
-s07-E14,A country title is pointed to.,,,D,a topic title taken for a claim
+s07-E13,The mountain line is underlined.,,,B,an irrelevant fact
+s07-E14,The My claim line holds only the country's name.,,,D,a topic title taken for a claim
 s07-E15,One fact is pointed to.,,,D,one fact for two
 s07-E16,I just wrote it.,,,H,attribution missing
-s07-E17,My country is the best.,,,D,a ranking in place of an answer backed by facts
+s07-E17,"Only the facts are said, with no claim.",,,D,facts said with no claim
 s07-E18,The page says there is a river.,,,D,the fact repeated with no link to the claim
 s07-E19,I watched Mo's screen.,,,F,watching another child taken for a digital entry
 s07-X88,The token is on card 1.,,,D,a fact taken for a claim

@@ -13,7 +13,7 @@ Three days, 6 to 8, of about 35 minutes. Day 6 teaches the three questions on a 
 
 ## How the days run
 
-Day 6: a repair for day 5, the three questions, pairs sorting six credit cards, and the exit. Day 7: a warm-up on a fresh card, fact and opinion, pairs placing tokens, and the exit. Day 8: two repairs, source two cards in pairs, the question board, and the exit. Each exit has a mark and a spoken part from the day's rotating six.
+Day 6: a repair for day 5, the three questions, pairs sorting six credit cards, and the exit. Day 7: a warm-up on a fresh card, fact and opinion, pairs checking statements against a picture, and the exit. Day 8: two repairs, source two cards in pairs, the question board, and the exit. Each exit has a mark and a spoken part from the day's rotating six.
 
 ## The ideas, at an adult's level
 

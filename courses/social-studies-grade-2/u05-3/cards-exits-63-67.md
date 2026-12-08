@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 63 to 67
 
-Reserved: print each only on the exit of its day. The key is on the teacher's sheet only and is never printed on a child's card. One judged paper row on each quarter page; the other asks are spoken and heard from the rotating six. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Reserved: print each only on the exit of its day. The key is on the teacher's sheet only and is never printed on a child's card. One judged paper row on each quarter page, two on day 65's (Mark 1, s05-X65, and Mark 2, s05-X65c); the other asks are spoken and heard from the rotating six. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 ## Day 63 exit card: Wei Card
 
@@ -30,7 +30,8 @@ Credit: "Anna Zagar Klarich, interview EI-89, 12 September 1991, Ellis Island Or
 **Cookie Card:** "Anna remembers being so hungry for cookies that she took four big cookies the next morning. Her mother told her not to be embarrassed and to eat all she wanted."
 **Line:** "Anna came to America in 1920."
 **Timeline:** a strip from 1900 to 2000 with a tick every 20 years.
-**Mark:** Circle what Anna wanted in her memory: cookies, a hat, a boat. Then put an A on the timeline at the year she came.
+**Mark 1:** Circle what Anna wanted in her memory: cookies, a hat, a boat.
+**Mark 2:** Put an A on the timeline at the year she came.
 **Newcomer Card (invented for practice):** "Zeb is new in town. Zeb asks a cousin, 'Could we play together after school? I'd like that.'"
 **Spoken, the six one at a time:** "On the Newcomer Card, what do you think Zeb hopes will happen with the cousin?"
 
@@ -48,3 +49,5 @@ Credit: Catherine Hannon English, interview EI-116a, 17 November 1991, and Rahaf
 **Paragraph 2:** "In 2018 Rahaf said that if Syria were safer she would probably go back to visit, but not to live there again."
 **Mark:** Circle what Catherine pictured before she reached New York: clean streets, crowded ships, or a farm.
 **Spoken, the six one at a time (two asks):** "Say what Rahaf said in her 2018 interview about going back to Syria." And: "Say one way that what Catherine expected and what Rahaf said are alike or different."
+
+<!-- keyread: choices s05-X66 s05-X67b (each answer is a line children choose among or quote; nothing marks it) -->

@@ -194,8 +194,8 @@ built; facts on land and water, resources and work, and people today; one custom
 community; a claim backed by two facts from named sources; a short report with a map, presented.
 
 Order: the question, the choice and the supporting questions (days 82 and 83), sources (84), three gathering days by
-supporting question (85 to 87), the claim (88), drafting, finishing and presenting (89 to 91). Days 89 and 90 add a digital version of the claim and its
-  two facts, made in a rotation with an adult on the class's one shared device (no account, network or upload), so D4.3's digital
+supporting question (85 to 87), the claim (88), drafting, finishing and presenting (89 to 91). Days 89 to 91 add a digital version of the claim and its
+  two facts, made in a rotation (seven children on day 89, nine on day 90, the rest at their day 91 showing) with an adult on the class's one shared device (no account, network or upload), so D4.3's digital
   part is taught; the printed report is the paper path.
 
 - Assessment: day 92, the report scored (physical features, resources and people; a claim with two facts from named

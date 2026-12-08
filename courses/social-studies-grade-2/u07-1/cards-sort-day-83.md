@@ -16,8 +16,8 @@ Helps:
 
 Does not help:
 - "How many steps are in our hall?"
-- "Which crayon is the longest?"
 - "How many clocks are in the library?"
+- "Which door leads to the gym?"
 
 <!-- TEACHER-ONLY BLOCK: begins -->
 

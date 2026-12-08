@@ -16,7 +16,7 @@ Seven large picture cards for a wall chart, kept up through day 81. Each card ha
 | music | music: sounds people make for others | a person with a flute and a small drum |
 | beliefs | beliefs: what people hold to be important | two neighbors carrying a box together |
 | holidays | holidays: days many people keep together | a wall calendar with one day circled |
-| art | art: pictures and made things | a chalk drawing on a sidewalk |
+| art | art: pictures, poems and made things | a chalk drawing on a sidewalk |
 | ways of dress | ways of dress: what people wear | rain hats and sun hats on hooks |
 
 **Teacher note:** Beliefs is a word on a card with one non-religious example. No child names a belief, and no religious observance, costume or tasting goes with this chart. A culture is what people make, do and share (review of unit 4), and people who share one still differ.

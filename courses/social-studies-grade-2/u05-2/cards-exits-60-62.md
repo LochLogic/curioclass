@@ -23,12 +23,14 @@ Credit line: "Seminole Nation of Oklahoma, Our Story page, and National Park Ser
 **Card line:** "Officers of the United States government told Seminole families to leave their homes in the Southeast, and the families were made to go west. The Seminole Nation of Oklahoma tells this history on its own website today."
 **Picture:** A homeland map with an arrow west. No people shown.
 **Mark:** Circle chosen or forced.
-**Spoken, the six one at a time, after every child has marked:** "Who tells this history today? Is the Seminole Nation gone, or here today?"
+**Spoken, the six one at a time, after every child has marked:** "The Seminole Nation of Oklahoma tells this history on its own website today. Is the Seminole Nation gone, or here today?"
 
 ## Day 62 exit card: Route Card
 
 Printed: "Invented for practice. Made by Curio Class in 2026. This is a model of a family's flight, not a record of a real family."
 **Card line:** "War made staying unsafe. A family fled Syria to Jordan, then flew to Luxembourg."
 **Picture:** The world map with Syria, Jordan and Luxembourg marked and labeled, nothing else drawn.
-**Mark:** On the world map, draw the route.
+**Mark:** On the world map, draw arrows for the route, from where the family started to where it ended.
 **Spoken, the six one at a time:** "On the Route Card, say why the family left Syria."
+
+<!-- keyread: choices s05-X60 (each answer is a line children choose among or quote; nothing marks it) -->

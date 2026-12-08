@@ -14,7 +14,7 @@ Every invented card prints "invented for practice" in small letters. Reserved: p
 **Card 1 (paper):** Memory: "I came in 2013. The bike lane opened in 2019. I do not know when the skate park opened." A strip with 2013, 2019 and a box marked "I do not know when", and three cards: arrival, bike lane, skate park. **Mark:** Put the skate park card where it belongs.
 **Card 2 (spoken):** Memory: "I opened my shop in 2021. The clock was fixed in 2017." Two cards, shop and clock. **Ask:** Say which card comes first on the strip.
 **Card 3 (spoken):** Memory: "I started at the school in 2020. The pie contest began in 2023." **Ask:** Say one thing this memory cannot tell us.
-**Card 4 (spoken, heard from the other three of the six):** "Lio saw a banner fall from the roof of the hall. Lio told Kay, and Kay wrote a note about it. Another note copies Kay's note." **Ask:** Say how many people saw the banner fall. Key: one, Lio.
+**Card 4 (spoken, heard from the other three of the six):** "Lio saw a banner fall from the roof of the hall. Lio told Kay, and Kay wrote a note about it. Another note copies Kay's note." **Ask:** Say how many people saw the banner fall.
 
 ## Day 77 exit cards
 

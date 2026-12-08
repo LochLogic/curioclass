@@ -17,7 +17,7 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## Group 2: two country cards (invented)
 
-**Country Wen:** A library and a lighthouse. The group matches the library and the lighthouse each to the picture of what it is for. The king opens the harvest fair and a council plans the roads.
+**Country Wen:** A library and a lighthouse. The group matches the library and the lighthouse each to the picture of what it is for. The king's job passes in his family. The king opens the harvest fair, and a council the king picks plans the roads.
 **Country Oba:** Voters mark ballots for a leader. The group sorts Oba under voting and Wen under not voting.
 
 ## Group 3: three model labels
@@ -30,4 +30,4 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## Key (teacher)
 
-Group 1: the island is one country; the chain has four different people, the farmer the maker. Group 2: the library so people can read and borrow books, the lighthouse so ships can find the coast safely, the council runs the government; Oba under voting, Wen not. Group 3: kettle Ghana to Spain, mat Chile to Japan, service Brazil to Canada; the service is the song-writing. Group 4: a reason, the named card, the maker, and the date unknown.
+Group 1: the island is one country; the chain has four different people, the farmer the maker. Group 2: the library so people can read and borrow books, the lighthouse so ships can find the coast safely, the council runs the government; Oba under voting, Wen not (the king's job passes in the family and the king picks the council). Group 3: kettle Ghana to Spain, mat Chile to Japan, service Brazil to Canada; the service is the song-writing. Group 4: a reason, the named card, the maker, and the date unknown.

@@ -11,8 +11,8 @@ Fresh invented cards, printed "invented for practice", one small group or the wh
 
 ## Day 83 and 84: A (a question that helps)
 
-- Day 83 pair: "Where do people get food?" beside "How many chairs are in the gym?" Say which helps and "helps because ___".
-- Day 84 fresh Japan cards: "How do people get from one island to another?" beside "Which pencil is the longest?"
+- Day 83 pair: "What do people build houses from?" beside "How many doors are in the hall?" Say which helps and "helps because ___".
+- Day 84 fresh Japan cards: "How do people get from one island to another?" beside "How many cubbies are in our room?" Say which helps and how.
 
 ## Day 85: B (choose by maker and helping part)
 

@@ -1,0 +1,20 @@
+STATUS: PASS
+RIPPLE: yes (day 70 page: error letters in its day 71 grouping; see "For the lower layers")
+
+Small-change read of 5.4 against its own diff and the s05 diff. As the job asked, I read in full blank-response-page.md, blank-response-strip.md and day 70's response-page notes, along with key-assessment.md, packet-assessment.md and u05-4.md. The old blank-answer-strip is gone. The packet, the key's "where each mark is" note and d070.md's print line all name blank-response-strip. Its rows match the strip asks: E2, E7/E8, E9, E21, E22 (now a write-in row), E23, E24. The response page holds exactly E1, E6, E11, E18 and E19 (now unnumbered), which matches the packet's and the key's lists. E9, E21 and E23 now name the answer strip in both packet and key. E10 now accepts any Antin A line that shows joining Father, and the packet's Antin A text holds all three lines quoted. E22 now asks the child to write "they waited three years" against "they sailed on a ship". Antin B has the ship and not the wait, so the key is right, and it matches the new s05 item 7 sample ("Only A says they waited three years"). The s05 day 62 change does not touch 5.4. No hard fault.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| docs/courses/social-studies-grade-2/s05.md:58 | SOFT (for the layer above) | s05 item 7 says "each part circled on the answer strip or the clock practice card", but E22 is now a written phrase and E26 is on the student page. s05's Administration ("a short written or drawn line") still covers it, and content and scoring agree. | Owner's call: s05 item 7 could say "circled or written" |
+| docs/courses/social-studies-grade-2/u05-4.md:94 | SOFT | "By hand: ... writing letters" does not name E22's written phrase | Optional: "writing letters and a short phrase" |
+| courses/social-studies-grade-2/u05-4/blank-response-strip.md:14 | SOFT | Column head "Circle" over a write-in row (the strip's instruction line does say "or write on the line") | Optional: head "Circle or write" |
+| courses/social-studies-grade-2/u05-4/packet-assessment.md:10 | SOFT | "Plain black line drawing on white." printed twice; not in this diff | Drop one |
+
+## For the lower layers (for the lead)
+
+- courses/social-studies-grade-2/u05-4/d070.md:51 and :78: the day 71 groups name error "O", which is not a letter in s05's register (A to N, P). The groups also differ from u05-4.md day 71 (items 1 and 4: C, K, B, N; items 5 and 6: J, E, L, D, M; item 7: F, G, H). Line 78 leaves out M and H, and line 51 leaves out N.
+- d070.md:35: "[[s05-E11]] and [[s05-E12]] (page)" puts both under one "page", but E11 is on the response page and E12 on the student page. It is clear from the materials, but naming each would help.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-2:5.4": {"courses/social-studies-grade-2/u05-4/blank-both-say-chart.md": "d030afad04d5cb8b", "courses/social-studies-grade-2/u05-4/blank-response-page.md": "8656458a1e8cad14", "courses/social-studies-grade-2/u05-4/blank-response-strip.md": "99bf49f5057d68c3", "courses/social-studies-grade-2/u05-4/blank-self-check-strip.md": "cc00fa79472446a7", "courses/social-studies-grade-2/u05-4/blank-written-moves.md": "2e6effcc472f5fe9", "courses/social-studies-grade-2/u05-4/cards-day-68.md": "4af030bf0e0d9b06", "courses/social-studies-grade-2/u05-4/cards-day-69.md": "455049dd648b1fb7", "courses/social-studies-grade-2/u05-4/cards-exits-68-71.md": "be3cf3dd1b435672", "courses/social-studies-grade-2/u05-4/cards-fresh-tasks-day-71.md": "90b58c22f9fed8d9", "courses/social-studies-grade-2/u05-4/cards-repairs-day-69.md": "16adfd530e59b62b", "courses/social-studies-grade-2/u05-4/key-assessment.md": "a3fc1aa3e0f0a6f3", "courses/social-studies-grade-2/u05-4/key-exits-68-71.md": "05de6731d9a9c925", "courses/social-studies-grade-2/u05-4/opener.md": "a025916ae288c510", "courses/social-studies-grade-2/u05-4/packet-assessment.md": "6d3492428316b2c0", "docs/courses/social-studies-grade-2/u05-4.md": "9410dbe86839b51d"}} -->

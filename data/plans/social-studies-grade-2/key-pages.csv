@@ -1,0 +1,40 @@
+page,items
+u01-1/key-exits-1-2.md,s01-X1 s01-X1b s01-X1c s01-X2 s01-X2b
+u01-1/key-exits-3-5.md,s01-X3 s01-X3b s01-X4 s01-X4b s01-X5 s01-X5b s01-X5c
+u01-2/key-exits-6-8.md,s01-X6 s01-X6b s01-X6c s01-X7 s01-X7b s01-X8 s01-X8b s01-X8c s01-X8d
+u01-3/key-exits-9-12.md,s01-X9 s01-X9b s01-X10 s01-X10b s01-X10c s01-X11 s01-X11b s01-X12 s01-X12b
+u01-4/key-exits-13-14-16.md,s01-X13 s01-X13b s01-X14 s01-X14b s01-X16 s01-X16b s01-X16c
+u01-4/key-assessment.md,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8 s01-E9 s01-E10 s01-E11 s01-E12 s01-E13 s01-E14 s01-E15 s01-E16 s01-E17 s01-E18 s01-E19 s01-E20 s01-E21 s01-E22
+u02-1/key-exits-17-20.md,s02-X17 s02-X17b s02-X17c s02-X17d s02-X17e s02-X18 s02-X18b s02-X18c s02-X18d s02-X18e s02-X19 s02-X19b s02-X19c s02-X20 s02-X20c s02-X20d s02-X20e s02-X20f
+u02-2/key-exits-21-23.md,s02-X21 s02-X21b s02-X22 s02-X22b s02-X22c s02-X22d s02-X22e s02-X23 s02-X23b s02-X23c s02-X23d
+u02-3/key-exits-24-25.md,s02-X24 s02-X24b s02-X24c s02-X24d s02-X24e s02-X24f s02-X25 s02-X25b s02-X25c s02-X25d s02-X25e s02-X25f s02-X25g s02-X25h
+u02-4/key-exits-26-27.md,s02-X26 s02-X26b s02-X26c s02-X26d s02-X27 s02-X27b s02-X27c
+u02-4/key-day29.md,s02-X29 s02-X29b s02-X29c s02-X29d s02-X29e
+u02-4/key-assessment.md,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5 s02-E6 s02-E7 s02-E8 s02-E9 s02-E10 s02-E11 s02-E12 s02-E13 s02-E14 s02-E15 s02-E16 s02-E17 s02-E18 s02-E19 s02-E20 s02-E21 s02-E22 s02-E23 s02-E24 s02-E25 s02-E26 s02-E27 s02-E28 s02-E29
+u03-1/key-exits-30-33.md,s03-X30 s03-X30b s03-X31 s03-X31b s03-X32 s03-X32b s03-X33 s03-X33b
+u03-2/key-exits-34-36.md,s03-X34 s03-X34b s03-X35 s03-X35b s03-X36 s03-X36b
+u03-3/key-exits-37-41.md,s03-X37 s03-X37b s03-X37c s03-X37d s03-X38 s03-X38b s03-X38c s03-X39 s03-X39b s03-X40 s03-X40b s03-X40c s03-X41 s03-X41b
+u03-4/key-exits-42-43.md,s03-X42 s03-X42b s03-X43 s03-X43b s03-X43c s03-X43d
+u03-4/key-assessment.md,s03-E1 s03-E2 s03-E3 s03-E4 s03-E5 s03-E6 s03-E7 s03-E8 s03-E9 s03-E10 s03-E11 s03-E12 s03-E13 s03-E14 s03-E15 s03-E16 s03-E17 s03-E18 s03-E19 s03-E20 s03-E21 s03-E22 s03-E23 s03-E24 s03-E25 s03-E26 s03-E27 s03-E28 s03-E29 s03-E30 s03-E31
+u03-4/key-fresh-tasks-day-45.md,s03-X45 s03-X45b s03-X45c s03-X45d s03-X45e s03-X45f s03-X45g s03-X45h
+u03-4/key-packet-check-1-day-46.md,sc1-E1 sc1-E2 sc1-E3 sc1-E4 sc1-E5 sc1-E6 sc1-E7 sc1-E8 sc1-E9 sc1-E10 sc1-E11 sc1-E12 sc1-E13 sc1-E14 sc1-E15
+u04-1/key-exits-48-51.md,s04-X48 s04-X48b s04-X48c s04-X48d s04-X49 s04-X49b s04-X50 s04-X50b s04-X50c s04-X51 s04-X51b s04-X51c
+u04-2/key-exits-52-57.md,s04-X52 s04-X52b s04-X52c s04-X52d s04-X53 s04-X53b s04-X53c s04-X53d s04-X54 s04-X54b s04-X55 s04-X55b s04-X55c s04-X57 s04-X57b s04-X57c
+u04-2/key-assessment.md,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18 s04-E19 s04-E20 s04-E21
+u05-1/key-exits-58-59.md,s05-X58 s05-X58b s05-X59 s05-X59b s05-X59c
+u05-2/key-exits-60-62.md,s05-X60 s05-X60b s05-X61 s05-X61b s05-X62 s05-X62b
+u05-3/key-exits-63-67.md,s05-X63 s05-X63b s05-X64 s05-X64b s05-X64c s05-X65 s05-X65b s05-X65c s05-X66 s05-X66b s05-X67 s05-X67b s05-X67c
+u05-4/key-exits-68-71.md,s05-X68 s05-X68b s05-X68c s05-X69 s05-X69b s05-X71 s05-X71b
+u05-4/key-assessment.md,s05-E1 s05-E2 s05-E3 s05-E4 s05-E5 s05-E6 s05-E7 s05-E8 s05-E9 s05-E10 s05-E11 s05-E12 s05-E13 s05-E14 s05-E15 s05-E16 s05-E17 s05-E18 s05-E19 s05-E20 s05-E21 s05-E22 s05-E23 s05-E24 s05-E25 s05-E26
+u06-1/key-exits-72-75.md,s06-X72 s06-X72b s06-X73 s06-X73b s06-X74 s06-X74b s06-X75 s06-X75b s06-X75c
+u06-2/key-exits-76-78.md,s06-X76 s06-X76b s06-X76c s06-X76d s06-X77 s06-X77b s06-X77c s06-X78 s06-X78b s06-X78c
+u06-3/key-exits-79-81.md,s06-X79 s06-X79b s06-X81 s06-X81b
+u06-3/key-assessment.md,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5 s06-E6 s06-E7 s06-E8 s06-E9 s06-E10 s06-E11 s06-E12 s06-E13 s06-E14 s06-E15 s06-E16 s06-E17 s06-E18 s06-E19 s06-E20
+u07-1/key-exits-82-84.md,s07-X82 s07-X82b s07-X83 s07-X83b s07-X84 s07-X84b s07-X84c
+u07-2/key-exits-85-87.md,s07-X85 s07-X85b s07-X85c s07-X86 s07-X86b s07-X87 s07-X87b
+u07-3/key-exits-88-90.md,s07-X88 s07-X88b s07-X89 s07-X89b s07-X89c s07-X89d s07-X90 s07-X90b s07-X90c s07-X90d
+u07-4/key-exits-91-93.md,s07-X91 s07-X91b s07-X93 s07-X93b
+u07-4/key-assessment.md,s07-E1 s07-E2 s07-E3 s07-E4 s07-E5 s07-E6 s07-E7 s07-E8 s07-E9 s07-E10 s07-E11 s07-E12 s07-E13 s07-E14 s07-E15 s07-E16 s07-E17 s07-E18 s07-E19
+u07-4/key-packet-check-2-day-94.md,sc2-E1 sc2-E2 sc2-E3 sc2-E4 sc2-E5
+u07-4/key-packet-check-2-day-95.md,sc2-E6 sc2-E7 sc2-E8 sc2-E9 sc2-E10 sc2-E11 sc2-E12 sc2-E13
+u07-4/key-exits-96.md,sc2-X96a sc2-X96b

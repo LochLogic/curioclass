@@ -17,7 +17,7 @@ Invented for practice. Write a few words or draw. A scribe may write what you sa
 | Inlet Map: the water is low at noon; one way a crew could adapt | ______________________ |
 | Inlet Map: what the pier changed for the boats | ______________________ |
 | Inlet Map: what the pier changed for the marsh | ______________________ |
-| Inlet Map: circle one | adapt   change the land   both |
+| Inlet Map: did people adapt, change the land, or both? circle one | adapt   change the land   both |
 | Community B: the farm gets from far away | ______________________ |
 | Community B: the city gets from nearby | ______________________ |
 | Community B: how the city uses land, not as the farm does | ______________________ |
@@ -29,7 +29,7 @@ Invented for practice. Write a few words or draw. A scribe may write what you sa
 | Work Card and Inlet Map: how the forest connects to boatbuilding | ______________________ |
 | Inlet Map: how the sheltered bay connects to boatbuilding | ______________________ |
 | Connections Map: where the blankets were made | ______________________ |
-| Connections Map: one thing boat builders pay for | ______________________ |
+| Work Card: one thing boat builders pay for | ______________________ |
 | Learning B: what the potter invented | ______________________ |
 | Learning B: what the invention helped make | ______________________ |
 | My choice at Cedar Inlet: circle one | change the land   adapt   both |

@@ -19,7 +19,7 @@ Every card prints "invented for practice" and "model" in small letters. Where a 
 
 **Picture:** A basket with hands weaving, labeled "Made in Vietnam", sold in the United States. A bowl labeled "Made in the United States", sold in Italy. A world map card with the three countries marked.
 **Mark 1:** Draw an arrow for the basket from where it was made to where it is sold. **Spoken, the six one at a time:** "Point with your finger from where the bowl was made to where it is sold."
-**Spoken, three of the six:** "Say why a buyer in the United States wants a basket made in Vietnam." **Spoken, the other three:** "Say how the person who uses the basket is linked to a person far away."
+**Spoken, three of the six:** "Say one reason a buyer in the United States might choose a basket made in Vietnam." **Spoken, the other three:** "Say how the person who uses the basket is linked to a person far away."
 
 ## Day 54 exit card: Purchase Case
 
@@ -30,8 +30,9 @@ Every card prints "invented for practice" and "model" in small letters. Where a 
 ## Day 55 exit card: Repair Case
 
 **Picture:** A workshop with a bag of screws and a technician in another country giving advice by telephone, a coin purse changing hands.
-**Mark 1:** Finish the claim: The workshop pays a technician in another country because ___. The ___ card says so. **Spoken, three of the six, two small cards:** "Repair Card: Made by Curio Class, 2026, invented for practice: the workshop's staff have not learned this repair." "Everyone knows workshops are busy." Point to the card that gives a source for the reason.
-**Spoken, the six one at a time:** "Say what the workshop gets when it pays the technician."
+**Two small cards, printed on every child's card:** "Repair Card: Made by Curio Class, 2026, invented for practice: the workshop's staff have not learned this repair." "Everyone knows workshops need advice."
+**Mark 1:** Finish the claim: The workshop pays a technician in another country because ___. The ___ card says so. **Spoken, three of the six:** "The workshop needs advice. On the two small cards, point to the card that gives a source for that."
+**Spoken, the other three:** "Say what the workshop gets when it pays the technician."
 
 ## Day 57 exit card: a Kenya label
 

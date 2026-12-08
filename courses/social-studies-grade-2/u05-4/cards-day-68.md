@@ -27,9 +27,9 @@ The class fills "Both say ___; only ___ says ___." together: both say schoolchil
 
 ## Anna's reunion and a retelling (pairs, 7 minutes)
 
-**The Anna Arrival card** (day 58). **Retelling, based only on Anna's account (Curio Class, 2026):** "Anna was 18 in 1920. Her mother and her aunt met her in New York."
+**The Anna Arrival card** (day 58). **Retelling, based only on Anna's account (Curio Class, 2026):** "Anna came to the United States. Her mother and her aunt met her."
 Each pair fills the chart. The six are heard.
 
 ## Key (teacher sheet only)
 
-Rin: both say books and tank; only A says scared. Catherine: both say schoolchildren, dirty streets; only the memory says the children looked untidy and she thought they might be orphans. Anna: both say 1920, mother and aunt met her; only Anna's card says they hugged and cried. Marking scale: shown, shown with help, not yet seen.
+Rin: both say books and tank; only A says scared. Catherine: both say schoolchildren, dirty streets; only the memory says the children looked untidy and she thought they might be orphans. Anna: both say she came to the United States and her mother and aunt met her; only Anna's card says she was 18 in 1920, left Yugoslavia, crossed the sea, and they hugged and cried (any of these is right). Marking scale: shown, shown with help, not yet seen.

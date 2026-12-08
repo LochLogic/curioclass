@@ -31,7 +31,7 @@ Each map is shown large with its margin enlarged, and the teacher reads the tran
 
 **Printed in the lower margin:** "Entered according to Act of Congress in the year 1858 by R. P. Smith in the clerk's office of the District Court of the eastern district of Pennsylvania."
 
-**Answers for the card:** Who made it? Kellogg and Randall, the publishers (children copy this as printed). When? 1858. Where was it made? Philadelphia. What does it show? Pickaway County, Ohio. A child who writes Ohio for where it was made has named the place shown (error J).
+**Answers for the card:** Who made it? Kellogg and Randall, the publishers (children copy this as printed). When? 1858. Where was it made? The title block prints where it was published, Philadelphia; it does not print where the map was drawn, so for "where was it drawn" the record does not say. What does it show? Pickaway County, Ohio. A child who writes Ohio for where it was made has named the place shown (error J).
 
 ## For the teacher
 

@@ -9,7 +9,7 @@ credit: ours
 
 My country: ____________
 
-**Map** (draw it; add a key box)
+**Map** (draw it; add a key box; put the water symbol in your key)
 
 **Land and water** ______________________  [sticker]
 

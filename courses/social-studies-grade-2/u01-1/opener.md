@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Five days, 1 to 5, of about 35 minutes. Day 1 opens the unit's big question, Which map shows the world best, and best for what? The class sees a globe and two flat world maps, puts a counter in a cup, and writes its own smaller questions. A one-page start-of-year check follows, not scored. Days 2 to 4 teach one map part a day: the title and the key, the compass rose, and the scale. Day 5 applies all four parts to maps that show how people live with land and water. Every map in this section is made up for practice, the teacher says so aloud, and the card prints "invented for practice".
+Five days, 1 to 5, of about 35 minutes. Day 1 opens the unit's big question, Which map shows the world best, and best for what? The class sees a globe and two flat world maps, puts a counter in a cup, and writes its own smaller questions. A one-page start-of-year check follows, not scored. Days 2 to 4 teach one map part a day: the title and the key, the compass rose, and the scale. Day 5 applies all four parts to maps that show how people live with land and water. Every map taught on days 2 to 5 is made up for practice, the teacher says so aloud, and the card prints "invented for practice". The two world maps of day 1 are drawn from real coastlines, and the old map of Boulder on the start-of-year page is real; the teacher says so.
 
 ## How the days run
 

@@ -30,7 +30,7 @@ A dry region's farmers bring water. A wet region's builders add roofs and covere
 
 ## Three people in one coastal town (error F)
 
-**Picture:** Sandpiper Town, a harbour town. Three people: a baker with bread, a teacher with a book, a ferry pilot at the wheel. They live in the same town.
+**Picture:** Sandpiper Town, a harbor town. Three people: a baker with bread, a teacher with a book, a ferry pilot at the wheel. They live in the same town.
 **Label:** One place. Three kinds of work.
 
 ## Key (teacher)

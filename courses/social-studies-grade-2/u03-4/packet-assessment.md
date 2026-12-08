@@ -11,8 +11,8 @@ Read the whole packet aloud once, neutrally, and no more. One copy of each card 
 
 ## Card 1: Inlet Map
 
-**Picture:** A map with a key and a compass rose. A bay on the south side with a curved shore that shelters it, homes along the shore, boats tied along a landing, a forest on the hills to the north, a boatyard beside the landing, a new pier reaching out from the landing and a patch of marsh grass with birds beside it, partly covered by the pier. A line in the water marked high and low.
-**Caption, read aloud:** Cedar Inlet is made up for practice. Boats land along its shore. The water line in the bay goes up and down. A new pier reaches out from the landing.
+**Picture:** A map with a key and a compass rose. A bay on the south side with a curved shore that shelters it, homes along the shore, boats tied along a landing on long ropes, a forest on the hills to the north, a boatyard beside the landing, a new pier reaching out from the landing and a patch of marsh grass with birds beside it, partly covered by the pier. A line in the water marked high and low.
+**Caption, read aloud:** Cedar Inlet is made up for practice. Boats land along its shore. The water line in the bay goes up and down, so boats are tied with long ropes. A new pier reaches out from the landing.
 
 ## Card 2: Work Card
 

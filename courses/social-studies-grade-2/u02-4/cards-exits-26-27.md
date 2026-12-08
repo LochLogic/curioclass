@@ -11,7 +11,7 @@ Every card prints "invented for practice" in small letters, except the Ocean Lif
 
 ## Day 26 exit card: Ocean Life Card
 
-**Picture:** Two panels. Left panel: a fish home, a small reef with three fish and a crab. Right panel: a ship at a harbour with a crane lifting a crate on to the deck. Credit line under both: Drawing by Curio Class.
+**Picture:** Two panels. Left panel: a fish home, a small reef with three fish and a crab. Right panel: a ship at a harbor with a crane lifting a crate on to the deck. Credit line under both: Drawing by Curio Class.
 
 **Mark:** Circle the picture that shows oceans as homes for living things. **Spoken:** "Say a because sentence about one picture on the Ocean Life Card." "Say which card shows your reason." "Who made the Ocean Life Card?"
 

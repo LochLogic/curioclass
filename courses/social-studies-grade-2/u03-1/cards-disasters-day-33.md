@@ -39,7 +39,7 @@ These cards are told once, calmly. The pictures show places and helpers, never a
 
 ## Calm opening and close
 
-Opening, said aloud: "Today's cards are about how people help each other after a flood, an earthquake or a hurricane. The pictures show places and helpers. These cards are about other places and are told once. You may look at the helper pictures instead of the others, and you may pass." Close: read the help line of the Flood Card again, put the cards away, and offer the quiet task again.
+Opening, said aloud: "Today's cards are about how people help each other after a flood, an earthquake or a hurricane. The pictures show places and helpers. These cards are about other places and are told once. You may look at the helper pictures instead of the others, and you may pass." Close: read the help line of Recovery Card 1 again, put the cards away, and offer the quiet task again.
 
 ## Key (teacher)
 

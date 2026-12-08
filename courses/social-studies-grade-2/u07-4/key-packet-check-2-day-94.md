@@ -9,6 +9,25 @@ credit: ours
 
 Teacher only. Keep apart from the child pieces (packet-check-2-day-94.md); never hand to children.
 
-## Key
+<!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
-Both say: the water reached the second fence post by noon. Only the Letter: Dessa stood on the bridge at dawn and watched the river climb. Differences: two days of rain and three; nine boats and eleven. Own way of knowing: Dessa yes, she watched; Joss no, a neighbor told him.
+## Day 94
+
+- **E1** asks: On the Letter and the Notice, write one detail both accounts say.
+  - Answer: The water reached the second fence post by noon. Also accept: it rained; boats were taken up the hill.
+  - Wrong: Both say eleven boats. (error N, a detail only the Notice says taken as in both)
+- **E2** asks: On the Letter and the Notice, write one detail only the Letter says.
+  - Answer: Dessa Orr stood on the bridge at dawn and watched the river climb, or the bridge keeper helped boats up the hill.
+  - Wrong: The Letter says the water reached the second fence post. (error N, a shared detail taken as only the Letter)
+- **E3** asks: On the Letter and the Notice, write one thing the two accounts say differently, and what each says.
+  - Answer: Days of rain: two in the Letter, three in the Notice; or boats: nine in the Letter, eleven in the Notice.
+  - Wrong: Both say the second fence post. (error O, no difference found)
+  - Wrong: The Notice is wrong. (error O, a difference taken as a lie)
+- **E4** asks: On the Letter, circle yes or no: did the teller have their own way of knowing about the flood.
+  - Answer: Yes; Dessa Orr watched the water from the bridge.
+  - Wrong: No, she was told. (error P, the teller who saw it taken as told)
+- **E5** asks: On the Notice, circle yes or no: did the teller have their own way of knowing about the flood.
+  - Answer: No; Joss Harrow was upriver and was told by a neighbor.
+  - Wrong: Yes, he wrote it. (error P, writing taken for seeing)
+
+<!-- end keys -->

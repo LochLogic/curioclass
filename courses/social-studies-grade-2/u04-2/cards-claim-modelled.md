@@ -21,4 +21,4 @@ Invented for practice and model. Plain black line drawing on white. The frame: "
 
 ## Key (teacher)
 
-A reason (a missing thing or a skill), a named card, and the maker. A liking is not a source. The six are heard.
+A reason (a missing thing or a skill), a named card, and the maker. A liking is not a source. The small group meets the teacher during the pair turn; the six are heard later, while the charts are revised.
