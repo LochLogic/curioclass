@@ -91,8 +91,8 @@ The wonder wall and the child's day 59 source card are before the child (one car
 
 ## s06-E20 (whole)
 
-The same card and the same claim. Spoken: Which picture helped you decide?
+The same card and the same claim. Spoken: Which picture on your card helped you decide?
 
 ## s06-E20b (whole)
 
-The same card and the same claim. Spoken: What does that picture show? If no picture was named, or only "my card", the teacher first points to the three pictures and says: Pick one, and tell me what it shows.
+The same card and the same claim. Spoken: What does that picture show? If no picture on the card was named, or only "my card", the teacher first points to the three pictures and says: Pick one, and tell me what it shows.
