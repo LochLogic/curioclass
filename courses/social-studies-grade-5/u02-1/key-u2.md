@@ -119,7 +119,7 @@ Different supported claims are accepted. Summaries are not quotations.
   - Answer: 1751, when Georgia permitted slavery.
   - Wrong: Only southern colonies ever permitted it. (error C, Diagnose only if expressed. 1751, when Georgia permitted slavery)
 - **Q1c** asks: Explain how far the city evidence lets you describe how common slavery was.
-  - Answer: Common but not universal; proportions differed. It is not an all-colony count.
+  - Answer: Common but not universal; proportions differed. Name one true limit of the evidence, such as: it is not an all-colony count, it covers one year, or it counts households rather than people.
   - Wrong: Every household enslaved someone. (error K, Diagnose only if expressed. Common but not universal; proportions differed. It is not an all-colony count)
 - **Q1d** asks: Name one early national leader who enslaved people.
   - Answer: George Washington or Thomas Jefferson; accept any other documented early national leader who enslaved people, such as James Madison or Benjamin Franklin.
