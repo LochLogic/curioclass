@@ -1,33 +1,13 @@
 STATUS: PASS
 
-# Context delta read: social-studies-grade-2, unit 1 (imprint, round 2), 2026-12-08
+## courses/social-studies-grade-2/u01-4/blank-familiar-place-map.md
 
-Non-blind read of the whole current page against items.csv keys, both directions.
+Change: two blank key rows added under the first key row (key now has three lines; the compass cell is empty on the two new rows).
 
-## courses/social-studies-grade-2/u01-4/packet-assessment.md
+Items checked: s01-E13, s01-E14 (rows read in data/plans/social-studies-grade-2/items.csv, lines 56-57). The whole page was read.
 
-**Change.** Card 3 (line 26): the dated note "(Imprint read off the full image, 2026-12-08.)" was removed from the end
-of the read-aloud transcript. The fix round also widened s01-E17's answer and steps to credit the printed street
-address (172 William Street, New York).
+Direction A (outside an item block): the page is a blank student sheet with no answer text, captions or spoken content. Nothing gives away or contradicts either key. E13's note that the sheet has no rose box and that the filled line "North is the ______ wall" (or a drawn north arrow) counts as the rose still matches line 20. The new rows do not add a rose box. E14's "uses the matching key symbol at an observed location" is easier to meet with a second key line, so it is consistent.
 
-**Items checked.** Context items s01-E1 to s01-E13, s01-E15, s01-E16, s01-E18, s01-E19, s01-E20, s01-E22; also s01-E17,
-whose key changed and which reads Card 3. No `<!-- item: id -->` marks print on this page; items reach it through the
-cards they name.
+Direction B (changed block): the extra key lines fit day 14's need for both counted kinds in the key, and E14 only asks for a symbol for the more frequent kind. The scale line, the title and the made-by line are unchanged and still match E13's "scale counted in whole paces" and "title".
 
-**Direction A (change outside an item's block).**
-- s01-E16 (year, line 15): the removed note read aloud a second year (2026) inside the transcript, a distractor beside
-  1855. Now the only year children hear on Card 3 is 1855, matching the key. Better, no fault.
-- s01-E15 (maker, line 14): transcript still names J. H. Colton and Company twice; key and steps match. Card 4's margin
-  still prints Curio Class. No fault.
-- s01-E17 (place, line 16): transcript gives "172 William Street, New York" after "Published by"; the key now credits
-  New York or the street address, and says published there counts as made there. Card 4 prints "made in a school
-  office", matching the key. No fault.
-- Cards 1 and 2 (s01-E1 to E12, E18 to E20, E22) are untouched; the change cannot reach them.
-- s01-E13 is scored from day 14 work; not reached.
-
-**Direction B (page around the edit).** Line 12 still says the Vermont map is the one card without "invented for
-practice"; line 30 still pairs Card 4 with the Vermont map on lines 14 and 16, matching s01-E15 and s01-E17 (s01-E16 is
-line 15 and Vermont only). The picture line ("a crop ... with its imprint beneath") still fits the transcript. Nothing
-now reads wrong.
-
-**Verdict.** Pass. No faults.
+Verdict: PASS. No faults.
