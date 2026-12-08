@@ -1,0 +1,14 @@
+STATUS: PASS
+RIPPLE: yes (section 1.1: the day 2 exit is now E2c on D1.2.3-5. Section 1.2: new exits E4 (Dakar), E5 (key C3) and E6 (Lowlands Card). Section 1.3: park G's scale and the Q2 key are now 15 meters. Section 1.4: new exits E13 (Southwest outline with a mixed bank) and E14 (Fenmark Panel cape and bay). Day 23 packet and record sheet: the P1 and P2 Elwha summary changed, and each component is now recorded as present, partial or missing (2, 1 or 0).)
+
+This was a small-change read of s01.md's diff and the parent scope and sequence diff. The parent change affects unit 1 only through the fold set: day 10 now folds into day 9 as a sketch, and day 22 no longer folds. s01 already handles a folded day 10 at line 39 (the gap drops) and line 62 (the day 9 sketch is judged). Day 22's revision cycle now always stands, which s01 assumes. Inside the diff, the 15-meter scale matches across the G card, the Q2 key and the Q2 Meets line. The present, partial or missing (2, 1 or 0) marking matches between Teacher judgment and the record-sheet line. E2c's D1.2 code is on day 2's codes. The Dakar key (Africa, northern and western) is correct. The E13 key matches the classroom region convention (Southwest: OK, TX, NM, AZ; Colorado is in the West and Arkansas in the Southeast). E14's cape and bay sit under MA.3.T2.1. The Elwha facts hold: the Elwha Dam was finished in 1913 and Glines Canyon in 1927, so "the early 1900s" is fair; removal began in September 2011 and ended in 2014; the tribe is a partner in the restoration. Q7 and Q8's keys still rest on facts the summary keeps. Day 23's minutes are unchanged at 30. No hard fault was found.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| docs/courses/social-studies-grade-3/s01.md:152 | SOFT | The day 13 ladder exit says "leaving out words that are not states", but the E13 bank also holds Colorado and Arkansas. Those are states from other regions, which must also go on no Southwest state. | Reword to "leaving out names that are not the region's states". |
+| docs/courses/social-studies-grade-3/s01.md:126 | SOFT | E14 checks only a cape and a bay. Day 14's goal (days.csv) names rivers, lakes, coast and mountains. This is fine under MA.3.T2.1, but day 14 must teach cape and bay by name. | For the lower layers: section 1.4 and day 14 should teach cape and bay with their key symbols. |
+| docs/courses/social-studies-grade-3/s01.md:70 | SOFT | "Flooded the tribe's historic homelands" is now the only harm stated for the dams. It should be kept to the tribe's own page wording, which was checked 14 November. | Confirm at production against the tribe's page; no change needed now. |
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"unit:social-studies-grade-3:1": {"docs/courses/social-studies-grade-3/s01.md": "ee5c336860ca4054"}} -->
