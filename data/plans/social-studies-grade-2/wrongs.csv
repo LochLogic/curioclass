@@ -663,7 +663,6 @@ s06-E4,No line for when and nothing written.,,,B,the topic when not covered
 s06-E5,Where are you from? That is all.,,,B,one question taken to cover all four topics
 s06-E6,A question about something the teller did not say.,,,D,a follow-up that does not follow the teller's words
 s06-E6,No follow-up question recorded.,,,D,no follow-up asked
-s06-E6,Could you explain that part?,,,D,the model prompt with no part of the teller's words named
 s06-E7,The later date is placed first on the strip.,,,J,events put in the wrong order by date
 s06-E7,An event is placed after a later one.,,,J,events put in the wrong order by date
 s06-E8,What is your favorite color?,,,D,a question that does not ask about the source or the move

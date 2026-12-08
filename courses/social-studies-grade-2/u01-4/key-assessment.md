@@ -12,7 +12,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 ## Card notes
 
 - Turned rose (item s01-E22): the table's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
-- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; the teacher reads each child's counter once and ticks that child's clue on the record sheet (or the scribe writes the clue's name on line 8) before the next question, so the clue is kept for scoring.
+- Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; each child writes the clue and its map on line 8 before the next question (a scribe helps a child who needs it), so the clue is kept for scoring.
 - Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton (the publisher), 1855 and New York (provisional until the imprint is read off the full image). Card 4, the signed classroom map, prints its own maker (Curio Class) and making place (a school office); the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
 - Collect the pages at the end. The teacher scores the revised map and graph after class.
 
@@ -54,7 +54,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E11** asks: On the same cards, ask: Why is that map the one to use for comparing sizes?
   - Answer: It keeps sizes the same as on the globe, so the two lands can be compared fairly.
   - Wrong: Because it is the prettier map. (error N, chooses by looks, not by the job)
-- **E12** asks: On the same cards, ask: What is one thing the map you chose gets wrong?
+- **E12** asks: On the same cards, ask: What is one thing the map you chose on line 11 gets wrong?
   - Answer: What the chosen map gets wrong. Credit the change that matches the map the child chose on line 11 (s01-E10), as the child named the maps on line 8 (s01-E7): the Peters map stretches shapes; the Mercator map draws lands far from the middle too big. Lines 8 and 11 carry their own errors.
   - Wrong: Nothing; it is just right. (error G, takes a flat map as keeping everything the globe does)
 - **E13** asks: Scored on day 15 from the revised Familiar Place Map made on day 14, not asked again: look for a title, a usable key, a compass rose set by the wall north, a scale counted in whole paces, and features in their observed places.

@@ -46,7 +46,7 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 <!-- item: s01-E11 -->
 12. Because ______________________
 <!-- item: s01-E12 -->
-13. The map I chose gets this wrong: ______________________
+13. The map I chose on line 11 gets this wrong: ______________________
 
 <!-- item: s01-E15 -->
 **The Vermont map**

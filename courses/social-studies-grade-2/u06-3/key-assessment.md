@@ -40,10 +40,9 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
   - Answer: A question in the day 79 revised record that asks the child's topic of the teller's move.
   - Wrong: Where are you from? That is all. (error B, one question taken to cover all four topics)
 - **E6** asks: From the child's day 79 revised record of the day 75 interview, find the follow-up question the child wrote.
-  - Answer: A question in the day 79 revised record about something the teller said. The model prompt (Could you explain that part?) counts when the record shows it right after a teller's answer, or when the child names the part, such as Could you explain the bus ride?
+  - Answer: A question in the day 79 revised record that follows something the teller said. The taught frame, Could you explain that part?, counts as a follow-up.
   - Wrong: A question about something the teller did not say. (error D, a follow-up that does not follow the teller's words)
   - Wrong: No follow-up question recorded. (error D, no follow-up asked)
-  - Wrong: Could you explain that part? (error D, the model prompt with no part of the teller's words named)
 - **E7** asks: On the child's revised dated strip, check that the child's event sits by its date and that the earlier date comes first.
   - Answer: The child's event placed by its date, with the earlier date first.
   - Wrong: The later date is placed first on the strip. (error J, events put in the wrong order by date)
