@@ -13,7 +13,7 @@ Days 48 to 51 finish the unit "Days we remember". Day 48 teaches how two real ce
 
 ## How the days run
 
-Day 48: you read two pages of "Two Celebrations" (Hanukkah latkes from the Reform Judaism page; a rice-cake pounding from a Japanese American museum's blog), say the maker of each page aloud, and model "Both ___, but ___" and a because. Pairs put tokens on a blank same-and-different chart. Day 49: a koto player and people singing at Hanukkah go on the chart. Pairs fill a chart for two invented food pictures. You hear revised explanations of symbols, holidays and traditions. Day 50: ten children at a time are heard, about 30 seconds each, on new cards and pages. Day 51: four small groups, then fresh tries on changed pictures.
+Day 48: you read two pages of "Two Celebrations" (Hanukkah latkes from the Reform Judaism page; a rice-cake pounding from a Japanese American museum's blog), say the maker of each page aloud, and model "Both ___, but ___" and a because. Pairs put tokens on a blank same-and-different chart. Day 49: a koto player and people singing at Hanukkah go on the chart. Pairs fill a chart for two invented food pictures. You hear revised explanations of symbols, holidays and traditions. Day 50: eighteen children are each heard once, about fifty seconds, on a fresh holiday scene, an unseen symbol with a question for its page, and a claim; the other twelve are heard the same way on day 51. Day 51: four small groups, then fresh tries on changed pictures.
 
 ## The ideas, at an adult's level
 

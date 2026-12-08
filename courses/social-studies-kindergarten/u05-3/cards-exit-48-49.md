@@ -15,7 +15,7 @@ Two cards standing for no real group. In pretend River Town, neighbors gather ev
 
 ## Day 49: a pair of food scenes from two community pages (each with its maker named aloud)
 
-Two new drawings, not latkes and not rice-cake pounding. Card 1: a plate of jelly doughnuts called sufganiyot, from the Reform Judaism Hanukkah page, which names the food. Card 2: a person shaping a candy figure at a demonstration, from the Japanese American National Museum's blog about its 2023 festival, which names hand-sculpted candy. Caption each occasion and maker aloud. Neither card stands for all Jewish or all Japanese American families. Mark: circle some families or every family under the pair. Spoken, rotating group: "What is the same in these two cards?" and then "What is different?"
+Two new drawings, not latkes and not rice-cake pounding. Card 1: a plate of jelly doughnuts called sufganiyot, from the Reform Judaism Hanukkah page, which names the food. Card 2: a person shaping a candy figure at a demonstration, from the Japanese American National Museum's blog about its 2023 festival, which names hand-sculpted candy. Caption each occasion and maker aloud. Neither card stands for all Jewish or all Japanese American families. Under the pair, two picture choices, each read aloud as you point to it: some families (a few small family groups) and every family (a crowd of families that fills the frame). Mark: circle one. Spoken, rotating group: "What is the same in these two cards?" and then "What is different?"
 
 ## Key (teacher)
 

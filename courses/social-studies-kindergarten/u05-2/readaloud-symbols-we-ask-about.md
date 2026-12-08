@@ -41,6 +41,4 @@ A picture of three children sharing one box of paints and a smaller picture of o
 
 The puppet says: "The song everybody cheered at the game is our anthem." The class answers: a law chose the anthem. The puppet says: "Only children who say the words may use the art table." The class answers: fair treatment is for everyone. The puppet says: "I can say it fast, so I know what it means." The class answers: say what it means in your own words.
 
-## Key (teacher)
-
-Stripes: the first thirteen states. Stars: one for each state, fifty today. Colors: the law gave no reason; people say what they mean. Eagle: leaders picked it for the Great Seal in 1782; it lives only in North America. Anthem: Key wrote the words in 1814; a law made it the anthem in 1931.
+The key for these pages is in key-readaloud-symbols-we-ask-about.md (teacher only).

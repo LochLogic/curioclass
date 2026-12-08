@@ -15,7 +15,7 @@ Three cards, always laid left to right: **morning** (the class hanging coats and
 
 ## The seed cards
 
-Three cards: **seed** (one seed in soil), **sprout** (a small green shoot with two leaves), **plant** (a taller plant with several leaves). Model: "First the seed, next the sprout, last the plant." Moss puts the big plant card last and says "because it is the biggest" (error A). The class sets the cards in the growth order: each card comes after the one before it. A seed becomes a sprout and then a young plant; nothing else about seeds is claimed.
+Three cards: **seed** (one seed in soil), **sprout** (a small green shoot with two leaves), **plant** (a taller plant with several leaves). Model: "First the seed, next the sprout, last the plant." Moss puts the big plant card first and says "because it is the nicest" (error A). The class sets the cards in the growth order: each card comes after the one before it. A seed becomes a sprout and then a young plant; nothing else about seeds is claimed.
 
 ## The coat cards (pairs)
 

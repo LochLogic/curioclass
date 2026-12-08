@@ -1,0 +1,43 @@
+STATUS: PASS
+Line: section social-studies-kindergarten 4.1 (trusted final read)
+
+Read the section plan docs/courses/social-studies-kindergarten/u04-1.md in full and its 13 pieces (cards-day34, cards-exit-34-36, family, opener, record, readaloud-ria-and-the-ball, readaloud-a-house-is-built, sheet- and key-sheet- for the hook washing drawings, the Room 9 strip and the dated picture log). Judged against s04.md, days.csv rows 34 to 36, items.csv and wrongs.csv rows s04-X34a to s04-X36c and s04-E1 to s04-E2d, DEFAULTS.md, UNIT-PLAN.md and the local standards text. As found the section had five FIRM faults: the day 36 wrong example for error H used the day 36 exit's bean story; the day 34 error A demo put the big plant card last, which is the right order, so there was nothing to fix; E34b called its card a real class event against the item and the section's own "every card is invented"; day 36's supported minutes could not hold reading the log labels and hearing six children, and the E36b and E36c asks were never placed; and the record sheet heard only ten plus ten children on items 3 and 4 against the unit plan's fifteen plus fifteen. All are fixed; the section passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-1.md:44 | FIRM | rule 4, exit given away | Field 4 row H shows Wren "serving the beans before boiling them" on day 36, the story of exit E36a (s04-X36a) on the same day. | Now "Moss puts the painting before the walls of the house (day 36)", as readaloud-a-house-is-built.md has it. |
+| u04-1.md:62, 71; cards-day34.md:18 | FIRM | wrong content; plan contradicts itself | The day 34 error A demo put the big plant card last "because it is the biggest". Seed, sprout, plant is already the right order, so the class has nothing to fix. Field 4 row A says the plant goes first "because it is the nicest". | Day row and cards now read: Moss puts the big plant card first, "because it is the nicest". The day 35 hand-back "orders the seed cards by size" now reads "puts the big plant card first again". |
+| u04-1.md:28 | FIRM | contradicts data and itself | E34b used "one real class event", but s04-X34b and cards-exit-34-36.md use a pretend class sing-along, and field 3 says every card is invented. | Now "the card of a pretend class sing-along planned for tomorrow". |
+| u04-1.md:83; sheet-dated-picture-log.md:22 | FIRM | cannot run in its minutes; evidence not placed | Children cannot read the 12 labels, so they must be read aloud (about 1 minute). Hearing six children at 1 minute each takes 6 minutes, so the part needs 1 + 6 = 7 minutes and has 6. The six were asked "Which one is happening now?", so the E36b and E36c asks ("What happened first/last?" on the bean cards) were never placed. The plan and the sheet also said "about 13 circles"; the five sets give 3+3+2+2+2 = 12. | Read the labels once (1 minute), then hear the six at about 50 seconds each, asking the bean text and cards (E36b, E36c) and then "Which one is happening now?" on the log: 1 + 6 x 50 s = 6 minutes. "12 circles". |
+| record.md:13 | FIRM | contradicts unit plan; children left unheard | The sheet gave group days 34 to 40 and said "about ten children are heard [on 39] and ten more on day 40". The unit plan (field 5) hears 15 x 40 s on 39 and the other 15 on 40, so every child is heard. | Group days 34 to 38, six a day. Items 3 and 4: fifteen heard on day 39, about 40 seconds each, and the other fifteen on day 40. |
+| u04-1.md:30-32 | SOFT | differs from unit plan | The E35 exit case is a school gym (rope long ago, mat next week), but the unit plan's day 35 exit names a garden record. The gym case matches items.csv and stays clear of the day 36 log's seed planting. | For the layer above. |
+| u04-1.md:28; u04-1.md:83 | SOFT | differs from unit plan | E34b uses a sing-along, not the unit plan's "display card". The log's week pair is a new shelf, not the unit plan's item 2 "class display", which stays clear of the day 39 art display. | For the layer above. |
+| u04-1.md:29, 34-35 | SOFT | exit preview | The rotating six answer the spoken parts (E34c, E35c, E36b, E36c) with the exit cards during supported work, so they see those cards before the paper exit. The unit plan sets it up this way. | None now. A later revision could hear the six after the marks. |
+| u04-1.md days 34 to 36 | SOFT | gate rule (baseline) | plan.py shape-note: no "Shared shape" note on days 34, 35 and 36. This is in the baseline and is not new; it fails across the whole course. | Add a "**Shared shape.**" line per day naming the practice shape against the exit, from the unit plan's goal map. |
+| cards-day34.md / u04-1.md field 3 | SOFT | paper vs spoken | DEFAULTS says exits are spoken with no paper ticket unless the plan names a drawing, but the plan says "on paper". The unit plan asks for marks on paper. | None; the unit plan governs. |
+
+Counts: 5 FIRM, 5 SOFT.
+
+Items whose printed task or key changed: none. E34b in the plan now matches s04-X34b as printed in items.csv and cards-exit-34-36.md. No piece's item stem or key changed.
+For the layer above: in s04.md field 5, set exit 34 to "a pretend class sing-along card planned for tomorrow" and exit 35 to "a fresh dated gym record: a climbing rope hung long ago, a gym class last week, a new floor mat next week", to match items.csv s04-X34b and s04-X35a. In item 2's day 36 log, replace "a class display opened a week earlier" with "a new class shelf set up a week earlier", which keeps the display for day 39. In field 5 "Fresh materials", replace Making a Path's "Workers ... They clear the ground." with items.csv s04-E1's "Neighbors mark where a path will go. They dig a shallow trench." The old text repeats the day 36 house read-aloud ("Workers clear the ground").
+For the layers below: check d034 and d035 for the error A demo (Moss puts the big plant card first, "because it is the nicest"). Check d036 for the H demo (painting before walls, not beans), the label reading minute and the six asked E36b and E36c at about 50 seconds each.
+
+Checked:
+- Days, kinds, goals and codes against days.csv 34 to 36. Item ownership (1 and 2) and administration minutes against s04.md field 5.
+- Exits E34a to E36c against items.csv and wrongs.csv: answers, error letters, rule 4.
+- Error demos in plan and pieces for agreement. Time arithmetic for days 34 to 36 (each adds to 20).
+- Read-alouds: invented and marked, one actor a scene. House order is sound. Seed and caterpillar orders are right.
+- Safety: no home disclosure, night card is the school. Family note in English and Spanish.
+- Standards quotes against data/standards.
+Not checked: day files.
+
+The read found 5 FIRM. Fixed and re-checked:
+1. u04-1.md field 4 row H: the day 36 wrong example is now the painting before the walls.
+2. u04-1.md day 34 row, day 35 hand-back and cards-day34.md: Moss puts the big plant card first "because it is the nicest".
+3. u04-1.md E34b: a pretend class sing-along card.
+4. u04-1.md day 36 supported work and sheet-dated-picture-log.md: a 1-minute label read, then the six at about 50 seconds with E36b, E36c and the log question. 12 circles.
+5. record.md: group days 34 to 38, and fifteen heard on day 39 plus fifteen on day 40.
+
+Checks: unitplan.py PASS for u04-1.md. plan.py lists only the baseline shape-note lines for days 34 to 36. gate.py: 0 failing findings against baseline, 0 new failing lines, no "changed upstream" line. Result after fixes: PASS.
+
+<!-- read-hashes {"section:social-studies-kindergarten:4.1": {"courses/social-studies-kindergarten/u04-1/cards-day34.md": "5676a7ac175636cb", "courses/social-studies-kindergarten/u04-1/cards-exit-34-36.md": "b0414f7ea186e64b", "courses/social-studies-kindergarten/u04-1/family.md": "8870deeb69453266", "courses/social-studies-kindergarten/u04-1/key-sheet-dated-picture-log.md": "e80b7f6dba8d3be1", "courses/social-studies-kindergarten/u04-1/key-sheet-hook-washing.md": "648967b04c1d9d8a", "courses/social-studies-kindergarten/u04-1/key-sheet-room9-strip.md": "32fec537551d38fc", "courses/social-studies-kindergarten/u04-1/opener.md": "87e2c14d270829f6", "courses/social-studies-kindergarten/u04-1/readaloud-a-house-is-built.md": "089572c29db0bac0", "courses/social-studies-kindergarten/u04-1/readaloud-ria-and-the-ball.md": "1a608e93c270b191", "courses/social-studies-kindergarten/u04-1/record.md": "5bb57f77ac0d7042", "courses/social-studies-kindergarten/u04-1/sheet-dated-picture-log.md": "013eb2d7a27fc7ac", "courses/social-studies-kindergarten/u04-1/sheet-hook-washing.md": "e302d69ac33cfb71", "courses/social-studies-kindergarten/u04-1/sheet-room9-strip.md": "3ede96f134630f25", "docs/courses/social-studies-kindergarten/u04-1.md": "c888dbe167394d96"}} -->

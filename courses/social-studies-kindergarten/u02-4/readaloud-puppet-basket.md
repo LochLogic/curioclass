@@ -35,4 +35,4 @@ Picture: Kim lifting a paper-bag puppet into the basket; other puppets already i
 
 ## Answer key for after class (teacher only)
 
-Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim).
+Fair, Mo (scene 3). Just, Mo (asking that Sam go first, as the turns go around, puts the unfair order right). Caring, Rae or Bo. Responsible, Jo. In charge, Lena. Rule made, scene 6. Rule followed, scene 7 (Kim); scene 3 also counts if the child says the line follows the turn order so Sam goes next. A different actor with a pictured action that fits a quality also counts.

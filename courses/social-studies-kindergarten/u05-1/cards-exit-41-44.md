@@ -19,7 +19,7 @@ Two cards: a grown-up in a uniform visiting a classroom while children wave; chi
 
 ## Day 43
 
-Three drawings in a pretend town: one grown-up putting up a new rule sign while others walk by; neighbors standing in a room around a paper rule on the wall and talking it over; children in a line following a posted rule at a fountain. Circle the picture that shows King's work. Spoken, rotating group: "Why do we remember his work?"
+Three drawings in a pretend town: one grown-up alone putting up a new rule sign nobody talked about, while others walk by; neighbors of many kinds standing together around a paper rule on the wall that shows two doors, one for some people and one for others, and crossing it out together; children in a line following a posted rule at the slide. Circle the picture that shows King's work. Spoken, rotating group: "Why do we remember his work?"
 
 ## Day 44
 

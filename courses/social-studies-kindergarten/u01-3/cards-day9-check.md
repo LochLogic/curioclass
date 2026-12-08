@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh cards for the day 9 check
 
-Three sets of pictures the class has never seen. Keep them in an envelope until day 9: no day before it shows or names them. Print "invented for practice" in small letters at the bottom of every card, and say before each: "We made this card. It is pretend, not about anyone here." Plain black line drawings, no brand names. A sign is a picture sign; you read its notice aloud in one flat voice and say nothing about why it is there. Describe only what is drawn ("a cart stands in the doorway"). A neutral prompt ("Tell me more") is allowed; supplying the reason is not.
+Three sets of pictures the class has never seen. Keep them in an envelope until day 9; no teaching shows or names them. Print "invented for practice" in small letters at the bottom of every card, and say before each: "We made this card. It is pretend, not about anyone here." Plain black line drawings, no brand names. A sign is a picture sign; you read its notice aloud in one flat voice and say nothing about why it is there. Describe only what is drawn ("a cart stands in the doorway"). A neutral prompt ("Tell me more") is allowed; supplying the reason is not.
 
 ## School Doorway
 
@@ -33,12 +33,19 @@ Three sets of pictures the class has never seen. Keep them in an envelope until 
 
 Each child chooses freely. No view is assigned, and a classmate may choose the same or the other.
 
+## What you ask in the picture step (day 10, all five groups)
+
+Show School Doorway, then Garden Path, and read each notice. Ask each child in turn: "Why is each rule needed? What could happen without each rule? Point to the school rule. How does it work here? What could the class suggest if a rule does not help? Our big question is: what makes our class a good place to learn? Why does that matter to you? What makes our class a good place to learn? Use something from a picture we looked at. Say: I think ..., because ..."
+
 ## Key (teacher)
 
-- **School Doorway, why the rule exists (item 3):** the trolley blocks the doorway so the line cannot get in; clear, everyone can enter. Pointing to the two panels counts. Not enough: "Because the teacher says so."
-- **School Doorway, the rule in school (item 4):** names the doing and the effect: keep the doorway clear so people can get in.
-- **Garden Path, why the rule exists (item 3):** walking across the bed flattens the seedlings; the path keeps the plants safe. Not enough: "It is a rule" or "grown-ups said."
+- **School Doorway, why the rule is needed (s01-E3):** so everyone can get in. Pointing to the right panel counts. A reason that only says what goes wrong belongs to s01-E3b. Not enough: "Because the teacher says so."
+- **School Doorway, what could happen without it (s01-E3b):** people could be blocked at the door. Pointing to the left panel counts.
+- **School Doorway, the rule in school (s01-E4):** points to the doorway sign and says how the rule is carried out in the picture: the trolley is pushed to the wall, so the line walks in.
+- **Garden Path, why the rule is needed (s01-E3):** so the plants stay safe and grow. Not enough: "It is a rule" or "grown-ups said."
+- **Garden Path, what could happen without it (s01-E3b):** the plants could get crushed, as in the right panel.
 - **If a rule does not help (item 4):** tell the class and the teacher and try a change together. Not enough: "I would change it myself."
 - **Playground balls (item 6):** the child says own choice and the partner's, and what is alike (both can reach the balls) or what differs (door or hall). Agreement with an accurate comparison counts. Ranking a classmate ("Jo is wrong") does not.
 - **Compelling question (item 7):** a claim, one detail from a picture, and because: "The path keeps the plants safe, so the garden rule helps." Listening or fairness may be defended instead. Not enough: "It is good because it is good."
-- **Why-question (item 8):** a partner asks "Why do you think that?" or "Why do you think that rule helps?" and the speaker explains. Not enough: a question about a color or a count.
+- **Why-question (item 8):** in the pair step the partner asks a why-question about the speaker's ball-place claim, such as "Why do you think the bin is better?", and the speaker explains: "Because we can all reach it." Not enough: a question about a color or a count, such as "What color is the bag?"
+- **Why a charter rule is needed (item 2, noted apart from its yes or no):** with help, the child points to a charter rule picture, asks the partner "Why do we need this rule?" and answers the partner's same question with a reason. Leave it blank if not yet heard.

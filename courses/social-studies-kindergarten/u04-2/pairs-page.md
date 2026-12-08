@@ -19,7 +19,7 @@ Old: John Vachon, *Farm children walking to one-room schoolhouse with lunch pail
 
 ## Each child's response
 
-Choose one old photograph. Point to a clue. Circle what changed and put a token on what stayed the same. Draw the chosen change. For Going to School, "everyday work" means the everyday work of getting to school. Heard children (about ten today, ten more on day 40) also answer three questions: "What does your clue help us learn?", "Which change made the biggest difference to everyday work, and why?" and "What can this one photograph not show us?"
+Choose one old photograph. Point to a clue. Circle what changed and put a token on what stayed the same. Draw the chosen change. For Going to School, "everyday work" means the everyday work of getting to school. Heard children (fifteen today, about 40 seconds each, and the other fifteen on day 40) also answer three questions: "What does your clue help us learn?", "Which change made the biggest difference to everyday work, and why?" and "What can this one photograph not show us?"
 
 ## Key (teacher)
 
