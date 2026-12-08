@@ -16,4 +16,4 @@ A paper chart with two columns, **then** and **now**, one row for each pair, and
 
 ## Day 38: blank charts
 
-The completed examples are withdrawn. Each pair gets a blank chart with three rows and the sentence frame "both help ___". Partners say "In this picture ..., but ...; both ..." and place the shared purpose in the row.
+The completed examples are withdrawn. Each pair gets a blank chart with four rows (water, food, clothing, travel), the what stayed row, and the sentence frame "both help ___". Partners say "In this picture ..., but ...; both ..." and place the shared purpose in the row.

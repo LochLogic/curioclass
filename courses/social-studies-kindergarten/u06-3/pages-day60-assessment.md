@@ -11,13 +11,15 @@ Withheld until day 60. Nothing here is shown in teaching. Day 58 reads item 1's 
 
 Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show everything the keys below name. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
 
+The print: [San Angelo, Texas (Russell Lee, 1939, Library of Congress fsa.8b23599, public domain)](photo-bakers-fsa-8b23599.jpg). Checked 2026-12-08 against the catalog record; it shows what the keys below name.
+
 ## s06-E1 (whole)
 
-Two withheld Work Around Us scenes, invented for practice, read aloud on day 58 and again on the child's roster day: scene one, a grown-up plants seeds in a window box at their own home and nobody pays them; scene two, a gardener tends a public garden in a pretend town and is paid by the town. Spoken: Tell me what work each person does.
+Two withheld Work Around Us scenes, invented for practice, read aloud on day 58 and again when the child is heard on day 60, the first day anyone is asked about them: scene one, a grown-up plants seeds in a window box at their own home and nobody pays them; scene two, a gardener takes care of a public garden in a pretend town and is paid by the town. Spoken: Tell me what each person does.
 
 ## s06-E2 (whole)
 
-The same two scenes. Spoken: How is this work like work you have seen at school?
+The same two scenes. Spoken: How is this gardening like work you have seen at school?
 
 ## s06-E3 (whole)
 
@@ -25,7 +27,7 @@ The same two scenes. Spoken: Do both count as work? Why?
 
 ## s06-E4 (whole)
 
-The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection; its title is not read. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Mark: point to a clue that shows what work is happening.
+The withheld photograph, read aloud with only its maker, place and date: San Angelo, Texas, by Russell Lee, November 1939, a Library of Congress print from the Farm Security Administration and Office of War Information collection; its title is not read. The teacher also reads a new caption: These people work in a bakery. No child handles baking equipment or food. Mark: dot a clue that shows what work is happening.
 
 ## s06-E5 (knowledge)
 
@@ -37,11 +39,11 @@ The same photograph and caption. Spoken: What can a baker do because they learne
 
 ## s06-E7 (whole)
 
-The same photograph and caption. Spoken: Point to something the bakers use.
+The same photograph and caption. Mark: circle a tool the bakers use.
 
 ## s06-E8 (choose)
 
-New cards, read aloud with their contexts: mittens for freezing weather; a bowl of soup for a hungry pretend girl after a long walk; a decorative pinwheel; a costume crown. Mark: put each card that meets a basic need on the need mat.
+New cards, read aloud with their contexts: mittens for freezing weather; a bowl of soup for a hungry pretend girl after a long walk; a decorative pinwheel; a costume crown. Mark: dot each card that meets a basic need.
 
 ## s06-E9 (choose)
 
@@ -69,7 +71,7 @@ The same three scenes. Spoken: What happens if the other child says no to the sw
 
 ## s06-E15 (ask and reply)
 
-The same scenes one and two. Spoken: In the notebook scene, who is the buyer and who is the seller?
+The same scenes one and two. Mark: in the notebook scene, point to the buyer, then the seller.
 
 ## s06-E16 (whole)
 
@@ -85,12 +87,12 @@ The same two cards, and a picture of an adult at paid work. Spoken: The owner wa
 
 ## s06-E19 (whole)
 
-The wonder wall and the source cards (Work Around Us, Jobs Book, Our Store Record) are before the child. Spoken: Why do people work? Say I think ___, because ___. The teacher scribes the answer beside the card the child picks.
+The wonder wall and the child's day 59 source card are before the child (one card, three pictures: Work Around Us, Jobs Book, Our Store Record). Spoken: Why do people work? Say I think people work ___. The teacher scribes the claim; the picture and what it shows are asked next.
 
 ## s06-E20 (whole)
 
-The same cards and the same claim. Spoken: Which card helped you decide?
+The same card and the same claim. Spoken: Which picture on your card helped you decide?
 
 ## s06-E20b (whole)
 
-The same cards and the same claim, the card named. Spoken: What does that card show?
+The same card and the same claim. Spoken: What does that picture show about why people work? If no picture on the card was named, or only "my card", the teacher first points to the three pictures and says: Pick one, and tell me what it shows about why people work.

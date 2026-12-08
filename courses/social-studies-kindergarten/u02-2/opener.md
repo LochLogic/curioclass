@@ -13,7 +13,7 @@ Days 13 and 14 answer "How can we choose together?" On day 13 the class names re
 
 ## How the days run
 
-Day 13: reopen the question, a small warm-up vote naming the class plant (never the action), the picture story The Paper Box told with two puppets, then picture cards of real spots. Children count hands to choose which problem to fix first. You draw two safe, accessible proposal cards from their ideas and, after class, start Our Decision Record with a "before" sketch from a marked spot on the floor. Day 14: hear each proposal and its reason, ask what change both could accept before any vote, then each child directs one identical block into a choice tower; compare, count, record. For a tie, revise and vote again; if still tied, try both in turn. Act that day, and record the result and any dissent as a reason, not a person.
+Day 13: reopen the question, a small warm-up vote naming the class plant (never the action), the picture story The Paper Box told with two puppets, then picture cards of real spots. Each child drops a block in a cup under the card to fix first, or passes, and the class counts the blocks. You draw two safe, accessible proposal cards from their ideas and, after class, start Our Decision Record with a "before" sketch from a marked spot on the floor. Day 14: hear each proposal and its reason, ask what change both could accept before any vote; if every child accepts it, say so and count hands; if any child still wants the other, each child directs one identical block into a choice tower; compare, count, record. For a tie, revise and vote again; if still tied, try both in turn. Act that day, and record the result and any dissent as a reason, not a person.
 
 ## The ideas, at an adult's level
 

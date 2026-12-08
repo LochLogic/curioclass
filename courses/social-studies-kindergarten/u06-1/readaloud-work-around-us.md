@@ -27,7 +27,7 @@ Mr. Lund builds a stone wall outside a pretend school. Read: "Mr. Lund works out
 
 ## Words
 
-work: something a person does that helps someone. inside: in a room or a home. outside: not in a room or a home. paid: gets money for the work. not paid: no money, and still work.
+work: something a person does that helps someone. inside: in a home. outside: anywhere that is not a home, such as a clinic, a farm or a road. paid: gets money for the work. not paid: no money, and still work.
 
 ## Credit
 

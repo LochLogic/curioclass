@@ -31,8 +31,8 @@ No cards. A pair says one claim about maps or addresses and one because, naming 
 
 ## Fresh tries
 
-Each child's missed part is asked once more, cold, from the matching card in cards-exit-27-28-30.md. The closing claims are heard with a named source, one child at a time, at the table.
+Each child's missed part is asked once more, cold, from the matching card in cards-exit-27-28-30.md. Unheard day 29 explanations are finished here only for absent children and communicators who need more time.
 
 ## Key (teacher)
 
-Table 1: the ball is between the spoon and the block; from the other side the block is on the other hand. Table 2: the square is the house and the circle the tree, as the key says. Table 3: a change that answers the feedback; two plate pictures in the plate row and no marks in the labeled row. Table 4: 21 the number, Maple Court the street, Brook Town the town, Nevada the state, United States the country; the dot, then the school on the street map. Pairs: a claim with a detail from a named source.
+Table 1: the ball is between the spoon and the block; from the other side the block is on the other hand. Table 2: the square is the house and the circle the tree, as the key says. Table 3: a change that answers the feedback; two hat pictures in the hat row and no marks in the labeled scarf row. Table 4: 21 the number, Maple Court the street, Brook Town the town, Nevada the state, United States the country; the dot, then the school on the street map. Pairs: a claim with a detail from a named source.

@@ -11,7 +11,7 @@ Cards withheld until day 50, kept in their own folder and never shown before it.
 
 ## The museum-label scene (E1 and E2)
 
-A new drawing: a glass case in a pretend museum holding two framed drawings of people in old-fashioned clothes, and a label card read aloud: "Presidents' Day." Printed "invented for practice." Another holiday taught in the unit may be used instead, with an unseen scene and a plain label.
+A new drawing: a glass case in a pretend museum holding two framed drawings of people in old-fashioned clothes, and a label card read aloud: "Presidents' Day." Printed "invented for practice."
 
 ## The tradition cards (E11 and E12), two cards, each with its maker named aloud
 

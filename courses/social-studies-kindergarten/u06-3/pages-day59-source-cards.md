@@ -13,10 +13,6 @@ One card for each child: three small pictures in a row, one each from Work Aroun
 
 "I think people work ___, because the ___ shows ___."
 
-Teacher model: "I think people work to help others, because the Jobs Book shows Davi driving riders." Helping, caring and earning each support a claim, and a claim with a source detail is better than a claim alone.
+No teacher model on day 59: supplied reasons came down with the completed charts. The teacher key is in key-day59-source-cards.md.
 
-Puppet Pip says: "People work because they work." (H) Answer: "What does a picture show? People work to help others, because Work Around Us shows Mr. Lund building a wall for a school."
-
-## Teacher key
-
-Any claim about helping, caring, earning or making something people need, with a detail from one card, meets. A claim that only repeats the question does not.
+Puppet Pip says: "People work because they work." (H) Answer with a question only: "What does a picture show?" The children give the reason; the teacher does not.

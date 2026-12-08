@@ -15,11 +15,11 @@ A pretend school bulletin board headed with the day's local name, read aloud. Fo
 
 ## Day 42
 
-Two cards: a grown-up in a uniform visiting a classroom while children wave; children in costumes at a front door at night. Circle the card that helps explain Veterans Day. Spoken, rotating group: "Why do we have Veterans Day?" Then, with a new record paper drawn for the exit (a ribbon, a basket and the words autumn, 1621, no people shown; not the teaching card): "Who was at the harvest meal in 1621?"
+Two cards: a grown-up in a military uniform, a small flag on the sleeve, visiting a classroom while children wave; children in costumes at a front door at night. Circle the card that helps explain Veterans Day. Spoken, rotating group: "Why do we have Veterans Day?" Then, with a new record paper drawn for the exit (a ribbon, a basket and the words autumn, 1621, no people shown; not the teaching card): "Who was at the harvest meal in 1621?"
 
 ## Day 43
 
-Three drawings in a pretend town: one grown-up putting up a new rule sign while others walk by; neighbors standing in a room around a paper rule on the wall and talking it over; children in a line following a posted rule at a fountain. Circle the picture that shows King's work. Spoken, rotating group: "Why do we remember his work?"
+Three drawings in a pretend town: one grown-up alone putting up a new rule sign nobody talked about, while others walk by; neighbors of many kinds standing together around a paper rule on the wall that shows two doors, one for some people and one for others, and crossing it out together; children in a line following a posted rule at the slide. Circle the picture that shows King's work. Spoken, rotating group: "Why do we remember his work?"
 
 ## Day 44
 

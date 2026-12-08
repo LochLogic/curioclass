@@ -24,7 +24,7 @@ s01-E4,Change it without telling anyone.,,,J,
 s01-E5,Talks only about an unrelated idea and needs repeated content prompts to respond.,,,I,
 s01-E6,Jo is wrong because Jo is different.,,,D,
 s01-E7,Our class is good because it is good.,,,E,
-s01-E8,What color is the trolley? and then no question about the claim.,,,F,
+s01-E8,What color is the bag? and then no question about the claim.,,,F,
 s01-E8,"Asked why, repeats the claim.",,,L,
 s02-R11,I do not know.,,,x,a missing reason is repaired with two puppets inside today's work; no score
 s02-X11,"Points to the row of cups, because she set them out.",,,A,
@@ -153,7 +153,7 @@ s04-X40d,Points to the whole frame and says it is all clues.,,,x,no single detai
 s04-E1,Puts the young bird first because it is the nicest.,,,A,
 s04-E1,"Jo returned the mitten, then Jo found it, then Ari dropped it.",,,H,
 s04-E1,Making a Path: people use the path first.,,,H,
-s04-E1b,People use the finished path.,,,H,a later event named as the one before
+s04-E1b,People use the finished path.,,,H,"a later event named as the one before, when it is not the card just before the star in the child's own row"
 s04-E1b,The card with the most stones.,,,A,
 s04-E2,Circles taking the pictures down because it is the last card.,,,B,
 s04-E2b,Tomorrow afternoon.,,,H,
@@ -208,7 +208,7 @@ s05-X51f,It has sharp eyes so it became our bird.,,,D,
 s05-X51g,"If everybody sings it, it becomes the anthem.",,,K,
 s05-X51h,"Yes, only children who say the words may be line leader.",,,L,
 s05-X51h,Everyone has to say the words.,,,E,
-s05-X51i,It says the words fast.,,,N,
+s05-X51i,I know the words by heart.,,,N,
 s05-X51j,Kites in one and jam in the other.,,,O,a difference only
 s05-X51j,Farm Town is doing it wrong.,,,M,
 s05-X51j,Every town does it.,,,F,
@@ -255,25 +255,25 @@ s06-X58a,"A dot on one item, because it is best.",,,D,
 s06-X58b,The windmill is best.,,,D,
 s06-X59a,A ferry.,,,B,
 s06-X59a,Because people work.,,,H,
-s06-E1,Only the gardener works because only that person gets money.,,,A,
 s06-E1,Says the names of the jobs and no action.,,,x,"a job name alone describes no work; no register letter, model one action"
-s06-E2,I do not know.,,,x,"no link made; no register letter, point to the classroom job chart and ask again"
+s06-E2,I do not know.,,,x,"no link made; no register letter, point to Our Jobs Chart and ask again"
 s06-E3,Only the gardener works because only that person gets money.,,,A,
 s06-E3,"The one at home is not work, because work at home is never paid.",,,I,
-s06-E4,Points to the window.,,,x,"a part of the room that shows no work; no register letter, ask what the people are doing"
+s06-E4,Dots the bare wall.,,,x,"a part of the room that shows no work; no register letter, ask what the people are doing"
 s06-E5,A baker uses pans.,,,B,
 s06-E5,A baker is a baker.,,,B,
 s06-E6,Pie tins.,,,B,
-s06-E7,Points to a person.,,,x,"a worker is not a tool; no register letter, ask what the worker holds or uses"
-s06-E8,"Puts the crown on the need mat, because I want it.",,,C,
+s06-E7,Circles a person.,,,x,"a worker is not a tool; no register letter, ask what the worker holds or uses"
+s06-E7,Circles the dough or the flour.,,,x,"dough and flour are used up, not tools; no register letter, ask what the bakers hold to work it"
+s06-E8,"Dots the crown, because I want it.",,,C,
 s06-E9,"Everybody needs mittens, so we all need the same things.",,,J,
 s06-E10,Wanting something makes it a need.,,,C,
 s06-E11,The puppet is best.,,,D,
 s06-E12,It is the best.,,,D,
 s06-E13,That is a notebook.,,,x,"a description, not a question; no register letter, model a question"
 s06-E14,Then he takes the dinosaur.,,,K,
-s06-E15,The shopkeeper is the buyer.,,,E,
-s06-E15,Buying and selling are the same.,,,E,
+s06-E15,Points to the shopkeeper as the buyer.,,,E,
+s06-E15,Points to the same person for buyer and seller.,,,E,
 s06-E16,A token on the bicycle repair.,,,F,
 s06-E17,"A token on the wooden spoon, because someone carried it.",,,F,
 s06-E18,Money appears when we need it.,,,G,

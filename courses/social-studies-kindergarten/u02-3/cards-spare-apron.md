@@ -20,4 +20,4 @@ Teacher says: "Circle the caring or fair action. Point to what he did."
 
 ## Key (teacher)
 
-Choice 1 is the right mark: sharing lets the classmate join. The girl's brush held out is also caring: accept a point to it and ask what she did. Choice 2 is appearance, not an action; choice 3 is clothes, not an action.
+Choice 1 is the right mark: sharing lets the classmate join. Choice 2 is appearance, not an action; choice 3 is clothes, not an action.

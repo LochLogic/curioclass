@@ -15,4 +15,4 @@ Art: plain line drawings, thick outlines, no writing, no brands. Scene 1 shows T
 
 ## Key (teacher)
 
-Fair: scene 3, M for Mo (P for Pat is not fair). Putting an unfair thing right: scene 3, M for Mo. Caring: scene 2 or scene 4. Responsible: scene 5. In charge: scene 1. A rule made: scene 6. A rule followed: scene 7.
+Fair: scene 3, M for Mo (P for Pat is not fair). Putting an unfair thing right: scene 3, M for Mo. Caring: scene 2 or scene 4. Responsible: scene 5. In charge: scene 1. A rule made: scene 6. A rule followed: scene 7; scene 3 also counts if the child says the line follows the turn order so Sam goes next. In any quality row, a different actor with a pictured action that fits the quality also counts (for example, scene 4 for responsible: Pat sets up the stage as Teacher Lena asked); judge the action named with "Who?", not the look.

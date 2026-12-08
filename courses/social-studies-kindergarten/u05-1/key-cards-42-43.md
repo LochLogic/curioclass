@@ -11,7 +11,7 @@ Teacher only. Keep out of the room until the cards are collected. Never print on
 
 ## Day 42, two question cards
 
-Key (teacher): card A with the thank-you card; card B with two groups at one table, the basket the Wampanoag brought; the Wampanoag nations live in Massachusetts today.
+Key (teacher): card A with the thank-you card; a pair who picks the flag and says the day thanks people who served the country is credited too. Card B with the two hands holding one basket of food (two groups sharing food; the Wampanoag brought food); a pair who picks the ship and says the English settlers came on it is credited too. The Wampanoag nations live in Massachusetts today.
 
 ## Day 43, practice cards for pairs
 

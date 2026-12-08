@@ -13,7 +13,7 @@ Days 57 to 61 finish the unit "Work and trade". Day 57 sets up a class store: si
 
 ## How the days run
 
-Day 57 reopens the F and G repair and the day 26 map and key, then the teacher sells a drawing for two tokens and a paper-folding service for three, roles swap, and tables place price tags and shelf symbols. Day 58 reopens E and F, gives each child five tokens in a named envelope, and runs the store while the teacher hears the day's ten. Day 59 begins with a saved token bought, reopens D and K, hears the next ten, and closes the wonder wall. Day 60 is the observation task: two minutes of directions, five blocks of three minutes, no completed example visible, and a quiet close. Day 61 returns the record by part, privately, and runs three groups for Work, Choice and Exchange.
+Day 57 reopens the F and G repair and the day 26 map and key, then the teacher sells a drawing for two tokens and a paper-folding service for three, roles swap, and tables place price tags and shelf symbols. Day 58 reopens E and F, gives each child five tokens in a named envelope, and runs the store while the teacher hears fifteen children in round one (item 7). Day 59 begins with a saved token bought, reopens D and K, hears the other fifteen, and closes the wonder wall. Day 60 is the observation task: two minutes of directions, five blocks of three minutes, no completed example visible, and a quiet close, while the teacher hears eighteen children in round two (the short spoken parts of items 2 to 6). Day 61 returns the record by part, privately, runs three groups for Work, Choice and Exchange, and hears round two's last twelve during the fresh tries.
 
 ## The ideas, at an adult's level
 

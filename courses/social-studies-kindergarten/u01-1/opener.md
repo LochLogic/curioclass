@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Two days, 1 and 2. On day 1 the class looks at Two Drawing Tables, hears the big question (What makes our class a good place to learn?), and starts a wonder wall where you write each volunteered wonder beside a picture. You also run the start-of-year check in ten minutes: three access observations, not a test. On day 2 the class hears Everyone Has a Place and sees that people like different things and still share one room. Nothing from these two days is scored; the scored explanation comes on day 9.
+Two days, 1 and 2. On day 1 the class looks at Two Drawing Tables, hears the big question (What makes our class a good place to learn?), and starts a wonder wall where you write each volunteered wonder beside a picture. You also run the start-of-year check in twelve minutes (eight on the 20-minute route): three access observations, not a test. On day 2 the class hears Everyone Has a Place and sees that people like different things and still share one room. Nothing from these two days is scored; the scored explanation comes on day 9.
 
 ## How the days run
 
-Each day is 20 minutes (30 on the longer route): a two-minute reopen, six minutes with the picture sequence, ten minutes of supported work, a two-minute exit. Day 1 swaps the supported work for the check. A child may pass and show an answer privately.
+Each day is 20 to 30 minutes. Day 2 on the 30-minute route: a three-minute reopen, eight minutes with the picture sequence, fourteen minutes of supported work, a five-minute exit (20-minute route: two, five, nine and four). Day 1 has no reopen and swaps the supported work for the check: twelve minutes of hook and wonder wall, twelve for the check, six for the exit (20-minute route: eight, eight and four). A child may pass and show an answer privately.
 
 ## The ideas, at an adult's level
 
