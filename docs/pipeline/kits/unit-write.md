@@ -87,6 +87,15 @@ earlier unit plan of this course exists, read it first, keep its shape and voice
   what the plan can inside existing time and list the disagreement in your pull request; never change days.csv.
 - Scored work is made on an earlier day than the score and has had its feedback first.
 - Leans on other subjects are named, never retaught.
+- From the Arts and Music pilot's final reads (music K to 2, 2026-12-09), faults that failed every unit:
+  - The safety step lists every hands-on, moving or equipment day in the Day list, check and respond days included,
+    never a sample.
+  - A wrong answer goes under the error letter whose text describes it; add a letter rather than reuse a near one.
+  - Field 4 never says "no retrieval" when days.csv's `retrieves` names one for a day of the unit: check the column.
+  - A check or respond day shows its minutes with set-up and clean-up inside the session.
+  - An item asks every part its id and the frame's evidence line name: "or" and "if" in a prompt drop a part.
+  - "Builds on" comes from the progression's `assumes` and the frame's Seams row. Each named source is one specific
+    work or page, never a collection's home page.
 - No pipeline notes in the plan (skeleton, gate, run or reviewer remarks); they go in your pull request.
 - Keep under the word cap (UNIT-PLAN.md "Length"; unitplan.py counts it) by choosing less, not by compressing words.
   Plain full sentences for a teacher reading quickly; no slash chains or shorthand.
