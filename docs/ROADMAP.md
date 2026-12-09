@@ -99,8 +99,9 @@ gaps), docs/TOOL-CONTRACT.md (what every tool must do). The decision and its rea
 - **State.** The per-topic catalog is a parts bin, not a queue: nothing is deleted, live tools stay live and claim no
   course coverage, and no catalog row is built because it exists. Demand comes only from plans and days, through
   the instrument list. Fixes that hold whatever happens (a wrong fact, a broken control) go ahead.
-- **The order** (Lemay, 2026-12-09, Desk cards q-tools-1 to 3). Step 1 runs now. Steps 2 to 5 wait until every
-  core unit plan is written, so the briefs work from the whole demand, and then start on Lemay's go:
+- **The order** (Lemay, 2026-12-09, Desk cards q-tools-1 to 3). Step 1 runs now. Steps 2 to 5, and firm tool
+  guidelines, wait until every unit plan of every subject is written (not only the core four), so they work from the
+  whole demand, and then start on Lemay's go:
   1. **The instrument list and its gate check.** Done (PR 703): 129 instruments; every days.csv tool name resolves;
      the check binds, a writer brings in a new tool with one row in the course's tool-asks.csv, and the lead
      adopts it into the list with `instruments.py adopt <course> <instrument>`.

@@ -2736,3 +2736,8 @@ the review's other recommendations as part of the foundation), these win.
 8. The eight-point admission test: liked as a guide, not locked as criteria. No play test is required: there are
    no testers yet.
 9. The contract audit (#121) covers only surviving tools: yes, but later, after more of the work above.
+- Later the same evening (Lemay, in the project chat): the deeper tool work (the regrouping, the briefs and firm
+  guidelines for tools, including the admission test and the class rules) waits until all unit plans are written,
+  in every subject, not only the core four. The caveats above showed that more understanding is needed before the
+  guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
+  unit plan" in point 1.
