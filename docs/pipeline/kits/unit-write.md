@@ -64,6 +64,9 @@ earlier unit plan of this course exists, read it first, keep its shape and voice
 - **Field 6:** one error or first idea per letter, with what it shows and its source or "from memory".
 - **Field 8:** tools and supplies with a free or found option; the safety step for any hands-on or moving day; a
   paper path for any digital step. A tool never judges a student.
+  Name a tool by its id in data/instruments.csv. A tool the unit needs that is not listed there is named anyway,
+  with "does not exist", and gets one row in data/plans/<course>/tool-asks.csv (instrument, title, unit, days,
+  mark, job, print_cannot, note). "Tools: None" is a full answer where print serves.
 - **Field 9:** the family note as {approach} asks (in English and Spanish where it says so; label them "English:" and
   "Spanish:").
 - **Field 10:** each source with its rights line and what was read, what the sensitivity read must study, and what

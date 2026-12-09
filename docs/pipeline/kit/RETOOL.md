@@ -215,3 +215,12 @@ Source: L174, before the day lanes restart.
 | Finding (stage that found / made it) | Where it went |
 |---|---|
 | Day skeletons stopped on some supplies, reference copies and fresh assessment packets (day skeleton rebuild / the materials data contract) | data.txt adds a `scored` column for new materials tables. day.txt follows the marks when writing days. |
+
+## Retool 16: KIT-VERSION 17 (2026-12-08)
+
+Source: the tool collection rethink (Lemay, 2026-12-08). No lane was restarted.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| Nothing told a writer what tools exist, and no check read a tool name: math and science days used 151 spellings for 129 instruments, and none matched a tool (tool rethink / sequence-write.md, which pointed at a tools file that was never made) | data/instruments.csv is that file. common.txt gains a Tools paragraph, unit-write.md a field 8 line, and the gate an `instruments` step (scripts/instruments.py check) |
+| A list could keep a needed tool out (tool rethink / Lemay) | A writer names a new tool with one row in the course's own data/plans/<course>/tool-asks.csv; the gate reads it as part of the list and notes it for the lead |

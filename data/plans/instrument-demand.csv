@@ -1,0 +1,839 @@
+instrument,family,class,state,course,lead_skill,days,kinds
+age-structured-population,population-ecosystem,model,open,environmental-science,env-human-population,2,Application 1; Understanding 1
+angle-drawing,geometry-drawing,instrument,paper,math-grade-4,m4-additive-angles,3,Application 2; Understanding 1
+angle-drawing,geometry-drawing,instrument,paper,math-grade-4,m4-angle-concepts,3,Understanding 3
+angle-drawing,geometry-drawing,instrument,paper,math-grade-4,m4-lines-angles,6,Check 1; Fluency 1; Understanding 4
+angle-drawing,geometry-drawing,instrument,paper,math-grade-4,m4-mixed-numbers,1,Application 1
+angle-drawing,geometry-drawing,instrument,paper,math-grade-4,m4-protractor,3,Understanding 3
+area-model,area-array,instrument,paper,algebra-i,alg1-completing-square,1,Understanding 1
+area-model,area-array,instrument,paper,algebra-i,alg1-factoring,1,Understanding 1
+area-model,area-array,instrument,paper,algebra-i,alg1-quadratic-forms-graphs,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-3,m3-area-concepts,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-3,m3-area-distributive,2,Fluency 1; Understanding 1
+area-model,area-array,instrument,paper,math-grade-3,m3-area-multiply,9,Application 5; Fluency 2; Understanding 2
+area-model,area-array,instrument,paper,math-grade-3,m3-division-meaning,4,Check 2; Respond 2
+area-model,area-array,instrument,paper,math-grade-3,m3-equal-groups,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-3,m3-mult-div-problems,2,Fluency 1; Understanding 1
+area-model,area-array,instrument,paper,math-grade-3,m3-mult-fluency,2,Check 1; Fluency 1
+area-model,area-array,instrument,paper,math-grade-3,m3-partition-shapes,3,Application 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-3,m3-perimeter,4,Application 4
+area-model,area-array,instrument,paper,math-grade-3,m3-quadrilaterals,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-3,m3-scaled-graphs,1,Respond 1
+area-model,area-array,instrument,paper,math-grade-3,m3-unit-fractions,1,Respond 1
+area-model,area-array,instrument,paper,math-grade-4,m3-compare-fractions,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-4,m3-fractions-number-line,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-4,m3-unit-fractions,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-4,m4-area-perimeter-formulas,1,Application 1
+area-model,area-array,instrument,paper,math-grade-4,m4-compare-fractions,2,Application 1; Understanding 1
+area-model,area-array,instrument,paper,math-grade-4,m4-divide-multidigit,13,Application 1; Check 2; Fluency 2; Respond 1; Understanding 7
+area-model,area-array,instrument,paper,math-grade-4,m4-equivalent-fractions,13,Application 1; Check 2; Fluency 3; Respond 1; Understanding 6
+area-model,area-array,instrument,paper,math-grade-4,m4-factors-multiples,1,Check 1
+area-model,area-array,instrument,paper,math-grade-4,m4-multiply-multidigit,11,Application 1; Check 2; Fluency 3; Understanding 5
+area-model,area-array,instrument,paper,math-grade-4,m4-multistep-problems,3,Application 3
+area-model,area-array,instrument,paper,math-grade-4,m4-patterns,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-4,m4-place-value-ten-times,1,Respond 1
+area-model,area-array,instrument,paper,math-grade-4,m4-read-compare-large,1,Check 1
+area-model,area-array,instrument,paper,math-grade-4,m4-tenths-hundredths,5,Application 1; Check 1; Fluency 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-5,m5-decimal-operations,7,Application 1; Check 1; Fluency 2; Respond 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-5,m5-divide-two-digit,5,Application 2; Fluency 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-5,m5-fraction-mult-problems,1,Application 1
+area-model,area-array,instrument,paper,math-grade-5,m5-fraction-times-whole,17,Application 2; Check 2; Respond 2; Understanding 11
+area-model,area-array,instrument,paper,math-grade-5,m5-multiply-algorithm,12,Check 3; Respond 3; Understanding 6
+area-model,area-array,instrument,paper,math-grade-5,m5-scaling,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-5,m5-unit-fraction-division,1,Application 1
+area-model,area-array,instrument,paper,math-grade-5,m5-volume-additive,5,Application 2; Understanding 3
+area-model,area-array,instrument,paper,math-grade-5,m5-volume-concepts,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-5,m5-volume-formulas,5,Check 1; Respond 1; Understanding 3
+area-model,area-array,instrument,paper,math-grade-6,m6-decimal-operations,3,Application 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-6,m6-divide-fractions,9,Application 4; Check 2; Respond 2; Understanding 1
+area-model,area-array,instrument,paper,math-grade-6,m6-equivalent-expressions,5,Check 1; Fluency 1; Understanding 3
+area-model,area-array,instrument,paper,math-grade-6,m6-four-quadrants,1,Application 1
+area-model,area-array,instrument,paper,math-grade-6,m6-gcf-lcm,2,Application 1; Understanding 1
+area-model,area-array,instrument,paper,math-grade-6,m6-long-division,1,Understanding 1
+area-model,area-array,instrument,paper,math-grade-6,m6-one-step-equations,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-6,m6-polygon-area,14,Application 2; Check 1; Fluency 2; Respond 2; Understanding 7
+area-model,area-array,instrument,paper,math-grade-6,m6-prism-volume-fractional,1,Application 1
+area-model,area-array,instrument,paper,math-grade-6,m6-surface-area-nets,3,Application 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-6,m6-unit-conversion,1,Application 1
+area-model,area-array,instrument,paper,math-grade-7,m7-angle-relationships,2,Check 1; Respond 1
+area-model,area-array,instrument,paper,math-grade-7,m7-area-volume-composite,3,Application 2; Understanding 1
+area-model,area-array,instrument,paper,math-grade-7,m7-circles,8,Application 3; Check 1; Respond 1; Understanding 3
+area-model,area-array,instrument,paper,math-grade-7,m7-linear-expressions,3,Fluency 1; Understanding 2
+area-model,area-array,instrument,paper,math-grade-7,m7-scale-drawings,6,Application 2; Check 1; Fluency 1; Understanding 2
+array,area-array,instrument,paper,math-grade-2,m2-arrays-equal-addends,4,Application 1; Understanding 3
+array,area-array,instrument,paper,math-grade-2,m2-measure-with-tools,1,Respond 1
+array,area-array,instrument,paper,math-grade-2,m2-odd-even,1,Check 1
+array,area-array,instrument,paper,math-grade-2,m2-partition-rows-columns,2,Application 1; Understanding 1
+array,area-array,instrument,paper,math-grade-3,m3-area-concepts,1,Understanding 1
+array,area-array,instrument,paper,math-grade-3,m3-division-meaning,11,Application 2; Check 2; Fluency 1; Respond 2; Understanding 4
+array,area-array,instrument,paper,math-grade-3,m3-equal-groups,7,Application 2; Fluency 1; Respond 1; Understanding 3
+array,area-array,instrument,paper,math-grade-3,m3-mult-div-problems,2,Application 1; Fluency 1
+array,area-array,instrument,paper,math-grade-3,m3-mult-fluency,3,Check 1; Fluency 2
+array,area-array,instrument,paper,math-grade-3,m3-properties,1,Understanding 1
+array,area-array,instrument,paper,math-grade-3,m3-scaled-graphs,2,Check 1; Respond 1
+array,area-array,instrument,paper,math-grade-4,m3-mult-fluency,1,Fluency 1
+array,area-array,instrument,paper,math-grade-4,m4-factors-multiples,8,Application 2; Check 1; Fluency 1; Respond 1; Understanding 3
+array,area-array,instrument,paper,math-grade-4,m4-patterns,4,Application 1; Understanding 3
+array,area-array,instrument,paper,math-grade-5,m5-volume-concepts,2,Understanding 2
+array,area-array,instrument,paper,math-grade-5,m5-volume-formulas,2,Understanding 2
+array,area-array,instrument,paper,math-grade-6,m6-gcf-lcm,2,Application 1; Understanding 1
+array,area-array,instrument,paper,math-grade-6,m6-negative-numbers,2,Check 1; Respond 1
+atoms-regrouping-in-a-reaction,particle-reaction,model,asked,science-grade-7,s7-reactions-atoms,1,Application 1
+bar-graph,data-displays,instrument,paper,algebra-i,alg1-data-displays,12,Application 6; Check 2; Fluency 2; Understanding 2
+bar-graph,data-displays,instrument,paper,math-grade-1,m1-data-three-categories,9,Application 4; Fluency 2; Understanding 3
+bar-graph,data-displays,instrument,paper,math-grade-2,m2-one-step-problems,1,Understanding 1
+bar-graph,data-displays,instrument,paper,math-grade-2,m2-picture-bar-graphs,7,Application 5; Understanding 2
+bar-graph,data-displays,instrument,paper,math-grade-3,m3-equal-groups,1,Check 1
+bar-graph,data-displays,instrument,paper,math-grade-3,m3-scaled-graphs,11,Application 5; Check 1; Respond 2; Understanding 3
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-add-no-new-ten,8,Application 1; Check 1; Fluency 3; Understanding 3
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-add-within-100,9,Application 2; Fluency 1; Respond 1; Understanding 5
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-all-problem-types,1,Application 1
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-compare-problems,1,Respond 1
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-count-to-120,4,Application 1; Fluency 2; Understanding 1
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-fluency-within-10,1,Check 1
+base-ten-blocks,place-value,instrument,paper,math-grade-1,m1-two-digit-place-value,26,Application 5; Fluency 7; Understanding 14
+base-ten-blocks,place-value,instrument,paper,math-grade-3,m3-add-sub-1000,2,Understanding 2
+base-ten-blocks,place-value,instrument,paper,math-grade-3,m3-division-meaning,1,Understanding 1
+base-ten-blocks,place-value,instrument,paper,math-grade-3,m3-mult-div-problems,1,Understanding 1
+base-ten-blocks,place-value,instrument,paper,math-grade-3,m3-multiples-of-ten,1,Understanding 1
+base-ten-blocks,place-value,instrument,paper,math-grade-4,m4-add-sub-algorithm,5,Application 1; Fluency 2; Understanding 2
+base-ten-blocks,place-value,instrument,paper,math-grade-4,m4-divide-multidigit,10,Application 1; Fluency 2; Understanding 7
+base-ten-blocks,place-value,instrument,paper,math-grade-4,m4-multiply-multidigit,9,Application 1; Fluency 3; Understanding 5
+basic-calculator,calculators,device,device,algebra-i,alg1-data-displays,9,Application 3; Check 2; Fluency 2; Understanding 2
+basic-calculator,calculators,device,device,algebra-i,alg1-domain-range,1,Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-equation-reasoning,3,Fluency 2; Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-exponential-functions,5,Application 1; Fluency 1; Understanding 3
+basic-calculator,calculators,device,device,algebra-i,alg1-factoring,2,Application 1; Fluency 1
+basic-calculator,calculators,device,device,algebra-i,alg1-function-notation,5,Application 1; Check 3; Fluency 1
+basic-calculator,calculators,device,device,algebra-i,alg1-graph-features-rates,1,Check 1
+basic-calculator,calculators,device,device,algebra-i,alg1-inequalities-two-variables,3,Application 1; Fluency 1; Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-linear-systems,6,Application 1; Check 1; Fluency 1; Understanding 3
+basic-calculator,calculators,device,device,algebra-i,alg1-linear-vs-exponential,6,Application 4; Check 1; Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-percent-change-interest,1,Application 1
+basic-calculator,calculators,device,device,algebra-i,alg1-piecewise-absolute-value,1,Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-quadratic-equations-reasoning,2,Application 2
+basic-calculator,calculators,device,device,algebra-i,alg1-quadratic-forms-graphs,4,Application 1; Fluency 1; Understanding 2
+basic-calculator,calculators,device,device,algebra-i,alg1-quadratic-formula,1,Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-quadratic-patterns,4,Application 3; Check 1
+basic-calculator,calculators,device,device,algebra-i,alg1-rational-irrational,1,Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-scatter-linear-models,6,Application 2; Fluency 2; Understanding 2
+basic-calculator,calculators,device,device,algebra-i,alg1-two-way-tables,2,Application 1; Check 1
+basic-calculator,calculators,device,device,algebra-i,alg1-vertex-form,2,Application 1; Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-vertex-form-max-min,1,Understanding 1
+basic-calculator,calculators,device,device,algebra-i,alg1-writing-equations-constraints,3,Application 1; Check 1; Understanding 1
+body-feedback,population-ecosystem,model,asked,biology,bio-homeostasis-feedback,5,Application 3; Understanding 2
+box-plot,data-displays,instrument,paper,math-grade-6,m6-data-displays,1,Understanding 1
+box-plot,data-displays,instrument,paper,math-grade-6,m6-statistical-questions,3,Application 1; Check 1; Respond 1
+box-plot,data-displays,instrument,paper,math-grade-7,m7-chance-probability,2,Check 1; Respond 1
+box-plot,data-displays,instrument,paper,math-grade-7,m7-compare-populations,2,Understanding 2
+box-plot,data-displays,instrument,paper,math-grade-7,m7-random-samples,6,Application 3; Check 1; Understanding 2
+box-plot,data-displays,instrument,paper,math-grade-7,m7-two-step-equations,1,Check 1
+box-plot,data-displays,instrument,paper,statistics,stat-quantitative-distributions,3,Application 1; Fluency 1; Understanding 1
+calculator,calculators,device,device,math-grade-7,m7-circles,9,Application 4; Check 1; Respond 1; Understanding 3
+calculator,calculators,device,device,math-grade-7,m7-compare-populations,2,Understanding 2
+calculator,calculators,device,device,math-grade-7,m7-percent-problems,8,Application 7; Understanding 1
+calculator,calculators,device,device,math-grade-7,m7-random-samples,6,Application 3; Check 1; Understanding 2
+calculator,calculators,device,device,math-grade-7,m7-rational-problems,3,Application 3
+calculator,calculators,device,device,math-grade-7,m7-unit-rate-fractions,2,Check 1; Respond 1
+calculator,calculators,device,device,math-grade-8,m8-function-define,1,Check 1
+calculator,calculators,device,device,math-grade-8,m8-irrational-numbers,1,Application 1
+calculator,calculators,device,device,math-grade-8,m8-scientific-notation,8,Application 2; Fluency 4; Understanding 2
+calculator,calculators,device,device,math-grade-8,m8-volume-curved,8,Application 2; Fluency 1; Understanding 5
+calculator,calculators,device,device,physics,phys-crust-ages,1,Fluency 1
+calculator,calculators,device,device,physics,phys-energy-motion-position,1,Fluency 1
+calculator,calculators,device,device,physics,phys-gravity-coulomb,4,Check 1; Understanding 3
+calculator,calculators,device,device,physics,phys-momentum-conservation,1,Fluency 1
+calculator,calculators,device,device,physics,phys-newton-second-law,2,Check 1; Fluency 1
+calculator,calculators,device,device,physics,phys-orbits,3,Check 1; Fluency 1; Understanding 1
+calculator,calculators,device,device,physics,phys-sun-fusion-lifespan,1,Application 1
+calculator,calculators,device,device,physics,phys-wave-math,4,Application 1; Check 2; Fluency 1
+carbon-in-and-out-of-the-air-against-temperature,earth-systems,model,asked,science-grade-7,s7-climate-change-evidence,3,Application 2; Understanding 1
+carbon-stock-and-flow,earth-systems,model,asked,chemistry,chem-carbon-cycle-quantitative,3,Application 3
+cause-effect-model,drawn-models,instrument,paper,science-grade-3,s3-variation-advantage,2,Application 2
+circuit-paths,forces-fields-circuits,model,unsigned,science-grade-4,s4-energy-transfer,2,Application 2
+collision-and-equilibrium,particle-reaction,model,asked,chemistry,chem-equilibrium-design,4,Application 2; Understanding 2
+collision-and-equilibrium,particle-reaction,model,asked,chemistry,chem-reaction-rates,1,Understanding 1
+collisions-with-varied-mass-and-speed,forces-fields-circuits,model,built,science-grade-8,s8-kinetic-energy-graphs,2,Application 1; Understanding 1
+computer-algebra-system,other,device,open,algebra-ii,alg2-polynomial-arithmetic,1,Check 1
+computer-algebra-system,other,device,open,algebra-ii,alg2-rational-functions,1,Fluency 1
+contaminant-pathway,earth-systems,model,open,environmental-science,env-exposure-risk,1,Application 1
+contaminant-pathway,earth-systems,model,open,environmental-science,env-mining-legacy,1,Understanding 1
+contour-map-and-profile,earth-systems,model,open,earth-and-space-science,ess-topographic-maps,5,Application 1; Check 1; Fluency 1; Understanding 2
+conversion-table,other,instrument,paper,math-grade-4,m4-mult-comparison,1,Check 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-domain-range,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-equation-reasoning,1,Check 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-exponential-functions,4,Application 1; Fluency 2; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-function-notation,2,Check 2
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-graph-features-rates,3,Application 2; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-inequalities-two-variables,3,Application 1; Understanding 2
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-linear-systems,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-linear-vs-exponential,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-piecewise-absolute-value,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-quadratic-equations-reasoning,2,Application 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-quadratic-forms-graphs,4,Application 1; Fluency 1; Understanding 2
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-quadratic-formula,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-quadratic-patterns,3,Application 2; Check 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-rearrange-formulas,2,Fluency 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-scatter-linear-models,3,Application 2; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-two-way-tables,1,Check 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-vertex-form,1,Fluency 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-vertex-form-max-min,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-i,alg1-writing-equations-constraints,2,Check 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-exponential-growth-rational-inputs,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-factors-zeros-graphs,2,Application 1; Fluency 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-quadratics-complex-solutions,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-rational-functions,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-sequences,2,Fluency 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-transformations-functions,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,algebra-ii,alg2-trig-functions-graphs,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,calculus,calc-implicit-differentiation,2,Understanding 2
+coordinate-plane,plane-grapher,instrument,paper,calculus,calc-parametric-vector-motion,2,Understanding 2
+coordinate-plane,plane-grapher,instrument,paper,math-grade-5,m5-coordinate-system,5,Check 1; Respond 1; Understanding 3
+coordinate-plane,plane-grapher,instrument,paper,math-grade-5,m5-graph-points,2,Application 2
+coordinate-plane,plane-grapher,instrument,paper,math-grade-5,m5-two-patterns,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-dependent-variables,3,Application 2; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-divide-fractions,2,Check 1; Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-equivalent-expressions,1,Check 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-equivalent-ratios,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-four-quadrants,6,Application 3; Understanding 3
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-negative-numbers,2,Check 1; Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-one-step-equations,2,Check 1; Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-polygon-area,1,Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-6,m6-ratio-language,2,Check 1; Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-7,m7-circles,2,Application 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-7,m7-proportional-graphs,4,Application 1; Understanding 3
+coordinate-plane,plane-grapher,instrument,paper,math-grade-7,m7-proportional-tables,7,Application 2; Check 3; Respond 2
+coordinate-plane,plane-grapher,instrument,paper,math-grade-7,m7-scale-drawings,1,Respond 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m4-symmetry,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-dilations-similarity,2,Application 1; Check 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-function-compare,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-function-define,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-function-model,2,Application 2
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-function-qualitative,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-linear-models-data,1,Application 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-linear-relationships,6,Application 1; Fluency 1; Understanding 4
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-linear-systems,3,Understanding 3
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-proportional-compare,3,Application 1; Fluency 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-rigid-motions,2,Fluency 1; Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-scatter-plots,4,Understanding 4
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-slope-similar-triangles,1,Understanding 1
+coordinate-plane,plane-grapher,instrument,paper,math-grade-8,m8-transformations-coordinates,4,Fluency 2; Understanding 2
+cross-and-meiosis,genetics-selection-cell,model,asked,biology,bio-dna-chromosomes-traits,1,Understanding 1
+cross-and-meiosis,genetics-selection-cell,model,asked,biology,bio-sources-of-variation,1,Understanding 1
+cross-and-meiosis,genetics-selection-cell,model,asked,biology,bio-trait-distribution,4,Application 2; Fluency 1; Understanding 1
+cross-section-builder,earth-systems,model,open,earth-and-space-science,ess-geologic-time-numbers,1,Application 1
+cross-section-builder,earth-systems,model,open,earth-and-space-science,ess-relative-dating,3,Understanding 3
+crosses-over-generations,genetics-selection-cell,model,asked,science-grade-8,s8-inheritance,2,Application 2
+decay-and-half-life,particle-reaction,model,asked,chemistry,chem-nuclear-processes,3,Fluency 1; Understanding 2
+dna-to-protein-code,genetics-selection-cell,model,asked,biology,bio-dna-to-protein,3,Application 2; Understanding 1
+dna-to-protein-code,genetics-selection-cell,model,asked,biology,bio-mitosis-differentiation,1,Fluency 1
+dot-plot,data-displays,instrument,paper,math-grade-2,m2-fluency-within-100,1,Check 1
+dot-plot,data-displays,instrument,paper,math-grade-2,m2-line-plots,1,Understanding 1
+dot-plot,data-displays,instrument,paper,math-grade-2,m2-measure-with-tools,1,Respond 1
+dot-plot,data-displays,instrument,paper,math-grade-3,m3-line-plots,2,Application 1; Understanding 1
+dot-plot,data-displays,instrument,paper,math-grade-4,m4-line-plots-eighths,2,Application 1; Understanding 1
+dot-plot,data-displays,instrument,paper,math-grade-5,m5-line-plots,2,Application 2
+dot-plot,data-displays,instrument,paper,math-grade-6,m6-center-variability,7,Application 2; Understanding 5
+dot-plot,data-displays,instrument,paper,math-grade-6,m6-statistical-questions,6,Application 2; Check 1; Respond 1; Understanding 2
+dot-plot,data-displays,instrument,paper,math-grade-7,m7-chance-probability,2,Check 1; Respond 1
+dot-plot,data-displays,instrument,paper,math-grade-7,m7-compare-populations,2,Understanding 2
+dot-plot,data-displays,instrument,paper,math-grade-7,m7-random-samples,6,Application 3; Check 1; Understanding 2
+dot-plot,data-displays,instrument,paper,math-grade-7,m7-two-step-equations,1,Check 1
+dot-plot,data-displays,instrument,paper,statistics,stat-one-mean,3,Understanding 3
+dot-plot,data-displays,instrument,paper,statistics,stat-paired-data,3,Application 1; Understanding 2
+dot-plot,data-displays,instrument,paper,statistics,stat-quantitative-distributions,2,Application 1; Understanding 1
+dot-plot,data-displays,instrument,paper,statistics,stat-sampling-design,1,Understanding 1
+dot-plot,data-displays,instrument,paper,statistics,stat-sampling-distributions,3,Understanding 3
+dot-plot,data-displays,instrument,paper,statistics,stat-two-means,1,Understanding 1
+double-number-line,number-line,instrument,paper,math-grade-6,m6-equivalent-ratios,7,Application 3; Fluency 1; Understanding 3
+double-number-line,number-line,instrument,paper,math-grade-6,m6-percent,4,Fluency 1; Understanding 3
+double-number-line,number-line,instrument,paper,math-grade-6,m6-ratio-language,4,Check 2; Respond 2
+double-number-line,number-line,instrument,paper,math-grade-6,m6-unit-conversion,5,Application 1; Check 2; Fluency 1; Respond 1
+double-number-line,number-line,instrument,paper,math-grade-6,m6-unit-rate,4,Application 2; Understanding 2
+double-number-line,number-line,instrument,paper,math-grade-7,m7-percent-problems,13,Application 8; Fluency 1; Understanding 4
+double-number-line,number-line,instrument,paper,math-grade-7,m7-unit-rate-fractions,8,Application 1; Check 2; Fluency 1; Respond 2; Understanding 2
+drawn-convection-model,drawn-models,instrument,paper,physics,phys-earth-interior-convection,1,Application 1
+drawn-crater-count-grid,drawn-models,instrument,paper,physics,phys-early-earth-history,1,Application 1
+drawn-design-comparison-table,drawn-models,instrument,paper,physics,phys-collision-safety-design,5,Application 5
+drawn-earth-system-model,drawn-models,instrument,paper,physics,phys-earth-interior-convection,4,Application 1; Check 1; Understanding 2
+drawn-earth-system-model,drawn-models,instrument,paper,physics,phys-landforms-scales,3,Application 2; Check 1
+drawn-energy-bar-chart,drawn-models,instrument,paper,physics,phys-energy-motion-position,2,Application 2
+drawn-evidence-map,drawn-models,instrument,paper,physics,phys-crust-ages,3,Application 1; Understanding 2
+drawn-evidence-map,drawn-models,instrument,paper,physics,phys-earth-interior-convection,2,Understanding 2
+drawn-field-and-energy-model,drawn-models,instrument,paper,physics,phys-energy-motion-position,3,Check 1; Understanding 2
+drawn-field-and-energy-model,drawn-models,instrument,paper,physics,phys-field-energy-interactions,1,Application 1
+drawn-field-diagram,drawn-models,instrument,paper,physics,phys-field-energy-interactions,1,Application 1
+drawn-formation-timeline,drawn-models,instrument,paper,physics,phys-early-earth-history,5,Application 2; Check 2; Understanding 1
+drawn-investigation-table,drawn-models,instrument,paper,physics,phys-electromagnetism,4,Application 4
+drawn-momentum-table,drawn-models,instrument,paper,physics,phys-momentum-conservation,1,Application 1
+drawn-motion-graph,drawn-models,instrument,paper,physics,phys-newton-second-law,8,Application 4; Check 1; Fluency 1; Understanding 2
+drawn-signal-and-energy-diagram,drawn-models,instrument,paper,physics,phys-wave-math,1,Application 1
+drawn-signal-and-energy-diagram,drawn-models,instrument,paper,physics,phys-wave-technologies,4,Application 1; Understanding 3
+drawn-signal-grid,drawn-models,instrument,paper,physics,phys-digital-information,2,Application 1; Understanding 1
+drawn-spectra-and-history-model,drawn-models,instrument,paper,physics,phys-big-bang-evidence,3,Understanding 3
+drawn-spectra-and-history-model,drawn-models,instrument,paper,physics,phys-stars-make-elements,1,Understanding 1
+drawn-spectra-and-history-model,drawn-models,instrument,paper,physics,phys-sun-fusion-lifespan,4,Application 2; Check 2
+drawn-wave-and-photon-model,drawn-models,instrument,paper,physics,phys-em-radiation-effects,1,Check 1
+drawn-wave-and-photon-model,drawn-models,instrument,paper,physics,phys-wave-particle-light,6,Application 2; Check 1; Understanding 3
+drawn-wave-graph,drawn-models,instrument,paper,physics,phys-wave-math,1,Application 1
+dynamic-geometry,geometry-drawing,instrument,external,geometry,geo-constructions,1,Understanding 1
+dynamic-geometry,geometry-drawing,instrument,external,math-grade-7,m7-triangle-conditions,2,Application 2
+earth-moon-and-sun-from-any-point-of-view,earth-sun-moon,model,unsigned,science-grade-8,s8-earth-sun-moon,5,Application 5
+earth-moon-and-sun-from-any-point-of-view,earth-sun-moon,model,unsigned,science-grade-8,s8-gravity-mass,2,Application 2
+earthquake-location,earth-systems,model,unsigned,earth-and-space-science,ess-earthquake-location,4,Check 2; Fluency 1; Understanding 1
+ecosystem-population-model,population-ecosystem,model,asked,science-grade-7,s7-biodiversity-solutions,2,Application 2
+ecosystem-population-model,population-ecosystem,model,asked,science-grade-7,s7-ecosystem-disruption,1,Application 1
+ecosystem-population-model,population-ecosystem,model,asked,science-grade-7,s7-interaction-patterns,1,Application 1
+ecosystem-population-model,population-ecosystem,model,asked,science-grade-7,s7-resources-populations,4,Application 4
+electricity-mix,design-planners,model,open,environmental-science,env-energy-systems,1,Application 1
+energy-accounting,earth-systems,model,asked,chemistry,chem-energy-accounting,3,Application 3
+energy-balance,earth-systems,model,asked,chemistry,chem-earth-energy-climate,3,Application 2; Understanding 1
+energy-balance-climate-model,earth-systems,model,open,earth-and-space-science,ess-climate-model-test,3,Application 2; Understanding 1
+energy-pyramid-and-carbon-reservoir,population-ecosystem,model,asked,biology,bio-carbon-cycle,2,Application 1; Understanding 1
+energy-pyramid-and-carbon-reservoir,population-ecosystem,model,asked,biology,bio-energy-pyramids,4,Application 3; Fluency 1
+equation-balance,equation-balance,instrument,paper,math-grade-6,m6-one-step-equations,5,Check 2; Fluency 1; Respond 1; Understanding 1
+equation-balance,equation-balance,instrument,paper,math-grade-7,m7-angle-relationships,2,Application 2
+equation-balance,equation-balance,instrument,paper,math-grade-7,m7-area-volume-composite,2,Application 1; Understanding 1
+equation-balance,equation-balance,instrument,paper,math-grade-7,m7-percent-problems,2,Check 1; Respond 1
+equation-balance,equation-balance,instrument,paper,math-grade-7,m7-two-step-equations,8,Application 2; Check 1; Fluency 2; Respond 1; Understanding 2
+equation-balance,equation-balance,instrument,paper,math-grade-8,m8-linear-equations,2,Understanding 2
+field-lines-around-magnets-and-coils,forces-fields-circuits,model,asked,science-grade-8,s8-electromagnetic-forces,3,Application 3
+field-lines-around-magnets-and-coils,forces-fields-circuits,model,asked,science-grade-8,s8-fields,4,Application 4
+fishery-and-species-protection,population-ecosystem,model,asked,biology,bio-biodiversity-simulation,13,Application 7; Check 1; Respond 1; Understanding 4
+force-arrow-drawing,drawn-models,instrument,paper,science-grade-3,s3-balanced-forces,13,Application 2; Check 2; Fluency 2; Respond 2; Understanding 5
+force-arrow-drawing,drawn-models,instrument,paper,science-grade-3,s3-design-problem,1,Check 1
+force-arrow-drawing,drawn-models,instrument,paper,science-grade-3,s3-magnet-static,8,Application 3; Check 2; Fluency 1; Respond 1; Understanding 1
+force-arrow-drawing,drawn-models,instrument,paper,science-grade-3,s3-motion-patterns,1,Check 1
+fraction-strip,number-line,instrument,paper,math-grade-5,m5-add-sub-unlike,7,Check 1; Fluency 1; Respond 1; Understanding 4
+fraction-strip,number-line,instrument,paper,math-grade-5,m5-fraction-add-sub-problems,1,Application 1
+fraction-strip,number-line,instrument,paper,math-grade-6,m6-divide-fractions,2,Understanding 2
+function-table,plane-grapher,instrument,paper,calculus,calc-derivative-definition,1,Understanding 1
+function-table,plane-grapher,instrument,paper,calculus,calc-limits-meaning,3,Fluency 1; Understanding 2
+function-table,plane-grapher,instrument,paper,calculus,calc-parametric-vector-motion,1,Application 1
+function-table,plane-grapher,instrument,paper,calculus,calc-rates-motion,1,Application 1
+function-table,plane-grapher,instrument,paper,calculus,calc-riemann-sums,1,Understanding 1
+function-table,plane-grapher,instrument,paper,calculus,calc-series-convergence,1,Understanding 1
+function-table,plane-grapher,instrument,paper,calculus,calc-taylor-polynomials,1,Understanding 1
+function-table,plane-grapher,instrument,paper,math-grade-5,m5-two-patterns,2,Understanding 2
+function-table,plane-grapher,instrument,paper,math-grade-6,m6-dependent-variables,4,Application 2; Understanding 2
+function-table,plane-grapher,instrument,paper,math-grade-6,m6-one-step-equations,2,Check 1; Respond 1
+function-table,plane-grapher,instrument,paper,math-grade-7,m7-proportional-equations,4,Application 1; Understanding 3
+function-table,plane-grapher,instrument,paper,math-grade-7,m7-proportional-graphs,4,Application 1; Understanding 3
+function-table,plane-grapher,instrument,paper,math-grade-7,m7-proportional-tables,13,Application 4; Check 2; Fluency 2; Respond 2; Understanding 3
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-domain-range,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-exponential-functions,5,Application 1; Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-factoring,2,Application 1; Fluency 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-function-notation,2,Application 1; Fluency 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-inequalities-two-variables,3,Application 1; Fluency 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-linear-systems,5,Application 1; Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-linear-vs-exponential,3,Application 3
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-percent-change-interest,1,Application 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-piecewise-absolute-value,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-quadratic-equations-reasoning,2,Application 2
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-quadratic-forms-graphs,4,Application 1; Fluency 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-quadratic-formula,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-quadratic-patterns,3,Application 3
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-rational-irrational,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-scatter-linear-models,2,Fluency 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-two-way-tables,1,Application 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-vertex-form,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-vertex-form-max-min,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-i,alg1-writing-equations-constraints,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-combining-functions-models,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-exp-log-graphs,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-exponential-growth-rational-inputs,2,Check 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-factors-zeros-graphs,4,Application 1; Fluency 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-logarithms,3,Fluency 3
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-number-e-continuous,1,Application 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-polynomial-arithmetic,4,Application 1; Check 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-polynomial-division-remainder,1,Application 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-quadratics-complex-solutions,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-radical-equations,1,Application 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-rational-equations,1,Fluency 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-rational-exponents,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-rational-functions,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-sequences,2,Check 1; Fluency 1
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-transformations-functions,5,Application 2; Understanding 3
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-trig-functions-graphs,4,Application 4
+grapher,plane-grapher,instrument,unsigned,algebra-ii,alg2-unit-circle-radians,4,Check 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-accumulation-motion,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-arc-length,2,Fluency 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-area-between-curves,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-concavity-sketching,3,Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-continuity,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-derivative-definition,4,Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-derivative-rules,3,Application 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,calculus,calc-fundamental-theorem,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-implicit-differentiation,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-improper-integrals,2,Understanding 2
+grapher,plane-grapher,instrument,unsigned,calculus,calc-limit-techniques,3,Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-limits-meaning,4,Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-linearization-limits,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-mean-value-extrema,4,Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-parametric-vector-motion,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-polar-calculus,2,Understanding 2
+grapher,plane-grapher,instrument,unsigned,calculus,calc-power-series,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-rates-motion,3,Understanding 3
+grapher,plane-grapher,instrument,unsigned,calculus,calc-separable-models,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-slope-fields-euler,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,calculus,calc-taylor-polynomials,2,Understanding 2
+grapher,plane-grapher,instrument,unsigned,calculus,calc-volume,2,Understanding 2
+grapher,plane-grapher,instrument,unsigned,geometry,geo-circle-parabola-equations,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,geometry,geo-scaling-area-volume,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,precalculus,,3,Check 3
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-composition,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-conics,6,Application 1; Fluency 1; Understanding 4
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-exp-log-models,3,Application 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-function-analysis,5,Application 1; Understanding 4
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-informal-limits,4,Application 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-inverse-functions,3,Application 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-inverse-trig,3,Application 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-logarithmic-functions,3,Respond 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-matrix-transformations,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-parametric,5,Application 2; Fluency 1; Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-polar-graphs,4,Application 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-polynomial-complex-zeros,4,Fluency 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-rates-of-change,2,Understanding 2
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-rational-functions-inequalities,4,Application 1; Understanding 3
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-special-angles-symmetry,1,Understanding 1
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-trig-equations,2,Application 1; Understanding 1
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-trig-graphs,5,Fluency 1; Understanding 4
+grapher,plane-grapher,instrument,unsigned,precalculus,pc-trig-identities,1,Understanding 1
+green-infrastructure-planning,design-planners,model,open,environmental-science,env-solution-design,1,Application 1
+heat-and-land-cover-map,earth-systems,model,open,environmental-science,env-urban-heat,2,Application 2
+histogram,data-displays,instrument,paper,math-grade-6,m6-data-displays,1,Understanding 1
+histogram,data-displays,instrument,paper,math-grade-6,m6-statistical-questions,4,Application 2; Check 1; Respond 1
+histogram,data-displays,instrument,paper,statistics,stat-chi-square,1,Understanding 1
+histogram,data-displays,instrument,paper,statistics,stat-position-normal,3,Application 1; Understanding 2
+histogram,data-displays,instrument,paper,statistics,stat-quantitative-distributions,1,Understanding 1
+histogram,data-displays,instrument,paper,statistics,stat-random-variables,1,Understanding 1
+histogram,data-displays,instrument,paper,statistics,stat-sampling-distributions,3,Understanding 3
+layered-ocean-and-upwelling,earth-systems,model,open,earth-and-space-science,ess-enso,1,Understanding 1
+layered-ocean-and-upwelling,earth-systems,model,open,earth-and-space-science,ess-ocean-circulation,1,Understanding 1
+life-cycle-model,drawn-models,instrument,paper,science-grade-3,s3-environment-traits,1,Check 1
+life-cycle-model,drawn-models,instrument,paper,science-grade-3,s3-life-cycles,11,Application 4; Check 2; Respond 1; Understanding 4
+light-curve-and-transit,waves-light,model,open,earth-and-space-science,ess-stars-exoplanets,4,Application 1; Check 1; Fluency 1; Understanding 1
+light-path-box,waves-light,model,asked,science-grade-4,s4-light-eye,1,Understanding 1
+light-paths-through-materials,waves-light,model,asked,science-grade-6,s6-light-paths,2,Understanding 2
+matrix-tool,other,device,open,precalculus,pc-matrix-operations,3,Application 1; Check 1; Understanding 1
+matrix-tool,other,device,open,precalculus,pc-matrix-systems,2,Application 1; Understanding 1
+matter-through-an-ecosystem,population-ecosystem,model,asked,science-grade-7,s7-photosynthesis,3,Application 3
+mole-and-balance,particle-reaction,model,asked,chemistry,chem-conservation-mole,2,Fluency 1; Understanding 1
+molecules-through-the-body,particle-reaction,model,asked,science-grade-7,s7-body-systems-food,2,Application 1; Understanding 1
+natural-selection,genetics-selection-cell,model,asked,biology,bio-natural-selection-factors,4,Application 2; Understanding 2
+natural-selection,genetics-selection-cell,model,asked,biology,bio-trait-proportion-shifts,1,Application 1
+net,geometry-drawing,instrument,paper,math-grade-6,m6-polygon-area,3,Application 1; Check 1; Respond 1
+net,geometry-drawing,instrument,paper,math-grade-6,m6-surface-area-nets,4,Application 1; Fluency 1; Understanding 2
+net,geometry-drawing,instrument,paper,math-grade-7,m7-angle-relationships,2,Check 1; Respond 1
+net,geometry-drawing,instrument,paper,math-grade-7,m7-area-volume-composite,3,Application 2; Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-binomial-geometric,1,Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-confidence-proportion,1,Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-errors-power,1,Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-one-mean,1,Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-position-normal,4,Application 1; Fluency 1; Understanding 2
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-sampling-distributions,3,Application 1; Fluency 1; Understanding 1
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-test-proportion,3,Understanding 3
+normal-curve,statistical-simulation,instrument,paper,statistics,stat-two-proportions,2,Understanding 2
+number-line,number-line,instrument,paper,math-grade-2,m2-add-sub-within-100,1,Respond 1
+number-line,number-line,instrument,paper,math-grade-2,m2-hundreds-unit,1,Check 1
+number-line,number-line,instrument,paper,math-grade-2,m2-number-line,16,Application 2; Check 1; Fluency 2; Understanding 11
+number-line,number-line,instrument,paper,math-grade-2,m2-two-step-problems,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-3,m3-add-sub-1000,5,Check 2; Fluency 2; Respond 1
+number-line,number-line,instrument,paper,math-grade-3,m3-compare-fractions,2,Application 1; Fluency 1
+number-line,number-line,instrument,paper,math-grade-3,m3-division-meaning,2,Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-3,m3-equal-groups,1,Check 1
+number-line,number-line,instrument,paper,math-grade-3,m3-equivalent-fractions,2,Fluency 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-3,m3-fractions-number-line,7,Application 3; Understanding 4
+number-line,number-line,instrument,paper,math-grade-3,m3-line-plots,4,Application 1; Check 1; Respond 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-3,m3-mass-volume,3,Application 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-3,m3-mult-div-problems,1,Application 1
+number-line,number-line,instrument,paper,math-grade-3,m3-multiples-of-ten,2,Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-3,m3-partition-shapes,3,Application 1; Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-3,m3-round,4,Fluency 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-3,m3-scaled-graphs,1,Respond 1
+number-line,number-line,instrument,paper,math-grade-3,m3-time,4,Application 4
+number-line,number-line,instrument,paper,math-grade-3,m3-two-step-problems,4,Application 4
+number-line,number-line,instrument,paper,math-grade-3,m3-unit-fractions,3,Application 1; Respond 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m3-compare-fractions,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m3-fractions-number-line,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m3-unit-fractions,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m4-add-sub-algorithm,1,Respond 1
+number-line,number-line,instrument,paper,math-grade-4,m4-compare-fractions,2,Application 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m4-decimal-notation,4,Fluency 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-4,m4-equivalent-fractions,14,Application 1; Check 2; Fluency 3; Respond 2; Understanding 6
+number-line,number-line,instrument,paper,math-grade-4,m4-factors-multiples,2,Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-4,m4-fraction-add-sub,3,Understanding 3
+number-line,number-line,instrument,paper,math-grade-4,m4-fraction-times-whole,8,Application 2; Check 1; Fluency 1; Understanding 4
+number-line,number-line,instrument,paper,math-grade-4,m4-line-plots-eighths,3,Application 2; Understanding 1
+number-line,number-line,instrument,paper,math-grade-4,m4-measurement-problems,4,Application 4
+number-line,number-line,instrument,paper,math-grade-4,m4-mixed-numbers,7,Application 3; Fluency 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-4,m4-mult-comparison,2,Application 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-4,m4-round-any-place,4,Application 1; Fluency 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-4,m4-tenths-hundredths,6,Application 2; Check 1; Fluency 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-4,m4-unit-conversion,6,Application 2; Understanding 4
+number-line,number-line,instrument,paper,math-grade-5,m5-add-sub-unlike,7,Check 1; Fluency 1; Respond 1; Understanding 4
+number-line,number-line,instrument,paper,math-grade-5,m5-fraction-add-sub-problems,1,Application 1
+number-line,number-line,instrument,paper,math-grade-5,m5-fraction-as-division,7,Application 2; Check 1; Respond 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-5,m5-fraction-mult-problems,1,Application 1
+number-line,number-line,instrument,paper,math-grade-5,m5-fraction-times-whole,6,Check 1; Understanding 5
+number-line,number-line,instrument,paper,math-grade-5,m5-line-plots,2,Application 2
+number-line,number-line,instrument,paper,math-grade-5,m5-measurement-conversion,1,Application 1
+number-line,number-line,instrument,paper,math-grade-5,m5-multiply-algorithm,1,Check 1
+number-line,number-line,instrument,paper,math-grade-5,m5-place-value-decimals,3,Application 1; Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-5,m5-powers-of-ten,8,Application 2; Check 1; Respond 1; Understanding 4
+number-line,number-line,instrument,paper,math-grade-5,m5-read-compare-thousandths,2,Fluency 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-5,m5-round-decimals,2,Fluency 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-5,m5-scaling,6,Application 1; Understanding 5
+number-line,number-line,instrument,paper,math-grade-5,m5-unit-fraction-division,10,Application 3; Understanding 7
+number-line,number-line,instrument,paper,math-grade-6,m6-divide-fractions,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-6,m6-gcf-lcm,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-6,m6-inequalities,3,Application 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-6,m6-negative-numbers,7,Application 1; Check 2; Respond 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-6,m6-order-absolute-value,3,Fluency 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-7,m7-chance-probability,5,Application 1; Understanding 4
+number-line,number-line,instrument,paper,math-grade-7,m7-compound-events,3,Application 2; Understanding 1
+number-line,number-line,instrument,paper,math-grade-7,m7-percent-problems,2,Check 1; Respond 1
+number-line,number-line,instrument,paper,math-grade-7,m7-probability-models,1,Understanding 1
+number-line,number-line,instrument,paper,math-grade-7,m7-rational-add-subtract,12,Application 2; Check 2; Fluency 2; Respond 2; Understanding 4
+number-line,number-line,instrument,paper,math-grade-7,m7-rational-multiply-divide,5,Application 1; Fluency 1; Understanding 3
+number-line,number-line,instrument,paper,math-grade-7,m7-rational-problems,5,Application 3; Fluency 1; Understanding 1
+number-line,number-line,instrument,paper,math-grade-7,m7-two-step-inequalities,5,Application 2; Fluency 1; Understanding 2
+number-line,number-line,instrument,paper,math-grade-8,m8-irrational-numbers,3,Application 1; Check 1; Fluency 1
+number-line,number-line,instrument,paper,statistics,stat-confidence-proportion,4,Understanding 4
+number-line,number-line,instrument,paper,statistics,stat-one-mean,1,Understanding 1
+number-line,number-line,instrument,paper,statistics,stat-test-proportion,1,Application 1
+number-line,number-line,instrument,paper,statistics,stat-two-means,1,Understanding 1
+number-line,number-line,instrument,paper,statistics,stat-two-proportions,2,Application 1; Understanding 1
+ocean-circulation,earth-systems,model,asked,science-grade-6,s6-climate-circulation,1,Understanding 1
+particle-attraction,particle-reaction,model,asked,chemistry,chem-bulk-properties-forces,1,Understanding 1
+particle-attraction,particle-reaction,model,asked,chemistry,chem-designed-materials,1,Understanding 1
+particle-collisions-across-a-wall,particle-reaction,model,asked,science-grade-6,s6-insulator-design,1,Understanding 1
+particle-collisions-across-a-wall,particle-reaction,model,asked,science-grade-6,s6-particle-temperature,4,Application 2; Understanding 2
+past-environment-model,drawn-models,instrument,paper,science-grade-3,s3-fossils,8,Application 3; Check 1; Fluency 1; Understanding 3
+periodic-trends-and-reaction-prediction,particle-reaction,model,asked,chemistry,chem-atomic-structure-periodic-patterns,3,Application 1; Fluency 1; Understanding 1
+place-value-chart,place-value,instrument,paper,math-grade-3,m3-add-sub-1000,9,Check 1; Fluency 2; Respond 1; Understanding 5
+place-value-chart,place-value,instrument,paper,math-grade-3,m3-scaled-graphs,1,Respond 1
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-add-sub-algorithm,6,Application 1; Fluency 2; Respond 1; Understanding 2
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-decimal-notation,4,Fluency 1; Understanding 3
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-equivalent-fractions,1,Respond 1
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-factors-multiples,1,Respond 1
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-place-value-ten-times,6,Check 1; Respond 2; Understanding 3
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-read-compare-large,5,Fluency 1; Understanding 4
+place-value-chart,place-value,instrument,paper,math-grade-4,m4-tenths-hundredths,1,Application 1
+place-value-chart,place-value,instrument,paper,math-grade-5,m5-decimal-operations,8,Application 1; Check 1; Fluency 2; Respond 1; Understanding 3
+place-value-chart,place-value,instrument,paper,math-grade-5,m5-multiply-algorithm,10,Check 2; Respond 2; Understanding 6
+place-value-chart,place-value,instrument,paper,math-grade-5,m5-place-value-decimals,4,Check 1; Respond 1; Understanding 2
+place-value-chart,place-value,instrument,paper,math-grade-5,m5-powers-of-ten,8,Application 2; Check 1; Respond 1; Understanding 4
+place-value-chart,place-value,instrument,paper,math-grade-5,m5-read-compare-thousandths,3,Understanding 3
+place-value-chart,place-value,instrument,paper,math-grade-6,m6-decimal-operations,3,Understanding 3
+place-value-chart,place-value,instrument,paper,math-grade-6,m6-long-division,1,Understanding 1
+place-value-chart,place-value,instrument,paper,math-grade-7,m7-decimal-expansion,1,Understanding 1
+place-value-chart,place-value,instrument,paper,math-grade-7,m7-percent-problems,1,Understanding 1
+planetary-energy-balance,earth-systems,model,open,earth-and-space-science,ess-planetary-climates,3,Application 1; Understanding 2
+plate-motion-on-a-map,earth-systems,model,unsigned,science-grade-6,s6-rock-cycle,2,Application 1; Understanding 1
+polar-grid,plane-grapher,instrument,paper,calculus,calc-polar-calculus,3,Understanding 3
+population-model,population-ecosystem,model,asked,biology,bio-group-behavior,1,Application 1
+population-model,population-ecosystem,model,asked,biology,bio-population-carrying-capacity,4,Application 1; Check 1; Fluency 1; Understanding 1
+quadrat-sampling,population-ecosystem,model,open,environmental-science,env-field-sampling,3,Application 2; Understanding 1
+rain-on-slope-erosion,earth-systems,model,open,environmental-science,env-soil-conservation,1,Understanding 1
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-equivalent-ratios,6,Application 2; Check 1; Fluency 1; Understanding 2
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-percent,2,Application 1; Fluency 1
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-polygon-area,2,Check 1; Respond 1
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-ratio-language,5,Application 1; Check 2; Respond 2
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-unit-conversion,6,Application 1; Check 2; Fluency 1; Respond 1; Understanding 1
+ratio-table,ratio-table,instrument,paper,math-grade-6,m6-unit-rate,3,Application 2; Understanding 1
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-circles,2,Application 1; Understanding 1
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-percent-problems,6,Application 1; Fluency 1; Understanding 4
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-proportional-equations,4,Application 1; Understanding 3
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-proportional-tables,12,Application 2; Check 3; Fluency 2; Respond 2; Understanding 3
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-scale-drawings,13,Application 3; Check 1; Fluency 2; Respond 2; Understanding 5
+ratio-table,ratio-table,instrument,paper,math-grade-7,m7-unit-rate-fractions,6,Application 1; Check 1; Fluency 1; Respond 1; Understanding 2
+reaction-temperature-by-amount,particle-reaction,model,asked,science-grade-7,s7-design-optimize,2,Application 1; Fluency 1
+resource-cost-benefit,design-planners,model,asked,chemistry,chem-resource-cost-benefit,2,Application 2
+resource-paths,earth-systems,model,asked,science-grade-4,s4-energy-resources,1,Understanding 1
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-accumulation-motion,2,Understanding 2
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-area-between-curves,2,Understanding 2
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-improper-integrals,1,Understanding 1
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-riemann-sums,2,Understanding 2
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-series-convergence,1,Understanding 1
+riemann-rectangles,plane-grapher,instrument,open,calculus,calc-volume,1,Understanding 1
+rising-air-parcel,particle-reaction,model,asked,earth-and-space-science,ess-atmosphere-moisture,1,Understanding 1
+rising-air-parcel,particle-reaction,model,asked,science-grade-6,s6-air-masses-weather,1,Application 1
+rising-air-parcel,particle-reaction,model,asked,science-grade-6,s6-particle-temperature,1,Understanding 1
+river-and-dam-trade-off,population-ecosystem,model,asked,biology,bio-define-human-impact-problem,5,Application 5
+river-and-dam-trade-off,population-ecosystem,model,asked,biology,bio-evaluate-impact-solutions,4,Application 3; Understanding 1
+road-survey-and-removal,population-ecosystem,model,open,environmental-science,env-biodiversity-threats,1,Understanding 1
+road-survey-and-removal,population-ecosystem,model,open,environmental-science,env-conservation-strategies,1,Understanding 1
+scatter-plot,data-displays,instrument,paper,statistics,stat-correlation-regression,5,Application 1; Understanding 4
+scatter-plot,data-displays,instrument,paper,statistics,stat-regression-inference,3,Application 1; Understanding 2
+scatter-plot,data-displays,instrument,paper,statistics,stat-residuals-transformations,5,Application 2; Understanding 3
+scientific-calculator,calculators,device,device,algebra-i,alg1-completing-square,1,Fluency 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-factoring,1,Understanding 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-inverse-functions,1,Understanding 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-linear-vs-exponential,1,Application 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-quadratic-equations-reasoning,1,Check 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-quadratic-forms-graphs,1,Application 1
+scientific-calculator,calculators,device,device,algebra-i,alg1-quadratic-formula,3,Application 1; Fluency 2
+scientific-calculator,calculators,device,device,algebra-ii,alg2-exp-log-graphs,1,Application 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-exponential-growth-rational-inputs,2,Application 1; Check 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-geometric-series,2,Application 1; Check 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-logarithms,3,Application 1; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-number-e-continuous,1,Understanding 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-periodic-modeling,1,Application 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-polynomial-arithmetic,3,Application 1; Check 2
+scientific-calculator,calculators,device,device,algebra-ii,alg2-pythagorean-identity,2,Understanding 2
+scientific-calculator,calculators,device,device,algebra-ii,alg2-rational-exponents,5,Application 1; Check 2; Understanding 2
+scientific-calculator,calculators,device,device,algebra-ii,alg2-sequences,4,Application 1; Check 3
+scientific-calculator,calculators,device,device,algebra-ii,alg2-study-design-randomness,1,Application 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-transformations-functions,2,Application 1; Check 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-trig-functions-graphs,3,Application 2; Understanding 1
+scientific-calculator,calculators,device,device,algebra-ii,alg2-unit-circle-radians,2,Application 1; Check 1
+scientific-calculator,calculators,device,device,calculus,,6,Check 6
+scientific-calculator,calculators,device,device,calculus,calc-accumulation-motion,4,Application 2; Check 1; Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-alternating-ratio,1,Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-arc-length,1,Fluency 1
+scientific-calculator,calculators,device,device,calculus,calc-area-between-curves,1,Application 1
+scientific-calculator,calculators,device,device,calculus,calc-continuity,1,Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-derivative-definition,1,Check 1
+scientific-calculator,calculators,device,device,calculus,calc-fundamental-theorem,1,Application 1
+scientific-calculator,calculators,device,device,calculus,calc-integration-techniques,1,Check 1
+scientific-calculator,calculators,device,device,calculus,calc-limit-techniques,1,Fluency 1
+scientific-calculator,calculators,device,device,calculus,calc-limits-meaning,1,Check 1
+scientific-calculator,calculators,device,device,calculus,calc-mean-value-extrema,1,Check 1
+scientific-calculator,calculators,device,device,calculus,calc-optimization,3,Application 3
+scientific-calculator,calculators,device,device,calculus,calc-parametric-vector-motion,3,Application 1; Check 1; Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-power-series,1,Application 1
+scientific-calculator,calculators,device,device,calculus,calc-rates-motion,2,Application 1; Check 1
+scientific-calculator,calculators,device,device,calculus,calc-related-rates,2,Application 2
+scientific-calculator,calculators,device,device,calculus,calc-riemann-sums,3,Check 1; Understanding 2
+scientific-calculator,calculators,device,device,calculus,calc-separable-models,3,Application 2; Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-series-convergence,2,Check 1; Fluency 1
+scientific-calculator,calculators,device,device,calculus,calc-slope-fields-euler,2,Check 1; Understanding 1
+scientific-calculator,calculators,device,device,calculus,calc-taylor-polynomials,4,Application 2; Check 1; Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-atmosphere-moisture,3,Check 1; Understanding 2
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-cascadia-hazard,1,Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-climate-model-test,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-climate-proxies,3,Check 1; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-earthquake-location,5,Check 2; Fluency 1; Understanding 2
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-enso,1,Check 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-geologic-time-numbers,3,Application 1; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-groundwater,3,Check 1; Understanding 2
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-mars-water,1,Application 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-planetary-climates,6,Application 1; Check 1; Fluency 1; Understanding 3
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-plate-motion-gps,1,Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-relative-dating,4,Application 2; Check 2
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-rocks-minerals,1,Application 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-sky-observation,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-stars-exoplanets,7,Application 1; Check 1; Fluency 1; Understanding 4
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-streams-floods,6,Application 1; Check 2; Fluency 1; Understanding 2
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-topographic-maps,1,Understanding 1
+scientific-calculator,calculators,device,device,earth-and-space-science,ess-weather-maps-forecast,1,Application 1
+scientific-calculator,calculators,device,device,geometry,geo-arcs-sectors-radians,3,Fluency 2; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-circle-angle-relationships,5,Application 2; Check 1; Respond 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-circle-parabola-equations,2,Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-congruence-rigid-motions,1,Application 1
+scientific-calculator,calculators,device,device,geometry,geo-constructions,4,Check 2; Respond 2
+scientific-calculator,calculators,device,device,geometry,geo-coordinate-proofs,1,Application 1
+scientific-calculator,calculators,device,device,geometry,geo-cross-sections-solids,3,Check 1; Respond 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-dilations,4,Application 1; Check 1; Respond 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-inscribed-circumscribed,1,Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-modeling-objects-density,2,Application 2
+scientific-calculator,calculators,device,device,geometry,geo-right-triangle-trig,10,Application 1; Check 1; Fluency 1; Respond 1; Understanding 6
+scientific-calculator,calculators,device,device,geometry,geo-sample-spaces-events,2,Check 1; Respond 1
+scientific-calculator,calculators,device,device,geometry,geo-scaling-area-volume,4,Fluency 1; Understanding 3
+scientific-calculator,calculators,device,device,geometry,geo-similar-triangle-proofs,7,Application 3; Fluency 1; Understanding 3
+scientific-calculator,calculators,device,device,geometry,geo-similarity-transformations,1,Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-slope-criteria-lines,1,Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-solving-right-triangles,6,Application 2; Check 2; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-transformations-coordinates,3,Check 1; Respond 1; Understanding 1
+scientific-calculator,calculators,device,device,geometry,geo-volume-formulas,4,Application 2; Fluency 2
+scientific-calculator,calculators,device,device,precalculus,,6,Check 5; Respond 1
+scientific-calculator,calculators,device,device,precalculus,pc-complex-polar,3,Understanding 3
+scientific-calculator,calculators,device,device,precalculus,pc-composition,1,Application 1
+scientific-calculator,calculators,device,device,precalculus,pc-conics,3,Check 1; Understanding 2
+scientific-calculator,calculators,device,device,precalculus,pc-exp-log-models,2,Understanding 2
+scientific-calculator,calculators,device,device,precalculus,pc-function-analysis,1,Check 1
+scientific-calculator,calculators,device,device,precalculus,pc-informal-limits,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,precalculus,pc-inverse-trig,3,Application 1; Understanding 2
+scientific-calculator,calculators,device,device,precalculus,pc-logarithmic-functions,4,Check 1; Fluency 1; Understanding 2
+scientific-calculator,calculators,device,device,precalculus,pc-matrix-operations,1,Check 1
+scientific-calculator,calculators,device,device,precalculus,pc-matrix-transformations,1,Application 1
+scientific-calculator,calculators,device,device,precalculus,pc-oblique-triangles,6,Application 1; Check 1; Understanding 4
+scientific-calculator,calculators,device,device,precalculus,pc-parametric,1,Application 1
+scientific-calculator,calculators,device,device,precalculus,pc-polar-graphs,3,Check 1; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,precalculus,pc-polynomial-complex-zeros,1,Check 1
+scientific-calculator,calculators,device,device,precalculus,pc-rates-of-change,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,precalculus,pc-sequences-series-binomial,5,Application 1; Check 1; Understanding 3
+scientific-calculator,calculators,device,device,precalculus,pc-special-angles-symmetry,2,Check 1; Understanding 1
+scientific-calculator,calculators,device,device,precalculus,pc-trig-equations,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,precalculus,pc-trig-identities,2,Check 1; Fluency 1
+scientific-calculator,calculators,device,device,precalculus,pc-vectors-applications,5,Application 3; Understanding 2
+scientific-calculator,calculators,device,device,precalculus,pc-vectors-geometry,3,Check 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,,3,Respond 3
+scientific-calculator,calculators,device,device,statistics,stat-binomial-geometric,4,Understanding 4
+scientific-calculator,calculators,device,device,statistics,stat-categorical-data,7,Application 1; Check 2; Respond 1; Understanding 3
+scientific-calculator,calculators,device,device,statistics,stat-chi-square,6,Application 2; Check 1; Respond 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-confidence-proportion,8,Check 1; Fluency 2; Respond 1; Understanding 4
+scientific-calculator,calculators,device,device,statistics,stat-correlation-regression,5,Check 1; Fluency 1; Respond 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-expected-value-decisions,5,Application 1; Check 1; Respond 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-one-mean,8,Check 1; Fluency 2; Respond 1; Understanding 4
+scientific-calculator,calculators,device,device,statistics,stat-paired-data,5,Application 1; Check 1; Fluency 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-position-normal,4,Fluency 1; Understanding 3
+scientific-calculator,calculators,device,device,statistics,stat-probability-rules,4,Check 1; Respond 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-quantitative-distributions,6,Check 3; Fluency 1; Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-random-variables,6,Application 1; Check 2; Understanding 3
+scientific-calculator,calculators,device,device,statistics,stat-regression-inference,3,Application 1; Fluency 1; Understanding 1
+scientific-calculator,calculators,device,device,statistics,stat-residuals-transformations,2,Application 1; Understanding 1
+scientific-calculator,calculators,device,device,statistics,stat-sampling-design,2,Understanding 2
+scientific-calculator,calculators,device,device,statistics,stat-sampling-distributions,3,Application 1; Check 1; Fluency 1
+scientific-calculator,calculators,device,device,statistics,stat-test-proportion,4,Fluency 1; Understanding 3
+scientific-calculator,calculators,device,device,statistics,stat-two-means,1,Understanding 1
+scientific-calculator,calculators,device,device,statistics,stat-two-proportions,3,Application 1; Understanding 2
+sealed-jar-ecosystem-over-weeks,population-ecosystem,model,asked,science-grade-7,s7-photosynthesis,2,Application 2
+sealed-jar-gas,population-ecosystem,model,asked,biology,bio-carbon-molecules,3,Application 2; Understanding 1
+sealed-jar-gas,population-ecosystem,model,asked,biology,bio-photosynthesis-energy,6,Application 3; Fluency 1; Understanding 2
+sealed-jar-gas,population-ecosystem,model,asked,biology,bio-respiration-energy,3,Application 2; Understanding 1
+selection-over-generations,genetics-selection-cell,model,asked,science-grade-8,s8-fossil-record,1,Application 1
+selection-over-generations,genetics-selection-cell,model,asked,science-grade-8,s8-natural-selection,1,Application 1
+selection-over-generations,genetics-selection-cell,model,asked,science-grade-8,s8-selection-math,2,Application 2
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-3,m3-perimeter,1,Application 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-3,m3-quadrilaterals,6,Application 1; Check 1; Fluency 1; Respond 1; Understanding 2
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-3,m3-unit-fractions,1,Respond 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-4,m4-classify-shapes,3,Understanding 3
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-4,m4-mixed-numbers,1,Application 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-4,m4-patterns,2,Check 1; Respond 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-4,m4-symmetry,2,Application 1; Understanding 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-5,m5-graph-points,1,Application 1
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-5,m5-shape-hierarchy,5,Understanding 5
+shape-hierarchy,geometry-drawing,instrument,paper,math-grade-5,m5-two-patterns,1,Understanding 1
+slope-field,plane-grapher,instrument,open,calculus,calc-separable-models,1,Understanding 1
+slope-field,plane-grapher,instrument,open,calculus,calc-slope-fields-euler,2,Understanding 2
+solar-oven-design,design-planners,model,asked,chemistry,chem-energy-device-design,1,Application 1
+spreadsheet,spreadsheet,device,device,algebra-i,alg1-data-displays,2,Fluency 1; Understanding 1
+spreadsheet,spreadsheet,device,device,algebra-i,alg1-equation-reasoning,1,Fluency 1
+spreadsheet,spreadsheet,device,device,algebra-i,alg1-linear-vs-exponential,2,Application 1; Understanding 1
+spreadsheet,spreadsheet,device,device,calculus,calc-riemann-sums,1,Understanding 1
+spreadsheet,spreadsheet,device,device,calculus,calc-series-convergence,2,Understanding 2
+spreadsheet,spreadsheet,device,device,precalculus,pc-exp-log-models,3,Application 1; Understanding 2
+spreadsheet,spreadsheet,device,device,precalculus,pc-logarithmic-functions,1,Respond 1
+spreadsheet,spreadsheet,device,device,precalculus,pc-sequences-series-binomial,2,Understanding 2
+spreadsheet,spreadsheet,device,device,statistics,stat-binomial-geometric,1,Understanding 1
+spreadsheet,spreadsheet,device,device,statistics,stat-chi-square,1,Understanding 1
+spreadsheet,spreadsheet,device,device,statistics,stat-correlation-regression,1,Application 1
+spreadsheet,spreadsheet,device,device,statistics,stat-investigation-project,4,Application 4
+spreadsheet,spreadsheet,device,device,statistics,stat-paired-data,1,Application 1
+spreadsheet,spreadsheet,device,device,statistics,stat-residuals-transformations,1,Application 1
+spreadsheet,spreadsheet,device,device,statistics,stat-two-means,1,Application 1
+statistical-simulation,statistical-simulation,instrument,open,algebra-ii,alg2-experiments-significance,4,Application 3; Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,algebra-ii,alg2-sample-estimates-margin,5,Application 2; Understanding 3
+statistical-simulation,statistical-simulation,instrument,open,algebra-ii,alg2-study-design-randomness,2,Application 1; Check 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-binomial-geometric,1,Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-chi-square,1,Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-confidence-proportion,1,Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-correlation-regression,2,Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-errors-power,3,Application 1; Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-expected-value-decisions,1,Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-one-mean,2,Application 1; Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-position-normal,1,Application 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-probability-rules,2,Application 1; Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-quantitative-distributions,2,Application 1; Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-random-variables,2,Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-regression-inference,2,Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-residuals-transformations,2,Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-sampling-distributions,8,Respond 1; Understanding 7
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-test-proportion,2,Application 1; Understanding 1
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-two-means,2,Understanding 2
+statistical-simulation,statistical-simulation,instrument,open,statistics,stat-two-proportions,1,Understanding 1
+statistics-calculator,calculators,device,device,algebra-i,alg1-data-displays,6,Application 3; Fluency 1; Understanding 2
+statistics-calculator,calculators,device,device,algebra-i,alg1-scatter-linear-models,4,Application 2; Fluency 1; Understanding 1
+statistics-calculator,calculators,device,device,algebra-ii,alg2-normal-distributions,3,Fluency 1; Understanding 2
+statistics-calculator,calculators,device,device,algebra-ii,alg2-study-design-randomness,1,Check 1
+supplied-energy-accounting-table,drawn-models,instrument,paper,physics,phys-energy-motion-position,1,Application 1
+supplied-orbit-spreadsheet,forces-fields-circuits,model,asked,physics,phys-orbits,2,Application 1; Understanding 1
+system-model,drawn-models,instrument,paper,science-grade-3,s3-animal-groups,3,Fluency 1; Respond 1; Understanding 1
+system-model,drawn-models,instrument,paper,science-grade-3,s3-environment-change-solution,3,Application 1; Check 1; Understanding 1
+system-model,drawn-models,instrument,paper,science-grade-3,s3-fossils,5,Application 1; Check 1; Fluency 1; Respond 2
+system-model,drawn-models,instrument,paper,science-grade-3,s3-habitat-survival,3,Application 1; Check 1; Understanding 1
+system-model,drawn-models,instrument,paper,science-grade-3,s3-variation-advantage,1,Check 1
+tape-diagram,tape-diagram,instrument,paper,algebra-i,alg1-percent-change-interest,1,Fluency 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-1,m1-add-no-new-ten,1,Check 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-1,m1-add-within-100,1,Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-1,m1-all-problem-types,7,Application 6; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-1,m1-count-to-120,1,Fluency 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-add-sub-within-100,2,Application 1; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-fluency-within-20,2,Check 1; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-measure-with-tools,1,Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-money,2,Application 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-number-line,4,Application 2; Understanding 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-one-step-problems,4,Application 1; Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-2,m2-two-step-problems,12,Application 9; Check 1; Fluency 1; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-add-sub-1000,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-division-meaning,4,Application 1; Check 1; Respond 1; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-equal-groups,7,Application 3; Respond 1; Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-line-plots,2,Check 1; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-mass-volume,2,Application 1; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-mult-div-problems,3,Application 2; Fluency 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-mult-fluency,1,Check 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-multiples-of-ten,2,Check 1; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-perimeter,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-time,2,Application 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-3,m3-two-step-problems,7,Application 6; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-area-perimeter-formulas,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-fraction-add-sub,3,Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-fraction-times-whole,8,Application 2; Check 1; Fluency 1; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-line-plots-eighths,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-measurement-problems,4,Application 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-mixed-numbers,6,Application 2; Fluency 1; Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-mult-comparison,10,Application 4; Check 1; Respond 1; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-multistep-problems,4,Application 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-read-compare-large,1,Check 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-4,m4-unit-conversion,6,Application 2; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-decimal-operations,4,Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-fraction-as-division,7,Application 2; Check 1; Respond 1; Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-fraction-mult-problems,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-fraction-times-whole,7,Check 1; Respond 1; Understanding 5
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-scaling,5,Application 1; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-unit-fraction-division,12,Application 3; Check 1; Respond 1; Understanding 7
+tape-diagram,tape-diagram,instrument,paper,math-grade-5,m5-volume-formulas,2,Check 1; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-divide-fractions,15,Application 3; Check 3; Respond 2; Understanding 7
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-equivalent-expressions,1,Check 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-equivalent-ratios,3,Application 2; Check 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-one-step-equations,7,Application 1; Check 2; Fluency 1; Respond 1; Understanding 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-percent,2,Application 1; Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-polygon-area,3,Check 1; Respond 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-ratio-language,10,Application 3; Check 2; Respond 2; Understanding 3
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-ratio-parts-problems,1,Understanding 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-6,m6-unit-conversion,3,Check 2; Respond 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-7,m7-percent-problems,13,Application 8; Fluency 1; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-7,m7-rational-add-subtract,1,Application 1
+tape-diagram,tape-diagram,instrument,paper,math-grade-7,m7-rational-problems,2,Application 2
+tape-diagram,tape-diagram,instrument,paper,math-grade-7,m7-two-step-equations,6,Application 2; Understanding 4
+tape-diagram,tape-diagram,instrument,paper,math-grade-7,m7-unit-rate-fractions,8,Application 1; Check 2; Fluency 1; Respond 2; Understanding 2
+ten-frame,place-value,instrument,paper,math-grade-1,m1-add-sub-within-20,1,Fluency 1
+ten-frame,place-value,instrument,paper,math-grade-1,m1-add-take-problems,13,Application 7; Fluency 2; Understanding 4
+ten-frame,place-value,instrument,paper,math-grade-1,m1-add-within-100,1,Understanding 1
+ten-frame,place-value,instrument,paper,math-grade-1,m1-all-problem-types,3,Application 3
+ten-frame,place-value,instrument,paper,math-grade-1,m1-compare-problems,6,Application 4; Fluency 1; Understanding 1
+ten-frame,place-value,instrument,paper,math-grade-1,m1-count-on,6,Fluency 1; Understanding 5
+ten-frame,place-value,instrument,paper,math-grade-1,m1-fluency-within-10,9,Check 1; Fluency 5; Understanding 3
+ten-frame,place-value,instrument,paper,math-grade-1,m1-part-whole-problems,5,Application 3; Fluency 1; Understanding 1
+ten-frame,place-value,instrument,paper,math-grade-1,m1-ten-as-unit,6,Fluency 1; Understanding 5
+ten-frame,place-value,instrument,paper,math-grade-1,m1-three-addends,4,Application 1; Check 1; Understanding 2
+ten-frame,place-value,instrument,paper,math-grade-2,m2-fluency-within-20,2,Understanding 2
+tree-diagram,other,instrument,paper,math-grade-7,m7-chance-probability,2,Check 1; Respond 1
+tree-diagram,other,instrument,paper,math-grade-7,m7-compound-events,2,Application 1; Understanding 1
+tree-diagram,other,instrument,paper,math-grade-7,m7-two-step-equations,1,Check 1
+tree-diagram,other,instrument,paper,statistics,stat-expected-value-decisions,2,Application 1; Understanding 1
+tree-diagram,other,instrument,paper,statistics,stat-probability-rules,2,Application 1; Understanding 1
+tsunami-wave-tank,waves-light,model,asked,science-grade-6,s6-hazard-forecast,1,Understanding 1
+two-way-table,data-displays,instrument,paper,statistics,stat-categorical-data,2,Application 1; Understanding 1
+two-way-table,data-displays,instrument,paper,statistics,stat-chi-square,2,Understanding 2
+two-way-table,data-displays,instrument,paper,statistics,stat-expected-value-decisions,1,Understanding 1
+two-way-table,data-displays,instrument,paper,statistics,stat-probability-rules,1,Understanding 1
+vector-arrow,plane-grapher,instrument,paper,calculus,calc-parametric-vector-motion,1,Understanding 1
+virtual-microscope,genetics-selection-cell,model,unsigned,science-grade-6,s6-cells-body-systems,5,Application 4; Understanding 1
+watershed-and-flood-frequency,earth-systems,model,open,earth-and-space-science,ess-streams-floods,2,Understanding 2
+watershed-nutrient,earth-systems,model,open,environmental-science,env-nutrient-pollution,1,Application 1
+wave-with-adjustable-amplitude-and-frequency,waves-light,model,unsigned,science-grade-8,s8-senses-brain,1,Application 1
+wave-with-adjustable-amplitude-and-frequency,waves-light,model,unsigned,science-grade-8,s8-wave-amplitude-energy,3,Application 1; Understanding 2
+weathering-and-erosion,earth-systems,model,asked,chemistry,chem-water-earth-materials,1,Understanding 1

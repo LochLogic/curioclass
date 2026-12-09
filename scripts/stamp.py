@@ -331,9 +331,10 @@ def sweep(write=False):
     have = rows()
     seen = {(r['node'], r['report']) for r in have} | {(r['node'], _base(r['report'])) for r in have}
     same = {(r['node'], r['hashes'], r.get('result') or 'pass') for r in have}
-    last = {}
+    last, latest = {}, {}
     for r in have:
         last[r['node']] = max(last.get(r['node'], ''), r.get('date') or '')
+        latest[r['node']] = r
     dates, today = _first_added(), dt.date.today().isoformat()
     order = {'g': 0, 'p': 1, 'r': 2, 'v': 3}
 
@@ -353,6 +354,9 @@ def sweep(write=False):
                 continue
             if chain.in_chain(n) or last.get(n, '') > day or not all(_path(f).exists() for f in fs):
                 continue
+            if n in latest and (latest[n].get('result') or 'pass') == 'pass' and latest[n]['hashes'] != '; '.join(hs) and \
+                    latest[n]['hashes'].split('; ') == [file_hash(f) for f in latest[n]['files'].split('; ')]:
+                continue   # an earlier round on text since replaced: the node's latest read passed on the text now
             new.append(dict(node=n, files='; '.join(fs), hashes='; '.join(hs), date=day, report=rel,
                             reader='Codex night read' if '/codex-night-' in rel else 'runner read', result='fail',
                             kind='', anchor='', parents='',
@@ -837,6 +841,15 @@ def self_test():
         _reports = None
         got = sweep(write=True)
         assert [r['node'] for r in got] == ['unit:demo:2'] and shown('unit:demo:2', 'd') == 'f' and sweep() == []
+        # a round 1 FAIL left uncommitted to stamps.csv, then fixed and passed: the pass on today's text stands
+        (ROOT / 'docs' / 'courses' / 'demo' / 's03.md').write_text('plan 3\n', encoding='utf-8')
+        (ROOT / 'docs' / 'reviews' / 'night' / 'v1-unit-demo-3.md').write_text(
+            'STATUS: FAIL\nbad\n<!-- read-hashes %s -->\n' % __import__('json').dumps(line_info('unit demo 3')['nodes']),
+            encoding='utf-8')
+        (ROOT / 'docs' / 'courses' / 'demo' / 's03.md').write_text('plan 3, fixed\n', encoding='utf-8')
+        add('unit:demo:3', 'docs/reviews/r.md', 'tester')
+        _reports = None
+        assert sweep() == [] and state('unit:demo:3') != 'failed'
         # moved, not changed: a day inserted before days 1 and 2 renumbers them; their reads move with their text
         dd = ROOT / 'courses' / 'demo' / 'u01'
         dd.mkdir(parents=True)
