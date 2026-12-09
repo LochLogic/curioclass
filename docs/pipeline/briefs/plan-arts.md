@@ -107,6 +107,22 @@ change its carried list.
   disagreement in your pull request; never change days.csv.
 - A section the skeleton flags as over 15 days: propose the breaks in your pull request; never change days.csv.
 - Error register: one misconception per letter, with its source or "from memory".
+- From the music K to 2 pilot's final reads (2026-12-09), the faults that failed every unit:
+  - Safe-use lines list every singing, playing, playback and moving day in the Day list, check and respond days
+    included, never a sample. Found sticks and pencils always carry the "never near a face" rule.
+  - A wrong answer goes under the error letter whose text describes it; add a new letter rather than reuse a near one.
+  - Field 4 never says "no retrieval" when days.csv's `retrieves` names one for a day of the unit (the skeleton line
+    can be wrong here): check the column and write the retrieval prompt and what to do on a miss.
+  - A respond, check or concert day shows its minutes with set-up and clean-up inside the 40 (for example
+    3 + 12 + 20 + 5).
+  - Each work names one specific piece and date, never a collection, archive home page or whole album; when any track
+    of an album is sacred or ceremonial, name the one track used. Where a days.csv note says the plan checks a
+    recording's rights, name the recording and its rights page: "browser check" does not meet it.
+  - A traditional song performed for families names its text, its tune and a checked rights basis. Keep the frame's
+    hedged origin for a traditional song; never state a disputed origin as fact.
+  - An item asks every part its id and the frame's evidence line name: "or" and "if" in a prompt drop a part.
+  - "Builds on" comes from the progression's `assumes` and the frame's Seams row; the showing line copies the frame's
+    audience and the day days.csv gives it.
 - Scored work is made on an earlier day than the score and has had its critique and revision first.
 - Leans on other subjects (STANDARD.md 6) are named, never retaught: music note values lean on math fractions, dance
   on PE motor skills, theater on ELA reading and speaking.
