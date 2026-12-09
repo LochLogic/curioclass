@@ -61,7 +61,7 @@ SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
-             'skills')
+             'skills', 'instruments')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -109,7 +109,8 @@ def shared():
             ('keypages-check', ['scripts/keypages.py', 'check']),
             ('plan-links', ['scripts/plan_facts.py', 'links']),
             ('page-length', ['scripts/page_length.py']),    # report only: pictures that may print long, never FAIL
-            ('school-year', ['scripts/school_year.py', 'check'])]   # report only: day budget and late leans, never FAIL
+            ('school-year', ['scripts/school_year.py', 'check']),   # report only: day budget and late leans, never FAIL
+            ('instruments', ['scripts/instruments.py', 'check'])]   # tool names against data/instruments.csv (note mode)
     # homes.py check runs inside index-reports (the layout report)
 
 
