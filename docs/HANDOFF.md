@@ -76,8 +76,12 @@ time, before more days are written.
 - **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
   published as one page per section with each day as an anchor (settled 2026-11-15, see DESK-ANSWERS).
-- **Tools**: the catalog is deferred (not a focus now, editable when a plan needs it) until consolidation step 5 items 2 to 4 and 6, the Codex queue's builds included. Recess games are active (Lemay, 2026-12-02): they take outside work through `outside-ok` issues. Live tools stay live and claim no course
-  coverage (BASELINE rule 26).
+- **Tools** (rebuilt around demand, Lemay 2026-12-09; ROADMAP Track 1): the old catalog is a parts bin, never a
+  queue. data/instruments.csv (129 instruments, scripts/instruments.py) is what days and plans may name; the gate's
+  `instruments` step binds, and a writer brings in a new tool with one row in data/plans/<course>/tool-asks.csv. The
+  demand table and the held "asks may be missing" units are data/plans/instrument-demand.csv and instrument-gaps.csv.
+  Recess games are active (Lemay, 2026-12-02) and take outside work through `outside-ok` issues. Live tools stay live
+  and claim no course coverage (BASELINE rule 26).
 
 By course: [COURSES-STATUS.md](COURSES-STATUS.md) (generated; never edit by hand). By step: the Desk Dashboard's
 plan flow, drawn as the seven stages of [COURSE-RUN.md](COURSE-RUN.md) for all 118 active courses (core bright,
@@ -101,7 +105,10 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    (delta reads, PR 687).
 5. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-6. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
+6. **Tools, step 2 of Track 1:** one brief per instrument, then the parts bin, then one proven tool per class (the
+   number line, one key science model, the practice engine, Graph Studio signed off), on Lemay's go to restart tool
+   work. New tools come in by a tool-asks.csv row whenever a plan needs one.
+7. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
 ## How to start
 
@@ -147,7 +154,8 @@ Each rule lives in one doc. Dated reports go in docs/reviews/; retired docs are 
 | docs/CURIOSITIES.md, docs/LESSON-PLANS.md | Curiosities (the second shape); tool lesson plans |
 | docs/TOOL-CONTRACT.md | What every tool must do, and the Polish checklist |
 | docs/KIT.md, docs/families/, docs/ART.md | The shared kit, family engines, the art pipeline |
-| docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Tool build waves; the tool bins (generated; the tool catalog is deferred) |
+| data/instruments.csv, scripts/instruments.py | The instrument list (what a day may name as a tool), demand and gaps |
+| docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Old tool build waves and bins: the catalog, now a parts bin (DESK-ANSWERS 2026-12-09) |
 | docs/agents/*.md | Briefs for each agent role (SPEC, BUILD, REFINE, CODEX-*, DAY-WRITER and others) |
 | docs/funding/ | Funding: OUTREACH-PLAN.md (plan, queue, tracker), SCALE.md (counts and sends), CONTACTS.md, PROSPECTS.md, LEGAL-HOME.md |
 | docs/CONSOLIDATION-PLAN.md | The consolidation, steps 0 to 6 (reports in docs/reviews/consolidation/) |

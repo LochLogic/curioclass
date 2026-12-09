@@ -76,7 +76,9 @@ time: a grade's section plans, then its days, then a retool, then the next grade
 
 - **Make:** each goal names its exit kind (produce or recognize, matching the goal's verb), a practice shape that
   differs from the exit, and review entries pointing at earlier ledger rows. Hand-backs, materials and reserved
-  examples are written as data. The ledger gets the unit's rows at stage planned.
+  examples are written as data. Field 8 names each key moment's ideal instrument by its id in data/instruments.csv,
+  or as a new one with a row in the course's tool-asks.csv (AGENTS.md, "Tools are named from the instrument list").
+  The ledger gets the unit's rows at stage planned.
 - **Check:** unit structure, with every goal holding an exit and a practice of a different shape; review entries
   point at real earlier rows and hand-backs have both ends; a fresh read across each grade's units; an expert read
   per unit. The lead reads `scripts/spacing.py <course>` (do owned skills come back after their unit?) and puts a
@@ -146,7 +148,8 @@ time: a grade's section plans, then its days, then a retool, then the next grade
 
 ### Stage 7. Course finish (per course)
 
-- **Make:** the course's checks read as one assessment plan; a coherence pass over units and seams; art and voice; the tools the sections name.
+- **Make:** the course's checks read as one assessment plan; a coherence pass over units and seams; art and voice; the
+  course's tools from its asks (`scripts/instruments.py demand`), key tools first, by ROADMAP Track 1's order.
   English learner supports are not made here: they are made in the lesson (APPROACH principle 9, section plan
   field 9, the day's sentence frames).
 - **Check:** the cross-grade continuity pass (section 4); a whole-course cold read against the rubric, which also

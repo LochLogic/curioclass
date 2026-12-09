@@ -3,6 +3,8 @@
     python -X utf8 scripts/instruments.py check              gate step, note mode: names the list does not know
     python -X utf8 scripts/instruments.py demand [--write]   who asks for what: instrument, course, lead skill, days
     python -X utf8 scripts/instruments.py gaps [--write]     units whose asks look incomplete, with the reason
+    python -X utf8 scripts/instruments.py adopt [<course> <instrument> [--class C] [--state S]]
+                                                             list the new asks, or add one to the list
     python -X utf8 scripts/instruments.py --self-test
 
 data/instruments.csv is "the tools file" docs/pipeline/briefs/sequence-write.md points at. One row per instrument:
@@ -42,6 +44,9 @@ does not have names it anyway and adds one row to the course's own data/plans/<c
 
 That row is enough for the gate: `check` reads a course's asks as part of the list for that course and prints each
 new one as a NOTE, so the lead can add it to data/instruments.csv (state `asked`). Nothing is refused for being new.
+`adopt` with no arguments lists every new ask; `adopt <course> <instrument>` writes its list row in one step (title
+and subject from the ask and the course, class `instrument` and state `asked` unless given, the job as the note).
+A second course asking for the same instrument then needs no step at all.
 
 `check` fails on a fault in the list itself (a repeated id or alias, a model no progression has, a tool folder that
 is not there, an unknown class or state), on a faulty asks row, and on a `tools` value that is in neither the list
@@ -198,8 +203,9 @@ def check():
         for r in a:
             if r['instrument'].lower() not in ix:
                 new += 1
-                print('NOTE instruments: new ask %r (%s) in %s unit %s, %s: add it to data/instruments.csv' % (
-                    r['instrument'], r['title'], c, r['unit'], r['mark']))
+                print('NOTE instruments: new ask %r (%s) in %s unit %s, %s: the lead adds it with '
+                      '`instruments.py adopt %s %s`' % (r['instrument'], r['title'], c, r['unit'], r['mark'], c,
+                                                        r['instrument']))
     for c, r, i, x in uses(ix):
         n += 1
         if i is None and x.lower() not in own[c]:
@@ -351,6 +357,44 @@ def gaps(a):
     return 0
 
 
+def new_asks():
+    """(course, ask row) for every ask whose instrument the list does not have yet."""
+    have = index(load())
+    return [(c, r) for c in courses() for r in asks(c) if r['instrument'].lower() not in have]
+
+
+def adopt(a):
+    rest = [x for x in a[1:] if not x.startswith('--')]
+    opt = dict(zip(a[1::1], a[2::1]))
+    if not rest:
+        todo = new_asks()
+        for c, r in todo:
+            print('%s  %s  %s (unit %s, %s): %s' % (c, r['instrument'], r['title'], r['unit'], r['mark'], r['job']))
+        print('%d new ask(s); add one with: instruments.py adopt <course> <instrument> [--class C] [--state S]'
+              % len(todo))
+        return 0
+    course, inst = rest[0], rest[1]
+    row = next((r for r in asks(course) if r['instrument'] == inst), None)
+    if row is None:
+        print('adopt: %s has no ask %r in data/plans/%s/tool-asks.csv' % (course, inst, course))
+        return 1
+    rows = load()
+    if inst.lower() in index(rows):
+        print('adopt: %s is already on the list' % inst)
+        return 0
+    new = dict.fromkeys(COLS, '') | {'instrument': inst, 'title': row['title'],
+                                     'subject': courses().get(course, {}).get('subject', ''),
+                                     'class': opt.get('--class', 'instrument'), 'state': opt.get('--state', 'asked'),
+                                     'note': ('%s unit %s (%s): %s' % (course, row['unit'], row['mark'], row['job']))}
+    f = list_faults(rows + [new])
+    if f:
+        print('\n'.join('adopt: ' + x for x in f))
+        return 1
+    write(LIST, rows + [new], COLS)
+    print('adopted %s (%s, %s) into data/instruments.csv' % (inst, new['class'], new['state']))
+    return 0
+
+
 def self_test():
     rows = [dict.fromkeys(COLS, '') | {'instrument': 'number-line', 'class': 'instrument', 'state': 'paper',
                                        'models': 'number-line', 'aliases': 'Number Line; number line drawing'},
@@ -375,10 +419,10 @@ def self_test():
 def main(a):
     if '--self-test' in a:
         return self_test()
-    if not a or a[0] not in ('check', 'demand', 'gaps'):
+    if not a or a[0] not in ('check', 'demand', 'gaps', 'adopt'):
         print(__doc__)
         return 2
-    return {'check': check, 'demand': lambda: demand(a), 'gaps': lambda: gaps(a)}[a[0]]()
+    return {'check': check, 'demand': lambda: demand(a), 'gaps': lambda: gaps(a), 'adopt': lambda: adopt(a)}[a[0]]()
 
 
 if __name__ == '__main__':
