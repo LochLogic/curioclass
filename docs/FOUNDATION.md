@@ -111,7 +111,7 @@ Decided 2026-11-11 (Cory), from the discussion recorded in docs/agents/decisions
    claims no course coverage. Everything else: deferred until a plan asks for it. A script makes the list; nobody argues a tool into a course.
 6. **Six classes, one list, joined by skill id** (Lemay, 2026-12-09, see DESK-ANSWERS). A tool is an open
    instrument (one representation, deep on one idea, wide across grades), a science model (one phenomenon the room
-   cannot show), a mechanic game (the idea is the move), the one practice engine (skill-keyed, plain), a workbench
+   cannot show), a mechanic game (the idea is the move), the one practice engine (skill-keyed, designed to engage), a workbench
    (a plain production surface) or a Recess piece. What the curriculum may name is data/instruments.csv, written from
    the days and plans alone; the old catalog is a parts bin a brief pulls from, never a queue. A writer who needs a
    tool the list lacks names it with one row in the course's tool-asks.csv: the list never keeps a needed tool out.

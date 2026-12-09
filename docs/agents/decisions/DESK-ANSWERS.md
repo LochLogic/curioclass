@@ -2709,3 +2709,35 @@ tools-rethink/) and Lemay's answers in its thread, 2026-12-08 and 12-09.
 - The review's other recommendations (outside free tools for light uses only, the six curiosities signed off first,
   the refusals list, the eight-point admission test and five-child play test, finishing about 10 mid-stage builds,
   rescoping the contract audit #121) are part of the foundation she accepted; each is confirmed when its step comes.
+
+## 2026-12-09: The nine tool decisions (Lemay, Desk cards q-tools-1 to 3)
+
+The review's nine decisions, answered on the Desk. Where these differ from the 2026-12-09 entry above (which took
+the review's other recommendations as part of the foundation), these win.
+
+1. The per-topic catalog as the build queue. Lemay asked whether it must be done now or done better once all units
+   are written. Settled: the catalog stops being a queue now (that costs nothing; nothing builds from it), and the
+   regrouping work itself (briefs, parts bin, proving one per class) waits until every core unit plan is written,
+   so it works from the whole demand.
+2. The instrument list and binding gate check now: yes.
+3. Outside tools: a plan may name a free, account-free outside tool, but the plan is to reimagine it as our own and
+   bring it into the site, so each named outside tool is also an ask.
+4. Promoting the six curiosities that answer named asks: liked, but not now; decide with more data, after the units
+   are written.
+5. The practice engine: liked, but not "plain on purpose". Good design helps engagement and fun; the balance between
+   design and distraction is found when it is prototyped. (The evidence warns against rewards as the reason to go
+   on and decoration unrelated to the idea, not against good design.)
+6. Refusals: not adopted, except no role play or simulation on hard history. PE and SEL may have student-facing
+   tools, comprehension and vocabulary games are a real need, and tools may give feedback on writing or talk (the
+   paragraph-building game is the model). Each tool still meets its course's frame (some limit screens today: an
+   SEL frame says no student opens an account, an app or a real feed, so a tool there may need its frame changed
+   first) and the offline tool contract.
+7. The 153 built-but-not-live tools wait. Nothing is deleted until it is known to be useless or redundant.
+8. The eight-point admission test: liked as a guide, not locked as criteria. No play test is required: there are
+   no testers yet.
+9. The contract audit (#121) covers only surviving tools: yes, but later, after more of the work above.
+- Later the same evening (Lemay, in the project chat): the deeper tool work (the regrouping, the briefs and firm
+  guidelines for tools, including the admission test and the class rules) waits until all unit plans are written,
+  in every subject, not only the core four. The caveats above showed that more understanding is needed before the
+  guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
+  unit plan" in point 1.
