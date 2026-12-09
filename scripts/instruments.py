@@ -29,9 +29,23 @@ data/instruments.csv is "the tools file" docs/pipeline/briefs/sequence-write.md 
 The list is written from what the curriculum asks for. No row comes from the tool catalog, and this script opens no
 catalog file (lint.py rule `catalog`); `tool` is only checked to be a folder.
 
+The open door (Lemay, 2026-12-08: the list must never keep a needed tool out). A writer who needs a tool the list
+does not have names it anyway and adds one row to the course's own data/plans/<course>/tool-asks.csv:
+
+    instrument  the new id (lowercase-with-hyphens), or a listed id when the row only records a job for it
+    title       its plain name
+    unit, days  the unit and the days that use it ("3", "41; 42; 45")
+    mark        key or light (UNIT-PLAN.md rule 9)
+    job         show why, practice with feedback, or check unaided (rule 8), and what the student does
+    print_cannot  what the tool does on those days that print cannot; empty for a paper or device instrument
+    note        anything else
+
+That row is enough for the gate: `check` reads a course's asks as part of the list for that course and prints each
+new one as a NOTE, so the lead can add it to data/instruments.csv (state `asked`). Nothing is refused for being new.
+
 `check` fails on a fault in the list itself (a repeated id or alias, a model no progression has, a tool folder that
-is not there, an unknown class or state). A `tools` value the list does not know is a NOTE while NOTE_ONLY is True,
-so the list can be looked over before it binds a writer.
+is not there, an unknown class or state), on a faulty asks row, and on a `tools` value that is in neither the list
+nor the course's asks (a misspelling, or a new tool with no row). NOTE_ONLY = True turns that last one into a note.
 
 `demand` joins each day's instruments to the first skill the day lists. `gaps` compares, unit by unit, the
 instruments the unit's skills expect (through their models) with the instruments its days name, counts the unit's
@@ -53,7 +67,9 @@ COLS = ['instrument', 'title', 'subject', 'family', 'class', 'state', 'models', 
 CLASSES = {'instrument', 'model', 'practice', 'workbench', 'device'}
 STATES = {'paper', 'device', 'external', 'built', 'unsigned', 'asked', 'open'}
 FITS = {'', 'fits', 'partly'}
-NOTE_ONLY = True      # an unknown `tools` value is a note, not a failure, until the owner says the list binds
+NOTE_ONLY = False     # binding since 2026-12-08 (Lemay): a name in neither the list nor the course's asks fails
+ASK_COLS = ['instrument', 'title', 'unit', 'days', 'mark', 'job', 'print_cannot', 'note']
+MARKS = {'key', 'light'}
 PRACTICE_DAYS = 5     # a math unit with this many Fluency or warm-up days and no practice ask is listed
 # Why a unit is listed, strongest first. `first` in the gaps file is the strongest reason a unit has.
 WHY = {'ask': 'the unit plan says a tool does not exist',
@@ -92,6 +108,26 @@ def courses():
 def days(course):
     p = PLANS / course / 'days.csv'
     return read(p) if p.exists() else []
+
+
+def asks(course):
+    p = PLANS / course / 'tool-asks.csv'
+    return read(p) if p.exists() else []
+
+
+def ask_faults(course, rows):
+    fails = []
+    if rows and list(rows[0].keys()) != ASK_COLS:
+        return ['%s tool-asks.csv: the header is %s' % (course, ','.join(ASK_COLS))]
+    for r in rows:
+        i = r['instrument']
+        if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', i):
+            fails.append('%s tool-asks.csv: instrument id %r is not lowercase-with-hyphens' % (course, i))
+        if r['mark'] not in MARKS:
+            fails.append('%s tool-asks.csv %s: mark is key or light' % (course, i))
+        if not r['title'].strip() or not r['job'].strip() or not r['unit'].strip():
+            fails.append('%s tool-asks.csv %s: title, unit and job are filled' % (course, i))
+    return fails
 
 
 def progression(subject, _cache={}):
@@ -153,19 +189,31 @@ def check():
     ix = index(rows)
     unknown = Counter()
     where = {}
-    n = 0
+    n = new = 0
+    own = {}
+    for c in courses():
+        a = asks(c)
+        fails += ask_faults(c, a)
+        own[c] = {r['instrument'].lower() for r in a}
+        for r in a:
+            if r['instrument'].lower() not in ix:
+                new += 1
+                print('NOTE instruments: new ask %r (%s) in %s unit %s, %s: add it to data/instruments.csv' % (
+                    r['instrument'], r['title'], c, r['unit'], r['mark']))
     for c, r, i, x in uses(ix):
         n += 1
-        if i is None:
-            unknown[x] += 1
-            where.setdefault(x, '%s day %s' % (c, r['day']))
+        if i is None and x.lower() not in own[c]:
+            unknown[(c, x)] += 1
+            where.setdefault((c, x), r['day'])
     kind = 'NOTE' if NOTE_ONLY else 'FAIL'
-    for x, k in sorted(unknown.items()):
-        print('%s instruments: %r is not in data/instruments.csv (%d days, first %s)' % (kind, x, k, where[x]))
+    for (c, x), k in sorted(unknown.items()):
+        print('%s instruments: %s names %r on %d day(s), first day %s: it is in neither data/instruments.csv nor '
+              'data/plans/%s/tool-asks.csv (fix the spelling, or add one asks row for a new tool)' % (
+                  kind, c, x, k, where[(c, x)], c))
     for f in fails:
         print('FAIL instruments: ' + f)
-    print('instruments: %d rows, %d uses in days.csv, %d unknown names, %d faults in the list' % (
-        len(rows), n, len(unknown), len(fails)))
+    print('instruments: %d rows, %d uses in days.csv, %d new asks, %d unknown names, %d faults' % (
+        len(rows), n, new, len(unknown), len(fails)))
     return 1 if fails or (unknown and not NOTE_ONLY) else 0
 
 
@@ -316,6 +364,10 @@ def self_test():
     assert any('state' in x for x in f) and any('also number-line' in x for x in f), f
     assert any('`fit`' in x for x in f) and any('in no progression' in x for x in f), f
     assert split(' a ; b;; ') == ['a', 'b']
+    ok = dict(zip(ASK_COLS, ['tide-table', 'Tide table', '3', '41', 'light', 'show why: read two tides', '', '']))
+    assert ask_faults('c', [ok]) == []
+    assert len(ask_faults('c', [dict(ok, mark='heavy', job='', instrument='Tide Table')])) == 3
+    assert ask_faults('c', [{'instrument': 'x'}])[0].endswith(','.join(ASK_COLS))
     print('instruments self-test ok')
     return 0
 

@@ -65,9 +65,10 @@ step 5.
     - **tools**: the digital or drawn tools the day uses, by its id in data/instruments.csv, the tools file (a simulation, an applet, a
       drawing or construction tool, a calculator). Physical objects go in supplies, not here. Math fills it on every
       day that uses a tool; a day with none leaves it empty.
-      `python -X utf8 scripts/instruments.py check` lists a name the file does not know. A tool the day needs that
-      is not listed is still named, and the lead adds its row (state `asked` or `open`); never bend a day to fit
-      the list.
+      `python -X utf8 scripts/instruments.py check` fails a name that is in neither that file nor the course's
+      data/plans/<course>/tool-asks.csv. A tool the day needs that is not listed is still named, with one row in
+      that asks file (instrument,title,unit,days,mark,job,print_cannot,note); the lead then adds it to the list.
+      Never bend a day to fit the list.
     - **supplies**: the physical things students handle that day (counters, paper, a ruler, a beaker), each named
       once with its kind, and "household stand-in" or "no-kit" in the item where that is the plan. Math fills it on
       every day that needs more than pencil and paper; science fills it on every hands-on day.
