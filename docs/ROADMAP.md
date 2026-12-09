@@ -99,18 +99,21 @@ gaps), docs/TOOL-CONTRACT.md (what every tool must do). The decision and its rea
 - **State.** The per-topic catalog is a parts bin, not a queue: nothing is deleted, live tools stay live and claim no
   course coverage, and no catalog row is built because it exists. Demand comes only from plans and days, through
   the instrument list. Fixes that hold whatever happens (a wrong fact, a broken control) go ahead.
-- **The order** (Lemay, 2026-12-09; steps 2 to 5 start when Lemay restarts tool work):
+- **The order** (Lemay, 2026-12-09, Desk cards q-tools-1 to 3). Step 1 runs now. Steps 2 to 5 wait until every
+  core unit plan is written, so the briefs work from the whole demand, and then start on Lemay's go:
   1. **The instrument list and its gate check.** Done (PR 703): 129 instruments; every days.csv tool name resolves;
      the check binds, a writer brings in a new tool with one row in the course's tool-asks.csv, and the lead
      adopts it into the list with `instruments.py adopt <course> <instrument>`.
   2. **One brief per instrument:** what students do with it grade by grade, taken from the days that use it, what
-     print cannot do there, judged by the admission test (loop sentence, swap test, world feedback, guess-proof,
-     several ways to be right, ladder and fade, nothing bolted on, bridge out).
+     print cannot do there. The eight-point admission test (loop sentence, swap test, world feedback, guess-proof,
+     several ways to be right, ladder and fade, nothing bolted on, bridge out) is a draft guide, not a locked bar.
   3. **Open the parts bin per brief:** engines, art, specs that become presets or challenge sets, finished builds.
      Whatever no brief asks for stays where it sits.
-  4. **Prove one of each class end to end** with real days and a five-child play test: the number line, one key
-     science model, the practice engine, and signing off Graph Studio (with the other curiosities that answer named
-     asks: Microscope Bench, Living Earth, Circuit Bench, Sky Dome, Voice Lab).
+  4. **Prove one of each class end to end** with real days: the number line, one key science model, the practice
+     engine (designed to be engaging, its look and play serving the idea; the balance is found in the prototype),
+     and whether to promote the curiosities that answer named asks (Graph Studio, Microscope Bench, Living Earth,
+     Circuit Bench, Sky Dome, Voice Lab), decided then with the full demand. A play test with children waits until
+     there are testers.
   5. **Scale only what passed,** course by course as each reaches its finish: key tools first, then light ones.
 - **Asked for by a plan now:** Region Map Maker (issue #690; the frame's Pending marker fails the stale check when
   it lands); the US History I day 79 map and World History I unit 3 outline maps (later.csv L52, L55).
@@ -118,7 +121,13 @@ gaps), docs/TOOL-CONTRACT.md (what every tool must do). The decision and its rea
   reason), if the collection feels light. Leftovers: later.csv L39 and L111.
 - **Waiting with tools:** the teacher-notes backfill, the held collections (ASL after L93, Spanish, hard history,
   growing-up-q-a), queued concepts in data/concepts/, shared kit engines once three tools share code (BASELINE rule
-  13). The contract audit (#121) covers only tools that survive the brief step.
+  13). The contract audit (#121) covers only tools that survive the brief step, and runs after it.
+- **Kept, not refused** (Lemay, 2026-12-09): tools for PE and SEL, comprehension and vocabulary games, and tools
+  that give feedback on writing or talk (as the paragraph-building game does) stay open; each still meets its
+  course's frame and the tool contract. The one refusal: no role play or simulation on hard history. The 153
+  built-but-not-live tools wait; nothing is deleted until it is known to be useless or redundant.
+- **Outside tools** (Lemay, 2026-12-09): a plan may name a free, account-free outside tool; the plan then is to
+  reimagine it as our own and bring it into the site, so each one is also an ask.
 - **Standing:** every build ends cross-linked, and each milestone closes with a site cohesion pass.
 
 ## Track 2: Supply Closet

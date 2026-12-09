@@ -105,9 +105,9 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    (delta reads, PR 687).
 5. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then Cory's word to
    add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-6. **Tools, step 2 of Track 1:** one brief per instrument, then the parts bin, then one proven tool per class (the
-   number line, one key science model, the practice engine, Graph Studio signed off), on Lemay's go to restart tool
-   work. New tools come in by a tool-asks.csv row whenever a plan needs one.
+6. **Tools, steps 2 to 5 of Track 1:** once every core unit plan is written, and on Lemay's go: one brief per
+   instrument, then the parts bin, then one proven tool per class. Until then only the instrument list runs, and new
+   tools come in by a tool-asks.csv row whenever a plan needs one (Desk cards q-tools-1 to 3, 2026-12-09).
 7. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
 ## How to start
