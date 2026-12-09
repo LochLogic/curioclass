@@ -1,0 +1,130 @@
+instrument,title,subject,family,class,state,models,tool,fit,aliases,note
+number-line,Number line,math,number-line,instrument,paper,number-line,,,number line,"Most days draw it by hand. The retired grade 4 pilot asked for a number line splitter (cuts that cannot be folded, re-partition, past 1)."
+tape-diagram,Tape diagram,math,tape-diagram,instrument,paper,tape-diagram,,,tape diagram; tape-diagram drawing,
+area-model,Area model,math,area-array,instrument,paper,area-model,,,area model; area-model drawing; rectangle drawing,
+array,Array,math,area-array,instrument,paper,array,marching-band,partly,array drawing,Marching Band stops at 5 by 5.
+coordinate-plane,Coordinate plane,math,plane-grapher,instrument,paper,coordinate-plane,,,coordinate-plane drawing; coordinate graph,
+grapher,Graphing tool,math,plane-grapher,instrument,unsigned,graph-of-function,graph-studio,partly,graphing tool; graphing calculator; coordinate graphing tool; graphing device with a shared display; graph-of-function,"Graph Studio is built and not signed off: no inequalities, no predict-then-reveal, no linked table."
+scientific-calculator,Scientific calculator,math; science,calculators,device,device,,,,scientific calculator; scientific or graphing calculator in radian mode,A device the room has. No plan asks for a build.
+basic-calculator,Basic calculator,math,calculators,device,device,,,,basic calculator,
+calculator,Calculator,math; science,calculators,device,device,,,,,Unspecified kind; settle to basic or scientific when the unit is next edited.
+place-value-chart,Place-value chart,math,place-value,instrument,paper,place-value-chart,,,place value chart,
+base-ten-blocks,Base-ten drawing/blocks,math,place-value,instrument,paper,base-ten-blocks,,,base-ten drawing,"Drawn, or real blocks (supplies)."
+ten-frame,Ten-frame,math,place-value,instrument,paper,ten-frame,,,double ten-frame,
+ratio-table,Ratio table,math,ratio-table,instrument,paper,ratio-table,,,,
+double-number-line,Double number line,math,number-line,instrument,paper,double-number-line,,,,
+function-table,Function table,math,plane-grapher,instrument,paper,function-table,,,,
+dot-plot,Dot plot,math,data-displays,instrument,paper,dot-plot,box-plot-builder,partly,line plot,"Box Plot Builder (built, not live) takes your own data."
+box-plot,Box plot,math,data-displays,instrument,paper,box-plot,box-plot-builder,partly,,
+histogram,Histogram,math,data-displays,instrument,paper,histogram,,,,
+bar-graph,Bar,math,data-displays,instrument,paper,bar-graph,,,picture-graph; three-category tally display; data-display drawing,
+scatter-plot,Scatter plot,math,data-displays,instrument,paper,scatter-plot,,,,
+two-way-table,Two-way table,math,data-displays,instrument,paper,two-way-table,,,,
+statistical-simulation,Statistical simulation applet,math,statistical-simulation,instrument,open,,poll-workshop,partly,"simulation applet (device per pair); statistical simulation; statistics applet (device per pair); statistical simulation (read supplied runs, no tool operated)","Poll Workshop covers sampling only. Statistics has no unit plans yet, so most uses carry no job."
+statistics-calculator,Statistics,math,calculators,device,device,,,,statistics calculator; normal distribution calculator,
+normal-curve,Normal curve,math,statistical-simulation,instrument,paper,normal-curve,,,,
+spreadsheet,Spreadsheet,math,spreadsheet,device,device,,,,spreadsheet (device per pair),Any spreadsheet the room has.
+shape-hierarchy,Shape hierarchy,math,geometry-drawing,instrument,paper,shape-hierarchy,,,shape drawing; pattern drawing,
+angle-drawing,Angle drawing,math,geometry-drawing,instrument,paper,,,,angle drawing; circle drawing,
+net,Net,math,geometry-drawing,instrument,paper,net,,,,
+dynamic-geometry,Dynamic geometry,math,geometry-drawing,instrument,external,construction; transformation,compass-and-straightedge,partly,drawing or construction tool (no account); dynamic geometry construction tool,"Grade 7 unit 7 names a free outside workspace. Compass and Straightedge is built, not signed off, and appears static."
+riemann-rectangles,Riemann rectangles,math,plane-grapher,instrument,open,riemann-rectangles,,,,Calculus has no unit plans yet.
+slope-field,Slope field,math,plane-grapher,instrument,open,slope-field,,,,Calculus has no unit plans yet.
+equation-balance,Equation balance,math,equation-balance,instrument,paper,equation-balance,,,,
+fraction-strip,Fraction strip,math,number-line,instrument,paper,fraction-strip,,,,
+tree-diagram,Tree diagram,math,other,instrument,paper,tree-diagram,,,,
+matrix-tool,Matrix tool,math,other,device,open,matrix,,,matrix tool,Precalculus has no unit plans yet.
+polar-grid,Polar grid,math,plane-grapher,instrument,paper,polar-grid,,,,
+computer-algebra-system,Computer algebra system,math,other,device,open,,,,computer algebra system,
+vector-arrow,Vector arrow,math,plane-grapher,instrument,paper,vector-arrow,,,,
+conversion-table,Conversion table,math,other,instrument,paper,,,,conversion table,
+force-arrow-drawing,Force arrow drawing,science,drawn-models,instrument,paper,force-diagram,,,force arrow drawing,
+system-model,System model,science,drawn-models,instrument,paper,system-model,,,system model,
+life-cycle-model,Life-cycle model,science,drawn-models,instrument,paper,,,,life-cycle model,
+past-environment-model,Past-environment model,science,drawn-models,instrument,paper,,,,past-environment model,
+cause-effect-model,Cause-effect model,science,drawn-models,instrument,paper,cause-effect,,,cause-effect model,
+drawn-motion-graph,Drawn motion graph,science,drawn-models,instrument,paper,,,,drawn motion graph,
+drawn-spectra-and-history-model,Drawn spectra-and-history model,science,drawn-models,instrument,paper,,,,drawn spectra-and-history model,
+drawn-wave-and-photon-model,Drawn wave-and-photon model,science,drawn-models,instrument,paper,,,,drawn wave-and-photon model,
+drawn-earth-system-model,Drawn earth-system model,science,drawn-models,instrument,paper,,,,drawn earth-system model,
+drawn-design-comparison-table,Drawn design comparison table,science,drawn-models,instrument,paper,,,,drawn design comparison table,
+drawn-signal-and-energy-diagram,Drawn signal-and-energy diagram,science,drawn-models,instrument,paper,,,,drawn signal-and-energy diagram,
+drawn-evidence-map,Drawn evidence map,science,drawn-models,instrument,paper,,,,drawn evidence map,
+drawn-formation-timeline,Drawn formation timeline,science,drawn-models,instrument,paper,,,,drawn formation timeline,
+drawn-field-and-energy-model,Drawn field-and-energy model,science,drawn-models,instrument,paper,,,,drawn field-and-energy model,
+drawn-investigation-table,Drawn investigation table,science,drawn-models,instrument,paper,,,,drawn investigation table,
+drawn-energy-bar-chart,Drawn energy bar chart,science,drawn-models,instrument,paper,,,,drawn energy bar chart,
+drawn-signal-grid,Drawn signal grid,science,drawn-models,instrument,paper,,,,drawn signal grid,
+drawn-momentum-table,Drawn momentum table,science,drawn-models,instrument,paper,,,,drawn momentum table,
+drawn-field-diagram,Drawn field diagram,science,drawn-models,instrument,paper,field-model,,,drawn field diagram,
+supplied-energy-accounting-table,Supplied energy-accounting table,science,drawn-models,instrument,paper,,,,supplied energy-accounting table,
+drawn-wave-graph,Drawn wave graph,science,drawn-models,instrument,paper,wave-model,,,drawn wave graph,
+drawn-convection-model,Drawn convection model,science,drawn-models,instrument,paper,,,,drawn convection model,
+drawn-crater-count-grid,Drawn crater-count grid,science,drawn-models,instrument,paper,,,,drawn crater-count grid,
+fishery-and-species-protection,Fishery and species-protection tool,science,population-ecosystem,model,asked,,,,fishery and species-protection tool,
+river-and-dam-trade-off,River and dam trade-off tool,science,population-ecosystem,model,asked,,,,river and dam trade-off tool,
+ecosystem-population-model,Ecosystem population model,science,population-ecosystem,model,asked,,,,an ecosystem population model,
+population-model,Population model tool,science,population-ecosystem,model,asked,,,,population model tool,
+energy-pyramid-and-carbon-reservoir,Energy pyramid and carbon reservoir tool,science,population-ecosystem,model,asked,,,,energy pyramid and carbon reservoir tool,
+matter-through-an-ecosystem,Matter through an ecosystem,science,population-ecosystem,model,asked,,,,matter through an ecosystem,
+sealed-jar-ecosystem-over-weeks,Sealed jar ecosystem over weeks,science,population-ecosystem,model,asked,,,,a sealed jar ecosystem over weeks,
+quadrat-sampling,Quadrat sampling tool,science,population-ecosystem,model,open,,,,quadrat sampling tool,
+age-structured-population,Age-structured population tool,science,population-ecosystem,model,open,,,,age-structured population tool,
+road-survey-and-removal,Road-survey and removal tool,science,population-ecosystem,model,open,,,,road-survey and removal tool,
+sealed-jar-gas,Sealed-jar gas tool,science,population-ecosystem,model,asked,,,,sealed-jar gas tool,
+body-feedback,Body-feedback tool,science,population-ecosystem,model,asked,,,,body-feedback tool,
+particle-collisions-across-a-wall,Particle collisions across a wall,science,particle-reaction,model,asked,particle-model,,,particle collisions across a wall,
+collision-and-equilibrium,Collision and equilibrium tool,science,particle-reaction,model,asked,,,,collision and equilibrium tool,
+particle-attraction,Particle attraction tool,science,particle-reaction,model,asked,particle-model,,,particle attraction tool,
+atoms-regrouping-in-a-reaction,Atoms regrouping in a reaction,science,particle-reaction,model,asked,,,,atoms regrouping in a reaction,
+reaction-temperature-by-amount,Reaction temperature by amount,science,particle-reaction,model,asked,,,,reaction temperature by amount,
+mole-and-balance,Mole and balance tool,science,particle-reaction,model,asked,,,,mole and balance tool,
+periodic-trends-and-reaction-prediction,Periodic trends and reaction-prediction tool,science,particle-reaction,model,asked,periodic-table,,,periodic trends and reaction-prediction tool,
+decay-and-half-life,Decay and half-life tool,science,particle-reaction,model,asked,,,,decay and half-life tool,
+rising-air-parcel,Rising air parcel,science,particle-reaction,model,asked,,,,a rising air parcel; rising air parcel tool,
+molecules-through-the-body,Molecules through the body,science,particle-reaction,model,asked,,,,molecules through the body,
+field-lines-around-magnets-and-coils,Field lines around magnets and coils,science,forces-fields-circuits,model,asked,field-model,,,field lines around magnets and coils,
+collisions-with-varied-mass-and-speed,Collisions with varied mass and speed,science,forces-fields-circuits,model,built,,collision-lab,partly,collisions with varied mass and speed,"Live, pitched at grade 11; grade 8 needs a simpler face."
+circuit-paths,Circuit paths tool,science,forces-fields-circuits,model,unsigned,,circuit-bench,partly,circuit paths tool,"Built, not signed off. Grade 4 wants a locked single-cell view."
+supplied-orbit-spreadsheet,Supplied orbit spreadsheet,science,forces-fields-circuits,model,asked,,,,supplied orbit spreadsheet,
+wave-with-adjustable-amplitude-and-frequency,Wave with adjustable amplitude and frequency,science,waves-light,model,unsigned,wave-model,voice-lab,partly,a wave with adjustable amplitude and frequency,"Built, not signed off; meets it through the tone generator."
+light-paths-through-materials,Light paths through materials,science,waves-light,model,asked,light-ray,,,light paths through materials,
+light-path-box,Light-path box tool,science,waves-light,model,asked,light-ray,,,light-path box tool,
+tsunami-wave-tank,Tsunami wave tank,science,waves-light,model,asked,,,,a tsunami wave tank,
+light-curve-and-transit,Light-curve and transit tool,science,waves-light,model,open,,,,light-curve and transit tool,
+earth-moon-and-sun-from-any-point-of-view,"Earth, moon and sun from any point of view",science,earth-sun-moon,model,unsigned,earth-sun-moon,sky-dome,partly,"the earth, moon and sun from any point of view","Sky Dome is a ground view only (built, not signed off); Moon Phase Model is live and lacks seasons."
+contour-map-and-profile,Contour map and profile tool,science,earth-systems,model,open,,,,contour map and profile tool,
+cross-section-builder,Cross-section builder,science,earth-systems,model,open,,,,cross-section builder,
+earthquake-location,Earthquake location tool,science,earth-systems,model,unsigned,,living-earth,fits,earthquake location tool,"Built, not signed off."
+plate-motion-on-a-map,Plate motion on a map,science,earth-systems,model,unsigned,plate-model,living-earth,fits,plate motion on a map,"Built, not signed off."
+ocean-circulation,Ocean circulation,science,earth-systems,model,asked,,,,ocean circulation,
+layered-ocean-and-upwelling,Layered-ocean and upwelling tool,science,earth-systems,model,open,,,,layered-ocean and upwelling tool,
+watershed-and-flood-frequency,Watershed and flood-frequency tool,science,earth-systems,model,open,,,,watershed and flood-frequency tool,
+weathering-and-erosion,Weathering and erosion tool,science,earth-systems,model,asked,,,,weathering and erosion tool,
+rain-on-slope-erosion,Rain-on-slope erosion tool,science,earth-systems,model,open,,,,rain-on-slope erosion tool,
+watershed-nutrient,Watershed nutrient tool,science,earth-systems,model,open,,,,watershed nutrient tool,
+heat-and-land-cover-map,Heat and land cover map tool,science,earth-systems,model,open,,,,heat and land cover map tool,
+contaminant-pathway,Contaminant pathway tool,science,earth-systems,model,open,,,,contaminant pathway tool,
+carbon-in-and-out-of-the-air-against-temperature,Carbon in and out of the air against temperature,science,earth-systems,model,asked,,,,carbon in and out of the air against temperature,
+energy-balance,Energy balance tool,science,earth-systems,model,asked,,,,energy balance tool,
+carbon-stock-and-flow,Carbon stock and flow tool,science,earth-systems,model,asked,,,,carbon stock and flow tool,
+energy-balance-climate-model,Energy-balance climate model,science,earth-systems,model,open,,,,energy-balance climate model,
+planetary-energy-balance,Planetary energy-balance tool,science,earth-systems,model,open,,,,planetary energy-balance tool,
+energy-accounting,Energy accounting tool,science,earth-systems,model,asked,,,,energy accounting tool,
+resource-paths,Resource paths tool,science,earth-systems,model,asked,,,,resource paths tool,
+cross-and-meiosis,Cross and meiosis tool,science,genetics-selection-cell,model,asked,,,,cross and meiosis tool,
+natural-selection,Natural selection tool,science,genetics-selection-cell,model,asked,,,,natural selection tool,
+selection-over-generations,Selection over generations,science,genetics-selection-cell,model,asked,,,,selection over generations,
+crosses-over-generations,Crosses over generations,science,genetics-selection-cell,model,asked,,,,crosses over generations,
+dna-to-protein-code,Dna-to-protein code tool,science,genetics-selection-cell,model,asked,,,,dna-to-protein code tool,
+virtual-microscope,Virtual microscope,science,genetics-selection-cell,model,unsigned,,microscope-bench,fits,a virtual microscope,"Built, not signed off."
+resource-cost-benefit,Resource cost-benefit tool,science,design-planners,model,asked,,,,resource cost-benefit tool,
+solar-oven-design,Solar oven design tool,science,design-planners,model,asked,,,,solar oven design tool,
+electricity-mix,Electricity mix tool,science,design-planners,model,open,,,,electricity mix tool,
+green-infrastructure-planning,Green infrastructure planning tool,science,design-planners,model,open,,,,green infrastructure planning tool,
+practice-engine,Practice with feedback,math,practice,practice,asked,,,,,Short spaced practice keyed by skill id. No day names it; the retired grade 4 pilot asked for a column-practice template and a missing-number set. Also what a skill-keyed intervention overlay would run on.
+map-maker,Map maker,social-studies,workbench,workbench,asked,map-model,,,,World Geography and Ancient Civilizations I unit 9 (issue 690) and World History I unit 1 (layer editor). An offline keyed map and layer maker that prints.
+writing-page,Shared writing page,ela,workbench,workbench,device,,,,shared typing; shared word processor; shared offline text editor,Any plain editor the room has serves the W.x.6 days.
+audio-recorder,Audio recorder,ela,workbench,workbench,device,,,,,"Ordinary classroom hardware (ELA grade 2 unit 3, key)."
+reference-set,Closed reference and search set,ela; library,workbench,workbench,asked,,,,reference screens,"ELA grade 2 unit 2 (does not exist); the library courses need the same closed, invented set."
+code-editor,Code editor,computer-science,workbench,workbench,asked,,,,,"One browser editor (blocks and Python, trace, tests) plus toy pages (later.csv L148, L152)."

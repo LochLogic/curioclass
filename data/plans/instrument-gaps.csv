@@ -1,0 +1,242 @@
+course,unit,first,days,tool_days,fluency_days,warmup_days,plan_field_8,says_does_not_exist,expected_not_named,named_and_waiting,unknown_names,why
+math-kindergarten,2,practice,26,0,6,0,none,0,ten-frame,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-kindergarten,4,thin,20,0,3,0,none,0,ten-frame,,,the lead skills expect an instrument that no day of the unit names
+math-kindergarten,5,thin,17,0,4,0,none,0,ten-frame,,,the lead skills expect an instrument that no day of the unit names
+math-kindergarten,6,practice,16,0,5,0,none,0,ten-frame,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-kindergarten,7,thin,15,0,0,0,names tools,0,ten-frame,,,the lead skills expect an instrument that no day of the unit names
+math-kindergarten,8,practice,17,0,8,1,none,0,ten-frame,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-kindergarten,C,thin,12,0,2,0,no plan,0,ten-frame,,,the lead skills expect an instrument that no day of the unit names
+math-grade-1,2,practice,23,22,4,1,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-1,3,practice,29,18,6,0,names tools,0,base-ten-blocks,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-1,4,practice,24,23,7,3,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-1,6,practice,18,11,3,2,none,0,ten-frame,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-1,8,practice,10,10,4,2,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-2,1,practice,19,11,4,19,none,0,base-ten-blocks,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,2,practice,19,9,4,19,none,0,base-ten-blocks,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,3,practice,19,0,2,19,none,0,dot-plot; tape-diagram,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,4,practice,16,16,2,16,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-2,5,practice,16,0,1,16,none,0,base-ten-blocks; number-line,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,6,practice,18,2,1,18,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-2,7,practice,21,0,5,21,none,0,base-ten-blocks,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,8,practice,12,7,0,12,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-2,9,practice,13,7,5,13,none,0,base-ten-blocks; ten-frame,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-2,C,thin,7,6,0,0,no plan,0,base-ten-blocks; ten-frame,,,the lead skills expect an instrument that no day of the unit names
+math-grade-3,1,practice,22,20,2,7,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,2,practice,16,11,3,15,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,3,practice,21,20,6,20,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,4,practice,16,12,4,15,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,5,practice,14,13,3,13,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,6,practice,23,15,3,22,none,0,fraction-strip; tape-diagram,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-3,7,practice,17,12,1,16,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,8,practice,15,11,2,14,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-3,C,practice,16,14,2,12,no plan,0,base-ten-blocks; fraction-strip,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-4,1,practice,8,8,1,6,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,2,practice,17,17,3,15,none,0,fraction-strip; tape-diagram,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-4,3,practice,19,18,2,17,none,0,fraction-strip,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-4,4,practice,11,10,2,9,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,5,practice,19,19,4,17,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,6,practice,19,19,0,17,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,7,practice,15,15,3,13,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,8,practice,15,15,1,13,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-4,9,practice,22,21,1,20,none,0,fraction-strip; tape-diagram,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-4,C,practice,15,14,3,7,no plan,0,array; fraction-strip,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-5,2,thin,7,7,0,1,none,0,fraction-strip,,,the lead skills expect an instrument that no day of the unit names
+math-grade-5,5,practice,22,13,4,3,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-5,6,practice,12,12,2,4,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-5,7,practice,17,17,4,5,none,0,base-ten-blocks,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-5,9,practice,16,16,1,4,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-5,C,practice,15,8,3,3,no plan,0,array; fraction-strip,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-5,10,practice,15,15,0,5,none,0,number-line,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-6,1,thin,18,18,3,0,none,0,array,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,2,thin,21,21,2,0,none,0,array; number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,3,thin,20,20,3,0,none,0,number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,5,thin,14,8,4,0,none,0,base-ten-blocks,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,6,thin,22,16,3,0,names tools,0,ratio-table,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,8,thin,16,16,0,0,none,0,number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-6,C,thin,7,7,0,0,no plan,0,array; double-number-line; fraction-strip; number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-7,1,thin,12,12,2,0,none,0,double-number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-7,2,thin,21,21,2,0,none,0,double-number-line,,,the lead skills expect an instrument that no day of the unit names
+math-grade-7,6,practice,27,22,6,0,none,0,,,,"many fluency or warm-up days, and practice with feedback is unasked"
+math-grade-7,C,thin,7,7,0,0,no plan,0,area-model; double-number-line; tape-diagram,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,1,thin,20,3,3,0,none,0,dynamic-geometry,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,2,thin,16,6,4,0,none,0,dynamic-geometry,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,3,thin,19,10,4,0,none,0,dynamic-geometry; function-table; grapher,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,4,thin,14,5,0,0,none,0,grapher; scatter-plot; two-way-table,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,5,thin,21,5,1,0,names tools,0,grapher,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,6,thin,23,14,2,0,none,0,area-model; function-table; grapher,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,7,practice,20,8,6,0,names tools,0,place-value-chart,,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+math-grade-8,8,thin,20,3,4,0,names tools,0,area-model; coordinate-plane,,,the lead skills expect an instrument that no day of the unit names
+math-grade-8,C,thin,7,0,0,0,no plan,0,coordinate-plane; dynamic-geometry; equation-balance; grapher,,,the lead skills expect an instrument that no day of the unit names
+algebra-i,1,thin,17,14,3,0,names tools,0,box-plot; dot-plot; histogram; number-line,,,the lead skills expect an instrument that no day of the unit names
+algebra-i,2,practice,29,18,7,1,names tools,0,equation-balance; number-line,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-i,3,thin,13,9,3,0,names tools,0,scatter-plot; two-way-table,grapher,,the lead skills expect an instrument that no day of the unit names
+algebra-i,4,thin,21,10,3,0,names tools,0,function-table; number-line,grapher,,the lead skills expect an instrument that no day of the unit names
+algebra-i,5,practice,24,15,5,0,names tools,0,function-table,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-i,6,thin,20,12,3,0,names tools,0,dynamic-geometry; function-table,grapher,,the lead skills expect an instrument that no day of the unit names
+algebra-i,7,practice,27,17,6,1,names tools,0,equation-balance; number-line,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-i,C,thin,9,6,0,0,no plan,0,box-plot; dot-plot; equation-balance; function-table; grapher; histogram; number-line,,,the lead skills expect an instrument that no day of the unit names
+geometry,1,ask,26,1,4,0,names tools,1,coordinate-plane,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+geometry,2,thin,19,1,3,0,none,0,dynamic-geometry,,,the lead skills expect an instrument that no day of the unit names
+geometry,3,thin,19,12,2,0,none,0,coordinate-plane; dynamic-geometry; ratio-table,,,the lead skills expect an instrument that no day of the unit names
+geometry,4,thin,14,14,2,0,none,0,ratio-table,,,the lead skills expect an instrument that no day of the unit names
+geometry,5,thin,21,13,3,0,none,0,area-model; function-table; ratio-table,grapher,,the lead skills expect an instrument that no day of the unit names
+geometry,6,practice,21,8,6,0,none,0,area-model; coordinate-plane; dynamic-geometry; function-table; number-line,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+geometry,7,thin,17,9,2,0,none,0,dynamic-geometry; ratio-table,,,the lead skills expect an instrument that no day of the unit names
+geometry,8,thin,14,2,1,0,none,0,tree-diagram; two-way-table,,,the lead skills expect an instrument that no day of the unit names
+geometry,C,thin,9,6,0,0,no plan,0,dynamic-geometry; ratio-table,,,the lead skills expect an instrument that no day of the unit names
+algebra-ii,1,practice,14,5,3,11,names tools,0,function-table,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,2,practice,31,18,6,25,none,0,area-model; function-table,computer-algebra-system; grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,3,practice,24,8,6,22,names tools,0,number-line,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,4,practice,23,14,4,21,names tools,0,function-table,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,5,practice,14,9,1,11,names tools,0,dynamic-geometry; scatter-plot,grapher,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,6,practice,24,16,0,20,names tools,0,,grapher,,"many fluency or warm-up days, and practice with feedback is unasked"
+algebra-ii,7,practice,21,15,1,18,names tools,0,dot-plot; histogram; normal-curve,statistical-simulation,,"many fluency or warm-up days, and practice with feedback is unasked; the lead skills expect an instrument that no day of the unit names"
+algebra-ii,C,job,9,5,0,0,no plan,0,area-model; function-table; number-line,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,1,job,16,11,1,0,no plan,0,function-table,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,2,job,16,9,2,0,no plan,0,number-line,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,3,job,14,12,2,0,no plan,0,function-table; scatter-plot,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,4,job,16,12,2,0,no plan,0,coordinate-plane; dynamic-geometry,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,5,job,14,5,2,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+precalculus,6,thin,19,14,0,0,no plan,0,coordinate-plane; vector-arrow,,,the lead skills expect an instrument that no day of the unit names
+precalculus,7,job,13,7,0,0,no plan,0,coordinate-plane; dynamic-geometry,grapher; matrix-tool,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,8,job,18,15,2,0,no plan,0,coordinate-plane; function-table; polar-grid; vector-arrow,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,9,job,11,7,1,0,no plan,0,coordinate-plane; dynamic-geometry,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+precalculus,C,job,9,7,0,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+precalculus,10,job,14,12,0,0,no plan,0,function-table; number-line,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+calculus,1,job,14,10,2,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,2,job,22,10,4,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,3,job,14,8,1,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,4,job,15,10,2,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,5,job,16,7,2,0,no plan,0,,grapher; riemann-rectangles,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,6,job,9,3,0,0,no plan,0,,grapher; riemann-rectangles,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,7,job,9,7,0,0,no plan,0,,grapher; slope-field,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,8,job,17,14,2,0,no plan,0,,grapher; riemann-rectangles,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,9,job,10,8,0,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,10,job,12,6,2,0,no plan,0,,riemann-rectangles,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+calculus,11,job,13,8,1,0,no plan,0,,grapher,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,1,job,17,17,2,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,2,job,13,13,1,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,4,job,9,8,0,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,5,job,19,19,0,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,6,job,11,11,1,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,7,job,24,22,3,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,8,job,19,19,3,0,no plan,0,box-plot,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+statistics,9,job,13,13,1,0,no plan,0,,statistical-simulation,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+statistics,C,thin,9,9,0,0,no plan,0,box-plot; dot-plot; histogram; two-way-table,,,the lead skills expect an instrument that no day of the unit names
+statistics,10,thin,13,4,0,0,no plan,0,dot-plot; histogram; scatter-plot,,,the lead skills expect an instrument that no day of the unit names
+english-language-arts-grade-2,2,ask,42,0,1,0,names tools,1,,,,the unit plan says a tool does not exist
+science-kindergarten,1,thin,9,0,0,0,none,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,2,thin,10,0,2,0,none,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,3,thin,9,0,1,0,none,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,4,thin,12,0,2,0,none,0,system-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,5,thin,11,0,1,0,none,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,6,thin,7,0,1,0,none,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-kindergarten,C,thin,6,0,0,0,no plan,0,cause-effect-model; system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-1,2,thin,12,0,3,0,names tools,0,system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-1,4,thin,7,0,0,0,names tools,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-1,5,thin,10,0,2,0,names tools,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-1,6,thin,8,0,1,0,names tools,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-1,C,thin,6,0,0,0,no plan,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-2,4,thin,9,0,1,0,names tools,0,cause-effect-model; system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-2,5,thin,9,0,1,0,names tools,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-2,6,thin,6,0,0,0,names tools,0,system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-2,7,thin,8,0,0,0,names tools,0,system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-2,C,thin,6,0,0,0,no plan,0,cause-effect-model; system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-3,1,ask,16,12,3,0,names tools,2,cause-effect-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-3,2,ask,17,8,1,0,names tools,1,cause-effect-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-3,3,ask,22,11,2,0,names tools,1,cause-effect-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-3,4,ask,20,9,2,0,names tools,1,,,,the unit plan says a tool does not exist
+science-grade-3,5,ask,16,12,1,0,names tools,1,,,,the unit plan says a tool does not exist
+science-grade-3,6,ask,20,0,3,0,names tools,2,cause-effect-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-3,C,thin,9,6,0,0,no plan,0,cause-effect-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-4,1,ask,15,0,2,0,names tools,1,cause-effect-model; force-arrow-drawing,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-4,2,thin,23,3,0,0,names tools,0,cause-effect-model,circuit-paths; resource-paths,,the lead skills expect an instrument that no day of the unit names
+science-grade-4,3,ask,15,0,0,0,names tools,1,drawn-wave-graph; wave-with-adjustable-amplitude-and-frequency,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-4,4,ask,17,0,1,0,names tools,1,cause-effect-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-4,5,ask,17,0,1,0,names tools,2,,,,the unit plan says a tool does not exist
+science-grade-4,6,ask,24,1,2,0,names tools,1,cause-effect-model; light-paths-through-materials; system-model,light-path-box,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-4,C,thin,9,0,0,0,no plan,0,cause-effect-model; drawn-wave-graph; system-model; wave-with-adjustable-amplitude-and-frequency,,,the lead skills expect an instrument that no day of the unit names
+science-grade-5,1,ask,17,0,2,0,names tools,1,cause-effect-model; particle-attraction; particle-collisions-across-a-wall,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,2,ask,24,0,2,0,names tools,2,particle-attraction; particle-collisions-across-a-wall; system-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,3,ask,17,0,2,0,names tools,1,cause-effect-model; particle-attraction; particle-collisions-across-a-wall,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,4,ask,20,0,3,0,names tools,1,earth-moon-and-sun-from-any-point-of-view; force-arrow-drawing; light-path-box; light-paths-through-materials,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,5,ask,15,0,2,0,names tools,1,cause-effect-model; system-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,6,ask,18,0,1,0,names tools,2,cause-effect-model; system-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-5,C,thin,9,0,0,0,no plan,0,cause-effect-model; earth-moon-and-sun-from-any-point-of-view; particle-attraction; particle-collisions-across-a-wall; system-model,,,the lead skills expect an instrument that no day of the unit names
+science-grade-6,1,ask,17,2,0,0,names tools,1,cause-effect-model; light-path-box,light-paths-through-materials,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,2,ask,34,5,0,0,names tools,1,particle-attraction; system-model,particle-collisions-across-a-wall,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,3,ask,38,3,1,0,names tools,2,cause-effect-model; earth-moon-and-sun-from-any-point-of-view; particle-attraction; particle-collisions-across-a-wall; system-model,ocean-circulation; rising-air-parcel,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,4,ask,24,2,1,0,names tools,2,system-model,plate-motion-on-a-map,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,5,ask,20,1,0,0,names tools,2,cause-effect-model; drawn-wave-graph; plate-motion-on-a-map; wave-with-adjustable-amplitude-and-frequency,tsunami-wave-tank,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,6,ask,23,5,0,0,names tools,2,system-model,virtual-microscope,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-6,C,thin,4,0,0,0,no plan,0,cause-effect-model; light-path-box; light-paths-through-materials; plate-motion-on-a-map,,,the lead skills expect an instrument that no day of the unit names
+science-grade-7,1,thin,23,1,0,0,names tools,0,particle-attraction; particle-collisions-across-a-wall,atoms-regrouping-in-a-reaction,,the lead skills expect an instrument that no day of the unit names
+science-grade-7,2,ask,18,2,1,0,names tools,2,particle-attraction; particle-collisions-across-a-wall; system-model,reaction-temperature-by-amount,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-7,3,ask,25,2,0,0,names tools,1,particle-attraction; particle-collisions-across-a-wall; system-model,molecules-through-the-body,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-7,4,thin,28,5,0,0,names tools,0,particle-attraction; particle-collisions-across-a-wall; system-model,matter-through-an-ecosystem; sealed-jar-ecosystem-over-weeks,,the lead skills expect an instrument that no day of the unit names
+science-grade-7,5,ask,32,8,1,0,names tools,2,cause-effect-model,ecosystem-population-model,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-7,6,ask,30,3,1,0,names tools,1,cause-effect-model; plate-motion-on-a-map,carbon-in-and-out-of-the-air-against-temperature,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-7,C,thin,4,0,0,0,no plan,0,particle-attraction; particle-collisions-across-a-wall,,,the lead skills expect an instrument that no day of the unit names
+science-grade-8,1,ask,26,2,0,0,names tools,2,force-arrow-drawing; system-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,2,ask,20,4,0,0,names tools,2,drawn-wave-graph; light-path-box; light-paths-through-materials; particle-attraction; particle-collisions-across-a-wall; system-model,wave-with-adjustable-amplitude-and-frequency,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,3,ask,28,7,0,0,names tools,2,cause-effect-model; drawn-field-diagram; force-arrow-drawing; system-model,field-lines-around-magnets-and-coils,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,4,ask,28,7,0,0,names tools,2,drawn-wave-graph; force-arrow-drawing; light-path-box; light-paths-through-materials; wave-with-adjustable-amplitude-and-frequency,earth-moon-and-sun-from-any-point-of-view,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,5,ask,27,2,0,0,names tools,2,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,crosses-over-generations,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,6,ask,27,4,0,0,names tools,2,cause-effect-model,selection-over-generations,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+science-grade-8,C,thin,4,0,0,0,no plan,0,drawn-wave-graph; earth-moon-and-sun-from-any-point-of-view; force-arrow-drawing; light-path-box; light-paths-through-materials; system-model; wave-with-adjustable-amplitude-and-frequency,,,the lead skills expect an instrument that no day of the unit names
+biology,1,ask,13,5,1,0,names tools,1,cause-effect-model; system-model,body-feedback,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,2,ask,12,4,2,0,names tools,2,particle-attraction; particle-collisions-across-a-wall; system-model,dna-to-protein-code,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,3,ask,18,12,1,0,names tools,1,particle-attraction; particle-collisions-across-a-wall,sealed-jar-gas,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,4,ask,11,6,2,0,names tools,1,particle-attraction; particle-collisions-across-a-wall; system-model,energy-pyramid-and-carbon-reservoir,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,5,ask,18,5,1,0,names tools,1,cause-effect-model; system-model,population-model,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,6,ask,16,6,1,0,names tools,2,cause-effect-model,cross-and-meiosis,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,7,ask,18,5,2,0,names tools,1,cause-effect-model,natural-selection,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,8,thin,11,0,1,0,names tools,0,cause-effect-model; plate-motion-on-a-map; system-model,,,the lead skills expect an instrument that no day of the unit names
+biology,9,ask,17,9,1,0,names tools,1,system-model,river-and-dam-trade-off,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+biology,C,thin,11,0,0,0,no plan,0,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,,,the lead skills expect an instrument that no day of the unit names
+biology,10,ask,15,13,1,0,names tools,1,system-model,fishery-and-species-protection,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,1,ask,16,3,2,0,names tools,2,particle-attraction; particle-collisions-across-a-wall,periodic-trends-and-reaction-prediction,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,2,ask,15,2,2,0,names tools,2,particle-collisions-across-a-wall; periodic-trends-and-reaction-prediction,particle-attraction,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,3,ask,10,1,0,0,names tools,2,particle-attraction; particle-collisions-across-a-wall; plate-motion-on-a-map,weathering-and-erosion,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,4,ask,12,2,2,0,names tools,2,particle-attraction; particle-collisions-across-a-wall,mole-and-balance,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,5,ask,18,3,2,0,names tools,3,particle-attraction; particle-collisions-across-a-wall; system-model,energy-accounting,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,6,ask,13,5,1,0,names tools,3,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,collision-and-equilibrium,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,7,ask,12,1,0,0,names tools,2,,solar-oven-design,,the unit plan says a tool does not exist
+chemistry,8,ask,10,3,1,0,names tools,2,particle-attraction; particle-collisions-across-a-wall,decay-and-half-life,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,9,ask,18,3,1,0,names tools,2,cause-effect-model; drawn-wave-graph; earth-moon-and-sun-from-any-point-of-view; system-model; wave-with-adjustable-amplitude-and-frequency,energy-balance,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,C,thin,11,0,0,0,no plan,0,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; periodic-trends-and-reaction-prediction; system-model,,,the lead skills expect an instrument that no day of the unit names
+chemistry,10,ask,13,3,2,0,names tools,3,system-model,carbon-stock-and-flow,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+chemistry,11,ask,12,2,1,0,names tools,3,cause-effect-model; system-model,resource-cost-benefit,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,1,ask,18,11,3,0,names tools,1,force-arrow-drawing; system-model,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,2,ask,12,5,0,0,names tools,1,force-arrow-drawing,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,3,ask,16,8,1,0,names tools,2,drawn-field-diagram; earth-moon-and-sun-from-any-point-of-view; field-lines-around-magnets-and-coils; force-arrow-drawing,supplied-orbit-spreadsheet,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,4,ask,16,9,1,0,names tools,2,field-lines-around-magnets-and-coils; force-arrow-drawing; particle-attraction; particle-collisions-across-a-wall,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,5,ask,11,4,0,0,names tools,1,drawn-field-diagram; field-lines-around-magnets-and-coils,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,6,ask,16,11,1,0,names tools,1,wave-with-adjustable-amplitude-and-frequency,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,7,ask,14,6,0,0,names tools,2,cause-effect-model; drawn-wave-graph; wave-with-adjustable-amplitude-and-frequency,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,8,ask,18,8,0,0,names tools,2,drawn-wave-graph; particle-attraction; particle-collisions-across-a-wall; periodic-trends-and-reaction-prediction; wave-with-adjustable-amplitude-and-frequency,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,9,ask,18,13,1,0,names tools,3,drawn-wave-graph; plate-motion-on-a-map; wave-with-adjustable-amplitude-and-frequency,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+physics,C,thin,11,7,0,0,no plan,0,cause-effect-model; drawn-field-diagram; drawn-wave-graph; earth-moon-and-sun-from-any-point-of-view; field-lines-around-magnets-and-coils; force-arrow-drawing; particle-attraction; particle-collisions-across-a-wall; plate-motion-on-a-map; wave-with-adjustable-amplitude-and-frequency,,,the lead skills expect an instrument that no day of the unit names
+physics,10,ask,10,5,0,0,names tools,1,earth-moon-and-sun-from-any-point-of-view,,,the unit plan says a tool does not exist; the lead skills expect an instrument that no day of the unit names
+earth-and-space-science,1,job,18,5,2,0,no plan,0,map-maker; particle-attraction; particle-collisions-across-a-wall; plate-motion-on-a-map,contour-map-and-profile,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,2,job,15,9,2,0,no plan,0,map-maker,cross-section-builder,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,3,job,18,6,1,0,no plan,0,cause-effect-model; drawn-wave-graph; map-maker; plate-motion-on-a-map; system-model; wave-with-adjustable-amplitude-and-frequency,earthquake-location,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,4,job,17,8,1,0,no plan,0,cause-effect-model; map-maker; system-model,watershed-and-flood-frequency,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,5,job,17,4,1,0,no plan,0,cause-effect-model; map-maker; particle-attraction; particle-collisions-across-a-wall; system-model,rising-air-parcel,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,6,job,15,2,1,0,no plan,0,cause-effect-model; system-model,layered-ocean-and-upwelling,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,7,job,17,6,1,0,no plan,0,system-model,energy-balance-climate-model,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,8,job,14,7,1,0,no plan,0,earth-moon-and-sun-from-any-point-of-view; map-maker,planetary-energy-balance,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,9,job,18,9,2,0,no plan,0,drawn-wave-graph; earth-moon-and-sun-from-any-point-of-view; wave-with-adjustable-amplitude-and-frequency,light-curve-and-transit,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+earth-and-space-science,C,job,11,6,0,0,no plan,0,cause-effect-model; drawn-wave-graph; map-maker; plate-motion-on-a-map; system-model; wave-with-adjustable-amplitude-and-frequency,contour-map-and-profile; earthquake-location,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,1,job,18,3,1,0,no plan,0,cause-effect-model; system-model,quadrat-sampling,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,2,job,15,1,1,0,no plan,0,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,rain-on-slope-erosion,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,3,job,18,1,1,0,no plan,0,cause-effect-model; system-model,watershed-nutrient,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,4,job,15,1,1,0,no plan,0,cause-effect-model; system-model,electricity-mix,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,5,job,16,2,1,0,no plan,0,cause-effect-model; system-model,contaminant-pathway,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,6,job,15,2,1,0,no plan,0,,age-structured-population,,"days name a tool that is not paper or a device, and no unit plan gives it a job"
+environmental-science,7,job,14,2,1,0,no plan,0,cause-effect-model; system-model,road-survey-and-removal,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,8,job,18,2,1,0,no plan,0,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,heat-and-land-cover-map,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,9,job,20,1,0,0,no plan,0,cause-effect-model; system-model,green-infrastructure-planning,,"days name a tool that is not paper or a device, and no unit plan gives it a job; the lead skills expect an instrument that no day of the unit names"
+environmental-science,C,thin,11,0,0,0,no plan,0,cause-effect-model; particle-attraction; particle-collisions-across-a-wall; system-model,,,the lead skills expect an instrument that no day of the unit names
+world-geography-and-ancient-civilizations-i,9,ask,14,0,1,0,names tools,1,,,,the unit plan says a tool does not exist
+world-history-i,1,ask,15,0,0,0,names tools,2,,,,the unit plan says a tool does not exist
