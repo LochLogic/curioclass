@@ -194,7 +194,7 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 
 ## Deferred is not locked
 
-- **Deferred** means not a focus now. Deferred files (the tool catalog, the Word Wall, the worksheets and topic pages
+- **Deferred** means not a focus now. Deferred files (the old tool catalog, now a parts bin, the Word Wall, the worksheets and topic pages
   under data/closet/) are editable when a plan or Cory needs it; nothing gates them. "Frozen" is retired as a policy
   word (Cory, 2026-12-02: "hold off" meant not now, never locked).
 - **Locks that stay, each for a technical reason:**
@@ -228,6 +228,13 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   lead opens those pages in Claude in Chrome (standing rule, 2026-11-22), or a local Claude session on the PC when the
   cloud cannot. Whenever the cloud blocks work (a host, a refused command), try it locally on the PC first (Lemay,
   2026-12-07).
+- **Tools are named from the instrument list** (Lemay, 2026-12-09). A days.csv `tools` cell, a unit plan's field 8
+  or a section plan names a tool by its id in data/instruments.csv; most days need none. A tool the work needs that
+  the list lacks is never dropped and never bent around: name it with a new id and add one row to
+  data/plans/<course>/tool-asks.csv (docs/pipeline/kit/common.txt, "Tools"). The gate's `instruments` step reads
+  that row as part of the list and only notes it; the lead adds it to the list with one command, `python -X utf8
+  scripts/instruments.py adopt <course> <instrument>`. Only a name in neither file fails. The old tool catalog is a
+  parts bin a brief pulls from, never a build queue (FOUNDATION 6).
 - **Ids are stable once published** (Lemay, 2026-12-04). A published id (skill, unit, section, day, item, error
   letter) is never renamed or reused: retire it and mint a new one.
 - **Facts live in CSV rows, not only in prose** (Lemay, 2026-12-04). Prose may explain a fact; a CSV row must hold it.

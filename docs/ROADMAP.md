@@ -29,6 +29,8 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Every subject outside the core four runs as a course chain** with open issues and outside work (AGENTS.md,
   "Course chain"). Their unit layers open from the kit (data/kits/subjects.csv, scripts/kit.py) once each pilot is
   green: Music K to 2 for arts (#658), library and research skills K for the rest.
+- **Tools are rebuilt around demand** (2026-12-09): the catalog is a parts bin, the instrument list is what days
+  may name, and the build order is Track 1.
 - **Work lands only by pull request** through the gate; every passing push to main deploys. The site is live, not
   marketed, and shows no course yet.
 
@@ -91,22 +93,32 @@ English and Spanish) and a print-volume count per student.
 
 ## Track 1: Tools
 
-Detail: docs/BUILD-PLAN.md, docs/TOOL-CONTRACT.md, docs/TOOL-BINS.md.
+Detail: FOUNDATION section 6 (the six classes), data/instruments.csv and scripts/instruments.py (the list, demand and
+gaps), docs/TOOL-CONTRACT.md (what every tool must do). The decision and its reasons: DESK-ANSWERS 2026-12-09.
 
-- **State.** Held: no new builds or refines until a section plan names a tool's job (FOUNDATION section 6). Live
-  tools stay live and claim no course coverage (BASELINE rule 26). Fixes that hold whatever happens (a wrong fact, a
-  broken control) go ahead.
-- **Restart.** Lemay sets it. When it comes: a course's key tools at its finish, then its light tools; leftovers in
-  later.csv L39 and L111.
-- **Tools already asked for by a plan:**
-  - **Region Map Maker** (issue #690): an offline, single-file keyed map and graph maker for World Geography and
-    Ancient Civilizations I unit 9 (D2.Geo.3.6-8's electronic part). The frame's paper-path note carries a Pending
-    marker that fails the stale check when the tool lands, so its wording is switched then.
-  - **US History I day 79 map** and **World History I unit 3 outline maps** (later.csv L52, L55): drawn maps for
-    the art step.
+- **State.** The per-topic catalog is a parts bin, not a queue: nothing is deleted, live tools stay live and claim no
+  course coverage, and no catalog row is built because it exists. Demand comes only from plans and days, through
+  the instrument list. Fixes that hold whatever happens (a wrong fact, a broken control) go ahead.
+- **The order** (Lemay, 2026-12-09; steps 2 to 5 start when Lemay restarts tool work):
+  1. **The instrument list and its gate check.** Done (PR 703): 129 instruments; every days.csv tool name resolves;
+     the check binds, a writer brings in a new tool with one row in the course's tool-asks.csv, and the lead
+     adopts it into the list with `instruments.py adopt <course> <instrument>`.
+  2. **One brief per instrument:** what students do with it grade by grade, taken from the days that use it, what
+     print cannot do there, judged by the admission test (loop sentence, swap test, world feedback, guess-proof,
+     several ways to be right, ladder and fade, nothing bolted on, bridge out).
+  3. **Open the parts bin per brief:** engines, art, specs that become presets or challenge sets, finished builds.
+     Whatever no brief asks for stays where it sits.
+  4. **Prove one of each class end to end** with real days and a five-child play test: the number line, one key
+     science model, the practice engine, and signing off Graph Studio (with the other curiosities that answer named
+     asks: Microscope Bench, Living Earth, Circuit Bench, Sky Dome, Voice Lab).
+  5. **Scale only what passed,** course by course as each reaches its finish: key tools first, then light ones.
+- **Asked for by a plan now:** Region Map Maker (issue #690; the frame's Pending marker fails the stale check when
+  it lands); the US History I day 79 map and World History I unit 3 outline maps (later.csv L52, L55).
+- **Held for a deeper dive:** the units whose asks may be missing (data/plans/instrument-gaps.csv, by strongest
+  reason), if the collection feels light. Leftovers: later.csv L39 and L111.
 - **Waiting with tools:** the teacher-notes backfill, the held collections (ASL after L93, Spanish, hard history,
   growing-up-q-a), queued concepts in data/concepts/, shared kit engines once three tools share code (BASELINE rule
-  13).
+  13). The contract audit (#121) covers only tools that survive the brief step.
 - **Standing:** every build ends cross-linked, and each milestone closes with a site cohesion pass.
 
 ## Track 2: Supply Closet

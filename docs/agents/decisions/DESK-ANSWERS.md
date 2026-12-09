@@ -2674,3 +2674,38 @@ card (q-ss-sections) the same day; where both asked, the social studies card's a
 - Grade 2 s01-E15/E17: the unit plan follows the keys (Colton, New York); new facts always replace old "unknowns".
 - World Geography I offline map tool: build it. It goes on the Roadmap with a detailed requirements issue; the
   progression row's wording is switched when that issue closes.
+
+## 2026-12-09: The tool collection is rebuilt around demand (Lemay, in the tool-rethink thread)
+
+Source: the review "Rethinking the tool collection" (Claude Doc, 2026-12-08, per-tool tables in project files
+tools-rethink/) and Lemay's answers in its thread, 2026-12-08 and 12-09.
+
+- Foundation (Lemay: "Let's treat that as the foundation"): the per-topic catalog (about 800 tool folders and specs)
+  stops being a build queue. It is a parts bin: nothing is deleted, live tools stay live, the mid-stage builds and
+  specs wait until a brief pulls a part (an engine, art, a spec that becomes a challenge set). Why: of 1,937 days that
+  name a tool, none names a catalog tool outside the retired grade 4 pilot; the catalog guessed topics before the
+  curriculum existed.
+- Six classes replace it, each pulled by a plan and joined by skill id: open instruments (deep on one idea, wide
+  across grades, a simpler face per grade), science models, mechanic games, one plain practice engine, workbenches,
+  and the Recess shelf. Fun goes inside the instruments (challenge sets) and on the Recess shelf, nothing in between.
+- A real gap gets the cheapest fill that works: a challenge set or preset on an existing instrument, then a
+  skill-keyed set in the practice engine, then a grade face or feature, and a new tool only when a plan marks the day
+  key and none of those can do it. A skill with no tool is not a gap; a gap is a day print cannot serve.
+- Order (Lemay: start fresh on the design, old work is a parts bin): (1) the instrument list from the curriculum
+  alone, with a gate check; (2) a one-page brief per instrument, grade by grade, judged by the admission test;
+  (3) open the parts bin per brief; (4) prove one of each class end to end with real days and children (the number
+  line, one key science model, the practice engine, signing off Graph Studio); (5) scale only what passed, course by
+  course at each course's finish. Step 1 is PR 703.
+- The demand list does not wait for days to be done (Lemay asked; the lead's answer stood): it exists now and grows
+  as plans are written, so a day keeps its slot and runs on its paper path until the tool lands. Building still waits
+  for a course's days (FOUNDATION section 6).
+- Name check binds writers now, and the kit carries the Tools paragraph (Lemay, 2026-12-09, "yes to both"), with the
+  condition "we aren't being too restrictive ... new tools can come in when needed". So the door is one row: a writer
+  who needs an unlisted tool names it and adds a row to the course's tool-asks.csv; the gate reads asks as part of
+  the list and only notes them; the lead adopts it into the list with one command (`instruments.py adopt <course>
+  <instrument>`); only a name in neither file fails (a misspelling). Nothing is refused for being new.
+- The "asks may be missing" units (data/plans/instrument-gaps.csv: 241 units, by strongest reason) are held for a
+  deeper dive if the collection feels light (Lemay, 2026-12-09). Nothing reopens for them now.
+- The review's other recommendations (outside free tools for light uses only, the six curiosities signed off first,
+  the refusals list, the eight-point admission test and five-child play test, finishing about 10 mid-stage builds,
+  rescoping the contract audit #121) are part of the foundation she accepted; each is confirmed when its step comes.
