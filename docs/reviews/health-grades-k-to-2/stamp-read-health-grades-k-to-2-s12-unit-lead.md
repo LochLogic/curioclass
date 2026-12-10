@@ -41,7 +41,7 @@ Not checked: section plans, days, items.
 The read found 3 FIRM. Fixed in the unit plan and re-checked: none (all three need the renderer or days.csv). One SOFT clarified at s12.md:107.
 unitplan.py check: 0 failures on s12.md. Result after fixes: FAIL (3 FIRM open in the layer above).
 
-After the lead: the days.csv day 59 FIRM is fixed upward (dentist sentence settled by the scope, HBO11; frame candidate cell matches; stamp-read-health-grades-k-to-2-above-fixpass.md) and the Day list is refreshed. The two generated-view FIRMs are fixed in scripts/unit_skeleton.py (response minutes; ~ ownership now reads 'carried here; owned and assessed in unit 6'). Result: PASS.
+After the lead: the days.csv day 59 FIRM is fixed upward (dentist sentence settled by the scope, HBO11; frame candidate cell matches; stamp-read-health-grades-k-to-2-above-fixpass.md) and the Day list is refreshed. The two generated-view FIRMs are fixed in scripts/unit_skeleton.py (response minutes; ~ ownership now follows days.csv: these codes also stand unmarked on unit 12's own days, so the view says they are owned here). Result: PASS.
 
 Lead read: the unit failed its three contributor reads; this full Claude read checked each contributor FIRM and fixed what stood in the unit plan.
 
