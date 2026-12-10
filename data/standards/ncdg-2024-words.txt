@@ -96,7 +96,7 @@ ALL1.K2	List ways to improve your school work.
 ALL1.A2	Try one way of improving your school work and show it.
 ALL1.R2	Review how you improve your school work and plan the next step.
 ALL1.K3	Describe study habits that help learning.
-ALL1.A3	Practise a study habit and show what it changed.
+ALL1.A3	Practice a study habit and show what it changed.
 ALL1.R3	Rate your study habits and plan to strengthen one.
 ALL1.K4	Describe the conditions and strategies that help you learn, with no fixed learning-style label.
 ALL1.A4	Use what helps you learn to improve a piece of school work.
