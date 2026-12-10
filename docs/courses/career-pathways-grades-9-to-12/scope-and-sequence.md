@@ -136,7 +136,7 @@ Slot table: which sub-cluster's field task falls in which session. A repeated na
 | Agriculture | plant systems | agribusiness | ag technology | animal systems | food science | water systems |
 | Arts and Design | design and digital | fine arts | lighting and sound | fashion and interiors | media production | performing arts |
 | Construction | skilled trades | equipment | architecture and civil | architecture and civil | construction planning | construction planning |
-| Education | teaching | education leadership | early childhood | early childhood | learner support | learner support |
+| Education | teaching | teaching | education leadership | early childhood | learner support | learner support |
 | Energy and Natural Resources | utilities | conservation | clean energy | ecology research | environmental protection | resource extraction |
 | Financial Services | accounting | insurance | banking and credit | real estate | investments | investments |
 | Healthcare and Human Services | physical health | health data | biotech | personal care | social services | behavioral health |
