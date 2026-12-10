@@ -251,8 +251,8 @@ def backfill_keys(write=False):
 
 
 def _reset():
-    global _latest, _by_key
-    _latest = _by_key = None
+    global _latest, _by_key, _held
+    _latest = _by_key = _held = None
 
 
 def _own_state(r):
@@ -456,8 +456,40 @@ def _letter(node):
     if s in ('failed', 'bare'):
         return work(node) or SHOW[s]
     if s == 'held' and _chain_node(node) and not is_final(held_row(node)):
-        return 'q'                            # a contributor's read passed: ready for the trusted final read
+        # a contributor's read passed: ready for the trusted final read (q), or held (h) while the course chain keeps
+        # its layer queued behind the grade below or blocked under a layer above (2026-12-10, Lemay: the board shows
+        # the real stage of queued work)
+        return 'h' if node in held() else 'q'
     return SHOW[s]
+
+
+_held = None
+
+
+def held():
+    """{node: why} for every chain node whose layer chain.issue_layers() holds (queued or blocked): the reason names
+    the courses below that have not finished the layer, or the layer above that is not green."""
+    global _held
+    if _held is None:
+        import chain
+        _held, cache = {}, {}
+        for c in chain.chain_courses():
+            ln = chain.issue_layers(c, cache)
+            for i, (k, title, st, ns) in enumerate(ln):
+                if st == 'queued':
+                    below = sorted((x for x in chain.chain_courses() if chain.family(x) == chain.family(c)
+                                    and chain.grade_rank(x) < chain.grade_rank(c)), key=chain.grade_rank)
+                    wait = [x for x in below if any(r[2] not in ('green', 'final read') for r in cache[x][:i + 1])]
+                    why = 'Waits for %s to finish its %s first (grades go up one at a time).' % (', '.join(
+                        chain._meta()[x]['title'] for x in wait), title.lower())
+                elif st == 'blocked':
+                    up = next((t for _, t, s2, _ in reversed(ln[:i]) if s2 != 'green'), 'the layer above')
+                    why = 'Waits for this course\'s %s to turn green.' % up.lower()
+                else:
+                    continue
+                for n, _, _ in ns:
+                    _held[n] = why
+    return _held
 
 
 def _chain_node(node):
