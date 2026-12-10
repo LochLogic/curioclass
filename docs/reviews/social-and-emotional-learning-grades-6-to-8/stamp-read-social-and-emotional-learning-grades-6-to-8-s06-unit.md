@@ -1,45 +1,49 @@
 STATUS: FAIL
 Line: unit social-and-emotional-learning-grades-6-to-8 6
 
-Unit 6, Our class proposal, was read with its generated facts, course frame and scope, day ledger, the eight grade 6 progression rows and their grade 5 and 7 handoffs, the named standards and the SEL planning guidance. As found, s06.md was a starter: its day list was accurate, but its teaching, assessment and safety fields were placeholders. The unit now passes its mechanical check. One scheduling contradiction between the scope and the other parent records still prevents a passing contributor read.
+I read Unit 6, *Our class proposal*, in full with its generated facts, the frame, scope and sequence, day rows, SEL progression and named standards. The day list and assessment placements matched. As found, the plan had eight hard faults in instruction, scoring and timing. All eight were fixed. One further fault remains above the unit. Health Unit 8 runs through week 28, so SEL Unit 6 cannot both start in week 27 and follow its completion. Locations below refer to the rechecked text.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s06.md:70 | FIRM | Safety and disclosure | The copied day notes mention health and the paper chat, but the teacher has no directions for a disclosure, a private rehearsal or running the proposal safely. | Give school and home reporting steps, assign only helper roles, allow private or written turns, and specify an in-school audience, teacher supervision and permission for displays. |
-| s06.md:7 | FIRM | Skill progression | The title repeats “Unit 6.” The section names, instruction, handoffs and model withdrawal are missing, leaving no path from the eight skills to individual use. | Restore the scope title and section names. Model on 54/57/60, rehearse on 55/58/61 and withdraw on 56/59/62. Name the grade and course handoffs. |
-| s06.md:36 | FIRM | Retrieval | All nine prompts and responses to a miss are placeholders. A teacher cannot retrieve the assigned steps or deliver both leave-out bridges inside the opening. | Supply the nine cases and responses to misses, with the two conditional bridges inside day 54's first ten minutes. |
-| s06.md:48 | FIRM | Assessment and key | The plan stops at the absence of an in-unit Check row. It supplies no year-end items, individual Application evidence, watched task, keys or teaching-day exits. | Put SM6/SM7 on 56 and RS7/RS3 on 59. Split the RS9 rehearsal across 62/63. Supply six written items on 63, their owners, look-fors and two samples, plus a goal map and nine fresh exits. |
-| s06.md:58 | FIRM | Response and timing | The empty register and marking directions leave no way to organize 30 students' turns or reteach the missed step on day 64. | Key the errors, budget the turns and writing, separate teacher marking from instruction, and use the check sheet for up to four response groups before discarding it. |
-| s06.md:78 | FIRM | Source | Day 57 requires one invented teammate's habit to draw on a cited education or cultural source. None is supplied. | Ground Ren's quiet writing in the silent written exchange described on the Chalk Talk source page. Attribute the practice to this character only. |
-| s06.md:74 | FIRM | Family note | Neither language has the required summer activity or leave-out notice. | Supply both versions, the goal-card words, a summer goal and first step, and all eight omitted sub-skill IDs. |
-| scope-and-sequence.md:72 | FIRM | Course timing | “After health units 7 and 8” puts Unit 6 after Health Unit 8 has ended. Unit 6 begins in week 27, Health Unit 8 runs through week 28, and the frame and day 54 explicitly say they overlap. | Change the scope's order line to “After health unit 7 (weeks 22 to 24). Health unit 8 (weeks 25 to 28) runs alongside the opening goal work.” |
+| scope-and-sequence.md:72 | FIRM | course order | The scope says “after health units 7 and 8.” The frame's Unit 6 row and the day 54 note put Health Unit 7 first and Health Unit 8 alongside SEL. | Replace the scope bullet with “Order: Health unit 7 comes first (weeks 22 to 24). Health unit 8 (weeks 25 to 28) overlaps the start of SEL unit 6 in week 27.” |
+| s06.md:83 | FIRM | short-period timing | With both bridges, day 54 retained 10 + 9 + 6 minutes before even a 3-minute close. Day 64 allowed four 5-minute groups in a 14-minute work block. | Give day 54 a 10 + 4 + 3 + 3 schedule. On day 64 use two 7-minute groups between a 3-minute goal check and a 3-minute close. |
+| s06.md:72 | FIRM | once-weekly check | Four required written parts moved off the Applications. The plan gave topics and referred back to the full-path evidence, including a live follower turn. It supplied no student-facing questions or paired sample answers for the new written cases. | Supply the RS7, RS3, SM7 and SM6 prompts, look-fors and two answers per part beside cases 2 to 4. Allocate all six cases within 12 minutes and separate immediate response from remaining marking. |
+| s06.md:58 | FIRM | scoring key | The RS4 key required sharing the drawing. A student could defend a fair split with one illustrator and still miss that look-for. | Accept a fair contribution from both teammates that covers Friday setup. Model a justified split in which one person draws. |
+| s06.md:135 | FIRM | progression step | The teacher modeled the solo-or-partner trade-off, but the independent goal task asked for the goal and left out the student's written reason required by g6-sm-set-goal. | Give Morgan two workable schedules and have each student write the reason for the chosen plan. Keep the separate SM6 and SM7 evidence on day 56. |
+| s06.md:114 | FIRM | rehearsal and individual evidence | Three chairs had one real placement decision. Once the first chair settled it, the other two could only repeat or undo it. | Give the three chairs distinct decisions on example, placement and jobs before the game. Keep an individual rule and reason, a follower's contribution and the separate RS3 adjustment. |
+| s06.md:66 | FIRM | order of independent work | Field 2 said each student would work alone before the team acted. On day 62 the class finished and delivered the proposal before students weighed its solution. | Start with 3 minutes for everyone's independent choice and reason. Then finish in 2, deliver in 3 and rehearse in 12. |
+| s06.md:115 | FIRM | reused exit case | The day 60 model and exit both used a paper chat circulating mockery about a player's mistake. A student could repeat the modeled private report without making a new decision. | Use a closed chat and a club member waiting alone the next day. Ask for the helper's words in that setting. |
+| s06.md:47 | FIRM | health handoff | The day 60 note requires Health Unit 7's reporting route in the opening. The retrieval gave a safe peer-support answer but never used the route. | Point out the school's reporting adult and counselor in the same opening and introduce the route if the class missed health. |
+| s06.md:41 | SOFT | retrieval clarity | The shelf case says two plans compete but leaves both plans unnamed. A student must invent the options before explaining what to drop. | Name the two jobs on the card, for example labeling bins and returning lost items. |
+| s06.md:113 | SOFT | exit clarity | The day 58 exit asks for a fitting rule. The goal map also asks for the reason, which a student may leave implicit. | Ask for a note explaining why the rule fits the time available. |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 9 FIRM, 2 SOFT.
 
-For the layer above: In scope-and-sequence.md:72, replace the order line with “After health unit 7 (weeks 22 to 24). Health unit 8 (weeks 25 to 28) runs alongside the opening goal work.” The unit uses the frame and day 54 timing. No unit-plan edit can also put its week 27 opening after week 28.
-
+For the layer above: In scope-and-sequence.md:72 replace the order bullet with “Order: Health unit 7 comes first (weeks 22 to 24). Health unit 8 (weeks 25 to 28) overlaps the start of SEL unit 6 in week 27.” The frame and day 54 already give that order.
 For the layers below: none.
 
 Checked:
 
-- Compared the nine day-list rows word for word with days.csv and verified 6.1, 6.2 and 6.3, kinds, codes, skills, retrievals, three Application evidence points and the separate course Check and Respond.
-- Traced eight grade 5 to 6 to 7 handoffs, the annual card wording, core and health links, library teamwork placement, the Friday cue, disclosure, paper-only cases and both family-note versions. No band DEFAULTS.md is present.
-- Solved the fresh page and exit tasks against the keys. Four unit items and two prior-unit samples fit the full-path page. Ten of 15 pairs get one-minute slots on 62 and five on 63. Sixteen minutes of written work plus one minute away for a turn fits the 20-minute work block. These are planning estimates.
-- Read the full Chalk Talk web page and its reuse terms for the one source-dependent work habit. The classroom scene is original. https://pz.harvard.edu/resources/chalk-talk
-- The initial unitplan.py check named s06.md for writer placeholders, the missing Spanish note and the missing goal map. The last run printed PASS for s06.md and no line for a Unit 6 section file.
+- Compared all nine printed day rows word for word with days.csv, including goals, kinds, school days, codes and notes. Checked each section's skills, retrieval rows, both leave-out bridges, days 56 and 59 evidence, and days 63 and 64 as the separate course Check and Respond.
+- Checked all eight grade 6 progression rows, their grade 5 and 7 handoffs, the named CASEL codes, grade 8 ownership and the ELA, health, PE, computer science and library links. The scope settles the project at three Application sessions.
+- Preserved the assessed demands. Day 56 says “each student sets the term goal and plans a first step for a role.” The SM4 progression adds “weighs it against time for clubs and friends, and writes the reason.” Day 59 says “Proposal teams split the real work, decide by the way they chose, settle a clash of habits and carry out a second part”; section 6.2 requires students to “help carry out a choice your character opposed.” Day 63 calls for “a team split defended”; the frame permits division “by strength, by rotation, by choice.”
+- Checked the three model, rehearsal and withdrawal sequences, every printed exit and check part, their keys and examples, the unseen partner rehearsal and both sampled items from earlier units. Day 60 requires “the safest of four options” to be chosen. Day 62 requires students to “weigh a solution to the class problem,” with individual work before the team acts in field 2.
+- Checked time for 30 students. On the full path, day 62 fits 5 + 3 + 2 + 3 + 12 + 5 minutes. The 15 pairs split 10 and 5 across days 62 and 63. The once-weekly page budgets 1 + 4 + 3 + 2 + 1 + 1 minutes. The teacher can read 30 first responses in 5 minutes while students continue. The other 270 responses at 10 seconds each take 45 minutes after class. These are paper calculations, with a classroom timing trial still open.
+- Checked invented cases, role and disclosure safeguards, access to a private or written response, project supervision, supplies, error responses, paper disposal, the private self-check and both family-note languages. Course defaults are absent. The cited education source supports the silent written exchange used for one invented teammate. [Project Zero, Chalk Talk](https://pz.harvard.edu/resources/chalk-talk)
+- Ran the course unit-plan check before and after the edits. The final relevant line was `PASS docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md`. It printed no Unit 6 section-plan findings.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 9 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 2, 5 and 8 give the reporting, role, access and project safeguards.
-2. The header and fields 2 and 3 restore the title, section sequence, grade-depth steps, handoffs and unaided days.
-3. Field 4 supplies every assigned retrieval and fits the optional bridges into day 54.
-4. Field 5 supplies the Application evidence, the year-end page, rehearsal, samples, accommodations and nine-day goal map.
-5. Fields 5 to 7 allocate project, rehearsal, writing, marking and response time on the full and shorter paths and key the response groups.
-6. Fields 2 and 10 give the sourced day 57 scene, attribution and sensitivity check.
-7. Field 9 supplies the bilingual family note and leave-out information.
+1. Field 5 fits the double bridge and the Respond groups into 20-minute periods.
+2. Field 5 supplies all four transferred check parts, their keys and the once-weekly marking schedule.
+3. Field 5 accepts a defensible team split even when only one partner draws.
+4. Fields 5 and 7 give students an individual written choice about pursuing the term goal.
+5. The day 59 slip gives each chair a real decision and preserves the follower's task.
+6. The day 62 schedule puts independent solution choices before the proposal is delivered.
+7. The day 60 exit requires a fresh choice of words on a different case.
+8. Field 4 uses the reporting route in the day 60 opening.
 
-unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL. The scope timing in finding 8 needs a change in the layer above.
-
-<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:6": {"docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md": "dcdebcc2f295bb7b"}} -->
+unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL.
+<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:6": {"docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md": "01e740a12cfffd1d"}} -->
