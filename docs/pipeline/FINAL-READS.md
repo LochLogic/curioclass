@@ -33,6 +33,12 @@ Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is ho
 - stamps.csv merges by union (.gitattributes). A branch carrying an older header unions the whole old file in and
   the gate's append-only check fails: rebuild it as main's file plus only the new rows. Batch reads into one pull
   request; to land several contributors' read PRs, merge their heads into one lead branch and open one pull request.
+- Per-read stamp files (2026-12-10, Lemay): once `data/plans/stamps.d/` exists, each `stamp.py` record writes its own
+  file there (UTC time and a random tag in the name) and stamps.csv stops growing, so read PRs no longer conflict on
+  its last line. Readers take stamps.csv first, then stamps.d by name; `chain.py trust` blames each file. Runners must
+  commit `data/plans/stamps.d/*.csv` with stamps.csv. Until the folder exists, records append to stamps.csv as before.
+- A layer-above fix that changes a scope (ss) reopens every unit below it: file a parent-change delta per unit (fix
+  pass, then `--final`) in the same PR, or the course drops from green when it merges.
 
 ## Cost and common faults (2026-12-03 to 12-08, subagent tokens)
 
