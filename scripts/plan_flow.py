@@ -360,6 +360,8 @@ for i, t, cs, pre in AFTER:
     for c in cs:
         n_days, est = days_of(c)
         rows.append(dict(title=c['title'], k=fid(c), group=t, est=est, faint=True, cells=''.join(st(f'day:{fid(c)}:{j + 1}') for j in range(n_days))))
+    # every course closes its grade, so the top-level count covers all of them (2026-12-10, Lemay: a true top-level status)
+    close_lanes.append(dict(title=t + ': grade close', faint=True, nodes=[N(f'close:{fid(c)}', c['title']) for c in cs]))
 bands.append(dict(type='rows', id='days', title='6. Days',
                   sub='Per grade, in order, 4 to 6 days a job, each job waiting until its ledger rows are written. A written day is under way until its grade closes: a cleanup job, then a sample read of 10 days by two fresh readers. Faint rows are the other subjects, at about %d days a course until each frame sets its count.' % EST_DAYS,
                   lanes=close_lanes, rows=rows))
