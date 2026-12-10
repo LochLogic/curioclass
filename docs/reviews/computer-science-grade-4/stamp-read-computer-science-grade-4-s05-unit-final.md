@@ -1,37 +1,42 @@
-STATUS: PASS
+STATUS: FAIL
 Line: unit computer-science-grade-4 05
 
-Read docs/courses/computer-science-grade-4/s05.md in full with its facts view (plan_facts.py), against the frame's unit 5 row and the lines that name it (Sensitivity reads, People studied once, seams, models carried, Devices), the scope section for days 26 to 32 and the course-level lines naming unit 5, days.csv days 26 to 32, the progression rows g4-ml-learning, g4-history-limits, g4-work-tools with one hop to g3 and g5 rows, APPROACH.md, UNIT-PLAN.md, the lens and the CSTA statements for the five codes. The day list matches days.csv word for word (checked by script). Kinds, codes, retrievals, the five-item day 31 sitting (one per code), the all-paper path and the frame's limits (object pictures only, no device training, dates supplied, no product names, invented workers) agree with the layers above. The sorter keys trace under the stated rule (most frequent label among examples of the test card's color): all red gives unsure, one of each gives square, blue circles give circle, two mislabeled blue squares give circle, fixed gives square; the violet kite gives flag 3 to 1; item 31.1 gives leaf then shell 3 to 2; the retry gives cloud 4 to 2. Two dates checked at source (Ross, 1952 founding Skunk Works member, NPS page; Bartik, 1947 group converting the machine to a stored program, Computer History Museum profile); other dates (Easley 1955, Lawson 1976, ENIAC shown 1946, Apollo 11 1969, Lovelace 1843) are as I know them. Verdict as found: no FIRM.
+Read s05.md in full with its facts view (plan_facts.py), against the frame row and every line naming unit 5, the scope and sequence unit 5 section and check lines, days.csv days 26 to 32 (goal, kind, skills, codes, assess, retrieves, notes), the progression rows g4-ml-learning, g4-history-limits, g4-work-tools and one hop (g3-ml-new-data, g3-why-build, g3-benefits-risks, g3-computing-at-work, g4-resources, g5-train-model, g5-use-or-not, g5-who-included, g5-professionals), and the computer science APPROACH, UNIT-PLAN fields and AGENTS read rules. The day list matches days.csv word for word; spans, kinds, codes, retrieval days and prompts, practices, limits, safety and sensitivity controls match the layers above; every sorter key traces correctly under the stated color-majority rule; all minute budgets add up. As found, one FIRM: the end-test Hamilton card (31.3) states an overload fact that its cited source does not support, and says low-priority work "waited" where the accounts say the extra jobs were dropped. Fixed; verdict after fix PASS.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s05.md:54 | SOFT | item design | Item 31.3's last clue states the contribution the meets sample restates, so the "what they added" part is a paraphrase. | Give the overload event as a picture or short account and ask what the team's software did, without the "landing calculations continued" clause. |
-| s05.md:55 | SOFT | practice label | Item 31.4 is tagged ESR1, but it asks no one who gains or must adapt; the frame's ESR1 here is who gains when a tool improves. | Drop the tag, or add "Who is helped by the board?" to the prompt. |
-| s05.md:6 | SOFT | APPROACH field 2 | Field 2 does not count the unit's unplugged days; only field 8 (line 102) says all seven run unplugged. | Add to the Carried paragraph: "All seven days are unplugged." |
-| s05.md:62 | SOFT | exit evidence | The goal map's exits for days 28 to 30 give a key but no not-yet sample, unlike unit 3. | Leave to the section plan's field 3, or add one not-yet per exit. |
+| s05.md:54, :118 | FIRM | claim the source does not support | 31.3 says "during a computer overload ... less urgent tasks waited"; the only cited flight source (NASA on Hamilton, 2003) describes her team and priority processing but not the overload, and the alarms account says the extra radar jobs were dropped on restart, not held | "waited" changed to "were set aside" in the card and Meets sample; field 10 line now cites [Apollo 11 program alarms, 1998] (nasa.gov ALSJ a11.1201-pa) and says what both accounts support |
+| s05.md:50-56 | SOFT | field shape | Field 5 table has an Owner header but no Owner cell in any row (section 5.1 is named only in the field's first line) | add "5.1 \|" at the end of each of the five rows |
+| s05.md:26 | SOFT | APPROACH field 2 | Unplugged days are counted only in field 8 ("All seven days run unplugged"), not in field 2 with the anchor | add "All seven days are unplugged." to the Carried paragraph |
+| s05.md:54 | SOFT | exit quality | 31.3's "last clue" states the contribution, so explaining it is close to copying; same for the day 28 Bartik slip | ask what the team's software let the astronauts do, without restating it in the card |
+| s05.md:55 | SOFT | exit quality | 31.4's stem names the stale schedule and the live update, giving most of the look-for | picture the two tools and the delayed bus only |
+| s05.md:68 | SOFT | progression coverage | g4-ml-learning notes add "try a small set and a more varied set of the same size"; the day 26 variants cover too few and one color but not a same-size varied set | add one same-size varied variant to the practice keys (frame and days.csv omit it too) |
+| s05.md:100 | SOFT | tool job | Tool line gives the not-yet-built sorter a "show why" job but speaks of "five practice minutes" | say "five minutes" |
 
-Counts: 0 FIRM, 4 SOFT.
+Counts: 1 FIRM, 6 SOFT.
 
 For the layer above:
-- days.csv days 28 and 30 are Application although each first teaches its row (g4-history-limits, g4-work-tools), and the frame's Day kinds bullet calls unit 5 sessions 3 to 5 Application; APPROACH.md's kinds table says a society day that first teaches its row is Understanding. Owner call: set days 28 and 30 to Understanding in days.csv and the frame, or have the frame's Day kinds bullet name the exception.
-- No docs/courses/computer-science-grade-4/TOOL-ASKS.md exists for the picture sorter the frame's unit 5 row sends to it; s05 links data/instruments.csv instead. Suggest creating the course TOOL-ASKS.md.
-- Frame unit 5 row, Why this unit, here: "so it can follow the year-end check, which the core check weeks 27 and 30 to 32 hold at week 24" reads garbled; suggest "so it can follow the year-end check, held at week 24 because core checks take weeks 27 and 30 to 32".
+- frame.md unit 5 row, "Why this unit, here" cell (also rendered in s05's facts view): "so it can follow the year-end check, which the core check weeks 27 and 30 to 32 hold at week 24" is garbled; suggest "so it can follow the year-end check, which the frame holds at week 24 because core checks take weeks 27 and 30 to 32".
+- progression g4-ml-learning notes ("a small set and a more varied set of the same size") are not carried by the frame row or days.csv day 26; owner call whether to add it to the frame session 1 text or drop it from the row.
 
-For the layers below: none (section plan not opened).
+For the layers below: none (no section plans exist yet for unit 5).
 
 Checked:
-- Day list against days.csv, field by field (script).
-- Kinds, codes, retrieval rows and days, assessed day 31 and respond day 32 against frame, scope and days.csv.
-- Every sorter key, the timeline placements and the retry keys traced.
-- Minutes on days 26, 27 to 30, 31 and 32 at 40 and 30; marking 30 x 3 = 90.
-- APPROACH fields 2, 5, 6, 8, 10: anchor shown and withdrawn, claim and audit items with look-fors and two samples, lettered errors, tool line with technical-staff line, dated sources for every card.
-- Sensitivity controls (Ross from the Cherokee Nation's and agencies' pages, invented workers, no family job stories) and the people-studied-once note (Hopper and Johnson absent).
-- Two web fetches for Ross and Bartik dates.
+- Header, day span, section, kinds and the day list against days.csv (scripted, exact).
+- Codes, practices, limits, carried models (training-set, timeline, benefit-risk-chart) against frame and scope.
+- Retrieval rows against the days.csv retrieves column and frame seams; day 26 after the hook.
+- Sorter keys traced: hook, four practice variants, violet exit, 31.1 (3 to 2), retry A (4 to 2).
+- Facts: Ross 1952 (NPS), Bartik 1947 stored-program conversion (CHM profile), Hamilton team and landing alarms (two NASA pages); Easley 1955, ENIAC 1946, 1976 cartridge console, Lovelace 1843 from memory and consistent with the cited sources.
+- Minutes: days 26, 27 to 30, 31 and 32 in 40 and 30 minutes; marking 30 x 3 = 90.
+- Safety and sensitivity: device handling on day 26, no faces or named people in sets, no machine-thinks claim, invented workers, no family job stories, no company or product names in the body.
 - unitplan.py check.
 
 Not checked: section plans, days, items.
 
-The read found 0 FIRM. Fixed in the unit plan and re-checked: none
+The read found 1 FIRM. Fixed in the unit plan and re-checked:
+1. s05.md line 54 (31.3 card and Meets sample): "waited" to "were set aside"; line 118 (field 10, Other timeline cards): added the Apollo 11 program alarms source and stated what the flight accounts support.
 unitplan.py check: 0 failures on s05.md. Result after fixes: PASS.
+
+As read, the unit failed on the FIRM(s) above; the fixes are filed as a fix-pass read with a final re-check.
 
 <!-- read-hashes {"unit:computer-science-grade-4:5": {"docs/courses/computer-science-grade-4/s05.md": "1f5f6335bb3536e6"}} -->
