@@ -2741,3 +2741,12 @@ the review's other recommendations as part of the foundation), these win.
   in every subject, not only the core four. The caveats above showed that more understanding is needed before the
   guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
   unit plan" in point 1.
+
+## 2026-12-10: Arts final reads run automatically (Lemay, in the project chat)
+
+- Arts and Music unit-plan final reads no longer wait for an ask. When a course's layer goes to `chain: final read`
+  (Gemini's contributor reads passed), a Claude cloud session runs the trusted final read at once, as for every other
+  subject, fixes the FIRMs, files the reads and opens the pull request with auto-merge, then reports when it is done.
+- Why: the chain opens the next grade once the grade below waits only on its final read, so a late final read lets
+  the next grade start before its lessons reach the writer brief (Media Arts, Theater and Dance K to 2 each had
+  about 60 to 105 FIRM that the contributor reads missed).
