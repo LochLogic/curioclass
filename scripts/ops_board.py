@@ -1,9 +1,10 @@
-r"""The Dashboard at curioclass.org/ops: the Review Desk's Dashboard, built from main on every deploy (2026-12-02, Lemay).
+r"""The Dashboard at curioclass.org/ops: the Review Desk's Dashboard, built from main on every push (2026-12-02, Lemay).
 
     python -X utf8 scripts/ops_board.py [dist]        (dist defaults to $CURIO_DIST or dist/)
 
 The Desk on claude.ai shows the same Dashboard, but only after a session pushes fresh stats into it by hand. This page
-is rebuilt from git by the site workflow, after the site is built and checked:
+is rebuilt from git by .github/workflows/ops.yml on every push to main (since 2026-12-10; before that the site deploy
+built it and it lagged behind main), which uploads <dist>/ops/ to R2, where worker/index.js serves it:
 1. stamp.sweep(): every failed runner report under docs/reviews/ that is not in stamps.csv yet is recorded, in this
    build only (nothing is committed), so a committed report shows red without a lead filing it. A pass still needs
    `stamp.py accept`.
