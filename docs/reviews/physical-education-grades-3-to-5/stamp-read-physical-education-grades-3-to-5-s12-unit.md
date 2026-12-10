@@ -1,34 +1,39 @@
 STATUS: FAIL
 Line: unit physical-education-grades-3-to-5 12
 
-I read the full unit plan with its rendered facts, the frame and scope passages for unit 12, the ten day rows, the two grade 4 progression rows and their grade 3 and 5 handoffs. The plan teaches and scores the overhead set with open, separated hands. Its required day list tells children to put their hands together, and its rendered facts omit the model the frame assigns. I fixed two timing faults in the plan. The two source conflicts keep the contributor read at FAIL.
+I read unit 12, “Volley, bump and serve,” against the grade 4 frame, scope and sequence, day records, progression and named standards. As found, the day list taught a hand position the check counts as an error, two generated fields contradicted their sources, the short path dropped part of two practice days, and a serve miss could send a child to the wrong response group. The two faults in authored prose are fixed. The overhead cue and the two generated fields still prevent a pass.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s12.md:108 (day 113), frame.md:294, days.csv:114 | FIRM | Overhead set cue | The frame and day goal say “hands together” for the overhead set. The progression reserves joined hands for the bump, and item 1 treats clasped hands overhead as an error. A teacher following the day list could teach the error the check records. | In the frame's unit 12 row and the day 113 goal, replace “get under it, hands together, push up” with “get under it, hands open and apart, push up.” Refresh the unit day list from the corrected goal. |
-| s12.md:8 (rendered field 2), frame.md:268 | FIRM | Carried model | The rendered field says the frame names no model. The frame explicitly includes unit 12 in the motor units carrying `cue-words`, and both grade 4 progression rows carry it in and out. | Correct the model lookup used by `plan_facts.py` so unit 12 renders `cue-words` from the frame's “Models carried” table. |
-| s12.md:76 | FIRM | Serve watch in a small room | The original 15-minute closure used five lanes. With only two lanes, 30 servers need 15 groups at 2½ minutes each, or 37½ minutes for the closure alone. | Use one short lane and five balls per turn. Allow 20 seconds for five serves and 10 for signaled retrieval and changeover. Thirty individual turns take 15 minutes. |
-| s12.md:78 | FIRM | Short-period check | The original day 121 rotation took 24 minutes. Even dropping the focus block leaves 24 + 2 for warm-up + 2 for cool-down = 28 minutes before setup or closure. The scope permits a 25-minute period. | Use a floor line, allow 3 minutes for equipment including closure, 2 each for warm-up and cool-down, and 18 for six observed groups. Keep the movement, height choices and conduct evidence. |
-| s12.md:50 | SOFT | Day 115 exit | Both contacts receive practice, but a high feed samples only the overhead volley at closure. Both skills have separate checks on day 121. | Give each child one fresh feed, varying high and low across the group, and score the cue for the contact performed. |
+| s12.md:8, 36, 110; frame.md:294; days.csv:114; physical-education.csv:72 | FIRM | Overhead set | Day 113 copies “hands together” from the day record and frame. The progression requires hands open and apart above the forehead. The teacher demonstrates that position and item 1 counts clasped hands overhead as error B. A child following the printed day goal can be marked wrong. | In the frame's unit 12 cue and the day 113 goal, change “hands together” to “hands open and apart above the forehead.” Refresh the verbatim day list after both corrections. Keep the joined-hands cue for the bump. |
+| s12.md:8 (rendered field 2, line 21); frame.md:268 | FIRM | Carried model | The rendered field says “the frame names no model for this unit.” The frame includes unit 12 in the units that carry `cue-words`. Both owned progression rows carry it in and out. | Correct the shared rendering of the frame's Models carried table so field 2 lists `cue-words` for unit 12. |
+| s12.md:86 (rendered field 8, line 124); days.csv:114 | FIRM | Supplies | The rendered list of days whose notes or goals name tools or supplies gives only day 116. Every day from 113 through 122 names 15 light trainer balls and a low net or rope. | Have the shared supply summary include the equipment named in the notes. The unit 12 list should cover days 113 through 122. |
+| s12.md:76, 78; scope-and-sequence.md:456, 464 | FIRM | Shortened year | The 64-session path carried the wall count from day 117 and the hit choice from day 119. It dropped the low-swing feedback on target serves and the serve to a partner-called zone. The scope folds each dropped day's work into the next practice opener. | Put day 115's contacts after the day 116 retrieval, day 117's target serves, feedback and private counts at the opening of day 118 practice, and day 119's height call, return and called-zone serve at the opening of day 120 stations. |
+| s12.md:38, 66, 67 | FIRM | Serve scoring | Item 3 labeled any four serves outside the zone as E, even four straight serves that fell short. E describes misses beyond the side. The “high swing” example for D also failed to show the downward swing that letter records. | Use a downward swing through contact for D and four balls past the side of the zone for E. Keep low contact and at least three of five in the zone as the meet criterion. |
+| s12.md:50 | SOFT | Day 115 exit | The exit samples only a high return on a day that practices both the volley and the bump. Both are checked later. | Give one direction, “Return the next two feeds to your partner.” Send one high and one low from the new spot and note each contact. |
 
-Counts: 4 FIRM, 1 SOFT.
+Counts: 5 FIRM, 1 SOFT.
 
-For the layer above: In frame.md:294 and days.csv:114, change the day 113 overhead cue to “get under it, hands open and apart, push up,” as specified in physical-education.csv:72. Then refresh the day list. Correct the shared model lookup so the rendered unit plan carries `cue-words` from frame.md:268.
+For the layer above: In frame.md's unit 12 row and the days.csv day 113 goal, replace “hands together” with “hands open and apart above the forehead.” The progression already gives the correct cue. Two shared rendering fixes also need the lead: field 2 must show `cue-words` and field 8 must list supply-bearing days 113 through 122. Refresh the day list and render the plan again after the source fixes.
+
 For the layers below: none.
 
 Checked:
 
-- All ten printed day rows matched days.csv word for word. Section 12.1 owns days 113 to 122 and all five assessment items. The high catch returns on day 113 and paddle contact on day 116.
-- Checked the three owned S1 indicators and the reviewed S3 indicator against their local standards entries. The teacher watches the first solo tries. The cue card goes away on day 118 before the changing-height practice and both watches.
-- Traced the teaching exits and assessment prompts to their cues, sample performances and error letters. The baseline cue is watched again. Day 120 supplies the serve mark, day 121 separates the volley and bump, and day 122 uses the marks for response. The unit record carries at mid-year, day 143 samples all three skills, and day 188 retrieves the volley and serve.
-- Checked both class-size rotations on paper, shortened-year practice, space, equipment, partner boundaries, retrieval signals, weather and water breaks, injury and medical adaptations, privacy and the empty-hand rehearsal. The plan provides a bilingual home activity and names its safety source for checking. The unit includes no water activity or cultural-origin claim.
+- All ten day-list rows match days.csv word for word across all six printed columns. Section 12.1 spans days 113 through 122. Day kinds, school days, skill IDs, standard codes, and assessment and retrieval placement match.
+- Checked the two owned progression rows, their grade 3 catch and paddle prerequisites, the grade 5 net-game handoff and the four named indicator paraphrases. No cross-subject lean is recorded on the owned rows. The mid-year check carries the record unscored. Day 143 samples the three skills and day 188 retrieves the volley and serve.
+- Checked fields 1 through 10 against the unit-plan guidance, PE STANDARD, lens and APPROACH. The course has no DEFAULTS.md. First tries are teacher-watched. The card comes away on day 118 before either scored watch. Cooperative exchanges introduce changing heights before grade 5 net games.
+- Checked retrieval prompts, the eight teaching exits and the five teacher-judged check items for ownership, new cases, movement or knowledge evidence, look-fors, contrasting samples and response by cue. The serve is observed on day 120 and carried once. Day 121 repeats the baseline cue, marks the two contacts separately and records conduct once.
+- For 30 children, day 120 allows 30 × 30 seconds = 15 minutes, including retrieval and changes. Day 121 allows 6 × 4 minutes = 24 minutes. In each group, 5 × 40 seconds leaves 40 seconds for resets. In the 25-minute version the 18-minute rotation allows 3 minutes per group. Five 25-second movement turns leave 55 seconds for the picture responses, retrieval and changeover. These are planning allowances.
+- Checked soft balls, paddle clearance, stable net supports, court boundaries, one serving direction, whole-class retrieval signals, wet and warm weather, injury and medical alternatives, and the empty-room rehearsal with actual contacts pending. Marks are private. The unit uses dry land and names no cultural game or dance. The plan identifies its outstanding safety source check and offers a family activity in English and Spanish.
 
 Not checked: section plans, days, items.
 
-The read found 4 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. At s12.md:76, changed the day 120 serve watch to fit one lane for 30 children while preserving five observed serves per child and the three-of-five target.
-2. At s12.md:78 and s12.md:80, kept the full-period rotation and added the 25-minute schedule. Each short-period group has 180 seconds: five movement watches at 25 seconds leave 55 seconds for individual picture responses, retrieval and changeover.
+1. Field 5, item 3 (line 38), now gives an observable example for each serve error that matches its registered meaning and response.
+2. Field 7 (line 78) now places the omitted target work and partner calls in the retained practice openers. The day 116 retrieval and day 120 closure keep their places.
 
-unitplan.py check: 0 failures on s12.md. Result after fixes: FAIL. The overhead cue and rendered model still require corrections outside the unit plan.
-<!-- read-hashes {"unit:physical-education-grades-3-to-5:12": {"docs/courses/physical-education-grades-3-to-5/s12.md": "0c3fa7cd848aa7c0"}} -->
+unitplan.py check: 0 failures on s12.md. The checker printed PASS for s12.md and no u12 section lines. Result after fixes: FAIL.
+
+<!-- read-hashes {"unit:physical-education-grades-3-to-5:12": {"docs/courses/physical-education-grades-3-to-5/s12.md": "1485677f7ef605c9"}} -->
