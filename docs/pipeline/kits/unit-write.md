@@ -96,6 +96,13 @@ earlier unit plan of this course exists, read it first, keep its shape and voice
   - An item asks every part its id and the frame's evidence line name: "or" and "if" in a prompt drop a part.
   - "Builds on" comes from the progression's `assumes` and the frame's Seams row. Each named source is one specific
     work or page, never a collection's home page.
+- From the generic pilot's final reads (library and research skills K, 2026-12-10; one FIRM in four units):
+  - A retrieval or practice case never reuses an earlier unit's exit or check case; pick a new one and search the
+    course's plans for it first.
+  - Whole-class turns show their arithmetic for about 30 children (a circle of 30 at 30 seconds each is 15 minutes),
+    and a revise step gives a time each child can use.
+  - A picture, cover or caption shown before an exit never shows that exit's answer.
+  - Remove every leftover skeleton line, and write the family note in full in English before any other language.
 - No pipeline notes in the plan (skeleton, gate, run or reviewer remarks); they go in your pull request.
 - Keep under the word cap (UNIT-PLAN.md "Length"; unitplan.py counts it) by choosing less, not by compressing words.
   Plain full sentences for a teacher reading quickly; no slash chains or shorthand.
