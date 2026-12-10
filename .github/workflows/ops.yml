@@ -1,0 +1,65 @@
+# The work board at curioclass.org/ops (scripts/ops_board.py), rebuilt on every push to main without waiting for the
+# gate and the site build (2026-12-10, Lemay: the board lagged an hour behind main on busy days). The board reads
+# git and the stamps only, so it needs no gate: it shows main as it is, red cells included. Its three files go to the
+# R2 bucket under ops/, and worker/index.js serves /ops from there. A run that is going finishes; pushes that arrive
+# meanwhile collapse to the newest, which runs next, so the board is never more than about two builds behind.
+name: ops
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read      # the board lists open fix PRs
+concurrency:
+  group: ops-board
+  cancel-in-progress: false
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    steps:
+      - name: Check the Cloudflare secrets
+        id: secrets
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$TOKEN" ] && [ -n "$ACCOUNT" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::warning::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set: board built, nothing uploaded"; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # the pace strip counts reads, triages and fixes by day from git history
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Build the board
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURIO_OPEN_PRS: ${{ runner.temp }}/open-prs.json
+        run: |
+          gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100" \
+            --jq '[.[] | {number, url: .html_url, head: .head.ref, body}]' > "$CURIO_OPEN_PRS" || echo '[]' > "$CURIO_OPEN_PRS"
+          python -X utf8 scripts/ops_board.py "${{ runner.temp }}/board"
+      - if: steps.secrets.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: steps.secrets.outputs.ok == 'true'
+        name: Upload the board to R2 (served at /ops by worker/index.js)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        working-directory: ${{ runner.temp }}/board
+        run: |
+          npm install --no-save --no-package-lock wrangler@4.162.0 >/dev/null
+          # the page last, so it never loads ahead of the data it reads
+          for f in ops/snap.json ops/year/index.html ops/index.html; do
+            case "$f" in *.json) t='application/json; charset=utf-8';; *) t='text/html; charset=utf-8';; esac
+            npx wrangler r2 object put "curioclass-media/$f" --file "$f" --content-type "$t" --remote
+          done
