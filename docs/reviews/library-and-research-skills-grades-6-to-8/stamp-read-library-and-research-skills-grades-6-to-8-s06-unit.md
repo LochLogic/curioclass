@@ -1,49 +1,43 @@
 STATUS: FAIL
 Line: unit library-and-research-skills-grades-6-to-8 6
 
-I read Unit 6, “Our class page,” in full with its rendered facts, against the frame, scope and sequence, day ledger, progression and library planning requirements. As found, the file was a starter with an accurate five-row day list and no usable assessment or teaching sequence. Seven findings were repaired in the plan. One remains in the facts shown to every reader: two standards already owned in earlier grades are labeled as first taught here and owned later. Locations below refer to the original file unless marked “rendered.”
+I read “Our class page” in its stored and rendered forms against the frame, scope and sequence, day ledger, progression and library guidance. As found, a student could earn the feedback point while leaving a comment unanswered, two leave-out bridges came too late, and error A did not describe several answers keyed to it. Those three faults are fixed. The rendered plan still gives the wrong ownership for two review standards and an incomplete list of days flagged for sensitivity review.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s06.md:14,18 (rendered) | FIRM | Standards ownership | The rendered annotations for ~AASL.III.A.2 and ~AASL.I.C.3 contradict frame.md:235 and library.csv:59,41. The owners are grade 6 and grade 4 respectively. | Render each line as review with its actual earlier owner. The unit now states the correct owners in field 2. An edit to its prose cannot replace the generated lines. |
-| s06.md:40 | FIRM | End-of-unit evidence | Field 5 stops at the absence of an assessment day inside the unit. It supplies no way to score the four owned standards at the scheduled year-end check. | Use day 35. Score each student's credited section, replies, improvement from criticism and part of the group's solution list after written feedback and revision. Supply one unseen evidence-backed proposal, with look-fors and two samples for every row. |
-| s06.md:10 | FIRM | Teaching sequence | The hook, sources, skill-card sequence and handoff from modeling to independent work are writer prompts. Students have no worked path from an initial question to a revised page for the office. | Teach on the cafeteria tally and four invented sources. Model an idea, a credited edit and a response to criticism. Withdraw the card on day 32 and the remaining strip halfway through day 33. Share and self-check on day 34. |
-| s06.md:46 | FIRM | Daily evidence | The empty goal map provides no usable individual exit or trace of learning for any of the five teaching days. | Give separate practice and evidence for tying an idea to a finding, adding a credited line, requesting a comment, revising and sharing. Use new cases for show-me exits and individual work from the inquiry for days 33 and 34. |
-| s06.md:52 | FIRM | Feedback and time | The empty error register and response field leave the teacher without criteria for grouping 30 students, time to return comments before revision, or a route from day 35 evidence to day 36 reteaching. | Map four errors to repairs, budget written feedback between days 32 and 33, mark the year-end work outside the sitting, and place the response and grade 8 reflection on day 36. |
-| s06.md:21 | FIRM | Prerequisites | The day 31 and 32 retrieval cells are blank where the prompt and repair should be. The handoff prompts supply no usable prior work. | Retrieve the unit 5 citation on day 31 and the grade 6 article reference, team contribution and version change on day 32. Give keys, a repair for each miss and the later uses on days 42 and 49. |
-| s06.md:64 | FIRM | Safe delivery and family access | Fields 8 to 10 supply no family note, named source set, or adult response to an unsafe result or disclosure. The ledger's student stop rule alone leaves the adult's part unresolved. | Supply the print set, source voices, editor-code and food-privacy controls, adult response, sensitivity-read brief, and English and Spanish home notes with leave-out codes. |
-| s06.md:1 | FIRM | Identity and schedule | The title repeats “Unit 6.” The header says the course meets about weekly, while the frame specifies about every two weeks. Its day numbers omit the distinction between grade and band. | Use “Our class page,” name the cadence, and distinguish grade 7 school days 107 to 143 from band school days 267 to 303. Preserve section 6.1 and the five original ledger rows. |
+| s06.md:6 (rendered lines 14, 18) | FIRM | Standards ownership | Field 2 says III.A.2 and I.C.3 begin here and are assessed later. The progression assigns them to grades 6 and 4, respectively. The plan's own Limits paragraph has the correct owners. | Have the shared renderer label these as review and name the earlier owner for each. |
+| s06.md:92 (rendered line 144) | FIRM | Sensitivity coverage | Field 10 flags only day 30. The scope applies the food-and-meals flag on all five days. The teaching safeguards on line 84 already cover all five. | Carry the explicit sensitivity flag through the ledger notes for days 31 to 34 so the rendered list includes days 30 to 34. |
+| s06.md:44 | FIRM | Assessment key | Item 2 accepted a reply to every comment on one named part. A writer could answer the list reader, ignore the teacher's page comment and earn the point. | Match comments on both contributions against the writer's log and require a reasoned reply to each. |
+| s06.md:35 | FIRM | Leave-out bridge | For a class that missed unit 5 or 3, the plan put the earlier show-me in paired work or drafting. The scope places the bridge in the first ten minutes of days 31 and 32, before students use the skill. | Teach the citation in day 31's opening or teach who added what and how to log the change in day 32's opening demonstration, according to which unit was skipped. |
+| s06.md:65 | FIRM | Error key | Error A required a vote. The bigger-stage answer to item 5 and the new-chairs answer on day 30 have no vote. Both lack evidence for the proposal. | Define A as offering a proposal without a supporting finding. Keep the existing response move. |
+| s06.md:11 | SOFT | Model materials | The paired book-display example has two versions, but the teacher has to invent the cafeteria versions used just before it. | Supply two short model lines, the second with an editor code and a change the count supports. |
+| s06.md:78 | SOFT | Reflection | The plan gives time for a strength and a grade 8 goal but leaves the teacher to infer that students reread the year's log, as day 36 specifies. | Ask students to reopen the log and choose an earlier entry before writing their strength and goal. |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 5 FIRM, 2 SOFT.
 
-For the layer above: In the shared unit-facts generator, replace “begun here; the full expectation is owned and assessed later” on these two rows with “review, owned by g6-team-product in grade 6” for ~AASL.III.A.2 and “review, owned by g4-revise-from-advice in grade 4” for ~AASL.I.C.3. Use the owning progression row to distinguish earlier ownership from later ownership. The frame, scope, days.csv and progression already agree.
+For the layer above: In days.csv, keep day 30's flag. Add “Food and meals (Sensitive ground, item 8): use the day 30 safeguards” to days 31 and 34 and use that wording for the abbreviated flag on days 32 and 33. Refresh the copied day list after the ledger change. For the shared renderer at scripts/unit_skeleton.py:1769, use the owning library progression row to distinguish a carried standard owned earlier from one introduced ahead of its owner. Render III.A.2 as grade 6 review and I.C.3 as grade 4 review here. The frame, scope and progression already place them correctly.
 
 For the layers below: none.
 
-Checked:
-
-- Compared days 30 to 34, section 6.1, with all five CSV records. The displayed day rows match word for word, including school day, kind, goal, codes and note. Verified daily skill placement, the retrieval slots, no readiness check, the grade 7 year-end check and its response day.
-- Compared the three owned progression rows and their one-hop handoffs with the frame, including the earlier owners of the two review codes. Checked the six named AASL phrases, the library standard, lens, approach and shared unit fields. No course DEFAULTS.md was present.
-- Traced the source search, judgments, citations, drafted work, written feedback, revisions and scoring to the office copy and the unseen written item. Checked peer and individual evidence, examples, the card and strip, access, accounts, unsafe results, disclosures, food and meal privacy, family notes and the sensitivity-read brief. The classroom cases are invented.
-- Checked class time. Day 32 uses 10 minutes for the log model including the five-minute retrieval, 3 for criteria, 18 for group research and drafting, 5 for exchanging comments and 3 for the exit: 39 working minutes. Day 35 uses 10 for the unit 6 written item plus 25 for the earlier units and 4 for transitions. Marking unit 6 costs 30 × 4 = 120 teacher minutes outside the sitting.
-- Initial unitplan.py output named s06.md:29,30,31,32,35,36 for remaining writer prompts (including 16 more suppressed), s06.md:113 for missing Spanish, and s06.md:- for the missing goal map. The final run printed `PASS docs/courses/library-and-research-skills-grades-6-to-8/s06.md`. Neither run reported a unit 6 section-file failure. The rendered facts still give both incorrect ownership labels after the final edit.
-
 Late leans
 
-- (d) g7-group-solutions → science:s7-human-impact-design stands as written. Library starts the cafeteria case in week 22 and teaches the group move itself. Science opens in week 26. Its findings can inform revision on days 33 and 34, and the cafeteria records support the entire unit on their own.
+- g7-group-solutions to science:s7-human-impact-design, (d) stands as written. Library teaches students to support a proposal with the invented cafeteria sources in weeks 22 to 25. Science opens in week 26. Its findings are optional on days 33 and 34.
+
+Checked:
+
+- All five copied rows matched days.csv word for word. Section 6.1 spans days 30 to 34, with three understanding days and two application days. The five entries it owns contribute to day 35. Retrieval falls on days 31 and 32. Day 29 has no readiness check.
+- Checked the three grade 7 skills, their grade 6 and 8 handoffs, all six named AASL phrases, and the library approach's unit fields. The cafeteria packet supplies the question, an original count to compare with other accounts, citations and a real audience. The source set identifies staff and student voices. All case records are invented.
+- Checked the daily evidence, individual attribution, look-fors and both sample answers for each scored item. The skill card leaves on day 32 and the strip halfway through day 33. Earlier products can receive feedback and revision before scoring. The student answers the new stage-crew case independently.
+- Six groups of five work in parallel. Day 32 uses 10 + 3 + 18 + 5 + 3 = 39 working minutes. Day 31 with the leave-out bridge uses 10 + 9 + 15 + 5 = 39. Day 35 uses 10 minutes for the new problem, 25 for the earlier-unit samples and 4 for transitions. Written feedback takes 30 minutes between sessions and marking is budgeted at 4 × 30 = 120 minutes outside class.
+- Checked the paper and closed-device paths, editor codes, personal-data restrictions, stop rule and adult response, private disclosure procedure, food-related privacy, bilingual family note and leave-out codes. The course checker printed PASS for s06.md before and after edits and reported no unit 6 section-file findings.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now locates the assessment on day 35 and specifies the four kept-work scores and the unseen written item.
-2. Field 2 now supplies the host inquiry, instructional sequence, independent work and withdrawal of the card and strip.
-3. Field 5 now maps five goals to individual evidence and distinct practice.
-4. Fields 6 and 7 now connect errors, marking time, groups, fresh tries and reflection.
-5. Fields 3 and 4 now make the prior work, retrievals, repairs and grade 8 returns explicit.
-6. Fields 8 to 10 now give the print and device paths, privacy and disclosure steps, family notes and named sources.
-7. The header now gives the frame's title, cadence and grade and band school-day spans.
+1. Field 4, line 35, places both leave-out bridges in the required openings and budgets the extra five minutes on day 31.
+2. Field 5, line 44, checks each comment across both documents and shows a passing and a missing reply.
+3. Field 6, line 65, matches error A to the unsupported proposals in the key and the evidence repair on day 36.
 
-unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL. The rendered ownership finding remains.
-
-<!-- read-hashes {"unit:library-and-research-skills-grades-6-to-8:6": {"docs/courses/library-and-research-skills-grades-6-to-8/s06.md": "381349e2300f737d"}} -->
+unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL. The two rendered findings remain.
+<!-- read-hashes {"unit:library-and-research-skills-grades-6-to-8:6": {"docs/courses/library-and-research-skills-grades-6-to-8/s06.md": "4b933216c8896f18"}} -->
