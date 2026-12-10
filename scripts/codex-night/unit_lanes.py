@@ -110,6 +110,70 @@ def layer_line(out, title):
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
 
 
+def owner(p):
+    """The account name that owns a file or folder ('' when unknown or not on Windows)."""
+    if os.name != 'nt':
+        return ''
+    import ctypes
+    from ctypes import wintypes
+    adv = ctypes.WinDLL('advapi32', use_last_error=True)
+    sid, sd = ctypes.c_void_p(), ctypes.c_void_p()
+    # GetNamedSecurityInfoW(path, SE_FILE_OBJECT=1, OWNER_SECURITY_INFORMATION=1, &owner, 0, 0, 0, &descriptor)
+    if adv.GetNamedSecurityInfoW(str(p), 1, 1, ctypes.byref(sid), None, None, None, ctypes.byref(sd)):
+        return ''
+    try:
+        name, dom = ctypes.create_unicode_buffer(256), ctypes.create_unicode_buffer(256)
+        n1, n2, use = wintypes.DWORD(256), wintypes.DWORD(256), wintypes.DWORD()
+        if not adv.LookupAccountSidW(None, sid, name, ctypes.byref(n1), dom, ctypes.byref(n2), ctypes.byref(use)):
+            return ''
+        return name.value
+    finally:
+        ctypes.windll.kernel32.LocalFree(sd)
+
+
+def sandbox_made(p):
+    return owner(p).lower().startswith('codexsandbox')
+
+
+def reown(p, force=False):
+    """Re-create one sandbox-made file under the runner's own account (1 when it did); see Lane.reset_acls."""
+    try:
+        if not p.is_file() or not (force or sandbox_made(p)):
+            return 0
+        data = p.read_bytes()
+        p.unlink()
+        p.write_bytes(data)
+        return 1
+    except OSError:
+        return 0
+
+
+def reown_tree(top, force=False):
+    """Re-create a sandbox-made folder (a new one of the runner's, its entries moved in) and every sandbox-made folder
+    and file below it; the count re-created."""
+    if not top.exists():
+        return 0
+    if top.is_file():
+        return reown(top, force)
+    n = 0
+    if force or sandbox_made(top):
+        old = top.with_name(top.name + '.sandbox-old')
+        try:
+            top.rename(old)
+            top.mkdir()
+            for e in old.iterdir():
+                e.rename(top / e.name)
+            old.rmdir()
+            n += 1
+        except OSError:
+            if old.exists() and not top.exists():
+                old.rename(top)
+            return n
+    for e in list(top.iterdir()):
+        n += reown_tree(e, force) if e.is_dir() else reown(e, force)
+    return n
+
+
 def codex_left():
     """(percent left in the tightest Codex rate-limit window, its resets_at or None), from the newest rate_limits any
     Codex session logged (every session, the lanes' and the app's, shares one budget); (None, None) when none says."""
@@ -129,7 +193,15 @@ def codex_left():
             rl, _ = json.JSONDecoder().raw_decode(tail[i + len('"rate_limits":'):].lstrip())
         except ValueError:
             continue
+        if not isinstance(rl, dict):
+            continue    # "rate_limits": null
         wins = [w for w in (rl.get('primary'), rl.get('secondary')) if isinstance(w, dict) and 'used_percent' in w]
+        # A window whose resets_at has passed has refilled: the newest log may predate the reset when every lane is
+        # waiting and no session has run since, so reading it as still spent would keep the lanes waiting forever.
+        fresh = [w for w in wins if not (w.get('resets_at') and float(w['resets_at']) < time.time())]
+        if wins and not fresh:
+            return 100.0, None
+        wins = fresh
         if wins:
             w = max(wins, key=lambda w: float(w['used_percent']))
             return round(100 - float(w['used_percent']), 1), w.get('resets_at')
@@ -265,6 +337,32 @@ class Lane:
                             'reasoning_out'])
             w.writerow([now(), name, int(job['limit']), round((time.time() - job['t0']) / 60, 1), *job['usage']])
 
+    # Windows sandbox: a file a sandboxed shell command creates is owned by CodexSandboxOnline with an ACL that the
+    # job's apply_patch cannot write ("Failed to write file", 2026-12-10, on a starter s02.md that unit_skeleton.py made
+    # inside the job; reproduced on a test file, and icacls /reset is refused on it). A copy made by the lead's own
+    # account inherits the worktree's ACL and apply_patch writes it. So the runner makes the starters itself, outside
+    # the sandbox, and before each job re-creates every file the jobs touched since the last pass.
+    def starters(self, course, units):
+        for u in units:
+            code, out = run([PY, '-X', 'utf8', 'scripts/unit_skeleton.py', course, str(u)], timeout=600)
+            if code:
+                self.log('%s unit %d: unit_skeleton.py failed (the job writes the starter): %s' % (
+                    course, u, out.strip()[-200:]))
+
+    def reset_acls(self):
+        """Re-create every folder and file under the job's paths that a sandboxed command made (folders too: a new
+        file inside a sandbox-made folder cannot be added by apply_patch either, 2026-12-10, _scratch/reads)."""
+        if os.name != 'nt':
+            return
+        c = getattr(self, 'current', None)
+        (ROOT / '_scratch' / 'reads').mkdir(parents=True, exist_ok=True)   # made here, so the job's own adds work
+        tops = [ROOT / '_scratch' / 'reads', ROOT / 'data' / 'plans' / 'stamps.csv']
+        if c:
+            tops += [ROOT / 'docs' / 'courses' / c, ROOT / 'data' / 'plans' / c, ROOT / 'docs' / 'reviews' / c]
+        n = sum(reown_tree(t) for t in tops)
+        if n:
+            self.log('re-created %d file(s) and folder(s) the sandbox made, so apply_patch can write them' % n)
+
     def job(self, name, prompt, model):
         """Run a job, waiting out usage limits; None when STOP was seen."""
         while True:
@@ -279,6 +377,7 @@ class Lane:
                 while time.time() < end and not self.stopped():
                     time.sleep(60)
                 continue
+            self.reset_acls()
             j = self.codex(name, prompt, model)
             if not j['limit']:
                 return j
@@ -321,6 +420,7 @@ class Lane:
 
     def course(self, course):
         """Work every open unit of one course; True when each is ready or left for the lead."""
+        self.current = course
         cl.git('fetch', '-q', 'origin', 'main')
         states, out = unit_states(course)
         st, _, _ = layer_line(out, 'Scope and sequence')
@@ -336,6 +436,7 @@ class Lane:
             tag = '%s-u%s' % (course, '-'.join('%02d' % u for u in units))
             todo = [u for u in units if not written(course, u)]
             if todo:
+                self.starters(course, todo)
                 j = self.job(tag + '-write', self.brief('write', course, todo), cl.WRITE_MODEL)
                 if j is None:
                     return False
@@ -403,9 +504,26 @@ def self_test():
         SESSIONS = Path(t)
         d = SESSIONS / '2026' / '12' / '10'
         d.mkdir(parents=True)
-        (d / 'rollout-x.jsonl').write_text('{"x":1}\n{"rate_limits":{"primary":{"used_percent":40.0,"resets_at":5},'
+        later = int(time.time()) + 3600
+        (d / 'rollout-x.jsonl').write_text('{"x":1}\n{"rate_limits":{"primary":{"used_percent":40.0,"resets_at":%d},'
+                                           '"secondary":{"used_percent":98.5,"resets_at":%d}}}\n' % (later, later + 1),
+                                           encoding='utf-8')
+        assert codex_left() == (1.5, later + 1), codex_left()
+        # Both windows past their reset: refilled, even though the log still says 98.5 used.
+        (d / 'rollout-x.jsonl').write_text('{"rate_limits":{"primary":{"used_percent":99.0,"resets_at":5},'
                                            '"secondary":{"used_percent":98.5,"resets_at":9}}}\n', encoding='utf-8')
-        assert codex_left() == (1.5, 9), codex_left()
+        assert codex_left() == (100.0, None), codex_left()
+        f = Path(t) / 'old.md'
+        f.write_text('kept\n', encoding='utf-8')
+        assert reown(f) == 0 and reown(f, force=True) == 1 and f.read_text(encoding='utf-8') == 'kept\n'
+        sub = Path(t) / 'tree' / 'inner'
+        sub.mkdir(parents=True)
+        (sub / 'a.md').write_text('a\n', encoding='utf-8')
+        assert reown_tree(Path(t) / 'tree') == 0
+        assert reown_tree(Path(t) / 'tree', force=True) == 3 and (sub / 'a.md').read_text(encoding='utf-8') == 'a\n'
+        assert not (Path(t) / 'tree.sandbox-old').exists()
+        (d / 'rollout-x.jsonl').write_text('{"rate_limits":null}\n', encoding='utf-8')
+        assert codex_left() == (None, None), codex_left()
     SESSIONS = keep
     print('self-test ok')
 
