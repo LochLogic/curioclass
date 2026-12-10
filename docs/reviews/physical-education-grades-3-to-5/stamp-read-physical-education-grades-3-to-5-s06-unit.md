@@ -1,46 +1,40 @@
 STATUS: FAIL
 Line: unit physical-education-grades-3-to-5 6
 
-Unit 6 failed as found. The eight-day schedule matched days.csv, but the starter left the teaching sequence, checks and response as writer prompts. I read s06.md with its rendered facts against the frame, scope and sequence, day rows, progression, standards and PE planning guidance. The corrected file passes the mechanical check. Its rendered field 2 still assigns the safety standard to a later owner, contradicting the frame and the day 61 row. The locations below refer to the plan as found unless labeled otherwise.
+I read Unit 6, “Strike with tools,” in full with its rendered facts, the grade 3 course frame and scope, the eight day rows, the progression handoffs, the four named indicator entries and the PE planning guidance. The skill sequence and all eight day-list rows agreed with the full-length course. As found, two delivery paths could put a new striking task straight into a game or check, the shorter periods overran, and the paddle prompt and key disagreed. Four fixes are in the unit plan. The generated conduct label and the long-tool requirement on the no-equipment path still contradict their sources.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s06.md:10 | FIRM | Skill sequence | The placeholder title and teaching prompts supply no usable sequence from first watched swing to independent play or handoff. | Use the frame title, model and watch each tool, establish the day 55 baseline, withdraw the cue card on day 59 and trace the skills into the later units and checks. |
-| s06.md:35 | FIRM | Retrieval | Days 55 and 56 name prior skills but give the teacher no task or way to act on a miss. | Open with a self-toss catch on day 55 and a tee swing on day 56. Slow the toss or model the finish and watch a retry. Retrieve SEL's four steps on day 57. |
-| s06.md:45 | FIRM | Assessment and errors | Four blank items and an empty error register leave no observable answer, scoring decision or reason for a retry. | Write the five-toss long-tool item, carried three-hit paddle observation, named and demonstrated reset, and one conduct observation. Supply criteria, samples, access options and matching error letters. |
-| s06.md:48 and rendered s06.md:16 after fixes | FIRM | Standards ownership | The stored item and the rendered standard say the safety expectation is begun here and owned later. The frame assigns SHAPE.S3.5.4 to Unit 1 and day 61 calls it review. | Correct the stored item to swing-space and line safety in review. Correct the generated field 2 ownership label as specified below. Only the stored correction was possible here. |
-| s06.md:52 | FIRM | Daily evidence | The goal map is an instruction to the writer. The six teaching days have no exit shapes to check against their goals. | Give days 55 to 60 one production task each with a changed case, an observable response and a separate practice shape. Use the final wall closure as the carried paddle evidence. |
-| s06.md:66 | FIRM | Time and response | There is no marking rotation for 30 children and no day 62 response tied to their marks. | Budget six four-minute visits on day 61, take the paddle mark on day 60, and assign day 62 retries from the teacher's cue marks, including the one-child path. |
-| s06.md:70 | FIRM | Safe delivery and sources | The day rows mention a hoop and a line, but the plan leaves feeder position, retrieval, actual swing clearance, access and the evidence possible without a bat unresolved. The source and sensitivity fields are blank. | Specify side feeds beyond reach, an empty ball path, tools-down collection, heat and wet-weather controls, adaptations and a pending long-tool observation where required. Name the sources and the outstanding safety and sensitivity reads. |
-| s06.md:74 | FIRM | Required family note | Field 9 contains a writer instruction in place of the bilingual active-break note required by the PE approach. | Provide the same gentle sock-tracking activity and voluntary reset in English and Spanish. |
+| s06.md:6 (rendered field 2, line 16) | FIRM | Standard ownership | The rendered gloss says SHAPE.S3.5.4 begins here and is assessed later. Unit 1 owns it and assessed it on day 9. Unit 6 reviews it on day 61. | Render the reviewed code as “review of independent safety, owned and assessed in Unit 1.” Keep the tilde on the day 61 row. Open. |
+| frame.md:112; s06.md:108 as read (day 61) | FIRM | Required equipment | The frame lists two indispensable equipment exceptions and omits long tools. The day 61 row requires five long-tool tosses while its no-equipment instruction excludes long tools. A paddle or shadow swing supplies no evidence for SHAPE.S1.5.11. | Add a school plastic bat or suitable long-handled implement and a cleared bay to required access for this outcome. State when schools with only paddles record the adaptation and defer long-tool evidence. Open. |
+| s06.md:70, 72, 74 as read | FIRM | Shorter periods | In a 25-minute period, day 55's baseline and retrieval alone took 24 + 5 = 29 minutes. Day 61 needed 24 for the check, 3 for equipment and two each for warm-up and cool-down, totaling 31. Day 62 allocated 35. | Keep all five trials, the game reset, the closure watch and the response. Give the 25-minute baseline 15 minutes, the check 18 and the response groups 18, with the other lesson parts budgeted separately. Fixed. |
+| s06.md:82 as read | FIRM | First tool use | The plan allowed a class doing shadow work to borrow a bat just before the check. Its first observed bat turn could then be scored, without the day 56 lesson or any tossed-ball practice. | Arrange access for day 56. If access comes late, model and watch the first tee swing and practice gentle feeds before collecting a check mark. Fixed. |
+| s06.md:70 as read | FIRM | Short-path sequence | On the five-session reduction, day 58 folds into day 60 while day 59 stays. The first gentle partner feed would occur in the target-zone game, before the practice scheduled for day 60. | Rehearse the gentle side toss under observation at the opening of retained day 59. When both days drop, rehearse on day 60 before withdrawing the cues and starting the game. Fixed. |
+| s06.md:40, 55 as read | FIRM | Paddle scoring | A child could send three controlled hits to the wall, all outside the named patch. The prompt requires the patch, but the key and the day 60 goal count all three hits. | Change the child's starting mark for the fresh case. Ask for three hits to the wall and count each controlled hit that reaches it. Fixed. |
+| s06.md:26 | SOFT | Retrieval | Field 2 places SEL retrieval on day 57, but field 4 lists only days 55 and 56. The teacher has to look in two places. | In field 4 add a day 57 row asking children to recall SEL's four steps. If they need help, show the familiar card before the new choice task. |
+| s06.md:3 | SOFT | Calendar wording | “About 2 a week” is less precise than the frame's two or three sessions per week. The school-day and week spans are correct. | Write “two or three sessions a week, averaging 2.5.” |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 6 FIRM, 2 SOFT.
 
-For the layer above: Correct the shared source of the field 2 facts displayed by plan_facts.py. For day 61's ~SHAPE.S3.5.4, render “Review of Unit 1: keeps the swing space and waiting line safe.” The frame's Unit 1 and Unit 6 rows, scope assessment pattern, and days.csv day 61 already agree. The renderer regenerates the conflicting ownership text on every read.
-
+For the layer above: In the shared unit-facts renderer, distinguish a tilde code reviewed after ownership from one begun before ownership. Render SHAPE.S3.5.4 here as owned and assessed in Unit 1. In the frame's required-access list and the scope's equipment guidance, identify a suitable long tool and cleared bay as required to demonstrate SHAPE.S1.5.11. In the Unit 6 days.csv space note, specify that the paddle-only option keeps short-tool work available and leaves long-tool evidence pending until the bat lesson, practice and check can run safely.
 For the layers below: none.
 
 Checked:
 
-- Verified section 6.1, days 55 to 62, school days, kinds, goals, codes, assessed and retrieval days, supplies and safety notes. Compared every cell of all eight day-list rows verbatim with days.csv.
-- Traced g3-strike-tools and g3-calm, their grade 2 inputs, the Unit 2 tracking retrieval, the SEL handoff, the grade 4 and 5 returns, and the grade 3 year-end carry. Checked the four named standards, including the distinction between ownership and review.
-- Checked the skill and cue sequence, the baseline, the six exits, the four assessment rows, look-fors and samples, privacy, class and home access, the short path, equipment and the PE fields. There is no course DEFAULTS.md. The activity uses dry land and has no named cultural sport or dance.
-- Checked 30 children in 35 minutes. Day 60 allows 30 × 24 seconds for the wall closure. Day 61 allows 6 × 4 minutes for marking plus 11 minutes for setup, warm-up, cool-down and closure. The 35-minute response belongs to day 62.
-- Initial unitplan.py diagnostics named rendered s06.md lines 27, 28, 29, 30 and 33 for writer prompts, line 34 for 19 more, and line 113 for the missing Spanish note. It reported FAIL on s06.md (7) and a separate missing Goal map failure. The final run printed PASS for s06.md. Neither run reported a Unit 6 section file.
+- Section 6.1 owns all four items. All eight rows for days 55 to 62 match days.csv word for word. Day 60 supplies the paddle mark, day 61 holds the check, day 62 supplies response, and days 63 and 64 carry Unit 6 unscored.
+- Checked the grade 2 prerequisites, the grade 3 tracking and SEL retrievals, the grade 4 and 5 returns, and day 205's long-tool readiness check. The unit uses the three striking cues, a watched first try, a changing target and an unaided check.
+- Checked the six teaching-day exits and four assessment items against their goals, look-fors and sample performances. Checked teacher conduct marks, private baseline and response records, accommodations, cue words and both family-note languages.
+- Checked the cleared swing and ball paths, feeder position, safe line, stop signal, indoor and warm-weather options, injury roles and voluntary resets. The unit uses dry-land tasks and makes no cultural-origin claim. The plan identifies its external safety and sensitivity sources for checking.
+- Checked the timing for 30 children. The full check takes 6 × (5 × 35 + 5 × 10 + 15) seconds = 24 minutes. The short check takes 6 × (5 × 25 + 5 × 8 + 15) seconds = 18 minutes, with 7 minutes for equipment, warm-up and closure. These are planning allowances.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 6 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 2 and 3 now give the first watched tries, baseline cue, card withdrawal, changing game and handoffs.
-2. Field 4 now supplies both retrieval prompts and the teacher's response to a miss. Field 2 locates the SEL retrieval.
-3. Fields 5 and 6 now contain the four scored items, contrasting samples, accommodations and diagnostic errors.
-4. Field 5 now maps each teaching day to its exit and practice.
-5. Field 7 now budgets the paddle closure, check and response, with a retry for each error.
-6. Fields 8 and 10 now specify the safe setup, restricted-space and injury paths, materials, sources and outstanding checks.
-7. Field 9 now includes the home activity in both languages.
-
-The ownership finding is partly corrected. Field 2 names Unit 1 as the safety owner and field 5 scores the review, but the rendered field 2 still says “owned and assessed later.”
+1. Fields 5 and 7 now give shorter-period allocations for days 55, 61 and 62.
+2. Field 8 places watched long-tool instruction and practice before any deferred assessment.
+3. Field 7 places side-toss rehearsal ahead of the game on both shortened-year paths.
+4. Field 5 now uses the same wall-hit criterion for the day 60 exit, its carried mark and the scoring examples.
 
 unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:physical-education-grades-3-to-5:6": {"docs/courses/physical-education-grades-3-to-5/s06.md": "a00e702058b20bc7"}} -->
+<!-- read-hashes {"unit:physical-education-grades-3-to-5:6": {"docs/courses/physical-education-grades-3-to-5/s06.md": "07c11718d52edf54"}} -->
