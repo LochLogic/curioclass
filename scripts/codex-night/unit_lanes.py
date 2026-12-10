@@ -110,10 +110,35 @@ def layer_line(out, title):
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
 
 
-def reown(p, since):
-    """Re-create one file changed since `since` under the runner's own account (1 when it did); see Lane.reset_acls."""
+def owner(p):
+    """The account name that owns a file or folder ('' when unknown or not on Windows)."""
+    if os.name != 'nt':
+        return ''
+    import ctypes
+    from ctypes import wintypes
+    adv = ctypes.WinDLL('advapi32', use_last_error=True)
+    sid, sd = ctypes.c_void_p(), ctypes.c_void_p()
+    # GetNamedSecurityInfoW(path, SE_FILE_OBJECT=1, OWNER_SECURITY_INFORMATION=1, &owner, 0, 0, 0, &descriptor)
+    if adv.GetNamedSecurityInfoW(str(p), 1, 1, ctypes.byref(sid), None, None, None, ctypes.byref(sd)):
+        return ''
     try:
-        if not p.is_file() or p.stat().st_mtime < since:
+        name, dom = ctypes.create_unicode_buffer(256), ctypes.create_unicode_buffer(256)
+        n1, n2, use = wintypes.DWORD(256), wintypes.DWORD(256), wintypes.DWORD()
+        if not adv.LookupAccountSidW(None, sid, name, ctypes.byref(n1), dom, ctypes.byref(n2), ctypes.byref(use)):
+            return ''
+        return name.value
+    finally:
+        ctypes.windll.kernel32.LocalFree(sd)
+
+
+def sandbox_made(p):
+    return owner(p).lower().startswith('codexsandbox')
+
+
+def reown(p, force=False):
+    """Re-create one sandbox-made file under the runner's own account (1 when it did); see Lane.reset_acls."""
+    try:
+        if not p.is_file() or not (force or sandbox_made(p)):
             return 0
         data = p.read_bytes()
         p.unlink()
@@ -121,6 +146,32 @@ def reown(p, since):
         return 1
     except OSError:
         return 0
+
+
+def reown_tree(top, force=False):
+    """Re-create a sandbox-made folder (a new one of the runner's, its entries moved in) and every sandbox-made folder
+    and file below it; the count re-created."""
+    if not top.exists():
+        return 0
+    if top.is_file():
+        return reown(top, force)
+    n = 0
+    if force or sandbox_made(top):
+        old = top.with_name(top.name + '.sandbox-old')
+        try:
+            top.rename(old)
+            top.mkdir()
+            for e in old.iterdir():
+                e.rename(top / e.name)
+            old.rmdir()
+            n += 1
+        except OSError:
+            if old.exists() and not top.exists():
+                old.rename(top)
+            return n
+    for e in list(top.iterdir()):
+        n += reown_tree(e, force) if e.is_dir() else reown(e, force)
+    return n
 
 
 def codex_left():
@@ -299,18 +350,18 @@ class Lane:
                     course, u, out.strip()[-200:]))
 
     def reset_acls(self):
-        if os.name != 'nt' or not getattr(self, 'current', None):
+        """Re-create every folder and file under the job's paths that a sandboxed command made (folders too: a new
+        file inside a sandbox-made folder cannot be added by apply_patch either, 2026-12-10, _scratch/reads)."""
+        if os.name != 'nt':
             return
-        since, self.acl_pass = getattr(self, 'acl_pass', time.time() - 24 * 3600), time.time()
-        c = self.current
-        n = 0
-        for top in (ROOT / 'docs' / 'courses' / c, ROOT / 'data' / 'plans' / c, ROOT / 'docs' / 'reviews' / c,
-                    ROOT / '_scratch' / 'reads'):
-            for p in (top.rglob('*') if top.exists() else []):
-                n += reown(p, since)
-        n += reown(ROOT / 'data' / 'plans' / 'stamps.csv', since)
+        c = getattr(self, 'current', None)
+        (ROOT / '_scratch' / 'reads').mkdir(parents=True, exist_ok=True)   # made here, so the job's own adds work
+        tops = [ROOT / '_scratch' / 'reads', ROOT / 'data' / 'plans' / 'stamps.csv']
+        if c:
+            tops += [ROOT / 'docs' / 'courses' / c, ROOT / 'data' / 'plans' / c, ROOT / 'docs' / 'reviews' / c]
+        n = sum(reown_tree(t) for t in tops)
         if n:
-            self.log('re-created %d file(s) the sandbox made, so apply_patch can write them' % n)
+            self.log('re-created %d file(s) and folder(s) the sandbox made, so apply_patch can write them' % n)
 
     def job(self, name, prompt, model):
         """Run a job, waiting out usage limits; None when STOP was seen."""
@@ -464,7 +515,13 @@ def self_test():
         assert codex_left() == (100.0, None), codex_left()
         f = Path(t) / 'old.md'
         f.write_text('kept\n', encoding='utf-8')
-        assert reown(f, time.time() + 60) == 0 and reown(f, 0) == 1 and f.read_text(encoding='utf-8') == 'kept\n'
+        assert reown(f) == 0 and reown(f, force=True) == 1 and f.read_text(encoding='utf-8') == 'kept\n'
+        sub = Path(t) / 'tree' / 'inner'
+        sub.mkdir(parents=True)
+        (sub / 'a.md').write_text('a\n', encoding='utf-8')
+        assert reown_tree(Path(t) / 'tree') == 0
+        assert reown_tree(Path(t) / 'tree', force=True) == 3 and (sub / 'a.md').read_text(encoding='utf-8') == 'a\n'
+        assert not (Path(t) / 'tree.sandbox-old').exists()
         (d / 'rollout-x.jsonl').write_text('{"rate_limits":null}\n', encoding='utf-8')
         assert codex_left() == (None, None), codex_left()
     SESSIONS = keep
