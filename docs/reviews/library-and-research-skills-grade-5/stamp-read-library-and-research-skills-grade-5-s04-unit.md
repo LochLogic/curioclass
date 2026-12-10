@@ -1,51 +1,48 @@
 STATUS: FAIL
 Line: unit library-and-research-skills-grade-5 4
 
-I read the seven-day starter plan, its rendered facts, both grade 5 progression rows and their handoffs against the frame, scope, day ledger and library guidance. The day list was intact. The instructional fields were still prompts for a writer, and the assessment table treated the entire second sitting as previously collected. The completed plan now supports a real audience, individual evidence and a timed response. Three errors remain in the generated reading view.
+I read the full plan with its generated facts against the frame, scope, day ledger and library progression. The live share and individual sitting can each run in 20 minutes. I found seven hard faults. Five corrections to the authored plan restore the required evidence. The rendered plan still misstates the written sitting's time and the ownership of three standards.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s04.md:41, rendered field 5 | FIRM | Assessment evidence | The renderer lists every day 27 code as reused from day 26. This obscures the fresh individual explanation, survey subquestion and audience decision required in the day 27 row. | Identify day 26's sharing/product record as the carried evidence. Identify items 2a, 2b and 3 as new on day 27. |
-| s04.md:41, rendered field 5 | FIRM | Assessment time | The generated instruction gives all day 27 items 8 minutes. The ledger gives about 12 minutes for the first part and 8 for the second. | Render 20 minutes or both part times. |
-| s04.md:6, rendered field 2 | FIRM | Ownership | The renderer calls all three carried standards first begun here and owned later. | Render V.C.2 as owned in grade 4, I.B.3 in grade 3 and I.C.3 in grade 4. |
-| s04.md:41 | FIRM | Two-part assessment | The starter had no questions, executable performance rubric or individual record. All five day 27 rows said to reuse day 26. | Score each student's sourced contribution beside the group product. Carry that record and administer the three day 27 written prompts with keys and samples. |
-| s04.md:6 | FIRM | Inquiry sequence | There was no usable host case, source set or progression from modeling to independent inquiry. | Supply the photo, closed wetland records and credits, model the split and pooling, withdraw the card before day 22, then draft, revise, share and reflect. |
-| s04.md:29 | FIRM | Retrieval | The earlier skills were named without a prompt, key or response for a miss. | Give the day 22 survey and open-question prompts and day 25 revision prompt, with grade 4 reteaches inside the available time. |
-| s04.md:67 | FIRM | Daily evidence | The day 21 exit and the teaching-day goal map were blank. | Give a fresh three-subquestion exit with contrasting answers and identify the individual or group work retained on days 22 to 25. |
-| s04.md:79 | FIRM | Response | The register and response allocation were empty. A teacher could not use the results for unit 4's share of day 29. | Connect each missed component to an error and teaching move. Preserve day 28's unscored counts and day 29's 12/12/5 allocation. |
-| s04.md:95 | FIRM | Safety and family route | The day list gave the child's stop rule, but the plan lacked adult follow-through, disclosure steps, source-set provenance and the family directions and leave-out information. | Supply the closed print route, adult response, bilingual note, original-case credits and real hook-photo record. |
+| s04.md:41 (rendered field 5, line 87) | FIRM | Assessment time | The generated instruction gives the day 27 items eight minutes. The scope and ledger give the group-inquiry part 12 minutes and the new audience card eight more. | Render the 20-minute total and the 12- and 8-minute parts, or refer to the day 27 breakdown without inferring a total. |
+| s04.md:6 (rendered field 2, lines 14, 16 and 17) | FIRM | Standards ownership | The generated text says V.C.2, I.B.3 and I.C.3 are first owned later. Their owners are in grades 4, 3 and 4 respectively. | Use the unprefixed progression code to identify its owner, or label these codes as carried without claiming a later owner. |
+| s04.md:55 | FIRM | Diagnostic evidence scored | The day 26 assessment used the opening day 22 survey response. A student who learned the move after retrieval would still be scored on the earlier miss. | Use the group's day 23 display question on the pooling sheet and keep the fresh individual survey case on day 27. |
+| s04.md:61 | FIRM | Individual scoring key | The key allowed a broader understanding alone, and its passing sample started with one member's subquestion. Neither establishes how the group's original question grew. | Require an explanation connecting the original group question to a change in its reach through two members' findings. |
+| s04.md:50 | FIRM | Group scoring key | The passing product credited two sources for a trio, although the draft and final product require a source-backed part from each member. | Show all three members' findings and credits in the passing example and the two contributors on the home route. |
+| s04.md:53 | FIRM | Audience question key | An unspecified “honest limit” could earn the point without using any research, even for a question the set answers. | For an answer beyond the set, require the group to name the relevant finding and show where its evidence ends. |
+| s04.md:21 | FIRM | Revision evidence | The plan provided oral rehearsal but omitted the written list of likely questions and sourced answers required by the day 25 goal. | Make that list during the existing rehearsal block and practice from it. |
+| s04.md:19 | SOFT | Audience logistics | It was unclear whether groups would know which visitors to design for before choosing a form. | Identify the confirmed audience on day 23. Clarified on the line edited for the survey evidence. |
 
-Counts: 9 FIRM, 0 SOFT.
+Counts: 7 FIRM, 1 SOFT.
 
-For the layer above: Correct the shared rendering of fields 2 and 5 to use the three ownership grades above and the day 27 total of 20 minutes. Carry only the prior performance record into the written sitting. The scope and day ledger already distinguish the evidence.
+For the layer above: No frame, scope, ledger or progression change. The shared plan-facts renderer needs the assessment-time and ownership corrections in the first two rows.
 
-For the layers below: none
+For the layers below: none.
 
 Late leans:
 
-- g5-group-inquiry to science:s5-protect-resources, (d) stands as written. The wetland packet supplies the evidence from week 21. Science can use the product once its water-design work begins in week 25.
-- g5-share-real-audience to ela:e5-presenting, (d) stands as written. Day 21 models choosing a form for real listeners. ELA can use that decision when it teaches presenting in week 24.
+- (d) g5-group-inquiry / science:s5-protect-resources stands as written. Days 21 to 24 use the supplied wetland sources. The science host becomes available in week 25, after the group has its findings.
+- (d) g5-share-real-audience / ela:e5-presenting stands as written. Library models choosing a form on day 21, before ELA's week 24 presentation lesson, and models a sourced answer. Day 26 scores the child's research contribution to an actual audience.
 
 Checked:
 
-- All seven day-list rows matched the ledger wording. Verified section 4.1, day kinds, both assessed days, all retrieval rows, grade 6 handoffs and the five named AASL phrases. No course-specific DEFAULTS.md was present.
-- Checked the closed search, independent maker and claim check, notebook and bibliography, revision from advice, real audience, one-child route, self-check, neutral questions and privacy protections.
-- Solved the new exit and written cases and checked the look-fors, sample answers and evidence ownership. The original goal is “each student explains what researching with the group added and how the question grew, and chooses and justifies a form for a new audience card.” The scope says day 27 “reuses day 26's record and does not collect it again.”
-- Day 26 fits 30 children: 10 groups × (90 + 25 + 5 seconds) = 20 minutes, leaving 9 working minutes for reflection. Day 27 takes 9 + 3 + 8 = 20 minutes. Day 29 reserves 12 minutes for unit 4. Estimated marking outside class is 10 × 1 + 30 × 2 = 70 minutes.
-- Verified the maker and public-domain record of the hook photograph and the science behind the invented sources. [Muddy Creek photograph](https://www.usgs.gov/media/images/constructed-wetland-complex-associated-muddy-creek-near-dad-wyoming) and [Functions and Values of Wetlands](https://www.epa.gov/sites/production/files/2021-01/documents/functions_values_of_wetlands.pdf)
-- Initially the checker listed writer markers on rendered lines 32 to 35, 38 and 39 (with 25 more summarized), the missing Spanish note on line 140 and the missing goal map. After edits it reported PASS for s04.md and no unit 4 section-file lines.
+- All seven day-list rows match the CSV wording and codes, allowing for trailing whitespace on the day 22 note. Section 4.1 spans days 21 to 27. The inquiry begins without the card on day 22. Retrieval is on days 22 and 25. Day 28 carries class counts. Day 29 reserves 12 minutes for this unit on the full path.
+- Verified the five AASL phrases, both grade 5 progression rows, their three grade 4 prerequisites and two grade 6 handoffs. Solved the exit and assessment prompts, inspected the inquiry products, scoring examples and error responses, and checked fields 2 through 10.
+- The day 25 goal requires students to “list the audience's likely questions with answers from the research.” Day 24 calls for “each member's part marked.” Day 26 requires “every student presenting one source-backed part.” The day 27 goal asks each student to explain “what researching with the group added and how the question grew.” The scope assigns 12 minutes to that inquiry component and eight to choosing a form.
+- Ten trios × (90 seconds sharing + 25 for questions + 5 for handoff) = 20 minutes. Day 27 uses 9 + 3 + 8 = 20 minutes. Each check leaves 9 minutes after materials in the regular session or 6 in the shorter one. The 10 minutes verifying products and 60 minutes marking individual papers are teacher time outside the sittings.
+- Checked the closed print route, account and search restrictions, stop and disclosure steps, neutral survey and audience questions, named makers, home route and private copying repair. The Muddy Creek record names Patrick Anderson, gives the publication date and marks the image public domain. The March 2002 fact sheet supports slower water, settling sediment and nutrient uptake. [Photo record](https://www.usgs.gov/media/images/constructed-wetland-complex-associated-muddy-creek-near-dad-wyoming) and [wetland fact sheet](https://www.epa.gov/sites/default/files/2021-01/documents/functions_values_of_wetlands.pdf)
+- The checker printed `PASS docs/courses/library-and-research-skills-grade-5/s04.md` and no section-file lines for this unit.
 
 Not checked: section plans, days, items.
 
-The read found 9 FIRM. Fixed in the unit plan and re-checked:
+The read found 7 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 supplies the two separate assessments, scoring samples and individual record.
-2. Fields 2 and 3 supply the host task, teaching sequence, source evidence and handoffs.
-3. Field 4 supplies the retrieval and timed reteaches.
-4. Field 5 supplies the fresh exit and daily goal map.
-5. Fields 6 and 7 connect actual results to the day 29 response and the course-level count.
-6. Fields 8 to 10 supply the safety, family, print and source provisions.
+1. Fields 2 and 5 now use a post-retrieval pooling-sheet question for the survey evidence.
+2. Field 5 now scores how the original group question grew from two members' findings.
+3. Field 5's passing product shows a sourced part from each contributor.
+4. Field 5 now requires sourced evidence when answering a visitor, including a question beyond the set.
+5. Field 2 now schedules the day 25 written questions and sourced answers.
 
-unitplan.py check: 0 failures on s04.md. Result after fixes: FAIL. The three generated facts still contradict their sources.
-
-<!-- read-hashes {"unit:library-and-research-skills-grade-5:4": {"docs/courses/library-and-research-skills-grade-5/s04.md": "15da2841dae87b90"}} -->
+unitplan.py check: 0 failures on s04.md. Result after fixes: FAIL.
+<!-- read-hashes {"unit:library-and-research-skills-grade-5:4": {"docs/courses/library-and-research-skills-grade-5/s04.md": "61970c054558c565"}} -->
