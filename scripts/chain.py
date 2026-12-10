@@ -312,10 +312,10 @@ def chain_state(node):
 
 
 def _row_commit(r):
-    """The oldest commit whose stamps.csv holds row r, or None."""
+    """The oldest commit whose stamp files (stamps.csv or stamps.d/) hold row r, or None."""
     key = '%s,%s,%s,' % (r['node'], r['files'], r['hashes'])
-    for c in _git('log', '--reverse', '--format=%H', '-S', r['report'], '--', STAMPS_REL).decode().split():
-        if key in _git('show', '%s:%s' % (c, STAMPS_REL)).decode('utf-8', 'replace'):
+    for c in _git('log', '--reverse', '--format=%H', '-S', r['report'], '--', STAMPS_REL, STAMPS_D_REL).decode().split():
+        if any(key in _git('show', '%s:%s' % (c, rel)).decode('utf-8', 'replace') for rel in _stamp_paths(c)):
             return c
     return None
 
@@ -871,20 +871,29 @@ def lock(base, head='HEAD'):
 # ---------------------------------------------------------------- trusted final reads
 
 STAMPS_REL = 'data/plans/stamps.csv'
+STAMPS_D_REL = stamp.STAMPS_D_REL
+
+
+def _stamp_paths(rev):
+    """The stamp files at a commit, in reading order: stamps.csv, then stamps.d/*.csv by name."""
+    d = [x for x in _git('ls-tree', '--name-only', rev, STAMPS_D_REL + '/').decode('utf-8', 'replace').split('\n')
+         if x.endswith('.csv')]
+    return [STAMPS_REL] + sorted(d)
 
 
 def _rows_at(rev):
-    """[(line number, row)] of stamps.csv at a commit (the header is line 1)."""
-    txt = _git('show', '%s:%s' % (rev, STAMPS_REL)).decode('utf-8-sig', 'replace')
-    lines = txt.splitlines()
-    if not lines:
-        return []
-    head = next(csv.reader([lines[0]]))
+    """[((file, line number), row)] of every stamp file at a commit (a file's header is its line 1)."""
     out = []
-    for i, ln in enumerate(lines[1:], 2):
-        if ln.strip():
-            v = next(csv.reader([ln]))
-            out.append((i, dict(zip(head, v + [''] * (len(head) - len(v))))))
+    for rel in _stamp_paths(rev):
+        txt = _git('show', '%s:%s' % (rev, rel)).decode('utf-8-sig', 'replace')
+        lines = txt.splitlines()
+        if not lines:
+            continue
+        head = next(csv.reader([lines[0]]))
+        for i, ln in enumerate(lines[1:], 2):
+            if ln.strip():
+                v = next(csv.reader([ln]))
+                out.append(((rel, i), dict(zip(head, v + [''] * (len(head) - len(v))))))
     return out
 
 
@@ -893,10 +902,10 @@ def _row_key(r):
     return tuple((r.get(k) or '') for k in stamp.COLS if k != 'keys')
 
 
-def _blame(rev):
-    """{line number: commit sha} for stamps.csv at a commit."""
+def _blame(rev, rel=STAMPS_REL):
+    """{line number: commit sha} for one stamp file at a commit."""
     out = {}
-    for ln in _git('blame', '-l', '-s', rev, '--', STAMPS_REL).decode('utf-8', 'replace').splitlines():
+    for ln in _git('blame', '-l', '-s', rev, '--', rel).decode('utf-8', 'replace').splitlines():
         m = re.match(r'\^?([0-9a-f]{40})\s+(\d+)\)', ln)
         if m:
             out[int(m.group(2))] = m.group(1)
@@ -943,14 +952,15 @@ def trust_check(base, head='HEAD', trusted=None):
     now = Counter(_row_key(r) for _, r in new if in_chain(r['node']))
     bad = ['%s: a stamp row on file was edited or removed (stamps.csv is append-only)' % k[0] for k in was - now]
     added = now - was
-    blame, seen, before = None, {}, []
-    for ln, r in new:
+    blames, seen, before = {}, {}, []
+    for (rel, ln), r in new:
         k = _row_key(r)
         if added.get(k):
             added[k] -= 1
             if stamp.is_final(r) and (r.get('result') or 'pass') == 'pass':
-                blame = blame if blame is not None else _blame(head)
-                sha = blame.get(ln, '')
+                if rel not in blames:
+                    blames[rel] = _blame(head, rel)
+                sha = blames[rel].get(ln, '')
                 if sha not in seen:
                     seen[sha] = trusted(sha) if sha else (False, 'no commit found')
                 ok, why = seen[sha]
@@ -1037,7 +1047,7 @@ SCOPE = {'prog': (), 'frame': ('docs/courses/{c}/frame.md',),
          'unit': ('docs/courses/{c}/s??.md',),
          'section': ('docs/courses/{c}/u??-*.md', 'courses/{c}/u*/*.md'),
          'day': ('courses/{c}/u*/d???.md',)}
-RECORDS = ('docs/reviews/{c}/**', 'data/plans/stamps.csv')
+RECORDS = ('docs/reviews/{c}/**', 'data/plans/stamps.csv', 'data/plans/stamps.d/*.csv')
 GRADE_WORDS = re.compile(r'-(kindergarten|grade-\d+|grades-[k0-9]+-to-\d+)$')
 
 
@@ -1395,6 +1405,21 @@ def self_test():
             (R / 'data/plans/stamps.csv').write_text(''.join(rows_[:2] + rows_[3:]), encoding='utf-8')
             subprocess.run(g + ['commit', '-qam', 'drop a row'], check=True)
             assert any('append-only' in x for x in trust_check(b3, trusted=yes))
+            # stamps.d (2026-12-10): a final row in its own file is judged by the commit that added that file
+            b4 = _git('rev-parse', 'HEAD').decode().strip()
+            lines_ = (R / 'data/plans/stamps.csv').read_text(encoding='utf-8').splitlines(True)
+            fin = [x for x in lines_[1:] if x.rstrip('\n').endswith(',final')]
+            assert fin
+            (R / 'data/plans/stamps.d').mkdir()
+            (R / 'data/plans/stamps.d/20261210T000000000000Z-aaaaaa.csv').write_text(lines_[0] + fin[0].replace(
+                'docs/reviews/', 'docs/reviews/./'), encoding='utf-8')
+            subprocess.run(g + ['add', '-A'], check=True)
+            subprocess.run(g + ['commit', '-qm', 'a final read in stamps.d'], check=True)
+            assert len(trust_check(b4, trusted=no)) == 1 and trust_check(b4, trusted=yes) == []
+            b5 = _git('rev-parse', 'HEAD').decode().strip()
+            subprocess.run(g + ['rm', '-q', 'data/plans/stamps.d/20261210T000000000000Z-aaaaaa.csv'], check=True)
+            subprocess.run(g + ['commit', '-qm', 'drop the stamps.d file'], check=True)
+            assert any('append-only' in x for x in trust_check(b5, trusted=yes))
     band_self_test()
     print('chain self-test: ok')
 

@@ -125,9 +125,9 @@ def changed():
 
 # A pull request whose every file matches SCOPED runs the scoped gates (pr_plan); RECORDS never reach the Front Office.
 SCOPED = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/courses/[a-z0-9-]+/|data/plans/[a-z0-9-]+/|docs/reviews/|'
-                    r'data/plans/stamps\.csv$|data/progressions/)')
+                    r'data/plans/stamps\.csv$|data/plans/stamps\.d/[^/]+\.csv$|data/progressions/)')
 PROG_SUBJECT = {'health': 'health-pe', 'physical-education': 'health-pe', 'spanish': 'world-languages'}
-RECORDS = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/reviews/|data/plans/stamps\.csv$)')
+RECORDS = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/reviews/|data/plans/stamps\.csv$|data/plans/stamps\.d/[^/]+\.csv$)')
 SCOPED_GLOBAL = ('lint-changed', 'sequence', 'ledger-files', 'course_status')
 
 

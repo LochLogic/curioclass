@@ -1,47 +1,35 @@
 STATUS: FAIL
 Line: unit social-and-emotional-learning-grades-6-to-8 4
 
-I read the complete unit 4 plan with its data, the grade 6 frame and scope, the eight progression rows and their handoffs, the named standards and the SEL planning guidance. As found, the day list matched the ledger, but most instructional and assessment fields were placeholders. The full twice-weekly plan now passes its mechanical check. The once-weekly route still requires eight separately prompted written parts on a page capped at six. Locations in the findings table refer to the files as read.
+I read the Unit 4 plan in full with its generated facts, parent layers and SEL guidance. The full schedule places all eight skills and their evidence on the assigned days. As found, the once-weekly assessment exceeded its parent's item cap, the second student could hear a model of the scored refusal, and the day 36 retrieval accepted a less precise answer than its named skill requires. The last two faults are fixed. The once-weekly assessment still needs an owner decision.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| frame.md:16, scope-and-sequence.md:56 and :188 | FIRM | Short-path assessment | Day 41 has three written prompts. The short path moves all five other assessed codes to that page as one written part each. Three plus five is eight, two over the six-item limit. The watched refusal assesses RS6 again and cannot cover either missing part. | Owner change needed. Keep two written steps in the combined Application and identify the six that move to or remain on the shared Check. Proposed wording below. |
-| s04.md:77 and :86 | FIRM | Safe access and disclosure | The day list names the school route, but the teacher has no home route for a disclosure or private alternative to the watched pressure scene. | Give the reporting and counselor steps, a home route and a private two-turn card option. Keep pressure with the teacher or paper. |
-| s04.md:11 | FIRM | Teaching sequence | Three sections have calendar slots but no worked scene, skill steps, paired rehearsal sequence or point at which each student acts without the model. | Build the three model, rehearse and apply sequences around the frame's question. Withdraw cards on days 34, 37 and 40. Name handoffs and what returns. |
-| s04.md:36 | FIRM | Retrieval | All nine openings name the earlier skill but lack the prompt, expected move and response to a miss. | Supply the earlier-depth scenario for each opening, with a model and retry. Fit any day 32 leave-out bridge inside the same ten minutes. |
-| s04.md:53 and :54 | FIRM | Item ownership | Both the channel and perspective items name section 4.3 as owner. The scope assigns RS1 to 4.1 and SO1 to 4.2. | Correct those two owner cells to 4.1 and 4.2. RS6 belongs to 4.3. All are administered on day 41. |
-| s04.md:53 and :57 | FIRM | End-of-unit evidence | All three written items are blank. There is no unseen refusal card, individual second-push look-for or key. | Supply three independently answerable cases and folded refusal cards, with a look-for and meeting and missing answers for each. |
-| s04.md:59 | FIRM | Daily evidence | The goal map is blank. The teacher cannot elicit the two steps due on day 34, the two due on day 37 or the thanks due on day 40. | Give all nine teaching days an exit and a distinct practice task. Identify exactly which steps to record on the three Application days, with cases and examples. |
-| s04.md:65 and :73 | FIRM | Marking and response | A blank error register and response allocation leave no way to turn a missed step into instruction or to observe each of 30 students across the two evidence days. | Key errors to specific repairs. Allow 12 minutes for eight pairs on day 40 and 10½ minutes for seven pairs during writing on day 41. Allocate marking time and a separate day 42 retry. |
-| s04.md:81 | FIRM | Family and leave-out instructions | The blank family note omits the required home activity, its Spanish version and the eight skills grade 6 forgoes if the school omits this unit. | Give both versions, the class cue and steps, the invented face-to-face versus message activity, and all eight leave-out IDs. |
+| s04.md:115, frame.md:16, scope-and-sequence.md:188 | FIRM | Once-weekly assessment | The Check keeps three written prompts and must add one written part for each of five Application skills. Eight separate asks exceed the six-item cap by two. Field 7 correctly flags the conflict. | Amend the frame and scope as specified below. |
+| s04.md:60 | FIRM | Independent refusal | The partners committed only their first response before listening. The second student heard the first demonstrate how to handle the identical second push before being scored on those steps. | Hear each student's two turns out of earshot of the partner. Reveal the repeat after the first response. |
+| s04.md:43 | FIRM | Retrieval depth | The day 36 ledger specifies “Opening retrieval: one exact-word item (g6-sa-name-feelings).” The prompt asked for any fitting feeling word and strength. It did not require the close-word distinction taught in unit 2. | Give two plausible close words, allow another precise word, and key the description to Mel's clue and its strength. |
+| s04.md:88 | SOFT | Error example | “All right, only once” shows agreement but leaves the first response unstated. Error C specifically means giving way after an initial no. | Print the miss as “No. [Repeat.] All right, only once.” |
+| s04.md:62 | SOFT | Card wording | On the courtyard card, a reader has to infer which bell the friends want the character to ignore. | End the invitation with “Stay here when the bell rings for class.” |
 
-Counts: 9 FIRM, 0 SOFT.
+Counts: 3 FIRM, 2 SOFT.
 
-For the layer above: In frame.md's Evidence paragraph and scope-and-sequence.md's Shorter path paragraph, add this unit 4 exception for the owner to consider. “Once a week in unit 4, collect RS2 (friendship path and its cost) and RS5 (way forward in a heating chat) in writing during the combined Application while pairs rotate through the watched refusal. The shared Check has six written parts: RS1, SO1, RS6, SO4, SO3 and SO5.” This keeps a distinct prompt for each skill and retains the watched RS6 rehearsal. The regular day rows need no change.
+For the layer above: Add this Unit 4 exception to the once-weekly rule in frame.md:16 and scope-and-sequence.md:188. “On the combined Application, collect each student's written friendship path and way to settle the exchange (RS2 and RS5) while pairs rotate through the watched refusal (RS6). On the shared Check page, keep the channel, question and refusal prompts (RS1, SO1, RS6) and add one written part each for reading feelings, choosing care and giving thanks (SO4, SO3, SO5).” This gives six written prompts and retains evidence for all eight skills. The combined Application can use 5 minutes to open, 22½ minutes for 15 pairs at 90 seconds each with writing in parallel, and 2½ minutes to collect.
 
 For the layers below: none.
 
 Checked:
 
-- All 11 day-list rows match the source columns word for word. Days 32 to 42, sections 4.1 to 4.3, three Understanding, three Fluency, three Application, one Check and one Respond agree with the frame and scope.
-- Matched all eight skill IDs and begun codes to their standards, grade 5 assumptions, grade 7 handoffs and grade 8 ownership. Checked the shared talk, refusal, decision and calm-down wording, the health-first and ELA-later seams, and the two leave-out bridges.
-- The scope assigns “RS2 and RS5 day 34; SO4 and SO3 day 37; SO5 day 40; RS1, SO1 and RS6 on the Check.” The day 41 goal calls for “the channel and why; the question before taking a side; the refusal that fits.” The repaired assessment retains each demand. Grade 6's mid-year check precedes the unit. Its year-end check samples refusal on day 63.
-- Checked the invented cases, fresh prompts, teacher keys, private response options, family languages, sources table and all SEL unit fields. No course DEFAULTS.md was present.
-- For 30 students, the full-path rehearsal uses 15 pairs at 90 seconds each across days 40 and 41. A student observed in the 20-minute writing block retains at least 18½ minutes for three written items. These are planning estimates.
-- Initial unitplan.py diagnostics for s04.md reported writer placeholders at expanded lines 11, 36, 37, 38, 39 and 42 (26 more reported in the summary), no Spanish family note at expanded line 137, and a missing goal map. The final run printed PASS for s04.md with no section-plan diagnostics.
+- Compared all 11 day-list rows word for word against days.csv. Checked section ownership, teaching and assessment days, retrieval and leave-out bridges, the grade 6 year-end refusal sample, the health and ELA seams, eight named standards and the grade 5 and 7 progression handoffs.
+- Checked the named moves, peer rehearsals, first independent cases, item prompts, look-fors, sample answers, error repairs and Respond groups. Reviewed invented roles, adult or paper pressure, disclosure routes, private responses, body tools, paper records and both family notes against the SEL guidance.
+- Checked the unit fields, original story credits, supplies and carry-out cue. The course has no DEFAULTS.md.
+- Checked the full-path timing for 30. On day 40, 8 pairs × 90 seconds uses 12 minutes, leaving 8 of the middle 20 for the individual case. On day 41, 7 pairs × 90 seconds uses 10½ teacher minutes. Each pair misses only its own 90 seconds of writing, leaving at least 18½ minutes for three prompts. Day 42 allows four 4-minute visits and a 4-minute retry inside the 20-minute rehearsal block.
 
 Not checked: section plans, days, items.
 
-The read found 9 FIRM. Fixed in the unit plan and re-checked:
+The read found 3 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 5 and 8 now provide private rehearsal, the disclosure routes and role-play controls.
-2. Fields 1 to 3 now name the unit and sections, model eight skills, withdraw each model and place the handoffs. Fields 8 and 10 name the paper materials and original scenes.
-3. Field 4 now provides nine retrieval cases with examples and reteaching moves.
-4. Field 5 now attributes RS1 to 4.1 and SO1 to 4.2.
-5. Field 5 now contains the three written items and the two-turn individual rehearsal with scoring examples.
-6. Field 5 now maps days 32 to 40 to distinct exits and practice, including the five Application evidence points.
-7. Fields 5 to 7 now specify the timed pair rotation, written marking, error repairs and Respond groups.
-8. Field 9 now provides the English and Spanish home activity and leave-out IDs.
+1. Field 5, line 60. Each student now completes both refusal turns privately before the partner can model the repeat. The pair rotation and the two-turn scoring criteria still fit the full schedule.
+2. Field 4, line 43. Day 36 now retrieves a precise feeling word using close alternatives, a strength and a case clue, with revised examples and a retry.
 
-unitplan.py check: 0 failures on s04.md. Result after fixes: FAIL. One FIRM remains for the layer above.
-<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:4": {"docs/courses/social-and-emotional-learning-grades-6-to-8/s04.md": "748ea8f189313b75"}} -->
+unitplan.py check: 0 failures on s04.md. Result after fixes: FAIL. The once-weekly assessment conflict remains in the parent layers.
+<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:4": {"docs/courses/social-and-emotional-learning-grades-6-to-8/s04.md": "f41d7960f86e8e4f"}} -->
