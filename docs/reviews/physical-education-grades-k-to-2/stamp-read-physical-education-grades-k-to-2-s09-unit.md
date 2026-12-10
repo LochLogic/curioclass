@@ -1,46 +1,42 @@
 STATUS: FAIL
 Line: unit physical-education-grades-k-to-2 9
 
-I read the full unit 9 plan and its rendered facts against the frame, scope and sequence, daily ledger, progression handoffs, named standards and PE planning requirements. The starter had the correct day list and check dates, but no usable teaching sequence, check items or response plan. Six unit-level faults are fixed. One assessment requirement still cannot run on an allowed equipment path, and two generated facts still contradict the frame. Locations for starter findings refer to the file as found. Rendered line numbers below refer to the final output of plan_facts.py.
+I read unit 9, “Jump, balance, shift,” against the band frame, scope and sequence, all 11 unit ledger rows, the named standards and the progression handoffs. The read found five FIRM faults. Four were fixed in s09.md. One remains on the low-equipment path. Children can complete the movement tasks on carpet or dry grass, but the required conduct observation calls for them to carry and place a mat with a partner.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| frame.md:238 and days.csv day 99 | FIRM | Conduct and equipment | A school may teach on fixed carpet or dry grass without a mat, yet each child must carry and place a mat with a partner. There is nothing to carry on that path. | Add the paired flat-rope alternative below to the frame and day 99 note. Until then, leave the mat observation open when the school has no mat. |
-| s09.md:47 as found and rendered s09.md:14–15 | FIRM | Standard ownership | Both the starter and generated facts call jumping/landing and still balance newly begun and owned later. Kindergarten already owns both indicators. | The written plan now gives the actual owners. Make the rendered facts distinguish reuse after ownership from work toward later ownership. |
-| Rendered s09.md:21 | FIRM | Carried model | The render says the frame names no model. The frame's cue-words row says every later unit uses it, and both grade 1 skill rows carry it in and out. | Render cue-words for unit 9. The written plan already names its use and withdrawal. |
-| s09.md:10 | FIRM | Skill sequence | The prompts for the hook, watched first tries, cues, withdrawal and handoffs contained no instruction. There was no path from a first shift to the day 97 partner routine. | Fields 2 and 3 now give the demonstrations, baseline, changing practice, routine, day 98 withdrawal and later checks. |
-| s09.md:35 | FIRM | Retrieval | Days 91, 94 and 96 had no prompt or way to act on a missed prerequisite. | Field 4 now retrieves a still balance, a soft landing and an earlier rope try, with a retry for each. |
-| s09.md:46 | FIRM | Assessment | The item cells and scoring guidance were blank. The prescribed knowledge and conduct evidence could not be collected from the starter. | Field 5 now gives section 9.1 the movement tasks, demonstrated-shift question and practice observation, with observable keys, meets/miss examples and accommodations. The equipment conflict is recorded separately. |
-| s09.md:61 | FIRM | Daily evidence | All eight teaching days lacked their goal-to-exit entries. There was no check on the intermediate learning before day 99. | Field 5 now gives one produced exit, a success and a miss, and a distinct practice task for each day from 91 through 98. |
-| s09.md:67 and s09.md:75 | FIRM | Marking and response | The error register and response instructions were blank. A teacher could neither allocate the class's observation time nor group day 101 practice by the missed cue. | Fields 6 and 7 now link six observed errors to repairs, budget the two check rotations, schedule the conduct observations during practice and reserve response for day 101. |
-| s09.md:79 and s09.md:87 | FIRM | Safety and access | Day 96 requires an overhead rope swing. The starter named ropes laid flat and gave no way to keep the swing clear of other children or a low ceiling. It also left safety sources blank. | Fields 8 and 10 now specify clearance throughout the arc, separated lanes, one small group at a time, a space-limited rehearsal, the conditions for the real swing and the safety sources still to check. |
-| Rendered s09.md:63 and :67 | SOFT | Timing label | Two identical time notes say three minutes without saying that this is per group. The day notes and field 7 resolve it. | Label the generated budget “up to three minutes per group, three groups per check day” and show it once for the pair of days. |
+| s09.md:89, frame.md:238, days.csv day 99 | FIRM | Required equipment | Fixed carpet or grass satisfies the frame's surface requirement. Neither can be carried. The teacher has no evidence for the required conduct mark if a portable mat cannot be borrowed. | Use a borrowed mat during practice when available. The owner needs to authorize an observable paired task for the no-mat path, as specified below. |
+| s09.md:87 and 89 | FIRM | Landing surface | The original soft-surface instruction covered hands, knees and back. A teacher could set the day 94 retrieval jump on a hard gym floor beside the mats. The retrieved k-jump-land row calls for a soft floor or mat. | Specify the soft landing surface for every jump and give standing balances and planted-foot arm practice on a hard floor. Fixed at lines 34 and 89. |
+| s09.md:39 and 44 | FIRM | Jump key | A child could take off from one foot and land softly on two and meet the written day 99 key. Day 100 reused it. The retrieved k-jump-land pattern starts on both feet, and error C already described a two-foot takeoff. | Teach and watch both feet leave together. Apply that criterion to the day 94 exit and both check days. Keep the two-count balance mark separate. |
+| s09.md:12 | FIRM | Rope progression | The plan said the rope indicator began here and assigned jumping a turning rope to grade 2. Kindergarten unit 5 already includes hops over a teacher-turned rope and a supported self-turn. | Identify the kindergarten tries, keep grade 1's swing with feet planted, and identify grade 2 unit 18 as the check for jumping a turning rope. |
+| s09.md:3 | FIRM | Calendar | The header labeled 22 to 42 as school days without saying they were relative to grade 1. The course defines school_day across the band, and the copied day list gives 182 to 202. | Label both counts and use the scope's average of 2.5 sessions per week. |
+| s09.md:56 | SOFT | Day 92 exit | The exit always finishes on the knees. The teacher can see whether the child transfers weight to the back in practice, but that part never supplies the exit evidence. | On another turn, ask “Can you finish this change resting on your back?” Use the same slow change the teacher demonstrated. |
 
-Counts: 9 FIRM, 1 SOFT.
+Counts: 5 FIRM, 1 SOFT.
 
-For the layer above: In frame.md unit 9 and the day 99 conduct note in days.csv, use “Carries and places a mat with a partner. On carpet or dry grass without mats, partners check the lane, lay a rope flat together and step clear before anyone jumps.” This preserves the SHAPE.S3.2.7 equipment-handling review. Two shared rendering fixes are also needed: mark ~SHAPE.S1.2.2 and ~SHAPE.S1.2.5 as “used in a new setting, owned in kindergarten units 1 and 2 respectively,” and render cue-words from the frame's “Every later unit” entry and the two skill rows. The progression rows already give the right ownership and model.
+For the layer above: In frame.md:238 and the day 99 conduct note in days.csv, retain the paired mat carry and add “When a portable mat is unavailable, partners each hold one end of a still rope, carry it to the crossing spot on a shared signal, and lay it flat together.” This would still assess safe handling of shared equipment under S3.2.7 during practice. Day 100 carries the same observation. Until the owner authorizes an alternative, the conduct mark stays open wherever a mat cannot be borrowed.
 
 For the layers below: none.
 
 Checked:
 
-- Section 9.1 spans days 91 to 101. All 11 displayed rows matched the school day, kind, goal, codes and note in days.csv verbatim. The skill ids, retrieval entries, two end checks, one respond day and shorter path matched the ledger.
-- Followed the two grade 1 progression rows one hop through their prerequisites and handoffs. Checked the mid-year sample on days 123 and 124, returns in units 15 and 18, and all five named indicator paraphrases. No new cross-subject dependency or cultural activity appears.
-- Checked each teaching-day exit and each end item for its ask, evidence, key, fresh case and placement after instruction. Checked individual baseline and check marks, independent movement and communication access.
-- Checked soft surfaces, standing-only fallback, rope clearance, dry-land activity, weather, partner roles, injury guidance and privacy. Conduct remains open on the mat-free path.
-- Checked all PE unit fields, including bilingual family directions. Three groups of five per check day receive nine observation minutes: five children × 30 seconds plus 30 seconds changeover per group. The full session totals 30 minutes. The day 91 baseline takes 12 minutes for six groups. The conduct schedule covers 15 pairs during five practice days.
-- Initial unitplan.py output for s09.md reported outstanding writer prompts, missing Spanish and a missing goal map. The final run printed PASS for s09.md and no lines for u09 section files. The optional course DEFAULTS.md was absent.
+- Section 9.1 covers days 91 to 101. All six displayed cells on each of the 11 day-list rows match days.csv word for word. The two skills, codes by day, kind counts, end checks on 99 and 100, and response on 101 match. Retrieval falls on 91, 94 and 96. The shorter paths keep the closure watch on 98.
+- The baseline on day 91 and the two end-check groups use the same transfer cue. Solo watched tries lead to changed supports, a partner balance story and unaided performance after card withdrawal on day 98. The three shapes return on days 123 and 124, with response on 125. The circuit and rope handoffs lead to grade 2 units 15 and 18.
+- Day 94's ledger goal reads “Show jumping a still low rope and holding the landing with "jump, land, hold".” The unit assessment direction reads “Record the jump and the balance separately within one performance.” Checked the exits and teacher-judged items against their taught tasks, fresh settings, observable keys, meeting and missed examples, owner and error letters.
+- Day 91's six groups at two minutes each take 12 minutes. On each check day, five children at 30 seconds each plus 30 seconds to change groups equals three minutes. Three groups take nine of the 17 focus minutes. Setup, instant activity, warm-up, focus, cool-down and closure total 3 + 3 + 4 + 17 + 2 + 1 = 30 minutes. Three pairs on each of five retained practice days yield 30 individual conduct observations when a mat is available.
+- Checked the PE unit fields, the five named indicator IDs, picture and language supports, private growth marks, partner spacing, overhead clearance, dry surfaces, warm-weather water and shade, nurse-directed alternatives, body talk, both family notes and source status. This unit uses dry-land tasks and an original balance story. The external safety guidance is identified for the later safety read. No course DEFAULTS.md was present.
+- The generated facts view labels the two kindergarten-owned jump and balance codes as owned later, misses the frame's “Every later unit” cue-words entry and repeats a three-minute timing note without specifying “per group.” The frame, progression and ledger give the ownership, model and group timing used here.
+- The checker printed `PASS docs/courses/physical-education-grades-k-to-2/s09.md` before and after the edits. It printed no unit 9 section-file diagnostics.
 
 Not checked: section plans, days, items.
 
-The read found 9 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 2 and 3 now identify the frame's unit, teach the skill arc and carry it to the later checks.
-2. Field 4 now gives a prompt and immediate repair on each retrieval day.
-3. Field 5 now supplies the end tasks, observation criteria, examples and accessible response options.
-4. Field 5 now maps all eight teaching-day goals to separate practice and exit cases.
-5. Fields 6 and 7 now connect marking, error groups and day 101 practice within the allotted minutes.
-6. Fields 8 and 10 now give safe setups, access alternatives and source checks. Field 9's required English and Spanish active break is also filled.
+1. Lines 34 and 89 identify the safe landing surfaces and the hard-floor practice options.
+2. Lines 12, 39, 44, 58 and 70 make the two-foot takeoff explicit in teaching, the exit, both keys and error C.
+3. Line 12 identifies the kindergarten rope tries, grade 1 swing and grade 2 assessment.
+4. Line 3 distinguishes the band calendar from the grade 1 calendar and gives the course cadence.
 
 unitplan.py check: 0 failures on s09.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:physical-education-grades-k-to-2:9": {"docs/courses/physical-education-grades-k-to-2/s09.md": "c9fa09779fbe4710"}} -->
+
+<!-- read-hashes {"unit:physical-education-grades-k-to-2:9": {"docs/courses/physical-education-grades-k-to-2/s09.md": "cc4851300cc051b5"}} -->
