@@ -1,50 +1,44 @@
 STATUS: FAIL
 Line: unit library-and-research-skills-grades-6-to-8 8
 
-I read the Unit 8 plan and its rendered facts against the grade 8 frame, scope, day rows, progression and library planning requirements. The four day rows matched the ledger. The starter skeleton left the teaching cases and assessment blank. Seven of eight firm findings are fixed. The read still fails because the rendered plan tells a teacher that a standard already owned in grade 4 will first be owned after grade 8.
+I read Unit 8, “Compare and use fairly,” in full with its rendered facts, course frame, scope and sequence, day records, progression handoffs, and the library and unit-plan guidance. The independent comparison and fair use decision both measure the intended skills. The read found four faults in the assessment and response plans and one in the rendered standards. The four local fixes pass the unit-plan check. The rendered grade of ownership still contradicts the progression.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s08.md:17 (as-found rendered view, now line 15) | FIRM | Standard ownership | The generated field says AASL.VI.A.2 begins here and will be owned later. The Unit 8 frame row identifies it as review, and library.csv:40 assigns it to grade 4. | Render the carried code as “review, owned in grade 4 by g4-honest-use.” The unit now explains that ownership, but its prose cannot replace the generated line. |
-| s08.md:39 (as found) | FIRM | Assessment | Field 5 stopped at the absence of an in-unit assessment day. It gave no way to assess either owned standard at the assigned mid-year check. | Supply the unseen comparison and reuse decision for day 45 and the revised day 43 pair chart, with each child's initialed evidence, look-fors, sample responses, section owner and daily goal map. |
-| s08.md:10 (as found) | FIRM | Inquiry and handoffs | Fields 2 and 3 left no runnable search, comparison or reuse task, withdrawal schedule or explanation of what students bring forward. | Give the three-entry cases, model the reference and fair use moves, withdraw the card on day 43 and the strip before day 44, and connect the shared, credited page to named earlier and later work. |
-| s08.md:35 (as found) | FIRM | Retrieval | Day 42 named the two grade 7 skills but supplied neither prompt nor repair. | After the separate unit 7 response, retrieve one image citation and one class edit credit in five minutes, with a key, a sample miss and its repair for each. |
-| s08.md:51 (as found) | FIRM | Scoring and response | Fields 6 and 7 offered no diagnostic letters, feedback or way to schedule marking and response for 30 students. | Tie six errors to repair moves, give written feedback between days 43 and 44, score each student's evidence after day 45 and regroup on day 46. Budget marking and class time separately. |
-| s08.md:63 (as found) | FIRM | Sources and safety | The plan called for source sets but supplied no reference slips, source or voice record for the 1906 host, or adult response to unsafe material or a disclosure. | Provide the print sets, identify the speakers, trace historical claims to the dated document, and specify the closed search, privacy, disclosure and rights controls. |
-| s08.md:67 (as found) | FIRM | Family communication | Both language versions and the required swap or leave-out information were missing. | Give families the comparison and reuse steps, a home activity, the screen response and the two unclaimed ids in English and Spanish. |
-| s08.md:5 (as found) | FIRM | Calendar | The header said about one meeting a week. The scope places the 18 annual meetings about every two weeks and counts school days across three grades. | Name the unit and correct the header to grade 8 days 45 to 72, band school days 365 to 392, weeks 9 to 15, about every two weeks. |
+| s08.md:10 (rendered field 2); library.csv:40,72 | FIRM | Standard ownership | The generated label says honest use begins here and is assessed later. Grade 4 owns and assesses AASL.VI.A.2. Grade 8 reviews it while assessing AASL.VI.B.1. The authored sentence already gives the correct owner. | Render this carried code as “review of grade 4, g4-honest-use.” Determine the label from the owner of the unprefixed code and the grade of the current row. This fix needs the shared renderer. |
+| s08.md:39 as read | FIRM | Scored chart | The Fern Falls chart repeated the three explanations from the modeled Ledge Falls chart in the same order: whole fall, first drop, older whole-fall estimate. A student could transfer those labels without checking the last reference. | Keep the same host question and three entries. Put the older estimate beside Ash on Map 2 and key the discrepancy to the fall the map actually labels. |
+| s08.md:89 as read | FIRM | Short-period check | The five-minute version supplied the prediction and selected the two trials. A student could earn credit for an update without making a prediction or identifying the relevant findings. | Keep the four slips sealed until students predict. Budget one minute to predict, one to mark and three to update with evidence. |
+| s08.md:49,87 as read | FIRM | Respond day | The only supplied fresh try tested a prediction and update. It could not show whether a student repaired a missed comparison, reuse decision or views step. E/F were retrieval errors from day 42. | Give one fresh case matched to the scored step, with references or use details and a key. Route students from the teacher's records for days 40 and 45. Repair E/F at retrieval. |
+| s08.md:20,35,47 as read | FIRM | Leave-out path | The check directions unconditionally included unit 7 on day 45 and unit 8 on days 45 and 53. The scope requires checks to drop a left-out unit's items. | State which check parts remain in each case, keep the grade 7 retrievals when unit 7 is skipped, and use invented or public domain images on day 52 when unit 8 is skipped. |
+| s08.md:103,105 as read | SOFT | Family wording | Both languages describe the market factor as sales. A family may overlook licensing when a maker charges for permission to reproduce an image. | At the next family-note edit, use “sales or licensing” and “las ventas o las licencias de uso.” |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 5 FIRM, 1 SOFT.
 
-For the layer above: Correct the shared unit-facts renderer, scripts/unit_skeleton.py:1769. For a carried library id, look up its owning progression row and compare its grade with the unit's grade before choosing “review” or “begun here.” For Unit 8 the owner is g4-honest-use. The progression, frame, scope and days.csv already agree. Re-render and reread the line after the shared fix.
+For the layer above: Correct the shared rendering of ~AASL.VI.A.2 to “review of grade 4, g4-honest-use.” The progression, frame, scope and days.csv already record the correct ownership.
 
 For the layers below: none.
 
 Late leans
 
-- g8-fair-use-basics / ela:e8-self-generated-research, (d) stands as written. Day 42 teaches the four questions on invented uses and retrieves citation from library unit 5. Days 43 and 44 can use the waterfall packet even if the English language arts project has yet to reach the relevant lesson.
+- g8-fair-use-basics → ela:e8-self-generated-research, (d) stands as written. Day 42 teaches the four questions and retrieves grade 7 citation before the ELA row begins in reference week 14. Day 43 can use the printed waterfall set if the class has yet to start the 1906 research.
 
 Checked:
 
-- Compared the four complete day-list rows word for word with the CSV. Checked section 8.1, kinds, per-day skills and codes, the day 42 retrieval, day 45 check, day 46 response and day 53 return.
-- Read the two grade 8 rows and their grade 7 and 9 handoffs. Checked the three named AASL phrases, the grade 4 ownership, the library standard, lens, approach and unit fields. This course has no DEFAULTS.md.
-- Worked the comparison and fair use cases against their references and criteria. Checked private individual evidence on the pair chart, fresh independent cases, the card and strip withdrawal, accessible response options, the audience and the after-share self-check.
-- Checked 45-minute pacing for 30. Day 42 uses 5 + 5 + 12 + 3 + 8 + 6 = 39 working minutes. Day 45 needs 15 minutes per unit 8 task, 8 for unit 7 and 6 for handling materials, totaling 44. Marking takes an estimated 30 × 4 = 120 minutes after class.
-- Checked the US Copyright Office's fixation, public-domain and fair use guidance and the cited pages of the June 4, 1906 House document. The source record distinguishes official observations from workers' own accounts.
-- Initial unitplan.py check named s08.md rendered lines 26, 27, 28, 29, 32 and 33 for writer markers (15 more summarized), line 108 for the missing Spanish note, and field 5 for the absent goal map. Final output: PASS docs/courses/library-and-research-skills-grades-6-to-8/s08.md. No u08 section diagnostic appeared.
+- Verified the four day-list rows word for word against days.csv, including kinds, school days, codes, goals and notes. Confirmed section 8.1, the two retrievals on day 42, the absence of a readiness check, the day 45 sitting and the day 53 sample. Compared the named AASL phrases and the grade 7 and grade 9 handoffs. The course has no DEFAULTS.md.
+- Followed the printed and optional host paths from question and search terms through source judgments, credit, sharing and reflection. The full card leaves on day 43. Its one-line fair use strip leaves before day 44. Checked individual evidence on the pair chart, written feedback, revision, sample answers and the independent cases.
+- The day 45 goal in days.csv requires “an expectation, four findings marked for which test it, and an honest update on a short new set.” The shorter path in the scope says “Nothing assessed or owned is cut.” Day 46 requires that “each student revises the item and makes one fresh try.” These requirements govern both versions of the check and its follow-up.
+- For 30 students, 15 pairs share in five simultaneous groups of three pairs, at four minutes per pair. Day 45 uses 15 + 15 + 8 + 6 = 44 of 45 minutes. The shortened sitting uses 2 + 14 + 14 + 5 = 35 working minutes. Day 46 uses 5 + 12 + 12 + 10 = 39 working minutes. The teacher budgets 15 minutes between sessions for chart feedback and 4 × 30 = 120 minutes after the check for marking.
+- Checked the invented makers and the official voices on the 1906 slips. Roosevelt asks Congress for inspection on page 1. The investigators describe lighting and ventilation on page 4. Verified fixation and the four fair use factors against the cited guidance. [1906 House document](https://www.govinfo.gov/content/pkg/SERIALSET-04990_00_00-110-0873-0000/pdf/SERIALSET-04990_00_00-110-0873-0000.pdf), [What Is Copyright?](https://www.copyright.gov/what-is-copyright/), [Fair Use Index](https://www.copyright.gov/fair-use/).
+- Checked the print alternative, teacher-checked device path, stop rule, adult response, privacy and account rules, disclosure steps, private correction of copying, host sensitivity notes, rights-read coverage, and English and Spanish family notes. The course checker printed PASS for s08.md and no line naming a unit 8 section file.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now gives section 8.1's assessment cases, keys, error examples, rubric and goal map.
-2. Fields 2 and 3 now teach the inquiry on the host or stand-alone set and give the card withdrawal, sharing and handoffs.
-3. Field 4 now supplies both day 42 retrievals and their repairs.
-4. Fields 6 and 7 now give error groups, feedback, marking time and the day 46 response.
-5. Fields 8 and 10 now supply the print materials, sources, voices and safety directions.
-6. Field 9 now gives both family notes and the leave-out ids.
-7. The header now gives the frame's title, cadence and labeled calendar spans.
+1. Field 5, item 1 now requires tracing the map figure to the correct waterfall.
+2. Field 7 retains all three parts of the unit 7 sample in five minutes.
+3. Fields 5 and 7 supply and assign a fresh try for each missed assessed step.
+4. Field 5 now applies the scope's leave-out directions to both checks.
 
-unitplan.py check: 0 failures on s08.md. Result after fixes: FAIL. The generated ownership line remains wrong.
-
-<!-- read-hashes {"unit:library-and-research-skills-grades-6-to-8:8": {"docs/courses/library-and-research-skills-grades-6-to-8/s08.md": "c4832114b4e26b53"}} -->
+unitplan.py check: 0 failures on s08.md. Result after fixes: FAIL. Field 2's generated ownership label remains incorrect.
+<!-- read-hashes {"unit:library-and-research-skills-grades-6-to-8:8": {"docs/courses/library-and-research-skills-grades-6-to-8/s08.md": "9ea5ce206d4c0b1f"}} -->
