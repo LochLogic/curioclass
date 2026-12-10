@@ -1,50 +1,43 @@
 STATUS: FAIL
 Line: unit physical-education-grades-3-to-5 2
 
-The cold read covered the written and rendered Unit 2 plan, its frame and scope, the eleven day rows, the placed progression skills and their immediate handoffs, the six named standards, and the PE planning guidance. As found, the day list was accurate, but the file was a starter. A teacher could see what students were due to learn without having tasks to give or evidence to mark. The written plan now supplies those parts and passes the unit check. One generated statement still assigns the safety outcome to the wrong unit. Locations below refer to the file as found unless marked “rendered.”
+I read the Unit 2 plan, "Throw, roll, catch," with its rendered facts against the frame, scope and sequence, day rows, linked movement skills and PE guidance. As found, the plan could send a child with accurate form but poor aim to two opposite practice distances. Its shorter-period check and the bounce task in a sock-only room also needed workable instructions. Five findings were fixed in the plan. The rendered standards still give the wrong owner for the day 20 conduct check.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s02.md:18 (rendered) and s02.md:47 (written) | FIRM | Standard ownership | Field 2 says ~SHAPE.S3.5.4 is begun here and owned later. The original day 20 item says the same. The scope names grade 3 unit 1 as owner, and day 20 calls it a review. | The written item now samples the unit 1 behavior. In the shared facts renderer, use the earlier owner and day note to label this code “review from unit 1.” Keep the day 18 pass to a stepping partner labeled “begun toward” grade 4. The rendered fault remains. |
-| s02.md:79 | FIRM | Safe participation | The day list names one throwing direction and a fetch signal, but the plan provides no way to arrange partner feeds, clear the return path or replace an unsafe or medically restricted task. | Teach the stop/fetch routine before sending. Offset partners facing the same end, clear flight and rebound paths, provide accessible and weather alternatives, and leave unobserved movement marks open. |
-| s02.md:45 | FIRM | Assessment evidence | All item cells are placeholders. A teacher cannot mark the four motor performances separately, compare the throw to baseline, or distinguish recalling a cue from seeing it in a partner's try. | Supply five-attempt throw and catch records, separate roll and underhand marks, one conduct observation and two independent knowledge prompts. Give each item a look-for, meeting and missing examples, and its section owner. |
-| s02.md:75 | FIRM | Assessment time | No rotation allocates one teacher's time. The overhand and catch tasks alone require 30 × (5 + 5) = 300 observed attempts across the two days, before the other tasks. | Put five groups of five through the four-minute rotation on day 20 and the sixth on day 21. Reserve a further 6 × 3 minutes on day 21 for every child's roll, underhand send and observed partner throw. Budget marking and changes of group. |
-| s02.md:10 | FIRM | Skill progression and handoff | The question, first watched tries, cue practice, withdrawal, limits and later uses are writer instructions. A teacher has no sequence for getting from the grade 2 pattern to independent grade 3 use. | Model and watch the first skill tries on days 12 to 14, follow with stations and the day 18 pair game, and withdraw the card on day 19. Name the later retrievals and course checks. |
-| s02.md:35 | FIRM | Retrieval | The two scheduled openers have no prompts, evidence of a miss or repair. | Retrieve the overhand throw and bounce catch on day 12 and movement description on day 16. Give a cue-specific retry in the five-minute opener. |
-| s02.md:61 | FIRM | Teaching-day evidence | There are no exit tasks for days 12 to 19. In particular, the teacher has no roll task or look-for for the named groups on day 19. | Supply eight goal-map rows with one fresh performance or response, the look-for and two examples. Watch a roll to a newly placed target on day 19. |
-| s02.md:67 | FIRM | Response | The error register is blank and day 22 has no usable link from a teacher mark to the child's next practice. | Use letters A to G for distinct errors, connect each to a new practice task and provide the extension and one-child path. |
-| s02.md:83 | FIRM | Family note | Both language versions of the required home activity are missing. | Give families the short rolled-sock target activity in English and Spanish. |
-| s02.md:87 | FIRM | Sources and required reads | The flying-object safety read required by the frame is missing from field 10. There is no source or rights account for the movement tasks. | Identify the original tasks, the progression cues and the cues supplied from memory. Name the frame's two safety guides and the hazards and adaptations still to check. |
-| s02.md:1 | SOFT | Title | “Unit 2: Unit 2” does not tell a teacher which plan is open. | At the next title edit, use “Unit 2: Throw, roll, catch” from the scope. |
+| s02.md:8, rendered field 2 | FIRM | Standard ownership | The generated entry calls ~SHAPE.S3.5.4 “begun here” and says it is owned later. The scope assigns it to grade 3 unit 1 at line 109. Day 20 explicitly reviews it. | Render “review of grade 3 unit 1” for this entry. Keep “begun here” for ~SHAPE.S1.5.17. |
+| s02.md:48 and 101 | FIRM | Skill scoring and response | Item 1 looked for cues only on hits. A child who used all three cues but hit twice qualified for both nearer practice and the farther extension. | Record form on all five tries and count hits with all three cues. Give nearer aim practice for two such hits and reserve the extension for a child who meets the cues and target criterion. |
+| s02.md:64, field 5 | FIRM | Short-period assessment | Each original check used 35 minutes. At the scope's 25-minute minimum, the two schedules required 70 minutes in a 50-minute window. Even the original 20-minute rotation and four-minute conduct watch on day 20 left only one minute for the rest of class. | Observe conduct during opening practice. Keep five four-minute skill visits on day 20. On day 21 allow six 160-second visits and four minutes for the remaining throws and catches. |
+| s02.md:109 | FIRM | Equipment | The sock-only route offered nothing that reliably rebounds for the day 12 retrieval or day 13 bounce catch. A child could miss the feed even with sound catching form. | Share a soft ball that rebounds. With socks alone, use a low rising toss for practice and return to the bounce with a suitable ball. |
+| s02.md:12 and 17 | FIRM | First teaching | Field 2 introduced the four movement words on days 15 to 17. The day 12 ledger note places all four with the hook and baseline. | Show the four words on day 12 and use them for partner feedback on days 15 to 17. |
+| s02.md:1 and 5 | FIRM | Header facts | The title repeated “Unit 2” in place of the frame's title. The header gave about two meetings a week, while scope lines 47 to 52 use 2.5 for the stated weeks. | Use “Throw, roll, catch” and the course average of 2.5 sessions a week. |
+| s02.md:58 | SOFT | Underhand example | Item 5's look-for specifies the opposite-foot step. Its meeting example describes only the bag's flight off the swing. | Show a right-handed thrower stepping left and swinging the bag into the hoop. |
+| s02.md:77 | SOFT | Closure example | The day 19 prompt includes direction toward the target. Its meeting example describes a straight roll without identifying its direction. | Use “Releases near the floor and rolls straight toward the new target.” |
 
-Counts: 10 FIRM, 1 SOFT.
+Counts: 6 FIRM, 2 SOFT.
 
-For the layer above: In the shared unit-plan renderer, render ~SHAPE.S3.5.4 as “review from unit 1” for this unit. The frame, day 20 row and progression ownership need no change. Separately, change “Only Fluency days” in scope-and-sequence.md:456 to “Fluency days first, then the Application days named below.” This reconciles the sentence with its own day 18 entry and the frame's shorter-path rule.
+For the layer above: The lead should correct the shared unit-facts rendering for reviewed standards. For Unit 2, render ~SHAPE.S3.5.4 as “review of grade 3 unit 1” and ~SHAPE.S1.5.17 as preparation for grade 4 unit 10. The frame, scope, progression and day 20 ledger already distinguish those uses.
 
-For the layers below: none.
+For the layers below: none
 
 Checked:
 
-- Section 2.1, course days 12 to 22, school days 24 to 44, weeks 5 to 9, kinds, goals, skills, codes and assessment days. Compared all six stored day-list cells on each of the eleven rows to days.csv. All matched.
-- Both owned progression skills, three prerequisite skills, five direct handoffs, retrieval on days 12 and 16, the stepping-partner limit, short paths, and the grade 3 mid-year and year-end checks. Neither owned row names a cross-subject lean. No course DEFAULTS.md is present.
-- Six SHAPE ids against their own-words lines. Read the subject standard, lens, approach and unit fields. Checked first watched tries, private baseline, partner practice, card withdrawal, independent cases, answer examples and access. No named cultural game, sport origin or water activity requires a source check.
-- One teacher and 30 children. Day 20 totals 5 + 4 + 20 + 3 + 3 = 35 minutes. Day 21 totals 5 + 2 + 4 + 18 + 3 + 3 = 35. Each three-minute visit on day 21 allots 5 × 25 seconds plus 55 seconds for retrieval, recording and transition. Knowledge marking takes another 15 minutes after class. These are plan timings and have not been classroom-tested.
-- Initial unitplan.py output for s02.md reported the TODO lines at rendered lines 29, 30, 31, 32, 35 and 36 (plus 22 more), the missing Spanish note at line 128 and a missing goal map. The final check printed `PASS docs/courses/physical-education-grades-3-to-5/s02.md`. It named no Unit 2 section file.
+- Compared all 11 printed day rows word for word with days.csv. Checked section 2.1, day kinds, skills and codes, retrieval on days 12 and 16, the two assessment days, day 22 response, the shorter paths and the grade 3 course checks.
+- Traced both owned skills through three prerequisite rows and five grade 4 handoffs. Checked all six named indicators, the partner game, the day 12 baseline and withdrawal of the cue card on day 19.
+- Read each exit, both retrieval prompts, all seven assessment items, their examples, cue marks and responses. Checked both schedules for 30 children. In the short day 21 visit, 40 seconds for recall + five children at 18 seconds + 30 seconds to finish and change = 160 seconds.
+- Checked one-way sending, signal to fetch, rebound space, partner choice, privacy, access, injury roles, heat and wet-weather arrangements, the small-room and no-object versions, the bilingual family note and the named sources. Timing remains a paper calculation. No named cultural game or dance is used.
+- Re-rendered field 2 after the edits. The ownership error persists above the correct unit prose. The course check reported no section-file lines. The course has no DEFAULTS.md.
 
 Not checked: section plans, days, items.
 
-The read found 10 FIRM. Fixed in the unit plan and re-checked:
+The read found 6 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 8 now gives a safe throwing setup and access options.
-2. Field 5 now gives the motor, knowledge and conduct items, including the correct written label for the conduct review.
-3. Field 7 budgets all assessment turns and the teacher's marking.
-4. Fields 2 and 3 now connect watched practice, withdrawal, limits and later checks.
-5. Field 4 now gives both retrieval prompts and repairs.
-6. Field 5 now gives eight teaching-day exits with evidence.
-7. Fields 6 and 7 now link each recorded error to day 22 practice.
-8. Field 9 now gives both family notes.
-9. Field 10 now names sources and the prepublication safety and sensitivity work.
+1. Fields 5 and 7 now record form on misses and distinguish nearer aim practice from the farther-target extension.
+2. Field 5 now fits both check days into 25-minute periods and keeps every child's skill, knowledge and conduct evidence. Field 7 gives time for spoken or demonstrated recall in the regular period.
+3. Field 8 now distinguishes low-toss practice with a sock from a bounce catch with a rebounding ball.
+4. Field 2 now introduces the four movement words on day 12.
+5. The header now uses the course title for this unit and the scope's meeting frequency.
 
-unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL. Nine FIRM were fixed. The shared renderer still reports the wrong owner for the day 20 conduct review.
+unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL. The generated ownership entry remains open.
 
-<!-- read-hashes {"unit:physical-education-grades-3-to-5:2": {"docs/courses/physical-education-grades-3-to-5/s02.md": "4dc8146f5b06ab36"}} -->
+<!-- read-hashes {"unit:physical-education-grades-3-to-5:2": {"docs/courses/physical-education-grades-3-to-5/s02.md": "a90293899f2e27a4"}} -->
