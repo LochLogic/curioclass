@@ -431,7 +431,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   <div id="p-dash" role="tabpanel" aria-labelledby="tab-dash" style="display:none">
   <section class="site" id="site" aria-label="Curio Class, built so far">
     <div class="shead"><div><h2>Curio Class, built so far</h2><p class="sub" id="ssub">Loading the plan…</p></div>
-      <div class="seg" role="group" aria-label="Count" id="sscope"><button data-sc="core" aria-pressed="true">The 52 core courses</button><button data-sc="all" aria-pressed="false">Every course</button></div></div>
+      <div class="seg" role="group" aria-label="Count" id="sscope"><button data-sc="all" aria-pressed="true">Every course</button><button data-sc="core" aria-pressed="false">The 52 core courses</button></div></div>
     <div class="hero"><div class="ring" id="sring"></div><div class="lad" id="slad"></div></div>
     <div><h3 class="sh3">Pace <span id="spsub"></span></h3><div class="pace" id="space"></div></div>
   </section>
@@ -795,8 +795,9 @@ const Folds = (() => {
   }
   // ---- the whole site at a glance (2026-11-25): hero ring and layer ladder, pace, course map, health. All of it comes
   // from the same stats/plan export (scripts/plan_flow.py): courses (k), section splits (secs), health and history.
-  let scope = 'core', cmSub = 'core', openK = null;
-  try { scope = localStorage.getItem('rd-scope') || 'core'; cmSub = localStorage.getItem('rd-cmsub') || 'core'; } catch {}
+  // every course is the default (2026-12-10, Lemay: the top is the whole site's status); a new key so an old pick of core resets
+  let scope = 'all', cmSub = 'core', openK = null;
+  try { scope = localStorage.getItem('rd-scope2') || 'all'; cmSub = localStorage.getItem('rd-cmsub') || 'core'; } catch {}
   const C0 = () => ({n: 0, d: 0, a: 0, e: 0, w: 0, f: 0, c: 0});
   const addS = addState;
   const pctS = (a, b) => { const p = b ? 100 * a / b : 0; return p <= 0 ? '0%' : p < 1 ? '<1%' : p < 10 ? p.toFixed(1).replace(/\.0$/, '') + '%' : Math.round(p) + '%'; };
@@ -826,9 +827,9 @@ const Folds = (() => {
   }
   function layersOf(ix, core) {
     const L = [], keep = f => !core || !f;
-    const byPre = (pre, label, sub) => { const c = C0(); for (const id in ix.nodes) if (id.startsWith(pre) && keep(ix.faintN[id])) addS(c, ix.nodes[id]); L.push({label, sub, c}); };
+    const byPre = (pre, label, sub) => { const c = C0(); for (const id in ix.nodes) if ((pre instanceof RegExp ? pre.test(id) : id.startsWith(pre)) && keep(ix.faintN[id])) addS(c, ix.nodes[id]); L.push({label, sub, c}); };
     const byRows = (rows, label, sub) => { const c = C0(); let est = false; for (const r of rows) { if (!keep(r.faint)) continue; if (r.est) est = true; for (const s of unrle(r.rle)) addS(c, s); } L.push({label, sub, c, est}); };
-    byPre('prog:', 'Progressions', 'what each grade owns');
+    byPre(/^prog(band)?:/, 'Progressions', 'what each grade owns');   // progband: is a band cell outside the core
     byPre('frame:', 'Course frames', 'the shape of each course');
     byPre('ss:', 'Scopes and sequences', 'the units in order');
     byRows(Object.values(ix.units), 'Unit plans', 'one per unit');
@@ -869,13 +870,13 @@ const Folds = (() => {
     }
     const live = L.filter(x => x.c.a).map(x => `${nf(x.c.a)} ${x.label.toLowerCase()}`);
     const gate = Object.keys(ix.nodes).filter(id => /^gate/.test(id) && !ix.faintN[id]).find(id => ix.nodes[id] !== 'd');
-    $('ssub').textContent = `${nf(T.d)} of ${nf(T.n)} pieces done across ${core ? 'the 52 core courses (math, English language arts, science and social studies)' : 'all ' + nC + ' courses, the other subjects estimated until their frames are written'}. `
+    $('ssub').textContent = `${nf(T.d)} of ${nf(T.n)} pieces done across ${core ? 'the 52 core courses (math, English language arts, science and social studies)' : 'all ' + nC + ' courses (counts marked about are estimates until a course sets them)'}. `
       + (live.length ? 'Under way now: ' + live.join(', ') + '. ' : '') + (gate ? 'Next gate: ' + ix.lab[gate] + '.' : '');
     paceRender(d.history || []);
     cmapRender(ix);
     healthRender(d.health || {}, d.later || []);
   }
-  document.querySelectorAll('[data-sc]').forEach(b => b.onclick = () => { scope = b.dataset.sc; try { localStorage.setItem('rd-scope', scope); } catch {} siteRender(); });
+  document.querySelectorAll('[data-sc]').forEach(b => b.onclick = () => { scope = b.dataset.sc; try { localStorage.setItem('rd-scope2', scope); } catch {} siteRender(); });
   // pace: how many unit plans, section plans and days have been added, from the date each file first came into git
   function paceRender(h) {
     const box = $('space'); box.replaceChildren(); if (!h.length) { $('spsub').textContent = ''; return; }
