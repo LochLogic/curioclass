@@ -69,7 +69,14 @@ def rows_of(path):
 
 
 def ids(s):
-    return [x.strip() for x in re.split(r'[;,]', s or '') if x.strip()]
+    # CTE Career Clusters names hold commas ("Teaching, Training & Facilitation"): keep such a code whole
+    out = []
+    for part in (s or '').split(';'):
+        if part.strip().lstrip('~').startswith('CTE.Career Clusters.'):
+            out.append(part.strip())
+        else:
+            out += [x.strip() for x in part.split(',') if x.strip()]
+    return out
 
 
 def day_nums(s):
