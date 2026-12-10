@@ -8,6 +8,11 @@ const r2key = p => p.replace(/^topics\//, 'modules/');
 // whole curriculum costs the static-asset limit nothing. The page asks for them with ?v=<build hash>: that exact URL
 // never changes, so it caches for a year; without ?v= they cache for five minutes.
 const DOCS = /^\/(front-office\/docs\/[a-z0-9-]+\/[a-z0-9-]+\.json)$/;
+// The work board (/ops, unlisted) lives in the bucket under ops/: .github/workflows/ops.yml rebuilds it on every push to
+// main without waiting for the site build (2026-12-10, Lemay). Never cached. A path R2 lacks falls back to the assets.
+const OPS = /^\/(ops\/(?:[a-z0-9-]+\/)*(?:[a-z0-9-]+\.(?:html|json|css|js|svg))?)$/;
+const OPS_TYPES = {html: 'text/html; charset=utf-8', json: 'application/json; charset=utf-8', css: 'text/css; charset=utf-8',
+  js: 'text/javascript; charset=utf-8', svg: 'image/svg+xml'};
 
 export default {
   async fetch(request, env, ctx) {
@@ -15,6 +20,16 @@ export default {
     let path;
     try { path = decodeURIComponent(url.pathname); } catch { path = url.pathname; }
     if (path === '/api/message') return message(request, env);
+    if (/^\/ops(?:\/[a-z0-9-]+)*$/.test(path)) return Response.redirect(url.origin + path + '/' + url.search, 301);
+    const o = OPS.exec(path);
+    if (o && ['GET', 'HEAD'].includes(request.method)) {
+      const key = o[1].endsWith('/') ? o[1] + 'index.html' : o[1];
+      const obj = await env.MEDIA.get(key);
+      if (!obj) return env.ASSETS.fetch(request);
+      const headers = new Headers({'content-type': OPS_TYPES[key.split('.').pop()] || 'application/octet-stream',
+        'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', etag: obj.httpEtag});
+      return new Response(request.method === 'HEAD' ? null : obj.body, { headers });
+    }
     const m = MEDIA.exec(path), d = DOCS.exec(path);
     if (!(m || d) || !['GET', 'HEAD'].includes(request.method)) return env.ASSETS.fetch(request);
 

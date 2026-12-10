@@ -20,6 +20,8 @@ States, in workflow order (the Desk colors each; stamp.STRICT is on since 2026-1
 Work in flight after a failed read (2026-12-02, stamp.work()), parts of f in workflow order:
   f  read failed, not triaged yet    t  triaged, fix to come    p  fix PR open    r  fix merged, waiting for a re-read
   q  (an Arts and Music chain node, 2026-12-03) a contributor's read passed, waiting for the trusted final read
+  h  (a chain node, 2026-12-10) a contributor's read passed, but the chain holds its layer (queued behind the grade
+     below, or blocked under a layer above); its bubble says what it waits for (stamp.held())
 A unit plan, frame, scope and sequence, progression grade or day is d only while its stamp holds (scripts/stamp.py),
 else w or c. A section is d only with a recorded key pass (keyread.py status), f when its unit's latest key read
 failed, c when items changed since a pass, w when its plan data is in but no pass is on record.
@@ -152,7 +154,7 @@ stage('pre', '1. Pre-work', 'Once per subject: the standard in our own words, th
 # Arts and Music), else the course's grade or band, green once every grade in it holds its stamp. A subject whose
 # courses name no rows keeps one cell for the whole progression.
 _ROWS = {r['id']: r.get('rows') or '' for r in csv.DictReader(io.open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8'))}
-WORST = 'ftprcwq'
+WORST = 'ftprcwqh'
 def agg(ls):
     """One cell for several: green only when all are, else the most urgent state among them."""
     if ls and all(x == 'd' for x in ls): return 'd'
@@ -565,6 +567,10 @@ for n_ in stamp.latest():
     w_ = stamp.work_info(n_)
     if w_:
         work[n_] = [REPO_ + w_[0], [REPO_ + w_[1][0], w_[1][1]] if w_[1] else None, list(w_[2]) if w_[2] else None]
+# the bubble of a node the chain holds (h): what it waits for
+for n_, why_ in stamp.held().items():
+    if n_ in stamp.latest() and stamp._letter(n_) == 'h':
+        found[n_] = ['Held by the chain', why_]
 REPO = 'https://github.com/LochLogic/curioclass/blob/main/'
 flinks = {n_: [v_[0], REPO + v_[1].replace(os.sep, '/')] for n_, v_ in flinks.items()}
 out = dict(names=names, links=flinks, at=datetime.datetime.now().isoformat(timespec='minutes'), bands=bands, later=later, health=health, history=history, work=work, about=ABOUT, info=info, found=found,

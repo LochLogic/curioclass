@@ -57,7 +57,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
 - **Science K, the go-live pilot:** open are the K and 1 progression re-reads and the picture art (manifest
   data/art/science-kindergarten/manifest.csv, 369 pictures; none on main yet). **Science grade 2:** three drawn cards
   for a blind read (issue #353, `outside-ok`).
-- **Work board:** curioclass.org/ops, rebuilt from main on every deploy (scripts/ops_board.py, noindex, unlisted).
+- **Work board:** curioclass.org/ops, rebuilt from main on every push by .github/workflows/ops.yml (scripts/ops_board.py to R2, served by worker/index.js; noindex, unlisted), not by the site deploy. Hatched blue cells (h) are Codex-read but held by the chain; the bubble says which grade or layer they wait for.
 - **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
 - **Funding outreach** is active: [funding/OUTREACH-PLAN.md](funding/OUTREACH-PLAN.md), Part 6. Cory sends everything.
 - **Parked:** later.csv, open rows. Older paused work is described in the history files.
