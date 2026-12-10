@@ -14,7 +14,7 @@
 DA:Cr1.1.Ka	Move in response to music, pictures, objects, or other starting points.
 DA:Cr1.1.Kb	Try new ways to travel and stay in place, changing one dance element.
 DA:Cr1.1.1a	Try moves sparked by a starting point and name what inspired them.
-DA:Cr1.1.1b	Experiment with travelling and in-place moves by changing dance elements.
+DA:Cr1.1.1b	Experiment with traveling and in-place moves by changing dance elements.
 DA:Cr1.1.2a	Try moves sparked by a starting point, then suggest more places for ideas.
 DA:Cr1.1.2b	Link several different moves together while changing a dance element.
 DA:Cr1.1.3a	Try moves inspired by starting points you picked yourself.
@@ -119,13 +119,13 @@ DA:Pr4.1.IIc	Initiate phrases with energy, vary dynamics along them, and transit
 DA:Pr4.1.IIIa	Use the fullest spatial range, shifting focus inward and outward and relating to audience.
 DA:Pr4.1.IIIb	Shape timing for interest, show complex phrasing with or without music, layer several rhythms.
 DA:Pr4.1.IIIc	Adjust dynamics across a broad range to express intent and project to the audience.
-DA:Pr5.1.Ka	Perform matching-side and crossing moves, shapes, and body patterns, travelling or staying put.
+DA:Pr5.1.Ka	Perform matching-side and crossing moves, shapes, and body patterns, traveling or staying put.
 DA:Pr5.1.Kb	Move safely in shared space, starting and stopping on cue, keeping your own space.
 DA:Pr5.1.Kc	Relate body parts to each other in movement, and repeat movements on request.
 DA:Pr5.1.1a	Show many ways to travel and stay still, with varied shapes, patterns, directions.
 DA:Pr5.1.1b	Move safely in varied group activities and formations, keeping your own space.
 DA:Pr5.1.1c	Change movements and group layouts when asked.
-DA:Pr5.1.2a	Perform travelling and in-place moves, body patterning, and sequences that travel by varied pathways.
+DA:Pr5.1.2a	Perform traveling and in-place moves, body patterning, and sequences that travel by varied pathways.
 DA:Pr5.1.2b	Move safely in different group formations and spatial relationships, sharing and keeping personal space.
 DA:Pr5.1.2c	Repeat movements, staying aware of others, and adjust moves or position on request.
 DA:Pr5.1.3a	Copy shapes, qualities, and patterns in a sequence, keeping your body aligned and strong.
