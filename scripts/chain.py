@@ -395,7 +395,7 @@ def final_ready(nodes):
 def reset():
     global _green, _parents
     _green, _parents = {}, {}
-    stamp._latest = None
+    stamp._latest = stamp._held = None
 
 
 @contextlib.contextmanager
