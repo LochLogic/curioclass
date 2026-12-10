@@ -20,6 +20,7 @@ refuses it). Use `python -X utf8` for every script.
   Skip unit_skeleton.py: the runner has already written each starter sNN.md and unit-skeletons/sNN.md for you.
 - If any other project script fails with WinError 5 while starting a child process, that is the same sandbox limit,
   not a denial: name the command in your last message and carry on with the rest of the job without it.
+- Write links plain, with no tracking or referral parameters (no `?oai_link_source=`, no `utm_`).
 - Only if the sandbox or the system refuses a command for permission or access in some other way (not a long-command
   refusal or the child-process limit above), do not work around it: say so in your last message with the exact
   command and error, and stop.
