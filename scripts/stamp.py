@@ -167,21 +167,27 @@ def rows():
 _latest = None
 
 
+def live_rows():
+    """Every stamp row in order, less merge replays: a row that repeats an earlier one word for word after the node was
+    read on other text (git's union merge of stamps.csv re-adds a branch's old rows after newer ones, 2026-12-10). A
+    replay records nothing new, so it never counts as a node's latest or last full read."""
+    out, first, hist = [], {}, {}
+    for i, r in enumerate(rows()):
+        k = tuple(r.get(c) or '' for c in COLS)
+        h = hist.setdefault(r['node'], [])
+        if k in first and any(j > first[k] and x != r['hashes'] for j, x in h):
+            continue
+        first.setdefault(k, i)
+        h.append((i, r['hashes']))
+        out.append(r)
+    return out
+
+
 def latest():
     global _latest, _by_key
     if _latest is None:
         _latest, _by_key = {}, None
-        first, hist = {}, {}
-        for i, r in enumerate(rows()):
-            # A row that repeats an earlier one word for word, after the node was read on other text, is a merge
-            # replay (git's union merge of stamps.csv re-adds a branch's old rows after newer ones, 2026-12-10). It
-            # records nothing new, so it never becomes the node's latest row.
-            k = tuple(r.get(c) or '' for c in COLS)
-            h = hist.setdefault(r['node'], [])
-            if k in first and any(j > first[k] and x != r['hashes'] for j, x in h):
-                continue
-            first.setdefault(k, i)
-            h.append((i, r['hashes']))
+        for r in live_rows():
             _latest[r['node']] = r
     return _latest
 
