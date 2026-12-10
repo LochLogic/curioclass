@@ -1,53 +1,51 @@
-STATUS: FAIL
+STATUS: PASS
 Line: unit english-language-development-grades-k-to-2 5
 
-I read s05.md in full with its rendered facts, the governing frame and scope, the 22 day rows, and the kindergarten progression rows and their grade 1 handoffs. As found, the starter had the calendar and day list, but a teacher had no retrieval prompts, assessment items, or plan for withdrawing language support. Seven hard faults were repaired in s05.md. One remains in the governing ledger: the copied schedule assigns the day 129 vote-language self-check to Social Studies Inform and omits SI Argue from the vote practice on two more days. The table gives the original line numbers for findings in the starter.
+I read Helpers and work, its rendered facts and its kindergarten course and progression requirements. The first read found six FIRM faults in the independent practice, assessment directions and error register. All six were fixed and rechecked. The day list, section ownership, handoffs and check schedule agreed with the course data.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| days.csv:130, 131, 133 (s05.md:107, 108, 110 as found) | FIRM | Day-to-skill alignment | Day 129 asks what “because” does in a vote turn and how the child's own turn measures up. Its only skill and code describe informing about social studies content. Days 130 and 132 also explicitly require a vote turn and omit its skill and code. | Recode day 129 to kindergarten SI Argue. Add SI Argue alongside SS Inform on days 130 and 132, then refresh the copied rows. Exact cells below. |
-| s05.md:39–56 | FIRM | End-of-unit assessment | Both check days contained placeholders. There was no heard text, picture key, talk or writing prompt, or way to judge a child's response at any entry point. | Supply a two-clue listening choice, an independent helper page, a helper description, and a reasoned vote. Give the second group fresh scenes, with look-fors, meeting and missing samples, and accommodations. |
-| s05.md:1, 11–18 | FIRM | Language sequence | “Unit 5: Unit 5” omitted the frame title. Blank fields left no route from the host content to an independent description and vote or withdrawal by entry point. | Name Helpers and work. Model the helper text and vote turn, change audience, teach comparisons and replies, and date the removal of each entry point's support. |
-| s05.md:22–35 | FIRM | Handoff and retrieval | The handoff and all three retrieval prompts and responses to a miss were blank. Naming earlier rows gave no way to find out what children could use. | Connect the Unit 4 and grade 1 seams. Elicit a class job on day 114, a topic-and-facts map on day 115, and a reasoned preference on day 120. Give a model and retry for each miss. |
-| s05.md:58 | FIRM | Daily evidence | No goal map or exit evidence existed for any of the 19 teaching days. | Provide one goal verb, exit kind, fresh exit and distinct practice for every day from 114 through 132, with keys or contrasting samples. |
-| s05.md:64–72 | FIRM | Diagnosis and response | The lone blank error row and blank response allocation gave no basis for marking the checks or grouping 30 children for reteaching. | Tie observed answers to possible reasons and repairs. Budget each check sitting, paper marking and the four-group maximum on respond day 135. |
-| s05.md:76, 84–86 | FIRM | Materials, access and sensitivity | The plan depended on unnamed, unwritten texts and offered no paper materials, accessible response path, or guidance on the work-related sensitivity flagged in the frame. | Supply the model and listening text, specify the uncaptioned scenes, name the sources and rights basis, and give access options and a sensitivity read focused on family employment assumptions. |
-| s05.md:80 | FIRM | Family communication | Field 9 contained only a writer prompt. The frame and ELD approach require the language goal, frame and home activity in English and Spanish. | Give both versions using an optional picture or story and a reason in the family's chosen language. |
-| s05.md:7 | SOFT | Section length | The starter requested a possible break in the single 22-day section. The present section can run as scheduled. | For the lead, consider retaining 5.1 for days 114 to 123, “Describe helpers and try a reason,” and starting a second section on day 124, “Build a claim chart and vote,” through day 135. Current item ownership remains 5.1. |
-| days.csv:123 | SOFT | Host timing | Work and trade opens in week 25, but the reference calendar first places the specific goods-and-services skill in week 27. Knowing the two category names in advance would give some children an advantage on day 122. | Add the short day 122 introduction below to the ledger note. The unit plan supplies it. |
+| s05.md:46,57 | FIRM | Untaught scoring condition | “The potter makes a bowl” answers the page prompt, but the levels 3 and 4 criterion also requires the material. No teaching day models that relation. | On day 123 model a material becoming a good and let partners describe a second example. In item 2 ask these writers how the helper turns a material into a product. |
+| s05.md:46,56 | FIRM | Inconsistent scoring | Item 2 accepts dictation or writing. Its levels 1 and 2 criterion requires a picture, so a scribed “The potter makes a bowl” can fail for lacking a drawing. | Credit a labeled drawing, dictation or writing that conveys the helper's action. |
+| s05.md:68 | FIRM | Access during assessment | The direction to describe every picture option also applies to the expressive items. Naming who repairs what can supply the description the teacher is about to score. | Give equivalent spoken choices on the listening item. For production, offer tactile props or accessible scene details and leave the helper's action, comparison and vote reason to the child. |
+| s05.md:16 | FIRM | Withdrawal | Day 130 is called a framed practice without saying when the frames come off for the independent telling and page required by the scope. | Make day 130 the final framed rehearsal, then set frames aside for the independent task. Levels 1 and 2 keep their picture bank. |
+| s05.md:45,98 | FIRM | Listening error key | A child choosing B hears the school setting but misses the action. Register A describes only the reverse error, leaving this confirmed one-clue response without its repair. | Define A as relying on one clue. Probe both clues on a fresh pair before grouping, including when neither clue matched the first choice. |
+| s05.md:64,100 | FIRM | Vote error key | The sample gives one valid reason and is keyed C. Register C requires a repeated choice or repeated reason, neither of which the child said. | Define C by the missing distinct reason and cue the first or second reason according to the entry point. |
+| s05.md:79 | SOFT | Day 119 exit | The child can echo the coach's words without picking the matching card. The card-selection step is present in practice. | Have the child hand a new listener the matching card while saying back the job. |
+| s05.md:87 | SOFT | Day 127 exit | The revised wall label shows the change of audience, but only practice asks the child to say what changed. | Invite the child to explain the revision by comparing the partner's pointing word with its replacement on the wall. |
+| s05.md:101 | SOFT | Comparison error | Register D explains what the listener misses but leaves the teacher to infer why the speaker describes just one job. Its two-scene repair is usable. | Name one possible cause: the child may keep using the familiar single-helper description when two jobs appear. |
 
-Counts: 8 FIRM, 2 SOFT.
+Counts: 6 FIRM, 3 SOFT.
 
-For the layer above:
-
-- In data/plans/english-language-development-grades-k-to-2/days.csv, day 129, replace the skills cell with `k-si-argue` and the codes cell with `~WIDA.ELD-SI.K-3.Argue`. On days 130 and 132 append `k-si-argue` to skills and `~WIDA.ELD-SI.K-3.Argue` to codes. Preserve all three goals and the existing SS entries on the two mixed days. Refresh the three day-list rows after the ledger change. This is the outstanding FIRM.
-- Two advisory changes: consider the day 124 section break above. Append to day 122's note: “Just in time: show bread a baker made and a crossing helper at work. Name the bread as a good and helping someone cross as a service before the first sort.”
+For the layer above: In the day 116 goal in days.csv, change “He helps ___” to “She helps ___” within the single-helper model. The unit already keeps one referent across all three strips. This wording clarification does not block teaching or the read.
 
 For the layers below: none.
 
 Checked:
 
-- The frame's “Helpers and work” row, seams, models, safeguards and year-end check; the scope's Unit 5 section, shorter path and course checks; the two kindergarten skill rows, three one-hop successors, and all three named standards in the local WIDA words file. The course has no DEFAULTS.md. The ELD rubric, lens, approach and shared unit fields supplied the context.
-- All 22 schedule rows compared word for word with the CSV after the edits. Section 5.1 owns all items. Checks are days 133 and 134, response is day 135, and no readiness check is scheduled. The record carries unscored into days 136 and 137. The year-end response is day 138.
-- The frame requires children to “hear a description of a helper not studied and pick the picture; describe a new helper to the teacher; give a vote turn with a reason.” The day 133 note also assigns “the heard part and the drawing or writing task” to the whole class. Field 5 now tests each separately. The day 134 group gets new oral scenes. All three entry points have conditions for an independent response.
-- Both check sittings fit 30 minutes. Day 133 uses 5 + 3 + 20 + 2. Day 134 uses 3 + 20 + 5 + 2. Each 20-minute block accommodates 15 one-minute conferences plus 5 minutes of flexibility. Paper marking takes 30 minutes outside the sittings. Day 135 uses 3 + (4 × 6) + 3 minutes.
-- The initial unitplan.py check reported TODO(writer) at rendered lines 11, 28, 29, 30, 31 and 34, with “22 more TODO(writer) lines,” a missing Spanish note at rendered line 120, and a missing Goal map. The final check printed PASS for s05.md and no Unit 5 section-file findings.
+- Compared the six printed columns to days.csv verbatim for all 22 rows. Section 5.1 has six Understanding, six Fluency, seven Application, two Check and one Respond day. Days 133 and 134 are the only assessed rows. Days 114, 115 and 120 retrieve earlier learning.
+- Checked the frame, scope, two placed progression rows, their three grade 1 handoffs, the three named standards, the ELD rubric and lens, APPROACH unit fields and shared unit-plan fields. The course has no DEFAULTS.md. The vote returns on day 147 and the grade 1 retrievals are on band days 208 and 250. Days 136 and 137 carry the Unit 5 record unscored.
+- Preserved the day 123 goal, “Say goods and services sentences with picture cards,” and the frame's “students hear and give descriptions of community helpers, their jobs, and goods and services.” Day 133 specifies that “the heard part and the drawing or writing task go to the whole class.” The unit's item 2 is “Represent a helper's work for a reader.” The material and product remain part of the levels 3 and 4 writing task.
+- Day 130 requires “Make alone: describe a new helper card (draw, label, say) and give a vote turn with a reason.” Its row also calls this the “last framed day for entry points 3 and 4.” Scope and sequence specifies “make alone (frames off for entry points 3 and 4; 1 and 2 keep the picture word bank and lose the cloze frame).” A rehearsal and an independent turn can both happen on that day.
+- Solved each listening choice and checked the teaching exits, written page and both sets of oral prompts against the keys, samples and entry points. Reviewed home-language responses, access, pictured jobs in place of family disclosures, and the planned sensitivity and Spanish reads. The host material is about work.
+- For 30 children, each day hears 15 children once. Fifteen one-minute conferences plus five minutes for movement or extra wait time fit the 20-minute block. Day 133 totals 5 + 3 + 20 + 2 = 30 minutes. Day 134 totals 3 + 20 + 5 + 2 = 30. Marking takes another 30 minutes after class. The respond day uses 3 + (4 × 6) + 3 = 30 minutes.
+- The checker printed `PASS docs/courses/english-language-development-grades-k-to-2/s05.md` before and after the fixes. It printed no Unit 5 section-file lines.
 
 **Late leans**
 
-- `k-ss-inform` to `social-studies:ssk-goods-services-money`: (c), add the just-in-time teach above. The overlapping host window allows the unit to open with previously taught class jobs. Day 122 teaches the language from two concrete cases before children sort on their own.
+- `k-ss-inform` to `social-studies:ssk-goods-services-money`, school_year.py pack, option (c), just-in-time teaching already present. The host unit opens in week 25 and the pack places the specific host skill in week 27. Unit 5 starts with familiar jobs and explicitly teaches goods and services with bread and crossing help on day 122. The sort needs no earlier host lesson on the distinction.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 6 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5, lines 39 to 68: wrote and keyed the four assessment items, with entry-point samples, fresh second-day scenes and access options.
-2. Fields 1 and 2, lines 1 to 17: restored the unit title and supplied the host-language sequence, entry points and withdrawal days.
-3. Fields 3 and 4, lines 19 to 37: identified handoffs and returns and supplied the three retrieval tasks and repairs.
-4. Field 5, lines 70 to 92: mapped all 19 teaching days to exit and practice shapes.
-5. Fields 6 and 7, lines 94 to 108: supplied the diagnostic register, marking time, 30-child schedules and reteaching groups.
-6. Fields 8 and 10, lines 110 to 114 and 122 to 126: specified the print materials, accessible participation, source basis and sensitivity work.
-7. Field 9, lines 116 to 120: supplied the English and Spanish family note.
+1. Day 123 now models and rehearses the material-to-product relation. Item 2 asks levels 3 and 4 for that relation, and the existing potter sample meets it.
+2. The levels 1 and 2 item 2 criterion credits a labeled drawing, dictation or writing. A scribed action earns the same judgment as a drawn and labeled one.
+3. Field 5 limits spoken descriptions of complete answer options to item 1. A child using the accessible repair scene still supplies the repair action or reason independently.
+4. Field 2 places the final framed rehearsal before day 130's independent telling and page. The picture bank remains available to levels 1 and 2.
+5. Item 1 and register A now cover a child who follows either clue alone. A miss on both triggers a separate check before grouping.
+6. Register C now fits all three missing-reason samples, including a level 5 or 6 child who gives just one valid reason.
 
-unitplan.py check: 0 failures on s05.md. Result after fixes: FAIL. The remaining FIRM requires the days.csv corrections above.
-<!-- read-hashes {"unit:english-language-development-grades-k-to-2:5": {"docs/courses/english-language-development-grades-k-to-2/s05.md": "d42830017899e0d7"}} -->
+unitplan.py check: 0 failures on s05.md. Result after fixes: PASS.
+
+<!-- read-hashes {"unit:english-language-development-grades-k-to-2:5": {"docs/courses/english-language-development-grades-k-to-2/s05.md": "274ba95aedd33b04"}} -->
