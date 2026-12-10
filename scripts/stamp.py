@@ -171,7 +171,17 @@ def latest():
     global _latest, _by_key
     if _latest is None:
         _latest, _by_key = {}, None
-        for r in rows():
+        first, hist = {}, {}
+        for i, r in enumerate(rows()):
+            # A row that repeats an earlier one word for word, after the node was read on other text, is a merge
+            # replay (git's union merge of stamps.csv re-adds a branch's old rows after newer ones, 2026-12-10). It
+            # records nothing new, so it never becomes the node's latest row.
+            k = tuple(r.get(c) or '' for c in COLS)
+            h = hist.setdefault(r['node'], [])
+            if k in first and any(j > first[k] and x != r['hashes'] for j, x in h):
+                continue
+            first.setdefault(k, i)
+            h.append((i, r['hashes']))
             _latest[r['node']] = r
     return _latest
 
@@ -944,6 +954,13 @@ def self_test():
         add('unit:demo:3', 'docs/reviews/r.md', 'tester')
         _reset()
         assert len(list(stamps_dir().glob('*.csv'))) == 2 and state('unit:demo:3') == 'held'
+        # a merge replay of an old row (other text) after the newer read does not become the latest row
+        old_row = dict(latest()['unit:demo:3'])
+        (ROOT / 'docs' / 'courses' / 'demo' / 's03.md').write_text('plan 3, fixed twice\n', encoding='utf-8')
+        add('unit:demo:3', 'docs/reviews/r.md', 'tester')
+        _write_rows([old_row])
+        _reset()
+        assert state('unit:demo:3') == 'held'
         STRICT = was2
     ROOT, STAMPS = keep
     _latest = _reports = _triage = _prs = None
