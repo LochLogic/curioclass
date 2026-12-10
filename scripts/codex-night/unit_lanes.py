@@ -110,6 +110,19 @@ def layer_line(out, title):
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
 
 
+def reown(p, since):
+    """Re-create one file changed since `since` under the runner's own account (1 when it did); see Lane.reset_acls."""
+    try:
+        if not p.is_file() or p.stat().st_mtime < since:
+            return 0
+        data = p.read_bytes()
+        p.unlink()
+        p.write_bytes(data)
+        return 1
+    except OSError:
+        return 0
+
+
 def codex_left():
     """(percent left in the tightest Codex rate-limit window, its resets_at or None), from the newest rate_limits any
     Codex session logged (every session, the lanes' and the app's, shares one budget); (None, None) when none says."""
@@ -273,6 +286,32 @@ class Lane:
                             'reasoning_out'])
             w.writerow([now(), name, int(job['limit']), round((time.time() - job['t0']) / 60, 1), *job['usage']])
 
+    # Windows sandbox: a file a sandboxed shell command creates is owned by CodexSandboxOnline with an ACL that the
+    # job's apply_patch cannot write ("Failed to write file", 2026-12-10, on a starter s02.md that unit_skeleton.py made
+    # inside the job; reproduced on a test file, and icacls /reset is refused on it). A copy made by the lead's own
+    # account inherits the worktree's ACL and apply_patch writes it. So the runner makes the starters itself, outside
+    # the sandbox, and before each job re-creates every file the jobs touched since the last pass.
+    def starters(self, course, units):
+        for u in units:
+            code, out = run([PY, '-X', 'utf8', 'scripts/unit_skeleton.py', course, str(u)], timeout=600)
+            if code:
+                self.log('%s unit %d: unit_skeleton.py failed (the job writes the starter): %s' % (
+                    course, u, out.strip()[-200:]))
+
+    def reset_acls(self):
+        if os.name != 'nt' or not getattr(self, 'current', None):
+            return
+        since, self.acl_pass = getattr(self, 'acl_pass', time.time() - 24 * 3600), time.time()
+        c = self.current
+        n = 0
+        for top in (ROOT / 'docs' / 'courses' / c, ROOT / 'data' / 'plans' / c, ROOT / 'docs' / 'reviews' / c,
+                    ROOT / '_scratch' / 'reads'):
+            for p in (top.rglob('*') if top.exists() else []):
+                n += reown(p, since)
+        n += reown(ROOT / 'data' / 'plans' / 'stamps.csv', since)
+        if n:
+            self.log('re-created %d file(s) the sandbox made, so apply_patch can write them' % n)
+
     def job(self, name, prompt, model):
         """Run a job, waiting out usage limits; None when STOP was seen."""
         while True:
@@ -287,6 +326,7 @@ class Lane:
                 while time.time() < end and not self.stopped():
                     time.sleep(60)
                 continue
+            self.reset_acls()
             j = self.codex(name, prompt, model)
             if not j['limit']:
                 return j
@@ -329,6 +369,7 @@ class Lane:
 
     def course(self, course):
         """Work every open unit of one course; True when each is ready or left for the lead."""
+        self.current = course
         cl.git('fetch', '-q', 'origin', 'main')
         states, out = unit_states(course)
         st, _, _ = layer_line(out, 'Scope and sequence')
@@ -344,6 +385,7 @@ class Lane:
             tag = '%s-u%s' % (course, '-'.join('%02d' % u for u in units))
             todo = [u for u in units if not written(course, u)]
             if todo:
+                self.starters(course, todo)
                 j = self.job(tag + '-write', self.brief('write', course, todo), cl.WRITE_MODEL)
                 if j is None:
                     return False
@@ -420,6 +462,9 @@ def self_test():
         (d / 'rollout-x.jsonl').write_text('{"rate_limits":{"primary":{"used_percent":99.0,"resets_at":5},'
                                            '"secondary":{"used_percent":98.5,"resets_at":9}}}\n', encoding='utf-8')
         assert codex_left() == (100.0, None), codex_left()
+        f = Path(t) / 'old.md'
+        f.write_text('kept\n', encoding='utf-8')
+        assert reown(f, time.time() + 60) == 0 and reown(f, 0) == 1 and f.read_text(encoding='utf-8') == 'kept\n'
         (d / 'rollout-x.jsonl').write_text('{"rate_limits":null}\n', encoding='utf-8')
         assert codex_left() == (None, None), codex_left()
     SESSIONS = keep
