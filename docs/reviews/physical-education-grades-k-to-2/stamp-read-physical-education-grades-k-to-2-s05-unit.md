@@ -1,40 +1,45 @@
-STATUS: FAIL
+STATUS: PASS
 Line: unit physical-education-grades-k-to-2 5
 
-Unit 5 arrived as a starter skeleton. Its 14 day rows matched the ledger exactly, but its teaching sequence, check items, response plan and access provisions were unwritten. Five hard faults could be fixed in the plan. One remains in the layers above: the listed low-equipment materials cannot produce the rebound required on day 50 and again on days 57 and 58. Line references in the table identify the text as found.
+I read Unit 5 with its rendered facts, the course frame and scope and sequence, the day ledger, the three kindergarten progression rows and their handoffs, the named standards, and the PE and unit-plan guidance. The original plan failed on seven local faults. Its day list, two striking tasks, three early-skill samples and grade handoffs agreed with the layers above. The revised plan passes this contributor read.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| days.csv:51, days.csv:58, frame.md:92 | FIRM | Equipment and assessment | A child can carry, toss or strike a rolled sock. It will not bounce back for repeated hand bounces. A class using only the listed substitutes cannot collect either the first-try observation or the check on the taught task. | Add access to one shared soft ball that rebounds to the low-equipment path. Preserve the real bounce for baseline and check. Exact upper-layer edits are below. |
-| s05.md:10, s05.md:21, s05.md:32 | FIRM | Teaching and retrieval | No first-try sequence, fade day, limits, handoffs or retrieval prompt tells a teacher how to get from familiar equipment handling to independent paddle and choice stations. | Restore the frame's title and question, model and watch each first try, withdraw the cards on day 56 and specify the day 46 prompt and repair. Name the later owners and check days. |
-| s05.md:41, s05.md:58 | FIRM | End-of-unit assessment | Both groups' item cells are blank. The teacher has no way to score the two striking tasks, three growth samples, safety knowledge or conduct. | Supply one common item guide, new station conditions, keys, look-fors and two sample performances per item. Carry the self-drop from day 56 and conduct from practice. |
-| s05.md:60 | FIRM | Evidence before the check | The eleven teaching days have no exit tasks. Nothing specifies when the teacher sees a child attempt the cue independently before it is assessed. | Give each day an exit matched to its goal, a distinct practice task and observable examples. |
-| s05.md:66, s05.md:74 | FIRM | Timing and response | The error and response fields give no way to observe five tee tries and three early skills per child in the prescribed visits, or to route the resulting marks to day 59. | Stage one protected tee lane beside the three early-skill stations. Use five timed turns per group. Key each error to its own practice move on day 59. |
-| s05.md:78, s05.md:82, s05.md:86 | FIRM | Safe delivery and access | The day notes contain some safety rules, but the plan gives no executable wet-room or restricted-movement version, equipment flow or family guidance. | Specify who swings and collects, balloon and surface checks, safe alternatives, private marks and accessible roles. Include the English and Spanish family note and identify the safety sources still to check. |
+| s05.md:64 and 130 | FIRM | Swing clearance | From the fixed spot, an empty hand traces a shorter reach than the tip of the paddle. The passing example and the response both used that trace to demonstrate clearance. | Have the child point out the farthest reach of the paddle tip on all sides with the paddle down. The teacher verifies clearance before signaling the swing. Use the same demonstration on day 59. |
+| s05.md:138 | FIRM | Warm-weather safety | Providing water and shade in heat omitted the frame's water break on warm outdoor days. | Pause station work for a water break in the shade on warm outdoor days. |
+| s05.md:71 | FIRM | First-teaching day | The recording window let day 53 supply the assessed choice mark. Day 53 introduces choice, and the frame excludes scores from the day a skill is first taught. | Teach and give feedback on day 53. Observe choice on days 54 to 56, or 55 to 56 on the shorter path. |
+| s05.md:45 and 71 | FIRM | Conduct evidence | Item 8 required a paddle changeover in the same observation as item 7. A child choosing toss can meet item 7 without ever approaching a paddle on that turn. | Observe free choice at any available station. Record equipment conduct once at a paired paddle changeover on day 48 or 55. |
+| s05.md:68 | FIRM | Choice scoring | A single retry could earn a pass even if the child then left early. A child who kept going without a miss had no retry to show. Day 54 says “Practice at choice stations of the early tries and tee striking: each child picks a station and keeps trying for the time given.” The frame's Unit 5 line says “picks a station and keeps trying for the time given”. | Watch the chosen turn through the signal, with a retry if a miss occurs. Retain access and rest breaks. |
+| s05.md:130 | FIRM | Rope response | A child who took off too early practiced stepping or hopping over a rope already at rest. That task gave no chance to coordinate takeoff with the turning rope again. | Show the floor position once, then help the child turn the rope slowly and try the hop as it reaches the floor. |
+| s05.md:140 | FIRM | Low-equipment assessment | The ordinary-room list offered a paddle and projectile but no support for the ball if the room lacked a cone. A self-drop alone cannot supply the separate three-of-five tee task. | Tape a wide paper tube upright on a flat cardboard base at the child's usual tee height. Check that it stands steadily and supports the rolled sock. |
+| s05.md:75 | SOFT | Missed observation | The teacher watches the three early tries during tee reloads. The plan allowed extra time for adapted turns but left the handling of an unseen try implicit. | Use spare station time to see any missed turn before completing the record. Added at line 71. |
+| s05.md:106 | SOFT | Exit example | “Aims only for another child's count” asks the teacher to infer whose number the child had in mind. | Use an observable partial example, such as a child who needs help recalling their own first count before the second round. |
 
-Counts: 6 FIRM, 0 SOFT.
+Counts: 7 FIRM, 2 SOFT.
 
-For the layer above: In the frame's “Required access” paragraph and unit 5 supply cell, and in the scope's unit 5 equipment paragraph, add “For bouncing, reuse or borrow one soft ball that rebounds. Rotate children through it.” Add this to the days.csv equipment notes for days 50, 54, 56, 57 and 58, and wherever a choice or response station offers the bounce. Retain rolled socks for strikes and tosses. This preserves the dated bounce baseline, practice and check without prescribing a purchase.
-
-For the layers below: none.
+For the layer above: none
+For the layers below: none
 
 Checked:
 
-- Read s05.md in full and with plan_facts.py. Compared the title, days 46 to 59, section 5.1, school days, weeks, day kinds, goals, codes and notes with the frame, scope and CSV. Verified all 14 day-list rows word for word before and after editing.
-- Checked the three K progression skills, the two retrieval skills, the five grade 1 handoffs, the later owner units, the named indicator entries and the kindergarten year-end check on days 68 and 69. The mid-year response on day 45 carries no unit 5 readiness check.
-- Checked the PE standard, lens, approach and shared unit fields. No course DEFAULTS.md is present. Checked the cue sequence, private growth marks, adapted evidence, dry-land setting, water and shade, soft floor, clear paddle space, covered balloons and allergy precautions.
-- Walked the proposed check on paper. Three groups of five per day cover 30 children in two days. Five turns of 30 seconds with 6 seconds per change use 180 seconds per group. Three visits use 9 of 18 station minutes. The knowledge demonstration precedes the swing, individual growth samples occur during reloads, and conduct and the self-drop are already recorded. Timing has not been trialed with children.
-- The initial unitplan.py output for s05.md flagged TODOs at rendered lines 28, 29, 30, 31, 34 and 35 (24 more), the missing Spanish note at 119, and the missing goal map. The final output was `PASS docs/courses/physical-education-grades-k-to-2/s05.md`. Neither run reported a unit 5 section-file failure.
+- All 14 day-list rows matched the ledger word for word, including kinds, goals, codes and notes. Section 5.1 owns the full span. Day 46 retrieves equipment handling and personal space. Days 57 and 58 assess, and day 59 responds.
+- Checked the owned strike and choice outcomes, the three early tries, the five grade 1 handoffs, the later grade 2 ownership, the year-end sample and the SEL goal card. Checked teacher-watched first tries, changed practice settings, the choice routine and withdrawal of the cue cards on day 56.
+- Compared the 11 teaching-day exits and eight assessment observations with practice, prompts, scoring examples and error responses. The self-drop carries from day 56. Tee contact with follow-through still requires three of five. Bounce, toss and rope each use one cue and the child's baseline.
+- Day 56 allows six groups of five at two minutes each for the rolling closure. Each check day serves 15 children. Five rounds of 30 seconds plus six seconds for each change use 180 seconds per group. Three groups use nine of the 18 station minutes. Nine remain for transitions, collection, adaptations and missed observations. Setup, opening, stations, cool-down and closure total 3 + 5 + 18 + 2 + 2 = 30 minutes. The three minutes of record matching occur after class.
+- Checked dry-land and partner rules, swing and rope clearance, balloons and latex, landing surfaces, weather, medical and access roles, private counts, ordinary-room supplies, family activity and source labels. The plan names no cultural game or dance. The external safety guides are identified for a later safety read.
+- The course checker printed `PASS docs/courses/physical-education-grades-k-to-2/s05.md` before and after the edits. It printed no Unit 5 section-file lines.
 
 Not checked: section plans, days, items.
 
-The read found 6 FIRM. Fixed in the unit plan and re-checked:
+The read found 7 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 2 to 4 now take children from the day 46 retrieval and teacher-watched first tries to day 56 independent work and identify where the skills return.
-2. Field 5 now assigns each assessment item to section 5.1, with a prompt or observation, look-for, examples and an access route.
-3. Field 5 now maps every teaching goal to a distinct practice and exit, with examples for judging the exit.
-4. Fields 5 to 7 now specify the timed group visits, marking, errors and day 59 practice.
-5. Fields 8 to 10 now give space, equipment, access, family and source guidance. Field 8 also protects the bounce mark when a ball is unavailable. The upper-layer equipment conflict remains open.
+1. Item 3 and the day 59 response now use the paddle tip's reach.
+2. Field 8 places a shaded water break within warm outdoor station work.
+3. Field 5 starts assessed station choice after day 53.
+4. Item 8 has its own observation during paired paddle practice.
+5. Item 7 judges the chosen turn through the signal.
+6. Day 59 gives the rope group a supported retry with the rope moving.
+7. Field 8 specifies a steady classroom tee for the required tee task.
 
-unitplan.py check: 0 failures on s05.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:physical-education-grades-k-to-2:5": {"docs/courses/physical-education-grades-k-to-2/s05.md": "c85e5ef78f9fa506"}} -->
+unitplan.py check: 0 failures on s05.md. Result after fixes: PASS.
+<!-- read-hashes {"unit:physical-education-grades-k-to-2:5": {"docs/courses/physical-education-grades-k-to-2/s05.md": "914f9d2b73e3d26d"}} -->
