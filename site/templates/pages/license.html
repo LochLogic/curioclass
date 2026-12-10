@@ -23,7 +23,7 @@
   <ul>{% for p in credits.pictures %}<li>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}{% if p.author %}. {{ p.author }}{% endif %}{% if p.credit %}. {{ p.credit }}{% endif %}{% if p.licence %}. {{ p.licence }}{% endif %}.</li>{% endfor %}</ul>
   {% endif %}
   <h3 id="credits-tools">Tools</h3>
-  <ul>{% for t in credits.tools %}<li><a href="/tools/{{ t.id }}/">{{ t.id.replace('-', ' ')|capitalize }}</a>: {{ t['items']|join('; ') }}</li>{% endfor %}</ul>
+  <ul>{% for t in credits.tools %}<li>{% if t.url %}<a href="{{ t.url }}">{{ t.id.replace('-', ' ')|capitalize }}</a>{% else %}{{ t.id.replace('-', ' ')|capitalize }}{% endif %}: {{ t['items']|join('; ') }}</li>{% endfor %}</ul>
   {% endif %}
 </div>
 {% endblock %}
