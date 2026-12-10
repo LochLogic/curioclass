@@ -49,7 +49,7 @@ ATTR = ('<!-- claude-projects-attribution: {"github_login":"LochLogic"} -->\n'
         '_Requested by **Lemay** · [project thread](https://claude.ai/code/project/chan_013YavbowNTiiy77YnsPD5po'
         '?thread=cmsg_013YavbowNTiiy77YnsPD5po8YtqnMxJ5Bdh1hJYzmqHo1)_\n\n')
 FORBIDDEN = re.compile(r'(^|/)(arts|dance-[^/]*|music-[^/]*|visual-arts-[^/]*|theat(re|er)-[^/]*|media-arts-[^/]*)(/|\.|$)'
-                       r'|^docs/reviews/|^data/plans/stamps\.csv$|^data/plans/[^/]+/day-marks\.csv$|^data/progressions/arts'
+                       r'|^docs/reviews/|^data/plans/stamps\.csv$|^data/plans/stamps\.d/|^data/plans/[^/]+/day-marks\.csv$|^data/progressions/arts'
                        # section_run's NEVER list, and decision records
                        r'|math-4|ela-6|^\.claude/|^docs/Return/|Gemini|closet/words/|^data/media-manifest\.txt$'
                        r'|^data/docs-manifest\.txt$|^docs/agents/decisions/',
