@@ -1702,6 +1702,20 @@ def build(course, unit):
     later_sk = [s for s in left if fsu.get(s, unit) > unit]
     loose_sk = [s for s in left if s not in fsu]
     cross_sk = [s for s in skills if s not in prog]
+    def tilde_note(c, later='the full expectation is owned and assessed later'):
+        # lead reads 2026-12-10: a ~ code is not always begun here; say where this course owns it, if it does
+        b = c.lstrip('~')
+        own = sorted({int(r['stretch']) for r in raw.values() if str(r.get('stretch', '')).isdigit()
+                      and b in split_list(r['codes'])})
+        if not own:
+            return 'not owned in this course; another grade of the progression owns it, so sample only what this unit teaches'
+        if unit in own:
+            return 'practiced on these days; owned and assessed in this unit on its unmarked days'
+        if own[0] < unit:
+            return 'carried here; owned and assessed in unit %s' % ', '.join(map(str, own))
+        if own[0] > unit:
+            return 'begun here; owned and assessed in unit %s' % ', '.join(map(str, own))
+        return later
     W = []
     w = W.append
 
@@ -1769,12 +1783,12 @@ def build(course, unit):
         begun = c.startswith('~') and len(c) > 1   # a code this course begins and a later one owns (lead, 2026-11-15)
         txt = std_line(c[1:] if begun else c)
         if begun and txt:
-            txt = '(begun here; the full expectation is owned and assessed later) ' + txt
+            txt = '(%s) ' % tilde_note(c) + txt
         lab_ = c
         if c in bgn:       # math, ELA, science: the ~ shown wherever the code is (spot check 2026-11-15, finding 5)
             lab_ = '~' + c
             if txt:
-                txt = '(begun here; %s) %s' % (bgn[c] or 'the full expectation is owned and assessed later', txt)
+                txt = '(%s) %s' % (('begun here; ' + bgn[c]) if bgn[c] else tilde_note(c), txt)
         kids = [k for k in children(c) if k in codes]
         if txt and 'such as' in txt:
             txt = txt.rstrip() + ' (The "such as" list gives examples, not required parts.)'
@@ -2053,9 +2067,9 @@ def build(course, unit):
         for c in full:
             txt = clean(std_line(c[1:] if c.startswith('~') and len(c) > 1 else c))
             if txt and c.startswith('~'):
-                txt = '(begun here, owned later; sample only what this unit teaches) ' + txt
+                txt = '(%s; sample only what this unit teaches) ' % tilde_note(c, 'begun here, owned later') + txt
             elif txt and c in bgn:
-                txt = '(~ begun here, owned later; sample only what this unit teaches) ' + txt
+                txt = '(~ %s; sample only what this unit teaches) ' % tilde_note(c, 'begun here, owned later') + txt
             if is_choice(c) and not any(k in full for k in children(c)):
                 txt = '%s (a choice standard: one row, on the option each student chose)' % txt
             if len(c) > 1 and c[-1].islower() and c[:-1] in full:
