@@ -1,46 +1,39 @@
 STATUS: FAIL
-Line: unit health-grades-3-to-5 08
+Line: unit health-grades-3-to-5 8
 
-I read the full Unit 8 plan with its generated facts against the frame, scope and sequence, four day rows, progression and named standards. As found, it was a starter with the correct four day-list rows but no runnable assessment. The teaching and assessment now fit the four meetings. Two conflicts in the course data and generated facts still prevent a pass. Locations in the table refer to the text as found.
+I read Unit 8, “A plan for a goal,” with its generated facts, frame, scope and sequence, four day rows, progression handoffs, standards and health planning guidance. The four-day sequence takes a fourth grader from a modeled plan to independent planning. As found, the generated facts put one indicator in the wrong year, and four faults affected how the day 34 check could be taken or marked. The four assessment faults are fixed. The generated ownership statement still conflicts with the progression.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s08.md:16 (generated view) | FIRM | Standard ownership | Field 2 says NHES.S1.5.1 begins here and is assessed later. The progression assigns it to g3-phw-grow-strengths, and the grade 3 year-end check already samples it. | Render previously owned indicators as practice of earlier learning. For this indicator identify grade 3 Unit 5 as the owner. Open. |
-| days.csv:32,34 and s08.md:85,87 | FIRM | Practice codes | The copied rows agree exactly with days.csv. Day 31 omits the practice mark on NHES.S1.5.1 and day 33 omits it on NHES.S6.5.3. The corresponding skill rows and the frame's Unit 8 narrative mark both uses as practice. | Correct just those two codes cells as specified below, then refresh the copied rows. Open. |
-| s08.md:46 | FIRM | End-of-unit evidence | Both owned indicators had empty item cells. There was no plan to score, unseen block to solve, facts-in-use item, valuing item or scoring guide. | Supply independent day 34 cases, look-fors, meeting and nonmeeting answers, accessible response modes and section 8.1 ownership. |
-| s08.md:10 | FIRM | Skill arc and safety | The model, pair rehearsal, withdrawal, decision facts, sources and supplies were instructions to a writer. A teacher lacked the means to teach the steps that day 34 assesses. | Model a safe one-week goal on day 31, rehearse with the card on day 32 and apply it independently on day 33. Supply the facts, privacy and movement controls, materials and sources. |
-| s08.md:35 | FIRM | Prerequisites | The three openers named topics but contained no prompt or response to a missed prerequisite. The handoffs were blank. | Give each retrieved row a prompt, expected evidence and same-day repair. Place the returns in health, PE and SEL. |
-| s08.md:51 | FIRM | Daily evidence | The plan specified no independent exit for any teaching day. | Give days 31 to 33 fresh cases requiring students to produce a plan or adjustment. Include the practice shape, look-fors and two responses. |
-| s08.md:57 | FIRM | Marking and response | Empty error and response fields left no way to choose the step a student must redo at the next lesson's exit. | Connect errors A to F to specific repairs, budget after-class marking and count the day 35 response once. |
-| s08.md:73 | FIRM | Family task | Field 9 had no usable home task in either language. | Give the day 34 character-plan conversation in English and Spanish, with a chosen adult, a school option and a private-plan route. |
-| s08.md:1,5 | FIRM | Course identification | The title repeated “Unit 8” and the header's unqualified school days 3 to 18 disagreed with its own band school-day column. | Use the frame title and distinguish grade 4 weeks 1 to 4 from band school days 153, 158, 163 and 168. |
+| s08.md:3 (linked facts, line 14) | FIRM | Indicator ownership | The displayed facts say NHES.S1.5.1 begins here and is assessed later. The owner is grade 3's g3-phw-grow-strengths (health.csv:58, frame.md:312). Day 31 retrieves it. The authored explanation at s08.md:16 already gives the correct owner. | Have the shared facts formatter print “revisited here, owned and assessed in grade 3, unit 5” for ~NHES.S1.5.1. Keep the later-owner description for ~NHES.S7.5.2. |
+| s08.md:40 | FIRM | Private assessment evidence | A student could show a personal plan privately and keep it. The teacher then had no copy to mark after class. The schedule reserved no individual scoring time during the check. | Let students choose the character or shareable steps before writing. Collect one check sheet on either route and let students keep their personal notes. |
+| s08.md:44, 49 | FIRM | Prompt and key | Item 1 required a purpose for full credit, but the prompt asked only for a plan and the passing sample restated the rest goal. | Ask for a plan showing why the goal matters. In the passing sample, Ari wants the quiet break to unwind after the busy club. |
+| s08.md:60 | FIRM | Wrong-answer diagnosis | Five more minutes leaves the child at 40 minutes. That answer alone does not show error E, which means treating one short bout as the whole daily target. | Keep the correct key of at least 25 more minutes. Make the error sample say the 15-minute walk by itself meets the day's need. |
+| s08.md:61 | FIRM | Unseen valuing case | Item 8 returned to Jules from item 5. The same water break and sweat explanation earned both marks without a new decision for the character. | Give Mae one place to mark on a map for younger buddies. Score the fact that explains why the place would help them. |
+| s08.md:35 | SOFT | Retrieval wording | The opener asks who might help Kit. The teacher listens for a reason the arrangement fits. | Ask “What arrangement would work for Kit, and why?” |
 
-Counts: 9 FIRM, 0 SOFT.
+Counts: 5 FIRM, 1 SOFT.
 
-For the layer above: In data/plans/health-grades-3-to-5/days.csv set day 31 codes to `NHES.S6.5.3; ~NHES.S1.5.1` and day 33 codes to `~NHES.S6.5.3; ~NHES.S7.5.2`, following frame.md:315 and data/progressions/health.csv:90,94. Keep the day 34 assessment codes. In the shared unit-plan facts renderer, distinguish earlier ownership from future ownership when labeling practice. For day 31, display “revisits grade 3 Unit 5” for NHES.S1.5.1. Day 33 applies NHES.S6.5.3 taught on day 31 of this unit and practices NHES.S7.5.2 toward grade 5 Unit 15. Refresh the verbatim day list after the source correction.
-
+For the layer above: Correct the shared generated label for ~NHES.S1.5.1 to identify grade 3, Unit 5 as the earlier owner. The frame, scope and progression already place it correctly.
 For the layers below: none.
 
 Checked:
 
-- Section 8.1, days 31 to 34, their goals, kinds, skills, codes, retrieval and assessment. All six printed cells in each day row match days.csv word for word.
-- Four incoming and four outgoing progression skills, grade 4 checks on days 44 and 59, PE unit 9 and SEL unit 8. Compared NHES and HECAT IDs with their named standard-file entries.
-- The day 34 goal requires the student's or a character's plan “scored on the plan steps, with one unseen block-and-way-around item.” The frame places the same task on day 4 of the unit. Both performances and the facts-in-use and valuing items are in field 5.
-- The dated sources for the activity hour, the reasons for warm-up and cool-down, water and stopping for pain. Checked safe-list goals, fictional cases, access, the two self-checks, the family conversation and privacy. The unit is core.
-- All four lessons total 30 minutes with 30 students working concurrently. Day 33 includes five minutes for clean-up. The check uses 2 + 8 + 4 + 10 + 3 + 3 = 30 minutes. Teacher marking takes about 30 × 3 = 90 minutes after class. The five-minute response is on day 35.
-- Initial unitplan.py output on s08.md cited writer prompts at rendered lines 27, 28, 29, 30 and 33, then line 34 summarized 18 more. It also cited the missing Spanish note at line 113 and the missing goal map. The final run printed `PASS docs/courses/health-grades-3-to-5/s08.md` and no Unit 8 section-file findings.
+- Compared every day-list cell for days 31 to 34 against days.csv, word for word. All four match. Section 8.1 owns all eight assessment items. Days 31 to 33 have retrieval openers and day 34 is the only assessed day.
+- Traced the three grade 4 skills back to grade 3 units 1 and 5 and forward to grade 5 unit 15. Checked the SEL unit 8 and PE unit 9 handoffs, the day 44 and 59 checks, and response on days 45 and 60.
+- Followed the model on day 31, partner feedback on day 32, card withdrawal on day 33 and unaided check on day 34. Checked all three exits and eight assessment prompts against their goals, look-fors and paired samples. The day 34 ledger goal calls for the plan to be “scored on the plan steps”; its note calls for “one valuing item scored on whether the reason uses a unit fact.” Both requirements remain in the revised check.
+- Checked the four named NHES codes and six HECAT outcomes. Verified the activity figure for ages 6 to 17, the warm-up and cool-down reasons, and the guidance on hydration and pain against the dated sources in field 10. [CDC, 2025](https://www.cdc.gov/physical-activity-basics/guidelines/children.html), [American Heart Association, 2024](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down), [American Academy of Pediatrics, 2023](https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Sports-Injuries-Treatment.aspx).
+- Checked the three objectives, two private self-checks, safe-list goals, optional and seated movement, water, clear space, help from an adult, private marking and the bilingual home task. Unit 8 is a core unit and assumes no sensitive unit. No course DEFAULTS.md is present.
+- Each session totals 30 minutes. Day 33 includes five minutes for cleanup. On day 34, 30 students work concurrently: 2 minutes to start, 8 for the plan, 4 for the block, 10 for five facts-in-use responses, 3 for valuing and 3 to check and collect. Marking takes an estimated 30 × 3 = 90 minutes after class. The day 35 exit reserves five minutes for one repair.
 
 Not checked: section plans, days, items.
 
-The read found 9 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now has eight scored responses, including a new goal plan and an unseen block, with a teacher key and two samples per item.
-2. Fields 2, 8 and 10 now give the teaching sequence, dated facts, limits, safety controls and supplies.
-3. Fields 3 and 4 now place the handoffs and supply all three retrieval openers and repairs.
-4. Field 5 now gives the three independent teaching-day exits and distinguishes them from practice.
-5. Fields 6 and 7 now give the error register, marking time and next-lesson response.
-6. Field 9 now gives both language versions of the family task.
-7. The header now names the unit and gives its band calendar dates.
+1. Field 5 now gives the teacher one scorable sheet for each student while keeping personal notes private.
+2. Field 5 item 1 and its passing sample both make the purpose of the goal explicit.
+3. Field 5 item 7 now shows the exact misconception recorded under E.
+4. Field 5 item 8 now asks for a reasoned choice in a fresh case.
 
-unitplan.py check: 0 failures on s08.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:health-grades-3-to-5:8": {"docs/courses/health-grades-3-to-5/s08.md": "b5964f54e639ce36"}} -->
+unitplan.py check: 0 failures on s08.md. The command printed `PASS docs/courses/health-grades-3-to-5/s08.md` and no u08 section lines. Result after fixes: FAIL. The linked facts still assign NHES.S1.5.1 to a later owner.
+<!-- read-hashes {"unit:health-grades-3-to-5:8": {"docs/courses/health-grades-3-to-5/s08.md": "4d232ec6be3751ae"}} -->
