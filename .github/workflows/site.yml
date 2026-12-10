@@ -11,7 +11,7 @@
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
 #         flags and --courses (a course goes live only once listed in course_pages.SHOWN_COURSES), checks the site,
 #         uploads Front Office documents to R2 and deploys the Worker, then moves the `live` tag to this commit.
-#         Also builds the work board at /ops (scripts/ops_board.py): the Desk Dashboard from main, noindex.
+#         The work board at /ops is not built here: ops.yml rebuilds it on every push to main (served from R2).
 #
 # A broken commit can land on main, but it never reaches the live site: the next clean commit deploys instead.
 # On main, a gate that is running finishes; pushes that arrive meanwhile collapse to the newest, which runs next.
@@ -188,7 +188,6 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write        # only to move the `live` tag
-      pull-requests: read    # the work board lists open fix PRs
     environment: production
     steps:
       - name: Check the Cloudflare secrets
@@ -227,16 +226,6 @@ jobs:
           if grep -q Traceback lesson-build.log; then tail -40 lesson-build.log; exit 1; fi
       - run: python -X utf8 scripts/build_site.py --library --closet --courses
       - run: python -X utf8 scripts/check_site.py
-      - name: Build the work board at /ops (the Desk Dashboard from main; noindex, linked from nowhere)
-        # scripts/ops_board.py. Never blocks a deploy: if it fails, the site goes out without a fresh board.
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          CURIO_OPEN_PRS: ${{ runner.temp }}/open-prs.json
-        run: |
-          gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100" \
-            --jq '[.[] | {number, url: .html_url, head: .head.ref, body}]' > "$CURIO_OPEN_PRS" || echo '[]' > "$CURIO_OPEN_PRS"
-          python -X utf8 scripts/ops_board.py dist
       - if: steps.secrets.outputs.ok == 'true'
         name: Upload new Front Office documents and pictures to R2
         env:
