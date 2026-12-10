@@ -2033,12 +2033,17 @@ def build(course, unit):
             hosts = re.search(r"(unit %d's|next unit's) readiness" % (unit + 1), r['note'], re.I)
             own = [s for s in re.split(r'(?<=\.)\s+|\s*\|\s*', r['note'])
                    if not any(x != d for x in day_nums(s))]
-            named_mins = uniq(m.group(0).lower() for s in own for m in MINS.finditer(s))
+            # lead reads 2026-12-10: minutes the note gives to response are not the item budget
+            named_mins = uniq(m.group(0).lower() for s in own if not re.search(r'\bresponse\b', s, re.I)
+                              for m in MINS.finditer(s))
+            resp_mins = uniq(m.group(0).lower() for s in own if re.search(r'\bresponse\b', s, re.I)
+                             for m in MINS.finditer(s))
             w('- **Time:** %s; %d row%s below to sample.%s'
               % (('%s minutes a day (data/plans/frames.csv)%s' % (mins, ", less 10 for the next unit's readiness check on this day" if hosts else ''))
                  if lo else 'day length not in data/plans/frames.csv', len(full), '' if len(full) == 1 else 's',
                  (' The note budgets its own minutes (%s): fit the items to those, not to the whole day.' % ', '.join(named_mins[:8]))
-                 if named_mins else ''))
+                 if named_mins else '') + (' The note keeps %s for response: the items fit in the rest of the day.'
+                                           % ', '.join(resp_mins[:4]) if resp_mins else ''))
             if reused:
                 w('- **Reused, not collected again (days.csv note):** %s.'
                   % '; '.join('%s from day%s %s' % (c, 's' if len(v) > 1 else '', runs_text(v)) for c, v in reused.items()))
