@@ -103,6 +103,12 @@ earlier unit plan of this course exists, read it first, keep its shape and voice
     and a revise step gives a time each child can use.
   - A picture, cover or caption shown before an exit never shows that exit's answer.
   - Remove every leftover skeleton line, and write the family note in full in English before any other language.
+  - Links are plain: no tracking or referral parameters (`?oai_link_source=`, `utm_`); a phone line is `tel:988`.
+  - An invented teaching case is never cited as a source: the error register's Source reads "from memory (met on
+    day N)".
+  - Items are scored where the frame takes the end-of-unit page (the Check session). An item met on an observe or
+    Application day is that day's exit evidence, given feedback, and a later item scores the same part on a new case.
+  - Re-add every session's minutes after a re-time and write the sum (4 + 13 + 3 = 20).
 - No pipeline notes in the plan (skeleton, gate, run or reviewer remarks); they go in your pull request.
 - Keep under the word cap (UNIT-PLAN.md "Length"; unitplan.py counts it) by choosing less, not by compressing words.
   Plain full sentences for a teacher reading quickly; no slash chains or shorthand.
