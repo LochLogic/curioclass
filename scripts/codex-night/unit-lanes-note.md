@@ -10,6 +10,9 @@ refuses it). Use `python -X utf8` for every script.
   hunks), never by putting a file's text inside a shell command (no Set-Content, WriteAllText, here-strings or
   python -c with the page in it): the sandbox refuses long shell commands with "blocked by policy" or error 206. A
   write refused that way is not a denial: write it again with apply_patch.
+- Create every file and folder with apply_patch too, never with a shell command or script (mkdir, New-Item, a Python
+  open(..., 'w'), a script's --out): on this PC apply_patch cannot write a file or add a file to a folder that a shell
+  command created in this job ("Failed to write file"). The runner has already made _scratch/reads/ for you.
 - Never run scripts/gate.py, not even where the brief says to (the baseline before any change and the check after):
   it starts child processes, which the sandbox refuses with `PermissionError: [WinError 5] Access is denied`. The
   runner runs gate.py and unitplan.py check itself before and after your job and hands any new failures back to you.
