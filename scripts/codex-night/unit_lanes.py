@@ -129,7 +129,15 @@ def codex_left():
             rl, _ = json.JSONDecoder().raw_decode(tail[i + len('"rate_limits":'):].lstrip())
         except ValueError:
             continue
+        if not isinstance(rl, dict):
+            continue    # "rate_limits": null
         wins = [w for w in (rl.get('primary'), rl.get('secondary')) if isinstance(w, dict) and 'used_percent' in w]
+        # A window whose resets_at has passed has refilled: the newest log may predate the reset when every lane is
+        # waiting and no session has run since, so reading it as still spent would keep the lanes waiting forever.
+        fresh = [w for w in wins if not (w.get('resets_at') and float(w['resets_at']) < time.time())]
+        if wins and not fresh:
+            return 100.0, None
+        wins = fresh
         if wins:
             w = max(wins, key=lambda w: float(w['used_percent']))
             return round(100 - float(w['used_percent']), 1), w.get('resets_at')
@@ -403,9 +411,17 @@ def self_test():
         SESSIONS = Path(t)
         d = SESSIONS / '2026' / '12' / '10'
         d.mkdir(parents=True)
-        (d / 'rollout-x.jsonl').write_text('{"x":1}\n{"rate_limits":{"primary":{"used_percent":40.0,"resets_at":5},'
+        later = int(time.time()) + 3600
+        (d / 'rollout-x.jsonl').write_text('{"x":1}\n{"rate_limits":{"primary":{"used_percent":40.0,"resets_at":%d},'
+                                           '"secondary":{"used_percent":98.5,"resets_at":%d}}}\n' % (later, later + 1),
+                                           encoding='utf-8')
+        assert codex_left() == (1.5, later + 1), codex_left()
+        # Both windows past their reset: refilled, even though the log still says 98.5 used.
+        (d / 'rollout-x.jsonl').write_text('{"rate_limits":{"primary":{"used_percent":99.0,"resets_at":5},'
                                            '"secondary":{"used_percent":98.5,"resets_at":9}}}\n', encoding='utf-8')
-        assert codex_left() == (1.5, 9), codex_left()
+        assert codex_left() == (100.0, None), codex_left()
+        (d / 'rollout-x.jsonl').write_text('{"rate_limits":null}\n', encoding='utf-8')
+        assert codex_left() == (None, None), codex_left()
     SESSIONS = keep
     print('self-test ok')
 
