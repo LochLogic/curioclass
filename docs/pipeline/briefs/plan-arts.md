@@ -123,6 +123,21 @@ change its carried list.
   - An item asks every part its id and the frame's evidence line name: "or" and "if" in a prompt drop a part.
   - "Builds on" comes from the progression's `assumes` and the frame's Seams row; the showing line copies the frame's
     audience and the day days.csv gives it.
+- From the media arts and theater K to 2 final reads (2026-12-10), faults that failed most units again:
+  - "Browser check" or a home page never meets a frame, scope or days.csv line that says the plan records or checks a
+    page: name the item page you opened. If none can be found, write "to be named" and why; never a title no checked
+    page shows.
+  - A series, exhibition or body of work is not a work: name one piece and check the rest for content unsuitable for
+    young children. Read or watch the end of every tale and film studied; add a content note or swap it.
+  - Copy the frame's safety rules word for word (the screen rule included) and list every day the risk is in
+    children's hands: acting, film, sound replay and found sound-maker days too. Kindergarten shakers are sealed by an
+    adult and never mouthed; puppet sticks are sticks.
+  - "Carried" copies the frame's Models carried row; "Builds on" comes only from the progression's `assumes` and the
+    frame's Seams rows; Field 4's last-use days come from the skeleton table (check and respond days count).
+  - Every showing day shows its minutes; a showing outside the class (partner class, hall, library) asks the family's
+    yes. The unseen work in a check is never one the unit studied.
+  - A family note dates a work by the work itself, not by the edition used for its rights; a living maker's "As of"
+    line says what was found and where.
 - Scored work is made on an earlier day than the score and has had its critique and revision first.
 - Leans on other subjects (STANDARD.md 6) are named, never retaught: music note values lean on math fractions, dance
   on PE motor skills, theater on ELA reading and speaking.
