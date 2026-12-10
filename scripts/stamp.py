@@ -42,6 +42,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAMPS = ROOT / 'data' / 'plans' / 'stamps.csv'
+# Lemay, 2026-12-10: once data/plans/stamps.d/ exists, each record call writes its own small file there instead of
+# appending to stamps.csv, so pull requests that each add reads never conflict on one shared last line. stamps.csv
+# keeps every older row and is read first; the stamps.d files follow in name order (UTC time first in the name).
+STAMPS_D_REL = 'data/plans/stamps.d'
 COLS = ['node', 'files', 'hashes', 'date', 'report', 'reader', 'result',   # result: pass, or fail (since 2026-12-01)
         'kind', 'anchor', 'parents',   # course chain (scripts/chain.py, 2026-12-02): read kind, anchor, parent anchors
         'keys',                        # day files: their hashes with the day number left out (moved, not changed)
@@ -113,11 +117,51 @@ def file_hash(rel):
     return hashlib.sha256(data).hexdigest()[:16]
 
 
+def stamps_dir():
+    return STAMPS.parent / 'stamps.d'
+
+
+def stamp_files():
+    """Every file that holds stamp rows, in reading order: stamps.csv, then stamps.d/*.csv by name."""
+    out = [STAMPS] if STAMPS.exists() else []
+    d = stamps_dir()
+    return out + (sorted(d.glob('*.csv')) if d.is_dir() else [])
+
+
+def _read_file(path):
+    with io.open(path, encoding='utf-8-sig', newline='') as f:
+        return [{k: (r.get(k) or '') for k in COLS} for r in csv.DictReader(f)]
+
+
+def _write_rows(new):
+    """Record new rows: a new file in stamps.d/ when that folder exists, else appended to stamps.csv."""
+    if not new:
+        return None
+    d = stamps_dir()
+    if d.is_dir():
+        import secrets
+        name = '%s-%s.csv' % (dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ'), secrets.token_hex(3))
+        path = d / name
+        with io.open(path, 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, COLS, lineterminator='\n')
+            w.writeheader()
+            w.writerows({k: r.get(k) or '' for k in COLS} for r in new)
+        return path
+    _migrate()
+    fresh = not STAMPS.exists()
+    with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, COLS, lineterminator='\n')
+        if fresh:
+            w.writeheader()
+        w.writerows({k: r.get(k) or '' for k in COLS} for r in new)
+    return STAMPS
+
+
 def rows():
-    if not STAMPS.exists():
-        return []
-    with io.open(STAMPS, encoding='utf-8', newline='') as f:
-        return list(csv.DictReader(f))
+    out = []
+    for p in stamp_files():
+        out += _read_file(p)
+    return out
 
 
 _latest = None
@@ -233,19 +277,23 @@ def moved(node):
 def backfill_keys(write=False):
     """Fill `keys` on day rows whose files still have the hashes the read saw (so the key is of that same text).
     Returns how many rows it fills."""
-    rd, n = rows(), 0
-    for r in rd:
-        if r['node'].startswith('day:') and not r.get('keys'):
-            fs, hs = r['files'].split('; '), r['hashes'].split('; ')
-            if len(fs) == len(hs) and all(file_hash(f) == h for f, h in zip(fs, hs)) and _keys_of(fs):
-                r['keys'] = _keys_of(fs)
-                n += 1
+    n = 0
+    for path in stamp_files():
+        rd, m = _read_file(path), 0
+        for r in rd:
+            if r['node'].startswith('day:') and not r.get('keys'):
+                fs, hs = r['files'].split('; '), r['hashes'].split('; ')
+                if len(fs) == len(hs) and all(file_hash(f) == h for f, h in zip(fs, hs)) and _keys_of(fs):
+                    r['keys'] = _keys_of(fs)
+                    m += 1
+        n += m
+        if write and m:
+            with io.open(path, 'w', encoding='utf-8', newline='') as f:
+                w = csv.DictWriter(f, COLS, lineterminator='\n')
+                w.writeheader()
+                for r in rd:
+                    w.writerow({k: r.get(k) or '' for k in COLS})
     if write and n:
-        with io.open(STAMPS, 'w', encoding='utf-8', newline='') as f:
-            w = csv.DictWriter(f, COLS, lineterminator='\n')
-            w.writeheader()
-            for r in rd:
-                w.writerow({k: r.get(k) or '' for k in COLS})
         _reset()
     return n
 
@@ -363,13 +411,7 @@ def sweep(write=False):
                             keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else '', trust=''))
             last[n] = day
     if write and new:
-        _migrate()
-        fresh = not STAMPS.exists()
-        with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
-            w = csv.DictWriter(f, COLS, lineterminator='\n')
-            if fresh:
-                w.writeheader()
-            w.writerows(new)
+        _write_rows(new)
         global _latest
         _latest = None
     return new
@@ -560,16 +602,10 @@ def add(node, report, reader, files=None, date=None, hashes=None, result='pass',
         anchor, parents = chain.anchor_for(node, fs, hs, result, kind, ripple)
     elif result == 'pass' and chain.tracked(node):   # outside the chains: the parent text read against, for delta reads
         parents = chain.parent_record(node)
-    _migrate()
-    new = not STAMPS.exists()
-    with io.open(STAMPS, 'a', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, COLS, lineterminator='\n')
-        if new:
-            w.writeheader()
-        w.writerow(dict(node=node, files='; '.join(fs), hashes='; '.join(hs),
-                        date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result,
-                        kind=kind if kind != 'full' else '', anchor=anchor, parents=parents,
-                        keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else '', trust=trust))
+    _write_rows([dict(node=node, files='; '.join(fs), hashes='; '.join(hs),
+                      date=date or dt.date.today().isoformat(), report=report, reader=reader, result=result,
+                      kind=kind if kind != 'full' else '', anchor=anchor, parents=parents,
+                      keys=_keys_of(fs) if all(file_hash(x) == h for x, h in zip(fs, hs)) else '', trust=trust)])
     global _latest
     _latest = None
     return state(node)
@@ -897,6 +933,17 @@ def self_test():
         assert shown('day:demo:2', 'a') == 'd' and shown('day:demo:3', 'a') == 'f'
         (dd / 'd002.md').write_text('---\nday: 2\n---\nsing louder\n', encoding='utf-8')
         assert state('day:demo:2') == 'bare' and not moved('day:demo:2')   # moved and edited: waits for a re-read
+        # stamps.d (2026-12-10): with the folder present a record goes to its own file; stamps.csv is left as it was
+        n0 = len(rows())
+        before = STAMPS.read_text(encoding='utf-8')
+        stamps_dir().mkdir()
+        add('unit:demo:3', 'docs/reviews/r.md', 'tester', result='fail')
+        _reset()
+        assert STAMPS.read_text(encoding='utf-8') == before and len(list(stamps_dir().glob('*.csv'))) == 1
+        assert len(rows()) == n0 + 1 and state('unit:demo:3') == 'failed'   # the newer file's row is the latest
+        add('unit:demo:3', 'docs/reviews/r.md', 'tester')
+        _reset()
+        assert len(list(stamps_dir().glob('*.csv'))) == 2 and state('unit:demo:3') == 'held'
         STRICT = was2
     ROOT, STAMPS = keep
     _latest = _reports = _triage = _prs = None
