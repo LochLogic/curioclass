@@ -1,40 +1,37 @@
 STATUS: PASS
 Line: unit computer-science-grade-4 3
 
-I read Unit 3 with its rendered facts, the course frame and scope and sequence, the six day rows, the grade 3 and grade 5 handoffs, the named standards and the computer science unit guidance. The draft needed repairs to the day 13 evidence, the shared-device rotation and the short-period retries. The fixes fit the existing day rows and minutes. I re-read the finished plan against the same sources. The line numbers below refer to the draft as found.
+I read the full unit plan with its generated facts, the frame and scope, the six day rows, the three data standards and their progression handoffs. The library tally and its keys work. Four discrepancies needed repair before the contributor pass, including a short-period response that collected the teacher's evidence too late to guide reteaching.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s03.md:8 | FIRM | Day 13 evidence | Pairs checked that cells moved together but did not explain why each row represents one book, as the day goal asks. | Ask each pair to explain the connection from book to card to row during the sort and check. |
-| s03.md:111 | FIRM | Shared devices | Four groups of pairs were listed without a runnable turn length. At an assessment station, the full device task takes 15 minutes per student, allowing only two students to finish in the 30-minute sitting. | Give each practice station four rounds and divide the entry or chart checks among the pairs. On day 17 use two independent assessment turns per device and record paper evidence for everyone else. |
-| s03.md:97 | FIRM | Short-period response | Six minutes of retry time could require a whole table, chart, report and case from one student. | Assign the missed look-fors in two-minute parts and use the new two-record, two-bar and case forms. Collect the deferred case before any repair and compare it with a new case after class. |
-| s03.md:77 | SOFT | Exit cue | The day 15 prompt supplies the question and process in the same form students are asked to write. | Show a collection strip and chart, then ask students to turn the evidence into a report. |
+| s03.md:104 | FIRM | Response | The short-period teacher marked the deferred case after day 18, yet had to reteach and retry the missed part on day 18. The sorting retry also presented the required order alongside the cards. | Have students check the original slip against look-fors before repairs, assign a fresh retry by the missing part, and keep retry answers in the teacher key. |
+| s03.md:49 | FIRM | Assessment equipment | The default sitting required a combined digital report although field 8 says the report view is unavailable. | Have each student write beside the printed or hand-drawn chart for item 2 and record partial evidence even when a device was available for item 1. |
+| s03.md:37 | FIRM | Retrieval | Day 16 asked students to pick a survey question. The day row and frame require them to explain whom it excludes and why. | Ask for the reason in the student prompt and keep the supply comparison. |
+| s03.md:11 | FIRM | Frame agreement | The plan omitted the disposition and the five to eight words the frame assigns to each unit. | Name curiosity and teach record, row, attribute, column, table, chart and scale with the books and chart. |
+| s03.md:82 | SOFT | Exit evidence | The fresh day 15 ticket assesses writing the report. Revision is visible only in the earlier partner-feedback work. | Read the before-and-after sentence with the ticket when judging revision. |
+| s03.md:116 | SOFT | Tool reference | Field 8 points to the queued report view. The course TOOL-ASKS.md file specified in APPROACH does not exist. | Add its direct link beside the existing queue reference when the course file exists. |
 
-Counts: 3 FIRM, 1 SOFT.
+Counts: 4 FIRM, 2 SOFT.
 
-For the layer above:
-
-- Day 14 is labeled Application while the frame and day note call the data-table-to-visualization link new in grade 4. The plan applies the grade 3 table and scaled-graph handoffs and models one worked transfer before pairs chart. Clarify in the scope whether the day is intended as application of those earlier models or first explicit instruction in generating a chart from a table. If first instruction is intended, the glossary places that kind under Understanding.
-- The day 16 base-credit line points to archived lesson 6. Its public page describes a flight search with set constraints. The grade 4 task uses original fictional cases about effects on people. At source loading, describe the connection as using a database in context and give the fictional cases their own credit. L149 remains open. The public lesson descriptions and published terms were available. The lesson downloads require sign-in, so the package rights and embedded third-party materials are a browser check before reuse. The plan depends on no download or third-party asset. [Archived lesson 6](https://www.raspberrypi.org/curriculum/archived/key-stage-2/data-and-information-flat-file-databases/databases-in-real-life) · [Publisher terms](https://teachcomputing.org/terms-conditions)
-- The dedicated report view is queued in L148. `spreadsheet` is a listed offline table and chart stand-in and the plan records E4-DAT-DI-10 as part met while the view is unavailable. The course's intended TOOL-ASKS file is absent, so the plan links the existing queue entry. The lead can give the mode its permanent instrument and tool-ask entry when the spec is filed.
-
-For the layers below: none.
+For the layer above: none
+For the layers below: none
 
 Checked:
 
-- Compared all six generated rows word for word with days.csv, including goals, kinds, school days and notes. Checked retrieval on days 13 to 16, Section 3.1 ownership, the three assessment items, the day 18 response and the day 24 case sample. The Grade 3 year-end response carries the three prerequisite rows up to day 27, so retrieval is the correct treatment.
-- Tallied the fallback book set as 5 stories, 4 facts books and 3 poetry books. Sorted the six fan records as F 3, B 6, D 9, A 12, C 15 and E 18. Checked the chart keys, the case decision links, each wrong-answer letter and the fresh retry forms. Compared the new practice and retrieval situations with Units 1 and 2. Expected errors are labeled from memory.
-- Checked the 40- and 30-minute totals for the assessment, response and written-feedback day. Shared station capacity counts independent turns. Read the safety steps for every equipment day and the seated card work, the paper paths and the fictional-case sensitivity instructions. `python -X utf8 scripts/check_safety.py` returned `safety scan: all tools clean`.
-- Checked the publisher's five public lesson descriptions, the terms and the independent review's key stage 2 data section. The terms exclude third-party works from ordinary reuse and the lesson 3 page names an outside product. The plan uses its own cards, datasets and cases. [Archived unit](https://www.raspberrypi.org/curriculum/archived/key-stage-2/data-and-information-flat-file-databases) · [Independent Content Review](https://media.teachcomputing.org/Extracts_from_the_Independent_Content_Review_for_the_NCCE_9206cf513c.pdf#page=8)
+- All six day-list rows match days.csv word for word. Section 3.1 owns days 13 to 18. Retrieval, the day 17 sitting, day 18 response and unscored carry to day 24 match the scope.
+- Checked all three owned data rows, their incoming and outgoing links, the earlier scaled-graph lean, the book dataset, whole-record sorts, bar scales, report samples and case effects. The twelve books give 5, 4 and 3. Day 16 is the one scheduled unplugged day. All cases are invented and class counts concern objects.
+- Checked teacher look-fors, two contrasting samples, new retry forms, device and paper evidence, the partial-base attribution and the outstanding third-party rights check. No claim of clearance was needed for original cards.
+- In 40 minutes, 15 devices serve 30 students in two 15-minute turns plus 4 minutes to settle, 2 to collect and 4 to close. The short sitting uses 2 + 12 + 12 + 4. Day 18 then uses 10 + 3 + 5 + 6 + 2 + 4 = 30. Timing is a paper check.
 
-Not checked: section plans, days or item files, the gated source packages, the future report view or classroom implementation. The course gate is run by the lead's runner.
+Not checked: section plans, days, items.
 
-The read found 3 FIRM. Fixed in the unit plan and re-checked:
+The read found 4 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 2 now asks pairs to explain the one-book-per-row relationship.
-2. Field 5 gives complete independent assessment turns, separate practice rotations and assembly of the shared practice table.
-3. Fields 5 and 7 give smaller retries after the separately collected short-period case, with keyed evidence for each component.
+1. Fields 5 and 7 separate retry prompts from answers and identify missed case parts before reteaching.
+2. Field 5 gives the currently usable report format and the evidence to record.
+3. Field 4 restores the reason to the day 16 retrieval.
+4. Field 2 names the vocabulary and disposition in the activities that teach them.
 
-unitplan.py check: 0 failures on s03.md. Result after fixes: PASS. The course command also reports the s04.md starter's TODO and goal-map errors, outside this read.
-
-<!-- read-hashes {"unit:computer-science-grade-4:3": {"docs/courses/computer-science-grade-4/s03.md": "317cae3ab780ea3f"}} -->
+unitplan.py check: 0 failures on s03.md. Result after fixes: PASS.
+<!-- read-hashes {"unit:computer-science-grade-4:3": {"docs/courses/computer-science-grade-4/s03.md": "a04f76a245f5d763"}} -->
