@@ -138,6 +138,14 @@ change its carried list.
     yes. The unseen work in a check is never one the unit studied.
   - A family note dates a work by the work itself, not by the edition used for its rights; a living maker's "As of"
     line says what was found and where.
+- From the dance K to 2 final reads (2026-12-10), new faults on top of the lists above:
+  - Date a work by its first performance, and give an archive item its own title. Read every picture book and film to
+    the end, and a double bill's or program's warnings, before writing "no content note"; check a work's age advice
+    on its own page. A contest, a festival or a tradition is not a work: name one dance.
+  - Never name a piece, a teacher or a "confirmed" check from memory or from a later read: write "to be named" and use
+    the frame's leave-out line. Never give a living artist a heritage no source states.
+  - The Showing line names which look-fors the seated or one-limb version shows. Teacher's-spot timings are per child
+    and must fit the frame's minutes per group; check days score the dance that was critiqued and revised.
 - Scored work is made on an earlier day than the score and has had its critique and revision first.
 - Leans on other subjects (STANDARD.md 6) are named, never retaught: music note values lean on math fractions, dance
   on PE motor skills, theater on ELA reading and speaking.
