@@ -21,7 +21,8 @@ Run each lane from its own git worktree (S:\CurioClass-lanes\<lane>) so lanes ne
 
 State (git-ignored): _scratch/unit-lanes/<lane>/ in the worktree: run.log, usage.csv, jobs/. Stop gently with a STOP
 file in that folder, or STOP in the shared folder named by --stop-dir (default the worktree's _scratch/unit-lanes/).
-A usage limit pauses the lane 30 minutes and the same job runs again.
+A usage limit pauses the lane 30 minutes and the same job runs again. Soft stop: no job starts while the tightest
+Codex window has 2 percent or less left (codex_left, from ~/.codex/sessions); the lane waits until it refills.
 """
 import argparse
 import csv
@@ -42,6 +43,10 @@ PY = sys.executable
 BATCH = 2
 MAX_READS = 3
 STALL, TIMEBOX, LIMIT_PAUSE = cl.STALL, cl.TIMEBOX, cl.LIMIT_PAUSE
+# Soft stop (Lemay, 2026-12-10: "we can use it all", but stop softly in the last 1 or 2 percent): no new job starts
+# while the tightest Codex window has SOFT_FLOOR percent or less left; the lane waits and goes on once it refills.
+SOFT_FLOOR = 2.0
+SESSIONS = Path.home() / '.codex' / 'sessions'
 
 # Lanes: one per family (AGENTS.md "Serially up through the grades": a subject, health or PE). Arts and Music are
 # Gemini's; personal finance is folded into economics; world languages are shelved.
@@ -103,6 +108,32 @@ def unit_states(course):
 def layer_line(out, title):
     m = re.search(r'^  %s\s+(\w+)\s+(\d+) of (\d+) green' % re.escape(title), out, re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+def codex_left():
+    """(percent left in the tightest Codex rate-limit window, its resets_at or None), from the newest rate_limits any
+    Codex session logged (every session, the lanes' and the app's, shares one budget); (None, None) when none says."""
+    days = sorted((d for d in SESSIONS.glob('*/*/*') if d.is_dir()), reverse=True)[:3]
+    files = sorted((f for d in days for f in d.glob('rollout-*.jsonl')), key=lambda f: f.stat().st_mtime, reverse=True)
+    for f in files[:8]:
+        try:
+            with open(f, 'rb') as h:
+                h.seek(max(0, f.stat().st_size - 4_000_000))
+                tail = h.read().decode('utf-8', 'replace')
+        except OSError:
+            continue
+        i = tail.rfind('"rate_limits":')
+        if i < 0:
+            continue
+        try:
+            rl, _ = json.JSONDecoder().raw_decode(tail[i + len('"rate_limits":'):].lstrip())
+        except ValueError:
+            continue
+        wins = [w for w in (rl.get('primary'), rl.get('secondary')) if isinstance(w, dict) and 'used_percent' in w]
+        if wins:
+            w = max(wins, key=lambda w: float(w['used_percent']))
+            return round(100 - float(w['used_percent']), 1), w.get('resets_at')
+    return None, None
 
 
 def written(course, n):
@@ -240,6 +271,14 @@ class Lane:
             if self.stopped():
                 self.log('STOP seen; lane ends')
                 return None
+            left, reset = codex_left()
+            if left is not None and left <= SOFT_FLOOR:
+                self.log('%s: Codex has %.1f%% left (soft stop at %.0f%%, resets_at %s); waiting 30 minutes before '
+                         'starting it' % (name, left, SOFT_FLOOR, reset))
+                end = time.time() + LIMIT_PAUSE
+                while time.time() < end and not self.stopped():
+                    time.sleep(60)
+                continue
             j = self.codex(name, prompt, model)
             if not j['limit']:
                 return j
@@ -357,6 +396,17 @@ def self_test():
     assert layer_line(out, 'Unit plans') == ('open', 0, 4)
     note = NOTE_FILE.read_text(encoding='utf-8')
     assert 'Never run git' in note and 'apply_patch' in note and '{root}' in note and '—' not in note + __doc__
+    import tempfile
+    global SESSIONS
+    keep = SESSIONS
+    with tempfile.TemporaryDirectory() as t:
+        SESSIONS = Path(t)
+        d = SESSIONS / '2026' / '12' / '10'
+        d.mkdir(parents=True)
+        (d / 'rollout-x.jsonl').write_text('{"x":1}\n{"rate_limits":{"primary":{"used_percent":40.0,"resets_at":5},'
+                                           '"secondary":{"used_percent":98.5,"resets_at":9}}}\n', encoding='utf-8')
+        assert codex_left() == (1.5, 9), codex_left()
+    SESSIONS = keep
     print('self-test ok')
 
 
