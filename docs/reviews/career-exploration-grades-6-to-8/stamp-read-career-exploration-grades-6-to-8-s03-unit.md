@@ -1,49 +1,43 @@
-STATUS: FAIL
+STATUS: PASS
 Line: unit career-exploration-grades-6-to-8 3
 
-I read Making and building with its rendered plan facts, the course frame and scope, the unit's day and progression rows, and the named career education standards and planning guidance. As found, the starter had the correct day list but no usable readiness check, assessed work or family note. Its response schedule also contradicted its own day list. Nine faults were fixed in s03.md. The remaining fault is a calendar figure copied from days.csv that disagrees with both green parent documents. Locations in the table refer to the plan as found.
+I read “Making and building” with its plan facts, frame, scope and sequence, day rows, progression handoffs, named standards and career education planning guidance. The cold read found five FIRM faults. The grade 7 placement lacked its worked math examples, the short path referred feedback to a folded day, two data items reused practice results, one assessment case repeated a teaching case, and one error code sent students to the wrong repair. All five were fixable in the unit plan. The day list matched the ledger as found.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s03.md:116 | FIRM | Parent agreement | The mandatory day 40 row starts SEL unit 13 on school day 3. The frame and scope start it on day 13. Editing the copy alone would break the word-for-word day list. | Correct days.csv:41 from “school days 3 to 25” to “school days 13 to 25”, then refresh the copied row and reread. Open. |
-| s03.md:50 | FIRM | Assessment | All 19 code rows were empty. The teacher could neither administer the four unseen decisions and required short prompts nor judge the revised work. | Supply the prompts, keys, section ownership, separately scored plan and practice evidence, look-fors, and contrasting samples. |
-| s03.md:32 | FIRM | Readiness | Day 30 reserved ten minutes but provided no questions, keys or reteach. The retrieval prompts were also blank. | Supply the two keyed readings, a ten-minute day 32 reteach and prompts for the scheduled retrievals. |
-| s03.md:85 | FIRM | Calendar | Field 7 took ten minutes from day 45 for unit 4 readiness. The day 45 row explicitly reserves that check for day 47. | Put readiness on day 47 and use day 45 for response and private plan revision. |
-| s03.md:11 | FIRM | Teaching and handoff | The inquiry, models and handoffs were writer prompts. The unit gave no way to teach the timeline before running the line or to carry the three draft decisions and attachments through written feedback. | Specify the cases, model withdrawal, field decisions, collection and feedback days, portfolio choice and later use. |
-| s03.md:72 | FIRM | Daily evidence | No exit or practice shape was supplied for any of the 13 teaching days. | Give each day a single fresh exit, matching goal verb, distinct practice and scoring example. |
-| s03.md:78 | FIRM | Marking and response | The blank error register and marking instructions provided neither a basis for forming the required groups nor time for the teacher's private scoring. | Connect lettered errors to repairs, separate marking from response, and budget the assessment, private marking and four-group response. |
-| s03.md:91 | FIRM | Field-task feasibility | The scissors rules existed in the day list, but the blank supplies field gave no classroom setup, paper access or way to fit the two trials, written work, cleanup and collection. | Give six tables of five the printed materials and a timed line routine, with seated cutting, a precut option and counted returns. |
-| s03.md:95 | FIRM | Family access and privacy | Day 31 sent home a family note that existed in neither language. No voluntary alternative to asking about someone's actual work was available to families. | Write English and Spanish notes with an optional work question, trusted-adult, invented-worker and public-profile paths, and the student's sharing choice. |
-| s03.md:99 | FIRM | Occupational evidence | The unit promised national figures and training comparisons but identified no dated figure for its opening job card and no source for the seven cost and time examples. | Anchor the job cards to the cited federal profiles and May 2025 wage data. Identify sources to check for each training route, rights, verification status and the remaining production work. |
+| s03.md:36 | FIRM | Feedback before scoring | Field 2 puts written feedback on the new option and trade-offs after day 42. The nine-session path folds day 42 and gives no replacement collection point for that feedback. | Collect both trade-offs and the added option with the day 40 private plan and give the written cue before day 43. |
+| s03.md:51 | FIRM | Grade 7 readiness | The plan treats both math tasks as prior-year retrieval. The frame requires worked examples when grade 7 math runs alongside this course. | Model a 5% allowance on 20 boards on day 37. On day 40, model time and fuel per mile from one 15-mile trip before students try the retrieval prompt. |
+| s03.md:94, 95 | FIRM | Unseen data | Item 2 repeats the six extra tiles described as class work in the plan sample. Item 3 repeats the day 43 exit's short-route 3 gallons, long-route 2 gallons and winning order. Only one route in the item meets the deadline, so time alone selects it. | Use a 2-by-7-square plan with a 63-tile order. Give both stop orders 28 miles and enough time to finish, with different time and fuel rates. |
+| s03.md:102 | FIRM | Unseen workplace case | Day 32 teaches the wrong recorded count and asks why the skill matters at work and school. Item 5 repeats that event and question despite day 44's requirement for a new case. | Give two inconsistent gauge readings. Keep the two-setting explanation and score a consequence in each. |
+| s03.md:103, 169 | FIRM | Diagnosis and response | Item 6 marks “Both have jobs” as I, a skill named without evidence, though the answer names no skill. Replaying one handoff also leaves the transfer between jobs untested. | Use “They both use scheduling” as the I sample. For items 5 and 6, use paired cards to show what the same skill accomplishes in both settings. |
+| s03.md:45 | SOFT | Readiness evidence | A student can repeat the electrician card heading and earn credit without deciding what the US median tells a local applicant. | Ask what that card lets a student conclude about a local starting-pay claim. Accept an answer that distinguishes the population and measure. |
+| s03.md:126 | SOFT | Exit independence | The day 31 exit puts a second inspector on the same map just after the hook places Jo in inspection. | Use a worker who designs the product, and key the placement to Engineering. |
+| s03.md:135 | SOFT | Exit cue | The clinic prompt supplies the later stop that the sample answer proposes. | Give the clinic's opening time and the route's flexible delivery window. Ask for a change and its effect. |
 
-Counts: 10 FIRM, 0 SOFT.
+Counts: 5 FIRM, 3 SOFT.
 
-For the layer above: In data/plans/career-exploration-grades-6-to-8/days.csv:41, change “SEL unit 13, school days 3 to 25” to “SEL unit 13, school days 13 to 25” to match frame.md:130 and scope-and-sequence.md:126. Then refresh the day 40 copy in s03.md. Separately, in frame.md:110 change “Samples units 4 to 6” to “Samples units 1 and 3 to 6” to match the items already listed in that cell and scope-and-sequence.md:218. The detailed year-end item list is teachable as written.
-
-For the layers below: none.
+For the layer above: none
+For the layers below: none
 
 Checked:
 
-- Compared all 15 copied day rows word for word, including the safety notes. Checked section 3.1, the 8 understanding, 5 application, 1 check and 1 respond days, the shorter path, readiness, retrieval and both course-level checks.
-- Checked 16 placed skills, 19 assessed codes, and the reciprocal links on all 28 one-hop progression handoffs. Compared cluster and practice IDs and the nine learner-goal codes with their named standards. The course has no DEFAULTS.md.
-- Worked the four fixed-key items: 18 seconds per piece, 54 tiles, Oak at 36 minutes and 2 gallons, and $370 in 2026. Checked the teacher-judged samples and the written feedback available before day 43. The US median wages on the inspector, electrician and logistician profiles agree with the cited May 2025 figures.
-- Checked time for 30 students. Day 34 takes 4 + 8 + 7 + 10 + 11 + 5 = 45 minutes. Day 43 takes 5 + 10 + 12 + 13 + 5 = 45. Day 44 takes 3 + 12 + 20 + 5 + 5 = 45. The teacher's 5 × 30 = 150 minutes of marking is after class. No readiness minutes come out of day 45.
-- Checked both family notes, private plan handling, the unranked routes, disability representation, sources for sensitivity and safety, and the printed alternative to the shared screen. The as-found unit check flagged writer prompts, the missing Spanish note and the missing goal map. The final check printed PASS for s03.md and no unit 3 section-file findings.
+- Compared all six displayed day-list cells word for word on each of the 15 rows. Verified section 3.1, the 8/5/1/1 day-kind split, 16 owned progression rows, 19 assessed codes, grade 10 handoffs, eight retrieval days, readiness on day 30, the day 44 assessment and day 45 response. Day 46 samples units 1 and 2. Day 47 holds unit 4 readiness. The year-end check returns to the trade-off.
+- Checked the 13 teaching-day exits, four fixed keys, and the look-fors and two samples for teacher-judged work. The revised private plan, chosen piece and four practice attachments follow written feedback. Each practice has its own evidence even when the student chooses a piece from another cluster.
+- Recalculated the new keys. The floor covers 56 square feet and needs 7 extra tiles. Pine takes 42 minutes and 4 gallons. Oak takes 35 minutes and 7 gallons. Both meet 46 minutes, so Pine saves fuel.
+- For six tables of five, short-path day 34 takes 10 + 4 + 6 + 5 + 6 + 9 + 5 = 45 minutes including reteach and cleanup. Full-path day 34 takes 4 + 8 + 7 + 10 + 11 + 5 = 45. Day 43 takes 5 + 10 + 12 + 13 + 5 = 45. Day 44 takes 3 + 12 + 20 + 5 + 5 = 45, with the portfolios already revised. Day 45 takes 5 + 15 + 10 + 10 + 5 = 45. Outside class, written feedback takes 90 minutes after each field task and 30 minutes for the trade-offs and option. Assessment marking takes 5 × 30 = 150 minutes.
+- Confirmed the three May 2025 national median annual wages in the cited handbook profiles. The remaining six profiles and seven route examples are marked for source checks before use. [Quality control inspectors](https://www.bls.gov/ooh/production/quality-control-inspectors.htm), [electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm), [logisticians](https://www.bls.gov/ooh/business-and-financial/logisticians.htm).
+- Checked the subject's unit fields, the paper path, scissor handling and count, optional school lab training, plan privacy, alternatives to family disclosure in both languages, representation of disabled workers in the trades, and the military route's service commitment and recruiter-material controls. No course DEFAULTS.md is present.
 
 Not checked: section plans, days, items.
 
-The read found 10 FIRM. Fixed in the unit plan and re-checked:
+The read found 5 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now maps all 19 assessed codes to prompts or revised evidence with keys and scoring criteria.
-2. Field 4 now supplies day 30's check, day 32's reteach and the scheduled retrievals.
-3. Field 7 moves the next readiness check from day 45 to day 47.
-4. Fields 2 and 3 now trace teaching, model withdrawal, feedback, portfolio and plan handoffs.
-5. Field 5 now supplies the 13 teaching-day exits, practice shapes and examples.
-6. Fields 6 and 7 now connect errors to response groups and budget assessment, private marking and response.
-7. Field 8 now specifies materials, access, hazards, controls and the timing of the second production trial.
-8. Field 9 now gives families the unit note and optional work question in both languages.
-9. Field 10 now identifies dated evidence, sources to check, sensitivity and safety questions, and materials still to make.
+1. Field 3 puts short-path written feedback between the day 40 draft and day 43 revision.
+2. Field 4 supplies both grade 7 worked examples before independent practice.
+3. Field 5 gives items 2 and 3 new data, keys and example misses.
+4. Field 5 gives item 5 a new workplace case and two matching sample answers.
+5. Fields 5 and 7 align the item 6 miss with error I and give the teacher a two-setting repair.
 
-unitplan.py check: 0 failures on s03.md. Result after fixes: FAIL.
+unitplan.py check: 0 failures on s03.md. Result after fixes: PASS.
 
-<!-- read-hashes {"unit:career-exploration-grades-6-to-8:3": {"docs/courses/career-exploration-grades-6-to-8/s03.md": "aa1450c6088405c8"}} -->
+<!-- read-hashes {"unit:career-exploration-grades-6-to-8:3": {"docs/courses/career-exploration-grades-6-to-8/s03.md": "4bbe876c4815e6c0"}} -->
