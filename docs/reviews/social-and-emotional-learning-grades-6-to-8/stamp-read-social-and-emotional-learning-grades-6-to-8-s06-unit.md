@@ -1,49 +1,46 @@
 STATUS: FAIL
 Line: unit social-and-emotional-learning-grades-6-to-8 6
 
-I read Unit 6, *Our class proposal*, in full with its generated facts, the frame, scope and sequence, day rows, SEL progression and named standards. The day list and assessment placements matched. As found, the plan had eight hard faults in instruction, scoring and timing. All eight were fixed. One further fault remains above the unit. Health Unit 8 runs through week 28, so SEL Unit 6 cannot both start in week 27 and follow its completion. Locations below refer to the rechecked text.
+I read Unit 6, *Our class proposal*, with its data-backed fields, the course frame and scope, and the grade 5 to 7 progression handoffs. The nine-day list matched its source exactly. The read found eight faults fixable in the unit and one scheduling conflict that requires a scope edit. The revised plan follows the frame and day 54 on the health handoff. It cannot also follow the scope's instruction to start after health unit 8.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| scope-and-sequence.md:72 | FIRM | course order | The scope says “after health units 7 and 8.” The frame's Unit 6 row and the day 54 note put Health Unit 7 first and Health Unit 8 alongside SEL. | Replace the scope bullet with “Order: Health unit 7 comes first (weeks 22 to 24). Health unit 8 (weeks 25 to 28) overlaps the start of SEL unit 6 in week 27.” |
-| s06.md:83 | FIRM | short-period timing | With both bridges, day 54 retained 10 + 9 + 6 minutes before even a 3-minute close. Day 64 allowed four 5-minute groups in a 14-minute work block. | Give day 54 a 10 + 4 + 3 + 3 schedule. On day 64 use two 7-minute groups between a 3-minute goal check and a 3-minute close. |
-| s06.md:72 | FIRM | once-weekly check | Four required written parts moved off the Applications. The plan gave topics and referred back to the full-path evidence, including a live follower turn. It supplied no student-facing questions or paired sample answers for the new written cases. | Supply the RS7, RS3, SM7 and SM6 prompts, look-fors and two answers per part beside cases 2 to 4. Allocate all six cases within 12 minutes and separate immediate response from remaining marking. |
-| s06.md:58 | FIRM | scoring key | The RS4 key required sharing the drawing. A student could defend a fair split with one illustrator and still miss that look-for. | Accept a fair contribution from both teammates that covers Friday setup. Model a justified split in which one person draws. |
-| s06.md:135 | FIRM | progression step | The teacher modeled the solo-or-partner trade-off, but the independent goal task asked for the goal and left out the student's written reason required by g6-sm-set-goal. | Give Morgan two workable schedules and have each student write the reason for the chosen plan. Keep the separate SM6 and SM7 evidence on day 56. |
-| s06.md:114 | FIRM | rehearsal and individual evidence | Three chairs had one real placement decision. Once the first chair settled it, the other two could only repeat or undo it. | Give the three chairs distinct decisions on example, placement and jobs before the game. Keep an individual rule and reason, a follower's contribution and the separate RS3 adjustment. |
-| s06.md:66 | FIRM | order of independent work | Field 2 said each student would work alone before the team acted. On day 62 the class finished and delivered the proposal before students weighed its solution. | Start with 3 minutes for everyone's independent choice and reason. Then finish in 2, deliver in 3 and rehearse in 12. |
-| s06.md:115 | FIRM | reused exit case | The day 60 model and exit both used a paper chat circulating mockery about a player's mistake. A student could repeat the modeled private report without making a new decision. | Use a closed chat and a club member waiting alone the next day. Ask for the helper's words in that setting. |
-| s06.md:47 | FIRM | health handoff | The day 60 note requires Health Unit 7's reporting route in the opening. The retrieval gave a safe peer-support answer but never used the route. | Point out the school's reporting adult and counselor in the same opening and introduce the route if the class missed health. |
-| s06.md:41 | SOFT | retrieval clarity | The shelf case says two plans compete but leaves both plans unnamed. A student must invent the options before explaining what to drop. | Name the two jobs on the card, for example labeling bins and returning lost items. |
-| s06.md:113 | SOFT | exit clarity | The day 58 exit asks for a fitting rule. The goal map also asks for the reason, which a student may leave implicit. | Ask for a note explaining why the rule fits the time available. |
+| scope-and-sequence.md:72 | FIRM | Order | The scope places SEL after health units 7 and 8. SEL starts in week 27. Health unit 8 runs through week 28. Frame lines 199 and 277 and the day 54 note require the overlap. | Replace the order bullet with “Health unit 7 precedes this unit. Health unit 8 overlaps its opening in weeks 27 and 28.” |
+| s06.md:66 | FIRM | Rehearsal key | The day 62 passing report named “other teams” as recipients. Its card establishes only that someone is forwarding the picture. The key credited an invented detail in a factual report. | Remove the claim about recipients. Check reports against the card and speak-ups against the shared I-statement. |
+| s06.md:68 | FIRM | Rehearsal time | On the once-a-week path, 15 pairs at 60 seconds consume all 15 minutes to deliver, mark and move. The first pair had no time to read the unseen case and write independent reasons. The six one-minute turns in the shorter day 62 had the same problem. | Set aside two simultaneous silent minutes before any watched turn. Visit 10 and 5 pairs on the 30-minute days and 4 and 11 on the 20-minute days. Prepare all 15 before observation on the once-a-week path. |
+| s06.md:113 | FIRM | Project deadline | On day 56 the talk could wait for a meeting one week away, but the plan scheduled delivery on day 62. School days 140 and 155 are 15 school days apart. The class choosing a talk had no presentation slot before or at that meeting. | Arrange a delegate for day 56. After independent route choices, give the talk or send the letter before the meeting. Use day 62 to deliver the finished example. |
+| s06.md:81 | FIRM | SM6 on the shorter path | The scored part supplied sorting as the only unclaimed job. Repeating it could earn credit without choosing among ways to step forward. Day 55 calls for students to “choose a way to step forward on new team cards,” and field 2 requires “Choose and explain a role and plan its first move.” | Give Tavi three team needs. Score the offer for the chosen role, its reason and a concrete first move. |
+| s06.md:83 | FIRM | Respond evidence | Every student's first response on the combined Check was RS9. The only other marks used for immediate reteaching were also RS9. Even if everyone met RS9 and missed team division, no team-division response would be read until after the last session. | Distribute first responses across all taught parts. Read 30 slips in the page block and use the most frequently missed step on those slips for the eight-minute retry. |
+| s06.md:51 | FIRM | Leave-out handoff | Days 58 and 62 assumed grade 6 unit 5's map and evidence work even for a class that omitted it. The bridge directions addressed omitted units 3 and 4. | Retrieve the last taught form for a missing prerequisite. Give the grade 5 circle as the day 58 example and model one step in the same opening if it was never taught. |
+| s06.md:18 | FIRM | Library standard | The instruction attached AASL.III.D.2 to giving credit alone. Naming the person who did a job leaves out taking responsibility for the group's learning, the meaning given in the grade 5 teamwork handoff. | Have each teammate show a partner their part, check that the partner can take it over, and credit the contribution. |
+| s06.md:42 | FIRM | Day 55 retrieval | The prompt asked for a private request. A student could supply the request without placing the problem on the meter. The day 55 note specifies “one sized-problem item on the meter,” and field 4 names problem size as the step to revisit. | Ask where Bea's problem fits on the meter and give two size judgments for the teacher. |
+| s06.md:115 | SOFT | Exit wording | The day 58 goal map calls for a rule with a reason. “Leave the chair a decision rule that fits” permits a bare rule. | Ask for a one-line recommendation showing why the rule fits the available minute. |
+| s06.md:60 | SOFT | Sample clarity | The full-path team-split prompt names only Len. Its passing sample introduces Paz without identifying Paz as the other teammate. | Introduce the pair as “Len and Paz” in the first sentence. |
 
 Counts: 9 FIRM, 2 SOFT.
 
-For the layer above: In scope-and-sequence.md:72 replace the order bullet with “Order: Health unit 7 comes first (weeks 22 to 24). Health unit 8 (weeks 25 to 28) overlaps the start of SEL unit 6 in week 27.” The frame and day 54 already give that order.
+For the layer above: In scope-and-sequence.md:72, replace the order bullet with “Health unit 7 precedes this unit. Health unit 8 overlaps its opening in weeks 27 and 28.” The frame, days.csv and the unit already use that timing.
 For the layers below: none.
 
 Checked:
 
-- Compared all nine printed day rows word for word with days.csv, including goals, kinds, school days, codes and notes. Checked each section's skills, retrieval rows, both leave-out bridges, days 56 and 59 evidence, and days 63 and 64 as the separate course Check and Respond.
-- Checked all eight grade 6 progression rows, their grade 5 and 7 handoffs, the named CASEL codes, grade 8 ownership and the ELA, health, PE, computer science and library links. The scope settles the project at three Application sessions.
-- Preserved the assessed demands. Day 56 says “each student sets the term goal and plans a first step for a role.” The SM4 progression adds “weighs it against time for clubs and friends, and writes the reason.” Day 59 says “Proposal teams split the real work, decide by the way they chose, settle a clash of habits and carry out a second part”; section 6.2 requires students to “help carry out a choice your character opposed.” Day 63 calls for “a team split defended”; the frame permits division “by strength, by rotation, by choice.”
-- Checked the three model, rehearsal and withdrawal sequences, every printed exit and check part, their keys and examples, the unseen partner rehearsal and both sampled items from earlier units. Day 60 requires “the safest of four options” to be chosen. Day 62 requires students to “weigh a solution to the class problem,” with individual work before the team acts in field 2.
-- Checked time for 30 students. On the full path, day 62 fits 5 + 3 + 2 + 3 + 12 + 5 minutes. The 15 pairs split 10 and 5 across days 62 and 63. The once-weekly page budgets 1 + 4 + 3 + 2 + 1 + 1 minutes. The teacher can read 30 first responses in 5 minutes while students continue. The other 270 responses at 10 seconds each take 45 minutes after class. These are paper calculations, with a classroom timing trial still open.
-- Checked invented cases, role and disclosure safeguards, access to a private or written response, project supervision, supplies, error responses, paper disposal, the private self-check and both family-note languages. Course defaults are absent. The cited education source supports the silent written exchange used for one invented teammate. [Project Zero, Chalk Talk](https://pz.harvard.edu/resources/chalk-talk)
-- Ran the course unit-plan check before and after the edits. The final relevant line was `PASS docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md`. It printed no Unit 6 section-plan findings.
+- Compared the data-backed plan, all nine day-list rows word for word, section ownership, codes, retrieval and assessment placements, the day 63 Check and day 64 Respond. Checked the eight grade 6 progression rows, their incoming and outgoing links, the claimed return days and named CASEL codes.
+- Checked all ten unit fields against UNIT-PLAN.md and the SEL approach, standard and lens. The course has no DEFAULTS.md. Checked the card wording, model withdrawal, practice with people, individual evidence, privacy, disclosure routes, class-project controls and bilingual family activity.
+- Solved the six written cases, the two watched cards, the additional short-path parts and the daily exits against their look-fors and samples. Checked the cited classroom routine and its license on the publisher's page. [Project Zero, Chalk Talk](https://pz.harvard.edu/resources/chalk-talk)
+- Counted minutes for 30 on each path. The regular day 62 uses 5 + 3 + 2 + 3 + 12 + 5 = 30 minutes. On day 63, the last five pairs each have 19 minutes for a 16-minute page. The shorter day 63 fits eleven one-minute turns into 14 page minutes, leaving each watched student 13 page minutes. The combined Check uses 5 + 12 + 8 + 5 = 30 minutes, with 30 first slips at 10 seconds each read during the page block. These are paper timings.
 
 Not checked: section plans, days, items.
 
 The read found 9 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 fits the double bridge and the Respond groups into 20-minute periods.
-2. Field 5 supplies all four transferred check parts, their keys and the once-weekly marking schedule.
-3. Field 5 accepts a defensible team split even when only one partner draws.
-4. Fields 5 and 7 give students an individual written choice about pursuing the term goal.
-5. The day 59 slip gives each chair a real decision and preserves the follower's task.
-6. The day 62 schedule puts independent solution choices before the proposal is delivered.
-7. The day 60 exit requires a fresh choice of words on a different case.
-8. Field 4 uses the reporting route in the day 60 opening.
+1. Field 5 now keys the day 62 factual report only to information on the card.
+2. Field 5 reserves silent preparation before observation and accounts for all 15 pairs on each timetable.
+3. Fields 5 and 7 give both presentation routes a day 56 slot before the meeting and distinguish that request from day 62 delivery.
+4. Field 5 restores independent role choice to the short-path SM6 part.
+5. Field 5 puts evidence from every taught written part into the combined Respond decision.
+6. Field 4 supplies a retrieval fallback for an omitted prerequisite.
+7. Field 2 gives every teammate a way to take responsibility for a partner's learning.
+8. Field 4 elicits the size judgment on day 55. The ninth finding remains in the scope.
 
 unitplan.py check: 0 failures on s06.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:6": {"docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md": "01e740a12cfffd1d"}} -->
+<!-- read-hashes {"unit:social-and-emotional-learning-grades-6-to-8:6":{"docs/courses/social-and-emotional-learning-grades-6-to-8/s06.md":"4c84ce72a3cea982"}} -->
