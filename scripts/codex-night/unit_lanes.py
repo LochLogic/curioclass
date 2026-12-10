@@ -234,7 +234,8 @@ class Lane:
     def commit(self, course, msg):
         allowed = ('docs/courses/%s/' % course, 'data/plans/%s/' % course, 'docs/reviews/%s/' % course)
         with cl.gitlock():
-            paths = [p for p, _ in cl.porcelain() if p.startswith(allowed) or p == 'data/plans/stamps.csv']
+            paths = [p for p, _ in cl.porcelain() if p.startswith(allowed) or p == 'data/plans/stamps.csv'
+                     or (p.startswith('data/plans/stamps.d/') and p.endswith('.csv'))]
             other = [p for p, _ in cl.porcelain() if p not in paths and not p.startswith(('build/', '_scratch/'))]
             if other:
                 self.log('note: files outside %s changed (not committed): %s' % (course, ', '.join(other[:12])))
@@ -356,7 +357,7 @@ class Lane:
             return
         c = getattr(self, 'current', None)
         (ROOT / '_scratch' / 'reads').mkdir(parents=True, exist_ok=True)   # made here, so the job's own adds work
-        tops = [ROOT / '_scratch' / 'reads', ROOT / 'data' / 'plans' / 'stamps.csv']
+        tops = [ROOT / '_scratch' / 'reads', ROOT / 'data' / 'plans' / 'stamps.csv', ROOT / 'data' / 'plans' / 'stamps.d']
         if c:
             tops += [ROOT / 'docs' / 'courses' / c, ROOT / 'data' / 'plans' / c, ROOT / 'docs' / 'reviews' / c]
         n = sum(reown_tree(t) for t in tops)
