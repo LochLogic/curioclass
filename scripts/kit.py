@@ -131,7 +131,11 @@ def brief(layer, role, course, units=()):
             raise SystemExit('kit: %s unit plans are written by the lead (no writer brief in its profile)' % prof['subject'])
         return (ROOT / own).read_text(encoding='utf-8')     # arts keeps its own writer brief (PR 657)
     t = (KITS / ROLES[role]).read_text(encoding='utf-8')
-    return render(t, slots(prof, course, units), role)
+    out = render(t, slots(prof, course, units), role)
+    if role in ('read', 'final'):     # ELD and library reads carry the late-lean pack (AGENTS.md, Lemay 2026-12-07)
+        import school_year
+        out += school_year.read_pack(course)
+    return out
 
 
 def problems(subject, build=False):
