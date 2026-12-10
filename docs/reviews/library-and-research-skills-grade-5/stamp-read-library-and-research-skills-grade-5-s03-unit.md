@@ -1,38 +1,35 @@
-STATUS: FAIL
+STATUS: PASS
 Line: unit library-and-research-skills-grade-5 3
 
-I read the full plan with its generated facts against the frame, scope, day ledger and library progression. The tortoise sitting measures the intended work on a new case. I found four hard faults. The fresh retry and home safety directions are fixed. Two generated instructions still contradict the governing rows, so the unit is not ready for its final read.
+I read s03.md in full with its plan facts, frame, scope and sequence, six day records, progression handoffs, five AASL phrases and the shared planning guidance. As found, the stand-alone inquiry asked for a conclusion broader than its evidence supported. The fix keeps the opening question and gives students an answerable question for the day 18 product.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s03.md:43 (rendered field 5, line 83) | FIRM | Assessment time | The generated instruction budgets 12 minutes for the items. Day 19 budgets 13 for the notes and 12 for the bibliography and explanation. | Render 25 minutes for the sitting, with the 13- and 12-minute parts, or refer to the day 19 breakdown without inferring a total. |
-| s03.md:6 (rendered field 2, lines 13 to 17) | FIRM | Standards ownership | The generated text says all five standards are first owned later. The frame places I.B.1, IV.B.4 and VI.A.2 in grade 4 and VI.B.2 in grade 2. Only II.B.2 is first owned later, in grade 7. | Resolve the owner from the unprefixed progression code, or label the codes as carried without claiming a later owner. |
-| s03.md:105 | FIRM | Retry evidence | A student retrying notes or credits from three sources received two, with no video. | Add a third, credited video about the same lily and ask for its bloom date and flower count. |
-| s03.md:115, 117 | FIRM | Home safety | The family task omitted both the closed source set and the home stop rule. The adult response appeared only in the planning notes. | Name the printed set and give the child and adult actions in both languages. |
-| s03.md:74 | SOFT | Inquiry evidence | The index includes a distractor, but all the specified details inside the three chosen sources answer the question. Day 18 offers little evidence of filtering within a source. | Give one chosen source an incidental detail, such as the color of the measuring tape. |
+| s03.md:12 | FIRM | Question and evidence | The only assigned redwood question asked how tall and old redwoods can get. The three inquiry records describe one invented tree at one survey. They can establish agreement on its reported height and disagreement on its estimated age, but cannot establish a species limit. | Ask what height and age the three records report for Creek Tree. Keep the broad day 15 hook, the evidence marks, explanation and bibliography. Fixed. |
+| s03.md:10 | SOFT | Worked example | All the specified details in the day 15 model answer the question. The teacher has no given detail to discard when showing how to select a note. | Add a detail such as the color of the survey tape to one model passage and leave it out of the notes. |
+| s03.md:39 | SOFT | Retrieval feedback | The day 18 prompt asks students to compare the page and the survey. Its follow-up for a miss stops at identifying the two cards. | After locating the cards, ask which height appears on both and have the student mark the claim supported. |
 
-Counts: 4 FIRM, 1 SOFT.
+Counts: 1 FIRM, 2 SOFT.
 
-For the layer above: No frame, scope, ledger or progression change. The shared plan-facts renderer needs the ownership and assessment-time corrections in the first two rows.
+For the layer above: none
 
-For the layers below: none.
+For the layers below: none
 
 Late leans: none in unit 3.
 
 Checked:
 
-- All six day-list rows match the six displayed CSV fields word for word. Days 15 to 20 form section 3.1. Retrieval falls on 16 and 17, with lateral checking and source choice inside day 18. The card is withdrawn on 18. Day 28 samples new notes and one entry.
-- Checked the five AASL phrases, both grade 5 rows and their grade 4 and grade 6 handoffs. The rainforest host and closed redwood alternative support searching, judging, taking notes, crediting, sharing and reflection.
-- Solved the exits and sitting against their look-fors and samples. Reed's age agrees across all three reports. Moss's age agrees in A and B and differs in C. The absent web maker limits attribution. The sitting takes 3 + 13 + 12 + 4 + 3 = 35 minutes for 30 working simultaneously, or 2 + 13 + 12 + 1 + 2 = 30. Marking takes a separate 60 minutes.
-- Checked fields 2 through 10, print access, private help with copying, maker representation, disclosure and the stop rule. The real hook's source identifies Tomwsulcer, December 2015, the uploader's consent statement and CC0. The research records are expressly invented. [Photo record](https://commons.wikimedia.org/wiki/File:Man_in_front_of_Redwood_tree_at_Portola_Redwoods_State_Park.JPG)
-- The checker printed `PASS docs/courses/library-and-research-skills-grade-5/s03.md` and no section-file lines for this unit.
+- All six printed day rows matched the CSV verbatim. Section 3.1 owns days 15 to 20 and every sitting item. Retrieval falls on 16, 17 and 18. Day 19 assesses four carried codes. The comparison of factual reports stays distinct from grade 7 work on viewpoints.
+- Traced the rainforest host and the closed redwood route from search and maker check through notes, credits, pair share and reflection. The teacher models on days 15 and 16, pairs practice on 17 and the card comes away for 18 and 19. Day 28 samples the notes and citation again.
+- Solved the tickets and both parts of the tortoise sitting against the prompts, samples, error letters and scoring criteria. The written sitting takes 13 + 12 = 25 minutes for 30 working at once. Setup, rereading and collection bring the session to 35 minutes. The 30-minute route keeps all 25 assessment minutes. Day 20 allows three coaching rounds and a fresh try.
+- Checked fields 1 to 10, closed-set privacy, the stop rule, private help with copying and disclosures, represented makers, and both family notes. The source page confirms the hook photographer, 2015 capture date, uploader's consent statement and CC0 dedication. The practice measurements are labeled invented. [Hook photo record](https://commons.wikimedia.org/wiki/File:Man_in_front_of_Redwood_tree_at_Portola_Redwoods_State_Park.JPG)
 
 Not checked: section plans, days, items.
 
-The read found 4 FIRM. Fixed in the unit plan and re-checked:
+The read found 1 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 7 now gives a book, a described video and an unsigned web page for the same fresh retry.
-2. Field 9 now gives the paper route, stop rule and adult response in English and Spanish.
+1. At s03.md:12, the day 18 redwood question now asks about Creek Tree. The three extracts and the existing sample answer directly answer it. Both the day 18 goal and day 19 assessment demand are preserved.
 
-unitplan.py check: 0 failures on s03.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:library-and-research-skills-grade-5:3": {"docs/courses/library-and-research-skills-grade-5/s03.md": "c47212dc4470e762"}} -->
+unitplan.py check: 0 failures on s03.md. Result after fixes: PASS.
+
+<!-- read-hashes {"unit:library-and-research-skills-grade-5:3": {"docs/courses/library-and-research-skills-grade-5/s03.md": "d26fd2696e684269"}} -->
