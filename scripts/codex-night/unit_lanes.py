@@ -56,14 +56,9 @@ LANE_PREFIX = {
 }
 GRADE_ORDER = ['K', 'k-2', '1', '2', '3', '3-5', '4', '5', '6', '6-8', '7', '8', '9', '9-12', '10', '11', '12']
 
-RUNNER_NOTE = """
-
-Note from the runner (it wins over the job above where they differ): you are a job the lead runs on the PC, in a git
-worktree of the repository at {root}. Never run git or gh: no branch, no commit, no pull request; the runner commits
-your files after the job. Skip the brief's git and pip setup lines (requirements are installed). Work only in this
-worktree. Write any scratch or report file under {root}/_scratch/reads/ (never outside the worktree; the sandbox
-refuses it). Use `python -X utf8` for every script.
-"""
+# The runner note is read from this file before every job, so a change merged to main reaches running lanes at their
+# next job (each lane merges origin/main in after every commit) without a restart.
+NOTE_FILE = ROOT / 'scripts' / 'codex-night' / 'unit-lanes-note.md'
 READ_NOTE = " File each report with `--reader \"Codex (contributor read)\"`."
 
 
@@ -282,7 +277,7 @@ class Lane:
         code, out = run([PY, '-X', 'utf8', 'scripts/kit.py', 'brief', 'unit', role, course, *map(str, units)])
         if code:
             raise RuntimeError('kit.py brief failed: ' + out[-500:])
-        note = RUNNER_NOTE.format(root=ROOT.as_posix())
+        note = '\n\n' + NOTE_FILE.read_text(encoding='utf-8').replace('{root}', ROOT.as_posix())
         return out + note + (READ_NOTE if role == 'read' else '')
 
     def course(self, course):
@@ -360,8 +355,8 @@ def self_test():
     assert all(not any(c.startswith(('music', 'visual', 'theater', 'dance', 'media')) for c in v) for v in lad.values())
     out = 'x\n  Unit plans           open       0 of 4 green\n    unit:a-k:1    open     bare\n    unit:a-k:3  ready  held\n'
     assert layer_line(out, 'Unit plans') == ('open', 0, 4)
-    note = RUNNER_NOTE.format(root='S:/x')
-    assert 'Never run git' in note and '—' not in note + __doc__
+    note = NOTE_FILE.read_text(encoding='utf-8')
+    assert 'Never run git' in note and 'apply_patch' in note and '{root}' in note and '—' not in note + __doc__
     print('self-test ok')
 
 
