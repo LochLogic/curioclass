@@ -47,6 +47,11 @@ PROTECTED = ('.github/**', 'scripts/**', 'requirements.txt', 'wrangler.jsonc', '
 CURRICULUM = ('courses/', 'docs/courses/', 'data/plans/', 'data/progressions/', 'library/', 'closet/')
 CHAIN_FALLBACK = ('courses/{c}/**', 'docs/courses/{c}/**', 'data/plans/{c}/**', 'docs/reviews/{c}/**')
 SHARED_CHAIN = ('data/plans/stamps.csv',)
+
+
+def shared_chain(f):
+    """stamps.csv, or one of the per-read stamp files in data/plans/stamps.d/ (2026-12-10), which count as it."""
+    return f in SHARED_CHAIN or (f.startswith('data/plans/stamps.d/') and f.endswith('.csv') and f.count('/') == 3)
 BRANCH = re.compile(r'^outside/(\d+)-')
 TOKEN = re.compile(r'^[A-Za-z0-9_.*?{}\[\]/-]+$')
 
@@ -178,13 +183,15 @@ def judge(files, issue, chain_courses, protected, new=()):
     for f in files:
         if new_script_ok(f, new, scope):
             continue
+        if f not in SHARED_CHAIN and shared_chain(f):
+            f = SHARED_CHAIN[0]      # a stamps.d file is judged as the stamp log it stands for
         if matches(f, protected):
             problems.append('%s: protected (gate, deploy, rules or state); never outside work' % f)
-        elif f.startswith(CURRICULUM) and f not in SHARED_CHAIN and not (
+        elif f.startswith(CURRICULUM) and not shared_chain(f) and not (
                 is_chain and f.split('/')[2 if f.startswith(('docs/courses/', 'data/plans/')) else 1]
                 in chain_courses):
             problems.append('%s: curriculum outside an open chain issue of a chain course' % f)
-        elif f in SHARED_CHAIN and not is_chain:
+        elif shared_chain(f) and not is_chain:
             problems.append('%s: read records belong to chain issues' % f)
         elif not matches(f, scope):
             problems.append('%s: not in issue #%s\'s "Files in scope"' % (f, issue.get('number')))
@@ -297,6 +304,8 @@ def self_test():
     arts = {'music-3', 'dance-k'}
     assert judge(['docs/courses/music-3/s01.md', 'docs/reviews/music-3/r.md', 'data/plans/stamps.csv'],
                  chain_issue, arts, prot)[0] == []
+    assert judge(['docs/courses/music-3/s01.md', 'data/plans/stamps.d/20261210T220000000000Z-abc123.csv'],
+                 chain_issue, arts, prot)[0] == []
     p = judge(['docs/courses/music-3/frame.md', 'docs/courses/math-1/s01.md', 'scripts/stamp.py'], chain_issue, arts,
               prot)[0]
     assert len(p) == 3, p
@@ -305,6 +314,7 @@ def self_test():
                   'data/plans/stamps.csv'], bare, arts, prot)[0] == []
     assert judge(['data/plans/math-1/days.csv', 'data/progressions/arts.csv'], bare, arts, prot)[0]
     assert judge(['data/plans/stamps.csv'], ok, arts, prot)[0]
+    assert judge(['data/plans/stamps.d/20261210T220000000000Z-abc123.csv'], ok, arts, prot)[0]
     assert judge(['tools/x/a'], dict(ok, body='none'), set(), prot)[0]
     assert judge(['a'], dict(ok, pull_request={}), set(), prot)[0]
     tool = dict(ok, body='**Files in scope**\n- `scripts/reading_level.py` (new)\n- `scripts/csv.py`\n'

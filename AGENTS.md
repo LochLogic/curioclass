@@ -70,7 +70,7 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 
 - **Green means read (read stamps on since 2026-12-01, later.csv L182).** A unit plan, frame, scope and sequence,
   progression grade or day is green only while a passing read is stamped on its exact files (scripts/stamp.py,
-  data/plans/stamps.csv). Never stamp by hand: the lead files a passing report under docs/reviews/<course>/ and runs
+  data/plans/stamps.csv, plus data/plans/stamps.d/ once it exists). Never stamp by hand: the lead files a passing report under docs/reviews/<course>/ and runs
   `stamp.py accept <report> --reader ...`, which refuses a report without its read-hashes footer or one whose files
   changed since the read. A section is green only with a key pass recorded by `scripts/keyread.py`.
 - **Dashboard colors.** To do, being written (amber), waiting for a read (violet), read failed (red), triaged (wine),
