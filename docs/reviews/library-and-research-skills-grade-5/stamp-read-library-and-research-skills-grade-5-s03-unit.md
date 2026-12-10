@@ -1,40 +1,39 @@
 STATUS: FAIL
 Line: unit library-and-research-skills-grade-5 3
 
-I read the written plan and its generated facts against the grade 5 library frame, scope and sequence, day rows, progression and library guidance. The written plan matches the unit's scope and passes its checks. The generated read view still contradicts the course on the ownership of four carried standards and on the time available for the assessment.
+I read the six-day plan and its rendered facts against the frame, scope, day ledger, progression and library guidance. The tortoise assessment gives students enough evidence to distinguish agreement about Reed from conflicting reports about Moss. The practice materials and short response session needed repairs. Two contradictions in the generated reading view remain after those repairs.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s03.md:6, rendered lines 13 to 17 | FIRM | Standards ownership and depth | The generated block calls all five codes begun here and names the whole standard for each. The frame and progression revisit I.B.1 and IV.B.4 from grade 4, VI.B.2 from grade 2 and VI.A.2 from grade 4. II.B.2 begins here with factual differences and its grade 7 owner assesses perspectives. | Derive revisit or begun from the owning row and show the carried part and its limits. Use the same ownership rule when the assessment view renders carried items. |
-| s03.md:43, rendered line 83 | FIRM | Assessment time | The generated direction tells the teacher to fit all four code rows in 12 minutes. Day 19, the frame, the scope and field 5 give 13 minutes to part 1 and 12 to part 2. | Render the complete 25-minute sitting with its two part budgets. The written plan already gives the full schedule. |
-| s03.md:53 | FIRM | Evidence notes, fixed | The draft asked for answer-only notes but did not explicitly ask students to restate the evidence or tell the teacher how to score copying. | Item 1a now asks for notes in the student's own words, requires brief independent wording and assigns copied sentences to B. |
-| s03.md:107 | FIRM | Shorter session, fixed | The original working blocks for days 15, 18 and 20 could exceed the shorter session's 26 working minutes. | Give days 15, 18 and 20 explicit 26-minute paths. Keep the inquiry share, reflection and individual response try. |
+| s03.md:43, rendered field 5 | FIRM | Assessment time | The generated instruction budgets 12 minutes for the sitting. Day 19 gives 13 minutes for notes and 12 for bibliography and judgment. | Render 25 assessment minutes, with the 13/12 split, or omit the inferred total. |
+| s03.md:6, rendered field 2 | FIRM | Ownership | The generated facts label all five carried codes as first begun here and owned later. Four already have owners in grades 2 or 4. | Look up the owning row for each carried code. Reserve the future-owner wording here for II.B.2. |
+| s03.md:70, 74, 105 | FIRM | Case materials and keys | The windmill, Creek Tree and lily tasks called for complete, checkable entries without supplying the necessary maker, date and publication details. The Creek index also offered only the three sources to select. | Supply the bibliographic details on the case cards and include one related Creek result that cannot answer the question. |
+| s03.md:95, 111 | FIRM | Short session | The stated short coaching rounds left 3 + 4 + 12 + 5 + 5 + 3 = 32 minutes on day 20. | Allow 2 minutes at each end. With four-minute coaching rounds the day totals 30. |
+| s03.md:76 | SOFT | Exit evidence | On day 15 a child can pick the matching flight time by ruling out the only other quantity. | A future page could add a third measurement and ask the child to mark both source notes that support one agreement. |
 
-Counts: 4 FIRM, 0 SOFT. Two FIRM fixed and two remain in the generated view.
+Counts: 4 FIRM, 1 SOFT.
 
-For the layer above: The frame, scope, day rows and progression already give the correct timing and ownership. Correct the shared renderer directions at `scripts/unit_skeleton.py:1772`, `scripts/unit_skeleton.py:2026` and `scripts/unit_skeleton.py:2058` as described above. No course data change is needed.
+For the layer above: Correct the shared rendering of fields 2 and 5. Use the actual ownership grades for I.B.1 (4), IV.B.4 (4), II.B.2 (7), VI.B.2 (2) and VI.A.2 (4). Read day 19's full 25-minute sitting, including both parts. The frame, scope and progression already give the intended facts.
 
-For the layers below: none.
+For the layers below: none
 
-## Late leans
-
-- The school-year pack lists no late or overlapping progression lean for unit 3. The ELA rainforest notes can be reused, and science's later water question is an optional reuse. The closed redwood set carries the full inquiry independently.
+Late leans: none in unit 3.
 
 Checked:
 
-- The scope and sequence is green and Unit 3 was open. Section 3.1 owns all six days and every item. The day list matches the starter byte for byte. Checked both grade 4 retrievals, the day 18 source choice and lateral check, the grade 6 handoffs, and the use of notes and bibliography in unit 4 and on day 28.
-- Followed the skill card from the models through paired practice and withdrawal. Checked the novel daily cases against the two earlier plans, independent assessment cases, sample answers, error letters, rubric and response moves. No factual estimate in the invented cases is presented as measured field data.
-- In a 35-minute session, day 17 fits 5 + 10 + 4 + 5 + 5 working minutes with reteaching. Fifteen pairs work at once. Day 18 uses 5 + 8 + 8 + 4 + 4, including 2 minutes per partner. Day 19 uses 3 + 13 + 12 + 4 + 3. Day 20 uses 3 + 4 + 15 + 5 + 5 + 3. Marking is 60 minutes after class and each student gets five minutes to revise and five for a fresh try.
-- Checked the bilingual family note, closed paper path, privacy, stop rule, private correction, disclosure response and maker representation. The photo's source page supplies its maker, subject, consent statement and CC0 dedication. The separate thumbnail returned a tool error and the image was not visually inspected. Browser check for the thumbnail only. No source fact was left from memory. [Photo and rights](https://commons.wikimedia.org/wiki/File:Man_in_front_of_Redwood_tree_at_Portola_Redwoods_State_Park.JPG)
-- `python -X utf8 scripts/unitplan.py check library-and-research-skills-grade-5` prints PASS for s03.md and exits 1 because the separate s04.md starter is incomplete. `python -X utf8 scripts/check_safety.py` reports all tools clean. The runner owns the gate runs.
+- All six day-list rows matched the ledger word for word. Section 3.1 owns all items. Days 16 and 17 retrieve grade 4 skills, day 18 retrieves source choice and the lateral check, day 20 responds, and day 28 samples the skills again.
+- Traced both progression rows one hop in each direction and checked the five AASL phrases. Compared the rainforest host, later science use, closed redwood alternative, skill-card withdrawal, share and self-check with the scope.
+- Solved the new assessment cases and checked the keys, look-fors, contrasting answers, private response groups and access routes. Day 19 takes 3 + 13 + 12 + 4 + 3 = 35 minutes for 30 working simultaneously. Marking takes 30 × 2 = 60 minutes outside the sitting.
+- Checked family languages, represented makers, privacy, unsafe-result and disclosure steps, and the invented status of the practice measurements. Confirmed the 2015 date, uploader's consent statement and CC0 dedication for the hook. [Photographer's record](https://commons.wikimedia.org/wiki/File:Man_in_front_of_Redwood_tree_at_Portola_Redwoods_State_Park.JPG)
+- The local unit-plan check reported PASS for s03.md and no unit 3 section-file lines. No course-specific DEFAULTS.md was present.
 
-Not checked: section plans, days, items. The continuum file and the classroom's actual rainforest sources were not part of the read.
+Not checked: section plans, days, items.
 
 The read found 4 FIRM. Fixed in the unit plan and re-checked:
 
-1. Item 1a requires independently worded notes and sends copied sentences to B.
-2. The shorter-session directions now fit the available working time on days 15, 18 and 20.
+1. Fields 4, 5 and 7 now supply the invented source details and an index choice that can be justified from the question.
+2. Field 8 reserves four minutes total for materials on the short path. Day 20 now has 26 working minutes.
 
-unitplan.py check: 0 failures on s03.md. Result after fixes: FAIL because the two generated directions remain.
+unitplan.py check: 0 failures on s03.md. Result after fixes: FAIL. The two generated facts still contradict their source rows.
 
-<!-- read-hashes {"unit:library-and-research-skills-grade-5:3": {"docs/courses/library-and-research-skills-grade-5/s03.md": "d8344b6576ee71ce"}} -->
+<!-- read-hashes {"unit:library-and-research-skills-grade-5:3": {"docs/courses/library-and-research-skills-grade-5/s03.md": "8bdec48ad9dc7600"}} -->
