@@ -1,43 +1,39 @@
 STATUS: FAIL
 Line: unit health-grades-3-to-5 18
 
-I read “Getting along” in full with its rendered facts, the applicable frame and scope passages, days 77 to 79, the two owned progression rows and their immediate handoffs, the named standards and the health planning guidance. As found, the day list was accurate, but the unit had 22 writer placeholders and no runnable check. Six findings were fixed in the plan. One remains in the frame: a teacher with 30 students is instructed to hear both 10 and 15 on day 78. Locations below refer to the files as found.
+I read “Getting along” in full with its rendered facts, the course frame and scope, days 77 to 79, the named standards and the progression handoffs. The plan teaches and checks the three conflict moves and a kind reply. As found, the self-check covered only one step and the item 7 retry could succeed without using a unit fact. Both are fixed. The frame still assigns two different numbers of students to the same observation day.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| frame.md:76, frame.md:325 | FIRM | Conflicting observation counts | The general rule explicitly includes unit 18 and specifies one third before the check. The unit row, scope and day 78 ledger specify half. One teacher cannot record exactly 10 and 15 of the same 30 students on the same day. | In the general rule, replace “a third of the class” with “the share named in the unit row.” Keep the unit 18 split at 15 on day 78 and 15 on day 79. Requires a frame edit. |
-| s18.md:45 | FIRM | Missing assessment and exit evidence | The two rows name indicators but give no tasks, keys or scoring criteria. Both teaching exits and the error register are blank. | In fields 5 and 6, supply separate prompts for staying out, handling and settling, a kind reply, two facts in use, reason-scored valuing and the individual observation. Supply fresh exits, a verb-matched goal map, look-fors, two sample responses and error letters. |
-| s18.md:10 | FIRM | Missing teaching before assessment | Fields 2 and 10 never teach the communication routine, give a dated decision fact or establish safe rehearsal conditions. | Model the conflict steps, rehearse three fictional scripts including the online one, give feedback, withdraw the card on day 78 and teach kindness through listening and an I-statement. Set knowing, valuing and doing objectives, source both facts and give a private help route. |
-| s18.md:64 | FIRM | Missing performance record and response | There is no way to collect each child's performance, mark it, or give the follow-up that day 79 promises. The paper materials are unspecified. | In fields 7 and 8, budget three five-minute pair stations across each of the last two days, provide the print list, mark the short answers after class and allocate one retry at day 80's exit. |
-| s18.md:35 | FIRM | Missing retrieval and handoffs | The two five-minute openers end in placeholders. A teacher has no prompt or repair for a student missing a prerequisite, and field 3 supplies no account of the return. | Give a limits-and-calming case on day 77 and an ask-and-accept case on day 78, each with a key and same-day repair. Identify the grade 4 sources, the SEL return, the day 88 check and the grade 6 handoffs. |
-| s18.md:72 | FIRM | Missing family task | The promised English and Spanish home task is absent in both languages. | Supply both versions of the same fictional seat disagreement on day 79, with the student's choice of a trusted adult, including one at school. |
-| s18.md:1, s18.md:5 | FIRM | Unit identification and calendar | The title field repeats the unit number in place of the frame title. The unqualified school-day span says 83 to 93 while the plan's own day list uses 383 to 393. | Name the unit “Getting along” and label both calendar scales: grade 5 days 83, 88 and 93 correspond to band school days 383, 388 and 393. |
+| frame.md:75, frame.md:325, s18.md:85 | FIRM | Observation schedule | For a class of 30, the frame's general rule explicitly includes unit 18 and requires 10 observations on day 78 and 20 on day 79. Its unit 18 row, the scope and days.csv require 15 and 15. | In the general frame rule, specify that unit 18 hears half on each day. Keep the unit's 15/15 rotation. |
+| s18.md:77, s18.md:91 | FIRM | Valuing retry | Error F and its retry required a reason tied to the case. “Because it's her tower” satisfies that instruction but misses the item 7 criterion, using a unit fact. | Define F as a reason using neither fact. Have the student explain how pausing or checking meaning helps in a fresh case. |
+| s18.md:83 | FIRM | Self-check coverage | Both daily records call for students to rate their use of the steps. The directions limited each rating to one step. | On both days, rate use of the conflict steps as a whole and name one next step. |
+| s18.md:83 | SOFT | Folded day | “Continue the retry” left open whether the repeated retrieval also occupied day 78's opener. | Say the retry replaces that retrieval when day 76 folds. Clarified on the edited line. |
+| s18.md:65 | SOFT | Exit scenario | Two pieces landing on the same square need not create a disagreement. A student has to infer what Kit and Sal disagree about. | Add that Kit thinks the square is taken and Sal thinks both pieces can stay. |
+| s18.md:89 | SOFT | Short-period directions | The 45-second turns are stated for day 79. Day 78 gives the same 13-minute station block without restating the shorter turns. | Specify that the 45-second turns apply on both short days. |
 
-Counts: 7 FIRM, 0 SOFT.
+Counts: 3 FIRM, 3 SOFT.
 
-For the layer above: In frame.md:76, replace “a third of the class” with “the share named in the unit row.” Unit 18's row at frame.md:325, scope-and-sequence.md:234 and days.csv day 78 agree on half.
+For the layer above: In frame.md:75–77, add “In unit 18, hear half the class on each of the two days.” Qualify the one-third rule accordingly. This matches the frame's unit row, scope-and-sequence.md:233–234 and the day 78 and 79 records.
+
 For the layers below: none.
 
 Checked:
 
-- Verified all three day-list rows word for word against days.csv, including school days, kinds, goals, codes and notes. Verified section 18.1, both skills, retrieval on days 77 and 78, the single end assessment on day 79 and the absence of a readiness day.
-- The day 79 goal requires “one prompt each to stay out of, handle and settle a conflict, a kind reply in a disagreement, and a valuing item on a character who walks away.” The frame requires “the conflict steps heard from the rest” on check day. Items 1 to 4, 7 and 8 supply that evidence. Items 5 and 6 apply the two taught facts. The day 88 check samples the skills anew and carries the spoken record.
-- Checked the two NHES indicator actions and all five HECAT outcomes against the named standards files. Checked grade 3 to 5 knowledge and communication expectations in CDC's 2021 Violence Prevention and Mental and Emotional Health modules. Both facts and the source of the specific classroom steps are identified in field 10.
-- Checked the day 77 model and feedback, card withdrawal, self-checks, access without answer cues, fictional cases, privacy, disclosure response and the day 79 bilingual note. Unit 18 needs no sensitive-unit prerequisite or leave-out note.
-- Timed the plan on paper for 30 children. Three stations × five named children × one minute gives 15 minutes of observation per day. On day 79 that rotation fits inside 23 independent-work minutes. A student needs about 17.5 minutes for seven short answers plus one minute at the station. Marking and day 80 response are budgeted separately.
-- Initial checker output for s18.md reported writer placeholders, a missing Spanish note and a missing goal map. Final output was `PASS docs/courses/health-grades-3-to-5/s18.md`. No checker line named a unit 18 section file.
+- All three printed day rows match days.csv word for word. Section 18.1 owns items 1 to 8. Days 77 and 78 retrieve grade 4 learning, day 79 holds the end-of-unit check, and day 80 returns one missed step at the exit.
+- Both owned progression rows, their grade 4 prerequisites, their three grade 6 handoffs, the SEL overlap, the unit 20 leave-out path and the year-end check agree with the unit-specific course records.
+- The teaching sequence moves from modeled steps to paired scripts, feedback and unaided practice before the individual observation. Checked each retrieval task, exit and assessment item against its prompt, look-for and two sample answers. Day 79 requires “a valuing item on a character who walks away” and its note requires the reason to use a unit fact. The item 7 scoring rule already does this.
+- Checked the two NHES indicators, five HECAT outcomes, the health unit fields and both cited 2021 CDC modules. The modules support the grade-band goals. The course frame supplies the specific pause and say-back routines. [Violence Prevention, pp. V-4 and V-30](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_v.pdf) and [Mental and Emotional Health, pp. MEH-4 and MEH-32](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_meh.pdf).
+- Fictional conflicts, an immediate route to adult help, private case swaps, accessible response choices and the English and Spanish family task keep students' experiences private. Unit 18 is an ordinary unit. Its expert read is pending.
+- On the unit-specific schedule, 15 pairs at one minute each fit the 15-minute observation block. On day 79, seven responses at 2.5 minutes plus one paired turn take 18.5 of 23 working minutes per child. Short-period station turns take 11 minutes 15 seconds in a 13-minute block. After-class marking is 30 sheets at 90 seconds, or 45 minutes.
+- Before and after the edits, the checker printed `PASS docs/courses/health-grades-3-to-5/s18.md` and no unit 18 section-file line.
 
 Not checked: section plans, days, items.
 
-The read found 7 FIRM. Fixed in the unit plan and re-checked:
+The read found 3 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 5 and 6 now contain the complete assessment, both exits, scoring examples and the error register.
-2. Fields 2 and 10 now teach, rehearse and source the skill and name the safety controls.
-3. Fields 7 and 8 now specify the observation rotation, paper materials, marking and next-lesson response.
-4. Fields 3 and 4 now place and repair the prerequisites and identify later uses.
-5. Field 9 now gives the day 79 family task in both languages.
-6. Field 1 now uses the frame title and distinguishes the two school-day counts.
+1. Field 6 and field 7 now use the same fact-based criterion as item 7 for error F and the day 80 retry.
+2. Field 7 now directs both self-checks to cover the conflict routine and one next step.
 
-unitplan.py check: 0 failures on s18.md. Result after fixes: FAIL. The conflicting day 78 counts require a frame correction.
-
-<!-- read-hashes {"unit:health-grades-3-to-5:18": {"docs/courses/health-grades-3-to-5/s18.md": "2da4fe09c22c21da"}} -->
+unitplan.py check: 0 failures on s18.md. Result after fixes: FAIL. The frame's observation counts still conflict.
+<!-- read-hashes {"unit:health-grades-3-to-5:18":{"docs/courses/health-grades-3-to-5/s18.md":"4b692fdbe9c7f48d"}} -->
