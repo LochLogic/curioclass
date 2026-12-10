@@ -1,46 +1,46 @@
 STATUS: FAIL
-Line: unit social-and-emotional-learning-grades-3-to-5 04
+Line: unit social-and-emotional-learning-grades-3-to-5 4
 
-I read Unit 4, “When friends disagree,” with its ledger facts, grade 2 to 4 handoffs, frame, scope and sequence, and SEL planning rules. The ten-day list matched the ledger as found. The rest was a starter with 27 writer placeholders, including all six assessment rows. The revised plan runs on the twice-weekly schedule. The once-weekly schedule still assigns 30 minutes of individual pair observations to a 30-minute session that also has to open, cover both sections' Application work, and close.
+I read “When friends disagree” with its rendered facts, ten day rows, frame, scope and sequence, six grade 3 progression rows and their grade 2 and 4 handoffs. The day list matched. The cold read found eight hard faults. Seven could be fixed in s04.md. On the once-a-week path, the frame assigns a full class's watched rehearsals to one Application session and leaves too few minutes for them.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| frame.md:15, scope-and-sequence.md:34, s04.md:105 (revised) | FIRM | Once-weekly timing | The frame assigns the watched rehearsal to the single Application. At 30 children, 15 pairs × 2 minutes = 30 minutes. Even if all other students work simultaneously, the teacher has about 20 minutes for this block. | Allow 7 pairs to do their unseen I-statement in the preceding rehearsal session, after instruction, and 8 in Application. Each child keeps a teacher-judged turn. This requires a frame change. |
-| s04.md:14 (as found) | FIRM | Safety | The day 37 note referred to “health's steps,” but no teacher directions identified what to do on disclosure. The opening also lacked an accessible private role in the friendship rehearsal. | Field 2 gives the reporting route and counselor, references the home route and assigns the upset part to the teacher. Students can narrate, write, point or work privately on an invented case. |
-| s04.md:46 (as found) | FIRM | Missing assessment | The check had six empty item cells. Neither a page nor a rehearsal could be administered from the plan, and there were no look-fors, answer pairs or teaching-day exits. | Field 5 gives three unseen page items, the watched I-statement, three earlier observations and eight daily exits, with scoring examples and access options. |
-| s04.md:49 (as found) | FIRM | Assessment ownership | The helper, place and leadership rows all belonged to section 4.1 in the starter. Days 37 to 40 assign their teaching to 4.2. | Field 5 assigns these three items to 4.2 and retains 4.1 for talk, repair and disagreement. The assessment day and the day on which each performance was actually observed are explicit. |
-| s04.md:7 (as found) | FIRM | Skill sequence and handoffs | The header had no section names. Fields 2 and 3 left the hook, modeled steps, withdrawal, grade limits and handoffs unwritten. | Name both sections, model the frame's steps in order, withdraw the cards on days 36 and 40, and identify the grade 2 inputs, later returns, health seam and ELA row. |
-| s04.md:36 (as found) | FIRM | Retrieval | Neither retrieval row supplied a grade 2 prompt or a move on a miss. | Field 4 gives three prompts per opening on days 33 and 37, models for misses, the conditional health retrieval and leave-out bridges. |
-| s04.md:61 (as found) | FIRM | Marking and reteaching | There was no usable error register, observation schedule or way to form the day 42 groups. | Fields 6 and 7 match errors to reteaching, separate marking from response, and budget the 7-pair and 8-pair rotation on the regular path. |
-| s04.md:77 (as found) | FIRM | Family note | The required English and Spanish practice and the six skills omitted if the school leaves out the unit were absent. | Field 9 carries both language versions of one invented home practice, with the shared four-part wording and six exact IDs. |
-| s04.md:73 (as found) | FIRM | Materials and sources | Preparation, sources and sensitivity were all writer prompts. The teacher could not find the story, cards or step-level evidence sheets the frame required. | Fields 2, 5, 8 and 10 supply the hook and card text, identify the print materials and private records, credit the sources and identify scenes for sensitivity review. |
+| s04.md:109, frame.md:15 | FIRM | Once-a-week timing | At two minutes each, 15 pairs need 30 minutes with the teacher. The 30-minute session allows about five minutes to open and five to close, leaving 20. The shortfall is ten minutes before allowing for other Application work. | Change the frame's rehearsal placement as specified under “For the layer above.” |
+| s04.md:69 | FIRM | Performance evidence | The teacher cannot hear 15 simultaneous conversations. Watching ten trios rotate 30 leaders in six minutes would give 12 seconds per leader if observed serially. A leader's later summary cannot establish that the leader invited both peers or followed the next choice. | Observe live turns or collect an exchange made as it happens, including both peers' contributions, the leader's response and each follower's action. |
+| s04.md:103 | FIRM | Revision before scoring | Day 41 counted earlier slips. Day 36 promised written feedback without a chance to act on it. Day 40 gave the leadership slip neither a written note nor a revision opportunity. | Use each Application close for a written note and a repeated turn or revised slip before day 41. |
+| s04.md:61 | FIRM | Place-item key | “At the book swap, be quiet and browse” identifies the setting, an expectation and an opportunity. The key marked it wrong. | Accept browsing or helping as fitting opportunities. Use “At the book swap, keep your voice low” as the example missing an opportunity. |
+| s04.md:60 | FIRM | Fair-choice prompt and key | A child could recommend one of the two workable orders exactly as asked. The key also required evidence that the order served both deadlines. | Ask the child to show in one sentence how one plan lets both finish on time. Keep both defensible orders in the key. |
+| s04.md:78 | FIRM | Day 36 Application | The airplane task stopped at the talk turn. The I-statements and choice belonged to a separate practice case. The day goal says “on an unseen friend-disagreement case pairs run the talk turn card, trade I-statements and pick a fair solution from two.” Field 2 says “Compare two solutions against both needs.” | Carry the airplane disagreement through both I-statements and the choice. Keep the unseen puppet repair as its own exit. |
+| s04.md:44, s04.md:45, s04.md:48 | FIRM | Retrieval depth | Day 37 asked who helps although its key expected an offer and a trip to an adult. The place prompt missed the grade 2 consequence. The plan also assumed grade 2 depth when a school had omitted the particular prerequisite unit. | Have partners show both help responses, show the quiet welcome and explain the cost of calling out. Where the prerequisite unit was omitted, retrieve one step at the nearest earlier depth taught. |
+| s04.md:15 | FIRM | Skill progression | The teacher supplied a reason to say a partner's meaning back. The grade 3 talk/listen row also requires the student to give that reason. | After the partner turn, have each student explain how saying it back let Val check what Jo heard. |
+| s04.md:75 | SOFT | Exit breadth | Day 33 samples only the last step of the repair. The full repair is taught that day and checked later. | To sample the whole move on day 33, ask for the plant keeper's repair and listen for ownership, apology and a plan. |
+| s04.md:115 | SOFT | Supplies wording | “Use a heavy box of tiles” could send a teacher looking for a prop for a printed scene. | Say “Show a scene card about a heavy box of tiles.” |
 
-Counts: 9 FIRM, 0 SOFT.
+Counts: 8 FIRM, 2 SOFT.
 
-For the layer above: In frame.md, “Evidence,” allow Unit 4 on the once-weekly path to start the watched four-part I-statement in session 4, its last Fluency session. Assess seven pairs there on unseen cards (14 minutes) and eight in session 5, Application (16 minutes). Keep the three-item page and response in session 6. Add the same split to the once-weekly paragraph in scope-and-sequence.md. Sections can then keep their group work and each student can speak or use an equivalent private response with the teacher.
+For the layer above: In frame.md line 15, allow Unit 4 on the six-session path to assess five pairs on fresh I-statement cards after supported practice in each section's retained second rehearsal, and five in the shared Application. Each block takes ten teacher minutes. Keep the unseen page and response in the sixth session. Carry that exception into scope-and-sequence.md under “Shorter path.”
 
-For the layers below: none.
+For the layers below: none
 
 Checked:
 
-- Compared the exact day list against all ten days.csv rows. Checked school and course days, sections, kinds, codes, skills, retrievals, check day 41, respond day 42 and the day 52 course-level sample. The ledger has no separate tools, supplies or safety columns for this course.
-- Checked the six named standards only, the six grade 3 progression rows and their grade 2 inputs and grade 4 successors. Read the relevant frame and scope passages, the SEL standard, lens and approach, the unit-plan fields and repository severity rules. The course has no DEFAULTS.md.
-- Checked invented cases, the year's card language, disclosure, private work, the paper path and the short-year fold-ins. Re-solved the three page items and traced each observed performance to its teaching section, look-fors, samples and available minutes.
-- The initial checker named s04.md at rendered lines 11, 32, 33, 34 and 35 for writer placeholders, summarized 22 further placeholders at line 38, flagged the missing Spanish note at line 127 and reported a missing Goal map. The final checker printed `PASS docs/courses/social-and-emotional-learning-grades-3-to-5/s04.md`. Neither run named a Unit 4 section file.
+- Compared all ten printed day rows word for word with days.csv. Checked sections 4.1 and 4.2, kinds, goals, skills, codes, opening retrievals, days 34 and 38 folded on the short year, and the day 52 course-level sample.
+- Checked the six named codes against casel-5.txt, both progression handoffs, the shared card wording and the ELA, health and PE seams. Checked the model, supported rehearsal, withdrawal and first independent use in each section.
+- Solved the teaching exits, three page items and four performance tasks. Checked case freshness, ownership, look-fors and both samples. On day 40 the six-minute trio rotation and seven two-minute pair turns use 20 minutes. On day 41 eight pairs take 16 minutes in parallel with the 15-minute page. Each scheduled pair has 18 of the 20 work minutes for the page.
+- Checked unit fields against UNIT-PLAN.md and the SEL standard, approach and lens. Checked invented cases, teacher-voiced hurt roles, the disclosure route, body-tool choices, private responses, the family note in both languages, leave-out IDs, the paper checklist and the logic-model reference. The hook and case text are supplied originals. No external factual claim required research. No course DEFAULTS.md was present.
+- unitplan.py check printed `PASS docs/courses/social-and-emotional-learning-grades-3-to-5/s04.md` before and after the fixes. It printed no Unit 4 section-plan lines.
 
 Not checked: section plans, days, items.
 
-The read found 9 FIRM. Fixed in the unit plan and re-checked:
+The read found 8 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 2 now gives the teacher's disclosure, safe-role and private response directions.
-2. Field 5 supplies the check, earlier performances, exits, samples and scoring criteria.
-3. Field 5 assigns all six codes to the section that teaches each one.
-4. The header and fields 2 and 3 now supply the teaching sequence, independent trials and handoffs.
-5. Field 4 supplies six earlier-depth retrievals and responses to misses.
-6. Fields 6 and 7 now connect each error to a response and budget observation and marking for 30.
-7. Field 9 provides English and Spanish family practice and leave-out coverage.
-8. Fields 8 and 10 now name the paper materials, sources and sensitivity work.
+1. Fields 5 and 7 now preserve each participant's actual turns where groups work simultaneously.
+2. Field 7 gives students a written note and a chance to redo or revise both Application exchanges.
+3. Field 5 accepts a valid book-swap opportunity and gives an incomplete answer that the key can distinguish.
+4. Field 5 asks for the evidence the fair-choice key scores.
+5. The day 36 goal map keeps the talk, requests and fair choice on one fresh disagreement, with a separate repair exit.
+6. Field 4 retrieves the earlier help and place skills at their taught depth and covers an omitted prerequisite.
+7. Field 2 elicits each student's reason for saying the speaker's meaning back.
 
 unitplan.py check: 0 failures on s04.md. Result after fixes: FAIL.
-
-<!-- read-hashes {"unit:social-and-emotional-learning-grades-3-to-5:4": {"docs/courses/social-and-emotional-learning-grades-3-to-5/s04.md": "fabb5f1b2e26d5e3"}} -->
+<!-- read-hashes {"unit:social-and-emotional-learning-grades-3-to-5:4": {"docs/courses/social-and-emotional-learning-grades-3-to-5/s04.md": "94dfc2919f3e9d00"}} -->
