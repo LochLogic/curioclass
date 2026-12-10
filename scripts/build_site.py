@@ -1062,7 +1062,10 @@ render(f'pages/{ABOUT}.html', '/about/')
 import credits as _credits  # noqa: E402  the one full credits list, shown on /license/ (scripts/credits.py)
 for name in ['teachers', 'privacy', 'accessibility']:
     render(f'pages/{name}.html', f'/{name}/')
-render('pages/license.html', '/license/', credits=_credits.build())
+_credit_list = _credits.build()
+for _t in _credit_list['tools']:  # link the live page: a built tool or a live Recess game; none for the rest
+    _t['url'] = _live_links.get(_t['id'], {}).get('url', '')
+render('pages/license.html', '/license/', credits=_credit_list)
 render('404.html', '/404.html', index=False)
 
 (DIST / 'sitemap.xml').write_text(
