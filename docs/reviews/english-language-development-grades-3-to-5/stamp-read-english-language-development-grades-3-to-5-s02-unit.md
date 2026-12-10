@@ -1,51 +1,51 @@
 STATUS: FAIL
 Line: unit english-language-development-grades-3-to-5 2
 
-I read unit 2, *Who decides in our town*, in full with its rendered facts, the course frame and scope, the 17 day rows, the relevant progression and standards, and the ELD planning guidance. As found, the day list matched the ledger, but the starter had no usable assessment, retrieval prompts, or response plan. The repaired unit passes its mechanical check. One FIRM remains because the scope assigns two incompatible texts to day 23. Locations in the table refer to the files as found.
+I read Unit 2, “Who decides in our town,” with its generated facts, parent plans, day ledger, progression rows and ELD planning guidance. The plan starts with familiar land records, introduces the government page when its host opens, and gives all three assessment items to section 2.1. As found, several exits and scoring directions did not measure what their prompts or the parent plans specified. One conflict between the scope and the frame requires a change above the unit.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| scope-and-sequence.md:75 | FIRM | Host timing | The arc uses the government page on day 23. The next line, the frame's unit 2 row, and the day 23 ledger row reserve days 22 to 24 for the land record. The government page starts on day 25. | Replace the day 23 sentence as quoted under “For the layer above.” |
-| s02.md:45 | FIRM | Assessment evidence | Three rows have codes and an owner but no source passage, prompts, keys or samples. Neither SS Explain mode could be judged. | Supply the Buttonwood Park page, its three items, and “seen” and “not yet” examples for each item at each entry point. |
-| s02.md:73 | FIRM | Response and time | With no error descriptions, marking plan or interview schedule, a teacher cannot sort responses by form or know when all 30 children will speak. | Define A to C with repairs. Allocate 16 talks to day 36 and 14 to day 37, mark written work separately, and reserve day 38 for response. |
-| s02.md:11 | FIRM | Language sequence and handoffs | Fields 2 and 3 give no teaching sequence from the host record to independent work. They leave the help, withdrawal days and handoffs to the writer. | Model the land chain first, introduce the government page on day 25, and specify the forms, fade dates, SI review, next uses and two-line host note. |
-| s02.md:36 | FIRM | Retrieval | Day 23 has no prompt or response to a miss. Field 4 omits the day 24 retrieval-through-use task that the scope and ledger place there. | Give the clay-to-pot prompt on day 23 and the three-part map-walk recount on day 24, each with an example and a retry. |
-| s02.md:59 | FIRM | Teaching-day evidence | The goal-map instruction stands in place of all 14 exits. There is no independent evidence to guide feedback before the assessment. | Give each day its goal verb, exit kind, practice shape, fresh case, look-fors and sample responses. |
-| s02.md:81 | FIRM | Family access and sensitivity | Field 9 has no family note in either language. Field 10 leaves the host-text sensitivity instructions blank. | Provide the goal, frame and an invented home activity in English and Spanish. Identify the host texts and prohibit requests for personal or family status. |
-| s02.md:77 | FIRM | Materials and sources | The plan does not tell the teacher which paper materials to use or distinguish host records, borrowed routine and invented check text. | Name each source and its use, identify the credit to carry, flag unverified rights, and list the copies and cards needed. |
-| s02.md:7 | SOFT | Section length | The starter requests a possible division of the 17-day section but gives the lead no usable suggestion. | Suggest days 22 to 30 for building the chain and days 31 to 38 for independent explanation and checks. Keep all items assigned to section 2.1. |
+| scope-and-sequence.md:75 | FIRM | Host timing | The arc assigns the government page to day 23. The next line, frame.md:249 and :347, and the day 23 ledger row reserve that day for the earlier land record. | Change the day 23 sentence as specified under “For the layer above.” |
+| s02.md:59, 68–73 | FIRM | Expressive scoring | A level 3 or 4 writer can pass with the repair and its reason. A level 5 or 6 writer must also explain the effect, although the prompt asks only why. The speaking criteria likewise make the physical change explicit only at the highest entry point. | Give everyone the same decision-to-effect speaking task and problem-to-repair-to-effect writing task. Vary language support and length in the examples. |
+| s02.md:61, 131–133 | FIRM | Interpretive evidence | A child may point or give an oral sequence. The chain is then covered, and after-class marking assumes a lasting answer. The four-minute ordering block allows only eight seconds per child even before ordering or collection. | Use a named response slip for independent orders. Reserve a teacher round on day 36 to record pointing or spoken orders before covering the cards. Rebalance the two interview blocks. |
+| s02.md:9, 83, 102 | FIRM | Day 24 recount | Naming three stops in order earns “seen” even if the classmate hears nothing about how the land changed. | Use three observations of the same place over time. Keep the time word and three-part recount. |
+| s02.md:87, 106 | FIRM | Day 28 tense | The prompt supplies both target verb forms verbatim. Its key repeats them and its past event is a well closure. | Give uninflected notes about a town's recurring work and a particular change to the land. Require the student to supply both forms aloud. |
+| s02.md:109 | FIRM | Day 31 evidence | The record says the council manages plots. It never says who converted the lot, although the sample attributes that decision to the council. | State the council's decision in the record and leave the student to explain the reason and result. |
+| s02.md:11, 91, 110 | FIRM | Day 32 change of purpose | The plan turns someone else's recount into a caption. The frame and ledger have the student adapt their own spoken explanation for a map reader. | Have students first explain the change to a partner, then caption that explanation for a visitor. Retain discussion of what changed for the reader. |
+| s02.md:52, 59, 69–73, 122 | FIRM | Error B | Item 3 codes “High path. Rain. Town” as B. The register restricts B to joining facts with “and,” which this answer never does. | Define B by the missing causal relationship. Both a list and a sentence with “and” can show it. |
+| s02.md:100 | SOFT | Day 22 exit | “Name the three parts” can draw a memorized list of stage names. The sample applies each name to the map note. | Ask “Which detail in this note goes with each of the three parts?” The existing exit remains usable and is unchanged. |
 
 Counts: 8 FIRM, 1 SOFT.
 
-For the layer above: In scope-and-sequence.md:75, replace the day 23 sentence with “Day 23 retrieves grade 2's resource-to-use chain, then takes the social studies unit 1 land-change record apart on the cause chain: one change, linked with ‘so’ to what it changed for people.” The government page first appears on day 25, as the frame and ledger require.
+For the layer above: In scope-and-sequence.md:75 replace the day 23 sentence with “Day 23 retrieves the grade 2 resource-to-use chain, then takes the social studies unit 1 land-change record apart on the cause chain, linking the change to its effect on people with ‘so’.” Keep the government page on day 25.
 
 For the layers below: none.
 
-Late leans:
-
-- (d) The first grade 3 SI Narrate use, on day 24, stands as written. The year pack lists the speaking-reports link under its owner, unit 8, and flags first use in week 5. Here children retrieve the grade 2 recount with the map walk and rehearse it again on day 32. Neither day requires the later ELA report lesson. No listed late lean is owned by unit 2.
-
 Checked:
 
-- Compared course days, school days, kinds, skills, codes, assessment and retrieval flags, supplies, and safety notes. A row-by-row comparison found all 17 printed day rows verbatim. Section 2.1 owns items 1 to 3.
-- Traced g3-ss-explain and g3-si-narrate one hop to grades 2 and 4. Checked the three named standard IDs. Both SS Explain modes are assessed here. SI Narrate is reviewed here, sampled in the mid-year check and owned in unit 8.
-- Checked host timing, the talk-to-writing sequence, entry points, withdrawal, accommodations, home-language use, the bilingual note, source limits and paper materials against the frame, scope, rubric, lens, ELD approach and unit-plan fields. The course has no DEFAULTS.md.
-- Checked all 14 teaching-day exits and the three end items against their goals. Samples and keys are for the teacher. The park case is distinct from the teaching cases in the permitted material.
-- Checked day 30 at 15 pairs × 1 minute during writing. On days 36 and 37, 16 and 14 turns at 70 seconds take 18:40 and 16:20. The allocated blocks are 19 and 17 minutes. Both periods total 30 minutes and the last speaker has 8 minutes to write. Marking and day 38 response have separate budgets.
-- Initial unitplan.py check named s02.md for remaining writer markers, the missing Spanish note and the missing goal map. The final run printed PASS for s02.md and no unit 2 section-file findings.
+- The governing language for the day 24 repair is “recount how the town's land changed, in order” in days.csv and “a recount of how the town's land changed, in order” in frame.md:72. For day 28 it is “the present tense for what a level does every time, beside the past tense for what happened to the land” in days.csv and “a present tense for what a level does” in frame.md:249.
+- Day 31 requires “a short paragraph on what one level of government does and why, and one change in the land and its effect” in days.csv. The frame requires “explain what one level of government does and why, then how the town's land changed and what that changed for the people.” Day 32 specifies “the explanation given to a partner, then written as a caption” in both days.csv and frame.md:249.
+- Day 36 requires “hear a new short page and order its cause chain; explain it to the teacher.” Day 37 requires “write a short explanation of the new page.” The scope requires “the same task on the same content at the same thinking demand” (line 13). These are the targets for the revised evidence and scoring.
+- Compared all 17 printed day rows word for word with the ledger. Section 2.1 owns days 22 through 38, with 5 understanding, 3 fluency, 6 application, 2 check and 1 respond. Days 23 and 24 retrieve the two grade 2 rows. Days 36 and 37 assess SS Explain, and day 38 responds. SI Narrate is review here and is owned in Unit 8.
+- Checked the three named standards, both grade 3 progression rows and their grade 2 and 4 links, host timing, course-level checks and the shorter-year fold-in. Compared the ten unit fields with the ELD approach, lens and rubric. The course has no DEFAULTS.md. The public-facing prompts stay on maps and invented places, allow home-language planning and require no family disclosure. The plan names communication supports and a verbatim scribe. Host rights and the Spanish and sensitivity reads remain identified for follow-up.
+- Checked 14 teaching-day exits and three assessment items, including their keys, look-fors, sample answers and section owner. The grade 3 mid-year check samples the town decision and recount on days 93 and 94. Frames come off on the specified days, and the entry-point word bank stays available.
+- Checked the assessment for 30 students. Day 36 uses 2 + 3 + 2 + 6 + 16 + 1 = 30 minutes. Fourteen 65-second interviews take 15:10. Day 37 uses 2 + 1 + 18 + 8 + 1 = 30 minutes. Sixteen interviews take 17:20 and the last writer gets eight minutes. Day 38 uses 2 + 20 + 6 + 2 = 30 minutes. The shortened-year day 30 still provides 15 minutes for 15 pair checks.
+
+### Late leans
+
+The school-year pack lists no late or overlapping lean for Unit 2.
 
 Not checked: section plans, days, items.
 
 The read found 8 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now supplies the fresh passage, ordered-chain key, individual speaking and writing tasks, entry-point samples and accommodations.
-2. Fields 6 and 7 identify likely errors, private marking time, all 30 interview turns, and the day 38 response.
-3. Fields 1 to 3 now name the unit and host, distinguish the two language uses, set withdrawal dates and spell out handoffs.
-4. Field 4 now supplies both retrieval prompts, examples and repairs.
-5. Field 5 now maps and illustrates each of the 14 teaching-day exits.
-6. Fields 9 and 10 supply both family notes and the host-specific sensitivity steps.
-7. Fields 8 and 10 specify paper materials, source credits and what still needs verification.
+1. Items 2 and 3 now state the same causal work for every entry point. The look-fors and examples retain differences in language and support (lines 52, 59, 68–73).
+2. Every item 1 response now leaves a named record, including a sequence shown by pointing or given aloud. The desk round and both interview blocks fit their periods (lines 61, 131–133).
+3. The day 24 story map and exit follow three stages of one land change (lines 9, 83, 102).
+4. Day 28 asks children to produce the two verb forms from uninflected notes about the town's recurring work and a change to the meadow (lines 87, 106).
+5. The day 31 record identifies the council as the decision maker (line 109).
+6. Day 32 takes each child's spoken explanation to a map caption for a visitor (lines 11, 91, 110).
+7. Error B now covers the missing link in the scored list examples (line 122).
 
-unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL. The day 23 scope correction remains open.
-
-<!-- read-hashes {"unit:english-language-development-grades-3-to-5:2": {"docs/courses/english-language-development-grades-3-to-5/s02.md": "25ef22ebb454e42a"}} -->
+unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL. The day 23 scope conflict remains open.
+<!-- read-hashes {"unit:english-language-development-grades-3-to-5:2": {"docs/courses/english-language-development-grades-3-to-5/s02.md": "26c2348ad6eae11b"}} -->
