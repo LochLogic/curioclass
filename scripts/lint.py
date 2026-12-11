@@ -77,6 +77,14 @@ UK = re.compile(r'\b(colour(?:s|ed|ing)?|centre(?:s|d)?|(?:centi|milli|kilo)?met
                 r'behaviours?|favourites?|organis(?:e|es|ed|ing|ation|ations)|recognis(?:e|es|ed|ing)|'
                 r'analys(?:e|ed|ing)|moulds?|programmes?|travell(?:ed|ing)|grey)\b', re.I)
 QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”')
+NAME_BEFORE = re.compile(r"\b[A-Z][\w'-]*\s+$")
+
+
+def proper_name(text, m):
+    """A capitalized UK form right after a capitalized word is part of a proper name, such as "Deaf-Hearing
+    Communication Centre" or "Australian Centre for the Moving Image", and stays as its owner spells it (2026-12-10:
+    a source name copied from days.csv into a unit plan's day list failed the SEL lane's gate run after run)."""
+    return m.group(0)[0].isupper() and bool(NAME_BEFORE.search(text[:m.start()]))
 
 
 def changed():
@@ -159,7 +167,7 @@ def style_text(where, text):
         if re.search(r'\bCurio\b(?! Class)', ln):
             found.append('"Curio" not followed by " Class"')
         bare = QUOTED.sub(' ', re.sub(r'`[^`]*`|\]\([^)]*\)|https?://\S+', ' ', ln))
-        found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(bare)]
+        found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(bare) if not proper_name(bare, m)]
         for k in found:
             n, first = hits.get(k, (0, i))
             hits[k] = (n + 1, first)
