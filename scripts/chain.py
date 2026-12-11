@@ -245,7 +245,7 @@ def _unfh(s):
 
 
 def _rows_of(node):
-    return [r for r in stamp.rows() if r['node'] == node]
+    return [r for r in stamp.live_rows() if r['node'] == node]
 
 
 def latest_anchor(node):
