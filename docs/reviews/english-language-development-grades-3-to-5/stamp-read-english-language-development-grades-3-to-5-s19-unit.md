@@ -1,47 +1,42 @@
 STATUS: FAIL
 Line: unit english-language-development-grades-3-to-5 19
 
-I read the full plan and its rendered facts against the frame, scope, 25 day rows, standards and progression handoffs. The sequence from explaining food energy to arguing from plant records is teachable. The authored repairs pass the unit checker. The rendered plan still assigns the carried SI Explain code to this unit, contrary to the grade 4 ownership in both parent layers.
+I read the written and rendered unit plan against the grade 5 frame, scope, 25 day rows, named standards and adjacent progression rows. As found, the independent explanation stopped at rehearsal, the argument key gave credit for a conclusion its examples did not justify, and two reteach questions misclassified evidence. Those faults are fixed. The rendered plan still assigns SI Explain to the wrong owner.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s19.md:17-21 (rendered field 2) | FIRM | ownership | The injected SI Explain gloss says the code is owned and assessed here. Grade 4 owns it. Grade 5 practices it on 346, 352 and 358, and its unit check lists the four SC codes. | Render the tilde-marked SI code as carried practice with grade 4 ownership. Keep the source rows and check-day codes. |
-| s19.md:84 | FIRM | assessment evidence | Rui supplied the conclusion and both links that students were asked to produce in items 4 and 6. | Separate Rui's position from the two records and require the student to connect them. Update the item 2 key. |
-| s19.md:58 | FIRM | day kind | Day 363 was a Fluency day with a written rehearsal draft and feedback for another draft. The frame assigns drafting to Application. | Rehearse, coach and retry orally, with a fresh oral evidence sentence at the exit. |
-| s19.md:50 | FIRM | retrieval | Day 346 allowed five minutes at the opening. The scope gives retrieval ten minutes after the opener. | Put ten minutes after the opener on day 346. |
-| s19.md:54 | FIRM | assessment sequence | The day 350 slip was the first explicit comparison of two designs against two requirements, yet it counted as Explain evidence. | Model the two-criterion comparison on 346, supply a written cue after 350, allow revision and score the revised slip on 365. |
-| s19.md:29 | FIRM | scaffold withdrawal | First independent use was delayed to 350 and 360 although the next practices after 347 and 358 start earlier. | Use the particle model without an Explain frame on 348 and 349 and withhold the claim frame during shared work on 359. |
-| s19.md:129 | FIRM | entry points | The plan allowed advancement only through the school's check. The frame also allows the unit and course-level records together. | Restore both routes to the accommodations line. |
-| s19.md:13 | FIRM | talk routine | The listener was told to ask why. The frame requires a two-sentence summary and a question about an alternative. | Pair the groups and rehearse the two-sentence summary and “Why not ___?” exchange in both directions. |
+| s19.md:21 (rendered field 2, line 14) | FIRM | Standard ownership | The generated SI Explain entry says this unit owns and assesses the code on its unmarked days. Frame line 266 and the marked grade 5 progression row assign ownership to grade 4, unit 13. The written plan already identifies that owner. | Render the marked code as carried from grade 4. Limit the local ownership wording to codes actually owned here. |
+| s19.md:119 | FIRM | Argument key | The passing responses credited dry gain without soil and detection of both inputs as evidence that air and water supplied *most* of the gain. Detection establishes presence. The mineral ceiling is the evidence that excludes minerals as the main source. | Teach the distinction on 359. In items 4 and 6 and their samples, compare the gain with the mineral ceiling and use tracing to identify the inputs. |
+| s19.md:165 | FIRM | Evidence reteach | D's question also accepted an incidental observation compatible with either claim. F's rule classified anything lacking a direct measurement as a guess, including Rui's supported inference. | In D compare what each record can establish. In F distinguish a recorded measure, an inference supported by records, and an idea that still needs testing. |
+| s19.md:9 | FIRM | Independent application | Day 351 promised independent construction after rehearsal, but the practice ended with an oral explanation. The written exit addressed only one changed link. | In field 2 and the day 351 goal map, follow partner talk with each learner's own written or dictated explanation of the whole route. |
+| s19.md:94 | SOFT | Interpretive prompt | Item 2b mentions two reasons after introducing three speakers. Item 2c calls Rui's statement a conclusion in the question. | Name Asha and Rui in 2b. In 2c present the three statements without labeling their status. |
+| s19.md:93 | SOFT | Prompt delivery | Item 3 and the written 5b each put the energy explanation and the particle explanation in one turn. | Print separate cues for the two models under the existing item numbers. |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 4 FIRM, 2 SOFT.
 
-For the layer above: The frame, scope, days.csv and progression agree. Correct the shared rendered gloss for the tilde-marked SI code to say “practiced here, owned in grade 4.” Editing a curriculum row would introduce an error.
-For the layers below: none.
+For the layer above: Correct the generated SI Explain ownership gloss in the shared plan-facts output. The frame, scope, day rows and progression can stand as written.
+
+For the layers below: none
 
 Late leans
 
-- g5-sc-explain → science:s5-food-energy-sun, (d) stands as written. On 342 the class reads the host energy cards and builds the sunlight, plant food and animal links. The cards supply the science before its week 8 host lesson.
+- (d) Stands as written. On day 342 in week 5 the teacher supplies the sunlight-to-grass-to-cricket arrows on the host cards. Students can name and use the explanation form before science teaches s5-food-energy-sun in week 8.
 
 Checked:
 
-- Section 19.1, days 342 to 366, all six printed day-list columns against days.csv, skills, codes, retrievals and section ownership. All 25 printed rows match exactly. The mid-year plant task is day 406.
-- Grade 4 to 6 handoffs, paired science host, carried SI and four owned SC codes, paper sources, three entry points, all teaching-day exits, kept work, individual sample answers and repair groups.
-- Two assessment days of 30 minutes. Fifteen individual turns at one minute fit in each day's 16- or 23-minute work block. Day 366 has four five-minute teacher rounds within 30 minutes.
-- Home-language planning, accent and dialect, a records-only science task, optional personal information, disability access and the bilingual family note. The course has no DEFAULTS.md.
-- The unit checker printed PASS for s19.md before and after the edits and printed no u19 section findings.
+- All 25 printed day rows matched the CSV word for word. Section 19.1 owns the two check days, 364 and 365. Days 343 and 346 retrieve grade 4 work, day 366 responds, and day 406 samples new plant data.
+- Checked the host sequence, four owned SC codes, carried SI code, grade 4 and grade 6 handoffs, all teaching-day exit shapes, entry points, withdrawal dates, assessment samples, paper access, home-language use, privacy and the record-only science work.
+- Day 350 fits 30 minutes, including 15 pair checks at 30 seconds each. On 364 the first 15 one-minute interviews fit the 16-minute block. On 365 the other 15 fit the 23-minute writing block, leaving eight minutes of teacher time for longer turns. Day 366 has four five-minute rounds. Marking takes 45 minutes after each check day.
+- The course checker printed `PASS docs/courses/english-language-development-grades-3-to-5/s19.md` and no lines naming unit 19 section files.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 4 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 separates the two positions from the data and rewards students' own links to the records.
-2. Field 5 and the goal map now keep day 363 oral.
-3. Field 4 gives the SI retrieval ten minutes after the opener.
-4. Fields 4 and 5 teach a criteria comparison before collecting, revising and scoring the transfer slip.
-5. Field 2 gives the exact first unframed practice for each form.
-6. Field 5 restores the paper-record route to the next entry point.
-7. Field 2 restores the full grade 5 group exchange.
+1. Field 2 and the day 351 goal map now provide independent construction after partner rehearsal.
+2. Day 359 models the mineral limit. The oral and written argument keys require evidence for both the amount and the sources.
+3. Error rows D and F now distinguish relevant evidence, supported inference and an untested idea.
 
-unitplan.py check: 0 failures on s19.md. Result after fixes: FAIL. One FIRM remains in the shared rendered facts.
-<!-- read-hashes {"unit:english-language-development-grades-3-to-5:19":{"docs/courses/english-language-development-grades-3-to-5/s19.md":"08d55a3fdceb3553"}} -->
+unitplan.py check: 0 failures on s19.md. Result after fixes: FAIL. One generated ownership fault remains.
+
+<!-- read-hashes {"unit:english-language-development-grades-3-to-5:19": {"docs/courses/english-language-development-grades-3-to-5/s19.md": "df8659a5181b1973"}} -->
