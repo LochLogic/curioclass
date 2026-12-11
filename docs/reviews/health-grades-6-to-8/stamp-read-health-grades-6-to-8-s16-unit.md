@@ -1,45 +1,41 @@
 STATUS: FAIL
 Line: unit health-grades-6-to-8 16
 
-The cold read covered s16.md and its rendered facts, the Unit 16 frame and scope entries, all six ledger rows, the three owned progression skills and their immediate handoffs, and the named standards and health planning guidance. As found, the day list was accurate, but the file was a starter: a teacher had no prompts for the two retrievals, no way to teach or assess the skills, and no bilingual home task. Seven unit-level faults were fixed. One conflict between the green layers remains. Table locations refer to the files as found.
+I read unit 16 with its rendered facts, six day rows, frame and scope placements, progression handoffs and health guidance. As found, the response to a missed food fact rehearsed endurance, some decision steps lacked the required language support, and the food-flag sources lacked page references and dates. Those three faults are fixed. Day 78 is still called Fluency in the frame's unit row and Understanding in both the scope and the day ledger. The unit cannot match both labels.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| frame.md:349 | FIRM | Day 78 kind | The frame calls unit day 4 Fluency. Scope lines 197 to 200 and the day 78 ledger row call it Understanding because NHES.S5.8.4 is first taught here. The frame itself requires first teaching on an Understanding day. | In the frame's Unit 16 row change “Day 4 (Fluency)” to “Day 4 (Understanding)”. Keep the decision card and the retrieval. |
-| s16.md:5 | FIRM | Pacing | The header gives about one meeting a week. The frame and scope give three meetings every two weeks. The title also omits the unit name. | Restore the scope title and the three-meeting cadence. Distinguish band school days 250 to 267 from grade 7 school days 90 to 107. |
-| s16.md:10 | FIRM | Skill progression | Fields 2 and 3 give writer prompts in place of the model, rehearsal, withdrawal, decision facts, objectives and handoffs. The source field gives no usable fact reference. | Model the five-level influence check on day 75, withdraw it on 76, compare invented profiles on 77, return the decision card on 78 and withdraw it on 79. State the behavior outcomes, sourced facts and named returns. |
-| s16.md:35 | FIRM | Retrieval | The two rows are on the right days but give neither a task to try nor an action on a miss. | Supply a linked-influences prompt on day 75 and a decision-process prompt on 78, each with a key, miss and immediate repair. |
-| s16.md:45 | FIRM | End-of-unit assessment | All three scored indicator rows are empty. No unseen case, key, fact application or valuing item can be administered. | Write two unseen cases with seven prompts, all owned by section 16.1. Give look-fors and contrasting answers for every prompt, with a private, card-free response path. |
-| s16.md:51 | FIRM | Daily evidence | The goal map is a placeholder. None of the five teaching days has an individual exit to demonstrate its goal before the check. | Map days 75 to 79 to distinct practice and individual exit tasks. Supply the case, prompt, look-fors and two responses for each exit. |
-| s16.md:57 | FIRM | Marking and response | No error is defined and the response allocation is blank. There is no way to identify a missed step, act on it, or fit that work into a day with no separate respond period. | Define errors A to E, give each a repair and allocate the 45 minutes, including the private self-check, teacher scan and same-day response. |
-| s16.md:73 | FIRM | Food sensitivity and home task | The ledger promises a bilingual day 75 home task and food safeguards. The plan gives the teacher a placeholder rather than the task or a usable application of the unit 6 guards. | Supply both language versions with a chosen school-adult option. Name the private case swap and help route, offer school meal information to everyone and state how to handle a disclosure. |
+| frame.md:349, s16.md:120 | FIRM | Day kind | The frame's unit 16 row calls its fourth day Fluency. The frame's first-teaching rule, scope-and-sequence.md:199 and the day 78 ledger row require Understanding for the first five-level judgment of options. | In the frame's unit 16 row, change “Day 4 (Fluency)” to “Day 4 (Understanding)”. Keep the decision card, model, retrieval and five-level matrix on day 78. |
+| s16.md:93 | FIRM | Response to the check | A student missing item 4 on dietary variety received the same correction as a student missing item 5 on endurance. Adding a bus route to the walk supplied no food choice on which to retry item 4. | Use Jo's garden pickup for food access and variety. Use the walking club for activity items. Match D to the specific missed item, including when the gap first appears during after-class marking. |
+| s16.md:20 | FIRM | Rehearsal support | The model named all five decision steps, but the rehearsal frames omitted how to notice a careful choice, ask for help and state a choice. The frame at lines 128 to 131 requires language support for each step. | Give partners a short sentence starter for each decision step and retain the three-part influence rehearsal. |
+| s16.md:111 | FIRM | Food-flag sources | “USDA food guidance” and “eating-disorder educators' school guidance” gave neither a page nor a date for the sensitivity reader. The frame requires both in the unit plan at lines 168 to 176. | Name the USDA school meal variety page and the educator toolkit's private-referral page, with direct links and the date accessed. |
+| s16.md:71 | SOFT | Day 75 exit | The exit elicits a useful change for a late rider. Its look-for accepts a nutrition reason alone, so the response need not explain the day's fairness point. | Ask why saving fruit until both buses arrive would change lunch options for one group more than the other. Accept a reason tied to the two arrival times and access to variety. |
+| s16.md:74 | SOFT | Day 78 exit | Ari's recommended time can earn credit without weighing the alternative. Students do compare both options on the five-level matrix in practice. | Ask which time Ari should choose given one consequence of each option. Accept either choice and include both consequences in the look-for. |
+| s16.md:18 | SOFT | Card directions | “Withdraw both cards” on day 79 leaves the teacher to infer whether the influence card, withdrawn before day 76, came back on day 78. Only the decision card is assigned that day. | Say “Collect the decision card after day 78. Students do day 79 without either card.” |
 
-Counts: 8 FIRM, 0 SOFT.
+Counts: 4 FIRM, 3 SOFT.
 
-For the layer above: In docs/courses/health-grades-6-to-8/frame.md:349, Unit 16, change “Day 4 (Fluency)” to “Day 4 (Understanding)”. Day 78 introduces judgment of wider effects. Its scope entry, ledger kind and note, and the frame's first-teaching rule at lines 76 to 78 already agree.
+For the layer above: In frame.md:349, unit 16, replace “Day 4 (Fluency)” with “Day 4 (Understanding)”. This agrees with frame.md:71 to 78, scope-and-sequence.md:197 to 200 and the day 78 ledger row.
 
 For the layers below: none.
 
 Checked:
 
-- Compared all six day-list rows word for word with the CSV. Confirmed section 16.1, kinds, skills, codes, school days and assessment ownership. The only assessed day is 80. Days 75 and 78 retrieve earlier work.
-- Traced the two grade 6 prerequisites and three grade 8 handoffs, the grade 7 year-end check on day 95, and the boundaries with grade 7 math and PE. Checked all three NHES ids and all four HECAT outcomes against the named standards files.
-- Followed each case from modeling to independent evidence. Solved both check cases, including the rental comparison: $54 and $18 at $6 per skater fund nine and three turns, a difference of six. Checked the fact items against the CDC HECAT 2021 Food and Nutrition and Physical Activity modules. The case figures are invented.
-- Checked the two private self-checks, card withdrawal, alternate case, bilingual note, disclosure route, and limits on food, body and personal information. Unit 16 is a core unit with a food flag.
-- Counted day 80 for 30 students: 3 minutes for directions, 14 and 16 for the two cases, 4 for self-check, 7 for response and 1 to collect, totaling 45. The teacher's 12-minute scan overlaps independent work. Final marking is 30 papers at 3 minutes each outside class.
-- The initial unitplan.py check reported unfilled writer fields, missing Spanish and a missing goal map on s16.md. The final line was “PASS docs/courses/health-grades-6-to-8/s16.md”. Neither run reported a Unit 16 section-file line.
+- Compared the six printed day rows with the CSV word for word. Checked section 16.1, day kinds, skill and code placement, the day 80 assessment, retrieval on days 75 and 78, and the private self-checks on days 76 and 80.
+- Traced all three owned progression rows to their grade 6 prerequisites and grade 8 handoffs. Checked unit 18's fairness handoff, the grade 7 checks on days 73 and 95 and their response days, the PE handoffs and the grade 7 math boundary.
+- Solved all five exits and seven assessment items. The later swim window gives both vans 30 minutes. The vouchers cover nine Cedar rentals and three Pine rentals. Checked section ownership, the new cases, the met and missed samples, the three facts-in-use items and the valuing criterion.
+- Checked the returning cards, modeling and paired feedback, paper supplies, private responses, bilingual home task, alternate case, school meal information and disclosure steps. Unit 16 carries the day 75 food flag. The scope places the removable grade 7 units later.
+- Checked the three NHES indicators and four HECAT outcomes against their named entries. Verified the food variety, access, endurance and school or community influence references against the 2021 CDC modules. [Food and Nutrition, p. FN-6](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_fn.pdf) and [Physical Activity, pp. PA-5 and PA-15](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_pa.pdf).
+- Checked 15 pairs working concurrently. The teaching-day blocks total 45 minutes. On day 80, 14 + 16 = 30 assessment minutes and 3 + 30 + 4 + 7 + 1 = 45 class minutes. Scanning 30 first slips at 24 seconds takes 12 of the 16 minutes during case 2. Full marking takes a separate 90 minutes.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 4 FIRM. Fixed in the unit plan and re-checked:
 
-1. Corrected the title and meeting cadence in the header.
-2. Completed fields 2, 3 and 10 with the teaching arc, decision facts, sources and handoffs.
-3. Added both ten-minute retrievals and their immediate repairs in field 4.
-4. Completed the two-case, seven-item check and scoring guidance in field 5.
-5. Added all five teaching-day exits, their goal map and sample responses in field 5.
-6. Connected field 6 errors to field 7 response moves, the class record and a timed paper path using field 8 supplies.
-7. Added the food safeguards in field 2 and the English and Spanish home task in field 9.
+1. Field 7 now gives the food and activity items separate retries and uses them for gaps found after class.
+2. Field 2 now supports each decision step in pair rehearsal.
+3. Field 10 now identifies the two food-flag sources, their relevant pages and their access date.
 
 unitplan.py check: 0 failures on s16.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:health-grades-6-to-8:16": {"docs/courses/health-grades-6-to-8/s16.md": "3e718a0400d798a1"}} -->
+
+<!-- read-hashes {"unit:health-grades-6-to-8:16": {"docs/courses/health-grades-6-to-8/s16.md": "b967278fe3a651d7"}} -->
