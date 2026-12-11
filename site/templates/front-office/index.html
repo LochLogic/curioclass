@@ -180,37 +180,176 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
 .fo-skill p { margin: 6px 0 0; }
 .fo-skill .on { font-size: 13px; color: var(--muted); }
 .fo-skill details summary { cursor: pointer; color: var(--muted); font-size: 13px; margin-top: 6px; }
+/* Browse (2026-12-11 rethink, Lemay): four ways in, a grade's year on one map, a course page with an outline, a print builder */
+.fo-nudge { display: inline-block; margin-top: 18px; font-size: 14px; color: var(--muted); border: 1px dashed #cfc3a8; border-radius: 999px; padding: 6px 14px; }
+.fo-lens { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0 14px; }
+.fo-lens button, .fo-lens a { font: 600 15px/1 var(--sans); border: 1px solid var(--fo-rule); background: var(--card); color: var(--ink); border-radius: 999px; padding: 12px 18px; cursor: pointer; text-decoration: none; }
+.fo-lens [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.fo-lens .fo-printbtn { margin-left: auto; }
+.fo-search { position: relative; margin: 0 0 20px; }
+.fo-search input { width: 100%; font: 16px var(--sans); border: 1px solid var(--fo-rule); border-radius: 12px; padding: 13px 16px 13px 40px; background: var(--card); color: var(--ink); }
+.fo-search::before { content: ""; position: absolute; left: 15px; top: 50%; width: 11px; height: 11px; border: 2px solid var(--muted); border-radius: 50%; transform: translateY(-62%); }
+.fo-search::after { content: ""; position: absolute; left: 26px; top: 56%; width: 2px; height: 7px; background: var(--muted); transform: rotate(-45deg); }
+.fo-results { margin: -8px 0 24px; background: var(--card); border: 1px solid var(--fo-rule); border-radius: 14px; padding: 6px 0; max-height: 70vh; overflow-y: auto; box-shadow: var(--shadow); }
+.fo-results h4 { font: 600 12px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 14px 16px 6px; }
+.fo-results a { display: block; padding: 8px 16px; color: var(--ink); text-decoration: none; font-size: 15px; }
+.fo-results a:hover, .fo-results a:focus-visible { background: var(--paper-2); }
+.fo-results a small { display: block; color: var(--muted); font-size: 13px; }
+.fo-results mark { background: #fff1b8; color: inherit; border-radius: 3px; }
+.fo-results p { margin: 10px 16px; color: var(--muted); }
+.fo-gpick { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 18px; }
+.fo-gpick button { min-width: 46px; min-height: 46px; border: 1px solid var(--fo-rule); background: var(--card); color: var(--ink); border-radius: 12px; font: 600 15px/1 var(--sans); cursor: pointer; }
+.fo-gpick button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.fo-ghead { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; margin-bottom: 4px; }
+.fo-ghead h3 { font-size: 28px; margin: 0; }
+.fo-ghead .fo-read { margin-left: auto; }
+.fo-map { background: var(--card); border: 1px solid var(--fo-rule); border-radius: var(--radius); padding: 16px 18px 10px; margin: 12px 0 26px; }
+.fo-mrow { display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr); gap: 12px; align-items: center; padding: 5px 0; }
+.fo-mrow .who { font-size: 14px; line-height: 1.25; }
+.fo-mrow .who a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.fo-mrow .who a:hover { text-decoration: underline; }
+.fo-mrow .who small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.fo-track { position: relative; height: 38px; background: var(--paper-2); border-radius: 8px; }
+.fo-ub { position: absolute; top: 3px; bottom: 3px; border-radius: 6px; background: var(--c); color: #fff; font: 600 12px/1.15 var(--sans); padding: 4px 6px; overflow: hidden; text-align: left; text-decoration: none; border: 1.5px solid var(--card); display: flex; align-items: center; }
+.fo-ub span { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.fo-ub.soft { background: color-mix(in srgb, var(--c) 30%, var(--card)); color: var(--ink); }
+.fo-ub:hover, .fo-ub:focus-visible { outline: 3px solid var(--ink); outline-offset: 0; z-index: 2; }
+.fo-ck { position: absolute; top: 0; bottom: 0; border-left: 2px dotted var(--ink); opacity: .45; }
+.fo-ruler { display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr); gap: 12px; font-size: 12px; color: var(--muted); }
+.fo-ruler div:last-child { position: relative; height: 18px; }
+.fo-ruler em { position: absolute; font-style: normal; white-space: nowrap; transform: translateX(-2px); }
+.fo-mgroup { font: 600 12px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; padding-top: 12px; border-top: 1px solid var(--fo-rule); }
+.fo-mgroup:first-of-type { border-top: 0; padding-top: 0; margin-top: 6px; }
+.fo-mkey { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.fo-mkey i { display: inline-block; width: 18px; height: 10px; border-radius: 3px; vertical-align: middle; margin-right: 6px; background: var(--teal); }
+.fo-mkey i.soft { background: color-mix(in srgb, var(--teal) 30%, var(--card)); }
+.fo-mkey i.ck { width: 0; height: 12px; border-left: 2px dotted var(--ink); border-radius: 0; }
+.fo-stage { display: inline-block; font: 600 12px/1 var(--sans); border-radius: 999px; padding: 4px 9px; background: var(--paper-2); color: var(--muted); }
+.fo-stage.live, .fo-stage.written { background: #e1efe9; color: #23633d; }
+.fo-chiprow { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+.fo-chiprow button { border: 2px solid var(--c); color: var(--c); background: var(--card); border-radius: 999px; padding: 9px 16px; font: 600 14px/1 var(--sans); cursor: pointer; }
+.fo-chiprow button[aria-pressed="true"] { background: var(--c); color: #fff; }
+.fo-card .fo-stage { margin-top: 2px; }
+.fo-std { display: grid; gap: 14px; }
+.fo-std .fo-heat { min-width: 0; }
+.fo-stdbox { background: var(--card); border: 1px solid var(--fo-rule); border-radius: var(--radius); padding: 18px 20px; }
+.fo-stdbox h3 { font-size: 24px; margin: 0 0 6px; }
+.fo-gl { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 4px; margin: 12px 0 6px; }
+.fo-gl div { height: 40px; border-radius: 6px; background: var(--paper-2); font: 600 12px/1 var(--sans); display: grid; place-items: center; color: var(--muted); }
+.fo-gl div.hit { background: var(--c); color: #fff; }
+.fo-gl div.near { background: color-mix(in srgb, var(--c) 30%, var(--card)); color: var(--ink); }
+.fo-codes { display: flex; flex-wrap: wrap; gap: 6px; }
+.fo-codes a { font: 600 13px/1 var(--sans); background: var(--paper-2); color: var(--ink); border-radius: 999px; padding: 7px 11px; text-decoration: none; }
+.fo-codes a:hover { background: var(--fo-rule); }
+.fo-hint { color: var(--muted); font-size: 14px; }
+/* the course page: full width, outline at the side */
+.fo-reader { width: 100%; }
+.fo-reader.wide { width: 100%; }
+.fo-page { display: grid; grid-template-columns: minmax(220px, 290px) minmax(0, 1fr); flex: 1; min-height: 0; }
+.fo-outline { overflow-y: auto; border-right: 1px solid var(--fo-rule); padding: 18px 12px 40px 18px; font-size: 14px; background: var(--card); }
+.fo-outline a { display: block; color: var(--ink); text-decoration: none; padding: 6px 10px; border-radius: 8px; line-height: 1.3; }
+.fo-outline a:hover { background: var(--paper-2); }
+.fo-outline a[aria-current="page"] { background: color-mix(in srgb, var(--c) 16%, var(--card)); font-weight: 600; }
+.fo-outline .ot { font: 600 16px/1.25 var(--serif); padding: 2px 10px 10px; }
+.fo-outline .ou { font-weight: 600; margin-top: 2px; }
+.fo-outline .ou b { color: var(--c); margin-right: 6px; }
+.fo-outline .os { padding-left: 26px; color: var(--muted); }
+.fo-outline .od { padding-left: 40px; color: var(--muted); font-size: 13px; }
+.fo-outline hr { border: 0; border-top: 1px solid var(--fo-rule); margin: 10px 0; }
+.fo-otoggle { display: none; }
+.fo-body { padding: 26px clamp(18px, 4vw, 48px) 60px; }
+.fo-body > * { max-width: 860px; }
+@media (max-width: 860px) {
+  .fo-page { grid-template-columns: minmax(0, 1fr); overflow-y: auto; }
+  .fo-otoggle { display: inline-block; }
+  .fo-outline { display: none; border-right: 0; border-bottom: 1px solid var(--fo-rule); max-height: none; overflow: visible; }
+  .fo-reader.outline-open .fo-outline { display: block; }
+  .fo-body { overflow: visible; }
+  .fo-mrow, .fo-ruler { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .fo-ruler div:first-child { display: none; }
+  .fo-ub { font-size: 11px; padding: 2px 4px; }
+  .fo-lens .fo-printbtn { margin-left: 0; }
+}
+@media (max-width: 520px) { .fo-ub span { display: none; } .fo-ub::after { content: attr(data-n); } .fo-gl div { height: 30px; font-size: 10px; } }
+/* the print builder */
+.fo-pb h2 { margin-bottom: 6px; }
+.fo-pb fieldset { border: 1px solid var(--fo-rule); border-radius: 12px; padding: 12px 16px 14px; margin: 0 0 14px; background: var(--card); }
+.fo-pb legend { font: 600 14px/1 var(--sans); padding: 0 6px; }
+.fo-pb label { display: inline-flex; align-items: center; gap: 8px; margin: 6px 16px 6px 0; font-size: 15px; cursor: pointer; }
+.fo-pb input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--teal); }
+.fo-pb select { font: 16px var(--sans); padding: 10px 12px; border: 1px solid var(--fo-rule); border-radius: 10px; background: var(--card); color: var(--ink); margin: 4px 10px 4px 0; max-width: 100%; }
+.fo-pb .units { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 12px; }
+.fo-pb .units label { align-items: flex-start; margin: 5px 0; font-size: 14px; }
+.fo-pb .mini { display: inline-block; width: auto; font: 600 13px/1 var(--sans); background: none; border: 0; color: var(--teal); text-decoration: underline; cursor: pointer; padding: 6px 4px; }
+.fo-pb .go { font: 600 15px/1 var(--sans); border-radius: 999px; padding: 12px 20px; border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; margin: 4px 8px 4px 0; }
+.fo-pb .go.ghost { background: var(--card); color: var(--ink); border-color: var(--fo-rule); }
+.fo-pack { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 6px; }
+.fo-pack li { display: flex; gap: 10px; align-items: center; background: var(--card); border: 1px solid var(--fo-rule); border-radius: 10px; padding: 9px 12px; font-size: 14.5px; }
+.fo-pack li span { flex: 1; }
+.fo-pack li button { border: 0; background: none; color: var(--muted); font-size: 20px; cursor: pointer; width: 32px; height: 32px; }
+#fo-printout { display: none; }
+.fo-pp h1 { font-size: 30px; margin: 0 0 4px; }
+.fo-pp h2 { font-size: 24px; margin: 26px 0 6px; break-after: avoid; }
+.fo-pp .pu { break-before: page; }
+.fo-pp .pu:first-of-type { break-before: auto; }
+.fo-pp .meta { color: #555; font-size: 13px; margin: 0 0 10px; }
+.fo-pp table.days { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 6px 0 12px; }
+.fo-pp table.days td, .fo-pp table.days th { border-bottom: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; }
+.fo-pp .doc { margin: 10px 0 18px; }
+.fo-reader.no-outline .fo-page { grid-template-columns: minmax(0, 1fr); }
+.fo-reader.no-outline .fo-outline, .fo-reader.no-outline .fo-otoggle { display: none; }
+.fo-skill a.std { color: var(--ink); text-decoration: none; }
+.fo-skill a.std:hover { background: var(--fo-rule); }
 @media print {
-  .site-head, .site-foot, .fo-draft, .fo-scrim, main > .fo > :not(.fo-reader), .fo-reader header { display: none !important; }
-  .fo-reader { position: static; transform: none; box-shadow: none; width: auto; }
-  .fo-body { overflow: visible; padding: 0; }
+  .site-head, .site-foot, .fo-draft, .fo-scrim, main > .fo > :not(.fo-reader):not(#fo-printout), .fo-reader header, .fo-outline { display: none !important; }
+  .fo-reader { position: static; transform: none; box-shadow: none; width: auto; display: block; }
+  .fo-page { display: block; } .fo-body { overflow: visible; padding: 0; }
   .fo-section { break-inside: avoid; } .fo-section:not([open]) > :not(summary) { display: block; }
   .fo-pager, .fo-reads { display: none !important; } .fo-doc { max-width: none; } .fo-tw { overflow: visible; }
+  body.fo-printing .fo-reader { display: none !important; }
+  body.fo-printing #fo-printout { display: block; }
+  .fo-pp .fo-map { border: 0; padding: 0; } .fo-pp .fo-ub, .fo-pp .fo-track, .fo-pp .fo-mkey i { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .fo-pp .fo-mrow { break-inside: avoid; grid-template-columns: 170px minmax(0, 1fr); } .fo-pp .fo-ruler { grid-template-columns: 170px minmax(0, 1fr); } .fo-pp .fo-ruler div:first-child { display: block; }
+  .fo-pp .fo-ub span { display: -webkit-box; } .fo-pp .fo-ub::after { content: none; }
 }
 </style>
 {% endblock %}
 {% block main %}
 <div class="fo">
-  <div class="fo-draft">Draft for review, still growing as each layer is written. Every planning document opens here to read.</div>
   <section class="wrap fo-hero">
     <div class="eyebrow">The Front Office</div>
     <h1>The whole curriculum, top to bottom.</h1>
-    <p class="lede">Every subject, course, unit, section and day of Curio Class, and how each layer leads into the next. Read any of it, from the skill ladders and course frames down to each written day.</p>
+    <p class="lede">Every subject, course, unit, section and day of Curio Class, laid out the way you plan: by grade, by subject or by standard. Read any of it, from a grade's year down to a single day.</p>
     <div class="links">
       <a class="fo-btn primary" href="#board">Browse the curriculum</a>
       <a class="fo-btn" href="/front-office/show-your-work/">Show Your Work: how it was built</a>
     </div>
+    <p class="fo-nudge">Work in progress: the whole year is laid out now, and the blocks fill in as each course is written.</p>
+  </section>
+
+  <section class="wrap fo-board" id="board" aria-labelledby="board-h">
+    <h2 id="board-h">Browse the curriculum</h2>
+    <div class="fo-lens" role="group" aria-label="Browse by">
+      <button type="button" data-lens="grade" aria-pressed="false">By grade</button>
+      <button type="button" data-lens="subject" aria-pressed="false">By subject</button>
+      <button type="button" data-lens="standard" aria-pressed="false">By standard</button>
+      <a class="fo-printbtn" href="#print">Build a printout</a>
+    </div>
+    <div class="fo-search"><label class="sr-only" for="fo-q">Search the curriculum</label>
+      <input id="fo-q" type="search" autocomplete="off" placeholder="Search courses, units, days and standards, for example fractions or 3.NF.A.1"></div>
+    <div id="fo-results" class="fo-results" hidden></div>
+    <div id="fo-board-body"><p class="fo-loading">Loading...</p></div>
   </section>
 
   <section class="wrap fo-falls" aria-labelledby="falls-h">
     <h2 id="falls-h">How the layers flow</h2>
-    <p>Each layer is written from the one above it and checked against it, so a day always traces back to a standard. Totals for the four core subjects.</p>
+    <p>Each layer is written from the one above it and checked against it, so a day always traces back to a standard. Totals across every subject.</p>
     {% set t = totals %}
     {% set steps = [
       ('Skill ladders', 'Every skill from kindergarten to grade 12, in order, with what each one builds on.', t.skills, t.skills, 'skills mapped', ''),
       ('Course frames', 'Each course\'s shape: its units, their order, the standards each one owns.', t.frames, t.courses, 'of ' ~ t.courses ~ ' courses', ''),
       ('Scope and sequence', 'The year laid out day by day: what each day teaches and how it is checked.', t.scopes, t.courses, 'of ' ~ t.courses ~ ' courses', ''),
-      ('Unit plans', 'The plan for each unit: its question, evidence, sources and common misunderstandings.', t.unit_plans, t.units, 'of ' ~ t.units ~ ' units', t.unit_written ~ ' written in full, the rest outlined'),
+      ('Unit plans', 'The plan for each unit: its question, evidence, sources and common misunderstandings.', t.unit_plans, t.units, 'of ' ~ t.units ~ ' units', ''),
       ('Sections', 'A unit broken into its short runs of days, each with one goal.', t.sections, t.sections, 'sections laid out', ''),
       ('Days', 'The lesson itself: what the teacher does, what students do, and the materials.', t.written, t.days, 'of ' ~ '{:,}'.format(t.days) ~ ' days written', 'Every day is planned; days are written a grade at a time')
     ] %}
@@ -225,15 +364,6 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
       <div class="fo-meter" aria-hidden="true"><i style="width: {{ [100, (100 * have / (of or 1))|round(1)]|min if have else 0 }}%{% if have and 100 * have / (of or 1) < 1.5 %}; min-width: 6px{% endif %}"></i></div>
     </div>
     {% endfor %}
-  </section>
-
-  <section class="wrap fo-board" id="board" aria-labelledby="board-h">
-    <h2 id="board-h">Browse by subject</h2>
-    <p class="sub">Pick a subject, then open any course. Courses run from kindergarten at the top to grade 12 at the bottom.</p>
-    <div class="fo-subjects" role="group" aria-label="Subject">
-      {% for s in subjects %}<button class="fo-subj" style="--c: var(--{{ s.color }})" data-subject="{{ s.id }}" aria-pressed="false">{{ s.label }}</button>{% endfor %}
-    </div>
-    <div id="fo-board-body"><p class="fo-loading">Loading...</p></div>
   </section>
 
   <section class="wrap">
@@ -256,35 +386,89 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
   <div class="fo-scrim" id="fo-scrim"></div>
   <aside class="fo-reader" id="fo-reader" aria-label="Reader" aria-hidden="true">
     <header>
+      <button class="fo-print fo-otoggle" id="fo-otoggle" aria-expanded="false" aria-controls="fo-outline">Outline</button>
       <nav class="fo-crumbs" id="fo-crumbs" aria-label="Where you are"></nav>
-      <button class="fo-print" onclick="window.print()">Print</button>
+      <button class="fo-print" id="fo-printhere">Print...</button>
       <button class="fo-close" id="fo-close" aria-label="Close the reader">&times;</button>
     </header>
-    <div class="fo-body" id="fo-body"></div>
+    <div class="fo-page">
+      <nav class="fo-outline" id="fo-outline" aria-label="Course outline"></nav>
+      <div class="fo-body" id="fo-body"></div>
+    </div>
   </aside>
+  <div id="fo-printout" class="fo-pp"></div>
 </div>
 {% endblock %}
 {% block scripts %}
 <script>
 (function () {
+  /* Browse the curriculum (2026-12-11 rethink, Lemay): by grade (a grade's year on one map), by subject, by standard,
+     and search; every course opens as a page with its outline at the side; any slice of it can be printed. */
   var SUBJECTS = {{ subjects|tojson }};
   var DOCV = {{ docv|tojson }};  /* the documents' build hash: they are served from storage and cached by it */
   var GRADES = ['K','1','2','3','4','5','6','7','8','9','10','11','12'];
-  var cache = {}, current = null;
+  var STAGE = { live: 'Live on the site', written: 'Lessons written', writing: 'Lessons being written', planned: 'Planned day by day', outlined: 'Outlined, days to come' };
   var $ = function (id) { return document.getElementById(id); };
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function gradeName(g) { return g === 'K' ? 'Kindergarten' : 'Grade ' + g; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function gradeName(g) {
+    g = String(g || '');
+    if (g.indexOf('-') > -1) { var p = g.toUpperCase().split('-'); return 'Grades ' + p[0] + ' to ' + p[1]; }
+    return g === 'K' ? 'Kindergarten' : 'Grade ' + g;
+  }
+  function gradeKey(g) { var f = String(g).split('-')[0].toUpperCase(); return GRADES.indexOf(f) * 2 + (String(g).indexOf('-') > -1 ? 1 : 0); }
   function subj(id) { return SUBJECTS.filter(function (s) { return s.id === id; })[0]; }
-  function load(id) {
-    if (cache[id]) return Promise.resolve(cache[id]);
-    return fetch('/front-office/data/' + id + '.json').then(function (r) { return r.json(); }).then(function (d) { cache[id] = d; return d; });
+  var jsons = {};
+  function getJSON(url) {
+    if (!jsons[url]) jsons[url] = fetch(url).then(function (r) { if (!r.ok) throw new Error(url); return r.json(); })
+      .catch(function (e) { delete jsons[url]; throw e; });
+    return jsons[url];
   }
-  function pips(st) {
-    var cls = [st.frame ? 'on' : '', st.scope ? 'on' : '',
-      st.unit_state === 'written' ? 'on' : (st.unit_plans ? 'half' : ''),
-      st.sections ? 'on' : '', st.written ? 'half' : ''];
-    return '<div class="fo-pips" aria-hidden="true">' + cls.map(function (c) { return '<span class="' + c + '"></span>'; }).join('') + '</div>';
+  function load(id) { return getJSON('/front-office/data/' + id + '.json'); }
+  function stageChip(st) { return st ? '<span class="fo-stage ' + st + '">' + esc(STAGE[st] || st) + '</span>' : ''; }
+  var pref = { lens: 'grade', grade: 'K', subject: SUBJECTS[0].id };
+  try { var sv = JSON.parse(localStorage.getItem('fo-browse') || '{}'); for (var k in sv) pref[k] = sv[k]; } catch (e) {}
+  function save() { try { localStorage.setItem('fo-browse', JSON.stringify(pref)); } catch (e) {} }
+  function setLens(l) { document.querySelectorAll('[data-lens]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lens === l); }); }
+  var shown = null;   /* which board view is drawn: 'grade/3', 'subject/math', 'standard/...', 'print...' */
+
+  /* ---------------------------------------------------------------- by grade: the year map */
+  function mapHTML(g, rows, forPrint) {
+    var W = 32; rows.forEach(function (r) { r.u.forEach(function (u) { W = Math.max(W, u[3]); }); });
+    var pct = function (w) { return (100 * (w - 1) / W).toFixed(2) + '%'; };
+    var core = rows.filter(function (r) { var s = subj(r.s); return s && s.core; }), more = rows.filter(function (r) { var s = subj(r.s); return !(s && s.core); });
+    var row = function (r) {
+      var s = subj(r.s) || {color: 'teal', label: r.s}, soft = r.st === 'outlined';
+      var h = '<div class="fo-mrow"><div class="who"><a href="#' + r.s + '/' + r.c + '">' + esc(r.t) + '</a><small>' +
+        (r.lv ? 'Level ' + esc(r.lv) + ' &middot; ' : '') + esc(STAGE[r.st] || '') + '</small></div><div class="fo-track">';
+      r.u.forEach(function (u) {
+        h += '<a class="fo-ub' + (soft ? ' soft' : '') + '" data-n="' + u[0] + '" href="#' + r.s + '/' + r.c + '/' + u[0] + '" style="--c: var(--' + s.color + '); left: ' + pct(u[2]) +
+          '; width: calc(' + (100 * (u[3] - u[2] + 1) / W).toFixed(2) + '% - 1px)" title="Unit ' + u[0] + ': ' + esc(u[1]) + ', weeks ' + u[2] + (u[3] !== u[2] ? ' to ' + u[3] : '') + '"><span>' + u[0] + ' ' + esc(u[1]) + '</span></a>';
+      });
+      r.k.forEach(function (k) { h += '<i class="fo-ck" style="left: ' + pct(k[0]) + '" title="Course-level check, week ' + k[0] + '"></i>'; });
+      return h + '</div></div>';
+    };
+    var ticks = []; for (var w = 1; w <= W; w += 4) ticks.push(w);
+    var h = '<div class="fo-map"><div class="fo-ruler"><div></div><div>' + ticks.map(function (w) { return '<em style="left: ' + pct(w) + '">week ' + w + '</em>'; }).join('') + '</div></div>';
+    if (core.length) h += '<div class="fo-mgroup">Core subjects</div>' + core.map(row).join('');
+    if (more.length) h += '<div class="fo-mgroup">Arts, specials and more</div>' + more.map(row).join('');
+    h += '<div class="fo-mkey"><span><i></i>A unit, placed on the school year' + (forPrint ? '' : ' (open it to read)') + '</span><span><i class="soft"></i>Outlined, its days still to be planned</span><span><i class="ck"></i>Course-level check</span></div></div>';
+    return h;
   }
+  function gradeView(g) {
+    if (GRADES.indexOf(g) < 0) g = 'K';
+    pref.lens = 'grade'; pref.grade = g; save(); setLens('grade');
+    $('fo-board-body').innerHTML = '<p class="fo-loading">Loading ' + esc(gradeName(g)) + '...</p>';
+    return getJSON('/front-office/data/grades.json').then(function (G) {
+      var rows = G[g] || [];
+      var h = '<nav class="fo-gpick" aria-label="Grade">' + GRADES.map(function (x) { return '<button type="button" data-grade="' + x + '" aria-pressed="' + (x === g) + '" aria-label="' + esc(gradeName(x)) + '">' + x + '</button>'; }).join('') + '</nav>';
+      h += '<div class="fo-ghead"><h3>' + esc(gradeName(g)) + ', the year at a glance</h3><a class="fo-read" href="#print/grade/' + g + '">Print this year</a></div>';
+      h += '<p class="fo-hint">Every course this grade takes, its units on one school-year calendar of ' + (rows.length ? 'weeks' : 'weeks') + '. Open any unit to read it. Where a course runs over several grades, this shows its year for ' + esc(gradeName(g).toLowerCase()) + '.</p>';
+      h += rows.length ? mapHTML(g, rows) : '<p class="fo-note">Nothing is placed on the calendar for this grade yet.</p>';
+      $('fo-board-body').innerHTML = h;
+    });
+  }
+
+  /* ---------------------------------------------------------------- by subject */
   function heat(p, color) {
     var max = 1; p.strands.forEach(function (s) { s.by_grade.forEach(function (n) { if (n > max) max = n; }); });
     var h = '<div class="fo-heat"><div></div>' + GRADES.map(function (g) { return '<div class="h">' + g + '</div>'; }).join('');
@@ -297,39 +481,154 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     });
     return h + '</div>';
   }
-  function board(id) {
-    var s = subj(id);
-    document.querySelectorAll('.fo-subj').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.subject === id); });
-    $('fo-board-body').innerHTML = '<p class="fo-loading">Loading ' + esc(s.label) + '...</p>';
+  function chips(id) {
+    return '<div class="fo-chiprow" role="group" aria-label="Subject">' + SUBJECTS.map(function (s) {
+      return '<button type="button" style="--c: var(--' + s.color + ')" data-subject="' + s.id + '" aria-pressed="' + (s.id === id) + '">' + esc(s.label) + '</button>'; }).join('') + '</div>';
+  }
+  function subjectView(id) {
+    var s = subj(id) || SUBJECTS[0]; id = s.id;
+    pref.lens = 'subject'; pref.subject = id; save(); setLens('subject');
+    $('fo-board-body').innerHTML = chips(id) + '<p class="fo-loading">Loading ' + esc(s.label) + '...</p>';
     return load(id).then(function (d) {
-      var h = '<div class="fo-ladder"><h3>' + esc(s.label) + ' skill ladder</h3><p>' + d.progressions.skills.toLocaleString() +
-        ' skills, by strand and grade. Darker means more skills taught that year.</p>' + heat(d.progressions, s.color) +
-        '<a class="fo-read" style="--c: var(--' + s.color + ')" href="#' + id + '/ladder">Read the full skill ladder</a></div>';
-      h += '<div class="fo-legend"><span><i></i>Done</span><span><i class="half"></i>Under way</span><span><i class="off"></i>Not yet</span><span>Bars, left to right: frame, scope and sequence, unit plans, sections, days</span></div>';
-      var most = 0; GRADES.forEach(function (g) { most = Math.max(most, d.courses.filter(function (c) { return c.g === g; }).length); });
+      var h = chips(id);
+      if (d.progressions && d.progressions.skills) {
+        h += '<div class="fo-ladder"><h3>' + esc(s.label) + ' skill ladder</h3><p>' + d.progressions.skills.toLocaleString() +
+          ' skills, by strand and grade. Darker means more skills taught that year.</p>' + heat(d.progressions, s.color) +
+          '<a class="fo-read" style="--c: var(--' + s.color + ')" href="#' + id + '/ladder">Read the full skill ladder</a></div>';
+      }
+      var groups = {}, keys = [];
+      d.courses.forEach(function (c) { if (!groups[c.g]) { groups[c.g] = []; keys.push(c.g); } groups[c.g].push(c); });
+      keys.sort(function (a, b) { return gradeKey(a) - gradeKey(b); });
+      var most = Math.max.apply(null, keys.map(function (g) { return groups[g].length; }));
       h += '<div class="fo-grades' + (most > 1 ? ' wide' : '') + '">';
-      GRADES.forEach(function (g) {
-        var cs = d.courses.filter(function (c) { return c.g === g; });
-        if (!cs.length) return;
-        h += '<div class="fo-grade" style="--c: var(--' + s.color + ')"><div class="g">' + (g === 'K' ? 'K' : g) + '<small>' + (g === 'K' ? 'Kinder&shy;garten' : gradeName(g)) + '</small></div><div class="fo-cards">';
-        cs.forEach(function (c) {
+      keys.forEach(function (g) {
+        var label = g.indexOf('-') > -1 ? g.toUpperCase().replace('-', '&ndash;') : g;
+        h += '<div class="fo-grade" style="--c: var(--' + s.color + ')"><div class="g">' + label + '<small>' + (g === 'K' ? 'Kinder&shy;garten' : esc(gradeName(g))) + '</small></div><div class="fo-cards">';
+        groups[g].forEach(function (c) {
           h += '<button class="fo-card" style="--c: var(--' + s.color + ')" data-go="' + id + '/' + c.slug + '"><b>' + esc(c.t) + '</b><div class="meta">' +
-            c.n_units + ' units &middot; ' + c.days + ' days' + (c.term !== 'year' ? ' &middot; ' + c.term + ' half' : '') + '</div>' + pips(c.status) + '</button>';
+            c.n_units + ' units &middot; ' + c.days + ' days' + (c.term !== 'year' ? ' &middot; ' + c.term + ' half' : '') + '</div>' + stageChip(c.stage) + '</button>';
         });
         h += '</div></div>';
       });
-      h += '</div>';
-      $('fo-board-body').innerHTML = h;
+      $('fo-board-body').innerHTML = h + '</div>';
     });
   }
+
+  /* ---------------------------------------------------------------- by standard */
+  var courseIx = null;
+  function courseIndex() {
+    if (courseIx) return Promise.resolve(courseIx);
+    return getJSON('/front-office/data/grades.json').then(function (G) {
+      courseIx = {};
+      for (var g in G) G[g].forEach(function (r) { var c = courseIx[r.c] || (courseIx[r.c] = { s: r.s, t: r.t, u: {} }); r.u.forEach(function (u) { c.u[u[0]] = u[1]; }); });
+      return courseIx;
+    });
+  }
+  function codeLinks(list) { return '<div class="fo-codes">' + list.map(function (x) { return '<a href="#standard/' + encodeURIComponent(x) + '">' + esc(x) + '</a>'; }).join('') + '</div>'; }
+  function standardView(code) {
+    pref.lens = 'standard'; save(); setLens('standard');
+    var top = '<div class="fo-std"><div class="fo-search" style="margin: 0"><label class="sr-only" for="fo-std">A standard code or a skill</label><input id="fo-std" type="search" autocomplete="off" placeholder="A standard code, such as 3.NF.A.1, RL.4.2 or 4-PS4-2, or words from it" value="' + esc(code || '') + '"></div><div id="fo-stdout"></div></div>';
+    $('fo-board-body').innerHTML = top;
+    var inp = $('fo-std'), t = null;
+    inp.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { stdResults(inp.value); }, 200); });
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); location.hash = 'standard/' + encodeURIComponent(inp.value.trim()); } });
+    return stdResults(code || '');
+  }
+  function stdResults(q) {
+    var out = $('fo-stdout'); if (!out) return Promise.resolve();
+    q = (q || '').trim();
+    if (!q) { out.innerHTML = '<p class="fo-hint">Type a code to see where it sits from kindergarten to grade 12, which units teach it, and what it builds on and leads to. Words work too.</p>'; return Promise.resolve(); }
+    out.innerHTML = '<p class="fo-loading">Looking it up...</p>';
+    return Promise.all([getJSON('/front-office/data/standards.json'), courseIndex()]).then(function (r) {
+      var S = r[0], C = r[1], key = null, ql = q.toLowerCase();
+      for (var k in S) if (k.toLowerCase() === ql) { key = k; break; }
+      if (!key) {
+        var words = ql.split(/\s+/).filter(Boolean), hits = [];
+        for (var k2 in S) { var hay = (k2 + ' ' + S[k2].d).toLowerCase(); if (words.every(function (w) { return hay.indexOf(w) > -1; })) hits.push(k2); }
+        hits.sort(function (a, b) { return (a.toLowerCase().indexOf(ql) === 0 ? 0 : 1) - (b.toLowerCase().indexOf(ql) === 0 ? 0 : 1) || a.localeCompare(b, undefined, {numeric: true}); });
+        if (hits.length === 1) key = hits[0];
+        else { out.innerHTML = hits.length ? '<p class="fo-hint">' + hits.length + ' standards match' + (hits.length > 60 ? ', the first 60 shown' : '') + '.</p>' + hits.slice(0, 60).map(function (x) { var s = subj(S[x].s) || {}; return '<div class="fo-stdbox" style="padding: 12px 16px"><a href="#standard/' + encodeURIComponent(x) + '"><b>' + esc(x) + '</b></a> <span class="fo-hint">' + esc(s.label || '') + '</span><br>' + esc(S[x].d) + '</div>'; }).join('') : '<p class="fo-note">No standard matches that yet.</p>'; return; }
+      }
+      var e = S[key], s = subj(e.s) || {color: 'teal', label: e.s};
+      var gs = function (codes) { var o = []; codes.forEach(function (c) { (S[c] ? S[c].g : []).forEach(function (g) { if (o.indexOf(g) < 0) o.push(g); }); }); return o; };
+      var near = gs(e.on.concat(e.to));
+      var h = '<div class="fo-stdbox" style="--c: var(--' + s.color + ')"><div class="eyebrow">' + esc(s.label) + '</div><h3>' + esc(key) + '</h3>' + (e.d ? '<p>' + esc(e.d) + '</p>' : '') +
+        '<div class="fo-gl" aria-label="Where it sits from kindergarten to grade 12">' + GRADES.map(function (g) { return '<div class="' + (e.g.indexOf(g) > -1 ? 'hit' : near.indexOf(g) > -1 ? 'near' : '') + '">' + g + '</div>'; }).join('') + '</div>' +
+        '<p class="fo-hint">Dark: the grade' + (e.g.length > 1 ? 's' : '') + ' that teach it on the skill ladder. Light: where the skills it builds on and leads to sit.</p></div>';
+      h += '<div class="fo-stdbox"><h3>Taught in</h3>' + (e.u.length ? '<div class="fo-units">' + e.u.map(function (x) { var c = C[x[0]] || {t: x[0], s: e.s, u: {}}; return '<button class="fo-unit" data-go="' + c.s + '/' + x[0] + '/' + x[1] + '"><span class="n">' + x[1] + '</span><span><b>' + esc(c.u[x[1]] || 'Unit ' + x[1]) + '</b><i>' + esc(c.t) + '</i></span><span class="d"></span></button>'; }).join('') + '</div>' : '<p class="fo-hint">No unit names it as its own standard yet.</p>') + '</div>';
+      if (e.on.length) h += '<div class="fo-stdbox"><h3>Builds on</h3>' + codeLinks(e.on) + '</div>';
+      if (e.to.length) h += '<div class="fo-stdbox"><h3>Leads to</h3>' + codeLinks(e.to) + '</div>';
+      out.innerHTML = h;
+    });
+  }
+
+  /* ---------------------------------------------------------------- search, over every subject */
+  var all = null;
+  function allSubjects() { return all || (all = Promise.all(SUBJECTS.map(function (s) { return load(s.id); }))); }
+  function hl(text, words) {
+    var t = esc(text); words.forEach(function (w) { if (w.length > 1) t = t.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); }); return t;
+  }
+  function search(q) {
+    var box = $('fo-results'); q = q.trim();
+    if (q.length < 2) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false; box.innerHTML = '<p>Searching every subject...</p>';
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean), has = function (s) { s = (s || '').toLowerCase(); return words.every(function (w) { return s.indexOf(w) > -1; }); };
+    Promise.all([allSubjects(), getJSON('/front-office/data/standards.json')]).then(function (r) {
+      if ($('fo-q').value.trim() !== q) return;
+      var C = [], U = [], D = [], S = [];
+      r[0].forEach(function (d, i) {
+        var s = SUBJECTS[i];
+        d.courses.forEach(function (c) {
+          if (has(c.t + ' ' + s.label)) C.push('<a href="#' + s.id + '/' + c.slug + '">' + hl(c.t, words) + '<small>' + esc(s.label) + ' &middot; ' + c.n_units + ' units</small></a>');
+          c.units.forEach(function (u) {
+            if (has(u.t + ' ' + (u.q || '') + ' ' + u.std.join(' '))) U.push('<a href="#' + s.id + '/' + c.slug + '/' + u.n + '">Unit ' + u.n + ': ' + hl(u.t, words) + '<small>' + esc(c.t) + (u.q ? ' &middot; ' + hl(u.q, words) : '') + '</small></a>');
+            u.sections.forEach(function (sec) { sec.days.forEach(function (x) {
+              if (D.length < 40 && has(x.g)) D.push('<a href="#' + s.id + '/' + c.slug + '/' + u.n + (x.w ? '/d/' + x.d : '') + '">Day ' + x.d + ': ' + hl(x.g, words) + '<small>' + esc(c.t) + ', unit ' + u.n + (x.w ? '' : ' &middot; planned, not written yet') + '</small></a>');
+            }); });
+          });
+        });
+      });
+      for (var k in r[1]) if (S.length < 12 && has(k + ' ' + r[1][k].d)) S.push('<a href="#standard/' + encodeURIComponent(k) + '">' + hl(k, words) + '<small>' + hl(r[1][k].d, words) + '</small></a>');
+      var part = function (t, xs, n) { return xs.length ? '<h4>' + t + (xs.length > n ? ' (first ' + n + ' of ' + xs.length + (xs.length >= 40 && t === 'Days' ? '+' : '') + ')' : '') + '</h4>' + xs.slice(0, n).join('') : ''; };
+      var h = part('Courses', C, 8) + part('Units', U, 12) + part('Standards', S, 8) + part('Days', D, 15);
+      box.innerHTML = h || '<p>Nothing matches "' + esc(q) + '" yet.</p>';
+    }).catch(function () { box.innerHTML = '<p>Search could not load. Try again in a moment.</p>'; });
+  }
+
+  /* ---------------------------------------------------------------- the course page (reader) */
   function find(d, slug) { return d.courses.filter(function (c) { return c.slug === slug; })[0]; }
   function crumbs(s, c, u, leaf) {
     var sep = ' <span>&rsaquo;</span> ';
-    var h = '<a href="#' + s.id + '">' + esc(s.label) + '</a>';
+    var g = pref.lens === 'grade' && c && (c.gs || [c.g]).indexOf(pref.grade) > -1 ? pref.grade : null;   /* back to the grade map you came from */
+    var h = '<a href="#' + (g ? 'grade/' + g : s.id) + '">' + esc(g ? gradeName(g) : s.label) + '</a>';
     if (c) h += sep + ((u || leaf) ? '<a href="#' + s.id + '/' + c.slug + '">' + esc(c.t) + '</a>' : '<span>' + esc(c.t) + '</span>');
     if (u) h += sep + (leaf ? '<a href="#' + s.id + '/' + c.slug + '/' + u.n + '">Unit ' + u.n + '</a>' : '<span>Unit ' + u.n + '</span>');
     if (leaf) h += sep + '<span>' + esc(leaf) + '</span>';
     $('fo-crumbs').innerHTML = h;
+  }
+  function outline(s, c, u) {
+    var o = $('fo-outline');
+    if (!c) { o.innerHTML = ''; $('fo-reader').classList.add('no-outline'); return; }
+    $('fo-reader').classList.remove('no-outline');
+    var here = location.hash, base = '#' + s.id + '/' + c.slug;
+    var a = function (href, text, cls) { return '<a class="' + (cls || '') + '" href="' + href + '"' + (href === here ? ' aria-current="page"' : '') + '>' + text + '</a>'; };
+    var h = '<div class="ot">' + esc(c.t) + '</div>' + a(base, 'Course at a glance') +
+      (c.docs.frame ? a(base + '/frame', 'Course overview') : '') + (c.docs.scope ? a(base + '/scope', 'Year plan, day by day') : '') +
+      a('#' + s.id + '/ladder/' + (c.gs ? c.gs[0] : c.g), 'Skills for ' + esc(gradeName(c.gs ? c.gs[0] : c.g).toLowerCase())) + '<hr>';
+    c.units.forEach(function (x) {
+      h += a(base + '/' + x.n, '<b>' + x.n + '</b>' + esc(x.t), 'ou');
+      if (u && u.n === x.n) {
+        var ub = base + '/' + x.n;
+        if (x.plan) h += a(ub + '/plan', 'Unit plan', 'os');
+        x.sections.forEach(function (sec) {
+          if (!/^\d/.test(sec.id)) return;
+          h += x.sp.indexOf(sec.id) > -1 ? a(ub + '/s/' + sec.id, 'Section ' + esc(sec.id), 'os') : '<a class="os" href="' + ub + '">Section ' + esc(sec.id) + '</a>';
+          sec.days.forEach(function (dd) { if (dd.w) h += a(ub + '/d/' + dd.d, 'Day ' + dd.d + (dd.g ? ': ' + esc(dd.g.length > 48 ? dd.g.slice(0, 46) + '...' : dd.g) : ''), 'od'); });
+        });
+      }
+    });
+    o.innerHTML = h;
+    var cur = o.querySelector('[aria-current]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({block: 'nearest'});
   }
   function readLink(href, label) { return '<a class="fo-read" href="#' + href + '">' + esc(label) + '</a>'; }
   var docCache = {};
@@ -349,7 +648,6 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
   function docPage(eyebrow, title, html, extra) {
     return '<div class="eyebrow">' + eyebrow + '</div><h2>' + esc(title) + '</h2>' + (extra || '') + '<div class="fo-doc">' + html + '</div>';
   }
-  /* Every written day in the course, in order, for the day pager. */
   function writtenDays(c) {
     var out = [];
     c.units.forEach(function (u) { u.sections.forEach(function (sec) { sec.days.forEach(function (x) { if (x.w) out.push({ u: u.n, d: x.d, g: x.g }); }); }); });
@@ -359,10 +657,10 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     return loadDoc(c.slug, 'course').then(function (doc) {
       var x = doc[key], base = s.id + '/' + c.slug;
       if (!x) return '<p class="fo-note">This document is not written yet.</p>';
-      var label = key === 'frame' ? 'Course frame' : 'Scope and sequence';
-      var other = key === 'frame' ? (c.docs.scope ? [base + '/scope', 'Scope and sequence'] : null) : [base + '/frame', 'Course frame'];
+      var label = key === 'frame' ? 'Course overview' : 'Year plan, day by day';
+      var other = key === 'frame' ? (c.docs.scope ? [base + '/scope', 'Year plan, day by day'] : null) : [base + '/frame', 'Course overview'];
       var first = c.units[0] && c.units[0].plan ? [base + '/1/plan', 'Unit 1 plan: ' + c.units[0].t] : null;
-      return docPage(esc(c.t) + ' &middot; ' + label, label, x.h) +
+      return docPage(esc(c.t) + ' &middot; ' + (key === 'frame' ? 'the course frame' : 'the scope and sequence'), label, x.h) +
         pager(key === 'frame' ? null : other, key === 'frame' ? (other || first) : first);
     });
   }
@@ -374,7 +672,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
         if (!doc.plan) return '<p class="fo-note">The plan for this unit is not written yet.</p>';
         h = docPage(esc(c.t) + ' &middot; Unit ' + u.n, 'Unit plan: ' + u.t, doc.plan.h,
           secs.length ? '<div class="fo-reads">' + secs.map(function (k) { return readLink(base + '/s/' + k, 'Section ' + k); }).join('') + '</div>' : '');
-        return h + pager([base, 'Unit ' + u.n + ' overview'], secs.length ? [base + '/s/' + secs[0], 'Section ' + secs[0] + ' plan'] : (nu && nu.plan ? [s.id + '/' + c.slug + '/' + nu.n + '/plan', 'Unit ' + nu.n + ' plan'] : null));
+        return h + pager([base, 'Unit ' + u.n + ' at a glance'], secs.length ? [base + '/s/' + secs[0], 'Section ' + secs[0] + ' plan'] : (nu && nu.plan ? [s.id + '/' + c.slug + '/' + nu.n + '/plan', 'Unit ' + nu.n + ' plan'] : null));
       }
       if (kind === 's') {
         var x = doc.sections[id];
@@ -392,7 +690,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
       var all = writtenDays(c), j = all.map(function (q) { return String(q.d); }).indexOf(String(id));
       var link = function (q) { return q ? [s.id + '/' + c.slug + '/' + q.u + '/d/' + q.d, 'Day ' + q.d + (q.g ? ': ' + q.g : '')] : null; };
       var sid = (u.sections.filter(function (q) { return q.days.some(function (z) { return String(z.d) === String(id); }); })[0] || {}).id;
-      var top = sid && doc.sections[sid] ? '<div class="fo-reads">' + readLink(base + '/s/' + sid, 'Section ' + sid + ' plan') + (doc.plan ? readLink(base + '/plan', 'Unit ' + u.n + ' plan') : '') + '</div>' : '';
+      var top = (c.url ? '<div class="fo-reads"><a class="fo-read" href="' + esc(c.url) + '">Teach it: the live lesson pages</a></div>' : '');
       return docPage(esc(c.t) + ' &middot; Unit ' + u.n + (sid ? ' &middot; Section ' + esc(sid) : ''), day.t || ('Day ' + id), day.h, top) +
         pager(link(all[j - 1]), link(all[j + 1]));
     });
@@ -410,7 +708,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
         st.skills.forEach(function (k) {
           var stds = (k.std || '').split(/;\s*/).filter(Boolean);
           var first = (k.notes || '').split(/(?<=[.!?])\s+/), rest = first.slice(1).join(' ');
-          h += '<div class="fo-skill">' + stds.map(function (x) { return '<span class="std">' + esc(x) + '</span>'; }).join('') +
+          h += '<div class="fo-skill">' + stds.map(function (x) { return '<a class="std" href="#standard/' + encodeURIComponent(x) + '">' + esc(x) + '</a>'; }).join('') +
             (first[0] ? '<p>' + esc(first[0]) + '</p>' : '') +
             (rest ? '<details><summary>More notes</summary><p>' + esc(rest) + '</p></details>' : '') +
             (k.words ? '<p class="on"><b>Words:</b> ' + esc(k.words.replace(/;\s*/g, ', ')) + '</p>' : '') +
@@ -421,46 +719,44 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
       return { html: h + pager(lk(L[i - 1]), lk(L[i + 1])), g: grade.g };
     });
   }
-  function layerRow(on, label, note) {
-    return '<li><span class="dot ' + on + '"></span><span>' + label + '</span><small>' + note + '</small></li>';
-  }
+  var STAGE_LINE = {
+    live: 'Live on the site: every day has its teacher, projector, student and print pages.',
+    written: 'Every day of this course is written and can be read here.',
+    writing: 'Days are being written now; the written ones open from the unit pages.',
+    planned: 'Every day is planned with its goal; the lessons themselves come next.',
+    outlined: 'The units are outlined; the days are planned next, then written.'
+  };
   function courseView(s, d, c) {
     var st = c.status, sh = c.shape;
     var link = function (slug) { var x = find(d, slug); return x ? '<a href="#' + s.id + '/' + slug + '">' + esc(x.t) + '</a>' : ''; };
-    var h = '<div class="eyebrow">' + esc(s.label) + ' &middot; ' + gradeName(c.g) + '</div><h2>' + esc(c.t) + '</h2><p class="lede">' + esc(c.lede) + '</p>';
-    h += '<div class="fo-reads">' + (c.docs.frame ? readLink(s.id + '/' + c.slug + '/frame', 'Course frame') : '') +
-      (c.docs.scope ? readLink(s.id + '/' + c.slug + '/scope', 'Scope and sequence') : '') +
-      readLink(s.id + '/ladder/' + c.g, gradeName(c.g) + ' skills') + '</div>';
+    var h = '<div class="eyebrow">' + esc(s.label) + ' &middot; ' + esc(gradeName(c.g)) + '</div><h2>' + esc(c.t) + '</h2><p class="lede">' + esc(c.lede) + '</p>';
+    h += '<p>' + stageChip(c.stage) + ' <span class="fo-hint">' + esc(STAGE_LINE[c.stage] || '') + (st.written && c.stage !== 'written' && c.stage !== 'live' ? ' ' + st.written + ' of ' + st.planned + ' days written so far.' : '') + '</span></p>';
+    h += '<div class="fo-reads">' + (c.url ? '<a class="fo-read" href="' + esc(c.url) + '">Teach it: the live course pages</a>' : '') + (c.docs.frame ? readLink(s.id + '/' + c.slug + '/frame', 'Course overview') : '') +
+      (c.docs.scope ? readLink(s.id + '/' + c.slug + '/scope', 'Year plan, day by day') : '') + '</div>';
     h += '<div class="fo-stats"><div><b>' + c.n_units + '</b><span>units</span></div><div><b>' + c.days + '</b><span>days, ' + esc(sh.per_week) + '</span></div><div><b>' + esc(sh.minutes.replace(' minutes', '')) + '</b><span>minutes a day</span></div><div><b>' + sh.weeks + '</b><span>weeks, ' + esc(sh.term) + '</span></div></div>';
     if (c.before.length || c.after.length) {
       h += '<p>' + (c.before.length ? '<b>Comes after:</b> ' + c.before.map(link).join(', ') + '. ' : '') + (c.after.length ? '<b>Leads to:</b> ' + c.after.map(link).join(', ') + '.' : '') + '</p>';
     }
-    h += '<h3>Where this course stands</h3><ul class="fo-layers">' +
-      layerRow(st.frame ? 'on' : '', 'Course frame', st.frame ? 'Done' : 'Not yet') +
-      layerRow(st.scope ? 'on' : '', 'Scope and sequence', st.scope ? 'Done, ' + st.planned + ' days planned' : 'Not yet') +
-      layerRow(st.unit_state === 'written' ? 'on' : (st.unit_plans ? 'half' : ''), 'Unit plans', st.unit_state === 'written' ? 'Written and reviewed' : (st.unit_plans ? 'Outlined, being written' : 'Not yet')) +
-      layerRow(st.sections ? 'on' : '', 'Sections', st.sections ? st.sections + ' laid out' : 'Not yet') +
-      layerRow(st.written ? 'half' : '', 'Days', st.written ? st.written + ' of ' + st.planned + ' written' : 'Planned, not yet written') + '</ul>';
     h += '<h3>Units</h3><div class="fo-units">';
     c.units.forEach(function (u) {
-      h += '<button class="fo-unit" data-go="' + s.id + '/' + c.slug + '/' + u.n + '"><span class="n">' + u.n + '</span><span><b>' + esc(u.t) + '</b>' + (u.q ? '<i>' + esc(u.q) + '</i>' : '') + '</span><span class="d">' + u.days + ' days</span></button>';
+      h += '<button class="fo-unit" data-go="' + s.id + '/' + c.slug + '/' + u.n + '"><span class="n">' + u.n + '</span><span><b>' + esc(u.t) + '</b>' + (u.q ? '<i>' + esc(u.q) + '</i>' : '') + '</span><span class="d">' + u.days + ' days' + (u.weeks ? '<br>weeks ' + u.weeks[0] + (u.weeks[1] !== u.weeks[0] ? '&ndash;' + u.weeks[1] : '') : '') + '</span></button>';
     });
     return h + '</div>';
   }
   function kindChip(k) { var known = ['Understanding','Fluency','Application','Check']; return k ? '<span class="fo-kind ' + (known.indexOf(k) > -1 ? 'k-' + k : 'k-other') + '">' + esc(k) + '</span>' : ''; }
   function unitView(s, d, c, u) {
-    var h = '<div class="eyebrow">' + esc(c.t) + ' &middot; Unit ' + u.n + '</div><h2>' + esc(u.t) + '</h2>';
+    var h = '<div class="eyebrow">' + esc(c.t) + ' &middot; Unit ' + u.n + ' of ' + c.units.length + '</div><h2>' + esc(u.t) + '</h2>';
     if (u.q) h += '<p class="fo-q">' + esc(u.q) + '</p>';
     var base = s.id + '/' + c.slug + '/' + u.n;
     if (u.plan) h += '<div class="fo-reads">' + readLink(base + '/plan', 'Read the unit plan') + '</div>';
-    h += '<div class="fo-stats"><div><b>' + u.days + '</b><span>days</span></div>' + (u.weeks ? '<div><b>' + u.weeks[0] + (u.weeks[1] !== u.weeks[0] ? '&ndash;' + u.weeks[1] : '') + '</b><span>weeks of the year</span></div>' : '') +
+    h += '<div class="fo-stats"><div><b>' + u.days + '</b><span>days</span></div>' + (u.weeks ? '<div><b>' + u.weeks[0] + (u.weeks[1] !== u.weeks[0] ? '&ndash;' + u.weeks[1] : '') + '</b><span>weeks of the course</span></div>' : '') +
       '<div><b>' + u.sections.filter(function (x) { return /^\d/.test(x.id); }).length + '</b><span>sections</span></div></div>';
     if (u.learn) h += '<h3>What students learn</h3><p>' + esc(u.learn) + '</p>';
     if (u.why) h += '<h3>Why this unit, here</h3><p>' + esc(u.why) + '</p>';
-    if (u.std.length) h += '<h3>Standards this unit owns</h3><div class="fo-chips">' + u.std.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
+    if (u.std.length) h += '<h3>Standards this unit owns</h3><div class="fo-codes">' + u.std.map(function (x) { return '<a href="#standard/' + encodeURIComponent(x) + '">' + esc(x) + '</a>'; }).join('') + '</div>';
     if (u.checks.length) h += '<p><b>Course-level checks in this unit:</b> ' + u.checks.map(esc).join('; ') + '.</p>';
     h += '<h3>Sections and days</h3>';
-    if (!u.sections.length) h += '<p class="fo-note">The days for this unit are not laid out yet.</p>';
+    if (!u.sections.length) h += '<p class="fo-note">The days for this unit are not laid out yet. They fill in once the year plan is written.</p>';
     u.sections.forEach(function (sec, i) {
       var first = sec.days[0].d, last = sec.days[sec.days.length - 1].d;
       h += '<details class="fo-section"' + (i === 0 ? ' open' : '') + '><summary>' + (/^\d/.test(sec.id) ? 'Section ' + esc(sec.id) : esc(sec.id)) + '<small>Days ' + first + (last !== first ? '&ndash;' + last : '') + '</small></summary>';
@@ -473,11 +769,11 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     });
     return h;
   }
-  function open(html, s, wide) {
+  function open(html, s) {
     $('fo-body').innerHTML = html; $('fo-body').scrollTop = 0;
-    $('fo-reader').classList.toggle('wide', !!wide);
     $('fo-reader').style.setProperty('--c', 'var(--' + s.color + ')');
     $('fo-reader').classList.add('open'); $('fo-scrim').classList.add('open');
+    $('fo-reader').classList.remove('outline-open'); $('fo-otoggle').setAttribute('aria-expanded', 'false');
     $('fo-reader').setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
   }
@@ -485,46 +781,175 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     $('fo-reader').classList.remove('open'); $('fo-scrim').classList.remove('open');
     $('fo-reader').setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
   }
+  function backHash() { return pref.lens === 'grade' ? 'grade/' + pref.grade : pref.lens === 'standard' ? 'standard' : pref.subject; }
+
+  /* ---------------------------------------------------------------- the print builder */
+  var pack = [];
+  try { pack = JSON.parse(localStorage.getItem('fo-pack') || '[]'); } catch (e) {}
+  function savePack() { try { localStorage.setItem('fo-pack', JSON.stringify(pack)); } catch (e) {} }
+  var INCLUDE = [['sum', 'Unit summaries: question, what students learn, standards and the list of days', true], ['plan', 'Unit plans', false], ['sec', 'Section plans', false],
+    ['days', 'Full lessons for the written days', false], ['frame', 'The course overview', false], ['scope', 'The year plan, day by day', false]];
+  function packLabel(p) {
+    if (p.kind === 'grade') return gradeName(p.g) + ': the year at a glance';
+    var inc = INCLUDE.filter(function (x) { return p.inc.indexOf(x[0]) > -1; }).map(function (x) { return x[1].split(':')[0].toLowerCase(); });
+    return p.t + ', ' + (p.units.length === p.all ? 'every unit' : 'units ' + p.units.join(', ')) + ': ' + inc.join(', ');
+  }
+  function printView(parts) {
+    setLens(null);
+    var preS = parts[1] === 'grade' ? null : subj(parts[1]), preC = preS ? parts[2] : null, preU = preS && parts[3] ? +parts[3] : null;
+    if (parts[1] === 'grade' && GRADES.indexOf(parts[2]) > -1 && !pack.some(function (p) { return p.kind === 'grade' && p.g === parts[2]; })) { pack.push({kind: 'grade', g: parts[2]}); savePack(); }
+    var s0 = preS || subj(pref.subject) || SUBJECTS[0];
+    var h = '<div class="fo-pb"><h3 style="font-size: 26px">Build a printout</h3><p class="fo-hint">Pick a course and the units you want, choose what to include, and add it. Add as many pieces as you like, from any subject or grade, then print them together. Your list is kept on this device.</p>' +
+      '<fieldset><legend>1. A course</legend><select id="pb-s" aria-label="Subject">' + SUBJECTS.map(function (s) { return '<option value="' + s.id + '"' + (s.id === s0.id ? ' selected' : '') + '>' + esc(s.label) + '</option>'; }).join('') + '</select><select id="pb-c" aria-label="Course"></select></fieldset>' +
+      '<fieldset><legend>2. Units</legend><div><button type="button" class="mini" id="pb-all">All</button> <button type="button" class="mini" id="pb-none">None</button></div><div class="units" id="pb-u"></div></fieldset>' +
+      '<fieldset><legend>3. Include</legend>' + INCLUDE.map(function (x) { return '<label><input type="checkbox" value="' + x[0] + '"' + (x[2] ? ' checked' : '') + ' class="pb-i"> ' + esc(x[1]) + '</label>'; }).join('<br>') + '</fieldset>' +
+      '<button type="button" class="go ghost" id="pb-add">Add to the printout</button>' +
+      '<fieldset style="margin-top: 16px"><legend>Or a grade\'s year map</legend><select id="pb-g" aria-label="Grade">' + GRADES.map(function (g) { return '<option value="' + g + '">' + esc(gradeName(g)) + '</option>'; }).join('') + '</select><button type="button" class="go ghost" id="pb-addg">Add the year map</button></fieldset>' +
+      '<h3 style="margin-top: 22px">Your printout</h3><ul class="fo-pack" id="pb-pack"></ul><p id="pb-msg" class="fo-hint"></p>' +
+      '<button type="button" class="go" id="pb-go">Print</button><button type="button" class="go ghost" id="pb-clear">Clear the list</button></div>';
+    $('fo-board-body').innerHTML = h;
+    var drawPack = function () {
+      $('pb-pack').innerHTML = pack.length ? pack.map(function (p, i) { return '<li><span>' + esc(packLabel(p)) + '</span><button type="button" data-rm="' + i + '" aria-label="Remove">&times;</button></li>'; }).join('') : '<li><span class="fo-hint">Nothing added yet.</span></li>';
+    };
+    var cur = null;
+    var fillUnits = function (pickU) {
+      var slug = $('pb-c').value; return load($('pb-s').value).then(function (d) {
+        cur = find(d, slug); if (!cur) return;
+        $('pb-u').innerHTML = cur.units.map(function (u) { return '<label><input type="checkbox" class="pb-uu" value="' + u.n + '"' + (!pickU || pickU === u.n ? ' checked' : '') + '> ' + u.n + '. ' + esc(u.t) + '</label>'; }).join('');
+      });
+    };
+    var fillCourses = function (pickC, pickU) {
+      return load($('pb-s').value).then(function (d) {
+        $('pb-c').innerHTML = d.courses.map(function (c) { return '<option value="' + c.slug + '"' + (c.slug === pickC ? ' selected' : '') + '>' + esc(c.t) + '</option>'; }).join('');
+        return fillUnits(pickU);
+      });
+    };
+    $('pb-s').onchange = function () { fillCourses(); };
+    $('pb-c').onchange = function () { fillUnits(); };
+    $('pb-all').onclick = function () { document.querySelectorAll('.pb-uu').forEach(function (x) { x.checked = true; }); };
+    $('pb-none').onclick = function () { document.querySelectorAll('.pb-uu').forEach(function (x) { x.checked = false; }); };
+    $('pb-add').onclick = function () {
+      var units = [].slice.call(document.querySelectorAll('.pb-uu:checked')).map(function (x) { return +x.value; });
+      var inc = [].slice.call(document.querySelectorAll('.pb-i:checked')).map(function (x) { return x.value; });
+      if (!cur || (!units.length && !inc.some(function (x) { return x === 'frame' || x === 'scope'; })) || !inc.length) { $('pb-msg').textContent = 'Pick at least one unit and one thing to include.'; return; }
+      pack.push({kind: 'course', s: $('pb-s').value, c: cur.slug, t: cur.t, units: units, all: cur.units.length, inc: inc}); savePack(); drawPack();
+      $('pb-msg').textContent = 'Added. Add more, or print.';
+    };
+    $('pb-addg').onclick = function () { pack.push({kind: 'grade', g: $('pb-g').value}); savePack(); drawPack(); $('pb-msg').textContent = 'Added. Add more, or print.'; };
+    $('pb-pack').onclick = function (e) { var b = e.target.closest('[data-rm]'); if (b) { pack.splice(+b.dataset.rm, 1); savePack(); drawPack(); } };
+    $('pb-clear').onclick = function () { pack = []; savePack(); drawPack(); $('pb-msg').textContent = ''; };
+    $('pb-go').onclick = function () { if (!pack.length) { $('pb-msg').textContent = 'Add something first.'; return; } printPack(); };
+    drawPack();
+    return fillCourses(preC, preU);
+  }
+  function printPack() {
+    var msg = $('pb-msg'), out = [], jobs = 0, done = 0;
+    var tick = function () { done++; msg.textContent = 'Gathering ' + done + ' of ' + jobs + '...'; };
+    var steps = pack.map(function (p) {
+      if (p.kind === 'grade') { jobs++; return getJSON('/front-office/data/grades.json').then(function (G) { tick(); return '<section class="pu"><h1>' + esc(gradeName(p.g)) + ', the year at a glance</h1>' + mapHTML(p.g, G[p.g] || [], true) + '</section>'; }); }
+      jobs++;
+      return load(p.s).then(function (d) {
+        var c = find(d, p.c); if (!c) return '';
+        var docs = [];
+        if (p.inc.indexOf('frame') > -1 || p.inc.indexOf('scope') > -1) { jobs++; docs.push(loadDoc(c.slug, 'course').then(function (x) { tick(); return x; }).catch(function () { return {}; })); } else docs.push(Promise.resolve({}));
+        var needU = p.inc.some(function (x) { return x === 'plan' || x === 'sec' || x === 'days'; });
+        p.units.forEach(function (n) { if (needU) { jobs++; docs.push(loadDoc(c.slug, 'u' + pad(n)).then(function (x) { tick(); return x; }).catch(function () { return null; })); } else docs.push(Promise.resolve(null)); });
+        return Promise.all(docs).then(function (r) {
+          tick();
+          var h = '<section class="pu"><h1>' + esc(c.t) + '</h1><p class="meta">' + esc(c.lede) + '</p>';
+          if (p.inc.indexOf('frame') > -1 && r[0].frame) h += '<h2>Course overview</h2><div class="doc fo-doc">' + r[0].frame.h + '</div>';
+          if (p.inc.indexOf('scope') > -1 && r[0].scope) h += '<h2>Year plan, day by day</h2><div class="doc fo-doc">' + r[0].scope.h + '</div>';
+          var head = p.inc.indexOf('frame') > -1 || p.inc.indexOf('scope') > -1;   /* no lone title page before unit 1 */
+          if (head || !p.units.length) h += '</section>';
+          p.units.forEach(function (n, i) {
+            var u = c.units.filter(function (x) { return x.n === n; })[0], doc = r[i + 1]; if (!u) return;
+            h += (i === 0 && !head ? '' : '<section class="pu">') + '<h2>' + esc(c.t) + ', unit ' + u.n + ': ' + esc(u.t) + '</h2><p class="meta">' + u.days + ' days' + (u.weeks ? ', weeks ' + u.weeks[0] + ' to ' + u.weeks[1] : '') + '</p>';
+            if (p.inc.indexOf('sum') > -1) {
+              if (u.q) h += '<p><i>' + esc(u.q) + '</i></p>';
+              if (u.learn) h += '<p><b>What students learn.</b> ' + esc(u.learn) + '</p>';
+              if (u.std.length) h += '<p><b>Standards.</b> ' + u.std.map(esc).join(', ') + '</p>';
+              var rows = []; u.sections.forEach(function (sec) { sec.days.forEach(function (x) { rows.push('<tr><td>' + x.d + '</td><td>' + esc(sec.id) + '</td><td>' + esc(x.k || '') + '</td><td>' + esc(x.g || '') + '</td></tr>'); }); });
+              if (rows.length) h += '<table class="days"><tr><th>Day</th><th>Section</th><th>Kind</th><th>Goal</th></tr>' + rows.join('') + '</table>';
+            }
+            if (doc && p.inc.indexOf('plan') > -1 && doc.plan) h += '<h2>Unit plan</h2><div class="doc fo-doc">' + doc.plan.h + '</div>';
+            if (doc && p.inc.indexOf('sec') > -1) Object.keys(doc.sections).forEach(function (k) { h += '<h2>Section ' + esc(k) + '</h2><div class="doc fo-doc">' + doc.sections[k].h + '</div>'; });
+            if (doc && p.inc.indexOf('days') > -1) Object.keys(doc.days).sort(function (a, b) { return a - b; }).forEach(function (k) { h += '<h2>' + esc(doc.days[k].t || 'Day ' + k) + '</h2><div class="doc fo-doc">' + doc.days[k].h + '</div>'; });
+            h += '</section>';
+          });
+          return h;
+        });
+      });
+    });
+    msg.textContent = 'Gathering...';
+    Promise.all(steps).then(function (parts) {
+      $('fo-printout').innerHTML = parts.join('');
+      msg.textContent = 'Ready. If the print window did not open, press Ctrl+P (Cmd+P on a Mac).';
+      document.body.classList.add('fo-printing');
+      setTimeout(function () { window.print(); }, 60);
+    }).catch(function () { msg.textContent = 'Something could not be loaded. Try again in a moment.'; });
+  }
+  window.addEventListener('afterprint', function () { document.body.classList.remove('fo-printing'); });
+
+  /* ---------------------------------------------------------------- routing */
+  function board(key, fn) { if (shown === key) return Promise.resolve(); shown = key; return fn(); }
   function route() {
-    var parts = location.hash.replace(/^#/, '').split('/').filter(Boolean);
-    var s = subj(parts[0]) || (parts[0] === 'board' ? null : null);
-    if (!s) { if (!current) { current = SUBJECTS[0].id; board(current); } close(); return; }
-    var p = s.id === current ? Promise.resolve() : board(s.id);
-    current = s.id;
+    var raw = location.hash.replace(/^#/, ''), parts = raw.split('/').filter(Boolean).map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
+    var p0 = parts[0];
+    if (p0 === 'grade') { close(); return board('grade/' + parts[1], function () { return gradeView(parts[1] || pref.grade); }); }
+    if (p0 === 'standard') { close(); shown = null; return standardView(parts.slice(1).join('/')); }
+    if (p0 === 'print') { close(); shown = 'print'; return printView(parts); }
+    var s = subj(p0);
+    if (!s) {
+      close();
+      if (shown) return;
+      return pref.lens === 'subject' ? board('subject/' + pref.subject, function () { return subjectView(pref.subject); })
+        : pref.lens === 'standard' ? (shown = 'standard', standardView(''))
+        : board('grade/' + pref.grade, function () { return gradeView(pref.grade); });
+    }
+    if (!parts[1]) { close(); return board('subject/' + s.id, function () { return subjectView(s.id); }); }
+    if (!shown) board(pref.lens === 'grade' ? 'grade/' + pref.grade : 'subject/' + s.id, function () { return pref.lens === 'grade' ? gradeView(pref.grade) : subjectView(s.id); });
     var want = location.hash;
-    var show = function (html, wide) { if (location.hash === want) open(html, s, wide); };
-    var fail = function () { show('<p class="fo-note">This document could not be loaded. Try again in a moment.</p>', false); };
-    p.then(function () { return load(s.id); }).then(function (d) {
+    var show = function (html) { if (location.hash === want) open(html, s); };
+    var fail = function () { show('<p class="fo-note">This could not be loaded. Try again in a moment.</p>'); };
+    load(s.id).then(function (d) {
       if (parts[1] === 'ladder') {
-        open('<p class="fo-loading">Loading the skill ladder...</p>', s, true);
-        return ladderView(s, parts[2]).then(function (r) { crumbs(s, null, null, 'Skill ladder, ' + gradeName(r.g).toLowerCase()); show(r.html, true); });
+        outline(s, null); open('<p class="fo-loading">Loading the skill ladder...</p>', s);
+        return ladderView(s, parts[2]).then(function (r) { crumbs(s, null, null, 'Skill ladder, ' + gradeName(r.g).toLowerCase()); show(r.html); });
       }
-      var c = parts[1] && find(d, parts[1]);
+      var c = find(d, parts[1]);
       if (!c) { close(); return; }
       if (parts[2] === 'frame' || parts[2] === 'scope') {
-        crumbs(s, c, null, parts[2] === 'frame' ? 'Course frame' : 'Scope and sequence');
-        open('<p class="fo-loading">Loading...</p>', s, true);
-        return frameDoc(s, d, c, parts[2]).then(function (h) { show(h, true); });
+        crumbs(s, c, null, parts[2] === 'frame' ? 'Course overview' : 'Year plan'); outline(s, c, null);
+        open('<p class="fo-loading">Loading...</p>', s);
+        return frameDoc(s, d, c, parts[2]).then(show);
       }
       var u = parts[2] && c.units.filter(function (x) { return String(x.n) === parts[2]; })[0];
       if (u && parts[3]) {
         var kind = parts[3], id = parts[4];
-        crumbs(s, c, u, kind === 'plan' ? 'Unit plan' : kind === 's' ? 'Section ' + id : 'Day ' + id);
-        open('<p class="fo-loading">Loading...</p>', s, true);
-        return unitDoc(s, d, c, u, kind, id).then(function (h) { show(h, true); });
+        crumbs(s, c, u, kind === 'plan' ? 'Unit plan' : kind === 's' ? 'Section ' + id : 'Day ' + id); outline(s, c, u);
+        open('<p class="fo-loading">Loading...</p>', s);
+        return unitDoc(s, d, c, u, kind, id).then(show);
       }
-      crumbs(s, c, u);
+      crumbs(s, c, u); outline(s, c, u);
       open(u ? unitView(s, d, c, u) : courseView(s, d, c), s);
     }).catch(fail);
   }
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-go]'), b = e.target.closest('.fo-subj');
-    if (t) { location.hash = t.dataset.go; }
-    else if (b) { location.hash = b.dataset.subject; }
+    var t = e.target.closest('[data-go]'), sb = e.target.closest('[data-subject]'), gb = e.target.closest('[data-grade]'), lb = e.target.closest('[data-lens]');
+    if (t) location.hash = t.dataset.go;
+    else if (sb) location.hash = sb.dataset.subject;
+    else if (gb) location.hash = 'grade/' + gb.dataset.grade;
+    else if (lb) location.hash = lb.dataset.lens === 'grade' ? 'grade/' + pref.grade : lb.dataset.lens === 'subject' ? pref.subject : 'standard';
+    if (e.target.closest('#fo-results a')) { $('fo-results').hidden = true; }
   });
-  $('fo-close').onclick = function () { location.hash = current || ''; };
-  $('fo-scrim').onclick = function () { location.hash = current || ''; };
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && $('fo-reader').classList.contains('open')) location.hash = current; });
+  var qt = null;
+  $('fo-q').addEventListener('input', function () { clearTimeout(qt); var v = this.value; qt = setTimeout(function () { search(v); }, 220); });
+  $('fo-q').addEventListener('keydown', function (e) { if (e.key === 'Escape') { this.value = ''; search(''); } });
+  $('fo-close').onclick = function () { location.hash = backHash(); };
+  $('fo-scrim').onclick = function () { location.hash = backHash(); };
+  $('fo-otoggle').onclick = function () { var o = $('fo-reader').classList.toggle('outline-open'); this.setAttribute('aria-expanded', o); };
+  $('fo-printhere').onclick = function () { var p = location.hash.replace(/^#/, '').split('/'); location.hash = 'print/' + p.slice(0, /^\d+$/.test(p[2] || '') ? 3 : 2).join('/'); };
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && $('fo-reader').classList.contains('open')) location.hash = backHash(); });
   window.addEventListener('hashchange', route);
   route();
 })();

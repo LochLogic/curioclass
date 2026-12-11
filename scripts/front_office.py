@@ -32,9 +32,12 @@ from pathlib import Path
 ROOT = Path(cp.ROOT)
 BLIND = re.compile(r'math-4|ela-6')
 import subjects  # noqa: E402  one home for subject ids (consolidation 4.H)
-PROG_FILE = {s: s for s in subjects.CORE}   # subject id -> progression file name
+PROG_FILE = {s: s for s, _, _ in cp.ALL_SUBJECTS}   # subject id -> progression file name (every subject, 2026-12-11)
 # Words that must never reach these pages: who did the work, and internal machinery.
-FORBIDDEN = re.compile(r'\b(?:AI|A\.I\.|Claude|Codex|GPT|Sonnet|Opus|Haiku|Gemini|agents?|model(?:s)? (?:wrote|read)|'
+# "AI" alone is not on the list since every subject came in (2026-12-11): computer science teaches it. What stays out is
+# a claim that AI wrote or checked something.
+FORBIDDEN = re.compile(r'\b(?:(?:written|drafted|generated|read|checked|reviewed|made)\s+(?:by|with)\s+(?:an?\s+)?(?:AI|A\.I\.)|'
+                       r'(?:AI|A\.I\.)[- ](?:written|drafted|reviewed|checked)|Claude|Codex|GPT|Sonnet|Opus|Haiku|Gemini|agents?|model(?:s)? (?:wrote|read)|'
                        r'LLM|Cory|Sara|Desk|card q-|later\.csv|BASELINE)\b|\.md\b|\.csv\b|—|\bCurio\b(?! Class)')
 STRAND_LABEL = {}
 fod.FORBIDDEN = FORBIDDEN
@@ -102,11 +105,23 @@ def progressions(subject):
                          for k, v in sorted(strands.items(), key=lambda kv: -sum(kv[1].values()))])
 
 
+def stage(st, shown):
+    """One plain word on where a course stands, for the Front Office's soft badge (2026-12-11, Lemay: work in
+    progress may show, but gently)."""
+    if shown:
+        return 'live'
+    if st['written'] and st['written'] >= max(1, st['planned']):
+        return 'written'
+    if st['written']:
+        return 'writing'
+    return 'planned' if st['scope'] else 'outlined'
+
+
 def build_data(docdir=None):
-    courses = cp.load()
+    courses = cp.load(every=True)
     out = {}
     totals = Counter()
-    for subj, label, color in cp.SUBJECTS:
+    for subj, label, color in cp.ALL_SUBJECTS:
         cs = []
         for c in [c for c in courses if c['subject'] == subj]:
             st = layer_status(c['slug'])
@@ -130,13 +145,14 @@ def build_data(docdir=None):
                                       secs.items(), key=lambda kv: kv[1][0]['d'])]))
             n_sections = sum(1 for u in units for s in u['sections'] if s['id'] != 'Course-level check')
             plan_state = ('written' if subj == 'social-studies' else 'outlined') if st['unit_plans'] else 'none'
-            cs.append(dict(slug=c['slug'], t=c['title'], g=c['grade'], term=c['term'], days=c['days'],
+            status = dict(frame=st['frame'], scope=st['scope'], unit_plans=st['unit_plans'], unit_state=plan_state,
+                          sections=n_sections, planned=len(days), written=len(st['written']))
+            cs.append(dict(slug=c['slug'], t=c['title'], g=c['grade'], gs=cp.band_grades(c['grade']), term=c['term'],
+                           days=c['days'], stage=stage(status, c['shown']), url=c['url'] if c['shown'] else None,
                            n_units=c['n_units'], lede=c['lede'], shape=c['shape'],
                            before=[x['slug'] for x in c['before']], after=[x['slug'] for x in c['after']],
                            docs=dict(frame=bool(have and have['frame']), scope=bool(have and have['scope'])),
-                           status=dict(frame=st['frame'], scope=st['scope'], unit_plans=st['unit_plans'],
-                                       unit_state=plan_state, sections=n_sections, planned=len(days),
-                                       written=len(st['written'])),
+                           status=status,
                            units=units))
             totals['courses'] += 1
             totals['frames'] += st['frame']
@@ -206,6 +222,74 @@ def base_texts():
     ]
 
 
+def grade_map(data):
+    """{grade: [course rows]} for the year map: every course a grade takes, its units and course-level checks on the
+    school calendar's weeks (data/plans/calendar.csv, frame.calendar_rows). A band course sits under the grade of
+    each of its years; a high school arts level sits under grade 8 + its level (level 1 in grade 9)."""
+    info = {c['slug']: (subj, c) for subj, d in data.items() for c in d['courses']}
+    out = defaultdict(dict)
+    with open(ROOT / 'data' / 'plans' / 'calendar.csv', encoding='utf-8', newline='') as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        if r['course'] not in info:
+            continue
+        subj, c = info[r['course']]
+        g = r['grade']
+        lv = re.match(r'9-12 Level (\d)', g)
+        if lv:
+            g = str(8 + int(lv.group(1)))
+        if g not in cp.GRADE_ORDER:
+            continue
+        row = out[g].setdefault(r['course'], dict(c=r['course'], s=subj, t=c['t'], st=c['stage'], lv=lv.group(1) if lv else '',
+                                                  u=[], k=[]))
+        w = [int(r['first_week']), int(r['last_week'])]
+        if r['kind'] == 'unit':
+            n = int(r['unit'])
+            u = next((x for x in c['units'] if x['n'] == n), None)
+            row['u'].append([n, u['t'] if u else r['label']] + w)
+        elif r['kind'] == 'check':
+            row['k'].append(w)
+    order = [s for s, _, _ in cp.ALL_SUBJECTS]
+    return {g: sorted(out[g].values(), key=lambda x: (order.index(x['s']), x['t'])) for g in cp.GRADE_ORDER if g in out}
+
+
+def standards_index(data):
+    """{code: {s: subject, g: [grades], d: what it asks (the skill ladder's first note), u: [[course, unit]], on:
+    [codes it builds on], to: [codes that build on it]}} from the skill ladders and the course frames' units."""
+    out = {}
+    def entry(code, subj):
+        return out.setdefault(code, dict(s=subj, g=[], d='', u=[], on=[], to=[]))
+    for subj, d in data.items():
+        p = ROOT / 'data' / 'progressions' / ('%s.csv' % PROG_FILE[subj])
+        if p.exists():
+            rows = list(csv.DictReader(open(p, encoding='utf-8')))
+            by_id = {r['skill_id']: r for r in rows}
+            for r in rows:
+                codes = [x.strip() for x in re.split(r';\s*', r['standard'] or '') if x.strip()]
+                pre = [x.strip() for i in re.split(r'[;,]\s*', r['assumes'] or '') if i.strip() in by_id
+                       for x in re.split(r';\s*', by_id[i.strip()]['standard'] or '') if x.strip()]
+                for code in codes:
+                    e = entry(code, subj)
+                    if r['grade'] not in e['g']:
+                        e['g'].append(r['grade'])
+                    if not e['d']:
+                        note = fod.clean_text(r['notes'] or '')
+                        e['d'] = '' if FORBIDDEN.search(note) else re.split(r'(?<=[.!?])\s+', note)[0][:220]
+                    for x in pre:
+                        if x != code and x not in e['on']:
+                            e['on'].append(x)
+                        b = entry(x, subj)
+                        if code != x and code not in b['to']:
+                            b['to'].append(code)
+        for c in d['courses']:
+            for u in c['units']:
+                for code in u['std']:
+                    e = entry(code, subj)
+                    if [c['slug'], u['n']] not in e['u']:
+                        e['u'].append([c['slug'], u['n']])
+    return {k: v for k, v in out.items() if v['g'] or v['u']}
+
+
 def build(dist, env=None, render=None):
     from pathlib import Path
     dist = Path(dist)
@@ -215,8 +299,10 @@ def build(dist, env=None, render=None):
     for subj, d in data.items():
         (ddir / ('%s.json' % subj)).write_text(json.dumps(d, separators=(',', ':'), ensure_ascii=False),
                                                encoding='utf-8')
-    subjects = [dict(id=s, label=l, color=c, courses=len(data[s]['courses']),
-                     skills=data[s]['progressions']['skills']) for s, l, c in cp.SUBJECTS]
+    for name, obj in (('grades', grade_map(data)), ('standards', standards_index(data))):
+        (ddir / ('%s.json' % name)).write_text(json.dumps(obj, separators=(',', ':'), ensure_ascii=False), encoding='utf-8')
+    subjects = [dict(id=s, label=l, color=c, courses=len(data[s]['courses']), core=s in cp.SUBJECT_LABEL,
+                     skills=data[s]['progressions']['skills']) for s, l, c in cp.ALL_SUBJECTS]
     # One hash of every document: the page asks for /front-office/docs/...?v=<hash>, so the Worker and browsers may
     # cache each document for a year and a new build is never served stale (worker/index.js, scripts/sync_media.py).
     import hashlib
