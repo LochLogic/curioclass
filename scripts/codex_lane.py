@@ -41,6 +41,13 @@ Courses that hold an earlier Codex draft (DRAFTED, unread draft 1 written to an 
 full queue: each make job is told that its files may already exist and is to bring them to the current kit, keeping
 what meets it and rewriting what does not.
 
+The waterfall run (Lemay, 2026-12-11; kit 18): one lane per subject for sections and days, the core four plus the
+chain run subjects (subjects.CHAIN_RUN; health and PE as two lanes). Keys come after days (a KEYPREP line, then a Codex
+contributor key read the lane does not wait on; Claude's key loop turns units green). A chain course starts only when
+its units and the next course's units are green in chain.py, and after the lead clears pilot:chain-sections (except the
+pilot, library K). The lead clears any wait from the cloud by adding its key to data/lanes/cleared.txt on main; the
+lane pulls main while it waits. build/lanes/FROZEN (or CURIO_FROZEN=1) logs retool stops to retool-later.txt instead.
+
 State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITING, <course>/ (queue) and jobs/
 (each Codex session's events and last message).
 """
@@ -57,22 +64,46 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+KIT = ROOT / 'docs' / 'pipeline' / 'kit'
 LANES_DIR = ROOT / 'build' / 'lanes'
 GITLOCK = LANES_DIR / 'git.lock'
 sys.path.insert(0, str(ROOT / 'scripts'))
+import subjects  # noqa: E402  (the chain run subjects and their ladders)
 
 # Each subject's ladder from where its written work stops (later.csv L81, L98, L105). math-grade-4 is the held pilot
 # (later.csv L13, its data is not to be changed), so the math lane ends after grade 3 until Cory says.
+# 2026-12-11 waterfall run (thread "Plan the Codex 3x push on the new model"; plan doc in docs/HANDOFF.md): math,
+# science and ELA climb from kindergarten, since no K-3 course of theirs has recorded key and plan passes; social
+# studies sections are green to grade 5, so its lane starts at grade 4 (days).
 LANES = {
     'math': ['math-kindergarten', 'math-grade-1', 'math-grade-2', 'math-grade-3'],
-    'science': ['science-grade-4', 'science-grade-5', 'science-grade-6', 'science-grade-7', 'science-grade-8',
-                'biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
+    'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
+               ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
-    'ela': ['english-language-arts-grade-%s' % g for g in range(4, 13)],
+    'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
 }
+# The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
+# subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
+# lag of the waterfall), and, except the pilot course, once the lead clears PILOT_KEY after the pilot's green reads.
+LANES.update(subjects.ladders(subjects.CHAIN_RUN))
+_hp = LANES.pop('health-pe')      # health and PE share a ledger subject but run as two lanes (one per subject)
+LANES['health'] = [c for c in _hp if c.startswith('health-')]
+LANES['physical-education'] = [c for c in _hp if c.startswith('physical-education-')]
+# Courses whose section plans and data are green: the lane writes only their days, key prep and key reads
+DAYS_ONLY = {'social-studies-grade-4', 'social-studies-grade-5'}
+PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
+GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
+CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
+SESSIONS = Path.home() / '.codex' / 'sessions'
+SOFT_FLOOR = 2.0      # Lemay: no budget guard, but no job starts while the tightest window has 2% or less left
+PROBE_FILE = Path.home() / '.codex' / 'curio-probe.txt'   # shared by every lane on the PC
+PROBE_EVERY = 3600    # while every lane waits, one tiny Codex call an hour refreshes rate_limits, so an early or global
+                      # reset (not at the logged resets_at) is seen within the hour
+FROZEN_FILE = LANES_DIR / 'FROZEN'     # run with the kit frozen: retool stops log for later and do not wait
+CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears by a merged PR (one key a line)
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
            'social-studies-grade-5', 'english-language-arts-grade-4'}
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
@@ -82,9 +113,16 @@ GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'T
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
-# Models per job kind, the plan of 2026-11-26 (section_run.MODELS): making jobs write with gpt-6.2-sol at high, reading
-# and checking jobs use gpt-6.2-astra at xhigh. Before 2026-12-01 the lane set no model and Codex used its default.
-WRITE_MODEL, CHECK_MODEL = ('gpt-6.2-sol', 'high'), ('gpt-6.2-astra', 'xhigh')
+# Models per job kind. 2026-11-26 plan: making jobs on gpt-6.2-sol at high, reading and checking jobs on gpt-6.2-astra
+# at xhigh. 2026-12-11 (thread "Plan the Codex 3x push on the new model"): GPT-6.3 Astra gives 3x the Astra usage of
+# 6.2 Astra on the same plan, which makes an Astra job cheaper than a 6.2 Sol job; lane jobs are ~95% cached input and
+# reasoning is ~5K of ~20K output tokens, so effort costs little and fewer failed reads save more. Every Codex job now
+# runs gpt-6.3-astra at xhigh. Switch without a code change by setting, in the PC's environment before a runner starts:
+# CURIO_CODEX_MODEL (both kinds), CURIO_WRITE_EFFORT, CURIO_CHECK_EFFORT; for the old pair, CURIO_WRITE_MODEL=gpt-6.2-sol
+# with CURIO_WRITE_EFFORT=high and CURIO_CODEX_MODEL=gpt-6.2-astra.
+CODEX_MODEL = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra')
+WRITE_MODEL = (os.environ.get('CURIO_WRITE_MODEL', CODEX_MODEL), os.environ.get('CURIO_WRITE_EFFORT', 'xhigh'))
+CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'xhigh'))
 OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
 
 
@@ -114,8 +152,8 @@ HUNG = "That command hung, so I stopped it. Carry on with the next step and fini
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 REVISE = """
 
-Note from the runner (it wins over the job above where they differ): course {course} already holds an earlier Codex
-draft (draft 1, unread, written to an older kit; later.csv L105). The files this job makes may already exist. Read
+Note from the runner (it wins over the job above where they differ): course {course} already holds earlier work (a
+Codex draft, or plans and days written to an older kit; later.csv L105). The files this job makes may already exist. Read
 each one against this job, the current kit and the current rules first: keep what meets them, rewrite what does not,
 fill what is missing. Never start a right file over, and never keep a wrong one because it exists. Known classes of
 fault in these drafts: stems repeated across days, hand-backs with no return slot or minutes, "Shared shape" notes,
@@ -128,6 +166,22 @@ def now():
     return dt.datetime.now().strftime('%Y-%m-%d %H:%M:%S')
 
 
+def has_earlier_work(course):
+    """True for a DRAFTED course, or one that already has section plans on disk: make jobs then revise, never restart."""
+    return course in DRAFTED or any((ROOT / 'docs' / 'courses' / course).glob('u[0-9]*-*.md'))
+
+
+def frozen():
+    return FROZEN_FILE.exists() or os.environ.get('CURIO_FROZEN') == '1'
+
+
+def cleared():
+    """Keys the lead cleared from the cloud: data/lanes/cleared.txt on main (lines; # starts a comment)."""
+    if not CLEARED.exists():
+        return set()
+    return {ln.split('#')[0].strip() for ln in CLEARED.read_text(encoding='utf-8').splitlines()} - {''}
+
+
 class Lane:
     def __init__(self, subj):
         if subj not in LANES:
@@ -136,6 +190,12 @@ class Lane:
         self.dir = LANES_DIR / subj
         self.dir.mkdir(parents=True, exist_ok=True)
         self.pause_until = 0.0
+        self.skip_key = set()
+
+    @property
+    def gen(self):
+        """The coursegen and ledger subject of this lane (health and PE lanes share health-pe)."""
+        return GEN_SUBJ.get(self.subj, self.subj)
 
     # ------------------------------------------------------------ state
     def log(self, line):
@@ -145,7 +205,22 @@ class Lane:
 
     def done(self):
         p = self.dir / 'done.txt'
-        return set(p.read_text(encoding='utf-8').split()) if p.exists() else set()
+        return (set(p.read_text(encoding='utf-8').split()) if p.exists() else set()) | cleared()
+
+    def later(self, key, why):
+        """Frozen run: note a retool or lead stop for after the run instead of waiting (Lemay 2026-12-11: a stable
+        foundation the whole run; no kit changes while it runs)."""
+        with open(self.dir / 'retool-later.txt', 'a', encoding='utf-8') as f:
+            f.write('%s %s\n%s\n\n' % (now(), key, why))
+        self.log('frozen run: %s logged to retool-later.txt; lane goes on' % key)
+        self.mark(key)
+
+    def sync(self):
+        """While waiting: pull main, so cleared keys and recorded key passes made in the cloud reach this worktree."""
+        with gitlock():
+            code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
+            if code:
+                git('merge', '--abort')
 
     def mark(self, key):
         with open(self.dir / 'done.txt', 'a', encoding='utf-8') as f:
@@ -169,6 +244,38 @@ class Lane:
                 self.log('lead cleared %s; lane goes on' % key)
                 return True
             time.sleep(POLL)
+            self.sync()
+
+    def wait_for_waterfall(self, course):
+        """A chain course's gate: the pilot cleared (or this is the pilot), and the unit plans of this course and of the
+        next course up the ladder all green in chain.py. Polls (pulling main) until open; False when stopped."""
+        ladder = LANES[self.subj]
+        nxt = ladder[ladder.index(course) + 1] if ladder.index(course) + 1 < len(ladder) else None
+        w, told = self.dir / 'WAITING', ''
+        while True:
+            why = []
+            if course != CHAIN_PILOT and PILOT_KEY not in self.done():
+                why.append('the chain pilot (%s sections and days) is not cleared: add %s to data/lanes/cleared.txt '
+                           'after its green reads' % (CHAIN_PILOT, PILOT_KEY))
+            for c in [course] + ([nxt] if nxt else []):
+                st, g, n = units_green(c)
+                if not n or g < n:
+                    why.append('%s unit plans %d of %d green' % (c, g, n))
+            if not why:
+                if told and w.exists():
+                    w.unlink()
+                if told:
+                    self.log('%s: waterfall gate open; lane goes on' % course)
+                return True
+            if self.stopped():
+                return False
+            text = '; '.join(why)
+            if text != told:
+                w.write_text('%s\nkey: %s:waterfall\n%s\n' % (now(), course, text), encoding='utf-8')
+                self.log('%s waits (waterfall): %s' % (course, text[:300]))
+                told = text
+            time.sleep(POLL)
+            self.sync()
 
     def wait_for_pass(self, course, units):
         """Wait until keyread.py records a pass for every unit. Only that, or STOP (False), ends the wait."""
@@ -192,6 +299,7 @@ class Lane:
                 self.log('WAITING for key reads of %s: %s' % (course, '; '.join(left)[:300]))
                 told = True
             time.sleep(POLL)
+            self.sync()
 
     # ------------------------------------------------------------ helpers
     def py(self, *args, timeout=1800):
@@ -236,7 +344,7 @@ class Lane:
         out = self.dir / course
         q = out / 'queue.txt'
         if not q.exists():
-            args = ['scripts/coursegen.py', self.subj, course, '--out', str(out)]
+            args = ['scripts/coursegen.py', self.gen, course, '--out', str(out)]
             if self.subj == 'ela':
                 args.append('--texts')
             code, text = self.py(*args)
@@ -370,6 +478,8 @@ class Lane:
             code, out = self.py(m.group(1), *m.group(2).split()) if m else (1, 'no command in the line')
             self.log('%s skeletons: exit %d %s' % (step['course'], code, out.strip().splitlines()[-1:] if out.strip() else ''))
             return code == 0, out
+        if d.startswith('KEYPREP '):
+            return self.key_prep(step)
         if d.startswith('MERGE texts-out/'):
             n = merge_texts(step['course'], '-new.csv' in d)
             code, out = self.py('scripts/section_skeleton.py', step['course'], 'all')
@@ -377,6 +487,37 @@ class Lane:
             return True, ''
         code, out, new = self.gate(step['course'])
         self.log('%s lead gate check (%s): exit %d, %d new line(s)' % (step['course'], d[:60], code, len(new)))
+        return True, out
+
+    def key_prep(self, step):
+        """Keys after days (Lemay 2026-12-11): build the unit's key pages and run the blind-read prep checks. On a
+        failure one Codex prep-fix job (kit/keyprep-fix.txt) fixes the pages, then the checks run again. Still failing:
+        the step is noted as failed and the unit's Codex key read is skipped (the cloud key loop starts from the prep)."""
+        course, unit = step['course'], step['detail'].split()[2][1:].rstrip(':')
+
+        def checks():
+            outs, bad = [], False
+            for args in (('scripts/keypages.py', 'build', course), ('scripts/printday.py', 'check', course, unit),
+                         ('scripts/keyprep.py', 'check', course, unit)):
+                code, out = self.py(*args)
+                bad = bad or (code != 0 and args[1] == 'check')
+                outs.append('$ python -X utf8 %s\n(exit %d)\n%s' % (' '.join(args), code, out.strip()[-3000:]))
+            return bad, '\n\n'.join(outs)
+        bad, out = checks()
+        if bad:
+            text = (KIT / 'keyprep-fix.txt').read_text(encoding='utf-8').replace('{COURSE}', course) \
+                .replace('{UNIT}', unit).replace('{CHECKS}', out)
+            self.log('%s u%s: key prep checks fail; one Codex prep-fix job' % (course, unit))
+            fix = dict(step, kind='PLAN-FIX', num=step['num'] + 'f', detail='keyprep fix u%s' % unit)
+            before, t0 = dict(porcelain()), time.time()
+            job = self.codex(fix, text, model_opts('PLAN-FIX'))
+            self.commit(course, 'key prep fix %s u%s' % (course, unit), before)
+            self.usage_row(fix, 'limit' if job['limit'] else ('ok' if job['last'].strip() else 'failed'), t0, job, '')
+            bad, out = checks()
+        self.commit(course, 'key pages %s u%s' % (course, unit), {})
+        if bad:
+            self.skip_key.add((course, unit))
+            self.log('%s u%s: key prep still fails; its Codex key read is skipped, left for the key loop' % (course, unit))
         return True, out
 
     def only(self):
@@ -395,6 +536,8 @@ class Lane:
             if any('-' in w for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            if self.gen in subjects.CHAIN_RUN and not self.wait_for_waterfall(course):
+                return
             steps, err = self.queue(course)
             if steps is None:
                 if not self.wait_for_lead('%s:queue' % course, 'coursegen could not make the queue for %s:\n%s'
@@ -405,6 +548,9 @@ class Lane:
                     self.log('still no queue for %s; lane ends' % course)
                     return
             grade_new = grade_days = 0
+            # keys after days (a KEYPREP line in the queue): days never wait for a key pass, and the Codex key read
+            # is a contributor read the lane does not wait on; Claude's key loop in the cloud turns the unit green
+            after = any(s['kind'] == 'LEAD' and s['detail'].startswith('KEYPREP ') for s in steps)
             for step in steps:
                 key = '%s:%s' % (course, step['num'])
                 if key in self.done():
@@ -416,11 +562,23 @@ class Lane:
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
                     continue
+                if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
+                        ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
+                    continue
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
                     # the queue is made one course at a time, so every course ends with this line; it is the lead's
                     # step only after the lane's last course
+                    if course == LANES[self.subj][-1] and frozen():
+                        self.later(key, step['detail'])
+                        continue
                     if course == LANES[self.subj][-1] and not self.wait_for_lead(key, step['detail']):
                         return
+                    self.mark(key)
+                    continue
+                if kind == 'LEAD' and step['detail'].startswith('KEY CHECK') and after:
+                    left = unpassed(course, check_units(step['detail']))
+                    self.log('%s: KEY CHECK not waited on (keys after days; the cloud key loop greens): %s'
+                             % (course, '; '.join(left)[:300] or 'every unit passes'))
                     self.mark(key)
                     continue
                 if kind == 'LEAD' and step['detail'].startswith('KEY CHECK'):
@@ -441,6 +599,9 @@ class Lane:
                            'pass_marks.py add, spacing.py read, day_version.py grade-read, retool the kit if needed). '
                            'The next course\'s queue is generated after this, on the kit as it then stands.'
                            % (course, (self.dir / course / step['file']).as_posix()))
+                    if frozen():
+                        self.later(key, why)
+                        continue
                     if not self.wait_for_lead(key, why):
                         return
                     continue
@@ -456,11 +617,15 @@ class Lane:
                     if not self.wait_for_lead(key, 'unknown job kind %s' % kind):
                         return
                     continue
+                if kind == 'KEY' and (course, step['detail'][1:]) in getattr(self, 'skip_key', ()):
+                    self.log('%s: key prep failed for unit %s; Codex key read skipped' % (key, step['detail'][1:]))
+                    self.mark(key)
+                    continue
                 if kind == 'KEY' and not unpassed(course, [step['detail'][1:]]):
                     self.log('%s: unit %s already passes; key job skipped' % (key, step['detail'][1:]))
                     self.mark(key)
                     continue
-                if kind == 'DAY' and first_days(steps, step, course, self.done()) \
+                if kind == 'DAY' and not after and first_days(steps, step, course, self.done()) \
                         and not self.wait_for_pass(course, [day_unit(step)]):
                     return
                 if step['gate']:
@@ -479,7 +644,7 @@ class Lane:
                 if (kind in GATED_AFTER) and not dirty(course):
                     self.gate(course)          # a run on the clean course stores its baseline (gate.py)
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
-                if course in DRAFTED and kind in MAKE_KINDS:
+                if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
@@ -495,6 +660,16 @@ class Lane:
                     if self.stopped():
                         self.log('STOP seen before %s ran again; lane ends' % key)
                         return
+                    left, reset = codex_left()
+                    if left is not None and left <= SOFT_FLOOR:
+                        self.log('%s: Codex has %.1f%% left (soft stop at %.0f%%, resets_at %s); waiting 30 minutes'
+                                 % (key, left, SOFT_FLOOR, reset))
+                        if probe_due():
+                            probe = dict(step, num=step['num'] + 'p', kind='PROBE', detail='rate-limit probe')
+                            self.codex(probe, 'Reply with the single word OK. Do nothing else.', model_opts('KEY'))
+                            self.log('rate-limit probe run (one an hour across lanes) to catch an early reset')
+                        self.pause_until = time.time() + LIMIT_PAUSE
+                        continue
                     if kind == 'KEY' and not self.draw_key_pictures(course, step['detail'][1:], key):
                         return
                     t0 = time.time()
@@ -533,7 +708,7 @@ class Lane:
                                                     ', %d new gate lines left' % newn if newn else '',
                                                     ', commit ' + sha if sha else ''))
                 self.mark(key)
-                if kind == 'KEY' and not self.wait_for_pass(course, [step['detail'][1:]]):
+                if kind == 'KEY' and not after and not self.wait_for_pass(course, [step['detail'][1:]]):
                     return
                 fails = 0 if result == 'ok' else fails + 1
                 if fails >= MAX_FAILS:
@@ -580,6 +755,61 @@ def check_units(detail):
 def day_unit(step):
     """'3' for a day job of sections 3.1+3.2."""
     return step['detail'].split('.')[0]
+
+
+def units_green(course):
+    """(state, green, total) of the course's unit plan layer, from `chain.py status`."""
+    r = subprocess.run([sys.executable, '-X', 'utf8', 'scripts/chain.py', 'status', course], cwd=ROOT, capture_output=True,
+                       text=True, encoding='utf-8', errors='replace', timeout=900)
+    m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
+    return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+def codex_left():
+    """(percent left in the tightest Codex window, resets_at or None) from the newest rate_limits any Codex session on
+    this PC logged (the lanes' and the app's share one budget); (None, None) when none says. Same reading as
+    scripts/codex-night/unit_lanes.py: a window whose resets_at has passed counts as refilled."""
+    days = sorted((d for d in SESSIONS.glob('*/*/*') if d.is_dir()), reverse=True)[:3]
+    files = sorted((f for d in days for f in d.glob('rollout-*.jsonl')), key=lambda f: f.stat().st_mtime, reverse=True)
+    for f in files[:8]:
+        try:
+            with open(f, 'rb') as h:
+                h.seek(max(0, f.stat().st_size - 4_000_000))
+                tail = h.read().decode('utf-8', 'replace')
+        except OSError:
+            continue
+        i = tail.rfind('"rate_limits":')
+        if i < 0:
+            continue
+        try:
+            rl, _ = json.JSONDecoder().raw_decode(tail[i + len('"rate_limits":'):].lstrip())
+        except ValueError:
+            continue
+        if not isinstance(rl, dict):
+            continue
+        wins = [w for w in (rl.get('primary'), rl.get('secondary')) if isinstance(w, dict) and 'used_percent' in w]
+        fresh = [w for w in wins if not (w.get('resets_at') and float(w['resets_at']) < time.time())]
+        if wins and not fresh:
+            return 100.0, None
+        if fresh:
+            w = max(fresh, key=lambda w: float(w['used_percent']))
+            return round(100 - float(w['used_percent']), 1), w.get('resets_at')
+    return None, None
+
+
+def probe_due():
+    """True for at most one lane an hour: it claims the shared probe file's time."""
+    try:
+        last = float(PROBE_FILE.read_text(encoding='utf-8').strip() or 0)
+    except (OSError, ValueError):
+        last = 0
+    if time.time() - last < PROBE_EVERY:
+        return False
+    try:
+        PROBE_FILE.write_text(str(time.time()), encoding='utf-8')
+    except OSError:
+        return False
+    return True
 
 
 def first_days(steps, step, course, done):

@@ -220,7 +220,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .bub li{margin:2px 0}
 .bub .bf{margin-top:8px;padding:7px 9px;border-radius:10px;background:color-mix(in srgb,var(--ok) 22%,transparent);font-size:13px}
 .bub .bf b{color:inherit}
-.bub .blink{display:inline-block;margin-top:8px;font-weight:600;font-size:13px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.bub .blink{display:inline-block;margin-top:8px;margin-right:14px;font-weight:600;font-size:13px;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .cells i[data-k]{cursor:pointer}
 .bub .bn{font-size:12.5px;opacity:.82;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-top:6px;margin-top:8px}
 .bub .bx{position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:50%;border:0;background:transparent;color:var(--bg);font:400 20px/1 var(--body);cursor:pointer;opacity:.75}
@@ -743,6 +743,7 @@ const Folds = (() => {
     if (fd) { const f = el('p', 'bf'); f.append(el('b', null, fd[0] + ': '), fd[1]); bub.append(f); }
     const lk = ((plan && plan.links) || {})[id];
     if (lk) { const a = el('a', 'blink', 'Open ' + lk[0].replace(/^The /, 'the ') + ' ↗'); a.href = lk[1]; a.target = '_blank'; a.rel = 'noopener'; bub.append(a); }
+    if (lk && lk[2]) { const a = el('a', 'blink', 'Its passing read ↗'); a.href = lk[2]; a.target = '_blank'; a.rel = 'noopener'; bub.append(a); }
     const wk = ((plan && plan.work) || {})[id];
     if (wk) {
       const ul = el('ul', 'bwork'), lnk = (txt, href) => { const a = el('a', null, txt); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
@@ -1115,14 +1116,20 @@ const Folds = (() => {
     const lg = $('flegend'); lg.replaceChildren();
     for (const s of FORDER) { const sp = el('span'), i = el('i', 'n s-' + s); i.style.width = i.style.height = '11px'; sp.append(i, FSTATE[s]); lg.append(sp); }
     lg.append(el('span', null, 'Dashed cells: an estimate until the course frame sets the count'));
-    const cellsOf = (r, title) => {
+    // each cell is its own step: a unit plan, a section or a day (2026-12-11: day and section cells used to borrow
+    // the unit ids, so they opened unit plans); every step past to do opens its file (plan.links, plan_flow.py)
+    const cellsOf = (r, title, kind = 'unit') => {
       const cs = el('div', 'cells' + (r.est ? ' est' : '')); cs.setAttribute('role', 'img');
       const arr = unrle(r.rle), n = arr.length, dn = arr.filter(x => x === 'd').length;
       cs.setAttribute('aria-label', `${title}: ${dn} of ${r.est ? 'about ' : ''}${n} done`);
       if (r.k) cs.removeAttribute('role');
+      const secOf = [];
+      if (kind === 'section') for (const [u, , nc] of r.secs || []) for (let j = 0; j < nc; j++) secOf.push(u);
       arr.forEach((s, i) => {
         const c = el('i', s === '.' ? null : 's-' + s);
-        if (r.k) { const id = 'unit:' + r.k + ':' + (i + 1); tip(c, id, (plan.names || {})[id] || `${r.title}, unit ${i + 1}`, s); }
+        if (r.k && kind === 'unit') { const id = 'unit:' + r.k + ':' + (i + 1); tip(c, id, (plan.names || {})[id] || `${r.title}, unit ${i + 1}`, s); }
+        else if (r.k && kind === 'section' && secOf[i]) tip(c, 'section:' + r.k + ':' + secOf[i], `${r.title}, section ${secOf[i]}`, s);
+        else if (r.k && kind === 'day') tip(c, 'day:' + r.k + ':' + (i + 1), `${r.title}, day ${i + 1}`, s);
         cs.append(c);
       });
       return cs;
@@ -1167,7 +1174,7 @@ const Folds = (() => {
         const wrap = el('div', 'dayrows'); let g = null, gbox = wrap;
         for (const r of b.rows) { if (r.group !== g) { g = r.group; const gr = b.rows.filter(x => x.group === g), dg = el('div', 'dgrp', g || ''); if (g && new Set(b.rows.map(x => x.group)).size > 1) dg.append(subBar(gr.map(x => unrle(x.rle)), b.noun || 'days', gr.some(x => x.est))); if (gr.every(x => x.faint)) dg.classList.add('faint');
           gbox = el('div', 'dgbox'); gbox.append(dg); wrap.append(gbox); if (g) Folds.make(gbox, dg, 'flow:' + b.id + ':' + g, g); }
-         const row = el('div', 'urow' + (r.faint ? ' faint' : '')); row.append(el('span', 't', r.title), cellsOf(r, r.title + ' ' + (b.noun || 'days'))); tipRow(row, b.tip || 'row:days', r.title + ': ' + (b.noun || 'days'), r); gbox.append(row); }
+         const row = el('div', 'urow' + (r.faint ? ' faint' : '')); row.append(el('span', 't', r.title), cellsOf(r, r.title + ' ' + (b.noun || 'days'), b.id === 'sections' ? 'section' : b.id === 'days' ? 'day' : '')); tipRow(row, b.tip || 'row:days', r.title + ': ' + (b.noun || 'days'), r); gbox.append(row); }
         body.append(wrap);
       }
       band.append(rail, body); box.append(band);
