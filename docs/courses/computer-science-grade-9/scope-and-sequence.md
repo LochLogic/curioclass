@@ -187,7 +187,7 @@ HS-SOC-HI-38 in full; it opens with the commonest wrong point from day 57's draf
 factor is a nontechnical force, as the standard's boundary asks: the natural-environment uses that drove civilian
 adoption (tracking earthquakes and ground movement, precision farming that cuts fuel and fertilizer, wildlife and
 weather tracking; gps.gov applications pages). The upper atmosphere bending the signal stays a technical fact. Quantum
-against classical computing (day 59: a qubit's state combines 0 and 1 until it is measured, and a measurement gives 0
+against classical computing (day 59: a qubit can be prepared in state 0, state 1 or a superposition of the two, and a measurement gives 0
 or 1; it does not try every answer at once) leads to the encryption case, tied to unit 5's
 measures (day 60, HS-SOC-ET-40 in full, with a quarter of the day beginning HS-SOC-HU-43). The private career note
 (day 61, begins HS-SOC-CE-46) may be left out with no id lost. The 1983 airliner (day 56) is a dated fact with no images
