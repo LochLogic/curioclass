@@ -2741,3 +2741,10 @@ the review's other recommendations as part of the foundation), these win.
   in every subject, not only the core four. The caveats above showed that more understanding is needed before the
   guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
   unit plan" in point 1.
+
+## 2026-12-11: ELD baseline approved (Lemay, project chat)
+
+- **ELD stage 3 gate passed.** After the cross-grade scope read and its fixes (docs/reviews/scope-group-eld-2026-12-11.md;
+  PRs 885, 886), Lemay approved the baseline of the four ELD frames and scopes and sequences ("set that to green").
+- **Wait on the stale banners** in the K-2 and 6-8 scopes while they are tracked (later.csv L201); the read's open
+  notes are later.csv L202.
