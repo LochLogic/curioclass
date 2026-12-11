@@ -41,6 +41,7 @@ data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,know
 data/plans/pass-marks.csv,source,scripts/pass_marks.py add,rows.py check,reader pass marks per course at each grade close (review change 3)
 data/plans/reads.csv,source,scripts/keyread.py,keyread.py status,what each answer-key and plan read found; the latest row counts; a report file is not a pass
 data/plans/stamps.csv,source,scripts/stamp.py add,stamp.py status,"read stamps: the files a passing read of a unit plan, frame, scope, progression grade or day covered, with their hashes (L182); chain courses add section and progression-slice nodes, read kind, anchor and parent anchors (scripts/chain.py)"
+data/plans/stamps.d/**,source,scripts/stamp.py add,stamp.py status,"per-read stamp files (Lemay 2026-12-10): with this folder present each stamp.py record writes its own CSV here; read after stamps.csv in name order"
 data/instruments.csv,source,lead,instruments.py check,the one vocabulary for tool names in days and plans
 data/plans/*.csv,source,lead,rows.py check,cross-course plan tables
 data/plans/README.md,source,lead,,plan table formats
