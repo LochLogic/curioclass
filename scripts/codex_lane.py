@@ -63,16 +63,21 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 # Each subject's ladder from where its written work stops (later.csv L81, L98, L105). math-grade-4 is the held pilot
 # (later.csv L13, its data is not to be changed), so the math lane ends after grade 3 until Cory says.
+# 2026-12-11 waterfall run (thread "Plan the Codex 3x push on the new model"; plan doc in docs/HANDOFF.md): math,
+# science and ELA climb from kindergarten, since no K-3 course of theirs has recorded key and plan passes; social
+# studies sections are green to grade 5, so its lane starts at grade 4 (days).
 LANES = {
     'math': ['math-kindergarten', 'math-grade-1', 'math-grade-2', 'math-grade-3'],
-    'science': ['science-grade-4', 'science-grade-5', 'science-grade-6', 'science-grade-7', 'science-grade-8',
-                'biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
+    'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
+               ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
-    'ela': ['english-language-arts-grade-%s' % g for g in range(4, 13)],
+    'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
 }
+FROZEN_FILE = LANES_DIR / 'FROZEN'     # run with the kit frozen: retool stops log for later and do not wait
+CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears by a merged PR (one key a line)
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
            'social-studies-grade-5', 'english-language-arts-grade-4'}
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
@@ -121,8 +126,8 @@ HUNG = "That command hung, so I stopped it. Carry on with the next step and fini
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 REVISE = """
 
-Note from the runner (it wins over the job above where they differ): course {course} already holds an earlier Codex
-draft (draft 1, unread, written to an older kit; later.csv L105). The files this job makes may already exist. Read
+Note from the runner (it wins over the job above where they differ): course {course} already holds earlier work (a
+Codex draft, or plans and days written to an older kit; later.csv L105). The files this job makes may already exist. Read
 each one against this job, the current kit and the current rules first: keep what meets them, rewrite what does not,
 fill what is missing. Never start a right file over, and never keep a wrong one because it exists. Known classes of
 fault in these drafts: stems repeated across days, hand-backs with no return slot or minutes, "Shared shape" notes,
@@ -133,6 +138,22 @@ notes on the teacher page.
 
 def now():
     return dt.datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+
+
+def has_earlier_work(course):
+    """True for a DRAFTED course, or one that already has section plans on disk: make jobs then revise, never restart."""
+    return course in DRAFTED or any((ROOT / 'docs' / 'courses' / course).glob('u[0-9]*-*.md'))
+
+
+def frozen():
+    return FROZEN_FILE.exists() or os.environ.get('CURIO_FROZEN') == '1'
+
+
+def cleared():
+    """Keys the lead cleared from the cloud: data/lanes/cleared.txt on main (lines; # starts a comment)."""
+    if not CLEARED.exists():
+        return set()
+    return {ln.split('#')[0].strip() for ln in CLEARED.read_text(encoding='utf-8').splitlines()} - {''}
 
 
 class Lane:
@@ -152,7 +173,22 @@ class Lane:
 
     def done(self):
         p = self.dir / 'done.txt'
-        return set(p.read_text(encoding='utf-8').split()) if p.exists() else set()
+        return (set(p.read_text(encoding='utf-8').split()) if p.exists() else set()) | cleared()
+
+    def later(self, key, why):
+        """Frozen run: note a retool or lead stop for after the run instead of waiting (Lemay 2026-12-11: a stable
+        foundation the whole run; no kit changes while it runs)."""
+        with open(self.dir / 'retool-later.txt', 'a', encoding='utf-8') as f:
+            f.write('%s %s\n%s\n\n' % (now(), key, why))
+        self.log('frozen run: %s logged to retool-later.txt; lane goes on' % key)
+        self.mark(key)
+
+    def sync(self):
+        """While waiting: pull main, so cleared keys and recorded key passes made in the cloud reach this worktree."""
+        with gitlock():
+            code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
+            if code:
+                git('merge', '--abort')
 
     def mark(self, key):
         with open(self.dir / 'done.txt', 'a', encoding='utf-8') as f:
@@ -176,6 +212,7 @@ class Lane:
                 self.log('lead cleared %s; lane goes on' % key)
                 return True
             time.sleep(POLL)
+            self.sync()
 
     def wait_for_pass(self, course, units):
         """Wait until keyread.py records a pass for every unit. Only that, or STOP (False), ends the wait."""
@@ -199,6 +236,7 @@ class Lane:
                 self.log('WAITING for key reads of %s: %s' % (course, '; '.join(left)[:300]))
                 told = True
             time.sleep(POLL)
+            self.sync()
 
     # ------------------------------------------------------------ helpers
     def py(self, *args, timeout=1800):
@@ -426,6 +464,9 @@ class Lane:
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
                     # the queue is made one course at a time, so every course ends with this line; it is the lead's
                     # step only after the lane's last course
+                    if course == LANES[self.subj][-1] and frozen():
+                        self.later(key, step['detail'])
+                        continue
                     if course == LANES[self.subj][-1] and not self.wait_for_lead(key, step['detail']):
                         return
                     self.mark(key)
@@ -448,6 +489,9 @@ class Lane:
                            'pass_marks.py add, spacing.py read, day_version.py grade-read, retool the kit if needed). '
                            'The next course\'s queue is generated after this, on the kit as it then stands.'
                            % (course, (self.dir / course / step['file']).as_posix()))
+                    if frozen():
+                        self.later(key, why)
+                        continue
                     if not self.wait_for_lead(key, why):
                         return
                     continue
@@ -486,7 +530,7 @@ class Lane:
                 if (kind in GATED_AFTER) and not dirty(course):
                     self.gate(course)          # a run on the clean course stores its baseline (gate.py)
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
-                if course in DRAFTED and kind in MAKE_KINDS:
+                if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():

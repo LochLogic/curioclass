@@ -1,0 +1,2 @@
+# Lane keys the lead cleared from the cloud (scripts/codex_lane.py cleared()): one key a line, as WAITING names it.
+# A merged PR that adds a key here clears that wait on the PC at the lane's next pull. Never remove lines.
