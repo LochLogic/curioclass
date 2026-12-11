@@ -574,7 +574,57 @@ for n_, why_ in stamp.held().items():
     if n_ in stamp.latest() and stamp._letter(n_) == 'h':
         found[n_] = ['Held by the chain', why_]
 REPO = 'https://github.com/LochLogic/curioclass/blob/main/'
-flinks = {n_: [v_[0], REPO + v_[1].replace(os.sep, '/')] for n_, v_ in flinks.items()}
+# Every step past "to do" opens its file, and a passed read also opens its report (2026-12-11, Lemay: "everything
+# green had a link to its file"). The hand-set links above came only from the core four's frames, scopes and unit
+# plans; the rest come from the files each read stamps (stamp.files_of), for every subject, section and day.
+FILE_LABEL = {'unit': 'The unit plan', 'frame': 'The course frame', 'ss': 'The scope and sequence',
+              'prog': 'The progression', 'progband': 'The progression', 'section': 'The section plan', 'day': 'The day'}
+
+
+def _cell_ids(b):
+    """(node id, state) for every step and cell of a Dashboard band, as desk.html names them."""
+    for ln in b.get('lanes') or []:
+        for nd in ln.get('nodes') or []:
+            yield nd[0], nd[2]
+        for r in ln.get('rows') or []:           # unit plan rows
+            for i, s_ in enumerate(r.get('cells') or ''):
+                if r.get('k'):
+                    yield 'unit:%s:%d' % (r['k'], i + 1), s_
+    for r in b.get('rows') or []:
+        if not r.get('k'):
+            continue
+        cs = r.get('cells') or ''
+        if b.get('id') == 'sections':            # one cell a section, or n_c estimate cells for an unsplit one
+            j = 0
+            for u, _n, n_c in r.get('secs') or []:
+                for _ in range(n_c):
+                    if j < len(cs):
+                        yield 'section:%s:%s' % (r['k'], u), cs[j]
+                    j += 1
+        elif b.get('id') == 'days':
+            for i, s_ in enumerate(cs):
+                yield 'day:%s:%d' % (r['k'], i + 1), s_
+
+
+_latest = stamp.latest()
+for b_ in bands:
+    for n_, s_ in _cell_ids(b_):
+        if s_ == '.':
+            continue
+        kind = n_.split(':')[0]
+        if n_ not in flinks and kind in FILE_LABEL:
+            if kind == 'progband':
+                fs = ['data/progressions/%s.csv' % f for f in stamp.PROG_FILES.get(n_.split(':')[1], (n_.split(':')[1],))]
+            else:
+                fs = stamp.files_of(n_)
+            fs = [f.split('#')[0] for f in fs if os.path.exists(os.path.join(ROOT, f.split('#')[0]))]
+            if fs:
+                flinks[n_] = [FILE_LABEL[kind], fs[0]]
+        r_ = _latest.get(n_)
+        if n_ in flinks and r_ and r_.get('result') == 'pass' and r_.get('report') and len(flinks[n_]) == 2 \
+                and os.path.exists(os.path.join(ROOT, r_['report'])):
+            flinks[n_] = flinks[n_] + [r_['report']]
+flinks = {n_: [v_[0]] + [REPO + x.replace(os.sep, '/') for x in v_[1:]] for n_, v_ in flinks.items()}
 out = dict(names=names, links=flinks, at=datetime.datetime.now().isoformat(timespec='minutes'), bands=bands, later=later, health=health, history=history, work=work, about=ABOUT, info=info, found=found,
            note='From docs/COURSE-RUN.md (draft 3): seven stages, the same for every subject. Day and unit counts marked "about" are estimates until each course frame sets them.')
 io.open(sys.argv[1], 'w', encoding='utf-8').write(json.dumps(strip_cells(out), separators=(',', ':')))
