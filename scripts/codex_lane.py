@@ -82,9 +82,16 @@ GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'T
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
 STALL, TIMEBOX, LIMIT_PAUSE, POLL, MAX_FAILS = 20 * 60, 3 * 3600, 30 * 60, 300, 3
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient_quota', 'try again at', 'upgrade to')
-# Models per job kind, the plan of 2026-11-26 (section_run.MODELS): making jobs write with gpt-6.2-sol at high, reading
-# and checking jobs use gpt-6.2-astra at xhigh. Before 2026-12-01 the lane set no model and Codex used its default.
-WRITE_MODEL, CHECK_MODEL = ('gpt-6.2-sol', 'high'), ('gpt-6.2-astra', 'xhigh')
+# Models per job kind. 2026-11-26 plan: making jobs on gpt-6.2-sol at high, reading and checking jobs on gpt-6.2-astra
+# at xhigh. 2026-12-11 (thread "Plan the Codex 3x push on the new model"): GPT-6.3 Astra gives 3x the Astra usage of
+# 6.2 Astra on the same plan, which makes an Astra job cheaper than a 6.2 Sol job; lane jobs are ~95% cached input and
+# reasoning is ~5K of ~20K output tokens, so effort costs little and fewer failed reads save more. Every Codex job now
+# runs gpt-6.3-astra at xhigh. Switch without a code change by setting, in the PC's environment before a runner starts:
+# CURIO_CODEX_MODEL (both kinds), CURIO_WRITE_EFFORT, CURIO_CHECK_EFFORT; for the old pair, CURIO_WRITE_MODEL=gpt-6.2-sol
+# with CURIO_WRITE_EFFORT=high and CURIO_CODEX_MODEL=gpt-6.2-astra.
+CODEX_MODEL = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra')
+WRITE_MODEL = (os.environ.get('CURIO_WRITE_MODEL', CODEX_MODEL), os.environ.get('CURIO_WRITE_EFFORT', 'xhigh'))
+CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'xhigh'))
 OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
 
 
