@@ -42,9 +42,12 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
 - **Arts and Music unit plans: the pilot is Music K to 2** (issue #658; Gemini writes, Claude final-reads; kit in PR
   #657). The other arts K to 2 courses open after it, then 3 to 5 and up. The other chain subjects have no unit-plan
   kit yet (`unit_skeleton.py` covers core and arts only), so their unit layers wait for the lead.
-- **Codex: unit lanes on the PC** (thread "Run Codex on ready unwritten units"), soft stop at 2% left. Since
-  2026-12-11 every Codex job runs gpt-6.3-astra at xhigh (scripts/codex_lane.py; env overrides there), because 6.3
-  Astra's 3x usage makes it cheaper per job than 6.2 Sol. Any Codex restart needs Lemay's typed OK in the PC thread.
+- **Codex: the waterfall run** (Lemay, 2026-12-11; thread "Plan the Codex 3x push on the new model"): unit lanes
+  (unit_lanes.py) plus one sections-and-days lane per subject (codex_lane.py: core four and the chain run subjects),
+  keys after days (kit 18), each chain course one grade behind green units, the library K pilot first. Frozen
+  foundation during the run: no Gemini work, no Claude work beyond the planned green reads. Every Codex job runs
+  gpt-6.3-astra at xhigh (env overrides in codex_lane.py). Soft stop at 2% left. Any Codex restart needs Lemay's
+  typed OK in the PC thread.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,

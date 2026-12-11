@@ -214,7 +214,45 @@ def test_small():
     ok('a full-width rule and drawing text are left alone', lesson.typed_lines(rule) == rule and lesson.typed_lines(svg) == svg)
 
 
+def test_waterfall():
+    ok('a band token lists its grades', coursegen.band_grades('k-2') == ['k', '1', '2'] and coursegen.band_grades('3') == ['3'])
+    ok('a band course gets every grade note', 'grades K TO 2'.lower() in coursegen.grade_note('k-2').lower()
+       and coursegen.grade_note('k-2').count('Rules 7 to 10') >= 2)
+    ok('health and PE run as two lanes on one ledger subject', cl.GEN_SUBJ['physical-education'] == 'health-pe'
+       and all(c.startswith('physical-education-') for c in cl.LANES['physical-education']))
+    real = cl.units_green, cl.time.sleep, cl.cleared
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            lane, state = Fake(d), {'g': {}, 'clear': set()}
+            lane.subj, lane.sync = 'cs-test', (lambda: None)
+            cl.LANES['cs-test'] = ['c0', 'c1']
+            cl.units_green = lambda c: ('open', state['g'].get(c, 0), 4)
+            cl.cleared = lambda: state['clear']
+
+            def nap(_):
+                lane.polls += 1
+                if lane.polls == 1:
+                    text = (Path(d) / 'WAITING').read_text(encoding='utf-8')
+                    ok('the gate waits for the pilot and both courses\' units', 'pilot' in text
+                       and 'c1 unit plans 0 of 4' in text, text)
+                    state['g'] = {'c0': 4, 'c1': 4}
+                elif lane.polls == 2:
+                    state['clear'] = {cl.PILOT_KEY}
+            cl.time.sleep = nap
+            ok('green units and a cleared pilot open the gate', lane.wait_for_waterfall('c0') is True and lane.polls == 2,
+               lane.polls)
+            state['g'] = {'c1': 3}
+            lane.polls, lane.stop_after = 0, 1
+            cl.time.sleep = lambda _: setattr(lane, 'polls', lane.polls + 1)
+            ok('the top course waits only for its own units, and STOP ends the wait',
+               lane.wait_for_waterfall('c1') is False)
+    finally:
+        cl.units_green, cl.time.sleep, cl.cleared = real
+        cl.LANES.pop('cs-test', None)
+
+
 def main():
+    test_waterfall()
     test_unpassed()
     test_wait()
     test_steps()

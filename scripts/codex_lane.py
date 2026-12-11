@@ -41,6 +41,13 @@ Courses that hold an earlier Codex draft (DRAFTED, unread draft 1 written to an 
 full queue: each make job is told that its files may already exist and is to bring them to the current kit, keeping
 what meets it and rewriting what does not.
 
+The waterfall run (Lemay, 2026-12-11; kit 18): one lane per subject for sections and days, the core four plus the
+chain run subjects (subjects.CHAIN_RUN; health and PE as two lanes). Keys come after days (a KEYPREP line, then a Codex
+contributor key read the lane does not wait on; Claude's key loop turns units green). A chain course starts only when
+its units and the next course's units are green in chain.py, and after the lead clears pilot:chain-sections (except the
+pilot, library K). The lead clears any wait from the cloud by adding its key to data/lanes/cleared.txt on main; the
+lane pulls main while it waits. build/lanes/FROZEN (or CURIO_FROZEN=1) logs retool stops to retool-later.txt instead.
+
 State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITING, <course>/ (queue) and jobs/
 (each Codex session's events and last message).
 """
@@ -61,6 +68,7 @@ KIT = ROOT / 'docs' / 'pipeline' / 'kit'
 LANES_DIR = ROOT / 'build' / 'lanes'
 GITLOCK = LANES_DIR / 'git.lock'
 sys.path.insert(0, str(ROOT / 'scripts'))
+import subjects  # noqa: E402  (the chain run subjects and their ladders)
 
 # Each subject's ladder from where its written work stops (later.csv L81, L98, L105). math-grade-4 is the held pilot
 # (later.csv L13, its data is not to be changed), so the math lane ends after grade 3 until Cory says.
@@ -77,6 +85,18 @@ LANES = {
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
     'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
 }
+# The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
+# subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
+# lag of the waterfall), and, except the pilot course, once the lead clears PILOT_KEY after the pilot's green reads.
+LANES.update(subjects.ladders(subjects.CHAIN_RUN))
+_hp = LANES.pop('health-pe')      # health and PE share a ledger subject but run as two lanes (one per subject)
+LANES['health'] = [c for c in _hp if c.startswith('health-')]
+LANES['physical-education'] = [c for c in _hp if c.startswith('physical-education-')]
+# Courses whose section plans and data are green: the lane writes only their days, key prep and key reads
+DAYS_ONLY = {'social-studies-grade-4', 'social-studies-grade-5'}
+PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
+GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
+CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 FROZEN_FILE = LANES_DIR / 'FROZEN'     # run with the kit frozen: retool stops log for later and do not wait
 CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears by a merged PR (one key a line)
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
@@ -167,6 +187,11 @@ class Lane:
         self.pause_until = 0.0
         self.skip_key = set()
 
+    @property
+    def gen(self):
+        """The coursegen and ledger subject of this lane (health and PE lanes share health-pe)."""
+        return GEN_SUBJ.get(self.subj, self.subj)
+
     # ------------------------------------------------------------ state
     def log(self, line):
         with open(self.dir / 'run.log', 'a', encoding='utf-8') as f:
@@ -213,6 +238,37 @@ class Lane:
                     w.unlink()
                 self.log('lead cleared %s; lane goes on' % key)
                 return True
+            time.sleep(POLL)
+            self.sync()
+
+    def wait_for_waterfall(self, course):
+        """A chain course's gate: the pilot cleared (or this is the pilot), and the unit plans of this course and of the
+        next course up the ladder all green in chain.py. Polls (pulling main) until open; False when stopped."""
+        ladder = LANES[self.subj]
+        nxt = ladder[ladder.index(course) + 1] if ladder.index(course) + 1 < len(ladder) else None
+        w, told = self.dir / 'WAITING', ''
+        while True:
+            why = []
+            if course != CHAIN_PILOT and PILOT_KEY not in self.done():
+                why.append('the chain pilot (%s sections and days) is not cleared: add %s to data/lanes/cleared.txt '
+                           'after its green reads' % (CHAIN_PILOT, PILOT_KEY))
+            for c in [course] + ([nxt] if nxt else []):
+                st, g, n = units_green(c)
+                if not n or g < n:
+                    why.append('%s unit plans %d of %d green' % (c, g, n))
+            if not why:
+                if told and w.exists():
+                    w.unlink()
+                if told:
+                    self.log('%s: waterfall gate open; lane goes on' % course)
+                return True
+            if self.stopped():
+                return False
+            text = '; '.join(why)
+            if text != told:
+                w.write_text('%s\nkey: %s:waterfall\n%s\n' % (now(), course, text), encoding='utf-8')
+                self.log('%s waits (waterfall): %s' % (course, text[:300]))
+                told = text
             time.sleep(POLL)
             self.sync()
 
@@ -283,7 +339,7 @@ class Lane:
         out = self.dir / course
         q = out / 'queue.txt'
         if not q.exists():
-            args = ['scripts/coursegen.py', self.subj, course, '--out', str(out)]
+            args = ['scripts/coursegen.py', self.gen, course, '--out', str(out)]
             if self.subj == 'ela':
                 args.append('--texts')
             code, text = self.py(*args)
@@ -475,6 +531,8 @@ class Lane:
             if any('-' in w for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            if self.gen in subjects.CHAIN_RUN and not self.wait_for_waterfall(course):
+                return
             steps, err = self.queue(course)
             if steps is None:
                 if not self.wait_for_lead('%s:queue' % course, 'coursegen could not make the queue for %s:\n%s'
@@ -498,6 +556,9 @@ class Lane:
                 kind = step['kind']
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
+                    continue
+                if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
+                        ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
                     continue
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
                     # the queue is made one course at a time, so every course ends with this line; it is the lead's
@@ -679,6 +740,14 @@ def check_units(detail):
 def day_unit(step):
     """'3' for a day job of sections 3.1+3.2."""
     return step['detail'].split('.')[0]
+
+
+def units_green(course):
+    """(state, green, total) of the course's unit plan layer, from `chain.py status`."""
+    r = subprocess.run([sys.executable, '-X', 'utf8', 'scripts/chain.py', 'status', course], cwd=ROOT, capture_output=True,
+                       text=True, encoding='utf-8', errors='replace', timeout=900)
+    m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
+    return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
 
 
 def first_days(steps, step, course, done):

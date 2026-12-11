@@ -35,7 +35,7 @@ KIT = ROOT / 'docs' / 'pipeline' / 'kit'
 PLANS = ROOT / 'data' / 'plans'
 DOCS = ROOT / 'docs' / 'courses'
 TOKEN = re.compile(r'\{([A-Z][A-Z0-9_]*)\}')
-SUBJECTS = {s: (subjects.PREFIX[s], subjects.WORDS[s]) for s in subjects.CORE}  # slug: (course prefix, words)
+SUBJECTS = {s: (subjects.PREFIX[s], subjects.WORDS[s]) for s in subjects.SECTION_SUBJECTS}  # slug: (prefix, words)
 SECTION_SPLIT = 5  # a unit with more sections than this is cut in two halves for section and data jobs
 GATE = '`python -X utf8 scripts/gate.py --course COURSE`'   # the one gate command (consolidation 4.G)
 STAGE_GATES = {'unit plan': 'unitplan', 'section plan': 'unitplan', 'data': 'plan', 'days': 'lesson'}
@@ -69,6 +69,25 @@ def frame_row(course):
             if r['course'] == course:
                 return r
     return None
+
+
+def band_grades(token):
+    """A band token (k-2, 3-5, 6-8, 9-12) -> its grades' note names; a single grade -> itself."""
+    if token and '-' in token:
+        lo, hi = token.split('-', 1)
+        lo = 0 if lo == 'k' else int(lo)
+        return ['k' if g == 0 else str(g) for g in range(lo, int(hi) + 1)]
+    return [token]
+
+
+def grade_note(token):
+    """The grade note; a band course (a chain subject's k-2, 3-5 ...) gets each of its grades' notes in order."""
+    gs = band_grades(token)
+    if len(gs) == 1:
+        return read(KIT / 'notes' / ('grade-%s.txt' % gs[0])).strip()
+    head = ('This course serves grades %s together. Pages children read and write are for its youngest grade; the '
+            'teacher\'s stretch lines may reach its oldest. Its grades\' notes, in order:' % token.upper().replace('-', ' to '))
+    return '\n\n'.join([head] + [read(KIT / 'notes' / ('grade-%s.txt' % g)).strip() for g in gs])
 
 
 def grade_token(course):
@@ -154,7 +173,7 @@ class Queue:
         where = '%s %s %s' % (template, course, detail)
         for k, f in (('COMMON', 'common.txt'), ('GATELINE', 'gate-line.txt')):
             mp[k] = fill(read(KIT / f).strip(), mp, where) if k in ('COMMON',) or gate else ''
-        mp['GRADENOTE'] = fill(read(KIT / 'notes' / ('grade-%s.txt' % grade_token(course))).strip(), mp, where)
+        mp['GRADENOTE'] = fill(grade_note(grade_token(course)), mp, where)
         mp['SUBJNOTE'] = fill(read(KIT / 'notes' / ('subject-%s.txt' % self.subj)).strip(), mp, where)
         if gate:
             mp['GATELINE'] = fill(read(KIT / 'gate-line.txt').strip(), mp, where)
@@ -355,11 +374,13 @@ def main_gen(a):
     version, date = kit_version(), datetime.date.today().isoformat()
     for c in a.courses:
         fr = frame_row(c)
-        if (fr['subject'] if fr else None) != subj and not c.startswith(prefix):
+        fs = subjects.FAMILY_OF.get(fr['subject'], fr['subject']) if fr else None
+        if fs != subj and not (prefix and c.startswith(prefix)):
             sys.exit('course %s is not a %s course (frames.csv subject, or prefix %s)' % (c, subj, prefix))
         if grade_token(c) is None:
             sys.exit('course %s has no grade: no grade in data/plans/frames.csv and no kindergarten or grade-N ending' % c)
-    for f in ['notes/subject-%s.txt' % subj] + ['notes/grade-%s.txt' % grade_token(c) for c in a.courses]:
+    for f in ['notes/subject-%s.txt' % subj] + ['notes/grade-%s.txt' % g for c in a.courses
+                                                  for g in band_grades(grade_token(c))]:
         if not (KIT / f).exists():
             sys.exit('the kit has no %s: write it first (RETOOL.md entry)' % f)
     if 'STUB' in read(KIT / ('notes/subject-%s.txt' % subj))[:20]:
