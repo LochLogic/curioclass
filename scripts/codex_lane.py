@@ -97,6 +97,11 @@ DAYS_ONLY = {'social-studies-grade-4', 'social-studies-grade-5'}
 PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
 GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
+SESSIONS = Path.home() / '.codex' / 'sessions'
+SOFT_FLOOR = 2.0      # Lemay: no budget guard, but no job starts while the tightest window has 2% or less left
+PROBE_FILE = Path.home() / '.codex' / 'curio-probe.txt'   # shared by every lane on the PC
+PROBE_EVERY = 3600    # while every lane waits, one tiny Codex call an hour refreshes rate_limits, so an early or global
+                      # reset (not at the logged resets_at) is seen within the hour
 FROZEN_FILE = LANES_DIR / 'FROZEN'     # run with the kit frozen: retool stops log for later and do not wait
 CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears by a merged PR (one key a line)
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
@@ -655,6 +660,16 @@ class Lane:
                     if self.stopped():
                         self.log('STOP seen before %s ran again; lane ends' % key)
                         return
+                    left, reset = codex_left()
+                    if left is not None and left <= SOFT_FLOOR:
+                        self.log('%s: Codex has %.1f%% left (soft stop at %.0f%%, resets_at %s); waiting 30 minutes'
+                                 % (key, left, SOFT_FLOOR, reset))
+                        if probe_due():
+                            probe = dict(step, num=step['num'] + 'p', kind='PROBE', detail='rate-limit probe')
+                            self.codex(probe, 'Reply with the single word OK. Do nothing else.', model_opts('KEY'))
+                            self.log('rate-limit probe run (one an hour across lanes) to catch an early reset')
+                        self.pause_until = time.time() + LIMIT_PAUSE
+                        continue
                     if kind == 'KEY' and not self.draw_key_pictures(course, step['detail'][1:], key):
                         return
                     t0 = time.time()
@@ -748,6 +763,53 @@ def units_green(course):
                        text=True, encoding='utf-8', errors='replace', timeout=900)
     m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+def codex_left():
+    """(percent left in the tightest Codex window, resets_at or None) from the newest rate_limits any Codex session on
+    this PC logged (the lanes' and the app's share one budget); (None, None) when none says. Same reading as
+    scripts/codex-night/unit_lanes.py: a window whose resets_at has passed counts as refilled."""
+    days = sorted((d for d in SESSIONS.glob('*/*/*') if d.is_dir()), reverse=True)[:3]
+    files = sorted((f for d in days for f in d.glob('rollout-*.jsonl')), key=lambda f: f.stat().st_mtime, reverse=True)
+    for f in files[:8]:
+        try:
+            with open(f, 'rb') as h:
+                h.seek(max(0, f.stat().st_size - 4_000_000))
+                tail = h.read().decode('utf-8', 'replace')
+        except OSError:
+            continue
+        i = tail.rfind('"rate_limits":')
+        if i < 0:
+            continue
+        try:
+            rl, _ = json.JSONDecoder().raw_decode(tail[i + len('"rate_limits":'):].lstrip())
+        except ValueError:
+            continue
+        if not isinstance(rl, dict):
+            continue
+        wins = [w for w in (rl.get('primary'), rl.get('secondary')) if isinstance(w, dict) and 'used_percent' in w]
+        fresh = [w for w in wins if not (w.get('resets_at') and float(w['resets_at']) < time.time())]
+        if wins and not fresh:
+            return 100.0, None
+        if fresh:
+            w = max(fresh, key=lambda w: float(w['used_percent']))
+            return round(100 - float(w['used_percent']), 1), w.get('resets_at')
+    return None, None
+
+
+def probe_due():
+    """True for at most one lane an hour: it claims the shared probe file's time."""
+    try:
+        last = float(PROBE_FILE.read_text(encoding='utf-8').strip() or 0)
+    except (OSError, ValueError):
+        last = 0
+    if time.time() - last < PROBE_EVERY:
+        return False
+    try:
+        PROBE_FILE.write_text(str(time.time()), encoding='utf-8')
+    except OSError:
+        return False
+    return True
 
 
 def first_days(steps, step, course, done):

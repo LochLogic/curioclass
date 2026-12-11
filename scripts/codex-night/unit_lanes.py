@@ -374,6 +374,9 @@ class Lane:
             if left is not None and left <= SOFT_FLOOR:
                 self.log('%s: Codex has %.1f%% left (soft stop at %.0f%%, resets_at %s); waiting 30 minutes before '
                          'starting it' % (name, left, SOFT_FLOOR, reset))
+                if cl.probe_due():    # one tiny call an hour across all lanes, so an early or global reset is seen
+                    self.codex(name + '-probe', 'Reply with the single word OK. Do nothing else.', cl.CHECK_MODEL)
+                    self.log('rate-limit probe run (one an hour across lanes) to catch an early reset')
                 end = time.time() + LIMIT_PAUSE
                 while time.time() < end and not self.stopped():
                     time.sleep(60)
