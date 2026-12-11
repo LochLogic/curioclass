@@ -1,49 +1,44 @@
 STATUS: FAIL
 Line: unit physical-education-grades-6-to-8 2
 
-The cold read found a starter plan. Its 11 day rows matched days.csv, but its instructional and assessment fields were largely empty. The unit file now supplies the missing work for section 2.1 and passes the mechanical checker. A fresh rendering still gives the teacher three instructions or facts that contradict the green scope and day rows. The locations marked “original” refer to the starter. Rendered locations identify the field and its source row.
+I read the merged unit 2 plan, including its generated facts, against the frame, scope and sequence, day ledger, progression and PE guidance. Section 2.1 covers the correct 11 days. The day 16 baseline and day 23 repeat use the same landing cue, and all 11 printed day rows match the ledger word for word. The read found five faults in the written plan and four in the generated facts. The five local fixes pass the plan check. The four generated conflicts remain.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| days.csv:25 / rendered s02.md field 4 | FIRM | Retrieval day | The rendered table calls day 24 a retrieval day for g5-fitt, g4-pulse-body, g5-tech and g5-food-drink. Day 24 has an empty retrieves cell. Its note explains why unit 3 retrieves the pulse row on day 25. The scope reserves all of day 24 for response. | Derive current-day retrieval from the retrieves cell. Exclude prior-use explanations and next-unit references. Keep FITT on day 15, the rules review on day 22 and pulse retrieval on day 25. Open. |
-| days.csv:24 / rendered s02.md field 5 | FIRM | Assessment time | The generated direction budgets eight minutes for the items across four codes. Only the knowledge task gets eight minutes. The frame gives six groups about four minutes each for the physical rotation, already 24 minutes. | Limit the generated eight-minute instruction to the knowledge task. Show the separate rotation and the conduct mark carried from day 22. Open. |
-| days.csv:15 / rendered s02.md field 8 | FIRM | Supplies | The rendered field says the columns, notes and goals name no supplies. Every unit day note names tape ladders and activity sort cards. | List those two supplies from the day notes, with the digital tool entry left empty. Open. |
-| s02.md:70, 78 (original) | FIRM | Safety and access | The safety and supplies fields offered no runnable hard-floor or limited-space alternative, injury role, private pulse procedure or source trail for the power-jump watch. | Added surface checks, deferral of unsafe jumps, grounded and seated roles, a weather plan, privacy controls, usable supplies and the named pre-use safety and sensitivity reads. |
-| s02.md:10 (original) | FIRM | Skill progression | The plan did not tell the teacher how to introduce the drills, watch first tries and the baseline, vary the conditions, or withdraw the card before the check. Field 2 omitted the conduct review code. | Added the day 14 hook, watched first tries, the day 16 landing baseline, partner practice, day 22 withdrawal and conduct review, and the unaided day 23 demonstration. |
-| s02.md:43 (original) | FIRM | End-of-unit assessment | Each day 23 item cell was a placeholder. There was no sort to take, stretch task to judge, landing guide or executable schedule for 30. | Wrote the section-owned prompts, ten sort cases, keys, wrong examples and cue guide. Separated the eight-minute written task from six four-minute rotations and the prior conduct observation. |
-| s02.md:52 (original) | FIRM | Daily evidence | No teaching day had a specified exit or a practice task against which to check it. | Supplied the nine-row goal map and one fresh prompt, look-for and two example responses per day in the merged unit file. |
-| s02.md:58, 66 (original) | FIRM | Marking and response | The respond day specified no errors, marking rule or new task for a missed cue. | Added seven distinct errors with repairs, compared each child's two landing marks, and allocated the full day 24 period to response. |
-| s02.md:1, 21 (original) | FIRM | Identity and handoffs | “Unit 2” stood in for the scope title. No written handoff told the teacher what to retrieve or what the mid-year check samples. | Restored “Fitness parts and the warm-up” and placed the incoming cues, later retrieval, mid-year drill and sort, and grade 7 uses. |
-| s02.md:35 (original) | FIRM | Retrieval evidence | The actual day 15 FITT and pulse prompt and the response to a miss were empty. The written field offered no way to retrieve the day 22 safe-space rule. | Supplied a FITT case, a private pulse demonstration, on-the-spot repairs and the day 22 safe-start prompt. |
-| s02.md:74 (original) | FIRM | Family note | Both language versions required by PE field 9 were absent. | Added a short home active break in English and Spanish. |
+| s02.md:22, rendered field 4 lines 52 to 55 | FIRM | Retrieval | The table assigns g5-fitt, g4-pulse-body, g5-tech and g5-food-drink to day 24. Its retrieval cell is empty. The note explains earlier uses and assigns pulse retrieval to unit 3 on day 25. | Render g5-fitt on day 15 and the rules review on day 22 from the retrieval cells. Remove all four day 24 entries. |
+| s02.md:28, rendered field 5 line 65 | FIRM | Check time | The generated instruction puts the check items under one eight-minute limit. The day 23 note gives those minutes to knowledge alone. Thirty individual skill turns at 35 seconds already take 17 minutes 30 seconds. | Label the eight minutes as the whole-class knowledge task. Keep the skill rotation separate and carry the conduct observation from day 22. |
+| s02.md:6, rendered field 2 line 16 | FIRM | Standard coverage | The facts assign the whole of SHAPE.S3.8.7 to this unit. The frame assigns it to unit 1. Unit 2 observes safe conduct in a new setting on day 22 and closes that mark on day 23. | Display SHAPE.S3.8.7 as a conduct review for rules and spacing. Mark only the three unit-owned indicators as whole-standard coverage here. |
+| s02.md:86, rendered field 8 line 130 | FIRM | Supplies | The generated inventory says the ledger names no supplies. Every unit 2 day note names tape ladders and activity sort cards. | List tape ladders and activity sort cards as supplies. Keep the instrument list empty. |
+| s02.md:142 | FIRM | Agility relay | The day 22 goal calls for “an agility relay with no lines.” The written relay passed a signal while everyone stepped in place. No one changed direction. | Give each mover a side-step out, a controlled change of direction, and a return before signaling the next mover. Keep each path clear and the group stepping. |
+| s02.md:134 | FIRM | Short-path practice | The frame requires “one drill per part.” The 64-session route drops day 17's coordination and speed drills and day 20's mixed circuit. Day 14 introduced the aims, while day 16 practiced the other four skill parts. | Try coordinated hand taps with steps and a short straight speed drill under the teacher's eye on retained day 14. |
+| s02.md:37 | FIRM | Drill cue | The day 23 goal asks for “one skill-related drill with its cue and the power jump's soft landing.” Item 1a used the ladder, but the only cue students supplied was for the jump. | Ask for the ladder cue in 1c and keep the observed soft landing in 1b. |
+| s02.md:46 | FIRM | Closure time | The 45-minute check left one minute for the scope's three-minute closure. With the original 24-minute circuit, the required blocks totaled 47 minutes. | Use a 22-minute circuit. Six rotations of 220 seconds each allow five 35-second turns and 45 seconds for moving or rechecking. |
+| s02.md:90 | FIRM | Weather protection | The plan offered water and shade outdoors. The frame requires a water break and sun care outdoors, and the scope calls for a break in warm weather. | Pause for water in warm weather. Outdoors, use a station change for a shaded water break and follow the school's sun protection routine. |
+| s02.md:118 | SOFT | Exit case | Day 22's exit uses the same partner signal and side step as practice. Only the order changes. | Use an unfamiliar signal, such as a pause in a clapped rhythm, to prompt one controlled step into clear space. |
+| s02.md:88 | SOFT | Supply cost | The teacher can see what to use but cannot see the frame's class estimate for tape. | Add the frame's $5 tape estimate alongside the existing-floor-line option. |
 
-Counts: 11 FIRM, 0 SOFT.
+Counts: 9 FIRM, 2 SOFT.
 
-For the layer above: Correct the shared plan-facts rendering against the existing day rows. Field 4 should schedule no retrieval on day 24. Field 5 should say “Eight minutes for knowledge, 24 minutes for the skill rotation. Close the day 22 conduct mark.” Field 8 should list “flat tape ladders, activity sort cards.” The scope and CSV already supply these facts.
+For the layer above: The lead should correct the shared rendered facts for fields 2, 4, 5 and 8. Show the conduct code as review, take retrieval days from the retrieval cells, apply the eight-minute budget only to knowledge, and include the two supplies named in the day notes. The frame, scope, progression and day ledger already give the intended content.
 
-For the layers below: none.
+For the layers below: none
 
 Checked:
 
-- Read s02.md in full and with plan_facts.py, the applicable frame and scope, all unit 2 CSV rows, progression rows and handoffs, and the four named standards. Applied the PE standard, approach, lens and shared unit fields. No band DEFAULTS.md was present.
-- Verified days 14 to 24, school days 22 to 37, one section and the 3/3/3/1/1 day-kind totals. All six printed columns on all 11 day rows match the CSV word for word, including its short-path and safety notes.
-- Traced the baseline on day 16, support withdrawal and conduct on day 22, the check on day 23, and response on day 24. Verified the day 25 handoff, mid-year sampling and short-path practice.
-- Checked item ownership, prior instruction, new cases, keys, examples, no-contact spacing, the required surface, wet-weather and bare-room options, private information, and injury adaptations. Reviewed safety guidance as presented in the course sources. The original hazard guides await the named safety read.
-- Checked the day 23 arithmetic for 30 students: 8 + 5 + 24 + 3 + 1 + 4 = 45 minutes. Five 35-second turns take 175 seconds of a four-minute group rotation, leaving 65 seconds for transitions or another look.
-- Initial unitplan.py diagnostics for s02.md identified writer placeholders, the missing ~SHAPE.S3.8.7 reference, Spanish note and goal map. The final check printed “PASS docs/courses/physical-education-grades-6-to-8/s02.md” and no unit 2 section-file diagnostic. Re-rendering confirmed the three open discrepancies.
+- Unit fields and merged section fields against the PE STANDARD, lens, APPROACH and UNIT-PLAN guidance. No course DEFAULTS.md was present. Compared the three owned rows, the conduct review, their claimed handoffs and the four named standards.
+- Section 2.1, days 14 to 24, school days 22 to 37, kinds, goals, skills, codes, check and retrieval cells, and exact day-list text. Checked the day 25 and 26 handoffs, mid-year sampling on days 49 and 50, health outcome 3, and both shortened-year routes.
+- Teacher-watched first tries, the day 16 baseline, day 22 card withdrawal and conduct watch, private individual growth, the ten sort keys, the movement and stretch prompts, teacher look-fors and contrasting responses, and the full day 24 response.
+- The 45-minute check now totals 8 + 5 + 22 + 3 + 3 + 4. The 35-minute check totals 8 + 3 + 21 + 3. Both schedules allow all 30 individual turns. Reviewed the no-equipment and wet-weather versions, landing clearance, heat, contact, medical limits, privacy and the named safety sources to check before use.
 
 Not checked: section plans, days, items.
 
-The read found 11 FIRM. Fixed in the unit plan and re-checked:
+The read found 9 FIRM. Fixed in the unit plan and re-checked:
 
-1. Fields 8 and 10 and the supports in the merged file now give safety controls, access options and source checks.
-2. Field 2 now teaches and withdraws the cues before the end check.
-3. Field 5 now gives a complete, timed assessment with answers and evidence for each mark.
-4. Field 5 and U3 now pair each teaching day with a fresh exit.
-5. Fields 6 and 7 now connect each missed cue to private marking and a day 24 repair.
-6. The title and field 3 now identify the unit and its handoffs.
-7. Field 4 now gives the actual retrieval prompts and repairs.
-8. Field 9 now gives both family-note versions.
+1. U6, day 22, adds a change of direction to the signal relay in each mover's own space.
+2. U6, day 14, keeps a watched coordination drill and speed drill on both the full and shortened routes.
+3. Field 5, item 1c, now checks the ladder cue while item 1b preserves the landing comparison.
+4. Field 5 gives closure three minutes and fits six groups into 22 minutes.
+5. Field 8 places the warm-weather water break and the outdoor sun protection routine.
 
-unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL.
-<!-- read-hashes {"unit:physical-education-grades-6-to-8:2": {"docs/courses/physical-education-grades-6-to-8/s02.md": "7b70b8cd7cd034bf"}} -->
+unitplan.py check: 0 failures on s02.md. Result after fixes: FAIL. A fresh render still shows the four mechanical conflicts above.
+<!-- read-hashes {"unit:physical-education-grades-6-to-8:2": {"docs/courses/physical-education-grades-6-to-8/s02.md": "d8bf8e72f73d7097"}} -->
