@@ -2741,3 +2741,13 @@ the review's other recommendations as part of the foundation), these win.
   in every subject, not only the core four. The caveats above showed that more understanding is needed before the
   guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
   unit plan" in point 1.
+
+## 2026-12-11: ELD grade 9 narrate step raised (Lemay, Desk card in the project thread)
+
+- **g9-la-narrate** moves from "a scene with one time shift" (flat against grade 8's flashback) to an order of events
+  chosen for one named effect: a scene that holds back or reorders one event to build suspense, with a sentence that
+  names what it does to the reader (RL.9-10.5; ELA e9-rl-structure-time). Reflective "looking back" leaves the LA row
+  (grade 11's target) and stays in the SI recount. Carried into the 9-12 frame (Seams, unit 1, unit 13's retrieval)
+  and scope unit 1 (days 1 to 24); full read of the grade 9 progression plus frame and scope deltas, all PASS
+  (docs/reviews/progressions/stamp-read-eld-g9-narrate-prog-*). g10-la-narrate's "name an effect" wording is left
+  for its own read (later.csv L202).
