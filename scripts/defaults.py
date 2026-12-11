@@ -22,7 +22,11 @@ import subjects  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FRAMES = ROOT / 'data' / 'plans' / 'frames.csv'
 BLIND = ('math-4', 'ela-6')
-SUBJECT = {'math': 'math', 'science': 'science', 'ela': 'English', 'social-studies': 'social studies'}
+SUBJECT = {'math': 'math', 'science': 'science', 'ela': 'English', 'social-studies': 'social studies',
+           # the chain run subjects (2026-12-11): frames.csv subject -> words
+           'library': 'library and research skills', 'computer-science': 'computer science', 'health': 'health',
+           'physical-education': 'physical education', 'sel': 'social and emotional learning',
+           'eld': 'English language development', 'cte': 'career education'}
 
 
 BAND_LABEL = {'k2': 'K2', '35': '35', '68': '68', '912': 'HS'}   # subjects.band_of id -> this file's block names
@@ -31,7 +35,8 @@ BAND_LABEL = {'k2': 'K2', '35': '35', '68': '68', '912': 'HS'}   # subjects.band
 def band(g):
     """frames.csv grade ('K', '1' ... '12') -> block name, through subjects.band_of (data/bands.csv, L128); int()
     still refuses a span such as '6-8', as before."""
-    n = 0 if g == 'K' else int(g)
+    g = g.split('-')[0].strip()        # a band course (k-2, 3-5, 6-8, 9-12) takes its youngest grade's block
+    n = 0 if g.upper() == 'K' else int(g)
     return BAND_LABEL.get(subjects.band_of('k' if n <= 0 else n), 'HS')
 
 
@@ -91,6 +96,34 @@ SUBJ = {
         '**Reading fits the minutes:** about 120 words a minute in class alongside the day\'s other parts; more goes '
         'to a read-aloud or home reading, named. Content notes name what the texts contain, not only the topic.',
     ],
+    'library': [
+        '**Sources are real or labeled invented,** printed or saved as pages; an open search has a stop rule and a '
+        'named fallback page. The skill card is withdrawn before the check (docs/courses/library/APPROACH.md).',
+    ],
+    'computer-science': [
+        '**Every device task has an unplugged or paper path,** and devices, accounts and rooms follow the standard\'s '
+        'rules (docs/courses/computer-science/STANDARD.md); no student shares personal data or makes an account.',
+    ],
+    'health': [
+        '**Sensitive units follow their opt-out and family-note rules;** no talk of weight, size or good and bad foods, '
+        'no scare tactics, and no student discloses (docs/courses/health/STANDARD.md).',
+    ],
+    'physical-education': [
+        '**Safety and space first:** every activity fits the space, equipment and weather the frame names, with a '
+        'low-equipment and a wet-weather version; a new skill is first tried with the teacher watching.',
+    ],
+    'sel': [
+        '**One named skill with its steps;** cases are invented and said to be; no student is asked to share a '
+        'personal struggle, and the disclosure steps hold (docs/courses/sel/STANDARD.md).',
+    ],
+    'eld': [
+        '**One language goal a day** (a language use, its forms and the content it is used on), with the supports the '
+        'band frame names; a student is never scored on content knowledge in place of language.',
+    ],
+    'cte': [
+        '**Real jobs and data are dated and sourced;** an inventory is used for reflection, never to sort a student; '
+        'no student shares family income or status (docs/courses/career-education/STANDARD.md).',
+    ],
     'social-studies': [
         '**Sources are free and checked once for the course** at plan data (status `checked: <date>`); a passage that '
         'cannot be checked is cut. A reserved source is never named before its day.',
@@ -123,7 +156,8 @@ def text(r):
     mins = '%d minutes' % lo if lo == hi else '%d to %d minutes' % (lo, hi)
     cap = 'at most {:,} words of teacher prose (15 a minute of the day)'.format(15 * hi) if lo == hi else \
         'teacher prose at most 15 words a minute of the day\'s own length (%d at %d minutes)' % (15 * hi, hi)
-    student = STUDENT_CAP.get(g) or BAND_CAP[b]
+    g0 = g.split('-')[0].strip().upper()
+    student = STUDENT_CAP.get(g0) or BAND_CAP[b]
     grade = 'Kindergarten' if g == 'K' else 'Grade %s' % g
     generic = r['title'].lower().startswith(('math', 'science', 'english', 'social', 'grade', 'kindergarten'))
     L = ['# %s: what holds every day' % (('%s %s' % (grade, SUBJECT[r['subject']])) if generic else r['title']),

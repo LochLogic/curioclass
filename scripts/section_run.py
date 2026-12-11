@@ -44,16 +44,16 @@ COURSES = {
     'math': ['math-grade-%d' % g for g in range(1, 9)] + ['algebra-i', 'geometry', 'algebra-ii', 'precalculus',
                                                           'statistics', 'calculus'],
 }
-MODELS = {   # stage: (runner, model, effort); Cory 2026-11-26
-    'texts': ('codex', 'gpt-6.2-sol', 'high'),
-    'prep': ('codex', 'gpt-6.2-astra', 'xhigh'),
-    'write': ('codex', 'gpt-6.2-sol', 'high'),
+MODELS = {   # stage: (runner, model, effort); Cory 2026-11-26; Codex stages follow codex_lane (gpt-6.3-astra, 2026-12-11)
+    'texts': ('codex', *cl.WRITE_MODEL),
+    'prep': ('codex', *cl.CHECK_MODEL),
+    'write': ('codex', *cl.WRITE_MODEL),
     'refine': ('claude', 'claude-opus-5-5', 'high'),
-    'crefine': ('codex', 'gpt-6.2-astra', 'xhigh'),
+    'crefine': ('codex', *cl.CHECK_MODEL),
     'claude': ('claude', 'claude-opus-5-5', 'high'),
-    'sweep': ('codex', 'gpt-6.2-sol', 'high'),
-    'texts2': ('codex', 'gpt-6.2-sol', 'high'),
-    'data': ('codex', 'gpt-6.2-sol', 'high'),
+    'sweep': ('codex', *cl.WRITE_MODEL),
+    'texts2': ('codex', *cl.WRITE_MODEL),
+    'data': ('codex', *cl.WRITE_MODEL),
 }
 OPEN_TEXT = ('to write', 'to choose', 'to confirm', 'to decide')
 CLAUDE_TOOLS = ','.join(['Read', 'Edit', 'Write', 'Glob', 'Grep', 'Bash(python:*)', 'Bash(python -X utf8:*)',

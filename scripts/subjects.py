@@ -31,6 +31,18 @@ CORE = ('ela', 'social-studies', 'math', 'science')
 PREFIX = {'ela': 'english-language-arts', 'social-studies': 'social-studies', 'math': 'math', 'science': 'science'}
 WORDS = {'ela': 'English language arts', 'social-studies': 'social studies', 'math': 'math', 'science': 'science'}
 
+# Course-run subjects outside the core four (2026-12-11, the Codex waterfall run): the course-list.csv subjects of the
+# generic chain families, whose sections and days run by the same kit (coursegen.py) and ledger (ledger.py). The id is
+# the course-list subject (health and physical education share health-pe); frames.csv names the profile subject.
+CHAIN_RUN = ('library', 'computer-science', 'health-pe', 'sel', 'eld', 'cte')
+SECTION_SUBJECTS = CORE + CHAIN_RUN
+PREFIX.update({'library': 'library-and-research-skills', 'computer-science': 'computer-science', 'health-pe': '',
+               'sel': 'social-and-emotional-learning', 'eld': 'english-language-development', 'cte': 'career-'})
+WORDS.update({'library': 'library and research skills', 'computer-science': 'computer science',
+              'health-pe': 'health and physical education', 'sel': 'social and emotional learning',
+              'eld': 'English language development', 'cte': 'career education'})
+FAMILY_OF = {'health': 'health-pe', 'physical-education': 'health-pe'}   # frames.csv subject -> course-list subject
+
 
 def progression_file(subject):
     return ROOT / 'data' / 'progressions' / ('%s.csv' % subject)
@@ -46,7 +58,7 @@ def ladders(subjects=CORE):
     out = {s: [] for s in subjects}
     with open(PLANS / 'course-list.csv', encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f):
-            if r['subject'] in out and r['status'] != 'shelved':
+            if r['subject'] in out and r['status'] != 'shelved' and not r['status'].startswith('folded'):
                 out[r['subject']].append(r['id'])
     return out
 

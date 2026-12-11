@@ -48,6 +48,32 @@ SUBJECTS = [('ela', 'English Language Arts', 'ela'), ('math', 'Math', 'math'), (
 SUBJECT_LABEL = {s: l for s, l, _ in SUBJECTS}
 SUBJECT_COLOR = {s: c for s, _, c in SUBJECTS}
 GRADE_ORDER = ['K'] + [str(i) for i in range(1, 13)]
+# Every subject with frames (data/plans/frames.csv), for the Front Office's whole-curriculum view (2026-12-11, Lemay:
+# lay every subject out, empty blocks and all). The public course pages still use SUBJECTS, the core four.
+ALL_SUBJECTS = SUBJECTS + [('arts', 'Arts and Music', 'arts'), ('health', 'Health', 'health'),
+                           ('physical-education', 'Physical Education', 'lang'),
+                           ('computer-science', 'Computer Science', 'cs'),
+                           ('library', 'Library and Research Skills', 'library'),
+                           ('sel', 'Social and Emotional Learning', 'sel'),
+                           ('eld', 'English Language Development', 'eld'),
+                           ('cte', 'Career and Technical Education', 'cte')]
+ALL_LABEL = {s: l for s, l, _ in ALL_SUBJECTS}
+ALL_COLOR = {s: c for s, _, c in ALL_SUBJECTS}
+
+
+def grade_key(g):
+    """Sort key for a grade or a band ('K', '3', 'k-2', '9-12'): its first grade, a band after a single grade."""
+    first = (g or 'K').split('-')[0].upper()
+    return (GRADE_ORDER.index(first) if first in GRADE_ORDER else 99, '-' in (g or ''))
+
+
+def band_grades(g):
+    """The grades a course covers: ['3'] for '3', ['K', '1', '2'] for 'k-2'."""
+    if '-' not in (g or ''):
+        return [g.upper() if g else 'K']
+    a, b = [x.upper() for x in g.split('-', 1)]
+    i, j = GRADE_ORDER.index(a), GRADE_ORDER.index(b)
+    return GRADE_ORDER[i:j + 1]
 WORDS = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
 # How to read a standards code, said once under each unit's Standards list (the teacher read of 2026-11-14). The
 # standards documents are not named on a page; the codes are what a school's own documents use.
@@ -262,6 +288,9 @@ def public(text, column):
 
 
 def grade_name(g):
+    if '-' in (g or ''):
+        a, b = g.upper().split('-', 1)
+        return 'Grades %s to %s' % (a, b)
     return 'Kindergarten' if g == 'K' else 'Grade %s' % g
 
 
@@ -315,14 +344,16 @@ def known_standards():
     return out
 
 
-def load():
-    """Every core course, in subject then grade order, with its units, checks and neighbours."""
+def load(every=False):
+    """Every core course, in subject then grade order, with its units, checks and neighbours. every=True: every
+    subject with frames, band courses ('k-2') included (the Front Office)."""
+    labels, colors, subs = (ALL_LABEL, ALL_COLOR, ALL_SUBJECTS) if every else (SUBJECT_LABEL, SUBJECT_COLOR, SUBJECTS)
     rows = list(csv.DictReader(open(frame.FRAMES_CSV, encoding='utf-8')))
     stds = known_standards()
     courses = []
     for r in rows:
         slug = r['course']
-        if r['subject'] not in SUBJECT_LABEL:
+        if r['subject'] not in labels:
             continue   # the after-core frames (2026-11-25): their course pages come with their course runs (COURSE-RUN)
         f = frame.parse(slug)
         cal = frame.calendar(slug) or []
@@ -377,19 +408,22 @@ def load():
                     u['checks'].append(item)
         base = plain(frame.bullet(frame.section(f['text'], 'The course in brief'), 'Base text'))
         courses.append(dict(slug=slug, title=plain(r['title']), subject=r['subject'], grade=r['grade'],
-                            subject_label=SUBJECT_LABEL[r['subject']], color=SUBJECT_COLOR[r['subject']],
+                            subject_label=labels[r['subject']], color=colors[r['subject']],
                             units=units, checks=checks, year=year, days=int(r['days']), n_units=int(r['units']),
-                            minutes=(int(r['minutes_min']), int(r['minutes_max'])), per_week=int(r['per_week']),
+                            minutes=(int(r['minutes_min']), int(r['minutes_max'])), per_week=float(r['per_week']) if '.' in r['per_week'] else int(r['per_week']),
                             weeks=int(r['weeks']), term=r['term'], adapted=not re.match(r'None\b', base),
                             url='/courses/%s/' % slug, placed=bool(cal), shown=slug in SHOWN_COURSES))
     order = {g: i for i, g in enumerate(GRADE_ORDER)}
-    courses.sort(key=lambda c: ([s for s, _, _ in SUBJECTS].index(c['subject']), order[c['grade']], c['term'] != 'year',
+    if every:
+        order = {c['grade']: grade_key(c['grade']) for c in courses}
+    courses.sort(key=lambda c: ([s for s, _, _ in subs].index(c['subject']), order[c['grade']], c['term'] != 'year',
                                 c['term'] == 'spring', c['slug']))
     by_subject = defaultdict(list)
+    line = lambda c: c['slug'].split('-grades-')[0] if c['subject'] == 'arts' else c['subject']   # an arts form
     for c in courses:
-        by_subject[c['subject']].append(c)
+        by_subject[line(c)].append(c)
     for c in courses:
-        same = by_subject[c['subject']]
+        same = by_subject[line(c)]
         lower = [x for x in same if order[x['grade']] < order[c['grade']]]
         higher = [x for x in same if order[x['grade']] > order[c['grade']]]
         c['before'] = [x for x in lower if x['grade'] == lower[-1]['grade']] if lower else []
@@ -401,6 +435,9 @@ def load():
 
 
 def lede(c):
+    if c['subject'] not in SUBJECT_LABEL:      # an after-core course (Front Office only): its own title says it all
+        return '%s: %d units over %d days, from "%s" to "%s".' % (
+            c['title'], c['n_units'], c['days'], c['units'][0]['title'], c['units'][-1]['title'])
     subj = 'English language arts' if c['subject'] == 'ela' else c['subject_label'].lower()
     return '%s %s: %d units over %d days, from "%s" to "%s".' % (
         grade_name(c['grade']), subj, c['n_units'], c['days'], c['units'][0]['title'], c['units'][-1]['title'])
@@ -411,7 +448,7 @@ def shape(c):
     mins = '%d to %d minutes' % (lo, hi) if lo != hi else '%d minutes' % lo
     term = {'year': 'the whole school year' if c['weeks'] >= 32 else 'weeks 1 to %d of the school year' % c['weeks'],
             'fall': 'the fall half of the year', 'spring': 'the spring half of the year'}
-    pw = 'every school day' if c['per_week'] == 5 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
+    pw = 'every school day' if c['per_week'] == 5 else 'every other week' if c['per_week'] == 0.5 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
     return dict(minutes=mins, per_week=pw, days=c['days'], weeks=c['weeks'], term=term[c['term']])
 
 
