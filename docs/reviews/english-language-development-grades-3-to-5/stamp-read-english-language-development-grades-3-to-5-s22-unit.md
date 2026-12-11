@@ -1,51 +1,40 @@
 STATUS: FAIL
 Line: unit english-language-development-grades-3-to-5 22
 
-I read the complete Unit 22 plan, its generated facts, the grade 5 frame and scope entries, all 17 ledger rows, the relevant progression handoffs and the three named standards. As found, this was a starter with a correct day list and no usable checks. Seven hard faults were repaired in the unit plan. One remains in the generated facts: field 2 assigns assessment of SI Explain to Unit 22, although the frame assigns that standard to grade 4 Unit 13 and neither Unit 22 check day lists it. Locations below refer to the plan as found unless marked “rendered.”
+I read *Decimals at work* in full, including its generated facts, against the frame, scope and sequence, 17 day rows, ELD progression and unit-plan requirements. Three hard faults were present. The sign-tie task and peer revision now match their day goals. One contradiction remains in the generated standards field. It tells the teacher that unit 22 owns and assesses SI Explain, which the frame assigns to grade 4 unit 13.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| s22.md:16 (rendered, field 2) | FIRM | Standard ownership | The generated line says SI Explain is “owned and assessed in this unit on its unmarked days.” Days 413 and 419 teach or practice it. Days 423 and 424 assess mathematics Explain. | Correct the generated ownership line to “Carried from grade 4 Unit 13. Practiced here on days 413 and 419.” The written plan now gives that allocation. The generated assertion persists. |
-| s22.md:45 | FIRM | End-of-unit evidence | All three item cells and the teacher's key were blank. Students could neither take the assessment nor show the goal at any entry point. | Supply the new reordered solution, individual talk and independent writing tasks, with answers, error letters, entry-point look-fors, sample responses and accommodations. |
-| s22.md:36 | FIRM | Retrieval | The ten-minute slot contained no prompt, and the facts table named only g4-ma-explain. The scope and the ledger's retrieves cell require g4-si-explain as well. | Ask for a partial-products explanation and the reason for changing a plan on a fraction problem. Give the teacher a model and retry for each miss within day 410. |
-| s22.md:11 | FIRM | Language instruction | The title and field 2 did not identify the host problem or supply the model, language sequence, entry points or withdrawal days. Students were asked to explain independently on day 418. | Restore the frame title and hosts. Start with a familiar fraction, open decimal work on day 411, model and jointly build the form, then withdraw each support on its named day. |
-| s22.md:57 | FIRM | Daily evidence | The goal map was a writer instruction. None of the 14 teaching days specified how to elicit the day's language on a fresh case. | Supply the goal, exit kind, distinct practice and exit shapes for days 409 to 422, with a case, one ask and two sample responses per day. |
-| s22.md:63 | FIRM | Marking and response | An empty error register and no marking or response schedule left the teacher without a way to hear 30 students or group the next day's repairs. | Map three errors to distinct repairs, allocate 15 individual talk turns per check day, and budget marking outside class and response on day 425. |
-| s22.md:22 | FIRM | Handoffs | Field 3 left the grade 4 links, their transfer to grade 6 and the return on the grade 5 year-end check unwritten. | State what Units 13 and 15 hand on, name the two grade 6 uses, place the return after Unit 24 on days 458 to 460, and give the host teacher the two-line note. |
-| s22.md:75 | FIRM | Access, family communication and sources | Fields 8 to 10 had no usable print or access plan, English or Spanish family message, or record of the host and original materials. | Supply the print materials and learner supports, write both family notes including the two decimal conventions, and identify the original texts, source limits and sensitivity and Spanish reads. |
-| s22.md:7 | SOFT | Section length | The starter called for a possible break in the 17-day section but did not propose one. | Record a possible break after day 417. Keep section 22.1 as the owner of all three items under the existing ledger. |
+| s22.md:9 (rendered field 2, line 16) | FIRM | Standard ownership | The generated SI Explain entry says “owned and assessed in this unit on its unmarked days.” The progression marks the standard as carried, the frame assigns it to grade 4 unit 13, and neither unit 22 assessment day lists it. | Render “Practiced on days 413 and 419. Grade 4 unit 13 owns this standard.” Keep the two mathematics standards as the unit assessment codes. |
+| s22.md:51 | FIRM | Interpretive assessment | The original sign-tie strips described four operations without showing a single worked quantity. A student could put the directions in order without ever reading the worked solution required on day 423. | Put the worked results on the existing four strips and retain one displaced step and the H M K T key. |
+| s22.md:118 | FIRM | Peer revision | Day 421 calls for partners to read each other's pieces and each writer to change a sentence. The exit supplied “Subtract 0.19” for everyone to rewrite regardless of what they wrote or heard from a partner. | Have each writer draft a step on the fresh streamer case, exchange feedback and revise their own sentence. |
+| s22.md:33 (rendered field 4, line 62) | SOFT | Retrieval display | The generated table shows only the mathematics retrieval on day 410. The written plan gives both tasks, as the scope and the ledger require. | Show both skills in the generated table, including g4-si-explain from the day 410 retrieves cell. |
+| s22.md:107 | SOFT | Daily exit | A student can place the slash before “because” on day 410 without understanding why the fraction step fits. The teaching task does take the method apart. | On the exit, ask the student to say in their own words why the chalk line was halved. |
 
-Counts: 8 FIRM, 1 SOFT.
+Counts: 3 FIRM, 2 SOFT.
 
-For the layer above: The frame, scope and progression already agree on SI ownership. In scripts/unit_skeleton.py, have the ELD ownership note use the frame's owned-standards cell and the progression's owner grade. A code on an unassessed teaching day cannot establish ownership. For Unit 22 the generated note must identify grade 4 Unit 13 as owner and days 413 and 419 as practice. Keep the ledger's two end-of-unit days and their mathematics codes. The proposed section break after 417 is optional.
+For the layer above: Correct the shared facts display so field 2 identifies SI Explain as carried from grade 4 unit 13 and field 4 lists both day 410 retrievals. The frame, scope, progression and day rows already agree.
 
-For the layers below: none. The checker printed no Unit 22 section-file lines.
+For the layers below: none.
 
-Late leans
+Late leans:
 
-- (d) g5-ma-explain → math:m5-decimal-operations stands as written. ELD uses the already-taught Unit 4 fraction problems on grade 5 days 89 and 90. The first decimal model is on grade 5 day 91, when math Unit 7 begins.
+- (d) Stands as written. For g5-ma-explain, days 409 and 410 use fraction problems from math unit 4, taught on grade 5 days 42 to 54. Decimal operations begin on ELD day 411, grade 5 day 91, when math unit 7 opens.
 
 Checked:
 
-- Compared the six printed day-list columns word for word against all 17 CSV rows. Checked section, skills, assessed codes, retrieval, school-year and band-day numbering against the frame and scope.
-- Checked the ELD rubric, lens, approach, unit fields and read rules. The course has no DEFAULTS.md. Verified the named standards and the grade 4 to grade 5 to grade 6 handoffs.
-- Traced instruction to the audience change, independent use and assessment. Verified SI withdrawal after day 352, mathematics withdrawal after day 414 for levels 5 and 6, day 420 for levels 3 and 4, and removal of clozes before the check for levels 1 and 2.
-- Solved the three assessment cases. The sign-tie order is H M K T (0.46 m per tie), the clay available is 1.15 kg, and each bottle gets 0.30 L. The cards supply the arithmetic and the expressive answers must supply the reasons. Checked the exit tickets, error keys, read-alouds, paper access and voluntary home-language use.
-- Checked 15 turns × 72 seconds = 18 minutes on each day. Day 423 totals 4 + 6 + 18 + 2 = 30 minutes. Day 424 totals 3 + 25 + 2 = 30, with the last 15 turns during writing. Day 425 totals 3 + 18 + 6 + 3 = 30.
-- Initial unitplan.py check reported the TODO(writer) groups at rendered lines 11, 27, 28, 29, 30 and 33 (18 further lines summarized), the missing Spanish note at rendered line 124, and the missing goal map. The final run printed PASS for s22.md.
+- Compared all six printed cells in every day-list row with days.csv. All 17 rows match word for word. Section 22.1 owns the three items. Day 410 retrieves both grade 4 skills, days 423 and 424 assess, and day 425 responds. The mid-year and year-end checks and grade 6 handoffs match the layers above.
+- Checked all three named standard codes, the two grade 5 skills and their incoming and outgoing rows. Traced the model, shared construction, independent explanation, change of audience, self-check and frame withdrawals across the three entry points.
+- Read each retrieval, exit, assessment prompt, key and teacher sample. The sign ties measure 0.46 meter each, the clay available is 1.15 kilograms, and each bottle gets 0.30 liter. Checked accommodations, home-language use, school-based prompts, the bilingual family note, source attributions and the ten ELD unit fields. The course has no DEFAULTS.md.
+- Day 423 uses 4 + 6 + 18 + 2 = 30 minutes. Fifteen talk turns at 72 seconds each take 18 minutes. The remaining 15 fit inside day 424's 25-minute writing block, leaving each speaker more than 23 minutes for writing. Day 425 uses 3 + 18 + 6 + 3 = 30 minutes.
 
 Not checked: section plans, days, items.
 
-The read found 8 FIRM. Fixed in the unit plan and re-checked:
+The read found 3 FIRM. Fixed in the unit plan and re-checked:
 
-1. Field 5 now supplies the three assessment tasks, entry-point keys and access arrangements.
-2. Field 4 now retrieves both grade 4 rows on day 410.
-3. The header and field 2 now name the hosts and teach the language through independent use.
-4. Field 5 now maps and keys all 14 teaching-day exits.
-5. Fields 6 and 7 now connect errors to repairs, individual talk turns and a timed response.
-6. Field 3 now identifies both handoffs, the year-end return and the host-teacher note.
-7. Fields 8 to 10 now supply paper access, learner supports, both family notes and source and sensitivity notes.
+1. Field 5, lines 51 to 54. The sign-tie strips now show 315 cm on the spool, 276 cm available, 46 cm per tie and 0.46 m per tie. Moving K after M restores the worked method.
+2. Field 5, lines 99 and 118. The goal map and exit now use partner feedback on the writer's own streamer directions.
 
-unitplan.py check: 0 failures on s22.md. Result after fixes: FAIL. The rendered field 2 ownership claim still conflicts with the frame.
+unitplan.py check: 0 failures on s22.md. Result after fixes: FAIL. The generated field 2 still assigns SI Explain to this unit for assessment.
 
-<!-- read-hashes {"unit:english-language-development-grades-3-to-5:22": {"docs/courses/english-language-development-grades-3-to-5/s22.md": "1ec5431457b6837b"}} -->
+<!-- read-hashes {"unit:english-language-development-grades-3-to-5:22": {"docs/courses/english-language-development-grades-3-to-5/s22.md": "09f363fda1e4c6a8"}} -->
