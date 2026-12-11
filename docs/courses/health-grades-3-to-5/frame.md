@@ -74,7 +74,7 @@ Course `health-grades-3-to-5` (catalog id `health-3-5`), grades 3, 4 and 5, one 
   a good choice for this character and why, scored on whether the reason uses a unit fact, never on which choice;
   APPROACH.md). In units that teach a spoken step (4, 10, 12, 18), the spoken step is heard from every student across
   the unit's last two days on a class record sheet, a third of the class on the second-to-last day and the rest on
-  the check day while others write; the unit plan sets the record as two or three short pair stations the teacher
+  the check day while others write (in unit 18, half the class on day 78 and the other half on day 79, as its row, scope and days.csv set); the unit plan sets the record as two or three short pair stations the teacher
   moves between, not one student at a time to the teacher. Never a fact-recall test; no score on a day a topic is first taught. Twice a unit
   the student rates their own use of the steps on a self-check card and names one next step (bar criterion 8). The
   teacher marks met, partly or not yet. Where an owned indicator asks the student to do something, the evidence
