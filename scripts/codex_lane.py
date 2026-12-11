@@ -57,6 +57,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+KIT = ROOT / 'docs' / 'pipeline' / 'kit'
 LANES_DIR = ROOT / 'build' / 'lanes'
 GITLOCK = LANES_DIR / 'git.lock'
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -164,6 +165,7 @@ class Lane:
         self.dir = LANES_DIR / subj
         self.dir.mkdir(parents=True, exist_ok=True)
         self.pause_until = 0.0
+        self.skip_key = set()
 
     # ------------------------------------------------------------ state
     def log(self, line):
@@ -415,6 +417,8 @@ class Lane:
             code, out = self.py(m.group(1), *m.group(2).split()) if m else (1, 'no command in the line')
             self.log('%s skeletons: exit %d %s' % (step['course'], code, out.strip().splitlines()[-1:] if out.strip() else ''))
             return code == 0, out
+        if d.startswith('KEYPREP '):
+            return self.key_prep(step)
         if d.startswith('MERGE texts-out/'):
             n = merge_texts(step['course'], '-new.csv' in d)
             code, out = self.py('scripts/section_skeleton.py', step['course'], 'all')
@@ -422,6 +426,37 @@ class Lane:
             return True, ''
         code, out, new = self.gate(step['course'])
         self.log('%s lead gate check (%s): exit %d, %d new line(s)' % (step['course'], d[:60], code, len(new)))
+        return True, out
+
+    def key_prep(self, step):
+        """Keys after days (Lemay 2026-12-11): build the unit's key pages and run the blind-read prep checks. On a
+        failure one Codex prep-fix job (kit/keyprep-fix.txt) fixes the pages, then the checks run again. Still failing:
+        the step is noted as failed and the unit's Codex key read is skipped (the cloud key loop starts from the prep)."""
+        course, unit = step['course'], step['detail'].split()[2][1:].rstrip(':')
+
+        def checks():
+            outs, bad = [], False
+            for args in (('scripts/keypages.py', 'build', course), ('scripts/printday.py', 'check', course, unit),
+                         ('scripts/keyprep.py', 'check', course, unit)):
+                code, out = self.py(*args)
+                bad = bad or (code != 0 and args[1] == 'check')
+                outs.append('$ python -X utf8 %s\n(exit %d)\n%s' % (' '.join(args), code, out.strip()[-3000:]))
+            return bad, '\n\n'.join(outs)
+        bad, out = checks()
+        if bad:
+            text = (KIT / 'keyprep-fix.txt').read_text(encoding='utf-8').replace('{COURSE}', course) \
+                .replace('{UNIT}', unit).replace('{CHECKS}', out)
+            self.log('%s u%s: key prep checks fail; one Codex prep-fix job' % (course, unit))
+            fix = dict(step, kind='PLAN-FIX', num=step['num'] + 'f', detail='keyprep fix u%s' % unit)
+            before, t0 = dict(porcelain()), time.time()
+            job = self.codex(fix, text, model_opts('PLAN-FIX'))
+            self.commit(course, 'key prep fix %s u%s' % (course, unit), before)
+            self.usage_row(fix, 'limit' if job['limit'] else ('ok' if job['last'].strip() else 'failed'), t0, job, '')
+            bad, out = checks()
+        self.commit(course, 'key pages %s u%s' % (course, unit), {})
+        if bad:
+            self.skip_key.add((course, unit))
+            self.log('%s u%s: key prep still fails; its Codex key read is skipped, left for the key loop' % (course, unit))
         return True, out
 
     def only(self):
@@ -450,6 +485,9 @@ class Lane:
                     self.log('still no queue for %s; lane ends' % course)
                     return
             grade_new = grade_days = 0
+            # keys after days (a KEYPREP line in the queue): days never wait for a key pass, and the Codex key read
+            # is a contributor read the lane does not wait on; Claude's key loop in the cloud turns the unit green
+            after = any(s['kind'] == 'LEAD' and s['detail'].startswith('KEYPREP ') for s in steps)
             for step in steps:
                 key = '%s:%s' % (course, step['num'])
                 if key in self.done():
@@ -469,6 +507,12 @@ class Lane:
                         continue
                     if course == LANES[self.subj][-1] and not self.wait_for_lead(key, step['detail']):
                         return
+                    self.mark(key)
+                    continue
+                if kind == 'LEAD' and step['detail'].startswith('KEY CHECK') and after:
+                    left = unpassed(course, check_units(step['detail']))
+                    self.log('%s: KEY CHECK not waited on (keys after days; the cloud key loop greens): %s'
+                             % (course, '; '.join(left)[:300] or 'every unit passes'))
                     self.mark(key)
                     continue
                 if kind == 'LEAD' and step['detail'].startswith('KEY CHECK'):
@@ -507,11 +551,15 @@ class Lane:
                     if not self.wait_for_lead(key, 'unknown job kind %s' % kind):
                         return
                     continue
+                if kind == 'KEY' and (course, step['detail'][1:]) in getattr(self, 'skip_key', ()):
+                    self.log('%s: key prep failed for unit %s; Codex key read skipped' % (key, step['detail'][1:]))
+                    self.mark(key)
+                    continue
                 if kind == 'KEY' and not unpassed(course, [step['detail'][1:]]):
                     self.log('%s: unit %s already passes; key job skipped' % (key, step['detail'][1:]))
                     self.mark(key)
                     continue
-                if kind == 'DAY' and first_days(steps, step, course, self.done()) \
+                if kind == 'DAY' and not after and first_days(steps, step, course, self.done()) \
                         and not self.wait_for_pass(course, [day_unit(step)]):
                     return
                 if step['gate']:
@@ -584,7 +632,7 @@ class Lane:
                                                     ', %d new gate lines left' % newn if newn else '',
                                                     ', commit ' + sha if sha else ''))
                 self.mark(key)
-                if kind == 'KEY' and not self.wait_for_pass(course, [step['detail'][1:]]):
+                if kind == 'KEY' and not after and not self.wait_for_pass(course, [step['detail'][1:]]):
                     return
                 fails = 0 if result == 'ok' else fails + 1
                 if fails >= MAX_FAILS:

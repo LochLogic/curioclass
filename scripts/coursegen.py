@@ -7,10 +7,10 @@
                                         [--scope <text>] [--tag <word>]
 
 <subject> is ela, social-studies, math or science. Courses are given in grade order. Per course the queue is, in
-COURSE-RUN order: section plans unit by unit, a fresh plan read, one plan fix, then per unit plan data, the answer-key
-read and the days (4 to 6 days a job, each job preceded by its ledger gate line, course-level check days in day
+COURSE-RUN order: section plans unit by unit, a fresh plan read, one plan fix, then per unit plan data, the days
+and then the unit's key prep and answer-key read (keys after days, Lemay 2026-12-11) (4 to 6 days a job, each job preceded by its ledger gate line, course-level check days in day
 order), then the grade sample (two readers), the cleanup, the key read of the course check items, a key check of every
-unit, and a retool stop. A unit's first day job waits for its recorded key-read pass (scripts/keyread.py). With --probe, the first course's unit 1
+unit, and a retool stop. Days no longer wait for a key pass: the key read runs on the printed day pages. With --probe, the first course's unit 1
 runs all the way through days before the other units' section plans, then a probe retool stop. After the last grade:
 the cross-grade continuity read and one fix job per grade (from the second on). Writes one job file per job, numbered,
 plus queue.txt (one line per job; GATE and LEAD lines are for the lead). Every job file starts with the KIT-VERSION
@@ -237,7 +237,13 @@ def gen_course(q, course, rows, secs, opts, probe):
             q.job('data', course, 'u%d%s' % (u, 'ab'[i] if len(hs) > 1 else ''), 'data',
                   {'UNIT': str(u), 'UU': uu, 'SECTIONS': names, 'FIRST': str(min(ds)), 'LAST': str(max(ds)),
                    'UNITLEVEL': ul, 'ENDITEMS': end})
-        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': uu})
+
+    def key_after_days(u):
+        # Lemay 2026-12-11: a unit's key read comes after its days, on the printed day pages (the Dec 8 key loop),
+        # preceded by the runner's key prep (keypages build, printday and keyprep checks, a Codex prep fix if needed)
+        q.lead('lead', course, 'KEYPREP %s u%d: python -X utf8 scripts/keypages.py build %s; scripts/printday.py check '
+               '%s %d; scripts/keyprep.py check %s %d' % (course, u, course, course, u, course, u))
+        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': '%02d' % u})
 
     def prev_text(first, ds):
         prev = max([d for d in allrows if d < first], default=None)
@@ -258,7 +264,9 @@ def gen_course(q, course, rows, secs, opts, probe):
     for r in runs(checks, opts.day_max):
         events.append((r[0], 'checks', None, r))
     events.sort(key=lambda e: e[0])
+    events_all = list(events)
     prepared = set()
+    last_event = {e[2]: i for i, e in enumerate(events) if e[1] == 'unit'}
 
     def emit_event(e):
         _, kind, u, b = e
@@ -273,6 +281,8 @@ def gen_course(q, course, rows, secs, opts, probe):
             q.job('day', course, '+'.join(s for s, _ in b), 'day',
                   {'UNIT': str(u), 'UU': uu, 'FIRST': str(ds[0]), 'LAST': str(ds[-1]), 'SECTIONTEXT': st,
                    'PREVDAY': prev_text(ds[0], ds)}, gate=(ds[0], ds[-1]))
+            if e is events_all[last_event[u]]:
+                key_after_days(u)
         else:
             q.job('checks', course, 'days-%d-%d' % (b[0], b[-1]), 'checks',
                   {'CHECKDAYS': ', '.join(map(str, b)), 'FIRST': str(b[0]), 'LAST': str(b[-1])}, gate=(b[0], b[-1]))

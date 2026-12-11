@@ -180,9 +180,11 @@ def queue_order(subj, course):
         for i, r in enumerate(rows):
             at.setdefault((r[1], r[3]), i)
         units = sorted({r[3].split('.')[0] for r in rows if r[1] == 'DAY'}, key=int)
-        early = [u for u in units if at[('KEY', 'u' + u)] > min(i for i, r in enumerate(rows)
-                                                              if r[1] == 'DAY' and r[3].split('.')[0] == u)]
-        ok('%s: each unit\'s key job comes before its days' % course, units and not early, early)
+        late = [u for u in units if at[('KEY', 'u' + u)] < max(i for i, r in enumerate(rows)
+                                                             if r[1] == 'DAY' and r[3].split('.')[0] == u)]
+        ok('%s: each unit\'s key job comes after its days (Lemay 2026-12-11)' % course, units and not late, late)
+        prep = [u for u in units if rows[at[('KEY', 'u' + u)] - 1][3].split(':')[0] != 'KEYPREP %s u%s' % (course, u)]
+        ok('%s: each unit\'s key job follows its KEYPREP line' % course, not prep, prep)
         check = [i for i, r in enumerate(rows) if r[1] == 'LEAD' and r[3].startswith('KEY CHECK')]
         ok('%s: one KEY CHECK, after cleanup and before the retool stop' % course, len(check) == 1
            and [r[1] for r in rows].index('CLEANUP') < check[0] < [r[1] for r in rows].index('RETOOL'), check)

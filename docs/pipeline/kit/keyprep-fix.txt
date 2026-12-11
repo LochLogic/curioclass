@@ -1,0 +1,18 @@
+You fix the key-read prep faults of unit {UNIT} of {COURSE} in the Curio Class repository, S:\CurioClass (Windows; use
+POSIX paths like /s/CurioClass in Git Bash, or PowerShell; `python -X utf8`). The unit's days are written. Before a
+blind reader solves its check items, every item must print on a page its own day hands out, one per child where the
+child marks it, and the pages must show a child what a child sees (docs/COURSE-RUN.md stage 5, key loop step 1;
+docs/reviews/key-read-efficiency.md). The runner ran these checks and they failed:
+
+{CHECKS}
+
+Read AGENTS.md first, then each failing line's page and item row. Fix the pages and data so each check passes for the
+right reason:
+- Edit only this course's pages (courses/{COURSE}/), plans (docs/courses/{COURSE}/) and data (data/plans/{COURSE}/).
+- Fix where the page is wrong: put the item on its own day's page, give the sheet per child, add the missing print or
+  material line. Never change what an item tests or scores, never change a key or a wrong answer, and never align a
+  goal down. A fault that needs that is listed in your last message for the lead, not fixed.
+- Never run keyread.py, gate.py or git. When you are done, run `python -X utf8 scripts/printday.py check {COURSE} {UNIT}`
+  and `python -X utf8 scripts/keyprep.py check {COURSE} {UNIT}` once each.
+
+Last message: each failing line, what you changed (file and line), and anything left for the lead.
