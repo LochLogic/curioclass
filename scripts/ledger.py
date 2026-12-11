@@ -80,7 +80,7 @@ KINDS = ('term', 'notation', 'model', 'case', 'investigation', 'material', 'rout
 sys.path.insert(0, str(ROOT / 'scripts'))
 import subjects  # noqa: E402  one home for subject ids and ladders (consolidation 4.H)
 
-LEDGER_SUBJECTS = subjects.CORE
+LEDGER_SUBJECTS = subjects.SECTION_SUBJECTS   # the core four and, since 2026-12-11, the chain run subjects
 LADDER = subjects.ladders(LEDGER_SUBJECTS)   # each subject's courses in teaching order, from course-list.csv
 
 

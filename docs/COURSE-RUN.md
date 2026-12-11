@@ -119,8 +119,9 @@ time: a grade's section plans, then its days, then a retool, then the next grade
   6. At the end, re-green the unit and section plans the fixes touched, once, by delta reads (`stamp.py line "delta
      <node>"`), not after every round.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
-- **Days wait:** a unit's first day job starts only after the unit's recorded pass. scripts/codex_lane.py
-  holds the lane until then, and `done` cannot skip it.
+- **Keys after days** (Lemay, 2026-12-11; kit 18): a unit's key read runs after its days, on the printed day pages,
+  after the KEYPREP step. Days do not wait for a key pass; a Codex key read is a contributor read, and Claude's key
+  loop turns the unit green. Queues made before kit 18 keep the old order (key read first; days wait for its pass).
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
   2026-11-30 rest on their older reports. A failure in a gate's baseline is known, not fixed.

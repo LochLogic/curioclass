@@ -224,3 +224,15 @@ Source: the tool collection rethink (Lemay, 2026-12-08). No lane was restarted.
 |---|---|
 | Nothing told a writer what tools exist, and no check read a tool name: math and science days used 151 spellings for 129 instruments, and none matched a tool (tool rethink / sequence-write.md, which pointed at a tools file that was never made) | data/instruments.csv is that file. common.txt gains a Tools paragraph, unit-write.md a field 8 line, and the gate an `instruments` step (scripts/instruments.py check) |
 | A list could keep a needed tool out (tool rethink / Lemay) | A writer names a new tool with one row in the course's own data/plans/<course>/tool-asks.csv; the gate reads it as part of the list and notes it for the lead |
+
+## Retool 17: KIT-VERSION 18 (2026-12-11)
+
+Source: the Codex waterfall run plan (Lemay, 2026-12-11, thread "Plan the Codex 3x push on the new model"). No lane was
+running.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| Key reads before days missed the faults that show only on the printed day pages, such as item sheets printed once per class (SS key loop, Dec 8 / coursegen.py order) | coursegen.py queues each unit's KEYPREP line and key read after its last day job; codex_lane.py does not hold days for a key pass when a queue has KEYPREP lines |
+| The key-loop prep checks (keypages, printday, keyprep) ran only for courses named in each script's COURSES (key loop / the scripts) | The lane runs them per unit at KEYPREP, whatever COURSES says, with one Codex fix (kit/keyprep-fix.txt) |
+| Grade-close retool stops would change the kit mid-run (Lemay: a stable foundation the whole run) | With build/lanes/FROZEN (or CURIO_FROZEN=1) a retool stop is logged to retool-later.txt and the lane goes on |
+

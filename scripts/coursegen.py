@@ -7,10 +7,10 @@
                                         [--scope <text>] [--tag <word>]
 
 <subject> is ela, social-studies, math or science. Courses are given in grade order. Per course the queue is, in
-COURSE-RUN order: section plans unit by unit, a fresh plan read, one plan fix, then per unit plan data, the answer-key
-read and the days (4 to 6 days a job, each job preceded by its ledger gate line, course-level check days in day
+COURSE-RUN order: section plans unit by unit, a fresh plan read, one plan fix, then per unit plan data, the days
+and then the unit's key prep and answer-key read (keys after days, Lemay 2026-12-11) (4 to 6 days a job, each job preceded by its ledger gate line, course-level check days in day
 order), then the grade sample (two readers), the cleanup, the key read of the course check items, a key check of every
-unit, and a retool stop. A unit's first day job waits for its recorded key-read pass (scripts/keyread.py). With --probe, the first course's unit 1
+unit, and a retool stop. Days no longer wait for a key pass: the key read runs on the printed day pages. With --probe, the first course's unit 1
 runs all the way through days before the other units' section plans, then a probe retool stop. After the last grade:
 the cross-grade continuity read and one fix job per grade (from the second on). Writes one job file per job, numbered,
 plus queue.txt (one line per job; GATE and LEAD lines are for the lead). Every job file starts with the KIT-VERSION
@@ -35,7 +35,7 @@ KIT = ROOT / 'docs' / 'pipeline' / 'kit'
 PLANS = ROOT / 'data' / 'plans'
 DOCS = ROOT / 'docs' / 'courses'
 TOKEN = re.compile(r'\{([A-Z][A-Z0-9_]*)\}')
-SUBJECTS = {s: (subjects.PREFIX[s], subjects.WORDS[s]) for s in subjects.CORE}  # slug: (course prefix, words)
+SUBJECTS = {s: (subjects.PREFIX[s], subjects.WORDS[s]) for s in subjects.SECTION_SUBJECTS}  # slug: (prefix, words)
 SECTION_SPLIT = 5  # a unit with more sections than this is cut in two halves for section and data jobs
 GATE = '`python -X utf8 scripts/gate.py --course COURSE`'   # the one gate command (consolidation 4.G)
 STAGE_GATES = {'unit plan': 'unitplan', 'section plan': 'unitplan', 'data': 'plan', 'days': 'lesson'}
@@ -69,6 +69,25 @@ def frame_row(course):
             if r['course'] == course:
                 return r
     return None
+
+
+def band_grades(token):
+    """A band token (k-2, 3-5, 6-8, 9-12) -> its grades' note names; a single grade -> itself."""
+    if token and '-' in token:
+        lo, hi = token.split('-', 1)
+        lo = 0 if lo == 'k' else int(lo)
+        return ['k' if g == 0 else str(g) for g in range(lo, int(hi) + 1)]
+    return [token]
+
+
+def grade_note(token):
+    """The grade note; a band course (a chain subject's k-2, 3-5 ...) gets each of its grades' notes in order."""
+    gs = band_grades(token)
+    if len(gs) == 1:
+        return read(KIT / 'notes' / ('grade-%s.txt' % gs[0])).strip()
+    head = ('This course serves grades %s together. Pages children read and write are for its youngest grade; the '
+            'teacher\'s stretch lines may reach its oldest. Its grades\' notes, in order:' % token.upper().replace('-', ' to '))
+    return '\n\n'.join([head] + [read(KIT / 'notes' / ('grade-%s.txt' % g)).strip() for g in gs])
 
 
 def grade_token(course):
@@ -154,7 +173,7 @@ class Queue:
         where = '%s %s %s' % (template, course, detail)
         for k, f in (('COMMON', 'common.txt'), ('GATELINE', 'gate-line.txt')):
             mp[k] = fill(read(KIT / f).strip(), mp, where) if k in ('COMMON',) or gate else ''
-        mp['GRADENOTE'] = fill(read(KIT / 'notes' / ('grade-%s.txt' % grade_token(course))).strip(), mp, where)
+        mp['GRADENOTE'] = fill(grade_note(grade_token(course)), mp, where)
         mp['SUBJNOTE'] = fill(read(KIT / 'notes' / ('subject-%s.txt' % self.subj)).strip(), mp, where)
         if gate:
             mp['GATELINE'] = fill(read(KIT / 'gate-line.txt').strip(), mp, where)
@@ -237,7 +256,13 @@ def gen_course(q, course, rows, secs, opts, probe):
             q.job('data', course, 'u%d%s' % (u, 'ab'[i] if len(hs) > 1 else ''), 'data',
                   {'UNIT': str(u), 'UU': uu, 'SECTIONS': names, 'FIRST': str(min(ds)), 'LAST': str(max(ds)),
                    'UNITLEVEL': ul, 'ENDITEMS': end})
-        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': uu})
+
+    def key_after_days(u):
+        # Lemay 2026-12-11: a unit's key read comes after its days, on the printed day pages (the Dec 8 key loop),
+        # preceded by the runner's key prep (keypages build, printday and keyprep checks, a Codex prep fix if needed)
+        q.lead('lead', course, 'KEYPREP %s u%d: python -X utf8 scripts/keypages.py build %s; scripts/printday.py check '
+               '%s %d; scripts/keyprep.py check %s %d' % (course, u, course, course, u, course, u))
+        q.job('key', course, 'u%d' % u, 'key', {'UNIT': str(u), 'UU': '%02d' % u})
 
     def prev_text(first, ds):
         prev = max([d for d in allrows if d < first], default=None)
@@ -258,7 +283,9 @@ def gen_course(q, course, rows, secs, opts, probe):
     for r in runs(checks, opts.day_max):
         events.append((r[0], 'checks', None, r))
     events.sort(key=lambda e: e[0])
+    events_all = list(events)
     prepared = set()
+    last_event = {e[2]: i for i, e in enumerate(events) if e[1] == 'unit'}
 
     def emit_event(e):
         _, kind, u, b = e
@@ -273,6 +300,8 @@ def gen_course(q, course, rows, secs, opts, probe):
             q.job('day', course, '+'.join(s for s, _ in b), 'day',
                   {'UNIT': str(u), 'UU': uu, 'FIRST': str(ds[0]), 'LAST': str(ds[-1]), 'SECTIONTEXT': st,
                    'PREVDAY': prev_text(ds[0], ds)}, gate=(ds[0], ds[-1]))
+            if e is events_all[last_event[u]]:
+                key_after_days(u)
         else:
             q.job('checks', course, 'days-%d-%d' % (b[0], b[-1]), 'checks',
                   {'CHECKDAYS': ', '.join(map(str, b)), 'FIRST': str(b[0]), 'LAST': str(b[-1])}, gate=(b[0], b[-1]))
@@ -345,11 +374,13 @@ def main_gen(a):
     version, date = kit_version(), datetime.date.today().isoformat()
     for c in a.courses:
         fr = frame_row(c)
-        if (fr['subject'] if fr else None) != subj and not c.startswith(prefix):
+        fs = subjects.FAMILY_OF.get(fr['subject'], fr['subject']) if fr else None
+        if fs != subj and not (prefix and c.startswith(prefix)):
             sys.exit('course %s is not a %s course (frames.csv subject, or prefix %s)' % (c, subj, prefix))
         if grade_token(c) is None:
             sys.exit('course %s has no grade: no grade in data/plans/frames.csv and no kindergarten or grade-N ending' % c)
-    for f in ['notes/subject-%s.txt' % subj] + ['notes/grade-%s.txt' % grade_token(c) for c in a.courses]:
+    for f in ['notes/subject-%s.txt' % subj] + ['notes/grade-%s.txt' % g for c in a.courses
+                                                  for g in band_grades(grade_token(c))]:
         if not (KIT / f).exists():
             sys.exit('the kit has no %s: write it first (RETOOL.md entry)' % f)
     if 'STUB' in read(KIT / ('notes/subject-%s.txt' % subj))[:20]:
