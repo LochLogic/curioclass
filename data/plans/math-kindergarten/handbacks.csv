@@ -591,3 +591,6 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s06-R104-3 s06-R104-4,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
 105,106,s06-P105-2,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
 106,107,s06-P106-2 s06-P106-3,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
+109,110,s06-P109-2,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
+110,111,s06-P110-2,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
+110,111,s06-P110-3,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
