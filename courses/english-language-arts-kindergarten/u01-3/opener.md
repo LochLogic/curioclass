@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Days 9 to 14 give the class its first information reading. The children hear what a whole page is about and one detail under it, reread a page of describing words (size, touch and opposites), hear toy riddles and act out walking, marching and tiptoeing, and meet a second page about toys that turn. Every day ends with a five-minute exit.
+Days 9 to 14 introduce two books about movement. The children hear what a whole page is about and one detail under it, reread a page of describing words (size, touch and opposites), hear toy riddles and act out walking, marching and tiptoeing, and meet a second page about toys that turn. The topic block ends with a five-minute exit.
 
 ## How the days run
 
@@ -19,7 +19,7 @@ Each day is 120 minutes in two blocks of 60. The topic block holds a short rerea
 
 - **A topic is what the whole text is about; a detail is one fact under it.** A detail alone is not the topic. Put the topic picture above and two details below.
 - **Describing words tell how a thing looks, feels or sounds.** Size words and touch words need a real object beside them.
-- **Opposites are two words that mean far apart.** A stronger word is not an opposite: "huge" is not the opposite of "tiny".
+- **Opposites are two words that mean far apart.** Big and gigantic point the same way. Small and gigantic point in opposite directions.
 - **Verbs can differ in how they move.** Marching is firm and even; tiptoeing is light and quiet. Children act each one in place beside the seat.
 - **A riddle gives clues.** Each clue narrows the toy; children say which clue helped.
 - **Letters h and p arrive on day 14.** Each has a keyword picture and a mouth shape; the picture reminds, it never decides a word.
@@ -35,8 +35,16 @@ A puppet voices wrong examples. Movement games keep a clear path; stop for crowd
 
 ## Supplies
 
-Chart paper for the topic chart, real objects for size and touch, a tray with rough and smooth things, picture-pair cards of opposites, riddle strips, the word cards, the h and p cards with their keyword pictures, the exit cards and the record sheet.
+Chart paper for the topic chart, real objects for size and touch, a tray with rough and smooth things, picture-pair cards of opposites, Toy Riddles, the word cards, the h and p cards with their keyword pictures, the exit cards and the record sheet.
 
 ## A room with nothing
 
-Make the topic chart on the back of a poster. Gather objects from the room for size and touch. Fold paper into pair cards. Say the riddles from memory and act the movements with your hands on the table.
+Make the topic chart on the back of a poster. Gather objects from the room for size and touch. Fold paper into pair cards. Read the riddles aloud and act the movements with your hands on the table.
+
+## Displays and private turns
+
+Keep the topic above the two details. Use the movement cards under a heading you supply. Later trace the path of the steered car. Reserve the pictures on page 6 of the first book and page 7 of the second. Give the exit direction in 30 seconds, then hear the next six for 45 seconds each. For the texture tray fasten down smooth paper, sandpaper and soft smooth cloth. Cover the edges and allow pointing.
+
+Use large intact toys. Clear paths before moving and keep every child in view. Stop at the first sign of crowding. Finger movements work just as well. Keep small pieces in drawings only.
+
+On day 12 use five eight-minute visits. Allow two minutes to write from sounds on numbered lines, then one minute total for the four forms from names. Collect both sheets before showing cards. Give each of six children 45 seconds for a missing sound or name. Leave 30 seconds to move. Keep earlier dated evidence for the rest. Return the samples in the first ten minutes of foundations on day 13.

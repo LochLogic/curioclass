@@ -10,12 +10,16 @@ credit: All ours.
 
 ## English
 
-We are building with paper shapes, comparing pieces and describing flat forms and solid objects. Children will use pictures, marks, models and their usual ways of communicating. A box has flat faces, but the whole box is solid.
+We are building with shapes and describing where they are. A box has flat faces. The whole box is solid.
 
-If you wish, compare one classroom drawing with its model together. Ask what looks alike or different. This is optional; no purchase, home materials, photograph or report is needed. All materials are provided in class. Children may pass during public talk. We will share written feedback and time to revise before closing the record.
+Try this together if you like. Draw a box in the air with one finger. Ask, “How is the box different from a drawing of one face?” Your child can point, move their hands or use words. Try putting the imaginary box beside a chair. Where is it now?
+
+We provide everything in class. There is nothing to buy or send back.
 
 ## Spanish
 
-Construimos con figuras de papel, comparamos piezas y describimos figuras planas y objetos sólidos. Los niños usarán dibujos, marcas, modelos y sus formas habituales de comunicarse. Una caja tiene caras planas, pero la caja entera es sólida.
+Construimos con figuras y describimos dónde están. Una caja tiene caras planas. La caja entera es un cuerpo sólido.
 
-Si desean, comparen un dibujo del salón con su modelo. Pregunten qué se parece o qué es diferente. Es opcional; no se necesitan compras, materiales de casa, fotografías ni informes. Todos los materiales se proporcionan en clase. Los niños pueden decidir no hablar ante el grupo. Compartiremos comentarios escritos y daremos tiempo para revisar antes de cerrar el registro.
+Si quieren, dibujen una caja en el aire con un dedo. Pueden preguntar «¿En qué se diferencia la caja de un dibujo de una de sus caras?». Su hijo o hija puede señalar, hacer gestos o usar palabras. Imaginen que colocan la caja al lado de una silla. ¿Dónde está ahora?
+
+En clase tenemos todo lo necesario. No hace falta comprar ni enviar nada.
