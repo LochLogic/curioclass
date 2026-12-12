@@ -2,68 +2,75 @@
 # Planting Together
 <!-- reading-text:end -->
 
+- title: Planting Together
 - text_id: gk-u4-02-b
 - author: Curio Class
+- illustrator: Credit pending finished art.
 - year: 2026
 - kind: informational
-- form: read-aloud account of steps in order, with page breaks and picture notes
-- word count: 286 (the words read aloud, not the headings or picture notes)
-- use: paired (the planting text of gk-u4-02); read aloud by the teacher
-- read on: days 131, 132, 139, 147, 151, 153 and 154 (compared with gk-u4-02-a)
-- what it must carry: adults and children planting one young tree together on the school grounds; a good place, adult preparation (the adult digs the hole), setting the young tree, filling the hole, watering; every step followed by its result (a wide hole gives roots room); time words (first, next, then, last); the words ground, pot, seedling, mulch, nursery, soil, water. Children study the steps; no digging activity is asked. Not the same information as gk-u4-02-a: it tells what people do, in order, where 02a tells why
+- form: read-aloud account of a planting in sequence
+- word count: 334
+- reading length: 286 words in the article and 48 in the later captions, including their labels.
+- use: Paired procedure in gk-u4-02. Read aloud. Children follow the work in the pictures.
+- days that read it: 131 (whole), 132, 135, 138, 139, 143, 147, 148, 151, 153, 154, 156 and 157. Read the school paper captions on pages 1 and 5 on day 151 after the comparison.
+- rights: Curio Class original, ours.
+
+Return to page 2 for the site choice on day 138 and to page 4 for the comparison on day 151.
 
 <!-- reading-text:start -->
----
+[page 1]  
+Children and adults are planting a tree on the school grounds. Follow the steps in sequence, one after another.
+A nursery is a place where young trees are grown. This tree came from a nursery in a big pot. Soon it will go into the ground here.
 
-[page 1]
-Today a school is planting a young tree. Adults and children will plant it together on the school grounds. Planting has steps, and they go in order.
-The tree grew at a nursery. A nursery is a place where young trees are grown. This tree comes in a big pot.
+*Our school paper.* We will publish the story of this tree. Can we show the whole planting sequence in pictures?
 
-Picture: A young tree in a large black pot stands on a school lawn. A group of adults and children of many ages gather around it. A school building is behind them.
+Picture: A young tree in a large black pot stands on a school lawn. A group of adults and children of many ages gather around it. A school building is behind them. In a corner, a child holds a blank sheet folded into panels.
 
-[page 2]
-First, choose a good place. An adult checks the spot. Does it get sunlight? Is there room for the tree to grow tall?
-A tree planted in a good place can grow well.
+[page 2]  
+First, choose a good place. The class and an adult select a spot with sunlight and room for the tree to grow tall. A tree planted in a good place can grow well.
 
 Picture: An adult in a vest and a child stand on the lawn. The adult points at the open sky and the empty space. The child looks up.
 
-[page 3]
+[page 3]  
 Next, an adult digs the hole. The hole is wider than the tree's roots. Because the hole is wide, the roots have room to spread out.
 Children stay back and watch while the adult digs.
 
 Picture: An adult digs with a shovel. A pile of soil sits beside the hole. A group of children stands a few steps away, watching.
 
-[page 4]
-Then the adult lifts the young tree out of its pot and sets it in the hole. The bottom of the trunk is not buried. The tree stands straight.
+[page 4]  
+Then two adults slide the tree out of its pot. Together they lower the young tree into the hole. The bottom of the trunk is not buried. The tree stands straight.
 
-Picture: Two adults lower a young tree into the hole. The empty pot lies on its side on the grass. A child holds up a thumb.
+Picture: Two adults support the ball of soil around the roots as they lower the tree into the hole. The trunk widens just above the ground beside the empty pot.
 
-[page 5]
+[page 5]  
 After that, everyone fills the hole with soil, a little at a time. Children pat the soil gently with their hands. This presses the soil around the roots so the tree stays steady.
 
-Picture: Three children kneel around the tree and pat the soil with their hands. An adult holds the trunk steady.
+*Our school paper.* How can we strengthen this part of our story? We add a picture of hands patting the soil. Now you can see how we helped.
 
-[page 6]
+Picture: Three children kneel around the tree and pat the soil with their hands. An adult holds the trunk steady. A small drawing below shows the hands close up.
+
+[page 6]  
 Next, children carry water in watering cans. They pour it slowly around the tree. The water soaks down to the roots. It also settles the soil.
 
 Picture: Children carry watering cans and pour water around the base of the young tree. The soil is dark where the water has soaked in.
 
-[page 7]
-Then an adult spreads mulch in a circle around the tree. Mulch is a layer of wood chips. It helps the soil stay damp. The adult keeps the mulch back from the trunk, so the bark can stay dry.
+[page 7]  
+Then an adult spreads mulch in a circle around the tree. Here the mulch is a layer of wood chips. It helps the soil stay damp. The adult keeps the mulch back from the trunk, so the bark can stay dry.
 
 Picture: An adult spreads pale wood chips with a rake in a ring around the tree. A gap shows between the chips and the trunk.
 
-[page 8]
-Last, people keep watering the new tree again and again during the first weeks, until the roots grow strong.
-Some classes plant a small tree in a big pot, with an adult's help and the same steps in the same order.
+[page 8]  
+Last, an adult checks the soil by the roots. When it starts to dry, the class waters again. People keep watering the new tree until the roots grow strong.
+A seedling in a class pot needs light and room, too.
 
-Picture: Children and an adult water the young tree. Behind them, a second class waters a small tree in a big pot at the classroom door.
-
----
+Picture: An adult checks the soil while a child waters the tree. Beside the school door another class tends a seedling in a pot.
 <!-- reading-text:end -->
 
-Sources
-- Steps, hole wider than the roots, trunk not buried, filling a little at a time, watering until roots are established, mulch kept off the trunk: University of Minnesota Extension, "Planting and transplanting trees and shrubs", https://extension.umn.edu/how/planting-and-transplanting-trees-and-shrubs , checked: 2026-11-19
-- Mulch helps soil hold moisture and is pulled back from the trunk; slow watering: Penn State Extension, "Planting Trees in Your Community Forest", https://extension.psu.edu/planting-trees-in-your-community-forest , checked: 2026-11-19
-- Tree-planting sources agree on the core steps: Wisconsin DNR, "Tree Planting Maintenance Guide", https://dnr.wisconsin.gov/sites/default/files/topic/Forests/GSUSA_treePlantingMaintenanceGuide.pdf , seen in search results only, checked: 2026-11-19
-- The class-pot sentence on page 8 is Curio Class's own adaptation (no source); the unit plan asks for a class pot or the school grounds, never a home yard.
+## Sources
+
+Curio Class original. The school and class pot are examples.
+- Check the light and the room the branches and roots will need as the tree grows. Oregon State University Extension Service, Selecting, planting and caring for a new tree. https://extension.oregonstate.edu/catalog/ec-1438-selecting-planting-caring-new-tree (checked: 2026-12-11)
+- Allow room for the roots, keep the trunk flare above the soil, fill a little at a time and water to settle soil around the roots. University of Minnesota Extension, Planting and transplanting trees and shrubs. https://extension.umn.edu/how/planting-and-transplanting-trees-and-shrubs (checked: 2026-12-11)
+- Check the soil at the roots, water slowly as it dries and keep checking through establishment. Wood chips conserve moisture. Some trees need a wide flexible strap that allows sway. Iowa State University Extension and Outreach, Care of Newly-Planted Trees. https://yardandgarden.extension.iastate.edu/how-to/care-newly-planted-trees (checked: 2026-12-11)
+- Wood chips around the tree help conserve moisture. Mulch piled against a trunk holds moisture against the bark. University of Wisconsin Extension, Wood Mulch and Tree Health. https://hort.extension.wisc.edu/articles/wood-mulch-and-tree-health/ (checked: 2026-12-11)
+- Roots take up water. A tree grows from a seed to a seedling and then a sapling. Branches and leaves form the crown, and bark protects the wood. Texas A&M Forest Service, How Trees Grow. https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ (checked: 2026-12-11)
