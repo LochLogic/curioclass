@@ -6,16 +6,20 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 ---
-# Counting to twenty and seeing ten
+# Counting to twenty together
 
 ## English
 
-We will count arranged groups to twenty, write numerals, start a spoken count at a supplied number, and show eleven through nineteen as ten individual ones and some further ones. Every one stays visible. Children can count all the objects, point, draw or explain in their usual language. We separate numeral writing from understanding how many.
+Try a counting game where your child gets to be the teacher.
 
-If you wish, draw twelve marks together. Find ten and the two further marks. Move paper squares into a different arrangement and count again. This activity is optional. No purchase, device, photograph or report about home is needed. Classroom supplies and time for feedback and revision are provided.
+Draw a short row of squares together. Let your child point to one square at a time while you count. Try skipping a square. Can your child help you find where you lost your place? Switch roles if you like.
+
+In class we’ll count and write numbers through twenty. We’ll also start counting somewhere besides one and find ten ones inside a teen number. Your child can point, draw or talk in any language. The game is optional. You need only paper and a pencil.
 
 ## Español
 
-Vamos a contar grupos ordenados hasta veinte, escribir numerales, empezar a contar desde un número dado y mostrar los números del once al diecinueve como diez unidades y algunas unidades más. Cada unidad sigue visible. Se puede contar cada objeto, señalar, dibujar o explicar en el idioma habitual. Distinguimos la escritura del numeral de la comprensión de la cantidad.
+Prueben un juego en el que su hija o hijo le enseñe a contar.
 
-Si desean, dibujen doce marcas juntos. Busquen diez y las dos marcas adicionales. Cambien de lugar unos cuadrados de papel y vuelvan a contar. La actividad es opcional. No hace falta comprar nada, usar un dispositivo, tomar fotos ni informar sobre el hogar. En clase ofrecemos los materiales y tiempo para recibir comentarios y revisar el trabajo.
+Dibujen una fila corta de cuadrados. Pídale que señale los cuadrados uno por uno mientras usted cuenta. Sáltese uno a propósito. ¿Puede ayudarle a encontrar el cuadrado que se saltó? Si quieren, cambien de papel.
+
+En clase contaremos y escribiremos los números hasta el veinte. También empezaremos a contar desde distintos números y buscaremos diez unidades en cada número del once al diecinueve. Su hija o hijo puede señalar, dibujar o hablar en cualquier idioma. El juego es opcional. Solo necesitan papel y lápiz.
