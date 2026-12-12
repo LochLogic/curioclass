@@ -153,7 +153,7 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s06-P104 s06-K104 s06-G104-1 s06-G104-2 s06-G104-3 s06-G104-4 s06-R104-1 s06-R104-2 s06-Q104-1 s06-Q104-2 s06-M104-1 s06-M104-2 s06-M104-3 s06-M104-4,repair,0,,Return annotated practice/count/game paper with existing feedback packet. No added interview or repair allocation.
 105,106,s06-X105,repair,10,,"Return all paper with written feedback. At most two selected five-minute actions, each with fresh partial-record retry; remaining needs pending. Do not infer unheard speech from paper."
 105,106,s06-P105 s06-K105 s06-G105-1 s06-G105-2 s06-G105-3 s06-G105-4 s06-F105-A s06-M105-1 s06-Q105-1,repair,0,,Return annotated practice/count/game paper with existing feedback packet. No added interview or repair allocation.
-106,107,s06-X106a s06-X106b,repair,10,,"Return the leaf half slip s06-X106a and student Exit box s06-X106b with written feedback. At most two selected five-minute actions, each with fresh partial-record retry; remaining needs pending. Do not infer unheard speech from paper."
+106,107,s06-X106a s06-X106b,repair,10,,Return both panels on the same half slip with written feedback. Use up to two five-minute actions with fresh partial retries. Keep unheard words pending.
 106,107,s06-P106 s06-K106 s06-G106-1 s06-G106-2 s06-G106-3 s06-G106-4 s06-F106-B s06-F106-A s06-M106-1 s06-F106-H,repair,0,,Return annotated practice/count/game paper with existing feedback packet. No added interview or repair allocation.
 107,108,s06-X107,repair,10,,"Return all paper with written feedback. At most two selected five-minute actions, each with fresh partial-record retry; remaining needs pending. Do not infer unheard speech from paper."
 107,108,s06-P107 s06-K107 s06-G107-1 s06-G107-2 s06-G107-3 s06-G107-4 s06-F107-A s06-F107-H s06-F107-C s06-M107-1 s06-M107-2,repair,0,,Return annotated practice/count/game paper with existing feedback packet. No added interview or repair allocation.
@@ -588,3 +588,6 @@ from_day,to_day,what,where,minutes,error,note
 95,96,s05-K95-two s05-K95-change,Return and repair,0,,Return observed moves and any marks privately with the annotated packet in the funded return slot. No extra oral round.
 109,110,s06-M109 private model observation,repair,0,,Return with the marked practice in the same ten minutes. Save actual words separately. Leave unheard explanations open.
 110,111,s06-M110 private model observation,repair,0,,Return with the marked practice in the same ten minutes. Save actual words separately. Leave unheard explanations open.
+104,105,s06-R104-3 s06-R104-4,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
+105,106,s06-P105-2,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
+106,107,s06-P106-2 s06-P106-3,repair,0,,Return these practice marks with picture feedback in the existing packet. No additional interview.
