@@ -92,3 +92,33 @@ All 65 classroom schedules total 60 minutes. The main rosters fit on paper. Unit
 I checked the arithmetic, keys, error examples, shape reservations, mapped credit sequence, feedback routes and filtered math ledger entries against the plans and defaults. Repeated small quantities alone did not count as repeated cases. The credit sequence follows the unit maps, including the skip from lesson 7 to 10 in unit 7. No external fact about an actual classroom or family is needed.
 
 The plans cannot establish the final printed spacing, whether pictures unintentionally cue answers, how long the physical resets take or whether every child was heard. I could not verify the game inputs omitted in finding 21, the cross-subject sorting assertion in s07.md:25 from a math-only ledger, or the unconfirmed reference page numbers in s08.md:132. No external page or restricted assessment was opened.
+
+## Fixes applied (2026-12-11)
+
+1. **Applied.** N uses three squares and one triangle. Both links must land on 4 = 3 + 1 among three true equations.
+2. **Applied.** Restored the nine s07 transfers and Shape notes. One private C, E, F or O turn per assigned child fits the thirty places through day 140. E and F retain priority in their reserved slots. O sorts before speaking. Revision remains on day 142.
+3. **Applied.** Day 121 F starts blank and requires ten separate ones plus one more for eleven.
+4. **Applied.** E126 offers the tactile circle outline and all three solids alongside equally styled pictures. Classify the represented forms.
+5. **Applied.** E104, E106a and E108 use neutrally read mixed labels or actual child dictation. Require 13, 18 per route and 17 respectively. Record tracking or grouping separately.
+6. **Applied.** s06 and section 6.2 sample full-frame explanations on day 109 and twelve versus twenty on day 110 in the existing model blocks. Record actual speakers only.
+7. **Applied.** s07 retains F3 cells 1 to 20 with later revision for day 134. The day 120 diagnostic exclusion covers composition, retrieval and exits.
+8. **Partly.** Section 8.3 now routes E151 M to day 154 within-five Groups, with three total and two visible for repair and a fresh transfer before later revision. The out-of-scope handbacks.csv row for s08-X151 and remaining gaps still assigns five minutes to day 155. The lead must reconcile that row with s08 field 7 and days.csv.
+9. **Applied.** s06 cites the day 104 demonstration, day 106 rehearsal and later starts. Scope describes unit 4 preparation, but the math ledger does not establish earlier supplied-start practice.
+10. **Applied.** Day 87 reviews the written D82 correction. Four and four make eight is a new example. Corrected the planned ledger note.
+11. **Applied.** Day 144 uses five minutes for the picture and two for its number sentence. Added separate keys, access options, Shape and feedback before day 145 revision.
+12. **Applied.** F2d and F2e retain their parent records. Each of three pairs gets one likeness and one difference in separate spaces with its own keys and Shape notes.
+13. **Applied.** Day 99 partners check a revealed split and a visible split. The bare-mat prediction stays independent.
+14. **Applied.** E115 replaces a tag for sixteen after one shell moves. E117 counts nine hooks across a fold and twenty windows across shutters.
+15. **Applied.** E121 asks for three extra squares to show which build uses more. A directed matching trace counts.
+16. **Applied.** A142 asks for one mark per loop in the row of fifteen. Keep row choice and tracking observations separate.
+17. **Applied.** Hold F4a through each final naming turn. Include it in the five-minute revision with the matching conference packet on days 131 to 134.
+18. **Applied.** Day 107 gives A and H priority. C takes spare time or the second five on day 108. Remaining B follows F on day 109.
+19. **Applied.** Day 95 accepts any new labeled split of six for the free change. Only the supplied correction requires two and four.
+20. **Applied.** E100 leaves position 10 open. F2-5 keeps position 1 open. Only the teacher sees position numbers.
+21. **Applied.** Added all sixteen starting counts and moves for days 126 to 129. The four answer sequences check out.
+22. **Applied.** Day 144 uses six pairs and one trio per version. Three turns take 135 seconds, leaving 45 seconds to record. Day 145 keeps fifteen opposite-version pairs.
+23. **Applied.** A link to four on E149 is unexplained. Use C only for spontaneous six or visible joining, without another question.
+24. **Applied.** Added a separate cue and Shape note for each diagnostic step on days 87, 104 and 135. Keep marks unscored.
+25. **Applied.** Separated the s05, s06 and s08 retrieval scripts into matching read-and-wait cues with parallel marks and sampled responses in five minutes.
+26. **Applied.** s07 and section 7.4 interleave triangle, cone, hexagon and tipped cylinder in matching frames with tactile access for all. Keep item IDs and the F2f evidence rule.
+27. **Applied.** s08 states the day 137 game exception in both overview and returning practice. The ten-minute counting instruction remains intact.
