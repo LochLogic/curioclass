@@ -5,7 +5,7 @@ unit: 2.7
 stretch: 2
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read every word aloud. Use 18 point print; no independent reading.
+teacher_note: Read aloud. Use this panel only in place of its matching student panel. Keep it covered until the check.
 ---
 # Day 41 check
 

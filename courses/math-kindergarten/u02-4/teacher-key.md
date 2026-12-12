@@ -10,93 +10,132 @@ credit: All ours.
 
 Keep this key off student pages and displays. Use shown, shown with help, not yet seen. Read each single stem from its data row. A correct paper product cannot establish unheard counting or reasoning.
 
-
 ## s02-X30
 
 Only 6 ringed.
 
-Shown: Only 6 ringed. | Not yet seen: Counts six correctly but rings 3. (M).
+Six scattered buttons. eleven equal-size numeral choices. Recognition, not writing evidence.
 
-Observed errors: M: Counts six correctly but rings 3..
+Shown: Only 6 ringed.
+
+Not yet seen: Counts six correctly but rings 3 (error M).
+
+Error M. Counts six correctly but rings 3.
 
 ## s02-O30
 
 Eight.
 
-Shown: Eight. | Not yet seen: Repeats the count sequence without naming its total. Diagnose only from the observed action or heard words.
+Shown: Eight.
 
-Observed errors: A: Repeats the count sequence without naming its total..
+Not yet seen: Repeats the count sequence without naming its total. Diagnose only from the observed action or heard words.
+
+Error A. Repeats the count sequence without naming its total.
 
 ## s02-X31
 
 Four disk marks in a different arrangement, with no member added or lost.
 
-Shown: Four disk marks in a different arrangement, with no member added or lost. | Not yet seen: Five disk marks and an unsolicited claim that wider spacing needs another disk (B). An unexplained wrong drawing alone does not diagnose B.
+Read only the single stem aloud. Observe the requested product without a second oral ask. Look for: Four disk marks in a different arrangement, with no member added or lost.
 
-Observed errors: B: Draws five disks and says the wider arrangement needs more disks..
+Shown: Four disk marks in a different arrangement, with no member added or lost.
+
+Not yet seen: Five disk marks and an unsolicited claim that wider spacing needs another disk (error B). An unexplained wrong drawing alone does not diagnose B.
+
+Error B. Draws five disks and says the wider arrangement needs more disks.
 
 ## s02-O31
 
-Accept any sound reason that moving did not change the number, such as "You only moved them" or "Each heart here goes with one there." The stem already says the number stayed the same, so saying that earns nothing. A total or a recount alone gives no reason; mark the reason not yet seen.
+Moving the hearts did not add or remove any.
 
-None came or went.
+Cover both labels. Accept any sound reason, including matching each old heart to one in the new picture. A recount alone supplies no reason. Record the words of children 7 to 12 in Connected work and 13 to 30 in three more five-minute groups during centers. Keep for day 44.
 
-Shown: None came or went. | Not yet seen: It did not stay the same; closer together means fewer. Diagnose only from the observed action or heard words.
+Shown: Each heart has a place over here.
 
-Observed errors: B: It did not stay the same; closer together means fewer..
+Not yet seen: Says closer hearts make fewer (error B).
+
+Error B. Says closer hearts make fewer.
 
 ## s02-X32
 
 Eight selected buttons outlined on the mat, then stop.
 
-Shown: Eight selected buttons outlined on the mat, then stop. | Not yet seen: the requested action is incomplete or the quantity/category is incorrect. Record the observed action before assigning a letter.
+Read only the single stem aloud. Observe the requested product without a second oral ask. Look for: Eight selected buttons outlined on the mat, then stop.
 
-Observed errors: D: Moves all ten after losing requested stop..
+Shown: Eight selected buttons outlined on the mat, then stop.
+
+Not yet seen: the requested action is incomplete or the quantity/category is incorrect. Record the observed action before assigning a letter.
+
+Error D. Moves all ten after losing requested stop.
 
 ## s02-O32
 
-Five.
+The fifth ring along the path.
 
-Shown: Five. | Not yet seen: Moves all eight despite a request for five. Diagnose only from the observed action or heard words.
+Two rings have moved already. Accept a point three rings beyond them or words locating the stop. Repeating the request alone leaves the stopping place unseen.
 
-Observed errors: D: Moves all eight despite a request for five..
+Shown: Points to the third waiting ring.
+
+Not yet seen: Continues through all eight rings (error D).
+
+Error D. Continues through all eight rings.
 
 ## s02-X33
 
 No group marks; the separate familiar finish tick records intentional completion.
 
-Shown: No group marks; the separate familiar finish tick records intentional completion. | Not yet seen: the requested action is incomplete or the quantity/category is incorrect. Record the observed action before assigning a letter.
+Read only the single stem aloud. Observe the requested product without a second oral ask. Look for: No group marks. The separate familiar finish tick records intentional completion.
 
-Observed errors: O: Draws one dot for zero..
+Shown: No group marks; the separate familiar finish tick records intentional completion.
+
+Not yet seen: the requested action is incomplete or the quantity/category is incorrect. Record the observed action before assigning a letter.
+
+Error O. Draws one dot for zero.
 
 ## s02-O33
 
-Zero; none were requested.
+No keys.
 
-Shown: Zero; none were requested. | Not yet seen: One drawn for zero. Diagnose only from the observed action or heard words.
+Show a finished empty mat. Accept zero or a gesture showing none.
 
-Observed errors: O: One drawn for zero..
+Shown: Zero keys.
+
+Not yet seen: Says one key belongs in an order for none (error O).
+
+Error O. Says one key belongs in an order for none.
 
 ## s02-P31
 
 4
 
-Shown: 4 | Not yet seen: 3 after correctly counting four. Record formation help separately from numeral understanding.
+Look for a recognizable 4 for the bells. Record motor assistance separately. Accept readable reversals.
 
-Observed errors: M: 3 after correctly counting four..
+Shown: Writes 4.
+
+Not yet seen: Writes 3 after counting four (error M).
+
+Error M. Writes 3 after counting four.
 
 ## s02-P32
 
 8
 
-Shown: 8 | Not yet seen: 3 after correctly counting eight. Record formation help separately from numeral understanding.
+Look for a recognizable 8 for the caps. Record motor assistance separately. Accept readable reversals.
 
-Observed errors: M: 3 after correctly counting eight..
+Shown: Writes 8.
+
+Not yet seen: Writes 3 after counting eight (error M).
+
+Error M. Writes 3 after counting eight.
 
 ## s02-P33
 
 Five distinct pin marks.
 
-Shown: Five distinct pin marks. | Not yet seen: Four marks after an observed omission. Record formation help separately from numeral understanding.
+Three minutes at the start of Counting centers. Launch, paper and collection included. Read the single stem aloud. Look for: Five distinct pin marks.
 
-Observed errors: K: Four marks after an observed omission..
+Shown: Five distinct pin marks.
+
+Not yet seen: Four marks after an observed omission. Record formation help separately from numeral understanding.
+
+Error K. Four marks after an observed omission.
