@@ -1,26 +1,19 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.4
 version: draft, not yet taught
-credit: ours
+credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade K, module 1, unit 2, lessons 2 to 4, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+teacher_note: Day 17. Read pages 4 and 8 one clue at a time. Reveal pages 5 and 9 of the book only after each guess.
 ---
-# Riddle strips (day 17)
+# Toy Riddles
 
-Three short riddles for the teacher to read aloud, each on a long strip with a small picture of its answer on the back. Children do not read them. Each riddle gives three clues, one after the other. After each clue, ask "What toy could it be?" Then ask "Which clue helped you?"
+I roll to you. I roll to Lee.  
+I'm round. Will you play with me?  
+Push me gently on the floor.  
+Lee sends me back for more!
 
-## Riddle 1: the ball
+<hr>
 
-**Read:** "I am round. I roll when you push me. You can catch me with two hands. What am I?" **Answer picture on the back:** a ball.
-
-## Riddle 2: the jump rope
-
-**Read:** "I am long. You hold me by the handles. I go over your head and under your feet. What am I?" **Answer picture on the back:** a jump rope.
-
-## Riddle 3: the blocks
-
-**Read:** "We are many. We have flat sides. You stack us up, and we can fall down. What are we?" **Answer picture on the back:** a set of blocks.
-
-## How the strips are used
-
-Read one riddle on day 17. Children show the picture they think fits and say why. Keep the other two for later reuse. A child may pass or point. No child is told a guess is wrong; say the next clue and ask again.
+What is squishy and soft and comes in a tub?  
+You can roll it, and press it, and give it a rub.

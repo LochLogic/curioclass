@@ -1,22 +1,17 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.4
 version: draft, not yet taught
 credit: ours
+teacher_note: Use the cart for Pip, then draw a block. Scribe the joint line. The arrow can lead to a reason. Cover during private work.
 ---
-# The class opinion chart and sentence strips (day 15)
+# Pip’s choice
 
-A large chart for the wall and a set of strips for the children. Plain black line drawings on white, thick lines, no shading.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 374 140" stroke="#171717" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="translate(0 0) scale(1) rotate(0)"><rect x="2" y="2" width="176" height="136" rx="9" fill="white"/><g transform="translate(86 68) scale(1.18) rotate(0)"><rect x="-35" y="-22" width="70" height="31" rx="3" fill="white"/><path d="M-35 -6L-54 -39H-65" fill="none"/><circle cx="-20" cy="16" r="10" fill="white"/><circle cx="20" cy="16" r="10" fill="white"/><circle cx="-20" cy="16" r="3" fill="white"/><circle cx="20" cy="16" r="3" fill="white"/></g></g><g transform="translate(194 0) scale(1) rotate(0)"><rect x="2" y="2" width="176" height="136" rx="9" fill="white"/><rect x="14" y="12" width="152" height="116" rx="3" fill="white"/></g></svg>
 
-## The chart
+● My favorite classroom toy is the __________.
 
-A wide sheet divided into three boxes in a row. Each box holds the picture of one classroom toy: a ball, a jump rope and a set of blocks. Above the three boxes, the heading in large letters: Our favorite toys. Under each box, a blank strip where the teacher writes "Our favorite classroom toy is the ___" after the class chooses.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 590 118" stroke="#171717" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="4" y="4" width="582" height="110" rx="3" fill="white"/></svg>
 
-## The sentence strips
-
-Each strip is a long thin band of paper with the sentence frame printed in large type: "My favorite classroom toy is the" and a short blank line. Make several for each child to hold. The teacher writes the toy name on request, finger under each word, left to right. A child may add a drawn arrow to show one reason.
-
-## How the chart and strips are used
-
-On day 15 the class shows hands for one toy and the teacher writes the class sentence. Pairs then use the strips and say "My favorite classroom toy is the ___" and "What is your favorite?" The chart returns on day 18 for the shared reading. A child who prefers not to choose may point to a picture or pass.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 590 96" stroke="#171717" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="translate(20 42) scale(2) rotate(0)"><path d="M0 0H31M23 -7L31 0L23 7" fill="none"/></g><rect x="100" y="4" width="480" height="85" rx="3" fill="white"/></svg>
