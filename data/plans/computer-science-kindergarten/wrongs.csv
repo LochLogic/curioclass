@@ -1,0 +1,48 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Points to the spoon.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-X1b,Gives the pencil to the inspector after choosing the magnifier for the maker.,,,B,The child sees what the tool does but overlooks who needs that function.
+s01-X1b,Chooses the spoon to enlarge the tear.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-X1c,Touches the raised control.,,,C,The child confuses pressing a button with touching a screen.
+s01-X1d,Points into the middle of the display.,,,x,Check the gesture or mark privately before inferring a cause.
+s01-X2,Grabs the tablet on arrival.,,,D,The child treats reaching first as permission.
+s01-X3a,Stop because we have to.,,,E,The child recalls the action and still needs to connect it to an outcome.
+s01-X3a,Keeps playing after the bell.,,,K,Permission seems to last until the task is done.
+s01-X3b,Stop because we have to.,,,E,The child recalls the action and still needs to connect it to an outcome.
+s01-X3b,Finishes the line after stop.,,,K,Permission seems to last until the task is done.
+s01-X4a,Says every drawing must stay private.,,,H,The child has yet to check whether a picture shows who or where a person is.
+s01-X4b,Puts the address in the share pocket.,,,F,The child misses that a home address can tell someone where a person lives.
+s01-X4c,"First spot, showing the password to the adult.",,,G,The child has yet to treat a password as private even when someone asks.
+s01-X4c,"Last spot, telling the class the password.",,,G,The child has yet to treat a password as private even when someone asks.
+s01-A1a,Links the map reader to listen to the sign in a paired swap.,,,B,The child sees what the tool does but overlooks who needs that function.
+s01-A1b,Links see tiny stars to the ruler.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-A1c,Links the listener to see map stars in a paired swap.,,,B,The child sees what the tool does but overlooks who needs that function.
+s01-A1d,Links hear sign words to the ruler.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-A1e,Circles only the control.,,,x,Check the gesture or mark privately before inferring a cause.
+s01-A1f,Boxes the display.,,,x,Check the gesture or mark privately before inferring a cause.
+s01-A1g,Dots the side button.,,,C,The child confuses pressing a button with touching a screen.
+s01-A2,Ask first because it’s a rule.,,,E,The child recalls the action and still needs to connect it to an outcome.
+s01-A2,I grab it because I got here first.,,,D,The child treats reaching first as permission.
+s01-A3a,Says the animal must be hidden.,,,I,The child treats an ordinary preference as information that must be hidden.
+s01-A3b,Says the tree must be hidden.,,,H,The child has yet to check whether a picture shows who or where a person is.
+s01-A3c,Shares the address.,,,F,The child misses that a home address can tell someone where a person lives.
+s01-A3d,Shares the password.,,,G,The child has yet to treat a password as private even when someone asks.
+s01-A3e,Gives away the password card.,,,G,The child has yet to treat a password as private even when someone asks.
+s01-A3e,Closes the page without telling anyone.,,,J,The child takes one protective step and leaves out adult help.
+s01-X6a,Chooses listen for the maker in a swap.,,,B,The child sees what the tool does but overlooks who needs that function.
+s01-X6b,Chooses the pencil to enlarge the stitch.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-X6c,Chooses enlarge for the singer in a swap.,,,B,The child sees what the tool does but overlooks who needs that function.
+s01-X6d,Chooses the pencil to hear the words.,,,A,The child attends to the object without checking what this tool does in the task.
+s01-X6e,Dots the top button as the screen.,,,x,Check the gesture or mark privately before inferring a cause.
+s01-X6f,Dots the screen for the button.,,,x,Check the gesture or mark privately before inferring a cause.
+s01-X6g,Taps the top control.,,,C,The child confuses pressing a button with touching a screen.
+s01-X6h,Ask because that’s our rule.,,,E,The child recalls the action and still needs to connect it to an outcome.
+s01-X6h,First finder gets to take it.,,,D,The child treats reaching first as permission.
+s01-X6i,Thinks the bear cannot be posted.,,,I,The child treats an ordinary preference as information that must be hidden.
+s01-X6j,Thinks the moon cannot be posted.,,,H,The child has yet to check whether a picture shows who or where a person is.
+s01-X6k,Posts the moving label.,,,F,The child misses that a home address can tell someone where a person lives.
+s01-X6l,Posts the folded password.,,,G,The child has yet to treat a password as private even when someone asks.
+s01-X6m,Uncovers the password for sharing.,,,G,The child has yet to treat a password as private even when someone asks.
+s01-X6m,Pockets the request without telling.,,,J,The child takes one protective step and leaves out adult help.
+s01-T1,Points at the edge control.,,,C,Replay on the paper tablet.
+s01-T3,Keeps control after stop.,,,K,Replay on the paper tablet.
+s01-W2,Still grabbing before permission.,,,D,Rehearse waiting before the handoff.

@@ -1,0 +1,8 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-T1; s01-X1a; s01-X1b; s01-X1c; s01-X1d,repair,5,,"Return private cues. Replay A for one minute, B and C for two each. Everyone retries by gesture."
+2,3,s01-W2; s01-X2,retrieval,3,,"Return drawings and poses privately. All replay waiting, then finish D in setup."
+3,4,s01-T3; s01-X3a; s01-X3b,repair,5,,Return individual turn notes and assigned scene cues. Everyone retries in pairs. Hear flagged children during the replay. Leave unheard reasons open until individual turns on days 5 and 6.
+4,6,s01-X4a; s01-X4b; s01-X4c,Privacy,2,,"After the last explanation return mat cues. First two minutes of the shared privacy replay, compare location and plain picture."
+5,6,s01-A2,Quiet,7,,"Fifth table only before any feedback. Six private turns plus prompt and ticks in five minutes, two minutes for unfinished answers. All thirty heard across days 5 and 6."
+5,6,s01-A1a; s01-A1b; s01-A1c; s01-A1d; s01-A1e; s01-A1f; s01-A1g; s01-A2,Tools,5,,"Return folded work and private routes after everyone is heard. Test and match for two minutes, locate for one, replay a fair turn and benefit for two."
+5,6,s01-A3a; s01-A3b; s01-A3c; s01-A3d; s01-A3e,Privacy,3,,"Return the second face privately. Last three minutes of privacy replay, compare a preference then cover and report. Day 6 fresh slips get private same-day feedback after collection, separate from the sitting."

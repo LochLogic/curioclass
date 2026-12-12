@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-kindergarten
+unit: 1.1
+version: draft 1, not yet taught
+credit: ours
+teacher_note: Cut out the lower figure. Crease at both shoulders and leave arms loose. Keep the table still.
+---
+# At the art table
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 702" width="600" height="702" style="display:block;width:100%;max-width:6.7in;height:auto" role="img" aria-label="An empty art table with a tablet on a stand. One cutout figure with arms extended."><g stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="20" y="216" width="560" height="25" rx="3" fill="white" stroke-width="2"/><rect x="50" y="241" width="30" height="117" rx="0" fill="white" stroke-width="2"/><rect x="520" y="241" width="30" height="117" rx="0" fill="white" stroke-width="2"/><path d="M230 211H380L346 154H263Z" fill="#ddd" stroke-width="3"/><g transform="translate(306 108) scale(2.45) rotate(0) translate(-50 -50)"><rect x="10" y="20" width="80" height="60" rx="6" fill="#ddd" stroke-width="3"/><rect x="17" y="27" width="66" height="46" rx="1" fill="white" stroke-width="2"/><rect x="4" y="55" width="6" height="14" rx="2" fill="#222" stroke-width="2"/></g><g transform="translate(110 201) scale(0.76) rotate(45) translate(-50 -50)"><g transform="rotate(34 50 50)"><rect x="42" y="8" width="16" height="66" rx="2" fill="white" stroke-width="2"/><rect x="36" y="45" width="28" height="28" rx="6" fill="#ddd" stroke-width="3"/><path d="M42 74L50 94L58 74ZM38 53H62M38 63H62M42 18H58" fill="none" stroke-width="3"/></g></g><path d="M0 370H600" fill="none" stroke-width="1"/><g transform="translate(300 537) scale(3.05) rotate(0) translate(-50 -50)"><path d="M34 73V96H45L50 79L55 96H66V73" fill="#ddd" stroke-width="3"/><path d="M35 46H4V60H35V75H65V61M65 46H96V60H65V75H35V46Z" fill="#ddd" stroke-width="3"/><rect x="36" y="46" width="28" height="27" rx="3" fill="#ddd" stroke-width="1"/><circle cx="50" cy="27" r="16" fill="white"/><path d="M33 21L40 7H60L67 21H75H29" fill="#ddd" stroke-width="3"/><circle cx="44" cy="28" r="1" fill="#222"/><circle cx="56" cy="28" r="1" fill="#222"/><path d="M46 35 Q50 38 54 35" fill="none" stroke-width="2"/></g></g></svg></div>
