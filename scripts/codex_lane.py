@@ -153,6 +153,12 @@ def rooted(text, root=None):
 
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
+NO_BROWSER = """
+
+Note from the runner: do not launch Chrome, chrome-headless-shell, Playwright or any other browser yourself. In this
+sandbox the browser's GPU process is denied, it crashes, and it leaves an error dialog on the PC (Dec 11). To see
+printed pages, run the repo's own print and check scripts (they render outside your sandbox when the runner gates the
+course), or read the HTML and CSS."""
 REVISE = """
 
 Note from the runner (it wins over the job above where they differ): course {course} already holds earlier work (a
@@ -654,6 +660,7 @@ class Lane:
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
+                text += NO_BROWSER
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \

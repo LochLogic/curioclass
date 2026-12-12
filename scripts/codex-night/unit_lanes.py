@@ -441,7 +441,7 @@ class Lane:
             todo = [u for u in units if not written(course, u)]
             if todo:
                 self.starters(course, todo)
-                j = self.job(tag + '-write', self.brief('write', course, todo), cl.WRITE_MODEL)
+                j = self.job(tag + '-write', self.brief('write', course, todo) + cl.NO_BROWSER, cl.WRITE_MODEL)
                 if j is None:
                     return False
                 self.fix_once(j, course, tag + '-write')
@@ -451,7 +451,7 @@ class Lane:
                 need = [u for u in units if states.get(u) == 'open']
                 if not need:
                     break
-                j = self.job('%s-read%d' % (tag, r), self.brief('read', course, need), cl.CHECK_MODEL)
+                j = self.job('%s-read%d' % (tag, r), self.brief('read', course, need) + cl.NO_BROWSER, cl.CHECK_MODEL)
                 if j is None:
                     return False
                 self.fix_once(j, course, '%s-read%d' % (tag, r))
