@@ -154,3 +154,60 @@ No day files were read. At the data step retain the section's register addition 
 - All field 3 exit and check parts have shape notes, including all four W2 variants and the shared T sequence. No compound spoken stem found in section field 3. The full day allocations each total 30 minutes. The arithmetic for the full W sitting is 40 + 75 + 90 + 35 = 240 seconds and for T3 is 10 + 60 + 30 + 15 + 5 = 120 seconds. These leave no spare time for access assistance or movement beyond the stated allowances. A timed classroom trial would be needed to verify the short utterances.
 - Written ledger support includes u01-1 days 1-2 (Pip, rug ball, chart, cause, fair test, guess), u01-2 day 7 (bounded claims), u02-1 days 10, 13-14 (warmth, looks, picture rows and month), u03-1 days 20 and 22 (cycle, low ramp, retest), u03-2 day 25 (hands), u04-1 day 33 (mint and robin), u04-2 days 36 and 38 (place links, evidence and partner pointing), u04-3 days 40-43 (harm, captions, groups and rotating six), u05-1 days 44-48 (question board and comparisons), and u05-2 days 49-54 (design, independent drawing and return). The earlier day 43 route term does not by itself show prior use of the footprint scene.
 - No live site, staffing, washing capacity, equipment, physical cards, credited local observations or finished page word counts could be verified from the plans. The factory-air claim remains explicitly marked for a source check. The publication check covers the table, not the eventual drawings or any source ledger. No day artifacts or unrestricted data tables were used.
+
+## Fixes applied (2026-12-11)
+
+### First read
+
+1. **Applied.** Both sections now budget 45 seconds to present, 60 to mark, two 28-second partner rounds with four to switch and 15 to collect. Hear three short phrases per round.
+2. **Applied.** Recast 52D as grouped means by material and part of day. The eight directions are unchanged. No simultaneous samples or common start inferred.
+3. **Applied.** E58 now selects the action actually started. Collection, reuse and sorting each have a withheld change and a separate possible benefit.
+4. **Applied.** E48b now corrects a mistaken warmer arrow from equal marks. Retained the step prediction and post sentence.
+5. **Partly.** Restored ten teaching and ten observation minutes on 50 and 52 with three 200-second W groups each. The generated day 50 note still says eight and twelve. Lead to reconcile days.csv with scope lines 154 and 173.
+6. **Applied.** Preserved the two-minute T3 block. Hear individual revisions within five 21-second turns or retain simultaneous redraws when all draw.
+7. **Applied.** Kept one rotated W2 explanation. W3 retains all eight individual observations, free evidence selection and its own drawn light link.
+8. **Applied.** Replaced unit totals and percentage rules with the three descriptors per component, preserving delayed judgment and revisions.
+9. **Applied.** Short 58 runs 15 pairs concurrently for two 90-second rounds plus a minute to move and record. Log six in the first round.
+10. **Applied.** E46a asks for a replacement for an every-time claim using an initial tie and later sunny gain.
+11. **Applied.** Collect the independent sketch before a separate picture-match cue and shape. Remove the cards before materials and construction.
+12. **Applied.** D2d comes at the start and D2c at the child's actual placement. D3 now uses different prompts for another site's readings and the child's own cover.
+13. **Applied.** Day 61 gives the two count contrasts together before the common 90-second retry. G, H and D follow in separate 50-second rounds.
+14. **Applied.** Restored second-site comparison on 46 and second-patch evidence on 50. Return E47 on 49 and E50 on 52 when folded.
+15. **Applied.** Confirmed B14 in sources.csv for vehicles. Show and name exhaust at the pipe in the invented scene. Kept the factory check distinct.
+16. **Applied.** Day 56 assigns one category per table. Six 15-second cues with private marks leave 165 seconds for pond drawings.
+17. **Applied.** Separated the unit W, D and T directions into successive response cues with the section look-fors.
+18. **Applied.** The new adult collection scene uses six then one near water. Reserve five to two and seven to four for E59.
+
+### Independent read of December 12
+
+1. **Applied.** E58 selects the class action, using the withheld collection, fresh-sheet or eligible-container pair and a possible effect.
+2. **Applied.** Scheduled 60 seconds for E and I, 90 for both count turns and 50 each for G, H and D after feedback.
+3. **Applied.** Run both 90-second rounds in parallel and allow a minute to move and log the six names.
+4. **Applied.** Corrected the comparison to averages for each time band, including dirt and gravel. Kept all eight directions.
+5. **Applied.** W2 hears one rotated reason. W3 uses individual comparison marks and a freely chosen evidence link drawn on that pair.
+6. **Applied.** Removed points and percentage claims from both unit plans. Keep support and separate dates for revision and judgment.
+7. **Partly.** Sealed all 52D records for W and supplied a dated or labeled practice slide alternative. The generated day 44 note still discloses morning looks. Lead to correct days.csv.
+8. **Applied.** Replaced the rooftop repetition with a correction requiring both an earlier tie and a later difference.
+9. **Applied.** Required correction of a puppet's warmer arrow from two equal water marks.
+10. **Applied.** The adult collection pair changes six loose bottles to one near water. Hold both reminder and fence sequences and Pip for E59.
+11. **Applied.** Split independent design from picture selection. One folded piece can provide support and shade. Judge functions on the actual build.
+12. **Applied.** D2d opens the short build. Check D2c against actual placement at the visit and inspect revisions before exposure.
+13. **Applied.** Removed the supplied shadow edge. Children locate its end from the vertical light path before hearing the seat record.
+14. **Applied.** Replaced ambiguous haze with an invented observed exhaust plume. Confirmed the existing B14 vehicle source row separately from factory effects.
+15. **Applied.** Split read-aloud cues in both unit tables. Retained component boundaries and original evidence.
+16. **Applied.** Box and fold E47a before uncovering E47b. The switch uses presentation time and there is one collection.
+17. **Applied.** Replaced the sweep with eight left, right or tie marks in varied order. Reserved time to check the selected link.
+18. **Applied.** G now uses a labeled preventive plan within Compare. Never alter an unequal observed run.
+19. **Applied.** Return both E58 marks, model a missing effect link and retry the arrow. Use the parallel F card only for a stated universal rule.
+20. **Applied.** Add an E57 effect mark before talk and prioritize six unheard children on day 58. Keep speech and drawing separate.
+21. **Applied.** Model aligning a single site's rows. Supply the same alignment and a mask for the new two-corner comparison.
+22. **Applied.** Added next-school-day judgment after each short sitting for five, five, ten and ten children. Kept the regular twenty and ten split.
+23. **Partly.** Retained the two-adult outdoor routine, washing for all and photo route. The planned rows already reflect these changes. The day writer must verify implementation before refreshing written days 55, 57 and 59.
+24. **Partly.** Corrected the planned exhibit and one-reason rows through the ledger commands. Written day 52 still describes the earlier cards. Refresh that record only after day evidence changes.
+
+### For the lead
+
+- Unit plan and generated day notes. The editable directions follow scope. Reconcile the day 44 reserve and day 50 short route in the underlying day rows, then regenerate the unit day list.
+- Ledger and day implementation. Verify the actual day 52 cards and single reason, and days 55, 57 and 59 adult and washing arrangements, before changing written evidence. Keep the revised day 58 practice away from bottles at the drain.
+- Day data. Align the day 52 opening with the five-minute return and one-minute conclusion. Preserve the reserved tasks and hand-backs detailed in both lower-layer lists.
+- No brief or template fault identified.
