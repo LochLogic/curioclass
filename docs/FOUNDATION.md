@@ -6,7 +6,7 @@ tools) is built on this page and may not contradict it. Until today these lines 
 docs/ROADMAP.md, docs/ADOPTION-BAR.md and docs/agents/decisions/BASELINE.md; those files keep their detail and now
 point here. Where one of them disagrees with this page, this page wins and the other file is fixed.
 
-It changes rarely, and only with Cory. The layers and the order of work are in docs/ROADMAP.md ("The layers").
+It changes rarely, and only with the owner (Cory Lemay). The layers and the order of work are in docs/ROADMAP.md ("The layers").
 
 ## 1. What it is for
 
@@ -120,13 +120,16 @@ Decided 2026-11-11 (Cory), from the discussion recorded in docs/agents/decisions
 
 ## 7. How the work is checked
 
-1. **The curriculum expert reads cold, often** (docs/agents/EXPERT.md). Cory's attention and a teacher's are the
-   scarce things, so frequent cold reads by the expert, which teaches itself from outside sources first, are the
-   main review at every layer. It is the main read, not the only one (changed 2026-11-11, when Cory accepted the cold strategic review). The
-   writer and the expert are the same kind of model, so a cold read removes anchoring but not a shared mistake.
-   Three things stand beside it: the sources the expert must open before it judges (the pedagogy and standards
-   data, which Cory expects to grow), a script for everything that can be computed (item 2), a Codex read of a
-   different model kind, and the agent reads in item 3.
+1. **A cold final read by Claude turns a layer green** (Lemay, 2026-12-03; AGENTS.md, "Reads and stamps";
+   docs/pipeline/FINAL-READS.md). The owner's attention and a teacher's are the scarce things, so a fresh Claude
+   agent that reads cold, studies its sources first and fixes the hard faults it finds is the main review at every
+   layer, and only its passing read, stamped on the exact files, makes a layer green. Before it, other models
+   (Codex, Gemini) write and read as contributors: a read of a different model kind that catches faults early but
+   never turns a layer green. A cold read removes anchoring but not a mistake every model shares, so three things
+   stand beside it: the sources a reader must open before it judges (the pedagogy and standards data, which the
+   owner expects to grow), a script for everything that can be computed (item 2), and the agent reads in item 3.
+   The curriculum expert brief (docs/agents/EXPERT.md) still serves the expert reads named in item 3 and the
+   whole-course cold read at a course's finish.
 2. **A machine checks what a machine can** (BASELINE rule 27). Standard codes, day counts, coverage of every part
    of a standard, and every answer that can be computed. A key the script cannot reproduce fails the build.
 3. **Reads beside the expert** (Cory, 2026-11-11; BASELINE rule 28; changed 2026-11-14). Every row below is

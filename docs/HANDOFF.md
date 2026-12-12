@@ -71,7 +71,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   for a blind read (issue #353, `outside-ok`).
 - **Work board:** curioclass.org/ops, rebuilt from main on every push by .github/workflows/ops.yml (scripts/ops_board.py to R2, served by worker/index.js; noindex, unlisted), not by the site deploy. Hatched blue cells (h) are Codex-read but held by the chain; the bubble says which grade or layer they wait for.
 - **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
-- **Funding outreach** is active: [funding/OUTREACH-PLAN.md](funding/OUTREACH-PLAN.md), Part 6. Cory sends everything.
+- **Funding outreach** is active and the owner sends everything. Funding files stay out of this public repository: docs/funding/ moved to the owner's PC archive on 2026-12-12 (it remains in git history).
 - **Parked:** later.csv, open rows. Older paused work is described in the history files.
 
 Courses run by [COURSE-RUN.md](COURSE-RUN.md); [PRODUCTION-PATH.md](PRODUCTION-PATH.md) is the record of why the four core subjects were planned top down, one layer at a
@@ -170,7 +170,6 @@ Each rule lives in one doc. Dated reports go in docs/reviews/; retired docs are 
 | data/instruments.csv, scripts/instruments.py | The instrument list (what a day may name as a tool), demand and gaps |
 | docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Old tool build waves and bins: the catalog, now a parts bin (DESK-ANSWERS 2026-12-09) |
 | docs/agents/*.md | Briefs for each agent role (SPEC, BUILD, REFINE, CODEX-*, DAY-WRITER and others) |
-| docs/funding/ | Funding: OUTREACH-PLAN.md (plan, queue, tracker), SCALE.md (counts and sends), CONTACTS.md, PROSPECTS.md, LEGAL-HOME.md |
 | docs/CONSOLIDATION-PLAN.md | The consolidation, steps 0 to 6 (reports in docs/reviews/consolidation/) |
 | data/plans/course-list.csv | The 120 courses: id (the frame slug), subject, grade, core, term, status (data/plans/README.md) |
 | data/plans/math-4/, docs/courses/math-4/ | The grade 4 math pilot, kept blind, reconciled under later.csv L13; not a course id |

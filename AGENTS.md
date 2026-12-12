@@ -1,7 +1,8 @@
 # Working in the Curio Class repository
 
 Read this first, whatever model you are. Curio Class is a free K-12 curriculum and tools site. Several workers
-(Codex, Claude on more than one account, people) work in this one repository.
+(Codex, Claude on more than one account, people) work in this one repository. The owner is Cory Lemay: the records
+say "Cory" up to 2026-11-30 and "Lemay" from 2026-12-01, and both mean the same one person.
 
 Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
 that bind every job; the rest of this page is for the lead and the course lanes.

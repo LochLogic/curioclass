@@ -56,7 +56,7 @@ align up (AGENTS.md).
 | Subject | Done | Next |
 |---|---|---|
 | Social studies | Unit plans; sections K to 5; K to 3 days; grade 4 days (waterfall) | Grade 4 and 5 days, then their key reads; grade 6 and up |
-| Science | Unit plans; K to 3 days signed off | The waterfall is re-running K sections and days; K to 3 to live (picture art, the owner's word) |
+| Science | Unit plans; K to 3 days signed off | K to 3 to live (picture art, the owner's word); the lanes skip these signed-off days, then grade 4 and up |
 | ELA | Unit plans; K to 3 days | The waterfall's K data and days, then up |
 | Math | Unit plans; K sections and days (waterfall) | K finishes early in the next pool, then grade 1 |
 | Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |
@@ -165,7 +165,7 @@ and tools are beyond 75 percent complete. Course and unit pages are built but hi
 
 ## Track 5: Outreach and funding
 
-Detail: docs/funding/. Funding outreach is active and Cory sends everything. Reach is measured without tracking
+Funding work is kept off the public repository (moved to the owner's PC archive 2026-12-12). Funding outreach is active and the owner sends everything. Reach is measured without tracking
 (server-side request counts, teacher stories by email; never student analytics). Teacher channels and any wide
 announcement wait for marketing to start.
 

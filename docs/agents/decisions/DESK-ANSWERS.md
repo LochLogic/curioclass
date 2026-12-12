@@ -2779,3 +2779,16 @@ and HANDOFF.md.
   pool goes to the core four's days first.
 - **Soft stop** (Dec 12, 14:46 MST): all lanes stopped at 85 percent of the pool used, 15 percent saved. The
   post-session review and its four open calls: https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
+
+## 2026-12-12: Continuity sweep answers (Lemay, in the docs sweep thread)
+
+- **Signed-off days are not rewritten by lanes.** The waterfall's rewrite of science K was not intended (it came from
+  the lane scripting); lanes skip signed-off days, which change only by the ripple rule (COURSE-RUN.md, "The
+  waterfall").
+- **One owner:** Cory Lemay is the owner's full name; "Cory" and "Lemay" in the records are the same person
+  (AGENTS.md, top).
+- **FOUNDATION 7.1 updated** to how reads work since 2026-12-03: a cold Claude final read turns a layer green, other
+  models read as contributors.
+- **Funding files leave the public repository:** docs/funding/ moved to the owner's PC archive
+  (S:\CurioClass-archive\docs-funding-2026-12-12\, INDEX.csv); it stays in git history. site/funding.json stays
+  public by design.

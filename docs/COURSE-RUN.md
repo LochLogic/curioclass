@@ -32,7 +32,10 @@ grade's sections start once its units and the next grade's units are green, and 
 next grade's sections are green. Key reads come after days (stage 5, "Keys after days"). Unit plans run in
 `scripts/codex-night/unit_lanes.py`, sections and days in `scripts/codex_lane.py` (one lane per subject). Only the
 core four subjects write days today; the other subjects stop at sections and plan data until the owner lifts the
-day hold (2026-12-12; `build/lanes/<lane>/ONLY` on the PC).
+day hold (2026-12-12; `build/lanes/<lane>/ONLY` on the PC). Lanes skip days that are already signed off (science K
+to 3, and any course whose days carry a `signed-off` version line): a signed-off day changes only by the ripple rule
+(DESK-ANSWERS, 2026-12-06), never by a lane rewrite. The first run rewrote science K's (Lemay, 2026-12-12: not
+intended); the lane fix is with the Codex lanes.
 
 ### The same five parts at every stage
 
