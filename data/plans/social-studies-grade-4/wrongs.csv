@@ -395,7 +395,7 @@ C1-K41-4,A path map proves nicest smell.,,,C,The source does not record that pre
 C1-P41-CP,Both are independent countries.,,,E,Distinguish a division from its containing country.
 C1-P41-A,The square is east of the circle.,,,B,Use the downward north arrow.
 C1-P41-C,"A stays at 60 N, 50 W.",,,G,Read target latitude then longitude.
-C1-P41-D,The right location proves quietest.,,,C,A location detail cannot establish a preference.
+C1-P41-D,The right location proves this is the nicest spot.,,,C,A location detail cannot establish a preference.
 C1-P41-B,210 kilometers,210,210,M,Omits the half-bar portion.
 C1-X41,The bridge is south because the card says so.,,,D,Repeats the card instead of checking the separate map and north arrow.
 s03-X42,Old buildings are fun.,,,N,"This is a preference, not an answerable supporting question about evidence."
