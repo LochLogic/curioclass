@@ -259,6 +259,20 @@ class Lane:
     def stopped(self):
         return (LANES_DIR / 'STOP').exists() or (self.dir / 'STOP').exists()
 
+    def resume_waiting(self):
+        """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
+        WAITING). Waterfall and core-unit waits are recomputed by the lane, so they are not resumed. False when stopped."""
+        w = self.dir / 'WAITING'
+        if not w.exists():
+            return True
+        lines = w.read_text(encoding='utf-8').splitlines()
+        key = next((l[5:].strip() for l in lines if l.startswith('key: ')), '')
+        if not key or key.endswith((':waterfall', ':units', ':key-read')) or key in self.done():
+            return True
+        why = '\n'.join(l for l in lines[2:] if not l.startswith('When done:')) or key
+        self.log('open WAITING from the last run: %s' % key)
+        return self.wait_for_lead(key, why)
+
     def wait_for_lead(self, key, why):
         """Write WAITING and poll until the lead marks the key done or removes WAITING. False when stopped."""
         w = self.dir / 'WAITING'
@@ -587,12 +601,24 @@ class Lane:
     def run(self):
         keep_awake(True)
         self.log('lane starts: %s' % ' > '.join(LANES[self.subj]))
+        if not self.resume_waiting():
+            return
         fails = 0
         for course in LANES[self.subj]:
             only = self.only() or set()
             if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            if only and (self.dir / course / 'queue.txt').exists():
+                # a course whose every job ONLY lets run is done has nothing to wait for: go up the ladder without
+                # re-gating it (Dec 12: plan fixes reopen a course's unit plans, so a restarted lane holding days
+                # sat at its finished K course waiting on unit reads)
+                steps, _ = self.queue(course)
+                done = self.done()
+                if steps is not None and not any(s['kind'] in only and s['kind'] not in ('LEAD', 'RETOOL')
+                                                  and '%s:%s' % (course, s['num']) not in done for s in steps):
+                    self.log('%s: every %s job done; the rest held by ONLY; lane goes on' % (course, ' '.join(sorted(only))))
+                    continue
             if self.gen in subjects.CHAIN_RUN and not self.wait_for_waterfall(course):
                 return
             if self.gen not in subjects.CHAIN_RUN and not self.wait_for_core_units(course):
