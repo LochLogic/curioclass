@@ -8,100 +8,140 @@ credit: All ours.
 ---
 # Section 4.2 teacher key
 
-Teacher only. Keep off child pages and displays. Read each item stem exactly. Read its stimulus first as written below; one ask per turn. Pictures and invented scenes do not assert real-world facts. Mark only shown, shown with help, not yet seen. Leave unheard explanations pending; distinguish access from mathematical help.
+Teacher only. Keep covered. Say "Invented for practice." Read the setup and the single prompt. Allow a child to point, move pieces, speak or direct a scribe. Everyone leaves paper evidence on a paper task. Use shown, shown with help or not yet seen. Note access support separately. Assign a letter only for the observed error. A wrong number or an unexplained choice alone does not show its cause.
 
 ## s04-X68
 
-Read: Show taking three beans out of this pile.
+Set out large paper beans matching the picture. Say "Use marks to show where the beans end up."
 
-Look for: Ten first, three moved, seven remain.
+Read  
+Show taking three beans out of this pile.
 
-Ten large paper bean pictures in a pile. "Show taking three beans out of this pile." All move three off and trace/ring what remains; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Unheard reasons remain pending. | Shape: Independently remove a specified part from a fresh loose whole; practice corrects already-moved square layouts or follows directed partitions, never independent new-pile removal. Paper beans replace real beans.
+**Look for**  
+Ten first, three moved, seven remain.
 
-Shown: seven ringed, three outside. | Not yet seen: Adds three (C); rings the removed three as remaining (E).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Adds three (C) (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; rings the removed three as remaining (E). (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Judge the removal of three. The paper can show what remains without another spoken total.
+
+Shown: seven ringed, three outside.
+
+Not yet seen: Adds three (C); rings the removed three as remaining (E).
 
 ## s04-X69
 
-Read: Tell a joining story for these pictures.
+Show both boat panels. Say "This is Rin’s play space on the left. Make your own marks first. Use the paper boats to tell your partner."
 
-Look for: One first, nine join, ten now.
+Read  
+Tell a joining story for these pictures.
 
-Silent toy-boat panels show one in play and Rin bringing nine more. "Tell a joining story for these pictures." All make paper action marks independently, then enact for partners; teacher hears six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Independently narrate/enact a silent joining scene with a partner; practice supplies a missing action in adult-started square stories, never creates complete stories from silent panels or uses boats.
+**Look for**  
+One first, nine join, ten now.
 
-Shown: "Rin had one boat and brought nine more; ten now." | Not yet seen: Counts just nine arrivals as the whole (B).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Counts just nine arrivals as the whole (B). (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+The story and movement must include the original boat and the arrivals. Ten follows from the action. Do not require a second answer.
+
+Shown: "Rin had one boat and brought nine more; ten now."
+
+Not yet seen: Counts just nine arrivals as the whole (B).
 
 ## s04-X70
 
-Read: Tell this story back.
+Say "Draw reminders for the story. Rin puts six puppets on a stage. Rin adds two puppets. How many now?"
 
-Look for: Six first, two joining, whole-question, in order.
+Read  
+Tell this story back.
 
-Read: "Rin puts six puppets on a stage. Rin adds two puppets. How many now?" Ask: "Tell this story back." All draw sequence reminders; hear six before any solving. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Retell a complete unseen heard story before solving; practice predicts missing events with adult cues or finishes partial retellings, never retells an entire unseen story or uses puppets.
+**Look for**  
+Six first, two joining, whole-question, in order.
 
-Shown: "Six puppets, two more, how many now?" Eight is a later solution, not a second exit ask. | Not yet seen: Retells only two arrivals as the whole (B).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Retells only two arrivals as the whole (B). (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: "Six puppets, two more, how many now?" Eight is a later solution, not a second exit ask.
+
+Not yet seen: Retells only two arrivals as the whole (B).
 
 ## s04-X71
 
-Read: Tell this story back using these pieces.
+Point to Outside and Inside. Say "Trace where your pieces go. Rin has nine trucks outside and parks six inside. How many stay outside?"
 
-Look for: Nine first, six inside, three outside.
+Read  
+Tell this story back using these pieces.
 
-Read: "Rin has nine trucks outside and parks six inside. How many stay outside?" Ask: "Tell this story back using these pieces." All move counters across paper regions and trace; hear six retell. | Every child retains paper marks; hear only roster six, one 45-second turn each. Unheard reasons remain pending. | Shape: Independent retelling coordinated with object/location action; practice follows adult narration event by event or repairs partial cues, never independently retells while moving or uses trucks.
+**Look for**  
+Nine first, six inside, three outside.
 
-Shown: three traced outside, faithful retelling. | Not yet seen: Six reported outside (E); nine joined by six (C).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Six reported outside (E) (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; nine joined by six (C). (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Keep the outside question in the retelling. The three outside can be shown by the model alone.
+
+Shown: three traced outside, faithful retelling.
+
+Not yet seen: Six reported outside (E); nine joined by six (C).
 
 ## s04-W70
 
-Read: Finish this missing story event.
+Read  
+Finish this missing story event.
 
-Look for: Two incoming marks, four altogether.
+**Look for**  
+Two incoming marks, four altogether.
 
-Adult tells a two-and-two square story with missing event; supplied first two and arrow, incoming panel blank. | Unscored paper returned with feedback in next named repair/revision; same marking scale if a judgment is recorded.
+Adult tells a two-and-two square story with missing event; supplied first two and arrow, incoming panel blank.
 
-Shown: Two incoming marks restored. | Not yet seen: Only incoming two as whole.
+Unscored paper returned with feedback in next named repair/revision; same marking scale if a judgment is recorded.
 
-Wrong ideas: Only incoming two as whole. (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: Two incoming marks restored.
+
+Not yet seen: Only incoming two as whole.
 
 ## s04-P68
 
-Read: Correct the marked remaining group.
+Read  
+Correct the marked remaining group.
 
-Look for: Three squares remain after two of five move.
+**Look for**  
+Three squares remain after two of five move.
 
-Five-square whole with two already set aside, remaining group wrongly ringed. Adult guides action. Also demonstrate all five moved, zero remain. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Five-square whole with two already set aside, remaining group wrongly ringed. Adult guides action. Also demonstrate all five moved, zero remain.
 
-Shown: Three in question region ringed. | Not yet seen: Moved two ringed as remaining.
+Supplied practice record, unscored; mathematical help recorded separately from access.
 
-Wrong ideas: Moved two ringed as remaining. (E). Only observed matching action/reason establishes this letter.
+Shown: Three in question region ringed.
+
+Not yet seen: Moved two ringed as remaining.
 
 ## s04-P69
 
-Read: Finish this missing joining action.
+Read  
+Finish this missing joining action.
 
-Look for: One square joined by three makes four.
+**Look for**  
+One square joined by three makes four.
 
-Adult starts invented Rin square story, supplies initial one and incoming three, stops before move. Partners finish directed action together. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Adult starts invented Rin square story, supplies initial one and incoming three, stops before move. Partners finish directed action together.
 
-Shown: Incoming three join the first one. | Not yet seen: Only incoming three retained.
+Supplied practice record, unscored; mathematical help recorded separately from access.
 
-Wrong ideas: Only incoming three retained. (B). Only observed matching action/reason establishes this letter.
+Shown: Incoming three join the first one.
+
+Not yet seen: Only incoming three retained.
 
 ## s04-P71
 
-Read: Complete this supplied object record.
+Read  
+Complete this supplied object record.
 
-Look for: Seven first, three moved, four remain.
+**Look for**  
+Seven first, three moved, four remain.
 
-Adult narrates events one at a time; supplied last movement incomplete. Every square represents one story piece. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Adult narrates Rin having seven square pieces and moving three to a tray, one event at a time. Each counter stands for one square.
 
-Shown: Fourth remaining piece retained. | Not yet seen: Moved three as remaining.
+Supplied seven-square drawing has only two removal marks. Restore the third, then ring four remaining on the mat.
 
-Wrong ideas: Moved three as remaining. (E). Only observed matching action/reason establishes this letter.
+Supplied practice record, unscored; help recorded separately from access. Any recorded judgment returns day 72 Return and repair.
+
+Shown: Third removal mark restored; four remaining squares ringed.
+
+Not yet seen: Moved three as remaining.

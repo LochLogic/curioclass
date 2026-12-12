@@ -690,7 +690,7 @@ s04-X74,four-off/two-left chosen because moved/remaining parts confused (E).,,,E
 s04-X75,Moved six ringed as remaining (E).,,,E,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-X76,"Treats removal as joining, seventeen (C).",,,C,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-X77,Treats only eight open boxes as the whole (B).,,,B,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
-s04-X78,Removal selected as plus (H),,,H,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
+s04-X78,Moves five away to model the incoming five (H).,,,H,Only with evidence that plus was taken as removal. A choice alone cannot identify the reason.
 s04-X78,incoming five treated as whole (B).,,,B,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-X79,Refuses because nine comes first (D),,,D,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-X79,marks only two as whole (B).,,,B,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
@@ -721,7 +721,7 @@ s04-F1a-talk-82,Eight cannot come first.,,,D,"Code only when the corresponding a
 s04-F1b-talk-82,Four moved means four remain.,,,E,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-W65,Only second group shown.,,,B,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-W70,Only incoming two as whole.,,,B,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
-s04-W75,"Rings crossed pair as group still on mat, error E.",,,E,"Both groups contain two; diagnose selected crossed group, never numeral two."
+s04-W75,"Rings crossed pair as group still on mat, error E.",,,E,Only an explicit reversal while attempting the change shows E. A second valid cross-out earns credit without another mark.
 s04-W78,Rejects result-left solely for order.,,,D,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-W82,Rejects result-left solely for order.,,,D,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
 s04-T83-A,Eight with one wheel visibly skipped.,,,A,"Code only when the corresponding action or reason is observed, never a wrong numeral alone."
@@ -744,7 +744,7 @@ s04-P74,Adds incoming marks to taking-away story.,,,C,Only observed matching act
 s04-P76,Incoming arrow for removal.,,,C,Only observed matching action/reason establishes this letter.
 s04-P77,Question asks only incoming group as whole.,,,B,Only observed matching action/reason establishes this letter.
 s04-P79,Rejects six on left solely for order.,,,D,Only observed matching action/reason establishes this letter.
-s04-P80,Four moved counted as answer without locating remainder.,,,E,Only observed matching action/reason establishes this letter.
+s04-P80,Points to the crossed four as the group still on the mat.,,,E,"The two parts have equal counts. Code E only for an explicit reversal, never from four alone."
 s04-P81,Five after no arrival.,,,F,Only observed matching action/reason establishes this letter.
 s04-P83,Moved group used for question location.,,,E,Only observed matching action/reason establishes this letter.
 s04-P67-one,Four unchanged after one joins.,,,G,Observed ignored arrival.
@@ -2151,3 +2151,4 @@ s03-P53-check,Picks the taller carton by its shifted far end.,,,G,"Set the low, 
 s03-P54-talk,Chooses by the far end while the starts are apart.,,,G,Accept pointing to the starting ends at a common line before looking at far ends.
 s03-P56-talk,Points below the waterline.,,,x,Accept pointing to the unfilled region of the receiving practice cup.
 s03-P56-order,Starts with the pour before the cup is full.,,,x,"Point first to the full small cup and empty larger cup, then the pour. Use only the demonstrated cups."
+s04-A83-F1,Links a false five-equation and identifies only the arriving five as the whole.,,,B,Use the original observation once. A false link by itself does not establish B.
