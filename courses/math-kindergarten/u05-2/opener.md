@@ -6,27 +6,32 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 ---
-# Section 5.2 opener
+# Section 5.2 · Matching stories and equations
 
-Equals relates equal quantities; connect pieces, supplied drawings and both equation orders. Use six-square partial models, 6 = 2 + 4 alongside 2 + 4 = 6. In labeled stories, swapping category counts can change the allocation. Rin is the sole actor. Every practice story is invented for practice. Supported correction of a partial record is distinct from independent generation.
+Build both sides of an equation. Slide a square from one part to the other, draw the new groups and connect each count to its place. Read the equal sign as “is the same amount as.” A total can come first. Let children direct your pencil for a picture and dictate its equation.
 
-Read every word and equation aloud; no independent reading. Before class print practice and exit masters at 18 point or larger, the local record and key-teacher.md. Keep the teacher key private. Never show held exit/end layouts, pictures or independent response formats in practice. Use the supplied partial records for corrections. The separate loose-piece task lets children choose and sketch parts on plain mats. Finite number pairs recur in full-range records, but independent cases/layouts are held.
+On day 92 show both groups already present, then a separate scene with an arrival. One counter stands for one story object. A dot can show an object and an arrow can show its motion. From day 93 on, two parts have names. Moving an entire group to the opposite label can change the solution, even when the two counts stay the same. An empty category is possible. On day 94 contrast long and short paper blocks at the same width. On day 95 keep the first tile picture visible as partners change the counts. On day 96 show one event at a time. Ask partners to follow the action before they check the total.
 
-Keep ledger wording: Partner turns, Return and repair, Paper count-dot record, Counting centers, Close retained observation records, and Five occupied cells and five-and-some on joined 5-frames. Demonstrate intended reviews afresh before use; never assume planned teaching has happened. There is no readiness assessment; day 87 retrieval is unscored.
+## Before class
 
-Paper squares replace counters; adult-cut paper shapes replace blocks; marked strips replace cubes; folded paper replaces cups; draw frames as two rows of five. Patterns distinguish categories without color. Supervise large pieces; replace mouthed/damaged pieces with drawn marks. Pictures only, no real food, required fingers, fine cutting or hidden children. Use high contrast, tactile outlines, nonslip mats, broad crayons, signing or directed adult marks. One shared screen may enlarge a master; every task works on paper. Without a printer, draw the same full-size stimulus.
+Keep [the private key](key-teacher.md) with the teacher record. Read every word, card and picture label aloud. Say “Invented for practice” before each story. Only Rin acts. Use each day's practice sheet for the supplied picture and separate loose-piece sketch. Save the named half slip for the exit ticket. Give each page once. Keep the originals in a private folder.
 
-Each eight-minute half-slip exit uses launch 1, six concurrent paper minutes including six same-ask 45-second observations, and collection 1. Children keep working while the teacher hears or watches the six. A child may pass in public talk. All thirty return paper; unheard reasons stay pending. Rotate exit groups 1-6, 7-12, 13-18, 19-24, 25-30 over each five exits. Later speech on another case is not proof of an earlier unheard explanation. Use only shown, shown with help, not yet seen. Help, names heard, scheduling and dates have separate cells. A wrong numeral alone cannot establish a register letter.
+Paper squares replace counters; adult-cut paper shapes replace blocks; marked strips replace cubes; folded paper replaces cups; draw frames as two rows of five. Patterns distinguish categories without color. Supervise large pieces. Replace mouthed/damaged pieces with drawn marks. Pictures only, no real food, required fingers, fine cutting or hidden children. Use high contrast, tactile outlines, nonslip mats, broad crayons, signing or directed adult marks. One shared screen may enlarge a master. Every task works on paper. Without a printer, draw the same full-size stimulus.
 
-More than ten of thirty with the same observed letter triggers one five-minute class repair. Otherwise use the same slot with a small group while others correct familiar records. Ten minutes holds at most two sequential actions including fresh retries. Additional needs stay pending. [The private teacher answer key](key-teacher.md) gives wrong beside right. Predictions and timings are untested.
+Set out the part mats, game cards and feedback sheets from section 5.1. In Partner turns each child directs for 45 seconds. Allow two minutes together to handle and check the pieces and 30 seconds to sketch. For the Mixed untimed within-five supplied-record game, read the four prompts for the day in order. Use one minute per round with an immediate partner check and one to file marks. A child without a partner checks with pieces.
 
-Connected work gives two one-minute Partner turns, then everyone returns marked paper. The teacher circulates without promising thirty oral turns. Five daily game minutes use the four fixed rounds in u05-1/game-cards.md with immediate collection/partner feedback; demonstrate day 87 before rehearsal. No timer. Day 100 puts games in connected rehearsal; conferences/centers hold them on days 101-103.
+## What to watch for
 
-One child: counting 3, demonstration/rehearsal 5, paper work 9, repair 5, exit/conversation 8 minutes. Adult alternates roles. Split sittings as needed. Independent evidence replaces repetition; preserve written feedback, later revision and then judgment.
+- **A** A piece is missing. Touch each piece and move any unused one onto a mat.
+- **B** A pair repeats. Compare counts by label when labels matter. On plain mats compare the two counts in either order.
+- **C** A child rejects a true equation because the total comes first. Build each side and match the amounts.
+- **F** One piece belongs to both parts. Follow it to one mat and remove the extra assignment.
+- **G** A child accepts a record solely for its final total. Show where the arriving pieces started and trace their path. Keep an unexplained choice descriptive.
 
+More than ten of thirty showing one error calls for a five-minute class repair. For fewer children, use a small group in the same time. Return the work for one minute, model and correct for two, then use a fresh example for two.
 
-Pieces: practice-91.md and exit-91.md, practice-92.md and exit-92.md, practice-93.md and exit-93.md, practice-94.md and exit-94.md, practice-95.md and exit-95.md, practice-96.md and exit-96.md. Teacher key and local record are here. Family note and master record in u05-1. 
+## Exit tickets
 
-Part-mats.md and feedback.md in u05-1 supply reusable blank regions. Use the supplied starters for repairs and plain mats for child-led loose-piece work. Keep assessment masters covered until collection.
+Use one minute to read the scene and prompt. Allow two minutes for everyone to begin marking, then six private turns of 45 seconds each on the same prompt while the class finishes. Use the last half minute to collect. On day 96 allow six minutes of concurrent work including the six turns and one minute to collect after the one-minute launch.
 
-Child-led work replaces four repeated-correction minutes, never adds time. Both partners have a 45-second directing turn; two minutes cover handling/checking and thirty seconds a small sketch. Return every sketch with the next named exit-feedback packet. Large paper key shapes or square stand-ins are enough. On day 100 these four minutes replace the four partner-record correction minutes; the five within-five game minutes remain. The practice sheets contain the reusable row for each whole, not a separate new prompt for each repeated use.
+Use the groups on record.md. All children mark paper or direct marks. Public talk is optional. Keep the evidence on paper separate from what you hear. Use shown, shown with help or not yet seen. Record help separately. A wrong numeral alone does not establish a cause.
