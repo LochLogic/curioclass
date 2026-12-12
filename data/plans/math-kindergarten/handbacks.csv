@@ -557,3 +557,6 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s02-T40-track s02-T40-M s02-T40-stop s02-T40-total,Return,0,,Return the selected work with the daily packet in the same five-minute correction. Keep initial and revised evidence separate.
 37,43,s02-O37 missing method turns,Flagged,20,,"Only for children without a seen method or a recorded reason. Up to four groups of six, 30 seconds setup plus six 45-second turns per group. Use freed minutes for missing conferences. Overflow goes to day 44."
 43,45,s02-O37 late words and makeup reasons,Unit,0,,Give the child the late method record and any reason slips for private revision with the day 45 packet. Mark afterward.
+19,20,s02-P19-link,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
+21,22,s02-P21-size,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
+24,25,s02-P24-link s02-P24-totals,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
