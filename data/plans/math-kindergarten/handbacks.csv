@@ -563,3 +563,5 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s02-P25-start,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
 26,27,s02-P26-spaces,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
 28,29,s02-P28-left,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
+30,31,s02-P30-talk,Return,0,,Return observed partner responses with the dated packet in the same five minutes. No extra turn.
+31,32,s02-P31-talk,Return,0,,Return observed partner responses with the dated packet in the same five minutes. No extra turn.

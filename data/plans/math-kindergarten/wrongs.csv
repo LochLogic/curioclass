@@ -2092,3 +2092,5 @@ s02-P24-totals,Calls eight fewer than five despite an accurate count.,,,I,Record
 s02-P25-start,Points to the last square instead of the start.,,,x,Use only observed action or words. Accept pointing or signing.
 s02-P26-spaces,Indicates all five because both strips have five spaces.,,,P,Use only observed action or words. Accept pointing or signing.
 s02-P28-left,Skips one of the three squares and reports two.,,,K,Use only observed action or words. Accept pointing or signing.
+s02-P30-talk,Includes the two empty spaces.,,,x,Record only what the child actually showed or said.
+s02-P31-talk,Says the label must change because the squares spread out.,,,B,Record only what the child actually showed or said.
