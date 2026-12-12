@@ -33,27 +33,27 @@ social-studies-grade-4,u01-1,2,case,Exit Water Map: Hudson Bay and Lake Winnipeg
 social-studies-grade-4,u01-1,3,case,"Exit Physical Map: Sierra Madre Occidental, Mojave Desert, missing-label inference","new reserved exit case; never teaching; new exit only; the missing-label inference is now practice paper P3-E on Map A, not part of this case",written,
 social-studies-grade-4,u01-1,4,case,Exit Hemisphere Map: Canadian Shield and Amazon Basin region outlines by continent,"new reserved exit case; never teaching; real-place positions source to check; new paired exit only, never practice; related to social-studies-grade-2 u02-1 day 18 (Amazon by compass word); new map and task",written,
 social-studies-grade-4,u01-2,5,model,"paper strip laid end to end on a scale bar, counted in whole bars",review of social-studies-grade-3 u01-3 day 7,written,
-social-studies-grade-4,u01-2,,term,centimeter: paper length read with a ruler,new; planned draft,planned,
+social-studies-grade-4,u01-2,5,term,centimeter: paper length read with a ruler,new; planned draft; Read and use the definition on the scale page.,written,yes
 social-studies-grade-4,u01-2,5,term,kilometer: ground-distance unit,new; planned draft; New unit name; supplied approximate table.,written,
 social-studies-grade-4,u01-2,5,term,mile: ground-distance unit,new; planned draft; New unit name; supplied approximate table.,written,
 social-studies-grade-4,u01-2,5,term,half bar: one of two equal bar lengths,new; planned draft; New; folded equal halves.,written,
-social-studies-grade-4,u01-2,,term,conversion table: supplied approximate equivalent distances,new; planned draft,planned,
+social-studies-grade-4,u01-2,5,term,conversion table: supplied approximate equivalent distances,new; planned draft; Read and use the definition on the scale page.,written,yes
 social-studies-grade-4,u01-2,7,term,extent: the area a map covers,new; planned draft; New; distinguish coverage from distance scale.,written,
 social-studies-grade-4,u01-2,7,term,"cultural feature (something people make, learn or do)","review of social-studies-grade-1 u06-1 day 57; built places are examples here, not the full definition; review of social-studies-grade-1 u06-1 day 57",written,
 social-studies-grade-4,u01-2,7,term,"environmental feature (land, water, weather)",review of social-studies-grade-1 u06-1 day 57; land and water examples here; review of social-studies-grade-1 u06-1 day 57,written,
 social-studies-grade-4,u01-2,7,term,reasoning: how a detail supports a claim,review of social-studies-grade-3 u01-6 day 19,written,
-social-studies-grade-4,u01-2,5,model,inverse scale construction: make a segment for a given ground distance; 4 centimeters for 112 kilometers,"New inverse construction. Teaching uses 336, 392 and 448 kilometers, giving 12, 14 and 16 centimeters. Day 16 holds a new bar, 6 centimeters for 104 kilometers, and 156 kilometers for the fresh retry.",written,
+social-studies-grade-4,u01-2,5,model,verify a prepared strip against a 4-centimeter bar representing 112 kilometers,Match ruler intervals to whole bars and a folded half. No construction from a given distance.,written,
 social-studies-grade-4,u01-2,5,model,"approximate conversion table: 112 kilometers about 70 miles, half 56/35, double 224/140",new; given table; doubling and adding only; separate half rows; Supplied approximate equivalences; no memorized factor.,written,
-social-studies-grade-4,u01-2,,routine,measure printed masters before use; reprint actual size if resized,new; each child measures own print; no screen measurement,planned,
+social-studies-grade-4,u01-2,5,routine,measure printed masters before use; reprint actual size if resized,new; each child measures own print; no screen measurement; Verify the bar and segment on paper.,written,
 social-studies-grade-4,u01-2,7,material,"paper map windows aligned at city, state and continent extents",new handling of overlapping map windows; New handling of overlapping windows.,written,
 social-studies-grade-4,u01-2,,case,Boulder three-scale practice set with invented cultural pins,"new map comparison case; Boulder name met in social-studies-grade-3 u02-2 day 29, government-form case not reused; source to check",planned,
-social-studies-grade-4,u01-2,,model,aligned map windows; gained/lost details and repaired spatial sentence,new; no full local-to-continent response chain,planned,
-social-studies-grade-4,u01-2,,routine,"critique supplied map choices, annotate their evidence",new; regional weather display and water-feature inventory; no walking/delivery case,planned,
-social-studies-grade-4,u01-2,,routine,"short conversion correction sets, feedback after each, accuracy before ease",new; no clocks or speed score,planned,
+social-studies-grade-4,u01-2,7,model,aligned map windows; gained/lost details and repaired spatial sentence,new; no full local-to-continent response chain; Trace the boxes and mark omitted labels.,written,
+social-studies-grade-4,u01-2,8,routine,"critique supplied map choices, annotate their evidence",new; regional weather display and water-feature inventory; no walking/delivery case; Use visible marks to evaluate the supplied choices.,written,
+social-studies-grade-4,u01-2,6,routine,"short conversion correction sets, feedback after each, accuracy before ease",new; no clocks or speed score; Check one row at a time against a covered overlay.,written,
 social-studies-grade-4,u01-2,,case,"Exit Distance Map: 2-centimeter/80-kilometer bar, measured 5-centimeter segment",new reserved exit; source to check for real geography; no teaching reuse,planned,
 social-studies-grade-4,u01-2,6,case,"Exit Conversion Table: 60 kilometers about 40 miles, one-and-a-half bars","new reserved exit; source to check for real geography; no teaching reuse; New reserved exit; 90 kilometers, about 60 miles.",written,
 social-studies-grade-4,u01-2,,case,"Exit Denver Map: invented library pin east of South Platte River, wider location chain",new reserved exit; source to check for real geography; no teaching reuse,planned,
-social-studies-grade-4,u01-2,8,case,"Exit Seattle map choice: invented walking route, streets and shoreline, map limit",new reserved exit; source to check for real geography; no teaching reuse; New reserved exit; Source 8B browser check; wider positions checked in 7C/7N.,written,
+social-studies-grade-4,u01-2,8,case,"Exit Seattle map choice: invented walking route, streets and shoreline",Choose a view and support it with mapped features. Limits are annotated in practice only.,written,
 social-studies-grade-4,u01-2,,case,"Assessment C: Mackenzie River, Great Slave Lake, Arctic Ocean, Appalachian Mountains, Chihuahuan Desert; rotated inset and distance","new reserved Q1; north right makes page-up west; 1200 kilometers, about 750 miles; source to check",planned,
 social-studies-grade-4,u01-2,,case,"Assessment E/F/G: Madison, Dane County, Wisconsin, Lake Monona; cultural pins invented",new reserved Q3; statewide delivery map choice; source to check,planned,
 social-studies-grade-4,u01-2,,routine,question board and four-part map card return,"review of social-studies-grade-4 u01-1; planned only; scheduled return, not completed learning",planned,
@@ -915,7 +915,7 @@ social-studies-grade-4,u01-1,3,term,"desert: dry land, hot or cold",review of so
 social-studies-grade-4,u01-1,4,term,continent (a very large land area),review of social-studies-grade-2 u02-1 day 17,written,
 social-studies-grade-4,u01-1,4,skill,overlay and compare two previously mapped mountain-belt paths,application; reminders kept separate from the region-boundary exit,written,
 social-studies-grade-4,u01-1,2,case,Three whole 40-meter bars repair: 120 meters,new invented repair; no reserved distances used,written,
-social-studies-grade-4,u01-2,5,skill,ruler measurement from zero in centimeters; construct a given ground distance,Bridge taught here; no claim of earlier math teaching.,written,
+social-studies-grade-4,u01-2,5,skill,ruler measurement from zero in centimeters to verify supplied strip labels,Use the printed bar to check a ruler reading and the ground label.,written,
 social-studies-grade-4,u01-2,5,case,"Exit Distance Map: 2-centimeter bar for 80 kilometers, 5-centimeter segment","New reserved exit, 200 kilometers; never teaching.",written,
 social-studies-grade-4,u01-2,5,routine,"Return and repair: one priority gap, fresh attempt, other written cues independent",review of social-studies-grade-4 u01-1 day 4,written,
 social-studies-grade-4,u01-2,5,routine,question board: evidence answering the distance question,review of social-studies-grade-4 u01-1 day 1,written,
@@ -923,11 +923,11 @@ social-studies-grade-4,u01-2,6,term,kilometer and mile: supplied approximate dis
 social-studies-grade-4,u01-2,6,model,"approximate table rows for separate whole, half and double bars",review of social-studies-grade-4 u01-2 day 5,written,
 social-studies-grade-4,u01-2,6,skill,repair kilometer/mile equivalence rows by doubling and adding,review of social-studies-grade-4 u01-2 day 5,written,
 social-studies-grade-4,u01-2,6,case,Three-bar 336/210 and four-bar 448/280 table corrections,New fluency cases; same day 5 method.,written,
-social-studies-grade-4,u01-2,6,routine,Return and repair: one priority unit-label gap with fresh construction,review of social-studies-grade-4 u01-2 day 5,written,
+social-studies-grade-4,u01-2,6,routine,Return and repair: compare prepared whole bars and repair a fresh unit label,review of social-studies-grade-4 u01-2 day 5,written,
 social-studies-grade-4,u01-2,7,skill,claim and evidence: point to details in two maps supporting a supplied claim,review of social-studies-grade-3 u01-6 day 19,written,
 social-studies-grade-4,u01-2,7,model,"overlapping map extents, local details omitted in wider views",New; annotations rather than the exit location chain.,written,
 social-studies-grade-4,u01-2,7,case,"Boulder hall, pond and Ash Road: invented teaching pins on wider real locators",Boulder is an earlier place-name reminder; this map arrangement is new.,written,
-social-studies-grade-4,u01-2,7,case,Exit Denver river-library relationship and wider location chain,Plan-fix 2026-11-25: Supersedes the old local relationship/nesting ask. E7 compares useful detail and omissions across held Denver extents; locating stays practice.,written,
+social-studies-grade-4,u01-2,7,case,Exit Denver views: useful details retained and omitted across extents,Reserved comparison using visible map evidence. No location chain is requested.,written,
 social-studies-grade-4,u01-2,7,skill,repair a feature list into a spatial sentence,New use of map relationships.,written,
 social-studies-grade-4,u01-2,7,routine,question board: revise a map-detail statement from visible evidence,review of social-studies-grade-4 u01-1 day 1,written,
 social-studies-grade-4,u01-2,8,model,map windows and omitted local detail across extents,review of social-studies-grade-4 u01-2 day 7,written,
@@ -1834,13 +1834,13 @@ social-studies-grade-4,u01-1,3,case,Exit Physical Map: Sierra Madre Occidental/M
 social-studies-grade-4,u01-1,4,case,Exit Hemisphere Map: held Canadian Shield/Amazon Basin locator then continent record,"Current P4-E and X4, 2+3 minutes; mountain-belt reminders never used as the exit case; Held until the independent turn. Both labels go on Side 2 and both continent names on one slip.",written,
 social-studies-grade-4,u01-1,2,routine,Return and repair plus separate supported-work group and six-child observation,"Plan minute repair: days 2 and 3 Supported work has 5 group, 5 observation, 5 independent; papers reach all; Review of the grade 3 Return and repair routine; 5-minute repair group, then 5-minute observation, then 5-minute independent work. Names 7 to 12 today.",written,
 social-studies-grade-4,u01-2,,model,"paper strip laid end to end on a scale bar, counted in whole bars","review of social-studies-grade-3 u01-3 day 7; extend with ruler checks of prepared strips, not inverse strip construction",planned,
-social-studies-grade-4,u01-2,,term,half bar: one of two equal bar lengths,"Student word, retained new extension of whole-bar reference; day 5 explicitly links half to ruler marks",planned,yes
-social-studies-grade-4,u01-2,,term,kilometer: ground-distance unit,Student word; distinguish represented distance from centimeter paper length; supplied approximate equivalences,planned,yes
-social-studies-grade-4,u01-2,,term,mile: ground-distance unit,"Student word; supplied approximate table, no conversion factor memorization",planned,yes
-social-studies-grade-4,u01-2,,term,extent: the area a map covers,Student word; retained day 7 distinction from distance scale,planned,yes
-social-studies-grade-4,u01-2,,term,"cultural feature (something people make, learn or do)","review of social-studies-grade-1 u06-1 day 57; built places are examples, not the whole definition",planned,yes
-social-studies-grade-4,u01-2,,term,"environmental feature (land, water, weather)",review of social-studies-grade-1 u06-1 day 57; mapped land and water examples,planned,yes
-social-studies-grade-4,u01-2,,case,"Prepared 12-, 14- and 16-centimeter strips labeled 336, 392 and 448 kilometers, 4-centimeter/112-kilometer bar",Revised teaching form: ruler-check supplied strips and judge labels; no student construction of a ground distance before the held 156-kilometer retry on its own bar,planned,
+social-studies-grade-4,u01-2,5,term,half bar: one of two equal bar lengths,"Student word, retained new extension of whole-bar reference; day 5 explicitly links half to ruler marks; Read and use the definition on the scale page.",written,yes
+social-studies-grade-4,u01-2,5,term,kilometer: ground-distance unit,Student word; distinguish represented distance from centimeter paper length; supplied approximate equivalences; Read and use the definition on the scale page.,written,yes
+social-studies-grade-4,u01-2,5,term,mile: ground-distance unit,"Student word; supplied approximate table, no conversion factor memorization; Read and use the definition on the scale page.",written,yes
+social-studies-grade-4,u01-2,7,term,extent: the area a map covers,Student word; retained day 7 distinction from distance scale; Trace the boxes and mark omitted labels.,written,yes
+social-studies-grade-4,u01-2,7,term,"cultural feature (something people make, learn or do)","review of social-studies-grade-1 u06-1 day 57; built places are examples, not the whole definition; review of social-studies-grade-1 u06-1 day 57",written,yes
+social-studies-grade-4,u01-2,7,term,"environmental feature (land, water, weather)",review of social-studies-grade-1 u06-1 day 57; mapped land and water examples; review of social-studies-grade-1 u06-1 day 57,written,yes
+social-studies-grade-4,u01-2,5,case,"Prepared 12-, 14- and 16-centimeter strips labeled 336, 392 and 448 kilometers, 4-centimeter/112-kilometer bar",Revised teaching form: ruler-check supplied strips and judge labels; no student construction of a ground distance before the held 156-kilometer retry on its own bar; Check the labels with a ruler.,written,
 social-studies-grade-4,u01-2,,routine,"verify supplied strip labels, compare whole-bar rows, critique supplied weather and inventory map choices","Replaces practice mirroring E5 or P16-2; data practice forms K5-1, P5-1/P5-2 and P6-R need alignment; checks unchanged",planned,
 social-studies-grade-4,u01-2,,case,"Seattle Fir Street, garden and hall schematic beside Elliott Bay, reserved E8",Existing Source 8B browser check retained; refused page and one refused alternate not retried; no actual route claim,planned,
 social-studies-grade-4,u01-3,11,term,nation (a people with their own government),"review of social-studies-grade-3 u02-2 day 28; retain written term, distinguish nation from independent country; review of social-studies-grade-3 u02-2 day 28",written,yes
@@ -2295,3 +2295,17 @@ social-studies-grade-4,u01-1,3,case,dots for hills on a new key and a mismatched
 social-studies-grade-4,u01-1,3,skill,explain what missing nation labels cannot establish on a map of landforms,Use Map A and present-day source cards. The omission response is practice.,written,
 social-studies-grade-4,u01-1,4,case,made-up map with only hills labeled,"Fresh omission repair, separate from the two physical regions.",written,
 social-studies-grade-4,u01-1,4,term,equator and prime meridian on a globe,review of social-studies-grade-3 u01-2 day 4,written,no
+social-studies-grade-4,u01-2,5,term,physical region: an area grouped by shared land or water features,review of social-studies-grade-4 u01-1 day 3,written,no
+social-studies-grade-4,u01-2,5,routine,four-part map card: read what a scale bar represents,review of social-studies-grade-4 u01-1 day 1,written,
+social-studies-grade-4,u01-2,5,case,country or continent grouping after the mountain maps,review of social-studies-grade-4 u01-1 day 4,written,
+social-studies-grade-4,u01-2,6,case,printed two-bar strip with a swapped ground unit,Use the 8-centimeter strip and compare two whole bars.,written,
+social-studies-grade-4,u01-2,6,routine,question board: record how the bar and table answer the distance question,review of social-studies-grade-4 u01-1 day 1,written,
+social-studies-grade-4,u01-2,6,term,half bar: one of two equal bar lengths,review of social-studies-grade-4 u01-2 day 5,written,no
+social-studies-grade-4,u01-2,7,routine,four-part map card: legend and north arrow for reading map windows,review of social-studies-grade-4 u01-1 day 1,written,
+social-studies-grade-4,u01-2,7,term,physical feature: a land or water place that nature made,review of social-studies-grade-3 u01-3 day 8,written,no
+social-studies-grade-4,u01-2,7,case,swapped unit labels on the two-bar row,review of social-studies-grade-4 u01-2 day 6,written,
+social-studies-grade-4,u01-2,7,routine,Return and repair: independent unit-label correction before checking the table,review of social-studies-grade-4 u01-2 day 6,written,
+social-studies-grade-4,u01-2,8,term,inventory: a list,Use a water-feature inventory to check what a map includes.,written,yes
+social-studies-grade-4,u01-2,8,term,extent: the area a map covers,review of social-studies-grade-4 u01-2 day 7,written,no
+social-studies-grade-4,u01-2,8,routine,four-part map card: find a legend symbol and the north arrow on two views,review of social-studies-grade-4 u01-1 day 1,written,
+social-studies-grade-4,u01-2,8,routine,Return and repair: use a new road label to check for an omission,review of social-studies-grade-4 u01-2 day 7,written,
