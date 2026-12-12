@@ -788,7 +788,11 @@ class Lane:
                         grade_days += (nums[1] - nums[0] + 1) if len(nums) == 2 else 0
                     # L143: orphan pieces and "when it exists" lines a DATA job leaves are cleared by the unit's
                     # day jobs, so they stay out of the pileup count (gate.py still fails them at grade close)
-                    grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
+                    # Dec 12: a DATA job in a course with older day files rewrites the unit's data under days its own
+                    # DAY jobs rewrite next (science K: 64 lines after DATA u2, 4 left after DAY 2.x, all on a day of
+                    # the next unit), so its lines stay out of the pileup count as well; grade close still gates them
+                    if kind != 'DATA':
+                        grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
                                   result, ', %d new gate lines left' % newn if newn else ''), before)
                 if not sha and kind in MAKE_KINDS and result == 'ok' and job['thread'] and \
