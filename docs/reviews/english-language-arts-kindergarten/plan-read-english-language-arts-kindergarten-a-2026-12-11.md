@@ -131,3 +131,53 @@ No day files were opened. No lower-layer discrepancy was used to fail a section.
 - Filtered ledger checks distinguished dated written rows from planned entries. Examples with written support include the day 3 turn card, day 9 topic chart, day 15 opinion box, day 49 story map, day 69 writing process, day 75 publication and day 113 peer revision. Finding 12 identifies a repeated introduction.
 - The picture and spoken routes, private response options, movement limits, classroom-only choices, supplied photo alternatives and local recording fallback are usable as planned. No additional safety fault was identified. The hail source date remains explicitly open at u02-6.md:35. The restricted read did not establish the live text register, source rows, exact manuscript wording, final art, printed word counts or source-map credits.
 - The course baseline stored 49 existing failing lines. No new line was reported on that run. The 13 shape flags for u01-5 through u01-7 concern day placement. Field 3 contains the Shape notes, including u01-5.md:41-67, u01-6.md:30-81 and u01-7.md:28-75. The four one-ask flags are for item records s01-X1, s01-T3, s02-G1d and s02-P1a. The section scripts separate the directions or quote a choice at u01-1.md:27, u01-7.md:42 and u02-9.md:35-37. Preserve those boundaries in production. Baseline counts are separate from the findings.
+
+## Fixes applied (2026-12-11)
+
+1. Partly. Restored the exact apple, fork and hickory cards, stable tabs and pointing keys for days 96 to 101. No C2 text registration was found. The lead must register the three field 5 texts before use.
+2. Applied. Parallel papers leave 45 seconds per book for separate names and job demonstrations. Eight turns of 225 seconds plus two shared minutes fit 32. Seven plus 105 shared seconds fit 28. Reuse dated book evidence and recover gaps on 34.
+3. Applied. All draw the topic and two facts privately. Kept the six groups of five and two turns in the day record by using a picture retell and a traced or spoken explanation. Timed partner turns on 33 and 34 precede the final return.
+4. Applied. Each half answers six spoken questions and follows eight mat cues in parallel. Fifteen 90-second conferences include the child's question and a new description. Total with setup and changes is 30 minutes per half.
+5. Applied. Held the puddle paragraph through the day 59 revision, including repair prompts. Used melting flakes for change and play and replay for repetition.
+6. Applied. Reserved map through day 75, used flute and pen for the two plurals, and keyed addition as sat and substitution as rat across the unit and both roster plans.
+7. Applied. Kept the page topic. Added the noon bench drawing and wet-to-dry explanation with separate evidence.
+8. Applied. Stopped at the hill. Children invent a linked response before the separate question to the writer.
+9. Applied. Held the jay line for E106. Modeled oak wood use, then asked for a jay and acorns note and its source.
+10. Applied. Modeled incoming light and outgoing food with the oak. Kept maple water and seed arrows apart through the later squirrel returns.
+11. Applied. Reserved the rain sequence after the whole hearing. Root work, R0 notes and picture matching start after the soil sentence.
+12. Applied. Day 80 retrieves to and do. Retained P5 and corrected both ledger notes to the dated unit 2 evidence.
+13. Applied. Built a new rainy hill scene from Rainbows. Children follow three placement cues, then describe a changed pail position.
+14. Applied. E124b requires a shared feeling and a contrast in separate spaces, with a sampled spoken comparison.
+15. Applied. Kept the biography in instruction. The invented school card separates the neighbor and can panels, speaker, location and clarification.
+16. Applied. Day 133 repairs attribution with shade and soil patting. The wide-hole reason stays available for 139 and both bark claims for 147.
+17. Applied. F1 dictates bet and lug and contrasts pep with pop. P4e changes lob to mob independently of fin. Updated all unit and section copies, keeping the vocabulary and reader.
+18. Applied. F6 now contrasts yak and yap, k to p and /k/ to /p/. Updated the sound example and ledger. The cycle 14 reader stays intact.
+19. Applied. Each half gets 12 minutes for C1 including the F8 reading. On 73 six speak in five minutes and nine in seven during independent revision. Score completeness and expansion separately.
+20. Applied. All children make all eight moves before a changed placement. The spoken relation rotates by roster number. Under stays in practice.
+21. Applied. The model uses 01a growth. T2 retells precede the fall and cap cues. E92 now selects the small brown nut. The ordinary cap return follows both groups.
+22. Applied. E133 preserves either preference and separately asks which page idea supports it. A child can mark the voiced shade detail.
+23. Applied. E137 checks shade on a separate mat picture after the preference.
+24. Applied. Moved precut and plates into inquiry. The first two word minutes now cover the held reading, followed by 15 for interviews and three for exit setup.
+25. Applied. Reserved width on 131. E139 asks why the hole is wide, with room for spreading roots as the key. E147 keeps the bark comparison.
+26. Applied. Day 69 identifies missing components, takes private topic and two-fact pictures and samples extended paired revisions. No automatic credit from later toy questions.
+27. Applied. The two incorrect actions are opening the window and backing the plow away. Kept the sketch and separate ordering.
+28. Applied. The maps offer competing people, settings and events. The window choices all show changes. Kept supporting words or gestures.
+29. Applied. A neutral Tomas portrait separates the person from the book-opening action. Repeated categories remain possible.
+30. Applied. Three equal strips use the same arrow style. Making seeds is evidence of life. Apparent size and a passing wheel are insufficient. Kept the independent reason.
+31. Applied. The Lu response identifies the rule. Date actual waiting during the exchange and prioritize unheard partners next time.
+32. Applied. Linked the paired two-detail retell to the practice goal and labeled E9 as one-detail transfer.
+33. Applied. Two speakers classify 05 privately before the facts cue. All still make independent cover choices.
+34. Applied. B11 uses napkin for two beats and helmet for blending, with natural second-syllable stress.
+35. Applied. The unit folio gives the three observations. Mask the heading and topic sentence in the registered 31-word copy for a 25-word reading. Reveal the cover after T1.
+36. Applied. A partner asks about an unclear part of the sketch. The other shows it and answers from the account, then they swap.
+37. Applied. Retain day 94 Q, q and qu. Fill only open cells on 105 without supplying letter names. Keep x, y, z and vowel prompts.
+38. Applied. F4 uses 25 sound blanks including one x response, separate from 24 forms and three spellings.
+39. Applied. Added a private B retry on the point and a true detail from 02a p7, with its own key and Shape line before discussion.
+40. Applied. The three five-minute windows cover recall, paired place checks with the last two hearings, then the community question.
+41. Applied. Each F134 sweep has three 15-second runs including moves. Mop taps and list reading are continuous. Open runs return during day 135 reading before individual feedback.
+
+### For the lead
+
+- Unit plans. Corrected 2, 3, 34 and 35 in s01, 4, 6, 19, 26 and 27 in s02, 17 in s03, and 18, 25 and 29 in s04. No scope conflict or brief or template fault found.
+- Production records. Register C2a to C2c and synchronize the item stems, keys and samples with these plans before printing. In particular, the item rows still contain the former B11, X68, X69, X71, F1, P4e, X122, X139 and F150c cases. The registered Ben and bug passages match the folios. Check finished maker credits before scoring.
+- Ledger. Corrected the day 57 and 140 section citations using written evidence on days 23 and 124. The separate hail source row carries a November 20 check date. The requested December 11 date is unconfirmed.
