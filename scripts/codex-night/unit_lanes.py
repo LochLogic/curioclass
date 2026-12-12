@@ -45,7 +45,7 @@ MAX_READS = 3
 STALL, TIMEBOX, LIMIT_PAUSE = cl.STALL, cl.TIMEBOX, cl.LIMIT_PAUSE
 # Soft stop (Lemay, 2026-12-10: "we can use it all", but stop softly in the last 1 or 2 percent): no new job starts
 # while the tightest Codex window has SOFT_FLOOR percent or less left; the lane waits and goes on once it refills.
-SOFT_FLOOR = 2.0
+SOFT_FLOOR = cl.SOFT_FLOOR   # Lemay Dec 11: run the pool down to 1%
 SESSIONS = Path.home() / '.codex' / 'sessions'
 
 # Lanes: one per family (AGENTS.md "Serially up through the grades": a subject, health or PE). Arts and Music are
