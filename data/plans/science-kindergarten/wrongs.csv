@@ -315,3 +315,16 @@ s01-P3-3,Keeps different blocks because a hard push needs a larger one.,,,A,Chan
 s01-P4-4,We need a different ball for the other way,,,F,Changes the object to test direction.
 s01-P4-1,Uses a new ball to get the second direction.,,,F,Treats a change of ball as necessary for a turn.
 s01-P4-3,Hands stay still despite observed starts because pulling cannot move things.,,,B,Rules out motion from a pull.
+s01-P5-1,The resting ball moved when the other came near.,,,D,Places the start before the touch.
+s01-P5-2,I need a new ball for the other way.,,,F,Changes the ball to change direction.
+s01-P5-3,It stopped before the bump because it got close,,,D,Attributes the change to approach alone.
+s01-P6-1,Leaves out the surprising second try.,,,E,Rejects a try because the result differs from the guess.
+s01-P6-2,The striped ball started before they touched because the other ball was close.,,,D,Attributes the start to approach alone.
+s01-P6-3,We need another ball to go the other way.,,,F,Changes the ball to test direction.
+s01-P6-4,Leave off that try because we guessed wrong,,,E,Drops a result to preserve the prediction.
+s01-P7-1,Erases a try that differs from the guess.,,,E,Loses an observed result to keep a prediction.
+s01-P7-2,Switches boxes for the harder pull.,,,A,Changes the object along with strength.
+s01-P7-3,Moves a stop off the tape because the dot there means a little travel.,,,G,Reads no movement as a short trip.
+s01-P7-4,Use a different box for the harder pull and it is still a fair test,,,A,Assumes a changed box still isolates strength.
+s01-P8-1,The rug ball started by itself.,,,C,Omits the starting touch.
+s01-P9-1,Erases the stop because it differs from the guess.,,,E,Discards a result because it is unexpected.
