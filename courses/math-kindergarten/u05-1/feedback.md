@@ -9,10 +9,10 @@ teacher_note: Teacher reads feedback aloud. Keep first marks visible. Teacher da
 ---
 # Feedback and revision
 
-
 Name: __________________
 
 | Teacher feedback | My changed picture |
 |---|---|
-| <br><br><br><br><br><br><br> | <br><br><br><br><br><br><br> |
+| <br><br><br><br><br><br><br><br><br><br><br><br> | <br><br><br><br><br><br><br><br><br><br><br><br> |
 
+<style>body.student{font-size:18pt;line-height:1.18}body.student h1,body.student h2{font-size:18pt;margin:.14em 0}body.student p{margin:.18em 0}body.student svg{display:block}</style>
