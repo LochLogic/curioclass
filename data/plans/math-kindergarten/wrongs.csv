@@ -1441,8 +1441,8 @@ s07-K127-face,Calls the whole cube square.,,,B,Assign letter only from observed 
 s07-K127-cone,Calls the solid cone triangle from its outline.,,,F,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
 s07-P127-pos1,Moves cup to the opposite side of the intended location.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
 s07-P127-pos2,Moves cup to the opposite side of the intended location.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
-s07-P127-pos3,Moves cup to the opposite side of the intended location.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
-s07-P127-pos4,Moves cup to the opposite side of the intended location.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
+s07-P127-pos3,Puts the cup above the shelf instead of alongside it.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
+s07-P127-pos4,Puts the cup above the shelf instead of alongside it.,,,x,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
 s07-P127-pos5,Moves cup to the opposite side of the intended location.,,,E,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
 s07-P127-pos6,Moves cup to the opposite side of the intended location.,,,E,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
 s07-K128-cone,Calls cone triangle because of its outline.,,,F,Assign letter only from observed method or words; otherwise describe response. Immediate feedback; record access separately from mathematical help.
@@ -2010,22 +2010,22 @@ s07-F1,Marks the other category.,,,x,A requires the observed pose-based reason; 
 s07-F1b,Marks the other category.,,,x,A requires the observed pose-based reason; an unexplained category mark receives a descriptive note.
 s07-F1c,Marks the other category.,,,x,A requires the observed pose-based reason; an unexplained category mark receives a descriptive note.
 s07-F1d,Calls tipped cylinder flat because it lies on its side.,,,A,A requires the observed pose-based reason; an unexplained category mark receives a descriptive note.
-s07-G126-1,Shows only arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G126-2,"Shows 6, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G126-3,Shows only arriving 3.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G126-4,"Shows 6, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G127-1,Shows only arriving 2.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G127-2,"Shows 4, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G127-3,Shows only arriving 3.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G127-4,"Shows 9, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G128-1,Shows only arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G128-2,"Shows 7, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G128-3,Shows only arriving 4.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G128-4,"Shows 8, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G129-1,Shows only arriving 2.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G129-2,"Shows 5, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G129-3,Shows only arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
-s07-G129-4,"Shows 5, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G126-1,Only the arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G126-2,"6, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G126-3,Only the arriving 2.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G126-4,"4, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G127-1,Only the arriving 2.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G127-2,"4, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G127-3,Only the arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G127-4,"5, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G128-1,Only the arriving 2.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G128-2,"5, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G128-3,Only the arriving 4.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G128-4,"4, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G129-1,Only the arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G129-2,"5, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G129-3,Only the arriving 1.,,,I,Assign the letter only when the observed action supports it; otherwise describe the marks.
+s07-G129-4,"7, adding instead.",,,H,Assign the letter only when the observed action supports it; otherwise describe the marks.
 s08-X135,Pencils placed before the empty ball mat.,,,x,Unexpected ordering miss: describe it; do not infer a counting or category error from this supplied-count ordering task.
 s08-X138,Added-to set stays eleven.,,,D,Assign this letter only for the stated observed action; otherwise describe the response. Record mathematical help separately.
 s08-X149,Adds two to four and tries to record six.,4+2,6,C,Six is not an offered pile. Record this only if the child independently adds or attempts six; an incorrect offered choice alone has no inferred letter.
@@ -2218,3 +2218,49 @@ s06-P110-2,Points to one square and says it replaces ten,,,F,Use F only when one
 s06-P110-3,Calls the correct twelve model twenty,,,G,Use G when a tens name is given to a correctly represented teen.
 s06-Q116-1,Says one dot alone stands for all ten.,,,F,Only if the child replaces ten separate ones with a single object.
 s06-Q118-1,Indicates all ten marks in the full frame as the further part.,,,x,Trace the two parts separately. Do not infer that a single object replaced ten.
+s07-W120-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W120-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-K120-join,Points only to the outside edge.,,,x,Accept a gesture along the shared edge. Keep a pointing slip separate from a gap.
+s07-P121-routeAJ,Marks one disk twice.,,,L,Use rows of seven and six. Record a skip separately from a double visit.
+s07-P121-routeB,Returns to the start for a nineteenth tick.,,,L,Draw eighteen dots around a ring with a start arrow. Watch where the route stops.
+s07-P121-routeC,Marks the whole tray.,,,x,Use three rows of four squares. Note whether the child stops on nine.
+s07-P121-routeD,Writes 1 for an empty shelf.,,,x,Draw a bare shelf. Separate independent writing from a dictated count.
+s07-P121-routeE,Writes 91 for nineteen.,,,x,Keep both rows aligned. Separate spoken quantity from numeral order.
+s07-P121-routeF,Draws just one dot in each region.,,,x,Provide two empty regions. Either region may hold the ten.
+s07-P121-routeG,Calls it seventy.,,,x,Show ten dots and seven more. Record actual speech or a signed name.
+s07-P121-routeH,Restarts at one.,,,x,Listen for the first word and every following word. A trace alone gives no language evidence.
+s07-P121-routeI,Calls the wider row more.,,,G,Draw the same fourteen dots close then spread. Accept complete matching or a directed same mark.
+s07-K121-talk2,Says a larger piece always makes more pieces.,,,x,Show one loose tile with a cut marked across it. Accept a gesture showing how two pieces can cover its space.
+s07-K121-talk3,Says a cut adds space to the outline.,,,x,Show one loose tile with a cut marked across it. Accept a gesture showing how two pieces can cover its space.
+s07-K122-total,Pieces just came in?,,,x,Listen for both groups in the question. A question about arrivals alone does not establish a mistaken total.
+s07-K123-whole,Counts just the arriving triangles as the whole.,,,I,Accept pointing or words. Record error I only if the added part replaces the total.
+s07-W121-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W121-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G121-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W122-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W122-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G122-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W123-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W123-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G123-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W124-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W124-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G124-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W125-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W125-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G125-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
