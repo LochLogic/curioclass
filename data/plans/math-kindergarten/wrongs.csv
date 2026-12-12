@@ -2085,3 +2085,7 @@ s02-F1c,Counts ten correctly but writes a different numeral.,,,M,Use only for th
 s02-T37-track,Marks the same square twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-T38-track,Marks the same square twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F3-3,Rings just one 3. No specific misconception is established.,,,x,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-P19-link,Points to a different square.,,,x,Record only the action seen or words heard. Accept a clear gesture.
+s02-P21-size,Says the large blocks have more because each block is bigger.,,,N,Record only the action seen or words heard. Accept a clear gesture.
+s02-P24-link,Uses the same lower triangle twice.,,,x,Record only the action seen or words heard. Accept a clear gesture.
+s02-P24-totals,Calls eight fewer than five despite an accurate count.,,,I,Record only the action seen or words heard. Accept a clear gesture.
