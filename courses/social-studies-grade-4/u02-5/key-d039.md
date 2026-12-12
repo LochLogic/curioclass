@@ -26,7 +26,7 @@ Record columns: physical locations 1/2/3; key contrast; distance method/result; 
 - **E39-2** asks: Explain how Map A distinguishes rivers from mountain ranges.
   - Answer: The river is a thick line; the range has triangle marks. Use both marks from this key.
   - Wrong: Thin boundary lines mean rivers. (error A, The thick line is the river mark)
-- **E39-3** asks: Measure R to S. Find the distance using the scale bar.
+- **E39-3** asks: Use your ruler and scale bar to show the distance from R to S.
   - Answer: 450 kilometers; segment 5 centimeters, bar 2 centimeters for 180 kilometers; two bars plus half a bar: 180+180+90. Accept 432 to 468 kilometers for 4.8 to 5.2 centimeters.
   - Wrong: 5 kilometers. (error M, Paper length substituted for ground distance)
   - Wrong: 360 kilometers. (error M, Counts two whole bars but omits the remaining half)
