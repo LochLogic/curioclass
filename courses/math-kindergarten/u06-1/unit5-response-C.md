@@ -12,7 +12,7 @@ credit: All ours.
 
 Match this picture to both equations.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2"><circle cx="28" cy="25.0" r="7"/><circle cx="62" cy="25.0" r="7"/><circle cx="96" cy="25.0" r="7"/><circle cx="130" cy="25.0" r="7"/><circle cx="164" cy="25.0" r="7"/><circle cx="198" cy="25.0" r="7"/><circle cx="232" cy="25.0" r="7"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 130" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2"><circle cx="67" cy="43" r="15"/><circle cx="127" cy="43" r="15"/><circle cx="187" cy="43" r="15"/><circle cx="310" cy="43" r="15"/><circle cx="370" cy="43" r="15"/><circle cx="430" cy="43" r="15"/><circle cx="490" cy="43" r="15"/><path d="M42,14H210V73H42ZM283,14H520V73H283Z" fill="none"/></g></svg>
 
 3 + 4 = 7　　 7 = 3 + 4
 
