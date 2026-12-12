@@ -99,6 +99,7 @@ GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 SESSIONS = Path.home() / '.codex' / 'sessions'
 SOFT_FLOOR = 2.0      # Lemay: no budget guard, but no job starts while the tightest window has 2% or less left
+GATE_TIMEOUT = 3 * 3600   # a cold first course gate ran past 30 minutes with three lanes gating at once
 PROBE_FILE = Path.home() / '.codex' / 'curio-probe.txt'   # shared by every lane on the PC
 PROBE_EVERY = 3600    # while every lane waits, one tiny Codex call an hour refreshes rate_limits, so an early or global
                       # reset (not at the logged resets_at) is seen within the hour
@@ -333,7 +334,12 @@ class Lane:
         return False
 
     def gate(self, course):
-        code, out = self.py('scripts/gate.py', '--course', course)
+        # A first gate in a cold worktree, with several lanes gating at once, ran past 30 minutes (Dec 11).
+        try:
+            code, out = self.py('scripts/gate.py', '--course', course, timeout=GATE_TIMEOUT)
+        except subprocess.TimeoutExpired:
+            self.log('%s: gate.py ran past %d minutes' % (course, GATE_TIMEOUT // 60))
+            return 1, 'gate.py timed out', ['  FAIL-NEW gate.py timed out']
         m = re.search(r'(\d+) failing finding', out)
         new = [ln for ln in out.splitlines() if ln.startswith('  FAIL-NEW')]
         if m and int(m.group(1)) > len(new):
