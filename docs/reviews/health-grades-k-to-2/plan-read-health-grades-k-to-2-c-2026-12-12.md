@@ -60,3 +60,22 @@ Counts are per finding, including three FIRM and two SOFT findings for the layer
 All 30 exits and end items have Shape lines. The standard schedules total 30 minutes using simultaneous paper responses and pairs. Day 61's three-minute blocks use all 180 seconds (45 + 75 + 45 + 15). The finished goal plan is permitted evidence. The ordinary family unit stands alone when body safety is omitted.
 
 Filtered ledger lookups found planned links. The queried course rows confirm the populations for days 55, 56 and 68, not exact station allocations. Keep any day 56 overlap within ordinary unit 9 practice. No day files, source CSVs or later unit plans were inspected. Final art, actual classroom pace, local procedures and delivery of notices remain unverified. The Missouri PDF in u10-1.md:115 was unavailable here. [NSPCC guidance](https://www.nspcc.org.uk/advice-for-families/pants-underwear-rule/?source=ppc%3Dgeneric) supports telling about upsetting secrets and [NSW education guidance](https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/pdhpe/media/documents/pdhpe-cpe-es1-s1-s2-s3-s4-s5-pl-child-protection-education-resource.pdf#page=100) supports telling another trusted adult until someone listens. This read does not certify the dated expert or sensitivity review.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Preserved both assigned outcomes. In s09 and 9.1 added an adult-narrated request to stop repeated pushing within the existing model. Kept the injury call separate from that outcome.
+2. Applied. Required simultaneous private recording surfaces. Without them, reserve a fresh check before feedback and use dictation for individual access.
+3. Applied. Added quiet pressure by card and two differently placed trusted helpers for Bo, with either supported route accepted in both plans.
+4. Applied. Alba now wonders whether adults can join. The welcome or explanation must resolve that doubt.
+5. Applied. Gave Teo a hungry wait and Amira a color-only suggestion to improve, preserving two valid foods in each case.
+6. Applied. Added both fold schedules, E57 return, first face check, visit and vaccine work, Lee feedback and the intact snack exit.
+7. Applied. Required a usable location for a teacher out of sight of Jo. Put Bo's listener beside Bo in practice.
+8. Applied. Reworded s10 and s11 dependencies as planned only and kept local teaching.
+9. Applied. Identified food energy as a planned review and the pick as the added step.
+10. Applied. Separated Bo's move, Alba's sign and Jay's feeling from their explanations and protected independent marks.
+11. Applied. Separated each tip, choice or action from the reason in E58 to E60 and items 1 and 7, retaining reason-only scoring for 7.
+12. Applied. Replaced the exclusions with friendly offers differing in who is included or when participation begins. Updated the key and repairs.
+13. Applied. Added neutral portraits with different availability to E46 and E49. Accepted appropriate reachable helpers.
+14. Applied. Kept the weekly day 49 mailing. Added dated bilingual notices on 47 and verification on 49 twice weekly across both units.
+15. Partly. Kept the section scale and clarified partial evidence versus prompted success. Scope line 27 and the frame require the other labels in s09 to s12. Referred the reporting decision to the owner.
+16. Applied. Verified the scrub time and growth check against the linked pages and added both references and sleep to s12 field 10, resolving the missing parent record.

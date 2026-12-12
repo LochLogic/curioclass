@@ -59,3 +59,20 @@ Filtered health-pe ledger lookups found planned rows for the returning skills, c
 The [2024 indicators](https://shapeamerica.org/standards/health/new-he-standards/) and [2021 behavior outcomes](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_che.pdf) were checked against the planned uses. For the safety cases I checked the [emergency call teaching](https://www.slc.gov/slc911/calling-911-what-to-expect/), [clothing fire sequence](https://www.usfa.fema.gov/downloads/pdf/publications/fire_safety_trailer_curriculum.pdf#page=82) and [adult survey figures](https://www.cdc.gov/nchs/data/nhis/earlyrelease/Early-Release-of-Selected-Estimates-Based-on-Data-from-the-2025.pdf#page=2). The [violence prevention module, V-3](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_v.pdf#page=3) and [elementary guidance, point 7](https://schools.utah.gov/prevention/_childsexualabuseandhumantraffickingprevention/Minimum%20Standards%20for%20Elementary%20Student%20Instructional%20Materials.pdf#page=4) support the two teaching facts in 16.1.
 
 Local staffing, actual notice dates, final images and printed word loads remain unverified. The crisis-support source is explicitly pending at u16-1.md:119. No finding depends on a later day draft.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Secured E65's full sequence before asking for the reason and gave each part two minutes.
+2. Applied. E79 now records a different trusted helper and the protective action separately, 90 seconds each.
+3. Applied. Added occupied alternatives to the concert directory and retained a blank response map with all defensible listener links accepted.
+4. Applied. Assigned a shared contrast and two further rounds, then a named five-minute classroom Return and repair per uncovered exit or check step.
+5. Applied. Added H to s14's key, register and repair. A follows an expressed limit. Unexplained silence stays unclassified.
+6. Applied. Placed both square and borrowed-toy rehearsal before the ten Kim hearings in the folded schedule.
+7. Applied. Split the card-down offer response between partners and swapped jobs before the solo check.
+8. Applied. Changed s13 and day 64 to a labeled pre-trip medicine check and aligned the ledger. Reserved the tabletop find for Bea.
+9. Applied. Added the active day 77 notice for unit 17 when only 16 is omitted, including compressed-calendar dates.
+10. Applied. Opened E77 to any difficulty with the plan or none.
+11. Applied. Asked about smoking and vaping and separated partial evidence for private clarification.
+12. Applied. Added planned-only buckle and cleaner links to day 64's review record.
+13. Applied. Required staffing and a separate supervised space before either script, with ordinary work and rescheduling if unavailable.
+14. Partly. Clarified records of incomplete work and actual prompting in sections 13.1 to 16.1. Left conflicting unit labels for the frame and scope owner under scope line 27.
