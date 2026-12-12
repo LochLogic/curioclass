@@ -1,16 +1,13 @@
 ---
-piece: story
+piece: blank
 course: science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Cut the top cards apart. Read left to right as keep, change, watch. Lay a lower face under change on day 2 or day 4. Store the practice faces separately. Day 6 uses keep and watch. At the check supply only the three plain faces.
 ---
-# Keep, change, watch cards
+# 2B. Keep, change, watch
 
-Three large cards for a group or a mat: keep, change and watch. They are used on day 2, again on day 4 and day 6, and as the planning cards for end item 1 on days 8 and 9. Plain line drawings; the only words are the three words under the pictures, said aloud by the teacher.
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:100%;height:auto;margin:auto" viewBox="0 0 640 120" role="img" aria-label="Three plain planning cards"><g fill="white" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(0 0) scale(1)"><path d="M64 44H142M64 76H142" stroke-width="8" fill="none"/></g><rect x="216" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(213 0) scale(1)"><path d="M71 81A40 40 0 1 1 137 81M135 54L137 81L161 73" stroke-width="7" fill="none"/></g><rect x="429" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(426 0) scale(1)"><g transform="translate(60 59) scale(1)"><path d="M-36 0Q0 -46 36 0Q0 46 -36 0Z" stroke-width="3" fill="none"/><circle cx="0" cy="0" r="11" fill="black" stroke-width="1"/><circle cx="-4" cy="-4" r="3" fill="white" stroke-width="0"/></g><g transform="translate(150 59) scale(1)"><path d="M-36 0Q0 -46 36 0Q0 46 -36 0Z" stroke-width="3" fill="none"/><circle cx="0" cy="0" r="11" fill="black" stroke-width="1"/><circle cx="-4" cy="-4" r="3" fill="white" stroke-width="0"/></g></g></g></svg></div>
 
-- **Keep.** An open hand holding a small ball and a start tape together, with an equals sign. Word under it: keep.
-- **Change.** A hand with a curved arrow around it, showing a gentle push and a harder push as two arrows of different length. Word under it: change.
-- **Watch.** A pair of plain eyes above the start tape and the stop place. Word under it: watch.
-
-For day 4 turn the change card to the second set: two arrows pointing to two tape X marks. For end item 1 use plain faces that show no answer: keep, the equals sign alone; change, the curved arrow alone, with no push arrows; watch, the eyes alone. The child places each card by the real thing it is about.
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:100%;height:auto;margin:auto" viewBox="0 0 640 120" role="img" aria-label="Two practice faces"><g fill="white" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(77 38) scale(1)"><path d="M0 0H40m-9 -7l9 7 -9 7" stroke-width="4" fill="none"/></g><g transform="translate(77 82) scale(1)"><path d="M0 0H92m-9 -7l9 7 -9 7" stroke-width="4" fill="none"/></g><rect x="216" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(213 0) scale(1)"><path d="M104 94L52 40M104 94L156 40M53 55L52 40L67 41M141 41L156 40L155 55" stroke-width="4" fill="none"/><g transform="translate(34 21) scale(1)"><path d="M-12 -12L12 12M-12 12L12 -12" stroke-width="5" fill="none"/></g><g transform="translate(174 21) scale(1)"><path d="M-12 -12L12 12M-12 12L12 -12" stroke-width="5" fill="none"/></g></g></g></svg></div>

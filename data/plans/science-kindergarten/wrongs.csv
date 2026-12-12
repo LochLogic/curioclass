@@ -1,22 +1,12 @@
 item_id,shown,compute,value,error,note
 s01-X1,It slid by itself.,,,C,leaves out the touch
-s01-X1,Touches the card with the hand held away.,,,C,the motion begins with no touch
-s01-X1,Touches the cushion alone with the curved arrow.,,,C,the motion begins with no touch
 s01-X2,Use the big pram for the hard push.,,,A,changes the pram as well as the push
-s01-X2,Says what changes but names nothing kept the same.,,,,"names nothing kept; no register letter fits without a proposed extra change, record not yet seen"
-s01-X3,Says the gentle pull moved it farther.,,,,"reads the two stopping places the wrong way round; no register letter fits, record not yet seen, or shown with help once the strips are laid side by side"
+s01-X3,Says the gentle pull moved it farther.,,,G,reads the nearer stop as farther
 s01-X3,A pull does not move the wagon.,,,B,no link from a pull to motion
 s01-X4,The box near the path turned it.,,,D,"a near object, not touching, is named as the cause"
-s01-X4,Says the ball turned by itself.,,,,"names no touch; no register letter fits, record not yet seen"
-s01-X4,Says a different ball turned toward the X.,,,F,a different object offered in place of a push direction
-s01-X5,The second bus rolled when it saw the first bus.,,,D,puts the cause before the touch
-s01-X5,Says nothing happened to the bus sitting still.,,,,"leaves out that a bump can start a resting object; no register letter fits, record not yet seen; shown with help only if, once the touch card is placed, the child says the bus started at the touch"
+s01-X4,Says the ball turned by itself.,,,H,leaves out the cause of the turn
 s01-X6,Says Pip changes the sled and the pull.,,,A,"changes two things, so the test is not fair"
 s01-X6,"Throw away the gentle-pull try, Pip was right.",,,E,drops a result that disagrees with the guess
-s01-X7,"Says the loaded cart moved on the gentle pull, like the empty cart.",,,E,passes over the gentle try that did not start the loaded cart
-s01-X7,Says the loaded cart needs a different rope.,,,A,changes the object as well as the pull
-s01-X9,Touches pair two because different pucks are needed.,,,A,changes the puck as well as the push
-s01-X9b,Touches the card with the gap.,,,D,puts the cause before the touch
 s01-E1,Change the ball too.,,,A,changes the object while testing strength
 s01-E1,Use a bigger ball for the harder push.,,,A,changes the object while testing strength
 s01-E2,The box starts moving before the ball reaches it.,,,D,puts the cause before the touch
@@ -27,9 +17,6 @@ s01-E3,Pulls a different box the second time.,,,A,changes the object while testi
 s01-E4,I must change the ball to test which way.,,,F,a different object added to a direction test
 s01-E4,Use a bigger ball for the other place.,,,F,a different object added to a direction test
 s01-E5,The box moves before contact because the ball is near it.,,,D,puts the cause before the touch
-s01-E5,Marks the box moving when the ball only passes by.,,,D,puts the cause before the touch
-s01-E6,Rubs out a mark that looks wrong during items 2 to 5.,,,E,drops a result that disagrees with the guess
-s01-E6,Throws away a try that looks wrong.,,,E,drops a result that disagrees with the guess
 s02-X10,Touches the card about last year.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
 s02-X10,Touches the card about next week.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
 s02-X11a,Touches the swing set in the morning and the pond in the afternoon.,,,,"changes the place as well as the time; no register letter fits, record not yet seen, or shown with help once keep, change, watch is said back"
@@ -300,6 +287,19 @@ c1-F4b,Says the page means the storm must come.,,,H,takes a forecast for a guara
 c1-F4b,Says every town has the same storms.,,,I,ignores the town rows
 c1-F3b,Touches stay out until thunder.,,,J,waits for danger before getting ready
 c1-F3b,Touches stand under a tree.,,,K,takes a tree for shelter
-s01-E2b,Says faster when the marks show about the same.,,,E,lets the guess replace the result
 s04-N4a,Puts the seeds with the turtle.,,,,"a first-try wrong order; not yet seen, no letter"
 s05-D2c,"Says warmer, because it is covered.",,,,no register letter; shown with help
+s01-X1,Marks the distant hand.,,,C,omits contact at the start
+s01-X1,Marks the cushion alone.,,,C,omits contact at the start
+s01-X2,Switch to a smaller pram for the gentle push.,,,A,changes the object too. Missing a control alone remains unclassified
+s01-X4,It needs a different ball to go that way.,,,F,adds an object change to test direction
+s01-X5,The striped bus started before the buses touched because they were close.,,,D,puts the start before the bump
+s01-X5,The bump couldn't start it. It stayed there.,,,I,denies the start shown by the wheel positions
+s01-X7,It went just the same. Cross out that stop because I guessed it would move.,,,E,rejects a result to keep a guess
+s01-X7,The dot on the tape means it went a little way.,,,G,reads the start as travel
+s01-X9,Marks the second pair because different pucks are needed.,,,A,changes the object too
+s01-X9b,Marks the gap because being near starts the cloth.,,,D,attributes a start to approach alone
+s01-E5,Marks a start from closeness alone on a clear pass with a gap.,,,D,attributes a start to approach alone
+s01-E6,Erases a try solely because it differs from the guess.,,,E,"count one discard once, never a correction to match observation"
+s01-E6,Keeps only the predicted try because the other one must be wrong.,,,E,rejects evidence to save the guess
+s01-E2b,It must be faster. Throw away that same one.,,,E,rejects an observed tie because of a guess

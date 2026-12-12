@@ -1,17 +1,11 @@
 ---
-piece: story
+piece: blank
 course: science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Cut the five cards apart for each pair. Read the sort prompt. Use key-touch-no-touch privately.
 ---
-# Touch and no-touch cards (day 2 warm-up)
+# 2A. Touch and no touch
 
-Six cards for pairs to sort into two piles, touch and no touch, then say "it moved when it was touched." Plain line drawings, one thing per card, no printed words. Pictures differ from the day 1 cushion and from the trials.
-
-1. A hand pressing a rolling toy truck. The truck has motion lines.
-2. A foot tapping a flat pebble across the floor.
-3. A hand held far above a toy boat on a mat, with the boat at rest.
-4. A hand reaching toward a block with a clear gap, and the block at rest.
-5. A child's hand pulling a toy wagon by its string.
-6. A toy train alone on a track with no hand anywhere, at rest.
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:100%;height:auto;margin:auto" viewBox="0 0 640 251" role="img" aria-label="Truck, pebble, boat, block and train"><g fill="white" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="198" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(8 24) scale(0.91)"><path d="M0 24H14L34 4Q42 -1 45 5Q47 10 38 17H72Q83 17 80 26Q79 29 74 29Q82 34 74 41H68Q76 47 68 52H61Q68 58 59 63H29L14 56H0M47 29H74M47 41H68M45 52H61" stroke-width="3" fill="white"/></g><g transform="translate(81 22) scale(1)"><rect x="0" y="7" width="57" height="45" rx="4" fill="white" stroke-width="3"/><path d="M57 21H81L100 41V52H57ZM68 28V40H90" stroke-width="3" fill="none"/><circle cx="23" cy="60" r="10" fill="white" stroke-width="3"/><circle cx="23" cy="60" r="3" fill="black" stroke-width="1"/><circle cx="77" cy="60" r="10" fill="white" stroke-width="3"/><circle cx="77" cy="60" r="3" fill="black" stroke-width="1"/></g></g><g transform="translate(213 0) scale(1)"><rect x="3" y="3" width="198" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(13 46) scale(1)"><path d="M0 0H34L40 22Q52 29 69 30Q80 31 80 45H0ZM1 37H78M34 15L25 24M41 21L34 29" stroke-width="3" fill="none"/></g><path d="M93 89Q99 63 132 62Q164 64 171 89Z" stroke-width="3" fill="white"/></g><g transform="translate(426 0) scale(1)"><rect x="3" y="3" width="198" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(14 7) scale(0.65)"><path d="M0 24H14L34 4Q42 -1 45 5Q47 10 38 17H72Q83 17 80 26Q79 29 74 29Q82 34 74 41H68Q76 47 68 52H61Q68 58 59 63H29L14 56H0M47 29H74M47 41H68M45 52H61" stroke-width="3" fill="white"/></g><path d="M42 73H170L148 98H62ZM94 72V17L137 59H94" stroke-width="3" fill="none"/></g><g transform="translate(0 130) scale(1)"><rect x="3" y="3" width="198" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(6 30) scale(0.81)"><path d="M0 24H14L34 4Q42 -1 45 5Q47 10 38 17H72Q83 17 80 26Q79 29 74 29Q82 34 74 41H68Q76 47 68 52H61Q68 58 59 63H29L14 56H0M47 29H74M47 41H68M45 52H61" stroke-width="3" fill="white"/></g><rect x="117" y="33" width="60" height="59" rx="4" fill="white" stroke-width="3"/></g><g transform="translate(213 130) scale(1)"><rect x="3" y="3" width="198" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(44 17) scale(1)"><rect x="0" y="5" width="37" height="46" rx="4" fill="white" stroke-width="3"/><rect x="37" y="24" width="63" height="27" rx="4" fill="white" stroke-width="3"/><rect x="71" y="5" width="16" height="19" rx="4" fill="white" stroke-width="3"/><path d="M62 5H96M-4 3H41M9 13H25V27H9Z" stroke-width="3" fill="none"/><circle cx="23" cy="60" r="10" fill="white" stroke-width="3"/><circle cx="23" cy="60" r="3" fill="black" stroke-width="1"/><circle cx="77" cy="60" r="10" fill="white" stroke-width="3"/><circle cx="77" cy="60" r="3" fill="black" stroke-width="1"/></g><path d="M15 87H177M15 95H177" stroke-width="3" fill="none"/></g></g></svg></div>

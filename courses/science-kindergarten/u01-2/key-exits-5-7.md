@@ -13,23 +13,23 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-5
 
 ## Day 5
 
-- **X5** asks: Invented for practice. A rolling toy bus rolled toward a toy bus sitting still, and they touched. Cards: before, the buses apart and the first one rolling; touch, the buses touching; after, an empty box. Say what happened to the bus that was sitting still.
-  - Answer: The bus that sat still began to roll (it moved) when the rolling bus touched it.
-  - Wrong: The second bus rolled when it saw the first bus. (error D, puts the cause before the touch)
-  - Wrong: Says nothing happened to the bus sitting still. (no letter, leaves out that a bump can start a resting object; no register letter fits, record not yet seen; shown with help only if, once the touch card is placed, the child says the bus started at the touch)
+- **X5** asks: 5A, day 5. Invented for practice. This bus was still. The other one rolled up to it. What happened to the still bus when they met?
+  - Answer: The parked striped bus started rolling at the bump. Its front wheel moved beyond the stripe.
+  - Wrong: The striped bus started before the buses touched because they were close. (error D, puts the start before the bump)
+  - Wrong: The bump couldn't start it. It stayed there. (error I, denies the start shown by the wheel positions)
 
 ## Day 6
 
-- **X6** asks: Invented for practice. Pip guessed that only a strong pull starts a sled. We tried it, and a gentle pull started the sled too, so Pip will test again. Card: a sled on a start tape. Say Pip's next test: I change one thing, ___. I keep ___ the same.
-  - Answer: One thing changes, how hard the pull is (which way does not test the claim); the same sled, start and way are kept, and the gentle-pull try is kept too.
+- **X6** asks: 5A, day 6. Invented for practice. Pip guessed only a hard pull could start this sled. A gentle pull started it too. What next pull would make a fair test with that gentle try?
+  - Answer: Compare the gentle try with a harder pull under matching conditions. A complete matched retest also works.
   - Wrong: Says Pip changes the sled and the pull. (error A, changes two things, so the test is not fair)
   - Wrong: Throw away the gentle-pull try, Pip was right. (error E, drops a result that disagrees with the guess)
 
 ## Day 7
 
-- **X7** asks: Invented for practice. Pip pulled an empty cart, gently and then harder, and it moved both times, farther with the harder pull. Pip then pulled the same cart with a bag of beans in it. Cards: the empty cart's two stops; the loaded cart's two stops. Tell me what happened to the loaded cart on the gentle pull.
-  - Answer: It did not move: the gentle pull left the loaded cart at the start tape. The harder pull moved it only a short way.
-  - Wrong: Says the loaded cart moved on the gentle pull, like the empty cart. (error E, passes over the gentle try that did not start the loaded cart)
-  - Wrong: Says the loaded cart needs a different rope. (error A, changes the object as well as the pull)
+- **X7** asks: 5A, day 7. Invented for practice. Pip tried both pulls with the cart empty, then full. How did the full cart move compared with the empty cart on those pulls?
+  - Answer: With a gentle pull only the empty cart moved. With a harder pull both moved and the loaded cart went less far.
+  - Wrong: It went just the same. Cross out that stop because I guessed it would move. (error E, rejects a result to keep a guess)
+  - Wrong: The dot on the tape means it went a little way. (error G, reads the start as travel)
 
 <!-- end keys -->

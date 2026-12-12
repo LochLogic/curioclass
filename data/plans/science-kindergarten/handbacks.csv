@@ -1,20 +1,20 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Warm-up,5,C,touch and no-touch cards; children sort them and say it moved when it was touched; a third or fewer sort with the teacher for two minutes of the warm-up
-2,3,s01-X2,Warm-up,5,A,"two pairs of cards, same object and different object; children point to the fair pair"
-3,4,s01-X3,Warm-up,5,B,two pulled objects; children show the start with their hands
-4,5,s01-X4,Warm-up,5,F,"same ball, two ways, tape marks"
-5,6,s01-X5,Warm-up,5,D,"three order cards (come close, touch, changed); children put them in order"
-6,7,s01-X6,Warm-up,5,E,repeat one matched pull with the teacher and keep both records
-7,9,s01-X7,Return and repair,5,E,"the largest error group works with the teacher on its move in these five minutes; if another letter is the largest, that group takes the minutes and this one uses repair cards"
-8,9,s01-E1,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
-8,9,s01-E2,Return and repair,0,D,"repair cards (order of come close, touch, changed) unless this is the largest group"
-8,9,s01-E3,Return and repair,0,B,"repair cards (two pulls on the same box, shown with hands) unless this is the largest group"
-8,9,s01-E4,Return and repair,0,F,"repair cards (same ball, two tape marks) unless this is the largest group"
-8,9,s01-E5,Return and repair,0,D,"repair cards (order of come close, touch, changed) unless this is the largest group"
-8,9,s01-E6,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group; the first record is never rewritten
-8,9,s01-E2,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
-8,9,s01-E2b,Return and repair,0,E,repair cards (keep both tries) unless this is the largest group
-8,9,s01-E3,Return and repair,0,A,"repair cards (same object, different object) unless this is the largest group"
+1,2,s01-X1,Warm-up,5,C,Sort five contact pictures. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group.
+2,3,s01-X2,Warm-up,5,A,"Replace a mismatched block, one pair visible. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group."
+3,4,s01-X3,Warm-up,5,B,"Mirror both starts, including pulls on the same box. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group."
+4,5,s01-X4,Warm-up,5,F,Mime both taps with one ball. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group. In short periods defer to day 9.
+5,6,s01-X5,Warm-up,5,D,Order the ball pictures and revisit the paper. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group. In short periods defer to day 9.
+6,7,s01-X6,Warm-up,5,E,"Repeat matched empty-box pulls and keep both records. Return privately. Resolve unclear marks by tracing before feedback. Use two minutes within the five for a small group. If folded, return on day 9."
+7,9,s01-X7,Return,5,E,"Return day 9 after the last group and private comments. Keep both tries. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E1,Return,0,A,"Return day 9 after the last group and private comments. Repair one mismatched pair. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E2,Return,0,D,"Return day 9 after the last group and private comments. Order the pictures. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E3,Return,0,B,"Return day 9 after the last group and private comments. Mirror two pulls. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E4,Return,0,F,"Return day 9 after the last group and private comments. Trace both taps. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E5,Return,0,D,"Return day 9 after the last group and private comments. Order the pictures. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E6,Return,0,E,"Return day 9 after the last group and private comments. Keep both tries. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E2,Return,0,A,"Return day 9 after the last group and private comments. Repair one mismatched pair. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E2b,Return,0,E,"Return day 9 after the last group and private comments. Keep both tries. Share five minutes across groups, three for repair and two for revision. Keep first marks."
+8,9,s01-E3,Return,0,A,"Return day 9 after the last group and private comments. Repair one mismatched pair. Share five minutes across groups, three for repair and two for revision. Keep first marks."
 11,12,s02-X11b,Warm-up,4,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
 12,13,s02-X12,Warm-up,5,A,"the same repair with a second chart row; the class says it varies, so we check each day"
 13,14,s02-X13,Warm-up,5,B,five squares in a line; each child's partner slides a square into a box as it is counted; the last number says how many
@@ -123,3 +123,13 @@ from_day,to_day,what,where,minutes,error,note
 63,64,c2-C3,Return and repair,1,V,"count the trees left by each plan; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D1,Return and repair,1,F,"touch and slide each square once; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D3,Return and repair,1,G,"lay the day marks side by side; one rotation of 4 minutes for the largest groups, repair cards for the rest"
+3,4,s01-X3,Return,5,G,Align day 2 roll strips. Trace from the tape.
+4,5,s01-X4,Return,5,H,Trace where a side tap changes a straight roll. Include D in this demonstration. Defer to day 9 on the short route.
+4,5,s01-X4,Return,0,D,Pause at the gap within the H demonstration. Defer to day 9 on the short route.
+5,6,s01-X5,Return,5,I,Compare the ring with the observed stop. Use dated photographs if needed. Defer to day 9 on the short route.
+6,7,s01-X6,Return,5,A,Rebuild one matching pair from the saved drawings.
+7,9,s01-X7,Return,0,G,Trace from tape on saved strips during the same five minutes as E.
+1,2,s01-P1-1,Gentle,2,,Revisit unclear day 1 strips by pointing during seated recording. Children retain the strips.
+8,9,picture response mat,feedback,2,,Read each written comment privately after all sittings. Revise beside the first record in Return and repair before scoring. Include the last ten in the same time.
+2,4,s01-P2-2,Return,0,,Return the saved roll dots and let partners align them during G. Included in the shared five minutes.
+3,7,s01-P3-1,Return,0,,Use the saved empty pair with its own lane and box during A. In a folded year use day 6. Included in the shared five minutes.

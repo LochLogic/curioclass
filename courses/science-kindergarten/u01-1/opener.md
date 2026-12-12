@@ -2,41 +2,48 @@
 piece: opener
 course: science-kindergarten
 unit: 1.1
-version: draft
+version: draft, not yet taught
 credit: ours
 ---
-# Section 1.1 opener: what changes a moving ball?
+# Section 1.1. What changes a moving ball?
 
-## What the section does
+## Follow one roll
 
-Four days, 1 to 4. On day 1 the class watches one ball roll from the same start tape and stop in different places, and once turn when a hand taps its side. Nobody explains why. The class asks the big question (why does our ball sometimes roll to the wall, sometimes stop halfway and once turn a corner?), draws a three-box strip (before, touch, after) and starts a class picture chart. Day 2 tests a gentle push against a harder push. Day 3 tests a gentle pull against a harder pull on a box. Day 4 keeps the push the same and changes which way it goes. Nothing here is scored. The record sheet notes what each child shows, with the scale shown, shown with help, not yet seen.
+Watch a child roll the rug ball. Hold a finger above the tape where it stopped. Invite another roll from the same place. Did the stops match? Record what happened even when it surprises you. Try a side tap. Save the question of what made the turn until day 4. Draw the waiting ball, the touch and what followed. Save the children's questions beside the class picture chart.
 
-## How the days run
+A push or pull can start, stop, slow, quicken or turn an object. Under matched conditions a stronger push or pull can change how fast it moves more quickly. Watch the start directly. A farther stop alone cannot tell you how fast the object started. Hand pushes vary, and the harder roll may even stop nearer.
 
-Each day is 30 minutes: a five-minute warm-up that repairs the last exit, a short teaching part with Pip the puppet, about twelve minutes of trials in halves (half the class tests while half draws, then they swap), a rug talk, two minutes of clean-up and a three-minute spoken exit. Three balls or boxes run at a time. A child may always pass; the teacher can roll instead, or a child may direct a partner who pushes, and the plan is still the child's.
+On day 2 build a fair test one decision at a time. Say “keep” at the equals sign, “change” at the curved arrow and “watch” at the eyes. Use short and long arrows for gentle and harder. Their length tells how hard someone pushed or pulled. Dots show where things stopped. Keep the ball, surface, start and way. Change how hard. Repeat with a box and pulls on day 3. On day 4 keep taps similar and change which way. Trace both paths on one strip. A miss goes on the chart too.
 
-## The ideas, at an adult's level
+## Read the records
 
-- **A touch can start, stop, speed up, slow or turn something.** Children say "it moved when it was touched." That is enough.
-- **A push and a pull can be gentle or harder.** Children compare them by looking at the start and by laying stopping places side by side. A difference smaller than one tape piece is "about the same."
-- **A fair test changes one thing.** Keep, change, watch: the ball, the start and the way stay the same while only how hard changes. Day 4 changes only which way.
-- **Farther is not always faster.** A hard roll may stop nearer than a gentle one. Record what happened, repeat the pair once and keep both records. Never fix a result.
-- **Why the ball stops is not taught.** The floor slows it, but children are not told. Their puzzle is answered only by what they test.
+Line up the starting ends. Call a difference smaller than a tape width “about the same.” Put a stop right on the tape for an object that stayed there. Repeat the first unclear pair in each lane once per half. Save both. Leave other unclear results open. Show a dated rehearsal separately. Add evidence beside earlier ideas. Save roll strips for day 4 and the empty-box strips by box and lane for day 7.
 
-## The errors, in plain words
+## Organize the room
 
-- **C:** "The cushion slid by itself." The touch is left out. Sort touch and no-touch cards and say "it moved when it was touched."
-- **A:** "Use the big pram for the hard push." The pram changed as well as the push. Point to the pair that keeps the same pram.
-- **B:** "A pull can't make it go." Show with hands how the drawer started when the knob was pulled.
-- **F:** "Use the small tray to test which way." Push the same ball two ways toward two tape marks.
-- **D:** Not met until day 5. If a child says the tapped ball turns before the hand arrives, show approach, touch and turn with three order cards.
+Allow 30 minutes. Day 1 opens with the hook. Later days open with a five-minute repair. Make six groups of five. Watch three adjacent lanes while the other half draws nearby, then swap. A child may direct a partner in practice. Record only what you see. Read every word aloud. Try “The ball moved when ___ touched it.” Accept pointing, signing and home-language words. Public talk is optional.
 
-If a third or fewer made an error, hear them in a two-minute small group at one lane during the next day's roll part. Wrong answers are voiced by Pip or "someone might say", never by a named child.
+Prepare three large intact soft balls, three smooth light boxes, short thick strings, three plastic hand lenses, tape, strips, crayons, chart paper, a puppet for Pip, individual goggles, hand wipes and bins. A large firmly taped paper ball and clean scrap box work too. Rehearse the day before. Check the course safety page. Keep lenses indoors away from sunlight and store them before rolling. Only you attach strings. No loops or backward steps. Fit everyone with impact protection before movement through clean-up. Roll slowly on the floor. Wait behind the line until everything stops. Stop if a lane or the protection is unsafe.
 
-## Safety
+Allow one minute to stow and one to wipe hands and bin wipes together. Keep goggles separate. Allow handwashing in transition and clean eyewear including straps after class. Follow the cleaning directions. Without fitted protection run no trial. Read dates on your rehearsal photographs with actual marks. Without photographs use the sketch below and say “Invented for practice.” Leave actual observations and actions blank.
 
-Everyone present wears fitted impact eye protection for all moving-object work, demonstrations and clean-up; confirm stock first. Floor only, no throwing, wait behind the line, large intact balls, fingers clear. The teacher alone attaches the short thick string, with no loops, and the box is pulled in a straight line. No tasting or sniffing. Clear lanes and rehearse slow trials the day before. Wipe hands at clean-up.
+## Private tickets and feedback
 
-## Supplies for the section
+Print one half slip per child. Attach just today's wordless strip from 1B to its back. Keep reading lines and keys with you. Say “This is invented for practice.” Read the scene and prompt, indicating the whole marking area. Give 30 seconds to introduce, 45 for individual marks, two partner turns of 45 and 15 to collect. Hear one reply per turn. Separately, log six children at the rug or during seated repair. In 90 seconds visit three pairs, listening for 12 seconds each child with six seconds to switch pairs.
 
-Three large soft balls, a box with a teacher-attached string, masking tape, paper strips, crayons, a puppet called Pip, chart paper, eye protection for everyone, hand wipes and bins, and the picture cards and strips in this folder. A room with nothing: a tightly taped paper ball, a scrap box with string and tape do everything. With no eye protection run no trials; use teacher-made dated photographs with real marks and say aloud the date they were taken. That path is weaker, because looking is not carrying out.
+Check each mark, accepting precise gestures. Leave unheard reasoning open. Resolve unclear answers privately before giving feedback. Return tickets at the next warm-up. Check practice during the activity and let children keep it in folders. Revisit unclear first drawings on day 2. Keep each original visible during revision.
+
+## What to try next
+
+- C leaves out contact at the start. On day 2 sort touches and gaps.
+- A changes the object with the push. On day 3 replace a mismatched block.
+- B rules out motion from pulling. On day 4 mirror two starts. For G, a mistaken reach, align strips in the next five minutes.
+- F changes objects for a turn. On day 5 mime two taps on one ball. For H, turning on its own, and D, turning from closeness, compare a pass and a tap. Pause at the gap.
+
+Use the whole group when more than a third share an idea. Otherwise take two minutes inside that repair with a small group. Pip can voice a mistake. Never name a child.
+
+## Picture fallback
+
+Invented for practice.
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:100%;height:auto;margin:auto" viewBox="0 0 640 120" role="img" aria-label="Rug record"><g fill="white" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 94H609" stroke-width="3" fill="none"/><rect x="79" y="94" width="9" height="20" rx="0" fill="white" stroke-width="2"/><path d="M79 101l9 -7M79 111l9 -7" stroke-width="1.5" fill="none"/><circle cx="79" cy="72" r="21" fill="white" stroke-width="3"/><circle cx="460" cy="72" r="21" fill="white" stroke-width="3"/><path d="M119 72H419" stroke-width="2" fill="none"/></g></svg></div>

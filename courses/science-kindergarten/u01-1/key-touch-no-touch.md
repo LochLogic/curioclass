@@ -5,8 +5,6 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Teacher key: Touch and no-touch cards (day 2)
+# Teacher key for touch no touch
 
-Teacher only. Never print this page; it answers the printed piece cards-touch-no-touch.
-
-Key: the touching cards are 1, 2 and 5; 3, 4 and 6 are no touch. A child who says a no-touch card is moving has met error C: ask them to point to what touched it.
+Teacher only. The truck meets the fingers. The shoe meets the pebble. The boat and block have gaps and the train has no hand or foot. A claim that an object in these trials starts by itself is error C.

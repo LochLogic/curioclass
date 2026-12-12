@@ -5,11 +5,6 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Teacher key: Same or different cards (day 3 warm-up)
+# Teacher key for same or different
 
-Teacher only. Never print this page; it answers the printed piece cards-same-or-different.
-
-
-## Items
-
-- Pair 1 (the same bus) is the fair pair; pair 2 changes the bus. Pointing to pair 2 is error A. These cards are used again on day 9 as a repair card for error A.
+Teacher only. Cover the large block with the matching small one. Replacing the small one with another large one also works. Keep the stronger push on the right. Insisting the objects must differ is error A.

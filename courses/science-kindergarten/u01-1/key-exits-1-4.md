@@ -13,32 +13,32 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
 
 ## Day 1
 
-- **X1** asks: Invented for practice. A cushion sat still on the floor. Then it slid. Touch the picture that shows what made it slide. Cards: a hand pressing the cushion; a hand held far away behind a line, palm turned away, the cushion plain; the cushion alone with a curved arrow.
-  - Answer: The card where the hand touches the cushion. The teacher scribes any wonder the child adds; no correct cause is asked for beyond the touch.
+- **X1** asks: 1B, day 1. Invented for practice. A cushion sat still on the floor. Then it slid. Mark the spot in a picture where something made it slide.
+  - Answer: The hand against the cushion starts the slide.
   - Wrong: It slid by itself. (error C, leaves out the touch)
-  - Wrong: Touches the card with the hand held away. (error C, the motion begins with no touch)
-  - Wrong: Touches the cushion alone with the curved arrow. (error C, the motion begins with no touch)
+  - Wrong: Marks the distant hand. (error C, omits contact at the start)
+  - Wrong: Marks the cushion alone. (error C, omits contact at the start)
 
 ## Day 2
 
-- **X2** asks: Invented for practice. Pip wants to check whether a harder push sends a pram farther. Cards: a toy pram on a start tape, and nothing else. Say Pip's plan with: I change ___. I keep ___ the same.
-  - Answer: The push is what changes (gentle, then harder); the same pram, start and way are kept.
+- **X2** asks: 1B, day 2. Invented for practice. Pip wonders if a harder push will send this pram farther. What fair push test could Pip try?
+  - Answer: Compare gentle and harder pushes on the same pram under matching conditions.
   - Wrong: Use the big pram for the hard push. (error A, changes the pram as well as the push)
-  - Wrong: Says what changes but names nothing kept the same. (no letter, names nothing kept; no register letter fits without a proposed extra change, record not yet seen)
+  - Wrong: Switch to a smaller pram for the gentle push. (error A, changes the object too. Missing a control alone remains unclassified)
 
 ## Day 3
 
-- **X3** asks: Invented for practice. Pip pulled a toy wagon from the same start tape, once gently and once harder. Cards: the two stopping places on a strip, one for each pull. Say which pull moved the wagon farther.
-  - Answer: The harder (stronger) pull moved it farther: its stopping place is farther from the same start.
-  - Wrong: Says the gentle pull moved it farther. (no letter, reads the two stopping places the wrong way round; no register letter fits, record not yet seen, or shown with help once the strips are laid side by side)
+- **X3** asks: 1B, day 3. Invented for practice. Pip pulled this wagon from here each time. Which pull took the wagon farther from the tape?
+  - Answer: The upper, harder pull took it farther from the common tape.
+  - Wrong: Says the gentle pull moved it farther. (error G, reads the nearer stop as farther)
   - Wrong: A pull does not move the wagon. (error B, no link from a pull to motion)
 
 ## Day 4
 
-- **X4** asks: Invented for practice. Pip's ball rolled straight, then turned toward the X mark. Card: the ball's path, with things near it. Point to what touched the ball to make it turn.
-  - Answer: The broom touched the ball's side at the bend, so it turned toward the X.
+- **X4** asks: 1B, day 4. Invented for practice. Pip's ball turned toward the X. What made it turn there?
+  - Answer: The broom pushed the ball at the bend.
   - Wrong: The box near the path turned it. (error D, a near object, not touching, is named as the cause)
-  - Wrong: Says the ball turned by itself. (no letter, names no touch; no register letter fits, record not yet seen)
-  - Wrong: Says a different ball turned toward the X. (error F, a different object offered in place of a push direction)
+  - Wrong: Says the ball turned by itself. (error H, leaves out the cause of the turn)
+  - Wrong: It needs a different ball to go that way. (error F, adds an object change to test direction)
 
 <!-- end keys -->

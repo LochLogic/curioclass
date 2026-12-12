@@ -2,44 +2,51 @@
 piece: opener
 course: science-kindergarten
 unit: 1.2
-version: draft
+version: draft, not yet taught
 credit: ours
 ---
-# Section 1.2 opener: when things meet
+# Section 1.2. When things meet
 
-## What the section does
+## Look at both objects
 
-Five days, 5 to 9. Day 5 looks at a hand stopping a rolling ball and two large balls bumping. Children see that touching can change something already moving, and the class picture chart gets "a bump can slow, stop or start things, and it only works when they touch." Day 6 is the children's own test: each group picks one change, how hard or which way, never both, and the class keeps what the tests back. Day 7 asks whether a box with a load pulls the way the empty box did, and the claim stays small: this box, this load, this floor. Days 8 and 9 are the observation, a new set-up in which each child plans and carries out a test and gives one reason. Nothing on days 5 to 7 is scored.
+Stop a slow floor roll with a flat hand. Next let two balls meet. Each pushes on the other. The rolling ball may slow, stop or bounce back. The other may start or stay where it was. Compare the resting place with the tape ring. A separate pass leaves a gap. Keep children's drawing time for the bump. Revise the class chart from what happened.
 
-## How the days run
+On day 6 let each group pick one change. Check the plan before rolling. Use the first section's three adjacent lanes and swap halves while the others draw. Compare marks and revise the chart together. On day 7 match each box to its old empty trials. Make a missing empty pair before loading. Keep the block inside for both pulls. Compare gentle and harder within each pair. A stop within a tape width of another is about the same. Repeat an unclear pair once. Keep both records, even a box that stayed put. Leave a doubtful comparison open.
 
-Days 5 to 7 run like section 1.1: warm-up repair, teaching part, trials in halves, rug, clean-up, spoken exit. Days 8 and 9 are different. Five children at five lanes are watched at once for seven minutes, four groups on day 8 and two on day 9, while the others draw the rug ball before and after at the rug, within sight. Day 9 then finishes the records, reads feedback aloud, repairs with the largest error group and asks two fresh-case questions. There is no exit and no repair on day 8.
+Finish the rug-ball explanation from actual stops, turns and bumps. Limit a claim to this box, load and floor. Farther alone cannot tell how quickly something started. Offer “It moved when ___ touched it.” Let children point or use any language.
 
-## The ideas, at an adult's level
+## Before class
 
-- **In a bump the objects push on each other.** The moving ball slows or stops as the other starts. Children say "it pushed it." That is enough.
-- **Touch comes first.** The change happens after the touch, not when the objects are close. Order cards (come close, touch, changed) make this visible.
-- **A result that surprises is kept.** If a gentle pull does not start the loaded box, that is the reading. Repeat the pair once and keep both records.
-- **A claim names its objects.** "This box on our floor," not "boxes."
-- **Magnets and other pushes and pulls without touching are left out of this unit.** No force, friction or energy words.
+Use the course safety page. Rehearse the day before. Prepare six large soft balls, three boxes with short strings attached by you, three large soft blocks, tape, bins, wipes, fitted impact goggles for everyone, strips, chart, cards, folders and crayons. Use large taped paper balls or smooth scrap boxes as needed. Keep separate equipment out of sight for the observation. Put goggles on before any motion through clean-up. Use slow floor rolls. Keep fingers clear and collect only stopped balls. No loops or backward steps. Stow together and wipe hands in the two clean-up minutes on teaching days. Stop unsafe work.
 
-## The errors, in plain words
+Without protection use only dated rehearsal photographs and read the dates aloud. If missing, print the sketch below and say “Invented for practice.” Neither route shows a child's action. Leave unseen work blank.
 
-- **D:** "They stopped before they touched because they were close." Order cards repair it.
-- **E:** "Throw away the try that was not what I guessed." Repeat the pair and keep both.
-- **A:** "Use the thick rope for the hard pull." Same-or-different cards; day 9 repair.
-- **B and F:** Met in the end items. On day 9 repair with two pulls on one box, or the same ball and two tape marks.
+## Days 5 to 7
 
-On day 9 the largest error group works with you; the others use repair cards. If one letter is a third or more of the children, repair it together. Wrong answers are voiced by Pip or "someone might say."
+Use the first section's three-minute paper routine with 5A. Read aloud, mark independently, then exchange two 45-second partner replies. Hear one full reply each round. Log six children separately during seated work. Public sharing is optional. Check practice before children file it. Keep feedback private. Return each paper before its repair. Keep the last teaching ticket until day 9.
 
-## Scoring
+- Day 5. For F mime turns with one ball. For H and D compare a pass with a tap, pausing at the gap.
+- Day 6. For D order approach, touch and change. For I compare the resting ring and the actual stop to test whether a bump can start motion.
+- Day 7. For E repeat matched pulls and keep both records. For A rebuild a pair with one box.
 
-Record each component on the record sheet as shown, shown with help, not yet seen. Record a child's first unaided performance at the sitting, with a two-word comment on the mat, and never erase it. After class on day 9, score each part from the first record and the revision: a revision after the comment alone is shown; one made in your repair group is shown with help. Unsafe or absent performance is not observed, not a misconception. Accept pointing, dictated words and home-language reasons. Adults may steady equipment but never supply the plan or the action; record physical help as shown with help. Reading a card aloud or enlarging a picture is access, not help. A wrong unaided answer, or none, is not yet seen.
+## One sitting per child
 
-## 20-minute periods
+Set five short lanes within reach and sight. Keep the new materials covered until each group sits. Give each child one mat, plain planning cards and a crayon. Keep the chart visible. Cover the front while others draw the familiar rug roll on the back. Keep unused rows covered. No other group moves equipment. Seat the next group close enough to switch during clean-up.
 
-Days 5 and 6 keep ten teaching minutes. Day 5: your bump and pass-by at one lane (4), what changed and the chart (3), the exit (3); cut the hand stop and the warm-up repair. Day 6: one class change chosen by pointing (1), two volunteers test it at one lane (4), the chart (2), the exit with three heard (3); in a folded year the loaded-box pull is that test. In each day's other ten minutes, three groups do items 3 and 4 (2.5 minutes a group, 2.5 set-up and clean-up). Day 8: two set-up minutes, then groups 1 to 4 do items 1, 2, 5 and 6 at 4.5 minutes each. Day 9: one set-up minute, groups 5 and 6 at 4.5 minutes each, then feedback 2, revise and repair 5, fresh case 3. Day 9's repair counts letters from days 5 to 8, including the day 5 and 6 repairs cut above.
+Use four groups of five after two minutes of set-up on day 8. On day 9 use three minutes to set up, two more groups and three minutes to finish records. Give each cue separately to all five. Stagger actions down the row. Children mark and reset during other turns. Allow 60 seconds for planning, 90 for the pushes including 15 to compare starts, 75 each for pulls and taps, 45 for the bump record and pass. Hear one quiet clause per child in nine seconds including your tick. Allow the last 30 seconds for bins, strings flat, wipes and the switch. If a try fails, reset only within safe time. Preserve the mark and leave missing evidence open.
 
-## Safety and supplies
+Record first performance and a two-word comment privately. After everyone finishes, read each comment quietly in two minutes across six tables. Count letters across both sittings and the last ticket. Take the largest group for three minutes while others use 9A. Work together if more than a third need it. For a tie use the earlier missed step first. Follow the teacher key for the cards. For B mirror pulled starts and for G trace actual strips from the tape. For E repeat a matched pair and retain both records. Include 30 seconds to clean up any live repair.
 
-Everyone present wears fitted impact eye protection, including for demonstrations and clean-up. Collisions: slow rolls, fingers clear, adjacent lanes watched by the teacher, nothing moved elsewhere. String is short and teacher-attached, with no loops, and nobody walks backward; days 8 and 9 practice the stop rule. Day 8 and 9 need five balls, five boxes with strings, tape, five picture response mats and crayons. Clean-up on days 8 and 9 is half a minute a group inside its seven minutes. A room with nothing: paper balls and scrap boxes; with no eye protection run no trials and say the record is of photographs, which cannot show carrying out.
+Give two minutes to revise beside the original in another crayon. One watched redo can fit with 30 seconds to clean up. Use the first record and revision after class. Keep the same scale as the record sheet. A correction after the comment alone is shown. Guided success is shown with help. An observed miss is not yet seen. Record access separately.
+
+Close with 9B, folded across the middle. Allow 45 seconds to show, read and mark each scene and 45 to hear one explanation. Check the marks as children work. Children keep this unscored response privately.
+
+## Twenty-minute periods
+
+On days 5 and 6 teach for ten minutes and observe pulls and turns only for three groups per day. Allow 150 seconds per group plus 150 total for set-up and clean-up. Save comments with each part. On day 8 take two minutes to set up and four groups of 270 seconds. On day 9 take one minute to set up and two groups of 270 seconds. Omit completed rows. Keep the final ten minutes, including deferred repairs, and judge the next school day.
+
+## Picture fallback
+
+Invented for practice.
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:100%;height:auto;margin:auto" viewBox="0 0 640 120" role="img" aria-label="Ball record"><g fill="white" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(0 0) scale(1)"><path d="M15 81H194M133 82V96" stroke-width="3" fill="none"/><circle cx="91" cy="60" r="21" fill="white" stroke-width="3"/><circle cx="175" cy="60" r="21" fill="white" stroke-width="3"/><g transform="translate(175 60) scale(1)"><path d="M-9 -19Q9 0 -9 19M1 -21Q21 0 1 21" stroke-width="3" fill="none"/></g><g transform="translate(149 60) scale(1)"><path d="M-19 -5H0M-29 5H-3" stroke-width="3" fill="none"/></g></g><rect x="216" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(213 0) scale(1)"><path d="M15 81H194M133 82V96" stroke-width="3" fill="none"/><circle cx="65" cy="60" r="21" fill="white" stroke-width="3"/><circle cx="133" cy="60" r="21" fill="white" stroke-width="3"/><g transform="translate(133 60) scale(1)"><path d="M-9 -19Q9 0 -9 19M1 -21Q21 0 1 21" stroke-width="3" fill="none"/></g><g transform="translate(39 60) scale(1)"><path d="M-19 -5H0M-29 5H-3" stroke-width="3" fill="none"/></g></g><rect x="429" y="3" width="206" height="114" rx="6" fill="white" stroke-width="2"/><g transform="translate(426 0) scale(1)"><path d="M15 81H194M133 82V96" stroke-width="3" fill="none"/><circle cx="91" cy="60" r="21" fill="white" stroke-width="3"/><circle cx="133" cy="60" r="21" fill="white" stroke-width="3"/><g transform="translate(133 60) scale(1)"><path d="M-9 -19Q9 0 -9 19M1 -21Q21 0 1 21" stroke-width="3" fill="none"/></g><g transform="translate(65 60) scale(1)"><path d="M-19 -5H0M-29 5H-3" stroke-width="3" fill="none"/></g></g></g></svg></div>
