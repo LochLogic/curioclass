@@ -69,3 +69,28 @@ Paths below are relative to `docs/courses/health-grades-k-to-2/`. A section fail
 - I checked the [indicator list](https://shapeamerica.org/standards/health/new-he-standards/) and the behavior outcome lists in the [2021 modules](https://www.cdc.gov/healthy-youth/hecat/2021-edition.html) against the unit references. I could check source pages and plan directions, not later source rows, finished art, staff availability, facilities or actual child timings. The [Illinois breathing page](https://illinoisearlylearning.org/blogs/growing/feelings-classroom/) showed a verification screen. The [National Center for Pyramid Model Innovations example](https://challengingbehavior.org/docs/TuckerTurtle_Story.pdf#page=11) supports pausing to breathe before choosing a response. Use it for the fact only.
 - **Browser check carried from s04.md:121,130-131.** Preserve [car seats and boosters](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats) and [Poison Help](https://poisonhelp.hrsa.gov/) as pending. The [passenger guidance](https://www.cdc.gov/child-passenger-safety/about/), [medicine guidance](https://www.poison.org/articles/teaching-children-to-take-medicine) and source in finding 21 give independent support.
 - Before the report, the course gate exited 0 with zero course failing lines. Shared checks index-reports and plan-links exited nonzero. No new course lines were printed.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Mo's question now includes later visitors. Reordered the endings and required leaving both finds and telling.
+2. Applied. Withheld Luca's actions and Val's colors. Separated the two color marks and added a nonvisual route.
+3. Applied. Replaced the three menus with a pause strip and distinct effects on Kit and the next player.
+4. Applied. Jo gets two open boxes with one minute per response.
+5. Applied. Removed the growth cue and drink and reason menus. Kept all food, color and effect evidence.
+6. Applied. Split E20, E21 and E22 into separately cued and recorded parts within their original minutes.
+7. Applied. Replaced both container repairs with work and drying space requests and updated the ledger.
+8. Applied. Allocated two timed strips for all day 13 gaps, with separate marks and classroom choice time for unfinished turns.
+9. Applied. Qualified the unit 3 handoff in s04 as planned only and restored the message on day 20.
+10. Applied. Added actual dates to both s01 notices for weekly and twice-weekly schedules.
+11. Applied. Changed s03 and day 18 to eleven in-class visits, one minute to clear and five to respond. Booked nineteen routine visits and protected pending steps.
+12. Applied. Budgeted the refill on day 6, E6 repair on day 8 and water sort on day 9 when 7 folds.
+13. Applied. Added five timed day 13 panels and an advance second-sink decision when E1 or E3 needs repair.
+14. Applied. Replaced the repeated need with a coached thought in the same six turns.
+15. Applied. Mari's model now leads to each child's own repeatable habit and reason.
+16. Applied. Changed Sam's model and ledger to washing before eating with a shared tray. Kept the cough rule oral.
+17. Applied. Changed Ren's last rehearsal and ledger to washing after a sneeze.
+18. Applied. Practiced cup access and contrasted shade with brief exposure. Reserved Bo's pause and Lou's solution.
+19. Applied. Replaced the bench bag with a book in the plan and ledger.
+20. Applied. Restored the classmate as speaker and kept Sam outside the panel.
+21. Applied. Replaced the redirected link with the opened Missouri Poison Center lesson. Kept the medicine source.
+22. Applied. Gave each independently marked part its own lettered Shape line across the four sections.

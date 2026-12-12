@@ -66,3 +66,26 @@ Locations are relative to `docs/courses/health-grades-k-to-2/`. The day referenc
 Day 27 excludes body safety. Day 39 carries the Unit 6 routine record and Unit 7 hearing record. Day 40 names both groups and the mid-year group. The proposed five and ten minutes leave 15 for the rest. Day 56 names Units 8 and 9 and the year-end group. Unit 8 reserves ten minutes. These rows confirm destinations only. No day files or completed response sheets were read.
 
 The sensitive section provides advance notice for both calendars, supervised alternatives, adult-only pressure, a pass, disclosure steps and a home route. Its adult crisis resource is explicitly marked “source to check” at u05-1.md:118. Source coverage was compared with unit field 10 and the HECAT outcome tables. Local reporting procedures, actual pictures, printed word counts, live timing and the later expert and sensitivity reads remain unverified.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Budgeted 75 seconds per private hearing in s07 and 7.1, with ten on 37, eight on 38 and twelve before 39.
+2. Applied. Required covered simultaneous recording surfaces in both sections. Without them, rehearse only and schedule a fresh check before feedback.
+3. Applied. Credited immediate safe departure and persistent telling in s07 and 7.1. Reserved missing refusal evidence for a safe day 40 cue.
+4. Applied. Assigned one day 40 contrast per child and booked another named five-minute round per remaining need.
+5. Applied. Changed Lou's unit and section case to a change of mind during one greeting and a promised surprise song. Updated the ledger.
+6. Applied. Made Cam's opening exchange live and reserved recording a fixed reply for E34b.
+7. Applied. Opened 35 on the rough game. Delayed the vape, smoke and vapor review until after the first try on 36 and corrected all three ledger notes.
+8. Applied. Changed 5a and 5c in both plans to competing announcement volumes and a two-handed flight in full sun.
+9. Applied. Changed Jo's second supply set and adapted one snack in the stretch. Kept Ava's full menu.
+10. Applied. Separated each pick from its result on the same E44 slip, two minutes per break.
+11. Applied. Marked prior work planned only in s05 and 5.1 and supplied Kit regardless of available results.
+12. Applied. Credited speech alone for telling, left recipient evidence open and aligned the A and I tallies.
+13. Applied. Gave Ari three adult histories and keyed the observed response to a spill in both plans.
+14. Applied. Made the scan provisional and used the five-minute return for a corrected priority after full marking.
+15. Applied. Moved the planned Nia wash retry to day 31 E30 Return through the ledger command.
+16. Applied. Restored planned-only references to skin exposure and worry before extending them.
+17. Applied. Aligned s06 field 5 to field 7's 25 minutes of evidence and five of response.
+18. Partly. Unit 6 field 10 already documents the condition. Scope line 99 keeps the sentence unconditionally, but the day 31 row requires source support absent from PHW-3 to PHW-4. Left both unchanged for the scope owner.
+19. Partly. Clarified independent components and actual help on the section rosters. The brief and DEFAULTS use different labels from the frame and scope line 27. The brief and frame owners must settle reporting.
+20. Applied. Budgeted alternate days 29, 30, 42 and 44, moving retrieval, practice, tally, face checks and returns with the folded lessons.

@@ -30,3 +30,12 @@ Filtered health-pe ledger results support the “planned only” references in f
 ## Counts
 
 **2 FIRM, 4 SOFT.** Time 1 FIRM, one ask 1 FIRM, feedback 1 SOFT, transfer 1 SOFT, marking 1 SOFT, clarity 1 SOFT.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Put private E81 feedback inside day 82 setup and used the six-minute Response for all three paired rounds. Removed adjoining student rounds.
+2. Applied. Split Luz, Ren and Jay into separately timed actions and reasons in s17 and 17.1. Kept Kit's follow-up covered.
+3. Applied. Kept sound actions separate from missing reasons. Added private clarification and an explanation retry at two entrances.
+4. Applied. Taught general growth timing and the baby tooth example on 81. Reserved the same-age comparison for 82.
+5. Partly. Kept the section step scale and clarified prompted retries and incomplete evidence. Left the unit labels unchanged pending resolution of frame line 74 and scope line 27.
+6. Applied. Separated the growth scene from privacy and compared the same tooth event at two times.
