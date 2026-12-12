@@ -1,5 +1,5 @@
 ---
-piece: story
+piece: opener
 course: math-kindergarten
 unit: 2.3
 stretch: 2
@@ -8,24 +8,33 @@ credit: All ours.
 ---
 # Picture routes and frames
 
-Mark a start and every completed visit on fixed pictures. A different start cannot change how many objects exist. Explicitly teach five cells on day 26, then two joined rows for eight as five and three. One square per cell, same orientation. Days 27 and 29 rehearse taught moves only. Repair already started drawings rather than practicing reserved production sheets.
+A fixed picture needs a starting place and a mark for each completed visit. Try a second route to check the total. On day 26 show how five squares fill five spaces, then join two 5-frames. With eight squares, the full row and three more let children see the quantity without counting empty spaces. Rehearse on days 27 and 29.
 
-Read every printed word aloud; no independent reading. Demonstrate familiar Partner turns, Counting centers, Paper count-dot record and Return and repair again if needed. Fifteen concurrent pairs can each take two 45-second turns in 1.5 minutes; at most two public volunteers, and a child may pass. Large adult-cut paper squares replace counters; hand drawings replace printing. Inspect for damage and keep pieces out of mouths. Fingers are optional. No digital tool or device turns are needed.
+## Before class
 
-Before class, print only the needed day practice and exit pictures at 18 point. Adult-cut the paper pieces. Keep teacher-key.md private, never on a student page or display. Each eight-minute half-slip exit uses launch 1, simultaneous paper 2, six 45-second observations of the single requested action 4.5, collection 0.5. Everyone returns paper. Reserved task pictures appear only at their collection, not at centers.
+Loose paper squares, covers, route pictures and blank joined frames. Use broad pencils. Hand-drawn pictures on scrap replace prints and large paper pieces replace blocks and counters. An adult cuts the pieces. Check them before use, keep them out of mouths and replace anything damaged or small enough to swallow.
 
-Return feedback in the next named repair part. More than ten sharing one letter triggers one five-minute class correction with a fresh practice response; otherwise group while others correct familiar work. Queue other errors, never stack repair minutes or run a teacher-led repair during conferences. Preserve initial and supported work, feedback, revision and judgment dates. A paper mark cannot prove unheard words, reasons or error letters.
+Read the words aloud. Say “Invented for practice” before a scene. Use one copy of each picture. A separate check panel replaces the matching student panel only if needed. Keep teacher-key.md private. Cover held pictures and answer cues until the individual check.
 
-Common errors: B: Judges quantity by spread. Move the same members; check none entered or left. I: Uses more/fewer opposite to extras. Point to extras while saying more/fewer/same. K: Omits an object. Move each across counted-uncounted boundary once. L: Visits one object twice. Mark the start and each completed visit.
+## Listening and paper work
 
-The record sheet in u02-1 holds the thirty-child roster. Counting conferences: five children daily on days 34 to 39, four minutes each. Day 40: thirteen paper minutes, then twenty reason minutes. Days 41/42: ten two-minute F2/F3 turns each, no second paper collection. Keep written feedback after class and revision in the named parts. Fresh day 42 sorting, not day 41 practice, is scored from retained work on day 44. Forty minutes on day 44 handles bounded missing evidence only; unresolved components stay not yet seen. First-made day 44 work is revised on day 45 before judgment.
+Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may pass in public and answer privately by speech, sign, pointing or directing a mark. Record motor support separately. Use the roster in section 2.1. Each five-minute listening group has 30 seconds for setup and six private turns of 45 seconds including notes.
 
-For one child, use the section plan's thirty-minute schedule. On days 19 and 20 include ten Unit 1 response minutes within that total. An adult takes both partner roles and hears this child. Split or skip a day as needed. Assessment replaces familiar work; preserve the same independent response and supports. No child-facing timer.
+For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
 
-Pieces here: exit-25.md, exit-26.md, exit-27.md, exit-28.md, exit-29.md, blank-frames.md, practice-records.md, teacher-key.md. Unit family note and record sheet are in u02-1. No readiness assessment: day 19 retrieval is unscored.
+Use picture-routes.md for the four started routes. On day 25 listen during the fish exit itself. The repaired square route is partner practice. On days 26 to 29 use the separate private picture before the exit. If many children compare frame capacity, cover the unused cells on day 28, pair the occupants and then lift the covers.
 
-Use picture-routes.md for the original square line, array, circle and scatter; each supplied record has one omitted visit.
+## What to watch for
 
-Before class, also prepare the dated heard-check sheet listed below. It supplies its own picture, never the exit picture. Read its single ask in its funded five-minute part and record only the six named children's language. Other children mark relevant features concurrently; paper alone does not establish an unheard reason.
+Return private written cues in the named correction time. Keep the first work, help, revision and dates separate. With more than ten of thirty showing one error, use the next repair for that error together. Otherwise guide a small group. Choose one priority per slot.
 
-Heard sheets: heard-26.md, heard-27.md, heard-28.md, heard-29.md.
+- **Error C.** Thinks a different starting object changes the total. Mark each counted object while reversing the route.
+- **Error K.** Skips an object while counting. Move each object into a separate counted space.
+- **Error L.** Counts an object twice. Mark the start and each completed touch.
+- **Error B.** Judges quantity by its spread. Match each object before and after spreading.
+- **Error P.** Calls groups equal because the frames hold the same number of spaces. Day 28 Return and repair, five minutes. Cover empty cells, pair the pieces, uncover the cells and compare a fresh pair by occupants.
+- **Error I.** Reverses more and fewer when the groups differ by an unmatched extra. Point to the extra while rehearsing "this group has more".
+
+## One child
+
+In 30 minutes give three to counting, five to the return, five to modeling or rehearsal, seven to guided work, eight to the exit and two to tidy. The adult alternates partner roles and hears this child in the guided minutes, or during exit 25 on day 25. Keep original and corrected paper. A home session may be skipped.

@@ -10,16 +10,16 @@ credit: All ours.
 
 ## English
 
-In this unit, children count groups up to ten, connect amounts with written numbers and compare more, fewer and the same. They use drawings and paper pieces. Later they sort pictures, count every group and put groups in order.
+We’re counting groups of up to ten and writing the numbers that go with them. We also sort pictures and compare groups. Which has more? Which has fewer? Do they have the same number?
 
-Optional five-minute activity: draw a few simple marks. Invite your child to touch each once while counting. Redraw the same amount in a different arrangement. Talk about what stayed the same. Stop whenever you wish. Only paper and a pencil are needed, and nothing needs to be reported from home.
+Try this together if you like. Draw a few dots close together. Invite your child to touch each dot as you count. Draw a second group with one dot for each of the first dots, farther apart. Ask, “What do you notice about the two groups?”
 
-Children may point, sign, speak or direct an adult's movements. We keep initial work and supported revisions separately to plan the next lesson.
+Your child can point, sign, draw or tell you. Try linking the dots in pairs to check together. There’s nothing to send back.
 
 ## Español
 
-En esta unidad, los niños cuentan grupos de hasta diez, relacionan cantidades con números escritos y comparan más, menos y la misma cantidad. Usan dibujos y piezas de papel. Después clasifican imágenes, cuentan cada grupo y ordenan los grupos.
+Contamos grupos de hasta diez elementos y escribimos el número que corresponde a cada grupo. También clasificamos dibujos y comparamos grupos. ¿Cuál tiene más? ¿Cuál tiene menos? ¿Tienen la misma cantidad?
 
-Actividad opcional de cinco minutos: dibuje unas marcas sencillas. Invite a su niño a tocar cada marca una vez mientras cuenta. Dibuje la misma cantidad en otra disposición. Conversen sobre lo que sigue igual. Pueden terminar cuando quieran. Solo necesitan papel y lápiz. No hay que informar sobre lo que ocurre en casa.
+Si quieren, prueben este juego. Dibuje varios puntos muy juntos. Invite a su niño o niña a tocar cada punto mientras cuentan. Dibuje otro grupo con un punto por cada uno del primer grupo, pero deje más espacio entre los puntos. Pregunte «¿Qué notas al comparar los dos grupos?».
 
-Los niños pueden señalar, usar señas, hablar o dirigir los movimientos de una persona adulta. Guardamos por separado el trabajo inicial y las revisiones con ayuda para planear la siguiente lección.
+Su niño o niña puede señalar, usar señas, dibujar o responder con palabras. Unan los puntos por parejas para comprobarlo. No hace falta enviar nada.

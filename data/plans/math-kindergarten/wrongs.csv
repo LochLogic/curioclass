@@ -166,7 +166,7 @@ s01-Q14-10,No amount connected to the count.,,,x,"Descriptive response only, not
 s01-W15,No amount connected to the count.,,,x,Descriptive last-word conversation only; do not assign an omission from a total alone.
 s02-X19,Omits one requested clip.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O19,Repeats the sequence without naming its total.,,,A,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
-s02-X20,Omits one bear when moving.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-X20,Claims there are more because the bears are farther apart,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-O20,Fewer because the disks are closer together.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X21,Calls drums more because the pictures are larger.,,,N,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O21,Rings have more because their pictures are bigger.,,,N,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
@@ -175,44 +175,44 @@ s02-O22,Eight called fewer despite its extras.,,,I,Assign this letter only from 
 s02-X23,Makes eight and explicitly calls it fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O23,Five called fewer than three.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X24,Calls brushes fewer despite their extras.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O24,Five called more because spread wider.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O24,Calls the doors fewer despite their extras,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X25,Skips one fish.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O25,Visits a square twice while counting the repaired route.,,,L,"An observed repeated square visit, not the held fish exit. Partner practice adds no second teacher interview."
-s02-X26,Rings only the spread-out column.,,,B,"Use B for a ring on only the spread-out column. If the child was seen skipping or repeating a mug, record K or L instead; record help separately."
-s02-O26,Wide row called more.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
-s02-X27,Calls six and eight equal because their frame outlines have the same size.,,,B,Assign B only from the heard claim that equal frame size means equal quantity; a wrong pair choice alone does not establish B.
-s02-O27,Wide row called more.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-X26,Explains that the longer column must have more,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-O26,Says the wider row has more because it spreads farther,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-X27,Calls six and eight equal because both frames have ten spaces,,,P,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-O27,Calls the wider row more because it spreads farther.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X28,Calls six more because its source cluster is wider.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O28,Eight called fewer despite its extras.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X29,Draws two and explicitly calls it more.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O29,Eight called fewer.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O29,Calls the eight crosses fewer despite their extras,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X30,Counts six correctly but rings 3.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O30,Repeats the count sequence without naming its total.,,,A,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X31,Draws five disks and says the wider arrangement needs more disks.,,,B,The revised item has no numeral demand. Assign B only from the heard spacing claim; an unexplained wrong picture does not establish B.
-s02-O31,It did not stay the same; closer together means fewer.,,,B,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O31,Says closer hearts make fewer,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X32,Moves all ten after losing requested stop.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O32,Moves all eight despite a request for five.,,,D,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O32,Continues through all eight rings,,,D,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X33,Draws one dot for zero.,,,O,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O33,One drawn for zero.,,,O,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O33,Says one key belongs in an order for none,,,O,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X34,Labels empty bowl 1.,,,E,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O34,One key required for zero.,,,E,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O34,Says one key must be put there for zero,,,O,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X35,Moves all ten after losing requested stop.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O35,All eight moved for a request of five tags.,,,D,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O35,Continues to eight after losing the request,,,D,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-X36,Counts four correctly but labels 6.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O36,Adds one but says the number stays two.,,,H,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
-s02-X37,Adds one but says total stayed five.,,,H,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-X38,Represents both correctly but calls eight fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O38,Seven called fewer after acknowledging extras.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-X37,Leaves the tower at five and says adding one changes nothing.,,,H,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-X38,Shows both quantities correctly but calls eight fewer,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-O38,Calls seven fewer despite pointing to its extras.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X39,Acknowledges extras in eight but calls eight fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-O39,Five called fewer despite extras.,,,I,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
-s02-X40,Chooses 2 because print is larger.,,,J,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-O39,Calls seven fewer despite its extras,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-X40,Calls ten fewer despite showing its extras,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-O40,Three because its ink is bigger.,,,J,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X41,Places mitten on sock mat.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O41,Striped card assigned to the dot rule.,,,F,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X42,Keeps pattern groups instead of length rule.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-O42,Uses color instead of width.,,,F,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
 s02-X43,Continues beyond the requested three mushrooms.,,,D,Diagnose D only from observed continuation beyond three after the request is understood; six peppers belong to s02-P43.
-s02-O43,Continues to eight after the request for five loops.,,,D,Assign this letter only from the action or heard words on the separate heard-check picture; never infer it from an unexplained selection.
+s02-O43,Keeps going to eight despite the request for five,,,D,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-M1a-34,Omits a tab.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-M1b-34,Repeats sequence with no total.,,,A,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-M1c-34,Says eight because spread changed.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -263,20 +263,20 @@ s02-M3-9,Counts 2 correctly but writes another numeral.,,,M,Assign this letter o
 s02-M3-10,Counts 7 correctly but writes another numeral.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-M3-11,Counts 5 correctly but writes another numeral.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F1a,Skips one top-row dot while counting and circles only the other four.,,,K,"Assign only when the skipped member is observed, not from a wrong total alone."
-s02-F1b,Treats occupied cell as empty by skipping its dot.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F1b,Places the tab over another by counting a filled place twice,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F1c,Says still nine after adding one and writes 9.,,,H,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2um,Omits an object while matching.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F2uleft,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F2uleft,Counts two but writes 5,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F2uright,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2umore,Calls extra group fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2ufewer,Calls extra group fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F2em,Omits an object while matching.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F2em,Reuses a snail in two matches,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F2eleft,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F2eright,Omits an object while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F2eright,Visits one snail twice,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F2esame,Says more spread-out six-snail group has more.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3-1,Chooses larger ink as greater.,,,J,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F3-2,Connects correctly counted quantity to wrong numeral.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F3-3,"Rings only one 3, without a valid explanation.",,,x,Equal-print bare numerals provide no spacing evidence; do not assign error B from this choice.
+s02-F3-2,Shows nine has extras but calls it fewer,,,I,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-F3-3,Counts three but assigns a different numeral to that group,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F2reason-40,Counts both but calls three fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3reason-40,Says 4 greater because print larger.,,,J,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F2reason-41,Counts both but calls three fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -284,20 +284,20 @@ s02-F3reason-41,Says 4 greater because print larger.,,,J,Assign this letter only
 s02-F2reason-42,Counts both but calls three fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F3reason-42,Says 4 greater because print larger.,,,J,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-F4a,Triangle on square mat.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F4-circle,Omits one member while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F4-circle,Counts two on the completed mat but writes 5,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F4-square,Omits one member while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-F4-triangle,Omits one member while counting.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-F4-triangle,Visits a card twice while counting the final triangle mat,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-F4order,"Correct counts but order 6, 4, 2.",,,G,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P19-1,Omits one square when linking.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P20-1,Leaves one of eight squares without its mark.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P21-1,Skips a triangle while pairing.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-P23-1,Leaves five and explicitly calls it fewer than five.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-P23-1,Leaves five and explicitly calls it fewer than five.,,,x,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P24-1,Calls the wider equal-five row more because of spacing.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P25-1,Leaves the fourth square unmarked.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P26-1,Omits the eighth square while checking the dots.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P27-1,Acknowledges extras in eight but calls eight fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P28-1,Skips an occupied cell while checking the group.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-P29-1,Leaves five and explicitly calls it more than five.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-P29-1,Leaves five and explicitly calls it more than five.,,,x,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P30-1,Chooses eight-square picture for 5 after correctly counting eight.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P31-1,Counts eight correctly but keeps label 2.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P32-1,Continues past five until all available pieces are used.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -306,9 +306,9 @@ s02-P34-1,Continues past five to use all available pieces.,,,D,Assign this lette
 s02-P35-1,Counts five correctly but keeps label 2.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P37-1,Adds one to four but says it stays four.,,,H,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P38-1,Acknowledges extras in eight but calls it fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-P39-1,Acknowledges extras in five but calls it fewer.,,,I,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-P39-1,Skips one of the two unmatched squares.,,,K,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P40-1,Calls a wider row of five more than five because of spacing.,,,B,Assign this letter only when the recorded action or explanation establishes it; record help separately.
-s02-P41-1,Leaves the blue double-border square on the red mat.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
+s02-P41-1,Leaves the misplaced blue square on the red mat.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P42-1,Leaves a double-border card on the one-border mat.,,,F,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P43-1,Continues past the requested stop until all spare pieces are used.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P43-2,Continues past the requested stop until all spare pieces are used.,,,D,Assign this letter only when the recorded action or explanation establishes it; record help separately.
@@ -337,16 +337,16 @@ s02-C21,Calls the larger pieces more because of their size.,,,N,Infer the letter
 s02-D21,Calls the five-piece group fewer despite the extras.,,,I,Infer the letter only from observed actions or heard words; record help separately.
 s02-M21,Keeps three and calls that more than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
 s02-N21,Keeps eight and calls that fewer than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
-s02-R22,Skips a word while omitting a piece.,,,K,Infer the letter only from observed actions or heard words; record help separately.
+s02-R22,Skips the word six in the count.,,,x,Infer the letter only from observed actions or heard words; record help separately.
 s02-K22,Skips a triangle while pairing.,,,K,Infer the letter only from observed actions or heard words; record help separately.
 s02-F22,Calls the group with extras fewer.,,,I,Infer the letter only from observed actions or heard words; record help separately.
 s02-E22,Calls one equal group more because its triangles are larger.,,,N,Infer the letter only from observed actions or heard words; record help separately.
-s02-M22,Leaves eight while explicitly saying it is the same as five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
-s02-N22,Leaves five and calls it fewer than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
+s02-M22,Leaves eight while explicitly saying it is the same as five.,,,x,Infer the letter only from observed actions or heard words; record help separately.
+s02-N22,Leaves five and calls it fewer than five.,,,x,Infer the letter only from observed actions or heard words; record help separately.
 s02-R23,Skips a word and its piece.,,,K,Infer the letter only from observed actions or heard words; record help separately.
 s02-M23,Keeps three and calls that more than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
 s02-N23,Leaves eight and calls it fewer than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
-s02-E23,Leaves eight and calls it the same as five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
+s02-E23,Leaves eight and calls it the same as five.,,,x,Infer the letter only from observed actions or heard words; record help separately.
 s02-Gm23,Draws three and explicitly calls it more than five.,,,I,Infer the letter only from observed actions or heard words; record help separately.
 s02-Ge23,Omits three reference rectangles during observed matching to the drawing.,,,K,"Only the observed omission establishes K. An unexplained five-mark drawing establishes no reversal; record the action, not a guessed cause."
 s02-R24,Skips a word while omitting its piece.,,,K,Infer the letter only from observed actions or heard words; record help separately.
@@ -369,7 +369,7 @@ s02-K26-3,Omits the eighth square.,,,K,Assign only from this observed action or 
 s02-C26m,Acknowledges extras but calls eight fewer.,,,I,Assign only from this observed action or heard reason; record help separately.
 s02-C26f,Calls five fewer despite its extras.,,,I,Assign only from this observed action or heard reason; record help separately.
 s02-C26e,Calls the wider spaced five more.,,,B,Assign only from this observed action or heard reason; record help separately.
-s02-G26m,Leaves equal fives and explicitly calls lower more.,,,I,Assign only from this observed action or heard reason; record help separately.
+s02-G26m,Leaves equal fives and explicitly calls lower more.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-G26f,Leaves eight and explicitly calls it fewer.,,,I,Assign only from this observed action or heard reason; record help separately.
 s02-G26e,Stops at four with one reference square unpaired.,,,K,Assign only from this observed action or heard reason; record help separately.
 s02-F27,Retains a repeated lower partner.,,,L,Assign only from this observed action or heard reason; record help separately.
@@ -380,7 +380,7 @@ s02-F27,Leaves a square unpaired.,,,K,Assign only from this observed action or h
 s02-K28,Counts an empty cell as a piece.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-C28,Acknowledges three extras but calls eight fewer.,,,I,Assign only from this observed action or heard reason; record help separately.
 s02-P26-1,Omits the eighth square while checking.,,,K,Assign only from this observed action or heard reason; record help separately.
-s02-G26m,Leaves five and explicitly calls it more.,,,I,Assign only from this observed action or heard reason; record help separately.
+s02-G26m,Leaves five and explicitly calls it more.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-P26-1,Leaves the eighth square unrepresented.,,,K,Assign only from this observed action or heard reason; record help separately.
 s02-P29-2,Leaves eight and explicitly calls it fewer than five.,,,I,Assign only from this observed action or heard reason; record help separately.
 s02-P29-3,Leaves one reference square unpaired.,,,K,Assign only from this observed action or heard reason; record help separately.
@@ -401,7 +401,7 @@ s02-P27-2,Skips the unmarked square.,,,K,Assign only from this observed action o
 s02-R28,Skips a counting word.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-F28,Leaves a square unpaired.,,,K,Assign only from this observed action or heard reason; record help separately.
 s02-P28-2,Omits the eighth square while checking.,,,K,Assign only from this observed action or heard reason; record help separately.
-s02-G28m,Leaves five and explicitly calls it more.,,,I,Assign only from this observed action or heard reason; record help separately.
+s02-G28m,Leaves five and explicitly calls it more.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-R29,Skips a counting word.,,,x,Assign only from this observed action or heard reason; record help separately.
 s02-F29,Leaves the eighth square unrepresented.,,,K,Assign only from this observed action or heard reason; record help separately.
 s02-F28,Calls the wider square row more because of spacing.,,,B,Assign only from observed action or heard reason.
@@ -419,12 +419,12 @@ s02-K30-8,Copies a different numeral while the matching card is visible.,,,x,"As
 s02-K30-9,Copies a different numeral while the matching card is visible.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-K30-10,Copies a different numeral while the matching card is visible.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-R30,Counts empty cells as objects.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-F30,Keeps five and calls it more than five.,,,I,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-F30,Keeps five and calls it more than five.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-P30-2,Keeps one square for the zero request.,,,O,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P30-3,Leaves 2 squares for numeral 1.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P30-4,Leaves 2 squares for numeral 3.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P30-5,Leaves 7 squares for numeral 8.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P30-6,Leaves 9 squares for numeral 10.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P30-3,Leaves 2 squares for numeral 1.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P30-4,Leaves 2 squares for numeral 3.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P30-5,Leaves 7 squares for numeral 8.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P30-6,Leaves 9 squares for numeral 10.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-R31,Says spreading the same five makes eight.,,,B,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-K31-1,Adds a square while rearranging.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-F31,Keeps 2 after correctly counting five.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
@@ -435,19 +435,19 @@ s02-P32-2,Moves every remaining piece after losing stop eight.,,,D,"Assign a let
 s02-P32-3,Says every available piece must be used.,,,D,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-R33,Says to move all available pieces.,,,D,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-F33,Continues past five because supply remains.,,,D,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P33-2,Leaves 2 squares for numeral 1.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P33-3,Leaves 2 squares for numeral 3.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P33-4,Leaves 7 squares for numeral 8.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P33-5,Leaves 9 squares for numeral 10.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P33-2,Leaves 2 squares for numeral 1.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P33-3,Leaves 2 squares for numeral 3.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P33-4,Leaves 7 squares for numeral 8.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P33-5,Leaves 9 squares for numeral 10.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-R30-oral,"Says one, three, two while trying to count in order.",,,x,"Describe sequence difficulty, no quantity error diagnosis from choral response."
 s02-R31-oral,"Says one, three, two while trying to count in order.",,,x,"Describe sequence difficulty, no quantity error diagnosis from choral response."
 s02-R32-oral,"Says one, three, two while trying to count in order.",,,x,"Describe sequence difficulty, no quantity error diagnosis from choral response."
 s02-R33-oral,"Says one, three, two while trying to count in order.",,,x,"Describe sequence difficulty, no quantity error diagnosis from choral response."
 s02-P32-4,Keeps one square for the zero request.,,,O,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P32-5,Leaves 2 squares for numeral 1.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P32-6,Leaves 2 squares for numeral 3.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P32-7,Leaves 7 squares for numeral 8.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
-s02-P32-8,Leaves 9 squares for numeral 10.,,,M,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P32-5,Leaves 2 squares for numeral 1.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P32-6,Leaves 2 squares for numeral 3.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P32-7,Leaves 7 squares for numeral 8.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
+s02-P32-8,Leaves 9 squares for numeral 10.,,,x,"Assign a letter only from observed actions or heard reasoning, otherwise describe response."
 s02-R34,Misses one square.,,,K,Assign a letter only from an observed action or explanation; record help separately.
 s02-F34,Keeps 1 for none.,,,E,Assign a letter only from an observed action or explanation; record help separately.
 s02-P34-2,Intended numeral remains unrecognizable.,,,x,Assign a letter only from an observed action or explanation; record help separately.
@@ -493,7 +493,7 @@ s02-R37-oral,"Says one, three, two while trying to count in order.",,,x,Record h
 s02-R38-oral,"Says one, three, two while trying to count in order.",,,x,Record heard sequence difficulty only; no quantity diagnosis from a choral response.
 s02-R39-oral,"Says one, three, two while trying to count in order.",,,x,Record heard sequence difficulty only; no quantity diagnosis from a choral response.
 s02-R40-oral,"Says one, three, two while trying to count in order.",,,x,Record heard sequence difficulty only; no quantity diagnosis from a choral response.
-s02-K41-order,Places 8 before 5 after the supplied 3.,,,G,"Assign only from observed action or heard explanation, not a wrong total alone."
+s02-K41-order,Puts 8 before 5 after the supplied 3.,,,x,"Assign only from observed action or heard explanation, not a wrong total alone."
 s02-F41-J,Says 5 is greater because its print is larger.,,,J,"Assign only from observed action or heard explanation, not a wrong total alone."
 s02-P42-talk,Skips one member when explaining a group's count.,,,K,"Assign only when the skipped member is observed, not from a wrong total alone."
 s02-P43-compare,Acknowledges three extras in eight but marks eight as fewer.,,,I,"Assign only from observed action or heard explanation, not a wrong total alone."
@@ -511,7 +511,7 @@ s02-R43-oral,Reorders the counting words unpredictably.,,,x,"Assign only from ob
 s02-F41-M,Keeps 6 after counting three.,,,M,"Assign only from observed action or heard explanation, not a wrong total alone."
 s02-F41-I,Acknowledges extras in five but calls five fewer.,,,I,"Assign only from observed action or heard explanation, not a wrong total alone."
 s02-F43-rule,Leaves the single-border square in the double-border group.,,,F,"Assign only from observed action or heard explanation, not a wrong total alone."
-s02-P44-familiar,Leaves the blue double-border square on the red mat.,,,F,"Assign only from observed action or heard explanation, not a wrong total alone."
+s02-P44-familiar,Leaves the misplaced blue square on the red mat.,,,F,"Assign only from observed action or heard explanation, not a wrong total alone."
 s03-X45,In front of folder.,,,A,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-X46,Closed triangle despite gap.,,,D,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-X47,"None, turned target cannot be square.",,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
@@ -1840,23 +1840,23 @@ sC-F160-1,Keeps five total marks for fourteen.,,,P,"Anticipated action; classify
 sC-X160,"Draws one mark, saying it stands for ten.",,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
 s03-X60,Selects the five-sided outline.,,,x,Unclassified mismatch. Trace each boundary once on a fresh practice hexagon before retrying a different partial record.
 s01-A1c,"Says only ""ten"" after an extra visit, with no indication of how visits were tracked.",,,G,Record a repeat on the count only. A final number alone supplies no tracking method.
-s02-P31,3 after correctly counting four.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P32,3 after correctly counting eight.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
+s02-P31,Writes 3 after counting four,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-P32,Writes 3 after counting eight,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-P33,Four marks after an observed omission.,,,K,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P34,2 after correctly counting three.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P35,3 after correctly counting six.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
+s02-P34,Writes 5 after counting three,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-P35,Writes 9 after counting six,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-P37,3 after correctly counting six.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P41a,2 after correctly counting three.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
+s02-P41a,Skips one ring and writes 2,,,K,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-P41b,3 after correctly counting eight.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P42a,2 after correctly counting three.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P42b,3 after correctly counting eight.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
+s02-P42a,Counts a strip twice and writes 4,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-P42b,Skips one strip and writes 7,,,K,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-P42c,Long mat before short after correct counts.,,,G,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
-s02-P43,Continues beyond six after losing the requested stop.,,,D,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
+s02-P43,Continues beyond six,,,D,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-R34-oral,Omits a heard counting word.,,,x,Other observed response; record the actual words. Choral participation does not establish individual mastery.
 s02-R35-oral,Omits a heard counting word.,,,x,Other observed response; record the actual words. Choral participation does not establish individual mastery.
 s02-R36-oral,Omits a heard counting word.,,,x,Other observed response; record the actual words. Choral participation does not establish individual mastery.
 s02-K36-1,Says eight after one square joins eight.,,,H,Assign a letter only from an observed action or explanation; record help separately.
-s02-K36-2,Chooses 8 because its printed mark is larger.,,,J,Assign a letter only from an observed action or explanation; record help separately.
+s02-K36-2,Calls 8 greater after matching and seeing the extra square in 9.,,,I,Assign a letter only from an observed action or explanation; record help separately.
 s02-P36-1,Counts nine correctly but writes 6.,,,M,Assign this letter only when the recorded action or explanation establishes it; record help separately.
 s02-P36-3,Says same despite the extra square.,,,H,Assign a letter only from an observed action or explanation; record help separately.
 s03-F1-behind,In front of the box.,,,A,Observed reversal from the fixed viewing point.
@@ -2058,3 +2058,30 @@ s01-H1a,Says two without showing a route.,,,x,A total alone cannot identify a mi
 s01-H1b,No method shown yet.,,,x,Model a single pass after exploration. Silence gives no evidence of a counting error.
 s01-P3-2,No action indicated yet.,,,x,Allow a gesture. A missing explanation alone does not establish a counting error.
 s01-P5-3,Names no support and shows no action.,,,x,Allow a gesture with the puppet before inferring difficulty.
+s02-X20,Leaves a bear behind during the move.,,,K,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-X26,Skips one mug while counting.,,,K,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-X26,Counts one mug twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-P22-close,Skips one of the four tiles,,,K,Use only for the observed action.
+s02-T38-H,Keeps 3 after one arrives,,,H,Use only for the observed action.
+s02-T39-track,Leaves a pocket unvisited,,,K,Use only for the observed action.
+s02-T39-M,Counts nine but writes 5,,,M,Use only for the observed action.
+s02-T39-stop,Lets the count continue past eight,,,D,Use only for the observed action.
+s02-T39-total,Repeats just the sequence,,,A,Use only for the observed action.
+s02-T39-total,Says closing the gaps reduces the number.,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-T39-total,Claims reversing the start changes the total.,,,C,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-T40-track,Retains both visits to one pocket,,,L,Use only for the observed action.
+s02-T40-M,Counts six but retains 8,,,M,Use only for the observed action.
+s02-T40-stop,Passes the fourth place after losing the stop,,,D,Use only for the observed action.
+s02-T40-total,Repeats just the sequence,,,A,Use only for the observed action.
+s02-T40-total,Says closing the gaps reduces the number.,,,B,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-T40-total,Claims reversing the start changes the total.,,,C,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-34,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-35,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-36,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-37,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-38,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-M1a-39,Returns to one tab and counts it twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-F1c,Counts ten correctly but writes a different numeral.,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-T37-track,Marks the same square twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-T38-track,Marks the same square twice.,,,L,Use only for this observed action or explanation. A bare miss does not establish the cause.
+s02-F3-3,Rings just one 3. No specific misconception is established.,,,x,Use only for this observed action or explanation. A bare miss does not establish the cause.
