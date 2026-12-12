@@ -2146,3 +2146,8 @@ s03-P51-talk,One reaches past the other after both starts line up.,,,x,Record th
 s03-P51-join,Leaves a gap between squares.,,,E,Slide the squares together until the full edges meet.
 s03-P51-join,One square covers part of the other.,,,K,Slide the pieces apart until only the edges touch.
 s03-P52-talk,It is a square.,,,O,The joined outside has unequal adjacent sides. Record the name without guessing why.
+s03-P53-talk,Only big.,,,F,Accept either agreed direction with matching gestures on both objects.
+s03-P53-check,Picks the taller carton by its shifted far end.,,,G,"Set the low, longer carton back at first. Check the supplied claim by bringing the left ends together. Show the extra part on the low carton."
+s03-P54-talk,Chooses by the far end while the starts are apart.,,,G,Accept pointing to the starting ends at a common line before looking at far ends.
+s03-P56-talk,Points below the waterline.,,,x,Accept pointing to the unfilled region of the receiving practice cup.
+s03-P56-order,Starts with the pour before the cup is full.,,,x,"Point first to the full small cup and empty larger cup, then the pour. Use only the demonstrated cups."
