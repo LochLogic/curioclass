@@ -2175,3 +2175,7 @@ s05-K87-ways,Spreads the five squares and calls it another pair.,,,B,The two cou
 s05-K94-mats,Leaves one square off both mats,,,A,Record only the observed action. Accept gestures or directed moves.
 s05-K95-two,Offers the same one patterned and five plain as a different answer,,,B,Record only the observed action. Accept gestures or directed moves.
 s05-K95-change,Calls a rearrangement with the same labeled counts a change of solution,,,B,Record only the observed action. Accept gestures or directed moves.
+s05-K97-talk,Points to the three occupied places as the missing part because three were given.,,,D,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K98-talk,Rejects the total on the left solely for its position.,,,C,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K101-talk,Repeats four for the second part because the first part has four.,,,D,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K102-talk,Calls the same four apples and six bananas a different pair after rearranging.,,,B,Use the letter only for the observed action or reason. Accept pointing and signs.
