@@ -12,11 +12,11 @@ Keep this key private. Read each question aloud from its original picture master
 
 ## s06-X108
 
-Show how many pennants there are by separating ten ones from the further ones.
+Show the pennant count with ten ones circled.
 
 Answer: 17; ten ones enclosed, seven further.
 
-Look for: All seventeen individually visible; ten and seven exhaust collection. | Stimulus: courses/math-kindergarten/u06-2/exit-108.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently partition unframed teen picture and identify total.
+Look for: Any ten of the seventeen enclosed, seven outside. Accept a bank link or dictated 17. Separate grouping from total. | Stimulus: courses/math-kindergarten/u06-2/exit-108.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently partition unframed teen picture and identify total.
 
 Shown: Ten enclosed, seven further; 17. | Not yet seen: One pennant said to replace ten.
 
@@ -28,7 +28,7 @@ Show fifteen as ten ones and more on these frames.
 
 Answer: Ten separate marks on one frame, five on other.
 
-Look for: Fifteen altogether; each of ten ones visible. | Stimulus: courses/math-kindergarten/u06-2/exit-109.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently generate complete paired-frame representation from request.
+Look for: Fifteen altogether; each of ten ones visible. | Stimulus: courses/math-kindergarten/u06-2/exit-109.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate complete paired-frame representation from request.
 
 Shown: Ten marks and five further. | Not yet seen: One plus five, first said to replace ten.
 
@@ -40,19 +40,19 @@ What is this number called?
 
 Answer: Eleven. Paper numeral 11 records quantity; usual spoken name is established only when heard.
 
-Look for: Read aloud over the reserved eleven-tab picture. Every child marks a quantity label on paper. Hear roster 7 to 9 for this ask, 45 seconds each; marks alone never establish the spoken name. Roster 10 to 12 is heard for the separate parts item. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Eight-minute exit: launch 1, simultaneous paper and six listening turns 6, collect 1. | Shape: Independently name an unfamiliar grouped tab picture.
+Look for: Read aloud over the reserved eleven-tab picture. Every child marks a quantity label on paper. Hear roster 7 to 9 for this ask, 45 seconds each; marks alone never establish the spoken name. Roster 10 to 12 is heard for the separate parts item. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently name an unfamiliar grouped tab picture.
 
 Shown: Says eleven while indicating the eleven tabs. | Not yet seen: Correct eleven-tab picture called twenty (G).
 
-- Twenty for correctly represented eleven. (G): Use letter only when observed method supports it; otherwise descriptive note.
+- Twenty for correctly represented eleven. (G): Use G only when the correct eleven is named with a tens word.
 
 ## s06-X111
 
-Make a picture of seventeen with ten ones and further ones.
+Show seventeen with ten ones and some more.
 
 Answer: Ten individual marks and seven further, seventeen altogether.
 
-Look for: Two nonframe regions; ten stays ten visible ones. | Stimulus: courses/math-kindergarten/u06-2/exit-111.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently compose teen on blank nonframe paper.
+Look for: Two nonframe regions; ten stays ten visible ones. | Stimulus: courses/math-kindergarten/u06-2/exit-111.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently compose teen on blank nonframe paper.
 
 Shown: Ten marks, seven further. | Not yet seen: One plus seven, first said to replace ten.
 
@@ -62,7 +62,7 @@ Shown: Ten marks, seven further. | Not yet seen: One plus seven, first said to r
 
 Repair this supplied grouping of twelve.
 
-Answer: Ten individual squares in first region, two further.
+Answer: Ten individual marks on the first frame and two further marks.
 
 Look for: Stimulus: courses/math-kindergarten/u06-2/practice-108.md. Ten supplied visible ones and one further mark beside the request for twelve. | Preserve the ten; add one further mark, giving two further ones and twelve altogether. | Supported partial repair, not a complete independent representation. Return paper day 109.
 
@@ -90,8 +90,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 2 (x): Reports starting amount rather than final quantity.
 
 ## s06-G108-2
@@ -101,8 +99,6 @@ Rin has 4 paper squares and removes 1. How many now?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Reports starting amount rather than final quantity.
 
@@ -114,8 +110,6 @@ Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Reports starting amount rather than final quantity.
 
 ## s06-G108-4
@@ -126,13 +120,11 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 5 (x): Reports starting amount rather than final quantity.
 
 ## s06-P109
 
-Finish the missing mark on this filled-frame record.
+Finish the picture for twelve.
 
 Answer: Ten visible ones and two further ones show twelve.
 
@@ -144,7 +136,7 @@ Shown: Adds one further mark; ten and two remain visible. | Not yet seen: Leaves
 
 ## s06-K109
 
-Echo each supplied start and continue with the teacher.
+Count with me from each word I give you.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -156,49 +148,41 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G109-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. Show the new group with dots.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 2 (x): Reports starting amount rather than final quantity.
 
 ## s06-G109-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. Show the new group with dots.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Reports starting amount rather than final quantity.
 
 ## s06-G109-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. Show the new group with dots.
 
 Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Reports starting amount rather than final quantity.
 
 ## s06-G109-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. Show the new group with dots.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 5 (x): Reports starting amount rather than final quantity.
 
@@ -216,7 +200,7 @@ Shown: Echoes supplied twelve while indicating ten and two. | Not yet seen: Call
 
 ## s06-K110
 
-Echo each supplied start and continue with the teacher.
+Echo my start as we count together.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -228,49 +212,41 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G110-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. How many squares does Rin have now?
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 2 (x): Reports starting amount rather than final quantity.
 
 ## s06-G110-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. How many squares does Rin have now?
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Reports starting amount rather than final quantity.
 
 ## s06-G110-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. How many squares does Rin have now?
 
 Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Reports starting amount rather than final quantity.
 
 ## s06-G110-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. How many squares does Rin have now?
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 5 (x): Reports starting amount rather than final quantity.
 
@@ -288,7 +264,7 @@ Shown: Adds one further mark; ten and two remain visible. | Not yet seen: Leaves
 
 ## s06-K111
 
-Echo each supplied start and continue with the teacher.
+Join my count from the first word.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -300,49 +276,41 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G111-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. Mark the group after the move.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 2 (x): Reports starting amount rather than final quantity.
 
 ## s06-G111-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. Mark the group after the move.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Reports starting amount rather than final quantity.
 
 ## s06-G111-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. Mark the group after the move.
 
 Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Reports starting amount rather than final quantity.
 
 ## s06-G111-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. Mark the group after the move.
 
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 5 (x): Reports starting amount rather than final quantity.
 
@@ -492,11 +460,11 @@ Shown: 14 | Not yet seen: Copied numeral is not recognizable. (error x).
 
 ## s06-X110b
 
-What are its two parts?
+How many tabs are in each part?
 
 Answer: Ten ones and one further one.
 
-Look for: Read separately over the same reserved eleven-tab picture after the naming ask. Every child marks the two parts on paper; hear roster 10 to 12, 45 seconds each. Roster 7 to 9 is heard for naming. Marks may show parts without establishing unheard names. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Shared eight-minute exit: launch 1, paper and listening 6, collect 1. | Shape: Independently identify ten ones and the further one in the unfamiliar tab picture.
+Look for: Read separately over the same reserved eleven-tab picture after the naming ask. Every child marks the two parts on paper; hear roster 10 to 12, 45 seconds each. Roster 7 to 9 is heard for naming. Marks may show parts without establishing unheard names. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently identify ten ones and the further one in the unfamiliar tab picture.
 
 Shown: Identifies all ten tabs in the patch and the one further tab. | Not yet seen: Calls one tab the ten and leaves the other nine unaccounted for (F).
 
