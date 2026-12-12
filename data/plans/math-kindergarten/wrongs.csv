@@ -2152,3 +2152,6 @@ s03-P54-talk,Chooses by the far end while the starts are apart.,,,G,Accept point
 s03-P56-talk,Points below the waterline.,,,x,Accept pointing to the unfilled region of the receiving practice cup.
 s03-P56-order,Starts with the pour before the cup is full.,,,x,"Point first to the full small cup and empty larger cup, then the pour. Use only the demonstrated cups."
 s04-A83-F1,Links a false five-equation and identifies only the arriving five as the whole.,,,B,Use the original observation once. A false link by itself does not establish B.
+s04-K68-left,Counts the two on the strip as the ones left on the mat,,,E,Use the letter only for the observed action or explanation.
+s04-K69-all,Reports only the three arrivals as the whole,,,B,Use the letter only for the observed action or explanation.
+s04-P69-tray,Adds two to the starting five instead of moving two away,,,C,Use the letter only for the observed action or explanation.
