@@ -63,8 +63,8 @@ HERE = ROOT / '_scratch' / 'codex-night'
 REPORTS = HERE / 'reports'
 LOG = HERE / 'run.log'
 # Model per job (scripts/section_run.py MODELS, Cory 2026-11-26): no key-read entry there, so reads use the checking
-# models' setting (prep and crefine): gpt-6.3-astra at xhigh since 2026-12-11 (env overrides as in codex_lane).
-MODEL, EFFORT = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra'), os.environ.get('CURIO_CHECK_EFFORT', 'xhigh')  # as codex_lane, 2026-12-11
+# models' setting (prep and crefine): gpt-6.3-astra at high since 2026-12-11 22:13 MST (env overrides as in codex_lane).
+MODEL, EFFORT = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra'), os.environ.get('CURIO_CHECK_EFFORT', 'high')  # as codex_lane, 2026-12-11
 LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'try again at')
 
 PROMPT = r"""You are a blind answer-key reader for Curio Class, working in {root}. Assume the folder is current.

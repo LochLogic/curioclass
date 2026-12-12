@@ -46,7 +46,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   (unit_lanes.py) plus one sections-and-days lane per subject (codex_lane.py: core four and the chain run subjects),
   keys after days (kit 18), each chain course one grade behind green units, the library K pilot first. Frozen
   foundation during the run: no Gemini work, no Claude work beyond the planned green reads. Every Codex job runs
-  gpt-6.3-astra at xhigh (env overrides in codex_lane.py). Soft stop at 2% left. Any Codex restart needs Lemay's
+  gpt-6.3-astra at high since Dec 11 22:13 MST, xhigh cost 2x tokens per job (env overrides in codex_lane.py). Soft stop at 2% left. Any Codex restart needs Lemay's
   typed OK in the PC thread.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
