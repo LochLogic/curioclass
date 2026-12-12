@@ -1,10 +1,10 @@
 code,part,verb,text,stretch,unit
 SL.K.3,whole,ask,"Ask and answer questions in order to seek help, get information, or clarify something that is not understood.",1,1.1
-RL.K.6,whole,with,"With prompting and support, name the author and illustrator of a story and define the role of each in telling the story.",1,1.6
+RL.K.6,whole,name,"With prompting and support, name the author and illustrator of a story and define the role of each in telling the story.",1,1.6
 RL.K.1,whole,with,"With prompting and support, ask and answer questions about key details in a text.",1,1.1
 RL.K.7,whole,with,"With prompting and support, describe the relationship between illustrations and the story in which they appear (e.g., what moment in a story an illustration depicts).",1,1.1
 W.K.2,whole,use,"Use a combination of drawing, dictating, and writing to compose informative/explanatory texts in which they name what they are writing about and supply some information about the topic.",1,1.6
-RI.K.2,whole,with,"With prompting and support, identify the main topic and retell key details of a text.",1,1.7
+RI.K.2,whole,identify,"With prompting and support, identify the main topic and retell key details of a text.",1,1.7
 L.K.6,whole,use,"Use words and phrases acquired through conversations, reading and being read to, and responding to texts.",1,1.7
 L.K.5a,whole,sort,"Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.",1,1.7
 L.K.5b,whole,demonstrate,Demonstrate understanding of frequently occurring verbs and adjectives by relating them to their opposites (antonyms).,1,1.7
@@ -26,11 +26,11 @@ RF.K.2b,whole,count,"Count, pronounce, blend, and segment syllables in spoken wo
 RF.K.3c,whole,read,"Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).",1,1.6
 RI.K.5,whole,identify,"Identify the front cover, back cover, and title page of a book.",1,1.6
 RI.K.6,whole,name,Name the author and illustrator of a text and define the role of each in presenting the ideas or information in a text.,1,1.6
-RI.K.1,whole,with,"With prompting and support, ask and answer questions about key details in a text.",1,1.7
-RI.K.7,whole,with,"With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",1,1.7
+RI.K.1,whole,ask,"With prompting and support, ask and answer questions about key details in a text.",1,1.7
+RI.K.7,whole,describe,"With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",1,1.7
 L.K.5c,whole,identify,"Identify real-life connections between words and their use (e.g., note places at school that are colorful).",1,1.7
-RL.K.10,whole,actively,Actively engage in group reading activities with purpose and understanding.,1,1.7
-RI.K.10,whole,actively,Actively engage in group reading activities with purpose and understanding.,1,1.7
+RL.K.10,whole,engage,Actively engage in group reading activities with purpose and understanding.,1,1.7
+RI.K.10,whole,engage,Actively engage in group reading activities with purpose and understanding.,1,1.7
 RF.K.2c,whole,blend,Blend and segment onsets and rimes of single-syllable spoken words.,1,1.7
 RF.K.2d,whole,isolate,"Isolate and pronounce the initial, medial vowel, and final sounds (phonemes) in three-phoneme (consonant-vowel-consonant, or CVC) words.* (This does not include CVCs ending with /l/, /r/, or /x/.)",2,2.1
 RF.K.2e,whole,add,"Add or substitute individual sounds (phonemes) in simple, one-syllable words to make new words.",2,2.1

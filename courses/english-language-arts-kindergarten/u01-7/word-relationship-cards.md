@@ -1,35 +1,13 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.7
 version: draft, not yet taught
 credit: ours
+teacher_note: Cut apart. Put all four along the same edge. Name colors aloud if needed.
 ---
-# Word-relationship cards (days 32 and 33)
+# Toy trains
 
-Picture cards and word cards for the day 32 observation groups, and one copy for the make-up hearings on day 33. Say aloud each time: "This card is made up for practice." Print "invented for practice" at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 112" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="136" height="100" rx="3" fill="white"/><g transform="translate(75.0 56.0) scale(1)"><path d="M-62 29H62" fill="none"/><g transform="translate(-49 0) scale(1)"><rect x="0" y="-19" width="28" height="34" rx="3" fill="#74adf1"/><rect x="6" y="-11" width="14" height="12" rx="3" fill="white"/><rect x="26" y="-7" width="24" height="22" rx="3" fill="#74adf1"/><circle cx="12" cy="22" r="6" fill="white"/><circle cx="38" cy="22" r="6" fill="white"/></g></g><rect x="157" y="6" width="136" height="100" rx="3" fill="white"/><g transform="translate(225.0 56.0) scale(1)"><path d="M-62 29H62" fill="none"/><g transform="translate(-49 0) scale(1)"><rect x="0" y="-19" width="28" height="34" rx="3" fill="#da6653"/><rect x="6" y="-11" width="14" height="12" rx="3" fill="white"/><rect x="26" y="-7" width="24" height="22" rx="3" fill="#da6653"/><rect x="52" y="-7" width="24" height="22" rx="3" fill="#da6653"/><rect x="78" y="-7" width="24" height="22" rx="3" fill="#da6653"/><circle cx="12" cy="22" r="6" fill="white"/><circle cx="38" cy="22" r="6" fill="white"/><circle cx="64" cy="22" r="6" fill="white"/><circle cx="90" cy="22" r="6" fill="white"/></g></g><rect x="307" y="6" width="136" height="100" rx="3" fill="white"/><g transform="translate(375.0 56.0) scale(1)"><path d="M-62 29H62" fill="none"/><g transform="translate(-49 0) scale(1)"><rect x="0" y="-19" width="28" height="34" rx="3" fill="#74adf1"/><rect x="6" y="-11" width="14" height="12" rx="3" fill="white"/><rect x="26" y="-7" width="24" height="22" rx="3" fill="#74adf1"/><rect x="52" y="-7" width="24" height="22" rx="3" fill="#74adf1"/><rect x="78" y="-7" width="24" height="22" rx="3" fill="#74adf1"/><circle cx="12" cy="22" r="6" fill="white"/><circle cx="38" cy="22" r="6" fill="white"/><circle cx="64" cy="22" r="6" fill="white"/><circle cx="90" cy="22" r="6" fill="white"/></g></g><rect x="457" y="6" width="136" height="100" rx="3" fill="white"/><g transform="translate(525.0 56.0) scale(1)"><path d="M-62 29H62" fill="none"/><g transform="translate(-49 0) scale(1)"><rect x="0" y="-19" width="28" height="34" rx="3" fill="#da6653"/><rect x="6" y="-11" width="14" height="12" rx="3" fill="white"/><rect x="26" y="-7" width="24" height="22" rx="3" fill="#da6653"/><circle cx="12" cy="22" r="6" fill="white"/><circle cx="38" cy="22" r="6" fill="white"/></g></g></svg>
 
-## Length sort (a fresh set)
-
-Six picture cards of toys: a scarf, a ribbon and a train of blocks (long); a crayon stub, a button and a bead (short). The child sorts by length only and says the rule.
-
-## Opposites
-
-Make one strip per child with pictures for wet, loud and stop, plus separate, shuffled choices for dry, quiet, go and distractors. Children mark the first two matches independently and give the opposite of stop when asked.
-
-## A new word
-
-A card with the word "shiny" printed large and a small star with sparkle lines. The child links the word to a real shiny object in the room.
-
-## Verb cards for acting
-
-Three cards, each with a picture and a printed word: hop, creep, stomp. The child acts each one in a clear path, or with fingers seated.
-
-## Key (teacher)
-
-- Length sort: long toys together, short toys together, rule named as long and short.
-- Opposites: wet with dry, loud with quiet; for the verb card stop, the opposite is go.
-- A new word: a real classroom object that is shiny, such as the bell.
-- Acting: hop is light springs; creep is slow, low steps; stomp is heavy, flat steps.
-
-Marks: shown, shown with help, not yet seen. Seated finger movements count. Observation groups run about three minutes each on day 32.
+invented for practice

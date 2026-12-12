@@ -5,47 +5,44 @@ unit: 1.7
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 31, 32, 33 and 34
+# Reading the cards, days 31 to 34
 
-On days 31 and 32 every child marks the strip and six are heard. Day 33 is oral for six. Day 34 uses the child’s assigned retry. The cards for days 32 to 34 are made up: say aloud each time "This card is made up for practice" and print "invented for practice" at the foot of each. The day 31 strip goes with a page of a class book, read aloud again. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
+Keep this page at the teacher table. Read aloud. Reveal only the named sheet after its reading. Start at the upper left. Give one cue at a time. Keep work private until all linked turns are complete. Take a gesture, sign or home language response where it shows the same idea.
 
-## Day 31 strip: A Toy Can Turn, page 3
+Hear six children for 45 seconds each. Allow 30 seconds to collect. On day 33 take only the private responses. Day 34 is an unscored retry. Use only the assigned task.
 
-**Read:** page 3 of A Toy Can Turn, aloud twice.
+### Card 31
 
-**Picture:** three pictures in a row, each in a ring: a top spinning upright, then leaning, then lying on its side; a top in a toy box; a drum with two sticks.
+Read A Toy Can Turn, page 3, with the picture covered. Before the private turn say “Over” naturally.
 
-**Mark:** circle the picture that explains the page with a detail. **Spoken, to the day's six:** "Clap the parts of over."
+Paper. “Card 31. Circle the strip that tells how the spin ends.”
 
-## Day 32 card: hot and springy
+Private turn. “Clap the beats in over.”
 
-**Read:** "The soup is hot. The ice is cold. We gallop like horses, then we glide like boats."
+### Card 32
 
-**Picture:** three strips in a row, each in a ring, each with two pairs. Strip 1: a steaming bowl and an ice cube; then a horse with short springy lines and a boat with long smooth lines. Strip 2: two steaming bowls; then the same horse and boat. Strip 3: a steaming bowl and an ice cube; then a horse and a boat both with short springy lines.
+Say “Invented for practice. The soup is hot. The ice is cold.” Pause. “A horse gallops. A boat glides.” Say “Look across each row from the left.”
 
-**Mark:** circle the strip that shows hot against cold and gallop against glide. **Spoken, to the day's six:** "Say a word that is the opposite of day."
+Paper. “Card 32. Circle the strip that fits the whole card.”
 
-## Day 33 card: Mo and the globe
+Private turn. “What is the opposite of day?”
 
-**Read:** "Mo drew a toy globe. Mo said, The globe is blue. Mo said, I like the globe best."
+### Card 33
 
-**Picture:** none.
+Say “Invented for practice.” Read twice. “Mo drew a toy globe.” Pause. “Mo said, ‘The globe is blue.’” Pause. “Mo said, ‘I like the globe best.’” Indicate a position from the left for each line.
 
-**Spoken, to the day's six:** "Which sentence tells what Mo prefers?"
+Private turn. “Which sentence tells what Mo prefers?”
 
-## Day 34 retry cards by target (unscored)
+### Card 34
 
-**Read:** "Our puppet has a soft hat. Jo likes this classroom puppet."
+For the portrait retry say “Invented for practice. Our puppet has a soft hat.” Pause. “Jo likes this classroom puppet.” Use the three spaces from the top. Take dictation if requested.
 
-**Materials:** a blank drawing box for the portrait, a turn card for the interview and two classroom toy pictures for the opinion.
+Paper. “Card 34. Draw the toy.”
 
-**Retry:** After repair, give one fresh, unscored retry by target. Interview: a partner says “My toy has wheels.” Ask a related follow-up and listen to the answer. Opinion: choose a classroom drum or puzzle and state a preference. Portrait: hear “Our puppet has a soft hat. Jo likes this classroom puppet.” Draw and name the puppet and give one fact. Keep the drawing or a dated note of the spoken exchange.
+Paper. “Card 34. Give it a name label.”
 
-## Key (teacher)
+Exit box. “Card 34. Tell one fact in the bottom box.”
 
-- Day 31: the top that spins, leans and falls. Spoken: "o-ver" with two claps. Not yet: the drum or the top in a toy box (B); one clap for each letter or sound (R).
-- Day 32: strip 1. Spoken: "night". Not yet: strip 2, two steaming bowls with one called cold (V); strip 3, both movements the same (W).
-- Day 33: "I like the globe best." Not yet: "The globe is blue" or "Mo drew a toy globe" (L).
-- Day 34: a follow-up connected to the partner’s reply, an expressed toy preference, or the named puppet and a true fact about its hat. Mark only the assigned retry.
+### Other retries
 
-Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.
+Say “Invented for practice.” For the interview a partner says “My toy has wheels.” Say “Ask something more.” Wait for a reply. Swap roles. For the opinion offer the toy sailboat and toy piano. Say “Show which one you prefer.” For the sound retry give just one cue by ear. Say /l/ then og. Ask “What word?” For the other direction say “Split cup into its first sound and the rest.”

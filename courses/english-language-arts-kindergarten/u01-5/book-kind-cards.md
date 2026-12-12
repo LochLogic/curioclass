@@ -1,30 +1,11 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: Fold at the center around blank leaves. Add the title and the class line together. Keep the check markers in the other folder.
 ---
-# Book-kind cards (days 20, 25 and 28)
+# Pages for a folded book
 
-Three large cards for the pocket chart and one small set for each pair. Plain black line drawings on white, thick lines, no shading.
-
-## The story card
-
-**Picture:** an open picture book showing a girl kneeling beside a long road of blocks. **Say:** a story has people or animals who do things; something happens and then something changes. The class story is Mira Makes a Road.
-
-## The poem card
-
-**Picture:** an open page with five short lines of squiggles stacked one above the other and a small drum at the side. **Say:** a poem has short lines that go together; you can hear the words go along in beats. The class poem is My Choice.
-
-## The information book card
-
-**Picture:** an open book showing a ball and a cart, each with an arrow beside it. **Say:** an information book tells facts about one topic. The class book is Push, Pull, Roll.
-
-## The parts card
-
-**Picture:** one book shown three ways, side by side, with an arrow to each: the front cover, the title page and the outside back. **Say:** front cover, title page, back cover.
-
-## How the cards are used
-
-Hold up the book, say its kind and place it beside the matching card. Then ask: "Who made the words? Who made the pictures?" The author made the words and the illustrator made the pictures. The cards are for practice and never carry an exit or end item's own words. A child may point, act or use a home language; say the English back.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 330" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="10" y="10" width="580" height="310" rx="3" fill="white"/><path d="M300 10V320" fill="none"/><g transform="translate(440 140) scale(2)"><rect x="-21" y="-14" width="42" height="28" rx="3" fill="white"/><rect x="-17" y="-19" width="12" height="5" rx="3" fill="white"/><rect x="4" y="-19" width="12" height="5" rx="3" fill="white"/></g><path d="M345 260H535" fill="none"/></svg>

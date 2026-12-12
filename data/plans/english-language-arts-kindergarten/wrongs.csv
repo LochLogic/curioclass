@@ -1,33 +1,18 @@
 item_id,shown,compute,value,error,note
 s01-X20v2,the picture of the zoo game,,,B,a picture of a different moment from the words is chosen
 s01-X21v2,the picture of the road with no one there,,,B,a picture of a different moment from the words is chosen
-s01-X21v2,Mira is crying,,,A,an idea that is not in the text heard
 s01-X22v2,the picture of the zoo group,,,B,a picture of a different moment from the words is chosen
-s01-X22v2,Mira does not like her friends,,,A,an idea that is not in the text heard
-s01-X23v2,the picture of the people with their heads down,,,B,a picture of a different moment from the words is chosen
-s01-X23v2,they get the bow back,,,A,an idea that is not in the text heard
 s01-X24,the picture of Mo and Lee both rolling balls,,,B,a picture of a different moment from the words is chosen
-s01-X24,I know a ramp,,,E,a statement is offered when a question is needed
 s01-X25av2,the poem Toy Clues,,,J,a poem is called an information book
 s01-X25bv2,page 9,,,AC,an inside page is identified as the back cover
 s01-X25cv2,the writing team line,,,I,author and illustrator roles are reversed
-s01-X26,I like the xylophone too,,,E,a statement is offered when a question is needed
-s01-X26,I have a xylophone at home,,,A,an idea that is not in the text heard
 s01-X27,the red bead labeled beads,,,B,a picture of a different moment from the words is chosen
 s01-X27,the blue bead labeled blue,,,K,one detail is named as the whole topic
-s01-X27,"beads, with no fact",,,M,no information beyond the named topic
-s01-X27,I like it,,,X,does not identify the topic
 s01-X30,the drawing labeled I like it,,,X,does not identify the topic
-s01-X30,tub,,,Q,shares only a first sound with tail
-s01-X31v2,the picture of the drum,,,B,a picture of a different moment from the words is chosen
-s01-X31v2,the picture of the top in a toy box,,,B,a picture of a different action from the words is chosen
-s01-X31v2,one clap for each letter or sound,,,R,individual phonemes are counted as syllables
 s01-X32,"the strip with two steaming bowls, called cold",,,V,a learned describing word is applied to an object that does not fit it
 s01-X32,the strip with both movements the same,,,W,contrasting action verbs are enacted identically
 s01-X33,The globe is blue,,,L,a fact about the toy is chosen where a preference is needed
 s01-X33,Mo drew a toy globe,,,L,the toy is named and no preference is said
-s01-X34,I like it,,,X,does not identify the topic
-s01-X34,"puppet, with no fact",,,M,no information beyond the named topic
 s02-X35av2,a flag,,,B,"names a detail, not the topic"
 s02-X35av2,thick coats,,,B,"names a detail, not the topic"
 s02-X35bv2,sun hats,,,A,"an answer from page 2, not page 8"
@@ -596,8 +581,7 @@ c2-X160b,Says the whole word is new.,,,P,the changed sound is missed
 c2-X160c,Writes pd.,,,L,a sound is left out
 c2-X160d,Says the web.,,,N,a detail is named as the topic
 c2-X160e,Guesses from the picture.,,,M,guesses from the first letter
-s01-X20v2,Mira is nice,,,E,a statement is offered when a question is needed
-s01-X26,draws a toy that is not Pip's pick,,,L,the toy recorded is not the preference Pip named
+s01-X26,draws a toy that is not Pip's pick,,,AJ,Records a different choice from Pip?s.
 s02-X44a,points to the sky with no clouds,,,AC,only the familiar sky meaning
 s02-X49av2,names the weather in one place only,,,A,no comparison: the second place is not given from the page
 s02-X49av2,says it is snowy on the rainy playground,,,A,an answer the pages do not support
@@ -755,3 +739,26 @@ s01-V2c,Chooses noisy.,,,V,Applies the word noisy to the quiet end of the contra
 s01-V4b,Repeats the springing motion.,,,W,Contrasting action verbs are enacted identically.
 s01-V4c,Repeats creeping without changing the movement.,,,W,Contrasting action verbs are enacted identically.
 s01-C4g,Writes m for /r/.,,,O,A different letter is written for a taught sound.
+s01-X21b,Mira is crying,,,A,an idea that is not in the text heard
+s01-X22b,Mira does not like her friends,,,A,an idea that is not in the text heard
+s01-X23b,they get the bow back,,,A,an idea that is not in the text heard
+s01-X24b,I know a ramp,,,E,a statement is offered when a question is needed
+s01-X26b,I like the xylophone too,,,E,a statement is offered when a question is needed
+s01-X26b,I have a xylophone at home,,,A,an idea that is not in the text heard
+s01-X27b,"beads, with no fact",,,M,no information beyond the named topic
+s01-X27b,I like it,,,X,does not identify the topic
+s01-X30b,tub,,,Q,shares only a first sound with tail
+s01-X31b,one clap for each letter or sound,,,R,individual phonemes are counted as syllables
+s01-X34b,I like it,,,X,does not identify the topic
+s01-X34c,"puppet, with no fact",,,M,no information beyond the named topic
+s01-X20b,Mira is nice,,,E,a statement is offered when a question is needed
+s01-X23v2,The builder gives up.,,,B,Chooses a different action.
+s01-X25d,Calls the fact book a poem.,,,J,Confuses verse and information.
+s01-X25e,Opens to the last inside page.,,,AC,Uses an inside page for the outside back.
+s01-X25f,Says the writing team drew the pictures.,,,I,Reverses roles.
+s01-X27,Red bead labeled red.,,,K,Color used as topic. Also note the picture mismatch separately.
+s01-X30,Fox with a hard tail.,,,A,Contradicts the description.
+s01-X31v2,Top leans and straightens.,,,B,Chooses a different action.
+s01-X31v2,Top slides upright.,,,B,Chooses a different action.
+s01-X32b,Morning.,,,AI,Gives part of the day.
+s01-X34,Unidentified marks with no toy.,,,X,No subject is identifiable.

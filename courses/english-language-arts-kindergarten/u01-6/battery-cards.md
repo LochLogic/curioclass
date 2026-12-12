@@ -1,50 +1,19 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.6
 version: draft, not yet taught
 credit: ours
+teacher_note: Cut each display apart. Use in private. Keep pictures covered for word reading.
 ---
-# Battery cards (days 28 to 31)
+# At the table
 
-The cards for the common battery, heard one child at a time at the teacher table. Say aloud each time: "This card is made up for practice." Print "invented for practice" at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Each card has one copy for the teacher and a second set for the stations. Children do not read passages; they name letters, point under words, say sounds and hear words.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 210" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="4" y="4" width="592" height="202" rx="3" fill="white"/><text x="51" y="61" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">n</text><text x="147" y="91" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">T</text><text x="243" y="56" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">H</text><text x="346" y="80" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">a</text><text x="435" y="55" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">P</text><text x="545" y="100" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">C</text><text x="75" y="170" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">t</text><text x="175" y="149" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">N</text><text x="258" y="183" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">A</text><text x="330" y="139" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">h</text><text x="433" y="172" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">c</text><text x="533" y="156" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="48">p</text></svg>
 
-## Letter-names card
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 95" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="106" height="83" rx="3" fill="white"/><g transform="translate(60.0 47.5) scale(1)"><text x="0" y="17" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="54">t</text></g><rect x="127" y="6" width="106" height="83" rx="3" fill="white"/><g transform="translate(180.0 47.5) scale(1)"><text x="0" y="17" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="54">h</text></g><rect x="247" y="6" width="106" height="83" rx="3" fill="white"/><g transform="translate(300.0 47.5) scale(1)"><text x="0" y="17" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="54">p</text></g><rect x="367" y="6" width="106" height="83" rx="3" fill="white"/><g transform="translate(420.0 47.5) scale(1)"><text x="0" y="17" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="54">n</text></g><rect x="487" y="6" width="106" height="83" rx="3" fill="white"/><g transform="translate(540.0 47.5) scale(1)"><text x="0" y="17" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="54">c</text></g></svg>
 
-Large type, scattered across the card in no order: A a T t H h P p N n C c.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 92" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="106" height="80" rx="3" fill="white"/><g transform="translate(60.0 46.0) scale(1)"><text x="0" y="15" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="44">my</text></g><rect x="127" y="6" width="106" height="80" rx="3" fill="white"/><g transform="translate(180.0 46.0) scale(1)"><text x="0" y="15" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="44">a</text></g><rect x="247" y="6" width="106" height="80" rx="3" fill="white"/><g transform="translate(300.0 46.0) scale(1)"><text x="0" y="15" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="44">me</text></g><rect x="367" y="6" width="106" height="80" rx="3" fill="white"/><g transform="translate(420.0 46.0) scale(1)"><text x="0" y="15" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="44">I</text></g><rect x="487" y="6" width="106" height="80" rx="3" fill="white"/><g transform="translate(540.0 46.0) scale(1)"><text x="0" y="15" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="44">the</text></g></svg>
 
-## Sound card
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 105" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="286" height="93" rx="3" fill="white"/><g transform="translate(150.0 52.5) scale(1)"><path d="M-44 22L-22 -22H44L22 22ZM-34 16L-17 -16H34L17 16Z" fill="none"/><path d="M-40 23l-4 7" fill="none"/><path d="M-30 23l-4 7" fill="none"/><path d="M-20 23l-4 7" fill="none"/><path d="M-10 23l-4 7" fill="none"/><path d="M0 23l-4 7" fill="none"/><path d="M10 23l-4 7" fill="none"/><path d="M20 23l-4 7" fill="none"/></g><rect x="307" y="6" width="286" height="93" rx="3" fill="white"/><g transform="translate(450.0 52.5) scale(1)"><g transform="translate(-25 0) scale(0.67)"><path d="M-12 -10L-18 22H18L12 -10Z" fill="#ddd"/><path d="M-9 22L-11 43H-19M9 22L11 43H19" fill="none"/><path d="M-12 -6L-23 9L0 15L23 9L12 -6" fill="none"/><circle cx="-16" cy="-37.0" r="9" fill="#999"/><circle cx="-7" cy="-41.5" r="9" fill="#999"/><circle cx="3" cy="-43.5" r="9" fill="#999"/><circle cx="14" cy="-38.0" r="9" fill="#999"/><circle cx="0" cy="-29" r="19" fill="white"/><path d="M-18 -34Q-10 -56 15 -40L18 -34L4 -40L-2 -34L-6 -39Z" fill="#aaa"/><circle cx="-7" cy="-29" r="1.5" fill="black"/><circle cx="7" cy="-29" r="1.5" fill="black"/><path d="M-6 -22Q0 -16 6 -22" fill="none"/></g><g transform="translate(32 0) scale(0.67)"><path d="M-12 -10L-18 22H18L12 -10Z" fill="white"/><path d="M-9 22L-11 43H-19M9 22L11 43H19" fill="none"/><path d="M-12 -6L-23 9L0 15L23 9L12 -6" fill="none"/><path d="M-23 -10Q-27 -57 0 -54Q28 -55 22 -10Z" fill="#343434"/><circle cx="0" cy="-29" r="19" fill="white"/><path d="M-18 -34Q-10 -56 15 -40L18 -34L4 -40L-2 -34L-6 -39Z" fill="#333"/><circle cx="-7" cy="-29" r="1.5" fill="black"/><circle cx="7" cy="-29" r="1.5" fill="black"/><path d="M-6 -22Q0 -16 6 -22" fill="none"/></g></g></svg>
 
-Large lowercase letters in a row: t h p n c. The child says each primary sound, the hard sound for c.
-
-## Pat and tap strips
-
-Two long strips, each with one word printed large: "pat" and "tap". The teacher says the spoken word for each strip and asks whether switching the letters keeps the same word. The letters are the same; the order records a different spoken word.
-
-## Word-boundary strip
-
-One long strip with the line "I pat my hat" printed large with clear spaces. The child boxes each separate word with a finger or a thick crayon.
-
-## Rhyme picture cards
-
-Two picture cards: a mat; a pal (two friends sitting side by side). The teacher reads the line from the class poem aloud and asks which one rhymes with the spoken word.
-
-## Syllable pictures
-
-One picture of a puppet, one of a wagon. They help the child hold the word in mind; the counting, saying and blending are spoken.
-
-## Mapped-word cards
-
-Five cards, one word printed large on each: I, my, me, the, a. Shuffled for the list reading and shown again in the line of print.
-
-## Key (teacher)
-
-- Letter names: each of A a T t H h P p N n C c named.
-- Sounds: t, h, p, n, and the hard c.
-- Pat and tap: no; the order records a different spoken word.
-- Boxes: four, one around each separate word, split at the spaces.
-- Rhyme: mat for pat, then hat, bat or another real rhyme. Not yet: pal (Q, a shared first sound).
-- Syllables: puppet has two parts, pup and pet; wag and on blend to wagon.
-- Mapped words: the five read in both settings.
-
-Marks: shown, shown with help, not yet seen. A component not reached stays blank.
+invented for practice

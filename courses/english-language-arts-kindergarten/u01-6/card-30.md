@@ -1,0 +1,13 @@
+---
+piece: blank
+course: english-language-arts-kindergarten
+unit: 1.6
+version: draft, not yet taught
+credit: ours
+teacher_note: Read the prompt aloud. Give only this sheet. Keep the other cards covered.
+---
+# Card 30
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 220" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="186" height="208" rx="3" fill="white"/><g transform="translate(100.0 110.0) scale(1)"><g transform="translate(0 -30) scale(1)"><path d="M-43 31Q-21 -8 7 12L15 37H-43Z" fill="#ddd"/><path d="M7 22Q30 -27 66 -25Q58 34 12 33Z" fill="#ddd"/><path d="M-63 -44L-40 -28L-14 -45L-10 -5L-37 14L-66 -6Z" fill="none"/><circle cx="-49" cy="-9" r="2" fill="black"/><circle cx="-27" cy="-9" r="2" fill="black"/><path d="M-43 2h11l-5 6Z" fill="black"/></g><text x="0" y="47" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">I like it.</text><text x="0" y="77" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24"></text></g><rect x="207" y="6" width="186" height="208" rx="3" fill="white"/><g transform="translate(300.0 110.0) scale(1)"><g transform="translate(0 -30) scale(1)"><path d="M-43 31Q-21 -8 7 12L15 37H-43Z" fill="#ddd"/><path d="M7 22Q19 -8 33 -7L29 -16L40 -13L40 -22L50 -20L68 -30L61 -7L66 -9L56 6L62 5Q43 39 12 34Z" fill="#ddd"/><path d="M-63 -44L-40 -28L-14 -45L-10 -5L-37 14L-66 -6Z" fill="none"/><circle cx="-49" cy="-9" r="2" fill="black"/><circle cx="-27" cy="-9" r="2" fill="black"/><path d="M-43 2h11l-5 6Z" fill="black"/></g><text x="0" y="47" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">Fox with a</text><text x="0" y="77" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">soft tail</text></g><rect x="407" y="6" width="186" height="208" rx="3" fill="white"/><g transform="translate(500.0 110.0) scale(1)"><g transform="translate(0 -30) scale(1)"><path d="M-43 31Q-21 -8 7 12L15 37H-43Z" fill="#ddd"/><path d="M7 22L56 -30L69 -19L13 35Z" fill="#ddd"/><path d="M-63 -44L-40 -28L-14 -45L-10 -5L-37 14L-66 -6Z" fill="none"/><circle cx="-49" cy="-9" r="2" fill="black"/><circle cx="-27" cy="-9" r="2" fill="black"/><path d="M-43 2h11l-5 6Z" fill="black"/></g><text x="0" y="47" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">Fox with a</text><text x="0" y="77" fill="#111" stroke="none" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">hard tail</text></g></svg>
+
+invented for practice

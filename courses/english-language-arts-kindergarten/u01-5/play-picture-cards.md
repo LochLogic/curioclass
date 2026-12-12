@@ -1,23 +1,13 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: Show each motion before sorting. Use the pictures for this demonstration only. Contrast speeds separately with fingers.
 ---
-# Play-picture cards (day 22)
+# Which ones move alike?
 
-Six picture cards of play for each child, and a rule card for the wall. Plain black line drawings on white, thick lines, no shading, no printed words. Sort by speed only.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 145" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(100.0 72.5) scale(1)"><circle cx="0" cy="0" r="21" fill="white"/><path d="M-19 -8Q0 4 19 -8M-19 8Q0 20 19 8" fill="none"/><path d="M-58 -33Q-2 -64 58 -33L40 -33M58 -33L52 -50" fill="none"/></g><rect x="207" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(300.0 72.5) scale(1)"><g transform="translate(0 0) scale(1.6)"><rect x="-21" y="-14" width="42" height="28" rx="3" fill="white"/><rect x="-17" y="-19" width="12" height="5" rx="3" fill="white"/><rect x="4" y="-19" width="12" height="5" rx="3" fill="white"/></g><path d="M-65 30H60L50 20M60 30L50 40" fill="none"/></g><rect x="407" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(500.0 72.5) scale(1)"><g transform="translate(0 0) scale(0.73)"><rect x="-56" y="-27" width="109" height="43" rx="3" fill="white"/><path d="M-56 -22L-78 -44H-98" fill="none"/><g transform="translate(-33 25) scale(0.62)"><circle cx="0" cy="0" r="26" fill="white"/><circle cx="0" cy="0" r="5" fill="white"/><path d="M-5 0H-26M5 0H26M0 -26V-5M0 5V26" fill="none"/></g><g transform="translate(32 25) scale(0.62)"><circle cx="0" cy="0" r="26" fill="white"/><circle cx="0" cy="0" r="5" fill="white"/><path d="M-5 0H-26M5 0H26M0 -26V-5M0 5V26" fill="none"/></g></g><path d="M-58 -33Q-2 -64 58 -33L40 -33M58 -33L52 -50" fill="none"/></g></svg>
 
-## The cards
-
-- **Fast play:** a hoop rolling down a hill; two children racing across a yard; a top spinning.
-- **Slow play:** a child stacking blocks one at a time; a child pouring sand slowly from a cup; a child drawing a long line with a wide brush.
-
-## The rule card
-
-**Picture:** a hare on one half and a snail on the other half, with the words left off. **Say:** one group is fast play and one is slow play.
-
-## How the cards are used
-
-Each child sorts six cards into fast play and slow play, then says the rule: "fast" or "slow". Then show fast and slow as opposites with two fingers. Ask where in the room we move slowly; children point. If a child sorts by color or by who is in the picture, keep the rule card above the groups and sort again (T). Never ask for a stronger word for slow; fast is the opposite of slow.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 145" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(100.0 72.5) scale(1)"><rect x="-48" y="-20" width="96" height="40" rx="3" fill="white"/><path d="M-65 30H60L50 20M60 30L50 40" fill="none"/></g><rect x="207" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(300.0 72.5) scale(1)"><circle cx="0" cy="0" r="31" fill="white"/><circle cx="0" cy="0" r="24" fill="white"/><path d="M-58 -33Q-2 -64 58 -33L40 -33M58 -33L52 -50" fill="none"/></g><rect x="407" y="6" width="186" height="133" rx="3" fill="white"/><g transform="translate(500.0 72.5) scale(1)"><rect x="-47" y="-8" width="94" height="16" rx="3" fill="white"/><path d="M-65 30H60L50 20M60 30L50 40" fill="none"/></g></svg>

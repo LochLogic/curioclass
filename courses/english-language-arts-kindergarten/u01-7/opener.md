@@ -13,35 +13,37 @@ Days 31 to 34 close the unit. Children hear information texts and explain a topi
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block opens with a five-minute repair, then a few words first, a hearing or a return, a partner turn and a drawing. On day 31 each group has four minutes for marks and two hearings per child. Hear one remaining Folio B item per child at the foundations teacher table on each of days 33 and 34. On day 32 you hear groups for three minutes each while the other children draw or make pages for the class book. The foundations block holds oral rhyme and syllables, the letters m and r, printing and mapped words, and the final battery and cycle checks.
+Allow 60 minutes for books, talk and writing and 60 for foundations. Give each child a private folder. Use shown, shown with help or not yet seen. Date what you hear and leave unheard turns blank.
 
-- Day 31 hears a new information booklet and works with detail cards; the battery for the last seven children runs in the foundations block.
-- Day 32 holds the word-relationship check and the cycle 4 check, which tests the day 28 components fresh; the oral blending check has no print.
-- Day 33 includes a separate formative recognition exit about Mo. It holds the make-up hearings, the response to the cycle 4 check, and a share of the earlier opinion drawing. Nothing new is scored.
-- Day 34 is a response day. Small groups repair their own target, then try one fresh card. Nothing is scored.
+- Day 31. Cover the new booklet’s heading, cover and opening sentence. Read the observations with booklet-pictures. Collect booklet-boxes before showing the title. Close the pictures before motion-choices. Take six groups of five, four minutes each. Allow 15 seconds per child for the drawing and 30 for the picture and explanation. Finish the last seven common checks in foundations.
+- Day 32. Before reading the poem, give each group three minutes with the trains, word pool, objects and movement cues. Offer finger movements. Keep space clear. Listen for words children choose themselves. Observe joining and pointing in the two readings. Use the follow-up for missing turns. Collect sound-lines before showing letters. Hide the letters again for letter-lines. Give the oral sound tasks without cards.
+- Day 33. Share the saved opinion without changing its mark. Reserve eight minutes for day 31 gaps and seven for day 32 gaps. Hear six for the separate recognition task. During rotations hear the booklet question and reply.
+- Day 34. Give each child one unscored retry for a recorded need. Use choice-retry only for the opinion group. Take the final booklet exchanges in rotations. Each day’s five groups of six have five minutes each, three pairs at 90 seconds plus 30 seconds to move. Return booklet notes privately after the last pair.
 
 ## The ideas, at an adult's level
 
 - **A detail explains a topic.** The topic is what a page is about. A detail tells one more fact about it. Pictures add details the words do not say.
-- **Parts of a spoken word are beats.** Clap them; they are not the letters or the sounds.
+- **Parts of a spoken word are beats.** Clap them. They are not the letters or the sounds.
 - **Describing words make an object clear.** A describing word fits an object only if the object really is that way. Check each word against the real thing.
 - **Opposites are the far sides of one idea.** Different ways to move are not opposites of each other.
-- **Blending puts spoken parts together; splitting takes a first sound apart.** The rest of a word stays whole.
+- **Blending puts spoken parts together. Splitting takes a first sound apart.** The rest of a word stays whole.
 - **A fresh card is a new chance, not a test of a taught card.** Day 34 is unscored.
 
 ## The errors, in plain words
 
-- **B, R:** a picture of a different moment from the words; letters or sounds counted as beats.
-- **K, M, X:** a detail named as the topic; no fact; a feeling instead of a fact.
-- **V, W, U:** a describing word used for an object that does not fit; two contrasting movements done the same way; a stronger word given as an opposite.
-- **AA, AF, AG:** a taught letter given another letter's name; spoken parts left apart; the rest of a word split further.
+- **B, R:** a picture of a different moment from the words. Letters or sounds counted as beats.
+- **K, M, X:** a detail named as the topic. No fact. No named topic.
+- **V, W, U:** a describing word used for an object that does not fit. Two contrasting movements done the same way. A stronger word given as an opposite.
+- **AA, AF, AG:** a taught letter given another letter's name. Spoken parts left apart. The rest of a word split further.
 
 A puppet voices every wrong example. Never ask a child about toys at home.
 
 ## Supplies
 
-The exit cards, detail cards, word-relationship cards, the C4 and C5 strips, the class book Our Classroom Toys, thick pencils and crayons, the sound-spelling map and the record sheet.
+Use booklet-and-words-record and print-and-speech-record. Bind booklet-leaves around the new reading. Keep its covers and title page out of sight through the first responses.
+
+The numbered cards, cards-exits-31-34 for the teacher, detail cards, word-relationship cards, the C4 print cards and in-card, the class book Our Classroom Toys, thick pencils and crayons, the sound-spelling map and the record sheet.
 
 ## A room with nothing
 
-Draw the cards on scrap paper. Use finger movements for the verbs. Use chalk or a finger in a tray for letters. Say the oral words from the strip.
+Draw the cards on scrap paper. Use finger movements for the verbs. Use chalk or a finger in a tray for letters. Give oral cues one at a time. Keep all oral test words out of view.

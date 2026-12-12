@@ -1,30 +1,13 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: Cover the right picture until page 6. Trace the gap on page 5. Cut out the lower blocks for the bend.
 ---
-# Mira page cards (days 20, 21, 22 and 26)
+# Mira Makes a Road
 
-Four small picture cards, one for each of pages 3, 5, 6 and 7 of Mira Makes a Road, with a copy for each pair. Plain black line drawings on white, thick lines, no shading, no printed words. The pictures match the book's own pictures; the teacher reads the sentence for each page aloud. These are practice cards, not exit cards.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 160" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="286" height="148" rx="3" fill="white"/><g transform="translate(150.0 80.0) scale(1)"><g transform="translate(-36 -2) scale(1)"><path d="M-12 -10L-18 22H18L12 -10Z" fill="white"/><path d="M-9 22L-11 43H-19M9 22L11 43H19" fill="none"/><path d="M-12 -6L-24 8L5 13M12 -6L26 9L38 10" fill="none"/><path d="M-23 -10Q-27 -57 0 -54Q28 -55 22 -10Z" fill="#343434"/><circle cx="0" cy="-29" r="19" fill="white"/><path d="M-18 -34Q-10 -56 15 -40L18 -34L4 -40L-2 -34L-6 -39Z" fill="#333"/><circle cx="-7" cy="-29" r="1.5" fill="black"/><circle cx="7" cy="-29" r="1.5" fill="black"/><path d="M-6 -22Q0 -16 6 -22" fill="none"/></g><rect x="-21" y="10" width="37" height="16" rx="3" fill="white"/><rect x="-103" y="40" width="40" height="18" rx="3" fill="white"/><rect x="-62" y="40" width="40" height="18" rx="3" fill="white"/><rect x="21" y="40" width="40" height="18" rx="3" fill="white"/><rect x="62" y="40" width="40" height="18" rx="3" fill="white"/></g><rect x="307" y="6" width="286" height="148" rx="3" fill="white"/><g transform="translate(450.0 80.0) scale(1)"><rect x="-100" y="18" width="93" height="26" rx="3" fill="white"/><rect x="-6" y="-48" width="26" height="92" rx="3" fill="white"/><path d="M60 -51q-12 24 0 52t0 55h35q-12 -23 0 -55t0 -52Z" fill="#bcd6e8"/><rect x="34" y="0" width="19" height="40" rx="3" fill="white"/><rect x="103" y="0" width="19" height="40" rx="3" fill="white"/><rect x="29" y="-13" width="99" height="15" rx="3" fill="white"/></g></svg>
 
-## Page 3
-
-**Picture:** a long road of blocks winding across a rug past a small chair and a table leg, with Mira lying at the end, humming. **Read:** "The road grew. It went past the reading chair."
-
-## Page 5
-
-**Picture:** Mira holding a block in the air; a gap shows in the middle of her road. **Read:** "Mira slid a block into the gap. It fit just right."
-
-## Page 6
-
-**Picture:** a road of blocks that bends around a corner, a blue scarf lying across it and a small block bridge over the scarf. **Read:** "Mira tried two short blocks side by side. The road bent around the corner."
-
-## Page 7
-
-**Picture:** Mira sitting with folded hands and a calm smile, looking at the long road. **Read:** "Mira sat back and smiled at her road."
-
-## How the cards are used
-
-On day 21 each pair has the cards for pages 5, 6 and 7. Read one sentence. One child points to the picture that goes with it; the partner says which words told them. Swap, then read the next sentence. Ask the same question every time: "Which words go with your picture?" The cards also work on days 20, 22 and 26 for pointing from words to a picture. A child who points to a picture of a different page has not yet matched the moment; lay the two pictures beside the sentence and read it again, one line at a time.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 160" stroke="#18212b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="7" y="6" width="286" height="148" rx="3" fill="white"/><g transform="translate(150.0 80.0) scale(1)"><rect x="-55" y="-15" width="110" height="30" rx="3" fill="white"/></g><rect x="307" y="6" width="286" height="148" rx="3" fill="white"/><g transform="translate(450.0 80.0) scale(1)"><rect x="-55" y="-15" width="110" height="30" rx="3" fill="white"/></g></svg>
