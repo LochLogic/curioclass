@@ -2,17 +2,19 @@
 # Weather Words
 <!-- reading-text:end -->
 
+- title: Weather Words
 - text_id: gk-u2-ww
 - author: Curio Class
 - year: 2026
 - kind: literary (rhymed verse with weather facts)
 - form: nine short shared verses, each two pages of two lines, teacher-read and tracked in shared print
 - word count: 296 in all (verse by verse below; the words read aloud, not the headings, picture notes or hooks)
-- use: foundations practice with the weekly read-aloud; children track lines, name letters, rhyme, count syllables and read the cycle's mapped words; not an independent reader
-- read on: days 35 (verse 1), 36 (2), 41 (3), 47 (4), 51 (5), 56 (6), 61 (7), 66 (8), 71 (9)
-- what each verse carries: an opening word with a clear first letter, one rhyming pair at the line ends (two in most), one two-syllable object, three-sound words, an onset-rime pair actually in the verse, the cycle's mapped words in the line, and one true weather detail
+- use: shared print for foundations. The teacher reads each line and children track the words.
+- rights: Curio Class original, ours
+- days read: first readings on 35 (verse 1), 36 (2), 41 (3), 47 (4), 51 (5), 56 (6), 61 (7), 66 (8), 71 (9)
+- returns: use familiar verses through day 76. For the day 67 tracking and word check, keep verse 8, page 2, in its two printed lines.
 
-Every verse follows the nine prompts of the foundation sequence (section U6). Three-sound words listed avoid /l/, /r/ and /x/ endings. Mapped words listed are those the source cycles map by that day: he, we (cycle 5, days 35 to 40); on, to (cycle 6); and, of (cycle 7); up, do (cycle 8); a, my (cycle 9); you, are (cycle 10); see, does (cycle 11); plus the, I and in from earlier cycles. Words beyond these are heard, never decoded; children are not asked to guess them.
+Read the full verse aloud. Children read only the words listed for print after mapping each one. Read the rest of the line for them. For a sound change, say both words with the print covered. For a letter name, use the first printed letter, even when two letters work together in speech. Offer a quiet return to a familiar verse if storm talk feels uncomfortable.
 
 <!-- reading-text:start -->
 ---
@@ -31,7 +33,7 @@ He puts it on his head.
 
 Picture: Sam, a boy with brown skin and curly hair, puts a floppy red sunhat on his head.
 
-Hooks: rhyme pairs hot/spot, red/head; two-syllable object sunhat (sun-hat); three-sound words sun, hot, sit, red, hat; onset-rime hot to spot (add /s/ to the front of the rime /ot/), red/head; mapped he, we; weather detail the sun is hot, shade is cooler.
+Hooks: Read the, then he from day 37 and we from day 38. Clap sunhat. Hear sun or red in three sounds. Rhyme hot with spot and red with head. Change /r/ in red to /h/ for head.
 
 ## Verse 2. Rain (day 36, cycle 5: v s)
 
@@ -47,7 +49,7 @@ We splash in our boots. We are not dry yet.
 
 Picture: Sam and two friends in rain boots jump in a street puddle, water flying up.
 
-Hooks: rhyme pairs by/sky, wet/yet; two-syllable object puddle (pud-dle); three-sound words wet, hop, Sam; onset-rime wet to yet (change /w/ to /y/; /et/ stays); mapped he, we; weather detail rain falls from clouds.
+Hooks: Read the, then he from day 37 and we from day 38. Clap puddles. Hear Sam or wet in three sounds. Rhyme by with sky and wet with yet. Change /w/ in wet to /y/ for yet.
 
 ## Verse 3. Snow (day 41, cycle 6: g i)
 
@@ -63,12 +65,12 @@ We go to dig. The snow is white.
 
 Picture: A child pulls a red mitten onto one hand. Behind, children dig in a pile of snow with plastic shovels.
 
-Hooks: rhyme pairs street/feet, right/white; two-syllable object mitten (mit-ten); three-sound words dig (pull ends in /l/, so it is not used for isolation); onset-rime right to white (change /r/ to /w/; /ite/ stays); mapped on, to; weather detail snow falls when the air is cold.
+Hooks: Read the and on, then to from day 42. Clap mitten. Hear dig or feet in three sounds. Rhyme street with feet and right with white. Change /r/ in right to /w/ for white.
 
 ## Verse 4. Wind (day 47, cycle 7: d f l)
 
 [page 1]
-Wind is air that moves along.
+Moving air! Wind sweeps leaves along.
 It tugs a flag and hums a song.
 
 Picture: A windy park. Leaves swirl. A flag flaps on a pole.
@@ -79,23 +81,23 @@ flap in the wind. What a lovely scene!
 
 Picture: Two children hold a green kite string while a red ribbon tied to the kite flutters. Their dad stands behind them, laughing.
 
-Hooks: rhyme pairs along/song, green/scene; two-syllable object ribbon (rib-bon); three-sound words red, tug; onset-rime flag to flap (change the last sound /g/ to /p/; /fla/ stays); mapped and, of; weather detail wind is moving air that pushes things.
+Hooks: Read “and” first. Add “of” once mapped. Clap ribbon. Hear red in three sounds. Rhyme along with song and green with scene. Split flag and flap after /fl/. Change the last sound of flag to /p/ for flap.
 
 ## Verse 5. Fog (day 51, cycle 7: d f l)
 
 [page 1]
 Fog is a cloud that sits on the ground.
-Dad drives slow, and there is no sound.
+My dog stops and listens for a sound.
 
-Picture: A foggy road at dawn. A car with its lights on creeps along. Gray fog hides the trees.
+Picture: A child and a dog with one ear raised watch from a porch as gray fog hides the trees.
 
 [page 2]
 The fog is a blanket of gray.
-It hid the hills and the town away.
+It hides the hills and trees far away.
 
 Picture: A town and low hills almost hidden inside soft gray fog.
 
-Hooks: rhyme pairs ground/sound, gray/away; two-syllable object blanket (blan-ket); three-sound words Dad, hid, fog; onset-rime fog to dog not in text, so use hid/hills (h-id, h-ills); mapped and, of; weather detail fog is a cloud near the ground and it hides things.
+Hooks: Read the words “and” and “of.” Clap blanket. Hear dog or fog in three sounds. Rhyme ground with sound and gray with away. Change /f/ in fog to /d/ for dog.
 
 ## Verse 6. Thunder (day 56, cycle 8: k y)
 
@@ -103,15 +105,15 @@ Hooks: rhyme pairs ground/sound, gray/away; two-syllable object blanket (blan-ke
 A flash in the sky, then a rumble and boom.
 The thunder is loud, so we stay in the room.
 
-Picture: A stormy sky with one white flash. Rain on a window. Children inside.
+Picture: A flash lights the sky above the roof of a house. A small inset shows the children together in an inside room.
 
 [page 2]
-What do we do? Kim and I look up high
-from the window as the storm goes by.
+What do we do? Kim and I curl up tight.
+My sister reads us stories by soft light.
 
-Picture: Kim, a girl with black braids, and her friend look out of a window at the dark clouds. Their grown-up sits close.
+Picture: Kim, a girl with black braids, and her friend curl up on a rug with a grown sister reading a story, well away from windows and doors.
 
-Hooks: rhyme pairs boom/room, high/by; two-syllable object window (win-dow); three-sound words Kim, room (r-oo-m, heard only; /m/ ends it), boom; onset-rime boom to room (change /b/ to /r/; /oom/ stays); mapped do, up, we; weather detail lightning flashes then thunder booms; stay inside when you hear thunder.
+Hooks: Read do, we and up. Clap sister. Hear Kim or boom in three sounds. Rhyme tight with light. Change /t/ in tight to /l/ for light.
 
 ## Verse 7. Rainbow (day 61, cycle 9: q u x)
 
@@ -119,15 +121,15 @@ Hooks: rhyme pairs boom/room, high/by; two-syllable object window (win-dow); thr
 The rain is done. The sun comes through.
 Quick, look up! There is red and blue.
 
-Picture: A wet street at the end of a shower. Sun breaks through clouds. A child points up.
+Picture: The shower has passed over a child on a wet street. Sun breaks through behind the child and rain still falls over distant hills.
 
 [page 2]
-A rainbow is sun shining through the drops.
+A rainbow glows where sunlight meets the drops.
 My rainbow fades when the sunlight stops.
 
 Picture: A rainbow over a neighborhood, with a boy and his big sister looking up.
 
-Hooks: rhyme pairs through/blue, drops/stops; two-syllable objects rainbow (rain-bow), sunlight (sun-light); three-sound words sun, red, and quick as a four-sound heard word to leave alone; onset-rime drops/stops (dr-ops, st-ops); mapped a, my, and earlier on, to; weather detail a rainbow shows when the sun shines through raindrops.
+Hooks: Read a and my. Clap rainbow. Hear sun or red in three sounds. Rhyme through with blue and done with sun. Change /d/ in done to /s/ for sun.
 
 ## Verse 8. Dressed for Weather (day 66, cycle 10: b o w)
 
@@ -141,9 +143,9 @@ Picture: A child in a green sweater, blue coat and yellow scarf stands in cold a
 Rain boots on! Go splash and hop.
 You are dry from toe to top.
 
-Picture: A child in bright rain boots jumps into a puddle. The rain falls.
+Picture: A child in bright rain boots and a hooded raincoat jumps into a puddle after the rain.
 
-Hooks: rhyme pairs coat/throat, hop/top; two-syllable object sweater (sweat-er); three-sound words hop, top, dry is not (d-r-y); onset-rime hop to top (change /h/ to /t/; /op/ stays); mapped you, are, on, to; weather detail you dress for the weather: coat for cold, boots for rain.
+Hooks: Read you, are, on and to. Clap sweater. Hear hop or top in three sounds. Rhyme coat with throat and hop with top. Change /h/ in hop to /t/ for top.
 
 ## Verse 9. Look Out and See (day 71, cycle 11: j e z)
 
@@ -151,7 +153,7 @@ Hooks: rhyme pairs coat/throat, hop/top; two-syllable object sweater (sweat-er);
 Jed looks out the window. What does he see?
 Sun and a cloud, and a bending tree.
 
-Picture: Jed, a boy with a wheelchair and a big smile, looks out a window at a sunny sky with one cloud and a tree bending in the wind.
+Picture: Jed, a smiling boy who uses a wheelchair, looks out a window at a sunny sky with one cloud and a tree bending in the wind.
 
 [page 2]
 The weather does change from day to day.
@@ -159,17 +161,34 @@ Zip up your jacket, or run out to play!
 
 Picture: Three small windows in a row: a sunny day, a rainy day, a windy day. A child zips a jacket in front of the last one.
 
-Hooks: rhyme pairs see/tree, day/play; two-syllable objects window (win-dow), jacket (jack-et); three-sound words Jed, zip, sun; onset-rime day/play (d-ay, pl-ay); mapped see, does, he, to, and; weather detail weather changes from day to day.
+Hooks: Read see, does and he. Clap window or jacket. Hear Jed or sun in three sounds. Rhyme see with tree and sun with run. Change /s/ in sun to /r/ for run.
 
 ---
 <!-- reading-text:end -->
 
-Sources (facts checked; background only, no wording copied, no outside art):
-- NASA Science, Sun facts (the Sun gives Earth its light and energy). https://science.nasa.gov/sun/facts/ checked: 2026-11-19
-- NOAA NESDIS, What Makes It Rain? (droplets grow in a cloud, get too heavy to stay up and fall as rain). https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-makes-it-rain checked: 2026-11-19
-- NOAA JetStream, Precipitation (if the air near the ground is cold, snow may fall). https://www.noaa.gov/jetstream/atmosphere/precipitation checked: 2026-11-19
-- National Weather Service, glossary and training pages on wind and fog (wind is air moving horizontally; fog is a cloud of tiny water droplets at the ground that cuts how far you can see). https://w1.weather.gov/glossary/index.php?word=fog checked: 2026-11-19; https://www.nesdis.noaa.gov/news/silent-threat-how-noaa-satellites-help-save-lives-low-visibility-and-fog checked: 2026-11-19
-- National Weather Service, Lightning Safety Awareness ("When thunder roars, go indoors"; thunder means lightning is near). https://www.weather.gov/ind/LightningSafetyAwareness checked: 2026-11-19
-- NOAA NESDIS, What Causes a Rainbow? (sunlight and water droplets in the air; the Sun behind the viewer). https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow checked: 2026-11-19
+## Sources
 
-Teacher notes: the verses are shared print, not decodable text. Mapped words are the only words children read by mapping; every other word is heard. "Hot sun" is a safety touch (shade) with no medical claim. Verse 9 pictures a child in a wheelchair at a window, and verse 6 a grown-up beside children; no verse mentions a frightening storm event. Weather words children can use later: cloud, wind, rain, snow, fog, thunder, rainbow.
+Curio Class original. The following pages supply background facts only.
+
+### Verses 1 to 5
+
+- US Environmental Protection Agency, Benefits of Trees and Vegetation. https://www.epa.gov/heatislands/benefits-trees-and-vegetation (checked: 2026-12-11)
+- NOAA JetStream, Clouds. https://www.noaa.gov/jetstream/clouds (checked: 2026-12-11)
+- NOAA JetStream, Precipitation. https://www.noaa.gov/jetstream/atmosphere/precipitation (checked: 2026-12-11)
+- NOAA JetStream, Learning Lesson: Toasty Wind. https://www.noaa.gov/jetstream/global/learning-lesson-toasty-wind (checked: 2026-12-11)
+- NOAA NESDIS, What is the difference between fog and clouds?. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/whats-the-difference-between-fog-and-clouds (checked: 2026-12-11)
+
+### Verse 6
+
+- National Weather Service, Understanding Lightning: Thunder. https://www.weather.gov/safety/lightning-science-thunder (checked: 2026-12-11)
+- National Weather Service, Lightning Tips. https://www.weather.gov/safety/lightning-tips (checked: 2026-12-11)
+
+### Verse 7
+
+- National Weather Service Flagstaff, Rainbow. https://www.weather.gov/fgz/Rainbow (checked: 2026-12-11)
+- NOAA NESDIS, What Causes a Rainbow?. https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow (checked: 2026-12-11)
+
+### Verses 8 and 9
+
+- NOAA JetStream, Precipitation. https://www.noaa.gov/jetstream/atmosphere/precipitation (checked: 2026-12-11)
+- NOAA JetStream, Learning Lesson: Toasty Wind. https://www.noaa.gov/jetstream/global/learning-lesson-toasty-wind (checked: 2026-12-11)

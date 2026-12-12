@@ -4,42 +4,51 @@
 
 - **title:** Bouncing Toys (Folio B)
 - **text_id:** gk-u1-folio-b
-- **author:** Curio Class writing team
-- **illustrator:** Curio Class art team, credited on the finished pictures (art still to make)
+- **author:** Curio Class
+- **illustrator:** Curio Class art team (planned credit, pending finished art)
 - **year:** 2026
 - **kind:** informational
 - **form:** short information booklet, heard whole
 - **word count:** 31
-- **use:** Day 31 assessment (T1 to T3) and the day 34 portfolio return; adult-read once with its front cover, title page and back cover shown; withheld until day 31
-- **days that read it:** 31 (returned to on days 33 and 34 for the portfolio only)
+- **use:** day 31 assessment, T1 to T4. Read once and show the booklet. Withhold the topic and all examples until day 31.
+- **days that read it:** 31, then 33 and 34 for missing responses only
 - **decodable:** no. Heard text.
-
-<!-- reading-text:start -->
-Invented for practice. Print "invented for practice" on every card and booklet. Not a teaching example: its words and idea stay out of teaching days.
+- **print:** Put "invented for practice" on each card and booklet. Keep the passage and pictures out of worked examples.
 
 ---
 
+[front cover]  
+Bouncing Toys  
+Picture: A rubber ball hangs in the air above a floor line.
+
+[title page]  
+Bouncing Toys  
+Words by the Curio Class writing team.  
+Pictures by the Curio Class art team.  
+Picture: A pencil beside the words credit and a brush beside the pictures credit.
+
+<!-- reading-text:start -->
 # Bouncing Toys
 
-This book is about bouncing toys. A ball falls to the floor and bounces up. A spring toy bounces up and down. A bean bag lands and stays on the floor.
+[page 1]  
+This book is about bouncing toys. A ball falls to the floor and bounces up.  
+Picture: Two views of the same rubber ball show it falling to a hard floor and rising from it, with a down arrow and an up arrow.
 
-Booklet parts: front cover, title page (with the team credits: "Words: Curio Class writing team. Pictures: Curio Class art team."), three inside pages, back cover.
+[page 2]  
+A spring toy bounces up and down.  
+Picture: A toy star hangs from a spring on a stand, first high on the short spring and then low on the stretched spring.
+
+[page 3]  
+A bean bag lands and stays on the floor.  
+Picture: A soft bean bag lies flat on the floor, with no arrow rising from it.
 <!-- reading-text:end -->
 
-Pictures (plain line each):
-- Front cover: a ball in the air above a floor line.
-- Page 1: a ball falling to the floor, then the same ball rising.
-- Page 2: a spring toy stretched up, then pressed down.
-- Page 3: a bean bag lying flat on the floor.
-- Back cover: a ball, a spring toy and a bean bag in a row.
+[back cover]  
+Picture: The ball, spring toy and bean bag sit in a row.
 
-<!-- reading-text:start -->
-Measure: 31 words, 4 sentences, one topic and three details. Easy listening; "bounces" and "spring toy" are the new words.
-<!-- reading-text:end -->
+## Sources
 
-Withheld: texts 03 and 04 teach other movements with other toys; this wording and idea stay out of teaching until day 31.
+Original Curio Class assessment booklet, invented for practice. The movements refer to the pictured toys.
 
-<!-- reading-text:start -->
-Facts: a ball squashes where it hits and springs back, which pushes it up; a soft, filled bag takes in the hit and stays put.
-Sources (checked: 2026-11-19): https://van.physics.illinois.edu/qa/listing.php?id=111 ; https://annex.exploratorium.edu/sports/ball_bounces/ballbounces2.html
-<!-- reading-text:end -->
+- University of Virginia, ConceptTest 9.7, Impulse (https://discovery.phys.virginia.edu/~ral5q/old_public_html/classes%201/Hue_%20PHYS_1_2017/PHYS_151_2011_Hue/PSE4_ConcepTests_Ch09.pdf#page=23) (checked: 2026-12-11). The dropped rubber ball rebounds and the soft bean bag comes to rest on the floor.
+- Southern Connecticut State University, Oscillations of a Mass on a Spring (https://physicsprc.southernct.edu/docs/103VibrationCBDC.pdf#page=1) (checked: 2026-12-11). An object hanging on a spring can bounce up and down.
