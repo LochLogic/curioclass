@@ -72,3 +72,26 @@ The plan and portfolio carry through the four units. Written feedback precedes t
 Filtered CTE ledger checks returned planned rows for the cited reviews, including the goal change log, comparison chart, occupational projections table, open-job study, desk check-in and seven routes sheet. The review notes mark these planned only. I found no unsupported assertion of completed teaching in those checks.
 
 I checked source attribution against unit field 10 and the source-to-check labels. The actual source rows, final print loads, profile rights, and delivery of the unwritten materials cannot be verified from these plans. Days 42 and 43 and the receiving Unit 5 plan were outside the six sections. I checked their stated handoffs only.
+
+## Fixes applied (2026-12-12)
+
+1. Applied (FIRM). Kept the flat and twist trials. All three D18 repair slips now test sliding feet under load with a marked redesign and retest.
+2. Applied (FIRM). Gave D39 a numbered play area, ordered turns and explicit pass conditions. The key credits a supported pass or failure.
+3. Applied (FIRM). Reserved five of the 22 planning minutes for Education returns on 23 and 32. Kept 17 for planning and the ticket, with written packet checks during work.
+4. Applied (FIRM). Linked E2 to the dated filing and list, clarified the day 2 target and retained completed steps toward both goals in draft 9.
+5. Applied (FIRM). Replaced the causal statements in E46 with dated evidence. The two-arrow key weighs access against a changed preference.
+6. Applied (FIRM). Changed the day 58 model to a search across paid routes. Ren still has to widen the campus search independently.
+7. Applied (FIRM). Made E3 one trade-off for the next booth based on a missed sign. Kept the private draft separate.
+8. Applied (FIRM). Updated s03 and E45, E48 and E49 to require one claim audit, one fallback under both changes and one plan adjustment backed by two rates and a skill.
+9. Applied (FIRM). Made the s01 ballot ruling depend on both task fit and a three-vote threshold. E8 requires the disputed recount.
+10. Applied (FIRM). Recast s01 items 10 and 11 as one clinic correction and one supported decision on a six-step record. Preserved the source, workings and later check.
+11. Applied (FIRM). Updated s03 readiness 3 and unseen A and C with two bounded corrections and one ranking supported by both computed rates. Matched the section forms.
+12. Applied (SOFT). Replaced all slot 5 and alternate orders with paired detection records on equal opportunities. Varied the better method’s position and keyed each comparison.
+13. Applied (SOFT). Separated the field work from the reserved input and inference for D17, D43, D44 and D68 across all three blocks.
+14. Applied (SOFT). Bundled E20 and E29 with assessment results and named their five-minute repair at the next opening, including E20 on short-path day 31.
+15. Applied (SOFT). Moved the model to dispatching. E51 now tests an indirect restriction on acceptable proof of skill against the museum count.
+16. Applied (SOFT). Included E13 in a five-minute route repair on both day 14 schedules. Changed the later comparison strips to openings versus pay and local access.
+17. Applied (SOFT). Changed the s02 D65 field alternative to the combined backlog increase from 39 to 45. Updated the key, miss, ledger and three Shape lines. Kept the route version.
+18. Applied (SOFT). Reserved one observed minute per short-path operator to finish a row, operate the chart, interpret it and name a privacy step. Kept separate ticks.
+19. Applied (SOFT). Changed the s04 and section slips to require transfer from a measured discrepancy and a reasoned path from catalog details.
+20. Applied (SOFT). Confirmed the split in s05 readiness 3. Linked the search step to project evidence in one application entry and aligned both sides of the handoff.
