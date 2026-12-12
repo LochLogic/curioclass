@@ -161,6 +161,12 @@ stored its baseline before this job, and re-runs the gate after it. If a gate or
 environment reason (a missing module, an interpreter error, a permission error), do not stop: say so in one line, do
 the job's writing anyway, and finish with the last message the job asks for. Stop early only for a fault in the
 course itself that the job says to stop for (Dec 11: jobs stopped on a sandbox Python and wrote nothing)."""
+KEY_NOTE = """
+
+Note from the runner for Codex: the key-read brief was written for a reader with a Read tool. You have none; here
+"open a file with the Read tool" means printing that one file whole with `Get-Content -Raw -LiteralPath <path>`, one
+file per command. That counts as the Read tool and is allowed. Listing, searching or filtering (ls, dir, Select-String,
+grep, cat with wildcards) stays forbidden, as the brief says. The brief's other rules hold."""
 NO_BROWSER = """
 
 Note from the runner: do not launch Chrome, chrome-headless-shell, Playwright or any other browser yourself. In this
@@ -668,7 +674,7 @@ class Lane:
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
-                text += NO_BROWSER + python_note()
+                text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else '')
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
