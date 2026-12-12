@@ -83,3 +83,33 @@ These eight findings originate in unit plans. Make those decisions there before 
 
 - s04.md:175 and u04-1.md:140. [Virginia farm census table 7](https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Virginia/st51_2_007_007.pdf) was inaccessible. The separate county profile did not establish both hired-worker counts. Verify Chesapeake City 251 and Accomack County 451 for 2022. The subtraction checks independently.
 - s01.md:189 and u01-1.md:300 already carry a browser check on the [April 2024 learner guidelines](https://ncda.org/aws/NCDA/asset_manager/get_file/896607). Retain it for the indicator wording and ids.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Added the 86-session schedule for 17, 20 and 25, with readiness on 19 and combined returns on 19, 22 and 27.
+2. Applied. Timed the two 86-session folds with scale and route work before the field tasks and paired returns on 37 and 40.
+3. Applied. Flagged one P2 goal on 19 for P5, a written cue and revision on 28.
+4. Applied. E11 now requires a private recalled school choice showing a decision habit, with an invented option.
+5. Applied. Both paths compare dated invented apple picker openings and access separately from census context. Hold census numbers for browser check.
+6. Applied. Changed s04 field 10, the day 54 diagram and the ledger to annual manufacturing hires with hypothetical orders. Reserved the mining decline for item 5.
+7. Applied. Moved E24 and O to custom paint and leftovers. Held hours and order volume for Q5.
+8. Applied. Changed s03 retrieval and the day 39 opener to address checking. Reserved the manufacturing quantity link for E39.
+9. Applied. Changed E26 to a direct flyer and special order with a handoff from 1 to 2 p.m.
+10. Applied. Routed day 58 readings to 60 or, on the 66-session path, the ten-minute repair on 62.
+11. Applied. Reserved 30 seconds for observed corrections inside each three-minute turn. Carry pending operations to the Pathways device check.
+12. Applied. Verified pages 1 and 57 of the August 2026 Florida guide. Updated the credit, item, plan samples, carrot task and ledger.
+13. Applied. Set one verification note for E6 and one anonymous public shortlist for E10 in s01 and the section.
+14. Applied. Changed six s02 exit shapes and their tickets to integrated products while retaining component evidence.
+15. Applied. Separated Q1 and Q3 response rows, marks and shapes. Q2 uses a minimum-price bid defended by its sales cutoff.
+16. Applied. Revised s04 items 1 to 8 and section shapes. Split independent savings action, projection and plan-change responses within the same cases.
+17. Applied. Made E17, E20 and E25 dated map entries from build notes, a file study and a retrospective profile.
+18. Applied. Shortened s01 Q2, D1, Q7 and D3 with a map instruction, card headings, separate citation and wage rows.
+19. Applied. E13 requires the task and a training figure against the one-afternoon limit.
+20. Applied. E27 asks for a policy reply using free stock after reservations. Small is two short and large has five spare.
+21. Applied. Separated the dated delivery log from the E28 goal pair so the student explains the improvement.
+22. Applied. E52 asks how the help works. E56 distinguishes waiting applicants from available seats.
+23. Applied. Traced the operator on 31 and delayed Jo's placement until the E31 return.
+24. Applied. Required matched batches and measurement rules for the retest, with paired simulated readings and separate personal action evidence.
+25. Applied. Allocated the folded outlook block to retrieval, comparison, distinct triggers and E55. Saved the finding for 53.
+26. Applied. Clarified the paid training agreement in s03 item 8 and kept separate route and school-link marks.
+27. Applied. Marked the CD1.A2 sample as an excerpt with whole-record checks and corrected the Q5 miss to six.
