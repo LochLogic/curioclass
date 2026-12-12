@@ -66,3 +66,28 @@ The full schedules add to 45 minutes. The 15 pairs and ten trios run concurrentl
 I found Shape notes for the exits, readiness items and assessment evidence. Filtered ledger lookups supported the earlier forms, routines and named cases as planned only, as stated in each field 8. I checked the questioned day goals and notes for 67, 71, 74, 75, 78, 83, 87, 88 and 93. I recalculated the numerical keys from the printed inputs, including $109 profit on 67, $3.80 per plate on 83 and a $10,560 annual difference on 93.
 
 This read checks source attribution against the unit plans. Actual local offerings, the dated rights extracts, the reserved panels, printed word counts and classroom pace remain unverified. The two labor links already flagged for browser check in s07.md:156,173 remain open. Use the verified paper fallback in u07-1.md:252 pending confirmation.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Replaced the ready-made E88 sentence with separate goal, task and result notes for one resume line.
+2. Applied. Restored the S2 arrival question and kept the checklist categories in the teacher key.
+3. Applied. On the eleven-meeting path E75 returns during routing on 74, E74 opens 76 and the notebook returns within case time.
+4. Applied. E87 now requires an inquiry and source prompted by a new site's shifts after the study closes.
+5. Applied. Combined folded L, I and C cues into one five-minute hiring-strip retry. The 86-session version uses L and C only.
+6. Applied. Printed the black-and-white constraint and three barrier counts in s07 and on the task. Separated design from the local inference.
+7. Applied. Aligned the day 78 task and s06 sample on the tray swap from $4.75 to $4.45. Reserved sides for item 3.
+8. Applied. Changed item 1 to one corrective surname check with a fresh author. Retained the day 71 response and revision.
+9. Applied. Item 7 now asks why preparation alone fails to explain the interview timing.
+10. Applied. E75 ties the lost opportunity to weighing paid practice against the bus constraint in one explanation.
+11. Applied. Restored S7 to one explanation of how searching and checking improve the card.
+12. Applied. Item 6 now asks for one change to the setting that helps a student keep their place.
+13. Applied. Updated the s06 map and E77 to one scored sort of chance and preparation with the outcome supplied.
+14. Applied. Reserved the precise share and communication detail for 5c. Used a broad band and other accounts in the notebook and aligned the study sample.
+15. Applied. Aligned both teaching schedules to three parallel trio turns with materials ready and the last minute for response and recording.
+16. Applied. E61 now asks how each training route affects the start of paid work.
+17. Applied. E74 now calls for one route defense using separate assignment and oversight strips for two tallies.
+18. Applied. Reserved a second covered plan job or unused matching program entries for S3 before instruction, including folded instruction.
+19. Applied. Added both federal profiles to s07 field 10 and verified May 2025 annual medians and the typical technician entry route.
+20. Applied. Corrected the planned parcel tags note through ledger.py to use shape and destination.
+21. Applied. S5 now asks for a work skill through each free activity in two place-based rows.
+22. Applied. E82 now requires a revised workshop action supported by a seat count.
