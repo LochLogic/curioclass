@@ -46,3 +46,16 @@ The historical comparisons point to s05.md:88-90 and are marked “Source to che
 ## For the lower layers
 
 No day files were read. No lower-layer finding.
+
+## Fixes applied (2026-12-12)
+
+1. Partly. Unit 5 preserves separate use and change marks. Five tables need 50 minutes including transitions. The full schedule gives 31 and the short schedule at most 23. Owner action is needed before use.
+2. Applied. Replaced the side-view demonstration with front views and invented office clues. E30 alone introduces the profiles. Demonstrate depth after collecting the strips.
+3. Applied. Kept the sourced drawing pair and removed its rehearsal. The art club story supplies context without showing the controls. Reserved drawing equipment and rear kitchen views for the check and aligned keys and ledger.
+4. Applied. A school musician records a tune in practice. Name the projector separately and reserve its classroom use for item 1. Renamed the planned case and updated its note.
+5. Applied. Day 32 gives A/B/E two minutes and C/D three for modeling. Minutes 15 to 28 remain independent retries with no coaching charged to them.
+6. Applied. Unit 5 labels the Unit 1 match planned only and supplies it again.
+7. Applied. E29 places the camera beside the bag with the worker's hands down. Children supply a possible use. Updated the planned case.
+8. Applied. Model and name the mouse and pointer before the retrieval question. Record only the tool and job link.
+9. Applied. Day 30 links the keys and portable phone to the callers' needs. Partners also connect the two office views to finding today's job or planning ahead. Drawing controls stay reserved.
+10. Applied. The navigator tests a laptop stirring soup, then restores a possible use. Accept any workable match.
