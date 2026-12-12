@@ -59,7 +59,7 @@ Name: __________________  Item: __________________
 
 F1: disjoint/exhaustive parts for each 0-10, distinct unordered second pair for 2-10, matching total-left equation, one-up/one-down explanation. F2: preserve each starting 1-9, missing partner, drawing record, structure explanation. F3: two distinct labeled four-stamp allocations, each stamp assigned once, explanation of both. Carry s04-A83-F1 and s04-A83-F2 for joining, removal, arithmetic and symbols without recollection.
 
-Paper: F1 days 99/100, equation/F3 day 100, F2 day 101. Teacher feedback: thirty minutes after day 100, thirty after day 101, one minute per conference child. Revisions days 101/102 and independently day 103. Interpret earlier products day 103: F1 four, F2 three, F3 three teacher minutes. Day-103-first evidence receives after-class feedback, day 104 revision, eligible after-class day 105 judgment. First unmet component selects one group; six groups do not fit ten teacher minutes. Missing evidence stays pending.
+Paper: F1 days 99/100, equation/F3 day 100, F2 day 101. Teacher feedback: thirty minutes after day 100, thirty after day 101, one minute per conference child. Revisions days 101/102 and independently day 103. Interpret earlier products day 103: F1 four, F2 three, F3 three teacher minutes. Evidence first collected on day 103 receives after-class feedback, day 104 revision, eligible after-class day 105 judgment. Choose one group for each child by the first component needing work. Missing evidence stays pending.
 
 | Total / start | First parts | Second pair if required | Given preserved / partner | Scale/help/dates |
 |---|---|---|---|---|
@@ -75,3 +75,20 @@ Paper: F1 days 99/100, equation/F3 day 100, F2 day 101. Teacher feedback: thirty
 | 9 | ______ | ______ | ______ | ______ |
 | 10 | ______ | ______ | not a starting number | ______ |
 
+## Private conference record
+
+Name ______________________   Day ______   Heard by ___________________
+
+| Prompt | Initial words, signs or gesture | Help | Written feedback and date | Revision and date | Scale and date |
+|---|---|---|---|---|---|
+| Split | <br><br><br> | | | | |
+| Frame | <br><br><br> | | | | |
+| Albums | <br><br><br> | | | | |
+
+Keep the original paper apart from feedback. Give comments privately after all three responses. Attach arrow revisions. Record the date each child received the work.
+
+| Paper | Returned | Revised | Judgment date | Next action |
+|---|---|---|---|---|
+| Dot strips and equation | | | | |
+| Partner sheet | | | | |
+| Album pictures | | | | |
