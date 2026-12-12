@@ -45,7 +45,7 @@ MAX_READS = 3
 STALL, TIMEBOX, LIMIT_PAUSE = cl.STALL, cl.TIMEBOX, cl.LIMIT_PAUSE
 # Soft stop (Lemay, 2026-12-10: "we can use it all", but stop softly in the last 1 or 2 percent): no new job starts
 # while the tightest Codex window has SOFT_FLOOR percent or less left; the lane waits and goes on once it refills.
-SOFT_FLOOR = 2.0
+SOFT_FLOOR = cl.SOFT_FLOOR   # Lemay Dec 11: run the pool down to 1%
 SESSIONS = Path.home() / '.codex' / 'sessions'
 
 # Lanes: one per family (AGENTS.md "Serially up through the grades": a subject, health or PE). Arts and Music are
@@ -441,7 +441,7 @@ class Lane:
             todo = [u for u in units if not written(course, u)]
             if todo:
                 self.starters(course, todo)
-                j = self.job(tag + '-write', self.brief('write', course, todo), cl.WRITE_MODEL)
+                j = self.job(tag + '-write', self.brief('write', course, todo) + cl.NO_BROWSER, cl.WRITE_MODEL)
                 if j is None:
                     return False
                 self.fix_once(j, course, tag + '-write')
@@ -451,7 +451,7 @@ class Lane:
                 need = [u for u in units if states.get(u) == 'open']
                 if not need:
                     break
-                j = self.job('%s-read%d' % (tag, r), self.brief('read', course, need), cl.CHECK_MODEL)
+                j = self.job('%s-read%d' % (tag, r), self.brief('read', course, need) + cl.NO_BROWSER, cl.CHECK_MODEL)
                 if j is None:
                     return False
                 self.fix_once(j, course, '%s-read%d' % (tag, r))

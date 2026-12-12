@@ -98,7 +98,7 @@ PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
 GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 SESSIONS = Path.home() / '.codex' / 'sessions'
-SOFT_FLOOR = 2.0      # Lemay: no budget guard, but no job starts while the tightest window has 2% or less left
+SOFT_FLOOR = float(os.environ.get('CURIO_SOFT_FLOOR', '1.0'))   # Lemay: no budget guard; no job starts at or below this % left (2 until Dec 11 23:00 MST, then 1)
 GATE_TIMEOUT = 3 * 3600   # a cold first course gate ran past 30 minutes with three lanes gating at once
 PROBE_FILE = Path.home() / '.codex' / 'curio-probe.txt'   # shared by every lane on the PC
 PROBE_EVERY = 3600    # while every lane waits, one tiny Codex call an hour refreshes rate_limits, so an early or global
@@ -153,6 +153,12 @@ def rooted(text, root=None):
 
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
+NO_BROWSER = """
+
+Note from the runner: do not launch Chrome, chrome-headless-shell, Playwright or any other browser yourself. In this
+sandbox the browser's GPU process is denied, it crashes, and it leaves an error dialog on the PC (Dec 11). To see
+printed pages, run the repo's own print and check scripts (they render outside your sandbox when the runner gates the
+course), or read the HTML and CSS."""
 REVISE = """
 
 Note from the runner (it wins over the job above where they differ): course {course} already holds earlier work (a
@@ -654,6 +660,7 @@ class Lane:
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
+                text += NO_BROWSER
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
