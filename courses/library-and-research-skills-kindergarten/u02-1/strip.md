@@ -1,0 +1,11 @@
+---
+piece: blank
+course: library-and-research-skills-kindergarten
+unit: 2.1
+version: draft 1, not yet taught
+credit: Original words and pictures by Curio Class.
+teacher_note: Keep the row intact. Touch a picture for each action. Put away before checks.
+---
+# Close, tell, no blame
+
+<div style="break-inside:avoid;width:96%;margin:0.08in auto"><svg xmlns="http://www.w3.org/2000/svg" width="600" height="140" viewBox="0 0 600 140" style="width:100%;height:auto;display:block" role="img" aria-label="The screen folds shut. A child tells. A grown-up reassures."><g stroke="#192b36" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="translate(0 0) scale(1) rotate(0 50 50)"><rect x="3" y="3" width="194" height="134" rx="5" fill="white"/><g transform="translate(50 20) scale(1) rotate(0 50 50)"><path d="M11 70V14H89V70" fill="white" stroke-dasharray="5 6"/><path d="M15 32L85 43 90 72H10Z" fill="#dce9ed" /><rect x="5" y="73" width="90" height="11" rx="5" fill="#192b36"/><path d="M39 9V27M32 20L39 28 46 20" fill="none" /></g></g><g transform="translate(200 0) scale(1) rotate(0 50 50)"><rect x="3" y="3" width="194" height="134" rx="5" fill="white"/><g transform="translate(50 20) scale(1) rotate(0 50 50)"><circle cx="38" cy="46" r="20" fill="#f6d28c"/><path d="M18 45 Q19 11 50 27L60 42 36 35 23 46Z" fill="#192b36" /><circle cx="48" cy="47" r="1" fill="#192b36"/><path d="M20 92V82Q35 54 55 79L76 58 M37 85L56 89 79 64" fill="none" /><path d="M62 45L65 32Q44 4 78 5Q100 6 95 25Q92 36 75 34Z" fill="white" /><path d="M76 12V21" fill="none" /><circle cx="76" cy="27" r="1" fill="#192b36"/><path d="M61 50L72 48 M60 55L68 57" fill="none" /></g></g><g transform="translate(400 0) scale(1) rotate(0 50 50)"><rect x="3" y="3" width="194" height="134" rx="5" fill="white"/><g transform="translate(50 20) scale(1) rotate(0 50 50)"><circle cx="52" cy="37" r="23" fill="#f6d28c"/><path d="M27 38 Q22 4 50 9Q80 5 76 38L57 20 Q45 34 27 38Z" fill="#192b36" /><path d="M37 46 Q46 54 51 44 M18 94Q20 61 52 61Q83 61 89 94" fill="#a5d5e2" /><circle cx="39" cy="37" r="1" fill="#192b36"/><circle cx="56" cy="37" r="1" fill="#192b36"/><path d="M30 51 Q-1 28 14 22Q23 18 28 28Q41 14 43 28Q44 37 30 51Z" fill="white" /></g></g></g></svg>

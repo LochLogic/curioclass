@@ -9,3 +9,22 @@ s01-E2,"I wonder, the mitten is red.",,,A,The opening words introduce only a des
 s01-E3,A color swatch labeled ball color.,,,C,No cause for stopping.
 s01-E3,A tray labeled tray.,,,C,Locates the bean without showing anything inside.
 s01-P6-1,That’s nice.,,,D,Gives a reaction alone.
+s02-X7,Starts in the middle of the edge.,,,L,Misses the starting grip even if the page turns.
+s02-X8,Fact book.,,,B,The bell speaks in an invented scene.
+s02-X9,Fork box.,,,D,Some teeth look similar but the marks differ.
+s02-P10-1,Shows only the fact page.,,,H,No second look at the other book when offered both.
+s02-P10-2,Boots with their names alone.,,,I,The story detail does not answer the rain question.
+s02-X10,Points up to the right.,,,M,Reverses the direction of flow.
+s02-E1,Uses leaf when asked for star.,,,A,Fetch comes from the other bin.
+s02-E2,Fact for Suri.,,,B,Mistakes the invented request for information.
+s02-E2,Story for the explanation.,,,J,Treats an illustrated explanation as a tale.
+s02-E3,Chooses the book about singing.,,,C,A wish gives no explanation of the shell’s use.
+s02-E4,A star book in leaf.,,,D,Return does not follow the actual spine.
+s02-E5,"Tell, tell, no blame.",,,E,Leaves out closing.
+s02-E5,"Close, no blame, no blame.",,,F,Leaves out telling.
+s02-E5,"Close, tell, tell.",,,G,Leaves out reassurance.
+s02-E5,"Tell, close, no blame.",,,K,Includes all three in the wrong order.
+s02-X12,Calls for help and gives reassurance with the paper still open.,,,E,Closing omitted.
+s02-X12,Folds and waits alone.,,,F,Telling is the first omission.
+s02-X12,"Folds and tells, then stops.",,,G,Adult response missing.
+s02-X12,"Tells, folds, then reassures.",,,K,All three appear out of order.
