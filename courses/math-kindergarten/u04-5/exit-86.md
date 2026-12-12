@@ -5,11 +5,15 @@ piece: story
 version: draft, not yet taught
 credit: ours
 ---
-# Teacher master, assigned half slips
+# Day 86 exit tickets
 
-Invented for practice. Cut each bordered half slip. Give one assigned form per child, never this full master. Read its single stem from teacher-key-84-86.md. No keys printed. Adult may scribe exactly as directed; record help. No second oral interview after the six heard in groups.
+## Teacher directions
+
+Invented for practice. Cut out one assigned half slip per child along its border. Keep the rest of the page. Show the action for that slip, if any, and read its single prompt from teacher-key-84-86.md. An adult may scribe exactly as directed. Record help. No second oral interview after the six heard in groups.
 
 ## count, sC-X86-count
+
+<!-- item: sC-X86-count -->
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
@@ -20,6 +24,8 @@ Invented for practice. Cut each bordered half slip. Give one assigned form per c
 
 ## compare, sC-X86-compare
 
+<!-- item: sC-X86-compare -->
+
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
 **Exit**
@@ -28,6 +34,8 @@ Invented for practice. Cut each bordered half slip. Give one assigned form per c
 </div>
 
 ## symbol, sC-X86-symbol
+
+<!-- item: sC-X86-symbol -->
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
@@ -40,7 +48,9 @@ Invented for practice. Cut each bordered half slip. Give one assigned form per c
 
 ## move, sC-X86-move
 
-Teacher setup: Adult counts three large paper leaves in a close row, then spreads same pieces and indicates opposite start. Slip has equal-print choices 3, 4, 6. No answer cue.
+<!-- item: sC-X86-move -->
+
+An adult counts three large paper leaves in a close row, spreads the same leaves apart and points to the opposite end as the new start.
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
@@ -51,7 +61,9 @@ Teacher setup: Adult counts three large paper leaves in a close row, then spread
 
 ## next, sC-X86-next
 
-Teacher setup: Adult counts four large paper stars once, adds exactly one. Slip has unlabeled four-dot and five-dot choices, no numeral, tower or equation.
+<!-- item: sC-X86-next -->
+
+An adult counts four large paper stars once, then adds one star.
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
@@ -62,7 +74,11 @@ Teacher setup: Adult counts four large paper stars once, adds exactly one. Slip 
 
 ## stop, sC-X86-stop
 
-Teacher setup: Give nine large disks and blank border. Speak requested six. Child marks each placed piece to retain record, or directs adult movement. No supplied dot record.
+<!-- item: sC-X86-stop -->
+
+The child has nine large disks and a blank border.
+
+Teacher only. Read the prompt aloud. The child marks each placement or directs an adult to move the disks. Keep the marks as the record.
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
@@ -73,7 +89,9 @@ Teacher setup: Give nine large disks and blank border. Speak requested six. Chil
 
 ## fewer, sC-X86-fewer
 
-Teacher setup: Four large circles in wide upper row, seven small circles in compact lower row. No links, totals or supplied correction. New independent fewer selection.
+<!-- item: sC-X86-fewer -->
+
+Teacher only. Leave both rows as printed, without links, totals or a correction.
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 

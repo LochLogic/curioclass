@@ -6,9 +6,13 @@ stretch: 4
 version: draft, not yet taught
 credit: All ours.
 ---
-# Day 83 teacher transfer-card master
+# Day 83 transfer cards
 
-Teacher only. Eight alternative picture cards, A to H. Choose one for each child from earlier written feedback. Print only its page; cut on the solid border and hand over only that card at the child's own turn. Children never receive this whole master. Each assigned card fits one side. Keep these full-size pictures and 18-point stems; read the stem aloud exactly. Do not add a key or a worked answer. With no printer, copy only the assigned card onto paper.
+## Teacher directions
+
+Choose one card per child based on earlier written feedback. Print only that page on one side, or copy it by hand. Keep the pictures at full size and the words at 18 point. Cut along the solid border. Give the child only that card at their turn and read its words aloud exactly. Do not add a key or a worked answer.
+
+## Cards A to H
 
 <style>.transfer-card { border:1px solid black; padding:0.15in; font-size:18pt; line-height:1.35; } .transfer-card svg { width:100%; height:auto; } .transfer-card p { margin:0.35em 0; } h2 { font-size:18pt; }</style>
 
