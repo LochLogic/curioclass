@@ -162,6 +162,14 @@ and tools are beyond 75 percent complete. Course and unit pages are built but hi
 - **Before launch:** the credits and attribution wording, with one full credits list in one place (later.csv L21;
   Lemay asked for a recommendation across the structure), the Front Office banner and noindex (L70), and whether to
   publish a year-at-a-glance page per grade (L18).
+- **Front Office readability, held** (Lemay, 2026-12-12: "lets hold B and C for a while"). Done the same day: the
+  Front Office splits each unit's "What students learn" cell into labelled parts (how it is checked, materials, not in
+  this unit and so on) at build time, ids as chips, nothing rewritten (front_office.learn_parts). Held:
+  - **B. A plain-language summary per unit:** two or three sentences for parents, teachers and leaders, kept in its
+    own file beside the frames with the hash of the frame cell it came from, so a changed frame flags it for a
+    rewrite. About 1,228 short writes (a Codex lane), each checked to say nothing the frame does not.
+  - **C. A plain and planner switch** on the Front Office unit page: plain shows B (or the sorted parts until B
+    exists), planner the frame's own words for curriculum designers.
 
 ## Track 5: Outreach and funding
 
