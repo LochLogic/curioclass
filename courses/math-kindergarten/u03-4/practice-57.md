@@ -18,7 +18,7 @@ Finish the missing edge.
 
 Fix the joining line.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(0 172.5 102.5)"><rect x="125" y="55" width="95" height="95" /></g><g transform="rotate(0 287.5 102.5)"><rect x="240" y="55" width="95" height="95" /></g><rect x="400" y="35" width="180" height="170" stroke-dasharray="7 6" stroke="#777"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(0 172.5 102.5)"><rect x="125" y="55" width="95" height="95" /></g><g transform="rotate(0 287.5 102.5)"><rect x="240" y="55" width="95" height="95" /></g><rect x="400" y="35" width="215" height="170" stroke-dasharray="7 6" stroke="#777"/></g></svg>
 
 </div>
 

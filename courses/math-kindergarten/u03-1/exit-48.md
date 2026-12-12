@@ -6,8 +6,9 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Read the question aloud. Give this marking cue for the same answer. Mark the sides that show your difference.
 ---
-# Day 48
+# Day 48 picture
 
 <div style="font-size:18pt">
 
