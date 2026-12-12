@@ -28,10 +28,10 @@ repair cards,9,9 31 64,teacher folder,group,courses/science-kindergarten/u01-2/c
 fresh case cards,9,9,private folder,student,courses/science-kindergarten/u01-2/cards-day9-fresh.md. Fold between scenes. Return privately on day 9.
 coat hook cards,10,10,teacher folder,room,"courses/science-kindergarten/u02-1/cards-coat-hooks.md; two pictures only, names covered and no child in view; or two invented pictures, said aloud"
 class weather picture chart,10,10 11 12 13 14 17 18 19,classroom wall,room,"the teacher-led two-minute chart that has run since school day 1, one row a day; a gap stays a gap"
-weather squares,10,10 13 14 18 19,envelope,group,courses/science-kindergarten/u02-1/weather-squares.md; scrap-paper squares do as well as bought cards
+weather squares,10,10 13 14,envelope,group,courses/science-kindergarten/u02-1/weather-squares.md; scrap-paper squares do as well as bought cards
 picture graph,10,10 13 14 17 18 19,classroom wall,room,courses/science-kindergarten/u02-1/picture-graph.md
 pattern sheet,10,10 11 12 14 17 32 33 34 35 36 37 38 39 41,classroom wall,room,courses/science-kindergarten/u02-1/pattern-sheet.md; What we have seen again and again
-drawing paper,10,10 11 12 13 14 16 20 21 22 23 24 25 26 32 33 35 36 37 38 39 41 42 43,tray,student,plain sheets for the look sheet and the bench drawing
+drawing paper,10,10 11 12 13 14 15 16 17 20 21 22 23 24 25 26 32 33 35 36 37 38 39 41 42 43,tray,student,plain sheets for the look sheet and the bench drawing
 plan cards,11,11 12,teacher folder,group,courses/science-kindergarten/u02-1/cards-plan-looks.md
 look sheet,11,11 12,paper tray,student,courses/science-kindergarten/u02-1/look-sheet.md
 bench sheet,12,12,paper tray,student,courses/science-kindergarten/u02-1/bench-sheet.md
@@ -154,3 +154,4 @@ day 3 strips,3,7 9,lane folder,group,Save actual empty-box pairs by box and lane
 Spare looks,11,11 12,folder,group,courses/science-kindergarten/u02-1/spare-looks.md. Invented for practice only when dated notes fail.
 soap and towel,12,12,sink,room,One supervised sink for the adult after each visit. Otherwise use notes indoors.
 correction card,19,19 20,folder,student,"Blank contrast strip from caption-strips.md, one remaining need per child."
+sorting pictures,18,18 19,envelope,student,Fresh sets of familiar weather pictures from courses/science-kindergarten/u02-1/weather-squares.md. Independent sorting only. No saved work or score.
