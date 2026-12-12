@@ -529,17 +529,18 @@ class Lane:
         job['resume'] = resume
         return job
 
-    def usage_row(self, step, result, t0, job, new):
-        p = self.dir / 'usage.csv'
-        fresh = not p.exists()
-        with open(p, 'a', encoding='utf-8', newline='') as f:
-            w = csv.writer(f)
-            if fresh:
-                w.writerow(['ended', 'course', 'job', 'kind', 'detail', 'result', 'minutes', 'tokens_in', 'cached_in',
-                            'tokens_out', 'reasoning_out', 'new_gate_lines'])
-            u = job['usage'] if job else [0, 0, 0, 0]
-            w.writerow([now(), step['course'], step['num'], step['kind'], step['detail'], result,
-                        round((time.time() - t0) / 60, 1), *u, new])
+    def usage_row(self, step, result, t0, job, new, sha=''):
+        """One row per job. Dec 12 (cost review): model, effort, commit and pool left are recorded, and a making job
+        that wrote nothing logs ok-nowrite, so pass rates and effort splits need no guessing."""
+        model, effort = WRITE_MODEL if step['kind'] in MAKE_KINDS else CHECK_MODEL
+        if result == 'ok' and step['kind'] in MAKE_KINDS and not sha:
+            result = 'ok-nowrite'
+        usage_csv(self.dir / 'usage.csv', ['ended', 'course', 'job', 'kind', 'detail', 'result', 'minutes', 'tokens_in',
+                                           'cached_in', 'tokens_out', 'reasoning_out', 'new_gate_lines', 'model',
+                                           'effort', 'commit', 'pool_left'],
+                  [now(), step['course'], step['num'], step['kind'], step['detail'], result,
+                   round((time.time() - t0) / 60, 1), *(job['usage'] if job else [0, 0, 0, 0]), new, model, effort,
+                   sha or '', codex_left()[0]])
 
     # ------------------------------------------------------------ lead steps the runner can do
     def lead_step(self, step):
@@ -816,7 +817,7 @@ class Lane:
                                        'restart the lane (the job runs again; it is not marked done).'
                                        % (key, job['last'].strip()[-1500:]))
                     return
-                self.usage_row(step, result, t0, job, newn)
+                self.usage_row(step, result, t0, job, newn, sha)
                 self.log('done %s %s %s: %s%s%s' % (course, step['num'], kind, result,
                                                     ', %d new gate lines left' % newn if newn else '',
                                                     ', commit ' + sha if sha else ''))
@@ -891,6 +892,21 @@ def units_green(course):
                        text=True, encoding='utf-8', errors='replace', timeout=900)
     m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+def usage_csv(p, header, row):
+    """Append a row to a usage file; a file with an older header is set aside as usage-<date>.csv first."""
+    if p.exists():
+        with open(p, encoding='utf-8', newline='') as f:
+            old = next(csv.reader(f), None)
+        if old != header:
+            p.rename(p.with_name('%s-%s.csv' % (p.stem, time.strftime('%Y%m%d-%H%M%S'))))
+    fresh = not p.exists()
+    with open(p, 'a', encoding='utf-8', newline='') as f:
+        w = csv.writer(f)
+        if fresh:
+            w.writerow(header)
+        w.writerow(row)
 
 
 def codex_left():
