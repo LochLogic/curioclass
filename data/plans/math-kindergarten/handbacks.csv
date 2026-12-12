@@ -594,3 +594,5 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s06-P109-2,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
 110,111,s06-P110-2,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
 110,111,s06-P110-3,repair,0,,Return picture feedback in the practice packet. Save observed words separately and leave unheard speech open. No extra repair time.
+116,117,s06-Q116-1,repair,0,,Return the listening note with the existing feedback packet. One voluntary 45-second contribution in Connected work. No additional interview.
+118,119,s06-Q118-1,revision,0,,Return the listening note with the existing feedback packet. One voluntary 45-second contribution in Connected work. No additional interview.
