@@ -126,3 +126,72 @@ The day 19 row of `days.csv` describes X19b as touching what the school does. Se
 ## Evidence and limits
 
 Filtered science ledger lookups found written entries for the unit 1 contact chart, fair test, stopping strips, guess and bump, the unit 2 pattern, counting, question cards and caption routine, the day 20 design cycle, and the day 36 system model and day 38 claim. No return was failed solely because a planned duplicate also exists. The plans name the major science, weather, plant and safety references. This read checked proposed keys against the described pictures, unit evidence and listed sources. It did not open source rows, check original archive readings independently, inspect finished cards, observe actual trials or verify local photographs, local water reports or classroom supplies.
+
+## Fixes applied (2026-12-11)
+
+1. **Rejected.** The current X38b sequence already shows the goose pulling blades between tall and short views. A proximity-only key is absent.
+2. **Rejected.** F1 already records the question before the reveal. F2a retrieves its answer or stays open. F2b separately asks how the dated contrast informs prediction.
+3. **Applied.** Restricted item 6 to a bump mark with chart evidence, including a changed ball beside a stationary parcel. Pulls remain in item 3.
+4. **Applied.** C3 now links the channel and flow to crops and a meal. Keep C1 and C2 picture arguments and hear the route defense.
+5. **Applied.** Kept the unidentified hole separate from the nut-storage sequence, clarified the hook and planned ledger notes, and retained the visible damp soil at the slab.
+6. **Applied.** Made 2b a parallel marked comparison and gave item 6 five nine-second clauses plus 30 seconds to pack. Day 9 samples one full response per panel. Scope fixes the window and asks for one brief why.
+7. **Rejected.** The current section budgets 70 seconds for W3 paper work and five ten-second accounts. F1 and F2 each have a minute. Scope calls for a brief why, with no mandatory 45-second interview. Mirrored these splits in s02.
+8. **Applied.** Preserved individual prepared questions and explanations. Split M2 and M3 across two groups then four on short days, giving every M3 the full 60 seconds.
+9. **Applied.** Redistributed the existing N and C visits around private marks. Funded a prepared reason per code for each child, including five eight-second turns on the short route.
+10. **Partly.** Restored personal angle tests and retests on short day 24 and the six-minute second target on full days. Combined short-period fold remains open. Six minutes plus two to pack and three for the exit exceed ten. Preserve both windows pending a scope decision.
+11. **Applied.** Day 40 uses the dated watering record with two minutes to pack. Day 12 already requires teacher clearance, no sunlit metal, missing marks and washing.
+12. **Applied.** Added dated direct-light histories and a stated requirement for these invented bushes. X35b already shows the sandwich bite and seed meal.
+13. **Applied.** Show both uncovered pots together with prior histories. N2a asks specifically about growing conditions. N2b uses the new growth.
+14. **Rejected.** X37a already asks about upstream storage before the kitchen and shows the pipe. Only the expressed house-supplies-itself belief earns F.
+15. **Applied.** Kept the existing distinction between absent resources and missing lines. Day 37 reviews the two fish links and the air swirl with deer and grass.
+16. **Applied.** Replaced a paving choice with two labeled footprints covering one and three of five flowers. Star leaves four against two. Ask for the evidence separately and leave future visits open.
+17. **Applied.** Replaced A and D captions with neutral checks for the need and possible contact. Trace the observed outcome. Blanks stay unclassified.
+18. **Applied.** Retained the equal observed spans in the rug comparison and made leftover squares explicit, including the late-start tie. Keep assessment rows sealed.
+19. **Rejected.** Day 17 already closes the coat question from both looks and monthly counts and links radar to a changed recess plan in the five-minute revision.
+20. **Applied.** Kept original nest art, added the named dam reference and raised-water detail to the day 38 sketch and specified equivalent fallback evidence on day 39.
+21. **Rejected.** Day 12 already uses the same teacher and patch, a prior completed pair for morning-only classes and separate exposure marks. Missing warmth stays blank.
+22. **Applied.** Added visible drinking at the tap and use of a built nest. Keep meal actions and water at the lodge distinct from unconfirmed use.
+23. **Applied.** Day 20 now requires a question linking the observed miss to the intended end before a fix. A hit drawing alone cannot show asking.
+24. **Applied.** N4b now uses the restored tags to explain how the new place supplies different meals. No extra interview or change to the model day.
+25. **Applied.** Replaced the day 12 yes/no map with a correction from both marks. Used assigned starts, reply checks and calendar fragments before independent questions. X17a requires a dated detail.
+26. **Rejected.** Waiting groups already sort familiar cards. Both earlier sets stay sealed through observation on day 43 and arguments return on day 44. Removed a stray short-route revision reference in s04.
+27. **Applied.** Aligned field 7 with field 5. Day 41 returns the unscored exit, day 43 needs and models, day 44 arguments.
+28. **Applied.** Kept missed W work separate from F and the last exit outside earlier captions. Added day 20 retrieval cards and two parallel correction minutes including H.
+29. **Applied.** Clarified the new pair for day 11 and named the retained July 15 sheet. A already has five funded minutes on both days, now split into comparison, revision and recording.
+30. **Applied.** Reserved one minute on day 39 for liking versus slab evidence. Keep chips sealed for X39, then use the returned paper on day 40.
+31. **Applied.** Named the surviving tickets, receiving parts, parallel cards and minutes at the folds. No returns for absent tickets. The separate combined day 24 teaching conflict is finding 10.
+32. **Applied.** Kept M2's separate cues, separated human placement from links and split the C3 channel, flow and food marks under their existing items.
+33. **Applied.** X39a identifies the changed trunk. X39b supports the shelter claim from the eggs and cavity. X38a already uses a light boundary after a split partner claim.
+34. **Applied.** Built the plan from loose time and place pieces and taught both feel symbols separately from sky symbols. Kept the branching plan and opposite pairs unseen.
+35. **Applied.** Added duplicate detection to loose-square practice. Current X13 already withholds the mixed strip and X14a tracks teacher counts. X14c marks unmatched squares.
+36. **Applied.** Added a fresh multiple-eater search. Retained the mixed water search, documented meals and separate practice sorts.
+37. **Applied.** Kept individual paper evidence. Sample two full paired turns at exit and record six during longer work or observations. Leave unheard explanations open.
+38. **Applied.** Preserved individual delivery and argument marks beside revisions. N4b now requests a place-based explanation using the meal tags.
+39. **Applied.** Named the shaded bench patch with two cool readings and the dated plant photo fallback before invented work. Preserve uniform results and gaps.
+40. **Applied.** Added a credited full July 2023 single-category fallback with equal-span key and post-W review months. Specified local packet contents, caption fallback and the Colorado-only limit if local evidence is absent.
+41. **Applied.** Removed points and totals from units 1, 3 and 4. Retained separate component judgments, support and missing-observation records.
+42. **Applied.** Moved the rotating six to practice. Sample one full reply in each partner round and return unresolved responses with the paper.
+43. **Applied.** Used 13 lane minutes and four teaching minutes. Each 370-second half includes a full repeat of the first unclear pair and a ten-second swap. Forty seconds remain for staging.
+44. **Applied.** Moved table labels into day 36 building and day 39 dictation into the nine-minute block. Day 37 already has concurrent pairs and one class revision.
+45. **Applied.** Asked directly about the second start with three named symbols. Added the cup and observed short stop to the covered-build panel.
+46. **Applied.** Added level, lagging, straight and wrong-way alternatives plus a separate available-material mark.
+47. **Applied.** P1c now retrieves the answer to the recorded question, including a supply answer. P2a keeps the bay goal. Unanswered retrieval stays open.
+48. **Applied.** Short days collect X24a then X24b. X25a and X25b get private marks before paired questions with two sampled turns.
+49. **Rejected.** Current register instructions already require the expressed belief, including water denial, equal loss or only humans changing places. An unexplained mark is unclassified.
+50. **Applied.** Kept separate minutes for F1 and F2. Counted the 15 simultaneous question pairs on day 17 with two 45-second turns.
+51. **Applied.** Used equal-size hand symbols with spoken effort labels. The farther wagon stop supplies the evidence.
+52. **Applied.** Required marks on the unchanged pucks, information-bearing pair and contrary date. Replaced off-period distractors and retained the contact mark.
+53. **Applied.** Preserved the existing individual Shape lines, added separate cues and shapes for placement and channel links and made archive credit explicit. Denver dates are real.
+54. **Applied.** Moved the canonical N keys and shapes to 4.3. Section 4.1 teaches the patterns. W already belongs to 2.2.
+55. **Applied.** Named day 36 for the system chart, day 38 for the claim strip and day 20 for the problem.
+56. **Rejected.** Current J, K, L and M additions cover the stated beliefs with contrasts and timed returns. Unsupported choices and bare W3 reversals remain unclassified.
+57. **Applied.** Kept the existing observation-based plant branch and explicitly labeled the original swallow drawing invented on paper and aloud.
+58. **Applied.** Separated the destination picture from the dry-floor route. Children transfer the endpoint and follow the path.
+59. **Applied.** Replaced shorthand with written-day references in the practice returns and named the receiving Review and Return and repair parts.
+60. **Applied.** Changed both P2 samples to US spelling.
+
+### For the lead
+
+- Unit plan, A10. The day 26 fold into a 20-minute day 24 needs a timing decision against scope lines 152, 154 and 166. No extra block or replacement demonstration assumed.
+- Day data. Keep the reason with X19b, the question with X20 and the dated correction with X12. The plan fixes preserve the goals. Match the data to these prompts before day production.
+- No brief or template fault identified.
