@@ -12,11 +12,11 @@ Keep this key private. Read each question aloud from its original picture master
 
 ## s06-X104
 
-Show how many bells are here.
+Mark your count of the bells.
 
 Answer: 13; thirteen unique visit marks.
 
-Look for: Each bell once; total 13 or dictated thirteen. | Stimulus: courses/math-kindergarten/u06-1/exit-104.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independent fixed-picture tracking and total.
+Look for: One visit per bell and a total of 13. Accept a link to the mixed bank or a dictated total. Track visits and total separately. | Stimulus: courses/math-kindergarten/u06-1/exit-104.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independent fixed-picture tracking and total.
 
 Shown: Thirteen ticks and 13. | Not yet seen: Twelve after visible omission.
 
@@ -28,7 +28,7 @@ Show a count that goes once around these stickers.
 
 Answer: 15; fifteen unique visits, stop before returning to flag.
 
-Look for: Unique visits and circular stopping point; total alone does not prove tracking. | Stimulus: courses/math-kindergarten/u06-1/exit-105.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently generate circular visit record.
+Look for: Start at the flag and mark each sticker once in either direction. No written numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-105.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate circular visit record.
 
 Shown: Fifteen visits, stopping before first. | Not yet seen: Sixteen after revisiting flagged sticker.
 
@@ -36,11 +36,11 @@ Shown: Fifteen visits, stopping before first. | Not yet seen: Sixteen after revi
 
 ## s06-X106a
 
-Show the counts starting at either end.
+Count leaves both ways.
 
-Answer: 18 from either end; two distinguishable visit traces.
+Answer: 18 each way, with two complete visit traces and both totals.
 
-Look for: Tick above for one pass, below for other; each leaf once each way. | Stimulus: leaf panel and two answer spots only from courses/math-kindergarten/u06-1/exit-106.md, on a half slip. Read aloud. Eight-minute slot shared with student Exit box: launch 1; simultaneous paper 2; three 45-second samples per item 4.5; collect 0.5. | Shape: Independently compare two complete paper counting routes.
+Look for: Trace the leaves once in each direction. Look for 18 above and 18 below with a bank link or dictated total per pass. Record visits separately from totals. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Record a count in both directions with a total for each route.
 
 Shown: 18 both ends with complete traces. | Not yet seen: 17 after observed omission on one pass.
 
@@ -48,11 +48,11 @@ Shown: 18 both ends with complete traces. | Not yet seen: 17 after observed omis
 
 ## s06-X106b
 
-Start at seven and count through eleven.
+Count from seven through eleven.
 
 Answer: Seven, eight, nine, ten, eleven; five paper marks.
 
-Look for: Hear the supplied start and ordered continuation. Every child makes five paper marks; marks alone do not establish unheard words. The second panel shares one half slip with s06-X106a. Hear three children per ask, six total; return the slip day 107. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Eight-minute exit: launch 1, paper and six 45-second turns 6, collect 1. | Shape: Independently continue a supplied oral start with a paper trace.
+Look for: Hear the supplied start and ordered continuation. Every child makes five paper marks; marks alone do not establish unheard words. The second panel shares one half slip with s06-X106a. Hear three children per ask, six total; return the slip day 107. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently continue a supplied oral start with a paper trace.
 
 Shown: Seven through eleven, five marks. | Not yet seen: Starts at one.
 
@@ -64,12 +64,11 @@ Explain what happens to the number when these buttons move.
 
 Answer: Same fifteen buttons moved; none entered or left.
 
-Look for: Drawn links, dictated or spoken reason recorded on paper. Quantity stays fifteen. | Stimulus: courses/math-kindergarten/u06-1/exit-107.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently explain linked before-and-after quantity pictures.
+Look for: Accept complete one-to-one links or another explanation showing the same fifteen with nothing added or lost. No numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-107.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Explain the move by making links between two views.
 
 Shown: Only spaces changed; all fifteen match. | Not yet seen: More because wider.
 
 - More buttons because line is wider. (I): Use letter only when observed method supports it; otherwise descriptive note.
-
 
 Teacher answer diagram: the fifteen lines match the same fifteen buttons before and after moving. Children make their own links on the exit ticket.
 
@@ -85,7 +84,7 @@ Look for: Supported practice, not final evidence. Correct only the missing/incor
 
 Shown: 12; add visit to the one unticked square. | Not yet seen: Leaves the partial record mathematically incomplete.
 
-- Eleven visits; one square remains unmarked. (A): Match the observed method to this letter; otherwise record what happened.
+- Skips the unticked square on the return pass. (A): Code only an observed omission.
 
 ## s06-K104
 
@@ -107,8 +106,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 2 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G104-2
@@ -118,8 +115,6 @@ Rin removes 1 square from 4 squares. How many remain?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -131,8 +126,6 @@ Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G104-4
@@ -143,8 +136,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 5 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-P105
@@ -153,7 +144,7 @@ Repair the repeated visit on this supplied route.
 
 Answer: 12; cross out repeated visit at marked start.
 
-Look for: Supported practice, not final evidence. Correct only the missing/incorrect part, never generate a complete independent record. Partners alternate handler/checker; return marked page next day. | Shape: Complete or correct a supplied partial record.
+Look for: Keep one visit at the flag. Cross out the second tick there. Retain one visit at every other square.
 
 Shown: 12; cross out repeated visit at marked start. | Not yet seen: Leaves the partial record mathematically incomplete.
 
@@ -179,8 +170,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 2 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G105-2
@@ -190,8 +179,6 @@ Rin has 4 squares and takes away 1. How many are left?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -203,8 +190,6 @@ Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G105-4
@@ -215,8 +200,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 5 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-P106
@@ -225,7 +208,7 @@ Check this supplied count-out record.
 
 Answer: 12 selected from fourteen; two remain outside.
 
-Look for: Supported practice, not final evidence. Correct only the missing/incorrect part, never generate a complete independent record. Partners alternate handler/checker; return marked page next day. | Shape: Complete or correct a supplied partial record.
+Look for: The enclosure selects all fourteen. Keep any twelve by releasing two. The two outside are a check, not another question.
 
 Shown: 12 selected from fourteen; two remain outside. | Not yet seen: Leaves the partial record mathematically incomplete.
 
@@ -251,8 +234,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 2 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G106-2
@@ -262,8 +243,6 @@ After Rin takes 1 square from 4 squares, how many stay?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -275,8 +254,6 @@ Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G106-4
@@ -286,8 +263,6 @@ After Rin removes 2 squares from 5 squares, how many are left?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 5 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -323,8 +298,6 @@ Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 2 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G107-2
@@ -334,8 +307,6 @@ Rin begins with 4 squares and removes 1 square. How many now?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 4 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -347,8 +318,6 @@ Answer: 4
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
 
-
-
 - 1 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
 ## s06-G107-4
@@ -358,8 +327,6 @@ Rin begins with 5 squares and removes 2 squares. How many now?
 Answer: 3
 
 Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
-
-
 
 - 5 (x): Retains starting quantity without carrying out join/removal; immediate square-action feedback. Arithmetic review, outside unit 6 counting register.
 
@@ -373,7 +340,7 @@ Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center
 
 Shown: 3 and 5 with all eight assigned once. | Not yet seen: Only seven buttons assigned.
 
-- Only seven buttons assigned. (A): Observed omission; unit 5 response A.
+- Only seven buttons assigned. (A): Use unit 5 error A only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 
 ## s06-U5-105-B
 
@@ -381,11 +348,11 @@ Record a different pair for these seven stickers.
 
 Answer: Different from one/six; two/five works.
 
-Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Seven stickers assigned once to a pair different from 1/6; accept a genuinely different unordered pair, not 6/1 alone.
+Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Seven stickers assigned once to a pair different from 1/6; accept a genuinely different unordered pair, not 6/1 alone. | Any two parts totaling seven except the original pair in either order. Zero is allowed.
 
 Shown: 2 and 5. | Not yet seen: Repeats 1 and 6.
 
-- Repeats 1 and 6. (x): Unit 5 response B; unit 5 letter B describes this gap. x means outside unit 6 register.
+- Repeats 1 and 6. (B): Use unit 5 error B only on this unscored unit 5 transfer. A reversal of the original pair is still the same pair.
 
 ## s06-U5-105-C
 
@@ -393,11 +360,11 @@ Match this picture to both equations.
 
 Answer: 3 + 4 = 7 and 7 = 3 + 4 both match seven dots.
 
-Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Link all seven dots as parts three and four to both 3 + 4 = 7 and 7 = 3 + 4.
+Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Link all seven dots as parts three and four to both 3 + 4 = 7 and 7 = 3 + 4. | Connect each part and the whole to the corresponding numbers in both orders.
 
 Shown: Both equalities linked to the seven-dot whole and matching parts. | Not yet seen: Rejects 7 = 3 + 4 because total is first.
 
-- Rejects 7 = 3 + 4 because total is first. (x): Unit 5 response C; unit 5 letter C describes this gap. x means outside unit 6 register.
+- Rejects 7 = 3 + 4 because total is first. (C): Use unit 5 error C only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 
 ## s06-U5-105-D
 
@@ -405,11 +372,11 @@ Show what the occupied frame needs to make ten.
 
 Answer: Eight more beside two given.
 
-Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Use the occupied left ten-frame: retain two occupants and show eight further ones, total ten. The right empty frame is unused.
+Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Keep the two occupied places and fill all eight empty places.
 
 Shown: Eight added marks beside the two occupied places. | Not yet seen: Adds two rather than eight.
 
-- Adds two rather than eight. (x): Unit 5 response D; unit 5 letter D describes this gap. x means outside unit 6 register.
+- Adds two rather than eight. (D): Use unit 5 error D only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 
 ## s06-U5-105-E
 
@@ -417,11 +384,11 @@ Show how many frame places are empty.
 
 Answer: Three empty places; count empty places beginning at one.
 
-Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | In the occupied left ten-frame, indicate the three empty places; ignore the unused right frame.
+Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center minutes. Compare earlier product revised day 104; rejudge earlier component after class only. Letter belongs to unit 5 register. | Shape: Fresh targeted response after earlier written feedback. | Indicate three empty places in the single frame.
 
 Shown: Three empty places, counted one, two, three. | Not yet seen: Counts empty places zero, one, two and says two.
 
-- Counts empty places zero, one, two and says two. (x): Unit 5 response E; unit 5 letter E describes this gap. x means outside unit 6 register.
+- Counts empty places zero, one, two and says two. (E): Use unit 5 error E only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 
 ## s06-U5-105-F
 
@@ -433,7 +400,7 @@ Look for: Assign first recorded unit 5 gap only. Unscored transfer in ten center
 
 Shown: 3 and 3; no shared disk. | Not yet seen: Copies overlapping 3 and 4 with one disk assigned twice.
 
-- Copies overlapping 3 and 4 with one disk assigned twice. (x): Unit 5 response F; unit 5 letter F describes this gap. x means outside unit 6 register.
+- Copies overlapping 3 and 4 with one disk assigned twice. (F): Use unit 5 error F only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 
 ## s06-R104-1
 

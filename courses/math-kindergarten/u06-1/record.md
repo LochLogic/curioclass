@@ -15,7 +15,7 @@ All thirty submit paper each teaching day. Exit roster rotates six: 1-6 on days 
 
 The teen naming ask requests only the usual name; its two-part record comes from day 116 paper. Q114 uses five centers minutes and six 45-second observations on day 114, replacing ordinary practice turns.
 
-Each combined final conference is four separate 45-second asks, three minutes per child. Eight/eight/eight/six children use 24/24/24/18 minutes inside 28-minute centers. No secure domain is repeated. Paper is 16 minutes on day 115, 16 on day 116, eight on day 117. Reserve after-class written feedback time: 60, 60, 30, 30 teacher minutes on days 115-118. Revision takes five next-day work minutes, then ten on day 119 before closeout. Unfinished evidence is not inferred from a peer.
+Each combined final conference is four separate 45-second asks, three minutes per child. Eight/eight/eight/six children use 24/24/24/18 minutes inside 28-minute centers. No secure domain is repeated. Paper is 16 minutes on day 115, 16 on day 116, eight on day 117. Reserve after-class written feedback time: 60, 60, 30, 30 teacher minutes on days 115-118. Give five minutes in Connected work on days 116 to 118 and ten in Feedback revision on day 119. Give each child private feedback only after the spoken responses linked to that paper. Keep papers out of view of other children through the last conference. Unfinished evidence is not inferred from a peer.
 
 | Roster | Name | Assigned conference | Heard exit date/component | Access | Pending follow-up |
 |---|---|---|---|---|---|
@@ -49,6 +49,16 @@ Each combined final conference is four separate 45-second asks, three minutes pe
 | 28 | __________________ | 118 | __________________ | __________ | __________ |
 | 29 | __________________ | 118 | __________________ | __________ | __________ |
 | 30 | __________________ | 118 | __________________ | __________ | __________ |
+
+## Model observations
+
+Copy one row per child heard. On day 109 hear children 1 to 6 during model work. On day 110 hear 7 to 12. Keep these observations apart from the exit and conference.
+
+| Child heard | Date | Model shown | Words or signs | Help | Follow-up |
+|---|---|---|---|---|---|
+| | | | | | |
+
+Write the actual conference words in the space below the endpoint boxes on each private conference sheet. Mark a missed visit once. For each numeral, enter quantity and formation separately in that order. Record help beside the component that needed it.
 
 ## Copy for each child
 
@@ -127,6 +137,6 @@ Name: __________________
 | 116 / s06-X116 | | | | 117 | |
 | 117 / s06-X117a | | | | 118 | |
 | 117 / s06-X117b | | | | 118 | |
-| 118 / s06-X118 | | | | 119 | |
+| 118 / s06-X118, feedback only | | | | 119 | |
 
 Closeout day 119 reviews earlier revised work only, F1 three/F2 three/F3 three/F4 one teacher minute. Keep unresolved components pending. New day 119 work gets feedback, day 120 revision, day 121 judgment. Days 120/121 each reserve ten response-center minutes for first unmet components; retain secure evidence. Do not promise all needs can be resolved there.
