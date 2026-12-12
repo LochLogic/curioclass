@@ -5,7 +5,7 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Section 1.4 opener: choosing a toy and saying why
+# Section 1.4 opener: showing a toy preference
 
 ## What the section does
 
@@ -18,9 +18,9 @@ Each day is 120 minutes in two blocks of 60. The topic block holds a short rerea
 ## The ideas, at an adult's level
 
 - **A statement tells; an opinion says what you prefer.** "This is a top" names a toy. "My favorite classroom toy is the top" gives a preference. Both are good sentences; only the second is an opinion.
-- **A reason is welcome but never required.** An arrow or a drawn reason is a bonus.
+- **A reason is welcome but never required.** A child may add a reason. It earns no extra mark.
 - **Scoring uses two marks.** The topic (a named toy) and the preference (favorite or prefer) are scored separately. Spelling is not scored.
-- **A toy teaches a reader something.** An information drawing shows how a toy moves and names it, with one fact.
+- **A drawing can teach a reader something.** An information drawing shows how a toy moves and names it, with one fact.
 - **A "no" to a toy is respected.** A child may choose any toy on the shelf or pass.
 - **Feel the beats.** Tap a toy name on your hand: two beats are not two sounds.
 
@@ -34,8 +34,16 @@ A puppet voices every wrong example. Never ask a child about toys at home.
 
 ## Supplies
 
-An opinion chart with a toy picture for each choice, sentence strips, the exit cards, the retry card, toy picture cards, riddle strips, crayons, the h and p cards, the sound-spelling map and the record sheet.
+Pip’s chart with a cart and a space for a block, sentence strips, the exit cards, the retry card, toy picture cards, riddle strips, crayons, the h and p cards, the sound-spelling map and the record sheet.
 
 ## A room with nothing
 
 Draw the chart on scrap paper. Tear a strip of paper for each child's sentence. Use two real toys from the room and say the riddles from memory.
+
+## One sheet over three days
+
+Let Pip do the choosing on the chart. Cover it before individual work. Give each child one two-sided toy sheet on day 16. The front explains a movement and stays in the folder unscored. The back shows the child’s preference. Ask “Which classroom toy do you prefer?” Accept a mark, drawing, dictation or writing. Record up to 14 dictations in the 12 minutes before the exit, then finish in table visits. After class give each back a short written comment and an eye or heart cue. Allow one minute each.
+
+Read the comments by cue on day 17. Allow eight minutes to revise, with extra dictation during Share and tidy or rotations. Listen to the talk separately in six groups of five. After class on day 18 use only the revised back. Allow a minute per child. Mark the toy and the preference separately. Return private notes on day 19. Keep this record for day 33.
+
+Read each exit cue aloud. On day 16 hear six private turns, 45 seconds each. On days 15 and 19 a child can dictate instead of marking. Use the first five minutes of each table visit for any remaining dictations. Never ask for a sentence after a clear mark.
