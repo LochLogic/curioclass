@@ -2216,3 +2216,5 @@ s06-P106-3,Leaves one outside and stops at nineteen.,,,x,Use the letter only for
 s06-P109-2,One square counts as all ten,,,F,Use F only for an explicit substitution of one object for ten.
 s06-P110-2,Points to one square and says it replaces ten,,,F,Use F only when one square explicitly replaces ten.
 s06-P110-3,Calls the correct twelve model twenty,,,G,Use G when a tens name is given to a correctly represented teen.
+s06-Q116-1,Says one dot alone stands for all ten.,,,F,Only if the child replaces ten separate ones with a single object.
+s06-Q118-1,Indicates all ten marks in the full frame as the further part.,,,x,Trace the two parts separately. Do not infer that a single object replaced ten.
