@@ -16,20 +16,20 @@ Show the count from ten for this picture.
 
 Answer: Ten, eleven, twelve, thirteen; three further dots ticked, total 13.
 
-Look for: Bracket holds ten separate dots. Supplied ten starts oral sequence, not addition algorithm. Count-all remains valid for quantity; start judged separately. | Stimulus: courses/math-kindergarten/u06-4/exit-116.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently combine supplied start with fresh ten-and-more picture.
+Look for: Bracket holds ten separate dots. Supplied ten starts oral sequence, not addition algorithm. Count-all remains valid for quantity; start judged separately. | Stimulus: courses/math-kindergarten/u06-4/exit-116.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently combine supplied start with fresh ten-and-more picture.
 
-Shown: Starts ten, ticks three, says thirteen. | Not yet seen: Starts one despite supplied ten.
+Shown: Starts at ten, marks the three further dots and gives 13. | Not yet seen: Restarts at one instead of the supplied start (H).
 
-- One, two, three instead of starting at ten. (H): Use letter only when observed method supports it; otherwise descriptive note.
+- One, two, three instead of starting at ten. (H): Only when restarting the requested sequence. Counting all to check a total is valid.
 - One dot called ten, three dots called further. (F): Only if explanation replaces ten visible ones with one object.
 
 ## s06-X117a
 
-How many hooks are in this picture?
+How many hooks?
 
 Answer: 9; nine unique marks and total.
 
-Look for: Nine scattered hooks, each counted once, with paper visit marks and total. Shares one half slip with the window-array panel. Hear three children per ask, six total. Return both panels day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Eight-minute exit: launch 1, paper and six 45-second turns 6, collect 1. | Shape: Independently track the fresh scattered hook picture on the first panel of a mixed-layout record.
+Look for: Nine scattered hooks, each counted once, with paper visit marks and total. Shares one half slip with the window-array panel. Hear three children per ask, six total. Return both panels day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track a scatter across a fold and give the whole count.
 
 Shown: Nine marked, total 9. | Not yet seen: Eight after observed omission.
 
@@ -37,11 +37,11 @@ Shown: Nine marked, total 9. | Not yet seen: Eight after observed omission.
 
 ## s06-X117b
 
-How many windows are in this array?
+How many windows?
 
 Answer: 20; twenty unique marks and total.
 
-Look for: Four rows of five windows, each counted once, with paper visit marks and total. Shares one half slip with the scattered hooks panel. Hear three children per ask, six total; return the slip day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Eight-minute exit: launch 1, paper and six 45-second turns 6, collect 1. | Shape: Independently count the fresh window array on the second panel of a mixed-layout record.
+Look for: Four rows of five windows, each counted once, with paper visit marks and total. Shares one half slip with the scattered hooks panel. Hear three children per ask, six total; return the slip day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track one array across two shutters and give the whole count.
 
 Shown: Twenty marked, total 20. | Not yet seen: Nineteen after observed omission.
 
@@ -49,251 +49,251 @@ Shown: Twenty marked, total 20. | Not yet seen: Nineteen after observed omission
 
 ## s06-X118
 
-Make this page show eighteen as ten ones and further ones.
+Make a labeled page showing eighteen as ten ones and more.
 
 Answer: Ten separate marks and eight further; 18 or dictated label.
 
-Look for: Complete blank final book page; structure, not art. Unscored application with descriptive feedback. | Stimulus: courses/math-kindergarten/u06-4/exit-118.md. Read aloud. Eight minutes: launch 1; simultaneous paper 2; six 45-second samples 4.5; collect 0.5. Two panels: three heard per panel. | Shape: Independently generate whole blank teen-number book page.
+Look for: One labeled book page. Accept a dictated 18. Give descriptive feedback on both groups, with no score for the book or its artwork. | Stimulus: courses/math-kindergarten/u06-4/exit-118.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate whole blank teen-number book page.
 
-Shown: Ten/eight marks, label 18. | Not yet seen: One large mark plus eight said to replace eighteen.
+Shown: Ten marks together and eight more, labeled 18. | Not yet seen: One mark stands for ten beside eight further marks (F).
 
-- One large mark plus eight called eighteen. (F): Use letter only when observed method supports it; otherwise descriptive note.
+- One large mark plus eight called eighteen. (F): Use F only when a single mark replaces the ten individual ones.
 
 ## s06-F1-07
 
-Label this collection with its number.
+A. Label this collection with its number.
 
 Answer: 7
 
-Look for: Panel A, fresh tile collection. Independent numeral 7 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel A, fresh tile collection. Independent numeral 7 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 7 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 7 for the collection. | Not yet seen: Writes 6 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 6 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-02
 
-Label this collection with its number.
+B. Label this collection with its number.
 
 Answer: 2
 
-Look for: Panel B, fresh tile collection. Independent numeral 2 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel B, fresh tile collection. Independent numeral 2 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 2 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 2 for the collection. | Not yet seen: Writes 1 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 1 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-10
 
-Label this collection with its number.
+C. Label this collection with its number.
 
 Answer: 10
 
-Look for: Panel C, fresh tile collection. Independent numeral 10 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel C, fresh tile collection. Independent numeral 10 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 10 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 10 for the collection. | Not yet seen: Writes 9 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 9 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-04
 
-Label this collection with its number.
+D. Label this collection with its number.
 
 Answer: 4
 
-Look for: Panel D, fresh tile collection. Independent numeral 4 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel D, fresh tile collection. Independent numeral 4 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 4 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 4 for the collection. | Not yet seen: Writes 3 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 3 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-01
 
-Label this collection with its number.
+E. Label this collection with its number.
 
 Answer: 1
 
-Look for: Panel E, fresh tile collection. Independent numeral 1 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel E, fresh tile collection. Independent numeral 1 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 1 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 1 for the collection. | Not yet seen: Writes 0 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 0 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-09
 
-Label this collection with its number.
+F. Label this collection with its number.
 
 Answer: 9
 
-Look for: Panel F, fresh tile collection. Independent numeral 9 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel F, fresh tile collection. Independent numeral 9 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 9 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 9 for the collection. | Not yet seen: Writes 8 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 8 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-03
 
-Label this collection with its number.
+G. Label this collection with its number.
 
 Answer: 3
 
-Look for: Panel G, fresh tile collection. Independent numeral 3 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel G, fresh tile collection. Independent numeral 3 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 3 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 3 for the collection. | Not yet seen: Writes 2 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 2 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-08
 
-Label this collection with its number.
+H. Label this collection with its number.
 
 Answer: 8
 
-Look for: Panel H, fresh tile collection. Independent numeral 8 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel H, fresh tile collection. Independent numeral 8 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 8 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 8 for the collection. | Not yet seen: Writes 7 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 7 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-05
 
-Label this collection with its number.
+I. Label this collection with its number.
 
 Answer: 5
 
-Look for: Panel I, fresh tile collection. Independent numeral 5 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel I, fresh tile collection. Independent numeral 5 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 5 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 5 for the collection. | Not yet seen: Writes 4 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 4 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F1-06
 
-Label this collection with its number.
+J. Label this collection with its number.
 
 Answer: 6
 
-Look for: Panel J, fresh tile collection. Independent numeral 6 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty.
+Look for: Panel J, fresh tile collection. Independent numeral 6 matches count. Dictation does not establish formation. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently label fresh arranged quantities; sheets cover zero through twenty. | Record formation separately from quantity. Do not count a missed tile again as a writing error.
 
-Shown: 6 written beside collection. | Not yet seen: Numeral not matching collection.
+Shown: Writes 6 for the collection. | Not yet seen: Writes 5 after visibly missing a tile (A).
 
-- Numeral not matching collection. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- 5 after visibly skipping a tile. (A): Use only for observed omission. Record quantity and numeral formation separately.
 
 ## s06-F3-split-14
 
-Record this number as ten ones and further ones.
+A. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 4 further; total 14. Drawing suffices; equation alternative 14 = 10 + 4.
+Answer: A labeled drawing of ten and 4 more, whole 14, or 14 = 10 + 4. Accept either side and addend order.
 
-Look for: Panel A. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel A. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/4 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 4 called 14. (F): Explanation confirms one replaces ten.
+- One object plus 4 called 14. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-19
 
-Record this number as ten ones and further ones.
+B. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 9 further; total 19. Drawing suffices; equation alternative 19 = 10 + 9.
+Answer: A labeled drawing of ten and 9 more, whole 19, or 19 = 10 + 9. Accept either side and addend order.
 
-Look for: Panel B. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel B. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/9 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 9 called 19. (F): Explanation confirms one replaces ten.
+- One object plus 9 called 19. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-12
 
-Record this number as ten ones and further ones.
+C. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 2 further; total 12. Drawing suffices; equation alternative 12 = 10 + 2.
+Answer: A labeled drawing of ten and 2 more, whole 12, or 12 = 10 + 2. Accept either side and addend order.
 
-Look for: Panel C. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel C. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/2 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 2 called 12. (F): Explanation confirms one replaces ten.
+- One object plus 2 called 12. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-16
 
-Record this number as ten ones and further ones.
+D. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 6 further; total 16. Drawing suffices; equation alternative 16 = 10 + 6.
+Answer: A labeled drawing of ten and 6 more, whole 16, or 16 = 10 + 6. Accept either side and addend order.
 
-Look for: Panel D. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel D. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/6 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 6 called 16. (F): Explanation confirms one replaces ten.
+- One object plus 6 called 16. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-11
 
-Record this number as ten ones and further ones.
+E. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 1 further; total 11. Drawing suffices; equation alternative 11 = 10 + 1.
+Answer: A labeled drawing of ten and 1 more, whole 11, or 11 = 10 + 1. Accept either side and addend order.
 
-Look for: Panel E. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel E. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/1 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 1 called 11. (F): Explanation confirms one replaces ten.
+- One object plus 1 called 11. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-18
 
-Record this number as ten ones and further ones.
+F. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 8 further; total 18. Drawing suffices; equation alternative 18 = 10 + 8.
+Answer: A labeled drawing of ten and 8 more, whole 18, or 18 = 10 + 8. Accept either side and addend order.
 
-Look for: Panel F. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel F. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/8 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 8 called 18. (F): Explanation confirms one replaces ten.
+- One object plus 8 called 18. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-15
 
-Record this number as ten ones and further ones.
+G. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 5 further; total 15. Drawing suffices; equation alternative 15 = 10 + 5.
+Answer: A labeled drawing of ten and 5 more, whole 15, or 15 = 10 + 5. Accept either side and addend order.
 
-Look for: Panel G. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel G. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/5 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 5 called 15. (F): Explanation confirms one replaces ten.
+- One object plus 5 called 15. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-17
 
-Record this number as ten ones and further ones.
+H. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 7 further; total 17. Drawing suffices; equation alternative 17 = 10 + 7.
+Answer: A labeled drawing of ten and 7 more, whole 17, or 17 = 10 + 7. Accept either side and addend order.
 
-Look for: Panel H. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel H. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/7 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 7 called 17. (F): Explanation confirms one replaces ten.
+- One object plus 7 called 17. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F3-split-13
 
-Record this number as ten ones and further ones.
+I. Record this number as ten ones and further ones.
 
-Answer: Ten individual ones and 3 further; total 13. Drawing suffices; equation alternative 13 = 10 + 3.
+Answer: A labeled drawing of ten and 3 more, whole 13, or 13 = 10 + 3. Accept either side and addend order.
 
-Look for: Panel I. Group ten of fresh unpartitioned collection; record both parts. All ones visible. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
+Look for: Panel I. Group and label the printed collection or draw the split with a whole label. An equation alone also suffices. Accept a directed label. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently decompose fresh picture into recorded split.
 
 Shown: Ten/3 with matching record. | Not yet seen: One object said to replace ten.
 
-- One object plus 3 called 13. (F): Explanation confirms one replaces ten.
+- One object plus 3 called 13. (F): Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 
 ## s06-F2-paper-1
 
-Show how many in this panel.
+A. Show how many in this panel.
 
 Answer: 17, each visited once.
 
-Look for: Panel A; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter.
+Look for: Panel A; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter. | Accept any route with one mark per object. Score a tracking error once, checking the label against the child’s count.
 
 Shown: 17 unique marks, total 17. | Not yet seen: Object visibly omitted.
 
@@ -301,11 +301,11 @@ Shown: 17 unique marks, total 17. | Not yet seen: Object visibly omitted.
 
 ## s06-F2-paper-2
 
-Show how many in this panel.
+B. Show how many in this panel.
 
 Answer: 16, each visited once.
 
-Look for: Panel B; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter.
+Look for: Panel B; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter. | Accept any route with one mark per object. Score a tracking error once, checking the label against the child’s count.
 
 Shown: 16 unique marks, total 16. | Not yet seen: Object visibly omitted.
 
@@ -313,11 +313,11 @@ Shown: 16 unique marks, total 16. | Not yet seen: Object visibly omitted.
 
 ## s06-F2-paper-3
 
-Show how many in this panel.
+C. Show how many in this panel.
 
 Answer: 20, each visited once.
 
-Look for: Panel C; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter.
+Look for: Panel C; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter. | Accept any route with one mark per object. Score a tracking error once, checking the label against the child’s count.
 
 Shown: 20 unique marks, total 20. | Not yet seen: Object visibly omitted.
 
@@ -326,11 +326,11 @@ Shown: 20 unique marks, total 20. | Not yet seen: Object visibly omitted.
 
 ## s06-F2-paper-4
 
-Show how many in this panel.
+D. Show how many in this panel.
 
 Answer: 10, each visited once.
 
-Look for: Panel D; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter.
+Look for: Panel D; independent visits; written or dictated total. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track fresh line, array, circle or scatter. | Accept any route with one mark per object. Score a tracking error once, checking the label against the child’s count.
 
 Shown: 10 unique marks, total 10. | Not yet seen: Object visibly omitted.
 
@@ -338,11 +338,11 @@ Shown: 10 unique marks, total 10. | Not yet seen: Object visibly omitted.
 
 ## s06-C116-F2-count
 
-Count these counters around the marked circle.
+Group B. Count these counters around the marked circle.
 
 Answer: Eighteen, every counter once.
 
-Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection.
+Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection. | Start at the flag. Either direction works. Count an omission once.
 
 Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
@@ -351,11 +351,11 @@ Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
 ## s06-C116-F2-out
 
-Count out eleven paper squares from this supply.
+Group B. Count out eleven paper squares from this supply.
 
 Answer: Eleven selected from twenty; nine remain.
 
-Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares.
+Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares. | Record the selected outlines. Do not ask for a remainder. Any eleven different squares work.
 
 Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected after reaching eleven.
 
@@ -363,7 +363,7 @@ Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected afte
 
 ## s06-C116-F3-name
 
-What number does this card show?
+Group B. What number does this card show?
 
 Answer: Nineteen.
 
@@ -375,11 +375,11 @@ Shown: Names the card nineteen. | Not yet seen: Correct nineteen-dot quantity ca
 
 ## s06-C116-F4-start
 
-Start at seven and count through twelve.
+Group B. Start at seven and count through twelve.
 
 Answer: Seven, eight, nine, ten, eleven, twelve.
 
-Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects.
+Look for: Assigned roster 9 to 16. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects. | Record the first and last words in the two boxes. Judge the heard sequence. Note a skipped word separately from restarting.
 
 Shown: Begins seven, continues through twelve. | Not yet seen: Starts one.
 
@@ -387,11 +387,11 @@ Shown: Begins seven, continues through twelve. | Not yet seen: Starts one.
 
 ## s06-C117-F2-count
 
-Count these counters around the marked circle.
+Group C. Count these counters around the marked circle.
 
 Answer: Eighteen, every counter once.
 
-Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection.
+Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection. | Start at the flag. Either direction works. Count an omission once.
 
 Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
@@ -400,11 +400,11 @@ Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
 ## s06-C117-F2-out
 
-Count out eleven paper squares from this supply.
+Group C. Count out eleven paper squares from this supply.
 
 Answer: Eleven selected from twenty; nine remain.
 
-Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares.
+Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares. | Record the selected outlines. Do not ask for a remainder. Any eleven different squares work.
 
 Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected after reaching eleven.
 
@@ -412,7 +412,7 @@ Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected afte
 
 ## s06-C117-F3-name
 
-What number does this card show?
+Group C. What number does this card show?
 
 Answer: Nineteen.
 
@@ -424,11 +424,11 @@ Shown: Names the card nineteen. | Not yet seen: Correct nineteen-dot quantity ca
 
 ## s06-C117-F4-start
 
-Start at seven and count through twelve.
+Group C. Start at seven and count through twelve.
 
 Answer: Seven, eight, nine, ten, eleven, twelve.
 
-Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects.
+Look for: Assigned roster 17 to 24. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects. | Record the first and last words in the two boxes. Judge the heard sequence. Note a skipped word separately from restarting.
 
 Shown: Begins seven, continues through twelve. | Not yet seen: Starts one.
 
@@ -436,11 +436,11 @@ Shown: Begins seven, continues through twelve. | Not yet seen: Starts one.
 
 ## s06-C118-F2-count
 
-Count these counters around the marked circle.
+Group D. Count these counters around the marked circle.
 
 Answer: Eighteen, every counter once.
 
-Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection.
+Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently track marked-circle collection. | Start at the flag. Either direction works. Count an omission once.
 
 Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
@@ -449,11 +449,11 @@ Shown: 18 unique visits. | Not yet seen: 19 after repeated start.
 
 ## s06-C118-F2-out
 
-Count out eleven paper squares from this supply.
+Group D. Count out eleven paper squares from this supply.
 
 Answer: Eleven selected from twenty; nine remain.
 
-Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares.
+Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently produce requested subset and mark chosen squares. | Record the selected outlines. Do not ask for a remainder. Any eleven different squares work.
 
 Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected after reaching eleven.
 
@@ -461,7 +461,7 @@ Shown: 11 selected, stopping at target. | Not yet seen: All twenty selected afte
 
 ## s06-C118-F3-name
 
-What number does this card show?
+Group D. What number does this card show?
 
 Answer: Nineteen.
 
@@ -473,11 +473,11 @@ Shown: Names the card nineteen. | Not yet seen: Correct nineteen-dot quantity ca
 
 ## s06-C118-F4-start
 
-Start at seven and count through twelve.
+Group D. Start at seven and count through twelve.
 
 Answer: Seven, eight, nine, ten, eleven, twelve.
 
-Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects.
+Look for: Assigned roster 25 to 30. One 45-second ask; four asks total three minutes per child. Reserved fresh-to-child card; never repeat secure turn. Child marks paper or directs adult trace. Hear sequence/names; marks alone cannot establish words. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Independently extend supplied oral start without objects. | Record the first and last words in the two boxes. Judge the heard sequence. Note a skipped word separately from restarting.
 
 Shown: Begins seven, continues through twelve. | Not yet seen: Starts one.
 
@@ -489,7 +489,7 @@ F1 record. Scored from the work you handed in. Write nothing here.
 
 Answer: Numerals 0 through 20 independently formed and matched to quantities, including empty zero.
 
-Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision.
+Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision. | Review each component once. Keep missing responses open.
 
 Shown: Numerals 0 through 20 independently formed and matched to quantities, including empty zero. | Not yet seen: Writes 1 for an observed empty collection.
 
@@ -501,7 +501,7 @@ F2 record. Scored from the work you handed in. Write nothing here.
 
 Answer: Line 17, array 16, circle 20, scatter 10; conference circle 18 once, subset 11 from 20 leaving 9.
 
-Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision.
+Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision. | Carry forward quantity evidence from F1 for the remaining counts. Record a missed object only once. A correctly written label for a mistaken count still shows formation. | Review each component once. Keep missing responses open.
 
 Shown: Line 17, array 16, circle 20, scatter 10; conference circle 18 once, subset 11 from 20 leaving 9. | Not yet seen: Omits an object while visibly tracking.
 
@@ -511,14 +511,13 @@ Shown: Line 17, array 16, circle 20, scatter 10; conference circle 18 once, subs
 
 F3 record. Scored from the work you handed in. Write nothing here.
 
-Answer: Every teen 11 through 19 composed and decomposed as ten visible ones and one through nine further ones; spoken nineteen agrees. Retained day 114 s06-Q114 supplies one independent equation: 16 = 10 + 6 or 10 + 6 = 16, matching the ribbon parts.
+Answer: Every teen 11 through 19 composed and decomposed as ten visible ones and one through nine further ones; spoken nineteen agrees. Retained day 114 s06-Q114 supplies one independent equation: 16 = 10 + 6 or 10 + 6 = 16, matching the ribbon parts. Accept reversed addends too.
 
-Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision. | Include s06-Q114 from day 114 after its written feedback and day 115 revision. Record drawing/decomposition and equation evidence separately; a drawing alone does not establish equation notation. Review the retained paper within the existing three-minute F3 closeout, with no new child ask.
+Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision. | Include s06-Q114 from day 114 after its written feedback and day 115 revision. Record drawing/decomposition and equation evidence separately; a drawing alone does not establish equation notation. Review the retained paper within the existing three-minute F3 closeout, with no new child ask. | Review each component once. Keep missing responses open.
 
 Shown: All teen compositions/decompositions recorded, usual name nineteen heard, and revised Q114 equation matches the ten/six ribbon parts. | Not yet seen: Says one object replaces ten visible ones (F); retain any missing equation component as not yet seen rather than inferring it from a drawing.
 
 - Says one object replaces ten visible ones. (F): Observed performance only. A missing required component remains pending in scheduling, never classified from absence.
-
 
 ## s06-A119-F4
 
@@ -526,7 +525,7 @@ F4 record. Scored from the work you handed in. Write nothing here.
 
 Answer: Seven, eight, nine, ten, eleven, twelve, beginning at supplied seven.
 
-Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision.
+Look for: Teacher only. Close revised records: F1 three, F2 three, F3 three, F4 one teacher minute. Review after ten-minute child revision. No new battery or repeated conference. Unresolved components pending. First-made day 119 work gets feedback, day 120 revision and day 121 judgment. | No peer coaching. Keep initial/help, written feedback, later revision and judgment dates separate. | Shape: Close retained component records after feedback and later revision. | Review each component once. Keep missing responses open.
 
 Shown: Seven, eight, nine, ten, eleven, twelve, beginning at supplied seven. | Not yet seen: Begins one despite supplied seven.
 
@@ -536,17 +535,17 @@ Shown: Seven, eight, nine, ten, eleven, twelve, beginning at supplied seven. | N
 
 Check this supplied ten-and-more total.
 
-Answer: 14 from ten visible squares and four further.
+Answer: The label 14 matches ten dots and four more.
 
-Look for: Supported practice, not final evidence. Correct only the missing/incorrect part, never generate a complete independent record. Partners alternate handler/checker; return marked page next day. | Shape: Complete or correct a supplied partial record.
+Look for: Check the label against the two frames. Accept counting all or using ten and four. Mark agreement or direct a mark.
 
-Shown: 14 from ten visible squares and four further. | Not yet seen: Leaves the partial record mathematically incomplete.
+Shown: Confirms 14 after counting every dot. | Not yet seen: Calls the full frame one object and reports five (F).
 
-- Leaves the partial record mathematically incomplete. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- Calls the full frame one object and the whole five. (F): Only if the full group is taken as one.
 
 ## s06-K116
 
-Echo each supplied start and continue with the teacher.
+Begin with my word as we count.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -558,47 +557,43 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G116-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. Draw a dot for each square now.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 2 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G116-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. Draw a dot for each square now.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 4 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G116-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. Draw a dot for each square now.
 
 Answer: 4
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 1 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G116-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. Draw a dot for each square now.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 5 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-P117
 
@@ -606,15 +601,15 @@ Finish the missing visit on this supplied array route.
 
 Answer: 12 squares, every square once.
 
-Look for: Supported practice, not final evidence. Correct only the missing/incorrect part, never generate a complete independent record. Partners alternate handler/checker; return marked page next day. | Shape: Complete or correct a supplied partial record.
+Look for: Finish the array by marking the gap in the second row. The separate dotted route is a demonstration. Trace it together and bend the path to include the low middle dot.
 
-Shown: 12 squares, every square once. | Not yet seen: Leaves the partial record mathematically incomplete.
+Shown: Restores the missing visit for twelve. | Not yet seen: Skips the unticked square again (A).
 
-- Leaves the partial record mathematically incomplete. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- Skips the unticked square on the return pass. (A): Code only an observed omission.
 
 ## s06-K117
 
-Echo each supplied start and continue with the teacher.
+Count along from the word you hear.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -626,63 +621,59 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G117-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. Show how many are there after the move.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 2 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G117-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. Show how many are there after the move.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 4 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G117-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. Show how many are there after the move.
 
 Answer: 4
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 1 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G117-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. Show how many are there after the move.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 5 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-P118
 
-Finish this partial twelve-page.
+Finish the page for twelve.
 
 Answer: Ten supplied marks, two further after restoring missing second mark.
 
-Look for: Supported practice, not final evidence. Correct only the missing/incorrect part, never generate a complete independent record. Partners alternate handler/checker; return marked page next day. | Shape: Complete or correct a supplied partial record.
+Look for: Keep the ten marks. Add one beside the single further mark to finish twelve. Save the page for the book.
 
-Shown: Ten supplied marks, two further after restoring missing second mark. | Not yet seen: Leaves the partial record mathematically incomplete.
+Shown: Keeps ten and completes the pair. | Not yet seen: Uses a single mark for all ten (F).
 
-- Leaves the partial record mathematically incomplete. (x): Only observed method supports a specific error letter; otherwise describe the response.
+- Replaces the full group with one mark beside two. (F): Only if the child treats the mark as one object worth ten.
 
 ## s06-K118
 
-Echo each supplied start and continue with the teacher.
+Start our count with my word.
 
 Answer: Six, seven, eight; eight, nine, ten. Oral tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
@@ -694,47 +685,43 @@ Shown: Echoes supplied start before next words. | Not yet seen: Restarts at one 
 
 ## s06-G118-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. Use marks to show the new group.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 2 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G118-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. Use marks to show the new group.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 4 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G118-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. Use marks to show the new group.
 
 Answer: 4
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 1 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-G118-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. Use marks to show the new group.
 
 Answer: 3
 
-Look for: Invented for practice. Teacher acts with squares; simultaneous partners each make a paper mark. Immediate object feedback. Untimed five-minute review, not a new method.
+Look for: Invented for practice. Read the move before the conference. Work alone. Mark one box, then uncover the action picture and replay it with loose squares to check.
 
-
-
+- 5 (x): Starting group unchanged. Replay the move with squares and check immediately.
 
 ## s06-F116-E
 
@@ -858,7 +845,7 @@ Shown: Adds missing tick. | Not yet seen: Visibly omits final square.
 
 ## s06-P118-2
 
-Finish this partial fourteen-page.
+Finish the page for fourteen.
 
 Answer: Ten supplied marks and four further after restoring missing fourth mark.
 
@@ -870,7 +857,7 @@ Shown: Ten/four with supplied 14. | Not yet seen: Replaces ten visible ones with
 
 ## s06-F118-F
 
-Repair this supplied twelve-picture.
+Fix the group that should show ten ones.
 
 Answer: Ten separate ones and two further.
 
@@ -882,7 +869,7 @@ Shown: Ten separate ones and two further. | Not yet seen: Says one object replac
 
 ## s06-F118-F-r
 
-Restore the missing mark in this supplied twelve-picture.
+Fill the gap in the group of ten.
 
 Answer: One mark restores tenth one; two further stay.
 
@@ -894,7 +881,7 @@ Shown: Restores tenth one. | Not yet seen: Replaces ten group with one object.
 
 ## s06-F118-H
 
-Echo my starting word.
+Say my first count word back to me.
 
 Answer: Six before teacher-led seven, eight.
 
@@ -906,7 +893,7 @@ Shown: Echoes six. | Not yet seen: Starts one despite supplied six.
 
 ## s06-F118-H-r
 
-Echo this new starting word.
+Repeat the new start after me.
 
 Answer: Eight before teacher-led nine, ten.
 
@@ -918,51 +905,43 @@ Shown: Echoes eight. | Not yet seen: Starts one despite supplied eight.
 
 ## s06-G119-1
 
-Rin has 2 paper squares and adds 1. How many now?
+Rin has 2 paper squares and adds 1. How many squares are there at the end?
 
 Answer: 3
 
 Look for: Invented for practice. Familiar untimed game, immediate object feedback. No new assessment.
 
-
-
-- A different total after the action. (x): Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
+- 2 (x): Reports the starting group without making the move. Revisit the action immediately.
 
 ## s06-G119-2
 
-Rin has 4 paper squares and removes 1. How many now?
+Rin has 4 paper squares and removes 1. How many squares are there at the end?
 
 Answer: 3
 
 Look for: Invented for practice. Familiar untimed game, immediate object feedback. No new assessment.
 
-
-
-- A different total after the action. (x): Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
+- 4 (x): Reports the starting group without making the move. Revisit the action immediately.
 
 ## s06-G119-3
 
-Rin has 1 paper square and adds 3. How many now?
+Rin has 1 paper square and adds 3. How many squares are there at the end?
 
 Answer: 4
 
 Look for: Invented for practice. Familiar untimed game, immediate object feedback. No new assessment.
 
-
-
-- A different total after the action. (x): Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
+- 1 (x): Reports the starting group without making the move. Revisit the action immediately.
 
 ## s06-G119-4
 
-Rin has 5 paper squares and removes 2. How many now?
+Rin has 5 paper squares and removes 2. How many squares are there at the end?
 
 Answer: 3
 
 Look for: Invented for practice. Familiar untimed game, immediate object feedback. No new assessment.
 
-
-
-- A different total after the action. (x): Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
+- 5 (x): Reports the starting group without making the move. Revisit the action immediately.
 
 ## s06-P119
 
