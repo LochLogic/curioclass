@@ -2220,3 +2220,47 @@ s06-Q116-1,Says one dot alone stands for all ten.,,,F,Only if the child replaces
 s06-Q118-1,Indicates all ten marks in the full frame as the further part.,,,x,Trace the two parts separately. Do not infer that a single object replaced ten.
 s07-W120-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
 s07-W120-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-K120-join,Points only to the outside edge.,,,x,Accept a gesture along the shared edge. Keep a pointing slip separate from a gap.
+s07-P121-routeAJ,Marks one disk twice.,,,L,Use rows of seven and six. Record a skip separately from a double visit.
+s07-P121-routeB,Returns to the start for a nineteenth tick.,,,L,Draw eighteen dots around a ring with a start arrow. Watch where the route stops.
+s07-P121-routeC,Marks the whole tray.,,,x,Use three rows of four squares. Note whether the child stops on nine.
+s07-P121-routeD,Writes 1 for an empty shelf.,,,x,Draw a bare shelf. Separate independent writing from a dictated count.
+s07-P121-routeE,Writes 91 for nineteen.,,,x,Keep both rows aligned. Separate spoken quantity from numeral order.
+s07-P121-routeF,Draws just one dot in each region.,,,x,Provide two empty regions. Either region may hold the ten.
+s07-P121-routeG,Calls it seventy.,,,x,Show ten dots and seven more. Record actual speech or a signed name.
+s07-P121-routeH,Restarts at one.,,,x,Listen for the first word and every following word. A trace alone gives no language evidence.
+s07-P121-routeI,Calls the wider row more.,,,G,Draw the same fourteen dots close then spread. Accept complete matching or a directed same mark.
+s07-K121-talk2,Says a larger piece always makes more pieces.,,,x,Show one loose tile with a cut marked across it. Accept a gesture showing how two pieces can cover its space.
+s07-K121-talk3,Says a cut adds space to the outline.,,,x,Show one loose tile with a cut marked across it. Accept a gesture showing how two pieces can cover its space.
+s07-K122-total,Pieces just came in?,,,x,Listen for both groups in the question. A question about arrivals alone does not establish a mistaken total.
+s07-K123-whole,Counts just the arriving triangles as the whole.,,,I,Accept pointing or words. Record error I only if the added part replaces the total.
+s07-W121-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W121-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G121-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G121-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W122-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W122-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G122-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G122-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W123-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W123-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G123-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G123-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W124-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W124-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G124-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G124-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W125-tens,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-W125-ones,Skips a counting word.,,,x,Record the missed word only when heard individually.
+s07-G125-1,Shows only arriving one.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-G125-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
