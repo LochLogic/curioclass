@@ -2264,3 +2264,34 @@ s07-G125-1,Shows only arriving one.,,,I,Assign this letter only when response or
 s07-G125-2,"Shows five, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-G125-3,Shows only arriving two.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-G125-4,"Shows seven, adding instead.",,,H,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-W130-tens,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-W130-ones,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-G130-1,Counts only the 1 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G130-2,Adds instead and marks 5.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-G130-3,Counts only the 2 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G130-4,Adds instead and marks 7.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-P130-talk,Uses only color to explain a shape choice.,,,D,Describe the response. Use a letter only for an observed strategy.
+s07-W131-tens,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-W131-ones,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-G131-1,Counts only the 1 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G131-2,Adds instead and marks 5.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-G131-3,Counts only the 2 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G131-4,Adds instead and marks 7.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-P131-talk,Keeps the box balanced on a single edge.,,,x,Describe what happened without inferring the cause.
+s07-W132-tens,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-W132-ones,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-G132-1,Counts only the 1 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G132-2,Adds instead and marks 5.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-G132-3,Counts only the 2 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G132-4,Adds instead and marks 7.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-W133-tens,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-W133-ones,Skips a word in the sequence.,,,x,Describe what happened without inferring the cause.
+s07-G133-1,Counts only the 1 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G133-2,Adds instead and marks 5.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-G133-3,Counts only the 2 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G133-4,Adds instead and marks 7.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-P133-talk,Changes only the color as a shape repair.,,,D,Describe the response. Use a letter only for an observed strategy.
+s07-G134-1,Counts only the 1 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G134-2,Adds instead and marks 5.,,,H,Describe the response. Use a letter only for an observed strategy.
+s07-G134-3,Counts only the 2 added.,,,I,Describe the response. Use a letter only for an observed strategy.
+s07-G134-4,Adds instead and marks 7.,,,H,Describe the response. Use a letter only for an observed strategy.
