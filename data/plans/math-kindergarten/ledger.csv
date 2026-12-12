@@ -473,7 +473,7 @@ math-kindergarten,u03-5,63,routine,Close retained observation records,review of 
 math-kindergarten,u03-1,45,model,Counting mat,review of math-kindergarten u01-1 day 1,written,
 math-kindergarten,u03-1,45,model,Hand-drawn paired 5-frames as a 10-frame,review of math-kindergarten u02-3 day 26,written,
 math-kindergarten,u03-1,,material,Pattern blocks,review of math-kindergarten u01-1 [Pattern blocks]; planned only; Review with large adult-cut paper shapes; no new purchased kit.,planned,
-math-kindergarten,u03-1,,case,Five paper shapes built and dismantled,review of math-kindergarten u01-1 [Five paper shapes built and dismantled]; planned only; Teacher reminder only; never an exit or final case.,planned,
+math-kindergarten,u03-1,45,case,Five paper shapes built and dismantled,review of math-kindergarten u01-1 [Five paper shapes built and dismantled]; planned only; Teacher reminder only; never an exit or final case.; review of math-kindergarten u01-1 day 2,written,
 math-kindergarten,u03-1,45,model,Position picture key with fixed viewing arrow,Original day 45 case/model. Invented for practice; exit cases reserved until independent turn.,written,
 math-kindergarten,u03-1,46,model,Single-card boundary trace,Original day 46 case/model. Invented for practice; exit cases reserved until independent turn.,written,
 math-kindergarten,u03-2,,model,Joined quadrilateral boundary tied to drawing,"Introduced day 51, applied day 52; complete loose-strip triangle reserved for E52.",planned,
@@ -5586,9 +5586,9 @@ math-kindergarten,u02-7,41,case,Two tied groups of four in a started sketch,Inve
 math-kindergarten,u02-7,42,case,P42c long group presented first on loose mats,"Reserved. Order by counts three and eight, short then long. Cover the printed order.; Clip a corner to distinguish traced outlines.",written,
 math-kindergarten,u02-7,42,routine,Alternating independent sort and reason turns,"Day 42. The first five speakers sort in the second ten minutes. The other children sort in the first ten. No child sorts during a reason.; Hear children 21 to 25 first, 26 to 30 second.",written,
 math-kindergarten,u02-7,43,routine,Check for missing one-more methods before closure,"Day 43, review of math-kindergarten u02-6 [F1 nine-to-ten frame completion with identified five]. planned only. Use observed strategies or dated O37 words. Hear only missing methods, up to four five-minute groups of six.; Use heard-37.md only if no method was recorded.",written,
-math-kindergarten,u03-1,,model,Given-category mats with counted and ordered groups,review of math-kindergarten u02-7 [Given-category mats with counted and ordered groups]. Day 45 response only. Correct a misplaced shape on a fresh practice mat. No E49 headings.,planned,
-math-kindergarten,u03-1,,case,Two disks and three strips ordered after sorting,Invented for practice. Unit 2 transfer in day 45 response. Two disks come first by count. Keep geometric heading placement for E49.,planned,
-math-kindergarten,u03-1,,case,Four then six rearranged paper squares for tracking retries,"Invented for practice. Day 45 fresh four-square retry and day 46 separate six-square retrieval, recording 4 and 6.",planned,
+math-kindergarten,u03-1,45,model,Given-category mats with counted and ordered groups,review of math-kindergarten u02-7 [Given-category mats with counted and ordered groups]. Day 45 response only. Correct a misplaced shape on a fresh practice mat. No E49 headings.; review of math-kindergarten u02-7 day 41,written,
+math-kindergarten,u03-1,45,case,Two disks and three strips ordered after sorting,Invented for practice. Unit 2 transfer in day 45 response. Two disks come first by count. Keep geometric heading placement for E49.; Fresh transfer. Two disks precede three strips.,written,
+math-kindergarten,u03-1,45,case,Four then six rearranged paper squares for tracking retries,"Invented for practice. Day 45 fresh four-square retry and day 46 separate six-square retrieval, recording 4 and 6.; Four on day 45. Six on day 46. Select only the relevant gap.",written,
 math-kindergarten,u03-2,,model,Quantity with a retained numeral across arrangements,"review of math-kindergarten u02-4 [Quantity with a retained numeral across arrangements]. Day 50 counting review. Move a fresh set, retaining its numeral. Never an assessment case.",planned,
 math-kindergarten,u03-3,,model,Quantity with a retained numeral across arrangements,"review of math-kindergarten u02-4 [Quantity with a retained numeral across arrangements]. Day 54 counting review. Move a fresh set, retaining its numeral. Never an assessment case.",planned,
 math-kindergarten,u03-4,,model,Quantity with a retained numeral across arrangements,"review of math-kindergarten u02-4 [Quantity with a retained numeral across arrangements]. Day 57 counting review. Move a fresh set, retaining its numeral. Never an assessment case.",planned,
@@ -5792,3 +5792,13 @@ math-kindergarten,u02-7,42,term,narrow,review of math-kindergarten u02-7 day 41,
 math-kindergarten,u02-7,42,term,border,review of math-kindergarten u02-7 day 41,written,no
 math-kindergarten,u02-7,43,case,Five-loop request with eight available,Private heard-43.md prompt for children 19 to 24. Accept a reference to the request.,written,
 math-kindergarten,u02-7,43,term,border,review of math-kindergarten u02-7 day 41,written,no
+math-kindergarten,u03-1,45,case,Day 45 number transfers,"One versus six, two groups of four, four of nine slips, five disks or one joining two.",written,
+math-kindergarten,u03-1,46,model,Given-category mats with counted and ordered groups,review of math-kindergarten u02-7 day 41,written,
+math-kindergarten,u03-1,46,case,Day 46 number transfers,"Three disks and one strip, six squares, seven versus three, equal fives, three slips from eight or one joining four.",written,
+math-kindergarten,u03-1,46,term,round,Use the lid to describe a curve that goes all the way around.,written,yes
+math-kindergarten,u03-1,47,case,Triangle overlay and omitted point,Practice matches each point and straight part on a same-size turned tracing. The larger single triangle lacks one corner mark.,written,
+math-kindergarten,u03-1,48,case,Strip fit on single outlines,One strip meets both endpoints on each side of a regular hexagon. A separate strip fits only the two long sides of one wide rectangle.,written,
+math-kindergarten,u03-1,48,term,longer,A side that reaches farther from the same start is longer.,written,yes
+math-kindergarten,u03-1,48,term,shorter,A side that stops sooner from the same start is shorter.,written,yes
+math-kindergarten,u03-1,49,case,Eight counted squares and three disks on separate mats,Review category counts. Point to the second mat only. Keep this oral review separate from the three straight-sided cards.,written,
+math-kindergarten,u03-1,49,model,Given-category mats with counted and ordered groups,review of math-kindergarten u02-7 day 41. Retrieve only separate category counts on two mats.,written,
