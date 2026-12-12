@@ -58,6 +58,13 @@ LANE_PREFIX = {
     'cte': ('career-exploration-', 'career-pathways-'),
     'sel': 'social-and-emotional-learning-',
     'eld': 'english-language-development-',
+    # Lemay 2026-12-12: the core electives with no unit plans yet, one lane each (kit.py renders the core write brief)
+    'precalc': ('precalculus',),
+    'calc': ('calculus',),
+    'stats': ('statistics',),
+    'ess': ('earth-and-space-science',),
+    'envsci': ('environmental-science',),
+    'psych': ('psychology',),
 }
 GRADE_ORDER = ['K', 'k-2', '1', '2', '3', '3-5', '4', '5', '6', '6-8', '7', '8', '9', '9-12', '10', '11', '12']
 
