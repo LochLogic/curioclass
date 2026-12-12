@@ -17,7 +17,7 @@ Claude's final reads and kit lessons land before the next grade).
 
 Codex jobs never run git. The runner commits only the course's own paths and stamps.csv after each job, merges
 origin/main in and pushes lane/units-<lane>, then keeps one pull request open with auto-merge on (codex_lane.auto_pr).
-Run each lane from its own git worktree (S:\CurioClass-lanes\<lane>) so lanes never share a working tree.
+Run each lane from its own git worktree (S:\CurioClass\_work\lanes\<lane>) so lanes never share a working tree.
 
 State (git-ignored): _scratch/unit-lanes/<lane>/ in the worktree: run.log, usage.csv, jobs/. Stop gently with a STOP
 file in that folder, or STOP in the shared folder named by --stop-dir (default the worktree's _scratch/unit-lanes/).
