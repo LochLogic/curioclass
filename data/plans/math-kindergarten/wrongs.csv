@@ -2141,3 +2141,8 @@ s03-R46-last,No total indicated.,,,x,Record the observed response without inferr
 s03-R46-join,Keeps the starting count.,,,x,Record the observed response without inferring its cause.
 s03-K47-turn,Claims the piece grew.,,,x,Record the observed response without inferring its cause.
 s03-K48-end,Points past the corner.,,,x,Record the observed response without inferring its cause.
+s03-P50-talk,It has four straight sides.,,,x,Record the stated count without inferring a cause.
+s03-P51-talk,One reaches past the other after both starts line up.,,,x,Record the mismatch reported for the equal pair. Do not infer a start error.
+s03-P51-join,Leaves a gap between squares.,,,E,Slide the squares together until the full edges meet.
+s03-P51-join,One square covers part of the other.,,,K,Slide the pieces apart until only the edges touch.
+s03-P52-talk,It is a square.,,,O,The joined outside has unequal adjacent sides. Record the name without guessing why.
