@@ -1160,16 +1160,16 @@ s06-X106b,"One, two, three, four, five.",,,H,Use letter only when observed metho
 s06-X107,More buttons because line is wider.,,,I,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X108,"One pennant marked as ten, seven called further.",,,F,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X109,One mark plus five said to show fifteen.,,,F,Use letter only when observed method supports it; otherwise descriptive note.
-s06-X110,Twenty for correctly represented eleven.,,,G,Use letter only when observed method supports it; otherwise descriptive note.
+s06-X110,Twenty for correctly represented eleven.,,,G,Use G only when the correct eleven is named with a tens word.
 s06-X111,One mark plus seven called seventeen.,,,F,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X112,"91 for nineteen, reversal confirmed.",,,E,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X113,"1 + 7, full frame said to contain one object.",,,F,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X114,One mark plus nine called nineteen.,,,F,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X115,"61 for sixteen, reversal confirmed.",,,E,Use letter only when observed method supports it; otherwise descriptive note.
-s06-X116,"One, two, three instead of starting at ten.",,,H,Use letter only when observed method supports it; otherwise descriptive note.
+s06-X116,"One, two, three instead of starting at ten.",,,H,Only when restarting the requested sequence. Counting all to check a total is valid.
 s06-X117a,Eight after visibly skipping hook.,,,A,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X117b,Nineteen after visibly skipping window.,,,A,Use letter only when observed method supports it; otherwise descriptive note.
-s06-X118,One large mark plus eight called eighteen.,,,F,Use letter only when observed method supports it; otherwise descriptive note.
+s06-X118,One large mark plus eight called eighteen.,,,F,Use F only when a single mark replaces the ten individual ones.
 s06-X116,"One dot called ten, three dots called further.",,,F,Only if explanation replaces ten visible ones with one object.
 s06-F1-14,41,,,E,Confirmed reversal only.
 s06-F1-00,1 for no objects.,,,D,Confuses empty with first word.
@@ -1180,24 +1180,24 @@ s06-F1-19,91,,,E,Confirmed reversal only.
 s06-F1-12,21,,,E,Confirmed reversal only.
 s06-F1-17,71,,,E,Confirmed reversal only.
 s06-F1-15,51,,,E,Confirmed reversal only.
-s06-F3-compose-16,One object plus 6 called 16.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-11,One object plus 1 called 11.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-18,One object plus 8 called 18.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-13,One object plus 3 called 13.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-19,One object plus 9 called 19.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-12,One object plus 2 called 12.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-17,One object plus 7 called 17.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-14,One object plus 4 called 14.,,,F,Explanation confirms one replaces ten.
-s06-F3-compose-15,One object plus 5 called 15.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-14,One object plus 4 called 14.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-19,One object plus 9 called 19.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-12,One object plus 2 called 12.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-16,One object plus 6 called 16.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-11,One object plus 1 called 11.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-18,One object plus 8 called 18.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-15,One object plus 5 called 15.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-17,One object plus 7 called 17.,,,F,Explanation confirms one replaces ten.
-s06-F3-split-13,One object plus 3 called 13.,,,F,Explanation confirms one replaces ten.
+s06-F3-compose-16,Crosses out nine supplied dots and calls the remaining dot ten beside 6 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-11,Crosses out nine supplied dots and calls the remaining dot ten beside 1 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-18,Crosses out nine supplied dots and calls the remaining dot ten beside 8 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-13,Crosses out nine supplied dots and calls the remaining dot ten beside 3 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-19,Crosses out nine supplied dots and calls the remaining dot ten beside 9 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-12,Crosses out nine supplied dots and calls the remaining dot ten beside 2 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-17,Crosses out nine supplied dots and calls the remaining dot ten beside 7 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-14,Crosses out nine supplied dots and calls the remaining dot ten beside 4 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-compose-15,Crosses out nine supplied dots and calls the remaining dot ten beside 5 added marks.,,,F,Use F only when one visible dot replaces the ten. Adding the correct further marks to all ten supplied dots is valid.
+s06-F3-split-14,One object plus 4 called 14.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-19,One object plus 9 called 19.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-12,One object plus 2 called 12.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-16,One object plus 6 called 16.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-11,One object plus 1 called 11.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-18,One object plus 8 called 18.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-15,One object plus 5 called 15.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-17,One object plus 7 called 17.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
+s06-F3-split-13,One object plus 3 called 13.,,,F,Use F only if one object replaces ten. A written 10 referring to all ten is valid.
 s06-F2-paper-1,16 after visibly skipping one object.,,,A,Total alone does not prove omission.
 s06-F2-paper-2,15 after visibly skipping one object.,,,A,Total alone does not prove omission.
 s06-F2-paper-3,19 after visibly skipping one object.,,,A,Total alone does not prove omission.
@@ -1232,18 +1232,18 @@ s06-M104-2,Fifteen after revisiting the flagged square.,,,B,Use the error letter
 s06-M104-3,Moves all fourteen.,,,C,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-M104-4,Points to an unrelated label.,,,x,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-K104,"One, two, three instead of six, seven, eight.",,,H,"Observed restart, not an inference from beat marks."
-s06-P104,Eleven visits; one square remains unmarked.,,,A,Match the observed method to this letter; otherwise record what happened.
+s06-P104,Skips the unticked square on the return pass.,,,A,Code only an observed omission.
 s06-F105-A,Leaves eleven after visibly skipping the square.,,,A,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-M105-1,Revisits the flagged square.,,,B,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-Q105-1,Points beyond the repeated start.,,,B,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-K105,"One, two, three instead of six, seven, eight.",,,H,"Observed restart, not an inference from beat marks."
 s06-P105,Thirteen visits because the first square is visited twice.,,,B,Match the observed method to this letter; otherwise record what happened.
-s06-U5-105-A,Only seven buttons assigned.,,,A,Observed omission; unit 5 response A.
-s06-U5-105-B,Repeats 1 and 6.,,,x,Unit 5 response B; unit 5 letter B describes this gap. x means outside unit 6 register.
-s06-U5-105-C,Rejects 7 = 3 + 4 because total is first.,,,x,Unit 5 response C; unit 5 letter C describes this gap. x means outside unit 6 register.
-s06-U5-105-D,Adds two rather than eight.,,,x,Unit 5 response D; unit 5 letter D describes this gap. x means outside unit 6 register.
-s06-U5-105-E,"Counts empty places zero, one, two and says two.",,,x,Unit 5 response E; unit 5 letter E describes this gap. x means outside unit 6 register.
-s06-U5-105-F,Copies overlapping 3 and 4 with one disk assigned twice.,,,x,Unit 5 response F; unit 5 letter F describes this gap. x means outside unit 6 register.
+s06-U5-105-A,Only seven buttons assigned.,,,A,Use unit 5 error A only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
+s06-U5-105-B,Repeats 1 and 6.,,,B,Use unit 5 error B only on this unscored unit 5 transfer. A reversal of the original pair is still the same pair.
+s06-U5-105-C,Rejects 7 = 3 + 4 because total is first.,,,C,Use unit 5 error C only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
+s06-U5-105-D,Adds two rather than eight.,,,D,Use unit 5 error D only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
+s06-U5-105-E,"Counts empty places zero, one, two and says two.",,,E,Use unit 5 error E only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
+s06-U5-105-F,Copies overlapping 3 and 4 with one disk assigned twice.,,,F,Use unit 5 error F only on this unscored unit 5 transfer. Keep this observation out of the unit 6 record.
 s06-F106-B,Leaves fifteen because the start is visited twice.,,,B,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-F106-A,Thirteen after visibly omitting a square.,,,A,Use the error letter only with observed action; retain descriptive evidence otherwise.
 s06-M106-1,Calls one pass eleven after visibly skipping a square.,,,A,Use the error letter only with observed action; retain descriptive evidence otherwise.
@@ -1332,8 +1332,8 @@ s06-K112,Starts at one instead of the supplied start.,,,H,Observed start must co
 s06-K113,Starts at one instead of the supplied start.,,,H,Observed start must confirm H; a later sequence error is described separately.
 s06-K114,Starts at one instead of the supplied start.,,,H,Observed start must confirm H; a later sequence error is described separately.
 s06-K115,Starts at one instead of the supplied start.,,,H,Observed start must confirm H; a later sequence error is described separately.
-s06-F1-11,1 beside eleven counted pictures.,,,x,Descriptive response; no unconfirmed misconception inferred.
-s06-F1-20,2 beside twenty counted pictures.,,,x,Descriptive response; no unconfirmed misconception inferred.
+s06-F1-11,10 after visibly skipping a tile.,11-1,10,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-20,19 after visibly skipping a tile.,20-1,19,A,Use only for observed omission. Record quantity and numeral formation separately.
 s06-F116-E,Keeps 21 and confirms reversed digit order.,,,E,Assign letter only from observed method or explanation; otherwise describe the response.
 s06-F116-E-r,"Adds 1, making 11.",,,x,Assign letter only from observed method or explanation; otherwise describe the response.
 s06-F116-D,Keeps 1 for no objects.,,,D,Assign letter only from observed method or explanation; otherwise describe the response.
@@ -1349,30 +1349,30 @@ s06-F118-F,Says one object replaces ten.,,,F,Assign letter only from observed me
 s06-F118-F-r,Replaces ten group with one object.,,,F,Assign letter only from observed method or explanation; otherwise describe the response.
 s06-F118-H,Starts one despite supplied six.,,,H,Assign letter only from observed method or explanation; otherwise describe the response.
 s06-F118-H-r,Starts one despite supplied eight.,,,H,Assign letter only from observed method or explanation; otherwise describe the response.
-s06-G119-1,A different total after the action.,,,x,Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
-s06-G119-2,A different total after the action.,,,x,Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
-s06-G119-3,A different total after the action.,,,x,Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
-s06-G119-4,A different total after the action.,,,x,Observe the handling; recount with squares for immediate feedback. No specific unit 6 error inferred.
+s06-G119-1,2,2,2,x,Reports the starting group without making the move. Revisit the action immediately.
+s06-G119-2,4,4,4,x,Reports the starting group without making the move. Revisit the action immediately.
+s06-G119-3,1,1,1,x,Reports the starting group without making the move. Revisit the action immediately.
+s06-G119-4,5,5,5,x,Reports the starting group without making the move. Revisit the action immediately.
 s06-P119,Points without identifying a change.,,,x,Assign letter only from observed method or explanation; otherwise describe the response.
-s06-F1-07,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-02,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-10,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-04,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-01,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-09,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-03,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-08,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-05,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
-s06-F1-06,Numeral not matching collection.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
+s06-F1-07,6 after visibly skipping a tile.,7-1,6,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-02,1 after visibly skipping a tile.,2-1,1,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-10,9 after visibly skipping a tile.,10-1,9,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-04,3 after visibly skipping a tile.,4-1,3,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-01,0 after visibly skipping a tile.,1-1,0,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-09,8 after visibly skipping a tile.,9-1,8,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-03,2 after visibly skipping a tile.,3-1,2,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-08,7 after visibly skipping a tile.,8-1,7,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-05,4 after visibly skipping a tile.,5-1,4,A,Use only for observed omission. Record quantity and numeral formation separately.
+s06-F1-06,5 after visibly skipping a tile.,6-1,5,A,Use only for observed omission. Record quantity and numeral formation separately.
 s06-A119-F1,Writes 1 for an observed empty collection.,,,D,"Observed performance only. A missing required component remains pending in scheduling, never classified from absence."
 s06-A119-F2,Omits an object while visibly tracking.,,,A,"Observed performance only. A missing required component remains pending in scheduling, never classified from absence."
 s06-A119-F3,Says one object replaces ten visible ones.,,,F,"Observed performance only. A missing required component remains pending in scheduling, never classified from absence."
 s06-A119-F4,Begins one despite supplied seven.,,,H,"Observed performance only. A missing required component remains pending in scheduling, never classified from absence."
-s06-P116,Leaves the partial record mathematically incomplete.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
+s06-P116,Calls the full frame one object and the whole five.,,,F,Only if the full group is taken as one.
 s06-K116,Restarts at one despite supplied start.,,,H,Only observed method supports a specific error letter; otherwise describe the response.
-s06-P117,Leaves the partial record mathematically incomplete.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
+s06-P117,Skips the unticked square on the return pass.,,,A,Code only an observed omission.
 s06-K117,Restarts at one despite supplied start.,,,H,Only observed method supports a specific error letter; otherwise describe the response.
-s06-P118,Leaves the partial record mathematically incomplete.,,,x,Only observed method supports a specific error letter; otherwise describe the response.
+s06-P118,Replaces the full group with one mark beside two.,,,F,Only if the child treats the mark as one object worth ten.
 s06-K118,Restarts at one despite supplied start.,,,H,Only observed method supports a specific error letter; otherwise describe the response.
 s07-X120a,Leaves a visible gap.,,,K,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-X120b,Revisits a triangle and writes 4.,,,L,Assign this letter only when response or observed method shows it; otherwise describe the response.
@@ -2171,3 +2171,40 @@ s05-F1-10-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of vali
 s05-F3-1,A stamp is left out of both albums.,,,A,Use visible omission only. Record unexplained arithmetic descriptively.
 s05-F3-2,A stamp is left out of both albums.,,,A,Use visible omission only. Record unexplained arithmetic descriptively.
 s05-F3-2,One stamp assigned to both albums.,,,F,Only when double use is evident.
+s05-K87-ways,Spreads the five squares and calls it another pair.,,,B,The two counts stayed the same. Compare counts after a transfer.
+s05-K94-mats,Leaves one square off both mats,,,A,Record only the observed action. Accept gestures or directed moves.
+s05-K95-two,Offers the same one patterned and five plain as a different answer,,,B,Record only the observed action. Accept gestures or directed moves.
+s05-K95-change,Calls a rearrangement with the same labeled counts a change of solution,,,B,Record only the observed action. Accept gestures or directed moves.
+s05-K97-talk,Points to the three occupied places as the missing part because three were given.,,,D,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K98-talk,Rejects the total on the left solely for its position.,,,C,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K101-talk,Repeats four for the second part because the first part has four.,,,D,Use the letter only for the observed action or reason. Accept pointing and signs.
+s05-K102-talk,Calls the same four apples and six bananas a different pair after rearranging.,,,B,Use the letter only for the observed action or reason. Accept pointing and signs.
+s06-X113,Links 10 + 8 after counting a further square twice.,,,J,A witnessed repeat or a second visit mark supports J. An unexplained choice alone does not.
+s06-G112-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G112-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G112-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G112-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G113-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G113-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G113-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G113-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G114-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G114-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G114-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G114-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G115-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G115-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G115-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G115-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G116-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G116-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G116-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G116-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G117-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G117-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G117-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G117-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G118-1,2,2,2,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G118-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G118-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-G118-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.

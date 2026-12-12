@@ -1,0 +1,33 @@
+STATUS: FAIL
+Line: unit earth-and-space-science 03
+
+I read s03.md in full with its rendered facts, the frame, scope and sequence, days.csv, the three progression rows and their six prerequisites, the named standards and the prescribed science and unit guidance. As found, the investigation built a defensible explanation of the forest and distant wave, and both assessment keys worked. The plan failed on the required oral sources and the single dated eruption supplied for day 45. The second fault is fixed. The source hold still prevents the class from completing the assessed reconstruction.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| s03.md:75,95,100-102,246 | FIRM | Required source evidence | Day 42 and the scored reconstruction require a credited passage from each of three nations. Field 10 explicitly holds days 42, 46, 47 and 49. The [Huu-ay-aht page](https://huuayaht.org/tsunami/) redirects to services. [Our Stories: Anacla](https://huuayaht.org/wp-content/uploads/2012/08/2009-06-huu-ay-aht-uyaqhmis-june_-web_.pdf#page=3) remains a browser check. I could not verify a qualifying Makah or Quileute publication. A source-to-check label suffices for a pending fact, but UNIT-PLAN field 10 requires verification for planned quotations. The three cards needed for the passing sample cannot yet be supplied. | Keep the hold. For each nation record its own publication, exact passage location, attribution, place, dating limits and verified quotation terms in field 10. Check the three sample annotations against those passages before releasing the work. A third-party retelling cannot fill a card. |
+| s03.md:79,185 | FIRM | Coverage | Day 45 requires “a second Cascade volcano's monitoring summary and dated eruptions for its hazard, ash and mudflows included.” The plan named only one eruption about 7,300 years ago. Its “second Rainier extract” specified no second event. | Keep the first record and use [Rainier's Layer C eruption](https://www.usgs.gov/volcanoes/mount-rainier/science/holocene-or-post-glacial-eruptions-mount-rainier) about 2,200 years ago for the fresh inference from both eruptions and monitoring. Fixed at line 79. |
+| s03.md:49-50 | SOFT | Readiness | The gauge item asks two separate questions. Both ungraded keys give criteria and errors without paired student samples. | Ask for one gauge recommendation justified by what the counts can predict. Add sample pairs such as “Lower Bend flooded more often, but the next year is unknown” and “Lower Bend floods next year,” then “Homes avoid rockfall while workshops keep stone nearby” and “The quarry must be safe.” |
+| s03.md:83-87,118-120 | SOFT | Access criterion | The plan calls for access from both neighborhoods, but the sketch leaves their connections to the roads implicit. | Mark each neighborhood and its connection to each road so students can trace access if the valley crossing closes. |
+| s03.md:185 | SOFT | Exit scope | The day 45 exit row bundles filing earlier practice with making the new inference. | Collect the plot and comparison at the end of the first 20 minutes. Use only the fresh hazard inference as the exit ticket. |
+
+Counts: 2 FIRM, 3 SOFT.
+
+For the layer above: In frame.md:23,135 and days.csv day 42, identify the three nations' own publications and passages for the source handoff. If those cannot be supplied, the owner should replace the fixed three-name requirement in those lines with “Use multiple coastal nations' own published oral histories, quoted with verified permission and credited individually. Distinguish each account's time limits from the date established by the written and tree-ring records.” Keep the current requirement until that decision. In frame.md:135 replace “the trees' last rings grew in 1699” with “several dated roots finished their last rings in 1699.” The [root table and discussion](https://pubs.usgs.gov/of/1997/0467/report.pdf#page=159) give 1699 for CP-GF2 and 1708 for a higher root on CP-791. The plan correctly names CP-GF2.
+For the layers below: none
+
+Checked:
+- All 18 day rows matched the six displayed fields word for word. Section spans, kinds, skills, codes, readiness on day 33, reteach on 35, retrieval, checks on 49 and 50, response on 51 and returns on 104 and 158 agreed. The first course-level check omits unit 3. The facts renderer labeled the four elective codes “code not found” and showed a blank standards-file entry. The frame, progression and plan agree on CUR-ESS.8 through .11.
+- Traced the question board, evidence revisions, day 48 model, transfer cases, goal map, section owners, eight scored prompts, look-fors, paired samples, error responses and accommodations. Checked credit limits, attribution, worry and privacy controls, the floor demonstration, eye protection, paper and recorded paths and the $25 class supply estimate.
+- Checked the [rupture comparison](https://www.usgs.gov/publications/combining-multisite-tsunami-and-deformation-modeling-constrain-slip-distributions-1700), [Copalis territory record](https://www.govinfo.gov/content/pkg/FR-2014-01-16/pdf/2014-00760.pdf#page=2), [Quinault account](https://quinaultindiannation.com/255/Tribal-Council), [Chehalis place history](https://www.chehalistribe.org/about/), and selected volcano records including [Baker seismicity](https://www.usgs.gov/volcanoes/mount-baker/science/earthquake-monitoring-mount-baker). The territory statement comes from the consultation record.
+- Intervals total 1,999 years, mean 499.75, range 300 to 650. The conditional chance is about 9.52%. Packages cost nine and seven credits. Lags of 10, 6 and 8 seconds give radii of 80, 48 and 64 km at a common origin time of 20 seconds and epicenter (48, 64) km. Fitted slopes of 6 and 8 mm/year give 10 mm/year at about 53 degrees north of east and 15 mm/year excess eastward coastal motion.
+- Day 45 takes 20 + 30 minutes. Day 47 uses 15 simultaneous pairs. Day 49 takes 4 + 6 + 13 + 7 + 8 + 8 + 2 + 2 = 50 minutes after written feedback. Day 50 takes 5 + (13 + 7) + (12 + 8) + 5 = 50. Day 51 takes 4 + 4 × (3 + 7) + 6 = 50 with concurrent printed repairs.
+- Before and after the edit the checker printed PASS docs/courses/earth-and-space-science/s03.md. No u03 section lines appeared.
+
+Not checked: section plans, days, items.
+
+The read found 2 FIRM. Fixed in the unit plan and re-checked:
+1. At s03.md:79 the second Rainier extract now supplies dated Layer C ash and lahars for a joint inference within the existing seven minutes. The oral-source FIRM remains open.
+unitplan.py check: 0 failures on s03.md. Result after fixes: FAIL.
+
+<!-- read-hashes {"unit:earth-and-space-science:3": {"docs/courses/earth-and-space-science/s03.md": "029f690f2173dd16"}} -->
