@@ -3,9 +3,9 @@ piece: blank
 course: math-kindergarten
 unit: 1.4
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Reserved A1a supply only, six large kites per assigned child. Adult cuts the whole silhouette including its attached tail, never the internal lines. Start the six in one line across a wide tabletop; use blank paper under them and retain each dotted piece in an envelope with assessment.md. Never a center or practice collection.
+teacher_note: Adult cuts broad cards around the whole kites, tails included. Put the loose cards in one line across a wide tabletop for the private conference. Keep the marked cards in the child's folder.
 ---
 # Paper pieces
 

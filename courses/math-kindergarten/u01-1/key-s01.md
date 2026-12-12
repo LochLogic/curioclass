@@ -3,249 +3,324 @@ piece: story
 course: math-kindergarten
 unit: 1.1
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
 ---
 # Unit 1 teacher key
 
-Teacher only. Keep this file off student pages, cards and displays. Read each stem aloud as printed. One scale: shown, shown with help, not yet seen. Judge the observed action, not just a final total. Blank or unheard evidence is not yet seen; x means an unexplained response, with no diagnosed repair group. No item requires independent reading. K.CC.B.4a counts spoken words paired with distinct object actions; no numeral notation is tested.
+Teacher only. Keep this file off student pages, cards and displays. Read each stem aloud as printed. One scale: shown, shown with help, not yet seen. Judge the observed action, not just a final total. Blank or unheard evidence is not yet seen; leave the cause open when the action was unseen. No item requires independent reading. K.CC.B.4a counts spoken words paired with distinct object actions; no numeral notation is tested.
+
+## Using the record
+
+Read the direction for the way to mark the paper before uncovering each new case. A mark records the action. Give equal credit when the child directs the mark or uses a communication aid. An adult who gives a counting word or suggests a strategy has supplied math help.
+
+Record ordered words separately from pairing. If a child skips a piece but uses consecutive words, record the skip once under pairing. If every object gets one word but the words are out of order, record only the sequence error. Check both arrangements. Keep the route and its explanation separate from the accuracy of the count. A recount may be a fresh start. Count a revisit only within a single attempt.
 
 ## s01-X1
 
-Read: "Move each button into the tray with one counting word for each move."
+Read aloud, "Move each button into the tray with one counting word for each move."
 
-Answer: Four distinct button moves: one, two, three, four; one dot per moved button.
+Four distinct button moves: one, two, three, four; one dot per moved button.
 
-Look-fors: Observe one move per button and one ordered word per move. | Four different dotted pieces in the tray support correspondence only. | Record actual heard sequence separately; unheard sequence is not yet seen. | Scale: shown; shown with help; not yet seen.
+Observe one move per button and one ordered word per move. Four different dotted pieces in the tray support correspondence only. Record actual heard sequence separately; unheard sequence is not yet seen.
 
-Samples: Shown: four separate moves, saying one, two, three, four. | Not yet seen: one button remains above the tray, error A.
+Shown: four separate moves, saying one, two, three, four.
 
-Wrong responses: One button remains above the tray. (A): Observed omission; three of four were moved.; One button returns and is counted again. (B): Observed repeat; a fifth word does not mean five buttons.
+Not yet seen: one button remains above the tray, error A.
+
+- Error A. One button remains above the tray. Observed omission; three of four were moved.
+- Error B. One button returns and is counted again. Observed repeat; a fifth word does not mean five buttons.
 
 ## s01-X2
 
-Read: "Count your crayons by touching each picture."
+Read aloud, "Count your crayons by touching each picture."
 
-Answer: On either chosen form: one, two, three, four; one dot on each crayon.
+On either chosen form: one, two, three, four; one dot on each crayon.
 
-Look-fors: Choice of card is unscored. | Observe one touch per distinct picture and ordered words. | One pencil dot records each touch; paper cannot prove unheard words. | Scale: shown; shown with help; not yet seen.
+Choice of card is unscored. Observe one touch per distinct picture and ordered words. One pencil dot records each touch; paper cannot prove unheard words.
 
-Samples: Shown: all four pictures touched once with one through four heard. | Not yet seen: says one, two, five, seven on four distinct touches, error C.
+Shown: all four pictures touched once with one through four heard.
 
-Wrong responses: One crayon untouched. (A): Observed omission, one pictured object lacks a word.; One, two, five, seven on four distinct touches. (C): The words are not the standard sequence; the touches are one per picture.
+Not yet seen: says one, two, five, seven on four distinct touches, error C.
+
+- Error A. One crayon untouched. Observed omission, one pictured object lacks a word.
+- Error C. One, two, five, seven on four distinct touches. The words are not the standard sequence; the touches are one per picture.
 
 ## s01-X3
 
-Read: "Put a counter in each box with one counting word for each move."
+Read aloud, "Put a counter in each box with one counting word for each move."
 
-Answer: Four counters in four boxes, one per box; one, two, three, four.
+Four counters in four boxes, one per box; one, two, three, four.
 
-Look-fors: Observe one counter per distinct box and one ordered word during each move. | One pencil dot on each placed counter records the action. | Paper alone does not establish word order. | Scale: shown; shown with help; not yet seen.
+Observe one counter per distinct box and one ordered word during each move. One pencil dot on each placed counter records the action. Paper alone does not establish word order.
 
-Samples: Shown: fills each box once, saying one through four. | Not yet seen: says one, two during the first move, error D.
+Shown: fills each box once, saying one through four.
 
-Wrong responses: One counter never placed. (A): An object is omitted from the count.; One, two during the first counter move. (D): Two words accompany one action.
+Not yet seen: says one, two during the first move, error D.
+
+- Error A. One counter never placed. An object is omitted from the count.
+- Error D. One, two during the first counter move. Two words accompany one action.
 
 ## s01-X4
 
-Read: "Count these cars with one word for each car."
+Read aloud, "Count these cars with one word for each car."
 
-Answer: One, two, three, four; one dot on each of four distinct cars.
+One, two, three, four; one dot on each of four distinct cars.
 
-Look-fors: Observe one indication and ordered word per car. | A correct total alone does not establish pairing. | Mark unheard sequence not yet seen; paper supports correspondence. | Scale: shown; shown with help; not yet seen.
+Observe one indication and ordered word per car. A correct total alone does not establish pairing. Mark unheard sequence not yet seen; paper supports correspondence.
 
-Samples: Shown: four distinct cars dotted once, saying one through four. | Not yet seen: first car visited twice, error B.
+Shown: four distinct cars dotted once, saying one through four.
 
-Wrong responses: One car unmarked and uncounted. (A): Observed omission, one car receives no word.; First car visited twice. (B): Observed repeat, one car receives two counts.
+Not yet seen: first car visited twice, error B.
+
+- Error A. One car unmarked and uncounted. Observed omission, one car receives no word.
+- Error B. First car visited twice. Observed repeat, one car receives two counts.
 
 ## s01-X5
 
-Read: "Mark the tray that helps you keep track of every leaf."
+Read aloud, "Mark the tray that keeps every leaf in full view for counting."
 
-Answer: The tray with four fully visible leaves, one per separate compartment, wherever its panel is placed.
+The tray with four fully visible leaves, one per separate compartment, wherever its panel is placed.
 
-Look-fors: Mark only the organized tray, identified by its four fully visible separate leaves. | Reordering whole panels does not change the correct picture; record its position on the teacher class list. | Selection shows recognition of a tracking support, not an oral count. | Scale: shown; shown with help; not yet seen.
+Mark only the organized tray, identified by its four fully visible separate leaves. Reordering whole panels does not change the correct picture; record its position on the teacher class list. Selection shows recognition of a tracking support, not an oral count.
 
-Samples: Shown: marks the organized tray, with one fully visible leaf per compartment. | Not yet seen: marks the heap tray with a hidden edge, error x.
+Shown: marks the organized tray, with one fully visible leaf per compartment.
 
-Wrong responses: Marks the heap tray. (x): A hidden leaf edge makes tracking difficult; selection alone cannot diagnose error A.; Marks the overlapping tray. (x): Leaves overlap within compartments, making a skip or repeat easier; selection alone cannot diagnose error B.
+Not yet seen: marks the heap tray with a hidden edge, error F.
+
+- Error F. Marks the heap tray. The heap hides parts of leaves. A choice alone cannot show which leaves the child counted.
+- Error F. Marks the overlapping tray. Both pairs have hidden edges. Record the layout choice without inferring an actual miscount.
 
 ## s01-X6
 
-Read: "Mark the card with two leaves."
+Read aloud, "Mark the card with two leaves."
 
-Answer: Marks only the whole two-leaf card, wherever that panel is placed.
+Marks only the whole two-leaf card, wherever that panel is placed.
 
-Look-fors: Three cards show one, two and four separate leaves; order may vary. | Judge the selected whole card, not a subset of another group. | This selection is one paper response and does not require an additional oral count. | Observe any spontaneous touches without inferring unheard number words. | Scale: shown; shown with help; not yet seen.
+Three cards show one, two and four separate leaves; order may vary. Judge the selected whole card, not a subset of another group. This selection is one paper response and does not require an additional oral count. Observe any spontaneous touches without inferring unheard number words.
 
-Samples: Shown: marks the card containing two separate leaves. | Not yet seen: touches only two of four leaves and marks that whole card, observed omission A.
+Shown: marks the card containing two separate leaves.
 
-Wrong responses: Touches only two of four leaves and selects that card (A): Observed omission; an unexplained wrong selection is error x.; Touches one leaf twice and selects its card (B): Observed repeat.; Other unexplained wrong selection (x): Selection alone cannot identify a counting action.
+Not yet seen: touches only two of four leaves and marks that whole card, observed omission A.
+
+- Error A. Touches only two of four leaves and selects that card. Observed omission; an unexplained wrong selection is error x.
+- Error B. Touches one leaf twice and selects its card. Observed repeat.
+- Error D. Says one and two in one continuous touch on the single leaf and picks that card. Two words occur on one touch, unlike two distinct visits.
 
 ## s01-X7
 
-Read: "Find the tray with three things in this art corner."
+Read aloud, "Find the tray with three things in this art corner."
 
-Answer: Rings the whole three-paint-pot tray and leaves one count-dot on each pot; any spontaneously heard count is one, two, three.
+Rings the whole three-paint-pot tray and leaves one count-dot on each pot; any spontaneously heard count is one, two, three.
 
-Look-fors: The art-corner picture has three whole trays: three paint pots, one brush, five scraps. | Use the familiar paper count-dot record to ring the whole found group and indicate its distinct members. | Selecting three scraps out of five does not identify the whole tray. | One paper response; no added oral count ask. | Record only observed actions and any words actually heard. | Scale: shown; shown with help; not yet seen.
+Use the familiar group mark, a ring with one dot per member. The ring identifies the tray. Dots show the visits. Record these separately. Three scraps from the larger group do not make a whole tray. Do not score spontaneous speech or ask for a count.
 
-Samples: Shown: rings the whole paint-pot tray and dots each pot once. | Not yet seen: counts just three of five scraps and marks their whole tray, observed omission A.
+Shown: rings the whole paint-pot tray and dots each pot once.
 
-Wrong responses: Selects three scraps from the five-scrap tray (A): Two members of the whole tray are omitted.; Counts the one brush three times and rings its tray (B): Repeated object observed.; Other unexplained wrong selection (x): No counting action can be inferred.
+Not yet seen: counts just three of five scraps and marks their whole tray, observed omission A.
+
+- Error A. Selects three scraps from the five-scrap tray. Two members of the whole tray are omitted.
+- Error B. Counts the one brush three times and rings its tray. Repeated object observed.
+- Error D. Says three words on one unmoving brush touch and rings that tray. No second or third object accompanied the later words.
 
 ## s01-X8
 
-Read: "Join the star card to the button group that matches."
+Read aloud, "Join the star card to the button group that matches."
 
-Answer: One line joins the left star card to the middle button group of four.
+One line joins the left star card to the middle button group of four.
 
-Look-fors: Star card has four stars. | Button groups contain two, four and eight, top to bottom. | Quantity determines the match, not layout or size. | Record only observed counting actions; unheard word order is not yet seen. | Scale: shown; shown with help; not yet seen.
+Four stars face groups of two, four and eight buttons from top to bottom. Credit any line that clearly connects the two whole groups of four, regardless of its endpoints. No spoken count is required.
 
-Samples: Shown: one link to the four-button group. | Not yet seen: touches each of two buttons twice and selects that group, error B.
+Shown: one link to the four-button group.
 
-Wrong responses: Touches each of two buttons twice and chooses that group (B): Observed repeat.; Skips four of eight buttons and chooses that group (A): Observed omission.; Other unexplained wrong line (x): Selection does not diagnose a counting action.
+Not yet seen: touches each of two buttons twice and selects that group, error B.
+
+- Error B. Touches each of two buttons twice and chooses that group. Observed repeat.
+- Error A. Skips four of eight buttons and chooses that group. Observed omission.
+- Error C. Touches two buttons once each, says one, four and chooses that pair. A jump in the number sequence led to a match by the last word.
 
 ## s01-X9
 
-Read: "Draw one mark for each shell on the back of this paper."
+Read aloud, "Draw one mark for each shell on the back of this paper."
 
-Answer: Three distinct marks on the reverse, one corresponding to each different shell; any mark shape is accepted.
+Three distinct marks on the reverse, one corresponding to each different shell; any mark shape is accepted.
 
-Look-fors: Front holds three shells in an open triangle; reverse is blank. | Child may flip freely; this is not a memory task. | No printed links or model marks. | Observe source-to-mark correspondence for the rotating six; do not infer unheard words. | Scale: shown; shown with help; not yet seen.
+Allow repeated flips. Any three separate marks on the back show the quantity. If you see a shell missed and another used twice, record the mismatch even if the total looks right. Without seeing the process, record only the paper evidence.
 
-Samples: Shown: marks once for each of three different shells. | Not yet seen: one shell receives no mark, error A.
+Shown: marks once for each of three different shells.
 
-Wrong responses: One shell without a mark (A): Omitted source member.; Records the same shell twice (B): Repeated source member.; Other unexplained extra or missing marks (x): Attach a specific letter only when the action is observed.
+Not yet seen: one shell receives no mark, error A.
+
+- Error A. One shell without a mark. Omitted source member.
+- Error B. Records the same shell twice. Repeated source member.
+- Error A. Stops after marking only the two upper shells and skips the lower one. Record a missed shell only if the route was seen.
 
 ## s01-X10
 
-Read: "Show whether every hat can have a cup."
+Read aloud, "Show whether every hat can have a cup."
 
-Answer: Pairs three different cups with three different hats and marks the remaining hat as needing a cup; any hat may remain.
+Pairs three different cups with three different hats and marks the remaining hat as needing a cup; any hat may remain.
 
-Look-fors: Four widely spread hats and three movable cups. | Each cup is used once. | One unmatched hat shows that every hat cannot have a cup from this supply. | Record matching links and mark the unmatched location; no separate yes/no question. | Scale: shown; shown with help; not yet seen.
+Match the three cups to different hats. Leave a mark on the waiting hat. Accept any unmatched hat and any clear record of the pairs, including placement or lines. No separate yes or no is required.
 
-Samples: Shown: three distinct cup-hat pairs, one hat marked unmatched. | Not yet seen: marks every hat supplied because cups look crowded, error E.
+Shown: three distinct cup-hat pairs, one hat marked unmatched.
 
-Wrong responses: Marks every hat supplied because cups look like many (E): Appearance overrides one-to-one matching.; Reuses one cup for another hat (B): Repeated piece.; Other unexplained incomplete response (x): Do not infer a specific counting error.
+Not yet seen: marks every hat supplied because cups look crowded, error E.
+
+- Error E. Marks every hat supplied because cups look like many. Appearance overrides one-to-one matching.
+- Error B. Reuses one cup for another hat. Repeated piece.
+- Error A. Uses two cups, overlooks the third and flags two hats. One available object received no match.
 
 ## s01-X11
 
-Read: "Get one napkin for each plate."
+Read aloud, "Get one napkin for each plate."
 
-Answer: Selects four of the eight napkins, one beside each of four plates; dots each used napkin and leaves four unused.
+Selects four of the eight napkins, one beside each of four plates; dots each used napkin and leaves four unused.
 
-Look-fors: Four plate drawings in a curved row and eight loose napkin pieces. | Accept any four pieces, chosen together or one at a time. | Retain four separate plate-napkin correspondences in the paper record. | No numeral writing or added spoken count. | Scale: shown; shown with help; not yet seen.
+Accept any four of the eight pieces, chosen together or one at a time. One napkin goes beside each plate. A dot on the piece or its trace records the placement. No numeral, total or extra explanation is needed.
 
-Samples: Shown: four distinct napkins matched one per plate, four unused. | Not yet seen: takes all eight because the pile looks sufficient, error E.
+Shown: four distinct napkins matched one per plate, four unused.
 
-Wrong responses: Takes all eight because the pile looks sufficient (E): Appearance replaces choosing one per place.; Supplies one plate twice and leaves another empty (B): A plate was revisited.; Other unexplained incorrect selection (x): A wrong quantity alone cannot diagnose the action.
+Not yet seen: takes all eight because the pile looks sufficient, error E.
+
+- Error E. Takes all eight because the pile looks sufficient. Appearance replaces choosing one per place.
+- Error B. Supplies one plate twice and leaves another empty. A plate was revisited.
+- Error A. Skips a plate, giving one napkin to each of the other three. One place received no visit.
 
 ## s01-X12
 
-Read: "Count each spoon with one counting word."
+Read aloud, "Count each spoon with one counting word."
 
-Answer: One through seven, one indication and dot per spoon.
+One through seven, one indication and dot per spoon.
 
-Look-fors: Seven spoons in a slightly slanting line. | Hear one word per distinct dot for the rotating six. | Seven dots alone do not establish unheard words. | Scale: shown; shown with help; not yet seen.
+Seven spoons in a slightly slanting line. Hear one word per distinct dot for the rotating six. Seven dots alone do not establish unheard words.
 
-Samples: Shown: seven distinct dots, one through seven heard. | Not yet seen: skips a spoon and stops at six, error A.
+Shown: seven distinct dots, one through seven heard.
 
-Wrong responses: Skips a spoon and stops at six. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Says two words during one spoon touch. (D): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: skips a spoon and stops at six, error A.
+
+- Error A. Skips a spoon and stops at six.
+- Error D. Says two words during one spoon touch.
 
 ## s01-X13
 
-Read: "Count the crayons by moving each counted crayon to your done pile."
+Read aloud, "Count the crayons by moving each counted crayon to your done pile."
 
-Answer: One through eight, each crayon moved once then dotted in the done pile; none left.
+One through eight, each crayon moved once then dotted in the done pile; none left.
 
-Look-fors: Eight movable paper crayons start scattered with no supplied route. | Child creates a done pile with every piece visible on blank paper and dots each moved piece. | Trace final pieces to retain the layout. | Record words only when heard. | Scale: shown; shown with help; not yet seen.
+Eight loose crayons begin scattered. Each moves to the done pile once, with a dot on arrival. Any route works. Retain the pieces. A tracing is optional. Record words separately when heard.
 
-Samples: Shown: eight distinct moves and dots, one through eight heard. | Not yet seen: revisits a crayon from the done pile, error B.
+Shown: eight distinct moves and dots, one through eight heard.
 
-Wrong responses: Leaves one crayon uncounted. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Takes a crayon from the done pile and counts it again. (B): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: revisits a crayon from the done pile, error B.
+
+- Error A. Leaves one crayon uncounted.
+- Error B. Takes a crayon from the done pile and counts it again.
 
 ## s01-X14
 
-Read: "Count these corks to show how many."
+Read aloud, "Count these corks to show how many."
 
-Answer: One through eight, one dot per distinct cork, identifying eight as how many corks are in the whole collection.
+One through eight, one dot per distinct cork, identifying eight as how many corks are in the whole collection.
 
-Look-fors: Eight fixed cork drawings in a loose crescent with unequal gaps. | Dot each indicated cork. | For the rotating six, hear one ordered word per dot and observe whether the final word refers to the whole collection. | Accept eight altogether or an equivalent whole-group gesture after the count; no separate total question. | Record counting correspondence and descriptive last-word meaning separately; do not infer unheard words. | A total alone does not establish K.CC.B.4a. | Scale: shown; shown with help; not yet seen.
+Count the eight corks once each in any order. Record the heard sequence and paper visits separately. Note any spontaneous indication that the last word names the whole set. A sweep, a restatement or a recount may show this. Last-word meaning is descriptive only. Never require a second answer.
 
-Samples: Shown: eight distinct dots, one through eight heard, with eight altogether or an equivalent whole-group gesture. | Not yet seen: revisits a cork and stops at nine, error B.
+Shown: dots each of the eight corks once while saying one through eight.
 
-Wrong responses: Skips a cork and stops at seven. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Revisits a cork and stops at nine. (B): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: returns to one cork and ends at nine, error B.
+
+- Error A. Skips a cork and stops at seven.
+- Error B. Revisits a cork and stops at nine.
 
 ## s01-X15
 
-Read: "Show how your way kept track of the acorns."
+Read aloud, "Show how your way kept track of the acorns."
 
-Answer: A drawn route or marks distinguish counted from uncounted acorns; spoken reason matches observed actions.
+A drawn route or marks distinguish counted from uncounted acorns; spoken reason matches observed actions.
 
-Look-fors: Eight acorns in a broken ring and a blank explanation panel. | First allow an unscored count without a supplied route. | Judge explanation of tracking, not final total. | Hear reasons only from the six; accept a clear drawn explanation from the others. | Scale: shown; shown with help; not yet seen.
+Allow an unscored first count. Judge the route or marks on the paper for everyone. A mark per acorn, a continuous path or another clear way to separate visits works. Crossing a line is not counting twice. Record any accompanying explanation against the actual route. Leave unheard speech open. No total is required.
 
-Samples: Shown: marks each counted acorn so it will not be counted again. | Not yet seen: says eight without any tracking action, error x.
+Shown: marks each counted acorn so it will not be counted again.
 
-Wrong responses: Explanation route leaves an acorn out. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Explanation route returns to an already counted acorn. (B): Assign this letter only when the action is observed; a total alone does not diagnose it.; Only says eight, without explaining tracking. (x): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: says eight without any tracking action, error G.
+
+- Error A. Explanation route leaves an acorn out.
+- Error B. Counts a marked acorn a second time on the route. Use only for a second counted visit. A path may cross itself without repeating an acorn.
+- Error G. Only says eight, without explaining tracking. A total alone gives no information about the way visits were tracked.
 
 ## s01-X16
 
-Read: "Draw one mark for each toy animal."
+Read aloud, "Draw one mark for each toy animal."
 
-Answer: Six distinct marks, one corresponding to each toy animal.
+Six distinct marks, one corresponding to each toy animal.
 
-Look-fors: Six toy-animal drawings in an uneven column beside an empty panel. | Judge correspondence rather than likeness or numeral form. | Observe source-to-mark actions for six children. | Do not infer an unheard count. | Scale: shown; shown with help; not yet seen.
+Any six distinguishable marks in the panel can represent the toys. Judge visits only where observed. A repeated toy and a missed one can mask each other. Do not require links, likeness, number words or a particular order.
 
-Samples: Shown: six distinct marks with each animal represented once. | Not yet seen: one animal has no mark, error A.
+Shown: six distinct marks with each animal represented once.
 
-Wrong responses: Leaves one animal unrepresented. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Records one animal a second time. (B): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: one animal has no mark, error A.
+
+- Error A. Leaves one animal unrepresented.
+- Error B. Records one animal a second time.
 
 ## s01-X17
 
-Read: "Stack all these blocks with one counting word for each block."
+Read aloud, "Stack all these blocks with one counting word for each block."
 
-Answer: Eight pieces placed once each, one through eight, with one dot on each placed piece.
+Eight pieces placed once each, one through eight, with one dot on each placed piece.
 
-Look-fors: Eight loose block pieces and a blank vertical area. | Add pieces successively with one word per placement. | Flat paper stack is accepted; trace the placed stack to retain the record. | Final word eight; no extra total ask. | Scale: shown; shown with help; not yet seen.
+Count each successive placement on the flat vertical stack, one dot per piece. Accept any choice of the next loose block. Keep pieces visible. Retain the dotted pieces. No tracing or extra total is scored. Record only words actually heard.
 
-Samples: Shown: eight distinct placements and heard words one through eight. | Not yet seen: two words during one placement, error D.
+Shown: eight distinct placements and heard words one through eight.
 
-Wrong responses: Leaves one piece unused while counting. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Says two words while adding one piece. (D): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: two words during one placement, error D.
+
+- Error A. Leaves one piece unused while counting.
+- Error D. Says two words while adding one piece.
 
 ## s01-A1a
 
-Read: "Count each kite with one word for each kite."
+Read aloud, "Count each kite with one word for each kite."
 
-Answer: One, two, three, four, five, six, one indication and dot per kite.
+One, two, three, four, five, six, one indication and dot per kite.
 
-Look-fors: Six movable paper kites start in a line. | Observe each kite once and one ordered word per indication. | Record initial and revised words separately, with assistance. | Scale: shown; shown with help; not yet seen.
+Start with six movable kites in a single line. Accept any starting point. Record the words in order and which piece went with each. Judge sequence separately from pairing. Dots preserve visits. Retain the first attempt, assistance and any later retry separately.
 
-Samples: Shown: all six kites once, one through six. | Not yet seen: one kite untouched, error A.
+Shown: all six kites once, one through six.
 
-Wrong responses: One kite untouched, stops at five. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Says one, two during one kite touch. (D): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: one kite untouched, error A.
+
+- Error A. One kite untouched, stops at five.
+- Error D. Says one, two during one kite touch.
 
 ## s01-A1b
 
-Read: "Count each boat in a way that keeps track."
+Read aloud, "Count each boat in a way that keeps track."
 
-Answer: One through nine, each boat indicated once using an effective chosen support.
+One through nine, each boat indicated once using an effective chosen support.
 
-Look-fors: Nine movable boats start two high, four middle, three low. | Observe ordered words, one action per boat, omissions, revisits and support choice. | Dot indicated pieces to retain correspondence, not to infer unheard words. | Scale: shown; shown with help; not yet seen.
+Begin with an irregular scatter of nine boats. Accept any route and support, including touching, moving or directing an adult. Record the sequence actually used separately from visits and the chosen method. A skipped boat with consecutive words is a pairing miss only. A correct total cannot cancel a missed or repeated visit. Preserve dots and the observed route for the explanation.
 
-Samples: Shown: nine moves, one through nine. | Not yet seen: a boat revisited and stops at ten, error B.
+Shown: touches all nine different boats once, saying one through nine and dotting each.
 
-Wrong responses: Skips one boat and stops at eight. (A): Assign this letter only when the action is observed; a total alone does not diagnose it.; Revisits one boat and stops at ten. (B): Assign this letter only when the action is observed; a total alone does not diagnose it.; Touches nine boats once, saying one through eight then ten. (C): Assign this letter only when the action is observed; a total alone does not diagnose it.; Says two words during one touch. (D): Assign this letter only when the action is observed; a total alone does not diagnose it.
+Not yet seen: touches each once but says one through eight then ten, error C in sequence only.
+
+- Error A. Skips one boat and stops at eight.
+- Error B. Revisits one boat and stops at ten.
+- Error C. Touches nine boats once, saying one through eight then ten.
+- Error D. Says two words during one touch.
 
 ## s01-A1c
 
-Read: "Tell how your way kept track of the boats."
+Read aloud, "Tell how your way kept track of the boats."
 
-Answer: An explanation related to the observed tracking action, such as moving counted boats away.
+An explanation related to the observed tracking action, such as moving counted boats away.
 
-Look-fors: After the boat count, hear one explanation. | Scribe the actual explanation beside the boat record. | A total alone does not explain tracking. | Keep initial and supported revision separate. | Scale: shown; shown with help; not yet seen.
+Keep the original layout as the child left it. Scribe words, signs or a directed demonstration before giving feedback. Accept any account showing how the chosen action distinguished visits, even if the count had a slip. Judge the explanation against the actual attempt. Never charge a previous count error again. A total alone shows no method.
 
-Samples: Shown: says I moved the counted boats away, matching the observed moves. | Not yet seen: says I counted that boat again to keep track, with an observed revisit B.
+Shown: after sliding the boats away, says "I moved these over so I would know which ones I counted."
 
-Wrong responses: I said nine, with no tracking action. (x): Assign this letter only when the action is observed; a total alone does not diagnose it.; I counted that boat again to keep track, with an observed revisit. (B): Explanation agrees with an observed repeated visit, not merely an unexplained final total.
+Not yet seen: says only "nine" without showing a method, error G.
+
+- Error G. I said nine, with no tracking action. Only a total is given. Look for a description or demonstration of tracking.
+- Error G. Says only "ten" after an extra visit, with no indication of how visits were tracked. Record a repeat on the count only. A final number alone supplies no tracking method.
