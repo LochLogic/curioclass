@@ -147,14 +147,14 @@ english-language-arts-kindergarten,u01-1,,term,"front cover, back cover, title p
 english-language-arts-kindergarten,u01-1,,term,"letter t: name, sound /t/, keyword top, lowercase and uppercase",days 4 and 5,planned,
 english-language-arts-kindergarten,u01-1,,term,mapped words I and my (read as whole words),days 3 and 5,planned,
 english-language-arts-kindergarten,u01-1,,routine,"Read, Point, Talk, Draw: reread, point back to the words and picture, exchange two turns, then draw",days 2 to 5,planned,
-english-language-arts-kindergarten,u01-1,,routine,"partner exchange with the turn card, two turns each, pass allowed",days 1 to 5,planned,
+english-language-arts-kindergarten,u01-1,1,routine,"partner exchange with the turn card, two turns each, pass allowed",days 1 to 5,written,
 english-language-arts-kindergarten,u01-1,,routine,"foundations rotations: table for the day's rotating six, four stations, five 8-minute turns",days 1 to 5,planned,
 english-language-arts-kindergarten,u01-1,,model,"talk-rules poster (look, listen, wait, take a turn), shared with social studies",day 1,planned,
 english-language-arts-kindergarten,u01-1,,model,"sound-spelling-map: letter, keyword picture, sound; hung empty day 3, t added day 4",days 3 to 5,planned,
-english-language-arts-kindergarten,u01-1,,case,"One Hoop, Two Friends (Noor and Teo) as the shared story case",days 2 to 4,planned,
+english-language-arts-kindergarten,u01-1,2,case,"One Hoop, Two Friends (Noor and Teo) as the shared story case",days 2 to 4; Hold the chase and counting details for the checks.,written,
 english-language-arts-kindergarten,u01-1,,text,"One Hoop, Two Friends (gk-u1-01); poem Our Play (gk-u1-08 p01); big book Our Classroom Toys",days 1 to 5,planned,
-english-language-arts-kindergarten,u01-1,,skill,ask for help with a question and listen and wait for the answer,days 1 to 5,planned,
-english-language-arts-kindergarten,u01-1,,skill,"point back to the words and the picture that tell, then match a picture to a sentence",days 3 to 4,planned,
+english-language-arts-kindergarten,u01-1,1,skill,ask for help with a question and listen and wait for the answer,days 1 to 5,written,
+english-language-arts-kindergarten,u01-1,4,skill,"point back to the words and the picture that tell, then match a picture to a sentence",days 3 to 4; Act or draw the link before the independent match.,written,
 english-language-arts-kindergarten,u01-2,,term,class message (sentences composed together and written by the teacher),day 6,planned,
 english-language-arts-kindergarten,u01-2,,term,plan (a drawing that names one toy and one action),day 7,planned,
 english-language-arts-kindergarten,u01-2,,term,"letter a: name, sound /a/, keyword apple, lowercase and uppercase",days 7 and 8,planned,
@@ -498,9 +498,9 @@ english-language-arts-kindergarten,u01-1,1,skill,ask a neighbor one question abo
 english-language-arts-kindergarten,u01-1,2,term,"storybook, front cover, back cover, title page: the parts of a book",,written,
 english-language-arts-kindergarten,u01-1,2,term,author (makes the words) and illustrator (makes the pictures),,written,
 english-language-arts-kindergarten,u01-1,2,term,"share, ask and answer, taught with gestures",,written,
-english-language-arts-kindergarten,u01-1,2,text,"story One Hoop, Two Friends (gk-u1-01), heard whole once",,written,
+english-language-arts-kindergarten,u01-1,2,text,"story One Hoop, Two Friends (gk-u1-01), first hearing with exit passages held",,written,
 english-language-arts-kindergarten,u01-1,2,text,"class big book Our Classroom Toys, page 1, finger under each word, left to right, top to bottom",,written,
-english-language-arts-kindergarten,u01-1,2,term,letter: a name is one word made of letters,,written,
+english-language-arts-kindergarten,u01-1,2,term,"letter: Noor is one word made of letters, and a name may have several words",,written,
 english-language-arts-kindergarten,u01-1,2,routine,"Read, Point, Talk, Draw: hear a text, point back, talk, draw one thing and tell a partner",,written,
 english-language-arts-kindergarten,u01-1,2,case,"Push, Pull, Roll, covers, page 2 and title-page credits (X2v2)",,written,
 english-language-arts-kindergarten,u01-1,3,routine,"partner questions with the turn card: ask, answer, a related question, answer",,written,
@@ -512,8 +512,8 @@ english-language-arts-kindergarten,u01-1,3,skill,"skywriting straight and curved
 english-language-arts-kindergarten,u01-1,3,model,"sound-spelling map: hung empty, said as keyword, sound, letter",,written,
 english-language-arts-kindergarten,u01-1,3,case,"One Hoop, Two Friends, page 7, counting to ten (X3v2)",,written,
 english-language-arts-kindergarten,u01-1,4,term,picture and moment: a picture shows one moment,,written,
-english-language-arts-kindergarten,u01-1,4,skill,"match a picture to the moment just heard and say why the other does not fit, with ""This shows ...""",,written,
-english-language-arts-kindergarten,u01-1,4,skill,"ask ""What does ___ mean?"" about a new word (scuffed, wobble, tight)",,written,
+english-language-arts-kindergarten,u01-1,4,skill,draw a picture of the moment just heard and give a face an oral caption,,written,
+english-language-arts-kindergarten,u01-1,4,skill,model a meaning question for scuffed and act out wobble and tight,,written,
 english-language-arts-kindergarten,u01-1,4,term,"letter t: name ""tee"", sound /t/, keyword top",,written,
 english-language-arts-kindergarten,u01-1,4,model,sound-spelling map entry for t with keyword picture top,,written,
 english-language-arts-kindergarten,u01-1,4,skill,"tongue-tap sound /t/ and straight down, straight across lines for t",,written,
@@ -521,7 +521,7 @@ english-language-arts-kindergarten,u01-1,4,case,"One Hoop, Two Friends, page 2, 
 english-language-arts-kindergarten,u01-1,5,text,"The Puppet (Folio A), heard once with three pictures, for the mid check",,written,
 english-language-arts-kindergarten,u01-1,5,skill,"print lowercase t and capital T on handwriting paper, saying /t/",,written,
 english-language-arts-kindergarten,u01-1,5,term,"mapped word my, read whole on drawing labels",,written,
-english-language-arts-kindergarten,u01-1,5,routine,"check day: six groups of five at the table, a chain of asking and answering",,written,
+english-language-arts-kindergarten,u01-1,5,routine,"check day: six groups of five, two pairs and one focus child with the teacher",,written,
 english-language-arts-kindergarten,u01-2,6,term,"class message: sentences the class says and the teacher writes on a chart, one fact each",,written,
 english-language-arts-kindergarten,u01-2,6,model,"class message on chart paper, green dot at the start edge, finger under each word left to right",,written,
 english-language-arts-kindergarten,u01-2,6,routine,"dictate a sentence to a partner who says it back, then to the teacher",,written,
@@ -1948,16 +1948,16 @@ english-language-arts-kindergarten,s04,,text,"gk-u4-cs: Cycle decodable sentence
 english-language-arts-kindergarten,u01-1,,material,"turn cards, toy pictures, classroom toys, name cards, drawing paper, crayons and finger mats","day 1, large pieces",planned,
 english-language-arts-kindergarten,u01-1,,material,folded booklets and maker icons,day 2,planned,
 english-language-arts-kindergarten,u01-1,,material,"handwriting paper, letter cards and thick pencils",days 3 to 5,planned,
-english-language-arts-kindergarten,u01-1,,term,word,"one spoken unit shown in print, day 1",planned,yes
-english-language-arts-kindergarten,u01-1,,term,space,"the gap between printed words, day 2",planned,yes
-english-language-arts-kindergarten,u01-1,,term,title,"the name of a book, day 2",planned,yes
-english-language-arts-kindergarten,u01-1,,term,rhyme,"words whose endings sound alike, day 1",planned,yes
-english-language-arts-kindergarten,u01-1,,term,syllable,"one spoken beat in a word, day 1",planned,yes
-english-language-arts-kindergarten,u01-1,,term,uppercase,"the capital form of a letter, day 4",planned,yes
-english-language-arts-kindergarten,u01-1,,term,lowercase,"the small form of a letter, day 4",planned,yes
-english-language-arts-kindergarten,u01-1,,case,Sol and Emi in The Puppet,"day 5 only, reserve all pictures and wording",planned,
-english-language-arts-kindergarten,u01-1,,routine,"listen for the line, then add one mark to a sketch",day 4 picture and word link,planned,
-english-language-arts-kindergarten,u01-1,,model,one actor in each frame of a sequence,"day 1 onward, keep actions separate",planned,
+english-language-arts-kindergarten,u01-1,1,term,word,"one spoken unit shown in print, day 1",written,yes
+english-language-arts-kindergarten,u01-1,2,term,space,"the gap between printed words, day 2",written,yes
+english-language-arts-kindergarten,u01-1,2,term,title,"the name of a book, day 2",written,yes
+english-language-arts-kindergarten,u01-1,1,term,rhyme,"words whose endings sound alike, day 1",written,yes
+english-language-arts-kindergarten,u01-1,1,term,syllable,"one spoken beat in a word, day 1",written,yes
+english-language-arts-kindergarten,u01-1,4,term,uppercase,"the capital form of a letter, day 4",written,yes
+english-language-arts-kindergarten,u01-1,4,term,lowercase,"the small form of a letter, day 4",written,yes
+english-language-arts-kindergarten,u01-1,5,case,Sol and Emi in The Puppet,"day 5 only, reserve all pictures and wording; Private assessment only.",written,
+english-language-arts-kindergarten,u01-1,4,routine,"listen for the line, then add one mark to a sketch",day 4 picture and word link,written,
+english-language-arts-kindergarten,u01-1,3,model,one actor in each frame of a sequence,"day 1 onward, keep actions separate; Use the separate face panels for a partner exchange.",written,
 english-language-arts-kindergarten,u01-2,,material,folded paper strip for before and after play,day 7,planned,
 english-language-arts-kindergarten,u01-2,,routine,repair a missing action on an incomplete plan,"day 7, keep personal plans unjudged",planned,
 english-language-arts-kindergarten,u01-2,,model,turn card: the child holding it speaks,review of english-language-arts-kindergarten u01-1 day 3,planned,
@@ -2625,3 +2625,14 @@ english-language-arts-kindergarten,u04-8,,case,Peg and Tim on the barn floor,rev
 english-language-arts-kindergarten,u04-8,,routine,source matching in an anonymous gallery,,planned,
 english-language-arts-kindergarten,u04-8,,routine,"plan in pairs, record a short class line and listen back",,planned,
 english-language-arts-kindergarten,u04-8,,routine,revise an audio plan after a written cue and index both contributions,,planned,
+english-language-arts-kindergarten,u01-1,1,text,Our Classroom Toys (gk-u1-08-book),Read all eight pages and act out stacking.,written,
+english-language-arts-kindergarten,u01-1,1,case,Pip and the toy cart,Model waiting and asking for a place for a classroom toy.,written,
+english-language-arts-kindergarten,u01-1,1,skill,tap and blend spoken syllables,Two beats of teddy and one beat in cart.,written,
+english-language-arts-kindergarten,u01-1,1,routine,word game with objects and actions,Name one toy or action by ear before seeing its print.,written,
+english-language-arts-kindergarten,u01-1,2,skill,"follow print across a line, down to the next line and onto the next page",Track class book page 1.,written,
+english-language-arts-kindergarten,u01-1,2,model,pencil and brush icons for book makers,Author makes words. Illustrator makes pictures.,written,
+english-language-arts-kindergarten,u01-1,2,skill,distinguish one printed word from its letters,Noor is one word. A name can have several words.,written,
+english-language-arts-kindergarten,u01-1,3,skill,ask for a missing detail or a reread,Use the face or a named line to locate the clue.,written,
+english-language-arts-kindergarten,u01-1,3,routine,listen for a change in a shared line,Pip switches blocks to balls.,written,
+english-language-arts-kindergarten,u01-1,4,skill,give a picture an oral caption,Use the expression on a face as a clue.,written,
+english-language-arts-kindergarten,u01-1,5,routine,write a familiar letter from memory and say its sound,Keep formation and sound observations separate.,written,

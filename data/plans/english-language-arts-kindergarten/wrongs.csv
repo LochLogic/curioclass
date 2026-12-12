@@ -762,3 +762,18 @@ s01-X31v2,Top leans and straightens.,,,B,Chooses a different action.
 s01-X31v2,Top slides upright.,,,B,Chooses a different action.
 s01-X32b,Morning.,,,AI,Gives part of the day.
 s01-X34,Unidentified marks with no toy.,,,X,No subject is identifiable.
+s01-P1-1,Talks only about lunch.,,,A,Leaves the topic of play.
+s01-P1-2,Names a color alone.,,,x,Gives no way to share.
+s01-P1-3,Push it.,,,x,Gives an action instead of the invitation.
+s01-P1-4,While pushing.,,,A,Replaces the stop in the poem with another action.
+s01-P1-5,Points only to a blank mat.,,,x,Indicates no print.
+s01-P2-1,The school bell.,,,x,Names a detail outside the title.
+s01-P2-2,A toy car.,,,A,Substitutes a different toy.
+s01-P2-3,Balls.,,,A,Substitutes another object for the named one.
+s01-P3-1,Up at Noor.,,,A,Moves the later look to this moment.
+s01-P3-2,Teo.,,,A,Switches the characters.
+s01-P3-3,His mouth is straight.,,,E,Reports a detail without asking.
+s01-P3-4,He changed up.,,,A,Names an unchanged word.
+s01-P3-5,On the grass.,,,x,Gives a place without a duration clue.
+s01-P4-1,His arms hung down.,,,x,Points to a different detail in the same scene.
+s01-P4-2,It shows him waiting.,,,B,Describes another moment.
