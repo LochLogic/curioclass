@@ -20,6 +20,8 @@ Use the six-square array under practice-120 with 7 written beside it. Touch once
 
 Shown: 6, six squares counted once, replacing supplied 7. | Not yet seen: Revisits a square and keeps 7.
 
+Error L. Revisits a square and keeps 7.
+
 ## s07-G120-1
 
 Rin has one paper square. Rin adds one square. Show the total.
@@ -29,6 +31,8 @@ Answer: 2 paper squares or matching marks.
 Invented for practice. Reused mixed game, five minutes daily, immediate object feedback. No timer or new procedure. Mathematics notes separate from geometry.
 
 Shown: 2 marks. | Not yet seen: Shows only arriving one.
+
+Error I. Shows only arriving one.
 
 ## s07-G120-2
 
@@ -40,6 +44,8 @@ Invented for practice. Reused mixed game, five minutes daily, immediate object f
 
 Shown: 3 marks. | Not yet seen: Shows five, adding instead.
 
+Error H. Shows five, adding instead.
+
 ## s07-G120-3
 
 Rin has two paper squares. Rin adds two squares. Show the total.
@@ -49,6 +55,8 @@ Answer: 4 paper squares or matching marks.
 Invented for practice. Reused mixed game, five minutes daily, immediate object feedback. No timer or new procedure. Mathematics notes separate from geometry.
 
 Shown: 4 marks. | Not yet seen: Shows only arriving two.
+
+Error I. Shows only arriving two.
 
 ## s07-G120-4
 
@@ -60,15 +68,19 @@ Invented for practice. Reused mixed game, five minutes daily, immediate object f
 
 Shown: 3 marks. | Not yet seen: Shows seven, adding instead.
 
+Error H. Shows seven, adding instead.
+
 ## s07-K120-eq
 
-Point to the pieces the plus sign joins.
+What does this tell us about the pieces?
 
-Answer: Two squares and two triangles, four altogether, beside 4 = 2 + 2.
+Answer: Two groups of two make four altogether.
 
-Lay two groups separately, outside any outline. Read four equals two plus two; point to groups and whole. Record access/help separately; shown, shown with help, not yet seen.
+Show two squares and two triangles. Read 4 = 2 + 2 aloud. Accept pointing between each part and its number and between the whole and 4.
 
-Shown: Two squares and two triangles, four altogether, beside 4 = 2 + 2. | Not yet seen: Indicates only the second group as whole.
+Shown: Two here and two here make four. | Not yet seen: Only the second group makes the whole.
+
+Error I. Indicates only the second group as whole.
 
 ## s07-K120-hook
 
@@ -80,15 +92,19 @@ Point to the feature named. Record access/help separately; shown, shown with hel
 
 Shown: Accept a visible feature of the square drawing, half-square triangles or real cube. | Not yet seen: Names an absent feature.
 
+Describe the response. Names an absent feature.
+
 ## s07-K120-tri
 
-Finish this partly filled square.
+What shape do the two pieces make?
 
-Answer: A matching half-square triangle covers the remaining half of a square.
+Answer: A square. Rectangle is also correct because the square is a rectangle.
 
-Adult places one triangle inside a square outline; turn the loose half-square to fit without gaps or overlaps. Record access/help separately; shown, shown with help, not yet seen.
+Start with one half-square triangle on the outline. Fit its mate along the long side. Accept either correct name.
 
-Shown: A matching half-square triangle covers the remaining half of a square. | Not yet seen: Leaves a gap.
+Shown: A rectangle. | Not yet seen: Leaves a gap and identifies just the triangle.
+
+Error K. Leaves a gap.
 
 ## s07-P120
 
@@ -100,6 +116,8 @@ Supplied partial practice only. Immediate feedback; record support. At most two 
 
 Shown: Restore full-side contact in adult-started eight-square strip. | Not yet seen: Leaves a gap.
 
+Error K. Leaves a gap.
+
 ## s07-W120-ones
 
 Count with me from one to twenty.
@@ -109,6 +127,8 @@ Answer: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.
 Review earlier counting sequence. Three simultaneous minutes daily including supplied-start echoes; no individual judgment from chorus.
 
 Shown: Echoes through twenty. | Not yet seen: Skips a word.
+
+Describe the response. Skips a counting word.
 
 ## s07-W120-tens
 
@@ -120,15 +140,19 @@ Review Oral tens to one hundred, u06-1. Two simultaneous echo minutes daily, no 
 
 Shown: Echoes sequence. | Not yet seen: Skips tens word.
 
+Describe the response. Skips a counting word.
+
 ## s07-X120a
 
 Fill this outline with these pieces.
 
 Answer: One square and two half-square right triangles cover the two-square rectangle without gaps or overlaps. Square at either end and either diagonal are valid.
 
-Look for complete coverage and traced joins on paper. | Shape: Independently complete an outline construction; practice repairs partial fills, never this rectangle or complete three-piece construction.
+Keep the build or its traced joins. Judge coverage without gaps or overlaps. Accept either orientation and any correct construction. An adult may trace at the child’s direction.
 
 Shown: Fully covers the rectangle, traces joins. | Not yet seen: Leaves a visible gap.
+
+Error K. Leaves a visible gap.
 
 ## s07-X120b
 
@@ -136,9 +160,11 @@ Write how many pieces you used.
 
 Answer: A numeral matching the pieces actually used. The complete target uses 3: one square and two triangles. If an incomplete build uses only two pieces, a matching 2 shows its count but not complete coverage.
 
-Reserved independent second question on the separate exit master, not teaching practice. Count each used piece once, separately from the geometry judgment. Three for a complete target; accept another accurate count of an incomplete build. Formation is separate: dictated numeral records access, not independent formation. | Shape: Self-composed whole-to-numeral record; practice corrects supplied counts only.
+Count each used piece once, separately from the geometry judgment. Three for a complete target; accept another accurate count of an incomplete build. Formation is separate: dictated numeral records access, not independent formation.
 
 Shown: Writes 3 beside the three-piece record. | Not yet seen: Revisits a triangle and writes 4.
+
+Error L. Revisits a triangle and writes 4.
 
 ## s07-K121-match
 
@@ -150,6 +176,8 @@ Keep builds covered. Spread four loose squares wider than six close squares; mat
 
 Shown: Two extras in six after four unique pairs. | Not yet seen: Calls four more because its row is wider.
 
+Error G. Calls four more because its row is wider.
+
 ## s07-K121-strip
 
 Finish this partial strip.
@@ -159,6 +187,8 @@ Answer: The four-square or six-square strip has full-side contact after moving i
 Supply each strip with the last square displaced. Repair separately; cover one before showing the next. Record access/help separately; shown, shown with help, not yet seen.
 
 Shown: The four-square or six-square strip has full-side contact after moving its final square. | Not yet seen: Leaves a gap.
+
+Error K. Leaves a gap.
 
 ## s07-P121
 
@@ -170,6 +200,8 @@ Supplied partial practice only. Immediate feedback; record support. At most two 
 
 Shown: Four pieces linked once to four of six; two extras in six. | Not yet seen: Calls four spread pieces more than six.
 
+Error G. Calls four spread pieces more than six.
+
 ## s07-P121-transfer
 
 Repair this supplied fourteen-piece record.
@@ -180,15 +212,19 @@ Review ten ones and further ones, day 108. Supply ten square marks plus three fu
 
 Shown: Restores fourth further mark, keeps all ten ones. | Not yet seen: Leaves three further and claims fourteen.
 
+Describe the response. Leaves three further and claims fourteen.
+
 ## s07-X121
 
-Mark the build that uses more pieces.
+Show which build has more by marking the extra pieces.
 
 Answer: The six-square L-shaped build. Matching to three rectangles leaves three squares unmatched.
 
-Mark six-piece build despite wider spacing in loose three-rectangle row. Choice alone never proves an unheard explanation. | Shape: Compare completed equal L-shaped outlines with misleading loose-piece spacing; no teaching completed-build comparison or L-shaped case.
+Accept any three extra squares in the right build or its loose row, including three left unmatched by clear one-to-one links. A bare choice leaves the extras unshown. Record G only with evidence of a spacing error.
 
-Shown: Marks six-square build. | Not yet seen: Marks three-rectangle build because its row spreads wider.
+Shown: Pairs each rectangle once and circles the three leftover squares. | Not yet seen: Marks the three rectangles because their row spreads farther.
+
+Error G. Marks three-rectangle build because its row spreads wider.
 
 ## s07-F122-whole
 
@@ -200,6 +236,8 @@ Invented for practice. Rin places four squares and adds two. Supply all six but 
 
 Shown: 6 marks enclosed together, four initial squares and two arriving. | Not yet seen: Keeps arriving two as whole.
 
+Error I. Keeps arriving two as whole.
+
 ## s07-K122-ending
 
 Finish this question: How many pieces are still ___.
@@ -209,6 +247,8 @@ Answer: Missing, for a supplied eight-place strip with six occupied and two empt
 The teacher starts the question; show six placed squares and two empty outlined places. Record access/help separately; shown, shown with help, not yet seen.
 
 Shown: Missing, for a supplied eight-place strip with six occupied and two empty outlined places. | Not yet seen: Names something not countable from the picture.
+
+Describe the response. Names something not countable from the picture.
 
 ## s07-P122
 
@@ -220,6 +260,8 @@ Supplied partial practice only. Immediate feedback; record support. At most two 
 
 Shown: Finishes the question with already placed or still missing and indicates the matching pictured part. | Not yet seen: Gives an ending that the partial picture cannot answer.
 
+Describe the response. Gives an ending that the partial picture cannot answer.
+
 ## s07-P122-repair-matching
 
 Finish the two remaining links in this vertical matching record.
@@ -230,15 +272,19 @@ Draw four loose squares vertically beside six. Supply the first two links; child
 
 Shown: Four upper squares link uniquely to four of six lower squares; two lower squares remain unmatched. | Not yet seen: Calls four more because its row spreads farther.
 
+Error G. Calls four more because its row spreads farther.
+
 ## s07-X122a
 
 Ask a joining story question about this sign.
 
 Answer: An answerable joining story question using both pictured groups, five triangles and two squares, with the whole unknown. Either group may be first. A question counting only one group does not show the addition-story goal.
 
-Each child originates one joining story question about both pictured groups, through usual communication. Require one actor and an unknown whole, without supplying a story or question for the child to repeat. Teacher hears children 1 to 3 on 122; 4 to 9 on 123; 10 to 15 on 124; 16 to 21 on 125; 22 to 27 on 126; 28 to 30 on 127. One 45-second first-question turn each in the existing allocation. Record exact words yourself, never from a partner; save the solution until its question is heard. Single-group counting receives descriptive feedback and is not addition-story evidence. Return written feedback in the next named I or center revision slot. | Shape: Originate a joining story question about an unseen complete sign; practice finishes a teacher-started question about a partial build.
+Say that one person joins both groups and the question is about the whole. Hear the child’s own question through speech, signing or usual communication. Take children 1 to 3 on 122, then six daily on 123 to 126 and 28 to 30 on 127. Allow 45 seconds each. Record exact words before looking at the saved answer. Do not infer a question from marks. Give private feedback on both responses together the next day.
 
 Shown: Rin has two square pieces. Rin adds five triangle pieces. How many pieces does Rin have now? | Not yet seen: Asks only how many squares there are, without a joining story; describe the response without inferring error I.
+
+Error I. Calls the two squares the whole sign before asking how many pieces make the sign.
 
 ## s07-X122b
 
@@ -246,7 +292,8 @@ Mark your question's answer.
 
 Answer: 7 pieces for a valid joining story using both pictured groups: 5 + 2 = 7 or 2 + 5 = 7. Accept seven marks, counted pieces, a spoken solution recorded by the teacher or an optional matching numeral. A correct single-group count alone is not addition-story evidence.
 
-Judge the solution against the child's own recorded joining question. Both pictured groups must form the whole; counting all is valid. If the question is unknown, correspondence remains pending. Hear three different children on this ask in the existing allocation. Keep the original solution for later correspondence; do not substitute a supplied story. | Shape: Solve own novel joining question; practice never originates and solves a whole question.
+Keep the original paper answer sealed for the first question turn. Compare it with the child’s own question, including either order of arrival. Accept any correct representation or directed mark. Note a correct single-group solution separately if the question missed the join. Do not penalize the same story error twice. Wait for the question before giving any feedback.
 
 Shown: Marks seven for own joining question, counting both groups. | Not yet seen: For a whole-unknown joining question, counts only the two added squares as the whole.
 
+Error I. For a total question, counts only two arriving squares as the whole.
