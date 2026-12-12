@@ -29,19 +29,19 @@ The puppet touches the tiles in order, saying "one, two, three, four, five, six.
 <!-- item: sC-E84-3 -->
 <!-- item: sC-E84-4 -->
 
-Teacher only. Use eight movable pieces. Show one layout at a time. Ask the arrangement prompt after the first claim and the order prompt after the second.
+Teacher only. Use nine movable paper tiles. Show one layout at a time. Give each prompt after its claim. Wait before making the next move.
 
-An adult counts the pieces once.
+Count the tiles aloud, touching one at a time in rows.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 112" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5"><rect x="220" y="10" width="38" height="38"/><rect x="270" y="10" width="38" height="38"/><rect x="320" y="10" width="38" height="38"/><rect x="370" y="10" width="38" height="38"/><rect x="220" y="62" width="38" height="38"/><rect x="270" y="62" width="38" height="38"/><rect x="320" y="62" width="38" height="38"/><rect x="370" y="62" width="38" height="38"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 158" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5"><rect x="270" y="10" width="38" height="38"/><rect x="320" y="10" width="38" height="38"/><rect x="370" y="10" width="38" height="38"/><rect x="270" y="60" width="38" height="38"/><rect x="320" y="60" width="38" height="38"/><rect x="370" y="60" width="38" height="38"/><rect x="270" y="110" width="38" height="38"/><rect x="320" y="110" width="38" height="38"/><rect x="370" y="110" width="38" height="38"/></g></svg>
 
-The adult spreads the same pieces into a zigzag.
+Move those tiles into a wide arch. Point to the left end.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5"><rect x="15" y="12" width="38" height="38"/><rect x="102" y="58" width="38" height="38"/><rect x="189" y="12" width="38" height="38"/><rect x="276" y="58" width="38" height="38"/><rect x="363" y="12" width="38" height="38"/><rect x="450" y="58" width="38" height="38"/><rect x="537" y="12" width="38" height="38"/><rect x="624" y="58" width="38" height="38"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 154" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5"><rect x="17" y="106" width="38" height="38"/><rect x="93" y="64" width="38" height="38"/><rect x="169" y="34" width="38" height="38"/><rect x="245" y="16" width="38" height="38"/><rect x="321" y="10" width="38" height="38"/><rect x="397" y="16" width="38" height="38"/><rect x="473" y="34" width="38" height="38"/><rect x="549" y="64" width="38" height="38"/><rect x="625" y="106" width="38" height="38"/></g></svg>
 
 The puppet says, "Wider means more."
 
-The adult points to the other end as the new start. The puppet says, "New start means new amount."
+Point to the right end. The puppet says, "New start means new amount."
 
 ### C
 
@@ -140,4 +140,4 @@ Counting: five squares scattered; record with two filled dots, three empty place
 
 Comparison: three squares, six disks, two supplied correct links. Complete third pair, count both groups, connect extras to more. Supplied caption "fewer" is on disk group for correction. For numeral print error H, place equal-print 3 and 6 under these practice quantities, then connect value to amount. No inequality symbols.
 
-Numerals: three trays empty/two/five with wrong labels 2/5/0 respectively. Count actual pieces, show quantity picture, match/trace/cover/write needed numeral. Explicitly connect none with 0. Remove the model for independent correction. Practice values/formats never appear on the reserved transfer slips.
+Numerals: three trays empty/two/five with wrong labels 2/5/0 respectively. Count actual pieces, show quantity picture, match/trace/cover/write needed numeral. Explicitly connect none with 0. Remove the model for independent correction. Keep the transfer pictures covered during practice.
