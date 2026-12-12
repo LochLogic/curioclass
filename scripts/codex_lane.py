@@ -78,13 +78,13 @@ import subjects  # noqa: E402  (the chain run subjects and their ladders)
 LANES = {
     'math': ['math-kindergarten'] + ['math-grade-%d' % g for g in range(1, 9)] +
             ['algebra-i', 'geometry', 'algebra-ii', 'precalculus', 'calculus', 'statistics'],   # 4-12 added Dec 12 (Lemay)
-    'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
+    'science': ['science-grade-%d' % g for g in range(1, 9)] +
                ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
-    'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
+    'ela': ['english-language-arts-grade-%s' % g for g in range(1, 13)],
 }
 # The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
 # subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
@@ -258,6 +258,10 @@ class Lane:
 
     def stopped(self):
         return (LANES_DIR / 'STOP').exists() or (self.dir / 'STOP').exists()
+
+    def started(self, course):
+        """True once this lane has a queue or a done mark for the course (work it began stays its own)."""
+        return (self.dir / course / 'queue.txt').exists() or any(k.startswith(course + ':') for k in self.done())
 
     def resume_waiting(self):
         """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
@@ -609,6 +613,11 @@ class Lane:
             if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            if not self.started(course) and has_days(course):
+                # Lemay 2026-12-12: lanes write only grades with no days yet; the waterfall run rewrote signed-off
+                # science K and the gated ELA K sections and days (reverted, K left out of both ladders)
+                self.log('%s already has days; skipped (lanes write grades with no days yet)' % course)
+                continue
             if only and (self.dir / course / 'queue.txt').exists():
                 # a course whose every job ONLY lets run is done has nothing to wait for: go up the ladder without
                 # re-gating it (Dec 12: plan fixes reopen a course's unit plans, so a restarted lane holding days
@@ -891,6 +900,11 @@ def units_green(course):
                        text=True, encoding='utf-8', errors='replace', timeout=900)
     m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+def has_days(course):
+    """True when the course already holds lesson day files (courses/<course>/uNN-n/dNNN.md)."""
+    return any((ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md'))
 
 
 def codex_left():
