@@ -8,32 +8,38 @@ credit: All ours.
 ---
 # Section 6.1: Count carefully and keep quantity
 
-A counted collection keeps its membership when order or spacing changes. A circular route needs one start and a stopping boundary. Twelve and fourteen movable squares are teaching cases; thirteen bells and fifteen stickers are held for exits. Twenty is a count, not a teen split. Day 104 models counting out before fluency rehearsal. Teach 20 on day 107 beside four rows of five.
+A counted collection keeps its membership when order or spacing changes. A circular route needs one start and a stopping boundary. Teach with twelve or fourteen movable squares. Keep every exit picture hidden. Keep twenty outside the teen split. Day 104 models counting out before fluency rehearsal. Teach 20 on day 107 beside four rows of five.
 
-Read every printed word aloud. Children use pictures, marks, gesture, home language, speech or directed adult movement. No independent reading, required fingers or public speech. Use 18 point type and high-contrast spaced pictures. Paper squares replace counters, hand-drawn frames replace printing, handwritten cards replace printed numeral cards, pencil replaces crayons. Adult-cut pieces; supervise, and replace mouthed pieces with drawings. Provide everything in class. One optional shared screen enlarges the same paper; no device queue.
+## Materials and routines
 
-Before class, print only that day's practice and sealed exit masters. Print u06-1/counting-mats.md and game-record.md anew as needed; keep paired-frames.md and numeral-cards.md for teaching. Open this section's teacher-key.md privately. It contains all answers and models, never a child's page or display. Print the reserved final sheets only for their collection day. Send u06-1/family.md on day 104. All pictured scenes and quantities are invented for practice; say that aloud.
+Read everything aloud. Say "Invented for practice." Keep all keys private. Use large pictures, gestures, signs and home-language explanations. Children can direct a mark or use their usual writing aid. Record ordinary access separately from mathematical help. A dictated number shows quantity only. Children may pass in public talk.
 
-Re-establish earlier Counting centers, Return and repair, Start and completed-visit marks for fixed pictures and Quantity with a retained numeral across arrangements through fresh square demonstrations. Earlier ledger entries may be planned, not evidence of completed learning. Later sections reuse the u06-1 materials and teacher record. Revisit full ten before paired frames; revisit expression, equation, plus and equals with objects before day 113. Never use reserved pictures or complete independent assessment formats as a demonstration, center choice or repair.
+Give each child paper, a pencil and large counters or adult-cut paper squares. Supervise pieces and replace damaged or mouthed pieces with drawings. Hand-draw the counting mats, frames and numeral cards if needed. Pencil marks work in place of crayons. Fingers are optional. One shared screen can enlarge practice pictures. Keep checks off the screen.
 
-Each teaching day has a sixty-minute budget in days.csv. The five-minute count is simultaneous echo/pointing, not thirty individual turns. Four short mixed-game asks fill five center minutes with immediate object feedback. Fifteen concurrent pairs can alternate two 45-second turns in 1.5 minutes. Hear at most two public volunteers during teaching; anyone may pass. No student timer.
+Use the mats, cards, game record and feedback sheet from section 6.1. Prepare the day's practice picture once. Where the student page already carries the same picture, use one copy. Use the separate master if a picture is missing or obscured. Keep the section's teacher-key.md and the unit record to yourself.
 
-Every eight-minute exit is a half slip: launch 1, simultaneous paper work and six 45-second samples within 6, collect 1. Two-panel exits hear three children on each panel. All return both panels. Drawn explanations count as mathematical evidence; a mark alone never proves an unheard sequence/name. Keep formation separate from quantity understanding. Unheard spoken components stay scheduled in record.md; final conferences provide fresh domain evidence, never retroactive proof of earlier words.
+During Counting centers, fifteen pairs can each take two 45-second turns in a minute and a half. Play four untimed moves with Rin in five minutes. With each move, have children mark one box, then check by moving the squares. During private conferences children work alone. Point out the starting squares, the action sign and the squares that move. Read the prompts before the first conference. Children can cover the picture after hearing each move, mark their box, then uncover the picture and replay the move with loose squares to check.
 
-Use only shown, shown with help, not yet seen. Pending describes scheduling, not a fourth score. Preserve first performance, mathematical help and ordinary access separately. Give written feedback; revise on a later day before final judgment. Return exits next day's Return and repair, except day 118 feedback goes to day 119 revision. More than ten sharing a letter triggers one five-minute action with fresh partial retry. Maximum two actions; further needs stay pending. Never repair with a complete reserved item.
+Use one half slip per child. Use the complete illustrated exit master once, with no duplicate response box. Allow one minute to launch, six for everyone to mark privately and one to collect. During the six minutes hear six children for 45 seconds each. For two prompts allow three minutes per panel, hearing three different children on each. Keep the second prompt covered until its turn. Record only words actually heard.
 
-## Common errors
+Mark each component shown, shown with help or not yet seen. Record the first response. Use an error letter only for a visible method or a child's own explanation. Give individual written or picture feedback after the linked spoken turn. Return work privately in the next Return and repair, or on day 119 in Feedback revision. Use five minutes per repair, at most two. If more than ten children need the same repair, teach it to everyone. Keep other needs on the follow-up list.
+
+## What to watch for
 
 - A: Skips an object. Move counted squares onto marked places.
-- B: Counts circle start again. Flag start; stop before revisiting.
-- C: Selects past requested count. Say target, move completed subset aside.
-- H: Restarts at one. Echo supplied start, then next word.
+- B: Counts circle start again. Flag the start. Stop before revisiting.
+- C: Selects past requested count. Say the target and move the finished group aside.
+- H: Restarts at one. Echo the supplied start and then say the next word.
 - I: Spread means more. Match moved members to former places.
 
-Days 104/105 reserve ten center minutes each for unit 5: revise its earlier written-feedback product on day 104, then assign exactly one unit5-response-A.md through unit5-response-F.md on day 105 according to its first gap. Those letters belong to unit 5. Use the fresh transfer only as evidence of change; rejudge the earlier revised product after class, never score new work immediately.
+## Using the pictures
 
-For one child use count 3, model/rehearsal 6, paper work 8, repair 5, exit 8, thirty minutes. Adult alternates partner roles. Final-window products may need separate sittings; preserve independent response and later feedback/revision. On day 119 use choices 10, earlier-record discussion 5, revision 10, tidy/reflection 5.
+Send the family note on day 104. Use a full frame for three minutes. Ask "How many filled places?" After the marks ask "How do the rows help?" Then use two minutes with eight loose squares. Ask "How many now?" Move the same pieces and ask "How many after the move?" Listen to one 45-second sample in each block. Keep this retrieval unscored.
 
-Unit record: ../u06-1/record.md. Shared supplies and feedback page: ../u06-1/. All masters are original; no visitor, outside photograph, unopened page or unwritten text is needed. Hand drawings are the fallback.
+Allow ten center minutes on each of days 104 and 105 for unit 5. First return the annotated packet for revision. Next day give just one matching response sheet A through F to each child with a gap. Use unit 5 letters only there. Judge the earlier revision after class.
 
-The first five-minute part is the warm-up, named Warm-up counting (Warm-up retrieval on day 104). The opening minutes in days.csv begin after that part; keep the warm-up separate when writing the day.
+Read the mixed labels on the bell and leaf sheets in print order without pointing to a preferred choice. Children can link to a total or dictate it. On day 106 count the same leaves from left to right with ticks above, then from right to left with ticks below. Use the second panel for the spoken start, one mark per word. On day 107 the lower picture shows the buttons after the move. Let children draw their own links.
+
+## At one table
+
+With one child, count for three minutes, model for six, work on paper for eight, repair for five and give the exit for eight.
