@@ -2116,3 +2116,28 @@ s03-R53-review,Selects a long strip because it is nearer.,,,x,Prior-unit review.
 s03-R55-review,Reports a match while a dot or square has no partner.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
 s03-R59-review,Chooses the six squares.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
 s03-R61-review,Points to the six larger pieces.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-K45-face,Faces across the arrow.,,,x,Record the observed response without inferring its cause.
+s03-R45-sort,A strip on the disk mat.,,,x,Record the observed response without inferring its cause.
+s03-R45-mat,Counts both mats together.,,,x,Record the observed response without inferring its cause.
+s03-R45-order,Larger count first.,,,x,Record the observed response without inferring its cause.
+s03-R45-track,One square has no mark.,,,x,Record the observed response without inferring its cause.
+s03-R45-greater,Chooses the smaller numeral.,,,x,Record the observed response without inferring its cause.
+s03-R45-fewer,Selects the group with unmatched extras.,,,x,Record the observed response without inferring its cause.
+s03-R45-equal,Leaves a dot on each side unpaired.,,,x,Record the observed response without inferring its cause.
+s03-R45-stop,Takes all the slips.,,,x,Record the observed response without inferring its cause.
+s03-R45-total,Gives a larger total after spreading.,,,x,Record the observed response without inferring its cause.
+s03-R45-last,No total indicated.,,,x,Record the observed response without inferring its cause.
+s03-R45-join,Keeps the starting count.,,,x,Record the observed response without inferring its cause.
+s03-R46-sort,A strip on the disk mat.,,,x,Record the observed response without inferring its cause.
+s03-R46-mat,Counts both mats together.,,,x,Record the observed response without inferring its cause.
+s03-R46-order,Larger count first.,,,x,Record the observed response without inferring its cause.
+s03-R46-track,One square has no mark.,,,x,Record the observed response without inferring its cause.
+s03-R46-greater,Chooses the smaller numeral.,,,x,Record the observed response without inferring its cause.
+s03-R46-fewer,Selects the group with unmatched extras.,,,x,Record the observed response without inferring its cause.
+s03-R46-equal,Leaves a dot on each side unpaired.,,,x,Record the observed response without inferring its cause.
+s03-R46-stop,Takes all the slips.,,,x,Record the observed response without inferring its cause.
+s03-R46-total,Gives a larger total after spreading.,,,x,Record the observed response without inferring its cause.
+s03-R46-last,No total indicated.,,,x,Record the observed response without inferring its cause.
+s03-R46-join,Keeps the starting count.,,,x,Record the observed response without inferring its cause.
+s03-K47-turn,Claims the piece grew.,,,x,Record the observed response without inferring its cause.
+s03-K48-end,Points past the corner.,,,x,Record the observed response without inferring its cause.
