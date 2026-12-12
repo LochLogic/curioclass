@@ -91,3 +91,29 @@ The main preparation burden is on days 35, 42 and 58 to 62. Have the two-sided s
 ## For the lower layers
 
 No day files were opened. The only day-row lookup was for days 84 and 85 to test the promise in u04-5.md:134. Day 84 provides five Carried records minutes and day 85 reuses earlier evidence. No extra story or equation collection is indicated. Printed layouts, actual credits, teacher word counts and the physical materials remain outside this plan read.
+
+## Fixes applied (2026-12-11)
+
+1. **Applied.** s03 and sections 3.1 to 3.4 now use one named position description in each F1 turn. Log the shape and position separately. Day 58 collects marks only.
+2. **Applied.** Day 20 asks children to explain the unchanged count with five old-to-new trails or a marked move and scribed reason. O20 stays separate.
+3. **Applied.** P43 uses a divider after six of ten printed peppers, leaving four outside. E43 alone places three loose toppings on the pizza.
+4. **Applied.** Day 83 D now requires marks linking each part and the whole in both equation orders. Bare links leave the reason open.
+5. **Applied.** Days 45 and 46 each offer a fresh task for the actual missing component. Save the response and support with that component.
+6. **Applied.** Corrected the deadline in s02 field 5. The day 44 days.csv note requires day 45 revision before judgment and handbacks.csv funds that return. Keep the section schedules and judge after class on day 45.
+7. **Applied.** s03 and section 3.4 ask for the most exact shared name. Section 3.2 models square within the rectangle family. Honor explained broader matches under the old cue.
+8. **Applied.** E40 now places and traces 10 at the greater end of a directed strip with equal-print 10 and 2. F3 and O40 retain print-size contrasts.
+9. **Applied.** F2esame offers more or both. Six pairs justify both groups. Own-count rules remain in force.
+10. **Applied.** E37 offers multiple squares and drawing room. Six is the successor. Keep unobserved methods open.
+11. **Applied.** E38 requires quantity or counting-order evidence for production. A choice of 8 alone records recognition. Updated the s02 key.
+12. **Applied.** Day 34 models both icons. Day 35 points to each as read and supplies a movable strip for resuming work.
+13. **Applied.** O32 starts with two of eight rings moved. The fifth position is three farther along the path.
+14. **Applied.** Section 3.5 now sends six language turns or one live comparison and at most two turns. Carry missed names through the next roster and leave overflow open.
+15. **Applied.** Section 1.5 matches the receiving sequence of five minutes for leaves, three for cues and two for revision. Return and mark on day 21.
+16. **Applied.** The one-child day 40 uses five minutes for E39 and O39 feedback and retains the full paper and reason times within thirty minutes.
+17. **Applied.** O39 uses seven disks against four with three dispersed extras. Record I only on observed reversal.
+18. **Applied.** Day 55 checks larger-heavier and about-equal cartons before the reserved small heavier envelope. Keep observations separate from marks.
+19. **Applied.** E49 points a narrow isosceles triangle left. E50 tilts a thin scalene triangle up and right. Repair uses other proportions.
+20. **Applied.** Day 2 repair follows five adult-led touches. E2 reserves independent fixed-picture tracking.
+21. **Applied.** Updated planned A1a, A1b and the companion A1c notes in all three sections through the ledger command. Eight, eight, eight and six conferences at 3.5 minutes each total 105 minutes.
+22. **Applied.** s02 now credits F2 to the retained day 23 products, day 40 paper and days 40 to 42 reasons.
+23. **Applied.** s01 places the five-minute repairs in the named Return and repair part. Day 18 keeps its separate response.
