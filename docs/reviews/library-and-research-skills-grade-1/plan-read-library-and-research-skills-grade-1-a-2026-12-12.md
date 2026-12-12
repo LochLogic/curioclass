@@ -80,3 +80,29 @@ The planning check used the named field 10 sources and explicit source-to-check 
 | Stem | 0 | 1 |
 | Time | 6 | 0 |
 | **Total** | **14** | **8** |
+
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Replaced the day 19 title throughout with *An Oriole's Nest Site*. The cover hides the tested features. The byline, views and both credit marks remain.
+2. Applied. Day 26 uses movable words with six verbatim dictations, two on the short path. Both private responses remain. Six parallel listeners cover 45 seconds per ask if needed.
+3. Applied. Day 19 retains both live accounts and the handoff. The frame's brief station turns fit one teacher. At 45 seconds per answer use four staffed tables, five on the short path.
+4. Applied. Day 23 makers compose or dictate and save the picture cue. Day 25 allows a neutral reread and the maker's own retelling.
+5. Applied. Day 11 secures individual folded responses or private speech before the cases. Keep the frame's two-word walk at every seat. Five listeners cover six longer turns apiece.
+6. Applied. Day 5 collects both boxes before the reveal, then pairs each reason sketch with a private turn. The shorter walk overlaps only the strip work. Three listeners cover longer turns, four on the short path.
+7. Applied. The clock choice and reason groups use separate private slips at once. Close scores the retained moves with no public key.
+8. Applied. On day 18 the teller matches words directly below the originals on a folding strip. Day 19 keeps the detached long-title task.
+9. Applied. Day 18 first opens *Robin Colors* or *Building a Cup*. E18b uses the selected cover and actual note. Day 15 retains its model credits.
+10. Applied. Day 9 pairs protect tags and notice a change in still prints. E9 reserves independent closing and an original alert.
+11. Applied. Day 11 tests a proposed switch away from the assigned page and a worrying replacement after a page turn. Keep the name request folded inside the pass until repair.
+12. Applied. The private prompt specifies the two protected practice tags. Score name and school together. Redirect other safe advice without eliciting personal details.
+13. Partly applied. Unit 1 identifies kindergarten 1.1 and 2.1 as planned only. Scope lines 31-32 and 67 and the day 1 note in days.csv still assert use. The lead must correct those sources and regenerate the unit table.
+14. Applied. Days 1, 2, 3 and 17 keep individual recall, box, choice and finding marks for checking. Unheard speech stays blank.
+15. Applied. All four unit checklists use shown, shown with help, not yet seen, with separate criteria and blank unsampled cells.
+16. Applied. E23 introduces two facts with a pause and asks for the second fact. Label and credit remain separate.
+17. Applied. E22 keeps the question and contents marks with the chosen page so the teacher can distinguish A and G.
+18. Applied. E1 completes an unfinished display caption before the leaf opens. E2 retains the paired whisper and new wonder.
+19. Applied. Day 11 retains the heading and number before unfolding the spread. The printed frame changes the viewing angle.
+20. Partly applied. Unit 4 and section 4.1 identify the supported draft and independent revision. Scope line 163 controls withdrawal on day 25. The lead needs to reconcile this with the library approach at lines 71-73.
+21. Applied. Nico alone imagines the race in the blurb and cover scene.
+22. Applied. All four source records identify memory-based expectations. Unit 4 carries the dove profile as a lead and identifies the feeding discussion and museum caption read for the two animal claims. Source rows remain for the data stage.
