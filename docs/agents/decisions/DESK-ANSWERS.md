@@ -2758,3 +2758,24 @@ the review's other recommendations as part of the foundation), these win.
   and scope unit 1 (days 1 to 24); full read of the grade 9 progression plus frame and scope deltas, all PASS
   (docs/reviews/progressions/stamp-read-eld-g9-narrate-prog-*). g10-la-narrate's "name an effect" wording is left
   for its own read (later.csv L202).
+
+## 2026-12-11 and 12-12: The Codex waterfall run (Lemay, in the Codex push thread and on cards; logged 2026-12-12)
+
+Logged late, in the continuity sweep of the planning docs; the rules are in COURSE-RUN.md ("The waterfall", stage 6)
+and HANDOFF.md.
+
+- **The waterfall** (Dec 11): one Codex lane per subject for unit plans and one for sections and days; each layer runs
+  one grade behind the layer above (a grade's sections need its units and the next grade's units green; its days need
+  its sections and the next grade's sections green). Max workers. During the run: no Gemini work, no Claude work
+  beyond the planned final reads, the kit and foundation held still.
+- **Keys after days** (Dec 11, kit 18): a unit's key read runs on its printed day pages after the days are written.
+- **Core section plans open to Codex**, plus social studies grade 5 days (Dec 11).
+- **Effort** (Dec 11, 22:13 MST): every Codex job on gpt-6.3-astra at high, not xhigh; high used about 30 percent
+  less input on writing jobs with no worse work.
+- **Day batches** (Dec 12): day jobs write 8 to 12 days (was 4 to 6), so the fixed setup of a job spreads over more
+  days (PR #1106; queues made earlier keep their batches).
+- **Non-core day hold** (Dec 12): the seven subjects outside the core four write sections but no data or days until
+  the owner lifts the hold (PRs #1112, #1163). Why: days cost about 0.10 to 0.15 percent of a weekly pool each, so the
+  pool goes to the core four's days first.
+- **Soft stop** (Dec 12, 14:46 MST): all lanes stopped at 85 percent of the pool used, 15 percent saved. The
+  post-session review and its four open calls: https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.

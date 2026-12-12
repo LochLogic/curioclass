@@ -16,7 +16,7 @@ docs/COURSE-RUN.md stages 1 to 4 (PRODUCTION-PATH.md is the record); its scripts
 | Sensitivity, safety, answer key, text | | sensitivity-read | Fresh agents; there are no outside human readers (settled 2026-11-14, see DESK-ANSWERS) |
 
 Sections, days and lessons run by docs/COURSE-RUN.md stages 5 and 6 (since 2026-11-20): per grade, section plans,
-a plan read and fix, plan data and keys, ledger-gated day jobs of 4 to 6 days, a grade-close sample read and a
+a plan read and fix, plan data and keys, ledger-gated day jobs of 8 to 12 days, a grade-close sample read and a
 retool. The job templates are the versioned kit in docs/pipeline/kit/ and `scripts/coursegen.py` writes a run's
 queue. The unit-jobs table below is the older day pipeline, kept as a record; it is not the current cadence.
 

@@ -60,3 +60,8 @@ faults. Scope reads often surface frame slips: fix them with a short delta read 
 - ELA's progression node is `prog english-language-arts <grade>`, never `prog ela`.
 - Signed-off days hit by a layer-above fix follow the ripple rule in DESK-ANSWERS (2026-12-06): check each flagged
   day against its new row, restamp the matches, fix small things in the day file, file the rest red.
+- Merge final-read pull requests with a merge commit, never squash: `chain.py trust` blames each stamp row to its
+  signed commit, and a squash loses it.
+- The core electives (precalculus, calculus, statistics, earth and space, environmental science, psychology) are not
+  chain courses, so `chain.py queue --final` never lists them: find units whose latest stamp is a Codex pass and file
+  the Claude read without `--final`.

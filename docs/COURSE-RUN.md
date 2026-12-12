@@ -1,6 +1,6 @@
 # Course run: from a subject to finished days
 
-Draft 3, 2026-11-20. The repeatable process for building any subject, core or elective, from pre-work to finished
+Draft 3, 2026-11-20 (waterfall and day batches added 2026-12-12). The repeatable process for building any subject, core or elective, from pre-work to finished
 days. PRODUCTION-PATH.md keeps the record of why the core was planned top down. Decisions behind this process,
 including course shape, dose and lanes, are logged in docs/agents/decisions/DESK-ANSWERS.md.
 
@@ -21,11 +21,18 @@ including course shape, dose and lanes, are logged in docs/agents/decisions/DESK
 | 3. Course frames, then scopes and sequences | course | grade by grade, pilot course first | units and every day in order |
 | 4. Unit plans | unit | grade by grade, unit by unit | goals with exits, practice and reviews |
 | 5. Section plans, plan data and keys | unit | per grade, unit by unit, unit 1 probe first | items, answers, sources, pieces |
-| 6. Days | 4 to 6 days | per grade, day by day, ledger-gated | finished, checked days |
+| 6. Days | 8 to 12 days | per grade, day by day, ledger-gated | finished, checked days |
 | 7. Course finish | course | grade by grade | a signed-off course |
 
 Stages 1 to 4 plan every grade before any section is written. Stages 5 and 6 then run as a pair, one grade at a
 time: a grade's section plans, then its days, then a retool, then the next grade.
+
+**The waterfall** (Lemay, 2026-12-11). Codex runs the layers as lanes, each one grade behind the layer above: a
+grade's sections start once its units and the next grade's units are green, and its days once its sections and the
+next grade's sections are green. Key reads come after days (stage 5, "Keys after days"). Unit plans run in
+`scripts/codex-night/unit_lanes.py`, sections and days in `scripts/codex_lane.py` (one lane per subject). Only the
+core four subjects write days today; the other subjects stop at sections and plan data until the owner lifts the
+day hold (2026-12-12; `build/lanes/<lane>/ONLY` on the PC).
 
 ### The same five parts at every stage
 
@@ -125,12 +132,14 @@ time: a grade's section plans, then its days, then a retool, then the next grade
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
   2026-11-30 rest on their older reports. A failure in a gate's baseline is known, not fixed.
-- **Runner:** for math and ELA this stage runs unattended in [pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md)
-  (scripts/section_run.py), one lane per subject; paused 2026-11-27 (HANDOFF).
+- **Runner:** stages 5 and 6 run unattended in `scripts/codex_lane.py`, one lane per subject (the waterfall, section
+  1). The older section runner ([pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md), scripts/section_run.py) is
+  has not run since the 2026-11-27 pause.
 
 ### Stage 6. Days (per grade, in order)
 
-- **Make:** 4 to 6 days a job from the skeleton. A job starts only when its ledger gate is open, and it moves its
+- **Make:** 8 to 12 days a job from the skeleton (4 to 6 until 2026-12-12; `coursegen.py --day-min/--day-max`,
+  queues made before then keep their old batches). A job starts only when its ledger gate is open, and it moves its
   ledger rows to stage written.
 - **Check:** lesson structure, one-ask items, exit slot and marking time, turn-taking time, review claims and
   copied exit text; the lead's targeted check at every hand-back; at grade close, a sample read of 10 days by two
