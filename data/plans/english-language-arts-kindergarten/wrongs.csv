@@ -777,3 +777,8 @@ s01-P3-4,He changed up.,,,A,Names an unchanged word.
 s01-P3-5,On the grass.,,,x,Gives a place without a duration clue.
 s01-P4-1,His arms hung down.,,,x,Points to a different detail in the same scene.
 s01-P4-2,It shows him waiting.,,,B,Describes another moment.
+s01-P6-1,They flew a kite.,,,A,Substitutes an action absent from the story.
+s01-P6-2,Points to the far right.,,,H,Begins at the end of the line.
+s01-P7-1,"Wait and see, with no indication of a turn.",,,x,Gives only the wait instruction.
+s01-P7-2,Taps twice.,,,x,Divides one syllable into smaller sounds.
+s01-P8-1,He looked at the ground.,,,B,Uses the earlier disappointed moment.
