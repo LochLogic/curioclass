@@ -13,12 +13,11 @@ Teacher only. Never print this page; it answers the printed piece [cards-exit-28
 
 ## Day 28
 
-- **X28a** asks: Invented for practice. People want a toy boat to stop at its dock. A toy boat is pushed on a dry floor, touches a card guide, and turns away from the dock. Touch the place where the boat should end to say the guide worked.
-  - Answer: The dock: the boat would have to end at the dock. Touching the guide, or the place the boat turned to, is error E. This exit is response and is not scored.
-  - Wrong: Touches the guide. (error E, lets the look of the guide outweigh the result)
-  - Wrong: Says the guide is neat. (error E, ignores the result picture)
-- **X28b** asks: Same pictures of the boat and the guide. Touch the place on the path where the boat began to turn.
-  - Answer: The place where the boat touches the card guide. This exit is response and is not scored.
-  - Wrong: Touches a spot near the guide before the touch. (error D, places the turn before the contact)
+- **X28a** asks: 28A, request. Where should the boat finish for this guide to work?
+  - Answer: At the dock in the request.
+  - Wrong: At this nice guide because it looks right. (error E, Trusts appearance over a failed result)
+- **X28b** asks: 28A, trip. Follow the path back to where the boat first turned.
+  - Answer: Stop at the bend where the guide touches the boat's route.
+  - Wrong: It turned before touching because the guide was near. (error D, Attributes a turn to nearness across a gap)
 
 <!-- end keys -->

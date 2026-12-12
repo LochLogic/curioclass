@@ -9,16 +9,16 @@ credit: ours
 
 ## English
 
-In this unit we roll a soft ball down a low ramp and ask: how can we make it reach a tower of blocks? First we find out what we want to be different. Then we try one idea, test it, and look at what happened. A try that misses is still a good result, because it tells us what to change next.
+How can a ball get all the way to a tower of blocks? In class we try a low ramp. We mark where the ball stops. If it misses, we still have a clue for our next try.
 
-Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
+Ask your child, “What did you change?” Then ask, “What did the ball do?” Your child can show the trip with a finger, draw it or tell you in any language.
 
-One easy thing to try: roll a soft ball toward a cup, or a block, and ask, "What do you want to happen?" Change one thing, roll it again, and ask, "Did it do what you wanted?" Roll only when everyone watching wears safety glasses; without them, draw the rolls instead. Any answer is a good answer. There is nothing to send back to school.
+There is nothing to buy or send back.
 
 ## Spanish
 
-En esta unidad hacemos rodar una pelota blanda por una rampa baja y nos preguntamos: ¿cómo podemos lograr que llegue a una torre de bloques? Primero averiguamos qué queremos que sea diferente. Luego probamos una idea, la ponemos a prueba y miramos qué pasó. Un intento que falla también es un buen resultado, porque nos dice qué cambiar después.
+¿Cómo puede llegar una pelota hasta una torre de bloques? En clase probamos una rampa baja. Marcamos dónde se detiene la pelota. Si no llega, tenemos una pista para el próximo intento.
 
-Su hijo o hija no necesita leer ni escribir. Puede señalar, dibujar, actuar o contarles en cualquier idioma.
+Pregúntele a su hijo o hija «¿Qué cambiaste?». Luego pregunte «¿Qué hizo la pelota?». Puede mostrar el camino con un dedo, dibujarlo o contárselo en el idioma que prefiera.
 
-Algo fácil para probar: hagan rodar una pelota blanda hacia una taza o un bloque y pregunten: "¿Qué quieres que pase?" Cambien una sola cosa, háganla rodar otra vez y pregunten: "¿Hizo lo que querías?" Háganla rodar solo si todos los que miran usan gafas de seguridad; si no, dibujen los intentos. Cualquier respuesta sirve. No hay nada que devolver a la escuela.
+No hace falta comprar nada ni enviar nada a la escuela.

@@ -13,49 +13,45 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-2
 
 ## Day 20
 
-- **X20** asks: Invented for practice. Pip rolled a small ball toward a tower of cups. The picture shows the ball stopped short of the tower. Before anyone builds anything, say what needs to change.
-  - Answer: The ball needs to reach the tower: what is wanted is the ball at the tower, not stopped short of it.
-  - Wrong: Says a bigger ramp. (error B, names a tool in place of what people want)
-  - Wrong: Says just build it, with no want named. (error A, starts to build before saying what is wanted)
+- **X20** asks: 20F, cups. What would you ask about getting from here to the cups before trying a fix?
+  - Answer: A question linking the stop to the wanted reach.
+  - Wrong: Build first and ask later. (error A, Builds before finding out the need)
+  - Wrong: My big ramp is the problem we need. (error B, Substitutes a tool for the wanted change)
 
 ## Day 21
 
-- **X21** asks: Invented for practice. Pip's toy car rolled off a card ramp and stopped short of its garage square. Say the problem in one sentence: The car stops ___. We want it to ___.
-  - Answer: The car stops short of the garage square. We want it to reach the garage.
-  - Wrong: Says build a longer ramp instead of stating the problem. (error A, starts to build before finding out)
-  - Wrong: Says what color the car is. (no letter, a fact the problem cannot use; no register letter fits, record not yet seen, or shown with help after a prompt)
+- **X21** asks: 20F, car. How would you tell Pip the car problem in one sentence?
+  - Answer: The car stops outside when it needs to get inside the garage.
+  - Wrong: Build it longer before we find out. (error A, Builds before finding out the need)
 
 ## Day 22
 
-- **X22a** asks: Invented for practice. Pip pushed a toy wheel on two days. On the first day it stopped short of the cone. On the second day it stopped at the cone. Did the wheel start faster on the second day? Touch yes, no, or we cannot tell.
-  - Answer: We cannot tell: where it stopped does not show how it started, and nobody watched the start.
-  - Wrong: Touches yes. (error C, takes a farther stop as a faster start)
-  - Wrong: Says it went farther so it was faster. (error C, takes distance for how it started)
-- **X22b** asks: Invented for practice. Pip wants the ball to reach the toy cup on the floor. Use your ramp cards to build a low ramp for the cup.
-  - Answer: A card ramp resting on one or two book cards, its low end toward the cup: a low ramp aimed at the target.
-  - Wrong: Lays the ramp on a tall stack of books. (no letter, not a low ramp; no register letter fits, record shown with help once one book is taken away)
-  - Wrong: Points the ramp away from the cup. (no letter, the ramp does not aim at the target; no register letter fits, record not yet seen, or shown with help after a prompt)
-- **X22c** asks: Invented for practice. Pip built a low ramp for the cup and covered it in stickers, so it looks very strong. The test picture shows the ball stopped short of the cup. Point to where the ball should be to say the ramp worked.
-  - Answer: The cup: the ball would have to reach the cup. Pointing to the stickers or the ramp is error E.
-  - Wrong: Points to the stickers or the ramp. (error E, lets the look of the ramp outweigh the result)
-  - Wrong: Says it looks good so it worked. (error E, ignores the result picture)
+- **X22a** asks: 20F, wheel. Was the second start faster?
+  - Answer: Cannot tell. Both pictures show stops only.
+  - Wrong: Yes, it went farther. (error C, Uses stopping distance as proof of a faster start)
+- **X22b** asks: 20F, cup. Make a low ramp aimed at Pip's cup.
+  - Answer: Support the back with one or two low books. Aim the low end from the launch area toward the cup.
+  - Wrong: The high end faces the cup so it will roll uphill by itself. (error G, Expects a free ball to roll uphill from rest)
+- **X22track** asks: 20F, trip. Trace your ball's trip to its stop.
+  - Answer: The trace follows that child's actual roll. Any touch of the cup picture counts as reaching it, even in passing.
+  - Wrong: I missed but drew a hit because I wanted one. (error H, Exchanges the observed and intended results)
+- **X22c** asks: 20F, stickers. Mark the finish Pip needed for this ramp to work.
+  - Answer: The cup footprint.
+  - Wrong: The stickers make it look strong, so this short stop works. (error E, Trusts appearance over a failed result)
 
 ## Day 23
 
-- **X23** asks: Invented for practice. Pip rolled a toy bus down one ramp four times. The four pictures show: reached, reached, stopped short, reached. Pip will now roll a new toy truck once down the same ramp. Say your prediction: I think ___ because I saw ___.
-  - Answer: A prediction that does not say always, with a picture as the reason: for example, it may reach or may stop short, because the bus reached three times and stopped short once.
-  - Wrong: It reached before, so it always will. (error F, takes the successes for always)
-  - Wrong: Says it will always reach. (error F, one trial treated as proof)
-  - Wrong: Says it will reach and gives no picture. (no letter, no reason from the pictures; no register letter fits, record shown with help once a picture is pointed to)
+- **X23** asks: 20F, bus. What do you think the ball might do, going by Pip's tries?
+  - Answer: It might reach like trips one, two or four, or fall short like trip three. The ball has yet to run.
+  - Wrong: It got there once so it always will. (error F, Treats one success as a guarantee)
 
 ## Day 24
 
-- **X24a** asks: Invented for practice. Pip's toy truck rolled straight past a card bumper that sat beside its path with a clear gap, and missed the garage square. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___.
-  - Answer: Move the bumper onto the truck's path so the truck touches it, because in the picture the truck went by without touching.
-  - Wrong: I move the bumper closer to the path, with a gap. (error D, a nearby bumper is taken as the cause of the turn)
-  - Wrong: Says make the truck go faster. (no letter, changes the truck, not the bumper; no register letter fits, record not yet seen, or shown with help after a prompt)
-- **X24b** asks: Invented for practice. A toy truck rolled toward a card bumper and turned. Three marks are on its path: one well before the bumper, one where the truck meets the bumper, one far after. Touch the mark where the truck began to turn.
-  - Answer: The mark where the truck meets the bumper, the touch.
-  - Wrong: Touches the mark well before the bumper. (error D, places the turn before the contact)
+- **X24a** asks: 20F, truck. What bumper change would you try because of this picture?
+  - Answer: Move or extend the bumper across the gap into the track to try a turn toward the garage.
+  - Wrong: Leave a gap so it turns just from getting close. (error D, Attributes a turn to nearness across a gap)
+- **X24b** asks: 20F, dots. Circle the dot where the truck first changed its way.
+  - Answer: The dot at the bend against the bumper.
+  - Wrong: The earlier dot because the wall was already close. (error D, Attributes a turn to nearness across a gap)
 
 <!-- end keys -->

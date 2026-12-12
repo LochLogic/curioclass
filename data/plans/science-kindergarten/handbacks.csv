@@ -25,20 +25,20 @@ from_day,to_day,what,where,minutes,error,note
 17,19,s02-X17b,Return,3,F,Move planning earlier. All day 19 returns share two caption minutes and three revision minutes. Private return. Read marked cues only after all groups finish.
 18,19,s02-W1b,Return,0,B,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
 18,19,s02-W2,Return,0,A,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
-20,21,s03-X20,Return and repair,3,A,"put the want picture before the idea picture; the larger group works with the teacher, the rest use the want and idea cards in pairs"
-20,21,s03-X20,Return and repair,3,B,swap the tool card for the want card; shares the six minutes with A
-21,22,s03-X21,Return and repair,5,A,"one repair only: the class retells keep, change, watch and orders the want picture first"
-22,23,s03-X22a,Return and repair,3,C,"two lanes, two pushes, watch the start, then lay the stopping dots beside it"
-22,23,s03-X22c,Return and repair,2,E,"match each result picture to the want picture, yes or no"
-23,24,s03-X23,Return and repair,5,F,lay the reached and missed pictures side by side and say sometimes
-24,25,s03-X24a,Return and repair,5,D,"roll past a bumper with a gap, then into it; each child puts a finger on the touch"
-24,25,s03-X24b,Return and repair,0,D,"finds the touch on the drawn path, inside the same five minutes"
-25,26,s03-X25b,Return and repair,3,A,"want picture first, then try one; the larger group works with the teacher"
-25,26,s03-X25a,Return and repair,2,B,swap the tool card for the want card
-26,28,s03-X26b,Return and revise,2,D,find the touch on the child's own path and put a finger on it; day 27 has no repair
-26,28,s03-X26a,Return and revise,2,E,"match the result picture to the want picture, yes or no"
-27,28,s03-P1a,Read the captions,3,A,the day 27 caption strip for A is read once to the group that shares it and written on the mat
-27,28,s03-P2a,Read the captions,0,B,"the caption strip for B, inside the same three minutes"
+20,21,s03-X20,Return,3,A,"put the want picture before the idea picture; the larger group works with the teacher, the rest use the want and idea cards in pairs"
+20,21,s03-X20,Return,3,B,swap the tool card for the want card; shares the six minutes with A
+21,22,s03-X21,Return,5,A,"one repair only: the class retells keep, change, watch and orders the want picture first"
+22,23,s03-X22a,Return,3,C,"two lanes, two pushes, watch the start, then lay the stopping dots beside it"
+22,23,s03-X22c,Return,2,E,"match each result picture to the want picture, yes or no"
+23,24,s03-X23,Return,5,F,lay the reached and missed pictures side by side and say sometimes
+24,25,s03-X24a,Return,5,D,"roll past a bumper with a gap, then into it; each child puts a finger on the touch"
+24,25,s03-X24b,Return,0,D,"finds the touch on the drawn path, inside the same five minutes"
+25,26,s03-X25b,Return,3,A,"want picture first, then try one; the larger group works with the teacher"
+25,26,s03-X25a,Return,2,B,swap the tool card for the want card
+26,28,s03-X26b,revise,2,D,find the touch on the child's own path and put a finger on it; day 27 has no repair
+26,28,s03-X26a,revise,2,E,"match the result picture to the want picture, yes or no"
+27,28,s03-P1a,captions,3,A,the day 27 caption strip for A is read once to the group that shares it and written on the mat
+27,28,s03-P2a,captions,0,B,"the caption strip for B, inside the same three minutes"
 33,34,s04-X33a,Return and repair,3,A,"touch the pot that had water, drooping then watered; the larger group works with the teacher"
 33,34,s04-X33b,Return and repair,2,B,touch the greener plant and say what it had; shares the five minutes with A
 34,35,s04-X34a,Return and repair,3,C,"the two pictures side by side: animals eat, a plant is not fed a meal"
@@ -173,3 +173,42 @@ from_day,to_day,what,where,minutes,error,note
 17,19,s02-P17-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
 17,19,s02-P17-2,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
 19,20,s02-F2a,Retrieval,0,D,Day 19 return after all replies. Return the judgment with the other cues on day 20. Give the possibility hint for an explicit guarantee.
+22,23,s03-X22b,Ramp,5,G,Return both together. Reverse the slope and compare paths. Keep the observed stop apart from the wish. Use five minutes total.
+22,23,s03-X22track,Ramp,0,H,Return both together. Reverse the slope and compare paths. Keep the observed stop apart from the wish. Use five minutes total.
+27,28,s03-P1b,captions,0,H,Private mat after all replies. Share P1a caption time and the same two revision rounds. Use a neutral picture cue if needed.
+27,28,s03-P1c,captions,0,H,Private mat after all replies. Share P1a caption time and the same two revision rounds. Use a neutral picture cue if needed.
+27,28,s03-P2b,captions,0,I,Private mat after all replies. Share P1a caption time and the same two revision rounds. Use a neutral picture cue if needed.
+27,28,s03-P2mat,captions,0,,Private mat after all replies. Share P1a caption time and the same two revision rounds. Use a neutral picture cue if needed.
+27,28,s03-P2c,captions,0,A,Private mat after all replies. Share P1a caption time and the same two revision rounds. Use a neutral picture cue if needed.
+28,31,s03-M1goal,Return,0,,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M1push,Return,0,,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M1a,Return,0,C,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M1b,Return,0,C,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M2goal,Return,0,H,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M2set,Return,0,D,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M2,Return,0,D,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M3a,Return,0,D,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-M3b,Return,0,E,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-X28a,Return,0,E,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+28,31,s03-X28b,Return,0,D,Day 28 return motion marks privately after all turns in Read the captions. Revise beside originals. Day 31 return the recorded judgment and unscored section response privately inside the existing parallel unit 3 review. No retest.
+20,21,s03-P20-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+20,21,s03-P20-2,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+21,22,s03-P21-0,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+21,22,s03-P21-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+21,22,s03-P21-2,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+22,23,s03-P22-0,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+22,23,s03-P22-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+23,24,s03-P23-0,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+23,24,s03-P23-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+23,24,s03-P23-2,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+24,25,s03-P24-0,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+24,25,s03-P24-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+25,26,s03-P25-0,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+25,26,s03-P25-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+25,26,s03-P25-2,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+26,28,s03-P26-0,captions,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+26,28,s03-P26-1,captions,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+26,28,s03-P26-3,captions,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+26,28,s03-P26-2,captions,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+27,28,s03-P27-1,captions,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
+28,31,s03-P28-1,Return,0,,Unscored practice. Return work or any observation note in the same private folder as the checks. No new turn.
