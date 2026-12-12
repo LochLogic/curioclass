@@ -110,6 +110,7 @@ DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-st
            'social-studies-grade-5', 'english-language-arts-grade-4'}
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
                'TEXT2', 'CONTINUITY-READ', 'CONTINUITY-FIX'}
+KIND_WORDS = CODEX_KINDS | {'LEAD', 'RETOOL'}   # ONLY words that are job kinds, not course names
 MAKE_KINDS = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2', 'CONTINUITY-FIX'}
 GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2'}
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
@@ -584,7 +585,7 @@ class Lane:
         fails = 0
         for course in LANES[self.subj]:
             only = self.only() or set()
-            if any('-' in w for w in only) and course not in only:   # ONLY may also name the courses to run
+            if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
             if self.gen in subjects.CHAIN_RUN and not self.wait_for_waterfall(course):
@@ -615,6 +616,8 @@ class Lane:
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
                     continue
+                if only and kind == 'LEAD' and step['detail'].startswith('KEYPREP ') and 'KEY' not in only:
+                    continue                    # key prep belongs to the day layer (Lemay 2026-12-12: hold chain days)
                 if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
                         ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
                     continue
