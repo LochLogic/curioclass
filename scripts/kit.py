@@ -125,11 +125,11 @@ def brief(layer, role, course, units=()):
     if role not in ROLES:
         raise SystemExit('kit: role is one of %s' % ', '.join(ROLES))
     prof = profiles()[subject_of(course)]
-    if role == 'write' and prof['adapter'] != 'generic':
-        own = prof['unit_brief']
-        if not own:
-            raise SystemExit('kit: %s unit plans are written by the lead (no writer brief in its profile)' % prof['subject'])
-        return (ROOT / own).read_text(encoding='utf-8')     # arts keeps its own writer brief (PR 657)
+    if role == 'write' and prof['adapter'] != 'generic' and prof['unit_brief']:
+        return (ROOT / prof['unit_brief']).read_text(encoding='utf-8')     # arts keeps its own writer brief (PR 657)
+    # Core subjects had no writer brief (the lead wrote their units). Lemay 2026-12-12: the Codex unit lanes write the
+    # core electives' units (precalculus, calculus, statistics, earth and space, environmental science, psychology)
+    # from the same unit-write kit, filled from the core profile; Claude final reads follow.
     t = (KITS / ROLES[role]).read_text(encoding='utf-8')
     out = render(t, slots(prof, course, units), role)
     if role in ('read', 'final'):     # ELD and library reads carry the late-lean pack (AGENTS.md, Lemay 2026-12-07)
@@ -170,8 +170,7 @@ def problems(subject, build=False):
                 if TOKEN.search(re.sub(r'`[^`]*`', '', b)) and generic:
                     out.append('the %s brief keeps an unfilled {token}' % role)
             except (ValueError, SystemExit) as e:
-                if not (role == 'write' and prof['adapter'] == 'core'):
-                    out.append('the %s brief does not render: %s' % (role, e))
+                out.append('the %s brief does not render: %s' % (role, e))
     if build and cs:
         out += build_all(subject)
     return out
