@@ -85,7 +85,8 @@ LANES = {
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
-    'ela': ['english-language-arts-grade-%s' % g for g in range(1, 13)],
+    'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
+    # ELA K stays: Lemay 2026-12-12 kept the lane's new K sections and days; the lane finishes it (begun, not refilled)
 }
 # The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
 # subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
