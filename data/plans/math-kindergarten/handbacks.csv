@@ -560,3 +560,6 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s02-P19-link,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
 21,22,s02-P21-size,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
 24,25,s02-P24-link s02-P24-totals,Return,0,,Include any observed responses with the dated practice notes in the same five-minute return. Give one private cue and save the revision separately.
+25,26,s02-P25-start,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
+26,27,s02-P26-spaces,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
+28,29,s02-P28-left,Return,0,,Include any observed partner response with the dated practice notes in the five-minute return. Give a private cue with the packet. Keep the revision separately.
