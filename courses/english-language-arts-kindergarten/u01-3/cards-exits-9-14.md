@@ -5,42 +5,65 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 ---
-# Reading the cards, days 9 to 14
+# Exit cards, days 9 to 14
 
-Keep these cues at your table. Give one numbered sheet to each child. Read the slip aloud. Use the picture sheet for the mark or drawing and leave the slip clear. For strips start at the top. For a row start at the left. Keep the pictures hidden during a reading. Give no hints or feedback between linked responses. Accept pointing, signing and home language. Keep returns private.
+Each exit has a card or strip every child marks and a spoken question heard from the day's six. The cards for days 10 to 13 are made up: say aloud each time "This card is made up for practice" and print "invented for practice" at the foot of each. The strips for days 9 and 14 go with a page of the class book, read aloud again. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
 
-## Card 9
+## Day 9 strip: Push, Pull, Roll, page 6
 
-Read Push, Pull, Roll, page 6 without art. From the top say “Going, stopping and turning. Staying still. Going faster and faster.”
+**Read:** page 6 of Push, Pull, Roll, aloud again.
 
-In private ask “Tell one thing a push or pull can change.”
+**Picture:** three pictures in a row, each in a ring: a toy car that goes, stops and turns, with a hand at each step; one toy car standing still; a pole alone.
 
-## Card 10
+**Mark:** circle the picture that tells what the whole page is about. **Spoken:** "Tell me one detail the page gives."
 
-Say “Invented for practice.” Say “The tiny drum is white. The gigantic drum is black.” Indicate the pairs from the left.
+## Day 10 card: two drums
 
-In private ask “Which size word fits the bigger drum?”
+**Read:** "The tiny drum is white. The gigantic drum is black."
 
-## Card 11
+**Picture:** three pairs of drums, each pair in a ring: tiny white and gigantic black; tiny black and gigantic white; two drums the same size.
 
-Say “Invented for practice.” Say “Here are a soft pillow, a hard shell and a soft sock.” Name each pair from the top. Cover the options after the mark. Let the child refer to their pair.
+**Mark:** circle the two drums that fit these words. **Spoken:** "Which word tells you which drum is the big one?"
 
-In private ask “What makes your pair go together?”
+## Day 11 card: three things to sort
 
-## Card 12
+**Read:** "The page says the pillow and the sock are soft. The shell is hard. The shell goes in another group."
 
-Say “Invented for practice.” Say “The light is on. Now the light is off.” From the top say “On, on. On, off. Off, off.” For the private turn set out fixed smooth paper, sandpaper and smooth cloth, in that order. Allow pointing.
+**Picture:** three groupings, each in a ring: pillow and sock together with the shell apart; pillow and shell together with the sock apart; all three together.
 
-In private ask “Show me the rough one.”
+**Mark:** circle the picture of the groups that follows the page. **Spoken:** "What is the rule for the group with the pillow and the sock?"
 
-## Card 13
+## Day 12 card: the light
 
-Say “Invented for practice.” Show the band leader. Say “The toy band marches into the hall.” Cover that scene. Say “The toy cat tiptoes past the dog.” From the left say “High knee and firm foot. Heels up and light steps. Heavy stamp.” Allow fingers or steps in place.
+**Read:** "The light is on. Now the light is off."
 
-In private ask “Show me the band leader's steps.”
+**Picture:** three pairs of small pictures, each pair in a ring: a lamp on and a lamp off; a lamp on and a lamp on; a lamp off and a lamp off.
 
-## Card 14
+**Mark:** circle the pair that shows opposites. **Spoken, with a tray holding sandpaper, smooth paper and a soft cloth:** "Show me the rough one."
 
-Read A Toy Can Turn, page 7 with art hidden. From the left say “Only the top turns. The top and the wheels turn. Only the wheels turn.”
+## Day 13 card: the band and the cat
 
-In private ask “What can you add to our chart from this page?”
+**Read:** "The toy band marches into the hall. The toy cat tiptoes past the dog."
+
+**Picture:** three pictures in a row, each in a ring: the cat on tiptoe; the cat stomping; the cat marching in a line.
+
+**Mark:** circle the picture that shows how the cat moves. **Spoken:** "Show me how the band moves."
+
+## Day 14 strip: A Toy Can Turn, page 7
+
+**Read:** page 7 of A Toy Can Turn, aloud again.
+
+**Picture:** three pictures in a row, each in a ring: a top and a cart side by side, each turning; a top alone; a cart alone.
+
+**Mark:** circle the picture that shows what the whole page is about. **Spoken, to the day's six:** "Tell one new detail from this page to add to our topic chart about things that turn."
+
+## Key (teacher)
+
+- Day 9: the car that goes, stops and turns. Spoken: a push or a pull can make a toy stop, go faster or slower, or turn. Not yet: the car standing still, or "Toys" (K); an idea not on the page (A).
+- Day 10: tiny white and gigantic black. Spoken: gigantic. Not yet: swapped pair or "black" (V).
+- Day 11: pillow and sock, shell apart. Spoken: soft. Not yet: pillow and shell together, or "They are both red" (T).
+- Day 12: on and off. Spoken: the sandpaper. Not yet: on and on (AE); the smooth paper (V).
+- Day 13: the cat on tiptoe. Spoken: firm, even marching steps. Not yet: the cat marching, or tiptoeing for the band (W).
+- Day 14: the top and cart together. Accept one page 7 detail, including the top spinning in place or the cart rolling from place to place. The top alone as topic is K.
+
+Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.

@@ -4,39 +4,33 @@
 
 - **title:** The Puppet (Folio A)
 - **text_id:** gk-u1-folio-a
-- **author:** Curio Class
-- **illustrator:** Curio Class art team (planned credit, pending finished art)
+- **author:** Curio Class writing team
+- **illustrator:** Curio Class art team, credited on the finished pictures (art still to make)
 - **year:** 2026
 - **kind:** literary
 - **form:** short story, heard whole
-- **word count:** 26
-- **use:** day 5 assessment, A1, A2 and A6. Read once with all three pictures. Reread only the words requested.
-- **days that read it:** 5 only
+- **word count:** 28
+- **use:** Day 5 assessment (A1, A2, A6) and the day 5 set-up; adult-read to the whole class, once, with its three pictures; only requested words reread
+- **days that read it:** 5
 - **decodable:** no. Heard text; children do not read it.
-- **print:** Put "invented for practice" on each card and booklet. Keep the passage and pictures out of worked examples.
+
+<!-- reading-text:start -->
+Invented for practice. Print "invented for practice" on every card and booklet. Not a teaching example: its words and idea stay out of teaching days.
 
 ---
 
-<!-- reading-text:start -->
 # The Puppet
 
-[page 1]  
-Sol has a puppet.  
-Picture: Sol sits singing with a cloth puppet resting in his lap.
-
-[page 2]  
-Emi asks, 'May I see it?' Sol says, 'After this song.'  
-Picture: Emi holds out an open hand as she asks Sol, who still has the puppet in his lap.
-
-[page 3]  
-Sol finishes the song. Sol lifts the puppet high for Emi.  
-Picture: Sol holds the puppet high above his head while Emi looks up and smiles.
+Sol has a puppet. Emi asks, 'May I see it?' Sol says, 'After this song.' Sol finishes the song. Sol lifts the puppet high for Emi.
 <!-- reading-text:end -->
 
-[back cover]  
-Words by the Curio Class writing team.  
-Pictures by the Curio Class art team.
+Pictures (three, one plain line each):
+1. Sol sits singing, with the puppet in his lap.
+2. Emi stands by Sol and asks, with one hand held out.
+3. Sol lifts the puppet high for Emi, who smiles. This is the target picture for item A2.
 
-## Sources
+<!-- reading-text:start -->
+Credits on the back page: "Words: Curio Class writing team. Pictures: Curio Class art team."
 
-Original Curio Class assessment story. The characters and events are invented for practice.
+Measure: 28 words, 5 short sentences. Easy listening; the turn-taking idea (waiting for a song to end, then sharing) is shown, not told.
+<!-- reading-text:end -->

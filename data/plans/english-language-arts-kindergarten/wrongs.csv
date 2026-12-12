@@ -1,4 +1,86 @@
 item_id,shown,compute,value,error,note
+s01-X1,one dot: This lid is stuck,,,E,a statement is chosen where a question that gets help is needed
+s01-X1,three dots: I do not like paint,,,A,a sentence unrelated to the help the jar needs
+s01-X1,I say my idea too,,,C,talks while the partner is talking; the puppet voices this one
+s01-X2v2,page 2,,,AC,an inside page is called the back cover
+s01-X2v2,the writing team,,,I,the author and illustrator roles are swapped
+s01-X3v2,the two friends pulling the hoop,,,A,an idea that is not in the page read
+s01-X3v2,Teo is happy,,,E,a statement is offered where a question is asked for
+s01-X4v2,the two friends running to the basket,,,B,a picture of a different moment than the last sentence
+s01-X4v2,I do not know that word,,,E,a statement where a question for clarification is needed
+s01-X6,the child drinking alone,,,A,a picture that leaves out how the friends play
+s01-X6,cups,,,M,names the topic and gives no fact about it
+s01-X6,I like cups,,,M,a feeling and the topic with no fact the drawing shows
+s01-X7,I like it,,,X,does not name the shop; no register letter fits an unnamed topic more closely than X
+s01-X8,Tal holding the drum away,,,B,a picture of a different moment than the last sentence
+s01-X8,I cannot do it,,,E,a statement where a question that seeks help is needed
+s01-X9v2,one toy car standing still,,,K,one detail is taken for the whole topic
+s01-X9v2,Toys,,,K,names the topic when a detail is asked for
+s01-X9v2,something not on the page,,,A,an idea that the page did not say
+s01-X10,tiny black and gigantic white,,,V,a describing word is attached to an object it does not fit
+s01-X10,black,,,V,names a color word where a size word is asked for
+s01-X11,"pillow and shell together, sock apart",,,T,sorts by something other than the rule on the page
+s01-X11,They are both red,,,T,names a color when the rule asked for is touch
+s01-X12,on and on,,,AE,the same action is shown when its opposite is asked for
+s01-X12,the smooth paper,,,V,a describing word is applied to an object that does not fit it
+s01-X13,the cat marching in a line,,,W,two contrasting action words are enacted the same way
+s01-X13,tiptoeing for the band,,,W,two contrasting action words are enacted the same way
+s01-X14v2,the top alone,,,K,one detail is named as the whole topic
+s01-X15,The drum is loud,,,L,the toy is named and no preference is said
+s01-X15,The puzzle has pieces,,,L,a fact about the toy and no preference
+s01-X16,It is a horse,,,M,names the toy and gives no fact about how it moves
+s01-X19,This is a puzzle,,,L,the toy is named and no preference is said
+s01-A1,answers with a home toy memory,,,A,an idea that is not in the story heard
+s01-A2,the picture of Sol singing,,,B,a picture of a different moment than the words
+s01-A3,talks over the partner,,,C,speaks while the partner is speaking
+s01-A4,"one answer, then leaves the talk",,,D,the conversation stops after one answer
+s01-A5,I do not know what lifts is,,,E,a statement is offered when help is needed
+s01-A6,an event that is not in the story,,,A,an idea that replaces the text heard
+s01-O1,a toy name with no preference,,,L,the toy is named and no preference is said
+s01-O2,interrupts a classmate,,,C,speaks while a classmate is speaking
+s01-O3,"one answer, then silence",,,D,the conversation stops after one answer
+s01-O4,This is a top,,,L,the toy is named and no preference is said
+s01-I1,a statement where help is needed,,,E,a statement is offered when a question is needed
+s01-I2,speaks over the partner,,,C,speaks while the partner is speaking
+s01-I3,stops after a single answer,,,D,the conversation stops after one answer
+s01-B1,calls the poem an information book,,,J,a poem is called an information book
+s01-B2,swaps the roles,,,I,author and illustrator roles are reversed
+s01-B3,calls h n or n h,,,AA,a taught letter is given another letter's name
+s01-B4,starts at the right,,,H,print is followed from right to left
+s01-B5,the order does not matter,,,F,reordering letters is thought to leave the spoken word unchanged
+s01-B6,boxes every letter,,,G,every letter is counted as a separate word
+s01-B7,only A when a is requested,,,P,only the uppercase form is produced when lowercase is requested
+s01-B8,p for the t sound,,,O,a different letter is written for a taught sound
+s01-B9,gives a letter name instead of its sound,,,N,a letter name is given instead of its sound
+s01-B10,pal,,,Q,words sharing an initial sound are treated as rhymes
+s01-B11,counts the separate sounds in puppet,,,R,individual sounds are counted as syllables
+s01-B12,guesses a word from the picture,,,S,a printed word is guessed from a picture
+s01-B13,chooses the last inside page as the back cover,,,AC,an inside page is identified as the back cover
+s01-B14,swaps the roles,,,I,author and illustrator roles are reversed
+s01-P1,I like it,,,X,does not identify the topic
+s01-P1,"a named toy and a preference, with no fact",,,M,no information beyond the named topic
+s01-T1,the bean bag as the topic,,,K,one detail is named as the whole topic
+s01-T2,an unrelated toy fact,,,A,an idea that is not in the text heard
+s01-T3,the picture where the ball only goes down,,,AD,half the words are matched and the explicit movement is not
+s01-T4,a guessed movement,,,A,a guessed idea replaces the heard movement
+s01-V1,mixes color with length,,,T,sorts by something other than the rule asked
+s01-V2,wet with soaked,,,U,a stronger word is given as the opposite
+s01-V2,stop for stop,,,AE,the same action is repeated when its opposite is asked
+s01-V3,calls a dull block shiny,,,V,a learned word is used for an object that does not fit it
+s01-V4,performs all three the same way,,,W,contrasting action verbs are enacted identically
+s01-V5,smooth about a visibly rough object,,,V,a learned word is applied to an object that does not fit it
+s01-V6,tells an unrelated story,,,A,an idea that replaces the text heard
+s01-V7,an unrelated word,,,A,a word that is not on the page
+s01-C4,calls m n,,,AA,a taught letter is given another letter's name
+s01-C4,gives a letter name for the sound,,,N,a letter name is given instead of its sound
+s01-C4,writes a different letter for the sound,,,O,a different letter is written for a taught sound
+s01-C4,only the uppercase form,,,P,only the uppercase form is produced when lowercase is requested
+s01-C4,guesses in from the picture,,,S,a printed word is guessed from a picture
+s01-C5,leaves s and un separate,,,AF,spoken onset and rime are left separate when a whole word is requested
+s01-C5,"splits fish into f, i and sh",,,AG,the rime is split into single sounds
+s01-I4,a statement where help is needed,,,E,a statement is offered when a question is needed
+s01-I5,speaks over the partner,,,C,speaks while the partner is speaking
+s01-I6,stops after a single answer,,,D,the conversation stops after one answer
 s01-X20v2,the picture of the zoo game,,,B,a picture of a different moment from the words is chosen
 s01-X21v2,the picture of the road with no one there,,,B,a picture of a different moment from the words is chosen
 s01-X21v2,Mira is crying,,,A,an idea that is not in the text heard
@@ -596,6 +678,9 @@ c2-X160b,Says the whole word is new.,,,P,the changed sound is missed
 c2-X160c,Writes pd.,,,L,a sound is left out
 c2-X160d,Says the web.,,,N,a detail is named as the topic
 c2-X160e,Guesses from the picture.,,,M,guesses from the first letter
+s01-X7,"draws a toy alone, with no child or shop",,,A,a picture that shows no part of the shop
+s01-X14v2,The top is red,,,A,a detail the page does not give replaces the heard text
+s01-X16,draws a horse with a happy face and no motion,,,X,a drawing that does not teach about the toy; no register letter names an unrelated drawing more closely
 s01-X20v2,Mira is nice,,,E,a statement is offered when a question is needed
 s01-X26,draws a toy that is not Pip's pick,,,L,the toy recorded is not the preference Pip named
 s02-X44a,points to the sky with no clouds,,,AC,only the familiar sky meaning
@@ -623,135 +708,3 @@ s03-P4c,cannot join the parts /h/ /op/,,,AF,onset and rime not combined
 s03-P4d,drops the middle sound of bus,,,V,a phoneme is dropped
 s03-P4e,changes fin to pan,,,AG,changes more than the named sound
 s04-F134c,takes the sound away and says op,,,R,sound deleted when asked to swap it
-s01-X1,Circles one dot.,,,E,A statement is offered when a question is needed.
-s01-X1b,Talks over Dan.,,,C,A speaker talks over a partner.
-s01-X1,Circles three dots.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-X2v2,Circles the inside page.,,,AC,An inside page is identified as the back cover.
-s01-X2b,The writing team.,,,I,Author and illustrator roles are reversed.
-s01-X2v2,Circles the front cover.,,,AH,The front cover is mistaken for the back.
-s01-X3v2,Chooses the tugging strip.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-X3b,Teo is happy.,,,E,A statement is offered when a question is needed.
-s01-X4v2,Marks Teo at the basket.,,,B,A chosen picture shows a different moment or action from the words.
-s01-X4b,I do not know that word.,,,E,A statement is offered when a question is needed.
-s01-X6,Chooses the drink.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-X6b,Cups.,,,M,A piece supplies no information beyond the named topic.
-s01-X7,A toy alone without a job.,,,M,A piece supplies no information beyond the named topic.
-s01-X7b,The shop.,,,M,A piece supplies no information beyond the named topic.
-s01-X7b,"I like it, with no visible or named topic.",,,X,A writing piece does not identify its topic.
-s01-X8,Marks Tal holding it away.,,,B,A chosen picture shows a different moment or action from the words.
-s01-X8b,I cannot do it.,,,E,A statement is offered when a question is needed.
-s01-X9v2,Marks speeding up only.,,,K,One detail is named as the whole topic.
-s01-X9b,It changes color.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-X10,Chooses the reversed colors.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-X10b,Black.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-X11,Chooses shell with sock.,,,T,Sorting uses an attribute other than the specified rule.
-s01-X11b,Both red.,,,T,Sorting uses an attribute other than the specified rule.
-s01-X12,Chooses on twice.,,,AE,An action is repeated when its opposite is requested.
-s01-X12b,Points to smooth paper.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-X13,Marks marching.,,,B,A chosen picture shows a different moment or action from the words.
-s01-X13b,Repeats the cat’s light steps for the band.,,,W,Contrasting action verbs are enacted identically.
-s01-X14v2,Marks only the top turning.,,,K,One detail is named as the whole topic.
-s01-X14b,The top is red.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-X15,"The puzzle has pieces, with no choice.",,,L,A toy is named without a preference.
-s01-X16,A still horse with no movement shown.,,,M,A piece supplies no information beyond the named topic.
-s01-X16b,It is a horse.,,,M,A piece supplies no information beyond the named topic.
-s01-X19,"This is a puzzle, without choosing.",,,L,A toy is named without a preference.
-s01-A1,Emi wants something.,,,E,A statement is offered when a question is needed.
-s01-A1b,My toy is blue.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-A2,Points to the singing scene.,,,B,A chosen picture shows a different moment or action from the words.
-s01-A2b,Describes singing while pointing to the lift.,,,B,A chosen picture shows a different moment or action from the words.
-s01-A3,Talks over a partner.,,,C,A speaker talks over a partner.
-s01-A4,Gives one answer and leaves the talk.,,,D,A conversation stops after one answer.
-s01-A5,I lost it.,,,E,A statement is offered when a question is needed.
-s01-A5b,Points to Sol finishing the song.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-A5c,Sol talks.,,,E,A statement is offered when a question is needed.
-s01-A5d,He hides it forever.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-A5e,I heard lifts.,,,E,A statement is offered when a question is needed.
-s01-A5f,Lowers a hand instead.,,,B,Shows an action different from the one heard.
-s01-A6,Sol sang.,,,E,A statement is offered when a question is needed.
-s01-A6b,He threw a ball.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-A6c,I heard a story.,,,E,A statement is offered when a question is needed.
-s01-O1,Names a toy without showing a preference.,,,L,A toy is named without a preference.
-s01-O2,Interrupts a partner.,,,C,A speaker talks over a partner.
-s01-O3,Stops after one reply.,,,D,A conversation stops after one answer.
-s01-O4,"This is a cart, with no sign of preference.",,,L,A toy is named without a preference.
-s01-O4,"I like it, with no identifiable toy.",,,X,A writing piece does not identify its topic.
-s01-I1,I see a toy.,,,E,A statement is offered when a question is needed.
-s01-I1b,It moves.,,,E,A statement is offered when a question is needed.
-s01-I1c,You said slide.,,,E,A statement is offered when a question is needed.
-s01-I1d,Changes the subject to lunch.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-I2,Talks over a partner.,,,C,A speaker talks over a partner.
-s01-I3,Leaves after one answer.,,,D,A conversation stops after one answer.
-s01-I4,I see a toy.,,,E,A statement is offered when a question is needed.
-s01-I4b,It moves.,,,E,A statement is offered when a question is needed.
-s01-I4c,You said slide.,,,E,A statement is offered when a question is needed.
-s01-I4d,Changes the subject to lunch.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-I5,Talks over a partner.,,,C,A speaker talks over a partner.
-s01-I6,Leaves after one answer.,,,D,A conversation stops after one answer.
-s01-B1,Puts the poem with the information page.,,,J,A poem is called an information book.
-s01-B1b,A weather report.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-B1c,An information book.,,,J,A poem is called an information book.
-s01-B2,The art team.,,,I,Author and illustrator roles are reversed.
-s01-B2b,Points only to the picture.,,,I,Author and illustrator roles are reversed.
-s01-B2c,The writing team.,,,I,Author and illustrator roles are reversed.
-s01-B2d,Says the sentences.,,,I,Author and illustrator roles are reversed.
-s01-B14,The art team.,,,I,Author and illustrator roles are reversed.
-s01-B14b,Points only to the picture.,,,I,Author and illustrator roles are reversed.
-s01-B14c,The writing team.,,,I,Author and illustrator roles are reversed.
-s01-B14d,Says the sentences.,,,I,Author and illustrator roles are reversed.
-s01-B3,Calls h en.,,,AA,A taught letter is given another letter's name.
-s01-B4,Starts on the right.,,,H,Print is followed from right to left.
-s01-B5,"Yes, the same letters always say the same word.",,,F,Reordering letters is thought to leave the spoken word unchanged.
-s01-B6,One box per letter.,,,G,Every letter is counted as a separate word.
-s01-B7,Names the requested letter tee and writes T.,,,AA,The spoken name confirms the confusion.
-s01-B8,t for the first sound,,,O,A different letter is written for a taught sound.
-s01-B9,Says tee for t.,,,N,A letter name is given instead of its sound.
-s01-B10,Pal because both start alike.,,,Q,Words sharing an initial sound are treated as rhymes.
-s01-B10b,Pan.,,,Q,Words sharing an initial sound are treated as rhymes.
-s01-B11,Says a different object name.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-B11b,Counts six separate sounds.,,,R,Individual phonemes are counted as syllables.
-s01-B11c,Sounds out every letter instead.,,,R,Individual phonemes are counted as syllables.
-s01-B11d,Repeats hel and met as separate beats.,,,R,Listen again to distinguish separate beats from individual sounds. No sound count is requested.
-s01-B12,Guesses toy from a picture.,,,S,A printed word is guessed from a picture.
-s01-B12b,Guesses toy at my.,,,S,A printed word is guessed from a picture.
-s01-B13,Round tab on the back.,,,AH,The front cover is mistaken for the back.
-s01-B13b,Square tab inside.,,,AC,An inside page is identified as the back cover.
-s01-B13c,Long tab on an unrelated action page.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-P1,Names the cart without information.,,,M,A piece supplies no information beyond the named topic.
-s01-P1,"I like it, with no toy shown or named.",,,X,A writing piece does not identify its topic.
-s01-T1,Only the bean bag as the topic.,,,K,One detail is named as the whole topic.
-s01-T1b,Adds a boat sailing away.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-T2,I have a toy.,,,E,A statement is offered when a question is needed.
-s01-T2b,A doll sings.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-T3,Points to down only.,,,AD,A practice text's explicit movement is reversed.
-s01-T3b,Says the ball never rises despite the upward arrow.,,,AD,A practice text's explicit movement is reversed.
-s01-T4,It is a spring.,,,E,A statement is offered when a question is needed.
-s01-T4b,It only rolls sideways.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-T4c,I heard you.,,,E,A statement is offered when a question is needed.
-s01-V1,Uses color to split the long group.,,,T,Sorting uses an attribute other than the specified rule.
-s01-V1b,Claims color for a mixed-color length sort.,,,T,Sorting uses an attribute other than the specified rule.
-s01-V2,Pairs wet with soaked.,,,U,A stronger synonym is given as an opposite.
-s01-V2b,Stop.,,,AE,An action is repeated when its opposite is requested.
-s01-V3,Selects another word.,,,V,The selected word does not match the named attribute.
-s01-V3b,Chooses a matte block with no shiny part.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-V4,Uses the same heavy movement as for stomp.,,,W,Contrasting action verbs are enacted identically.
-s01-V5,Calls a rough surface smooth with no matching part.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-V6,Offers an unrelated story instead.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-V6b,Says Mira went fishing.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-V7,Points only to toys.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-V7b,Calls a smooth surface rough without showing a rough part.,,,V,A learned describing word is applied to an object that does not fit it.
-s01-C4,r for /m/,,,O,A different letter is written for a taught sound.
-s01-C4b,M M R R,,,P,Only the uppercase form is produced when lowercase is requested.
-s01-C4c,Names m en.,,,AA,A taught letter is given another letter's name.
-s01-C4d,Says em for m.,,,N,A letter name is given instead of its sound.
-s01-C4e,Guesses cart instead.,,,S,A printed word is guessed from a picture.
-s01-C4f,Guesses cart instead.,,,S,A printed word is guessed from a picture.
-s01-C5,Leaves the parts s and un separate.,,,AF,Spoken onset and rime are left separate when a whole word is requested.
-s01-C5b,"f, i, sh",,,AG,The rime is split into individual phonemes.
-s01-B7b,A only.,,,P,Only the uppercase form is produced when lowercase is requested.
-s01-B8b,a for /t/,,,O,A different letter is written for a taught sound.
-s01-T1c,A toy boat sails.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-V2c,Chooses noisy.,,,V,Applies the word noisy to the quiet end of the contrast.
-s01-V4b,Repeats the springing motion.,,,W,Contrasting action verbs are enacted identically.
-s01-V4c,Repeats creeping without changing the movement.,,,W,Contrasting action verbs are enacted identically.
-s01-C4g,Writes m for /r/.,,,O,A different letter is written for a taught sound.

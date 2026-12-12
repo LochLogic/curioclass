@@ -5,26 +5,38 @@ unit: 1.2
 version: draft, not yet taught
 credit: ours
 ---
-# Reading the cards, days 6 to 8
+# Exit cards and the retry card, days 6 to 8
 
-Keep these cues at your table. Give one numbered sheet to each child. Read the slip aloud. Use the picture sheet for the mark or drawing and leave the slip clear. For strips start at the top. For a row start at the left. Keep the pictures hidden during a reading. Give no hints or feedback between linked responses. Accept pointing, signing and home language. Keep returns private.
+Each exit has a card every child marks and a spoken question heard from the day's six. Say aloud each time: "This card is made up for practice." Print "invented for practice" at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
 
-## Card 6
+## Day 6 card: the cups
 
-Say “Invented for practice.” Say “One friend holds a stack of cups still. Another adds a cup.” From the top say “Holding and stacking. Pouring and sipping. Running one after the other.”
+**Read:** "Two friends stack cups. One holds the pile steady while the other adds a cup."
 
-In private ask “What could our message say about these friends?”
+**Picture:** three pictures in a row, each in a ring: one child steadying a stack of cups while another adds a cup; a child alone drinking from a cup; two children running.
 
-## Card 7
+**Mark:** circle the picture that belongs in a class message about how these friends play. **Spoken, to the day's six:** "Tell me one thing the message could say about these friends."
 
-Say “Invented for practice.” Say “Three children open a toy shop. One sorts the toys on a shelf.” Leave the box empty.
+## Day 7 card: the toy shop
 
-In private ask “What will your picture teach a reader?”
+**Read:** "Three children open a toy shop. One sorts the toys on a shelf."
 
-## Card 8
+**Picture:** none; one large empty box for the child's drawing.
 
-Say “Invented for practice.” Say “Tal offers the drum. Bo asks for a turn. Tal passes it.” Say “Tal passes the drum. Tal holds it away. Bo walks off.”
+**Draw:** in the box, a plan picture of one thing a child does in this shop. **Spoken, to the day's six:** "What will a reader learn from your drawing?"
 
-In private ask “What could Bo ask if the drum is too heavy?”
+## Day 8 retry card (not scored)
 
-Give a private response without scoring this retry.
+**Read:** "Tal offers the drum. Bo asks for a turn. Tal passes it."
+
+**Picture:** three pictures in a row, each in a ring: Tal passing the drum to Bo; Tal holding the drum away; Bo walking off.
+
+**Mark:** circle the picture that matches the last sentence. **Spoken, to the day's six:** "How could a partner ask for help?"
+
+## Key (teacher)
+
+- Day 6: the steadying and adding picture. Spoken: "One holds the cups" or "They take turns." Not yet: the child drinking alone (A); a name alone, "cups" or "I like cups" (M).
+- Day 7: accept the child’s own drawing of one action at the shop and words naming what the drawing teaches. “One child sorts the toys” is one example. “I like it” without a topic is X.
+- Day 8: Tal passing. Spoken: "Can you help me?" Not yet: Tal holding it away (B); "I cannot do it" (E). The retry is not scored.
+
+Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.
