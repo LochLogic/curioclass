@@ -68,3 +68,20 @@ Filtered ledger checks also found grade 1 u02-1 heading search and stop rule, u0
 No day files were read. The named handoffs to days 13, 27 and 29 can be traced at the sending end only. Verify receipt of the class totals and anonymous knows when those days are written. Verify the final art, labels, source rows and reserved panels then. This read checked source attribution against field 10 and explicit source-to-check notes. It did not independently certify the underlying publications. Unit 1 already lists the [continuum host](https://libguides.monroe.edu/ESIFC) for browser check (s01.md:92).
 
 The pre-read gate reported zero failing course lines and no new lines. Shared steps `index-reports` and `plan-links` exited nonzero.
+
+## Fixes applied (2026-12-12)
+
+1. **Rejected, schedule change only. FIRM open.** The day 25 timing fault is confirmed. The frame, scope lines 176 to 181 and day 25 row require ten serial teacher stations in 15 minutes. Ten five-minute rounds or four assessors need an owner decision. Left both schedules unchanged.
+2. **Applied.** Unit 4 fields 5, 7 and 8 and section 4.1 now use parallel exchanges with one slip per child. Display and private capture take 90 seconds, six spoken rounds take 270 seconds and the teacher has 540 seconds to check all slips at the posters. Keep all three responses, hear six, distinguish recorded evidence and return slips on day 26.
+3. **Applied.** Item 2 and E24 now require the specific action or route on the presenting pair's unfamiliar book picture. Exchange unlike leaves. The shared interview fact stays in item 1.
+4. **Applied.** E21 keeps one private minute for two cues, then six minutes for parallel dictation, two turns each. Hear six staggered turns, collect both cues per child and return feedback at day 22 Gather.
+5. **Rejected, schedule change only. FIRM open.** The day 22 timing fault is confirmed. The frame, scope lines 157 to 161 and day 22 row prescribe a whole-class interview at about 50 seconds per group. Two-minute rounds need 20 minutes plus opening and closing. Parallel stations change the whole-class task. Left both schedules unchanged for the owner.
+6. **Applied.** Unit 3 and E16 fix both bird counts at one bell on the same pond. Accept only evidence of that view then. A later tally alone cannot resolve the difference.
+7. **Applied.** Unit 3 item 2 and section 3.1 ask what the reports say differently. Mark the two readings together, separately from the match and next move.
+8. **Applied.** Day 23 Gather opens with the 30-second neutral route demonstration while folders stay closed. Four 45-second turns now have all three rehearsal minutes.
+9. **Applied.** Units 1 to 3 label the handoffs planned only and specify the grade 1 sheet and sort, source choice, shell heading and cover credit. No ledger stage changed.
+10. **Applied.** The day 6 retry now requires contact with both brush and rag. The shed comparison stays in repair.
+11. **Applied.** Day 9 Gather returns the marked E8 strip with a separate last-letter key. Preserve the placement for day 12 repair and the fresh fiction slip.
+12. **Applied.** Day 10 uses two simultaneous sharing rounds even in the circle, then the contrasts and four partner reflection turns. Spread four listening turns across sharing and reflection.
+13. **Applied.** Day 16 uses “Buy seeds here” with a plain order form. Reserve packet language, art and price for E17.
+14. **Applied.** Unit 4 uses shown, shown with help, or not yet seen for each look-for. Only class counts go forward.
