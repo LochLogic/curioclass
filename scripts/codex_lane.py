@@ -121,9 +121,11 @@ LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient
 # runs gpt-6.3-astra at xhigh. Switch without a code change by setting, in the PC's environment before a runner starts:
 # CURIO_CODEX_MODEL (both kinds), CURIO_WRITE_EFFORT, CURIO_CHECK_EFFORT; for the old pair, CURIO_WRITE_MODEL=gpt-6.2-sol
 # with CURIO_WRITE_EFFORT=high and CURIO_CODEX_MODEL=gpt-6.2-astra.
+# 2026-12-11 22:13 MST (Lemay): first hour after the reset, 6.3 xhigh jobs took 2-2.5x the input tokens of 6.2 jobs
+# (more turns, not more reasoning), about 0.2% of the weekly pool each, so every job steps down to high.
 CODEX_MODEL = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra')
-WRITE_MODEL = (os.environ.get('CURIO_WRITE_MODEL', CODEX_MODEL), os.environ.get('CURIO_WRITE_EFFORT', 'xhigh'))
-CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'xhigh'))
+WRITE_MODEL = (os.environ.get('CURIO_WRITE_MODEL', CODEX_MODEL), os.environ.get('CURIO_WRITE_EFFORT', 'high'))
+CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'high'))
 OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
 
 
