@@ -11,31 +11,33 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 
 ## Card notes
 
-- First picture (F1): the page is the outlook for the day: storms in the afternoon and evening, and an outing at risk.
-- Forecast picture (F2a): storms possible in the afternoon and evening. The radar picture is this morning's observation, read aloud and not scored.
-- Denver row, June 2023: 2, 6, 8, 9, 12, 14, 15, 21, 22, 29 and 30 June. The teacher says the total, eleven, since it is over ten.
-- Seattle row, June 2023: no days with thunder reported in June.
+June 21, 2024. Morning radar is context only. Match each question to the revealed pictures, keeping a useful unanswered question. Count a timing reply only once. June 2023 Denver report dates in Denver time, 2, 6, 8, 9, 12, 14, 15, 21, 22, 29 and 30. Seattle had none under the same date boundaries. Count TS, excluding VCTS. Supply totals over ten.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 19
 
-- **F1** asks: Here is the first picture of a real page for one day in June: a storm symbol, a clock with no hands and an outing. Ask a question that helps the school get ready.
-  - Answer: Any question about what may come: when, or what to do. A question the page cannot answer is kept on the not-on-this-page card and marked shown, never an error.
-  - Wrong: Asks what the weather was yesterday. (error E, asks the forecast about the past)
-  - Wrong: Asks about something the page does not hold. (no letter, kept on the not-on-this-page card; marked shown, never an error)
-- **F2a** asks: Here is the rest of the same page. Touch when the storms could come. Cards: a clock for the morning; a clock for the afternoon and evening.
-  - Answer: The clock for the afternoon and evening. Record "could" when the child offers it; a silent correct touch is not marked down, and "will come" is error D.
-  - Wrong: Says they will come. (error D, treats a forecast as a guarantee)
-  - Wrong: Touches the morning clock. (error E, reads a forecast as a report of the past)
-- **F2b** asks: Here are two rows of days with thunder reported at a station in June in one year. Denver has eleven squares and Seattle has none. Touch the place that has storm days more often.
-  - Answer: Denver: eleven squares against none.
-  - Wrong: Says Denver and Seattle are the same. (error G, gives every region the same pattern)
-- **F3a** asks: Touch what the school does before the storm. Cards: plan indoor play and name the shelter first; stay out until thunder.
-  - Answer: Plan indoor play and name the shelter first. Thunder is the signal to go in at once, so getting ready first is the better plan.
-  - Wrong: Touches stay out until thunder. (error F, waits for the danger before getting ready)
-- **F3b** asks: Touch where we go if thunder is heard. Cards: the substantial school building; a big tree.
-  - Answer: The school building.
-  - Wrong: Touches the big tree. (error H, takes a tree for shelter in thunder)
+- **F1** asks: Ask something that would help the school get ready for this trip.
+  - Answer: Any useful question about possible weather, timing, danger or action, even if unanswered.
+  - Wrong: What happened yesterday? (error E, Asks a relevant forward-looking question in words, signs or symbols)
+- **F2a** asks: Where is the answer to your question?
+  - Answer: Match the actual question to a pictured fact. Timing uses the paired clocks, severity the stronger storm or heavy rain, and protection the safety insert.
+  - Wrong: Marks only the morning observation for a forecast question because forecasts tell the past. (error E, Points out the relevant information. Accept silent marks. If the question is absent or unanswered, leave open. Assess certainty separately from timing only when expressed)
+  - Wrong: For certainty, says the page promises a storm. (error D, Mistakes possible for certain)
+- **F2time** asks: When might storms affect this trip?
+  - Answer: Afternoon and evening. If F1 already asked when, carry that single response here and count it once.
+  - Wrong: Only this morning because the forecast shows what already happened. (error E, Identifies the paired forecast times by any means. A silent mark suffices)
+- **F2b** asks: Which place had more thunder days that June?
+  - Answer: Denver, eleven report dates against none at Seattle.
+  - Wrong: Both because every region has the same storms. (error G, Identifies Denver for this interval)
+- **F2why** asks: How can that record help someone predict danger?
+  - Answer: A pattern of reports gives a reason to watch for similar danger again. It cannot tell us for sure.
+  - Wrong: It means a storm must come. (error D, Links prior reports to what to watch for next. Accept reasoning from the chosen row, including an own tie suggesting watching both. Do not charge a place slip again)
+- **F3a** asks: Mark how the school can get ready before the trip.
+  - Answer: Choose the plan that sets up indoor play and identifies shelter ahead of time.
+  - Wrong: Wait until thunder to make a plan. (error F, Selects advance preparation or an equivalent safe plan)
+- **F3b** asks: Where should we go with the teacher if we hear thunder?
+  - Answer: Inside the substantial school building immediately.
+  - Wrong: Under the tree. (error H, Selects the school or indicates a comparably safe indoor destination)
 
 <!-- end keys -->

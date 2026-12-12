@@ -2,23 +2,23 @@
 piece: family
 course: science-kindergarten
 unit: 2.1
-version: draft
+version: draft, not yet taught
 credit: ours
 ---
 # This unit in Kindergarten science
 
 ## English
 
-In our weather unit we ask: why do we need coats at morning recess but not after lunch? If a coat is hard to find, tell the teacher; the room has spares. We look at the sky, mark whether it feels warmer or cooler, and sort picture squares of sunny, cloudy, rainy and windy days into rows. We count each day once. Later we read pretend and real weather pages and ask questions about what might happen, so our school can get ready before a storm.
+Why might we want a coat at morning recess but leave it on the hook after lunch? We’ll look at our school weather pictures for clues. We’ll count each date once in a row. A rainy day can be windy too!
 
-Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
+We’ll also ask how a forecast helps our school plan for playtime.
 
-One easy thing to try: look at the sky together once and say what you see. Ask, "What do you think we will see later?" Any answer is a good answer. There is nothing to send back to school.
+Try asking your child, “What did you notice in the sky at school?” A drawing, a gesture or a few words in any language will do. There’s nothing to buy or send back.
 
 ## Spanish
 
-En nuestra unidad del tiempo nos preguntamos: ¿por qué necesitamos abrigo en el recreo de la mañana pero no después del almuerzo? Miramos el cielo, marcamos si se siente más cálido o más fresco, y ordenamos cuadros de días soleados, nublados, lluviosos y con viento en filas. Contamos cada día una sola vez. Más adelante leemos páginas del pronóstico, de mentira y de verdad, y hacemos preguntas sobre lo que podría pasar, para que la escuela se prepare antes de una tormenta.
+¿Por qué podríamos querer un abrigo en el recreo de la mañana y dejarlo en el perchero después de almorzar? Buscaremos pistas en los dibujos del tiempo que hacemos en la escuela. Contaremos cada fecha una sola vez por fila. ¡Un día de lluvia también puede ser un día de viento!
 
-Su hijo o hija no necesita leer ni escribir. Puede señalar, dibujar, actuar o contarles en cualquier idioma.
+También veremos cómo nos ayuda el pronóstico a planear el recreo.
 
-Algo fácil para probar: miren el cielo juntos una vez y digan lo que ven. Pregunten: "¿Qué crees que veremos más tarde?" Cualquier respuesta sirve. No hay nada que devolver a la escuela.
+Puede preguntarle a su hijo o hija «¿Qué viste en el cielo en la escuela?». Puede responder con un dibujo, un gesto o unas palabras en cualquier idioma. No hace falta comprar ni enviar nada.

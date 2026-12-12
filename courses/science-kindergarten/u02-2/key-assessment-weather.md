@@ -11,29 +11,34 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 
 ## Card notes
 
-- Day square, 4 September 2024, afternoon: cloudy, rainy and windy are true; sunny is not.
-- Rain squares, 4, 5, 15, 17, 21 and 22 September 2024: six.
-- Three day cards, 16, 17 and 18 September: morning 74, afternoon 82; morning 79, afternoon 74; morning 67, afternoon 83. The afternoon is warmer on two days and cooler on 17 September.
-- Two rows of rain squares: September six, October two.
+Denver, 2024. On September 4 the afternoon sky at 15:53 had a broken top layer. Rain and sustained wind reaching 20 knots were reported within the date. Compare 09:53 to 15:53 on September 16, 17 and 18 using the rounded archive pairs 74 to 82, 79 to 74 and 67 to 83.
+
+The dated sun, cloud and rain strips show every qualifying date in each month. Use clear or few and broken or overcast respectively at 15:53. Omit scattered from both. Use any RA report in the date. On September 4, 11, 12, 15, 16 and 17 and October 15, 17, 20, 21, 24 and 29 sustained wind reached at least 20 knots. Never add category counts.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 18
 
-- **W1a** asks: Here is one day in September in Denver, made from another observer's record. Touch every weather picture that is true for this day in the afternoon.
-  - Answer: Cloudy, rainy and windy, from the day square's afternoon record. Touching sunny as well is not yet seen, no letter: the afternoon record has no sunny picture.
-  - Wrong: Touches only one weather picture. (no letter, a day has more than one weather; no register letter fits, record not yet seen)
-- **W1b** asks: Here are the rainy days of that September, one square each. Touch each rainy day once, and say the last number.
-  - Answer: Six rainy days: each square touched once, last number six.
-  - Wrong: Says seven, with a square touched twice. (error B, counts a date twice)
-- **W2** asks: Here are three days in Denver, each with a morning picture and an afternoon picture, made from another observer's record. Is the afternoon the warmer time on all three days? Touch yes or no.
-  - Answer: No: on one of the three days the afternoon was cooler.
-  - Wrong: Touches yes and says afternoons are always warmer. (error A, states a rule from some days)
-- **W3a** asks: Here is the row of rainy days for September and the row for October. Which month has more rainy days? Touch it.
-  - Answer: September: its row is longer, six squares against two.
-  - Wrong: Touches October. (no letter, a matching slip or a guess; no register letter fits, record not yet seen)
-- **W3b** asks: Show me how you know.
-  - Answer: The squares of the two rows are matched one to one, and four September squares are left over.
-  - Wrong: Says the later month has more. (no letter, a reason that does not use the squares; no register letter fits, record not yet seen, or shown with help once the squares are matched)
+- **W1a** asks: Mark all the weather pictures that belong to this date.
+  - Answer: Cloud, rain and wind only. Sky is a snapshot. Rain and wind refer to reports during the date.
+  - Wrong: Only cloud, because a date can have just one kind. (error M, Marks the three supported conditions. Use M only for an explicit restriction)
+- **W1b** asks: How many days had a rain report this month?
+  - Answer: Six dates. Count each marked date once.
+  - Wrong: Seven after counting a date twice. (error B, Shows six using any supported count or six marks. If the teacher completes the count, record shown with help)
+- **W2** asks: Does the afternoon come out warmer every time?
+  - Answer: No. September 17 reverses the changes on the 16th and 18th.
+  - Wrong: Yes, mornings are always cooler. (error A, Rejects always. Selecting the cooler afternoon also expresses no)
+- **W3sun** asks: Which month shows more sunny afternoons?
+  - Answer: October has more sunny afternoons (16 to 13).
+  - Wrong: September because its row stops first. (error K, Selects October. A bare reversal stays unclassified)
+- **W3cloud** asks: Which month shows more cloudy afternoons?
+  - Answer: September has more cloudy afternoons (10 to 8).
+  - Wrong: October because its row stops first. (error K, Selects September. A bare reversal stays unclassified)
+- **W3a** asks: Which month has more days with rain reports?
+  - Answer: September has more days with rain reports (6 to 2).
+  - Wrong: October because its row stops first. (error K, Selects September. A bare reversal stays unclassified)
+- **W3b** asks: How do your rain squares show that?
+  - Answer: Four September squares have no partner, or six against two. Accept equivalent evidence.
+  - Wrong: The first row to run out must have more. (error K, Explains using the child’s own counts or matches. Credit sound reasoning from a prior slip, including equal ends for an own tie. Do not score the slip twice)
 
 <!-- end keys -->

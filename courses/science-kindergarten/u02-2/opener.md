@@ -2,43 +2,47 @@
 piece: opener
 course: science-kindergarten
 unit: 2.2
-version: draft
+version: draft, not yet taught
 credit: ours
 ---
-# Section 2.2 opener: forecasts, and getting ready
+# Forecasts and getting ready
 
-## What the section does
+## What changed the plan?
 
-Five days, 15 to 19. Day 15 opens with a repair for day 14, then a short invented picture read-aloud, Before We Go Out, in which a child asks when and an office helper answers with a real forecast page. The class learns to ask "I want to find out ___" of a page, using four question cards, and keeps any question the page cannot answer on a "not on this page" card. Day 16 asks a new question of a second page for the same day. Day 17 reads old storm records for two places beside today's page, then chooses actions (plan indoor play before the afternoon; go into the school building if thunder is heard) and redraws the cause-and-effect chain as four boxes: records, patterns, prediction, plan. Day 18 observes every child on weather patterns, in six groups of four minutes. Day 19 observes every child on forecasts, in six groups of three minutes, and returns captions. Day 20, in the next unit, reads the chart again.
+Return the month tickets privately on day 15. Slide one square at a time, follow one date into two rows and check which strip sticks out. Run these repairs together in five minutes. Read *Before We Go Out*. Pause for Noor’s question. A forecast describes what might happen later. It can change a school plan. It cannot make a storm happen.
 
-## How the days run
+Read the July outlook aloud. Model “Where might stronger storms come?” Trace the northeast corner. Give each partner an assigned starter. Keep questions that need another source. Day 16 brings a discussion for the same day. It adds timing and a radar observation. Earlier storms moving away and storms possible later can both be true. Give the extra detail first. Let pairs check a supplied answer before they ask about the detail.
 
-Each day is 30 minutes. Days 15 to 17 open with a repair or a warm-up, then teaching with a calm picture page, then children's work in groups at table copies, a one-minute pack and a three-minute spoken exit. Days 18 and 19 are observed: two minutes of set-up, six groups in turn, and the others sort familiar weather pictures. Every child has an own mat; the teacher hears one reason from each child and marks the one scale: shown, shown with help, not yet seen. A child may point, use communication symbols, draw or say a question in any language.
+On day 17 give each group a fragment from just one station at a time. Rebuild July by date. A square counts one date with a thunderstorm report at the station. Count repeated reports once. Read the same interval and Denver time boundary for both records. A blank date with coverage means no such report. A gap in coverage could never tell us that. A difference in this month need not hold in every month.
 
-## The ideas, at an adult's level
+Ask what to watch for using the pattern and the current radar picture. Use the action cards one at a time. Trace the route indoors. Add the observation beside the prediction on the four-box chain. Ask why recess changed. Close the coat question with actual paired air marks first, monthly counts second. If pairs vary, say “It varies, so we check each day.”
 
-- **A forecast says what may happen later.** It is made from records of past patterns and the latest observations, such as a radar picture. It can be wrong in either direction, so the school plans before and still follows its plan when thunder is heard.
-- **The page says possible.** A forecast describes what could happen. A warning does not cause a storm.
-- **Ask a question the page can answer.** When, where, what could happen, what do we do. A question the page cannot answer (what was the weather last week) is kept as "asked, not on this page" and is never an error.
-- **Records show how many days, not damage.** The squares are days when thunder was reported at an airport station in an interval. They say Denver had more such days than Seattle in the summer of 2023. They do not say a storm will come on any day.
-- **Plan before; go in when thunder is heard.** When thunder is heard the school moves into the substantial school building and follows the school's plan for how long to stay. A tree is not shelter.
-- **Real pages, invented story.** The weather pages are real, from northeastern Colorado. The recess stories are invented and said aloud to be. Calm pictures only; no disaster accounts. No child is asked about a home or about coats.
+## In another region
 
-## The errors, in plain words
+Use a dated local weather service page, comparable station records and official actions for the regional hazard. Keep a separate unfamiliar outing packet with its own answer key. Without a checked local set, teach the northeastern Colorado example and leave local application open. The paper pages supply the information if a visitor cannot come.
 
-- **D:** "A storm will come, the page said." Put the word possible and the might-or-might-not picture beside the answer.
-- **E:** "The forecast tells what happened this morning." Order three cards: what we saw, what the forecast says, what may come later.
-- **F:** "We get ready when thunder comes." Move the indoor-play card before the storm card.
-- **G:** "Denver and Seattle have the same storms." Match the squares of the two rows.
-- **H:** "Stand under a tree." Go into the school building.
-- **A and B** return on day 18 from section 2.1 and are revised on day 19; **C** is repaired in day 15's first five minutes.
+## What to listen for
 
-If a child speaks about a frightening event, thank them quietly and move on; no one is asked to retell one.
+- D. Possible means it might happen. A forecast is no promise.
+- E. Put the observation, forecast and possible later event in order.
+- F. Prepare before danger.
+- G. Compare reports for the same interval before claiming all places have the same pattern.
+- H. At thunder or lightning, follow the teacher into the substantial school building immediately. Stay away from windows. A tree gives no safe shelter.
+- L. Overlay shared pictures to find what the second page adds.
+- M. Check each report before limiting a date to one condition.
 
-## Safety
+Return to the first section's date, counting and comparison cues as needed. Use a letter only for an expressed idea. Give calm examples about school. Never ask for a personal disaster story. Thank a child who volunteers one and move on.
 
-No outdoor work in this section and no made storm. Pages are paper; the forecast is media evidence. The lightning wording follows the weather service's lightning safety overview: no place outside is safe when thunderstorms are in the area, a substantial building is a safe place, and the school's own plan sets how long to stay inside.
+## Six tables of five
 
-## Supplies for the section
+Read labels and prompts aloud. Keep exits private, following the first section's three-minute routine. A question bubble with a chosen question symbol and its subject can carry a full question. A topic alone cannot. Let children sign, speak in any language or direct a scribe. Log a rotating six during work. Keep unanswered questions and unheard explanations distinct.
 
-Six table copies of the forecast pages and record squares, question cards, the strip and repair cards, action cards, thirty weather mats and thirty forecast mats, crayons, the caption strips A to H, Pip, chart paper, and the pieces in this folder. A room with nothing: paper pages only and hand-drawn copies of the squares. No screen is needed; one shared device may show the pages large.
+Give each child a covered mat. On day 18 allow two minutes for directions and four minutes per table. Give one minute to the date and count, one to warmth and two to the month rows. In the last two minutes allow 45 seconds for three choices, 25 for matching and ten per child for a reason. Allow three minutes for moves and one to pack.
+
+Day 19 starts with a minute of directions and a minute shared across moves. At each table give ten seconds to cue the outing and ten per child to ask. Reveal the remaining information for 30 seconds of parallel marks, then take five six-second links to prediction. Allow 25 seconds per action and ten to close. Keep original answers behind folders. Give no feedback until all replies are in. Others independently sort familiar squares. Keep worked examples covered.
+
+Review two months together for two minutes without scoring again. If needed use the now completed monthly station record. Read marked captions together for two minutes, safety first. Allow two 90-second private revisions. Save one remaining contrast for day 20. Finish with a fresh three-minute exit. Use the record sheet's single scale.
+
+## Supplies
+
+Set out six July page sets, calendar fragments, the read-aloud, question and repair cards, strips, crayons, a class chain and a record sheet. Prepare thirty personal packets, each with action cards, folded covers, both response mats and separate sealed pictures. Keep all teacher keys separate. Use scraps if necessary. No screen or outdoor visit is needed.

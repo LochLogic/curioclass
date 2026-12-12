@@ -15,17 +15,16 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-E2,Return,0,A,"Return day 9 after the last group and private comments. Repair one mismatched pair. Share five minutes across groups, three for repair and two for revision. Keep first marks."
 8,9,s01-E2b,Return,0,E,"Return day 9 after the last group and private comments. Keep both tries. Share five minutes across groups, three for repair and two for revision. Keep first marks."
 8,9,s01-E3,Return,0,A,"Return day 9 after the last group and private comments. Repair one mismatched pair. Share five minutes across groups, three for repair and two for revision. Keep first marks."
-11,12,s02-X11b,Warm-up,4,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
-12,13,s02-X12,Warm-up,5,A,"the same repair with a second chart row; the class says it varies, so we check each day"
-13,14,s02-X13,Warm-up,5,B,five squares in a line; each child's partner slides a square into a box as it is counted; the last number says how many
-14,15,s02-X14b,Return and repair,5,C,"a small group with the teacher puts the date square into both rows of the retained live-month sheet and says one day, two rows"
-14,15,s02-X14a,Return and repair,0,B,the rest of the class touch-and-slide five squares in pairs in the same five minutes
-15,16,s02-X15,Return and repair,6,D,the larger error group works with the teacher: the word possible and the might-or-might-not picture beside the answer; the others use the repair cards
-15,16,s02-X15,Return and repair,0,E,"in the same six minutes: order three cards, what we saw, what the forecast says, what may come later; the others use the repair cards"
-17,19,s02-X17b,Return and revise,3,F,"move the indoor-play card before the storm card; the three minutes are shared by every letter, and a child revises at most two captions"
-17,19,s02-X17a,Return and revise,0,G,"match the squares and replace the claim, inside the same three minutes"
-18,19,s02-W1b,Return and revise,0,B,"touch each square once and replace the count, inside the same three minutes"
-18,19,s02-W2,Return and revise,0,A,"circle the contrary pair and say the claim again for all three, inside the same three minutes"
+11,12,s02-X11b,Warm-up,5,A,Compare actual air looks. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+12,13,s02-X12,Warm-up,5,A,Try a different dated pair. Limit claims to observed dates. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+13,14,s02-X13,Warm-up,5,B,Slide five loose squares once each. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+14,15,s02-X14b,Return,5,C,"Trace both July 15 marks. B, C and K share five minutes. Private return. Partners exchange replies together. Judge paper or recorded communication only."
+14,15,s02-X14a,Return,0,B,Slide squares alongside C. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+15,16,s02-X15,Return,6,D,Use the possibility picture alongside E. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+15,16,s02-X15,Return,0,E,Order three cards alongside D. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+17,19,s02-X17b,Return,3,F,Move planning earlier. All day 19 returns share two caption minutes and three revision minutes. Private return. Read marked cues only after all groups finish.
+18,19,s02-W1b,Return,0,B,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+18,19,s02-W2,Return,0,A,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
 20,21,s03-X20,Return and repair,3,A,"put the want picture before the idea picture; the larger group works with the teacher, the rest use the want and idea cards in pairs"
 20,21,s03-X20,Return and repair,3,B,swap the tool card for the want card; shares the six minutes with A
 21,22,s03-X21,Return and repair,5,A,"one repair only: the class retells keep, change, watch and orders the want picture first"
@@ -133,3 +132,44 @@ from_day,to_day,what,where,minutes,error,note
 8,9,picture response mat,feedback,2,,Read each written comment privately after all sittings. Revise beside the first record in Return and repair before scoring. Include the last ten in the same time.
 2,4,s01-P2-2,Return,0,,Return the saved roll dots and let partners align them during G. Included in the shared five minutes.
 3,7,s01-P3-1,Return,0,,Use the saved empty pair with its own lane and box during A. In a folded year use day 6. Included in the shared five minutes.
+10,11,s02-X10,Return,5,I,Frame the observed date. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+11,12,s02-X11a,Return,5,J,Hold the landmark and move the clock. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+14,15,s02-X14c,Return,0,K,Align the Exit box strips alongside C. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+16,17,s02-X16,Return,5,L,Overlay shared pictures and find the addition. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+17,19,s02-X17a,Return,0,I,Frame the dates in the same three minutes. Restore the earlier paper privately after all F replies.
+19,20,s02-X19a,Retrieval,1,E,Return both unscored slips and read the remaining contrast cards together in the final minute. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+19,20,s02-X19b,Retrieval,0,F,Same minute. Contrast plan now with waiting for danger. Private return. Partners exchange replies together. Judge paper or recorded communication only.
+18,19,s02-W1a,Return,0,M,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+18,19,s02-W3sun,Return,0,K,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+18,19,s02-W3cloud,Return,0,K,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+18,19,s02-W3a,Return,0,K,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+18,19,s02-W3b,Return,0,K,"Return 18A privately with written hints after all replies. Two shared revisions, safety first. Keep original evidence."
+19,20,s02-F1,Retrieval,0,E,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F2a,Retrieval,0,E,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F2time,Retrieval,0,E,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F2b,Retrieval,0,G,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F2why,Retrieval,0,D,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F3a,Retrieval,0,F,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+19,20,s02-F3b,Retrieval,0,H,19A returned on day 19 after all six groups. Day 20 return the judgment privately with any remaining cue in the same final minute.
+10,11,s02-P10-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+11,12,s02-P11-0,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+11,12,s02-P11-1,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+11,12,s02-P11-2,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+11,12,s02-P11-3,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+11,12,s02-P11-4,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+12,13,s02-P12-0,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+12,13,s02-P12-1,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+12,13,s02-P12-2,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+13,14,s02-P13-0,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+13,14,s02-P13-1,Warm-up,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+14,15,s02-P14-0,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+14,15,s02-P14-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+15,16,s02-P15-0,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+15,16,s02-P15-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+16,17,s02-P16-0,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+16,17,s02-P16-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+16,17,s02-P16-2,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+17,19,s02-P17-0,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+17,19,s02-P17-1,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+17,19,s02-P17-2,Return,0,,Unscored practice. Return notes or marked work in the same private folder as the ticket. No extra turn.
+19,20,s02-F2a,Retrieval,0,D,Day 19 return after all replies. Return the judgment with the other cues on day 20. Give the possibility hint for an explicit guarantee.

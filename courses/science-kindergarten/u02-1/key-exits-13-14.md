@@ -11,29 +11,33 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
 
 ## Card notes
 
-- Five day squares, 4 to 8 August: rain on four of the five days.
-- The rule used, checked against the archive on 2026-11-22: a day is the sky with the greatest coverage in any layer at 3 p.m. local time, sunny for few or clear and cloudy for broken or overcast; days whose greatest coverage is scattered, 2, 6, 11 and 20 July, sit in neither the sunny nor the cloudy row. Rainy is any report of rain in that day; windy is a sustained wind of 20 knots or more at any time that day.
+August 4 through 8, 2024. Rain reports on 4, 5, 7 and 8. July wind, rain, sun and cloud dates in order below.
+
+- 1, 3, 6, 7, 15, 16, 17, 19, 20, 25, 26, 27, 28
+- 2, 13, 15, 16, 20, 21, 27, 28
+- 4, 5, 8, 10, 12, 13, 22, 23, 24, 25, 28, 29, 30, 31
+- 1, 3, 7, 9, 14, 15, 16, 17, 18, 19, 21, 26, 27
+
+Sky uses the highest layer at 15:53, clear or few for sun, broken or overcast for cloud. Scattered on July 2, 6, 11 and 20 goes in neither. Use any RA report for rain and any sustained wind of at least 20 knots for wind. Keep these conventions on this key.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 13
 
-- **X13** asks: Five days in Denver, made from another observer's record. Rain fell on some of them. Touch each rainy day once, and say the last number.
-  - Answer: Four rainy days: each rain square is touched once, and the last number said is four.
-  - Wrong: Says five, with one rain square touched twice. (error B, counts a date twice)
-  - Wrong: Says three, with one rain square missed. (no letter, a square missed; no register letter fits, record not yet seen; touch-and-slide with a partner)
+- **X13** asks: 13B, day 13. How many of these days had rain?
+  - Answer: Four report dates in the strip.
+  - Wrong: Five after counting the seventh twice. (error B, Gives four by dots, supported counting, signs or words)
 
 ## Day 14
 
-- **X14a** asks: A whole month of days in Denver, in picture rows, made from another observer's record. Touch each windy day once while I count.
-  - Answer: Each wind square is touched once, one touch for each number the teacher says; the teacher says the total, thirteen, since it is over ten.
-  - Wrong: Touches a wind square twice, so the count runs to fourteen. (error B, counts a date twice)
-  - Wrong: Touches two squares twice, so the count runs to fifteen. (error B, counts a date twice)
-- **X14b** asks: In the same record, the ringed square sits in the rainy row and in the windy row. Is that one day or two days? Say one or two.
-  - Answer: One day: the same date square sits in both rows.
-  - Wrong: Says two days, because the day is in two rows. (error C, adds overlapping rows into more days)
-- **X14c** asks: Look at the sunny row and the rainy row. Say what this month shows: more sunny days or more rainy days.
-  - Answer: More sunny days: fourteen sunny against eight rainy; the teacher says the totals after the child answers.
-  - Wrong: Says more rainy days. (no letter, a slip in reading the rows; no register letter fits, record not yet seen)
+- **X14a** asks: 13B, wind. Touch each windy day as I count.
+  - Answer: One new mark on each of thirteen squares, left to right. The adult supplies the total.
+  - Wrong: Counts the first square twice and misses the last. (error B, Pairs each count with a different wind date)
+- **X14b** asks: 13B, rings. How many days do the rings stand for?
+  - Answer: One day. Both marks carry July 15.
+  - Wrong: Two days because the marks are in two rows. (error C, Treats the two rings as one date)
+- **X14c** asks: 13B, sun and rain. Which kind of weather showed up on more days?
+  - Answer: Sunny. Fourteen sunny snapshots against eight rain dates. Supply totals afterward.
+  - Wrong: Rain, because that row ends first. (error K, Selects sun by any comparison)
 
 <!-- end keys -->

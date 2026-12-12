@@ -17,40 +17,6 @@ s01-E3,Pulls a different box the second time.,,,A,changes the object while testi
 s01-E4,I must change the ball to test which way.,,,F,a different object added to a direction test
 s01-E4,Use a bigger ball for the other place.,,,F,a different object added to a direction test
 s01-E5,The box moves before contact because the ball is near it.,,,D,puts the cause before the touch
-s02-X10,Touches the card about last year.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
-s02-X10,Touches the card about next week.,,,,"asks about a time the pictures do not show; no register letter fits, record not yet seen; the unit 1 recording repair follows"
-s02-X11a,Touches the swing set in the morning and the pond in the afternoon.,,,,"changes the place as well as the time; no register letter fits, record not yet seen, or shown with help once keep, change, watch is said back"
-s02-X11b,Says on both days the afternoon was warmer.,,,A,states the rule from the first square and does not read the second
-s02-X11b,Points to the right square.,,,,"reads the dots the wrong way round; no register letter fits, record not yet seen, or shown with help once the two squares are laid side by side"
-s02-X12,Touches yes and says afternoons are warm.,,,A,gives the rule in place of the marks
-s02-X12,Touches yes and gives no reason.,,,,a guess at which picture; ask again with the two marks pointed out; no error A follows unless a rule is said
-s02-X13,"Says five, with one rain square touched twice.",,,B,counts a date twice
-s02-X13,"Says three, with one rain square missed.",,,,"a square missed; no register letter fits, record not yet seen; touch-and-slide with a partner"
-s02-X14a,"Touches a wind square twice, so the count runs to fourteen.",,,B,counts a date twice
-s02-X14a,"Touches two squares twice, so the count runs to fifteen.",,,B,counts a date twice
-s02-X14b,"Says two days, because the day is in two rows.",,,C,adds overlapping rows into more days
-s02-X14c,Says more rainy days.,,,,"a slip in reading the rows; no register letter fits, record not yet seen"
-s02-X15,I want to find out what happened this morning.,,,E,reads a forecast as a report of the past
-s02-X15,"Says a storm will come, no doubt.",,,D,treats a forecast as a guarantee
-s02-X16,I want to find out when the storms could come late in the day.,,,,"the first page already answers it; no register letter fits, record not yet seen, or shown with help once the second page is pointed to"
-s02-X16,I want to find out about next week.,,,,"neither page shows it; no register letter fits, record not yet seen"
-s02-X17a,Says both places are the same.,,,G,gives every region the same pattern
-s02-X17a,I want to find out what the weather was in July.,,,,"the rows show only August; no register letter fits, record not yet seen, or shown with help after a prompt"
-s02-X17b,Touches after the first thunder.,,,F,waits for the danger before getting ready
-s02-X19a,Touches the card about last week.,,,E,asks the forecast about the past
-s02-X19b,Says the school waits for thunder and then gets ready.,,,F,waits for the danger before getting ready
-s02-W1a,Touches only one weather picture.,,,,"a day has more than one weather; no register letter fits, record not yet seen"
-s02-W1b,"Says seven, with a square touched twice.",,,B,counts a date twice
-s02-W2,Touches yes and says afternoons are always warmer.,,,A,states a rule from some days
-s02-W3a,Touches October.,,,,"a matching slip or a guess; no register letter fits, record not yet seen"
-s02-W3b,Says the later month has more.,,,,"a reason that does not use the squares; no register letter fits, record not yet seen, or shown with help once the squares are matched"
-s02-F1,Asks what the weather was yesterday.,,,E,asks the forecast about the past
-s02-F1,Asks about something the page does not hold.,,,,"kept on the not-on-this-page card; marked shown, never an error"
-s02-F2a,Says they will come.,,,D,treats a forecast as a guarantee
-s02-F2a,Touches the morning clock.,,,E,reads a forecast as a report of the past
-s02-F2b,Says Denver and Seattle are the same.,,,G,gives every region the same pattern
-s02-F3a,Touches stay out until thunder.,,,F,waits for the danger before getting ready
-s02-F3b,Touches the big tree.,,,H,takes a tree for shelter in thunder
 s03-X20,Says a bigger ramp.,,,B,names a tool in place of what people want
 s03-X20,"Says just build it, with no want named.",,,A,starts to build before saying what is wanted
 s03-X21,Says build a longer ramp instead of stating the problem.,,,A,starts to build before finding out
@@ -328,3 +294,43 @@ s01-P7-3,Moves a stop off the tape because the dot there means a little travel.,
 s01-P7-4,Use a different box for the harder pull and it is still a fair test,,,A,Assumes a changed box still isolates strength.
 s01-P8-1,The rug ball started by itself.,,,C,Omits the starting touch.
 s01-P9-1,Erases the stop because it differs from the guess.,,,E,Discards a result because it is unexpected.
+s02-X10,Picks rain duration because one pair tells next week too,,,I,Selects the warmth question. A mark at the warmer time also identifies it.
+s02-X11a,Goes to the pond because any spot will do,,,J,Keeps the spot fixed.
+s02-X11b,"Both, because afternoons are always warmer",,,A,"Identifies the rise on the left by word, sign or mark."
+s02-X12,Pip is right because afternoons are always warmer,,,A,"Corrects the claim with this pair in words, signs or a drawn comparison. A bare no leaves the change open."
+s02-X13,Five after counting the seventh twice,,,B,"Gives four by dots, supported counting, signs or words."
+s02-X14a,Counts the first square twice and misses the last,,,B,Pairs each count with a different wind date.
+s02-X14b,Two days because the marks are in two rows,,,C,Treats the two rings as one date.
+s02-X14c,"Rain, because that row ends first",,,K,Selects sun by any comparison.
+s02-X15,Was there a storm yesterday?,,,E,Asks something the page answers. A subject mark alone leaves the question open.
+s02-X15,It has to storm.,,,D,Treats a possibility as certain.
+s02-X16,When could storms come later? That time is new,,,L,Asks for information unique to the second picture.
+s02-X17a,Which place will have thunder tomorrow?,,,I,Asks about a date or group of dates on the Denver row. Ranking places alone leaves the dates open.
+s02-X17b,Wait for thunder,,,F,"Places planning in advance, even under clear skies."
+s02-X19a,"Neither, because forecasts only tell the past",,,E,Identifies the time question. A preference alone gives no letter. Response only.
+s02-X19b,We only need a plan once we hear thunder,,,F,Links early planning to safety or readiness. Response only.
+s02-W1a,"Only cloud, because a date can have just one kind",,,M,Marks the three supported conditions. Use M only for an explicit restriction.
+s02-W1b,Seven after counting a date twice,,,B,"Shows six using any supported count or six marks. If the teacher completes the count, record shown with help."
+s02-W2,"Yes, mornings are always cooler",,,A,Rejects always. Selecting the cooler afternoon also expresses no.
+s02-W3sun,September because its row stops first,,,K,Selects October. A bare reversal stays unclassified.
+s02-W3cloud,October because its row stops first,,,K,Selects September. A bare reversal stays unclassified.
+s02-W3a,October because its row stops first,,,K,Selects September. A bare reversal stays unclassified.
+s02-W3b,The first row to run out must have more,,,K,"Explains using the child’s own counts or matches. Credit sound reasoning from a prior slip, including equal ends for an own tie. Do not score the slip twice."
+s02-F1,What happened yesterday?,,,E,"Asks a relevant forward-looking question in words, signs or symbols."
+s02-F2a,Marks only the morning observation for a forecast question because forecasts tell the past,,,E,"Points out the relevant information. Accept silent marks. If the question is absent or unanswered, leave open. Assess certainty separately from timing only when expressed."
+s02-F2a,"For certainty, says the page promises a storm.",,,D,Mistakes possible for certain.
+s02-F2time,Only this morning because the forecast shows what already happened,,,E,Identifies the paired forecast times by any means. A silent mark suffices.
+s02-F2b,Both because every region has the same storms,,,G,Identifies Denver for this interval.
+s02-F2why,It means a storm must come,,,D,"Links prior reports to what to watch for next. Accept reasoning from the chosen row, including an own tie suggesting watching both. Do not charge a place slip again."
+s02-F3a,Wait until thunder to make a plan,,,F,Selects advance preparation or an equivalent safe plan.
+s02-F3b,Under the tree,,,H,Selects the school or indicates a comparably safe indoor destination.
+s02-P12-0,"Always warmer, even for two cool marks",,,A,"Follows the complete pair, including about the same. One pair cannot settle every date."
+s02-P13-0,Every afternoon is warmer regardless of the marks,,,A,Limits the comparison to the complete pair shown. Accept any actual direction or no clear change.
+s02-P14-0,Returns one square and counts it again,,,B,Moves each of the five loose squares once.
+s02-P14-1,Copies one date twice,,,B,Represents the actual row to ten and shows continuation for a longer row. Accept an empty row for none.
+s02-P15-0,Uses one square twice,,,B,Slides all five once each during the repair.
+s02-P16-2,Puts the later event first because a forecast is only about the past,,,E,"Observation, forecast, then possible event."
+s02-P17-0,"Asks about the place, claiming it is new",,,L,Asks when stronger storms may come.
+s02-P17-1,Copies the Denver strip for Seattle because every region is the same,,,G,Denver has ten squares and a continuation dot. Seattle has an empty strip. Use only the assigned station.
+s02-P17-2,Shows waiting for thunder to start planning,,,F,Shows a safe change in anticipation of possible storms.
+s02-P16-1,Copies the shared storm symbol and calls it new.,,,L,Confuses repeated and added information.

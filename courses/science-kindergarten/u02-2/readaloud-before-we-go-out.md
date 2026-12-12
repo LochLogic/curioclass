@@ -4,39 +4,16 @@ course: science-kindergarten
 unit: 2.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Say “Our story is invented for practice. The weather page is real.” Show one scene at a time. Pause after Noor asks. Ask what the helper could show. Give no storm outcome.
 ---
 # Before We Go Out
 
-A picture read-aloud for day 15 (heard again on day 17's rug). Four pages, one scene each, one actor a scene. Before you show it, say who made it and what it is: "We made this picture story for our class. The story is invented. The weather page in it is a real one." Show one page at a time and read the words under it. Children do not read; the only printed word is the title on page 1. Pause after page 2 and ask: what could the helper show? Nobody has to answer out loud.
+Invented for practice
 
-Drawing style for all pages: plain black line drawing on white, thick lines, no shading, no brand names, no printed words. People are drawn with different skin tones and hair. The story is calm: no frightening weather is drawn. The sky outside the door is a plain sky with a few clouds.
+<div style="break-inside:avoid;margin:0 0 .10in"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="" viewBox="0 0 600 105" style="display:block;width:6.4in;max-width:100%;height:auto;margin:auto" stroke="#101820" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"><g transform="translate(300 52) scale(1.45)"><g transform="translate(-35.0 0) scale(1)"><circle cx="0" cy="-18" r="10" fill="none"/><path d="M-11 10L-8 -6H8L11 10ZM-6 10L-9 26M6 10L9 26M-8 -5L-20 6M8 -5L22 -15"/></g><g transform="translate(35.0 0) scale(1)"><circle cx="0" cy="0" r="25" fill="none"/><path d="M0 -25v4M0 25v-4M-25 0h4M25 0h-4"/><path d="M15 0H0V-17"/></g></g></svg><p style="font-size:12pt;line-height:1.2;margin:3pt 0">At the door stood the teacher. “Soon it will be time for outdoor play. First we need to find out about the weather.”</p></div>
 
-## Page 1: the teacher at the door
+<div style="break-inside:avoid;margin:0 0 .10in"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="" viewBox="0 0 600 105" style="display:block;width:6.4in;max-width:100%;height:auto;margin:auto" stroke="#101820" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"><g transform="translate(300 52) scale(1.45)"><g transform="translate(-35.0 0) scale(1)"><circle cx="0" cy="-18" r="10" fill="none"/><path d="M-11 10L-8 -6H8L11 10ZM-6 10L-9 26M6 10L9 26M-8 -5L-20 6M8 -5L22 -15"/></g><g transform="translate(35.0 0) scale(1)"><text x="0" y="14" font-size="40" stroke="none" fill="#101820" font-family="Arial, sans-serif" text-anchor="middle">?</text></g></g></svg><p style="font-size:12pt;line-height:1.2;margin:3pt 0">Noor put up a hand. “When might the weather change?”</p></div>
 
-**Actor:** the teacher. **Picture:** A classroom door open on a playground with a slide and a bench. The teacher stands at the door holding a round wall clock in both hands. The title across the top in large letters: Before We Go Out.
+<div style="break-inside:avoid;margin:0 0 .10in"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="" viewBox="0 0 600 105" style="display:block;width:6.4in;max-width:100%;height:auto;margin:auto" stroke="#101820" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"><g transform="translate(300 52) scale(1.45)"><g transform="translate(-70.0 0) scale(1)"><circle cx="0" cy="-18" r="10" fill="none"/><path d="M-11 10L-8 -6H8L11 10ZM-6 10L-9 26M6 10L9 26M-8 -5L-20 6M8 -5L22 -15"/></g><g transform="translate(0.0 0) scale(1)"><rect x="-20" y="-27" width="40" height="54" rx="2" fill="none"/><path d="M-12 -15h24M-12 -5h24M-12 5h14"/></g><g transform="translate(70.0 0) scale(1)"><path d="M-22 8 C-40 7 -37 -13 -23 -13 C-20 -30 4 -30 9 -15 C29 -23 36 8 20 8 Z"/><path d="M0 9l-8 10h10l-6 11 16 -15H2l6 -6"/></g></g></svg><p style="font-size:12pt;line-height:1.2;margin:3pt 0">The office helper held up a page. “This is a forecast. Storms might come today. They might also miss us. Let’s get ready.”</p><p style="font-size:12pt;line-height:1.2;margin:3pt 0">Curio Class · NE Colorado · <a href="https://mesonet.agron.iastate.edu/p.php?pid=202407010946-KBOU-FLUS45-HWOBOU">Outlook, July 1, 2024, 03:46 MDT</a> · same day · Storms possible today · Iowa Environmental Mesonet, Iowa State University</p></div>
 
-**Read:** At the door stood the teacher. The teacher held a clock. "Soon it will be time for outdoor play," the teacher said, "but first we must find out about this afternoon."
-
-## Page 2: the child asks
-
-**Actor:** Noor, a child. **Picture:** Noor stands alone in the doorway, one hand up, mouth a round O. A question mark floats over Noor's head and, inside it, a small clock.
-
-**Read:** Noor put up a hand. "When?" Noor asked. "When might the weather change?"
-
-## Page 3: the helper answers with the page
-
-**Actor:** the office helper. **Picture:** The office helper at a desk holds up a single page. The page shows three pictures in a row: a cloud over flat land, a sun and a moon for today and tonight, and a small child on a slide. The helper's other hand points to the sun and moon picture.
-
-**Read:** The office helper held up a page. "This is a forecast," said the helper. "It says storms might come today or tonight. They might. They might not. Let us get ready first."
-
-## Page 4: the class goes inside to play
-
-**Actor:** the class, as one group. **Picture:** The whole class in a line, walking away from the playground toward the open school door, with a game of blocks and a ball visible inside. The sky behind them is plain with a few clouds. The clock on the wall inside shows a morning hour.
-
-**Read:** So the class went inside to play before the afternoon came. They stacked the blocks. They rolled the ball. And when the afternoon came, they were ready.
-
-## After the story
-
-Ask: "Who asked a question? Who answered it with a page?" Say it again aloud: the story is invented, the weather page is real. Do not say a storm came. Keep one picture of the page on the wall.
-
-**Source:** our own story; no outside tale or picture book is used.
+<div style="break-inside:avoid;margin:0 0 .10in"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="" viewBox="0 0 600 105" style="display:block;width:6.4in;max-width:100%;height:auto;margin:auto" stroke="#101820" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"><g transform="translate(300 52) scale(1.45)"><g transform="translate(-35.0 0) scale(1)"><circle cx="0" cy="-18" r="10" fill="none"/><path d="M-11 10L-8 -6H8L11 10ZM-6 10L-9 26M6 10L9 26M-8 -5L-20 6M8 -5L22 -15"/></g><g transform="translate(35.0 0) scale(1)"><rect x="-22" y="2" width="22" height="22" rx="0" fill="none"/><rect x="0" y="2" width="22" height="22" rx="0" fill="none"/><rect x="-11" y="-20" width="22" height="22" rx="0" fill="none"/></g></g></svg><p style="font-size:12pt;line-height:1.2;margin:3pt 0">Noor set out the blocks indoors. Now there was a place to play if recess moved inside.</p></div>
