@@ -270,6 +270,28 @@ class Lane:
             time.sleep(POLL)
             self.sync()
 
+    def wait_for_core_units(self, course):
+        """A core course (outside chain.ON) starts once it has unit plans and each has had a passing read
+        (Dec 12: the math ladder now reaches the electives, whose units the unit lanes are still writing)."""
+        w, told = self.dir / 'WAITING', ''
+        while True:
+            held, total = core_units_held(course)
+            if total and held == total:
+                if told and w.exists():
+                    w.unlink()
+                if told:
+                    self.log('%s: unit plans all read; lane goes on' % course)
+                return True
+            if self.stopped():
+                return False
+            text = '%s unit plans %d of %d with a passing read' % (course, held, total)
+            if text != told:
+                w.write_text('%s\nkey: %s:units\n%s\n' % (now(), course, text), encoding='utf-8')
+                self.log('%s waits: %s' % (course, text))
+                told = text
+            time.sleep(POLL)
+            self.sync()
+
     def wait_for_waterfall(self, course):
         """A chain course's gate: the pilot cleared (or this is the pilot), and the unit plans of this course and of the
         next course up the ladder all green in chain.py. Polls (pulling main) until open; False when stopped."""
@@ -567,6 +589,8 @@ class Lane:
                 continue
             if self.gen in subjects.CHAIN_RUN and not self.wait_for_waterfall(course):
                 return
+            if self.gen not in subjects.CHAIN_RUN and not self.wait_for_core_units(course):
+                return
             steps, err = self.queue(course)
             if steps is None:
                 if not self.wait_for_lead('%s:queue' % course, 'coursegen could not make the queue for %s:\n%s'
@@ -806,6 +830,21 @@ def check_units(detail):
 def day_unit(step):
     """'3' for a day job of sections 3.1+3.2."""
     return step['detail'].split('.')[0]
+
+
+def core_units_held(course):
+    """(units with a passing read, held or changed since, units in the course) for a course outside chain.ON, from stamp.py in a fresh process."""
+    code = ("import sys, json; sys.path.insert(0, 'scripts'); import stamp; c = sys.argv[1]; "
+            "import glob, re; ns = sorted({int(m.group(1)) for f in glob.glob('docs/courses/%s/s[0-9][0-9].md' % c) "
+            "for m in [re.search(r's(\\d+)\\.md$', f)] if m}); "
+            "print(json.dumps([sum(stamp.state('unit:%s:%d' % (c, n)) in ('held', 'changed') for n in ns), len(ns)]))")
+    r = subprocess.run([sys.executable, '-X', 'utf8', '-c', code, course], cwd=ROOT, capture_output=True, text=True,
+                       encoding='utf-8', errors='replace', timeout=300)
+    try:
+        held, total = json.loads((r.stdout or '').strip().splitlines()[-1])
+        return held, total
+    except (ValueError, IndexError):
+        return 0, 0
 
 
 def units_green(course):
