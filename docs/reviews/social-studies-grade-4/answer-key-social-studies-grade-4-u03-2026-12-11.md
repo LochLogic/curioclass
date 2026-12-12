@@ -1,0 +1,49 @@
+# Grade 4 social studies, unit 3, cold key read
+
+Run `social-studies-grade-4-u03-20261211-1`, December 11, 2026. Full read of 58 items. I solved 58 separately before reveal, including X42 practice and all seven retry strips. None exposed or unsolved. Two blocking findings. No separate open point. The recorded result comes from `close`.
+
+## Findings
+
+All item names below carry the prefix `s03-`.
+
+1. **Blocking, A1d, repeated worked answer, data.** The day 46 dated evidence model says “A Beringia crossing could precede coastal travel.” Students trace that sequence, then correct the opposite assertion in P48-2 on day 48. The A1d key explicitly accepts either single route if the crossing comes first. That entire practiced answer therefore earns the component unchanged. A1d requires no use of the new dates or of any new case. This is a whole accepted solution under rule 4, beyond the related skills in A1a and A1b. Keep the day 58 goal to “explain how crossing Beringia could fit either journey” and the unit plan's “Accept either route named, as long as the crossing comes first.” Give a fresh, unordered sketch with a crossing and two branches. Ask “Trace one possible journey south. Where does crossing Beringia fit on your path?” Accept either branch with the crossing first, including a dictated path. Keep the single component and carry forward the child's timing as now.
+
+2. **Blocking, A3a, ambiguous choice, page.** Day 58 side 2 puts U, V, S and T above “Which record lets you check whether finds were together?” The key and record require V. I chose V, but a child can also answer “S puts the pottery and stored crops by the house floors. I can check that both were near living spaces, though I can't tell if they were by the very same floor.” That uses a recorded association accurately. A3d itself relies on this location evidence. The teacher directions keep all four visible and never tell children to compare only U and V. The section 3.1 plan calls for comparing two dig records. Put “Compare U and V.” immediately before A3a, or ask “Which record, U or V, lets you check whether the pin and bead were together? Explain.” Keep the key and the later use of S.
+
+3. **Small, X56, page.** The separate location record names Cahokia. The photo credit names only the photographer and collection. I inferred from the pairing that the picture shows the site named in the record. A student can use both records, but the identification should be explicit for the place-specific inference. Add “Cahokia” to the photo credit. Leave the landform and the state for students to supply from the two records.
+
+4. **Small, A2a, page.** The supplied color image works. The key names gray and blue, with very pale fills and no second way to match them on a monochrome copy. Add dots and stripes to the two patches and match them in the key, as on the day 49 exit. I did not test a physical copy.
+
+5. **Small, R2K, related story, data.** P44-RK uses a rabbit tunnel moving soil. R2K again uses an animal tunnel. The earlier prompt asks generally about depth. The retry adds a moved bead and an unmoved tile, and asks for an explanation from those positions. That evidence was held. To separate the stories, change the practice disturbance to “Tree roots moved soil. Can depth alone order nearby finds?” Update the practice explanation to refer to roots.
+
+6. **Small, day 58 Q1 to Q5, page.** The section 3.5 print directions cap the packet including labels at 350 words. I count 355 space-separated words and numbers after inserting the stems, excluding side headings, blanks, markup and text inside pictures. Even excluding the seven number-only tokens, the figure labels take the total over 350. The questions remain answerable. Shorten repeated directions. For example, print “For B to E, name each object or structure and give one visible detail.” once, followed by four separately labeled response lines. Keep both components per image and recount with the diagram labels.
+
+## Comparison and checks
+
+- X42 through X57b, including the late-listed X42b, agreed with the answers, steps, samples and wrong-answer distinctions. X42 is feedback only. X44a placements and X44b earliest date are distinct. On X50b my patterned surface supports a making inference under the alternate-feature provision. X54a preserves the caption while losing the original fit. X54b uses the child's own evidence. X57b allows either side of the exchange.
+- I checked all 21 day 58 items against the two teacher keys and the 40 components on `u03-1/record.md`. The plot carries through to the route work. Names and visible details are independent. A2f uses the child's identification and A4a adds site-specific community life and history. A5a and A5b share one paragraph. My two photograph credits are NPS and Northfielder. Missing attributions or details belong in A5b alone. The notes distinguish an absent detail from a present detail lacking a link. No listed wrong method earned credit in my comparison.
+- R1 through R4N agree with the retry key and the assignment reference. Day 59 side 2 is the sole cut master. **Packet discrepancy, R2, small, reader material only.** The blind packet showed “Sample catalog” without the two entries. The actual day page includes J in square E and M in square H. My locked answer supplies a layer and deposit identifier for each sample, which works across squares. The prompt asks what to add, so the missing IDs did not prevent solving. Preserve both student catalog lines in future blind packets, for example by starting them with “J” and “M” instead of “Sample”. No student key change needed.
+- I checked goals and standard codes in the reveal, the unit assessment plan, day 42 through 59 pages, practice rows, teacher administration, retained evidence and response routing. The day 58 packet and separate exit masters are the student forms. Reveal reported no withheld pages and no marked-choice pages. I found no other held picture, passage or complete case printed or read early.
+- For rule 4 I used filtered social studies ledger lookups before this course, including Mesa Verde, Cahokia, Beringia, years ago, route, reserved, square, deposit and tunnel. I checked the unit's practice and model text separately. **Numbers alone:** 11,000 appears on the day 44 placement check and the day 45 sea drawing, both checks. The day 44 teaching and practice points are 14,000, 6,000, 16,000, 9,000 and 4,000. The repair uses 12,000 and 2,000. Scale labels and repeated source years such as Hunter's 2013 are not worked solutions. I found no reused worked date set. **Objects and stories:** separate photos of similar objects and sites, distinct dated traces, and different details from the same public accounts. See A1d and R2K above.
+
+## Source coverage and limits
+
+I opened the course `sources.csv`, the local photographs and original drawings. I judged the following facts against their rows and the printed evidence only. I opened no external publication or live URL.
+
+- Context, layers, methods, climate, specialists and sky patterns use 42A, 43P, 43T and 43S. Crossing, flooding, route possibilities and the Texas finding use 45A, 45J, 46B and 46E. The two public accounts use 47E and 47F.
+- Regions, farming, buildings, preservation, living governments and ancestry use 49A, 42B, 51F, 52A, 52G, 52H, 53E and 53H. Later exit records use 55E, 55F, 56L and 57C. Assessment studies, site history, film and Council power use 58A, 58A2, 58B, 58D, 58F and 59H. **Browser check** remains on [58A2, White Sands independent age estimates](https://www.usgs.gov/publications/independent-age-estimates-resolve-controversy-ancient-human-footprints-white-sands). I did not retry it.
+- The 11 check photos have rows s03-IMG5, 6, 7, 19, 10, 11, 12, 13, 15, 17 and 18. Original exit sheet rows, the assessment packet row and the day 59 credit distinguish invented cases from historical claims. No class or prior student data were required.
+- No known solving errors. I did not verify external facts, rights, real classroom timing, rendered pagination or actual student performance. The interface had no tool named Read. I used native read-only Get-Content for text and the image viewer for pictures, with exact-path existence checks and the required Python CSV save. The job specified this lane as the working root. No other procedural deviations known. No fixes, gate, git, manual marks or defect writes.
+
+## Exposure
+
+None. The job and repository instructions were supplied in the request. I opened the repository instructions file only after reveal. No directions file existed at the specified path. Before reveal I opened only the following project material, including pages shown in the packet and files linked through `view`.
+
+- `docs/pipeline/briefs/key-read.md`
+- Under `_scratch/keyread/social-studies-grade-4-u03-20261211-1/`, `packet.md`, `answers.csv` and the following PNG files in `pictures/`  
+  `e966e81b3015583e.png`, `1d32e9009166ea12.png`, `49893d4fe742ee9f.png`, `ce7cf0950569bcba.png`, `8a616afc894f7a4c.png`, `eea3c23cb237ad1d.png`, `4a0ea8fc56f326aa.png`, `aadffaddf79dc125.png`.
+- Under `courses/social-studies-grade-4/u03-1/`, exit-42.md, exit-43.md, exit-44.md, question-board.md, dig-exit43.svg, timeline-exit44.svg.
+- Under `u03-2/` in that course, exit-45.md, exit-46.md, exit-47.md, exit-48.md, beringia-exit45.svg, route-exit48.svg.
+- Under `u03-3/`, exit-49.md, exit-50.md, exit-51.md, scale-exit49.svg, exit50-a.jpg, exit50-b.jpg, exit51-rooms.jpg.
+- Under `u03-4/`, exit-52.md, exit-53.md, exit-54.md, exit52-b.jpg, exit53-mound.jpg.
+- Under `u03-5/`, exit-55.md, exit-56.md, exit-57.md, exit56-mound.jpg, d058.md, d059.md, chronology-context-assessment.svg, regions-assessment.svg, assessment-b.jpg, assessment-c.jpg, assessment-d3.svg, assessment-e.jpg, assessment-site-mesa.jpg, assessment-site-cahokia.jpg.

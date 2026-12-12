@@ -3,9 +3,9 @@ piece: blank
 course: math-kindergarten
 unit: 1.1
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Day 3 reserved exit supply only; not a practice page. Adult cuts outer silhouettes, preserving each whole object, and enlarges if needed to avoid swallowable pieces. All quantities are invented. Use alongside exit-3.md; do not count both a supply drawing and its cut copy as separate objects. Keep teacher key private.
+teacher_note: Adult cuts the circles for exit-3.md. Print both sheets at actual size. Trim the duplicate strip off the exit and keep it out of view. Use only one loose set per child.
 ---
 # Paper pieces
 

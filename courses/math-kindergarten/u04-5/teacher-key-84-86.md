@@ -13,7 +13,7 @@ Read each single stem aloud after showing only its assigned card. Keep this key 
 
 **Show.** Card A: seven staggered tiles. Puppet indicates first six once, saying one through six, stops with last untouched.
 
-**Say.** Fix the puppet counting this mat.
+**Say.** Show the puppet how to count these tiles.
 
 **Answer.** One through seven, one touch per tile.
 
@@ -39,29 +39,29 @@ Shown: Seven, indicating the whole mat. | Not yet seen: Repeats sequence without
 
 ## sC-E84-3
 
-**Show.** Card B: adult counts eight pieces in compact cluster, spreads same pieces into wide zigzag. Puppet says wider means more.
+**Show.** Card B: count nine tiles in three rows of three. Move them into a wide arch and point to the left end. The puppet says wider means more.
 
-**Say.** What did spreading do to how many tiles there are?
+**Say.** How many tiles are in the arch now?
 
-**Answer.** Nothing; eight remain, none entered or left.
+**Answer.** Nine tiles. They moved, and none came or went.
 
-**Look for.** Accounts for unchanged membership; recounting alone does not establish reason.
+**Look for.** Record whether the child recognizes the same tiles. A total alone leaves the reason pending.
 
-Shown: Still eight; only moved. | Not yet seen: More now because they take more room.
+Shown: Still nine. You just moved them. | Not yet seen: More now because they take more room.
 
 **Error D.** Spread replaces quantity, unit 2 error B.
 
 ## sC-E84-4
 
-**Show.** Card B unchanged, adult indicates opposite start. Puppet says new start means new amount.
+**Show.** Card B unchanged. Point to the right end. The puppet says new start means new amount.
 
-**Say.** What happens to how many if I start at the other end?
+**Say.** How many will I count if I start at this end?
 
-**Answer.** Eight still; same members whatever counting order.
+**Answer.** Nine from either end. The tiles are the same.
 
-**Look for.** Predicts same total and accounts for unchanged members.
+**Look for.** Record the prediction separately from any reason about the same tiles.
 
-Shown: Eight, the same tiles from either end. | Not yet seen: Nine because you start somewhere else.
+Shown: Nine, the same tiles from either end. | Not yet seen: Ten because you start somewhere else.
 
 **Error E.** Starting place changes total, unit 2 error C.
 
@@ -97,7 +97,7 @@ Shown: Ten comes later in counting. | Not yet seen: Seven because its printed ma
 
 **Show.** Card E: six wide-spaced tray outlines, eight compact tag pieces; puppet says wide row has more. No supplied pairs.
 
-**Say.** Use partners to fix the puppet comparison.
+**Say.** Show which group has more by making pairs.
 
 **Answer.** Eight tags more than six trays, six pairs and two extra tags.
 
@@ -111,7 +111,7 @@ Shown: Six pairs, two unmatched tags indicated as greater group. | Not yet seen:
 
 **Show.** Card F: nine small disks close, four large disks spread. Puppet says large disks have more; no supplied links.
 
-**Say.** Use counting to fix this puppet comparison.
+**Say.** Show which group has more by counting.
 
 **Answer.** Nine disks are more than four disks.
 
@@ -125,7 +125,7 @@ Shown: Counts nine and four, says nine-group has more. | Not yet seen: Four larg
 
 **Show.** Card G, first card only: small circle, closed curved boundary, no corners.
 
-**Say.** Name the first flat card.
+**Say.** What shape is on the first card?
 
 **Answer.** Circle.
 
@@ -139,7 +139,7 @@ Shown: Names circle. | Not yet seen: Calls the circle a triangle.
 
 **Show.** Card G, second card only: thin left-pointing scalene triangle, three straight joined sides.
 
-**Say.** Name the second flat card.
+**Say.** What shape is on the second card?
 
 **Answer.** Triangle.
 
@@ -153,7 +153,7 @@ Shown: Names triangle, tracing three joined sides. | Not yet seen: Rejects thin 
 
 **Show.** Card G, third card only: turned square with four equal sides and exact square corners.
 
-**Say.** Name the third flat card.
+**Say.** What shape is on the third card?
 
 **Answer.** Square; also accept rectangle as a true inclusive name.
 
@@ -167,7 +167,7 @@ Shown: Names square despite its turn. | Not yet seen: Only diamond, never square
 
 **Show.** Card G, fourth card only: sloping nonsquare rectangle with unequal adjacent sides and exact square corners.
 
-**Say.** Name the fourth flat card.
+**Say.** What shape is on the fourth card?
 
 **Answer.** Rectangle, not square.
 
@@ -181,7 +181,7 @@ Shown: Names rectangle. | Not yet seen: Calls the long rectangle a square.
 
 **Show.** Card G, fifth card only: irregular convex hexagon with six straight joined sides.
 
-**Say.** Name the fifth flat card.
+**Say.** What shape is on the fifth card?
 
 **Answer.** Hexagon.
 
@@ -391,7 +391,7 @@ Shown: Indicates each once, ordered words ending at 7. | Not yet seen: Leaves on
 
 **Show.** Card H2: 6 disks in rectangular array; assigned six only. New layout, not labeled tray. No numeral model.
 
-**Say.** Count the disks on this rectangular array card aloud.
+**Say.** Count the disks in these rows aloud.
 
 **Answer.** 6
 
@@ -501,7 +501,7 @@ Shown: Adds missing dot and writes 8. | Not yet seen: Accepts seven dots without
 
 ## sC-X86-compare
 
-**Show.** Assigned half slip: nine staggered square stamps and blank second mat; no supplied rings, links or unequal groups. New construction format, not link repair.
+**Show.** Assigned half slip: nine square stamps in two rows and blank second mat; no supplied rings, links or unequal groups. New construction format, not link repair.
 
 **Say.** Draw just enough rings to give every stamp a partner.
 

@@ -8,142 +8,208 @@ credit: All ours.
 ---
 # Section 4.1 teacher key
 
-Teacher only. Keep off child pages and displays. Read each item stem exactly. Read its stimulus first as written below; one ask per turn. Pictures and invented scenes do not assert real-world facts. Mark only shown, shown with help, not yet seen. Leave unheard explanations pending; distinguish access from mathematical help.
+Teacher only. Keep covered. Say "Invented for practice." Read the setup and the single prompt. Allow a child to point, move pieces, speak or direct a scribe. Everyone leaves paper evidence on a paper task. Use shown, shown with help or not yet seen. Note access support separately. Assign a letter only for the observed error. A wrong number or an unexplained choice alone does not show its cause.
 
 ## s04-X64
 
-Read: Bring these groups together to show how many altogether.
+Give a blank mat and loose large paper corks matching the two groups. Say "Leave a dot or trace for each piece you move."
 
-Look for: Both groups, six.
+Read  
+Bring these groups together to show how many altogether.
 
-Four striped and two plain large paper corks beside an empty mat. "Bring these groups together to show how many altogether." Everyone moves pieces and traces/dots the collection; six give totals. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Independent loose-group combination on blank paper; practice follows supplied movement paths and repairs already-combined layouts, never independently combines on a blank mat or uses corks.
+**Look for**  
+Both groups, six.
 
-Shown: six traces, "Six altogether." | Not yet seen: Only the two plain pieces brought (B).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Only the two plain pieces brought (B). (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Count both groups in the joined trace. Accept dots or outlines and any counting route.
+
+Shown: six traces, "Six altogether."
+
+Not yet seen: Only the two plain pieces brought (B).
 
 ## s04-X65
 
-Read: Tell how many animals there are altogether.
+Show both animal panels. Say "Use dots in the empty box for your answer."
 
-Look for: Nine, both groups.
+Read  
+Tell how many animals there are altogether.
 
-Three fox pictures and six owl pictures, separate groups. "Tell how many animals there are altogether." All dot the whole on a blank answer panel; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Whole across separate animal groups without intermediate totals; practice corrects supplied classroom-object totals on already-combined mats, never separated animal groups/blank total panels.
+**Look for**  
+Nine, both groups.
 
-Shown: nine dots, "Nine." | Not yet seen: Eight with one animal visibly skipped (A).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Eight with one animal visibly skipped (A). (A). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: nine dots, "Nine."
+
+Not yet seen: Eight with one animal visibly skipped (A).
 
 ## s04-X66
 
-Read: Find how many boots altogether without missing any.
+Show the boot panels with no suggested path. Say "Put a mark by each boot as you count."
 
-Look for: Eight, each picture once.
+Read  
+Find how many boots altogether without missing any.
 
-One boot picture and seven scattered boot pictures, no route. "Find how many boots altogether without missing any." All mark a self-chosen route; hear six counts. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Independently devise a route across scattered groups; practice follows adult-supplied routes and repairs a supplied missing tick, never invents a route or uses boots.
+**Look for**  
+Eight, each picture once.
 
-Shown: eight matched ticks and count eight. | Not yet seen: Seven with one boot untouched (A).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Seven with one boot untouched (A). (A). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: eight matched ticks and count eight.
+
+Not yet seen: Seven with one boot untouched (A).
 
 ## s04-X67
 
-Read: Show these two sound groups put together.
+Make two quiet chime sounds, pause, then make six more. Repeat identically if needed. Offer the same pattern of visible beats or tactile taps. Say "Use disks or fingers and leave dots on the paper."
 
-Look for: Eight units, both bursts.
+Read  
+Show these two sound groups put together.
 
-Two quiet chime sounds, pause, then six; repeat identically if needed. "Show these two sound groups put together." All act with paper disks or fingers and retain paper dots; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Reconstruct heard bursts independently as action/paper trace; practice moves visible squares jointly or corrects supplied clap records, never reconstructs heard bursts. Quiet mouth sounds/visible beats or tactile taps replace a chime.
+**Look for**  
+Eight units, both bursts.
 
-Shown: two disks joined by six, eight dots. | Not yet seen: Only the six incoming sounds represented (B).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Only the six incoming sounds represented (B). (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: two disks joined by six, eight dots.
+
+Not yet seen: Only the six incoming sounds represented (B).
 
 ## s04-W65
 
-Read: Restore the missing count mark.
+Read  
+Restore the missing count mark.
 
-Look for: Five linked count marks for two and three squares.
+**Look for**  
+Five linked count marks for two and three squares.
 
-Supplied already-combined five squares have four linked count dots; restore omitted dot. | Unscored paper returned with feedback in next named repair/revision; same marking scale if a judgment is recorded.
+Invented for practice. Show two and three physical squares, bring together jointly, count all five.
 
-Shown: Fifth dot restored. | Not yet seen: Only second group shown.
+Trace the five as an already-combined picture; adult supplies enclosing loop.
 
-Wrong ideas: Only second group shown. (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Supplied four-dot record skips the fifth square, error A. Beside it show five linked dots, each visited once.
+
+Child restores omitted dot, not an independent blank-panel total. Unscored; return with feedback day 66 Return and repair.
+
+Shown: fifth dot restored, both groups included.
+
+Not yet seen: four dots with fifth square visibly skipped, error A; or only the second group shown, error B.
+
+- Error B. Only second group shown.
 
 ## s04-R64-frame
 
-Read: Show eight on this frame.
+Read  
+Show eight on this frame.
 
-Look for: Eight, one counter per space; numeral 8.
+**Look for**  
+Eight, one counter per space; numeral 8.
 
 Unscored retrieval, three of five Retrieval minutes. Numeral connection offered, no second judged ask. Demonstrate earlier frame afresh if needed.
 
-Shown: Eight occupied spaces. | Not yet seen: Seven occupied spaces.
+Shown: Eight occupied spaces.
+
+Not yet seen: Seven occupied spaces. Record the action before inferring cause.
 
 ## s04-R64-spread
 
-Read: Show whether moving these squares changes how many.
+Read  
+Show whether moving these squares changes how many.
 
-Look for: Seven before and after spreading.
+**Look for**  
+Seven before and after spreading.
 
 Unscored retrieval, two Retrieval minutes. Seven scattered squares, spread with none added/lost; corresponding paper marks.
 
-Shown: Seven before and after. | Not yet seen: Eight after moving same seven.
+Shown: Seven before and after.
+
+Not yet seen: Eight after moving the same seven. Record the action before inferring a cause.
 
 ## s04-R65-retry
 
-Read: Show how many squares are on this mat.
+Read  
+Show how many squares are on this mat.
 
-Look for: Six matching marks.
+**Look for**  
+Six matching marks.
 
 Fresh unscored retry in day 65 Oral count for day 64 frame/tracking gaps; do not score as readiness evidence.
 
-Shown: Six marks, one per square. | Not yet seen: One square without a mark.
+Shown: Six marks, one per square.
+
+Not yet seen: One square without a mark, error A.
 
 ## s04-P64
 
-Read: Finish the supplied whole record.
+Read  
+Finish the supplied whole record.
 
-Look for: Five, with both square groups included.
+**Look for**  
+Five, with both square groups included.
 
-Two and three squares already combined; restore the missing linked count dot. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Two and three squares already combined; restore the missing linked count dot.
 
-Shown: Five links restored. | Not yet seen: Only second three treated as whole.
+Supplied practice record, unscored; mathematical help recorded separately from access.
 
-Wrong ideas: Only second three treated as whole. (B). Only observed matching action/reason establishes this letter.
+Shown: Fifth dot restored; five squares matched.
+
+Not yet seen: Only second three treated as whole, error B.
 
 ## s04-P66
 
-Read: Repair this supplied counting route.
+Read  
+Repair this supplied counting route.
 
-Look for: Six squares each visited once.
+**Look for**  
+Six squares each visited once.
 
-Three and three scattered squares, adult path supplied; restore its missing visit tick. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Three and three scattered squares, adult path supplied; restore its missing visit tick.
 
-Shown: All six visited along supplied route. | Not yet seen: Five, one missed.
+Supplied practice record, unscored; mathematical help recorded separately from access.
 
-Wrong ideas: Five, one missed. (A). Only observed matching action/reason establishes this letter.
+Shown: All six visited along supplied route.
+
+Not yet seen: Five, one missed.
 
 ## s04-P67
 
-Read: Correct this supplied arrival record.
+Read  
+Correct this supplied arrival record.
 
-Look for: Four after none join.
+**Look for**  
+Four after none join.
 
-Adult explicitly teaches four with no arrival, then child corrects supplied fifth dot. | No sounds or fresh blank-paper reconstruction.
+Rin starts with four squares; incoming mat is empty.
 
-Shown: Four marks, no new one. | Not yet seen: Fifth mark invented for none.
+Move nothing, recount four. Zero joining changes nothing.
 
-Wrong ideas: Fifth mark invented for none. (F). Only observed matching action/reason establishes this letter.
+Only after correct action, contrast supplied fifth dot, error F, with four matched dots.
+
+Correct by crossing the extra dot. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Return and repair.
+
+Shown: Four marks, no new one.
+
+Not yet seen: Fifth mark invented for none.
 
 ## s04-P67-one
 
-Read: Correct this supplied one-arrival record.
+Read  
+Correct this supplied one-arrival record.
 
-Look for: Five after one joins four.
+**Look for**  
+Five after one joins four.
 
-Adult teaches one arrival, then child corrects supplied unchanged four-dot record. | No new whole-case production.
+Rin starts with four squares; exactly one joins along supplied path.
 
-Shown: Fifth mark restored. | Not yet seen: Four unchanged after arrival.
+Count all five; one more gives the next count word.
 
-Wrong ideas: Four unchanged after one joins. (G). Observed ignored arrival.
+Only after correct action, contrast supplied unchanged four-dot record, error G, with five matched dots.
+
+Restore fifth mark. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Return and repair.
+
+Shown: Fifth mark restored.
+
+Not yet seen: Four unchanged after arrival.
+
+- Error G. Four unchanged after one joins.

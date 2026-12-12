@@ -3,9 +3,9 @@ piece: blank
 course: math-kindergarten
 unit: 1.1
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Adult-cut five large squares or strips for each child. These replace counters and cubes during partner passes, not exit objects. Cut fresh shapes as needed, keeping one, three, four or five teaching pieces through day 11 and five or ten thereafter. Do not use six or nine teaching collections; no food, sharp or swallowable pieces.
+teacher_note: Adults cut large paper pieces for passes and builds. Copy the sheet for additional strips, shapes or covers. Keep sets on trays. Use fresh pieces for marking. Reserve the check materials for their own turns.
 ---
 # Paper tools
 

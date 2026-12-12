@@ -6,18 +6,15 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Read the question aloud. Give this marking cue for the same answer. Trace each piece as you name it.
 ---
-# Day 62
-
-<div style="font-size:18pt">
+# Day 62 Rin’s picture
 
 <div style="font-size:18pt">
 
 Tell which shapes made your partner's picture.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(-18 280 115)"><rect x="150" y="65" width="200" height="80" /><rect x="350" y="65" width="80" height="80" /><polygon points="150,65 150,145 95,105" /></g></g></svg>
-
-</div>
 
 Invented for practice.
 

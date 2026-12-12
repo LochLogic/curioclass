@@ -3,9 +3,9 @@ piece: blank
 course: math-kindergarten
 unit: 1.1
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Read the exact printed stem aloud. Use only for day 2 exit, one independent response per child, not teaching or practice. Print as a half-slip master. Keep key-s01.md in u01-1 private. Everyone marks or directs a mark on paper. No independent reading. Cut the two forms apart and cover them before the child chooses one; the choice is unscored.
+teacher_note: Day 2 half slip. Read the printed prompt aloud. Keep this one paper response covered until the child's turn. An adult may mark as directed. Separate the cards and offer both covered. Uncover only the chosen one. A dot records each touch.
 ---
 # Day 2
 

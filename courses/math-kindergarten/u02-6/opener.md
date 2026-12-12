@@ -1,5 +1,5 @@
 ---
-piece: story
+piece: opener
 course: math-kindergarten
 unit: 2.6
 stretch: 2
@@ -8,25 +8,38 @@ credit: All ours.
 ---
 # Order and numeral comparison
 
-One more equal unit advances to the next counting word. Predict additions to four/seven loose squares, then verify. Correct supplied five/eight comparison pictures and reasons. Numerals are compared through quantity or counting order, never ink size. Withdraw supplied frames on day 40, retaining optional usual supports and recording use. Do not rehearse held bare pairs.
+Hide a known group under a folded page. Let one square slide under the fold and invite a prediction before lifting it. Later, match represented quantities to compare their numerals. A larger printed mark can stand for fewer objects. On day 40 put supplied frames away and note any support the child chooses.
 
-Read every printed word aloud; no independent reading. Demonstrate familiar Partner turns, Counting centers, Paper count-dot record and Return and repair again if needed. Fifteen concurrent pairs can each take two 45-second turns in 1.5 minutes; at most two public volunteers, and a child may pass. Large adult-cut paper squares replace counters; hand drawings replace printing. Inspect for damage and keep pieces out of mouths. Fingers are optional. No digital tool or device turns are needed.
+## Before class
 
-Before class, print only the needed day practice and exit pictures at 18 point. Adult-cut the paper pieces. Keep teacher-key.md private, never on a student page or display. Each eight-minute half-slip exit uses launch 1, simultaneous paper 2, six 45-second observations of the single requested action 4.5, collection 0.5. Everyone returns paper. Reserved task pictures appear only at their collection, not at centers.
+Paper squares, a folded screen, number cards, two trays of tabs and movable pocket strips. Use broad pencils. Hand-drawn pictures on scrap replace prints and large paper pieces replace blocks and counters. An adult cuts the pieces. Check them before use, keep them out of mouths and replace anything damaged or small enough to swallow.
 
-Return feedback in the next named repair part. More than ten sharing one letter triggers one five-minute class correction with a fresh practice response; otherwise group while others correct familiar work. Queue other errors, never stack repair minutes or run a teacher-led repair during conferences. Preserve initial and supported work, feedback, revision and judgment dates. A paper mark cannot prove unheard words, reasons or error letters.
+Read the words aloud. Say “Invented for practice” before a scene. Use one copy of each picture. A separate check panel replaces the matching student panel only if needed. Keep teacher-key.md private. Cover held pictures and answer cues until the individual check.
 
-Common errors: A: Repeats sequence instead of naming total. Enclose the counted group and name its total. B: Judges quantity by spread. Move the same members; check none entered or left. C: Changes total with starting point. Mark start and visit each once. D: Continues past requested stop. Keep request visible; stop at that number. H: Does not advance after one is added. Predict, uncover, connect new total to next word. I: Uses more/fewer opposite to extras. Point to extras while saying more/fewer/same. J: Compares numeral print size. Build quantities under equal-print cards, then withdraw supports. K: Omits an object. Move each across counted-uncounted boundary once. M: Counts correctly but chooses another numeral. Count, match numeral, cover, write, check.
+## Listening and paper work
 
-The record sheet in u02-1 holds the thirty-child roster. Counting conferences: five children daily on days 34 to 39, four minutes each. Day 40: thirteen paper minutes, then twenty reason minutes. Days 41/42: ten two-minute F2/F3 turns each, no second paper collection. Keep written feedback after class and revision in the named parts. Fresh day 42 sorting, not day 41 practice, is scored from retained work on day 44. Forty minutes on day 44 handles bounded missing evidence only; unresolved components stay not yet seen. First-made day 44 work is revised on day 45 before judgment.
+Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may pass in public and answer privately by speech, sign, pointing or directing a mark. Record motor support separately. Use the roster in section 2.1. Each five-minute listening group has 30 seconds for setup and six private turns of 45 seconds including notes.
 
-For one child, use the section plan's thirty-minute schedule. On days 19 and 20 include ten Unit 1 response minutes within that total. An adult takes both partner roles and hears this child. Split or skip a day as needed. Assessment replaces familiar work; preserve the same independent response and supports. No child-facing timer.
+For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
 
-Pieces here: exit-37.md, exit-38.md, exit-39.md, exit-40.md, matching-record-u.md, matching-record-e.md, practice-records.md, teacher-key.md. Unit family note and record sheet are in u02-1. No readiness assessment: day 19 retrieval is unscored.
+Finish counting conferences with five new children daily through day 39. Give five minutes for correction and five for a fresh transfer on days 37 to 40. Use one task only. Use pockets.md for the pocket task. For this task start at the dot on the longer strip on day 39 and the shorter on day 40. On day 40 allow nine minutes for matching and comparison and four for numeral choices. Then hear ten children privately, 45 seconds per reason and 30 seconds for notes per child. Hold the entire page until both reasons are recorded.
 
-The unequal matching record has separate picture rows for more and fewer rings, so the marks remain distinguishable. Matching and counted totals share its top row.
+## What to watch for
 
-Before class, also prepare the dated heard-check sheet listed below. It supplies its own picture, never the exit picture. Read its single ask in its funded five-minute part and record only the six named children's language. Other children mark relevant features concurrently; paper alone does not establish an unheard reason.
+Return private written cues in the named correction time. Keep the first work, help, revision and dates separate. With more than ten of thirty showing one error, use the next repair for that error together. Otherwise guide a small group. Choose one priority per slot.
 
-Heard sheets: heard-37.md, heard-38.md, heard-39.md, heard-40.md.
-Separate paper checks: check-p37.md. Read each ask separately in its assigned part.
+- **Error H.** Keeps the same total after adding one object. Predict the total after one counter joins a known set behind a screen; uncover and check. Transfer to a fresh set.
+- **Error I.** Reverses more and fewer when the groups differ by an unmatched extra. Point to the extra while rehearsing "this group has more".
+- **Error M.** Writes a numeral for a different correctly counted quantity. Match a counted set to its numeral, then cover and write it.
+- **Error J.** Compares numerals by printed size. Build both quantities beside equal-sized numeral cards.
+- **Error A.** Repeats the count sequence instead of giving the total. Count, then enclose the whole set and name its total.
+- **Error B.** Judges quantity by its spread. Match each object before and after spreading.
+- **Error C.** Thinks a different starting object changes the total. Mark each counted object while reversing the route.
+- **Error D.** Continues moving objects past the requested number. Keep the requested numeral beside the destination mat.
+- **Error E.** Labels an empty collection with 1. Empty a counted box and connect none with 0.
+- **Error K.** Skips an object while counting. Move each object into a separate counted space.
+- **Error L.** Counts an object twice. Mark the start and each completed touch.
+
+## One child
+
+For one child, hear the four-minute counting conference once in section 2.5. Here give three minutes to counting, five to modeling or rehearsal, seven to connected work including the private question and day 37 paper, five to a return, eight to the exit and two to tidy. For a full response shift five connected minutes to transfer, keeping paper check 37 in Model. On day 40 use two for counting and private question 40, five for the exit 39/private question 39 return, two for rehearsal, thirteen for the papers, two for the reasons, five for the exit and one to tidy. A shared screen can display teaching pictures. Everyone uses paper.

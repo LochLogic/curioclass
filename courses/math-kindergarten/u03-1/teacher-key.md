@@ -16,7 +16,7 @@ Where is the badge?
 
 Answer: Behind the folder, from the viewing arrow.
 
-Look for: Draw location relative to blank folder; hear six. Drawing cannot prove the spoken word. | Shape: Produce new object location with drawing; practice follows movement commands, never static badge/folder scene.
+Look for: Use the arrow. Accept the badge partly hidden by the second folder or an equivalent placement. Hear six descriptions separately. | Shape: Produce new object location with drawing; practice follows movement commands, never static badge/folder scene.
 
 Samples: Shown: Behind the folder, from the viewing arrow. | Not yet seen: In front of folder. (A).
 
@@ -26,7 +26,7 @@ What is this shape like?
 
 Answer: Straight parts and corners, with opening at one join; not closed triangle.
 
-Look for: Feel concealed three-strip boundary concurrently, sketch before reveal; hear six. No formal name required. | Shape: Describe concealed unfamiliar boundary through feature sketch; practice visible tracing, never concealed feel format.
+Look for: Feel all three raised strips in the screen. Accept a sketch or description showing straight parts, corners and a gap. No formal name required. | Shape: Describe concealed unfamiliar boundary through feature sketch; practice visible tracing, never concealed feel format.
 
 Samples: Shown: Straight parts and corners, with opening at one join; not closed triangle. | Not yet seen: Closed triangle despite gap. (D).
 
@@ -34,11 +34,11 @@ Samples: Shown: Straight parts and corners, with opening at one join; not closed
 
 Which shape matches this one?
 
-Answer: The larger upright square.
+Answer: The larger upright square with corresponding corners and edges marked on both squares.
 
-Look for: Join target/choice on paper; side/corner marks show correspondence, hear six. Choice alone leaves method unclassified. | Shape: Match turned target among three choices; practice slides one piece onto one outline, no choices.
+Look for: Look for a line to the larger square with corresponding sides and corners tracked on both. Observe six. A line alone shows the selection only. | Shape: Match turned target among three choices; practice slides one piece onto one outline, no choices.
 
-Samples: Shown: The larger upright square. | Not yet seen: None, turned target cannot be square. (B).
+Samples: Shown: Connects the squares and tracks four equal sides and four corners on each. | Not yet seen: None, turned target cannot be square. (B).
 
 ## s03-X48, day 48
 
@@ -54,61 +54,61 @@ Samples: Shown: marks the square sides as equal and the rectangle long/short sid
 
 Where does this card belong?
 
-Answer: Under three-sided picture heading.
+Answer: A trace of the new card under the three-sided picture heading.
 
-Look for: Draw or trace narrow sideways target under heading, track sides; hear six. No color cue or written heading. | Shape: Place new narrow triangle under fixed picture headings; practice self-chosen grouping, never fixed-heading placement.
+Look for: Trace the left-pointing card under the three-sided exemplar. Track its boundary to show the grouping feature. A column alone cannot establish the rule. | Shape: Place new narrow triangle under fixed picture headings; practice self-chosen grouping, never fixed-heading placement.
 
-Samples: Shown: Under three-sided picture heading. | Not yet seen: Not with triangles because too thin. (C).
+Samples: Shown: Traces the three sides under the triangle. | Not yet seen: Not with triangles because too thin. (C).
 
 ## s03-F1-talk-58, day 47
 
-Where is this object?
+Display group A, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-talk-59, day 47
 
-Where is this object?
+Display group A, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-talk-60, day 47
 
-Where is this object?
+Display group A, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-talk-61, day 47
 
-Where is this object?
+Display group A, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-talk-62, day 47
 
-Where is this object?
+Display group A, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-W45, day 45
 
@@ -134,21 +134,21 @@ Samples: Shown: 8 squares. | Not yet seen: No interpretable response.
 
 Move each square across the line as you count.
 
-Answer: 6 squares.
+Answer: Each of 6 squares tracked once.
 
 Look for: Review known counting with fresh 6-square group within ten, optional oral continuation toward twenty. Re-establish earlier-unit review if needed. Unscored, not final evidence.
 
-Samples: Shown: 6 squares. | Not yet seen: No interpretable response.
+Samples: Shown: Pairs each square with one count word. | Not yet seen: Counts a square twice.
 
 ## s03-W48, day 48
 
-Count the squares before making their dots.
+Mark one dot for each square as you count.
 
-Answer: 5 squares.
+Answer: Each of 5 squares tracked once.
 
 Look for: Review known counting with fresh 5-square group within ten, optional oral continuation toward twenty. Re-establish earlier-unit review if needed. Unscored, not final evidence.
 
-Samples: Shown: 5 squares. | Not yet seen: No interpretable response.
+Samples: Shown: Pairs each square with one count word. | Not yet seen: Counts a square twice.
 
 ## s03-W49, day 49
 
@@ -182,7 +182,7 @@ Samples: Shown: 9 | Not yet seen: No interpretable response.
 
 ## s03-R45-still, day 45
 
-Does this numeral still fit?
+Does that number still fit?
 
 Answer: Yes, 9, none entered or left.
 
@@ -272,7 +272,7 @@ Samples: Shown: Circle boundary traced, no corners. | Not yet seen: No interpret
 
 ## s03-P49-sort, day 49
 
-Make groups in your own way.
+Group these cards by a shape feature.
 
 Answer: Any consistent geometric grouping.
 
@@ -546,13 +546,13 @@ Tell your grouping rule.
 
 Answer: Any stated boundary feature matching the child-chosen groups.
 
-Look for: Four familiar practice cards; child-chosen groups, no supplied headings. Accept straight/curved, corners/no corners or another consistent geometric feature. Practice stays in the folder, unscored.
+Look for: Listen to the rule for the child’s own grouping. Accept any consistent boundary feature, including a different valid grouping. Check this separately from sorting.
 
 Samples: Shown: These have straight sides; this one is round. | Not yet seen: These go here because I like them, with no shape feature. (error x).
 
 ## s03-P49-count, day 49
 
-Count the cards in this group.
+Count the straight-sided cards left here.
 
 Answer: Three straight-sided cards.
 
@@ -574,139 +574,148 @@ Samples: Shown: Traces upward and corrects to above. | Not yet seen: Calls upper
 
 Show one way these are alike.
 
-Answer: Both the small circle and large oval have closed curved boundaries and no corners.
+Answer: Any true common feature, such as a closed curved boundary or no corners.
 
 Look for: Exit box on student page. First five Connected feature correction minutes: 0.5 launch/collect, six 45-second descriptions, simultaneous paper marks for all. One shared-feature response, not a difference. | Shape: One common feature on a reserved circle/oval pair; practice corrects a single boundary.
 
-Samples: Shown: marks both curved closed boundaries. | Not yet seen: marks a corner on the circle; record the observed feature without inventing an error letter.
+Samples: Shown: Traces both curves all the way around. | Not yet seen: Only points out a size difference.
 
 ## s03-F1-behind, day 47
 
-Where is this object?
+Display group A, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F1-48-1, day 48
 
-Where is this object?
+Display group B, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-48-2, day 48
 
-Where is this object?
+Display group B, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-48-3, day 48
 
-Where is this object?
+Display group B, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-48-4, day 48
 
-Where is this object?
+Display group B, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-48-5, day 48
 
-Where is this object?
+Display group B, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-48-6, day 48
 
-Where is this object?
+Display group B, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 48; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F1-49-1, day 49
 
-Where is this object?
+Display group C, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-49-2, day 49
 
-Where is this object?
+Display group C, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-49-3, day 49
 
-Where is this object?
+Display group C, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-49-4, day 49
 
-Where is this object?
+Display group C, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-49-5, day 49
 
-Where is this object?
+Display group C, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-49-6, day 49
 
-Where is this object?
+Display group C, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 49; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
+## s03-R49-review, day 49
+
+How many are in this other group?
+
+Answer: Three disks.
+
+Look for: Show the warm-up from practice-49.md on the board or copy it by hand. Put the eight counted squares on one mat and three disks on another. Point to the disks. Use one simultaneous 45-second review in the warm-up. Accept pointing or moving pieces. Leave unobserved responses open. No prior error is scored again.
+
+Samples: Shown: Three disks. | Not yet seen: Counts both mats together.

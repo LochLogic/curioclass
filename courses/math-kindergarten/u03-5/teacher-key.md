@@ -14,11 +14,11 @@ Read every student prompt aloud. Use shown, shown with help, not yet seen. An un
 
 Show two different ways to fill this shape.
 
-Answer: Four small squares tile one square in two rows; two right triangles fill equal square along full diagonal. Same outside, different joins.
+Answer: Four small squares in two rows on one outline and two right triangles sharing a full diagonal on the other. Either order and either diagonal work.
 
 Look for: Six independent minutes fit and trace the two different piece sets, one minute launch and one collection. No extra oral question in this exit. Six separate practice descriptions use 1.5 Warm-up minutes and three connected-work minutes on a fresh partial-hexagon case; these are not exit evidence. | Shape: Independently fill two equal reserved square outlines using four small squares and two diagonal-cut triangles; practice only repairs supplied partial hexagons or compares completed fills.
 
-Samples: Shown: Four small squares tile one square in two rows; two right triangles fill equal square along full diagonal. Same outside, different joins. | Not yet seen: Gaps in fill. (E).
+Samples: Shown: Fits both squares exactly with different inside joins. | Not yet seen: Gaps in fill. (E).
 
 ## s03-X62, day 62
 
@@ -32,61 +32,61 @@ Samples: Shown: Rectangle, turned square, triangle, each actual component identi
 
 ## s03-F5-talk-61, day 61
 
-Show one thing about this tub we could measure.
+Measurement group D, tub mark one. “Show one thing about this tub we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any one measurable attribute of this tub.
 
-Look for: Children 19 to 24, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 1 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Propose an uncued attribute of a storage tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates length; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
+Samples: Shown: Indicates length in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-F6-weight-61, day 61
 
-How do these tubs compare in weight?
+Measurement group D, heft. “How do these tubs compare in weight?”
 
 Answer: About same weight after hefting and swapping hands; no exact measured equality claimed.
 
-Look for: Children 19 to 24, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. Heft both sealed unequal-size tubs and swap hands, then mark the observed relationship on the paper record. 45 seconds. Apparatus is pretested to feel about the same, no claim of measured equality. | Shape: Direct about-same weight comparison on reserved tubs; practice corrects claims on different cartons.
+Look for: Give 45 seconds. The child hefts and swaps the unequal-size sealed tubs and marks the comparison. Accept a same-weight gesture or equivalent words. Require observed action for the method. Use light tubs pretested for equal weight. | Shape: Direct about-same weight comparison on reserved tubs; practice corrects claims on different cartons.
 
 Samples: Shown: About the same after swapping hands, with both tubs linked on paper. | Not yet seen: larger must be heavier (H).
 
 ## s03-F6-capacity-61, day 61
 
-Show how to find which holds more.
+Measurement group D, pour. “Show how to find which holds more.”
 
 Answer: Chooses a source and directs an adult to fill and pour into the empty other vessel, stopping at its rim; correctly marks the short wide vessel as holding more from space or remaining water.
 
-Look for: Children 19 to 24, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. Capacity turn 75 seconds. Use two fresh unmarked pretested vessels. Let the child choose the source and direct the adult. Narrow to wide leaves space in wide; wide to narrow leaves water in wide after narrow fills. Child marks the real observed result on paper. Adult controls small room-temperature water amounts over tray, stops at rim, dries spills/floor. Replace failing pairs before use; missing apparatus leaves component not yet seen. | Shape: Independently choose and direct a real capacity-comparison procedure, unlike practice supplied demonstrations or E56 fixed-direction interpretation.
+Look for: Allow 75 seconds. The child directs the adult transfer and marks the result. A full tall cup leaves space in the wide cup. Starting with the wide cup leaves water in it at the tall rim. Either demonstration works. Use a tray and stop at the rim. Judge the observed action and indication together, without another ask. | Shape: Independently choose and direct a real capacity-comparison procedure, unlike practice supplied demonstrations or E56 fixed-direction interpretation.
 
 Samples: Shown: chooses either valid pour direction and marks wide as holding more from real evidence. | Not yet seen: selects tall solely because taller (I).
 
 ## s03-F5-talk-62, day 62
 
-Show one thing about this tub we could measure.
+Measurement group E, tub mark one. “Show one thing about this tub we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any one measurable attribute of this tub.
 
-Look for: Children 25 to 30, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 1 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Propose an uncued attribute of a storage tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates length; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
+Samples: Shown: Indicates length in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-F6-weight-62, day 62
 
-How do these tubs compare in weight?
+Measurement group E, heft. “How do these tubs compare in weight?”
 
 Answer: About same weight after hefting and swapping hands; no exact measured equality claimed.
 
-Look for: Children 25 to 30, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. Heft both sealed unequal-size tubs and swap hands, then mark the observed relationship on the paper record. 45 seconds. Apparatus is pretested to feel about the same, no claim of measured equality. | Shape: Direct about-same weight comparison on reserved tubs; practice corrects claims on different cartons.
+Look for: Give 45 seconds. The child hefts and swaps the unequal-size sealed tubs and marks the comparison. Accept a same-weight gesture or equivalent words. Require observed action for the method. Use light tubs pretested for equal weight. | Shape: Direct about-same weight comparison on reserved tubs; practice corrects claims on different cartons.
 
 Samples: Shown: About the same after swapping hands, with both tubs linked on paper. | Not yet seen: larger must be heavier (H).
 
 ## s03-F6-capacity-62, day 62
 
-Show how to find which holds more.
+Measurement group E, pour. “Show how to find which holds more.”
 
 Answer: Chooses a source and directs an adult to fill and pour into the empty other vessel, stopping at its rim; correctly marks the short wide vessel as holding more from space or remaining water.
 
-Look for: Children 25 to 30, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. Capacity turn 75 seconds. Use two fresh unmarked pretested vessels. Let the child choose the source and direct the adult. Narrow to wide leaves space in wide; wide to narrow leaves water in wide after narrow fills. Child marks the real observed result on paper. Adult controls small room-temperature water amounts over tray, stops at rim, dries spills/floor. Replace failing pairs before use; missing apparatus leaves component not yet seen. | Shape: Independently choose and direct a real capacity-comparison procedure, unlike practice supplied demonstrations or E56 fixed-direction interpretation.
+Look for: Allow 75 seconds. The child directs the adult transfer and marks the result. A full tall cup leaves space in the wide cup. Starting with the wide cup leaves water in it at the tall rim. Either demonstration works. Use a tray and stop at the rim. Judge the observed action and indication together, without another ask. | Shape: Independently choose and direct a real capacity-comparison procedure, unlike practice supplied demonstrations or E56 fixed-direction interpretation.
 
 Samples: Shown: chooses either valid pour direction and marks wide as holding more from real evidence. | Not yet seen: selects tall solely because taller (I).
 
@@ -104,69 +104,69 @@ Samples: Shown: Two congruent right triangles exactly fill nonsquare rectangle, 
 
 Trace where the pieces meet.
 
-Answer: Full shared diagonal edge traced within filled nonsquare rectangle.
+Answer: The trace follows the actual shared edge. In a full fit either diagonal works.
 
-Look for: After independent fill, same six-minute F4 allocation, not six extra. | Shape: Trace diagonal seam of reserved independent two-triangle rectangle; no seam supplied on outline.
+Look for: Trace the actual seam. Either diagonal works in a full fit. If placement was faulty, accept an accurate trace of the child’s actual meeting edge. If there is none, leave this component unseen and revisit after revision. Never charge placement twice. | Shape: Trace diagonal seam of reserved independent two-triangle rectangle; no seam supplied on outline.
 
-Samples: Shown: Full shared diagonal edge traced within filled nonsquare rectangle. | Not yet seen: Traces overlap instead of shared edge. (K).
+Samples: Shown: Follows the meeting line from corner to opposite corner. | Not yet seen: Traces overlap instead of shared edge. (K).
 
 ## s03-A63-F1, day 63
 
-F1: position record. Scored from the work you handed in. Write nothing here.
+Scored from your positions record. Write nothing here.
 
 Answer: Circle clock above rectangular tray; square tile below tray; triangle beside hexagon; another triangle next to circle; square in front of box; circle behind box, from viewing arrow.
 
-Look for: Teacher-only retained-record review, 2 minutes in Close records. No new prompt. Compare original, feedback, revision; helped evidence separate. First-made day 63 work remains not yet seen for judgment until written feedback and revision in day 64's existing response slot; do not judge it in its first period. | Shape: Describe six relationships on original reserved display; practice single placement commands, never multi-object display description.
+Look for: Use two minutes to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Describe six relationships on original reserved display; practice single placement commands, never multi-object display description.
 
 Samples: Shown: Circle clock above rectangular tray; square tile below tray; triangle beside hexagon; another triangle next to circle; square in front of box; circle behind box, from viewing arrow. | Not yet seen: Behind reversed. (A).
 
 ## s03-A63-F2, day 63
 
-F2: shape-name and matching record. Scored from the work you handed in. Write nothing here.
+Scored from your names record. Write nothing here.
 
 Answer: Five matched/named pairs: circles, triangles, squares, nonsquare rectangles, irregular hexagons, across size and turn.
 
-Look for: Teacher-only retained-record review, 1 minutes in Close records. No new prompt. Compare original, feedback, revision; helped evidence separate. First-made day 63 work remains not yet seen for judgment until written feedback and revision in day 64's existing response slot; do not judge it in its first period. | Shape: Independently match/name ten unseen labels in five pairs; practice one piece/outline or supplied labels, never ten-label pairing.
+Look for: Use one minute to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Independently match/name ten unseen labels in five pairs; practice one piece/outline or supplied labels, never ten-label pairing.
 
 Samples: Shown: Five matched/named pairs: circles, triangles, squares, nonsquare rectangles, irregular hexagons, across size and turn. | Not yet seen: Turned square rejected. (B).
 
 ## s03-A63-F3, day 63
 
-F3: construction and drawing record. Scored from the work you handed in. Write nothing here.
+Scored from your models record. Write nothing here.
 
 Answer: Closed square coaster model with square corners and closed triangular tent-face drawing.
 
-Look for: Teacher-only retained-record review, 2 minutes in Close records. No new prompt. Compare original, feedback, revision; helped evidence separate. First-made day 63 work remains not yet seen for judgment until written feedback and revision in day 64's existing response slot; do not judge it in its first period. | Shape: Retained day 59 build and drawing.
+Look for: Use two minutes to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Retained day 59 build and drawing.
 
 Samples: Shown: Closed square coaster model with square corners and closed triangular tent-face drawing. | Not yet seen: Open model. (D).
 
 ## s03-A63-F4, day 63
 
-F4: composition and seam record. Scored from the work you handed in. Write nothing here.
+Scored from your joins record. Write nothing here.
 
 Answer: Nonsquare rectangle filled by two triangles, diagonal seam, no gap or overlap.
 
-Look for: Teacher-only retained-record review, 1 minutes in Close records. No new prompt. Compare original, feedback, revision; helped evidence separate. First-made day 63 work remains not yet seen for judgment until written feedback and revision in day 64's existing response slot; do not judge it in its first period. | Shape: Retained day 61 fill and seam.
+Look for: Use one minute to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Retained day 61 fill and seam.
 
 Samples: Shown: Nonsquare rectangle filled by two triangles, diagonal seam, no gap or overlap. | Not yet seen: Gap. (E).
 
 ## s03-A63-F5, day 63
 
-F5: tub-attribute record. Scored from the work you handed in. Write nothing here.
+Scored from your attributes record. Write nothing here.
 
-Answer: At least three measurable attributes of same tub: length, height, weight, how much it holds, with corresponding marks or gestures.
+Answer: Three distinct measurable attributes of this tub, such as length, height and capacity. Any three work. Interpret the marks with the child’s own three responses.
 
-Look for: Teacher-only retained-record review, 1 minutes in Close records. No new prompt. Compare original, feedback, revision; helped evidence separate. First-made day 63 work remains not yet seen for judgment until written feedback and revision in day 64's existing response slot; do not judge it in its first period. | Shape: Propose several attributes of reserved tub; practice one given attribute at a time on different carton.
+Look for: Use one minute to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Propose several attributes of reserved tub; practice one given attribute at a time on different carton.
 
 Samples: Shown: At least three measurable attributes of same tub: length, height, weight, how much it holds, with corresponding marks or gestures. | Not yet seen: Only big. (F).
 
 ## s03-A63-F6, day 63
 
-F6: direct-comparison record. Scored from the work you handed in. Write nothing here.
+Scored from your comparisons record. Write nothing here.
 
 Answer: Aligned wave/dot lengths, ring/stripe heights, turned equal strips, about-same heft after swapping hands, and a child-chosen real pour procedure establishing that the short wide vessel holds more.
 
-Look for: Teacher-only retained-record review, three Close records minutes. Read original, written feedback and later revisions by component. Do not add a student prompt. First-made day 63 evidence remains not yet seen for judgment until feedback and day 64 revision. | Shape: Review five previously collected direct-comparison components, never a new five-part interview.
+Look for: Use three minutes to close existing components. Keep original, supported revision and independent evidence separate. No new task or second penalty. First attempts today need feedback and day 64 revision before judgment. | Shape: Review five previously collected direct-comparison components, never a new five-part interview.
 
 Samples: Shown: Direct aligned wave/dot length and ring/stripe height comparisons; turned strips equal; tubs about same by swapped heft; short wide cup holds more by real transfer leaving space. | Not yet seen: Unaligned ends. (G).
 
@@ -184,11 +184,11 @@ Samples: Shown: 8 squares. | Not yet seen: No interpretable response.
 
 Show the count of this square group with dots.
 
-Answer: 6 squares.
+Answer: Six dots, one for each paper square.
 
 Look for: Review known counting with fresh 6-square group within ten, optional oral continuation toward twenty. Re-establish earlier-unit review if needed. Unscored, not final evidence.
 
-Samples: Shown: 6 squares. | Not yet seen: No interpretable response.
+Samples: Shown: One mark opposite each of six squares. | Not yet seen: No interpretable response.
 
 ## s03-W63, day 63
 
@@ -206,7 +206,7 @@ Fix this partial hexagon design.
 
 Answer: Replace one triangle to complete full-edge fit.
 
-Look for: Five triangles supplied, not independent fill; never square outlines/final rectangle. Unscored practice stays with child unless feedback needed.
+Look for: Five triangles supplied, not independent fill; never square outlines/final rectangle. Use a loose duplicate of the movable piece. Return the marked record with the daily packet.
 
 Samples: Shown: Replace one triangle to complete full-edge fit. | Not yet seen: No interpretable response.
 
@@ -246,7 +246,7 @@ Fix your familiar puzzle.
 
 Answer: Familiar partial puzzle corrected with full-edge joins.
 
-Look for: Known centers only, no new teaching/scored product/repeated secure interview. Unscored practice stays with child unless feedback needed.
+Look for: Known centers only, no new teaching/scored product/repeated secure interview. Use a loose duplicate of the movable piece. Return the marked record with the daily packet.
 
 Samples: Shown: Familiar partial puzzle corrected with full-edge joins. | Not yet seen: No interpretable response.
 
@@ -302,44 +302,43 @@ Samples: Shown: Names actual triangle and rectangle in own work. | Not yet seen:
 
 ## s03-F5-talk-61-2, day 61
 
-Show a different thing we could measure.
+Measurement group D, tub mark two. “Show a different thing we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any measurable attribute of this tub distinct from the first valid one.
 
-Look for: Children 19 to 24, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 2 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Select a second distinct attribute of that tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates height; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
+Samples: Shown: Indicates height in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-F5-talk-61-3, day 61
 
-Show one more different thing we could measure.
+Measurement group D, tub mark three. “Show one more different thing we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any measurable attribute of this tub not already credited.
 
-Look for: Children 19 to 24, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 3 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Select a third distinct attribute of that tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates weight; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
+Samples: Shown: Indicates weight in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-F5-talk-62-2, day 62
 
-Show a different thing we could measure.
+Measurement group E, tub mark two. “Show a different thing we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any measurable attribute of this tub distinct from the first valid one.
 
-Look for: Children 25 to 30, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 2 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Select a second distinct attribute of that tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates height; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
+Samples: Shown: Indicates height in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-F5-talk-62-3, day 62
 
-Show one more different thing we could measure.
+Measurement group E, tub mark three. “Show one more different thing we could measure.”
 
-Answer: One measurable attribute of this same tub, different from earlier responses in this turn.
+Answer: Any measurable attribute of this tub not already credited.
 
-Look for: Children 25 to 30, Final conferences and centers. Five independent asks total 4.25 minutes plus 0.25 reset/record per child; six children take 27 minutes. No simultaneous teacher-led task. F5 ask 3 of three, 45 seconds; record its mark/gesture before next prompt. Across the three asks accept length, height, weight or how much it holds, with three distinct attributes. | Shape: Independently propose several attributes of one reserved tub; practice supplies one attribute at a time on another carton.
+Look for: Allow 45 seconds with the same tub. Accept clear gestures, signs or words. Match marks to the child’s response. Count each distinct attribute once in any order. Do not require recovery of an earlier miss. Give feedback after the entire turn. | Shape: Select a third distinct attribute of that tub. Practice checks a supplied carton claim.
 
-Samples: Shown: indicates weight; the three example responses in this turn are length, then height, then weight. Accept any other three distinct measurable attributes. | Not yet seen: only big (F); color alone is L, recorded separately.
-
+Samples: Shown: Indicates weight in a sequence of length, height and weight. | Not yet seen: Says only big (F).
 
 ## s03-P61-outside, day 61
 
@@ -350,3 +349,23 @@ Answer: The regular hexagon outside stays the same when the missing triangle is 
 Look for: Use the familiar partial regular-hexagon practice design, never an exit square. Hear two 45-second turns in Warm-up and four in Connected work, 4.5 minutes total. No writing in this spoken turn; teacher scribes the response. Return the observation note with day 61 practice on day 62.
 
 Samples: Shown: The outside is still this hexagon, pointing around its boundary. | Not yet seen: says replacing the inside piece changes the outside boundary.
+
+## s03-F61-P, day 61
+
+Fix the side marks on this scrap.
+
+Answer: Five sides, one tick on each.
+
+Look for: Follow the closed outline from the dot. Remove one of the two ticks on its first side.
+
+Samples: Shown: Five sides, one tick on each. | Not yet seen: Accepts six marks on five sides (P).
+
+## s03-R61-review, day 61
+
+Which group has more pieces?
+
+Answer: The squares. Eight is more than six.
+
+Look for: Show the warm-up from practice-61.md on the board or copy it by hand. Set the eight counted squares beside six loose rectangular pieces. Use one simultaneous 45-second review in the warm-up. Accept pointing or moving pieces. Leave unobserved responses open. No prior error is scored again.
+
+Samples: Shown: The squares. Eight is more than six. | Not yet seen: Points to the six larger pieces.

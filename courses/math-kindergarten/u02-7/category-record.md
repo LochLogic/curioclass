@@ -5,7 +5,7 @@ unit: 2.7
 stretch: 2
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Draw a dot at one end of the loose scrap paper under the mats. Before the last stem, point to the dot and say, "Start here." Write the mat order from the dot. Read every word aloud. Use 18 point print; no independent reading.
+teacher_note: Cut the mats apart and place them over three large sheets of scrap paper. Count only loose shapes below the icon headers. Read each prompt aloud. Point to the left dot on a separate strip and say “Start here.” Record the order before tracing cards.
 ---
 # Day 42 category record
 

@@ -3,9 +3,9 @@ piece: blank
 course: math-kindergarten
 unit: 1.1
 stretch: 1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Reserved unit assessment, s01-A1a to s01-A1c, first collected day 15, then 16 to 18. Use large kite-pieces.md and boat-pieces.md from u01-4. Place six kites in a single line on a wide tabletop; nine boats start two high, four middle, three low with no enclosing groups. Child dots the paper pieces during each count; retain them with this sheet. Read each printed stem separately. Teacher scribes the final explanation; it is spoken, not another child writing task. Keep key-s01.md private. Never display these cases in practice or at other centers.
+teacher_note: Use the same two-sided student page for all conferences. Print once per child, on the day of the first observation only. Keep completed work in the private folder. Use u01-4/kite-pieces.md first and u01-4/boat-pieces.md second. Set out loose cards on a wide table. Turn the sheet after the first count. Read each prompt separately. Scribe the final response yourself. For a previously heard child use the saved record and give no new sheet.
 ---
 # Counting record
 

@@ -13,6 +13,8 @@ Teacher only. Use shown, shown with help, not yet seen. Keep unheard language no
 
 ## Collection roster
 
+Read down the roster for each set of groups. Display groups A through J are consecutive groups of three on days 47 through 56. Naming groups A through G are consecutive groups of four on days 50 through 56. H is the last two on day 57. Measurement groups A through E are consecutive groups of six on days 58 through 62. Use only the dates beside the child’s name. Group labels are for the teacher.
+
 F1 cells run child first, then above/below/beside/next to/in front of/behind. Days 47 to 56 hear eighteen consecutive cells a day, three complete children, in fifteen minutes. F2 cells run child first, then circle/triangle/square/rectangle/hexagon. Days 50 to 56 hear twenty cells a day, four complete children, in sixteen minutes; day 57 hears children 29 and 30 in eight minutes. Show only each indicated target or pair. Collect a secure component once, with no repeated interview.
 
 Measurement conferences on days 58 to 62 take 4.5 minutes per child, six children daily: three 45-second attribute asks, 45 seconds heft, 75 seconds chosen capacity procedure, 15 seconds reset/record. Never infer weight or capacity from a drawing.
@@ -54,6 +56,8 @@ Measurement conferences on days 58 to 62 take 4.5 minutes per child, six childre
 
 Name: __________________ Communication/motor access: __________________
 
+For each F1 row record two scale marks in order, name then position. For each F2 row record the two variants separately. Keep the child’s exact words or signs on the back, keyed by row and date. Use one scale throughout.
+
 | Component | Original date | Heard date | Scale | Math help | Feedback | Revision | Revised scale | Judgment | Follow-up |
 |---|---|---|---|---|---|---|---|---|---|
 | F1 clock above tray | | | | | | | | | |
@@ -80,13 +84,13 @@ Name: __________________ Communication/motor access: __________________
 | F6 swapped-hand heft | | | | | | | | | |
 | F6 child-chosen capacity procedure | | | | | | | | | |
 
-F5 is shown across its three cells only when three distinct measurable attributes of the same tub are shown. Paper collection: F1/F5 day 58, F3/F6 length/height/equal day 59, F2 joining day 60, F4 day 61. Keep paper evidence and heard words separate.
+F5 is shown across its three cells only when three distinct measurable attributes of the same tub are shown. Paper collection: F1/F5 day 58, F3/F6 length/height/equal day 59, F2 joining day 60, F4 day 61. Keep paper evidence and heard words separate. Return each day 58 tub paper privately with the completed conference on day 59, 60, 61, 62 or 63. Leave it sealed until its owner has finished all three asks.
 
 Annotate in fifteen teacher minutes after class. Next day uses five independent center minutes for revision, separate from the five-minute priority repair. Day 62 uses its separate Feedback and revision block; day 63 first five Revision minutes return day 62 measurement feedback. Day 63 closes eligible retained records in ten minutes, F1 to F6: 2/1/2/1/1/3. No secure repeats or same-period scoring of first-made work. New day 63 evidence gets feedback and day 64 revision before judgment.
 
 ## Exit record, copy for each child
 
-Ordinary exit heard roster: children 1 to 6 on days 45/50/55/60; 7 to 12 on 46/51/56/61; 13 to 18 on 47/52/57/62; 19 to 24 on 48/53/58; 25 to 30 on 49/54/59. Day 61 has no exit oral follow-up: mark that heard component not yet seen. Its early practice talk is a different case. Day 64 reaches group 19 to 24 and day 65 group 25 to 30 on fresh relevant transfer cases, within their existing ten-minute prior-unit allocation. Further unheard components remain recorded; never claim a later fresh response proves an earlier unheard one.
+Ordinary exit heard roster: children 1 to 6 on days 45/50/55/60; 7 to 12 on 46/51/56/61; 13 to 18 on 47/52/57/62; 19 to 24 on 48/53/58; 25 to 30 on 49/54/59. Leave the day 61 heard cell blank. Only the paper fills are asked for. Its early practice talk is a different case. Day 64 reaches group 19 to 24 and day 65 group 25 to 30 on fresh relevant transfer cases, within their existing ten-minute prior-unit allocation. Further unheard components remain recorded; never claim a later fresh response proves an earlier unheard one.
 
 | Day/item | Paper scale | Heard date | Heard scale | Help/error | Feedback day | Follow-up |
 |---|---|---|---|---|---|---|

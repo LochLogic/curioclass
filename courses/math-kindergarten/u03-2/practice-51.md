@@ -1,12 +1,17 @@
 ---
-piece: blank
+piece: check
+check: practice
+room: line
 course: math-kindergarten
 unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the warm-up side as a board model. Read the question aloud. Use matching loose paper strips. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.
 ---
 # Day 51 practice
+
+## Student
 
 <div style="font-size:18pt">
 
@@ -25,3 +30,15 @@ Complete this frame.
 Invented for practice.
 
 </div>
+
+<h2 style="break-before:page">Warm-up</h2>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="100%" role="img"><g stroke="black" stroke-width="3" fill="none"><rect x="90" y="20" width="65" height="22"/><rect x="395" y="20" width="150" height="22"/><path d="M20,66 H620" /><rect x="50" y="92" width="150" height="22"/><rect x="268" y="95" width="65" height="22"/><rect x="402" y="92" width="150" height="22"/><rect x="195" y="155" width="65" height="22"/></g></svg>
+
+## Items
+
+[[s03-R51-review]]
+
+## Teacher
+
+Use the warm-up side as a board model. Read the question aloud. Use matching loose paper strips. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.

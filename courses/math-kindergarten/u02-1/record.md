@@ -11,9 +11,11 @@ rows: 30
 
 Teacher record. One scale only: shown, shown with help, not yet seen. If not heard, leave heard date blank and record that component as not yet seen. Distinguish motor help from a mathematical prompt. Paper cannot prove an unheard sequence or reason.
 
-Roster numbers are placeholders for names. Record x only as an observed response outside a diagnosed pattern, with no diagnostic group. For each day d, use roster 6 x (d modulo 5) + 1 through 6 x (d modulo 5) + 6 for both exit observations and the separate heard check. These are observations of different single actions, in separate funded parts. Later hearing is new evidence for its own goal, never proof of an earlier unheard response. Formal counting reaches all thirty on days 34 to 39; F2/F3 reasons on days 40 to 42. Day 44 follows up gaps within forty minutes, no promise of unlimited completion. Preserve dates and help.
+Write the names beside their roster numbers. For daily listening, start with children 25 to 30 on day 19. Cycle through groups 1 to 6, 7 to 12, 13 to 18, 19 to 24 and 25 to 30 from day 20 on. Observe the same six during the paper exit. Day 25 has one listening turn during the exit. On day 31 also hear children 13 to 30 in centers. Preserve their words with the day 20 responses.
 
-| Roster | Name | Counting day | F2/F3 day | Heard exit dates |
+Keep the original response apart from each revision. Return the counting notes the next day. Return the entire comparison page privately after both reasons, on days 41, 42 and 43 respectively. Never show one child's feedback to another. Use day 43 for missing methods, up to four groups of six. Use day 44 for remaining gaps only. Revise new work on day 45 before judgment.
+
+| Roster | Name | Counting day | F2/F3 day | Heard name and dates |
 |---|---|---|---|---|
 | 1 | __________________ | 34 | 40 | __________________ |
 | 2 | __________________ | 34 | 40 | __________________ |
@@ -56,6 +58,7 @@ Name: __________________  Communication/motor support: __________________
 | M1b total | | | | | | | |
 | M1c arrangement | | | | | | | |
 | M1d count order | | | | | | | |
+| Reason from day 20 or 31 | | | | | | | |
 | M2a stop | | | | | | | |
 | M2p line 6 | | | | | | | |
 | M2p array 8 | | | | | | | |
@@ -75,11 +78,17 @@ Name: __________________  Communication/motor support: __________________
 | F1 full five | | | | | | | |
 | F1 added cell | | | | | | | |
 | F1 total | | | | | | | |
+| Seen strategy or day 37 words | | | | | | | |
 | F2 unequal matching | | | | | | | |
-| F2 unequal totals | | | | | | | |
-| F2 more/fewer | | | | | | | |
+| F2 left total | | | | | | | |
+| F2 right total | | | | | | | |
+| F2 more | | | | | | | |
+| F2 fewer | | | | | | | |
+| Day 23 more drawing | | | | | | | |
+| Day 23 equal drawing | | | | | | | |
 | F2 equal matching | | | | | | | |
-| F2 equal totals | | | | | | | |
+| F2 left snail count | | | | | | | |
+| F2 right snail count | | | | | | | |
 | F2 same | | | | | | | |
 | F2 heard counts/reason | | | | | | | |
 | F3 pair 4/8 | | | | | | | |
@@ -123,3 +132,23 @@ Name: __________________  Communication/motor support: __________________
 | 43 | | | | | | |
 
 After class: five minutes daily counting feedback, fifteen for day 35 numeral records, five per final reason domain per collection day, twenty to trace day 42 sorting cards, fifteen for day 42 sorting feedback, at most ten to trace cards changed on day 43, ten for day 40 mid-unit closure, thirty after day 44 for earlier records. First-made day 44 evidence receives feedback and day 45 revision before judgment.
+
+## Keep the child's own words
+
+Name ____________________  Day ______  Prompt __________  Heard by ___________
+
+First words or action ________________________________________________________
+
+______________________________________________________________________________
+
+Written cue and date _________________________________________________________
+
+Revision and date ____________________________________________________________
+
+Help _______________________________  Judgment and date ________________________
+
+## Day 42 mat order
+
+Name ______________________  Start dot ●  __________  __________  __________
+
+Trace the cards in place on the named mats after class. Date any change separately.

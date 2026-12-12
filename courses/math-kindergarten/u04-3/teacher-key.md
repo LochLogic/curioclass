@@ -8,148 +8,228 @@ credit: All ours.
 ---
 # Section 4.3 teacher key
 
-Teacher only. Keep off child pages and displays. Read each item stem exactly. Read its stimulus first as written below; one ask per turn. Pictures and invented scenes do not assert real-world facts. Mark only shown, shown with help, not yet seen. Leave unheard explanations pending; distinguish access from mathematical help.
+Teacher only. Keep covered. Say "Invented for practice." Read the setup and the single prompt. Allow a child to point, move pieces, speak or direct a scribe. Everyone leaves paper evidence on a paper task. Use shown, shown with help or not yet seen. Note access support separately. Assign a letter only for the observed error. A wrong number or an unexplained choice alone does not show its cause.
+
+Keep each original private. Ask all four questions before showing any feedback. Save the child’s words and each paper revision separately. Use the same mathematical evidence once, even when the error appears again in an explanation.
 
 ## s04-X72
 
-Read: Draw a solution to this story.
+Say "Rin has eight puzzle pieces on a tray and puts two away. How many stay on the tray?"
 
-Look for: Eight represented, two removed, six remaining.
+Read  
+Draw a solution to this story.
 
-Read: "Rin has eight puzzle pieces on a tray and puts two away. How many stay on the tray?" Ask: "Draw a solution to this story." All draw; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Generate a complete separating drawing independently on blank paper; practice uses adult-directed counters or supplied partial drawing corrections, never a whole blank-paper solution or puzzle pieces.
+**Look for**  
+Eight represented, two removed, six remaining.
 
-Shown: eight dots, two crossed, six ringed. | Not yet seen: Adds two, ten (C); rings removed two as answer (E).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Adds two, ten (C) (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; rings removed two as answer (E). (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+A changed drawing must identify the pieces still on the tray. Crossing out the removed pieces suffices.
+
+Shown: eight dots, two crossed, six ringed.
+
+Not yet seen: Adds two, ten (C); rings removed two as answer (E).
 
 ## s04-X73
 
-Read: Show how your model answers this story.
+Offer counters and a blank panel. Say "Leave your model on the paper. Rin has seven shell pictures and adds one. How many now?"
 
-Look for: Seven first, one joins, eight; parts tied to question.
+Read  
+Show how your model answers this story.
 
-Read: "Rin has seven shell pictures and adds one. How many now?" Blank paper, optional pieces. "Show how your model answers this story." All retain paper model; hear six explain. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Independently produce/explain a complete new model; practice corrects supplied referents or completes adult-started models, never independently produces/explains a whole shell model.
+**Look for**  
+Seven first, one joins, eight; parts tied to question.
 
-Shown: seven outlined, one added, "All eight shells." | Not yet seen: Unchanged seven after one joins (G).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Unchanged seven after one joins (G). (G). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: seven outlined, one added, "All eight shells."
+
+Not yet seen: Unchanged seven after one joins (G).
 
 ## s04-X74
 
-Read: Show which drawing tells this story.
+Point to First and Now on each panel. Indicate the narrow land boxes. Say "Use marks on the first group and the ducks that move in your choice. Rin has six toy ducks on a pond and moves two onto land. How many stay on the pond?"
 
-Look for: First picture: six first, two off, four remain.
+Read  
+Show which drawing tells this story.
 
-Read: "Rin has six toy ducks on a pond and moves two onto land. How many stay on the pond?" Pictures: six/two off; six/four off; six/two arriving. "Show which drawing tells this story." All mark a match and its starting/moved groups; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Positive story-to-complete-model action match, not elimination alone; practice corrects one supplied drawing at a time, never chooses among complete candidate models or uses ducks. Selection alone does not establish method.
+**Look for**  
+First picture: six first, two off, four remain.
 
-Shown: six-start/two-off positively marked. | Not yet seen: Arrival picture chosen (C); four-off/two-left chosen because moved/remaining parts confused (E).
+On A the six original ducks separate into four on the pond and two on land. Credit any unambiguous marking of the start and the two that moved.
 
-Wrong ideas: Arrival picture chosen (C) (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; four-off/two-left chosen because moved/remaining parts confused (E). (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
+
+Shown: six-start/two-off positively marked.
+
+Not yet seen: Arrival picture chosen (C); four-off/two-left chosen because moved/remaining parts confused (E).
 
 ## s04-X75
 
-Read: Use marks to show the answer to this story.
+Indicate the shelf. Say "Rin has ten blocks on a shelf and moves six to a mat. How many stay on the shelf?"
 
-Look for: Ten initial marks, six changed, four remain.
+Read  
+Use marks to show the answer to this story.
 
-Read: "Rin has ten blocks on a shelf and moves six to a mat. How many stay on the shelf?" Ask: "Use marks to show the answer to this story." All mark blank shelf scene; hear six. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Full independent change-record on empty scene; practice adds a missing mark to supplied square drawings, never produces a whole empty-scene record or uses blocks/shelf.
+**Look for**  
+Ten initial marks, six changed, four remain.
 
-Shown: ten dots, six crossed, four ringed. | Not yet seen: Moved six ringed as remaining (E).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Moved six ringed as remaining (E). (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+A stroke, move or other clear change can identify the remaining group without a numeral.
+
+Shown: ten dots, six crossed, four ringed.
+
+Not yet seen: Moved six ringed as remaining (E).
 
 ## s04-X76
 
-Read: Compare what happens in these stories.
+Point to each box in order. Say "Use arrows for the changes. First story. Rin has three ribbons and adds seven. How many now? Next story. Rin has ten ribbons and puts seven away. How many remain?"
 
-Look for: Both change by seven; join to ten, remove to three.
+Read  
+Compare what happens in these stories.
 
-Read two scenes: "Rin has three ribbons and adds seven. How many now?" Then "Rin has ten ribbons and puts seven away. How many remain?" Ask: "Compare what happens in these stories." All mark incoming/removing arrows; hear six comparisons. | Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending. | Shape: Independent comparison of opposite actions in two complete stories; practice sorts single action cues or finishes supplied contrast sentences, never compares a whole story pair or uses ribbons.
+**Look for**  
+Both change by seven; join to ten, remove to three.
 
-Shown: "Seven come in here, seven go out there." Results support comparison, not extra asks. | Not yet seen: Treats removal as joining, seventeen (C).
+Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
-Wrong ideas: Treats removal as joining, seventeen (C). (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Look for the same size change in opposite directions. The two results are context only.
+
+Shown: "Seven come in here, seven go out there." Results support comparison, not extra asks.
+
+Not yet seen: Treats removal as joining, seventeen (C).
 
 ## s04-F2a
 
-Read: Rin has four square pieces and six triangular pieces. Show how many pieces altogether on your paper.
+Read  
+Rin has four square pieces and six triangular pieces. Show how many pieces altogether on your paper.
 
-Look for: Ten pieces, four and six.
+**Look for**  
+Ten pieces, four and six.
 
-Both groups and whole count; labels may be spoken/scribed. | Paper collected once day 79, feedback/revision day 80, earlier-made evidence scored day 83 only after revision. | Shape: Solve a complete put-together story on blank paper; reserve four squares/six triangles.
+Both groups and whole count; labels may be spoken/scribed.
 
-Shown: Four square marks and six triangle marks, ten enclosed. | Not yet seen: Only six as whole.
+Accept equivalent models, including dots or a child-directed record. A number alone shows only the answer. Keep the day 79 paper private until the child explains it. Give written feedback and revision on day 81, 82 or 83 after that conference.
 
-Wrong ideas: Nine with one visibly skipped. (A). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; Only six triangles as whole. (B). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: Four square marks and six triangle marks, ten enclosed.
+
+Not yet seen: Only six as whole.
+
+- Error A. Nine with one visibly skipped.
+- Error B. Only six triangles as whole.
 
 ## s04-F2b
 
-Read: Rin has eight stuffed bears on a bench and moves five to a corner. Show how many stay on the bench on your paper.
+Read  
+Rin has eight stuffed bears on a bench and moves five to a corner. Show how many stay on the bench on your paper.
 
-Look for: Three bears remain.
+**Look for**  
+Three bears remain.
 
-Eight first, five moved, three remain; question location clear. | Paper collected once day 79, feedback/revision day 80, earlier-made evidence scored day 83 only after revision. | Shape: Solve a complete take-from story on blank paper; reserve eight bears/five moved.
+Eight first, five moved, three remain; question location clear.
 
-Shown: Eight dots, five crossed out, three ringed. | Not yet seen: Moved five called remaining.
+Accept equivalent models, including dots or a child-directed record. A number alone shows only the answer. Keep the day 79 paper private until the child explains it. Give written feedback and revision on day 81, 82 or 83 after that conference.
 
-Wrong ideas: Thirteen after adding five. (C). Code only when the corresponding action or reason is observed, never a wrong numeral alone.; Five moved bears called remaining. (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Shown: Eight dots, five crossed out, three ringed.
+
+Not yet seen: Moved five called remaining.
+
+- Error C. Thirteen after adding five.
+- Error E. Five moved bears called remaining.
 
 ## s04-W75
 
-Read: Restore the missing taking-away mark.
+Read  
+Restore the missing taking-away mark.
 
-Look for: Original four, two removed, two remain.
+**Look for**  
+Original four, two removed, two remain.
 
-Four-square model shows one of two required cross-outs. | Unscored paper returned with feedback in next named repair/revision; same marking scale if a judgment is recorded.
+Invented for practice. Rin moves two of four squares off a mat. Supply four-square record with one of two needed cross-outs.
 
-Shown: Second cross-out restored. | Not yet seen: Removed two called remaining.
+Restore a second cross-out on any other square, keeping all four visible. The two unchanged squares remain. No extra ring or spoken answer is needed.
 
-Wrong ideas: Removed two called remaining. (E). Code only when the corresponding action or reason is observed, never a wrong numeral alone.
+Unscored paper stays in folder; recorded judgment returns day 76 Return and repair.
+
+Shown: Second cross-out restored.
+
+Not yet seen: Rings crossed pair as group still on mat, error E.
 
 ## s04-P72
 
-Read: Repair this partial drawing.
+Read  
+Repair this partial drawing.
 
-Look for: Seven first, three moved, four remain.
+**Look for**  
+Seven first, three moved, four remain.
 
-Adult directs removal with squares, supplies partial diagram; child adds the third removal mark. Never an independent blank-paper complete story. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Invented for practice. Rin has seven squares on a mat and moves three off. Direct each event separately; supply seven marks, only two crossed.
 
-Shown: Three moved, four uncrossed. | Not yet seen: Moved three treated as remaining.
+Restore third cross-out, leaving four uncrossed; preserve original seven.
 
-Wrong ideas: Moved three treated as remaining. (E). Only observed matching action/reason establishes this letter.
+Supplied correction only; unscored paper stays in folder, recorded judgment returns day 73 Return and repair.
+
+Shown: Three moved, four uncrossed.
+
+Not yet seen: Moved three treated as remaining.
 
 ## s04-P73
 
-Read: Complete the supplied group labels.
+Read  
+Complete the supplied group labels.
 
-Look for: Three striped and three plain squares, six altogether.
+**Look for**  
+Three striped and three plain squares, six altogether.
 
-Adult provides complete joined model and labels one part; child completes the other supplied part cue. Then adult points to three remaining in four-take-one. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Invented for practice. Rin has three striped and three plain squares. Supply complete two-group model, left-three stripe strokes and stripe cue.
 
-Shown: Both parts included in six. | Not yet seen: Only second three as whole.
+A matching plain square in the second label space or a directed equivalent completes the labels. Six is context only. No required word reading/writing.
 
-Wrong ideas: Only second three as whole. (B). Only observed matching action/reason establishes this letter.
+Next supply four with one moved: three still on mat, moved one wrongly selected is error E. Separately four with one joining: five, unchanged four is error G.
+
+Component corrections only; unscored paper stays in folder, recorded judgment returns day 74 Return and repair.
+
+Shown: A plain square labels the right group alongside the striped cue on the left.
+
+Not yet seen: Only second three as whole.
 
 ## s04-P74
 
-Read: Repair this supplied change drawing.
+Read  
+Repair this supplied change drawing.
 
-Look for: Four first, two moved, two remain.
+**Look for**  
+Four first, two moved, two remain.
 
-Teacher presents one drawing at a time: two joined by two, then four with two moved. Child restores missing change mark, not a candidate choice. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Invented for practice. Rin moves two of four squares off a mat. Supply original four, one cross-out.
 
-Shown: Two removal marks on original four. | Not yet seen: Adds incoming marks to taking-away story.
+Restore second cross-out, two remain. Cover arranged version; correct same incomplete record scattered.
 
-Wrong ideas: Adds incoming marks to taking-away story. (C). Only observed matching action/reason establishes this letter.
+Separately supply two starting squares and only one of two arrivals; restore missing arrival, four. Never complete candidate choices.
+
+Unscored paper stays in folder, recorded judgment returns day 75 Return and repair.
+
+Shown: Two removal marks on original four.
+
+Not yet seen: Adds incoming marks to taking-away story.
 
 ## s04-P76
 
-Read: Finish the supplied action comparison.
+Read  
+Finish the supplied action comparison.
 
-Look for: Joining brings pieces in; taking away moves pieces out.
+**Look for**  
+Joining brings pieces in; taking away moves pieces out.
 
-Adult starts contrast using two joined by three, five, and five losing two, three. Child completes missing arrow in each supplied cue; no whole story-pair comparison. | Supplied practice record, unscored; mathematical help recorded separately from access.
+Invented for practice. Fold sheet to expose only two joined by three. Adult starts More pieces come ___. Child completes in or incoming arrow; five total.
 
-Shown: Incoming arrow here, outgoing there. | Not yet seen: Incoming arrow for removal.
+Cover first cue; expose five losing two. Adult starts These move ___. Child completes out or outgoing arrow; three remain.
 
-Wrong ideas: Incoming arrow for removal. (C). Only observed matching action/reason establishes this letter.
+Adult provides contrast; child fills missing component, never independent full story-pair comparison.
+
+Unscored paper stays in folder, recorded judgment returns day 77 Return and repair.
+
+Shown: Incoming arrow here, outgoing there.
+
+Not yet seen: Incoming arrow for removal.
