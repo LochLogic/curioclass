@@ -2,143 +2,143 @@
 # Tree Words
 <!-- reading-text:end -->
 
+- title: Tree Words
 - text_id: gk-u3-tw
 - author: Curio Class
+- illustrator: Credit pending finished art.
 - year: 2026
-- kind: literary (rhymed verse with tree facts)
-- form: seven short shared verses, each two pages of two lines, teacher-read and tracked in shared print; actions for children to join
-- word count: 214 in all (verse by verse below; the words read aloud, not the headings, picture notes or hooks)
-- use: foundations practice with the weekly read-aloud; children join the actions, find the first line in print, track words, line and page, find the one rhyming pair, clap the one two-syllable word, and read the cycle's mapped words; never an independent reader and never scored as decoding
-- read on: days 80 (verse 1), 85 (2), 91 (3), 96 (4), 102 (5), 107 (6), 112 (7); each is reread until the next first hearing; on assessment dates the adult reads without introducing a new decoding pattern
-- what each verse carries: an opening word with a clear first letter, exactly one rhyming pair at line ends, exactly one two-syllable object (all other words are one syllable), the cycle's mapped words, an action sequence, and one true tree fact
-- kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag
+- kind: literary
+- form: seven rhymed verses, two pages of two lines each
+- word count: 214
+- use: Shared foundations reading. The adult leads the reading, including on check days. Listen for rhyme and syllables, track print and act out what happens.
+- days that read it: First hearings on days 80, 85, 91, 96, 102, 107 and 112. Return to each verse until the next one, through day 118.
+- rights: Curio Class original, ours.
+
+Read the verse aloud. Children can track the words, turn the page and join with a voice, a gesture or a look. Make the actions with fingers or arms while seated or standing. Read only the mapped words with children after those words have been taught. Keep all fruits and nuts in the pictures.
 
 <!-- reading-text:start -->
-Mapped words listed are those the cycle maps by that day (to, do; at, has; is, it; was, his; or, for; be, by; are, with, will), plus the, a, in, I, you and see from earlier cycles. Every other word is heard, never decoded; children are not asked to guess them.
+## Verse 1. Seed to Tree
 
----
+[page 1]  
+Curl up small like a seed in the ground.  
+Do roots take in rain? Yes, as they grow.
 
-## Verse 1. Seed to Tree (day 80)
+Picture: A child curls one hand like a seed beside a picture of roots spreading through damp soil.
 
-[page 1]
-Curl up small like a seed in the ground.
-Do roots take in rain? Yes, deep they go.
-
-[page 2]
-Reach to the light and stand up tall.
+[page 2]  
+Reach to the light and stand up tall.  
 An acorn drops, so plump and small.
 
-Picture: Page 1: a child curled small beside a patch of soil with rain falling and thin roots going down. Page 2: an oak tree with an acorn dropping from a branch.
+Picture: An oak tree with an acorn dropping from a branch.
 
-Actions: crouch like a seed; wiggle fingers downward for roots; rise and stretch tall; drop one hand like an acorn.
+## Verse 2. Branches
 
-Hooks: rhyming pair tall / small; two-syllable object acorn (a-corn): the nut that grows on an oak tree; mapped words to, do; opening word Curl; fact: roots take in water from wet soil; a tree reaches for light; oaks make acorns.
-
-## Verse 2. Branches (day 85)
-
-[page 1]
-Hold your arm out, strong and wide.
+[page 1]  
+Hold your arm out, strong and wide.  
 A branch grows out on each side.
 
-[page 2]
-At the top, a robin has a nest.
+Picture: A tree trunk with a branch growing out on the left and on the right, a child's arm held out in the same way.
+
+[page 2]  
+At the top, a robin has a nest.  
 Sway, sway, sway in the wind.
 
-Picture: Page 1: a tree trunk with a branch growing out on the left and on the right, a child's arm held out in the same way. Page 2: a robin sitting in a nest in the fork near the top of the tree, branches swaying.
+Picture: A robin sitting in a nest in the fork near the top of the tree, branches swaying.
 
-Actions: hold one arm out like a branch, then the other; sway side to side.
+## Verse 3. Leaf Fall
 
-Hooks: rhyming pair wide / side; two-syllable object robin (rob-in): the brown bird with an orange chest that builds its nest in a tree; mapped words at, has; opening word Hold; fact: a tree has branches; robins build nests in trees, often on a branch or in a fork.
-
-## Verse 3. Leaf Fall (day 91)
-
-[page 1]
-Wave your hands like leaves in the air.
+[page 1]  
+Wave your hands like leaves in the air.  
 Is it fall? Yes, it is.
 
-[page 2]
-A maple leaf let go of its twig.
-It floats down soft, so gold and big.
+Picture: A child waving both hands among falling leaves.
 
-Picture: Page 1: a child waving both hands among falling leaves. Page 2: a close picture of one gold maple leaf drifting down from a bare twig.
+[page 2]  
+A maple leaf lets go of its twig.  
+It floats down, soft and gold and big.
 
-Actions: wave hands overhead; flutter fingers downward like a falling leaf.
+Picture: A close picture of one gold maple leaf drifting down from a bare twig.
 
-Hooks: rhyming pair twig / big; two-syllable object maple (ma-ple): the tree whose leaves turn gold in fall; mapped words is, it; opening word Wave; fact: maple leaves change color in fall and then fall from the tree.
+## Verse 4. The Squirrel
 
-## Verse 4. The Squirrel (day 96)
-
-[page 1]
-A squirrel was up in a big oak tree.
+[page 1]  
+A squirrel was by a big oak tree.  
 His tail went flick, flick, flick.
 
-[page 2]
-Up the trunk with a nut, run, run, run!
-Hop on the limb. It is fun.
+Picture: A gray squirrel beside an oak flicks its tail near a fallen acorn.
 
-Picture: Page 1: a gray squirrel high in an oak tree, tail curled in a flick. Page 2: the squirrel running up the trunk with a nut, then standing on a limb.
+[page 2]  
+Up the trunk with an acorn, run, run, run!  
+Hop on the limb. Oh, it is fun.
 
-Actions: flick a hand behind you for a tail; run two fingers up your arm; hop in place.
+Picture: The squirrel runs up the trunk with the acorn and lands on a limb.
 
-Hooks: rhyming pair run / fun; two-syllable object squirrel (squir-rel): the small gray animal that climbs trees and carries nuts; mapped words was, his; opening word A; fact: squirrels climb trees and eat and carry acorns and other nuts.
+## Verse 5. Apple Tree
 
-## Verse 5. Apple Tree (day 102)
-
-[page 1]
-Stand like an apple tree, still and tall.
+[page 1]  
+Stand like an apple tree, still and tall.  
 The fruit is food for a bird or a deer.
 
-[page 2]
-Hop, hop, hop, hop!
+Picture: An apple tree bears fruit. A grouse pecks a fallen apple while a deer stands under the tree.
+
+[page 2]  
+Hop, hop, hop, hop!  
 Reach up high to the top.
 
-Picture: Page 1: an apple tree with fruit, a bird on a branch and a deer under it. Page 2: children hopping in a ring and reaching up toward the top of the tree.
+Picture: Children hopping in a ring and reaching up toward the top of the tree.
 
-Actions: stand still with arms out as branches; hop four times; reach high.
+## Verse 6. Shade
 
-Hooks: rhyming pair hop / top; two-syllable object apple (ap-ple): the fruit that grows on an apple tree; mapped words or, for; opening word Stand; fact: apple trees grow fruit; birds and deer eat apples.
-
-## Verse 6. Shade (day 107)
-
-[page 1]
-Sit by a tree on a hot, hot day.
+[page 1]  
+Sit by a tree on a hot, hot day.  
 See the shadow it makes on the ground.
 
-[page 2]
-Sit and be still. Take a rest.
-A tree in the shade is the best.
+Picture: A child sitting by a tree trunk, the tree's dark shadow stretching across the grass.
 
-Picture: Page 1: a child sitting by a tree trunk, the tree's dark shadow stretching across the grass. Page 2: the child resting in the cool shade with eyes closed.
+[page 2]  
+Sit and be still. Take a rest.  
+The shade of a tree is the best.
 
-Actions: sit; make a shadow shape with both arms; sit still and breathe slowly.
+Picture: The child resting in the cool shade with eyes closed.
 
-Hooks: rhyming pair rest / best; two-syllable object shadow (shad-ow): the dark shape a tree makes on the ground; mapped words be, by; opening word Sit; fact: shade under a tree is cooler than full sun.
+## Verse 7. Grow
 
-## Verse 7. Grow (day 112)
-
-[page 1]
-You are a seed. Curl up tight.
+[page 1]  
+You are a seed. Curl up tight.  
 A sapling will grow with rain and light.
 
-[page 2]
-Now you are tall. Reach up, up, up!
+Picture: A child cups both hands like a seed. A small sapling spreads its leaves above wet soil in the light.
+
+[page 2]  
+Now you are tall. Reach up, up, up!  
 A bird will rest with you. Chirp, chirp, chirp!
 
-Picture: Page 1: a seed in soil, then a thin sapling pushing up toward light and rain. Page 2: a tall tree with a bird perched on a branch.
-
-Actions: curl up; rise slowly; reach up; chirp together.
-
-Hooks: rhyming pair tight / light; two-syllable object sapling (sap-ling): a young tree; mapped words are, with, will; opening word You; fact: a young tree needs water and light to grow; birds rest in trees.
-
----
+Picture: A tall tree with a bird perched on a branch.
 <!-- reading-text:end -->
 
-Sources (facts checked; background only, no wording copied, no outside art):
-- Texas A&M Forest Service, How Trees Grow (roots take in water and nutrients from the soil; leaves use light to make food). https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ checked: 2026-11-19
-- USDA Forest Service, Fire Effects Information System, white oak (the tree produces acorns; squirrels and many other animals eat them). https://research.fs.usda.gov/feis/species-reviews/quealb checked: 2026-11-19
-- National Park Service, The Rise and Fall of Foliage (maple leaves change color in fall; found by search, the page itself not opened). https://www.nps.gov/articles/the-rise-and-fall-of-foliage.htm checked: 2026-11-19
-- Maryland DNR, Creating a Wild Backyard: American Robin (robins build nests in trees, on branches and in forks; found by search, the page itself not opened). https://dnr.maryland.gov/wildlife/pages/habitat/warobin.aspx checked: 2026-11-19
-- Extension, Trees and Local Temperature (trees block sun and cool the places under and near them; found by search, the page itself not opened). https://trees-energy-conservation.extension.org/trees-and-local-temperature checked: 2026-11-19
-- The squirrel and apple lines (squirrels climb trees and carry nuts; birds and deer eat apples) are common-knowledge facts also met in the unit plan's own cards; the oak and squirrel page above supports the squirrel and nut line. The apple line is background only and has no separate source; the lead may cut it.
+## Shared reading
 
-Teacher notes: nothing in these verses is a tasting or collecting action; hopping and reaching are pretend. Acorns and nuts are pictures only (allergy care, unit plan field 8). The robin's orange chest is a picture detail; the verse does not say it. Weather and fall facts stay literal: leaves change color and fall; the tree is not dead.
+- Verse 1, day 80. Cup your hand. Wiggle fingers down for roots, reach up and let one hand drop. Listen for tall and small. Clap acorn (a-corn), the nut from the oak. Find to and do.
+- Verse 2, day 85. Reach to one side and then the other. Sway. Listen for wide and side. Clap robin (rob-in), the bird on the nest. Find at and has.
+- Verse 3, day 91. Wave and float one hand down. Listen for twig and big. Clap maple (ma-ple), the tree with a gold leaf. Find is and it.
+- Verse 4, day 96. Flick a finger like a tail. Run two fingers up an arm and hop them onto a hand. Listen for run and fun. Clap acorn (a-corn), the nut the squirrel carries. Find was and his.
+- Verse 5, day 102. Spread your arms. Hop four fingers up to the top. Listen for hop and top. Clap apple (ap-ple), the fruit on the tree. Find or and for.
+- Verse 6, day 107. Make a shadow shape with your hands, then rest them. Listen for rest and best. Clap shadow (shad-ow), the dark shape on the ground. Find be and by.
+- Verse 7, day 112. Curl a hand, stretch it high, then perch a finger on it. Listen for tight and light. Clap sapling (sap-ling), the young tree. Find are, with and will.
+
+In verse 4, accept one or two beats for squirrel as the child says it. Acorn gives a clear two beats in either case.
+
+## Sources
+
+Curio Class original. The scenes and picture descriptions are invented. The sources below support the facts.
+
+- Texas A&M Forest Service, How Trees Grow. Roots anchor the tree and take up water. Water rises through the trunk to the leaves. Light, water and a gas from the air help leaves make food. Buds open in spring, shoots extend and the trunk widens. https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ (checked: 2026-12-11).
+- NC State Extension, White Oak, Quercus alba. White oaks have capped nuts, grow from seed, provide shade and give wildlife food and nesting habitat. https://plants.ces.ncsu.edu/plants/quercus-alba/common-name/white-oak/ (checked: 2026-12-11).
+- Colorado State University Extension, Understanding Tree Roots. Tree roots absorb water and dissolved mineral nutrients from soil. https://extension.colostate.edu/resource/understanding-tree-roots/ (checked: 2026-12-11).
+- Duke Gardens, Bird Nests, American Robin. A robin can build a cup nest in a fork of branches. Leaves can hide it. The example shows blue eggs. https://gardens.duke.edu/wp-content/uploads/Duke-Gardens-Bird-Nests.pdf#page=2 (checked: 2026-12-11).
+- NC State Extension, Sugar Maple, Acer saccharum. Sugar maples have lobed leaves, yellow, orange or red fall foliage and paired winged fruits. They offer nesting habitat. https://plants.ces.ncsu.edu/plants/acer-saccharum/common-name/sugar-maple/ (checked: 2026-12-11).
+- National Park Service, How do trees change in the fall?. Shorter days accompany leaf color changes. Leaves loosen and can fall in the wind. https://www.nps.gov/articles/how-do-trees-change-in-the-fall.htm (checked: 2026-12-11).
+- Cornell University Library, Keeping Common Birds Common, Oaks. Squirrels, jays and deer eat acorns. An acorn in soil can sprout into a new oak. https://exhibits.library.cornell.edu/keeping-common-birds-common/feature/oaks (checked: 2026-12-11).
+- WildlifeNYC, Eastern Gray Squirrels. Gray squirrels climb trees, leap between branches and eat nuts and seeds. https://www.nyc.gov/site/wildlifenyc/animals/eastern-gray-squirrels.page (checked: 2026-12-11).
+- North Carolina Wildlife Resources Commission, Gray Squirrel. Gray squirrels make many calls and move their tails. They eat nuts and seeds. https://www.ncwildlife.gov/species/gray-squirrel (checked: 2026-12-11).
+- University of Maine Cooperative Extension, Wild Apple Trees for Wildlife. Apple trees bear fruit. Ruffed grouse and deer eat apples. Deer also eat leaves. https://extension.umaine.edu/publications/7126e/ (checked: 2026-12-11).
