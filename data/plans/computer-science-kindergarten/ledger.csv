@@ -173,12 +173,12 @@ computer-science-kindergarten,u03-1,,case,side tracks,E18 only. Start facing dow
 computer-science-kindergarten,u03-1,,case,nearer star,Day 19. Remove the final advance from the extended high bend and retest.,planned,
 computer-science-kindergarten,u03-1,,case,long bridge,E19 only. Extend a straight run toward the left by drawing one command.,planned,
 computer-science-kindergarten,u03-1,,case,wide lane,Day 20. Plan a right turn from facing down and travel three squares toward the left.,planned,
-computer-science-kindergarten,u03-1,,case,tower star,E20 only. Start facing right. Reach two squares above. Locate a fault and retest.,planned,
+computer-science-kindergarten,u03-1,,case,tower star,"E20 only. Face right. Step right, pivot down and step down. On success inspect the copy with a left turn in place of the right turn. Mark the first mismatch and retest.",planned,
 computer-science-kindergarten,u03-1,,case,Corner Star,Item 1 only. Arrange three cards and describe the run from bottom middle.,planned,
 computer-science-kindergarten,u03-1,,case,Three Squares,Item 2 only. Dot each position after turning right and advancing twice. Circle the finish.,planned,
 computer-science-kindergarten,u03-1,,case,Wrong Turn,Item 3 only. Circle the first mismatch on the five-column mat.,planned,
 computer-science-kindergarten,u03-1,,case,Three signs,"Item 4 only. Crossing, raised hand and book return picture.",planned,
-computer-science-kindergarten,u03-1,,case,low corner,"R1 only. Start facing right, advance, turn right and advance.",planned,
+computer-science-kindergarten,u03-1,,case,low corner,"R1 only. Start facing down, advance, turn left in place and advance to the right. Sketch each action.",planned,
 computer-science-kindergarten,u03-1,,case,two snapshots,"R2 only. From facing up, pivot left and advance. Record both positions and finish.",planned,
 computer-science-kindergarten,u03-1,,case,double pivot,R3 only. Find the second turn that undoes the first.,planned,
 computer-science-kindergarten,u03-1,,case,hall signals,"R4 only. Read a walking feet picture, a finger pointing to a seat and a coat hook picture.",planned,
@@ -228,9 +228,9 @@ computer-science-kindergarten,u04-1,,investigation,cube vote,"Day 26. Pick a cla
 computer-science-kindergarten,u04-1,,case,Recess Choice,Picture bingo or a seated guessing game. Use real class totals and the agreed tie rule.,planned,
 computer-science-kindergarten,u04-1,,case,bells and drums,E23 only. Seven bells close together and five drums spread out.,planned,
 computer-science-kindergarten,u04-1,,case,step and pivot,"Day 24. Face up, advance one square and turn left on that square.",planned,
-computer-science-kindergarten,u04-1,,case,schoolyard sky and wind,Day 24. Group cloudy and clear views separately from hanging and flying streamers.,planned,
+computer-science-kindergarten,u04-1,,case,schoolyard sky and wind,Day 24. Group cloudy and clear views separately from hanging and flying streamers. One clear view is the fewest on the sky graph.,planned,
 computer-science-kindergarten,u04-1,,case,rainy yard,E24 only. Ask about countable details in a single picture with puddles.,planned,
-computer-science-kindergarten,u04-1,,case,stars and moons,Day 25 retrieval. Two stars pair with two of three moons.,planned,
+computer-science-kindergarten,u04-1,,case,stars and moons,Day 25 retrieval. Pair two stars with two of three moons. Add four suns and match across all three rows. Stars are fewest.,planned,
 computer-science-kindergarten,u04-1,,case,crayon trays,Day 25. Match crayons to places and give the short tray the spare.,planned,
 computer-science-kindergarten,u04-1,,case,school show,E25 only. Suggest a decision using a count for an empty stage and rows of chairs.,planned,
 computer-science-kindergarten,u04-1,,case,straight prints,Day 26. Replace the right turn with a second forward move.,planned,
@@ -241,8 +241,8 @@ computer-science-kindergarten,u04-1,,case,Art Tray,"Day 27 item 2 only. Three br
 computer-science-kindergarten,u04-1,,case,Read-Aloud Vote,Day 27 item 3 only. Four train votes and two garden votes.,planned,
 computer-science-kindergarten,u04-1,,case,matching votes,Day 25. Rebuild an invented draw with one vote for each game.,planned,
 computer-science-kindergarten,u04-1,,case,windy window,Day 24. Model a single hanging streamer in a separate frame.,planned,
-computer-science-kindergarten,u04-1,,case,shadow path,"Year-end trace sample only. Face down, step, turn left and step toward page right.",planned,
-computer-science-kindergarten,u04-1,,case,gate path,"Year-end fault sample only. Face right, aim one ahead then one up. The second command bends down.",planned,
+computer-science-kindergarten,u04-1,,case,shadow path,"Year-end trace sample only. Start at the top facing down. Advance twice and turn right on a vertical three-square strip. Mark middle, bottom, bottom and circle bottom.",planned,
+computer-science-kindergarten,u04-1,,case,gate path,"Year-end fault sample only. Face right with target noses up, up, up. Right turn, forward, forward goes wrong on card one, facing down.",planned,
 computer-science-kindergarten,u04-1,,case,upper shelf,Year-end build sample only. Face up and reach a star one above and one left.,planned,
 computer-science-kindergarten,u04-1,,case,return cups,Year-end sign sample only. A cup goes into a tub.,planned,
 computer-science-kindergarten,u04-1,,case,parcel label,Year-end privacy sample only. Keep a pretend address covered.,planned,
@@ -275,9 +275,9 @@ computer-science-kindergarten,u05-1,,term,timeline,A strip that shows what came 
 computer-science-kindergarten,u05-1,,term,touch screen,The caller taps the picture surface. Compare raised keys in the other office.,planned,no
 computer-science-kindergarten,u05-1,,term,key,A button the caller can feel and press.,planned,no
 computer-science-kindergarten,u05-1,,term,cord,The line joining the handset to the base.,planned,no
-computer-science-kindergarten,u05-1,,term,tablet,Show the flat computer the worker draws on with a finger.,planned,no
+computer-science-kindergarten,u05-1,,term,tablet,Show a flat computer in the kitchen timer scene. Reserve the drawing tablet for the check.,planned,no
 computer-science-kindergarten,u05-1,,term,laptop,Show the computer that opens like a book in the farm match.,planned,no
-computer-science-kindergarten,u05-1,,term,projector,Show the picture cast onto a wall in the school match.,planned,no
+computer-science-kindergarten,u05-1,,term,projector,Name on an isolated tile. Reserve the classroom scene and possible use for item 1.,planned,no
 computer-science-kindergarten,u05-1,,term,scanner,Show the reader passing over a book code in the library match.,planned,no
 computer-science-kindergarten,u05-1,,term,camera,Accept a description of the picture-taking device. No name recall required.,planned,no
 computer-science-kindergarten,u05-1,,model,timeline,"Day 30. Show the complete office phone strip, reverse it, repair in pairs and withdraw before the first solo build.",planned,
@@ -285,20 +285,20 @@ computer-science-kindergarten,u05-1,,material,timeline strips,Two blank spaces a
 computer-science-kindergarten,u05-1,,routine,follow the hand,Day 29. Trace from the user to the device and check the task against the action.,planned,
 computer-science-kindergarten,u05-1,,routine,check the strip,"Day 30. Compare the start to the older office, exchange the two views if needed and trace again.",planned,
 computer-science-kindergarten,u05-1,,case,mouse and pointer,Day 29 retrieval. Slide beside the screen to move the mark.,planned,
-computer-science-kindergarten,u05-1,,case,school office today and long ago,Days 29 and 30. Feel raised keys or carry the phone. Compare drawing by mouse and by finger.,planned,
+computer-science-kindergarten,u05-1,,case,school office today and long ago,"Days 29 and 30. Feel raised keys or carry the phone. Show only screen fronts, day jobs beside a bell and week jobs beside a clock.",planned,
 computer-science-kindergarten,u05-1,,case,kitchen timer,Day 29. A cook checks time on a tablet at home.,planned,
-computer-science-kindergarten,u05-1,,case,school shadow show,Day 29. A teacher projects shapes onto a wall.,planned,
-computer-science-kindergarten,u05-1,,case,farm map,Day 29. A grower studies a field map on a laptop.,planned,
+computer-science-kindergarten,u05-1,,case,school music recording,Day 29. A school musician records a tune on a laptop through a microphone.,planned,
+computer-science-kindergarten,u05-1,,case,farm map,Day 29. A grower studies a field map on a laptop. Test and replace the impossible stirring action.,planned,
 computer-science-kindergarten,u05-1,,case,store list,Day 29. A clerk checks a stock list on the checkout screen.,planned,
 computer-science-kindergarten,u05-1,,case,library loans,Day 29. A librarian scans a book code to lend it.,planned,
-computer-science-kindergarten,u05-1,,case,park photographer,E29 only. A worker aims a camera at a bird.,planned,
+computer-science-kindergarten,u05-1,,case,park photographer,"E29 only. Hands down, camera beside a bag, bird nearby. Supply a possible use.",planned,
 computer-science-kindergarten,u05-1,,case,baker and recipe,Day 30 retrieval. Follow a recipe on a tablet.,planned,
-computer-science-kindergarten,u05-1,,case,school screens,E30 only. Order two side profiles and describe one visible change.,planned,
+computer-science-kindergarten,u05-1,,case,school screens,E30 only. Order unfamiliar profiles by the bell and clock office clues. Describe a difference before seeing a depth gesture.,planned,
 computer-science-kindergarten,u05-1,,case,home laptop,Item 1 only. A person at home can type a story.,planned,
 computer-science-kindergarten,u05-1,,case,classroom projector,Item 1 only. A teacher can show a picture on the board.,planned,
 computer-science-kindergarten,u05-1,,case,checkout scanner,Item 1 only. A cashier can scan a purchase.,planned,
-computer-science-kindergarten,u05-1,,case,kitchen phones,Item 2 only. Wall set precedes handheld touch screen.,planned,
-computer-science-kindergarten,u05-1,,case,drawing computers,Item 2 only. Desk setup precedes handheld tablet.,planned,
+computer-science-kindergarten,u05-1,,case,kitchen phones,Item 2 only. Rear views of kitchen phones. Wall set with cord precedes handheld touch screen.,planned,
+computer-science-kindergarten,u05-1,,case,drawing computers,Item 2 only. Desk setup with mouse precedes handheld tablet. Give only the art club story about a desk and a sketch walk beforehand.,planned,
 computer-science-kindergarten,u05-1,,case,dot and ring,Day 32 retrieval. Put the ring around the dot.,planned,
 computer-science-kindergarten,u05-1,,case,home tablet,Retry 1 only. A person can draw on the tablet.,planned,
 computer-science-kindergarten,u05-1,,case,music room,Retry 1 only. A teacher can play music on the computer.,planned,
@@ -308,4 +308,4 @@ computer-science-kindergarten,u05-1,,case,library screens,Retry 2 only. Deep dis
 computer-science-kindergarten,u05-1,,term,button,review of computer-science-kindergarten u01-1 (button). planned only. Show pressing a raised key and tapping the flat surface.,planned,no
 computer-science-kindergarten,u05-1,,term,touch,review of computer-science-kindergarten u01-1 (touch). planned only. Show pressing a raised key and tapping the flat surface.,planned,no
 computer-science-kindergarten,u05-1,,term,phone,Compare the office callers using different features.,planned,no
-computer-science-kindergarten,u05-1,,term,computer,Use the two office drawing setups. Keep comparisons to these examples.,planned,no
+computer-science-kindergarten,u05-1,,term,computer,Use front views of the two office screens with their job lists. Keep comparisons to these examples.,planned,no
