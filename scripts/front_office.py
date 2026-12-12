@@ -105,6 +105,69 @@ def progressions(subject):
                          for k, v in sorted(strands.items(), key=lambda kv: -sum(kv[1].values()))])
 
 
+# The parts of a frame's "What students learn" cell, as the Front Office shows them (2026-12-12, Lemay: make it
+# readable for every reader without rewriting the frames). First match wins; any other label stays in the main part.
+PARTS = [
+    ('out', r'out|limits?|leave-out note'),
+    ('check', r'end-of-unit.*|mid-unit assessment|end-of-unit assessment|evidence|showing|ends?'),
+    ('home', r'family activity|carry it out'),
+    ('earlier', r'retrieval.*|opening retrievals?|retrieval opening|review|revisited.*'),
+    ('words', r'words'),
+    ('materials', r'tools|curio class writes|(?:provisional )?cost.*|free path|once-a-week path|short path'),
+]
+DROP_LABEL = {'out', 'limits', 'limit', 'words', 'tools', 'review', 'retrieval', 'retrieval only', 'evidence',
+              'end-of-unit evidence', 'end-of-unit', 'family activity'}   # the part's heading already says it
+LABEL = re.compile(r'^([A-Z][A-Za-z0-9 ,\'()-]{1,48}?):\s+(.+)$', re.S)
+CODE = re.compile(r'^[A-Z]{2,5}:[A-Za-z]{2}\d[\w.]*:\s')
+SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"(“])')
+
+
+def learn_parts(text):
+    """[[part, [segment, ...]], ...]: 'learn' first, then the parts above in order. A labelled sentence starts a
+    segment (its label kept unless the part's heading says the same); sentences with no label join the segment
+    before them, so an evidence rule that runs on for a few sentences stays together."""
+    parts, cur = {}, 'learn'
+    for s in SENT.split((text or '').strip()):
+        if cur == 'learn' and CODE.match(s):         # an arts or SEL id leads its own sentence: a segment of its own
+            parts.setdefault('learn', []).append(s)
+            continue
+        if re.match(r'Retriev(?:e|es|al)\b', s):    # "Retrieve grade 2 halves ... inside day 92."
+            parts.setdefault('earlier', []).append(s)
+            continue
+        m = LABEL.match(s)
+        if m:
+            lab = m.group(1).strip().lower()
+            key = next((k for k, rx in PARTS if re.fullmatch(rx, lab)), None)
+            if key:
+                cur = key
+            elif cur != 'learn' and not re.match(r'(?:session|group|part|step|day|week)\b', lab):
+                parts[cur][-1] += ' ' + s       # a label-like phrase inside a run-on part
+                continue
+            else:
+                cur = 'learn' if key is None and re.match(r'(?:session|group|part|step)\b', lab) else cur
+            parts.setdefault(cur, []).append(m.group(2) if lab in DROP_LABEL else s)
+        elif parts.get(cur):
+            parts[cur][-1] += ' ' + s
+        else:
+            parts.setdefault(cur, []).append(s)
+    order = ['learn'] + [k for k, _ in PARTS]
+    # a labelled step of the main part ("Session 3 (make): ...; ...") stays one paragraph: its semicolons are clauses
+    return [[k, [[x] if k == 'learn' and LABEL.match(x) else items(x) for x in parts[k]]] for k in order if parts.get(k)]
+
+
+def items(seg):
+    """A segment that is a list of three or more topics joined by top-level semicolons, as its items; else [seg]."""
+    out, depth, start = [], 0, 0
+    for i, ch in enumerate(seg):
+        depth += ch in '([' and 1 or (ch in ')]' and -1 or 0)
+        if ch == ';' and depth == 0:
+            out.append(seg[start:i].strip())
+            start = i + 1
+    out.append(seg[start:].strip())
+    out = [x for x in out if x]
+    return out if len(out) >= 3 else [seg]
+
+
 def stage(st, shown):
     """One plain word on where a course stands, for the Front Office's soft badge (2026-12-11, Lemay: work in
     progress may show, but gently)."""
@@ -138,7 +201,8 @@ def build_data(docdir=None):
                 hx = hu.get(u['n'], {})
                 units.append(dict(n=u['n'], t=u['title'], q=u['question'], days=u['days'],
                                   plan=hx.get('plan', False), sp=hx.get('sections', []),
-                                  weeks=list(u['weeks']) if u['weeks'] else None, learn=u['learn'], why=u['why'],
+                                  weeks=list(u['weeks']) if u['weeks'] else None, learn=u['learn'],
+                                  lp=learn_parts(u['learn']), why=u['why'],
                                   std=[s['code'] for s in u['standards']],
                                   checks=[x['label'] for x in u['checks']],
                                   sections=[dict(id=k, days=v) for k, v in sorted(
