@@ -5,6 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Say that we want the number of pencils altogether. Point to both cups, then read the question.
 exit: half
 ---
 # Day 143

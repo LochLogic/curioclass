@@ -5,6 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Show five loose counters. Behind a screen cover three at once. Reveal the remaining two with the plain cover. Read the stem without naming either part.
 exit: half
 ---
 # Day 151

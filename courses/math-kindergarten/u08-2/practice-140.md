@@ -13,7 +13,7 @@ teacher_note: Read both practice stems aloud one at a time. Correct label 18 is 
 
 Finish this supplied partial draft.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="25" cy="40" r="8"/><circle cx="70" cy="40" r="8"/><circle cx="115" cy="40" r="8"/><circle cx="160" cy="40" r="8"/><circle cx="205" cy="40" r="8"/><circle cx="250" cy="40" r="8"/><circle cx="25" cy="125" r="8"/><circle cx="70" cy="125" r="8"/><circle cx="115" cy="125" r="8"/><circle cx="160" cy="125" r="8"/><circle cx="205" cy="125" r="8"/><rect x="270" y="95" width="50" height="55" rx="3"/><text x="480" y="65" font-size="26" fill="black" stroke="none">6</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 135" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="40" cy="26" r="15"/><circle cx="40" cy="26" r="7"/><circle cx="113" cy="26" r="15"/><circle cx="113" cy="26" r="7"/><circle cx="186" cy="26" r="15"/><circle cx="186" cy="26" r="7"/><circle cx="259" cy="26" r="15"/><circle cx="259" cy="26" r="7"/><circle cx="332" cy="26" r="15"/><circle cx="332" cy="26" r="7"/><circle cx="405" cy="26" r="15"/><circle cx="405" cy="26" r="7"/><circle cx="40" cy="94" r="10"/><circle cx="113" cy="94" r="10"/><circle cx="186" cy="94" r="10"/><circle cx="259" cy="94" r="10"/><circle cx="332" cy="94" r="10"/><rect x="378" y="70" width="51" height="49"/><text x="540" y="88" font-size="28" fill="black" stroke="none">6</text></g></svg>
 
 </div>
 

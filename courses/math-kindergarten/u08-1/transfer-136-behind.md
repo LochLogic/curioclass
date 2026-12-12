@@ -5,16 +5,16 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Use only the assigned first-unmet route; never show these reserved masters in repair. Real matching model beside picture. For a spoken E/F route, scribe actual words beside the child's paper mark, without providing the word. Six 45-second language turns per funded day; pending names continue days 137 to 140.
+teacher_note: Give only the assigned route. Set a cylinder partly behind the tray as viewed from the bottom arrow. Point to the cylinder. Hear privately. Children can mark the target separately. Record actual words or signs.
 ---
-# Geometry transfer
+# Shape card
 
 <div style="font-size:18pt">
 
-Tell where this object is compared with the container.
+Where is this object compared with the tray?
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="80" y="65" width="80" height="80"/><path d="M80,65l25,-20h80v80l-25,20"/><rect x="135" y="20" width="105" height="155"/><path d="M40,205L110,125m-12,4l12,-4l-2,13"/><rect x="280" y="35" width="320" height="120"/></g></svg>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><path d="M316,50v37m88,0V50" fill="none"/><ellipse cx="360" cy="50" rx="44" ry="13"/><rect x="165" y="102" width="310" height="69"/><path d="M165,102l22,-15h270l18,15M320,257v-58l-10,15m10,-15l10,15" fill="none"/></g></svg>
 
 Invented for practice.
+
+</div>

@@ -19,7 +19,7 @@ Trace the groups as you count by tens to one hundred.
 
 Key: Heard tens sequence: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. One trace per group records the route; traces alone do not establish counting.
 
-Look for: Each cluster has ten dots. Read the stem aloud. Hear at most two assigned 45-second counts inside the five-minute exit; other children trace and whisper independently. Judge K.CC.A.1 only from the actual heard sequence. An unheard count stays not yet seen with a pending note; ten traces alone are not shown. Record names heard and mathematical help separately. | Shape: Independent whispered count along a fresh paper route; practice moves physical groups, no paper route. F2 has no group cues.
+Look for: Start at the upper left and follow the arrows. Each cluster has ten dots. Read the stem aloud. Hear at most two assigned 45-second counts inside the five-minute exit; other children trace and whisper independently. Judge K.CC.A.1 only from the actual heard sequence. An unheard count stays not yet seen with a pending note; ten traces alone are not shown. Record names heard and mathematical help separately.
 
 Shown: Heard independently saying ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred while tracing each group. | Shown with help: correct after a mathematical prompt. | Not yet seen: Heard switching to twenty-one after twenty, or count not heard (pending, no inferred error letter).
 
@@ -29,7 +29,7 @@ Show the joining fact for these dots.
 
 Key: 1 + 2 = 3, 2 + 1 = 3, or three-mark drawing showing both parts.
 
-Look for: One striped/two plain dots; no equation required. | Shape: Generate joining representation from new parts picture; practice repairs supplied facts without this image.
+Look for: One striped/two plain dots; no equation required.
 
 Shown: Both parts joined as three. | Shown with help: correct after a mathematical prompt. | Not yet seen: Only plain two as whole.
 
@@ -37,11 +37,11 @@ Shown: Both parts joined as three. | Shown with help: correct after a mathematic
 
 Five dots were here. Four dots are taken away. Draw how many stay.
 
-Key: 1, since 5 - 4 = 1; one remaining mark, spoken one or directed adult mark.
+Key: One mark, since 5 - 4 = 1. Accept a directed mark.
 
-Look for: Read the complete stem aloud with the domino fully hidden. Both halves remain covered throughout the response; never expose the one-dot remainder before collection. The spoken five supplies the original total and four supplies the removed part. Accept one drawn dot, spoken one or an adult mark directed by the child. At most two assigned 45-second observations fit the five-minute exit; paper answers are collected from everyone. Record strategy only if observed. | Shape: Produce an unseen remainder from a spoken domino removal; practice repairs supplied unhidden domino totals. Whole five-minus-four case remains reserved.
+Look for: Read the complete stem aloud with the domino fully hidden. Both halves remain covered throughout the response; never expose the one-dot remainder before collection. The spoken five supplies the original total and four supplies the removed part. Accept one mark or a spoken one recorded on paper by direction. At most two assigned 45-second observations fit the five-minute exit; paper answers are collected from everyone. Record strategy only if observed.
 
-Shown: Independently records one remaining dot or says one. | Shown with help: correct after a mathematical prompt. | Not yet seen: Draws the four taken-away dots as the dots that stay.
+Shown: One drawn or directed dot. | Shown with help: Correct after a math cue. | Not yet seen: Marks the four removed as the amount left.
 
 ## s08-X149
 
@@ -49,7 +49,7 @@ Put this expression with its value picture.
 
 Key: 4 - 2 matches two-dot picture.
 
-Look for: Single link; no elimination card. | Shape: Independent card placement among dot pictures; practice repairs partial sorts without this expression.
+Look for: Read four minus two. Accept a line or a placement on the middle two-dot group.
 
 Shown: Links the expression to two dots. | Shown with help: correct after a mathematical prompt. | Not yet seen: Adds two to four and tries to record six.
 
@@ -59,7 +59,7 @@ Show the result.
 
 Key: 1, since 2 - 1 = 1.
 
-Look for: Read expression; two-panel start/result has no supplied solution. | Shape: Produce result on new two-panel format; practice verifies supplied claims without this expression.
+Look for: Read expression; two-panel start/result has no supplied solution.
 
 Shown: One result mark. | Shown with help: correct after a mathematical prompt. | Not yet seen: Adds, records three.
 
@@ -69,7 +69,7 @@ Draw what is under this cover.
 
 Key: 3 hidden, since 5 - 2 = 3.
 
-Look for: Show five, hide three, leave two visible; no extra equation ask. | Shape: Infer complement of five with two visible; practice covers within four or zero/all five.
+Look for: Show five, hide three, leave two visible; no extra equation ask.
 
 Shown: Three hidden marks. | Shown with help: correct after a mathematical prompt. | Not yet seen: Visible two drawn as hidden.
 
@@ -79,7 +79,7 @@ Count from one to one hundred by ones.
 
 Key: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100
 
-Look for: Every successive number name one through one hundred. One turn per child days 146 to 148; ten named children daily. Two minutes ones, 45 seconds tens, 15 transition = three minutes. Child marks completion picture; mark not sequence evidence. Feedback afterward, revise next day, judge eligible work 151. | Shape: Independent uninterrupted full recital, no supplied words/route, no choral substitute.
+Look for: Every successive number name one through one hundred. One turn per child days 146 to 148; ten named children daily. Two minutes ones, 45 seconds tens, 15 transition = three minutes. Child marks completion picture; mark not sequence evidence. Feedback afterward, revise next day, judge eligible work 151.
 
 Shown: Complete independent sequence. | Shown with help: correct after a mathematical prompt. | Not yet seen: Thirty-nine, fifty.
 
@@ -89,7 +89,7 @@ Count from ten to one hundred by tens.
 
 Key: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred
 
-Look for: Ten successive tens names, without grouped cues. One turn per child days 146 to 148; ten named children daily. Two minutes ones, 45 seconds tens, 15 transition = three minutes. Child marks completion picture; mark not sequence evidence. Feedback afterward, revise next day, judge eligible work 151. | Shape: Independent uninterrupted full recital, no supplied words/route, no choral substitute.
+Look for: Ten successive tens names, without grouped cues. One turn per child days 146 to 148; ten named children daily. Two minutes ones, 45 seconds tens, 15 transition = three minutes. Child marks completion picture; mark not sequence evidence. Feedback afterward, revise next day, judge eligible work 151.
 
 Shown: Complete independent sequence. | Shown with help: correct after a mathematical prompt. | Not yet seen: Ten, twenty, twenty-one.
 
@@ -99,7 +99,7 @@ What is two plus three?
 
 Key: 5; 2 + 3 = 5.
 
-Look for: Both parts make five. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes. | Shape: Independent bare fact with no supplied solution or peer answer; whole expression/four-box record reserved.
+Look for: Both parts make five. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes.
 
 Shown: 5 independently. | Shown with help: correct after a mathematical prompt. | Not yet seen: Only three called whole.
 
@@ -109,7 +109,7 @@ What is zero plus two?
 
 Key: 2; 0 + 2 = 2.
 
-Look for: Empty starting part gains two. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes. | Shape: Independent bare fact with no supplied solution or peer answer; whole expression/four-box record reserved.
+Look for: Empty starting part gains two. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes.
 
 Shown: 2 independently. | Shown with help: correct after a mathematical prompt. | Not yet seen: Says zero ignoring arriving two.
 
@@ -119,7 +119,7 @@ What is five minus three?
 
 Key: 2; 5 - 3 = 2.
 
-Look for: Three removed, two remain. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes. | Shape: Independent bare fact with no supplied solution or peer answer; whole expression/four-box record reserved.
+Look for: Three removed, two remain. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes.
 
 Shown: 2 independently. | Shown with help: correct after a mathematical prompt. | Not yet seen: Joins instead of removing.
 
@@ -129,117 +129,117 @@ What is four minus four?
 
 Key: 0; 4 - 4 = 0.
 
-Look for: No objects remain. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes. | Shape: Independent bare fact with no supplied solution or peer answer; whole expression/four-box record reserved.
+Look for: No objects remain. Private station, ten new children daily 149 to 151. Four 45-second asks plus 15 transition = 3.25 minutes; 32.5 plus 2.5 setup/tidy. Child records quantity picture or directs adult mark. Counters optional; accuracy scale separate from just knows/quick strategy/counts all notes.
 
 Shown: 0 independently. | Shown with help: correct after a mathematical prompt. | Not yet seen: Four after all removed.
 
 ## s08-R-sort
 
-Scored from the work you handed in. Write nothing here.
+Scored from your sorting mats. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual given categories/counts/order work by s02-F4a s02-F4-circle s02-F4-square s02-F4-triangle s02-F4order. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual given categories/counts/order work by s02-F4a s02-F4-circle s02-F4-square s02-F4-triangle s02-F4order. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-compare
 
-Scored from the work you handed in. Write nothing here.
+Scored from your group comparisons. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual greater/fewer/equal comparisons work by s02-F2umore s02-F2ufewer s02-F2esame. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual greater/fewer/equal comparisons work by s02-F2umore s02-F2ufewer s02-F2esame. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-one-more
 
-Scored from the work you handed in. Write nothing here.
+Scored from your one-more picture. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual one more/next number name work by s02-F1a s02-F1b s02-F1c. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual one more/next number name work by s02-F1a s02-F1b s02-F1c. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-numerals
 
-Scored from the work you handed in. Write nothing here.
+Scored from your number labels. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual zero-to-twenty numeral/quantity record work by s06-A119-F1. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual zero-to-twenty numeral/quantity record work by s06-A119-F1. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-arrangements
 
-Scored from the work you handed in. Write nothing here.
+Scored from your counting pictures. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual arranged sets/scatters/requested counts work by s06-A119-F2. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual arranged sets/scatters/requested counts work by s06-A119-F2. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-teens
 
-Scored from the work you handed in. Write nothing here.
+Scored from your teen pages. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual all teens, both directions and recording work by s06-A119-F3. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual all teens, both directions and recording work by s06-A119-F3. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-start
 
-Scored from the work you handed in. Write nothing here.
+Scored from your count from a given number. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual supplied start without restart work by s06-A119-F4. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual supplied start without restart work by s06-A119-F4. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-flat-solid
 
-Scored from the work you handed in. Write nothing here.
+Scored from your flat and solid shapes. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual flat/solid identification work by s07-F1. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual flat/solid identification work by s07-F1. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-features
 
-Scored from the work you handed in. Write nothing here.
+Scored from your shape comparisons. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual attributes/similarities/differences across size/turn work by s07-F2a s07-F2b s07-F2c s07-F2d s07-F2e s07-F2f. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual attributes/similarities/differences across size/turn work by s07-F2a s07-F2b s07-F2c s07-F2d s07-F2e s07-F2f. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-represent
 
-Scored from the work you handed in. Write nothing here.
+Scored from your matching equations. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual addition/subtraction representations and both equation orders work by s04-A83-F1. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual addition/subtraction representations and both equation orders work by s04-A83-F1. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
 ## s08-R-stories
 
-Scored from the work you handed in. Write nothing here.
+Scored from your story solutions. Write nothing here.
 
 Key: Retain actual component judgments only; absent evidence stays not yet seen with pending note.
 
-Look for: Locate actual joining/removal/both-addends-unknown stories within ten work by s04-F2a s05-A103-F3. Check components, not summary alone. No question replay or assumed teaching. Eligible feedback revised before judgment; day 151 new work waits until after 152 revision. | Shape: Retained component, no new child task or repeated case.
+Look for: Locate actual joining/removal/both-addends-unknown stories within ten work by s04-F2a s05-A103-F3. Carry dated judgments once. Leave missing evidence pending.
 
 Shown: Actual dated work supports component. | Shown with help: correct after a mathematical prompt. | Not yet seen: Component evidence absent.
 
@@ -249,9 +249,9 @@ Test the pictured result for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G147-1
 
@@ -259,9 +259,9 @@ Verify the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G148-1
 
@@ -269,9 +269,9 @@ Inspect the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G149-1
 
@@ -279,9 +279,9 @@ Compare the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G150-1
 
@@ -289,9 +289,9 @@ Confirm the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G151-1
 
@@ -299,9 +299,9 @@ Review the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G146-2
 
@@ -309,9 +309,9 @@ Test the pictured result for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G147-2
 
@@ -319,9 +319,9 @@ Verify the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G148-2
 
@@ -329,9 +329,9 @@ Inspect the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G149-2
 
@@ -339,9 +339,9 @@ Compare the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G150-2
 
@@ -349,9 +349,9 @@ Confirm the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G151-2
 
@@ -359,9 +359,9 @@ Review the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G146-3
 
@@ -369,9 +369,9 @@ Test the pictured result for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G147-3
 
@@ -379,9 +379,9 @@ Verify the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G148-3
 
@@ -389,9 +389,9 @@ Inspect the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G149-3
 
@@ -399,9 +399,9 @@ Compare the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G150-3
 
@@ -409,9 +409,9 @@ Confirm the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G151-3
 
@@ -419,69 +419,69 @@ Review the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G146-4
 
-Test the pictured result for four minus three.
+Test the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G147-4
 
-Verify the picture for four minus three.
+Verify the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G148-4
 
-Inspect the picture for four minus three.
+Inspect the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G149-4
 
-Compare the picture for four minus three.
+Compare the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G150-4
 
-Confirm the picture for four minus three.
+Confirm the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G151-4
 
-Review the picture for four minus three.
+Review the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G146-5
 
@@ -489,9 +489,9 @@ Test the pictured result for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G147-5
 
@@ -499,9 +499,9 @@ Verify the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G148-5
 
@@ -509,9 +509,9 @@ Inspect the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G149-5
 
@@ -519,9 +519,9 @@ Compare the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G150-5
 
@@ -529,9 +529,9 @@ Confirm the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G151-5
 
@@ -539,9 +539,9 @@ Review the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G146-6
 
@@ -549,9 +549,9 @@ Test the pictured result for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G147-6
 
@@ -559,9 +559,9 @@ Verify the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G148-6
 
@@ -569,9 +569,9 @@ Inspect the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G149-6
 
@@ -579,9 +579,9 @@ Compare the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G150-6
 
@@ -589,9 +589,9 @@ Confirm the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G151-6
 
@@ -599,9 +599,9 @@ Review the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-P146-1
 
@@ -639,7 +639,7 @@ Repair this four-counter cover claim.
 
 Key: Four total, one visible and three hidden.
 
-Look for: Show four squares; cover three, leave one visible. Supplied claim calls one hidden. Correct before uncovering. After checking, show complete 3 + 1 = 4 and 4 - 1 = 3.
+Look for: Show four squares. Cover three, leaving one visible. Check the claim that one is hidden by uncovering. Use only the physical mat.
 
 Shown: Four total, one visible and three hidden. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls visible one the hidden part.
 
@@ -685,13 +685,13 @@ Shown: Five remove five leaves zero. | Shown with help: correct after a mathemat
 
 ## s08-P150-1
 
-Verify this four-minus-three result claim.
+Check the claim for three minus two.
 
-Key: Four minus three is one; replace supplied four.
+Key: One remains.
 
-Look for: Read supplied claim 4 - 3 = 4. Touch four squares, move three away, check one left. Circle incorrect result, draw correction in same work area. Counting all is valid; strategy separate from accuracy.
+Look for: Read the claim 3 - 2 = 3. Correct it using three squares, moving two away. A drawing or a label of one works.
 
-Shown: Four minus three is one; replace supplied four. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps starting four, ignoring removal.
+Shown: Crosses out two and marks one. | Shown with help: Correct after a math cue. | Not yet seen: Leaves three unchanged.
 
 ## s08-P150-2
 
@@ -699,19 +699,19 @@ Check this four-plus-zero joining claim.
 
 Key: Four plus zero is four; empty part adds nothing.
 
-Look for: Read supplied claim 4 + 0 = 0. Touch four squares and empty region; correct whole to four. Compare claims using same four starting squares. Partner checks quantity, never speed.
+Look for: Read the claim 4 + 0 = 0. Touch the four squares and empty region. Let partners correct the whole.
 
 Shown: Four plus zero is four; empty part adds nothing. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls empty part zero the whole.
 
 ## s08-P151-1
 
-Correct the one-visible hidden-part claim.
+Check the claim about the covered five.
 
-Key: Four total, one visible, three hidden; 3 + 1 = 4 and 4 - 1 = 3.
+Key: All five are hidden.
 
-Look for: Review known covered-part relationship. Show four before covering three. Supplied claim calls one hidden. Correct, uncover to check. Point to complete joining/taking equations for same four squares. No unknown-position equation.
+Look for: Show five and cover them all. Test the claim that none are hidden. Move all five away, relating 5 + 0 = 5 to 5 - 5 = 0.
 
-Shown: Four total, one visible, three hidden; 3 + 1 = 4 and 4 - 1 = 3. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls visible one hidden.
+Shown: Shows all five under the cover. | Shown with help: Correct after a math cue. | Not yet seen: Uses the visible zero as the hidden amount.
 
 ## s08-P151-2
 
@@ -731,7 +731,7 @@ Key: The ones words repeat after each next tens name; e.g. seventy-one, seventy-
 
 Look for: Six optional 45-second responses plus thirty seconds setup fit five minutes. Others sketch physical groups. Retain actual explanation as unscored MP.8 note; never infer speech from paper.
 
-Shown: Names the repeating ones words with physical groups. | Shown with help: correct after mathematical prompt. | Not yet seen: Skips the next decade.
+Shown: The ones words come back after the next tens word. | Shown with help: Correct after a math cue. | Not yet seen: Says the ones words never come back.
 
 ## s08-Q146
 
@@ -889,6 +889,16 @@ Link this taking-away picture to its subtraction.
 
 Key: 4 - 1 = 3: removed striped bell linked to 1, retained three plain bells linked to 3.
 
-Look for: Read context: Rin has four paper bells and moves the striped bell away. Show the reserved four-bell whole, one striped and three plain; read 1 + 3 = 4. Arrow moves striped bell out. Read true choices 4 - 1 = 3, 4 - 0 = 4, 4 - 3 = 1 neutrally. Look for correspondence of removed/retained parts; a choice alone is insufficient. Last five Hidden-part model minutes: 30 seconds launch/collect, six 45-second turns for roster 25 to 30, all mark concurrently. Replaces those practice-comment turns, never F1. Feedback afterward; revise day 152 before judgment. | Shape: Connect a new positive part-whole action picture to its subtraction, separate from the hidden-five exit and bare fact station.
+Look for: Read context: Rin has four paper bells and moves the striped bell away. Show the reserved four-bell whole, one striped and three plain; read 1 + 3 = 4. Arrow moves striped bell out. Read true choices 4 - 1 = 3, 4 - 0 = 4, 4 - 3 = 1 neutrally. Look for correspondence of removed/retained parts; a choice alone is insufficient. Last five Hidden-part model minutes: 30 seconds launch/collect, six 45-second turns for roster 25 to 30, all mark concurrently. Replaces those practice-comment turns, never F1. Feedback afterward; revise day 152 before judgment.
 
 Shown: Links removal to 4 - 1 = 3 with 1 for the removed bell and 3 retained. | Shown with help: correct after a mathematical prompt. | Not yet seen: Links removed one to the remaining value.
+
+## s08-Q146-start
+
+Start at forty-seven.
+
+Key: Forty-seven, forty-eight, forty-nine, fifty, fifty-one, fifty-two.
+
+Look for: Signal a stop after fifty-two. Supply no intervening words. This replaces one echo. Keep this start oral and unscored.
+
+Shown: Continues through fifty-two. | Shown with help: Correct after a math cue. | Not yet seen: Restarts at one.

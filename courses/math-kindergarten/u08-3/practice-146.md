@@ -10,7 +10,7 @@ credit: All ours.
 
 <div style="font-size:18pt">
 
-Continue this teacher-started stretch.
+Continue the teacher-started sixty-seven stretch.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="15" y="15" width="610" height="90" rx="3"/></g></svg>
 
@@ -20,7 +20,7 @@ Invented for practice.
 
 <div style="font-size:18pt">
 
-Echo this next tens word.
+Echo the next word for ten-object groups.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="15" y="15" width="610" height="90" rx="3"/></g></svg>
 

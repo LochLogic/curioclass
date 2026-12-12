@@ -12,7 +12,7 @@ credit: All ours.
 
 Correct Rin’s supplied partner solution.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="30" y="30" width="18" height="18"/><rect x="80" y="30" width="18" height="18"/><rect x="130" y="30" width="18" height="18"/><text x="250" y="55" font-size="26" fill="black" stroke="none">+ 1</text><text x="410" y="55" font-size="26" fill="black" stroke="none">1 → □</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 121" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="31" y="50" width="21" height="21"/><rect x="75" y="50" width="21" height="21"/><rect x="119" y="50" width="21" height="21"/><rect x="279" y="50" width="21" height="21"/><text x="381" y="73" font-size="28" fill="black" stroke="none">1</text><path d="M429,66h40l-10,-9m10,9l-10,9" fill="none"/><rect x="497" y="35" width="85" height="60"/></g></svg>
 
 Invented for practice.
 
@@ -22,7 +22,7 @@ Invented for practice.
 
 Correct the supplied total-first equation.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="25" width="18" height="18"/><rect x="75" y="25" width="18" height="18"/><rect x="125" y="25" width="18" height="18"/><rect x="175" y="25" width="18" height="18"/><text x="25" y="120" font-size="26" fill="black" stroke="none">4 = 3 + □</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 126" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="31" y="50" width="21" height="21"/><rect x="75" y="50" width="21" height="21"/><rect x="119" y="50" width="21" height="21"/><rect x="279" y="50" width="21" height="21"/><text x="380" y="74" font-size="28" fill="black" stroke="none">3 = 3 + 1</text></g></svg>
 
 Invented for practice.
 

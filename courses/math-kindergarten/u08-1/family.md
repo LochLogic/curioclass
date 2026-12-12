@@ -12,14 +12,14 @@ credit: All ours.
 
 In this unit, children count and compare classroom collections, make number books and show invented classroom stories with pictures. They connect teen numbers to ten separate ones and further ones. They also practice counting aloud and familiar addition and subtraction within five.
 
-You may invite your child to check a small group of large paper squares. Drawing, moving, pointing and speaking are all welcome. Try a brief turn, then stop when your child wishes. No device or special materials are needed, and no work needs to be returned.
+Ask your child to draw a classroom collection and label it. Ask, “How does your number match your picture?” Let your child point to each mark or tell you about it.
 
-The teacher keeps observations and later feedback. An accurate count and a known fact show different things. We record help separately and allow time to revise.
+For a game, draw a few circles. Take turns adding or crossing out a circle. Keep the total at five or fewer. Ask, “What changed?” Your child can show the parts with fingers or paper squares. Stop whenever you like. Nothing needs to come back to school.
 
 ## Spanish
 
 En esta unidad, los niños cuentan y comparan objetos del salón, hacen libros de números y representan cuentos inventados con dibujos. Relacionan los números del once al diecinueve con diez unidades y otras unidades. También practican contar en voz alta, sumar y restar hasta cinco.
 
-Si desean, pueden revisar un grupo pequeño de cuadrados grandes de papel. Pueden dibujar, mover, señalar o hablar. Hagan un turno breve y terminen cuando su niño quiera. No necesitan un dispositivo ni materiales especiales. No hay que devolver ningún trabajo.
+Invite a su niño a dibujar un grupo de objetos del salón y a escribir cuántos hay. Pregunte “¿Cómo va ese número con tu dibujo?” Puede señalar cada marca o contarle lo que dibujó.
 
-El docente conserva observaciones y comentarios para una revisión posterior. Contar correctamente y recordar un resultado muestran cosas distintas. La ayuda se registra por separado.
+Para jugar, dibujen unos círculos. Por turnos, agreguen o tachen un círculo. Mantengan el total en cinco o menos. Pregunte “¿Qué cambió?” Su niño puede mostrar las partes con los dedos o con cuadrados de papel. Terminen cuando quieran. No hace falta entregar nada.

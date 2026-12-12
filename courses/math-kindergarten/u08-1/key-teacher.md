@@ -10,16 +10,15 @@ credit: All ours.
 
 Teacher only. Open privately before class; never display or include in student print packets. One marking scale: shown, shown with help, not yet seen. Record access and mathematical help separately.
 
-
 ## s08-X135
 
 Put these mats from fewest to most.
 
 Key: Empty ball mat, three books, five pencils.
 
-Look for: Three already-sorted category mats have supplied counts 5, 3 and 0, read aloud. Order the complete mats; no sorting or numeral production required. | Shape: Independently order a whole unfamiliar already-sorted set; practice repairs supplied partial sorts.
+Look for: Three already-sorted category mats have supplied counts 5, 3 and 0, read aloud. Order the complete mats; no sorting or numeral production required.
 
-Shown: Empty balls, three books, five pencils. | Shown with help: correct after a mathematical prompt. | Not yet seen: Pencils placed before the empty ball mat.
+Shown: Empty balls, three books, five pencils. | Shown with help: correct after a mathematical prompt. | Not yet seen: Orders all three backward, pencils then books then the empty ball mat.
 
 ## s08-X136
 
@@ -27,7 +26,7 @@ Make a picture that shows which group has more.
 
 Key: Nine compact circles; matching leaves two extra circles.
 
-Look for: Seven widely spaced stars and nine compact circles. Look for seven one-to-one links and two unmatched circles, or another complete comparison representation. A selection mark alone does not establish the requested picture. | Shape: Produce a whole comparison record from a new pair; practice repairs supplied links or counts one collection.
+Look for: Seven widely spaced stars and nine compact circles. Look for seven one-to-one links and two unmatched circles, or another complete comparison representation. A selection mark alone does not establish the requested picture.
 
 Shown: All seven stars matched, two circles unmatched. | Shown with help: correct after a mathematical prompt. | Not yet seen: Stars shown as more because the row is wider.
 
@@ -37,7 +36,7 @@ Rin has seven tokens. Rin puts one more token on the mat. How many tokens does R
 
 Key: 8, since 7 + 1 = 8.
 
-Look for: Eight recorded marks or numeral; arrival joins whole. | Shape: Solve complete new one-more story from blank paper; practice repairs partial stories.
+Look for: Eight recorded marks or numeral; arrival joins whole.
 
 Shown: Eight including arrival. | Shown with help: correct after a mathematical prompt. | Not yet seen: Leaves seven after arrival.
 
@@ -47,7 +46,7 @@ Show why the next count fits this collection.
 
 Key: Twelve: retain all eleven original marks and visibly add the arriving one.
 
-Look for: Read context separately: Eleven counters are here and one joins. Child produces a complete change record showing the retained eleven and distinct arrival. No one-less demand. | Shape: Produce one complete change explanation from a new nonstory arrival diagram; practice corrects supplied single-change records.
+Look for: Read context separately: Eleven counters are here and one joins. Child produces a complete change record showing the retained eleven and distinct arrival. No one-less demand.
 
 Shown: Twelve marks with the arriving one distinguished. | Shown with help: correct after a mathematical prompt. | Not yet seen: Added-to set stays eleven.
 
@@ -57,339 +56,339 @@ Put these cards in counting order.
 
 Key: 13, 14, 15, 16.
 
-Look for: Quantities stay with numerals. This ticket checks the order of the quantity/numeral cards only. No supplied-start oral count is requested; counting from one while solving is not an error on this item. | Shape: Organize four mixed quantity/numeral arrays; practice repairs one gap in supplied sequence.
+Look for: Quantities stay with numerals. This ticket checks the order of the quantity/numeral cards only. No supplied-start oral count is requested; counting from one while solving is not an error on this item.
 
 Shown: Ascending thirteen through sixteen. | Shown with help: correct after a mathematical prompt. | Not yet seen: Sixteen, fifteen, fourteen, thirteen.
 
 ## s08-T136a
 
-Mark the whole solid.
+Mark the whole cube.
 
-Key: The new long box, not the isolated rectangular face.
+Key: Marks the cube extending back beyond the square face.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route B. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route B. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: The new long box, not the isolated rectangular face. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the whole box flat because its face is flat.
+Shown: Marks the cube extending back beyond the square face. | Shown with help: Correct after a math cue. | Not yet seen: Calls the whole cube a square because of its face.
 
 ## s08-T136b
 
-Join this turned shape to the same shape.
+Name this tilted shape.
 
-Key: Upright square, not triangle or circle.
+Key: Square.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route C. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route C. Hear privately once on days 136 to 140. Accept equivalent words or signs. A separate target mark does not establish the spoken response. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Upright square, not triangle or circle. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects the square because it is turned.
+Shown: Square. | Shown with help: Correct after a math cue. | Not yet seen: Rejects the square because it is turned.
 
 ## s08-T136c
 
-Mark the model that fits this ball.
+Sort these by whether they have flat faces.
 
-Key: Orange sphere, not green cone; target ball green.
+Key: Cube and cylinder have flat faces. Sphere goes on the other mat.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route D. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route D. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Orange sphere, not green cone; target ball green. | Shown with help: correct after a mathematical prompt. | Not yet seen: Chooses the cone only because it is green.
+Shown: Cube and cylinder have flat faces. Sphere goes on the other mat. | Shown with help: Correct after a math cue. | Not yet seen: Sorts by color alone and puts all three together.
 
 ## s08-G135-1
 
-Check this picture.
+Check the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G136-1
 
-Check this picture.
+Test the marks for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G137-1
 
-Check this picture.
+Rin adds one. Fix the picture that starts with 4.
 
-Key: 3
+Key: 5
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 4 squares, an action arrow and an unchanged result. Correct the result to 5. No game.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 4.
 
 ## s08-G138-1
 
-Check this picture.
+Check the dots for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G139-1
 
-Check this picture.
+Show the answer for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three plus zero aloud. Use the pictured parts or removal. Accept 3 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Marks 4 as the result.
 
 ## s08-G135-2
 
-Check this picture.
+Check the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G136-2
 
-Check this picture.
+Test the marks for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G137-2
 
-Check this picture.
+Rin removes one. Fix the picture that starts with 6.
 
-Key: 4
+Key: 5
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 6 squares, an action arrow and an unchanged result. Correct the result to 5. No game.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 6.
 
 ## s08-G138-2
 
-Check this picture.
+Check the dots for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G139-2
 
-Check this picture.
+Show the answer for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read four plus zero aloud. Use the pictured parts or removal. Accept 4 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Marks 5 as the result.
 
 ## s08-G135-3
 
-Check this picture.
+Check the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G136-3
 
-Check this picture.
+Test the marks for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G137-3
 
-Check this picture.
+Rin adds one. Fix the picture that starts with 3.
 
-Key: 1
+Key: 4
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 3 squares, an action arrow and an unchanged result. Correct the result to 4. No game.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 3.
 
 ## s08-G138-3
 
-Check this picture.
+Check the dots for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G139-3
 
-Check this picture.
+Show the answer for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus two aloud. Use the pictured parts or removal. Accept 1 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 1. | Shown with help: Correct after a math cue. | Not yet seen: Marks 2 as the result.
 
 ## s08-G135-4
 
-Check this picture.
+Check the picture for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G136-4
 
-Check this picture.
+Test the marks for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G137-4
 
-Check this picture.
+Rin removes one. Fix the picture that starts with 4.
 
-Key: 1
+Key: 3
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 4 squares, an action arrow and an unchanged result. Correct the result to 3. No game.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 4.
 
 ## s08-G138-4
 
-Check this picture.
+Check the dots for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G139-4
 
-Check this picture.
+Show the answer for three minus three.
 
-Key: 1
+Key: 0
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read three minus three. Check the empty mat after moving all three. Accept zero or a clear empty-set mark. Give immediate partner feedback.
 
-Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Marks zero. | Shown with help: Correct after a math cue. | Not yet seen: Keeps the original three after taking all three away.
 
 ## s08-G135-5
 
-Check this picture.
+Check the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G136-5
 
-Check this picture.
+Test the marks for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G137-5
 
-Check this picture.
+Rin adds one. Fix the picture that starts with 2.
 
-Key: 5
+Key: 3
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 2 squares, an action arrow and an unchanged result. Correct the result to 3. No game.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 3. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 2.
 
 ## s08-G138-5
 
-Check this picture.
+Check the dots for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G139-5
 
-Check this picture.
+Show the answer for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus zero aloud. Use the pictured parts or removal. Accept 5 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 5. | Shown with help: Correct after a math cue. | Not yet seen: Marks 0 as the result.
 
 ## s08-G135-6
 
-Check this picture.
+Check the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G136-6
 
-Check this picture.
+Test the marks for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G137-6
 
-Check this picture.
+Rin removes one. Fix the picture that starts with 5.
 
-Key: 0
+Key: 4
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Optional partial story correction in place of another. Show 5 squares, an action arrow and an unchanged result. Correct the result to 4. No game.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 4. | Shown with help: Correct after a math cue. | Not yet seen: Keeps 5.
 
 ## s08-G138-6
 
-Check this picture.
+Check the dots for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-G139-6
 
-Check this picture.
+Show the answer for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Read five minus five aloud. Use the pictured parts or removal. Accept 0 marks, the matching numeral or a directed mark. Give immediate partner feedback. Use only selected cards.
 
-Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
+Shown: Shows 0. | Shown with help: Correct after a math cue. | Not yet seen: Marks 1 as the result.
 
 ## s08-P135-1
 
@@ -427,9 +426,9 @@ Complete the supplied count record.
 
 Key: Twelve in line; restore missing twelfth visit.
 
-Look for: On the day 136 student copy, eleven visits are supplied under the twelve-piece line. Restore only the twelfth visit; the supplied numeral 12 stays. | Shape: Repair one incomplete tracking record for one arranged collection.
+Look for: On the day 136 student copy, eleven visits are supplied under the twelve-piece line. Restore only the twelfth visit; the supplied numeral 12 stays.
 
-Shown: Twelve in line; restore missing twelfth visit. | Shown with help: correct after a mathematical prompt. | Not yet seen: Revisits a line object and records thirteen.
+Shown: One mark for each of twelve squares. | Shown with help: Correct after a math cue. | Not yet seen: Makes thirteen marks by revisiting one square.
 
 ## s08-P137-1
 
@@ -467,7 +466,7 @@ Complete this single change record.
 
 Key: Eight gain one becomes nine.
 
-Look for: Eight gain one becomes nine; add one mark and replace the unchanged total. | Shape: One supplied single-change record, not a paired neighbors sheet.
+Look for: Eight gain one becomes nine; add one mark and replace the unchanged total.
 
 Shown: Eight become nine with the added piece recorded. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps eight after one is added.
 
@@ -493,23 +492,23 @@ Shown: The gap between five and seven is six; other labels stay supplied. | Show
 
 ## s08-Q135-flat
 
-Mark the flat drawing.
+Mark the triangle as flat or solid.
 
-Key: The triangle drawing; actual cube is solid.
+Key: Flat.
 
-Look for: Identify drawing versus whole solid, no score.
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
 
-Shown: Triangle marked. | Shown with help: correct after mathematical prompt. | Not yet seen: Whole cube treated as flat.
+Shown: Flat. | Shown with help: Correct after a math cue. | Not yet seen: Marks solid.
 
 ## s08-Q135-count
 
-Finish this supplied category count.
+Mark how many are on the ring mat.
 
-Key: Six ring cards; supplied dot count two and stripe count four stay.
+Key: 6 after correction. Accept the actual count after the child moves a card.
 
-Look for: Unscored diagnostic only, no complete independent category sort.
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
 
-Shown: Six written or directed marks. | Shown with help: correct after mathematical prompt. | Not yet seen: Does not count all six rings.
+Shown: 6 after correction. Accept the actual count after the child moves a card. | Shown with help: Correct after a math cue. | Not yet seen: Writes 7 for 6 cards.
 
 ## s08-Q135
 
@@ -519,7 +518,7 @@ Key: nine, ten, eleven, twelve, thirteen; then ten, twenty, thirty, forty, fifty
 
 Look for: Teacher supplies every word: nine, ten, eleven, twelve, thirteen. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Only familiar within-twenty ones before first teaching on day 137.
 
-Shown: eighteen, nineteen, twenty, twenty-one, twenty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: Nine, ten, eleven, twelve, thirteen; then ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: Correct after a math cue. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-Q136
 
@@ -529,7 +528,7 @@ Key: seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, forty, fif
 
 Look for: Teacher supplies every word: seventeen, eighteen, nineteen, twenty. Children echo with one practice mark for each of the 4 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Only familiar within-twenty ones before first teaching on day 137.
 
-Shown: twenty-eight, twenty-nine, thirty, thirty-one, thirty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: Seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: Correct after a math cue. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-Q137
 
@@ -539,7 +538,7 @@ Key: sixteen, seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, f
 
 Look for: Warm-up: teacher supplies sixteen through twenty, children echo and mark a five-dot practice route. Three minutes include feedback, one minute echoed familiar tens, one regroup/retry. All ones stay within twenty; no new numeral writing, full independent recital or score.
 
-Shown: thirty-eight, thirty-nine, forty, forty-one, forty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: Sixteen, seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: Correct after a math cue. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-Q138
 
@@ -549,7 +548,7 @@ Key: forty-nine, fifty, fifty-one, fifty-two, fifty-three; then ten, twenty, thi
 
 Look for: Teacher supplies every word: forty-nine, fifty, fifty-one, fifty-two, fifty-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: forty-eight, forty-nine, fifty, fifty-one, fifty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: Forty-nine, fifty, fifty-one, fifty-two, fifty-three; then ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: Correct after a math cue. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-Q139
 
@@ -559,7 +558,7 @@ Key: fifty-nine, sixty, sixty-one, sixty-two, sixty-three; then ten, twenty, thi
 
 Look for: Teacher supplies every word: fifty-nine, sixty, sixty-one, sixty-two, sixty-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: fifty-eight, fifty-nine, sixty, sixty-one, sixty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: Fifty-nine, sixty, sixty-one, sixty-two, sixty-three; then ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: Correct after a math cue. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-H135
 
@@ -707,7 +706,7 @@ Repair this new arrival record.
 
 Key: Three become four.
 
-Look for: Show three pieces gaining one, supplied result still three. Restore missing arrival mark and change label to four. Use instead of removal repair for unchanged-total need.
+Look for: Show three pieces gaining one, supplied result still three. Restore missing arrival mark and change label to four. Use the separate five-minute repair slot.
 
 Shown: Three become four. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps three after one arrives.
 
@@ -719,7 +718,7 @@ Key: Five, because removing one from six leaves five.
 
 Look for: Show six paper squares, one crossed out, supplied 6 arrow blank. Child labels five or draws remaining five. A separate record from the eight-gain-one task, never paired around a central collection.
 
-Shown: Five, because removing one from six leaves five. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps six after one is removed.
+Shown: Five, because removing one from six leaves five. | Shown with help: Correct after a math cue. | Not yet seen: Joins one to the six and makes seven.
 
 ## s08-Q-why138
 
@@ -777,7 +776,7 @@ Sort these pictures onto their mats.
 
 Key: Four rings on the ring mat, two tabs on the tab mat, empty key mat.
 
-Look for: Four loose ring cards and two loose tab cards; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded Model/Connected work minutes. | Shape: Sort a complete new reserved icon set, separate from the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Four loose ring cards and two loose tab cards; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded Model/Connected work minutes.
 
 Shown: Every card on its matching mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Tab placed on ring mat.
 
@@ -785,91 +784,91 @@ Shown: Every card on its matching mat. | Shown with help: correct after a mathem
 
 Write the rings' number.
 
-Key: 4
+Key: 4 for the intended sort. Otherwise use the number on the child's mat.
 
-Look for: After the separate sort ask, read this one label prompt and wait. Counted rings amount is 4; numeral or adult-directed numeral accepted. One minute each inside the three separately read label minutes. | Shape: Produce one new category numeral, not the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Use the child's own rings mat after sorting. Accept the numeral for the actual cards on it, including zero for none. Exclude mat icons. Record a misplaced card only on S135. Allow a directed mark. Return written feedback on day 136.
 
-Shown: 4 beside the rings mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Numeral does not match the counted category.
+Shown: 4 on a mat with 4 cards. | Shown with help: Correct after a math cue. | Not yet seen: 5 on a mat with 4 cards.
 
 ## s08-L135-2
 
 Write the tabs' number.
 
-Key: 2
+Key: 2 for the intended sort. Otherwise use the number on the child's mat.
 
-Look for: After the separate sort ask, read this one label prompt and wait. Counted tabs amount is 2; numeral or adult-directed numeral accepted. One minute each inside the three separately read label minutes. | Shape: Produce one new category numeral, not the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Use the child's own tabs mat after sorting. Accept the numeral for the actual cards on it, including zero for none. Exclude mat icons. Record a misplaced card only on S135. Allow a directed mark. Return written feedback on day 136.
 
-Shown: 2 beside the tabs mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Numeral does not match the counted category.
+Shown: 2 on a mat with 2 cards. | Shown with help: Correct after a math cue. | Not yet seen: 3 on a mat with 2 cards.
 
 ## s08-L135-3
 
 Write the keys' number.
 
-Key: 0
+Key: 0 for the intended sort. Otherwise use the number on the child's mat.
 
-Look for: After the separate sort ask, read this one label prompt and wait. Counted keys amount is 0; numeral or adult-directed numeral accepted. One minute each inside the three separately read label minutes. | Shape: Produce one new category numeral, not the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Use the child's own keys mat after sorting. Accept the numeral for the actual cards on it, including zero for none. Exclude mat icons. Record a misplaced card only on S135. Allow a directed mark. Return written feedback on day 136.
 
-Shown: 0 beside the keys mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Numeral does not match the counted category.
+Shown: 0 on a mat with 0 cards. | Shown with help: Correct after a math cue. | Not yet seen: 1 on a mat with 0 cards.
 
 ## s08-T136-flat
 
-Mark whether the object is flat or solid.
+Show whether this is flat or solid by marking the part that tells you.
 
-Key: Solid: the new horizontal cylinder.
+Key: Marks depth beyond the round end of the sideways cylinder.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route A. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route A. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Solid: the new horizontal cylinder. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the cylinder flat because it is sideways.
+Shown: Marks depth beyond the round end of the sideways cylinder. | Shown with help: Correct after a math cue. | Not yet seen: Calls the cylinder flat because it is sideways.
 
 ## s08-T136-behind
 
-Tell where this object is compared with the container.
+Where is this object compared with the tray?
 
-Key: Behind: the cube partly hidden by the tall container from the fixed view.
+Key: Behind the tray from the fixed arrow.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route E. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route E. Hear privately once on days 136 to 140. Accept equivalent words or signs. A separate target mark does not establish the spoken response. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Behind: the cube partly hidden by the tall container from the fixed view. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls behind in front.
+Shown: Behind the tray from the fixed arrow. | Shown with help: Correct after a math cue. | Not yet seen: Says in front of the tray.
 
 ## s08-T136-cone
 
 Name this shape.
 
-Key: Cone: wide circular base, model lying sideways.
+Key: Cone.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route F. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route F. Hear privately once on days 136 to 140. Accept equivalent words or signs. A separate target mark does not establish the spoken response. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Cone: wide circular base, model lying sideways. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the cone a triangle.
+Shown: Cone. | Shown with help: Correct after a math cue. | Not yet seen: Calls the cone a triangle.
 
 ## s08-T136-picture
 
-Mark the picture that shows this object.
+Mark the picture that shows a solid.
 
-Key: Sphere picture, not disk; actual sphere model alongside.
+Key: Marks the ball beside the flat circle.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route M. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route M. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Sphere picture, not disk; actual sphere model alongside. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects the sphere picture because paper is flat.
+Shown: Marks the ball beside the flat circle. | Shown with help: Correct after a math cue. | Not yet seen: Calls the ball flat because the picture is on paper.
 
 ## s08-T136-parts
 
 Link each part to its number in the matching equation.
 
-Key: Three squares linked to 3 and four triangles linked to 4 in 7 = 3 + 4.
+Key: Links three squares to 3 and one triangle to 1 in 4 = 3 + 1.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route N. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route N. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Three squares linked to 3 and four triangles linked to 4 in 7 = 3 + 4. | Shown with help: correct after a mathematical prompt. | Not yet seen: Links both different parts to 3.
+Shown: Links three squares to 3 and one triangle to 1 in 4 = 3 + 1. | Shown with help: Correct after a math cue. | Not yet seen: Links both parts to 3.
 
 ## s08-T136-body
 
-Mark the whole cylinder.
+Sort this tube as flat or solid.
 
-Key: Whole short cylinder, not its circular end tracing.
+Key: Marks solid for the closed tube.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route O. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: Unit 7 route O. One assigned paper route. Read the labels, then allow three minutes for marks. Give written feedback after all assigned responses. Revise on day 142 before judging.
 
-Shown: Whole short cylinder, not its circular end tracing. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the whole cylinder flat because its end is flat.
+Shown: Marks solid for the closed tube. | Shown with help: Correct after a math cue. | Not yet seen: Calls the whole tube flat because its ends are flat.
 
 ## s08-Q137-teach
 
@@ -889,7 +888,7 @@ Key: 2
 
 Look for: Read 1+1 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
 
-Shown: 2, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
+Shown: Marks 2. | Shown with help: Correct after a math cue. | Not yet seen: Shows 1 as the result.
 
 ## s08-G135-8
 
@@ -899,7 +898,7 @@ Key: 4
 
 Look for: Read 2+2 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
 
-Shown: 4, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
+Shown: Marks 4. | Shown with help: Correct after a math cue. | Not yet seen: Shows 3 as the result.
 
 ## s08-G135-9
 
@@ -909,7 +908,7 @@ Key: 5
 
 Look for: Read 1+4 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
 
-Shown: 5, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
+Shown: Marks 5. | Shown with help: Correct after a math cue. | Not yet seen: Shows 4 as the result.
 
 ## s08-G135-10
 
@@ -919,7 +918,7 @@ Key: 4
 
 Look for: Read 5-1 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
 
-Shown: 4, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
+Shown: Marks 4. | Shown with help: Correct after a math cue. | Not yet seen: Shows 3 as the result.
 
 ## s08-A138-less
 
@@ -927,6 +926,76 @@ Rin has nine paper sails. Rin moves one sail away. Show why the count is one les
 
 Key: Eight sails remain, with the removed one separated from the original nine.
 
-Look for: Read the invented context and one ask aloud. Look for eight remaining marks and the separated single moved sail, preserving the original whole. Three independent paper minutes at the end of Connected work; no extra heard turn. Written feedback afterward, independent day 139 center revision, retain the revised formative record. | Shape: Produce a complete new one-less story/change explanation; practice repairs a supplied partial square record, never this nine-sail case or a complete blank response.
+Look for: Read the invented context and one ask aloud. Look for eight remaining marks and the separated single moved sail, preserving the original whole. Three independent paper minutes at the end of Connected work; no extra heard turn. Written feedback afterward, independent day 139 center revision, retain the revised formative record.
 
 Shown: Eight retained marks and one distinct moved mark account for all nine. | Shown with help: correct after a mathematical prompt. | Not yet seen: Still shows nine on the original mat after the move.
+
+## s08-Q135-cube
+
+Mark the cube as flat or solid.
+
+Key: Solid.
+
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
+
+Shown: Solid. | Shown with help: Correct after a math cue. | Not yet seen: Calls the cube flat because of its square face.
+
+## s08-Q135-face
+
+Show one feature of the cube.
+
+Key: Any true feature, such as a square face or a corner.
+
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
+
+Shown: Any true feature, such as a square face or a corner. | Shown with help: Correct after a math cue. | Not yet seen: Indicates a curved face.
+
+## s08-Q135-move
+
+Move the card that belongs somewhere else.
+
+Key: Move the stripe from dots to stripes.
+
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
+
+Shown: Move the stripe from dots to stripes. | Shown with help: Correct after a math cue. | Not yet seen: Leaves the stripe on the dot mat.
+
+## s08-Q135-dots
+
+Mark how many are on the dot mat.
+
+Key: 2 after correction. Accept the actual count after the child moves a card.
+
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
+
+Shown: 2 after correction. Accept the actual count after the child moves a card. | Shown with help: Correct after a math cue. | Not yet seen: Writes 3 for 2 cards.
+
+## s08-Q135-stripes
+
+Mark how many are on the stripe mat.
+
+Key: 4 after correction. Accept the actual count after the child moves a card.
+
+Look for: Day 135 diagnostic only. Give one cue and wait for each mark. Read labels aloud.
+
+Shown: 4 after correction. Accept the actual count after the child moves a card. | Shown with help: Correct after a math cue. | Not yet seen: Writes 5 for 4 cards.
+
+## s08-Q135-arrow
+
+Fix the arrow so we go from fewest to most.
+
+Key: Both arrows point right after correction. Use actual counts and allow either order for a tie.
+
+Look for: Use after the move and the three labels. Judge direction from the child’s own amounts. Either direction works for equal neighbors. Do not charge a previous error twice.
+
+Shown: Both arrows point right after correction. Use actual counts and allow either order for a tie. | Shown with help: Correct after a math cue. | Not yet seen: Points from six to four.
+
+## s08-T136-depth
+
+What does a flat shape lack?
+
+Key: No thickness. Accept a gesture showing no depth.
+
+Look for: Unit 7 route O. Hear privately once on days 136 to 140. Accept equivalent words or signs. A separate target mark does not establish the spoken response. Give written feedback after all assigned responses. Revise on day 142 before judging.
+
+Shown: No thickness. Accept a gesture showing no depth. | Shown with help: Correct after a math cue. | Not yet seen: Describes a flat outline as having depth.

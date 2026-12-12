@@ -5,7 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read the two plans neutrally: count all rings, or count all triangles. Child selects one plan and shows its whole count, no extra required spoken ask. Five-minute A143 collection only; feedback afterward, independent revision day 144.
+teacher_note: Read both choices neutrally, all rings or all triangles. Say that a count record shows the chosen collection with its number label. Wait for a single response.
 ---
 # Choose a count
 

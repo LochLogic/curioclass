@@ -22,7 +22,7 @@ Invented for practice.
 
 Finish the supplied moved-region record.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 130" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="30" cy="40" r="8"/><circle cx="75" cy="40" r="8"/><circle cx="120" cy="40" r="8"/><circle cx="165" cy="40" r="8"/><path d="M155,25l20,30M175,25l-20,30"/><text x="300" y="60" font-size="26" fill="black" stroke="none">4 − 1 = □</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="45" cy="44" r="10"/><circle cx="102" cy="44" r="10"/><circle cx="159" cy="44" r="10"/><circle cx="216" cy="44" r="10"/><path d="M203,30l26,28m-26,0l26,-28" fill="none"/><rect x="353" y="10" width="254" height="79"/></g></svg>
 
 Invented for practice.
 

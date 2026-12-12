@@ -5,16 +5,16 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Use only the assigned first-unmet route; never show these reserved masters in repair. Real matching model beside picture. For a spoken E/F route, scribe actual words beside the child's paper mark, without providing the word. Six 45-second language turns per funded day; pending names continue days 137 to 140.
+teacher_note: Give only the assigned route. Hold the paper cone point down. Hear privately. Children can mark the target separately. Record actual words or signs.
 ---
-# Geometry transfer
+# Shape card
 
 <div style="font-size:18pt">
 
 Name this shape.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><path d="M40,65L200,25M40,65L200,110"/><ellipse cx="200" cy="67" rx="22" ry="43"/><rect x="280" y="25" width="320" height="110"/></g></svg>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><path d="M260,40L320,170L380,40" fill="none"/><ellipse cx="320" cy="40" rx="60" ry="16"/></g></svg>
 
 Invented for practice.
+
+</div>

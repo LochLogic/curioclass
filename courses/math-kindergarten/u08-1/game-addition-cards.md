@@ -5,40 +5,20 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read each supplied fact aloud; immediate partner checks use the visible quantity picture. Mix at least two nonzero-addend addition cards and one removal from these two short sets each session. Three parallel partner rounds of two 45-second turns plus thirty seconds tidy fit five minutes. Omit the game on day 137.
+teacher_note: Adult cuts between pictures. Read only the selected expressions with the day’s cues. Cover each picture with folded paper after showing it. Children mark the box, then lift the flap and check with the picture. Mix two additions with positive parts and a removal. No game on day 137.
 ---
-# More mixed game cards
+# Picture game
 
 <div style="font-size:18pt">
 
-Check the supplied 1 plus 1 picture.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><text x="16" y="50" font-size="28" fill="black" stroke="none">1 + 1</text><circle cx="160" cy="40" r="10"/><path d="M329,10v60" fill="none"/><circle cx="361" cy="40" r="10"/><rect x="508" y="8" width="117" height="65"/></g></svg>
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="35" cy="60" r="10"/><path d="M270,20v85"/><circle cx="315" cy="60" r="10"/><text x="25" y="145" font-size="26" fill="black" stroke="none">1 + 1 = 2</text><rect x="480" y="25" width="120" height="65"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><text x="16" y="50" font-size="28" fill="black" stroke="none">2 + 2</text><circle cx="160" cy="40" r="10"/><circle cx="198" cy="40" r="10"/><path d="M329,10v60" fill="none"/><circle cx="361" cy="40" r="10"/><circle cx="397" cy="40" r="10"/><rect x="508" y="8" width="117" height="65"/></g></svg>
 
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><text x="16" y="50" font-size="28" fill="black" stroke="none">1 + 4</text><circle cx="160" cy="40" r="10"/><path d="M329,10v60" fill="none"/><circle cx="361" cy="40" r="10"/><circle cx="397" cy="40" r="10"/><circle cx="433" cy="40" r="10"/><circle cx="469" cy="40" r="10"/><rect x="508" y="8" width="117" height="65"/></g></svg>
 
-<div style="font-size:18pt">
-
-Check the supplied 2 plus 2 picture.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="35" cy="60" r="10"/><circle cx="80" cy="60" r="10"/><path d="M270,20v85"/><circle cx="315" cy="60" r="10"/><circle cx="360" cy="60" r="10"/><text x="25" y="145" font-size="26" fill="black" stroke="none">2 + 2 = 4</text><rect x="480" y="25" width="120" height="65"/></g></svg>
-
-</div>
-
-<div style="font-size:18pt">
-
-Check the supplied 1 plus 4 picture.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="35" cy="60" r="10"/><path d="M270,20v85"/><circle cx="315" cy="60" r="10"/><circle cx="360" cy="60" r="10"/><circle cx="405" cy="60" r="10"/><circle cx="450" cy="60" r="10"/><text x="25" y="145" font-size="26" fill="black" stroke="none">1 + 4 = 5</text><rect x="480" y="25" width="120" height="65"/></g></svg>
-
-</div>
-
-<div style="font-size:18pt">
-
-Check the supplied 5 take away 1 picture.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="35" cy="60" r="10"/><circle cx="80" cy="60" r="10"/><circle cx="125" cy="60" r="10"/><circle cx="170" cy="60" r="10"/><circle cx="215" cy="60" r="10"/><path d="M25,45l20,30M45,45l-20,30"/><text x="25" y="145" font-size="26" fill="black" stroke="none">5 - 1 = 4</text><rect x="480" y="25" width="120" height="65"/></g></svg>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><text x="16" y="50" font-size="28" fill="black" stroke="none">5 − 1</text><circle cx="160" cy="40" r="10"/><circle cx="198" cy="40" r="10"/><circle cx="236" cy="40" r="10"/><circle cx="274" cy="40" r="10"/><circle cx="312" cy="40" r="10"/><path d="M148,26l24,28m-24,0l24,-28" fill="none"/><rect x="508" y="8" width="117" height="65"/></g></svg>
 
 Invented for practice.
+
+</div>

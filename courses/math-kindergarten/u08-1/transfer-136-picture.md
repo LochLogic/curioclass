@@ -5,16 +5,16 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Use only the assigned first-unmet route; never show these reserved masters in repair. Real matching model beside picture. For a spoken E/F route, scribe actual words beside the child's paper mark, without providing the word. Six 45-second language turns per funded day; pending names continue days 137 to 140.
+teacher_note: Give only the assigned route. Name the circle and the ball without classifying them.
 ---
-# Geometry transfer
+# Shape card
 
 <div style="font-size:18pt">
 
-Mark the picture that shows this object.
+Mark the picture that shows a solid.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="80" cy="80" r="43"/><path d="M45,65q35,45,70,0"/><circle cx="330" cy="80" r="43"/><circle cx="510" cy="80" r="43"/><path d="M475,65q35,45,70,0"/></g></svg>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="30" y="18" width="238" height="152"/><rect x="372" y="18" width="238" height="152"/><circle cx="149" cy="94" r="57"/><circle cx="491" cy="94" r="57"/><path d="M434,94q57,57 114,0M491,37q57,57 0,114" fill="none"/></g></svg>
 
 Invented for practice.
+
+</div>

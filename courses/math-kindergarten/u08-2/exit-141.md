@@ -5,6 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Say that the page is for nineteen tabs. A teen page has a picture with labels for both parts and the whole. Then read the prompt.
 exit: half
 ---
 # Day 141

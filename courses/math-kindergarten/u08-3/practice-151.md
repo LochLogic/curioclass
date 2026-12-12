@@ -5,15 +5,15 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Show each original whole before covering. First model is four with one visible; the other two five-counter claims have all or none covered. Verify supplied claims, not a new hidden-five inference. Rehearsal lasts only the first five Model minutes; the separate connection check uses the last five.
+teacher_note: Show five. Cover all for the first two claims, then expose all for the last claim. Use only the first five model minutes.
 ---
 # Practice 151
 
 <div style="font-size:18pt">
 
-Correct the one-visible hidden-part claim.
+Check the claim about the covered five.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><circle cx="45" cy="65" r="8"/><rect x="160" y="20" width="250" height="90" rx="3"/><text x="440" y="70" font-size="26" fill="black" stroke="none">hidden: 1</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="28" y="15" width="301" height="85"/><text x="368" y="67" font-size="28" fill="black" stroke="none">hidden: 0</text></g></svg>
 
 </div>
 
