@@ -351,7 +351,7 @@ math-kindergarten,u02-6,37,term,equal,"review of math-kindergarten u02-2 [equal]
 math-kindergarten,u02-6,39,term,extra,"review of math-kindergarten u02-2 [extra]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u02-2 day 21",written,
 math-kindergarten,u02-6,37,model,Ordered equal-square towers tied to numerals,"review of math-kindergarten u02-5 [Ordered equal-square towers tied to numerals]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u02-5 day 36",written,
 math-kindergarten,u02-6,37,notation,Written numerals 0 to 10,"review of math-kindergarten u02-4 [Written numerals 0 to 10]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u02-4 day 30",written,
-math-kindergarten,u02-6,,routine,Rolling four-minute counting conferences,"review of math-kindergarten u02-5 [Rolling four-minute counting conferences]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.",planned,
+math-kindergarten,u02-6,38,routine,Rolling four-minute counting conferences,"review of math-kindergarten u02-5 [Rolling four-minute counting conferences]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u02-5 day 34",written,
 math-kindergarten,u02-6,37,model,Known group gains one behind a paper screen,"Day 37: predict next quantity for four/seven loose squares, uncover and check; tie to next numeral. No five-tower extension or nine-to-ten frames.; Predict after exactly one joins four/seven loose squares; verify after prediction; connect written numerals.",written,
 math-kindergarten,u02-6,37,case,Four-to-five and seven-to-eight hidden square additions,Invented for practice. Day 37 quantities before symbols; E37 five-tower extension and F1 nine-to-ten frames withheld.; Invented for practice; reserved five-tower extension withheld.,written,
 math-kindergarten,u02-6,,case,Partial five-eight comparison diagrams and supplied reasons,"Invented for practice. Day 38 critique/correct known representations, no independent 2/8 compare-and-prove sheet.",planned,
@@ -4460,8 +4460,8 @@ math-kindergarten,u02-6,,term,tower,review of math-kindergarten u02-5 [tower]; W
 math-kindergarten,u02-6,,term,next,review of math-kindergarten u02-5 [next]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,term,one more,review of math-kindergarten u02-5 [one more]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,term,order,review of math-kindergarten u02-5 [order]; Written target supports review.,planned,no
-math-kindergarten,u02-6,,term,fewest,review of math-kindergarten u02-5 [fewest]; Written target supports review.,planned,no
-math-kindergarten,u02-6,,term,most,review of math-kindergarten u02-5 [most]; Written target supports review.,planned,no
+math-kindergarten,u02-6,40,term,fewest,review of math-kindergarten u02-5 [fewest]; Written target supports review.; review of math-kindergarten u02-5 day 36,written,no
+math-kindergarten,u02-6,40,term,most,review of math-kindergarten u02-5 [most]; Written target supports review.; review of math-kindergarten u02-5 day 36,written,no
 math-kindergarten,u02-6,,term,greater,review of math-kindergarten u02-5 [greater]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,term,less,review of math-kindergarten u02-5 [less]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,model,Equal-unit towers tied to ordered numerals,review of math-kindergarten u02-5 [Equal-unit towers tied to ordered numerals]; planned only; demonstrate independently before use.,planned,
@@ -5778,3 +5778,11 @@ math-kindergarten,u02-5,35,routine,Move a strip between tracking and writing cue
 math-kindergarten,u02-5,36,term,number label,review of math-kindergarten u02-5 day 34,written,no
 math-kindergarten,u02-5,36,skill,Compare written 8 and 9 through matched equal-square towers,The unpaired square shows which numeral names more. Match equal units at a common base.,written,
 math-kindergarten,u02-5,36,case,Eight loose squares bundled and spread with a supplied total,Correct a puppet by matching the same eight to their former places.,written,
+math-kindergarten,u02-6,38,case,Adult-started five/eight matches and equal fives,review of math-kindergarten u02-2 day 22,written,
+math-kindergarten,u02-6,38,model,Known group gains one behind a paper screen,review of math-kindergarten u02-6 day 37,written,
+math-kindergarten,u02-6,39,routine,Rolling four-minute counting conferences,review of math-kindergarten u02-5 day 34,written,
+math-kindergarten,u02-6,39,model,Known group gains one behind a paper screen,review of math-kindergarten u02-6 day 37,written,
+math-kindergarten,u02-6,39,case,Nine-pocket counting transfer,"One fresh task on tracking, numeral, stop or total after the day 38 correction. Spoken responses are scribed.",written,
+math-kindergarten,u02-6,40,case,Six-pocket counting transfer,"One fresh route, numeral, stop or total task after revision. Scribe pointing or spoken responses.",written,
+math-kindergarten,u02-6,40,case,Adult-started five/eight matches and equal fives,review of math-kindergarten u02-2 day 22,written,
+math-kindergarten,u02-6,40,model,Known group gains one behind a paper screen,review of math-kindergarten u02-6 day 37,written,
