@@ -72,3 +72,27 @@ No day files read. Days 12, 13, 27 and 28 belong to the course check and respons
 - Traced the token and robot runs and counted the picture sets. The pond swap ends at the lily pad. Side tracks works with L F F L. The puppet counts in owl, fox, frog order are 2, 5, 1. The suggested changes above are review examples only. Unplugged teaching days total 16 across the four units (2, 5, 5, 4). The missing game story has an oral fallback, and the pending editor has a paper path.
 - The unit source lists restrict the partial base to public summaries and original classroom materials. The day 7 sequence and scrub time agree with [About Handwashing](https://www.cdc.gov/clean-hands/about/index.html), named in s02.md:114. No outside program, dataset or real society case needs a new rights or date claim in these sections. The practice games and signals are framed as invented.
 - Printed cues, actual disclosure copy, device behavior, individual accommodation times and classroom pace remain untested. Source and instrument CSVs were outside this read. The inspection covers planned safeguards and named sources only.
+
+## Fixes applied (2026-12-12)
+
+1. Partly. Unit 2 preserves the label, three planning cues and both maker answers. Paper directions precede interviews. Six asks per child require 135 minutes plus transitions against at most 25 minutes in the proposed rotations or 23 on the short path. Owner decision needed.
+2. Partly. Unit 3 now budgets 90 minutes of individual listening plus placement and transitions against 19 reserved minutes, or 10 on the short path. The scope requires all four accounts. Capacity remains unresolved.
+3. Partly. Unit 4 separates tied-mat comparisons on paper and preserves both spoken asks. They need 45 minutes before transitions, exceeding even full paper overlap at 34 minutes or 25 on the short path. Owner decision needed.
+4. Applied. Kept each strip visible and required an individually observed ordered account separate from the route mark. A final pose earns no account credit. Outstanding parts remain open under finding 2.
+5. Applied. Day 5 starts private explanations at minute 9 during independent paper work. Each turn has 45 seconds. Day 6 holds two minutes for overflow.
+6. Applied. Unit 1 fields 5 and 7 allocate four tables on day 5 and one on day 6, five minutes each. The shared scene uses separate panels and one explanation prompt.
+7. Applied. Shadow path now uses three copies of a vertical three-square strip. Two advances and a right turn give middle, bottom, bottom. Updated the key, shape and ledger.
+8. Applied. Upper shelf starts facing up at the center of a larger mat as reserved. Forward, left turn, forward reaches the star. The unrestricted build is isolated from supplied programs.
+9. Applied. Gate path tests three target facings without footprints. The first right turn faces down. Updated the key, later-choice error, shape and ledger.
+10. Applied. Tower star now requires a bend between advances. The changed copy first fails at card two. Low corner starts facing down and requires sketches. Updated both reservations.
+11. Applied. Three held action states expose the moon tap for the six focus children before the naming rounds. The day 8 replay remains.
+12. Applied. Day 24 names the smallest count. Day 25 adds four suns for three-way matching. E26 retains the first decision by fewest. Updated the ledger.
+13. Applied. E4 uses three ways of telling with a neutral choice prompt. Only the covered private report works. Both disclosures are G. Item 3 stays reserved.
+14. Applied. E10 asks about the existing groups. The independent size sort supplies the sorting observation.
+15. Applied. Unit 2 and the section preview shuffled icons and reveal the whole strip. A neutral repeated box prompt leaves all three states to the child.
+16. Applied. Separate simultaneous panels and two paper marks replace the open turn judgment. Both teacher pages require the verbatim disclosure steps.
+17. Applied. E16 records block placement and execution separately. Check the final square and facing at the held pivot.
+18. Applied. Children practice the blank flap, keep a failed plan visible and open the altered copy only after success. Collect both layers with the first mark intact.
+19. Applied. A wrong R4 mark leaves the cause open for a private interpretation. K requires a demonstrated correct reading followed by a conflicting action.
+20. Applied. Unit 3 specifies five staggered mixed turns per station in six minutes with 30 seconds per driver and a midpoint switch. Paper remains the current path.
+21. Applied. Unit 1 distinguishes day 1 solo recognition from the first independent station match on day 3. The worked match returns only for day 2 retrieval.
