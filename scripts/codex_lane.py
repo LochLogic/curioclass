@@ -153,6 +153,14 @@ def rooted(text, root=None):
 
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
+PYTHON_NOTE = """
+
+Note from the runner: run every repo script with this Python, by its full path: "{py}" -X utf8 scripts/<name>.py ...
+(other Pythons on this PC lack the repo's modules, such as markdown). The runner has already run the course gate and
+stored its baseline before this job, and re-runs the gate after it. If a gate or check of yours still crashes for an
+environment reason (a missing module, an interpreter error, a permission error), do not stop: say so in one line, do
+the job's writing anyway, and finish with the last message the job asks for. Stop early only for a fault in the
+course itself that the job says to stop for (Dec 11: jobs stopped on a sandbox Python and wrote nothing)."""
 NO_BROWSER = """
 
 Note from the runner: do not launch Chrome, chrome-headless-shell, Playwright or any other browser yourself. In this
@@ -422,7 +430,7 @@ class Lane:
             if last.exists():
                 last.unlink()
             with open(events, 'w', encoding='utf-8') as out:
-                p = subprocess.Popen([codex_exe(), *args, '--json', '-o', str(last), '-'], cwd=ROOT,
+                p = subprocess.Popen([codex_exe(), *args, '--json', '-o', str(last), '-'], cwd=ROOT, env=job_env(),
                                      stdin=subprocess.PIPE, stdout=out, stderr=subprocess.STDOUT, text=True,
                                      encoding='utf-8', creationflags=getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0))
                 p.stdin.write(rooted(text))
@@ -660,7 +668,7 @@ class Lane:
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
-                text += NO_BROWSER
+                text += NO_BROWSER + python_note()
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
@@ -718,6 +726,27 @@ class Lane:
                     grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
                                   result, ', %d new gate lines left' % newn if newn else ''), before)
+                if not sha and kind in MAKE_KINDS and result == 'ok' and STOPPED.search(job['last']) \
+                        and job['thread']:
+                    self.log('%s: no files changed and the job says it stopped; handing it back once' % key)
+                    job['resume']('Your job changed no files and your last message says you stopped. If the stop came '
+                                  'from the environment (a gate or check crashing, a missing module, a wrong Python), '
+                                  'it is not a reason to stop: use "%s" -X utf8 for every script, do the job\'s '
+                                  'writing now, and send your last message again. If the course itself truly blocks '
+                                  'the job, say exactly what blocks it and change nothing.'
+                                  % Path(sys.executable).as_posix(), '-stopped')
+                    if kind in GATED_AFTER:
+                        code, out, new = self.gate(course)
+                        newn = len(new) if code == 1 else 0
+                    sha = self.commit(course, '%s %s %s (job %s, after hand-back)' % (kind.lower(), course,
+                                      step['detail'], step['num']), before)
+                if not sha and kind in MAKE_KINDS and result == 'ok' and STOPPED.search(job['last']):
+                    self.usage_row(step, 'stopped', t0, job, newn)
+                    self.log('done %s %s %s: stopped, nothing written; not marked done' % (course, step['num'], kind))
+                    self.wait_for_lead(key + ':stopped', '%s changed no files and stopped: %s\nFix the cause, then '
+                                       'restart the lane (the job runs again; it is not marked done).'
+                                       % (key, job['last'].strip()[-1500:]))
+                    return
                 self.usage_row(step, result, t0, job, newn)
                 self.log('done %s %s %s: %s%s%s' % (course, step['num'], kind, result,
                                                     ', %d new gate lines left' % newn if newn else '',
@@ -839,6 +868,24 @@ PENDING_DAYS = re.compile(r'a piece no day leans on|when it exists:')
 def git(*args):
     r = subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     return r.returncode, (r.stdout or '') + (r.stderr or '')
+
+
+def job_env():
+    """The environment for a Codex job: this runner's Python first on PATH, so `python` inside the sandbox is the one
+    with the repo's modules (Dec 11: a sandbox python without markdown crashed gates and jobs stopped)."""
+    env = dict(os.environ)
+    here = Path(sys.executable).parent
+    env['PATH'] = os.pathsep.join([str(here), str(here / 'Scripts'), env.get('PATH', '')])
+    env['CURIO_PYTHON'] = sys.executable
+    return env
+
+
+def python_note():
+    return PYTHON_NOTE.format(py=Path(sys.executable).as_posix())
+
+
+STOPPED = re.compile(r'(?i)\b(stopp(ed|ing)|did not (write|edit|change)|no (edits|changes) (were )?made|'
+                     r'wrote nothing|written: 0|baseline (was )?not stored|exit 2|no module named|crash(ed)?)\b')
 
 
 def porcelain():
