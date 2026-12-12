@@ -6,29 +6,34 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 ---
-# Section 5.1 opener
+# Section 5.1 · Splitting a whole
 
-Two parts must be disjoint and exhaustive: every piece belongs to exactly one part. Rearrangement alone does not make a new unordered pair. Zero/one each have only one unordered pair; require two pairs only for totals two and up. Empty parts count. Count shape pieces, never area. Teach fixed whole and one-up/one-down with six large squares on day 87 so day 89 rehearses taught work.
+Start with one set of loose squares. Slide a square from one mat to the other while children follow it with a finger, a pointer or their eyes. One part grows by one and the other loses one. The whole stays put. On plain mats a reversal alone repeats a pair. Zero and one have just one unordered pair each. From two on, an empty part and a nonempty part give one option, and moving one across gives another.
 
-Read every word and equation aloud; no independent reading. Before class print practice and exit masters at 18 point or larger, the local record and teacher-key.md. Keep the teacher key private. Never show held exit/end layouts, pictures or independent response formats in practice. Use the supplied partial records for corrections. The separate loose-piece task lets children choose and sketch parts on plain mats. Finite number pairs recur in full-range records, but independent cases/layouts are held.
+On day 87 use retrieval.md after the hook. Read the two equation cards, give the choice prompt and pause. Then give the link prompt. Repeat this sequence for the move and its sign. Allow three minutes for the first pair of prompts and two for the second. Hear one 45-second demonstration in each block. Both checks are unscored. In Centers and repair spend five minutes each on the day 86 return, matching quantities, showing removal and the game. Reserve the second return slot tomorrow for a remaining need. A second retry can use five minutes of familiar center work.
 
-Keep ledger wording: Partner turns, Return and repair, Paper count-dot record, Counting centers, Close retained observation records, and Five occupied cells and five-and-some on joined 5-frames. Demonstrate intended reviews afresh before use; never assume planned teaching has happened. There is no readiness assessment; day 87 retrieval is unscored.
+On day 88 a larger shape still counts as one piece. Use adult-cut triangles and squares. For the train use a marked paper strip. Demonstrate the supplied joint on day 87 before partners rehearse on day 89. On day 90 change one part by one at each step and stop when a pair recurs. Finding every pair is optional.
 
-Paper squares replace counters; adult-cut paper shapes replace blocks; marked strips replace cubes; folded paper replaces cups; draw frames as two rows of five. Patterns distinguish categories without color. Supervise large pieces; replace mouthed/damaged pieces with drawn marks. Pictures only, no real food, required fingers, fine cutting or hidden children. Use high contrast, tactile outlines, nonslip mats, broad crayons, signing or directed adult marks. One shared screen may enlarge a master; every task works on paper. Without a printer, draw the same full-size stimulus.
+## Before class
 
-Each eight-minute half-slip exit uses launch 1, six concurrent paper minutes including six same-ask 45-second observations, and collection 1. Children keep working while the teacher hears or watches the six. A child may pass in public talk. All thirty return paper; unheard reasons stay pending. Rotate exit groups 1-6, 7-12, 13-18, 19-24, 25-30 over each five exits. Later speech on another case is not proof of an earlier unheard explanation. Use only shown, shown with help, not yet seen. Help, names heard, scheduling and dates have separate cells. A wrong numeral alone cannot establish a register letter.
+Keep [the private key](key-teacher.md) with the teacher record. Read every word, card and picture label aloud. Say “Invented for practice” before each story. Only Rin acts. Use each day's practice sheet for the supplied picture and separate loose-piece sketch. Save the named half slip for the exit ticket. Give each page once. Keep the originals in a private folder.
 
-More than ten of thirty with the same observed letter triggers one five-minute class repair. Otherwise use the same slot with a small group while others correct familiar records. Ten minutes holds at most two sequential actions including fresh retries. Additional needs stay pending. [The private teacher answer key](key-teacher.md) gives wrong beside right. Predictions and timings are untested.
+Paper squares replace counters; adult-cut paper shapes replace blocks; marked strips replace cubes; folded paper replaces cups; draw frames as two rows of five. Patterns distinguish categories without color. Supervise large pieces. Replace mouthed/damaged pieces with drawn marks. Pictures only, no real food, required fingers, fine cutting or hidden children. Use high contrast, tactile outlines, nonslip mats, broad crayons, signing or directed adult marks. One shared screen may enlarge a master. Every task works on paper. Without a printer, draw the same full-size stimulus.
 
-Connected work gives two one-minute Partner turns, then everyone returns marked paper. The teacher circulates without promising thirty oral turns. Five daily game minutes use the four fixed rounds in u05-1/game-cards.md with immediate collection/partner feedback; demonstrate day 87 before rehearsal. No timer. Day 100 puts games in connected rehearsal; conferences/centers hold them on days 101-103.
+Set out the part mats, game cards and feedback sheets from section 5.1. In Partner turns each child directs for 45 seconds. Allow two minutes together to handle and check the pieces and 30 seconds to sketch. For the Mixed untimed within-five supplied-record game, read the four prompts for the day in order. Use one minute per round with an immediate partner check and one to file marks. A child without a partner checks with pieces.
 
-One child: counting 3, demonstration/rehearsal 5, paper work 9, repair 5, exit/conversation 8 minutes. Adult alternates roles. Split sittings as needed. Independent evidence replaces repetition; preserve written feedback, later revision and then judgment.
+## What to watch for
 
+- **A** A piece is missing. Touch each piece and move any unused one onto a mat.
+- **B** A pair repeats. Compare counts by label when labels matter. On plain mats compare the two counts in either order.
+- **F** One piece belongs to both parts. Follow it to one mat and remove the extra assignment.
 
-Day 87 Centers and repair: day 86 feedback/revision five minutes, diagnostic quantity repair five, diagnostic sign repair five, game five. Tidy within actions. No added correction block. Additional diagnostic retry is reserved day 88.
+More than ten of thirty showing one error calls for a five-minute class repair. For fewer children, use a small group in the same time. Return the work for one minute, model and correct for two, then use a fresh example for two.
 
-Pieces: practice-87.md and exit-87.md, practice-88.md and exit-88.md, practice-89.md and exit-89.md, practice-90.md and exit-90.md. Teacher key and local record are here. Family note and master record in u05-1. 
+## Exit tickets
 
-Part-mats.md and feedback.md in u05-1 supply reusable blank regions. Use the supplied starters for repairs and plain mats for child-led loose-piece work. Keep assessment masters covered until collection.
+Use one minute to read the scene and prompt. Allow two minutes for everyone to begin marking, then six private turns of 45 seconds each on the same prompt while the class finishes. Use the last half minute to collect. On days 89 and 90 allow six minutes of concurrent work including the six turns and one minute to collect after the one-minute launch.
 
-Child-led work replaces four repeated-correction minutes, never adds time. Both partners have a 45-second directing turn; two minutes cover handling/checking and thirty seconds a small sketch. Return every sketch with the next named exit-feedback packet. Large paper key shapes or square stand-ins are enough. On day 100 these four minutes replace the four partner-record correction minutes; the five within-five game minutes remain. The practice sheets contain the reusable row for each whole, not a separate new prompt for each repeated use.
+Use the groups on record.md. All children mark paper or direct marks. Public talk is optional. Keep the evidence on paper separate from what you hear. Use shown, shown with help or not yet seen. Record help separately. A wrong numeral alone does not establish a cause.
+
+Give the optional family note on day 87. Keep the unit roster and a separate copy of the component record per child.
