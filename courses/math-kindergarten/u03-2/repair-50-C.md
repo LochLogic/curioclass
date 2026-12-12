@@ -12,9 +12,9 @@ credit: All ours.
 
 <div style="font-size:18pt">
 
-Correct the claim that this thin flag is not a triangle.
+Correct the label on this scrap.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(5 205.0 83.5)"><polygon points="90,112 320,112 168.2,55" /></g><text x="355" y="120" font-size="28" fill="black" stroke="none">not triangle</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><polygon points="75,40 75,195 260,105"/><text x="340" y="140" fill="black" stroke="none" font-size="32">not triangle</text></g></svg>
 
 </div>
 
