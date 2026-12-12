@@ -78,13 +78,13 @@ import subjects  # noqa: E402  (the chain run subjects and their ladders)
 LANES = {
     'math': ['math-kindergarten'] + ['math-grade-%d' % g for g in range(1, 9)] +
             ['algebra-i', 'geometry', 'algebra-ii', 'precalculus', 'calculus', 'statistics'],   # 4-12 added Dec 12 (Lemay)
-    'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
+    'science': ['science-grade-%d' % g for g in range(1, 9)] +
                ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
-    'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
+    'ela': ['english-language-arts-grade-%s' % g for g in range(1, 13)],
 }
 # The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
 # subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
@@ -258,6 +258,10 @@ class Lane:
 
     def stopped(self):
         return (LANES_DIR / 'STOP').exists() or (self.dir / 'STOP').exists()
+
+    def started(self, course):
+        """True once this lane has a queue or a done mark for the course (work it began stays its own)."""
+        return (self.dir / course / 'queue.txt').exists() or any(k.startswith(course + ':') for k in self.done())
 
     def resume_waiting(self):
         """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
@@ -610,6 +614,20 @@ class Lane:
             if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            fill = None
+            if not self.started(course) and has_days(course):
+                # Lemay 2026-12-12: lanes never rewrite days that exist (the waterfall run rewrote signed-off science K
+                # and the gated ELA K; reverted, K left out of both ladders). Existing days stay for the reads to
+                # judge; a partly written course gets only its missing days (FILL mode); a full one is skipped.
+                fill = missing_days(course)
+                if not fill:
+                    self.log('%s already has every day; skipped (lanes write only missing days)' % course)
+                    continue
+                self.log('%s: fill mode, %d days missing; existing days and section plans are kept' % (course, len(fill)))
+                with open(self.dir / ('%s.fill' % course), 'w', encoding='utf-8') as f:
+                    f.write(' '.join(str(d) for d in sorted(fill)))
+            elif (self.dir / ('%s.fill' % course)).exists():
+                fill = {int(x) for x in (self.dir / ('%s.fill' % course)).read_text(encoding='utf-8').split()}
             if only and (self.dir / course / 'queue.txt').exists():
                 # a course whose every job ONLY lets run is done has nothing to wait for: go up the ladder without
                 # re-gating it (Dec 12: plan fixes reopen a course's unit plans, so a restarted lane holding days
@@ -645,6 +663,8 @@ class Lane:
                     self.log('STOP seen; lane ends')
                     return
                 kind = step['kind']
+                if fill is not None and not fill_needs(course, step, fill):
+                    continue            # fill mode: this step's days (or sections) already exist; left unmarked
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
                     continue
@@ -732,7 +752,9 @@ class Lane:
                 if (kind in GATED_AFTER) and not dirty(course):
                     self.gate(course)          # a run on the clean course stores its baseline (gate.py)
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
-                if has_earlier_work(course) and kind in MAKE_KINDS:
+                if fill is not None and kind in MAKE_KINDS:
+                    text += FILL_NOTE.format(course=course, days=' '.join(str(d) for d in sorted(fill_days(course, step, fill))))
+                elif has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
                 text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
@@ -892,6 +914,55 @@ def units_green(course):
                        text=True, encoding='utf-8', errors='replace', timeout=900)
     m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+FILL_NOTE = """
+
+Note from the runner (it wins over the job above where they differ): course {course} is being filled in. Days that
+already have files are kept as they are: never rewrite, renumber or restyle an existing day file, section plan or
+shared piece; reads will judge them. Write only what these days need: {days}. Where your job's text asks you to
+write or revise something that already exists, leave it and list it in your last message instead.
+"""
+
+
+def day_sections(course):
+    """{day number: section id like '2.1'} from the course's days.csv."""
+    f = ROOT / 'data' / 'plans' / course / 'days.csv'
+    if not f.exists():
+        return {}
+    with open(f, encoding='utf-8', newline='') as h:
+        return {int(r['day']): r.get('unit', '') for r in csv.DictReader(h) if (r.get('day') or '').isdigit()}
+
+
+def missing_days(course):
+    """Day numbers in days.csv with no day file on disk."""
+    have = {int(p.stem[1:]) for p in (ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md')}
+    return {d for d in day_sections(course) if d not in have}
+
+
+def fill_days(course, step, fill):
+    """The missing days a step touches: its sections' days (DAY), its unit's days (SEC, DATA, others)."""
+    secs = day_sections(course)
+    det = step['detail'] or ''
+    if step['kind'] == 'DAY':
+        want = set(re.findall(r'(\d+\.\d+)', det))
+        return {d for d in fill if secs.get(d) in want}
+    m = re.match(r'u?(\d+)', det)
+    if m:
+        return {d for d in fill if secs.get(d, '').split('.')[0] == m.group(1)}
+    return set(fill)
+
+
+def fill_needs(course, step, fill):
+    """Fill mode: run a making or unit step only where it touches a missing day; reads, gates and lead lines run."""
+    if step['kind'] not in MAKE_KINDS and step['kind'] not in ('KEY',):
+        return True
+    return bool(fill_days(course, step, fill))
+
+
+def has_days(course):
+    """True when the course already holds lesson day files (courses/<course>/uNN-n/dNNN.md)."""
+    return any((ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md'))
 
 
 def usage_csv(p, header, row):
