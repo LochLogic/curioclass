@@ -58,6 +58,13 @@ LANE_PREFIX = {
     'cte': ('career-exploration-', 'career-pathways-'),
     'sel': 'social-and-emotional-learning-',
     'eld': 'english-language-development-',
+    # Lemay 2026-12-12: the core electives with no unit plans yet, one lane each (kit.py renders the core write brief)
+    'precalc': ('precalculus',),
+    'calc': ('calculus',),
+    'stats': ('statistics',),
+    'ess': ('earth-and-space-science',),
+    'envsci': ('environmental-science',),
+    'psych': ('psychology',),
 }
 GRADE_ORDER = ['K', 'k-2', '1', '2', '3', '3-5', '4', '5', '6', '6-8', '7', '8', '9', '9-12', '10', '11', '12']
 
@@ -65,6 +72,12 @@ GRADE_ORDER = ['K', 'k-2', '1', '2', '3', '3-5', '4', '5', '6', '6-8', '7', '8',
 # next job (each lane merges origin/main in after every commit) without a restart.
 NOTE_FILE = ROOT / 'scripts' / 'codex-night' / 'unit-lanes-note.md'
 READ_NOTE = " File each report with `--reader \"Codex (contributor read)\"`."
+# Lemay 2026-12-12: the writer never reads its own unit. In a lane, "File your read" is skipped and every unit goes to
+# a separate read job, so each unit gets an independent contributor read before Claude's final read.
+WRITE_NOTE = ("\n\nNote from the runner: skip the brief's \"File your read\" section. Do not read your own units as a "
+              "reader, do not write a read report and never run `stamp.py accept`: a separate reader reads every unit "
+              "you write. Run `unitplan.py check` until it passes, then commit as the brief says, without a read "
+              "report or stamp.")
 
 
 def ladders():
@@ -420,7 +433,7 @@ class Lane:
         if code:
             raise RuntimeError('kit.py brief failed: ' + out[-500:])
         note = '\n\n' + NOTE_FILE.read_text(encoding='utf-8').replace('{root}', ROOT.as_posix())
-        return out + note + (READ_NOTE if role == 'read' else '')
+        return out + note + (READ_NOTE if role == 'read' else WRITE_NOTE if role == 'write' else '')
 
     def course(self, course):
         """Work every open unit of one course; True when each is ready or left for the lead."""
