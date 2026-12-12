@@ -149,7 +149,7 @@ def test_draw():
             root = Path(d)
             lane = DrawLane(root, unit, directions_tag, exits, clear)
             with patch.multiple(cl, ROOT=root, LANES={'math': ['x']}, claimed=lambda *a: [],
-                                unpassed=lambda *a: ['no read'], keep_awake=lambda *a: None, porcelain=lambda: []):
+                                unpassed=lambda *a: ['no read'], keep_awake=lambda *a: None, porcelain=lambda: [], core_units_held=lambda c: (1, 1)):
                 lane.run()
             return lane.events
 
