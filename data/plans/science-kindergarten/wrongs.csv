@@ -303,3 +303,15 @@ s01-E5,Marks a start from closeness alone on a clear pass with a gap.,,,D,attrib
 s01-E6,Erases a try solely because it differs from the guess.,,,E,"count one discard once, never a correction to match observation"
 s01-E6,Keeps only the predicted try because the other one must be wrong.,,,E,rejects evidence to save the guess
 s01-E2b,It must be faster. Throw away that same one.,,,E,rejects an observed tie because of a guess
+s01-P1-4,It starts all by itself,,,C,Leaves out contact at the start of this roll.
+s01-P1-1,Shows the ball starting all by itself.,,,C,Omits the starting touch. Confirm by pointing before labeling an unclear drawing.
+s01-P2-4,Use a bigger ball too,,,A,Changes the object as well as push strength.
+s01-P2-1,Uses a different ball to show a harder push.,,,A,Changes the test object.
+s01-P2-2,Puts a distant stop at the tape because that is farther.,,,G,Confuses distance from the start with the starting point.
+s01-P2-3,Puts the boat with the truck because a nearby hand has already pushed it.,,,D,Treats a gap as contact.
+s01-P3-4,It stayed still because pulls can never move boxes,,,B,Denies a start under a pull despite seeing one.
+s01-P3-1,Shows no movement despite a visible start because pulls cannot move it.,,,B,Rules out a start under a pull.
+s01-P3-3,Keeps different blocks because a hard push needs a larger one.,,,A,Changes two things at once.
+s01-P4-4,We need a different ball for the other way,,,F,Changes the object to test direction.
+s01-P4-1,Uses a new ball to get the second direction.,,,F,Treats a change of ball as necessary for a turn.
+s01-P4-3,Hands stay still despite observed starts because pulling cannot move things.,,,B,Rules out motion from a pull.
