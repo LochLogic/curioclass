@@ -7,11 +7,11 @@ version: draft, not yet taught
 credit: All ours.
 teacher_note: Teacher reads feedback aloud. Keep first marks visible. Teacher dates: initial ______ feedback ______ revision ______ judgment ______
 ---
-# Feedback and revision
+# My changes
 
 Name: __________________
 
-| Teacher feedback | My changed picture |
+| What to try | My changed picture |
 |---|---|
 | <br><br><br><br><br><br><br><br><br><br><br><br> | <br><br><br><br><br><br><br><br><br><br><br><br> |
 
