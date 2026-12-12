@@ -2155,3 +2155,5 @@ s04-A83-F1,Links a false five-equation and identifies only the arriving five as 
 s04-K68-left,Counts the two on the strip as the ones left on the mat,,,E,Use the letter only for the observed action or explanation.
 s04-K69-all,Reports only the three arrivals as the whole,,,B,Use the letter only for the observed action or explanation.
 s04-P69-tray,Adds two to the starting five instead of moving two away,,,C,Use the letter only for the observed action or explanation.
+s04-P73-talk,Chooses the moved square as the group that stayed.,,,E,Follow the mat edge to find the group that stayed.
+s04-P76-talk,Brings two more in for the removal.,,,C,Slide two original squares off the mat along the arrow.

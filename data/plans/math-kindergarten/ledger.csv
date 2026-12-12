@@ -568,13 +568,13 @@ math-kindergarten,u04-3,72,term,keep track,review of math-kindergarten u01-1 day
 math-kindergarten,u04-3,72,term,counter,review of math-kindergarten u01-1 day 3,written,
 math-kindergarten,u04-3,72,term,group,review of math-kindergarten u01-2 day 6,written,
 math-kindergarten,u04-3,72,term,10-frame,review of math-kindergarten u02-3 day 26,written,
-math-kindergarten,u04-3,,term,numeral,"review of math-kindergarten u02-4 [numeral]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.",planned,
+math-kindergarten,u04-3,72,term,numeral,"review of math-kindergarten u02-4 [numeral]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u02-4 day 30",written,
 math-kindergarten,u04-3,72,term,mark,review of math-kindergarten u01-2 day 6,written,
 math-kindergarten,u04-3,72,routine,Partner turns,review of math-kindergarten u01-1 day 1,written,
 math-kindergarten,u04-3,72,routine,Return and repair,review of math-kindergarten u01-1 day 2,written,
 math-kindergarten,u04-3,72,routine,Counting centers,review of math-kindergarten u01-1 day 1,written,
 math-kindergarten,u04-3,72,routine,Paper count-dot record,review of math-kindergarten u01-1 day 1,written,
-math-kindergarten,u04-3,,model,Counted-uncounted boundary,"review of math-kindergarten u01-4 [Counted-uncounted boundary]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.",planned,
+math-kindergarten,u04-3,72,model,Counted-uncounted boundary,"review of math-kindergarten u01-4 [Counted-uncounted boundary]; planned only; demonstrate intended review afresh, never claim completed teaching. See authored section directions and Shape reservations.; review of math-kindergarten u01-4 day 12",written,
 math-kindergarten,u04-3,72,model,Five occupied cells and five-and-some on joined 5-frames,review of math-kindergarten u02-3 day 26,written,
 math-kindergarten,u04-4,77,term,total,review of math-kindergarten u02-1 day 19,written,
 math-kindergarten,u04-4,77,term,altogether,review of math-kindergarten u04-1 day 64,written,
@@ -4716,8 +4716,8 @@ math-kindergarten,u04-1,,term,zero,"review of math-kindergarten u02-4 day 30 [ze
 math-kindergarten,u04-1,,term,one more,"review of math-kindergarten u02-5 day 36 [one more]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
 math-kindergarten,u04-2,,term,zero,"review of math-kindergarten u02-4 day 30 [zero]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
 math-kindergarten,u04-2,68,term,one more,"review of math-kindergarten u02-5 day 36 [one more]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.; review of math-kindergarten u02-5 day 36",written,no
-math-kindergarten,u04-3,,term,zero,"review of math-kindergarten u02-4 day 30 [zero]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
-math-kindergarten,u04-3,,term,one more,"review of math-kindergarten u02-5 day 36 [one more]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
+math-kindergarten,u04-3,72,term,zero,"review of math-kindergarten u02-4 day 30 [zero]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.; review of math-kindergarten u02-4 day 30",written,no
+math-kindergarten,u04-3,73,term,one more,"review of math-kindergarten u02-5 day 36 [one more]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.; review of math-kindergarten u02-5 day 36",written,no
 math-kindergarten,u04-4,,term,zero,"review of math-kindergarten u02-4 day 30 [zero]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
 math-kindergarten,u04-4,,term,one more,"review of math-kindergarten u02-5 day 36 [one more]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.",planned,no
 math-kindergarten,u04-5,86,term,zero,"review of math-kindergarten u02-4 day 30 [zero]; written source row verified 2026-11-25. Review only, not a new vocabulary lesson.; review of math-kindergarten u02-4 day 30; empty tray and numeral connection.",written,no
@@ -4744,10 +4744,10 @@ math-kindergarten,u04-1,65,case,D65 fresh square-orientation feedback transfer,"
 math-kindergarten,u04-2,70,case,"E70 Rin six puppets with two joining, complete retelling before solving","Reserved exit s04-X70. Retain six first, two joining and the whole-question in order; eight is not an additional exit demand. Never practice a full unseen retelling or this case.; Independent reminders and story question. No solution requested.",written,
 math-kindergarten,u04-2,71,case,"E71 Rin nine trucks, six parked inside and three outside",Reserved exit s04-X71. Tell the story back using pieces; trace the remaining three outside. E marks the moved six as remaining; C joins six. Independent coordinated retelling reserved.; Trace the move once and retell with pieces. Keep the location question.,written,
 math-kindergarten,u04-3,,case,"E72 Rin ten puzzle pieces with three put away, seven remain","Superseded quantities in this label. Current s04-X72 has eight puzzle pieces, two put away and six remaining. C joins to ten; E marks the removed two. Practice supplied partial corrections.",planned,
-math-kindergarten,u04-3,,case,"E73 Rin seven shell pictures joined by one, eight in whole","Reserved exit s04-X73, independent model explanation. G leaves seven unchanged. Paper model from all; oral component only for six heard.",planned,
-math-kindergarten,u04-3,,case,"E74 Rin six ducks, two leave pond, four remain","Reserved exit s04-X74, complete-model recognition plus positive starting/moved quantity marks. C picks arrival, E confuses four moved/two remaining. No choice-only action credit.",planned,
-math-kindergarten,u04-3,,case,"E75 Rin ten shelf blocks, six moved, four remain","Reserved exit s04-X75, full marks on empty scene. E labels moved six as remaining. Practice restores a missing mark in supplied work.",planned,
-math-kindergarten,u04-3,,case,"E76 Rin ribbon stories: three joined by seven, ten with seven removed","Reserved exit s04-X76, independent comparison of opposite actions, results ten and three. C joins in removal to seventeen. Paper action arrows from all, oral comparison from six.",planned,
+math-kindergarten,u04-3,73,case,"E73 Rin seven shell pictures joined by one, eight in whole","Reserved exit s04-X73, independent model explanation. G leaves seven unchanged. Paper model from all; oral component only for six heard.; Reserved for day 73 only. Paper evidence and one spoken prompt. No rehearsal.",written,
+math-kindergarten,u04-3,74,case,"E74 Rin six ducks, two leave pond, four remain","Reserved exit s04-X74, complete-model recognition plus positive starting/moved quantity marks. C picks arrival, E confuses four moved/two remaining. No choice-only action credit.; Reserved for day 74 only. Paper evidence and one spoken prompt. No rehearsal.",written,
+math-kindergarten,u04-3,75,case,"E75 Rin ten shelf blocks, six moved, four remain","Reserved exit s04-X75, full marks on empty scene. E labels moved six as remaining. Practice restores a missing mark in supplied work.; Reserved for day 75 only. Paper evidence and one spoken prompt. No rehearsal.",written,
+math-kindergarten,u04-3,76,case,"E76 Rin ribbon stories: three joined by seven, ten with seven removed","Reserved exit s04-X76, independent comparison of opposite actions, results ten and three. C joins in removal to seventeen. Paper action arrows from all, oral comparison from six.; Reserved for day 76 only. Paper evidence and one spoken prompt. No rehearsal.",written,
 math-kindergarten,u04-4,,case,E79 nine fans partitioned seven and two for total-left equation,"Reserved exit s04-X79, recognition among three equal-total object mats. Positive part marks required. D rejects total-left, B treats only second two as whole.",planned,
 math-kindergarten,u04-5,,case,E82 expression nine minus five becomes one-actor story,"Reserved exit s04-X82. One actor, nine initially, five moved away, question about the remaining group. Four if solved; no second solution ask. C tells a joining story.",planned,
 math-kindergarten,u05-1,,term,part,Current section oral vocabulary: one group within the whole. Define with gestures and pieces before use; children say or point while using it. No independent reading.,planned,yes
@@ -5604,7 +5604,7 @@ math-kindergarten,u03-4,,term,make a shape,Day 57. Form a closed outside with th
 math-kindergarten,u03-5,61,case,Five-edge scrap with a repeated start tick,"Invented for practice. Day 61 P repair. Remove the repeated tick to leave five tracked edges. No target array or E60 case.; Invented repair for P. Two ticks on the first edge. Erase one to leave five, one per edge.",written,
 math-kindergarten,u04-1,64,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.,written,
 math-kindergarten,u04-2,68,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.; review of math-kindergarten u03-1 day 45,written,
-math-kindergarten,u04-3,,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.,planned,
+math-kindergarten,u04-3,72,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.; review of math-kindergarten u03-1 day 45,written,
 math-kindergarten,u04-4,,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.,planned,
 math-kindergarten,u04-5,,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Every child marks the slip. Record words only for children heard.,planned,
 math-kindergarten,u04-1,64,routine,Feedback revision before closing component records,review of math-kindergarten u03-5 day 62 [Feedback revision before closing component records]. Keep original and dated correction apart.,written,
@@ -5624,8 +5624,8 @@ math-kindergarten,u04-2,68,term,how many are left,Day 68. Count only what stays 
 math-kindergarten,u04-2,69,term,how many in all,"Day 69. Count both groups as one whole. Use objects and say the words before children use them.; Count both groups together, keeping the starting square.",written,yes
 math-kindergarten,u04-1,64,case,D64 eight on a frame and seven squares spread,Unscored retrieval. Eight with numeral 8 and seven before and after spreading.,written,
 math-kindergarten,u04-1,65,case,D65 six squares on a fresh mat,Diagnostic retry only. Six visits and six marks before and after moving.,written,
-math-kindergarten,u04-3,,case,E72 eight puzzle pieces with two put away,Reserved s04-X72. Six remain on the tray. Use these quantities in place of the superseded case label.,planned,
-math-kindergarten,u04-3,,case,D74 two and two in rows and in a cluster,Follow the incoming pair in both supplied views. Four in each. Change a single action cue to test the reading.,planned,
+math-kindergarten,u04-3,72,case,E72 eight puzzle pieces with two put away,Reserved s04-X72. Six remain on the tray. Use these quantities in place of the superseded case label.; Reserved for day 72 only. Paper evidence and one spoken prompt. No rehearsal.,written,
+math-kindergarten,u04-3,74,case,D74 two and two in rows and in a cluster,Follow the incoming pair in both supplied views. Four in each. Change a single action cue to test the reading.; Two pairs make four in either layout. Trace the incoming pair in each view.,written,
 math-kindergarten,u04-4,,case,D80 total-left four from one and three,Repair only. Match each side of 4 = 1 + 3 with paper squares.,planned,
 math-kindergarten,u04-5,,case,D82 nine squares with none or one arriving,"Rehearsal retry. Complete a supplied nine-square record, still nine or ten respectively.",planned,
 math-kindergarten,u05-1,,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45 [Separate paper and heard-language evidence]. Record each paper and six named same-ask turns separately. No inferred speech.,planned,
@@ -5850,3 +5850,9 @@ math-kindergarten,u04-2,71,term,mark,review of math-kindergarten u01-2 day 6,wri
 math-kindergarten,u04-2,71,term,group,review of math-kindergarten u01-2 day 6,written,no
 math-kindergarten,u04-2,71,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45,written,
 math-kindergarten,u04-2,71,term,add,review of math-kindergarten u04-1 day 64,written,no
+math-kindergarten,u04-3,73,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45,written,
+math-kindergarten,u04-3,74,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45,written,
+math-kindergarten,u04-3,74,term,one more,review of math-kindergarten u02-5 day 36,written,no
+math-kindergarten,u04-3,75,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45,written,
+math-kindergarten,u04-3,76,routine,Separate paper and heard-language evidence,review of math-kindergarten u03-1 day 45,written,
+math-kindergarten,u04-3,76,term,10-frame,review of math-kindergarten u02-3 day 26,written,no
