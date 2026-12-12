@@ -111,6 +111,7 @@ DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-st
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
                'TEXT2', 'CONTINUITY-READ', 'CONTINUITY-FIX'}
 KIND_WORDS = CODEX_KINDS | {'LEAD', 'RETOOL'}   # ONLY words that are job kinds, not course names
+MUST_WRITE = {'SEC', 'DATA', 'DAY', 'TEXT'}   # a job of these kinds that changes no file did not do its job (Dec 12)
 MAKE_KINDS = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2', 'CONTINUITY-FIX'}
 GATED_AFTER = {'SEC', 'PLAN-FIX', 'DATA', 'DAY', 'CHECKS', 'CLEANUP', 'TEXT', 'TEXT2'}
 SHARED_OK = {'data/plans/defects.csv', 'data/plans/reads.csv'}
@@ -169,6 +170,10 @@ Note from the runner for Codex: the key-read brief was written for a reader with
 "open a file with the Read tool" means printing that one file whole with `Get-Content -Raw -LiteralPath <path>`, one
 file per command. That counts as the Read tool and is allowed. Listing, searching or filtering (ls, dir, Select-String,
 grep, cat with wildcards) stays forbidden, as the brief says. The brief's other rules hold."""
+DAY_NOTE = """
+
+Note from the runner (it wins over the job above): skip any "Step 0b" key-read check. Keys come after days (kit 18):
+a unit's key read runs after its last day job, so write the days now without checking keyread.py status."""
 NO_BROWSER = """
 
 Note from the runner: do not launch Chrome, chrome-headless-shell, Playwright or any other browser yourself. In this
@@ -702,7 +707,7 @@ class Lane:
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
-                text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else '')
+                text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
@@ -760,8 +765,8 @@ class Lane:
                     grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
                                   result, ', %d new gate lines left' % newn if newn else ''), before)
-                if not sha and kind in MAKE_KINDS and result == 'ok' and STOPPED.search(job['last']) \
-                        and job['thread']:
+                if not sha and kind in MAKE_KINDS and result == 'ok' and job['thread'] and \
+                        (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.log('%s: no files changed and the job says it stopped; handing it back once' % key)
                     job['resume']('Your job changed no files and your last message says you stopped. If the stop came '
                                   'from the environment (a gate or check crashing, a missing module, a wrong Python), '
@@ -774,7 +779,7 @@ class Lane:
                         newn = len(new) if code == 1 else 0
                     sha = self.commit(course, '%s %s %s (job %s, after hand-back)' % (kind.lower(), course,
                                       step['detail'], step['num']), before)
-                if not sha and kind in MAKE_KINDS and result == 'ok' and STOPPED.search(job['last']):
+                if not sha and kind in MAKE_KINDS and result == 'ok' and (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.usage_row(step, 'stopped', t0, job, newn)
                     self.log('done %s %s %s: stopped, nothing written; not marked done' % (course, step['num'], kind))
                     self.wait_for_lead(key + ':stopped', '%s changed no files and stopped: %s\nFix the cause, then '
