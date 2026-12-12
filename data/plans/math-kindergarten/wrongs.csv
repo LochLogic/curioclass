@@ -29,42 +29,42 @@ s01-X4,One car unmarked and uncounted.,,,A,"Observed omission, one car receives 
 s01-X4,First car visited twice.,,,B,"Observed repeat, one car receives two counts."
 s01-W5,One piece counted twice.,,,B,Revisits an object.
 s01-H5,No choice yet.,,,x,Offer handling time and point to familiar materials.
-s01-K5-1,Says a total without indicating pieces.,,,x,The total supplies no observable pairing evidence.
+s01-K5-1,Says a total without indicating pieces.,,,G,The total alone gives no way to track the pieces.
 s01-P5-1,One piece omitted.,,,A,One object has no counting word.
 s01-P5-2,Leaves the puppet's missed block untouched.,,,A,The supplied omission remains; observe the untouched block rather than diagnose from a final total.
 s01-F5,Last square remains untouched.,,,A,An object is still omitted.
-s01-X5,Marks the heap tray.,,,x,A hidden leaf edge makes tracking difficult; selection alone cannot diagnose error A.
-s01-X5,Marks the overlapping tray.,,,x,"Leaves overlap within compartments, making a skip or repeat easier; selection alone cannot diagnose error B."
+s01-X5,Marks the heap tray.,,,F,The heap hides parts of leaves. A choice alone cannot show which leaves the child counted.
+s01-X5,Marks the overlapping tray.,,,F,Both pairs have hidden edges. Record the layout choice without inferring an actual miscount.
 s01-W6,Last square untouched,,,A,An object receives no word.
 s01-K6,Skips a square while checking,,,A,"Observe the skipped action, not just a wrong total."
 s01-F6,Stops at four with one square untouched,,,A,One member omitted.
 s01-P6,A block not dotted,,,A,One object omitted.
 s01-P6,A block revisited with another word,,,B,One object counted again.
-s01-Q6,Only names a color,,,x,Does not show the quantity noticed.
+s01-Q6,Omits a piece when indicating the group.,,,A,Record an omission only when observed.
 s01-N6,"One, two, five, three",,,C,Words out of standard order.
 s01-X6,Touches only two of four leaves and selects that card,,,A,Observed omission; an unexplained wrong selection is error x.
 s01-X6,Touches one leaf twice and selects its card,,,B,Observed repeat.
-s01-X6,Other unexplained wrong selection,,,x,Selection alone cannot identify a counting action.
+s01-X6,Says one and two in one continuous touch on the single leaf and picks that card.,,,D,"Two words occur on one touch, unlike two distinct visits."
 s01-W7,Touches one block twice,,,B,Repeated object observed.
 s01-K7,Omits a block in the indicated group,,,A,Group boundary includes all five blocks.
 s01-F7,Revisits first square after the fifth,,,B,Object receives another counting word.
 s01-P7,One found object left out of drawing,,,A,An object has no representation.
 s01-P7,One object recorded twice,,,B,Repeat only when observed.
-s01-Q7,Only repeats a total without showing any action,,,x,Insufficient evidence of the checking method.
-s01-N7,"One, two, five",,,C,Standard sequence not followed.
+s01-Q7,Only repeats a total without showing any action,,,G,The total does not tell how the group was checked.
+s01-N7,"Six, eight, nine, ten.",,,C,A number name is missing from the continuation.
 s01-X7,Selects three scraps from the five-scrap tray,,,A,Two members of the whole tray are omitted.
 s01-X7,Counts the one brush three times and rings its tray,,,B,Repeated object observed.
-s01-X7,Other unexplained wrong selection,,,x,No counting action can be inferred.
+s01-X7,Says three words on one unmoving brush touch and rings that tray.,,,D,No second or third object accompanied the later words.
 s01-W8,One block untouched,,,A,Omitted object.
 s01-K8,One square left without a partner,,,A,A member was omitted from the pairing.
 s01-F8,"One, two, five, three, four",,,C,"Five separate touches, but words out of order."
 s01-P8,A square has no strip or link,,,A,One member omitted.
 s01-P8,One strip used as partner for two squares,,,B,The same member is used twice.
-s01-Q8,Only cites the color,,,x,No quantity correspondence shown.
-s01-N8,Skips a counting word,,,C,Standard sequence interrupted.
+s01-Q8,Says the groups match just because their pieces are the same color.,,,E,Looks take the place of a one-to-one check.
+s01-N8,"Four, five, seven.",,,C,A number name is missing from the continuation.
 s01-X8,Touches each of two buttons twice and chooses that group,,,B,Observed repeat.
 s01-X8,Skips four of eight buttons and chooses that group,,,A,Observed omission.
-s01-X8,Other unexplained wrong line,,,x,Selection does not diagnose a counting action.
+s01-X8,"Touches two buttons once each, says one, four and chooses that pair.",,,C,A jump in the number sequence led to a match by the last word.
 s01-W9,One strip serves two squares,,,B,A member used twice.
 s01-K9,One block lacks a mark,,,A,One object omitted from the record.
 s01-F9,"Says one, two on the first unmoving touch",,,D,Second word has no separate action.
@@ -74,17 +74,17 @@ s01-Q9,Points to a different block without following the link,,,x,No corresponde
 s01-N9,"One, two, five, three",,,C,Number names out of order.
 s01-X9,One shell without a mark,,,A,Omitted source member.
 s01-X9,Records the same shell twice,,,B,Repeated source member.
-s01-X9,Other unexplained extra or missing marks,,,x,Attach a specific letter only when the action is observed.
+s01-X9,Stops after marking only the two upper shells and skips the lower one.,,,A,Record a missed shell only if the route was seen.
 s01-W10,A link's block omitted,,,A,A member is not reached.
 s01-K10,One place left empty while a square remains,,,A,Place omitted from the pairing.
 s01-F10,Leaves the fifth square untouched,,,A,The missed object remains omitted.
 s01-P10,A place has no partner,,,A,Omitted place.
 s01-P10,One square used for two places,,,B,Same piece reused.
 s01-Q10,Points to largest piece as proof all are supplied,,,E,Appearance replaces checking the actual pairs.
-s01-N10,"One, two, five, three",,,C,Number words out of order.
+s01-N10,"Eight, ten.",,,C,A number name is missing from the continuation.
 s01-X10,Marks every hat supplied because cups look like many,,,E,Appearance overrides one-to-one matching.
 s01-X10,Reuses one cup for another hat,,,B,Repeated piece.
-s01-X10,Other unexplained incomplete response,,,x,Do not infer a specific counting error.
+s01-X10,"Uses two cups, overlooks the third and flags two hats.",,,A,One available object received no match.
 s01-W11,Points only to an empty place,,,A,No piece paired with that place.
 s01-K11,Places a second square at an occupied place,,,B,Place revisited as if new.
 s01-F11,Revisits first square and says six,,,B,Same member counted again.
@@ -95,14 +95,14 @@ s01-Q11,Only cites a big piece,,,E,Appearance replaces place-by-place matching.
 s01-N11,Skips a counting word,,,C,Standard order not followed.
 s01-X11,Takes all eight because the pile looks sufficient,,,E,Appearance replaces choosing one per place.
 s01-X11,Supplies one plate twice and leaves another empty,,,B,A plate was revisited.
-s01-X11,Other unexplained incorrect selection,,,x,A wrong quantity alone cannot diagnose the action.
-s01-W12,Leaves one place unchecked.,,,x,This matching retrieval does not ask for number words; do not infer a counting error.
-s01-W12,Checks an already checked pair again.,,,x,This matching retrieval does not ask for number words; do not infer a counting error.
+s01-X11,"Skips a plate, giving one napkin to each of the other three.",,,A,One place received no visit.
+s01-W12,Leaves one place unchecked.,,,A,One place gets no check. Record only a visible skip.
+s01-W12,Checks an already checked pair again.,,,B,Count a repeat only if the child treats the same pair as a new one.
 s01-N12,"One, two, five, three.",,,C,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-K12,Two words during one move.,,,D,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-F12,Leaves the last square untouched.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P12,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P12,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-P12,One moved square is missing from the record.,,,A,Compare the drawing with the pieces used.
+s01-P12,Records one moved square twice.,,,B,A second representation of the same piece is a repeat.
 s01-X12,Skips a spoon and stops at six.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-X12,Says two words during one spoon touch.,,,D,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-W13,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
@@ -111,8 +111,8 @@ s01-N13,"One, two, five, three.",,,C,Assign this letter only when the action is 
 s01-K13,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-K13,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-F13,Lifts a cover to count the same square again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P13,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P13,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-P13,One covered or moved square is missing from the record.,,,A,Compare the drawing with the pieces used.
+s01-P13,Records one covered or moved square twice.,,,B,A second representation of the same piece is a repeat.
 s01-X13,Leaves one crayon uncounted.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-X13,Takes a crayon from the done pile and counts it again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-W14,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
@@ -122,33 +122,33 @@ s01-K14,One object receives no action.,,,A,Assign this letter only when the acti
 s01-K14,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-Q14,No response after the count.,,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-F14,"One, two, five, three, four on five distinct moves.",,,C,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P14,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P14,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-P14,One square with a tick is missing from the record.,,,A,Compare the drawing with the pieces used.
+s01-P14,Records one square with a tick twice.,,,B,A second representation of the same piece is a repeat.
 s01-X14,Skips a cork and stops at seven.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-X14,Revisits a cork and stops at nine.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-N15,"One, two, five, three.",,,C,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-K15,Says five but leaves the omitted square untouched.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-Q15,"Only says five, with no corrected action.",,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P15,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P15,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-Q15,"Only says five, with no corrected action.",,,G,The total alone gives no way to track the pieces.
+s01-P15,Leaves the last square out of the route.,,,A,The supplied route is still incomplete.
+s01-P15,Counts the fourth square again when extending the route.,,,B,The same square is counted a second time.
 s01-X15,Explanation route leaves an acorn out.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-X15,Explanation route returns to an already counted acorn.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-X15,"Only says eight, without explaining tracking.",,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-X15,Counts a marked acorn a second time on the route.,,,B,Use only for a second counted visit. A path may cross itself without repeating an acorn.
+s01-X15,"Only says eight, without explaining tracking.",,,G,A total alone gives no information about the way visits were tracked.
 s01-A1a,"One kite untouched, stops at five.",,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-A1a,"Says one, two during one kite touch.",,,D,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-A1b,Skips one boat and stops at eight.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-A1b,Revisits one boat and stops at ten.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-A1b,"Touches nine boats once, saying one through eight then ten.",,,C,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-A1b,Says two words during one touch.,,,D,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-A1c,"I said nine, with no tracking action.",,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-A1c,"I said nine, with no tracking action.",,,G,Only a total is given. Look for a description or demonstration of tracking.
 s01-W16,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-W16,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-N16,"One, two, five, three.",,,C,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-K16,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-K16,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-Q16,Points to an unrelated square.,,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P16,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P16,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-P16,One linked square is missing from the record.,,,A,Compare the drawing with the pieces used.
+s01-P16,Records one linked square twice.,,,B,A second representation of the same piece is a repeat.
 s01-X16,Leaves one animal unrepresented.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-X16,Records one animal a second time.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-W17,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
@@ -158,8 +158,8 @@ s01-K17,One object receives no action.,,,A,Assign this letter only when the acti
 s01-K17,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-Q17,Assumes the visible front always shows every piece.,,,x,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-F17,Revisits the first piece after counting five.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P17,One object receives no action.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
-s01-P17,An object is counted again.,,,B,Assign this letter only when the action is observed; a total alone does not diagnose it.
+s01-P17,One sculpture piece is missing from the record.,,,A,Compare the drawing with the pieces used.
+s01-P17,Records one sculpture piece twice.,,,B,A second representation of the same piece is a repeat.
 s01-X17,Leaves one piece unused while counting.,,,A,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-X17,Says two words while adding one piece.,,,D,Assign this letter only when the action is observed; a total alone does not diagnose it.
 s01-Q14-10,No amount connected to the count.,,,x,"Descriptive response only, not cardinality evidence."
@@ -1839,7 +1839,7 @@ sC-P160-1,Uses one mark for ten.,,,P,"Anticipated action; classify from observed
 sC-F160-1,Keeps five total marks for fourteen.,,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
 sC-X160,"Draws one mark, saying it stands for ten.",,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
 s03-X60,Selects the five-sided outline.,,,x,Unclassified mismatch. Trace each boundary once on a fresh practice hexagon before retrying a different partial record.
-s01-A1c,"I counted that boat again to keep track, with an observed revisit.",,,B,"Explanation agrees with an observed repeated visit, not merely an unexplained final total."
+s01-A1c,"Says only ""ten"" after an extra visit, with no indication of how visits were tracked.",,,G,Record a repeat on the count only. A final number alone supplies no tracking method.
 s02-P31,3 after correctly counting four.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
 s02-P32,3 after correctly counting eight.,,,M,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
 s02-P33,Four marks after an observed omission.,,,K,"One letter only, from observed action or heard words. Record help; a numeral reversal alone is formation feedback."
