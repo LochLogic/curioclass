@@ -1,0 +1,11 @@
+item_id,shown,compute,value,error,note
+s01-X1,It’s bumpy.,,,A,Describes the surface without asking anything.
+s01-X2,Seeds are falling out.,,,A,Reports the event without asking about it.
+s01-X3,It has lines.,,,A,Names a feature without supplying a question.
+s01-X4,Only the ramp.,,,C,"Shows where it rolled, without the obstacle."
+s01-E1,"Ask, share, find, reflect.",,,B,Shares before consulting the page.
+s01-E1,"Ask, find, reflect, share.",,,E,Reverses the last two moves.
+s01-E2,"I wonder, the mitten is red.",,,A,The opening words introduce only a description.
+s01-E3,A color swatch labeled ball color.,,,C,No cause for stopping.
+s01-E3,A tray labeled tray.,,,C,Locates the bean without showing anything inside.
+s01-P6-1,That’s nice.,,,D,Gives a reaction alone.

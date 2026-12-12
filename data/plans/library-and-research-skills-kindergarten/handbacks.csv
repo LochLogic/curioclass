@@ -1,0 +1,9 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,5,A,Hear roster 1 to 6 privately on day 1. All 30 get feedback and another turn on the scoop on day 2.
+2,3,s01-X2,Warm-up,5,A,Hear 7 to 12 privately on day 2. Return to all 30 with the ribbon on day 3.
+3,4,s01-X3,Warm-up,3,A,Hear 13 to 18 privately on day 3. Reach all 30 with the boat on day 4. Reserve two more minutes for a new try.
+4,5,s01-E3,revise,4,C,"After both private rounds, return the kept drawing with a written or picture cue to each child. Read cues, revise and collect. Keep the original mark."
+4,6,s01-X4,repair,2,C,Return all slips privately. C pairs check both views and their original source during the parallel retry.
+5,6,s01-E2,repair,1,A,All get question feedback on the flag. Retry in pairs while C checks the pictures.
+5,6,s01-E1,repair,2,,"B and E share the flag model. Return both sequence errors here, then reorder in parallel with C."
+5,6,revised drawings,Settle,3,,Return privately before the share circle. Respond to the partner’s actual work. No second score.
