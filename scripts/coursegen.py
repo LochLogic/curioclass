@@ -1,7 +1,7 @@
 """Course-run job generator (docs/COURSE-RUN.md stages 5 and 6; the kit is docs/pipeline/kit/).
 
     python -X utf8 scripts/coursegen.py <subject> <course> [<course> ...] --out <dir> [--probe] [--texts]
-                                        [--read-units N] [--day-min 4] [--day-max 6]
+                                        [--read-units N] [--day-min 8] [--day-max 12]
     python -X utf8 scripts/coursegen.py sweep <subject> <course> --out <dir> --made-at <stage> --found-at <stage>
                                         --fault "<text>" --test "<text>" [--found-in <where>] [--tool <text>]
                                         [--scope <text>] [--tag <word>]
@@ -453,8 +453,8 @@ def main():
     ap.add_argument('--probe', action='store_true', help="run the first course's unit 1 through days first")
     ap.add_argument('--texts', action='store_true', help='ELA only: add text and text2 jobs')
     ap.add_argument('--read-units', type=int, default=4, help='units per plan reader (default 4)')
-    ap.add_argument('--day-min', type=int, default=4)
-    ap.add_argument('--day-max', type=int, default=6)
+    ap.add_argument('--day-min', type=int, default=8)   # 4 until Dec 12; Lemay: bigger day batches (context is loaded once a job)
+    ap.add_argument('--day-max', type=int, default=12)  # 6 until Dec 12
     return main_gen(ap.parse_args())
 
 
