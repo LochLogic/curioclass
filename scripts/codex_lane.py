@@ -76,7 +76,8 @@ import subjects  # noqa: E402  (the chain run subjects and their ladders)
 # science and ELA climb from kindergarten, since no K-3 course of theirs has recorded key and plan passes; social
 # studies sections are green to grade 5, so its lane starts at grade 4 (days).
 LANES = {
-    'math': ['math-kindergarten', 'math-grade-1', 'math-grade-2', 'math-grade-3'],
+    'math': ['math-kindergarten'] + ['math-grade-%d' % g for g in range(1, 9)] +
+            ['algebra-i', 'geometry', 'algebra-ii', 'precalculus', 'calculus', 'statistics'],   # 4-12 added Dec 12 (Lemay)
     'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
                ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
@@ -878,7 +879,7 @@ def git(*args):
 
 def job_python():
     """The Python a Codex job runs repo scripts with. The Windows sandbox cannot read the user's AppData install, so
-    the PC sets CURIO_JOB_PYTHON to a whole copy of it under S:\ (Dec 12); else the runner's own Python."""
+    the PC sets CURIO_JOB_PYTHON to a whole copy of it on the S: drive (Dec 12); else the runner's own Python."""
     return Path(os.environ.get('CURIO_JOB_PYTHON') or sys.executable)
 
 
