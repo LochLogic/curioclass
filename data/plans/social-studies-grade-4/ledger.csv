@@ -316,7 +316,7 @@ social-studies-grade-4,u04-1,60,routine,qualified-claim reminder supplied separa
 social-studies-grade-4,u04-1,61,term,archaeology: studying the past through material evidence,new; planned draft; factual selections and source rows to check; reserved cases never teaching; New term; field method distinct from later caption,written,
 social-studies-grade-4,u04-1,61,term,journal: a record of reported events over time,"new; planned draft; factual selections and source rows to check; reserved cases never teaching; New; made-up cook entry, not held wind journal",written,
 social-studies-grade-4,u04-1,61,term,"illustration: a made picture, not necessarily an eyewitness view","new; planned draft; factual selections and source rows to check; reserved cases never teaching; New; made-up imagined wreck, no reserved image",written,
-social-studies-grade-4,u04-1,62,term,recorder and adapter: later people who preserve or summarize an earlier account,"new; planned draft; factual selections and source rows to check; reserved cases never teaching; New; source REC62 browser check, Hanover prologue opened",written,
+social-studies-grade-4,u04-1,62,term,recorder and adapter: later people who preserve or summarize an earlier account,New roles. Source IFE62 supports the account of the later recorder.,written,
 social-studies-grade-4,u04-1,62,term,internal clue: evidence within the source for an audience or purpose inference,new; planned draft; factual selections and source rows to check; reserved cases never teaching; New explicit clue reasoning; four fields themselves are review,written,
 social-studies-grade-4,u04-1,60,text,"Voyage Accounts and Living Peoples: original attributed factual cards, separate from reserved packet","new teaching texts; opened source links in plans, exact selections/rights/source rows to make; New opening summaries, Source LOC and Source TAINO opened November 23",written,
 social-studies-grade-4,u04-1,60,case,Columbus possession-claim paraphrase beside public Taíno homeland statement: hook only,new; planned draft; factual selections and source rows to check; reserved cases never teaching; New; Sources LOC and TAINO opened November 23; original factual summaries.,written,
@@ -1187,7 +1187,7 @@ social-studies-grade-4,u04-1,61,skill,explain one source contribution and limit 
 social-studies-grade-4,u04-1,61,routine,"source log: one contribution and limit, separate from the exit synthesis",review of social-studies-grade-4 u02-1 day 19; teacher feedback without a grade; checked logs returned on day 62.,written,
 social-studies-grade-4,u04-1,61,routine,question board: six rotating B turns and paper evidence for all,review of social-studies-grade-4 u04-1 day 60,written,
 social-studies-grade-4,u04-1,62,term,firsthand participant account and secondhand later explanation,review of social-studies-grade-3 u04-1 day 73,written,
-social-studies-grade-4,u04-1,62,case,"voyage prologue and later park history, separate dock notice and barrel inventory",New separated source-field tasks; later-recorder attribution flagged browser check,written,
+social-studies-grade-4,u04-1,62,case,"voyage prologue and later park history, separate dock notice and barrel inventory",Source IFE62 supports the later recorder. The notice and inventory are invented.,written,
 social-studies-grade-4,u04-1,62,case,"Ivo cook maker label and separate 1472 document versus 2026 adaptation label, invented",New separate maker/date fragments; no complete letter record practice,written,
 social-studies-grade-4,u04-1,62,skill,infer an intended audience or possible purpose from one inside clue,New explicit evidence requirement applied one field at a time,written,
 social-studies-grade-4,u04-1,62,routine,source log: one field at a time with inside clue,review of social-studies-grade-4 u02-1 day 19; teacher feedback without a grade; checked logs returned on day 63.,written,
@@ -1969,7 +1969,7 @@ social-studies-grade-4,u03-5,59,routine,Day 59 Reflection hears six fresh-respon
 social-studies-grade-4,u03-5,59,case,"R4N made-up wall-mark log, reserved caretaker importance retry","Kit 14 section refresh, 2026-11-25; section plan only; invented for practice; never modeled in response groups; Use only as an independent retry. Keep covered during practice.",written,
 social-studies-grade-4,u04-1,,model,"source-sourcing: maker, date, audience, purpose","review of social-studies-grade-3 u06-1 day 126; written target; Kit 14 review, no completed historical-letter inference in practice",planned,
 social-studies-grade-4,u04-1,,routine,"source log: maker, date, kind, format, audience, detail and reason; completed entries withdrawn on day 23",review of social-studies-grade-4 u02-1 day 19; written target; blank headings carried into voyage work,planned,
-social-studies-grade-4,u04-1,,routine,"claim sheet: claim, two sources with makers, a detail from each, a limit",review of social-studies-grade-4 u03-5 day 55; written target; supersedes older planned-only reminder,planned,
+social-studies-grade-4,u04-1,60,routine,"claim sheet: claim, two sources with makers, a detail from each, a limit",review of social-studies-grade-4 u03-5 day 55; written target; supersedes older planned-only reminder; review of social-studies-grade-4 u03-5 day 55,written,
 social-studies-grade-4,u04-1,,case,Penobscot rivers reminder with independently sourced fisheries sentence,"review of social-studies-grade-4 u03-1 (Penobscot); planned only; no completed learning claimed; teaching reminder only, never exit or check",planned,
 social-studies-grade-4,u04-1,,case,"Reserved rope letter: audience and purpose, with maker/date supplied as unscored context",Kit 14 correction to E62; two assessed parts; same made-up letter; align s04-X62-1/2 and master; no practice reuse,planned,
 social-studies-grade-4,u04-2,,term,corroboration in a child's words: two tellers who each saw it agree; a copy adds nothing,"review of social-studies-grade-3 u04-4 day 85; written target; repeat as review, no new independence model",planned,no
@@ -2455,3 +2455,19 @@ social-studies-grade-4,u03-4,53,case,Hopi present-tense time word,review of soci
 social-studies-grade-4,u03-4,54,case,made-up stepped outline caption or retained public author label,Separate priorities for one day 53 repair.,written,
 social-studies-grade-4,u03-4,54,routine,compare square and layer on two inventory labels,review of social-studies-grade-4 u03-1 day 43,written,
 social-studies-grade-4,u03-4,54,text,Cahokia chronology and park movement summaries for separate corrections,review of social-studies-grade-4 u03-4 day 53,written,
+social-studies-grade-4,u04-1,60,skill,explain why accurate evidence matters to another person,review of social-studies-grade-4 u03-1 day 42,written,
+social-studies-grade-4,u04-1,60,term,voyage: a long journey,Use the unit question to name the journeys being studied.,written,yes
+social-studies-grade-4,u04-1,60,term,homeland (the land a nation's people have known as home for a very long time),review of social-studies-grade-3 u04-1 day 72,written,no
+social-studies-grade-4,u04-1,60,case,"land-control and flag questions, museum editor and sailor choices",Invented sorting cards for a supporting question and a reader need.,written,
+social-studies-grade-4,u04-1,60,skill,recognize first meetings in places where people already lived,review of social-studies-grade-3 u05-2 day 93,written,
+social-studies-grade-4,u04-1,61,case,visitor sees residents tying boats and a researcher later compares maps,Fresh invented arrival note for a presence or firsthand retry.,written,
+social-studies-grade-4,u04-1,61,case,librarian checking a date and guide correcting a route handout,Separate made-up reader choices for repair.,written,
+social-studies-grade-4,u04-1,61,term,archaeologist: a researcher who studies the past through material evidence,review of social-studies-grade-4 u03-1 day 43,written,no
+social-studies-grade-4,u04-1,61,term,limit: what the evidence cannot show (this does not prove ___),review of social-studies-grade-4 u03-5 day 55,written,no
+social-studies-grade-4,u04-1,61,term,whetstone: a stone for sharpening tools,"Source CAMP, historical object description.",written,yes
+social-studies-grade-4,u04-1,62,case,tool care and imagined storm statements,Fresh invented records for one contribution or witness retry.,written,
+social-studies-grade-4,u04-1,62,term,inference: an explanation drawn from evidence,review of social-studies-grade-4 u03-1 day 43,written,no
+social-studies-grade-4,u04-1,62,text,Las Casas summary of the voyage journal and modern park history,"Original teaching summaries from JOURNAL, IFE62 and CORONADO.",written,
+social-studies-grade-4,u04-1,63,case,cargo counters and morning and evening watches,Separate invented oral messages for a one-field audience or purpose retry.,written,
+social-studies-grade-4,u04-1,63,case,lunch crew and table setting reminder,Made-up contrast for review of intended readers and purpose.,written,
+social-studies-grade-4,u04-1,63,routine,source log: recall the audience label and the previous clue,review of social-studies-grade-4 u02-1 day 19,written,
