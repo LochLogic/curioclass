@@ -134,3 +134,50 @@ The earlier ledger entries were checked by filtered terms, including the named s
 ### For the lower layers
 
 No day files were opened. Preserve separate first and helped responses, keep the reserved art and passages off earlier pages, and verify final makers and source details against the named references when the materials exist. No day-level finding is counted here.
+
+## Fixes applied (2026-12-11)
+
+The two reads use separate numbering. Rows in the second read are numbered here in table order. All four sections are now present. Counts include repeated findings.
+
+### First read
+
+1. Partly. Kept the frame's private day 5 and day 18 checks and every child's response. A 45-second minimum exceeds both allocations. The brief and live timing remain with the lead.
+2. Applied. Unit 1 and section 1.1 mark the first completed drawing with any help on day 4, separate day 5 changes and transfer the original count on day 6.
+3. Applied. On day 17 children fold the first sketch under before feedback. Check clear selections separately from the captioned class picture and leave both unscored.
+4. Applied. On day 6 each B child orders mixed actions and explains the prerequisite for sharing, then orders and names a fresh shuffle for the feather case.
+5. Applied. Section 3.1 labels prior work planned only. Verified the new section 2.1 ledger rows, updated the three review notes and included bin demonstrations and a quiet sort rehearsal.
+6. Applied. Days 15 and 16 each use three 90-second windows for two focus children apiece. Record the move observed and give both corrections to everyone.
+7. Applied. Day 16 includes immediate correction. Day 17 uses 90 seconds for the common return, 7½ minutes for visits and one minute for changes.
+8. Applied. The original reference supports the coat detail. Used the [diet account](https://giraffeconservation.org/facts-about-giraffe/what-do-giraffe-eat/) for fruit on days 16 and 19. Updated unit 3 and the ledger. The koala key stays unchanged.
+9. Applied. Section 1.1 routes other missing or misplaced steps to E alongside B for repair and retry. B still means sharing before finding.
+10. Applied. All pairs contribute board pictures, six questions get written words and the board travels with three question pictures for later hooks.
+11. Applied. Day 19 staggers six 15-second step choices. The circle supplies the captions or supported points. Unheard comments stay blank.
+12. Applied. Units 3 and 4 use the kindergarten scale, separate diagnostic letters and independent counts, and leave unseen turns blank pending access.
+
+### Second read
+
+1. Applied. E24 requires a match to the speaker's privately chosen detail. Show two plausible features without a pointing cue, reserve alternatives and model a clarification request on another share.
+2. Applied. Both tabs mention the shell. The [land snail entry](https://qrius.si.edu/browse/object/10010803) supports the explanation. Day 10 marks each spread before a joint choice. Day 11 keeps choices independent.
+3. Applied. Unit 1 and section 1.1 retain the day 4 observation for grouping and counts. Day 5 revisions are feedback only.
+4. Applied. Section 3.1 qualifies the day 14 handoff, cycle, source, search aloud and bin routines as planned only.
+5. Applied. Section 4.1 qualifies the opening handoff and each field 8 review as planned only while retaining the models.
+6. Applied. Units 2 to 4 identify scheduled library materials and routines as planned only. Ledger stages and conditional host links are unchanged.
+7. Applied. B pairs decide the full order before opening the feather view. The teacher observes before helping.
+8. Applied. At each day 10 caption stop verify both page markers. Record a recovered look separately and preserve the first observation.
+9. Applied. On day 17 children show the shape heard after the E16 replay. On day 19 they hear both E17 lines and amend their slips before the tortoise contrast.
+10. Applied. E22 reads the picture credit first, evenly and out of sight. This removes the last-name cue and keeps the middle picture credit for day 25.
+11. Applied. Unit 4 and section 4.1 use “A guide to growing beans” and retain the adventure contrast and new guide retry.
+12. Applied. Units 3 and 4 separate the three marks from errors and unseen turns. Only independent showings count toward independent totals.
+13. Applied. Units 1 and 2 identify the sources of the planned errors and rely on no factual claims from memory. Unit 4 records the title response D as anticipated from memory.
+14. Partly. Unit 2 and section 2.1 now read both tabs and the question to five after private classifications, with screened answers. Brief clarification and timed trials remain with the lead.
+
+### For the lead
+
+- The plan-read brief's general spoken-turn estimate conflicts with frame lines 55 to 64 and the scheduled short forms. Time days 5, 11, 18, 19, 24 and 25 with 30 places, access, marking and transitions. Confirm the short forms in the brief or return the allocations to the frame and unit planners. No change to day totals, goals, codes or the separate response days.
+- Unit 1 field 5 conflicted with the scope's day 4 mark. Corrected the unit and section to follow the scope. The other unit-stage corrections are recorded above. No remaining scope disagreement.
+- The data job still needs the source rows, including the linked shell and fruit references. The earlier browser checks remain open. No new blocked source.
+
+### Late leans
+
+- k-class-inquiry stands. Day 3 models and runs the cycle before the later ELA work.
+- k-listen-and-retell stands. The tortoise model and closed rabbit reading work without the ELA project.
