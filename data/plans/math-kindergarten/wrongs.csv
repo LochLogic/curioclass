@@ -2172,3 +2172,6 @@ s05-F3-1,A stamp is left out of both albums.,,,A,Use visible omission only. Reco
 s05-F3-2,A stamp is left out of both albums.,,,A,Use visible omission only. Record unexplained arithmetic descriptively.
 s05-F3-2,One stamp assigned to both albums.,,,F,Only when double use is evident.
 s05-K87-ways,Spreads the five squares and calls it another pair.,,,B,The two counts stayed the same. Compare counts after a transfer.
+s05-K94-mats,Leaves one square off both mats,,,A,Record only the observed action. Accept gestures or directed moves.
+s05-K95-two,Offers the same one patterned and five plain as a different answer,,,B,Record only the observed action. Accept gestures or directed moves.
+s05-K95-change,Calls a rearrangement with the same labeled counts a change of solution,,,B,Record only the observed action. Accept gestures or directed moves.
