@@ -2089,3 +2089,6 @@ s02-P19-link,Points to a different square.,,,x,Record only the action seen or wo
 s02-P21-size,Says the large blocks have more because each block is bigger.,,,N,Record only the action seen or words heard. Accept a clear gesture.
 s02-P24-link,Uses the same lower triangle twice.,,,x,Record only the action seen or words heard. Accept a clear gesture.
 s02-P24-totals,Calls eight fewer than five despite an accurate count.,,,I,Record only the action seen or words heard. Accept a clear gesture.
+s02-P25-start,Points to the last square instead of the start.,,,x,Use only observed action or words. Accept pointing or signing.
+s02-P26-spaces,Indicates all five because both strips have five spaces.,,,P,Use only observed action or words. Accept pointing or signing.
+s02-P28-left,Skips one of the three squares and reports two.,,,K,Use only observed action or words. Accept pointing or signing.
