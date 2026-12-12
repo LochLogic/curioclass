@@ -5,6 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Show six pieces on the eight-space strip. The dashed outlines are empty. Let partners try an ending, then mark the part their question concerns.
 ---
 # Practice 122
 
@@ -12,9 +13,7 @@ credit: All ours.
 
 Finish this question: How many pieces are ___.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="25" width="55" height="55" fill="white"/><rect x="80" y="25" width="55" height="55" fill="white"/><rect x="135" y="25" width="55" height="55" fill="white"/><rect x="190" y="25" width="55" height="55" fill="white"/><rect x="245" y="25" width="55" height="55" fill="#eee"/><rect x="300" y="25" width="55" height="55" fill="white"/><text x="25" y="130" font-family="sans-serif" font-size="22" fill="black" stroke="none">How many pieces are ___?</text><rect x="20" y="155" width="600" height="75" fill="white"/></g></svg>
-
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="28" width="60" height="60"/><rect x="95" y="28" width="60" height="60"/><rect x="165" y="28" width="60" height="60"/><rect x="235" y="28" width="60" height="60"/><rect x="305" y="28" width="60" height="60"/><rect x="375" y="28" width="60" height="60"/><rect x="445" y="28" width="60" height="60" stroke-dasharray="6 5"/><rect x="515" y="28" width="60" height="60" stroke-dasharray="6 5"/><rect x="20" y="120" width="600" height="100"/></g></svg>
 
 Invented for practice.
 
