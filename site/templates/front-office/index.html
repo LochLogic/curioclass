@@ -296,6 +296,15 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
 .fo-pp table.days { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 6px 0 12px; }
 .fo-pp table.days td, .fo-pp table.days th { border-bottom: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; }
 .fo-pp .doc { margin: 10px 0 18px; }
+.fo-id { display: inline-block; font: 600 11px/1 var(--sans); background: var(--paper-2); color: var(--muted); border-radius: 999px; padding: 3px 7px; margin: 0 2px; vertical-align: 1px; }
+.fo-lps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 16px 0 6px; }
+.fo-lp { background: var(--card); border: 1px solid var(--fo-rule); border-radius: 12px; padding: 12px 16px; font-size: 15px; }
+.fo-lp h4 { font: 600 13px/1.2 var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--c, var(--muted)); margin: 0 0 8px; }
+.fo-lp p:last-child { margin-bottom: 0; } .fo-lp ul { margin: 0; padding-left: 18px; } .fo-lp li { margin: 0 0 6px; }
+.fo-lp.check, .fo-lp.materials { grid-column: 1 / -1; }
+.fo-lp.out { background: transparent; border-style: dashed; color: var(--muted); }
+.fo-lp .fo-codes span { font: 600 13px/1 var(--sans); background: var(--paper-2); border-radius: 999px; padding: 6px 10px; }
+.fo-body ul { padding-left: 20px; } .fo-body li { margin: 0 0 6px; }
 .fo-reader.no-outline .fo-page { grid-template-columns: minmax(0, 1fr); }
 .fo-reader.no-outline .fo-outline, .fo-reader.no-outline .fo-otoggle { display: none; }
 .fo-skill a.std { color: var(--ink); text-decoration: none; }
@@ -744,6 +753,30 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     return h + '</div>';
   }
   function kindChip(k) { var known = ['Understanding','Fluency','Application','Check']; return k ? '<span class="fo-kind ' + (known.indexOf(k) > -1 ? 'k-' + k : 'k-other') + '">' + esc(k) + '</span>' : ''; }
+  /* "What students learn", sorted into parts at build time (front_office.learn_parts, 2026-12-12, Lemay): the main
+     part as paragraphs or a list, then how it is checked, what goes home, what it builds on, words, materials and
+     what is left out. Ids such as (SO4) or MU:Cr1.1.Ka show as small chips; a leading label is bold. */
+  var PART = { learn: 'What students learn', check: 'How it is checked', home: 'Beyond the lesson', earlier: 'Builds on earlier work',
+    words: 'Key words', materials: 'Materials and options', out: 'Not in this unit' };
+  function prose(t) {
+    var h = esc(t.charAt(0).toUpperCase() + t.slice(1)).replace(/^([A-Z][A-Za-z0-9 ,&#;()'-]{1,60}?):\s/, '<b>$1:</b> ');
+    h = h.replace(/ ?\(((?:[A-Z]{1,4}\d+[a-z]?)(?:[;,]\s*[A-Z]{1,4}\d+[a-z]?)*)\)/g, function (_, ids) { return ids.split(/[;,]\s*/).map(function (x) { return '<span class="fo-id">' + x + '</span>'; }).join(''); });
+    return h.replace(/\b([A-Z]{2,5}:[A-Za-z]{2}\d[\w.]*[A-Za-z0-9])(:?)/g, '<span class="fo-id">$1</span>');
+  }
+  function segHTML(seg) {
+    return seg.length > 1 ? '<ul>' + seg.map(function (x) { return '<li>' + prose(x) + '</li>'; }).join('') + '</ul>' : '<p>' + prose(seg[0]) + '</p>';
+  }
+  function learnHTML(u) {
+    var h = '', side = '';
+    u.lp.forEach(function (p) {
+      var k = p[0], segs = p[1];
+      if (k === 'learn') { h += '<h3>' + PART.learn + '</h3>' + segs.map(function (x) { return segHTML(x); }).join(''); return; }
+      var body = k === 'words' ? '<div class="fo-codes">' + segs.map(function (x) { return x.join('; '); }).join(', ').replace(/\.$/, '').split(/,\s*/).map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</div>'
+        : segs.map(function (x) { return segHTML(x); }).join('');
+      side += '<div class="fo-lp ' + k + '"><h4>' + PART[k] + '</h4>' + body + '</div>';
+    });
+    return h + (side ? '<div class="fo-lps">' + side + '</div>' : '');
+  }
   function unitView(s, d, c, u) {
     var h = '<div class="eyebrow">' + esc(c.t) + ' &middot; Unit ' + u.n + ' of ' + c.units.length + '</div><h2>' + esc(u.t) + '</h2>';
     if (u.q) h += '<p class="fo-q">' + esc(u.q) + '</p>';
@@ -751,7 +784,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     if (u.plan) h += '<div class="fo-reads">' + readLink(base + '/plan', 'Read the unit plan') + '</div>';
     h += '<div class="fo-stats"><div><b>' + u.days + '</b><span>days</span></div>' + (u.weeks ? '<div><b>' + u.weeks[0] + (u.weeks[1] !== u.weeks[0] ? '&ndash;' + u.weeks[1] : '') + '</b><span>weeks of the course</span></div>' : '') +
       '<div><b>' + u.sections.filter(function (x) { return /^\d/.test(x.id); }).length + '</b><span>sections</span></div></div>';
-    if (u.learn) h += '<h3>What students learn</h3><p>' + esc(u.learn) + '</p>';
+    if (u.lp && u.lp.length) h += learnHTML(u); else if (u.learn) h += '<h3>What students learn</h3><p>' + esc(u.learn) + '</p>';
     if (u.why) h += '<h3>Why this unit, here</h3><p>' + esc(u.why) + '</p>';
     if (u.std.length) h += '<h3>Standards this unit owns</h3><div class="fo-codes">' + u.std.map(function (x) { return '<a href="#standard/' + encodeURIComponent(x) + '">' + esc(x) + '</a>'; }).join('') + '</div>';
     if (u.checks.length) h += '<p><b>Course-level checks in this unit:</b> ' + u.checks.map(esc).join('; ') + '.</p>';
@@ -866,7 +899,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
             h += (i === 0 && !head ? '' : '<section class="pu">') + '<h2>' + esc(c.t) + ', unit ' + u.n + ': ' + esc(u.t) + '</h2><p class="meta">' + u.days + ' days' + (u.weeks ? ', weeks ' + u.weeks[0] + ' to ' + u.weeks[1] : '') + '</p>';
             if (p.inc.indexOf('sum') > -1) {
               if (u.q) h += '<p><i>' + esc(u.q) + '</i></p>';
-              if (u.learn) h += '<p><b>What students learn.</b> ' + esc(u.learn) + '</p>';
+              if (u.lp && u.lp.length) h += learnHTML(u); else if (u.learn) h += '<p><b>What students learn.</b> ' + esc(u.learn) + '</p>';
               if (u.std.length) h += '<p><b>Standards.</b> ' + u.std.map(esc).join(', ') + '</p>';
               var rows = []; u.sections.forEach(function (sec) { sec.days.forEach(function (x) { rows.push('<tr><td>' + x.d + '</td><td>' + esc(sec.id) + '</td><td>' + esc(x.k || '') + '</td><td>' + esc(x.g || '') + '</td></tr>'); }); });
               if (rows.length) h += '<table class="days"><tr><th>Day</th><th>Section</th><th>Kind</th><th>Goal</th></tr>' + rows.join('') + '</table>';
