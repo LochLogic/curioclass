@@ -8,626 +8,790 @@ credit: All ours.
 ---
 # Section 5.4 teacher key
 
-Teacher only. Before class keep this page private. One scale: shown, shown with help, not yet seen. Letters require observed corresponding actions.
+Teacher only. Before class keep this page private. Use shown, shown with help, not yet seen. Use a letter only for the action you see. Describe any other mismatch in words. Accept pointing, signing and directed marks. Never take silence alone as a math error.
 
-## s05-X101
+## Day 101
+
+Give the Covered tower half slip at exit. Read “Invented for practice. The tower has ten pieces altogether. Some are covered.” Read every printed label or card in order. Then use the exact question below.
+
+Ask each conference question only on this roster’s day. Record words, signs or gestures privately. Keep comments off the original until all three responses are in.
+
+### s05-X101
 
 Show ten by joining the missing pieces to these seven.
 
-Key: Three hidden pieces; seven and three make ten.
+**Key** Three hidden pieces; seven and three make ten.
 
-Look-fors: Paper shows three new missing-piece marks joined to the visible seven by a line, an enclosing mark or a continuous train, representing the complete ten. An isolated numeral or three unconnected marks do not show the requested joining. Usual communication or directed adult marks accepted; no additional oral explanation is required. Six may explain their same response. | Stimulus in exit-101.md. Eight minutes: launch 1, six concurrent paper minutes including six 45-second observations, collect 1. | Shape: Infer and justify a concealed tower part without a frame, preserving seven visible and ten altogether.
+Paper shows three new missing-piece marks joined to the visible seven by a line, an enclosing mark or a continuous train, representing the complete ten. An isolated numeral or three unconnected marks do not show the requested joining. Usual communication or directed adult marks accepted; no additional oral explanation is required. Six may explain their same response.
 
-Shown: Three missing-piece marks linked to the seven visible pieces as one whole ten. | Not yet seen: Repeats the visible seven as its partner (D).
+Stimulus in exit-101.md. Eight minutes: launch 1, six concurrent paper minutes including six 45-second observations, collect 1.
 
-Wrong D: Repeats the visible seven as partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+Shape: Infer and join a concealed tower part without a frame, preserving seven visible and ten altogether.
 
-## s05-X102
+Shown: Three missing-piece marks linked to the seven visible pieces as one whole ten.
 
-Show a ten-fruit story with a different number of peaches.
+Not yet seen: Repeats the visible seven as its partner (D).
 
-Key: Any labeled peach/plum allocation totaling ten except 2 peaches/8 plums, communicated by a complete Rin picture story or usual communication; 8 peaches/2 plums counts.
+- **D** Repeats the visible seven as partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Look-fors: All mark a complete labeled picture story with Rin as the sole actor: two fruit counts, fixed total ten, changed labeled pair. Directed adult marking and usual communication accepted. The picture communicates the mathematical story; do not infer exact unheard words. Six may tell their same response; the other twenty-four are reached through their complete paper scene and next-day written feedback. | Stimulus in exit-102.md; read category labels neutrally. Eight minutes: launch 1, concurrent paper 2, six 45-second same-ask samples 4.5, collection 0.5. | Shape: Independently create a whole fruit story with a changed labeled pair.
+### s05-F2-1
 
-Shown: Picture scene has Rin with three peach pictures and seven plum pictures, ten altogether; six may communicate the same story aloud. | Not yet seen: Repositions the same two peaches/eight plums and calls the labeled pair different.
+Frame one. Mark what this frame needs to make ten.
 
-Wrong B: Repositions two peaches/eight plums as a new pair. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+**Key** 6 added marks; 4 + 6 = 10.
 
-## s05-F1-0-1
+Given positions 1,3,7,10; preserve 4 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Mark this whole as two parts.
+Shape: Complete frame 1 from its 4 given marks.
 
-Key: Any exhaustive disjoint split of 0, sample 0 and 0.
+Shown: Keeps 4 and marks 6 open places once each.
 
-Look-fors: Total 0; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Deliberately indicate both empty parts; unexplained blank stays pending.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Not yet seen: Adds 4 because 4 were given (D).
 
-Shown: 0 and 0, all dots once. | Not yet seen: No deliberate empty-parts indication.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-## s05-F1-1-1
+### s05-F2-2
 
-Mark this whole as two parts.
+Frame two. Mark what this frame needs to make ten.
 
-Key: Any exhaustive disjoint split of 1, sample 0 and 1.
+**Key** 9 added marks; 1 + 9 = 10.
 
-Look-fors: Total 1; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Given positions 9; preserve 1 given mark, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Shown: 0 and 1, all dots once. | Not yet seen: One dot omitted.
+Shape: Complete frame 2 from its 1 given mark.
 
-## s05-F1-2-1
+Shown: Keeps 1 and marks 9 open places once each.
 
-Mark this whole as two parts.
+Not yet seen: Adds 1 because 1 were given (D).
 
-Key: Any exhaustive disjoint split of 2, sample 0 and 2.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Look-fors: Total 2; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+### s05-F2-3
 
-Shown: 0 and 2, all dots once. | Not yet seen: One dot omitted.
+Frame three. Mark what this frame needs to make ten.
 
-## s05-F1-2-2
+**Key** 3 added marks; 7 + 3 = 10.
 
-Mark a different split of this whole.
+Given positions 1,2,4,5,6,8,10; preserve 7 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Key: Any exhaustive disjoint split of 2, sample 1 and 1.
+Shape: Complete frame 3 from its 7 given marks.
 
-Look-fors: Total 2; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Shown: Keeps 7 and marks 3 open places once each.
 
-Shown: 1 and 1, all dots once. | Not yet seen: Same unordered pair as first panel.
+Not yet seen: Adds 7 because 7 were given (D).
 
-## s05-F1-3-1
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Mark this whole as two parts.
+### s05-F2-4
 
-Key: Any exhaustive disjoint split of 3, sample 0 and 3.
+Frame four. Mark what this frame needs to make ten.
 
-Look-fors: Total 3; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+**Key** 7 added marks; 3 + 7 = 10.
 
-Shown: 0 and 3, all dots once. | Not yet seen: One dot omitted.
+Given positions 2,7,9; preserve 3 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-## s05-F1-3-2
+Shape: Complete frame 4 from its 3 given marks.
 
-Mark a different split of this whole.
+Shown: Keeps 3 and marks 7 open places once each.
 
-Key: Any exhaustive disjoint split of 3, sample 1 and 2.
+Not yet seen: Adds 3 because 3 were given (D).
 
-Look-fors: Total 3; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Shown: 1 and 2, all dots once. | Not yet seen: Same unordered pair as first panel.
+### s05-F2-5
 
-## s05-F1-4-1
+Frame five. Mark what this frame needs to make ten.
 
-Mark this whole as two parts.
+**Key** 1 added marks; 9 + 1 = 10.
 
-Key: Any exhaustive disjoint split of 4, sample 1 and 3.
+Given positions 2,3,4,5,6,7,8,9,10; preserve 9 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Look-fors: Total 4; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Shape: Complete frame 5 from its 9 given marks.
 
-Shown: 1 and 3, all dots once. | Not yet seen: One dot omitted.
+Shown: Keeps 9 and marks 1 open places once each.
 
-## s05-F1-4-2
+Not yet seen: Adds 9 because 9 were given (D).
 
-Mark a different split of this whole.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Key: Any exhaustive disjoint split of 4, sample 2 and 2.
+### s05-F2-6
 
-Look-fors: Total 4; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Frame six. Mark what this frame needs to make ten.
 
-Shown: 2 and 2, all dots once. | Not yet seen: Same unordered pair as first panel.
+**Key** 8 added marks; 2 + 8 = 10.
 
-## s05-F1-5-1
+Given positions 4,8; preserve 2 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Mark this whole as two parts.
+Shape: Complete frame 6 from its 2 given marks.
 
-Key: Any exhaustive disjoint split of 5, sample 1 and 4.
+Shown: Keeps 2 and marks 8 open places once each.
 
-Look-fors: Total 5; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Not yet seen: Adds 2 because 2 were given (D).
 
-Shown: 1 and 4, all dots once. | Not yet seen: One dot omitted.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-## s05-F1-5-2
+### s05-F2-7
 
-Mark a different split of this whole.
+Frame seven. Mark what this frame needs to make ten.
 
-Key: Any exhaustive disjoint split of 5, sample 2 and 3.
+**Key** 4 added marks; 6 + 4 = 10.
 
-Look-fors: Total 5; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Given positions 1,2,3,5,6,9; preserve 6 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Shown: 2 and 3, all dots once. | Not yet seen: Same unordered pair as first panel.
+Shape: Complete frame 7 from its 6 given marks.
 
-## s05-F1-6-1
+Shown: Keeps 6 and marks 4 open places once each.
 
-Mark this whole as two parts.
+Not yet seen: Adds 6 because 6 were given (D).
 
-Key: Any exhaustive disjoint split of 6, sample 1 and 5.
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Look-fors: Total 6; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+### s05-F2-8
 
-Shown: 1 and 5, all dots once. | Not yet seen: One dot omitted.
+Frame eight. Mark what this frame needs to make ten.
 
-## s05-F1-6-2
+**Key** 2 added marks; 8 + 2 = 10.
 
-Mark a different split of this whole.
+Given positions 1,2,3,4,6,7,9,10; preserve 8 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-Key: Any exhaustive disjoint split of 6, sample 2 and 4.
+Shape: Complete frame 8 from its 8 given marks.
 
-Look-fors: Total 6; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Shown: Keeps 8 and marks 2 open places once each.
 
-Shown: 2 and 4, all dots once. | Not yet seen: Same unordered pair as first panel.
+Not yet seen: Adds 8 because 8 were given (D).
 
-## s05-F1-7-1
+- **D** Repeats the given part as its partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Mark this whole as two parts.
+### s05-F2-9
 
-Key: Any exhaustive disjoint split of 7, sample 1 and 6.
+Frame nine. Mark what this frame needs to make ten.
 
-Look-fors: Total 7; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+**Key** 5 added marks; 5 + 5 = 10.
 
-Shown: 1 and 6, all dots once. | Not yet seen: One dot omitted.
+Given positions 1,3,6,8,10; preserve 5 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Release written feedback after the turn. Revise before scoring.
 
-## s05-F1-7-2
+Shape: Complete frame 9 from its 5 given marks.
 
-Mark a different split of this whole.
+Shown: Keeps 5 and marks 5 open places once each.
 
-Key: Any exhaustive disjoint split of 7, sample 2 and 5.
+Not yet seen: Counts open places from zero and marks only four (E).
 
-Look-fors: Total 7; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+- **E** Counts five empty cells from zero and reports four. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Shown: 2 and 5, all dots once. | Not yet seen: Same unordered pair as first panel.
+### s05-C101-F1
 
-## s05-F1-8-1
+Here is your split. Tell what changes when one mark moves to the other part.
 
-Mark this whole as two parts.
+**Key** One part grows by one, the other shrinks by one; total fixed.
 
-Key: Any exhaustive disjoint split of 8, sample 1 and 7.
+Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Indicate a nonempty part. Accept a gesture moving one across with the corresponding loss, gain and same total. Give private feedback after all three asks. Revise later with arrows. Return day 102, score day 103.
 
-Look-fors: Total 8; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Shape: Explain a transfer on a retained split.
 
-Shown: 1 and 7, all dots once. | Not yet seen: One dot omitted.
+Shown: Three/five becomes four/four, still eight.
 
-## s05-F1-8-2
+Not yet seen: Calls unchanged three/five a different pair.
 
-Mark a different split of this whole.
+- **B** Calls unchanged three/five a different pair. Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
 
-Key: Any exhaustive disjoint split of 8, sample 2 and 6.
+### s05-C101-F2
 
-Look-fors: Total 8; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Here is your frame. Tell why your partner fills ten.
 
-Shown: 2 and 6, all dots once. | Not yet seen: Same unordered pair as first panel.
+**Key** Explain given and added parts with the child's retained picture and the structure of ten.
 
-## s05-F1-9-1
+Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Point to one completed frame. Accept any grouping that explains how the original and added places exhaust ten. Give private feedback after all three asks. Revise later with arrows. Return day 102, score day 103.
 
-Mark this whole as two parts.
+Shape: Explain the structure of ten from a personal frame.
 
-Key: Any exhaustive disjoint split of 9, sample 1 and 8.
+Shown: Seven were there, five and two; three places empty.
 
-Look-fors: Total 9; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Not yet seen: Repeats given seven as partner.
 
-Shown: 1 and 8, all dots once. | Not yet seen: One dot omitted.
+- **D** Repeats given seven as partner. Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
 
-## s05-F1-9-2
+### s05-C101-F3
 
-Mark a different split of this whole.
+Here are your albums. Tell how your two solutions fit Rin's stamps.
 
-Key: Any exhaustive disjoint split of 9, sample 2 and 7.
+**Key** Explains how each labeled solution accounts for the stamps. Compare with the child’s own paper. Keep any original count error on the paper alone.
 
-Look-fors: Total 9; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
+Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Use both labeled album pairs. Credit an explanation of the child’s own counts. Do not charge an earlier allocation error again. Give private feedback after all three asks. Revise later with arrows. Return day 102, score day 103.
 
-Shown: 2 and 7, all dots once. | Not yet seen: Same unordered pair as first panel.
+Shape: Explain both retained album distributions.
 
-## s05-F1-10-1
+Shown: Three/one and two/two both use four stamps.
 
-Mark this whole as two parts.
+Not yet seen: One stamp assigned to both albums.
 
-Key: Any exhaustive disjoint split of 10, sample 1 and 9.
+- **F** One stamp assigned to both albums. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Look-fors: Total 10; every dot belongs to exactly one part. Label counts with marks, numerals or dictation.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
-
-Shown: 1 and 9, all dots once. | Not yet seen: One dot omitted.
-
-## s05-F1-10-2
-
-Mark a different split of this whole.
-
-Key: Any exhaustive disjoint split of 10, sample 2 and 8.
-
-Look-fors: Total 10; every dot belongs to exactly one part. Label counts with marks, numerals or dictation. Compare to first panel, unordered reversal alone repeats a pair.  | Owner section 5.1. Retain paper, feedback after day 100, revise day 101, eligible judgment day 103. | Shape: Independently partition full-range unmarked dot strips; second copies change unordered pair.
-
-Shown: 2 and 8, all dots once. | Not yet seen: Same unordered pair as first panel.
-
-## s05-F1-equation
-
-Record one of your splits with the total first.
-
-Key: Any true matching total-left equation; sample 8 = 3 + 5.
-
-Look-fors: Use the child's own F1 split; both parts and total match. Dictation accepted. Included in twelve F1 minutes, no extra task block. Written feedback and later revision precede judgment. | Shape: Generate a total-left equation from one independently made retained split.
-
-Shown: 8 = 3 + 5 matches the retained split. | Not yet seen: Rejects a matching equation solely because total is first.
-
-## s05-F3-1
-
-Show one way Rin could put them.
-
-Key: Any labeled album allocation totaling four.
-
-Look-fors: Rin alone; four stamps, red striped-spine and blue dotted-spine album. One assignment per stamp, all four used. Swapping labeled counts counts as different. Eight minutes total for two single asks. Feedback after day 100, revision day 101, eligible judgment day 103. | Shape: Independently generate one labeled album allocation on fresh pictures.
-
-Shown: Three red/one blue. | Not yet seen: One stamp assigned to both albums.
-
-## s05-F3-2
-
-Show a different way Rin could put these four stamps.
-
-Key: Any labeled album allocation totaling four; different from the first.
-
-Look-fors: Rin alone; four stamps, red striped-spine and blue dotted-spine album. One assignment per stamp, all four used. Swapping labeled counts counts as different. Eight minutes total for two single asks. Feedback after day 100, revision day 101, eligible judgment day 103. | Shape: Independently generate one labeled album allocation on fresh pictures.
-
-Shown: Two red/two blue, after three red/one blue. | Not yet seen: Same labeled allocation repeated.
-
-## s05-F2-1
-
-Mark what this frame needs to make ten.
-
-Key: 6 added marks; 4 + 6 = 10.
-
-Look-fors: Given positions 1,3,7,10; preserve 4 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-2
-
-Mark what this frame needs to make ten.
-
-Key: 9 added marks; 1 + 9 = 10.
-
-Look-fors: Given positions 9; preserve 1 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-3
-
-Mark what this frame needs to make ten.
-
-Key: 3 added marks; 7 + 3 = 10.
-
-Look-fors: Given positions 1,2,4,5,6,8,10; preserve 7 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-4
-
-Mark what this frame needs to make ten.
-
-Key: 7 added marks; 3 + 7 = 10.
-
-Look-fors: Given positions 2,7,9; preserve 3 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-5
-
-Mark what this frame needs to make ten.
-
-Key: 1 added marks; 9 + 1 = 10.
-
-Look-fors: Given positions 2,3,4,5,6,7,8,9,10; preserve 9 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-6
-
-Mark what this frame needs to make ten.
-
-Key: 8 added marks; 2 + 8 = 10.
-
-Look-fors: Given positions 4,8; preserve 2 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-7
-
-Mark what this frame needs to make ten.
-
-Key: 4 added marks; 6 + 4 = 10.
-
-Look-fors: Given positions 1,2,3,5,6,9; preserve 6 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-8
-
-Mark what this frame needs to make ten.
-
-Key: 2 added marks; 8 + 2 = 10.
-
-Look-fors: Given positions 1,2,3,4,6,7,9,10; preserve 8 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Repeats the given part as its partner.
-
-## s05-F2-9
-
-Mark what this frame needs to make ten.
-
-Key: 5 added marks; 5 + 5 = 10.
-
-Look-fors: Given positions 1,3,6,8,10; preserve 5 given marks, fill each empty cell once. Drawing is the record. Ten independent minutes across nine rows, no concurrent conference. Feedback after day 101, revision day 102, eligible judgment day 103. | Shape: Independently complete a partly occupied frame in a nine-row mixed-order sheet.
-
-Shown: Given marks unchanged, all empty cells filled once. | Not yet seen: Counts five empty cells from zero and reports four.
-
-## s05-C101-F1
-
-Tell what changes when one mark moves to the other part.
-
-Key: One part grows by one, the other shrinks by one; total fixed.
-
-Look-fors: Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/five becomes four/four, still eight. | Not yet seen: Calls unchanged three/five a different pair.
-
-## s05-C101-F2
-
-Tell why your partner fills ten.
-
-Key: Explain given and added parts with the child's retained picture and the structure of ten.
-
-Look-fors: Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Seven were there, five and two; three places empty. | Not yet seen: Repeats given seven as partner.
-
-## s05-C101-F3
-
-Tell how your two solutions fit Rin's stamps.
-
-Key: Both distinct labeled allocations use four stamps, each assigned once.
-
-Look-fors: Assigned roster 1 to 5 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/one and two/two both use four stamps. | Not yet seen: One stamp assigned to both albums.
-
-## s05-C102-F1
-
-Tell what changes when one mark moves to the other part.
-
-Key: One part grows by one, the other shrinks by one; total fixed.
-
-Look-fors: Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/five becomes four/four, still eight. | Not yet seen: Calls unchanged three/five a different pair.
-
-## s05-C102-F2
-
-Tell why your partner fills ten.
-
-Key: Explain given and added parts with the child's retained picture and the structure of ten.
-
-Look-fors: Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Seven were there, five and two; three places empty. | Not yet seen: Repeats given seven as partner.
-
-## s05-C102-F3
-
-Tell how your two solutions fit Rin's stamps.
-
-Key: Both distinct labeled allocations use four stamps, each assigned once.
-
-Look-fors: Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/one and two/two both use four stamps. | Not yet seen: One stamp assigned to both albums.
-
-## s05-C103-F1
-
-Tell what changes when one mark moves to the other part.
-
-Key: One part grows by one, the other shrinks by one; total fixed.
-
-Look-fors: Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/five becomes four/four, still eight. | Not yet seen: Calls unchanged three/five a different pair.
-
-## s05-C103-F2
-
-Tell why your partner fills ten.
-
-Key: Explain given and added parts with the child's retained picture and the structure of ten.
-
-Look-fors: Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Seven were there, five and two; three places empty. | Not yet seen: Repeats given seven as partner.
-
-## s05-C103-F3
-
-Tell how your two solutions fit Rin's stamps.
-
-Key: Both distinct labeled allocations use four stamps, each assigned once.
-
-Look-fors: Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Use only independently made retained products, never repeat a secure conference. Record initial words/help; written feedback after class, later paper-arrow revision before judgment. First-heard day 103 stays pending through days 104/105. | Shape: Explain one independently made retained product; never rehearse evidence-product explanation.
-
-Shown: Three/one and two/two both use four stamps. | Not yet seen: One stamp assigned to both albums.
-
-## s05-A103-F1
-
-F1 record. Scored from the work you handed in. Write nothing here.
-
-Key: Retained drawings assign every dot once for totals zero through ten; totals two through ten have different unordered pairs. Zero has only zero/zero and one has only zero/one. One matching equation puts the total first. One-up/one-down explanation keeps the whole fixed.
-
-Look-fors: Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response.  | Shape: Close retained component records without a repeated complete task or interview.
-
-Shown: Eight dots split three/five and two/six, matching 8 = 3 + 5; arrows show one part grows as the other shrinks. | Not yet seen: A dot omitted (A), same unordered pair repeated for a total at least two (B), order-only equation refusal (C), or a dot assigned to both parts (F). Record each observed component separately.
-
-Wrong B: Calls unchanged three/five a different pair. Observe the matching action or explanation; never infer a letter from a wrong numeral.
-
-## s05-A103-F2
-
-F2 record. Scored from the work you handed in. Write nothing here.
-
-Key: Retained starts 1,2,3,4,5,6,7,8,9 need 9,8,7,6,5,4,3,2,1. Given marks are preserved and each empty cell filled once; the drawing records the partner. Retained explanation relates occupied and empty places to ten.
-
-Look-fors: Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response.  | Shape: Close retained component records without a repeated complete task or interview.
-
-Shown: Seven given marks preserved and three empty places filled once; explanation uses five and two given and three spaces. | Not yet seen: Repeats seven as partner (D), or labels empty places zero, one, two and reports two (E).
-
-Wrong D: Repeats given seven as partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
-
-## s05-A103-F3
-
-F3 record. Scored from the work you handed in. Write nothing here.
-
-Key: Both distinct labeled allocations use four stamps, each assigned once.
-
-Look-fors: Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response. Carry s04-A83-F1 and s04-A83-F2 joining/removal/symbol records, no recollection. | Shape: Close retained component records without a repeated complete task or interview.
-
-Shown: Three/one and two/two both use four stamps. | Not yet seen: One stamp assigned to both albums.
-
-## s05-P101
+### s05-P101
 
 Repair the claim beside this complete tower split.
 
-Key: Four and six make ten.
+**Key** Four and six make ten.
 
-Look-fors: All ten units visible, four/six split; claim 4 + 4 = 10. No covered-tower prediction. | Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+All ten units visible, four/six split; claim 4 + 4 = 10. No covered-tower prediction.
 
-Shown: Second four changed to six. | Not yet seen: Repeats given four.
+Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
 
-## s05-P102
+Shown: Second four changed to six.
+
+Not yet seen: Repeats given four.
+
+- **D** Repeats given four. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+
+### s05-G101-1
+
+Rin has two squares beside a curve. Rin brings one more. Show how many there are now.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G101-2
+
+Rin has four squares beside a curve. Rin moves one away. Show how many are left.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G101-3
+
+Rin has one squares beside a curve. Rin brings three more. Show how many there are now.
+
+**Key** 4 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 4 dots.
+
+Not yet seen: 3 dots with one remaining square visibly left out (A).
+
+- **A** 3 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G101-4
+
+Rin has five squares beside a curve. Rin moves two away. Show how many are left.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-Kcount101
+
+Make a dot for each square beside a curve.
+
+**Key** Six dots, one per square.
+
+Place six loose squares beside a curve. Use a simple outline on paper. Touch each square once, then count on together from four to six. All mark together. Record speech only when heard.
+
+Shown: Six dots for six squares.
+
+Not yet seen: Five dots with a square visibly omitted (A).
+
+- **A** One square skipped. Use only for a visible omission from the whole.
+
+### s05-Ktower101
+
+Repair the claim beside this complete tower.
+
+**Key** Four and six make ten.
+
+Supply ten-piece marked strip split four/six, all visible, with 4 + 4 = 10. Recall the frame from memory. Replace the second four with six. Supply a frame only by choice. No concealed tower prediction.
+
+Shown: Four and six make ten.
+
+Not yet seen: Repeats given four as partner.
+
+- **D** Repeats given four as partner. Note only what the child actually shows.
+
+### s05-Kclose101
+
+Point to where you would fix the partner on this sheet.
+
+**Key** Points to later revision space.
+
+Show a completed four-and-six tower with a repeated four in the old label. Indicate the original and the blank revision box. Rehearse where to record a partner correction. This is a routine only, with no math score.
+
+Shown: Points to later revision space.
+
+Not yet seen: Erases original evidence.
+
+- **Other** Erases original evidence. Note only what the child actually shows.
+
+### s05-FE101
+
+Count these places again to fix their labels.
+
+**Key** Five places numbered one through five.
+
+Supply completed five/five record with plain places labeled 0 through 4. Touch-count from one and correct labels. Fresh supplied retry on completed three/seven labels seven places 0 through 6; correct to 1 through 7. All supplied squares visible. Keep initial marks and separate retry.
+
+Shown: Five places numbered one through five.
+
+Not yet seen: Assigns zero to first counted place.
+
+- **E** Assigns zero to first counted place. Note only what the child actually shows.
+
+## Day 102
+
+Give the Fruit pictures half slip at exit. Read “Invented for practice. Rin has ten fruit pictures, two peaches and eight plums. This is Rin. An open circle means peach. A filled circle means plum.” Read every printed label or card in order. Then use the exact question below.
+
+Ask each conference question only on this roster’s day. Record words, signs or gestures privately. Keep comments off the original until all three responses are in.
+
+### s05-X102
+
+Show a ten-fruit story with a different number of peaches.
+
+**Key** Any labeled peach/plum allocation totaling ten except 2 peaches/8 plums, communicated by a complete Rin picture story or usual communication; 8 peaches/2 plums counts.
+
+All mark a complete labeled picture story with Rin as the sole actor: two fruit counts, fixed total ten, changed labeled pair. Directed adult marking and usual communication accepted. The picture communicates the mathematical story; do not infer exact unheard words. Six may tell their same response; the other twenty-four are reached through their complete paper scene and next-day written feedback.
+
+Stimulus in exit-102.md; say, "This is Rin. An open circle means peach. A filled circle means plum." Eight minutes: launch 1, concurrent paper 2, six 45-second same-ask samples 4.5, collection 0.5.
+
+Shape: Independently create a whole fruit story with a changed labeled pair.
+
+Shown: Picture scene has Rin with three peach pictures and seven plum pictures, ten altogether; six may communicate the same story aloud.
+
+Not yet seen: Repositions the same two peaches/eight plums and calls the labeled pair different.
+
+- **B** Repositions two peaches/eight plums as a new pair. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+
+### s05-C102-F1
+
+Look at these two parts. Tell what changes when one mark moves to the other part.
+
+**Key** One part grows by one, the other shrinks by one; total fixed.
+
+Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Indicate a nonempty part. Accept a gesture moving one across with the corresponding loss, gain and same total. Give private feedback after all three asks. Revise later with arrows. Return day 103 before interpretation, score after revision.
+
+Shape: Explain a transfer on a retained split.
+
+Shown: Three/five becomes four/four, still eight.
+
+Not yet seen: Calls unchanged three/five a different pair.
+
+- **B** Calls unchanged three/five a different pair. Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+
+### s05-C102-F2
+
+Look at your added marks. Tell why your partner fills ten.
+
+**Key** Explain given and added parts with the child's retained picture and the structure of ten.
+
+Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Point to one completed frame. Accept any grouping that explains how the original and added places exhaust ten. Give private feedback after all three asks. Revise later with arrows. Return day 103 before interpretation, score after revision.
+
+Shape: Explain the structure of ten from a personal frame.
+
+Shown: Seven were there, five and two; three places empty.
+
+Not yet seen: Repeats given seven as partner.
+
+- **D** Repeats given seven as partner. Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
+
+### s05-C102-F3
+
+Look at these two ways. Tell how your two solutions fit Rin's stamps.
+
+**Key** Explains how each labeled solution accounts for the stamps. Compare with the child’s own paper. Keep any original count error on the paper alone.
+
+Assigned roster 6 to 15 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Use both labeled album pairs. Credit an explanation of the child’s own counts. Do not charge an earlier allocation error again. Give private feedback after all three asks. Revise later with arrows. Return day 103 before interpretation, score after revision.
+
+Shape: Explain both retained album distributions.
+
+Shown: Three/one and two/two both use four stamps.
+
+Not yet seen: One stamp assigned to both albums.
+
+- **F** One stamp assigned to both albums. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+
+### s05-P102
 
 Repair the total in this fruit-story fragment.
 
-Key: Ten fruit pictures.
+**Key** Ten fruit pictures.
 
-Look-fors: Invented for practice: Rin sets out four apple pictures and six banana pictures; supplied total eight. One fragment correction, no complete story generation. | Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+Invented for practice: Rin sets out four apple pictures and six banana pictures; supplied total eight. One fragment correction, no complete story generation.
 
-Shown: Changes eight to ten. | Not yet seen: Counts a picture in both groups.
+Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
 
-## s05-G101-1
+Shown: Changes eight to ten.
 
-Show how many squares are here now.
+Not yet seen: Counts a picture in both groups.
 
-Key: 3 squares.
+- **F** Counts a picture in both groups. Observe the matching action or explanation; never infer a letter from a wrong numeral.
 
-Look-fors: Invented for practice: Rin starts with 2 squares and brings 1 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+### s05-G102-1
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+Rin has two squares near a zigzag. Rin brings one more. Show how many there are now.
 
-## s05-G101-2
+**Key** 3 squares.
 
-Show how many squares are here now.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
 
-Key: 3 squares.
+Shown: 3 dots.
 
-Look-fors: Invented for practice: Rin starts with 4 squares and moves 1 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Not yet seen: 2 dots with one remaining square visibly left out (A).
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
 
-## s05-G101-3
+### s05-G102-2
 
-Show how many squares are here now.
+Rin has four squares near a zigzag. Rin moves one away. Show how many are left.
 
-Key: 4 squares.
+**Key** 3 squares.
 
-Look-fors: Invented for practice: Rin starts with 1 squares and brings 3 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
 
-Shown: 4 after the action. | Not yet seen: Action does not match story.
+Shown: 3 dots.
 
-## s05-G101-4
+Not yet seen: 2 dots with one remaining square visibly left out (A).
 
-Show how many squares are here now.
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
 
-Key: 3 squares.
+### s05-G102-3
 
-Look-fors: Invented for practice: Rin starts with 5 squares and moves 2 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Rin has one squares near a zigzag. Rin brings three more. Show how many there are now.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+**Key** 4 squares.
 
-## s05-G102-1
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
 
-Show how many squares are here now.
+Shown: 4 dots.
 
-Key: 3 squares.
+Not yet seen: 3 dots with one remaining square visibly left out (A).
 
-Look-fors: Invented for practice: Rin starts with 2 squares and brings 1 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+- **A** 3 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+### s05-G102-4
 
-## s05-G102-2
+Rin has five squares near a zigzag. Rin moves two away. Show how many are left.
 
-Show how many squares are here now.
+**Key** 3 squares.
 
-Key: 3 squares.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
 
-Look-fors: Invented for practice: Rin starts with 4 squares and moves 1 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Shown: 3 dots.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+Not yet seen: 2 dots with one remaining square visibly left out (A).
 
-## s05-G102-3
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
 
-Show how many squares are here now.
+### s05-Kcount102
 
-Key: 4 squares.
+Make a dot for each square near a zigzag.
 
-Look-fors: Invented for practice: Rin starts with 1 squares and brings 3 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+**Key** Six dots, one per square.
 
-Shown: 4 after the action. | Not yet seen: Action does not match story.
+Place six loose squares near a zigzag. Use a simple outline on paper. Touch each square once, then count on together from four to six. All mark together. Record speech only when heard.
 
-## s05-G102-4
+Shown: Six dots for six squares.
 
-Show how many squares are here now.
+Not yet seen: Five dots with a square visibly omitted (A).
 
-Key: 3 squares.
+- **A** One square skipped. Use only for a visible omission from the whole.
 
-Look-fors: Invented for practice: Rin starts with 5 squares and moves 2 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+### s05-Kfruit102
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+Repair the unchanged fruit counts in this fragment.
 
-## s05-G103-1
+**Key** Five apple pictures and five banana pictures make ten.
 
-Show how many squares are here now.
+Invented for practice. Rin sets out four apple/six banana pictures. A rearranged four/six is supplied as a different labeled pair, error B. Supply next fragment with five apples and unchanged six-banana count. Transfer one picture label from banana to apple; correct six to five. Fixed ten, one actor. No whole-story generation.
 
-Key: 3 squares.
+Shown: Five apple pictures and five banana pictures make ten.
 
-Look-fors: Invented for practice: Rin starts with 2 squares and brings 1 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Not yet seen: Calls rearranged four/six a different labeled pair.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+- **B** Calls rearranged four/six a different labeled pair. Note only what the child actually shows.
 
-## s05-G103-2
+### s05-FD102
 
-Show how many squares are here now.
+Repair the partner on this three-square card.
 
-Key: 3 squares.
+**Key** Three and seven make ten.
 
-Look-fors: Invented for practice: Rin starts with 4 squares and moves 1 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Supply completed three/seven and 3 + 3 = 10. Trace seven plain squares and correct only partner claim. Fresh supplied retry uses four/six with 4 + 4 = 10, corrected to 4 + 6 = 10. Never an evidence picture. Keep initial marks and separate retry.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+Shown: Three and seven make ten.
 
-## s05-G103-3
+Not yet seen: Repeats given part as partner.
 
-Show how many squares are here now.
+- **D** Repeats given part as partner. Note only what the child actually shows.
 
-Key: 4 squares.
+### s05-FE102
 
-Look-fors: Invented for practice: Rin starts with 1 squares and brings 3 more. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+Replace the labels that start at zero.
 
-Shown: 4 after the action. | Not yet seen: Action does not match story.
+**Key** Five places numbered one through five.
 
-## s05-G103-4
+Supply completed five/five record with plain places labeled 0 through 4. Touch-count from one and correct labels. Fresh supplied retry on completed three/seven labels seven places 0 through 6; correct to 1 through 7. All supplied squares visible. Keep initial marks and separate retry.
 
-Show how many squares are here now.
+Shown: Five places numbered one through five.
 
-Key: 3 squares.
+Not yet seen: Assigns zero to first counted place.
 
-Look-fors: Invented for practice: Rin starts with 5 squares and moves 2 aside. Teacher models on day 87 before rehearsal. Partners exchange handler/checker roles, check collection, repeat in five concurrent minutes. No timer. All leave quantity marks.
+- **E** Assigns zero to first counted place. Note only what the child actually shows.
 
-Shown: 3 after the action. | Not yet seen: Action does not match story.
+### s05-FA102
 
-## Wrong beside right, supplied practice only
+Finish this second group with the piece left out.
 
-A: Six squares recorded two/three with one unused; correct two/four. Repair: Move the unused square into one part.
+**Key** Two and four use all six squares.
 
-B: Six as one/five unchanged versus changed two/four. Repair: Compare counts, then transfer one square.
+Supply six squares, two in one part, three in other, one unused. Assign unused square to second part. Fresh supplied retry has one/four and one unused; correct to one/five. Keep initial marks and separate retry.
 
-C: 6 = 2 + 4 rejected versus six built on both sides. Repair: Build both equal quantities, connect supplied equation.
+Shown: Two and four use all six squares.
 
-D: Four/four makes eight; four/six makes ten. Repair: Preserve given part, fill only empty places.
+Not yet seen: Leaves one square outside both parts.
 
-E: Five spaces numbered 0-4 reported four versus count 1-5. Repair: Touch each place while counting from one.
+- **A** Leaves one square outside both parts. Note only what the child actually shows.
 
-F: Six squares in overlapping loops counted three/four with one shared; correct disjoint three/three. Repair: Trace each square to one part; remove second assignment.
+### s05-FC102
+
+Complete the equation beside these two parts of ten.
+
+**Key** Six in 10 = 4 + 6.
+
+Supply ten opposite four/six and 10 = 4 + blank. Match equal quantities, then fill six. Fresh supplied retry uses three/seven and 10 = 3 + blank, seven. Keep initial marks and separate retry.
+
+Shown: Six in 10 = 4 + 6.
+
+Not yet seen: Rejects total-left order solely for order.
+
+- **C** Rejects total-left order solely for order. Note only what the child actually shows.
+
+### s05-FF102
+
+Fix the double mark on this group of ten.
+
+**Key** Five and five are disjoint parts of ten.
+
+Supply ten squares in overlapping loops counted five/six, one shared. Remove shared square from second assignment, not from whole. Fresh supplied retry with six squares counted three/four sharing one becomes three/three. Keep initial marks and separate retry.
+
+Shown: Five and five are disjoint parts of ten.
+
+Not yet seen: Counts one square in both parts.
+
+- **F** Counts one square in both parts. Note only what the child actually shows.
+
+## Day 103
+
+Ask each conference question only on this roster’s day. Record words, signs or gestures privately. Keep comments off the original until all three responses are in.
+
+### s05-C103-F1
+
+Use your dot picture. Tell what changes when one mark moves to the other part.
+
+**Key** One part grows by one, the other shrinks by one; total fixed.
+
+Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Indicate a nonempty part. Accept a gesture moving one across with the corresponding loss, gain and same total. Give private feedback after all three asks. Revise later with arrows. Return day 104, score day 105.
+
+Shape: Explain a transfer on a retained split.
+
+Shown: Three/five becomes four/four, still eight.
+
+Not yet seen: Calls unchanged three/five a different pair.
+
+- **B** Calls unchanged three/five a different pair. Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+
+### s05-C103-F2
+
+Use your picture of ten. Tell why your partner fills ten.
+
+**Key** Explain given and added parts with the child's retained picture and the structure of ten.
+
+Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Point to one completed frame. Accept any grouping that explains how the original and added places exhaust ten. Give private feedback after all three asks. Revise later with arrows. Return day 104, score day 105.
+
+Shape: Explain the structure of ten from a personal frame.
+
+Shown: Seven were there, five and two; three places empty.
+
+Not yet seen: Repeats given seven as partner.
+
+- **D** Repeats given seven as partner. Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
+
+### s05-C103-F3
+
+Use your stamp pictures. Tell how your two solutions fit Rin's stamps.
+
+**Key** Explains how each labeled solution accounts for the stamps. Compare with the child’s own paper. Keep any original count error on the paper alone.
+
+Assigned roster 16 to 30 only, 45 seconds per ask, three separate asks total 2.25 minutes per child. Adult records words, signs or pointing on record.md. No child writing. Use both labeled album pairs. Credit an explanation of the child’s own counts. Do not charge an earlier allocation error again. Give private feedback after all three asks. Revise later with arrows. Return day 104, score day 105.
+
+Shape: Explain both retained album distributions.
+
+Shown: Three/one and two/two both use four stamps.
+
+Not yet seen: One stamp assigned to both albums.
+
+- **F** One stamp assigned to both albums. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+
+### s05-A103-F1
+
+Split record. Scored from your dot strips. Write nothing here.
+
+**Key** Retained drawings assign every dot once for totals zero through ten; totals two through ten have different unordered pairs. Zero has only zero/zero and one has only zero/one. One matching equation puts the total first. One-up/one-down explanation keeps the whole fixed.
+
+Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response.  Score only revised components. Use day 105 for first evidence from day 103.
+
+Shape: Review retained splits, total-first equation and transfer explanation.
+
+Shown: Eight dots split three/five and two/six, matching 8 = 3 + 5; arrows show one part grows as the other shrinks.
+
+Not yet seen: A dot omitted (A), same unordered pair repeated for a total at least two (B), order-only equation refusal (C), or a dot assigned to both parts (F). Record each observed component separately.
+
+- **B** Calls unchanged three/five a different pair. Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+- **A** A dot in a retained split is left outside both parts. Use the observed action on the retained product; keep component feedback and revision dates.
+- **C** A matching retained total-left equation is refused solely for its order. Use the observed action on the retained product; keep component feedback and revision dates.
+- **F** One dot in a retained split is assigned to both parts. Use the observed action on the retained product; keep component feedback and revision dates.
+
+### s05-A103-F2
+
+Partner record. Scored from your frames. Write nothing here.
+
+**Key** Retained starts 1,2,3,4,5,6,7,8,9 need 9,8,7,6,5,4,3,2,1. Given marks are preserved and each empty cell filled once; the drawing records the partner. Retained explanation relates occupied and empty places to ten.
+
+Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response.  Score only revised components. Use day 105 for first evidence from day 103.
+
+Shape: Review all nine frames and the structure explanation.
+
+Shown: Seven given marks preserved and three empty places filled once; explanation uses five and two given and three spaces.
+
+Not yet seen: Repeats seven as partner (D), or labels empty places zero, one, two and reports two (E).
+
+- **D** Repeats given seven as partner. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+- **E** Three empty places are labeled zero, one, two and reported as two. Use the observed action on the retained product; keep component feedback and revision dates.
+
+### s05-A103-F3
+
+Story record. Scored from your albums. Write nothing here.
+
+**Key** Both distinct labeled allocations use four stamps, each assigned once. The explanation accounts for both records. Keep earlier story evidence and count each error only once.
+
+Teacher-only interpretation, no child task. F1 four/F2 three/F3 three minutes within Interpret existing products. Earlier components judged only after written feedback and later revision. First-heard day 103 evidence stays pending; days 104/105 response. Carry s04-A83-F1 and s04-A83-F2 joining/removal/symbol records, no recollection. Score only revised components. Use day 105 for first evidence from day 103.
+
+Shape: Review both album scenes and the explanation alongside prior story evidence.
+
+Shown: Three/one and two/two both use four stamps.
+
+Not yet seen: One stamp assigned to both albums.
+
+- **F** One stamp assigned to both albums. Observe the matching action or explanation; never infer a letter from a wrong numeral.
+
+### s05-G103-1
+
+Rin has two squares by a loop. Rin brings one more. Show how many there are now.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G103-2
+
+Rin has four squares by a loop. Rin moves one away. Show how many are left.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G103-3
+
+Rin has one squares by a loop. Rin brings three more. Show how many there are now.
+
+**Key** 4 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 4 dots.
+
+Not yet seen: 3 dots with one remaining square visibly left out (A).
+
+- **A** 3 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-G103-4
+
+Rin has five squares by a loop. Rin moves two away. Show how many are left.
+
+**Key** 3 squares.
+
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+
+Shown: 3 dots.
+
+Not yet seen: 2 dots with one remaining square visibly left out (A).
+
+- **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-Kcount103
+
+Make a dot for each square by a loop.
+
+**Key** Six dots, one per square.
+
+Place six loose squares by a loop. Use a simple outline on paper. Touch each square once, then count on together from four to six. All mark together. Record speech only when heard.
+
+Shown: Six dots for six squares.
+
+Not yet seen: Five dots with a square visibly omitted (A).
+
+- **A** One square skipped. Use only for a visible omission from the whole.
+
+### s05-A103-F4
+
+Symbol record. Scored from unit 4. Write nothing here.
+
+**Key** Joining 3 and 5 gives 8; removing 4 from 9 leaves 5. Both equation orders name the same quantities.
+
+Teacher-only carried record s04-A83-F1, already collected, returned and revised. Preserve component judgments and pending notes; no new task or interview. Included in the existing ten-minute interpretation slot.
+
+Shape: Close the carried representation record without another child task or interview.
+
+Shown: earlier matching quantities for 3 + 5 = 8 and 8 = 3 + 5, and 9 - 4 = 5 and 5 = 9 - 4.
+
+Not yet seen: earlier refusal of a correct total-left equation solely for its order.
+
+- **C** Earlier record rejects 8 = 3 + 5 solely because the total comes first. Carry the recorded equality-orientation gap from unit 4; no new question.
+
+## Wrong beside right for practice
+
+- **A** Six squares recorded two/three with one unused; correct two/four. A piece is missing. Touch each piece and move any unused one onto a mat.
+- **B** Six as one and five rearranged repeats the pair. Two and four is different. A pair repeats. Compare counts by label when labels matter. On plain mats compare the two counts in either order.
+- **C** 6 = 2 + 4 rejected versus six built on both sides. A child rejects a true equation because the total comes first. Build each side and match the amounts.
+- **D** Four given and four added make eight. Six added to four makes ten. Rehearse first on day 97 with three and seven. The child copies the given count as its partner. Keep the given pieces in place and count the other places. Check whether both parts really are equal.
+- **E** Three empty places numbered 0, 1, 2 are reported as two. Start at one to count three. Preview on day 98 with five places. A child numbers the first empty place zero. Touch it and say “one,” then continue.
+- **F** Six squares in overlapping loops counted three/four with one shared; correct disjoint three/three. One piece belongs to both parts. Follow it to one mat and remove the extra assignment.
+- **G** Rin brings two squares to four. A still group of two and four also totals six. Only the incoming arrow shows the arrival. A child accepts a record solely for its final total. Show where the arriving pieces started and trace their path. Keep an unexplained choice descriptive.

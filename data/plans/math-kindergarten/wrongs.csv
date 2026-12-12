@@ -909,7 +909,7 @@ s05-X94,Six assigned hats and one omitted.,,,A,Observe the matching action or ex
 s05-X94,One object assigned to both categories.,,,F,Observed double assignment.
 s05-X95,Same labeled counts redrawn as new.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-X96,Rejects A solely for total-left order.,,,C,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-X96,Traces B or C because its result is eight.,,,x,Record the action mismatch descriptively; do not infer a register letter from the final count.
+s05-X96,Traces B or C because its result is eight.,,,G,Only when the child explicitly matches by result alone. An unexplained choice stays descriptive.
 s05-X97,Adds six because six were given.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-X98,Rejects first card solely for total-left order.,,,C,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-X98,Says the given eight must also be the added part.,,,D,Observed repeated-given-part explanation; a mismatched card alone does not establish D.
@@ -917,9 +917,9 @@ s05-X99,Draws six as its own partner.,,,D,Observe the matching action or explana
 s05-X100,Labels the only empty cell zero and reports zero.,,,E,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-X101,Repeats the visible seven as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-X102,Repositions two peaches/eight plums as a new pair.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-R87-quantity,Other card marked.,,,x,Describe the mismatch; no forced register letter.
+s05-R87-quantity,Marks the second card and omits the two-square group from the total.,,,A,Record a wrong choice alone descriptively.
 s05-R87-action,Other card marked.,,,x,Describe the mismatch; no forced register letter.
-s05-F1-0-1,No deliberate empty-parts indication.,,,x,Describe the mismatch; no forced register letter.
+s05-F1-0-1,Adds a dot to the empty whole.,,,x,Record an invented dot descriptively. A blank stays pending. No B for zero or one.
 s05-F1-1-1,One dot omitted.,,,A,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-F1-1-1,One dot belongs to both parts.,,,F,"Observe double assignment, not numeral alone."
 s05-F1-2-1,One dot omitted.,,,A,Observe the matching action or explanation; never infer a letter from a wrong numeral.
@@ -970,16 +970,16 @@ s05-F2-6,Repeats the given part as its partner.,,,D,Observe the matching action 
 s05-F2-7,Repeats the given part as its partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-F2-8,Repeats the given part as its partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-F2-9,Counts five empty cells from zero and reports four.,,,E,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C101-F1,Calls unchanged three/five a different pair.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C101-F2,Repeats given seven as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
+s05-C101-F1,Calls unchanged three/five a different pair.,,,B,Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+s05-C101-F2,Repeats given seven as partner.,,,D,Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
 s05-C101-F3,One stamp assigned to both albums.,,,F,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C102-F1,Calls unchanged three/five a different pair.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C102-F2,Repeats given seven as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
+s05-C102-F1,Calls unchanged three/five a different pair.,,,B,Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+s05-C102-F2,Repeats given seven as partner.,,,D,Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
 s05-C102-F3,One stamp assigned to both albums.,,,F,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C103-F1,Calls unchanged three/five a different pair.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-C103-F2,Repeats given seven as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
+s05-C103-F1,Calls unchanged three/five a different pair.,,,B,Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
+s05-C103-F2,Repeats given seven as partner.,,,D,Only on a record starting with seven. For another start compare with the actual open places. Five and five is correct.
 s05-C103-F3,One stamp assigned to both albums.,,,F,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-A103-F1,Calls unchanged three/five a different pair.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
+s05-A103-F1,Calls unchanged three/five a different pair.,,,B,Check the child’s own counts. A swap can follow a real move. Require evidence that no move was made.
 s05-A103-F2,Repeats given seven as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-A103-F3,One stamp assigned to both albums.,,,F,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P87,One square left outside both parts.,,,A,Observe the matching action or explanation; never infer a letter from a wrong numeral.
@@ -988,171 +988,171 @@ s05-P89,One piece counted in both parts.,,,F,Observe the matching action or expl
 s05-P90,Copies unchanged one/five as new.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P91,Rejects total-left order alone.,,,C,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P92,Five after omitting a visible square.,,,A,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-P93,"Three plain, with one plain picture visibly omitted.",,,A,Cold-solved: four plain pictures remain after the supplied two striped. One omitted plain is error A; the old repeated-allocation wrong did not fit this completion item.
+s05-P93,"Three plain, with one plain picture visibly omitted.",,,A,An unmarked plain apple must be visible.
 s05-P94,Leaves the loose short block unassigned.,,,A,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P95,Same one/five called changed.,,,B,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-P96,Adds incoming marks for removal.,,,x,Describe the mismatch; no forced register letter.
-s05-P97,Says three added to three fills ten.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
+s05-P96,Adds incoming marks for removal because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
+s05-P97,Leaves the loose piece outside the frame and both parts.,,,A,The piece stays unused.
 s05-P98,Repeats given four.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P99,Repeats given three as partner.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P100,Repeats given two.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P101,Repeats given four.,,,D,Observe the matching action or explanation; never infer a letter from a wrong numeral.
 s05-P102,Counts a picture in both groups.,,,F,Observe the matching action or explanation; never infer a letter from a wrong numeral.
-s05-G87-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G87-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G87-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G87-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G88-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G88-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G88-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G88-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G89-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G89-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G89-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G89-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G90-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G90-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G90-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G90-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G91-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G91-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G91-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G91-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G92-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G92-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G92-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G92-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G93-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G93-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G93-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G93-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G94-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G94-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G94-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G94-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G95-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G95-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G95-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G95-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G96-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G96-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G96-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G96-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G97-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G97-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G97-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G97-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G98-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G98-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G98-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G98-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G99-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G99-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G99-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G99-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G100-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G100-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G100-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G100-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G101-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G101-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G101-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G101-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G102-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G102-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G102-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G102-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G103-1,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G103-2,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G103-3,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-G103-4,Action does not match story.,,,x,Describe the mismatch; no forced register letter.
-s05-K87-hook,Says a square disappears although all six remain visible.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K87-count,Five marks with one square visibly omitted.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K87-four,One piece assigned to both parts.,,,F,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K87-D82,Keeps seven after counting eight.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F87-B,Calls the unchanged one/five arrangement a different pair.,,,B,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F87-quantity,Counts only the three incoming squares as the whole.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F87-action,Marks plus for the removal action.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K88-count,Five marks with one square omitted.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F88-B,Calls rearranged three/three a new pair.,,,B,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F88-quantity,Records only one two-square group as whole.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F88-action,Marks plus for the removal.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K88-design,Counts the large square twice.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F88-A,Leaves one square outside both recorded parts.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F88-F,Leaves a square assigned to both parts.,,,F,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K89-count,Five marks with one square omitted.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F89-A,One square remains omitted from both recorded parts.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F89-F,Keeps one square assigned to both parts.,,,F,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K89-change,Claims a square vanished despite all six remaining.,,,x,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K90-count,Five marks with one square omitted.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F90-A,One piece left outside both recorded parts.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F90-F,One square remains assigned to both parts.,,,F,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-F90-B,Calls unchanged one/five a new pair.,,,B,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-K90-order,Calls four/two a different unordered pair from two/four.,,,B,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-C90-ten,Leaves an unmoved square outside both parts.,,,A,Cold-solved original supplied-record case; identify a letter only from observed action.
-s05-Kcount91,Five marks with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kequal91,Rejects 6 = 2 + 4 solely because the total comes first.,,,C,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-B91,Calls an unchanged one/five copy a different split.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-A91,Leaves one square outside both parts.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-C91,Rejects 6 = 1 + 5 solely for its order.,,,C,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount92,Five dots with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kstory92,Leaves one square outside both parts.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-C92,Rejects 6 = 1 + 5 solely for total-first order.,,,C,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-B92,Calls the unchanged one/five a different pair.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount93,Five marks with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kparts93,Calls unchanged one-striped/five-plain counts different.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-A93,Leaves one square outside both parts.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-C93,Rejects total-left equation solely for its order.,,,C,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount94,Five marks with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kblocks94,Leaves the loose block outside both parts.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
+s05-G87-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G87-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G87-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G87-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G88-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G88-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G88-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G88-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G89-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G89-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G89-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G89-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G90-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G90-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G90-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G90-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G91-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G91-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G91-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G91-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G92-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G92-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G92-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G92-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G93-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G93-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G93-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G93-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G94-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G94-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G94-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G94-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G95-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G95-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G95-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G95-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G96-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G96-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G96-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G96-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G97-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G97-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G97-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G97-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G98-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G98-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G98-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G98-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G99-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G99-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G99-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G99-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G100-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G100-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G100-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G100-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G101-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G101-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G101-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G101-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G102-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G102-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G102-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G102-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G103-1,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G103-2,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G103-3,3 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-G103-4,2 dots with one remaining square visibly left out.,,,A,Use only for a visible omission from the whole.
+s05-K87-hook,Says a square disappears although all six remain visible.,,,A,Use only for a visible omission from the whole.
+s05-K87-count,Five marks with one square visibly omitted.,,,A,Use only for a visible omission from the whole.
+s05-K87-four,One piece assigned to both parts.,,,F,Note only what the child actually shows.
+s05-K87-D82,Keeps seven by omitting one of the eight squares.,,,A,Check the omitted square directly.
+s05-F87-B,Calls the unchanged one/five arrangement a different pair.,,,B,Note only what the child actually shows.
+s05-F87-quantity,Counts only the three incoming squares as the whole.,,,A,Use only for a visible omission from the whole.
+s05-F87-action,Marks plus for the removal action.,,,x,Note only what the child actually shows.
+s05-K88-count,Five marks with one square omitted.,,,A,Use only for a visible omission from the whole.
+s05-F88-B,Calls rearranged three/three a new pair.,,,B,Note only what the child actually shows.
+s05-F88-quantity,Records only one two-square group as whole.,,,A,Use only for a visible omission from the whole.
+s05-F88-action,Marks plus for the removal.,,,x,Note only what the child actually shows.
+s05-K88-design,Puts a square in both shape groups.,,,F,One piece appears in both counts.
+s05-F88-A,Leaves one square outside both recorded parts.,,,A,Note only what the child actually shows.
+s05-F88-F,Leaves a square assigned to both parts.,,,F,Note only what the child actually shows.
+s05-K89-count,Five marks with one square omitted.,,,A,Use only for a visible omission from the whole.
+s05-F89-A,One square remains omitted from both recorded parts.,,,A,Note only what the child actually shows.
+s05-F89-F,Keeps one square assigned to both parts.,,,F,Note only what the child actually shows.
+s05-K89-change,Leaves the transferred square out of both groups and says it disappeared.,,,A,Use only for a visible omission from the whole.
+s05-K90-count,Five marks with one square omitted.,,,A,Use only for a visible omission from the whole.
+s05-F90-A,One piece left outside both recorded parts.,,,A,Note only what the child actually shows.
+s05-F90-F,One square remains assigned to both parts.,,,F,Note only what the child actually shows.
+s05-F90-B,Calls unchanged one/five a new pair.,,,B,Note only what the child actually shows.
+s05-K90-order,Calls four/two a different unordered pair from two/four.,,,B,Note only what the child actually shows.
+s05-C90-ten,Leaves an unmoved square outside both parts.,,,A,Note only what the child actually shows.
+s05-Kcount91,Five marks with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kequal91,Rejects 6 = 2 + 4 solely because the total comes first.,,,C,Note only what the child actually shows.
+s05-F-B91,Calls an unchanged one/five copy a different split.,,,B,Note only what the child actually shows.
+s05-F-A91,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-F-C91,Rejects 6 = 1 + 5 solely for its order.,,,C,Note only what the child actually shows.
+s05-Kcount92,Five dots with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kstory92,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-F-C92,Rejects 6 = 1 + 5 solely for total-first order.,,,C,Note only what the child actually shows.
+s05-F-B92,Calls the unchanged one/five a different pair.,,,B,Note only what the child actually shows.
+s05-Kcount93,Five marks with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kparts93,Calls unchanged one-striped/five-plain counts different.,,,B,Note only what the child actually shows.
+s05-F-A93,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-F-C93,Rejects total-left equation solely for its order.,,,C,Note only what the child actually shows.
+s05-Kcount94,Five marks with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kblocks94,Leaves the loose block outside both parts.,,,A,Note only what the child actually shows.
 s05-Kblocks94,"Counts one shared block in both parts, reporting three/four for six.",,,F,"Six distinct objects, seven assignments because one is counted twice. Correct to disjoint three/three."
-s05-F-B94,Calls unchanged one-striped/five-plain counts different.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-A94,Leaves one square outside both groups.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount95,Five marks with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Ktiles95,Calls unchanged one-patterned/five-plain counts a new solution.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-A95,Leaves one square outside both parts.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-F95,Counts one square in both parts.,,,F,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount96,Five marks with one square visibly skipped.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kjoin96,Draws outgoing marks for an incoming action.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kremove96,Adds an incoming square for removal.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kstatic96,Draws an arrival for a static pair of parts.,,,x,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Ksplit96,Leaves one of six squares unused.,,,A,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-B96,Calls unchanged one-patterned/five-plain counts a new solution.,,,B,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-F-C96,Rejects a true total-left equation solely for order.,,,C,Cold-solved. Assign a letter only for the corresponding observed action; other mistakes descriptive.
-s05-Kcount97,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount98,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount99,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount100,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount101,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount102,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcount103,One square skipped.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kten97,Repeats three as its partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kone97,Calls the completed whole eleven.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Ktwo97,Calls the completed whole eleven.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kfive97,Calls the completed whole eleven.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kequation98,Repeats given four as the partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kroles98,Labels given part as both given and partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kspaces98,Reports four after starting the five-place count at zero.,,,E,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kcover99,Repeats given three as its partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Krecords100,Repeats given number as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Ktower101,Repeats given four as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kclose101,Erases original evidence.,,,x,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Kfruit102,Calls rearranged four/six a different labeled pair.,,,B,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FC97,Rejects total-left order solely for order.,,,C,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FA97,Leaves one square outside both parts.,,,A,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FD98,Repeats given part as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FA98,Leaves one square outside both parts.,,,A,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FC99,Rejects total-left order solely for order.,,,C,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FD99,Repeats given part as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FD100,Repeats given part as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FE100,Assigns zero to first counted place.,,,E,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FE101,Assigns zero to first counted place.,,,E,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FD102,Repeats given part as partner.,,,D,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FE102,Assigns zero to first counted place.,,,E,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FA102,Leaves one square outside both parts.,,,A,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FC102,Rejects total-left order solely for order.,,,C,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-FF102,Counts one square in both parts.,,,F,Cold-solved. Letter requires corresponding observed action; otherwise describe the mark.
-s05-Faction97,Outgoing arrow for joining.,,,x,"Action mismatch, recorded descriptively; not a partition-register letter."
+s05-F-B94,Calls unchanged one-striped/five-plain counts different.,,,B,Note only what the child actually shows.
+s05-F-A94,Leaves one square outside both groups.,,,A,Note only what the child actually shows.
+s05-Kcount95,Five marks with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Ktiles95,Calls unchanged one-patterned/five-plain counts a new solution.,,,B,Note only what the child actually shows.
+s05-F-A95,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-F-F95,Counts one square in both parts.,,,F,Note only what the child actually shows.
+s05-Kcount96,Five marks with one square visibly skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kjoin96,Draws outgoing marks for an incoming action because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
+s05-Kremove96,Adds an incoming square for removal because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
+s05-Kstatic96,Draws an arrival for a static pair of parts because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
+s05-Ksplit96,Leaves one of six squares unused.,,,A,Note only what the child actually shows.
+s05-F-B96,Calls unchanged one-patterned/five-plain counts a new solution.,,,B,Note only what the child actually shows.
+s05-F-C96,Rejects a true total-left equation solely for order.,,,C,Note only what the child actually shows.
+s05-Kcount97,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount98,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount99,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount100,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount101,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount102,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kcount103,One square skipped.,,,A,Use only for a visible omission from the whole.
+s05-Kten97,Repeats three as its partner.,,,D,Note only what the child actually shows.
+s05-Kone97,Leaves the loose square outside both parts.,,,A,Use only for a visible omission from the whole.
+s05-Ktwo97,Leaves the loose square outside both parts.,,,A,Use only for a visible omission from the whole.
+s05-Kfive97,Leaves the loose square outside both parts.,,,A,Use only for a visible omission from the whole.
+s05-Kequation98,Repeats given four as the partner.,,,D,Note only what the child actually shows.
+s05-Kroles98,Places both labels on six and leaves the four unlabeled.,,,D,Note only what the child actually shows.
+s05-Kspaces98,Reports four after starting the five-place count at zero.,,,E,Note only what the child actually shows.
+s05-Kcover99,Repeats given three as its partner.,,,D,Note only what the child actually shows.
+s05-Krecords100,Repeats two as the partner of two.,,,D,Two and two make four. Five with five is correct.
+s05-Ktower101,Repeats given four as partner.,,,D,Note only what the child actually shows.
+s05-Kclose101,Erases original evidence.,,,x,Note only what the child actually shows.
+s05-Kfruit102,Calls rearranged four/six a different labeled pair.,,,B,Note only what the child actually shows.
+s05-FC97,Rejects total-left order solely for order.,,,C,Note only what the child actually shows.
+s05-FA97,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-FD98,Repeats given part as partner.,,,D,Note only what the child actually shows.
+s05-FA98,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-FC99,Rejects total-left order solely for order.,,,C,Note only what the child actually shows.
+s05-FD99,Repeats given part as partner.,,,D,Note only what the child actually shows.
+s05-FD100,Repeats given part as partner.,,,D,Note only what the child actually shows.
+s05-FE100,Assigns zero to first counted place.,,,E,Note only what the child actually shows.
+s05-FE101,Assigns zero to first counted place.,,,E,Note only what the child actually shows.
+s05-FD102,Repeats given part as partner.,,,D,Note only what the child actually shows.
+s05-FE102,Assigns zero to first counted place.,,,E,Note only what the child actually shows.
+s05-FA102,Leaves one square outside both parts.,,,A,Note only what the child actually shows.
+s05-FC102,Rejects total-left order solely for order.,,,C,Note only what the child actually shows.
+s05-FF102,Counts one square in both parts.,,,F,Note only what the child actually shows.
+s05-Faction97,Outgoing arrow for joining because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
 s06-X104,Twelve after visibly skipping a bell.,,,A,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X105,Sixteen after revisiting first sticker.,,,B,Use letter only when observed method supports it; otherwise descriptive note.
 s06-X106a,Seventeen after visibly omitting one leaf.,,,A,Use letter only when observed method supports it; otherwise descriptive note.
@@ -1986,7 +1986,7 @@ s05-L90-four,One piece left outside both parts.,,,A,Assign the unused piece to o
 s05-L91-nine,One piece left outside both parts.,,,A,Assign the unused piece to one part; judge initial and supported work separately.
 s05-L95-five,One piece left outside both parts.,,,A,Assign the unused piece to one part; judge initial and supported work separately.
 s05-M87-train,Three while one of the four second-part cells is visibly skipped.,,,A,"Letter requires the observed omission, not a bare count."
-s05-M92-scenes,Marks all six squares as arriving.,,,x,Describe static/arrival mismatch; do not invent a unit-register letter.
+s05-M92-scenes,Marks all six squares as arriving because the final count alone seems to fit.,,,G,Require an explicit result-only explanation. Describe a direction error alone without inferring intent.
 s05-M98-tower,Repeats four as the label for the six plain cells.,,,D,Observe the repeated-given-part action.
 s05-A103-F1,A dot in a retained split is left outside both parts.,,,A,Use the observed action on the retained product; keep component feedback and revision dates.
 s05-A103-F1,A matching retained total-left equation is refused solely for its order.,,,C,Use the observed action on the retained product; keep component feedback and revision dates.
@@ -2157,3 +2157,17 @@ s04-K69-all,Reports only the three arrivals as the whole,,,B,Use the letter only
 s04-P69-tray,Adds two to the starting five instead of moving two away,,,C,Use the letter only for the observed action or explanation.
 s04-P73-talk,Chooses the moved square as the group that stayed.,,,E,Follow the mat edge to find the group that stayed.
 s04-P76-talk,Brings two more in for the removal.,,,C,Slide two original squares off the mat along the arrow.
+s05-R87-link,Leaves the two-square group out of the whole.,,,A,Count a card mismatch only on the first choice.
+s05-R87-sign,Shows two arriving for minus.,,,x,Describe a sign reversal against the selected sign. It does not show a result-only match.
+s05-F1-2-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-3-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-4-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-5-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-6-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-7-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-8-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-9-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F1-10-2,Leaves a dot outside both parts.,,,A,Credit the distinctness of valid pairs separately.
+s05-F3-1,A stamp is left out of both albums.,,,A,Use visible omission only. Record unexplained arithmetic descriptively.
+s05-F3-2,A stamp is left out of both albums.,,,A,Use visible omission only. Record unexplained arithmetic descriptively.
+s05-F3-2,One stamp assigned to both albums.,,,F,Only when double use is evident.
