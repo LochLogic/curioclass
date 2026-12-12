@@ -10,12 +10,16 @@ credit: All ours.
 
 ## English
 
-We will name flat shapes, describe where things are, build and draw shapes, and compare length, height, weight and how much containers hold. Turning a shape does not change its name. Children use objects, pictures, gestures and spoken words; independent reading is not needed.
+A square can stand on a corner and still be a square. In class we turn shapes, build pictures and describe where each piece goes. We also compare how long, tall or heavy things are and how much they hold.
 
-If you wish, place two paper strips with their ends together. Ask which is longer. Turn one and compare again. No purchase, device or home report is needed. You may skip this activity. We keep classroom evidence and give children time to revise with help.
+Try a puzzle with two paper strips. Line up one end of each strip. Ask, “Which is longer, or are they the same?” Turn one strip around. Let your child show you how to check again. Pointing works, too.
+
+Skip the game whenever you like. There is nothing to buy or turn in.
 
 ## Español
 
-Vamos a nombrar figuras planas, describir dónde están las cosas, construir y dibujar figuras, y comparar longitud, altura, peso y cuánto cabe en recipientes. Girar una figura no cambia su nombre. Usamos objetos, dibujos, gestos y palabras; no hace falta leer de forma independiente.
+Un cuadrado sigue siendo un cuadrado aunque se apoye en una punta. En clase giramos figuras, armamos dibujos y decimos dónde va cada pieza. También comparamos el largo, la altura, el peso y cuánto cabe en distintos recipientes.
 
-Si lo desean, junten los extremos de dos tiras de papel. Pregunten cuál es más larga. Giren una y comparen otra vez. No necesitan comprar nada, usar un dispositivo ni informar sobre su hogar. Pueden omitir esta actividad. Conservamos el trabajo de clase y damos tiempo para revisarlo con ayuda.
+Prueben este juego con dos tiras de papel. Alineen un extremo de cada tira. Pregunten «¿Cuál es más larga o son iguales?». Denle media vuelta a una tira. Dejen que su hijo o hija les muestre cómo comprobarlo otra vez. También puede señalar.
+
+Pueden saltarse el juego. No hay que comprar ni entregar nada.

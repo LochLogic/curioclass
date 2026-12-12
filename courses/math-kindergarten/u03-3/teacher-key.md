@@ -26,7 +26,7 @@ Show a fair length comparison.
 
 Answer: Near ends aligned, ribbons straight without stretching; wavy-edged extends beyond straight-edged.
 
-Look for: Move actual ribbons on blank paper, trace common starts/exposed end; hear six. Edges wavy, not centerline; straighten without stretching. | Shape: Produce fair alignment of loose ribbons on blank paper; practice rigid strips with supplied baseline.
+Look for: Look for both straightened ribbons aligned at one end and the longer wavy edge marked where it extends. Either starting end works. Ignore waviness along the edge. | Shape: Produce fair alignment of loose ribbons on blank paper; practice rigid strips with supplied baseline.
 
 Samples: Shown: Near ends aligned, ribbons straight without stretching; wavy-edged extends beyond straight-edged. | Not yet seen: Straight-edged longer from unaligned endpoint. (G).
 
@@ -36,7 +36,7 @@ How do these objects compare in weight?
 
 Answer: Small star envelope heavier, large ring envelope lighter, after hefting and swapping hands.
 
-Look for: Fifteen duplicate safe sealed pairs, both partners heft/swap/mark independently; pretest star heavier, hear six. | Shape: Independent fresh heft comparison on paper; practice guided handling/correction of supplied claims on different cartons.
+Look for: Twelve pairs take separate turns concurrently. Observe the other three pairs in six private turns. Mark the heavier envelope after hefting and swapping. Score the decision separately from the observed method. | Shape: Independent fresh heft comparison on paper; practice guided handling/correction of supplied claims on different cartons.
 
 Samples: Shown: Small star envelope heavier, large ring envelope lighter, after hefting and swapping hands. | Not yet seen: Large ring envelope must be heavier because bigger. (H).
 
@@ -46,7 +46,7 @@ Which container holds more?
 
 Answer: Low wide bowl holds more; water left in bowl when tall narrow pot reaches rim.
 
-Look for: Adult pretests, fills bowl, empties pot, pours over tray, stops at rim. Class directs shared pour; all mark winner/leftover; hear six. Without real vessels leave capacity pending. | Shape: Judge actual transfer with liquid left in source; practice different supplied spare-destination-space diagram, never this direction or winner selection.
+Look for: One volunteer directs the adult pour from full bowl to empty pot over a tray. Stop at the rim. All mark remaining water in the source. Hear six. Defer without real vessels. | Shape: Judge actual transfer with liquid left in source; practice different supplied spare-destination-space diagram, never this direction or winner selection.
 
 Samples: Shown: Low wide bowl holds more; water left in bowl when tall narrow pot reaches rim. | Not yet seen: Tall pot holds more because taller. (I).
 
@@ -84,11 +84,11 @@ Samples: Shown: Eight dots, each matched to one square. | Not yet seen: No inter
 
 Count these squares by moving each one.
 
-Answer: 6 squares.
+Answer: Each of 6 squares tracked once.
 
 Look for: Review known counting with fresh 6-square group within ten, optional oral continuation toward twenty. Re-establish earlier-unit review if needed. Unscored, not final evidence.
 
-Samples: Shown: 6 squares. | Not yet seen: No interpretable response.
+Samples: Shown: Pairs each square with one count word. | Not yet seen: Counts a square twice.
 
 ## s03-P53-length, day 53
 
@@ -134,11 +134,11 @@ Samples: Shown: Books on same baseline, taller top marked. | Not yet seen: No in
 
 Fix this weight claim.
 
-Answer: Small carton heavier by heft, larger lighter.
+Answer: The larger practice carton feels heavier in the first pair. Size alone does not settle the claim.
 
-Look for: Guided handling and supplied wrong claim; duplicate practice cartons, not exit envelopes or final tubs. Unscored practice stays with child unless feedback needed.
+Look for: Use the pretested large heavier carton for the first trial. Check by hefting and swapping hands. Contrast the matching-weight practice pair in the next trial. Never substitute the reserved envelopes.
 
-Samples: Shown: Small carton heavier by heft, larger lighter. | Not yet seen: No interpretable response.
+Samples: Shown: Checks by hefting before marking the larger carton. | Not yet seen: Assumes the large one must be heavier (H).
 
 ## s03-P55-capacity, day 55
 
@@ -274,11 +274,11 @@ Samples: Shown: Both rigid strips have the same length after aligning to the giv
 
 Fix this same-weight claim.
 
-Answer: The two matching practice cartons feel about the same weight after hefting and swapping hands.
+Answer: These two different-sized practice cartons feel about the same after swapping hands.
 
-Look for: Teacher supplies claim: These cartons feel very different. Use a second safe pretested pair of matching practice cartons. Guide each handling step, compare both hands, correct claim. About the same is not exact measured equality. Practice stays in the folder.
+Look for: Use a different pair, pretested for an about-equal result. Check the supplied claim that the larger one must feel heavier. Accept equivalent words or marks.
 
-Samples: Shown: The two matching practice cartons feel about the same weight after hefting and swapping hands. | Not yet seen: Repeats very different without handling.
+Samples: Shown: Compares in both hands and marks about the same. | Not yet seen: Decides from size (H).
 
 ## s03-F56-M, day 56
 
@@ -292,441 +292,460 @@ Samples: Shown: Both rigid practice strips have the same length after turning an
 
 ## s03-F1-53-1, day 53
 
-Where is this object?
+Display group G, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-53-2, day 53
 
-Where is this object?
+Display group G, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-53-3, day 53
 
-Where is this object?
+Display group G, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-53-4, day 53
 
-Where is this object?
+Display group G, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-53-5, day 53
 
-Where is this object?
+Display group G, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-53-6, day 53
 
-Where is this object?
+Display group G, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F1-54-1, day 54
 
-Where is this object?
+Display group H, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-54-2, day 54
 
-Where is this object?
+Display group H, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-54-3, day 54
 
-Where is this object?
+Display group H, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-54-4, day 54
 
-Where is this object?
+Display group H, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-54-5, day 54
 
-Where is this object?
+Display group H, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-54-6, day 54
 
-Where is this object?
+Display group H, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F1-55-1, day 55
 
-Where is this object?
+Display group I, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-55-2, day 55
 
-Where is this object?
+Display group I, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-55-3, day 55
 
-Where is this object?
+Display group I, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-55-4, day 55
 
-Where is this object?
+Display group I, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-55-5, day 55
 
-Where is this object?
+Display group I, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-55-6, day 55
 
-Where is this object?
+Display group I, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F1-56-1, day 56
 
-Where is this object?
+Display group J, clock and tray. “Tell where this shape is using its shape name.”
 
-Answer: Above the rectangular tray.
+Answer: The circle is above the tray.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the clock relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the clock and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 1 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: above the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The circle is above the tray. | Not yet seen: The clock is below the tray (J).
 
 ## s03-F1-56-2, day 56
 
-Where is this object?
+Display group J, tile and tray. “Tell where this shape is using its shape name.”
 
-Answer: Below the rectangular tray.
+Answer: The square is below the tray.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the tile relative to the tray on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the tile and tray. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 2 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: below the rectangular tray, with target located. | Not yet seen: reverses the indicated relationship (J).
+Samples: Shown: The square is below the tray. | Not yet seen: The tile is above the tray (J).
 
 ## s03-F1-56-3, day 56
 
-Where is this object?
+Display group J, left card pair. “Tell where this shape is using its shape name.”
 
-Answer: Beside the hexagonal card.
+Answer: The triangle is beside the hexagon.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the left triangle relative to the hexagon on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 3 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: beside the hexagonal card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is beside the hexagon. | Not yet seen: Names only the reference card.
 
 ## s03-F1-56-4, day 56
 
-Where is this object?
+Display group J, right card pair. “Tell where this shape is using its shape name.”
 
-Answer: Next to the circular card.
+Answer: The triangle is next to the circle.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the right triangle relative to the circle on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right card and its neighbor. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 4 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: next to the circular card, with target located. | Not yet seen: reverses the indicated relationship; retain the observed description without forcing a letter.
+Samples: Shown: The triangle is next to the circle. | Not yet seen: Only points to the reference.
 
 ## s03-F1-56-5, day 56
 
-Where is this object?
+Display group J, left box. “Tell where this shape is using its shape name.”
 
-Answer: In front of the box.
+Answer: The square is in front of the box.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the square card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the left box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 5 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: in front of the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The square is in front of the box. | Not yet seen: The card is behind the box (A).
 
 ## s03-F1-56-6, day 56
 
-Where is this object?
+Display group J, right box. “Tell where this shape is using its shape name.”
 
-Answer: Behind the box.
+Answer: The circle is behind the box.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Indicate only the circle card relative to the box on the covered assessment display. Child marks that target and gives one response; no extra question. F1 cell order: above, below, beside, next to, in front of, behind. Collect once per child in cells 1 to 180 across days 47 to 56, eighteen cells a day: 13.5 heard minutes plus 1.5 setup. Keep each component separately. | Shape: Describe one indicated relationship on the reserved classroom display; teaching follows movement commands with different objects.
+Look for: Uncover only the right box and card. Point to the reference, then the target. Allow 45 seconds. Record the marked target, its name and its position separately. Accept equivalent wording, including beside or next to for either adjacent pair. Keep actual language. | Shape: Describe relation 6 on the fixed classroom display using a shape name. Practice follows movement directions with other objects.
 
-Samples: Shown: behind the box, with target located. | Not yet seen: reverses the indicated relationship (A).
+Samples: Shown: The circle is behind the box. | Not yet seen: The card is in front of the box (A).
 
 ## s03-F2-53-1, day 53
 
-What kind of shape is this pair?
+Naming group D, first panel. “What kind of shape is this pair?”
 
 Answer: Circle.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved circle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two circles of different sizes. Practice checks supplied single labels.
 
-Samples: Shown: circle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are circles. | Not yet seen: Ovals.
 
 ## s03-F2-53-2, day 53
 
-What kind of shape is this pair?
+Naming group D, second panel. “What kind of shape is this pair?”
 
 Answer: Triangle.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved triangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two triangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: triangle, with corresponding boundaries marked. | Not yet seen: rejects the thin triangle (C).
+Samples: Shown: Both are triangles. | Not yet seen: Rejects the narrow triangle (C).
 
 ## s03-F2-53-3, day 53
 
-What kind of shape is this pair?
+Naming group D, third panel. “What kind of shape is this pair?”
 
 Answer: Square.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved square size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. Rectangle is also true. Leave the specific square name unheard if only the broader name is given. | Shape: Name two squares of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: square, with corresponding boundaries marked. | Not yet seen: rejects the turned square (B).
+Samples: Shown: Both are squares. | Not yet seen: Rejects the turned square (B).
 
 ## s03-F2-53-4, day 53
 
-What kind of shape is this pair?
+Naming group D, fourth panel. “What kind of shape is this pair?”
 
 Answer: Rectangle.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved rectangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two rectangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: rectangle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are rectangles. | Not yet seen: Calls both squares despite unequal adjacent sides (O).
 
 ## s03-F2-53-5, day 53
 
-What kind of shape is this pair?
+Naming group D, last panel. “What kind of shape is this pair?”
 
 Answer: Hexagon.
 
-Look for: Collection day 53; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved hexagon size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two hexagons of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: hexagon, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are hexagons. | Not yet seen: Calls both five-sided.
 
 ## s03-F2-54-1, day 54
 
-What kind of shape is this pair?
+Naming group E, first panel. “What kind of shape is this pair?”
 
 Answer: Circle.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved circle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two circles of different sizes. Practice checks supplied single labels.
 
-Samples: Shown: circle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are circles. | Not yet seen: Ovals.
 
 ## s03-F2-54-2, day 54
 
-What kind of shape is this pair?
+Naming group E, second panel. “What kind of shape is this pair?”
 
 Answer: Triangle.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved triangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two triangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: triangle, with corresponding boundaries marked. | Not yet seen: rejects the thin triangle (C).
+Samples: Shown: Both are triangles. | Not yet seen: Rejects the narrow triangle (C).
 
 ## s03-F2-54-3, day 54
 
-What kind of shape is this pair?
+Naming group E, third panel. “What kind of shape is this pair?”
 
 Answer: Square.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved square size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. Rectangle is also true. Leave the specific square name unheard if only the broader name is given. | Shape: Name two squares of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: square, with corresponding boundaries marked. | Not yet seen: rejects the turned square (B).
+Samples: Shown: Both are squares. | Not yet seen: Rejects the turned square (B).
 
 ## s03-F2-54-4, day 54
 
-What kind of shape is this pair?
+Naming group E, fourth panel. “What kind of shape is this pair?”
 
 Answer: Rectangle.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved rectangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two rectangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: rectangle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are rectangles. | Not yet seen: Calls both squares despite unequal adjacent sides (O).
 
 ## s03-F2-54-5, day 54
 
-What kind of shape is this pair?
+Naming group E, last panel. “What kind of shape is this pair?”
 
 Answer: Hexagon.
 
-Look for: Collection day 54; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved hexagon size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two hexagons of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: hexagon, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are hexagons. | Not yet seen: Calls both five-sided.
 
 ## s03-F2-55-1, day 55
 
-What kind of shape is this pair?
+Naming group F, first panel. “What kind of shape is this pair?”
 
 Answer: Circle.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved circle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two circles of different sizes. Practice checks supplied single labels.
 
-Samples: Shown: circle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are circles. | Not yet seen: Ovals.
 
 ## s03-F2-55-2, day 55
 
-What kind of shape is this pair?
+Naming group F, second panel. “What kind of shape is this pair?”
 
 Answer: Triangle.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved triangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two triangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: triangle, with corresponding boundaries marked. | Not yet seen: rejects the thin triangle (C).
+Samples: Shown: Both are triangles. | Not yet seen: Rejects the narrow triangle (C).
 
 ## s03-F2-55-3, day 55
 
-What kind of shape is this pair?
+Naming group F, third panel. “What kind of shape is this pair?”
 
 Answer: Square.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved square size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. Rectangle is also true. Leave the specific square name unheard if only the broader name is given. | Shape: Name two squares of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: square, with corresponding boundaries marked. | Not yet seen: rejects the turned square (B).
+Samples: Shown: Both are squares. | Not yet seen: Rejects the turned square (B).
 
 ## s03-F2-55-4, day 55
 
-What kind of shape is this pair?
+Naming group F, fourth panel. “What kind of shape is this pair?”
 
 Answer: Rectangle.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved rectangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two rectangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: rectangle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are rectangles. | Not yet seen: Calls both squares despite unequal adjacent sides (O).
 
 ## s03-F2-55-5, day 55
 
-What kind of shape is this pair?
+Naming group F, last panel. “What kind of shape is this pair?”
 
 Answer: Hexagon.
 
-Look for: Collection day 55; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved hexagon size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two hexagons of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: hexagon, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are hexagons. | Not yet seen: Calls both five-sided.
 
 ## s03-F2-56-1, day 56
 
-What kind of shape is this pair?
+Naming group G, first panel. “What kind of shape is this pair?”
 
 Answer: Circle.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved circle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two circles of different sizes. Practice checks supplied single labels.
 
-Samples: Shown: circle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are circles. | Not yet seen: Ovals.
 
 ## s03-F2-56-2, day 56
 
-What kind of shape is this pair?
+Naming group G, second panel. “What kind of shape is this pair?”
 
 Answer: Triangle.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved triangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two triangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: triangle, with corresponding boundaries marked. | Not yet seen: rejects the thin triangle (C).
+Samples: Shown: Both are triangles. | Not yet seen: Rejects the narrow triangle (C).
 
 ## s03-F2-56-3, day 56
 
-What kind of shape is this pair?
+Naming group G, third panel. “What kind of shape is this pair?”
 
 Answer: Square.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved square size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. Rectangle is also true. Leave the specific square name unheard if only the broader name is given. | Shape: Name two squares of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: square, with corresponding boundaries marked. | Not yet seen: rejects the turned square (B).
+Samples: Shown: Both are squares. | Not yet seen: Rejects the turned square (B).
 
 ## s03-F2-56-4, day 56
 
-What kind of shape is this pair?
+Naming group G, fourth panel. “What kind of shape is this pair?”
 
 Answer: Rectangle.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved rectangle size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two rectangles of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: rectangle, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are rectangles. | Not yet seen: Calls both squares despite unequal adjacent sides (O).
 
 ## s03-F2-56-5, day 56
 
-What kind of shape is this pair?
+Naming group G, last panel. “What kind of shape is this pair?”
 
 Answer: Hexagon.
 
-Look for: Collection day 56; use only this day's assigned roster cells, never repeat a secure response. Show only the reserved hexagon size/turn pair. One class-name ask; child marks features on both pictures. Collect F2 cells 1 to 150 child first, class second. Days 50 to 56 hear twenty cells in sixteen minutes; day 57 hears last ten in eight minutes. No paper-only inference of an unheard name. Keep unseen pairs covered. | Shape: One class name for two unfamiliar size/turn variants, not supplied-label correction.
+Look for: Allow 45 seconds for one name while the child indicates both boundaries. Accept the class name once for both. Record each variant separately if the child distinguishes them. | Shape: Name two hexagons of different sizes and turns. Practice checks supplied single labels.
 
-Samples: Shown: hexagon, with corresponding boundaries marked. | Not yet seen: gives another shape name; retain words without a forced letter.
+Samples: Shown: Both are hexagons. | Not yet seen: Calls both five-sided.
 
+## s03-R53-review, day 53
+
+Which strips belong with this short one?
+
+Answer: The two loose short strips.
+
+Look for: Show the warm-up from practice-53.md on the board or copy it by hand. Put out two short and three long paper strips in mixed order. Show a separate short sample. Use one simultaneous 45-second review in the warm-up. Accept pointing or moving pieces. Leave unobserved responses open. No prior error is scored again.
+
+Samples: Shown: The two loose short strips. | Not yet seen: Selects a long strip because it is nearer.
+
+## s03-R55-review, day 55
+
+Do your dots match the squares one for one?
+
+Answer: With eight dots, yes. With any different count, no. Accept the correct comparison of the actual sets.
+
+Look for: Show the warm-up from practice-55.md on the board or copy it by hand. Show the eight paper squares beside the dot record the child just made. Use one simultaneous 45-second review in the warm-up. Accept pointing or moving pieces. Leave unobserved responses open. No prior error is scored again.
+
+Samples: Shown: With eight dots, yes. With any different count, no. Accept the correct comparison of the actual sets. | Not yet seen: Reports a match while a dot or square has no partner.

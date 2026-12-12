@@ -1,12 +1,17 @@
 ---
-piece: blank
+piece: check
+check: practice
+room: line
 course: math-kindergarten
 unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the warm-up side as a board model. Read the question aloud. Put the child’s own dot record beside the eight squares. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.
 ---
-# Day 55 practice
+# Day 55
+
+## Student
 
 <div style="font-size:18pt">
 
@@ -25,3 +30,15 @@ Finish this water picture.
 Invented for practice.
 
 </div>
+
+<h2 style="break-before:page">Warm-up</h2>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="100%" role="img"><g stroke="black" stroke-width="3" fill="none"><rect x="50" y="44" width="27" height="27"/><rect x="108" y="44" width="27" height="27"/><rect x="166" y="44" width="27" height="27"/><rect x="224" y="44" width="27" height="27"/><rect x="50" y="112" width="27" height="27"/><rect x="108" y="112" width="27" height="27"/><rect x="166" y="112" width="27" height="27"/><rect x="224" y="112" width="27" height="27"/><path d="M312,12 V180" stroke-dasharray="5 6"/><rect x="342" y="28" width="268" height="134" stroke-dasharray="6 6"/></g></svg>
+
+## Items
+
+[[s03-R55-review]]
+
+## Teacher
+
+Use the warm-up side as a board model. Read the question aloud. Put the child’s own dot record beside the eight squares. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.

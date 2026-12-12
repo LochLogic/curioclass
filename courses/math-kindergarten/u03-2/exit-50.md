@@ -6,14 +6,15 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Read the question aloud. Give this marking cue for the same answer. Mark the boundary as you name it.
 ---
-# Day 50
+# Day 50 picture
 
 <div style="font-size:18pt">
 
 What is this shape called?
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(14 165.0 124.0)"><polygon points="55,148 275,148 129.8,100" /></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><g transform="rotate(-31 165.0 124.0)"><polygon points="55,150 295,150 87,95" /></g></g></svg>
 
 
 Invented for practice.

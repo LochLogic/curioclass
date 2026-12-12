@@ -532,8 +532,8 @@ s03-X59,Overlap instead of edge contact.,,,K,"Assign only from observed action o
 s03-X61,Gaps in fill.,,,E,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-X61,Overlaps in fill.,,,K,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-X62,Rejects turned square as square.,,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
-s03-F1-paper,Hidden circle marked in front.,,,A,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
-s03-F1-paper,Lower tile marked above tray.,,,J,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
+s03-F1-paper,Hidden circle marked in front.,,,A,Only from an explicit indication. A missing mark or a line alone cannot establish the reason.
+s03-F1-paper,Lower tile marked above tray.,,,J,Only from an explicit indication. A missing mark or a line alone cannot establish the reason.
 s03-F5-paper,Only big.,,,F,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F5-paper,Only color.,,,L,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F5-talk-58,Only big.,,,F,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
@@ -556,8 +556,8 @@ s03-F5-talk-62,Only big.,,,F,"Assign only from observed action or heard statemen
 s03-F5-talk-62,Only color.,,,L,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F6-weight-62,Larger tub must be heavier.,,,H,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F6-capacity-62,Tall cup holds more because taller.,,,I,Chooses tallest from height without choosing and directing a fair real transfer; I. Either valid source direction is accepted.
-s03-F2-paper,Turned square rejected.,,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
-s03-F2-paper,Thin triangle rejected.,,,C,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
+s03-F2-paper,Turned square rejected.,,,B,Only from an explicit indication. A missing mark or a line alone cannot establish the reason.
+s03-F2-paper,Thin triangle rejected.,,,C,Only from an explicit indication. A missing mark or a line alone cannot establish the reason.
 s03-F3-build,Open model called complete.,,,D,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F3-build,Nonsquare rhombus substituted.,,,N,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F3-draw,Open drawing called complete.,,,D,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
@@ -567,7 +567,7 @@ s03-F6-equal,Turning made longer.,,,M,"Assign only from observed action or heard
 s03-F6-equal,Uses unaligned far ends.,,,G,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F4-fill,Gap.,,,E,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F4-fill,Overlap.,,,K,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
-s03-F4-seam,Traces overlap instead of shared edge.,,,K,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
+s03-F4-seam,Marks a strip of overlap as a single shared edge despite a clear meeting line.,,,K,"Use K once only. Judge the trace against the actual join. If no join exists, leave tracing unseen."
 s03-A63-F1,Behind reversed.,,,A,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-A63-F1,Above/below reversed.,,,J,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-A63-F2,Turned square rejected.,,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
@@ -586,7 +586,7 @@ s03-F46-A,Reverses in front of and behind.,,,A,"Assign only from observed action
 s03-F47-D,Open boundary treated as closed.,,,D,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F48-B,Rejects turned square as square.,,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F49-B,Rejects turned square as square.,,,B,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
-s03-F50-C,Rejects narrow triangle as triangle.,,,C,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
+s03-F50-C,Leaves the broad triangle mislabeled.,,,x,Record the label without inferring a reason.
 s03-F51-C,Rejects narrow triangle as triangle.,,,C,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F52-G,Judges from unaligned far endpoints.,,,G,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
 s03-F53-D,Open boundary treated as closed.,,,D,"Assign only from observed action or heard statement showing this idea, never an unheard reason or wrong mark alone."
@@ -649,10 +649,10 @@ s03-P50-circle,Keeps the oval labeled circle.,,,x,"Assign only from observed act
 s03-K51-names,Calls shorter strip longer from displaced endpoints.,,,G,"Assign only from observed action or heard explanation, never infer unheard reasoning."
 s03-P51-corners,Calls the slanted equal-sided tile square because its sides are equal.,,,N,"Assign only from observed action or heard explanation, never infer unheard reasoning."
 s03-P52-frame,Calls a frame with an open join complete.,,,D,"Assign only from observed action or heard explanation, never infer unheard reasoning."
-s03-F52-name,Leaves rectangle label crossed out without interpretable reason.,,,x,"Assign only from observed action or heard explanation, never infer unheard reasoning."
+s03-F52-name,Calls the broad rectangle square despite unequal adjacent sides.,,,O,"Assign only from observed action or heard explanation, never infer unheard reasoning."
 s03-P53-attribute-hold,Points only to the outside color.,,,L,Interpret from observed action or heard words; unscored practice stays in the folder.
 s03-P54-equal,Turning made one longer.,,,M,Interpret from observed action or heard words; unscored practice stays in the folder.
-s03-P55-same,Repeats very different without handling.,,,x,Interpret from observed action or heard words; unscored practice stays in the folder.
+s03-P55-same,Larger carton must be heavier.,,,H,Interpret from observed action or heard words; unscored practice stays in the folder.
 s03-F56-M,Turning changes length.,,,M,Interpret from observed action or heard words; unscored practice stays in the folder.
 s03-W53,No interpretable response.,,,x,Any other wrong response; no forced diagnostic letter. Unscored practice stays in the folder.
 s03-W54,No interpretable response.,,,x,Any other wrong response; no forced diagnostic letter. Unscored practice stays in the folder.
@@ -1490,7 +1490,7 @@ s07-F35,Marks reference object.,,,x,Record observed mark descriptively; this alo
 s07-F36,Marks reference object.,,,x,Record observed mark descriptively; this alone does not establish a specific error-register cause. Cold-solved against reserved master.
 s07-F4a,Joins cone to cylinder by pose.,,,x,Record observed mark descriptively; this alone does not establish a specific error-register cause. Cold-solved against reserved master.
 s05-A103-F4,Earlier record rejects 8 = 3 + 5 solely because the total comes first.,,,C,Carry the recorded equality-orientation gap from unit 4; no new question.
-s03-X51,Calls the long turned rectangle a square despite its unequal adjacent sides.,,,x,Describe the observed classification error. A wrong name alone does not establish an orientation misconception.
+s03-X51,Calls the long turned rectangle a square despite its unequal adjacent sides.,,,O,Record the unequal-side classification. Check corner-only reasoning before inferring it.
 s08-X136,Seven stars because wider.,,,B,Assign letter only when described action/reason observed. Unexplained misses get descriptive notes. Access support separate.
 s08-X137,Leaves seven after arrival.,,,D,Assign letter only when described action/reason observed. Unexplained misses get descriptive notes. Access support separate.
 s08-X139,"Sixteen, fifteen, fourteen, thirteen.",,,x,Unexplained misses get descriptive notes. Access support separate.
@@ -1838,7 +1838,7 @@ sC-K160-1,Shows one plus two as twelve.,,,P,"Anticipated action; classify from o
 sC-P160-1,Uses one mark for ten.,,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
 sC-F160-1,Keeps five total marks for fourteen.,,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
 sC-X160,"Draws one mark, saying it stands for ten.",,,P,"Anticipated action; classify from observed working, not from the final numeral alone."
-s03-X60,Selects the five-sided outline.,,,x,Unclassified mismatch. Trace each boundary once on a fresh practice hexagon before retrying a different partial record.
+s03-X60,Selects the five-sided outline.,,,P,Record the mismatch alone unless the repeated side count was observed.
 s01-A1c,"Says only ""ten"" after an extra visit, with no indication of how visits were tracked.",,,G,Record a repeat on the count only. A final number alone supplies no tracking method.
 s02-P31,Writes 3 after counting four,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
 s02-P32,Writes 3 after counting eight,,,M,Use only for this observed action or explanation. A bare miss does not establish the cause.
@@ -2097,3 +2097,22 @@ s02-P31-talk,Says the label must change because the squares spread out.,,,B,Reco
 s02-P34-talk,Says the tag needs a bigger number because the squares spread out.,,,B,Use this letter only for an observed action or explanation. Record support separately.
 s02-P35-talk,"Says every spare square has to go in, even after five.",,,D,Use this letter only for an observed action or explanation. Record support separately.
 s02-P36-talk,Says both still have eight after one square joins.,,,H,Use this letter only for an observed action or explanation. Record support separately.
+s03-F52-O,Keeps square because all corners match.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F61-P,Accepts six marks on five sides.,,,P,Record only the observed response. Keep mathematical help separate.
+s03-F2-talk-61,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-51-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-52-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-53-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-54-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-55-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-56-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-57-4,Calls both nonsquare rectangles squares.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-F2-paper,Calls nonsquare rectangles squares despite unequal sides.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-A63-F2,Calls nonsquare rectangles squares despite unequal sides.,,,O,Record only the observed response. Keep mathematical help separate.
+s03-R49-review,Counts both mats together.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R51-review,Groups by which way the strips point.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R52-review,Chooses the spread-out group just because it takes more space.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R53-review,Selects a long strip because it is nearer.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R55-review,Reports a match while a dot or square has no partner.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R59-review,Chooses the six squares.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
+s03-R61-review,Points to the six larger pieces.,,,x,Prior-unit review. Record the response without inferring a unit 3 shape error.
