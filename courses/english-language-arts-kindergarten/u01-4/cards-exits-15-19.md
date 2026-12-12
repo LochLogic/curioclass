@@ -5,38 +5,26 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards and the retry card, days 15, 16 and 19
+# Reading the cards, days 15 to 19
 
-Each card is marked by every child and goes with a spoken question heard from the day's six. Say aloud each time: "This card is made up for practice." Print "invented for practice" at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
+Keep these cues at your table. Give one numbered sheet to each child. Read the slip aloud. Use the picture sheet for the mark or drawing and leave the slip clear. For strips start at the top. For a row start at the left. Keep the pictures hidden during a reading. Give no hints or feedback between linked responses. Accept pointing, signing and home language. Keep returns private.
 
-## Day 15 card: the shelf
+## Card 15
 
-**Read:** "The class shelf has a drum and a puzzle. The drum is loud. The puzzle has pieces."
+Say “Invented for practice.” Say “The class shelf has a drum and a puzzle. The drum is loud. The puzzle has pieces.” Accept a mark, drawing, writing or dictation.
 
-**Picture:** two pictures side by side, each in a ring: a drum; a puzzle.
+Take the child’s own words if needed. Ask nothing further.
 
-**Mark:** circle the toy you choose for your opinion box. **Spoken, to the day's six:** "Say your sentence about that toy."
+## Card 16
 
-## Day 16 card: the rocking horse
+Say “Invented for practice.” Say “The class rocking horse rocks back and forth. It stops by the door.” Leave the box empty.
 
-**Read:** "The class rocking horse rocks back and forth. It stops by the door."
+In private ask “What can you tell a reader about the way it moves?”
 
-**Picture:** none; one large empty box for the child's drawing.
+## Card 19
 
-**Draw:** in the box, the horse, so the drawing teaches a reader how it moves. **Spoken, to the day's six:** "What will you tell a reader about the horse?"
+Say “Invented for practice.” Say “The shelf has a doll, a puzzle and bells.” Accept a mark, drawing, writing or dictation.
 
-## Day 19 retry card (not scored)
+Take the child’s own words if needed. Ask nothing further.
 
-**Read:** "The shelf has a doll, a puzzle and bells."
-
-**Picture:** three pictures in a row, each in a ring: a doll; a puzzle; a set of bells.
-
-**Mark:** circle the toy for your opinion box. **Spoken, to the day's six:** "Say your sentence."
-
-## Key (teacher)
-
-- Day 15: either picture; the choice is the child's. Spoken: "My favorite classroom toy is the ___" naming the circled toy. Not yet: "The drum is loud" or "The puzzle has pieces" (L, a toy named with no preference).
-- Day 16: the horse with motion lines. Spoken: "It rocks" or "It rocks back and forth." Not yet: the happy face with no motion (X); "It is a horse" (M).
-- Day 19: any picture. Spoken: "My favorite classroom toy is the ___." Not yet: "This is a puzzle" (L). The retry is not scored.
-
-Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.
+Give a private response without scoring this retry.
