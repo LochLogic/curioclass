@@ -53,3 +53,17 @@ No day files reviewed. Keep assessment samples out of student packets, including
 For 30 students the full path has room for the team safety checks (ten at 45 seconds leave 90 seconds in nine minutes) and panel turns (ten at four minutes per day). The desk windows on day 91 allow each student to complete and mark the short items. The teacher will need the indexed packets, folded cards and field-specific backups listed at u05-1.md:302 and u06-1.md:343. Their final reading load, local rules and individual test controls remain unverified.
 
 The [photographer profile](https://www.bls.gov/ooh/media-and-communication/photographers.htm) rounds the [national table](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm) share of 66.7% to 67%. The [logistician profile](https://www.bls.gov/ooh/business-and-financial/logisticians.htm) supports the May 2025 US median of $82,320. The [youth guide](https://www.dol.gov/sites/dolgov/files/whd/youthrules/YouthEmploymentGuide.pdf#page=1), [young worker page](https://www.osha.gov/young-workers), [pre-offer guidance](https://www.eeoc.gov/laws/guidance/enforcement-guidance-preemployment-disability-related-questions-and-medical) and [accommodation guidance](https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada) support the federal examples on days 72 and 75.
+
+## Fixes applied (2026-12-12)
+
+1. Applied (FIRM). Moved the habits mark to revised item 8 with both incidents and the feedback change. E90 now routes to plan revision alone.
+2. Applied (FIRM). Added item and criterion choices within four repair groups, each with a fresh prompt, key and Shape line. Kept one five-minute check per student and added a transfer option.
+3. Applied (FIRM). Added the nine-meeting sequence for 31 to 40 in s06 and the section. Folding 88 into preparation frees a fourth panel while preserving written feedback, revision and response.
+4. Applied (FIRM). Included the prompt in each timed exchange on 76 and 79, with separate card reveals and the same limits for folded hearings.
+5. Applied (FIRM). Corrected the ledger links and return notes to Exploration u01-1’s percent bar, planned only. Retained 6 of 24 and 28 of 32 as shares and kept change calculations distinct.
+6. Applied (SOFT). Recast s05 readiness 3, 8a and 8c as an application entry, a coverage judgment and a bounded percentage caption. Aligned the Shape lines and Unit 4 handoff.
+7. Applied (SOFT). Rewrote s05 items 2 to 5 and 7 as single requests with evidence fields. Preserved all scoring criteria and aligned the draft forms.
+8. Applied (SOFT). Changed the s06 map and E83 to one shared timing diagram with both paths under both starts. Kept both field trials.
+9. Applied (SOFT). Day 85 now uses candidate effects to sort and challenge. Day 86 uses competing dependencies and split reserve time in the simulation.
+10. Applied (SOFT). On the nine-meeting path day 90 returns E88 and repairs coverage in the existing five minutes. Kept E89 on the full path and the opening employer edits on both.
+11. Applied (SOFT). Required visible protection in a packing sample on Fit L. The key and Shape line require observable evidence beyond the notice wording.
