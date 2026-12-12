@@ -2,6 +2,7 @@
 course: math-kindergarten
 unit: C
 piece: story
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---
