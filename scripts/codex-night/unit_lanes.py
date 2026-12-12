@@ -115,7 +115,32 @@ def unit_states(course):
         m = re.match(r'\s+unit:%s:(\d+)\s+(\w+)' % re.escape(course), ln)
         if m:
             states[int(m.group(1))] = m.group(2)
+    nc = nonchain_states(course, out) if re.search(r'^  Unit plans\s+blocked', out, re.M) else None
+    if nc:      # a core elective outside chain.ON: the stamp states stand in for the chain's (Lemay 2026-12-12)
+        states = nc[1]
+        out = '  Scope and sequence   %s    %d of 1 green (stamp state, outside chain.ON)\n' % (nc[0], nc[0] == 'green') + out
     return states, out
+
+
+NONCHAIN_PROBE = ("import sys, json; sys.path.insert(0, 'scripts'); import chain, stamp; c, n = sys.argv[1], int(sys.argv[2]); "
+                  "print(json.dumps({'chain': chain.is_chain(c), 'ss': stamp.state('ss:' + c), "
+                  "'units': {u: stamp.state('unit:%s:%d' % (c, u)) for u in range(1, n + 1)}}))")
+
+
+def nonchain_states(course, out):
+    """For a course outside chain.ON (the core electives), chain.py shows every layer "blocked" because no anchors are
+    written there. The unit layer is open when the scope's latest stamp is a passing read of its current text (held);
+    a unit with a held stamp counts as ready, any other as open. None for a chain course."""
+    _, _, total = layer_line(out, 'Unit plans')
+    code, res = run([PY, '-X', 'utf8', '-c', NONCHAIN_PROBE, course, str(total)], timeout=300)
+    try:
+        d = json.loads(res.strip().splitlines()[-1])
+    except (ValueError, IndexError):
+        return None
+    if d['chain']:
+        return None
+    return ('green' if d['ss'] == 'held' else d['ss'],
+            {int(u): ('ready' if s == 'held' else 'open') for u, s in d['units'].items()})
 
 
 def layer_line(out, title):
