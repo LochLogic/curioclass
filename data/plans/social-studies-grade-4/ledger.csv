@@ -1845,7 +1845,7 @@ social-studies-grade-4,u01-2,,routine,"verify supplied strip labels, compare who
 social-studies-grade-4,u01-2,,case,"Seattle Fir Street, garden and hall schematic beside Elliott Bay, reserved E8",Existing Source 8B browser check retained; refused page and one refused alternate not retried; no actual route claim,planned,
 social-studies-grade-4,u01-3,11,term,nation (a people with their own government),"review of social-studies-grade-3 u02-2 day 28; retain written term, distinguish nation from independent country; review of social-studies-grade-3 u02-2 day 28",written,yes
 social-studies-grade-4,u01-3,,case,Tucson/Pima/Arizona nesting paper separate from Citizen Potawatomi Nation/Saskatchewan independence comparison,"Current X11 3 minutes, P11-E 2 minutes; new held checks, government and provincial classification interpreted independently",planned,
-social-studies-grade-4,u01-3,,model,correct made-up Alder City/Reed County/State R arrows separately from Cherokee government annotation,"New civic distinction; no invented nation, no universal nation nesting ladder; reserved Tucson and Card N never rehearsed",planned,
+social-studies-grade-4,u01-3,11,model,correct made-up Alder City/Reed County/State R arrows separately from Cherokee government annotation,"New civic distinction; no invented nation, no universal nation nesting ladder; reserved Tucson and Card N never rehearsed; One arrow per map. The government evidence stays separate.",written,
 social-studies-grade-4,u01-3,,routine,"E11 inset, nation/province check and practice corrections returned together on day 12",One dominant gap in Return and repair 5; second gap in Supported work 5; separate globe retrieval/repair keeps its full 10,planned,
 social-studies-grade-4,u01-4,,term,equator (the line round the middle of the globe),review of social-studies-grade-3 u01-2 day 4; numbered measure extends named line,planned,yes
 social-studies-grade-4,u01-4,,term,prime meridian (an agreed line from pole to pole),review of social-studies-grade-3 u01-2 day 4; numbered measure extends named line,planned,yes
@@ -2320,3 +2320,14 @@ social-studies-grade-4,u03-5,57,routine,review of site notes in the source log,r
 social-studies-grade-4,u03-5,57,none,unit 3 fluency review,Recall and classification only. No new teaching.,written,
 social-studies-grade-4,u03-5,58,none,unit 3 end-of-unit assessment day,Independent check of earlier learning. No new teaching.,written,
 social-studies-grade-4,u03-5,59,none,unit 3 response day,Review and one matching retry where available. No new teaching.,written,
+social-studies-grade-4,u01-3,9,term,"grid cell, letter first",review of social-studies-grade-3 u01-4 day 11,written,no
+social-studies-grade-4,u01-3,9,case,Prince Edward Island indexed division inset,Held until s01-X9. Sources 9C and 9G.,written,
+social-studies-grade-4,u01-3,9,routine,question board and rotating observation names 13 to 18,review of social-studies-grade-4 u01-1 day 1,written,
+social-studies-grade-4,u01-3,10,model,physical region: an area grouped by shared land or water features,review of social-studies-grade-4 u01-1 day 3,written,
+social-studies-grade-4,u01-3,10,case,Sonora and Barbados indexed dots on two maps,"Held for s01-X10. Independent paper marks only. Sources 10M, 10G and 10R.",written,
+social-studies-grade-4,u01-3,10,term,"country (people, land with borders, a government and laws)",review of social-studies-grade-2 u04-1 day 49,written,no
+social-studies-grade-4,u01-3,11,term,independent country (a country that governs itself),review of social-studies-grade-2 u04-1 day 48,written,no
+social-studies-grade-4,u01-3,11,term,constitution (a basic plan that sets up a government),review of social-studies-grade-3 u02-5 day 41,written,no
+social-studies-grade-4,u01-3,11,term,state (a part of our country),review of social-studies-grade-3 u01-4 day 11,written,no
+social-studies-grade-4,u01-3,11,term,reasoning: how a detail supports a claim,review of social-studies-grade-4 u01-2 day 7,written,no
+social-studies-grade-4,u01-3,11,routine,question board: answer the political boundary question,review of social-studies-grade-4 u01-1 day 1,written,
