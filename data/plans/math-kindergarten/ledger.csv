@@ -314,7 +314,7 @@ math-kindergarten,u02-7,41,routine,Return and repair,review of math-kindergarten
 math-kindergarten,u02-5,34,term,numeral,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,34,term,zero,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,34,term,none,review of math-kindergarten u02-4,written,
-math-kindergarten,u02-5,34,term,number label,review of math-kindergarten u02-4,written,
+math-kindergarten,u02-5,34,term,number label,Day 34 introduces the spoken term for a written mark telling how many.,written,
 math-kindergarten,u02-5,34,notation,Written numerals 0 to 10,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,34,model,Quantity with a retained numeral across arrangements,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,36,routine,Close retained observation records,review of math-kindergarten u01-5,written,
@@ -332,8 +332,8 @@ math-kindergarten,u02-5,34,material,Paper bags for quantity-label checks,Folded 
 math-kindergarten,u02-5,34,case,Supplied five-label bag with three squares completed by two,"Invented for practice; reverse label-to-quantity correction, not independent bowl labels.",written,
 math-kindergarten,u02-5,36,case,Ordered 1/2 and 7/8/9/10 tower gaps,"Retired draft case, not taught. Kit 14 replaces it with Ordered 1/2 and 8/9/10 tower gaps, protecting the held seven/eight pair. Do not use this former case as earlier teaching evidence.",written,
 math-kindergarten,u02-5,,case,"Puppet empty, numeral, stopping, route and one-more corrections","Invented for practice. Each E/M/D/K/L/A/B/C/H action receives its own letter, distinct reserved evidence in field 3; repair slots in field 4.",planned,
-math-kindergarten,u02-5,34,case,E34 three-feather bowl and empty bowl labels,Reserved exit first seen day 34; paper marks of 3 and 0. Never used as teaching or repair.,written,
-math-kindergarten,u02-5,35,case,E35 six-ticket order from ten available,"Reserved exit first seen day 35; six outlined, stop and label 6. Never taught as practice.",written,
+math-kindergarten,u02-5,34,case,E34 three-feather bowl and empty bowl labels,P34 checks the three feathers separately. E34 asks only for the empty bowl label. Both are reserved until the child responds.,written,
+math-kindergarten,u02-5,35,case,E35 six-ticket order from ten available,"Six tickets outlined on the mat, then stop. The numeral belongs to the separate P35 tag check only.",written,
 math-kindergarten,u02-5,36,case,E36 scrambled four-five-six tower order,"Reserved formative exit first seen day 36; 4,5,6 order and separately heard one-more reason. Not earlier mid-unit content.",written,
 math-kindergarten,u02-5,34,case,M1 seven-tab total and both invariances,"Reserved evidence first administered day 34; five separately read asks, never taught as a worked case. Remaining children receive their own first turn on days 35 to 39.",written,
 math-kindergarten,u02-5,34,case,M2 seven-of-ten tabs and four star arrangements,Reserved evidence: first count-out day 34; star pictures first seen day 35. Never a practice case. Keep independent evidence separate.,written,
@@ -1991,7 +1991,7 @@ math-kindergarten,u02-5,34,skill,Supported oral joining through twenty,review of
 math-kindergarten,u02-5,35,term,numeral,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,35,term,zero,review of math-kindergarten u02-4,written,
 math-kindergarten,u02-5,35,term,none,review of math-kindergarten u02-4,written,
-math-kindergarten,u02-5,35,term,number label,review of math-kindergarten u02-4,written,
+math-kindergarten,u02-5,35,term,number label,review of math-kindergarten u02-5 day 34,written,
 math-kindergarten,u02-5,35,routine,Partner turns,review of math-kindergarten u01-1,written,
 math-kindergarten,u02-5,35,routine,Counting centers,review of math-kindergarten u01-1,written,
 math-kindergarten,u02-5,35,routine,Paper count-dot record,review of math-kindergarten u01-1,written,
@@ -4402,15 +4402,15 @@ math-kindergarten,u02-5,,routine,Partner turns,review of math-kindergarten u01-1
 math-kindergarten,u02-5,,routine,Counting centers,review of math-kindergarten u01-1 [Counting centers]; Written target supports review.,planned,
 math-kindergarten,u02-5,,routine,Paper count-dot record,review of math-kindergarten u01-1 [Paper count-dot record]; Written target supports review.,planned,
 math-kindergarten,u02-5,,routine,Return and repair,review of math-kindergarten u01-1 [Return and repair]; Written target supports review.,planned,
-math-kindergarten,u02-5,,model,Counted-uncounted boundary,review of math-kindergarten u01-4 [Counted-uncounted boundary]; Written target supports review.,planned,
+math-kindergarten,u02-5,36,model,Counted-uncounted boundary,review of math-kindergarten u01-4 [Counted-uncounted boundary]; Written target supports review.; review of math-kindergarten u01-4 day 12,written,
 math-kindergarten,u02-5,,term,numeral,review of math-kindergarten u02-4 [numeral]; Written target supports review.,planned,no
 math-kindergarten,u02-5,,term,zero,review of math-kindergarten u02-4 [zero]; Written target supports review.,planned,no
 math-kindergarten,u02-5,,term,none,review of math-kindergarten u02-4 [none]; Written target supports review.,planned,no
 math-kindergarten,u02-5,,term,more,review of math-kindergarten u02-2 [more]; Written target supports review.,planned,no
 math-kindergarten,u02-5,,term,fewer,review of math-kindergarten u02-2 [fewer]; Written target supports review.,planned,no
-math-kindergarten,u02-5,,term,equal,review of math-kindergarten u02-2 [equal]; Written target supports review.,planned,no
+math-kindergarten,u02-5,36,term,equal,review of math-kindergarten u02-2 [equal]; Written target supports review.; review of math-kindergarten u02-2 day 22,written,no
 math-kindergarten,u02-5,,term,same,review of math-kindergarten u02-1 [same]; Written target supports review.,planned,no
-math-kindergarten,u02-5,,routine,Finish tick,review of math-kindergarten u02-1 [Finish tick]; Written target supports review.,planned,
+math-kindergarten,u02-5,34,routine,Finish tick,review of math-kindergarten u02-1 [Finish tick]; Written target supports review.; review of math-kindergarten u02-1 day 19,written,
 math-kindergarten,u02-6,,term,count,review of math-kindergarten u01-1 [count]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,term,number word,review of math-kindergarten u01-1 [number word]; Written target supports review.,planned,no
 math-kindergarten,u02-6,,term,keep track,review of math-kindergarten u01-4 [keep track]; Written target supports review.,planned,no
@@ -4437,8 +4437,8 @@ math-kindergarten,u02-7,41,term,more,review of math-kindergarten u02-2 [more]; W
 math-kindergarten,u02-7,41,term,fewer,review of math-kindergarten u02-2 [fewer]; Written target supports review.; review of math-kindergarten u02-2 day 21,written,no
 math-kindergarten,u02-7,41,term,same,review of math-kindergarten u02-1 [same]; Written target supports review.; review of math-kindergarten u02-1 day 20,written,no
 math-kindergarten,u02-7,,routine,Finish tick,review of math-kindergarten u02-1 [Finish tick]; Written target supports review.,planned,
-math-kindergarten,u02-5,34,term,number label,review of math-kindergarten u02-4 [number label]; planned only; demonstrate independently before use.; First explicitly defined here: a written mark telling how many. The earlier named vocabulary entry is planned only; no claim that it was taught there.,written,yes
-math-kindergarten,u02-5,,case,Finish a five-square order with three already placed,"review of math-kindergarten u02-4 [Finish a five-square order with three already placed]; planned only; demonstrate independently before use. Re-model partial five from three, add two; never an exit/check.",planned,
+math-kindergarten,u02-5,34,term,number label,First taught here with a supplied bag label. The earlier vocabulary row was planned only.,written,yes
+math-kindergarten,u02-5,36,case,Finish a five-square order with three already placed,"review of math-kindergarten u02-4 [Finish a five-square order with three already placed]; planned only; demonstrate independently before use. Re-model partial five from three, add two; never an exit/check.; review of math-kindergarten u02-4 day 32",written,
 math-kindergarten,u02-5,36,term,tower,"Day 36 oral definition in field 9, linked to equal square units and counted quantities, before rehearsal; no independent reading.; Kit 14: defined and used with 1/2 and 8/9/10 equal-square models; the held 2/3 and 7/8 cases are first seen at O36.",written,yes
 math-kindergarten,u02-5,36,term,next,"Day 36 oral definition in field 9, linked to equal square units and counted quantities, before rehearsal; no independent reading.; Kit 14: defined and used with 1/2 and 8/9/10 equal-square models; the held 2/3 and 7/8 cases are first seen at O36.",written,yes
 math-kindergarten,u02-5,36,term,one more,"Day 36 oral definition in field 9, linked to equal square units and counted quantities, before rehearsal; no independent reading.; Kit 14: defined and used with 1/2 and 8/9/10 equal-square models; the held 2/3 and 7/8 cases are first seen at O36.",written,yes
@@ -5541,7 +5541,7 @@ math-kindergarten,u02-4,32,case,P32 cap count with the amount withheld,"Eight ca
 math-kindergarten,u02-4,31,case,O31 heart explanation without a visible answer,"Two views of nine hearts. Cover both labels during the reason. Give each child outside the O20 group one private turn in day 31 connected work or centers.; Rows 7 to 30, private turns.",written,
 math-kindergarten,u02-4,,case,Hidden order labels on rings and keys,Day 32 locate the stop at five rings out of eight after hearing the request. Day 33 infer zero from a completed empty key order. Keep printed cues covered during the responses.,planned,
 math-kindergarten,u02-5,,routine,Close retained observation records,review of math-kindergarten u01-5 [Close retained observation records].,planned,
-math-kindergarten,u02-5,,routine,Remember the requested stop while completing a group,review of math-kindergarten u02-4 [Remember the requested stop while completing a group].,planned,
+math-kindergarten,u02-5,34,routine,Remember the requested stop while completing a group,review of math-kindergarten u02-4 [Remember the requested stop while completing a group].; review of math-kindergarten u02-4 day 32,written,
 math-kindergarten,u02-5,,model,Quantity with a retained numeral across arrangements,review of math-kindergarten u02-4 [Quantity with a retained numeral across arrangements].,planned,
 math-kindergarten,u02-5,,case,Five/eight square partial-group completions,review of math-kindergarten u02-4 [Five/eight square partial-group completions].,planned,
 math-kindergarten,u02-5,,case,P34 feather count with the amount withheld,Reserved invented bowl picture. Ask what number belongs beside the bowl. Three feathers give 3. Hide the caption naming the amount.,planned,
@@ -5773,3 +5773,8 @@ math-kindergarten,u02-4,33,case,P33 positive pin order,"Five distinct marks, sep
 math-kindergarten,u02-4,33,case,O33 finished empty key mat,Infer zero from the completed mat.,written,
 math-kindergarten,u02-4,33,routine,"Trace, cover and form a numeral",review of math-kindergarten u02-4 day 30,written,
 math-kindergarten,u02-4,33,none,Fluency review for unit 2 numeral traces and sketch repairs,Only familiar work. The three check cases are reserved.,written,
+math-kindergarten,u02-5,34,routine,Move a strip between tracking and writing cues,Use a mark for tracking and a pencil for writing. Slide the strip after each action on a supplied bag repair.,written,
+math-kindergarten,u02-5,35,routine,Move a strip between tracking and writing cues,review of math-kindergarten u02-5 day 34,written,
+math-kindergarten,u02-5,36,term,number label,review of math-kindergarten u02-5 day 34,written,no
+math-kindergarten,u02-5,36,skill,Compare written 8 and 9 through matched equal-square towers,The unpaired square shows which numeral names more. Match equal units at a common base.,written,
+math-kindergarten,u02-5,36,case,Eight loose squares bundled and spread with a supplied total,Correct a puppet by matching the same eight to their former places.,written,
