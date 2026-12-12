@@ -4,45 +4,48 @@
 
 - **title:** Play Lines (Folio C)
 - **text_id:** gk-u1-folio-c
-- **author:** Curio Class writing team
-- **illustrator:** Curio Class art team, credited on the finished pictures (art still to make)
+- **author:** Curio Class
+- **illustrator:** Curio Class art team (planned credit, pending finished art)
 - **year:** 2026
 - **kind:** literary
-- **form:** poem of three lines, shared print specimen
+- **form:** shared poem, three verse lines on two pages
 - **word count:** 15
-- **use:** Day 28 common battery (track RF.K.1a, letter sequence RF.K.1b, spaces RF.K.1c, rhyme RF.K.2a, mapped words RF.K.3c); adult reads it, children follow and point, never decode
-- **days that read it:** 28 (battery days 28 to 31)
-- **decodable:** not as an independent text. A shared print specimen.
-- **high-frequency words taught by day 28:** I, my, me, the, a (mapped words; "in" is mapped from day 28 and is not in this text).
-- **letters taught by day 28:** a, t, h, p, n, c (cycles 1 to 3); m and r are cycle 4 (first taught day 28).
-- **pattern practiced:** pat, hat, cat, mat, at: short a, with rhyme on -at.
-- **adult-read words (outside the mapped inventory):** is, pal, sits, with. Say them without cueing the five mapped words.
-- **rhymes:** pat, hat, cat, mat. "pal" does not rhyme with pat (the item's wrong choice Q).
-
-<!-- reading-text:start -->
-Invented for practice. Print "invented for practice" on every card and booklet. Not a teaching example: its words and idea stay out of teaching days.
+- **use:** common assessment, one roster group each day. Read aloud for tracking, spaces, letter order and rhyme. Pause for the five mapped words only during the word check.
+- **days that read it:** 28, 29, 30, 31 (one group each day)
+- **decodable:** no independent passage reading
+- **high-frequency words taught by day 28:** I, my, me, the, a. The word "in" is new on day 28 and is outside this check.
+- **letters taught by day 28:** a, t, h, p, n, c in cycles 1 to 3. Keep new m and r out of the letter check.
+- **pattern practiced:** listen for the rhyme in pat, hat, cat and mat
+- **adult-read words (outside the mapped inventory):** pat, hat, cat, is, at, mat, pal, sits, with. Supply all nine without prompting any mapped word.
+- **print:** Put "invented for practice" on each card and booklet. Keep the passage and pictures out of worked examples.
+- **layout:** Keep the first two lines together. Wrap the last line after sits on page 2. Use large print and keep the two word strips separate from the poem.
 
 ---
 
+<!-- reading-text:start -->
 # Play Lines
 
-Page 1:
-I pat my hat.
-The cat is at a mat.
+[page 1]  
+I pat my hat.  
+The cat is at a mat.  
+Picture: A child pats a hat on her head while a cat sits beside the mat.
 
-Page 2:
-A pal sits
-with me.
+[page 2]  
+A pal sits  
+with me.  
+Picture: The same child and a friend sit side by side on the mat.
 <!-- reading-text:end -->
 
-(Three lines over two pages with a line break inside the second page, for the track item.)
+## Letter order strips
 
-Pictures (plain line each):
-- Page 1: a child pats a hat on her head; a cat sits on a mat.
-- Page 2: two children sit side by side on a rug.
+Say both words aloud. Show one word on each strip.
 
-<!-- reading-text:start -->
-Measure: 15 words. Verse, no numerical measure; repetition of -at supports shared print, not guessing.
-<!-- reading-text:end -->
+[strip 1]  
+pat
 
-Fresh word-order strips for the letter-sequence item: "pat" and "tap" on two strips (to make).
+[strip 2]  
+tap
+
+## Sources
+
+Original Curio Class assessment poem and strips, invented for practice.
