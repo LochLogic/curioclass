@@ -54,6 +54,7 @@ State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITI
 import csv
 import ctypes
 import datetime as dt
+import io
 import json
 import os
 import re
@@ -735,6 +736,7 @@ class Lane:
                 if has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
                 text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
+                text += packet(course, kind, step['detail'])
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
@@ -907,6 +909,68 @@ def usage_csv(p, header, row):
         if fresh:
             w.writerow(header)
         w.writerow(row)
+
+
+PACKET_KINDS = {'SEC', 'DATA', 'DAY'}   # never KEY: a cold key reader must not get items.csv answers
+PACKET_CAP = int(os.environ.get('CURIO_PACKET_CAP', '120000'))   # characters of file text; the rest go by path
+PACKET_NOTE = (
+    '\n\nJob packet (the runner, Dec 2026 cost review: about 43% of a job\'s tokens went to re-reading the same files). '
+    'The files below are given in full as they stood when this job started. Read them here: open one with a tool '
+    'only after you changed it, or for a file not given below. Run each gate or check when your writing is done, '
+    'wait for it to finish (never poll a running command), fix, and run it once more. Render and view each '
+    'picture once, after its last change.\n')
+
+
+def packet(course, kind, detail):
+    """The files a job reads, cut to its unit and sections: unit plan, section plans, DEFAULTS.md, and the days.csv
+    and items.csv rows of its sections. Empty for other kinds or when CURIO_PACKETS=0."""
+    if kind not in PACKET_KINDS or os.environ.get('CURIO_PACKETS', '1') == '0':
+        return ''
+    m = re.match(r'u?(\d+)', detail or '')
+    if not m:
+        return ''
+    u = int(m.group(1))
+    secs = set(re.findall(r'(\d+\.\d+)', detail)) if kind == 'DAY' else set()
+    docs = ROOT / 'docs' / 'courses' / course
+    files = [docs / ('s%02d.md' % u), docs / 'DEFAULTS.md']
+    plans = sorted(docs.glob('u%02d-*.md' % u))
+    if secs:
+        plans = [f for f in plans if '%d.%s' % (u, f.stem.split('-', 1)[1]) in secs]
+    if kind != 'SEC':                  # a section writer writes these plans; it gets the unit plan and days only
+        files += plans
+    out, size, left = [PACKET_NOTE], 0, []
+    for f in files:
+        if not f.exists():
+            continue
+        t = f.read_text(encoding='utf-8')
+        if size + len(t) > PACKET_CAP:
+            left.append(f)
+            continue
+        size += len(t)
+        out.append('\n=== %s ===\n%s' % (f.relative_to(ROOT).as_posix(), t))
+    for name in (('days.csv',) if kind == 'SEC' else ('days.csv', 'items.csv')):
+        f = ROOT / 'data' / 'plans' / course / name
+        if not f.exists():
+            continue
+        with open(f, encoding='utf-8', newline='') as h:
+            rows = list(csv.reader(h))
+        if not rows or 'unit' not in rows[0]:
+            continue
+        i = rows[0].index('unit')
+        keep = [r for r in rows[1:] if len(r) > i and (r[i] in secs if secs else r[i].split('.')[0] == str(u))]
+        if keep:
+            buf = io.StringIO()
+            csv.writer(buf, lineterminator='\n').writerows([rows[0]] + keep)
+            if size + len(buf.getvalue()) > PACKET_CAP:
+                left.append(f)
+                continue
+            size += len(buf.getvalue())
+            out.append('\n=== %s (rows of %s only) ===\n%s' % (f.relative_to(ROOT).as_posix(),
+                                                             ' '.join(sorted(secs)) or 'unit %d' % u, buf.getvalue()))
+    if left:
+        out.append('\nNot given here (over the packet size; read them yourself): '
+                   + ', '.join(f.relative_to(ROOT).as_posix() for f in left) + '\n')
+    return ''.join(out) if len(out) > 1 else ''
 
 
 def codex_left():
