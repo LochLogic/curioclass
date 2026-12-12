@@ -734,7 +734,7 @@ class Lane:
                                   'it is not a reason to stop: use "%s" -X utf8 for every script, do the job\'s '
                                   'writing now, and send your last message again. If the course itself truly blocks '
                                   'the job, say exactly what blocks it and change nothing.'
-                                  % Path(sys.executable).as_posix(), '-stopped')
+                                  % job_python().as_posix(), '-stopped')
                     if kind in GATED_AFTER:
                         code, out, new = self.gate(course)
                         newn = len(new) if code == 1 else 0
@@ -870,18 +870,24 @@ def git(*args):
     return r.returncode, (r.stdout or '') + (r.stderr or '')
 
 
+def job_python():
+    """The Python a Codex job runs repo scripts with. The Windows sandbox cannot read the user's AppData install, so
+    the PC sets CURIO_JOB_PYTHON to a whole copy of it under S:\ (Dec 12); else the runner's own Python."""
+    return Path(os.environ.get('CURIO_JOB_PYTHON') or sys.executable)
+
+
 def job_env():
     """The environment for a Codex job: this runner's Python first on PATH, so `python` inside the sandbox is the one
     with the repo's modules (Dec 11: a sandbox python without markdown crashed gates and jobs stopped)."""
     env = dict(os.environ)
-    here = Path(sys.executable).parent
+    here = job_python().parent
     env['PATH'] = os.pathsep.join([str(here), str(here / 'Scripts'), env.get('PATH', '')])
-    env['CURIO_PYTHON'] = sys.executable
+    env['CURIO_PYTHON'] = str(job_python())
     return env
 
 
 def python_note():
-    return PYTHON_NOTE.format(py=Path(sys.executable).as_posix())
+    return PYTHON_NOTE.format(py=job_python().as_posix())
 
 
 STOPPED = re.compile(r'(?i)\b(stopp(ed|ing)|did not (write|edit|change)|no (edits|changes) (were )?made|'
