@@ -30,6 +30,7 @@ build/
 # working folders of the run scripts and AI platforms (were in .git/info/exclude until 2026-11-24)
 drafts/
 /_scratch/
+/_work/
 /_queue.txt
 _runner/
 # codex_scopes.py logs and STOP file (moved from S:\CurioClass-codex 2026-11-25)
