@@ -5,47 +5,30 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 1 to 4
+# Reading the cards, days 1 to 4
 
-Each exit has a card or strip every child marks (circle the dots or the picture) and a spoken question heard from the day's six. Only the day 1 card is made up: say aloud "This card is made up for practice" and print "invented for practice" in small letters at its foot. Days 2 to 4 use the class books: you read the named page aloud again, and the strip shows pictures to choose from. Plain black line drawings on white, thick lines, no shading, no printed words. Children do not read the cards; you read aloud.
+Keep these cues at your table. Give one numbered sheet to each child. Read the slip aloud. Use the picture sheet for the mark or drawing and leave the slip clear. For strips start at the top. For a row start at the left. Keep the pictures hidden during a reading. Give no hints or feedback between linked responses. Accept pointing, signing and home language. Keep returns private.
 
-## Day 1 card: the paint jar
+## Card 1
 
-**Read:** "Lu cannot get the lid off the paint jar. Dan sits at the same table."
+Say “Invented for practice.” Say “Lu cannot get the lid off the paint jar. Dan sits at the same table.” Point left to right with equal pauses. Say “This lid is stuck.” “Dan, can you help me open it?” “I do not like paint.”
 
-**Picture:** two children at a table; one holds a closed jar with a lid, the other has empty hands. Below it, three rows of dots, left to right, one dot, two dots and three dots, each in a ring.
+In private ask “Dan tells Lu how to twist the lid. What does Lu do while Dan talks?”
 
-**Read three things Lu could say, one after the other:** one dot, "This lid is stuck." Two dots, "Dan, can you help me open it?" Three dots, "I do not like paint."
+## Card 2
 
-**Mark:** circle the dots for the one that asks Dan for help. **Spoken, to the day's six:** "Dan tells Lu how to twist the lid. What does Lu do while Dan talks?"
+Open and close Push, Pull, Roll silently. Show the front, page 2 and back without naming them. Read both title-page credits. Give the three views in a different order from the demonstration.
 
-## Day 2 strip: Push, Pull, Roll
+In private ask “Who made the pictures in this book?”
 
-Use the book itself, not yet heard by the class. Show its front cover, page 2 and its back cover, then read the two credit lines on its title page aloud.
+## Card 3
 
-**Mark:** a strip of three pictures: the front cover, page 2, the back cover. Circle the back cover. **Spoken, to the day's six:** "Who made the pictures in this book?"
+Read One Hoop, Two Friends, page 7 without the illustration. Describe the strips from the top. Say “Counting pushes in turns. Pulling opposite ways. Noor walking off with the hoop.”
 
-## Day 3 strip: page 7 of the story
+In private ask “Ask me one question about what Teo says on this page.”
 
-**Read:** page 7 of One Hoop, Two Friends, aloud again.
+## Card 4
 
-**Picture:** three pictures in a row, each in a ring: the two friends counting to ten with fingers raised; the two friends pulling the hoop between them; Noor walking off with the hoop.
+Read One Hoop, Two Friends, page 2 without the illustration. Say “Noor runs after the hoop. Teo stands by the basket. Teo asks for a turn.”
 
-**Mark:** circle how the friends will share the hoop. **Spoken, to the day's six:** "Ask me one question about what Teo says on this page."
-
-## Day 4 strip: page 2 of the story
-
-**Read:** page 2 of One Hoop, Two Friends, aloud again, its picture covered.
-
-**Picture:** three pictures in a row, each in a ring: Noor running after the rolling hoop; the two friends running to the basket; Teo asking Noor for a turn.
-
-**Mark:** circle the picture that goes with the last sentence. **Spoken, to the day's six:** "What could you ask if one word on this page was new to you?"
-
-## Key (teacher)
-
-- Day 1: two dots. Spoken: Lu listens, waits and looks at Dan. Not yet: one dot, a statement where a question is needed (E); three dots, an unrelated idea (A); "I say my idea too" (C).
-- Day 2: the back cover. Spoken: the art team, the illustrator. Not yet: page 2 (AC); the writing team (I).
-- Day 3: the friends counting to ten. Spoken: a question such as "Is it Teo's turn next?" or "What does Teo say?" Not yet: the pulling picture (A); a statement such as "Teo is happy" (E).
-- Day 4: Noor running after the hoop. Spoken: a question about a word, such as "What does edge mean?" Not yet: the friends running to the basket (B); "I do not know that word" (E).
-
-Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.
+In private ask “What could you ask if one word on this page was new to you?”

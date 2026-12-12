@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Days 6 to 8 turn the sharing story into the class's first writing. On day 6 the children dictate a class message about how friends play together. On day 7 each child draws a plan for playing in our room and says what the drawing tells a reader. Day 8 responds to the check on day 5: you reteach the two most common slips and then try a fresh retry card that is not scored.
+Days 6 to 8 turn the sharing story into the class's first writing. On day 6 the children dictate a class message about how friends play together. On day 7 partners plan a game by drawing what each player will do. Day 8 responds to the check on day 5: you reteach the two most common slips and then try a fresh retry card that is not scored.
 
 ## How the days run
 
@@ -19,7 +19,7 @@ Each day is 120 minutes in two blocks of 60. The topic block holds a short rerea
 
 - **You write while the children dictate.** The child supplies the ideas and you supply the letters. Say each word as you write it, finger under it, left to right.
 - **A message tells a reader something.** A good class message names the friends or the toy and one thing they do. A drawing plan names the place and one action.
-- **A label alone is a name, not a message.** "Ball" names the topic; "It rolls" adds a fact.
+- **Add an action to a label.** "Ball" names the topic; "It rolls" adds a fact.
 - **The sound /a/ is shown with a mouth shape and a keyword.** The apple on the card is a reminder of the sound, never a way to guess a word.
 - **Rhyme and beats run every day.** Clap the beats of a toy name; find two words that end the same way.
 
@@ -38,3 +38,9 @@ Chart paper, crayons, thick pencils, torn paper for the plan, the letter a card 
 ## A room with nothing
 
 Use torn paper for the plan and a drawn chart for the message. Use two real toys. Copy the poem large by hand and draw the apple on a scrap card.
+
+## From talk to a line on paper
+
+Read the class message back slowly, moving under one word at a time. Use the voice strip separately. Invite children to read I and my. Supply every other word yourself. Keep the chart for days 7 to 9. The two spaces on the play plan let partners take different turns in one game.
+
+Use the numbered response sheets and the separate reading cues. Read before revealing the pictures. Give 30 seconds for the direction and six private turns of 45 seconds each. Listen to the next six at the next exit. On day 8 use seven minutes for the two needs in your notes. Allow two minutes for the new situation and marks, four and a half for six turns and one and a half to respond privately. Keep that retry separate from the assessment.
