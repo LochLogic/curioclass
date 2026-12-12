@@ -2,78 +2,67 @@
 # A Pig in a Pit
 <!-- reading-text:end -->
 
+- title: A Pig in a Pit
 - text_id: gk-u3-cr2
 - author: Curio Class
+- illustrator: Credit pending finished art.
 - year: 2026
 - kind: literary
-- form: decodable reader, 9 pages, one sentence a page, a plain one-line picture description a page; the adult reads the title
-- word count: 38 (the sentences children read, not the title or picture notes)
-- use: cycle 14 reader for foundations; children read one sentence a page with a partner, then say what happened (RF.K.4, RF.K.3d); the picture is covered while they read
-- read on: days 91 (first), 92, 93, 94, 95
-- decodable through: cycle 14 (first day 91)
-- patterns: short a and short i, with sh, th and ch (cycle 12), one consonant letter each side of the vowel, no blend, no plural s, no ending beyond the words below
-- high-frequency (mapped) words by its first day: the same, plus is, it. Those used in this reader are listed under each page below by the checker line.
-- kept out on purpose: pen, pin, bed, sun and the F1 passage words (Ben, hut, pot, mud, red, cup, hid); also the exit and card nouns net, bug, Jed, Sam, bag; no exit card reuses this reader's title or nouns
-- note on the plan: A Pig in a Pit
+- form: decodable reader, one sentence per page
+- word count: 38
+- use: Cycle 14. Partners read and retell after the sound and word work. The focus is short i with short a review. Mapped words in the sentences include a, in, is, it, see, the, to.
+- days that read it: 91 (first reading) through 95.
+- rights: Curio Class original, ours.
+
+This story is invented. Read the title to the children. Cover the picture until the sentence has been read. Then reveal it to check the meaning.
 
 <!-- reading-text:start -->
----
-
-[page 1]
+[page 1]  
 A pig is in a pit.
 
 Picture: A round pink pig stands at the bottom of a shallow pit, looking up.
 
-[page 2]
+[page 2]  
 The pig is sad.
 
 Picture: Close view of the pig's face, ears down.
 
-[page 3]
+[page 3]  
 Tim can see the pig.
 
-Picture: A boy, Tim, leans over the edge of the pit.
+Picture: Tim, a boy with short curls, sees the pig in a shallow dip in a sandy farmyard. A farm worker stands nearby.
 
-[page 4]
+[page 4]  
 Kim can see the pig.
 
-Picture: A girl, Kim, leans over the edge next to him.
+Picture: Kim, a girl with glasses, stands beside Tim and looks toward the pig.
 
-[page 5]
+[page 5]  
 Tim can dig.
 
-Picture: Tim digs with a small spade at the pit's edge, making a slope.
+Picture: Tim uses a small spade to start a gentle ramp in the sand. The adult stands beside him.
 
-[page 6]
+[page 6]  
 Kim can dig.
 
 Picture: Kim digs beside him.
 
-[page 7]
+[page 7]  
 Dig, dig, dig!
 
-Picture: Both children digging, dirt flying, the slope getting longer.
+Picture: The ramp reaches the bottom of the dip. The children step back beside the farm worker.
 
-[page 8]
+[page 8]  
 The pig ran to Tim.
 
 Picture: The pig trots up the slope toward Tim.
 
-[page 9]
+[page 9]  
 The pig did it!
 
 Picture: The pig out of the pit, children cheering, the pig looking pleased.
-
----
-
-New words and the pattern each one practices:
 <!-- reading-text:end -->
 
-- pig, pit, dig, did, Tim, Kim: short i, one consonant each side
-- sad, ran, can: short a, review
+## Sources
 
-<!-- reading-text:start -->
-High-frequency words in the body: a, in, is, it, see, the, to.
-<!-- reading-text:end -->
-
-Teacher notes: a story, invented for practice; no real-world facts beyond what a child already knows. Every word of the body was checked against the letters, patterns and mapped words taught by day 91.
+Curio Class original. The practice material is invented. No outside words or images were used.

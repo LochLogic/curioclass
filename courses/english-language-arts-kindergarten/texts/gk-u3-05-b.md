@@ -2,64 +2,76 @@
 # The Sugar Maple (Tree Texts, part b)
 <!-- reading-text:end -->
 
-- text_id: gk-u3-05-b (part of gk-u3-05, Tree Texts: Oak and Sugar Maple)
+- title: The Sugar Maple (Tree Texts, part b)
+- text_id: gk-u3-05-b
+- part of: gk-u3-05
 - author: Curio Class
+- illustrator: Credit pending finished art.
 - year: 2026
 - kind: informational
-- form: short read-aloud profile, with page breaks and picture notes
-- word count: 253 (the words read aloud, not the headings or picture notes)
-- use: paired; read aloud by the teacher; a source for the tree collage
-- read on: days 103 (whole), 104, 105, 111, 112, 113, 114, 115 and 116
-- what it must carry: the topic named at the start (a sugar maple); what the maple needs (water through roots, light and air for leaves, soil to stand in) so a need and a dependent can be linked; its seeds, with wings, which squirrels eat ("A maple has seeds. Squirrels eat its seeds."); songbirds nest in its branches (shelter); leaves that turn yellow, orange or red in fall; sap that people boil into syrup; the words maple, leaf, seed, shelter and the parts a collage can label (trunk, branch, leaf, seed, root)
+- form: short read-aloud profile, Tree Texts, selection b
+- word count: 253
+- use: Paired research reading. Teacher reads aloud. Find what the sugar maple needs and who depends on it for the collage.
+- days that read it: 94 (page 3), 103 (first whole reading), 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116 and 117.
+- rights: Curio Class original, ours.
+
+Use page 3 first at the day 94 exit ticket. After the whole reading, save page 4 for the day 103 exit ticket. On page 6 use the sap paragraph for day 115 and the final paragraph for day 117. Cover the picture for both. Use only pictures of seeds and syrup.
 
 <!-- reading-text:start -->
----
+[page 1]  
+This tree is a sugar maple.  
+Look at one leaf. It has pointed parts, like fingers on a hand. Look up. A whole crown of leaves spreads above you.
 
-[page 1]
-This page is about a sugar maple.
-A sugar maple is a tall tree. It has a straight trunk and many branches. Its leaves have pointed parts, like fingers on a hand.
+Picture: A tall sugar maple stands by a path. A child compares the shape of a leaf on a low branch with an open hand.
 
-Picture: A tall sugar maple on a quiet street. A boy in a red jacket holds up a maple leaf next to his hand to compare.
-
-[page 2]
-What does the maple need?
-A maple needs water. Its roots take water from the soil. A maple needs light and air. Its leaves catch light from the sun and take in air. The leaves make food for the tree.
-A maple needs soil to stand in. Its roots hold the tree in place.
+[page 2]  
+What does the maple need?  
+A maple needs water. Its roots take water from the soil. A maple needs light and air. Its leaves catch light from the sun and take in air. The leaves make food for the tree.  
+The soil holds its roots. The roots hold the tree in place.
 
 Picture: A cutaway of a maple. Roots in soil below, leaves in sunlight above, with arrows labeled water, air and light.
 
-[page 3]
-A maple has seeds.
-Its seeds have a paper wing. When a seed falls, the wing spins. The seed twirls down to the ground like a tiny helicopter.
-Squirrels eat its seeds. A squirrel picks up a seed and nibbles. So the squirrel depends on the maple for food.
+[page 3]  
+A maple has seeds. Squirrels eat its seeds.  
+Look up! A pair of wings spins like a tiny helicopter. Each papery wing can carry a seed down to the ground.  
+A squirrel picks up a seed and nibbles. So the squirrel depends on the maple for food.
 
-Picture: Two maple seeds with paper wings spin through the air above a lawn. A squirrel sits on the grass, holding one seed in its paws.
+Picture: Two joined, papery wings spin down. Under the sugar maple a squirrel holds one winged seed in its paws.
 
-[page 4]
-A maple gives shelter.
-Songbirds build nests in its branches. The branches hold the nest up high. The leaves are a roof over it. That is shelter.
+[page 4]  
+A maple gives shelter.  
+Songbirds build nests in its branches. The branches hold the nest up high. Leaves hide it from view. That is shelter.
 
 Picture: A small brown songbird sits in a nest in a fork of a maple. Leaves cover the nest like a roof.
 
-[page 5]
-A maple changes in the fall.
-Its leaves turn yellow, orange or red. Then the leaves fall off. In spring, new leaves grow.
+[page 5]  
+In fall, maple leaves turn yellow, orange or red and drop.
 
-Picture: A maple in three small drawings: green in summer, red and orange in fall, bare in winter.
+I plan a paper collage. One gold leaf floats down.  
+My first draft says "Tree."  
+I revise my label to say "sugar maple."  
+I edit one letter. "Sugar maple."  
+I publish my picture!
 
-[page 6]
-Some people use maple, too.
-A sugar maple has sap inside its trunk. Sap is a watery liquid. In late winter, people collect sap in buckets. They boil it until it is thick and sweet. Then it is maple syrup.
+Picture: A child arranges orange and yellow paper leaves on a paper tree. An enlarged label reads "Sugar maple."
 
-A maple needs water, light and soil. Squirrels need its seeds. Birds need its shelter. People get syrup. One tree is a home and a resource for many.
+[page 6]  
+People use sugar maples, too.  
+In early spring people collect watery sap from the tree in buckets. They boil the sap to make maple syrup.
 
-Picture: A bucket hangs from a maple trunk in the snow. A girl and her aunt pour sap into a big pot over a fire, steam rising.
+A maple needs water, light, air and soil. Squirrels eat its seeds. Birds find shelter. People get syrup.  
+My arrows explain the picture. They connect branches to the nest they support.
 
----
+Picture: At left a bucket hangs on a maple trunk beside an inset of a syrup jug. At right show light, air, roots in wet soil, a squirrel with a seed and an arrow linking a nest to its supporting branches.
 <!-- reading-text:end -->
 
-Sources (facts checked; background only, no wording copied, no outside art):
-- USDA Forest Service, Fire Effects Information System, sugar maple (paired papery-winged seeds; squirrels eat the seeds; songbirds nest in sugar maples; sap is the main source of maple syrup; fall leaves yellow, orange or deep red). https://research.fs.usda.gov/feis/species-reviews/acesac checked: 2026-11-19
-- Texas A&M Forest Service, How Trees Grow (roots take in water and anchor the tree; leaves use light, air and water to make food; new leaves open in spring). https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ checked: 2026-11-19
+## Sources
 
-Teacher notes: the word "samara" is not used with children. A Michigan state page was a planned source but refused the automated read, so it was not used. Maple syrup is a use only; no tasting is asked for. "A maple has seeds" and "Squirrels eat its seeds" are the source sentences the days point to.
+Curio Class original. The scenes and picture descriptions are invented. The sources below support the facts.
+
+- NC State Extension, Sugar Maple, Acer saccharum. Sugar maples have lobed leaves, yellow, orange or red fall foliage and paired winged fruits. They offer nesting habitat. https://plants.ces.ncsu.edu/plants/acer-saccharum/common-name/sugar-maple/ (checked: 2026-12-11).
+- US Forest Service, Silvics of North America, Sugar Maple. The fruits have papery wings. Squirrels eat sugar maple seeds. https://research.fs.usda.gov/silvics/sugar-maple (checked: 2026-12-11).
+- Yale Nature Walk, Sugar Maple. The paired winged fruits spin as they fall. https://naturewalk.yale.edu/trees/sapindaceae/acer-saccharum/sugar-maple-190 (checked: 2026-12-11).
+- Texas A&M Forest Service, How Trees Grow. Roots anchor the tree and take up water. Water rises through the trunk to the leaves. Light, water and a gas from the air help leaves make food. Buds open in spring, shoots extend and the trunk widens. https://texastreeid.tfs.tamu.edu/content/howTreesGrow/ (checked: 2026-12-11).
+- Duke Gardens, Bird Nests, American Robin. A robin can build a cup nest in a fork of branches. Leaves can hide it. The example shows blue eggs. https://gardens.duke.edu/wp-content/uploads/Duke-Gardens-Bird-Nests.pdf#page=2 (checked: 2026-12-11).
+- Michigan Department of Natural Resources, How to Make Maple Syrup. People collect sap from sugar maples in early spring and boil it down to syrup. https://www.michigan.gov/dnr/things-to-do/foraging/maple-syrup (checked: 2026-12-11).
