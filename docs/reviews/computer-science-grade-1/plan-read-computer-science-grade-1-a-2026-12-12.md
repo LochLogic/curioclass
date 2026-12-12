@@ -70,3 +70,27 @@ These seven findings belong to the unit plans. Keep the section requirements int
 - Independent traces matched the route keys. In particular the bad rug run stops one above and one left of the rug. The repaired ant finishes at row 2, column 3 facing up. The shortened-year flag edit finishes one left and one below facing right. From a downward start the fox turns toward page right. I found no wrong endpoint or unsafe live task.
 - Filtered ledger lookups support the named review cases as planned only. The vocabulary notes above concern what a teacher sees in the plan. I checked source attribution against unit field 10. The practice programs and quantities are invented. The two real uses on day 11 have dated references in s02.md:119-120. The base file rights checks are still pending, with original materials specified.
 - The timing judgments use the 30-minute day and the requested ordinary 45-second turn. Short, prepared responses are identified where the plans budget them. Actual classroom pacing, final picture cues, teacher-page disclosure text, source-row status and the unbuilt editor could not be verified in this plan-only read. No day files were reviewed.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Day 20 now tests the tap and first pivot before five reports, then exchanges at six and runs the full flag path before five more reports.
+2. Applied. The frame and day 3 keep about six minutes for 15 children. Unit 1 and the section use private action slips plus a prepared account of the move, reason and both losses. Fifteen 20-second visits including ticks leave one minute for longer turns.
+3. Applied. Unit 2 and the section overlap five day 14 table visits with repairs and independent folds. Each missed reason gets a private turn and C can use two marked traces.
+4. Applied. E12 now takes a private choice and clue followed by one spoken or signed reason. Unheard reasons return on day 14.
+5. Applied. Unit 1 qualifies all three kindergarten handoffs as planned only and supplies the cues.
+6. Applied. E3 and E4 each reserve 15 seconds to read, 15 to mark and 45 per partner. Collection follows the exit.
+7. Applied. E4 keeps a private reminder for a day 6 replay. Item 4 stays separate and unheard speech stays open.
+8. Applied. Unit 4 and E26 now change lights to benches on park signs. Only the entrance map changes the user group.
+9. Applied. Unit 2 item 4 compares two trials per machine, varying earlier examples while holding the current request fixed. The section reserves those trials.
+10. Applied. Unit 2 observation 1 now asks where the stamp lands when stamping and sliding trade places. E8 keeps the covered dot.
+11. Applied. Day 17 repairs use the rug with a private mouse retry. Only the heron asks for narration of two turns after travel.
+12. Applied. Day 2 uses a spill to explain purpose. Waiting stays on day 1, the interrupted drawing on day 4 and the token contrast on day 6.
+13. Applied. Unit 4 item 1 uses one comparison prompt and separate spaces for a match and difference. All three look-fors remain.
+14. Applied. E25 now takes one reason per card from each child in four 45-second turns after private filing.
+15. Applied. The day 11 worked guess cues the teacher to say and show the unit term once after the screen examples. It stays untested.
+16. Applied. Day 28 routes I with B to record repair and J with D to question repair, retaining separate letters on fresh tries.
+17. Applied. Day 21 secures the sort and voices the word prompt before visits. The other paper directions precede visits and the oral strip stays covered.
+18. Applied. Unit 1 section field 8 labels the kindergarten strip, screen and camera job planned only. Precise camera naming is new.
+19. Applied. Unit 2 section field 8 identifies goal and run as planned-only kindergarten review.
+20. Applied. Unit 3 section field 8 identifies bug, block, run and test as planned-only kindergarten review and the tap event as new.
+21. Applied. Unit 4 section field 8 puts the planned-only kindergarten question and count review before the day 23 record.

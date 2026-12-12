@@ -36,3 +36,12 @@ The unit owner should resolve the two day 31 evidence problems and the choice se
 | Elimination | 0 | 1 |
 | Time allocation | 0 | 1 |
 | Total | 4 | 2 |
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Item 2 now uses silent baking, leaf and bean pictures after securing the links. The private account retains separate user and job marks.
+2. Applied. Item 3 gives an invented shop history before the shuffle. The camera faces stay neutral and the order is secured before the change prompt.
+3. Applied. Every R2 child fixes a scene and device after any R1 choices. The teacher records the device and judges only the missed component.
+4. Applied. Unit 5 field 3 marks both kindergarten handoffs planned only and supplies their pictures in the openers.
+5. Applied. Item 3 offers drawing or speech before any choices. Record the path and give full credit for a correct choice.
+6. Applied. Day 30 counts the five-minute return and seven-minute strip as practice, switches at 3½ minutes and separates feedback from the final three minutes of collection.
