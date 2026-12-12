@@ -2094,3 +2094,6 @@ s02-P26-spaces,Indicates all five because both strips have five spaces.,,,P,Use 
 s02-P28-left,Skips one of the three squares and reports two.,,,K,Use only observed action or words. Accept pointing or signing.
 s02-P30-talk,Includes the two empty spaces.,,,x,Record only what the child actually showed or said.
 s02-P31-talk,Says the label must change because the squares spread out.,,,B,Record only what the child actually showed or said.
+s02-P34-talk,Says the tag needs a bigger number because the squares spread out.,,,B,Use this letter only for an observed action or explanation. Record support separately.
+s02-P35-talk,"Says every spare square has to go in, even after five.",,,D,Use this letter only for an observed action or explanation. Record support separately.
+s02-P36-talk,Says both still have eight after one square joins.,,,H,Use this letter only for an observed action or explanation. Record support separately.
