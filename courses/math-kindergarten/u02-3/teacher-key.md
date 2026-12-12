@@ -10,85 +10,122 @@ credit: All ours.
 
 Keep this key off student pages and displays. Use shown, shown with help, not yet seen. Read each single stem from its data row. A correct paper product cannot establish unheard counting or reasoning.
 
-
 ## s02-X25
 
 Eight fish, each marked once.
 
-Shown: Eight fish, each marked once. | Not yet seen: Skips one fish. (K).
+Look for one mark per fish. Hear children 1 to 6 count during the same action. Judge their sequence separately. Other paper cannot establish number words.
 
-Observed errors: K: Skips one fish.; L: Visits one fish twice..
+Shown: Eight fish, each marked once.
+
+Not yet seen: Skips one fish (error K).
+
+Error K. Skips one fish. Error L. Visits one fish twice.
 
 ## s02-O25
 
 Five squares, each counted once.
 
-Shown: five unique visits. | Not yet seen: an observed omitted or repeated square.
+Partner practice on the corrected five-square route, not the fish exit. No additional individual interview. Retain the corrected paper.
 
-Observed errors: L: Visits a square twice while counting the repaired route..
+Shown: five unique visits.
+
+Not yet seen: an observed omitted or repeated square.
+
+Error L. Visits a square twice while counting the repaired route.
 
 ## s02-X26
 
-Only the close-together column ringed.
+Only the right column of ten mugs ringed.
 
-The spread-out column has nine mugs; the close-together column has ten. Links and counting marks are optional and not scored. Ringing both is not yet seen and gets no letter by itself.
+Nine widely spaced mugs face ten closer ones. Count marks and linking are optional. Diagnose spacing only from words or observed actions.
 
-Shown: Only the close-together column ringed. | Not yet seen: Rings only the spread-out column. (B).
+Shown: Rings the closer column.
 
-Observed errors: B: Rings only the spread-out column. If the child was seen skipping or repeating a mug, record K or L instead.
+Not yet seen: Explains that the longer column must have more (error B).
+
+Error B. Explains that the longer column must have more. Error K. Skips one mug while counting. Error L. Counts one mug twice.
 
 ## s02-O26
 
-Same; every cup has a partner.
+Equal amounts.
 
-Shown: Same; every cup has a partner. | Not yet seen: Wide row called more. Diagnose only from the observed action or heard words.
+Accept equality in words or matching counts. No reason required.
 
-Observed errors: B: Wide row called more..
+Shown: Four on each side.
+
+Not yet seen: Says the wider row has more because it spreads farther (error B).
+
+Error B. Says the wider row has more because it spreads farther.
 
 ## s02-X27
 
-Nine-to-nine peg pair with nine unique links.
+Nine peg pairs, with each peg linked exactly once across the two groups.
 
-Shown: Nine-to-nine peg pair with nine unique links. | Not yet seen: Calls six and eight equal because their frame outlines have the same size (B).
+Accept any complete one-to-one pairing. A choice without links leaves the match unseen. Use P only when the child cites equal capacity.
 
-Observed errors: B: Calls six and eight equal because their frame outlines have the same size..
+Shown: Nine links between peg groups, no extras.
+
+Not yet seen: Calls six and eight equal because both frames have ten spaces (error P).
+
+Error P. Calls six and eight equal because both frames have ten spaces.
 
 ## s02-O27
 
-Every shell has one partner.
+Every shell has a partner, or there are four in each row.
 
-Shown: Every shell has one partner. | Not yet seen: Wide row called more. Diagnose only from the observed action or heard words.
+Accept complete pairing or matching counts. Repeating “same” alone gives no reason.
 
-Observed errors: B: Wide row called more..
+Shown: Every shell has one partner.
+
+Not yet seen: Wide row called more. Diagnose only from the observed action or heard words.
+
+Error B. Calls the wider row more because it spreads farther.
 
 ## s02-X28
 
 Six as five and one; nine as five and four; stars indicated.
 
-Shown: Six as five and one; nine as five and four; stars indicated. | Not yet seen: Calls six more because its source cluster is wider. (B).
+Credit any correct frame comparison of six and nine with stars indicated. Record recognition of a full five separately.
 
-Observed errors: B: Calls six more because its source cluster is wider..
+Shown: Six as five and one; nine as five and four; stars indicated.
+
+Not yet seen: Calls six more because its source cluster is wider (error B).
+
+Error B. Calls six more because its source cluster is wider.
 
 ## s02-O28
 
-Both have five; eight has three more.
+Each has a full five and the second group has extra disks.
 
-Shown: Both have five; eight has three more. | Not yet seen: Eight called fewer despite its extras. Diagnose only from the observed action or heard words.
+Accept any comparison using a full five in each frame and the extra disks in the larger group. No difference required.
 
-Observed errors: I: Eight called fewer despite its extras..
+Shown: Both have five; eight has three more.
+
+Not yet seen: Eight called fewer despite its extras. Diagnose only from the observed action or heard words.
+
+Error I. Eight called fewer despite its extras.
 
 ## s02-X29
 
 Any clearly countable group of more than three flowers; four to ten are examples, six is one sample.
 
-Shown: Six flower marks, more than three. | Not yet seen: Draws two and explicitly calls it more (error I).
+Three-flower reference, no prefilled response.
 
-Observed errors: I: Draws two and explicitly calls it more..
+Shown: Six flower marks, more than three.
+
+Not yet seen: Draws two and explicitly calls it more (error I).
+
+Error I. Draws two and explicitly calls it more.
 
 ## s02-O29
 
-Three marks are extra.
+The crosses have unmatched extras.
 
-Shown: Three marks are extra. | Not yet seen: Eight called fewer. Diagnose only from the observed action or heard words.
+Accept pointing to the unmatched crosses or explaining the matches.
 
-Observed errors: I: Eight called fewer..
+Shown: Three crosses are left.
+
+Not yet seen: Calls the eight crosses fewer despite their extras (error I).
+
+Error I. Calls the eight crosses fewer despite their extras.
