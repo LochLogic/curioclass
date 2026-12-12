@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: math-kindergarten
 unit: 5.3
 stretch: 5
@@ -8,4 +9,4 @@ credit: All ours.
 ---
 # Day 100 teacher reference
 
-Use the [combined day 100 page](assessment-100.md) once. Keep both album pictures covered until the split rows and equation are finished. Read one prompt at a time from the [private key](key-teacher.md).
+Use the [combined day 100 page](assessment-100.md) once. Keep the story and both album pictures covered until the split rows and equation are finished. Read one prompt at a time from the [private key](key-teacher.md).
