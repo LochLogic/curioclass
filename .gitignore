@@ -28,6 +28,7 @@ data/pipeline/runner/
 build/
 
 # working folders of the run scripts and AI platforms (were in .git/info/exclude until 2026-11-24)
+/_work/          # lane worktrees + tools on the PC (S:\CurioClass\_work, re-baseline 2026-12-12)
 drafts/
 /_scratch/
 /_queue.txt
