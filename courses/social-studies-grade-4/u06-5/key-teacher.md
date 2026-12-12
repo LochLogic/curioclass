@@ -78,7 +78,7 @@ Teacher only. Keep this key apart from student pages and held records. Use one s
 - **X125a** asks: Complete the mechanic and farm specialization, sales and purchases table.
   - Answer: Mechanic uses repair skills/tools, sells repairs and buys grain for food. Farm uses land/skills, sells grain and buys repairs.
   - Wrong: Both supply every need alone. (error V, Predicted response; one error only. Shape: Follow unseen worker/business exchanges in a complete table)
-- **X125b** asks: The mechanic ranks saving first, a notebook second and a snack third, and chooses saving. Name the opportunity cost.
+- **X125b** asks: Using the ranking, name the mechanic's opportunity cost of saving.
   - Answer: The notebook, the next-best current choice forgone; the snack, ranked third, is not the opportunity cost.
   - Wrong: Saving destroys the money. (error x, Separate saving misconception, filed under x; Z covers naming every unchosen option)
   - Wrong: Every choice not taken is the opportunity cost. (error Z, Predicted response; one error only. Shape: Name the next-best choice given up)
