@@ -36,16 +36,16 @@ Record columns: assigned route; repair components; exit judgment; exit map evide
   - Answer: The dotted area is reeds. The square is west of the circle: north points down, so page-right is west. Both caption repairs needed.
   - Wrong: The square is east of the circle. (error B, Use the downward north arrow)
   - Wrong: The dotted area is water. (error A, Uses appearance rather than the supplied reeds key)
-- **P41-B** asks: Measure U to V. Find its distance using this new scale bar.
+- **P41-B** asks: Show how your ruler and this scale bar give the distance from U to V.
   - Answer: 315 kilometers: U-V is 3 centimeters, bar 2 centimeters represents 210 kilometers; one bar plus half: 210+105. Accept 294 to 336 for 2.8 to 3.2 centimeters.
   - Wrong: 210 kilometers. (error M, Omits the half-bar portion)
 - **P41-C** asks: Repair the two marked points using the coordinate labels.
   - Answer: Move A from 60 N, 50 W to 50 N, 60 W. Move B from its cell to the 40 N, 70 W crossing. Each correction uses the printed target record.
   - Wrong: A stays at 60 N, 50 W. (error G, Read target latitude then longitude)
-- **P41-D** asks: Judge the made-up shelter leaflet using the separate grounds map.
-  - Answer: The shelter is east of the pond as claimed: map places it to the right with north up. The map cannot show that it is the quietest place. Both the location support and the preference limit are needed.
-  - Wrong: The right location proves quietest. (error C, A location detail cannot establish a preference)
-- **P41-CP** asks: Repair the division card using its reference.
+- **P41-D** asks: Explain what the map tells you about each claim in the shelter leaflet.
+  - Answer: The map supports the shelter's location east of the pond. It lies to the right with north up. The map cannot establish which spot is nicest. Look for both judgments with reasons.
+  - Wrong: The right location proves this is the nicest spot. (error C, A location detail cannot establish a preference)
+- **P41-CP** asks: Explain how the reference helps you correct the card about both places.
   - Answer: New Brunswick is a province within Canada; Durango is a state within Mexico. Neither is an independent country.
   - Wrong: Both are independent countries. (error E, Distinguish a division from its containing country)
 - **X41** asks: Explain whether the new map supports the card's claim.
