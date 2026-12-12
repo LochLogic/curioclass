@@ -2208,3 +2208,8 @@ s06-G118-1,2,2,2,x,Starting group unchanged. Replay the move with squares and ch
 s06-G118-2,4,4,4,x,Starting group unchanged. Replay the move with squares and check immediately.
 s06-G118-3,1,1,1,x,Starting group unchanged. Replay the move with squares and check immediately.
 s06-G118-4,5,5,5,x,Starting group unchanged. Replay the move with squares and check immediately.
+s06-R104-3,Counts just the top row and stops at five.,,,A,Use the letter only for the observed method. Describe other responses.
+s06-R104-4,Says seven after skipping one square.,,,A,Use the letter only for the observed method. Describe other responses.
+s06-P105-2,Moves all four past fourteen.,,,C,Use the letter only for the observed method. Describe other responses.
+s06-P106-2,Keeps selecting until all three move.,,,C,Use the letter only for the observed method. Describe other responses.
+s06-P106-3,Leaves one outside and stops at nineteen.,,,x,Use the letter only for the observed method. Describe other responses.
