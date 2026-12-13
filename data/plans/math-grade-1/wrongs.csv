@@ -496,3 +496,23 @@ s01-D2r-fewer,"The larger count of the child's two groups given as the differenc
 s01-D2r-fewer,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 1 for kites and puffs, unless that word is the right difference",,,B,Stopping word instead of the steps.
 s01-X5b,"0, after stepping back five from 5",5-5,0,I,Treats plus as taking away.
 s01-X12a,"6 stars, with one stroke skipped",7-1,6,E,One star tally left uncounted; use E only when the marks show the skipped stroke.
+s01-P2-rep-1,5,4+2-1,5,A,Four said as the first new word.
+s01-P2-rep-2,"7, after counting every square from one",,,C,"Right total, start not held."
+s01-P3-rep-1,7,5+3-1,7,A,Five said as the first new word.
+s01-P3-rep-2,"7, after counting every square from one",,,C,"Right total, start not held."
+s01-P3-syn,4,4+1-1,4,A,Four said as the step.
+s01-P4-rep-1,9,8+2-1,9,A,Eight said as the first new word.
+s01-P5-rep-1,6,8-3+1,6,A,"Eight said as the first word taken away: eight, seven, six."
+s01-P5-rep-2,5,,5,B,The stopping word given instead of the two steps.
+s01-P6-rep-1,7,3+5-1,7,A,Three said as the first new word.
+s01-P6-rep-2,7,,7,B,The stopping word given instead of the three steps.
+s01-P6-rep-3,"10, after counting every square from one",,,C,"Right total, start not held."
+s01-P6-rep-4,0,3-3,0,I,Three walked back on seeing plus.
+s01-P7-rep-1,7,9-3+1,7,A,Nine said as the first word taken away.
+s01-P7-rep-2,8,,8,B,The stopping word given instead of the three steps.
+s01-P8-rep-1,"8 counted on the mats, one object on two mats",,,D,One object placed in two groups.
+s01-P8-rep-2,5,,5,E,One object left out.
+s01-P9-rep-1,"9 marks, one shape in two columns",,,D,One shape recorded twice.
+s01-P9-rep-2,Marks with no labels,,,G,Columns left unlabeled.
+s01-P9,One fewer mark than slips,,,E,A slip left out.
+s01-P10-rep-1,3,,3,E,One answer left without a mark.
