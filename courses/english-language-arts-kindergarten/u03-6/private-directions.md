@@ -5,7 +5,7 @@ unit: 3.6
 version: draft, not yet taught
 credit: ours
 ---
-# Private reading directions
+# Read-aloud directions
 
 ## Days 102 to 118
 
@@ -67,7 +67,7 @@ courses/english-language-arts-kindergarten/texts/gk-u3-05-b.md then courses/engl
 
 courses/english-language-arts-kindergarten/texts/gk-u3-01-b.md then courses/english-language-arts-kindergarten/u03-9/cards-exits-115-118.md. 01-b p.2 first three sentences starting with First. “Read each pair from left to right.” “Which note shows how the rain gets into the ground?” Later show courses/english-language-arts-kindergarten/texts/gk-u3-sc.md set 18 strip 5 alone, then courses/english-language-arts-kindergarten/u03-9/cards-exits-115-118.md E118b. Do not voice the strip. “Which picture fits the sentence you read?”
 
-### Private rotations
+### Individual turns
 
 Use courses/english-language-arts-kindergarten/u03-2/print-card.md. Read “A tree grows. Its leaves open.” Turn. “Birds rest.” Say “Follow my words.” “Show where I said leaves.” “Mark the spaces between words.”
 

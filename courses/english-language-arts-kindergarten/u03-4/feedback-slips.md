@@ -1,22 +1,13 @@
 ---
-piece: blank
+piece: story
 course: english-language-arts-kindergarten
 unit: 3.4
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---
-# Feedback slips
+# Preparing the animal feedback slips
 
-A small slip to be stapled to the animal piece on day 96 (after the piece is made), and read to the child. One slip, one next step.
+Print one copy of [My next step](next-step-slips.md) per child on day 96. If needed, copy the three steps onto paper strips by hand.
 
-Name ______________________
-
-My next step is (circle one):
-
-- Name the animal.
-- Add one fact from a card.
-- Show the card.
-
-The teacher writes the step and reads it aloud. The child adds it on the next piece day. The slip is kept with the piece and the revised piece so the two can be compared.
-
-A room with nothing: cut a strip of paper and write the three steps by hand.
+After class, circle one step and write a line for the child. Staple the slip to the animal piece. Read the step quietly to the child on day 97. Keep the same slip with the original and the revision through day 99.

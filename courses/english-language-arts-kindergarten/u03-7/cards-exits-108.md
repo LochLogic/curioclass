@@ -5,7 +5,7 @@ unit: 3.7
 version: draft, not yet taught
 credit: ours
 ---
-# Private sheets
+# Exit ticket for day 108
 
 E108a
 

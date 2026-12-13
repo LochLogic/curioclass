@@ -5,7 +5,7 @@ unit: 3.9
 version: draft, not yet taught
 credit: ours
 ---
-# Private sheets
+# Exit tickets for days 115 to 118
 
 E115a
 
