@@ -31,6 +31,7 @@ Underline present government evidence in the retained Cherokee Nation card.
 
 ## Group 3: grid or extent
 Trace separate parallel and meridian paths on the numbered-stars grid.
+For an order cue, point to the latitude number first, then longitude.
 Compare two fresh made-up windows. Close view labels Elm Road and a field.
 The wider view outlines the same town and labels only the field.
 
@@ -45,3 +46,5 @@ Given claim: The maps provide different location information.
 Supplied links: R shows the bus stop nearby; S shows the wider district.
 Highlight each map name and its linked detail.
 Underline the supplied reason: nearby and district locations describe different extents.
+For a limits cue, consider what an unlabeled home would mean.
+For a reader cue, consider why a visitor needs the bus stop.

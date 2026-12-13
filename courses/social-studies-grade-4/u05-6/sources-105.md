@@ -21,6 +21,7 @@ After costs, the king must receive part of the profits.
 
 Parks Canada gives visitors this later account. The plaque text gives no writing date.
 
+Cabot carried the king’s written permission to sail.
 In 1497, Cabot sailed from Bristol seeking a western way to Asia.
 He reached the east coast of Canada.
 The accounts leave the exact spot uncertain.

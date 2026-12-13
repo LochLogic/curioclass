@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Include processing and sales for C and D.
+
 Compare resource links to settlement and movement with our Northeast case.
 
 ________________________________________________

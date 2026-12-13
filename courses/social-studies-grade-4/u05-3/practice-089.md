@@ -24,3 +24,19 @@ __________________________________________________
 __________________________________________________
 
 __________________________________________________
+
+## War accounts
+
+Use each source letter with one wartime detail. Short notes are enough.
+
+Mexico's view of the campaign _______________________________
+
+One Tejano company's action _________________________________
+
+Some Californios' response __________________________________
+
+What the border changed for the Kumeyaay ____________________
+
+Use the two Slidell summaries. Name one missing firsthand voice.
+
+____________________________________________________________

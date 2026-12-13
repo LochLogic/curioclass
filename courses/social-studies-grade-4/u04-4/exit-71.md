@@ -18,7 +18,7 @@ Trace Cartier's next river leg, using the travel note.
 
 ![River inset](exit-71-inset.svg)
 
-Caption: The account says rapids prevented further travel west.
+Caption: Find both sets of zigzags near Hochelaga.
 
 Explain how the inset limits a claim of an open westward sailing route.
 

@@ -10,6 +10,8 @@ credit: ours
 Teacher only. Keep out of student packets.
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
+Before day 22, put a loose slip over the frame space on Side 1. Have children write the four blank headings on the slip. Save it for day 23 and file both sides of the worked page.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 17
