@@ -117,7 +117,7 @@ Check this picture.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 3 + 0; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -167,7 +167,7 @@ Check this picture.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 4 + 0; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -217,7 +217,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 3 - 2; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -267,7 +267,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 4 - 3; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -317,7 +317,7 @@ Check this picture.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 5 - 0; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -367,7 +367,7 @@ Check this picture.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Quiet correction, three minutes, no maker/checker game: read 5 - 5; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -777,7 +777,7 @@ Sort these pictures onto their mats.
 
 Key: Four rings on the ring mat, two tabs on the tab mat, empty key mat.
 
-Look for: Four loose ring cards and two loose tab cards; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded Model/Connected work minutes. | Shape: Sort a complete new reserved icon set, separate from the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Four ring pictures and two tab pictures, each linked to its mat by a drawn line; nothing is cut; mat icons sit above a label line and are not counted; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded Model/Connected work minutes. | Shape: Sort a complete new reserved icon set, separate from the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
 
 Shown: Every card on its matching mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Tab placed on ring mat.
 
