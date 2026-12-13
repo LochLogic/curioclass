@@ -1,24 +1,14 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 2.5
 version: draft, not yet taught
 credit: ours
 ---
-# Action cards: un- and re-
+# Act it out
 
-Real things to act out and say, for day 53. Each pair gets three things: a box, a cup and a bow. Hand-drawn picture cards of the same acts go on the wall.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 720 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">pack</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">unpack</text></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">play</text></g><g transform="translate(540 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">replay</text></g></svg>
 
-- **pack and unpack a box:** put things into the box; take them out. un- means the opposite.
-- **fill and refill a cup:** pour water in; pour again. re- means again.
-- **tie and retie a bow:** make a bow; undo it and make it again. un- and re- together.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">unclip</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">untie</text></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">retie</text></g></svg>
 
-Also act "packed": the box is finished packing, it already happened (-ed).
-
-## How to use them
-
-The teacher models one: "I pack the box. Now I unpack it. Now I repack it." Children act each word and say it. Ask one question each time: What does the changed word tell about what the person does? Words with pre-, -ful, -less and -ing are only heard on this day, not taught.
-
-## Key (teacher)
-
-Un- gives the opposite; re- gives again; -ed gives the past. A child who names only the base word ("tie") for retie has ignored the word part (AD).
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 360 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">played</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="77" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">jumped</text></g></svg>

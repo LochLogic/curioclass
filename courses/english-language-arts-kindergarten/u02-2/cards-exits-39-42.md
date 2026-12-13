@@ -5,39 +5,22 @@ unit: 2.2
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 39 to 42
+# Reading the exit cards
 
-Sheet C41 goes with pages of the day's own text, read aloud again; it is not made up. For the other cards, say aloud each time: "This card is made up for practice." Read each card twice with its picture. Print "invented for practice" in small letters at the foot of every card but C41. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. None of these cards is shown in teaching.
+Keep this copy at your table. Read each question aloud and pause for one response. Say "This is made up for practice" for invented scenes. Read their accounts twice. Keep drawings private until all linked turns finish. Start each row at the left. Show only the current picture.
 
-## Day 39 pictures P39a and P39b: more than one
+## Day 39
 
-**P39a:** a frog, then the same picture with two frogs, side by side.
+Use card 39. Show P39a. Here is one frog. Now there are two. Two what? Show P39b. One peach. What do we call these together?
 
-**Spoken, to the day's six (item a):** "There is one frog. Now there are two. Say it: two what?"
+## Day 40
 
-**P39b:** a peach, then two peaches, side by side. **Item b:** "One peach. Now two. Say it: two what?" The two items are marked apart.
+Use card 40. Show P40. The girl waits. Pause. Say the whole sentence with her place in it.
 
-## Day 40 picture P40: waiting
+## Day 41
 
-**Picture:** a girl waits under a porch roof while rain falls on the steps.
+Use card 41. Read Rain and Snow page 1. What is the main thing this page tells us about? Offer the top strip. Then uncover the bench. Rain wets the bench in the morning. By noon the bench dries. Draw the bench at noon. Collect first. How did the bench change?
 
-**Spoken, to the day's six:** "The girl waits. Make it longer: tell where she waits."
+## Day 42
 
-## Day 41 sheet C41: Rain and Snow, pages 1 and 4
-
-**Read again:** page 1 of Rain and Snow (texts/gk-u2-01.md, selection c) for item a; the first part of page 4 for item b.
-
-**Picture strip:** three pictures in a row, each in a ring: gray clouds; a puddle; a mitten. **Mark:** point to the picture that shows what page 1 is about. **Spoken, item a:** "What is this page mostly about?" **Item b:** "What does the wind push sideways?"
-
-## Day 42 card C42: dew
-
-**Read:** "Dew shines on the grass. The sun climbs. The dew is gone."
-
-**Picture:** drops of dew on grass at dawn, then the same grass later with no drops. **Spoken, to the day's pairs:** "Tell your partner one thing you heard. Then answer your partner's question and ask one more." Partners swap, at least two exchanges each.
-
-## Key (teacher)
-
-- Day 39: item a, "frogs"; not yet "two frog" (X). Item b, "peaches"; not yet "two peach" (Y). Mark the two apart.
-- Day 40: "The girl waits under the porch roof." Not yet: "The girl waits." again (AF); "Under the porch roof." alone (AE).
-- Day 41: item a, clouds (where rain and snow come from); not yet: tiny drops or the window (B). Item b, the snowflakes; not yet: the rain or the flag (A, not what the words say).
-- Day 42: a statement, a question, an answer and a follow-up, taking turns. Not yet: both talk at once (AR); the pair stops after one question and answer (AS).
+Use card 42. Dew shines on the grass. The sun climbs. The dew is gone. Allow a private sketch. Tell one thing you heard. Ask about it. Answer your partner. Ask one more. Give a reply. Swap.

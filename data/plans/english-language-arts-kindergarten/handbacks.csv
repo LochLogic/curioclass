@@ -4,79 +4,177 @@ from_day,to_day,what,where,minutes,error,note
 2,9,s01-X2b,reopen,4,I,"match word cards and picture cards to the credit labels, only if many still miss it"
 3,4,s01-X3v2 s01-X3b,reopen,5,E,"Private return after linked turns. Choose E or D. Try a detail question or a related follow-up. Everyone has a paper response. Group 3 has six private 45-second places on day 3. The other four groups have their own turns on days 4, 6, 7, 9. Leave an unheard answer blank."
 4,6,s01-X4v2 s01-X4b,repair,5,B,"Private return after linked turns. One shared repair across E4 and A1 to A6. Match a fresh action or try a new exchange. Everyone has a paper response. Group 4 has six private 45-second places on day 4. The other four groups have their own turns on days 6, 7, 9, 10. Leave an unheard answer blank."
+5,6,s01-A1 s01-A2 s01-A3 s01-A4 s01-A5 s01-A6 s01-A1b s01-A2b s01-A5b s01-A5c s01-A5d s01-A5e s01-A5f s01-A6b s01-A6c,repair,0,,Return dated observations privately within the same five minutes as E4. Choose one priority only.
+5,6,t samples,response,9,N,Use the most common letter or tracking need for the fresh try.
 6,7,s01-X6 s01-X6b,repair,5,M,"Private return after linked turns. Choose A or M. Add a stated action to a topic. Everyone has a paper response. Group 5 has six private 45-second places on day 6. The other four groups have their own turns on days 7, 9, 10, 11. Leave an unheard answer blank."
 7,8,s01-X7 s01-X7b,reteach,7,M,"Private return after linked turns. Include the two most frequent needs from days 1 to 7. Use puppet contrasts and paired tries. Everyone has a paper response. Group 1 has six private 45-second places on day 7. The other four groups have their own turns on days 9, 10, 11, 12. Leave an unheard answer blank."
+7,8,a and t samples,response,10,AA,Contrast the most missed component and retry with models hidden.
+8,9,s01-X8 s01-X8b,reopen,0,,Send the privately reviewed retry sheet back in the entry folder. The child had an immediate unscored response. No second try or lesson. Sample six for this unscored retry without advancing the teaching roster.
 9,10,s01-X9v2 s01-X9b,reopen,5,K,"Private return after linked turns. Place two details under one topic. Everyone has a paper response. Group 2 has six private 45-second places on day 9. The other four groups have their own turns on days 10, 11, 12, 13. Leave an unheard answer blank."
 10,11,s01-X10 s01-X10b,reopen,5,V,"Private return after linked turns. Compare a size word with a real object. Everyone has a paper response. Group 3 has six private 45-second places on day 10. The other four groups have their own turns on days 11, 12, 13, 14. Leave an unheard answer blank."
 11,12,s01-X11 s01-X11b,reopen,5,T,"Private return after linked turns. Restate the feel rule and sort again. Everyone has a paper response. Group 4 has six private 45-second places on day 11. The other four groups have their own turns on days 12, 13, 14, 15. Leave an unheard answer blank."
 12,13,s01-X12 s01-X12b,reopen,5,AE,"Private return after linked turns. Choose AE or V. Contrast opening with closing or check a texture. Everyone has a paper response. Group 5 has six private 45-second places on day 12. The other four groups have their own turns on days 13, 14, 15, 16. Leave an unheard answer blank."
+12,13,cycle 1 check,response,10,O,"Return writing and sound notes. Five minutes on one contrast, three to retry and two to collect."
 13,14,s01-X13 s01-X13b,reopen,5,W,"Private return after linked turns. Compare two finger motions. Everyone has a paper response. Group 1 has six private 45-second places on day 13. The other four groups have their own turns on days 14, 15, 16, 20. Leave an unheard answer blank."
 14,15,s01-X14v2 s01-X14b,reopen,5,K,"Private return after linked turns. Choose K or W. Separate details from topic or contrast movements. Everyone has a paper response. Group 2 has six private 45-second places on day 14. The other four groups have their own turns on days 15, 16, 20, 21. Leave an unheard answer blank."
 15,16,s01-X15,reopen,5,L,"Private return after linked turns. Contrast naming and preferring. Any private dictations still needed finish during day 15 rotations. Allow five minutes per group. Everyone has a paper response. Group 3 has six private 45-second places on day 15. The other four groups have their own turns on days 16, 20, 21, 22. Leave an unheard answer blank."
+16,17,s01-X16 s01-X16b,set-up,4,M,"Return E16 privately without coaching. Hand out the separate day 16 draft with written feedback. Everyone has a paper response. Group 4 has six private 45-second places on day 16. The other four groups have their own turns on days 20, 21, 22, 23. Leave an unheard answer blank."
+16,17,"day 16 opinion side with written feedback, s01-O1",revision,8,L,"Read comments by cue, children revise their own piece. Offer private dictation during Share and tidy or Rotations."
+16,17,h and p samples,response,10,N,Choose one contrast from days 14 to 16. Model and retry.
+16,18,"day 16 opinion side, written feedback and day 17 revision for s01-O4",assessment,0,L,"the day 16 piece, revised on day 17, is scored after class from the portfolio; no child minutes"
+16,19,s01-X16 s01-X16b,fact,15,M,Repair missing topic or motion on a fresh example. Work from the returned notes.
+17,18,s01-O1 revised opinion side,portfolio,0,,Hold privately for O4 after class. Do not add another performance.
+17,19,s01-O2 s01-O3,partner,10,C,Return the talk record in private. Use two five-minute rounds for turn taking and linked replies.
+18,19,s01-O4,reteach,7,L,Return record privately. Repair L or X before the eight-minute unscored retry.
+18,19,"letter, word and beat notes",response,10,,Pick one contrast and retry on a fresh strip.
+18,34,s01-O4,response,5,L,"small group by recorded target: say the preference sentence, then the fresh card"
+19,20,s01-X19,words,0,,Send the privately reviewed retry sheet back in the entry folder. The child had an immediate unscored response. No second try or lesson. Any private dictations still needed finish during day 19 rotations. Allow five minutes per group. Sample six for this unscored retry without advancing the teaching roster.
 20,21,s01-X20v2,reopen,5,B,Compare Mira welcoming the lion with joining the zoo game. Use separate panels for each actor.
 20,21,cycle 2 check,response,10,O,"Return the two spellings and the name and sound record. Model one needed contrast for five minutes, retry on fresh strips or cards for three, then record for two. Use only the missed component."
+20,21,s01-X20b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
 21,22,s01-X21v2,reopen,5,B,"Reread the last sentence of Mira Makes a Road, page 3. Compare Mira thinking beside the road with the road alone."
+21,22,s01-X21b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
 22,23,s01-X22v2,reopen,5,A,"Reread Mira Makes a Road, page 9. Point to “She hummed her tune” as Mira adds a block."
 22,23,n and c practice,response,10,N,"say the name, then the sound with the letter card"
+22,23,s01-X22b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
 23,24,s01-X23v2,reopen,5,A,Return the paper and note. Compare the builder and helper panels with the final sentence about trying and asking for help.
+23,24,s01-X23b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
 24,25,s01-X24,reopen,5,E,the teacher models one question that gets the missing help; children echo it
+24,25,s01-X24b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
 25,26,s01-X25cv2,reopen,5,I,"one repair, the most common of I, J and AC: match word and picture labels to real credit lines, or close the booklet and find the outside back"
+25,26,s01-X25av2 s01-X25bv2 s01-X25d s01-X25e s01-X25f,reopen,0,,Together with the day 25 Exit box. Return all papers and the two private turns per prompt. Use one shared repair.
 26,27,s01-X26,reopen,5,AJ,"Return the drawing and note. Replay the speaker’s pick or model a clarification question, whichever is needed most. Use a different pick to retry."
 26,27,cycle 3 check,response,10,N,"Return the two spellings and the name and sound record. Model one needed contrast for five minutes, retry on fresh strips or cards for three, then record for two. Use only the missed component."
+26,27,s01-X26b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
+27,29,day 27 portrait with written feedback,revise,20,M,Return the portrait privately and revise before scoring.
 27,30,s01-X27,reopen,0,K,Return all day 27 papers privately. Use the five minutes shared with the interview notes for one priority.
+27,30,day 27 portrait revised on day 29 for s01-P1,assessment,0,,Score the saved work after class.
+27,30,s01-X27b,reopen,0,M,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
+28,30,s01-I1 s01-I2 s01-I3 s01-I1b s01-I1c s01-I1d,reopen,0,,Return interview observations after both groups finish. Share the day 29 repair slot.
+28,32,s01-B1 s01-B2 s01-B3 s01-B4 s01-B5 s01-B6 s01-B7 s01-B8 s01-B9 s01-B10 s01-B11 s01-B12 s01-B1b s01-B1c s01-B2b s01-B2c s01-B2d s01-B10b s01-B11b s01-B11c s01-B11d s01-B12b s01-B7b s01-B8b,reopen,0,,Private folders at entry after all four roster groups. Hold incomplete components separately for day 34.
 29,30,s01-I4 s01-I5 s01-I6 s01-I4b s01-I4c s01-I4d,reopen,5,D,"One five-minute repair in total. Choose the most frequent E27 or interview miss: model a topic and its details, a pause, a follow-up or a question as appropriate."
+29,32,s01-B13 s01-B13b s01-B13c s01-B14 s01-B14b s01-B14c s01-B14d,reopen,0,,Private folders at entry after all four roster groups. Hold incomplete components separately for day 34.
+29,34,s01-I6,response,5,D,"small group by recorded target: model a follow-up question, then a fresh exchange"
 30,31,s01-P1,reopen,5,M,add one fact the picture shows to the named topic
+30,31,s01-X30,reopen,0,A,Return privately with the portrait comments. Keep the fox response unscored.
+30,31,s01-X30b,oral,5,Q,"For the six sampled, return notes privately. Contrast bell and bed with bell and well if needed. Unscored."
+30,34,s01-P1,response,5,M,"small group by recorded target: name the toy, add one fact, then the fresh card"
 31,32,s01-X31v2,reopen,5,R,"one repair, the more common of R and B: say the whole word and tap its beats, or lay the picture beside the sentence"
-32,33,s01-X32,reopen,5,W,"Compare two motions, temperatures or time words. Use one contrast and a fresh try."
+31,32,s01-X31b,reopen,0,R,Share the day 31 repair slot. Return six private notes with the strips.
 31,33,s01-T2 s01-T2b,rotation,25,,"Folio B question and reply. Five groups of six, three 90-second pairs per group plus 30 seconds to move. Keep feedback private until day 34."
+31,33,s01-T1 s01-T1b s01-T1c s01-T3 s01-T3b,observations,8,,Up to eight one-minute turns for unheard day 31 parts only. Keep the record private until day 34.
+31,34,s01-T4 s01-T4b s01-T4c,rotation,25,,Five groups of six. Three pairs each get 90 seconds plus 30 seconds per group to move.
+31,34,s01-T1 s01-T2 s01-T3 s01-T4 s01-T1b s01-T2b s01-T3b s01-T4b s01-T4c s01-T1c,booklet,5,,Give the full private Folio B record after the last linked reply. Use the final five-minute return.
+32,33,s01-X32,reopen,5,W,"Compare two motions, temperatures or time words. Use one contrast and a fresh try."
 32,33,s01-V1 s01-V2 s01-V3 s01-V4 s01-V5 s01-V6 s01-V7 s01-V1b s01-V2b s01-V3b s01-V6b s01-V7b s01-V2c s01-V4b s01-V4c,observations,7,,Return the record privately. Use at most seven one-minute turns for gaps only.
 32,33,s01-C4 s01-C4b s01-C4c s01-C4d s01-C4e s01-C4f s01-C4g,response,10,AA,Return the cycle 4 record. Group by missing component for a fresh try.
+32,33,s01-X32b,reopen,0,AI,"Return six notes with the strips. Use the five minutes for one priority only, including part versus opposite if needed."
 32,34,s01-C5 s01-C5b,repair,15,AF,"repair with a contrasting example, then a fresh oral retry"
-29,34,s01-I6,response,5,D,"small group by recorded target: model a follow-up question, then a fresh exchange"
-30,34,s01-P1,response,5,M,"small group by recorded target: name the toy, add one fact, then the fresh card"
-18,34,s01-O4,response,5,L,"small group by recorded target: say the preference sentence, then the fresh card"
-16,18,"day 16 opinion side, written feedback and day 17 revision for s01-O4",assessment,0,L,"the day 16 piece, revised on day 17, is scored after class from the portfolio; no child minutes"
+33,34,s01-X33,response,0,L,"Private folder at entry. Return only observed turns. If needed, use the opinion group’s existing five minutes."
+34,35,s01-X34 s01-X34b s01-X34c,hook,0,M,"Day 34 portfolio holds the unscored drawing, label and Exit box. Give immediate private feedback after linked responses. Send folders back at entry without a new try."
 35,36,s02-X35av2,repair,5,B,"one repair, the more common of B and A: topic picture on top and three detail pictures below, then one fresh page"
+35,36,s02-X35bv2,repair,0,A,Share the E35 repair. Choose A or B and give one fresh try.
 36,37,s02-X36,repair,5,AE,"one repair, the more common of AE, F and E: say who or what, then what it does, with two cards"
 37,38,s02-X37v2,repair,5,AB,"one repair: point to the word first, then ask about it"
 38,39,s02-X38a,repair,5,I,"one repair, the more common of I, F and AT: match two pictures and say the one thing that is different"
+38,39,s02-X38b,repair,0,AT,"Return with E38. Choose one of I, F or AT in the same five minutes."
 39,40,s02-X39a,repair,5,X,"one repair, the more common of X and Y: say one and two with objects and picture cards"
+39,40,s02-X39b,repair,0,Y,Return with E39. Choose X or Y in the same five minutes.
 40,41,s02-X40,repair,5,AF,"one repair, the more common of AF and AE: add where, then when, to one sentence with word cards"
 41,42,s02-X41av2,repair,5,B,"one repair, the more common of B and A: topic card on top, detail cards under, one fresh page"
+41,42,s02-X41bv2,repair,0,A,Return with E41. Choose A or B in the same five minutes.
 42,43,s02-X42,repair,5,AR,"one repair, the more common of AR and AS: pass the token, puppets first, then pairs"
 43,44,s02-X43a,repair,5,Z,"one repair: match who to a person, then try where, with six picture cards"
+43,44,s02-X43b,repair,0,Z,Return both question prompts together. Use the same Z contrast.
 44,45,s02-X44a,repair,5,AC,"one repair: contrast two sentences with the sky and the clear cup, gesture each sense"
+44,45,s02-X44b,repair,0,AA,Return with E44. Choose AA or AC in the same five minutes.
 45,47,s02-X45,repair,5,AA,"one repair, day 46 is a check: move one picture and say the place, then pairs"
 46,47,s02-I1,repair,5,B,"one repair, the more common of B and C: topic card on top, details under, one fresh piece"
 46,48,s02-O1a,response,5,F,"response group by the day 46 record: recast with a named place or thing and what happened; D, E and AX are heard in the same group"
 47,48,s02-X47,response,5,AS,response group: practice a second turn with the token
+48,49,s02-X48,Warm-up,0,F,"Return the private suggestion in Talk on day 48. Carry forward only the heard list for grouping at entry, with no new score."
 49,50,s02-X49bv2,warm-up,5,I,"one repair, the more common of G, H and I: match an action sentence to its event picture"
+49,50,s02-X49av2,Reread,5,A,Return privately with E49. Use five minutes of Reread two places for an unsupported detail about the village.
 50,51,s02-X50bv2,warm-up,5,H,"one repair, the more common of H and I: reread the place sentence and pick the scene"
+50,51,s02-X50av2,Reread,5,A,Return privately with E50. Use five minutes of Reread the chart to check a claim against its page.
 51,52,s02-X51bv2,warm-up,5,J,"one repair: order three cards while rereading first, next and last"
+51,52,s02-X51av2,Model,5,A,"Return privately with E51. In the model, have Pip point to the source for a chart claim."
 52,53,s02-X52a,repair,5,AE,"one repair, the more common of AE and E: recast with who and what happened"
+52,53,s02-X52bv2,Act,5,J,Return unscored retell notes privately. Use five minutes of Act and say for J or AV with the broad plot if needed.
 53,54,s02-X53b,warm-up,5,AD,"one repair, the more common of AD, B and C: contrast wrap, unwrap and rewrap with a real gift box"
+53,54,s02-X53a,warm-up,0,B,"Return with E53. Choose B, C or AD for the single warm-up repair."
 54,55,s02-X54v2,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to its event picture, then one fresh card"
 55,56,s02-X55b,repair,5,AE,"one repair, the more common of AE and AF: add where or when to the sentence and say it back"
+55,56,s02-X55a,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 56,57,s02-X56a,repair,5,AJ,"one repair, the more common of AJ, AK and AL: circle the first word and change its first letter"
+56,57,s02-X56b s02-X56c s02-X56d,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 57,58,s02-X57v2,repair,5,J,"one repair, the more common of J and AV: order the four cards while rereading first, then and last"
 58,59,s02-X58a,repair,5,D,"one repair, the most missed of D, E and AD (the other two go to small groups in the foundations rotation): redraw one spoken detail"
+58,59,s02-X58b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 59,60,s02-X59v2,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to an event picture"
 60,61,s02-X60bv2,repair,5,I,"one repair, the more common of H and I: match an action sentence to an event picture"
+60,61,s02-X60av2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 61,62,s02-X61v2,repair,5,J,"one repair, the more common of J and AV: order three cards while rereading the transition words"
 62,64,s02-X62av2,reteaching,5,A,"one repair inside the targeted reteaching, day 63 is a check: reread the exact sentence and match its detail to the face"
+62,64,s02-X62bv2,reteaching,0,A,"Return both E62 observations privately. Share the five-minute A contrast with s02-X62av2, linking a face to the action."
 63,64,s02-S1b,reteaching,5,H,one repair inside the targeted reteaching: reread the place sentence and choose its picture
 64,65,s02-R1,repair,5,AV,"one repair, the more common of J and AV: add a card for each missing event while rereading"
 65,66,s02-X65,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to an event picture"
 66,67,s02-X66av2,repair,5,D,"one repair, the more common of D and A: redraw one spoken detail"
+66,67,s02-X66bv2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 67,68,s02-X67bv2,repair,5,AE,"one repair, the more common of H, AE and AF: recast with who and what happened, then add where or when"
+67,68,s02-X67av2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 68,69,s02-X68av2,repair,5,I,"one repair, the more common of I and AH: match an action sentence to an event picture"
+68,69,s02-X68bv2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 69,70,s02-X69b,repair,5,AW,"one repair, the more common of AG and AW: model a question that learns a missing detail"
+69,70,s02-X69a,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 70,71,s02-X70a,repair,5,G,"one repair, the more common of G and H: match the person who acts to the who box"
+70,71,s02-P1b1 s02-P1b2 s02-X70b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+70,77,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,77,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,77,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,78,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
+70,78,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
+70,78,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
 71,72,s02-X71a,repair,5,AH,"one repair, the more common of AH and X: order three picture cards while rereading first, next and then"
+71,72,s02-X71b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 72,73,s02-X72a,repair,5,AG,"one repair, the more common of AG and AW: add a reaction card to the arc"
-73,74,s02-X73b,feedback,5,AI,one repair inside the returned written feedback: add words beside the draft that answer the partner
+72,73,s02-X72b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 72,75,s02-N1,assessment,0,AG,"the day 72 draft, revised on day 73 and edited on day 74, is scored after class from the kept work; no child minutes"
+73,74,s02-X73b,feedback,5,AI,one repair inside the returned written feedback: add words beside the draft that answer the partner
+73,74,s02-X73a,Feedback returned,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 75,76,s02-E1a,reteach,10,AJ,"response group by the days 70 to 75 records, the one error most missed: circle the first word, change its first letter; five minutes of a fresh retry follow"
+75,77,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,77,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,77,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,78,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+75,78,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+75,78,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+76,80,s02-X76,Partner return,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+77,79,c1-M01,Response groups,1,C,point and slide along the print
+77,79,c1-M02,Response groups,1,D,touch the first and last letter
+77,79,c1-M04,Response groups,1,A,name card beside sound card
+77,79,c1-M05,Response groups,1,B,trace two look-alike letters
+77,79,c1-M07,Response groups,1,K,short vowel cards in a line
+77,79,c1-M09,Response groups,1,L,"three counters, then letters"
+77,79,c1-M10,Response groups,1,E,hold up a hand for the ending
+77,79,c1-M12,Response groups,1,F,clap a name
+77,79,c1-M16,Response groups,1,H,"three boxes, name the box"
+77,79,c1-M18,Response groups,1,G,push a counter for each sound
+77,79,c1-M19,Response groups,1,I,lay the three cards in order
+77,79,c1-M20,Response groups,1,J,"hear again, point to the picture"
+78,79,c1-M01b,Response groups,1,C,point and slide along the print
+78,79,c1-M02b,Response groups,1,D,touch the first and last letter
+78,79,c1-M04b,Response groups,1,A,name card beside sound card
+78,79,c1-M05b,Response groups,1,B,trace two look-alike letters
+78,79,c1-M07b,Response groups,1,K,short vowel cards in a line
+78,79,c1-M09b,Response groups,1,L,"three counters, then letters"
+78,79,c1-M10b,Response groups,1,E,hold up a hand for the ending
+78,79,c1-M12b,Response groups,1,F,clap a name
+78,79,c1-M16b,Response groups,1,H,"three boxes, name the box"
+78,79,c1-M18b,Response groups,1,G,push a counter for each sound
+78,79,c1-M19b,Response groups,1,I,lay the three cards in order
+78,79,c1-M20b,Response groups,1,J,"hear again, point to the picture"
 80,81,s03-X80av2,Reopen,5,X,"one repair, the more common of X, E and P: ask what every sentence is about"
 81,82,s03-X81bv2,Reopen,5,A,"one repair, the more common of A and B: put an arrow card between two facts and say the joining word"
 82,83,s03-X82bv2,Reopen,5,D,"one repair, the more common of D, Q and A: point to the sentence that says it"
@@ -104,8 +202,11 @@ from_day,to_day,what,where,minutes,error,note
 105,106,s03-X105a,Words,5,AI,one repair: match the fact to its exact line and relabel the card
 106,108,s03-X106a,Return,5,B,one repair: reread the exact sentence and trace its object and action in each picture
 107,108,s03-R107a s03-R107b s03-R107cv2,Words,3,A,"one repair: lay two loose notes, a squirrel and a seed, and add the arrow with so"
+107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
 108,109,s03-X108a,Words,5,E,one repair: lay a new card and a gap picture and place the line that names who uses the tree
 109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,"one repair, the more common of A and E: a bee note and a flower note joined by an arrow with so, or the line that names who uses the tree"
+109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
+110,111,s03-R110a s03-R110b s03-R110cv2 s03-F110a s03-F110b s03-F110c,Words,1,F,"talk and F1 stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
 111,112,s03-X111av2,Words,5,J,one repair: draw the named feature and point to it while speaking
 112,113,s03-X112a,Words,5,D,one repair: point to the source line and set aside the unsupported part
 113,114,s03-X113a,Return,5,J,one repair: draw the named feature and point to it while speaking
@@ -113,9 +214,6 @@ from_day,to_day,what,where,minutes,error,note
 115,116,s03-X115av2,Words,5,A,one repair: put a so arrow between the tree and the dependent and say the whole sentence
 116,117,s03-X116a,Words,5,E,one repair: restate who depends on the tree and choose the line that says it
 117,118,s03-X117av2,Return,5,A,one repair: join the need and the dependent with two arrows and say how they go together
-107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-110,111,s03-R110a s03-R110b s03-R110cv2 s03-F110a s03-F110b s03-F110c,Words,1,F,"talk and F1 stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
 119,120,s04-X119b,Vocabulary,2,F,one card re-modeled with I like
 119,120,s04-X119b,Vocabulary,1,G,"name the subject, then say the liking"
 120,121,s04-X120v2,Vocabulary,2,Z,one repair: an actor card beside the event card
@@ -203,56 +301,20 @@ from_day,to_day,what,where,minutes,error,note
 150,151,s04-F150d,Foundations response,1,O,"read the line, then answer; no picture guess"
 150,151,s04-F150d,Foundations response,1,Y,"read to the end, then say where it ends up; new line"
 150,157,s04-C3a,Topic response,1,A,"compare what the people do, not what they wear"
+150,158,s04-F150a,assessment,0,K,"the record kept on day 150 is carried into day 158, not collected again; no child minutes"
+150,158,s04-F150c,assessment,0,P,"the record kept on day 150 is carried into day 158, not collected again; no child minutes"
+150,159,s04-F150a,assessment,0,K,"the record kept on day 150 is carried into day 159, not collected again; no child minutes"
+150,159,s04-F150c,assessment,0,P,"the record kept on day 150 is carried into day 159, not collected again; no child minutes"
 151,157,s04-C4av2,Topic response,1,E,"two cards side by side, one difference each"
 152,157,s04-C5av2,Topic response,1,B,ask which sentence tells what to do
 152,157,s04-C5bv2,Topic response,1,C,find the sentence that says why
 155,156,s04-X155,Words return,1,N,"choose which of two lines goes first; three children choose, the rest vote"
 155,156,s04-F155a,Foundations response,2,AO,"hear the long sound, say it, show the card; fresh words"
 155,156,s04-F155b,Foundations response,2,AP,"sound the regular part, mark the part to remember; new sentence"
-70,77,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-70,77,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-70,77,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-75,77,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-75,77,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-75,77,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-70,78,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
-70,78,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
-70,78,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
-75,78,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
-75,78,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
-75,78,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
-150,158,s04-F150a,assessment,0,K,"the record kept on day 150 is carried into day 158, not collected again; no child minutes"
-150,158,s04-F150c,assessment,0,P,"the record kept on day 150 is carried into day 158, not collected again; no child minutes"
 155,158,s04-F155a,assessment,0,K,"the record kept on day 155 is carried into day 158, not collected again; no child minutes"
 155,158,s04-F155b,assessment,0,M,"the record kept on day 155 is carried into day 158, not collected again; no child minutes"
-150,159,s04-F150a,assessment,0,K,"the record kept on day 150 is carried into day 159, not collected again; no child minutes"
-150,159,s04-F150c,assessment,0,P,"the record kept on day 150 is carried into day 159, not collected again; no child minutes"
 155,159,s04-F155a,assessment,0,K,"the record kept on day 155 is carried into day 159, not collected again; no child minutes"
 155,159,s04-F155b,assessment,0,M,"the record kept on day 155 is carried into day 159, not collected again; no child minutes"
-77,79,c1-M01,Response groups,1,C,point and slide along the print
-77,79,c1-M02,Response groups,1,D,touch the first and last letter
-77,79,c1-M04,Response groups,1,A,name card beside sound card
-77,79,c1-M05,Response groups,1,B,trace two look-alike letters
-77,79,c1-M07,Response groups,1,K,short vowel cards in a line
-77,79,c1-M09,Response groups,1,L,"three counters, then letters"
-77,79,c1-M10,Response groups,1,E,hold up a hand for the ending
-77,79,c1-M12,Response groups,1,F,clap a name
-77,79,c1-M16,Response groups,1,H,"three boxes, name the box"
-77,79,c1-M18,Response groups,1,G,push a counter for each sound
-77,79,c1-M19,Response groups,1,I,lay the three cards in order
-77,79,c1-M20,Response groups,1,J,"hear again, point to the picture"
-78,79,c1-M01b,Response groups,1,C,point and slide along the print
-78,79,c1-M02b,Response groups,1,D,touch the first and last letter
-78,79,c1-M04b,Response groups,1,A,name card beside sound card
-78,79,c1-M05b,Response groups,1,B,trace two look-alike letters
-78,79,c1-M07b,Response groups,1,K,short vowel cards in a line
-78,79,c1-M09b,Response groups,1,L,"three counters, then letters"
-78,79,c1-M10b,Response groups,1,E,hold up a hand for the ending
-78,79,c1-M12b,Response groups,1,F,clap a name
-78,79,c1-M16b,Response groups,1,H,"three boxes, name the box"
-78,79,c1-M18b,Response groups,1,G,push a counter for each sound
-78,79,c1-M19b,Response groups,1,I,lay the three cards in order
-78,79,c1-M20b,Response groups,1,J,"hear again, point to the picture"
 158,160,c2-Y01,Response groups,1,M,"cover the picture, sound it out"
 158,160,c2-Y03,Response groups,1,K,"say a short and a long word, hold the card"
 158,160,c2-Y06,Response groups,1,P,point to the letter that is different
@@ -267,39 +329,3 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-Y10b,Response groups,1,N,"two cards, whole and part"
 159,160,c2-Y12b,Response groups,1,J,"hear again, point to the picture"
 159,160,c2-Y16b,Response groups,1,O,"hear again, draw the animal"
-5,6,s01-A1 s01-A2 s01-A3 s01-A4 s01-A5 s01-A6 s01-A1b s01-A2b s01-A5b s01-A5c s01-A5d s01-A5e s01-A5f s01-A6b s01-A6c,repair,0,,Return dated observations privately within the same five minutes as E4. Choose one priority only.
-5,6,t samples,response,9,N,Use the most common letter or tracking need for the fresh try.
-7,8,a and t samples,response,10,AA,Contrast the most missed component and retry with models hidden.
-12,13,cycle 1 check,response,10,O,"Return writing and sound notes. Five minutes on one contrast, three to retry and two to collect."
-16,17,s01-X16 s01-X16b,set-up,4,M,"Return E16 privately without coaching. Hand out the separate day 16 draft with written feedback. Everyone has a paper response. Group 4 has six private 45-second places on day 16. The other four groups have their own turns on days 20, 21, 22, 23. Leave an unheard answer blank."
-16,17,"day 16 opinion side with written feedback, s01-O1",revision,8,L,"Read comments by cue, children revise their own piece. Offer private dictation during Share and tidy or Rotations."
-16,17,h and p samples,response,10,N,Choose one contrast from days 14 to 16. Model and retry.
-16,19,s01-X16 s01-X16b,fact,15,M,Repair missing topic or motion on a fresh example. Work from the returned notes.
-17,18,s01-O1 revised opinion side,portfolio,0,,Hold privately for O4 after class. Do not add another performance.
-17,19,s01-O2 s01-O3,partner,10,C,Return the talk record in private. Use two five-minute rounds for turn taking and linked replies.
-18,19,s01-O4,reteach,7,L,Return record privately. Repair L or X before the eight-minute unscored retry.
-18,19,"letter, word and beat notes",response,10,,Pick one contrast and retry on a fresh strip.
-27,29,day 27 portrait with written feedback,revise,20,M,Return the portrait privately and revise before scoring.
-27,30,day 27 portrait revised on day 29 for s01-P1,assessment,0,,Score the saved work after class.
-28,30,s01-I1 s01-I2 s01-I3 s01-I1b s01-I1c s01-I1d,reopen,0,,Return interview observations after both groups finish. Share the day 29 repair slot.
-31,34,s01-T4 s01-T4b s01-T4c,rotation,25,,Five groups of six. Three pairs each get 90 seconds plus 30 seconds per group to move.
-31,34,s01-T1 s01-T2 s01-T3 s01-T4 s01-T1b s01-T2b s01-T3b s01-T4b s01-T4c s01-T1c,booklet,5,,Give the full private Folio B record after the last linked reply. Use the final five-minute return.
-8,9,s01-X8 s01-X8b,reopen,0,,Send the privately reviewed retry sheet back in the entry folder. The child had an immediate unscored response. No second try or lesson. Sample six for this unscored retry without advancing the teaching roster.
-19,20,s01-X19,words,0,,Send the privately reviewed retry sheet back in the entry folder. The child had an immediate unscored response. No second try or lesson. Any private dictations still needed finish during day 19 rotations. Allow five minutes per group. Sample six for this unscored retry without advancing the teaching roster.
-31,33,s01-T1 s01-T1b s01-T1c s01-T3 s01-T3b,observations,8,,Up to eight one-minute turns for unheard day 31 parts only. Keep the record private until day 34.
-20,21,s01-X20b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-21,22,s01-X21b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-22,23,s01-X22b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-23,24,s01-X23b,reopen,0,A,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-24,25,s01-X24b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-26,27,s01-X26b,reopen,0,E,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-27,30,s01-X27b,reopen,0,M,"Return the oral note privately with the paper. Use the same five-minute repair for one priority only. Date six turns, advance to the next six and take passes first."
-25,26,s01-X25av2 s01-X25bv2 s01-X25d s01-X25e s01-X25f,reopen,0,,Together with the day 25 Exit box. Return all papers and the two private turns per prompt. Use one shared repair.
-30,31,s01-X30,reopen,0,A,Return privately with the portrait comments. Keep the fox response unscored.
-30,31,s01-X30b,oral,5,Q,"For the six sampled, return notes privately. Contrast bell and bed with bell and well if needed. Unscored."
-31,32,s01-X31b,reopen,0,R,Share the day 31 repair slot. Return six private notes with the strips.
-32,33,s01-X32b,reopen,0,AI,"Return six notes with the strips. Use the five minutes for one priority only, including part versus opposite if needed."
-33,34,s01-X33,response,0,L,"Private folder at entry. Return only observed turns. If needed, use the opinion group’s existing five minutes."
-34,35,s01-X34 s01-X34b s01-X34c,hook,0,M,"Day 34 portfolio holds the unscored drawing, label and Exit box. Give immediate private feedback after linked responses. Send folders back at entry without a new try."
-28,32,s01-B1 s01-B2 s01-B3 s01-B4 s01-B5 s01-B6 s01-B7 s01-B8 s01-B9 s01-B10 s01-B11 s01-B12 s01-B1b s01-B1c s01-B2b s01-B2c s01-B2d s01-B10b s01-B11b s01-B11c s01-B11d s01-B12b s01-B7b s01-B8b,reopen,0,,Private folders at entry after all four roster groups. Hold incomplete components separately for day 34.
-29,32,s01-B13 s01-B13b s01-B13c s01-B14 s01-B14b s01-B14c s01-B14d,reopen,0,,Private folders at entry after all four roster groups. Hold incomplete components separately for day 34.

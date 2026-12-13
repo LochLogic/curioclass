@@ -19,8 +19,8 @@ Each day is 120 minutes in two blocks of 60. The topic block holds the reading, 
 
 - **A page is mostly about one thing.** The topic goes on top and the details go under it. A detail is one thing the page says; the topic is what the whole page is about.
 - **We ask about a detail and point to where it is.** The three request cards are: Tell me about a detail. What does ___ mean? Can you say that again?
-- **A sentence has a naming word and an action word.** Snow falls. A naming word alone is a good start, not yet a sentence.
-- **Weather is words and pictures, never numbers.** No thermometer readings. Warmer and cooler are felt with a hand.
+- **In these sentences, listen for a naming word and an action word.** Rain taps. A naming word alone is a good start, not yet a sentence.
+- **Weather is words and pictures, never numbers.** No thermometer readings. Use gestures for warmer and cooler.
 - **Say again when something is not clear.** Asking "What thing?" is a skill, not a failure.
 
 ## The errors, in plain words
@@ -39,3 +39,7 @@ A puppet, a window or a drawn scene card, the weather pages in large print with 
 ## A room with nothing
 
 Draw the scene on scrap paper and say it is made up for practice. Fold a paper bag into a puppet. Tear a strip of paper for the token. Write the three request cards by hand with a small picture on each.
+
+## Getting started
+
+Send the family note once, on day 35. Offer a quiet indoor view or show the invented scene cards. Point for a detail, turn palms up for a word and circle a finger by your ear for a repeat. Put the request cards away before the independent turn. In pairs one child supplies a naming word and the other adds an action. Swap roles. Use the two blank boxes for two observations. Hear six children for up to 45 seconds each, splitting the six evenly when there are two prompts. Other pairs speak at the same time. Keep unheard cells blank.

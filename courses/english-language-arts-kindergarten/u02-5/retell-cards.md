@@ -1,18 +1,10 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 2.5
 version: draft, not yet taught
 credit: ours
 ---
-# The retell cards
+# Retell cards
 
-Three cards for each pair, hand-drawn on index cards: **first**, **next** and **last**. Each card has the word in large letters for the teacher to point to, a small number of dots (one, two, three) and an arrow to the next card. Children do not read them.
-
-## How to use them
-
-The pair lays the three cards in a row. One partner holds up a card and tells what happened at that part of the story with one key detail ("First, they packed the basket."). The partner then holds up the next card. Wrong examples are said by a puppet: the puppet tells the last thing first; then orders the cards and tells them in order.
-
-## Key (teacher)
-
-A good retell has the beginning (first), the change (next) and the ending (last) in order, with one detail each. A retell with only a reaction ("they were sad") leaves out the events (AV, scored in a later section); in this section, out-of-order is J.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="98" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">First</text><circle cx="90.0" cy="46" r="7" fill="black"/></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="98" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Next</text><circle cx="77.0" cy="46" r="7" fill="black"/><circle cx="103.0" cy="46" r="7" fill="black"/></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><text x="90" y="98" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Last</text><circle cx="64.0" cy="46" r="7" fill="black"/><circle cx="90.0" cy="46" r="7" fill="black"/><circle cx="116.0" cy="46" r="7" fill="black"/></g></svg>

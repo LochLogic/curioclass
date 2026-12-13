@@ -1,25 +1,12 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 2.3
 version: draft, not yet taught
 credit: ours
 ---
-# The six question picture cards
+# Question pictures
 
-Six cards, one for each question word, hand-drawn on card stock. Each card has a large word-picture and the question word in large letters for the teacher to point to; children do not read it. They hear the word and learn what kind of answer it asks for.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><g transform="translate(90 22) scale(0.86)"><circle cx="0" cy="0" r="11" fill="white"/><path d="M0 11V42L-13 66 M0 42L13 66 M-16 31L0 17L16 31"/></g><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Who</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><g transform="translate(36 7) scale(0.6)"><path d="M52 42H128L138 109H42Z M70 42Q90 -12 110 42"/></g><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">What</text></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><path d="M90 80Q40 17 90 17Q140 17 90 80Z"/><circle cx="90" cy="40" r="9" fill="white"/><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Where</text></g></svg>
 
-- **who:** a person's face. An answer names a person or people.
-- **what:** a hand holding a small thing. An answer names a thing or an action.
-- **where:** a pin on a small map. An answer names a place.
-- **when:** a sun and a moon on a strip. An answer names a time.
-- **why:** two boxes joined by an arrow. An answer gives a reason, often with "because".
-- **how:** a hand turning a handle. An answer tells the way something is done.
-
-## How to use them
-
-Day 43: the teacher asks about a picture page and children point to the card whose kind of answer fits, then answer. Later days: pairs draw a card and ask a question with that word to a partner. Wrong examples are said by a puppet: the puppet answers a when question with a person; then picks the when card and answers with a time.
-
-## Key (teacher)
-
-A good use: the child points to the matching card, or asks a question starting with the word, and gives the kind of answer it asks for (Z when the kind is mixed up).
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><circle cx="90" cy="49" r="33" fill="white"/><path d="M90 27V49H111"/><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">When</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><path d="M74 67H105L96 58 M105 67L96 76"/><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Why</text></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><path d="M62 80L46 51Q47 37 65 55V26Q70 19 75 26V42V17Q81 11 87 17V42V22Q93 15 99 22V42V29Q106 23 111 29V62L105 80Z"/><text x="90" y="109" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">How</text></g></svg>

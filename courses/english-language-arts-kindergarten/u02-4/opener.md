@@ -13,13 +13,13 @@ Day 47 is a day to share. After a ten-minute return and repair, each child share
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 47 begins with a ten-minute return and repair, then reading, sharing, and a five-minute exit heard from the day's six. Day 48 begins with a fifteen-minute response in small groups and ends with an unscored fresh card. A child may pass at any time.
+Each day is 120 minutes in two blocks of 60. Day 47 begins with a ten-minute return and repair, then reading, sharing, and a five-minute exit heard from the day's six. Day 48 begins with a fifteen-minute response in small groups with an unscored fresh card in its last five minutes. A child may pass at any time.
 
 ## The ideas, at an adult's level
 
 - **A question helps the writer.** A partner who asks "Which one?" or "Where?" helps the writer add a detail the page can answer.
 - **A detail shows the weather.** "Snow lay on the steps." tells what the weather was like; "steps" alone does not.
-- **Response is repair, not a second score.** The day 46 record shows what to practice; the response group practices it and the fresh card shows whether it held.
+- **Use the response to choose practice.** The day 46 record shows what to practice; the response group practices it and the fresh card shows whether it held.
 
 ## The errors, in plain words
 
@@ -37,3 +37,7 @@ The children's own pieces, the three marks, the class picture journal, the passi
 ## A room with nothing
 
 Use the children's own drafts and a torn paper token. Make the group list on the back of the record sheet.
+
+## Private turns
+
+Use an overlay for an extra detail so the earlier page stays intact. During the last four minutes of drawing on day 47 hear two pairs for two minutes each. Hear one more pair during the exit while the other partners exchange. Keep comments private until both children have finished. Return the description notes and partner notes separately on day 48.

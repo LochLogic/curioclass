@@ -1,24 +1,16 @@
 ---
-piece: story
+piece: blank
 course: english-language-arts-kindergarten
 unit: 2.5
 version: draft, not yet taught
 credit: ours
 ---
-# The story-map
+# Story-map
 
-A large chart for the wall with three boxes, hung empty on day 49 and filled in with the class for The Picnic Plan. The teacher holds the pen on day 49; partners hold their own small maps on day 52.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 360 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><g transform="translate(90 21) scale(1)"><circle cx="0" cy="0" r="11" fill="white"/><path d="M0 11V42L-13 66 M0 42L13 66 M-16 31L0 17L16 31"/></g><text x="90" y="110" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Who</text></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/><g transform="translate(-28 5) scale(0.85)"><path d="M90 80Q40 17 90 17Q140 17 90 80Z"/><circle cx="90" cy="40" r="9" fill="white"/></g><g transform="translate(57 5) scale(0.85)"><circle cx="90" cy="49" r="33" fill="white"/><path d="M90 27V49H111"/></g><text x="90" y="110" text-anchor="middle" font-family="Arial" font-size="22" fill="black" stroke="none">Where? When?</text></g></svg>
 
-- **Box 1: Who.** A picture of a person (a head and shoulders). The character is a person who acts. A basket or a wagon is not a character (G).
-- **Box 2: Where and when.** A picture of a place and a sun or moon. The setting: where the story happens and at what time of day.
-- **Box 3: What happens.** Three small boxes in a row, first, next and last, each with space for a picture or a word the teacher writes.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 360 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/></g></svg>
 
-Draw the frame with thick black lines on white and no printed words except the box names, which the teacher reads aloud. Children point to a box and say or draw what goes in it.
+What happens?
 
-## How to use it
-
-Day 49: read The Picnic Plan whole, then point to each box and ask one question: Who is in the story? Where are they? What changes the plan? A child names a person, a place and the event that changes the plan. Day 52: partners use their own maps to retell.
-
-## Key (teacher)
-
-Character: a person who acts. Setting: the place and the time. Event: a change, such as the rain starting, not a minor object.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 130" stroke="#182332" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/></g><g transform="translate(180 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/></g><g transform="translate(360 0) scale(1)"><rect x="3" y="3" width="174" height="124" rx="7"/></g></svg>

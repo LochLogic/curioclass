@@ -17,9 +17,9 @@ Each day is 120 minutes in two blocks of 60. Every day begins with a five-minute
 
 ## The ideas, at an adult's level
 
-- **More than one.** Many words add /s/ (drops). Some add the beat /es/ (dishes). We say it, clap it, then say it again with the picture.
-- **A sentence can grow.** "The boy waits." grows to "The boy waits under the roof." by adding where, then when. Say who and what first.
-- **Topic and detail again.** A page about ice is about ice; the pond and the sun are details. The topic goes on top.
+- **More than one.** Many words add /s/ (drops). Others end in /z/ (puddles). Dishes gains a beat. We say it, clap it, then say it again with the picture.
+- **A sentence can grow.** Slide "at night" next to "The air feels cool." Read the longer sentence aloud. Say who and what first.
+- **Topic and detail again.** On a page about snow, piling up is one detail. The topic goes on top.
 - **A talk has exchanges.** Say a thing, ask a question, answer, ask one more. One speaks while the other listens.
 
 ## The errors, in plain words
@@ -33,8 +33,12 @@ Wrong examples are said by a puppet, never by a child. Rain and snow are picture
 
 ## Supplies
 
-A puppet, the page on rain and snow in large print with its pictures, object cards (drop, dish, cup, box), word and picture cards for a pocket chart, topic and detail cards, a token, paper and crayons, the journal pages, g and i cards, the exit cards and the unit record sheet.
+A puppet, the page on rain and snow in large print with its pictures, object cards (drop, dish, hat, flake), word and picture cards for a pocket chart, topic and detail cards, a token, paper and crayons, the journal pages, g and i cards, the exit cards and the unit record sheet.
 
 ## A room with nothing
 
-Fold a sheet of paper into a pocket for the cards. Use real dishes and cups. Tear a strip of paper for the token. Staple six sheets for the journal.
+Fold a sheet of paper into a pocket for the cards. Use paper hats and dishes. Tear a strip of paper for the token. Staple six sheets for the journal.
+
+## Preparing the turns
+
+Keep the final paragraph of Rain and Snow page 2 out of discussion and journals through day 59. Cut the sentence strips apart. For day 42 start two five-minute pair hearings during group talk and hear a third pair during the exit. Give each pair ten short turns of 25 seconds and use 50 seconds for changing partners and recording. Everyone else talks in parallel during the final round. On day 39 take in the sound writing before showing any letter cards. Hear ten private one-minute sets in each of three rotations.
