@@ -57,3 +57,97 @@ All 42 day outlines total 30 minutes. All 53 field 3 entries have a Shape line. 
 I traced daily returns, including the shorter paths, and the carried observations into the checks and response days. No separate missing hand-back surfaced within the assigned plans. Days 68 to 70 are outside these four plans. I checked the indicator IDs against the course standards text, the disclosure wording against the health approach and the source attributions against unit field 10. The plans retain the safety and sensitivity checks they name. This read does not independently certify external guidance, local space or individual accommodations.
 
 The runner’s specified lane-local Python executable was absent. The filtered ledger query and course gate could not start. The review notes label earlier links “planned only” (u05-1.md:321, u06-1.md:193, u07-1.md:227, u08-1.md:244). Their ledger stages, possible earlier instruction and new gate lines remain unverified. No ledger fault was inferred from missing access. No day files or data CSVs were opened.
+
+## Fixes applied (2026-12-12)
+
+Findings follow the original row order. Windows denied writes to the section plans. Partly means the replacement is prepared below and the section still needs it. Any completed unit edit is identified separately.
+
+1. Partly. Unit 8 now separates travel and three response windows, including short periods. Day 89 section timing awaits replacement.
+2. Partly. Unit 7 now budgets five jumps, two independent response windows and a change, including the short path. Day 79 section timing awaits replacement.
+3. Partly. Unit 6 now uses simultaneous independent responses and timed individual access. The section still starts with serial turns.
+4. Partly. Unit 6 now asks for unaided activity recall first. Day 66 section order still needs reversal.
+5. Partly. Day 56 replacement preserves all four watches while adding the guided catch and rope lead-in before independent assessment.
+6. Partly. E84 to E88 replacements give each observation its own prompt, key and shape within the existing waves.
+7. Partly. Unit 7 now asks for one expressive phrase and separates tempo, movement and benefit evidence. E73 and E75 replacements are pending.
+8. Applied. Unit 5 guide now counts two contacts, one on line and one off, alongside a miss. Direction is separate as on day 49.
+9. Partly. E47 replacement uses a side start with a newly located landing patch.
+10. Partly. Days 47 and 49 replacements add observer footwork. Day 63 adds active imitation and excludes transition time.
+11. Partly. Day 48 replacement stages three balls and folded 55 stages four, with signaled restocking.
+12. Partly. E54 replacement uses a still-rope restart alongside the toss example.
+13. Partly. Unit 8 section replacement defines route turns by direction of travel and contrasts facing in place.
+
+<details>
+<summary>Pending section replacements</summary>
+
+Match each original file by SHA-256. The keys are original one-based line numbers. Substitute each complete value on the original line, working from the bottom up. Keep all other lines and the original line endings.
+
+### u05-1.md
+
+SHA-256 1376EDC33756F0E71F911C36C2FD0A52F56480F3C737698FDF0E0D6F63CD8DF6
+
+```json
+{
+  "61": "**E47.** Start facing across the bay with the clear landing patch off to one side. “Send it to that patch.” Look for a forward finish along the newly found line to the patch within the cleared lane. Stops underneath (A). Finishes straight up with no forward send (M).",
+  "63": "Shape: Reorient from a side start before finishing forward. Practice from one fixed forward stance. Reserve the side start and offset patch.",
+  "89": "**E54.** Offer a different pair of jobs from the child's first turn. “Keep going at your new choice until I stop you.” Accept resetting for another still-rope crossing after a miss or continuing low tosses. Quits after missing with another turn available (F).",
+  "133": "**Activity budget.** Aim for at least 15 brisk minutes per child. Use two in instant activity, four in warm-up and nine in focus on days 46 to 55. During six-group rotations give five groups brisk walking patterns, step changes or permitted arm drives on separate spots. In three-set practice give the two off-lane sets the same work. Keep transitions short with equipment already in place. For day 55 also step between choices. Days 56 to 59 budget four brisk minutes across the opening and eleven in station work including moving review during rolling closure. Ease up for cool-down. Notice breathing privately as pace rises and settles. Never count static watches. Allow rest and water throughout. On 47 and 49 add a minute of brisk footwork while observing a partner from outside the swing area to the eight off-lane minutes.",
+  "167": "- **2 min. Setup.** Check cone tees, reach and three soft balls for each lane. Rehearse the route beside the lane.",
+  "170": "- **14 min. Focus.** Two minutes to model tee contact, then a drop beside the same point with the free hand clear before swinging. Show one shoulder toward the lane. Quietly count only the hits. Six one-minute groups for first watches. Watch two then three parallel tee sends, ten seconds per wave. Repeat for a drop with a second ball. Use 20 seconds for collection and change. Then three sets times two minutes for item 8. First partners hit from tees together and park paddles. Watch each second partner enter in succession as the first clears. Second partners hit a drop together. Reverse the change for first partners to take a drop. Allow three ten-second send windows, two switches of five times seven seconds and 20 seconds for feedback and collection. At the common stop after first watches collect on signal and restage all three per lane. Refill after each set with paddles parked. Partners watch the finish. Record each incoming child's entry once.",
+  "259": "**Short path.** When 47, 49 and 54 drop, return E46 on 48, E48 on 50 and E53 on 55 at instant activity and repair in warm-up. Keep day 48's exchanges. On 55 keep the six-minute free watch. Use the next six minutes in three two-minute sets. Each partner has 60 seconds including changes for alternating up and forward, then a first keep-up run. Use the final two minutes for tee repeats in three 40-second sets with 20 seconds each way, four staged balls per lane and private counts. Give two sends each, then park on the common stop and collect and refill on release within the set. Fold the guided sustained choice into the off-lane work with a choice of familiar bounce or toss motions between brisk steps. If only 54 drops, keep the final two minutes for guided choice. Retain E55 and all watches.",
+  "269": "- **12 min. Rolling closure.** Six groups times two minutes. Five parallel bays. Each child stays in one bay as jobs rotate together. Include resets in 15 seconds for a guided catch and bounce push, ten for a toss, 20 for a lead-in sweep, pause and fitted rope turn, and 15 for tee contact. Stagger each wave, two children then three. Secure rebound balls in side bins. Use soft socks for toss and tee, leaving them beyond the work area. Park ropes clear before releasing paddles. Then face the newly opened closing space. Watch five individual drops in succession for E56 at nine seconds each. No pickups until all paddles are down. Allow 15 seconds for marks, collection and change. Other groups move briskly. Carry only the independent drop as item 2."
+}
+```
+
+### u06-1.md
+
+SHA-256 B3A3458E9514268B4F00CC377B933FC7272E7400DA10790BCF2BA0EA29D0E3EE
+
+```json
+{
+  "129": "- **13 min. Focus.** One minute of brisk imitation while the teacher models how to notice breathing after active play. Three four-minute rounds in fixed pairs. Rotate the pictures for roll, taps and bounce-and-catch. Name each picture on arrival. Allow 60 seconds per partner for several tries including retrieval and change. Others mime briskly at a separate spot. For rolls send to empty floor and retrieve together on release. Include 30 seconds of brisk imitation within each ball turn, with the ball secured. Exclude transitions and still talk. Replace any lost moving time with brisk imitation during secured resets. Pause all lanes for strays. With balls parked give 45 seconds each way for observations while stepping. Use the last 30 seconds for the change. Watch the stop, keep faces private.",
+  "165": "- **18 min. Focus.** Six groups times three minutes at the teacher station. Take item 1 before naming or showing either move. Shield other groups from respondents’ view. Spend 60 seconds on item 3 and the paper parts of 2. Allow 20 seconds for walking and the stop in parallel lanes, ten to mark, 20 for dancing in place and ten to mark. With one short lane, give five six-second walking turns on successive signals from adjacent ready spots. Mark immediately on clearing the lane. Reserve ten seconds for the last mark, ten for dance and ten to mark again. If repositioning takes longer, use five parallel travel motions in place with the same adaptation as the baseline. Give the body prompt for 2. Use the response arrangement below. Allow 20 seconds to switch. Other groups keep moving at separate review spots in view, without cards or demonstration of answers.",
+  "170": "**Response arrangement.** For each knowledge prompt use 50 seconds. Five face the teacher at screened spots, out of one another's view. Allow 45 seconds for simultaneous independent signs or mimes. Scan each held component in order, then take five seconds for notes. Give speech or access turns individually at 45 seconds each. Reserve two in closure and two at the day 67 opening. For further replies use the first 90 seconds of each day 67 practice round before related feedback, two per round. Keep unseen evidence open."
+}
+```
+
+### u07-1.md
+
+SHA-256 DAB3385FB27C8A2747905CE132E429699B604D38F9832E2E4D98EC3A6A3C8784
+
+```json
+{
+  "47": "**E73a.** “Dance to these songs.” Give a new quick tune followed by a new slow tune. Children dance through both. Watch the change from quick flicks to long slow waves or equivalent. One pace despite hearing the change (G).",
+  "49": "Shape: Follow a fresh fast-to-slow medley without the practice pause.\n\n**E73b.** “What are two ways moving can help someone?” Accept two distinct benefits such as feeling ready to play and building a stronger heart. “Quiet and calm” repeats one benefit (B).\n\nShape: Recall two different effects after the uninterrupted dance. Discuss one at a time in practice without a benefit bank.",
+  "55": "**E75a.** Show a fox looking up at a finished den, no action shown. “Show a proud move for Fox.” Accept a proud march or another expressive choice. Watch separately.",
+  "57": "Shape: Supply a solo action for a new character after group stories. Reserve the den scene.\n\n**E75b.** “How might that move help Fox?” Accept “feel ready to play” or “settle down.” “I look proud” alone gives no benefit (F).\n\nShape: Explain one benefit of the child’s own action. Practice discusses parts of a shared sequence.",
+  "154": "- **5 min. Closure.** E75. Show only the new story picture. Allow 30 seconds for all to show proud moves, then six private 45-second benefit turns with signs available.",
+  "198": "- **18 min. Focus.** Six groups of five times three minutes. Use 50 seconds for five successive jumps and two 50-second windows for items 1 and 2. For each allow 45 seconds for independent signed or acted answers at five screened spots, then five for notes. Scan each held component in turn. Allow 30 seconds to change. Keep the others moving at five familiar stations in sight, facing away from responses. Use brisk walking, step taps, arm pushes, knee lifts and marching without expressive models. Carry conduct from practice.",
+  "199": "- **3 min. Extra turns.** Reserve for missed or longer responses. Allow four 45-second replies.",
+  "203": "**Individual access.** Follow unit field 7 for short periods. Take outstanding speech or access turns at the day 80 opening, then in the first 90 seconds of each practice round, two per block before related help. Keep unheard evidence open."
+}
+```
+
+### u08-1.md
+
+SHA-256 3A22647379D36FB242610CC075B6AAC8BBB952D274D059EB4DCCD2B5234E7E42
+
+```json
+{
+  "57": "**E84a.** “Pretend the doorway is tiny. Show a low stretch on your spot.” Look for a low reach with the base fixed. Reaches high (M).",
+  "59": "Shape: Infer a low position at the imagined doorway. Keep this setting out of practice.\n\n**E84b.** “Move slowly sideways out of the doorway.” Watch unhurried travel to one side. Goes forward (D).\n\nShape: Leave the low position at a given pace and direction. Practice spot work and travel apart.",
+  "61": "**E85a.** Indicate a pretend sill beside the knee. “Sweep your scarf under this sill.” Watch a low trail within reach. Goes above the sill (M).",
+  "63": "Shape: Use an unseen obstacle to guide a sweep. Practice tosses.\n\n**E85b.** “What level was that?” Match the actual sweep, for example “low” for a low trail. “Slow” gives speed (N).\n\nShape: Name the level just produced without a model. Reserve self-labeling.",
+  "65": "**E86a.** Give two clear side openings and a boundary ahead. “Steer to an open spot.” Watch a change of travel with space kept. Continues straight (D).",
+  "67": "Shape: Choose a branch after a forward approach. Keep forks out of practice.\n\n**E86b.** At rest ask “Which way did you turn?” Accept the direction taken, such as pointing toward the windows. “I ran” (G).\n\nShape: Report the child’s own route without an answer arrow. Practice in two streams.",
+  "69": "**E87a.** Give each child an unfinished route with two clear side spaces. “Add an arrow for a new turn.” Accept either safe side. Leave the arrow on the paper.",
+  "71": "Shape: Complete an individual missing corner. Reserve loose arrows.\n\n**E87b.** “Show your turn.” Watch for travel matching the arrow. Goes straight (D). Record any mismatch separately.\n\nShape: Enact the child’s private plan after shared map work.\n\n**E87c.** “Which way did you turn?” Match the actual travel, such as “toward the door.” “I skipped” (G).\n\nShape: Report a self-planned turn without a model. Keep personal reports out of practice.",
+  "73": "**E88a.** Open fresh offset cone gates. “Show three ways through these gates.” A walk, slide and skip with room works. Slide, walk, slide (A).",
+  "75": "Shape: Select a continuous trio after separate practice segments. Reserve gates.\n\n**E88b.** Once clear ask “Tell me one travel cue you used.” Accept an applicable reminder such as “light feet.” “I walked” (O).\n\nShape: Retrieve a cue from that independent trio. Keep combined recall out of practice.",
+  "113": "**Turns and returns.** On days 81 to 88 watch a rotating six closely, one per wave, advancing one place daily. Record names. Give directions before the movement window. Everyone attempts each exit. For E85 to E88 use six one-minute waves. Five move together for 15 seconds, including entry and reset. Hear one privately for 45 seconds. The other four each give their own answer privately by sign or quiet speech at their spots in the same 45 seconds. Keep children waiting for a turn facing away from responses. On the next instant activity give six ten-second individual cues as children move and give everyone, including the unheard, a fresh try after the contrast. Use the named five-minute return for the priority miss. Without misses repeat the movement in a new space. Stop unsafe action at once. Record each lettered part separately within the same wave.",
+  "213": "- **18 min. Focus.** Use six waves of five for travel, each with 50 seconds to move and 20 to switch. Then give three groups of ten 200 seconds each. Allow 20 seconds for the change and three separate rounds of ten seconds to show and ask, 45 to answer independently with a held sign or traced path at screened spots, and five to finish notes. Scan all ten during each response. Reserve the last minute for one individual 45-second answer and notes. At visible review spots others march, step wide, lift knees or use brisk arm rhythms. Carry conduct from day 88.",
+  "218": "Follow unit field 5 for short periods. Take two additional private responses at day 90 setup. Use the first 90 seconds of each repair round for up to two more before related help. Leave unseen work open.",
+  "253": "**Language.** Read everything aloud. Use “It moved ___” and “I went ___” in practice. Pair pictures and motion. Pathway means the trail's shape. Straight has no bends, curvy bends smoothly and zigzag has corners alternating sides. Direction tells which way. Forward goes ahead, sideways toward one side and backward toward the back. A route turn changes which way you travel. Show a sideways slide while facing forward. Match the answer to the trail taken. Turning in place changes where you face. Level tells how high or low. Speed tells how fast or slow. For a skip, step and hop on one foot, then the other. The map pictures where to go. The arrow tip points the way."
+}
+```
+
+</details>
