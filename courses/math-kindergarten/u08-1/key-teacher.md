@@ -519,7 +519,7 @@ Key: nine, ten, eleven, twelve, thirteen; then ten, twenty, thirty, forty, fifty
 
 Look for: Teacher supplies every word: nine, ten, eleven, twelve, thirteen. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Only familiar within-twenty ones before first teaching on day 137.
 
-Shown: eighteen, nineteen, twenty, twenty-one, twenty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: nine, ten, eleven, twelve, thirteen; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
 
 ## s08-Q136
 
@@ -529,7 +529,7 @@ Key: seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, forty, fif
 
 Look for: Teacher supplies every word: seventeen, eighteen, nineteen, twenty. Children echo with one practice mark for each of the 4 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Only familiar within-twenty ones before first teaching on day 137.
 
-Shown: twenty-eight, twenty-nine, thirty, thirty-one, thirty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: seventeen, eighteen, nineteen, twenty; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
 
 ## s08-Q137
 
@@ -539,7 +539,7 @@ Key: sixteen, seventeen, eighteen, nineteen, twenty; then ten, twenty, thirty, f
 
 Look for: Warm-up: teacher supplies sixteen through twenty, children echo and mark a five-dot practice route. Three minutes include feedback, one minute echoed familiar tens, one regroup/retry. All ones stay within twenty; no new numeral writing, full independent recital or score.
 
-Shown: thirty-eight, thirty-nine, forty, forty-one, forty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: sixteen, seventeen, eighteen, nineteen, twenty; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
 
 ## s08-Q138
 
@@ -549,7 +549,7 @@ Key: forty-nine, fifty, fifty-one, fifty-two, fifty-three; then ten, twenty, thi
 
 Look for: Teacher supplies every word: forty-nine, fifty, fifty-one, fifty-two, fifty-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: forty-eight, forty-nine, fifty, fifty-one, fifty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: forty-nine, fifty, fifty-one, fifty-two, fifty-three; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
 
 ## s08-Q139
 
@@ -559,7 +559,7 @@ Key: fifty-nine, sixty, sixty-one, sixty-two, sixty-three; then ten, twenty, thi
 
 Look for: Teacher supplies every word: fifty-nine, sixty, sixty-one, sixty-two, sixty-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: fifty-eight, fifty-nine, sixty, sixty-one, sixty-two; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
+Shown: fifty-nine, sixty, sixty-one, sixty-two, sixty-three; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Skips a word in the echoed stretch.
 
 ## s08-H135
 
