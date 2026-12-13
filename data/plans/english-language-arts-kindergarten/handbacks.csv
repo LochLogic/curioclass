@@ -152,29 +152,29 @@ from_day,to_day,what,where,minutes,error,note
 75,78,s02-C75c,assessment,0,,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
 76,80,s02-X76,Partner return,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 77,79,c1-M01,Response groups,1,C,point and slide along the print
-77,79,c1-M02,Response groups,1,D,touch the first and last letter
+77,79,c1-M02,Response groups,1,D,"Slide under the whole spoken word. Use the same minute for c1-M03, touching the gaps."
 77,79,c1-M04,Response groups,1,A,name card beside sound card
 77,79,c1-M05,Response groups,1,B,trace two look-alike letters
-77,79,c1-M07,Response groups,1,K,short vowel cards in a line
+77,79,c1-M07,Response groups,1,K,Hear the middle of fin and fun. Match each short vowel.
 77,79,c1-M09,Response groups,1,L,"three counters, then letters"
 77,79,c1-M10,Response groups,1,E,hold up a hand for the ending
 77,79,c1-M12,Response groups,1,F,clap a name
 77,79,c1-M16,Response groups,1,H,"three boxes, name the box"
 77,79,c1-M18,Response groups,1,G,push a counter for each sound
-77,79,c1-M19,Response groups,1,I,lay the three cards in order
-77,79,c1-M20,Response groups,1,J,"hear again, point to the picture"
+77,79,c1-M19,Response groups,1,I,Rebuild three events and return the explanation card to its place.
+77,79,c1-M20,Response groups,1,J,Point back to the duck page and ask for a detail to be made clearer.
 78,79,c1-M01b,Response groups,1,C,point and slide along the print
-78,79,c1-M02b,Response groups,1,D,touch the first and last letter
+78,79,c1-M02b,Response groups,1,D,"Slide under the whole spoken word. Use the same minute for c1-M03b, touching the gaps."
 78,79,c1-M04b,Response groups,1,A,name card beside sound card
 78,79,c1-M05b,Response groups,1,B,trace two look-alike letters
-78,79,c1-M07b,Response groups,1,K,short vowel cards in a line
+78,79,c1-M07b,Response groups,1,K,Hear the middle of fin and fun. Match each short vowel.
 78,79,c1-M09b,Response groups,1,L,"three counters, then letters"
 78,79,c1-M10b,Response groups,1,E,hold up a hand for the ending
 78,79,c1-M12b,Response groups,1,F,clap a name
 78,79,c1-M16b,Response groups,1,H,"three boxes, name the box"
 78,79,c1-M18b,Response groups,1,G,push a counter for each sound
-78,79,c1-M19b,Response groups,1,I,lay the three cards in order
-78,79,c1-M20b,Response groups,1,J,"hear again, point to the picture"
+78,79,c1-M19b,Response groups,1,I,Rebuild three events and return the explanation card to its place.
+78,79,c1-M20b,Response groups,1,J,Point back to the duck page and ask for a detail to be made clearer.
 80,81,s03-X80av2,Reopen,5,X,"one repair, the more common of X, E and P: ask what every sentence is about"
 81,82,s03-X81bv2,Reopen,5,A,"one repair, the more common of A and B: put an arrow card between two facts and say the joining word"
 82,83,s03-X82bv2,Reopen,5,D,"one repair, the more common of D, Q and A: point to the sentence that says it"
@@ -345,3 +345,23 @@ from_day,to_day,what,where,minutes,error,note
 75,76,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
 75,76,s02-M1av2 s02-M1b s02-C1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
 75,76,s02-M2av2 s02-M2b s02-V1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+77,79,c1-M03,Response groups,0,D,Return privately with c1-M02. Use the same minute for the matching repair.
+77,79,c1-M06,Response groups,0,A,Return privately with c1-M04. Use the same minute for the matching repair.
+77,79,c1-M08,Response groups,0,B,Return privately with c1-M05. Use the same minute for the matching repair.
+77,79,c1-M11,Response groups,0,E,Return privately with c1-M10. Use the same minute for the matching repair.
+77,79,c1-M13,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M14,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M15,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M17,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M21,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
+77,79,c1-M22,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
+78,79,c1-M03b,Response groups,0,D,Return privately with c1-M02b. Use the same minute for the matching repair.
+78,79,c1-M06b,Response groups,0,A,Return privately with c1-M04b. Use the same minute for the matching repair.
+78,79,c1-M08b,Response groups,0,B,Return privately with c1-M05b. Use the same minute for the matching repair.
+78,79,c1-M11b,Response groups,0,E,Return privately with c1-M10b. Use the same minute for the matching repair.
+78,79,c1-M13b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M14b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M15b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M17b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M21b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.
+78,79,c1-M22b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.
