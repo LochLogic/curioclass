@@ -114,9 +114,8 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    The ELA K and math K scopes are green again (2026-12-13, delta reads in PR #1261; math K day 124's exit item
    restored, Lemay's "take care of it yourself"). The lanes' lane/ela and lane/math branches carry more ELA K and math K
    work (closed PRs #1233, #1227; they fail 2 to 3 lesson checks): a lane data job that edits a scope's days.csv
-   turns that scope "changed" again and needs one short delta read, as here. ELA K units 2 to 4 re-read green the
-   same day; unit 1 failed on one fault (s01.md:166-176 moves the day 31 checks T2 and T4 to days 33 and 34, against
-   days.csv and the scope; fix: hear them inside day 31 again; report stamp-read-ela-k-u1-delta-dec13.md).
+   turns that scope "changed" again and needs one short delta read, as here. ELA K units 1 to 4 re-read green the
+   same day (unit 1 after one fix: its day 31 checks T2 and T4 are heard on day 31 again, as days.csv says).
 3. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
    stage 5) turns the unit green; the grade 3 day 159 photograph (open items).
 4. **Arts and Music** stays with Gemini, grades 3 to 5 next, Claude's final reads as each layer goes ready.
