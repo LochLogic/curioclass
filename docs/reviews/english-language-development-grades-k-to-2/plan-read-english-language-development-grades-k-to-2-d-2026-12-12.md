@@ -70,3 +70,24 @@ The required lane interpreter was absent, so the school-year pack could not run.
 All 80 daily schedules total 30 minutes on paper. The conference and retry findings concern turns inside those totals. The returns have named destinations, including the delayed E375 writing cues on 378 (u16-1.md:271,300). Shape labels appear in all four plans. Findings 7 and 15 flag grouped responses. The invented cases, public pass, home-language planning, access options and disclosure guidance are present. No additional safety finding.
 
 The four practice registers explicitly say “planned only” (u13-1.md:357, u14-1.md:321, u15-1.md:309, u16-1.md:321). The filtered ledger lookup and course gate could not start with the specified lane Python. Ledger stages, earlier coverage and new gate lines are unverified. Source review used unit field 10 and the section source-to-check notes. No day files, source CSVs or final art were inspected.
+
+## Fixes applied (2026-12-12)
+
+Windows denied section replacements. Partly means the section change is prepared in the corresponding .md.tmp file and remains pending. Unit changes listed here are in place.
+
+- 1. Partly. Unit 13 budgets separate report and reply turns for eight and seven visits. Section and staffing pending.
+- 2. Partly. Unit 14 reserves two minutes per visit plus a separate upper check-back. Section and staffing pending.
+- 3. Partly. E362 supplies use and checks the present line with its purpose attached.
+- 4. Partly. E373 rotates three private strips and checks the chosen link against speech.
+- 5. Partly. Unit 13 gives reasons about visibility, matching and turns. The three section replies are pending.
+- 6. Partly. Unit 15 omits the first four ones on 353 and keeps the last-step assessment. Section pending.
+- 7. Partly. Separate prompts, keys and Shape lines cover item 1 and the seven multipart exits.
+- 8. Partly. Day 316 limits the starter to levels 1 and 2 in practice only.
+- 9. Partly. Days 323 and 324 remove the reserved word previews.
+- 10. Applied. Unit 14 samples and near misses use shelf storage, tray crayons and tower building as section item 2 already directs.
+- 11. Partly. R358 moves the trial and four-turn exchange into D’s six minutes.
+- 12. Partly. Unit 15 preserves the ledger’s 35 + 29 but requires a message explaining the pictured transfer to 34 + 30. Section pending.
+- 13. Partly. E312 uses a concealed whole-class double reading with silent preparation.
+- 14. Partly. E341 asks for a label identifying the point as 41.
+- 15. Partly. R378 assigns individual shapes and delays D’s private starter until C commits.
+- 16. Applied. Units 13 to 16 use three marks and leave unobserved cells blank.

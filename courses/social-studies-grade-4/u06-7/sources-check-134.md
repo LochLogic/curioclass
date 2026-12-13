@@ -17,12 +17,12 @@ The page invites readers to explore the park.
 The park describes its aim to include overlooked builders.
 
 Chinese workers did many railroad jobs, including stonework, woodwork and track work.
-They received less pay than white workers.
+On average, they received less pay than white workers.
 In June 1867, Chinese workers stopped work together to seek better treatment.
 
 ## Source B
 Maker: Library of Congress.
-Guide updated: November 18, 2026.
+Guide update on the November copy: November 18, 2026.
 The page supplies research books and links.
 
 In June 1867, Chinese railroad workers sought better pay and shorter workdays.
