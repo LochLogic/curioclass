@@ -361,3 +361,145 @@ computer-science-grade-3,u03-1,,case,click finish,R2 possible request. Both endi
 computer-science-grade-3,u03-1,,case,shell display,R3 only. Display nine before the final addition makes twelve.,planned,
 computer-science-grade-3,u03-1,,case,cloth press,R4 only. Lift for paper then print on cloth.,planned,
 computer-science-grade-3,u03-1,,case,bead string,R4 only. Reduce seven threadings to four.,planned,
+computer-science-grade-3,u04-1,,term,data,review of computer-science-grade-2 u04-1 [data]. planned only. Use recorded details to decide which growth figures to trust.,planned,no
+computer-science-grade-3,u04-1,,term,number,review of computer-science-grade-2 u04-1 [number]. planned only. Read the amount in inches.,planned,no
+computer-science-grade-3,u04-1,,term,word,review of computer-science-grade-2 u04-1 [word]. planned only. Look for a description under leaf color.,planned,no
+computer-science-grade-3,u04-1,,term,table,review of computer-science-grade-2 u04-1 [table]. planned only. Check a pot across more than two columns.,planned,no
+computer-science-grade-3,u04-1,,term,row,review of computer-science-grade-2 u04-1 [row]. planned only. Follow one pot across the page.,planned,no
+computer-science-grade-3,u04-1,,term,column,review of computer-science-grade-2 u04-1 [column]. planned only. Compare all growth entries beneath one heading.,planned,no
+computer-science-grade-3,u04-1,,term,record,"review of computer-science-grade-2 u04-1 [record]. planned only. Keep one day of wind, temperature and sky together.",planned,no
+computer-science-grade-3,u04-1,,term,graph,review of computer-science-grade-2 u04-1 [graph]. planned only. Represent cold and warm days with labeled pictures.,planned,no
+computer-science-grade-3,u04-1,,term,attribute,review of computer-science-grade-2 u04-1 [attribute]. planned only. Follow wind down a single column.,planned,yes
+computer-science-grade-3,u04-1,,term,pattern,review of computer-science-grade-2 u04-1 [pattern]. planned only. Find how often cold occurs within each wind group.,planned,no
+computer-science-grade-3,u04-1,,term,question,review of computer-science-grade-2 u04-1 [question]. planned only. Choose the columns that tell about windy days and cold.,planned,no
+computer-science-grade-3,u04-1,,term,answer,review of computer-science-grade-2 u04-1 [answer]. planned only. Keep a finding within the observed days.,planned,no
+computer-science-grade-3,u04-1,,term,ask,review of computer-science-grade-2 u04-1 [ask]. planned only. Go back to the observer for a missing detail.,planned,no
+computer-science-grade-3,u04-1,,term,collect,review of computer-science-grade-2 u04-1 [collect]. planned only. Offer a way to send back a pretend flower choice.,planned,no
+computer-science-grade-3,u04-1,,term,leave out,review of computer-science-grade-2 u04-1 [leave out]. planned only. Check which tables never get a slip.,planned,no
+computer-science-grade-3,u04-1,,term,vote,review of computer-science-grade-2 u04-1 [vote]. planned only. Choose a flower in a pretend garden decision.,planned,no
+computer-science-grade-3,u04-1,,term,secret vote,review of computer-science-grade-2 u04-1 [secret vote]. planned only. Fold all responses alike before returning.,planned,no
+computer-science-grade-3,u04-1,,term,group,review of computer-science-grade-2 u04-1 [group]. planned only. Compare tables that had different chances to take part.,planned,no
+computer-science-grade-3,u04-1,,term,sorter,review of computer-science-grade-2 u04-1 [sorter]. planned only. Use only the visible questions to produce a label.,planned,no
+computer-science-grade-3,u04-1,,term,training set,review of computer-science-grade-2 u04-1 [training set]. planned only. Point to all labeled pictures used to decide guesses.,planned,yes
+computer-science-grade-3,u04-1,,term,example,review of computer-science-grade-2 u04-1 [example]. planned only. Add a labeled side view to the pictures used for guessing.,planned,no
+computer-science-grade-3,u04-1,,term,feature,review of computer-science-grade-2 u04-1 [feature]. planned only. Count the legs visible in the drawing.,planned,no
+computer-science-grade-3,u04-1,,term,label,review of computer-science-grade-2 u04-1 [label]. planned only. Distinguish insect and spider on a training card.,planned,no
+computer-science-grade-3,u04-1,,term,guess,review of computer-science-grade-2 u04-1 [guess]. planned only. Give the most frequent label at this ending.,planned,no
+computer-science-grade-3,u04-1,,term,tally,review of computer-science-grade-2 u04-1 [tally]. planned only. Mark a match once after uncovering its label.,planned,no
+computer-science-grade-3,u04-1,,term,most,review of computer-science-grade-2 u04-1 [most]. planned only. Choose the label with the larger count on a mixed path.,planned,no
+computer-science-grade-3,u04-1,,term,more,review of computer-science-grade-2 u04-1 [more]. planned only. Compare the numbers of correct guesses.,planned,no
+computer-science-grade-3,u04-1,,term,fewer,review of computer-science-grade-2 u04-1 [fewer]. planned only. Notice when fewer than eight legs show in a drawing.,planned,no
+computer-science-grade-3,u04-1,,model,data-table,"review of computer-science-grade-2 u04-1 [data-table]. planned only. Check the pot identifiers, weekly growth and leaf colors. Reuse rows for days and invitations.",planned,
+computer-science-grade-3,u04-1,,model,picture graph,review of computer-science-grade-2 u04-1 [picture graph]. planned only. Pair like day records before drawing a symbol.,planned,
+computer-science-grade-3,u04-1,,model,training-set,review of computer-science-grade-2 u04-1 [training-set]. planned only. Keep the first nine drawings visible beside the three additions.,planned,
+computer-science-grade-3,u04-1,,model,attribute-cards,review of computer-science-grade-2 u04-1 [attribute-cards]. planned only. Follow visible legs and visible sections on each new drawing.,planned,
+computer-science-grade-3,u04-1,,routine,check the record,review of computer-science-grade-2 u04-1 [check the record]. planned only. Compare the bean log with separate original observations.,planned,
+computer-science-grade-3,u04-1,,routine,trace a table row,review of computer-science-grade-2 u04-1 [trace a table row]. planned only. Keep both leaf color and growth tied to one pot.,planned,
+computer-science-grade-3,u04-1,,routine,one answer per mark,review of computer-science-grade-2 u04-1 [one answer per mark]. planned only. Mark each correct guess once. The weather graph uses a different scale.,planned,
+computer-science-grade-3,u04-1,,routine,guess and uncover,review of computer-science-grade-2 u04-1 [guess and uncover]. planned only. Write all ten predictions before opening the flap.,planned,
+computer-science-grade-3,u04-1,,case,potted plant,review of computer-science-grade-2 u04-1 [potted plant]. planned only. Recall a drawing of a bean shoot. The new log gives weekly change.,planned,
+computer-science-grade-3,u04-1,,term,weather,review of computer-science-grade-1 u03-1 [weather]. planned only. Read the sky heading but set it aside for wind and temperature.,planned,no
+computer-science-grade-3,u04-1,,term,private,review of computer-science-grade-3 u01-1 [private]. planned only. No public display of anyone choosing to pass.,planned,no
+computer-science-grade-3,u04-1,,term,share,review of computer-science-grade-3 u01-1 [share]. planned only. Declining a request for information is allowed.,planned,no
+computer-science-grade-3,u04-1,,term,personal information,review of computer-science-grade-3 u01-1 [personal information]. planned only. Leave names and other identifying details off every slip.,planned,no
+computer-science-grade-3,u04-1,,term,tool,review of computer-science-grade-3 u01-1 [tool]. planned only. Choose a way of reaching everyone for a class decision.,planned,no
+computer-science-grade-3,u04-1,,model,two-pile sort,review of computer-science-grade-3 u01-1 [two-pile sort]. planned only. Place amounts and descriptions in separate groups.,planned,
+computer-science-grade-3,u04-1,,routine,label then group,review of computer-science-grade-3 u01-1 [label then group]. planned only. Set out number and word before sorting the four entries.,planned,
+computer-science-grade-3,u04-1,,term,slot,review of computer-science-grade-3 u02-1 [slot]. planned only. Keep a later booking for an arrival after voting closes.,planned,no
+computer-science-grade-3,u04-1,,term,rule,review of computer-science-grade-3 u02-1 [rule]. planned only. Compare arrival order and a later reserved turn.,planned,no
+computer-science-grade-3,u04-1,,term,fair,review of computer-science-grade-3 u02-1 [fair]. planned only. Consider who can actually receive an invitation.,planned,no
+computer-science-grade-3,u04-1,,term,sort,review of computer-science-grade-3 u02-1 [sort]. planned only. Send each drawing to the path its visible features select.,planned,no
+computer-science-grade-3,u04-1,,model,sorting tree,"review of computer-science-grade-3 u02-1 [sorting tree]. planned only. Split by visible legs first, then consider parts only on the no side.",planned,
+computer-science-grade-3,u04-1,,routine,same people,review of computer-science-grade-3 u02-1 [same people]. planned only. Keep Ash and Beck in the same arrival order for both rules.,planned,
+computer-science-grade-3,u04-1,,routine,three fairness tests,review of computer-science-grade-3 u02-1 [three fairness tests]. planned only. Use the missed-turn test to check who never got a slip.,planned,
+computer-science-grade-3,u04-1,,case,station turns,review of computer-science-grade-3 u02-1 [station turns]. planned only. Day 24 change the booking so Beck has a later turn available.,planned,
+computer-science-grade-3,u04-1,,term,score,review of computer-science-grade-3 u03-1 [score]. planned only. Deduct two counters from the current points.,planned,no
+computer-science-grade-3,u04-1,,term,variable,review of computer-science-grade-3 u03-1 [variable]. planned only. The score box keeps the amount after each action.,planned,no
+computer-science-grade-3,u04-1,,term,value,review of computer-science-grade-3 u03-1 [value]. planned only. Use the latest total when taking away.,planned,no
+computer-science-grade-3,u04-1,,term,box,review of computer-science-grade-3 u03-1 [box]. planned only. Hold the score counters under a single heading.,planned,no
+computer-science-grade-3,u04-1,,term,driver,review of computer-science-grade-3 u03-1 [driver]. planned only. Handle the current trial or select the display.,planned,no
+computer-science-grade-3,u04-1,,term,navigator,review of computer-science-grade-3 u03-1 [navigator]. planned only. Check a trace against the slips or pictures.,planned,no
+computer-science-grade-3,u04-1,,term,program,review of computer-science-grade-3 u03-1 [program]. planned only. Follow the four score instructions.,planned,no
+computer-science-grade-3,u04-1,,term,choice,review of computer-science-grade-3 u03-1 [choice]. planned only. Follow just one answer to the visible feature question.,planned,no
+computer-science-grade-3,u04-1,,term,path,review of computer-science-grade-3 u03-1 [path]. planned only. Trace a drawing to an ending before looking up its guess.,planned,no
+computer-science-grade-3,u04-1,,term,count,review of computer-science-grade-3 u03-1 [count]. planned only. Group cold and warm days by twos.,planned,no
+computer-science-grade-3,u04-1,,term,trace,review of computer-science-grade-3 u03-1 [trace]. planned only. Follow one move at a time with counters.,planned,no
+computer-science-grade-3,u04-1,,term,compare,review of computer-science-grade-3 u03-1 [compare]. planned only. Match the hand drawing to the selected graph.,planned,no
+computer-science-grade-3,u04-1,,term,test,review of computer-science-grade-3 u03-1 [test]. planned only. Try ten pictures kept apart from the examples.,planned,no
+computer-science-grade-3,u04-1,,term,predict,review of computer-science-grade-3 u03-1 [predict]. planned only. Commit a guess before opening the label strip.,planned,no
+computer-science-grade-3,u04-1,,term,retest,review of computer-science-grade-3 u03-1 [retest]. planned only. Use identical drawings after the addition.,planned,no
+computer-science-grade-3,u04-1,,term,change,review of computer-science-grade-3 u03-1 [change]. planned only. Add only side views and hold test order fixed.,planned,no
+computer-science-grade-3,u04-1,,term,before,review of computer-science-grade-3 u03-1 [before]. planned only. Use the first nine training pictures alone.,planned,no
+computer-science-grade-3,u04-1,,term,after,review of computer-science-grade-3 u03-1 [after]. planned only. Use twelve examples on the second run.,planned,no
+computer-science-grade-3,u04-1,,term,turn,review of computer-science-grade-3 u03-1 [turn]. planned only. Distinguish a chance to participate from a required answer.,planned,no
+computer-science-grade-3,u04-1,,term,reset,review of computer-science-grade-3 u03-1 [reset]. planned only. Hide answers and start again with the first drawing.,planned,no
+computer-science-grade-3,u04-1,,term,update,review of computer-science-grade-3 u03-1 [update]. planned only. Carry the new total into the subtraction.,planned,no
+computer-science-grade-3,u04-1,,term,condition,review of computer-science-grade-3 u03-1 [condition]. planned only. Day 26 check the mat question against the route.,planned,no
+computer-science-grade-3,u04-1,,term,repeat,review of computer-science-grade-3 u03-1 [repeat]. planned only. Day 26 keep both trips through the choice.,planned,no
+computer-science-grade-3,u04-1,,term,if,review of computer-science-grade-3 u03-1 [if]. planned only. Day 26 identify the question that controls the signal.,planned,no
+computer-science-grade-3,u04-1,,term,else,review of computer-science-grade-3 u03-1 [else]. planned only. Day 26 check the action for the other landing.,planned,no
+computer-science-grade-3,u04-1,,model,named-box,review of computer-science-grade-3 u03-1 [named-box]. planned only. Use counters under the score heading when subtracting.,planned,
+computer-science-grade-3,u04-1,,model,trace-table,review of computer-science-grade-3 u03-1 [trace-table]. planned only. Show one state per step in the score retrieval.,planned,
+computer-science-grade-3,u04-1,,routine,driver and navigator,review of computer-science-grade-3 u03-1 [driver and navigator]. planned only. Swap mover and checker midway on paper and at the screen.,planned,
+computer-science-grade-3,u04-1,,routine,label and swap,review of computer-science-grade-3 u03-1 [label and swap]. planned only. Keep the score label when its amount changes.,planned,
+computer-science-grade-3,u04-1,,routine,replace and record,review of computer-science-grade-3 u03-1 [replace and record]. planned only. Sketch the counters left after each score instruction.,planned,
+computer-science-grade-3,u04-1,,routine,reset and retest,review of computer-science-grade-3 u03-1 [reset and retest]. planned only. Restore the covered test strip for the next pass.,planned,
+computer-science-grade-3,u04-1,,routine,test story,review of computer-science-grade-3 u03-1 [test story]. planned only. Report the bean entry checked and the evidence for the change.,planned,
+computer-science-grade-3,u04-1,,routine,find the first mismatch,review of computer-science-grade-3 u03-1 [find the first mismatch]. planned only. Stop at the first score that differs from the counters.,planned,
+computer-science-grade-3,u04-1,,case,triangle cart,review of computer-science-grade-3 u03-1 [triangle cart]. planned only. Day 27 H repair only. Try the triangle test with both shapes.,planned,
+computer-science-grade-3,u04-1,,case,field-day cards,review of computer-science-grade-3 u03-1 [field-day cards]. planned only. Late builds only. Carry the credited student plan from day 20.,planned,
+computer-science-grade-3,u04-1,,routine,author and builder,review of computer-science-grade-3 u03-1 [author and builder]. planned only. Late builds retain both assigned credits in the comment.,planned,
+computer-science-grade-3,u04-1,,model,step-card,review of computer-science-grade-3 u03-1 [step-card]. planned only. Late builders work from the four student actions.,planned,
+computer-science-grade-3,u04-1,,model,block-and-text-view,review of computer-science-grade-3 u03-1 [block-and-text-view]. planned only. Print both views of the choice program with the route.,planned,
+computer-science-grade-3,u04-1,,model,block-program,review of computer-science-grade-3 u03-1 [block-program]. planned only. Check the repeated question on two landings.,planned,
+computer-science-grade-3,u04-1,,term,entry,One detail in one space in the log.,planned,yes
+computer-science-grade-3,u04-1,,term,accurate,The entry agrees with the observation.,planned,yes
+computer-science-grade-3,u04-1,,term,complete,All the details needed are present.,planned,yes
+computer-science-grade-3,u04-1,,term,scale,The graph tells how many observations each picture represents.,planned,yes
+computer-science-grade-3,u04-1,,term,ballot,A slip for making a choice.,planned,yes
+computer-science-grade-3,u04-1,,term,opt out,Choose to skip answering without having to explain.,planned,yes
+computer-science-grade-3,u04-1,,term,pass,"Here a private refusal, distinct from a trip through a repeat.",planned,no
+computer-science-grade-3,u04-1,,term,anonymous,No identifying marks on a returned slip.,planned,no
+computer-science-grade-3,u04-1,,term,limit,A question these particular records cannot settle.,planned,no
+computer-science-grade-3,u04-1,,term,test set,Keep the ten new drawings separate from every training example.,planned,no
+computer-science-grade-3,u04-1,,term,cell,A space at the meeting of a row and column.,planned,no
+computer-science-grade-3,u04-1,,term,machine learning,Teacher term for exploring how added examples change guesses.,planned,no
+computer-science-grade-3,u04-1,,term,survey,Teacher term for gathering answers to a class question.,planned,no
+computer-science-grade-3,u04-1,,notation,graph key,One picture for two records. Leave zero groups empty.,planned,
+computer-science-grade-3,u04-1,,notation,opt-out box,A square labeled Pass on a nameless ballot.,planned,
+computer-science-grade-3,u04-1,,material,field slip,"Original observations for one pot, kept apart from the log.",planned,
+computer-science-grade-3,u04-1,,material,picture ballot,"A folded choice with words, pictures and private refusal.",planned,
+computer-science-grade-3,u04-1,,model,scaled picture graph,"Wind rows each split into cold and warm, two days per picture.",planned,
+computer-science-grade-3,u04-1,,model,invitation map,Record delivery for each pretend table without linking any choice to it.,planned,
+computer-science-grade-3,u04-1,,model,mixed ending,Select the more common label among pictures sharing both answers.,planned,
+computer-science-grade-3,u04-1,,routine,pair like days,Join matching wind and temperature records before drawing their picture.,planned,
+computer-science-grade-3,u04-1,,routine,follow the invitation,Track whether each table can receive and privately return a slip.,planned,
+computer-science-grade-3,u04-1,,routine,same test twice,Hold the questions and ten pictures fixed. Compare matches by position.,planned,
+computer-science-grade-3,u04-1,,investigation,table audit,Day 22 determine which entries agree with their original slips.,planned,
+computer-science-grade-3,u04-1,,investigation,wind and cold,Day 23 compare cold days with all days within each wind group.,planned,
+computer-science-grade-3,u04-1,,investigation,reach every table,Day 24 replay two ways of delivering a pretend choice.,planned,
+computer-science-grade-3,u04-1,,investigation,side views,Day 25 isolate the effect of adding three labeled examples.,planned,
+computer-science-grade-3,u04-1,,case,numbers and textures,Day 22 retrieval with two counts and two descriptions.,planned,
+computer-science-grade-3,u04-1,,case,bean log,"Day 22 growth conflict, displaced values and an unknown color.",planned,
+computer-science-grade-3,u04-1,,case,tile stock,E22 only. One tray available for a fresh count and surface check.,planned,
+computer-science-grade-3,u04-1,,case,score box,Day 23 retrieval. Two gains of one followed by a loss of two.,planned,
+computer-science-grade-3,u04-1,,case,two-week weather,Day 23 supplied ten-day fallback. Four windy days and two calm days marked cold.,planned,
+computer-science-grade-3,u04-1,,case,garden observations,E23 only. Report place and dryness from eight slips.,planned,
+computer-science-grade-3,u04-1,,case,door vote,Day 24 retrieval. Only one arrival in time for the opening minute.,planned,
+computer-science-grade-3,u04-1,,case,garden vote,Day 24 offer tulips or daisies at one table and then at all tables.,planned,
+computer-science-grade-3,u04-1,,case,calendar symbol,E24 only. Design a private invitation and compare first finishers.,planned,
+computer-science-grade-3,u04-1,,case,long eraser,Day 25 retrieval. A long object guessed to be a pencil.,planned,
+computer-science-grade-3,u04-1,,case,insect and spider sorter,Day 25. Three side views improve and the fourth mixed drawing becomes a miss.,planned,
+computer-science-grade-3,u04-1,,case,patterned tiles,E25 only. Three more right on the same eight after new examples.,planned,
+computer-science-grade-3,u04-1,,case,flag bins,"Item 1. Check capacity, stripe colors and which source survives.",planned,
+computer-science-grade-3,u04-1,,case,toy-car runs,Item 2. Compare distance across two surfaces using six run pairs.,planned,
+computer-science-grade-3,u04-1,,case,mural border,Item 3. Complete the plan beyond the paint table.,planned,
+computer-science-grade-3,u04-1,,case,faint stamps,Item 4. Explain the retest on the same twelve.,planned,
+computer-science-grade-3,u04-1,,case,score losses,"Item 5. Subtract, add and subtract from the current total.",planned,
+computer-science-grade-3,u04-1,,case,loading mat,Item 6. Repair the question for ring then wait.,planned,
+computer-science-grade-3,u04-1,,case,pencil kits,R1. Check tip shapes and capacity against the available packing evidence.,planned,
+computer-science-grade-3,u04-1,,case,wing trials,R2. Compare two groups with the same distance counts.,planned,
+computer-science-grade-3,u04-1,,case,banner shapes,R3. Include groups beyond the cutters.,planned,
+computer-science-grade-3,u04-1,,case,curled leaves,R4. Explain the gain on eleven pictures.,planned,
+computer-science-grade-3,u04-1,,case,score retry,"R5. Add, subtract and add in order.",planned,
+computer-science-grade-3,u04-1,,case,gold square,R6. Repair the test to light then turn off.,planned,
