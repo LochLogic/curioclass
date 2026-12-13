@@ -4,16 +4,20 @@ course: math-grade-1
 unit: 4.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: For the switch-and-rebuild practice cut the digit tags. Use the supplied labels during repairs. The final column keeps a mark for a partner check. Draw by hand if needed.
+teacher_note: Cut two sets of digit cards and the two tags per pair. Day 74 Build and draw: the teacher calls 22, 44, 71 and 85; pairs build each on the tens and ones mat with a digit card above each column. Day 75 Move and retag: pairs build 32, change one piece, move the digit cards and say which digit changed and what it is worth; then 19 and 91 side by side. Handwrite cards if there is no printer.
 ---
-# Units and tags
+# Digit cards and tags
 
-<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">25</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="border:1px solid black;min-height:1.6em"></div></td></tr></table>
+<table style="width:100%"><tr><td style="width:20.00%;vertical-align:top;padding:0.25em">0</td><td style="width:20.00%;vertical-align:top;padding:0.25em">1</td><td style="width:20.00%;vertical-align:top;padding:0.25em">2</td><td style="width:20.00%;vertical-align:top;padding:0.25em">3</td><td style="width:20.00%;vertical-align:top;padding:0.25em">4</td></tr></table>
 
-<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">23</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="border:1px solid black;min-height:1.6em"></div></td></tr></table>
+<table style="width:100%"><tr><td style="width:20.00%;vertical-align:top;padding:0.25em">5</td><td style="width:20.00%;vertical-align:top;padding:0.25em">6</td><td style="width:20.00%;vertical-align:top;padding:0.25em">7</td><td style="width:20.00%;vertical-align:top;padding:0.25em">8</td><td style="width:20.00%;vertical-align:top;padding:0.25em">9</td></tr></table>
 
-<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">22</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="border:1px solid black;min-height:1.6em"></div></td></tr></table>
+<table style="width:100%"><tr><td style="width:20.00%;vertical-align:top;padding:0.25em">0</td><td style="width:20.00%;vertical-align:top;padding:0.25em">1</td><td style="width:20.00%;vertical-align:top;padding:0.25em">2</td><td style="width:20.00%;vertical-align:top;padding:0.25em">3</td><td style="width:20.00%;vertical-align:top;padding:0.25em">4</td></tr></table>
 
-<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em">2</td><td style="width:33.33%;vertical-align:top;padding:0.25em">3</td><td style="width:33.33%;vertical-align:top;padding:0.25em">5</td></tr></table>
+<table style="width:100%"><tr><td style="width:20.00%;vertical-align:top;padding:0.25em">5</td><td style="width:20.00%;vertical-align:top;padding:0.25em">6</td><td style="width:20.00%;vertical-align:top;padding:0.25em">7</td><td style="width:20.00%;vertical-align:top;padding:0.25em">8</td><td style="width:20.00%;vertical-align:top;padding:0.25em">9</td></tr></table>
+
+<p style="font-size:18pt;margin:0.2em 0">Tag __________</p>
+
+<p style="font-size:18pt;margin:0.2em 0">Tag __________</p>
 
 Invented for practice.

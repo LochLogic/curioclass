@@ -182,7 +182,6 @@ s04-X73,56,60-4,56,E,Removes four singles.
 s04-X74,"3 tens, 4 ones",,,B,Reverses the quantities by place.
 s04-X74,7 ones,4+3,7,A,Counts four groups as four single ones.
 s04-X75,2 ones,2,2,A,Draws two tens but counts the rods as two ones.
-s04-X75,2 ones from the ones place,,,B,Treats the left digit as the ones digit.
 s04-X75b,60,6*10,60,B,Treats the right digit as the tens digit.
 s04-X76,28,2*10+8,28,B,Reverses the places.
 s04-X76,10,8+2,10,A,Counts the towers and singles all as ones.
@@ -711,3 +710,26 @@ s03-P48-14,"5, the tower counted as one with the four",1+4,5,B,Use the letter on
 s03-P49-2,"1, the tower counted as one",1,1,B,Use the letter only when the marks or words show this reasoning.
 s03-P49-1,"16, the whole written in the box",16,16,F,Use the letter only when the marks or words show this reasoning.
 s03-P43-2,"10, the known total copied",10+0,10,H,Use the letter only when the marks or words show this reasoning.
+s03-K50-1,"16, saying ""fourteen, fifteen, sixteen""",14+3-1,16,A,Use the letter only when the marks or words show this reasoning.
+s03-P50-1,"16, saying ""fifteen, sixteen""",15+2-1,16,A,Use the letter only when the marks or words show this reasoning.
+s03-P50-1,"8, the strip counted as one",1+5+2,8,B,Use the letter only when the marks or words show this reasoning.
+s03-P50r-1,"1, the stick counted as one",1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-P50r-1,"15, the whole written in the box",15,15,F,Use the letter only when the marks or words show this reasoning.
+s03-K51-1,"7, the stick counted as one",1+9-3,7,B,Use the letter only when the marks or words show this reasoning.
+s03-P51-1,"5, the strip counted as one",1+7-3,5,B,Use the letter only when the marks or words show this reasoning.
+s03-P51r-1,"17, saying ""sixteen, seventeen""",16+2-1,17,A,Use the letter only when the marks or words show this reasoning.
+s03-K52-2,"12, the pins that stayed",12,12,F,Use the letter only when the marks or words show this reasoning.
+s03-P52-2,"15, the stamps that are left",15,15,F,Use the letter only when the marks or words show this reasoning.
+s03-P52-4,"11, the stars that are left",11,11,F,Use the letter only when the marks or words show this reasoning.
+s03-P52r-1,"5, the stick counted as one",1+6-2,5,B,Use the letter only when the marks or words show this reasoning.
+s03-P53r-1,"12, the leaves that are left",12,12,F,Use the letter only when the marks or words show this reasoning.
+s03-K54-1,"10, the four left out",7+3,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P54t-1,"10, the five left out",9+1,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P54g-3,"11, the first two mats added and the seven left out",3+8,11,M,Use the letter only when the marks or words show this reasoning.
+s03-P54r-1,"16, saying ""thirteen, fourteen, fifteen, sixteen""",13+4-1,16,A,Use the letter only when the marks or words show this reasoning.
+s03-K55-1,"10, the nine left out",3+7,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P55-1,"10, the six left out",7+3,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P55r-1,"7, the first two mats added and the seven left out",3+4,7,M,Use the letter only when the marks or words show this reasoning.
+s03-K56-1,"15, one moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
+s03-P56-3,"18, one moved and all eight still counted",10+8,18,C,Use the letter only when the marks or words show this reasoning.
+s03-P56-1,"13, two moved and all three still counted",10+3,13,C,Use the letter only when the marks or words show this reasoning.

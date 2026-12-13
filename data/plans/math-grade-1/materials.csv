@@ -146,7 +146,7 @@ day 48 half slip,48,48 49,unit 3 paper folder,student,courses/math-grade-1/u03-2
 day 49 half slip,49,49 50,unit 3 paper folder,student,courses/math-grade-1/u03-2/exit-49.md.
 Section 3.3 opener,50,50 51 52 53,unit 3 teacher folder,room,courses/math-grade-1/u03-3/opener.md.
 Section 3.3 exit key,50,50 51 52 53 54,unit 3 teacher folder,room,courses/math-grade-1/u03-3/key-exits.md.
-Take-from story cards,52,52 53,unit 3 teacher folder,room,courses/math-grade-1/u03-3/take-from-stories.md.
+Take-from story cards,52,52,unit 3 teacher folder,room,courses/math-grade-1/u03-3/take-from-stories.md.
 Take-from story record,52,52 53,unit 3 paper folder,student,courses/math-grade-1/u03-3/removal-practice.md.
 Day 53 teen deck,53,53,deck envelope,pair,courses/math-grade-1/u03-3/deck-53.md.
 Ten structure sheet,53,53 54 57 58,unit 3 strategy folder,student,courses/math-grade-1/u03-3/ten-structure-sheet.md.
@@ -225,51 +225,44 @@ Whole tens match,70,70 71,Unit 4 print folder,pair,courses/math-grade-1/u04-1/wh
 Exit 71,71,71,Unit 4 print folder,student,courses/math-grade-1/u04-1/exit-71.md Paper master; large marks and teacher read-aloud.
 Whole ten moves,71,71,Unit 4 print folder,pair,courses/math-grade-1/u04-1/tens-move-cards.md Paper master; large marks and teacher read-aloud.
 Exit 72,72,72,Unit 4 print folder,student,courses/math-grade-1/u04-1/exit-72.md Paper master; large marks and teacher read-aloud.
-Marked tens,72,72 73 74 80 90,Unit 4 print folder,pair,courses/math-grade-1/u04-1/removal-cards.md Paper master; large marks and teacher read-aloud.
+Marked tens,72,72 73 80,Unit 4 print folder,pair,courses/math-grade-1/u04-1/removal-cards.md Paper master; large marks and teacher read-aloud.
 Exit 73,73,73,Unit 4 print folder,student,courses/math-grade-1/u04-1/exit-73.md Paper master; large marks and teacher read-aloud.
-Taught fact rounds,73,73,Unit 4 print folder,pair,courses/math-grade-1/u04-1/fact-cards.md Paper master; large marks and teacher read-aloud.
 Exit 74,74,74,Unit 4 print folder,student,courses/math-grade-1/u04-2/exit-74.md Paper master; large marks and teacher read-aloud.
 Teacher key for the section exits (2),74,74 75 76 77 78,Unit 4 teacher folder,room,courses/math-grade-1/u04-2/key-exits.md For the teacher only. Use section 4.2 field 3 for the two day 75 keys.
 Tens and ones mat,74,74 75 76 77 78 87,Unit 4 print folder,student,courses/math-grade-1/u04-2/place-mat.md Paper master; large marks and teacher read-aloud.
-Units and tags,74,74 75 78,Unit 4 print folder,pair,courses/math-grade-1/u04-2/place-tag-cards.md Paper master; large marks and teacher read-aloud.
 Section 4.2 opener,74,74 75 76 77 78,Unit 4 teacher folder,room,courses/math-grade-1/u04-2/opener.md For the teacher only.
 Exit 75,75,75,Unit 4 print folder,student,courses/math-grade-1/u04-2/exit-75.md Paper master; large marks and teacher read-aloud. Use the two separately read callouts in section 4.2 field 3 and hear three children on each. Use field 3 for the item keys.
 Exit 76,76,76,Unit 4 print folder,student,courses/math-grade-1/u04-2/exit-76.md Paper master; large marks and teacher read-aloud.
-"Pictures, words and expressions",76,76 77 78 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-2/representation-cards.md Paper master; large marks and teacher read-aloud.
+"Pictures, words and expressions",77,77 78,Unit 4 print folder,pair,courses/math-grade-1/u04-2/representation-cards.md Paper master; large marks and teacher read-aloud.
 Exit 77,77,77,Unit 4 print folder,student,courses/math-grade-1/u04-2/exit-77.md Paper master; large marks and teacher read-aloud.
 Exit 78,78,78,Unit 4 print folder,student,courses/math-grade-1/u04-2/exit-78.md Paper master; large marks and teacher read-aloud.
 Exit 79,79,79,Unit 4 print folder,student,courses/math-grade-1/u04-3/exit-79.md Paper master; large marks and teacher read-aloud.
 Teacher key for the section exits (3),79,79 80 81,Unit 4 teacher folder,room,courses/math-grade-1/u04-3/key-exits.md For the teacher only.
-One chart column,79,79,Unit 4 print folder,student,courses/math-grade-1/u04-3/tens-chart-strip.md Paper master; large marks and teacher read-aloud.
-Ten more or ten less,79,79 80 81,Unit 4 print folder,pair,courses/math-grade-1/u04-3/direction-cards.md Paper master; large marks and teacher read-aloud.
+Ten more or ten less,80,80 81,Unit 4 print folder,pair,courses/math-grade-1/u04-3/direction-cards.md Paper master; large marks and teacher read-aloud.
 Section 4.3 opener,79,79 80 81,Unit 4 teacher folder,room,courses/math-grade-1/u04-3/opener.md For the teacher only.
 Exit 80,80,80,Unit 4 print folder,student,courses/math-grade-1/u04-3/exit-80.md Paper master; large marks and teacher read-aloud.
 Exit 81,81,81,Unit 4 print folder,student,courses/math-grade-1/u04-3/exit-81.md Paper master; large marks and teacher read-aloud.
-Facts to twenty,81,81,Unit 4 print folder,student,courses/math-grade-1/u04-3/teen-rounds.md Paper master; large marks and teacher read-aloud.
 Exit 82,82,82,Unit 4 print folder,student,courses/math-grade-1/u04-4/exit-82.md Paper master; large marks and teacher read-aloud.
 Teacher key for the section exits (4),82,82 83 84 85 86,Unit 4 teacher folder,room,courses/math-grade-1/u04-4/key-exits.md For the teacher only. Use section 4.4 field 3 for the three keys each on days 84 and 85.
 Comparing single digits,82,82 83,Unit 4 print folder,student,courses/math-grade-1/u04-4/numeral-retrieval.md Paper master; large marks and teacher read-aloud.
-Comparison pictures,82,82 83 84,Unit 4 print folder,pair,courses/math-grade-1/u04-4/compare-cards.md Paper master; large marks and teacher read-aloud.
 Section 4.4 opener,82,82 83 84 85 86,Unit 4 teacher folder,room,courses/math-grade-1/u04-4/opener.md For the teacher only.
 Exit 83,83,83,Unit 4 print folder,student,courses/math-grade-1/u04-4/exit-83.md Paper master; large marks and teacher read-aloud.
 Exit 84,84,84,Unit 4 print folder,student,courses/math-grade-1/u04-4/exit-84.md Paper master; large marks and teacher read-aloud. Use the unlabeled picture strip in section 4.4 field 3. Read one prompt per link and hear two children on each. Use field 3 for the item keys.
 Exit 85,85,85,Unit 4 print folder,student,courses/math-grade-1/u04-4/exit-85.md Paper master; large marks and teacher read-aloud. Keep the fixed sign strip covered until everyone has recorded an independent order. Hear two children on each of the three items. Use field 3 for the item keys.
 Least to greatest,85,85,Unit 4 print folder,pair,courses/math-grade-1/u04-4/order-row.md Paper master; large marks and teacher read-aloud.
-Count and check,85,85 86,Unit 4 print folder,pair,courses/math-grade-1/u04-4/collection-check.md Paper master; large marks and teacher read-aloud.
+Count and check,86,86,Unit 4 print folder,pair,courses/math-grade-1/u04-4/collection-check.md Paper master; large marks and teacher read-aloud.
 Exit 86,86,86,Unit 4 print folder,student,courses/math-grade-1/u04-4/exit-86.md Paper master; large marks and teacher read-aloud.
 Exit 87,87,87,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-87.md Paper master; large marks and teacher read-aloud.
 Teacher key for the section exits (5),87,87 88 89 90 91,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/key-exits.md For the teacher only. Use section 4.5 field 3 to check the exchange trace and the estimate and count separately.
-A trade of equal amounts,87,87 88 89 90 92,Unit 4 print folder,student,courses/math-grade-1/u04-5/exchange-mat.md Paper master; large marks and teacher read-aloud.
+A trade of equal amounts,87,87 88 89 90,Unit 4 print folder,student,courses/math-grade-1/u04-5/exchange-mat.md Paper master; large marks and teacher read-aloud.
 Section 4.5 opener,87,87 88 89 90 91 92,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/opener.md For the teacher only.
 Exit 88,88,88,Unit 4 print folder,student,"courses/math-grade-1/u04-5/exit-88.md Paper master; large marks and teacher read-aloud. Use the equal-amount pictures described in section 4.5 field 3, with uniform outlines and varied layouts. Use field 3 for the item keys."
-Exchange clues,88,88 89 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/exchange-clue-cards.md Paper master; large marks and teacher read-aloud.
 Exit 89,89,89,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-89.md Paper master; large marks and teacher read-aloud.
 Place-value record: tens and ones,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-values.md Paper master; large marks and teacher read-aloud.
 Place-value record: comparisons and removal,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-relations.md Paper master; large marks and teacher read-aloud.
 Place-value record: private tags,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-mental.md Paper master; large marks and teacher read-aloud.
 Teacher key for the Place-value record and Fresh traces,89,89 90 91 92,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/key-packet.md For the teacher only.
 My next mark,89,89 90 91 92,Unit 4 print folder,student,courses/math-grade-1/u04-5/feedback-slip.md Paper master; large marks and teacher read-aloud.
-Two checked drawings,89,89 90,Unit 4 print folder,pair,courses/math-grade-1/u04-5/checked-comparison.md Paper master; large marks and teacher read-aloud.
 Exit 90,90,90,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-90.md Paper master; large marks and teacher read-aloud.
 Exit 91,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-91.md Paper master; large marks and teacher read-aloud.
 About how many?,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/estimate-practice.md Paper master; large marks and teacher read-aloud.
@@ -580,3 +573,13 @@ Joined paper ten-sticks,157,157 158 159 160,section 8.3 envelope,pair,"One strip
 Originals and revisions folder,158,158 159 160,teacher shelf,student,Use a folded paper sleeve if folders are unavailable. Keep dated work and feedback together.
 Pencils and scrap paper,151,151 152 153 154 155 156 157 158 159 160,shared table,student,Use broad crayons and large paper if children need a different grip or bigger marks.
 D2 cloud-creature check sheet,16,16,unit 1 paper folder,student,"courses/math-grade-1/u01-4/cloud-check.md; hold closed until day 16. Mixed kites, puffs and spirals are drawn on the sheet; no separate slips. Teacher-only key in courses/math-grade-1/u01-4/key-assessment.md; hand-copy exact pictures with all labels and marks if printer absent."
+"Day 66 fact cards, again",73,73 81,Unit 4 print folder,pair,"courses/math-grade-1/u04-1/fact-cards.md The six unit 3 day 66 facts, reprinted for unit 4. Paper master; large marks and teacher read-aloud."
+Digit cards and tags,74,74 75,Unit 4 print folder,pair,courses/math-grade-1/u04-2/place-tag-cards.md Paper master; large marks and teacher read-aloud.
+Read the records,76,76,Unit 4 print folder,pair,courses/math-grade-1/u04-2/record-cards.md Paper master; large marks and teacher read-aloud.
+Check the label,78,78,Unit 4 print folder,pair,courses/math-grade-1/u04-2/label-repair-cards.md Paper master; large marks and teacher read-aloud.
+Comparison cards,82,82 83 84,Unit 4 print folder,pair,"courses/math-grade-1/u04-4/compare-cards.md Pairs, paper signs and marked cards. Paper master; large marks and teacher read-aloud."
+Ones flap,82,82 83,Unit 4 print folder,pair,A scrap of folded paper laid over the ones while the tens are matched.
+Trade and check,88,88 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/exchange-clue-cards.md Day 92 rounds are unscored. Paper master; large marks and teacher read-aloud.
+Checked comparisons,89,89 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/checked-comparison.md Practice only; day 92 rounds are unscored. Paper master; large marks and teacher read-aloud.
+Counted paper-square bags,69,69 86 91,Class trays,pair,"Bags of 32, 44 and 54 squares (day 69); sets of 22, 25, 19 and 21 (day 86); sets of 22, 25 and 32 (day 91). Never 43, 49 or 70. Large pieces on trays; an adult counts them back in."
+Paper hundred chart ending at ninety-nine,79,79 80 81,Unit 4 print folder,pair,courses/math-grade-1/u04-3/tens-chart-strip.md Cut into rows of ten. Put away before mental answers and exit tickets; out only to check. Paper master; large marks and teacher read-aloud.

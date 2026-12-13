@@ -4,12 +4,22 @@ course: math-grade-1
 unit: 4.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: On day 89 verify the two prechecked drawings and compare. Day 90 uses the pre-drawn labeled quantities to repair a practice sign, then retry. Keep practice separate from private evidence.
+teacher_note: Day 89: pairs check each finished trade record, write the sign in the box and read the comparison aloud. Day 90 rounds: read the labeled drawing and its sign, check with drawings, fix a drawing or sign that does not match, retry. Day 92 partner rounds reuse these, unscored. Practice only; keep these apart from the private packet.
 ---
-# Two checked drawings
+# Checked comparisons
 
-<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em">54<br><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □ □<br>□ □ □ □ □ □<br>□ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">□</td><td style="width:33.33%;vertical-align:top;padding:0.25em">44<br><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □</div></td></tr></table>
+<p style="font-size:18pt;margin:0.2em 0">Day 89: finished trade records</p>
 
-<p style="font-size:18pt;margin:0.2em 0"> __________</p>
+<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□ □ □ □ □ □<br>□ □ □ □ □ □<br>□ □ □</div><br>traded: <div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="border:1px solid black;min-height:1.6em"></div></td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □</div></td></tr></table>
+
+<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □ □<br>□ □ □ □ □ □</div><br>traded: <div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="border:1px solid black;min-height:1.6em"></div></td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□</div></td></tr></table>
+
+<p style="font-size:18pt;margin:0.2em 0">Day 90: labeled drawings</p>
+
+<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">75 &gt; 71</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□</div></td></tr></table>
+
+<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □ □</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">86 &lt; 89</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □ □ □<br>□ □ □</div></td></tr></table>
+
+<table style="width:100%"><tr><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□</div></td><td style="width:33.33%;vertical-align:top;padding:0.25em">50 &gt; 44</td><td style="width:33.33%;vertical-align:top;padding:0.25em"><div style="font-family:monospace;white-space:nowrap;font-size:12pt;line-height:1.08">□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□□□□□□□□□□<br>□ □ □ □</div></td></tr></table>
 
 Invented for practice.
