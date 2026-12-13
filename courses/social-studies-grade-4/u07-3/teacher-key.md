@@ -10,6 +10,8 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+For Meadow Library, use the two named actors when checking the annotations. Town officials open the temporary space. Residents sort dry books. A reading space is a place and cannot count as an actor.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 146

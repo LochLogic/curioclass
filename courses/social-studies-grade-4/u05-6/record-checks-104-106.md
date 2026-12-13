@@ -13,7 +13,7 @@ Teacher only. Copy a class list. Use one column per component below, plus access
 Scale throughout: shown, shown with help, not yet seen. Leave unobserved blank. Do not use points or average components.
 
 Day 104: date comparison; claim judgment; route uncertainty; original writer; document date; audience with clue; purpose with clue.
-Day 105: legal-record contribution; later-account contribution; landing limit; voyage mechanism; crop effect; animal effect.
+Day 105: shared finding (royal permission); legal-record contribution; later-account contribution; landing limit; voyage mechanism; crop effect; animal effect.
 Day 106: assigned date/claim, audience/purpose, source-contribution or cause/effects component. Use the same scale. Fresh invented evidence samples reasoning, not historical knowledge recovery.
 
 ## Private notes
