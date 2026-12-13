@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:computer-science-kindergarten:5,docs/courses/computer-science-kindergarten/s05.md,a3e8c83ef4faabf8,2026-12-12,docs/reviews/computer-science-kindergarten/stamp-read-computer-science-kindergarten-s05-unit-fixpass.md,Claude (final-read fix pass),pass,,docs/courses/computer-science-kindergarten/s05.md@a3e8c83ef4faabf8,ss:computer-science-kindergarten=docs/courses/computer-science-kindergarten/scope-and-sequence.md@3ee3e086ff80bbeb; data/plans/computer-science-kindergarten/days.csv@0fcea1bd38ac7c57,,

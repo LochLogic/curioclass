@@ -237,8 +237,12 @@ A('- **Scope and sequence**: every day of the year in order (docs/courses/<cours
 A('- **Plans**: unit plans and section plans on file, as a count.')
 A('- **Topics** and **Tools**: what the catalog holds. Tools are counted as spec / built / live. A spec or a '
   'built tool is not yet tied to a section plan anywhere except the trial sections.')
-A('\nNo course has lessons, print, checks with keys or teacher pages yet. That is layer 7; it starts after the '
-  'unit plans, with the probe and guard (docs/PRODUCTION-PATH.md).\n')
+_days = {}
+for _f in glob.glob(os.path.join(ROOT, 'courses', '*', 'u*', 'd[0-9][0-9][0-9].md')):
+    _c = os.path.basename(os.path.dirname(os.path.dirname(_f)))
+    _days[_c] = _days.get(_c, 0) + 1
+A('\n%d courses have day files (lessons with print and teacher pages), %d days in all; which of them are read and '
+  'green is on curioclass.org/ops, not here (layer 7, COURSE-RUN.md).\n' % (len(_days), sum(_days.values())))
 
 courselist = {k: d for k, d in info.items() if d['kind'] == 'course'}
 groups = [(s, subjects[s]) for s in CORE4] + [(s, subjects[s]) for s in subjects if s not in CORE4]

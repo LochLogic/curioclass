@@ -53,7 +53,7 @@
           <input id="q" name="q" type="search" placeholder="Search a topic, grade or standard">
           <button>Search</button>
         </form>
-        <p class="search-hint">Try <a href="/search/?q=fractions"><code>fractions</code></a>, <a href="/search/?q=revolution"><code>revolution</code></a> or <a href="/search/?q=MS-PS1-4"><code>MS-PS1-4</code></a></p>
+        {% if hints %}<p class="search-hint">Try {% for h in hints %}<a href="/search/?q={{ h|urlencode }}"><code>{{ h }}</code></a>{% if not loop.last %}{{ " or " if loop.revindex == 2 else ", " }}{% endif %}{% endfor %}</p>{% endif %}
       </div>
       <div class="exhibit">
         {% include "cabinet.html" %}

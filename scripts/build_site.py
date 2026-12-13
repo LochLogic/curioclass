@@ -246,7 +246,20 @@ while len(picks) < 8 and any(_by_subj.values()):
     for _k in list(_by_subj):
         if _by_subj[_k] and len(picks) < 8:
             picks.append(_by_subj[_k].pop())
-render('home.html', '/', built=built, bands=bands, picks=picks)
+# The home page's search hints: each must find a tool that is ready, as search.html matches (a word that starts with
+# the term). Astra review, 2026-12-13: "fractions", "revolution" and "MS-PS1-4" found no ready tool.
+HINT_TRY = ['fractions', 'ratios', 'revolution', 'feelings', 'rhythm', 'MS-PS1-4', '6.RP.A.1', '2.OA.C.3', 'K.CC.A.1']
+def _ready_hit(term):
+    t = term.lower()
+    for b in built:
+        words = re.split(r'[\s,;()\u00b7|]+', ' '.join([b['title'], b['module']['title'], ' '.join(b['module']['codes']),
+                                                        b['concept'] or '']).lower())
+        if any(w.startswith(t) for w in words if w):
+            return True
+    return False
+hints = [h for h in HINT_TRY if _ready_hit(h)]
+hints = ([h for h in hints if not re.search(r'\d', h)][:2] + [h for h in hints if re.search(r'\d', h)][:1])[:3]
+render('home.html', '/', built=built, bands=bands, picks=picks, hints=hints)
 
 
 def browse_page(path, title, lede, trail, sections, nav_label, fit=(), **extra):

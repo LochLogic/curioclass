@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:english-language-arts-kindergarten,docs/courses/english-language-arts-kindergarten/scope-and-sequence.md; data/plans/english-language-arts-kindergarten/days.csv,e30a3d9760580574; 72db23fd56b21bb8,2026-12-13,docs/reviews/english-language-arts-kindergarten/stamp-read-ela-k-scope-delta-dec13.md,Claude final read,pass,delta,,frame:english-language-arts-kindergarten=docs/courses/english-language-arts-kindergarten/frame.md@efe677b5357c0d33,,

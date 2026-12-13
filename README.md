@@ -7,7 +7,7 @@ Free, open, interactive K-12 tools for teachers. curioclass.org
 
 Start here: `AGENTS.md` (the rules for every worker), `docs/HANDOFF.md` (where the work stands and what is next)
 and `docs/COURSE-RUN.md` (how every course is built; PRODUCTION-PATH.md is the record of the top-down plan). `docs/ROADMAP.md` holds the order of work across every track.
-Background: `docs/VISION.md`, then TOOL-CONTRACT and SITE; history in `docs/archive/`. Funding: `docs/funding/`.
+Background: `docs/VISION.md`, then TOOL-CONTRACT and SITE; history in `docs/archive/`.
 
 Run the site locally: see [Run it on your computer](docs/SITE.md#run-it-on-your-computer).
 

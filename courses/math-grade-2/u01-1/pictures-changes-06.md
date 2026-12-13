@@ -13,14 +13,14 @@ teacher_note: Use one panel at a time. In the first story Zee adds paper loops. 
 <pre style="font: 13pt/1.25 monospace;">
 At first             Added               Now
 ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│      12      │     │              │     │      16      │
+│      12      │     │              │     │      17      │
 └──────────────┘     └──────────────┘     └──────────────┘
 </pre>
 
 <pre style="font: 13pt/1.25 monospace;">
 At first             Removed             Left
 ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│      16      │     │              │     │      12      │
+│      17      │     │              │     │      12      │
 └──────────────┘     └──────────────┘     └──────────────┘
 </pre>
 

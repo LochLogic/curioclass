@@ -17,7 +17,7 @@ Claude's final reads and kit lessons land before the next grade).
 
 Codex jobs never run git. The runner commits only the course's own paths and stamps.csv after each job, merges
 origin/main in and pushes lane/units-<lane>, then keeps one pull request open with auto-merge on (codex_lane.auto_pr).
-Run each lane from its own git worktree (S:\CurioClass-lanes\<lane>) so lanes never share a working tree.
+Run each lane from its own git worktree (S:\CurioClass\_work\lanes\<lane>) so lanes never share a working tree.
 
 State (git-ignored): _scratch/unit-lanes/<lane>/ in the worktree: run.log, usage.csv, jobs/. Stop gently with a STOP
 file in that folder, or STOP in the shared folder named by --stop-dir (default the worktree's _scratch/unit-lanes/).
@@ -303,7 +303,7 @@ class Lane:
     # ---------------------------------------------------------------- one Codex job
     def codex(self, name, prompt, model):
         stem = self.dir / 'jobs' / name
-        job = dict(thread=None, usage=[0, 0, 0, 0], limit=False, last='', t0=time.time())
+        job = dict(thread=None, usage=[0, 0, 0, 0], limit=False, last='', t0=time.time(), model=tuple(model))
         extra = ['-c', 'model="%s"' % model[0], '-c', 'model_reasoning_effort="%s"' % model[1]]
         tmp = ROOT / '_scratch' / 'codex-tmp' / ('%s-%d' % (self.lane, os.getpid()))
         tmp.mkdir(parents=True, exist_ok=True)
@@ -367,14 +367,10 @@ class Lane:
         return job
 
     def usage_row(self, name, job):
-        p = self.dir / 'usage.csv'
-        fresh = not p.exists()
-        with open(p, 'a', encoding='utf-8', newline='') as f:
-            w = csv.writer(f)
-            if fresh:
-                w.writerow(['ended', 'job', 'limit', 'minutes', 'tokens_in', 'cached_in', 'tokens_out',
-                            'reasoning_out'])
-            w.writerow([now(), name, int(job['limit']), round((time.time() - job['t0']) / 60, 1), *job['usage']])
+        cl.usage_csv(self.dir / 'usage.csv', ['ended', 'job', 'limit', 'minutes', 'tokens_in', 'cached_in', 'tokens_out',
+                                              'reasoning_out', 'model', 'effort', 'pool_left'],
+                     [now(), name, int(job['limit']), round((time.time() - job['t0']) / 60, 1), *job['usage'],
+                      *job.get('model', ('', '')), cl.codex_left()[0]])
 
     # Windows sandbox: a file a sandboxed shell command creates is owned by CodexSandboxOnline with an ACL that the
     # job's apply_patch cannot write ("Failed to write file", 2026-12-10, on a starter s02.md that unit_skeleton.py made

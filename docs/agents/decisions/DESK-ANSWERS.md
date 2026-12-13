@@ -2742,6 +2742,15 @@ the review's other recommendations as part of the foundation), these win.
   guidelines are scoped firmly. Until then only the instrument list and its open door run. This replaces "every core
   unit plan" in point 1.
 
+## 2026-12-10: Arts final reads run automatically (Lemay, in the project chat)
+
+- Arts and Music unit-plan final reads no longer wait for an ask. When a course's layer goes to `chain: final read`
+  (Gemini's contributor reads passed), a Claude cloud session runs the trusted final read at once, as for every other
+  subject, fixes the FIRMs, files the reads and opens the pull request with auto-merge, then reports when it is done.
+- Why: the chain opens the next grade once the grade below waits only on its final read, so a late final read lets
+  the next grade start before its lessons reach the writer brief (Media Arts, Theater and Dance K to 2 each had
+  about 60 to 105 FIRM that the contributor reads missed).
+
 ## 2026-12-11: ELD baseline approved (Lemay, project chat)
 
 - **ELD stage 3 gate passed.** After the cross-grade scope read and its fixes (docs/reviews/scope-group-eld-2026-12-11.md;
@@ -2758,3 +2767,65 @@ the review's other recommendations as part of the foundation), these win.
   and scope unit 1 (days 1 to 24); full read of the grade 9 progression plus frame and scope deltas, all PASS
   (docs/reviews/progressions/stamp-read-eld-g9-narrate-prog-*). g10-la-narrate's "name an effect" wording is left
   for its own read (later.csv L202).
+
+## 2026-12-11 and 12-12: The Codex waterfall run (Lemay, in the Codex push thread and on cards; logged 2026-12-12)
+
+Logged late, in the continuity sweep of the planning docs; the rules are in COURSE-RUN.md ("The waterfall", stage 6)
+and HANDOFF.md.
+
+- **The waterfall** (Dec 11): one Codex lane per subject for unit plans and one for sections and days; each layer runs
+  one grade behind the layer above (a grade's sections need its units and the next grade's units green; its days need
+  its sections and the next grade's sections green). Max workers. During the run: no Gemini work, no Claude work
+  beyond the planned final reads, the kit and foundation held still.
+- **Keys after days** (Dec 11, kit 18): a unit's key read runs on its printed day pages after the days are written.
+- **Core section plans open to Codex**, plus social studies grade 5 days (Dec 11).
+- **Effort** (Dec 11, 22:13 MST): every Codex job on gpt-6.3-astra at high, not xhigh; high used about 30 percent
+  less input on writing jobs with no worse work.
+- **Day batches** (Dec 12): day jobs write 8 to 12 days (was 4 to 6), so the fixed setup of a job spreads over more
+  days (PR #1106; queues made earlier keep their batches).
+- **Non-core day hold** (Dec 12): the seven subjects outside the core four write sections but no data or days until
+  the owner lifts the hold (PRs #1112, #1163). Why: days cost about 0.10 to 0.15 percent of a weekly pool each, so the
+  pool goes to the core four's days first.
+- **Soft stop** (Dec 12, 14:46 MST): all lanes stopped at 85 percent of the pool used, 15 percent saved. The
+  post-session review and its four open calls: https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
+
+## 2026-12-12: Continuity sweep answers (Lemay, in the docs sweep thread)
+
+- **Signed-off days are not rewritten by lanes.** The waterfall's rewrite of science K was not intended (it came from
+  the lane scripting); lanes skip signed-off days, which change only by the ripple rule (COURSE-RUN.md, "The
+  waterfall").
+- **One owner:** Cory Lemay is the owner's full name; "Cory" and "Lemay" in the records are the same person
+  (AGENTS.md, top).
+- **FOUNDATION 7.1 updated** to how reads work since 2026-12-03: a cold Claude final read turns a layer green, other
+  models read as contributors.
+- **Funding files leave the public repository:** docs/funding/ moved to the owner's PC archive
+  (S:\CurioClass-archive\docs-funding-2026-12-12\, INDEX.csv); it stays in git history. site/funding.json stays
+  public by design.
+
+## 2026-12-12: Closeout answers before the reset (Lemay, in the project chat; logged 2026-12-13)
+
+- **Stale branches go** if they are truly not needed: 12 branches, each already on main or with its PR closed, were
+  deleted from the PC; their last commits are kept under `refs/backup/deleted-2026-12-12/` on the PC checkout.
+- **The cheaper DATA and job-packet changes go in before the 2026-12-18 pool** ("no reason to wait"): PR #1255.
+  This answers the first of the post-session review's four calls.
+- **Days written in a hurry are kept and checked, not redone** (Lemay: "they still get checked"; yes to the plan):
+  reads judge them; a day is rewritten only if it fails its read or its section changed under it. Courses with some
+  days get only the missing ones (fill mode, PR #1256; replaces PR #1253).
+- **ELA K: keep the lane's new version; the lane finishes it** (Desk card; PR #1259). Science K went back to its
+  signed-off version (PR #1254).
+- **Math K day 124** (the scope's open FIRM: the exit item the lane cut) stays with the math lane at the restart.
+- **A post-session full review** once the run wraps up (Lemay, 21:46): the review at
+  https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
+- **Open lane pull requests at the stop** (2026-12-13): the section plans in the computer science and library lane
+  PRs (#1139, #1072) merged through the closeout PR; their kindergarten day and data work stays on the lane branches
+  under the non-core day hold. The ELA and math lane PRs (#1233, #1227) wait for the lanes to finish them.
+- **The 75 percent marketing rule gets a denominator** (Claude, 2026-12-13, Astra cleanroom review; Lemay may
+  override): "tools beyond 75 percent complete" lost its count when the catalog became a parts bin (2026-12-09). It now
+  reads: at least 75 percent of the instruments the written days name (data/instruments.csv demand) are built.
+  ROADMAP, HANDOFF and SITE-DESIGN changed in place. Same review: the accessibility page's WCAG 2.2 AA stands and the
+  scanner and roadmap move up to it (they said 2.1).
+- **DATA jobs: script first, Astra low for the rest** (Lemay, 2026-12-13, thread "Fix Astra review items and script
+  day data"): a true script writes what the plans already fix (scripts/data_prefill.py: errors.csv from the unit
+  register before Codex, default handbacks.csv rows after), and Codex DATA jobs run gpt-6.3-astra at low effort
+  (codex_lane.py DATA_EFFORT, CURIO_DATA_EFFORT overrides). The rest of the pool before Dec 18 may be used however is
+  best; the non-core day hold stays.
