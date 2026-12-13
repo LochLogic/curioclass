@@ -52,7 +52,7 @@ Join each part of this build to its number in the matching equation.
 
 Answer: Links three squares to 3 and four triangles to 4 in 7 = 3 + 4; 7 names the whole. The other true equations have different parts.
 
-Read the shuffled cards 7 = 2 + 5, 7 = 3 + 4 and 7 = 1 + 6 neutrally. Look for each group linked to its own addend, not selection by total alone.
+Read the shuffled cards 7 = 7 + 0, 7 = 3 + 4 and 7 = 1 + 6 neutrally. Look for each group linked to its own addend, not selection by total alone.
 
 Shown: Links square group to 3 and triangle group to 4 in 7 = 3 + 4. | Not yet seen: Links both groups to the same addend.
 
@@ -108,15 +108,15 @@ Error N. Uses six for both groups.
 
 ## s07-X124
 
-Rin has five pieces. Rin adds two pieces. Show how many pieces Rin has now.
+Rin has six pieces. Rin adds three pieces. Show how many pieces Rin has now.
 
-Answer: 7. Five initial pieces and two arriving pieces make seven.
+Answer: 9. Six initial pieces and three arriving pieces make nine.
 
 Invented for practice. One actor, one result ask. Blank paper and loose pieces. Accept counting all.
 
-Shown: Draws seven marks, enclosing initial five and added two. | Not yet seen: Shows only arriving two as the total.
+Shown: Draws nine marks, enclosing initial six and added three. | Not yet seen: Shows only arriving three as the total.
 
-Error I. Shows only arriving two as the total.
+Error I. Shows only arriving three as the total.
 
 ## s07-K125-repair-join
 

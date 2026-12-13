@@ -640,7 +640,7 @@ Pair three. Name this shape.
 
 Answer: Cylinder.
 
-Indicate only pair 1 on naming-cards-130.md and both matching models. One 45-second ask, never a collective list. Children 1 to 6 on 130, 7 to 14 on 131, 15 to 22 on 132, 23 to 30 on 133. This name, the other name and F2f take 2.5 minutes including reset. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
+Indicate only pair three on naming-cards-130.md and both matching models. One 45-second ask, never a collective list. Children 1 to 6 on 130, 7 to 14 on 131, 15 to 22 on 132, 23 to 30 on 133. This name, the other name and F2f take 2.5 minutes including reset. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
 
 Shown: Cylinder. | Not yet seen: Uses a flat shape name for the whole solid.
 
@@ -652,7 +652,7 @@ Pair four. Name this shape.
 
 Answer: Cone.
 
-Indicate only pair 2 on naming-cards-130.md and both matching models. One 45-second ask, never a collective list. Children 1 to 6 on 130, 7 to 14 on 131, 15 to 22 on 132, 23 to 30 on 133. This name, the other name and F2f take 2.5 minutes including reset. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
+Indicate only pair four on naming-cards-130.md and both matching models. One 45-second ask, never a collective list. Children 1 to 6 on 130, 7 to 14 on 131, 15 to 22 on 132, 23 to 30 on 133. This name, the other name and F2f take 2.5 minutes including reset. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
 
 Shown: Cone. | Not yet seen: Triangle from its outline.
 

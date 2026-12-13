@@ -1378,7 +1378,7 @@ s07-X120a,Leaves a visible gap.,,,K,Assign this letter only when response or obs
 s07-X120b,Revisits a triangle and writes 4.,,,L,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-X121,Marks three-rectangle build because its row spreads wider.,,,G,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-X122b,"For a total question, counts only two arriving squares as the whole.",,,I,"For a valid joining story, both groups make seven. Assign I only when exact words or observed action show the added part treated as the whole; a single-group count without a joining question is descriptive and not addition-story evidence."
-s07-X124,Shows only arriving two as the total.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
+s07-X124,Shows only arriving three as the total.,,,I,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-X125a,"Leaves one unassigned, claims eight and one make ten.",,,J,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-X125b,Claims eight and one form all ten.,,,J,Assign this letter only when response or observed method shows it; otherwise describe the response.
 s07-P125-exitbox,Adds two and calls nine ten.,,,J,Assign this letter only when response or observed method shows it; otherwise describe the response.

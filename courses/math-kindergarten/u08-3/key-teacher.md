@@ -885,7 +885,7 @@ Shown: Zero hidden; all five visible, total five. | Shown with help: correct aft
 
 ## s08-C151
 
-Link this taking-away picture to its subtraction.
+Link this taking-away picture to its subtraction. Then show which number is the bell that moved and which number is the bells that stay.
 
 Key: 4 - 1 = 3: removed striped bell linked to 1, retained three plain bells linked to 3.
 
