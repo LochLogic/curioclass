@@ -22,7 +22,7 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s01-X10,Return,5,D,Revisit the first interval of a different graph.
 10,11,s01-X10 and s01-P10-labels,Return,5,C,Check the category labels and equal cells.
 11,12,s01-X11a and s01-X11b,Return,5,D,Return both marks and start each practice bar from zero.
-11,12,s01-X11a and s01-X11b,Return,5,E,Separate a total question from a comparison.
+11,12,"s01-X11a, s01-X11b, s01-P11-4, s01-P11-5 and s01-P11-6",Return,5,E,Separate a total question from a comparison.
 11,12,s01-P11-parts,Pairs,5,G,Return the split and physically rejoin its parts.
 12,13,s01-X12a and s01-X12b,Return,5,E,Match on fresh bars.
 12,13,s01-X12a and s01-X12b,Return,5,D,Trace the first cell for each bar.
