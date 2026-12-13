@@ -107,21 +107,21 @@ math-grade-1,s07,,term,half past,seeded from m1-tell-time words (stage 4 fix 202
 math-grade-1,s07,,term,hour hand,seeded from m1-tell-time words (stage 4 fix 2026-11-24),planned,yes
 math-grade-1,s07,,term,minute hand,seeded from m1-tell-time words (stage 4 fix 2026-11-24),planned,yes
 math-grade-1,s07,,term,clock,seeded from m1-tell-time words (stage 4 fix 2026-11-24),planned,yes
-math-grade-1,u01-1,,term,count on,Taught as new in this sense: hold the counted start and say one word for each added object to find the total; review of kindergarten unit 6 (count on); planned only,planned,yes
+math-grade-1,u01-1,,term,count on,"Hold a counted amount and give each added object one new word. The term is a review of math-kindergarten s06, planned only. The addition strategy is taught here.",planned,yes
 math-grade-1,u01-1,,term,count back,"First taught day 4: say the start, then one word for each one taken away; the last word is how many are left.",planned,yes
 math-grade-1,u01-1,,term,step,"First taught day 3: one counting word after the start; when counting up to subtract, the number of steps is the answer.",planned,yes
-math-grade-1,u01-1,,term,plus expression,"First named day 1, 3 + 2 written beside the frame; review of kindergarten unit 4 (expression); planned only",planned,yes
+math-grade-1,u01-1,,term,plus expression,Day 1 name the joined groups in 3 + 2. Review of math-kindergarten u04-4 day 78 (expression).,planned,yes
 math-grade-1,u01-1,,term,total,review of kindergarten u02-1 day 19 (total),planned,no
-math-grade-1,u01-1,,term,altogether,review of kindergarten u04-1 day 64 (altogether),planned,no
+math-grade-1,u01-1,,term,altogether,review of math-kindergarten u02-1 day 19. The total of the whole group.,planned,no
 math-grade-1,u01-1,,notation,"+, - and = in written facts","Plus day 1, equals day 2 (6 + 4 = 10), minus day 4 read as take away; review of kindergarten u05-1 day 87 (Plus, minus and equals)",planned,
-math-grade-1,u01-1,,model,ten-frame,"Paper, light; tied to an expression day 1 and the written sum day 2; optional from day 6, off the shared display day 7, returns in unit 2; review of kindergarten unit 2 (ten-frame); planned only",planned,
+math-grade-1,u01-1,,model,ten-frame,"review of math-kindergarten u02-3 day 26 (10-frame). Tie to a plus expression on day 1 and a written sum on day 2. Optional day 6, off shared display day 7.",planned,
 math-grade-1,u01-1,,model,Cover card keeps the counted start,"First taught day 1: the start is counted, covered and held, and only new objects get words; builds on review of kindergarten u02-6 day 37 (paper screen)",planned,
 math-grade-1,u01-1,,model,Step boxes,First taught day 3: one box per counting word after the start; carried to the C1 card on days 14 and 15.,planned,
 math-grade-1,u01-1,,model,Back arrow for counting back,First taught day 4: one arrow step per object taken away; day 5 sorts cards by forward or back arrow.,planned,
 math-grade-1,u01-1,,routine,Partner turns,review of kindergarten u01-1 day 1 (Partner turns),planned,
 math-grade-1,u01-1,,routine,Warm-up and repair,"Five minutes: one error letter for the whole class when many missed, else retrieval; review of kindergarten u01-1 day 2 (Return and repair)",planned,
 math-grade-1,u01-1,,routine,Puppet wrong example beside the right one,"First taught day 3: the right count first, then a folded-paper puppet's wrong count, said aloud to be invented; no child is the example.",planned,
-math-grade-1,u01-1,,routine,Paper exit with the rotating six heard,"First taught day 1: one ask at a time read aloud, every child marks paper in 3 minutes, six children a day explain in the Synthesis at 45 seconds each, names recorded.",planned,
+math-grade-1,u01-1,,routine,Paper exit with the rotating six heard,"Read one prompt at a time for individual paper marks during the five-minute exit. Hear six before the exit in Synthesis, one 45-second turn each, and record names.",planned,
 math-grade-1,u01-1,,routine,Counting collections,Day 1: pairs count a bag of 6 to 10 objects and show how many on paper; adapted from the base text.,planned,
 math-grade-1,u01-1,,routine,Partner rounds with a counters check and retry,"First taught day 6: card turned, answered, checked with counters, retried if missed; no clock and no scores. Returns days 10 and 14.",planned,
 math-grade-1,u01-1,,case,"Day 1 hook: four squares covered, three more beside the cover","Invented for practice; worked example, total 7.",planned,
@@ -133,13 +133,13 @@ math-grade-1,u01-1,,case,E3 covered 8 + 1,"Reserved exit, day 3; key 9.",planned
 math-grade-1,u01-1,,case,"E4 nine dots, two crossed out","Reserved exit, day 4; key 7.",planned,
 math-grade-1,u01-1,,case,"E5 8 - 1 and 5 + 5, choose count on or count back","Reserved exit, day 5; keys 7 and 10, each with the chosen count marked.",planned,
 math-grade-1,u01-1,,case,E6 6 + 3 and 7 - 2,"Reserved exit, day 6; key 9 and 5.",planned,
-math-grade-1,u01-2,,term,sort,review of kindergarten unit 2 (sort); planned only,planned,no
+math-grade-1,u01-2,,term,sort,review of math-kindergarten u02-7 day 41. Sort by one rule.,planned,no
 math-grade-1,u01-2,,term,rule,review of kindergarten u02-7 day 41 (rule),planned,no
-math-grade-1,u01-2,,term,group,review of kindergarten unit 2 (group); planned only,planned,no
-math-grade-1,u01-2,,term,match,review of kindergarten unit 2 (match); planned only,planned,no
+math-grade-1,u01-2,,term,group,review of math-kindergarten u01-2 day 6. One collection under a rule.,planned,no
+math-grade-1,u01-2,,term,match,review of math-kindergarten u01-2 day 8. Link partners one to one.,planned,no
 math-grade-1,u01-2,,term,label,"First taught day 8: a picture or word that names a group, so another child can read the display.",planned,yes
 math-grade-1,u01-2,,term,display,First taught day 8: marks under labels that another child can read.,planned,yes
-math-grade-1,u01-2,,term,how many more,"First taught day 9 for data: match pairs, the extras are how many more; the kindergarten make-ten sense (how many more to ten) is not used here; builds on review of kindergarten unit 2 (more); planned only",planned,yes
+math-grade-1,u01-2,,term,how many more,Day 9 counts unmatched marks across two categories. Builds on review of math-kindergarten u02-2 day 21 (more). The day 97 make-ten use asks for a different missing amount.,planned,yes
 math-grade-1,u01-2,,model,Three-category tally display,"Paper, light: objects tied to labeled marks days 7 and 8, bundles of five day 11, shared display withdrawn day 16; builds on review of kindergarten u02-7 day 41 (Given-category mats)",planned,
 math-grade-1,u01-2,,model,Sorting loops by one rule,"First taught day 7: a loop around each group, every object in exactly one loop.",planned,
 math-grade-1,u01-2,,model,Matching pairs: the extras are how many more,First used for data day 9; review of kindergarten u02-2 day 21 (one-to-one matching with visible extras),planned,
@@ -153,7 +153,7 @@ math-grade-1,u01-2,,case,"E9 drum, bell, drum","Reserved exit, day 9; key drums 
 math-grade-1,u01-2,,case,E10 paper boats 3 and paper planes 6,"Reserved exit, day 10; key 9 and 3.",planned,
 math-grade-1,u01-3,,term,tally,First taught day 11: one mark for one response; the fifth mark crosses four to make a bundle of five.,planned,yes
 math-grade-1,u01-3,,notation,Tally bundle of five,First taught day 11: the fifth mark drawn across four.,planned,
-math-grade-1,u01-3,,term,fewer,review of kindergarten unit 2 (fewer); planned only,planned,no
+math-grade-1,u01-3,,term,fewer,review of math-kindergarten u02-2 day 21. The group whose partners run out first.,planned,no
 math-grade-1,u01-3,,term,true,First taught day 11: a claim the display shows; not yet the true and false of equations in unit 2.,planned,yes
 math-grade-1,u01-3,,term,difference,Teachers only in this unit; children say how many more and how many fewer.,planned,no
 math-grade-1,u01-3,,model,Picture question frames,First taught day 13: category blanks and a question mark; a child composes by drawing or marking.,planned,
@@ -1130,3 +1130,37 @@ math-grade-1,u08-3,,term,riddle,160 spoken meaning: two clues a partner uses to 
 math-grade-1,u08-2,,term,take away,review of math-kindergarten u04-2 day 68 [take away]; 154 story label for a removal story.,planned,no
 math-grade-1,u08-2,,term,joining,"154 story label: some join the start. Name it beside before, change and after before the exit.",planned,no
 math-grade-1,u08-2,,term,comparing,review of math-kindergarten u04-3 day 76 [compare]; 156 story label for two groups matched to find the difference.,planned,no
+math-grade-1,u01-1,,term,how many,review of math-kindergarten u02-1 day 19. Name the number in the collection.,planned,no
+math-grade-1,u01-1,,term,one more,review of math-kindergarten u02-5 day 36. Use the extra square in retrieval.,planned,no
+math-grade-1,u01-1,,term,expression,review of math-kindergarten u04-4 day 78. Reconnect a picture to the written quantities.,planned,no
+math-grade-1,u01-1,,term,plus,review of math-kindergarten u04-4 day 78. Bring a group in.,planned,no
+math-grade-1,u01-1,,term,minus,review of math-kindergarten u04-4 day 78. Take a group away.,planned,no
+math-grade-1,u01-1,,term,equals,review of math-kindergarten u04-4 day 78. Both sides name the same amount.,planned,no
+math-grade-1,u01-1,,term,how many are left,"review of math-kindergarten u04-2 day 68. Day 4, what stays on the frame.",planned,no
+math-grade-1,u01-1,,routine,Echo supplied start then continue,review of math-kindergarten u06-1 day 104. Continuing the sequence is retrieval.,planned,
+math-grade-1,u01-1,,routine,Mixed untimed within-five supplied-record game,review of math-kindergarten u04-2 day 71. Familiar facts without racing.,planned,
+math-grade-1,u01-1,,routine,Paper count-dot record,review of math-kindergarten u01-1 day 1. Day 1 collection sketch represents a quantity.,planned,
+math-grade-1,u01-1,,material,Step-box strips and direction mats,First use days 3 to 5. Draw boxes or a large arrow on folded paper.,planned,
+math-grade-1,u01-1,,case,Counting collections of six to ten paper squares,Day 1 practice. Drawings match bag contents. Start with 3 + 2 for the kept-group model.,planned,
+math-grade-1,u01-1,,case,Frame matches and written sums,"Day 2. Model 6 + 4 and 2 + 4. Practice frames 5 + 1, 3 + 3, 7 + 3, 1 + 6, 4 + 2 and 8 + 2.",planned,
+math-grade-1,u01-1,,case,Covered additions with a supplied first step,Day 3 play with one or two new squares. Reserve 4 + 1 for the oral turn only.,planned,
+math-grade-1,u01-1,,case,Frame removals and remaining sketches,Day 4. Remove one or two in turn and sketch what stays. Reserve nine with two crossed out.,planned,
+math-grade-1,u01-1,,case,Count-on and count-back card piles,Day 5. Model 7 + 3 and 10 - 3. Use 2 + 5 for five steps. Puppet takes two away for 6 + 2 (I) beside correct 8.,planned,
+math-grade-1,u01-1,,case,Checked twelve-card partner round,Day 6 result and retry ticks for six additions and six removals. Independent paths held for the exit.,planned,
+math-grade-1,u01-2,,term,category,review of math-kindergarten u02-7 day 41. A group under the sorting rule.,planned,no
+math-grade-1,u01-2,,term,more,review of math-kindergarten u02-2 day 21. Check for visible extras before naming how many more.,planned,no
+math-grade-1,u01-2,,term,data,Answers we collect. Say the word with the day 9 color choices.,planned,yes
+math-grade-1,u01-2,,model,Given-category mats with counted and ordered groups,review of math-kindergarten u02-7 day 41. Circles before squares on day 7.,planned,
+math-grade-1,u01-2,,material,Anonymous color slips and folded display sheet,Days 7 to 9. Label large paper columns. Use patterns alongside color.,planned,
+math-grade-1,u01-2,,case,Two circles and four squares on movable mats,"Day 7 sorting retrieval. Order 2 before 4, circle the squares.",planned,
+math-grade-1,u01-2,,case,Sorted squares circles and triangles,"Day 8 ruled practice sheets. Counts 5/1/4, 2/4/5 and 6/3/1. Supply labels first.",planned,
+math-grade-1,u01-2,,case,Paper chain color choices,"Day 9. Anonymous red, blue or yellow slips, groups of 15. Use declared pretend slips as needed.",planned,
+math-grade-1,u01-2,,routine,Finish the partly matched picture puzzle,Day 10. Extend a given pair with links. Reuse unscored on days 14 and 16.,planned,
+math-grade-1,u01-3,,term,how many fewer,Compare from the group that runs out. Day 11 names fewer in the data setting. Day 13 reverses the question.,planned,no
+math-grade-1,u01-3,,routine,Sort and correct imagined-pet claims,"Day 11. Read each statement, sort by support and repair the false number aloud.",planned,
+math-grade-1,u01-3,,routine,Compose a question with one category supplied,Day 13. Children choose the other group. Leave both choices independent on the exit.,planned,
+math-grade-1,u01-3,,case,Rabbit comparison with a fixed first picture,Day 13 partial frame. Two more than hamsters or four more than birds. Reverse for fewer.,planned,
+math-grade-1,u01-4,,routine,Use a quiet known center during counting conferences,"review of math-kindergarten u01-4 day 15. Days 14 and 15, keep the other children working independently.",planned,
+math-grade-1,u01-4,,routine,Written component feedback before later revision and score,review of math-kindergarten u06-3 day 115. Keep originals and revised counts and displays.,planned,
+math-grade-1,u01-4,,material,Numbered imaginary-animal choice slips,Day 15 only. Select three pictures from six and keep the shuffled raw list.,planned,
+math-grade-1,u01-4,,routine,Keep survey questions apart from the display judgment,Day 15 paired practice with one category fixed. Judge only the display after revision. Independent questions on day 16.,planned,
