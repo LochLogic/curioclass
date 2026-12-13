@@ -48,3 +48,24 @@ The ordinary 40-minute sequence can run in pairs. A serial spoken round would ta
 Cold checks included Beck's three usable minutes against five needed, the two blocked cone moves, the left turn then left move, Lantern Score 2, 5, 9, 9, the weather comparison 4 of 4 against 2 of 6, and the tile/felt comparison 4 of 6 against 2 of 6. The sorter gains positions 2, 7 and 10 and loses 4, moving from 7 to 9 correct. The invented cases and paper paths keep disclosure out of the tasks. Unit 1 ties the map views and family call to dated references. The source-store and sensitivity work identified in the plans remains open.
 
 The runner's specified Python executable was missing. Neither the course gate nor the filtered ledger lookup started. No gate comparison or ledger stages could be verified. All four sections qualify earlier links as planned only (`u01-1.md:17`, `u02-1.md:141`, `u03-1.md:253`, `u04-1.md:189`). No finding assumes that an earlier grade was written. Source coverage was compared with the unit plans. Source rows, day files and classroom timing were outside this read.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. E25 now uses two marked strips. Children tally 3 and 6 before explaining the change. R4 corrects the keeper's claim. Both prompts also appear in s04.
+2. Applied. Item 4 and R4 require a same-test comparison linked to the added kind. A gain alone is incomplete.
+3. Applied. Day 1 models a mouse, speaker and two different apps. Separate job gestures leave the pictured set and Mute together for day 5 only.
+4. Applied. Separate R3 and R4 slips check the lost display, named values, first print error with both reruns, or first excess bead and corrected run.
+5. Applied. Adjusted station waves and protected writing windows through day 19, including eight full E17 minutes after the first model.
+6. Applied. The comic news embeds an invented meeting place. One public post must keep the news and invitation safely.
+7. Applied. E18 and item 4 use annotated traces. Ferry and Bell have separate repair records. Sticks replace written count repair in retrieval.
+8. Applied. The five checks and retries each use one labeled artifact with component marks preserved.
+9. Applied. Split the packer, clue and puppet directions into short print lines without changing the tasks.
+10. Applied. The short one-screen queue now takes five builders per day on 22 to 25 with 21 paper minutes each, a printed comparison on 23 and four minutes to close.
+11. Partly. Confirmed and referred to the lead. Unit 3 inherits nine device days from frame lines 119 to 124 and 268 and scope lines 196 to 197. STANDARD lines 208 to 210 require a whole unplugged day. No schedule change pending an upstream decision. FIRM remains.
+12. Applied. Changed s03 and the section together. Size passes once by chance, then fails. Testing for a dot repairs both signs and also works for a dotted circle.
+13. Applied. E8 in both plans now requires both tokens to reach new spots while only the bridge token crosses.
+14. Applied. E22 presents R, P, Q with finish first. Moved cells with their headings and retained all entry marks.
+15. Applied. Beck receives an assigned interval. Advance booking stays with the easel retry.
+16. Applied. Confirmed the ticket kiosk in Grade 2 section 1.1 line 101. Replaced the item, key, E contrast and repair in s02 and settled on the fan in the section.
+17. Applied. E1 requires attributing the specific reorder to an app instruction.
+18. Applied. The middle retrieval minute uses simultaneous silent comparison. Spoken turns stay in pair work.

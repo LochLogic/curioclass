@@ -38,3 +38,14 @@ The E29 transfer fault originates in s05.md:11,64,67. The unit assigns the same 
 All three exits, three assessment items and three retries have Shape notes. I counted one completed chart or timeline with its required labels as one product. The route lookup gives Mill for Oak and Park for Elm. Reading Next on Oak gives Pool. The sorter gain is three on the same ten tests. All five days total 40 minutes. E28 returns on 29, E29 on 30, and E30 and the sitting on 32. The seated paper path keeps personal and payment details out.
 
 Field 11 marks the summaries for source checks. I could judge the planned source links, not the unwritten accounts or art. The required lane Python executable was absent. Neither the filtered ledger lookup nor the course gate started. The “planned only” qualifier at u05-1.md:153 is present. The prior examples, stages and possible missing reviews at lines 155-157 remain unverified.
+
+## Fixes applied (2026-12-12)
+
+1. Applied. Changed s05 and E29 to invented museum visits in 2019, 2023 and 2008. The page key is 2, 3, 1. The latest buyer counts cash.
+2. Applied. Pairs repair tools and actions for all four workers and test an outage within seven minutes. Both Shape notes preserve independent transfer.
+3. Applied. E30 requires an individual need tied to the dated spoken request and the baker's busy hands. Section 4.2 of the study uses a button. The active helper and bubble are invented. Updated the s05 key and source guidance.
+4. Applied. Each day 28 sketch now carries a reason tied to driver and rider needs. A route correction alone is incomplete.
+5. Applied. E29 names the latest date and accepts comparison with either earlier visit.
+6. Applied. Reserved recorder and layout functions for item 1. The record contrast comes after the sitting.
+7. Applied. Both partners compare silently during retrieval minute two. Spoken turns stay in paired practice.
+8. Applied. Day 30 directs the teacher to name the shared category in unit field 3 and distinguish grouping pictures from answering questions.
