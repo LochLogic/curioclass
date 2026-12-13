@@ -77,3 +77,30 @@ The required school-year pack could not run. These observations cover the depend
 All 86 daily part lists total 30 minutes. I checked listening loads separately from parallel pair work. All 74 teaching exits have Shape notes. The section plans label earlier review “planned only” at `u09-1.md:338`, `u10-1.md:327`, `u11-1.md:386` and `u12-1.md:375`. I found no additional broken day-to-day return in the assigned plans. No child has to disclose a family experience, read a prompt independently or translate for someone else. Keep the pictures, private pass, language access and accommodations.
 
 The specified lane Python executable was absent. The course gate, filtered ledger lookup and school-year pack did not run here. No local gate comparison is available. Ledger stages, earlier coverage and any further late leans remain unverified. Source review compared section claims with field 10, without inspecting day files, raw host records or source tables. Availability of the reserved views and final credits remains open.
+
+## Fixes applied (2026-12-12)
+
+Windows denied section replacements. Partly means the section change is prepared in the corresponding .md.tmp file and remains pending. Unit changes listed here are in place.
+
+- 1. Partly. Unit 10 budgets four or five turns with five parallel listeners. Section and staffing pending.
+- 2. Partly. Unit 12 budgets 190 or 235 seconds per child at four tables. Section and staffing pending.
+- 3. Partly. Unit 11 budgets 25 listener minutes divided ten and five. Section and staffing pending.
+- 4. Partly. Day 208 observes a different retrieval per pair and hears two others during practice.
+- 5. Partly. Day 215 moves the six observations to the nine-minute partner block.
+- 6. Partly. E228 requires the hidden reverse target as the reason to pass.
+- 7. Partly. E229 holds the action constant across all three outcome questions.
+- 8. Partly. Day 212 sorts verifiable survey counts in practice and reserves feature proof for the box.
+- 9. Partly. Unit 11 keeps the ledger’s guide and hill by the path, adding pack counting and a position behind tents in reverse order. Section pending.
+- 10. Partly. Unit 12 reserves two calls. The invented two-line account and signal marks await installation.
+- 11. Partly. Unit 12 requires a stretch or open beak with the call and feeding. Section pending.
+- 12. Partly. Unit 10 separates persistence from volume at a common later mark. Section pending.
+- 13. Partly. The four E259 map signs are introduced on different days.
+- 14. Partly. Each silent map is screened from the other roster.
+- 15. Partly. Day 258 uses the pond for the earlier question.
+- 16. Partly. Day 269 omits island and tower from directed recall.
+- 17. Partly. Separate suffixes, keys and Shape lines distinguish responses on shared products.
+- 18. Partly. Field 3 adds the five unscored retrievals with fresh retries.
+- 19. Partly. A day-specific source inventory names replacement ownership and protected retry limits. Actual trial availability is unverified.
+- 20. Applied. Units 9 to 12 use three marks and leave unobserved cells blank.
+- 21. Applied. Units 11 and 12 identify rights as source to check for the original model, map scripts and reports.
+- 22. Partly. E264 keeps the street view upright for the teller alone with the caption covered.

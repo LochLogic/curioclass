@@ -8,7 +8,7 @@ credit: ours
 ---
 # Day 136 fresh retry: S1
 
-Use only your assigned held card S.
+Use the dock notice on card S and its separate archive index.
 [[C3-X136-S1]]
 
 **Retry box**
