@@ -106,11 +106,14 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
 1. **Before the next Codex pool (2026-12-18), in the cloud:** Claude final reads of the core electives' units and
    the six elective pull requests' gate lines; a final-read recipe for days (about 270 new days and about 1,500
    older K to 3 days wait for it); a design for the scripted DATA job and the job packet, for Lemay's go; effort and
-   true-result columns in the lanes' usage.csv. Lemay's four open calls from the post-session review: whether the
-   DATA and packet changes go in before the pool (they change the kit), whether to lift the non-core day hold,
+   true-result columns in the lanes' usage.csv (done, PR #1249). The DATA and packet changes went in before the pool
+   (Lemay, 2026-12-12; PR #1255). Still open from the post-session review: whether to lift the non-core day hold,
    whether math gets a second day lane, and what the saved 15 percent is for.
 2. **The waterfall resumes at the reset,** on Lemay's typed OK in the PC thread: the core four's days up through the
    grades (math K, social studies grades 4 and 5, ELA K, science K first), sections in every other subject but arts.
+   Two K scopes are red until then: math K's failed its Dec 12 delta read on day 124 (the lane cut the exit item that
+   `shows` names; the read lists the two fixes), and ELA K's shows "changed" because the lane's unit 1 data job
+   edited days.csv. Each needs only a short Claude delta read once its lane finishes (open lane PRs #1227, #1233).
 3. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
    stage 5) turns the unit green; the grade 3 day 159 photograph (open items).
 4. **Arts and Music** stays with Gemini, grades 3 to 5 next, Claude's final reads as each layer goes ready.
