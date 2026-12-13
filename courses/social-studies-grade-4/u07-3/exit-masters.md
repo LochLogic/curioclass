@@ -10,6 +10,8 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## Day 146: s07-X146
 
+**Hurricane flooding**
+
 Made-up Southeast: A storm damaged drinking-water pipes. Officials supplied clean water. Residents delivered it where requested. Explain how both responses addressed the damage.
 
 ________________________________________________

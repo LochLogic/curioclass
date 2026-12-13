@@ -16,7 +16,7 @@ Source: Eastern Band of Cherokee Indians.
 
 ## GU-T
 
-Gullah Geechee community representatives help preserve public arts and historical places in the Southeast.
+The Gullah Geechee Cultural Heritage Corridor Commission helps preserve arts and historic places.
 
 Source: National Park Service.
 
@@ -28,6 +28,6 @@ Source: National Park Service.
 
 ## CU-T
 
-Cuban immigrants formed a Tampa mutual-aid society in 1902. Its later clubhouse included a library.
+Cuban immigrants formed a Tampa mutual-aid society in 1902. Its replacement clubhouse, built in 1917, included a library.
 
 Source: Hillsborough County.
