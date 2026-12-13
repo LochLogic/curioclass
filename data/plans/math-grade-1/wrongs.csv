@@ -574,3 +574,62 @@ s02-X32,10 extras,10,10,E,Marks all the triangles.
 s02-X32,4 extras,10-7+1,4,H,Counts seven as a new step.
 s02-X37,3 + 3 = 5,3+3-1,5,H,Counts the starting three as the first new step.
 s02-Q34a,False; there is nothing to add or take away,,,J,Rejects an equation that has no operation.
+s02-P17d,8 + 3 with 10 pictured,8+3-1,10,H,Counts eight as the first new piece.
+s02-P17e,"15 + 2, 17",15+2,17,I,Adds the leaves that left.
+s02-P17u,12,8+5-1,12,H,Says eight as the first new step.
+s02-Ret18,4,4,4,H,Says the held start as the new count.
+s02-P18r,13 + 5 with 17 pictured,13+5-1,17,H,Counts thirteen as the first new shell.
+s02-P18a,Crosses out 10 = 8 + 2,,,A,Rejects the total-first form.
+s02-P18b,11 + 3 = 14,11+3,14,I,Adds the shells that left.
+s02-P18u-display,16 marks with one shape in two groups,7+3+5+1,16,x,Unit 1 error D: one response in two groups.
+s02-P18u-more,7,7,7,E,Gives the larger group count as the difference.
+s02-Ret19,8,7+2-1,8,H,Counts seven as the first move.
+s02-P19r,Crosses out 16 = 12 + 4,,,A,Rejects the total-first form.
+s02-P19m1,5 + 3 with 7,5+3-1,7,H,Counts five as the first new bird.
+s02-P19m2,"7 + 2, 9",7+2,9,I,Adds the tabs that left.
+s02-P19a,15,15,15,C,Copies the end as the change.
+s02-P19a,5,15-11+1,5,H,Counts eleven as a new step.
+s02-P19b,3,12-10+1,3,H,Counts ten as a new step.
+s02-P19b,12,12,12,C,Copies the end as the change.
+s02-P19c,All 15 marks ringed,15,15,C,"Rings the end group, not the change."
+s02-Ret20,"14, 15",14+2-1,15,H,Writes the start as the first new count.
+s02-P20r,19,19,19,C,Copies the end as the change.
+s02-P20r,5,19-15+1,5,H,Counts fifteen as a new moon.
+s02-P20a,19,19,19,C,Copies the end as the change.
+s02-P20b,14,14,14,C,Labels the pieces that stay as the change.
+s02-P20b,33,19+14,33,I,Adds instead of taking away.
+s02-P20c,14 by the crossed-out group,14,14,C,Puts the end on the change.
+s02-Ret21a,6,5+2-1,6,H,Counts five as a new bird.
+s02-Ret21b,7,6+1,7,I,Adds the tab taken down.
+s02-P21c,6,5+2-1,6,H,Counts the start as a step.
+s02-P21d,7,6+1,7,I,Adds instead of taking away.
+s02-P21e,4,3+2-1,4,H,Counts the start as a step.
+s02-P21r,11,11,11,C,Marks the hats that stay as the change.
+s02-P21s1,"4 more come, 8 books",4+4,8,x,Uses the start as the change.
+s02-P21s2,"One comes, 6 books",5+1,6,I,Joins instead of removing.
+s02-Ret22,12,11+2-1,12,H,Says eleven as the first step.
+s02-P22r,A story that ends at 7,3+5-1,7,H,Counts three as the first new piece.
+s02-P22a,18 linked to the curled cats,,,x,Whole placed on one part.
+s02-P22b,16 linked to the curled cats,,,x,Whole placed on one part.
+s02-P22c,Crosses out 18 = 14 + 4,,,A,Rejects the total-first form.
+s02-Ret23,"No, because 8 is alone",,,A,Treats equals as a direction to an answer.
+s02-P23r,17,15+3-1,17,H,Counts fifteen as the first new bead.
+s02-P23a,16 = 16,16,16,x,Leaves the empty part out.
+s02-P23b,16 = 16 + 1,16+1,17,G,Keeps sixteen in one part after a button moved; the parts make seventeen.
+s02-P23c,16 = 15 + 2,15+2,17,G,Parts change the fixed whole.
+s02-Ret24,12,10+3-1,12,H,Counts ten as the first new cat.
+s02-P24r,5 and 5,5+5,10,G,"The parts make ten, not nine."
+s02-P24a,23,18+5,23,D,Adds the whole and the known part.
+s02-P24b,14,11+3,14,D,Adds the whole and the known part.
+s02-P24c,23 in a box,18+5,23,D,Treats the whole as a part.
+s02-Ret25,11,9+2,11,D,Adds the whole and the known part.
+s02-P25r,23,19+4,23,D,Adds the whole and the known part.
+s02-P25a,13,12+2-1,13,H,Counts twelve as the first new ticket.
+s02-P25b,26,14+12,26,D,Adds the whole and the known part.
+s02-P25c,11,10+2-1,11,H,Counts ten as the first new ticket.
+s02-P25d,22,18+4,22,D,Adds the whole and the known part.
+s02-Ret26a,7,5+3-1,7,H,Counts five as a new bird.
+s02-Ret26b,9,7+2,9,I,Adds the tabs taken down.
+s02-P26r,3 circles and 11 other shapes,3+11,14,D,Treats the whole as another part.
+s02-P26b,6,2+5-1,6,H,Counts the start as a step.
+s02-P26c,9,7+2,9,I,Adds instead of taking away.
