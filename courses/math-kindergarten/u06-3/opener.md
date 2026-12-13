@@ -37,7 +37,7 @@ For the leaf picture, offer loose number symbols to assemble a label or take dic
 
 On day 114 keep the ribbon picture in the student Exit box covered until Counting centers. Use equation-114.md as the master only. Everyone writes or dictates during five minutes. Allow 30 seconds to launch and collect. Observe children 1 to 6 for 45 seconds each in place of the practice observations. The later drawing slip requires no equation. Give written feedback on both and return both on day 115. Save the revised equation for the teen record.
 
-On day 115 cut off the strip at the dashed line. Place its loose shell in the circle gap just left of the flag. Move it to the small box inside the mat before reading the question. The outside box is the new tag for the whole mat. Keep the loose shell visible or draw it only in its new place.
+On day 115 cut the strip off every slip at the dashed line before class and keep the strips: children never handle a small cut shell. Before reading the question, hold one strip so its shell sits in the circle gap just left of the flag, then move it to the small box inside the mat. Each child draws one shell in their own inside box. The outside box is the new tag for the whole mat.
 
 Read each paper prompt separately while pointing. Use the row letters and conference group letters to find the right place. The child need not read them. Give eight minutes per sheet. On day 115 give the numeral sheet then the composition sheet. On day 116 give the numeral sheet then the split sheet. On day 117 give the counting sheet. Pause paper time around a private call and resume afterward.
 

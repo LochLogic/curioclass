@@ -470,3 +470,38 @@ Shown: Identifies all ten tabs in the patch and the one further tab. | Not yet s
 
 - One tab stands for ten; one further tab. (F): Only F when the child identifies one tab as replacing the ten; an unexplained wrong quantity gets a descriptive note.
 
+## s06-P109-2
+
+Why does this frame show ten ones?
+
+Answer: Each of ten places holds one square.
+
+Look for: Point to the full frame in the familiar twelve model. Accept a count of ten distinct squares, two complete rows of five, or another reason showing why there are ten. | Hear children 1 to 6 in model work. Record their own explanations, including signed or home-language reasoning. A bare total leaves the reason open.
+
+Shown: One in each place, five here and five here. | Not yet seen: One square counts as all ten (F).
+
+- One square counts as all ten (F): Use F only for an explicit substitution of one object for ten.
+
+## s06-P110-2
+
+Where are ten ones in twelve?
+
+Answer: The ten separate squares in the full frame.
+
+Look for: Use the familiar twelve model while supplying the name. Accept any ten distinct squares identified by pointing, sweeping or telling. | Record the action separately from naming.
+
+Shown: Sweeps the full frame. | Not yet seen: Points to one square and says it replaces ten (F).
+
+- Points to one square and says it replaces ten (F): Use F only when one square explicitly replaces ten.
+
+## s06-P110-3
+
+What number does this model show?
+
+Answer: Twelve for ten and two. Twenty for two full frames.
+
+Look for: Place the two rehearsed square models side by side. Point to one whole model per turn. Alternate targets for children 7 to 12. | Record the target and the actual name, accepting a signed or home-language name. Record a quantity gesture separately. Leave unheard names open.
+
+Shown: Names the indicated ten and two as twelve, or the two full frames as twenty. | Not yet seen: Calls the correct twelve model twenty (G).
+
+- Calls the correct twelve model twenty (G): Use G when a tens name is given to a correctly represented teen.
