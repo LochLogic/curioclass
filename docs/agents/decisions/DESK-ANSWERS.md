@@ -2801,3 +2801,21 @@ and HANDOFF.md.
 - **Funding files leave the public repository:** docs/funding/ moved to the owner's PC archive
   (S:\CurioClass-archive\docs-funding-2026-12-12\, INDEX.csv); it stays in git history. site/funding.json stays
   public by design.
+
+## 2026-12-12: Closeout answers before the reset (Lemay, in the project chat; logged 2026-12-13)
+
+- **Stale branches go** if they are truly not needed: 12 branches, each already on main or with its PR closed, were
+  deleted from the PC; their last commits are kept under `refs/backup/deleted-2026-12-12/` on the PC checkout.
+- **The cheaper DATA and job-packet changes go in before the 2026-12-18 pool** ("no reason to wait"): PR #1255.
+  This answers the first of the post-session review's four calls.
+- **Days written in a hurry are kept and checked, not redone** (Lemay: "they still get checked"; yes to the plan):
+  reads judge them; a day is rewritten only if it fails its read or its section changed under it. Courses with some
+  days get only the missing ones (fill mode, PR #1256; replaces PR #1253).
+- **ELA K: keep the lane's new version; the lane finishes it** (Desk card; PR #1259). Science K went back to its
+  signed-off version (PR #1254).
+- **Math K day 124** (the scope's open FIRM: the exit item the lane cut) stays with the math lane at the restart.
+- **A post-session full review** once the run wraps up (Lemay, 21:46): the review at
+  https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
+- **Open lane pull requests at the stop** (2026-12-13): the section plans in the computer science and library lane
+  PRs (#1139, #1072) merged through the closeout PR; their kindergarten day and data work stays on the lane branches
+  under the non-core day hold. The ELA and math lane PRs (#1233, #1227) wait for the lanes to finish them.
