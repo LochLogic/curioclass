@@ -40,6 +40,43 @@ Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is ho
 - A layer-above fix that changes a scope (ss) reopens every unit below it: file a parent-change delta per unit (fix
   pass, then `--final`) in the same PR, or the course drops from green when it merges.
 
+## Sections and days (math kindergarten, 2026-12-13)
+
+One fresh agent reads a section's plan, its pieces and its days together, so the unit plan and data are read once
+for both layers; a section of more than about 8 days gets two readers who split the days. The brief is in the
+project's shared files (`curriculum/math-k-section-day-reads/BRIEF.md`, slots `{sec}`, `{uu}`, `{m}`, `{days}`).
+What it carries beyond the frame and scope briefs:
+
+- **Mechanical first.** The reader runs a per-section check (lesson.py's day and piece checks, printday and keyprep
+  lines for the section) before and after its fixes; every FAIL line is a fault to fix. This is what turns the
+  pages that do not build (math K: 18 of 160) into fixed days.
+- **One adult, about 30 children, the course's minutes.** The reader does the arithmetic for every part: turns times
+  seconds plus set-up, hand-out and transitions; one teacher cannot hear two children at once or lead a group while
+  conferencing unless the rest have named work; materials one teacher can set out in the time. This was the most
+  common FIRM.
+- **No CSV edits by readers.** Readers working side by side fix only their own section's files and list "Data fixes
+  for the lead"; the lead applies them (one data-fix agent per unit when there are many) and checks `plan.py check`
+  and `plan.py tables` change nothing above.
+- **Keys are left to the blind key read.** The reader checks a key only where it looks wrong.
+- **A reader's fix that games a check is reverted.** Example: padding a day's At home minutes to pass a rule the
+  course's DEFAULTS.md overrules; the fix went to lesson.py instead.
+- Two reports per agent (section, days). The lead adds footers from `stamp.py line "section <c> N.M"` and
+  `stamp.py line "days <c> a-b"` and files both with `stamp.py accept --reader "Claude final read"` (core subjects are
+  not chain courses: no `--final`). A lead data fix that closes a report's last FIRM is appended to the report as a
+  lead note before filing.
+
+Then the key loop per unit (COURSE-RUN.md stage 5) on the read pages. In kindergarten most checks are spoken, so a
+**directions file comes first**: a separate agent (not the reader) writes `_scratch/keyread/directions-<c>-uNN.md`
+with the teacher's read-aloud words and a made-up "Sample for checking keys only" for items that score records,
+never an answer; `keyread.py draw <c> <n> --directions <file>` before the reader. Units read without one left 2 to 9
+spoken items unsolved. Key fixes get a page delta read (filed as delta reads of the section and day nodes they
+touch, `stamp.py line "delta <node>"`), then a blind reread of `keyread.unread()`; a page changed around read items
+is settled with `keyread.py ctx settle`. Unit plan drift the reads list goes to one open-items report for the layer
+above, not into the run.
+
+Cost (math K): about 45K tokens a day all in for the section and day reads (130K to 270K an agent), about 0.3M a
+unit for the key loop with directions, about 11M for the course.
+
 ## Cost and common faults (2026-12-03 to 12-08, subagent tokens)
 
 | Layer | Tokens per read | Faults found most |
