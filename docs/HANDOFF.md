@@ -111,9 +111,12 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    whether math gets a second day lane, and what the saved 15 percent is for.
 2. **The waterfall resumes at the reset,** on Lemay's typed OK in the PC thread: the core four's days up through the
    grades (math K, social studies grades 4 and 5, ELA K, science K first), sections in every other subject but arts.
-   Two K scopes are red until then: math K's failed its Dec 12 delta read on day 124 (the lane cut the exit item that
-   `shows` names; the read lists the two fixes), and ELA K's shows "changed" because the lane's unit 1 data job
-   edited days.csv. Each needs only a short Claude delta read once its lane finishes (open lane PRs #1227, #1233).
+   The ELA K and math K scopes are green again (2026-12-13, delta reads in PR #1261; math K day 124's exit item
+   restored, Lemay's "take care of it yourself"). The lanes' lane/ela and lane/math branches carry more ELA K and math K
+   work (closed PRs #1233, #1227; they fail 2 to 3 lesson checks): a lane data job that edits a scope's days.csv
+   turns that scope "changed" again and needs one short delta read, as here. ELA K units 2 to 4 re-read green the
+   same day; unit 1 failed on one fault (s01.md:166-176 moves the day 31 checks T2 and T4 to days 33 and 34, against
+   days.csv and the scope; fix: hear them inside day 31 again; report stamp-read-ela-k-u1-delta-dec13.md).
 3. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
    stage 5) turns the unit green; the grade 3 day 159 photograph (open items).
 4. **Arts and Music** stays with Gemini, grades 3 to 5 next, Claude's final reads as each layer goes ready.
