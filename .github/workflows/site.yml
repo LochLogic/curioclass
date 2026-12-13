@@ -183,15 +183,18 @@ jobs:
           git diff --name-only "$PR_BASE" HEAD > "$RUNNER_TEMP/print-files.txt"
           git worktree add -q --detach "$RUNNER_TEMP/pbase" "$PR_BASE"
           cp scripts/print_check.py "$RUNNER_TEMP/pbase/scripts/print_check.py"
-          (cd "$RUNNER_TEMP/pbase" && python -X utf8 scripts/print_check.py --out "$RUNNER_TEMP/print-base.txt" \
-            $(cat "$RUNNER_TEMP/print-files.txt") > "$RUNNER_TEMP/print-base.log" 2>&1) &
+          mkdir -p "$RUNNER_TEMP/tmp-base" "$RUNNER_TEMP/tmp-head"   # the two runs never share a temp page or PDF
+          (cd "$RUNNER_TEMP/pbase" && TMPDIR="$RUNNER_TEMP/tmp-base" python -X utf8 scripts/print_check.py \
+            --out "$RUNNER_TEMP/print-base.txt" $(cat "$RUNNER_TEMP/print-files.txt") > "$RUNNER_TEMP/print-base.log" 2>&1) &
           bpid=$!
           set +e
-          python -X utf8 scripts/print_check.py --out "$RUNNER_TEMP/print-head.txt" $(cat "$RUNNER_TEMP/print-files.txt")
+          TMPDIR="$RUNNER_TEMP/tmp-head" python -X utf8 scripts/print_check.py --out "$RUNNER_TEMP/print-head.txt" \
+            $(cat "$RUNNER_TEMP/print-files.txt")
           code=$?
-          wait "$bpid"
-          echo "--- base ---"; head -5 "$RUNNER_TEMP/print-base.log"
+          wait "$bpid"; bcode=$?
+          echo "--- base (exit $bcode) ---"; tail -20 "$RUNNER_TEMP/print-base.log"
           if [ "$code" = 2 ]; then exit 2; fi
+          if [ ! -f "$RUNNER_TEMP/print-base.txt" ]; then echo "the base run wrote no results"; exit 1; fi
           python -X utf8 scripts/print_check.py --compare "$RUNNER_TEMP/print-base.txt" "$RUNNER_TEMP/print-head.txt"
       - name: Keep this run for pull requests based on this commit
         if: ${{ !cancelled() && github.event_name == 'push' && steps.plan.outputs.mode == 'all' }}

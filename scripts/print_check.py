@@ -152,10 +152,11 @@ def main(a):
                                 cwd=ROOT, check=True).stdout.split()
     days, pieces = pick(files)
     fails = []
-    for p in days:
-        fails += check_day(p)
-    for p in pieces:
-        fails += check_piece(p)
+    for p, fn in [(p, check_day) for p in days] + [(p, check_piece) for p in pieces]:
+        try:
+            fails += fn(p)
+        except Exception as e:   # noqa: BLE001  one page that cannot be checked never stops the rest
+            fails.append('%s: not checked (%s: %s)' % (p.relative_to(ROOT).as_posix(), type(e).__name__, str(e)[:80]))
     text = ''.join('FAIL %s\n' % x for x in sorted(fails))
     print('print checks: %d day(s), %d piece(s) printed, %d failure(s)' % (len(days), len(pieces), len(fails)))
     print(text, end='')
