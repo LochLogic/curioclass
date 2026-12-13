@@ -6,6 +6,8 @@
 #         homes, progressions and read records runs only the gates that can see it (scripts/gate.py "Pull requests"). It fails only on NEW
 #         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
 #         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
+#         Pull requests also print the pages they change (scripts/print_check.py) and fail on a page that newly
+#         fails to print.
 # a11y    moved to a11y.yml (pull requests skip it when they touch only curriculum and read records).
 # deploy  pushes to main only, and only when the gate passed. Fetches the Reading Room pictures from the live
 #         site (scripts/fetch_media.py; they are not in git), builds the lesson pages and the site with the deploy
@@ -167,6 +169,30 @@ jobs:
           fi
       - name: New failures against the base
         run: python -X utf8 scripts/gate.py compare base head
+      - name: Print checks on the pages this pull request changes
+        # scripts/print_check.py (Astra review, 2026-12-13): the gate never prints, and lesson.py's print checks
+        # looked for Chrome only on the PC, so on GitHub they skipped without a word. This prints the changed days,
+        # checks and record sheets with the runner's Chrome, in this commit and in the base side by side, and fails
+        # only on a page that fails here and not in the base. It exits 2 when Chrome is missing: never a silent skip.
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          export CURIO_CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          [ -n "$CURIO_CHROME" ] || { echo "no Chrome on the runner"; exit 2; }
+          git diff --name-only "$PR_BASE" HEAD > "$RUNNER_TEMP/print-files.txt"
+          git worktree add -q --detach "$RUNNER_TEMP/pbase" "$PR_BASE"
+          cp scripts/print_check.py "$RUNNER_TEMP/pbase/scripts/print_check.py"
+          (cd "$RUNNER_TEMP/pbase" && python -X utf8 scripts/print_check.py --out "$RUNNER_TEMP/print-base.txt" \
+            $(cat "$RUNNER_TEMP/print-files.txt") > "$RUNNER_TEMP/print-base.log" 2>&1) &
+          bpid=$!
+          set +e
+          python -X utf8 scripts/print_check.py --out "$RUNNER_TEMP/print-head.txt" $(cat "$RUNNER_TEMP/print-files.txt")
+          code=$?
+          wait "$bpid"
+          echo "--- base ---"; head -5 "$RUNNER_TEMP/print-base.log"
+          if [ "$code" = 2 ]; then exit 2; fi
+          python -X utf8 scripts/print_check.py --compare "$RUNNER_TEMP/print-base.txt" "$RUNNER_TEMP/print-head.txt"
       - name: Keep this run for pull requests based on this commit
         if: ${{ !cancelled() && github.event_name == 'push' && steps.plan.outputs.mode == 'all' }}
         run: rm -rf build/gates/kept && cp -r build/gates/head build/gates/kept
