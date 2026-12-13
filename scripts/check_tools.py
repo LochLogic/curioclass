@@ -95,6 +95,9 @@ for folder in sorted(p for p in (ROOT / 'tools').iterdir() if p.is_dir()):
             print('     ', p)
         bad += bool(problems)
         continue
+    if not (folder / 'tool.json').exists() and not (folder / 'src.html').exists() and (folder / 'idea.md').exists():
+        print(f'idea  {folder.name}')  # an idea only (idea.md): nothing to check yet (Astra review, 2026-12-13)
+        continue
     if not (folder / 'tool.json').exists() and (folder / 'spec.md').exists():  # specced, not built yet
         print(f'spec  {folder.name}')
         continue

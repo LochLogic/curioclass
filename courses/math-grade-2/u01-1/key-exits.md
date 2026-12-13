@@ -15,7 +15,7 @@ Keep this copy with the teacher.
 - **s01-X1b.** 1
   Error I. Rejects a total on the left despite equal quantities.
 - **s01-X2a.** 6 = 6 + 0 or 6 = 0 + 6.
-  The total 6 is alone on the left. the addends are 6 and 0 in either order
+  The total 6 is alone on the left. The addends are 6 and 0 in either order
   Error I. The child explains that an answer must come last.
 - **s01-X2b.** 6 - 6 = 0 or 0 = 6 - 6.
   The equation removes all 6 and gives 0; either equality direction is true.
@@ -28,7 +28,7 @@ Keep this copy with the teacher.
   Error B. The chosen route starts a new count instead of using the fact.
   Error A. The starting amount is counted as one of the advances.
 - **s01-X5.** 43. Draw 14, 16 and 13 with tens and ones. Make a new ten from any ten of the ones. Accept any clear way to show the new ten, such as circling ten ones, or crossing them out and drawing a ten. Any ten may be two fives.
-  Three groups of tens and ones show 14, 16 and 13. ten of the ones are clearly made into a new ten. the Total line says 43
+  Three groups of tens and ones show 14, 16 and 13. Ten of the ones are clearly made into a new ten. The Total line says 43
   Error A. Counts the held subtotal as the first of the thirteen advances.
   Error G. Represents 13 as ten and four without checking the regrouped parts.
 - **s01-X6a.** 20

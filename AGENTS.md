@@ -1,7 +1,8 @@
 # Working in the Curio Class repository
 
 Read this first, whatever model you are. Curio Class is a free K-12 curriculum and tools site. Several workers
-(Codex, Claude on more than one account, people) work in this one repository.
+(Codex, Claude on more than one account, people) work in this one repository. The owner is Cory Lemay: the records
+say "Cory" up to 2026-11-30 and "Lemay" from 2026-12-01, and both mean the same one person.
 
 Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
 that bind every job; the rest of this page is for the lead and the course lanes.
@@ -55,8 +56,10 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   settings still needs Cory's word each time. Two units of one course share the course's CSVs, so their pull
   requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
   later pull request.
-- **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` pushes to `lane/<subject>` and `scripts/section_run.py`
-  to `lane/sections-<subject>`, each after merging origin/main in; `codex_lane.py lead-commit` pushes to
+- **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` (sections and days) pushes to `lane/<subject>`,
+  `scripts/codex-night/unit_lanes.py` (unit plans) to `lane/units-<lane>` and the older `scripts/section_run.py` to
+  `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
+  waterfall"; `codex_lane.py lead-commit` pushes to
   `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
   waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
   its gate check is green.
@@ -83,8 +86,8 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **Moved, not changed** (2026-12-03, Lemay). Renumbering days is fine: a day whose text, its `day:` line left out,
   matches what a read saw on any day of the same course keeps that read (stamps.csv `keys`, `stamp.moved()`). Any
   other edit to a moved day still waits for a re-read. `stamp.py keys --write` fills keys on older rows that still hold.
-- **Read lines** come from `stamp.py queue`. The Codex runner (night_reads.py v5, in the project's shared files,
-  RUN-v5.md) runs two pools, `--only progression` and `--only other`, skips the tags in hold.txt and starts only after
+- **Read lines** come from `stamp.py queue`. The Codex read runner (scripts/codex-night/night_reads.py, v6 since
+  2026-12-03) runs two pools, `--only progression` and `--only other`, skips the tags in hold.txt and starts only after
   scripts/codex-night/pc_sync.py has set local edits aside and fast-forwarded the PC checkout to origin/main.
   Cross-grade `progx` reads are advisory and are never stamped. When a fix PR merges, the progression pool queues
   that slice's re-read itself once its sync holds the merge (scripts/codex-night/rereads.py), never for a slice that
