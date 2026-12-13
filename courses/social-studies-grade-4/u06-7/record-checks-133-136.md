@@ -26,9 +26,9 @@ Allow three minutes per child after class, ninety for thirty across both checks,
 Day 133 feedback waits until 135 so day 134 remains cold.
 
 Day 135: four sequential five-minute meetings, one priority per child.
-Two 45-second replies per meeting total ninety seconds; modeling and handling use the rest.
-Hear eight children at most; record their names. All others submit paper. Public passing is permitted.
-Children beyond an eight-child group use the same printed cue; no uncounted oral round follows.
+Rotate six speakers, two, two, one and one. Allow 45 seconds each. Record names.
+Use at least three and a half minutes per meeting for modeling and handling.
+Everyone submits paper. Anyone may pass in public.
 Check the assigned written task retry and common exit after class; return both on 136.
 
 Day 136: two five-minute meetings address the two largest needs.
@@ -36,8 +36,7 @@ Other children use written moves and separate teaching cards.
 Two 45-second replies per meeting; four children heard at most. Record names.
 Every child completes one assigned written task retry and one common exit. Apply the retry look-fors only to its assigned component; record the common evidence-correction result separately.
 S has separate origin, audience and purpose tickets. Assign the exact missing component; retain unassigned gaps.
-Allow twenty seconds per retry and five seconds per common exit, twelve-and-a-half minutes for thirty, an untested estimate.
-Check during the last six independent minutes and final seven reflection minutes.
-Map checking may take longer; record unfinished marking for later adult completion and private return.
+After class, check the retry in each folder and the exit. Write one private cue.
+Put the ticket inside the folder for pickup in the first minute of day 137.
 Never record an unmarked ticket as accomplished. Keep original, cue, revision and fresh evidence together.
 Pass unresolved components and access needs into unit 7's teacher record without assuming extra repair minutes.
