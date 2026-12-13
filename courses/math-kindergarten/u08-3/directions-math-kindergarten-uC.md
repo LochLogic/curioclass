@@ -6,7 +6,7 @@ stretch: C
 version: draft, not yet taught
 credit: ours
 ---
-# Days 152 to 157 read-aloud directions
+# Days 152 to 160 read-aloud directions
 
 Read all print aloud. Say "These pictures are invented for practice. Work on your own paper." Show only the current task. Read the prompt after setting out the materials. For a ticket, give only the assigned half. The reply can be marked by a child or an adult following the child?s directions.
 
@@ -311,3 +311,33 @@ Use the practice page only before the ticket. Clear it away. Give a pencil and t
 courses/math-kindergarten/u08-3/d157-ticket.md
 
 "Invented for practice. Len packs ten shapes in a round tray and a square tray. Here is one plan." Point to the top two trays, then the empty trays. "Draw another way for Len to pack all ten."
+
+## Day 158
+
+Use courses/math-kindergarten/u08-3/d158.md for practice only. Clear away all practice cards and drawings. Give each child a pencil and one slip.
+
+### sC-X158
+
+courses/math-kindergarten/u08-3/d158-ticket.md
+
+Point across both rows. Say "Invented for practice. Sol wants one piece in each of these ten pockets. Four pockets already have a piece." Point to the pockets. "Draw the pieces needed for the empty pockets."
+
+## Day 159
+
+Use courses/math-kindergarten/u08-3/d159.md for practice only. Put away the practice pictures, cards and numeral cards. Give each child a pencil and one slip with the top bars covered.
+
+### sC-X159
+
+courses/math-kindergarten/u08-3/d159-ticket.md
+
+Say "Invented for practice. The eye saves your first guess. The hand shows what you find when you count." Point across each row. "Fewer than ten, just ten, more than ten. One circle in each row. The big box is for your groups of marks. The little box is for the number." Say "Complete this guess-to-count record." Briefly uncover the bars. Cover them while children mark the eye row. After the first marks, uncover the bars and point to the large box, the small box and the hand row.
+
+## Day 160
+
+Use courses/math-kindergarten/u08-3/d160.md for practice only. Remove the models, frames and numeral cards. Give each child a pencil and one slip.
+
+### sC-X160
+
+courses/math-kindergarten/u08-3/d160-ticket.md
+
+Point to the numeral. Say "Invented for practice. Tess drew eighteen pieces in two groups. This part tore off." Point to the blank torn area, then to the printed dots. "These eight extra ones are still here." Point back to the torn area. "Complete the torn eighteen-piece record."

@@ -3,12 +3,18 @@ piece: record
 course: math-kindergarten
 unit: C
 stretch: C
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Day 160: private teacher key
 
-Read all child directions aloud. Keep this key private. Mark only shown, shown with help, not yet seen. Access support and strategy notes are recorded separately. Retain original work and feedback for independent revision before judgment. Guessing accuracy is never scored.
+Read only the directions and stems aloud. Keep answers covered. Copy the row for each observation. Leave Name heard blank for paper alone and attach the row to the child's work. Preserve the first attempt and distinguish access from math help. Give written picture feedback. After independent revision use shown, shown with help or not yet seen. Keep missing work pending.
+
+| Name heard | Date and item | First marks | Access | Math help | Feedback | Revision | Judgment | Next step |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+
+For each pair draw two squares beside two more on one card and four squares with one crossed out on another. Fold the matching complete equations under until partners check. These are rehearsal cards.
 
 ## sC-P160-count
 
@@ -45,6 +51,8 @@ Check what remains on the removal card.
 **Samples.** Shown: Marks 3 after checking the action. | Not yet seen: Joins during removal. (error Y)
 
 - Joins during removal. (error Y): Anticipated action; classify from observed working, not from the final numeral alone.
+
+Send the last original and its feedback forward together. Leave it pending for independent revision.
 
 ## sC-K160-1
 
@@ -89,7 +97,7 @@ Complete the torn eighteen-piece record.
 
 **Answer.** Ten distinct new marks beside eight printed further ones; eighteen as ten ones and eight further ones.
 
-**Look-fors and setup.** Invented for practice. Tess records eighteen pieces. Ticket has a torn blank region beside eight printed marks in two rows of four. Adult reads eighteen and identifies eight as the further ones; no ten-frame supplied. Restore missing part in adjoining Exit box. | Look for: Ten individual new marks grouped as missing part; eight kept ones; whole remains eighteen. Drawing suffices; no equation required.
+**Look-fors and setup.** Invented for practice. Tess recorded eighteen pieces. Point to the torn area and the eight extra ones in two rows of four. Read 18 aloud. The torn area is the Exit box. | Look for: Ten new ones together beside the eight still visible. Both parts make eighteen. Accept a child-directed drawing. No equation required.
 
 **Samples.** Shown: Draws ten distinct ones beside printed eight. | Not yet seen: Draws one mark, saying it stands for ten. (error P)
 

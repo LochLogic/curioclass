@@ -3,12 +3,18 @@ piece: record
 course: math-kindergarten
 unit: C
 stretch: C
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Day 158: private teacher key
 
-Read all child directions aloud. Keep this key private. Mark only shown, shown with help, not yet seen. Access support and strategy notes are recorded separately. Retain original work and feedback for independent revision before judgment. Guessing accuracy is never scored.
+Read only the directions and stems aloud. Keep answers covered. Copy the row for each observation. Leave Name heard blank for paper alone and attach the row to the child's work. Preserve the first attempt and distinguish access from math help. Give written picture feedback. After independent revision use shown, shown with help or not yet seen. Keep missing work pending.
+
+| Name heard | Date and item | First marks | Access | Math help | Feedback | Revision | Judgment | Next step |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+
+For each pair draw two squares beside two more on one card and four squares with one crossed out on another. Fold the matching complete equations under until partners check. These are rehearsal cards.
 
 ## sC-P158-count
 
@@ -46,6 +52,8 @@ Verify the crossed-out-square card.
 
 - Joins during removal. (error Y): Anticipated action; classify from observed working, not from the final numeral alone.
 
+For the nine cards, stripe the first places across the top row and then the bottom row. Leave the other counters plain. Use a separate cover on the plain part and another on the equation. For the example, uncover both parts before reading the equation.
+
 ## sC-K158-1
 
 Check the partner record.
@@ -60,13 +68,13 @@ Check the partner record.
 
 ## sC-P158-1
 
-Check each completed partner card.
+Show the partner for each striped part.
 
 **Answer.** 1/9, 2/8, 3/7, 4/6, 5/5, 6/4, 7/3, 8/2, 9/1; each pair totals ten.
 
-**Look-fors and setup.** Nine supplied COMPLETE records: draw each listed pair as patterned/plain parts on a full ten-frame; print its complete equation. Read one card at a time. Child verifies both parts and marks their quantities. Objects optional; missing-addend equations never required. | Look for: Partner fills exactly the places outside the given part.
+**Look-fors and setup.** Use nine full frames with one through nine striped places. Show the striped part alone first. Children draw the partner on their strips. Uncover the plain places and read the complete equation to check each pair. | Look for: The two parts fill ten places exactly. Record help separately.
 
-**Samples.** Shown: For eight given, verifies two in the other part. | Not yet seen: Copies eight as its own partner. (error Q)
+**Samples.** Shown: For eight striped places, draws two marks before checking. | Not yet seen: Copies eight as its own partner. (error Q)
 
 - Copies eight as its own partner. (error Q): Anticipated action; classify from observed working, not from the final numeral alone.
 

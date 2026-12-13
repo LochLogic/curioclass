@@ -3,12 +3,18 @@ piece: record
 course: math-kindergarten
 unit: C
 stretch: C
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Day 159: private teacher key
 
-Read all child directions aloud. Keep this key private. Mark only shown, shown with help, not yet seen. Access support and strategy notes are recorded separately. Retain original work and feedback for independent revision before judgment. Guessing accuracy is never scored.
+Read only the directions and stems aloud. Keep answers covered. Copy the row for each observation. Leave Name heard blank for paper alone and attach the row to the child's work. Preserve the first attempt and distinguish access from math help. Give written picture feedback. After independent revision use shown, shown with help or not yet seen. Keep missing work pending.
+
+| Name heard | Date and item | First marks | Access | Math help | Feedback | Revision | Judgment | Next step |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+
+For each pair draw two squares beside two more on one card and four squares with one crossed out on another. Fold the matching complete equations under until partners check. These are rehearsal cards.
 
 ## sC-P159-count
 
@@ -45,6 +51,8 @@ Test the removal picture's supplied total.
 **Samples.** Shown: Marks 3 after checking the action. | Not yet seen: Joins during removal. (error Y)
 
 - Joins during removal. (error Y): Anticipated action; classify from observed working, not from the final numeral alone.
+
+The eye and hand choices stand for fewer than ten, just ten and more than ten. The pictures are category cues, never counts to copy. A changed guess is welcome. A missing first mark is a process note only.
 
 ## sC-K159-guess
 
@@ -113,7 +121,7 @@ Complete this guess-to-count record.
 
 **Answer.** Initial guess retained; fourteen tracked once; organized drawing and checked numeral 14; more-than-ten picture marked.
 
-**Look-fors and setup.** Fresh ticket: fourteen short bars in two rows of seven. Eye row and hand row each have fewer/same/more picture choices relative to ten, read aloud. Blank Exit box and numeral box receive organized count and label. Explain fields before one spoken stem. Pause for initial mark before organizing/counting. | Look for: First mark precedes count; all fourteen tracked once; checked 14 agrees. A changed guess is accepted. Judge exact count/record, never guessing accuracy; no formal comparison-standard claim above ten.
+**Look-fors and setup.** Show the eye and hand rows. Point out fewer, just ten and more in each. Briefly show the bars in two rows of seven. Cover for the first mark, then uncover for tracking. The child organizes marks in the Exit box and labels the count in the small box. | Look for: A first choice, one visit per bar, organized groups, 14 and a checked more choice. Keep any first guess. Only the count and its record are judged.
 
 **Samples.** Shown: First guesses fewer, then draws ten/four, writes 14 and marks more; initially correct guesses also accepted. | Not yet seen: Records fifteen after revisiting one bar; initial wrong guess alone is not an error. (error B)
 
