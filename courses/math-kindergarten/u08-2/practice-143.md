@@ -12,7 +12,7 @@ credit: All ours.
 
 Complete the supplied object-selection plan.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="30" width="18" height="18"/><rect x="65" y="30" width="18" height="18"/><rect x="105" y="30" width="18" height="18"/><rect x="145" y="30" width="18" height="18"/><rect x="350" y="30" width="18" height="18"/><rect x="390" y="30" width="18" height="18"/><rect x="430" y="30" width="18" height="18"/><rect x="470" y="30" width="18" height="18"/><path d="M20,75h180v35h-180z"/><rect x="340" y="75" width="180" height="35" rx="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="30" width="18" height="18"/><rect x="65" y="30" width="18" height="18"/><rect x="105" y="30" width="18" height="18"/><rect x="145" y="30" width="18" height="18"/><rect x="350" y="30" width="18" height="18"/><rect x="390" y="30" width="18" height="18"/><rect x="430" y="30" width="18" height="18"/><rect x="470" y="30" width="18" height="18"/><path d="M205,15H15V65H205"/><rect x="340" y="75" width="180" height="35" rx="3"/></g></svg>
 
 Invented for practice.
 

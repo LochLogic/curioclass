@@ -50,21 +50,21 @@ Verify the crossed-out-square card.
 
 Check the partner record.
 
-**Answer.** Four and six make ten.
+**Answer.** Two and eight make ten.
 
-**Look-fors and setup.** Supply ten occupied frame places, four striped and six plain; complete card 10 = 4 + 6. Read aloud, count each part then whole. | Look for: Six is the partner, not a copy of four; ten individual ones remain visible.
+**Look-fors and setup.** Supply ten occupied frame places, two striped and eight plain; complete card 10 = 2 + 8. Read aloud, count each part then whole. | Look for: Eight is the partner, not a copy of two; ten individual ones remain visible.
 
-**Samples.** Shown: Connects six plain places to six on the card. | Not yet seen: Calls four its own partner. (error Q)
+**Samples.** Shown: Connects eight plain places to eight on the card. | Not yet seen: Calls two its own partner. (error Q)
 
-- Calls four its own partner. (error Q): Anticipated action; classify from observed working, not from the final numeral alone.
+- Calls two its own partner. (error Q): Anticipated action; classify from observed working, not from the final numeral alone.
 
 ## sC-P158-1
 
 Check each completed partner card.
 
-**Answer.** 1/9, 2/8, 3/7, 4/6, 5/5, 6/4, 7/3, 8/2, 9/1; each pair totals ten.
+**Answer.** 1/9, 2/8, 3/7, 5/5, 7/3, 8/2, 9/1; each pair totals ten.
 
-**Look-fors and setup.** Nine supplied COMPLETE records: draw each listed pair as patterned/plain parts on a full ten-frame; print its complete equation. Read one card at a time. Child verifies both parts and marks their quantities. Objects optional; missing-addend equations never required. | Look for: Partner fills exactly the places outside the given part.
+**Look-fors and setup.** Seven supplied COMPLETE records: draw each listed pair as patterned/plain parts on a full ten-frame; print its complete equation. Read one card at a time. Child verifies both parts and marks their quantities. Objects optional; missing-addend equations never required. | Look for: Partner fills exactly the places outside the given part.
 
 **Samples.** Shown: For eight given, verifies two in the other part. | Not yet seen: Copies eight as its own partner. (error Q)
 

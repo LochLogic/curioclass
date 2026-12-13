@@ -12,7 +12,7 @@ Show a group, then sweep a hand around it as you name the total. Let children mo
 
 ## Before class
 
-Large paper leaves, squares, bear cutouts, loose mats, a folded puppet and a folder for each child. Send the bilingual family note on day 19. Use broad pencils. Hand-drawn pictures on scrap replace prints and large paper pieces replace blocks and counters. An adult cuts the pieces. Check them before use, keep them out of mouths and replace anything damaged or small enough to swallow.
+Large paper leaves, squares, large bear cards, loose mats, a folded puppet and a folder for each child. Send the bilingual family note on day 19. Use broad pencils. Hand-drawn pictures on scrap replace prints and large paper pieces replace blocks and counters. An adult cuts the pieces. Check them before use, keep them out of mouths and replace anything damaged or small enough to swallow.
 
 Read the words aloud. Say “Invented for practice” before a scene. Use one copy of each picture. A separate check panel replaces the matching student panel only if needed. Keep teacher-key.md private. Cover held pictures and answer cues until the individual check.
 

@@ -161,6 +161,13 @@ def defaults_cap(course):
     return int(m[1]) if m else CAP_STUDENT
 
 
+def defaults_home(course):
+    """The At home minutes a course sets in its DEFAULTS.md ("**At home.** 15 to 30 minutes"), or None."""
+    p = ROOT / 'docs' / 'courses' / course / 'DEFAULTS.md'
+    m = re.search(r'\*\*At home\.\*\* (\d+) to (\d+) minutes', p.read_text(encoding='utf-8')) if p.exists() else None
+    return (int(m[1]), int(m[2])) if m else None
+
+
 WHEN = 'when it exists:'
 
 
@@ -337,8 +344,10 @@ def check_home(d, items, row, lab):
     if dhi and dhi < 45:   # a short course day (kindergarten, 20 to 30 minutes) keeps home to the same length;
         # the 30 to 40 rule was set for 60-minute days (kindergarten probe, 2026-11-18)
         lo, hi = (dlo, dhi + 10) if assess else (max(10, dlo - 5), dhi)
+    dh = defaults_home(c)   # the range a course's DEFAULTS.md sets (K to 2: 15 to 30) passes too, assessment days
+    # included (math K final reads, 2026-12-13: the 40 to 50 rule overruled the course's own DEFAULTS)
     tot = sum(p[0] for p in parts)
-    if not lo <= tot <= hi:
+    if not lo <= tot <= hi and not (dh and dh[0] <= tot <= dh[1]):
         f.append('%s: At home parts add to %d minutes; %s %d to %d' % (
             lab, tot, 'an assessment day runs' if assess else 'a teaching day runs', lo, hi))
     hw = words(home)

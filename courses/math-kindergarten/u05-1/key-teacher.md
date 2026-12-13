@@ -106,7 +106,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G87-3
 
-Rin has one squares on a mat. Rin brings three more. Show how many there are now.
+Rin has one square on a mat. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
@@ -131,6 +131,22 @@ Shown: 3 dots.
 Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 - **A** 2 dots with one remaining square visibly left out. Use only for a visible omission from the whole.
+
+### s05-K87-ways
+
+How many ways can we make a number?
+
+**Key** It depends on the whole. For six there is more than one way, such as one and five or two and four.
+
+Invented for practice. Start with one square on one mat and five on the other. Accept a different split using every square once.
+
+Recount the whole after a move. No complete list is needed.
+
+Shown: Two ways for six so far, one and five, then two and four.
+
+Not yet seen: Spreads the five squares and calls it another pair (B). Accept a move or pointing in place of words.
+
+- **B** Spreads the five squares and calls it another pair. The two counts stayed the same. Compare counts after a transfer.
 
 ### s05-K87-hook
 
@@ -357,7 +373,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G88-3
 
-Rin has one squares by a line. Rin brings three more. Show how many there are now.
+Rin has one square by a line. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
@@ -563,7 +579,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G89-3
 
-Rin has one squares near a circle. Rin brings three more. Show how many there are now.
+Rin has one square near a circle. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
@@ -727,7 +743,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G90-3
 
-Rin has one squares in a box. Rin brings three more. Show how many there are now.
+Rin has one square in a box. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 

@@ -670,7 +670,7 @@ Copy 17, then 18 beside the counted squares.
 
 Answer: 17, then 18
 
-Look for: Count 17 squares in supplied paired frames and name the whole. Model 1 then 7 from left to right. Child copies supplied 17 in its own box. | Count 18 squares in supplied paired frames and name the whole. Model 1 then 8 from left to right. Child copies supplied 18 in its own box. | Supported copying never proves independent formation.
+Look for: Count 17 squares in one supplied line and name the whole. Model 1 then 7 from left to right. Child copies supplied 17 in its own box. | Count 18 squares in one supplied line and name the whole. Model 1 then 8 from left to right. Child copies supplied 18 in its own box. | Supported copying never proves independent formation.
 
 Shown: 17, then 18 | Not yet seen: Copied numeral is not recognizable. (error x).
 
@@ -706,7 +706,7 @@ Copy 19 beside the counted squares.
 
 Answer: 19
 
-Look for: Count 19 squares in supplied paired frames and name the whole. Model 1 then 9 from left to right. Child copies supplied 19 in its own box. | Supported copying never proves independent formation.
+Look for: Count 19 squares in one supplied line and name the whole. Model 1 then 9 from left to right. Child copies supplied 19 in its own box. | Supported copying never proves independent formation.
 
 Shown: 19 | Not yet seen: Copied numeral is not recognizable. (error x).
 

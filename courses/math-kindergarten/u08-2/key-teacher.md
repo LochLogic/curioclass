@@ -106,7 +106,7 @@ Show this page as ten ones and further ones.
 
 Key: Retained fourteen-tab page regrouped as ten individual ones and four further ones; 14 = 10 + 4 or equivalent part labels.
 
-Look for: Use child retained page, no supplied grouped answer. Feedback after 141, revise 142, judge 151. | Shape: Decompose retained original page; practice repairs supplied twelve model.
+Look for: Use child retained page, no supplied grouped answer. Feedback after 141, revise 142, judge 151. | Shape: Decompose retained original page; practice repairs supplied seventeen model.
 
 Shown: Ten individual ones and four further. | Shown with help: correct after a mathematical prompt. | Not yet seen: One mark for ten plus four.
 
@@ -528,7 +528,7 @@ Key: 18 matches eighteen separate rings.
 
 Look for: Show eighteen rings in two rows of nine beside correct 18 only. Privately compare a child-made reversed label if actually present. Trace correct 18, cover it and form a fresh label. No nineteen case.
 
-Shown: 16 matches sixteen separate rings. | Shown with help: correct after a mathematical prompt. | Not yet seen: Counts sixteen correctly but reverses its digits.
+Shown: 18 matches eighteen separate rings. | Shown with help: correct after a mathematical prompt. | Not yet seen: Counts eighteen correctly but reverses its digits.
 
 ## s08-P141-1
 
@@ -538,7 +538,7 @@ Key: Ten individual ones and seven further ones, seventeen in all.
 
 Look for: Supplied failed model has one token inside a ten boundary, seven outside, label 17. Replace inside token with ten individual ones; keep seven outside. Repair only supplied model, no blank complete teen page.
 
-Shown: Ten individual ones and two further ones, twelve in all. | Shown with help: correct after a mathematical prompt. | Not yet seen: Retains one token for ten, with two outside.
+Shown: Ten individual ones and seven further ones, seventeen in all. | Shown with help: correct after a mathematical prompt. | Not yet seen: Retains one token for ten, with seven outside.
 
 ## s08-P141-2
 
@@ -548,7 +548,7 @@ Key: 17; 17 = 10 + 7.
 
 Look for: Ten visible ones and seven further ones, supplied part labels 10 and 7, separate blank total label. Complete 17; afterward teacher shows the complete equation 17 = 10 + 7. No unknown-position equation.
 
-Shown: 12; 12 = 10 + 2. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls one token ten and two more twelve.
+Shown: 17; 17 = 10 + 7. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls one token ten and seven more seventeen.
 
 ## s08-P142-1
 
@@ -578,7 +578,7 @@ Key: 18; eighteen selected squares, each visited once.
 
 Look for: One supplied eighteen-square horizontal row; seventeen visit links provided and one missing. Restore only the missing link and count label 18. No choice between two new rows. | Shape: Repair one missing tracking link on a supplied single collection.
 
-Shown: 12; twelve selected paper squares. | Shown with help: correct after a mathematical prompt. | Not yet seen: Records eleven after omitting a square.
+Shown: 18; eighteen selected squares. | Shown with help: correct after a mathematical prompt. | Not yet seen: Records seventeen after omitting a square.
 
 ## s08-P143-1
 
@@ -658,7 +658,7 @@ Key: sixty-nine, seventy, seventy-one, seventy-two, seventy-three; then ten, twe
 
 Look for: Teacher supplies every word: sixty-nine, seventy, seventy-one, seventy-two, seventy-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: six, seven, eight; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: sixty-nine, seventy, seventy-one, seventy-two, seventy-three; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-R141
 
@@ -668,7 +668,7 @@ Key: 18 beside eighteen individual rings.
 
 Look for: Day 140 digit-order feedback: eighteen rings, two rows of nine, correct 18 privately. Trace/count, cover and form a label for a different counted practice collection. No numeral above twenty displayed.
 
-Shown: 16 beside sixteen individual rings. | Shown with help: correct after a mathematical prompt. | Not yet seen: Correctly counts sixteen but reverses its digits.
+Shown: 18 beside eighteen individual rings. | Shown with help: correct after a mathematical prompt. | Not yet seen: Correctly counts eighteen but reverses its digits.
 
 ## s08-Q141
 
@@ -678,7 +678,7 @@ Key: seventy-nine, eighty, eighty-one, eighty-two, eighty-three; then ten, twent
 
 Look for: Teacher supplies every word: seventy-nine, eighty, eighty-one, eighty-two, eighty-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: eight, nine, ten; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: seventy-nine, eighty, eighty-one, eighty-two, eighty-three; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-R142
 
@@ -688,7 +688,7 @@ Key: Ten individual ones plus seven further ones, seventeen.
 
 Look for: Regroup the failed seventeen model from feedback: ten boundary with one token inside, seven outside. Replace inside token with ten ones; preserve seven. Fresh partial retry, no blank nineteen cover.
 
-Shown: Ten individual ones plus two further ones, twelve. | Shown with help: correct after a mathematical prompt. | Not yet seen: Leaves one token representing ten.
+Shown: Ten individual ones plus seven further ones, seventeen. | Shown with help: correct after a mathematical prompt. | Not yet seen: Leaves one token representing ten.
 
 ## s08-Q142
 
@@ -698,7 +698,7 @@ Key: eighty-nine, ninety, ninety-one, ninety-two, ninety-three; then ten, twenty
 
 Look for: Teacher supplies every word: eighty-nine, ninety, ninety-one, ninety-two, ninety-three. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: twelve, thirteen, fourteen; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: eighty-nine, ninety, ninety-one, ninety-two, ninety-three; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-R143-G
 
@@ -728,7 +728,7 @@ Key: ninety-six, ninety-seven, ninety-eight, ninety-nine, one hundred; then ten,
 
 Look for: Teacher supplies every word: ninety-six, ninety-seven, ninety-eight, ninety-nine, one hundred. Children echo with one practice mark for each of the 5 supplied words. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: sixteen, seventeen, eighteen; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: ninety-six, ninety-seven, ninety-eight, ninety-nine, one hundred; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-R144
 
@@ -748,7 +748,7 @@ Key: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 
 
 Look for: Teacher supplies every word: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50. Children echo with one blank practice mark while echoing. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: thirty-six, thirty-seven, thirty-eight; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: one, two, three, ..., forty-nine, fifty; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-R145-L
 
@@ -778,7 +778,7 @@ Key: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 
 
 Look for: Teacher supplies every word: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100. Children echo with one blank practice mark while echoing. Three minutes include feedback on this stretch, one minute echoed tens, one regroup/retry. Then teacher supplies ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, children echo. No independent full recital, new written numeral above twenty, score or route cues for F2. Review the oral sequence first demonstrated on day 137.
 
-Shown: forty-six, forty-seven, forty-eight; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
+Shown: one, two, three, ..., ninety-nine, one hundred; ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. | Shown with help: correct after a mathematical prompt. | Not yet seen: Misses a word in the supplied stretch.
 
 ## s08-A142-number
 

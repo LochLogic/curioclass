@@ -5,7 +5,7 @@ unit: 1.2
 stretch: 1
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: First use day 9; child draws five classroom blocks with one adjacent mark and visible link per block. The whole same-side area is available, without a separate response panel. Use blank paper if no printer; keep for day 16 review. Read practice-9.md aloud.
+teacher_note: Day 9 teacher model, one copy. Sketch five classroom blocks with one adjacent mark and visible link per block, using the whole same-side area without a separate response panel. Children make their own on practice-9.md. Use blank paper if no printer; keep for day 16 review.
 ---
 # My picture page
 

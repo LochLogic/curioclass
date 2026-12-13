@@ -60,7 +60,7 @@ Error I. Eight called fewer despite its extras.
 
 Any deliberate zero to five; five dots is one sample.
 
-Six stamps. Accept any countable marks or drawings. An empty group counts with its finish mark. ask no confirmation question.
+Six stamps. Accept any countable marks or drawings. An empty group counts with its finish mark. Ask no confirmation question.
 
 Shown: Any deliberate zero to five; five dots is one sample.
 

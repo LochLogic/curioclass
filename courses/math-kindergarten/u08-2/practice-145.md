@@ -22,7 +22,7 @@ Invented for practice.
 
 Correct the supplied total-first equation.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="25" width="18" height="18"/><rect x="75" y="25" width="18" height="18"/><rect x="125" y="25" width="18" height="18"/><rect x="175" y="25" width="18" height="18"/><text x="25" y="120" font-size="26" fill="black" stroke="none">4 = 3 + □</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 155" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5"><circle cx="25" cy="25" r="9"/><circle cx="63" cy="25" r="9"/><circle cx="101" cy="25" r="9"/><circle cx="320" cy="25" r="9"/><text x="25" y="120" font-size="26" fill="black" stroke="none">3 = 3 + 1</text><rect x="450" y="75" width="120" height="60"/></g></svg>
 
 Invented for practice.
 

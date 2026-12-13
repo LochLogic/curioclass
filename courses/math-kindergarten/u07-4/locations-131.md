@@ -5,11 +5,24 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Lay over the retained sheet as a cover. Slide down one row at a time. Keep revisions on the original. These spaces hold only page references. First six on 130, others on 131. No new question.
+teacher_note: Lay over the retained sheet as a cover. Slide down one row at a time and reread only that picture's original paper cue. Keep revisions on the original. These spaces hold only page references. First six on 130, others on 131. No new question.
 ---
 # My places
 
 <div style="font-size:18pt">
+
+Picture one. Mark the arrowed object.
+
+Picture two. Mark the arrowed object.
+
+Picture three. Mark the arrowed object.
+
+Picture four. Mark the arrowed object.
+
+Picture five. Mark the arrowed object.
+
+Picture six. Mark the arrowed object.
+
 
  
 

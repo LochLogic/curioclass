@@ -18,7 +18,7 @@ Fix the room-shape sketch.
 
 Fix the missing side mark.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><polygon points="120,95 225,40 330,65 390,160 280,205 140,185"/><circle cx="172.5" cy="67.5" r="6" fill="black"/><circle cx="277.5" cy="52.5" r="6" fill="black"/><circle cx="360" cy="112.5" r="6" fill="black"/><circle cx="210" cy="195" r="6" fill="black"/><circle cx="130" cy="140" r="6" fill="black"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" width="100%"><g fill="white" stroke="black" stroke-width="3"><polygon points="100,145 145,50 310,50 390,120 300,200 155,200"/><line x1="123" y1="92" x2="138" y2="98"/><line x1="220" y1="42" x2="220" y2="58"/><line x1="345" y1="91" x2="355" y2="79"/><line x1="340" y1="158" x2="352" y2="172"/><line x1="225" y1="192" x2="225" y2="208"/></g></svg>
 
 </div>
 

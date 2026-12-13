@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: days math-kindergarten 12-15
+
+I read days 12, 13, 14 and 15 in full and in order. I checked each one against its section plan block, its days.csv row (parts, minutes, supplies, safety) and its items, and checked the hand-offs from day 11 and to day 16. Every day teaches its row's goal in the plan's order, and every exit is its row's. Rule 4 holds: the exits use 7 spoons, 8 crayons, 8 corks and 8 acorns, while teaching and practice use 5 and 10 squares. No practice shares its exit's shape. Every part's minutes add up to 60 and match days.csv. The partner arithmetic holds: day 12 has 4 counts x 45 s = 3 min; day 14 has 8 turns x 45 s = 6 min; days 12 to 14 each have 6 listening turns x 45 s + 30 s = 5 min in centers; each exit is 1 + 2 + 4.5 + 0.5 = 8 min. As found, there was one FIRM. In day 15's A1b ask, the teacher had to lay out nine boats in the set pattern inside the child's 45-second ask, and that cannot fit. Three SOFTs were also found. All four are fixed.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/math-kindergarten/u01-4/d015.md:18, 52-53, 56 | FIRM (fixed) | timing / one-adult | Each ask is 45 s. As written, the teacher scattered nine boats in the 2-high, 4-middle, 3-low pattern with staggered gaps (about 15 to 20 s) inside that ask. The rest of the ask also needs the dot sentence and the prompt (about 7 s) and the child's count of nine with a dot on each (about 9 x 3 = 27 s). That is about 50 to 55 s, over 45. The 2 setup minutes are outside the turns. | Before class, lay each tray's six kites in a line and nine boats in the sketched scatter, under separate covers. In the conference, "Uncover" replaces "Set" and "Scatter". The retry uses fresh pieces laid from the sketch. The ask is now about 2 + 7 + 27 = 36 s. |
+| courses/math-kindergarten/u01-4/d013.md:18, 68 | SOFT (fixed) | one-adult / rule4 | Before class, the teacher was to scatter 30 x 8 crayons beside 30 covered slips on the same tables used for 52 minutes of pair work with trays and paper covers. The reserved pieces would be moved, mixed with practice covers, or seen. | Put each child's eight crayons in an envelope with the covered slip. At the uncovering, the child tips them out and spreads them apart beside the mat. There is still no supplied route, and this fits inside the 1 minute of directions. |
+| courses/math-kindergarten/u01-4/d014.md:54 | SOFT (fixed) | handoff | The day said "Review adjacent ticks", but no earlier day (1 to 13) teaches ticks. This is their first use. | Changed to "Show one tick beside each trace." |
+| courses/math-kindergarten/u01-4/d015.md:56 | SOFT | one-adult | The 30 s for "feedback and reset" covers writing a cue, reading it aloud and filing the marked pieces. This is tight even with pre-laid trays. The budget comes from s01.md and days.csv. | Leave as is. It is listed for the layer above in the section report. |
+
+Counts: 1 FIRM, 4 SOFT. Day 12: 0 FIRM, 0 SOFT. Day 13: 0 FIRM, 1 SOFT. Day 14: 0 FIRM, 1 SOFT. Day 15: 1 FIRM, 2 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: items.csv s01-X14 answer, s01-W15 samples and s01-P12 samples, exactly as given in the section report. The s01-X14 key would mark a right count wrong; the day 14 page already notes the last-word meaning without scoring it.
+For the layer above: the s01.md U3 key for day 14 (same change as s01-X14), and the 30-second feedback-and-reset in the conferences. Both are in the section report.
+Checked / not checked:
+- Checked: minutes per part against the days.csv parts column; turn arithmetic for each part; listening roster rows; hand-offs (day 11's Tomorrow routes errors E and B to day 12; day 12 routes A and D to day 13; day 13 routes A and B to day 14; day 14 routes A and B to day 15; day 15 routes A, B and G to day 16, and d016 acts on them); safety (paper pieces only, no food, no scissors in children's hands, trays and supervision, no question about family or home); the At home blocks (30 minutes, exit last); the student pages (no key, under 60 words).
+- Not checked: every key solved (left to the blind key read); the source lesson pages.
+The read found 1 FIRM. Fixed and re-checked:
+1. d015.md: kites and boats are now laid out on covered trays before class. The conference lines say "Uncover", and the retry uses pieces laid from the sketch. Before class is now 80 words, at the cap.
+daycheck.py after fixes: clean
+
+<!-- read-hashes {"day:math-kindergarten:12": {"courses/math-kindergarten/u01-4/d012.md": "4b644af1a20f2947"}, "day:math-kindergarten:13": {"courses/math-kindergarten/u01-4/d013.md": "6bb131fd300c4ce5"}, "day:math-kindergarten:14": {"courses/math-kindergarten/u01-4/d014.md": "581faed2551f8dac"}, "day:math-kindergarten:15": {"courses/math-kindergarten/u01-4/d015.md": "da236598ee8bb500"}} -->

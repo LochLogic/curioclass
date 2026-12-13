@@ -639,7 +639,7 @@ Repair this four-counter cover claim.
 
 Key: Four total, one visible and three hidden.
 
-Look for: Show four squares; cover three, leave one visible. Supplied claim calls one hidden. Correct before uncovering. After checking, show complete 3 + 1 = 4 and 4 - 1 = 3.
+Look for: Show four squares; cover three, leave one visible. Supplied claim calls one hidden. Correct before uncovering.
 
 Shown: Four total, one visible and three hidden. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls visible one the hidden part.
 
@@ -707,11 +707,11 @@ Shown: Four plus zero is four; empty part adds nothing. | Shown with help: corre
 
 Correct the one-visible hidden-part claim.
 
-Key: Four total, one visible, three hidden; 3 + 1 = 4 and 4 - 1 = 3.
+Key: Four total, one visible, three hidden.
 
-Look for: Review known covered-part relationship. Show four before covering three. Supplied claim calls one hidden. Correct, uncover to check. Point to complete joining/taking equations for same four squares. No unknown-position equation.
+Look for: Review known covered-part relationship. Show four before covering three. Supplied claim calls one hidden. Correct, uncover to check. No unknown-position equation.
 
-Shown: Four total, one visible, three hidden; 3 + 1 = 4 and 4 - 1 = 3. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls visible one hidden.
+Shown: Four total, one visible, three hidden. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls visible one hidden.
 
 ## s08-P151-2
 
@@ -885,7 +885,7 @@ Shown: Zero hidden; all five visible, total five. | Shown with help: correct aft
 
 ## s08-C151
 
-Link this taking-away picture to its subtraction.
+Link this taking-away picture to its subtraction. Then show which number is the bell that moved and which number is the bells that stay.
 
 Key: 4 - 1 = 3: removed striped bell linked to 1, retained three plain bells linked to 3.
 
