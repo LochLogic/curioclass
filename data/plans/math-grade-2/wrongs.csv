@@ -640,7 +640,7 @@ s01-P6-4,6,6,6,J,Gives the 6 taken away as what is left.
 s01-P6-5,35,24+12-1,35,A,Counts 24 as the first of the twelve advances.
 s01-P6-8,36,27+19-10,36,x,Drops the new ten made from 7 and 9 ones.
 s01-P6-8,45,27+19-1,45,A,Counts 27 as the first of the nineteen advances.
-s01-P6-9,28,12+16,28,F,Adds the given numbers before placing the unknown.
+s01-P6-9,29,12+17,29,F,Adds the given numbers before placing the unknown.
 s01-P6-10,12,12,12,J,Gives the 12 that stay as the number taken away.
 s01-W5a,12,6+7-1,12,A,Counts the held 6 as the first advance.
 s01-W7a,7,5+2,7,G,Leaves out the one pad when joining the groups.

@@ -28,7 +28,7 @@ Use only the brief fixed-answer items for the five-minute marking part. Keep S11
 - **s01-S8.** 8 + □ = 19; the square is 11. Accept equivalent equations for the same unknown.
   Error F. Adds a part to its whole as if the two groups were separate.
 - **s01-S9.** Any two positive whole-number parts with a sum of 9, for example 4 and 5.
-  Assigns positive counts to both colors. parts account for exactly nine tiles
+  Assigns positive counts to both colors. Parts account for exactly nine tiles
   Error G. Accepts a split without rejoining to check against nine.
 - **s01-S10a.** 16 - 10 = □ or 10 + □ = 16; the square is 6. Accept equivalent equations for the same unknown.
   Error E. Adds the two counts instead of comparing them.
@@ -43,7 +43,7 @@ Use only the brief fixed-answer items for the five-minute marking part. Keep S11
   The equation represents the comparison with the square standing for Eli’s count. □ is 13, or the child’s S11a number if that is different; only S11a scores that number
   Error H. Uses fewer as the operation cue even when finding the larger quantity.
 - **s01-S11d.** Eli has Noor’s 8 with 5 more, so Eli’s whole tape is 13.
-  The reason identifies Eli’s aligned shared amount and additional 5. both make Eli’s longer whole
+  The reason identifies Eli’s aligned shared amount and additional 5. Both make Eli’s longer whole
   Error H. Uses the comparison word without connecting it to the relative lengths.
 - **s01-S12.** □ + 4 = 18; the square is 14. Accept equivalent equations for the same unknown.
   Error H. Takes more as an instruction to add while finding the smaller owner.
@@ -52,7 +52,7 @@ Use only the brief fixed-answer items for the five-minute marking part. Keep S11
 - **s01-S14.** □ + 6 = 20; the square is 14. Accept equivalent equations for the same unknown.
   Error F. Combines given counts without locating the smaller amount.
 - **s01-R1.** 8 + 9 = 17 | 17 = 9 + 8 | 17 = 8 + 9 | 17 - 9 = 8 | 17 - 8 = 9 | 8 = 17 - 9 | 9 = 17 - 8
-  Seven distinct equations beyond the supplied one. each uses the same parts 9 and 8 and total 17
+  Seven distinct equations beyond the supplied one. Each uses the same parts 9 and 8 and total 17
   Error I. Rejects reversed addition equality.
   Error J. Retains the removed part rather than the complementary part.
 - **s01-R2.** Names the removed part and identifies the other part that remains from the same total.

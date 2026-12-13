@@ -25,7 +25,6 @@ What subtraction sentence takes all six away?
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">┌─────────────┐    ┌─────────────┐
 │ ● ● ● ● ● ● │    │             │
 └─────────────┘    └─────────────┘
-          6 + 0 = 6
 
 __________________________</pre>
 
