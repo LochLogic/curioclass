@@ -10,32 +10,31 @@ credit: ours
 
 Keep these sources beside your response page.
 
-## Source A: dated tool evidence
-Research team: Jessi J. Halligan and colleagues, 2016.
-Place: Page-Ladson, Florida.
-Researchers found stone tools in undisturbed sediment.
-Nearby samples date the tool layer to about 14,550 years ago.
-This card summarizes their finding in our words.
+## Source A. Stone tools in Florida
 
-**Proposed claim to test, made up:**
-All people arrived through an inland passage after 13,000 years ago.
+Jessi Halligan and Michael Waters found stone tools at Page-Ladson in Florida.
+Tests put the finds at about 14,550 years ago.
 
-Rights: original factual summary.
-Research report: https://pmc.ncbi.nlm.nih.gov/articles/PMC4928949/.
+**Made-up claim to test**
 
-## Source B: a voyage letter
-Original writer: Christopher Columbus.
-Document date: February 15, 1493.
-Immediate recipient: Luis de Santangel.
-This is our factual summary, not the letter's words.
+Everyone first reached North America through an inland passage after 13,000 years ago.
 
-Columbus reports on his voyage.
-He promises gold to the rulers if they give him more help.
+*Source and rights.* Our summary of Keith Randall's public research news, May 13, 2016.
+Texas A&M University.
 
-The original letter is a primary source about his report and request.
-A university now hosts a later translation.
-Its hosting date is not the letter's date.
+## Source B. An offer in a voyage letter
 
-Rights: factual summary only; no translation wording copied.
-Record: https://ems.kcl.ac.uk/content/etext/e022.html.
+**Letter**  
+Christopher Columbus wrote the letter on February 15, 1493.
+He sent it to an official.
 
+**Closing offer, in our words**  
+Columbus promises the rulers as much gold as they want.
+In return he asks them for a little more help.
+
+**Reading the letter**  
+Think about who else Columbus hoped to reach through the official.
+Use the offer itself to work out why he made it.
+
+*Source and rights.* Our summary of the Santangel letter.
+King's College London shares an English translation for readers today.
