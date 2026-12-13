@@ -65,3 +65,95 @@ Read DEFAULTS.md and each s09 through s12 with its single section in order. The 
 The four sections qualify prior links as planned only (u09-1.md:265-270, u10-1.md:302-306, u11-1.md:243-246, u12-1.md:261-265). The prescribed interpreter was absent. Neither the filtered health-pe ledger query nor the course gate could start. Earlier teaching, exact ledger stages and any new gate lines remain unverified. No ledger failure was inferred.
 
 The South Carolina link at u09-1.md:288 did not open here. [Young Athletes, week 28, Turning the Rope](https://media.specialolympics.org/resources/community-building/young-athletes/lesson-plans/YA_LessonPlans_5to7_July2024_UNIT8.pdf#page=31) independently shows the forward turn ending in front. [Nova Scotia guidance, printed page 197](https://curriculum.novascotia.ca/sites/default/files/documents/resource-files/Physical%20Education%20Safety%20Guidelines%20%282021%29%20EN.pdf#page=209) distinguishes space for turning from unsafe overhead swinging. Keep the planned safety review of the local turn, surfaces, paired carries and equipment substitutions. No live trials, individual plans or unmade picture cards were available to judge.
+
+## Fixes applied (2026-12-12)
+
+Findings follow the original row order. Windows denied writes to the section plans. Partly means the replacement is prepared below and the section still needs it. Any completed unit edit is identified separately.
+
+1. Partly. Day 96 replacement checks G on soft spots before any still crossing when 95 drops.
+2. Partly. Unit 12 now reserves ten minutes for motor waves and eight for four independent responses in each half-class. Section timing awaits replacement.
+3. Partly. One-lane replacements cover rolling 94 visits, separate 96 boundaries, pending 97 turns and the 98 rotation.
+4. Partly. Day 109 replacement starts with the teacher as helper and then uses only observed children.
+5. Partly. Folded 118 replacement protects both conduct turns and limits live passes to the lane. Retain 118 if the extra supervised time cannot fit.
+6. Partly. Days 114 and 116 replacement uses parallel talk, a gesture sample and separate closure observation.
+7. Partly. Short-period replacement assigns the five-minute return across opening and focus. One-lane 94 and 96 need full meetings.
+8. Partly. Day 109 replacement separates folded practice and synchronized retrieval from watch changes. A single lane needs its own practice block or retained meetings.
+9. Partly. Day 126 replacement fits faces, two turns, simultaneous game naming and retry in 180 seconds.
+10. Partly. E109a replacement ends each child's sending practice at the recorded toss before common recall.
+11. Partly. E92 replacement starts on palms and feet and retains the independent transfer onto knees.
+12. Partly. E104a replacement keeps rolling practice unmarked and reserves the opening for closure.
+13. Partly. Item 8 replacement takes both invitation choices privately before either delivery.
+14. Partly. Replacements route D on 98, F or G on 106, sends and catches on 108 and the appropriate retained exit on 109.
+15. Partly. Day 133 replacement assigns the fifth minute to all first away stations, including rotation two for the first teacher group.
+16. Applied. Unit 9 to 12 marking directions now use shown, shown with help and not yet seen per feature, with incomplete attempts described separately. Generated labels remain for the row owner.
+17. Applied. Unit 9 now uses a tiny two-foot jump and requires a steady landing before the still crossing.
+18. Partly. Unit 12 adds a separate unscored muscle prompt during first feedback. The day 126 section insertion is pending.
+
+<details>
+<summary>Pending section replacements</summary>
+
+Match each original file by SHA-256. The keys are original one-based line numbers. Substitute each complete value on the original line, working from the bottom up. Keep all other lines and the original line endings.
+
+### u09-1.md
+
+SHA-256 A3CCFB0061CD253A6B0F242D56CDDDF4DDEB3345FF63240272A7E5A4F341D1ED
+
+```json
+{
+  "51": "**E92.** Start low with weight already on palms and feet at a clear new place. “Finish a change of shape on your knees.” Weight settles smoothly onto knees, with hands helping if needed. Bends knees but stays on feet (A).",
+  "53": "Shape: From a familiar four-point base choose how to reach a named final support. Model a paced lowering with hand support and practice moving away from knees. No picture of a destination to match.",
+  "91": "| G | 94. Straight stiff fingers beside bending joints at contact. | Show a small jump and knee bend on a soft spot. Watch a quiet landing before reopening a rope. | When 95 drops check G before the day 96 retrieval.",
+  "161": "- **2 min. Closure.** E94. Five parallel crossings per wave, six 20-second waves with the next five approaching only after release. With one lane keep the two-minute model and combine the remaining focus and closure as a rolling watch. Give 30 visits of 30 seconds for a watched first crossing, feedback, independent reverse crossing without pictures and release. Use one minute for separate holds. Keep the two-minute cool-down before the last closure turns.",
+  "181": "- **3 min. Instant activity.** Return E95, or E94 if 95 drops. During the first minute give private reminders. In minute two use six ten-second waves on separate soft spots. Watch a tiny two-foot landing for any unresolved G before reopening a rope. Others retrieve a still crossing. Use flat boundaries in one-lane rooms. Begin D or J, or C, G or D after E94. Straighten caught ropes. Give cleared children their crossing within the repair. Keep unsafe crossings open.",
+  "194": "- **4 min. Warm-up.** Finish the turn repair. In the three active minutes allow six visits of 30 seconds for five guided turns in parallel and a safe change. With one lane use empty hands and take the affected children singly for 15 seconds each, up to 12. Park ropes before stories. Leave later turns open for supervised visits on 98.",
+  "207": "- **16 min. Focus.** One minute to verify the rotation and clearances. Three rounds of five minutes. Two groups per station, trading places halfway. The teacher stays at the five swing lanes with all stations in sight. Give each five a planted turn on signal, then park ropes before changing. At flat ropes cross from a set side on signal, then practice a two-count spot hold away from the rope. At mats repeat fixed single shifts among feet, palms and knees. For every D miss from E97 or a recurring D, use each group’s full five minutes at flat ropes for the field 4 return. At the start an active watcher shows the two finger landings. Practice small jumps in place on soft spots between crossings. In the last 90 seconds each partner takes one retry while the other counts. In a regular half-round one group works for up to 30 seconds in total on brief attempts between two minutes of brisk stepping. The other does brisk spot work. Rotate all groups through all three jobs. With one swing lane give ten children 20 seconds each within each five-minute station and use 100 seconds for changes. Keep others stepping briskly. Prioritize open guided turns and carry any still unseen.",
+  "254": "**Short periods.** Use [unit field 7](s09.md) for the shorter clock. On return days use one instant minute for reminders, one to start repair, two in warm-up and the first two focus minutes to finish it in place of repeats. On check days give the reminders while stepping through the contrast and complete the fifth minute in focus. For one-lane 94 or 96 retain the full 30-minute meeting. If unavailable, flag the time shortfall and keep the watch open. For a ten-minute focus on check days, keep the nine-minute rotation. Within each 30-second turn allow 12 seconds for a short chain, eight for the adjacent jump and ten for the silent change and a private point. Tick during the actions. Use the extra minute for a longer reply. If the class needs longer, preserve the full rotation across available sessions before giving help. Never treat missing evidence as a miss."
+}
+```
+
+### u10-1.md
+
+SHA-256 66A504108B7B9D6988315FC4FE4F533C1B915FA94A66852D978DACB9D5BDE2E5
+
+```json
+{
+  "127": "| I | 104. Roll beside the receiver compared with one within reach. Misses the receiver despite a suitable release. | Align facing with the receiver, vary the push and try a new landing area by ground or air. |",
+  "185": "- **15 min. Focus.** Five minutes rolling to a ready receiver in an unmarked lane, five catching gentle tosses, five repeating the harder job. Contrast a roll beside the receiver with one within reach. A partner holds the appropriate roll or catch card and checks one cue. After success move one step farther on release within safe limits. Come closer for a miss. Cheer the teacher's finished demonstration between blocks. No airborne returns to rolls.",
+  "207": "- **3 min. Instant activity.** Return E105 or the last retained exit. Begin the floor aim or step return while marching. After E103 instead return F or G.",
+  "231": "- **3 min. Instant activity.** Return E107. Step and begin one return for C (send), E (catch), J (count) or H (invitation).",
+  "243": "- **2 min. Instant activity.** Return E108, or E107 on the short path. Start one repair with a 30-second contrast, combining private reminders with trials. Use active steps with a brief paired trial. Select D, A, C, E, L or G from E108, or C, E, H or J from E107 if 108 drops. Retry the missed action within this single return.",
+  "245": "- **20 min. Focus.** Finish both partners' 45-second retries in the first minute. Allow 18 minutes for the watch below. Hold one minute for helper changes or interrupted turns. Before their visit, pairs cycle through familiar close sends, quiet role changes and brisk footwork. Keep the step and low swing unaided. Use empty hands outside the watch except for close sends synchronized with the watched toss. For a clearance delay, outside pairs work empty-handed. After E109a only help or step briskly until common recall.",
+  "250": "**Watch.** Six groups of five, three minutes each. Allow 30 seconds per group to move in and hear the full directions, including the longer-roll and short-ball situations. At each action use a short reminder of that one request. The teacher helps the first child. Each checked child then helps the next, including across groups. Use only already observed helpers. Keep unobserved children out of hearing and facing away. Show portraits only to the respondent. Five individual 30-second turns. Preposition balls and agree on familiar feeling signs before this day. Use a check grid in play order. Use known expressive signs or the child's own communication system, with no two-choice key. The helper feeds a catch (four seconds), shows the first private face for item 5 (four), receives a roll (three), waits for item 6 (four) and rolls back to the child now at the farther mark (three). E109a closes that child’s movement watch with the independent toss from that mark (four). Show the second face for item 5 (four). Recall the short-ball situation with “What do you do next?” for item 7 and take a gesture (four). Tick during actions. Keep portraits facing away from waiting children. Allow a fresh feed on an interrupted trial. Swap the helper on the stop between children. Allow the spare focus minute for these changes or extra response time.",
+  "252": "**Activity and shorter path.** Outside each child's three-minute group visit and half-minute helper turn, reserve 11.5 brisk minutes and three minutes for familiar tasks. Add 3.5 brisk minutes across the opening and first focus minute. On the 64-session path rotate through three task minutes before each watch, one each for distance, tape and familiar faces with separate cheers. Start the first group’s three minutes during the opening repair using the same tasks with cue-specific variations. Use a separate cleared practice area. Synchronize stops and retrieval before reversing. Keep portraits away from balls. If only one lane fits retain 104, 105 and 108 or arrange a separate supervised practice rotation for all 15 pairs before 109. Keep the change minute free."
+}
+```
+
+### u11-1.md
+
+SHA-256 0F4222468B28FB0D3FFA40E1408931850F3E419ADAAE2E689D14EFEF9586DDB3
+
+```json
+{
+  "77": "**Item 8, ~SHAPE.S3.2.5, g1-kind-teammates.** Before either delivery take each child’s intended gesture privately. During each visit stage a missed bounce return with the ball safely stopped. Read row 8 to the waiting player. Accept “Try again” or a thumbs up directed toward the partner. Blames the partner (G). Reverse roles. Allow 15 seconds each for a staged event, prompt, gesture and tick. For a longer spoken response use the extra time before feedback on 122.",
+  "114": "**Teacher turns.** On 113 to 118 hear or watch a rotating six, one from each group of five. During focus give each a private cue and watch a retry within six 20-second visits inside the pair or group watches. Where talk is planned, hear six successive 45-second turns over moving intervals, peers talking in parallel. Closure uses six individual 30-second turns for action, reset and tick. Others take the same task in pairs, 45 seconds each way, then move easily. Record who was actually heard. No required speech. Keep the conduct turns on 118 and 119 separate. On one-lane days 114 and 116 replace the six spoken interviews with a gesture sample during each focal visit. Give the 45-second turns each way in parallel pairs off lane. Keep the six private closure observations.",
+  "118": "**One lane.** In a small room keep active steps on cleared spots, seated where needed. For 113 to 118 move the ball exit into each pair's last focus visit. Give 15 pairs one minute apiece, including 30 seconds of watched practice and feedback, 20 for two independent actions and ten to switch. Reserve one focus minute for demonstration. Others use empty-hand practice and brisk steps. For 118 use the first 40 seconds for two first passes with feedback and both staged responses. Give 15 seconds to E118 and five to change. On 115 use parallel card practice, including the drawing minute, with the missed bounce imagined. Keep E115 in closure. For other closures recall the just-finished action privately. On 119 take forward practice in those visits, then reverse by pair as specified below. Never attempt a wall return in an unsafe room.",
+  "120": "**Short periods.** Follow unit field 7. When 118 folds use the full 12-minute focus on 120. With only seven minutes keep 118 or book the additional six supervised minutes before the independent closure. Use seven minutes for the first eight pairs and directions. Reserve a second block of at least six minutes for seven complete visits before feedback. If unavailable retain 118.",
+  "210": "**Folded practice.** If only 118 drops, substitute its straight exchanges for the partner round. On the 64-session path use three minutes each for 114's bounce changes, 117's exchanges and 118's straight passes, then three for individual revision. When 118 drops, stagger its three minutes across the block. In place of regular wall visits take 15 visits of 48 seconds each. Give 14 seconds for first straight passes, 15 each for the staged turns including independent choices and four to switch. Keep live straight exchanges in the lane only. Use empty-hand preparation elsewhere. Use 119 for wall practice in one lane. With separate wall lanes complete familiar returns during the off-teacher rounds. Keep unobserved conduct open. No separate exits for omitted days."
+}
+```
+
+### u12-1.md
+
+SHA-256 53AEA597B9D941E0DA8EB10D6052BC0E129BC6EAD3D54F5115D4AC1C5AB2B228
+
+```json
+{
+  "149": "- **3 min. Instant activity.** March as in Ari moves in place. In separate prompts choose an effort face privately, name one possible body change for Ari, then name another active game. Allow 30 seconds for faces, 45 seconds per partner for body changes, 45 for simultaneous private game names in pairs and 15 for retry. For a miss show faces after easy steps or a jumping picture and retry by gesture.",
+  "151": "- **15 min. Focus.** Watch six groups in turn for 30 seconds each doing a first quiet check at rest before running. Hand on own chest over clothing, count felt beats silently for ten seconds between signals. Use breath if needed. Others rest until seen. Spend twelve minutes alternating brisk steps and short runs in empty lanes, with brief stops to repeat the check immediately after running. Watch all six groups again during those stops. During the first feedback show a squeeze and use the separate unscored muscle question in unit field 5. Take concurrent signs or quiet names and note who identifies muscle. In the initial rest visits use the last 20 seconds per group to mark and show each child the pulse picture to revisit. Watch the revision after running. Protect eleven moving minutes by using three 20-second stops, two groups per stop. Ask what changed. A faster beat is common. Each privately chooses a face. Hide pictures.",
+  "227": "**Short paths.** If 132 drops, use private effort choices after each rotation and one 45-second benefit turn each while stepping at the brisk station. Recall the faces without a card. On the 64-session path use the two instant minutes and the first two warm-up minutes for the oral return, then complete the fifth minute during brisk partner talk at every first away station. Give all five away groups the same prompt in rotation one and the first teacher group that prompt in rotation two. Keep this health return separate from E133. Also take the busy return from 129 as the independent check above. Take the first private observation and drawing in the last warm-up minute, the second at the start of cool-down. Keep three brisk opening minutes and twelve in focus, including 144 seconds in each away rotation. Keep the sheet private. No separate exits for dropped meetings.",
+  "235": "- **3 min. Warm-up and directions.** Move briskly for two minutes. Explain private answer spaces and motor job order without giving technique or questions.",
+  "236": "- **18 min. Focus.** Give six waves of five 100 seconds each, five 16-second motor turns and 20 seconds to reset and switch. Keep the three marks side by side, reloading from outside the path with the paddle parked. Secure equipment. Use two groups of 15 for four separate 60-second rounds each. In each round give five seconds for the prompt, 45 for a private independent response and ten for collection or change. Scan held signs for muscle and chest separately. For 6 and 7 collect separate covered drawings or individually interpretable signs, recording the specific long-term change and other benefit. Use no answer pictures. Inspect drawings after class. Reserve two 45-second clarifications during water time and two at the next opening before any coaching. Keep ambiguous work open. Others step briskly in view. Compare with baselines. Attach item 8 once."
+}
+```
+
+</details>
