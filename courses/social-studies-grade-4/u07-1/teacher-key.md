@@ -10,6 +10,15 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+Day 139 requires all four annotations. Keep them unscored and give a private cue for any missing row.
+
+| Card | Maker | Event date | Evidence and scope |
+|---|---|---|---|
+| EBC-T | Eastern Band of Cherokee Indians | Unstated | Current education support for members |
+| CU-T | Hillsborough County | 1902 and 1917 | Tampa society founded, then replacement clubhouse with a library |
+| GU-T | National Park Service | Unstated | The Gullah Geechee Cultural Heritage Corridor Commission helps preserve arts and historic places |
+| SP-T | National Park Service | 1565 | Spanish colonists established St. Augustine |
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 137
