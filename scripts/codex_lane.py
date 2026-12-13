@@ -667,6 +667,11 @@ class Lane:
                 kind = step['kind']
                 if fill is not None and not fill_needs(course, step, fill):
                     continue            # fill mode: this step's days (or sections) already exist; left unmarked
+                if fill is None and kind == 'DAY' and not fill_days(course, step, missing_days(course)):
+                    # a course the lane already started can still hold days written outside it (Dec 13: grade 2 math
+                    # unit 1, drafted in the cloud for a teacher's review): a day job whose days all exist is skipped
+                    self.log('%s: every day of %s already exists; day job skipped' % (course, step['detail']))
+                    continue
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
                     continue
