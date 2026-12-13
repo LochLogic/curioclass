@@ -2819,3 +2819,8 @@ and HANDOFF.md.
 - **Open lane pull requests at the stop** (2026-12-13): the section plans in the computer science and library lane
   PRs (#1139, #1072) merged through the closeout PR; their kindergarten day and data work stays on the lane branches
   under the non-core day hold. The ELA and math lane PRs (#1233, #1227) wait for the lanes to finish them.
+- **The 75 percent marketing rule gets a denominator** (Claude, 2026-12-13, Astra cleanroom review; Lemay may
+  override): "tools beyond 75 percent complete" lost its count when the catalog became a parts bin (2026-12-09). It now
+  reads: at least 75 percent of the instruments the written days name (data/instruments.csv demand) are built.
+  ROADMAP, HANDOFF and SITE-DESIGN changed in place. Same review: the accessibility page's WCAG 2.2 AA stands and the
+  scanner and roadmap move up to it (they said 2.1).

@@ -6,12 +6,13 @@ CI runs it too: the `a11y` job in `.github/workflows/site.yml` scans the key pag
 
 ## Rule set
 
-The scanner runs axe-core with the **WCAG 2.1 AA** tag set:
+The scanner runs axe-core with the **WCAG 2.2 AA** tag set (the level the accessibility page promises):
 
 - `wcag2a`
 - `wcag2aa`
 - `wcag21a`
 - `wcag21aa`
+- `wcag22aa`
 
 ## Prerequisites
 
