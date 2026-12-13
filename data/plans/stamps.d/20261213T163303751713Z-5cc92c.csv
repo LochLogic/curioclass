@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:math-grade-2,docs/courses/math-grade-2/scope-and-sequence.md; data/plans/math-grade-2/days.csv#-shows,e182f72d7eef4047; b4b8c3bb0f942c04,2026-12-13,docs/reviews/math-grade-2/stamp-read-math-grade-2-scope-delta-1213.md,Claude final read,pass,delta,,frame:math-grade-2=docs/courses/math-grade-2/frame.md@693300e2efa22b03,,

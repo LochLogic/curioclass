@@ -69,9 +69,9 @@ def files_of(node):
     if p[0] == 'frame' and len(p) == 2:
         return ['docs/courses/%s/frame.md' % p[1]]
     if p[0] == 'ss' and len(p) == 2:
-        import chain                          # a chain course's scope and sequence includes its days.csv
+        import chain                          # a scope and sequence includes its course's days.csv
         return ['docs/courses/%s/scope-and-sequence.md' % p[1]] + \
-            (['data/plans/%s/days.csv' % p[1]] if chain.is_chain(p[1]) else [])
+            ([days_spec(p[1])] if chain.is_chain(p[1]) or (ROOT / ('data/plans/%s/days.csv' % p[1])).exists() else [])
     if p[0] == 'prog' and len(p) == 4:                  # prog:<subject>:<band>:<strand>, a chain course's slice
         import chain
         return chain.slice_files(p[1], p[2], p[3])
@@ -90,6 +90,28 @@ def _path(rel):
     return ROOT / rel.split('#')[0]
 
 
+# A scope's days.csv columns that the layers below write (2026-12-13): the section and day writers fill `shows`, the
+# goal-to-item trace, as items come to exist. A scope read never judges it, so a scope's stamp leaves it out and
+# writing days no longer turns the scope (and the chain under it) red. Old rows keep their whole-file hash.
+LOWER_COLS = ('shows',)
+
+
+def drop_columns(data, cols):
+    """CSV bytes without the named columns (rows kept, written back the same way stamp hashes a slice)."""
+    rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
+    if not rd:
+        return data
+    keep = [i for i, h in enumerate(rd[0]) if h not in cols]
+    out = io.StringIO()
+    csv.writer(out, lineterminator='\n').writerows([[r[i] if i < len(r) else '' for i in keep] for r in rd])
+    return out.getvalue().encode('utf-8')
+
+
+def days_spec(course):
+    """The stamp spelling of a course's days.csv as its scope read covers it."""
+    return 'data/plans/%s/days.csv#-%s' % (course, ','.join(LOWER_COLS))
+
+
 def file_hash(rel):
     """A hash of the file, line endings ignored. 'x.csv#K' hashes only the header and the rows whose grade is K, so an
     edit to one grade of a progression leaves the other grades' stamps holding."""
@@ -97,7 +119,9 @@ def file_hash(rel):
     if not f.exists():
         return 'missing'
     data = f.read_bytes().replace(b'\r\n', b'\n')
-    if '#' in rel and '=' in rel.split('#', 1)[1]:          # 'x.csv#grade=K|1|2&strand=mu': a course's slice
+    if '#' in rel and rel.split('#', 1)[1].startswith('-'):   # 'days.csv#-shows': the file without those columns
+        data = drop_columns(data, rel.split('#', 1)[1][1:].split(','))
+    elif '#' in rel and '=' in rel.split('#', 1)[1]:          # 'x.csv#grade=K|1|2&strand=mu': a course's slice
         want = dict(kv.split('=', 1) for kv in rel.split('#', 1)[1].split('&'))
         rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
         idx = {k: rd[0].index(k) for k in want if rd and k in rd[0]}
