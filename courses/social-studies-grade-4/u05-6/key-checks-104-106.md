@@ -12,6 +12,8 @@ Teacher only. Keep separate from child pages. Accept equivalent supported wordin
 
 Scale: shown, shown with help, not yet seen per component. Access alone is not content help. Unobserved stays blank. Do not total or rank.
 
+For E105-1 record three separate marks. Both sources support royal permission for Cabot to sail. Only C gives the profit rule. Only D describes the crossing and uncertain landing site. Accept another distinct detail supported by that source. Permission alone is insufficient for either distinct contribution. Keep the landing limit separate.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 104

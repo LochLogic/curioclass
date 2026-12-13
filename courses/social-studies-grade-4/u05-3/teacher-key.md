@@ -10,6 +10,10 @@ credit: All ours.
 
 Teacher only. Keep separate from student printing. Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave a blank for work not observed. Neutral reading, a scribe or home-language rehearsal alone is access, not content help. Never average components.
 
+Day 89. Credit either Polk’s claim about United States land or the claim that both countries claimed the strip. A map showing both 1846 claims can test their locations and overlap. It cannot settle rightful ownership or motives.
+
+Read the four wartime summaries from cards-089. Say, “Here, Californios were mainly Hispanic settlers in California and their descendants.” Use practice-089 for four separate marks. M describes an invasion after pressure to sell land. T shows Seguín's company opposing United States forces. C shows some Californios resisting. K identifies the 1848 border dividing Kumeyaay territory. Accept an accurate point with its maker or letter. Avoid claims about everyone. Mark the president's claim separately on the ticket. For the source limit, accept any supported absence from the two negotiation summaries, including a Tejano participant. Return one private priority on day 90.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 87

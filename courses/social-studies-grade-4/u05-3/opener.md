@@ -41,7 +41,7 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 
 - Day 87: cards-087.md, practice-087.md, exit-087.md and its teacher source record.
 - Day 88: cards-088.md, practice-088.md, exit-088.md and its teacher source record.
-- Day 89: cards-089.md, practice-089.md, exit-089.md and its teacher source record.
+- Day 89: preplace sealed exit-089.md. Keep its source record private. Read the wartime section of cards-089.md aloud in Account work. Use its definition of Californio in place of the broad residence label. Give the War accounts panel of practice-089.md during Account work. Keep its missing-voice response with practice. Use only the two border questions at exit.
 - Day 90: cards-090.md, practice-090.md, exit-090.md and its teacher source record.
 
 Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. For no printer, copy the short summaries and trace the existing masters. For no projector, point to the printed copy. No day depends on a visitor, unopened photo or live page. The sourced printed summaries are the fallback.

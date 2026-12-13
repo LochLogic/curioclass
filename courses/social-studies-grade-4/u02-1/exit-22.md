@@ -9,7 +9,7 @@ credit: ours
 
 ![Country map](chapala-map.svg)
 
-Map origin: INEGI, 2010. Geography card origin: NASA Ciencia, undated.
+Map origin: INEGI, 2010. Geography card origin: NASA Ciencia, January 8, 2026.
 Card: Lake Chapala is in Mexico.
 
 **s02-X22**

@@ -10,11 +10,15 @@ teacher_note: Keep hidden through day 15 and through Response groups. Give only 
 
 Record C: Native nations can govern only outside the United States.
 
-Government reference: Native nations retain self-government within the United States today. Source 12D.
+Government reference. The Choctaw Nation of Oklahoma is in the southeastern part of Oklahoma.
+Oklahoma is a state in the United States.
+Choctaw voters elect their Tribal Council today.
+
+Sources 16C and 16S. Choctaw Nation of Oklahoma, *About*. United States government, *Oklahoma*.
 
 <!-- item: s01-P16-4 -->
 
-Repair Record C using the government reference.
+Repair Record C using the government reference. Include evidence from the example.
 
 ________________________________________
 
