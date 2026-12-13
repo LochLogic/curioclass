@@ -50,3 +50,18 @@ All six field 8 review notes say “planned only.” The specified Python execut
 | Retry | 0 | 1 |
 | Marking scale | 0 | 1 |
 | **Total** | **5** | **7** |
+
+## Fixes applied (2026-12-12)
+
+- 1. Partly. Prepared in the job helper only. Awaiting u18-3. Included introductions and gathering in the three-minute exit.
+- 2. Partly. Saved s17. Awaiting u17-2, ledger. Replaced both retrieval tower views with a border puzzle and chart.
+- 3. Partly. Saved s17. Awaiting u17-1. Showed the arrow action and elicited its purpose.
+- 4. Partly. Prepared in the job helper only. Awaiting u17-3. Closed J responses before the grip demonstration.
+- 5. Partly. Prepared in the job helper only. Awaiting u18-3. Asked what Jo gives up from simultaneous activities.
+- 6. Partly. Prepared in the job helper only. Awaiting u18-2. Kept private learner marks for cues and observed a fresh six on return.
+- 7. Partly. Saved s18. Awaiting u18-1. Focused Val's question on arrival and judged revision separately.
+- 8. Partly. Saved s17. Awaiting u17-1. Asked for the use of Ren's choice before modeling.
+- 9. Applied. Balanced the spoken lengths and kept one purpose.
+- 10. Partly. Prepared in the job helper only. Awaiting u17-3. Scheduled two scarf jobs separately from the deadline.
+- 11. Partly. Prepared in the job helper only. Awaiting u18-2. Reserved the path maker's benefit by rehearsing the holders' gain.
+- 12. Applied. Kept a single three-mark record and blank unseen turns.
