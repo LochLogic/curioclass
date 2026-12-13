@@ -2,6 +2,7 @@
 piece: story
 course: english-language-arts-kindergarten
 unit: 2.6
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---
