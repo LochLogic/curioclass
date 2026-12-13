@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Day 1 practice only. Read the exact stem aloud; every child returns this paper. Use loose pieces first, then record the practiced action. This is unscored practice; feedback returns with the exit in the next named Return and repair slot, or day 19 for day 17. No exit or assessment case is printed here.
+teacher_note: Day 1 practice only. Cut five fresh strips per child and save five separate squares for the puppet. Stage five cubes per pair, three for the hook and two more for Explore. Use individual paper from the start unless an adult can supervise the sink while you teach. Finish shared turns five minutes into Explore. Finish building with individual paper. Repeat the dot model for returning children. Read the exact stem aloud; every child returns this paper. Use loose pieces first, then record the practiced action. This is unscored practice; feedback returns with the exit in the next named Return and repair slot, or day 19 for day 17. No exit or assessment case is printed here.
 ---
 # Day 1 practice
 

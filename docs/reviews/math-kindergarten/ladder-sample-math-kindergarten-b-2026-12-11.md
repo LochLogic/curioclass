@@ -77,3 +77,52 @@ No goal or time allocation proved impossible. The section plan explicitly requir
 | 113 | 0 | 1 | 0 |
 | 156 | 1 | 3 | 0 |
 | **Total** | **1** | **11** | **0** |
+
+## Fixes applied (2026-12-11)
+
+- Day 156 FIRM, partly applied. The divider after two leaves eight. The private key now explicitly keeps both parts in 10 = 2 + 8 and 2 + 8 = 10. Windows denied the locked replacement of wrongs.csv line 1799 twice after successful dry runs. The incorrect four/six correction remains in that data row.
+- Day 156 SOFT splits, applied. Reset directly to five/five, three/seven, two/eight or one/nine. Use one fixed and nine open for Q. Keep the six/four ticket covered.
+- Day 84 SOFT puppet and turn, left. Changing the earlier omission and rotation examples would require coordinated changes to day 15 and day 48 materials.
+- Day 55 SOFT comparison, left. A spoken or signed comparison and separate language evidence need the day, record and check directions revised together.
+- Day 113 SOFT links, left. A continuous line for 17 and 18 and a crossed-link repair need new practice art and item directions.
+- Day 25 SOFT eight visits, left. Five against nine requires a coordinated change to the earlier repair picture, cues and key.
+- Day 25 SOFT arrows, left. The shared master and embedded route drawings need one synchronized set of start and omission cues.
+- Day 156 SOFT game, applied. Prepare 15 action-only pairs, give each cue inside its first turn and check by replaying with squares. Three paired rounds take 270 seconds plus 30 for tidy. The teacher keeps the answers, 4 and 3.
+- Day 156 SOFT materials, applied. Retain the assigned strips, carton and book, paper cup, cutouts, tube, cone and cube. Check the weight difference after switching hands and defer a comparison without its objects.
+- Day 55 SOFT paper trace, left. Add the pencil routine before each panel series when updating those conference directions.
+- Day 55 SOFT wrongs, left. The separate data work needs four descriptive x examples and an H example for explicitly using size to infer weight. The row writer could not replace wrongs.csv.
+- Day 84 SOFT repeated quantities, left. Changing the earlier one-more and size comparison rehearsals needs coordinated day 37 and 61 print and key changes.
+
+### Key lines
+
+The case-insensitive scan covered 632 Markdown pieces, excluding day files and key-* files. All 13 hits are explicitly teacher-only. Leave each in place. No child-held key line to move. The day 156 folded answers were a preparation instruction separate from the scan.
+
+- u03-1/teacher-key.md, u03-2/teacher-key.md, u03-3/teacher-key.md, u03-4/teacher-key.md, u03-5/teacher-key.md
+- u06-1/teacher-key.md, u06-2/teacher-key.md, u06-3/teacher-key.md, u06-4/teacher-key.md
+- u07-1/teacher-key.md, u07-2/teacher-key.md, u07-3/teacher-key.md, u07-4/teacher-key.md
+
+### Gate counts
+
+The course had 19 failing lines before cleanup and 18 afterward. No new failing lines in the saved outputs. The gate printed counts but Windows denied refreshing the comparison folder. Compared both outputs with the gate’s current_failures filter. The runner’s lane-local Python was absent. Used S:/CurioClass/_work/tools/python313/python.exe. The scratch folder was denied, so the scan ran in memory.
+
+- Home assessment time, 10 left. Days 18, 63, 83, 84, 85, 103, 119, 134, 152 and 153 fit DEFAULTS.md at 15 to 30 minutes. The template requests 40 to 50.
+- Handbacks and materials, two lines each across lesson and plan. Windows denied replacing d134.md. Name “retained records” in materials and the day 131 matching papers in the return for children 23 to 30. Preserve the four closing minutes.
+- Printed sides, two lines on u03-2/assessment-pairs.md. The forced breaks after panels 2 and 4 produce three sides. Replacement was blocked. Keep the first break only, limit image height to fit the last three panels, then verify both sides and reread the affected F2 panels.
+- Student words, one line. Day 134 has 76 against 60. Replacement was blocked. Shorten the goal and headings, keeping the earlier prompts intact.
+- Turn time, one line. Day 102 has one volunteer and 15 simultaneous pairs. Each pair takes 90 seconds. The gate counts ten serial speakers. Windows blocked the parallel-turn clarification.
+- US spelling, one fixed. Changed “practising” to “practicing” in scope-and-sequence.md.
+
+### For the lead: sweep
+
+- Data, day 156. Compare error R corrections with the modeled divider and both equation orders in unused pieces. In wrongs.csv match item_id sC-P156-1 and shown “Adds pieces when total moves left.” Keep R and replace the note with “Error R. The same two and eight make ten in both 10 = 2 + 8 and 2 + 8 = 10. Keep the divider after two.” The item, key and teacher directions use two and eight. The existing three-minute Revision on day 157 covers practice and the exit.
+- Section plans and pieces. Check route arrows against embedded drawings (25), held versus exit layouts (34), solved cards and reused facts (78), and singular game cues (102).
+- Data. Check descriptive wrongs against private examples (55), reused check cases against earlier practice (84) and linked feedback dates against each final conference (134).
+- Day 34. The printed teacher notes and conference guide schedule the launch before O34. When file access permits, move the introduction and center review in d034.md itself into the four bag minutes so both reading paths agree.
+- Day 1. The classroom model prints the revised steps. Add the same row-first demonstration to the separate home model when d001.md is writable.
+- No ledger changes requested. No browser checks.
+
+### For the lead: read again
+
+- Day 1 model s01-K1-1, version 2. The assessment is unchanged.
+- Day 34 conference group s02-M1a-34, s02-M1b-34, s02-M1c-34, s02-M1d-34 (version 6) and s02-M2a-34 (version 5). The launch changed in the day 34 directions. No prompt or scoring rule changed.
+- Day 156 shared key, all version 2. Read sC-P156-count, sC-P156-gamea, sC-P156-gameb, sC-K156-1, sC-P156-1, sC-P156-2, sC-F156-1 and sC-X156 together after fixing the wrongs row. Only the ticket is an exit. No read or stamp filed.

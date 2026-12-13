@@ -5,6 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: For the square game on days 120 to 125 and 130 to 134, draw 2, 3, 4 and 3 dots on four separate folded scraps for each sheet. Keep the sheet blank. Open each check only after its row is done. For days 126 to 129 use the counts for that day instead.
 ---
 # Game marks
 

@@ -77,3 +77,56 @@ The section and data budgets for day 34 leave no separate launch time. The earli
 | 102 | 0 | 3 | 0 |
 | 134 | 0 | 4 | 0 |
 | **All** | **2** | **13** | **1** |
+
+## Fixes applied (2026-12-11)
+
+- Day 1 FIRM, applied. The model at d001.md lines 34 to 36 now expands s01-K1-1 into a row, one touch per word from one end, passes in order, then scattered touches. This follows mk-one-to-one. Four independent buttons stay unseen.
+- Day 34 FIRM, partly applied. For d034.md lines 48 to 63, practice-34.md and counting-conference.md place the launch in the last 30 seconds of the four bag minutes. Preassign turns, start cards during O34, then start M1a immediately. Five times (five times 45 seconds plus 15 for notes, reset and handoff) is 20 minutes. Windows blocked moving the corresponding sentences in d034.md itself.
+- Day 134 SOFT handoff, left. Windows blocked adding D for color alone and M through O to the day 135 groups. Keep G through L on the earlier routes.
+- Day 102 SOFT rehearsal, left. Replacing the gain and loss explanation requires a coordinated change to K102-talk, its feedback and the day. Save the explanation for after the private responses.
+- Day 78 SOFT card, left. Withhold the completed subtraction cards through both W78 attempts. This needs a separate section and day edit.
+- Day 34 SOFT layout, left. A separate response tag requires changing the embedded panel, replacement master and administration together. Keep both independent checks.
+- Day 134 SOFT timing, applied in position-roster.md. Prepare separate target and spoken flags per panel during feedback. Scan flags at close and defer conflicts to after class.
+- Day 1 SOFT timing, applied in the practice teacher note. Use individual paper without continuous supervision. Otherwise end shared handling at minute five, leaving 25 minutes for 22.5 minutes of washing. Repeat the dot model for returning children.
+- Day 78 SOFT numbers, left. Changing the badge fact requires a new section case, picture set, prompts, scoring and print checks.
+- Day 134 SOFT return, left. The private key and F4a steps need synchronized edits. Return after the last naming turn on days 131, 132, 133 and 134 respectively for rows 1 to 6, 7 to 14, 15 to 22 and 23 to 30.
+- Day 102 SOFT labels, left. Windows blocked the day edit. Cover the old caption, label the apples 5 at the flip, then repair the banana label from 6 to 5.
+- Day 134 SOFT game, applied. The teacher note in game-record.md specifies covered dot checks of 2, 3, 4 and 3 for the square game. The printed recording sheet stays blank.
+- Day 1 SOFT supplies, applied. The teacher note in practice-1.md stages three cubes plus two per pair, five fresh strips per child and five separate puppet squares.
+- Day 102 SOFT wording, left. The separate private section key still needs singular “one square” for the zigzag cue.
+- Day 1 SOFT credit, left. Windows blocked removing the extra lesson URL in both locations. Keep s01-base-01 and the license link.
+- Day 34 TEMPLATE, left for the kit. Keep required values such as 0 for an empty group while reserving freely chosen cases.
+
+### Key lines
+
+The case-insensitive scan covered 632 Markdown pieces, excluding day files and key-* files. All 13 hits are explicitly teacher-only. Leave each in place. No child-held key line to move. The day 156 folded answers were a preparation instruction separate from the scan.
+
+- u03-1/teacher-key.md, u03-2/teacher-key.md, u03-3/teacher-key.md, u03-4/teacher-key.md, u03-5/teacher-key.md
+- u06-1/teacher-key.md, u06-2/teacher-key.md, u06-3/teacher-key.md, u06-4/teacher-key.md
+- u07-1/teacher-key.md, u07-2/teacher-key.md, u07-3/teacher-key.md, u07-4/teacher-key.md
+
+### Gate counts
+
+The course had 19 failing lines before cleanup and 18 afterward. No new failing lines in the saved outputs. The gate printed counts but Windows denied refreshing the comparison folder. Compared both outputs with the gate’s current_failures filter. The runner’s lane-local Python was absent. Used S:/CurioClass/_work/tools/python313/python.exe. The scratch folder was denied, so the scan ran in memory.
+
+- Home assessment time, 10 left. Days 18, 63, 83, 84, 85, 103, 119, 134, 152 and 153 fit DEFAULTS.md at 15 to 30 minutes. The template requests 40 to 50.
+- Handbacks and materials, two lines each across lesson and plan. Windows denied replacing d134.md. Name “retained records” in materials and the day 131 matching papers in the return for children 23 to 30. Preserve the four closing minutes.
+- Printed sides, two lines on u03-2/assessment-pairs.md. The forced breaks after panels 2 and 4 produce three sides. Replacement was blocked. Keep the first break only, limit image height to fit the last three panels, then verify both sides and reread the affected F2 panels.
+- Student words, one line. Day 134 has 76 against 60. Replacement was blocked. Shorten the goal and headings, keeping the earlier prompts intact.
+- Turn time, one line. Day 102 has one volunteer and 15 simultaneous pairs. Each pair takes 90 seconds. The gate counts ten serial speakers. Windows blocked the parallel-turn clarification.
+- US spelling, one fixed. Changed “practising” to “practicing” in scope-and-sequence.md.
+
+### For the lead: sweep
+
+- Data, day 156. Compare error R corrections with the modeled divider and both equation orders in unused pieces. In wrongs.csv match item_id sC-P156-1 and shown “Adds pieces when total moves left.” Keep R and replace the note with “Error R. The same two and eight make ten in both 10 = 2 + 8 and 2 + 8 = 10. Keep the divider after two.” The item, key and teacher directions use two and eight. The existing three-minute Revision on day 157 covers practice and the exit.
+- Section plans and pieces. Check route arrows against embedded drawings (25), held versus exit layouts (34), solved cards and reused facts (78), and singular game cues (102).
+- Data. Check descriptive wrongs against private examples (55), reused check cases against earlier practice (84) and linked feedback dates against each final conference (134).
+- Day 34. The printed teacher notes and conference guide schedule the launch before O34. When file access permits, move the introduction and center review in d034.md itself into the four bag minutes so both reading paths agree.
+- Day 1. The classroom model prints the revised steps. Add the same row-first demonstration to the separate home model when d001.md is writable.
+- No ledger changes requested. No browser checks.
+
+### For the lead: read again
+
+- Day 1 model s01-K1-1, version 2. The assessment is unchanged.
+- Day 34 conference group s02-M1a-34, s02-M1b-34, s02-M1c-34, s02-M1d-34 (version 6) and s02-M2a-34 (version 5). The launch changed in the day 34 directions. No prompt or scoring rule changed.
+- Day 156 shared key, all version 2. Read sC-P156-count, sC-P156-gamea, sC-P156-gameb, sC-K156-1, sC-P156-1, sC-P156-2, sC-F156-1 and sC-X156 together after fixing the wrongs row. Only the ticket is an exit. No read or stamp filed.

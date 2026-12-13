@@ -13,6 +13,8 @@ Teacher only. Seven tabs on first tray; ten on separate second tray. Print confe
 
 ## Day 34, children 1 to 5
 
+Before class, set both trays behind the screen. Privately give these five children their order. In Connected work, use the last 30 seconds of the four bag minutes to introduce private turns and show the card checks. Let the class start checking cards while you hear O34. The first child comes to the screen as O34 ends. Begin the first prompt at once. Include notes, tray reset and handoff in each 15-second change.
+
 [[s02-M1a-34]]
 
 [[s02-M1b-34]]

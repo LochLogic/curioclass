@@ -5,7 +5,7 @@ unit: 2.5
 stretch: 2
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read every word aloud. Use 18 point print; no independent reading.
+teacher_note: Launch Counting centers in the final 30 seconds of the four bag minutes, as shown in counting-conference.md. Start the first private prompt as soon as O34 ends. Read every word aloud. Use 18 point print; no independent reading.
 ---
 # Day 34 practice
 

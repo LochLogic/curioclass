@@ -12,7 +12,7 @@ Use one copy as the class roster. Replace class-list numbers with names privatel
 
 Twenty turns on 120/121 take fifteen minutes plus one reset. Twenty-eight on each of 122 to 126 take twenty-one plus one reset. Connected work supplies ten minutes on 120 and twelve on 121 to 126; centers supply six, four, then ten daily. Launch familiar independent mathematics before interviewing. Unit 6 response and E122 question turns are sequential teacher blocks.
 
-Written feedback returns next day for five independent revision minutes while another child is heard. No teacher-led repair runs concurrently. Keep the first response, exact words, help, feedback, revision and judgment date. Scale: shown, shown with help, not yet seen.
+Written feedback returns next day for five independent revision minutes while another child is heard. No teacher-led repair runs concurrently. Keep the first response, exact words, help, feedback, revision and judgment date. During feedback, record two separate flags per panel on the child’s summary, one for the target mark on position-scenes and one for the spoken relation. Update both after revision. For the two minutes on day 134, use only those flags to check the six pairs of results. Leave conflicts open for an after-class check against the originals. Scale: shown, shown with help, not yet seen.
 
 | Cell | Child | Panel / relation | Collect day | Exact words / help | Feedback / later revision / judgment |
 |---|---|---|---|---|---|

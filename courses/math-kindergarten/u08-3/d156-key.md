@@ -16,7 +16,7 @@ Keep this page private. Read only the directions and prompts aloud. Give written
 
 Copy one line per observation. Leave the heard column blank for paper alone and attach the line to the named paper.
 
-Counting and the card game are rehearsal. Read the count by ones and then by tens. Draw two rings beside two more on one card and four rings with one crossed out on the other. Fold the results under until partners compare. Use the record for practice feedback. Give just one fresh ticket per child.
+Counting and the card game are rehearsal. Read the count by ones and then by tens. For each of 15 pairs, draw two rings beside two more on one card and four rings with one crossed out on the other. Keep all results here. Partners check by replaying with paper squares. Use the record for practice feedback. Give just one fresh ticket per child.
 
 ## sC-P156-count
 
@@ -38,11 +38,11 @@ Check the sum of two and two.
 
 **Answer.** 4
 
-Supplied rehearsal card 2 + 2 = 4, correct action drawing. Verify with counters then mark quantity.
+Two rings beside two more. Join and mark the total. The partner checks with paper squares.
 
-**Look for.** Objects and supplied answer show 4; strategy note separate.
+**Look for.** The replay and mark both show 4. Record strategy separately.
 
-Shown: Objects and supplied answer show 4; strategy note separate.
+Shown: The replay and mark both show 4. Record strategy separately.
 
 Not yet seen: Counts piece twice. Error B.
 
@@ -52,11 +52,11 @@ Check what stays when four lose one.
 
 **Answer.** 3
 
-Supplied rehearsal card 4 - 1 = 3, correct action drawing. Verify with counters then mark quantity.
+Four rings with one crossed out. Mark what remains. The partner checks with paper squares.
 
-**Look for.** Objects and supplied answer show 3; strategy note separate.
+**Look for.** The replay and mark both show 3. Record strategy separately.
 
-Shown: Objects and supplied answer show 3; strategy note separate.
+Shown: The replay and mark both show 3. Record strategy separately.
 
 Not yet seen: Joins during removal. Error Y.
 
@@ -86,7 +86,7 @@ Set the divider after two of ten squares. Draw both parts. Read the two complete
 
 Shown: Two and eight match both equations.
 
-Not yet seen: Adds pieces when the total moves left. Error R.
+Not yet seen: Adds pieces when the total moves left. Error R. Keep the divider after two. The same two and eight make ten in both 10 = 2 + 8 and 2 + 8 = 10.
 
 ## sC-P156-2
 
