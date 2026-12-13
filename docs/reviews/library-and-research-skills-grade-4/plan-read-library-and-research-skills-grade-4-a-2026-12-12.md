@@ -94,3 +94,34 @@ Prior-learning references are planning evidence only. Filtered ledger hits also 
 The listed daily blocks total 35 minutes. The ordinary paired exchanges run concurrently. For example, day 19 uses 270 seconds for six team findings, 90 for two relays and 60 for verification. One scale is used within each teacher record. The print packets, final art, local replacements and supported live turns have not been observed. Final word totals, readable layout, actual timing and final source credits remain open. This read checked attribution against unit field 10 and the section verification flags. The continuum band file remains the existing browser check in s01.md:111 and s03.md:115. No external page was fetched.
 
 Pre-write course gate exited 0 with zero course failing lines and no new lines. It reported nonzero component exits for `index-reports` and `plan-links`. The lane-local interpreter path was absent. The installed project Python 3.13 ran the gate, pack and filtered lookups. The runner owns the post-job gate.
+
+## Fixes applied (2026-12-12)
+
+Disposition of the 26 findings in this read. 23 applied, 1 rejected, 2 partly applied. Three FIRM findings remain open (1, 10, 12).
+
+1. Rejected the proposed local retiming. The FIRM timing fault stands. The frame at 182, scope at 117 to 120 and day 20 goal require 70 seconds per pair. The lead must resolve that limit before allowing the 24-minute rotation with concurrent writing. Keep all three observations for every child.
+2. Applied. R21 uses simultaneous willing partners, concealed replies, a pause record and six direct observations in five minutes. Private feedback and scheduled observation cover unresolved turns.
+3. Applied. Unit 4 and its section now compare a two-part log against one completed detail. The tile retry supplies the other half.
+4. Applied. E18 uses the first interview entry, the assigned action row and the speaker check. A new first-person response supports a pass. Removed the flap.
+5. Applied. E2 feedback traces an index to an explanation. Park Shade separates the color question from the two-log time comparison before E3.
+6. Applied. The day 5 packet requires linked questions about an unresolved comparison and a feasible schedule with delayed catalog access. Day 4 remains independent.
+7. Applied. Item 4 keeps the three purposes and item 6 keeps J's independent log. Item 5 tests a fresh offer between two other appeals.
+8. Applied. E22 requires a form that helps a particular reader sort similar pieces after the tray labels fall off.
+9. Applied. Keep 15 numbered sets intact and link both writers' folders by set number and titles. File unique evidence individually and check every source link before day 28.
+10. Partly applied. Unit 1 distinguishes three planned skills from two absent grade 3 ledger matches. Retained modeling and the supported retry. The lead must correct days.csv notes 1, 4 and 6 and refresh the generated list.
+11. Applied. Unit 2 treats the three skills as plan references without matching grade 3 ledger entries. Use probes before the local Window Log, cover and cloud models.
+12. Partly applied. Units 3 and 4 distinguish planned questions from three missing grade 3 ledger matches. Kept local models and qualified the day 21 reference. The lead must correct the day 21 note in days.csv and refresh its generated list.
+13. Applied. Items 1 to 3 retain their IDs with separate prompts and spaces for each judgment. E1 checks the prediction separately beside the focused question.
+14. Applied. The Goal map identifies E2 and E3 as source-fit samples. Keep each child's fresh lookup, narrowed questions and three actual results apart from pair work.
+15. Applied. Scored the named sort and rule separately as 2a and 2b, independent of relevance. Split the retry by need.
+16. Applied. Record the takeaway first. E25 asks only for actionable, kind advice. Screen both parts of the skill card slip before delivery.
+17. Applied. E4 and E11 ask only for one change after private ratings and a strength. E19 ends before the private reflection appears.
+18. Applied. One first action must show the observation method, both benches and the daily start time. The retry uses one action too.
+19. Applied. E17 replaces a closed question after a one-word reply. The replacement must invite a strategy.
+20. Applied. The curtain paragraph includes an unrelated action. Keep only the moon and the lit wall.
+21. Applied. E19 checks a disputed single winner from raw votes. Moon and sun tie at three each.
+22. Applied. Printed separate overview and gap prompts and split Eli's uncredited note into short sentences while retaining the original entry and independent repair.
+23. Applied. Reunite both screened notes, the private mark and original draft in the coded folder. Store cards and E26 separately and check contents before hand-in.
+24. Applied. Field 3 now reserves R28 and directs the first missed move to one of four tile routes in field 6.
+25. Applied. Both home routes flag the hotline and crisis line as source to check against current health guidance and its checked contact sources before print.
+26. Applied. Exclude all food and meal questions in field 1 and at the consent check. The jar remains a print process model only.
