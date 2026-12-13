@@ -16,19 +16,22 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-08)
+## Where it stands (2026-12-12)
 
 - **Planning is green from the top down.** Every progression, course frame and scope and sequence of every active
-  course has passed a Claude final read; world languages stay shelved. Unit plans of the four core subjects are all
-  green (social studies 138, science 88, ELA 73, math 98).
-- **Social studies sections K to 5 are green**, with every unit's key read passing in K to 4 and grade 5 units 1 to
-  3. Science K to 3 days are written and signed off (2026-11-23); social studies and ELA K to 3 days are written and
-  fixed.
-- **The Codex draft days are retired** (Lemay, 2026-12-08): each grade's section run writes and reads its days fresh;
-  the drafts stay in git.
+  course has passed a Claude final read; world languages stay shelved. Unit plans are written in every active
+  subject: the core four are green, the six core electives and the chain subjects were written by Codex lanes
+  (Arts and Music by Gemini) and turn green by Claude final reads, nearly all done.
+- **Sections and days run as a Codex waterfall** (2026-12-11; COURSE-RUN.md, "The waterfall"): each layer one grade
+  behind the one above, keys after days. Its first run (Dec 11 to 12) wrote sections up through the grades and core
+  days (math K, social studies grade 4, the start of ELA K and science K). Only the core four write days for now.
+- **Days are the cost problem.** At the measured cost a day takes about 0.10 to 0.15 percent of a weekly Codex pool,
+  so the rest of the days need cheaper jobs (scripted data, smaller job packets, bigger day batches) before they can
+  all be written.
+- **Social studies sections K to 5 are green**, with key reads passing in K to 4 and grade 5 units 1 to 3. Science K
+  to 3 days were signed off on 2026-11-23; social studies and ELA K to 3 days are written and fixed.
 - **Every subject outside the core four runs as a course chain** with open issues and outside work (AGENTS.md,
-  "Course chain"). Their unit layers open from the kit (data/kits/subjects.csv, scripts/kit.py) once each pilot is
-  green: Music K to 2 for arts (#658), library and research skills K for the rest.
+  "Course chain"), built from the kit (data/kits/subjects.csv, scripts/kit.py).
 - **Tools are rebuilt around demand** (2026-12-09): the catalog is a parts bin, the instrument list is what days
   may name, and the build order is Track 1.
 - **Work lands only by pull request** through the gate; every passing push to main deploys. The site is live, not
@@ -42,20 +45,23 @@ Every course runs by docs/COURSE-RUN.md. Layer work goes serially up through the
 align up (AGENTS.md).
 
 1. **Core subjects first** (math, ELA, science, social studies), then the 6 core electives, then the other subjects.
-   This sets the order, not the scope.
+   This sets the priority, not the scope: where Codex has room, lanes for the electives and the other subjects run
+   beside the core, but when the pool is short the core four's days come first (the non-core day hold, 2026-12-12).
 2. **Section plans and days, a grade at a time**, with the key loop from the start (COURSE-RUN stages 5 and 6).
 3. **Each course's finish** (stage 7): one assessment plan, a coherence pass, art and voice, the tools its sections
    name, the final reads, the owner's sign-off. Before any course goes live: later.csv L101.
-4. **The other subjects' unit plans** from the kit, pilot first, then serially by grade band.
+4. **The other subjects' layers** from the kit, serially by grade band: unit plans are written; sections now; days
+   once the owner lifts the hold.
 
 | Subject | Done | Next |
 |---|---|---|
-| Social studies | Unit plans; sections K to 5; K to 3 days | Grade 5 days units 4 to 10 and their key reads; grade 4 and up days |
-| Science | Unit plans; K to 3 days signed off | K to 3 to live (picture art, Cory's word); sections from grade 4, on Lemay's go |
-| ELA | Unit plans; K to 3 days | Sections from grade 4, on Lemay's go |
-| Math | Unit plans | Sections and days from K, on Lemay's go |
-| Arts and Music | Frames, scopes | Music K to 2 unit plans (#658), then the other K to 2 courses, then up |
-| CS, health, PE, library, SEL, ELD, CTE | Frames, scopes; kit built | Library K unit plans (pilot), then the rest open to outside work |
+| Social studies | Unit plans; sections K to 5; K to 3 days; grade 4 days (waterfall) | Grade 4 and 5 days, then their key reads; grade 6 and up |
+| Science | Unit plans; K to 3 days signed off | K to 3 to live (picture art, the owner's word); the lanes skip these signed-off days, then grade 4 and up |
+| ELA | Unit plans; K to 3 days | The waterfall's K data and days, then up |
+| Math | Unit plans; K sections and days (waterfall) | K finishes early in the next pool, then grade 1 |
+| Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |
+| Arts and Music | Frames, scopes; unit plans on file green | Grades 3 to 5 unit plans with Gemini, then up |
+| CS, health, PE, library, SEL, ELD, CTE | Unit plans (Codex unit lanes) | Sections up through the grades; days held |
 
 ## The layers
 
@@ -83,7 +89,7 @@ COURSE-RUN stage 7 checks every item; no step may call a course done on tools al
 7. The agent reads (answer key, safety, sensitivity, rights, Spanish), each by a fresh agent.
 8. Honest public claims: taught, practiced or shown per the ledger, never more.
 9. A cold read of the whole course by the curriculum expert.
-10. Accessibility conformance to WCAG 2.1 AA (the level scripts/a11y scans), for the site, tools and print.
+10. Accessibility conformance to WCAG 2.2 AA (the level scripts/a11y scans and the accessibility page promises), for the site, tools and print.
 11. A versioning and errata rule for a live course.
 12. A course-level teacher guide with pacing options, the shorter path among them.
 13. A state alignment document (one worked crosswalk on the first finished course).
@@ -149,17 +155,25 @@ to 2 read-aloud as voices allow, later the Excerpts shelf and Speeches and Docum
 ## Track 4: The site
 
 Detail: docs/SITE.md and docs/SITE-DESIGN.md. Live but not marketed; marketing starts when all curriculum is written
-and tools are beyond 75 percent complete. Course and unit pages are built but hidden until a course is finished.
+and at least 75 percent of the instruments the written days name (data/instruments.csv) are built. Course and unit pages are built but hidden until a course is finished.
 
 - **First course live:** science K to 3, on Cory's word, noindex until all curriculum is written.
 - **Any time:** the www redirect, dark mode, a request page for teachers.
 - **Before launch:** the credits and attribution wording, with one full credits list in one place (later.csv L21;
   Lemay asked for a recommendation across the structure), the Front Office banner and noindex (L70), and whether to
   publish a year-at-a-glance page per grade (L18).
+- **Front Office readability, held** (Lemay, 2026-12-12: "lets hold B and C for a while"). Done the same day: the
+  Front Office splits each unit's "What students learn" cell into labelled parts (how it is checked, materials, not in
+  this unit and so on) at build time, ids as chips, nothing rewritten (front_office.learn_parts). Held:
+  - **B. A plain-language summary per unit:** two or three sentences for parents, teachers and leaders, kept in its
+    own file beside the frames with the hash of the frame cell it came from, so a changed frame flags it for a
+    rewrite. About 1,228 short writes (a Codex lane), each checked to say nothing the frame does not.
+  - **C. A plain and planner switch** on the Front Office unit page: plain shows B (or the sorted parts until B
+    exists), planner the frame's own words for curriculum designers.
 
 ## Track 5: Outreach and funding
 
-Detail: docs/funding/. Funding outreach is active and Cory sends everything. Reach is measured without tracking
+Funding work is kept off the public repository (moved to the owner's PC archive 2026-12-12). Funding outreach is active and the owner sends everything. Reach is measured without tracking
 (server-side request counts, teacher stories by email; never student analytics). Teacher channels and any wide
 announcement wait for marketing to start.
 

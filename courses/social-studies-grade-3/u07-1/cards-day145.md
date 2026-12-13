@@ -22,11 +22,11 @@ Card 2: Boston, 2024. The city's report gives an estimate of 673,822 people. An 
 
 ## Local Record cards (Boston)
 
-Print the two cards below for Boston classes. A class outside Boston uses cards its teacher has read from a solid source, in the same two-or-three-line shape.
+Print the two cards below for Boston classes. A class outside Boston uses cards its teacher has read from a solid source, in the same two-or-three-line shape: one card with a forced move, and one card that does not say the move was forced (it may say the person chose, or not say).
 
 Record Card 1 (Phillis Wheatley). Phillis Wheatley was born in West Africa. She became enslaved as a child. In 1761, John and Susanna Wheatley bought her when she arrived in Boston. She was a person who was forced; she could not choose where to live. Later the Wheatleys freed her. (Teacher line: National Park Service, Phillis Wheatley, U7Q.)
 
-Record Card 2 (Apollos Rivoire). Apollos Rivoire was a French Huguenot, a French Protestant. He emigrated to Boston at thirteen. He worked as a goldsmith and passed his trade and his name, Paul Revere, to his son. (Teacher line: National Park Service, Paul Revere, U7R. The page does not say why he came. Say so; children can tell that the card does not say he was taken by force.)
+Record Card 2 (Apollos Rivoire). Apollos Rivoire was a French Huguenot, a French Protestant. He emigrated to Boston at thirteen. He worked as a goldsmith and passed his trade and his name, Paul Revere, to his son. (Teacher line: National Park Service, Paul Revere, U7R. The page does not say why he came or who decided. Say so: the card shows neither a forced nor a chosen move, and a child who says "it does not say" is right.)
 
 ## Labor History Card (Boston)
 

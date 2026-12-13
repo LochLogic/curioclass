@@ -108,40 +108,40 @@ math-grade-2,s08,,term,total,seeded from m2-arrays-equal-addends words (stage 4 
 math-grade-2,s08,,model,array,built here; seeded from m2-arrays-equal-addends model_out (stage 4 fix 2026-11-24),planned,
 math-grade-2,s08,,term,same-size squares,seeded from m2-partition-rows-columns words (stage 4 fix 2026-11-24),planned,yes
 math-grade-2,s08,,term,partition,seeded from m2-partition-rows-columns words (stage 4 fix 2026-11-24),planned,yes
-math-grade-2,u01-1,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches, then they exchange roles in simultaneous pairs.",planned,
-math-grade-2,u01-1,,routine,Return and repair,review of math-kindergarten u01-1 day 2 [Return and repair]. Give back each paper and retry one move on fresh stock.,planned,
+math-grade-2,u01-1,1,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches, then they exchange roles in simultaneous pairs.; review of math-kindergarten u01-1 day 1 [Partner turns]. One works, one watches, then switch, 45 seconds a turn.",written,
+math-grade-2,u01-1,2,routine,Return and repair,review of math-kindergarten u01-1 day 2 [Return and repair]. Give back each paper and retry one move on fresh stock.; review of math-kindergarten u01-1 day 2 [Return and repair]. Three five-minute rounds by error letter.,written,
 math-grade-2,u01-1,,routine,Choose a fact deck from prior evidence,"review of math-grade-1 u08-1 [Choose a fact deck from prior evidence], planned only. Choose fresh cards using dated evidence or the opening retrieval.",planned,
-math-grade-2,u01-1,,routine,Puppet wrong example beside the right one,"review of math-grade-1 u01-1 [Puppet wrong example beside the right one], planned only. An invented claim follows the correct paper example.",planned,
+math-grade-2,u01-1,1,routine,Puppet wrong example beside the right one,"review of math-grade-1 u01-1 [Puppet wrong example beside the right one], planned only. An invented claim follows the correct paper example.; Taught as new here (grade 1 row planned only): right count shown first, then the puppet's error A count.",written,
 math-grade-2,u01-1,,routine,Pair fact target strip,Deal a prepared pair for one sum or difference within ten. Check the target strip. Exclude reserved facts from all possible draws.,planned,
-math-grade-2,u01-1,,routine,Flip one hidden part,Day 3: turn one missing-part card at a time and say a related fact.,planned,
-math-grade-2,u01-1,,routine,Compare self-chosen routes,Day 4: partners compare two routes for one already-taught fact. Withdraw supplied frames.,planned,
-math-grade-2,u01-1,,routine,Paper roll and move,Day 6 uses paired move cards for sums through 50. Select the cards in advance to keep every reserved fact out of the game.,planned,
-math-grade-2,u01-1,,routine,Five-minute mixed mental facts,"Days 1 onward: both signs within 20, spaced and untimed, with private feedback.",planned,
+math-grade-2,u01-1,2,routine,Flip one hidden part,"Day 3: turn one missing-part card at a time and say a related fact.; Day 2 first run: hide one part of a part card on the frame, draw the part that stays, say the subtraction.",written,
+math-grade-2,u01-1,4,routine,Compare self-chosen routes,Day 4: partners compare two routes for one already-taught fact. Withdraw supplied frames.; Day 4: route strip with the partner column covered until each child writes their own route.,written,
+math-grade-2,u01-1,6,routine,Paper roll and move,"Day 6 uses paired move cards for sums through 50. Select the cards in advance to keep every reserved fact out of the game.; Day 6: paired move and target cards drawn from a cup, target under a folded flap; game strip records start, move and total.",written,
+math-grade-2,u01-1,1,routine,Five-minute mixed mental facts,"Days 1 onward: both signs within 20, spaced and untimed, with private feedback.; Day 1 first run: four spoken facts within 10, private check, no score shared.",written,
 math-grade-2,u01-1,,routine,Keep first paper marks and date actual hearings,"Save the initial response, later cue, retry, support and names heard. Rotate a set of six.",planned,
-math-grade-2,u01-1,,term,part,review of math-kindergarten u05-1 day 87 [part]. One group within the whole.,planned,yes
-math-grade-2,u01-1,,term,total,review of math-kindergarten u02-1 day 19 [total]. How many in the whole group.,planned,yes
-math-grade-2,u01-1,,term,change,"review of math-kindergarten u04-3 day 74 [change]. What joins or leaves a group, shown with pieces and cross-outs.",planned,yes
-math-grade-2,u01-1,,term,equals,review of math-kindergarten u04-4 day 78 [equals]. Is the same quantity as.,planned,yes
-math-grade-2,u01-1,,term,equation,review of math-kindergarten u04-4 day 78 [equation]. Mark equal amounts on both sides.,planned,yes
+math-grade-2,u01-1,2,term,part,review of math-kindergarten u05-1 day 87 [part]. One group within the whole.,written,yes
+math-grade-2,u01-1,1,term,total,review of math-kindergarten u02-1 day 19 [total]. How many in the whole group.,written,yes
+math-grade-2,u01-1,3,term,change,"review of math-kindergarten u04-3 day 74 [change]. What joins or leaves a group, shown with pieces and cross-outs.; review of math-kindergarten u04-3 day 74 [change]. What joins or leaves a group; the square sits on the change.",written,yes
+math-grade-2,u01-1,1,term,equals,review of math-kindergarten u04-4 day 78 [equals]. Is the same quantity as.; review of math-kindergarten u04-4 day 78 [equals]. Read = as is the same amount as.,written,yes
+math-grade-2,u01-1,2,term,equation,review of math-kindergarten u04-4 day 78 [equation]. Mark equal amounts on both sides.; review of math-kindergarten u04-4 day 78 [equation]. Total may be written first: 7 = 5 + 2.,written,yes
 math-grade-2,u01-1,,term,count on,"review of math-grade-1 u01-1 [count on], planned only. Hold the first amount and count the advances on fresh practice stock.",planned,yes
 math-grade-2,u01-1,,term,helpful pair,"review of math-grade-1 u08-1 [helpful pair], planned only. Talk about which two piles combine conveniently.",planned,yes
-math-grade-2,u01-1,,term,related fact,"review of math-grade-1 s03 [related fact], planned only. One sum or difference with the same parts and total.",planned,yes
-math-grade-2,u01-1,,term,make a ten,"review of math-grade-1 s03 [make a ten], planned only. Use enough of one part to bring the other to ten.",planned,yes
-math-grade-2,u01-1,,term,doubles,"review of math-grade-1 s03 [doubles], planned only. Add two equal amounts.",planned,yes
-math-grade-2,u01-1,,term,just know,"review of math-grade-1 s03 [just know], planned only. The answer comes to mind. Record accuracy separately.",planned,yes
-math-grade-2,u01-1,,term,mental strategy,A way to figure out a fact in your head. Distinguish from recall and counting all.,planned,yes
-math-grade-2,u01-1,,term,tens,"review of math-grade-1 u08-3 [tens], planned only. Point to groups of ten in a fresh two-pile example.",planned,yes
-math-grade-2,u01-1,,term,ones,"review of math-grade-1 u08-3 [ones], planned only. Point to pieces left loose beside the tens.",planned,yes
-math-grade-2,u01-1,,notation,Square for a missing quantity,"review of math-grade-1 u08-2 [unknown], planned only. Draw the missing place before filling it on day 3.",planned,
-math-grade-2,u01-1,,model,ten-frame,"review of math-grade-1 u01-1 [ten-frame], planned only. Day 2 tie equal marked places to equations, day 3 use two frames, day 4 withdraw supplied copies.",planned,
-math-grade-2,u01-1,,model,Two-pile tens and ones,"Day 5 combine paper strips and singles, exchange ten singles, draw the grouped result and write the sum.",planned,
-math-grade-2,u01-1,,model,"Start, change and result picture",Day 3 use separate pictures and equations to locate a missing arrival or removal before calculating.,planned,
-math-grade-2,u01-1,,case,Day 1 dot groups and Grade 1 retrieval,"Opening practice only: four and two make six with two extra. Keep the nine prior-skill prompts as retrieval, with each cue read separately.",planned,
-math-grade-2,u01-1,,case,Day 2 five and two on a frame,"Practice: 5 and 2 make 7, removing 5 leaves 2, removing 2 leaves 5. Read the same equality both ways.",planned,
-math-grade-2,u01-1,,case,Day 3 Mika paper seals,"Practice: 10 to 12 after joining, 12 to 10 after taking away. Both changes are 2.",planned,
-math-grade-2,u01-1,,case,Day 4 eight and eight routes,Practice: recall or doubling gives 16.,planned,
-math-grade-2,u01-1,,case,Day 5 piles of 17 and 15,Practice: two tens and twelve ones regroup to 32.,planned,
-math-grade-2,u01-1,,case,Day 6 two missing changes,"Practice: 12 to 16 and 16 to 12, each change four. Separate from the 24 plus 12 game example.",planned,
+math-grade-2,u01-1,2,term,related fact,"review of math-grade-1 s03 [related fact], planned only. One sum or difference with the same parts and total.; Taught as new here (grade 1 row planned only): same parts and total, eight equations from one frame.",written,yes
+math-grade-2,u01-1,4,term,make a ten,"Taught as new here; grade 1 row math-grade-1 s03 [make a ten], planned only. 8 + 2 = 10, then 5 more for 8 + 7.",written,yes
+math-grade-2,u01-1,4,term,doubles,"Taught as new here; grade 1 row math-grade-1 s03 [doubles], planned only. two equal amounts added; 8 + 8 helps 8 + 7.",written,yes
+math-grade-2,u01-1,1,term,just know,"review of math-grade-1 s03 [just know], planned only. The answer comes to mind. Record accuracy separately.; Taught as new here (grade 1 row planned only): the answer comes to mind right away. Accuracy recorded apart from route.",written,yes
+math-grade-2,u01-1,1,term,mental strategy,A way to figure out a fact in your head. Distinguish from recall and counting all.; A way to figure out a fact in your head; contrasted with counting all.,written,yes
+math-grade-2,u01-1,5,term,tens,"Taught as new here; grade 1 row math-grade-1 u08-3 [tens], planned only. a folded ten-cell strip is one ten; two fives make one ten.",written,yes
+math-grade-2,u01-1,5,term,ones,"Taught as new here; grade 1 row math-grade-1 u08-3 [ones], planned only. single pieces not in a ten.",written,yes
+math-grade-2,u01-1,3,notation,Square for a missing quantity,"review of math-grade-1 u08-2 [unknown], planned only. Draw the missing place before filling it on day 3.; Taught as new here (grade 1 row planned only): place the square on the unknown part before calculating.",written,
+math-grade-2,u01-1,2,model,ten-frame,"review of math-grade-1 u01-1 [ten-frame], planned only. Day 2 tie equal marked places to equations, day 3 use two frames, day 4 withdraw supplied copies.; Taught as new here (grade 1 and kindergarten rows planned only): two rows of five boxes, one square each; slide or hide a part.",written,
+math-grade-2,u01-1,5,model,Two-pile tens and ones,"Day 5 combine paper strips and singles, exchange ten singles, draw the grouped result and write the sum.; Day 5: strips and loose squares, then sticks and dots; circle the new ten and write the sum.",written,
+math-grade-2,u01-1,3,model,"Start, change and result picture",Day 3 use separate pictures and equations to locate a missing arrival or removal before calculating.; Day 3: locate a missing arrival or removal on two frames before calculating.,written,
+math-grade-2,u01-1,1,case,Day 1 dot groups and Grade 1 retrieval,"Opening practice only: four and two make six with two extra. Keep the nine prior-skill prompts as retrieval, with each cue read separately.; Hook 4 and 2: 6 altogether, 2 without a partner. Twelve unscored retrieval cues; puppet 5 + 2 said as 6.",written,
+math-grade-2,u01-1,2,case,Day 2 five and two on a frame,"Practice: 5 and 2 make 7, removing 5 leaves 2, removing 2 leaves 5. Read the same equality both ways.; 5 and 2 make 7; removing 5 leaves 2; removing 2 leaves 5; each read both ways.",written,
+math-grade-2,u01-1,3,case,Day 3 Mika paper seals,"Practice: 10 to 12 after joining, 12 to 10 after taking away. Both changes are 2.; 10 to 12 after joining, 12 to 10 after taking away; both changes 2. Puppet error F says 22.",written,
+math-grade-2,u01-1,4,case,Day 4 eight and eight routes,"Practice: recall or doubling gives 16.; 8 + 8 = 16 by recall or double; 8 + 7 = 15 by one less or make a ten; 2 + 2 helps 2 + 3. Route strip 7 + 7, 7 + 6, 8 - 4.",written,
+math-grade-2,u01-1,5,case,Day 5 piles of 17 and 15,"Practice: two tens and twelve ones regroup to 32.; Two tens and twelve ones regroup to 32. Puppet error G draws 17 as 10 and 8. Practice 18 + 14, 25 + 12, 19 + 16, 26 + 15.",written,
+math-grade-2,u01-1,6,case,Day 6 two missing changes,"Practice: 12 to 16 and 16 to 12, each change four. Separate from the 24 plus 12 game example.; Zee: 12 to 16 and 16 to 12, each change 4. Model move card 24 + 12 = 36.",written,
 math-grade-2,u01-1,,case,E1 pictured join and undo,Reserved. Join two single dots to get 2. Cover one part and recover 1 in 2 = 1 + square.,planned,
 math-grade-2,u01-1,,case,E2 two lines from a supplied sum,"Reserved. Given 6 + 0 = 6, put the total on the left and take all six away. The difference is zero.",planned,
 math-grade-2,u01-1,,case,E3 torn label on two records,Reserved. The missing part is 3 in both 19 = 16 + square and 19 - 16 = square.,planned,
@@ -157,10 +157,10 @@ math-grade-2,u01-1,,case,E158 faulty second trade picture,"review of math-grade-
 math-grade-2,u01-1,,case,E159 picture with extra loose ones,"review of math-grade-1 u08-3 [E159 picture with extra loose ones], planned only. Reserve the 63-to-60 picture repair.",planned,
 math-grade-2,u01-1,,case,E160 author clues for an unlabeled picture,"review of math-grade-1 u08-3 [E160 author clues for an unlabeled picture], planned only. Reserve the three racks and five ones for 95.",planned,
 math-grade-2,u01-1,,case,160 fresh response two pictures and 54,"review of math-grade-1 u08-3 [160 fresh response two pictures and 54], planned only. Reserve both the handoff 52/54 response and the recorded 53/54 exchange comparison.",planned,
-math-grade-2,u01-2,,term,category,review of math-kindergarten u02-7 day 41 [category]. A group identified by its given label.,planned,yes
-math-grade-2,u01-2,,term,tally,"review of math-grade-1 u01-3 [tally], planned only. Count marks, one per object or response on fresh stock.",planned,yes
-math-grade-2,u01-2,,term,picture graph,A record of counts with repeated pictures. Here each mark counts one.,planned,yes
-math-grade-2,u01-2,,term,bar graph,A record that shows counts by bar lengths from zero.,planned,yes
+math-grade-2,u01-2,7,term,category,review of math-kindergarten u02-7 day 41 [category]. A group identified by its given label.; review of math-kindergarten u02-7 day 41 [category]. A group under one label; at most four on a tray.,written,yes
+math-grade-2,u01-2,7,term,tally,"review of math-grade-1 u01-3 [tally], planned only. Count marks, one per object or response on fresh stock.; Taught as new here (grade 1 row planned only): one mark for one object; the fifth crosses the four.",written,yes
+math-grade-2,u01-2,8,term,picture graph,A record of counts with repeated pictures. Here each mark counts one.; Taught as new here (grade 1 row planned only): counts shown with one same-size picture for each thing.,written,yes
+math-grade-2,u01-2,9,term,bar graph,A record that shows counts by bar lengths from zero.; Taught as new here (grade 1 row planned only): counts shown by the length of bars from zero.,written,yes
 math-grade-2,u01-2,,term,scale,What each step counts. Here one response per equal cell.,planned,yes
 math-grade-2,u01-2,,term,key,Tells what a graph symbol stands for. The sample mark is outside the plotted count.,planned,yes
 math-grade-2,u01-2,,model,Three-category tally display,"review of math-grade-1 u01-2 [Three-category tally display], planned only. Rebuild from objects on day 7 and extend to four categories.",planned,
@@ -172,7 +172,7 @@ math-grade-2,u01-2,,routine,Bin and tally audit,"Day 7: partners match each obje
 math-grade-2,u01-2,,routine,Trace one category through two graphs,Day 10: use the same count to check a completed picture row against its bar.,planned,
 math-grade-2,u01-2,,routine,Sort graph questions by what they ask,"Day 11 partners sort questions by total, missing part or difference, then pose one of each type and solve a partner's questions.",planned,
 math-grade-2,u01-2,,case,"Day 7 caps, pencils and pads","Practice fallback: 5, 2 and 1 give 8 altogether and three more caps than pencils.",planned,
-math-grade-2,u01-2,,case,"Day 8 erasers, brushes and rulers","Practice picture graph: 4, 5 and 3. Brushes and rulers make 8 and differ by 2.",planned,
+math-grade-2,u01-2,8,case,"Day 8 erasers, brushes and rulers","Practice picture graph: 4, 5 and 3. Brushes and rulers make 8 and differ by 2.; 4, 5 and 3 in a picture graph; brushes and rulers together 8, 2 more brushes. Repairs: 6 and 3 make 9 (G), three boots one box each (C).",written,
 math-grade-2,u01-2,,case,Day 9 two folder rows,Practice. Six red and four blue folders sum to ten and differ by two. A green row has no folders. Cover the four and recover them from the total.,planned,
 math-grade-2,u01-2,,case,Day 9 fixed twelve,Practice: 10 and 2 or 8 and 4. Rejoin for the same whole.,planned,
 math-grade-2,u01-2,,case,Day 10 colored stubs,"Practice. Red 2, blue 0, green 6, yellow 3. Keep all four labels on both graphs. Red and green make 8 together and differ by 4.",planned,
@@ -184,12 +184,12 @@ math-grade-2,u01-2,,case,E9 folded and flat maps,"Reserved: bars 11 and 8, extra
 math-grade-2,u01-2,,case,E10 reordered sign table,"Reserved: cross 7, bend 2, stop 0, arrow 4 in axis order.",planned,
 math-grade-2,u01-2,,case,E11 tread-pattern question and key,"Reserved. Bars show ridged 12, smooth 5 and bumpy 1. Ask a question comparing ridged and smooth. Save it, then answer it. The difference is 7.",planned,
 math-grade-2,u01-3,,term,compare,review of math-kindergarten u04-3 day 76 [compare]. Notice what is alike or different.,planned,yes
-math-grade-2,u01-3,,term,fewer,review of math-kindergarten u02-2 day 21 [fewer]. The other group has members with no partner in this group.,planned,yes
+math-grade-2,u01-3,14,term,fewer,review of math-kindergarten u02-2 day 21 [fewer]. The other group has members with no partner in this group.; review of math-kindergarten u02-2 day 21. Said in its own sentence beside more: Bo has one fewer than Al.,written,yes
 math-grade-2,u01-3,,term,more,"review of math-kindergarten u02-2 day 21 [more]. After complete matching, this group has extras.",planned,yes
-math-grade-2,u01-3,,term,difference,"review of math-grade-1 u02-3 [difference], planned only. Use a fresh bar comparison to show how many are left unmatched.",planned,yes
+math-grade-2,u01-3,12,term,difference,"review of math-grade-1 u02-3 [difference], planned only. Use a fresh bar comparison to show how many are left unmatched.; review of math-grade-2 u01-1 day 1",written,yes
 math-grade-2,u01-3,,term,unknown,"review of math-grade-1 u06-4 [unknown], planned only. Locate the amount to find on a fresh situation picture.",planned,yes
-math-grade-2,u01-3,,term,tape diagram,"review of math-grade-1 u06-4 [tape diagram], planned only. A drawing whose strip lengths stand for amounts.",planned,yes
-math-grade-2,u01-3,,model,Labeled tape diagram,"review of math-grade-1 u06-4 [Labeled tape diagram], planned only. Align and turn the paper bars before withdrawing the graph on day 13. Link to an equation. Withdraw supplied practice tapes day 16.",planned,
+math-grade-2,u01-3,13,term,tape diagram,"review of math-grade-1 u06-4 [tape diagram], planned only. A drawing whose strip lengths stand for amounts.; Taught as new here (grade 1 row planned only): strips whose lengths stand for amounts, drawn from one start.",written,yes
+math-grade-2,u01-3,13,model,Labeled tape diagram,"review of math-grade-1 u06-4 [Labeled tape diagram], planned only. Align and turn the paper bars before withdrawing the graph on day 13. Link to an equation. Withdraw supplied practice tapes day 16.; Taught as new here (grade 1 row planned only). Day 13: trace bars onto strips, turn them together, lift the grid, label both lengths and put the square on the extra; tie to 4 + □ = 13.",written,
 math-grade-2,u01-3,,model,Starting whole with a known change,"Day 15 connects a missing first amount to the given change and ending amount with visible moves, drawings and equations.",planned,
 math-grade-2,u01-3,,routine,Cover one quantity in a labeled model,"review of math-grade-1 u06-4 [Cover one quantity in a labeled model], planned only. Day 14 recover one covered amount at a time.",planned,
 math-grade-2,u01-3,,routine,Name the larger before choosing the operation,Days 14 to 16 label the owners in both language directions and then draw or test an equation.,planned,
@@ -203,7 +203,7 @@ math-grade-2,u01-3,,case,E13 spoken cone and hoop bar report,Reserved: draw stri
 math-grade-2,u01-3,,case,E14 Kit and Paz three tapes,"Reserved: Kit 11, gap 2, Paz's shorter full tape is unknown, key 9.",planned,
 math-grade-2,u01-3,,case,E15 ticket sleeve starting whole,"Reserved. Two tickets leave and 15 remain. A tape labeled start, lost and left shows the starting 17.",planned,
 math-grade-2,u01-3,,case,E16 longer fold strip,"Reserved. Ivo made 12 folds, five fewer than Bea. Name Bea before finding 17. Children can draw their own strips on blank paper.",planned,
-math-grade-2,u01-4,,term,survey,"review of math-grade-1 u01-4 [survey], planned only. Ask one question and count the replies. Re-establish with fresh directions.",planned,yes
+math-grade-2,u01-4,18,term,survey,"review of math-grade-1 u01-4 [survey], planned only. Ask one question and count the replies. Re-establish with fresh directions.; review of math-grade-2 u01-2 day 7",written,yes
 math-grade-2,u01-4,,routine,Counting collections,"review of math-grade-1 u08-2 [Counting collections], planned only. Rehearse with fresh stock. Keep collection evidence apart from the private fact hearing.",planned,
 math-grade-2,u01-4,,routine,Private bare-fact observation for both signs,"review of math-grade-1 u03-3 [Private bare-fact observation for both signs], planned only. Establish the directions. One private hearing per child and record the date actually heard.",planned,
 math-grade-2,u01-4,,routine,Written feedback and one revision in a second color,"review of math-grade-1 u01-4 [Written feedback and one revision in a second color], planned only. File originals, dated feedback and revisions. Use a separate mark for any help.",planned,
@@ -213,7 +213,7 @@ math-grade-2,u01-4,,case,Day 17 sums in familiar games,Practice: 22 plus 16 equa
 math-grade-2,u01-4,,case,E17 grouping bookplates to verify a label,"Reserved: 39 scattered, label claims 40. Circle groups of five or ten and show 39.",planned,
 math-grade-2,u01-4,,case,"E18 spin, slide and stack votes","Reserved. Graph spin 13, slide 2 and stack 1. Save the bars before asking the difference between spin and slide, 11.",planned,
 math-grade-2,u01-4,,case,F private six-fact check,"Reserved: 7+1, 6+6, 9+5, 16-9, 20-8, 12-6. Keys 8, 12, 14, 7, 12, 6. One method, for 9 + 5, and one hearing per child.",planned,
-math-grade-2,u01-4,,investigation,G drawing-mark ballot and two graphs,"Reserved assessment: actual anonymous votes for circles, squares, triangles and stars, two graph forms and three calculations, each with an equation using □ and the value of □. Save the tally as the key for both graphs. Each calculation may use the tally or, if the child's bar graph has an error, that graph. Ties give zero difference.",planned,
+math-grade-2,u01-4,18,investigation,G drawing-mark ballot and two graphs,"Reserved assessment: actual anonymous votes for circles, squares, triangles and stars, two graph forms and three calculations, each with an equation using □ and the value of □. Save the tally as the key for both graphs. Each calculation may use the tally or, if the child's bar graph has an error, that graph. Ties give zero difference.; Day 18: two groups of 15 vote on unsigned slips, tally, then each child makes both graphs and answers G3 to G5 with equations; the group tally is the key.",written,
 math-grade-2,u01-4,,case,G drawing-mark tally and questions,"Reserved assessment case. Match both graphs to the actual circle, square, triangle and star counts. Find circles and triangles together, responses other than circles, and the difference between triangle votes and star votes, each with an equation using □ and the value of □.",planned,
 math-grade-2,u01-4,,case,S1 button tray result,Reserved: 5 plus 4 makes 9.,planned,
 math-grade-2,u01-4,,case,S2 pebble tray change,Reserved: 6 plus the unknown makes 14. Change 8.,planned,
@@ -230,13 +230,13 @@ math-grade-2,u01-4,,case,S12 Maya and Sam snowflakes,Reserved: Maya's 18 is 4 mo
 math-grade-2,u01-4,,case,S13 Lian and Ava tiles,"Reserved: Lian has three more than Ava's 12, so 15.",planned,
 math-grade-2,u01-4,,case,S14 Jo and Ren clips,"Reserved: Jo has six fewer than Ren's 20, so 14.",planned,
 math-grade-2,u01-4,,case,R seven relatives of supplied nine and eight,Reserved: 9 plus 8 makes 17. Record the other seven equations and explain one difference.,planned,
-math-grade-2,u01-1,,term,sum,"review of math-grade-1 u03-1 [sum], planned only. Use the practice dots to show how many there are altogether.",planned,yes
-math-grade-2,u01-1,,term,difference,"review of math-grade-1 u02-3 [difference], planned only. Match the two groups and name the amount left without a partner.",planned,yes
-math-grade-2,u01-1,,term,unknown,"review of math-grade-1 u06-4 [unknown], planned only. Point to the square for the number we need to find.",planned,yes
+math-grade-2,u01-1,1,term,sum,"review of math-grade-1 u03-1 [sum], planned only. Use the practice dots to show how many there are altogether.; Taught as new here (grade 1 row planned only): how many when groups are put together.",written,yes
+math-grade-2,u01-1,1,term,difference,"review of math-grade-1 u02-3 [difference], planned only. Match the two groups and name the amount left without a partner.; Taught as new here (grade 1 row planned only): how many are left without a partner after matching.",written,yes
+math-grade-2,u01-1,1,term,unknown,"review of math-grade-1 u06-4 [unknown], planned only. Point to the square for the number we need to find.; Taught as new here (grade 1 row planned only): the number still to find, drawn as a square.",written,yes
 math-grade-2,u01-1,,model,Two fives fill one ten,review of math-kindergarten u02-3 day 26 [Hand-drawn paired 5-frames as a 10-frame]. Fold the ten strip after five. Reopen it and group a collection both ways on day 5.,planned,
 math-grade-2,u01-1,,case,Day 6 move from 24 by 12,Practice. A prepared move card combines 24 and 12 to make 36.,planned,
 math-grade-2,u01-2,,term,difference,"review of math-grade-1 u02-3 [difference], planned only. Review the grade 2 day 1 word using matched classroom objects, then compare bar lengths.",planned,yes
-math-grade-2,u01-2,,term,survey,"review of math-grade-1 u01-4 [survey], planned only. Model asking one question and counting one reply per child before the closing survey.",planned,yes
+math-grade-2,u01-2,7,term,survey,"review of math-grade-1 u01-4 [survey], planned only. Model asking one question and counting one reply per child before the closing survey.; A question asked of everyone, one unsigned answer each; first run with the sort-first ballot.",written,yes
 math-grade-2,u01-2,,investigation,Day 7 pencil or ruler ballot,Practice. Children vote without names for which object to sort first. Keep the two tallies separate from the four-option closing ballot.,planned,
 math-grade-2,u01-3,,case,Day 12 extra length on bars of ten and nine,Practice. The two bars differ by one. Joining them gives nineteen and answers a different question.,planned,
 math-grade-2,u02-1,,term,sum,"review of math-grade-1 u03-1 [sum], planned only. Review where the arrows come together on day 20.",planned,no
@@ -1221,3 +1221,52 @@ math-grade-2,u09-3,,routine,Return and repair,review of math-kindergarten u01-1 
 math-grade-2,u09-1,,term,equation,"review of math-grade-1 u02-1 [equation]; planned only. On 150, reread equation at its first print in the Exit box. Two quantities name the same amount.",planned,no
 math-grade-2,u09-3,,term,equation,"review of math-grade-1 u02-1 [equation]; planned only. On 157, reread equation at its first print in the Exit box. Two quantities name the same amount.",planned,no
 math-grade-2,u09-3,,case,s09-P160-retry-4 private two-action tag story,"Practice after feedback. Jo starts with 33 tags, adds 19 for 52, then puts 8 away and has 44. The intermediate 52 leaves out the removal. Keep clear of s02-T and the s09-S observation.",planned,
+math-grade-2,u01-1,3,model,ten-frame,review of math-grade-2 u01-1 day 2 [ten-frame]. Two frames for totals within 20.,written,
+math-grade-2,u01-1,4,term,mental strategy,review of math-grade-2 u01-1 day 1 [mental strategy]. Frames withdrawn; routes said and written.,written,yes
+math-grade-2,u01-1,5,term,new ten,Ten loose ones put together into one ten; circled in the drawing.,written,yes
+math-grade-2,u01-1,6,routine,Five-minute mixed mental facts,review of math-grade-2 u01-1 day 1 [Five-minute mixed mental facts]. Two spoken facts each warm-up.,written,
+math-grade-2,u01-1,6,term,tens,review of math-grade-2 u01-1 day 5 [tens]. Move cards through 50.,written,yes
+math-grade-2,u01-2,7,term,sort,review of math-kindergarten u02-7 day 41 [sort]. Put each object in its group.,written,yes
+math-grade-2,u01-2,7,routine,"One tally per object, then audit the tray","Day 7: sorter places, partner tallies, then swap and touch each object against its tally.",written,
+math-grade-2,u01-2,7,case,Day 7 object cards and trays,"Fallback tray caps 5, pencils 2, pad 1: 8 altogether, 3 more caps. Contrasts: 5 and 2 make 7 (G as 6), a clip across two boxes (C).",written,
+math-grade-2,u01-2,8,term,symbol,"The picture used for each thing in a picture graph; one symbol, one object.",written,yes
+math-grade-2,u01-2,8,term,sample,A picture beside the graph that tells what one symbol stands for; not counted in any row.,written,yes
+math-grade-2,u01-2,8,model,Picture graph with equal symbols,"Day 8: one diamond card per object beside real objects, sample kept outside the rows; then children's own rows.",written,
+math-grade-2,u01-2,9,term,cell,One equal box of a bar; one cell is one thing.,written,yes
+math-grade-2,u01-2,9,model,Bar graph with equal cells from zero,"Day 9: paper grid, 0 at the left edge, empty labeled row kept; match cells to find the extras.",written,
+math-grade-2,u01-2,9,case,Day 9 red and blue folders,"6 and 4: together 10, 2 more red. Hidden four with total ten. Split 12 as 10 and 2, 8 and 4, then rejoin.",written,
+math-grade-2,u01-2,10,term,picture graph,review of math-grade-2 u01-2 day 8 [picture graph]. Drawn beside a bar graph of the same counts.,written,yes
+math-grade-2,u01-2,10,term,bar graph,review of math-grade-2 u01-2 day 9 [bar graph]. Same order and labels as the picture rows.,written,yes
+math-grade-2,u01-2,10,routine,Trace one category across two graphs,"Day 10: one partner points in the picture rows, the other finds the same count in the bars.",written,
+math-grade-2,u01-2,10,case,Day 10 pencil stubs,"Red 2, blue 0, green 6, yellow 3 in both graphs; red and green 8 together, 4 more green. Repairs: bar of 5 from 0 (D), bars 7 and 4 differ by 3 (E).",written,
+math-grade-2,u01-2,11,term,total question,A question about how many in two or more categories altogether.,written,yes
+math-grade-2,u01-2,11,term,missing-part question,A question about how many are not one category: the rest of the whole.,written,yes
+math-grade-2,u01-2,11,term,difference question,A question about how many more or fewer one bar has than another.,written,yes
+math-grade-2,u01-2,11,skill,"Pose and solve total, missing-part and difference questions from a bar graph","Day 11: sort printed questions by kind, then partners write and swap one of each kind.",written,
+math-grade-2,u01-2,11,case,Day 11 classroom supplies and sixteen folders,"Paste 10, chalk 3, ink 2: 15 altogether, 5 not paste, 8 more paste than ink. Splits of 16: 13 and 3, 12 and 4, then each child's own.",written,
+math-grade-2,u01-3,12,model,Subtract the matched length to find the extra part of a bar,"Day 12: align bars at 0, shade the cells that match, circle the extra, write 9 - 6 = 3.",written,
+math-grade-2,u01-3,12,term,bar graph,review of math-grade-2 u01-2 day 9,written,no
+math-grade-2,u01-3,12,case,Day 12 paper bands and stars,"Model bars 9 and 6, extra 3. Practice bars 8 and 3, extra 5. Stars 7 and moons 5, extra 2. Repairs: 9 + 6 = 15 (E), bar read from 1 (D).",written,
+math-grade-2,u01-3,13,notation,Square for a missing quantity,review of math-grade-2 u01-1 day 3,written,
+math-grade-2,u01-3,13,case,Day 13 strips and beads,"Model 13 and 4, square 9. Practice red beads 15 and blue beads 7, extra 8; unruled tapes 14 and 7, square 7. Repairs: bars 6 and 5, 4 and 4, 8 and 6.",written,
+math-grade-2,u01-3,14,routine,Cover one label on a tape,"Taught as new here (grade 1 row planned only). Day 14: cover the longer tape, the shorter tape or the extra; name who has more, then find the covered amount from the other two labels.",written,
+math-grade-2,u01-3,14,term,tape diagram,review of math-grade-2 u01-3 day 13,written,no
+math-grade-2,u01-3,14,case,"Day 14 Al and Bo, Lu and Vi","Model Al 10, Bo one fewer, 9, extra 1, in three covered panels. Practice Lu 15, Vi 8, extra 7. Repairs: strips 11 and 7, 14 and 6. Contrasts: K (Bo longer), H (8 from fewer).",written,
+math-grade-2,u01-3,15,model,"Start, change and result picture",review of math-grade-2 u01-1 day 3,written,
+math-grade-2,u01-3,15,skill,Find a hidden start with a sketch and test the equation,"Day 15: square in the start box, take the change back off the end, test the start in the equation.",written,
+math-grade-2,u01-3,15,case,Day 15 Dana's tabs,"Same case as the row below (Rafi 6 and 7 left, start 13); kept by the writer for the lead to merge.",written,
+math-grade-2,u01-3,16,skill,Name the larger owner before choosing an operation in opposite-language comparisons,"Day 16: draw own strips from one start, name who has more, then find or test the amount; a word alone does not choose the operation.",written,
+math-grade-2,u01-3,16,term,fewer,review of math-kindergarten u02-2 day 21,written,no
+math-grade-2,u01-3,16,case,"Day 16 Ria and Gil, statement cards",Same case as the row below (Tam 18 and Rex 11); kept by the writer for the lead to merge.,written,
+math-grade-2,u01-3,15,case,Day 15 Dana's tabs,"Dana adds 2, now 12, start 10; Dana takes 8, 10 stay, start 18. Birds 11 after 4 came, start 7. Practice: Rafi gives 6, 7 left (13); Pia gets 7, now 15 (8); Mo 6 is 3 fewer than Ty (9). Splits of 12: 8 and 4, not 8 and 3.",written,
+math-grade-2,u01-3,16,case,"Day 16 Ria and Gil, statement cards","Ria 10 is 2 more than Gil (8); Gil 8 is 2 fewer than Ria (10). Cards: Nia 13 and Oz 10, Lee 9 and Kai 15, Tam 18 and Rex 11. Repairs: pens 3 taken, 8 stay (11); hops from 15; 9 and 4 against 14.",written,
+math-grade-2,u01-4,17,routine,Circle fives or tens to count a collection,"Taught as new here (grade 1 row planned only). Day 17: circle groups of five or ten, count the singles once, check by grouping another way.",written,
+math-grade-2,u01-4,17,routine,Private facts hearing,"Taught as new here (grade 1 row planned only). Day 17: one child at a side table, six bare facts said one at a time, then one method; accuracy and method logged apart.",written,
+math-grade-2,u01-4,17,term,tens,review of math-grade-2 u01-1 day 5,written,no
+math-grade-2,u01-4,17,routine,Five-minute mixed mental facts,review of math-grade-2 u01-1 day 1,written,
+math-grade-2,u01-4,17,case,Day 17 collections and rehearsal,"Collection record of 33. Fact cards 7 + 7, 13 - 10, 4 + 3, 20 - 13. Sums 22 + 16 and 35 + 13. Ana 9 is 4 fewer than Bex (13); Cy 4 more than Dot 6 (10). Board dots 13 in tens and in fives.",written,
+math-grade-2,u01-4,18,term,tally,review of math-grade-2 u01-2 day 7,written,no
+math-grade-2,u01-4,18,term,picture graph,review of math-grade-2 u01-2 day 8,written,no
+math-grade-2,u01-4,18,term,bar graph,review of math-grade-2 u01-2 day 9,written,no
+math-grade-2,u01-4,18,routine,Private facts hearing,review of math-grade-2 u01-4 day 17,written,
+math-grade-2,u01-4,19,none,Check day for unit 1,"Unit 1 assessment: stories S1 to S14 and related facts R, with F and G returned for revision; nothing new is taught.",written,
