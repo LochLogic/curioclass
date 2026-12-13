@@ -430,6 +430,8 @@ def check_day(d, items, days):
     if not check_day_kind:
         names = [b[1] for b in d['blocks']]
         k = next((i for i, n in enumerate(names) if n.lower().startswith('warm-up')), -1)
+        if k < 0 and names and names[0].lower().startswith('retrieval'):   # a plan may name its warm-up Retrieval
+            k = 0
         if row.get('opens_min'):   # the opening may be one part or several in a row (a respond half, then teaching)
             run, want = 0, int(row['opens_min'])
             for b in d['blocks'][k + 1:]:

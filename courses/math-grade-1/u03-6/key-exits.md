@@ -2,73 +2,83 @@
 piece: story
 course: math-grade-1
 unit: 3.6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.6 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E64
+## E64 (s03-X64)
 
-How would you find 18 take away 9?
+Stem: Which fact helps you find eighteen take away nine? Circle it.
 
-9. Show a suitable method, such as two equal groups of nine in the whole 18.
+Key: 9 + 9 = 18, so 18 − 9 = 9.
 
-Shape: select and justify a strategy on an unworked picture. Practice checks the accuracy of supplied methods.
+Setup: E64. Three fact cards: 9 + 9 = 18, 10 + 8 = 18, 9 + 8 = 17, read aloud.
 
-- **A.** Includes the held 9 in the new steps, giving 10.
+- 10 + 8 = 18, chosen for the shared eighteen (J).
 
-- **H.** Copies 8 from 17 take away 9 after noticing the larger start.
+Shape: Pick the helping fact for a new difference. Sort practice sorts difference cards into ways; no practice prints helping facts to circle, and none uses eighteen.
 
-## E65a
+## E65a (s03-X65a)
 
-How many kites did Rin have up before the bunch arrived?
+Stem: The box is a number of kites. Which kites? Circle the picture.
 
-11 were up before. Three striped and four plain arrived together and made 18 in all. Mark the start with a drawing or the first box. Describe help used.
+Key: The kites under the cloth, there first: 9 kites. Supported and unscored.
 
-Shape: Find the start after identifying which pieces arrived together. Practice fixes supplied labels on acted scenes. Reserve the eighteen-kite display and the two-part arrival.
+Setup: E65a. Invented for practice. Printed □ + 4 = 13 and three pictures: Rin's kites there first, under a cloth; four kites coming; all thirteen kites.
 
-- **A.** Gives 12 by counting 7 itself as a new step up to 18.
+- Circles all thirteen kites (L).
+- Circles the four kites coming (L).
 
-## E65b
+Shape: Point to the story part a box stands for. Related-story practice solves and writes the number; no practice asks children to circle the part, and none uses kites.
 
-Rin had 20 wheels. She put some away. One stayed. How many did she put away?
+## E65b (s03-X65b)
 
-19. Mark nineteen departures or put 19 in the middle box.
+Stem: Which kites does the box stand for? Circle them.
 
-Shape: Find the missing change and show which quantity belongs in its box. Practice fixes a supplied story label.
+Key: The 6 kites blowing away.
 
-- **F.** Writes 1 for the change, using the amount that stayed.
+Setup: E65b. Invented for practice. Two panels: Rin's seventeen kites; then eleven still on the line and six blowing away. Printed 17 − □ = 11.
 
-## E66a
+- Circles the eleven still on the line (F).
 
-18 take away 18. What marks fix this answer?
+Shape: As E65a.
 
-0. Cross off all 18 once and mark the corrected total.
+## E66a (s03-X66a)
 
-Shape: correct a shared answer label with a removal picture. Practice checks one supplied move at a time.
+Stem: Eighteen take away five. Write the number.
 
-- **H.** Keeps 17 by moving just one, as in the one-away fact.
+Key: 13.
 
-## E66b
+Setup: E66a. Printed 18 − 5 = □, with a blank mat; any way.
 
-17 plus 0. How would you fix this label?
+- 14, counting back with eighteen as the first word (A).
 
-17. Add no marks and keep all 17 original dots.
+Shape: Two new bare facts, any way. Mixed cards never hold 18 − 5 or 7 + 7.
 
-Shape: independently repair the same incorrect label using the pictured zero change. Keep shared-answer flaps out of partner rounds.
+## E66b (s03-X66b)
 
-- **H.** Copies 16 from 16 + 0 even after tracing the extra dot in this picture.
+Stem: Seven plus seven. Write the number.
 
-## E67
+Key: 14.
 
-3 + 6 + 7 = □. What story could go with this sum?
+Setup: E66b. Printed 7 + 7 = □, with a blank mat; any way.
 
-One actor joins three groups of 3, 6 and 7 in an invented scene with a total question. The answer is 16. A ten may be marked by pairing 3 and 7.
+- 13, counting on with seven as the first word (A).
 
-Shape: Invent a whole story from a bare equation. Practice matches supplied fragments to groups. S67 starts with a different, fully specified tile story on labeled mats.
+Shape: As E66a.
 
-- **D.** Tells or draws only the first two groups, giving 9.
+## E67 (s03-X67)
 
-- **D.** Pairs 3 and 7 but omits 6, giving 10.
+Stem: Draw a story for three plus six plus seven.
+
+Key: Three groups of 3, 6 and 7 things and one actor, with a word label if the child can. The total, 16, is not required.
+
+Setup: E67. Printed 3 + 6 + 7 = □ and three blank mats. Returned day 69.
+
+- Two groups drawn (D).
+
+Shape: Make a story for a new equation. Day 67 practice matches story fragments to equations; it never invents.
+

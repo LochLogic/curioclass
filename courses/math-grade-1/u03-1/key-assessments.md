@@ -2,369 +2,465 @@
 piece: story
 course: math-grade-1
 unit: 3.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Unit 3 assessment key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## T53a
+Retained work (T53, P54, P55, S63, S64, N65, S67, P67, T67, S67b and the M1 and M3 paper) gets written feedback after its day and one revision in a second color before it is scored; keep both dates. M1 and M3 keep the original oral observation: accurate counting all is strategy evidence, not fluency. M2 (day 57) and C1 and C2 (day 68) are fresh. On day 68 read aloud only the numerical answers of the revision lines; never read C1 or C2 aloud.
 
-How would you draw these squares as one ten?
+# Day 53
 
-One ten-stick labeled ten, representing the same 10 squares.
+## T53a (s03-T53a)
 
-Shape: An unaided exchange drawing for a complete isolated set of ten. Teaching opens an existing strip or trades a full frame within a larger collection. Reserve this isolated input and blank space.
+Stem: Draw these ten squares as one ten-stick, and label it.
 
-- **B.** Draws one stick and labels it one one.
+Key: One stick labeled ten or 10, for the same ten squares.
 
-## T53b
+Setup: T53a, day 53, 3 minutes, on the Ten structure sheet. Ten separate squares printed in a row. Written feedback after day 53; revised day 54; filed day 57.
 
-How would you show 11 as ten and some ones?
+- The stick labeled 1 (B).
 
-One ten and one further one. 10 + 1 = 11.
+Shape: Turn ten printed ones into one drawn ten. Practice bundles real pieces from counted bags; no practice gives ten printed squares to redraw.
 
-Shape: Build a whole representation from a spoken numeral, with no partial model. Reserve the eleven request, blank drawing and equation strip.
+## T53b (s03-T53b)
 
-- **B.** Records 2 because the ten is counted as one one.
+Stem: Draw eleven with a ten-stick and ones. Then fill the box.
 
-## M1a
+Key: One stick and one dot; 1 in the box of 11 = 10 + □.
 
-0 + 2. How many?
+Setup: T53b, day 53, 3 minutes, on the Ten structure sheet. The two asks are read one at a time and scored as one component. Under the drawing, 11 = 10 + □.
 
-2. Record the first independent mental answer and describe any observed method separately from the later paper.
+- 2 for eleven's stick and dot together (B).
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Shape: Draw a spoken teen from nothing. No practice or exit in the unit uses eleven.
 
-- **H.** Keeps 1 from a different plus-zero fact after reading the new two.
+## M1a (s03-M1a)
 
-## M1b
+Stem: Four plus four. How many?
 
-0 + 4. How many?
+Key: 8.
 
-4. Record the first independent mental answer and describe any observed method separately from the later paper.
+Setup: M1, card 1 (4 + 4). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+- A different numeral, 9. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-- **A.** 3 after saying zero as the first of four new counts.
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-## M1c
+## M1b (s03-M1b)
 
-1 + 6. How many?
+Stem: Zero plus five. How many?
 
-7. Record the first independent mental answer and describe any observed method separately from the later paper.
+Key: 5.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Setup: M1, card 2 (0 + 5). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-- **A.** Says 6 after counting the held six as the new count.
+- A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-## M1d
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-3 − 2. How many?
+## M1c (s03-M1c)
 
-1. Record the first independent mental answer and describe any observed method separately from the later paper.
+Stem: Six plus one. How many?
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Key: 7.
 
-- **A.** Gives 2 by including the held two when counting up to three.
+Setup: M1, card 3 (6 + 1). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-## M1e
+- A different numeral, 8. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-5 - 0. How many?
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-5. Record the first independent mental answer and describe any observed method separately from the later paper.
+## M1d (s03-M1d)
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Stem: Nine take away four. How many?
 
-- **H.** 4 after copying 5 - 1 unchanged.
+Key: 5.
 
-## M1f
+Setup: M1, card 4 (9 − 4). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-7 - 7. How many?
+- A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-0. Record the first independent mental answer and describe any observed method separately from the later paper.
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+## M1e (s03-M1e)
 
-- **H.** 1 after copying 7 - 6 unchanged.
+Stem: Five take away zero. How many?
 
-## M3a
+Key: 5.
 
-0 + 3. How many?
+Setup: M1, card 5 (5 − 0). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-3. Record the first independent mental answer and describe any observed method separately from the later paper.
+- A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-- **H.** Says 2, explicitly using a familiar one-fewer fact.
+## M1f (s03-M1f)
 
-## M3b
+Stem: Seven take away seven. How many?
 
-9 + 0. How many?
+Key: 0.
 
-9. Record the first independent mental answer and describe any observed method separately from the later paper.
+Setup: M1, card 6 (7 − 7). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+- A different numeral, 1. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-- **H.** 8 after copying a known zero-addition answer for a start of eight.
+Shape: Six oral facts in one private minute. These six facts appear in no deck, model, retrieval or At home in the unit.
 
-## M3c
+# Day 54
 
-2 + 2. How many?
+## P54 (s03-P54)
 
-4. Record the first independent mental answer and describe any observed method separately from the later paper.
+Stem: Four plus five is nine. How many is five plus four? Write the number.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Key: 9, the same beads.
 
-- **A.** Says 3 after treating the held two as the first of two new counts.
+Setup: P54, day 54, 4 minutes. Two trays: four paper beads then five, with 4 + 5 = 9 printed; below, the same trays swapped, with 5 + 4 = □. Written feedback after day 54; revised day 56; filed day 57.
 
-## M3d
+- 8, saying "five, six, seven, eight" from the held five (A).
 
-10 - 6. How many?
+Shape: Use a known sum to name its swap. No practice prints a swapped pair of trays; no deck card is 4 + 5 or 5 + 4.
 
-4. Record the first independent mental answer and describe any observed method separately from the later paper.
+# Day 55
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+## P55 (s03-P55)
 
-- **H.** 5 after copying 10 - 5 even after seeing one more removed.
+Stem: Add these in the easiest order. How many leaves in all? Write the number.
 
-## M3e
+Key: 13, as (6 + 4) + 3.
 
-6 - 0. How many?
+Setup: P55, day 55, 6 minutes. Three mats: six, three and four paper leaves, and 6 + 3 + 4 = □. Any order that keeps all three groups meets. Written feedback after day 55; revised day 56; filed day 57.
 
-6. Record the first independent mental answer and describe any observed method separately from the later paper.
+- 10, the three left out (D).
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Shape: Choose an order and find a three-group total on one's own. Two-ways practice uses other triples, never 6, 3 and 4 together.
 
-- **H.** 5 after copying 6 - 1 unchanged.
+# Day 57
 
-## M3f
+## M2 (s03-M2)
 
-4 - 4. How many?
+Stem: Nine plus six. Make a ten. How many in all? Write the number.
 
-0. Record the first independent mental answer and describe any observed method separately from the later paper.
+Key: 15: one dot moved into the frame and five left, 9 + 1 + 5 = 10 + 5.
 
-Shape: Answer one private bare fact mentally. After the interview, mark its blank response panel independently.
+Setup: M2, day 57, 6 minutes, the Make-ten slip. A double frame: nine dots in the first frame, six loose dots beside it. Marked after class; returned day 58.
 
-- **H.** 1 after copying 4 - 3 unchanged.
+- 16, one moved and all six still counted (C).
 
-## P54
+Shape: Draw the move and find the total for a new two-addend sum. Day 56 practice never uses 9 + 6; E56 asks only for the part left over.
 
-Why do 15 plus 0 and 0 plus 15 make the same total?
+# Day 63
 
-The same group of 15 and the same empty group swap places. Both totals are 15. Accept arrows linking both mats to their new positions.
+## S63 (s03-S63)
 
-Shape: explain a specified reversal with the original groups, on a dedicated slip. Practice handles three groups on trains.
+Stem: Twelve plus three. Count on from twelve. Write each number you say in a box.
 
-- **H.** Says both totals are 14 because 14 plus zero was 14, even though this card shows a different starting group.
+Key: 13, 14, 15 in the boxes; total 15.
 
-## P55
+Setup: S63, day 63, 6 minutes, the S63 strip: 12 in a held box, then empty boxes. Written feedback after day 63; revised day 64.
 
-6 + 3 + 4. How could you put a ten first?
+- 12, 13, 14; total 14, the held twelve counted as a step (A).
 
-Pair 6 and 4 to make 10 and keep 3, giving 13. Show all three groups.
+Shape: Count on from a held teen on a printed strip. No practice adds three to twelve; count-up practice is subtraction with marks, not a strip of written numbers.
 
-Shape: select an order from a bare three-number expression and record the groups. Model joined trains and supplied quantities.
+# Day 64
 
-- **D.** Pairs 6 and 4 but leaves off 3 and stops at 10.
+## S64a (s03-S64a)
 
-## M2
+Stem: Eight plus eight is sixteen. How many is eight plus seven? Write the number.
 
-8 + 3 + 6. How could a ten help you find the sum?
+Key: 15.
 
-Move 2 of the 3 beside 8. Add 1 and 6 to the ten to get 17. Accept another split that makes ten and keeps all pieces.
+Setup: S64a, day 64, on the S64 slip. Dots for 8 + 8 = 16 printed, then the same picture with one dot fewer and 8 + 7 = □. Written feedback after day 64; revised day 65.
 
-Shape: construct the whole make-ten record, picture and equation, on an unworked slip. Practice traces already completed moves.
+- 16, the known answer copied (H).
 
-- **C.** Moves two from three, then adds the whole three and six to ten, giving 19.
+Shape: Adjust a printed known fact, and count up on a track. Day 64 practice sorts cards and never prints a known fact beside its neighbor; no practice uses 8 + 8, 8 + 7, 17 − 9, 16 − 9 or 11 − 8.
 
-## S63
+## S64b (s03-S64b)
 
-Show how to count on for 12 plus 3.
+Stem: Seventeen take away nine is eight. How many is sixteen take away nine? Write the number.
 
-Hold 12. Mark 13, 14 and 15 as the three new counts. The total is 15.
+Key: 7.
 
-Shape: independently build a forward-count record from a stated addend and three added units. Practice uses loose pieces to count up to a known endpoint for a difference.
+Setup: S64b, day 64. 17 − 9 = 8 pictured, then sixteen dots and 16 − 9 = □.
 
-- **A.** Starts the three new counts at 12 and ends at 14.
+- 8, the known answer copied (H).
 
-## S64a
+Shape: As S64a.
 
-7 + 7 = 14. How does it help with 7 + 6 + 2?
+## S64c (s03-S64c)
 
-15. Starting from 14, remove one from the second group and then include the two new pieces.
+Stem: Eleven take away eight. Count up from eight to eleven. Mark a box for each number you say.
 
-Shape: adjust a supplied addition fact on a reserved picture with one removal and two arrivals. Model other quantities on physical pieces.
+Key: Three marks, for 9, 10 and 11: 3, since 8 + 3 = 11.
 
-- **H.** Copies 14 from the double despite showing both changes.
+Setup: S64c, day 64. A track with 8 in a held box.
 
-## S64b
+- Four marks, eight counted too (A).
 
-13 − 6 = 7. How does it help with 13 − 7?
+Shape: As S64a.
 
-6. With the same start and one more removed, one fewer remains.
+# Day 65
 
-Shape: adjust a supplied subtraction fact on the paired reserved picture. Practice explains an already marked change.
+## N65a (s03-N65a)
 
-- **H.** Copies 7 even after marking the one extra removal.
+Stem: □ + 5 = 12. Write the number that goes in the box.
 
-## S64c
+Key: 7.
 
-How could you count up to find 18 take away 17?
+Setup: N65a, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
 
-Hold 17. Mark 18 as one new count. Link 17 + 1 = 18, so the difference is 1.
+- 17, both numbers added. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-Shape: produce an independent count-up record linked to a related addition. Practice evaluates supplied working.
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-- **A.** Makes two new marks by including the held 17.
+## N65b (s03-N65b)
 
-## N65a
+Stem: 7 + □ = 13. Write the number that goes in the box.
 
-□ + 0 = 13. What number goes in the box?
+Key: 6.
 
-13 in the box. Adding zero leaves the starting amount unchanged.
+Setup: N65b, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
 
-Shape: fill the first addend of a bare equation. Practice acts the story.
+- 20, both numbers added. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-- **H.** Writes 12 by copying the result of a known twelve-plus-zero fact after reading 13.
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-## N65b
+## N65c (s03-N65c)
 
-9 + □ = 10. What number goes in the box?
+Stem: 6 + 8 = □. Write the number that goes in the box.
 
-1 in the box.
+Key: 14.
 
-Shape: fill the second addend without group pictures. Practice moves a supplied story label.
+Setup: N65c, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
 
-- **A.** Writes 2 by including 9 when counting up to 10.
+- 13, a wrong numeral. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-## N65c
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-0 + 11 = □. What number goes in the box?
+## N65d (s03-N65d)
 
-11 in the box.
+Stem: □ − 4 = 9. Write the number that goes in the box.
 
-Shape: determine the sum in a bare equation. Practice traces groups on acted scenes.
+Key: 13.
 
-- **A.** Writes 10 after saying zero as the first of eleven new counts.
+Setup: N65d, day 65, on the Unknown-equation sheet, printed one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
 
-## N65d
+- 5, four taken from nine (I).
 
-□ − 5 = 10. What number goes in the box?
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-15 in the box. Show five departing from a starting group of 15 and leaving 10.
+## N65e (s03-N65e)
 
-Shape: determine a subtraction start and mark it on a blank picture mat. Practice models a start with removal pieces.
+Stem: 16 − □ = 5. Write the number that goes in the box.
 
-- **I.** Writes 5 by subtracting 5 from the result, 10.
+Key: 11.
 
-## N65e
+Setup: N65e, day 65, on the Unknown-equation sheet, printed one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
 
-16 − □ = 0. What number goes in the box?
+- 5, the number already printed. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-16 in the box. Mark all sixteen pieces departing, with zero left.
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-Shape: determine a removal change and mark it on a blank picture mat. Practice revises a supplied label.
+## N65f (s03-N65f)
 
-- **F.** Writes 0 for the amount removed, copying how many pieces stayed.
+Stem: 19 − 6 = □. Write the number that goes in the box.
 
-## N65f
+Key: 13.
 
-20 − 0 = □. What number goes in the box?
+Setup: N65f, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
 
-20 in the box. Nothing is removed.
+- 12, a wrong numeral. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-Shape: determine a difference in a bare equation. Practice compares completed scene equations.
+Shape: Six bare equations, the box in each place. Story practice uses other numbers and always a story; N65's equations appear in no deck.
 
-- **H.** Writes 19 by copying the result of taking one away, even after reading zero.
+# Day 66
 
-## S67
+## M3a (s03-M3a)
 
-Rin joins 2 round, 7 square and 8 triangular tiles. How many tiles does Rin put together?
+Stem: Three plus three. How many?
 
-17. Show the three quantities and an equation with the total as the unknown.
+Key: 6.
 
-Shape: build the whole story and equation on labeled blank mats. Practice works with already supplied story fragments.
+Setup: M3, card 1 (3 + 3). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-- **D.** Gives 15 after leaving out the group of 2.
+- A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-## S67-story
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-What new story could fit these groups?
+## M3b (s03-M3b)
 
-One actor joins 2, 7 and 8 invented objects. A question asks how many altogether. A drawing or dictated story is accepted.
+Stem: Seven plus zero. How many?
 
-Shape: Invent an independent whole story for the given assessment groups, using the dated story page.
+Key: 7.
 
-- **D.** Shows only groups of 2 and 7.
+Setup: M3, card 2 (7 + 0). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-## P67
+- A different numeral, 8. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-How would you regroup all your tiles to make ten first?
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-Join 2 and 8 to make 10. Keep the group of 7 to show a whole of 17.
+## M3c (s03-M3c)
 
-Shape: regroup one's own whole story record and link it to subtraction. Practice traces supplied groupings and avoids these tile layouts.
+Stem: One plus eight. How many?
 
-- **D.** Shows 10 as the whole after leaving the seven off the record.
+Key: 9.
 
-## P67-removal
+Setup: M3, card 3 (1 + 8). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-Rin takes away her 7 square tiles. How would you show what stays?
+- A different numeral, 10. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-Mark 7 square tiles leaving and 10 staying. An equation such as 17 − 7 = 10 or its addition relation can support the marks.
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-Shape: Identify what remains after removing one stated group from the child’s retained story drawing.
+## M3d (s03-M3d)
 
-- **E.** Starts with the seven square tiles and tries to cross out seventeen because they reversed the numbers.
+Stem: Ten take away six. How many?
 
-## T67a
+Key: 4.
 
-How would you draw these buttons as one ten?
+Setup: M3, card 4 (10 − 6). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-Draw one ten-stick for the same 10 buttons. Use a ten label, directed label or a clear link to all 10.
+- A different numeral, 5. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-Shape: rename an untouched set of pictured ones as one ten. Practice supplies a prebuilt strip.
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-- **B.** Draws a stick and labels it one one.
+## M3e (s03-M3e)
 
-## T67b
+Stem: Six take away zero. How many?
 
-How would you show 19 as a ten and ones?
+Key: 6.
 
-One ten and 9 further ones, 19 = 10 + 9.
+Setup: M3, card 5 (6 − 0). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-Shape: build a teen drawing from a spoken numeral in an empty space. Practice reads a supplied teen picture.
+- A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-- **B.** Counts one stick and nine loose ones as 10.
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-## S67b
+## M3f (s03-M3f)
 
-17 take away 11. How would you show the steps?
+Stem: Four take away four. How many?
 
-Partition 11 into ten and one. 17 − 10 − 1 = 6.
+Key: 0.
 
-Shape: generate a teen removal partition and steps without a supplied split. Model tracking pieces in a different case.
+Setup: M3, card 6 (4 − 4). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
-- **G.** Tries to take 11 more after removing ten and runs four short.
+- A different numeral, 1. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
-## C1
+Shape: As M1. These six appear in no deck, retrieval or At home.
 
-7 + 4 + 7. How could you make a ten to find the sum?
+# Day 67
 
-For example, move 3 from 4 to a group of 7, leaving 1. 10 + 1 + 7 = 18. Accept another conserved split that makes ten.
+## S67 (s03-S67)
 
-Shape: independently produce a picture and equation showing a conserved split. Keep this family and the blank slip format out of unit 3 model and practice.
+Stem: How many tiles in all? Draw the groups, then write the number in 5 + 6 + 5 = □.
 
-- **C.** Moves 3 from 4 and still tries to add the whole 4 and the other 7, giving 21.
+Key: 16, with all three groups drawn.
 
-## C2
+Setup: S67, day 67, on the Three-group story sheet: three labeled blank mats. The teacher first says: "Invented for practice: five round tiles, six square tiles and five triangle tiles are put together." Written feedback after day 67; revised day 68.
 
-16 take away 11. How could you reach ten on the way?
+- 11, a five left out (D).
 
-Remove 6 to reach ten, then 5 more. 16 − 6 − 5 = 5.
+Shape: One three-group story drawn from scratch, then regrouped. Story fragments practice matches given strips; no practice holds 5, 6 and 5.
 
-Shape: independently show both stages of a reach-ten removal. Practice uses already tracked moves.
+## S67-story (s03-S67-story)
 
-- **G.** Tries to remove all 11 again after reaching ten, and runs one short.
+Stem: Tell a new story with five, six and five things and a question.
+
+Key: Three groups of 5, 6 and 5 things joined by one actor, and a how-many question.
+
+Setup: S67-story, day 67. The teacher or a neutral scribe writes the child's words on the sheet's story lines. Look-fors (unit plan): all three quantities, the unknown total, a matching question.
+
+- Tells a story with only two groups (D).
+
+Shape: As S67.
+
+## P67 (s03-P67)
+
+Stem: Ring two groups that make ten.
+
+Key: The two fives: (5 + 5) + 6 = 16, nothing lost.
+
+Setup: P67, day 67, on the S67 drawing. Written feedback after day 67; revised day 68.
+
+- Rings a five and the six and says ten (D).
+
+Shape: As S67.
+
+## P67-removal (s03-P67-removal)
+
+Stem: Six square tiles go back in the box. How many tiles are left? Write the number.
+
+Key: 10, since 10 + 6 = 16.
+
+Setup: P67-removal, day 67, on the S67 sheet. If the child gives a reason aloud, the teacher notes it.
+
+- Says "six take away sixteen is ten too" in the spoken reason (E).
+- 9, a wrong numeral. A wrong numeral alone gets a note, never a letter (unit plan field 5).
+
+Shape: As S67.
+
+## T67a (s03-T67a)
+
+Stem: Draw these ten buttons as one ten-stick, and label it.
+
+Key: One stick labeled ten or 10.
+
+Setup: T67a, day 67, 3 minutes, on the Closing ten sheet. Ten printed buttons. Written feedback after day 67; revised day 68.
+
+- The stick labeled 1 (B).
+
+Shape: As T53, new case: no practice draws nineteen from a spoken numeral.
+
+## T67b (s03-T67b)
+
+Stem: Draw nineteen with a ten-stick and ones. Then fill the box.
+
+Key: One stick and nine dots; 9 in the box of 19 = 10 + □.
+
+Setup: T67b, day 67, 3 minutes, on the Closing ten sheet. The two asks are read one at a time and scored as one component. Under the drawing, 19 = 10 + □.
+
+- 10 for the stick and nine dots (B).
+
+Shape: As T53, new case: no practice draws nineteen from a spoken numeral.
+
+## S67b (s03-S67b)
+
+Stem: Eighteen take away eleven. How many are left? Draw to find out, then write the number.
+
+Key: 7, as 18 − 10 − 1.
+
+Setup: S67b, day 67, 4 minutes, the Split removal slip. Any drawing that removes eleven once and leaves 7 meets. Written feedback after day 67; revised day 68.
+
+- Takes ten, then tries to take eleven more and writes 0 (G).
+
+Shape: Split a two-digit removal at its ten. Day 65 models 19 − 12 and practice never removes eleven from eighteen.
+
+# Day 68
+
+## C1 (s03-C1)
+
+Stem: Eight plus five. Make a ten. How many in all? Write the number.
+
+Key: 13: two dots moved, three stayed, 8 + 2 + 3 = 10 + 3.
+
+Setup: C1, day 68, 5 minutes, the Make-ten closing slip. A double frame: eight dots in the first frame, five loose. Collected before the numerical check.
+
+- 15, two moved and all five still counted (C).
+
+Shape: Closing make-ten and down-to-ten slips on new pairs; no deck in the unit holds 8 + 5 or 14 − 6.
+
+## C2 (s03-C2)
+
+Stem: Fourteen take away six. Go down to ten first. How many are left? Write the number.
+
+Key: 8, as 14 − 4 − 2.
+
+Setup: C2, day 68, 5 minutes, the Reach-ten closing slip. A ten-strip and four dots; 14 − 6 = □.
+
+- 4, four taken and then six more (G).
+
+Shape: As C1.
+

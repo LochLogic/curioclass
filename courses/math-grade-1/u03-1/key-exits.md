@@ -2,81 +2,99 @@
 piece: story
 course: math-grade-1
 unit: 3.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.1 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E40a
+## E40a (s03-X40a)
 
-0 + 7. Which pocket fits this fact?
+Stem: 0 + 9. Do you know it, or will you practice it? Mark one pocket.
 
-Either pocket. Arithmetic is optional. Teacher total: 7.
+Key: Either pocket; the choice is the child's own. Teacher value only: 9.
 
-Shape: Mark a private confidence choice for a held fact, without solving for a mark. Practice sorts by fact pattern.
+Setup: E40a. Half slip. Read the card, then the stem. The teacher reads the choice beside the child's own fact-round tallies. No error letter: no pocket is wrong.
 
-## E40b
+Shape: Four private know-or-practice choices on new facts, two operations. Fact rounds use the day 40 deck and tally quick facts; no deck card, model or poster shows 0 + 9, 7 + 1, 2 + 6 or 10 − 3, and no practice uses pocket pictures.
 
-8 - 0. Which pocket fits this fact?
+## E40b (s03-X40b)
 
-Either pocket. Arithmetic is optional. Teacher total: 8.
+Stem: 7 + 1. Do you know it, or will you practice it? Mark one pocket.
 
-Shape: Mark a private confidence choice for a held fact, without solving for a mark. Practice sorts by fact pattern.
+Key: Either pocket; the choice is the child's own. Teacher value only: 8.
 
-## E40c
+Setup: E40b. Half slip. Read the card, then the stem. The teacher reads the choice beside the child's own fact-round tallies. No error letter: no pocket is wrong.
 
-9 - 9. Which pocket fits this fact?
+Shape: Four private know-or-practice choices on new facts, two operations. Fact rounds use the day 40 deck and tally quick facts; no deck card, model or poster shows 0 + 9, 7 + 1, 2 + 6 or 10 − 3, and no practice uses pocket pictures.
 
-Either pocket. Arithmetic is optional. Teacher total: 0.
+## E40c (s03-X40c)
 
-Shape: Mark a private confidence choice for a held fact, without solving for a mark. Practice sorts by fact pattern.
+Stem: 2 + 6. Do you know it, or will you practice it? Mark one pocket.
 
-## E40d
+Key: Either pocket; the choice is the child's own. Teacher value only: 8.
 
-0 + 0. Which pocket fits this fact?
+Setup: E40c. Exit box on the student page, after the half slip. Read the card, then the stem. The teacher reads the choice beside the child's own fact-round tallies. No error letter: no pocket is wrong.
 
-Either pocket. Arithmetic is optional. Teacher total: 0.
+Shape: Four private know-or-practice choices on new facts, two operations. Fact rounds use the day 40 deck and tally quick facts; no deck card, model or poster shows 0 + 9, 7 + 1, 2 + 6 or 10 − 3, and no practice uses pocket pictures.
 
-Shape: Mark a private confidence choice for a held fact, without solving for a mark. Practice sorts by fact pattern.
+## E40d (s03-X40d)
 
-## E41
+Stem: 10 − 3. Do you know it, or will you practice it? Mark one pocket.
 
-Why does counting on from the big packet work both ways?
+Key: Either pocket; the choice is the child's own. Teacher value only: 7.
 
-The same larger packet stays counted in both orders. Match both packets and mark one step for each of the two new counters.
+Setup: E40d. Exit box on the student page, after the half slip. Read the card, then the stem. The teacher reads the choice beside the child's own fact-round tallies. No error letter: no pocket is wrong.
 
-Shape: Explain a swap even though the larger count is hidden. Practice swaps groups with known counts. Keep both packet pictures out of practice.
+Shape: Four private know-or-practice choices on new facts, two operations. Fact rounds use the day 40 deck and tally quick facts; no deck card, model or poster shows 0 + 9, 7 + 1, 2 + 6 or 10 − 3, and no practice uses pocket pictures.
 
-- **A.** Taps the big packet for the first step and marks only one striped counter.
+## E41 (s03-X41)
 
-## E42
+Stem: Mo says both trays have the same number of shells. Draw lines to show why.
 
-Which card shows just as many buttons as this picture?
+Key: A line joins the two groups of seven and a line joins the two groups of two: the same shells, 9 on each tray.
 
-The middle card. Match the closed bag to itself and the three loose buttons individually.
+Setup: E41. Invented for practice. Top tray: two shells, then seven shells. Bottom tray: the same seven shells, then the same two shells. Any lines that pair each group with its match on the other tray meet; a written 9 is not needed.
 
-Shape: Match two expressions for a collection whose bag count stays hidden. Practice builds known amounts from pieces.
+- Writes 9 for one tray and 8 for the other, after saying "seven, eight" from the held seven (A).
 
-- **A.** Chooses the two-button card after counting the bag as the first new step.
+Shape: Show why a swap keeps the total by matching the same groups across two pictures. Partner rounds swap order with counters and count on; no practice prints two trays of one collection, and no deck card is 2 + 7 or 7 + 2.
 
-## E43
+## E42 (s03-X42)
 
-One arrow moves a dot to the other pocket. One arrow moves a dot onto the floor. Which move changes how many dots are in the pockets?
+Stem: Which card has just as many dots as this frame? Circle it.
 
-Mark only the arrow to the floor. A move from one pocket to the other keeps the same total.
+Key: The card 5 + 2: 7, like the frame.
 
-Shape: Compare two moves with the starting counts hidden. Practice changes a known pair on a frame. Reserve the pocket picture and both arrows.
+Setup: E42. The frame shows four gray dots and three white dots. The teacher reads the three cards aloud: five plus two, four plus one, three plus six.
 
-- **H.** Marks neither arrow and says the total stays the same even after seeing one fall out.
+- Circles 4 + 1, which shares the four with the frame (J).
+- Circles 3 + 6, which shares the three with the frame (J).
 
-## E44
+Shape: Recognize an unlike-looking expression of equal value from three cards. Practice builds one quantity two ways and writes both; no practice gives cards to circle against a frame, and no build uses seven.
 
-How does the adding picture show how many clips stay?
+## E43 (s03-X43)
 
-4 clips. The sleeve and 4 new clips filled the tray. Removing the same sleeve leaves exactly those 4 new clips.
+Stem: Eight and two make ten. How many make eight and three? Write the number.
 
-Shape: Use the addition to undo a removal without knowing how many are inside the sleeve. Practice starts with a known total and rebuilds a visible whole. The tray holds at most ten clips.
+Key: 11, one more than ten.
 
-- **A.** Marks 5, tapping the held sleeve and then the four new clips as steps.
+Setup: E43. A full ten-frame: eight gray dots and two white dots.
+
+- 10, the known total copied (H).
+
+Shape: Produce a nearby sum from one pictured partner of ten. Near-ten rounds use other partners, never eight and two or eight and three, and no round starts from a printed full frame.
+
+## E44 (s03-X44)
+
+Stem: Seven take away three. Use the plus fact. Write the number in the box.
+
+Key: 4 in both boxes: 7 − 3 = 4 and 3 + 4 = 7.
+
+Setup: E44. Printed 7 − 3 = □ above 3 + □ = 7, with no picture. A 4 in either box with the other blank is shown with help.
+
+- 7 in the box, the whole put where the missing part goes (F).
+
+Shape: Find a new difference through its addition fact. Card rounds turn the day 44 deck into addition; no card is 7 − 3 or 3 + 4, and practice does not print the two equations stacked.
+

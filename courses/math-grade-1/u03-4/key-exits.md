@@ -2,45 +2,59 @@
 piece: story
 course: math-grade-1
 unit: 3.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.4 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E54
+## E54a (s03-X54a)
 
-What sum finds all Rin's leaves using a pair that makes ten?
+Stem: Rin wants a ten first. Which two mats make ten? Circle them.
 
-Pair 8 and 2 first and retain 3: (8 + 2) + 3 = 13. Accept the two addends in either order.
+Key: The eight and the two: 8 + 2 = 10.
 
-Shape: read separate mats and create a total equation with a helpful pair from scratch. Practice joins trains physically and repairs a supplied group label.
+Setup: E54a. Invented for practice. Three mats: Rin's eight, three and two paper leaves.
 
-- **D.** Stops at 10 after omitting 3.
+- Circles eight and three, the first two mats (M).
 
-- **D.** Gives 11 after omitting 2.
+Shape: Find the ten pair in a printed three-mat story. Train practice snaps cubes or paper trains; no practice prints three mats to circle, and no triple holds 8, 3 and 2.
 
-## E55
+## E54b (s03-X54b)
 
-How would you move these stars to make ten and keep them all?
+Stem: How many leaves in all? Write the number.
 
-Put 4 and 6 in the large space and 5 in the other. All 15 stars remain.
+Key: 13.
 
-Shape: produce a conserving rearrangement from a before picture and show the useful order. Practice matches each movable bundle across two supplied arrangements.
+Setup: E54b. The same picture, with 8 + 3 + 2 = □.
 
-- **D.** Shows only 10 after omitting five.
+- 10, the three left out (D).
 
-- **D.** Shows only 11 after omitting four.
+Shape: Total a printed three-group story. As E54a.
 
-## E56
+## E55 (s03-X55)
 
-How could Rin split the loose dots to fill both trays?
+Stem: Draw the stars again. Put two mats that make ten in the big box. Put the other mat in the small box.
 
-4 to the six-dot tray and 2 to the eight-dot tray. Both trays reach 10 and all 6 loose dots are used once.
+Key: Four and six stars in the big box, five in the small box; all 15 drawn.
 
-Shape: Infer one split from the number of spaces left in each tray. Practice traces one completed transfer. Reserve both unfinished trays and the loose group.
+Setup: E55. Three mats of four, five and six stars; below, a big box and a small box. Marks or dots for stars meet.
 
-- **C.** Marks 6 for the first tray and 2 for the second, reusing the two already assigned to the second.
+- Draws only the ten (D).
+- Puts four and five in the big box (M).
 
-- **C.** Marks 4 for the first tray and 6 for the second, reusing the four already assigned to the first.
+Shape: Regroup a new triple by drawing. Practice adds triples two ways with pieces; no practice draws into a two-box mat, and no triple holds 4, 5 and 6.
+
+## E56 (s03-X56)
+
+Stem: Nine plus seven is ten plus what? Write the number.
+
+Key: 6: one dot fills the ten and six stay.
+
+Setup: E56. A double frame: nine dots in the first frame, seven loose dots. Printed 9 + 7 = 10 + □. Returned day 58.
+
+- 7, the moved dot still counted with the seven (C).
+
+Shape: Name the part left after a split. Split practice uses 8 + 3, 6 + 5, 9 + 8 and 2 + 9; no practice uses 9 + 7 or prints 10 + □.
+

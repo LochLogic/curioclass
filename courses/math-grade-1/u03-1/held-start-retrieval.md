@@ -2,26 +2,16 @@
 piece: blank
 course: math-grade-1
 unit: 3.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Cover five real or drawn dots. Reset before adding two. Read the prompts separately and route a missed new count to day 42 with different groups.
+teacher_note: Day 41 Retrieval (R41). Show five dots, then cover them with the card. Add one dot, read R41a; add a second dot, read R41b; R41c is heard at the side table.
 ---
-# Held-start retrieval cards
+# Held-start retrieval card
 
-<p style="font-size:18pt;margin:4px 0">What is the total after one more joins the covered 5?</p>
+<table style="border-collapse:collapse;font-size:22pt;display:inline-table;margin:4px"><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td></tr><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr></table>
 
-| &nbsp; | &nbsp; |
-| :---: | :---: |
-| ▧ 5 | ● |
-
-<p style="font-size:18pt;margin:4px 0">What is the total after two more join the covered 5?</p>
-
-| &nbsp; | &nbsp; |
-| :---: | :---: |
-| ▧ 5 | ● ● |
-
-<p style="font-size:18pt;margin:4px 0">Which numbers name just the two new dots?</p>
-
-| &nbsp; | &nbsp; | &nbsp; |
-| :---: | :---: | :---: |
-| ▧ 5 | ● ___ | ● ___ |
+<p style="font-size:18pt;margin:4px 0">Cover card: <span style="display:inline-block;width:6em;height:2.4em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:18pt;margin:4px 0">1. One more. How many?</p>
+<p style="font-size:18pt;margin:4px 0"><span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:18pt;margin:4px 0">2. Two more. How many?</p>
+<p style="font-size:18pt;margin:4px 0"><span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>

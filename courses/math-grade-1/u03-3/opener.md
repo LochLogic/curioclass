@@ -2,21 +2,27 @@
 piece: opener
 course: math-grade-1
 unit: 3.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
-# Change the ones and keep the ten
+# A teen keeps its ten
 
 ## The mathematics
 
-In these teen additions and removals, a complete ten keeps its value. Track singles coming or going separately and show the corresponding change in the expression. In take away pictures, the change is the amount leaving. The result is the group that stays.
+In 14 + 3 the ones work is 4 + 3, a fact within ten, and the ten rides along: that is why facts within ten carry teen work. Taking ones away from a teen leaves the ten as it was (days 50 and 51). In a take-from story with the change unknown the answer is the group that left, never the group that stays (day 52). No problem here crosses ten.
 
-## In class
+## Why this model
 
-During Counting observation, half the class a day, place the private cards out of the other children’s view. Allow about thirty seconds for six brief responses, fifteen for a strategy note and fifteen to record and switch. The original oral record and the independent blank paper panels have separate dates.
+The double ten-frame with a folded strip on the first frame shows one closed ten and loose ones: counters arrive or leave the second frame while the strip stays folded. The take away label from unit 2 marks the leaving group.
 
-## First repairs and supplies
+## Errors in plain words
 
-Open the ten-strip for B. Trace new counts for A, the leaving group for F, each removal once for G and the changed part for H. Use adult-cut patterned squares, folded ten strips and blank practice mats. Draw the models if the kit is unavailable.
+A: counts the held teen again ("fourteen, fifteen, sixteen" for 14 + 3). B: counts the stick as one. F: gives the group that stayed as the change.
 
-Read the prompts aloud and offer large dark pictures or a neutral scribe. Hear one rotating group of six in Synthesis or Close. Six 45-second turns leave 30 seconds to switch. Children may pass and respond privately later. Use shown, shown with help, and not yet seen. Adult-cut large pieces stay on trays and are collected after practice. Offer individual drawings whenever the printer or a shared device is unavailable. Open each reserved check only in its named part.
+## Checks in this section
+
+T53 (day 53, six minutes): ten printed squares drawn as one ten-stick, then eleven drawn as a ten and one. M1 (days 53 and 54): six spoken facts in one private minute at a side table, no objects and no paper during the turn; roster 1 to 15 on day 53 during Teen rounds, 16 to 30 on day 54. Record accurate or not and just knows, quick mental strategy or counts all. The minute is the teacher's budget, never a limit shown to children. After the turn the child marks the folded paper panel. Keep the M1 cards sealed: the six facts appear in no deck, retrieval or At home.
+
+## Supplies
+
+Double ten-frame and strips from section 3.2, Take-from story cards, Take-from story record, Day 53 teen deck, Ten structure sheet, M1 private fact cards, M1 paper panels, Mental facts record. A room with nothing: drawn frames, a folded paper strip, pencil dots crossed out to take away.

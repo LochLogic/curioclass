@@ -92,84 +92,83 @@ s02-N35f,3 in the starting box,6-3,3,F,Subtracts the removed amount from the res
 s02-Oa,12 is the difference,12,12,E,Names the larger group.
 s02-Oa,20 missing,12+8,20,D,Adds the whole and known part.
 s02-Ob,It means the answer comes next,,,A,Interprets equals as an instruction with one fixed direction.
-s03-X41,Taps the big packet for the first step and marks only one striped counter.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X42,Chooses the two-button card after counting the bag as the first new step.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X43,Marks neither arrow and says the total stays the same even after seeing one fall out.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X44,"Marks 5, tapping the held sleeve and then the four new clips as steps.",,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X45,Writes 5 and explicitly carries over the original amount from the seal story.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X46a,Keeps 4 from the double four after marking one fewer in each group.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X46b,"Crosses out one of the five first and then crosses out four more, leaving zero.",,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X47,Labels the drawing 8 after counting the closed ten as one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X48,Labels the pocket 10 after calling the strip one bead and counting just 3 visible.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X49a,Writes 1 because there is one closed stick.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X49b,Adds 5 by counting 3 itself as a new step up to 7.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X50,Writes 8 after treating the ten as one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X50,Writes 16 after starting the four new counts with 13.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X51,Writes 2 from counting the stick as one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X51,Writes 10 after treating one cross as an extra first removal and removing six more.,,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X52a,Marks 4 after treating the ten flags in the band as one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X52b,Marks the flags still on the second tray as the flags Rin took.,,,F,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X53,Draws 13 loose ones because the stamped ten is treated as one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X53,Draws 3 more by copying the result for one removed.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X54,Stops at 10 after omitting 3.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X54,Gives 11 after omitting 2.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X55,Shows only 10 after omitting five.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X55,Shows only 11 after omitting four.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X56,"Marks 6 for the first tray and 2 for the second, reusing the two already assigned to the second.",,,C,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X56,"Marks 4 for the first tray and 6 for the second, reusing the four already assigned to the first.",,,C,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X58,"Moves 4 but still adds all 5 dotted and both striped buttons to 10, giving 17.",,,C,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X59,"Uses the pre-slide 8 and 2, then stops at 10 and omits the 6.",,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X59,Pairs the two sevens and gives 14 without the two.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X60,Stops at 10 after omitting 2.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X60,"Uses only 2 and 6, omitting 4.",,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X61,Writes 10 in Already gone by copying the number of dots still on the mat.,,,F,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X61-left,Tries to take all 19 again from the ten on the mat and runs out.,,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X62,"Takes off 4 and then a fresh 7, leaving 3.",,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X63,Makes 2 new steps by counting 16 itself.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X64,"Includes the held 9 in the new steps, giving 10.",,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X64,Copies 8 from 17 take away 9 after noticing the larger start.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X65a,Gives 12 by counting 7 itself as a new step up to 18.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X65b,"Writes 1 for the change, using the amount that stayed.",,,F,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X66a,"Keeps 17 by moving just one, as in the one-away fact.",,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X66b,Copies 16 from 16 + 0 even after tracing the extra dot in this picture.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X67,"Tells or draws only the first two groups, giving 9.",,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-X67,"Pairs 3 and 7 but omits 6, giving 10.",,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-T53a,Draws one stick and labels it one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-T53b,Records 2 because the ten is counted as one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1c,Says 6 after counting the held six as the new count.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1e,4 after copying 5 - 1 unchanged.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1f,1 after copying 7 - 6 unchanged.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3a,"Says 2, explicitly using a familiar one-fewer fact.",,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3c,Says 3 after treating the held two as the first of two new counts.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3d,5 after copying 10 - 5 even after seeing one more removed.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3e,5 after copying 6 - 1 unchanged.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3f,1 after copying 4 - 3 unchanged.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-P54,"Says both totals are 14 because 14 plus zero was 14, even though this card shows a different starting group.",,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-P55,Pairs 6 and 4 but leaves off 3 and stops at 10.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M2,"Moves two from three, then adds the whole three and six to ten, giving 19.",,,C,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S63,Starts the three new counts at 12 and ends at 14.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S64a,Copies 14 from the double despite showing both changes.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S64b,Copies 7 even after marking the one extra removal.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S64c,Makes two new marks by including the held 17.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65a,Writes 12 by copying the result of a known twelve-plus-zero fact after reading 13.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65b,Writes 2 by including 9 when counting up to 10.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65c,Writes 10 after saying zero as the first of eleven new counts.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65e,"Writes 0 for the amount removed, copying how many pieces stayed.",,,F,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65f,"Writes 19 by copying the result of taking one away, even after reading zero.",,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-T67a,Draws a stick and labels it one one.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-T67b,Counts one stick and nine loose ones as 10.,,,B,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S67b,Tries to take 11 more after removing ten and runs four short.,,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-C1,"Moves 3 from 4 and still tries to add the whole 4 and the other 7, giving 21.",,,C,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-C2,"Tries to remove all 11 again after reaching ten, and runs one short.",,,G,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1a,Keeps 1 from a different plus-zero fact after reading the new two.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1b,3 after saying zero as the first of four new counts.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M3b,8 after copying a known zero-addition answer for a start of eight.,,,H,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-N65d,"Writes 5 by subtracting 5 from the result, 10.",,,I,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S67,Gives 15 after leaving out the group of 2.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-S67-story,Shows only groups of 2 and 7.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-P67,Shows 10 as the whole after leaving the seven off the record.,,,D,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-P67-removal,Starts with the seven square tiles and tries to cross out seventeen because they reversed the numbers.,,,E,Use this letter only when the work or child’s explanation shows the stated reasoning.
-s03-M1d,Gives 2 by including the held two when counting up to three.,,,A,Use this letter only when the work or child’s explanation shows the stated reasoning.
+s03-X41,"Writes 9 for one tray and 8 for the other, after saying ""seven, eight"" from the held seven",7+2-1,8,A,Use the letter only when the marks or words show this reasoning.
+s03-X42,"Circles 4 + 1, which shares the four with the frame",4+1,5,J,Use the letter only when the marks or words show this reasoning.
+s03-X42,"Circles 3 + 6, which shares the three with the frame",3+6,9,J,Use the letter only when the marks or words show this reasoning.
+s03-X43,"10, the known total copied",8+2,10,H,Use the letter only when the marks or words show this reasoning.
+s03-X44,"7 in the box, the whole put where the missing part goes",7,7,F,Use the letter only when the marks or words show this reasoning.
+s03-X45,"18, adding both numbers",10+8,18,K,Use the letter only when the marks or words show this reasoning.
+s03-X46a,"7, saying ""five, six, seven"" from the held five",5+3-1,7,A,Use the letter only when the marks or words show this reasoning.
+s03-X47,"7, the ring counted as one with the six",1+6,7,B,Use the letter only when the marks or words show this reasoning.
+s03-X48,"13, the whole put for the hidden part",13,13,F,Use the letter only when the marks or words show this reasoning.
+s03-X48,"12, the stick counted as one",13-1,12,B,Use the letter only when the marks or words show this reasoning.
+s03-X49,"1, the stick counted as one",1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-X49,"17, the whole written in the box",17,17,F,Use the letter only when the marks or words show this reasoning.
+s03-X50,"14, saying ""thirteen, fourteen""",13+2-1,14,A,Use the letter only when the marks or words show this reasoning.
+s03-X50,"6, the stick counted as one",1+3+2,6,B,Use the letter only when the marks or words show this reasoning.
+s03-X51,"3, the stick counted as one with the two dots left",1+8-6,3,B,Use the letter only when the marks or words show this reasoning.
+s03-X52a,"4, the string counted as one shell",1+7-4,4,B,Use the letter only when the marks or words show this reasoning.
+s03-X52b,"10, the shells that stayed",10,10,F,Use the letter only when the marks or words show this reasoning.
+s03-X53,"15, saying ""twelve, thirteen, fourteen, fifteen""",12+4-1,15,A,Use the letter only when the marks or words show this reasoning.
+s03-X53,"7, one for the ten plus two plus four",1+2+4,7,B,Use the letter only when the marks or words show this reasoning.
+s03-T53a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-T53b,2 for eleven's stick and dot together,1+1,2,B,Use the letter only when the marks or words show this reasoning.
+s03-M1a,"A different numeral, 9",4+4+1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M1b,"A different numeral, 6",0+5+1,6,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M1c,"A different numeral, 8",6+1+1,8,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M1d,"A different numeral, 6",9-4+1,6,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M1e,"A different numeral, 6",5-0+1,6,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M1f,"A different numeral, 1",7-7+1,1,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-P54,"8, saying ""five, six, seven, eight"" from the held five",5+4-1,8,A,Use the letter only when the marks or words show this reasoning.
+s03-P55,"10, the three left out",6+4,10,D,Use the letter only when the marks or words show this reasoning.
+s03-M2,"16, one moved and all six still counted",10+6,16,C,Use the letter only when the marks or words show this reasoning.
+s03-X54a,"Circles eight and three, the first two mats",8+3,11,M,Use the letter only when the marks or words show this reasoning.
+s03-X54b,"10, the three left out",8+2,10,D,Use the letter only when the marks or words show this reasoning.
+s03-X55,Draws only the ten,4+6,10,D,Use the letter only when the marks or words show this reasoning.
+s03-X55,Puts four and five in the big box,4+5,9,M,Use the letter only when the marks or words show this reasoning.
+s03-X56,"7, the moved dot still counted with the seven",7,7,C,Use the letter only when the marks or words show this reasoning.
+s03-S63,"12, 13, 14; total 14, the held twelve counted as a step",12+3-1,14,A,Use the letter only when the marks or words show this reasoning.
+s03-X58,"The third card, 14: the moved two counted again",8+2+4,14,C,Use the letter only when the marks or words show this reasoning.
+s03-X59,"(8 + 6) + 2, the first two mats",8+6,14,M,Use the letter only when the marks or words show this reasoning.
+s03-X59,A box left empty,,,D,Use the letter only when the marks or words show this reasoning.
+s03-X60,"10, the two left out",4+6,10,D,Use the letter only when the marks or words show this reasoning.
+s03-X61a,"The three loose dots, then five marks of the ten",13-3-5,5,G,Use the letter only when the marks or words show this reasoning.
+s03-X61b,"5, five taken again from ten",10-5,5,G,Use the letter only when the marks or words show this reasoning.
+s03-X62,"3, four taken to reach ten and then seven more",14-4-7,3,G,Use the letter only when the marks or words show this reasoning.
+s03-X63a,"1, two taken and then nine more",12-2-9,1,G,Use the letter only when the marks or words show this reasoning.
+s03-X63b,"Four marks, nine counted too",12-9+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-S64a,"16, the known answer copied",8+8,16,H,Use the letter only when the marks or words show this reasoning.
+s03-S64b,"8, the known answer copied",17-9,8,H,Use the letter only when the marks or words show this reasoning.
+s03-S64c,"Four marks, eight counted too",11-8+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-N65a,"17, both numbers added",12+5,17,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-N65b,"20, both numbers added",7+13,20,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-N65c,"13, a wrong numeral",6+8-1,13,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-N65d,"5, four taken from nine",9-4,5,I,Use the letter only when the marks or words show this reasoning.
+s03-N65e,"5, the number already printed",5,5,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-N65f,"12, a wrong numeral",19-6-1,12,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3a,"A different numeral, 7",3+3+1,7,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3b,"A different numeral, 8",7+0+1,8,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3c,"A different numeral, 10",1+8+1,10,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3d,"A different numeral, 5",10-6+1,5,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3e,"A different numeral, 7",6-0+1,7,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-M3f,"A different numeral, 1",4-4+1,1,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-S67,"11, a five left out",5+6,11,D,Use the letter only when the marks or words show this reasoning.
+s03-S67-story,Tells a story with only two groups,,,D,Use the letter only when the marks or words show this reasoning.
+s03-P67,Rings a five and the six and says ten,5+6,11,D,Use the letter only when the marks or words show this reasoning.
+s03-P67-removal,"Says ""six take away sixteen is ten too"" in the spoken reason",,,E,Use the letter only when the marks or words show this reasoning.
+s03-P67-removal,"9, a wrong numeral",16-6-1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
+s03-T67a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-T67b,10 for the stick and nine dots,1+9,10,B,Use the letter only when the marks or words show this reasoning.
+s03-S67b,"Takes ten, then tries to take eleven more and writes 0",,,G,Use the letter only when the marks or words show this reasoning.
+s03-C1,"15, two moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
+s03-C2,"4, four taken and then six more",14-4-6,4,G,Use the letter only when the marks or words show this reasoning.
+s03-X64,"10 + 8 = 18, chosen for the shared eighteen",10+8,18,J,Use the letter only when the marks or words show this reasoning.
+s03-X65a,Circles all thirteen kites,13,13,L,Use the letter only when the marks or words show this reasoning.
+s03-X65a,Circles the four kites coming,4,4,L,Use the letter only when the marks or words show this reasoning.
+s03-X65b,Circles the eleven still on the line,11,11,F,Use the letter only when the marks or words show this reasoning.
+s03-X66a,"14, counting back with eighteen as the first word",18-5+1,14,A,Use the letter only when the marks or words show this reasoning.
+s03-X66b,"13, counting on with seven as the first word",7+7-1,13,A,Use the letter only when the marks or words show this reasoning.
+s03-X67,Two groups drawn,,,D,Use the letter only when the marks or words show this reasoning.
 s04-X69,7,70//10,7,A,Counts each group as one one.
 s04-X69,61,60+1,61,A,Counts six groups by tens and the last group as one one.
 s04-X70,9,,,A,Counts the towers as nine ones.
@@ -633,3 +632,71 @@ s02-Ret26b,9,7+2,9,I,Adds the tabs taken down.
 s02-P26r,3 circles and 11 other shapes,3+11,14,D,Treats the whole as another part.
 s02-P26b,6,2+5-1,6,H,Counts the start as a step.
 s02-P26c,9,7+2,9,I,Adds instead of taking away.
+s02-P27r,23 hidden,15+8,23,D,Adds the whole and the part that shows.
+s02-P27b,16,16,16,E,Gives the whole star row as the extra.
+s02-P27b,3,16-13,3,x,"Keeps the double link, so one star too many is paired."
+s02-P27c,17,17,17,E,Gives the whole cup row as the extra.
+s02-P27c,4,17-13,4,x,Keeps the double link.
+s02-P27d,16 ringed,16,16,E,Rings the whole star count.
+s02-P28a,buttons,,,x,Names the longer row.
+s02-P28r,18 ringed,18,18,E,Rings the whole shell row.
+s02-P28s,hearts,,,x,Judges by how far the row spreads.
+s02-P28e,7,7,7,E,Gives the taller stack.
+s02-P28b,labels left as printed,,,x,Reads the label without checking the picture.
+s02-P28c,19 ringed,19,19,E,Rings every bell.
+s02-P28d,the clips,,,x,Points to the row with the extras.
+s02-Ret29,all the clips,,,x,Reads one mark as the whole group.
+s02-P29b,3,3,3,x,"Counts the labels, not the choices."
+s02-P29r,17 ringed,17,17,E,Rings every kite.
+s02-P29c,2 fewer dots,2,2,x,Gives the dot count.
+s02-P29d,dots ringed,,,x,Follows the swapped caption.
+s02-P29e,12 ringed,12,12,E,Rings the whole line count.
+s02-Ret30,14 fewer,14,14,x,Gives the drum count.
+s02-P30r,16 ringed,16,16,E,Rings every sun.
+s02-P30a,18 - 14 = 18,18,18,E,Puts the hat count in the difference place.
+s02-P30b,16 + 19 = 35,16+19,35,E,Puts the bead count in the difference place.
+s02-P30c,thirteen tabs,,,E,Names the whole tab row.
+s02-Ret31,all seventeen,,,D,Takes the whole as the unknown part.
+s02-P31r,17 - 12 = 17,17,17,E,Puts the cup count as the difference.
+s02-P31a,14 ringed,14,14,E,Rings the peg count.
+s02-P31b,by all fourteen,,,x,"Labels the end group, not the group that arrives."
+s02-P31c,they are the same story,,,x,Does not tell what the 2 stands for.
+s02-Ret32,9,7+2,9,I,Adds the two instead of taking it away.
+s02-P32r,rings all 18,18,18,E,Marks the whole longer row as the clue.
+s02-P32c,15,15,15,C,Gives the end amount as the change.
+s02-P32i,23,18+5,23,I,Adds the shells given away.
+s02-P32h,16,15+2-1,16,H,Counts fifteen as the first new step.
+s02-P32b,12,7+5,12,I,Adds the five.
+s02-Ret33,16,12+5-1,16,H,Counts twelve as the first step.
+s02-P33r,8,8,8,E,Gives all the circles as the extra.
+s02-P33d,all fifteen tags,,,x,Points to the whole.
+s02-P33e,tags that left,,,x,Keeps the earlier action though nothing moved.
+s02-P33f,fifteen,15,15,E,Points to all the tags.
+s02-P33g,true,,True,B,Checks only part of the right side.
+s02-P33h,true,,True,B,Checks only the left side.
+s02-Ret34,17 and 14,,,B,Reads one number from each side.
+s02-P34r,all 19 marked,,,x,"Marks the whole, not the group that moved."
+s02-P34a,result,,,C,Names the end amount as the box.
+s02-P34b,change,,,x,Names the five that left.
+s02-P34c,change,,,x,Names the seven that left.
+s02-P34d,by all 17,17,17,C,Labels the end group as the change.
+s02-Ret35,by seventeen,,,C,Labels the end group as the change.
+s02-P35r,17 marked,17,17,C,Marks the end amount as the change.
+s02-P35j,false,,False,J,Thinks an equation needs an operation.
+s02-P35a,14 + 2 = 16,,,x,"Picks the card that tells the story, not the one that finds the 2."
+s02-P35b,19 - 3 = 16,,,x,Picks the story card.
+s02-P35c,the 17 ringed,17,17,C,Rings the end amount.
+s02-Ret36,24,13+11,24,D,Adds the whole and the part.
+s02-P36r,12 moved,12,12,C,Takes the blocks that stay as the change.
+s02-P36a,23,19+4,23,D,Adds the end and the change.
+s02-P36b,13,15-2,13,F,Subtracts the removed amount from the result.
+s02-P36c,the one that ends with more,,,x,"Compares the ends, not the starts."
+s02-Ret37,7,6+1,7,I,Adds the one.
+s02-P37b,12,7+5,12,I,Adds the five.
+s02-P37s,19,15+4,19,D,Adds the end and the change.
+s02-Ret38,12,12,12,E,Gives all the lines.
+s02-P38r,7 + 2 = 8,7+2-1,8,H,Counts seven as the first new step.
+s02-P38b,13,13,13,E,Puts all the knots in the box.
+s02-P38c,13 fewer,13,13,E,Names all the knots.
+s02-P39a,4,3+2-1,4,H,Counts three as the first new step.
+s02-P39b,6,5+1,6,I,Adds the one.

@@ -2,38 +2,20 @@
 piece: blank
 course: math-grade-1
 unit: 3.6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until its named assessment part. Read each stem aloud. Teacher key: courses/math-grade-1/u03-1/key-assessments.md. Use the same original three groups in the two P67 responses. Draw or give a private dictation for the new story.
+teacher_note: Day 67, 12 minutes. Say: "Invented for practice: five round tiles, six square tiles and five triangle tiles are put together." Read S67, S67-story, P67 and P67-removal one at a time. S67-story is told aloud; the teacher or a neutral scribe writes the child's words on the lines. Collect. Feedback after class; revised day 68.
 ---
-# Three-group story
+# Three-group story sheet
 
-<p style="font-size:18pt;margin:4px 0">Rin joins 2 round, 7 square and 8 triangular tiles. How many tiles does Rin put together?</p>
-
-| ○ round | □ square | △ triangular |
-| :---: | :---: | :---: |
-| <div style="height: 2.5em; border: 1px solid black"></div> | <div style="height: 2.5em; border: 1px solid black"></div> | <div style="height: 2.5em; border: 1px solid black"></div> |
-
-________
-
-Invented for practice.
-
-<p style="font-size:18pt;margin:4px 0">What new story could fit these groups?</p>
-
-| &nbsp; | &nbsp; | &nbsp; |
-| :---: | :---: | :---: |
-| <div style="height: 1.3em; border: 1px solid black"></div> | <div style="height: 1.3em; border: 1px solid black"></div> | <div style="height: 1.3em; border: 1px solid black"></div> |
-
-? ________
-
-Invented for practice.
-
-<p style="font-size:18pt;margin:4px 0">How would you regroup all your tiles to make ten first?</p>
-
-Use your picture from this story.
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">Rin takes away her 7 square tiles. How would you show what stays?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
+<p style="font-size:14pt;margin:4px 0">Invented for practice.</p>
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;width:7em;height:6em;font-size:14pt">round ●</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;width:7em;height:6em;font-size:14pt">square ■</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;width:7em;height:6em;font-size:14pt">triangle ▲</div></td></tr></table>
+<p style="font-size:18pt;margin:4px 0"><b style="font-size:24pt">5 + 6 + 5 = <span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></b></p>
+<p style="font-size:18pt;margin:4px 0">1. How many tiles in all? Draw the groups, then write the number in 5 + 6 + 5 = □.</p>
+<p style="font-size:18pt;margin:4px 0">2. Tell a new story with five, six and five things and a question.</p>
+<div style="border-bottom:1px solid #000;height:1.6em"></div>
+<div style="border-bottom:1px solid #000;height:1.6em"></div>
+<div style="border-bottom:1px solid #000;height:1.6em"></div>
+<p style="font-size:18pt;margin:4px 0">3. Ring two groups that make ten.</p>
+<p style="font-size:18pt;margin:4px 0">4. Six square tiles go back in the box. How many tiles are left? Write the number.</p>
+<p style="font-size:18pt;margin:4px 0"><span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>

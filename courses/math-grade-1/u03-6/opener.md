@@ -2,21 +2,27 @@
 piece: opener
 course: math-grade-1
 unit: 3.6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
-# Choose a subtraction strategy and close the record
+# Choosing a way, and the box in a story
 
 ## The mathematics
 
-Choose a strategy that fits the numbers. A short count up makes a small difference easy to see. A related double or a ten can make a larger difference easier. A missing start can be rebuilt by returning the removed pieces to those that remain.
+A known fact helps a near one only after adjusting by the change: 6 + 6 = 12, so 6 + 5 is one fewer, 11; 12 − 6 = 6, so 11 − 6 is one fewer, 5. Children sort differences by the structure that helps: a double, a short count up, or down to ten (day 64). In □ − 2 = 7 the box is the start, the whole: put back the two that left and the seven that stayed, 9. Subtracting two from seven finds nothing in the story (day 65). Day 66 is a fluency day; day 67 gathers a three-group story, tens and a split removal; day 68 closes the record.
 
-## In class
+## Why this model
 
-Withdraw shared towers on day 64. Keep the observed fact responses separate from paper revisions. On day 68 assemble prior evidence with the two fresh slips. Collect those slips before numerical checking. Send dated feedback and a fresh priority retry to days 69 and 70.
+The two-panel story mat with its paper cover puts the start, the change and the end in their own places, so the box covers one of them. Shared towers withdraw on day 64; personal frames and strips stay through day 67. M3 and C1 and C2 use no model beyond their printed picture.
 
-## First repairs and supplies
+## Errors in plain words
 
-For I, join the two known parts to recover the start. For F, match the leaving group. For B, open a folded ten strip. For H, mark the changed amount. Paper mats, ten strips, scraps and pencils cover every task.
+H: copies a known answer. J: picks a fact for a shared number. I: takes the removal from the result to find a start. F: gives the group that stayed as the change. L: points to the end group or the change for a missing start. A: counts the starting number as a step. C, D, G and B on closing items go to unit 4's response days 69 and 70; day 68 has no reteaching.
 
-Read the prompts aloud and offer large dark pictures or a neutral scribe. Hear one rotating group of six in Synthesis or Close. Six 45-second turns leave 30 seconds to switch. Children may pass and respond privately later. Use shown, shown with help, and not yet seen. Adult-cut large pieces stay on trays and are collected after practice. Offer individual drawings whenever the printer or a shared device is unavailable. Open each reserved check only in its named part.
+## Checks in this section
+
+S64 (day 64), N65 (day 65), M3 (days 66 and 67, M1's protocol), S67, S67-story, P67, P67-removal, T67 and S67b (day 67), C1 and C2 (day 68). Each retained paper gets written feedback after its day and one revision before scoring. S67-story is told aloud and written by the teacher or a neutral scribe; children not heard on day 67 tell theirs on day 68 during Familiar puzzles.
+
+## Supplies
+
+S64 slip, Difference sort cards, Related story cards, Unknown-equation sheet, Day 66 mixed cards, M3 private fact cards and paper panels, Three-group story sheet, Closing ten sheet, Split removal slip, Story fragment strips, Make-ten and Reach-ten closing slips, the flap card and story mat. Every story has one actor, Rin, and is invented for practice.

@@ -2,65 +2,72 @@
 piece: story
 course: math-grade-1
 unit: 3.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.3 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E50
+## E50 (s03-X50)
 
-What number belongs on the new packet label?
+Stem: Thirteen and two more. How many now? Write the number.
 
-17. The ten remains and the 3 singles gain 4 to make 7 singles.
+Key: 15.
 
-Shape: Relabel a sealed packet from evidence of an arrival. Practice changes loose pieces on open double frames and compares complete expressions. Reserve the packet, case and relabeling card.
+Setup: E50. One ten-stick and three dots; two more dots coming.
 
-- **B.** Writes 8 after treating the ten as one one.
+- 14, saying "thirteen, fourteen" (A).
+- 6, the stick counted as one (B).
 
-- **A.** Writes 16 after starting the four new counts with 13.
+Shape: Add ones to a pictured teen. Double-frame adding uses counters, never thirteen and two.
 
-## E51
+## E51 (s03-X51)
 
-What number belongs on this mat now?
+Stem: Eighteen. Six loose ones roll away. How many now? Write the number.
 
-11. The ten remains and one loose one was not crossed out.
+Key: 12.
 
-Shape: Recover the new total from a removal that is already recorded. Practice undoes or redoes physical removals with loose pieces. Reserve the crossed-out evidence card and case.
+Setup: E51. One ten-stick and eight dots; six dots crossed out.
 
-- **B.** Writes 2 from counting the stick as one one.
+- 3, the stick counted as one with the two dots left (B).
 
-- **G.** Writes 10 after treating one cross as an extra first removal and removing six more.
+Shape: Name a teen after its ones are taken. Practice changes ones with counters on a double frame; no practice crosses out dots on a printed stick picture, and none uses eighteen take six.
 
-## E52a
+## E52a (s03-X52a)
 
-Rin had 19 flags. She put one in each cup and one on a shelf. How many stayed on the tray?
+Stem: How many shells are on the mat now? Write the number.
 
-13 stay. Five cups and the shelf take six, so the ten and three loose flags remain.
+Key: 13.
 
-Shape: Produce the remaining amount from a fresh flag scene on the first of two independent panels. Practice repairs a label on an acted single scene. Reserve this layout and its numbers.
+Setup: E52a. Invented for practice. Two panels: Lu's string of ten shells and seven loose shells; then four loose shells rolling away.
 
-- **B.** Marks 4 after treating the ten flags in the band as one.
+- 4, the string counted as one shell (B).
 
-## E52b
+Shape: Read a pictured take-from story, result unknown. Story practice acts stories with pieces and writes the equation; no practice prints before-and-after panels.
 
-Look at the two flag pictures. How many flags did Rin take away?
+## E52b (s03-X52b)
 
-1 flag. Exactly one flag on the first tray is missing from its place on the second. The tied bundle stays.
+Stem: How many shells rolled away? Write the number.
 
-Shape: Produce the leaving amount from a separate fresh flag scene. Keep the two-panel result/change comparison and this picture out of teaching, repairs and practice cards.
+Key: 3.
 
-- **F.** Marks the flags still on the second tray as the flags Rin took.
+Setup: E52b. Invented for practice. Two panels: Lu's string of ten and three loose shells; then only the string.
 
-## E53
+- 10, the shells that stayed (F).
 
-14 take away 0. How should you finish this picture?
+Shape: Find the change in a pictured take-from story. Practice change stories use other numbers, never thirteen to ten.
 
-Draw 4 more ones beside the stamped ten, showing all 14 because zero were removed.
+## E53 (s03-X53)
 
-Shape: Complete a partial answer representation when the removal is zero. Practice uses oral requests or loose-piece trades without stamped answer slips and keeps this case out.
+Stem: Twelve plus four. Write the number.
 
-- **B.** Draws 13 loose ones because the stamped ten is treated as one.
+Key: 16.
 
-- **H.** Draws 3 more by copying the result for one removed.
+Setup: E53. Printed 12 + 4 = □.
+
+- 15, saying "twelve, thirteen, fourteen, fifteen" (A).
+- 7, one for the ten plus two plus four (B).
+
+Shape: Solve one bare teen sum. Teen rounds use the day 53 deck, never 12 + 4 or 12 + 3.
+

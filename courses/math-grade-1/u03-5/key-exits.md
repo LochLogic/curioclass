@@ -2,83 +2,107 @@
 piece: story
 course: math-grade-1
 unit: 3.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.5 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E58
+## E58 (s03-X58)
 
-Which way helps you find how many buttons Rin has?
+Stem: Which way would you use? Circle one.
 
-13. For ten, move 4 dotted buttons beside 6, leaving 1 plus 2. For a double, move 1 striped button beside 5, making two sixes and leaving 1.
+Key: The first card or the second card: each keeps every dot and makes 12.
 
-Shape: Choose between a ten and a double in an unworked three-group story. Practice compares two supplied records. Keep the three button groups and method-choice sheet out of practice.
+Setup: E58. Three worked cards for 8 + 4, each with dots and an equation, read aloud: 8 + 2 + 2 = 10 + 2 = 12; 6 + 6 = 12, two moved from the eight; 8 + 2 = 10, 10 + 4 = 14.
 
-- **C.** Moves 4 but still adds all 5 dotted and both striped buttons to 10, giving 17.
+- The third card, 14: the moved two counted again (C).
 
-## E59
+Shape: Pick a fair method among worked cards for a new sum. Partner practice records two methods for its own cards; no practice prints three worked cards, and no card is 8 + 4.
 
-How could you add the groups to find Rin's total after the slide?
+## E59 (s03-X59)
 
-16. After the transfer, 7 + 7 + 2 makes 16. Before the transfer, 8 + 2 made 10 with 6 left. Accept another valid order accounting for all three unchanged total groups.
+Stem: Rin adds two first to make ten. Write the numbers in the boxes.
 
-Shape: choose an order to predict a total across one pictured transfer. Practice groups trains and reads static number rows, with no slide card.
+Key: (8 + 2) + 6 or (2 + 8) + 6; 16 in all.
 
-- **D.** Uses the pre-slide 8 and 2, then stops at 10 and omits the 6.
+Setup: E59. Invented for practice. Rin's three mats: eight, six and two tags; printed (□ + □) + □.
 
-- **D.** Pairs the two sevens and gives 14 without the two.
+- (8 + 6) + 2, the first two mats (M).
+- A box left empty (D).
 
-## E60
+Shape: Write a ten-first order in a bracket strip. Story practice solves with pieces and compares orders aloud; no practice fills a printed bracket strip, and no story holds 8, 6 and 2.
 
-How can one pair help you find Rin's whole score?
+## E60 (s03-X60)
 
-Pair 4 and 6 and keep 2: (4 + 6) + 2 = 12.
+Stem: How many tiles in all? Write the number.
 
-Shape: reconstruct one score from a pictured turn record. Practice uses familiar partner cards and no three-turn score slips.
+Key: 12, as (4 + 6) + 2.
 
-- **D.** Stops at 10 after omitting 2.
+Setup: E60. Invented for practice. Rin's game: three turns score four, two and six tiles; printed 4 + 2 + 6 = □.
 
-- **D.** Uses only 2 and 6, omitting 4.
+- 10, the two left out (D).
 
-## E61
+Shape: Total one new triple on paper. Partner rounds use the day 60 deck; none holds 4, 2 and 6.
 
-Rin will take away 19 dots in all. Ten are on the mat now, and 10 still need to go. How many are already gone?
+## E61a (s03-X61a)
 
-9. Nine gone and ten still to go make 19. Write 9 in the Already gone box.
+Stem: Thirteen take away five. Cross out five, going down to ten first.
 
-Shape: Recover the covered removal from the whole removal and the part still to go. Practice begins with a visible start and physically separates what goes. Reserve the folded record.
+Key: The three loose dots, then two marks of the ten: 13 − 3 − 2, leaving 8.
 
-- **F.** Writes 10 in Already gone by copying the number of dots still on the mat.
+Setup: E61a. A ten-strip and three dots; printed 13 − 5 = □.
 
-## E61-left
+- The three loose dots, then five marks of the ten (G).
 
-Rin takes away the 10 on the mat. How many are left at the end?
+Shape: Show a two-stage removal on a printed teen. Removal practice moves paper pieces; no practice uses 13 − 5.
 
-0. Cross out each of the ten on the mat once and write 0 in the Left at the end box.
+## E61b (s03-X61b)
 
-Shape: Show the second removal on the same strip, so the two parts make the whole 19. Practice begins with a visible start and physically separates what goes. Reserve the folded record.
+Stem: How many are left? Write the number.
 
-- **G.** Tries to take all 19 again from the ten on the mat and runs out.
+Key: 8.
 
-## E62
+Setup: E61b. The same picture. Judge against the child's own crossings in E61a; the error is scored once.
 
-How can this ten show what stays when 7 come off 14?
+- 5, five taken again from ten (G).
 
-7 stay. Take 4 and then 3, or take all 7 from the ten and retain the other four.
+Shape: As E61a.
 
-Shape: independently choose where to remove from a given ten-and-ones picture. Practice compares worked approaches on paper and traces a changed quantity.
+## E62 (s03-X62)
 
-- **G.** Takes off 4 and then a fresh 7, leaving 3.
+Stem: Fourteen take away seven. How many are left? Use the ten and the four.
 
-## E63
+Key: 7, as 10 − 7 = 3 and 3 + 4 = 7, or 14 − 4 − 3.
 
-17 take away 16. How could both pictures show what is left?
+Setup: E62. A ten-strip and four dots; printed 14 − 7 = □.
 
-1. Cross off 16, then connect the remaining dot to the one new count, 17, from the held 16.
+- 3, four taken to reach ten and then seven more (G).
 
-Shape: Build both records and match the leftover to the new count. Practice compares two completed methods on separate surfaces. Reserve this pair of panels.
+Shape: Find a new teen difference from its ten and ones. Practice compares two methods on paper pieces; no practice uses 14 − 7.
 
-- **A.** Makes 2 new steps by counting 16 itself.
+## E63a (s03-X63a)
+
+Stem: Twelve take away nine. Cross out nine. How many are left? Write the number.
+
+Key: 3.
+
+Setup: E63a. Twelve dots: a ten-strip and two.
+
+- 1, two taken and then nine more (G).
+
+Shape: Remove from a new teen picture. Practice pairs remove and count up for other pairs, never 12 and 9.
+
+## E63b (s03-X63b)
+
+Stem: Now count up from nine to twelve. Mark one box for each number you say after nine.
+
+Key: Three marks, for 10, 11 and 12: 3.
+
+Setup: E63b. A track: a box holding 9, then empty boxes.
+
+- Four marks, nine counted too (A).
+
+Shape: Count up on a printed track. As E63a.
+

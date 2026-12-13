@@ -2,10 +2,10 @@
 piece: blank
 course: math-grade-1
 unit: 3.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Read one practice question aloud. Hear the six roster turns and have other children mark this card. Use the next private turn for an unheard explanation. Hand back with the day’s other marks.
+teacher_note: Children not heard in Synthesis draw or mark their answer here; it returns privately with the next Practice return.
 ---
 # Synthesis response card
 
-<div style="height: 2.5em; border: 1px solid black"></div>
+<div style="border:2px solid #000;min-height:6em;margin:6px 0;font-size:14pt;padding:2px"></div>
