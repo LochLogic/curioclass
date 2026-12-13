@@ -12,7 +12,7 @@ Teacher only. Keep separate from child pages.
 
 One scale per component: shown, shown with help, not yet seen. Leave unobserved blank. Access alone is not content help. No points or totals.
 
-Original items have blank adaptation-credit cells. Their factual references remain in sources.csv. The generalized atlas still needs its recorded browser check.
+Use the atlas layers at the same size as the outline. Accept small differences in hand copying. For the source labels, use the dates on the supplied cards. A guide can change after a card is made.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

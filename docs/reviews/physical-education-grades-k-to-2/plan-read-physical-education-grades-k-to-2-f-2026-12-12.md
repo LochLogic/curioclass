@@ -1,0 +1,49 @@
+# Physical education, grades K to 2 | Fresh section plan read | 2026-12-12
+
+Files below are relative to `docs/courses/physical-education-grades-k-to-2/`.
+
+- `u21-1.md` | FAIL
+- `u22-1.md` | FAIL
+
+## Findings
+
+| File:line | Severity | Kind | What is wrong | Exact fix | Stage that made it |
+|---|---|---|---|---|---|
+| s22.md:95, u22-1.md:237-240,249-251,260-262 | FIRM | Time | Each of 15 children gets “24 answering” seconds for a rule, two floor actions, a reason, a difficulty, what helped, a memory and why it mattered. The section separates the asks but gives each reflection pair ten seconds including questions. Even budgeting just one 45-second turn per numbered private task takes 45 minutes per cohort, before the nine minutes for skills. Two overflow turns cannot cover this. | Reallocate assessment time above the section. Keep the three skill visits per cohort. Budget separate private turns for 2a, the explanation in 2b, both parts of 3 and both of 4. At 45 seconds each that is 67.5 minutes per cohort before transitions. Schedule the floor demonstrations in watched small groups and spread the private turns across named assessment blocks. Preserve the two unaided accounts and wait to coach. | unit plan |
+| s21.md:79, u21-1.md:46-56,159 | FIRM | Time | “10 seconds for the dance and cue recall, 12 for the moving sentence” requires individual performance, a separate answer and a three-action moving description. The sentence alone at 30 × 45 seconds takes 22.5 minutes in an 18-minute block. The 40 seconds per group already covers directions and changeover. | Rebudget 224 above the section. Reserve a separate moving-sentence watch for each child, for example two blocks of 15 × 45 seconds plus changes. Use the skill block for the independent dance and separate signed recall. Retain the 219 comparison, 223 order and card withdrawal. | unit plan |
+| s22.md:78, u22-1.md:50,216-218,224-225 | FIRM | Time | “Five 20-second accounts” includes noting the action, difficulty, helpful change and meaning before feedback to all 30. Even one short account apiece needs 22.5 minutes. Twelve minutes and three overflow turns leave at least eleven children unheard at that pace. | At unit level give the private visits 25 minutes, six groups of five at 225 seconds plus 25 seconds to switch per group. Allocate the station practice and excess visits across approved time before 237. Keep one observed cue per child for the folded return. | unit plan |
+| u21-1.md:88,115-117,151,172-174 | FIRM | Time | E220 and E223 allow “within 25 seconds” per focal child. Six individual moving descriptions need 270 seconds plus 30 for directions, against 180 seconds. With one lane, 24 other children get five minutes for 18 minutes of serial turns. On 225 the same problem returns if many need the moving sentence, with only 20 seconds each. | Start the focal watch two minutes before closure after withdrawal, with three 90-second pair visits and 30 seconds for directions. Use simultaneous separated routes for the other pairs. With only one lane schedule another supervised block for the excess, as field 5 allows. On 225 keep the parallel retry for all and reserve six full 45-second knowledge watches in the ten minutes, with named follow-up visits for unobserved children. | section plan |
+| u22-1.md:116-122,152-153,163-164,189 | FIRM | Time | “Fifteen paired lane waves of 16 seconds” fills all four practice and retry minutes with two lanes. The compact version has one. For a common lane error 30 × 16 seconds takes eight minutes even before the contrast. The compact instructions cover exits but omit this return. | In the one-lane return use the first minute for contrast, two minutes for parallel position, call or distance practice on separated dry spots, and two for six individual 16-second lane retries with 24 seconds for changes. Name the other four groups for verified retries during subsequent staffed turns. Defer any remaining equipment evidence. | section plan |
+| u22-1.md:34-36,165,169 | FIRM | Exit validity | “Show how you could rest on your back” supplies “rest,” a complete accepted answer to “What can that help you do?” A child can echo the verb without knowing the purpose of floating. | After the kick say “Show a back float.” Pause. Ask “What can floating help you do?” Accept rest or breathing without a cue. Keep the shell question separate. | section plan |
+| s22.md:15,57,74, u22-1.md:80,190-191 | FIRM | Cold case | Item 3's reserved sample is a scarf going overhead and a lower toss. The unit combines “changed toss height” with “the teacher's scarf example.” The section teaches that exact pair and has children try it despite reserving all samples. | Keep the required scarf rehearsal. Replace the private unit example and miss with an unused pair, such as “My ball rolled to the side of the pin. I pointed my hand toward the pin when I let go.” Miss “We used a ball. I pointed at the pin.” Reserve that incident across both check days. | unit plan |
+| s22.md:22,32,130, u22-1.md:128,284 | FIRM | Ledger | “Health K to 2 unit 13 supplies water rules” assigns the full three-rule sequence to that unit. Filtered health-pe results show health u13-1 “Lee at the pool” (planned, day 66, need for a watcher). No health u13-1 jacket or boat rule surfaced. The fitted life jacket and its check surface in PE u22-1. The section already supplies all three rules. | Reconcile the day 229 retrieval attribution above the section. Credit only the planned watcher example unless the missing health evidence is located. Keep all three rules taught on 229. Correct the owning day note and unit references together, leaving the generated table to its generator. | unit plan |
+| u22-1.md:42-44,188,192 | SOFT | Cold case | The warm-up says “turn on the spot and settle.” E234 asks for that same balance action at another spot. The decision about an adjustment is still new, but the Shape note reserves the child's turn and says rehearsal uses the teacher's scarf only. | Warm up by marching and changing arm rhythm without turning. Keep the turn, settle and child-selected adjustment for the independent balance attempt. | section plan |
+| u22-1.md:102,233,262,270-271 | SOFT | Hand-back | K is choosing a reach that cannot span the gap. Day 240 offers “a new fastening or reach start” but gives no explicit far target or toss retry for a child still choosing the short aid on 237. | Add K to the existing supervised paired visit. Show a new beyond-reach mark with both aids parked. Observe the call and choice of floating toss from behind tape. Clear on signal before the next pair. | section plan |
+| u22-1.md:30-36,155,169,192 | SOFT | Cold case | “Far patch,” “Lake shell” and “Balance turn” name reserved cases in part headings before children respond. These teacher headings are avoidable cues if read aloud. | Use “Independent turn,” “Picture and movement” and “Private retry.” Keep the distance, object and turn in the private item directions only. | section plan |
+| u22-1.md:179 | SOFT | Directions | “At each” gives partners 60 seconds each way. At the rescue station the same two minutes give five pairs just 24 seconds per pair. A teacher following the general instruction at the lanes loses the independent turns. | Limit the 60-second exchanges to the picture and floor stations. At rescue specify five 24-second visits, both children on parallel lanes, with the side cue before or after their visit on separate spots. | section plan |
+
+## For the layer above
+
+- **Unit 22, fields 5 and 7.** Resolve the private assessment and day 236 capacity before scheduling section turns. Keep feedback before the 237 revision and keep the later accounts independent. Replace the cold sample at its source in field 5.
+- **Unit 21, field 7.** The six visits and two full individual tasks cannot share the prescribed 18 minutes at the brief's oral pace. The lead needs to allocate the additional observation time. A shortened knowledge task would lose part of the outcome.
+- **Unit 22, fields 3 and 4 and the day 229 note.** Resolve the health attribution with the owner of the retrieval row. The PE section can run without that prior learning.
+
+## Checks and limits
+
+Every field 3 entry has a Shape note. The separate prompts and pauses in section 22 preserve one spoken ask at a time. Both sections use the three course marks and label earlier ledger work planned only. The questioned days.csv rows support the 218 to 219 tactic return, unscored dance carry on 226 and 227, and the practice-only close on 228. No day files or source CSVs were opened.
+
+The [rescue lesson](https://www.redcross.org/content/dam/redcross/training-services/whale-tales/pdfs/Lesson_8_LessonPlan_Final.pdf#page=8), [jacket fit guide](https://metrofire.ca.gov/files/1829f6087/Water%2BSafety%2BVisual%2BAid.pdf#page=1) and [floating guidance](https://rnli.org/news-and-media/2026/july/22/fisherman-says-float-to-live-helped-save-his-life) support the respective safety cues. Actual fit, room clearances and turn lengths were not observed.
+
+**Browser check.** u21-1.md:205-207 and s21.md:99-105. The [collection record](https://kodalycollection.org/song.cfm?id=949) remains pending for the Midwest play-party attribution. The [conference handout](https://cake.oake.org/uploads/3/0/7/4/30742217/illinois_music_educators_conference_handout.pdf#page=10) redirected to a landing page, so the two-line outside walk was unconfirmed. The [Kinderpolka sheet](https://socalfolkdance.org/dances/K/Kinderpolka_A_German.pdf#page=1) returned no readable figure text here. Confirm the German figure and teaching permissions for both versions before naming them. The plan supplies unnamed rehearsal while those checks are open.
+
+## Counts
+
+| Kind | FIRM | SOFT |
+|---|---:|---:|
+| Time | 5 | 0 |
+| Exit validity | 1 | 0 |
+| Cold case | 1 | 2 |
+| Ledger | 1 | 0 |
+| Hand-back | 0 | 1 |
+| Directions | 0 | 1 |
+| Total | 8 | 4 |
