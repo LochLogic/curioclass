@@ -5,16 +5,14 @@ unit: 3.7
 version: draft, not yet taught
 credit: ours
 ---
-# Research talk record sheet (R2)
+# Research talks
 
-Kept in the teacher folder. Roster numbers 1 to 30 down the left. Five columns for each child, marked 2 (alone), 1 (shown with help) or 0 (not yet seen):
+Date __________   Group __________   One copy per group. Name each child heard. Leave a pass open. Mark each observation separately as shown, shown with help or not yet seen.
 
-- my question
-- my line, pointed to on the card
-- so, joining a need and a living thing
-- took a turn with the token
-- a friend's line named
-
-A sixth column holds the date and the group. Fill a cell only where the days 97 to 99 records have no part; never repeat a full talk. A child may pass; leave the cell blank and try another day. The sheet never names a child as an example of a mistake.
-
-A room with nothing: rule the columns by hand on a sheet.
+| Seat | Heard | Earlier record | Contribution | Source | Link | Next turn |
+|---|---|---|---|---|---|---|
+| 1 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| 2 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| 3 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| 4 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| 5 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |

@@ -5,56 +5,44 @@ unit: 3.6
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 102 to 106
+# Private sheets
 
-Sheet E103 goes with a page of the unit's own texts, read aloud again with its picture covered; it is not made up, so say nothing about practice for it. The sheet is a strip of three pictures. The other cards are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of each of them.
+E102a
 
-The sheet and the cards use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. None of these cards is shown in teaching.
+Which question could we start with on this page?
 
-## Day 102 card E102
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><path d="M0 -25Q30 15 0 21Q-30 15 0 -25Z" fill="white"/></g><g transform="translate(90 77) scale(1.6)"><path d="M-24 0H24M-20 6L-17 8M-3 11H1M13 5H19M-20 16H-12M12 17H16" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><path d="M0 -25Q30 15 0 21Q-30 15 0 -25Z" fill="white"/></g><g transform="translate(90 77) scale(1.6)"><path d="M-24 0H24M-20 6L-17 8M-3 11H1M13 5H19M-20 16H-12M12 17H16" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><path d="M0 -25Q30 15 0 21Q-30 15 0 -25Z" fill="white"/></g><g transform="translate(90 77) scale(1.6)"><path d="M-24 0H24M-20 6L-17 8M-3 11H1M13 5H19M-20 16H-12M12 17H16" fill="white"/></g></g></svg>
 
-**Read:** "An acacia tree has green leaves. Giraffes eat the leaves."
+<div style="break-before:page"></div>
 
-**Mark (item a):** Which question can this card answer? Three question cards, each with a picture: a giraffe reaching up to acacia leaves; a giraffe lying down asleep; an acacia tree in the dark with a moon.
+E103a
 
-**Spoken, to the day's six (item b):** "How would you find the answer?"
+Which drawing belongs in our note about the branches?
 
-## Day 103 sheet E103: page 4 of The Sugar Maple
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M68 109L68 82L16 44L20 39L73 67L128 41L131 46L81 82L82 109M10 109H170" fill="white"/><g transform="translate(87 22) scale(0.8)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g><g transform="translate(111 26) scale(0.72)"><path d="M-25 0Q0 -6 25 0Q21 19 0 19Q-21 19 -25 0ZM-20 6L16 11M-14 14L19 5" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M68 109L68 82L16 44L20 39L73 67L128 41L131 46L81 82L82 109M10 109H170" fill="white"/><g transform="translate(77 33) scale(0.8)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g><g transform="translate(76 50) scale(1)"><path d="M-25 0Q0 -6 25 0Q21 19 0 19Q-21 19 -25 0ZM-20 6L16 11M-14 14L19 5" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M68 109L68 82L16 44L20 39L73 67L128 41L131 46L81 82L82 109M10 109H170" fill="white"/><g transform="translate(77 33) scale(0.8)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g><g transform="translate(135 90) scale(1)"><path d="M-25 0Q0 -6 25 0Q21 19 0 19Q-21 19 -25 0ZM-20 6L16 11M-14 14L19 5" fill="white"/></g></g></svg>
 
-**Read again:** page 4 of The Sugar Maple (texts/gk-u3-05-b.md), the songbird nest; the lesson reads pages 1 to 3 only.
+<div style="break-before:page"></div>
 
-**Mark (item a):** Which drawing joins what this tree gives and who uses it? Three pictures in a row, each in a ring: a maple branch holding a songbird's nest, with an arrow from the branch to the bird; the same branch and bird with no arrow; the branch with a squirrel at the nest, with an arrow.
+E104a
 
-**Spoken, to the day's six (item b):** "How do the branches and the songbird go together?"
+Which beginning tells about this tree?
 
-## Day 104 card E104
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><circle cx="0" cy="0" r="25" fill="white"/><path d="M0 25V33" fill="white"/></g><text x="90" y="112" font-family="Arial" font-size="20" text-anchor="middle" stroke="none" fill="black">Sugar maple</text></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g><text x="90" y="112" font-family="Arial" font-size="20" text-anchor="middle" stroke="none" fill="black">A leaf</text></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 48) scale(1)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g><text x="90" y="112" font-family="Arial" font-size="20" text-anchor="middle" stroke="none" fill="black">Sugar maple</text></g></svg>
 
-**Read:** "This page is about a magnolia. Its flowers are big and white."
+<div style="break-before:page"></div>
 
-**Mark (item a):** Which picture group would start our page about this tree? Three picture groups: a magnolia tree with a label strip the teacher reads, "magnolia", and a big white flower; a big white flower with no label strip; the labeled magnolia with bare winter branches.
+E105a
 
-**Spoken, to the day's six (item b):** "Say the opening for the page."
+Which dot marks the line that tells us where the deer finds acorns?
 
-## Day 105 card E105
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="124" viewBox="0 0 360 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 36) scale(1)"><path d="M-28 -19Q-14 -24 0 -16Q14 -24 28 -19V20Q12 15 0 22Q-12 15 -28 20ZM0 -16V22" fill="white"/><g transform="translate(14 0) scale(0.28)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g></g><circle cx="90" cy="76" r="6" fill="black"/><circle cx="90" cy="103" r="6" fill="black"/></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 36) scale(1)"><path d="M-28 -19Q-14 -24 0 -16Q14 -24 28 -19V20Q12 15 0 22Q-12 15 -28 20ZM0 -16V22" fill="white"/><g transform="translate(14 0) scale(0.28)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g></g><circle cx="90" cy="76" r="6" fill="black"/><circle cx="90" cy="103" r="6" fill="black"/></g></svg>
 
-**Read:** Three source cards. Source A: "A willow grows by the water." Source B: "A willow's roots help stop the bank from washing away." Source C: "A frog sits on a lily pad."
+<div style="break-before:page"></div>
 
-**Mark (item a):** Our note says the roots help stop the bank from washing away. Which card did that fact come from? Three cards, each with a picture and a letter sticker: a willow by a pond; willow roots in a bank; a frog on a lily pad.
+E106a
 
-**Spoken, to the day's six (item b):** "Show me the line."
+Draw the bird with its food.
 
-## Day 106 card E106
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="124" viewBox="0 0 720 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 54) scale(1.3)"><path d="M-10 14C-56 -2 -15 -47 -15 -21C-34 -16 -4 0 -10 14Z" fill="white"/><path d="M-16 19Q-26 1 -2 -6L-4 -23L4 -18Q16 -17 19 -7L9 -3L14 19Z" fill="white"/><circle cx="9" cy="-12" r="1" fill="black"/><path d="M-4 5L9 9M4 18L-9 11" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 54) scale(1.3)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 54) scale(1.3)"><path d="M0 5Q-22 -3 -27 -21Q-6 -22 0 5Q10 -24 29 -19Q19 0 0 5" fill="white"/><circle cx="0" cy="6" r="6" fill="white"/></g></g><g transform="translate(540 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 54) scale(1.3)"><path d="M-14 -6Q-15 9 0 19Q15 9 14 -6Z" fill="white"/><path d="M-17 -6Q0 -24 17 -6ZM0 -15L3 -22" fill="white"/></g></g></svg>
 
-**Read:** "A baobab tree has big white flowers that open at night. Bats visit the flowers."
-
-**Mark (item a):** Which picture note belongs in our group notes? Three picture notes: a bat at a big white flower with a baobab sticker; a bat eating a fruit; a bat flying far from the tree.
-
-**Spoken, to the day's six (item b):** "Which words tell us?"
-
-## Key (teacher)
-
-- Day 102: item a, The giraffe reaching up to the acacia leaves: "What do giraffes eat from the acacia tree?" Not yet: The giraffe lying down asleep: "Where does a giraffe sleep?" (E, a question the card cannot answer); The acacia tree in the dark: "What does the acacia look like at night?" (E, a question the card cannot answer). Item b, Reread the card and point to the leaves line, or draw a note with a source label. Not yet: says to ask a friend or guess, without the card (D, not from the source).
-- Day 103: item a, The branch holding the nest, with an arrow to the songbird. Not yet: The same branch and bird with no arrow (A, facts named but not joined); The squirrel at the nest instead of the songbird (B, the picture does not show the stated detail). Item b, The branches hold the songbird's nest up high, so the maple gives it shelter. Not yet: names the branches and the bird but not how they go together (A, facts named but not joined).
-- Day 104: item a, The magnolia with a label strip "magnolia" and a big white flower. Not yet: The big white flower with no label strip (C, the topic is not named); The labeled magnolia with bare winter branches (D, the card does not say it). Item b, "My tree is a magnolia. Its flowers are big and white." Not yet: says only "big and white flowers" with no tree name (C, the topic is not named).
-- Day 105: item a, Card B, the willow roots in the bank. Not yet: Card A, the willow by the pond (AI, a fact credited to the wrong source); Card C, the frog on the lily pad (AI, a fact credited to the wrong source). Item b, Points to the roots sentence on card B. Not yet: points to a line on another card (AI, a fact credited to the wrong source).
-- Day 106: item a, The bat at the big white flower, with the baobab sticker. Not yet: The bat eating a fruit (D, the card does not say it); The bat flying far from the tree (B, the picture does not show the stated detail). Item b, Points to the flowers and bats line. Not yet: points to the first sentence only, which names no bat (B, the picture does not show the stated detail).
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="164" viewBox="0 0 540 164" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="536" height="160" fill="white"/></svg>

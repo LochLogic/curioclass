@@ -5,20 +5,10 @@ unit: 3.7
 version: draft, not yet taught
 credit: ours
 ---
-# Exit card, day 108
+# Private sheets
 
-Say aloud each time: "This card is made up for practice." Read each card twice with its picture. Children do not read the cards; you read the lines aloud.
+E108a
 
-Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. None of these cards is shown in teaching.
+Which strip fills the space about what holds the tree in place?
 
-## Day 108 card E108
-
-**Read:** "A holly tree has red berries in winter. Waxwings eat the berries. Holly leaves are green and sharp."
-
-**Mark (item a):** Which line fills the gap? The teacher says: "Our collage shows the holly tree but does not show who depends on it." Three strips, each with a picture: (a) "A holly tree has red berries" with a holly branch; (b) "Waxwings eat the berries" with a bird at berries; (c) "Holly leaves are green and sharp" with a leaf.
-
-**Spoken, to the day's six (item b):** "Which line on the card did that strip come from?"
-
-## Key (teacher)
-
-- Day 108: item a, Strip (b), "Waxwings eat the berries", with the bird at berries. Not yet: Strip (a), the red berries on the holly branch (E, a fact that does not fill the gap); Strip (c), the sharp leaf (E, a fact that does not fill the gap). Item b, "Waxwings eat the berries." Not yet: points to the sentence about green, sharp leaves (E, a fact that does not fill the gap).
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(39 60) scale(0.85)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(88 60) scale(1)"><path d="M-16 0H16L7 -6M16 0L7 6" fill="white"/></g><g transform="translate(139 60) scale(1)"><path d="M-8 36L-4 0H4L8 36Z" fill="white"/><path d="M-20 10C-42 2 -30 -22 -19 -21C-19 -47 18 -47 19 -21C46 -18 33 20 10 12Q0 24 -20 10Z" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(39 60) scale(0.85)"><circle cx="0" cy="0" r="13" fill="white"/><path d="M0 -26V-18M0 18V26M18 0H26M-18 0H-26M13 13L19 19M-13 -13L-19 -19M13 -13L19 -19M-13 13L-19 19" fill="white"/></g><g transform="translate(88 60) scale(1)"><path d="M-16 0H16L7 -6M16 0L7 6" fill="white"/></g><g transform="translate(139 60) scale(1)"><path d="M-8 36L-4 0H4L8 36Z" fill="white"/><path d="M-20 10C-42 2 -30 -22 -19 -21C-19 -47 18 -47 19 -21C46 -18 33 20 10 12Q0 24 -20 10Z" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(39 60) scale(0.85)"><path d="M-5 -17V0L-30 15L-9 8L-16 23L0 7L14 24L9 9L31 18L5 0V-17" fill="white"/></g><g transform="translate(88 60) scale(1)"><path d="M-16 0H16L7 -6M16 0L7 6" fill="white"/></g><g transform="translate(139 60) scale(1)"><path d="M-8 36L-4 0H4L8 36Z" fill="white"/><path d="M-20 10C-42 2 -30 -22 -19 -21C-19 -47 18 -47 19 -21C46 -18 33 20 10 12Q0 24 -20 10Z" fill="white"/></g></g></svg>

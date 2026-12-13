@@ -9,29 +9,24 @@ credit: ours
 
 ## What the section does
 
-Days 107 to 110 are the research talks. Each child says a question, points to a labeled note and a line, and joins a need to a living thing that depends on the tree with "so". The teacher watches and fills only a part missing from the earlier records; nothing is collected twice. Day 108 is a teaching day: children fill one gap on a collage plan. Foundations bring in short e and the words be and by.
+On days 107, 109 and 110, check earlier records first. Hear only missing parts in a group of up to five. Allow ten minutes and borrow up to five from preparation if all three turns are needed. On 108 look for a gap in the plan. Teach short e and map be and by before A Hen for Meg.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. On days 107, 109 and 110 the topic block is an observation block: two groups of five at the teacher table, about two minutes a child, while the others draw a collage plan sheet. Day 108 has a five-minute exit with six children heard. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Each day has two 60-minute blocks. Read the topic text aloud. Let children read taught print for themselves. Use fifteen pairs for Read, Point, Talk, Draw. An ordinary exit takes three minutes for private marks and five for six individual turns of 45 seconds. Others swap ideas with papers face down. On day 118 everyone marks both parts separately. Children may pass in public. Record only observed work as shown, shown with help or not yet seen. Return papers privately.
 
-## The ideas, at an adult's level
+## The ideas, at an adult’s level
 
-- **A talk has three turns:** my question, my line, so.
-- **A gap is something the collage does not show yet.** We find the line that fills it.
-- **A friend's line can teach us.** We name it and keep one for the collage.
+A gap is something the plan still needs. When a child points to an empty space, ask what would belong there. Then find a line together. Keep individual talk pages out of group work.
 
 ## The errors, in plain words
 
-- **E:** a fact that does not fill the gap. Lay a new gap picture and place the line that names who uses the tree.
-- **A, F, G, H:** no link, no contribution, no turn taken, or a talk that stops early. A token and one follow-up question help.
-
-Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion.
+For A, join two familiar ideas using so. For E, reread the question before searching. A blank record calls for a private opportunity to contribute.
 
 ## Supplies
 
-The collage plan sheet, the research talk record sheet, the exit card, texts 05a, 05b, 03 and 06 in large print, a talking token, crayons, notebooks, the cycle 17 reader and the unit record sheet.
+Use the plan and research talk record. Keep the reading card, spelling lines and word pair separate. Use the supplied readings and paper only. Keep nuts and other plant material out of the room.
 
 ## A room with nothing
 
-Fold a sheet of paper into two columns for the plan sheet and rule a roster by hand. Use a torn strip for the talking token and buttons for counters.
+Fold scrap paper into boxes and sketch the same choices in the same order. Use torn paper for counters and the talking token.

@@ -243,25 +243,25 @@ from_day,to_day,what,where,minutes,error,note
 100,101,s03-T3,Tell and show,1,,Return private exchange notes after both partners respond. Finish the last two sets before returning their records.
 101,102,s03-X101a s03-X101b,Words,2,,"After private self-comparison on 101, return both responses with the tree needs retrieval."
 101,102,s03-P1a s03-P1b s03-P1c s03-P4d,Partner,2,,Return only completed print and sound turns in private folders as partners change. Return later groups individually after their last turn on 103 for print and 104 for sounds.
-102,103,s03-X102a s03-X102b,Words,5,E,one repair: restate the question and choose the one answering card. Return the paper and heard response privately together. Use one priority per child.
-103,104,s03-X103av2 s03-X103bv2,Words,5,A,one repair: place a because arrow between the two facts and say so. Return the paper and heard response privately together. Use one priority per child.
-104,105,s03-X104a s03-X104b,Words,5,C,"one repair: name the tree on a label strip first, then the fact. Return the paper and heard response privately together. Use one priority per child."
-105,106,s03-X105a s03-X105b,Words,5,AI,one repair: match the fact to its exact line and relabel the card. Return the paper and heard response privately together. Use one priority per child.
-106,108,s03-X106a s03-X106b,Return,5,B,one repair: reread the exact sentence and trace its object and action in each picture. Return the paper and heard response privately together. Use one priority per child.
-107,108,s03-R107a s03-R107b s03-R107cv2,Words,3,A,"one repair: lay two loose notes, a squirrel and a seed, and add the arrow with so"
-107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-108,109,s03-X108a s03-X108b,Words,5,E,one repair: lay a new card and a gap picture and place the line that names who uses the tree. Return the paper and heard response privately together. Use one priority per child.
-109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,"one repair, the more common of A and E: a bee note and a flower note joined by an arrow with so, or the line that names who uses the tree"
-109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-110,111,s03-R110a s03-R110b s03-R110cv2 s03-F110a s03-F110b s03-F110c,Words,1,F,"talk and F1 stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-111,112,s03-X111av2 s03-X111bv2,Words,5,J,one repair: draw the named feature and point to it while speaking. Return the paper and heard response privately together. Use one priority per child.
-112,113,s03-X112a s03-X112b,Words,5,D,one repair: point to the source line and set aside the unsupported part. Return the paper and heard response privately together. Use one priority per child.
-113,114,s03-X113a s03-X113b,Return,5,J,one repair: draw the named feature and point to it while speaking. Return the paper and heard response privately together. Use one priority per child.
-114,115,s03-X114a s03-X114b,Words,5,D,one repair: check each note against its sticker card line. Return the paper and heard response privately together. Use one priority per child.
-115,116,s03-X115av2 s03-X115bv2,Words,5,A,one repair: put a so arrow between the tree and the dependent and say the whole sentence. Return the paper and heard response privately together. Use one priority per child.
-116,117,s03-X116a s03-X116b,Words,5,E,one repair: restate who depends on the tree and choose the line that says it. Return the paper and heard response privately together. Use one priority per child.
-117,118,s03-X117av2 s03-X117bv2,Return,5,A,one repair: join the need and the dependent with two arrows and say how they go together. Return the paper and heard response privately together. Use one priority per child.
-118,119,s03-X118a s03-X118b,Retrieval,2,,Return the two private marks together during the tree review. Keep retrieval unscored.
+102,103,s03-X102a s03-X102b,Words,5,E,Match a question to the chant refrain.
+103,104,s03-X103av2 s03-X103bv2,Words,5,A,Trace the action or join two facts with so.
+104,105,s03-X104a s03-X104b,Words,5,C,Restore a name or remove an unsupported claim.
+105,106,s03-X105a s03-X105b,Words,5,AI,Locate the line and its source.
+106,108,s03-X106a s03-X106b,Return,5,B,"Revisit the actor, food or source."
+107,108,s03-R107a s03-R107b s03-R107cv2,Words,3,A,Return privately and restore an arrow with familiar seeds.
+107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,Return the private record for missing evidence only. Keep the original response and defer group correction.
+108,109,s03-X108a s03-X108b,Words,5,E,Return only. Revisit the missing fact on 114.
+109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,Return the private record for missing evidence only. Keep the original response and defer group correction.
+109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,Return the private record for missing evidence only. Keep the original response and defer group correction.
+110,111,s03-R110a s03-R110b s03-R110cv2 s03-F110a s03-F110b s03-F110c,Words,1,F,Return the private record for missing evidence only. Keep the original response and defer group correction.
+111,112,s03-X111av2 s03-X111bv2 s03-F111a s03-F111b s03-F111c,Words,5,B,File the picture for 114. Return sealed individual reading and spelling records. Revise spelling on 114.
+112,113,s03-X112a s03-X112b s03-F112a s03-F112b s03-F112c,Words,5,D,Return with written feedback. Revise the draft privately. Return sealed individual reading and spelling records. Revise spelling on 114.
+113,114,s03-X113a s03-X113b s03-F113a s03-F113b s03-F113c,Return,5,AA,Repair the requested feature. Return sealed individual reading and spelling records. Revise spelling on 114.
+114,115,s03-X114a s03-X114b,Words,5,D,Return with finished pages. Repair on 118.
+115,116,s03-X115av2 s03-X115bv2 s03-F115a s03-F115b s03-F115c,Words,5,A,Keep the process link private until 118. Return sealed individual reading and spelling records. Revise spelling on 118.
+116,117,s03-X116a s03-X116b s03-F116a s03-F116b s03-F116c s03-R116a s03-R116b s03-R116cv2 s03-W116 s03-S1a s03-S1b s03-S1c,Words,5,D,Keep the collage and speaking evidence sealed with the returning folder for indexing during Class caption. Give only exit and foundations feedback privately today. Revise spelling on 118.
+117,118,s03-X117av2 s03-X117bv2 s03-R117a s03-R117b s03-R117cv2 s03-L117a s03-L117b indexed collage and speaking record,Return,5,B,"Hand back the indexed folder privately, including the revised collage and speaking record from day 116. Choose one priority across groups, including arrow direction if needed."
+118,119,s03-X118a s03-X118b,Retrieval,2,,Follow up only on unresolved parts after same-day comparisons in Close the unit and Spell and file.
 119,120,s04-X119b,Vocabulary,2,F,one card re-modeled with I like
 119,120,s04-X119b,Vocabulary,1,G,"name the subject, then say the liking"
 120,121,s04-X120v2,Vocabulary,2,Z,one repair: an actor card beside the event card
@@ -377,3 +377,6 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-Y10b,Response groups,1,N,"two cards, whole and part"
 159,160,c2-Y12b,Response groups,1,J,"hear again, point to the picture"
 159,160,c2-Y16b,Response groups,1,O,"hear again, draw the animal"
+103,104,W forms,Print,5,,Revise both forms after written feedback.
+105,106,Last sound strip,Revise,5,,Return marked strip for private revision.
+106,108,Cycle 16 reading and spelling,Foundations,5,,Repair one sound or meaning gap.

@@ -5,12 +5,10 @@ unit: 3.8
 version: draft, not yet taught
 credit: ours
 ---
-# Collage page and precut shapes
+# My tree
 
-One page for each child, used on days 111 to 114.
+______________________
 
-The page is a sheet in portrait with four spaces: a top strip for the tree's name (the child writes by sounds or dictates), a large space for the tree, a space beside it for one need, and a space for one living thing that depends on the tree, with a place for an arrow between them and a corner box for a source sticker.
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="195" viewBox="0 0 530 195" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="526" height="191" fill="white"/></svg>
 
-Precut shapes: a trunk, a round crown, a few leaves, a drop of water, a sun, a small bird, a small animal and three arrows. A pre-glued tree is offered if fine motor work is hard. The child draws or glues the shape the card names, never a decoration.
-
-A room with nothing: fold a sheet of paper in four, tear shapes from scrap paper and draw the arrows.
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="227" viewBox="0 0 540 227" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="260" height="155" fill="white"/><rect x="278" y="2" width="260" height="155" fill="white"/><rect x="2" y="166" width="260" height="57" fill="white"/><rect x="278" y="166" width="260" height="57" fill="white"/></svg>

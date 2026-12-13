@@ -5,14 +5,10 @@ unit: 3.7
 version: draft, not yet taught
 credit: ours
 ---
-# Collage plan sheet
+# My plan
 
-A sheet in two columns, drawn by each child on days 107 to 110 while others are heard.
+______________________
 
-| The tree | A need, and a living thing that depends on it |
-|---|---|
-| (draw and label the tree) | (draw one need, one living thing, and an arrow between them) |
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="195" viewBox="0 0 530 195" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="526" height="191" fill="white"/></svg>
 
-A line at the foot is read aloud: "What does our collage not show yet?" On day 108 each child draws one note that fills a gap, with an arrow and a source label, and dictates the so sentence. Drawing and dictation are accepted.
-
-A room with nothing: fold a sheet of paper into two columns.
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="227" viewBox="0 0 540 227" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="260" height="155" fill="white"/><rect x="278" y="2" width="260" height="155" fill="white"/><rect x="2" y="166" width="260" height="57" fill="white"/><rect x="278" y="166" width="260" height="57" fill="white"/></svg>

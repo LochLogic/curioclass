@@ -9,30 +9,24 @@ credit: ours
 
 ## What the section does
 
-Days 111 to 114 build the collage: a page with the tree named, what it needs, one living thing that depends on it, a source sticker and an arrow. Day 111 starts the page, day 112 drafts a fact, day 113 adds a second detail and changes the drawing after a partner asks a question, and day 114 checks every detail against its card. Foundations finish the short vowels, with five children heard each day at the teacher table.
+Days 111 to 114 turn the plan into a collage. Save the first draft. Write one next step after 112 and another after 113. Read each back before children revise. Review five short vowels and map are, with and will before the new reader.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the collage work and a five-minute exit, after which six children, a rotating group named on the record sheet, are heard saying why. The foundations block holds sounds, words and a rotation. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Each day has two 60-minute blocks. Read the topic text aloud. Let children read taught print for themselves. Use fifteen pairs for Read, Point, Talk, Draw. An ordinary exit takes three minutes for private marks and five for six individual turns of 45 seconds. Others swap ideas with papers face down. On day 118 everyone marks both parts separately. Children may pass in public. Record only observed work as shown, shown with help or not yet seen. Return papers privately.
 
-## The ideas, at an adult's level
+## The ideas, at an adult’s level
 
-- **Draw what the words say.** A decoration is not a detail.
-- **A partner's question can change a drawing.** We add the thing that answers it.
-- **Every detail has a card.** We point to the line before we keep it.
+A picture can teach something the label leaves out. Ask a partner to point to that part. Follow each of the two tabs back to its line before keeping the detail.
 
 ## The errors, in plain words
 
-- **J:** a drawing that does not carry the detail. Draw the named feature and point to it.
-- **D, AI:** something the card never says, or a fact given to the wrong card. Point to the line and set the extra aside.
-- **A, AA:** no arrow, or a draft left as it was after a question. Add the arrow or the thing asked for.
-
-Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion.
+For J, help the speaker point to the feature that adds information. For AA, compare the request with the change. For D, put aside anything the page cannot support.
 
 ## Supplies
 
-The collage page, precut paper shapes, crayons and glue sticks, source stickers, the partner question cards, the feedback strip, the exit cards, texts 05b, 06 and 03 in large print, the cycle 17 and 18 readers and the unit record sheet.
+Prepare precut pieces, glue sticks and two feedback strips per child. Read all partner questions aloud. Allow drawing or directed placement. Use the supplied readings and paper only. Keep nuts and other plant material out of the room.
 
 ## A room with nothing
 
-Fold a sheet of paper in half for the page, tear shapes by hand and draw the source stickers on scrap. Use buttons for counters.
+Fold scrap paper into boxes and sketch the same choices in the same order. Use torn paper for counters and the talking token.

@@ -5,10 +5,10 @@ unit: 3.9
 version: draft, not yet taught
 credit: ours
 ---
-# Display caption sheet
+# Our display
 
-Used on day 117. A large sheet of chart paper for the class caption: a heading line for the display, then one sentence in each of several boxes, written by the teacher as children dictate.
+__________________________
 
-A caption sentence starts with a capital letter and ends with a period or a question mark. The teacher reads each sentence back, pointing, one word at a time. Children add a drawn picture beside their sentence if they like.
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="152" viewBox="0 0 530 152" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="526" height="148" fill="white"/></svg>
 
-A room with nothing: tape together four sheets of scrap paper and rule the boxes.
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="152" viewBox="0 0 530 152" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="526" height="148" fill="white"/></svg>

@@ -5,47 +5,34 @@ unit: 3.8
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 111 to 114
+# Private sheets
 
-Sheet E111 goes with a page of the unit's own texts, read aloud again with its picture covered; it is not made up, so say nothing about practice for it. The sheet is a strip of three pictures. Cards E112 to E114 are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of those three only.
+E111a
 
-The sheet and the cards use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. None of these cards is shown in teaching.
+Which picture shows the bird using its home on this page?
 
-## Day 111 sheet E111: page 5 of The Oak
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M68 109L68 82L16 44L20 39L73 67L128 41L131 46L81 82L82 109M10 109H170" fill="white"/><g transform="translate(76 50) scale(1)"><path d="M-25 0Q0 -6 25 0Q21 19 0 19Q-21 19 -25 0ZM-20 6L16 11M-14 14L19 5" fill="white"/></g><g transform="translate(76 40) scale(0.8)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M68 109L68 82L16 44L20 39L73 67L128 41L131 46L81 82L82 109M10 109H170" fill="white"/><g transform="translate(125 88) scale(1)"><path d="M-25 0Q0 -6 25 0Q21 19 0 19Q-21 19 -25 0ZM-20 6L16 11M-14 14L19 5" fill="white"/></g><g transform="translate(153 92) scale(0.65)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><path d="M47 108V12H126V108M10 108H170" fill="white"/><circle cx="86" cy="58" r="30" fill="white"/><g transform="translate(86 59) scale(0.86)"><path d="M-14 0L-29 -6L-19 7Q-8 22 9 11Q19 6 16 -4Q24 -24 5 -21Q-3 -20 -5 -11Z" fill="white"/><path d="M17 -14L29 -10L17 -8Z" fill="white"/><circle cx="10" cy="-15" r="1" fill="black"/><path d="M1 -4Q6 10 -15 4Z" fill="white"/><path d="M0 15V21M7 13V20" fill="white"/></g></g></svg>
 
-**Read again:** page 5 of The Oak (texts/gk-u3-05-a.md), the oak as a habitat. Show a collage page that names the oak and shows its need, water.
+<div style="break-before:page"></div>
 
-**Mark (item a):** Which picture goes next, to show who depends on the tree? Three pictures in a row, each in a ring: a songbird on its nest in the oak's branches; the oak alone in summer; a bird at a birdhouse far from any tree.
+E112a
 
-**Spoken, to the day's six (item b):** "Which words on the page tell us?"
+What fall detail could you sketch for this page?
 
-## Day 112 card E112
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="163" viewBox="0 0 540 163" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(70 82) scale(1.7)"><path d="M-8 36L-4 0H4L8 36Z" fill="white"/><path d="M-20 10C-42 2 -30 -22 -19 -21C-19 -47 18 -47 19 -21C46 -18 33 20 10 12Q0 24 -20 10Z" fill="white"/></g><rect x="145" y="4" width="390" height="155" fill="white"/></svg>
 
-**Read:** "A beech tree grows tall. Wild turkeys eat its nuts."
+<div style="break-before:page"></div>
 
-**Mark (item a):** Which strip is a fact from the card for the collage? Three strips read aloud, each with a picture: (a) "Wild turkeys eat the nuts." with a turkey under a beech; (b) "Beeches are the best trees." with a beech; (c) "Wild turkeys gobble loudly." with a turkey.
+E113a
 
-**Spoken, to the day's six (item b):** "Tell me a fact from the card that you would draft for our collage."
+Which new page answers the request?
 
-## Day 113 card E113
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 59) scale(1)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(45 59) scale(1)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(90 59) scale(1)"><path d="M-16 0H16L7 -6M16 0L7 6" fill="white"/></g><g transform="translate(135 59) scale(1)"><circle cx="0" cy="-13" r="7" fill="white"/><circle cx="13" cy="0" r="7" fill="white"/><circle cx="-13" cy="0" r="7" fill="white"/><circle cx="0" cy="13" r="7" fill="white"/><circle cx="0" cy="0" r="6" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(45 59) scale(1)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(90 59) scale(1)"><path d="M-16 0H16L7 -6M16 0L7 6" fill="white"/></g><g transform="translate(135 59) scale(1)"><path d="M-5 -17V0L-30 15L-9 8L-16 23L0 7L14 24L9 9L31 18L5 0V-17" fill="white"/></g></g></svg>
 
-**Read:** "An aspen has smooth pale bark. Its leaves flutter in the wind. Beavers eat aspen bark." A partner's question card, read aloud: "Where does the beaver get its food?"
+<div style="break-before:page"></div>
 
-**Mark (item a):** How should the drawing change to answer the question? Three drawing changes: a beaver at the trunk with an arrow from the bark to the beaver; a bigger aspen; a beaver asleep in a lodge with no link to the tree.
+E114a
 
-**Spoken, to the day's six (item b):** "Which words tell us?"
+Which checked note can stay?
 
-## Day 114 card E114
-
-**Read:** The source card, with sticker "ash card": "An ash tree has seeds with wings. Evening grosbeaks eat the seeds."
-
-**Mark (item a):** Which note does the card support? Three notes read aloud, each with a sticker "ash card": (1) "Ash seeds have no wings." (2) "Rabbits eat ash leaves." (3) "Evening grosbeaks eat ash seeds."
-
-**Spoken, to the day's six (item b):** "Show me the line."
-
-## Key (teacher)
-
-- Day 111: item a, The songbird on its nest in the oak's branches. Not yet: The oak alone in summer (J, a picture of the tree again); The bird at a birdhouse far from the tree (D, the page does not say it). Item b, "Some birds build nests in the oak." Not yet: says words about the oak alone, not the birds (J, the tree again, not who depends on it).
-- Day 112: item a, Strip (a), "Wild turkeys eat the nuts." Not yet: Strip (b), "Beeches are the best trees." (D, an opinion, not in the source); Strip (c), "Wild turkeys gobble loudly." (D, the card does not say it). Item b, Points to the nuts sentence. Not yet: points to the tall sentence for the turkey strip (B, the picture does not show the stated detail).
-- Day 113: item a, Add the beaver at the trunk, with an arrow from the bark to the beaver. Not yet: Draw a bigger aspen (J, the drawing does not carry the detail); A beaver asleep in a lodge with no link (A, facts named but not joined). Item b, "Beavers eat aspen bark." Not yet: points to the leaves sentence (J, the drawing does not carry the detail).
-- Day 114: item a, Note (3), "Evening grosbeaks eat ash seeds." Not yet: Note (1), "Ash seeds have no wings." (D, the card says the opposite); Note (2), "Rabbits eat ash leaves." (D, the card does not say it). Item b, Points to the grosbeaks sentence. Not yet: points to the winged-seeds sentence for note (3) (AI, a fact credited to the wrong source).
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="124" viewBox="0 0 540 124" style="width:100%;height:auto" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 65) scale(1)"><circle cx="0" cy="-12" r="7" fill="white"/><path d="M0 -4V22M-12 9L0 1L12 9M0 22L-9 38M0 22L9 38" fill="white"/></g><g transform="translate(40 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(60 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(80 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(100 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(120 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(140 89) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(18 18) scale(0.3)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g></g><g transform="translate(180 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 65) scale(1)"><circle cx="0" cy="-12" r="7" fill="white"/><path d="M0 -4V22M-12 9L0 1L12 9M0 22L-9 38M0 22L9 38" fill="white"/></g><g transform="translate(40 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(60 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(80 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(100 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(120 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(140 27) scale(0.42)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(18 18) scale(0.3)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g></g><g transform="translate(360 0) scale(1)"><rect x="2" y="2" width="176" height="120" fill="white"/><g transform="translate(90 65) scale(1)"><circle cx="0" cy="-12" r="7" fill="white"/><path d="M0 -4V22M-12 9L0 1L12 9M0 22L-9 38M0 22L9 38" fill="white"/></g><g transform="translate(40 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(60 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(80 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(100 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(120 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(140 110) scale(0.32)"><path d="M0 22Q-34 -2 0 -28Q34 -2 0 22ZM0 30V-13M0 8L10 -1M0 1L-9 -9" fill="white"/></g><g transform="translate(18 18) scale(0.3)"><path d="M0 30V15L-24 19L-21 11L-35 -3L-27 -5L-29 -16L-13 -10L-10 -23L-6 -17L0 -34L7 -17L13 -24L14 -9L30 -16L27 -5L36 -2L21 10L24 19L0 15" fill="white"/></g></g></svg>
