@@ -25,31 +25,31 @@ Record: To street sweepers: Clear the fallen branches. Carts cannot pass.
 
 ## Teaching C: bridge
 Claim: Carts can cross the stream now.
-Repair log: The new bridge opened yesterday.
+Repair log: The new bridge opened to carts yesterday.
 Paint note: The bridge is blue.
 
-## Held exit M
+## Held retry M
 The source map has a 1-centimeter bar labeled 28 kilometers.
 A second map shows the same region, enlarged to twice its original size.
 
-## Held exit G: Birch Crossing
+## Held retry G: Birch Crossing
 Ferry record: A ferry linked farms across the river to the market.
 Town record: New homes appeared after the ferry opened.
 
-## Held exit S
+## Held retry S
 Archive label, 2021: A harbor clerk made this record.
 The original date is missing.
 
-## Held exit C
+## Held retry C
 Display claim: All boat traffic ended when the ferry closed.
 Passenger record: The passenger ferry closed.
 Cargo record: Cargo boats still enter the harbor.
 
-## Held exit S2/S3
+## Held retry S2/S3
 Gate notice: To storekeepers: Stop hanging sacks on this gate.
 The hinges are rusted and could fail.
 
 ## Catalog label for held S2/S3
-The catalog calls the readers all visitors.
+The catalog says the notice is for all visitors.
 It says the notice aims to sell sacks.
 These are catalog guesses. Compare them with the actual gate notice.
