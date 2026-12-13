@@ -274,7 +274,12 @@ the weeks stay until the lead's calendar pass across the after-core frames.
 
 **How a check runs in 30 minutes.** A heard part (the teacher reads or plays the new text twice) and the drawing or
 writing task go to the whole class at once; the talk task is heard one student at a time, about a minute each, while
-the others work, over the two days. Each student is heard once in a check. The respond day groups students by form
+the others work, over the two days. An end-of-unit talk task may run up to about two minutes a student (Lemay,
+2026-12-13: one teacher still hears every child): then about ten are heard on the unit's last day before the check,
+while the others rehearse in pairs, and about ten on each check day. Where the talk task tells about the check's new
+text (a retell, or a cause, report or claim from it), those first ten take the check's heard part with the teacher in a
+small group (the text read twice, then its interpretive item, about four minutes) before they are heard, so every
+student answers the interpretive item at first hearing; on the first check day they do only the drawing or writing task. Each student is heard once in a check. The respond day groups students by form
 and by entry point (at most four groups; the others rehearse in pairs from the frame). No scores are stored; the
 teacher's paper sheet stays with the teacher (promise 2).
 
