@@ -9,9 +9,8 @@ credit: ours
 
 Made-up origin notes:
 A. The office notice is written by the caretaker.
-B. This copy repeats A, including its maker's words.
+B. A helper takes every word from the notice for a newsletter.
 C. A second observer independently counts the equipment.
-Separate criterion fragments: a heading goes before its details; a count needs its record.
 
 **s02-P22**
 
