@@ -58,4 +58,4 @@ Day 59 warm-up. Show only the warm-up side of practice-59.md or draw it on the b
 
 Use 30 minutes. Count for 3, model for 5, guide practice for 7, respond for 5, allow 8 for the exit and tidy for 2. Use guided minutes for the single child's scheduled observations, once each. Trade model and practice time for reserved records when needed. An adult takes partner roles and handles water. Split or skip a day if needed. Keep first attempts and revisions separate.
 
-On days 58 and 59 replace the model and guided minutes with the paper records. Take the measurement turn once on day 60 in five of those twelve minutes. Allow four minutes for the label sheet. Keep the remaining three for a single-piece turn.
+On days 58 and 59 replace the model and guided minutes with the paper records. On day 60 skip the count and use all fifteen minutes: four for the label sheet, six for the single-piece turn and five for the one measurement turn.

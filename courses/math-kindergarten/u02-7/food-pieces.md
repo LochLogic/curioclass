@@ -5,7 +5,7 @@ unit: 2.7
 stretch: 2
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read every word aloud. Use 18 point print; no independent reading.
+teacher_note: Read every word aloud. Use 18 point print; no independent reading. Enlarge or hand-draw so each mushroom card is at least 1.25 inches (3 cm) across, and cut cards, not outlines.
 ---
 # Day 43 paper food
 

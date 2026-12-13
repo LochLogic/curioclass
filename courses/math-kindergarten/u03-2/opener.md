@@ -56,4 +56,4 @@ Day 52 warm-up. Show only the warm-up side of practice-52.md or draw it on the b
 
 Use 30 minutes. Count for 3, model for 5, guide practice for 7, respond for 5, allow 8 for the exit and tidy for 2. Use guided minutes for the single child's scheduled observations, once each. Trade model and practice time for reserved records when needed. An adult takes partner roles and handles water. Split or skip a day if needed. Keep first attempts and revisions separate.
 
-Use four guided minutes for the pair panels on day 50 and two for the circle check. Wash hands after building on day 52. One adult prepares all cuts and checks the joins.
+Use four guided minutes for the pair panels on day 50 and one for the circle check. Wash hands after building on day 52. One adult prepares all cuts and checks the joins.

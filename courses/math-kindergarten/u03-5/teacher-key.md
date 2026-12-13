@@ -346,7 +346,7 @@ Tell about the outside of this partly filled design.
 
 Answer: The regular hexagon outside stays the same when the missing triangle is put back.
 
-Look for: Use the familiar partial regular-hexagon practice design, never an exit square. Hear two 45-second turns in Warm-up and four in Connected work, 4.5 minutes total. No writing in this spoken turn; teacher scribes the response. Return the observation note with day 61 practice on day 62.
+Look for: Use the familiar partial regular-hexagon practice design, never an exit square. Hear two 45-second turns in Warm-up and, after a 20-second launch, four 40-second turns in Connected work, about 4.2 minutes total. No writing in this spoken turn; teacher scribes the response. Return the observation note with day 61 practice on day 62.
 
 Samples: Shown: The outside is still this hexagon, pointing around its boundary. | Not yet seen: says replacing the inside piece changes the outside boundary.
 
