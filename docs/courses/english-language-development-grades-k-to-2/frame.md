@@ -93,7 +93,8 @@ per grade year").
   application day; for 3 and 4 before the end-of-unit writing or telling task; 1 and 2 keep the picture word bank
   and lose the cloze frame before the check. A student moves to the next entry point when the teacher's paper sheet
   shows the unit's look-fors "seen" in the end-of-unit assessment and in one course-level check, or on the school's
-  own progress check (bar item 7). Placement and exit use the school's proficiency score; Curio Class gives no
+  own progress check (bar item 7). The sheet marks each look-for shown, shown with help or not yet seen (DEFAULTS.md):
+  "seen" in this frame means shown, and "not yet" means shown with help or not yet seen. Placement and exit use the school's proficiency score; Curio Class gives no
   placement test and keeps no scores. Every unit has notes for newcomers, long-term English learners and English
   learners with disabilities, and a line on telling a language need from a learning need (APPROACH, "Sensitive
   ground": a gap in English is never read as a disability).
