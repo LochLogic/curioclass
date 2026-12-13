@@ -36,3 +36,15 @@ Plan references below are in `docs/courses/computer-science-grade-2/`. Findings 
 Each of the five days totals 30 minutes on paper. On teaching days the six practice explanations take 4.5 of eight minutes and paired exit turns take 1.5 of seven. The repeat trace is move, tap, move, tap. The six invented votes give two drawing marks and four puzzle marks. The paper fallback, private choices, one-actor panels and restrictions on personal records and simulations are explicit. The source list at u05-1.md:198-203 points to s05.md:110-123 and keeps the two pending browser checks out of classroom evidence.
 
 **Ledger and gate.** The specified lane Python executable was absent. Neither the filtered ledger command nor the course gate started. Field 8 labels reviews “planned only” (u05-1.md:176-181). Their stages, exact earlier examples and possible prior use of reserved cases remain unverified. No ledger fault is inferred from the missing check. No local gate result or new lines are available.
+
+
+## Fixes applied (2026-12-12)
+
+1. Applied. E29a now requires each child's own historical strip, with separate evidence lanes, an open abacus start, a dated Tupicocha account and the braille span. The clerk and reader comparison stays independent.
+2. Applied. Day 31 uses one prepared job account with three separate observations in s05 and u05-1. This retains the frame's 20-second allowance for one prepared answer. A full 45-second interview would require the capacity decision in report A.
+3. Applied. Unit field 7 and day 32 allow parallel 45-second turns, individual slips and up to six direct hearings, with a solo route and grade 3 follow-up. The teaching and response schedules now keep four minutes to pack.
+4. Applied. In both keys the hole must indicate seven years, by word or directed mark. The heading alone earns no credit. Moving the hole to 8 changes the answer.
+5. Applied. Each listener flags a missing element privately after both responses. Folds preserve first attempts and revisions for teacher follow-up on day 32.
+6. Applied. Removed the clock. During feedback children trace the two entries from 12 through 13 to 14.
+7. Applied. Day 28 traces a borrowed book through the scanner to the loan record and identifies the worker who needs it.
+8. Applied. All eight retry components have separate Shape lines. R3 keeps one prepared spoken cue and independently selectable evidence.
