@@ -93,7 +93,8 @@ per grade year").
   application day; for 3 and 4 before the end-of-unit writing or telling task; 1 and 2 keep the picture word bank
   and lose the cloze frame before the check. A student moves to the next entry point when the teacher's paper sheet
   shows the unit's look-fors "seen" in the end-of-unit assessment and in one course-level check, or on the school's
-  own progress check (bar item 7). Placement and exit use the school's proficiency score; Curio Class gives no
+  own progress check (bar item 7). The sheet marks each look-for shown, shown with help or not yet seen (DEFAULTS.md):
+  "seen" in this frame means shown, and "not yet" means shown with help or not yet seen. Placement and exit use the school's proficiency score; Curio Class gives no
   placement test and keeps no scores. Every unit has notes for newcomers, long-term English learners and English
   learners with disabilities, and a line on telling a language need from a learning need (APPROACH, "Sensitive
   ground": a gap in English is never read as a disability).
@@ -274,7 +275,12 @@ the weeks stay until the lead's calendar pass across the after-core frames.
 
 **How a check runs in 30 minutes.** A heard part (the teacher reads or plays the new text twice) and the drawing or
 writing task go to the whole class at once; the talk task is heard one student at a time, about a minute each, while
-the others work, over the two days. Each student is heard once in a check. The respond day groups students by form
+the others work, over the two days. An end-of-unit talk task may run up to about two minutes a student (Lemay,
+2026-12-13: one teacher still hears every child): then about ten are heard on the unit's last day before the check,
+while the others rehearse in pairs, and about ten on each check day. Where the talk task tells about the check's new
+text (a retell, or a cause, report or claim from it), those first ten take the check's heard part with the teacher in a
+small group (the text read twice, then its interpretive item, about four minutes) before they are heard, so every
+student answers the interpretive item at first hearing; on the first check day they do only the drawing or writing task. Each student is heard once in a check. The respond day groups students by form
 and by entry point (at most four groups; the others rehearse in pairs from the frame). No scores are stored; the
 teacher's paper sheet stays with the teacher (promise 2).
 
