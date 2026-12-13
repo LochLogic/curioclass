@@ -16,7 +16,23 @@ Day 104: date comparison; claim judgment; route uncertainty; original writer; do
 Day 105: legal-record contribution; later-account contribution; landing limit; voyage mechanism; crop effect; animal effect.
 Day 106: assigned date/claim, audience/purpose, source-contribution or cause/effects component. Use the same scale. Fresh invented evidence samples reasoning, not historical knowledge recovery.
 
-After each assessment: two minutes per child, sixty for thirty, untested. Choose one priority across both packets. Four five-minute groups on 106 hold at most eight children each. Hear two 45-second responses per meeting; collect paper from all. Above thirty-two children, give extra children the same written model and cue rather than adding an uncounted rotation.
+## Private notes
 
-Mark the short fresh attempt during day 106 Return and reflect: eight seconds per paper, four minutes for thirty, untested. Return with a cue that day. Remaining gaps stay open; no later repair slot is assumed.
+Allow about two minutes per packet after each check. Select one priority across both checks. Record the names of up to six children heard on day 106. Use two 45-second turns in each of the first two meetings and one in each remaining meeting. Children can pass. All children check their own marked example after the model.
 
+Copy one line per child.
+
+| Name | Priority | Heard | Access or help | Fresh evidence | Still open |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Feedback on the new card
+
+Keep the cues covered until return. Circle or copy one fitting cue, without adding another score.
+
+- Dates. Check which number counts farther back. If secure, underline the evidence that helped.
+- Clues. Check whom the words address and what action they request. If secure, mark the strongest clue.
+- Kinds. Check which record supports each part of your comparison. If secure, mark the difference.
+- Causes. Trace the cause to each result. If secure, mark where the two explanations connect.
+
+Use the last three minutes of Fresh attempt and five minutes of Return and reflect. At fifteen seconds per response, thirty take seven and a half minutes. Return each card as you finish. Leave any unread response blank on the record and keep the gap open. A successful practice response says nothing about historical details the card did not ask for.
