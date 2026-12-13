@@ -79,3 +79,28 @@ Filtered ELD ledger lookups returned planned entries for the earlier work checke
 I checked the named hosts, forms, ids, rights notes and error rationales against the unit plans. Restricted source rows, final page layouts, actual partner speech, staffing and pending sensitivity and Spanish reads remain unverified. Keep the source-to-check flags, especially the individual science crops and arrival accounts. No day files were examined.
 
 The lane Python path was missing. The shared project Python 3.13 ran the filtered ledger and year pack. The course gate stopped on permission to write its plan output before reporting a comparison. No new-line result was available.
+
+## Fixes applied (2026-12-12)
+
+Windows denied section replacements. Partly means the section change is prepared in the corresponding .md.tmp file and remains pending. Unit changes listed here are in place.
+
+- 1. Partly. Unit 20 requires different action sequences and a teller-marked detail. Section strips pending.
+- 2. Partly. Unit 20 budgets 25 listener minutes across two tables. Section and staffing pending.
+- 3. Partly. E406 covers the model and presents the reason first without the link.
+- 4. Partly. R480 uses a latch and reserves silent folder removal for the past form.
+- 5. Partly. E406, E409 and E422 each gain a minute for the last switch.
+- 6. Partly. E419 pairs each heard original with its relay inside 13 minutes.
+- 7. Partly. Day 380 retries one missed link per pair within four minutes.
+- 8. Partly. E384 requires the property-to-use link, with gesture access.
+- 9. Partly. E404 asks about left and right, then seeks proof of a new claim.
+- 10. Applied. Unit 19 now limits the flute contrast to what Door mentions, matching the section.
+- 11. Partly. E395 gives the explanation and recommendation separate prompts and marks.
+- 12. Partly. Unit 20 splits the unchanged fable after “both stuck.” Section packet directions pending.
+- 13. Partly. Day 436 distributes echo and consequence across voices before the independent reply.
+- 14. Partly. Unit 20 separates after from both clauses. Section cue pending.
+- 15. Partly. E429 offers the same duck and bridge in three positions.
+- 16. Partly. E391 shuffles the three views after the ordered reading.
+- 17. Partly. E440 and E443 route either repetition or missing uptake to the next Return.
+- 18. Partly. Day 426 has the respondent relay the original fact and the third child confirm.
+- 19. Partly. Unit 19 distinguishes the chart through 420 from the independent reply on 425. Section pending.
+- 20. Applied. Units 17 to 20 use three marks and leave unobserved cells blank.
