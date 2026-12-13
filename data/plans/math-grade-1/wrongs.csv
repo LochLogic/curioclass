@@ -516,3 +516,61 @@ s01-P9-rep-1,"9 marks, one shape in two columns",,,D,One shape recorded twice.
 s01-P9-rep-2,Marks with no labels,,,G,Columns left unlabeled.
 s01-P9,One fewer mark than slips,,,E,A slip left out.
 s01-P10-rep-1,3,,3,E,One answer left without a mark.
+s01-Ret11a,"7, 8, 9, 10 with seven said as a step",,,A,Counts the start.
+s01-Ret11b,"6, the stopping word after counting up from 2",6,6,B,Reports the endpoint.
+s01-P11-rep-1,6 with four said as the first step,4+3-1,6,A,Counts the start.
+s01-P11-rep-1,Lifts the cover and counts every square from one,,,C,Recounts the kept group.
+s01-P11-rep-2,"8, the red count, with no links",8,8,F,Larger count used as the extras.
+s01-P11-rep-2,"8 after counting up seven, eight",,,B,Reports the stopping word.
+s01-P11-link-1,A puppy mark left with no link while a kitten also has none,,,E,One mark left out of the matching.
+s01-P11-link-2,A frog mark left with no link while a kitten also has none,,,E,One mark left out of the matching.
+s01-P11-fix-1,3,3,3,H,"Counts the three groups, not the choices."
+s01-P11-fix-2,4,4,4,F,Uses the kitten count as the extras.
+s01-Ret12a,"6, 7, 8, 9, 10 with six said as a step",,,A,Counts the start.
+s01-Ret12b,"9, ten said as the first step back",10-2+1,9,A,Counts the start as a step.
+s01-P12-rep-1,3,3,3,H,"Counts the three groups, not the marks."
+s01-P12-hats-total,13 with eight said as a step,8+4+2-1,13,A,Counts the start.
+s01-P12-hats-total,3,3,3,H,Counts groups.
+s01-P12-hats-more,"8, the sun hat count, with no dots",8,8,F,Larger count used as the difference.
+s01-P12-hats-more,"8 after four dots, five to eight",,,B,Reports the stopping word.
+s01-P12-blocks-total,14 with nine said as a step,9+5+1-1,14,A,Counts the start.
+s01-P12-blocks-total,3,3,3,H,Counts groups.
+s01-P12-blocks-more,"9, the block count, with no dots",9,9,F,Larger count used as the difference.
+s01-P12-blocks-more,"9 after four dots, six to nine",,,B,Reports the stopping word.
+s01-P12-card,14 after five dots,14,14,B,Reports the stopping word.
+s01-P12-card,6 with nine given a dot,14-9+1,6,A,Counts the start as a step.
+s01-P12-label,"One fewer than the marks in a group, a stroke skipped",,,E,A mark left out of the count.
+s01-Ret13a,"13, 14, 15, 16, 17, 18 with thirteen said as a step",,,A,Counts the start.
+s01-Ret13b,10 with nine said as a step,9+2-1,10,A,Counts the start.
+s01-P13-rep-1,11 with eight said as the first step,8+4-1,11,A,Counts the start.
+s01-P13-rep-2,"8, the stroke across the bundle skipped",5+4-1,8,E,One mark left out.
+s01-P13-rep-3,3,3,3,H,Counts the three groups.
+s01-P13-oral-1,"9, every pet counted",5+3+1,9,x,"Answers the total, not the named group."
+s01-P13-oral-2,"5, the rabbit count",5,5,F,Larger count used as the difference.
+s01-Ret14a,"13, 14, 15, 16, 17 with thirteen said as a step",,,A,Counts the start.
+s01-Ret14b,12 with nine said as a step,9+4-1,12,A,Counts the start.
+s01-P14-rep-1,"7, the larger group",7,7,F,Larger count used as the extras.
+s01-P14-rep-2,"17, the stopping word",17,17,B,Reports the endpoint.
+s01-P14-q-1,"4, the kitten count",4,4,F,Larger count used as the difference.
+s01-P14-q-2,"14, every hat counted",8+4+2,14,x,"Answers the total, not the named group."
+s01-P14-q-3,"8, the sun hat count",8,8,F,Larger count used as the difference.
+s01-P14-q-3,8 after six steps up from 2,,,B,Reports the stopping word.
+s01-P14-q-4,"10, every animal counted",3+4+3,10,x,"Answers the total, not the named group."
+s01-P14-f-1,11 with the start said as a step,9+3-1,11,A,Counts the start.
+s01-P14-f-2,13 with the start said as a step,10+4-1,13,A,Counts the start.
+s01-P14-f-3,17 with the start said as a step,15+3-1,17,A,Counts the start.
+s01-P14-f-4,12 with the start said as a step,8+5-1,12,A,Counts the start.
+s01-P14-f-5,14 with the start said as a step,14+1-1,14,A,Counts the start.
+s01-P14-f-6,"17, the stopping word",17,17,B,Reports the endpoint.
+s01-P14-f-7,"13, the stopping word",13,13,B,Reports the endpoint.
+s01-P14-f-8,"18, the stopping word",18,18,B,Reports the endpoint.
+s01-P14-f-9,"20, the stopping word",20,20,B,Reports the endpoint.
+s01-P14-f-10,"19, the stopping word",19,19,B,Reports the endpoint.
+s01-Ret15a,"14, 15, 16, 17, 18 with fourteen said as a step",,,A,Counts the start.
+s01-Ret15b,"15, the stopping word",15,15,B,Reports the endpoint.
+s01-P15-rep-1,10 with seven said as the first step,7+4-1,10,A,Counts the start.
+s01-P15-rep-1,Lifts the cover and counts every square from one,,,C,Recounts the kept group.
+s01-P15-q-total,3,3,3,H,"Counts the groups, not the slips."
+s01-P15-q-compare,The bigger group's count given as the answer,,,F,Larger count used as the difference.
+s01-P15-rep-2,"9, the larger group",9,9,F,Larger count used as the extras.
+s01-P15-rep-2,"9 after three dots, seven to nine",,,B,Reports the stopping word.
