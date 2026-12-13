@@ -13,7 +13,7 @@ Days 74 to 76 finish the unit. On day 74 each child describes a familiar weather
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 74 and day 75 are check days: the records they collect are the O1 and E1 look-fors, the D1 publication, the N1 narrative and the P1 sound record, and no exit follows. Day 76 is a response day: no record is collected, and the fresh retry is for support only.
+Each day is 120 minutes in two blocks of 60. Day 74 and day 75 are check days: the records they collect are the O2 and E1 look-fors, the D1 publication, the N1 narrative and the P1 sound record, and no exit follows. Day 76 is a response day: no record is collected, and the fresh retry is for support only.
 
 ## The ideas, at an adult's level
 
@@ -29,10 +29,16 @@ Each day is 120 minutes in two blocks of 60. Day 74 and day 75 are check days: t
 
 Wrong examples are said by a puppet, never by a child. A child who prefers not to speak points to the drawing; the teacher reads the dictation.
 
+## Private turns
+
+Use six groups of five on day 74. On day 75 cover the words on each strip and reveal one mark at a time. Note each speaker by name. Use shown, shown with help or not yet seen for observed work. Keep unheard cells blank. Return papers privately after all linked answers. Anyone may pass in public talk.
+
 ## Supplies
 
-The finished drafts and drawings, written feedback, the O1 group list, the three E1 strip sets, a shared device for typing and a paper copy, chart paper, the record sheets, the unit record sheet and the fresh retry card.
+The finished drafts and drawings, written feedback, the O2 group list, the three E1 strip sets, a shared device for typing and a paper copy, chart paper, the record sheets, the unit record sheet and the fresh retry card.
 
 ## A room with nothing
 
 Use chart paper for the typed piece and hand-drawn strips for E1.
+
+Keep the class file offline and anonymous. Read each choice back. A chart preserves the words if the device fails. Leave the device observation open. On day 76 choose the most frequent need and give one fresh try without a mark.

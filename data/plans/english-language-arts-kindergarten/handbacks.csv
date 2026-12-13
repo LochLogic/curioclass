@@ -105,51 +105,51 @@ from_day,to_day,what,where,minutes,error,note
 53,54,s02-X53a,warm-up,0,B,"Return with E53. Choose B, C or AD for the single warm-up repair."
 54,55,s02-X54v2,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to its event picture, then one fresh card"
 55,56,s02-X55b,repair,5,AE,"one repair, the more common of AE and AF: add where or when to the sentence and say it back"
-55,56,s02-X55a,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+55,56,s02-X55a,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 56,57,s02-X56a,repair,5,AJ,"one repair, the more common of AJ, AK and AL: circle the first word and change its first letter"
-56,57,s02-X56b s02-X56c s02-X56d,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
-57,58,s02-X57v2,repair,5,J,"one repair, the more common of J and AV: order the four cards while rereading first, then and last"
+56,57,s02-X56b s02-X56c s02-X56d,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+57,58,s02-X57v2,repair,5,J,Trace a missed link with pictures fixed in story order. Choose J or AV.
 58,59,s02-X58a,repair,5,D,"one repair, the most missed of D, E and AD (the other two go to small groups in the foundations rotation): redraw one spoken detail"
-58,59,s02-X58b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+58,59,s02-X58b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 59,60,s02-X59v2,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to an event picture"
 60,61,s02-X60bv2,repair,5,I,"one repair, the more common of H and I: match an action sentence to an event picture"
-60,61,s02-X60av2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+60,61,s02-X60av2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 61,62,s02-X61v2,repair,5,J,"one repair, the more common of J and AV: order three cards while rereading the transition words"
 62,64,s02-X62av2,reteaching,5,A,"one repair inside the targeted reteaching, day 63 is a check: reread the exact sentence and match its detail to the face"
 62,64,s02-X62bv2,reteaching,0,A,"Return both E62 observations privately. Share the five-minute A contrast with s02-X62av2, linking a face to the action."
-63,64,s02-S1b,reteaching,5,H,one repair inside the targeted reteaching: reread the place sentence and choose its picture
+63,64,s02-S1a s02-S1b s02-S1c,reteaching,10,H,"Five minutes for place, five for actor or event with Pip."
 64,65,s02-R1,repair,5,AV,"one repair, the more common of J and AV: add a card for each missing event while rereading"
 65,66,s02-X65,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to an event picture"
 66,67,s02-X66av2,repair,5,D,"one repair, the more common of D and A: redraw one spoken detail"
-66,67,s02-X66bv2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+66,67,s02-X66bv2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 67,68,s02-X67bv2,repair,5,AE,"one repair, the more common of H, AE and AF: recast with who and what happened, then add where or when"
-67,68,s02-X67av2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+67,68,s02-X67av2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 68,69,s02-X68av2,repair,5,I,"one repair, the more common of I and AH: match an action sentence to an event picture"
-68,69,s02-X68bv2,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+68,69,s02-X68bv2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 69,70,s02-X69b,repair,5,AW,"one repair, the more common of AG and AW: model a question that learns a missing detail"
-69,70,s02-X69a,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+69,70,s02-X69a,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 70,71,s02-X70a,repair,5,G,"one repair, the more common of G and H: match the person who acts to the who box"
-70,71,s02-P1b1 s02-P1b2 s02-X70b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
-70,77,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-70,77,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-70,77,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
-70,78,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
-70,78,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
-70,78,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
+70,71,s02-X70b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+70,77,s02-C70a,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,77,s02-C70b,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,77,s02-C70c,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
+70,78,s02-C70a,assessment,0,,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
+70,78,s02-C70b,assessment,0,,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
+70,78,s02-C70c,assessment,0,,"the record kept on day 70 is carried into day 78, not collected again; no child minutes"
 71,72,s02-X71a,repair,5,AH,"one repair, the more common of AH and X: order three picture cards while rereading first, next and then"
-71,72,s02-X71b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+71,72,s02-X71b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 72,73,s02-X72a,repair,5,AG,"one repair, the more common of AG and AW: add a reaction card to the arc"
-72,73,s02-X72b,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+72,73,s02-X72b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 72,75,s02-N1,assessment,0,AG,"the day 72 draft, revised on day 73 and edited on day 74, is scored after class from the kept work; no child minutes"
-73,74,s02-X73b,feedback,5,AI,one repair inside the returned written feedback: add words beside the draft that answer the partner
-73,74,s02-X73a,Feedback returned,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+73,74,s02-X73b,feedback,5,AI,Return written cues privately. Allow the writer to edit independently.
+73,74,s02-X73a,feedback,0,,Return written cues privately. Allow the writer to edit independently.
 75,76,s02-E1a,reteach,10,AJ,"response group by the days 70 to 75 records, the one error most missed: circle the first word, change its first letter; five minutes of a fresh retry follow"
-75,77,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-75,77,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-75,77,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
-75,78,s02-C75a,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
-75,78,s02-C75b,assessment,0,A,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
-75,78,s02-C75c,assessment,0,L,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+75,77,s02-C75a,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,77,s02-C75b,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,77,s02-C75c,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
+75,78,s02-C75a,assessment,0,,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+75,78,s02-C75b,assessment,0,,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
+75,78,s02-C75c,assessment,0,,"the record kept on day 75 is carried into day 78, not collected again; no child minutes"
 76,80,s02-X76,Partner return,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 77,79,c1-M01,Response groups,1,C,point and slide along the print
 77,79,c1-M02,Response groups,1,D,touch the first and last letter
@@ -329,3 +329,19 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-Y10b,Response groups,1,N,"two cards, whole and part"
 159,160,c2-Y12b,Response groups,1,J,"hear again, point to the picture"
 159,160,c2-Y16b,Response groups,1,O,"hear again, draw the animal"
+58,59,s02-M2av2 s02-M2b,map,15,,First fifteen only. Return written cues and hear revisions privately.
+67,69,s02-T1av2 s02-T1bv2 s02-T1cv2 s02-T1dv2 s02-T1ev2 s02-T1fv2 s02-T1gv2,revision,10,,Both groups use private comments for a new oral try. Record only heard changes.
+67,69,s02-H1a s02-H1b s02-H1c s02-H1d s02-H1e s02-H1f s02-H1g,retry,10,,Return private cues. Use five two-minute groups of up to five for missed prompts. Leave any unheard cells open for days 77 and 78.
+68,69,s02-H1h,formation,10,,Return written feedback for revision before scoring on day 75.
+70,71,s02-C70a s02-C70b s02-C70c,foundations,10,,Return the cycle check and try a fresh order.
+75,76,s02-C75a s02-C75b s02-C75c,foundations,10,,Return the pattern check and retry. Leave unheard cells for days 77 and 78.
+70,75,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+70,75,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+72,75,s02-M1av2 s02-M1b s02-C1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+73,75,s02-M2av2 s02-M2b s02-V1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+74,76,s02-O2a s02-O2b s02-O2c,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
+75,76,s02-N1 s02-D1 s02-E1b,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
+75,76,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,5,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-M1av2 s02-M1b s02-C1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-M2av2 s02-M2b s02-V1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.

@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Days 70 to 73 turn each child's plan into a draft. Day 70 drafts the character and setting; day 71 the three events in order, with plural nouns said aloud; day 72 the ending and the reaction, and a partner question; day 73 the peer question and one added detail. Alongside, the teacher hears each child in a short oral battery: plurals, question words and where-words (G1), the meaning of a word from a card (M1, M2), a spoken sentence expanded (C1), and the sounds of the cycle (P1). Two fifteens split each task across days, so no one is observed twice.
+Days 70 to 73 turn each child's plan into a draft. Day 70 drafts the character and setting; day 71 the three events in order, with plural nouns said aloud; day 72 the ending and the reaction, and a partner question; day 73 the peer question and one added detail. Alongside, the teacher hears each child in a short oral battery: plurals, question words and where-words (G1), the meaning of a word from a card (M1, M2), a spoken sentence expanded (C1), and the sounds of the cycle (P1). Split G1, M1 and C1 into halves of fifteen. For M2 retain the first half's day 59 revisions. Hear six different children for P1 on days 70 to 73 and 75.
 
 ## How the days run
 
@@ -31,6 +31,10 @@ Each day is 120 minutes in two blocks of 60. The topic block ends with a five-mi
 - **AI:** a draft left unchanged after a good question.
 
 Wrong examples are said by a puppet, never by a child. Weather stories keep safe endings.
+
+## Private turns
+
+Rotate five groups of six across short exit interviews. Note each speaker by name. Use shown, shown with help or not yet seen for observed work. Keep unheard cells blank. Return papers privately after all linked answers. Anyone may pass in public talk.
 
 ## Supplies
 

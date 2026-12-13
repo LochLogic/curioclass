@@ -13,12 +13,12 @@ Days 59 to 63 read one long story, Yusuf and the Parcel, in five parts, one part
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. On days 59 to 62 the topic block ends with a five-minute exit, a card read twice, answered by pointing, sorting or speaking. Day 63 has no exit; its three asks are the check. Day 64 has no new exit; its retell is the record.
+Each day is 120 minutes in two blocks of 60. On days 59 to 62 the topic block ends with a five-minute exit, a story page read again before children mark or speak. Day 63 has no exit; its three asks are the check. Day 64 has no new exit; its retell is the record.
 
 ## The ideas, at an adult's level
 
 - **The story is one story.** The map grows across the days; the character, the place now and the change are all on one wall.
-- **A character acts.** The parcel is not a character; the person who carries it is.
+- **A character acts.** Look for someone who does something.
 - **A place word tells where.** In, by and on say where something is.
 - **A retell is in order.** First, next, last, with every important event.
 - **A feeling is shown, not only named.** A face that falls, a lean on an arm.
@@ -31,6 +31,10 @@ Each day is 120 minutes in two blocks of 60. On days 59 to 62 the topic block en
 - **Z, AA, AC, AB:** where answered with when, a place word reversed, a feeling word given only its other meaning, a question that is not about the word.
 
 Wrong examples are said by a puppet, never by a child. The story keeps weather safe: nothing outdoors is acted, no disaster images, and the ending is warm.
+
+## Private turns
+
+Rotate five groups of six across short exit interviews. Note each speaker by name. Use shown, shown with help or not yet seen for observed work. Keep unheard cells blank. Return papers privately after all linked answers. Anyone may pass in public talk.
 
 ## Supplies
 

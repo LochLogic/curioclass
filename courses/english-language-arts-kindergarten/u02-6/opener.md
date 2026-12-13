@@ -13,7 +13,7 @@ Days 54 to 58 read a second weather story, Priya at the Window, and map it in th
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block ends with a five-minute exit, a card read twice by the teacher, answered by pointing, sorting, drawing or speaking. Every child marks pictures on paper; six children, a different six each day, are asked for their reasons. Every day starts with five minutes that repair one thing from the day before.
+Each day is 120 minutes in two blocks of 60. The topic block ends with a five-minute exit, a card read twice by the teacher, answered by pointing, sorting, drawing or speaking. Hear six different children each day. Ask for evidence only where the prompt calls for it. On day 58 the return follows the weather inquiry.
 
 ## The ideas, at an adult's level
 
@@ -29,10 +29,14 @@ Each day is 120 minutes in two blocks of 60. The topic block ends with a five-mi
 - **G, H, I:** an object named as a character, a place the card does not give, a minor thing named instead of the event. Match the person who acts to the who box, and an action sentence to its picture.
 - **AE, AF:** a fragment, or the same short sentence said again. Say who and what happened, then add where or when.
 - **AJ, AK, AL:** a lowercase first word, a lowercase I, a wrong name for a mark. Circle the first word and change its first letter; find I in a model strip; match a heard telling to its period and a heard ask to its question mark.
-- **J, AV:** events out of order, or only one event told. Order the cards while rereading first, then, last.
+- **J, AV:** events out of order, or only one event told. Trace the fixed pictures as you reread.
 - **D, E, AD:** a drawing of something other than the fact, a voice too quiet to hear, a prefix ignored.
 
 Wrong examples are said by a puppet, never by a child. Weather is shown by pictures or the closed window; no child is asked about weather at home or what the family wears.
+
+## Private turns
+
+Rotate five groups of six across short exit interviews. Note each speaker by name. Use shown, shown with help or not yet seen for observed work. Keep unheard cells blank. Return papers privately after all linked answers. Anyone may pass in public talk.
 
 ## Supplies
 

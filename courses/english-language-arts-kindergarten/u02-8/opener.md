@@ -34,6 +34,10 @@ Each day is 120 minutes in two blocks of 60. The topic block ends with a five-mi
 
 Wrong examples are said by a puppet, never by a child. Weather stories keep safe endings; no disaster images and no retelling of real events from a child's life.
 
+## Private turns
+
+Rotate five groups of six across short exit interviews. Note each speaker by name. Use shown, shown with help or not yet seen for observed work. Keep unheard cells blank. Return papers privately after all linked answers. Anyone may pass in public talk.
+
 ## Supplies
 
 Chart paper for the class arc, paper arcs for each child, the arc cards, the writing-process poster, crayons, the exit cards, the T1 and H1 record sheets and the unit record sheet; one shared device and a paper copy for the day 69 demonstration.

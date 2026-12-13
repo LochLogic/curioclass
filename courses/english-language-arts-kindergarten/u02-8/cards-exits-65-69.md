@@ -5,34 +5,27 @@ unit: 2.8
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 65 to 69
+# Private exit cues | 65-69
 
-Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they are not made up, so the teacher only makes their pictures. For the made-up cards (days 65, 66 and 69), say aloud each time: "This card is made up for practice." Read each card twice with its picture. Print "invented for practice" in small letters at the foot of every made-up card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. None of these cards or pictures is shown in teaching.
+Teacher copy. Read one cue at a time. For invented cards say "This is made up for practice." Read the account twice. Read book pages with pictures unless marked words only. Mix the pictures. Never read drawing instructions aloud. Keep work private.
 
 ## Day 65
 
-**Story card:** "At the school gate, hot sun shines on Mina and her aunt. They step under a tree. Mina feels glad it is cool." Three boxes: who, where, what happens. Six plan cards: Mina and her aunt; a bicycle; the school gate; the park; they step under the tree; the sun alone. **Ask:** "Put the plan cards in their boxes." Six children: "Which words told you?"
+“At the school gate, hot sun shines on Mina and her aunt. They step under a tree. Mina feels glad it is cool.” Mix separate paired portraits of Mina with her aunt or with a child, school gate, park, stepping into shade and running back indoors. “Mark the people.” “Show where they start.” “Choose what they do.” “Which words helped you?”
 
 ## Day 66
 
-**Card E66**, invented for practice, read aloud twice: "Puff is a small cloud with a gray hat. Puff carries a tiny umbrella." **Item a:** an empty drawing box. "Draw Puff with the two details the card gives." **Item b**, six children, each with their drawing: "Tell me one more detail you could add to your drawing of Puff."
+(RL.K.3, SL.K.4). Read twice: "Puff is a small cloud with a gray hat. Puff carries a tiny umbrella." Give each child a blank box. s02-X66av2: "Draw Puff with the two details the card gives." Separately ask the six, s02-X66bv2: "Tell me one more detail you could add to your drawing of Puff."
 
 ## Day 67
 
-**Story page:** page 1 of Priya at the Window (texts/gk-u2-02.md, selection b), read aloud again, words only. **Item a:** three pictures, a kitchen window on a rainy afternoon; the same window on a sunny morning; a bus shelter. "Which picture shows where and when?" **Item b**, six children: "Say a longer sentence about the place."
+(L.K.1f, RL.K.3). Priya at the Window, page 1, read again, words only. **X67av2.** "Which picture shows where and when?" (the kitchen window on a rainy afternoon; the same window on a sunny morning; a bus shelter). **X67bv2.** To six, start with “Priya kneels.” "Say a longer sentence about the place."
 
 ## Day 68
 
-**Story page:** section 4, page 2, of Yusuf and the Parcel (texts/gk-u2-03.md), read aloud again, words only. **Item a:** five pictures: Yusuf hears a rumble and presses his nose to the window; the plow pushes the snow to the side; the big flakes turn small; the orange light alone; the lamp post alone. "Which three pictures show things that happen in the story?" **Item b:** the same three pictures. "Put them in the order the words tell."
+(RL.K.3, W.K.3). Yusuf and the Parcel, section 4, page 2, read again, words only. **X68av2.** "Which three pictures show things that happen?" (plow pushing snow, Yusuf opening the window, flakes shrinking, plow backing away, Yusuf pressing his nose to the window). **X68bv2.** On a separate strip, "Put them in the order the words tell." Before revealing the five choices, have children sketch a change they heard.
 
 ## Day 69
 
-**Story card:** "Fog lifts. Ona sees the hill again, grins and waves." **Item a:** three pictures, Ona grinning and waving; Ona looking at the ground; the hill alone. "Which picture shows how Ona reacts?" **Item b**, six children: "Ask the writer one question to learn more."
+(W.K.3, W.K.5). Read the invented card. “Fog lifts. Ona sees the hill again.” **X69a.** “Draw what Ona does when she sees it.” No choices.  Ask six privately, "Ask the writer one question to learn more."
 
-## Key (teacher)
-
-- Day 65: Mina and her aunt in who; the school gate in where; they step under the tree in what happens. Not yet: the bicycle as who (G); the park as where (H); the sun alone as the event (I).
-- Day 66: The drawing shows the gray hat and tiny umbrella. For the oral answer accept a card detail or a detail identified as imagined, such as a smile. Mark the drawing and the oral response separately (D, A).
-- Day 67: a, the kitchen window on a rainy afternoon; not yet: the sunny morning or the bus shelter (H). b, a complete sentence with where or when ("Priya kneels by the kitchen window on a rainy afternoon."); not yet: the short sentence again (AF); "kitchen window" (AE).
-- Day 68: a, Yusuf at the window, the plow pushes the snow, the flakes turn small; not yet: the orange light alone or the lamp post alone as an event (I). b, in that order; not yet: the plow before the rumble (AH).
-- Day 69: a, Ona grinning and waving; not yet: the hill alone (AG). b, a question about a missing detail ("Who does Ona wave to?"); not yet: "What is for lunch?" (AW).

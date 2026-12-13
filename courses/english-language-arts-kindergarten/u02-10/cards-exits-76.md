@@ -5,14 +5,10 @@ unit: 2.10
 version: draft, not yet taught
 credit: ours
 ---
-# Fresh retry card, day 76
+# Private exit cues | 76
 
-Say aloud: "This card is made up for practice. Nothing is marked today." Read the card twice. Print "invented for practice" in small letters at the foot of the card. Children do not read it; you read it aloud. It is not shown in teaching.
+Teacher copy. Read one cue at a time. For invented cards say "This is made up for practice." Read the account twice. Read book pages with pictures unless marked words only. Mix the pictures. Never read drawing instructions aloud. Keep work private.
 
-## The card
+## Day 76
 
-**Draft card:** "Wind blew. I ran." A partner asks: "Where did you run?" **Ask:** "Say the words you will add."
-
-## Key (teacher)
-
-Words that name a place ("I ran to the barn." "I ran home.") meet. The draft said again or nothing added (AI) is not yet. No record is kept for this retry; it informs the next day of teaching only.
+Only for an unchanged draft, read twice. "Wind blew. I ran." Pip asks "Where did you run?" Say "Say the words you would add." Leave the retry unmarked.

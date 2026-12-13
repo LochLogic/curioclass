@@ -5,20 +5,42 @@ unit: 2.6
 version: draft, not yet taught
 credit: ours
 ---
-# Sort cards: weather, information, story
+# Read each card aloud
 
-Nine picture cards for pairs on day 58, hand-drawn, plus three heading cards: **seen weather**, **information**, **story event**.
+Observation     |     Information from a page     |     Story event
 
-## The nine cards
+---
 
-- Seen weather: the sky through the window; a printed scene of a gray sky; rain on the glass.
-- Information: a sentence card "Rain falls from clouds." with a cloud picture; a sentence card "Snow is ice." with a snowflake picture; a card from the reading about drops.
-- Story event: Tomas holds a hand out to the first drop; Priya writes in her notebook; the woman speaks to the people.
+I see gray sky through the glass.
 
-## How to use them
+---
 
-The teacher reads each card aloud. A pair puts each card under the heading it belongs to and says why in one sentence. The class rereads two pages of the weather reading and the sorted cards are checked against them.
+Priya calls Dev.
 
-## Key (teacher)
+---
 
-Seen weather is something the child can see now. Information is a true fact from a book or a page. A story event is something a character does in a made-up story. No card in this set is an exit card.
+Read Weather Changes, page 4, first sentence.
+
+---
+
+I see a patch of blue.
+
+---
+
+Read Clouds, page 1, first sentence.
+
+---
+
+Grandma Rosa packs apples.
+
+---
+
+I see a branch moving.
+
+---
+
+Read Warmer and Cooler, page 3, first sentence.
+
+---
+
+Dev looks up from his book.
