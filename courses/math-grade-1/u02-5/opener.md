@@ -17,7 +17,7 @@ One unmatched quantity serves as both the missing addend and the difference. The
 
 ## Errors to listen for
 
-E: distinguish the extra from the larger group. D: rebuild the whole from its parts. A: read the equal sign in both orientations. Use the unit register for other errors and teacher feedback.
+E: distinguish the extra from the larger group. D: rebuild the whole from its parts. A: read the equal sign in both orientations. H: count only the new pieces after the start. Use the unit register for other errors and teacher feedback.
 
 Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Synthesis and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
 

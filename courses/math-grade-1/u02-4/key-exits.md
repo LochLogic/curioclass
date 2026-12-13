@@ -69,7 +69,7 @@ Shape: Generate a solution equation from the removal situation equation.
 
 ## E36
 
-What story fits this equation?
+What story could start with a mystery group?
 
 **Answer.** One actor starts with 11, adds 9 and ends with 20.
 

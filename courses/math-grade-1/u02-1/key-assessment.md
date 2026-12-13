@@ -160,7 +160,7 @@ Mark one truth choice beside the side-by-side pictures. Check the marked side va
 
 Shape: Independent equality judgment on the retained picture strip.
 
-- **A.** False; there is no operation. Treats equals as a command to calculate.
+- **J.** False; there is nothing to add or take away. Rejects an equation that has no operation.
 
 ## Q34b
 

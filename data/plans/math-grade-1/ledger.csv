@@ -679,7 +679,7 @@ math-grade-1,u05-3,,case,Day 107 audit the supplied endpoint and a caption,"Prac
 math-grade-1,u05-3,,case,E104 combined destination mat,Reserved paper: 29 + 57 = 86. Seven tens and sixteen ones become eight tens and six ones. Keep unit 4's 64 exchange off the exit.,planned,
 math-grade-1,u05-3,,case,E105 bridge between like units and adding on,Reserved paper: both paths for 46 + 28 = 74.,planned,
 math-grade-1,u05-3,,case,E106 trace the thirteen in an equation record,"Reserved paper: 57 + 16 = 73. Locate the six old tens, the thirteen ones and the new ten in the three written lines.",planned,
-math-grade-1,u05-3,,case,E107 generate an independent endpoint record,"Reserved paper: 85 + 15 = 100, ten tens and no ones.",planned,
+math-grade-1,u05-3,,case,E107 generate an independent endpoint record,Not used. Replaced by E107 seventy-nine and thirteen record in this section: 85 + 15 = 100 repeated the day 107 endpoint model in new numbers.,planned,
 math-grade-1,u05-4,,term,altogether,review of math-kindergarten u04-1 day 64 [altogether]; How many in both groups.,planned,no
 math-grade-1,u05-4,,term,equals,review of math-kindergarten u04-4 day 78 [equals]; Same quantity when checking an equation.,planned,no
 math-grade-1,u05-4,,term,exchange,review of math-grade-1 u04-5 [exchange]; planned only; Recall with a marked trade before practice.,planned,no
@@ -688,7 +688,7 @@ math-grade-1,u05-4,,routine,One-link P5 private rotation,"Hear fifteen children 
 math-grade-1,u05-4,,routine,Book inventory label audit,"Day 109 partners check an existing 77-book label, swap deliveries and revise it to 91. The independent two-shelf record stays reserved.",planned,
 math-grade-1,u05-4,,case,Day 109 invented cart inventory,Practice: verify 65 + 12 = 77. Swap the delivery of 12 for 26 and revise the existing label by the 14 extra books. Check 65 + 26 = 91.,planned,
 math-grade-1,u05-4,,case,E108 finish an initial move between two two-digit groups,Reserved paper: 49 + 23 = 72. Only the starting numbers are supplied. The child chooses and explains the first move.,planned,
-math-grade-1,u05-4,,case,E109 Mina's two shelves,"Reserved paper: one unnamed child counts 38 books and 29 books, 67 altogether. Use an empty two-shelf record. Say the story is invented for practice.",planned,
+math-grade-1,u05-4,,case,E109 Mina's two shelves,"Reserved paper: invented for practice, Mina counts 38 books and 29 books, 67 in all. One actor; an empty two-shelf record; no shelves on cart cards.",planned,
 math-grade-1,u05-4,,case,P1 retained unchanged tens,Reserved record: 54 + 3 = 57.,planned,
 math-grade-1,u05-4,,case,P2 retained whole-tens addition,Reserved record: 36 + 20 = 56.,planned,
 math-grade-1,u05-4,,case,P3 retained single-digit trade,Reserved record: 48 + 5 = 53.,planned,
@@ -1315,3 +1315,8 @@ math-grade-1,u01-4,15,routine,Written component feedback before later revision a
 math-grade-1,u01-4,15,routine,Use a quiet known center during counting conferences,review of math-kindergarten u01-4 day 15. Day 15: survey questions on the child's own display while half B is heard.,written,
 math-grade-1,u01-4,15,case,Day 15 repairs: keep 7 count on 4; match 9 and 6,Practice repairs for day 14 errors A or C and F or B; retrieval 14 to 18 and 15 - 13.,written,
 math-grade-1,u01-4,16,none,Unit 1 check day,"Check day for unit 1: C1 and D1 revised once and scored, D2 cloud creatures; nothing new taught.",written,
+math-grade-1,u05-1,,routine,Puppet wrong example beside the right one,"review of math-grade-1 u01-1 day 3 [Puppet wrong example beside the right one]; unit 5 shows C, D, E, A and B only after the right example.",planned,
+math-grade-1,u05-1,,routine,Paper exit with the rotating six heard,"review of math-grade-1 u01-1 day 1 [Paper exit with the rotating six heard]; unit 5 hears the six in Synthesis, 45 seconds each, roster 19 to 24 on day 96.",planned,
+math-grade-1,u05-1,,routine,Partner rounds with a counters check and retry,review of math-grade-1 u01-1 day 6 [Partner rounds with a counters check and retry]; days 99 and 103 check movement cards with a sketch or sticks.,planned,
+math-grade-1,u05-1,,routine,Return and repair,"review of math-kindergarten u01-1 day 2 [Return and repair]; ten minutes each day 97 to 109: five for one priority move, five for a fresh retry.",planned,
+math-grade-1,u05-3,,case,E107 seventy-nine and thirteen record,"Reserved paper: 79 + 13 = 92 from an empty mat, for example 70 + 10 = 80, 9 + 3 = 12, 80 + 12 = 92. E shows 79 + 13 = 80 = 92; A gives 82. Keeps the exit off the day 107 endpoint model.",planned,
