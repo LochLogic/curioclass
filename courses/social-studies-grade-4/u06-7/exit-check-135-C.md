@@ -11,6 +11,6 @@ credit: ours
 Use only your assigned held card C.
 [[C3-X135-C]]
 
-**Retry box**
+**Exit box for this retry**
 
 {work}
