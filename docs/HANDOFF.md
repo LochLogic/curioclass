@@ -107,7 +107,8 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    the six elective pull requests' gate lines; a final-read recipe for days (about 270 new days and about 1,500
    older K to 3 days wait for it); a design for the scripted DATA job and the job packet, for Lemay's go; effort and
    true-result columns in the lanes' usage.csv (done, PR #1249). The DATA and packet changes went in before the pool
-   (Lemay, 2026-12-12; PR #1255). Still open from the post-session review: whether to lift the non-core day hold,
+   (Lemay, 2026-12-12; PR #1255). The DATA job's mechanical rows now come by script (scripts/data_prefill.py: the
+   error register before Codex, default hand-backs after), and DATA jobs run Astra at low effort (Lemay, 2026-12-13). Still open from the post-session review: whether to lift the non-core day hold,
    whether math gets a second day lane, and what the saved 15 percent is for.
 2. **The waterfall resumes at the reset,** on Lemay's typed OK in the PC thread: the core four's days up through the
    grades (math K, social studies grades 4 and 5, ELA K, science K first), sections in every other subject but arts.

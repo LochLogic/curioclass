@@ -2824,3 +2824,8 @@ and HANDOFF.md.
   reads: at least 75 percent of the instruments the written days name (data/instruments.csv demand) are built.
   ROADMAP, HANDOFF and SITE-DESIGN changed in place. Same review: the accessibility page's WCAG 2.2 AA stands and the
   scanner and roadmap move up to it (they said 2.1).
+- **DATA jobs: script first, Astra low for the rest** (Lemay, 2026-12-13, thread "Fix Astra review items and script
+  day data"): a true script writes what the plans already fix (scripts/data_prefill.py: errors.csv from the unit
+  register before Codex, default handbacks.csv rows after), and Codex DATA jobs run gpt-6.3-astra at low effort
+  (codex_lane.py DATA_EFFORT, CURIO_DATA_EFFORT overrides). The rest of the pool before Dec 18 may be used however is
+  best; the non-core day hold stays.
