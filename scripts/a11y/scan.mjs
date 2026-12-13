@@ -9,7 +9,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 
-const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'];
+const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -74,7 +74,7 @@ function parseArgs(argv) {
 function printHelp() {
   console.log(`Usage: node scan.mjs [options]
 
-Scans the built Curio Class site in dist/ with axe-core (WCAG 2.1 AA) in local
+Scans the built Curio Class site in dist/ with axe-core (WCAG 2.2 AA) in local
 Playwright Chromium and writes a JSON report to build/a11y.json.
 
 Options:
@@ -462,10 +462,10 @@ async function main() {
     console.log(`Skipped missing key page(s): ${skippedNotes.join(', ')}`);
   }
   console.log(
-    `Scanned ${results.length} page(s) (WCAG 2.1 AA): ${totalViolations} violation(s) across ${pagesWithViolations} page(s), ${rules.length} rule(s), ${errors.length} error(s).`
+    `Scanned ${results.length} page(s) (WCAG 2.2 AA): ${totalViolations} violation(s) across ${pagesWithViolations} page(s), ${rules.length} rule(s), ${errors.length} error(s).`
   );
   if (rules.length === 0) {
-    console.log('No WCAG 2.1 AA violations found.');
+    console.log('No WCAG 2.2 AA violations found.');
   } else {
     for (const rule of rules) {
       const worst = rule.worstPages

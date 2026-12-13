@@ -53,7 +53,10 @@ REF = re.compile(r'\[\[([A-Za-z0-9-]+)\]\]')
 STEPS = re.compile(r'\[\[steps:([A-Za-z0-9-]+)\]\]')
 NOTE = re.compile(r'\[\[note:([A-Za-z0-9-]+)\]\]')   # a short form for a table: who, and the numbers given
 FIG = re.compile(r'\[\[fig:([A-Za-z0-9-]+)\]\]')     # the row's figure, drawn where it stands (a fix: their picture)
-CHROME = Path(r'C:\Program Files\Google\Chrome\Application\chrome.exe')
+# Chrome for the print checks: CURIO_CHROME names it (GitHub CI sets it for scripts/print_check.py), else the PC's
+# install. Elsewhere the checks say "not checked (no Chrome)": the full gate never prints every page on Linux, the
+# print job prints the pages a pull request changes (Astra review, 2026-12-13: CI skipped every print silently).
+CHROME = Path(os.environ.get('CURIO_CHROME') or r'C:\Program Files\Google\Chrome\Application\chrome.exe')
 # A reteach branch in a timed part (unit 4 reliability read, its one major: day 26's 5-minute opening named five).
 # A bold "If ...", a bold label ending in a colon ("Five 1/6s:", "Item 3:"), "If many", "If day N's", "Gap on", or a
 # letter bullet ("B:"). A part that caps itself ("at most two branches") counts no more than its cap.
@@ -215,6 +218,39 @@ def numbered_label(cur, n):
     return '%s, question %s' % (cur, n) if cur[-1:].isdigit() else '%s %s' % (cur, n)
 
 
+
+def sheet_labels(d, items):
+    """End items of an assessment day that print on a sheet the day leans on, by where a parent finds them:
+    "Assessment stories 1 to 5, question 3". A long test for young children prints its stories on blank sheets with
+    their pictures; the student page then need not print every stem a second time (one form only, grade 2 math day
+    19, 2026-12-13). An item counts only where the sheet prints its items.csv stem word for word."""
+    day = d['head'].get('day')
+    ends = [i for i in items if i['day'] == day and i['check'] == 'end' and i.get('stem', '').strip()]
+    if not ends:
+        return {}
+    flat = lambda s: re.sub(r'\s+', ' ', s).strip()
+    out = {}
+    for rel in (x.strip() for x in d['head'].get('leans_on', '').split(';')):
+        sp = ROOT / rel
+        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
+            continue
+        pc = parse_piece(sp)
+        if not pc or pc['head'].get('piece') != 'blank':
+            continue
+        body = pc['body']
+        for i in ends:
+            if i['item_id'] in out:
+                continue
+            at = flat(body).find(flat(i['stem']))
+            if at < 0:
+                continue
+            name = ''   # the nearest "## N" heading above the stem names the question
+            for m in re.finditer(r'^##\s+(\S.*?)\s*$', body, re.M):
+                if len(flat(body[:m.start()])) <= at:
+                    name = m.group(1)
+            out[i['item_id']] = '%s, %s' % (pc['title'], 'question %s' % name if name else 'on the sheet')
+    return out
+
 def page_labels(d):
     """Each question on the student page by the name a parent finds it under: "side 2, On your own 1".
 
@@ -308,7 +344,7 @@ def check_home(d, items, row, lab):
     hw = words(home)
     if hw > CAP_HOME:
         f.append('%s: At home is %d words; the cap is %d' % (lab, hw, CAP_HOME))
-    labels = page_labels(d)
+    labels = {**sheet_labels(d, items), **page_labels(d)} if assess else page_labels(d)
     byid = {i['item_id']: i for i in items}
     exits = [i['item_id'] for i in items if i['day'] == h.get('day') and i['check'] == 'exit'
              and i.get('path', '') in ('', 'paper', 'spoken')]
@@ -2108,7 +2144,7 @@ def home_html(d, row, items, warn, foot):
     byid = {i['item_id']: i for i in items}
     exits = [i['item_id'] for i in items if i['day'] == h['day'] and i['check'] == 'exit'
              and i.get('path', '') in ('', 'paper')]
-    labels = page_labels(d)
+    labels = {**sheet_labels(d, items), **page_labels(d)} if row['kind'] == 'Check' else page_labels(d)
 
     def where(r):
         if r in exits:
@@ -2966,7 +3002,7 @@ def print_sides(src):
             CHROME, ','.join("'%s'" % a for a in args))
         subprocess.run(['powershell', '-NoProfile', '-Command', ps], capture_output=True)
     else:
-        subprocess.run([str(CHROME)] + args, capture_output=True)
+        subprocess.run([str(CHROME), '--no-sandbox'] + args, capture_output=True)
     for _ in range(20):
         if pdf.exists() and pdf.stat().st_size:
             break
@@ -3043,6 +3079,46 @@ def piece_rows(p, items):
         return [byid[r] for r in named if r in byid]
     return sorted([i for i in items if i['check'] == h.get('check') and i['stretch'] == h.get('stretch')],
                   key=nkey)
+
+
+RECORD_CELLS = 24        # scoring cells on one landscape page: (10.2 in - 1.6 in name column) / 24 = .36 in a cell
+RECORD_CSS = ('<style>@page { size: letter landscape; margin: .4in; } body.record { max-width: none; font-size: 9pt; }'
+              ' .record table { table-layout: fixed; page-break-before: always; } .record thead { display: table-header-group; }'
+              ' .record td { height: .21in; padding: 0 .2em; } .record th { font-size: 8pt; padding: .1em .15em;'
+              ' overflow-wrap: anywhere; } .record caption { text-align: left; font-weight: bold; padding: .1em 0; }'
+              ' .record tr { page-break-inside: avoid; }</style>')
+
+
+def record_pages(cols, first_end=None, cap=RECORD_CELLS):
+    """Split a record sheet's columns into pages of at most `cap` scoring cells, never splitting one column's cells,
+    and start the end items (cols[first_end:]) on a page of their own. A unit's sheet once ran every column in one
+    table: 114 cells across one landscape page in science K unit 4, 582 in ELA grade 3 unit 2 (Astra review,
+    2026-12-13)."""
+    pages, cur = [], []
+    for k, c in enumerate(cols):
+        if cur and (sum(n for _, n in cur) + c[1] > cap or k == first_end):
+            pages.append(cur)
+            cur = []
+        cur.append(c)
+    return pages + ([cur] if cur else [])
+
+
+def record_tables(cols, rows, first_end=None):
+    """The record sheet's tables, one a page (record_pages), each with the Student column and its own heads; a
+    table taller than a page repeats its heads on the next."""
+    pages, out = record_pages(cols, first_end), []
+    for k, pc in enumerate(pages):
+        n = sum(x for _, x in pc)
+        cap = '<caption>Sheet %d of %d: %s to %s</caption>' % (k + 1, len(pages), html.escape(pc[0][0]),
+                                                             html.escape(pc[-1][0])) if len(pages) > 1 else ''
+        hd = '<tr><th style="width:1.6in">Student</th>%s</tr>' % ''.join(
+            '<th colspan="%d">%s</th>' % (x, html.escape(c)) for c, x in pc)
+        sub = '<tr><th></th>%s</tr>' % ''.join(''.join('<th>%s</th>' % ('' if x == 1 else '%d' % (j + 1))
+                                                      for j in range(x)) for _, x in pc)
+        row = '<tr><td></td>%s</tr>' % ('<td></td>' * n)
+        out.append('<table>%s<colgroup><col style="width:1.6in">%s</colgroup><thead>%s%s</thead><tbody>%s</tbody></table>'
+                   % (cap, '<col>' * n, hd, sub, row * rows))
+    return ''.join(out)
 
 
 def unit_foot(h, course, what):
@@ -3180,7 +3256,9 @@ def build_piece(p, items, wrongs, errors):
         st = h.get('stretch')
         looks = {k.strip(): int(v) for k, _, v in (x.partition('=') for x in h.get('lookfors', '').split(';')) if v}
         ex = lambda d: sorted({i['part'] for i in items if i['stretch'] == st and i['check'] == 'exit' and i['day'] == d and i['part']})
-        cols = [('R%s' % i['n'], 1) for i in items if i['stretch'] == st and i['check'] == 'readiness']
+        rd = [i for i in items if i['stretch'] == st and i['check'] == 'readiness']
+        rn = [i['n'] for i in rd]
+        cols = [('R%s' % i['n'] if rn.count(i['n']) == 1 else i['item_id'].split('-', 1)[-1], 1) for i in rd]
         # the exits by day; a written task named in the header ("written: s01-W3; s01-W5") follows its day's exit,
         # one column for each look-for on its row
         byid = {i['item_id']: i for i in items}
@@ -3206,6 +3284,7 @@ def build_piece(p, items, wrongs, errors):
                 if v.strip().isdigit()]
         cols += [c for _, c in sorted(mid)]
         ends = [i for i in items if i['stretch'] == st and i['check'] == 'end']
+        first_end = len(cols)
         # "endlooks: 012" (a unit whose end items are judged by component, scored 2, 1 or 0): each teacher-judged end
         # item takes one column a look-for, headed by its id (expert, day 45 finding 3: ten A2 components, one cell)
         el = h.get('endlooks', '').strip()
@@ -3214,7 +3293,13 @@ def build_piece(p, items, wrongs, errors):
                      for i in ends]
             body += '\n\nEnd items: one cell a look-for, scored 2 (met), 1 (partly met) or 0 (not met).'
         else:
-            cols += [('End %s (%s)' % (i['n'], i['part']) if i['part'] else 'End %s' % i['n'], looks.get(i['n'], 1))
+            # two end items may share an n (s01-E2 and s01-E2b; several sittings that each restart at 1): a label
+            # used twice is headed by the item's id instead, so no two columns read alike (Astra review, 2026-12-13)
+            lab_ = lambda i: 'End %s (%s)' % (i['n'], i['part']) if i['part'] else 'End %s' % i['n']
+            seen = [lab_(i) for i in ends]
+            endlab = {i['item_id']: lab_(i) if seen.count(lab_(i)) == 1 else '%s%s' % (
+                i['item_id'].split('-', 1)[-1], ' (%s)' % i['part'] if i['part'] else '') for i in ends}
+            cols += [(endlab[i['item_id']], looks.get(i['item_id'].split('-', 1)[-1], looks.get(i['n'], 1)))
                      for i in ends]
         lf = ''.join('<p><b>W%s look-fors:</b> %s</p>' % (w['day'], '; '.join('%d. %s' % (k + 1, html.escape(s))
                      for k, s in enumerate(steps(w)))) for w in wts if steps(w))
@@ -3223,17 +3308,11 @@ def build_piece(p, items, wrongs, errors):
                      for k, s in enumerate(steps(i)))) for d in sorted({i['day'] for i in items if i['stretch'] == st
                                                                       and i['check'] == 'exit'}, key=int)
                      for i in xj(d)) + lf
-        lf += ''.join('<p><b>%s look-fors:</b> %s</p>' % (i['item_id'].split('-', 1)[-1] if el else 'End ' + i['n'], '; '.join('%d. %s' % (k + 1, html.escape(s))
+        lf += ''.join('<p><b>%s look-fors:</b> %s</p>' % (i['item_id'].split('-', 1)[-1] if el else endlab[i['item_id']].split(' (')[0], '; '.join('%d. %s' % (k + 1, html.escape(s))
                       for k, s in enumerate(steps(i)))) for i in ends if i['judged'] == 'teacher' and steps(i))
-        hd = '<tr><th>Student</th>%s</tr>' % ''.join('<th colspan="%d">%s</th>' % (n, html.escape(c)) for c, n in cols)
-        sub = '<tr><th></th>%s</tr>' % ''.join(''.join('<th>%s</th>' % ('' if n == 1 else '%d' % (k + 1))
-                                                      for k in range(n)) for _, n in cols)
-        row = '<tr><td style="width:1.6in">&nbsp;</td>%s</tr>' % ('<td></td>' * sum(n for _, n in cols))
-        css = ('<style>@page { size: letter landscape; margin: .4in; } body.record { max-width: none; font-size: 9pt; }'
-               ' .record td { height: .26in; padding: 0 .2em; } .record th { font-size: 8pt; }</style>')
-        tb = '<h1>%s</h1>%s<table>%s%s%s</table>%s%s' % (html.escape(title), mdh(body), hd, sub,
-                                                       row * int(h.get('rows', 28)), lf, unit_foot(h, course, 'record sheet'))
-        put(out / (name + '.html'), page(title, css + tb, 'record'), encoding='utf-8')
+        tb = '<h1>%s</h1>%s%s' % (html.escape(title), mdh(body), lf) + record_tables(cols, int(h.get('rows', 28)), first_end)
+        tb += unit_foot(h, course, 'record sheet')
+        put(out / (name + '.html'), page(title, RECORD_CSS + tb, 'record'), encoding='utf-8')
         return out
     # a check: the student page, a large-print copy, and the key
     rs = piece_rows(p, items)

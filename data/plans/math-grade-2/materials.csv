@@ -20,12 +20,12 @@ exit ticket day 18,18,18,private exit folder,student,courses/math-grade-2/u01-4/
 exit box day 6,6,6,private exit folder,student,courses/math-grade-2/u01-1/exit-box-06.md. Place this prompt in the student page Exit box. Save the mark before partner talk. Return it on day 7.
 hook dots,1,1,work folder,student,courses/math-grade-2/u01-1/hook-dots.md. Read one prompt at a time. Children mark their copy before discussion.
 retrieval facts,1,1,work folder,student,courses/math-grade-2/u01-1/retrieval-facts.md. Use as an unscored retrieval. Read one cue at a time and save first marks.
-retrieval pictures,1,1,work folder,student,courses/math-grade-2/u01-1/retrieval-pictures.md. Use as an unscored retrieval. Read one cue at a time and save first marks.
+retrieval pictures,1,1 7,work folder,student,courses/math-grade-2/u01-1/retrieval-pictures.md. Use as an unscored retrieval. Read one cue at a time and save first marks.
 paper ten-frame,2,2 3,work folder,student,courses/math-grade-2/u01-1/ten-frame.md. Use one frame on day 2 and both on day 3. Hand-rule two rows of equal boxes if there is no printer.
 part cards,2,2 3,work folder,pair,"courses/math-grade-2/u01-1/part-cards.md. Cut by row. Move the shown groups on a frame, hide or slide one away, then name a related fact."
 mika’s paper seals,3,3,work folder,student,courses/math-grade-2/u01-1/pictures-mika.md. Use one action at a time. Place large scraps on the frames; mark the unknown change before finding it.
 route strip,4,4,work folder,student,courses/math-grade-2/u01-1/route-strip.md. Use familiar routes from grade 1. Cover the second route until partners have tried independently.
-ten-cell strips,5,5 17,work folder,pair,courses/math-grade-2/u01-1/ten-strips.md. Fold between the fifth and sixth cells. Draw cells on folded scrap and use wide scraps as ones if needed.
+ten-cell strips,5,5 6 17,work folder,pair,courses/math-grade-2/u01-1/ten-strips.md. Fold between the fifth and sixth cells. Draw cells on folded scrap and use wide scraps as ones if needed.
 two-pile record,5,5,work folder,student,courses/math-grade-2/u01-1/pile-record.md. Start with two groups; use the record after making the groups. Printed rows are optional supplied piles.
 practice fact cards,1,1 6 17,work folder,pair,courses/math-grade-2/u01-1/practice-fact-cards.md. Use only the column for the day. Handwrite cards if needed. Check against the reserved families before adding any card.
 paired move and target cards,6,6 17,work folder,pair,courses/math-grade-2/u01-1/move-cards.md. Cut each row as one card. Fold the target flap and write the teacher-key target inside it before dealing. Draw rows from a cup in place of a die.
@@ -37,12 +37,12 @@ equal symbol cards,8,8,work folder,pair,courses/math-grade-2/u01-2/symbol-cards.
 picture graph practice rows,8,8,work folder,student,courses/math-grade-2/u01-2/picture-rows.md. The teacher models matching with the equal symbol cards. Use brush and ruler counts for the arithmetic fallback.
 single-unit bar grid,9,9,work folder,student,courses/math-grade-2/u01-2/bar-grid.md. Fill equal intervals from zero. Hand-rule a grid if necessary. Use the folder counts for the arithmetic fallback.
 practice graph pair,10,10,work folder,student,courses/math-grade-2/u01-2/graph-pair.md. Use the same order on both graphs. Save both forms. Use red and green for the arithmetic fallback.
-two-part record,11,11,work folder,student,courses/math-grade-2/u01-2/part-whole-sheet.md. Place paper folder shapes into two drawn bins. Rejoin the parts before saving the split for day 12.
-graph question cards,11,11,work folder,student,"courses/math-grade-2/u01-2/question-cards.md. Partners sort the printed cards by question type, then swap their own questions. A partner may ask for clarification."
+two-part record,11,11 12,work folder,student,courses/math-grade-2/u01-2/part-whole-sheet.md. Place paper folder shapes into two drawn bins. Rejoin the parts before saving the split for day 12.
+graph question cards,11,11 12,work folder,student,"courses/math-grade-2/u01-2/question-cards.md. Partners sort the printed cards by question type, then swap their own questions. A partner may ask for clarification."
 practice comparison bars,12,12,work folder,student,courses/math-grade-2/u01-3/comparison-bars.md. Match bars from zero. Use unequal practice lengths only. Children mark the common length before writing a difference.
-bar and tape practice,13,13,work folder,student,"courses/math-grade-2/u01-3/trace-tapes.md. Align ruled strips at zero, turn them together and then remove the grid. Then fill the missing label on the unruled tape."
+bar and tape practice,13,13 14,work folder,student,"courses/math-grade-2/u01-3/trace-tapes.md. Align ruled strips at zero, turn them together and then remove the grid. Then fill the missing label on the unruled tape."
 covered tape practice,14,14,work folder,pair,courses/math-grade-2/u01-3/covered-tapes.md. Make separate still views of Al’s and Bo’s tab lengths. Cover one label at a time with a wide scrap. Draw aligned strips if none are printed.
-dana’s paper tabs,15,15,work folder,student,courses/math-grade-2/u01-3/pictures-dana.md. Move wide slips or draw marks to reconstruct one start at a time. Rejoin the proposed parts during Model.
+dana’s paper tabs,15,15 16,work folder,student,courses/math-grade-2/u01-3/pictures-dana.md. Move wide slips or draw marks to reconstruct one start at a time. Rejoin the proposed parts during Model.
 paper panels for comparisons,16,16,work folder,student,courses/math-grade-2/u01-3/fold-stories-practice.md. Show one person’s still panel per scene. Compare the two readings and discuss why Ria is larger in both. Children may draw their own tapes.
 practice collection record,17,17,work folder,student,courses/math-grade-2/u01-4/collection-record.md. Use a familiar collection. Group a different way on the back. Spread large paper scraps or use this picture without loose materials.
 drawing mark ballot,18,18,teacher survey folder,student,courses/math-grade-2/u01-4/drawing-mark-ballot.md. Ask which drawing mark each child would choose. Give one unsigned slip per child in each group. Use scrap slips if needed.
@@ -58,7 +58,7 @@ assessment related facts,19,19,private assessment folder,student,courses/math-gr
 feedback strip,19,19,private assessment folder,student,courses/math-grade-2/u01-4/feedback-strip.md. Attach private feedback to the original. Each child has the shared seven minutes to mark changes in F and G.
 family note,1,1,family,student,courses/math-grade-2/u01-1/family.md
 unit evidence record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher folder,room,courses/math-grade-2/u01-1/record.md; keep roster and individual records private.
-large paper squares,1,1 2 3 5 6 7 8 9 11 13 14 15 17 18 19,paper envelope,pair,Use wide torn scrap in place of counters and manipulatives. Keep it on the table.
+large paper squares,1,1 2 3 4 5 6 7 8 9 11 12 13 14 15 17 18 19,paper envelope,pair,Use wide torn scrap in place of counters and manipulatives. Keep it on the table.
 pencils,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,classroom,student,Use a marker or trace a mark with a neutral scribe if needed.
 classroom sorting objects,7,7,sorting tray,pair,Use supplied classroom object cards or draw pictures when there are no loose objects.
 paper loop changes,6,6,work folder,student,courses/math-grade-2/u01-1/pictures-changes-06.md. Use large paper scraps or draw marks.

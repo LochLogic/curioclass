@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:math-kindergarten,docs/courses/math-kindergarten/scope-and-sequence.md; data/plans/math-kindergarten/days.csv,8632cd55859f11a7; 03d620ed56ddd8b0,2026-12-13,docs/reviews/math-kindergarten/stamp-read-math-k-scope-delta-dec13.md,Claude final read,pass,delta,,frame:math-kindergarten=docs/courses/math-kindergarten/frame.md@d5ed54edc3ef7f1d,,

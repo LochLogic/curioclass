@@ -54,6 +54,7 @@ State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITI
 import csv
 import ctypes
 import datetime as dt
+import io
 import json
 import os
 import re
@@ -78,13 +79,14 @@ import subjects  # noqa: E402  (the chain run subjects and their ladders)
 LANES = {
     'math': ['math-kindergarten'] + ['math-grade-%d' % g for g in range(1, 9)] +
             ['algebra-i', 'geometry', 'algebra-ii', 'precalculus', 'calculus', 'statistics'],   # 4-12 added Dec 12 (Lemay)
-    'science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 9)] +
+    'science': ['science-grade-%d' % g for g in range(1, 9)] +
                ['biology', 'chemistry', 'physics', 'earth-and-space-science', 'environmental-science'],
     'social-studies': ['social-studies-grade-4', 'social-studies-grade-5', 'world-geography-and-ancient-civilizations-i',
                        'world-geography-and-ancient-civilizations-ii', 'civics-government-and-civic-life',
                        'world-history-i', 'world-history-ii', 'us-history-i', 'economics',
                        'us-government-and-politics', 'psychology', 'us-history-ii'],
     'ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%s' % g for g in range(1, 13)],
+    # ELA K stays: Lemay 2026-12-12 kept the lane's new K sections and days; the lane finishes it (begun, not refilled)
 }
 # The chain run subjects (subjects.CHAIN_RUN, 2026-12-11): sections and days by the same kit, one lane per course-list
 # subject, climbing its ladder. A course starts when its own units and the next course's units are green (the one-grade
@@ -132,8 +134,15 @@ CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'high'))
 OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
 
 
+# 2026-12-13 (Lemay): DATA jobs run Astra at low effort now that their mechanical rows come by script
+# (scripts/data_prefill.py); CURIO_DATA_EFFORT overrides.
+DATA_EFFORT = os.environ.get('CURIO_DATA_EFFORT', 'low')
+
+
 def model_opts(kind):
     model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
+    if kind == 'DATA':
+        effort = DATA_EFFORT
     return ('-c', 'model="%s"' % model, '-c', 'model_reasoning_effort="%s"' % effort)
 
 
@@ -258,6 +267,10 @@ class Lane:
 
     def stopped(self):
         return (LANES_DIR / 'STOP').exists() or (self.dir / 'STOP').exists()
+
+    def started(self, course):
+        """True once this lane has a queue or a done mark for the course (work it began stays its own)."""
+        return (self.dir / course / 'queue.txt').exists() or any(k.startswith(course + ':') for k in self.done())
 
     def resume_waiting(self):
         """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
@@ -529,17 +542,19 @@ class Lane:
         job['resume'] = resume
         return job
 
-    def usage_row(self, step, result, t0, job, new):
-        p = self.dir / 'usage.csv'
-        fresh = not p.exists()
-        with open(p, 'a', encoding='utf-8', newline='') as f:
-            w = csv.writer(f)
-            if fresh:
-                w.writerow(['ended', 'course', 'job', 'kind', 'detail', 'result', 'minutes', 'tokens_in', 'cached_in',
-                            'tokens_out', 'reasoning_out', 'new_gate_lines'])
-            u = job['usage'] if job else [0, 0, 0, 0]
-            w.writerow([now(), step['course'], step['num'], step['kind'], step['detail'], result,
-                        round((time.time() - t0) / 60, 1), *u, new])
+    def usage_row(self, step, result, t0, job, new, sha=''):
+        """One row per job. Dec 12 (cost review): model, effort, commit and pool left are recorded, and a making job
+        that wrote nothing logs ok-nowrite, so pass rates and effort splits need no guessing."""
+        model, effort = WRITE_MODEL if step['kind'] in MAKE_KINDS else CHECK_MODEL
+        effort = DATA_EFFORT if step['kind'] == 'DATA' else effort
+        if result == 'ok' and step['kind'] in MAKE_KINDS and not sha:
+            result = 'ok-nowrite'
+        usage_csv(self.dir / 'usage.csv', ['ended', 'course', 'job', 'kind', 'detail', 'result', 'minutes', 'tokens_in',
+                                           'cached_in', 'tokens_out', 'reasoning_out', 'new_gate_lines', 'model',
+                                           'effort', 'commit', 'pool_left'],
+                  [now(), step['course'], step['num'], step['kind'], step['detail'], result,
+                   round((time.time() - t0) / 60, 1), *(job['usage'] if job else [0, 0, 0, 0]), new, model, effort,
+                   sha or '', codex_left()[0]])
 
     # ------------------------------------------------------------ lead steps the runner can do
     def lead_step(self, step):
@@ -609,6 +624,20 @@ class Lane:
             if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            fill = None
+            if not self.started(course) and has_days(course):
+                # Lemay 2026-12-12: lanes never rewrite days that exist (the waterfall run rewrote signed-off science K
+                # and the gated ELA K; reverted, K left out of both ladders). Existing days stay for the reads to
+                # judge; a partly written course gets only its missing days (FILL mode); a full one is skipped.
+                fill = missing_days(course)
+                if not fill:
+                    self.log('%s already has every day; skipped (lanes write only missing days)' % course)
+                    continue
+                self.log('%s: fill mode, %d days missing; existing days and section plans are kept' % (course, len(fill)))
+                with open(self.dir / ('%s.fill' % course), 'w', encoding='utf-8') as f:
+                    f.write(' '.join(str(d) for d in sorted(fill)))
+            elif (self.dir / ('%s.fill' % course)).exists():
+                fill = {int(x) for x in (self.dir / ('%s.fill' % course)).read_text(encoding='utf-8').split()}
             if only and (self.dir / course / 'queue.txt').exists():
                 # a course whose every job ONLY lets run is done has nothing to wait for: go up the ladder without
                 # re-gating it (Dec 12: plan fixes reopen a course's unit plans, so a restarted lane holding days
@@ -644,6 +673,13 @@ class Lane:
                     self.log('STOP seen; lane ends')
                     return
                 kind = step['kind']
+                if fill is not None and not fill_needs(course, step, fill):
+                    continue            # fill mode: this step's days (or sections) already exist; left unmarked
+                if fill is None and kind == 'DAY' and not fill_days(course, step, missing_days(course)):
+                    # a course the lane already started can still hold days written outside it (Dec 13: grade 2 math
+                    # unit 1, drafted in the cloud for a teacher's review): a day job whose days all exist is skipped
+                    self.log('%s: every day of %s already exists; day job skipped' % (course, step['detail']))
+                    continue
                 only = self.only()
                 if only and kind not in only:   # build/lanes/<subject>/ONLY: run just these kinds, leave the rest queued
                     continue
@@ -731,9 +767,14 @@ class Lane:
                 if (kind in GATED_AFTER) and not dirty(course):
                     self.gate(course)          # a run on the clean course stores its baseline (gate.py)
                 text = (self.dir / course / step['file']).read_text(encoding='utf-8')
-                if has_earlier_work(course) and kind in MAKE_KINDS:
+                if fill is not None and kind in MAKE_KINDS:
+                    text += FILL_NOTE.format(course=course, days=' '.join(str(d) for d in sorted(fill_days(course, step, fill))))
+                elif has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
                 text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
+                text += packet(course, kind, step['detail'])
+                if kind == 'DATA':
+                    text += prefill(course, step['detail'], 'pre')
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
@@ -770,6 +811,8 @@ class Lane:
                         continue
                     break
                 result, newn = ('ok' if job['last'].strip() else 'failed'), ''
+                if kind == 'DATA' and result == 'ok':
+                    self.log(prefill(course, step['detail'], 'post').strip())
                 if result == 'ok' and kind in GATED_AFTER:
                     code, out, new = self.gate(course)
                     if code == 1 and job['thread']:
@@ -816,7 +859,7 @@ class Lane:
                                        'restart the lane (the job runs again; it is not marked done).'
                                        % (key, job['last'].strip()[-1500:]))
                     return
-                self.usage_row(step, result, t0, job, newn)
+                self.usage_row(step, result, t0, job, newn, sha)
                 self.log('done %s %s %s: %s%s%s' % (course, step['num'], kind, result,
                                                     ', %d new gate lines left' % newn if newn else '',
                                                     ', commit ' + sha if sha else ''))
@@ -891,6 +934,152 @@ def units_green(course):
                        text=True, encoding='utf-8', errors='replace', timeout=900)
     m = re.search(r'^  Unit plans\s+(\w+)\s+(\d+) of (\d+) green', r.stdout or '', re.M)
     return (m.group(1), int(m.group(2)), int(m.group(3))) if m else (None, 0, 0)
+
+
+FILL_NOTE = """
+
+Note from the runner (it wins over the job above where they differ): course {course} is being filled in. Days that
+already have files are kept as they are: never rewrite, renumber or restyle an existing day file, section plan or
+shared piece; reads will judge them. Write only what these days need: {days}. Where your job's text asks you to
+write or revise something that already exists, leave it and list it in your last message instead.
+"""
+
+
+def day_sections(course):
+    """{day number: section id like '2.1'} from the course's days.csv."""
+    f = ROOT / 'data' / 'plans' / course / 'days.csv'
+    if not f.exists():
+        return {}
+    with open(f, encoding='utf-8', newline='') as h:
+        return {int(r['day']): r.get('unit', '') for r in csv.DictReader(h) if (r.get('day') or '').isdigit()}
+
+
+def missing_days(course):
+    """Day numbers in days.csv with no day file on disk."""
+    have = {int(p.stem[1:]) for p in (ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md')}
+    return {d for d in day_sections(course) if d not in have}
+
+
+def fill_days(course, step, fill):
+    """The missing days a step touches: its sections' days (DAY), its unit's days (SEC, DATA, others)."""
+    secs = day_sections(course)
+    det = step['detail'] or ''
+    if step['kind'] == 'DAY':
+        want = set(re.findall(r'(\d+\.\d+)', det))
+        return {d for d in fill if secs.get(d) in want}
+    m = re.match(r'u?(\d+)', det)
+    if m:
+        return {d for d in fill if secs.get(d, '').split('.')[0] == m.group(1)}
+    return set(fill)
+
+
+def fill_needs(course, step, fill):
+    """Fill mode: run a making or unit step only where it touches a missing day; reads, gates and lead lines run."""
+    if step['kind'] not in MAKE_KINDS and step['kind'] not in ('KEY',):
+        return True
+    return bool(fill_days(course, step, fill))
+
+
+def has_days(course):
+    """True when the course already holds lesson day files (courses/<course>/uNN-n/dNNN.md)."""
+    return any((ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md'))
+
+
+def usage_csv(p, header, row):
+    """Append a row to a usage file; a file with an older header is set aside as usage-<date>.csv first."""
+    if p.exists():
+        with open(p, encoding='utf-8', newline='') as f:
+            old = next(csv.reader(f), None)
+        if old != header:
+            p.rename(p.with_name('%s-%s.csv' % (p.stem, time.strftime('%Y%m%d-%H%M%S'))))
+    fresh = not p.exists()
+    with open(p, 'a', encoding='utf-8', newline='') as f:
+        w = csv.writer(f)
+        if fresh:
+            w.writerow(header)
+        w.writerow(row)
+
+
+PACKET_KINDS = {'SEC', 'DATA', 'DAY'}   # never KEY: a cold key reader must not get items.csv answers
+PACKET_CAP = int(os.environ.get('CURIO_PACKET_CAP', '120000'))   # characters of file text; the rest go by path
+PACKET_NOTE = (
+    '\n\nJob packet (the runner, Dec 2026 cost review: about 43% of a job\'s tokens went to re-reading the same files). '
+    'The files below are given in full as they stood when this job started. Read them here: open one with a tool '
+    'only after you changed it, or for a file not given below. Run each gate or check when your writing is done, '
+    'wait for it to finish (never poll a running command), fix, and run it once more. Render and view each '
+    'picture once, after its last change.\n')
+
+
+PREFILL_NOTE = """
+
+Rows written by script before you (scripts/data_prefill.py, 2026-12-13): {out}
+Keep them unless a section plan says otherwise; change a row only where the plan words it differently, and add only
+what the plans add. After you finish, the script adds default handbacks.csv rows for any judged item you leave
+without one (the next day's return part): write your own row wherever a section plan names another day or part."""
+
+
+def prefill(course, detail, mode):
+    """Run scripts/data_prefill.py for a DATA job's unit (Lemay, 2026-12-13: the mechanical rows by script, the
+    judgment by Codex). Returns the brief's note for pre, the script's line for post; '' when it cannot run."""
+    m = re.match(r'u?(\d+)', detail or '')
+    if not m or os.environ.get('CURIO_PREFILL', '1') == '0':
+        return ''
+    r = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'data_prefill.py'), mode, course,
+                        m.group(1)], capture_output=True, text=True, encoding='utf-8', errors='replace', cwd=ROOT)
+    out = (r.stdout.strip() or r.stderr.strip()[-500:])
+    return PREFILL_NOTE.format(out=out) if mode == 'pre' and r.returncode == 0 else '\n' + out
+
+
+def packet(course, kind, detail):
+    """The files a job reads, cut to its unit and sections: unit plan, section plans, DEFAULTS.md, and the days.csv
+    and items.csv rows of its sections. Empty for other kinds or when CURIO_PACKETS=0."""
+    if kind not in PACKET_KINDS or os.environ.get('CURIO_PACKETS', '1') == '0':
+        return ''
+    m = re.match(r'u?(\d+)', detail or '')
+    if not m:
+        return ''
+    u = int(m.group(1))
+    secs = set(re.findall(r'(\d+\.\d+)', detail)) if kind == 'DAY' else set()
+    docs = ROOT / 'docs' / 'courses' / course
+    files = [docs / ('s%02d.md' % u), docs / 'DEFAULTS.md']
+    plans = sorted(docs.glob('u%02d-*.md' % u))
+    if secs:
+        plans = [f for f in plans if '%d.%s' % (u, f.stem.split('-', 1)[1]) in secs]
+    if kind != 'SEC':                  # a section writer writes these plans; it gets the unit plan and days only
+        files += plans
+    out, size, left = [PACKET_NOTE], 0, []
+    for f in files:
+        if not f.exists():
+            continue
+        t = f.read_text(encoding='utf-8')
+        if size + len(t) > PACKET_CAP:
+            left.append(f)
+            continue
+        size += len(t)
+        out.append('\n=== %s ===\n%s' % (f.relative_to(ROOT).as_posix(), t))
+    for name in (('days.csv',) if kind == 'SEC' else ('days.csv', 'items.csv')):
+        f = ROOT / 'data' / 'plans' / course / name
+        if not f.exists():
+            continue
+        with open(f, encoding='utf-8', newline='') as h:
+            rows = list(csv.reader(h))
+        if not rows or 'unit' not in rows[0]:
+            continue
+        i = rows[0].index('unit')
+        keep = [r for r in rows[1:] if len(r) > i and (r[i] in secs if secs else r[i].split('.')[0] == str(u))]
+        if keep:
+            buf = io.StringIO()
+            csv.writer(buf, lineterminator='\n').writerows([rows[0]] + keep)
+            if size + len(buf.getvalue()) > PACKET_CAP:
+                left.append(f)
+                continue
+            size += len(buf.getvalue())
+            out.append('\n=== %s (rows of %s only) ===\n%s' % (f.relative_to(ROOT).as_posix(),
+                                                             ' '.join(sorted(secs)) or 'unit %d' % u, buf.getvalue()))
+    if left:
+        out.append('\nNot given here (over the packet size; read them yourself): '
+                   + ', '.join(f.relative_to(ROOT).as_posix() for f in left) + '\n')
+    return ''.join(out) if len(out) > 1 else ''
 
 
 def codex_left():

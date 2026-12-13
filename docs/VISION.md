@@ -4,8 +4,8 @@ The north star: why Curio Class exists and where it is headed. ROADMAP.md is the
 order). This file changes rarely; the roadmap changes every week. The promises, the audiences and what we assume about a
 classroom are gathered in docs/FOUNDATION.md (2026-11-11); where this file and that one disagree, that one wins.
 
-Integrated 2026-11-03 from Cory's master vision (docs/Return/curio_class_master_vision_and_roadmap.md), his notes, the
-existing roadmap and Codex's portfolio meta analysis (docs/Return/PORTFOLIO-META-ANALYSIS-2026-11-02.md). Decisions:
+Integrated 2026-11-03 from Cory's master vision, his notes, the existing roadmap and Codex's portfolio meta analysis
+(both kept in Cory's private folder on the PC, docs/Return/, which is git-ignored and not in the repository). Decisions:
 Review Desk cards q-plan-vision to q-plan-grade2. 2026-11-10: "The bar we build to" added from Cory's decision on the
 US Curriculum Design Blueprint (docs/ADOPTION-BAR.md).
 
@@ -38,14 +38,14 @@ because they had gone stale.
 | Pillar (from the master vision) | Where it lives | When |
 |---|---|---|
 | Standards spine: national frameworks, leaf standards, a state crosswalk, prerequisite maps | Tools track and the Teaching map (hidden now) | The state crosswalk and leaf expansion come after the curriculum ladder starts (one state outside the Common Core first); prerequisite maps feed The Map |
-| Curriculum scope and sequence | Curriculum track: a scope and sequence, then units, then Tracks, then the Binder export | Scopes and sequences for all 52 core courses written; unit plans under way (docs/HANDOFF.md; the unit pilot was retired 2026-11-13) |
-| Universal shell and Projector Mode | Kit, grown from finished tools; Projector slides become part of a unit day | With the cohort kit fixes, then units |
+| Curriculum scope and sequence | Curriculum track: a scope and sequence, then units, then Tracks, then the Binder export | Every scope and sequence and unit plan written and read; section plans and days under way (docs/HANDOFF.md) |
+| Universal shell and Projector Mode | Kit, grown from finished tools; Projector slides become part of a unit day | With the tool work (ROADMAP Track 1), once the unit plans are all written |
 | Teacher desk utilities (timers, noise meter, group maker, chimes) | Supply Closet: Teacher Desk shelf, with classroom music and a sound board | After the closet's current items |
 | Live class sync (Class Cast) | Parked | Only with funding and someone to keep a server running |
 | Adaptive practice and mastery receipts | Score codes (a code and QR a student shows; scanned locally), later | After the units (the probe and guard, docs/PRODUCTION-PATH.md) |
-| Differentiation: accessibility bar, reading-level text, word help, sentence frames | Kit (accessibility bar), Reading Room (levels), Supply Closet: Learning Supports shelf | Accessibility bar after the cohort kit fixes |
+| Differentiation: accessibility bar, reading-level text, word help, sentence frames | Kit (accessibility bar), Reading Room (levels), Supply Closet: Learning Supports shelf | With the tool work (ROADMAP Track 1); how Curio Class serves students with disabilities is later.csv L54 |
 | IEP goal bank | Parked | Needs a special-education reviewer |
-| Supply Closet expansion: worksheets, printables, course cartridges, district pack | Supply Closet; worksheets and a 15-generator test group live; LMS cartridges with the Binder | Worksheets now |
+| Supply Closet expansion: worksheets, printables, course cartridges, district pack | Supply Closet; worksheets and a 15-generator test group live; LMS cartridges with the Binder | Parked until a course pulls from it (ROADMAP Track 2) |
 | Beyond school: test prep, certifications, trades | Beyond School track | Late; ACT/SAT-style practice first, never trademarked names |
 
 ## Curiosities: the second shape (Cory, 2026-11-04; approved with the look)

@@ -16,7 +16,7 @@ Keep this copy with the teacher.
   The equation uses both bar lengths and shows that their difference is 0.
   Error E. Uses the joined total as the comparison.
 - **s01-X13.** Cone tape 16, hoop tape 5, same start; square on the 11-unit cone gap. The square is sufficient without 11 written.
-  Both tapes have a common start and appropriate relative lengths. names and given lengths match the report. square is on the cone extension
+  Both tapes have a common start and appropriate relative lengths. Names and given lengths match the report. Square is on the cone extension
   Error E. Joins the two bars to show extra.
   Error F. Uses the given numbers without locating the missing span.
 - **s01-X14.** Mark all of Paz’s shorter tape on A, or the square beside it, the unknown 11 - 2 = 9. No numeral is required.
@@ -24,7 +24,7 @@ Keep this copy with the teacher.
   Error K. Attaches the extra to the wrong owner, making Paz larger.
   Error F. Fills a gap without locating the requested whole shorter tape.
 - **s01-X15.** 17. One tape has start on the whole, and lost and left on its two parts. The lost part is 2 and the left part is 15. Numbers aren’t needed on the tape. Accept clear short forms and invented spelling.
-  Tickets at first is 17. one tape has start on the whole, and lost and left on its two parts; accept clear short forms and invented spelling; any number on the lost part is 2, and any number on the left part is 15
+  Tickets at first is 17. One tape has start on the whole, and lost and left on its two parts; accept clear short forms and invented spelling; any number on the lost part is 2, and any number on the left part is 15
   Error F. Subtracts the two given numbers instead of locating the starting whole.
   Error A. Counts 15 as the first of two advances.
 - **s01-X16a.** Bea.
