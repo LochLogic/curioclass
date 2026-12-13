@@ -494,3 +494,5 @@ s01-D2r-more,"The larger count of the child's two groups given as the difference
 s01-D2r-more,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 1 for kites and puffs, unless that word is the right difference",,,B,Stopping word instead of the steps.
 s01-D2r-fewer,"The larger count of the child's two groups given as the difference, with no step marks",,,F,Larger count used as the difference.
 s01-D2r-fewer,"The stopping word given as the answer after steps up or back between the child's two groups, such as 6 or 1 for kites and puffs, unless that word is the right difference",,,B,Stopping word instead of the steps.
+s01-X5b,"0, after stepping back five from 5",5-5,0,I,Treats plus as taking away.
+s01-X12a,"6 stars, with one stroke skipped",7-1,6,E,One star tally left uncounted; use E only when the marks show the skipped stroke.
