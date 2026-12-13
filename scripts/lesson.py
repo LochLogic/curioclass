@@ -215,6 +215,39 @@ def numbered_label(cur, n):
     return '%s, question %s' % (cur, n) if cur[-1:].isdigit() else '%s %s' % (cur, n)
 
 
+
+def sheet_labels(d, items):
+    """End items of an assessment day that print on a sheet the day leans on, by where a parent finds them:
+    "Assessment stories 1 to 5, question 3". A long test for young children prints its stories on blank sheets with
+    their pictures; the student page then need not print every stem a second time (one form only, grade 2 math day
+    19, 2026-12-13). An item counts only where the sheet prints its items.csv stem word for word."""
+    day = d['head'].get('day')
+    ends = [i for i in items if i['day'] == day and i['check'] == 'end' and i.get('stem', '').strip()]
+    if not ends:
+        return {}
+    flat = lambda s: re.sub(r'\s+', ' ', s).strip()
+    out = {}
+    for rel in (x.strip() for x in d['head'].get('leans_on', '').split(';')):
+        sp = ROOT / rel
+        if not rel.startswith('courses/') or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
+            continue
+        pc = parse_piece(sp)
+        if not pc or pc['head'].get('piece') != 'blank':
+            continue
+        body = pc['body']
+        for i in ends:
+            if i['item_id'] in out:
+                continue
+            at = flat(body).find(flat(i['stem']))
+            if at < 0:
+                continue
+            name = ''   # the nearest "## N" heading above the stem names the question
+            for m in re.finditer(r'^##\s+(\S.*?)\s*$', body, re.M):
+                if len(flat(body[:m.start()])) <= at:
+                    name = m.group(1)
+            out[i['item_id']] = '%s, %s' % (pc['title'], 'question %s' % name if name else 'on the sheet')
+    return out
+
 def page_labels(d):
     """Each question on the student page by the name a parent finds it under: "side 2, On your own 1".
 
@@ -308,7 +341,7 @@ def check_home(d, items, row, lab):
     hw = words(home)
     if hw > CAP_HOME:
         f.append('%s: At home is %d words; the cap is %d' % (lab, hw, CAP_HOME))
-    labels = page_labels(d)
+    labels = {**sheet_labels(d, items), **page_labels(d)} if assess else page_labels(d)
     byid = {i['item_id']: i for i in items}
     exits = [i['item_id'] for i in items if i['day'] == h.get('day') and i['check'] == 'exit'
              and i.get('path', '') in ('', 'paper', 'spoken')]
@@ -2108,7 +2141,7 @@ def home_html(d, row, items, warn, foot):
     byid = {i['item_id']: i for i in items}
     exits = [i['item_id'] for i in items if i['day'] == h['day'] and i['check'] == 'exit'
              and i.get('path', '') in ('', 'paper')]
-    labels = page_labels(d)
+    labels = {**sheet_labels(d, items), **page_labels(d)} if row['kind'] == 'Check' else page_labels(d)
 
     def where(r):
         if r in exits:
