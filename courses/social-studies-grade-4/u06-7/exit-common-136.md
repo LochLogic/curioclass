@@ -8,6 +8,8 @@ credit: ours
 ---
 # Day 136 exit ticket
 
+Show what the record tells you and what it leaves open.
+
 [[C3-X136-R1]]
 
 **Exit box**

@@ -1,41 +1,34 @@
 STATUS: PASS
-Line: unit library-and-research-skills-grade-1 1
+Line: unit library-and-research-skills-grade-1 01
 
-The Unit 1 plan passes the contributor read. I read the plan with its data-rendered facts, the corresponding frame, scope and sequence and six day rows, the two grade 1 progression rows and their handoffs, and the library standard, approach and lens. The teaching sequence gives students practice and feedback on the two-box sheet and book choice, then an independent try without the skill card before the unfamiliar snail assessment.
+I read s01.md in full with its rendered facts, the grade 1 frame and scope and sequence, days.csv for days 1 to 6, the linked progression rows, three AASL phrases and the shared library and unit guidance. As found, the assessment had one staffing conflict. The prior fact, wonder and justified source choice remain independently observable after the repair.
 
-| File and line | FIRM or SOFT | Kind | What is wrong | Exact fix |
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| Unit 1 plan | | | No findings in the written plan. | |
+| s01.md:44 | FIRM | Staffing and time | The extended option requires three or four listeners in a one-adult room. Thirty individual 45-second turns would take 22.5 minutes against 8 or 7. | Give the longer preparation time during the concurrent sketch and take the private explanation by whisper or gesture on the same walk. |
+| s01.md:59 | SOFT | Exit | Day 2 combines a prior fact and a wonder in one exit. Both are practiced, but a miss is harder to interpret. | Ask for just a prior fact before the new picture and listen for the wonder during paired practice. |
 
-Counts: 0 FIRM, 0 SOFT.
+Counts: 1 FIRM, 1 SOFT.
 
-For the layer above:
+For the layer above: none
+For the layers below: none
 
-- `docs/courses/library-and-research-skills-grade-1/frame.md:167` puts retrieval and the host cycle in the same day 2 clause. The unit row in the same frame and the day ledger put the card retrieval on day 2 and the inquiry cycle on day 4. Suggested wording for the Models carried cell: “Day 2 retrieves the four pictures in order. Day 4 runs the cycle on the host or stand-alone question.”
-- The mechanical field 2 note rendered from `scripts/unit_skeleton.py` calls `~AASL.V.C.1` begun here and owned later. The frame's unit row and `k-wonder` in `data/progressions/library.csv` identify it as kindergarten-owned. The written plan treats it as review. In the renderer, distinguish a carried code with an owner in an earlier grade from one with an owner in a later grade.
-
-For the layers below:
-
-- The source set and other print pieces are specified for production. Credit the text and art, keep the detailed picture and both covers out of view until the assessment sheets are collected, and keep the lesson cases closed on paper. The sensitivity read still needs the finished cases and materials.
-
-## Late leans
-
-- `g1-story-or-fact-book` to `ela:e1-stories-and-information`, week 7. A just-in-time model is already on day 3. The teacher compares the two sunflower books before the child chooses on day 4.
-- `g1-what-i-know` to `ela:e1-shared-research`, week 7. A just-in-time model is already on day 1. The teacher introduces the oral and drawn know and wonder sheet before practice on day 2.
-- `g1-what-i-know` to `science:s1-parent-offspring`, week 24. The frame's bridge stands. Unit 1 uses shadows, trees or the closed sunflower set. The parents-and-young topic is available later for unit 4.
+Late leans
+- g1-story-or-fact-book to ela:e1-stories-and-information (d) stands as written. Day 3 builds on the kindergarten sort and models the choice on covers and pages before ELA.
+- g1-what-i-know to ela:e1-shared-research (d) stands as written. Day 1 models the sheet that children can bring back to ELA.
+- g1-what-i-know to science:s1-parent-offspring (d) stands as written. Unit 4 takes that host. Day 4 uses shadows, tree support or the closed sunflower set.
 
 Checked:
+- All six printed day rows match days.csv word for word. Section 1.1 owns the check. Days 2 and 3 retrieve kindergarten work. No readiness or mid-unit check. The sheet returns on days 10, 13, 22 and 28, the book choice on 13 and the unnamed chart on 30.
+- The science and independent paths lead to checking a know, drawing, sharing and reflecting. The skill card goes away on day 4. The new snail case withholds the picture and covers until recall is complete. Checked the goal map, prompts, samples, keys, error letters and groups.
+- Day 5 uses 8 + 1 + 2 + 8 = 19 working minutes. Thirty turns at 15 seconds take 7.5 minutes. The short path uses 4 + 1 + 2 + 7 = 14, with 30 × 14 seconds for the walk. Day 6 uses 5 + 12 + 2 = 19. Sheet marking is separate.
+- Checked print access, neutral cases, private correction, disclosure, disposal, bilingual note, makers, source attributions and logic model pointer. The plan flags the revised continuum cells for a browser check. No external source was reopened.
+- unitplan.py check printed PASS docs/courses/library-and-research-skills-grade-1/s01.md and PASS docs/courses/library-and-research-skills-grade-1/u01-1.md.
 
-- The generated Day list matches the starter's rows. The plan is UTF-8 with LF line endings and no starter markers. Day 1 holds the hook and model, days 2 and 3 retrieve kindergarten skills, and day 4 runs the inquiry without the skill card.
-- For the snail sheet, the plain outline gives no creditable hidden fact. The two prompts elicit a fact and a question separately. On the cover strip, the guessable point carries one mark and the teacher separately looks for a reason linking the source to the question. Each miss example matches its error letter.
-- Day 4 fits the 19 working minutes with 4 for the boxes, 2 for the choice, 4 for reading, 4 to check and draw, 3 for sharing and 2 for reflection. Day 5 uses 3 + 8 + 1 + 2 + 8 + 3 minutes, including a 30-child whisper walk at 15 seconds each. Day 6 uses 3 + 5 + 12 + 2 + 3 minutes and gives a parallel seated task during reteaching.
-- The safety steps cover days 1 to 6. The sources are closed print cases, the chart is unnamed, corrections are private, and the note gives the adult's stop and disclosure steps.
-- Checked the three standards cells, sunflower height, garden snail movement and trail, changing shadows and root anchorage at source. No factual teaching claim relies on memory. The revised continuum's exact grade 1 cells remain a browser check. Its online overview opened, and the frame records the earlier read of the band file. [Band file](https://slsa-nys.libguides.com/ld.php?content_id=48182680) · [Overview](https://nycdoe.libguides.com/c.php?g=895467&p=7009946).
-- `python -X utf8 scripts/check_safety.py` passed. The runner owns the course gate.
+Not checked: section plans, days, items.
 
-Not checked: section plans, lessons and item files.
+The read found 1 FIRM. Fixed in the unit plan and re-checked:
+1. In s01.md line 44, moved extended preparation into the simultaneous drawing time and retained a private explanation to one teacher in both schedules.
 
-The read found 0 FIRM in the written plan. No fixes were needed after the final read.
-unitplan.py check: 0 failures on s01.md. Result after fixes: PASS. The command exits 1 on the separate s02.md starter, outside this read.
-
-<!-- read-hashes {"unit:library-and-research-skills-grade-1:1": {"docs/courses/library-and-research-skills-grade-1/s01.md": "813abc19aded9a6b"}} -->
+unitplan.py check: 0 failures on s01.md. Result after fixes: PASS.
+<!-- read-hashes {"unit:library-and-research-skills-grade-1:1": {"docs/courses/library-and-research-skills-grade-1/s01.md": "615e64cf91093c17"}} -->
