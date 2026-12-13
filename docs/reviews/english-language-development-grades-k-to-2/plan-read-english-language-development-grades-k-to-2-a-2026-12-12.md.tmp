@@ -1,0 +1,124 @@
+# Curio Class | Kindergarten English language development | Plan read, units 1 to 4
+
+2026-12-12 | Job 022 | Contributor read
+
+STATUS: FAIL
+
+| Section plan | Verdict |
+|---|---|
+| u01-1.md | FAIL |
+| u02-1.md | FAIL |
+| u03-1.md | FAIL |
+| u04-1.md | FAIL |
+
+Paths below are relative to `docs/courses/english-language-development-grades-k-to-2/`. Each finding counts once. An inherited issue counts at its source, even when the section repeats it. A section verdict includes its own faults.
+
+All 110 day rows total 30 minutes apiece. Each main exit, retry and assessment item has a Shape note. The checks below test what children actually do with those minutes and materials. I counted distinct prompts with a wait for a reply separately, even when they share one item ID. A single connected telling counts once. Simultaneous partner practice does not consume 30 teacher turns.
+
+## Findings
+
+| File:line | Severity | Kind | What is wrong | Exact fix | Stage that made it |
+|---|---|---|---|---|---|
+| F1. s04.md:54,61-62,71-72 and u04-1.md:30-34,336-349 | FIRM | time | “35 seconds for T, 20 for J” has to cover the question, two stops, cause, job steps and purpose. The section explicitly waits after each of five cues. At 45 seconds each, 15 children need 56¼ minutes before switches. Even combining T into a single explanation and J into a single demonstration takes 22½ minutes. Day 112 has 18 with extensions. W also requires a scribe for a nonwriter's original comparison. | Rebudget T and J as separate observed performances. Reserve a full turn per separately prompted reply and a dedicated dictation period for W. Preserve both stops, the causal link, job purpose and the upper entry comparison. Resolve the extra observation time above this section. | unit plan |
+| F2. s01.md:44,48-49,62,64-65,126-128 and u01-1.md:26,30,34,267,293,383-384,393 | FIRM | time | “30 prepared questions at eight seconds each” gives I2 four minutes for 22½ minutes of individual questions. Six deferred minutes are shared with W. M's four separate answers require 45 minutes per 15 children and T's four verbal replies take another 45 per roster, even counting placement as silent. Each block has 15. | Use one open object description for M and T with a form checklist. Keep placement as a separate observed action. Reserve follow-up turns for missing features. Collect I2 as a child-composed picture question or original dictated question before revealing the answer. Budget those dictations separately and retain the feature-question criterion. | unit plan |
+| F3. s02.md:68-69,76,88 and u02-1.md:24,36-38,400,409-413 | FIRM | time | “30 seconds for T and 30 for S including the brief say-back” compresses at least three productions per child, a retell, a recount and an echo. Even allowing spontaneous who, where, feeling and reason, seven pairs need 31½ minutes and eight need 36. The 15- and 18-minute blocks plus four shared minutes cannot hold them. | Keep a full private retell turn. Give S a separate paired observation block of three minutes per pair for both tellings and both echoes. Provide time for the additional entry prompts when needed. Reconcile those blocks with the two-day calendar before assigning W revision time. | unit plan |
+| F4. s03.md:62-63,92 and u03-1.md:33-35,332-345 | FIRM | time | “10 seconds for naming, 15 for the two needs” precedes a separate 25-second chart recount. Even treating both T cues as one continuous report, T and N take 22½ minutes for 15 children. Each day offers 15 plus three shared extension minutes. | Elicit T as one report with both needs. Give each roster 11¼ minutes for T and another 11¼ for N before switches. Protect W feedback and access time. Resolve the additional minutes at unit level for both the plant and weather paths. | unit plan |
+| F5. u04-1.md:71-72,272-273 | FIRM | transfer | “The new listener has never seen the bins” is impossible with the same bin scene for all. Every listener just gave the first telling and pointed to a duplicate. A switched partner already knows the answer. A child who gave complete directions first may also have nothing left to add. | Give each original pair in a group of six a different sorting rule and a detail hidden under a flap. Rotate to a pair with a different rule, uncover the extra detail only for the speaker and have the new listener identify it. Keep the two versions and the reason on the strip. | section plan |
+| F6. u03-1.md:56-57,195-197 and s03.md:20,82,106 | FIRM | evidence | “Why would we move the chalk?” supplies the choice. A child can answer “Because it's raining” and draw rain. The kept strip then shows neither the chosen action nor the link. Only six are heard. This is the unit's sole kept Explain sample. | Show the chalk and two possible destinations. Ask “What would you do?” Wait. Ask “Tell why with because.” Keep each child's action picture linked to the reason and record the spoken link when heard. Move three minutes from partner practice to the exit. Use nine minutes for 12 replies and four for the strip, with the choices already laid out. | section plan |
+| F7. u03-1.md:68-71,249-251,258-260 | FIRM | transfer | E74 keys “It needs water” and “They have leaves,” the exact pair modeled minutes earlier. E75 repeats the entire four-card allocation aloud after children just did that sort. Naming “water” twice satisfies both oral prompts without distinguishing either group. | For E74 model “It needs light” and “They have stems”, reserving water and leaves for the nursery pair. For E75 practice two separate one-subject matches. At exit give a new pair of short reports in mixed order, supply loose icons and ask for a plant claim and an animal claim from the child's completed sort. Keep shared needs valid and listen for the named subject in each claim. | section plan |
+| F8. u04-1.md:63-64,235-237 | FIRM | transfer | “How can we keep the slide cool?” becomes “How can we keep the landing cool?” The record says “cool” and neither competing option occurs. A child can repeat the rehearsed question or match one word without relating a comparison to a problem. | Keep the landing. Report that the covered patch felt less warm than the open patch. Offer three questions about the landing's warmth that vary what changes, such as cover, time of day or material. Hold time and material constant in the record and key the cover question. | section plan |
+| F9. u01-1.md:73-74,284-286 | FIRM | evidence | E17 supplies “matching small icons” on the labels and dots the pillow. A child can pair identical pictures and echo the teacher. The one error sample, putting the pillow label on the blanket, is largely prevented by the dot. | Remove the matching icons. Read three loose label choices neutrally and let the child select and place the one for the dotted part. Then hide the tags and ask for its name. Move four practice minutes to the exit for 12 observed responses in ten minutes. Keep dictated placement available. | section plan |
+| F10. u02-1.md:95-96,371-373 | FIRM | transfer | Partners “explain its job” immediately before E56 asks what the same link does. The key accepts “It puts the two moves in order.” A child can give the practiced line without hearing Val's sentence. | Keep the private order and link check in practice. For E56 ask “What order does ‘and then’ give Val's moves?” Require the bell before the bow through words or supported communication. Drop the generic answer as sufficient evidence. | section plan |
+| F11. u03-1.md:64-65,232-233 | FIRM | evidence | “Give both partners the source by ear” lets the listener mark sun and say sunny without listening to the partner. The task claims to check a relayed report. | Give each speaker a different hidden picture. Quietly supply its line to that speaker only or let the speaker report from the picture. Open the listener's three choices after the relay. Cover them for the say-back and judge against the actual words heard. | section plan |
+| F12. u04-1.md:45-46,73-74,124,155,282 | FIRM | one ask | “Give the whole glue job ending in why” and the brush dictation put the sequence and its purpose in a single cue. The separate purpose is scored as I. A child who needs the second prompt gets no time for it in either six-minute exit. | Use “Tell the steps” and then “Why finish that way?” Take the brush message as two lines of one dictation. Move four minutes from each 14-minute practice to its exit for 12 replies in nine minutes plus one for setup. | section plan |
+| F13. u01-1.md:135,197-198,214-216,422 | FIRM | time | “Reserve three minutes inside each day's first partner work” competes with five three-minute rounds in 15 minutes on day 7. On day 9 four 45-second turns and a switch fill all four minutes. Neither allocation includes its assigned earlier form on another example. | On day 7 use the first picture round to retrieve the topic while the partners build and echo the part clause. On day 9 have partners give the wagon part and echo it during three minutes of Show. Count these as the returns and keep the four block turns intact. | section plan |
+| F14. u03-1.md:44-45,138-141 and s03.md:49,100 | FIRM | handoff | The hook asks for today's square on a “blank date row” and saves the observation for E62. The unmarked retrieval requires the child to say the weather and the teacher to model a miss. Using the same observation for both would expose the exit. | Use a dated morning view at one location for the complete retrieval, with the prescribed model on a miss. Reserve a second same-day gate observation at a different time for E62. Use labeled invented records if needed. | section plan |
+| F15. u03-1.md:19,114,148,176,361,371 | FIRM | ledger | “Model the planned reviews here” never specifies “planned only” for the earlier maps, routines or recount. The filtered text map, knee-to-knee partners, morning walk, say back and paper self-check rows are all planned. | In section 3.1 field 2 write “Section 1.1 text map and labels, section 2.1 partner echo, morning walk recount and paper self-check are review, planned only.” Model each locally. | section plan |
+| F16. u03-1.md:66-67,74-75,240-242,249,276-278 | FIRM | transfer | The E73 line “it needs water and light” repeats the class model and supplies the practiced pair in the same order. In E77 the teacher says “This plant needs the light” just before asking the child to tell the need. The supplied clause can do all the speaking work. | Keep water and light for the required E73 pointing task. In practice use one need at a time. For the exit separate the two clues with a part detail and change the order. On E77 describe the lamp shining on the leaves and give the need as a picture cue. Have the speaker build the needs clause for a listener without the picture. | section plan |
+| F17. u04-1.md:57-58,209-210 | FIRM | transfer | The “second ball run” goes beyond a stripe with the hard push and stops short with the gentle one. E97 swaps in a tile and gap for the same two paths and same spoken explanation. Writing down the response changes the teacher's job only. | Keep the dictated caption. Show one fixed-strength push toward a gap in a paper barrier and another aimed beside it. Have the child explain the successful passage using direction. Keep start and surface fixed and key the push toward the opening. | section plan |
+| F18. u02-1.md:63-64,210,218-220 | FIRM | cold case | “Silently show a pretend rainbow in a paper window for tomorrow” puts the E39-only card into the previous day's partner block. The next day also retrieves yesterday's actions before the exit. A skipped lesson leaves the keyed sight unspecified. | Keep the window out of day 38. At E39 alone introduce a pretend yesterday with a silent two-panel window scene, cover the view and show the empty outline. Accept an accurate past action from that scene. Keep the warm-up on the earlier gestures. | section plan |
+| F19. u04-1.md:71,273,375 | FIRM | one ask | “Tell this listener how to sort, ending with why” asks for both steps and purpose. The next cue checks the addition. The nine-minute sample covers only 12 responses. A separate purpose turn for each child adds 4½ minutes of teacher listening. | Use three separate cues for directions, purpose and addition. In the nine-minute sample hear directions and additions from six. Have all pairs give and echo purposes concurrently in a separate three-minute slot taken from the six-minute rehearsal. Check the purpose on each strip. Integrate the three-minute review into the remaining block-cleanup exchange. | section plan |
+| S1. s01.md:128, s02.md:84,141, s03.md:138, s04.md:129 | SOFT | scale | “Seen” and “not yet” lose the distinction between independent and supported work. The sections already use the three labels in DEFAULTS.md:10 at u01-1.md:135, u02-1.md:137, u03-1.md:121 and u04-1.md:124. | Use “shown, shown with help, not yet seen” in the four unit marking instructions. Keep unobserved cells blank. Reconcile any generated notes at their source. Leave the section scales intact. | unit plan |
+| S2. s02.md:33, s03.md:34, s04.md:32 | SOFT | ledger | A “strong handoff” describes a planned connection but can read as an established classroom result. The corresponding partner, map, recount and reason rows are planned. The receiving sections already provide local modeling. | Qualify the handoffs as “planned only” in field 3, citing 1.1 knee-to-knee partners and text map, 2.1 two-step telling and 3.1 weather recount and because strip as applicable. Retain the planned retrieval strengths. | unit plan |
+| S3. u02-1.md:69-72,247,253-256 | SOFT | handoff | Only “the sampled pairs” have their day 42 wording noted. Day 43 calls for replaying the exact brief version with a rotating sample. Without a trace the teacher may treat an old detail as new. | Have every witness retain a marked sketch of what the first speaker actually mentioned. Pass it to the comparison listener on day 43. Use a fresh detail question if the original version already contained the corner. | section plan |
+| S4. u01-1.md:57-58,205-207 | SOFT | transfer | The “listening ballot” recreates the same spoken strip sort under the same symbols. Moving the symbols changes very little about the decision. | Keep the three choices. Give an unheard two-line toy description, identify the target line by its position and ask which job that line does. Retain one mark and no mime. | section plan |
+| S5. u01-1.md:95-100,405,408 | SOFT | time | After “Hear six at 45 seconds each” only 30 seconds remain to read the stove lines, collect labels and give a quiet model to 15 pairs. Earlier group feedback helps but precedes the retry. | Give the quiet model during each five-minute group as line 408 allows. Reserve the last half minute of retry for the new reading before sampling and collect labels in cleanup. Give partners a self-check cue in cleanup. | section plan |
+| S6. u02-1.md:28,32,174,399 and s02.md:74 | SOFT | access | I3 gives a nonreader nine mixed words and one group reading. Only five dictated responses fit. Remembering which loose word is which can obscure an otherwise clear request for meaning. | Give each word a stable neutral symbol taught with the loose practice words. Add a neutral sound symbol for the new word at the hearing, offer a group reread in place and accept an independently arranged, pointed or voiced request. Avoid a preassembled question. | section plan |
+| S7. u02-1.md:101-102,420-424 and u03-1.md:87-88,352-356 | SOFT | retry | The “fresh retry” tasks sample order, verbs, a need or a chart recount. They cannot confirm a repaired word question, starting place or label link. An accurate recount could mask an unresolved miss. | Keep the common retells. In the last minute of the relevant group use a fresh spoken word for a meaning request, a fresh opening for place or an unlinked label for placement. Record only the form actually retried. | section plan |
+| S8. u03-1.md:31,131 and s03.md:61 | SOFT | evidence | “Mark the pair the plant needs to grow” drops the heard-report condition. A child can fall back on the practiced science pair. The delayed-host I3 also asks “what moved” without explicitly tying both details to the hearing. | Restore “Which two things did this report say the plant needs?” On the weather version ask “Which picture matches both movements you heard?” Keep independent choices and both original keys. | section plan |
+| S9. u04-1.md:49-50,172-174 | SOFT | evidence | “How far does it go if we push more gently?” leaves open whether the other two records also contain a gentle push and show its distance. Either could answer a question about that single run. | Ask “Which test shows how distance changes with a gentler push?” Show identical effort for both runs on each outer card. Retain the middle pair as the only strength comparison. | section plan |
+| S10. u04-1.md:55-56,199-201 | SOFT | transfer | The last caption supplies “slowly” just before “How fast did it go on the last pull?” Echoing one word gives little evidence of using the taught speed contrast. | Read the two speeds in reverse reporting order, naming each pull. Ask for a speed sentence about the second pull. Continue to use narrated speed evidence and keep stop positions out. | section plan |
+| S11. u03-1.md:125-132,352-356,371 | SOFT | handoff | The delayed-host path says “Leave needs to science” but the day 85 retrieval still requires “It needs ___.” The weather path names replacement content without supplying the actual retry for a child who missed the report or label link. | Specify a weather-only day 85 return. On a new courtyard view use “It is ___” with two visible signs, reconnect one sign label and give the chart cue only to children retrying order. Keep the same five-minute blocks. | section plan |
+
+## Counts by severity and kind
+
+| Kind | FIRM | SOFT |
+|---|---:|---:|
+| time | 5 | 1 |
+| transfer | 6 | 2 |
+| evidence | 3 | 2 |
+| one ask | 2 | 0 |
+| handoff | 1 | 2 |
+| ledger | 1 | 1 |
+| cold case | 1 | 0 |
+| scale | 0 | 1 |
+| access | 0 | 1 |
+| retry | 0 | 1 |
+| **Total** | **19** | **11** |
+
+## For the layer above
+
+- F1 to F4 belong to unit plans 4, 1, 2 and 3 respectively. The scope and sequence (lines 28 and 175) budgets about 15 one-minute talk tasks each day. The unit plans put several independently elicited performances inside that minute. Even if a fluent child occasionally volunteers them together, a teacher cannot rely on that at every entry point. Keep the full evidence. The unit owners need to allocate the separate observed turns and dictation, then reconcile any extra time with the scope owner. Do not shorten the answers, skip the second roster or assume an extra adult in a section fix.
+- S1 belongs to the four units' marking directions. Resolve the two-label language there and in its upstream instructions before generating sheets. S2 belongs to the unit plans' descriptions of prior work. Neither finding calls for rewriting a ledger row.
+- The remaining findings are section-plan changes. The fixes retain the goals and the assessment content above them.
+
+## Late leans
+
+- Unit 1, k-la-inform to ek-sentences, stands as written (d). The host lesson comes in week 8. The teacher builds the clause from the cart sentence and voices every chunk on day 6 (s01.md:164, u01-1.md:187-188).
+- Unit 1, k-si-inform to ek-describe-aloud, stands as written (d). The later host lesson is unnecessary for the first clue. The teacher demonstrates with the ball and block and models the partner turn (s01.md:160, u01-1.md:141-143,151-152).
+- The overlapping kindergarten links also have local bridges. Unit 1 supplies its own topic and map on days 4 and 5. Unit 2 starts with shared events, the hoop story and oral planning (days 32, 34-37 and 52). Unit 3 waits until day 73 for needs and supplies the weather path. Unit 4 waits until day 100 and distinguishes the reserve record from the model slide. No later-grade flags are in this read.
+
+## Teaching and limits
+
+The sequence moves from spoken description to ordered retelling, reporting and explanation. The plans name when frames and word banks come off. Keep the invented cases, home-language rehearsal, disability access, private turns, one-actor drawings and seated paper tests. The puppet, teacher sketches and substitute records cover the main material dependencies. A teacher still needs the loose sets and covered response sheets prepared before class.
+
+Filtered ELD lookups included the routines, maps, terms and reserved cases cited above. No written-stage claim was inferred from a planned row. Host, model and rights references were checked against unit field 10. Source rows, final art, printed page loads, actual class records and live timings could not be verified from these plans. Retain the listed source checks, including the day 75 air claim, language comparisons and explanations of errors.
+
+## For the lower layers
+
+No day files or data tables were opened. No lower-layer discrepancy is asserted.
+
+## Fixes applied (2026-12-12)
+
+Windows denied section replacements. Partly means the section change is prepared in the corresponding .md.tmp file and remains pending. Unit changes listed here are in place.
+
+- F1. Partly. Unit 4 budgets five distinct turns and W dictation. Section timing and listener coverage remain open.
+- F2. Partly. Unit 1 uses open descriptions, separate placement and a composed feature question. Section delivery and overflow coverage remain open.
+- F3. Partly. Unit 2 budgets private retells and four S turns per pair. Section and concurrent staffing remain open.
+- F4. Partly. Unit 3 reserves separate report and chart turns on either path. Section and second listener remain open.
+- F5. Partly. E104 uses distinct bin rules, concealed destinations and two retained strips.
+- F6. Partly. E68 elicits the action and because link separately and keeps both on the strip in 13 minutes.
+- F7. Partly. E74 changes model facts. E75 reserves the full sort for two subject-specific claims.
+- F8. Partly. E100 compares cover with time and material held constant.
+- F9. Partly. E17 removes matching icons and separates placement from naming in ten minutes.
+- F10. Partly. E56 requires the bell before the bow in Val’s line.
+- F11. Partly. E72 conceals different weather views until each relay.
+- F12. Partly. E91 and E105 separate sequence from purpose with ten minutes per exit.
+- F13. Partly. Days 7 and 9 embed retrieval in the first round and Show.
+- F14. Partly. Day 62 separates morning retrieval from the later gate report.
+- F15. Partly. Section 3.1 names the planned-only reviews and local modeling.
+- F16. Partly. E73 separates and reverses the clues. E77 uses a picture for the unsupplied need.
+- F17. Partly. E97 keeps the ledger’s harder try but asks why overshooting a gap failed.
+- F18. Partly. E39 reserves a silent pretend yesterday for the ticket.
+- F19. Partly. E104 separates directions, purpose and addition with concurrent purpose echoes.
+- S1. Applied. Units 1 to 4 use three marks and blank unobserved cells. Generated day notes need owner alignment.
+- S2. Applied. Units 2 to 4 qualify incoming handoffs as planned only.
+- S3. Partly. Every witness keeps a marked sketch for the day 43 comparison.
+- S4. Partly. E8 asks about the second line of an unheard bird description.
+- S5. Partly. R30 keeps modeling in groups and moves label collection to cleanup.
+- S6. Partly. Unit 2 and the pending section give loose words stable symbols and allow independent pointing.
+- S7. Partly. R61 and R85 add targeted opening, word and label retries.
+- S8. Partly. I3 ties both plant and weather answers to the report heard.
+- S9. Partly. E93 fixes outer-card effort and asks about a change in distance.
+- S10. Partly. E96 reports pull two first and requires a speed sentence.
+- S11. Partly. R85 adds a weather-only return, sign labels and separate order retry.
