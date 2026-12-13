@@ -700,3 +700,14 @@ s02-P38b,13,13,13,E,Puts all the knots in the box.
 s02-P38c,13 fewer,13,13,E,Names all the knots.
 s02-P39a,4,3+2-1,4,H,Counts three as the first new step.
 s02-P39b,6,5+1,6,I,Adds the one.
+s03-P43-1,"10, the known total copied",9+1,10,H,Use the letter only when the marks or words show this reasoning.
+s03-P44-5,"5, the whole put where the missing part goes",5,5,F,Use the letter only when the marks or words show this reasoning.
+s03-P45-1,"7, adding both numbers",6+1,7,K,Use the letter only when the marks or words show this reasoning.
+s03-P45-2,"13, adding both numbers",10+3,13,K,Use the letter only when the marks or words show this reasoning.
+s03-P45-3,"12, adding both numbers",7+5,12,K,Use the letter only when the marks or words show this reasoning.
+s03-P46r-1,"11, adding both numbers",8+3,11,K,Use the letter only when the marks or words show this reasoning.
+s03-P47-15,"6, the stick counted as one with the five",1+5,6,B,Use the letter only when the marks or words show this reasoning.
+s03-P48-14,"5, the tower counted as one with the four",1+4,5,B,Use the letter only when the marks or words show this reasoning.
+s03-P49-2,"1, the tower counted as one",1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-P49-1,"16, the whole written in the box",16,16,F,Use the letter only when the marks or words show this reasoning.
+s03-P43-2,"10, the known total copied",10+0,10,H,Use the letter only when the marks or words show this reasoning.

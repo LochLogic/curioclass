@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Before class place on the student page and cover until the five-minute Exit ticket slot. Read the label choices and exact stem aloud. Collect with the half slip. Teacher-only key: courses/math-grade-1/u02-4/key-exits.md.
+teacher_note: Before class place on the student page and cover until the five-minute Exit ticket slot. Read 18 + □ = 19 aloud (it is not printed), then the label choices and exact stem. Collect with the half slip. Teacher-only key: courses/math-grade-1/u02-4/key-exits.md.
 ---
 # Exit box
 
