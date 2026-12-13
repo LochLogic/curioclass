@@ -25,7 +25,8 @@ Dive routine adapted from EL Education K-5 Language Arts, 2017, CC BY 4.0, credi
 row; the model built with the teacher; first scheduled Application for each row (entry points 5 and 6 use that row without its sentence frame from the next practice onward);
 the change of audience and noticing what changed; the self-check page (from unit 2); make alone (frames off for entry
 points 3 and 4; 1 and 2 keep the picture word bank and lose the cloze frame); oral rehearsal; two end-of-unit
-assessment days (about 15 one-minute talk tasks each, for a class of 30); one respond day. Fluency is 30 percent of
+assessment days (for a class of 30, about ten talk tasks of up to two minutes on each, and about ten more on the
+unit's last day before them while the others rehearse); one respond day. Fluency is 30 percent of
 teaching days (118 of 399), above the frame's quarter, since oral rehearsal carries K to 2. No unit needs a readiness
 check (frame), so no day is marked `readiness`. Proficiency levels are the frame's three entry points (1 and 2, 3 and
 4, 5 and 6), the same task at each; moves between entry points are decided on the respond day after a course-level
@@ -196,12 +197,14 @@ they share weeks with other after-core checks (frame For the lead, item 5).
 
 - **A year about 10 days short:** 10 fold-in Fluency days a year, 30 minutes each (300 minutes a year, 900 across the
   band, 30 of 480 days). Each folds into the next day's first ten minutes as a short oral round; nothing assessed and
-  no owned part is cut. Kindergarten days 10, 22, 45, 53, 67, 72, 99, 109, 119, 152 (units 1 to 4 two each, 5 and 6
-  one each). Grade 1 days 13, 18, 33, 37, 56, 72, 97, 107, 122, 155. Grade 2 days 6, 31, 41, 53, 64, 89, 95, 125, 129,
+  no owned part is cut. Kindergarten days 10, 22, 45, 53, 67, 72, 99, 105, 119, 152 (units 1 to 4 two each, 5 and 6
+  one each). Grade 1 days 13, 18, 33, 37, 56, 72, 97, 107, 122, 155. Grade 2 days 6, 31, 41, 53, 64, 89, 95, 114, 125,
   152. The CSV marks none of them; the list here is the record.
 - **A shorter period (20 minutes):** Fluency days run two rounds, not three; Understanding days keep the take-apart and
-  drop the second rebuild; check days spread the 30 talk tasks over the two Check days and the first ten minutes of the
-  Respond day.
+  drop the second rebuild; end-of-unit checks spread the 30 talk tasks over the two days before, the two Check days and
+  the first ten minutes of the Respond day (where the talk task tells about the check's new text, each day's group
+  before the check first takes the heard part and its interpretive item with the teacher); course-level checks spread theirs over the two
+  Check days and the first ten minutes of the Respond day.
 - **Leave-out bridge rule:** where a fold-in day is dropped, the next day opens with its cards (the partner round or
   the sentence cards), so a later day that uses those cards still has them.
 - **Newcomer strand:** an added 20-day period a year with the ELD teacher, outside the 160 days (frame For the lead,
