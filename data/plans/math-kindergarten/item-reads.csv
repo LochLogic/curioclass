@@ -295,32 +295,24 @@ s03-X59,5ac89320ff098c36,970fe4e406a7a709,math-kindergarten-u03-20261213-1,2026-
 s03-X60,0f0548206d93ba6c,732bd84a9b4f9f00,math-kindergarten-u03-20261213-1,2026-12-13,courses/math-kindergarten/u03-4/exit-60.md=be3b0c44298fc1c14.d265e05094f04dbe
 s03-X61,047723e6c36e1aca,a11d7d968e168100,math-kindergarten-u03-20261213-1,2026-12-13,courses/math-kindergarten/u03-5/exit-61.md=be3b0c44298fc1c14.80ce784f69e4a914; courses/math-kindergarten/u03-5/packet-61.md=be3b0c44298fc1c14.1a80c4687085baa5
 s03-X62,6235c5384b1ce003,9824db2a9cc87dce,math-kindergarten-u03-20261213-1,2026-12-13,courses/math-kindergarten/u03-5/exit-62.md=be3b0c44298fc1c14.ab8950faa191012b
-s04-A83-F1,15f1489e6a208746,24855d5ae0b47e2d,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.08f9d78f5ca78e66; courses/math-kindergarten/u04-5/d083.md=be3b0c44298fc1c14.1eec5d0669bf4f16
-s04-A83-F2,1f417200fc7e1e57,86dcde946c522e7d,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.98afae20db031fda; courses/math-kindergarten/u04-5/d083.md=be3b0c44298fc1c14.1eec5d0669bf4f16
-s04-F1a-equations,9e8540e09e24cc39,0e0cd5841a163de9,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.9e9e0d73c75d6615
-s04-F1a-expression,266bcefa97aa7fc7,7bcd426decbb1b3f,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.231444b7a5c341cf
-s04-F1b-equations,fe131bac3d5b49f7,9d68937bc4b3d85e,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.225a96db98f5c51d
-s04-F1b-expression,cd7ccbae18939084,15fa0bc68e5712cf,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.884ce848e01f52a6
-s04-F2a,c0168d202f88b85b,90581906c29b3404,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.43a83d480a3e37bf
-s04-F2b,8da3feabd192312b,098e8e4438a98c5e,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.d324e0e356ca1e2f
-s04-X64,42f1c982c649f3e4,73fea79f4aea2b78,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-1/exit-64.md=be3b0c44298fc1c14.d9292a83736060a5
-s04-X65,9f642f2a64b0d14e,1348ec18e7562b60,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-1/exit-65.md=be3b0c44298fc1c14.fe7afa4564b785c9
-s04-X66,227167393b0616e9,ed09acff156af5b4,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-1/exit-66.md=be3b0c44298fc1c14.28bd7f957efd4bfc
-s04-X67,d5576bb54281c09b,41eacda5d4db3499,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-1/exit-67.md=be3b0c44298fc1c14.6813a8a32af2bcc0
-s04-X68,e685e5714e320da7,410676165fb1d6c0,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-2/exit-68.md=be3b0c44298fc1c14.5b9b18ec18ec75c7
-s04-X69,5cd322287386a05b,0a0cd2cf8344faf6,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-2/exit-69.md=be3b0c44298fc1c14.e21aa9cba63cea3e
-s04-X70,a9b9c4efc01bfcfa,5c0532ad3db6b037,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-2/exit-70.md=be3b0c44298fc1c14.1abadc8a1ed104ac; courses/math-kindergarten/u04-2/exit-71.md=be3b0c44298fc1c14.a28e43c36f5c27ca
-s04-X71,f7d7bb06a9099a92,08f478e477c95fe6,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-2/exit-71.md=be3b0c44298fc1c14.ff98b9f48ae42415
-s04-X72,916caa43da86c9c0,a221fbf5a8e4e082,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/exit-72.md=be3b0c44298fc1c14.dae6fe297d92233e
-s04-X73,c6c9f3e497417b07,6884bf38c213d061,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/exit-73.md=be3b0c44298fc1c14.1e2b997a57a1bc6a
-s04-X74,481d425e1bc38c6c,2b0cbc0c08a5bbe1,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/exit-74.md=be3b0c44298fc1c14.841da245836b11fb
-s04-X75,5ede0440887bb5a8,bf03d7c0fa68af18,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/exit-75.md=be3b0c44298fc1c14.f505ed13c128baf7
-s04-X76,57ae857e1c57d291,b9fcb9533dc0bce1,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/exit-76.md=be3b0c44298fc1c14.d5192c4a943838a3
-s04-X77,cfb75824325ae7b5,2657bc2eac0e26b1,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/exit-77.md=be3b0c44298fc1c14.46df86d32efe5bdd
-s04-X78,910207cc266cb119,c67411fea31453e0,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/exit-78.md=be3b0c44298fc1c14.2bda0d99064b0d36
-s04-X79,d73739863e76f6f6,452649b6bda28bed,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/exit-79.md=be3b0c44298fc1c14.00b6c62d8bc0158e
-s04-X80,7bb3e36d26d0e8e2,1753ef5c5faf2efd,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-4/exit-80.md=be3b0c44298fc1c14.2634ffbfd99964e9
-s04-X81,b3482db2bffe4e9b,7f632b884ed327c3,math-kindergarten-u04-20261212-1,2026-12-12,courses/math-kindergarten/u04-5/exit-81.md=be3b0c44298fc1c14.a3a03e30f957519d
+s04-A83-F1,15f1489e6a208746,24855d5ae0b47e2d,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-5/d083.md=be3b0c44298fc1c14.1eec5d0669bf4f16
+s04-A83-F2,1f417200fc7e1e57,86dcde946c522e7d,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-5/d083.md=be3b0c44298fc1c14.1eec5d0669bf4f16
+s04-F1a-equations,9e8540e09e24cc39,0e0cd5841a163de9,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.9e9e0d73c75d6615
+s04-F1a-expression,266bcefa97aa7fc7,7bcd426decbb1b3f,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.231444b7a5c341cf
+s04-F1b-equations,fe131bac3d5b49f7,9d68937bc4b3d85e,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.225a96db98f5c51d
+s04-F1b-expression,cd7ccbae18939084,15fa0bc68e5712cf,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.884ce848e01f52a6
+s04-F2a,c0168d202f88b85b,90581906c29b3404,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.43a83d480a3e37bf
+s04-F2b,8da3feabd192312b,098e8e4438a98c5e,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.d324e0e356ca1e2f
+s04-X64,42f1c982c649f3e4,73fea79f4aea2b78,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-1/exit-64.md=be3b0c44298fc1c14.d9292a83736060a5
+s04-X65,9f642f2a64b0d14e,1348ec18e7562b60,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-1/exit-65.md=be3b0c44298fc1c14.fe7afa4564b785c9
+s04-X66,227167393b0616e9,ed09acff156af5b4,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-1/exit-66.md=be3b0c44298fc1c14.28bd7f957efd4bfc
+s04-X68,e685e5714e320da7,410676165fb1d6c0,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-2/exit-68.md=be3b0c44298fc1c14.5b9b18ec18ec75c7
+s04-X69,5cd322287386a05b,0a0cd2cf8344faf6,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-2/exit-69.md=be3b0c44298fc1c14.e21aa9cba63cea3e
+s04-X77,cfb75824325ae7b5,2657bc2eac0e26b1,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/exit-77.md=be3b0c44298fc1c14.46df86d32efe5bdd
+s04-X78,910207cc266cb119,c67411fea31453e0,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/exit-78.md=be3b0c44298fc1c14.2bda0d99064b0d36
+s04-X80,7bb3e36d26d0e8e2,1753ef5c5faf2efd,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-4/exit-80.md=be3b0c44298fc1c14.2634ffbfd99964e9
+s04-X81,b3482db2bffe4e9b,7f632b884ed327c3,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-5/exit-81.md=be3b0c44298fc1c14.a3a03e30f957519d
+s04-X82,4ce45bceca00332d,edb89767550e089f,math-kindergarten-u04-20261213-1,2026-12-13,courses/math-kindergarten/u04-5/exit-82.md=be3b0c44298fc1c14.63af1e43f4dfa75f
 s05-A103-F3,ad4bc1ad4da6b269,8c57ad37d8218e90,math-kindergarten-u05-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.8862b49ac9f90c75; courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.25c207a0d1718dd5; courses/math-kindergarten/u05-3/assessment-100.md=be3b0c44298fc1c14.3e7d9c120e6ccb15; courses/math-kindergarten/u05-4/d103.md=be3b0c44298fc1c14.acfa3c0005c06fb7; courses/math-kindergarten/u05-4/revision.md=be3b0c44298fc1c14.5444f008371ca5d4
 s05-A103-F4,8811484754130f91,18970e52bf33f423,math-kindergarten-u05-20261212-1,2026-12-12,courses/math-kindergarten/u04-3/assessment-stories.md=be3b0c44298fc1c14.8862b49ac9f90c75; courses/math-kindergarten/u04-4/assessment-symbols.md=be3b0c44298fc1c14.25c207a0d1718dd5; courses/math-kindergarten/u05-4/d103.md=be3b0c44298fc1c14.acfa3c0005c06fb7; courses/math-kindergarten/u05-4/revision.md=be3b0c44298fc1c14.c99724d31834addb
 s05-C101-F1,3d1b0b7d75f2d0f6,9e1c2322c38ed332,math-kindergarten-u05-20261212-1,2026-12-12,courses/math-kindergarten/u05-3/assessment-100.md=be3b0c44298fc1c14.3e7d9c120e6ccb15; courses/math-kindergarten/u05-3/portfolio-99.md=be3b0c44298fc1c14.49bc8545433b110d

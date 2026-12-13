@@ -272,7 +272,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G101-3
 
-Rin has one squares beside a curve. Rin brings three more. Show how many there are now.
+Rin has one square beside a curve. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
@@ -472,7 +472,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G102-3
 
-Rin has one squares near a zigzag. Rin brings three more. Show how many there are now.
+Rin has one square near a zigzag. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
@@ -730,7 +730,7 @@ Not yet seen: 2 dots with one remaining square visibly left out (A).
 
 ### s05-G103-3
 
-Rin has one squares by a loop. Rin brings three more. Show how many there are now.
+Rin has one square by a loop. Rin brings three more. Show how many there are now.
 
 **Key** 4 squares.
 
