@@ -440,6 +440,8 @@ def _filtered(rel):
     import hashlib
     data = stamp._path(rel).read_bytes().replace(b'\r\n', b'\n')
     spec = rel.split('#', 1)[1]
+    if spec.startswith('-'):
+        return stamp.drop_columns(data, spec[1:].split(',')).decode('utf-8')
     rd = list(csv.reader(io.StringIO(data.decode('utf-8-sig'))))
     if '=' in spec:
         want = dict(kv.split('=', 1) for kv in spec.split('&'))
@@ -580,52 +582,90 @@ def _last_full(node):
     return None
 
 
+def _in_git(r):
+    return all(text_at(f, h) is not None for f, h in zip(r['files'].split('; '), r['hashes'].split('; ')))
+
+
+def delta_base(node):
+    """The passing read a small-change read diffs against (2026-12-13, after the Codex lane run): the last full read
+    whose text git holds; when a lane's fix and a fresh contributor read came after a final read in a chain, the
+    last final read (the final reader reads only what changed since it vouched); when git lost the full read's text
+    (its fixes landed in the same commit), the latest passing read whose text git holds."""
+    rows = [r for r in _rows_of(node) if (r.get('result') or 'pass') == 'pass' and r.get('kind') != 'mechanical']
+    if not rows:
+        return None
+    last = rows[-1]
+    if in_chain(node) and not stamp.is_final(last):
+        fin = [r for r in rows if stamp.is_final(r)]
+        if fin and _in_git(fin[-1]):
+            return fin[-1]
+    full = _last_full(node)
+    if full and _in_git(full):
+        return full
+    for r in reversed(rows):
+        if _in_git(r):
+            return r
+    return None
+
+
 def regreen(node, dry=False):
     """Stamp a node green again when every file that moved since its passing stamp moved only mechanically."""
     r = stamp.latest().get(node)
-    if not in_chain(node):
-        return False, 'not a chain node'
+    if not tracked(node):
+        return False, 'not a course node'
     if not r or (r.get('result') or 'pass') != 'pass':
         return False, 'no passing read to carry: it needs a full read'
     if stamp.state(node) != 'changed':
         return False, 'nothing to re-green (%s)' % stamp.state(node)
     fs, hs = r['files'].split('; '), r['hashes'].split('; ')
-    if fs != stamp.files_of(node):
+    now = stamp.files_of(node)
+    if [f.split('#')[0] for f in fs] != [f.split('#')[0] for f in now]:
         return False, 'its files changed (a piece added or removed): it needs a read'
     why = []
-    for f, h in zip(fs, hs):
+    for f, h, nf in zip(fs, hs, now):      # nf: the file as a read covers it now (a days.csv without its shows column)
         if stamp.file_hash(f) == h:
             continue
         old = text_at(f, h)
         if old is None:
             return False, '%s: the text that was read is not in git history; it needs a read' % f
-        ok, w = mechanical(old, text_now(f))
+        if nf != f:
+            old = _slice_text(nf, old.encode('utf-8'))
+        ok, w = mechanical(old, text_now(nf))
         if not ok:
             return False, '%s: %s' % (f, w)
-        why.append('%s: %s' % (f, w))
+        why.append('%s: %s' % (f, w or 'only columns the layers below write'))
     if not dry:
-        stamp.add(node, r['report'], 'mechanical re-green (chain.py)', files=fs, result='pass', kind='mechanical',
+        stamp.add(node, r['report'], 'mechanical re-green (chain.py)', files=now, result='pass', kind='mechanical',
                   trust=r.get('trust') or '')
         reset()
     return True, '; '.join(why)
 
 
+def _read_vs_now(node, r):
+    """[(file as read now, text that was read, text now)] for a stamp row: a file the read covered under an older
+    spelling (a whole days.csv, before its shows column left the scope's stamp) is compared under today's."""
+    now = {f.split('#')[0]: f for f in stamp.files_of(node)}
+    out = []
+    for f, h in zip(r['files'].split('; '), r['hashes'].split('; ')):
+        old = text_at(f, h)
+        nf = now.pop(f.split('#')[0], f)
+        if old is not None and nf != f:
+            old = _slice_text(nf, old.encode('utf-8'))
+        out.append((nf, old, text_now(nf)))
+    return out + [(f, '', text_now(f)) for f in now.values()]
+
+
 def drift(node):
     """Share of words changed since the node's last full passing read, or None when that text is not found."""
-    r = _last_full(node)
+    r = delta_base(node)
     if not r:
         return None
     ch = tot = 0
-    for f, h in zip(r['files'].split('; '), r['hashes'].split('; ')):
-        old = text_at(f, h)
+    for f, old, cur in _read_vs_now(node, r):
         if old is None:
             return None
-        c, t = changed_words(old, text_now(f))
-        ch, tot = ch + c, tot + t
-    for f in stamp.files_of(node):
-        if f not in r['files'].split('; '):
-            c, t = changed_words('', text_now(f))
-            ch, tot = ch + c, tot + max(t, 1)
+        c, t = changed_words(old, cur)
+        ch, tot = ch + c, tot + (t if old else max(t, 1))
     return ch / max(tot, 1)
 
 
@@ -665,7 +705,8 @@ def _parent_then(node, full):
         rows = [r for r in _rows_of(m) if (r.get('result') or 'pass') == 'pass' and r['date'] <= full['date']]
         if not rows:
             return None
-        out.update(zip(rows[-1]['files'].split('; '), rows[-1]['hashes'].split('; ')))
+        for r in rows:                  # each file as last read: a later read may have covered fewer files
+            out.update(zip(r['files'].split('; '), r['hashes'].split('; ')))
     return out
 
 
@@ -674,7 +715,7 @@ def delta_ready(node):
     if not tracked(node):
         sys.exit('chain: %s is not a course node a small-change read can cover' % node)
     if d is None:
-        sys.exit('chain: %s has no full passing read whose text git still holds: read it in full' % node)
+        sys.exit('chain: %s has no passing read whose text git still holds: read it in full' % node)
     if d > DRIFT_CAP:
         sys.exit('chain: %s changed %.0f%% since its last full read (cap %.0f%%): read it in full'
                  % (node, d * 100, DRIFT_CAP * 100))
@@ -689,11 +730,11 @@ def delta_info(node):
     """The line JSON for a small-change read: the node's files and hashes, its diff since the last full read, and the
     diff of its parent since the parent text this node was read against."""
     d = delta_ready(node)
-    full = _last_full(node)
+    full = delta_base(node)
     fs = stamp.files_of(node)
     diffs = []
-    for f, h in zip(full['files'].split('; '), full['hashes'].split('; ')):
-        diffs.append(_udiff(text_at(f, h) or '', text_now(f), f))
+    for f, old, cur in _read_vs_now(node, full):
+        diffs.append(_udiff(old or '', cur, f))
     p = parent_of(node)
     pdiff, unknown = [], False
     if p:
@@ -702,11 +743,20 @@ def delta_info(node):
         if was is None:
             unknown = True
         else:
+            base = {wf.split('#')[0]: wf for wf in was}
             for f, h in now.items():
-                if was.get(f) != h:
-                    old = text_at(f, was[f]) if f in was else ''
-                    pdiff.append(_udiff(old or '', (text_at(f, h) if in_chain(node) else text_now(f)) or '', f))
-    brief = ('A small-change read. The node was read in full and passed (%s). Read only what changed: its own diff '
+                wf = base.get(f.split('#')[0])
+                if wf is None and was:        # a parent file not on record with the read: checked as it stands
+                    continue
+                if wf == f and was[f] == h:
+                    continue
+                old = text_at(wf, was[wf]) if wf else ''
+                if old and wf != f:           # read under an older spelling (a whole days.csv): compare as read now
+                    old = _slice_text(f, old.encode('utf-8'))
+                cur = (text_at(f, h) if in_chain(node) else text_now(f)) or ''
+                if old != cur:
+                    pdiff.append(_udiff(old or '', cur, f))
+    brief = ('A small-change read. The node was read and passed (%s). Read only what changed: its own diff '
              'and the diff of its parent since it was read. Answer: STATUS: PASS or STATUS: FAIL (hard faults only, '
              'AGENTS.md; a disagreement with a layer below is listed under "For the lower layers", never failed), '
              'then RIPPLE: none (nothing below this node is affected) or RIPPLE: yes (name what below needs a look). '
@@ -744,7 +794,7 @@ def next_line(node):
     r = stamp.latest().get(node)
     if s == 'changed' and regreen(node, dry=True)[0]:
         return 'regreen %s' % node
-    if s in ('changed', 'held') and r and _last_full(node):
+    if s in ('changed', 'held') and r and delta_base(node):
         d = drift(node)
         if d is not None and d <= DRIFT_CAP and (s == 'changed' or recorded_parent(node)):
             return 'delta %s' % node
@@ -1291,7 +1341,7 @@ def self_test():
             pn = prog_node('demo-k-2')
             assert pn == 'prog:arts-and-music:K-2:mu', pn
             assert stamp.files_of(pn) == ['data/progressions/arts.csv#grade=K|1|2&strand=mu']
-            assert stamp.files_of('ss:demo-k-2')[1] == 'data/plans/demo-k-2/days.csv'
+            assert stamp.files_of('ss:demo-k-2')[1] == 'data/plans/demo-k-2/days.csv#-shows'
             assert stamp.files_of('section:demo-k-2:1.1') == ['docs/courses/demo-k-2/u01-1.md',
                                                                'courses/demo-k-2/u01-1/card.md']
             assert parent_of('day:demo-k-2:1') == 'section:demo-k-2:1.1' and parent_of('day:demo-k-2:3') == 'ss:demo-k-2'
@@ -1309,6 +1359,33 @@ def self_test():
                 reset()
             assert green('day:demo-k-2:1') and chain_state('day:demo-k-2:2') == 'open'
             assert stamp._letter(pn) == 'd'
+            # a day writer fills the shows trace column: the scope (and the chain under it) stays green
+            dcsv = R / 'data' / 'plans' / 'demo-k-2' / 'days.csv'
+            keep_days = dcsv.read_text(encoding='utf-8')
+            dcsv.write_text('day,stretch,unit,shows\n1,1,1.1,sing = s01-X1\n2,1,1.1,\n3,C,,\n', encoding='utf-8')
+            reset()
+            assert green('ss:demo-k-2') and green('day:demo-k-2:1')
+            dcsv.write_text('day,stretch,unit,shows\n1,2,1.1,sing = s01-X1\n2,1,1.1,\n3,C,,\n', encoding='utf-8')
+            reset()
+            assert not green('ss:demo-k-2')                                    # a scope column still counts
+            dcsv.write_text(keep_days, encoding='utf-8')
+            reset()
+            assert green('day:demo-k-2:1')
+            # a scope stamped over the whole days.csv (before 2026-12-13): a shows-only change re-greens mechanically
+            old_fs = ['docs/courses/demo-k-2/scope-and-sequence.md', 'data/plans/demo-k-2/days.csv']
+            stamp.add('ss:demo-k-2', 'docs/reviews/r.md', 'tester', files=old_fs, kind='mechanical', trust='final')
+            reset()
+            a0 = latest_anchor('ss:demo-k-2')
+            dcsv.write_text('day,stretch,unit,shows\n1,1,1.1,sing = s01-X1\n2,1,1.1,\n3,C,,\n', encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'shows'], check=True)
+            reset()
+            assert stamp.state('ss:demo-k-2') == 'changed' and regreen('ss:demo-k-2')[0]
+            reset()
+            assert green('ss:demo-k-2') and latest_anchor('ss:demo-k-2') == a0 and green('day:demo-k-2:1')
+            assert stamp.latest()['ss:demo-k-2']['files'].endswith('days.csv#-shows')
+            dcsv.write_text(keep_days, encoding='utf-8')
+            subprocess.run(g + ['commit', '-qam', 'unshows'], check=True)
+            reset()
             # a va row changes: the music slice does not move
             (R / 'data' / 'progressions' / 'arts.csv').write_text(
                 'strand,grade,skill_id,notes\nmu,K,a,sing\nmu,1,b,clap\nmu,2,d,hum\nva,K,c,paint\n', encoding='utf-8')
