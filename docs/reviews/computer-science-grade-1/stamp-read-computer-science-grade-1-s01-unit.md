@@ -1,30 +1,33 @@
 STATUS: PASS
-Line: unit computer-science-grade-1 1
+Line: unit computer-science-grade-1 01
 
-The contributor read checked Unit 1, Using our tools well, with its rendered facts against the computer science approach and standard, the subject lens, the Grade 1 frame and scope and sequence, the six day rows, and the progression's kindergarten and grade 2 handoffs. The assessment covers all three standards at Grade 1 depth. The unit plan is ready for the final read.
+I read s01.md in full with its rendered facts against the frame, scope, days 1 to 6, progression neighbors, three named standards, subject guidance and course defaults. As found, two conflicts in the assessment sequence prevented a pass. Both were repairable within field 5.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| `docs/courses/computer-science-grade-1/s01.md` | | | No remaining findings. | |
+| s01.md:41 | FIRM | Feedback | Item 1 checks the action slip after class. For the second 15 children that is after the last revision slot on day 4, so a missed action can go unaddressed before scoring. | Check the slip during the explanation, tick the printed cue and return it immediately. Read cues aloud before day 4 revisions. |
+| s01.md:50,54,56 | FIRM | Independent reading | Day 5 only starts the word match before the teacher leaves for groups. Frame lines 88 to 90 require completion of read-aloud work first. Children cannot rely on reading the shuffled labels alone. | Finish names, jobs, captions and login labels together in eight minutes. Give each direction separately. Cover answers before the prediction and leave only pictures for independent work. |
+| s01.md:54 | SOFT | Elimination | The last pair in a one-to-one match can be inferred. | Allow repeated picture choices in both passes. |
+| s01.md:55 | SOFT | Distractor | A louder sound is easy to reject without considering the class consequence. | Show an unrelated but plausible interruption, such as a pause to adjust the volume, for E. |
+| s01.md:17 | SOFT | Vocabulary | The frame's five to eight focus words are implicit among many terms. | Flag rule, part, job, screen, password, lock and account for picture practice. |
 
-Counts: 0 FIRM, 0 SOFT.
+Counts: 2 FIRM, 3 SOFT.
 
-For the layer above: The day 4 `codes` cell lists `E1-SYS-SE-12`, while the same row's `observe` note and the scope and sequence assign the second half of the `E1-SYS-IM-13` oral evidence there. Consider naming `E1-SYS-IM-13` explicitly in the observation metadata. The plan follows the note, which gives the assessed code and placement.
-
-For the layers below: none.
+For the layer above: none
+For the layers below: none
 
 Checked:
+- Section 1.1, exact day list, codes, assessments, retrieval only, weak kindergarten links, grade 2 handoffs and later samples. Hardware carries unscored on day 13.
+- The device story, five unplugged days, three-device rotation (3 pairs x 5 rounds = 15 pairs in 5 x 2 minutes), offline demonstration, paper login, access, privacy and disclosure directions. No programming or real society case here.
+- Goal map, unseen cases, hardware and sign-out keys, teacher look-fors, paired samples, error letters, response, source attributions and pending base rights. No external lesson files inspected.
+- Days 3 and 4 each total 30 minutes. Each listening block uses 15 x 20 seconds = 5 minutes of 6. Day 5 uses 3 + 8 + 15 + 4 = 30 minutes. Each group uses 6 x 20 seconds plus 60 seconds for marking and changes. Day 6 uses 3 + 2 + 10 + 11 + 4 = 30. These are desk estimates.
+- unitplan.py check reported PASS for s01.md and u01-1.md before and after edits.
 
-- The Day list matches the generated table. The five retrievals match the ledger. Day 1 opens with the hook, and day 5 opens with instructions.
-- Item 1 hears each child's role, reason and consequences for the child and class. Each observation slot allows about 24 seconds per child. The learner can revise after a written cue before the day 5 mark. Item 2 requires a name and job per part. Item 3 uses a new rule scene. Item 4 checks privacy, sign-out and the child's spoken refusal and request for help.
-- The 30-minute assessment includes 3 minutes of setup, 5 of read-aloud, 15 for five spoken groups while paper work continues, 3 to collect evidence and 4 to put materials away. The response is scheduled on day 6 for 30 minutes including setup and cleanup. The day 3 rotation gives 15 pairs a live turn in five rounds with three devices. The paper path meets the three standards.
-- The publisher's standards and Grade 1 boundaries were checked. The [archived base lesson pages](https://www.raspberrypi.org/curriculum/archived/key-stage-1/computing-systems-and-networks-it-around-us) and [publisher terms](https://teachcomputing.org/terms-conditions) opened. The lesson files require sign-in, so their item-level license lines and third-party assets are still pending. The frame's [Identity-First Language essay](https://autisticadvocacy.org/about-asan/identity-first-language/) needs a browser check. The same community's [Welcome to the Autistic Community](https://autisticadvocacy.org/wp-content/uploads/2014/02/Welcome-to-the-Autistic-Community-PDF.pdf#page=10) opened and supplied an alternative for checking the language point. The error register's anticipated first ideas are marked from memory.
-- `plan_facts.py` rendered the plan. The Day list match, UTF-8 with LF, and `check_safety.py` passed. The course-wide `unitplan.py check` reports pre-existing starter placeholders and a missing Goal map in `s02.md`, outside this read. The runner owns the course gate.
+Not checked: section plans, days, items.
 
-Not checked: section plans, days, items or classroom trial timing.
-
-The read found 0 FIRM after draft corrections. Before filing, the plan was shortened to the cap, withdrawal days were made explicit, and retrieval prompts were made distinct from the observation scenes. All checks on the target plan were repeated.
+The read found 2 FIRM. Fixed in the unit plan and re-checked:
+1. Field 5, line 41 now returns written feedback before the second cohort revises.
+2. Field 5, lines 50, 54 and 56 now separate spoken directions from independent picture work. Repeated choices also close the elimination shortcut.
 
 unitplan.py check: 0 failures on s01.md. Result after fixes: PASS.
-
-<!-- read-hashes {"unit:computer-science-grade-1:1": {"docs/courses/computer-science-grade-1/s01.md": "8edde862709ecd7d"}} -->
+<!-- read-hashes {"unit:computer-science-grade-1:1": {"docs/courses/computer-science-grade-1/s01.md": "03f4a79e34aa18dc"}} -->
