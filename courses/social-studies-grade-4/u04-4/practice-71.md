@@ -46,4 +46,4 @@ Source CARTIER: Canadian Museum of History, Jacques Cartier 1534-1542, undated. 
 
 Source HOMELAND: Canadian Museum of History; Raymonde Litalien, Founding Sites, undated. [Reference](https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/founding-sites/). Original factual summary; no source image or modern wording reproduced.
 
-Source WENDAKE: Huron-Wendat Nation, Découvrez Wendake, 2026. [Reference](https://www.wendake.ca/). Original factual summary; no source image or modern wording reproduced.
+Source WENDAKE: Wendat Nation, Découvrez Wendake, undated. [Reference](https://www.wendake.ca/). Original factual summary; no source image or modern wording reproduced.

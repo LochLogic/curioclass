@@ -14,4 +14,4 @@ Made-up Harbor Roof: Hurricane wind damaged a public hall roof. Repair notice: t
 
 ## ours
 
-Made-up Meadow Library: River overflow damaged books. Public notice: temporary reading space opens. Donation notice: residents sort dry books when requested.
+Made-up Meadow Library: River overflow damaged books. Town officials open a temporary reading space. Donation notice: residents sort dry books when requested.
