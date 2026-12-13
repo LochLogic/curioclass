@@ -229,7 +229,7 @@ def sheet_labels(d, items):
     out = {}
     for rel in (x.strip() for x in d['head'].get('leans_on', '').split(';')):
         sp = ROOT / rel
-        if not rel.startswith('courses/') or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
+        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
             continue
         pc = parse_piece(sp)
         if not pc or pc['head'].get('piece') != 'blank':
