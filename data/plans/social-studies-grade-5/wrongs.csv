@@ -467,3 +467,20 @@ s04-P49,A Dutch army supplied every resource.,,,x,Invents a force and erases dis
 s04-P50,The household did not care.,,,N,Invents a motive absent from the notice.
 s04-P51,Their titles alone explain their actions.,,,E,Omits the four specified actions.
 s04-P50-alt,Everyone must already have access.,,,x,Treats the promise as proof of access; does not sample historical knowledge.
+s04-F52-E,They are both helpers.,,,E,A title alone leaves the different effects unknown.
+s04-F52-V,Mo.,,,V,The delivery arrangement brings supplies. Directing a crew is a separate responsibility.
+s04-F53,The states had no shared government.,,,F,Sending representatives abroad shows a shared government acting.
+s04-F53-T,Congress.,,,T,The power to request funds differs from the power to impose a tax.
+s04-P53-verbs,Congress does both.,,,T,State legislatures control the taxes.
+s04-F54-money,"Price two, interest eleven.",,,b,The repayment includes both principal and interest.
+s04-F54-T,Congress.,,,T,Article VIII leaves taxation to state legislatures.
+s04-F54-O,Every state must approve.,,,O,Coining money is listed in Article IX and does not amend the plan.
+s04-P54-work,Having no job shows both.,,,Q,Being jobless alone tells us neither search nor availability.
+s04-F55-H,The new fare is enough.,,,H,A single fare cannot show a sustained general increase.
+s04-F55-P,Lower income always helps.,,,P,A fixed bill absorbs more of a smaller income.
+s04-F55-Q,Nothing. Everyone without a job is unemployed.,,,Q,A search alone cannot establish availability.
+s04-P55-choice,The delay forces approval.,,,G,Postponement leaves the decision open.
+s04-P52-shared,There is no shared action.,,,F,Article III provides for shared defense.
+s04-P52-actors,Congress approved both steps alone.,,,x,Adoption and ratification had different actors.
+s04-P52-rule,There were no government jobs.,,,F,The Ordinance arranged territorial government.
+s04-P54-bill,The loan payment must increase too.,,,x,A fixed payment does not rise with food prices.
