@@ -85,3 +85,126 @@ Day 71's section explicitly reserves the river and rapids for the exit and keeps
 | 105 | 1 | 2 | 0 |
 | 139 | 1 | 3 | 0 |
 | **All** | **4** | **11** | **0** |
+
+
+## Fixes applied (2026-12-11)
+
+**Hold for data sync and a fresh read.** All four FIRM findings were verified. “Partly” means the linked changes are incomplete. The pending records below are dry runs only.
+
+- 105 FIRM, partly. Frame line 135 requires “say what both confirm.” Added D's permission from the plaque, three comparison fields, three marks and feedback. C2-E105-1 still needs the matching item row.
+- 71 FIRM, partly. The day goal is “Trace Cartier's voyages and the peoples he met.” Unit 4 line 94 says “Naming the homeland is practice.” The plans and opener now collect P71-6 separately. The blocked evidence map still credits E3d for identification. The proposed map uses no independent mark and names P71-6 in the note.
+- 16 FIRM, partly. The section, retry-4 and teacher guidance now require an inference from the Choctaw Nation of Oklahoma's location and council elections. The source, item and version rows remain pending.
+- 139 FIRM, partly. Expanded the grid and teacher guidance to four unscored rows with makers, dates, evidence and scope. The day repeats the task with GU-T and SP-T until the stem and generated key cover all four.
+- 105 SOFT, left. The existing 1497 record now supplies the common fact. Changing to the 1496 attempt also changes the landing key and ledger, so that change stays open.
+- 41 SOFT, left. Route A would require coordinated changes to the model, direction diagram and scoring outside the edited files.
+- 41 SOFT, left. Route B requires a wider measured inset, print verification and replacement tolerance key.
+- 16 SOFT, applied. The comparison sheet addresses G, K and M. The teacher key keeps each original gap open after a related retry.
+- 16 SOFT, left. Replacing D and three preceding practices requires a coordinated diagram and key revision.
+- 71 SOFT, applied. The section and exit now locate zigzags without supplying the inference. Both checks await version updates.
+- 139 SOFT, applied. The existing retry now routes one cue per child to choice, kiosk scope, two community labels or present action.
+- 139 SOFT, applied. The cards distinguish the 1902 founding from the 1917 clubhouse and credit the Corridor Commission.
+- 105 SOFT, left. Verified the grant, Bristol history, plaque, exchange and vegetation evidence. Four updates and C2-105P remain unwritten.
+- 139 SOFT, left. Verified all five pages. Source statuses and actual access notes remain unwritten.
+- 71 SOFT, left in part. Corrected WENDAKE to undated and verified HOMELAND. The source update remains unwritten.
+
+### Key-line scan
+
+Scanned piece Markdown case-insensitively for “Key:”, “Answer:” and “Right answer”, excluding days and key-* files. Of 31 matches, 0 moved and 31 retained. No printed solution needed a new teacher piece.
+
+- Teacher only, 24 files. The teacher-key.md in each of u03-1 through u03-5, u04-1 through u04-5, u05-1 through u05-6 and u07-1 through u07-6, plus u03-5/assessment-answer-key.md and u03-5/assessment-answer-key-2.md.
+- Legends or print metadata, six files. u01-1/silhouette-cards.md, u01-1/symbol-arrow-slips.md (teacher_note), u01-3/containment-government.md, u01-4/retry-3.md, u07-2/route-fragments.md and u07-3/static-inventories.md.
+- Blank response, one file. u02-1/question-board.md leaves the closing answer empty.
+
+### Gate counts
+
+The unchanged verbose course gate printed 23 failing lines. The final verbose run printed the same 23, including duplicates, with zero additions by direct comparison. The gate itself exited 1 after printing counts because Windows denied access to the comparison view's BASE-COMMIT.txt. No clean gate result is claimed.
+
+- Evidence mapping, 0 fixed and 16 left. Plan and lesson each report five clauses on 142, one on 143 and two on 144. P142, P143 and P144 are annotations. The existing scored tasks cannot establish all of the Gold Rush, construction, exclusion, first-person sourcing or local arrival claims. The fallback even leaves arrival dates unknown. Resolve with fresh evidence and the plan owner. Reclassifying practice would overstate attainment.
+- Day 131 student-page locations, 0 fixed and 7 left. The four regional F2 dates belong on the same timeline, F3u on the constructed map and F4settle and F4move in the same explanation. These are separate marks on shared responses. The home template needs a way to locate those marks without giving seven more prompts.
+
+### For the lead: sweep
+
+- Data, days 71, 105 and 139. Check unused evidence maps for practice credited as assessment, missing common findings and partial card lists.
+- Section plan, day 16. Check retries and references for complete corrections on child copies. Keep G, K and M open if only a related skill is shown.
+
+### For the lead: read again
+
+After sync, raise the versions in the pending records and send the changed checks and their companion responses for independent solving. Include s01-P16-4, s04-X71-1, s04-X71-2, C2-E105-1, C2-E105-2, C2-E105-3, C2-E105-4, C2-E105-5 and unscored s07-P139. Day 16 uses only one assigned component. Recheck the four-row practice beside s07-X139.
+
+Ledger follow-up. Add the held Choctaw Nation of Oklahoma council example on 16. Reconcile the older 71 Gulf-to-Stadacona entry with the later held river leg. Record the shared permission mark on 105 and the four named teaching selections on 139. No ledger changes made.
+
+<details>
+<summary>Pending changes, 32 verified dry runs and the corresponding lesson edits</summary>
+
+These are proposed changes only. Windows denied locked CSV replacements and access to several lessons. Approval requests failed. The specified lane interpreter was absent, so the shared Python 3.13 installation ran the checks. The assigned scratch folder could not be created. The scan ran in memory without a helper file.
+
+Each JSON line gives the table, full match columns and fields for one rows.py upsert. Check against the current rows before applying. Keep the ticket and practice labels synchronized, regenerate the listed teacher keys from the rows and rerun the course gate. The lesson edits below depend on the new rows. Do not use these checks until the keys and versions agree.
+
+```jsonl
+{"table":"sources","match":"source_id","fields":{"source_id":"16C","kind":"primary","title":"About","author":"Choctaw Nation of Oklahoma","date":"undated","citation":"Choctaw Nation of Oklahoma, About, undated","url":"https://www.choctawnation.com/about/","rights":"paraphrase only","difficulty":"Short original summary with neutral reading available.","why":"Southeastern Oklahoma location and Tribal Council members elected by the Choctaw people.","days":"16","use":"reserved","status":"checked: 2026-12-11","note":"Opened 2026-12-12. Southeastern Oklahoma location and Tribal Council members elected by the Choctaw people. Facts only. No images or wording copied."}}
+{"table":"items","match":"item_id","fields":{"item_id":"s01-P16-4","version":"3","stem":"Repair Record C using the government reference. Include evidence from the example.","answer":"A Native nation can govern within the United States today. Choctaw voters elect their Tribal Council in Oklahoma.","steps":"A Native nation can govern within the United States today. Choctaw voters elect their Tribal Council in Oklahoma.","samples":"A Native nation can govern within the United States today. Choctaw voters elect their Tribal Council in Oklahoma. | A Native nation must be a United States state."}}
+{"table":"wrongs","match":"item_id,shown","fields":{"item_id":"s01-P16-4","shown":"Native nations have no government today.","error":"F","note":"The Choctaw Nation describes present Tribal Council elections in Oklahoma."}}
+{"table":"handbacks","match":"from_day,to_day,where,minutes","fields":{"from_day":16,"to_day":"17","where":"Open the inquiry","minutes":"1","what":"s01-P16-R s01-P16-1 s01-P16-1-direction s01-P16-2 s01-P16-3 s01-P16-4 s01-P16-5 s01-P16-6 s01-P16-7 s01-P16-S","note":"Return one priority cue. For G, K or M retain the unresolved order, missing evidence or audience gap. Record only the related component actually shown."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s04-HOMELAND","status":"checked: 2026-12-11","note":"St. Lawrence Iroquoian communities and Stadacona. Do not copy its erroneous winter 1534 to 1535 line; Cartier article supplies dates. No exclusive modern kinship claim. Live check November 23; no November 22 check claimed. Opened 2026-12-12. St. Lawrence Iroquoian captives and Stadacona as their home village. Use for historical identification only."}}
+{"table":"days","match":"day","fields":{"day":71,"shows":"Trace Cartier's voyages = s04-X71-1 s04-X71-2 s04-E3a; the peoples he met = none","note":"trace the route on the unit's one accumulating voyage map; sensitivity read (docs/pipeline/briefs/sensitivity-read.md) with the unit plan: Native content from the nations' own pages; Data: half-sheet paper exits; before class print teacher-key.md separately. All public talk is optional; rotating six heard, all others reached through written evidence. Printed summaries/schematics are the fallback for live sources, visitors and photos. The peoples he met: s04-P71-6, collected practice only. No independent identification check. E3d measures aim and effect."}}
+{"table":"items","match":"item_id","fields":{"item_id":"s04-X71-1","version":"3"}}
+{"table":"items","match":"item_id","fields":{"item_id":"s04-X71-2","version":"3"}}
+{"table":"wrongs","match":"item_id,shown","fields":{"item_id":"s04-X71-2","shown":"Ships can sail every part of the river freely.","error":"x","note":"Connect the rapids beyond Hochelaga to the limit on westward travel."}}
+{"table":"handbacks","match":"from_day,to_day,where,minutes","fields":{"from_day":71,"to_day":"72","where":"Return and repair","minutes":"5","what":"s04-X71-1 s04-X71-2 s04-P71-1 s04-P71-2 s04-P71-3 s04-P71-4 s04-P71-5 s04-P71-6","note":"Return all work. Mark P71-6 separately as supported identification practice. Give one cue across both slots, including C for an empty-land claim."}}
+{"table":"handbacks","match":"from_day,to_day,where,minutes","fields":{"from_day":71,"to_day":"72","where":"Route work","minutes":"5","what":"s04-X71-1 s04-X71-2 s04-P71-1 s04-P71-2 s04-P71-3 s04-P71-4 s04-P71-5 s04-P71-6","note":"Return all work. Mark P71-6 separately as supported identification practice. Give one cue across both slots, including C for an empty-land claim."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"C2-105C","status":"checked: 2026-12-11","note":"Brief status date; actually opened and checked 2026-11-24. Royal authority and profit share only. Bristol research corroborates full calendar date. National Archives refused 403; this alternative opened. Opened 2026-12-12. Royal permission and share of profits after costs."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"C2-105Cdate","status":"checked: 2026-12-11","note":"Brief status date; actually opened and checked 2026-11-24. Full 1496 grant date corroborated. No wording or images copied. Opened 2026-12-12. Page 30 dates the letters patent to March 5, 1496."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"C2-105D","status":"checked: 2026-12-11","note":"Brief status date; actually opened and checked 2026-11-24. 1497 Bristol departure, westward Asia aim, east coast landfall and precise-site uncertainty. No first-people claim or image copied. Opened 2026-12-12. The plaque names Henry VII’s letters patent, the 1497 crossing and uncertainty about the precise landing site."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"C2-105EF","status":"checked: 2026-12-11","note":"Brief status date; actually opened and checked 2026-11-24. Facts only: sugar 1493, late-1490s growth, early-1500s mills; pigs west to Caribbean; introduced animals thrive wild/domesticated. No NC-SA wording, image, task or arrangement copied. NC history alternative returned 403; university alternative opened. Opened 2026-12-12. Sugar to Hispaniola in 1493, growing by the late 1490s and mills by the early 1500s. The map shows pigs moving west."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"C2-105P","kind":"secondary","title":"Columbian Exchange, Wild Pigs Expand","author":"History of Science in Latin America and the Caribbean","date":"undated","citation":"History of Science in Latin America and the Caribbean, Columbian Exchange, Wild Pigs Expand, undated","url":"https://sites.usnh.edu/hoslac/columbian-exchange-1492-1800/","rights":"paraphrase only","difficulty":"Short original summary with neutral reading available.","why":"Pigs brought in 1493 thrived on abundant vegetation and spread beyond farms.","days":"105","use":"reserved","status":"checked: 2026-12-11","note":"Opened 2026-12-12. Pigs brought in 1493 thrived on abundant vegetation and spread beyond farms. Facts only. No images or wording copied."}}
+{"table":"items","match":"item_id","fields":{"item_id":"C2-E105-1","version":"2","stem":"Compare the records using one shared fact and one detail unique to each.","answer":"Both show royal permission. C adds the profit rule. D adds the 1497 voyage and uncertain landing site. Record three marks. Accept other distinct supported details.","steps":"Both show royal permission. C adds the profit rule. D adds the 1497 voyage and uncertain landing site. Record three marks. Accept other distinct supported details.","samples":"Both show royal permission. C adds the profit rule. D adds the 1497 voyage and uncertain landing site. Record three marks. Accept other distinct supported details. | Both are eyewitness accounts of the landing."}}
+{"table":"wrongs","match":"item_id,shown","fields":{"item_id":"C2-E105-1","shown":"Both are eyewitness accounts of the landing.","error":"S","note":"Both support permission. Neither is an eyewitness landing report."}}
+{"table":"items","match":"item_id","fields":{"item_id":"C2-E105-2","version":"2"}}
+{"table":"items","match":"item_id","fields":{"item_id":"C2-E105-3","version":"2"}}
+{"table":"items","match":"item_id","fields":{"item_id":"C2-E105-4","version":"2"}}
+{"table":"items","match":"item_id","fields":{"item_id":"C2-E105-5","version":"2"}}
+{"table":"handbacks","match":"from_day,to_day,where,minutes","fields":{"from_day":105,"to_day":"106","where":"Feedback","minutes":"3","what":"C2-E105-1 C2-E105-2 C2-E105-3 C2-E105-4 C2-E105-5","note":"Return with 104. Keep the shared finding, both contributions and landing limit separate. Choose one component for the day 106 group."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s07-EBC-T","status":"checked: 2026-12-11","note":"Opened during draft data verification. Date status follows assigned draft-run convention. No source text or images copied. Higher Education Program assists members pursuing further education; never final syllabary fact. Earlier status date 2026-11-22; opened again 2026-11-26 by the section plan. Opened 2026-12-12. Higher Education Program supports members continuing education."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s07-GU-T","status":"checked: 2026-12-11","note":"Opened during draft data verification. Date status follows assigned draft-run convention. No source text or images copied. Public cultural preservation work; no songs, beliefs or sacred knowledge reproduced. Earlier status date 2026-11-22; opened again 2026-11-26 by the section plan. Opened 2026-12-12. The Corridor Commission helps preserve arts and historic sites."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s07-SP-T","status":"checked: 2026-12-11","note":"Opened during draft data verification. Date status follows assigned draft-run convention. No source text or images copied. 1565 St. Augustine settlement for teaching; 1672 Castillo construction held for SE3. Earlier status date 2026-11-22; opened again 2026-11-26 by the section plan. Opened 2026-12-12. Spanish settlement at St. Augustine in 1565."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s07-CU-T","status":"checked: 2026-12-11","note":"Opened during draft data verification. Date status follows assigned draft-run convention. No source text or images copied. 1902 mutual-aid society and 1917 library/community space; cigar work held for SE4. Earlier status date 2026-11-22; opened again 2026-11-26 by the section plan. Opened 2026-12-12. Mutual aid founding in 1902 and 1917 replacement clubhouse with library services."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"s07-EA-X","status":"checked: 2026-12-11","note":"Opened during draft data verification. Date status follows assigned draft-run convention. No source text or images copied. 1887 founding by freedmen for self-government. Earlier status date 2026-11-22; opened again 2026-11-26 by the section plan. Opened 2026-12-12. Freedmen founded the town for independent community life and self-government in 1887."}}
+{"table":"items","match":"item_id","fields":{"item_id":"s07-P139","version":"2","stem":"Annotate all four cards with maker, event date or unknown, evidence and scope.","answer":"EBC-T: Eastern Band of Cherokee Indians, education support today, start date unstated. GU-T: National Park Service, Corridor Commission preservation, date unstated. SP-T: National Park Service, Spanish settlement of St. Augustine in 1565. CU-T: Hillsborough County, Tampa mutual aid in 1902 and replacement clubhouse with library in 1917.","steps":"Check all four rows for maker, event date or unknown, evidence and scope. Keep unscored.","samples":"EBC-T: Eastern Band of Cherokee Indians, education support today, start date unstated. GU-T: National Park Service, Corridor Commission preservation, date unstated. SP-T: National Park Service, Spanish settlement of St. Augustine in 1565. CU-T: Hillsborough County, Tampa mutual aid in 1902 and replacement clubhouse with library in 1917. | One source speaks for everyone."}}
+{"table":"wrongs","match":"item_id,shown","fields":{"item_id":"s07-P139","shown":"One source speaks for everyone.","error":"I","note":"Check the named actor or institution in each of the four rows. Practice is unscored."}}
+{"table":"handbacks","match":"from_day,to_day,where,minutes","fields":{"from_day":139,"to_day":"140","where":"Return and repair","minutes":"10","what":"s07-X139 s07-P139 s07-F139","note":"Return all four unscored annotations, the assigned retry and the ticket with one cue. Use one comparison and retry in the shared ten minutes."}}
+{"table":"sources","match":"source_id","fields":{"source_id":"16S","kind":"reference","title":"Oklahoma","author":"United States government","date":"undated","citation":"United States government, Oklahoma, undated","url":"https://www.usa.gov/states/oklahoma","rights":"paraphrase only","difficulty":"Short original summary with neutral reading available.","why":"The state government directory identifies Oklahoma as a US state.","days":"16","use":"reserved","status":"checked: 2026-12-11","note":"Opened 2026-12-12. The state government directory identifies Oklahoma as a US state. Facts only. No images or wording copied."}}
+```
+
+```diff
+--- courses/social-studies-grade-4/u01-4/d016.md
++++ courses/social-studies-grade-4/u01-4/d016.md
+@@ -33 +33 @@
+-Give only one repair per child. Use [[s01-P16-1]] for symbols, [[s01-P16-1-direction]] for direction, [[s01-P16-2]] for scale, [[s01-P16-3]] for containment, [[s01-P16-4]] for government, [[s01-P16-5]] for headings, [[s01-P16-6]] for extent or [[s01-P16-7]] for evidence. Spend two minutes clarifying directions only. Say the market and street examples are made up. For scale, give a blank paper strip and ruler. Children work alone for eight minutes. Collect each card or constructed strip. Record only the component actually attempted.
++Give only one repair per child. Use [[s01-P16-1]] for symbols, [[s01-P16-1-direction]] for direction, [[s01-P16-2]] for scale, [[s01-P16-3]] for containment, [[s01-P16-4]] for government, [[s01-P16-5]] for headings, [[s01-P16-6]] for extent or [[s01-P16-7]] for evidence. Spend two minutes clarifying directions only. Say the market and street examples are made up. For scale, give a blank paper strip and ruler. Children work alone for eight minutes. Collect each card or constructed strip. Record only the component actually attempted. Keep G, K or M open when the retry checks only headings or an added detail.
+@@ -60 +60 @@
+-Ours. Sources 12A and 12B support the grid. Sources 12C and 12D support government references. Source 16P supports the inset.
++Ours. Sources 12A and 12B support the grid. Sources 12C and 12D support government references. Source 16P supports the inset. Sources 16C and 16S support Record C.
+
+--- courses/social-studies-grade-4/u04-4/d071.md
++++ courses/social-studies-grade-4/u04-4/d071.md
+@@ -28 +28 @@
+-First five minutes, turn back to Side 1 and retry with [[s04-P71-5]]. Check for “currently.” Then turn to Side 2. Children answer [[s04-P71-2]] independently. The notice gives no evidence of agreement. Review day 49's homeland and present lands. A nation's lands today may cover only part of its homeland. Read the Wendat statement separately for [[s04-P71-3]]. This present account cannot identify every historical community. For [[s04-P71-6]] listen for St. Lawrence Iroquoian.
++First five minutes, turn back to Side 1 and retry with [[s04-P71-5]]. Check for “currently.” Then turn to Side 2. Children answer [[s04-P71-2]] independently. The notice gives no evidence of agreement. Review day 49's homeland and present lands. A nation's lands today may cover only part of its homeland. Read the Wendat statement separately for [[s04-P71-3]]. This present account cannot identify every historical community. Collect [[s04-P71-6]] separately. Record St. Lawrence Iroquoian communities as practice evidence.
+@@ -62 +62 @@
+-Ours. Sources CARTIER, STADACONA and WENDAKE.
++Ours. Sources CARTIER, HOMELAND and WENDAKE.
+@@ -103 +103 @@
+-Source STADACONA: Vermont Division for Historic Preservation, 2009, public history.
++Source HOMELAND: Canadian Museum of History, Founding Sites, undated.
+
+--- courses/social-studies-grade-4/u07-1/d139.md
++++ courses/social-studies-grade-4/u07-1/d139.md
+@@ -28 +28 @@
+-Allow four minutes to read. Use [[s07-P139]] for the first pair of cards, then repeat with GU-T and SP-T. Check all four against teacher-key. In fifteen simultaneous pairs allow one minute per partner per pair of cards, four minutes total. Give six minutes alone to complete all four unscored rows. Check makers, event dates, evidence and scope. Keep the town caption concealed.
++Allow four minutes to read. Use [[s07-P139]] for all four cards. Check all four against teacher-key. In fifteen simultaneous pairs allow one minute per partner per pair of cards, four minutes total. Give six minutes alone to complete all four unscored rows. Check makers, event dates, evidence and scope. Keep the town caption concealed.
+@@ -76 +76 @@
+-Repeat with GU-T and SP-T. Use short notes for all four cards.
++Use short notes for all four cards.
+```
+
+</details>

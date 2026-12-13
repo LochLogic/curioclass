@@ -9,8 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 These are made-up regional models. They are not regional statistics.
 
-C, Midwest: Grain farms send oats to a mill beside a river. Homes stand near the mill.
+C, Midwest: Grain farms send oats to a mill beside a river. Homes stand near the mill. The mill sells oatmeal to nearby shops.
 
-D, West: A forest supplies logs to a coastal sawmill. Ships carry boards away.
+D, West: A forest supplies logs to a coastal sawmill. Ships carry boards to distant buyers.
 
 ![Resource source diagrams](exit-123-diagrams.svg)

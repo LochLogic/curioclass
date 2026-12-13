@@ -8,6 +8,8 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Section 4.4 opener
 
+Collect the written identification on day 71, P71-6. Record St. Lawrence Iroquoian communities separately as supported practice. Neither the route nor the later comparison of aim and effect supplies this evidence.
+
 Days 71 to 74, forty minutes each. All work is a draft, untested with children.
 
 ## Ideas and continuity
