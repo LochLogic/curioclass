@@ -23,4 +23,4 @@ Date of my sheet: ______. How far the state reached on my sheet: ______. What my
 
 ## Day 145: population and movement record
 
-Two years and two counts. More or fewer? Who decided how each person came: the traveler, or someone else by force.
+Two years and two counts. More or fewer? Who decided how each person came: the traveler, someone else by force, or the card does not say.

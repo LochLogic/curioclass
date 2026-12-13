@@ -134,8 +134,15 @@ CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'high'))
 OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
 
 
+# 2026-12-13 (Lemay): DATA jobs run Astra at low effort now that their mechanical rows come by script
+# (scripts/data_prefill.py); CURIO_DATA_EFFORT overrides.
+DATA_EFFORT = os.environ.get('CURIO_DATA_EFFORT', 'low')
+
+
 def model_opts(kind):
     model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
+    if kind == 'DATA':
+        effort = DATA_EFFORT
     return ('-c', 'model="%s"' % model, '-c', 'model_reasoning_effort="%s"' % effort)
 
 
@@ -539,6 +546,7 @@ class Lane:
         """One row per job. Dec 12 (cost review): model, effort, commit and pool left are recorded, and a making job
         that wrote nothing logs ok-nowrite, so pass rates and effort splits need no guessing."""
         model, effort = WRITE_MODEL if step['kind'] in MAKE_KINDS else CHECK_MODEL
+        effort = DATA_EFFORT if step['kind'] == 'DATA' else effort
         if result == 'ok' and step['kind'] in MAKE_KINDS and not sha:
             result = 'ok-nowrite'
         usage_csv(self.dir / 'usage.csv', ['ended', 'course', 'job', 'kind', 'detail', 'result', 'minutes', 'tokens_in',
@@ -765,6 +773,8 @@ class Lane:
                     text += REVISE.format(course=course)
                 text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
                 text += packet(course, kind, step['detail'])
+                if kind == 'DATA':
+                    text += prefill(course, step['detail'], 'pre')
                 note = self.dir / 'notes' / ('%s.txt' % key.replace(':', '-'))
                 if note.exists():
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
@@ -801,6 +811,8 @@ class Lane:
                         continue
                     break
                 result, newn = ('ok' if job['last'].strip() else 'failed'), ''
+                if kind == 'DATA' and result == 'ok':
+                    self.log(prefill(course, step['detail'], 'post').strip())
                 if result == 'ok' and kind in GATED_AFTER:
                     code, out, new = self.gate(course)
                     if code == 1 and job['thread']:
@@ -996,6 +1008,26 @@ PACKET_NOTE = (
     'only after you changed it, or for a file not given below. Run each gate or check when your writing is done, '
     'wait for it to finish (never poll a running command), fix, and run it once more. Render and view each '
     'picture once, after its last change.\n')
+
+
+PREFILL_NOTE = """
+
+Rows written by script before you (scripts/data_prefill.py, 2026-12-13): {out}
+Keep them unless a section plan says otherwise; change a row only where the plan words it differently, and add only
+what the plans add. After you finish, the script adds default handbacks.csv rows for any judged item you leave
+without one (the next day's return part): write your own row wherever a section plan names another day or part."""
+
+
+def prefill(course, detail, mode):
+    """Run scripts/data_prefill.py for a DATA job's unit (Lemay, 2026-12-13: the mechanical rows by script, the
+    judgment by Codex). Returns the brief's note for pre, the script's line for post; '' when it cannot run."""
+    m = re.match(r'u?(\d+)', detail or '')
+    if not m or os.environ.get('CURIO_PREFILL', '1') == '0':
+        return ''
+    r = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'data_prefill.py'), mode, course,
+                        m.group(1)], capture_output=True, text=True, encoding='utf-8', errors='replace', cwd=ROOT)
+    out = (r.stdout.strip() or r.stderr.strip()[-500:])
+    return PREFILL_NOTE.format(out=out) if mode == 'pre' and r.returncode == 0 else '\n' + out
 
 
 def packet(course, kind, detail):

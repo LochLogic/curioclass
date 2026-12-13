@@ -85,7 +85,7 @@ time, before more days are written.
   no rule 2 notes (social studies fixed 2026-11-15, later.csv L28).
 - **Unit plans**: all four core subjects green (2026-12-07 and 12-08, above). Brief templates: project files curriculum/<subject>-unit-reads/BRIEF.md ([pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)).
 - **Section plans and days**: the ladder runs wrote section plans and days for science K to 3 (328 days) and social studies and ELA K to 3 (1,056 days), all fixed and gated (above); the waterfall lanes (2026-12-11 and 12) wrote sections and days for math K, social studies grade 4 and the start of ELA K and science K, and sections up through the grades in the other subjects; the probe sections (US History I 5.2, World History I 3.4, science grade 5, Algebra II, ELA grade 11, science grade 7) have section plans only or a few days. Grade 4 math's older plans and 48 days, made under the retired pilot plan, are held for math's units (PRODUCTION-PATH; rework list in L13). The older Codex draft days (math kindergarten, science grades 4 and 5, social studies grades 4 and 5, part of ELA grade 4) were retired as drafts on 2026-12-08: each grade's section run writes its days fresh, and the drafts stay in git.
-- **The site**: live but not marketed (marketing starts when all curriculum is written and tools are beyond 75 percent complete, Cory 2026-11-24). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
+- **The site**: live but not marketed (marketing starts when all curriculum is written and at least 75 percent of the instruments the written days name are built; Cory 2026-11-24, denominator restated 2026-12-13). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
   published as one page per section with each day as an anchor (settled 2026-11-15, see DESK-ANSWERS).
 - **Tools** (rebuilt around demand, Lemay 2026-12-09; ROADMAP Track 1): the old catalog is a parts bin, never a
@@ -107,7 +107,8 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    the six elective pull requests' gate lines; a final-read recipe for days (about 270 new days and about 1,500
    older K to 3 days wait for it); a design for the scripted DATA job and the job packet, for Lemay's go; effort and
    true-result columns in the lanes' usage.csv (done, PR #1249). The DATA and packet changes went in before the pool
-   (Lemay, 2026-12-12; PR #1255). Still open from the post-session review: whether to lift the non-core day hold,
+   (Lemay, 2026-12-12; PR #1255). The DATA job's mechanical rows now come by script (scripts/data_prefill.py: the
+   error register before Codex, default hand-backs after), and DATA jobs run Astra at low effort (Lemay, 2026-12-13). Still open from the post-session review: whether to lift the non-core day hold,
    whether math gets a second day lane, and what the saved 15 percent is for.
 2. **The waterfall resumes at the reset,** on Lemay's typed OK in the PC thread: the core four's days up through the
    grades (math K, social studies grades 4 and 5, ELA K, science K first), sections in every other subject but arts.
