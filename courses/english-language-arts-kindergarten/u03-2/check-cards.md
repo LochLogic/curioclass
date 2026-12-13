@@ -5,26 +5,8 @@ unit: 3.2
 version: draft, not yet taught
 credit: ours
 ---
-# Check cards: C1 (the trunk page), T1 and P1
+## C1
 
-These cards are used as assessment only. Do not teach, show or give away any of them beforehand, and keep the C1 pictures covered until days 86 and 87. Card C1 goes with page 3 of A Tree Is a Living Thing (texts/gk-u3-03.md), which the class first hears in full on day 89; it is not made up, so say nothing about practice for it. For P1, say aloud: "This card is made up for practice." Print "invented for practice" in small letters at its foot.
+Which drawing shows what the words explain?
 
-## Card C1: the trunk page (days 86 and 87, and day 98)
-
-**Read:** page 3 of A Tree Is a Living Thing, twice, its picture covered: the trunk is strong and carries the water up.
-
-**Three choice pictures, each in a ring, shown on the day only:** arrows going up a trunk from the roots to the branches; rain falling beside a trunk with no arrows; an animal eating a leaf.
-
-## Card T1: the question prompt (day 85)
-
-Said aloud to six children during the rereading of the tree story: "Ask a question about how the tree changes." No printed card; keep a copy of these words in your folder.
-
-## Card P1: the print card (day 101, and earlier dates in the record)
-
-Two pages, printed large, on cards of equal size.
-
-- Page 1, line 1: A tree grows.
-- Page 1, line 2: Its leaves open.
-- Page 2: Birds rest.
-
-The teacher reads it aloud. The child tracks and points. Draw a small picture of a tree beside each page; do not draw a leaf close enough to point at in place of the printed word.
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(87 83) scale(0.88)"><path d="M-31 -34Q-55 -52 -31 -65Q-24 -93 0 -82Q25 -95 30 -66Q55 -50 31 -35Q17 -23 0 -30Q-16 -23 -31 -34Z" fill="#dde9cc" stroke-width="2"/><path d="M-6 0L-4 -32L-26 -52L-3 -40L1 -67L5 -40L24 -53L6 -31L7 0Z" fill="#dbc4a4" stroke-width="2"/><path d="M0 0L-23 12L-37 11M-20 10L-25 18M0 0L15 13L35 16M16 13L24 6M0 0V20" fill="none" stroke-width="2"/></g><g transform="translate(143 23) scale(0.7)"><path d="M0 -14Q-16 9 0 10Q16 9 0 -14Z" fill="#abd8ef" stroke-width="2"/></g><path d="M142 39L142 91" fill="none" stroke-width="3"/><g transform="translate(142 91) rotate(90.0)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(87 83) scale(0.88)"><path d="M-31 -34Q-55 -52 -31 -65Q-24 -93 0 -82Q25 -95 30 -66Q55 -50 31 -35Q17 -23 0 -30Q-16 -23 -31 -34Z" fill="#dde9cc" stroke-width="2"/><path d="M-6 0L-4 -32L-26 -52L-3 -40L1 -67L5 -40L24 -53L6 -31L7 0Z" fill="#dbc4a4" stroke-width="2"/><path d="M0 0L-23 12L-37 11M-20 10L-25 18M0 0L15 13L35 16M16 13L24 6M0 0V20" fill="none" stroke-width="2"/></g><path d="M87 89L87 32" fill="none" stroke-width="3"/><g transform="translate(87 32) rotate(-90.0)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(87 83) scale(0.88)"><path d="M-31 -34Q-55 -52 -31 -65Q-24 -93 0 -82Q25 -95 30 -66Q55 -50 31 -35Q17 -23 0 -30Q-16 -23 -31 -34Z" fill="#dde9cc" stroke-width="2"/><path d="M-6 0L-4 -32L-26 -52L-3 -40L1 -67L5 -40L24 -53L6 -31L7 0Z" fill="#dbc4a4" stroke-width="2"/><path d="M0 0L-23 12L-37 11M-20 10L-25 18M0 0L15 13L35 16M16 13L24 6M0 0V20" fill="none" stroke-width="2"/></g><g transform="translate(126 83) scale(0.78)"><path d="M-12 -8C-50 -8 -47 -64 -21 -58Q-8 -53 -22 -40Q-34 -27 -12 -24Q-8 -35 6 -32L12 -45L17 -34L30 -25L16 -22L12 -12L27 -15L10 -6L18 0H-13Z" fill="#e6c9ae" stroke-width="2"/><circle cx="13" cy="-29" r="1" fill="black"/></g><g transform="translate(142 60) scale(0.8)"><path d="M0 0Q0 -24 32 -20Q29 6 0 0ZM-4 3L23 -15" fill="#c4dfa5" stroke-width="2"/></g></g></svg></div></div>

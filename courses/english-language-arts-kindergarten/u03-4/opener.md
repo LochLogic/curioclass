@@ -13,7 +13,7 @@ Days 95 to 99 connect a person and a tree, then turn to the first animal piece. 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Use 60 minutes for the topic and 60 for foundations. Read the directions and rich texts aloud. Leave the child's print uncovered and unvoiced for independent reading. During an eight-minute exit, reread the lines twice with art hidden. Give everyone three minutes including the paper mark. Hear six children privately in five minutes, 45 seconds each. The other twelve pairs exchange after marking. Rotate the six before repeating. Leave unheard speech blank. Allow a public pass.
 
 ## The ideas, at an adult's level
 
@@ -30,10 +30,12 @@ Each day is 120 minutes in two blocks of 60. The topic block holds the reading, 
 
 Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion.
 
+Write one next step after day 96. Give each group ten minutes to revise before its check. Hear ten children per day in two groups of five. Keep the originals and revisions together. Reuse the connection record and listen for missing links without another interview.
+
 ## Supplies
 
-Texts 04 and 06 in large print, the three unused source cards, card C1 (page 3 of A Tree Is a Living Thing), the feedback slips, the reader Gus in a Tub, the three-box chart and the unit record sheet.
+Texts 04 and 06 in large print, the three unused source cards, the private C1 record, the feedback slips, the reader Gus in a Tub, the three-box chart and the unit record sheet.
 
 ## A room with nothing
 
-Draw each card on scrap paper and say it is made up for practice. Cut scrap paper into cards. Use buttons for counters, a torn strip for the talking token and a leaf or a drawn tree for the tree. Write the sound-spelling map as a strip by hand.
+Copy the cards on scrap paper. Use a torn strip as the turn card, paper squares as counters and a tree sketch. Draw the sound-spelling-map by hand. Tell children when a practice scene is invented.

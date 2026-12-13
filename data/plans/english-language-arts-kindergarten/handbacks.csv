@@ -111,6 +111,7 @@ from_day,to_day,what,where,minutes,error,note
 57,58,s02-X57v2,repair,5,J,Trace a missed link with pictures fixed in story order. Choose J or AV.
 58,59,s02-X58a,repair,5,D,"one repair, the most missed of D, E and AD (the other two go to small groups in the foundations rotation): redraw one spoken detail"
 58,59,s02-X58b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+58,59,s02-M2av2 s02-M2b,map,15,,First fifteen only. Return written cues and hear revisions privately.
 59,60,s02-X59v2,repair,5,I,"one repair, the more common of G, H and I: match an action sentence to an event picture"
 60,61,s02-X60bv2,repair,5,I,"one repair, the more common of H and I: match an action sentence to an event picture"
 60,61,s02-X60av2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
@@ -124,12 +125,18 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s02-X66bv2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 67,68,s02-X67bv2,repair,5,AE,"one repair, the more common of H, AE and AF: recast with who and what happened, then add where or when"
 67,68,s02-X67av2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+67,69,s02-T1av2 s02-T1bv2 s02-T1cv2 s02-T1dv2 s02-T1ev2 s02-T1fv2 s02-T1gv2,revision,10,,Both groups use private comments for a new oral try. Record only heard changes.
+67,69,s02-H1a s02-H1b s02-H1c s02-H1d s02-H1e s02-H1f s02-H1g,retry,10,,Return private cues. Use five two-minute groups of up to five for missed prompts. Leave any unheard cells open for days 77 and 78.
 68,69,s02-X68av2,repair,5,I,"one repair, the more common of I and AH: match an action sentence to an event picture"
 68,69,s02-X68bv2,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+68,69,s02-H1h,formation,10,,Return written feedback for revision before scoring on day 75.
 69,70,s02-X69b,repair,5,AW,"one repair, the more common of AG and AW: model a question that learns a missing detail"
 69,70,s02-X69a,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 70,71,s02-X70a,repair,5,G,"one repair, the more common of G and H: match the person who acts to the who box"
 70,71,s02-X70b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
+70,71,s02-C70a s02-C70b s02-C70c,foundations,10,,Return the cycle check and try a fresh order.
+70,75,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+70,75,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
 70,77,s02-C70a,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
 70,77,s02-C70b,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
 70,77,s02-C70c,assessment,0,,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
@@ -141,9 +148,18 @@ from_day,to_day,what,where,minutes,error,note
 72,73,s02-X72a,repair,5,AG,"one repair, the more common of AG and AW: add a reaction card to the arc"
 72,73,s02-X72b,repair,0,,Return privately in the same slot as the other exit evidence. Use one contrast only.
 72,75,s02-N1,assessment,0,AG,"the day 72 draft, revised on day 73 and edited on day 74, is scored after class from the kept work; no child minutes"
+72,75,s02-M1av2 s02-M1b s02-C1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
 73,74,s02-X73b,feedback,5,AI,Return written cues privately. Allow the writer to edit independently.
 73,74,s02-X73a,feedback,0,,Return written cues privately. Allow the writer to edit independently.
+73,75,s02-M2av2 s02-M2b s02-V1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
+74,76,s02-O2a s02-O2b s02-O2c,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
 75,76,s02-E1a,reteach,10,AJ,"response group by the days 70 to 75 records, the one error most missed: circle the first word, change its first letter; five minutes of a fresh retry follow"
+75,76,s02-C75a s02-C75b s02-C75c,foundations,10,,Return the pattern check and retry. Leave unheard cells for days 77 and 78.
+75,76,s02-N1 s02-D1 s02-E1b,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
+75,76,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,5,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-M1av2 s02-M1b s02-C1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
+75,76,s02-M2av2 s02-M2b s02-V1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
 75,77,s02-C75a,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
 75,77,s02-C75b,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
 75,77,s02-C75c,assessment,0,,"the record kept on day 75 is carried into day 77, not collected again; no child minutes"
@@ -163,6 +179,16 @@ from_day,to_day,what,where,minutes,error,note
 77,79,c1-M18,Response groups,1,G,push a counter for each sound
 77,79,c1-M19,Response groups,1,I,Rebuild three events and return the explanation card to its place.
 77,79,c1-M20,Response groups,1,J,Point back to the duck page and ask for a detail to be made clearer.
+77,79,c1-M03,Response groups,0,D,Return privately with c1-M02. Use the same minute for the matching repair.
+77,79,c1-M06,Response groups,0,A,Return privately with c1-M04. Use the same minute for the matching repair.
+77,79,c1-M08,Response groups,0,B,Return privately with c1-M05. Use the same minute for the matching repair.
+77,79,c1-M11,Response groups,0,E,Return privately with c1-M10. Use the same minute for the matching repair.
+77,79,c1-M13,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M14,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M15,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M17,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
+77,79,c1-M21,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
+77,79,c1-M22,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
 78,79,c1-M01b,Response groups,1,C,point and slide along the print
 78,79,c1-M02b,Response groups,1,D,"Slide under the whole spoken word. Use the same minute for c1-M03b, touching the gaps."
 78,79,c1-M04b,Response groups,1,A,name card beside sound card
@@ -175,45 +201,67 @@ from_day,to_day,what,where,minutes,error,note
 78,79,c1-M18b,Response groups,1,G,push a counter for each sound
 78,79,c1-M19b,Response groups,1,I,Rebuild three events and return the explanation card to its place.
 78,79,c1-M20b,Response groups,1,J,Point back to the duck page and ask for a detail to be made clearer.
-80,81,s03-X80av2,Reopen,5,X,"one repair, the more common of X, E and P: ask what every sentence is about"
-81,82,s03-X81bv2,Reopen,5,A,"one repair, the more common of A and B: put an arrow card between two facts and say the joining word"
-82,83,s03-X82bv2,Reopen,5,D,"one repair, the more common of D, Q and A: point to the sentence that says it"
-83,84,s03-X83a,Reopen,5,C,"one repair, the more common of C and B: name the picture first, then dictate a label"
-84,85,s03-X84av2,Reopen,5,Z,"one repair: place the pair beside its two sentences, first and later"
-85,88,s03-X85b,repair,5,A,"one repair, the more common of A, P and E: an arrow card and the joining word"
-86,88,s03-C1av2,repair,5,A,"one repair, the more common of A and B on the C1 page: an arrow card between the trunk and the water"
-87,88,s03-R0a,repair,5,F,one repair: offer two note roles and record the one chosen
-88,89,s03-X88bv2,Reopen,5,A,"one repair, the more common of A and B: say the joining word between two facts"
-89,90,s03-X89av2,Reopen,5,X,"one repair, the more common of X, B and D: place the details under the topic"
-90,91,s03-X90bv2,Reopen,5,A,"one repair, the more common of A, B and D: fill the three boxes with an arrow"
-91,92,s03-X91a,Reopen,5,B,"one repair, the more common of B and D: point to the words that support the drawing"
-92,93,s03-X92b,Reopen,5,AI,"one repair, the more common of E, D and AI: match the note to its sentence and source"
-93,94,s03-X93a,Reopen,5,C,"one repair, the more common of C, B and D: label the topic first"
-94,95,s03-X94bv2,Reopen,5,A,"one repair, the more common of A, B and D: join two notes with because or so"
-95,96,s03-X95bv2,Reopen,5,A,"one repair, the more common of A, B and D: trace the person, the resource and the arrow"
-96,97,s03-X96b,Reopen,5,AI,"one repair, the more common of E, B and AI: match each fact to its source"
-97,101,s03-R97c,repair,5,C,"one repair on the animal piece, the more common of C and D: name the animal, then point to the card"
-98,101,s03-R98c,repair,5,D,one repair on the animal piece: point to the source sentence and set aside the unsupported part
-99,101,s03-R99b,repair,5,E,one repair: restate the question and choose the one answering card
-100,101,s03-X100a,Reopen,5,B,"one repair, the more common of B and D: check each statement against its source sentence"
-102,103,s03-X102a,Words,5,E,one repair: restate the question and choose the one answering card
-103,104,s03-X103av2,Words,5,A,one repair: place a because arrow between the two facts and say so
-104,105,s03-X104a,Words,5,C,"one repair: name the tree on a label strip first, then the fact"
-105,106,s03-X105a,Words,5,AI,one repair: match the fact to its exact line and relabel the card
-106,108,s03-X106a,Return,5,B,one repair: reread the exact sentence and trace its object and action in each picture
+78,79,c1-M03b,Response groups,0,D,Return privately with c1-M02b. Use the same minute for the matching repair.
+78,79,c1-M06b,Response groups,0,A,Return privately with c1-M04b. Use the same minute for the matching repair.
+78,79,c1-M08b,Response groups,0,B,Return privately with c1-M05b. Use the same minute for the matching repair.
+78,79,c1-M11b,Response groups,0,E,Return privately with c1-M10b. Use the same minute for the matching repair.
+78,79,c1-M13b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M14b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M15b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M17b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
+78,79,c1-M21b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.
+78,79,c1-M22b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.
+80,81,s03-X80av2 s03-X80bv2,Reopen,5,X,"one repair, the more common of X, E and P: ask what every sentence is about"
+81,82,s03-X81av2 s03-X81bv2,Reopen,5,A,"one repair, the more common of A and B: put an arrow card between two facts and say the joining word"
+82,83,s03-X82av2 s03-X82bv2,Reopen,5,D,"one repair, the more common of D, Q and A: point to the sentence that says it"
+83,84,s03-X83a s03-X83b,Reopen,5,C,"one repair, the more common of C and B: name the picture first, then dictate a label"
+84,85,s03-X84av2 s03-X84bv2,Reopen,5,Z,"one repair: place the pair beside its two sentences, first and later"
+84,85,s03-P4a,Return and repair,5,,Use the cycle 12 response for one rhyme priority after the last six turns.
+85,88,s03-X85a s03-X85b,repair,5,A,Choose one priority in parallel with the connection and note groups. Trace each change to its reading.
+85,101,s03-T1a s03-T1b,Tell and show,2,,Return the completed story record privately as partners change. Revisit one change if needed.
+86,88,s03-C1av2 s03-C1bv2 s03-D86av2 s03-D86bv2,repair,5,A,"Use one parallel station for a missing link, picture match or conversation turn after both groups finish."
+87,88,s03-C1cv2 s03-D87av2 s03-D87bv2 s03-R0a s03-R0b,repair,5,F,Use one parallel station for a missing contribution or source. Route talk needs to the connection station.
+88,89,s03-X88av2 s03-X88bv2,Reopen,5,A,"one repair, the more common of A and B: say the joining word between two facts"
+89,90,s03-X89av2 s03-X89bv2,Reopen,5,X,"one repair, the more common of X, B and D: place the details under the topic"
+89,92,s03-P4b,Say it,2,,"After the last six on 91, return private syllable records. Contrast a beat with a sound in the oral start."
+90,91,s03-X90av2 s03-X90bv2,Reopen,5,A,"one repair, the more common of A, B and D: fill the three boxes with an arrow"
+91,92,s03-X91a s03-X91b,Reopen,5,B,"one repair, the more common of B and D: point to the words that support the drawing"
+91,96,s03-T2a s03-T2b s03-T2c s03-T2d,Reread,2,,"After the last six on 95, return the reading record privately. Use one question to clarify the source during the reread."
+92,93,s03-X92a s03-X92b,Reopen,5,AI,"one repair, the more common of E, D and AI: match the note to its sentence and source"
+93,94,s03-X93a s03-X93b,Reopen,5,C,"one repair, the more common of C, B and D: label the topic first"
+94,95,s03-X94av2 s03-X94bv2,Reopen,5,A,"one repair, the more common of A, B and D: join two notes with because or so"
+94,95,s03-P2b s03-P3b,Spell and change,4,,Return written feedback before spelling. Revise the letter forms and sound samples and keep both versions.
+94,96,s03-P2a s03-P3a,Return and repair,5,,Use the response groups for one observed letter or sound need. Leave later sets open.
+95,96,s03-X95av2 s03-X95bv2,Reopen,5,A,"one repair, the more common of A, B and D: trace the person, the resource and the arrow"
+95,96,s03-P4c,Return and repair,5,,Return completed onset and rime turns privately in the cycle response. Give the final six private feedback after both turns in rotation.
+96,97,s03-X96a s03-X96b,Reopen,5,AI,Privately trace the original marks to the two readings. Hold teaching until day 101.
+97,101,s03-R97a s03-R97b s03-R97c,repair,5,C,"one repair on the animal piece, the more common of C and D: name the animal, then point to the card in one of three simultaneous stations. Give each child one task."
+98,101,s03-R98a s03-R98b s03-R98c s03-R98dv2,repair,5,D,one repair on the animal piece: point to the source sentence and set aside the unsupported part in one of three simultaneous stations. Give each child one task.
+99,101,s03-R99a s03-R99b s03-R99c,repair,5,E,one repair: restate the question and choose the one answering card in one of three simultaneous stations. Give each child one task.
+100,101,s03-X100a s03-X100b,Reopen,5,B,"one repair, the more common of B and D: check each statement against its source sentence"
+100,101,s03-P5,Words,3,,Return the cycle 15 word record privately. Revisit was and his in connected print.
+100,101,s03-T3,Tell and show,1,,Return private exchange notes after both partners respond. Finish the last two sets before returning their records.
+101,102,s03-X101a s03-X101b,Words,2,,"After private self-comparison on 101, return both responses with the tree needs retrieval."
+101,102,s03-P1a s03-P1b s03-P1c s03-P4d,Partner,2,,Return only completed print and sound turns in private folders as partners change. Return later groups individually after their last turn on 103 for print and 104 for sounds.
+102,103,s03-X102a s03-X102b,Words,5,E,one repair: restate the question and choose the one answering card. Return the paper and heard response privately together. Use one priority per child.
+103,104,s03-X103av2 s03-X103bv2,Words,5,A,one repair: place a because arrow between the two facts and say so. Return the paper and heard response privately together. Use one priority per child.
+104,105,s03-X104a s03-X104b,Words,5,C,"one repair: name the tree on a label strip first, then the fact. Return the paper and heard response privately together. Use one priority per child."
+105,106,s03-X105a s03-X105b,Words,5,AI,one repair: match the fact to its exact line and relabel the card. Return the paper and heard response privately together. Use one priority per child.
+106,108,s03-X106a s03-X106b,Return,5,B,one repair: reread the exact sentence and trace its object and action in each picture. Return the paper and heard response privately together. Use one priority per child.
 107,108,s03-R107a s03-R107b s03-R107cv2,Words,3,A,"one repair: lay two loose notes, a squirrel and a seed, and add the arrow with so"
 107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-108,109,s03-X108a,Words,5,E,one repair: lay a new card and a gap picture and place the line that names who uses the tree
+108,109,s03-X108a s03-X108b,Words,5,E,one repair: lay a new card and a gap picture and place the line that names who uses the tree. Return the paper and heard response privately together. Use one priority per child.
 109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,"one repair, the more common of A and E: a bee note and a flower note joined by an arrow with so, or the line that names who uses the tree"
 109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
 110,111,s03-R110a s03-R110b s03-R110cv2 s03-F110a s03-F110b s03-F110c,Words,1,F,"talk and F1 stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
-111,112,s03-X111av2,Words,5,J,one repair: draw the named feature and point to it while speaking
-112,113,s03-X112a,Words,5,D,one repair: point to the source line and set aside the unsupported part
-113,114,s03-X113a,Return,5,J,one repair: draw the named feature and point to it while speaking
-114,115,s03-X114a,Words,5,D,one repair: check each note against its sticker card line
-115,116,s03-X115av2,Words,5,A,one repair: put a so arrow between the tree and the dependent and say the whole sentence
-116,117,s03-X116a,Words,5,E,one repair: restate who depends on the tree and choose the line that says it
-117,118,s03-X117av2,Return,5,A,one repair: join the need and the dependent with two arrows and say how they go together
+111,112,s03-X111av2 s03-X111bv2,Words,5,J,one repair: draw the named feature and point to it while speaking. Return the paper and heard response privately together. Use one priority per child.
+112,113,s03-X112a s03-X112b,Words,5,D,one repair: point to the source line and set aside the unsupported part. Return the paper and heard response privately together. Use one priority per child.
+113,114,s03-X113a s03-X113b,Return,5,J,one repair: draw the named feature and point to it while speaking. Return the paper and heard response privately together. Use one priority per child.
+114,115,s03-X114a s03-X114b,Words,5,D,one repair: check each note against its sticker card line. Return the paper and heard response privately together. Use one priority per child.
+115,116,s03-X115av2 s03-X115bv2,Words,5,A,one repair: put a so arrow between the tree and the dependent and say the whole sentence. Return the paper and heard response privately together. Use one priority per child.
+116,117,s03-X116a s03-X116b,Words,5,E,one repair: restate who depends on the tree and choose the line that says it. Return the paper and heard response privately together. Use one priority per child.
+117,118,s03-X117av2 s03-X117bv2,Return,5,A,one repair: join the need and the dependent with two arrows and say how they go together. Return the paper and heard response privately together. Use one priority per child.
+118,119,s03-X118a s03-X118b,Retrieval,2,,Return the two private marks together during the tree review. Keep retrieval unscored.
 119,120,s04-X119b,Vocabulary,2,F,one card re-modeled with I like
 119,120,s04-X119b,Vocabulary,1,G,"name the subject, then say the liking"
 120,121,s04-X120v2,Vocabulary,2,Z,one repair: an actor card beside the event card
@@ -329,39 +377,3 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-Y10b,Response groups,1,N,"two cards, whole and part"
 159,160,c2-Y12b,Response groups,1,J,"hear again, point to the picture"
 159,160,c2-Y16b,Response groups,1,O,"hear again, draw the animal"
-58,59,s02-M2av2 s02-M2b,map,15,,First fifteen only. Return written cues and hear revisions privately.
-67,69,s02-T1av2 s02-T1bv2 s02-T1cv2 s02-T1dv2 s02-T1ev2 s02-T1fv2 s02-T1gv2,revision,10,,Both groups use private comments for a new oral try. Record only heard changes.
-67,69,s02-H1a s02-H1b s02-H1c s02-H1d s02-H1e s02-H1f s02-H1g,retry,10,,Return private cues. Use five two-minute groups of up to five for missed prompts. Leave any unheard cells open for days 77 and 78.
-68,69,s02-H1h,formation,10,,Return written feedback for revision before scoring on day 75.
-70,71,s02-C70a s02-C70b s02-C70c,foundations,10,,Return the cycle check and try a fresh order.
-75,76,s02-C75a s02-C75b s02-C75c,foundations,10,,Return the pattern check and retry. Leave unheard cells for days 77 and 78.
-70,75,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
-70,75,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
-72,75,s02-M1av2 s02-M1b s02-C1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
-73,75,s02-M2av2 s02-M2b s02-V1,display,0,,Carry observed components to the closing record. No repeat prompts. Give private feedback on day 76 after all groups finish.
-74,76,s02-O2a s02-O2b s02-O2c,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
-75,76,s02-N1 s02-D1 s02-E1b,reteach,0,,Return private notes after all linked responses. Use the shared priority repair only.
-75,76,s02-P1a s02-P1b1 s02-P1b2 s02-P1b3 s02-P1b4,rotation,5,,Return private notes from the closed day 75 record. Use the shared priority repair only.
-75,76,s02-G1a s02-G1b s02-G1c s02-G1d s02-G1e,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
-75,76,s02-M1av2 s02-M1b s02-C1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
-75,76,s02-M2av2 s02-M2b s02-V1,reteach,0,,Return private notes from the closed day 75 record. Use the shared priority repair only.
-77,79,c1-M03,Response groups,0,D,Return privately with c1-M02. Use the same minute for the matching repair.
-77,79,c1-M06,Response groups,0,A,Return privately with c1-M04. Use the same minute for the matching repair.
-77,79,c1-M08,Response groups,0,B,Return privately with c1-M05. Use the same minute for the matching repair.
-77,79,c1-M11,Response groups,0,E,Return privately with c1-M10. Use the same minute for the matching repair.
-77,79,c1-M13,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
-77,79,c1-M14,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
-77,79,c1-M15,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
-77,79,c1-M17,Response groups,0,G,Return privately with c1-M18. Use the same minute for the matching repair.
-77,79,c1-M21,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
-77,79,c1-M22,Response groups,0,J,Return privately with c1-M20. Use the same minute for the matching repair.
-78,79,c1-M03b,Response groups,0,D,Return privately with c1-M02b. Use the same minute for the matching repair.
-78,79,c1-M06b,Response groups,0,A,Return privately with c1-M04b. Use the same minute for the matching repair.
-78,79,c1-M08b,Response groups,0,B,Return privately with c1-M05b. Use the same minute for the matching repair.
-78,79,c1-M11b,Response groups,0,E,Return privately with c1-M10b. Use the same minute for the matching repair.
-78,79,c1-M13b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
-78,79,c1-M14b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
-78,79,c1-M15b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
-78,79,c1-M17b,Response groups,0,G,Return privately with c1-M18b. Use the same minute for the matching repair.
-78,79,c1-M21b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.
-78,79,c1-M22b,Response groups,0,J,Return privately with c1-M20b. Use the same minute for the matching repair.

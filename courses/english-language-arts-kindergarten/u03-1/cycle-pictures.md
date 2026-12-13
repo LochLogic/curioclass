@@ -1,0 +1,12 @@
+---
+piece: story
+course: english-language-arts-kindergarten
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+---
+# Listening pictures
+
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 75L101 35L109 52L31 93ZM100 34L141 14L163 51L123 72ZM115 36L130 66M124 28L141 60M133 24L151 56" fill="none" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 85L155 39L100 50L75 17L77 58Z" fill="none" stroke-width="2"/><path d="M39 17L70 25" fill="none" stroke-width="3"/><g transform="translate(70 25) rotate(14.470294100065887)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="90" cy="62" r="37" fill="#f7c5a0"/><g transform="translate(89 26) scale(1)"><path d="M0 0Q0 -24 32 -20Q29 6 0 0ZM-4 3L23 -15" fill="#c4dfa5" stroke-width="2"/></g><path d="M91 28Q117 59 96 95" fill="none" stroke-width="2"/></g></svg></div></div>
+
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 72H160V81H20ZM34 82V97L49 82M128 82L145 97V82M68 71V32H85V71M85 71V23H103V71" fill="none" stroke-width="2"/><path d="M47 32L47 66" fill="none" stroke-width="3"/><g transform="translate(47 66) rotate(90.0)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 46Q90 -3 156 46Q90 122 24 46ZM40 43Q91 58 140 43M55 34V64M78 27V70M102 27V70M125 37V65" fill="none" stroke-width="2"/></g></svg></div></div>

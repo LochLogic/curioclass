@@ -5,22 +5,10 @@ unit: 3.1
 version: draft, not yet taught
 credit: ours
 ---
-# Picture sort cards: rhymes, onset and rime, and sh, th, ch
+# Sound cards
 
-Draw each picture on its own card, thick line, one object a card, with no printed word. Use them for spoken work only; children name the picture and listen. Twenty-four cards in all.
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 70H151L129 95H52ZM86 66V11L129 60H86M76 27V60H46Z" fill="none" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 47H68Q85 34 86 12Q102 4 102 27L98 45H131Q142 51 132 61Q138 70 127 77Q125 93 112 93H51ZM50 43H32V98H50Z" fill="none" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M34 55L97 15L144 55V93H34ZM34 55H144" fill="#f8e4a8" stroke-width="2"/><circle cx="60" cy="72" r="7" fill="white"/><circle cx="103" cy="67" r="6" fill="white"/><circle cx="114" cy="81" r="5" fill="white"/></g></svg></div></div>
 
-## Rhyme and onset-rime (twelve cards)
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M75 90Q11 36 52 29Q63 11 82 22Q100 5 118 23Q163 23 109 90ZM86 85L58 34M94 85L87 27M102 85L118 31" fill="#eddbc8" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M90 55Q26 -7 31 48Q32 69 59 65Q33 94 72 92L90 70L107 92Q148 92 121 65Q149 66 149 43Q146 -5 90 55ZM90 43V79M90 44L74 24M90 44L106 24" fill="#d5c5b6" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M54 8Q50 77 90 78Q130 77 126 8M75 52Q89 61 105 52M90 23L84 37H93" fill="none" stroke-width="2"/><path d="M138 97L99 80" fill="none" stroke-width="3"/><g transform="translate(99 80) rotate(-156.44773632710536)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div></div>
 
-cat, hat, mat, bat; sun, run, bun; pen, hen, ten; log, dog.
-
-Use: put two cards down and ask "Do these end the same?" Then keep the ending and change the start: "cat, hat, mat: keep the end, change the start."
-
-## The digraph sorts (twelve cards)
-
-- sh: ship, shell, shop, shoe.
-- th: thumb, thorn, three, thistle.
-- ch: chair, cheese, chin, chick.
-
-Use: say the word and its first sound; place the card under the sound card (/sh/, /th/ or /ch/). Children say the sound; the teacher shows the two letters that spell it on the sound-spelling map. Printed words are never read from these cards.
-
-A room with nothing: draw each picture on a scrap of paper and use three boxes as the sorting mats.
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M39 55Q96 1 135 56L161 30V83L135 56Q96 109 39 55Z" fill="none" stroke-width="2"/><circle cx="62" cy="48" r="4" fill="white"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 51H157Q147 93 125 93H55Q32 93 23 51ZM47 91V101M133 91V101M34 51V20H56V29" fill="none" stroke-width="2"/><circle cx="88" cy="38" r="11" fill="white"/><circle cx="115" cy="40" r="8" fill="white"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(90 89) scale(1.6)"><path d="M-25 -20Q-5 -16 0 -32Q14 -43 19 -28L28 -25L18 -22Q14 2 -9 -6ZM-1 -4V2M7 -5V2M6 -22Q4 -9 -13 -16" fill="none" stroke-width="2"/><circle cx="11" cy="-29" r="1" fill="black"/></g></g></svg></div></div>

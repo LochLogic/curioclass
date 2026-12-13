@@ -1,0 +1,10 @@
+---
+piece: story
+course: english-language-arts-kindergarten
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+---
+# Process cards
+
+<div style="display:flex;break-inside:avoid"><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(90 56) scale(1.2)"><path d="M0 0L-23 12L-37 11M-20 10L-25 18M0 0L15 13L35 16M16 13L24 6M0 0V20" fill="none" stroke-width="2"/></g><g transform="translate(38 72) scale(0.7)"><path d="M0 -14Q-16 9 0 10Q16 9 0 -14Z" fill="#abd8ef" stroke-width="2"/></g><path d="M52 72L68 68" fill="none" stroke-width="3"/><g transform="translate(68 68) rotate(-14.036243467926479)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(91 34) scale(1)"><path d="M0 -14Q-16 9 0 10Q16 9 0 -14Z" fill="#abd8ef" stroke-width="2"/></g><path d="M91 51L91 81" fill="none" stroke-width="3"/><g transform="translate(91 81) rotate(90.0)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g><path d="M6 95H171" fill="none" stroke-width="2"/></g></svg></div><div style="border:1px solid #333;flex:1;padding:2px"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 180 112"><g stroke="#1a2930" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 52H171" fill="none" stroke-width="2"/><g transform="translate(85 28) scale(1)"><path d="M0 -14Q-16 9 0 10Q16 9 0 -14Z" fill="#abd8ef" stroke-width="2"/></g><path d="M85 41L85 82" fill="none" stroke-width="3"/><g transform="translate(85 82) rotate(90.0)"><path d="M-7 -5L0 0L-7 5" fill="black" stroke-width="2"/></g></g></svg></div></div>

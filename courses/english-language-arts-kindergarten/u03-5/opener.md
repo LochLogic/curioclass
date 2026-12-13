@@ -13,26 +13,28 @@ Days 100 and 101 share the animal piece and gather one more note. Day 100 compar
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Use 60 minutes for the topic and 60 for foundations. Read the directions and rich texts aloud. Leave the child's print uncovered and unvoiced for independent reading. During an eight-minute exit, reread the lines twice with art hidden. Give everyone three minutes including the paper mark. Hear six children privately in five minutes, 45 seconds each. The other twelve pairs exchange after marking. Rotate the six before repeating. Leave unheard speech blank. Allow a public pass.
 
 ## The ideas, at an adult's level
 
-- **A statement can match its source or not.** A check beside a matching statement and a cross beside the part the source does not say.
+- **A statement can match its source or not.** Put one statement beside the page. Say what matches.
 - **We ask where a fact came from.** The partner points to the sentence and names the text.
 - **A fresh note is not another conference.** It is one note, one question, one source.
 
 ## The errors, in plain words
 
-- **B, D:** a comparison that does not follow the sentences, or an added statement the source does not give. Read the sentence and tick or cross.
+- **B, D:** a comparison that does not follow the sentences, or an added statement the source does not give. Reread one statement beside its source.
 - **E, AI:** a fact that does not answer the question, or the wrong source named. Restate the question; match fact to sentence.
 - **C, F:** the animal unnamed or no contribution. Repair on day 101.
 
 Wrong examples are said by a puppet or as "someone might say", never by a child. No picture or question asks about a child's home, family, money, body or religion.
 
+Listen for a request and a reply separately. Hear children 1 to 18 on day 100 and 19 to 30 on 101. Allow nine minutes per six. Use one priority per child in the parallel repair groups.
+
 ## Supplies
 
-The comparison card, the T3 prompt card, the animal pieces, the three unused source cards, text 05a and 06 in large print, the reader Gus in a Tub and the unit record sheet.
+The comparison card, the T3 prompt card, the animal pieces, the three original source cards, text 05a and 06 in large print, the reader Gus in a Tub and the unit record sheet.
 
 ## A room with nothing
 
-Draw each card on scrap paper and say it is made up for practice. Cut scrap paper into cards. Use buttons for counters, a torn strip for the talking token and a leaf or a drawn tree for the tree. Write the sound-spelling map as a strip by hand.
+Copy the cards on scrap paper. Use a torn strip as the turn card, paper squares as counters and a tree sketch. Draw the sound-spelling-map by hand. Tell children when a practice scene is invented.
