@@ -6,7 +6,7 @@ stretch: 8
 version: draft, not yet taught
 credit: All ours.
 ---
-# Private fact record
+# Addition and subtraction
 
 <div style="font-size:18pt">
 
