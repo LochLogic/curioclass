@@ -122,7 +122,8 @@ Fixed headings, so a script can find each part and a teacher always finds it in 
 1. **The header** (generated): day, section, kind of day, goal in student words, the parts of the standard, the tool
    and its mark, materials, what to print, version, credit.
 2. **Before class.** Set-up only: what to print, what to open, what to lay out. 80 words at most.
-3. **The day.** One part per block of time, headed with its minutes: `#### 10 min. Teaching first`. The minutes
+3. **The day.** One part per block of time, headed with its minutes: `#### 15 min. Together`. A teaching day runs in
+   the five slots of "The day shape" below. The minutes
    add up to the length of the day (60 in grade 4 math, DEFAULTS.md) and agree with `days.csv`. Each part says
    how students work (alone, pairs, groups, whole class), what the teacher does, what students do, what to watch
    for, and what to do if many get it wrong (from the error register). Wording is written out only where the
@@ -156,6 +157,44 @@ on a day and on every piece; cut what cannot be finished. **A repair never cuts 
 The warm-up carries it, and a small group during the pairs or alone part takes what does not fit. **Hand-backs
 follow handbacks.csv:** a row routes an item past the next day (a writing day between); its letters are that
 later day's to pick up. **A writing day's student page gives the revision note its own box.**
+
+## The day shape
+
+Settled by Lemay, 2026-12-14, after a grade 2 teacher's review of math grade 2 unit 1 found our days mostly partner
+work, with no whole-class practice and no time alone (proposal and evidence:
+https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX). It is gradual release, "I do, we do, you do": guided practice
+with a check of every student, then independent practice, is among the best-supported parts of explicit teaching
+(Rosenshine 2012, principles 4 to 6 and 9; the WWC 2021 math intervention guide). The minutes are shares of the
+course's day, so a 30-minute kindergarten day and a 50-minute high school day keep the same shape.
+
+A **teaching day** (kind Understanding, Fluency or Application) runs in these slots, in this order, with parts
+named by the slot so the checks find them:
+
+| Part name | What happens | Share of the day | 60 min | 45 min | 30 min (K, 1) |
+|---|---|---|---|---|---|
+| `Warm-up` | Mixed fluency and retrieval of earlier work. Holds one repair of 5 minutes at most | 8 to 17% | 5 to 10 | 4 to 8 | 3 to 5 |
+| `Teach`, then `Together` (I do, we do) | The teacher models in small steps; then the class works problems together and **every child answers each one** on a whiteboard (a sheet held up on the paper path), and the teacher checks before going on. `Teach` may be folded into `Together` | 25 to 35%, both together | 15 to 21 | 11 to 16 | 8 to 11 |
+| `On your own` (you do) | Every child works alone on the student page. The teacher circulates and **pulls the small group yesterday's exits flagged** for a short reteach | at least 25% (20% in K and grade 1) | 15 to 21 | 11 to 16 | 6 to 11 |
+| `Partners` | Compare answers and explain one, or a short partner game on the same skill | 8 to 15% | 5 to 9 | 4 to 7 | 2 to 5 |
+| `Exit ticket` | As now | the rest | about 5 | about 5 | 3 to 5 |
+
+- **Alone, then partners** is the default, so every child tries alone first and the partner minutes become compare
+  and explain. A section plan may put `Partners` before `On your own` when a day needs it, and says why.
+- **Repairs** go in the warm-up (one, 5 minutes at most) or in the small group during `On your own`. A part named
+  "Return and repair" stays only on a Respond day; a hand-back's `where` names `warm-up` or `own`.
+- **Flexible groups, never fixed sets.** The small group is picked fresh each day from the last exit (Tomorrow
+  names its sign) and changes as the exits change. Fixed attainment groups are what APPROACH-MATH warns against.
+- **Whiteboards.** Every child has one: a sheet protector over card or paper, and a dry-erase marker (or a scrap
+  of paper held up). DEFAULTS.md lists them under materials.
+- **Other day kinds keep their own shape** (Check, Respond, and a subject's investigation, project or discussion
+  days as its section plans mark them), but still give every child some work done alone.
+- **Subjects.** The slots hold in every subject; what fills them differs (a read-aloud and a shared reading in
+  `Teach` and `Together` in ELA; a notebook entry in `On your own` in science). The check is report-only in every
+  course until it binds: math from grade 1 once grade 1's first unit passes in this shape, each other subject on
+  Lemay's word. Math kindergarten (green on the old shape) is re-timed later, in one pass.
+- **Checks.** `scripts/dayshape.py report` lists the teaching days and section plan days off the shape, and how
+  many lack guided or solo practice by their wording. `dayshape.BINDING` names the courses where unitplan.py and
+  lesson.py fail a day off the shape; the day skeleton prints the day's slot ranges.
 
 ## The student page
 

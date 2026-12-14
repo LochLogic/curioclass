@@ -33,6 +33,9 @@ the cost of one day, so work directly: read what you need, write, run the gates,
 - Your day's `shows` cell in days.csv: each piece of the goal, then the exit and end-of-unit items that show it
   (data/plans/README.md). Write it before the exit, and write the exit to it.
 - A days.csv change to make the minutes honest is allowed; say so in your report.
+- The day shape (docs/courses/LESSON-DAY.md, "The day shape"): a teaching day runs Warm-up, Teach, Together (every
+  child answers each problem on a whiteboard), On your own (alone; the small group from the last exit), Partners,
+  Exit ticket. The day skeleton prints the minutes. A section plan not yet in the shape is listed for the lead.
 
 ## Fixed facts
 

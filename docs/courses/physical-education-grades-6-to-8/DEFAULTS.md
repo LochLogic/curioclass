@@ -3,9 +3,10 @@
 Generated 2026-12-11 by scripts/defaults.py (later.csv L76) from its band and subject blocks; edit any line that differs for this course and it is kept. A section plan or day writes only what differs from this.
 
 - **The day.** 45 minutes (frames.csv); at most 675 words of teacher prose (15 a minute of the day).
+- **The day shape** (teaching days): Warm-up 4 to 8 min; Teach and Together 11 to 16, every child answering on a whiteboard (a sheet protector over card, and a dry-erase marker; on the paper path a sheet held up); On your own at least 11, with the teacher's small group picked from the last exit; Partners 4 to 7; Exit ticket. Check and Respond days keep their own shape.
 - **Student page:** at most 400 words a student reads, everything printed included (ours, untested); 12 point type.
 - **At home.** 30 to 40 minutes, one parent and one student, at most 170 words; no timer, grade or score.
 - **Safety and space first:** every activity fits the space, equipment and weather the frame names, with a low-equipment and a wet-weather version; a new skill is first tried with the teacher watching.
-- **Repair slots fit what is routed to them.** Every hand-back lands in a named part of its day (handbacks.csv `where`) that holds its minutes; a warm-up holds one repair of at most 5 minutes (plan.py checks).
+- **Repair slots fit what is routed to them.** Every hand-back lands in a named part of its day (handbacks.csv `where`) that holds its minutes; a warm-up holds one repair of at most 5 minutes, more goes to the small group during On your own (plan.py checks).
 - **Exits ask a transfer:** a new case that needs the day's idea, not the worked example in new numbers.
 - **Talk.** Every student may pass in public talk; no one is the example of a mistake.

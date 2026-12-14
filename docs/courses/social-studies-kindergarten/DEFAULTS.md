@@ -4,6 +4,7 @@ Written 2026-11-18 at the kindergarten probe (docs/agents/DAY-WRITER.md, "Read f
 differs from this.
 
 - **The day.** 20 to 30 minutes (frames.csv), most days 25: a gathering on the rug, the read-aloud or picture talk,
+- **The day shape** (teaching days): Warm-up 3 to 5 min; Teach and Together 8 to 11, every child answering on a whiteboard (a sheet protector over card, and a dry-erase marker; on the paper path a sheet held up); On your own at least 6, with the teacher's small group picked from the last exit; Partners 2 to 5; Exit ticket. Check and Respond days keep their own shape.
   one hands-on part (sort, act out, draw, point), and a spoken exit with picture cards. Teacher prose cap 15 words a minute of
   the day's own length: 300 at 20 minutes, 375 at 25, 450 at 30 (expert read, 2026-11-18).
 - **Children do not read.** The student page is pictures, boxes to draw in and at most a word label under a
