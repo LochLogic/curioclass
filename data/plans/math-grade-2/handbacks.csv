@@ -21,26 +21,26 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s01-X9,own,5,E,Mark only the unmatched span.
 10,11,s01-X10,warm-up,5,D,Revisit the first interval of a different graph.
 10,11,s01-X10 and s01-P10-labels,own,5,C,Check the category labels and equal cells.
-11,12,s01-X11a and s01-X11b,Return,5,D,Return both marks and start each practice bar from zero.
-11,12,"s01-X11a, s01-X11b, s01-P11-4, s01-P11-5 and s01-P11-6",Return,5,E,Separate a total question from a comparison.
-11,12,s01-P11-parts,Pairs,5,G,Return the split and physically rejoin its parts.
-12,13,s01-X12a and s01-X12b,Return,5,E,Match on fresh bars.
-12,13,s01-X12a and s01-X12b,Return,5,D,Trace the first cell for each bar.
-13,14,s01-X13 and s01-P13-equation,Return,5,E,Align starts and compare only the extension.
-13,14,s01-X13 and s01-P13-labels,Return,5,F,Locate the missing span before calculating.
-14,15,s01-X14,Return,5,K,Place names beside the corresponding tape lengths.
-14,15,s01-X14,Return,5,F,Mark the named unknown before calculating.
-14,15,Model comparison evidence,Pairs,5,H,Name the larger owner before considering which operation fits.
-15,16,s01-X15,Return,5,F,Find the location of the missing start first.
-15,16,s01-X15,Return,5,A,Mark only the added steps.
-15,16,s01-P15-parts,Return,5,G,Return the proposed parts and test a fresh split against its fixed whole.
+11,12,s01-X11a and s01-X11b,own,5,D,Return both marks in the small group and start each practice bar from zero.
+11,12,"s01-X11a, s01-X11b, s01-P11-4, s01-P11-5 and s01-P11-6",warm-up,5,E,Separate a total question from a comparison.
+11,12,s01-P11-parts,own,5,G,Return the split and physically rejoin its parts.
+12,13,s01-X12a and s01-X12b,warm-up,5,E,Match on fresh bars.
+12,13,s01-X12a and s01-X12b,own,5,D,Trace the first cell for each bar.
+13,14,s01-X13 and s01-P13-equation,warm-up,5,E,Align starts and compare only the extension.
+13,14,s01-X13 and s01-P13-labels,own,5,F,Locate the missing span before calculating.
+14,15,s01-X14,warm-up,5,K,Place names beside the corresponding tape lengths.
+14,15,s01-X14,own,5,F,Mark the named unknown before calculating.
+14,15,Model comparison evidence,own,5,H,Name the larger owner before considering which operation fits.
+15,16,s01-X15,warm-up,5,F,Find the location of the missing start first.
+15,16,s01-X15,own,5,A,Mark only the added steps.
+15,16,s01-P15-parts,own,5,G,Return the proposed parts and test a fresh split against its fixed whole.
 16,17,s01-X16a and s01-X16b,Rehearsal,5,H,Return both marks. Name the larger amount on a fresh comparison.
 16,17,s01-X16a and s01-X16b,Rehearsal,5,K,Attach both owners to the correct lengths.
 17,18,s01-X17,Warm-up,5,,Return the first mark with a written or pictured cue during mixed facts.
 18,19,s01-X18a and s01-X18b,Warm-up,5,,Return both first marks with a private cue during mixed facts.
 1,7,Opening data retrieval papers,warm-up,5,,Use fresh pictured sets and pair one object with one mark.
-1,12,Opening comparison retrieval papers,Comparison,5,,Use fresh pictured sets and pair objects at a common start.
-1,15,Opening missing-start retrieval papers,Start,5,,Use a fresh action picture and locate the starting amount.
+1,12,Opening comparison retrieval papers,warm-up,1,,Use fresh pictured sets and pair objects at a common start.
+1,15,Opening missing-start retrieval papers,Teach,1,,Use a fresh action picture and locate the starting amount.
 17,19,F first roster original and feedback,Revision,2,,Save the initial accuracy and strategy separately.
 18,19,F second roster original and feedback,Revision,2,,Same prompts on a different roster; keep first replies.
 18,19,"G original graphs, tally, calculations and feedback",Revision,3,,Keep both original graphs and the marked changes with their tally.
@@ -349,3 +349,5 @@ from_day,to_day,what,where,minutes,error,note
 147,148,Days 144 to 147 response notes and open needs,Arithmetic,1,,Check original records before the day and transfer dated needs.
 145,148,Unit 8 fact inventory and hearing roster,Targeted,0,,Use prior records to choose unresolved facts.
 144,154,Day 144 within-100 calculation record,Practice,0,,Teacher reference. A missing original leaves change unknown.
+12,13,s01-P12-4,own,1,D,Return the partner bars inside the zero group; check that each bar starts at 0.
+13,14,s01-P13-2 and s01-P13-6,own,1,F,Return the marked pages inside the unknown group; move any square to the extra only.

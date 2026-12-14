@@ -784,3 +784,42 @@ s01-P11-8,15,9+6,15,G,"Leaves the corn out, so the bars do not make the whole."
 s01-P11-9,12,9+3,12,E,Adds the two bars instead of matching them.
 s01-P11-10,18,9+6+3,18,x,Gives the whole instead of the part that is not beans.
 s01-P11-11,9,6+3,9,E,Adds the two bars instead of matching them.
+s01-P12-5,16,9+7,16,E,Joins the two bars instead of matching them.
+s01-P12-6,7,4+3,7,E,Joins the two bars instead of matching them.
+s01-P12-7,13,9+4,13,E,Joins the two bars instead of matching them.
+s01-P12-7,6,9-(4-1),6,D,Reads the hearts bar from tick 1 as 3 cells.
+s01-P12-8,9 + 4 = 13,9+4,13,E,Writes a total for a comparison.
+s01-P12-9,10,7+3,10,E,Joins the two bars instead of matching them.
+s01-P12-10,11,7+4,11,E,Joins the two bars instead of matching them.
+s01-P12-11,12,9+3,12,E,Joins the two bars instead of matching them.
+s01-P12-12,9 + 3 = 12,9+3,12,E,Writes a total for a comparison.
+s01-P13-2,Square on the whole pens tape.,,,F,Puts the unknown on an amount that is already given.
+s01-P13-3,13,8+5,13,E,Joins both tapes.
+s01-P13-4,19,13+6,19,E,Joins both tapes.
+s01-P13-5,6 + 13 = □,6+13,19,E,Adds both whole lengths to find the extra.
+s01-P13-6,Square on the whole long tape.,,,F,Puts the unknown on an amount that is already given.
+s01-P13-7,18,11+7,18,E,Joins both tapes.
+s01-P13-8,"Boats tape begun one cell late, 3 long.",,,D,"Starts the tape at 1, so it holds one unit too few."
+s01-P13-9,14,10+4,14,E,Joins both tapes.
+s01-P14-4,3,6-3,3,K,Makes Dee the larger owner.
+s01-P14-5,17,10+7,17,E,Joins both tapes.
+s01-P14-6,17,13+4,17,H,"Adds because of the word more, though Fen is the larger."
+s01-P14-7,4,6-2,4,H,"Subtracts because of the word fewer, though Rue is the larger."
+s01-P14-8,20,15+5,20,K,Makes Rue the larger owner.
+s01-P14-9,24,18+6,24,H,"Adds because of the word more, though Dee is the larger."
+s01-P14-10,24,15+9,24,E,Joins both tapes.
+s01-P14-11,5,8-3,5,H,"Subtracts because of the word fewer, though Fen is the larger."
+s01-P15-5,13,10+3,13,F,Adds the givens without locating the start.
+s01-P15-6,4,8-4,4,F,Subtracts the givens without locating the start.
+s01-P15-7,16,11+5,16,F,Adds the givens without locating the start.
+s01-P15-8,6,9-3,6,F,Subtracts the givens without locating the start.
+s01-P15-9,5,9-4,5,K,Makes Oli the larger owner.
+s01-P15-10,19,14+5,19,K,Makes Oli the larger owner.
+s01-P16-5,Not true,,,x,Any other wrong judgment; ask the child to draw both strips.
+s01-P16-6,True,,,K,"Attaches the extra 7 to Eve, the smaller owner."
+s01-P16-7,Hal,,,K,Names the smaller owner as larger.
+s01-P16-8,Not true,,,x,Any other wrong judgment; ask the child to draw both strips.
+s01-P16-9,True,,,K,"Attaches the extra 6 to Kip, the smaller owner."
+s01-P16-10,Extra marked on Mia’s strip.,,,K,Attaches the extra to the smaller owner.
+s01-P16-11,Lou has 3 fewer than Mia.,,,K,Swaps the owners when the word changes.
+s01-P16-12,35,15+20,35,E,Joins both amounts.

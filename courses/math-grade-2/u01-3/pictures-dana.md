@@ -31,5 +31,3 @@ Which pair can rejoin to make 12?
 ○ 8 and 4
 
 ○ 8 and 3
-
-Invented for practice.
