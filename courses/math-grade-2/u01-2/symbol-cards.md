@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Cut large paper symbols or draw the same-sized mark in each place. Use one mark for each object. Keep the sample outside the data.
 ---
-# Equal symbol cards
+# Diamond cards
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 

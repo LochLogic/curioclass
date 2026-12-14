@@ -33,5 +33,3 @@ My total question __________________
 My missing-part question __________________
 
 My difference question __________________
-
-Invented for practice.
