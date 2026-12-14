@@ -2829,3 +2829,23 @@ and HANDOFF.md.
   register before Codex, default handbacks.csv rows after), and Codex DATA jobs run gpt-6.3-astra at low effort
   (codex_lane.py DATA_EFFORT, CURIO_DATA_EFFORT overrides). The rest of the pool before Dec 18 may be used however is
   best; the non-core day hold stays.
+
+## 2026-12-14: The lesson day shape (Lemay, decision card in thread "Redesign the lesson day shape")
+
+A grade 2 teacher reviewed the math grade 2 unit 1 drafts (2026-12-13): our days are mostly partner work, with no
+whole-class "we do" and no solo practice; "independent practice is huge". Proposal and evidence:
+https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX. Lemay approved it as recommended:
+
+- **The shape** (docs/courses/LESSON-DAY.md, "The day shape"): Warm-up, Teach, Together (every child answers on a
+  whiteboard), On your own (at least 25 percent of the day, 20 in K and grade 1, with a small group picked from the
+  last exit), Partners, Exit ticket. Minutes are shares of the course's day. Alone before partners by default.
+- **Sorted by evidence:** gradual release and all-student response are defaults (Rosenshine 2012); cheap
+  whiteboards and daily-exit groups are defaults, the groups never fixed sets; her exact minutes became ranges; a
+  simpler record sheet and an SS and ELA pairing for K to 5 are options for later; "exits over the unit test" is a
+  note (both stay).
+- **Rollout:** scripts/dayshape.py checks it, report-only everywhere (`dayshape.BINDING` empty). Math binds from
+  grade 1 once grade 1's first unit passes in the shape; other subjects on Lemay's word, subject by subject. Math
+  kindergarten (green on the old shape) is re-timed later in one pass. Grade 1 math day writing waits for its
+  section plans to be re-timed. The kit carries the rule before the Codex pool reopens (2026-12-18).
+- The first report (2026-12-14): of 1,614 written teaching days and 3,746 planned ones, almost all lack guided
+  all-student practice or enough solo time by their wording, so this is a rewrite of parts, not a rename.

@@ -26,6 +26,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dayshape  # noqa: E402
 import unit_skeleton as u   # noqa: E402
 from plan import MATERIAL_SCORE_CHECKS, material_score_days  # noqa: E402
 
@@ -452,6 +453,13 @@ def build(course, day):
             tot, '' if ok else ', NOT the frame\'s %s: fix the section plan' % lo))
         for n, name in mine:
             w('   - `#### %s min. %s`' % (n, name.strip()))
+        if r['kind'] in dayshape.TEACHING_KINDS:
+            rng = dayshape.share(int(hi or lo or 60), dayshape.band_of(frame_meta(course).get('grade', '')))
+            w('   - The day shape (LESSON-DAY.md): Warm-up %d to %d; Teach and Together %d to %d, every child answering on '
+              'a whiteboard; On your own at least %d, with the small group from yesterday\'s exits; Partners %d to %d; '
+              'Exit ticket.%s' % (rng['warm'] + rng['teach+together'] + (rng['own'][0],) + rng['partners'] + (
+                  '' if not dayshape.check([(int(n), nm, '') for n, nm in mine], int(hi or lo or 60), r['kind'])
+                  else ' The section plan is not in this shape yet: list it for the lead, never re-time a day alone.',)))
         blk = section_block(course, r, day)
         taught = section_lines(blk, r'hook|teaching first|worked example|model')
         if section_lines(blk, r'exit') and taught:

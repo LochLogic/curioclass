@@ -451,6 +451,11 @@ def check_day(d, items, days):
         got = [b[0] for b in d['blocks']]
         if got != want:
             f.append('%s: the parts run %s min; days.csv check_min says %s' % (lab, got, want))
+    import dayshape   # the day shape (LESSON-DAY.md, "The day shape"); fails only in a course in dayshape.BINDING
+    if h.get('course') in dayshape.BINDING:
+        meta = dayshape.frames().get(h['course'], {})
+        f += ['%s: shape: %s' % (lab, x) for x in dayshape.check(d['blocks'], hi, row.get('kind', ''),
+                                                                 dayshape.band_of(meta.get('grade', '')))]
     f += branch_notes(d, lab)
     # Tomorrow: the next day by number, in any section folder of the course, must carry the hand-off ("day N" in it)
     nxt = int(h.get('day', 0) or 0) + 1

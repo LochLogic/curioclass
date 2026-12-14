@@ -29,6 +29,13 @@ One file per section, docs/courses/{course}/u{uu}-{n}.md, in the fields of the b
 - **Kindergarten first.** Children do not read yet. Evidence is spoken, drawn, pointed to, sorted or acted out and
   seen by the teacher; an "exit question" is asked aloud with picture cards, and its wrong answers are what a
   five-year-old actually says. Days are 20 to 30 minutes; the `- **N min. Part.**` lines must add up inside that.
+- **The day shape** (docs/courses/LESSON-DAY.md, "The day shape"; Lemay, 2026-12-14). Plan every teaching day
+  (Understanding, Fluency, Application) in the slots `Warm-up`, `Teach`, `Together`, `On your own`, `Partners`,
+  `Exit ticket`, with the minutes `python -X utf8 scripts/dayshape.py ranges <day minutes>` prints (add
+  `--band k2` for kindergarten and grade 1). `Together` names the all-student response (whiteboards up after each
+  problem); `On your own` names the student page work every child does alone and the small group the teacher
+  pulls from yesterday's exits. Check and Respond days keep their own shape. Use the cheapest material that does
+  the job and give its cost.
 - **Read-alouds are ours.** The unit plan names original picture read-alouds and picture sequences (field 10).
   Name them as it does; never name, quote or depend on a copyrighted picture book. A public-domain folktale may be
   named with its source.
@@ -40,7 +47,8 @@ One file per section, docs/courses/{course}/u{uu}-{n}.md, in the fields of the b
 
 1. **A repair slot fits what is routed to it.** Every hand-back, retry and error repair sent to a day lands in a
    named part of that day (handbacks.csv `where` is a word of the part's name) whose minutes hold all of it. A
-   warm-up holds one repair of at most 5 minutes; more gets its own "Return and repair" part. When the receiving
+   warm-up holds one repair of at most 5 minutes; more goes to the small group during `On your own` (`where` = `own`),
+   and a "Return and repair" part is kept for Respond days. When the receiving
    day is in the next section, give that day the slot too. An error letter's `if_many` minutes fit the slot it
    names. `plan.py check` fails a planned day whose part cannot hold its hand-backs.
 2. **Shared equipment fits the minutes.** Count it: groups times minutes a turn must fit inside the part. One scale

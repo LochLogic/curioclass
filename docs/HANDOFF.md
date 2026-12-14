@@ -57,6 +57,10 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   piece and the levers to cut it (script the per-unit DATA job, smaller job packets): the post-session review,
   https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV. The next pool opens 2026-12-18; restarting the lanes needs
   Lemay's typed OK in the PC thread.
+- **The lesson day shape** (Lemay, 2026-12-14; LESSON-DAY.md, "The day shape"): Warm-up, Teach, Together with every
+  child answering on a whiteboard, On your own (at least a quarter of the day, small group from the last exit),
+  Partners, Exit ticket. scripts/dayshape.py reports it everywhere and binds nowhere yet; math binds from grade 1
+  once grade 1's first unit passes in it. Math K is re-timed later.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,

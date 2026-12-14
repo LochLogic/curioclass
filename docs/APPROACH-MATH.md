@@ -37,6 +37,13 @@ grades 2 to 5. A lesson may open with a "what do you notice" task of ten minutes
 attempt it and the goal is an idea. Explicit teaching has consistently positive effects for students with math
 difficulties (National Mathematics Advisory Panel, finding 27).
 
+**The shape of a day (Lemay, 2026-12-14).** Warm-up, teach, practise together with every child answering on a
+whiteboard, practise alone, partners, exit (docs/courses/LESSON-DAY.md, "The day shape"). A grade 2 teacher's review
+of our first drafts named the missing solo practice as the one change she would make. While the class works alone,
+the teacher takes a small group picked from yesterday's exits; the group changes as the exits change, so it is
+never a fixed lower set (EEF Toolkit, within-class attainment grouping: a small gain on average, and a risk to
+lower attainers when groups are fixed).
+
 **Concrete, then pictures, then symbols (principle 6).** New ideas start with objects or drawings and are tied,
 step by step, to the written form. Connecting concrete and abstract forms is rated moderate (Pashler et al.
 2007); for students who struggle, well-chosen concrete and drawn representations are rated strong (WWC 2021,
