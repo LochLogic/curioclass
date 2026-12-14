@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: The six familiar unit 3 day 66 facts, reprinted. Day 73 Partner rounds mix them with the marked tens strips; day 81 Mixed rounds mix them with the ten-more and ten-less deck. Answer first, check with sticks or pieces, retry a missed card at the end of the round. No clock.
+teacher_note: The six familiar unit 3 day 66 facts, reprinted. Day 73: the same facts sit on the student page for On your own; the pair's cut set runs the short Partners round. Day 81 Mixed rounds mix them with the ten-more and ten-less deck. Answer first, check with sticks or pieces, retry a missed card at the end of the round. No clock.
 ---
 # Day 66 fact cards, again
 

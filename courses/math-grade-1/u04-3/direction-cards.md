@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Fold the Check column behind each card. Day 80 Direction rounds use the first seven cards; day 81 Mixed rounds add the last two and the day 66 fact cards. Answer aloud first with pieces covered; the partner lifts the Check drawing; retry if missed. No clock. The day 79 model (96 and 15, ten less; children try ten more from 86 and from 2) is said aloud, not carded.
+teacher_note: Fold the Check column behind each card. Each child keeps one sheet uncut for On your own: on day 80 the first seven cards, the last two folded under; on day 81 all nine. Each pair also gets one deck cut apart for Partners; day 81 adds the last two and the day 66 fact cards. Answer first in your head, then unfold the Check drawing; retry if missed. No clock. The day 79 asks (96 and 15, ten less; ten more from 86 and from 2, and ten less from 22) are said aloud, not carded.
 ---
 # Ten more or ten less
 

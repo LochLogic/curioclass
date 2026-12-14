@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 82 Retrieval: 6 and 9, read aloud; children mark the numeral that shows more. Single-digit repair: children who missed match a new single-digit pair row to row (5 and 8); others match 4 and 7. Day 83 Retrieval reuses 5 and 8 if more than a third missed.
+teacher_note: Day 82 Warm-up: 6 and 9, read aloud; children mark the numeral that shows more. Day 82 On your own small group: children who missed match a new single-digit pair row to row (5 and 8), then 4 and 7. Day 83 Warm-up uses 3 and 7 on the board, the full five minutes if more than a third missed.
 ---
 # Comparing single digits
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut apart. Day 82 Practice: pairs line up sticks for each pair, tens first with a scrap flap over the ones, and say which is greater and why; words only, no signs. Day 83 Turn the sign: the teacher says a comparison such as twenty-three is less than thirty-two; pairs turn a paper sign between the two numbers to match, then read the card left to right. Day 84 Sign rounds: read each marked card, say true or false, turn a flipped sign, check with drawings, retry.
+teacher_note: Cut apart. Day 82: each child gets their own five day 82 picture pairs and a scrap flap; Together lines up pairs 1 and 2 tens to tens, On your own pairs 3 to 5, words only, no signs. Days 82 and 83 keep the cards. Day 83: each child gets the three paper signs; Together and On your own lay a sign to match a spoken comparison. Day 84 Partners: one set of the seven marked cards per pair for a short sign round. The day 83 pairs are spares for a room with no whiteboards.
 ---
 # Comparison cards
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Move the cubes or paper pieces onto the mat before drawing. Trace the units to tags. Leave the model covered during independent mental evidence.
+teacher_note: One mat per child, kept in the folder for days 74 to 78. Move the cubes or paper pieces onto the mat before drawing. Trace the units to tags.
 ---
 # Tens and ones mat
 

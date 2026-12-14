@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut two sets of digit cards and the two tags per pair. Day 74 Build and draw: the teacher calls 22, 44, 71 and 85; pairs build each on the tens and ones mat with a digit card above each column. Day 75 Move and retag: pairs build 32, change one piece, move the digit cards and say which digit changed and what it is worth; then the teacher builds 19 and 91 side by side with shared towers. Handwrite cards if there is no printer.
+teacher_note: Cut one set of digit cards and a tag per pair. Day 74 Teach and day 75 Teach: the teacher's digit cards sit over the mat's columns. Days 75 to 77 small group (error B): a digit card over each column of the child's mat before writing. Handwrite cards if there is no printer.
 ---
 # Digit cards and tags
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 89: pairs check each finished trade record, write the sign in the box and read the comparison aloud. Day 90 rounds: read the labeled drawing and its sign, check with drawings, fix a drawing or sign that does not match, retry. Day 92 partner rounds reuse these, unscored. Practice only; keep these apart from the private packet.
+teacher_note: Day 89, one sheet a child: each child alone checks each finished trade record, writes the sign in the box, then reads the comparison to a partner in Partners. Day 90 rounds, alone: read the labeled drawing and its sign, check with sticks, fix a drawing or sign that does not match, retry. Day 92 partner rounds reuse these, unscored. Practice only; keep these apart from the private packet.
 ---
 # Checked comparisons
 

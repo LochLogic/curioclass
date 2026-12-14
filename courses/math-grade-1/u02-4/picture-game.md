@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the four equation cards apart. Scene 1 retells the day 19 tab story: fourteen paper tabs, two more come, sixteen now. Scene 2 retells the day 20 clip story: nineteen paper clips, three leave, sixteen stay. Partners choose the picture showing what happened and put each equation card beside its scene: 14 + 2 = 16 with the arrival and 16 − 14 = 2 as the way to find it; 19 − 3 = 16 with the removal and 16 + 3 = 19 as the way to find it. Partners trace the moved group in both cards. Use handwritten cards or drawings if needed.
+teacher_note: Adult cuts the four equation cards apart. Scene 1 retells the day 19 tab story: fourteen paper tabs, two more come, sixteen now. Scene 2 retells the day 20 clip story: nineteen paper clips, three leave, sixteen stay. On day 35, in On your own, each child alone puts each equation card beside its scene: 14 + 2 = 16 with the arrival and 16 − 14 = 2 as the way to find it; 19 − 3 = 16 with the removal and 16 + 3 = 19 as the way to find it. The child traces the moved group in both cards; in Partners each explains one scene. Use handwritten cards or drawings if needed.
 ---
 # Match-a-picture game
 

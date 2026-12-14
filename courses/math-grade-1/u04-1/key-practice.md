@@ -11,7 +11,7 @@ Teacher only. Name this piece in Before class when using these cards and sheets.
 
 ## Section 4.1, days 69 to 73
 
-Hook: forty squares make four tens, 40. Collection bags: 32 is three tens and two ones, 44 is four tens and four ones, 54 is five tens and four ones. Retrieval: twelve is one ten and two further ones. Rin's groups: 3 + 3 + 8 = 14. Stamps: 2 + 4 + 9 = 15. Teen repair: a full frame and four is 14.
+Teach: forty squares make four tens, 40. Together boards: day 69, 3 tens 30, 5 tens 50, 2 tens 20; day 70, 14, 40, 15; day 71, 40, 30, 10; day 72, 30, 10, 0; day 73, 20, 14, 6, 10. Collection bags: 32 is three tens and two ones, 44 is four tens and four ones, 54 is five tens and four ones. Warm-up: twelve is one ten and two further ones. Rin's groups: 3 + 3 + 8 = 14. Stamps: 2 + 4 + 9 = 15. Day 70 small group: a full frame and four is 14.
 
 Whole tens match: 10 is one tower, ten; 20 two towers, twenty; 30 three, thirty; 40 four, forty; 50 five, fifty; each zero says no loose ones. 13 is one ten and three ones, 14 one ten and four, 15 one ten and five.
 

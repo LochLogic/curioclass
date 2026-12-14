@@ -19,7 +19,7 @@ A true equation has equal values on both sides. Reversing its sides preserves th
 
 A: read both orientations. B: build and check both sides. C: point to the moved group before locating the box. F: put the removed pieces back into the remainder. J: match two equal collections and label each with a numeral; an equation needs no plus or minus to be true.
 
-Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Synthesis and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
+Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Partners and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
 
 ## Supplies
 

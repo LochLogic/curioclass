@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 79: cut the chart into rows of ten; lay the rows one under the other. Model 22 to 32 to 42 by adding a stick and stepping one row down. Chart steps: pairs start at 12, 19 or 5, add one ten then another, fill the empty step and check with sticks. Put the chart away before In your head and before the exit ticket. Day 80 and day 81: the chart comes out only to check after an answer.
+teacher_note: Day 79: cut the chart into rows of ten; lay the rows one under the other. Teach 22 to 32 to 42 by adding a stick and stepping one row down. On your own: each child starts at 12, 19 or 5, adds one ten then another, fills the empty step on the student page and checks with sticks and the pair's chart. Cover the chart for the asks said in your head, Together and the exit ticket. Day 80 and day 81: the chart comes out only to check after an answer.
 ---
 # Paper hundred chart ending at ninety-nine
 

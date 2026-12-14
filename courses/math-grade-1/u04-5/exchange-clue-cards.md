@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 88 Trade and check: pairs trade ten loose ones for a ten and draw the result in the box, then say whether the label is right. Clue check: give one clue card and the finished drawing; pairs check the drawing against the clue. Day 90 and day 92 rounds reuse these cards, unscored.
+teacher_note: Day 88, one sheet a child: rows 1 and 2 in Together (each child trades on their own mat and answers on a whiteboard); rows 3 and 4 alone in On your own, trading ten loose ones for a ten, drawing the result in the box and saying whether the label is right; then each child checks the finished clue drawing against the clue, read aloud once. Day 90 and day 92 rounds reuse these cards, unscored.
 ---
 # Trade and check
 

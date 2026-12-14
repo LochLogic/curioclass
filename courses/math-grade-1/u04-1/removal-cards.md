@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 72 Practice: cut the equation and addition cards apart, but leave the sixth strip (five tens, one crossed out) and its cards 50 − 10 and 40 + 10 uncut: 40 with 50 belongs to the day 72 exit. Pairs match each marked strip to its equation and its related addition and lay them in the two boxes. Then compare 5 − 3 with 50 − 30 aloud. Day 73 Partner rounds reuse the five cut strips as bare decade cards, folded so only the strip shows. Day 80 Retrieval uses the day 72 model strip for 50 − 20 (five tens, two crossed out); if it is lost, draw it again.
+teacher_note: Day 72 On your own: one sheet a child. Cut off the sixth strip (five tens, one crossed out) and its cards 50 − 10 and 40 + 10 and put them away: 40 with 50 belongs to the day 72 exit. Cut the other ten cards apart; the five strips stay on the sheet. Each child alone lays each strip's equation and its related addition in the two boxes beside it, or writes them there. Day 73 On your own: each child checks the strip cards of the student page on their own sheet. Day 80 Retrieval uses the day 72 model strip for 50 − 20 (five tens, two crossed out); if it is lost, draw it again.
 ---
 # Marked tens
 

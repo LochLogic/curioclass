@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 69 Group and compare: pairs get one bag of 32, 44 or 54 paper squares (prepare these counts; never 43 or 70). Count by ones in the first box, then bundle tens and draw them in the second box, and say which count was easier to check. With no loose pieces, partners trace movable paper marks. Point to each mark once.
+teacher_note: Day 69 On your own: each child alone gets one bag of 32, 44 or 54 paper squares (thirty bags, ten of each count; never 43 or 70). Count by ones and write the count, then make towers of ten and draw the tens and loose ones in the By tens box. In Partners, say which count was easier to check. With no loose pieces, a child traces movable paper marks. Point to each mark once.
 ---
 # Counting collections
 
