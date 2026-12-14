@@ -606,9 +606,14 @@ def shape(course):
             r = eg[e]
             own = int(r['own_k1'] if k1 else r['own'] or 0)
             steps = ', '.join('|'.join(sorted(s)) + ('?' if o else '') for s, o in r['steps'])
-            line = '  %s%s: %s (%s): %s; I3 %s at least %d min (%d%%)' % (
-                (name + ', ') if name else '', kind, e, r['status'], steps, ' and '.join(sorted(r['own_set'])),
-                int(own * bmin / 100 + 0.5), own)
+            day = int(r['own_day'] or 0)
+            if day:  # a run engine: the day floor binds each day, the run floor the whole run
+                floor = 'I3 %s at least %d min a day (%d%%), %d%% across the run' % (
+                    ' and '.join(sorted(r['own_set'])), int(day * bmin / 100 + 0.5), day, own)
+            else:
+                floor = 'I3 %s at least %d min (%d%%)' % (' and '.join(sorted(r['own_set'])),
+                                                         int(own * bmin / 100 + 0.5), own)
+            line = '  %s%s: %s (%s): %s; %s' % ((name + ', ') if name else '', kind, e, r['status'], steps, floor)
             if e == 'explicit':
                 s = share(bmin, band_of(meta.get('grade', '')))
                 line += '; Warm-up %d to %d, Teach and Together %d to %d, Partners at most %d' % (
