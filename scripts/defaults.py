@@ -146,15 +146,45 @@ ELA_EXIT = ("**Exits ask a transfer on the day's text:** a reserved passage or a
             'ela-texts.csv. An item on an invented card has needs_text no (cold-read fix 2026-11-24).')
 
 
-def shape_line(day_min, grade):
-    """The day shape with this course's minutes (docs/courses/LESSON-DAY.md, "The day shape"; Lemay, 2026-12-14)."""
+SHOW_HINT = {   # the Show: word a writer reaches for first in each engine (docs/courses/ENGINES.md)
+    'explicit': 'boards', 'problem-first': 'jot, then boards', 'foundations': 'say together', 'text': 'jot',
+    'writing': 'jot', 'seminar': 'jot', 'investigation': 'jot', 'sources': 'mark the page', 'project': 'jot',
+    'code': 'jot', 'language': 'say together', 'people-skill': 'fingers', 'studio': 'try it on the signal',
+    'rehearsal': 'try it on the signal', 'movement': 'try it on the signal'}
+
+
+def shape_line(r):
+    """The course's day engines with its minutes (docs/courses/ENGINES.md; Lemay, 2026-12-14). r: its frames.csv row."""
     import dayshape
-    r = dayshape.share(day_min, dayshape.band_of(grade))
-    return ('**The day shape** (teaching days): Warm-up %d to %d min; Teach and Together %d to %d, every child answering '
-            'on a whiteboard (a sheet protector over card, and a dry-erase marker; on the paper path a sheet held up); '
-            'On your own at least %d, with the teacher\'s small group picked from the last exit; Partners %d to %d; '
-            'Exit ticket. Check and Respond days keep their own shape.'
-            % (r['warm'] + r['teach+together'] + (r['own'][0],) + r['partners']))
+    eg, k1 = dayshape.engines(), dayshape.band_of(r['grade']) == 'k2'
+    blocks = dayshape.blocks_of(r)
+    out = []
+    for name, bmin in blocks:
+        by = {}
+        for kind in ('Understanding', 'Fluency', 'Application'):
+            by.setdefault(dayshape.default_engine(r, kind, name), []).append(kind)
+        bits = []
+        for e, kinds in by.items():
+            row = eg[e]
+            own = int(row['own_k1'] if k1 else row['own'] or 0)
+            parts = ', '.join('/'.join(sorted(st)) + ('' if not o else ' (optional)') for st, o in row['steps'])
+            if e == 'explicit':
+                s_ = dayshape.share(bmin, dayshape.band_of(r['grade']))
+                parts = ('Warm-up %d to %d min; Teach and Together %d to %d, every student showing each answer '
+                         '(`Show: boards`: a sheet protector over card and a dry-erase marker; on the paper path a sheet '
+                         'held up); On your own at least %d, with the teacher\'s small group picked from the last exit; '
+                         'Partners at most %d; Exit ticket' % (s_['warm'] + s_['teach+together'] + (s_['own'][0], s_['partners'][1])))
+            else:
+                parts += '; %s at least %d min; `Show: %s` (or another word on the list)' % (
+                    ' and '.join(sorted(row['own_set'])), int(own * bmin / 100 + 0.5), SHOW_HINT.get(e, 'jot'))
+            bits.append('%s days `%s`%s: %s' % ((', '.join(kinds[:-1]) + ' and ' + kinds[-1]) if len(kinds) > 1 else kinds[0], e, '' if row['status'] == 'proven' else
+                                                 ' (provisional)', parts))
+        out.append(('%s block, %d min: ' % (name, bmin) if name else '') + '. '.join(bits))
+    return ('**The day shape** (docs/courses/ENGINES.md; `python -X utf8 scripts/dayshape.py shape --course %s` prints '
+            'it): ' % r['course']) + ' '.join(x + '.' for x in out) + (
+        ' Every part name starts with a role word; each block opens with a Warm-up, carries a `Show:` line before work '
+        'alone and ends with an Exit ticket. A section plan names another engine for a day only with a reason. Check '
+        'and Respond days keep their own shape.')
 
 
 def frames():
@@ -179,7 +209,7 @@ def text(r):
          % date.today().isoformat(),
          '',
          '- **The day.** %s (frames.csv); %s.' % (mins, cap),
-         '- ' + shape_line(hi, r['grade']),
+         '- ' + shape_line(r),
          '- **Student page:** at most %d words a student reads, everything printed included (ours, untested)%s' % (
              student, '.' if b == 'K2' else '; ' + BAND[b][0])]
     common = [ELA_EXIT if x.startswith('**Exits ask') and r['subject'] == 'ela' else x for x in COMMON]

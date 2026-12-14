@@ -2849,3 +2849,31 @@ https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX. Lemay approved it as recommen
   section plans to be re-timed. The kit carries the rule before the Codex pool reopens (2026-12-18).
 - The first report (2026-12-14): of 1,614 written teaching days and 3,746 planned ones, almost all lack guided
   all-student practice or enough solo time by their wording, so this is a rewrite of parts, not a rename.
+
+## 2026-12-14: The lesson day end state (Lemay, decision cards in thread "Refine day structure from research")
+
+A Gemini Deep Research report on lesson day shape, combining subjects and a K to 5 full-day layer was reviewed
+against the repository (https://claude.ai/artifact/F7fYBcw8oMmwSw1mRZVzog); Lemay liked its four recommendations and
+asked for a whole end state, front-loaded ("fill in the blanks instead of full iterations"). Plan:
+https://claude.ai/artifact/JunQ2EvzNfPqdxTnzX1C41. Lemay answered eleven cards, each as recommended:
+
+1. **Role words plus `Show:` lines** are the binding form in every subject (twelve role words; a closed list of
+   Show: words).
+2. **The engine table** (docs/courses/ENGINES.md, 17 engines) is the end state; each engine is provisional until one
+   proof section passes a cold read.
+3. **A missing every-student check (I2) or solo floor (I3)** is FIRM on plans and days written under the engines,
+   SOFT on those written before until their course's retrofit. Share ranges stay SOFT.
+4. **Section and day lanes start on 2026-12-18 only if this kit is merged**; otherwise the pool goes to unit plans,
+   data jobs and key reads.
+5. **The non-core day hold stays** until each subject's engine is proven, subject by subject.
+6. **Interleaving** (grade 3+ math, 1 or 2 earlier-unit items in On your own) is report-only first.
+7. **`problem-first`** is allowed in math 6 to 12, at most 1 in 4 Understanding days a unit, never the default.
+8. **Pairings** between subjects go in one shared file (data/plans/pairs.csv, to come), never in unit plans.
+9. **The K to 5 week view** gets three fixed presets and a per-course day pointer, built after day pages show.
+10. **Signed-off science K to 3 days are not renamed** now, unless the sample read finds real gaps there.
+11. **The grade 2 teacher** is asked, kindly, to look at an ELA two-block day and a science run once proofs exist.
+
+Then (same thread, 12:56 MST): "lock in a few hard gates where we do a full reassessment of this implementation".
+ENGINES.md, "Reassessment gates": R1 proofs, R2 each subject's first two lane units, R3 the sample read before any
+retrofit, R4 the teacher's review and one full grade; the work each names stops until Lemay says go.
+

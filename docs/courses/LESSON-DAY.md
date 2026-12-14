@@ -122,8 +122,8 @@ Fixed headings, so a script can find each part and a teacher always finds it in 
 1. **The header** (generated): day, section, kind of day, goal in student words, the parts of the standard, the tool
    and its mark, materials, what to print, version, credit.
 2. **Before class.** Set-up only: what to print, what to open, what to lay out. 80 words at most.
-3. **The day.** One part per block of time, headed with its minutes: `#### 15 min. Together`. A teaching day runs in
-   the five slots of "The day shape" below. The minutes
+3. **The day.** One part per block of time, headed with its minutes and a role word: `#### 15 min. Together`. A
+   teaching day runs in its engines ("The day shape" below; ENGINES.md). The minutes
    add up to the length of the day (60 in grade 4 math, DEFAULTS.md) and agree with `days.csv`. Each part says
    how students work (alone, pairs, groups, whole class), what the teacher does, what students do, what to watch
    for, and what to do if many get it wrong (from the error register). Wording is written out only where the
@@ -162,19 +162,23 @@ later day's to pick up. **A writing day's student page gives the revision note i
 
 Settled by Lemay, 2026-12-14, after a grade 2 teacher's review of math grade 2 unit 1 found our days mostly partner
 work, with no whole-class practice and no time alone (proposal and evidence:
-https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX). It is gradual release, "I do, we do, you do": guided practice
-with a check of every student, then independent practice, is among the best-supported parts of explicit teaching
+https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX), and extended the same day to every subject as **engines**
+(docs/courses/ENGINES.md, the rule for every subject; Lemay, 2026-12-14). A day is one or more blocks (ELA K to 5 runs
+two); each block runs one engine; every part name starts with one of twelve role words; and every block meets four
+invariants: it opens with a `Warm-up` (I1), every student shows an answer on a `Show:` line before work alone (I2),
+`On your own` meets the engine's floor (I3), and it ends with an `Exit ticket` that Tomorrow acts on (I4).
+`python -X utf8 scripts/dayshape.py shape --course <course>` prints a course's blocks, engines and minutes.
+
+The math day below is the engine `explicit`. It is gradual release, "I do, we do, you do": guided practice with a
+check of every student, then independent practice, is among the best-supported parts of explicit teaching
 (Rosenshine 2012, principles 4 to 6 and 9; the WWC 2021 math intervention guide). The minutes are shares of the
-course's day, so a 30-minute kindergarten day and a 50-minute high school day keep the same shape.
+block, so a 30-minute block and a 50-minute high school day keep the same shape.
 
-A **teaching day** (kind Understanding, Fluency or Application) runs in these slots, in this order, with parts
-named by the slot so the checks find them:
-
-| Part name | What happens | Share of the day | 60 min | 45 min | 30 min (K, 1) |
+| Part name | What happens | Share of the block | 60 min | 45 min | 30 min (a K or grade 1 course) |
 |---|---|---|---|---|---|
 | `Warm-up` | Mixed fluency and retrieval of earlier work. Holds one repair of 5 minutes at most | 8 to 17% | 5 to 10 | 4 to 8 | 3 to 5 |
-| `Teach`, then `Together` (I do, we do) | The teacher models in small steps; then the class works problems together and **every child answers each one** on a whiteboard (a sheet held up on the paper path), and the teacher checks before going on. `Teach` may be folded into `Together` | 25 to 35%, both together | 15 to 21 | 11 to 16 | 8 to 11 |
-| `On your own` (you do) | Every child works alone on the student page. The teacher circulates and **pulls the small group yesterday's exits flagged** for a short reteach | at least 25% (20% in K and grade 1) | 15 to 21 | 11 to 16 | 6 to 11 |
+| `Teach`, then `Together` (I do, we do) | The teacher models in small steps; then the class works problems together and **every child answers each one** (`Show: boards`: a whiteboard, or a sheet held up on the paper path), and the teacher checks before going on. `Teach` may be folded into `Together` | 25 to 35%, both together | 15 to 21 | 11 to 16 | 8 to 11 |
+| `On your own` (you do) | Every child works alone on the student page. The teacher circulates and **pulls the small group yesterday's exits flagged** for a short reteach. From grade 3 it ends with 1 or 2 items from earlier units (interleaving, reported) | at least 25% (20% in K and grade 1) | 15 to 21 | 11 to 16 | 6 to 11 |
 | `Partners` | Compare answers and explain one, or a short partner game on the same skill | 8 to 15% | 5 to 9 | 4 to 7 | 2 to 5 |
 | `Exit ticket` | As now | the rest | about 5 | about 5 | 3 to 5 |
 
@@ -184,17 +188,18 @@ named by the slot so the checks find them:
   "Return and repair" stays only on a Respond day; a hand-back's `where` names `warm-up` or `own`.
 - **Flexible groups, never fixed sets.** The small group is picked fresh each day from the last exit (Tomorrow
   names its sign) and changes as the exits change. Fixed attainment groups are what APPROACH-MATH warns against.
-- **Whiteboards.** Every child has one: a sheet protector over card or paper, and a dry-erase marker (or a scrap
-  of paper held up). DEFAULTS.md lists them under materials.
-- **Other day kinds keep their own shape** (Check, Respond, and a subject's investigation, project or discussion
-  days as its section plans mark them), but still give every child some work done alone.
-- **Subjects.** The slots hold in every subject; what fills them differs (a read-aloud and a shared reading in
-  `Teach` and `Together` in ELA; a notebook entry in `On your own` in science). The check is report-only in every
-  course until it binds: math from grade 1 once grade 1's first unit passes in this shape, each other subject on
-  Lemay's word. Math kindergarten (green on the old shape) is re-timed later, in one pass.
-- **Checks.** `scripts/dayshape.py report` lists the teaching days and section plan days off the shape, and how
-  many lack guided or solo practice by their wording. `dayshape.BINDING` names the courses where unitplan.py and
-  lesson.py fail a day off the shape; the day skeleton prints the day's slot ranges.
+- **Whiteboards.** Every child in a course whose engines show on boards has one: a sheet protector over card or
+  paper, and a dry-erase marker (or a scrap of paper held up). DEFAULTS.md lists them under materials.
+- **Other subjects** run their own engines (ENGINES.md): `text` and `foundations` in ELA, `investigation` runs in
+  science, `sources` in social studies, `studio`, `rehearsal` and `movement` in the arts and PE, and the rest. Check
+  and Respond days keep their own shape. Math `problem-first` days (grades 6 to 12, at most 1 in 4 Understanding
+  days) are the one named exception to teaching first.
+- **Checks.** `scripts/dayshape.py report` lists teaching days and section plan days off their engine, per block;
+  `--triage` proposes a retrofit class for days written before the engines (ENGINES.md). A course in
+  `dayshape.BINDING` fails a finding of a `proven` engine in unitplan.py and lesson.py; everything else reports. Math
+  binds from grade 1 once grade 1's first unit passes; other courses as their section plans are written under the
+  engines, after the reassessment gates in ENGINES.md. Math kindergarten (green on the old shape) is re-timed later,
+  in one pass.
 
 ## The student page
 
@@ -398,6 +403,9 @@ on every row and in the generator.
 
 The shared shape (one file a day, fixed headings, minutes tied to the plan, a paper path, questions as rows, no
 slides) holds everywhere. Known now to differ:
+
+- **How the day runs** differs by engine (docs/courses/ENGINES.md): blocks, role words and the four invariants hold
+  everywhere; the order and floors are the engine's.
 
 - **Judged items.** Facts in data holds everywhere, but an item judged by a person carries look-fors and two
   sample answers instead of a computed key, and a note telling a language gap from a content gap.

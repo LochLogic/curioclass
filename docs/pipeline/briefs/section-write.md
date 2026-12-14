@@ -29,13 +29,13 @@ One file per section, docs/courses/{course}/u{uu}-{n}.md, in the fields of the b
 - **Kindergarten first.** Children do not read yet. Evidence is spoken, drawn, pointed to, sorted or acted out and
   seen by the teacher; an "exit question" is asked aloud with picture cards, and its wrong answers are what a
   five-year-old actually says. Days are 20 to 30 minutes; the `- **N min. Part.**` lines must add up inside that.
-- **The day shape** (docs/courses/LESSON-DAY.md, "The day shape"; Lemay, 2026-12-14). Plan every teaching day
-  (Understanding, Fluency, Application) in the slots `Warm-up`, `Teach`, `Together`, `On your own`, `Partners`,
-  `Exit ticket`, with the minutes `python -X utf8 scripts/dayshape.py ranges <day minutes>` prints (add
-  `--band k2` for kindergarten and grade 1). `Together` names the all-student response (whiteboards up after each
-  problem); `On your own` names the student page work every child does alone and the small group the teacher
-  pulls from yesterday's exits. Check and Respond days keep their own shape. Use the cheapest material that does
-  the job and give its cost.
+- **The day's engines** (docs/courses/ENGINES.md; Lemay, 2026-12-14). `python -X utf8 scripts/dayshape.py shape
+  --course <course>` prints the course's blocks, the engine each day kind runs and its minutes. Every part line
+  starts with a role word; each block opens with a `Warm-up`, carries a `Show:` line from the closed list in the part
+  the engine names (with what the teacher does with what students show), gives `On your own` at least its floor with
+  the small group the teacher pulls from yesterday's exits, and ends with an `Exit ticket`. Name another engine only
+  with a reason (`Engine:` under the kind line); runs take `Run:` and `Phase:` lines. Check and Respond days keep
+  their own shape. Use the cheapest material that does the job and give its cost.
 - **Read-alouds are ours.** The unit plan names original picture read-alouds and picture sequences (field 10).
   Name them as it does; never name, quote or depend on a copyrighted picture book. A public-domain folktale may be
   named with its source.
