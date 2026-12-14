@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-1
 unit: 3.2
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 # Missing starts, routines and one ten
@@ -21,8 +21,8 @@ K: adds both numbers when the start is missing (□ + 2 = 9 answered 11). A: cou
 
 ## Running the days
 
-As section 3.1: partner rounds with a pieces check, Synthesis rosters, private Practice return. Every story is invented for practice, has one actor and is said to be invented. E45 is supported and unscored: record any help.
+Each day runs Warm-up, Teach, Together, On your own, Partners and Exit ticket. The warm-up returns the last exit privately and holds one repair; in Together every child answers on a whiteboard; On your own is alone on the student page while you pull a small group picked from the last exit; Partners compare and explain while you hear the rotating six. Every story is invented for practice, has one actor and is said to be invented. E45 is supported and unscored: record any help.
 
 ## Supplies
 
-Flap card and two-panel story mat, Missing-start story cards, Flag story retrieval, Make-ten and teen retrieval, double ten-frame, foldable ten-mark strips, Ten build record, Teen equation cards, adult-filled bags of 13, 15, 17 or 18 pieces, cube towers at the table under an adult's eye (folded strips replace them). A room with nothing: frames drawn on paper, a strip of paper with ten drawn marks, pencil dots.
+Whiteboards and dry-erase markers, one a child; Flap card and two-panel story mat, Missing-start story cards, Flag story retrieval, Make-ten and teen retrieval, double ten-frame, foldable ten-mark strips, Ten build record, Teen equation cards, adult-filled bags of 12 or 14 pieces (one each of 15 and 18 for the class), cube towers at the table under an adult's eye (folded strips replace them). A room with nothing: frames drawn on paper, a strip of paper with ten drawn marks, pencil dots.

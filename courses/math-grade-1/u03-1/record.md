@@ -6,7 +6,7 @@ version: draft 2, not ready, not yet taught
 credit: ours
 stretch: 3
 rows: 30
-teacher_note: Teacher only. Write names once at the start of the unit. Heard: the day the child spoke in Synthesis or Close. Mental observations and component marks go on the Mental facts record and below.
+teacher_note: Teacher only. Write names once at the start of the unit. Heard: the day the child spoke in Partners (Synthesis or Close on older days). Mental observations and component marks go on the Mental facts record and below.
 ---
 # Unit 3 record
 

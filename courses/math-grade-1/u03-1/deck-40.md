@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 40: sort by pattern and tally the facts that came quickly.
+teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 40: the teacher's deck shows the Together cards, with 3 + 7 out until after the exit; children answer, mark the pattern and tally fast facts on the student page.
 ---
 # Day 40 fact deck
 

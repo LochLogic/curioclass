@@ -2,9 +2,9 @@
 piece: blank
 course: math-grade-1
 unit: 3.3
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 53 Teen rounds: answer, check with the strip and pieces, retry.
+teacher_note: Adult cuts the cards apart. Day 53 Together: the teacher says a card and every child answers on a whiteboard. On your own: the deck lies face up between two children and each works through it alone: answer, check with the strip and pieces, retry. No clock and no score. Hand-copied cards are equal.
 ---
 # Day 53 teen deck
 

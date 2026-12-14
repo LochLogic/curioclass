@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.6
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards and the three headings apart. Day 64 Sort the cards: sort under a heading, then solve each. Two cards may fit two places.
+teacher_note: Adult cuts the cards and the three headings apart. One set per class. Day 64: headings on the board; 8 − 4 and 13 − 11 held up in Together; the other four are on the student page, where each child circles a way. Two cards may fit two places.
 ---
 # Difference sort cards
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.6
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Days 66 and 67: partner rounds, then alone on paper while M3 runs. Day 68 Familiar puzzles reuse these and the day 60 deck.
+teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 66: shown once in Teach, four cards on whiteboards in Together, the deck again alone after the student page while M3 runs; day 67: pairs check a page card with it. Day 68 Familiar puzzles reuse these and the day 60 deck.
 ---
 # Day 66 mixed cards
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.6
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Pairs act each with the mat and cover, write the equation and fill the box.
+teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Day 65: the model in Teach, stories 1 and 2 in Together on whiteboards, stories 3 and 4 alone on the student page; each child acts with the mat and cover, writes the equation and fills the box.
 ---
 # Related story cards
 

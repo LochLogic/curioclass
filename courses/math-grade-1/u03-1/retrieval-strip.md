@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Day 40 Retrieval (R40). Read each ask alone. Returned on day 42 with fresh numbers.
+teacher_note: Day 40 warm-up (R40). Read each ask alone. Returned on day 42, in the small group during On your own, with fresh numbers.
 ---
 # Fact and split retrieval strip
 

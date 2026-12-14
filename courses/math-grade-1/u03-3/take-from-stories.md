@@ -2,9 +2,9 @@
 piece: blank
 course: math-grade-1
 unit: 3.3
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Model first, then Story acting. Put the take away label by the leaving group.
+teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Models 1 and 2 in Teach, Stories 1 and 2 in Together, Stories 3 and 4 in On your own. Put the take away label by the leaving group.
 ---
 # Take-from story cards
 

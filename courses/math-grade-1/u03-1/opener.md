@@ -21,8 +21,8 @@ A: counts the held group as the first new step (3 + 6 said "six, seven, eight").
 
 ## Running the days
 
-Partner rounds: one child turns a card and answers, the partner checks with counters, then they trade; no clock, no score. Synthesis hears six children a day at 45 seconds each, rotating through the roster; everyone else marks the Synthesis response card. Practice return hands each child the marked slip privately: two minutes to look, three for a fresh retry. More than ten of thirty with one letter: the whole class sees that repair; otherwise a small group at the side table.
+Each day runs Warm-up, Teach, Together, On your own, Partners and Exit ticket. In Together every child answers each card on a whiteboard (a scrap sheet held up on the paper path) and you scan all thirty before going on. On your own, every child works alone on the student page while you pull a small group picked from the last exit. Partners compare and explain, with no clock and no score; then you hear six children a day at 45 seconds each, rotating through the roster, while everyone else marks the Synthesis response card. The warm-up hands each child the marked slip privately: two minutes to look, three for a fresh retry. More than ten of thirty with one letter: the whole class sees that repair; otherwise a small group.
 
 ## Supplies
 
-Personal ten-frame and cover card, paper counters, the day 40, 41, 43 and 44 decks, the Fact and split retrieval strip, the Held-start retrieval card, the Two-build record, the folded-paper puppet, pencils. Adults cut every piece larger than a small-parts tube; pieces stay on trays. A room with nothing: frames drawn on paper, pencil dots, handwritten cards.
+Personal ten-frame and cover card, paper counters, a whiteboard and dry-erase marker for each child, the day 40, 41, 43 and 44 decks, the Fact and split retrieval strip, the Held-start retrieval card, the Two-build record, the folded-paper puppet, pencils. Adults cut every piece larger than a small-parts tube; pieces stay on trays. A room with nothing: frames drawn on paper, pencil dots, handwritten cards.

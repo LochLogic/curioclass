@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Children not heard in Synthesis draw or mark their answer here; it returns privately with the next Practice return.
+teacher_note: Children not heard in Partners draw or mark their answer here; it returns privately with the next exit hand-back.
 ---
 # Synthesis response card
 

@@ -2,9 +2,9 @@
 piece: blank
 course: math-grade-1
 unit: 3.5
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Day 59 Number pattern row. Solve the first three together, all 19; then predict the last before checking. Ask: "What happens to the first two numbers?"
+teacher_note: Day 59 Together. Every child writes each total on a whiteboard, boards up after each, all 19; then predict the last before checking. Ask: "What happens to the first two numbers?"
 ---
 # Number pattern row
 

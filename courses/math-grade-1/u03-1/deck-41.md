@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 41: each card both ways; the partner covers the larger group and the child counts on.
+teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 41: the teacher's deck shows the Together cards; in Partners, on 2 + 9 and 3 + 9, one covers the larger group and the other counts on.
 ---
 # Day 41 fact deck
 

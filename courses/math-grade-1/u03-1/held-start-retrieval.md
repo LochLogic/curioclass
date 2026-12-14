@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Day 41 Retrieval (R41). Show five dots, then cover them with the card. Add one dot, read R41a; add a second dot, read R41b; R41c is heard at the side table.
+teacher_note: Day 41 warm-up (R41). Show five dots, then cover them with the card. Add one dot, read R41a; add a second dot, read R41b; R41c is heard at the side table.
 ---
 # Held-start retrieval card
 

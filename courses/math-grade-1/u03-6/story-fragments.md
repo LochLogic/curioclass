@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.6
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the strips and equations apart. Day 67 Story fragments: the teacher reads each strip aloud; pairs match strips to equations, then solve one. Every strip is invented for practice.
+teacher_note: Adult cuts the strips and equations apart. One set per class. Day 67 Together: the teacher reads each strip aloud with the equations on the board; every child writes the matching equation on a whiteboard. Every strip is invented for practice.
 ---
 # Story fragment strips
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 43: say the known fact on the left, predict the card beside it, check with one counter.
+teacher_note: Adult cuts the cards apart. Partner rounds: one turns a card and answers, the partner checks with counters, then they trade; no clock and no score. Hand-copied cards are equal. Day 43: the teacher shows 9 + 1 and 9 + 2 in Teach: say the known fact on the left, predict the card beside it, check with one counter.
 ---
 # Near-ten round cards
 
