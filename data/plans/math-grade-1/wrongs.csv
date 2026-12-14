@@ -999,3 +999,32 @@ s05-P107-w1,9,6+3,9,x,Counts on and starts the count at 6.
 s05-P107-w2,False,,,x,"Expects the same numbers on both sides, not the same amount."
 s05-P107r,56,47+19-10,56,A,Drops the new ten.
 s05-P107r,76,47+19+10,76,B,Keeps the ten ones beside the new strip.
+s01-T7a,"2, 4, 1 with one cloth square left out",,,E,One object not counted.
+s01-T7a,"2, 6, 1 with one cloth square counted twice",,,x,"A repeat inside one pile; describe it, it is not error D."
+s01-T7b,"6 and 3, one object in both piles",,,D,One object placed in two groups.
+s01-T7b,"5 and 2, the strip left out",,,E,One object left out.
+s01-T7c,"2, 5, 1 with the new spoon left out",,,E,The added object is not counted.
+s01-T9,"2, 3, 1 with one blue slip unmarked",,,E,A slip left out.
+s01-T9,"8 marks, one slip marked in two columns",,,D,One response recorded in two categories.
+s01-P12-hats-more-2,"4, the rain hat count, with no dots",4,4,F,Larger count used as the difference.
+s01-P12-hats-more-2,4 after 2 dots,,,B,Reports the stopping word.
+s01-P12-hats-more-3,"8, the sun hat count, with no dots",8,8,F,Larger count used as the difference.
+s01-P12-hats-more-3,8 after 6 dots,,,B,Reports the stopping word.
+s01-P12-blocks-more-2,"5, the bead count, with no dots",5,5,F,Larger count used as the difference.
+s01-P12-blocks-more-2,5 after 4 dots,,,B,Reports the stopping word.
+s01-P12-blocks-more-3,"9, the block count, with no dots",9,9,F,Larger count used as the difference.
+s01-P12-blocks-more-3,9 after 8 dots,,,B,Reports the stopping word.
+s01-P13-tog-1,"9, every pet counted",5+3+1,9,x,"Answers the total, not the named group."
+s01-P13-tog-1,"3, the groups counted",3,3,H,Counts the three groups.
+s01-P13-tog-2,"5, the rabbit count, with no links",5,5,F,Larger count used as the difference.
+s01-P13-tog-2,"5 after four dots, two to five",,,B,Reports the stopping word.
+s01-P13-tog-3,"5, the rabbit count",5,5,F,Larger count used as the difference.
+s01-P13-tog-3,"3, the hamster count",3,3,x,"Names a group count, not the difference."
+s01-P13-tog-4,A question mark by one label only,,,x,"Asks how many in one group, not altogether."
+s01-P12-hats-more-3,7 with two given a dot,8-2+1,7,A,Counts the start as a step.
+s01-P15-t-red,"3 marks, one slip with no mark",4-1,3,E,Leaves a slip out.
+s01-P15-t-red,"5 marks, a blue slip also marked under red",4+1,5,D,Puts one slip in two groups.
+s01-P15-t-blue,"1 mark, one slip with no mark",2-1,1,E,Leaves a slip out.
+s01-P15-t-blue,"3 marks, a yellow slip also marked under blue",2+1,3,D,Puts one slip in two groups.
+s01-P15-t-yellow,"2 marks, one slip with no mark",3-1,2,E,Leaves a slip out.
+s01-P15-t-yellow,"4 marks, a red slip also marked under yellow",3+1,4,D,Puts one slip in two groups.

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 11 puppies/kitten/frog display only. Read each claim aloud. Partners place cards in two piles, then repair false cards orally. No paired-choice exit rehearsal. Teacher-only answers are in key-practice.md.
+teacher_note: Day 11 puppies/kitten/frog display only. One cut set for the teacher. In Together read the first three claims aloud; every child shows a check or a cross on a whiteboard. Each child judges the last two in the table on the student page. No paired-choice exit rehearsal. Teacher-only answers are in key-practice.md.
 ---
 # Invented for practice
 
