@@ -2164,7 +2164,9 @@ def piece_titles(text, folder):
     read as jargon to a teacher (grade 2 teacher review, 2026-12-14). A path with folders (Leans on) is left alone."""
     def sub(m):
         f = folder / (m[1] + '.md')
-        if not f.is_file():
+        if not f.is_file():   # a piece of another section of the course ("record.md from section 1.1")
+            f = next(iter(sorted(folder.parent.glob('*/%s.md' % m[1]))), f)
+        if not f.is_file() or re.fullmatch(r'd\d{3}', m[1]):
             return m[0]
         t = re.search(r'^# (.+)$', f.read_text(encoding='utf-8'), re.M)
         return '*%s*' % t[1].strip() if t else m[0]
