@@ -23,7 +23,7 @@ Day 66 fact cards: 9 + 5 = 14, 3 + 8 = 11, 12 − 6 = 6, 11 − 2 = 9, 14 − 9 
 
 ## Section 4.2, days 74 to 78
 
-Called numbers: 22 is two tens and two ones, 44 four tens and four ones, 71 seven tens and one one, 85 eight tens and five ones. Model: 25 is two tens and five ones; two ones away leaves 23. On 22, one more single makes 23 (the right digit changes); one more stick makes 32 (the left digit changes). From 32: one more single 33, one fewer single 31, one more stick 42, one fewer stick 22. The 9 in 91 is ninety; the 9 in 19 is nine. The left 4 in 44 is worth forty.
+Called numbers: 22 is two tens and two ones, 44 four tens and four ones, 71 seven tens and one one, 85 eight tens and five ones. Model: 25 is two tens and five ones; two ones away leaves 23. On 22, one more single makes 23 (the right digit changes); one more stick makes 32 (the left digit changes). Move and retag from 32: one stick leaves, 22; one single joins, 23; one single leaves, 22; one stick joins, 32. The 9 in 91 is ninety; the 9 in 19 is nine. The left 4 in 44 is worth forty.
 
 Read the records: every printed total is right (22, 71, 85, 19). The two drawings of 71 show the same amount. Model: 44 is 40 + 4.
 

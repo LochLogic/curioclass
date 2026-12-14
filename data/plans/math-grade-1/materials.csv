@@ -135,7 +135,7 @@ Flag story retrieval,45,45 46,unit 3 paper folder,student,courses/math-grade-1/u
 Flap card and two-panel story mat,45,45 46 65 66,unit 3 paper folder,student,courses/math-grade-1/u03-2/cover-flap.md.,no
 Missing-start story cards,45,45 46,unit 3 teacher folder,room,courses/math-grade-1/u03-2/story-cards-45.md.,no
 Make-ten and teen retrieval,47,47 48,unit 3 paper folder,student,courses/math-grade-1/u03-2/teen-retrieval.md.,no
-Double ten-frame,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67,unit 3 paper folder,student,courses/math-grade-1/u03-2/double-ten-frame.md.,no
+Double ten-frame,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 94 95,unit 3 paper folder,student,courses/math-grade-1/u03-2/double-ten-frame.md.,no
 Foldable ten-mark strips,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67,unit 3 paper folder,student,courses/math-grade-1/u03-2/foldable-ten-strip.md.,no
 Ten build record,47,47 48,unit 3 paper folder,student,courses/math-grade-1/u03-2/ten-build-record.md.,no
 Teen equation cards,49,49,deck envelope,pair,courses/math-grade-1/u03-2/teen-equation-cards.md.,no
@@ -213,7 +213,7 @@ Paper and pencils,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59
 Exit 69,69,69,Unit 4 print folder,student,courses/math-grade-1/u04-1/exit-69.md Paper master; large marks and teacher read-aloud.,no
 Teacher key for the section exits (1),69,69 70 71 72 73,Unit 4 teacher folder,room,courses/math-grade-1/u04-1/key-exits.md For the teacher only.,no
 Tens and ones,69,69,Unit 4 print folder,student,courses/math-grade-1/u04-1/family.md Paper master; large marks and teacher read-aloud.,no
-Unit 4 record,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 95,Unit 4 teacher folder,room,courses/math-grade-1/u04-1/record.md For the teacher only.,no
+Unit 4 record,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 95,Unit 4 teacher folder,room,courses/math-grade-1/u04-1/record.md For the teacher only.,no
 Counting collections,69,69,Unit 4 print folder,student,courses/math-grade-1/u04-1/collection-record.md Paper master; large marks and teacher read-aloud.,no
 Ten and further ones,69,69 70,Unit 4 print folder,student,courses/math-grade-1/u04-1/teen-retrieval.md Paper master; large marks and teacher read-aloud.,no
 Rin’s counted groups,69,69,Unit 4 print folder,pair,courses/math-grade-1/u04-1/repair-brushes.md Paper master; large marks and teacher read-aloud.,no
@@ -258,17 +258,17 @@ A trade of equal amounts,87,87 88 89 90,Unit 4 print folder,student,courses/math
 Section 4.5 opener,87,87 88 89 90 91 92,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/opener.md For the teacher only.,no
 Exit 88,88,88,Unit 4 print folder,student,"courses/math-grade-1/u04-5/exit-88.md Paper master; large marks and teacher read-aloud. Use the equal-amount pictures described in section 4.5 field 3, with uniform outlines and varied layouts. Use field 3 for the item keys.",no
 Exit 89,89,89,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-89.md Paper master; large marks and teacher read-aloud.,no
-Place-value record: tens and ones,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-values.md Paper master; large marks and teacher read-aloud.,yes 92
-Place-value record: comparisons and removal,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-relations.md Paper master; large marks and teacher read-aloud.,yes 92
-Place-value record: private tags,89,89 90 91,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-mental.md Paper master; large marks and teacher read-aloud.,yes 92
-Teacher key for the Place-value record and Fresh traces,89,89 90 91 92,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/key-packet.md For the teacher only.,no
-My next mark,89,89 90 91 92,Unit 4 print folder,student,courses/math-grade-1/u04-5/feedback-slip.md Paper master; large marks and teacher read-aloud.,no
+Place-value record: tens and ones,89,89 90 91 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-values.md Paper master; large marks and teacher read-aloud.,yes 92
+Place-value record: comparisons and removal,89,89 90 91 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-relations.md Paper master; large marks and teacher read-aloud.,yes 92
+Place-value record: tags in your head,89,89 90 91 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/packet-mental.md Paper master; large marks and teacher read-aloud.,yes 92
+Teacher key for the Place-value record and Fresh traces,89,89 90 91 92 95,Unit 4 teacher folder,room,courses/math-grade-1/u04-5/key-packet.md For the teacher only.,no
+My next mark,89,89 90 91 92 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/feedback-slip.md Paper master; large marks and teacher read-aloud.,no
 Exit 90,90,90,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-90.md Paper master; large marks and teacher read-aloud.,no
 Exit 91,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-91.md Paper master; large marks and teacher read-aloud.,no
 About how many?,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/estimate-practice.md Paper master; large marks and teacher read-aloud.,no
-Fresh comparisons,92,92,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-comparisons.md Paper master; large marks and teacher read-aloud.,no
-Fresh subtraction,92,92,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-subtraction.md Paper master; large marks and teacher read-aloud.,no
-Ten-sticks and singles,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92,Class trays,pair,Use large connecting cubes in marked towers or adult-prepared strips and pencil marks. Draw trays and handwrite cards. An adult counts loose pieces back in during the last turn. Cover during private mental evidence.,no
+Fresh comparisons,92,92 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-comparisons.md Paper master; large marks and teacher read-aloud.,no
+Fresh subtraction,92,92 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-subtraction.md Paper master; large marks and teacher read-aloud.,no
+Ten-sticks and singles,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 95,Class trays,pair,Use large connecting cubes in marked towers or adult-prepared strips and pencil marks. Draw trays and handwrite cards. An adult counts loose pieces back in during the last turn. Cover during private mental evidence.,no
 Folded cover for private work,71,71 80 89 90 91,Unit 4 print folder,student,"Fold plain scrap paper to cover earlier attempts, exposed models, feedback or the closed part of the packing record.",no
 Unit 5 family note,96,96,unit 5 paper envelope,student,courses/math-grade-1/u05-1/family.md.,no
 Tens and ones readiness paper,96,96,unit 5 paper envelope,student,courses/math-grade-1/u05-1/readiness.md.,no
@@ -281,7 +281,7 @@ Unit 5 private record sheet,96,96 97 98 99 100 101 102 103 104 105 106 107 108 1
 Day 96 exit half slip,96,96,private student folder,student,courses/math-grade-1/u05-1/exit-96.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
 Section 5.1 key exits,96,96 97 98 99,teacher's unit 5 folder,room,courses/math-grade-1/u05-1/key-exits.md.,no
 Day 97 exit half slip,97,97,private student folder,student,courses/math-grade-1/u05-1/exit-97.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
-Match the pieces sheet,98,98,unit 5 paper envelope,student,courses/math-grade-1/u05-1/caption-practice.md.,no
+Match the pieces sheet,98,98 105,unit 5 paper envelope,student,courses/math-grade-1/u05-1/caption-practice.md.,no
 No-exchange movement cards,98,98 99 103,unit 5 paper envelope,pair,courses/math-grade-1/u05-1/no-exchange-cards.md. Handwrite labels or draw the form when printing is unavailable.,no
 Partner try-check-retry sheet,98,98 99 102 103 105 106,unit 5 paper envelope,student,courses/math-grade-1/u05-1/partner-record.md.,no
 Day 98 exit half slip,98,98,private student folder,student,courses/math-grade-1/u05-1/exit-98.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
@@ -292,7 +292,7 @@ Section 5.2 opener,100,100 101 102 103,teacher's unit 5 folder,room,courses/math
 Section 5.2 key practice,100,100 101 102 103,teacher's unit 5 folder,room,courses/math-grade-1/u05-2/key-practice.md.,no
 Day 100 exit half slip,100,100,private student folder,student,courses/math-grade-1/u05-2/exit-100.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
 Section 5.2 key exits,100,100 101 102 103,teacher's unit 5 folder,room,courses/math-grade-1/u05-2/key-exits.md.,no
-Completed trade diagrams,101,101,unit 5 paper envelope,student,courses/math-grade-1/u05-2/completed-trades.md.,no
+Completed trade diagrams,101,101 105,unit 5 paper envelope,student,courses/math-grade-1/u05-2/completed-trades.md.,no
 Day 101 exit half slip,101,101,private student folder,student,courses/math-grade-1/u05-2/exit-101.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
 New-ten sort cards,102,102,unit 5 paper envelope,pair,courses/math-grade-1/u05-2/sort-cards.md. Handwrite labels or draw the form when printing is unavailable.,no
 Day 102 exit half slip,102,102,private student folder,student,courses/math-grade-1/u05-2/exit-102.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
@@ -323,7 +323,7 @@ Day 109 exit half slip,109,109,private student folder,student,courses/math-grade
 Fresh transfer packing label,110,110,private student folder,student,courses/math-grade-1/u05-4/fresh-transfer.md. Keep closed until its named part. Hand-draw the same givens and blank response area if printing is unavailable.,no
 Unit 5 paper center cues,111,111 112,unit 5 paper envelope,pair,courses/math-grade-1/u05-4/center-cues.md. Handwrite labels or draw the form when printing is unavailable.,no
 Unit 5 marked ten-sticks and large singles,96,96 97 98 100 101 102 104 105 106 107 109,pair trays,pair,"Use connecting cubes in towers of ten and singles, adult-precut marked ten-strips and large paper squares, or draw marked strips and dots. Count loose pieces back in during the last handling turn.",no
-folded scrap cover,99,99 102 108 109 110,unit 5 paper envelope,student,"Fold plain scrap paper to hide the E99 choice, the E102 starting pictures or private assessment work and feedback. A spare sheet can cover the same area.",no
+folded scrap cover,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,unit 5 paper envelope,student,"Fold plain scrap paper to hide the E99 choice, the E102 starting pictures or private assessment work and feedback. A spare sheet can cover the same area.",no
 actual classroom lengths,111,111 112 113,desk or private folder,pair,"Use flat label, envelope and strips; no classroom objects available: adult-cut paper lengths.",no
 fixed reference and pencil,112,112 113 125 126,desk or private folder,pair,Precut stiff paper replaces string. Keep one span fixed. Keep all materials on tables.,no
 bundled tens and singles,114,114 118 119 120 121 126,desk or private folder,pair,No cubes or counters: draw tens and loose squares or cut large matching paper units.,no
@@ -577,6 +577,16 @@ Comparison cards,82,82 83 84,Unit 4 print folder,pair,"courses/math-grade-1/u04-
 Ones flap,82,82 83,Unit 4 print folder,pair,A scrap of folded paper laid over the ones while the tens are matched.,no
 Trade and check,88,88 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/exchange-clue-cards.md Day 92 rounds are unscored. Paper master; large marks and teacher read-aloud.,no
 Checked comparisons,89,89 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/checked-comparison.md Practice only; day 92 rounds are unscored. Paper master; large marks and teacher read-aloud.,no
-Counted paper-square bags,69,69 86 91,Class trays,pair,"Bags of 32, 44 and 54 squares (day 69); sets of 22, 25, 19 and 21 (day 86); sets of 22, 25 and 32 (day 91). Never 43, 49 or 70. Large pieces on trays; an adult counts them back in.",no
+Counted paper-square bags,69,69 86 91,Class trays,pair,"Bags of 32, 44 and 54 squares (day 69); sets of 22, 25, 19 and 21 (day 86); sets of 22, 25 and 32 (day 91). Never 43, 49 or 70. Large pieces on trays; an adult counts them back in on days 69 and 91; on day 86 pairs count the squares back into their bags by tens and an adult checks every tray and the floor.",no
 Paper hundred chart ending at ninety-nine,79,79 80 81,Unit 4 print folder,pair,courses/math-grade-1/u04-3/tens-chart-strip.md Cut into rows of ten. Put away before mental answers and exit tickets; out only to check. Paper master; large marks and teacher read-aloud.,no
 "exit ticket 125, panel 2",125,125,unit 6 paper folder,student,courses/math-grade-1/u06-4/exit-125-2.md,no
+Puppet notebook: stories,93,93 95,Mid-year check folder,student,"courses/math-grade-1/u04-5/portfolio-93-stories.md Read aloud; given, taken in and scored as the day 93 check; returned day 95 for a dated revision.",no
+Puppet notebook: equations,93,93 95,Mid-year check folder,student,"courses/math-grade-1/u04-5/portfolio-93-equations.md Read aloud; given, taken in and scored as the day 93 check; returned day 95 for a dated revision.",no
+Mid-year record,93,93 94 95,Mid-year teacher folder,room,"courses/math-grade-1/u04-5/record-93-95.md Teacher record of marks, heard words and groups; for the teacher only.",no
+Mid-year teacher key,93,93 94 95,Mid-year teacher folder,room,courses/math-grade-1/u04-5/key-93-95.md For the teacher only.,no
+Strategy page,94,94 95,Mid-year check folder,student,"courses/math-grade-1/u04-5/strategy-94.md Read aloud once in the Launch; given, taken in and scored as the day 94 check; returned day 95.",no
+Facts station cards,94,94,Mid-year teacher folder,room,"courses/math-grade-1/u04-5/facts-94.md Teacher-held cards, A and B forms.",no
+Course-check paper squares,94,94 95,Class trays,student,"Ten large adult-cut squares per child, larger than a small-parts tube; counted out and back in. Drawn dots replace them.",no
+Transfer slip,95,95,Mid-year check folder,student,"courses/math-grade-1/u04-5/exit-95.md One assigned slip per child, cut from the master.",no
+Paper puppet,93,93 96 98 100 101 104 105,Mid-year teacher folder,room,"The unit 1 folded-paper puppet, or fold a new one. It always shows the right way first.",no
+Paper puppet,1,1 3 69 70 71 72 74 75 79 82 83 87 88,Teacher folder,room,The folded-paper puppet first used in unit 1; the same puppet returns in units 4 and later. Fold a new one if it is lost.,no
