@@ -236,3 +236,14 @@ running.
 | The key-loop prep checks (keypages, printday, keyprep) ran only for courses named in each script's COURSES (key loop / the scripts) | The lane runs them per unit at KEYPREP, whatever COURSES says, with one Codex fix (kit/keyprep-fix.txt) |
 | Grade-close retool stops would change the kit mid-run (Lemay: a stable foundation the whole run) | With build/lanes/FROZEN (or CURIO_FROZEN=1) a retool stop is logged to retool-later.txt and the lane goes on |
 
+## Retool 18: KIT-VERSION 19 (2026-12-14)
+
+Source: the lesson day end state (Lemay, 2026-12-14, eleven decision cards in the thread "Refine day structure from
+research"; docs/courses/ENGINES.md). No lane was running; lands before the pool reopens on 2026-12-18, and section and
+day lanes start then only if it is merged.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| section.txt and every DEFAULTS.md gave every subject the math slots, so PE K to 2 asked "every child answering on a whiteboard" in a gym lesson (end-state plan / PR 1323) | Engines per subject, band, kind and block (data/kits/engines.csv, engine-defaults.csv, day-blocks.csv); section.txt, day.txt, section-write.md, DAY-WRITER.md name them; defaults.py writes each course's engines and minutes into DEFAULTS.md |
+| ELA K to 5 runs two blocks a day (topic or unit lesson, foundations or skills) but the shape stretched one five-slot day over 120 minutes (report review / PR 1323) | day-blocks.csv; each block checked alone in its own engine |
+| The shape check read prose with regular expressions and flagged almost every day, real or not (end-state plan / dayshape.py v1) | Twelve role words and `Show:` lines; dayshape.py v2 checks the four invariants per block, `report --triage` proposes a retrofit class, `shape --course` prints what a writer plans to |

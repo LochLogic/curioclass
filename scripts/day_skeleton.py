@@ -454,12 +454,27 @@ def build(course, day):
         for n, name in mine:
             w('   - `#### %s min. %s`' % (n, name.strip()))
         if r['kind'] in dayshape.TEACHING_KINDS:
-            rng = dayshape.share(int(hi or lo or 60), dayshape.band_of(frame_meta(course).get('grade', '')))
-            w('   - The day shape (LESSON-DAY.md): Warm-up %d to %d; Teach and Together %d to %d, every child answering on '
-              'a whiteboard; On your own at least %d, with the small group from yesterday\'s exits; Partners %d to %d; '
-              'Exit ticket.%s' % (rng['warm'] + rng['teach+together'] + (rng['own'][0],) + rng['partners'] + (
-                  '' if not dayshape.check([(int(n), nm, '') for n, nm in mine], int(hi or lo or 60), r['kind'])
-                  else ' The section plan is not in this shape yet: list it for the lead, never re-time a day alone.',)))
+            meta = dict(dayshape.frames().get(course, {}))
+            blk0 = section_block(course, r, day) or ''
+            tags = {k.lower(): v for k, v in dayshape.TAG.findall(blk0)}
+            plan_parts = [(int(x.group(1)), x.group(2).strip(), x.group(3)) for x in dayshape.PART.finditer(blk0)]
+            res, dayf = dayshape.check_day(meta, plan_parts, r['kind'], tags.get('engine', ''), tags.get('blocks', ''),
+                                           bool(tags.get('run') or tags.get('phase')))
+            eg = dayshape.engines()
+            for name, e, fs in res:
+                row_e = eg.get(e, {})
+                w('   - %sEngine `%s` (docs/courses/ENGINES.md): %s; every part name starts with its role word; a `Show:` '
+                  'line in %s; %s at least %d%% of the block.' % (
+                      ('Block %s: ' % name) if name else '', e,
+                      ', '.join('|'.join(sorted(st)) + ('?' if o else '') for st, o in row_e.get('steps', [])),
+                      ' or '.join(sorted(row_e.get('show_set', []))) or 'none',
+                      ' and '.join(sorted(row_e.get('own_set', []))) or 'On your own',
+                      int(row_e.get('own_k1') if dayshape.band_of(meta.get('grade', '')) == 'k2' else row_e.get('own') or 0)))
+            for k in ('engine', 'run', 'blocks'):
+                if tags.get(k):
+                    w('   - Header field `%s: %s` (from the section plan).' % (k, tags[k]))
+            if dayf or any(fs for _, _, fs in res):
+                w('   - The section plan is not in its engine yet: list it for the lead, never re-time a day alone.')
         blk = section_block(course, r, day)
         taught = section_lines(blk, r'hook|teaching first|worked example|model')
         if section_lines(blk, r'exit') and taught:

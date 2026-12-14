@@ -1,0 +1,18 @@
+engine,status,order,show_in,own_roles,own,own_k1,own_day,floors,i1,i4,evidence
+explicit,proven,Warm-up Teach? Together On your own Partners? Exit ticket,Together,On your own,25,20,,Warm-up>=8;Warm-up<=17;Teach+Together>=25;Teach+Together<=35;Partners<=15,yes,yes,Strong parts (Rosenshine 2012); shares ours
+problem-first,provisional,Warm-up Launch On your own Partners Teach Together On your own Exit ticket,Launch|Together,On your own,30,30,,Launch<=10,yes,yes,Moderate in secondary (Sinha and Kapur 2021); cap ours
+foundations,provisional,Warm-up Teach? Together Rotation|On your own Exit ticket,Together,On your own|Rotation,30,30,,Together>=30;Rotation<=50,yes,yes,Strong for explicit phonics (WWC 2016); rotation share ours
+text,provisional,Warm-up Teach? Together On your own Share|Partners? Exit ticket,Together,On your own,20,15,,,yes,yes,Moderate (WWC 2008 and 2010); shares ours
+writing,provisional,Warm-up Teach? Together On your own Partners|Share? Exit ticket,Together,On your own,40,30,,,yes,yes,Strong for explicit strategy and process (Graham and Perin 2007); shares ours
+seminar,provisional,Warm-up On your own Share On your own Exit ticket,On your own,On your own,25,25,,,yes,yes,Weak to moderate (Murphy et al. 2009); pre-write and post-write ours
+investigation,provisional,Set-up? Warm-up Launch|Teach Groups|Together|Partners On your own Share? Exit ticket Clean-up?,Launch|Together|Teach,On your own,20,15,10,Warm-up>=5,yes,yes,Moderate (Furtak et al. 2012; Polanin et al. 2024); K-5 thin
+sources,provisional,Warm-up Teach? Together On your own Partners? Exit ticket,Together,On your own,25,15,,,yes,yes,Weak to moderate (Reisman 2012); K-5 ours
+project,provisional,Warm-up Teach On your own|Groups Share? Exit ticket,Teach|Together,On your own,20,15,10,On your own+Groups>=50,yes,yes,Moderate for tightly specified projects (Duke et al. 2021)
+code,provisional,Warm-up Launch Together On your own|Partners Exit ticket,Launch|Together,On your own,20,15,,,yes,yes,Weak to moderate (Sentance et al. 2019)
+language,provisional,Warm-up Teach? Together Partners On your own Exit ticket,Together,On your own,15,15,,Partners>=25,yes,yes,Moderate (WWC Baker et al. 2014)
+people-skill,provisional,Warm-up Teach? Together Partners On your own Exit ticket,Together,On your own,15,15,,Partners>=25,yes,yes,SEL strong at program level (Durlak et al. 2011); shares ours
+studio,provisional,Set-up? Warm-up Teach? Together On your own Share? Exit ticket Clean-up?,Together,On your own,50,40,,Teach<=20,yes,yes,Weak (Studio Thinking); ours
+rehearsal,provisional,Warm-up Teach? Together On your own|Partners Together? Exit ticket,Together,On your own|Partners,15,15,,,yes,yes,Weak; ours
+movement,provisional,Set-up? Warm-up Teach? Together On your own|Partners Groups? Exit ticket Clean-up?,Together,On your own|Partners,15,15,,Teach<=10;Warm-up+Together+On your own+Partners+Groups>=50,yes,yes,50% moving is a health target; ours
+check,proven,,,,0,0,,,no,no,Settled (LESSON-DAY Assessment days)
+respond,provisional,Groups On your own Exit ticket,,On your own,25,20,,,no,yes,Moderate (Kulik et al. 1990)
