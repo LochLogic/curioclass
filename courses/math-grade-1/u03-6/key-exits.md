@@ -72,7 +72,7 @@ Shape: As E66a.
 
 ## E67 (s03-X67)
 
-Stem: Draw a story for three plus six plus seven.
+Stem: Draw a story for three plus six plus seven. Draw one person who puts the groups together.
 
 Key: Three groups of 3, 6 and 7 things and one actor, with a word label if the child can. The total, 16, is not required.
 

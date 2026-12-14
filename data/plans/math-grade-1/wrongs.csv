@@ -154,7 +154,7 @@ s03-M3e,"A different numeral, 7",6-0+1,7,,"A wrong numeral alone gets a note, ne
 s03-M3f,"A different numeral, 1",4-4+1,1,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
 s03-S67,"11, a five left out",5+6,11,D,Use the letter only when the marks or words show this reasoning.
 s03-S67-story,Tells a story with only two groups,,,D,Use the letter only when the marks or words show this reasoning.
-s03-P67,"Rings the two fives, says ten and stops, the six dropped",5+5,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P67,"Rings the two fives and writes 10 only, the six dropped",5+5,10,D,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"Says ""six take away sixteen is ten too"" in the spoken reason",,,E,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"9, a wrong numeral",16-6-1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
 s03-T67a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
@@ -1346,3 +1346,65 @@ s06-P120-o1,12,13-1,12,C,Counts with the space left open.
 s06-P120-o3,Check.,,,x,Accepts 33 without counting on from 28.
 s06-P120-rF,1008,,,F,"Writes one hundred, then eight."
 s06-P120-rG,30,29+1,30,G,Counts one square twice.
+s05-P110-o2,56,52+4,56,C,Adds the four whole tens as four ones.
+s05-P110-o3,81,86+5-10,81,A,Drops the new ten made from eleven ones.
+s05-P110-o4,91,35+46+10,91,B,Keeps the ten loose ones beside their new strip.
+s06-P121-rC,6,8-2,6,C,Counts the tabs with two spaces left open; the strip end is not reached.
+s06-P121-rK,36,34+2,36,K,Adds the two tens as two ones.
+s06-T121-1,4,4,4,I,Writes the counters put on as the total.
+s06-T121-2,7,7,7,I,Writes the counters taken off as the counters left.
+s06-P121-o1,7,7,7,J,Writes one part as the whole.
+s06-P121-o2,Change,,,I,Takes the three found as the number to find.
+s06-P121-o3,After,,,I,Takes the nine at the end as the number to find.
+s06-P121-o4,After,,,I,Takes the five left as the number to find.
+s06-P122-rI,3,3,3,I,Writes the units taken off as the new length.
+s06-P122-rJ,7,7,7,J,Takes one part as the whole.
+s06-T122-1,6,6,6,J,Writes the whole long bar as the difference.
+s06-T122-2,Check.,,,H,Accepts an extra counted with the starts apart.
+s06-P122-o1,2,2,2,J,Takes the extra two as the whole strip.
+s06-P122-o2,17,15+2,17,H,Adds two for the second strip without matching the bars.
+s06-P122-join,3,3,3,I,Writes the cubes that arrive as the total.
+s06-P123-rJ,14,14,14,J,Takes the whole long bar as the extra.
+s06-T123-1,8 − 7 = □,8-7,1,I,Puts the eight left in the start place.
+s06-T123-2,left,,,I,Reads the addition as how many are left.
+s06-P123-o1,Taken,,,I,Mixes the group taken with the group left.
+s06-P123-o2,Left,,,I,Mixes the group taken with the group left.
+s06-P123-o3,Left,,,I,Reads the addition as the counters left.
+s06-P124-rI,8,14-6,8,I,Takes the fourteen left as the start and subtracts.
+s06-E124-model,18,18,18,J,Writes the whole in a part box.
+s06-T124-1,bracket,,,I,Reads a joining as parts already there.
+s06-T124-2,arrow,,,J,Reads parts already there as a group arriving.
+s06-T124-3,bracket,,,I,Reads a joining as parts already there.
+s06-P125-rI,14,14,14,I,Writes the end amount as the change.
+s06-P125-rJ,17,17,17,J,Writes the whole as a part.
+s06-T125-1,20,12+8,20,H,Adds the two bars.
+s06-T125-2,4,8-4,4,H,Subtracts because of the word fewer.
+s06-T125-3,16,12+4,16,H,Adds the four.
+s06-P125-o1,32,20+12,32,H,Adds the two bars.
+s06-P125-o2,4,12-8,4,H,Subtracts because of the word fewer.
+s06-P125-o3,8,8,8,J,Takes the difference as the short bar.
+s06-P121-rG,32,31+1,32,G,Counts one square twice.
+s06-P126-rH,31,18+13,31,H,Adds the rows because of the word more.
+s06-P126-rJ,5,5,5,J,Takes the difference as the short row.
+s06-P126-bundle,99,98+1,99,K,Adds one for the bundle of ten.
+s06-P126-bundle,1008,,,F,"Writes one hundred, then eight."
+s06-P126-joint,7,6+1,7,C,Counts the gap as a unit.
+s06-P127-rG,33,32+1,33,G,Counts one square twice.
+s06-P127-rC,3,3,3,C,Calls the spaced tabs the whole length.
+s06-P127-rD,7,8-1,7,D,Leaves the overlap and counts the tabs.
+s07-P129-leaf,2,2,2,,Unit 6 error I: writes the leaves added as the total.
+s07-P129-u6C,13,13,13,,Unit 6 error C or D: Counts with one space or one overlap left in.
+s07-P129-u6J,19,19,19,,Unit 6 error J: Takes the whole long bar as the extra.
+s07-P129-u6I,9,9,9,,Unit 6 error I: Writes the after amount as the start.
+s07-P129-u6Ir,8,12-4,8,,Unit 6 error I: Takes four from twelve.
+s07-P129-u6K,35,32+3,35,,Unit 6 error K: Adds the thirty as three ones.
+s07-P130-tens,85,80+5,85,,Swaps the tens and ones.
+s07-P130-u6Kr,43,41+2,43,,Unit 6 error K: adds the twenty as two ones.
+s07-P131-bar,19,12+7,19,,Adds the two numbers.
+s07-P133-tens,8,4+4,8,,Counts the tens as ones.
+s07-P135-tens,8,4+4,8,,Counts the tens as ones.
+s07-P137-bar,12,9+3,12,,Adds the two numbers.
+s07-P138-tens,9,2+7,9,,Counts the tens as ones.
+s07-P138-tens,72,70+2,72,,Swaps the tens and ones.
+s07-P140-tens,10,3+7,10,,Counts the tens as ones.
+s07-P140-tens,73,70+3,73,,Swaps the tens and ones.

@@ -31,7 +31,7 @@ Shape: Classify a fixed whole using the same bank independently.
 
 ## E33c
 
-Which label fits the pins and tags?
+Which label fits the pins and tags? Ring it, then mark its clue in the picture.
 
 **Answer.** Comparing. Mark the 1 unmatched pin.
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 6.2
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult cuts. One unit is the width of one small square here; print every unit 6 measuring slip at the same scale and check one tab against it. Issue the single-size stock first; the double tabs are for day 117 practice only.
+teacher_note: Adult cuts. One unit is the width of one small square here; print every unit 6 measuring slip at the same scale and check one tab against it. Issue the single-size stock first; doubles come out only for the day 115 exit stock, the day 116 trades and day 117.
 ---
 # Length units
 

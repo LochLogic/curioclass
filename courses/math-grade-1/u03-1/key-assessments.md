@@ -159,7 +159,7 @@ Stem: Twelve plus three. Count on from twelve. Write each number you say in a bo
 
 Key: 13, 14, 15 in the boxes; total 15.
 
-Setup: S63, day 63, 6 minutes, the S63 strip: 12 in a held box, then empty boxes. Written feedback after day 63; revised day 64.
+Setup: S63, day 63, 6 minutes, the S63 strip: 12 in a held box, then three empty boxes. Written feedback after day 63; revised day 64.
 
 - 12, 13, 14; total 14, the held twelve counted as a step (A).
 
@@ -211,7 +211,7 @@ Stem: □ + 5 = 12. Write the number that goes in the box.
 
 Key: 7.
 
-Setup: N65a, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
+Setup: N65a, day 65, on the Unknown-equation sheet, read one at a time. Written feedback after day 65; revised day 66.
 
 - 17, both numbers added. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -223,7 +223,7 @@ Stem: 7 + □ = 13. Write the number that goes in the box.
 
 Key: 6.
 
-Setup: N65b, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
+Setup: N65b, day 65, on the Unknown-equation sheet, read one at a time. Written feedback after day 65; revised day 66.
 
 - 20, both numbers added. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -235,7 +235,7 @@ Stem: 6 + 8 = □. Write the number that goes in the box.
 
 Key: 14.
 
-Setup: N65c, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
+Setup: N65c, day 65, on the Unknown-equation sheet, read one at a time. Written feedback after day 65; revised day 66.
 
 - 13, a wrong numeral. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -247,7 +247,7 @@ Stem: □ − 4 = 9. Write the number that goes in the box.
 
 Key: 13.
 
-Setup: N65d, day 65, on the Unknown-equation sheet, printed one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
+Setup: N65d, day 65, on the Unknown-equation sheet, read one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
 
 - 5, four taken from nine (I).
 
@@ -259,7 +259,7 @@ Stem: 16 − □ = 5. Write the number that goes in the box.
 
 Key: 11.
 
-Setup: N65e, day 65, on the Unknown-equation sheet, printed one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
+Setup: N65e, day 65, on the Unknown-equation sheet, read one at a time. A blank picture mat sits beside this one. Written feedback after day 65; revised day 66.
 
 - 5, the number already printed. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -271,7 +271,7 @@ Stem: 19 − 6 = □. Write the number that goes in the box.
 
 Key: 13.
 
-Setup: N65f, day 65, on the Unknown-equation sheet, printed one at a time. Written feedback after day 65; revised day 66.
+Setup: N65f, day 65, on the Unknown-equation sheet, read one at a time. Written feedback after day 65; revised day 66.
 
 - 12, a wrong numeral. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -367,7 +367,7 @@ Shape: One three-group story drawn from scratch, then regrouped. Story fragments
 
 ## S67-story (s03-S67-story)
 
-Stem: Tell a new story with five, six and five things and a question.
+Stem: Tell a new story with a question. One person puts five, six and five things together.
 
 Key: Three groups of 5, 6 and 5 things joined by one actor, and a how-many question.
 
@@ -379,13 +379,13 @@ Shape: As S67.
 
 ## P67 (s03-P67)
 
-Stem: Ring two groups that make ten.
+Stem: Ring two groups that make ten. Then write ten plus the group that is left.
 
-Key: The two fives: (5 + 5) + 6 = 16, nothing lost.
+Key: The two fives ringed, then 10 + 6 written: nothing lost. The total, 16, is scored in S67.
 
-Setup: P67, day 67, on the S67 drawing. Written feedback after day 67; revised day 68.
+Setup: P67, day 67, on the S67 drawing, written on the line under ask 3. Written feedback after day 67; revised day 68.
 
-- Rings the two fives, says ten and stops, the six dropped (D).
+- Rings the two fives and writes 10 only, the six dropped (D).
 
 Shape: As S67.
 

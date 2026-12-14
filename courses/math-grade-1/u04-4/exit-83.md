@@ -8,13 +8,13 @@ teacher_note: Keep this half slip closed until Exit ticket. Read the printed ste
 ---
 # Exit 83
 
-<p style="font-size:18pt;margin:0.2em 0">What does the first sign say?</p>
+<p style="font-size:18pt;margin:0.2em 0">What does the first sign say? Mark the circle under the number it calls greater.</p>
 
 <p style="font-size:18pt;margin:0.2em 0">63 &gt; 58</p>
 
 <table style="width:100%"><tr><td style="width:50.00%;vertical-align:top;padding:0.25em">◯</td><td style="width:50.00%;vertical-align:top;padding:0.25em">◯</td></tr></table>
 
-<p style="font-size:18pt;margin:0.2em 0">What does the next sign say?</p>
+<p style="font-size:18pt;margin:0.2em 0">What does the next sign say? Mark the circle under the number it calls greater.</p>
 
 <p style="font-size:18pt;margin:0.2em 0">38 &lt; 34</p>
 
