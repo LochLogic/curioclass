@@ -104,7 +104,10 @@ strategies the same way is rated strong for kindergarten to grade 3 and, in an o
 Each rating is for the whole practice, with modelling as one part. Modelling the close reading of a single text
 is common practice with no rating. As skill grows the advantage of
 examples reverses, so the help must fade. *Rule:* a section plan names who holds the model on each day and the day
-it is withdrawn. A teach tool shows a model before it asks.
+it is withdrawn. A teach tool shows a model before it asks. *Rule (Lemay, 2026-12-14):* every teaching day has
+guided practice where every student answers (not a few volunteers) and a block of practice alone, in the shape
+of docs/courses/LESSON-DAY.md, "The day shape"; Rosenshine (2012) puts both among the steps the most effective
+teachers take.
 
 **4. A lesson may open with a short task. The teaching follows the same day.**
 This is a real debate, and we do not pretend it is settled. Research does not support only student-centered or

@@ -339,6 +339,15 @@ def check_section(path, course, unit):
     for n in nums:
         if n not in blocks:
             bad(-1, 'section day %d has no "## Day %d" block' % (n, n))
+    import dayshape   # the day shape (LESSON-DAY.md, "The day shape"); fails only in a course in dayshape.BINDING
+    if course in dayshape.BINDING:
+        kinds = {int(r['day']): r.get('kind', '') for r in sk.days_rows(course)}
+        band = dayshape.band_of(fr[0].get('grade', '')) if fr else ''
+        for n, (i, total) in blocks.items():
+            blk = re.search(r'^## Day %d\b.*?(?=^## |\Z)' % n, text, re.M | re.S)
+            parts = [(int(x.group(1)), x.group(2).strip(), x.group(3)) for x in dayshape.PART.finditer(blk.group(0))] if blk else []
+            for x in dayshape.check(parts, hi, kinds.get(n, ''), band):
+                bad(i, 'day %d shape: %s' % (n, x))
     skip = set()
     order = sorted(heads.items(), key=lambda x: x[1])
     for k, (f, start) in enumerate(order):
