@@ -1408,3 +1408,59 @@ s07-P138-tens,9,2+7,9,,Counts the tens as ones.
 s07-P138-tens,72,70+2,72,,Swaps the tens and ones.
 s07-P140-tens,10,3+7,10,,Counts the tens as ones.
 s07-P140-tens,73,70+3,73,,Swaps the tens and ones.
+s07-P141-rI,"the half, because two is less than four",,,I,Error I.
+s07-P141-copy,the long hand drawn to the hour,,,G,Error G.
+s07-T141-1,the long hand drawn to 10,,,G,Error G.
+s07-T141-2,the short hand drawn to 12,,,G,Error G.
+s07-T141-3,"2, the hour given to the long hand",,,G,Error G.
+s07-P141-gI,"half, because there are fewer pieces",,,I,Error I.
+s07-P141-o1,the long hand drawn to 1 on the 1:00 card,,,G,Error G.
+s07-P141-o2,leaves a swapped hand unfixed,,,G,Error G.
+s07-P141-pair,"moves only one hand, so both point to the hour",,,G,Error G.
+s07-P141-why,the long hand,,,G,Error G.
+s07-P142-rG,leaves the long hand on 2,,,G,Error G.
+s07-T142-2,the short hand right on 3,,,F,Error F.
+s07-T142-3,yes,,,F,Error F.
+s07-P142-gG,a second long hand drawn to 1,,,G,Error G.
+s07-P142-o3,at the start of the strip,,,F,Error F.
+s07-P142-hour,"twelve o'clock, from the long hand",,,G,Error G.
+s07-P142-why,the long hand only,,,F,Error F.
+s07-P143-rF,on the 3 tick,,,F,Error F.
+s07-P143-model,"4:06, the 6 under the long hand",,,H,Error H.
+s07-P143-copy,the short hand right on 3,,,F,Error F.
+s07-T143-1,the short hand right on 4,,,F,Error F.
+s07-T143-2,minute,,,G,Error G.
+s07-T143-3,3:06,,,H,Error H.
+s07-P143-gF,on the 4 tick,,,F,Error F.
+s07-P143-o1,a long hand drawn to 4 and labeled hour,,,G,Error G.
+s07-P143-o2,3:06 copied again,,,H,Error H.
+s07-P143-pair,says the long hand is hour,,,G,Error G.
+s07-P144-rG,the short hand drawn to 12,,,G,Error G.
+s07-P144-rH,4:06,,,H,Error H.
+s07-P144-model,the long hand checked against the hour,,,G,Error G.
+s07-T144-1,keeps the long hand on 10,,,G,Error G.
+s07-T144-2,the short hand right on 3,,,F,Error F.
+s07-T144-3,the long hand drawn to 8,,,G,Error G.
+s07-P144-gG,the short hand drawn to 12,,,G,Error G.
+s07-P144-gH,3:06,,,H,Error H.
+s07-P144-o1,keeps the long hand on 10,,,G,Error G.
+s07-P144-o2,the short hand right on 3,,,F,Error F.
+s07-P144-pair,accepts a short hand right on 3,,,F,Error F.
+s07-P145-rF,the short hand right on 4,,,F,Error F.
+s07-P145-rG,leaves the long hand on 8,,,G,Error G.
+s07-P145-recall,the hour hand,,,G,Error G.
+s07-T145-2,"yes, because the same two pieces are there",,,D,Error D.
+s07-T145-3,the short hand drawn to 12,,,G,Error G.
+s07-P145-gF,the short hand right on 3,,,F,Error F.
+s07-P145-gG,leaves the long hand on 1,,,G,Error G.
+s07-P145-o1,the long hand drawn to 6,,,G,Error G.
+s07-P145-o2,pulls the pieces apart to turn them,,,D,Error D.
+s07-P146-o1,"the slanted shape, because it has four sides",,,J,Error J.
+s07-P141-stars,16,12+4,16,,Adds the 4 to the 12.
+s07-P143-stars,14,11+3,14,,Adds the 3 to the 11.
+s07-P145-stars,20,13+7,20,,Adds the 7 to the 13.
+s07-P142-tens,8,6+2,8,,Counts the tens as ones.
+s07-P142-tens,26,20+6,26,,Swaps the tens and ones.
+s07-P144-tens,12,4+8,12,,Counts the tens as ones.
+s07-P144-tens,84,80+4,84,,Swaps the tens and ones.
+s07-P142-pair,the short hand left on 4,,,F,Error F.

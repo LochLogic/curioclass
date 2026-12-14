@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 6.4
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Print at half-sheet scale. Keep closed until the day 125 exit. Read each stem aloud. All children mark paper. Set aside key-exits.md in Before class. First slip. Collect it before reading the second. After one minute, children 13 to 18 say their sentence privately.
+teacher_note: Print at half-sheet scale. Keep closed until the day 125 exit. Read each stem aloud. All children mark paper. Set aside key-exits.md in Before class. First slip. Collect it before reading the second.
 ---
 # Exit ticket 125, first slip
 

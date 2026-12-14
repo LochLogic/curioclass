@@ -347,8 +347,8 @@ exit ticket 122,122,122,unit 6 paper folder,student,courses/math-grade-1/u06-4/e
 "exit ticket 123, panel 2",123,123,unit 6 paper folder,student,courses/math-grade-1/u06-4/exit-123-2.md,no
 exit ticket 125,125,125,unit 6 paper folder,student,courses/math-grade-1/u06-4/exit-125.md,no
 exit ticket 126,126,126,unit 6 paper folder,student,courses/math-grade-1/u06-5/exit-126.md,no
-"exit ticket 127, panel 1",127,127,unit 6 paper folder,student,courses/math-grade-1/u06-5/exit-127-1.md,no
-"exit ticket 127, panel 2",127,127,unit 6 paper folder,student,courses/math-grade-1/u06-5/exit-127-2.md,no
+"exit ticket 127, panel 1",127,127 128,unit 6 paper folder,student,courses/math-grade-1/u06-5/exit-127-1.md,no
+"exit ticket 127, panel 2",127,127 128,unit 6 paper folder,student,courses/math-grade-1/u06-5/exit-127-2.md,no
 length record ordering slip,125,125 126,unit 6 paper folder,student,courses/math-grade-1/u06-4/length-record-order.md,yes 128
 length record comparison slip,125,125 126,unit 6 paper folder,student,courses/math-grade-1/u06-4/length-record-compare.md,yes 128
 measurement length slip,127,127,unit 6 paper folder,student,courses/math-grade-1/u06-5/measurement-length.md,yes 128
@@ -590,6 +590,9 @@ Course-check paper squares,94,94 95,Class trays,student,"Ten large adult-cut squ
 Transfer slip,95,95,Mid-year check folder,student,"courses/math-grade-1/u04-5/exit-95.md One assigned slip per child, cut from the master.",no
 Paper puppet,93,93 96 98 100 101 104 105,Mid-year teacher folder,room,"The unit 1 folded-paper puppet, or fold a new one. It always shows the right way first.",no
 Paper puppet,1,1 3 69 70 71 72 74 75 79 82 83 87 88,Teacher folder,room,The folded-paper puppet first used in unit 1; the same puppet returns in units 4 and later. Fold a new one if it is lost.,no
-folded scrap cover,111,111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127,unit 6 paper folder,student,Fold plain scrap paper over the student page during each exit ticket. A spare sheet can cover the same area.,no
+folded scrap cover,111,111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128,unit 6 paper folder,student,Fold plain scrap paper over the student page during each exit ticket. A spare sheet can cover the same area.,no
 Paper puppet,111,111 112 113 114 115 116 117 118 120 121 122 127,Teacher folder,room,"The unit 1 folded-paper puppet; it always shows the right way first, and its wrong way is said aloud to be invented for practice.",no
-Paper puppet,129,129 130 131 132 133 134 135 136 137 138 139 140,Teacher folder,room,"The unit 1 folded-paper puppet; it always shows the right way first, and its wrong way is said aloud to be invented. Fold a new one if it is lost.",no
+Paper puppet,129,129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145,Teacher folder,room,"The unit 1 folded-paper puppet; it always shows the right way first, and its wrong way is said aloud to be invented. Fold a new one if it is lost.",no
+folded practice strips,141,141,practice stock tray,student,"Two matching paper strips a child, one folded in half and one in fourths by an adult, for the day 141 warm-up retry. Scrap paper strips are the no-kit stand-in.",no
+hand-role card,142,142 144 145,Teacher folder,room,"One teacher-drawn card: a short hand labeled hour and a long hand labeled minute, for the error G repair and small group.",no
+taped prism and cone builds,145,145,practice stock tray,student,"One a child: a small clean box (or a folded paper prism) and a rolled paper cone, taped together by an adult before class, for the day 145 seam check.",no
