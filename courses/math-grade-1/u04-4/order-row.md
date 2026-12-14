@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 85 Order the cards: insert 32 into the row 25, 44 and read 25 &lt; 32 &lt; 44. Insert and read: pairs cut out the single card beside each row, insert it in the box, read both links aloud and name the deciding place. Shared towers are withdrawn; children may use their own drawings.
+teacher_note: Day 85 Order the cards: insert 32 into the row 25, 44 and read 25 &lt; 32 &lt; 44. Insert and read: the teacher cuts off the single card beside each row before class; pairs insert it in the box, read both links aloud and name the deciding place. Shared towers are withdrawn; children may use their own drawings.
 ---
 # Least to greatest
 

@@ -810,3 +810,41 @@ s04-P85-3,71 > 75,,,D,Says seventy-one is less but lays the sign the wrong way.
 s04-P85-2,50 < 42 < 54,,,C,"Lets the zero ones make 50 least, though five tens are more than four."
 s04-P86-1,Fix it: 4,2+2,4,A,Counts each group of ten as one.
 s04-P86-3,Fix it: 22 > 25,,,D,Says twenty-two is less but turns the sign the wrong way.
+s04-K87-1,One ten and three ones,1*10+3,13,A,The puppet: the opened ten becomes one single.
+s04-P87-1,Two tens and three ones,2*10+3,23,A,The opened ten is drawn as one single.
+s04-P87-2,One ten and six ones,1*10+6,16,A,The opened ten is drawn as one single.
+s04-P87-3,Six tens and two ones,6*10+2,62,A,The opened ten is drawn as one single.
+s04-P87-4,Seven tens and six ones,7*10+6,76,A,The opened ten is drawn as one single.
+s04-P87r-1,89 < 85,,,D,Says eighty-nine is greater but turns the sign the wrong way.
+s04-P87r-2,32,3*10+2,32,B,Reverses the tens and ones.
+s04-K88-1,44,4*10+4,44,H,The puppet: ten loose ones are dropped.
+s04-P88r-1,Three tens and five ones,3*10+5,35,A,The opened ten is drawn as one single.
+s04-P88r-2,58,5*10+8,58,B,Reverses the tens and ones.
+s04-P88-1,Fix it: 15,1*10+5,15,H,Drops the ten loose ones.
+s04-P88-2,Fix it: 22,2*10+2,22,H,Drops the ten loose ones.
+s04-P88-3,Fix it: 65,6*10+5,65,H,Drops the ten loose ones.
+s04-P88-4,Fix it: 81,8*10+1,81,H,Drops the ten loose ones.
+s04-P88-5,No,,,H,Counts only two loose ones on the left and calls the sides different.
+s04-P89r-1,76,7*10+6,76,H,Drops the ten loose ones.
+s04-P89r-2,98,9*10+8,98,B,Reverses the tens and ones.
+s04-P89-1,<,,,H,Reads 1 ten and 15 ones as 15 and calls it less than 23.
+s04-P89-2,<,,,H,Reads 2 tens and 12 ones as 22 and calls it less than 30.
+s04-P89-3,13 < 22,,,H,Uses the untraded form and drops ten loose ones.
+s04-P89-4,65 < 71,,,H,Uses the untraded form and drops ten loose ones.
+s04-P89-5,85 > 86,,,D,Says eighty-five is less but turns the sign the wrong way.
+s04-P89-6,79 < 85,,,H,Uses the untraded form and drops ten loose ones.
+s04-R90b,One stick and three dots,1*10+3,13,G,Matches thirty to thirteen.
+s04-P90r-1,The right: 44 is less than 50,,,H,Drops the ten loose ones.
+s04-P90-1,Fix it: 75 < 71,,,D,Turns a right sign the wrong way.
+s04-P90-2,Fix it: 86 > 89,,,D,Turns a right sign the wrong way.
+s04-P90-3,Fix it: 50 < 44,,,C,Lets the ones decide: four ones against none.
+s04-P90r-2,75 < 71,,,,Says seventy-five is greater but turns the sign the wrong way.
+s04-R91a,45,4*10+5,45,B,Reverses the tens and ones.
+s04-P91r-1,85,,,C,Lets the ones decide: five against one.
+s04-P91r-2,5,3+2,5,A,Counts each stick as one.
+s04-P91-2,4,2+2,4,A,Counts each group of ten as one.
+s04-P91-4,52,5*10+2,52,B,Reverses the tens and ones.
+s04-P91-6,23,2*10+3,23,B,Reverses the tens and ones.
+s04-P92-1,1 ten and 9 ones,1*10+9,19,B,Reverses the tens and ones.
+s04-P92-2,6 tens and 8 ones,6*10+8,68,B,Reverses the tens and ones.
+s04-P92-3,3 tens and 2 ones,3*10+2,32,B,Reverses the tens and ones.

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.2
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Day 45 Retrieval (R45), three asks over one picture. Say first: "Invented for practice: four paper flags, then two more." R45a is told to a partner and heard at the side table.
+teacher_note: Day 45 Retrieval (R45), three asks over one picture. Say first: "Invented for practice: four paper flags, then two more." R45a is told to a partner; the teacher listens at two tables.
 ---
 # Flag story retrieval
 
