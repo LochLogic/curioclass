@@ -35,7 +35,7 @@ Setup: T53b, day 53, 3 minutes, on the Ten structure sheet. The two asks are rea
 
 - 2 for eleven's stick and dot together (B).
 
-Shape: Draw a spoken teen from nothing. No practice or exit in the unit uses eleven.
+Shape: Draw a spoken teen from nothing. No practice draws eleven as a ten-stick and ones; section 3.1 reaches 11 only as sums counted or predicted (2 + 9, 9 + 2, 10 + 1, 8 + 3).
 
 ## M1a (s03-M1a)
 

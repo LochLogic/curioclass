@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.5
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Day 63 Remove and count up: cross out on the left; count-up marks in the step boxes on the right; match the two answers.
+teacher_note: Day 63 Remove and count up: cross out on the left; on the right draw the part in a closed box and step boxes after it, one mark per new number; match the two answers.
 ---
 # Remove and count up record
 
