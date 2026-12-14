@@ -705,7 +705,6 @@ s01-P15-3,1,7-6,1,F,Subtracts the givens without locating the start.
 s01-W17a,10,2+9-1,10,A,Counts the held 9 as the first advance.
 s01-W17b,6,6,6,J,Gives the 6 taken away as what is left.
 s01-P17-1,5,9-4,5,H,"Subtracts because of the word fewer, though Bex is the larger."
-s01-P17-2,2,6-4,2,K,"Gives Dot the extra, making Dot larger."
 s01-P17-3,28,22+16-10,28,x,Leaves out one ten.
 s01-P17-4,38,35+13-10,38,x,Leaves out one ten.
 s01-P17-5,13,7+7-1,13,A,Counts the held 7 as the first advance.
@@ -823,3 +822,18 @@ s01-P16-9,True,,,K,"Attaches the extra 6 to Kip, the smaller owner."
 s01-P16-10,Extra marked on Mia’s strip.,,,K,Attaches the extra to the smaller owner.
 s01-P16-11,Lou has 3 fewer than Mia.,,,K,Swaps the owners when the word changes.
 s01-P16-12,35,15+20,35,E,Joins both amounts.
+s01-P17-10,23,2*10+4-1,23,A,Says 20 as the first of the singles.
+s01-P17-11,20,4*5,20,x,Leaves out the singles.
+s01-P17-12,43,4*10+3,43,x,Swaps the tens and the ones.
+s01-P17-13,7,5+2,7,x,Counts each five as one.
+s01-P17-14,27,14+23-10,27,x,Leaves out one ten.
+s01-P17-15,37,31+16-10,37,x,Leaves out one ten.
+s01-P18-2,4,2*2,4,C,Gives each vote two cells.
+s01-P18-3,7,1+6,7,D,Starts the bar at 1.
+s01-P18-4,5,5,5,x,Leaves out the single mark.
+s01-P18-5,13,8+6-1,13,A,Counts the held 8 as the first advance.
+s01-P18-6,8,8,8,J,Gives the 8 taken away as what is left.
+s01-P18-7,11,5+7-1,11,A,Counts the held 5 as the first advance.
+s01-P17-2,Dot's,,,K,"Gives Dot the extra, making Dot larger."
+s01-P18-1,Rob's,,,K,"Gives Rob the extra, making Rob larger."
+s01-P18-8,6,6,6,J,Gives the 6 taken away as what is left.

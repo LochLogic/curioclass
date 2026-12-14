@@ -45,5 +45,3 @@ Jo has 6 fewer clips than Ren. Ren has 20. What equation shows how many clips Jo
 
 
 Equation  ______________________   □ = ____
-
-Invented for practice.

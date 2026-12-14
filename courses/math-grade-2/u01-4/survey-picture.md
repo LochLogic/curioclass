@@ -10,7 +10,7 @@ teacher_note: Use the group’s actual tally. Keep all four labels, including an
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What picture graph shows our votes?
+Make a picture graph of our votes.
 
 | Drawing marks | My marks |
 | --- | --- |

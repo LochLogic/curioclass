@@ -25,11 +25,11 @@ paper ten-frame,2,2 3,work folder,student,courses/math-grade-2/u01-1/ten-frame.m
 part cards,2,2 3,work folder,pair,"courses/math-grade-2/u01-1/part-cards.md. Cut by row. Move the shown groups on a frame, hide or slide one away, then name a related fact."
 mika’s paper seals,3,3,work folder,student,courses/math-grade-2/u01-1/pictures-mika.md. Use one action at a time. Place large scraps on the frames; mark the unknown change before finding it.
 route strip,4,4,work folder,student,courses/math-grade-2/u01-1/route-strip.md. Use familiar routes from grade 1. Cover the second route until partners have tried independently.
-ten-cell strips,5,5 6 17,work folder,pair,courses/math-grade-2/u01-1/ten-strips.md. Fold between the fifth and sixth cells. Draw cells on folded scrap and use wide scraps as ones if needed.
+ten-cell strips,5,5 6,work folder,pair,courses/math-grade-2/u01-1/ten-strips.md. Fold between the fifth and sixth cells. Draw cells on folded scrap and use wide scraps as ones if needed.
 two-pile record,5,5,work folder,student,courses/math-grade-2/u01-1/pile-record.md. Start with two groups; use the record after making the groups. Printed rows are optional supplied piles.
 practice fact cards,1,1 6 17,work folder,pair,courses/math-grade-2/u01-1/practice-fact-cards.md. Use only the column for the day. Handwrite cards if needed. Check against the reserved families before adding any card.
-paired move and target cards,6,6 17,work folder,pair,courses/math-grade-2/u01-1/move-cards.md. Cut each row as one card. Fold the target flap and write the teacher-key target inside it before dealing. Draw rows from a cup in place of a die.
-game strip,6,6 17,work folder,student,courses/math-grade-2/u01-1/game-strip.md. Draw a paired move card and save the strip. A handwritten strip is sufficient.
+paired move and target cards,6,6,work folder,pair,courses/math-grade-2/u01-1/move-cards.md. Cut each row as one card. Fold the target flap and write the teacher-key target inside it before dealing. Draw rows from a cup in place of a die.
+game strip,6,6,work folder,student,courses/math-grade-2/u01-1/game-strip.md. Draw a paired move card and save the strip. A handwritten strip is sufficient.
 classroom object cards,7,7,work folder,pair,courses/math-grade-2/u01-2/object-cards.md. Use this set if classroom objects are unavailable or the class tally matches a held case. Cut the cards or point to each picture once.
 tally chart,7,7 8 9 10,work folder,student,courses/math-grade-2/u01-2/tally-chart.md. Use four drawn boxes instead of bins. Read or draw the headings. Check the whole tray against the tallies.
 sort first ballot,7,7,work folder,student,courses/math-grade-2/u01-2/sort-first-ballot.md. Read both neutral choices. One unsigned choice per child. A handwritten strip replaces the printed ballot.
@@ -58,7 +58,7 @@ assessment related facts,19,19,private assessment folder,student,courses/math-gr
 feedback strip,19,19,private assessment folder,student,courses/math-grade-2/u01-4/feedback-strip.md. Attach private feedback to the original. Each child has the shared seven minutes to mark changes in F and G.
 family note,1,1,family,student,courses/math-grade-2/u01-1/family.md
 unit evidence record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher folder,room,courses/math-grade-2/u01-1/record.md; keep roster and individual records private.
-large paper squares,1,1 2 3 4 5 6 7 8 9 11 12 13 15 17 18 19,paper envelope,pair,Use wide torn scrap in place of counters and manipulatives. Keep it on the table.
+large paper squares,1,1 2 3 4 5 6 7 8 9 11 12 13 15 17 19,paper envelope,pair,Use wide torn scrap in place of counters and manipulatives. Keep it on the table.
 pencils,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,classroom,student,Use a marker or trace a mark with a neutral scribe if needed.
 classroom sorting objects,7,7,sorting tray,pair,Use supplied classroom object cards or draw pictures when there are no loose objects.
 paper loop changes,6,6,work folder,student,courses/math-grade-2/u01-1/pictures-changes-06.md. Use large paper scraps or draw marks.
@@ -693,5 +693,5 @@ short prompt sheet G,159,159 160,private unit folder,student,courses/math-grade-
 private retry cards 9.1,149,149 150 151 152,private unit folder,student,courses/math-grade-2/u09-1/retry-cards.md. Use only the indicated card on fresh paper.
 private retry cards 9.2,153,153 154 155 156,private unit folder,student,courses/math-grade-2/u09-2/retry-cards.md. Use only the indicated card on fresh paper.
 private retry cards 9.3,157,157 158 160,private unit folder,student,courses/math-grade-2/u09-3/retry-cards.md. Use only the indicated card on fresh paper. Production: match s09-P160-retry-4 to the revised two-step tag case in items.csv.
-whiteboards,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,classroom,student,"A sheet protector over card, and a dry-erase marker; on the paper path a scrap of paper held up. Every child answers each Together problem on it."
-unit quick record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,teacher folder,room,"courses/math-grade-2/u01-1/quick-record.md; one page for unit 1, class list down the side, one column per exit day 1 to 18. Use in place of the full record or beside it."
+whiteboards,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,classroom,student,"A sheet protector over card, and a dry-erase marker; on the paper path a scrap of paper held up. Every child answers each Together problem on it."
+unit quick record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher folder,room,"courses/math-grade-2/u01-1/quick-record.md; one page for unit 1, class list down the side, one column per exit day 1 to 18. Use in place of the full record or beside it."

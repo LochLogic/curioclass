@@ -10,7 +10,7 @@ teacher_note: Save the graph before reading the second cue. Collect the graphs a
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What bar graph shows these votes?
+Draw a bar graph of these votes.
 
 | Vote | Count |
 | --- | --- |
@@ -30,5 +30,3 @@ Stack  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 How many more chose spin than slide?
 
 Extra spin votes  ______
-
-Invented for practice.
