@@ -1,17 +1,17 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,Warm-up,5,A,Hold the first number and mark each advance.
-1,2,s01-X1a,Return,5,B,Derive a nearby fact when full counting was observed.
-1,2,s01-X1b,Return,5,I,Show the same amount on both sides.
-1,2,Opening retrieval papers,Return,5,J,Cover one part and find the other on fresh stock.
-2,3,s01-X2a,Return,5,I,Read equal quantities in both directions.
-2,3,s01-X2b,Return,5,J,Cover the removed group and name what stays.
-3,4,s01-X3,Return,5,I,Show the same quantity on both sides.
-3,4,s01-X3,Return,5,J,Cover the named part in a fresh drawing.
-3,4,s01-P3-equation,Return,5,F,Mark the unknown before computing.
-4,5,s01-X4,Return,5,B,Derive a nearby fact without recounting.
-4,5,s01-X4,Return,5,A,Mark new steps only.
-5,6,s01-X5,Return,5,A,Try a new count-on case.
-5,6,s01-X5,Return,5,G,Rejoin every part of the original total.
+1,2,s01-X1a,warm-up,5,A,Hold the first number and mark each advance.
+1,2,s01-X1a,own,5,B,Derive a nearby fact when full counting was observed.
+1,2,s01-X1b,own,5,I,Show the same amount on both sides.
+1,2,Opening retrieval papers,own,5,J,Cover one part and find the other on fresh stock.
+2,3,s01-X2a,warm-up,5,I,Read equal quantities in both directions.
+2,3,s01-X2b,own,5,J,Cover the removed group and name what stays.
+3,4,s01-X3,own,5,I,Show the same quantity on both sides.
+3,4,s01-X3,own,5,J,Cover the named part in a fresh drawing.
+3,4,s01-P3-equation,warm-up,5,F,Mark the unknown before computing.
+4,5,s01-X4,warm-up,5,B,Derive a nearby fact without recounting.
+4,5,s01-X4,own,5,A,Mark new steps only.
+5,6,s01-X5,own,5,A,Try a new count-on case.
+5,6,s01-X5,warm-up,5,G,Rejoin every part of the original total.
 6,7,s01-X6a,return,5,A,Use two genuine advances from five.
 6,7,s01-X6b and s01-X6c,return,4,J,"Return both difference papers, including the Exit box, and cover five of seven to find two."
 7,8,s01-X7,Return,5,G,Account for each icon on new stock.

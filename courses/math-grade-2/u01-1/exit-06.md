@@ -24,6 +24,3 @@ What is 19 - 1?
 ┌────────┐
 │        │
 └────────┘</pre>
-
-
-Invented for practice.

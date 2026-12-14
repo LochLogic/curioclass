@@ -18,6 +18,3 @@ What number goes under both tears?
        └───┘
 
 Both tears  ____</pre>
-
-
-Invented for practice.

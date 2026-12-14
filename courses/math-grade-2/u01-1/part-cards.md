@@ -16,6 +16,3 @@ teacher_note: Cut by row. Move the shown groups on a frame, hide or slide one aw
 | 4 | 3 |
 | 4 | 4 |
 | 2 | 3 |
-
-
-Invented for practice.

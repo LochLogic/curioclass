@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Use as an unscored retrieval. Read one cue at a time and save first marks.
 ---
-# Retrieval pictures
+# Grade 1 review: pictures
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -44,6 +44,3 @@ How many shapes are there altogether?
 How many more squares than triangles?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">□ □ □    △</pre>
-
-
-Invented for practice.

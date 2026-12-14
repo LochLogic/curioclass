@@ -715,3 +715,41 @@ s01-W18a,10,3+8-1,10,A,Counts the held 8 as the first advance.
 s01-W18b,10,10,10,J,Gives the 10 taken away as what is left.
 s01-W19a,14,6+9-1,14,A,Counts the held 9 as the first advance.
 s01-W19b,6,6,6,J,Gives the 6 taken away as what is left.
+s01-P1-17,9,9+1-1,9,A,Says nine: the held 9 is counted as the one new count.
+s01-P1-18,2,2,2,J,Gives the 2 taken away as what is left.
+s01-P1-19,9,5+5-1,9,A,"Says five, six, seven, eight, nine: the held 5 is counted as a step."
+s01-P1-21,7,6+2-1,7,A,"Says six, seven: the held 6 is counted as the first advance."
+s01-P1-23,5,3+3-1,5,A,Counts the held 3 as the first advance.
+s01-P1-24,9,8+2-1,9,A,"Says eight, nine: the held 8 is counted as a step."
+s01-P1-25,10,9+2-1,10,A,"Says nine, ten: the held 9 is counted as a step."
+s01-P1-26,4,6-3+1,4,A,"Counts back six, five, four: the start is counted as a step."
+s01-P2-8,4,4,4,J,Gives the 4 taken away as what is left.
+s01-P2-9,11,7+4,11,I,Adds both numbers because the total comes first.
+s01-P2-4,2,2,2,J,Gives the 2 taken away as what is left.
+s01-P2-5,1,1,1,J,Gives the 1 taken away as what is left.
+s01-P2-6,14,8+6,14,I,Adds both numbers because the total comes first.
+s01-P2-7,16,9+7,16,I,Adds both numbers because the total comes first.
+s01-P3-6,27,10+17,27,F,Adds the given numbers without finding the change.
+s01-P3-7,10,10,10,J,Writes the part that stays as the part taken away.
+s01-P3-8,16,12+4,16,F,Adds the given numbers without finding the missing part.
+s01-P3-9,27,18+9,27,F,Adds the given numbers without finding the change.
+s01-P3-10,16,11+5,16,F,Adds the given numbers without finding the missing part.
+s01-P4-8,6,3+4-1,6,A,Counts the held 3 as the first advance.
+s01-P4-9,14,7+7,14,B,Uses the double 7 + 7 without the one more.
+s01-P4-13,17,9+9-1,17,A,Counts on from the held 9 and counts it as a step.
+s01-P4-15,11,8+4-1,11,A,"Says eight, nine, ten, eleven: the held 8 is counted as a step."
+s01-P5-5,46,32+15-1,46,A,Counts on from 32 and counts it as the first step.
+s01-P5-6,38,28+11-1,38,A,Counts on from 28 and counts it as the first step.
+s01-P5-7,312,312,312,G,Writes 3 tens and 12 ones as 312 without making a new ten.
+s01-P5-8,218,218,218,G,Writes 2 tens and 18 ones as 218 without making a new ten.
+s01-P6-13,46,33+14-1,46,A,Counts on from 33 and counts it as the first step.
+s01-P6-14,311,311,311,G,Writes 3 tens and 11 ones as 311 without making a new ten.
+s01-P1-20,5,5,5,J,Gives the 5 taken away as what is left.
+s01-P1-22,5,4+2-1,5,A,"Says four, five: the held 4 is counted as a step."
+s01-P4-10,10,18-9+1,10,A,Counts back from 18 and counts the start as a step.
+s01-P4-11,19,10+10-1,19,A,Counts on from the held 10 and counts it as a step.
+s01-P4-12,20,10+10,20,B,Uses the double 10 + 10 without the one less.
+s01-P4-14,10,4+7-1,10,A,Counts on from the held 4 and counts it as a step.
+s01-P4-16,11,20-10+1,11,A,Counts back from 20 and counts the start as a step.
+s01-P6-11,16,10+7-1,16,A,Counts on from the held 10 and counts it as a step.
+s01-P6-12,8,8,8,J,Gives the 8 taken away as what is left.

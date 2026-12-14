@@ -10,7 +10,7 @@ teacher_note: Put a removable flap labeled 1 on each dot. Save the first respons
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What sum joins these groups?
+Write the addition sentence for all the dots.
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">┌───┐    ┌───┐
 │ ● │    │ ● │
@@ -25,6 +25,3 @@ What number is hiding?
 │ ●   ▧   │
 └─────────┘
   2 = 1 + □</pre>
-
-
-Invented for practice.

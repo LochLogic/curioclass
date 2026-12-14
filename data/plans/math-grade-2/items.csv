@@ -1,10 +1,10 @@
 item_id,stretch,unit,day,check,n,code,part,practice,judged,stem,answer,compute,value,path,figure,steps,samples,source,version,skill
-s01-X1a,1,1.1,1,exit,1,2.OA.B.2,mental-add,,key,What sum joins these groups?,1 + 1 = 2,1+1,2,,,,,,,m2-fluency-within-20
+s01-X1a,1,1.1,1,exit,1,2.OA.B.2,mental-add,,key,Write the addition sentence for all the dots.,1 + 1 = 2,1+1,2,,,,,,2,m2-fluency-within-20
 s01-X1b,1,1.1,1,exit,2,2.OA.B.2,mental-subtract,,key,What number is hiding?,1,2-1,1,,,,,,,m2-fluency-within-20
-s01-X2a,1,1.1,2,exit,1,2.OA.B.2,mental-add,,teacher,What addition sentence puts the total by itself on the left?,6 = 6 + 0 or 6 = 0 + 6.,,,,,The total 6 is alone on the left | the addends are 6 and 0 in either order,6 = 0 + 6 | 6 + 0 = 6,,,m2-fluency-within-20
-s01-X2b,1,1.1,2,exit,2,2.OA.B.2,mental-subtract,,teacher,What subtraction sentence takes all six away?,6 - 6 = 0 or 0 = 6 - 6.,,,,,The equation removes all 6 and gives 0; either equality direction is true.,0 = 6 - 6 | 6 - 6 = 6,,,m2-fluency-within-20
+s01-X2a,1,1.1,2,exit,1,2.OA.B.2,mental-add,,teacher,"Write an addition sentence with the total first, all by itself.",6 = 6 + 0 or 6 = 0 + 6.,,,,,The total 6 is alone on the left | the addends are 6 and 0 in either order,6 = 0 + 6 | 6 + 0 = 6,,2,m2-fluency-within-20
+s01-X2b,1,1.1,2,exit,2,2.OA.B.2,mental-subtract,,teacher,Write a subtraction sentence that takes all 6 away.,6 - 6 = 0 or 0 = 6 - 6.,,,,,The equation removes all 6 and gives 0; either equality direction is true.,0 = 6 - 6 | 6 - 6 = 6,,2,m2-fluency-within-20
 s01-X3,1,1.1,3,exit,1,2.OA.B.2,mental-subtract,,key,What number goes under both tears?,3,19-16,3,,,,,,,m2-fluency-within-20
-s01-X4,1,1.1,4,exit,1,2.OA.B.2,mental-add,,teacher,Which move uses the sum on the card?,Mark “Take one off 20.” The adjusted sum is 19.,,,,,Marks the one-off move from the supplied sum.,Take one off 20. | Count all the dots.,,,m2-fluency-within-20
+s01-X4,1,1.1,4,exit,1,2.OA.B.2,mental-add,,teacher,Which way uses the fact on the card?,Mark “Take one off 20.” The adjusted sum is 19.,,,,,Marks the one-off move from the supplied sum.,Take one off 20. | Count all the dots.,,2,m2-fluency-within-20
 s01-X5,1,1.1,5,exit,1,2.NBT.B.5,add-through-50,,teacher,"Three orders need 14, 16 and 13 envelopes. How many envelopes do we need altogether?","43. Draw 14, 16 and 13 with tens and ones. Make a new ten from any ten of the ones. Accept any clear way to show the new ten, such as circling ten ones, or crossing them out and drawing a ten. Any ten may be two fives.",,,,,"Three groups of tens and ones show 14, 16 and 13 | ten of the ones are clearly made into a new ten | the Total line says 43","Draws each order as 1 ten with 4, 6 and 3 ones, circles ten ones and writes 43. | Draws the same tens and ones and circles ten ones, but writes 42. | Draws 13 as 1 ten and 4 ones and writes 44. | Draws just 4 tens and 3 ones and writes 43.",,3,m2-fluency-within-100
 s01-X6a,1,1.1,6,exit,1,2.OA.B.2,mental-add,,key,What is 16 + 4?,20,16+4,20,,,,,,,m2-fluency-within-20
 s01-X6b,1,1.1,6,exit,2,2.OA.B.2,mental-subtract,,key,What is 19 - 1?,18,19-1,18,,,,,,,m2-fluency-within-20
@@ -57,19 +57,19 @@ s01-S13,1,1.4,19,end,17,2.OA.A.1,compare,,key,Lian has 3 more tiles than Ava. Av
 s01-S14,1,1.4,19,end,18,2.OA.A.1,compare,,key,Jo has 6 fewer clips than Ren. Ren has 20. What equation shows how many clips Jo has?,□ + 6 = 20; the square is 14. Accept equivalent equations for the same unknown.,20-6,14,,,,,,,m2-two-step-problems
 s01-R1,1,1.4,19,end,19,2.OA.B.2,mental-subtract,,teacher,"From 9 + 8 = 17, what seven other equations use the same facts?",8 + 9 = 17 | 17 = 9 + 8 | 17 = 8 + 9 | 17 - 9 = 8 | 17 - 8 = 9 | 8 = 17 - 9 | 9 = 17 - 8,,,,,Seven distinct equations beyond the supplied one | each uses the same parts 9 and 8 and total 17,"All seven other equations, including 8 = 17 - 9 and 9 = 17 - 8. | Refuses to include any equation that begins with the total 17 on its own.",,,m2-fluency-within-20
 s01-R2,1,1.4,19,end,20,2.OA.B.2,strategy,,teacher,How does one of your subtraction facts work?,Names the removed part and identifies the other part that remains from the same total.,,,,,"Identifies either 9 removed and 8 retained or 8 removed and 9 retained, from total 17.","17 has 9 and 8. When 9 is taken away, the 8 stays. | When I take away the 9, 9 stays.",,,m2-fluency-within-20
-s01-P1-01,1,1.1,1,practice,1,2.OA.B.2,mental-add,Retrieval,key,What is 3 + 5?,8,3+5,8,,,,,,,m2-fluency-within-20
-s01-P1-02,1,1.1,1,practice,2,2.OA.B.2,mental-subtract,Retrieval,key,What is 8 - 3?,5,8-3,5,,,,,,,m2-fluency-within-20
-s01-P1-03,1,1.1,1,practice,3,2.OA.B.2,mental-add,Retrieval,key,What is 9 + 4?,13,9+4,13,,,,,,,m2-fluency-within-20
-s01-P1-04,1,1.1,1,practice,4,2.OA.B.2,mental-subtract,Retrieval,key,What is 13 - 9?,4,13-9,4,,,,,,,m2-fluency-within-20
-s01-P1-05,1,1.1,1,practice,5,2.OA.B.2,mental-add,Retrieval,key,What is 6 + 3 when you start at 6?,9,6+3,9,,,,,,,m2-fluency-within-20
-s01-P1-06,1,1.1,1,practice,6,2.OA.A.1,add-to,Retrieval,key,Some cards are here. Two more arrive. Now there are 9. How many were here at first?,7,9-2,7,,,,,,,m2-fluency-within-20
-s01-P1-07,1,1.1,1,practice,7,2.OA.A.1,compare,Retrieval,key,Mark the dots without partners.,3 dots on the longer row.,7-4,3,,,,,,,m2-fluency-within-20
-s01-P1-08,1,1.1,1,practice,8,2.OA.A.1,take-from,Retrieval,key,There are 9 paper leaves. Two leave. Mark the leaves that stay.,7 leaves.,9-2,7,,,,,,,m2-fluency-within-20
-s01-P1-09,1,1.1,1,practice,9,2.OA.B.2,mental-add,Retrieval,key,Does 6 = 4 + 2 show the same amount on both sides?,True,6==4+2,True,,,,,,,m2-fluency-within-20
-s01-P1-10,1,1.1,1,practice,10,2.OA.B.2,mental-add,Retrieval,key,What number goes in the square?,4,7-3,4,,,,,,,m2-fluency-within-20
-s01-P1-11,1,1.1,1,practice,11,2.MD.D.10,graph-put-together,Retrieval,key,How many shapes are there altogether?,6,2+3+1,6,,,,,,,m2-picture-bar-graphs
-s01-P1-12,1,1.1,1,practice,12,2.MD.D.10,graph-compare,Retrieval,key,How many more squares than triangles?,2,3-1,2,,,,,,,m2-picture-bar-graphs
-s01-P3-equation,1,1.1,3,practice,1,2.OA.A.1,add-to,Model,teacher,What equation shows the missing change?,"An equation matching the drawn arrival, with a square for the change. For the modeled case, 10 + □ = 12.",,,,,The square represents the arrival | the two sides represent the same total.,10 + □ = 12 from the arrival drawing | 10 + 12 = □,,,m2-fluency-within-20
+s01-P1-01,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 3 + 5?,8,3+5,8,,,,,,,m2-fluency-within-20
+s01-P1-02,1,1.1,1,practice,2,2.OA.B.2,mental-subtract,On your own,key,What is 8 - 3?,5,8-3,5,,,,,,,m2-fluency-within-20
+s01-P1-03,1,1.1,1,practice,3,2.OA.B.2,mental-add,On your own,key,What is 9 + 4?,13,9+4,13,,,,,,,m2-fluency-within-20
+s01-P1-04,1,1.1,1,practice,4,2.OA.B.2,mental-subtract,On your own,key,What is 13 - 9?,4,13-9,4,,,,,,,m2-fluency-within-20
+s01-P1-05,1,1.1,1,practice,5,2.OA.B.2,mental-add,On your own,key,What is 6 + 3 when you start at 6?,9,6+3,9,,,,,,,m2-fluency-within-20
+s01-P1-06,1,1.1,1,practice,6,2.OA.A.1,add-to,On your own,key,Some cards are here. Two more arrive. Now there are 9. How many were here at first?,7,9-2,7,,,,,,,m2-fluency-within-20
+s01-P1-07,1,1.1,1,practice,7,2.OA.A.1,compare,On your own,key,Mark the dots without partners.,3 dots on the longer row.,7-4,3,,,,,,,m2-fluency-within-20
+s01-P1-08,1,1.1,1,practice,8,2.OA.A.1,take-from,On your own,key,There are 9 paper leaves. Two leave. Mark the leaves that stay.,7 leaves.,9-2,7,,,,,,,m2-fluency-within-20
+s01-P1-09,1,1.1,1,practice,9,2.OA.B.2,mental-add,On your own,key,Does 6 = 4 + 2 show the same amount on both sides?,True,6==4+2,True,,,,,,,m2-fluency-within-20
+s01-P1-10,1,1.1,1,practice,10,2.OA.B.2,mental-add,On your own,key,What number goes in the square?,4,7-3,4,,,,,,,m2-fluency-within-20
+s01-P1-11,1,1.1,1,practice,11,2.MD.D.10,graph-put-together,On your own,key,How many shapes are there altogether?,6,2+3+1,6,,,,,,,m2-picture-bar-graphs
+s01-P1-12,1,1.1,1,practice,12,2.MD.D.10,graph-compare,On your own,key,How many more squares than triangles?,2,3-1,2,,,,,,,m2-picture-bar-graphs
+s01-P3-equation,1,1.1,3,practice,1,2.OA.A.1,add-to,Together,teacher,What equation shows the missing change?,"An equation matching the drawn arrival, with a square for the change. For the modeled case, 10 + □ = 12.",,,,,The square represents the arrival | the two sides represent the same total.,10 + □ = 12 from the arrival drawing | 10 + 12 = □,,,m2-fluency-within-20
 s01-P10-labels,1,1.2,10,practice,1,2.MD.D.10,draw-picture,Pairs,teacher,What label belongs under both green groups?,Green in both graphs; the label refers to the same category and count.,,,,,Both green records refer to the same category; accept a copied label or equivalent mark.,Writes Green on both labels. | Labels the green bar Red.,,,m2-picture-bar-graphs
 s01-P11-parts,1,1.2,11,practice,1,2.OA.A.1,take-apart,Parts,teacher,What two parts make 16?,"Any two nonnegative whole-number counts with sum 16, for example 13 and 3.",,,,,Both parts are recorded and together account for all 16.,13 and 3 | 12 and 3,,,m2-two-step-problems
 s01-P13-labels,1,1.3,13,practice,1,2.OA.A.1,compare,Pairs,teacher,Where do the labels belong on your tape?,"Given labels belong to the two whole lengths, and the square identifies the gap.",,,,,Common start | given labels match the given lengths | square lies on the gap.,Labels both whole tapes and marks the unmatched span with a square. | Puts the square on the entire longer tape.,,,m2-one-step-problems
@@ -871,54 +871,54 @@ s09-P160-retry-4,9,9.3,160,practice,1,2.OA.A.1,two-step-story,,key,"Jo sets out 
 s09-P160-retry-5,9,9.3,160,practice,2,2.OA.A.1,split-both,,teacher,Split 39 rings into two nonempty groups.,Any two positive whole numbers summing to 39.,,,,,Give immediate private feedback on the requested mark. Accept equivalent sound drawings.,Shown: Any two positive whole numbers summing to 39. | Not yet seen: 20 and 20.,,,m2-two-step-problems
 s09-P160-retry-6,9,9.3,160,practice,3,2.OA.A.1,compare-larger,,key,"A blue tray holds 38 rings, 15 fewer than a plain tray. How many does the plain tray hold?",53,38+15,53,,,Give immediate private feedback on the requested mark. Accept equivalent sound drawings.,,,,m2-two-step-problems
 s09-P160-retry-7,9,9.3,160,practice,4,2.OA.A.1,take-change,,teacher,What question fits 69 − □ = 47?,How many were taken out?,,,,,Give immediate private feedback on the requested mark. Accept equivalent sound drawings.,Shown: How many were taken out? | Not yet seen: How many are left?,,,m2-two-step-problems
-s01-P1-13,1,1.1,1,practice,1,2.OA.B.2,mental-add,Partner practice,key,What is 5 + 2?,7,5+2,7,,,,,,,m2-fluency-within-20
-s01-P1-14,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Partner practice,key,What is 7 - 2?,5,7-2,5,,,,,,,m2-fluency-within-20
-s01-P1-15,1,1.1,1,practice,1,2.OA.B.2,mental-add,Partner practice,key,What is 4 + 4?,8,4+4,8,,,,,,,m2-fluency-within-20
-s01-P1-16,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Partner practice,key,What is 10 - 4?,6,10-4,6,,,,,,,m2-fluency-within-20
-s01-W1a,1,1.1,1,practice,1,2.OA.B.2,mental-add,Warm-up hook,key,How many dots are there altogether?,6,4+2,6,,,,,,,m2-fluency-within-20
-s01-W1b,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Warm-up hook,key,How many dots are left without a partner?,2,4-2,2,,,,,,,m2-fluency-within-20
+s01-P1-13,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 5 + 2?,7,5+2,7,,,,,,,m2-fluency-within-20
+s01-P1-14,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 7 - 2?,5,7-2,5,,,,,,,m2-fluency-within-20
+s01-P1-15,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 4 + 4?,8,4+4,8,,,,,,,m2-fluency-within-20
+s01-P1-16,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 10 - 4?,6,10-4,6,,,,,,,m2-fluency-within-20
+s01-W1a,1,1.1,1,practice,1,2.OA.B.2,mental-add,Warm-up,key,How many dots are there altogether?,6,4+2,6,,,,,,,m2-fluency-within-20
+s01-W1b,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,How many dots are left without a partner?,2,4-2,2,,,,,,,m2-fluency-within-20
 s01-W2a,1,1.1,2,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 3?,9,6+3,9,,,,,,,m2-fluency-within-20
 s01-W2b,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 9 - 3?,6,9-3,6,,,,,,,m2-fluency-within-20
-s01-K2-1,1,1.1,2,example,1,2.OA.B.2,mental-add,Model,teacher,What equations do 5 and 2 make on a ten-frame?,"5 + 2 = 7, 2 + 5 = 7, 7 = 5 + 2, 7 = 2 + 5, 7 - 5 = 2, 2 = 7 - 5, 7 - 2 = 5, 5 = 7 - 2.",,,,,"Start with an empty frame: it holds 0. | Slide in 5 squares, then 2 more: 5 + 2 = 7, and 2 + 5 = 7 with the parts in the other order. | Read the same frame from the total: 7 = 5 + 2 and 7 = 2 + 5. Equals means is the same amount as. | Slide the 5 off: 7 - 5 = 2, also written 2 = 7 - 5. The 5 are gone; the 2 stay. | Put the 5 back and slide the 2 off: 7 - 2 = 5, also written 5 = 7 - 2.","All eight equations, each matched to the frame | 7 - 5 = 5, giving the removed part as what stays (error J)",,,m2-fluency-within-20
-s01-P2-1,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Pairs,key,What is 7 - 4?,3,7-4,3,,,,,,,m2-fluency-within-20
-s01-P2-2,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Pairs,key,What is 8 - 4?,4,8-4,4,,,,,,,m2-fluency-within-20
-s01-P2-3,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Pairs,key,What is 5 - 3?,2,5-3,2,,,,,,,m2-fluency-within-20
+s01-K2-1,1,1.1,2,example,1,2.OA.B.2,mental-add,Teach,teacher,What equations do 5 and 2 make on a ten-frame?,"5 + 2 = 7, 2 + 5 = 7, 7 = 5 + 2, 7 = 2 + 5, 7 - 5 = 2, 2 = 7 - 5, 7 - 2 = 5, 5 = 7 - 2.",,,,,"Start with an empty frame: it holds 0. | Slide in 5 squares, then 2 more: 5 + 2 = 7, and 2 + 5 = 7 with the parts in the other order. | Read the same frame from the total: 7 = 5 + 2 and 7 = 2 + 5. Equals means is the same amount as. | Slide the 5 off: 7 - 5 = 2, also written 2 = 7 - 5. The 5 are gone; the 2 stay. | Put the 5 back and slide the 2 off: 7 - 2 = 5, also written 5 = 7 - 2.","All eight equations, each matched to the frame | 7 - 5 = 5, giving the removed part as what stays (error J)",,,m2-fluency-within-20
+s01-P2-1,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 7 - 4?,3,7-4,3,,,,,,,m2-fluency-within-20
+s01-P2-2,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 8 - 4?,4,8-4,4,,,,,,,m2-fluency-within-20
+s01-P2-3,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 5 - 3?,2,5-3,2,,,,,,,m2-fluency-within-20
 s01-W3a,1,1.1,3,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 4?,10,6+4,10,,,,,,,m2-fluency-within-20
 s01-W3b,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 12 - 4?,8,12-4,8,,,,,,,m2-fluency-within-20
-s01-K3-1,1,1.1,3,example,1,2.OA.A.1,add-to,Model,teacher,Mika has 10 paper seals. Mika gets some more. Now Mika has 12. How many did Mika get?,2. The equation is 10 + □ = 12.,,,,,"Fill one frame with the 10 seals Mika has at first. | Before any adding, put the square where the unknown is: on the part that came in. Write 10 + □ = 12. | Add squares to the second frame, counting on from 10: eleven, twelve. Stop at 12. | Two squares came in, so the square is 2. Check: 10 + 2 = 12.","10 + □ = 12, square 2, pointing to the added part | 10 + 12 = 22, adding the given numbers (error F)",,,m2-fluency-within-20
-s01-P3-1,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Pairs,key,10 + □ = 14. What number is missing?,4,14-10,4,,,,,,,m2-fluency-within-20
-s01-P3-2,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Pairs,key,15 - □ = 8. What number is missing?,7,15-8,7,,,,,,,m2-fluency-within-20
-s01-P3-3,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Pairs,key,□ + 6 = 13. What number is missing?,7,13-6,7,,,,,,,m2-fluency-within-20
-s01-P3-4,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Pairs,key,9 + □ = 12. What number is missing?,3,12-9,3,,,,,,,m2-fluency-within-20
-s01-P3-5,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Pairs,key,17 - 4 = □. What number is missing?,13,17-4,13,,,,,,,m2-fluency-within-20
+s01-K3-1,1,1.1,3,example,1,2.OA.A.1,add-to,Teach,teacher,Mika has 10 paper seals. Mika gets some more. Now Mika has 12. How many did Mika get?,2. The equation is 10 + □ = 12.,,,,,"Fill one frame with the 10 seals Mika has at first. | Before any adding, put the square where the unknown is: on the part that came in. Write 10 + □ = 12. | Add squares to the second frame, counting on from 10: eleven, twelve. Stop at 12. | Two squares came in, so the square is 2. Check: 10 + 2 = 12.","10 + □ = 12, square 2, pointing to the added part | 10 + 12 = 22, adding the given numbers (error F)",,,m2-fluency-within-20
+s01-P3-1,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Together,key,10 + □ = 14. What number is missing?,4,14-10,4,,,,,,,m2-fluency-within-20
+s01-P3-2,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,15 - □ = 8. What number is missing?,7,15-8,7,,,,,,,m2-fluency-within-20
+s01-P3-3,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,□ + 6 = 13. What number is missing?,7,13-6,7,,,,,,,m2-fluency-within-20
+s01-P3-4,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,Together,key,9 + □ = 12. What number is missing?,3,12-9,3,,,,,,,m2-fluency-within-20
+s01-P3-5,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,17 - 4 = □. What number is missing?,13,17-4,13,,,,,,,m2-fluency-within-20
 s01-W4a,1,1.1,4,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 5 + 3?,8,5+3,8,,,,,,,m2-fluency-within-20
 s01-W4b,1,1.1,4,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 10 - 6?,4,10-6,4,,,,,,,m2-fluency-within-20
-s01-P4-1,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,key,What is 8 + 8?,16,8+8,16,,,,,,,m2-fluency-within-20
-s01-P4-2,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,key,What is 8 + 7?,15,8+7,15,,,,,,,m2-fluency-within-20
-s01-P4-3,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,key,What is 2 + 3?,5,2+3,5,,,,,,,m2-fluency-within-20
-s01-P4-4,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,teacher,How can you find 8 + 8?,"16, by any true route such as recall, a double, one more or less than a double, or make a ten.",8+8,16,,,The total is right | the route named gives that total without counting all,"16: I just know, or a double | counts every square from one (error B)",,,m2-fluency-within-20
-s01-P4-5,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,teacher,How can you find 7 + 7?,"14, by any true route such as recall, a double, one more or less than a double, or make a ten.",7+7,14,,,The total is right | the route named gives that total without counting all,14: a double | counts every square from one (error B),,,m2-fluency-within-20
-s01-P4-6,1,1.1,4,practice,1,2.OA.B.2,mental-add,Routes,teacher,How can you find 7 + 6?,"13, by any true route such as recall, a double, one more or less than a double, or make a ten.",7+6,13,,,The total is right | the route named gives that total without counting all,"13: 7 + 7 = 14, one less | 14, using the double without one less (error B)",,,m2-fluency-within-20
-s01-P4-7,1,1.1,4,practice,1,2.OA.B.2,mental-subtract,Routes,teacher,How can you find 8 - 4?,"4, by any true route such as recall, a double, one more or less than a double, or make a ten.",8-4,4,,,The total is right | the route named gives that total without counting all,4: 4 + 4 = 8 | counts back and says 5 (error A),,,m2-fluency-within-20
+s01-P4-1,1,1.1,4,practice,1,2.OA.B.2,mental-add,Teach,key,What is 8 + 8?,16,8+8,16,,,,,,,m2-fluency-within-20
+s01-P4-2,1,1.1,4,practice,1,2.OA.B.2,mental-add,Teach,key,What is 8 + 7?,15,8+7,15,,,,,,,m2-fluency-within-20
+s01-P4-3,1,1.1,4,practice,1,2.OA.B.2,mental-add,Together,key,What is 2 + 3?,5,2+3,5,,,,,,,m2-fluency-within-20
+s01-P4-4,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,teacher,How can you find 8 + 8?,"16, by any true route such as recall, a double, one more or less than a double, or make a ten.",8+8,16,,,The total is right | the route named gives that total without counting all,"16: I just know, or a double | counts every square from one (error B)",,,m2-fluency-within-20
+s01-P4-5,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,teacher,How can you find 7 + 7?,"14, by any true route such as recall, a double, one more or less than a double, or make a ten.",7+7,14,,,The total is right | the route named gives that total without counting all,14: a double | counts every square from one (error B),,,m2-fluency-within-20
+s01-P4-6,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,teacher,How can you find 7 + 6?,"13, by any true route such as recall, a double, one more or less than a double, or make a ten.",7+6,13,,,The total is right | the route named gives that total without counting all,"13: 7 + 7 = 14, one less | 14, using the double without one less (error B)",,,m2-fluency-within-20
+s01-P4-7,1,1.1,4,practice,1,2.OA.B.2,mental-subtract,On your own,teacher,How can you find 8 - 4?,"4, by any true route such as recall, a double, one more or less than a double, or make a ten.",8-4,4,,,The total is right | the route named gives that total without counting all,4: 4 + 4 = 8 | counts back and says 5 (error A),,,m2-fluency-within-20
 s01-W5a,1,1.1,5,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 7?,13,6+7,13,,,,,,,m2-fluency-within-20
 s01-W5b,1,1.1,5,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 - 3?,10,13-3,10,,,,,,,m2-fluency-within-20
-s01-K5-1,1,1.1,5,example,1,2.NBT.B.5,add-through-50,Model,teacher,One pile has 17 squares. Another pile has 15. How many squares are there altogether?,32,,,,,"Show 17 as one ten strip and 7 loose ones, and 15 as one ten strip and 5 loose ones. | Put the tens together: two tens. | Put the ones together: 7 and 5 make 12 loose ones. | Ten of the 12 ones make a new ten; circle them and swap them for a strip. 2 ones are left. | Three tens and two ones: 32. Write 17 + 15 = 32 beside the drawing.","Three tens and two ones, 32, with a circled new ten | Two tens and twelve ones written as 212, or 31 after counting 17 as a step (error A)",,,m2-fluency-within-100
-s01-P5-1,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Piles,key,What is 18 + 14?,32,18+14,32,,,,,,,m2-fluency-within-100
-s01-P5-2,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Piles,key,What is 25 + 12?,37,25+12,37,,,,,,,m2-fluency-within-100
-s01-P5-3,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Piles,key,What is 19 + 16?,35,19+16,35,,,,,,,m2-fluency-within-100
-s01-P5-4,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Piles,key,What is 26 + 15?,41,26+15,41,,,,,,,m2-fluency-within-100
+s01-K5-1,1,1.1,5,example,1,2.NBT.B.5,add-through-50,Teach,teacher,One pile has 17 squares. Another pile has 15. How many squares are there altogether?,32,,,,,"Show 17 as one ten strip and 7 loose ones, and 15 as one ten strip and 5 loose ones. | Put the tens together: two tens. | Put the ones together: 7 and 5 make 12 loose ones. | Ten of the 12 ones make a new ten; circle them and swap them for a strip. 2 ones are left. | Three tens and two ones: 32. Write 17 + 15 = 32 beside the drawing.","Three tens and two ones, 32, with a circled new ten | Two tens and twelve ones written as 212, or 31 after counting 17 as a step (error A)",,,m2-fluency-within-100
+s01-P5-1,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Together,key,What is 18 + 14?,32,18+14,32,,,,,,,m2-fluency-within-100
+s01-P5-2,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,Together,key,What is 25 + 12?,37,25+12,37,,,,,,,m2-fluency-within-100
+s01-P5-3,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 19 + 16?,35,19+16,35,,,,,,,m2-fluency-within-100
+s01-P5-4,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 26 + 15?,41,26+15,41,,,,,,,m2-fluency-within-100
 s01-W6a,1,1.1,6,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 2?,9,7+2,9,,,,,,,m2-fluency-within-20
 s01-W6b,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 - 5?,6,11-5,6,,,,,,,m2-fluency-within-20
-s01-P6-1,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,Games,key,8 - 4 = □,4,8-4,4,,,,,,,m2-fluency-within-20
-s01-P6-2,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,Games,key,10 - 4 = □,6,10-4,6,,,,,,,m2-fluency-within-20
-s01-P6-3,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,Games,key,17 - 10 = □,7,17-10,7,,,,,,,m2-fluency-within-20
-s01-P6-4,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,Games,key,11 - 6 = □,5,11-6,5,,,,,,,m2-fluency-within-20
-s01-P6-5,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Games,key,What is 24 + 12?,36,24+12,36,,,,,,,m2-fluency-within-100
-s01-P6-6,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Games,key,What is 23 + 15?,38,23+15,38,,,,,,,m2-fluency-within-100
-s01-P6-7,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Games,key,What is 31 + 17?,48,31+17,48,,,,,,,m2-fluency-within-100
-s01-P6-8,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Games,key,What is 27 + 19?,46,27+19,46,,,,,,,m2-fluency-within-100
-s01-P6-9,1,1.1,6,practice,1,2.OA.A.1,add-to,Games,key,12 + □ = 17. What number is missing?,5,17-12,5,,,,,,,m2-fluency-within-20
-s01-P6-10,1,1.1,6,practice,1,2.OA.A.1,take-from,Games,key,17 - □ = 12. What number is missing?,5,17-12,5,,,,,,,m2-fluency-within-20
+s01-P6-1,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,On your own,key,8 - 4 = □,4,8-4,4,,,,,,,m2-fluency-within-20
+s01-P6-2,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,On your own,key,10 - 4 = □,6,10-4,6,,,,,,,m2-fluency-within-20
+s01-P6-3,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,On your own,key,17 - 10 = □,7,17-10,7,,,,,,,m2-fluency-within-20
+s01-P6-4,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,On your own,key,11 - 6 = □,5,11-6,5,,,,,,,m2-fluency-within-20
+s01-P6-5,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Teach,key,What is 24 + 12?,36,24+12,36,,,,,,,m2-fluency-within-100
+s01-P6-6,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Together,key,What is 23 + 15?,38,23+15,38,,,,,,,m2-fluency-within-100
+s01-P6-7,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Partners,key,What is 31 + 17?,48,31+17,48,,,,,,,m2-fluency-within-100
+s01-P6-8,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,Partners,key,What is 27 + 19?,46,27+19,46,,,,,,,m2-fluency-within-100
+s01-P6-9,1,1.1,6,practice,1,2.OA.A.1,add-to,Together,key,12 + □ = 17. What number is missing?,5,17-12,5,,,,,,,m2-fluency-within-20
+s01-P6-10,1,1.1,6,practice,1,2.OA.A.1,take-from,Together,key,17 - □ = 12. What number is missing?,5,17-12,5,,,,,,,m2-fluency-within-20
 s01-W7a,1,1.2,7,practice,1,2.MD.D.10,graph-put-together,Warm-up,key,How many objects are there altogether?,8,5+2+1,8,,,,,,,m2-picture-bar-graphs
 s01-W7b,1,1.2,7,practice,1,2.MD.D.10,graph-compare,Warm-up,key,How many more caps than pencils?,3,5-2,3,,,,,,,m2-picture-bar-graphs
 s01-P7-1,1,1.2,7,practice,1,2.MD.D.10,graph-put-together,Sort,key,Five dark shapes and two light shapes. How many shapes in all?,7,5+2,7,,,,,,,m2-picture-bar-graphs
@@ -1002,3 +1002,41 @@ s01-W18a,1,1.4,18,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 3 + 8?,11,3
 s01-W18b,1,1.4,18,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 - 10?,4,14-10,4,,,,,,,m2-fluency-within-20
 s01-W19a,1,1.4,19,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 9?,15,6+9,15,,,,,,,m2-fluency-within-20
 s01-W19b,1,1.4,19,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 - 6?,5,11-6,5,,,,,,,m2-fluency-within-20
+s01-P1-17,1,1.1,1,practice,1,2.OA.B.2,mental-add,Together,key,What is 9 + 1?,10,9+1,10,,,,,,,m2-fluency-within-20
+s01-P1-18,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Together,key,What is 8 - 2?,6,8-2,6,,,,,,,m2-fluency-within-20
+s01-P1-19,1,1.1,1,practice,1,2.OA.B.2,mental-add,Together,key,What is 5 + 5?,10,5+5,10,,,,,,,m2-fluency-within-20
+s01-P1-20,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,Together,key,What is 7 - 5?,2,7-5,2,,,,,,,m2-fluency-within-20
+s01-P1-21,1,1.1,1,practice,1,2.OA.B.2,mental-add,Together,key,What is 6 + 2?,8,6+2,8,,,,,,,m2-fluency-within-20
+s01-P1-22,1,1.1,1,practice,1,2.OA.B.2,mental-add,Together,key,What is 4 + 2?,6,4+2,6,,,,,,,m2-fluency-within-20
+s01-P1-23,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 3 + 3?,6,3+3,6,,,,,,,m2-fluency-within-20
+s01-P1-24,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 8 + 2?,10,8+2,10,,,,,,,m2-fluency-within-20
+s01-P1-25,1,1.1,1,practice,1,2.OA.B.2,mental-add,On your own,key,What is 9 + 2?,11,9+2,11,,,,,,,m2-fluency-within-20
+s01-P1-26,1,1.1,1,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 6 - 3?,3,6-3,3,,,,,,,m2-fluency-within-20
+s01-P2-8,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Together,key,2 + 4 = 6. What is 6 - 4?,2,6-4,2,,,,,,,m2-fluency-within-20
+s01-P2-9,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,Together,key,7 = 4 + □. What number goes in the square?,3,7-4,3,,,,,,,m2-fluency-within-20
+s01-P2-4,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,6 + 2 = 8. What is 8 - 2?,6,8-2,6,,,,,,,m2-fluency-within-20
+s01-P2-5,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,9 + 1 = 10. What is 10 - 1?,9,10-1,9,,,,,,,m2-fluency-within-20
+s01-P2-6,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,8 = 6 + □. What number goes in the square?,2,8-6,2,,,,,,,m2-fluency-within-20
+s01-P2-7,1,1.1,2,practice,1,2.OA.B.2,mental-subtract,On your own,key,9 = 7 + □. What number goes in the square?,2,9-7,2,,,,,,,m2-fluency-within-20
+s01-P3-6,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,10 + □ = 17. What number is missing?,7,17-10,7,,,,,,,m2-fluency-within-20
+s01-P3-7,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,13 - □ = 10. What number is missing?,3,13-10,3,,,,,,,m2-fluency-within-20
+s01-P3-8,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,□ + 4 = 12. What number is missing?,8,12-4,8,,,,,,,m2-fluency-within-20
+s01-P3-9,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,18 - □ = 9. What number is missing?,9,18-9,9,,,,,,,m2-fluency-within-20
+s01-P3-10,1,1.1,3,practice,1,2.OA.B.2,mental-subtract,On your own,key,□ + 5 = 11. What number is missing?,6,11-5,6,,,,,,,m2-fluency-within-20
+s01-P4-8,1,1.1,4,practice,1,2.OA.B.2,mental-add,Together,key,What is 3 + 4?,7,3+4,7,,,,,,,m2-fluency-within-20
+s01-P4-9,1,1.1,4,practice,1,2.OA.B.2,mental-add,Together,key,What is 7 + 8?,15,7+8,15,,,,,,,m2-fluency-within-20
+s01-P4-10,1,1.1,4,practice,1,2.OA.B.2,mental-subtract,Together,key,What is 18 - 9?,9,18-9,9,,,,,,,m2-fluency-within-20
+s01-P4-11,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,key,What is 10 + 10?,20,10+10,20,,,,,,,m2-fluency-within-20
+s01-P4-12,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,key,What is 9 + 10?,19,9+10,19,,,,,,,m2-fluency-within-20
+s01-P4-13,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,key,What is 9 + 9?,18,9+9,18,,,,,,,m2-fluency-within-20
+s01-P4-14,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,key,What is 4 + 7?,11,4+7,11,,,,,,,m2-fluency-within-20
+s01-P4-15,1,1.1,4,practice,1,2.OA.B.2,mental-add,On your own,key,What is 8 + 4?,12,8+4,12,,,,,,,m2-fluency-within-20
+s01-P4-16,1,1.1,4,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 20 - 10?,10,20-10,10,,,,,,,m2-fluency-within-20
+s01-P5-5,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 32 + 15?,47,32+15,47,,,,,,,m2-fluency-within-100
+s01-P5-6,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 28 + 11?,39,28+11,39,,,,,,,m2-fluency-within-100
+s01-P5-7,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 35 + 7?,42,35+7,42,,,,,,,m2-fluency-within-100
+s01-P5-8,1,1.1,5,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 19 + 19?,38,19+19,38,,,,,,,m2-fluency-within-100
+s01-P6-11,1,1.1,6,practice,1,2.OA.B.2,mental-add,On your own,key,What is 10 + 7?,17,10+7,17,,,,,,,m2-fluency-within-20
+s01-P6-12,1,1.1,6,practice,1,2.OA.B.2,mental-subtract,On your own,key,What is 12 - 8?,4,12-8,4,,,,,,,m2-fluency-within-20
+s01-P6-13,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 33 + 14?,47,33+14,47,,,,,,,m2-fluency-within-100
+s01-P6-14,1,1.1,6,practice,1,2.NBT.B.5,add-through-50,On your own,key,What is 18 + 23?,41,18+23,41,,,,,,,m2-fluency-within-100
