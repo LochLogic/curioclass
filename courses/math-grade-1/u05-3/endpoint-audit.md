@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 107 model only. Point from four of the present singles and six arriving singles to a tenth strip. Cover this page before the exit. Before class set aside key-practice.md.
+teacher_note: Day 107 Model, then each child audits one step on it at the end of Captions. Point from four of the present singles and six arriving singles to a tenth strip. Cover this page before the exit. Before class set aside key-practice.md.
 ---
 # Check a step
 

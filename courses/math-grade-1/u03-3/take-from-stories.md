@@ -13,4 +13,4 @@ teacher_note: Teacher reads one card at a time; every story is invented for prac
 <p style="font-size:16pt;margin:4px 0"><b>Story 1.</b> Invented for practice. Rin had 15 paper cards. Rin gave away 4. How many are left?</p>
 <p style="font-size:16pt;margin:4px 0"><b>Story 2.</b> Invented for practice. Rin had 18 paper stamps. Rin used some. 15 are left. How many did Rin use?</p>
 <p style="font-size:16pt;margin:4px 0"><b>Story 3.</b> Invented for practice. Rin had 16 paper beads. 2 rolled off the table. How many are on the table?</p>
-<p style="font-size:16pt;margin:4px 0"><b>Story 4.</b> Invented for practice. Rin had 19 paper stickers. Rin gave some away. 13 are left. How many did Rin give away?</p>
+<p style="font-size:16pt;margin:4px 0"><b>Story 4.</b> Invented for practice. Rin had 14 paper stars. Rin gave some away. 11 are left. How many did Rin give away?</p>

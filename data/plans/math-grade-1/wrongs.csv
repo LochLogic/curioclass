@@ -242,7 +242,7 @@ s04-A92tens,72 < 68 after saying the left is greater,,,D,Writes the opposite sig
 s04-A92ones,24 > 29 after saying the left is less,,,D,Writes the opposite sign despite correctly comparing.
 s04-A92equal,One side is 8,,,A,Counts each rod on just one side as one one.
 s04-A92difference,5 ones,8-3,5,A,Counts each remaining stick as one one.
-s05-R96a,7,1+6,7,D,Counts the circled group as one square.
+s05-R96a,7,1+6,7,x,Counts the circled group as one square. No letter; the miss goes to day 97 Rebuild bundles.
 s05-R96b,6,4+2,6,D,Reads the four ten-strips as four singles.
 s05-X96a,11,5+3+3,11,D,"Counts five tens as five singles, alongside the two sets of three singles."
 s05-X96b,39,34+5,39,C,Treats the five added strips as five singles.
@@ -263,12 +263,8 @@ s05-X103,71,72+9-10,71,A,Discards the traded ten.
 s05-X103,91,72+9+10,91,B,Keeps both the traded ten and its ten loose ones.
 s05-X104,76,29+57-10,76,A,Drops the ten from the sixteen loose ones.
 s05-X104,96,29+57+10,96,B,Keeps ten loose ones that are already a strip.
-s05-X105,64,46+28-10,64,A,Throws away ten while pooling the ones.
-s05-X105,56,46+2+8,56,C,"Adds two singles in place of two strips, followed by eight singles."
 s05-X106,63,57+16-10,63,A,Discards ten singles without making a new strip.
 s05-X106,83,70+13,83,B,Draws seven tens and all thirteen loose ones at the finish.
-s05-X107,85 + 15 = 90 = 100,,,E,Links unequal amounts with equals.
-s05-X107,90,85+15-10,90,A,Keeps only the nine old tens after trading ten singles.
 s05-X108,62,49+23-10,62,A,Drops the new ten.
 s05-X108,82,49+23+10,82,B,Keeps the exchanged singles and their strip.
 s05-X109,57,38+29-10,57,A,Loses the exchanged ten.
@@ -733,3 +729,7 @@ s03-P55r-1,"7, the first two mats added and the seven left out",3+4,7,M,Use the 
 s03-K56-1,"15, one moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
 s03-P56-3,"18, one moved and all eight still counted",10+8,18,C,Use the letter only when the marks or words show this reasoning.
 s03-P56-1,"13, two moved and all three still counted",10+3,13,C,Use the letter only when the marks or words show this reasoning.
+s05-X105,Two singles marked for the 20 in 46 + 20,,,C,Treats the 20 added to 46 as two ones.
+s05-X105,28 marked for one way only,,,x,The comparison is not yet shown; no letter.
+s05-X107,79 + 13 = 80 = 92,,,E,Links unequal amounts with equals.
+s05-X107,82,79+13-10,82,A,Drops the new ten made from twelve ones.

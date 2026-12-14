@@ -2,9 +2,9 @@
 piece: blank
 course: math-grade-1
 unit: 3.1
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Day 42 Matching builds and written task: pairs build six, eight and nine two ways on two frames, write an expression under each build and draw a line between equal amounts.
+teacher_note: Day 42 Matching builds and written task: pairs build six, eight and nine two ways with counters on their two personal frames; each child then draws each build as dots in one frame here and writes its expression in the box under it. No counters go on this sheet.
 ---
 # Two-build record
 
