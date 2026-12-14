@@ -66,7 +66,7 @@ Setup: E48. One ten-stick and a card hiding some loose ones; "13 in all" is prin
 - 13, the whole put for the hidden part (F).
 - 12, the stick counted as one (B).
 
-Shape: Write the hidden ones of a teen drawing. Teen builds make a named teen from a tower and visible cubes; only the day 48 model covers ones, and it uses fifteen and sixteen.
+Shape: Write the hidden ones of a teen drawing. Teen builds make a named teen from a tower and visible cubes; only the day 48 model covers ones, and it uses eighteen and sixteen.
 
 ## E49 (s03-X49)
 

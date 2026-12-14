@@ -154,7 +154,7 @@ s03-M3e,"A different numeral, 7",6-0+1,7,,"A wrong numeral alone gets a note, ne
 s03-M3f,"A different numeral, 1",4-4+1,1,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
 s03-S67,"11, a five left out",5+6,11,D,Use the letter only when the marks or words show this reasoning.
 s03-S67-story,Tells a story with only two groups,,,D,Use the letter only when the marks or words show this reasoning.
-s03-P67,Rings a five and the six and says ten,5+6,11,D,Use the letter only when the marks or words show this reasoning.
+s03-P67,"Rings the two fives, says ten and stops, the six dropped",5+5,10,D,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"Says ""six take away sixteen is ten too"" in the spoken reason",,,E,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"9, a wrong numeral",16-6-1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
 s03-T67a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
@@ -355,34 +355,6 @@ s07-AS2-write,Writes 8:06.,,,H,Error H. See the unit 7 register for a fresh repa
 s07-AS2-draw,Draws the short hand exactly at 11.,,,F,Error F. See the unit 7 register for a fresh repair.
 s07-AS2-draw,Draws the short hand at 6 and the long one at the midpoint.,,,G,Error G. See the unit 7 register for a fresh repair.
 s07-P129-equality-retry,Says no because 20 should come right after the equal sign.,,,,"Record as Error L in Unit 6. This retry follows the Unit 6 handback, so it has no Unit 7 letter."
-s08-X151,6,3+3+1-1,6,A,Starts one set of new counts at the held amount.
-s08-X151,5,3+3+1-2,5,A,Starts both sets of new counts at the held amount.
-s08-X152,4 + 4 = 7,4+4-1,7,A,Starts the four new counts with four.
-s08-X156,13 extra beads,12+1,13,D,Adds both exposed amounts.
-s08-X156,12 extra beads,12-1+1,12,A,Counts the first already matched bead again.
-s08-X156b,12 + 1 = 13,12+1,13,D,Adds the two groups rather than finding their difference.
-s08-P156-fewer,13,12+1,13,D,Adds both exposed amounts.
-s08-X157,37,9+28,37,E,Counts every ten-stick as one square.
-s08-X157,109,8*10+1+28,109,E,Counts one of nine ten-sticks as one square.
-s08-X158,Crosses out one loose square for the new stick,8*10+18,98,E,Treats the new ten-stick as one loose square.
-s08-X159,Six sticks and three loose squares,6*10+3,63,G,Checks the stick count alone.
-s08-X159b,Checks six sticks only,,,G,Treats one marked clue as sufficient.
-s08-X160,Nine tens and four ones,9*10+4,94,G,Checks the tens alone.
-s08-R1a,Circles one loose square,,,E,Treats the stick it trades for as one loose square.
-s08-R1b,317,300+17,317,F,Joins stick and loose-square counts as adjacent digits.
-s08-R2a,68 fits both clues,,,G,Accepts the candidate after checking only tens.
-s08-R2b,68,60+8,68,G,Keeps the original without testing the ones.
-s08-R2c,Six tens so it fits,,,G,Checks just one of the two clues.
-s08-X157b,"97, 98, 99, 100, 101, 102, 103, 104",97+7,104,A,Uses the printed start as the first new hook.
-s08-P155-check,19 − 4 − 2 − 3 = 11,19-(4+2+3)+1,11,A,Counts the held nine as a new count when checking by counting up.
-s08-P160-response-a,The second card shows 413,4*100+13,413,F,Writes the four tens and thirteen ones as adjacent counts.
-s08-P160-response-b,"Yes, 54 has five tens",,,G,Accepts the numeral after checking only the tens.
-s08-X153a,5 + 1 + 3 = 9,5+1+3,9,B,Counts the moved dot in its former group.
-s08-X154,15 tags,10+5,15,C,Uses the ending quantity for the joining change.
-s08-X154b,4 pins,4,4,C,Uses the ending quantity for the removal.
-s08-X155,11 dot cards,19-(4+2+3)+1,11,A,Starts the new counts at the known nine.
-s08-X155b,4 + 2 + 3 + 10 = 18,4+2+3+10-1,18,A,Includes the held nine among the ten new counts.
-s08-X153b,"15, 16, 17",17-(3+4+8)+1,3,A,Includes the starting amount as a new count.
 s01-X5a,1 given as the answer after seven steps back from 8,,,B,Reports the stopping word instead of seven steps.
 s01-X6b,2 given as the answer after five steps back from 7,,,B,Reports the stopping word instead of step count.
 s01-X10b,6 with three counting-up steps shown,,,B,Reports the stopping word instead of three steps.
@@ -788,3 +760,53 @@ s04-K71-3,23,22+1,23,E,Adds one single instead of one ten.
 s04-K72-2,20,20,20,F,Keeps the start when every ten leaves.
 s04-K74-1,7,2+5,7,A,Counts each stick as one one.
 s04-K74-2,32,3*10+2,32,B,Writes the ones digit in the tens place.
+s04-K79-1,23,22+1,23,E,Adds one single instead of one ten.
+s04-K79-3,95,96-1,95,E,Removes one single instead of one ten.
+s04-P80-2,13,14-1,13,E,Removes one single instead of the ten.
+s04-P80-7,88,87+1,88,E,Adds one single instead of one ten.
+s04-P81r-1,17,18-1,17,E,Removes one single instead of the ten.
+s04-P81-1,97,98-1,97,E,Removes one single instead of one ten.
+s08-X151,4 + 5 = 8,4+5-1,8,A,Says four again on the first new dot.
+s08-X151,5,5,5,,"Counts only the dots in view and leaves out the four under the card. Descriptive, no letter."
+s08-X152,5 + 4 = 8,8-5+1,4,A,Counts on from five and counts the five.
+s08-X152,8 + 5 = 13,8+5,13,,"Adds the two printed numbers; the fact does not keep eight as the whole. Descriptive, no letter."
+s08-X153a,10 + 6,7+6-10+3,6,B,Moves three of the six into the ten but still counts all six.
+s08-X153b,16 − 6 − 8,16-6-8,2,B,"Takes six to reach ten, then still takes all eight."
+s08-X154,15,15,15,C,Takes the ending amount as the change.
+s08-X154b,6,6,6,C,Takes the amount left as the change.
+s08-X155,10,15-6+1,10,A,Counts on from six and counts the six.
+s08-X155,21,15+6,21,,"Adds the whole and the known part. Descriptive, no letter."
+s08-X155b,6 + 10 = 15,15-6+1,10,A,Counts the six again on the first count on; record A here only when E155 shows 9 or is blank.
+s08-X156,Extra part marked 18,13+5,18,D,Adds the two amounts.
+s08-X156,Bars drawn from different starts,,,,"Starts not lined up, so no part is matched. Descriptive, no letter; ask the child to line up the starts."
+s08-X156b,18,13+5,18,D,Adds the two amounts; record D here only when the child's own bars show 8.
+s08-X157,18,10+8,18,E,Counts each ten-stick as one square.
+s08-R1a,Rings one square,1,1,E,Treats the stick it trades for as one loose square.
+s08-R1a,Rings all seventeen loose squares,17,17,,"Includes the seven that stay loose. Descriptive, no letter."
+s08-R1b,The second card is 317,300+17,317,F,Joins the stick count and the loose-square count as digits.
+s08-R1b,"Yes, with no number or mark",,,,"Agrees with the helper without accounting for the loose squares. Descriptive note, no letter."
+s08-X158,Crosses out one square,1,1,E,Treats the new ten-stick as one loose square.
+s08-X158b,415,400+15,415,F,Writes the counts of sticks and loose squares side by side.
+s08-X158b,65,5*10+15,65,,"Reads Rin's faulty record as drawn, before the repair. Descriptive, no letter."
+s08-R2a,Rings nothing; both clues fit,,,G,Accepts 68 after checking only the tens.
+s08-R2a,Rings the 6 tens clue,,,,"Rings the clue that fits. Descriptive, no letter; ask the child to test the ones."
+s08-R2b,68,6*10+8,68,G,Keeps the candidate without testing the ones.
+s08-R2b,96,9*10+6,96,,"Swaps the tens and ones. Descriptive, no letter."
+s08-R2c,Ticks only the tens clue,,,G,Checks just one of the two clues.
+s08-X159,70 and 72,7*10+2,72,G,Checks the tens clue only.
+s08-X159,70 and 80,8*10+0,80,G,Checks the ones clue only.
+s08-X159b,Rings the seven loose squares,7,7,E,Takes seven ones for seven tens.
+s08-X160,9 tens and 4 ones,9*10+4,94,G,Checks the tens against the picture and not the ones.
+s08-P160-response-a,Writes the second card as 413,400+13,413,F,Joins the four tens and thirteen ones as adjacent counts.
+s08-P160-response-b,Yes,,,G,Accepts 54 after checking only the five tens.
+s04-K82-1,25,,,C,Lets the ones decide when the tens differ.
+s04-P82r-1,14,13+1,14,E,Adds one single instead of one ten.
+s04-P82-2,"23, by the ones",,,C,Lets the ones decide when the tens differ.
+s04-K83-3,54 < 42,,,D,Says the comparison right but lays the sign the wrong way.
+s04-P83-1,23 > 32,,,D,Says the comparison right but lays the sign the wrong way.
+s04-P84-4,True,,,D,"Reads 86 > 89 as eighty-six is less, reversing what the sign says."
+s04-P84-6,True,,,C,Lets the four ones beat zero ones when the tens differ.
+s04-P85-3,71 > 75,,,D,Says seventy-one is less but lays the sign the wrong way.
+s04-P85-2,50 < 42 < 54,,,C,"Lets the zero ones make 50 least, though five tens are more than four."
+s04-P86-1,Fix it: 4,2+2,4,A,Counts each group of ten as one.
+s04-P86-3,Fix it: 22 > 25,,,D,Says twenty-two is less but turns the sign the wrong way.

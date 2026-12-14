@@ -2,12 +2,12 @@
 piece: blank
 course: math-grade-1
 unit: 8.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
-teacher_note: Read every cue and label aloud. Before class set aside key-exits.md for the teacher. Reproduce the band, flap and tab as separate drawn panels if there are no physical flaps. Each child marks the picture.
+teacher_note: Read every cue and label aloud. Before the cue say: "Four dots are under the card." Print as a half slip; keep slips face down until the exit. Keep key-exits.md with the teacher. Names 1 to 6 each say their fact privately while the others finish.
 ---
-# Day 151 half slip
+# Exit ticket 151
 
-<p style="font-size:18pt;margin:3px 0">Show the addition fact this picture makes.</p>
+<p style="font-size:18pt;margin:3px 0">Write the addition fact for all the dots.</p>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 75" role="img" aria-label="A band, a flap, a tab and a total space" style="display:block;max-width:100%;height:75px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="12" y="22" width="320" height="43" rx="4"/><circle cx="32" cy="43" r="5" fill="black"/><circle cx="48" cy="43" r="5" fill="black"/><circle cx="64" cy="43" r="5" fill="black"/><circle cx="157" cy="43" r="5" fill="black"/><circle cx="173" cy="43" r="5" fill="black"/><circle cx="189" cy="43" r="5" fill="black"/><circle cx="286" cy="43" r="5" fill="black"/><text x="15" y="18" fill="black" stroke="none" font-size="17" font-family="sans-serif">Band</text><text x="140" y="18" fill="black" stroke="none" font-size="17" font-family="sans-serif">Flap</text><text x="264" y="18" fill="black" stroke="none" font-size="17" font-family="sans-serif">Tab</text><line x1="130" y1="22" x2="130" y2="65" stroke-dasharray="4 3"/><line x1="255" y1="22" x2="255" y2="65" stroke-dasharray="4 3"/><rect x="355" y="8" width="202" height="48" rx="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 620 108" role="img" aria-label="A gray card printed 4 lying over a hidden group, five dots beside it, and a blank addition line" style="display:block;max-width:100%;height:108px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="40" y="14" width="120" height="80" rx="6" fill="#e6e6e6" stroke-width="2"/><text x="100" y="66" text-anchor="middle" fill="black" stroke="none" font-size="40" font-family="sans-serif">4</text><circle cx="200" cy="40" r="8" fill="black"/><circle cx="222" cy="40" r="8" fill="black"/><circle cx="244" cy="40" r="8" fill="black"/><circle cx="266" cy="40" r="8" fill="black"/><circle cx="288" cy="40" r="8" fill="black"/><rect x="330" y="30" width="60" height="46" rx="3" fill="white"/><text x="404" y="63" text-anchor="start" fill="black" stroke="none" font-size="26" font-family="sans-serif">+</text><rect x="430" y="30" width="60" height="46" rx="3" fill="white"/><text x="504" y="63" text-anchor="start" fill="black" stroke="none" font-size="26" font-family="sans-serif">=</text><rect x="530" y="30" width="60" height="46" rx="3" fill="white"/></g></svg>

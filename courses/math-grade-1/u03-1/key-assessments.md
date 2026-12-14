@@ -385,7 +385,7 @@ Key: The two fives: (5 + 5) + 6 = 16, nothing lost.
 
 Setup: P67, day 67, on the S67 drawing. Written feedback after day 67; revised day 68.
 
-- Rings a five and the six and says ten (D).
+- Rings the two fives, says ten and stops, the six dropped (D).
 
 Shape: As S67.
 
@@ -436,7 +436,7 @@ Setup: S67b, day 67, 4 minutes, the Split removal slip. Any drawing that removes
 
 - Takes ten, then tries to take eleven more and writes 0 (G).
 
-Shape: Split a two-digit removal at its ten. Day 65 models 19 − 12 and practice never removes eleven from eighteen.
+Shape: Split a two-digit removal at its ten. Day 65 models 17 − 12 and practice never removes eleven from eighteen.
 
 # Day 68
 

@@ -360,7 +360,7 @@ math-grade-1,u03-2,,case,Day 45 Rin's sealed start under a flap,Not used. Replac
 math-grade-1,u03-2,,case,Day 46 recall and changed removal,Not used. Replaced by Day 46 routine rotations in this section.,planned,
 math-grade-1,u03-2,,case,Day 47 partners and visible teen retrieval,Practice only: seven places need three; twelve has ten ones and two further ones.,planned,
 math-grade-1,u03-2,,case,Day 47 fourteen as a tower and four,Practice only: regroup ten visible ones as one tower and draw it beside four.,planned,
-math-grade-1,u03-2,,case,Day 48 unfolded ten with eight singles,Not used. Replaced by Day 48 stick with five and covered ones of sixteen in this section.,planned,
+math-grade-1,u03-2,,case,Day 48 unfolded ten with eight singles,Not used. Replaced by Day 48 stick with eight and covered ones of sixteen in this section.,planned,
 math-grade-1,u03-2,,case,Day 49 uncover parts of fourteen,Practice only: expose the ten or the four on separate resets and verify the covered part.,planned,
 math-grade-1,u03-2,,case,E45 Rin's two boats and hidden empty start,Not used. Replaced by E45 Rin's tied bunch arrives on an empty mat in this section.,planned,
 math-grade-1,u03-2,,case,E46a and E46b private paper score panels,Not used. Replaced by E46a five plus three and E46b routine choice in this section.,planned,
@@ -544,41 +544,41 @@ math-grade-1,u04-2,78,case,E78 recognize seventy-four or sixty-one,"Reserved. Ev
 math-grade-1,u04-2,,case,P digit values sixty-four,"Reserved. Independent drawing and both callouts for 64, six tens and four ones.",planned,
 math-grade-1,u04-2,,case,P teen seventeen packing record,Reserved. Eight cells remain on a torn ten-stick. Restore two cells and draw seven loose ones. On a separate spoken prompt fill 7 in 17 = 10 + __. Keep the partial drawing and the response.,planned,
 math-grade-1,u04-3,,term,count up,Not used. Day 80 retrieval returns to the day 72 tens removal instead.,planned,no
-math-grade-1,u04-3,,term,ten more,Day 79: the result after one more complete ten joins.,planned,yes
-math-grade-1,u04-3,,term,ten less,Day 79: the result after one complete ten leaves.,planned,yes
-math-grade-1,u04-3,,term,mentally,Day 79: think through the unit change before showing it with materials.,planned,yes
+math-grade-1,u04-3,79,term,ten more,"Day 79: the result after one more complete ten joins.; Day 79: one more whole ten joins; the tens digit grows by one and the ones stay (22, 32, 42 with sticks and one row down the chart).",written,yes
+math-grade-1,u04-3,79,term,ten less,Day 79: the result after one complete ten leaves.; Day 79: one whole ten leaves; modeled in your head from 96 (86) and 15 (5). Day 80 practices it.,written,yes
+math-grade-1,u04-3,79,term,mentally,"Day 79: think through the unit change before showing it with materials.; Day 79: the standard's word for working it out in your head, without counting by ones; teacher word, children say in my head.",written,yes
 math-grade-1,u04-3,,skill,Move a connecting-cube ten as a unit,review of math-kindergarten u01-1 day 1 [Connecting cubes]; use the familiar pieces to track an entire ten arriving or leaving.,planned,
-math-grade-1,u04-3,,model,Paper hundred chart ending at ninety-nine,Day 79 follows ten-step columns alongside actual towers. Day 80 withdraws the chart during mental evidence.,planned,
+math-grade-1,u04-3,79,model,Paper hundred chart ending at ninety-nine,Day 79 follows ten-step columns alongside actual towers. Day 80 withdraws the chart during mental evidence.; Day 79: cut into rows of ten beside real sticks; one row down is one more ten. Day 80 withdraws it during each answer.,written,
 math-grade-1,u04-3,,routine,Partner rounds with a counters check and retry,review of math-grade-1 u03-5 [Partner rounds with a counters check and retry]; planned only. Rehearse with a single direction revealed after the initial answer.,planned,
-math-grade-1,u04-3,,routine,Mental direction rounds,"Days 80 and 81: partner rounds as direction rounds, answer with pieces covered, then lift the cover to check and retry.",planned,
-math-grade-1,u04-3,,routine,Initial mental record before confirming picture,Day 80 keeps heard answers and help separate from later paper revisions. Carry it to the private packet.,planned,
+math-grade-1,u04-3,80,routine,Mental direction rounds,"Days 80 and 81: partner rounds as direction rounds, answer with pieces covered, then lift the cover to check and retry.; Day 80: partner rounds with pieces covered; answer aloud first, then unfold the drawn check; day 81 repeats them mixed with facts.",written,
+math-grade-1,u04-3,80,routine,Initial mental record before confirming picture,"Day 80 keeps heard answers and help separate from later paper revisions. Carry it to the private packet.; Day 80 exit: first answers written before any sketch; six heard at a side table, about 75 seconds each; counting by ones noted as counts.",written,
 math-grade-1,u04-3,,case,Day 63 two marks from the held thirteen,Not used. Day 80 retrieval returns to the day 72 tens removal instead.,planned,
 math-grade-1,u04-3,,case,Day 61 reach ten from eleven,Not used. Replaced by Day 66 mixed cards in this section.,planned,
-math-grade-1,u04-3,,case,Day 79 two steps from twenty-two,"Practice only: 22, 32, 42 while two loose ones stay fixed. Follow chart steps.",planned,
-math-grade-1,u04-3,,case,Day 79 rehearse ten less at both ends,"Practice only: 96 to 86 and 15 to 5, with the change represented by one ten.",planned,
+math-grade-1,u04-3,79,case,Day 79 two steps from twenty-two,"Practice only: 22, 32, 42 while two loose ones stay fixed. Follow chart steps.; Practice only: 22, 32, 42 with sticks, one ten at a time, each a row down; the puppet says 23 (error E).",written,
+math-grade-1,u04-3,79,case,Day 79 rehearse ten less at both ends,"Practice only: 96 to 86 and 15 to 5, with the change represented by one ten.; Practice only: teacher thinks aloud, 96 to 86 and 15 to 5, the chart covered.",written,
 math-grade-1,u04-3,,case,Day 80 single-arrow turns,Not used. Replaced by Day 80 direction deck in this section.,planned,
-math-grade-1,u04-3,,case,Day 81 familiar boundary turns,Practice only: 98 to 88 and 12 to 2. Answer before checking.,planned,
+math-grade-1,u04-3,81,case,Day 81 familiar boundary turns,Practice only: 98 to 88 and 12 to 2. Answer before checking.; Practice only: 98 − 10 = 88 (recall) and 12 − 10 = 2 in mixed rounds.,written,
 math-grade-1,u04-3,,case,E79 stock tag after two tens arrive,"Reserved. 31 to 41 to 51, with one one still present. Keep pictured stock and inverse away from practice.",planned,
 math-grade-1,u04-3,,case,E80 private mental change from sixty-seven,Reserved. Each child privately records 77 and 57 for separate prompts from 67. Hear six children on both directions before confirming drawings. Keep both reverse moves out of practice.,planned,
 math-grade-1,u04-3,,case,E81 unseen change from thirty-five,"Reserved. A ten left and the ending tag reads 35. Infer the missing starting tag, 45. E adds one single to 35. B reverses the spoken four tens and five ones on paper. Hold the move in both directions.",planned,
 math-grade-1,u04-3,,case,P mental changes from three private starts,"Reserved private starts 48, 83, 66; answers 58 and 38, 93 and 73, 76 and 56. Hold the inverse cases, wrong marks and drawings.",planned,
-math-grade-1,u04-4,,term,greater,review of math-kindergarten u02-5 day 36 [greater]; match and compare quantities before using signs.,planned,no
-math-grade-1,u04-4,,term,greater than,Day 82: more than the other amount in the comparison.,planned,yes
-math-grade-1,u04-4,,term,less than,Day 82: fewer than the other amount in the comparison.,planned,yes
-math-grade-1,u04-4,,term,equal to,Day 83: the same amount on both sides.,planned,yes
-math-grade-1,u04-4,,notation,"Two-digit comparison signs >, = and <","Day 83 links words and paired quantities to signs, then reads each statement left to right.",planned,
-math-grade-1,u04-4,,model,Matched tens with covered ones,"Days 82 and 83 compare aligned tens first, then reveal ones if tens match. Shared models withdrawn day 85.",planned,
+math-grade-1,u04-4,82,term,greater,"review of math-kindergarten u02-5 day 36 [greater]; match and compare quantities before using signs.; review of math-kindergarten u02-5 day 36; day 82 two-digit numbers, tens matched first.",written,no
+math-grade-1,u04-4,82,term,greater than,"Day 82: more than the other amount in the comparison.; Day 82: more than the other amount; said in words only, signs come day 83.",written,yes
+math-grade-1,u04-4,82,term,less than,"Day 82: fewer than the other amount in the comparison.; Day 82: fewer than the other amount; said in words only, signs come day 83.",written,yes
+math-grade-1,u04-4,83,term,equal to,Day 83: the same amount on both sides.; Day 83: the same amount on both sides; read aloud for =.,written,yes
+math-grade-1,u04-4,83,notation,"Two-digit comparison signs >, = and <","Day 83 links words and paired quantities to signs, then reads each statement left to right.; Day 83: words said first, then the paper sign turned to match; read left to right; the open side faces the greater number.",written,
+math-grade-1,u04-4,82,model,Matched tens with covered ones,"Days 82 and 83 compare aligned tens first, then reveal ones if tens match. Shared models withdrawn day 85.; Day 82: sticks lined up one to one, a flap over the ones lifted only when the tens match; a ten is more than any nine ones.",written,
 math-grade-1,u04-4,,routine,Return and repair,review of math-kindergarten u01-1 day 2 [Return and repair]; return each paper within a dedicated ten-minute slot.,planned,
 math-grade-1,u04-4,,routine,Check a supplied match,Not used. Day 86 uses Check supplied classroom count and comparison.,planned,
-math-grade-1,u04-4,,routine,Puppet wrong example beside the right one,review of math-grade-1 u01-1 [Puppet wrong example beside the right one]; planned only. Demonstrate with folded paper and an invented contrast.,planned,
-math-grade-1,u04-4,,routine,Orient a comparison sign to spoken quantities,Teach day 83 using all three signs; day 84 returns to separate supplied cards.,planned,
-math-grade-1,u04-4,,routine,Order the cards,Day 85 inserts one card into a partly ordered row and voices each link.,planned,
-math-grade-1,u04-4,,routine,Check supplied classroom count and comparison,"Teach day 85, rehearse day 86. Match a supplied label and sign to movable pieces.",planned,
-math-grade-1,u04-4,,case,Day 82 single-digit comparison retrieval,"Review the written classroom comparison from kindergarten using 6 and 9 for retrieval only, nine is greater.",planned,
+math-grade-1,u04-4,83,routine,Puppet wrong example beside the right one,review of math-grade-1 u01-1 [Puppet wrong example beside the right one]; planned only. Demonstrate with folded paper and an invented contrast.; review of math-grade-1 u01-1 day 3; day 82 error C and day 83 error D.,written,
+math-grade-1,u04-4,83,routine,Orient a comparison sign to spoken quantities,"Teach day 83 using all three signs; day 84 returns to separate supplied cards.; Day 83: the teacher says the words, pairs lay the sign, read the card left to right, check with sticks or pictures.",written,
+math-grade-1,u04-4,85,routine,Order the cards,Day 85 inserts one card into a partly ordered row and voices each link.; Day 85: one card inserted into a row already in order; both links read left to right and the deciding place named.,written,
+math-grade-1,u04-4,86,routine,Check supplied classroom count and comparison,"Teach day 85, rehearse day 86. Match a supplied label and sign to movable pieces.; Day 86: pour a counted bag, push squares into tens, draw them, say right or fix the label, then check the card under two sets place by place.",written,
+math-grade-1,u04-4,82,case,Day 82 single-digit comparison retrieval,"Review the written classroom comparison from kindergarten using 6 and 9 for retrieval only, nine is greater.; Retrieval check 6 and 9 (review of kindergarten); repair matches 5 and 8, others 4 and 7.",written,
 math-grade-1,u04-4,,case,Day 82 C contrast with twenty-eight and thirty-one,Retired practice pair. Use 25 and 32 for C. Keep 31 and the associated stock drawing out of teaching for E79.,planned,
-math-grade-1,u04-4,,case,Day 83 D contrast and equality,"Practice only. Say and write 54 > 42, then compare the same spoken words with the reversed sign. Read 42 < 54 and 22 = 22. Reserve the 49-square collection for E91.",planned,
-math-grade-1,u04-4,,case,Day 85 insert thirty-two,"Practice only. Insert 32 between 25 and 44, then read 25 < 32 < 44.",planned,
-math-grade-1,u04-4,,case,Day 86 mental and collection practice,Practice only: ten less than 23 is 13. Compare known collections 22 < 25 after establishing both counts.,planned,
+math-grade-1,u04-4,83,case,Day 83 D contrast and equality,"Practice only. Say and write 54 > 42, then compare the same spoken words with the reversed sign. Read 42 < 54 and 22 = 22. Reserve the 49-square collection for E91.; Practice only. 22 = 22; 42 < 54 and 54 > 42; the puppet lays 54 < 42 after saying greater (error D).",written,
+math-grade-1,u04-4,85,case,Day 85 insert thirty-two,"Practice only. Insert 32 between 25 and 44, then read 25 < 32 < 44.",written,
+math-grade-1,u04-4,86,case,Day 86 mental and collection practice,"Practice only: ten less than 23 is 13. Compare known collections 22 < 25 after establishing both counts.; Practice only: ten less than 23 is 13. Bags of 22 and 25 (22 < 25, ones decide) and 19 and 21 (19 < 21, tens decide).",written,
 math-grade-1,u04-4,,case,E82 greater of forty-seven and fifty-two,Reserved. Choose 52 by tens and mark own proof. C takes 47 by ones.,planned,
 math-grade-1,u04-4,,case,E83 read true and false sign claims,"Reserved. Everyone reads both printed claims, 63 > 58 and 38 < 34. The second says 34 is greater. Hear one left-to-right reading from each of six children. Correcting the false claim alone does not establish D.",planned,
 math-grade-1,u04-4,,case,E84 three comparisons on a fixed picture strip,"Reserved. s04-X84, s04-X84b and s04-X84c are separate signs: 46 < 81 = 81 > 69. Use unlabeled, uniform outlined units and different layouts for the equal groups. Hear two children per link.",planned,
@@ -612,11 +612,11 @@ math-grade-1,u04-2,76,notation,Whole tens plus the loose ones,"Read 40 + 4 again
 math-grade-1,u04-2,74,material,Tens-and-ones column mat,"Day 74. Put strips and singles in their two columns, then line up the digit labels. Draw columns on paper if needed.; First handed out day 74: a two-column paper mat, Tens and Ones, digit cards above each column; drawn on scrap with no printer.",written,
 math-grade-1,u04-3,,material,Cropped paper hundred chart,Day 79. Pairs track two ten-steps in a practice column. Cover the chart for mental work.,planned,
 math-grade-1,u04-3,,case,Day 81 sixteen take away eight,Not used. Replaced by Day 66 mixed cards in this section.,planned,
-math-grade-1,u04-4,,case,Day 82 compare twenty-five and thirty-two,Practice only. 25 < 32 because two tens are fewer than three. The C mistake chooses 25 by comparing five ones to two.,planned,
-math-grade-1,u04-4,,term,equal sign,review of math-grade-1 u02-1 [equal sign]; planned only. Show matching quantities before reviewing the sign on day 83.,planned,no
-math-grade-1,u04-4,,term,least,Day 85. The smallest amount in the row.,planned,yes
-math-grade-1,u04-4,,term,greatest,Day 85. The largest amount in the row.,planned,yes
-math-grade-1,u04-4,,material,Movable inequality signs,"Day 83. Partners turn the paper sign to match a spoken comparison, then read left to right.",planned,
+math-grade-1,u04-4,82,case,Day 82 compare twenty-five and thirty-two,"Practice only. 25 < 32 because two tens are fewer than three. The C mistake chooses 25 by comparing five ones to two.; Practice only. Model 25 and 32, then 21 and 25; the puppet chooses 25 by its ones (error C).",written,
+math-grade-1,u04-4,83,term,equal sign,review of math-grade-1 u02-1 [equal sign]; planned only. Show matching quantities before reviewing the sign on day 83.; review of math-grade-1 u02-1 day 18; day 83 between two piles of 22.,written,no
+math-grade-1,u04-4,85,term,least,"Day 85. The smallest amount in the row.; Day 85: the smallest amount in the row, at the left end.",written,yes
+math-grade-1,u04-4,85,term,greatest,"Day 85. The largest amount in the row.; Day 85: the largest amount in the row, at the right end.",written,yes
+math-grade-1,u04-4,83,material,Movable inequality signs,"Day 83. Partners turn the paper sign to match a spoken comparison, then read left to right.; Day 83: three paper signs per pair from the Comparison cards; large class signs with a raised open side.",written,
 math-grade-1,u04-5,,case,Day 89 compare completed exchanges for fifty-four and forty-four,Not used. Replaced by Day 89 finished trade records in this section.,planned,
 math-grade-1,u03-3,,case,E52a nineteen flags and E52b flag panels,Not used. Replaced by E52a and E52b Lu's shell panels in this section.,planned,
 math-grade-1,u03-6,,case,S64 adjusted facts with 13 - 6,"Not used. Replaced by S64a to S64c eight and eight, seventeen take nine, eleven take eight in this section.",planned,
@@ -713,7 +713,7 @@ math-grade-1,u05-4,,routine,Check familiar cards while a classmate explains,"rev
 math-grade-1,u05-4,,case,Day 109 retry for the day 108 exit,Save 39 + 48 = 87 for day 109 Return and repair. Seven old tens and seventeen ones become eight tens and seven ones.,planned,
 math-grade-1,u05-4,,case,Return to the separate practice contrasts after private explanations,"review of math-grade-1 u05-1 [Day 96 switch the added unit or count a stick as a single], planned only. Use 41 + 30 and 32 + 4 for unit size, 21 + 14 for equality and section 5.2's 26 + 8 for the exchange. Keep the P5 paper private.",planned,
 math-grade-1,u04-1,69,term,tag,Day 69: the paper label that tells how many are in a collection. Exits 69 to 81 ask what goes on a tag.; First taught day 69: the number card that names how many are in a pile; exits write it.,written,yes
-math-grade-1,u04-4,,term,comparison,"Day 83: a signed statement such as 54 > 42 that says which amount is greater, less or equal. Exits 86 and 89 and the P comparisons ask for one.",planned,yes
+math-grade-1,u04-4,83,term,comparison,"Day 83: a signed statement such as 54 > 42 that says which amount is greater, less or equal. Exits 86 and 89 and the P comparisons ask for one.; Day 83: a number, a sign and a number, such as 42 < 54, read left to right.",written,yes
 math-grade-1,u05-1,,term,tag,review of math-grade-1 u04-1 [tag]; planned only. Day 96 Hook: point to the filled paper label that tells how many are in a collection before children hear the two exit stems.,planned,yes
 math-grade-1,u06-1,,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Use common starts to compare the length.,planned,no
 math-grade-1,u06-1,,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Use common starts to compare the length.,planned,no
@@ -1201,7 +1201,7 @@ math-grade-1,u03-2,45,case,Day 45 Rin's paper boats under a flap,"Invented for p
 math-grade-1,u03-2,45,case,Day 45 story rounds,"Practice only, invented stories read aloud: box + 1 = 6, box + 3 = 10, box + 5 = 7, box + 2 = 6, acted with a flap and counters.",written,
 math-grade-1,u03-2,,case,Day 46 routine rotations,"Practice only: counters check, cover and lift, pattern sort and near-ten rounds with the day 40 to 44 decks; children tally their own quick facts.",planned,
 math-grade-1,u03-2,,case,Day 47 bundle bags,"Practice only: bags of 13, 15, 17 or 18 pieces bundled on a frame and a folded strip, drawn as one stick and dots. No eleven or sixteen.",planned,
-math-grade-1,u03-2,,case,Day 48 stick with five and covered ones of sixteen,Practice only: one stick and five dots is fifteen (B contrast says six); a stick and a card with 16 in all hides 6 (F contrast writes 16).,planned,
+math-grade-1,u03-2,,case,Day 48 stick with eight and covered ones of sixteen,Practice only: one stick and eight dots is eighteen (B contrast says nine); a stick and a card with 16 in all hides 6 (F contrast writes 16).,planned,
 math-grade-1,u03-2,49,case,Day 49 teen equation cards,"Practice only, no pictures: 10 + box = 16, box + 8 = 18, 10 + 5 = box, 10 + box = 13, box + 6 = 16, built with towers. Model 10 + box = 14 and box + 4 = 14.; Practice only, no picture: 10 + box = 16, box + 8 = 18, 10 + 5 = box, 10 + box = 13, box + 6 = 16; model 10 + box = 14 and box + 4 = 14 with the day 47 fourteen.",written,
 math-grade-1,u03-2,,case,E45 Ada's cups on a shelf,"Reserved exit, day 45, invented for practice: some cups, Ada adds 3, 8 now; start 5. Adding to 11 is K (register add). Supported and unscored.",planned,
 math-grade-1,u03-2,,case,E46a five plus three and E46b routine choice,"Reserved exit, day 46: 5 + 3 = 8, wrong 7 is A; then mark the routine picture that helped, any choice.",planned,
@@ -1295,12 +1295,12 @@ math-grade-1,u04-2,75,case,Day 75 nineteen and ninety-one,"Practice only: the sa
 math-grade-1,u04-2,76,case,Day 76 records with printed totals,"Practice only: 22, 71, 85 and 19; check the printed total, then say it in tens and ones.; Practice only: cards for 22, 71, 85 and 19 with printed totals, all right; two drawings of 71 laid out differently; never 82 or 28.",written,
 math-grade-1,u04-2,77,case,Day 77 form cards,"Practice only: picture, word and expression cards for 14, 23, 44, 71 and 85.; Practice only: 14, 23, 44, 71 and 85 as picture, word and expression; draw 23 and 71; 85 as 80 + 5 is the same amount; never 59 or 95.",written,
 math-grade-1,u04-3,,case,"Day 79 chart starts twelve, nineteen and five","Practice only: one ten, then another, with the missing chart step filled; 86 and 2 for the first in-your-head tries.",planned,
-math-grade-1,u04-3,,case,Day 80 direction deck,"Practice only: 95 - 10, 14 - 10, 22 + 10, 18 + 10, 29 - 10, 11 + 10, 87 + 10; day 81 adds 98 - 10 and 12 - 10.",planned,
-math-grade-1,u04-3,,case,Day 66 mixed cards,review of math-grade-1 u03-6 [Day 66 mixed cards]; planned only. Day 81 mixes them with the day 80 direction deck.,planned,
-math-grade-1,u04-4,,case,Day 82 tower-matching pairs,"Practice only: 23 and 32, 19 and 21, 50 and 44, 75 and 71, 86 and 89; words only, no signs.",planned,
+math-grade-1,u04-3,80,case,Day 80 direction deck,"Practice only: 95 - 10, 14 - 10, 22 + 10, 18 + 10, 29 - 10, 11 + 10, 87 + 10; day 81 adds 98 - 10 and 12 - 10.; Practice only: 95 − 10, 14 − 10, 22 + 10, 18 + 10, 29 − 10, 11 + 10, 87 + 10; fourteen loses its last ten and keeps four ones.",written,
+math-grade-1,u04-3,81,case,Day 66 mixed cards,"review of math-grade-1 u03-6 [Day 66 mixed cards]; planned only. Day 81 mixes them with the day 80 direction deck.; review of math-grade-1 u03-6; day 81 mixes 9 + 5, 3 + 8, 12 − 6, 11 − 2, 14 − 9 and 13 − 11 with the direction deck.",written,
+math-grade-1,u04-4,82,case,Day 82 tower-matching pairs,"Practice only: 23 and 32, 19 and 21, 50 and 44, 75 and 71, 86 and 89; words only, no signs.; Practice only: 23 and 32, 19 and 21, 50 and 44 with sticks; 75 and 71, 86 and 89 with card pictures; words only, no signs.",written,
 math-grade-1,u04-4,,case,Day 82 single-digit repair four and seven,Practice only: matched rows for the day 82 retrieval; children who missed 6 and 9 use a new pair.,planned,
-math-grade-1,u04-4,,case,Day 83 sign cards,"Practice only: 23 and 32, 75 and 71, 50 and 50, 86 and 89; turn a paper sign to match spoken words. Day 84 adds 19 and 21, 44 and 50, 13 and 13.",planned,
-math-grade-1,u04-4,,case,Day 85 insertion rows,"Practice only: 21 into 19, 23; 50 into 42, 54; 75 into 71, 86; read both links.",planned,
+math-grade-1,u04-4,83,case,Day 83 sign cards,"Practice only: 23 and 32, 75 and 71, 50 and 50, 86 and 89; turn a paper sign to match spoken words. Day 84 adds 19 and 21, 44 and 50, 13 and 13.; Practice only: 23 < 32, 75 > 71, 50 = 50, 86 < 89, laid to match spoken words.",written,
+math-grade-1,u04-4,85,case,Day 85 insertion rows,"Practice only: 21 into 19, 23; 50 into 42, 54; 75 into 71, 86; read both links.; Practice only: 21 into 19, 23; 50 into 42, 54; 75 into 71, 86; read both links and ring the deciding digits.",written,
 math-grade-1,u04-5,,routine,Puppet wrong example beside the right one,review of math-grade-1 u01-1 day 3. Days 87 and 88 show A and H after the right trade.,planned,
 math-grade-1,u04-5,,case,Day 87 open a ten on mats,"Practice only: one stick opened on mats for 32, 25, 71 and 85; both forms drawn.",planned,
 math-grade-1,u04-5,,case,Day 88 trade checks,"Practice only: 1 ten 15 ones (25), 2 tens 12 ones (32), 6 tens 15 ones (75), 8 tens 11 ones (91); one label checked each.",planned,
@@ -1442,3 +1442,11 @@ math-grade-1,u04-1,73,none,fluency day for section 4.1,Day 73 rehearses tens rem
 math-grade-1,u04-2,74,term,leftover,First taught day 74: the ones beside the tens that do not make another ten; drawn as dots in the ones column.,written,yes
 math-grade-1,u04-2,77,notation,Whole tens plus the loose ones,"review of math-grade-1 u04-2 day 76; day 77 matches picture, word and tens-plus-ones expression and links each addend to its pieces.",written,
 math-grade-1,u04-2,78,none,fluency day for section 4.2,Day 78 rehearses reading tens and ones in label repair rounds with a check and retry; nothing new.,written,
+math-grade-1,u04-3,79,term,in my head,"Day 79: worked out without counting pieces, the chart and sticks covered; the standard word is mentally (teacher word).",written,yes
+math-grade-1,u04-3,79,model,One more ten is one row down on the paper hundred chart,"Day 79: a stick slides in and the finger steps one row down; the ones digit stays. Chart cut into rows of ten, ending at 99.",written,
+math-grade-1,u04-3,79,case,"Day 79 chart steps from 12, 19 and 5","Practice only: 12, 22, 32; 19, 29, 39; 5, 15, 25. Model 22, 32, 42; in your head 96 to 86, 15 to 5, 86 to 96, 2 to 12.",written,
+math-grade-1,u04-3,79,routine,Puppet wrong example beside the right one,review of math-grade-1 u01-1 day 3; day 79 puppet says 23 for ten more than 22 (error E).,written,
+math-grade-1,u04-3,80,routine,Partner rounds with a check and retry,"review of math-grade-1 u01-1 day 6; day 80 answers in your head with pieces covered, then unfolds the drawn check.",written,
+math-grade-1,u04-3,81,none,Fluency day for section 4.3,Day 81 mixes the day 66 teen facts with the day 80 direction deck plus 98 − 10 and 12 − 10; nothing new is taught.,written,
+math-grade-1,u04-4,82,term,less,"review of math-kindergarten u02-5 day 36; day 82 the amount with fewer tens, or the same tens and fewer ones.",written,no
+math-grade-1,u04-4,84,routine,Partner rounds with a check and retry,"review of math-grade-1 u01-1 day 6; day 84 reads single marked comparison cards, says true or false, checks with drawings and turns a false sign.",written,

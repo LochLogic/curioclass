@@ -17,7 +17,7 @@ A full frame, a tower of ten cubes and a drawn ten-stick are the same ten. The f
 
 ## Errors in plain words
 
-K: adds both numbers when the start is missing (□ + 2 = 9 answered 11). A: counts the held group again. B: counts the stick as one ("one stick and five" said six). F: writes the whole for the hidden part.
+K: adds both numbers when the start is missing (□ + 2 = 9 answered 11). A: counts the held group again. B: counts the stick as one ("one stick and eight" said nine). F: writes the whole for the hidden part.
 
 ## Running the days
 

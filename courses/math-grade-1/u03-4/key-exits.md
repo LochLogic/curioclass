@@ -56,5 +56,5 @@ Setup: E56. A double frame: nine dots in the first frame, seven loose dots. Prin
 
 - 7, the moved dot still counted with the seven (C).
 
-Shape: Name the part left after a split. Split practice uses 8 + 3, 6 + 5, 9 + 8 and 2 + 9; no practice uses 9 + 7 or prints 10 + □.
+Shape: Name the part left after a split. Split practice uses 8 + 3, 7 + 4, 9 + 8 and 2 + 9; no practice uses 9 + 7 or prints 10 + □.
 
