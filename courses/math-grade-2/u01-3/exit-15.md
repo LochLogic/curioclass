@@ -21,5 +21,3 @@ Draw a tape. Label start, lost and left.
 <div style="height: 1.15in; border: 1px solid;"></div>
 
 Tickets at first  ______
-
-Invented for practice.

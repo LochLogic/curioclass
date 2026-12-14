@@ -48,7 +48,7 @@ Equation  ______________________   □ = ____
 
 ## 9
 
-There are 9 tiles. Each is red or blue. What split uses both colors?
+There are 9 tiles. Each is red or blue. Use both colors. How many of each could there be?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">     Red              Blue     
 ┌────────────┐   ┌────────────┐
@@ -75,5 +75,3 @@ Equation  ______________________   □ = ____
 How many fewer are in the other box?
 
 ______
-
-Invented for practice.

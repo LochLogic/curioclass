@@ -69,5 +69,3 @@ A tray has 19 clips. Emil takes some away. There are 12 left. What equation show
 
 
 Equation  ______________________   □ = ____
-
-Invented for practice.

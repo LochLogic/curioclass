@@ -37,5 +37,3 @@ D  |##|##|##|  |  |  |  |  |  |  |
 Difference ______
 
 Calculation __________________
-
-Invented for practice.

@@ -21,6 +21,3 @@ Where does each picture go on this chart?
 | □ | □ | □ | □ |
 | □ | □ | □ | □ |
 | □ | □ | □ | □ |
-
-
-Invented for practice.

@@ -16,6 +16,3 @@ teacher_note: Use only the column for the day. Handwrite cards if needed. Check 
 | 7 - 2 | 10 - 4 | 13 - 10 |
 | 4 + 4 | 17 - 10 | 4 + 3 |
 | 10 - 4 | 11 - 6 | 20 - 13 |
-
-
-Invented for practice.

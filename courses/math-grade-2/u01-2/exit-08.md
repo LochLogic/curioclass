@@ -21,6 +21,3 @@ Zippers
  Paper   ◇   ◇   ◇   ◇
 
 This diamond   __________</pre>
-
-
-Invented for practice.

@@ -23,5 +23,3 @@ teacher_note: Use one action at a time. Place large scraps on the frames; mark t
 
 
 Equation  __________________________________
-
-Invented for practice.

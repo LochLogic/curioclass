@@ -10,7 +10,7 @@ teacher_note: Read the two prompts one at a time. Save each equation before the 
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What addition sentence puts the total by itself on the left?
+Write an addition sentence with the total first, all by itself.
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">┌─────────────┐    ┌─────────────┐
 │ ● ● ● ● ● ● │    │             │
@@ -20,13 +20,10 @@ What addition sentence puts the total by itself on the left?
 __________________________</pre>
 
 
-What subtraction sentence takes all six away?
+Write a subtraction sentence that takes all 6 away.
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">┌─────────────┐    ┌─────────────┐
 │ ● ● ● ● ● ● │    │             │
 └─────────────┘    └─────────────┘
 
 __________________________</pre>
-
-
-Invented for practice.

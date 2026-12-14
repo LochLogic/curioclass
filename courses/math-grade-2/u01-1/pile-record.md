@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Start with two groups; use the record after making the groups. Printed rows are optional supplied piles.
 ---
-# Two-pile record
+# Two piles
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -20,5 +20,3 @@ teacher_note: Start with two groups; use the record after making the groups. Pri
 Tens and ones
 
 <div style="height: 1.15in; border: 1px solid;"></div>
-
-Invented for practice.
