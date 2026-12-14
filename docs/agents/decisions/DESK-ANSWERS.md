@@ -2849,3 +2849,11 @@ https://claude.ai/artifact/DHN9qzqKNggMs6QMXmt8cX. Lemay approved it as recommen
   section plans to be re-timed. The kit carries the rule before the Codex pool reopens (2026-12-18).
 - The first report (2026-12-14): of 1,614 written teaching days and 3,746 planned ones, almost all lack guided
   all-student practice or enough solo time by their wording, so this is a rewrite of parts, not a rename.
+
+## 2026-12-14: Grade 2 teacher review, stage 1 (Lemay, thread "Apply mom's grade 2 math feedback")
+
+- Lemay chose the staged plan and said go on stage 1: print-tool fixes, the K-2 "invented for practice" wording, a
+  simpler record option, and grade 2 math unit 1 redone in the day shape. Rules: LESSON-DAY.md "Words a child reads".
+- The build prints a named item's question (not "item X1a"), a piece's title (not its file name), and drops
+  "invented for practice" from every K-2 page, so written days improve without an edit or a re-read.
+- Later stages (math K re-time, other written days) wait for Lemay's word; the cost estimate is in the thread.

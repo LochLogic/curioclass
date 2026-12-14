@@ -1083,7 +1083,35 @@ def put(path, text, encoding='utf-8'):
         path.write_text(text, encoding=encoding)
 
 
+def young(course):
+    """Kindergarten to grade 2 (a grade or a K-2 band)."""
+    if not course:
+        return False
+    if 'k-to-2' in course:
+        return True
+    g = grade(course)
+    return g is not None and g <= 2
+
+
+# "Invented for practice" means nothing to a child of 5 to 8 (grade 2 teacher review, Lemay 2026-12-14): in K-2 it
+# never prints on a page or is read aloud. The fact stays honest in the files (the label rule binds the writing);
+# only the printed and spoken words drop it.
+_INVENTED = [
+    re.compile(r'\s*Say:? [“"](?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice\.?[”"]'),
+    re.compile(r'(?:(?<=>)|(?<=^)|(?<=[.:!?] ))\s*(?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice'
+               r'(?:\.\s*|(?=<))', re.M),
+]
+
+
+def unlabel(body):
+    for rx in _INVENTED:
+        body = rx.sub('', body)
+    return re.sub(r'<p[^>]*>\s*</p>', '', body)
+
+
 def page(title, body, cls):
+    if young(WORD_AT[0]):
+        body = unlabel(body)
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
             'content="width=device-width,initial-scale=1"><title>%s</title><style>%s</style></head>'
             '<body class="%s">%s</body></html>' % (html.escape(title), CSS, cls, body))
@@ -1192,12 +1220,22 @@ def md(text, items, teacher=False):
             return m[0]
         if not teacher:
             return part_lines(frac_blanks(stacked(stem(i)), i))
-        # an id inside a sentence prints a short label, not the whole stem and answer, which broke the sentence
-        # (Algebra II expert, 2026-11-18, finding 11); the key gives the item in full
+        # an id inside a sentence prints its question in quotes when it is short; a long one prints a short label,
+        # not the whole stem and answer, which broke the sentence (Algebra II expert, 2026-11-18, finding 11). A bare
+        # label told a teacher nothing (grade 2 teacher review, 2026-12-14: "Read item X1a once"). The key gives the
+        # item in full
         ls = m.string.rfind('\n', 0, m.start()) + 1
         if re.search(r'(?:[A-Za-z]\w*|\]\]),?\s+$', m.string[ls:m.start()]) and not re.search(r'\*\*\s*$', m.string[ls:m.start()]):
-            return 'item **%s**' % m[1].split('-', 1)[-1]
+            q = stem(i)
+            if q and '\n' not in q and '<' not in q and '|' not in q and len(q.split()) <= 25:
+                return '“%s”' % q.rstrip()
+            return 'item **%s** (on the page)' % m[1].split('-', 1)[-1]
         return stem(i) + (' **[%s]**' % i['answer'] if i['answer'] else '')
+
+    if teacher:   # a line of ids alone ("[[a]] [[b]] [[c]]") is a list of questions to read: one per line, in full
+        text = re.sub(r'^[ \t]*((?:\[\[[A-Za-z0-9-]+\]\][ \t,]*){2,})$',
+                      lambda m: '\n' + '\n'.join('%d. [[%s]]' % (k + 1, r) for k, r in enumerate(REF.findall(m[1]))) + '\n',
+                      text, flags=re.M)
 
     def sub_steps(m):
         i = byid.get(m[1])
@@ -2118,8 +2156,24 @@ def branch_only(d, rows):
             - {(i['code'], p) for i in rows if i['item_id'] in hit for p in plan.partset(i)})
 
 
+_PIECE_FILE = re.compile(r'(?<![/\w.-])`?([a-z0-9][a-z0-9-]*)\.md`?(?![\w/-])')
+
+
+def piece_titles(text, folder):
+    """A piece named by its file ("Hand out hook-dots.md") prints by its title ("Hand out *Hook dots*"): file names
+    read as jargon to a teacher (grade 2 teacher review, 2026-12-14). A path with folders (Leans on) is left alone."""
+    def sub(m):
+        f = folder / (m[1] + '.md')
+        if not f.is_file():
+            return m[0]
+        t = re.search(r'^# (.+)$', f.read_text(encoding='utf-8'), re.M)
+        return '*%s*' % t[1].strip() if t else m[0]
+    return _PIECE_FILE.sub(sub, text)
+
+
 def header_table(d, row, parts, tt, side=frozenset()):
-    h = d['head']
+    h = dict(d['head'])
+    h['print'] = piece_titles(h.get('print', ''), d['path'].parent).replace('*', '')
     ps = '; '.join('%s (%s) %s%s' % (p['code'], p['part'], p['text'],
                                      ' (on a branch or Longer only)' if (p['code'], p['part']) in side else '') for p in parts)
     cells = [('Day', '%s, section %s, %s day' % (h['day'], h['unit'], KIND_WORD.get(row['kind'], row['kind'].lower()))),
@@ -2277,7 +2331,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     warn = ('<p class="warn">Not ready to teach: %s missing.</p>' % html.escape(', '.join(gone))) if gone else ''
     side = branch_only(d, mine) if not end else set()
     tb = '<h1>%s</h1><p>Teacher page</p>%s%s%s%s%s' % (html.escape(title), warn, header_table(d, row, parts, tt, side),
-                                                       md(teacher_prose(d), items, teacher=True), iep_fit(row, end or mine),
+                                                       md(piece_titles(teacher_prose(d), d['path'].parent), items, teacher=True), iep_fit(row, end or mine),
                                                        foot)
     put(out / (name + '-teacher.html'), page(title + ': teacher page', tb, 'teacher'), encoding='utf-8')
     sb = student_html(d, course, items)

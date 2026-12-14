@@ -222,6 +222,25 @@ named by the slot so the checks find them:
 - A stem holds only what the student reads: no "No drawing." or "No line given." (that goes on the teacher page),
   no quote marks round the student text, no description of the figure printed beside it.
 
+### Words a child reads
+
+Settled by Lemay, 2026-12-14, after the grade 2 teacher review of math grade 2 unit 1.
+
+- **"Invented for practice" in kindergarten to grade 2.** The label means nothing to a child of 5 to 8. In these
+  grades it is never printed on a child's page, card or slip and never read aloud; the teacher page may say once,
+  in its own words, that the numbers and people are made up. The honesty rule still binds the writing: a real-world
+  number rests on a source row, and an invented one is invented in the files. The build drops the label from every
+  K-2 page already written (`lesson.unlabel`), so older days print without it until they are next edited.
+- **Exit and practice stems in a child's words.** A K-2 stem is what a teacher would say to the class ("How many
+  dots in all?"), never a description of the task ("What sum joins these groups?").
+- **Pieces by their titles.** Teacher prose may name a piece by its file, and the build prints the piece's title
+  (`lesson.piece_titles`), so the title is what a teacher calls the sheet ("Warm-up dots", never "Hook dots").
+  An item named inside a sentence prints its question in quotes, and a line of ids alone prints as a numbered list
+  of questions with answers.
+- **A quick record beside the full one.** A unit whose record is more than a class list gives a one-page quick
+  record too: the class list down the side, one column per exit, marked shown, with help or not yet. The teacher
+  picks which to keep; the full record is for the children who need anecdotal notes.
+
 ## The At home block
 
 Every day carries one, under `### At home` on the teacher page, built from the same day: same goal, same items,
