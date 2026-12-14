@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 70 On your own: one sheet a child. Cut the numeral and word cards off and shuffle them; the tower and drawing columns stay whole. Each child alone lays the numeral and word beside each tower and drawing for 10, 20, 30, 40 and 50, then the teen cards 13, 14 and 15. Read every card aloud once. Ask: What does the zero say? Each child keeps the thirty and thirteen cards for the day 71 warm-up. Draw the sheets by hand if there is no printer.
+teacher_note: Day 70 On your own: one sheet a child. Cut the numeral and word cards off and shuffle them; the tower and drawing columns stay whole. Each child alone lays the numeral and word beside each tower and drawing for 10, 20, 30, 40 and 50, then the teen cards 13, 14 and 15. Read every card aloud once. Ask: What does the zero say? Each child keeps the sheet and its thirty and thirteen cards for the day 71 warm-up. Draw the sheets by hand if there is no printer.
 ---
 # Whole tens match
 

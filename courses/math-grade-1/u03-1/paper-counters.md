@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Adults cut ahead along the dashed lines: thirty 1.4-inch squares a sheet, each larger than a small-parts tube (1.25 inches across), with blunt edges. One sheet a pair; print half the sheets on a second color of paper and swap halves so each tray holds fifteen of each color. Kept on trays and counted back. Pencil dots replace them.
+teacher_note: Adults cut ahead along the dashed lines: thirty 1.4-inch squares a sheet, each larger than a small-parts tube (1.25 inches across), with blunt edges. One sheet a pair through day 41, two sheets a pair from day 42, when each child fills two frames (up to twenty counters); print half the sheets on a second color of paper and swap halves so each sheet's thirty on a tray are fifteen of each color. Kept on trays and counted back. Pencil dots replace them.
 ---
 # Paper counters
 

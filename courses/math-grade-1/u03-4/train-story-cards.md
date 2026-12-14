@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.4
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Model first, then the three Train stories. Pairs snap the ten first, count on and write the equation with a box.
+teacher_note: Teacher reads one card at a time; every story is invented for practice, said aloud. Model first, then the three Train stories. Each child snaps the ten first, counts on and writes the total in the box.
 ---
 # Train story cards
 

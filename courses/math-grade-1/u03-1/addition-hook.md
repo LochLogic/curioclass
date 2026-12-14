@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.1
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Day 40 Hook, before retrieval. Project or draw it large. Children put a finger on a sum they know. Ask: "What makes a sum easy to find?"
+teacher_note: Day 40 Teach, after the warm-up. Project or draw it large. Children put a finger on a sum they know. Ask: "What makes a sum easy to find?"
 ---
 # Unfinished addition table
 

@@ -8,12 +8,12 @@ teacher_note: Day 82 Warm-up: 6 and 9, read aloud; children mark the numeral tha
 ---
 # Comparing single digits
 
-<table style="width:100%"><tr><td style="width:50.00%;vertical-align:top;padding:0.25em">6<br>□ □ □ □ □ □</td><td style="width:50.00%;vertical-align:top;padding:0.25em">9<br>□ □ □ □ □ □ □ □ □</td></tr></table>
+<div style="font-family:monospace;white-space:pre;font-size:18pt;line-height:1.3">6 □ □ □ □ □ □<br>9 □ □ □ □ □ □ □ □ □</div>
 
 <p style="font-size:18pt;margin:0.2em 0">More __________</p>
 
-<table style="width:100%"><tr><td style="width:50.00%;vertical-align:top;padding:0.25em">4<br>□ □ □ □</td><td style="width:50.00%;vertical-align:top;padding:0.25em">7<br>□ □ □ □ □ □ □</td></tr></table>
+<div style="font-family:monospace;white-space:pre;font-size:18pt;line-height:1.3">4 □ □ □ □<br>7 □ □ □ □ □ □ □</div>
 
-<table style="width:100%"><tr><td style="width:50.00%;vertical-align:top;padding:0.25em">5<br>□ □ □ □ □</td><td style="width:50.00%;vertical-align:top;padding:0.25em">8<br>□ □ □ □ □ □ □ □</td></tr></table>
+<div style="font-family:monospace;white-space:pre;font-size:18pt;line-height:1.3">5 □ □ □ □ □<br>8 □ □ □ □ □ □ □ □</div>
 
 Invented for practice.

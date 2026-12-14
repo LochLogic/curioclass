@@ -832,30 +832,16 @@ s04-P91-6,23,2*10+3,23,B,Reverses the tens and ones.
 s04-P92-1,1 ten and 9 ones,1*10+9,19,B,Reverses the tens and ones.
 s04-P92-2,6 tens and 8 ones,6*10+8,68,B,Reverses the tens and ones.
 s04-P92-3,3 tens and 2 ones,3*10+2,32,B,Reverses the tens and ones.
-s05-P96-3,12,5+7,12,D,Counts the five strips as five singles.
-s05-P96-4,28,25+3,28,C,Adds the three strips as three ones.
-s05-P96-5,39,33+6,39,C,Adds the six strips as six ones.
-s05-P96-6,6,1+5,6,D,Counts the strip as one single.
 s05-P97-w1,10,7+3,10,x,Adds instead of taking away.
 s05-P97-w2,12,8+4,12,x,Counts on from 8 and starts the count at 8.
 s05-P97r-C,73,71+2,73,C,Adds the two strips as two ones.
 s05-P97r-D,15,7+1+7,15,D,Counts the seven strips as seven singles.
-s05-P97-1,13,4+3+1+5,13,D,Counts the seven strips as seven singles.
-s05-P97-1,49,41+3+5,49,C,Adds the three tens of the second group as three ones.
-s05-P97-2,17,6+2+4+5,17,D,Counts the eight strips as eight singles.
-s05-P97-2,71,64+2+5,71,C,Adds the two tens of the second group as two ones.
 s05-P97-3,11,5+1+1+4,11,D,Counts the six strips as six singles.
 s05-P97-3,56,51+1+4,56,C,Adds the ten of the second group as one one.
 s05-P98-w1,13,9+4,13,x,Adds instead of taking away.
 s05-P98-w2,12,8+4,12,x,Starts the count on at 8.
 s05-P98r,15,2+6+4+3,15,D,Counts the eight strips as eight singles.
 s05-P98r,33,24+6+3,33,C,Adds the six tens of 63 as six ones.
-s05-P98-1,31 + 46 = 71 = 77,,,E,Joins unequal amounts with equal signs.
-s05-P98-1,14,3+4+1+6,14,D,Counts the seven strips as seven singles.
-s05-P98-2,15 + 82 = 95 = 97,,,E,Joins unequal amounts with equal signs.
-s05-P98-2,16,1+8+5+2,16,D,Counts the nine strips as nine singles.
-s05-P98-3,26 + 52 = 76 = 78,,,E,Joins unequal amounts with equal signs.
-s05-P98-3,15,2+5+6+2,15,D,Counts the seven strips as seven singles.
 s05-P96-w1,8,6+2,8,x,Counts on and starts the count at 6.
 s05-P96-w2,12,9+3,12,x,Adds instead of taking away.
 s05-P98-card,54,24+30,54,C,Adds three tens instead of three ones.
@@ -866,9 +852,6 @@ s05-P99r,65 + 12 = 75 = 77,,,E,Joins unequal amounts with equal signs.
 s05-P99r,14,6+1+5+2,14,D,Counts the seven strips as seven singles.
 s05-P99-c1,9,2+4+3,9,D,Counts the two strips as two singles.
 s05-P99-c1,54,24+30,54,C,Adds three tens instead of three ones.
-s05-P99-c2,27,24+3,27,C,Adds the three tens as three ones.
-s05-P99-c3,11,3+1+2+5,11,D,Counts the four strips as four singles.
-s05-P99-c3,38,32+1+5,38,C,Adds the ten of 15 as one one.
 s05-P100-w1,8,5+3,8,x,Counts on and starts the count at 5.
 s05-P100-w2,6,5+1,6,D,Counts each strip as one.
 s05-P100r,17,8+3+6,17,D,Counts the eight strips as eight singles.
@@ -1199,3 +1182,106 @@ s04-T73-1,"2, the tens left counted as ones",2,2,A,Use the letter only when the 
 s04-T73-2,"13, nine counted as the first step",9+5-1,13,x,Counting on from nine and saying nine as the first count.
 s04-T73-3,"7, the start counted as the first step back",12-6+1,7,x,Counting back and saying twelve as the first count.
 s04-T73-4,"1, the ten left counted as one",1,1,A,Use the letter only when the marks or words show this reasoning.
+s05-P100-2,83,87+6-10,83,A,Drops the new ten.
+s05-P100-2,103,87+6+10,103,B,Counts the new ten and its ten ones.
+s05-P100-3,30,36+4-10,30,A,Drops the new ten.
+s05-P100-3,50,36+4+10,50,B,Counts the new ten and its ten ones.
+s05-P100-4,23,28+5-10,23,A,Drops the new ten.
+s05-P100-4,43,28+5+10,43,B,Counts the new ten and its ten ones.
+s05-P100-5,42,44+8-10,42,A,Drops the new ten.
+s05-P100-5,62,44+8+10,62,B,Counts the new ten and its ten ones.
+s05-P101-3,42,44+8-10,42,A,Drops the new ten.
+s05-P101-3,62,44+8+10,62,B,Counts the new ten and its ten ones.
+s05-P101-4,83,87+6-10,83,A,Drops the new ten.
+s05-P101-4,103,87+6+10,103,B,Counts the new ten and its ten ones.
+s05-P101-trade,Rings the 26 plus 8 drawing,,,B,Does not see the ten singles counted again beside the new strip in the 28 plus 5 drawing.
+s05-P102-s6,83,87+6-10,83,A,Drops the new ten.
+s05-P102-s6,103,87+6+10,103,B,Counts the new ten and its ten ones.
+s05-P103-c9,17,8+3+6,17,D,Counts the eight strips as eight singles.
+s05-P103-c9,99,83+6+10,99,B,Draws a new ten where the ones make only nine.
+s05-P103-c10,11,3+2+6,11,D,Counts the three strips as three singles.
+s05-P103-c11,66,68+8-10,66,A,Drops the new ten.
+s05-P103-c11,86,68+8+10,86,B,Counts the new ten and its ten ones.
+s05-P103-c12,55,56+9-10,55,A,Drops the new ten.
+s05-P103-c12,75,56+9+10,75,B,Counts the new ten and its ten ones.
+s05-P104-decade,70,25+35+10,70,B,Keeps the ten ones beside the new strip.
+s05-P104-decade,50,25+35-10,50,A,Drops the new ten.
+s05-T104-2,68,65+1+2,68,C,Counts the strip of 12 as one.
+s05-T104-3,83,75+18-10,83,A,"Keeps the mat's total, which dropped the new ten."
+s05-T104-3,103,75+18+10,103,B,Keeps the ten ones beside the new strip.
+s05-P104-o1,72,27+35+10,72,B,"Keeps the mat's total, which counted the ten ones twice."
+s05-P104-o1,52,27+35-10,52,A,Drops the new ten.
+s05-P104-o2,52,38+24-10,52,A,"Keeps the mat's total, which dropped the new ten."
+s05-P104-o2,72,38+24+10,72,B,Keeps the ten ones beside the new strip.
+s05-P104-o3,83,75+18-10,83,A,Crosses out a right mat and drops the new ten.
+s05-P104-o3,103,75+18+10,103,B,Crosses out a right mat and keeps the ten ones beside the new strip.
+s05-T105-1,33,25+3+5,33,C,Adds the three strips of 35 as three ones.
+s05-T105-1,50,25+35-10,50,A,Drops the new ten.
+s05-T105-2,83,75+18-10,83,A,Drops the new ten.
+s05-T105-2,103,75+18+10,103,B,Keeps the thirteen ones beside the new strip.
+s05-P105-o1,52,27+35-10,52,A,Drops the new ten in one way.
+s05-P105-o1,35,27+3+5,35,C,Adds the three strips of 35 as three ones when adding on.
+s05-P105-o2,68,65+1+2,68,C,Adds the strip of 12 as one when adding on.
+s05-P106-orders,52,38+24-10,52,A,Drops the new ten from the twelve ones.
+s05-P106-orders,72,38+24+10,72,B,Keeps the twelve ones beside the new strip.
+s05-P106-o1,50,25+35-10,50,A,"Writes 50 + 10 = 50, dropping the new ten."
+s05-P106-o2,70,25+35+10,70,B,Counts the ten ones and the new ten both.
+s05-P106-o3,83,75+18-10,83,A,"Writes 13 + 80 = 83, dropping the new ten."
+s05-P106-o3,84,13+71,84,C,"Writes 70 + 1 = 71, the strip of 18 as one."
+s05-P107-caption,76,65+10+1,76,C,"Writes 65 + 10 = 66, then 66 + 10 = 76, adding a ten for the two ones."
+s05-P107-caption,75,65+10,75,E,"Writes 65 + 12 = 75 = 77, joining unequal amounts."
+s05-T107-1,55,25+30,55,E,"Checks 25 + 35 = 55, joining unequal amounts."
+s05-P107-o1,76,75+1,76,C,"Crosses 75 + 10 = 85, adding the ten as one."
+s05-P107-o2,57,27+30,57,E,"Checks 27 + 35 = 57, joining unequal amounts."
+s05-P107-o3,63,58+5,63,x,"Checks 58 + 4 = 63, a counting slip."
+s05-P107-o3,52,58+4-10,52,A,"Fixes it as 52, dropping the new ten."
+s05-P107-p1,58,38+20,58,E,"Writes 38 + 24 = 58 = 62, joining unequal amounts."
+s05-P107-p1,52,38+24-10,52,A,Drops the new ten.
+s05-P96-t1,12,4+5+3,12,D,Counts the four strips as four singles.
+s05-P96-t1,75,45+30,75,x,"Moves three rows down, adding three tens for three ones."
+s05-P96-t2,48,45+3,48,C,Adds the three tens as three ones.
+s05-P96-t3,13,6+2+5,13,D,Counts the six strips as six singles.
+s05-P96-t4,22,18+4,22,C,Adds the four tens as four ones.
+s05-P96-3,11,2+7+2,11,D,Counts the two strips as two singles.
+s05-P96-4,29,27+2,29,C,Adds the two strips as two ones.
+s05-P96-5,14,5+6+3,14,D,Counts the five strips as five singles.
+s05-P96-6,59,56+3,59,C,Adds the three strips as three ones.
+s05-P96-7,10,1+3+6,10,D,Counts the strip as one single.
+s05-P96-8,19,13+6,19,C,Adds the six strips as six ones.
+s05-P97-t1,14,4+3+2+5,14,D,Counts the six strips as six singles.
+s05-P97-t1,50,43+2+5,50,C,Adds the two tens of 25 as two ones.
+s05-P97-t2,15,5+1+3+6,15,D,Counts the eight strips as eight singles.
+s05-P97-t2,60,51+3+6,60,C,Adds the three tens of 36 as three ones.
+s05-P97-t3,10,1+4+2+3,10,D,Counts the three strips as three singles.
+s05-P97-t3,19,14+2+3,19,C,Adds the two tens of 23 as two ones.
+s05-P97-1,13,3+3+5+2,13,D,Counts the eight strips as eight singles.
+s05-P97-1,40,33+5+2,40,C,Adds the five tens of 52 as five ones.
+s05-P97-2,12,2+6+1+3,12,D,Counts the three strips as three singles.
+s05-P97-2,30,26+1+3,30,C,Adds the one ten of 13 as one one.
+s05-P98-t1,32 + 15 = 42 = 47,,,E,Joins unequal amounts with equal signs.
+s05-P98-t1,11,3+2+1+5,11,D,Counts the four strips as four singles.
+s05-P98-t2,51 + 26 = 71 = 77,,,E,Joins unequal amounts with equal signs.
+s05-P98-t2,14,5+1+2+6,14,D,Counts the seven strips as seven singles.
+s05-P98-t3,14 + 33 = 44 = 47,,,E,Joins unequal amounts with equal signs.
+s05-P98-t3,11,1+4+3+3,11,D,Counts the four strips as four singles.
+s05-P98-1,45 + 32 = 75 = 77,,,E,Joins unequal amounts with equal signs.
+s05-P98-1,14,4+5+3+2,14,D,Counts the seven strips as seven singles.
+s05-P98-2,63 + 14 = 73 = 77,,,E,Joins unequal amounts with equal signs.
+s05-P98-2,14,6+3+1+4,14,D,Counts the seven strips as seven singles.
+s05-P98-3,26 + 52 = 76 = 78,,,E,Joins unequal amounts with equal signs.
+s05-P98-3,15,2+6+5+2,15,D,Counts the seven strips as seven singles.
+s05-P98-4,17 + 71 = 87 = 88,,,E,Joins unequal amounts with equal signs.
+s05-P98-4,16,1+7+7+1,16,D,Counts the eight strips as eight singles.
+s05-P99-t1,12,3+5+4,12,D,Counts the three strips as three singles.
+s05-P99-t2,15,5+2+1+7,15,D,Counts the six strips as six singles.
+s05-P99-t2,60,52+1+7,60,C,Adds the one ten of 17 as one one.
+s05-P99-t3,47,44+3,47,C,Adds the three tens as three ones.
+s05-P99-t4,11,1+3+2+5,11,D,Counts the three strips as three singles.
+s05-P99-t4,20,13+2+5,20,C,Adds the two tens of 25 as two ones.
+s05-P99-c2,10,3+1+6,10,D,Counts the three strips as three singles.
+s05-P99-c3,32,25+7,32,C,Adds the seven tens as seven ones.
+s05-P99-c4,14,4+7+1+2,14,D,Counts the five strips as five singles.
+s05-P99-c4,50,47+1+2,50,C,Adds the one ten of 12 as one one.
+s05-P99-c5,15,8+2+5,15,D,Counts the eight strips as eight singles.
+s05-P99-c6,15,7+2+1+5,15,D,Counts the eight strips as eight singles.
+s05-P99-c6,78,72+1+5,78,C,Adds the one ten of 15 as one one.
