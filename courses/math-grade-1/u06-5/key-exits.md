@@ -2,7 +2,7 @@
 piece: story
 course: math-grade-1
 unit: 6.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Exit ticket key
@@ -11,36 +11,35 @@ Teacher copy. Use shown, shown with help, or not yet seen. Keep papers private.
 
 ## s06-X126a
 
-What numeral belongs on the tag?
+What number goes on the tag?
 
-**Answer.** 113. Mark the eleven tens and three singles once each.
+**Answer.** 113. Eleven tied tens and three singles.
 
-- 114 after recounting a single. Error G. Counts a single twice.
-- 123 after recounting a ten. Error G. Counts a ten twice.
+- 114. Error G. Counts one single twice.
+- 123. Error G. Counts one tied ten twice.
 
 ## s06-X126b
 
 How would you mark this strip so someone can tell its length?
 
-**Answer.** 4 equal touching intervals span the strip. Mark the joints and cover the whole strip.
+**Answer.** 4 units, four touching units marked across the whole strip. The unmarked strip is exactly four supplied units long; loose equal units are on the table.
 
-- 3 units with spaces. Error C. Counts a gapped row.
-- 5 overlapping units. Error D. Counts overlapping units.
+- 3. Error C. Spaces the units out.
+- 5. Error D. Overlaps the units.
 
 ## s06-X127a
 
-What length belongs on the puppy's path tag?
+How long is the puppy path?
 
-**Answer.** 19 units. One ten and nine touching singles is one valid arrangement.
+**Answer.** 12 units, twelve touching units marked. Invented for practice. The paper puppy path is exactly twelve supplied units long; loose equal units are on the table.
 
-- 18 units with gaps. Error C. Accepts gaps.
-- 20 units with an overlap. Error D. Accepts overlap.
+- 11. Error C. Spaces the units out.
+- 13. Error D. Overlaps the units.
 
 ## s06-X127b
 
-The puppy path is nineteen units long. The plant path is shorter by the length of this row. How would your bars show the plant path?
+The puppy path is twelve units. A plant path is three units shorter. How long is the plant path? Show it with bars.
 
-**Answer.** 10 units; 19 − 9 = 10. Combine 2, 3 and 4 as the difference. Align bars; the unknown spans the whole shorter bar.
+**Answer.** 9 units. Bars of 12 and 9 from one start, the 3 marked at the end of the longer bar. Invented for practice. On a separate slip after the first is collected. Score the bars from one start and the length 9; 12 − 3 = □ is welcome, not required.
 
-- 9 is the plant path. Error J. Uses the difference as the smaller whole.
-- Plant bar is 19 with a separate 9. Error J. Fails to remove the extra from the larger whole.
+- 3. Error J. Takes the difference as the plant path.

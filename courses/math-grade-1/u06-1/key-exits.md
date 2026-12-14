@@ -2,7 +2,7 @@
 piece: story
 course: math-grade-1
 unit: 6.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Exit ticket key
@@ -11,42 +11,42 @@ Teacher copy. Use shown, shown with help, or not yet seen. Keep papers private.
 
 ## s06-X111
 
-Which strip is longer when you line them up?
+Which strip is longer when the starts line up?
 
-**Answer.** R is longer. Align the two starts in the trace; mark the farther tip.
+**Answer.** R is longer. P is four units long and starts three units in from the left edge, so its tip is at 7; R is six units long and starts at the edge, so its tip is at 6. Accept R marked, with or without a trace on the blank start line.
 
-- P is longer. Error A. Compares staggered far ends.
+- P is longer. Error A. Compares the far tips without lining up the starts.
 
 ## s06-X112
 
 Which card is longer?
 
-**Answer.** Q is longer. P falls short of the fixed strip; Q passes it. Circle Q; accept a trace of the two aligned comparisons.
+**Answer.** Q is longer. The strip reaches past the end of P but stops before the end of Q. The strip is nine units; card P is five units and card Q is twelve. P's frame is printed ten units farther right. Accept Q marked.
 
-- P is longer. Error A. Reads the far tips in page position.
-- Same length after shortening the reference separately for each card. Error B. Changes the reference span.
+- P is longer. Error A. Reads which picture reaches farther right on the page.
 
 ## s06-X113
 
-How could you use one of these to tell which card is longer?
+Which one would you carry to find out which card is longer?
 
-**Answer.** K is longer. One unchanged span compares J and K. Accept a span equal to either card or between their lengths. The starts line up in each comparison. Accept yarn only if held at the same marks without stretching.
+**Answer.** The stiff paper strip. It keeps its length while it moves. Accept the strip marked. A spoken reason is welcome and not scored.
 
-- Slides the second mark between comparisons. Error B. The reference length changes.
+- The two hands. Error B. A hand span changes between the two placements.
+- The loose yarn. Error B. Loose yarn stretches or slackens between the two placements.
 
 ## s06-X114a
 
-How would your drawing help someone check 47 + 6?
+How would you show your way to add 47 and 6?
 
-**Answer.** 53. Four old tens, one new ten, three ones. Connect seven original ones and six incoming ones to a new ten and three ones. Moving three to make 50, then adding three, also works. A bare final drawing leaves the method open.
+**Answer.** 53. Seven and six ones make thirteen: one new ten and three ones. For example, 47 + 3 = 50, then 50 + 3 = 53. Accept any true drawn or written way that reaches 53 and shows the new ten, such as four tens and thirteen ones regrouped, or counting on from 47.
 
-- 17 from 4 + 7 + 6. Error K. Counts forty as four ones.
-- 54 after recounting an incoming one. Error G. Counts one object twice.
+- 17. Error K. Counts the four tens as four ones.
+- 54. Error G. Counts one arriving one twice.
 
 ## s06-X114b
 
-Do both sides show the same amount?
+Does 8 + 5 show the same amount as 14 − 1?
 
-**Answer.** Yes. Both complete sides make 17. The left makes 8 then 17; the right makes 15 then 17. Accept marks or counters that account for both sides.
+**Answer.** Yes. Both sides are 13. 8 + 5 = 13 and 14 − 1 = 13. Score the yes; a drawing of each side is welcome, not required.
 
-- False, 17 should come next. Error L. Reads equals as an instruction.
+- No. Error L. Says the answer should come right after the equals sign.

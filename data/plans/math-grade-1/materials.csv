@@ -158,7 +158,7 @@ day 51 half slip,51,51 52,unit 3 paper folder,student,courses/math-grade-1/u03-3
 day 52 half slip,52,52 53,unit 3 paper folder,student,courses/math-grade-1/u03-3/exit-52.md.,no
 day 53 half slip,53,53 54,unit 3 paper folder,student,courses/math-grade-1/u03-3/exit-53.md.,no
 Section 3.4 opener,54,54 55 56 57,unit 3 teacher folder,room,courses/math-grade-1/u03-4/opener.md.,no
-Section 3.4 exit key,54,54 55 56 57 58,unit 3 teacher folder,room,courses/math-grade-1/u03-4/key-exits.md.,no
+Section 3.4 exit key,54,54 55 56 58,unit 3 teacher folder,room,courses/math-grade-1/u03-4/key-exits.md.,no
 Train story cards,54,54,unit 3 teacher folder,room,courses/math-grade-1/u03-4/train-story-cards.md.,no
 Three-group sheet,54,54 55,unit 3 paper folder,student,courses/math-grade-1/u03-4/three-group-sheet.md.,no
 P54 slip,54,54 56 57 58,unit 3 strategy folder,student,courses/math-grade-1/u03-4/p54-slip.md.,yes
@@ -186,7 +186,7 @@ day 61 half slip,61,61 62,unit 3 paper folder,student,courses/math-grade-1/u03-5
 day 62 half slip,62,62 63,unit 3 paper folder,student,courses/math-grade-1/u03-5/exit-62.md.,no
 day 63 half slip,63,63 64,unit 3 paper folder,student,courses/math-grade-1/u03-5/exit-63.md.,no
 Section 3.6 opener,64,64 65 66 67 68,unit 3 teacher folder,room,courses/math-grade-1/u03-6/opener.md.,no
-Section 3.6 exit key,64,64 65 66 67 68 69,unit 3 teacher folder,room,courses/math-grade-1/u03-6/key-exits.md.,no
+Section 3.6 exit key,64,64 65 66 67 69,unit 3 teacher folder,room,courses/math-grade-1/u03-6/key-exits.md.,no
 S64 slip,64,64 65 68,unit 3 strategy folder,student,courses/math-grade-1/u03-6/s64-slip.md.,yes
 Difference sort cards,64,64,deck envelope,pair,courses/math-grade-1/u03-6/sort-cards.md.,no
 Related story cards,65,65,unit 3 teacher folder,room,courses/math-grade-1/u03-6/related-story-cards.md.,no
@@ -204,11 +204,11 @@ day 64 half slip,64,64 65,unit 3 paper folder,student,courses/math-grade-1/u03-6
 day 65 half slip,65,65 66,unit 3 paper folder,student,courses/math-grade-1/u03-6/exit-65.md.,no
 day 66 half slip,66,66 67,unit 3 paper folder,student,courses/math-grade-1/u03-6/exit-66.md.,no
 day 67 half slip,67,67 69,unit 3 paper folder,student,courses/math-grade-1/u03-6/exit-67.md.,no
-Paper puppet for unit 3,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68,unit 3 teacher folder,room,"The unit 1 folded-paper puppet, or fold a new one. It always shows the right way first.",no
+Paper puppet for unit 3,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 58 59 61 62 63 64 65,unit 3 teacher folder,room,"The unit 1 folded-paper puppet, or fold a new one. It always shows the right way first.",no
 Cube towers or ten-mark strips,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64,tray,pair,"Ten snapped cubes at the table under an adult's eye, kept on trays; a folded ten-mark strip replaces a tower anywhere. Shared towers withdraw after day 64.",no
 Counted piece bags,47,47,tray,pair,"Adult-filled bags of 13, 15, 17 or 18 large paper pieces. Never 11 or 16.",no
 Cube or paper trains,54,54 55,tray,pair,"Three trains a story, cubes under supervision or folded paper strips with drawn segments.",no
-Unit 3 strategy folder,53,53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70,room box,student,"One folder a child for T53, P54, P55, M1 paper, M2, S63, S64, N65, M3 paper, S67, T67, S67b, C1 and C2.",no
+Unit 3 strategy folder,53,53 54 55 56 57 58 63 64 65 66 67 68 69 70,room box,student,"One folder a child for T53, P54, P55, M1 paper, M2, S63, S64, N65, M3 paper, S67, T67, S67b, C1 and C2.",no
 Paper and pencils,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68,room box,student,"Pencils, plain paper and a second color for revisions.",no
 Exit 69,69,69,Unit 4 print folder,student,courses/math-grade-1/u04-1/exit-69.md Paper master; large marks and teacher read-aloud.,no
 Teacher key for the section exits (1),69,69 70 71 72 73,Unit 4 teacher folder,room,courses/math-grade-1/u04-1/key-exits.md For the teacher only.,no
@@ -361,7 +361,7 @@ number inventory 3,126,126,unit 6 paper folder,student,courses/math-grade-1/u06-
 oral numeral card 1,126,126 127,private teacher file,room,courses/math-grade-1/u06-5/numeral-card-1.md,no
 oral numeral card 2,126,126 127,private teacher file,room,courses/math-grade-1/u06-5/numeral-card-2.md,no
 oral numeral card 3,126,126 127,private teacher file,room,courses/math-grade-1/u06-5/numeral-card-3.md,no
-story record 1,124,124,unit 6 paper folder,student,courses/math-grade-1/u06-4/story-record-1.md Keep the arriving lanterns on their own slip outside the starting display.,yes 128
+story record 1,124,124,unit 6 paper folder,student,courses/math-grade-1/u06-4/story-record-1.md,yes 128
 story record 2,124,124,unit 6 paper folder,student,courses/math-grade-1/u06-4/story-record-2.md,yes 128
 story record 3,124,124,unit 6 paper folder,student,courses/math-grade-1/u06-4/story-record-3.md,yes 128
 story record 4,123,123,unit 6 paper folder,student,courses/math-grade-1/u06-4/story-record-4.md,yes 128
@@ -583,3 +583,4 @@ Trade and check,88,88 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/
 Checked comparisons,89,89 90 92,Unit 4 print folder,pair,courses/math-grade-1/u04-5/checked-comparison.md Practice only; day 92 rounds are unscored. Paper master; large marks and teacher read-aloud.,no
 Counted paper-square bags,69,69 86 91,Class trays,pair,"Bags of 32, 44 and 54 squares (day 69); sets of 22, 25, 19 and 21 (day 86); sets of 22, 25 and 32 (day 91). Never 43, 49 or 70. Large pieces on trays; an adult counts them back in.",no
 Paper hundred chart ending at ninety-nine,79,79 80 81,Unit 4 print folder,pair,courses/math-grade-1/u04-3/tens-chart-strip.md Cut into rows of ten. Put away before mental answers and exit tickets; out only to check. Paper master; large marks and teacher read-aloud.,no
+"exit ticket 125, panel 2",125,125,unit 6 paper folder,student,courses/math-grade-1/u06-4/exit-125-2.md,no

@@ -279,83 +279,8 @@ s05-AP5,56 + 27 = 70 = 83,,,E,Uses an equals sign to join unequal amounts.
 s05-AP5-link,I counted the new stick and all thirteen singles.,,,B,Counts the exchanged group twice.
 s05-AF,65,58+17-10,65,A,Drops the newly made ten.
 s05-AF,58 + 17 = 60 = 75,,,E,Connects different quantities with equals.
-s06-X111,P is longer.,,,A,Compares staggered far ends.
-s06-X112,P is longer.,,,A,Reads the far tips in page position.
-s06-X112,Same length after shortening the reference separately for each card.,,,B,Changes the reference span.
-s06-X113,Slides the second mark between comparisons.,,,B,The reference length changes.
-s06-X114a,17 from 4 + 7 + 6.,,,K,Counts forty as four ones.
-s06-X114a,54 after recounting an incoming one.,,,G,Counts one object twice.
-s06-X114b,"False, 17 should come next.",,,L,Reads equals as an instruction.
-s06-X115,5 equal units with gaps.,,,C,Counts open spaces as covered.
-s06-X115,7 overlapping units.,,,D,Counts some length twice.
-s06-X115,5 units using four singles and a double.,,,E,Counts unequal pieces as the same length.
-s06-X116,"Four units, gaps left open.",,,C,Accepts gapped measurement.
-s06-X116,"Six units, overlaps left in.",,,D,Accepts overlapped measurement.
-s06-X116,Four single units including the double.,,,E,Combines sizes into one count.
-s06-X117a,9 after pointing to one unit twice.,,,G,Counts a unit twice.
-s06-X117b,Counts three large pieces and two small pieces as five large units.,,,E,Mixes sizes in a count.
-s06-X118,1009 after saying one hundred nine.,,,F,Appends the ones to 100.
-s06-X118,110 after using both stars in the count.,,,G,Counts the same unit twice.
-s06-X119a,117 after repeating one single.,,,G,Counts a piece twice.
-s06-X119a,126 after repeating one ten.,,,G,Counts a piece twice.
-s06-X119b,1001 for 101.,,,F,Appends ones to 100.
-s06-X119b,1003 for 103.,,,F,Appends ones to 100.
-s06-X120a,12 equal pieces with open spaces.,,,C,Accepts gaps.
-s06-X120a,14 equal pieces with overlaps.,,,D,Accepts overlaps.
-s06-X120b,15 from 4 + 3 + 8.,,,K,Treats forty as four ones.
-s06-X120b,52 after counting an incoming one twice.,,,G,Counts an object twice.
-s06-X121a,15 as the length left.,,,I,Puts the removed amount in the ending position.
-s06-X121a,16 + 15 = 31.,,,J,Adds a part to the whole it already belongs to.
-s06-X121b,2 as the whole path.,,,J,Treats the added part as the whole.
-s06-X121b,17 as the ending.,,,I,Uses the start as the ending.
-s06-X122,1 as the entire lid.,,,J,Treats the extension as the whole.
-s06-X122,"Lid bar is 14, with one extra unit drawn inside it.",,,J,Places the extra inside the already matched part.
-s06-X123a,12 − 5 = ?.,,,I,Moves the end to the start.
-s06-X123a,? − 12 = 5.,,,I,Swaps what left and what stayed.
-s06-X123b,17 + 5 = 22.,,,I,Uses the original amount as the group left.
-s06-X124a,Marks the empty start.,,,I,Uses the first moment as the change.
-s06-X124a,Marks the final book.,,,I,Uses the ending as the change.
-s06-X124b,Marks the whole sheet.,,,J,Treats the whole as the missing part.
-s06-X124b,Draws a second whole sheet as the missing part.,,,J,Uses a whole in place of a part.
-s06-X125,"25, because more means add.",,,H,Chooses from a keyword.
-s06-X125,10 as the difference.,,,J,Uses the whole smaller row as the extra.
-s06-X126a,114 after recounting a single.,,,G,Counts a single twice.
-s06-X126a,123 after recounting a ten.,,,G,Counts a ten twice.
-s06-X126b,3 units with spaces.,,,C,Counts a gapped row.
-s06-X126b,5 overlapping units.,,,D,Counts overlapping units.
-s06-X127a,18 units with gaps.,,,C,Accepts gaps.
-s06-X127a,20 units with an overlap.,,,D,Accepts overlap.
-s06-X127b,9 is the plant path.,,,J,Uses the difference as the smaller whole.
-s06-X127b,Plant bar is 19 with a separate 9.,,,J,Fails to remove the extra from the larger whole.
-s06-AL-order,X first because its staggered far tip is farthest left.,,,A,Orders by the far tips alone.
-s06-AL-compare,Equal after trimming the reference to fit each card.,,,B,Changes the length between comparisons.
-s06-AM-length,8 copies spaced across the whole.,,,C,Accepts gaps.
-s06-AM-space,"Yes, because all pieces are equal.",,,C,Accepts a gapped row.
-s06-AM-overlap,"Yes, because the pieces touch.",,,D,Accepts overlapping units.
-s06-AM-mixed,"Yes, because all the ends touch.",,,E,Treats unequal pieces as one size.
-s06-AN-more,97 because ten adds one single.,,,K,Adds a ten as one one.
-s06-AN-write1,113 after counting a square twice.,,,G,Counts one square twice.
-s06-AN-write2,1007 after finding one hundred seven.,,,F,Appends ones to 100.
-s06-AN-write3,130 after counting a bundle twice.,,,G,Counts one bundle twice.
-s06-AS1,3 on the final board.,,,I,Uses the arrival as the ending.
-s06-AS2,18 added.,,,I,Uses the ending as the change.
-s06-AS3,17 at the start.,,,I,Uses the ending as the start.
-s06-AS4,7 stay.,,,I,Uses the departure as the ending.
-s06-AS5,2 taken.,,,I,Uses the ending as the departure.
-s06-AS6,17 first.,,,I,Uses the end as the start.
-s06-AS7,16 altogether.,,,J,Treats one part as the whole.
-s06-AS8,12 triangles and 2 circles.,,,J,Treats the whole as a separate part.
-s06-AS9a,19 on both trays.,,,J,Uses the whole as each part.
-s06-AS9b,19 on one tray and 1 on the other.,,,J,Adds a card to the whole instead of repartitioning it.
-s06-AS10,33 because of more.,,,H,Uses the keyword to choose addition.
-s06-AS11,16 as the difference.,,,J,Uses the larger whole as the extra.
-s06-AS12,4 on orange.,,,J,Uses the extra as the entire larger whole.
-s06-AS13,7 from 13 − 6 because of fewer.,,,H,Chooses subtraction from a keyword.
-s06-AS14,4 on white.,,,J,Uses the difference as the smaller whole.
-s06-AS15,13 from more.,,,H,Chooses addition from a keyword.
-s06-AF-short,10 pieces with open spaces.,,,C,Accepts gaps.
-s06-AF-long,17 pieces with overlap.,,,D,Accepts doubled coverage.
-s06-AF-extend,16 more units.,,,J,Uses the longer whole as the added part.
+s06-X111,P is longer.,,,A,Compares the far tips without lining up the starts.
+s06-X112,P is longer.,,,A,Reads which picture reaches farther right on the page.
 s07-X129a,Circles the red cube and red cone because both are red.,,,A,Error A. See the unit 7 register for a fresh repair.
 s07-X129b,Marks only the largest solid because of its size.,,,A,Error A. See the unit 7 register for a fresh repair.
 s07-X130a,Separates the cube and prism to insert the cylinder.,,,D,Error D. See the unit 7 register for a fresh repair.
@@ -733,3 +658,127 @@ s05-X105,Two singles marked for the 20 in 46 + 20,,,C,Treats the 20 added to 46 
 s05-X105,28 marked for one way only,,,x,The comparison is not yet shown; no letter.
 s05-X107,79 + 13 = 80 = 92,,,E,Links unequal amounts with equals.
 s05-X107,82,79+13-10,82,A,Drops the new ten made from twelve ones.
+s03-Match57-3,"no match, because the numbers on the cards are different",,,x,Build both on the double frame and count each.
+s03-Match57-4,"no match, because 4 + 0 shows only one group",,,x,Build both; zero adds no pieces.
+s03-P58r-1,"15, three moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
+s03-P58m-2,"10, the five left out",3+7,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P58m-3,"13, one moved and all three still counted",10+3,13,C,Use the letter only when the marks or words show this reasoning.
+s03-K58-1,"12, the 6 + 6 answer kept for 6 + 7",6+6,12,H,Puppet error after the right way.
+s03-P58-1,"10, eight said as the first count",8+3-1,10,A,Use the letter only when the marks or words show this reasoning.
+s03-P58-3,"16, the 8 + 8 answer kept",8+8,16,H,Use the letter only when the marks or words show this reasoning.
+s03-P58-4,"15, one moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
+s03-P58m-1,one stick and seven dots called eight,1+7,8,B,Use the letter only when the marks or words show this reasoning.
+s03-P59r-1,"16, three moved and all six still counted",10+6,16,C,Use the letter only when the marks or words show this reasoning.
+s03-P59r-1,"12, the 6 + 6 answer kept",6+6,12,H,Use the letter only when the marks or words show this reasoning.
+s03-P59-1,"10, the five left out",2+8,10,D,Puppet error after the right way.
+s03-P59-2,"10, the three left out",9+1,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P59-3,"10, the two left out",7+3,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P59p-4,"18, one fewer predicted because the first number went down",19-1,18,x,Rebuild with one piece moved from the first group to the second.
+s06-X113,The two hands.,,,B,A hand span changes between the two placements.
+s06-X113,The loose yarn.,,,B,Loose yarn stretches or slackens between the two placements.
+s06-X114a,17,4+7+6,17,K,Counts the four tens as four ones.
+s06-X114a,54,47+7,54,G,Counts one arriving one twice.
+s06-X114b,No.,,,L,Says the answer should come right after the equals sign.
+s06-X115,5,4+1,5,E,Counts four singles and the double as five units.
+s06-X115,7,1+1+1+1+1+1+1,7,D,Lays singles over each other.
+s06-X116,4,3+1,4,E,Keeps the double and counts four pieces.
+s06-X116,6,1+1+1+1+1+1,6,D,Keeps the overlaps and counts six pieces.
+s06-X117a,9,8+1,9,G,Counts one unit twice.
+s06-X117b,Three big and two small called five units.,,,E,Mixes unit sizes in one count.
+s06-X118,1009,,,F,Writes one hundred nine by appending 9 to 100.
+s06-X118,110,90+7+13,110,G,Counts the starred unit on both pages.
+s06-X119a,117,116+1,117,G,Counts one single twice.
+s06-X119a,126,116+10,126,G,Counts one ten-strip twice.
+s06-X119b,"98, 99, 100, 1001, 1002, 1003",,,F,Writes the numbers after 100 by appending ones to 100.
+s06-X120a,6,1+1+1+1+1+1,6,C,Spaces the units out.
+s06-X120a,8,1+1+1+1+1+1+1+1,8,D,Overlaps the units.
+s06-X120b,15,4+3+8,15,K,Counts the four tens as four ones.
+s06-X120b,52,43+9,52,G,Counts one arriving one twice.
+s06-X121a,4,4,4,I,Puts the cubes taken off in the ending place.
+s06-X121b,4,4,4,J,Takes the added part as the whole new path.
+s06-X122,3,3,3,J,Takes the extra part as the whole ribbon.
+s06-X123a,"9 − 7 = □, 2",9-7,2,I,Takes the nine left as the start.
+s06-X123b,9 − 7 = 2,9-7,2,I,Takes the nine left as the start.
+s06-X124a,11 in the middle box,11,11,I,Puts the ending amount in the change box.
+s06-X124b,15 in the part box,15,15,J,Puts the whole in a part box.
+s06-X124b,20,15+5,20,J,Adds the part to the whole it belongs to.
+s06-X125,28,17+11,28,H,Adds because of the word more.
+s06-X125b,4,4,4,J,Takes the difference as the short row.
+s06-X126a,114,113+1,114,G,Counts one single twice.
+s06-X126a,123,113+10,123,G,Counts one tied ten twice.
+s06-X126b,3,1+1+1,3,C,Spaces the units out.
+s06-X126b,5,1+1+1+1+1,5,D,Overlaps the units.
+s06-X127a,11,10+1,11,C,Spaces the units out.
+s06-X127a,13,10+3,13,D,Overlaps the units.
+s06-X127b,3,3,3,J,Takes the difference as the plant path.
+s06-AL-order,"X, Z, Y",,,A,Orders by the staggered far tips.
+s06-AL-compare,"The same, after folding or trimming the strip to fit each one.",,,B,Changes the comparison strip between placements.
+s06-AM-length,8,1+1+1+1+1+1+1+1,8,C,Spaces the copies out along the rectangle.
+s06-AM-space,Marks nothing; says eight is the length.,,,C,Counts gapped pieces as a length.
+s06-AM-overlap,"Ten, because every piece touches.",,,D,Accepts overlapping pieces.
+s06-AM-mixed,Eight units.,,,E,Counts unequal pieces as equal units.
+s06-AN-count1,"99, one thousand, one thousand one",,,F,Appends ones to the spoken hundred.
+s06-AN-count2,"117, 118, 120",,,,"Skips 119. Noted without a letter, as the plan says."
+s06-AN-read1,Ten four,,,,Reads the digits as tens and ones. Noted without a letter.
+s06-AN-read2,Eleven nine,,,,Reads the digits as tens and ones. Noted without a letter.
+s06-AN-read3,Twelve,,,,Reads the card as twelve. Noted without a letter.
+s06-AN-more,97,96+1,97,K,Adds one for the ten.
+s06-AN-reason,I counted one more.,,,,A reason that does not fit the ten. Noted without a letter.
+s06-AN-write1,113,112+1,113,G,Counts one square twice.
+s06-AN-write2,1007,,,F,Appends seven to 100.
+s06-AN-write3,130,120+10,130,G,Counts one bundle twice.
+s06-AF-short,10,10,10,C,Spaces the units out.
+s06-AF-long,17,16+1,17,D,Overlaps two units.
+s06-AF-extend,27,11+16,27,J,Adds the two lengths.
+s06-AF-extend,16,16,16,J,Takes the long strip as the added part.
+s06-AS1,6,6,6,I,Takes the six added as the total.
+s06-AS2,13,13,13,I,Puts thirteen in the change place.
+s06-AS3,13 drawn as the start,13,13,I,Draws the ending amount first.
+s06-AS4,7,7,7,I,Takes the seven taken away as the group left.
+s06-AS5,9,9,9,I,Takes the nine left as the group taken.
+s06-AS6,8 drawn as the start,8,8,I,Draws the eight left as the start.
+s06-AS7,7,7,7,J,Takes one part as the whole.
+s06-AS8,17 triangles drawn beside the nine circles,17,17,J,Draws the whole as another part.
+s06-AS9a,"20, ten on each tray",10+10,20,J,Puts the whole on each tray.
+s06-AS9b,"20, ten on each tray",10+10,20,J,Puts the whole on each tray.
+s06-AS9b,The same split as the first way,,,,Repeats the first way. Noted without a letter.
+s06-AS10,26,16+10,26,H,Adds because of the word more.
+s06-AS11,"18, eleven drawn as an extra part beside seven",7+11,18,J,Draws the larger whole as a part.
+s06-AS12,6,6,6,J,Copies the purple tray as the answer.
+s06-AS13,2,7-5,2,H,Subtracts because of the word fewer.
+s06-AS14,3,3,3,J,Takes the difference as the white tray.
+s06-AS15,23,19+4,23,H,Adds because of the word more.
+s03-P61r-1,"10, one three left out",3+7,10,D,Use the letter only when the marks or words show this reasoning.
+s03-K61-1,"5, four taken to reach ten and then five more",14-4-5,5,G,Puppet error after the right way.
+s03-P61-1,"4, two taken to reach ten and then six more",12-2-6,4,G,Use the letter only when the marks or words show this reasoning.
+s03-P61-2,"8, one taken to reach ten and then two more",11-1-2,8,G,Use the letter only when the marks or words show this reasoning.
+s03-P61-3,"1, four taken to reach ten and then nine more",14-4-9,1,G,Use the letter only when the marks or words show this reasoning.
+s03-P61-4,"5, one taken to reach ten and then five more",11-1-5,5,G,Use the letter only when the marks or words show this reasoning.
+s03-P62r-1,"6, two taken to reach ten and then four more",12-2-4,6,G,Use the letter only when the marks or words show this reasoning.
+s03-K62-1,"1, four taken to reach ten and then nine more",14-4-9,1,G,Puppet error after the right way.
+s03-P62-1,"1, the ones left out after 10 - 9",10-9,1,x,The loose one stays: add it back.
+s03-P62-3,"5, four taken to reach ten and then five more",14-4-5,5,G,Use the letter only when the marks or words show this reasoning.
+s03-P63r-1,"4, three taken to reach ten and then six more",13-3-6,4,G,Use the letter only when the marks or words show this reasoning.
+s03-K63-1,"3, fourteen said as the first count",16-14+1,3,A,Puppet error after the right way.
+s03-P63-1,"3, eleven marked too",13-11+1,3,A,Use the letter only when the marks or words show this reasoning.
+s03-P63-2,"4, fourteen marked too",17-14+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-P63-3,"4, sixteen marked too",19-16+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-P63-4,"3, nine marked too",11-9+1,3,A,Use the letter only when the marks or words show this reasoning.
+s03-P60r-1,"10, the nine left out",8+2,10,D,Use the letter only when the marks or words show this reasoning.
+s03-P60r-1,"17, then stuck: the first two groups added",8+9,17,M,Use the letter only when the marks or words show this reasoning.
+s03-P64r-1,"4, twelve marked too",15-12+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-P64r-2,"4, five taken to reach ten and then six more",15-5-6,4,G,Use the letter only when the marks or words show this reasoning.
+s03-K64-4,"6, the 12 - 6 answer kept",12-6,6,H,Puppet error after the right way.
+s03-Sort64-2,"3, eleven marked too",13-11+1,3,A,Use the letter only when the marks or words show this reasoning.
+s03-Sort64-4,"1, four taken to reach ten and then nine more",14-4-9,1,G,Use the letter only when the marks or words show this reasoning.
+s03-Sort64-6,"4, sixteen marked too",19-16+1,4,A,Use the letter only when the marks or words show this reasoning.
+s03-P65r-1,"10 + 2 = 12, chosen for the shared twelve",,,J,Use the letter only when the marks or words show this reasoning.
+s03-K65-1,"5, two taken from the seven",7-2,5,I,Puppet error after the right way.
+s03-P65-2,"6, the group left given as the change",,6,F,Use the letter only when the marks or words show this reasoning.
+s03-P65-3,"6, three taken from the nine",9-3,6,I,Use the letter only when the marks or words show this reasoning.
+s03-P65-4,"15, the group left given as the change",,15,F,Use the letter only when the marks or words show this reasoning.
+s03-P65-1,"11, the end group given as the start",,11,L,Puppet error in Compare equations; lift the cover: the start was there before the three came.
+s03-P65-1,"14, both given numbers added",11+3,14,K,Use the letter only when the marks or words show this reasoning.
+s03-P66r-1,"12, the group left given as the change",,12,F,Use the letter only when the marks or words show this reasoning.
+s03-P66n-1,"7, two taken from the nine",9-2,7,I,Use the letter only when the marks or words show this reasoning.
+s03-P67r-1,"18, fifteen said as the first count",15+4-1,18,A,Use the letter only when the marks or words show this reasoning.

@@ -9,7 +9,7 @@ credit: ours
 
 ## The mathematics
 
-Days 58 to 60 compare true methods for sums: make a ten (5 + 6 as 10 + 1) or use a near double (5 + 5 + 1); both keep every piece. In three-group stories a ten pair is added first. Days 61 to 63 subtract a one-digit number from a teen. Down to ten: in 14 − 5 the five splits as four (to reach ten) and one (from the ten), 14 − 4 − 1 = 9. From the ten: 10 − 5 = 5 and the four loose ones stay, 5 + 4 = 9. Counting up from the part to the whole counts the part that left: 16 − 14 is two counts, fifteen and sixteen.
+Days 58 to 60 compare true methods for sums: make a ten (6 + 7 as 10 + 3) or use a near double (6 + 6 + 1); both keep every piece. In three-group stories a ten pair is added first. Days 61 to 63 subtract a one-digit number from a teen. Down to ten: in 14 − 5 the five splits as four (to reach ten) and one (from the ten), 14 − 4 − 1 = 9. From the ten: 10 − 5 = 5 and the four loose ones stay, 5 + 4 = 9. Counting up from the part to the whole counts the part that left: 16 − 14 is two counts, fifteen and sixteen.
 
 ## Why this model
 
