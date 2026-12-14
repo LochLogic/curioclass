@@ -430,12 +430,12 @@ def check_day(d, items, days):
     if not check_day_kind:
         names = [b[1] for b in d['blocks']]
         k = next((i for i, n in enumerate(names) if n.lower().startswith('warm-up')), -1)
-        if k < 0 and names and names[0].lower().startswith('retrieval'):   # a plan may name its warm-up Retrieval
-            k = 0
+        first = re.sub(r'\s*\d+\s*$', '', re.split(r'[;:]', row.get('opens') or '')[0]).strip().lower()
+        if k < 0 and names and names[0].lower().startswith('retrieval') and not first.startswith('retriev'):
+            k = 0   # a plan may name its warm-up Retrieval, unless days.csv says the retrieval is the opening
         if row.get('opens_min'):   # the opening may be one part or several in a row (a respond half, then teaching)
-            first = re.sub(r'\s*\d+\s*$', '', (row.get('opens') or '').split(';')[0]).strip().lower()
             at = next((i for i, n in enumerate(names) if first and n.lower().startswith(first)), -1)
-            if at > k + 1:   # a return or strip the plan puts between the warm-up and the opening is not the opening
+            if k >= 0 and at > k + 1:   # a return or strip between the warm-up and the opening is not the opening
                 k = at - 1
             run, want = 0, int(row['opens_min'])
             for b in d['blocks'][k + 1:]:
