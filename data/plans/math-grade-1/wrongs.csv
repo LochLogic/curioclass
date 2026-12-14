@@ -477,7 +477,7 @@ s02-P18u-more,7,7,7,E,Gives the larger group count as the difference.
 s02-Ret19,8,7+2-1,8,H,Counts seven as the first move.
 s02-P19r,Crosses out 16 = 12 + 4,,,A,Rejects the total-first form.
 s02-P19m1,5 + 3 with 7,5+3-1,7,H,Counts five as the first new bird.
-s02-P19m2,"7 + 2, 9",7+2,9,I,Adds the tabs that left.
+s02-P19m2,"8 + 3, 11",8+3,11,I,Adds the tabs that left.
 s02-P19a,15,15,15,C,Copies the end as the change.
 s02-P19a,5,15-11+1,5,H,Counts eleven as a new step.
 s02-P19b,3,12-10+1,3,H,Counts ten as a new step.
@@ -500,9 +500,6 @@ s02-P21s1,"4 more come, 8 books",4+4,8,x,Uses the start as the change.
 s02-P21s2,"One comes, 6 books",5+1,6,I,Joins instead of removing.
 s02-Ret22,12,11+2-1,12,H,Says eleven as the first step.
 s02-P22r,A story that ends at 7,3+5-1,7,H,Counts three as the first new piece.
-s02-P22a,18 linked to the curled cats,,,x,Whole placed on one part.
-s02-P22b,16 linked to the curled cats,,,x,Whole placed on one part.
-s02-P22c,Crosses out 18 = 14 + 4,,,A,Rejects the total-first form.
 s02-Ret23,"No, because 8 is alone",,,A,Treats equals as a direction to an answer.
 s02-P23r,17,15+3-1,17,H,Counts fifteen as the first new bead.
 s02-P23a,16 = 16,16,16,x,Leaves the empty part out.
@@ -510,9 +507,6 @@ s02-P23b,16 = 16 + 1,16+1,17,G,Keeps sixteen in one part after a button moved; t
 s02-P23c,16 = 15 + 2,15+2,17,G,Parts change the fixed whole.
 s02-Ret24,12,10+3-1,12,H,Counts ten as the first new cat.
 s02-P24r,5 and 5,5+5,10,G,"The parts make ten, not nine."
-s02-P24a,23,18+5,23,D,Adds the whole and the known part.
-s02-P24b,14,11+3,14,D,Adds the whole and the known part.
-s02-P24c,23 in a box,18+5,23,D,Treats the whole as a part.
 s02-Ret25,11,9+2,11,D,Adds the whole and the known part.
 s02-P25r,23,19+4,23,D,Adds the whole and the known part.
 s02-P25a,13,12+2-1,13,H,Counts twelve as the first new ticket.
@@ -522,7 +516,7 @@ s02-P25d,22,18+4,22,D,Adds the whole and the known part.
 s02-Ret26a,7,5+3-1,7,H,Counts five as a new bird.
 s02-Ret26b,9,7+2,9,I,Adds the tabs taken down.
 s02-P26r,3 circles and 11 other shapes,3+11,14,D,Treats the whole as another part.
-s02-P26b,6,2+5-1,6,H,Counts the start as a step.
+s02-P26b,6,5+2-1,6,H,Counts the start as a step.
 s02-P26c,9,7+2,9,I,Adds instead of taking away.
 s02-P27r,23 hidden,15+8,23,D,Adds the whole and the part that shows.
 s02-P27b,16,16,16,E,Gives the whole star row as the extra.
@@ -560,7 +554,6 @@ s02-P32i,23,18+5,23,I,Adds the shells given away.
 s02-P32h,16,15+2-1,16,H,Counts fifteen as the first new step.
 s02-P32b,12,7+5,12,I,Adds the five.
 s02-Ret33,16,12+5-1,16,H,Counts twelve as the first step.
-s02-P33r,8,8,8,E,Gives all the circles as the extra.
 s02-P33d,all fifteen tags,,,x,Points to the whole.
 s02-P33e,tags that left,,,x,Keeps the earlier action though nothing moved.
 s02-P33f,fifteen,15,15,E,Points to all the tags.
@@ -568,9 +561,6 @@ s02-P33g,true,,True,B,Checks only part of the right side.
 s02-P33h,true,,True,B,Checks only the left side.
 s02-Ret34,17 and 14,,,B,Reads one number from each side.
 s02-P34r,all 19 marked,,,x,"Marks the whole, not the group that moved."
-s02-P34a,result,,,C,Names the end amount as the box.
-s02-P34b,change,,,x,Names the five that left.
-s02-P34c,change,,,x,Names the seven that left.
 s02-P34d,by all 17,17,17,C,Labels the end group as the change.
 s02-Ret35,by seventeen,,,C,Labels the end group as the change.
 s02-P35r,17 marked,17,17,C,Marks the end amount as the change.
@@ -580,8 +570,6 @@ s02-P35b,19 - 3 = 16,,,x,Picks the story card.
 s02-P35c,the 17 ringed,17,17,C,Rings the end amount.
 s02-Ret36,24,13+11,24,D,Adds the whole and the part.
 s02-P36r,12 moved,12,12,C,Takes the blocks that stay as the change.
-s02-P36a,23,19+4,23,D,Adds the end and the change.
-s02-P36b,13,15-2,13,F,Subtracts the removed amount from the result.
 s02-P36c,the one that ends with more,,,x,"Compares the ends, not the starts."
 s02-Ret37,7,6+1,7,I,Adds the one.
 s02-P37b,12,7+5,12,I,Adds the five.
@@ -1028,3 +1016,102 @@ s01-P15-t-blue,"1 mark, one slip with no mark",2-1,1,E,Leaves a slip out.
 s01-P15-t-blue,"3 marks, a yellow slip also marked under blue",2+1,3,D,Puts one slip in two groups.
 s01-P15-t-yellow,"2 marks, one slip with no mark",3-1,2,E,Leaves a slip out.
 s01-P15-t-yellow,"4 marks, a red slip also marked under yellow",3+1,4,D,Puts one slip in two groups.
+s02-P37c,7,6+1,7,I,Adds the one.
+s02-P37d,4,4+1-1,4,H,Counts four as the first new step.
+s02-P37e,4,3+2-1,4,H,Counts three as the first new step.
+s02-P37f,6,5+1,6,I,Adds the one.
+s02-P38d,13,13,13,E,Gives all the knots.
+s02-P38e,13,13,13,E,Puts all the knots in the box.
+s02-P38e,17,13+4,17,D,Adds the two rows.
+s02-P38f,4,4,4,E,Gives all the waves.
+s02-P38g,4,4,4,E,Puts all the waves in the box.
+s02-P38g,6,4+2,6,D,Adds the two rows.
+s02-T27a,13,13,13,E,Gives the whole tab row as the extra.
+s02-T27a,2,13-11,2,x,"Keeps the double link, so one tab too many is paired."
+s02-T27b,2,5-3,2,x,Keeps the double link.
+s02-T27b,5,5,5,E,Gives the whole circle row.
+s02-T27c,7,7,7,E,Gives the longer row.
+s02-T27c,1,7-6,1,x,Keeps the double link.
+s02-T28a,15,15,15,E,Gives the whole clip row.
+s02-T28a,5,15-11+1,5,H,Counts the eleventh clip as the first extra.
+s02-T28b,10,10,10,E,The puppet's answer: the whole pot row.
+s02-T28b,6,6,6,x,Gives the sponges with partners.
+s02-P28f,bells row ringed,,,x,"Rings the row with the extras, not the row the word fewer names."
+s02-T29a,3,3,3,E,Gives the whole curl row.
+s02-T30a,13 - 10 = 13,13,13,E,Puts the tab count in the difference place.
+s02-T30b,15 - 11 = 15,15,15,E,Puts the clip count in the difference place.
+s02-T30b,15 - 11 = 5,15-11+1,5,H,Counts eleven as the first new step.
+s02-T30c,7 - 5 = 7,7,7,E,Puts the taller stack in the difference place.
+s02-T31a,14 - 12 = 14,14,14,E,Puts the peg count in the difference place.
+s02-T31b,joining,,,x,Sees an action where nothing moves.
+s02-T32a,5 + 7 = 12,5+7,12,E,Puts the whole tower in the extra place.
+s02-T32b,10 + 13 = 23,10+13,23,E,Puts the whole tab row in the extra place.
+s02-T32c,15,15,15,E,Gives the whole clip row.
+s02-P32d,5,5,5,E,Gives the taller tower.
+s02-P32e,6,6,6,E,Gives the taller tower.
+s02-P32f,7,6+1,7,I,Adds the one that leaves.
+s02-P32g,4,4+1-1,4,H,Counts four as the first new step.
+s02-T33a,false,,False,B,Reads only the 13 after the sign.
+s02-T34a,result,,,C,Names the end amount as the box.
+s02-T34b,change,,,x,"Names the moved group, not the end."
+s02-T34c,result,,,x,Names the biggest number as the end.
+s02-P34a,change,,,x,"Names the two that came, not the start."
+s02-P34b,11,11,11,C,Puts the end amount in the change box.
+s02-P34b,result,,,x,Names the eleven that stay.
+s02-P34c,change,,,x,Names the two that came.
+s02-T35a,14 + 2 = 16,,,x,Copies the story equation.
+s02-T35b,19 - 3 = 16,,,x,Copies the story equation.
+s02-T36a,18,16+2,18,D,Adds the end and the change.
+s02-T36b,13,16-3,13,F,Takes the three away from the end.
+s02-T36c,6,5+1,6,D,Adds the end and the change.
+s02-P36a,9,7+2,9,D,Adds the end and the change.
+s02-P36b,4,5-1,4,F,Takes the removed amount from the end.
+s02-P36d,9,11-2,9,F,Takes the removed amount from the end.
+s02-T22a,12,10+3-1,12,H,Counts ten as the first new cat.
+s02-T22b,3 + 10 = 12,3+10-1,12,H,Counts three as the first new step.
+s02-T22c,Says 13 = 10 + 3 is wrong,,,A,Rejects the whole-first form.
+s02-P22d,13 linked to the curled cats,,,x,Whole placed on one part.
+s02-P22a,16 linked to the 14 tabs,,,x,Whole placed on one part.
+s02-P22a,15 for the whole,14+2-1,15,H,Counts fourteen as the first new tab.
+s02-P22b,7 linked to the 5 birds,,,x,Whole placed on one part.
+s02-P22c,Crosses out 16 = 14 + 2,,,A,Rejects the whole-first form.
+s02-P23d,16 = 14 + 3,14+3,17,G,The moved piece is added to one part but not taken from the other; the parts change the whole.
+s02-P23e,16 = 13 + 4,13+4,17,G,The moved piece is added to one part but not taken from the other; the parts change the whole.
+s02-P23f,16 = 12 + 5,12+5,17,G,The moved piece is added to one part but not taken from the other; the parts change the whole.
+s02-P23g,7 = 7 + 1,7+1,8,G,The moved piece is added to one part but not taken from the other; the parts change the whole.
+s02-P23h,7 = 6 + 2,6+2,8,G,The moved piece is added to one part but not taken from the other; the parts change the whole.
+s02-T24a,30,16+14,30,D,Adds the whole and the known part.
+s02-T24b,12,7+5,12,D,Adds the whole and the known part.
+s02-T24c,23,13+10,23,D,Adds the whole and the known part.
+s02-P24a,22,17+5,22,D,Adds the whole and the known part.
+s02-P24d,26,14+12,26,D,Adds the whole and the known part.
+s02-P24e,9,7+2,9,D,Adds the whole and the known part.
+s02-P24c,22 in a box,17+5,22,D,Treats the whole as a part.
+s02-T26a,7 + 5 = 12,7+5,12,D,Adds the whole and the known part.
+s02-T26b,6 + 1 = 7,6+1,7,D,Adds the whole and the known part.
+s02-T26c,5 + 1 = 6,5+1,6,D,Adds the whole and the known part.
+s02-P26d,7,6+1,7,I,Adds instead of taking away.
+s02-P26e,4,3+2-1,4,H,Counts the start as a step.
+s02-P26f,4,4+1-1,4,H,Counts the start as a step.
+s02-P17w1,4 + 1 with 4,4+1-1,4,H,Says four for the new book.
+s02-P17w2,"5 + 1, 6",5+1,6,I,Adds the book that left.
+s02-P17w3,3 + 2 with 4,3+2-1,4,H,Counts three as the first new scrap.
+s02-P18w1,6 + 1 = 7,6+1,7,I,Adds the tab that left.
+s02-P18w2,5 + 2 = 6,5+2-1,6,H,Counts five as the first new bird.
+s02-P18w3,Will not write 7 first,,,A,Rejects the total-first form.
+s02-P18o,5 by the new scraps,,,C,Puts the end on the moved group.
+s02-P19w1,5,5,5,C,Copies the end as the change.
+s02-P19w2,3,7-5+1,3,H,Counts five as a new step.
+s02-P19w3,5,5,5,C,Copies the end as the change.
+s02-P19d,17,17,17,C,Copies the end as the change.
+s02-P19d,5,17-13+1,5,H,Counts thirteen as a new step.
+s02-P20w1,16,16,16,C,Copies the end as the change.
+s02-P20w2,16,16,16,C,Names the clips that stay as the change.
+s02-P20w3,7,7,7,C,Copies the end as the change.
+s02-P20d,11,11,11,C,Labels the pieces that stay as the change.
+s02-Ret21c,9,8+2-1,9,H,Counts eight as the first new shell.
+s02-P21w1,6,5+1,6,I,Adds the book that left.
+s02-P24b,27,16+11,27,D,Adds the whole and the known part.
+s02-P33r,9,9,9,E,Gives all the circles as the extra.
+s02-P29f,2,2,2,x,"Gives the dot count, not the difference."
+s02-P29f,3,3,3,E,Gives the whole curl row.
