@@ -23,13 +23,13 @@ Day 66 fact cards: 9 + 5 = 14, 3 + 8 = 11, 12 − 6 = 6, 11 − 2 = 9, 14 − 9 
 
 ## Section 4.2, days 74 to 78
 
-Called numbers: 22 is two tens and two ones, 44 four tens and four ones, 71 seven tens and one one, 85 eight tens and five ones. Model: 25 is two tens and five ones; two ones away leaves 23. On 22, one more single makes 23 (the right digit changes); one more stick makes 32 (the left digit changes). Move and retag from 32: one stick leaves, 22; one single joins, 23; one single leaves, 22; one stick joins, 32. The 9 in 91 is ninety; the 9 in 19 is nine. The left 4 in 44 is worth forty.
+Called numbers: 22 is two tens and two ones, 23 two tens and three ones, 32 three tens and two ones, 44 four tens and four ones, 71 seven tens and one one, 85 eight tens and five ones. Model: 25 is two tens and five ones; two ones away leaves 23. On 22, one more single makes 23 (the right digit changes); one more stick makes 32 (the left digit changes). Together, back to 32 after each move: a single joins, 33; a stick joins, 42; a single leaves, 31. On your own, moves follow on from 32: a stick joins, 42, the 4 worth 40; a single leaves, 41, the 1 worth 1; a stick leaves, 31, the 3 worth 30; a single joins, 32, the 2 worth 2. The 9 in 91 is ninety; the 9 in 19 is nine. The left 4 in 44 is worth forty.
 
 Read the records: every printed total is right (22, 71, 85, 19). The two drawings of 71 show the same amount. Model: 44 is 40 + 4.
 
 Pictures, words and expressions: 14, fourteen, 10 + 4; 23, twenty-three, 20 + 3; 44, forty-four, 40 + 4; 71, seventy-one, 70 + 1; 85, eighty-five, 80 + 5. Model: 22, twenty-two, 20 + 2. Writing 85 as 80 + 5 changes nothing.
 
-Check the label: two tens and five ones labeled seven, fix to 25; two tens and three ones labeled 32, fix to 23; eight tens and five ones labeled 58, fix to 85; 44, 71, 19 and 14 are right. The 7 in 71 tells the towers.
+Check the label: two tens and five ones labeled seven, fix to 25; two tens and three ones labeled 32, fix to 23; eight tens and five ones labeled 58, fix to 85; 44, 71, 19 and 14 are right. The 7 in 71 tells the towers. Model: nine tens and one one labeled 19, fix to 91.
 
 ## Section 4.3, days 79 to 81
 
@@ -41,15 +41,15 @@ Ten more or ten less: 95 − 10 = 85, 14 − 10 = 4, 22 + 10 = 32, 18 + 10 = 28,
 
 Single digits: 9 shows more than 6, 7 more than 4, 8 more than 5. Model: 32 is greater than 25, three tens against two.
 
-Day 82 pairs: 32 is greater than 23 (tens); 21 is greater than 19 (tens); 50 is greater than 44 (tens); 75 is greater than 71 (ones, tens match); 89 is greater than 86 (ones, tens match).
+Day 82 small group: ten less than 19 is 9. Day 82 pairs: 32 is greater than 23 (tens); 21 is greater than 19 (tens); 50 is greater than 44 (tens); 75 is greater than 71 (ones, tens match); 89 is greater than 86 (ones, tens match).
 
-Day 83: 22 = 22. Model 42 < 54 and 54 > 42. Turned signs: 23 < 32, 75 > 71, 50 = 50, 86 < 89.
+Day 83: 22 = 22. Model 42 < 54 and 54 > 42. Turned signs: 23 < 32, 75 > 71, 50 = 50, 86 < 89, 50 > 44.
 
-Day 84 marked cards: 23 < 32 true; 75 > 71 true; 50 = 50 true; 86 > 89 false, turn to 86 < 89; 19 < 21 true; 44 > 50 false, turn to 44 < 50; 13 = 13 true.
+Day 84 marked cards: 23 < 32 true; 75 > 71 true; 50 = 50 true; 86 > 89 false, turn to 86 < 89; 19 < 21 true; 44 > 50 false, turn to 44 < 50; 13 = 13 true; 23 > 32 false, turn to 23 < 32.
 
-Day 85: the tens decide 44 and 71 (44 < 71). Model 25 < 32 < 44, tens decide both links. Rows: 19 < 21 < 23 (tens, then ones); 42 < 50 < 54 (tens, then ones); 71 < 75 < 86 (ones, then tens).
+Day 85: the tens decide 44 and 71 (44 < 71). Model 25 < 32 < 44, tens decide both links. Rows: 19 < 21 < 23 (tens, then ones); 42 < 50 < 54 (tens, then ones); 71 < 75 < 86 (ones, then tens); 23 < 25 < 32 (ones, then tens); 44 < 50 < 71 (tens decide both).
 
-Day 86: ten less than 23 is 13. Sets: 22 is two tens and two ones, 25 two tens and five ones; 22 < 25, the ones decide. 19 < 21, the tens decide.
+Day 86: ten less than 23 is 13. Model: the bag of 13 is one ten and three ones; its label is right. Sets: 22 is two tens and two ones, 25 two tens and five ones; 22 < 25, the ones decide. The set of 21 labeled 12: fix it to 21, two tens and one one. The set of 19 labeled 19: right, one ten and nine ones. 19 < 21, the tens decide.
 
 ## Section 4.5, days 87 to 92
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 5.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Use in day 96 Retrieval after the hook. Read both prompts separately. Accept a mark or dictated numeral. Give one familiar fact and its inverse orally. Keep the two marks for day 97 Rebuild bundles. See key-readiness.md.
+teacher_note: Use in the day 96 Warm-up, before the Teach hook. Read both prompts separately. Accept a mark or dictated numeral. Give one familiar fact and its inverse orally. Keep the two marks for day 97 Rebuild bundles. See key-readiness.md.
 ---
 # Tens and ones
 

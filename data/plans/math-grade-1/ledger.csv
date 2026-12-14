@@ -715,10 +715,10 @@ math-grade-1,u05-4,,case,Return to the separate practice contrasts after private
 math-grade-1,u04-1,69,term,tag,Day 69: the paper label that tells how many are in a collection. Exits 69 to 81 ask what goes on a tag.; First taught day 69: the number card that names how many are in a pile; exits write it.,written,yes
 math-grade-1,u04-4,83,term,comparison,"Day 83: a signed statement such as 54 > 42 that says which amount is greater, less or equal. Exits 86 and 89 and the P comparisons ask for one.; Day 83: a number, a sign and a number, such as 42 < 54, read left to right.",written,yes
 math-grade-1,u05-1,96,term,tag,"review of math-grade-1 u04-1 [tag]; planned only. Day 96 Hook: point to the filled paper label that tells how many are in a collection before children hear the two exit stems.; First taught day 96 (Hook): a paper label that tells how many are in a collection; builds on label (day 8). The planned u04-1 tag row was never written, so it is taught here as new.",written,yes
-math-grade-1,u06-1,,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Use common starts to compare the length.,planned,no
-math-grade-1,u06-1,,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Use common starts to compare the length.,planned,no
+math-grade-1,u06-1,111,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Use common starts to compare the length.; review of math-kindergarten u03-1 day 48,written,no
+math-grade-1,u06-1,111,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Use common starts to compare the length.; review of math-kindergarten u03-1 day 48,written,no
 math-grade-1,u06-1,,term,end,Day 111 names where each strip starts or stops.,planned,yes
-math-grade-1,u06-1,,term,equal sign,review of math-grade-1 u02-1 [equal sign]; planned only. Day 114 rebuild equal quantities in a fresh picture.,planned,no
+math-grade-1,u06-1,114,term,equal sign,review of math-grade-1 u02-1 [equal sign]; planned only. Day 114 rebuild equal quantities in a fresh picture.; review of math-grade-1 u02-1 day 18,written,no
 math-grade-1,u06-1,,model,Aligned side strips and corner overlay,review of math-kindergarten u03-2 day 51 [Aligned side strips and corner overlay]. Use the common-start and exposed-end portion on 111.,planned,
 math-grade-1,u06-1,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches; switch roles.",planned,
 math-grade-1,u06-1,,routine,File a dated original and revision,review of math-grade-1 u05-4 [File a dated original and revision]; planned only. Day 111 demonstrate in a spare folder first.,planned,
@@ -744,16 +744,16 @@ math-grade-1,u06-1,,case,E114b two complete expression sides,Withdrawn 2026-12-1
 math-grade-1,u06-1,,case,L retained length record,"Reserved for 125 and 126 (unit field 5). X seven, Y three, Z five, set out with starts at 0, 7 and 3 so the tips fall at 7, 10 and 8. Order Y, Z, X. Compare separate X and Y with a fourth strip as long as Z: X passes it, Y stops short.",planned,
 math-grade-1,u06-2,,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Review with common starts.,planned,no
 math-grade-1,u06-2,,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Review with common starts.,planned,no
-math-grade-1,u06-2,,term,overlap,review of math-kindergarten u03-2 day 51 [overlap]. One piece covers part of another.,planned,no
-math-grade-1,u06-2,,term,length unit,Day 115: one length to repeat along an object.,planned,yes
-math-grade-1,u06-2,,term,end to end,Day 115: each piece touches the next at its end.,planned,yes
-math-grade-1,u06-2,,term,gap,review of math-kindergarten u03-4 day 60 [gap]. On 116 name the uncovered space in a row of measuring pieces.,planned,yes
+math-grade-1,u06-2,115,term,overlap,review of math-kindergarten u03-2 day 51 [overlap]. One piece covers part of another.; review of math-kindergarten u03-4 day 60,written,no
+math-grade-1,u06-2,115,term,length unit,Day 115: one length to repeat along an object.; Day 115: the one length we repeat end to end; a tab.,written,yes
+math-grade-1,u06-2,115,term,end to end,"Day 115: each piece touches the next at its end.; Day 115: each unit starts where the last one stops, no space and no overlap.",written,yes
+math-grade-1,u06-2,115,term,gap,review of math-kindergarten u03-4 day 60 [gap]. On 116 name the uncovered space in a row of measuring pieces.; review of math-kindergarten u03-4 day 60,written,yes
 math-grade-1,u06-2,,model,Aligned side strips and corner overlay,review of math-kindergarten u03-2 day 51 [Aligned side strips and corner overlay]. Use common starts when beginning a row.,planned,
 math-grade-1,u06-2,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches; switch roles.",planned,
 math-grade-1,u06-2,,model,Fixed comparison strip,review of math-grade-1 u06-1 [Fixed comparison strip]; planned only. Show one fixed length again before repeating equal units.,planned,
 math-grade-1,u06-2,,routine,Puppet wrong example beside the right one,review of math-grade-1 u01-1 [Puppet wrong example beside the right one]; planned only. Demonstrate one correct joint first.,planned,
-math-grade-1,u06-2,,model,End-to-end length iteration,"Contiguous equal spans, one copy per length unit. Record every boundary and the count.",planned,
-math-grade-1,u06-2,,model,One double-length unit over two singles,Day 117 overlay one double on a pair of singles; fixed endpoints. Keep the full exit rows unseen.,planned,
+math-grade-1,u06-2,115,model,End-to-end length iteration,"Contiguous equal spans, one copy per length unit. Record every boundary and the count.; Day 115: equal tabs laid touching from one end, a pencil tick at each joint, the count written on a tag (bookmark ten tabs, strips of 13, 18 and 20).",written,
+math-grade-1,u06-2,117,model,One double-length unit over two singles,"Day 117 overlay one double on a pair of singles; fixed endpoints. Keep the full exit rows unseen.; Day 117: one double laid over two singles at the start of a runner; same ends, so one length has two counts (20 singles or 10 doubles; 10 singles or 5 doubles). Exploration, no grade 2 target.",written,
 math-grade-1,u06-2,,routine,Measure and check a started row,Partner measurer and checker switch. Repair a single seam or exchange unequal stock.,planned,
 math-grade-1,u06-2,,material,Equal-length measuring tabs,Days 115 to 116. Large paper lengths stand in for cubes or clips. Day 117 adds a second cut stock.,planned,
 math-grade-1,u06-2,,case,Day 115 ten-unit bookmark,Begin with two cubes and extend to ten equal side lengths. Tie the count to 10. For the wrong example use twelve spaced cubes and contrast the length that twelve touching copies cover.,planned,
@@ -765,14 +765,14 @@ math-grade-1,u06-2,,case,E117 eight small and four large,Reserved. Same endpoint
 math-grade-1,u06-2,,case,M retained measure record,"Reserved for 127. Nine loose identical lengths. Three stand-alone pictures show open space, overlap and mixed stock.",planned,
 math-grade-1,u06-3,,term,count,review of math-kindergarten u01-1 day 1 [count]. Move and count each object once.,planned,no
 math-grade-1,u06-3,,term,number word,review of math-kindergarten u01-1 day 1 [number word]. Link each spoken word to a moved square.,planned,no
-math-grade-1,u06-3,,term,numeral,review of math-kindergarten u02-4 day 30 [numeral]. Use the written form of the spoken number with grouped counts.,planned,no
+math-grade-1,u06-3,118,term,numeral,"review of math-kindergarten u02-4 day 30 [numeral]. Use the written form of the spoken number with grouped counts.; Day 118: the written number for a count, 101 to 110, matched to its groups.",written,yes
 math-grade-1,u06-3,,term,ten ones,review of math-kindergarten u06-2 day 108 [ten ones]. Show the individual marks before grouping.,planned,no
-math-grade-1,u06-3,,term,one hundred,"review of math-kindergarten u08-3 [one hundred]; planned only. On 118 build ten groups of ten, say one hundred and tie the group to 100.",planned,yes
+math-grade-1,u06-3,118,term,one hundred,"review of math-kindergarten u08-3 [one hundred]; planned only. On 118 build ten groups of ten, say one hundred and tie the group to 100.; Day 118: ten tens; written 100, and 101 is one hundred and one more.",written,yes
 math-grade-1,u06-3,,term,ten,review of math-grade-1 u03-2 [ten]; planned only. Show one group of ten ones in the extended model.,planned,yes
-math-grade-1,u06-3,,term,ten more,review of math-grade-1 u04-3 [ten more]; planned only. Day 119 add one whole ten to a starting count.,planned,yes
+math-grade-1,u06-3,119,term,ten more,review of math-grade-1 u04-3 [ten more]; planned only. Day 119 add one whole ten to a starting count.; review of math-grade-1 u04-3 day 79,written,yes
 math-grade-1,u06-3,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches; switch roles.",planned,
 math-grade-1,u06-3,,routine,Echo supplied start then continue,review of math-kindergarten u06-1 day 104 [Echo supplied start then continue]. Use a new start on 118.,planned,
-math-grade-1,u06-3,,routine,Counting collections,review of math-grade-1 u01-1 [Counting collections]; planned only. Show moving and counting each object once before pairs work.,planned,
+math-grade-1,u06-3,118,routine,Counting collections,"review of math-grade-1 u01-1 [Counting collections]; planned only. Show moving and counting each object once before pairs work.; review of math-grade-1 u01-1 day 1; day 118 a done pile, then tens.",written,
 math-grade-1,u06-3,,routine,Predict and test the ones boundary,review of math-grade-1 u05-2 [Predict and test the ones boundary]; planned only. Demonstrate the sorted caption and where a group changes form.,planned,
 math-grade-1,u06-3,,model,Trade the marked group of ten,review of math-grade-1 u05-2 [Trade the marked group of ten]; planned only. Recall from private Unit 5 work on 120.,planned,
 math-grade-1,u06-3,,model,End-to-end length iteration,review of math-grade-1 u06-2 [End-to-end length iteration]; planned only. Display an equal joint before building the longer row.,planned,
@@ -841,13 +841,13 @@ math-grade-1,u06-5,,case,E126 loose stock tag and blank interval record,Reserved
 math-grade-1,u06-5,,case,E127 puppy path and plant bar,"Reserved (U3). The paper puppy path measures twelve units. A plant path three shorter: bars of 12 and 9, 12 - 3 = 9.",planned,
 math-grade-1,u06-5,,case,F two strips and extension,Reserved. Independently measure eleven and sixteen units. Give both true lengths after collecting those papers. Five more units match the strips: 11 + 5 = 16.,planned,
 math-grade-1,u06-3,,term,bundle,review of math-grade-1 u03-2 [bundle]; planned only. Show a group of ten pieces held together before the word is used in the number record.,planned,yes
-math-grade-1,u06-1,,term,order,review of math-kindergarten u02-5 day 36 [order]. Arrange the three aligned objects by length.,planned,yes
-math-grade-1,u06-1,,term,shortest,Day 111: the one with the least length among the objects. Compare from a common start.,planned,yes
-math-grade-1,u06-1,,term,longest,"Day 111: the one with the most length among the objects, seen from the common start.",planned,yes
-math-grade-1,u06-2,,term,measure,Day 115: find how many copies of the chosen length fit from one end to the other.,planned,yes
+math-grade-1,u06-1,111,term,order,"review of math-kindergarten u02-5 day 36 [order]. Arrange the three aligned objects by length.; Day 111: put things in a row by length, shortest to longest, with every near end on one start line.",written,yes
+math-grade-1,u06-1,111,term,shortest,Day 111: the one with the least length among the objects. Compare from a common start.; Day 111: the one in a lined-up row that stops soonest.,written,yes
+math-grade-1,u06-1,111,term,longest,"Day 111: the one with the most length among the objects, seen from the common start.; Day 111: the one in a lined-up row that reaches farthest.",written,yes
+math-grade-1,u06-2,115,term,measure,"Day 115: find how many copies of the chosen length fit from one end to the other.; Day 115: count how many equal length units fit end to end, touching, from one end to the other.",written,yes
 math-grade-1,u06-2,,term,no gaps,review of math-kindergarten u03-4 day 60 [gap]. Check the whole span for space between pieces.,planned,yes
 math-grade-1,u06-2,,term,no overlaps,review of math-kindergarten u03-2 day 51 [overlap]. Check that neighboring lengths meet without covering one another.,planned,yes
-math-grade-1,u06-3,,term,one hundred twenty,Day 119: twelve tens. Say the name at the end of a run and match it to 120.,planned,yes
+math-grade-1,u06-3,119,term,one hundred twenty,"Day 119: twelve tens. Say the name at the end of a run and match it to 120.; Day 119: twelve tens, the top of the grade 1 count; reached by adding one at a time from 114.",written,yes
 math-grade-1,u06-3,,term,decade,Day 119: a group of ten consecutive counting numbers. Mark the end of the group at 110 or 120.,planned,yes
 math-grade-1,u06-3,,case,Counting twenty-four squares once,Practice contrast on 118. Twenty-four squares become twenty-five if one is touched twice. Move each square once.,planned,
 math-grade-1,u06-3,,case,Joining two tens to thirty-five,Day 120 place-value contrast. 35 + 20 is 55. Adding two ones instead gives 37.,planned,
@@ -1339,7 +1339,7 @@ math-grade-1,u02-1,21,routine,Finish an adult-started story for a known fact car
 math-grade-1,u06-1,,case,E113 pick a carrier from three pictures,"Reserved. Cards J and K on separate tables; choices a stiff paper strip, two hands held apart, a loose loop of yarn. Key: the stiff strip.",planned,
 math-grade-1,u06-1,,case,E114b eight plus five beside fourteen minus one,Reserved. 8 + 5 = 14 - 1 is true: thirteen on both sides.,planned,
 math-grade-1,u06-1,,case,"Day 113 craft stick, stretchy band and ribbon",Practice references tested by hand on lengths in two places; only the stick keeps its length.,planned,
-math-grade-1,u06-1,,term,endpoint,review of math-kindergarten u03-3 day 54 [endpoint]. Day 111: line up the near endpoints before comparing the far ones.,planned,no
+math-grade-1,u06-1,111,term,endpoint,review of math-kindergarten u03-3 day 54 [endpoint]. Day 111: line up the near endpoints before comparing the far ones.; review of math-kindergarten u03-3 day 54,written,no
 math-grade-1,u06-2,,case,"Day 115 practice strips of thirteen, fourteen and fifteen units",Rows begun by the teacher; lengths no exit or check uses.,planned,
 math-grade-1,u06-3,,case,Day 119 trails 89 to 94 and 107 to 112,"Written practice trails; the crossing of 100 is practiced orally only, so E119b stays new.",planned,
 math-grade-1,u06-3,,case,Day 105 built from a spoken label,Day 118 Record: ten tens and five ones drawn and written 105.,planned,
@@ -1480,3 +1480,46 @@ math-grade-1,u04-5,95,skill,Respond to one priority mid-year gap,"Up to four gro
 math-grade-1,u04-5,95,case,Mid-year group starters,Practice only: 4 tens and 12 ones; 46 or 64; ten less than 81; 11 red and 5 blue cups; 11 + 2 = 10 + 3; 9 + 4 = 10 + box.,written,
 math-grade-1,u04-5,95,case,Mid-year transfer slips 1 to 6,"Reserved, one assigned per child: 28 scattered squares; 59 or 67; ten less than 94; 18 red and 7 blue books; 11 = 19 - 8; 8 + 7 make ten first.",written,
 math-grade-1,u04-5,95,routine,Return and repair,review of math-grade-1 u01-1 day 2 (Warm-up and repair); every marked paper back privately with a picture note.,written,
+math-grade-1,u05-4,108,routine,Private P5 link rotation,"Day 108: roster 1 to 15, one at a time at a side table with their own uncorrected Addition record, one ask (How does your writing show the ten you made?), 45 seconds to say, sign or point, 15 to note it; no feedback on P5 before the link. Day 109 hears roster 16 to 30.",written,
+math-grade-1,u05-4,108,case,Day 108 label checks,"Practice only, supplied labels checked with a sketch: 33 + 7 labeled 30 (A; 40), 41 + 30 labeled 44 (C; 71), 56 + 39 = 86 = 95 (E), 24 + 70 = 94, 55 + 8 labeled 53 (A; 63), 71 + 19 = 90; partners 65 + 12 = 77 and a wrong label for 52 + 19 (71).",written,
+math-grade-1,u05-4,109,case,Day 109 class cart label update,"Practice only, invented for practice: a cart of 65 books labeled 77 for a box of 12; the box held 26, so 14 more: 77 + 10 = 87, 87 + 4 = 91, checked as 65 + 20 = 85, 85 + 6 = 91. Solo label checks 26 + 59 = 85, 76 + 15 labeled 81 (A; 91), 63 + 19 = 82; retry 47 + 35 = 82.",written,
+math-grade-1,u05-4,109,routine,Private P5 link rotation,"review of math-grade-1 u05-4 day 108; roster 16 to 30 on their uncorrected P5, after P1 to P4 feedback and revision.",written,
+math-grade-1,u06-1,111,term,start line,Day 111: the one line where every near end sits before far tips are compared (a table edge).,written,yes
+math-grade-1,u06-1,111,case,Day 111 envelope and label at one start line,"Worked example: both ends on the table edge, tips traced, the envelope reaches farther; the puppet's shifted label shows error A. Real objects only, never a printed shifted pair.",written,
+math-grade-1,u06-1,111,skill,Order three classroom objects from one start line,Day 111: each child lines up tub objects on a table edge and draws them shortest to longest.,written,
+math-grade-1,u06-1,112,model,Fixed strip with two end marks carried between two places,Day 112: first mark on each object's end; goes past or stops short at the second mark; the strip is not changed between places.,written,
+math-grade-1,u06-1,112,term,goes past,"Day 112: reaches beyond the strip's second mark, so the object is longer than the strip.",written,yes
+math-grade-1,u06-1,112,term,stops short,"Day 112: ends before the strip's second mark, so the object is shorter than the strip.",written,yes
+math-grade-1,u06-1,112,case,Day 112 shelf edge and tray edge with one marked strip,"Worked example: the shelf goes past, the tray stops short, so the shelf is longer; the puppet's tightened thread shows error B.",written,
+math-grade-1,u06-1,112,skill,Compare two separate lengths with one carried strip,Day 112: each child carries a marked strip to things at the seat and to the desk edge and chair seat; a strip both pass cannot tell.,written,
+math-grade-1,u06-1,112,term,start line,review of math-grade-1 u06-1 day 111,written,no
+math-grade-1,u06-1,113,term,keeps its length,Day 113: a carried object works as a go-between only if its length does not change between the two places.,written,yes
+math-grade-1,u06-1,113,case,"Day 113 craft stick, stretchy band and ribbon tested by hand","Practice only: the stick keeps its length; a band pulled tighter and a sagging ribbon change (error B). Never a stiff paper strip, hands or yarn, which E113 holds.",written,
+math-grade-1,u06-1,113,skill,Choose a go-between that keeps its length,Day 113 (MP.5): each child tests three objects on the desk edge and chair seat and marks which one gave an answer.,written,
+math-grade-1,u06-1,113,term,goes past,review of math-grade-1 u06-1 day 112,written,no
+math-grade-1,u06-1,113,routine,Caption check card,"review of math-grade-1 u05-3 day 107; day 113 two familiar caption cards, check or cross, then fix.",written,
+math-grade-1,u06-1,114,none,fluency day for section 6.1,"Day 114 rehearses sums to 100 with drawn blocks (answer, check, retry) and true or false cards within 20; nothing new.",written,
+math-grade-1,u06-1,114,routine,Mark side values,review of math-grade-1 u02-4 day 33; day 114 builds 3 + 4 and 7 + 2 side by side and repairs 5 + 4 = 16 - 6.,written,
+math-grade-1,u06-2,115,case,Day 115 bookmark ten tabs and the puppet's spaced row,"Worked example 10 tabs; the puppet spreads the same ten along a longer runner (error C). Practice strips 13, 18 and 20 tabs; never 6, 7, 9 or 12.",written,
+math-grade-1,u06-2,115,skill,Measure a strip by finishing a row of equal tabs,Day 115 (MP.5): each child finishes rows begun with one kind of tab and writes the count; a swapped long piece breaks the count.,written,
+math-grade-1,u06-2,116,term,gap,review of math-kindergarten u03-4 day 60,written,no
+math-grade-1,u06-2,116,term,overlap,review of math-kindergarten u03-4 day 60,written,no
+math-grade-1,u06-2,116,skill,Repair a row of units one joint at a time,"Day 116: close a space, slide overlapping tabs apart, trade a double for two singles, then recount; on 13-, 18- and 20-tab strips.",written,
+math-grade-1,u06-2,116,case,Day 116 live joints on the 13-tab runner,"Practice only: one space, two tabs overlapping, one double; the puppet's stacked tabs show error D. Never a printed faulty row.",written,
+math-grade-1,u06-2,116,term,length unit,review of math-grade-1 u06-2 day 115,written,no
+math-grade-1,u06-2,117,term,singles,Day 117: the small unit tab; a count says its unit.,written,yes
+math-grade-1,u06-2,117,term,doubles,Day 117: a tab exactly as long as two singles.,written,yes
+math-grade-1,u06-2,117,skill,"Measure one length with two unit sizes, one size at a time","Day 117: each child measures Practice strip 3 with singles, clears it, measures with doubles and sketches one double over two singles.",written,
+math-grade-1,u06-2,117,term,length unit,review of math-grade-1 u06-2 day 115,written,no
+math-grade-1,u06-3,118,notation,Numerals 101 to 110,"Day 118: written beside each square added to ten tens; 105 has one hundred, no more tens and five ones, never 1005 (error F).",written,
+math-grade-1,u06-3,118,case,"Day 118 ten tens plus squares: 101, 108, 105","Practice: Together 101, 108, 105; each child's tray of eight ten-strips and twenty-eight loose squares makes 108. Never 107, 109 or a record split across pages.",written,
+math-grade-1,u06-3,118,skill,Count a collection past 100 once and write its numeral,"Day 118 (MP.7): each loose square moved once to a done pile, folded into tens, the numeral written on a tag.",written,
+math-grade-1,u06-3,118,routine,Oral tens to one hundred,review of math-grade-1 u04-1 day 70,written,
+math-grade-1,u06-3,119,notation,Numerals 111 to 120,Day 119: written while adding one square at a time to tagged rows and trails; 104 written after one ten joins 94.,written,
+math-grade-1,u06-3,119,case,Day 119 trails 89 to 94 and 108 to 111; rows from 106 and 111,Practice only. Never 98 to 103 or a finished printed row past 110 (E119).,written,
+math-grade-1,u06-3,119,skill,Count on from any number to 120 and write each numeral,Day 119: rows tagged 106 and 111 extended one square at a time; the covered 114 counted on to 120.,written,
+math-grade-1,u06-3,119,term,numeral,review of math-grade-1 u06-3 day 118,written,no
+math-grade-1,u06-3,120,none,fluency day for section 6.3,"Day 120 rehearses equal-unit measuring, numerals past 100 and sums to 100 with answer, check and retry; shared drawings withdrawn; nothing new.",written,
+math-grade-1,u06-3,120,term,length unit,review of math-grade-1 u06-2 day 115,written,no
+math-grade-1,u06-3,120,term,numeral,review of math-grade-1 u06-3 day 118,written,no
+math-grade-1,u06-3,120,routine,Caption check card,review of math-grade-1 u05-3 day 107; day 120 two familiar captions checked with drawn blocks.,written,

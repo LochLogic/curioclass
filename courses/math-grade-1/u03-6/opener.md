@@ -21,7 +21,7 @@ H: copies a known answer. J: picks a fact for a shared number. I: takes the remo
 
 ## Checks in this section
 
-S64 (day 64), N65 (day 65), M3 (days 66 and 67, M1's protocol), S67, S67-story, P67, P67-removal, T67 and S67b (day 67), C1 and C2 (day 68). Each retained paper gets written feedback after its day and one revision before scoring. S67-story is told aloud and written by the teacher or a neutral scribe; children not heard on day 67 tell theirs on day 68 during Familiar puzzles.
+S64 (day 64), N65 (day 65), M3 (days 66 to 68, M1's protocol: roster 1 to 15 on day 66, 16 to 27 on day 67, 28 to 30 on day 68), S67, S67-story, P67, P67-removal, T67 and S67b (day 67), C1 and C2 (day 68). Each retained paper gets written feedback after its day and one revision before scoring. S67-story is told aloud and written by the teacher or a neutral scribe; children not heard on day 67 tell theirs on day 68 during Familiar puzzles.
 
 ## Supplies
 
