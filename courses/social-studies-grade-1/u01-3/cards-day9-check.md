@@ -7,7 +7,9 @@ credit: ours
 ---
 # Day 9 check cards
 
-Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, about three minutes for each of the unit plan's items 1, 2, 4 and 5 (twelve minutes in all); children mark, circle, match or draw, and every one of these items is scored from the child's paper, with no spoken ask (unit plan field 5: the only spoken part on day 9 is E8). Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+Kept closed until day 9. Paper parts of items E1, E2, E4, E4b, E4c, E5, E6, E6b, E6c, E7, E7b and E7c. The teacher reads each item aloud, one minute for item 1, three each for items 2 and 4, five for item 5 including both readings of the case; children mark, circle, match or draw, and every one of these items is scored from the child's paper, with no spoken ask (unit plan field 5: the only spoken part on day 9 is E8). Completed worked examples are withdrawn; picture supports stay on the wall. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+
+Before class prepare each child's single response page from these picture descriptions. Put the two rows of choices in box 1, three question pictures with drawing space in box 2, membership, benefit and purpose pictures in box 3, caption and tasks in box 4 and case choices in boxes 5 and 6. Include one worker and three volunteer pictures again in box 6 for the task lines. Leave box 7 for the claim. Give everyone five movable word cards. Keep the teacher directions apart.
 
 ## Items E1 and E2: the school field day
 
@@ -75,4 +77,4 @@ A park has an area where tall weeds are crowding out the small plants. A park wo
 ## E8: the claim
 
 <!-- item: s01-E8 -->
-**Question:** What makes a group work well? Use something in the photograph and caption and something from our tidy-up record to explain. Children draw the claim with its detail in three minutes at their seats; the teacher hears six at a time, about two minutes a group.
+**Question:** What makes a group work well? Use something in the photograph and caption and something from our tidy-up record to explain. Allow three minutes to draw the claim and both details. Visit five seated groups of six. Allow 18 seconds per child including a quick note beside the drawing, leaving one minute for movement and collection. Finish any pending hearing during day 10's independent work.
