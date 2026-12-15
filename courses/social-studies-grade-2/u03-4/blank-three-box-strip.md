@@ -13,4 +13,4 @@ Name ______________________
 |---|---|---|
 | ______ | ______ | ______ |
 
-Draw or write one word in each box. The teacher gives a fresh case in a small group.
+Draw or write one word in each box. Use the story about Mina.
