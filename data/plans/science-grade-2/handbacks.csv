@@ -1,39 +1,39 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Return and repair,5,E,"trace the low route with a finger on the pour record or photograph, then redraw the arrow; the one letter most children made takes the five minutes"
-1,2,s01-X1,Build,0,D,a picture card at the table for hill and hollow outlines round the water; met in the making part
-2,3,s01-X2,Return and repair,5,E,"trace the low route on the pour record, then redraw the arrow; the most common letter takes the five minutes"
-2,3,s01-X2,Build with picture pieces,0,B,"a picture card at the table: a partner reads an unlabeled drawing, then the key is added"
-2,3,s01-X2,Build with picture pieces,0,D,a picture card at the table for outlines round the water
-3,4,s01-X3,Return and repair,5,E,trace the low route and redraw the arrow; the most common letter takes the five minutes
-3,4,s01-X3,Draw the grounds map,0,D,a picture card at the table for land outlines round the water
-3,4,s01-X3,Draw the grounds map,0,G,a picture card at the table: match each pictured water body to the model
-4,5,s01-X4,Return and repair,5,E,trace the low route and redraw the arrow; the most common letter takes the five minutes
-4,5,s01-X4,Revise your model,0,D,a picture card at the table for outlines round the water
-4,5,s01-X4,Revise your model,0,B,a picture card at the table: add the meaning of each mark
-5,6,s01-X5,Return and repair,5,D,draw the land beside the water on the shared picture
-5,6,s01-X5,Talk,0,,a child who drew the water spread over the meadow is asked which part of the meadow is lowest; recorded in plain words
-6,7,s01-X6,Return and repair,5,A,each pair holds up the page that can answer and points to the caption or key
-6,7,s01-X6,Combine,0,B,a picture card at the table: read a dot against the key before marking it
-7,10,s01-X7,Repair by letter groups,0,C,day 8 is an assessment day with no reteach; the slips are read before day 10 and the child joins group C (minutes counted under s01-E2)
-7,10,s01-X7,Repair by letter groups,0,F,the slips are read before day 10 and the child joins the group with A (minutes counted under s01-E1)
-8,10,s01-E1,Repair by letter groups,3,A,"group A with F, three minutes with the teacher on a fresh invented repair set"
-8,10,s01-E1,Repair by letter groups,0,F,in the same three minutes as group A
-8,10,s01-E2,Repair by letter groups,3,C,"group C, a cup of ice beside its cup of melted water"
-8,10,day 8 packet record,Return and read feedback,0,,each child gets their record with one written next step for one component
-9,10,s01-E4,Repair by letter groups,3,B,"group B with D and G, three minutes with the teacher"
-9,10,s01-E4,Repair by letter groups,0,D,in the same three minutes as group B
-9,10,s01-E4,Repair by letter groups,0,G,in the same three minutes as group B
-9,10,s01-E5,Repair by letter groups,3,E,"group E, trace the lowest way with a finger"
-9,10,day 9 model record,Return and read feedback,0,,each child gets their record with one written next step for one component
-1,10,day 1 sketch,Anchor explanation,0,,the dated day 1 sketch is pinned beside the consensus model
-2,3,pour record,Revise from your own pour,0,,each group takes its day 2 pour record and asks what its water did that the model does not show
-2,4,pour record,Compare with the tray,0,,each group lays its map beside its day 2 pour record
-3,5,class model chart with the day 3 revision,Compare,0,,the revised chart is read as the first place of the two-place chart
-6,7,column 1 of the two-column chart,Recall,0,,column 1 and its source label are reread before column 2 is added
-5,6,s01-P5-3,Return and repair,0,,each child gets their model back with one written next step
-5,6,s01-P5-4,Return and repair,0,,each child hears their pattern frame read back with one next step
-7,10,s01-P7-4,Repair by letter groups,0,,the combined chart is read before day 10 and returned with one written next step
-6,7,s01-P6-4,Return and repair,0,,each child gets their marked map back with one written next step
+1,2,s01-X1,Warm-up,5,E,Everyone traces the observed low route and redraws the arrow.
+1,2,s01-X1,On your own,2,D,a picture card at the table for hill and hollow outlines round the water; met in the making part
+2,3,s01-X2,Warm-up,5,E,Everyone traces the observed low route and redraws the arrow.
+2,3,s01-X2,On your own,2,B,Try reading a covered key in the small group and add the missing meanings.
+2,3,s01-X2,On your own,0,D,a picture card at the table for outlines round the water
+3,4,s01-X3,Warm-up,5,E,Everyone traces the observed low route and redraws the arrow.
+3,4,s01-X3,On your own,2,D,a picture card at the table for land outlines round the water
+3,4,s01-X3,On your own,0,G,a picture card at the table: match each pictured water body to the model
+4,5,s01-X4,Warm-up,5,E,Everyone traces the observed low route and redraws the arrow.
+4,5,s01-X4,On your own,2,D,a picture card at the table for outlines round the water
+4,5,s01-X4,On your own,0,B,a picture card at the table: add the meaning of each mark
+5,6,s01-X5,Warm-up,5,D,draw the land beside the water on the shared picture
+5,6,s01-X5,On your own,0,,a child who drew the water spread over the meadow is asked which part of the meadow is lowest; recorded in plain words
+6,7,s01-X6,Warm-up,5,A,Each child selects the page that answers and points to its caption or key.
+6,7,s01-X6,On your own,2,B,a picture card at the table: read a dot against the key before marking it
+7,10,s01-X7,Groups: repair by letter groups,0,C,day 8 is an assessment day with no reteach; the slips are read before day 10 and the child joins group C (minutes counted under s01-E2)
+7,10,s01-X7,Groups: repair by letter groups,0,F,the slips are read before day 10 and the child joins the group with A (minutes counted under s01-E1)
+8,10,s01-E1,Groups: repair by letter groups,3,A,"group A with F, three minutes with the teacher on a fresh invented repair set"
+8,10,s01-E1,Groups: repair by letter groups,0,F,in the same three minutes as group A
+8,10,s01-E2,Groups: repair by letter groups,3,C,"group C, a cup of ice beside its cup of melted water"
+8,10,day 8 packet record,Groups: return and read feedback,0,,each child gets their record with one written next step for one component
+9,10,s01-E4,Groups: repair by letter groups,3,B,"group B with D and G, three minutes with the teacher"
+9,10,s01-E4,Groups: repair by letter groups,0,D,in the same three minutes as group B
+9,10,s01-E4,Groups: repair by letter groups,0,G,in the same three minutes as group B
+9,10,s01-E5,Groups: repair by letter groups,3,E,"group E, trace the lowest way with a finger"
+9,10,day 9 model record,Groups: return and read feedback,0,,each child gets their record with one written next step for one component
+1,10,day 1 sketch,Groups: anchor explanation,0,,the dated day 1 sketch is pinned beside the consensus model
+2,3,pour record,On your own,0,,Each child uses the group pour record to change one feature of their own model.
+2,4,pour record,Share,0,,each group lays its map beside its day 2 pour record
+3,5,class model chart with the day 3 revision,Together,0,,the revised chart is read as the first place of the two-place chart
+6,7,column 1 of the two-column chart,Warm-up,0,,column 1 and its source label are reread before column 2 is added
+5,6,s01-P5-3,Warm-up,0,,each child gets their model back with one written next step
+5,6,s01-P5-4,Warm-up,0,,Each child receives the pattern frame with a next step. Read the shared frame aloud.
+7,10,s01-P7-4,Groups: repair by letter groups,0,,the combined chart is read before day 10 and returned with one written next step
+6,7,s01-P6-4,Warm-up,0,,each child gets their marked map back with one written next step
 11,12,s02-X11,Return and repair,5,A,"the wrong example on the board, then lay the three swing-ground pictures side by side and point to the one that shows the change; the one letter most children made takes the five minutes"
 12,13,s02-X12,Return and repair,5,B,compare a bank cut in one night with a path worn little by little; the more missed of the two letters takes the five minutes
 12,13,s02-X12,Return and repair,0,A,a picture card at the table when B is the more missed: put the before and after cards side by side
@@ -185,3 +185,4 @@ from_day,to_day,what,where,minutes,error,note
 75,76,c2-L75f,Return and repair,0,U,in group D: a sunny dry plant beside a watered one; touch the wilted one
 75,76,c2-L75g,Return and repair,2,V,group E: our dated record beside an invented card; touch the one we measured
 74,76,c2-H74b,Return and repair,0,I,"in group B, same minute: a toast card before, warmed and chilled; touch the picture that shows it did not go back"
+5,6,s01-X5,On your own,2,E,Trace from the hill down to the hollow alongside the meadow repair.
