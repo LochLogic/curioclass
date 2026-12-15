@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:precalculus,"docs/courses/precalculus/scope-and-sequence.md; data/plans/precalculus/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",d9af966d32030228; d49ba3efe31cb608,2026-12-15,docs/reviews/precalculus/stamp-read-precalculus-scope-final.md,mechanical re-green (chain.py),pass,mechanical,,frame:precalculus=docs/courses/precalculus/frame.md@77144e4374cb29c9,,
