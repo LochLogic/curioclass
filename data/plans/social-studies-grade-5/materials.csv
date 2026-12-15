@@ -157,3 +157,68 @@ day 50 fresh repair cards,50,50 51,teacher folder until assigned; individual fol
 day 51 fresh repair cards,51,51 52,teacher folder until assigned; individual folder after feedback,student,Print only one assigned F51 stem; models are teacher-read. Return in existing next-day ten-minute batch.
 section 4.3 Exit box cover,52,52 54 55,teacher folder,student,Opaque paper over the entire student-page Exit box until the slip is given. Cover both prompts on day 54.
 day 56 Exit box cover,56,56,individual folder,student,Opaque paper from unit 4 pencils and paper covers the entire Side 2 Exit box until the half slip arrives.
+U5 Liberty,60,60,source folder,student,courses/social-studies-grade-5/u05-1/liberty.md. Teaching only. Keep blank copies for later use.
+U5 Recall labels,60,60,source folder,student,courses/social-studies-grade-5/u05-1/recall-labels.md. Teaching only. Keep blank copies for later use.
+U5 Question board,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,courses/social-studies-grade-5/u05-1/question-board.md. Teaching only. Keep blank copies for later use.
+U5 Source folder,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,courses/social-studies-grade-5/u05-1/source-folder.md. Teaching only. Keep blank copies for later use.
+U5 Statehood,61,61,source folder,student,courses/social-studies-grade-5/u05-1/statehood.md. Teaching only. Keep blank copies for later use.
+U5 Convention cards,61,61,source folder,student,courses/social-studies-grade-5/u05-1/convention-cards.md. Teaching only. Keep blank copies for later use.
+U5 July positions,62,62,source folder,student,courses/social-studies-grade-5/u05-1/july-positions.md. Teaching only. Keep blank copies for later use.
+U5 Influence arrows,62,62,source folder,student,courses/social-studies-grade-5/u05-1/influence-arrows.md. Teaching only. Keep blank copies for later use.
+U5 Provision strips,63,63 72,source folder,student,courses/social-studies-grade-5/u05-2/provision-strips.md. Teaching only. Keep blank copies for later use.
+U5 Power strips,64,64,source folder,student,courses/social-studies-grade-5/u05-2/power-strips.md. Teaching only. Keep blank copies for later use.
+U5 Branch diagram,64,64 65 66 67 68 69 70,source folder,student,courses/social-studies-grade-5/u05-2/branch-diagram.md. Teaching only. Keep blank copies for later use.
+U5 Checks,65,65,source folder,student,courses/social-studies-grade-5/u05-2/checks.md. Teaching only. Keep blank copies for later use.
+U5 Service cards,66,66,source folder,student,courses/social-studies-grade-5/u05-2/service-cards.md. Teaching only. Keep blank copies for later use.
+U5 Onondaga Nation,66,66,source folder,student,courses/social-studies-grade-5/u05-2/onondaga-nation.md. Teaching only. Keep blank copies for later use.
+U5 Legal notes,67,67,source folder,student,courses/social-studies-grade-5/u05-3/legal-notes.md. Teaching only. Keep blank copies for later use.
+U5 Article V strip,68,68,source folder,student,courses/social-studies-grade-5/u05-3/article-v-strip.md. Teaching only. Keep blank copies for later use.
+U5 Rights chart,69,69,source folder,student,courses/social-studies-grade-5/u05-3/rights-chart.md. Teaching only. Keep blank copies for later use.
+U5 Requests,70,70 72,source folder,student,courses/social-studies-grade-5/u05-3/requests.md. Teaching only. Keep blank copies for later use.
+U5 Claim sheet,70,70 71,source folder,student,courses/social-studies-grade-5/u05-3/claim-sheet.md. Teaching only. Keep blank copies for later use.
+U5 Audience clues,71,71,source folder,student,courses/social-studies-grade-5/u05-4/audience-clues.md. Teaching only. Keep blank copies for later use.
+U5 Claim banner,72,72,source folder,student,courses/social-studies-grade-5/u05-4/claim-banner.md. Teaching only. Keep blank copies for later use.
+U5 Earlier years,72,72,source folder,student,courses/social-studies-grade-5/u05-4/earlier-years.md. Teaching only. Keep blank copies for later use.
+repair 61,61,61,source folder,student,courses/social-studies-grade-5/u05-1/repair-61.md. One priority only.
+repair 62,62,62,source folder,student,courses/social-studies-grade-5/u05-1/repair-62.md. One priority only.
+repair 63,63,63,source folder,student,courses/social-studies-grade-5/u05-2/repair-63.md. One priority only.
+repair 64,64,64,source folder,student,courses/social-studies-grade-5/u05-2/repair-64.md. One priority only.
+repair 65,65,65,source folder,student,courses/social-studies-grade-5/u05-2/repair-65.md. One priority only.
+repair 66,66,66,source folder,student,courses/social-studies-grade-5/u05-2/repair-66.md. One priority only.
+repair 67,67,67,source folder,student,courses/social-studies-grade-5/u05-3/repair-67.md. One priority only.
+repair 68,68,68,source folder,student,courses/social-studies-grade-5/u05-3/repair-68.md. One priority only.
+repair 69,69,69,source folder,student,courses/social-studies-grade-5/u05-3/repair-69.md. One priority only.
+repair 70,70,70,source folder,student,courses/social-studies-grade-5/u05-3/repair-70.md. One priority only.
+repair 71,71,71,source folder,student,courses/social-studies-grade-5/u05-4/repair-71.md. One priority only.
+repair 72,72,72,source folder,student,courses/social-studies-grade-5/u05-4/repair-72.md. One priority only.
+X60,60,60,sealed envelope,student,courses/social-studies-grade-5/u05-1/x60.md. Give with matching exit prompt only.
+X61,61,61,sealed envelope,student,courses/social-studies-grade-5/u05-1/x61.md. Give with matching exit prompt only.
+X62,62,62,sealed envelope,student,courses/social-studies-grade-5/u05-1/x62.md. Give with matching exit prompt only.
+X63,63,63,sealed envelope,student,courses/social-studies-grade-5/u05-2/x63.md. Give with matching exit prompt only.
+X64,64,64,sealed envelope,student,courses/social-studies-grade-5/u05-2/x64.md. Give with matching exit prompt only.
+X65,65,65,sealed envelope,student,courses/social-studies-grade-5/u05-2/x65.md. Give with matching exit prompt only.
+X66,66,66,sealed envelope,student,courses/social-studies-grade-5/u05-2/x66.md. Give with matching exit prompt only.
+X67,67,67,sealed envelope,student,courses/social-studies-grade-5/u05-3/x67.md. Give with matching exit prompt only.
+X68,68,68,sealed envelope,student,courses/social-studies-grade-5/u05-3/x68.md. Give with matching exit prompt only.
+X69,69,69,sealed envelope,student,courses/social-studies-grade-5/u05-3/x69.md. Give with matching exit prompt only.
+X70,70,70,sealed envelope,student,courses/social-studies-grade-5/u05-3/x70.md. Give with matching exit prompt only.
+X71,71,71,sealed envelope,student,courses/social-studies-grade-5/u05-4/x71.md. Give with matching exit prompt only.
+X72,72,72,sealed envelope,student,courses/social-studies-grade-5/u05-4/x72.md. Give with matching exit prompt only.
+X72T,72,72,sealed envelope,student,courses/social-studies-grade-5/u05-4/x72t.md. Give with matching exit prompt only.
+packet 73,73,73,sealed envelope,student,courses/social-studies-grade-5/u05-4/packet-73.md. Student page supplies the only prompts.
+packet 74,74,74,sealed envelope,student,courses/social-studies-grade-5/u05-4/packet-74.md. Student page supplies the only prompts.
+U5 teacher key,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-1/key-teacher.md. Adult only. Release selections only on the named day.
+U5 record,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-1/record.md. Adult only. Release selections only on the named day.
+U5 assessment record,73,73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-4/assessment-record.md. Adult only. Release selections only on the named day.
+U5 adult readings,60,60 61 62 63 64 65 66 67 68 69 70 71,private teacher folder,room,courses/social-studies-grade-5/u05-1/adult-readings.md. Adult only. Release selections only on the named day.
+U5 adult wilson,62,62,private teacher folder,room,courses/social-studies-grade-5/u05-1/adult-wilson.md. Adult only. Release selections only on the named day.
+U5 adult hall,70,70,private teacher folder,room,courses/social-studies-grade-5/u05-3/adult-hall.md. Adult only. Release selections only on the named day.
+U5 adult held,71,71 72 74,private teacher folder,room,courses/social-studies-grade-5/u05-4/adult-held.md. Adult only. Release selections only on the named day.
+U5 readiness,60,60 61 63,private teacher folder,room,courses/social-studies-grade-5/u05-1/readiness.md. Adult only. Release selections only on the named day.
+U5 paper and pencils,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,source folder,student,"Allow extra lined space, cut strips before class. Keep all work private."
+U5 rulers,72,72 75,source folder,student,Use with equal intervals.
+U5 exit slips,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,Half slip each day. Use source sheets as response space where supplied. Release the second prompt on day 72 only with the timeline.
+U5 returned work,60,60 61 62 63 64 65 66 67 68 69 70 71 72 75,private folder,student,Collect responses individually. Return with a private cue on the named handback day. Keep assessments until 75.
+U5 private move,75,75,source folder,student,courses/social-studies-grade-5/u05-4/private-move.md. Cut one assigned strip for each retry. Use blank timeline for handoff.
+U5 retry,75,75,source folder,student,"Choose one assigned strip across courses/social-studies-grade-5/u05-4/retry.md, retry-b.md and retry-c.md. Cut before distribution. Each student sees only one."
+U5 blank time,75,75,source folder,student,courses/social-studies-grade-5/u05-4/blank-time.md. Cut one assigned strip for each retry. Use blank timeline for handoff.
