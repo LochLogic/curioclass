@@ -17,4 +17,4 @@ Name: ______ Day: ____
 | What it supports | | |
 | What it cannot show | | |
 
-Use the days 82 and 87 cases as reminders only.
+First table with a partner. Use the day 82 and 87 reminders. Show each conclusion. Second table alone. Use the quarry and bank cards.

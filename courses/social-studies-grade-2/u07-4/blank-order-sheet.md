@@ -5,14 +5,16 @@ unit: 7.4
 version: draft, not yet taught
 credit: ours
 ---
-# Showing order sheet, day 91
+# Showing order, day 91
 
-Two circles, A and B. One name on each line, in the fixed order. Columns: Heard (tick when the showing is heard), Claim said, Two facts said, Display correction directed, Listener question asked.
+Circle ____    Trio ____    Order ____
 
-| Order | Name | Heard | Claim | Facts | Display | Question |
+Print five copies per circle. Use one row per speaker. The next child asks for a page. The third traces the source. Rotate. A quiet showing counts. Record direct evidence only. A first display entry today is practice. Transfer checks to the digital record.
+
+| Name | Heard | Claim | Two facts and sources | Why | Screen | Question and reply |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
 
-Marking scale: shown, shown with help, not yet seen. Any child may pass and show on another day.
+Use shown, shown with help or not yet seen.

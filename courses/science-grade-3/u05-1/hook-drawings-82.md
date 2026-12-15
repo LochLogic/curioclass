@@ -10,7 +10,7 @@ credit: ours
 
 Each drawing says "schematic, not to scale" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Show these with no captions. Say only: This is one place.
+After the sort, reveal one view at a time without captions. Say "This is one place." Have everyone write an idea before talking.
 
 ## Drawing 1: the trunks
 

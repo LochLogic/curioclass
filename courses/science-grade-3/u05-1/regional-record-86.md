@@ -10,7 +10,7 @@ credit: ours
 
 Each drawing says "schematic, not to scale" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-A class in another state may use its own state's fossil. The record below is Florissant, Colorado.
+Start with dot A. Show the kind of find before comparing the three dots.
 
 ## Map
 
@@ -34,4 +34,4 @@ Fill the table of finds for A, B and C: kind, size, place found.
 
 ## Two claims
 
-Each pair writes two claims and sorts them as shows or does not show. The three dots do not make the whole region one place.
+Show each claim with its mark. Then check your own claims against the dots.

@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Read aloud once. Each child works alone on a copy of the system revision sheet.
+Work alone on a system sheet. Keep your first drawing for day 94.
 
 ## A wet meadow
 
@@ -34,4 +34,4 @@ Restore wet plants and frog breeding. At least 7 wet plants and 5 frog egg clust
 
 ## Your task
 
-Make a merit claim that compares the two. Draw system arrows tied to the records. Write one limit on the evidence.
+Compare both counts, both costs and the path rule in your claim. Draw system arrows tied to the records. Write one limit on the evidence.
