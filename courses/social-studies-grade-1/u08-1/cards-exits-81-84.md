@@ -7,20 +7,30 @@ credit: ours
 ---
 # Exit cards, days 81 to 84
 
-Each exit has a paper card every child marks and a spoken question heard from the rotating six. Say aloud first: "These people and shops are made up. These cards are practice." Print "invented for practice" in small letters at the bottom of each. Plain black line drawing on white, thick lines. Keep these closed until the day. No card reuses a teaching card, a repair card or a flyer.
+Keep these teacher cards hidden until the exit. Use the printed ticket as the only answer sheet. Sketch the pictures above its labels before copying. Read the invented case and point to the choices in order. Give everyone a silent first mark. Use one spoken prompt for the whole class, as noted on the record sheet. Every child shows the response at once. Scan all tables and accept speech, signs or pointing. Use the day's key after collecting.
 
-## Day 81 exit card
+## Day 81
 
-**Pictures:** Suri on a ladder mending a roof, with a clock beside the picture; Bram raking leaves in a friend's yard, no clock. **Read aloud:** "Suri mends roofs for a building company and is paid by the hour. Bram rakes leaves in a friend's yard for fun, and no one pays him." **Mark:** circle the person who is employed. **Spoken (one ask, chosen by the record sheet):** "Why is Suri employed?" or "What is Suri's pay called?"
+Invented for practice. Suri mends roofs for hourly pay. Bram rakes leaves for fun without pay. Circle the person who is employed. Suri   Bram
 
-## Day 82 exit card
+Show Suri at work with a clock and Bram raking leaves. After collecting the tickets, read the spoken row. All mime work and pay or point on a strip labeled income, wages, salary.
 
-**Pictures:** Mara at a market table with clay bowls and a price tag; Jun stacking books on a library cart. **Read aloud:** "Mara makes clay bowls and sells them at a market table. Jun stacks books at a library for one afternoon as a volunteer and is not paid." **Mark:** circle who earns by selling something made. **Spoken (one ask):** "How does Mara earn?" or "Why does each of a mail carrier, a dentist and a tailor need a different skill?" (three small pictures)
+Invented for practice: Suri mends roofs for a building company and is paid by the hour. Spoken, one ask chosen by the record sheet: Why is Suri employed? Or: What is Suri's pay called?
 
-## Day 83 exit card
+## Day 82
 
-**Pictures:** a hand-poured candle; a grown-up carrying boxes up a flight of stairs, with a neighbor at the top. **Read aloud:** "A hand-poured candle. A grown-up is paid to carry boxes up the stairs for a neighbor." **Mark:** circle the service. **Spoken (one ask):** "Why is it a service?" or "Why is the other card a good?"
+Invented for practice. Mara sells bowls she makes. Jun volunteers to shelve books. Circle who earns by selling something made. Mara   Jun. Show how Mara earns or why a mail carrier, dentist and tailor need different skills.
 
-## Day 84 exit card
+Show Mara with bowls and Jun with books. Ask how Mara earns or why the three jobs need different skills. Everyone draws a sale clue or three quick tool symbols and gives the reason by voice or sign.
 
-**Picture:** a pretend shop flyer with a large pencil and a tag 5, and a small towel and a tag 7, each tag joined to its picture by a line. **Read aloud:** "The pencil costs 5 dollars. The towel costs 7 dollars." **Mark:** circle the higher price. **Spoken (one ask):** "Why is that the higher price?" or "Which price sits on the pencil?"
+## Day 83
+
+Invented for practice. Someone is paid to carry boxes upstairs for a neighbor. Circle the service. A candle   Carrying boxes. Show why it is a service or why the other is a good.
+
+Show a candle and someone carrying boxes upstairs. Everyone mimes the action or holding the thing and marks a clue for the chosen reason.
+
+## Day 84
+
+Invented for practice. Circle the higher price on the flyer. Large pencil picture 5 dollars   Small towel picture 7 dollars. Show why or mark the pencil price.
+
+Show a large pencil with tag 5 and a small towel with tag 7. Everyone shows the two quantities with dots or marks the pencil price.
