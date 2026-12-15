@@ -5,6 +5,7 @@ unit: 6.3
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check the whole label. Trace the digits from left to right and retry a reversal.
 ---
 # Practice 112
 

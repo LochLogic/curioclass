@@ -19,4 +19,4 @@ Make one mark in each row.
 | Learning and tools | &nbsp; | &nbsp; | &nbsp; |
 | My choice and my source | &nbsp; | &nbsp; | &nbsp; |
 
-Point to one piece of my work that shows a mark.
+Point to work that shows a mark. Tell what changed on your exit ticket.

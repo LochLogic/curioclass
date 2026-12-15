@@ -8,7 +8,7 @@ credit: ours
 
 # Beetle stage cards (days 39 to 41)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 Photograph cards of a mealworm beetle. The class habitat stays sealed.
 

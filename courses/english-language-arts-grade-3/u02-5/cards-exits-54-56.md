@@ -7,9 +7,24 @@ credit: ours
 ---
 # Exit cards, days 54 to 56
 
-None of these exits is invented: each asks on the frog book. Every exit is one ask; read each card twice before the children answer. Answers and wrong answers are in items.csv and wrongs.csv, not here.
+Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.
 
-- **Day 54 (s02-X54v2).** No insert card: the exit is on the frog book. Open the frog book's contents and index. Ask: Which page would you open to learn what webbing does for a frog?
-- **Day 54 (s02-X54bv2).** No insert card: the exit is on the frog book. Open the frog book's contents and index. You found a page for webbing. Ask: Name the part of the book that told you the page.
-- **Day 55 (s02-X55v2 and s02-X55bv2).** No card: both ask on page 4 of the frog book (items.csv).
-- **Day 56 (s02-X56v2).** No card: the exit asks on page 6 and the page 7 diagram (items.csv).
+Prepare answers alone. For spoken parts take turns in pairs. Write the speaker’s key words without hints. Have the speaker check the record.
+
+## Day 54
+
+**Write (s02-X54v2).** Open the frog book's contents and index. Ask: Which page would you open to learn what webbing does for a frog?
+
+**Say (s02-X54bv2).** Open the frog book's contents and index. You found a page for webbing. Ask: Name the part of the book that told you the page.
+
+## Day 55
+
+Read only the named lines. Leave out the feeding lines.
+
+**Say (s02-X55v2).** Show page 4, the last paragraph, and read it aloud twice. Ask: Say what the word These points back to.
+
+**Say (s02-X55bv2).** Show page 4, the first paragraph, and read its last two sentences aloud twice. Ask: Say how these two sentences connect.
+
+## Day 56
+
+**Write (s02-X56v2).** Read the paragraph that starts "The froglet climbs out." Look at the last two drawings in the life cycle diagram. Explain in two sentences how the froglet becomes a grown frog. Use a time word.

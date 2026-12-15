@@ -13,7 +13,25 @@ Three days, 56 to 58, of 30 minutes. Unit 6 asks: what holds a country of so man
 
 ## How the days run
 
-Day 56: hook (4), retrieval (2), teaching (8), supported work (11), exit (3), look back (2). Day 57: return and repair (5), teaching (9), supported work (10), exit (3), look back (3). Day 58: return and repair (5), reopen the map (3), model a row (5), supported work (10), exit (3), co-write (4). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Give each child a source set and read everything aloud. For two choices, one finger means the first and two the second. Scan all signals. Repeat a missed cue before moving on. Use one Warm-up repair, then take any smaller group during On your own. In Partners, listen to six practice turns of 20 seconds. Let children pass or point. Save the fresh exit for the end. All show both responses on cue. Keep five minutes after class for 30 tickets at ten seconds each.
+
+Day 56 runs Warm-up (5), Teach (7), Together (4), On your own (7), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Use Singapore. All show one finger for seen, two for a guess as you name fruit at the stall, what families eat and light clothes. Scan each round. Trace the visible edges of the fruit and retry if children claim to see a meal.
+
+Day 57 runs Warm-up (5), Teach (7), Together (4), On your own (7), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Read the song, sign and pond cards. All show one finger for made or learned, two for surroundings. Scan each. For a split on the sign, trace the lettering and have everyone sort it again.
+
+Day 58 runs Warm-up (5), Teach (5), Together (5), On your own (8), Partners (3), Exit ticket (4).
+
+Show: cards
+
+Read the three city labels. Everyone uses the key to find Nairobi and raises a city card for farthest north. Scan both responses. Retrace the arrow and retry if Singapore is chosen. Compare Singapore's warm, rainy weather account with its street view for weather, clothes and what remains unknown.
 
 ## The ideas, at an adult's level
 

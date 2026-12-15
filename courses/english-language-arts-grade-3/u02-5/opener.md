@@ -13,7 +13,9 @@ For three days the class uses the frog book as a tool. Day 54 finds facts with t
 
 ## How the days run
 
-Each day is 90 minutes. Day 54 practices a question, the index entry, the page and the words. Day 55 reads pages 3 to 4, names the main idea and a detail, and writes a short paragraph. Day 56 joins facts with linking words and writes the Product I05 paragraph in one sitting from a panel and its diagram.
+Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Verify the page, the backward reference and the sentence link before independent work. Keep the webbing lookup, the two page 4 excerpts and the froglet paragraph for their respective exits. Give feedback on the paragraph on 57.
+
+Collect every exit. For speech, prepare alone, then take turns in 15 pairs. Listeners record words and speakers confirm. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
 ## The ideas, at an adult's level
 
@@ -24,13 +26,13 @@ Each day is 90 minutes. Day 54 practices a question, the index entry, the page a
 
 ## The errors, in plain words
 
-- **V:** A search ignores useful text features. Repair: Choose a heading or search term from the question. 5 minutes, next day's opening repair.
-- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 5 minutes, next day's opening repair.
-- **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 5 minutes, next day's opening repair.
-- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 5 minutes, next day's opening repair.
-- **Z:** A paragraph connection is named without checking content. Repair: Compare each paragraph's job before choosing the connection. 5 minutes, next day's opening repair.
-- **AJ:** An explanation ignores the illustration's evidence. Repair: Join one visible detail to one textual detail. 5 minutes, next day's opening repair.
-- **Q:** An ending introduces an unrelated topic. Repair: Close the established problem or explanation. 5 minutes, next day's opening repair.
+- **V:** A search ignores useful text features. Repair: Choose a heading or search term from the question. 3 minutes at the next teaching opening.
+- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 3 minutes at the next teaching opening.
+- **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 3 minutes at the next teaching opening.
+- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 3 minutes at the next teaching opening.
+- **Z:** A paragraph connection is named without checking content. Repair: Compare each paragraph's job before choosing the connection. 3 minutes at the next teaching opening.
+- **AJ:** An explanation ignores the illustration's evidence. Repair: Join one visible detail to one textual detail. 3 minutes at the next teaching opening.
+- **Q:** An ending introduces an unrelated topic. Repair: Close the established problem or explanation. 3 minutes at the next teaching opening.
 
 ## Marking
 

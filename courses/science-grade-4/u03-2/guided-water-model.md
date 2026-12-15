@@ -5,7 +5,7 @@ unit: 3.2
 version: draft, not yet taught
 credit: ours
 item_ids: s03-K46-water
-teacher_note: Use five Correct-feature comparisons minutes on day 46. Model connections aloud and let children place tokens. Use one familiar water view; never the reserved fabric/bird three-record layout.
+teacher_note: Use the last five minutes of Together on day 46. Everyone indicates each connection before a child places the token. Use one familiar water view; never the reserved fabric/bird three-record layout.
 ---
 
 # Water model pieces

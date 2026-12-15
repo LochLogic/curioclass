@@ -17,8 +17,10 @@ Revise one explanation from feedback. Keep the original visible.
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
+Work alone before sharing.
+
 Mark the evidence that changed one idea.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Remaining question: ________________________________
+Remaining need: ________________________________
