@@ -9,4 +9,4 @@ credit: ours
 
 A long strip folded in four. Draw **Beginning**, **Middle**, **Middle** and **End** boxes, with an arrow between each. Under the strip draw one line: "The ___ happened, so ___."
 
-Partners hold the map on day 10. On day 12 each child holds their own and transfers it to the tale.
+Fill your own boxes. Compare arrows after writing. Use a fresh strip for the tale.

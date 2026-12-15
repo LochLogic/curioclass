@@ -13,7 +13,11 @@ Children plan, draft, revise and finish one informative paragraph about a challe
 
 ## How the days run
 
-Each day is 90 minutes. Day 20 plans from a model and ten note strips; day 21 drafts; day 22 uses one peer note and one teacher note to revise; day 23 revises for purpose, links and the closing sentence. Day 24 holds no teaching: silent skills, two reading items, an audit of the child's own paragraph folder, and one exit. Day 25 gives the feedback back, repairs one sentence, and holds the discussion.
+Day 20 opens with day 19 results. Repair the day 18 image claim in the small group. Use peer comments before revision on days 22 and 23. Audit silently on day 24. On day 25 sort by letter, revise, try the fresh card and discuss the presentation.
+
+Teaching days have a 60-minute Unit and 30-minute Skills block. Start each with a visible recall. In Together check all 30 marks before the next step. Model again on a mismatch and scan the retry. Each child works alone and submits both exits. The Skills box is on the student page. Hide it until dictation. The key gives both spellings, the split and the meaning. Use the last exits and fresh reads to reset groups weekly. Count heard partners as talk only.
+
+Use the plain weekly passage for pairs and the marked copy for the model. Each partner reads three times with one comment per turn. Teach the ten-minute group across paired and individual work. Return Skills boxes during the last two group minutes. Keep three fresh one-minute reads plus two minutes for changes. Separate supported and independent evidence.
 
 ## The ideas, at an adult's level
 
@@ -33,4 +37,12 @@ Each day is 90 minutes. Day 20 plans from a model and ten note strips; day 21 dr
 
 ## Marking
 
-Same scale for every exit: shown, shown with help, not yet seen. Repairs go to the next teaching lesson, never into the check. Day 24 scores come from the folder only.
+Same scale for every exit: shown, shown with help, not yet seen. Repairs go to the next teaching lesson, never into the check. Score writing from the folder and reading from the new card.
+
+## Exit records
+
+On days 21, 23 and 25, print each Unit ticket on one side. Read the second prompt from the teacher card after students turn the ticket over. Check both sides against the two key entries.
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.
+
+The carrier sort exchanges strips 7 and 5. Strips 1 to 5 show how carriers worked. Strips 6 to 10 tell how the libraries began and grew.
