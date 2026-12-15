@@ -9,9 +9,11 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.6: held independent paper
 
-Print one day only. Cover until independent work. Read invented labels aloud.
+Keep covered until the final independent case. Use one slip per child.
 
 ## Day 117
+
+Start R117 alone after the fresh component. Finish on the same slip.
 
 ### s06-R117
 

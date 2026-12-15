@@ -11,6 +11,8 @@ audience: teacher
 
 Teacher only. Keep separate from student copies. Scale: shown, shown with help, not yet seen. Shown requires the listed evidence without scientific prompting; shown with help requires a prompt contributing science content; not yet seen includes missing evidence. Neutral reading, access support and scribing do not change the category; record them separately. No points or totals. Equivalent supported answers count. Day 116 practical observations stay unchanged.
 
+Use one prompt in each five-minute slot. Copy only the assigned stem over the regular one. AG replaces systems in Groups. For individual work AI/AK/AM replace graphs, AL/AU replace sources and AS/AT replace testing. Keep extra needs on the handoff.
+
 ## c5-P120-erosion
 
 Answer: Water transports existing loose gravel from one place to another; this is erosion, not evidence of rock breaking.
