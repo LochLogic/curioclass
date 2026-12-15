@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use the two lines on day 44. Check each model reading before the next. Leave all practice dots fixed.
 ---
 # Reading a given line
 
