@@ -13,7 +13,7 @@ We will ask how land, resources, skills and choices shape work. Children will re
 
 One lesson names the forced removal and confinement of Navajo and Mescalero Apache people. It also names resistance, return and living governments. We use brief factual accounts without graphic descriptions or reenactments. A child may discuss the same sources privately with an adult.
 
-Ask which source supports a map or claim. No home report, purchase or visit is needed. Contact the teacher about an equivalent private activity. Students age 18 or older receive this note themselves and make their own leave-out or consent choice. School rules still apply.
+Each child shows an answer, then works alone. Ask which source supports a map or claim. No home report, purchase or visit is needed. Contact the teacher about an equivalent private activity. Students age 18 or older receive this note themselves and make their own leave-out or consent choice. School rules still apply.
 
 ## Español
 
@@ -21,4 +21,4 @@ Preguntaremos cómo la tierra, los recursos, las habilidades y las decisiones in
 
 Una lección nombra el traslado forzado y el confinamiento de los pueblos Navajo y Mescalero Apache. También presenta su resistencia, regreso y gobiernos actuales. Usamos relatos breves, sin descripciones gráficas ni representaciones. Cada estudiante puede estudiar las mismas fuentes en privado con una persona adulta.
 
-Pregunte qué fuente apoya un mapa o una afirmación. No se necesita informar sobre el hogar, comprar ni viajar. Contacte al docente sobre una actividad privada equivalente. Quienes tienen 18 años o más reciben esta nota y toman sus propias decisiones de exclusión o consentimiento. También rigen las normas escolares.
+Cada estudiante muestra una respuesta y luego trabaja a solas. Pregunte qué fuente apoya un mapa o una afirmación. No se necesita informar sobre el hogar, comprar ni viajar. Contacte al docente sobre una actividad privada equivalente. Quienes tienen 18 años o más reciben esta nota y toman sus propias decisiones de exclusión o consentimiento. También rigen las normas escolares.

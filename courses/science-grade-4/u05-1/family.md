@@ -15,7 +15,7 @@ Children will use keys, find patterns and keep exceptions in their explanations.
 An adult will handle clay, moving trays and water during model investigations.
 Paper records provide an alternative when testing is unavailable.
 Some supplied maps and results are invented for practice and clearly labeled.
-Children will compare evidence, revise ideas and explain why protection has limits.
+Everyone will show ideas on paper, revise them and explain limits on protection.
 No one needs to describe a disaster or share a personal experience.
 Optional: discuss one classroom diagram and ask what its evidence supports.
 Nothing needs to be bought, collected or reported from home.
@@ -30,7 +30,7 @@ Usaremos claves, buscaremos patrones y conservaremos las excepciones en nuestras
 Una persona adulta manejará la arcilla, las bandejas móviles y el agua.
 Habrá registros en papel cuando no sea posible realizar las pruebas.
 Algunos mapas y resultados son inventados para practicar y estarán claramente identificados.
-Compararemos pruebas, revisaremos ideas y explicaremos los límites de cada protección.
+Cada estudiante mostrará sus ideas en papel, las revisará y explicará los límites de cada protección.
 Nadie tendrá que contar un desastre ni compartir experiencias personales.
 Opcional: conversen sobre un dibujo de la clase y las pruebas que lo apoyan.
 No necesitan comprar, recoger ni informar nada de casa.

@@ -9,18 +9,12 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
-Locate the public places from Work Strip A.
-
-________________________________________________
-
-________________________________________________
+Underline the map maker on Side 1. Record the maker and link here.
 
 Record the maker and URL for Work Strip A.
 
-________________________________________________
+Maker: ________________________________________________
 
-________________________________________________
+Public URL: ____________________________________________
 
-| Maker | Public URL | Public place | Source position |
-|---|---|---|---|
-| ______ | ______ | ______ | ______ |
+________________________________________________________

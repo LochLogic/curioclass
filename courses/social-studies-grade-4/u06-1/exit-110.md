@@ -9,11 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Mark the maps. Write your explanation here.
+
 Locate Oklahoma, Oklahoma City, Colorado, Denver, Puerto Rico and Guam.
-
-________________________________________________
-
-________________________________________________
 
 Explain why these islands need different ocean insets.
 
