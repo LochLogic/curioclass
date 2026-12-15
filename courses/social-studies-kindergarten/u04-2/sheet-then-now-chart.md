@@ -7,7 +7,7 @@ credit: ours
 ---
 # The then and now chart (days 37 and 38)
 
-A paper chart with two columns, **then** and **now**, one row for each pair, and a last row, **what stayed**. Large print, thick lines, picture labels, read aloud.
+A paper chart with two columns, **then** and **now**, one row for each pair with space below for **what stayed**. Large print, thick lines, picture labels, read aloud.
 
 ## Day 37: the teacher's completed examples
 
@@ -16,4 +16,4 @@ A paper chart with two columns, **then** and **now**, one row for each pair, and
 
 ## Day 38: blank charts
 
-The completed examples are withdrawn. Each pair gets a blank chart with four rows (water, food, clothing, travel), the what stayed row, and the sentence frame "both help ___". Partners say "In this picture ..., but ...; both ..." and place the shared purpose in the row.
+Remove completed examples. Give each child a blank chart with four rows (water, food, clothing, travel). Give each row a space below it for a matching purpose picture. Read "both help ___" aloud. All mark changes and place purposes for water and food. Scan each response and point back to the garden if needed. Each child completes clothing and travel independently and draws one change and purpose on the student page. After log revision, partners point to evidence for their claims.

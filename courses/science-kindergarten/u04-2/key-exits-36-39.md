@@ -7,7 +7,19 @@ credit: ours
 ---
 # Teacher key: Exit cards, days 36 to 39
 
+Read each spoken line once. Give every child a separate set of large pictures. Reveal only the current case at the exit. Let each child choose privately, then signal everyone to show at once. Hold each answer until you scan every table. Read and choose for 30 seconds per item, then scan six tables at ten seconds each. Use a quick seat note for exceptions. Enter both answers for all 30 after class, ten seconds per child. These exits are unscored.
+
+Read the full picture message. A gesture, an ordered set of symbols or a home-language answer can show the same reasoning. Leave unobserved responses blank. Record a letter only for evidence of that belief.
+
 Teacher only. Never print this page; it answers the printed piece [cards-exits-36-39](cards-exits-36-39.md).
+
+Day 36. Touch one place. Name and point to what the duck gets there.
+
+Day 37. Point to the drinking source. Then name and point to another resource.
+
+Day 38. Use picture copies in three spaces for change, need and evidence. Say the sentence as you show the sequence. Then hold up the actor you chose.
+
+Day 39. Show a changed part beside what it provides. Then use the two spaces on the claim strip to show the claim and the picture behind it. Say each answer quietly.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
