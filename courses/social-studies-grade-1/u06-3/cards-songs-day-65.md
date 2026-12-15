@@ -20,12 +20,12 @@ For each song: a **title card** (the song's name in large print, with a small pi
 
 ## The move
 
-Say the words, find the detail (the mountain; the people), say what the song expresses. Pairs draw the detail each taught phrase tells about, the mountain and the people, in two boxes, and say "The song says ___, so it expresses ___." They do not match tune, title and meaning picture: the exit does that. About 4 minutes. Pip says error E ("Everyone must sing it to belong") and is corrected.
+Say the words, find the detail (the mountain; the people), say what the song expresses. After the title and meaning signals, each child draws both clues alone. Partners then say "The song says ___, so it expresses ___." They do not match tune, title and meaning picture: the exit does that. Three minutes including listening. Pip says error E ("Everyone must sing it to belong") and is corrected.
 
-## Hum and listen
+## Listen during Partners
 
 The adult hums both tunes once more with the title card shown. Joining by humming is a choice.
 
 ## Not used here
 
-The exit phrases and the end packet's phrases are kept closed. Only the two taught phrases are shown today.
+The exit phrases and the end packet's phrases are kept closed. Show only the two taught phrases before the exit.
