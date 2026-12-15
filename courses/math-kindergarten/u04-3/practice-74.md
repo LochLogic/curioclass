@@ -5,6 +5,7 @@ unit: 4.3
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: On your own. Each child completes this record independently before comparing with a partner.
 ---
 # Day 74 practice
 

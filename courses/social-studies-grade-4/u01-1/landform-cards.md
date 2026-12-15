@@ -99,7 +99,7 @@ Source 3N: https://www.navajo-nsn.gov/History
 Original paraphrase; no source wording or images copied.
 
 ## Source 3C: Cherokee Nation
-Cherokee Nation is the government of the Cherokee people today.
+Cherokee Nation is a government of Cherokee people today.
 It is based in Tahlequah, Oklahoma.
 
 

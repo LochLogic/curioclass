@@ -4,7 +4,18 @@ course: english-language-arts-grade-1
 unit: 1.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Use this as the day 8 sheet. Read aloud. Hear each explanation during the finish time.
 ---
-# Day 8 paper item sheet
+# Rolling pin
 
-One sheet at the seat for the two items answered on paper. Top half: two small boxes, one marked with a word symbol (a tiny ear) and one with a picture symbol (a tiny eye), and two fact cards to place. Bottom half: a large box to draw a description and write one word label. Name and date at the top.
+Mark an ear or an eye beside each fact.
+
+___ The dough gets flat and thin.
+
+___ The rolling pin is made of wood.
+
+Draw how the rolling pin helps. Use the words and the picture.
+
+{sketch}
+
+Word ______

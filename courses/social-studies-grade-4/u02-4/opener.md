@@ -18,17 +18,19 @@ Review specialize: a business that makes mostly one kind of thing. Review relies
 ## Errors and response
 E: goods lists replace dependence. O: each producer supposedly makes everything alone. F: all groups supposedly gain together. D: an arrow is read backward.
 More than a third missing: teach one priority to all. Otherwise meet one group.
-Return all papers with one written move in the named slot. Normal repairs use five opening minutes and five work minutes.
-Day 29 has only five opening repair minutes. Never replace the model with a repair.
+Return all papers with one written move in the named slot. Use up to five Warm-up minutes on one repair and continue with the group during On your own.
+Day 29 has four Warm-up minutes and a one-minute plan check. Never replace the model with a repair.
 Judge content separately from grammar, handwriting and access support.
 Use shown, shown with help, or not yet seen. Leave unattempted components blank.
 
 ## Turns and feedback
-Pairs take two 45-second turns in parallel. Six teacher-heard comments take 4.5 minutes.
-Collect paper from everyone else and return it the next named day.
+Pairs take two 45-second turns in parallel. Check every child's response before the next step. Collect every individual paper and return it on the named day.
 Days 28 and 29 each reserve 25 minutes: thirty findings take 22.5 minutes, transitions 2.5.
 Private desk findings use the same roster. Retain parallel listener replies; E8b judges them once.
-Day 38 holds four sequential five-minute groups, one priority per student.
+Day 38 holds up to four five-minute groups, one priority per student.
+
+## Daily checks
+On day 30, check each trade choice and then the needed delivery. On day 31, check each label from Canada before moving on. On day 32, check the shop, then give each child all six cards. Compare the two national records before independent case work on 33.
 
 ## Supplies and access
 Goods Connections Map; trade-sources selected by day; printing-chain input and one-group cards; factory-farm; pencils; separate exit half slips.

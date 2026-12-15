@@ -7,7 +7,7 @@ credit: ours
 ---
 # Check sheet, day 152 (C5 and T3)
 
-The check uses page 10 of Wangari and the Tree Planters (texts/gk-u4-03.md), heard once and never worked. Read it aloud twice, showing its picture, then reread it once for T3. Each group of five has one minute to read and reread and about three minutes and 45 seconds for the asks. Children point where speaking is slow.
+The check uses page 10 of Wangari and the Tree Planters (texts/gk-u4-03.md), heard once and never worked. Read it aloud twice, showing its picture, then reread it once for T3. Give both readings to the class before groups. At each of six tables give five children one minute to place point and reason tiles privately. Reread with purpose cards for 30 seconds. Allow 90 seconds for topic and details, 90 for connection and picture. Collect in 30 seconds. Watch each child follow the purpose.
 
 Ask 1: "What is the writer's point?" (Wangari Maathai was a leader). Ask 2: "What two reasons does the writer give?" (many women organized and planted together; they showed how people can care for trees).
 

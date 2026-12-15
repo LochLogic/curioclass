@@ -7,4 +7,14 @@ credit: ours
 ---
 # Blank topic chart (day 52)
 
-A sheet with one wide box at the top labeled **Topic** and four narrow boxes beneath labeled **Focus 1**, **Focus 2**, **Focus 3** and **Focus 4**, each joined to the topic by an arrow. Nothing is written on it. Pairs fill the topic and the four focuses from the subheadings of the article in a few words. The wall chart and the worked example from day 46 are covered, and the teacher gives no answers.
+Topic __________________________
+
+Focus 1 __________________________
+
+Focus 2 __________________________
+
+Focus 3 __________________________
+
+Focus 4 __________________________
+
+Point to a line for each focus before you compare.

@@ -15,6 +15,8 @@ Each card puts a wrong idea beside a right one so the class can see the differen
 
 **Right:** the capital is where the government meets; the caption says which city.
 
+**Teaching sheet.** Show a small dot labeled Hill and a large dot labeled Bay. Read "The state government meets in Hill." Give each child a star.
+
 **Repair:** two city dots on a new state card, one bigger, with a caption saying where the government meets; place the star by the caption. Then retry on another new state.
 
 ## L: the capital is a building
@@ -51,7 +53,7 @@ Each card puts a wrong idea beside a right one so the class can see the differen
 
 ## M: the Lenape are gone
 
-**Pip:** says, "The Lenape are all gone."
+**Pip:** asks, "Are the Lenape gone?" Answer immediately from the nations’ accounts.
 
 **Right:** Lenape nations live today and tell their own histories.
 

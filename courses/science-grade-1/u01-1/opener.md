@@ -17,7 +17,7 @@ Allow 35, 30, 33 and 34 minutes respectively. Days 1 to 6 form one investigation
 
 Read the full prompts from the card guides. Prepare large sketches for the display using the descriptions. Keep the choices in the order given. Point across them and count aloud. Everyone chooses privately and shows that many fingers at chest height on your signal. Read across six rows of five, noting exceptions before changing cards. For limited movement offer a personal copy to touch or an eye gaze choice. Allow 30 times ten seconds after class for the record sheet, including day 1 drawings. Return the tickets the next day. The six voices heard in practice are for talk only.
 
- Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun. the moon log and the stick are enough. Children may pass in public talk. Each gives their own response.
+ Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun; the moon log and the stick are enough. Children may pass in public talk. Each gives their own response.
 
 ## The ideas, at an adult's level
 

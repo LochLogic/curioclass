@@ -7,22 +7,46 @@ credit: ours
 ---
 # Exit cards, days 21 to 23
 
-Each card is marked by every child, then the spoken asks are heard from the day's six. Every card prints "invented for practice" in small letters. Plain black line drawing on white. Credit line: Drawing by Curio Class.
+Keep each new card covered until its exit. Give everyone a clean copy of the picture with its printed labels and credit. Read one prompt at a time. Use the picture for the main mark and the slip for a reason when indicated. Never answer twice. Scan each simultaneous signal before the next prompt. Keep individual numbered dots on the pictures for marking. Passes stay unseen.
+
+Print "invented for practice" and Drawing by Curio Class on each card.
 
 ## Day 21 exit card: three sentences
 
 **Picture:** A strip with three sentences each beside a blank box. Sentence one: Friday the air was clear and warm. Sentence two: Summers here are usually dry, year after year. Sentence three: This morning fog sat over the river.
 
-**Mark:** Write W beside each weather sentence and C beside each climate sentence. **Spoken:** "How do you know the second sentence is climate?"
+**Card.** Write W for weather and C for climate beside each sentence.
+
+**Show.** Show what tells you the second sentence is climate.
+
+Place a dot on the time words after finishing all three boxes.
 
 ## Day 22 exit card: Birch Ridge
 
 **Picture:** A mountain with two towns. High Birch near the top and Low Birch in the valley, each with its name printed and a worker in it. No weather words, no thermometers, no numbers.
 
-**Mark:** Circle the town where a worker needs the warmer coat. **Spoken:** "Why does the worker in that town need the warmer coat?" "Can a desert be cold?" "Is every place beside the sea rainy?" "Is it often warm or cold on low land near the equator?"
+**Card.** Circle the town where a worker needs the warmer coat.
+
+**Slip.** Use a word or sketch to show why the worker needs it there.
+
+**Show.** Can a desert be cold?
+
+**Show.** Is every place beside the sea rainy?
+
+**Show.** Is low land near the equator often warm or cold?
+
+Show one finger for yes, two for no. For the last question use one for warm, two for cold.
 
 ## Day 23 exit cards: Dune Flat and Salt Plain
 
 **Picture:** Two cards. Dune Flat, a sand flat with scattered low shrubs and a nearly empty rain gauge. Salt Plain, a white flat with scattered grasses and a nearly empty rain gauge. Three words in a row under both cards: region, country, continent.
 
-**Mark:** Circle the word for an area that shares something like this. **Spoken:** "Does the card tell us every person's job there?" "What do the two cards share?" "On Dune Flat, say one thing a farmer might do because little rain falls there."
+**Card.** Circle the word for an area that shares something like this.
+
+**Show.** Do the cards tell us every person's job there?
+
+**Show.** Show what Dune Flat and Salt Plain share.
+
+**Slip.** Show one thing a farmer might do because Dune Flat gets little rain.
+
+One finger means yes, two mean no. Point to a shared clue on both cards. Draw or write the farmer's action on the slip.

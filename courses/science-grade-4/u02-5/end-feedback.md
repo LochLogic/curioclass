@@ -20,8 +20,14 @@ Assigned letter moves, at most three: __________________________________
 
 Missing live observation or personal performance: __________________________________
 
-My second-color revision: __________________________________
+New observation and date, if assigned: ____________________
 
-My evidence for that change: __________________________________
+Mark the first evidence location. Use one row for each assigned move.
+
+| Move | Evidence location | Revised claim |
+|---|---|---|
+| | | |
+| | | |
+| | | |
 
 Keep the original observations unchanged.

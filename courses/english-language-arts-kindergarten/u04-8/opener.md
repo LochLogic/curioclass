@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Days 152 to 157 close the unit. On day 152 each group hears an unseen card that makes a point and gives two reasons, and the class rereads the true account of Wangari Maathai. Days 153 and 154 hear each child describe the finished card, show what the drawing adds and speak so the group can hear (S1). On day 155 the class records its card versions in turns on the teacher-held recorder, each child choosing a wording and a place in the order. Day 156 reads each child's written feedback and scores the plan sheet and the recording as made (P1). Day 157 answers what the closing checks showed, with a fresh retry, and returns to letters, rhyme and syllables. Foundations finish long e and r-controlled sounds heard only (cycle 25) and the mapped words she, her and like.
+Days 152 to 157 close the unit. On day 152 each group hears the final page of the account for a point and two reasons, and the class rereads the true account of Wangari Maathai. Days 153 and 154 hear each child describe the finished card, show what the drawing adds and speak so the group can hear (S1). On day 155 the class records its card versions in turns on the teacher-held recorder, each child choosing a wording and a place in the order. Day 156 reads each child's written feedback and scores the plan sheet and the recording as made (P1). Day 157 answers what the closing checks showed, with a fresh retry, and returns to letters, rhyme and syllables. Foundations finish long e and r-controlled sounds heard only (cycle 25) and the mapped words she, her and like.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit (days 155 and 157) or the observation windows (days 152 to 154 and 156). The foundations block holds sounds, letters, the reader, the response to the cycle check and the rotation. A child outside the six heard is "not yet heard", never "missed". A child may pass at any time. Children do not read the cards; the teacher reads every card aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 
@@ -35,7 +37,7 @@ Wrong examples are said by a puppet or as "someone might say", never by a child.
 
 ## Supplies
 
-The true account, the reasons text and the planting text in print, the finished cards, the unseen card and picture strips for day 152, the observation sheet, the audio plan sheet, the teacher-held recorder (light, day 155), the exit cards, the model cards for day 157, cards e, letter tiles, counters, whiteboards and the unit record sheet.
+The true account, the reasons text and the planting text in print, the finished cards, the last page and picture strips for day 152, the observation sheet, the audio plan sheet, the teacher-held recorder (light, day 155), the exit cards, the model cards for day 157, cards e, letter tiles, counters, whiteboards and the unit record sheet.
 
 ## A room with nothing
 

@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Never hand to children.
 
+Collect a paper response from every child. Allow 15 minutes after class for 30 sets at 30 seconds each. Return a cue on day 66. Route missing evidence to the day 68 claims group.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 65

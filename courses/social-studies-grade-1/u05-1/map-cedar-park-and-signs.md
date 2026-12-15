@@ -13,7 +13,7 @@ Say aloud first: "Cedar Park is made up." Print "invented for practice" on the m
 
 **Picture:** a park drawn from above. Its direction indicator is a large arrow labeled N pointing to the right edge of the page. A boxed key: a diamond is a swing set, a blue oval is a pond, a rectangle is a bench, a triangle is a slide, a thick short line is the gate. On the map, working in page terms: the pond at the center; the swing set to the left of the pond; the bench to the right of the pond; the slide above the pond; the gate below the pond.
 
-For pairs: copy the map on paper with tokens; put a token on the place east of the pond (the gate) and say the direction of the swing set from the bench.
+Give each child the map and four direction cards. During Partners, use tokens to describe the swing set, bench and slide from the pond.
 
 ## Four wall signs
 
@@ -21,8 +21,8 @@ Four large paper signs, one letter each in big print: N, S, E, W. Set with a com
 
 ## The school grounds map indicator
 
-The day 45 school map with a direction indicator added. Turn the map on a table; the indicator turns with it, and a finger traced along its arrow always points to the N sign.
+The day 45 school map with a direction indicator added. Turn the map on a table; the indicator turns with it, so turn the paper back until the arrow points to the N sign.
 
 ## Address cards (retrieval, unmarked)
 
-Four nested cards on a ribbon, an invented school address, with a label under each: the street card "18 Birch Street", the town card "Milltown", the state card "Colorado", the country card "United States". They are read aloud, and children point to the street, then the town, the state, the country. No child's address is asked or drawn.
+Four loose cards, cut from each sheet, an invented school address, with names only: the street card "18 Birch Street", the town card "Milltown", the state card "Colorado", the country card "United States". They are read aloud, and each child lifts the requested part. No child's address is asked or drawn.

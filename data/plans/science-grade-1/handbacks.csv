@@ -13,25 +13,25 @@ from_day,to_day,what,where,minutes,error,note
 7,8,s01-E2,Compare records,0,B,the same repair as the day six B group
 7,8,s01-E2,Compare records,2,C,compare the daytime moon pictures
 7,8,s01-E3,Compare records,2,D,"say not seen, but still there, with the day and night cards"
-10,11,s02-X10b,Return and repair,3,A,trace the water arrow into the root on the chart and say roots take in water
-11,12,s02-X11c,Return and repair,3,B,lay the shoot strip in date order and walk a finger along it
-12,13,s02-X12b,Return and repair,3,B,the same strip walk
-13,14,s02-X13a s02-X13b,Return and repair,3,C,"point along the chain card: eyes see, legs carry"
-14,15,s02-X14b,Return and repair,3,C,the chain card again
-15,16,s02-X15a,Return and repair,3,D,the seed card beside the paper ball with its glued picture: its shape does the job
-15,16,s02-X15b,Return and repair,0,D,the same repair as above
-16,17,s02-X16b,Return and repair,3,D,the root picture on the wall beside the foot that touches the table
-17,18,s02-X17a,Return and repair,3,D,the colored pattern beside the outward supports
-17,18,s02-X17b,Return and repair,0,D,the same repair as above
-18,19,s02-X18b,Return and repair,3,D,the stuck-on picture beside wider supports
+10,11,s02-X10b,Warm-up,3,A,trace the water arrow into the root on the chart and say roots take in water
+11,12,s02-X11c,Warm-up,3,B,lay the shoot strip in date order and walk a finger along it
+12,13,s02-X12b,Warm-up,3,B,the same strip walk
+13,14,s02-X13a s02-X13b,Warm-up,3,C,"Trace the click, ears and legs. Eyes can sense too."
+14,15,s02-X14b,Warm-up,3,C,Trace eyes sensing the shadow and the tail moving the fish.
+15,16,s02-X15a,Warm-up,3,D,the seed card beside the paper ball with its glued picture: its shape does the job
+15,16,s02-X15b,Warm-up,0,D,the same repair as above
+16,17,s02-X16b s02-X16c,Warm-up,3,D,the root picture on the wall beside the foot that touches the table
+17,18,s02-X17a,Warm-up,3,D,the colored pattern beside the outward supports
+17,18,s02-X17b,Warm-up,0,D,the same repair as above
+18,19,s02-X18a s02-X18b,Warm-up,3,D,the stuck-on picture beside wider supports
 19,21,s02-X19a,Return and repair,4,D,"point to the working shape and say its job; shared with the A, B and C groups"
 19,21,s02-X19b,Return and repair,0,D,the same repair as above
 20,21,s02-E20a,Return and repair,0,A,written picture-cue feedback; day 21 response group traces the water arrow
 20,21,s02-E20a,Return and repair,0,B,written picture-cue feedback; day 21 response group lays the sequence in date order
 20,21,s02-E20a,Return and repair,0,C,written picture-cue feedback; day 21 response group points along the chain card
 20,21,s02-E20b,Return and repair,0,D,written picture-cue feedback; day 21 response group points to the working shape
-23,24,s03-X23a s03-X23b,Return and repair,5,A,lay the wrong and right sentences beside the day 23 dog packet; each child marks one same and one not-the-same on the packet
-24,25,s03-X24a s03-X24b,Return and repair,5,B,two cats with different patches side by side; children point to the features that stay the same
+23,24,s03-X23a s03-X23b,warm-up,5,A,lay the wrong and right sentences beside the day 23 dog packet; each child marks one same and one not-the-same on the packet
+24,25,s03-X24a s03-X24b,warm-up,5,B,two cats with different patches side by side; children point to the features that stay the same
 25,27,s03-X25a s03-X25b,Return and repair,3,B,"the B group finds shared features in two different-looking ones, with the teacher"
 25,27,s03-X25b,Return and repair,3,C,the C group traces the labeled seed path on the day 22 maple card with a finger
 26,27,s03-E26a s03-E26b s03-E26c s03-E26d s03-E26e s03-E26f s03-E26g s03-E26h s03-E26i s03-E26j s03-E26k s03-E26l,feedback,10,,each child hears the picture comment written on the day 26 record and revises it; a child who can point to the mark and say the observation shows it
@@ -136,3 +136,5 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c2-S67b,Return and repair,1,W,report card and full-day strip; point to which one shows sunrise and sunset
 4,5,s01-P4-2,Warm-up,0,,Return the moon logs with the timed path for the opening trace.
 1,2,s01-X1b,Warm-up,0,,Return all flagpole drawings with the first accounts.
+22,23,s03-X22a s03-X22b,own,2,,Revisit shared features and aligned bases with those needing a retry after the maple Warm-up.
+23,24,s03-X23a s03-X23b,own,2,B,Point to a matching feature despite different markings. Retry independently.

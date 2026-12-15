@@ -230,8 +230,8 @@ s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
 s03-X43,I think they should adapt because I like walking.,,,K,"a liking, not the card"
-s03-X43b,Change is circled.,,,A,adapting taken for changing the land
-s03-X43c,Change is circled.,,,A,the overlap left out
+s03-X43b,Change is signaled.,,,A,adapting taken for changing the land
+s03-X43c,Change is signaled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
 s03-X45,The rainbow is circled.,,,B,a view taken for a reason
 s03-X45b,It is a wall.,,,P,names the thing and not what it did
@@ -879,3 +879,6 @@ s01-P11-2,They are the same size on Earth.,,,G,trusts drawn size
 s01-P12-3,All shapes and sizes must stay the same.,,,G,treats the flat view as unchanged
 s01-P13-2,North America goes inside the country.,,,H,reverses country and continent
 s01-P14-2,I put the shelf first to look nice.,,,I,places a feature by preference
+s02-P26-3,Because I like the sea.,,,I,a preference without evidence
+s02-P27-6,Because it is nice.,,,I,a preference without a sourced reason
+s03-P45-7,I show work for the road change.,,,x,the move does not match the selected part
