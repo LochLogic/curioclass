@@ -22,17 +22,22 @@ A way the school cannot allow is said kindly and set aside; the course picks no 
 **Picture:** Pip the puppet holding a card.
 **Pip says:** "Clap three times when the water rises." Beside it: "The Advice Card says ___ and its page is named: that is how we know." The made-up rule has no card and no page.
 
-## Message cards for day 34 pairs (match each to a line on Advice Card B)
+## Day 34 messages (match each to a line on Advice Card B)
 
-1. Charge your phone before the storm.
-2. Put photo albums up high.
-3. Get a kit ready.
-A fourth message, "Put the lawn chairs inside", has no line on Advice Card A or B: pairs say "no line says this".
+Pip put these messages beside Card B. Fix them on your own.
+
+| Line | Messages |
+|---|---|
+| 1 | Charge your phone before the storm. Put the lawn chairs inside. |
+| 2 | Get a kit ready. |
+| 3 | Put photo albums up high. |
+
+Move any message without a match off the card.
 
 ## Day 35 check
 
-For each option card pairs read the lines of Advice Cards A and B and say "a line says this" or "no line says this". An option no line supports is reworded to what a line says or set aside; nothing is invented.
+Check every option against A and B before the vote. Mark your own page.
 
-## Key (teacher)
+## Day 35 small group
 
-Message 1: line 1 of B. Message 2: line 2 of B. Message 3: line 3 of B. Message 4: no line.
+Pip put "Make an emergency kit" on line 2 of B and "Put papers upstairs" on line 3. Move both messages.

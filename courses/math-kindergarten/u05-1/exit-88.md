@@ -6,7 +6,7 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read aloud. Invented for practice. Each design has seven spaces. The triangles and squares above are choices. Read every label and card before asking the printed question. Give this half slip once.
+teacher_note: Read aloud. Invented for practice. Each design has seven spaces. The triangles and squares above are choices. Read every label and card before asking the printed question. Give this half slip once to all thirty. Each marks alone or directs marks. Record the six private samples separately.
 ---
 # Shape designs · 88 · Invented for practice.
 

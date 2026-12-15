@@ -6,7 +6,7 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read aloud. Invented for practice. The tower has ten pieces altogether. Some are covered. Read every label and card before asking the printed question. Give this half slip once.
+teacher_note: Read aloud. Invented for practice. The tower has ten pieces altogether. Some are covered. Read every label and card before asking the printed question. Give this half slip once to all thirty. Each marks alone or directs marks. Record the six private samples separately.
 ---
 # Covered tower · 101 · Invented for practice.
 

@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-53-55.md); never hand to children.
 
+Collect a paper response from every child. Allow 15 minutes after class for 30 sets at 30 seconds each. Use both responses on each slip. Check payment and saving separately on day 53.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 53
@@ -25,7 +27,7 @@ Teacher only. Keep apart from the exit cards (cards-exits-53-55.md); never hand 
 - **E54** asks: Market Card, invented. Which leaves more money after costs, stew or pears?
   - Answer: The pears: $7 less $3 leaves $4. The stew leaves $12 less $9, which is $3.
   - Wrong: The stew, because it sells for $12. (error M, the highest sale price taken to give the best result)
-- **E54b** asks: Market Card. She wants to keep the most money after costs from one sale. Write which one she would sell, and the reason.
+- **E54b** asks: Market Card. Explain which sale best meets her goal.
   - Answer: The pears, because they leave $4 after costs and the stew leaves $3; hoping for profit, she picks what leaves more.
   - Wrong: $12. (error F, sales taken as profit; costs left out)
 
