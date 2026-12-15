@@ -11,12 +11,16 @@ Never used in teaching (rule 4): the day 37 teaching case is a different old pho
 
 ## Day 37: the held-back photograph
 
-A large print of a federal photograph, kept out of sight until the exit. Record: Dorothea Lange, *Children get into school bus on a fall morning, Dead Ox Flat, Malheur County, Oregon*, October 1939. Library of Congress, Prints and Photographs Division, Farm Security Administration / Office of War Information Collection (reproduction number fsa.8b35057). Read aloud only the maker, the place, and the month and year. Mark: "Point to a clue that shows how the children got to school." Spoken, rotating group: "What can this photograph help us learn about how children got to school long ago?" and "How do we know this photograph is old?" The photograph shows particular children on one day; do not describe anyone by how they look, and say "the record does not say" about why it was taken.
+A large print of a federal photograph, kept out of sight until the exit. Record: Dorothea Lange, *Children get into school bus on a fall morning, Dead Ox Flat, Malheur County, Oregon*, October 1939. Library of Congress, Prints and Photographs Division, Farm Security Administration / Office of War Information Collection (reproduction number fsa.8b35057). Read aloud only the maker, the place, and the month and year. Keep the title with the teacher. Supply a private copy and two distinct pointers per child. After all first clues are fixed, offer familiar picture symbols for these children or everyone, with walking, riding a bus and riding a bicycle. Read symbols neutrally. Keep a date strip and gray swatch available for the second pointer. Do not describe people by appearance.
+
+On the photograph, point to a clue that shows how the children got to school. Leave a pointer there. What can this photograph help us learn about how children got to school long ago? Show who and how with picture cards next to your clue. How do we know this photograph is old? Place a second pointer on your evidence.
 
 ## Day 38: the stove pair
 
-A fresh pair of drawings, printed "invented for practice, examples and not every kitchen". Left: a cook at a wood stove with a log beside it, a pot of food on top. Right: a cook at a stove today with a pot of food on top. Plain line drawings, thick outlines, no brand. Mark: "Circle what changed." Then "Put a token on what stayed the same." Spoken, rotating group: "How do you know it stayed the same?"
+Prepare two plain drawings without brands. Label them "invented for practice". Show a cook and a pot of food in each, a wood stove with logs in one and an electric stove with a coil in the other. Give each child both pictures, a ring, a token and two paper strips. Reveal one prompt at a time.
 
-## Key (teacher)
+Invented for practice. In these two kitchens, put a ring around what changed. Invented for practice: the same pair of drawings. Mark: put a token on what stayed the same. How do you know it stayed the same? Link the matching evidence across the two pictures.
 
-Day 37: the clue is the bus with the children getting into it; the photograph helps us learn how these children got to school then, and does not show how every child went; we know it is old because the record gives October 1939, not because it is gray. Day 38: the stove, and what it burns, changed; the pot of food and the cook stayed; a person still cooks food to eat. Both are examples, not evidence of every kitchen.
+## Collection
+
+Every child answers all three prompts independently. Secure each placement with a paper tab or tape before continuing. Collect named sets and use key-exits-37-38.md separately.
