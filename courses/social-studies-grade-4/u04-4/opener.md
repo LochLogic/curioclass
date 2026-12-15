@@ -18,7 +18,7 @@ Review grade 3 equal-year intervals, homeland and colony. A century is a 100-yea
 
 ## Before class
 
-Print teacher-key.md separately from child pieces. Every teaching day prints exit: half. Keep held exit masters covered until their day. Keep the assessment packet sealed until day 78. No readiness check is planned; retrieval supplies the opening evidence. Print the family note on day 60.
+Print teacher-key.md separately from child pieces. Give each child a complete half-sheet exit on teaching days. Keep held exit masters covered until their day. Keep the assessment packet sealed until day 78. No readiness check is planned; retrieval supplies the opening evidence. 
 
 Pieces in this section:
 
@@ -41,13 +41,24 @@ Use u04-1/source-log.md, question-board.md, voyage-map.md and record.md througho
 
 ## Errors, repair and evidence
 
-Use the unit error register and this section's teacher key. Return all judged papers with one written priority. More than a third missing means whole-class repair; otherwise meet a group. Five Return and repair minutes and the first five work minutes share one priority and a fresh brief retry. Do not rehearse tomorrow's held stimulus. E77 content feedback waits until day 79; day 78 offers neutral access only. On day 79, Feedback holds five minutes and Response groups twenty. Four five-minute adult meetings hear at most two 45-second asks each. Everyone else receives a written move and submits a fresh paper attempt.
+Return papers with one written priority. In Warm-up scan each child's retrieval. Teach one gap together if more than a third missed it. During the first five minutes of On your own meet the small group selected from returned work. Others start alone. Check a fresh retry within those ten repair minutes. Keep the next exit unseen.
+
+## Together
+
+Everyone shows each answer before working alone. Scan each marked page. On scale and fluency days use boards or sheets held up. Pause for the clue below, then check the revised responses.
+
+- Day 71. P71-1. Scan every outer-route order. For reversals, locate the departure in the card and have children reorder.
+- Day 72. P72-1. Scan each departure order. If reversed, follow “left” and “then” on the card and recheck.
+- Day 73. P73-1/2. Check all sheets after each distance. For a full length used for half, align zero, fold and recheck.
+- Day 74. Recall one duration bar. Read the supplied historical rows separately. Scan every P74-2 region. If rows cross, track the place label with a ruler and recheck.
+
+On day 73, use six minutes to teach and four to check the two distances together. On day 74 compare both printed rows by start, end and place.
 
 One scale throughout: shown, shown with help, not yet seen. Unobserved stays blank. Preserve separate component evidence, without points or averages. Dictation and neutral reading are access supports; record content prompts separately.
 
 ## Talk and safety
 
-Children may pass during public talk. In a five-minute board part, hear six 45-second turns, totaling four and a half minutes. Groups A to E rotate on days 60 to 64, 65 to 69, and 70 to 74. Written evidence reaches every child daily; no later individual oral assessment is promised. Fifteen parallel pairs need 90 seconds for one 45-second turn each. Day 76 sharing and day 79 reflection use those parallel turns.
+Children may pass during public talk. Days 60 to 75 use three waves of five pairs. Allow 45 seconds per child, 90 seconds per wave. Hear one pair in each wave, rotating groups A through E. Use the last 30 seconds for the board. Days 76, 77 and 79 use fifteen simultaneous pairs for 90 seconds. Talk never replaces any child’s paper response.
 
 Say that all invented people, towns and records are made up. Never invent Native identities or testimony. No reenactment, sacred designs, graphic imagery or personal-disclosure questions. Read the source cards neutrally. No source is claimed to represent every Native community. Families and students age 18 or older receive the choices in family.md; school rules also apply.
 
