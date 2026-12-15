@@ -8,7 +8,7 @@ credit: ours
 
 # Three-place cards (day 106)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Teacher reads three cards aloud: a place near the equator, a place near a pole, and a middle place. Pairs say the wet, dry, warm and cold pattern of each.
+Use the supplied weather records. Teacher reads three cards aloud: a place near the equator, a place near a pole, and a middle place. Show your own row for each place.
 
 ## Near the equator: Manaus
 
