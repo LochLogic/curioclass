@@ -18,7 +18,7 @@ Said aloud to be invented. Four pictures for the teacher to show one at a time; 
 
 ## What the children do
 
-After picture four the teacher asks: "What did the mint take in?" Children say or point: water. Then the teacher puts a water-drop mark on picture three and says: "A plant takes in water." This picture is not used again in any exit or end item.
+Each child signals at the watering picture. Scan hands and replay the action if needed. After picture four the teacher asks: "What did the mint take in?" Children say or point: water. Then the teacher puts a water-drop mark on picture three and says: "A plant takes in water." This picture is not used again in any exit or end item.
 
 ## The teacher's page
 
