@@ -13,7 +13,17 @@ Days 79 to 83 open the unit's question: how do a bird's body parts help it survi
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the work and a five-minute exit. The foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+Use the day 78 record for the first reading group. Keep the day 83 word cards covered until the sample.
+
+- **Day 79.** After the hook, use six minutes for the article topic and two details, title and author. Give two more to reorder the paragraph cards and point to the source label and question in the unit 2 notebook. Model a sparrow topic card above thick and strong and cracks seeds. Read the duck cards. Each child marks the topic above its details. If mud is on top, move it under the duck's beak and rebuild the stack.
+- **Day 80.** Reread the seed sentence. Each child marks an eye for the brown color and an ear for cracking seeds. Sort the four picture and word pointers one at a time. Reject the claim that brown is in the words. If color gets an ear, cover the picture and reread the sentence before sorting again.
+- **Day 81.** Trace the mud route together. Each child marks the contents entry and matching heading on a copy. Follow them to the dipping sentence. Contrast the cover and the Bird Wings title with the route to a beak fact. If marks stop at the cover, fold it back and trace from the entry to the page number again.
+- **Day 82.** Compare a single feather with the whole topic. Each child marks the topic and sorts the quick turns and hovering details below it. Reread the matching sentences and check each placement. If the feather leads, cover that line and use the other actions to recover what all the lines describe.
+- **Day 83.** Reread Down for Warmth. Follow down from its meaning to the cutaway. Each child marks the glossary line for trap and follows the label for wing feathers. Show where down lies close to the body. If the marks land on a heading, return to the list of meanings at the back and trace again.
 
 ## The ideas, at an adult's level
 
