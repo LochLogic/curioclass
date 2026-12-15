@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.4
 version: draft, not yet taught
 credit: ours
+teacher_note: use five minutes for bird cards and five for mammal cards on 109. Check every job match before changing labels. U6-egg supplies chicken facts; U6-goat supplies the womb/milk-gland background. Symbols are separated schematic organs, not species-specific anatomical positions. Do not show the assessment sea otter or its growing-pup record.
 ---
 
 # Two separate reproduction models
@@ -26,8 +27,3 @@ Milk glands provide nourishment after birth.
 These are different structures with different jobs.
 
 Card labels: ovary / egg / shell / contents / uterus / milk glands
-
-Teacher: use five minutes for bird cards and five for mammal cards on 109.
-U6-egg supplies chicken facts; U6-goat supplies the womb/milk-gland background.
-Symbols are separated schematic organs, not species-specific anatomical positions.
-Do not show the assessment sea otter or its growing-pup record.

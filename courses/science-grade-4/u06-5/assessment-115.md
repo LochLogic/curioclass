@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.5
 version: draft, not yet taught
 credit: ours
+teacher_note: cover each flap with folded paper before handing out. Launch three minutes; independent comparison five; collection three. No feedback or repair today.
 ---
 
 # Day 115: two model cases
@@ -55,6 +56,3 @@ ________________________________________________________________
 
 ________________________________________________________________
 </details>
-
-Teacher printing: cover each flap with folded paper before handing out.
-Launch three minutes; independent comparison five; collection three. No feedback or repair today.

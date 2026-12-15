@@ -7,7 +7,7 @@ credit: ours
 ---
 # Robin page (day 57)
 
-A two-caption page, read aloud by the teacher, one copy for each group of five and one large. Plain black line drawings on white, thick lines, no shading, no brand names. Say first: "We made this page for our class." Children mark what the young does and what the adult does on their chart box.
+A two-caption page, read aloud by the teacher, one copy for each group of five and one large. Plain black line drawings on white, thick lines, no shading, no brand names. Say first: "We made this page for our class." Model the young box. Each child marks both actions on the chart. Use the captions again with the frame on day 58 and the photograph on day 59.
 
 ## Caption 1
 
