@@ -8,7 +8,7 @@ credit: All ours.
 
 # Teacher answer keys
 
-Teacher only. Keep covered until all responses are collected.
+Teacher only. Collect a separate paper from every child before using these keys. Use stated errors to plan the next Warm-up and small group.
 
 ## s02-X32
 
@@ -43,4 +43,3 @@ Formative record: shown, shown with help, not yet seen. A blank stays blank. Ini
 **s02-X33**
 
 - Only the owl changes; mice and sedges cannot (K): The stated claim conflicts with the record or the taught matter/energy distinction.
-

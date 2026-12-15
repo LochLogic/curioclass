@@ -18,9 +18,11 @@ Print the section's shared sheets, current exits-23-26.md when present, teacher-
 
 ## Running the section
 
-Day 23 begins with ten repair minutes, then five safety minutes, five setup, eleven predictions, ten cleanup/washing and four exit. Five simultaneous 30-second spoon turns per group take two-and-a-half minutes; adult closes jars. Two sinks hold fifteen 30-second waves, with movement time. Day 24 practice is oral/pointing to unchanged models, with individual circled source locators. It never drafts a revision before the fresh exit.
+Day 23 starts with one five-minute soil and mineral contrast. Check every internal arrow before assembly. Allow five minutes for assembly at six tables, then ten for removing protection and washing. Two sinks take fifteen 30-second waves. Keep hands and papers clean. Use eleven minutes for predictions including the light group, four for the independent exit and five for adult cleanup.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+Day 24 starts its explanation at the jar table. Trace routes on unchanged drawings and circle a locator alone. Day 25 checks the difference between a reading and a claim. Day 26 checks available inputs before children independently strengthen a single evidence link.
+
+On each teaching day, scan every child's retrieval and check every response together before releasing the class. Repeat a missed distinction with its source. Allow one five-minute repair in Warm-up. During On your own meet the group selected from the last exit. Give the same contrast on paper if more children need it. Public talk is optional. Record speakers separately. Give each child four minutes alone on the covered slip and collect all thirty before cleanup.
 
 ## Safety and alternatives
 
