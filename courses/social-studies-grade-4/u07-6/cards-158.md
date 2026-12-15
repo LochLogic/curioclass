@@ -10,4 +10,4 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Use the EBC and FL records. Check each supplied claim with its own source. Mark relevant details. Find a missing reason and a claim that goes beyond its record. Keep sources separate.
+Use the EBC and FL records. Show the first mark for A. Check each supplied claim with its own source. Mark relevant details. Find a missing reason and a claim that goes beyond its record. Keep sources separate.

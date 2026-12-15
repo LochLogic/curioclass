@@ -24,6 +24,14 @@ ________________________________________________
 
 ________________________________________________
 
+## Day 152: s07-X152b
+
+In this made-up flood case, explain one way residents could participate.
+
+________________________________________________
+
+________________________________________________
+
 ## Day 153: s07-X153
 
 Made-up school rule: A blocked music-room doorway delayed class entry. Students sent the school board a doorway survey. The board heard evidence and approved a clear-doorway rule. Later entry checks led the board to add a storage shelf. Complete the rule's problem, proposer, decision and later-revision chain.
@@ -39,14 +47,6 @@ Later revision: ________________________________________________
 ## Day 154: s07-X154
 
 Made-up island country: Cyclone flooding closed a coastal market. Council moved it uphill; stall funds remain short. Made-up United States: Flooding closed a market. Officials approved raised-ground reopening; only some stalls have funding. Compare a challenge and an opportunity.
-
-________________________________________________
-
-________________________________________________
-
-## Day 152: s07-X152b
-
-In this made-up flood case, explain one way residents could participate.
 
 ________________________________________________
 

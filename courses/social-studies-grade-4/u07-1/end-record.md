@@ -13,7 +13,7 @@ Teacher only. Use one scale for each separate component:
 1: accurate evidence, but a required connection is missing.
 0: absent or contradicted in observed work. Unobserved stays blank.
 Record each H, M, P and A component separately, plus each revised-product look-for.
-Retain the draft, feedback and revision before scoring P2-product.
+Keep the draft, private written feedback and revision together. Score P2-product after day 157. Carry that score to day 159 once.
 Score no first-encounter record and no agreement with a preferred cause.
 Never score spending, sending or receiving a reply.
 Keep untried gaps visible for the next teacher.

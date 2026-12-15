@@ -16,6 +16,6 @@ Source: Makah Tribe.
 
 ## FI-T
 
-Studied-West fallback: Seattle Filipino organizations provide services for young people and older adults.
+Studied-West fallback: A Seattle Filipino organization provides services for young people and older adults.
 
 Source: Filipino Cultural Heritage Society of Washington.
