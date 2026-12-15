@@ -36,26 +36,26 @@ from_day,to_day,what,where,minutes,error,note
 13,15,s01-K13,Read feedback,0,,Return evidence-tag feedback; retain tags.
 14,15,s01-A1 s01-A2,Read feedback,5,,"Return gap feedback on item 1 and both item 2 asks, including s01-A2b. No category before revision; station repair counted separately."
 15,16,s01-P15-1 s01-P15-distance s01-P15-2 s01-P15-3 s01-P15-4 s01-P15-push s01-P15-revise s01-A3 s01-A4,Cleanup,1,,"Use one minute of day 16 Cleanup paper pickup to return all day 15 station pages, the original revised assessment packet and its final categories. No extra check or repair."
-16,17,s02-X16,Return and repair,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-17,18,s02-X17,Response and repair,5,G,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-18,19,s02-X18,Return and repair,5,H,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-19,20,s02-X19,Return and repair,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-20,21,s02-X20,Return and repair,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-21,22,s02-X21,Return and repair,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-22,23,s02-X22,Return and repair,5,L,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-23,24,s02-X23,Return and repair,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-24,25,s02-X24,Return and repair,5,C,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-25,26,s02-X25,Return and repair,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-26,27,s02-X26,Return and repair,5,C,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-27,28,s02-X27,Return and repair,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-28,29,s02-X28,Return and repair,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-29,30,s02-X29,Return and repair,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-30,31,s02-X30,Return and repair,5,I,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-31,32,s02-X31,Return and repair,5,J,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-32,33,s02-X32,Return and repair,5,K,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-33,34,s02-X33,Return and repair,5,F,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-34,35,s02-X34,Return and repair,5,E,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
-29,30,individual design record,Return and repair,5,,Written feedback only; independent revision day 35.
+16,17,s02-X16,warm-up,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+17,18,s02-X17,warm-up,5,G,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+18,19,s02-X18,warm-up,5,H,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+19,20,s02-X19,warm-up,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+20,21,s02-X20,warm-up,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+21,22,s02-X21,warm-up,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+22,23,s02-X22,warm-up,5,L,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+23,24,s02-X23,warm-up,5,A,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+24,25,s02-X24,warm-up,5,C,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+25,26,s02-X25,warm-up,5,B,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+26,27,s02-X26,warm-up,5,C,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+27,28,s02-X27,warm-up,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+28,29,s02-X28,warm-up,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+29,30,s02-X29,warm-up,5,D,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+30,31,s02-X30,warm-up,5,I,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+31,32,s02-X31,warm-up,5,J,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+32,33,s02-X32,warm-up,5,K,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+33,34,s02-X33,warm-up,5,F,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+34,35,s02-X34,warm-up,5,E,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
+29,30,individual design record,own,5,,Written feedback only; independent revision day 35.
 30,35,individual design feedback and original record,Portfolio revision,15,,Revise in second color; retain originals for single portfolio score.
 35,36,s02-E2-portfolio,Portfolio evidence,5,,Locate already revised evidence; no build/interview. Score once after day 38.
 35,38,s02-X35,Read feedback,0,,Read alongside end feedback within five minutes; no day 36 repair.
@@ -63,86 +63,86 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s02-E3,Read feedback,3,,Return every paper with descriptive feedback. Paper supplies individual evidence for all children.
 36,39,unchanged child observation record,opening,0,,Informational handoff only; no promised repair or portfolio rescore.
 38,40,source-gap note,opening,0,,"Informational handoff only, no promised additional lesson."
-16,17,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-17,18,observation or design or source-note sheet,Response and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-18,19,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-19,20,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-20,21,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-21,22,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-22,23,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-23,24,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-24,25,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-25,26,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-26,27,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-27,28,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-28,29,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-29,30,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-30,31,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-31,32,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-32,33,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-33,34,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-34,35,observation or design or source-note sheet,Return and repair,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
-15,18,s02-R1,Response and repair,5,H,First five readiness minutes after the five-minute E17 repair.
-15,18,s02-R1,Light and warming comparisons,5,H,Completes ten readiness minutes before other comparisons; keep within twenty-minute block.
-16,17,s02-P16-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-17,18,s02-P17-1,Response and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-18,19,s02-P18-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-18,19,s02-P18-2,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-19,20,s02-P19-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-20,21,s02-P20-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-21,22,s02-P21-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-22,23,s02-P22-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-23,24,s02-P23-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-24,25,s02-P24-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-25,26,s02-P25-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-26,27,s02-P26-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-27,28,s02-P27-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-28,29,s02-P28-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-29,30,s02-P29-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-30,31,s02-P30-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-31,32,s02-P31-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-32,33,s02-P32-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-33,34,s02-P33-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
-34,35,s02-P34-1,Return and repair,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+16,17,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+17,18,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+18,19,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+19,20,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+20,21,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+21,22,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+22,23,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+23,24,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+24,25,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+25,26,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+26,27,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+27,28,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+28,29,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+29,30,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+30,31,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+31,32,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+32,33,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+33,34,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+34,35,observation or design or source-note sheet,warm-up,0,,"Written note returned with ticket, no additional repair minutes. Retain originals."
+15,18,s02-R1,own,5,H,First five minutes of the readiness group on matched exposures and the sunlight arrow.
+15,18,s02-R1,On your own,5,H,Next five minutes of the same readiness group on the record and a fresh surface explanation.
+16,17,s02-P16-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+17,18,s02-P17-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+18,19,s02-P18-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+18,19,s02-P18-2,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+19,20,s02-P19-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+20,21,s02-P20-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+21,22,s02-P21-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+22,23,s02-P22-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+23,24,s02-P23-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+24,25,s02-P24-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+25,26,s02-P25-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+26,27,s02-P26-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+27,28,s02-P27-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+28,29,s02-P28-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+29,30,s02-P29-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+30,31,s02-P30-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+31,32,s02-P31-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+32,33,s02-P32-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+33,34,s02-P33-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
+34,35,s02-P34-1,warm-up,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
 35,38,s02-P35-1,Read feedback,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
 35,38,s02-P35-2,Read feedback,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
 38,39,s02-P38-1 s02-E38-record,opening,0,,Return personal sheet with a written note in the named block; no extra repair minutes. Day 38 revised paper is returned as an informational next-opening handoff.
 36,38,s02-E2-portfolio,Read feedback,0,,Locate preserved portfolio evidence; final scoring once after day 38.
-16,17,s02-P16-connect,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-16,17,s02-P16-model,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-16,17,s02-P16-question,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-17,18,s02-P17-repair,Response and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-17,18,s02-P17-path,Response and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-18,19,s02-P18-repair,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-18,19,s02-P18-sun,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-19,20,s02-P19-repair,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-19,20,s02-P19-model,Return and repair,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
-19,20,s02-P19-retry,Return and repair,0,,"When used, return the optional sunlight retry record with day 19 papers and descriptive feedback; no additional repair minutes. Preserve missing live evidence."
-20,21,s02-P20-repair,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-20,21,s02-P20-retry,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-21,22,s02-P21-repair,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-21,22,s02-P21-retry,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-22,23,s02-P22-repair,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-22,23,s02-P22-retry,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-22,23,s02-K22-1,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-23,24,s02-P23-repair,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-23,24,s02-P23-retry,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-23,24,s02-P23-model,Return and repair,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
-25,26,s02-P25-repair,Return and repair,0,,Return with ticket and descriptive feedback; no additional repair minutes.
-25,26,s02-P25-observe,Return and repair,0,,Return with ticket and descriptive feedback; no additional repair minutes.
-26,27,s02-P26-repair,Return and repair,0,,Return with the packet; no extra repair minutes.
-27,28,s02-P27-repair,Return and repair,0,,Return with ticket; no additional repair minutes.
-27,28,s02-K27-1,Return and repair,0,,Return with ticket; no additional repair minutes.
-28,29,s02-P28-repair,Return and repair,0,,Return with ticket; no extra repair minutes.
-29,30,s02-P29-repair,Return and repair,0,,Return with ticket; no additional repair minutes.
-24,25,s02-P24-repair,Return and repair,0,,Return with ticket and packet feedback; no additional repair minutes.
-24,25,s02-P24-budget,Return and repair,0,,Return with ticket and packet feedback; no additional repair minutes.
-24,25,s02-K24-2,Return and repair,0,,Return with ticket and packet feedback; no additional repair minutes.
-30,31,s02-P30-retrieval,Return and repair,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
-30,31,s02-K30-1,Return and repair,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
-31,32,s02-K31-1,Return and repair,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
-32,33,s02-K32-1,Return and repair,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
-33,34,s02-K33-1,Return and repair,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
+16,17,s02-P16-connect,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+16,17,s02-P16-model,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+16,17,s02-P16-question,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+17,18,s02-P17-repair,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+17,18,s02-P17-path,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+18,19,s02-P18-repair,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+18,19,s02-P18-sun,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+19,20,s02-P19-repair,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+19,20,s02-P19-model,warm-up,0,,Return this personal practice with descriptive feedback alongside the daily ticket; no additional repair minutes.
+19,20,s02-P19-retry,warm-up,0,,"When used, return the optional sunlight retry record with day 19 papers and descriptive feedback; no additional repair minutes. Preserve missing live evidence."
+20,21,s02-P20-repair,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+20,21,s02-P20-retry,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+21,22,s02-P21-repair,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+21,22,s02-P21-retry,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+22,23,s02-P22-repair,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+22,23,s02-P22-retry,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+22,23,s02-K22-1,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+23,24,s02-P23-repair,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+23,24,s02-P23-retry,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+23,24,s02-P23-model,warm-up,0,,"Return with ticket and descriptive feedback, no extra repair minutes. Optional retry only when used."
+25,26,s02-P25-repair,warm-up,0,,Return with ticket and descriptive feedback; no additional repair minutes.
+25,26,s02-P25-observe,warm-up,0,,Return with ticket and descriptive feedback; no additional repair minutes.
+26,27,s02-P26-repair,warm-up,0,,Return with the packet; no extra repair minutes.
+27,28,s02-P27-repair,warm-up,0,,Return with ticket; no additional repair minutes.
+27,28,s02-K27-1,warm-up,0,,Return with ticket; no additional repair minutes.
+28,29,s02-P28-repair,warm-up,0,,Return with ticket; no extra repair minutes.
+29,30,s02-P29-repair,warm-up,0,,Return with ticket; no additional repair minutes.
+24,25,s02-P24-repair,warm-up,0,,Return with ticket and packet feedback; no additional repair minutes.
+24,25,s02-P24-budget,warm-up,0,,Return with ticket and packet feedback; no additional repair minutes.
+24,25,s02-K24-2,warm-up,0,,Return with ticket and packet feedback; no additional repair minutes.
+30,31,s02-P30-retrieval,warm-up,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
+30,31,s02-K30-1,warm-up,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
+31,32,s02-K31-1,warm-up,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
+32,33,s02-K32-1,warm-up,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
+33,34,s02-K33-1,warm-up,0,,Return with descriptive feedback on the same practice sheet; no extra repair minutes.
 39,41,C-E39-speed,Return feedback,2,,Two minutes for the entire day 39 packet; other component rows share these minutes. Repair/revision occur in their separate named blocks.
 39,41,C-E39-question,Return feedback,0,,"Written component feedback in five-minute opening; shared twelve-minute repair and eighteen-minute revision, no extra minutes per item."
 39,41,C-E39-predict,Return feedback,0,,"Written component feedback in five-minute opening; shared twelve-minute repair and eighteen-minute revision, no extra minutes per item."
@@ -165,25 +165,25 @@ from_day,to_day,what,where,minutes,error,note
 42,44,s03-X42,warm-up,0,A,"Return tentative models with E43; its A repair in the warm-up supplies five shared minutes, no added slot."
 42,43,s03-P42-observe; s03-P42-question,warm-up,0,,Return written notes with day 41 sound readiness in the warm-up. Keep the question board open.
 43,44,s03-X43,warm-up,5,A,Return everyone. Error A takes the five-minute warm-up move; tentative E42 joins A without added minutes. Error B is the next row.
-44,45,s03-X44,Return,10,B,Return all papers. Five A minutes and five B minutes occupy day 45 Return and repair.
-45,46,s03-X45,Return and repair,5,A,Return all day 45 exits. Spend five minutes on local-motion evidence from the familiar coil.
-46,47,s03-X46,Return,10,B,Return all papers. Five A minutes and five B minutes occupy day 47 Return and repair; portfolio revision has its own ten-minute part.
-47,48,s03-X47,Return and repair,5,A,Return all day 47 exits. Spend five minutes retrieving local-motion evidence before research.
-48,49,s03-X48,Return,5,E,"Return all. Ten-minute A/B slots split five each. Day 50 repairs commonest E/F, others get written prompts. E48 D has five separate Criteria minutes. E53 C/D share five. E54 returns with feedback then parallel repairs."
-49,50,s03-X49,Return,5,F,Five Return and repair minutes address the commonest E or F gap. Other children get written component prompts during Fresh proposals and peer response.
-50,51,s03-X50a s03-X50b,Return,5,E,"Return all. Ten-minute A/B slots split five each. Day 50 repairs commonest E/F, others get written prompts. E48 D has five separate Criteria minutes. E53 C/D share five. E54 returns with feedback then parallel repairs."
-51,52,s03-X51,Return,5,C,"Return all. Ten-minute A/B slots split five each. Day 50 repairs commonest E/F, others get written prompts. E48 D has five separate Criteria minutes. E53 C/D share five. E54 returns with feedback then parallel repairs."
-52,53,s03-X52,Return,5,D,"Return all. Ten-minute A/B slots split five each. Day 50 repairs commonest E/F, others get written prompts. E48 D has five separate Criteria minutes. E53 C/D share five. E54 returns with feedback then parallel repairs."
-53,54,s03-X53,Return,5,C,One five-minute complete-table move addresses C/D together within day 54 Return and repair. Separate portfolio F repair takes the other five minutes.
+44,45,s03-X44,own,5,B,Error B takes five minutes in the small group on height and spacing during On your own.
+45,46,s03-X45,warm-up,5,A,Return all day 45 exits. Spend five minutes on local-motion evidence from the familiar coil.
+46,47,s03-X46,own,5,B,Error B takes five minutes in the small group on height and spacing during On your own.
+47,48,s03-X47,warm-up,5,A,Return all day 47 exits. Spend five minutes retrieving local-motion evidence before research.
+48,49,s03-X48,warm-up,5,E,Review the shared three-cell key for E. The D group meets during On your own.
+49,50,s03-X49,warm-up,5,F,Repair the commonest E or F gap. Give written prompts for other gaps during proposals.
+50,51,s03-X50a s03-X50b,warm-up,5,E,Return the square exit and the separate boundary diagnostic. Review shared order and boundaries for E.
+51,52,s03-X51,warm-up,5,C,Review correct reception before duration for C.
+52,53,s03-X52,warm-up,5,D,Use both logs to limit the claim for D.
+53,54,s03-X53,warm-up,5,C,One complete-table move addresses C and D together. The F group meets during On your own.
 54,56,s03-X54a s03-X54b,Read,0,E,"Return supported X54a pond evidence and independent X54b exit with day 55 feedback in Read feedback. Repair within existing parallel packets, with no added minutes."
-48,49,s03-X48,Criteria,5,D,"Five-minute D move before criteria agreement, separate from E48 E Return slot."
-46,47,s03-T46-model,Portfolio,10,,"Written component feedback; second-color revision, originals preserved; no points until day 55."
-48,51,s03-P48-source s03-P48-research,Return,2,,Source revisions share five minutes with proposals; E50 takes other five.
-50,51,s03-P50-proposals s03-P50-encode s03-P50-decode s03-P50-assemble,Return,3,,Source/proposal revision total five minutes; preserve unresolved individual gaps.
-53,54,s03-P53-compare,Return,5,F,Separate five-minute failure/change move; E53 C/D takes other five.
-53,54,s03-T53-alternatives s03-T53-comparison s03-T53-trials s03-T53-improvement s03-T53-encode s03-T53-decode s03-T53-voice,Portfolio,10,,"Written components then private revision, originals retained; first score day 55."
-51,52,s03-P51-log,Changed,0,,Return annotated quiet logs alongside new records; no added repair.
-52,53,s03-P52-log,Personal,0,,Annotated both-condition logs support individual notes within ten minutes.
+48,49,s03-X48,own,5,D,Five criteria minutes for the small group on claims about untested conditions before personal proposals.
+46,47,s03-T46-model,own,10,,"Written component feedback; second-color revision, originals preserved; no points until day 55."
+48,51,s03-P48-source s03-P48-research,guided revision,2,,"Return written feedback. Two source minutes and three proposal, strip and key minutes before quiet trials."
+50,51,s03-P50-proposals s03-P50-encode s03-P50-decode s03-P50-assemble,guided revision,3,,"Return written feedback. Two source minutes and three proposal, strip and key minutes before quiet trials."
+53,54,s03-P53-compare,own,5,F,Five minutes for the failure and change link before ten private revision minutes.
+53,54,s03-T53-alternatives s03-T53-comparison s03-T53-trials s03-T53-improvement,dock revision,5,,"First private revision block for alternatives, comparison, trials and improvement."
+51,52,s03-P51-log,warm-up,0,,Return annotated logs for the comparison. No added repair time.
+52,53,s03-P52-log,warm-up,0,,Return annotated logs for the comparison. No added repair time.
 46,55,s03-T46-model,assessment,4,,"Identify all earlier originals and revisions in the same four-minute assessment evidence selection part; first scoring after class. Other rows share these minutes, not extra rounds. No new scored response."
 48,55,s03-P48-source,assessment,0,,"Identify all earlier originals and revisions in the same four-minute assessment evidence selection part; first scoring after class. Other rows share these minutes, not extra rounds. No new scored response."
 50,55,s03-P50-proposals,assessment,0,,"Identify all earlier originals and revisions in the same four-minute assessment evidence selection part; first scoring after class. Other rows share these minutes, not extra rounds. No new scored response."
@@ -194,21 +194,21 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s03-D55-wave s03-D55-codes s03-D55-picture,Targeted,0,,"Unscored diagnostics route into existing repair time, no added minutes."
 56,59,s03-R56,response,10,,Day 59 response holds five carrying-gap and five design-evidence minutes. Preserve uncorrected readiness until then; do not consume day 57 hook time.
 43,44,s03-P43-table,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
-44,45,s03-P44-labels,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
-45,46,s03-P45-motion,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
-46,47,s03-P46-features,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
-47,48,s03-P47-evidence,Return and repair,0,,Return every evidence sentence with a written note when the exits come back; the same five minutes cover both.
-49,50,s03-P49-criteria; s03-P49-tap-rule; s03-P49-proposals,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
+44,45,s03-P44-labels,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
+45,46,s03-P45-motion,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
+46,47,s03-P46-features,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
+47,48,s03-P47-evidence,warm-up,0,,Return every evidence sentence with a written note when the exits come back; the same five minutes cover both.
+49,50,s03-P49-criteria; s03-P49-tap-rule; s03-P49-proposals,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 54,55,s03-P54-anchor s03-P54-sort,Collection,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 56,57,s03-P56-revision s03-P56-reflect s03-P56-A s03-P56-B s03-P56-C s03-P56-D s03-P56-E s03-P56-F,opening,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
-48,49,s03-P48-encode; s03-P48-decode; s03-P48-voice,Return,0,,Return written component notes to every child. No added repair; shared-rule E repair already occupies five minutes.
+48,49,s03-P48-encode; s03-P48-decode; s03-P48-voice,warm-up,0,,Return written component notes to every child. No added repair; shared-rule E repair already occupies five minutes.
 43,44,s03-P43-source; s03-P43-receiver; s03-P43-signal,warm-up,0,,Written component notes only; no additional repair minutes.
-44,45,s03-P44-travel,Return and repair,0,,Written component notes only; no additional repair minutes.
-45,46,s03-P45-energy,Return and repair,0,,Written component notes only; no additional repair minutes.
-48,49,s03-P48-return; s03-P48-design,Return,0,,Written component notes returned to everyone; no additional repair slot.
-51,52,s03-P51-return,Return,0,,Written component feedback to everyone; no additional repair minutes.
-52,53,s03-P52-return,Return,0,,Written component feedback to everyone; no additional repair minutes.
-53,54,s03-P53-return,Return,0,,Written component feedback to everyone; no additional repair minutes.
+44,45,s03-P44-travel,warm-up,0,,Written component notes only; no additional repair minutes.
+45,46,s03-P45-energy,warm-up,0,,Written component notes only; no additional repair minutes.
+48,49,s03-P48-return; s03-P48-design,warm-up,0,,Written component notes returned to everyone; no additional repair slot.
+51,52,s03-P51-return,warm-up,0,,Written component feedback to everyone; no additional repair minutes.
+52,53,s03-P52-return,warm-up,0,,Written component feedback to everyone; no additional repair minutes.
+53,54,s03-P53-return,warm-up,0,,Written component feedback to everyone; no additional repair minutes.
 54,55,s03-P54-return,Collection,0,,Written component feedback to everyone; no additional repair minutes.
 58,59,s04-X58,response,0,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 61,62,s04-X61,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
@@ -389,19 +389,19 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-Pr5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
 5,6,s01-Pm5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
 9,10,s01-X9,Warm-up,0,,Return every tally with descriptive feedback. Route A and D from listening work only.
-20,21,s02-X20-wire,Return and repair,0,B,Return the individual performance note with the existing five-minute paper repair. Day 20 one-set route: ten named children each day through day 22; return each later turn note on day 22 or 23. No kit leaves performance not yet seen.
-25,26,s02-X25-build,Return and repair,0,B,Return each individual build observation with the paper ticket in the existing five-minute Return and repair. Record assistance and hardware gaps explicitly; no additional repair minutes.
-28,29,s02-X28-retest,Return and repair,0,D,Return each individual refinement and retest observation with the paper ticket in the existing five-minute Return and repair. Preserve missing performance and assistance; no additional repair minutes.
-21,22,s02-X20-wire later one-set turn,Return and repair,0,,Return the dated individual observation note for the ten children reached today; others retain their named day through day 22. Missing hardware remains not yet seen.
-22,23,s02-X20-wire later one-set turn,Return and repair,0,,Return the dated individual observation note for the ten children reached today; others retain their named day through day 22. Missing hardware remains not yet seen.
+20,21,s02-X20-wire,warm-up,0,B,Return the individual performance note with the existing five-minute paper repair. Day 20 one-set route: ten named children each day through day 22; return each later turn note on day 22 or 23. No kit leaves performance not yet seen.
+25,26,s02-X25-build,warm-up,0,B,Return each individual build observation with the paper ticket in the existing five-minute warm-up. Record assistance and hardware gaps explicitly; no additional repair minutes.
+28,29,s02-X28-retest,warm-up,0,D,Return each individual refinement and retest observation with the paper ticket in the existing five-minute warm-up. Preserve missing performance and assistance; no additional repair minutes.
+21,22,s02-X20-wire later one-set turn,warm-up,0,,Return the dated individual observation note for the ten children reached today; others retain their named day through day 22. Missing hardware remains not yet seen.
+22,23,s02-X20-wire later one-set turn,warm-up,0,,Return the dated individual observation note for the ten children reached today; others retain their named day through day 22. Missing hardware remains not yet seen.
 36,38,s02-E2b,Read feedback,0,,Returned with item 2a and the existing two-minute day 36 feedback allocation; one six-point generator task in two numbered asks.
-24,25,s02-K24-1,Return and repair,0,,Return the criterion-and-limit response with the existing E24 repair and written practice feedback; no additional repair minutes.
+24,25,s02-K24-1,warm-up,0,,Return the criterion-and-limit response with the existing E24 repair and written practice feedback; no additional repair minutes.
 38,39,s02-P38-A s02-P38-B s02-P38-L s02-P38-C s02-P38-D s02-P38-E s02-P38-F s02-P38-I s02-P38-J s02-P38-K s02-P38-G s02-P38-H,opening,0,,"Return assigned repair answers in the Side 1 table of the s02-P38-1 revision packet, already returned in day 39 Launch. Prompt strips stay in folders. Written feedback shares the existing final marking allowance; no extra repair, score or interview."
-34,35,s02-X34-graph,Return and repair,0,,"Return graph feedback with the existing E34 ticket; use the same five-minute return slot, without another repair round."
-16,17,s02-P16-report,Return and repair,0,,Return on the question strip with written feedback alongside the ticket; no extra repair round.
+34,35,s02-X34-graph,warm-up,0,,"Return graph feedback with the existing E34 ticket; use the same five-minute return slot, without another repair round."
+16,17,s02-P16-report,warm-up,0,,Return on the question strip with written feedback alongside the ticket; no extra repair round.
 39,41,C-E39-generator,Return feedback,0,,"Included in the two-minute day 39 packet return; independent generator ask, no extra return time."
 41,42,C-P41-origin,warm-up,0,,Return with revisions and written notes in the same first minute.
-48,49,s03-P48-fallback,Return,0,,"Only if fallback R was used: written component note, separate from actual receiver records; no additional repair minutes."
+48,49,s03-P48-fallback,warm-up,0,,"Only if fallback R was used: written component note, separate from actual receiver records; no additional repair minutes."
 92,93,s05-E1-table; s05-E1-account; s05-E1-exception; s05-E1-limit,Read,0,,Private return in five-minute Read feedback; then Targeted repair 10 and Revision 15. Retain first score.
 92,93,s05-E2; s05-E2-compare; s05-E2-recommend; s05-E2-coverage; s05-E2-improve; s05-E2-risk,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
 76,78,C-R76-model,Water-location response,0,,"Inside the same ten minutes as C-R76-water: five minutes building raised land, lower water and a connected stream. Gap kept separate."
@@ -422,3 +422,6 @@ from_day,to_day,what,where,minutes,error,note
 113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
 43,44,s03-X43 B,own,5,B,Error B on E43: the five-minute height/spacing move in the small group during On your own.
 13,15,s01-X13 and day 14 assessment gaps,On your own: station labels,12,,"Four independent parallel tasks at three minutes each, including feedback. With the previews, twenty minutes total."
+44,45,s03-X44,warm-up,5,A,Return all papers. Trace local motion and the passing pattern for error A.
+46,47,s03-X46,warm-up,5,A,Return all papers. Trace local motion and the passing pattern for error A.
+53,54,s03-T53-encode s03-T53-decode s03-T53-voice,message revision,5,,"Second private revision block for encoding, decoding and voice. Preserve originals for day 55."

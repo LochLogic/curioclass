@@ -12,7 +12,7 @@ Teacher only. Child: __________________  Dates: __________________
 
 One scale: shown; shown with help; not yet seen. Blank means unobserved.
 
-Shown means independently supported evidence. Shown with help means partial evidence or content prompting. Not yet seen means an observed response is absent or contradictory. Record access supports separately from content help. Never total the labels.
+Shown means independently supported evidence. Shown with help means work completed with a content prompt. Not yet seen means incomplete, absent or contradictory evidence. Record access supports separately from content help. Never total the labels.
 
 | Item/component | Label | Access or content help | Next move/day |
 |---|---|---|---|
@@ -24,17 +24,21 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-X63-1, 1: Marks navigation warning and repair appeal, or equivalent visible details. | _____ | _____ | _____ |
 | s04-X64-1, 1: Separates material presence from later-recorded encounter accounts. | _____ | _____ | _____ |
 | s04-X64-2, 1: Names a location or participant limit without claiming a meeting was impossible. | _____ | _____ | _____ |
+| s04-P65-8, Exit box. Compass direction and triangular sail contribution. | _____ | _____ | _____ |
 | s04-X65-1, 1: Links the treasury or cargo clue to gaining wealth. | _____ | _____ | _____ |
+| s04-P66-6, Exit box. Multiple causes of population losses. | _____ | _____ | _____ |
 | s04-X66-1, 1: Draws the two parts in order: Guanahani to Cuba, then Cuba to the island that holds Haiti today. | _____ | _____ | _____ |
 | s04-X66-2, 1: Links the relocation order to separation from home or community, or loss of control over where they go; does not add feelings or a fulfilled return. | _____ | _____ | _____ |
 | s04-X67-1, 1: Names the added detail accurately; an addition is not independent confirmation. | _____ | _____ | _____ |
 | s04-X67-2, 1: Uses the shared three-boat detail and the stated copying; wording alone is not proof of copying. | _____ | _____ | _____ |
+| s04-P68-2, practice. Record cattle direction separately from wheat. | _____ | _____ | _____ |
 | s04-X68-1, 1: Links maize to an added food crop, without an equal-benefit claim. | _____ | _____ | _____ |
 | s04-X68-2, 1: Links smallpox to severe illness or Native losses, without a single-cause claim. | _____ | _____ | _____ |
 | s04-X69-1, 1: Draws the two parts in order: Tlaxcala to Cholula, then Cholula to Tenochtitlan. | _____ | _____ | _____ |
 | s04-X69-2, 1: Uses both the named opposition and other leaders' support to show different positions. | _____ | _____ | _____ |
 | s04-X70-1, 1: Links a present artistic activity to the Taíno card. | _____ | _____ | _____ |
 | s04-X70-2, 1: Links writing Nahuatl books to Eduardo de la Cruz's card. | _____ | _____ | _____ |
+| s04-P71-6, supported practice. St. Lawrence Iroquoian communities. | _____ | _____ | _____ |
 | s04-X71-1, 1: Follows the river upstream from Stadacona, through Lake Saint-Pierre, to Hochelaga. | _____ | _____ | _____ |
 | s04-X71-2, 1: Uses the rapids beyond Hochelaga to limit the westward claim. | _____ | _____ | _____ |
 | s04-X72-1, 1: Draws the leg from Hawikuh to Tiguex; accept east or north-east, as the inset shows Tiguex east and a little north. | _____ | _____ | _____ |
@@ -75,13 +79,15 @@ Shown means independently supported evidence. Shown with help means partial evid
 | s04-R79-3, 1: Reads halfway between 1500 and 1510. | _____ | _____ | _____ |
 | s04-R79-4, 1: Selects relevant use evidence and explains its link. | _____ | _____ | _____ |
 
-For E3a, record each route separately. For E4a, separate historical placements and equal spacing. On day 79 record the fresh attempt beside its earlier criterion, without erasing the first attempt. Return R79 paper with a written move in Reflection that same day.
+For E3a, record each route separately. For E4a, separate historical placements and equal spacing. On day 79 record the fresh attempt beside its earlier criterion, without erasing the first attempt. Return six R79 papers with written moves during Reflection. Return the other 24 after class on day 79.
 
-Talk groups A to E each contain six children. Hear A/B/C/D/E on days 60/61/62/63/64, then repeat on 65 to 69 and 70 to 74. Day 75 hears A; other children submit written evidence. Children may pass and use paper or dictation. Practice talk is not an additional judged spoken item.
+Use a fresh line per day for the small group. Record the Warm-up priority, the clue to revisit after Together and the independent retry. The six rotating partner voices on days 60 to 75 are optional talk only. Collect every child’s independent exit.
+
+Day ____  Priority __________  Clue __________  Retry __________
 
 ## Day 79 group-work record
 
-Use the same scale and return each assigned card in Reflection.
+Return practice cards for Reflection. Collect them again and give written feedback after class that day.
 
 | Assigned item | Label | Access or content help | Next move |
 |---|---|---|---|

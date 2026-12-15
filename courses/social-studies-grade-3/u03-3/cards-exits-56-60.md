@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 56 to 60
 
-Print "invented for practice" in small letters at the bottom of each card. Each answer is written, drawn or spoken.
+Give each child only the day’s new case at the exit. Read it once. Each child writes, draws or dictates on an individual slip. Collect every slip. Print "invented for practice" in small letters at the bottom of each card.
 
 ## Day 56: Gardener Card
 
@@ -15,6 +15,8 @@ A gardener has one hour before she goes home. Weeding her beds takes one hour. R
 
 Ask 1: Gardener Card, invented. Name one benefit of weeding.
 Ask 2: Gardener Card. If she weeds, which other job does she give up?
+
+Collect the last response in the exit box on the student page.
 
 ## Day 57: Reading Corner Card
 
@@ -37,11 +39,13 @@ Sedge Credit Union Card, invented. Sedge Credit Union lets the neighbors who joi
 Ask 1: Sedge Credit Union Card, invented. Who owns Sedge Credit Union?
 Ask 2: Tern Insurance Card. What does Tern do with the money people pay?
 
+Collect the last response in the exit box on the student page.
+
 ## Day 60: Oak and Fir cards
 
 Bank Oak pays $1 a year on $100. Bank Fir pays $3. Which pays more?
 Same $100, same year. How much more does the better bank pay?
 
-Exit box, extra: What is interest?
+Collect the interest response in the exit box on the student page.
 
 The teacher key is in key-exits-56-60.md, a separate piece. Do not give it to children.

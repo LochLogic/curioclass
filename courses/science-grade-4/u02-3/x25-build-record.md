@@ -10,7 +10,7 @@ credit: ours
 
 TEACHER ONLY. Use shown, shown with help, not yet seen.
 
-Keep failed equipment, assistance and missed turns explicit. One observed action per named child; no team inference.
+Keep failed equipment, assistance and missed turns explicit. Watch the last 30 seconds of each staggered turn, thirty checks in fifteen minutes. Note the contact decision and complete connection. Never infer a performance from a team result.
 
 | Child | Date and turn | Category | Actual action and output | Assistance or gap | Feedback day |
 |---|---|---|---|---|---|

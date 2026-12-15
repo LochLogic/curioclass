@@ -10,11 +10,15 @@ credit: ours
 
 ## What the section does
 
-Five days, 27 to 31. A paper-doll hat goes soggy, and the class asks why some materials suit some jobs. Children feel, bend, press and shine a light through new samples, watch water in two conditions, and run equal tests of water travel and rain hats in whole centimeters. On day 31 they graph the hat results together on squared paper and choose a hat from what the tests showed. Every day ends with an exit, and the day 27 exit is practice only.
+Five days, 27 to 31. A paper-doll hat goes soggy, and the class asks why some materials suit some jobs. Children feel, bend, press and shine a light through new samples, watch water in two conditions, and run equal tests of water travel and rain hats in whole centimeters. On day 31 they graph the hat results together on squared paper and choose a hat from what the tests showed. Every child answers an exit ticket before any final cleanup.
 
 ## How the days run
 
-Days 28 to 31 open with five minutes of return and repair of the last exit, one error letter. Read every stem aloud, one ask at a time. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. You prepare the sealed cups, the damp hat and the strip trays; children never open a sealed cup.
+Day 27 starts with visible recall. Days 28 to 31 use five minutes of the Warm-up for one repair. Use scraps as boards. Check every sketch of wet places, dent signal, tipped cup prediction and ruler zero before letting children work. Repeat the model for misses. On day 31 check each bar before drawing another.
+
+Each child makes a record alone. Bring together children flagged by the previous exit, including a separate light sort on day 29. Keep one copy of the class data for the graph and pad comparison.
+
+Use the teacher card guide and separate key. Read every label and stem aloud. Children answer independently with movable pointers, plus their own paper graph on day 31. Collect every response. Keep the six voices for discussion only. Mark shown, shown with help or not yet seen. Day 27 is unscored and informs the next Warm-up.
 
 ## The ideas, at an adult's level
 

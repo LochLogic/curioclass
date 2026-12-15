@@ -9,7 +9,7 @@ credit: All ours.
 
 # Choose controls before revealing results
 
-Invented for practice. Fold results below until a control is chosen.
+Invented for practice. Cover the results. Show your choice and fixed feature before the reveal.
 
 Known setup: equal gray steel-wool portions, same cups and date.
 Treatment is damp. Choose a dry comparison with matching cup and portion.

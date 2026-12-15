@@ -5,7 +5,7 @@ unit: 5.1
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Teacher reads feedback aloud. Keep first marks visible. Teacher dates: initial ______ feedback ______ revision ______ judgment ______
+teacher_note: Read picture cues privately during the scheduled return. On day 103 revise independently. Keep first marks visible. Teacher dates: initial ______ feedback ______ revision ______ judgment ______
 ---
 # My changes
 

@@ -16,18 +16,14 @@ Every card prints "invented for practice". Plain black line drawing on white. Ea
 
 ## Three message cards (error K, day 35)
 
-1. A say-so: "A grown-up told me this rule."
-2. A liking: "It is a nice rule."
-3. A card-checked line: "Stay away from floodwater. Advice Card A, line 1."
+1. "A grown-up told me this rule."
+2. "It is a nice rule."
+3. "Stay away from floodwater. Advice Card A, line 1."
 The checked one is found, and the class says how they know.
 
 ## Three Action Record pictures (error E, day 36)
 
-**Picture 1:** Children raising hands to choose between two posters. We chose.
-**Picture 2:** Two children hanging a poster on a hall wall. We did.
-**Picture 3:** A child reading a note that came back in an envelope. People answered.
+**Picture 1:** Children raising hands to choose between two posters.
+**Picture 2:** Two children hanging a poster on a hall wall.
+**Picture 3:** A child reading a note that came back in an envelope.
 Sort into we chose, we did and people answered. Pip says: "We voted, so our message worked." The right idea is said beside it: we voted to choose, and we check later whether people read or heard it.
-
-## Key (teacher)
-
-Creek Road: shop, clinic, school; the people who use the road. Messages: the third. Pictures: 1 chose, 2 did, 3 answered.

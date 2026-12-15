@@ -13,7 +13,16 @@ Six days finish the unit. On day 69 each child hears a fresh text twice and writ
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60 for the topic and the foundations. Days 69 to 72 are check days, with an exit at the end of each. The foundations block is flexible groups of ten, by the latest evidence, and a reread of the cycle 12 reader. Every exit is one card you read aloud twice and one ask. Same-day fresh practice is progress evidence, not a second score.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 69.** W.2.3 narrative. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 70.** Revise the grammar card. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 71.** Revise the sentence card. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 72.** Revision retry. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 73.** Illustrate a verb. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 74.** Four short applications. Scan the meaning built with word cards. Check each final letter build.
 
 ## The ideas, at an adult's level
 

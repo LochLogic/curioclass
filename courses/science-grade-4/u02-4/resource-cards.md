@@ -8,7 +8,7 @@ credit: ours
 
 # Seven resource cards
 
-Cut apart. Add each source location to your notes.
+Match sunlight and oil to their sections. Then make your own notes for all seven.
 
 | Resource | Detail |
 |---|---|
@@ -22,7 +22,7 @@ Cut apart. Add each source location to your notes.
 
 Renewable means naturally replenished. Nonrenewable supplies are not replaced on human timescales. A turbine has blades turned by flowing water or air. It can turn a generator.
 
-Source: [Sources of energy](https://www.eia.gov/energyexplained/what-is-energy/sources-of-energy.php), resource lists. U.S. Energy Information Administration, public domain. Read 2026-11-25; reopened 2026-11-26.
+Source: [Sources of energy](https://www.eia.gov/energyexplained/what-is-energy/sources-of-energy.php), Renewable energy and Nonrenewable energy. U.S. Energy Information Administration, public domain. Read 2026-11-25; reopened 2026-11-26.
 
 Source: [Electricity and the environment](https://www.eia.gov/energyexplained/electricity/electricity-and-the-environment.php), Nuclear power plants. U.S. Energy Information Administration, public domain. Read 2026-11-25; reopened 2026-11-26.
 

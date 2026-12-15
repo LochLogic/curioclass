@@ -9,10 +9,11 @@ credit: ours
 
 Name ______________________
 
-The city and the farm both get ______ from near and ______ from far.
+Use your maps. Label their arrows first.
 
-The city has ______________.
+| Place | From near | From far | What I see |
+|---|---|---|---|
+| Plum Lane | ______ | ______ | ______ |
+| Wren Town | ______ | ______ | ______ |
 
-The farm has ______________.
-
-The suburb and the small town: draw a line from each arrow to what it brings.
+Check both maps with a partner.

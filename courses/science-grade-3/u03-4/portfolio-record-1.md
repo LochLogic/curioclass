@@ -8,7 +8,7 @@ credit: ours
 
 # Portfolio record 1 (days 53 and 54)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 Read aloud. Enlarge for those who need it. Do not give causes or arrows.
 
@@ -21,5 +21,7 @@ Two chicks of one kind ignore a blue card. Then the chicks get fed after the car
 A short-basil family and a tall-basil family. Under matched enough water, the parents and young keep the family's shorter or taller pattern. With less water, the young are lower than young given enough water, in both families.
 
 ## Your task
+
+Work alone. Keep your first work. On day 54 mark the evidence for each change.
 
 Write one explanation. Say what the water did, what the chicks learned, and what shaped the basil height.
