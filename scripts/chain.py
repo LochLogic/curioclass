@@ -924,8 +924,18 @@ def lock(base, head='HEAD'):
             for path, n, anc in touched:
                 stop = next((a for a in reversed(anc) if not green(a)), None)
                 if stop:
-                    bad.append((path, n, stop))
-        return bad, len(touched)
+                    bad.append((path, n, stop, anc))
+        if bad and head == 'HEAD':
+            # A layer above that this same change turns green with its own final read holds for the layers below it
+            # (Lemay, 2026-12-15: a new section cannot pass the plan check without its days' items, so section and
+            # days land together once both are read). The trust step checks who filed those final reads.
+            base_green = {a for *_, anc in bad for a in anc}
+            with at_root(t):
+                base_green = {a for a in base_green if green(a)}
+            reset()
+            filed = _filed_final(base, head)
+            bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
+        return [b[:3] for b in bad], len(touched)
     finally:
         _git('worktree', 'remove', '--force', t)
 
@@ -957,6 +967,13 @@ def _rows_at(rev):
                 v = next(csv.reader([ln]))
                 out.append(((rel, i), dict(zip(head, v + [''] * (len(head) - len(v))))))
     return out
+
+
+def _filed_final(base, head='HEAD'):
+    """The nodes a change gives a new passing final read (stamp rows at head that the base lacks)."""
+    was = {_row_key(r) for _, r in _rows_at(base)}
+    return {r['node'] for _, r in _rows_at(head)
+            if _row_key(r) not in was and stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
 
 
 def _row_key(r):
