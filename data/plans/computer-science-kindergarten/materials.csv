@@ -2,9 +2,9 @@ material,made_day,used_days,kept_in,per,note,scored
 mystery bag,1,1 2 5 6,table tray,room,"Clean blunt spoon, gripped pencil, magnifier. Draw substitutes.",no
 school tablet,1,1 3,table tray,pair,"Share three, demonstrate on one or substitute paper.",no
 paper tablet,1,1 2 3 6,table tray,student,Fold a strip for the button.,no
-crayons,1,1 2 3 4 5 6 12 13,table tray,student,"Scrap for marks, gestures or patterns.",no
-tape,1,1 2 3 4 6 7 12 14 15 16 17 18 19 20,table tray,room,Adults prepare props. Add short tabs for day 12 placements.,no
-folders,1,1 2 3 4 5 6 12 13,table tray,student,Shield answers. Seal sitting work separately.,no
+crayons,1,1 2 3 4 5 6 12 13 25 26,table tray,student,"Scrap for marks, gestures or patterns. On days 25 and 26 use the paper cutouts from u4 trays.",no
+tape,1,1 2 3 4 6 7 12 14 15 16 17 18 19 20 23,table tray,room,Adults prepare props. Add short tabs for day 12 placements. Day 23 adult tapes the floor chart flat.,no
+folders,1,1 2 3 4 5 6 12 13 24 25,table tray,student,Shield answers. Seal sitting work separately. Days 24 and 25 cover new views until each exit.,no
 envelopes,4,4 6,table tray,student,Collect precut sets.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,Keep private. Use a fresh copy for retries.,no
 tool and job cards,1,1 3 6,closed folder,student,courses\computer-science-kindergarten\u01-1\tools.md,no
@@ -75,14 +75,14 @@ side tracks,18,18,private unit folder,student,check18.md Hold for check only. Te
 long bridge,19,19,private unit folder,student,check19.md Hold for check only. Teacher only key-paths19.md.,no
 tower star,20,20,private unit folder,student,check20.md and copy.md folded shut. Hold for check only. Teacher only key-paths20.md.,no
 assessment packet,21,21 22,private unit folder,student,One set per child. Hold for check only. Keep the route prompt and strip together on check21.md. Include squares.md and wrong.md. Cut cues.md into three cards with each question beside its picture. Show one at a time. Save the set for unfinished turns. Teacher only key-paths.md.,no
-retry panels,22,22,private unit folder,student,"check22.md plus snapshots.md, pivots.md and hall.md. Hold for check only. Teacher only key-paths22.md.",no
+retry panels,22,22 23,private unit folder,student,"check22.md plus snapshots.md, pivots.md and hall.md. Hold for check only. Teacher only key-paths22.md. On day 23 return privately and reuse only the flagged hall cues with fresh action banks.",no
 u4 shapes,23,23,private unit folder,student,shapes.md. Cut apart. Use the first two headings.,no
 u4 places,23,23,private unit folder,student,"places.md. Copy once per flagged cue. Name walking area, seat and coat storage. Reuse the six actions from Hall signals below this row.",no
 u4 games,23,23 24 25,private unit folder,student,games.md. Cut extra pairs for replies and show cards. Name picture bingo and seated guessing. Use six loose dots per table plus spares.,no
 u4 strips,23,23 24 25 26,private unit folder,student,strips.md. Lay a heading at left. Join strips across tables with spare boxes trimmed off. Pair each reply with its mark in one space. Enlarge for cubes.,no
 u4 totals,23,23 25,private unit folder,class,totals.md. Adult keeps this copy. Place the agreed starter in the top box and enter each total beside its game. Copy the dots on strips for day 25.,no
 u4 bells,23,23,private unit folder,student,bells.md. Cover other work. Name bells above drums. Each dot stands for one instrument.,no
-u4 sky,24,24,private unit folder,student,sky.md. Cut headings from the top. Show the bottom row from left to right.,no
+u4 sky,24,24 25,private unit folder,student,sky.md. Cut headings from the top. Show the bottom row from left to right.,no
 u4 wind,24,24,private unit folder,student,wind.md. Use the top pair for headings and a separate model. Cut the lower views apart.,no
 u4 panels,24,24,private unit folder,student,panels.md. Use one panel per set. Add the loose headings and dots. Make wind copies with one space for a view beside each dot.,no
 u4 yard,24,24,private unit folder,student,yard.md. Name the puddles and the open and closed umbrellas on the schoolyard rack.,no
@@ -105,3 +105,4 @@ u4 shelf,27,27,private unit folder,student,shelf.md. Cover earlier work. Use the
 u4 bank,27,27,private unit folder,student,bank.md. Cut apart. Offer all nine cards.,no
 u4 cups,27,27,private unit folder,student,cups.md. Name actions in order.,no
 u4 parcel,27,27,private unit folder,student,parcel.md. Cut off the parcel. Name public on the left and private on the right.,no
+u4 record,23,23 24 25 26,private unit folder,room,"Teacher only. Use record.md for turns, hearings, exceptions and retries. Keep votes anonymous.",no

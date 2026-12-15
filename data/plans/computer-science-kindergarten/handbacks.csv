@@ -138,3 +138,5 @@ from_day,to_day,what,where,minutes,error,note
 27,28,s04-E1,repair,6,A,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
 27,28,s04-E3b,repair,0,E,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
 27,28,s04-E2g,repair,0,C,"After all interviews, share the six-minute repair. Match one mark to each card and retry."
+23,24,s04-P23-5,own,0,x,Return both parts of the hall follow-up privately with day 23 feedback. Leave ambiguous readings open.
+23,24,s04-P23-6,own,0,x,Return both parts of the hall follow-up privately with day 23 feedback. Leave ambiguous readings open.
