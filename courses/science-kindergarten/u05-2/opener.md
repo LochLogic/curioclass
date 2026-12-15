@@ -13,7 +13,23 @@ Six days, 49 to 54. Day 49 builds a group cover over a rock and a toy animal. Da
 
 ## How the days run
 
-Each day is 30 minutes. On days 49 to 51 the class works in groups of five, each with its own cover. On day 52 one front table sees one group of five at a time, four minutes each, while the other groups draw the familiar slide-and-shade picture alone. On day 53 all thirty build at once and the teacher visits each child. On day 54 each group in turn, three minutes each, touches its own patches. Five children mark at once; the teacher hears one reason from each child and gives each a picture sticker, read aloud once. No coaching and no reteaching during the observation. Day 54 ends with a short response: stickers read, a revision, and an unscored exit.
+Allow 30 minutes. Use yesterday's exit for one warm-up repair and the second repair with a small group during independent work. Read prompts aloud. Scan every child's recall and check the following before release.
+
+- Day 49. Check each finger tracing the light to a proposed roof. Trace again if it misses. Rotate five two-minute jobs, with one minute to steady the build. Everyone draws and predicts alone.
+- Day 50. Check every fair-test signal. Mime unmatched starts and ask again. Use six tables of five. Keep the original comparisons on fresh mats. Check the changed shadow today and warmth tomorrow.
+- Day 51. Teach from the data table. Retest in the afternoon. Check each signal against the warmer or cooler label before continuing. Children explain the two sites alone before partner talk.
+
+For all three exits and the unscored day 54 exit, use the invented cards only at the exit. All decide privately, then show each response on signal. Scan by seat, 30 children at one second each per prompt. Tick exceptions and finish the scale in planning. The cards and keys give each gesture. For day 49 prepare the seedling image on a reusable drawing board per child or in a clear sleeve with an erasable marker.
+
+## Observing all thirty children
+
+Day 52 opens with three minutes of repair and three to agree the explanation. Check everyone's light path and revisit the tree if needed. Hide each table's cards until its turn. Move between tables. Six groups of five take four minutes each. Allow 40 seconds for W1, 75 for W2, 90 for W3 and 35 for comments, revision and switching. Everyone outside the sitting draws alone. No extra exit.
+
+Day 53 takes four minutes to set up, six for choices and twenty for individual builds. Thirty visits at 24 seconds each take twelve minutes, including observation, questions, ticks and a short descriptive sticker. Allow three minutes of building before visits, three for final revisions and two to pack. Stagger washing during the last five minutes. Use the set-out record for each pair. Keep samples out of reach during the build. At exposure check starting warmth again. Keep control patches beyond all shadows. No extra exit.
+
+Day 54 continues that record. Use two minutes to set up and six three-minute sittings. Outside the sitting each child draws alone and washes after comparing. After all sittings use two minutes to read strips, check every child's matching point and agree the design cycle. Reserve one minute for private revision of D3, four for the two largest repair groups and three for the blanket exit. Keep original work, comments and revisions separate. No coaching in the sittings. Score in planning before the next meeting, D3 on the next school day. Earlier scores stay fixed.
+
+For short meetings, use the split across days 50, 52, 53 and 54. On day 50 use previously recorded comparisons and dry materials to leave the table ready for the first three warmth groups. Protect the remaining groups from seeing the cards. Keep all completed records closed.
 
 ## The ideas, at an adult's level
 
@@ -31,8 +47,8 @@ Each day is 30 minutes. On days 49 to 51 the class works in groups of five, each
 
 ## Safety
 
-Teacher checks every surface and every sample before a child touches it, with the back of a hand, briefly. Never look at the sun. Scissors are blunt and child-safe; the teacher makes the hard cuts the day before. Rocks stay low on a stable table. Water in shallow trays on a stable surface, spills wiped at once. Wash hands after soil and sand.
+Teacher checks every surface and every sample before a child touches it, with the back of a hand, briefly. Never look at the sun. Scissors are blunt and child-safe; the teacher makes the hard cuts the day before. Rocks stay low on a stable table. Water in shallow trays on a stable surface, spills wiped at once. Follow the course safety page. Wear fitted eye protection through tray clean-up. Where unavailable, use sealed samples or dated media. Still build and check coverage. Allow five minutes for soap washing at two sinks. On day 50 start during the last independent minute and finish during clean-up. On day 54 send children to wash after their own reasons. Keep sinks in sight.
 
 ## Supplies
 
-Cardboard, construction paper, masking tape, two blunt scissors per group, matched rocks, the large toy animal, shallow water trays, sixty sample containers (a target and an open match for each child), the cover choice cards, the unfamiliar dated cards, the response mats, the sun caption strips A to H, the set-out record, crayons. A room with nothing builds from reused cardboard and uses the published bus-stop cards, labeled as media.
+Cardboard, construction paper, masking tape, two blunt scissors per group, matched rocks, the large toy animal, shallow water trays, sixty sample containers (a target and an open match for each child), the cover choice cards, the unfamiliar dated cards, fresh sun mats for days 50 and 51, the response mats, the sun caption strips A to H, the set-out record, crayons. A room with nothing builds from reused cardboard and uses the published bus-stop cards, labeled as media.

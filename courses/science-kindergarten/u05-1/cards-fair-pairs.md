@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fair pair cards (day 45)
 
-Three large cards for the teacher to show in the Fair pairs part. Plain black line drawings on white, thick lines, no shading, no printed words except the labels "pair" and "look", no brand names. Children in the pictures are of many skin tones, hair and abilities. These pictures are a taught case; the exit cards on day 45 are different pictures.
+In Teach, draw and number three cards. Show only the pictures. Read the materials and times without the judgments. Every child points and signals a number. Check all hands before reading the explanations. Compare materials for a miss on card 2 and clocks for a miss on card 3. Have everyone signal again. Plain black line drawings on white, thick lines, no shading, labels "pair" and "look" only, no brand names. Children in the pictures are of many skin tones, hair and abilities. These pictures are a taught case; the exit cards on day 45 are different pictures.
 
 ## Card 1: a sandpit pair
 
