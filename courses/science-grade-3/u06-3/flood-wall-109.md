@@ -8,7 +8,7 @@ credit: ours
 
 # Flood wall evidence (day 109)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Read aloud once. Paper only. No flood demonstration.
+Invented for practice. Read aloud once. Paper only. No flood demonstration.
 
 ## The village
 
@@ -26,4 +26,4 @@ No wall, 0 tokens. Three trials. Houses wet: 8, 9 and 8.
 
 ## Your task
 
-Use the trial table. Mark the goal box and the limit box for each design. Write one claim with the merit frame. Draw the arrows: the flood, the wall, less water at the houses.
+Use the trial table. Mark the goal box and the limit box for each design. Show each mark. Then write your own claim and draw the arrows.

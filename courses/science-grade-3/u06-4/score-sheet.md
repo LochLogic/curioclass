@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-grade-3
 unit: 6.4
 version: draft
@@ -8,7 +9,7 @@ credit: ours
 
 # Score sheet, unit 6, 18 points
 
-Scored outside class, after day 115 and after day 116, from the fresh check-day work. A blank component is unscored. Tick the same six look-fors on each child's checklist, about 1 minute a child.
+Scored outside class, after day 115 and after day 116, from the fresh check-day work. A blank component is unscored. Tick the same six look-fors on each child's checklist, about 1 minute a child for each product. Hand back checklists on day 117. Put each recheck ticket inside the scored papers for day 120.
 
 Repair mark, not the score: beside each point, mark the revised earlier product (W, C or H) shown or not yet for the same component.
 
