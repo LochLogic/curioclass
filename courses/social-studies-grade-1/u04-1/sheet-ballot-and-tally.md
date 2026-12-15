@@ -9,13 +9,13 @@ credit: ours
 
 ## Ballot (cut apart; one for each child)
 
-Garden captain. Circle one picture. Fold it. Drop it in the box.
+Invented for practice. Circle one name or pass. Fold the slip and put it in the box.
 
-| Suri (a child holding a trowel) | Tomas (a child holding a watering can) |
+| Suri | Tomas |
 |---|---|
 | &nbsp;<br><br><br> | &nbsp;<br><br><br> |
 
-## Tally (the teacher marks it on a large sheet while two counters call the ballots)
+## Class tally
 
 | Suri | Tomas |
 |---|---|
@@ -23,4 +23,6 @@ Garden captain. Circle one picture. Fold it. Drop it in the box.
 
 Total under Suri: ______ Total under Tomas: ______
 
-The longer row of marks wins.
+Blanks ______   Round ______
+
+More votes wins. A tie means talk and one new vote. If tied again, take turns.

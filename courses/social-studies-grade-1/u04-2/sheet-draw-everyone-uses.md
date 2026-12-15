@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Draw one thing everyone in a town uses.
+Draw one thing the town provides for everyone.
 
 |  |
 |---|
