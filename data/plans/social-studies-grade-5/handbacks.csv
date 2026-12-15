@@ -231,3 +231,47 @@ from_day,to_day,what,where,minutes,error,note
 95,96,s06-Q6b,Feedback,0,,Private written cue. Share one priority slot across all papers.
 95,96,s06-Q7d,Feedback,0,,Private written cue. Share one priority slot across all papers.
 96,97,s06-X96,Warm-up,0,,Return in a closed folder at distribution. Keep the correction separate from the initial retry. No additional repair time.
+97,98,s07-X97,Return,10,,Private cue. Share one priority slot across all papers.
+97,98,s07-X97b,Return,0,,Private cue. Share one priority slot across all papers.
+98,99,s07-X98,Return,10,,Private cue. Share one priority slot across all papers.
+98,99,s07-X98b,Return,0,,Private cue. Share one priority slot across all papers.
+99,100,s07-X99,Return,10,,Private cue. Share one priority slot across all papers.
+99,100,s07-X99b,Return,0,,Private cue. Share one priority slot across all papers.
+100,101,s07-X100,Return,10,,Private cue. Share one priority slot across all papers.
+100,101,s07-X100b,Return,0,,Private cue. Share one priority slot across all papers.
+101,102,s07-X101,Return,10,,Private cue. Share one priority slot across all papers.
+102,103,s07-X102,Return,10,,Private cue. Share one priority slot across all papers.
+103,104,s07-X103,Return,10,,Private cue. Share one priority slot across all papers.
+103,104,s07-X103b,Return,0,,Private cue. Share one priority slot across all papers.
+104,105,s07-X104,Return,10,,Private cue. Share one priority slot across all papers.
+104,105,s07-X104b,Return,0,,Private cue. Share one priority slot across all papers.
+105,106,s07-X105,Return,10,,Private cue. Share one priority slot across all papers.
+105,106,s07-X105b,Return,0,,Private cue. Share one priority slot across all papers.
+106,107,s07-X106,Return,10,,Private cue. Share one priority slot across all papers.
+107,108,s07-X107,Return,10,,Private cue. Share one priority slot across all papers.
+107,108,s07-X107b,Return,0,,Private cue. Share one priority slot across all papers.
+108,109,s07-X108,Return,10,,Private cue. Share one priority slot across all papers.
+109,110,s07-X109,Return,10,,Private cue. Share one priority slot across all papers.
+110,112,s07-X110,Feedback,5,,Private cue. Share one priority slot across all papers.
+110,112,s07-X110b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1c,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1c2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1d,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1e,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1e2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q2a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q2b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3c,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3d,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4a2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q5,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q6,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q6b,Feedback,0,,Private cue. Share one priority slot across all papers.
+112,113,s07-X112,Warm-up,0,,"Private folder at distribution. Unscored note only, no promised repair."
+111,112,s07-Q6c,Feedback,0,,Share the private feedback slot. For H connect an evidence need to a public stake.
