@@ -7,11 +7,11 @@ credit: ours; the President's term and duty are our wording of Article II of the
 ---
 # Day 35 cards: four offices and the helpers
 
-Say first: "The teams, towns and helpers on these cards are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "made up" in small letters on each card. The teacher reads every card aloud. Offices only: no card names or shows a real office holder.
+Say first: "The teams, towns and helpers on these cards are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "invented for practice" in small letters on each card. The teacher reads every card aloud. Offices only: no card names or shows a real office holder.
 
 ## Place cards (four)
 
-A team of children with a ball; a city street with tall buildings; the outline of a state, with a line to write or draw our own state's name; a country shown as a globe. Two example states, Colorado and Washington, may be shown as outlines beside our own.
+A team of children with a ball; a city street with tall buildings; the outline of a state, with a line to write or draw our own state's name; a country shown as a globe. Two example states, Colorado and Washington, are shown as outlines beside our own.
 
 ## Office cards (four)
 
@@ -29,16 +29,11 @@ The teacher says the last two in their own words. The four-year term and the dut
 ## Helper cards (voted or hired, four)
 
 In this made-up town, voters choose the mayor and the team captain of the town soccer team; the town hires the bus driver and the park worker.
-1. The mayor (voted).
-2. The soccer team captain (voted by the team).
-3. The bus driver (hired).
-4. The park worker (hired).
+Show the mayor, soccer team captain, bus driver and park worker in turn. Check every elected or hired signal. Repeat misses after contrasting a ballot with hiring.
 
-Both the voted mayor and the hired bus driver work for the town. Sort the four cards, voted or hired.
+## Match sets for fifteen pairs
 
-## Pair match sets (fifteen envelopes)
-
-Each envelope holds four office cards, four place cards and four job pictures. Pairs match each office to its place and its job; the class checks one match at a time by pointing.
+Each envelope holds four offices, four places and four job pictures. Each child takes one office and its job picture to draw alone. Then pairs match all four sets and compare drawings.
 
 ## For the teacher
 
