@@ -45,8 +45,8 @@ potting soil,18,18,teacher table,room,the teacher alone fills the pots; damp the
 water tray,18,18 37 38 39 41 44 48 53 58,shelf,room,kept away from the lamp and its electricity
 late-stage mealworm larvae,18,18,shelf,room,ventilated escape-proof box; never released; never handled; wash hands after observing
 adult-managed growing lamp,18,18,shelf,room,"adult-only set-up; a light that stays cool, on a ground-fault outlet, cord taped flat and out of walkways, above the pots; water tray across the room; unplugged when the pots are watered"
-labeled class plants and pots,18,19 20 21 22 23 24 25 26 27 28 29 30 33 34 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 58 79 80 81 120,shelf,room,"adult care continues daily, including weekends; mold never touched by a child; an adult in gloves and goggles bags the whole pot for outside trash (course safety page)"
-enclosed mealworm habitat,18,19 20 21 22 23 24 25 26 27 28 29 30 33 34 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 58 79 80 81,shelf,room,"room temperature, away from lamps; humane care; no release; a child with asthma or a bran allergy sits away from the box; at the end of unit 3 an adult returns them to the supplier or keeps them"
+labeled class plants and pots,18,19 20 21 22 23 24 25 26 27 28 29 30 33 34 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 58 79 80,shelf,room,"adult care continues daily, including weekends; mold never touched by a child; an adult in gloves and goggles bags the whole pot for outside trash (course safety page)"
+enclosed mealworm habitat,18,19 20 21 22 23 24 25 26 27 28 29 30 33 34 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 58 79 80,shelf,room,"room temperature, away from lamps; humane care; no release; a child with asthma or a bran allergy sits away from the box; at the end of unit 3 an adult returns them to the supplier or keeps them"
 aluminum foil squares,21,21,labeled bag,group,collected at the end
 balloon,23,23,teacher table,room,"latex-free only, or none; check for a latex allergy first; by choice; an adult alone inflates it and bags any burst piece at once"
 paper bits,23,23,labeled bag,group,ten for each trial; swept into a bag; kept from mouths
@@ -235,12 +235,14 @@ printed evidence records,115,115 116,teacher folder,student,"no-kit; the fresh c
 "repair sheets, day 117",117,117,teacher folder,room,Repair sheets (courses/science-grade-3/u06-4/repair-sheets-117.md)
 recheck cards,117,117,teacher folder,room,Teacher reading copy (courses/science-grade-3/u06-4/recheck-cards-117.md). Each student has a page and ticket.
 "check cards, days 34 and 35",34,34 35,teacher folder,student,the weight card and boards 1 and 2 (courses/science-grade-3/u02-3/cards-check-34-35.md)
-"repair cards, day 36",36,36,teacher folder,group,the four repair sets and the exit cards (courses/science-grade-3/u02-3/cards-repair-36.md)
+"repair cards, day 36",36,36,teacher folder,group,Four simultaneous repair sets and loose feeder word tiles. Give one repair and a set of tiles to each child. (courses/science-grade-3/u02-3/cards-repair-36.md)
 "record sheet with a heard column, days 34 to 36",34,34 35 36,teacher folder,room,"one row for each child; shown, shown with help, not yet seen (courses/science-grade-3/u02-3/record-check-34-36.md)"
 "check cards, days 79 and 80",79,79 80,teacher folder,student,"the cosmos, grasshopper, foxglove and wren cards and the two flamingo panels (courses/science-grade-3/u04-4/cards-check-79-80.md)"
-"repair cards, day 81",81,81,teacher folder,group,the four repair sets and the exit cards (courses/science-grade-3/u04-4/cards-repair-81.md)
+"repair cards, day 81",81,81,teacher folder,group,Four simultaneous repair sets. The separate Exit box goes back with the ticket. (courses/science-grade-3/u04-4/cards-repair-81.md)
 "record sheet with a heard column, days 79 to 81",79,79 80 81,teacher folder,room,"one row for each child; shown, shown with help, not yet seen (courses/science-grade-3/u04-4/record-check-79-81.md)"
 "check cards, days 118 and 119",118,118 119,teacher folder,student,"the dry basin card, the meadow pool card and the Tucson cards (courses/science-grade-3/u06-4/cards-check-118-119.md)"
-"repair cards, day 120",120,120,teacher folder,group,the four repair sets and the exit cards (courses/science-grade-3/u06-4/cards-repair-120.md)
+"repair cards, day 120",120,120,teacher folder,group,Four simultaneous repair sets. Hold the graph until the exit. Side 2 goes home in the folder. (courses/science-grade-3/u06-4/cards-repair-120.md)
 "record sheet with a heard column, days 118 to 120",118,118 119 120,teacher folder,room,"one row for each child; shown, shown with help, not yet seen (courses/science-grade-3/u06-4/record-check-118-120.md)"
 forecast cards,99,99,teacher folder,group,Three wind pictures and one held rain card (courses/science-grade-3/u06-1/forecast-cards-99.md)
+large cork block,34,34,tray,room,One large block at the supervised station for each child's own trial.
+feeder tape,36,36,teacher table,student,Two precut strips to secure the loose word rows to the drawer ticket after the simultaneous show.
