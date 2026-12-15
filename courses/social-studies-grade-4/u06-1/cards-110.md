@@ -9,7 +9,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Use atlas-southwest.md, atlas-west.md and island-reference.md.
 
-An inset enlarges a place separately. Page neighbors need not be geographic neighbors.
+An inset shows a place separately. Its size may change. Page neighbors need not be geographic neighbors.
 Alaska and Hawaii need separate views. Distances across inset boxes are meaningless.
 
 Status cards: state; capital district; inhabited territory; other island location.

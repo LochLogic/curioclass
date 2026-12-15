@@ -9,6 +9,8 @@ credit: ours
 
 Every card prints "invented for practice". Each repair is at most 5 minutes. Pip says the wrong idea and the right idea is said beside it. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
+Use Ola and Pim during the day 59 Warm-up and Wes during On your own. On day 60 use the smoke chain in the Warm-up and the trip and notice during On your own.
+
 ## Two motives (error A, day 59)
 
 **Picture:** Two cards. Ola's card: "Ola moves to the city to work at a bakery." Pim's card: "Pim moves to the city to live near a grandmother." The child points to the line that supports each: "The card says ___."

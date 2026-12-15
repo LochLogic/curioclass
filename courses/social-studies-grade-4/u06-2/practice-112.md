@@ -9,13 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Show the institution name. Match functions here. Mark the historical claim on Side 2.
+
 Match each institution to its function.
-
-________________________________________________
-
-________________________________________________
-
-Identify the historical statement that needs correcting.
 
 ________________________________________________
 

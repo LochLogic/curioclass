@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Count-track icon marks a missed or repeated visit; question box means a pending component; plain box holds specific dictated feedback. Name component and date, never a future reserved answer. Record access and mathematical help separately.
+teacher_note: Count-track icon marks a missed or repeated visit; question box means a pending component; plain box holds specific dictated feedback. Use Warm-up for one short repair or meet the group during On your own. Name component and date, never a future reserved answer. Record access and mathematical help separately.
 ---
 # Picture feedback
 

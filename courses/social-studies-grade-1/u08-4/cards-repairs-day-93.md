@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, day 93
 
-Each group of about seven gets 2 minutes with its letter's repair and an unused case. The rest work in pairs from a printed repair card. Wrong ideas are spoken by Pip. Say aloud: "Pip is making a mistake on purpose." Print "invented for practice". No case here repeats an exit, a fresh try or an earlier repair.
+Meet up to four groups for two minutes apiece plus two minutes to move. For a shared error above one third, teach it to all for four minutes, then three groups for two minutes each. The rest use matching picture notes in pairs. Read the selected repairs aloud. Wrong ideas are spoken by Pip. Say aloud: "Pip is making a mistake on purpose." Print "invented for practice". No case here repeats an exit, a fresh try or an earlier repair.
 
 - **H:** Pip: "A salary comes in one lump on one day." Right: a salary is an agreed amount paid in regular parts. Retry: Pim, a zoo keeper, has a salary agreed for the year. The teacher lays pay envelope cards on January, February and March; the child says whether April brings another envelope, and why.
 - **L:** Pip: "The 4 is the price of everything." Right: each tag belongs to its own offer. Retry: a flyer with a map at 10, a haircut at 4 and a puzzle at 8; point to the price of the haircut, then the price of the puzzle.

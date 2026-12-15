@@ -12,4 +12,4 @@ Use atlas-northeast.md and outline-northeast.svg. Each entry is a separate refer
 A region groups states. A capital is a government's meeting place.
 Use the source key for the capital. A large city dot does not establish capital status.
 
-The teacher demonstrates one Massachusetts/Boston entry. Cover the demonstration before the exit.
+Show your two codes for Massachusetts before checking the map. Cover the demonstration before the exit.

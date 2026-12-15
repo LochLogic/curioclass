@@ -13,7 +13,14 @@ Four days, 48 to 51. The class starts from a sound everyone knows, the recess be
 
 ## How the days run
 
-Each day is 30 to 35 minutes. Children read very little: every question is spoken, and every answer is a point, a mark in a box, a drawing or a few words the teacher writes. The teacher hears a rotating six each day and writes who on the record sheet. One group at a time uses the one closed lane; the others sort invented trial cards at their desks. Every exit case is invented for practice, and the teacher says so aloud. A child may always pass.
+Read all labels aloud. Prepare numbered picture choices for each child from the exit masters. Say invented for practice. Keep them hidden until the exit. Children commit privately and show together. Scan each response. Talk may be passed.
+
+- Day 48, 32 minutes. Check each sound and light row before revealing the card. Replay mismatches. Each child draws a system and a test.
+- Day 49, 35 minutes. Compare card and mark for error A. Check all device numbers against jobs and demonstrate missed actions again. Each child sketches and builds. A few may share.
+- Day 50, 33 minutes. Repair B with the plan and device. Check every strip choice and close gaps before measuring. Each child plans both trials.
+- Day 51, 35 minutes. Repair E by recounting. Scan each plan for what stays and what changes, then correct and recheck. One group tests while the rest sort cards. Each child records the actual marks alone. Keep charts for the repeat.
+
+**Waiting cards.** On day 51 the sender and receiver match on cards 1, 3, 5 and 6. They differ on 2 and 4. On day 52 the two reports agree on 1, 3 and 5. They differ on 2, 4 and 6.
 
 ## The ideas, at an adult's level
 
@@ -32,4 +39,4 @@ Each day is 30 to 35 minutes. Children read very little: every question is spoke
 
 ## Safety and set-up
 
-Rehearse the signals and the lane the day before. Tape down the marks in one closed lane with a walking route around the string. Light is aimed down at a low card, never at eyes, and no lasers. Sounds stay at classroom level and away from ears. Never tap or shout into a cup, and hold the receiving cup slightly away from the ear. Use cotton string, no wire or elastic, kept low and gently straight; no pulling contests. An adult pre-punches the cups and cuts the string and cardboard. Scissors are blunt, used seated and counted back in. The farther mark is within the string length less one arm span, and the near mark is about half of it. Adults collect string and lights at clean-up.
+Rehearse the signals and the lane the day before. Tape down the marks in one closed lane with a walking route around the string. Light is aimed down at a low card, never at eyes, and no lasers. Sounds stay at classroom level and away from ears. Never tap or shout into a cup, and speak normally. Both say ready. Rest the receiving cup lightly against the outer ear. Never tug. Both lower cups before moving. Use cotton string, no wire or elastic, kept low and gently straight; no pulling contests. An adult pre-punches the cups and cuts the string and cardboard. Use eye protection during cutting. Count blunt scissors out and back. Cut seated. The farther mark is within the string length less one arm span, and the near mark is about half of it. Adults collect string and lights at clean-up. A helper supervises making on day 49 and desks on day 51. Stop for discomfort, broken anchors or damaged parts.

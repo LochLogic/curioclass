@@ -11,6 +11,11 @@ Teacher only. Keep apart from the child pieces (cards-exits-68-71.md); never han
 
 ## Card notes
 
+- Read each prompt to everyone. Record each answer separately, including every signal. Use the same choices privately for children who pass on public talk.
+- Day 68. Circle, point to the extra detail, then show thumbs for yes or no. Scan each display separately.
+- Day 69. After the circle show one finger for the first statement, two for the second or three for both.
+- Day 71. Read the loose cards. Everyone builds one statement face down. Reveal together. Record each statement separately from the witness count.
+
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -43,7 +48,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-68-71.md); never han
 - **X71** asks: Invented for practice. A watcher on a hill writes about a sandcastle contest. A watcher on the beach writes about it. A poster copies the hill watcher. How many tellers knew it for themselves? Circle one, two or three.
   - Answer: Two.
   - Wrong: Three is circled. (error G, a copy counted as a teller)
-- **X71b** asks: Invented for practice. A picture shows a fountain with no water. The caption says the prettiest fountain in town. Say the part we can check on the picture.
+- **X71b** asks: Invented for practice. Say what you can check about the fountain. Show your words with the loose cards.
   - Answer: The fountain has no water.
   - Wrong: It is the prettiest. (error H, an opinion taken for a checkable part)
 

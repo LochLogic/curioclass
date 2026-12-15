@@ -13,7 +13,17 @@ The class hears One Bee, Two Flowers, a made-up story told by a bumblebee, and c
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 104 sorts story lines against the articles and orders three picture cards. Day 105 has poster stations and the shared keyboard. Day 106 plans and rehearses. Day 107 rereads and takes the cycle 18 written check. Day 108 revises the poster with sources and begins cycle 19 (au and aw).
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 104.** Bee narrator. Scan every response before releasing the class for 18 minutes of individual work. Show the two actions in order while speaking as the moth.
+- **Day 105.** Poster stations. Scan every response before releasing the class for 32 minutes of individual work. Each child points twice on a personal copy. Check the line and label separately.
+- **Day 106.** Three sentences. Scan every response before releasing the class for 24 minutes of individual work. Tap once for the visitor and again for its action.
+- **Day 107.** Pauses for listeners. Scan every response before releasing the class for 18 minutes of individual work. Each reads directly to you at the desk. Allow eight seconds including movement per reader, four minutes for 30. Use the remaining minute for directions. Note accuracy and the stop.
+- **Day 108.** Revise with sources. Scan every response before releasing the class for 25 minutes of individual work. Point to a word from each source while giving the revision.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

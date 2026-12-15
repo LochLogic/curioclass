@@ -13,7 +13,16 @@ Children build a three-line chart of a good talk, rehearse in fives with one lis
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The talk work sits in the topic block; the foundations block continues cycle 19 (au and aw) with a written fifteen-minute check on day 112. The recording on 112 is one minute a child at the recording corner, and no recording is scored.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 109.** Rehearsal cues. Scan every response before releasing the class for 15 minutes of individual work. Point to the part of the speaker’s claim the question extends.
+- **Day 110.** Clear details. Scan every response before releasing the class for 16 minutes of individual work. Show the thing or action card as each detail is added.
+- **Day 111.** Two listeners. Scan every response before releasing the class for 16 minutes of individual work. Signal line one or two and point to the words that orient a visitor.
+- **Day 112.** Story and drawing. Scan every response before releasing the class for 35 minutes of individual work. Signal the drawing number and mime the detail that helps.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

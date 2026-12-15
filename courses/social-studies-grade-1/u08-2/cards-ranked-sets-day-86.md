@@ -9,13 +9,17 @@ credit: ours
 
 Say aloud: "These people, shops and things are made up. These cards are practice." Print "invented for practice" in small letters at the bottom of each card. Plain black line drawing on white, thick lines, large print. Tokens are paper pieces, each worth one dollar; no real money.
 
-## Kofi (teaching, 10 minutes)
+## Kofi (Teach, 6 minutes)
 
 **Cards on the mat:** Kofi has 6 tokens. First: a yo-yo, 6 tokens. Second: a paper fan, 5 tokens. Third: a bean bag, 4 tokens. No two of the three fit in 6 tokens. **Read aloud:** "Kofi ranks the yo-yo first, the fan second and the bean bag third. He can pay for the yo-yo, 6 tokens, and has none left. What Kofi gives up is the fan, the next best thing." Say once: grown-ups call this opportunity cost. Not the bean bag, and not the 6 tokens; 6 is the price.
 
-## Ines (supported work, 8 minutes)
+## Together (4 minutes)
 
-**Cards:** Ines has 7 tokens. A bell, a button card and a sticker sheet, with a price on each (bell 5, button card 4, sticker sheet 4); no two together are 7 tokens or fewer. Each child ranks the three cards on **My Choice Mat**, chooses one Ines can pay for, and names what is given up.
+Use Pip's ideas below. Everyone signals the price and then the rank given up. Check both rounds. Cover the purchase and try again if children point to the price or both alternatives.
+
+## Ines (On your own, 8 minutes after revision)
+
+**Cards:** Ines has 7 tokens. A bell, a button card and a sticker sheet, with a price on each (bell 5, button card 4, sticker sheet 4); no two together are 7 tokens or fewer. Give each child the three pictures with prices. Each child ranks the three cards on **My Choice Mat**, chooses one Ines can pay for, and names what is given up.
 
 ## Pip
 

@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-2
 unit: 6.3
 version: draft, not yet taught
@@ -10,6 +11,11 @@ credit: ours
 Teacher only. Keep apart from the child pieces (cards-exits-79-81.md); never hand to children.
 
 ## Card notes
+
+Read each ask once. For the group sort on day 81 check the question, eye, arrow or town symbol against the returned cue before the fresh work. Everyone shows together except during the individual day 75 interviews. Check every response, including private signals. Accept a clear equivalent in any language. Never infer a reason from a blank. Keep marks by part. Budget 30 tickets at 20 seconds each after class, ten minutes.
+
+- Day 79. Check the completed claim first. For the second ask, look for the source name with a supported change. Keeping a song alone is continuity.
+- Day 81. Read choices aloud. For the second ask, accept a question about learning, teaching or another part of life after the move.
 
 - Day 81: never infer from the weaving memory that everyone learned weaving.
 - Marking scale: shown, shown with help, not yet seen.

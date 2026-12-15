@@ -7,6 +7,8 @@ credit: ours
 ---
 # End-of-unit sheet: two dossiers
 
+Work alone. Leave a mark or words for each answer. Look for blank spaces before handing in your work.
+
 Print two pages for the teacher and a half-page strip for each child. The teacher reads the card a task names, aloud, just before that task. Pencil only. No talk. Every card is made up unless it says real; on the Triangular Trade card the trade is real and only the port names are made up. The key is in key-day120.md.
 
 ## Strip: short prompts S1 to S8

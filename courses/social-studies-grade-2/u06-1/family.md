@@ -5,16 +5,20 @@ unit: 6.1
 version: draft, not yet taught
 credit: ours
 ---
-# This unit in Grade 2 social studies
+# Family stories and culture
 
 ## English
 
-This unit asks: when people move to a new place, do they change the place more, or does the place change them more? We learn what culture is: language, food, music, beliefs, holidays, art and ways of dress. People who share a culture still do things in different ways, and different is not better. We practice asking a trusted adult four questions about a move: where, how, why and when. Any trusted adult will do, including one at school, and that adult may pass on any question. Some cards are made up and marked "invented for practice"; a few are real, with credits. Native nations are named by their own names and are here today. No child is asked about their own home, family, money, religion or how they came here.
+How do people and places change when people move? We will compare music, language and other parts of culture without ranking them. We will learn from living Native nations through their own words.
 
-One easy thing to try: ask, "What did the teller say, and what did the teller not say?"
+Each child can interview a school adult. An interview at home is optional. Choose a trusted adult and a move they are happy to discuss. Ask where, how, why and when. Follow up on one detail. Write or draw only what you hear. The adult can pass. No one needs to tell a private story or show documents. Please make no recordings.
+
+Return the optional sheet by day 76. Share only what both the teller and child choose.
 
 ## Spanish
 
-Esta unidad pregunta: cuando las personas se mudan a un lugar nuevo, ¿cambian más al lugar, o el lugar las cambia más a ellas? Aprendemos qué es la cultura: idioma, comida, música, creencias, fiestas, arte y forma de vestir. Quienes comparten una cultura hacen las cosas de maneras distintas, y distinto no quiere decir mejor. Practicamos cómo hacerle a un adulto de confianza cuatro preguntas sobre una mudanza: dónde, cómo, por qué y cuándo. Sirve cualquier adulto de confianza, también uno de la escuela, y puede pasar cualquier pregunta. Algunas tarjetas son inventadas y dicen "inventado para practicar"; unas pocas son reales, con crédito. Las naciones indígenas se nombran por su propio nombre y existen hoy. A ningún niño se le pide hablar de su casa, su familia, el dinero, sus creencias ni de cómo llegó.
+¿Cómo cambian las personas y los lugares con una mudanza? Compararemos música, idiomas y otras partes de la cultura sin decir que una es mejor. Conoceremos a las naciones indígenas de hoy a través de sus propias palabras.
 
-Algo fácil para probar: pregunten: "¿Qué dijo quien contó y qué no dijo?"
+Cada estudiante puede entrevistar a una persona adulta en la escuela. La entrevista en casa es opcional. Elijan a una persona adulta de confianza y una mudanza de la que quiera hablar. Pregunten de dónde vino, cómo, por qué y cuándo. Pregunten algo más sobre un detalle. Escriban o dibujen solo lo que oigan. La persona puede omitir preguntas. Nadie tiene que contar historias privadas ni mostrar documentos. No hagan grabaciones.
+
+Pueden devolver la hoja opcional para el día 76. Compartan solo lo que ambas personas quieran compartir.

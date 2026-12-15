@@ -7,7 +7,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Day 119 teaching cards
 
-Five fresh records are practice today. Keep originals for written feedback and unaided revision tomorrow.
+Check each capital together. Make all five fresh records alone before the exit. Keep originals for written feedback and unaided revision tomorrow.
 Use B, C, E and Local source layers. Cover the class admission timeline.
 
 Iowa's soil dot marks a documented soil sample. The corn-use symbol illustrates a supported use.

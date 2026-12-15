@@ -7,7 +7,7 @@ credit: ours
 ---
 # Oral card, cycle 18 (days 103 to 107)
 
-The card each of the six of the day reads to you, two minutes each.
+One private turn per reader over five days. Three readers in each group, two minutes per turn including moves. Cover later words.
 
 Read each word aloud: possible, horrible, sensible, fixable, readable, comfortable.
 
