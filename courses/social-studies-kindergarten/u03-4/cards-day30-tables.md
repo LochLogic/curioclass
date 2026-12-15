@@ -9,13 +9,17 @@ credit: ours
 
 Four tables, and pairs, named by task, never by who missed. Each table repairs one set of errors with a contrast taken from sections 3.1 to 3.3, using cases that appear nowhere else (rule 4): no exit, end or response case is shown here. All cards are invented, printed "invented for practice", with large print and thick outlines; the teacher reads every label aloud.
 
+## Return and sort
+
+Display a speech bubble for Words, a boxed symbol for Key, a drawing for Map and an envelope for Address. Each child matches the private task to a tool picture, a row of toys, a key box, a crayon or nested rings. Scan all raised cards and quietly redirect. Visit the largest need first. Give each table two minutes with you. Others use their pictures in pairs.
+
 ## Table 1: Words
 
 Three toys in a row, page this way up, from the page's left: a spoon, a ball, a block. Pairs touch and name where each is, always with two things. A puppet says "the ball is between" with nothing beside it and then says "the ball is between the spoon and the block." Contrast pair: from this side the block is right of the ball; the puppet turns the page and the ball seems to move. The page is turned back. (Errors A, J, K.)
 
 ## Table 2: Key
 
-A small map with a thick border: a house shape drawn as a square, a path, a tree drawn as a circle, with a boxed key. The puppet says "the square is a tree because it is green." Children use the key, not color. Second card: a picture of a real place beside its map, to say what the map leaves out. (Errors B, C, H, I.)
+A small map with a thick border: a house shape drawn as a square, a path, a tree drawn as a circle, with a boxed key. The puppet says "the square is a tree because it is green." Children use the key, not color. For globe errors, match land across a ball and flat world picture and contrast the area shown with a room drawing. (Errors B, C, H, I.)
 
 ## Table 3: Map
 
@@ -31,7 +35,7 @@ No cards. A pair says one claim about maps or addresses and one because, naming 
 
 ## Fresh tries
 
-Each child's missed part is asked once more, cold, from the matching card in cards-exit-27-28-30.md. Unheard day 29 explanations are finished here only for absent children and communicators who need more time.
+Give seven minutes for private fresh tasks from cards-exit-27-28-30.md. Everyone draws a correction during six further minutes. Take up to six one-minute turns including notes for absentees or communicators needing extra time. Hear item 7 only for absentees. Leave unseen parts blank. Give everyone the final school and bridge task in the last two minutes.
 
 ## Key (teacher)
 

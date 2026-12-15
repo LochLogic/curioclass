@@ -30,32 +30,32 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-X5b s01-X5c,warm-up,3,B,"Use one repair for B, E or J inside the opening. Take the rest during On your own."
 7,8,s01-X7,warm-up,4,D,Compare the reasons for D or E within the opening shared choice. Revisit during On your own.
 9,10,Garden Path for s01-E3,Groups: the picture step,20,,The outside reason is heard for each child within the five picture groups. Leave unheard parts blank.
-20,21,s03-X20,Reopen,2,J,"a game with the day 20 words; the J contrast (one object beside a toy child, then a second); the written position-word next step is read to each pair"
-21,22,s03-X21 and s03-X21b,Reopen,2,K,if many: turn the card the same way up for everyone and name left and right on the page before the place
-22,23,s03-X22,Reopen,1,B,match the same land outline on the globe and the flat map
-22,23,s03-X22,Reopen,1,I,lay a world map beside the classroom picture map and name the area each shows
-23,24,s03-X23,Reopen,1,B,changed page position beside an unchanged place
-23,24,s03-X23,Reopen,1,I,"a world map and a room map, the area each shows"
-24,25,s03-X24b,Reopen,1,C,the small printed symbol beside the real place or its photograph
-24,25,s03-X24b,Reopen,0,H,traced from symbol to key and back inside the same minute; the other minute counts the patch of ground
-25,26,s03-X25b,Reopen,1,C,"a block is a small version, not a real tree; D and G contrasts in the same minute"
-25,26,s03-X25b,Reopen,0,D,"a pretend pond beside observed ground, inside the same minute"
-25,26,s03-X25b,Reopen,0,G,"a detail after because, inside the same minute"
-25,26,s03-X25c,Reopen,0,L,"fix one row: a mark for each counted thing, none for the spoon row, inside the same minute"
-25,26,feedback card on the first model and graph,Reopen,1,L,each child gets one picture and one line; an adult reads it aloud to each pair at the start of the revise block
-25,26,revised model and graph records,Supported,4,L,four of the ten supported minutes; these revised records are scored for s03-E4 and s03-E4b
-23,26,revised comparison for s03-E2b s03-E2c s03-E2e from the rotating group,Supported,2,B,"the scribed Both ___, but ___ sentence comes back with one written next step, read aloud; heard inside the group's spoken minutes"
-26,27,s03-X26,Reopen,1,H,"trace an unfamiliar symbol to the key and back, then say its place"
-26,27,s03-X26,Reopen,1,G,a different source detail after because
-26,28,map feedback card on the first drawn map,Introduce,1,D,given and read aloud as the redraw begins; a misplaced natural feature is moved to match what was seen
-27,28,s03-X27,Introduce,1,E,mixed-up address labels beside correctly nested cards
-26,28,redrawn map from the written feedback,Supported,4,D,four of the ten supported minutes; the redrawn map is scored for s03-E4
+20,21,s03-X20,warm-up,2,J,Read the position slips by picture and show why between needs two neighbors.
+21,22,s03-X21 and s03-X21b,warm-up,2,K,if many: turn the card the same way up for everyone and name left and right on the page before the place
+22,23,s03-X22,warm-up,1,B,"match the same land outline on the globe and the flat map in the opening if most common, otherwise during independent work"
+22,23,s03-X22,own,1,I,"lay a world map beside the classroom picture map and name the area each shows in the opening if most common, otherwise during independent work"
+23,24,s03-X23,warm-up,1,B,"changed page position beside an unchanged place in the opening if most common, otherwise during independent work"
+23,24,s03-X23,own,1,I,"a world map and a room map, the area each shows in the opening if most common, otherwise during independent work"
+24,25,s03-X24b,warm-up,1,C,the small printed symbol beside the real place or its photograph
+24,25,s03-X24b,warm-up,0,H,traced from symbol to key and back inside the same minute; the other minute counts the patch of ground
+25,26,s03-X25b,own,1,C,"Use one minute for the block and real feature contrast, including D and G as needed."
+25,26,s03-X25b,own,0,D,Compare the pretend pond with the observed ground in the same group.
+25,26,s03-X25b,own,0,G,Add a detail from the photo to justify the correction in the same group.
+25,26,s03-X25c,warm-up,1,L,Each child corrects the practice row against the count. Keep a labeled place for zero.
+25,26,feedback card on the first model and graph,warm-up,1,L,Read the written steps by matching picture before independent revision.
+25,26,revised model and graph records,own,4,L,four of the ten independent minutes; these revised records are scored for s03-E4 and s03-E4b
+23,26,revised comparison for s03-E2b s03-E2c s03-E2e from the rotating group,Partners,2,B,"Read day 23 feedback, then hear the group's revised comparisons in the five partner minutes."
+26,27,s03-X26,warm-up,1,H,"trace an unfamiliar symbol to the key and back, then say its place"
+26,27,s03-X26,warm-up,1,G,a different source detail after because
+26,28,map feedback card on the first drawn map,warm-up,1,D,Read the written steps by matching picture before independent revision.
+27,28,s03-X27,warm-up,1,E,mixed-up address labels beside correctly nested cards
+26,28,redrawn map from the written feedback,own,4,D,four of the ten independent minutes; the redrawn map is scored for s03-E4
 26,29,"revised model and graph records for s03-E4, s03-E4b and s03-E4c",responses,0,L,"scored from the dated records, not from a day 29 minute"
 28,29,redrawn map for s03-E4 s03-E4c,responses,0,D,"scored from the day 28 redraw, not from a day 29 minute"
-28,29,spoken parts of s03-E3 and any s03-E2b to s03-E2e explanation still missing,Hearing,8,,confirms the explanations heard on days 24 to 28 and hears at most six children whose item 2 explanation is missing; a record column names who was heard
-29,30,"day 29 record by part, one cell for each child",Reconnect,2,,"each child sees one cell, privately"
-29,30,record sheet letters A to L,Four tables,8,,"tables named by task, never as the children who missed: Words A J K; Key B C H I; Map D L; Address E F; pairs work on G"
-29,30,s03-E7 and unfinished explanations,Fresh tries,6,G,closing claims with a named source scribed beside them; unheard parts stay not yet observed
+28,29,spoken parts of s03-E3 and any s03-E2b to s03-E2e explanation still missing,responses,0,,Use dated comparisons and private redraw evidence. Reserve Hearing for every child's fresh path explanation. Leave missing turns open for day 30.
+29,30,"day 29 record by part, one cell for each child",return and sort,2,,"each child sees one cell, privately"
+29,30,record sheet letters A to L,four tables,8,,"tables named by task, never as the children who missed: Words A J K; Key B C H I; Map D L; Address E F; pairs work on G"
+29,30,s03-E7 and unfinished explanations,own,6,G,Up to six one-minute turns including notes for absent children and communicators needing time. Item 7 only for absentees.
 34,35,s04-X34a (caterpillar order),Reopen,1,A,"a new three-card set, one card after the one before; the large card is not the earlier one"
 34,35,s04-X34b and s04-X34c,Reopen,1,H,"two events on the strip, earlier on the left; say before and after for each pair"
 35,36,s04-X35a and s04-X35b,Reopen,1,B,point to today's marker and move a card to either side of it
@@ -135,3 +135,12 @@ from_day,to_day,what,where,minutes,error,note
 8,10,s01-X8c,own,0,F,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
 8,10,s01-X8b,own,0,L,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
 17,18,s02-P17-2,revise,0,,Return the practice drawing in the same three minutes as the exit feedback.
+22,23,s03-P22-1,warm-up,0,B,Return comparison notes by picture while matching the coast.
+25,26,s03-P25-1,own,0,L,Revise the practice work within the four minutes for revised records.
+26,28,s03-P26-1,own,0,D,Redraw the first map in the four revision minutes.
+28,29,s03-P28-1,responses,0,F,"File location practice, use only the redraw for scoring."
+23,24,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,25,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,26,s03-P23-1,Partners,0,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,27,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,28,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.

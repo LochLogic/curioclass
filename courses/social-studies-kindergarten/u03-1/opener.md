@@ -13,7 +13,11 @@ Days 20 and 21 open the unit "Where things are", whose question is *How can we s
 
 ## How the days run
 
-Day 20 opens with a puppet who asks where the crayons are. You first point and say "over there", then say where they are with words: beside the paper. You post the unit question and scribe three wonders on cards without names. You move a toy car, a box, a basket and a toy child one thing at a time, and then add a second object so that "between" can be seen. Pairs then place small objects from a tray and say where each one is. Day 21 begins with a short game, then shows where things are on the playground from the Our Place Record photograph (or on the playground itself if the class is already outside), and on the classroom picture map held the same way up for everyone. Each pair puts a toy person on the map and says where two things are. You scribe one sentence under each child's map: "The ___ is ___ the ___, from here."
+Give each child a tray, sheet and position pictures. Day 20 starts with the claim and reason routine from day 19. Then use wonder cards 1 and 2, the puppet and three anonymous wonders. Model the viewpoint and add a second object for between. Together, mark both neighbors. Check every sheet and reverse the tray for a retry. Each child sets and sketches a new arrangement before partners check it.
+
+Day 21 starts with the slips and two neighbors. Compare the room photograph and picture map at the door and one nearby object. Keep the sun up. Check each child's mark for the left object before trying another pair. Children place a toy and draw a neighbor alone. Scribe a short position line on each page, 30 times ten seconds within the nine minutes. Partners check two positions. Each day hear six practice descriptions at 20 seconds apiece during Partners.
+
+Give each child a source and response space. Use the last exit to choose a brief repair group during On your own. Read every label and prompt aloud. Give time for signs, tactile pictures and communication aids.
 
 ## The ideas, at an adult's level
 
@@ -27,7 +31,7 @@ Left and right depend on whose side you stand on. A toy that is left of a box fo
 
 ## Supplies
 
-A puppet (two folded-paper puppets are enough), a toy car, a box, a basket, a toy child, a tray of small objects for each pair, wonder cards, the unit question card, the Our Place Record photograph of the playground, a classroom picture map for each pair, a toy person, exit tokens, crayons. Every piece can be felt: a child who cannot see touches each object and the hand-placed relation. Large print and high contrast on every card.
+A puppet (two folded-paper puppets are enough), a toy car, a box, a basket, a toy child, a tray of small objects for each child, wonder cards, the unit question card, the Our Place Record photograph of the playground, a classroom picture map for each child, a toy person, exit tokens, crayons. Every piece can be felt: a child who cannot see touches each object and the hand-placed relation. Large print and high contrast on every card.
 
 ## A room with nothing
 
@@ -35,4 +39,6 @@ Two lunch boxes, a toy and a lid; chalk lines on the floor; a hand-drawn room pi
 
 ## Exit tickets
 
-Both are new cases printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken "why" is heard from a rotating group of six each day, and the rest are recorded not yet heard.
+Give everyone only today's fresh picture, labeled "invented for practice." Keep the key private. Read one prompt at a time. Each child answers before anyone shares. Use a loose ring for a circle on a spoken card. Read the picture choices without pointing out the answer. Scan each display and keep every child's response on a named mat for the record. A spoken explanation can be signed or built from picture words. Practice conversations never replace exit evidence.
+
+Day 20 needs the middle child and a drum sentence with two neighbors. Day 21 needs the slide and the gate relation with the sun up.
