@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Days 129 to 132 turn to two short informational pages. Trees Help Our Community states a point and two reasons; Planting Together tells the steps of planting a young tree in order. Day 129 finds the topic, details and the point. Day 130 builds a box with arrows for the point and its reasons. Day 131 compares the two pages. Day 132 is a check day: groups of five hear two new cards and name the point, the reasons, and how the cards are alike and different. Foundations finish cycle 20 on day 129 (check) and start cycle 21 on day 130.
+Days 129 to 132 turn to two short informational pages. Trees Help Our Community states a point and two reasons; Planting Together tells the steps of planting a young tree in order. Day 129 finds the topic, details and the point. Day 130 builds a box with arrows for the point and its reasons. Day 131 compares the two pages. Day 132 is a check day: groups of five hear page 4 of Wangari and the Tree Planters, new to them, and name its point and one reason, then say how two familiar pages (Trees Help Our Community page 7, Planting Together page 6) are alike and different. Foundations finish cycle 20 on day 129 (check) and start cycle 21 on day 130.
 
 ## How the days run
 
