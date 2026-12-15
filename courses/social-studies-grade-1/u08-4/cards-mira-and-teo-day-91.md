@@ -9,13 +9,17 @@ credit: ours
 
 Say aloud: "These people, shops and things are made up. These cards are practice." Print "invented for practice" in small letters at the bottom of each card. Plain black line drawing on white, thick lines, large print. Tokens are paper pieces, each worth one dollar; no real money.
 
-## Mira (teaching, 7 minutes)
+## Mira (Teach, 5 minutes)
 
-**Teaching flyer:** a sketch pad 6, a paint set 12. **Story card:** Mira has 10 tokens and ranked the paint set first. **Model:** "Mira should save for the paint set. The flyer says it costs 12 and she has 10, and spending 6 now leaves 4. So saving gets Mira the thing she wants most." Three labeled boxes: claim, reason, closing. The example is then covered.
+**Teaching flyer:** a sketch pad 6, a paint set 12. **Story card:** Mira has 10 tokens and ranked the paint set first. **Model:** "Mira should save for the paint set. The flyer says it costs 12 and she has 10, and spending 6 now leaves 4. So saving brings Mira closer to the thing she wants most." Three labeled boxes: claim, reason, closing. The example is then covered.
 
-## Teo (supported work, 8 minutes)
+## Together (3 minutes)
 
-**Flyer:** a wind chime 4 and a lunch box 9. **Story card:** Teo has 9 tokens and ranked the wind chime first and the lunch box second. Each child draws, writes a word or dictates a claim, a reason from a card and a closing. Either choice can be defended. Partner read-aloud: "my reason is on the card".
+Compare the store's price list with Mira's story about her choices. For each price, available money and rank, everyone signals the source. Scan before continuing. Replace Pip's repetition with a detail, then retry.
+
+## Teo (On your own, 8 minutes after revision)
+
+**Flyer:** a wind chime 4 and a lunch box 9. **Story card:** Teo has 9 tokens and ranked the wind chime first and the lunch box second. Give both cards to each child. Each child draws, writes a word or dictates a claim, a reason from a card and a closing. Either choice can be defended. Partners (2 minutes): "my reason is on the card".
 
 ## Pip
 
