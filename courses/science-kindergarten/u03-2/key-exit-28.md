@@ -9,6 +9,10 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece [cards-exit-28](cards-exit-28.md).
 
+For each child compare the displayed response with the look-fors below. Scan all six tables at each signal. Keep each named set flat for marking after class, 30 sets at 15 seconds each (7.5 minutes). Credit the evidence a child shows in words, symbols or placement. Leave unclear evidence open. Record a letter only for the belief shown.
+
+Log the six comments only in Heard. Check the dock choice and the turn independently. Keep these unscored and preserve the original assessment marks.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 28
