@@ -35,7 +35,7 @@ Portfolio entry,14,14 15 16,folder,student,portfolio.md,yes 15
 Schedule heading,14,14,folder,student,schedule.md,no
 School news map inset,3,3,folder,student,news.md,no
 Training roster,10,10,folder,student,roster.md,no
-Studio bulletin,13,13,folder,student,studio.md,no
+Studio bulletin,13,13 14,folder,student,studio.md,no
 Concert route,15,15,folder,student,concert.md,no
 Learner note and hiring sheet,15,15,folder,student,notes.md,no
 Two descriptions and ad,15,15,folder,student,ad.md,no
@@ -58,3 +58,5 @@ family note,1,1,folder,student,family.md,no
 record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,teacher file,room,record.md,no
 assessment packet,15,15 16,folder,student,Fresh day page with blank D1 grid. Keep profile facing Q7.,no
 Word picture cards,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 16,folder,student,words.md,no
+Sorted job table,10,10 12 13,folder,student,Completed paper table on Station turn. Return with station feedback for the recommendation.,no
+Unit 2 readiness slip,16,16 18,teacher file,student,Day 16 student page only. Return day 18 or day 19 on the short path.,no
