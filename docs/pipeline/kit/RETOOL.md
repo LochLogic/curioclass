@@ -263,3 +263,17 @@ r1-cold-read.md). No lane was running.
 | The ELA 3 to 5 Skills block ran the K to 2 `foundations` engine its frames never planned: word work, then silent reading with no every-child check or exit (R3 sample read; Lemay asked for the full solution, expert check docs/reviews/day-engines/skills-engine-3-5.md) | New `skills` engine (engines.csv, engine-defaults.csv, ENGINES.md); grade 3 to 5 frames' skills week rewritten to it, grammar warm-ups now sentence combining; screening three times a year; ELA 3 to 5 DEFAULTS day shape line |
 | The skills engine needs content no job made: a word-part sequence, fluency and cold-read passages, a decoding survey, an oral reading record, a catch-up map, routine cards (Codex lanes thread, 2026-12-15) | New job brief docs/pipeline/kit/skills-content.txt, one job per grade 3 to 5, serial, before that grade's skills section plans; its exit words become items.csv rows in the section's data job |
 | The retrofit of days written before the engines had no job (Codex lanes thread, 2026-12-15; Lemay wants it in the run) | New job brief docs/pipeline/kit/retrofit.txt, one job per unit: section plans first, then days by class; the job classes each day itself, with `dayshape.py report --triage` as a hint (37 of 50 agree with the hand read) |
+
+## Retool 20: KIT-VERSION 20, no bump (2026-12-15)
+
+Source: the first retrofit units read during the Codex run (no version bump: lanes regenerate job text from the kit
+per job, and a bump would set aside their queues; science K and social studies K, units 1 and 2; PR 1349,
+docs/reviews/day-engines/r3-retrofit-first-units-2026-12-15.md): 22 reports pass after 44 FIRM fixes.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| Openers, exit cards and keys stayed on the old shape in 6 of 11 sections (retrofit read) | retrofit.txt: every piece of the section follows its days, in the same job |
+| "Rotating six heard" exits survived from DEFAULTS and the cards (retrofit read) | retrofit.txt names it a fault; the K to 2 DEFAULTS "Turns are counted" line (21 courses, defaults.py) no longer offers a six as the record |
+| One-adult arithmetic missing on exit and assessment parts, the most common FIRM (retrofit read) | ENGINES.md "One adult"; retrofit.txt and section.txt; DEFAULTS turns line |
+| A Warm-up passed I1 by naming a sheet (retrofit read; dayshape I1 checks only the part) | ENGINES.md I1 says every child retrieves something the teacher can see; retrofit.txt and section.txt |
+
