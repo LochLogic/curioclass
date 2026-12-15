@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Scan each marked turn and join. Retrace from a loose end if the path breaks. Use the student page once. Keep the exit covered.
 ---
 # Day 46 practice
 

@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan the two underlines in turn. Trace a misplaced label to its symbol and recheck.
+
+**Exit ticket.** Give each child the Denver views and a half slip. Collect every comparison with its maps.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 7

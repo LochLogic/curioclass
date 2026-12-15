@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Show any water left in the first container.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Mark the container you chose and show any water left in the first container.
 ---
 # Day 56 pour
 

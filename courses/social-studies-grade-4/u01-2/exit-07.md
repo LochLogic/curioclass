@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.2
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 7 Exit ticket. Print exit questions on half slips; Exit box is separate student-page evidence. Every stem exactly matches items.csv; teacher-only answers in key-07.md.
+teacher_note: Hold until day 7 Exit ticket. Give each child the Denver views and a half slip. Collect every comparison with its maps. Keep key-07.md private.
 ---
 # Held day 7 evidence
 

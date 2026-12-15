@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-The teacher reads each question once. Circle, point, draw or write a word. You may pass.
+The teacher reads each question once. Circle, draw, write or place a sticky marker. You may pass.
 
 **Map questions**
 
@@ -49,7 +49,7 @@ The teacher reads each question once. Circle, point, draw or write a word. You m
 13. The map I chose on line 11 gets this wrong: ______________________
 
 <!-- item: s01-E15 -->
-**The Vermont map**
+**The Vermont map and Card 4**
 
 14. Who made it? Vermont map: ______________ Card 4: ______________
 <!-- item: s01-E16 -->

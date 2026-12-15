@@ -9,6 +9,8 @@ credit: ours
 
 Name ______________________
 
+Work alone. Then compare.
+
 I think the ______ map is best for ______
 
 because ______________________

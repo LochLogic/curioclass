@@ -13,14 +13,14 @@ Four days, 1 to 4, of 45 minutes. The class asks the compelling question for the
 
 ## How the days run
 
-Day 1: hook, the weighed ball, a first drawing, readiness. Day 2: repair from the readiness sheets, rebuild, soil. Day 3: syringe, dots, shadow. Day 4: compare drawings, revise, the pot. Each day ends with a four-minute exit ticket. Set-up and clean-up are inside the 45 minutes.
+Begin with visible recall. In the ball lesson, scan predictions and check everyone's displayed readings before the first drawing. Give four minutes for X1, two for cleanup and ten for separate readiness. Day 2 uses M in the Warm-up and P during independent work. Check block jobs, then what a damp tray includes. Day 3 check starting volumes before pressing. Day 4 check the syringe evidence and each pot addition before planting. Each child keeps a log. Collect the slip and the Exit box from every child on days 2 to 4. Allow four minutes for both together.
 
 ## The ideas, at an adult's level
 
-- **Air is matter.** A pumped ball reads more grams than a flat one. Something with weight went in.
+- **Air is matter.** Added air can produce a measurable gain. Keep inconclusive results. Something with weight went in.
 - **Dots stand for parts too small to see.** A dot is never a grain you could pick up. Squeezed air keeps the same dots, closer together.
 - **A fair weighing keeps the system the same.** Weigh the same ball before and after the air is pumped in, and dry the soil before it is weighed.
-- **A fair monthly reading keeps the stick, the place and the clock time the same.** Never look at the sun.
+- **A fair monthly reading keeps the stick, the place and standard time fixed. Adjust the clock reading during daylight saving.** Never look at the sun.
 
 ## The errors, in plain words
 
@@ -35,7 +35,7 @@ Wrong answers are voiced by "someone might say", never by a named child.
 
 ## Supplies for the section
 
-Ball, hand pump and one needle, tray, gram-reading kitchen scale, eyewear, large blocks, potting soil, trays, needle-free syringes, dot panels, shadow stick, chalk, meter stick, pots, bean seeds, water, a capped plastic bottle with only air in it, and the printed sheets in this folder. Safety: the teacher alone attaches the pump needle and stays below the pressure printed on the ball. The ball stays in a tray. Syringes have no needle and are never aimed at a face. Never look at the sun. Check plant and mold allergies before soil. Wash hands after soil and chalk.
+Ball, hand pump and one needle, tray, gram-reading kitchen scale, eyewear, large blocks, potting soil, trays, needle-free syringes, dot panels, shadow stick, chalk, meter stick, pots, bean seeds, water, a second scale on day 4, aprons, nonlatex gloves, towels, soap, and the printed sheets in this folder. Safety: the teacher alone attaches the pump needle and stays below the pressure printed on the ball. The ball stays in a tray. Syringes have no needle and are never aimed at a face. Never look at the sun. Check plant, mold and legume allergies privately. Wear protective eyewear, aprons and nonlatex gloves for soil. The teacher spreads it on day 2. On day 4 use one handler per table and four washing points or adult handling only. Use four untreated grocery beans per pot. Wash hands after soil and chalk.
 
 ## A room with nothing
 
