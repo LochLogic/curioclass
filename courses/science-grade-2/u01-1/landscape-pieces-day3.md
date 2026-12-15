@@ -7,7 +7,7 @@ credit: ours
 ---
 # Landscape picture pieces
 
-A set of cut-out picture pieces for day 3, one envelope for each pair. Print each piece on its own card and put the label under it. Print "invented for practice" in small letters at the bottom of each page.
+A set of cut-out picture pieces for day 3, one envelope for each pair. Use pages 1 to 6 together. Each child traces the layout and revises a separate drawing. Print each piece on its own card and put the label under it. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 
@@ -33,10 +33,4 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Page 6
 
-**Picture:** Eight small arrow pieces and one key box piece. The key box reads: arrow = the water went this way.
-
-## Page 7
-
-**Picture:** A lesson strip showing rain gathering in a dip, the water rising, and the water running over the low edge.
-
-**Read:** Rain gathers in the dip. The water rises. It runs over the low edge.
+**Picture:** Eight small arrow pieces and one key box piece. Leave the box blank for the children to fill.
