@@ -7,7 +7,7 @@ credit: ours
 ---
 # Old shade picture and before-and-after pairs (day 38 retrieval)
 
-Say aloud: "This picture is like our kindergarten sun and shade looks (review)." Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Teacher voice only; the child points. Keys and wrong answers are in key-picture-shade.md (teacher only, never printed for children).
+Say aloud: "This picture is like our kindergarten sun and shade looks (review)." Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Read aloud after the box looks. Everyone points to the source and signals the pair number together. Keys and wrong answers are in key-picture-shade.md (teacher only, never printed for children).
 
 **Picture S1.** A school playground. A round sun with short lines in one top corner. A big tree whose shade falls on one bench; one child sits on the sunny bench and another child on the shaded bench. Word under the sun: sun.
 

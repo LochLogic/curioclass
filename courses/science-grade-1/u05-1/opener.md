@@ -13,7 +13,11 @@ Five days, 38 to 42. The class meets a shoebox with a peephole, a flap and a toy
 
 ## How the days run
 
-Each day is 30 to 35 minutes. Children read very little: every question is spoken, and every answer is a point, a drawing or a few words. Groups of five take turns at one box with a flashlight while the others draw their own sheet. A child who dislikes a dim room may hold the flashlight or sit by the door and still answers from the cards. The teacher keeps the chart and the question board and hears a rotating six at each exit. Every exit card is invented for practice, and the teacher says so aloud. A child may always pass.
+Each day takes 35 minutes. Start with a visible recall from every child. In the box puzzle everyone predicts whether the toy stayed. In the room each child chooses a lamp or wall card. On days 40 and 41 scan the light marks on every raised sheet. On day 42 compare the blocked-light predictions. Recheck any split against two observations before independent drawing or writing. Use the last exit to choose a small group.
+
+At six tables of five, the looker, flap keeper, tab or cardboard keeper, steady hand and recorder rotate. Run one condition at a time, five looks of 15 seconds each. The teacher works every switch and fixes the beam. A child may help steady it or use dated records in full light by the door. Every child keeps a drawing. Dated looks are recordings. Identify invented pictures aloud.
+
+Read labels aloud. Keep invented exit cases hidden until needed and call them invented for practice. On each signal all children lift one choice or show a thumb. Scan in seating order and tick 30 responses in 30 seconds per item. Use the heard column only for optional talk after all answers, six reasons at eight seconds each on teaching days. A child may pass in public talk. Use the record sheet for marking and support.
 
 ## The ideas, at an adult's level
 
