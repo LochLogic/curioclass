@@ -2,6 +2,7 @@
 piece: story
 course: science-grade-2
 unit: 6.1
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---
@@ -17,4 +18,4 @@ Withheld from teaching: first shown on day 63 and not used before. Three picture
 **Picture 2, the beak:** the same acorn held between the two halves of a jay's beak, the jay perched on a low branch. Caption: "the beak".
 **Picture 3, away from the oak:** the same acorn lying in leaf litter a long way from the oak, the oak small in the background, and the jay's beak empty. Caption: "in the leaf litter, away from the oak".
 **Read once:** "Design and build something that does this animal's plant job. Show what your parts represent and try it. Use the result to improve your model and explain its limits."
-**Key (teacher):** the jay carries the acorn, a seed, from the oak to a new place. Look-fors: items s06-E1 to s06-E10. The card halves stand for the beak, the large card acorn for the acorn, the plant outline for the oak, and the paper leaf litter for the new place. Fasteners are not needed for the jay.
+**Key (teacher):** the jay carries the acorn, a seed, from the oak to a new place. Observe each child once across both days. Use s06-E1 to E7, E9 and E10 on the revised work. E8 is practice. The card halves stand for the beak, the large card acorn for the acorn, the plant outline for the oak, and the paper leaf litter for the new place. Fasteners are not needed for the jay.

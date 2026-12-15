@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-1
 unit: 6.1
 version: draft, not yet taught
@@ -7,15 +8,15 @@ credit: ours
 ---
 # Exit cards, days 48 to 51: teacher key
 
-Not printed for children. Goes with cards-exits-48-51.md. A wrong touch with no letter is shown with help.
+Check every child on every prompt. Scan one held response at a time across the room. Note exceptions by seat, then complete individual columns on the unit record. Accept equivalent gestures, pointing or words. Record help only when it was used. Leave unseen evidence blank.
 
-- X48a. Key: the flowerpot tap or the hand bell. The flashlight at the face is shown with help and the rule that light never points at eyes is said aloud again.
-- X48b. Key: thumb down, no. Thumb up is error A.
-- X48c. Key: send a message across the lawn without shouting, so the friend understands it. A device or "shout louder" is shown with help.
-- X49a. Key: the cups with the straight string. The box with its top off is error B.
-- X49b. Key: the string is straight and taped in both cups, so it can carry the shake. A reason not from the picture is shown with help.
-- X50a. Key: the third, touching row. The gap row is error E. The row with a block on top is shown with help, no letter.
-- X50b. Key: five crayons. A count that misses or repeats a crayon is shown with help, no letter.
-- X50c. Key: the message: send wait at both marks, so only the distance changes. "The distance" is shown with help, no letter.
-- X51a. Key: the second pair. The first pair is error D.
-- X51b. Key: the third card. Stopping is error C; changing the signal is error D.
+- X48a. First or second, soft tap or low bell. For the third, repeat that light never points at eyes. Have the child choose safely.
+- X48b. Thumb down. The mark and card differ. Up suggests error A.
+- X48c. Look for sending across the lawn, without shouting, so the friend understands. Hands far apart, a quiet gesture and matching hands can show the whole problem. Naming a tool alone misses it.
+- X49a. First, joined cups. The unfinished box suggests error B. The taped flap cannot lift. Record before reading X49b.
+- X49b. Look for hands joined by an imaginary straight string or a shake traveling between them. Size alone gives no reason.
+- X50a. Third, touching blocks. A gap suggests error E. Record overlap separately.
+- X50b. Five fingers for five crayons counted once each.
+- X50c. Two, message. Keep wait at both marks. Hands move apart to show that only distance changes.
+- X51a. Second pair. Only distance changes. First suggests error D.
+- X51b. Third, same device and signal farther away. Look for moving only the mark. Stopping suggests error C and changing the signal suggests error D.
