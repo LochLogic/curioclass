@@ -22,4 +22,4 @@ A much larger huddle of emperor penguins stands in cold wind. Neighbors shelter 
 
 ## Your task
 
-How can these groups help? Say food, staying safe and cold wind. Name the jobs. Which group is bigger? Mark your copy of the model.
+How can these groups help? Say food, staying safe and cold wind. Name the jobs. Which group is bigger? Draw and label the two groups on the back of your work.
