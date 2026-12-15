@@ -1,0 +1,23 @@
+STATUS: PASS
+Line: section math-kindergarten 2.3
+
+Read in full: docs/courses/math-kindergarten/u02-3.md and every piece in courses/math-kindergarten/u02-3/ (opener, blank-frames, picture-routes, exit-25 to 29, heard-26 to 29, practice-25 to 29, practice-records, teacher-key), against s02.md, days.csv and items.csv rows for days 25 to 29, handbacks.csv and the engine pages. The five `## Day N` blocks run `explicit` in order (days 27 and 29 fold Teach into a 15-minute Together), minutes total 60, Teach and Together 15 to 18, On your own 16 to 20, Partners 5 or 6, and each Together has `Show: mark the page` with every route, mat or drawing checked and a retry. The 5-frame structure and two joined frames are taught on day 26 before day 27 rehearsal and MP.7 sits on day 28, as s02 sets. E25 to E29 and O25 to O29 match items.csv; keys hold (8 fish; 9 mugs in the longer column v 10 close; pegs 9 and 9 among 6/8 and 10/7; 6 buttons v 9 stars; more than 3 flowers; picture counts confirmed). Verdict as found: no FIRM; one stale part name in the opener (SOFT, fixed).
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/math-kindergarten/u02-3/opener.md:35 | SOFT | other | Error P repair placed in "Day 28 Return and repair", a part that no longer exists; day 28 runs it in Warm-up: feedback. | Fixed: "Day 28 Warm-up feedback, five minutes." |
+| docs/courses/math-kindergarten/u02-3.md:160 | SOFT | engine | "Engine: explicit" on day 27 (and `engine: explicit` in d027's header) names the default; ENGINES.md writes an Engine line only when not the default. | Delete both lines, or keep the sentence below it as the reason for the day's shape without the Engine line. |
+| docs/courses/math-kindergarten/u02-3.md:94 | SOFT | one-adult | "one short written cue per child" for non-readers, returned in one minute: workable only as a ticked picture cue. | Write "one ticked picture cue per child". |
+
+Counts: 0 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: days.csv notes for days 25 to 29 list the pre-engine "Timed parts" and s02 U6 repeats them; the section plan runs Warm-up 5 + 5, Teach 8 and Together 10 (day 25) or 7, or Together 15 (days 27, 29), On your own 16 or 20, Partners 5 or 6, Exit ticket 8, Clean-up 2. Drop the days.csv "Timed parts" sentence and point s02 U6 at the section plan. s02 U3 prints X26 as "Ring the group with more. Ring both if they are the same." where the row and the plan read "Ring the group with more, or both groups if they have the same number."; align U3 to the row.
+For the layers below: none (day SOFTs in the days report).
+Checked / not checked:
+- Checked: fields 1 to 11 against s02; Day blocks against day files; exit, heard and practice stems, keys and picture counts; error P added to the register with its source marked from memory; handbacks 24-25 to 29-30; safety; the opener against the days.
+- Not checked: M2 star-route sheets (owned by 2.4 and 2.5, read only where named).
+The read found 0 FIRM. Fixed and re-checked: 1. courses/math-kindergarten/u02-3/opener.md:35, stale "Return and repair" renamed to Warm-up feedback (SOFT).
+Checks after fixes: clean (dayshape report and --plans name no day 25 to 29; lesson.py check: 0 failures on every u02-3 file).
+
+<!-- read-hashes {"section:math-kindergarten:2.3": {"courses/math-kindergarten/u02-3/blank-frames.md": "33d95c552316d0a4", "courses/math-kindergarten/u02-3/exit-25.md": "850f3dc95dc52707", "courses/math-kindergarten/u02-3/exit-26.md": "925b8b04685c3fe9", "courses/math-kindergarten/u02-3/exit-27.md": "fb026424467d50bc", "courses/math-kindergarten/u02-3/exit-28.md": "639bf69bffd2f977", "courses/math-kindergarten/u02-3/exit-29.md": "7d8faa9e600f8e97", "courses/math-kindergarten/u02-3/heard-26.md": "15370963faf43227", "courses/math-kindergarten/u02-3/heard-27.md": "7b1f699ca5f2de74", "courses/math-kindergarten/u02-3/heard-28.md": "aaa15d34f0812283", "courses/math-kindergarten/u02-3/heard-29.md": "88f4fe71a482a0ca", "courses/math-kindergarten/u02-3/opener.md": "1f683b917f59e25d", "courses/math-kindergarten/u02-3/picture-routes.md": "9f6976bfe1c5652e", "courses/math-kindergarten/u02-3/practice-25.md": "08d7f5b97692b8c1", "courses/math-kindergarten/u02-3/practice-26.md": "1261831ea6b304ed", "courses/math-kindergarten/u02-3/practice-27.md": "216782bf20d44a2c", "courses/math-kindergarten/u02-3/practice-28.md": "98d090a301a823bf", "courses/math-kindergarten/u02-3/practice-29.md": "2fa25c9575afd602", "courses/math-kindergarten/u02-3/practice-records.md": "6b34cf7d0b0356b4", "courses/math-kindergarten/u02-3/teacher-key.md": "ebe98301ebf2bb6b", "docs/courses/math-kindergarten/u02-3.md": "52b989e0ced06b1a"}} -->
