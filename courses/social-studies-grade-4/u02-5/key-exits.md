@@ -7,7 +7,10 @@ credit: ours
 ---
 # Section 2.5 teacher answer key
 
-Teacher only. Keep out of student packets.
+Teacher only. Keep out of student packets. Check every guided response and recheck corrections before releasing the class. Collect every child's independent paper.
+
+On day 35, collect E9 during the individual Source audit before sharing. On 36, check every held sheet after each match. Return day 36 work on 38. Day 37 uses the assessment alone. On 38, check each private sort, meet the largest group first and collect each child's one new card after silent review. It serves as the exit. Keep P38b-M for teacher review only. Leave M open because its source is familiar. Return it with the cue page on 39.
+
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
