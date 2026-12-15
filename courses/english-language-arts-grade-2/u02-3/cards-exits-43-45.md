@@ -21,7 +21,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 - **s02-X44.** Give the Yusuf card face down. Fold the paths out of sight. Each reader turns it over on cue and reads twice. Ask "Read the card aloud for a listener."
 
-For s02-X44 give each child the unseen Yusuf card face down. Hear all 30 in seat order, two readings of 20 seconds each per child (20 minutes plus 2 for cues and ticks). Each turns over the card only on cue. Others whisper-read the poem and two familiar prose extracts, marking and trying each pause. After your turn, cover the card and practice a question from the poem. Track accuracy, stops, question voice and smoother rereading for each listener turn. Mark W for missed pauses. Offer a quiet turn beside you.
+For s02-X44 give each child the unseen Yusuf card face down. Hear all 30 in seat order, two readings each: about 25 seconds, then 20, plus about 10 seconds to change over, so about 55 seconds a child (30 x 55 seconds is about 28 minutes). Each turns over the card only on cue. Others whisper-read the poem and two familiar prose extracts, marking and trying each pause. After your turn, cover the card and practice a question from the poem. Track accuracy, stops, question voice and smoother rereading for each listener turn. Mark W for missed pauses. Offer a quiet turn beside you.
 
 All turn their own Yusuf card over together. Each marks the stops and shows how the voice changes at the question with an arrow. Compare both printed pause paths. Each circles the path that fits the words. Collect all 30 and attach both individual reading notes. The marks support the oral record. Record support separately.
 

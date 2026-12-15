@@ -10,7 +10,9 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Original camp-plan label drawing: [recorded foundations and ironworking evidence](exit-64-plan.svg).
+Original camp-plan label drawing of recorded foundations and ironworking evidence:
+
+![Camp plan: building foundations and ironworking remains](exit-64-plan.svg)
 
 Park saga note: Later-recorded stories describe Norse encounters elsewhere in the region.
 
