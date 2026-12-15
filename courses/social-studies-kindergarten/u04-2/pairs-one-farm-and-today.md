@@ -11,24 +11,20 @@ Eight original drawings, plain line, thick outlines, in four pairs. Each pair is
 
 ## Pair 1: water
 
-Then: a person carrying two buckets of water. Now: a tap over a sink with a cup under it. Shared purpose: both help us get water.
+Then: a person carrying two buckets of water. Now: a tap over a sink with a cup under it.
 
 ## Pair 2: food
 
-Then: a person tending a garden row beside a corn patch and a barrel of preserved food. Now: a food shop shelf with a basket. Shared purpose: both help us get food. Growing food still continues today: a garden row stays in the now picture's corner.
+Then: a person tending a garden row beside a corn patch and a barrel of preserved food. Now: a food shop shelf with a basket. Growing food still continues today: a garden row stays in the now picture's corner.
 
 ## Pair 3: clothing
 
-Then: a person at a loom beside a spinning wheel. Now: a clothing shop rack. Shared purpose: both help us get clothes. Making clothes still continues today: a hand sewing a button appears in the now picture.
+Then: a person at a loom beside a spinning wheel. Now: a clothing shop rack. Making clothes still continues today: a hand sewing a button appears in the now picture.
 
 ## Pair 4: travel
 
-Then: a horse pulling a wagon on a farm road. Now: a bus on a street. Shared purpose: both help people and things go places. The caption says only that a horse or a mule pulled a wagon on this one farm.
+Then: a horse pulling a wagon on a farm road. Now: a bus on a street. The caption says only that a horse or a mule pulled a wagon on this one farm.
 
 ## How it is used
 
-Two minutes a pair on a blank chart row; partners say "In this picture ..., but ...; both ...". Then each child says to a partner a rehearsal claim, "I think ___ made a difference because ..."; it guides instruction and is not scored. Wren says "it was best because it was best" (error E); the class fixes it aloud.
-
-## Key (teacher)
-
-Water: buckets carried then, tap now; both for water. Food: garden then, shop now; growing continues. Clothing: loom then, shop now; making continues. Travel: wagon then, bus now; both for going places. No then picture is called bad (error G).
+Make a set for each child. Give out pictures alone, keeping purpose statements with the teacher. Offer four purpose pictures, a drop, a meal, a shirt and a route. Check all water and food marks together, one row at a time. Return to the garden if children think growing stopped. Each child completes clothing and travel alone. After the log revision, partners give a reason from both pictures. Use the separate chart key.
