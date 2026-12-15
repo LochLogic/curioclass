@@ -2,3 +2,8 @@ code,part,verb,text,stretch,unit
 AASL.V.C.1,wonder,say,Say a question of your own about something you notice.,1,1.1
 ~AASL.I.B.3,detail,make,Make a drawing of an answering detail from a source.,1,1.1
 k-class-inquiry,cycle,name,Name the pictured steps in order.,1,1.1
+k-picture-book-labels,fetch,find,Find a book by the named picture label.,2,2.1
+k-picture-book-labels,kind,tell,Tell a story book from a fact book by its page.,2,2.1
+~AASL.IV.A.2,choose,list,Pick the kind that answers this question from two books.,2,2.1
+~AASL.VI.A.1,return,use,Match the book to its home by the spine mark.,2,2.1
+~AASL.VI.A.1,stop,use,"Show close, tell, no blame in order.",2,2.1
