@@ -12,7 +12,7 @@ Teacher only. Print separately from student sheets.
 
 ## s02-P34-1
 
-Sunlight to grass food or grass food to cricket, on separate cards; tail is source, head recipient.
+Sunlight to grass food and grass food to cricket, on separate cards; tail is source, head recipient.
 
 Look for: source/tail and recipient/head
 
@@ -57,3 +57,51 @@ Look for: relevant return source
 Relevant locators on unchanged, separate input/return/transfer panels; no prose revision.
 
 Look for: correct locators on separate unchanged panels
+
+## s02-K34-1
+
+Sunlight is the source; grass food is the recipient.
+
+## s02-P34-2
+
+Either eater may have less food. Effects depend on conditions.
+
+## s02-P35-3
+
+Grass food supplies food energy to the cricket.
+
+## s02-P35-4
+
+Accept a detail actually visible, or unclear. J23 is supplied and shows droplets, not unseen gas motion.
+
+## s02-K36-1
+
+Dashed energy arrow points from living things to surrounding warmth. It does not return to plant food.
+
+## s02-P36-3
+
+Food supplies material for repair; repairing also needs energy.
+
+## s02-P37-3
+
+Sunlight supplies energy for plants to make food, not plant material.
+
+## s02-P37-4
+
+Energy passes outward to surroundings as warmth; it does not cycle back into plant food.
+
+## s02-P37-5
+
+Food contributes material to growing body parts.
+
+## s02-P37-6
+
+Accept actual visible detail or unclear reason. If supplied, label J23; inside droplets do not show every gas or decomposer route.
+
+## s02-P38-2
+
+Air and water supply most incoming plant matter; minerals supply a small amount.
+
+## s02-P38-3
+
+Environmental pools such as air, water and soil; matter remains available for reuse.

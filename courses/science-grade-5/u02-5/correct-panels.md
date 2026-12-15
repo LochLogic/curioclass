@@ -19,7 +19,8 @@ Invented for practice. Keep panels apart during rehearsal.
 | C5 | Food matter supports growth and repair. | T3/T4 |
 | C6 | Energy passes outward as warmth. | T9 |
 
-Oral rehearsal uses one correct component at a time.
+Point to C1 and C2 for inputs. Use C3 for returns.
+Circle locators alone before explaining them in pairs.
 Do not build or repair a combined flawed model here.
 
 ## Day 37
