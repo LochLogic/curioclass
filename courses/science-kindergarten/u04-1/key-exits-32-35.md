@@ -7,7 +7,19 @@ credit: ours
 ---
 # Teacher key: Exit cards, days 32 to 35
 
+Read each spoken line once. Give every child a separate set of large pictures. Reveal only the current case at the exit. Let each child choose privately, then signal everyone to show at once. Hold each answer until you scan every table. Read and choose for 30 seconds per item, then scan six tables at ten seconds each. Use a quick seat note for exceptions. Enter both answers for all 30 after class, ten seconds per child. These exits are unscored.
+
+Read the full picture message. A gesture, an ordered set of symbols or a home-language answer can show the same reasoning. Leave unobserved responses blank. Record a letter only for evidence of that belief.
+
 Teacher only. Never print this page; it answers the printed piece [cards-exits-32-35](cards-exits-32-35.md).
+
+Day 32. Point on the garden scene. Then point to a detail about a pot and give a wondering gesture as you say your question. A question symbol can replace the gesture.
+
+Day 33. Name the shared need and show it by gesture, picture or pointing to both uses. Then touch one pot and point out its surroundings.
+
+Day 34. Touch the eater. Next show a yes or no card and point out the two foods.
+
+Day 35. Touch one bush. Name the food and keep a finger on the food pictured.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

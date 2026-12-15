@@ -7,7 +7,15 @@ credit: ours
 ---
 # Teacher key: Exit cards, days 40 and 43
 
+Read each spoken line once. Give every child a separate set of large pictures. Reveal only the current case at the exit. Let each child choose privately, then signal everyone to show at once. Hold each answer until you scan every table. Read and choose for 30 seconds per item, then scan six tables at ten seconds each. Use a quick seat note for exceptions. Enter both answers for all 30 after class, ten seconds per child. These exits are unscored.
+
+Read the full picture message. A gesture, an ordered set of symbols or a home-language answer can show the same reasoning. Leave unobserved responses blank. Record a letter only for evidence of that belief.
+
 Teacher only. Never print this page; it answers the printed piece [cards-exits-40-43](cards-exits-40-43.md).
+
+Day 40. Point to what remains, or show an empty palm for nothing. Then pair a spot number with a detail that explains your choice. Say the reason as you show it.
+
+Day 43. Point on the scene. Say the sentence while showing the claim and its evidence on the two spaces of the strip.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

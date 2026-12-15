@@ -7,7 +7,7 @@ credit: ours
 ---
 # Eye card, thought card and claim strip (days 38 to 43)
 
-For the teacher and for each pair. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
+For the teacher and for each child. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
 
 ## The cards
 
@@ -16,7 +16,7 @@ For the teacher and for each pair. Plain black line drawings on white, thick lin
 
 ## The claim strip
 
-A strip for the wall and a strip for each pair, with two blank lines and two small pictures: an eye, then a cloud. The teacher says aloud: "I think ___, because I saw ___." The strip is not read by the children; the teacher writes each pair's words under their drawing.
+A strip for the wall and a strip for each child, with two blank lines and two small pictures: a thought cloud, then an eye. The teacher says aloud: "I think ___, because I saw ___." The strip is not read by the children; each child rehearses alone before sharing. Write the stem under six sample drawings. At the exit each child shows a claim and evidence together.
 
 ## Model on day 38
 
@@ -26,4 +26,4 @@ For the weed: "I saw a weed in a crack. Did we see the crack form? No. So we can
 
 ## Sorts
 
-On day 39 three pictures are sorted into eye (something I saw) and thought (something I think): a pile of soil, "the bird wanted a home", a hole in a trunk.
+On day 39 everyone raises a card for each example. Scan and return to the photograph after a miss. Sort three examples into eye (something I saw) and thought (something I think): a pile of soil, "the bird wanted a home", a hole in a trunk.

@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Four days, 32 to 35. The class's own fall photographs (a weed growing out of a cracked sidewalk and a hole a squirrel dug) stand beside the two class plants, and the children turn what they notice into questions on the question board. Day 33 asks what a plant and an animal both take in (water) and what the plant records show (light). Day 34 sorts who eats: animals eat, a plant is not fed a meal, and different animals eat different foods. Day 35 is a fluency day: a second place, the water near town, is checked against the three rows. Nobody is scored. Each day ends with two spoken exit questions.
+Four days, 32 to 35. The class's own fall photographs (a weed growing out of a cracked sidewalk and a hole by the fence) stand beside the two class plants, and the children turn what they notice into questions on the question board. Day 33 asks what a plant and an animal both take in (water) and what the plant records show (light). Day 34 sorts who eats: animals eat, a plant is not fed a meal, and different animals eat different foods. Day 35 is a fluency day: a second place, the water near town, is checked against the three rows. Nobody is scored. Each day ends with two spoken exit questions.
 
 ## How the days run
 
-Each day is 30 minutes and uses one rhythm: a short return and repair for the day before, a hook or warm-up, a sort or a drawing at six tables, a short share, the exit and a quick pack. The teacher hears a rotating six children a day and writes what each said in the heard column of the record sheet. Nothing is read by the children. Every word is spoken and every answer is pointed to, sorted, drawn or told in any language.
+Start with a visible memory task. Day 32 keeps the fall question before the weather rows. Check what children can see before asking them to draw a guess. On day 33 scan every prediction before revealing the records. Day 34 uses a finger vote before sorting. Day 35 starts the explanation with the pattern sheet and checks each child's paper symbols before the solo sort. For days 34 and 35 use A then C in the Warm-up and B then D in the two-minute small group during independent work. Rotate practice speakers and date Heard.
+
+Read every prompt aloud. Before printing, put the practice pictures named in the daily print list in the student boxes. Keep independent work separate from the class example. Make large response cards for each child. Without a printer, copy the pictures onto folded sheets, or draw a numbered scene for all and use fingers or gestures for each part of the answer. Do not display a later case.
+
+For each three-minute exit, uncover one case at a time. Give 30 seconds per prompt for reading and choosing. Every child answers independently on the signal and holds the picture message while you scan all six tables at ten seconds each. Note exceptions by seat and enter both results after class, 30 times ten seconds. Accept communication symbols and home languages. Never assign a belief from silence.
 
 ## The ideas, at an adult's level
 
