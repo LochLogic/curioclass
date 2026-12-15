@@ -15,7 +15,7 @@ Say aloud first: "These pictures are made up for practice." Print "invented for 
 
 **Picture, side view:** a flat row drawing of the cup, the block and the book standing in a line, the tall cup hiding part of the block. Label: from the side.
 
-**Picture, from above:** the tray as a rectangle. Inside it: a circle for the cup, a square for the block, a rectangle for the book, each in the place it sits on the real tray. Label: from above. This is the map of the tray.
+**Picture, from above:** the tray as a rectangle. Inside it: a circle for the cup, a square for the block, a rectangle for the book, each in the place it sits on the real tray. Label: from above. Leave both views unnamed for the fresh tray choice on day 45.
 
 ## Picture 2: our classroom from above
 
@@ -25,6 +25,6 @@ Say aloud first: "These pictures are made up for practice." Print "invented for 
 
 ## Picture 3: the playground (retrieval, unmarked)
 
-**Picture:** a playground drawn from above. A slide, a bench, a swing set and three trees. Place the bench next to the slide and put two trees on either side of the path between the swings and the slide. Label nothing.
+**Picture:** a playground drawn from above. Put a bench midway between two trees. Across the playground, place a gate beside a slide. Leave room for dots. Label nothing.
 
-**Three retrieval prompts, one at a time:** "What is between the trees?" (the path) "What is next to the slide?" (the bench) "Show what the bench picture stands for." (a child touches the bench mark, then the real bench in the room if there is one, or says it)
+**Three retrieval prompts, one at a time:** "What is between the trees?"  "What is next to the slide?"  "Show what the bench picture stands for."
