@@ -13,7 +13,9 @@ Our place: ______________________
 
 ## Draw what is there
 
-(a large empty box)
+| Our drawing |
+|---|
+| &nbsp;<br><br><br><br><br> |
 
 ## Count one thing (make a mark for each, in a tally)
 
@@ -21,4 +23,4 @@ How many: ____________
 
 The count was made at ____ (time of day) and by ____ (a role, not a child).
 
-The same sheet is used again, drawn the same way and counted the same way, on day 78.
+Keep this class copy for day 78. Use a fresh sheet at the same place and time.

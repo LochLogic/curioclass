@@ -67,3 +67,26 @@ Each row counts once, including a fault that crosses a section boundary. The thr
 - The units identify the original stories. The u18-2 ledger entry for *Skipping* records December 12 and matches s18.md:128. Keep ?Source to check? at u18-2.md:110 for the later source row. I checked attribution against the unit and filtered ledger only. I did not verify the archive independently or inspect a sources table.
 - The plans use fictional cases, private work, passing, one actor per view, disclosure routes and indoor or paper alternatives. No new safety finding. The observation arithmetic uses one adult and 30 children. Parallel paper marks do not incur 30 oral turns. Actual pacing, printed picture cues and finished pages remain untested.
 - The pre-write course gate returned 0 with zero failing course lines and no new lines. It listed nonzero component exits for index-reports and plan-links.
+
+## Fixes applied (2026-12-14)
+
+- 1 (u18-2.md:66). Applied. Timed three waves per role and routed unclear teaching steps into project observations.
+- 2 (s17.md:55). Applied. Separated four-part watched picture plans from complete paired speech and retained the drafts for marking.
+- 3 (u17-1.md:21-22). Applied. Showed story-night sequencing before naming its meaning and saved the path arrow for feedback.
+- 4 (u17-2.md:31-32). Applied. Required a request for a changed base demonstration and preserved solo redesign on 173.
+- 5 (u17-3.md:37-38). Applied. Kept the name-card retrieval and used a full box with separate stacking space for E175.
+- 6 (u17-3.md:48-49). Applied. Withheld the successful grip and outcome for J.
+- 7 (u18-1.md:56). Applied. Located two heard turns in the tower opening and four in shortened partner practice.
+- 8 (u18-1.md:34). Applied. Added simultaneous traces and separate preference cues before assigning graph errors.
+- 9 (u18-3.md:24). Applied. Included the guide reading, both rings, rule and collection in three minutes.
+- 10 (u18-3.md:39). Applied. Preserved proposals, agreement, learner need, demonstration and own try beside observed actions.
+- 11 (u17-1.md:30-31). Applied. Used Bea for practice and gave Kit a choice of interests tied to joining the band.
+- 12 (s17.md:67 and u17-2.md:22-23). Applied. Changed the concealed boat result to unequal sides and keyed a balancing adjustment.
+- 13 (u17-2.md:24-27 and u17-3.md:122). Applied. Counted practice and help once across codes and retained the two distinct interpretations.
+- 14 (u17-3.md:28-29 and s17.md:72). Applied. Required filing signs between making and displaying in the correct folder.
+- 15 (u18-1.md:23-24). Applied. Reserved horizontal grouping for item 7 and linked E184 icons to excess column dots.
+- 16 (s18.md:41). Applied. Restricted the snag to one shared clip and kept teaching sets closed through agreement.
+- 17 (u18-3.md:28-31). Applied. Required affected people in both rings and distinguished places alone.
+- 18 (u18-3.md:54). Applied. Added a closed-packet minute for unresolved panels and deferred remaining unclear marks.
+- 19 (u17-3.md:109). Applied. Located the listening switch in setup and job minutes and separated brief check procedures.
+- 20 (u17-2.md:40). Applied. Linked tracker and class-plan work to the same step as the preceding three-minute repair.
