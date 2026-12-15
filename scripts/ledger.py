@@ -529,6 +529,11 @@ def gate(subject, course, first, last):
     rs = rows(subject)
     mine = [r for r in rs if r['course'] == course and
             ((r['day'] and a <= int(r['day']) <= b) or (not r['day'] and r['where'] in secs))]
+    if not mine and secs == {None}:
+        # course-level days (days.csv stretch C, unit empty: a course check or project between units) belong to no
+        # section, so no section seeds their rows; their writer adds the day's rows (2026-12-15, SS5 days 76-79)
+        print('gate open: %s days %d-%d are course-level (no section to seed)' % (course, a, b))
+        return 0
     if not mine:
         print('gate closed: %s days %d-%d have no ledger rows (sections %s not seeded)' % (course, a, b, shown))
         return 1
