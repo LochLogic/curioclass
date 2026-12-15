@@ -7,10 +7,10 @@ credit: ours
 ---
 # Exit card, day 91
 
-Say aloud first: "This story is made up. This card is practice." Print "invented for practice" at the bottom. Keep closed until the day.
+Keep these teacher cards hidden until the exit. Use the printed ticket as the only answer sheet. Sketch the pictures above its labels before copying. Read the invented case and point to the choices in order. Give everyone a silent first mark. Use one spoken prompt for the whole class, as noted on the record sheet. Every child shows the response at once. Scan all tables and accept speech, signs or pointing. Use the day's key after collecting.
 
-**Story, read aloud:** Ola pulls a small wagon to the market. When it rains, the wagon seat gets wet.
+## Day 91
 
-**Claim one:** "Buy the rain cover, because the story says the wagon seat gets wet." **Claim two:** "Buy it, because we should buy it." Closings: "So the rain cover keeps the seat dry." and "So yes."
+Invented for practice. Ola's wagon seat gets wet in rain. Circle the claim with a reason. 1 Buy a cover because the seat gets wet. 2 Buy it because we should buy it. Show the story clue or the fitting closing.
 
-**Mark:** circle the claim that has a reason. **Spoken (one ask, chosen by the record sheet):** "Why is that claim supported?" or "Which closing goes with it, So the rain cover keeps the seat dry, or So yes?"
+Read both claims. For the closing prompt read 'So the rain cover keeps the seat dry' and 'So yes.' All mark the story clue or signal the closing by number.

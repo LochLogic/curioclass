@@ -20,11 +20,11 @@ Each card has two small pictures joined by a thin arrow: on the left the sender'
 5. near: wait, then wait.
 6. far: line up, then line up.
 
-Key for the teacher: the pictures match on cards 1, 3, 5 and 6 (understood); they differ on cards 2 and 4 (not understood).
+Keep the two piles separate.
 
 ## Day 52: friend's marks on two tries (same both times, not the same)
 
-Each card shows a device (a box drum, a flap light or a cup pair), one small sender's card, and two small boxes for the friend's mark on try one and try two.
+Each card shows a device (a box drum, a flap light or a cup pair), one small sender's card showing line up on cards 1, 2 and 6 and wait on the others, and two small boxes for the friend's mark on try one and try two.
 
 1. box drum: line up, line up.
 2. flap light: line up, wait.
@@ -33,4 +33,4 @@ Each card shows a device (a box drum, a flap light or a cup pair), one small sen
 5. flap light: wait, wait.
 6. cup pair: line up, wait.
 
-Key for the teacher: same both times on cards 1, 3 and 5; not the same on cards 2, 4 and 6.
+Keep the two piles separate.
