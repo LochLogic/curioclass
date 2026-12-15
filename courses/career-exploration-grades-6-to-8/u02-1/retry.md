@@ -7,9 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private retry strips
+# Retry strips
 
-Invented for practice, 2026 unless dated otherwise. Use only your marked strip. Correct the claim on scrap paper.
+Invented for practice, 2026 unless dated otherwise. Keep your work private. Use only your marked strip. Correct the claim on scrap paper.
 
 A, E, P. A 2026 report estimates national enrollment growth for 2028 to 2031. “Our town grew in 2026.”
 
