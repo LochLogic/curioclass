@@ -17,3 +17,9 @@ A booklet of four half-pages, one sentence on each, with a drawing box above the
 | 4 | Closing | The ______ helps us ______. |
 
 Each page has a box above the line to draw the part. Name: ______
+
+My change after the question
+
+{small}
+
+Read the finished page to a partner on day 33.
