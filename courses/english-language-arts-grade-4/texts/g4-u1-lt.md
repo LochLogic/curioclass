@@ -11,14 +11,18 @@ days: "34; response revision 37"
 first_day: 34
 edition: "2026 original edition"
 rights_basis: ours
-rights_checked: 2026-11-25
+rights_checked: 2026-12-15
 ---
 
 ## Reading notes
 
 Schedule: the unit plan and section 1.8 use The Last Token (g4-u1-lt) on day 34 and Two Ways to Find a Poem (g4-u1-tw) on day 36. Another Missing Line and Williams at Work are retired: never assign, teach or print them. Keep the two assessment texts out of earlier teaching and home packets.
 
-One file and one row for the complete set read together by D34b. Section 1.8 replaces Another Missing Line with this case. This is a grade-level assessment reading, not a cycle reader; no Skills Block cycle is assigned. The plan specifies no additional length target.
+Print the four tellings on separate leaves. Put the familiar eight lines of The Tray (N9, g4-u1-01) on the back of the third-person leaf. Number the verse lines 1 to 4 and keep the two numbered directions in the scene.
+
+1. Give the two prose leaves first. Collect the action, inference and narration responses.
+2. Give the verse and scene. Collect the form response with its supporting evidence.
+3. Only then read aloud and stage the scene using the teacher directions below.
 
 Word count: 141. First-person prose, paragraph 1: Dara narrates: 37 words; Third-person prose, paragraph 1: 37 words; Verse, lines 1 to 4: 28 words; Scene: 39 words. Counts include printed cast, setting, speaker and stage-direction words. They exclude headings, reference numbers, metadata and teacher notes; bracketed direction numbers are references. No quantitative reading measure has been obtained. Preserve verse line breaks and scene directions. First reading is on day 34; day 37 returns the original response for independent revision.
 
@@ -36,9 +40,9 @@ Dara waited beside the painted game stall, gripping her last token. Beside her, 
 
 ### Verse, lines 1 to 4
 
-The painted stall is bright with light.
-I grip one token, round and white.
-A child beside me has no turn.
+The painted stall is bright with light.  
+I grip one token, round and white.  
+A child beside me has no turn.  
 I pass my chance; the banners turn.
 
 ### Scene
