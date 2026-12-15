@@ -275,3 +275,23 @@ from_day,to_day,what,where,minutes,error,note
 111,112,s07-Q6b,Feedback,0,,Private cue. Share one priority slot across all papers.
 112,113,s07-X112,Warm-up,0,,"Private folder at distribution. Unscored note only, no promised repair."
 111,112,s07-Q6c,Feedback,0,,Share the private feedback slot. For H connect an evidence need to a public stake.
+97,98,s07-P97,Return,0,,Return with the exit. One shared priority for repair.
+97,98,s07-P97w,Return,0,,Return with the exit. One shared priority for repair.
+98,99,s07-P98,Return,0,,Return with the exit. One shared priority for repair.
+99,100,s07-P99,Return,0,,Return with the exit. One shared priority for repair.
+100,101,s07-P100,Return,0,,Return with the exit. One shared priority for repair.
+101,102,s07-P101,Return,0,,Return with the exit. One shared priority for repair.
+102,103,s07-P102,Return,0,,Return with the exit. One shared priority for repair.
+103,104,s07-P103,Return,0,,Return with the exit. One shared priority for repair.
+104,105,s07-P104,Return,0,,Return with the exit. One shared priority for repair.
+105,106,s07-P105,Return,0,,Return with the exit. One shared priority for repair.
+105,106,s07-P105w,Return,0,,Return with the exit. One shared priority for repair.
+106,107,s07-P106,Return,0,,Return with the exit. One shared priority for repair.
+107,108,s07-P107,Return,0,,Return with the exit. One shared priority for repair.
+99,100,s07-P99w,Return,0,,Return the log with the written task. One shared priority.
+100,101,s07-P100w,Return,0,,Return the log with the written task. One shared priority.
+101,102,s07-P101w,Return,0,,Return the log with the written task. One shared priority.
+102,103,s07-P102w,Return,0,,Return the log with the written task. One shared priority.
+104,105,s07-P104w,Return,0,,Return the log with the written task. One shared priority.
+106,107,s07-P106w,Return,0,,Return the log with the written task. One shared priority.
+107,108,s07-P107w,Return,0,,Return the log with the written task. One shared priority.
