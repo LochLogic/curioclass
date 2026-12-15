@@ -4,12 +4,13 @@ course: science-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Read the eight lines aloud with the pictures. Have children point. Stop for missing protection, irritation, mold or unstable covers. For limited sinks, wipe hands now and wash with soap and water before the next food or break. Wash and dry goggles before reuse.
 ---
 
 
 # Safety sheet (days 49, 50, 52, 54, 55)
 
-Read each line aloud with the picture. Children point to the picture for each line.
+
 
 1. Goggles on before we touch soil or plants. (Picture: a child with goggles, a bag with a name on it.)
 2. Soil stays in the tray. (Picture: a cup of soil in a tray.)
@@ -18,4 +19,4 @@ Read each line aloud with the picture. Children point to the picture for each li
 5. The grown-up lifts the dark cover. It has air holes. (Picture: a grown-up lifting a box with holes.)
 6. If water spills, tell a grown-up and wipe it at once. (Picture: a cloth on a drop of water.)
 7. If you see fuzzy mold, do not touch. Tell a grown-up. The grown-up bags it with gloves on. (Picture: a cup with a fuzzy spot, a hand held back.)
-8. We wipe our hands with a damp cloth, then wash them before we eat or play. (Picture: hands under a tap.)
+8. We wash with soap and water. If we have to wait, we wipe our hands now and wash before food or break. (Picture: hands under a tap.)
