@@ -19,9 +19,9 @@ Sheets C35 and C37 go with a page of the day's own text, read aloud again; they 
 
 ## Day 36 picture P36: snow in a yard
 
-**Picture:** snow falls on a snowman in a yard; a fence behind. Under it, three pictures in a row, each in a ring: snow falling on a snowman; sun on a snowman; rain on a yard.
+**Picture:** snow falls on a snowman in a yard; a fence behind. Under it, on the child's private slip, an empty yard with a fence for the child's own mark.
 
-**Mark:** point to the picture that matches. **Spoken, to the day's six:** "Tell me about this picture in one sentence."
+**Mark:** on a blank yard, draw how the snow moves. **Spoken, to the day's six:** "Tell me about this picture in one sentence."
 
 ## Day 37 sheet C37: page 4 of Warmer and Cooler
 
