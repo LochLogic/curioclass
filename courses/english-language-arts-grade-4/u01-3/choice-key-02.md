@@ -119,12 +119,12 @@ Wrong: Face up matches the printed opening. (G).
 
 Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
 
-Prompt: Read farmer, handle, and remember by chunks. Check remember in a dictionary.
+Prompt: Read harvest, handle, and remember by chunks. Check remember in a dictionary.
 
-Answer: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
+Answer: har/vest; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
 
-Look for: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
+Look for: har/vest; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
 
-Samples: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle. | Replace remember with member.
+Samples: har/vest; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle. | Replace remember with member.
 
 Wrong: Replace remember with member. (H).

@@ -129,15 +129,15 @@ Wrong: A child is required to share a private family story. (x).
 
 Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
 
-Prompt: Read sunset and robot. Mark their syllables. Check the spelling of latch in the reference.
+Prompt: Read picnic and robot. Mark their syllables. Check the spelling of latch in the reference.
 
-Answer: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
+Answer: pic/nic are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
 
-Look for: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
+Look for: pic/nic are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
 
-Samples: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference. | sunset has one syllable; ro has a short o.
+Samples: pic/nic are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference. | picnic has one syllable; ro has a short o.
 
-Wrong: sunset has one syllable; ro has a short o. (H).
+Wrong: picnic has one syllable; ro has a short o. (H).
 
 ## s01-P1-7
 

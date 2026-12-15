@@ -87,15 +87,15 @@ Wrong: No relevant selection or correction. (x).
 
 Text: Self-contained task; familiar day 14 to 16 words only
 
-Prompt: Read returning, carefully, information and invitation silently. Check one spelling against its familiar reference.
+Prompt: Read article, wonderful, information and invitation silently. Check one spelling against its familiar reference.
 
 Answer: Preserve every familiar part and full spelling; unjudged folder practice.
 
 Look for: Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
 
-Samples: Preserve every familiar part and full spelling; unjudged folder practice. | carefuly
+Samples: Preserve every familiar part and full spelling; unjudged folder practice. | wonderfl
 
-Wrong: carefuly (AL).
+Wrong: wonderfl (AL).
 
 ## s01-P17-2
 

@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Hear five assigned oral samples across the existing ten-minute Word work block. Paper cannot prove decoding. Collect remaining oral evidence only in existing rotations.
+teacher_note: Hear five assigned oral samples during the final five Independent reading minutes. Paper cannot prove decoding. Collect remaining oral evidence only in existing rotations.
 ---
 # Familiar word parts
 

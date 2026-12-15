@@ -7,7 +7,7 @@ s01-P1-2,Creaked all night.,,,AI,Misses the located text detail: Clacked twice q
 s01-P1-3,Now I hear silence.,,,M,Misses the located text detail: Now I hear two clacks matches clacked twice and accounts for clarified listening.
 s01-P1-4,The notebook story because every narrator is the poet.,,,x,Misses the located text detail: The poet biography headings signal informational reading for a factual question.
 s01-P1-5,A child is required to share a private family story.,,,x,"Observed response misses this task: Any dated notice or labeled sketch; private, unjudged writing sample, no required personal disclosure."
-s01-P1-6,sunset has one syllable; ro has a short o.,,,H,Observed response misses this task: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
+s01-P1-6,picnic has one syllable; ro has a short o.,,,H,Observed response misses this task: pic/nic are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
 s01-P1-7,Skips a chunk of fantastic.,,,H,"Observed response misses this task: The loose latch makes the noise. Decode fan/tas/tic, preserving all sounds; reread accurately with meaningful phrasing. Diagnostic only; record actual attempts and support."
 s01-X01,The thing is nice.,,,Q,Observed response misses this task: Many answers work: a coherent specific image suited to a reader who cannot see the scene.
 s01-P2-1,A thing moved.,,,Q,Observed response misses this task: The loose latch clacked names the part and sound.
@@ -50,7 +50,7 @@ s01-A09d,Everyone feels that way.,,,A,Assign only for this demonstrated fault; m
 s01-A13a-stated,He asks to go home.,,,O,Use O here for a misidentified request. Charge it here once.
 s01-A13a-infer,He becomes famous because all poets do.,,,A,Use A for an unsupported inference about confidence. A request error belongs under A13a-stated.
 s01-A13b,He is brave.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A13b-evidence,Ben crosses out the word nothing. This shows his classroom is upstairs.,,,D,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A13b-evidence,Ben crosses out the word nothing. This shows his classroom is upstairs.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-prep,I did not study the reading.,,,J,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-turn,Talks over an unfinished turn.,,,K,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A13c-role,The questioner asks a follow-up but never invites a peer to ask.,,,AK,Score the assigned role action here. Score the child's own follow-up in the question row.
@@ -68,7 +68,7 @@ s01-A38b-review,My first answer is best; nothing else matters.,,,M,Assign only f
 s01-A09-RF-purpose,Ben has finished his poem already.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09-RF-phrasing,Reads word by word so the sentence or phrase loses its meaning.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A09-RF-confirm,Keeps behind for beside without checking the letters or context.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A17-RF-purpose,Ben leaves without writing.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A17-RF-purpose,Ben leaves without writing.,,,O,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-phrasing,Observer: ignores phrase and sentence boundaries.,,,I,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A17-RF-confirm,Says a quiet shuffle for a quick shuffle without checking.,,,H,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-RF-purpose,Williams always felt sure of his poems.,,,A,Assign only for this demonstrated fault; missing work needs evidence.
@@ -99,15 +99,15 @@ s01-A27-precise,Things do things.,,,Q,Use Q for vague wording. A precise word of
 s01-A27-close,Trucks are best.,,,R,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-audience,A source example assumes that the reader already knows the poem.,,,N,Record missing reader context only. Order and source accuracy are separate judgments.
 s01-A27-process,I recopied the same words neatly.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-sentence,The pencil near the door.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-fragment,Although the cover was bent.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-runon,The folder opens its pages slide out.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-name,Today nina wrote moon steps.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-opening,the page rests beside a lamp.,,,AF,Check the opening of the supplied sentence. A substitute sentence gives no repair evidence.
-s01-A27-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-quote-comma,"Williams begins ""so much depends""; the thought continues.",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A27-quote-marks,"Williams begins, ""so much depends; the thought continues.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-speech-comma,"The guide said ""Please enter quietly.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-speech-marks,"The guide said, ""Please enter quietly.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-quote-comma,"The note states ""Three bells rang.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A27-quote-marks,"The note states, ""Three bells rang.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-reference,I guessed inspirashun without checking.,,,X,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A27-spelling,I checked but kept inspirashun.,,,AL,Use AL for an observed wrong final spelling of the intended word. Score entry choice and documentation under reference.
 s01-A36b-topic,Seeds. Mountains.,,,AE,Assign only for this demonstrated fault; missing work needs evidence.
@@ -118,15 +118,15 @@ s01-A36b-precise,Things do things.,,,Q,Use Q for vague wording. A precise word o
 s01-A36b-close,Trucks are best.,,,R,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-audience,A source example assumes that the reader already knows the poem.,,,N,Record missing reader context only. Order and source accuracy are separate judgments.
 s01-A36b-process,I recopied the same words neatly.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-sentence,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-fragment,Because the lines are short.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-runon,The lines are short I slow down.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-name,I read about william Carlos Williams.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-sentence,The pencil near the door.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-fragment,Although the cover was bent.,,,T,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-runon,The folder opens its pages slide out.,,,U,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-name,Today nina wrote moon steps.,,,V,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-opening,the page rests beside a lamp.,,,AF,Check the opening of the supplied sentence. A substitute sentence gives no repair evidence.
-s01-A36b-speech-comma,"The reader said ""I notice the colors.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-speech-marks,"The reader said, ""I notice the colors.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-quote-comma,"Williams begins ""so much depends""; the thought continues.",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
-s01-A36b-quote-marks,"Williams begins, ""so much depends; the thought continues.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-speech-comma,"The guide said ""Please enter quietly.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-speech-marks,"The guide said, ""Please enter quietly.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-quote-comma,"The note states ""Three bells rang.""",,,AG,Assign only for this demonstrated fault; missing work needs evidence.
+s01-A36b-quote-marks,"The note states, ""Three bells rang.",,,W,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-reference,I guessed inspirashun without checking.,,,X,Assign only for this demonstrated fault; missing work needs evidence.
 s01-A36b-spelling,I checked but kept inspirashun.,,,AL,Use AL for an observed wrong final spelling of the intended word. Score entry choice and documentation under reference.
 s01-A30-revise,I recopied the same words in colored pencil.,,,S,Assign only for this demonstrated fault; missing work needs evidence.
@@ -319,7 +319,7 @@ s01-P16-4,Supported: everyone wants silver paper.,,,O,Assign only for this demon
 s01-P16-5,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
 s01-P16-6,invita-tion; two syllables.,,,H,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P16-7,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
-s01-P17-1,carefuly,,,AL,Assign only for this demonstrated fault; missing work remains unobserved.
+s01-P17-1,wonderfl,,,AL,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P17-2,nora folds Paper.,,,x,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P15-6,some stuff,,,Q,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P16-8,Cooks; entertainment; recipe.,,,x,Assign only for this demonstrated fault; missing work remains unobserved.
@@ -983,3 +983,59 @@ s02-X61-spelling,"restarant, left unchanged.",,,N,Compare it with a reference an
 s04-A3-allusion,Maya is holding up the sky in the attic.,,,F,Use the matching repair in the unit error register.
 s04-D2-allusion,A creature with many heads is hiding near the display.,,,F,Use the matching repair in the unit error register.
 s04-D2-adage,The numbers written on the sources make the paper strong.,,,F,Use the matching repair in the unit error register.
+s01-P1-spell1,kitte,,,AL,Check the entire letter sequence.
+s01-P1-spell2,tuli,,,AL,Check the entire letter sequence.
+s01-P1-parts,sunse,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P1-sense,midnight,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P2-spell1,seve,,,AL,Check the entire letter sequence.
+s01-P2-spell2,pape,,,AL,Check the entire letter sequence.
+s01-P2-parts,robi,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P2-sense,a tree,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P3-spell1,famil,,,AL,Check the entire letter sequence.
+s01-P3-spell2,tomat,,,AL,Check the entire letter sequence.
+s01-P3-parts,octopu,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P3-sense,a boat,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P4-spell1,regula,,,AL,Check the entire letter sequence.
+s01-P4-spell2,calenda,,,AL,Check the entire letter sequence.
+s01-P4-parts,pelica,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P4-sense,a flower,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P5-spell1,pocke,,,AL,Check the entire letter sequence.
+s01-P5-spell2,tin,,,AL,Check the entire letter sequence.
+s01-P5-parts,elephan,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P5-sense,a train,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P6-spell1,hillsid,,,AL,Check the entire letter sequence.
+s01-P6-spell2,oatmea,,,AL,Check the entire letter sequence.
+s01-P6-parts,moonligh,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P6-sense,a loud noise,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P7-spell1,sunshin,,,AL,Check the entire letter sequence.
+s01-P7-spell2,snowma,,,AL,Check the entire letter sequence.
+s01-P7-parts,playgroun,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P7-sense,a meal,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P8-spell1,invit,,,AL,Check the entire letter sequence.
+s01-P8-spell2,traine,,,AL,Check the entire letter sequence.
+s01-P8-parts,beehiv,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P8-sense,a bee,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P10-spell1,sunris,,,AL,Check the entire letter sequence.
+s01-P10-spell2,greenes,,,AL,Check the entire letter sequence.
+s01-P10-parts,dreame,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P10-sense,a place,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P11-spell1,farme,,,AL,Check the entire letter sequence.
+s01-P11-spell2,candl,,,AL,Check the entire letter sequence.
+s01-P11-parts,turtl,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P11-sense,a coat,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P12-spell1,winte,,,AL,Check the entire letter sequence.
+s01-P12-spell2,puzzl,,,AL,Check the entire letter sequence.
+s01-P12-parts,garli,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P12-sense,a tool,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P14-spell1,butterfl,,,AL,Check the entire letter sequence.
+s01-P14-spell2,hamburge,,,AL,Check the entire letter sequence.
+s01-P14-parts,carpente,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P14-sense,plays music only,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P15-spell1,cardboar,,,AL,Check the entire letter sequence.
+s01-P15-spell2,jungl,,,AL,Check the entire letter sequence.
+s01-P15-parts,barnacl,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P15-sense,a pebble,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P16-spell1,kindergarte,,,AL,Check the entire letter sequence.
+s01-P16-spell2,supermarke,,,AL,Check the entire letter sequence.
+s01-P16-parts,educatio,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P16-sense,a vacation,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
