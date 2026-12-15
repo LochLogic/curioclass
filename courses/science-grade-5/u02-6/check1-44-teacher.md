@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep covered until collection. All case records are invented for practice.
 
+During Private feedback, check each circled number against the private note. Display 1 particles A/B/C, 2 measurement D/E/F/G, 3 plants H/I/K/L, 4 arrows J/M/N/O/P. Redirect a mismatch before Groups. Use the largest group for the first five minutes, then check individual card work during the next fifteen. Preserve the first response and record each assigned correction separately.
+
 Use one scale on check1-record.md: shown, shown with help, not yet seen. Judge each component separately, without a total. Neutral reading access is not science help. Blanks do not establish letters.
 
 ## c1-P44a
@@ -52,6 +54,8 @@ Meets: Sunlight supplies energy, so I replace the material label. | Not yet: Sun
 - Sunlight is material. Error J: Energy treated as matter.
 
 ## c1-X44
+
+Read one independent ticket per child before writing folder notes. For a visibility error, point back to the unseen parts. For a weight error, point back to the matching readings. Keep the three readiness results separate.
 
 The material can remain as unseen parts distributed in liquid. Clarity alone does not establish loss. Matching complete-case readings support retained matter within the scale step. The model explains both observations without saying dissolved matter vanished.
 
