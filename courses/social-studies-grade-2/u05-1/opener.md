@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Two days, 58 and 59, of 35 minutes. The unit asks: why do people leave home for a new place? Day 58 gives five possible reasons for a move (work, family, safety, land, freedom) and the habit of pointing to the line of a card that shows a reason. Day 59 teaches chosen and forced with one test question, "Could they have stayed?", and a chain strip: because (the reason), they moved (the move), afterward (what happened next). Both days open with Anna, one real person whose arrival is told as a short summary in our words with a credit line. All other people in the stories are invented, and the teacher says so aloud.
+Two days, 58 and 59, of 35 minutes. The unit asks: why do people leave home for a new place? Day 58 gives five possible reasons for a move (work, family, safety, land, freedom) and the habit of pointing to the line of a card that shows a reason. Day 59 teaches chosen and forced with one test question, "Could they have stayed?", and a chain strip: because (the reason), they moved (the move), afterward (what happened next). Both days use Anna, one real person whose arrival is told as a short summary in our words with a credit line. All other people in the stories are invented, and the teacher says so aloud.
 
 ## How the days run
 
-Each day opens with a short repair or retrieval, then teaching, a part for pairs, the rotating six heard at the teacher's table, an exit ticket and a question-board turn. The teacher reads every card aloud. Children read labels of one to three words. No child is asked about their own family, home, money, religion or how they came here, and any child may pass.
+Open with a Warm-up that everyone shows. Read the source labels and model one example. In Together use Show: mark the page. Inspect every answer, revisit its source line on a miss and check again before continuing. Give each child a personal source and at least ten minutes On your own. Meet the small group from the last tickets during that time. Partners compare evidence. Finish the board discussion before the Exit ticket. Read every fresh prompt to everyone, scan simultaneous responses and collect individual work. Record each part separately. Distribute only the source text, labels and response spaces to children. Keep teaching notes and keys apart. For each source, read the credit and identify who, when, where and why. Leave missing information open. The teacher reads every card aloud. Children read labels of one to three words. No child is asked about their own family, home, money, religion or how they came here, and any child may pass.
 
 ## The ideas, at an adult's level
 

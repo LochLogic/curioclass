@@ -18,8 +18,8 @@ Credit: "Anna Zagar Klarich, interview EI-89, 12 September 1991, Ellis Island Or
 ## Catherine: first impressions (days 65, 67, 68)
 
 Credit: "Catherine Hannon English, interview EI-116a, 17 November 1991, Ellis Island Oral History Collection, National Park Service. Summary by Curio Class."
-**Card:** "Catherine was ten in 1920. In New York she saw schoolchildren who looked untidy to her. She thought they might be orphans. She also saw dirty streets with garbage."
-**Three questions:** Who made it: Catherine, told to an interviewer. When: she arrived in 1920; she told it on 17 November 1991. Where: New York.
+**Card:** "In New York she saw schoolchildren who looked untidy to her. She thought they might be orphans. She also saw dirty streets with garbage."
+**Three questions:** Who made it: Catherine, told to an interviewer. When: she told it on 17 November 1991. Where: New York.
 
 ## Rahaf: what she misses (day 67)
 
@@ -27,10 +27,10 @@ Credit: "Rahaf Barcudi, interviewed by her sister Raghad, 3 June 2018, Teaching 
 **Card:** "Rahaf was born in Homs, Syria. She moved to the United States when she was 16 and a half. In 2018 she said she misses the loving and caring people in her neighborhood."
 **Three questions:** Who made it: Rahaf, to her sister. When: told on 3 June 2018, not what she thinks in November 2026. Where: the recording place is not given.
 
-## Pairs work (day 65, 9 minutes)
+## On your own: two accounts on day 65
 
-Each pair underlines, in two colors, what Anna and Catherine hoped or felt (one color) and what each did or how each traveled (the other color). The six are heard. Pip says E.
+Use Anna Arrival for the reunion, with the bread memory as context. Each child underlines, in two colors, what Anna and Catherine hoped or felt (one color) and what each did or how each traveled (the other color). Partners compare their marked lines. Pip says E.
 
 ## Key (teacher sheet only)
 
-Felt or hoped (color one): Anna liked the bread; Catherine thought the children looked untidy and might be orphans, saw dirty streets. Did or traveled (color two): Anna was on a boat; both arrived in 1920. Marking scale: shown, shown with help, not yet seen.
+Reactions: Anna's family hugged and cried. Catherine thought the children might be orphans. Action or sight: Anna crossed the sea. Catherine saw dirty streets.
