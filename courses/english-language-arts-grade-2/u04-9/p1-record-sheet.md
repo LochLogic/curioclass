@@ -7,4 +7,14 @@ credit: ours
 ---
 # P1 record sheet (days 150, 151, 152 and 155)
 
-One row for each child, split in two blocks: children 1 to 15 (first sitting on 150, notes handed back on 151) and children 16 to 30 (second sitting on 152, notes handed back on 155). Four cells for each child, one for each of the four asks, and a cell for the retry. Marks: shown, shown with help, not yet seen.
+First sitting 150, retry 151. Readers 1 to 15.
+
+Second sitting 152, retry 155. Readers 16 to 30.
+
+One strip per reader. Date ___  Name ___
+
+Beat and effect ___  Rhyme and effect ___
+
+Beginning sound and effect ___  Repeated line and effect ___
+
+Help given ___  Note ___  Retry date ___  Effect heard ___
