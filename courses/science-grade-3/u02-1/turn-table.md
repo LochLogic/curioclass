@@ -8,7 +8,7 @@ credit: ours
 
 # Turning one magnet (day 20)
 
-Name ____________ Gap: 4 cm Keep the same two magnets and the same height.
+Name ____________ Gap: 4 cm Predict toward or away. Show your plan. Keep the same pair and height.
 
 | Which ends face | Try 1 | Try 2 | Try 3 |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Write toward or away, and the reading.
 | red end | | |
 | blue end | | |
 
-Draw the arrow on the hanging magnet when red faces blue. Draw it when red faces red.
+On your own, draw the arrow on the hanging magnet when red faces blue. Draw it when red faces red.
 
 | Red faces blue | Red faces red |
 |---|---|

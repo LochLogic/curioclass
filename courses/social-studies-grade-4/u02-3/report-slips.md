@@ -32,4 +32,4 @@ ______________________________________________________________________
 
 ______________________________________________________________________
 
-Keep the two slips. Accuracy uses the separate independent paper.
+Keep the two slips. Use the separate accuracy paper alone after the desk turns.

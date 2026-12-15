@@ -26,7 +26,7 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Six source cards: sort them
 
-Print each card on its own square. Pairs sort them into two piles: "tells when it happened" and "only a story or a liking".
+Print each card on its own square. Each child sorts alone before partners compare. Sort them into two piles: "tells when it happened" and "only a story or a liking".
 
 1. Two ordered pictures of a field, before and after a flood. Label: before, after.
 2. A caption: The flood came in one afternoon.

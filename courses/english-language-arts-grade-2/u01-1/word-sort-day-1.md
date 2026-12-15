@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 1 word sort
 
-Twelve printed words in three columns. Children look at the letters after the vowel and say what they notice.
+Nine printed words in three columns. Each child first marks the vowel on a sheet. Children look at the letters after the vowel and say what they notice.
 
 | Closed (short vowel) | Silent-e (long vowel) | Open (long vowel) |
 |---|---|---|

@@ -5,6 +5,7 @@ unit: 4.1
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Scan for one tick per square. Use the second route for independent practice.
 ---
 # Day 66 practice
 

@@ -10,6 +10,8 @@ credit: ours
 
 Name ____________
 
+Show who needs help. Then finish the strip alone.
+
 The ____________ needs ____________ so that ____________.
 
 Draw who needs it.

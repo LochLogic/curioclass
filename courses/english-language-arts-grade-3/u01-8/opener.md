@@ -13,7 +13,7 @@ Four check days hold the unit's records: the story recordings on day 35, the dis
 
 ## How the days run
 
-Each day is 90 minutes. Days 35 to 38 hold no teaching: silent skills, then the records, and a short exit. Day 39 returns and shares, repairs in the skills block, applies the repairs to one piece, and discusses revisions.
+Keep days 35 to 38 free of teaching. Replay the first 24 saved endings privately in reading time and the last six in their turns. Day 36 returns written notes only. On day 39 every child explains a bookmark change, reads independently and writes about Eli. Hear two sets of 15 for one minute each.
 
 ## The ideas, at an adult's level
 
@@ -33,3 +33,9 @@ Each day is 90 minutes. Days 35 to 38 hold no teaching: silent skills, then the 
 ## Marking
 
 Same scale: shown, shown with help, not yet seen. A miss is reteached on day 39. Never a name beside a mistake.
+
+## Exit records
+
+On day 39, read the bookmark prompt during sharing. Collect all 30 marked plans with their written explanations. The printed exit ticket holds the Eli question.
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.
