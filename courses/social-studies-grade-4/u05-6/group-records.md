@@ -7,7 +7,7 @@ credit: All ours.
 ---
 # Day 103 group records
 
-All cases are made up. Use one component only. These are teaching records, never the fresh attempt.
+Only Source E describes real history. Use one component only. These are teaching records, never the fresh attempt.
 
 Consent and coercion (B, L, I, P): in Source F, mark one word or phrase about force and one about choice.
 
@@ -15,11 +15,11 @@ Mechanism and order (A, C, E, F, H, O, T): a ferry links two workshops.
 
 Sources and claims (D, G, K, Q): two notices independently describe the same closed gate.
 
-Effects (J, R): in Source E, mark one place and one group or action.
+Effects (J, R): in Source E, mark one place and one group.
 
 Written moves (N, M, S, U): Residence: a new boundary surrounds an unchanged school. Continuity: a dated public garden schedule lists current meetings.
 
-Private written move: name the missing evidence in your assigned record.
+Mark the assigned focus privately. Work on one example while the teacher guides the largest group. Submit your mark during Groups. Use the feedback before your fresh attempt.
 
 Evidence: ________________________________________
 

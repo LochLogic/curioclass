@@ -9,15 +9,20 @@ credit: All ours.
 
 ## Before class
 
-Print the day’s teaching cards and practice sheet. Print its half-sheet ticket separately and hold it until the exit. Print teacher-key.md for adults only. Never include an answer in a student packet. Use the unit record in u05-1/record.md. Send the English/Spanish family note on day 80.
+Print each teaching day's student page once. Use the cards and practice masters as references. Use paper for board responses when no board is available. Follow the day's print line for separate source copies. Seal each child's half slip and any stimulus until Exit ticket. Keep teacher-key.md, the day key, exit source notes and the unit record in u05-1/record.md private.
 
 ## Ideas and teaching
 
 A border can change around residents. Treaty promises are evidence of promised rights, not proof of equal treatment. Chosen migration under pressure differs from capture. Enslaved people were people forced to work who could not freely leave. Free Black communities disprove universal claims. Slavery’s western expansion deepened political division before the Civil War.
 
-Each day is 40 minutes. Follow the named parts on its plan. Preserve teaching time: Return and repair holds one five-minute priority move; the first five work minutes finish it and a fresh retry. More than a third missing means a shared move; otherwise use a small group. Other gaps receive written moves within that same work block.
+Each teaching day takes 40 minutes. In Warm-up everyone retrieves on paper before reminders. Return earlier work privately. If more than a third missed one idea, guide that repair within five minutes. Post the recall prompt and read it aloud. Cover cues and reference pages until everyone has tried. After Teach, use the Together task below. Scan all answers before moving on. Revisit the relevant words or marks and have everyone try again if needed.
 
-Practice classifies, annotates or tests single components. Keep held exit and assessment cases out of teaching and repair. Cover completed examples before independent work. No three-mode assessment explanation, four-row assessment grid, reserved river-trade chain or complete historical two-source argument is rehearsed. Public question-board talk is optional, six single 45-second asks; collect everyone’s paper. Never attempt thirty serial turns in five minutes.
+In On your own, each child holds the source and writes independently. From day 81, use the first five minutes for one flexible group chosen from the last tickets and a fresh retry. Others follow private cues. Protect at least ten more minutes alone. During Partners, revisit the question board. Fifteen pairs compare evidence simultaneously for 45 seconds each way. Silent pointing is fine. Collect every child's paper. Cover practice and give everyone the new paper exit to answer alone.
+
+- Day 91, promise and proof. Show: mark the page. If a promise counts as proof, return to the treaty verb and have everyone reconsider before proceeding.
+- Day 92, German hopes. Show: mark the page. If a hope becomes a guaranteed result, point to “hoped” and have everyone revise.
+- Day 93, Sutton's request. Show: mark the page. If the payment is confused with a job, reread the request and have everyone mark what she sought.
+- Day 94, Missouri debate. Show: mark the page. If the state's name draws votes, point to Senate balance and have everyone mark again.
 
 ## Words and continuity
 
@@ -41,10 +46,12 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 
 ## Print and fallback
 
-- Day 91: cards-091.md, practice-091.md, exit-091.md and its teacher source record.
-- Day 92: cards-092.md, practice-092.md, exit-092.md and its teacher source record.
-- Day 93: cards-093.md, practice-093.md, exit-093.md and its teacher source record.
-- Day 94: cards-094.md, practice-094.md, exit-094.md and its teacher source record.
+For each teaching day use the matching cards and practice masters. Print these exit pieces separately.
+
+- Day 91. exit-091.md.
+- Day 92. exit-092.md.
+- Day 93. exit-093.md.
+- Day 94. exit-094-stimulus.md, exit-094.md.
 
 Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. For no printer, copy the short summaries and trace the existing masters. For no projector, point to the printed copy. No day depends on a visitor, unopened photo or live page. The sourced printed summaries are the fallback.
 
