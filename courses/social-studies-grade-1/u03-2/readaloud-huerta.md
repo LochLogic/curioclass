@@ -18,6 +18,8 @@ Read aloud by the teacher twice, in the past tense, with the four drawings. Say 
 
 ## The four drawings
 
+Give each child a numbered copy without the teacher notes. Scan for the organizer and the workers in turn before children draw the joint work.
+
 Plain black line drawing on white, thick lines, one person in each, no faces shown. Nothing shows hardship being done to a person.
 
 1. A woman with a pencil beside two dates on a card, 1930 and 2026.

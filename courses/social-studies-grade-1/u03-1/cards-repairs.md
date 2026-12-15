@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, section 3.1 (days 20, 21 and 22)
 
-New made-up cards for the reopen and retrieval parts. They never appear in an exit or end item. Say first: "These cards are made up." One acting person on each card.
+New made-up cards for the warm-ups and small groups. They never appear in an exit or end item. Say first: "These cards are made up." One acting person on each card.
 
 ## Day 20 retrieval repair: The Sandbox Leader
 
@@ -38,4 +38,4 @@ Six question cards read aloud. Children sort them into two boxes.
 
 ## For the teacher
 
-Each repair fits the part it lands in: day 21 reopen (A 2 minutes, F 2 minutes, recheck of questions 1 minute), day 22 reopen (recheck of reasons 2 minutes, E 2 minutes).
+Scan the bridge wonder and the door reason from every child. Use two minutes of day 21's warm-up for membership and two in On your own for the badge group. On day 22 use two minutes for the question sort and recheck each reason. Use the same cards with a smaller group during individual work for scattered misses.

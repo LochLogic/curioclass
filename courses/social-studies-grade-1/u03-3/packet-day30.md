@@ -29,10 +29,14 @@ Picture: a leader holding a task list stands inside a ring of seated club member
 
 ## The four item sheets
 
-1. **Item 1 sheet.** The puppet-club picture, with a circle for each person. Mark: circle the puppet leader among the members. Draw one thing the leader does for the group. Spoken or dictated: "What does the puppet leader do for the group?" Also asked: "Tell one job the bus monitor does on the school safety team."
-2. **Item 2 sheet.** The three-box frame, blank, with the three pictures along the top. First, spoken or dictated, with a drawing of each action: "Name one quality that all three leaders show, and say one action of each that shows it." Then write or dictate a claim, a reason that is an action from the cases, and a closing. Directions: "What makes a good leader?"
-3. **Item 3 sheet.** The three Addams pictures out of order. Mark: put the pictures in order. Tell or dictate what the group did first and what followed, and say a fact from the summary.
-4. **Item 4 sheet and the strip.** The sheet is a blank space for a drawn question; collect it before the strip is handed out. The strip, on its own card, is handed out only after item 4 is answered: the two day 30 pair question cards, read aloud: "Who did the group help?" (two figures side by side) and "What did the group start?" (a house with an open door). The summary answers both. "What happened next?" and "So what changed?" stay off this strip. Pairs exchange explanations and questions.
+Use the two-sided student page as the four item spaces. Prepare 30 copies. Read the prompts from the day key. Each child may draw, point, use one-word labels or dictate. Record only the child's own content.
+
+1. Attach a copy of the puppet-club picture at the first heading. Leave the group visible. Each child circles the leader and shows a club job and a bus job in the two spaces. If all a child says is "keeps kids safe," ask once what the monitor does.
+2. Use the three action boxes as the reason in the child's own frame. Check the shared quality against all three actions separately from the argument. One relevant reason meets the reason part of the argument. Collect each child's own closing.
+3. Give each child the three pictures in mixed order with neutral symbols, street (dot), house (square), neighbors (triangle). Children copy symbols into the three spaces or place the cards. The house comes first. Accept either order after that. Use the fact space for evidence and how the work helped. No unsupported result.
+4. Detach the last drawing space before class. Collect the drawn question before releasing individual strips from the pair question cards. Each partner explains, asks and answers. Mark the question asked and sketch the answer given on the back of each child's own strip. Collect strips. Do not model any reply.
+
+One teacher takes at most four three-minute dictations during the fourteen minutes. The remaining two minutes cover directions and collection. Use drawings or accessible symbols for other children. Do not infer missing content. During the nine-minute exchange hear six pairs at ninety seconds each including notes. Keep four more pairs' original materials for day 31 and five pairs for later observations. Give no answer feedback on an unheard exchange before observing it.
 
 ## Record sheet
 

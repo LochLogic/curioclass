@@ -13,7 +13,11 @@ Five days, 27 to 31, of 30 minutes. Day 27 teaches telling what happened in orde
 
 ## How the days run
 
-Day 27: reopen (5), words (2), model (7), timeline (5), pairs and the six (7), exit (4). Day 28: reopen (5), words (2), model (7), shared writing (7), pairs ask and answer (5), exit (4). Day 29: reopen (5), frame (2), write or dictate (11), pairs (8), exit (4). Day 30: read-aloud (5), paper parts (14), item 4 and exchange (11). Day 31: return evidence (5), reteach by component (10), fresh try (10), self-check and exit (5).
+For Warm-up, Teach, Together, On your own, Partners and Exit ticket use 5, 7, 5, 6, 3 and 4 minutes on day 27. The writing run takes 4, 4, 4, 12, 2 and 4 on day 28 and 4, 2, 3, 12, 5 and 4 on day 29. Scan everyone's retrieval and then the event and detail choices, Huerta action cards or frame signals. Trace the evidence and retry before giving each child a case or chart copy.
+
+Day 30 reserves 5 minutes to read, 14 for individual work and 11 for drawing a question and exchanging explanations. Keep the strips covered until you collect the questions. All 15 pairs exchange. Hear six pairs for 90 seconds each and four more during day 31. Day 31 returns and sorts evidence (5), reteaches four groups (10), gives a fresh individual park case (10) and closes with partner reflection and a pond exit (5). Check each child's return arrow before grouping. Keep missing observations open.
+
+Use one warm-up repair for a common miss and meet smaller needs during individual work. During partner practice listen to six children for ten seconds each. This is a talk sample only. Read the exit aloud. Each child commits alone. Scan all 30 displays before explanations in 15 pairs. Keep spoken observations separate. Allow ten minutes after class to mark exits at twenty seconds each.
 
 ## The ideas, at an adult's level
 
@@ -32,7 +36,7 @@ Day 27: reopen (5), words (2), model (7), timeline (5), pairs and the six (7), e
 
 ## Care
 
-Children write at most a word label. Everything else is spoken or dictated, and the teacher writes only what the child says. No child is asked to share about family or home. The day 30 texts stay closed until day 30. Heard evidence is counted in turns, and a child not yet heard is recorded as not yet seen, with no penalty.
+Children write at most a word label. Everything else is spoken or dictated, and the teacher writes only what the child says. No child is asked to share about family or home. The day 30 texts stay closed until day 30. Heard evidence is counted in turns, and unheard cells stay blank until observed.
 
 ## Supplies for the section
 

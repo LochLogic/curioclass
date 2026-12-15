@@ -18,6 +18,8 @@ Read aloud by the teacher twice, with the four drawings. Say first: "This is our
 
 ## The four drawings
 
+Give each child a numbered copy without the teacher notes. Scan for the term card and joint work separately before children draw a change.
+
 Plain black line drawing on white, thick lines, one person in each.
 
 1. A building with a flag beside a card that reads "the Cherokee Nation today."

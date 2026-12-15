@@ -13,7 +13,9 @@ Five days, 22 to 26, of 30 minutes. The class meets four real leaders from short
 
 ## How the days run
 
-Days 22 to 25: reopen and repair (5), words with pictures (3), read-aloud with sourcing (7), action chart (4), questions and hearing the six (7), exit (4). Day 26: reopen (5), revisit the board (4), compare in pairs and hear the six (10), share (7), exit (4). Every child marks the exit; the teacher hears the spoken part from one rotating six.
+Use Warm-up, Teach, Together, On your own, Partners and Exit ticket. Days 22, 24 and 25 take 5, 7, 5, 6, 3 and 4 minutes. Day 23 takes 5, 8, 5, 6, 3 and 3. Day 26 takes 5, 4, 5, 7, 5 and 4. Scan every retrieval. During Together check everyone's picture numbers, split cards or action matches one at a time by prompt. Reread the relevant line and retry a miss. Each child needs the day's four drawings, or two chart rows on day 26. Read the captions aloud. Keep chart answers off those copies.
+
+Use one warm-up repair for a common miss and meet smaller needs during individual work. During partner practice listen to six children for ten seconds each. This is a talk sample only. Read the exit aloud. Each child commits alone. Scan all 30 displays before explanations in 15 pairs. Keep spoken observations separate. Allow ten minutes after class to mark exits at twenty seconds each.
 
 ## The ideas, at an adult's level
 

@@ -50,30 +50,30 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s02-E2,Calendar,2,,group C revises one sentence from picture feedback
 16,17,s02-E2,Calendar,2,,group D revises one sentence from picture feedback
 17,18,s02-E2,Item 2,0,,the revised sentences of days 14 to 17 are scored on day 18 as the tense evidence of item 2; no class time
-20,21,s03-X20,Reopen,2,A,lay the leader card inside the group ring with a new pair of cards and name a shared task; a small group takes the rest
-20,21,s03-X20,Reopen,2,F,"match three role cards to the action each does and why, with new cards"
-20,21,"retrieval record, day 20",Reopen,1,,recheck the I wonder questions from the retrieval record; a child who missed the question move is met at the board
-20,22,"retrieval record, day 20",Reopen,2,,recheck the I think because reasons from the retrieval record with a new picture
-21,22,s03-X21,Reopen,2,E,sort six questions into asks what someone did and asks what we like
-21,22,s03-X21b,Reopen,2,E,sort six questions into asks what someone did and asks what we like
-22,23,s03-X22,Reopen,2,B,"cover the name, read one action card and say the quality it shows"
-22,23,s03-X22,Reopen,2,D,lay the leader card and the helper card on the chart and say what each did
-23,24,"chart, day 23",Reopen,2,D,"the leader card and the helper card again, with the Lincoln chart row"
-23,24,"pair questions, day 23",Reopen,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
-23,24,s03-X23,Reopen,1,K,say the right sentence once beside the split card
-24,25,s03-X24,Reopen,2,D,"the leader card and the helper card again, with the Huerta chart row"
-24,25,s03-X24b,Reopen,2,D,"the leader card and the helper card again, with the Huerta chart row"
-24,25,s03-X24,Reopen,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
-24,25,s03-X24b,Reopen,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
-25,26,s03-X25,Reopen,2,D,"the leader card and the helper card again, with a fresh pair of cards"
-25,26,s03-X25,Reopen,2,O,read one line and sort the record says from we guess
-25,26,"talk, day 25",Reopen,1,L,"say the right sentence once beside the nation card; watched in talk, not scored"
-26,27,s03-X26,Reopen,3,N,place a new pair of different jobs under one quality card
-27,28,s03-X27,Reopen,2,C,"lay three new action cards in the wrong order, reorder them and say them with first, then, so"
-27,28,s03-X27,Reopen,2,J,strike one unrelated card from four and say why
-28,29,s03-X28,Reopen,2,H,"match a claim to an action card that supports it, from a new case"
-28,29,s03-X28b,Reopen,2,H,"match a claim to an action card that supports it, from a new case"
-28,29,day 28 pairs,Reopen,2,M,pairs answer three questions with a word from the question
+20,21,s03-X20,warm-up,2,A,lay the leader card inside the group ring with a new pair of cards and name a shared task; a small group takes the rest
+20,21,s03-X20,own,2,F,"match three role cards to the action each does and why, with new cards"
+20,21,"retrieval record, day 20",warm-up,1,,recheck the I wonder questions from the retrieval record; a child who missed the question move is met at the board
+20,22,"retrieval record, day 20",warm-up,2,,recheck the I think because reasons from the retrieval record with a new picture
+21,22,s03-X21,warm-up,2,E,sort six questions into asks what someone did and asks what we like
+21,22,s03-X21b,warm-up,0,E,"Same repair, counted once with s03-X21: sort six questions into asks what someone did and asks what we like"
+22,23,s03-X22,own,2,B,"cover the name, read one action card and say the quality it shows"
+22,23,s03-X22,warm-up,2,D,lay the leader card and the helper card on the chart and say what each did
+23,24,"chart, day 23",own,2,D,"the leader card and the helper card again, with the Lincoln chart row"
+23,24,"pair questions, day 23",own,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
+23,24,s03-X23,warm-up,1,K,say the right sentence once beside the split card
+24,25,s03-X24,warm-up,2,D,"the leader card and the helper card again, with the Huerta chart row"
+24,25,s03-X24b,warm-up,0,D,"Same repair, counted once with s03-X24: the leader card and the helper card again, with the Huerta chart row"
+24,25,s03-X24,own,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
+24,25,s03-X24b,own,0,E,"Same repair, counted once with s03-X24: sort six questions into asks what someone did and asks what we like, with new cards"
+25,26,s03-X25,own,2,D,"the leader card and the helper card again, with a fresh pair of cards"
+25,26,s03-X25,warm-up,2,O,read one line and sort the record says from we guess
+25,26,"talk, day 25",warm-up,1,L,"say the right sentence once beside the nation card; watched in talk, not scored"
+26,27,s03-X26,warm-up,3,N,place a new pair of different jobs under one quality card
+27,28,s03-X27,warm-up,2,C,"lay three new action cards in the wrong order, reorder them and say them with first, then, so"
+27,28,s03-X27,own,2,J,strike one unrelated card from four and say why
+28,29,s03-X28,warm-up,2,H,"match a claim to an action card that supports it, from a new case"
+28,29,s03-X28b,warm-up,0,H,"Same repair, counted once with s03-X28: match a claim to an action card that supports it, from a new case"
+28,29,day 28 pairs,own,2,M,guide children through three mural questions with a picture and words from each question
 29,31,s03-X29b,Return,2,I,"add a closing to a covered, unfinished piece"
 29,31,s03-X29b,Return,2,P,cover the model and try a new action record
 29,31,"written piece, day 29",Return,1,,"one line of written feedback returned on each day 29 piece, with one improvement named"
@@ -87,7 +87,7 @@ from_day,to_day,what,where,minutes,error,note
 30,31,s03-E5,Reteach,1,D,group three: lay the leader card and the helper card and say what each did
 30,31,s03-E6,Reteach,1,E,group four: sort questions into asks what someone did and asks what we like
 30,31,s03-E7,Reteach,1,M,group four: answer three questions with a word from the question
-30,31,s03-E7b,Reteach,1,M,group four: answer three questions with a word from the question
+30,31,s03-E7b,Reteach,0,M,"Same repair, counted once with s03-E7: group four: answer three questions with a word from the question"
 30,31,s03-E3 s03-E4,Reteach,0,Q,pairs work from the written move card: explain how one named action supports the quality
 32,33,s04-X32,Warm-up,2,Q,"two puppets: the loud one, then equal turns"
 32,33,s04-X32,Warm-up,2,R,"replay the scenery and costumes case, where talk found both"
@@ -241,3 +241,5 @@ from_day,to_day,what,where,minutes,error,note
 4,5,s01-X4b,warm-up,0,B,"Use the same repair as X4, in the small group during On your own if only a few missed."
 6,7,s01-X6b,warm-up,0,C,"Use the same repair as X6, in the small group during On your own if only a few missed."
 7,8,s01-X7b,warm-up,0,C,"Use the same repair as X7, in the small group during On your own if only a few missed."
+29,31,s03-X29,Reteach,0,B,Fame instead of evidence joins the market action repair already counted with item 2.
+29,31,s03-P29-3,Return,0,,This is the written piece already counted in the return minute.

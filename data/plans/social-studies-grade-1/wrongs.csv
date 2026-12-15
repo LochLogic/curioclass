@@ -494,3 +494,40 @@ s01-P10-6,Points to the school alone.,,,F,gives only a place
 s01-P10-7,Is the box nice?,,,G,gives no needed fact
 s01-P10-8,The lights helper has a badge.,,,H,gives only a title
 s01-P10-9,Leaves drawings loose in the breeze.,,,I,chooses a rule at odds with the aim
+s03-P20-1,Pip is in charge because of the drum.,,,F,takes an object for the job
+s03-P20-2,"Outside, because she decides.",,,A,places a leader outside the group
+s03-P20-3,He stands alone in his vest.,,,F,shows an outfit without an action
+s03-P20-4,That is a drum.,,,x,gives a statement
+s03-P20-5,Kit cares because Kit cares.,,,H,repeats the judgment
+s03-P21-1,Outside because she leads.,,,A,excludes the leader
+s03-P21-2,"Four, three, two.",,,C,reverses cause and result
+s03-P21-3,Was the park pretty?,,,E,asks about looks
+s03-P21-4,There is a rail.,,,x,states a fact
+s03-P22-1,Liking the paint is an action question.,,,E,confuses action and preference
+s03-P22-2,Only Tubman helped.,,,D,omits a helper
+s03-P22-3,"She is famous, so she is good.",,,B,substitutes fame for evidence
+s03-P22-4,She helps because she helps.,,,H,repeats the claim
+s03-P23-1,Tubman worked alone.,,,D,ignores shared work
+s03-P23-2,It freed everyone.,,,K,extends the declaration to all places
+s03-P23-3,A paper that ended slavery everywhere.,,,K,claims the declaration ended slavery
+s03-P24-1,Everywhere.,,,K,overstates scope
+s03-P24-2,Huerta did everything.,,,D,omits the workers
+s03-P24-3,Huerta fixed it alone.,,,D,assigns all change to one leader
+s03-P25-1,Only Huerta.,,,D,omits the workers
+s03-P25-2,The Chief acted alone.,,,D,drops young citizens
+s03-P25-3,The Chief started everything by herself.,,,D,credits only the Chief
+s03-P26-1,Everyone agreed.,,,O,infers agreement
+s03-P26-2,Their jobs differ so no quality can match.,,,N,requires identical duties
+s03-P26-3,Different jobs mean different qualities every time.,,,N,requires identical jobs
+s03-P27-1,Different jobs can never show one quality.,,,N,requires identical jobs
+s03-P27-2,Lincoln was President first.,,,C,reverses events
+s03-P27-3,"Clock, directions, library.",,,J,substitutes an extra detail
+s03-P27-4,The coat colors.,,,J,chooses an unrelated detail
+s03-P28-1,Shelve them before noticing them.,,,C,reverses events
+s03-P28-2,She was an organizer because she organized.,,,H,repeats the quality
+s03-P28-3,She organized workers. That is all.,,,I,omits the closing
+s03-P29-1,She organizes because she is organized.,,,H,repeats the claim
+s03-P29-2,The reason just repeats the first part.,,,H,confuses the reason with the claim
+s03-P29-3,A good leader is Mankiller.,,,Q,names a person without evidence
+s03-P31-1,Points to an action when the ending is missing.,,,I,takes a reason for the closing
+s03-P31-2,The leader organized because the leader was good.,,,H,offers no supporting action

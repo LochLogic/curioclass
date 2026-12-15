@@ -34,10 +34,10 @@ One acting person on each. Pairs sort them under the three words.
 2. A helper at a picnic table hands out job cards: napkins, cups, plates. (organize)
 3. A hiker holds up a map and points along a trail to a group behind. (guide)
 4. A swimming coach crouches at the pool edge and says "You can do it" to a nervous swimmer. (encourage)
-5. A class helper writes who will carry which box for a sale, with a name beside each box. (organize)
+5. A helper lists who wipes each lunch table. (organize)
 6. A museum helper walks ahead of a small group and points through a door to the next room. (guide)
 
-The teacher's key is on the back of each card in words, not shown to children until after the sort.
+Keep the words in parentheses on the teacher copy only. Give each child a ring, daily-life pictures without labels and the three action symbols to show. Check the principal's placement and action before children draw.
 
 ## The team ring
 

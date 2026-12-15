@@ -7,7 +7,7 @@ credit: our own read-aloud, from a National Park Service page
 ---
 # Harriet Tubman read-aloud (day 22; used again on day 28)
 
-Read aloud by the teacher twice, with the four drawings. Say first: "This is our own short telling of a page from the National Park Service. It is about real people." Print the credit once in large type under the first drawing: "Our telling of a National Park Service page."
+Give each child the four numbered drawings. Read the first sentence once, then the other three twice. Check every child's signals for the return trips and Jackson before drawing. Say first: "This is our own short telling of a page from the National Park Service. It is about real people." Print the credit once in large type under the first drawing: "Our telling of a National Park Service page."
 
 ## The four sentences
 

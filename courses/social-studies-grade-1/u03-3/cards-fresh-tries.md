@@ -7,27 +7,27 @@ credit: ours
 ---
 # Day 31 component move cards and fresh tries
 
-Four teacher groups, about two and a half minutes each at the teacher's table: A, F, G; B, H, I; C, D; E, M. The other children work in pairs from the written move for their component. Other letters go to pairs from the written repair cards. Say first: "These cards are made up." Wrong answers are voiced by "someone might say."
+Visit the largest need first. Allow three minutes for membership, three for reasons, two for order and two for questions. The other children work in pairs from the written move for their component. Other letters go to pairs from the written repair cards. Say first: "These cards are made up." Wrong answers are voiced by "someone might say."
 
 ## Group A, F, G: the member, the job and the duty
 
-**Move card:** "Put the leader inside the ring. Name the job. Ask: is it a duty or a shout?" **New case:** A made-up swim-lesson helper holds a rope for beginners, hands out floats and asks each child, "Which float do you want?" Children place the helper in the ring of lesson helpers, name the job, and say asking is the helper's duty, not a shout.
+**Move card:** "Put the leader inside the ring. Name the job. Ask: is it a duty or a shout?" **New case:** A made-up swim-lesson helper holds a rope for beginners, hands out floats and asks each child, "Which float do you want?" Put the helper inside the ring. Match the helper to handing out floats. Sort asking about floats as a duty and shouting 'Give me your turn!' as an unfair order.
 
 ## Group B, H, I: reason and closing
 
-**Move card:** "Cover the name. Read one action. Say the quality. Then say why it matters." **New case:** A made-up market leader sets out boxes so a neighbor with a cane can reach the stall. Claim: "She cares." Reason: the action. Closing: back to the claim.
+**Move card:** "Cover the name. Read one action. Say the quality. Then say why it matters." **New case:** A made-up market leader sets out boxes so a neighbor with a cane can reach the stall. Claim: "She cares." Connect the action to care. Finish the piece with a closing about why care matters. For a name alone explain how moving boxes helps the neighbor.
 
 ## Group C, D: order and helpers
 
-**Move card:** "First, then, so. Who else did a job?" **New case:** A made-up trail group sees a fallen branch on the path, moves it with two helpers, so walkers can pass. Children say it in order and name the helpers.
+**Move card:** "First, then, so. Who else did a job?" **New case:** A made-up trail group sees a fallen branch on the path, has a leader guide two helpers in moving it, so walkers can pass. Children say it in order and name the helpers.
 
 ## Group E, M: asking and answering
 
-**Move card:** "Ask what someone did. Answer with a word from the question." **New case:** A made-up poster group paints signs for a fair. Pairs ask "What did the group paint?" and answer "The group painted signs."
+**Move card:** "Ask what someone did. Answer with a word from the question." **New case:** A made-up poster group paints signs for a fair. Sort "Do you like the signs?" from the action question "What did the group paint?" (signs). Use the pair cards too. "Who helped?" (the poster group). "So what changed?" (the fair had signs).
 
 ## Fresh try for everyone
 
-Each child retries a piece about a leader from the chart on a new made-up case: a leader asks a quiet member what they think, then changes a plan. The heard pairs are chosen from the rotating six. Credit: all cases are made up and said to be made up.
+Read aloud. "The park group saw litter. Its leader gave each helper a job. The helpers picked up the litter, so the park was tidy." Give each child the park pictures. Work alone before partners exchange questions. Look for the group problem, assigned jobs and result in order, a quality supported by an action and a closing linked to that quality. Accept any supported quality. Keep this practice separate from pending day 30 observations.
 
 ## For the teacher
 
