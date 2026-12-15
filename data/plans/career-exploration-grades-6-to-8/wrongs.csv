@@ -159,3 +159,8 @@ s03-Q2a,Each square covers one tile.,,,x,"Read the linked evidence once. The ord
 s03-Q3a,Both routes must use the same rates.,,,G,Read the linked evidence once. Use the matching rates for each order. Judge the dispatch choice against the student's own totals. Accept either in a fuel tie if timely.
 s03-Q8a,Both need a college degree first.,,,C,Read the linked evidence once. Credit school results linked by notice independently of route names.
 s03-Q10a,I added a path.,,,M,Read the linked evidence once. The added option changes or confirms a choice for a stated reason.
+s03-P31-1,Pick the biggest wage.,,,B,Identify a relevant feature beyond pay.
+s03-P36-1,Starting pay in this town.,,,A,"Keep national coverage, annual median and observation date together."
+s03-P37-1,Fifty boards with nothing extra.,,,F,Use eight hundredths of the base and report only the extra.
+s03-P39-1,Both jobs take effort.,,,I,Connect a specific reading action to a delivery result.
+s03-P40-1,Two minutes per mile and 1.5 gallons per mile.,,,G,Divide both quantities by the same mileage and keep both units.
