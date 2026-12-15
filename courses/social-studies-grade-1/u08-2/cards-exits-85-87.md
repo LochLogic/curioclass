@@ -7,16 +7,24 @@ credit: ours
 ---
 # Exit cards, days 85 to 87
 
-Each exit has a paper card every child marks and a spoken question heard from the rotating six. Say aloud first: "These people and shops are made up. These cards are practice." Print "invented for practice" in small letters at the bottom. Keep closed until the day. No card reuses a teaching card or a repair card.
+Keep these teacher cards hidden until the exit. Use the printed ticket as the only answer sheet. Sketch the pictures above its labels before copying. Read the invented case and point to the choices in order. Give everyone a silent first mark. Use one spoken prompt for the whole class, as noted on the record sheet. Every child shows the response at once. Scan all tables and accept speech, signs or pointing. Use the day's key after collecting.
 
-## Day 85 exit card
+## Day 85
 
-**Pictures:** Neri with 5 tokens; a show card, 3 tokens; a puzzle card, 4 tokens. **Read aloud:** "Neri has 5 tokens. The show costs 3. The puzzle costs 4." **Mark:** circle yes or no, can Neri pay for both. **Spoken (one ask, chosen by the record sheet), with a new case, Nia with 6 tokens, a book at 2 and a game at 5:** "Can Nia pay for both? Count the tokens to show how you know." or "What does Nia get and what does it cost if Nia picks the book?"
+Invented for practice. Neri has 5 tokens. A show costs 3 and a puzzle costs 4. Can Neri pay for both? Circle yes or no.
 
-## Day 86 exit card
+Show Neri's five tokens, the show and puzzle. Collect before reading about Nia. Everyone shows the total and supply on fingers in turn or mimes the purchase and signals its cost.
 
-**Pictures:** Dev ranks chalk first, a spinning top second and a marble third; Dev buys only the chalk. **Read aloud:** "Dev ranks the chalk first, the top second and the marble third. Dev buys the chalk." **Mark:** circle the next best thing given up. **Spoken (one ask):** "Why is that the one given up?" 
+Invented for practice: Nia has 6 paper tokens. A book costs 2 tokens and a game costs 5 tokens. Spoken, one ask chosen by the record sheet: Can Nia pay for both? Count the tokens to show how you know. Or: What does Nia get and what does it cost if Nia picks the book?
 
-## Day 87 exit card
+## Day 86
 
-**Pictures:** two plum stalls, each with a card it made itself. Stall A: "Our price is 6 dollars. We plant a tree for every basket we sell." Stall B: "Our price is 4 dollars." A buyer who likes trees and a buyer who wants the lowest price stand between the stalls. **Read aloud** both cards and say the stalls and cards are made up. **Mark:** circle the buyer who might still pick Stall A. **Spoken (one ask):** "Why might another buyer pick Stall B?" or "Does Stall A's card prove it plants trees?"
+Invented for practice. Dev can buy one thing and buys chalk. Circle the next best thing Dev gave up. First chalk   Second spinning top   Third marble. Show why.
+
+Show the three ranked pictures. Everyone gives a reason by showing the rank on the ticket.
+
+## Day 87
+
+Invented for practice. Both stalls sell plums. A asks 6 dollars and claims it plants trees. B asks 4 dollars. Circle who might still pick A. Tree lover   Lowest price buyer. Show why someone might pick B or whether A's card proves planting.
+
+Read both stalls' own cards. A says it plants one tree per basket. B says a basket costs 4 dollars. Everyone marks the price clue or signals yes with one finger or no with a fist for whether the card alone proves planting. Accept an explanation by voice or sign.
