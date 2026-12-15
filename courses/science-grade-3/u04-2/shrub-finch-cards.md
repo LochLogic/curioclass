@@ -30,7 +30,7 @@ Chicks were seen at 9 of 12 nests.
 
 ## Statement cards
 
-Sort each statement onto a shelf: survive, find a mate, or have young.
+After showing the counts, sort with a partner: survive, find a mate, or have young.
 
 - The shrubs with thorns kept more leaves.
 - Hawks found bright males more often.

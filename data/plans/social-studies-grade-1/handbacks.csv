@@ -190,44 +190,44 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s06-E12 s06-E13 s06-E13b,Groups,1,E,item 5 group; D goes to the same group
 67,68,s06-E14 s06-E15 s06-E16,Groups,1,G,item 6 group; C and M go to the same group
 69,70,s07-X69,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
-69,70,s07-X69b,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
+69,70,s07-X69b,Warm-up,0,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 70,71,s07-X70,Warm-up,4,M,sort four question cards onto a fact we can look for and what someone likes
-71,72,s07-X71,Return,5,J,a fresh note on the two-sided shows and does not show card; error C: add one more adult to the helper web
+71,72,s07-X71,Warm-up,5,J,a fresh note on the two-sided shows and does not show card; error C: add one more adult to the helper web
 72,73,s07-X72,Warm-up,3,D,put each reason beside its view and say it back on a fresh pair
-72,73,s07-X72b,Warm-up,3,D,put each reason beside its view and say it back on a fresh pair
+72,73,s07-X72b,Warm-up,0,D,put each reason beside its view and say it back on a fresh pair
 73,74,s07-X73,Warm-up,3,I,rehearse one slip each with two paper boxes
 74,75,s07-X74,Warm-up,4,H,"sort safe and unsafe step cards, with the stop-and-tell rule"
 75,76,s07-X75,Warm-up,3,G,sort what a person has and what a person does; error B: match a quality card to a detail card
 76,77,s07-X76,Warm-up,4,L,two then-and-now pictures and a row for what stayed
-76,77,s07-X76b,Warm-up,4,L,two then-and-now pictures and a row for what stayed
+76,77,s07-X76b,Warm-up,0,L,two then-and-now pictures and a row for what stayed
 77,78,s07-X77,Warm-up,4,C,put the helper at each scale on the strip; errors O and J: relabel plan and record
-76,78,written task: day 76 judgment sheet with the teachers stamp,Return,5,B,each child changes or adds one thing; the revised sheet counts for item 2
+76,78,written task: day 76 judgment sheet with the teachers stamp,own,5,B,each child changes or adds one thing; the revised sheet counts for item 2
 78,80,s07-X78,Return,3,E,lay the baseline beside the day 78 drawing; error K: ask for the date on each picture
 79,80,"marked packets, items 1 to 6",Return,2,,each child sees the packet with marks and a picture of the move for the part missed
 79,80,s07-E1 to s07-E6 by most-missed item,Reteach,10,,"groups by most-missed item; written moves A, N, F; B; L; O, J; H, P; B"
-81,82,s08-X81,Reopen,3,A,"two new cards, caring at home and a paid cleaner, work? paid?; if many missed the 3 minutes are the repair"
-81,82,s08-X81b,Reopen,3,A,"two new cards, caring at home and a paid cleaner, work? paid?; if many missed the 3 minutes are the repair"
-82,83,s08-X82,Reopen,2,I,one new three-worker chain or three pay cards; error J with it; if many missed the 2 minutes are the repair and retrieval takes 1
-83,84,s08-X83,Reopen,3,B,"an object card beside an action card, on new pairs"
-82,84,written task: My Earning Page returned with written picture feedback,Reopen,1,,item 1 record; collected at the start of 83
-82,84,written task: My Earning Page revision,Supported work,5,H,one change or addition each; if many show H the first 2 minutes are a month strip with one token card per month
-84,85,s08-X84,Reopen,2,K,two new price tags and pictures to match; error L with it
-85,86,s08-X85,Reopen,2,C,new cards and tokens
-85,86,s08-X85b,Reopen,2,C,new cards and tokens
-84,86,written task: My Flyer Page returned with written picture feedback,Reopen,1,,item 2 record; collected at the start of 85
-84,86,written task: My Flyer Page revision,Supported work,5,L,one change or addition each while the teacher circulates
-86,87,s08-X86,Reopen,4,M,"a new ranked set, price on one card, given-up on another; error N with it"
-86,88,written task: My Choice Mat returned with written picture feedback,Reopen,1,,item 3 record; collected at the start of 87
-86,88,written task: My Choice Mat revision,Supported work,4,M,"one change each, the teacher circulating"
-87,88,s08-X87,Reopen,3,D,"a new pair of shop cards, a buyer might choose A because, another B because"
-88,89,s08-X88,Reopen,4,E,"three new reason cards in three hoops, which can wait; error O with it"
-88,89,s08-X88b,Reopen,4,E,"three new reason cards in three hoops, which can wait; error O with it"
-89,90,s08-X89,Reopen,4,Q,"a record card for a new saver, a loan arrow out and a repayment arrow back; errors F and R with it"
-87,90,written task: My Two Shops Page returned with written picture feedback and revised,Supported work,5,D,item 4 record; collected at the start of 88; revised in the same five minutes as item 5
-88,90,written task: My Saving Page returned with written picture feedback and revised,Supported work,0,E,"item 5 record; collected at the start of 89; the same five minutes as item 4, so no extra minutes"
-90,91,s08-X90,Reopen,3,P,"a new set of 8 tokens, one jar each; if many missed all the repair minutes are P"
-89,91,written task: My Bank Page returned with written picture feedback,Reopen,1,,item 6 record; collected at the start of 90
-89,91,written task: My Bank Page revision,Supported work,5,F,one change each; the revised page is item 6's record
+81,82,s08-X81,Warm-up,3,A,"two new cards, caring at home and a paid cleaner, work? paid?; if many missed the 3 minutes are the repair"
+81,82,s08-X81b,Warm-up,0,A,Same repair as the picture mark. Count the time once.
+82,83,s08-X82,Warm-up,2,I,"One corn chain for skill and pay, errors I and J. Contrast volunteering if needed."
+83,84,s08-X83,Warm-up,3,B,"an object card beside an action card, on new pairs"
+82,84,written task: My Earning Page returned with written picture feedback,Warm-up,1,,item 1 record; collected at the start of 83
+82,84,written task: My Earning Page revision,On your own,5,H,One change or addition each. Use the first two minutes with the error H group for Tavi's monthly salary strip.
+84,85,s08-X84,Warm-up,2,K,"Trace spoon, bell and cup tags on the new flyer. Repair K and L together."
+85,86,s08-X85,Warm-up,2,C,new cards and tokens
+85,86,s08-X85b,Warm-up,0,C,Same repair as the picture mark. Count the time once.
+84,86,written task: My Flyer Page returned with written picture feedback,Warm-up,1,,item 2 record; collected at the start of 85
+84,86,written task: My Flyer Page revision,On your own,5,L,one change or addition each while the teacher circulates
+86,87,s08-X86,Warm-up,4,M,"a new ranked set, price on one card, given-up on another; error N with it"
+86,88,written task: My Choice Mat returned with written picture feedback,Warm-up,1,,item 3 record; collected at the start of 87
+86,88,written task: My Choice Mat revision,On your own,5,M,"one change each, the teacher circulating"
+87,88,s08-X87,Warm-up,3,D,"a new pair of shop cards, a buyer might choose A because, another B because"
+88,89,s08-X88,Warm-up,4,E,"three new reason cards in three hoops, which can wait; error O with it"
+88,89,s08-X88b,Warm-up,0,E,Same repair as the picture mark. Count the time once.
+89,90,s08-X89,Warm-up,4,Q,"a record card for a new saver, a loan arrow out and a repayment arrow back; errors F and R with it"
+87,90,written task: My Two Shops Page returned with written picture feedback and revised,On your own,5,D,item 4 record; collected at the start of 88; revised in the same five minutes as item 5
+88,90,written task: My Saving Page returned with written picture feedback and revised,On your own,0,E,"item 5 record; collected at the start of 89; the same five minutes as item 4, so no extra minutes"
+90,91,s08-X90,Warm-up,3,P,"a new set of 8 tokens, one jar each; if many missed all the repair minutes are P"
+89,91,written task: My Bank Page returned with written picture feedback,Warm-up,1,,item 6 record; collected at the start of 90
+89,91,written task: My Bank Page revision,On your own,5,F,one change each; the revised page is item 6's record
 91,92,"revised records for items 1 to 6, and the record sheet's missing spoken explanations",Missing,10,,"items 1 to 6 are scored from the revised records of days 84, 86, 88, 90 and 91; at most ten children, one minute each; scoring is 20 teacher minutes after class"
 92,93,"marked records and the day 92 packet items, with written picture feedback",Return,5,,"each child sees their own look-fors; the class sees which letters were missed most, never named children"
 92,93,s08-E1a to s08-E8 by most-missed letter,Reteach,10,,"at most four groups, most-missed letter first; letters by item: H item 1, L item 2, M item 3, D item 4, E item 5, F item 6, P item 7, G item 8"
@@ -253,3 +253,5 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s06-X62b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
 64,65,s06-X64b,own,0,E,Return the explanation with the mark. Use the same repair and record only evidence shown.
 65,66,s06-X65b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
+76,78,s07-P76-3,own,0,B,Same five minutes as the returned day 76 judgment sheet. Revise quality or detail before it counts for item 2.
+91,93,s08-X91,Reteach,0,G,Include the claim repair in the same ten minutes as the day 92 groups or parallel pair work. No teaching on day 92.

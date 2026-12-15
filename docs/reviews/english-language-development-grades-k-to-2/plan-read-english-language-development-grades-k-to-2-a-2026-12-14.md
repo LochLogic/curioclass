@@ -102,3 +102,38 @@ Keep unobserved evidence blank, prepare separate response sets for partners and 
 ## Gate
 
 The course baseline ran 16 checks and exited 0. It reported nonzero results for index-reports and plan-links and one existing course lint line, “style not followed by.” It printed no new course failures. The runner owns the after-job rerun.
+
+## Fixes applied (2026-12-14)
+
+1. **Applied.** Replaced five replies with a 50-second cart explanation and a 50-second chair lesson. Kept all criteria and ten two-minute visits.
+2. **Applied.** Restored one 45-second T retell with criteria previewed and both S roles intact.
+3. **Applied.** Gave W one commission with self-paced picture cues and time labels before visits.
+4. **Applied.** Removed the part-fact cue from E23. The child gives an example before explaining the form.
+5. **Applied.** Changed E100 to a matched landing comparison. Only cover varies across the observations.
+6. **Applied.** Changed E74 to lamp light and flowers with both full sets of pieces.
+7. **Applied.** Limited E75 to reported needs. Water is shared and air is unmentioned.
+8. **Applied.** Gave E73 two hanging plants with separate sources and a striped target pot.
+9. **Applied.** Removed the subject from T. I3, T and W now distinguish jug water and lamp light from alternatives. This keeps the two needs supported by sk-living-needs.
+10. **Applied.** E17 now elicits a name before blank-tag placement and records each separately.
+11. **Applied.** Kept drawing and identification with wagon listeners. Reserved the speaker’s explanation for the crown.
+12. **Applied.** Replaced practice explanations with enactment. E56 asks about Val’s actual order.
+13. **Applied.** Used arrival pictures for practice and a second visitor missing the puzzle location for E43.
+14. **Applied.** Reserved the round outline for I3. Taught long with handles and moved H to feedback.
+15. **Applied.** E68 now preserves a child-chosen action, because and a matching reason. Only heard speech receives a speech mark.
+16. **Applied.** Included review within the first exchange on 3, 7, 13 and 18 and specified the general overlap.
+17. **Applied.** Counted retrieval in the first exchange, including wash, audience and wall rounds.
+18. **Applied.** Changed I3 to a help request without supplying the question structure.
+19. **Applied.** Restored 15 guided, five independent and seven exit minutes after setup on 113.
+20. **Applied.** Added one-adult probe slots on 19, independent question assembly and advance access coverage.
+21. **Applied.** Limited E44 art to the empty stand and added a neutral face to the oral preview.
+22. **Applied.** Held a dated kite picture for E39 and supplied it on the home route.
+23. **Applied.** Moved E5 feedback to 6 and reduced live sampling on tight single cues.
+24. **Applied.** Gave all pairs parallel dictation, six recorded labels and a return on 56.
+25. **Applied.** Changed E80 to ears and food while preserving the child’s own label audit.
+26. **Applied.** Flagged the weather substitutions at 73 through the equivalent repair and retry on 85.
+27. **Applied.** Moved class dictation to pairs and sampled two branches within the existing partner time.
+28. **Applied.** Specified the controls and the gentle versus stronger question on E93.
+29. **Applied.** Gave each starting pair a private layout and checked destinations from speech before uncovering.
+30. **Applied.** Separated the retry shapes and practice exclusions for R30 and R113.
+31. **Applied.** Collected closed packets at station departure to protect both E58 turns.
+32. **Applied.** Added a final-minute check by repaired form alongside the common retries. Unobserved forms remain open.

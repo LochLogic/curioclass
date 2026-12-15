@@ -13,4 +13,4 @@ Say aloud: "These are invented for practice." Plain black line drawings on white
 
 **Need light from elsewhere (five):** a pillow, a spoon, a rock, a book, a shoe.
 
-Each group lays ten cards under two headings, makes its own light and needs light from elsewhere; each child places two and says why.
+Shuffle once. Use the same order at every table. Everyone signals the category before each placement. Each group lays ten cards under two headings, makes its own light and needs light from elsewhere; each child places two and says why.

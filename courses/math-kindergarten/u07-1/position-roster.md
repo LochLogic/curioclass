@@ -10,7 +10,7 @@ credit: All ours.
 
 Use one copy as the class roster. Replace class-list numbers with names privately. Each row is one 45-second ask; a child marks that target during the same turn. Keep the other panels covered. A home-language response or usual communication counts with its support recorded. A mark never establishes an unheard word.
 
-Twenty turns on 120/121 take fifteen minutes plus one reset. Twenty-eight on each of 122 to 126 take twenty-one plus one reset. Connected work supplies ten minutes on 120 and twelve on 121 to 126; centers supply six, four, then ten daily. Launch familiar independent mathematics before interviewing. Unit 6 response and E122 question turns are sequential teacher blocks.
+Use both On your own parts. Twenty cells on days 120 and 121 take fifteen minutes plus one reset. Split those minutes 8 and 8 on day 120, then 15 and 1 on day 121. Twenty-eight cells take 21 minutes plus one reset. Split those minutes 16 and 6 on days 122 and 123, 11 and 11 on 124, 12 and 10 on 125 and 14 and 8 on 126. Start after two minutes with the repair group on days 121 and 124 to 126. Complete this roster before the unit 6 response or sign questions.
 
 Written feedback returns next day for five independent revision minutes while another child is heard. No teacher-led repair runs concurrently. Keep the first response, exact words, help, feedback, revision and judgment date. Scale: shown, shown with help, not yet seen.
 

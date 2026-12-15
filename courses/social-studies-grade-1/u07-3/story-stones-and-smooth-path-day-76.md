@@ -18,7 +18,7 @@ Long ago, neighbors laid stepping stones across a muddy field so people could cr
 1. **Long ago:** stepping stones across a muddy field.
 2. **Later:** a smooth path across the same field.
 
-Place the two pictures in order. Say what changed (stones, then a smooth path; neighbors, then town helpers) and what stayed (someone making a way for people to walk across the field). A row on the chart is kept for "what stayed".
+Give each child both pictures. Scan every change or same card for surface, workers and purpose before moving on. Say what changed (stones, then a smooth path; neighbors, then town helpers) and what stayed (someone making a way for people to walk across the field). A row on the chart is kept for "what stayed".
 
 ## A helper account (read aloud, day 76)
 
@@ -26,4 +26,4 @@ Say aloud: "A real account could not be checked, so this one is made up." Print 
 
 Ms. Hale lives on Elm Street. Wet leaves made the sidewalk slippery. Ms. Hale asked the neighbors to help. One Saturday they swept it together. Now the sidewalk is safe to walk on.
 
-Class says the problem (a slippery sidewalk), what she did (asked the neighbors, and they swept together) and a quality (cooperate or caring, with that detail).
+Model connecting the problem (a slippery sidewalk), what she did (asked the neighbors, and they swept together) and a quality (cooperate or caring, with that detail).

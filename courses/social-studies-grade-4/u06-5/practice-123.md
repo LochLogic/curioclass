@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark the Minneapolis resource. Finish the chart alone. Keep Side 2 covered until called.
+
 Record one supported connection for each regional account.
 
 ________________________________________________
