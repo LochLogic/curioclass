@@ -148,18 +148,18 @@ from_day,to_day,what,where,minutes,error,note
 100,101,revised paragraph,edit,5,J,the revised paragraph is edited with the checklist
 101,102,R4 and R5 feedback,correct,4,J,returned with the 98 feedback; each child corrects one thing
 101,103,"paragraph, slips and record sheets of 99 to 101",repair,30,C,sorted into four repair groups by commonest letter
-102,105,typed sentence and written feedback,stations,2,,one pair retypes its revised sentence at the shared keyboard
+102,105,typed sentence and written feedback,On your own: poster stations,2,,one pair retypes its revised sentence at the shared keyboard
 105,107,poster feedback,hand,5,C,"one comment a child, written after class on 106"
-105,108,poster,revise,25,AE,change at least one fact or word with a source letter
-107,108,cycle 18 check misses,repair,5,AO,the commonest miss beside the right word
+105,108,poster,On your own: revise poster,25,AE,change at least one fact or word with a source letter
+107,108,cycle 18 check misses,opening repair in Foundations,5,AO,the commonest miss beside the right word
 112,113,comparison answer,quiet,5,X,revise after written feedback
 113,116,written feedback on the talk,hand,5,O,one component to retry
 113,116,talk record sheet of groups 1 and 2,response,16,P,response groups made from the panel sheet
 115,116,talk record sheet of group 3,response,16,Q,response groups made from the panel sheet
-116,117,story feedback,revision,5,Z,the last revision of the written story
+116,117,story feedback,On your own: story revision,5,Z,the last revision of the written story
 112,118,comparison answer,formal,15,X,each group revises its 112 comparison with the written feedback
 117,118,written note on the 117 recording,feedback,15,V,a short rerecording of a phrase
-118,119,"day 118 exit s03-X118 and X118b, the four children not heard",retry,3,,"hear the four, 45 seconds each plus change-over"
+118,119,"day 118 exit s03-X118 and X118b, four follow-up speakers",Retrieval,3,,"All answer on 118. Hear four for follow-up talk only, 45 seconds each including movement."
 101,102,s03-X101 caption and entry (opening repair),opening repair,5,J,"find the entry first, then compare the letters, on a fresh draft"
 102,103,cycle 17 check sheets (commonest miss),opening repair,5,Y,the commonest miss written beside the right form
 119,120,s04-X119v2 order of the winter cards (opening repair),opening repair,5,A,lay the three cards and tell the story with finger pointing

@@ -65,3 +65,22 @@ Counts are per numbered finding. Six FIRM and seven SOFT originated in sections.
 All 86 daily allocations add to 30 minutes. The time findings concern what fits inside the parts. I counted simultaneous pairs concurrently, each teacher visit once, and separate prompts with a response pause as separate asks. Every listed exit and end item has a shape note. The three-day visit rosters cover 30 children on paper. The planned-only qualifications at u09-1.md:345, u10-1.md:338, u11-1.md:405 and u12-1.md:387 apply to the earlier routines. Filtered ledger matches include the picture vote, claim chart, job relay, Tell and Ask, echo game visit, hidden listener, heading, caption, chart sweep and class sky report.
 
 The sections provide oral access, picture or one-word responses, frame withdrawal, retained accommodations and invented or supplied cases without personal disclosure. Source and rights checks here cover what field 10 names or leaves pending. I could not verify unseen host records, completed artwork, credits or classroom pacing. No day files or source tables were inspected. Days 246 to 248 and 296 onward are outside these four sections. The course gate stored a baseline with one existing failure and no new lines.
+
+## Fixes applied (2026-12-14)
+
+1. **Applied.** Moved the E241 fold-over demonstration to the opening and left all eight solo minutes free for visits.
+2. **Applied.** Gave each maker five independent minutes on 291 and kept the exit at seven.
+3. **Applied.** Changed E229 to moving or still and heard or no sound heard, reserving volume for 231.
+4. **Applied.** Separated likeness and difference at 5 and 6 and retimed the comparison within the two-minute visit.
+5. **Applied.** Kept the planned design review and taught repeating gestures as a new meaning on 235.
+6. **Applied.** Rebalanced 287 to seven partner and seven solo-block minutes, including 5½ on the page.
+7. **Applied.** Embedded the third review minute in 270 page setup and specified it in field 8.
+8. **Applied.** Routed both step and purpose gaps on 284 and 285. Added the reader model and second-picture check on 292.
+9. **Applied.** Added an opening scan and a common contrast before grouping in all four sections. E220 now retains a private reason link.
+10. **Applied.** Replaced tower rehearsal with separate garden details on 269.
+11. **Applied.** Mixed the fruit strips, reversed an icon end and added an uncounted picture.
+12. **Applied.** Showed the waiting player’s patch and required the benefit of finding its matching space.
+13. **Applied.** Clarified the shared bin question and the check for a rug-only response.
+14. **Applied.** Aligned the overview and sample with audibility at a common later mark.
+15. **Partly.** Indexed six band slots and two strip slots, with trial criteria, drawing rules and release checks. No dated classroom trials were supplied. Keep all eight open for the host teacher.
+16. **Applied.** Added wait notes and immediate recall checks in the existing order groups, preserving the original observations.
