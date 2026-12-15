@@ -12,7 +12,7 @@ Print "made up, for practice" on invented cards. Read every line aloud once.
 ## Day 113 repair (S from day 112, and retrieval from day 53)
 
 S: one more request from the same 1774 petition, not the clause read on day 112: "that we may obtain our Natural right our freedoms." Summary: we ask to get our natural right to be free. (Founders' Constitution, U5Q.) Name the action and the purpose.
-Retrieval: A fisher wants bread, but the baker does not want fish. How could money help? Money is accepted by everyone, so the wants need not match.
+Retrieval: A potter wants bread, but the baker does not want pots. How could money help? Money is widely accepted, so the wants need not match.
 
 ## Fishing
 
@@ -24,15 +24,15 @@ A shipyard builds boats from timber. Boats help fishers and carriers. Fishers an
 
 ## Barter
 
-Barter is a trade of goods or services with no money. Clare the sailmaker, made up, has a sail and wants corn. A farmer has corn and wants a sail. They swap, no coins. Pairs trace one more swap, no coins (I).
+Barter is a trade of goods or services with no money. Clare the sailmaker, made up, has a sail and wants corn. A farmer has corn and wants a sail. They swap, no coins. Each child marks the swap with no coins.
 
 ## Link card (made up)
 
-Fen Boat Yard builds boats. Seth fishes from a Fen boat. Dora sells his cod at the dock. Pairs link the builder, the fisher and the seller (AD).
+Fen Boat Yard builds boats. Seth fishes from a Fen boat. Dora sells his cod at the dock. Each child traces both links before comparing with a partner.
 
 ## Day 114 repair
 
-AD: a fresh made-up card: a net maker, a trawler and a market seller. I: trace one fresh swap, goods for goods.
+AD: a fresh made-up card: a net maker, a fisher and a market seller. During independent work, I: trace one fresh swap, goods for goods.
 
 ## A simplified network, labeled so
 
@@ -62,9 +62,9 @@ Salem merchants sent fish, livestock and lumber to the Caribbean, and ships came
 
 In 1609 Henry Hudson reached New York Bay. In 1624 the Dutch set up a fur trading station on Governor's Island. In 1625 they founded New Amsterdam in Lower Manhattan. (National Park Service, U5T.) On the day 94 map it is labeled New Netherland. The same chain.
 
-## Pairs: Tern Landing, made up
+## On your own: Tern Landing, made up
 
-Tern Landing has a long dock, a sheltered cove and a market. Fill the chain: harbor, work, trade. Say why workers were needed there (W).
+Tern Landing has a calm bay, one wharf and a weekly market. Fill the chain: harbor, work, trade. Say why workers were needed there (W).
 
 ## Day 116 repair (W)
 
@@ -76,7 +76,7 @@ Tail at the start dot. A legend with two marks: a circle for goods and an arrow 
 
 ## A documented route
 
-In 1764 the schooner Pembroke came back to Salem from Dominica, a Caribbean island, with sugar, coffee and molasses. (National Park Service, U5S.) The page does not say where the trip began. Trace one arrow on tracing paper over a printed map, from Dominica to Salem. Mark the goods with circles. Name each leg's direction.
+In 1764 the schooner Pembroke came back to Salem from Dominica, a Caribbean island, with sugar, coffee and molasses. (National Park Service, U5S.) The page gives no outward leg. Trace one arrow on tracing paper over a printed map, from Dominica to Salem. Mark the goods with circles. Name the direction of this return trip.
 
 ## Record
 

@@ -7,6 +7,8 @@ credit: ours
 ---
 # Teacher key: mid-unit sheet
 
+Score every child’s own responses after collection. Allow ten minutes per task. Record any dictated answers during the task. Use only revised work for the retained parts.
+
 Teacher only. Never hand to children. Score each prompt 2, 1 or 0 after class from the sheet and the revised folder.
 
 Records each prompt is scored from: M4 and M4b, the revised day 95 and day 96 records; M5, the day 100 record (2 for one group with its reason, 1 for a group or reason alone); M6 and M5b, the answers each child wrote under the day 104 cues on the day 101 and day 103 records (nothing is asked on day 105); M7, the day 102 record; M8, the day 103 record (a reason to look at later evidence is a plus).

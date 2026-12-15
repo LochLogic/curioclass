@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Read aloud. Six picture cards, two of each kind. Pairs sort them by kind, then say which pairs can be compared.
+Read aloud. Six picture cards, two of each kind. Show the hare counts first. Sort in pairs. Write your own rows.
 
 ## The cards
 

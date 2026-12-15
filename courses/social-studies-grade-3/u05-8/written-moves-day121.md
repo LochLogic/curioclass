@@ -7,11 +7,11 @@ credit: ours
 ---
 # Written moves for day 121 groups
 
-Teacher only. Each group works from its written move on a fresh case (cards-day121-fresh.md). No dossier text is reused.
+Give each group only its move and practice card. Everyone points to evidence before discussing it. Keep exit passages covered.
 
 ## Group A: timeline and centuries (A, AA, K)
 
-Read the strip. Mark each band with its years. Say which years two bands share. Fix any missed idea on the fresh strip. (Teacher only: the salt house and the cooper's yard share 1690 to 1710.)
+Read the strip. Mark each band with its years. Say which years two bands share. Fix any missed idea on the fresh strip.
 
 ## Group B: sources and claims (C, J, AG, AH)
 
@@ -25,4 +25,4 @@ Read the fresh passage. Write each effect with its own cause. Say whether each l
 
 Read the fresh passage. Say who was free and who was enslaved, and where. Say what the record shows and what it cannot show. Name one change and one thing that stayed.
 
-The explaining is the exit's work (E121b); the moves stop before it.
+Do the fresh passage alone. Finish the reason before you talk about your fix.
