@@ -13,7 +13,7 @@ For the next few weeks our class asks: how can our class help our community? Wit
 
 Nobody will be asked about their family, their money or their citizenship or immigration status. Any language is welcome and any day may be skipped.
 
-One easy thing to try: when you are somewhere shared, such as a library or a park, ask together, "What do you see? What do we need to find out?" There is nothing to send back to school.
+Each child shows an idea with a mark, a picture or words. At home, draw a shared place. Take turns pointing out what you notice. Nothing needs to come back.
 
 ## Spanish
 
@@ -21,4 +21,4 @@ Durante las próximas semanas nuestra clase se pregunta: ¿cómo puede ayudar nu
 
 A nadie se le preguntará por su familia, su dinero ni su ciudadanía o situación migratoria. Cualquier idioma es bienvenido y cualquier día se puede omitir.
 
-Algo fácil para probar: en un lugar compartido, como una biblioteca o un parque, pregunten juntos: "¿Qué ves? ¿Qué necesitamos averiguar?" No hay nada que devolver a la escuela.
+Cada estudiante muestra una idea con una marca, un dibujo o palabras. En casa, dibujen un lugar compartido. Por turnos, señalen lo que ven. No deben entregar nada.

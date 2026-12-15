@@ -12,8 +12,18 @@ rows: 32
 ---
 # Unit 2 record sheet: the sun, the moon and the stars
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's spoken exit; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Give each child a row. Record every child's Topic answer and Foundations spelling separately. In each exit column enter 2 for shown, 1 for shown with help or 0 for not yet seen after an attempt. Leave unobserved evidence blank. A child may pass in public and show you privately. Collect independent work before giving feedback. Keep records private.
 
-The end-of-unit columns (the check days and the last week) use the same marks. Write the date in the cell for any later attempt.
+Use the same scale for checks. Keep first and dated retry marks side by side. Practice alone earns no assessment mark. Copy this line for each child and day.
 
-Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+| Name and day | Retrieval | Guided response and next move | Topic item and mark | Station line | Dictation | Next group |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+Keep listening notes for talk separately. Record the six cycle samples on days 38, 43, 48, 53, 58 and 63 and the closing sample on day 68. Score letter forms from the kept pages. For discussion, observe two groups of five on 55, 57 and 59 and keep the corresponding revised turns on 56, 58 and 60. Transfer only observed components to the day 61 grid.
+
+| Name | Reading or discussion | Date and first attempt | Written feedback | Revised attempt and date | Component and mark |
+|---|---|---|---|---|---|
+| | | | | | |
+
+Use the second line also for each reading form on days 64 to 67. Attach the device record, original poem, revision and any day 75 retry.

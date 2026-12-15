@@ -190,18 +190,18 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s06-E12 s06-E13 s06-E13b,Groups,1,E,item 5 group; D goes to the same group
 67,68,s06-E14 s06-E15 s06-E16,Groups,1,G,item 6 group; C and M go to the same group
 69,70,s07-X69,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
-69,70,s07-X69b,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
+69,70,s07-X69b,Warm-up,0,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 70,71,s07-X70,Warm-up,4,M,sort four question cards onto a fact we can look for and what someone likes
-71,72,s07-X71,Return,5,J,a fresh note on the two-sided shows and does not show card; error C: add one more adult to the helper web
+71,72,s07-X71,Warm-up,5,J,a fresh note on the two-sided shows and does not show card; error C: add one more adult to the helper web
 72,73,s07-X72,Warm-up,3,D,put each reason beside its view and say it back on a fresh pair
-72,73,s07-X72b,Warm-up,3,D,put each reason beside its view and say it back on a fresh pair
+72,73,s07-X72b,Warm-up,0,D,put each reason beside its view and say it back on a fresh pair
 73,74,s07-X73,Warm-up,3,I,rehearse one slip each with two paper boxes
 74,75,s07-X74,Warm-up,4,H,"sort safe and unsafe step cards, with the stop-and-tell rule"
 75,76,s07-X75,Warm-up,3,G,sort what a person has and what a person does; error B: match a quality card to a detail card
 76,77,s07-X76,Warm-up,4,L,two then-and-now pictures and a row for what stayed
-76,77,s07-X76b,Warm-up,4,L,two then-and-now pictures and a row for what stayed
+76,77,s07-X76b,Warm-up,0,L,two then-and-now pictures and a row for what stayed
 77,78,s07-X77,Warm-up,4,C,put the helper at each scale on the strip; errors O and J: relabel plan and record
-76,78,written task: day 76 judgment sheet with the teachers stamp,Return,5,B,each child changes or adds one thing; the revised sheet counts for item 2
+76,78,written task: day 76 judgment sheet with the teachers stamp,own,5,B,each child changes or adds one thing; the revised sheet counts for item 2
 78,80,s07-X78,Return,3,E,lay the baseline beside the day 78 drawing; error K: ask for the date on each picture
 79,80,"marked packets, items 1 to 6",Return,2,,each child sees the packet with marks and a picture of the move for the part missed
 79,80,s07-E1 to s07-E6 by most-missed item,Reteach,10,,"groups by most-missed item; written moves A, N, F; B; L; O, J; H, P; B"
@@ -253,3 +253,4 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s06-X62b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
 64,65,s06-X64b,own,0,E,Return the explanation with the mark. Use the same repair and record only evidence shown.
 65,66,s06-X65b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
+76,78,s07-P76-3,own,0,B,Same five minutes as the returned day 76 judgment sheet. Revise quality or detail before it counts for item 2.

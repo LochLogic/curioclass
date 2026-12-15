@@ -5,6 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Correct the shelf label alone. Keep Side 2 covered until the exit.
 ---
 # Practice 130
 

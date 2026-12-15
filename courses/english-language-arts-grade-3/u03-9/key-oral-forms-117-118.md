@@ -7,7 +7,7 @@ credit: ours
 ---
 # Key: oral reading forms F117 and F118
 
-Teacher only. Do not print for children.
+Teacher only. Allow 30 seconds for purpose, two minutes for both readings and 45 seconds each for correction and decoding. Use the separate paper key for both exit items from every child. Do not print for children.
 
 F117, Where to Read. Purpose: find why the reading place changes. Answer: rain soaked the bench, so they use the covered doorway. Words to decode: invitation, sudden, covered (find one in the text). Pause after "another place" on the second reading. Misreading to offer for a self-correction: carrying for covered (the sentence "The carrying doorway is dry" fails meaning, so the child rereads).
 

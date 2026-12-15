@@ -5,7 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read the single prompt aloud; keep this independent paper task out of practice. Return with the daily ticket in the next Return and repair slot.
+teacher_note: Read the single prompt aloud; keep this independent paper task out of practice. Return with both splits in day 126 Warm-up for J.
 ---
 # Exit box
 

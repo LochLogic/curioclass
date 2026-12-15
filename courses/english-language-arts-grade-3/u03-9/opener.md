@@ -13,7 +13,11 @@ The last six days check what the unit taught and ask for a spoken report. Day 11
 
 ## How the days run
 
-Each day is 90 minutes. Days 114 and 115 are silent check days at the desk. Day 116 holds teacher listening while the class reads and rehearses. Days 117 and 118 hold four-minute turns at the teacher's table for fifteen children while the others work alone. Day 119 holds six groups of five at seven minutes each.
+Skills takes 30 minutes and Unit takes 60. On 116 use the 37-minute solo window for all 30 one-minute turns. On 117 and 118 hear 15 different readers per day for four minutes each. All 30 write both exits at desks. On 119 take six groups of five for seven minutes each.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
