@@ -11,7 +11,7 @@ credit: All ours.
 
 Teacher only. Print one student page per child at 18 point. It includes that day's practice sheet. Read every printed word aloud. These sheets supply partial or already-started square records. All invented scenes are for practice. Keep future exit and assessment masters sealed.
 
-- Day 68: [practice sheet](practice-68.md).
-- Day 69: [practice sheet](practice-69.md).
-- Day 70: [practice sheet](practice-70.md).
-- Day 71: [practice sheet](practice-71.md).
+- Day 68: [practice sheet](practice-68.md) for On your own.
+- Day 69: [practice sheet](practice-69.md) for On your own.
+- Day 70: [practice sheet](practice-70.md) for On your own.
+- Day 71: [practice sheet](practice-71.md) for On your own.

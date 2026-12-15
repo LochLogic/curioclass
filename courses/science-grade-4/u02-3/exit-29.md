@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.3
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Use the reverse for the blank retest table. Display the supplied drawing and original table. Return on day 30.
 ---
 
 # Day 29 exit ticket

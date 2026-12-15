@@ -33,7 +33,7 @@ Give each child their own sources, response sheet and work pages. In Warm-up sca
 - **R:** a new development ends everything before it.
 - **M:** Native nations exist only in the past.
 - **N:** all Native nations have the same practices.
-- **I:** a blank on a map cannot tell us who lived there.
+- **I:** a blank place on a map means no one was there (it does not: the mapmaker chose what to show).
 
 ## Supplies for the section
 

@@ -13,4 +13,4 @@ credit: ours
 | says what a government may and may not do | a power, and a limit |
 | may list rights | one right |
 
-Withdrawn after day 43.
+Check each part against the plan. Put away after day 43.

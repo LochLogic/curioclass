@@ -37,38 +37,38 @@ from_day,to_day,what,where,minutes,error,note
 14,16,day 14 and 15 checklists,Return and repair,1,,the look-for checklist and question stamp on the fresh day 14 and 15 work; the scored papers follow on day 17
 16,17,s01-X16c,Retrieve,2,,the resting parcel with two equal opposing arrows is drawn again and the cancelling said aloud
 16,17,s01-X16d,Retrieve,1,,the swinging bead is recalled in one sentence
-17,18,s02-X17b,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-18,19,s02-X18b,Return and repair,2,D,cross out every change but one in a proposed test
-19,20,s02-X19b,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-19,20,s02-X19,Return and repair,2,D,cross out every change but one in a proposed test
-20,21,s02-X20b,Return and repair,2,C,"draw both arrow pairs, a magnet and steel, then two magnets"
-21,22,s02-X21,Return and repair,2,B,sort four labeled records into pulled and not pulled
-21,22,s02-X21b,Return and repair,2,D,cross out every change but one in a proposed test
-22,23,s02-X22,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-22,23,s02-X22b,Return and repair,2,D,cross out every change but one in a proposed test
-23,24,s02-X23,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-23,24,s02-X23b,Return and repair,2,D,cross out every change but one in a proposed test
-24,25,s02-X24,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-24,25,s02-X24b,Return and repair,2,D,cross out every change but one in a proposed test
-25,26,s02-X25,Return and repair,2,E,rewrite a materials list as who needs what so that
-26,27,s02-X26,Return and repair,2,E,rewrite a materials list as who needs what so that
-26,27,s02-X26b,Return and repair,2,F,check a proposal card line by line against the printed allowance
-27,28,s02-X27,Return and repair,2,D,cross out every change but one in a proposed test
-27,28,s02-X27b,Return and repair,2,F,check a proposal card line by line against the printed allowance
-28,29,s02-X28,Return and repair,2,E,rewrite a materials list as who needs what so that
-28,29,s02-X28c,Return and repair,2,F,check a proposal card line by line against the printed allowance
-29,30,written task: day 29 interaction record,revise,7,,returned with written feedback; revised in a second color with the original kept and initialled
-29,30,written task: day 29 lid record,revise,8,,returned with written feedback; revised in a second color with the original kept and initialled
-29,30,s02-X29,Return and repair,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-29,30,s02-X29b,Return and repair,2,B,sort four labeled records into pulled and not pulled
+17,18,s02-X17b,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+18,19,s02-X18b,Warm-up,2,D,cross out every change but one in a proposed test
+19,20,s02-X19b,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+19,20,s02-X19,On your own,2,D,cross out every change but one in a proposed test
+20,21,s02-X20b,Warm-up,2,C,"draw both arrow pairs, a magnet and steel, then two magnets"
+21,22,s02-X21,On your own,2,B,sort four labeled records into pulled and not pulled
+21,22,s02-X21b,On your own,2,D,cross out every change but one in a proposed test
+22,23,s02-X22,On your own,0,D,"same two-minute repair as the turning plan, keep only one change"
+22,23,s02-X22b,On your own,2,D,cross out every change but one in a proposed test
+23,24,s02-X23,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+23,24,s02-X23b,On your own,2,D,cross out every change but one in a proposed test
+24,25,s02-X24,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+24,25,s02-X24b,On your own,2,D,cross out every change but one in a proposed test
+25,26,s02-X25,Warm-up,2,E,rewrite a materials list as who needs what so that
+26,27,s02-X26,Warm-up,2,E,rewrite a materials list as who needs what so that
+26,27,s02-X26b,On your own,2,F,check a proposal card line by line against the printed allowance
+27,28,s02-X27,Warm-up,2,D,cross out every change but one in a proposed test
+27,28,s02-X27b,On your own,2,F,check a proposal card line by line against the printed allowance
+28,29,s02-X28,Warm-up,2,E,rewrite a materials list as who needs what so that
+28,29,s02-X28c,On your own: lid record,2,F,check a proposal card line by line against the printed allowance
+29,30,written task: day 29 interaction record,On your own: revise,7,,returned with written feedback; revised in a second color with the original kept and initialled
+29,30,written task: day 29 lid record,On your own: revise,8,,returned with written feedback; revised in a second color with the original kept and initialled
+29,30,s02-X29,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+29,30,s02-X29b,On your own,2,B,sort four labeled records into pulled and not pulled
 31,33,day 31 record,feedback,2,,the six-tick checklist slip and its question stamp go back; the scored paper waits for day 36
 31,33,s02-E1,groups,3,D,cross out every change but one in a proposed test
 31,33,s02-E2,groups,3,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
 31,33,s02-E2,groups,3,C,"draw both arrow pairs, a magnet and steel, then two magnets"
 32,33,day 32 record,feedback,3,,the six-tick checklist slip and its question stamp go back; the scored paper waits for day 36
 32,33,s02-E4,groups,3,B,sort four labeled records into pulled and not pulled
-32,33,s02-E5,groups,6,E,rewrite a materials list as who needs what so that
-32,33,s02-E6,groups,6,F,check a proposal card line by line against the printed allowance
+32,33,s02-E5,On your own,6,E,rewrite a materials list as who needs what so that
+32,33,s02-E6,On your own,6,F,check a proposal card line by line against the printed allowance
 34,36,day 34 records,Return of feedback,2,,each child gets their record with one written next step
 34,36,c1-E34a,Repair groups,3,A,"group 1, 3 minutes with the teacher; cross out every change but one on the plan"
 34,36,c1-E34a,Repair groups,0,B,in the same 3 minutes as group 1 letter A; add tries until each way has three
@@ -295,12 +295,12 @@ from_day,to_day,what,where,minutes,error,note
 119,120,c3-E119d,Repair groups,5,X,"group 4, 5 minutes with the teacher; the scale and the two labels on a bare graph"
 119,120,c3-E119g,Repair groups,0,Y,"in the same 5 minutes as group 4 letter X; add usually, not always to a sentence"
 13,16,s01-X13e,Groups,0,,use the released cart response for the alternating positions group during the four rounds
-17,18,s02-X17,Return and repair,0,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
-18,19,s02-X18,Return and repair,0,D,cross out every change but one in a proposed test
-20,21,s02-X20,Return and repair,0,C,"draw both arrow pairs, a magnet and steel, then two magnets"
-22,23,s02-X22c,Return and repair,0,,lay a ruler across the gap and trace the arrow along it; say what none seen means
-25,26,s02-X25b,Return and repair,0,E,rewrite a materials list as who needs what so that
-28,29,s02-X28b,Return and repair,0,F,check a proposal card line by line against the printed allowance
+17,18,s02-X17,Warm-up,0,,trace the arrow start if needed during the gap review
+18,19,s02-X18,Warm-up,0,,contrast the string and the lean during the control review
+20,21,s02-X20,Warm-up,0,,revisit unlike ends when contrasting steel and magnet arrows
+22,23,s02-X22c,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
+25,26,s02-X25b,Warm-up,0,E,rewrite a materials list as who needs what so that
+28,29,s02-X28b,On your own: lid record,0,F,check a proposal card line by line against the printed allowance
 38,39,s03-X38b,Return and repair,0,,sort picked ears and a seed beginning to grow into harvest and new plant
 39,40,s03-X39b,Return and repair,0,,"redraw one cycle in two colors: the adult in one, the new animal in the other"
 40,41,s03-X40b,Return and repair,0,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
@@ -337,3 +337,6 @@ from_day,to_day,what,where,minutes,error,note
 32,36,day 32 scored papers,Return of feedback,0,,in the same minute as the day 31 papers; scores and the day 29 repair marks
 96,98,scored day 95 and 96 papers,Return and repair,1,,"the scored fresh papers, one day after the checklists, with the repair mark beside each score"
 116,120,scored day 115 and 116 papers,Return of feedback,1,,"the scored fresh papers go back into each folder, the first Return slot after the day 117 checklists"
+30,33,s02-X30,feedback,0,E,"return with checklists, use common misses to assign the existing E group"
+30,33,s02-X30b,feedback,0,F,"return with checklists, use common misses to assign the existing F group"
+30,33,s02-X30c,feedback,0,F,"return with checklists, use common misses to assign the existing F group"

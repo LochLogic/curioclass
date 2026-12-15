@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Use as a display frame only. Each child works on the student page. Do not print a second response sheet.
 course: social-studies-grade-3
 unit: 2.4
 version: draft, not yet taught
@@ -11,12 +12,12 @@ Name: ______________________
 
 My view is ______________________ because ______________________.
 
-Something that happened in our class: ______________________________.
+Something that happened in our class or school: ______________________________.
 
 I care about ______________________.
 
 ______________________ 's reason was ______________________.
 
-My partner says I told their reason the way they meant it:   yes   /   not yet
+My speaker checks my restatement during Share:   yes   /   not yet
 
-You may write, draw or tell the teacher at the side table. Nothing from home.
+You may write, draw or point. Nothing from home.

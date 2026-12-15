@@ -16,4 +16,6 @@ The day's rotating six read the card to you, two minutes each. Children read the
 - **Day 62.** played, he'd, zoo, bruise, clue, grew. Sentence: The crew would grow new food at the zoo.
 - **All the cycle's words (for the day 62 whole-cycle read).** zoo, room, food, youth, suit, bruise, clue, Sue, new, grew, crew.
 
-Partner word card for day 62: zoo, room, food, suit, clue, new, grew, crew. Dictated words: cool, new.
+Partner word card for day 62: zoo, room, food, suit, clue, new, grew, crew.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 62 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.

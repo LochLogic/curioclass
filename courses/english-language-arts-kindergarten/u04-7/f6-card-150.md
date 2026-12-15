@@ -7,7 +7,9 @@ credit: ours
 ---
 # Cycle check card F6, day 150
 
-Kept in the teacher folder; show it only at the small-group table on day 150. Keep it unseen until then. Each child gets about 50 seconds. Print "invented for practice" in small letters at the foot of the card.
+Kept in the teacher folder; show it only at the small-group table on day 150. Keep it unseen until then. Each child gets 90 seconds including moves. Print "invented for practice" in small letters at the foot of the card.
+
+**First, F150a.** Say long u and long o in mixed order. Each child points to u and o respectively. Record each match separately (AO). Give ten seconds here, ten each on side 1 and 60 on side 2.
 
 **Card, side 1 (F150b).** The three printed words: you, said, were. Ask: "Read each word." Mark each as read as printed.
 

@@ -13,7 +13,11 @@ Five days of 40 minutes. Day 33 traces one school rule and one town law back to 
 
 ## How the days run
 
-Each day opens with a five-minute return and repair for the most-missed letter of the day before, then teaches, then ends with one exit card (cards-exits-33-37.md). The day 34, 36 and 37 records are practice; each is kept for written feedback before day 46.
+Each teaching day starts with visible recall. Check every response before moving on. Model a missed step again and have everyone retry. Use the Warm-up for one repair of up to five minutes. Gather the children who need more help during On your own.
+
+Scan the law marks, read each duty and freedom jot, and check the recycling change before releasing children to work alone. On day 36 scan one or two fingers per setting card. On day 37 check discussion and decision marks before each child fills the chart. Keep individual records from days 34, 36 and 37 for written feedback before day 46.
+
+Use half slips. Collect day 34's third answer in the Exit box. Release only the current case at the exit. Everyone answers independently. Collect every response, including any Exit box. Allow about 15 minutes after class for 30 sets of exit responses.
 
 ## The ideas, at an adult's level
 

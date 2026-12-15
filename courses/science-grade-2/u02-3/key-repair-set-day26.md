@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-grade-2
 unit: 2.3
 version: draft, not yet taught
@@ -10,14 +11,16 @@ credit: ours
 
 Teacher only. Do not print for children.
 
-## Group A: words that say when
+## Events (A and B): words that say when
 
-**Key (teacher):** In one night, so fast.
+**Key (teacher):** In one night, so fast. Little by little, so slow.
 
-## Group B: which card decides
+## Designs (C and D): which card decides
 
 **Key (teacher):** The bars from matched tests.
 
-## Group C: at, under or over the limit
+## Designs (C and D): at, under or over the limit
 
 **Key (teacher):** The bar of 8.
+
+For equal starts (E), use the day 24 lists. Match water with water and wind with wind. Never compare the two tests directly.

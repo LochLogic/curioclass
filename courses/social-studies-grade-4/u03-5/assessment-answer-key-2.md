@@ -76,4 +76,4 @@ With one attributed detail and a sound link, A5b shows one cell and marks the ot
 
 ### Note on s03-R4N
 
-Use retry-bank.md to assign strips. Check six retries during Reflection and the rest after class. Return papers with a private written move at day 60 Return and repair. Keep unmatched components unresolved.
+Assign with retry-bank.md. Inspect up to six strips during Reflection. Mark the rest and all reflections afterward. Return papers privately with a written move on day 60. Keep unmatched gaps open.

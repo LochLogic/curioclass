@@ -7,7 +7,7 @@ credit: ours; the town page is the teacher own
 ---
 # Biography page, day 35
 
-Read aloud once, about 200 words. A documented person from the town's past who served on a board or volunteered, from the town's historical society or official history page. The teacher reads the whole page first, checks the source, the date and the rights line. The person is no longer living. No living officeholder and no campaign page.
+Give each child a copy. Read aloud during Together, about 200 words. A documented person from the town's past who served on a board or volunteered, from the town's historical society or official history page. The teacher reads the whole page first, checks the source, the date and the rights line. The person is no longer living. No living officeholder and no campaign page.
 
 Person: ______________________   Page maker: ____________   Date: ____________   Link: ____________
 

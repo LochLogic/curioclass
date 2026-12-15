@@ -19,6 +19,8 @@ The thermometer has one degree Celsius per mark. Record the nearest mark. Write 
 | C | | | | |
 | D | | | | |
 
+On your own, use a reading to explain warming.
+
 Evidence note: __________________________________
 
 Circle one: measured / dated observation / invented for practice
