@@ -13,14 +13,24 @@ Three days. Day 91 (application): answer the compelling question, "How should pe
 
 ## How the days run
 
-Day 91: reopen (5), Mira (7), supported work (16), exit (2). Day 92: reread the packet (5), items 7 and 8 (15), missing explanations (10). Day 93: return evidence (5), reteach (10), fresh try (10), reflect (5).
+Day 91 minutes for one adult with 30 children
+
+| Day | Warm-up | Teach | Together | On your own | Partners | Exit ticket |
+|---|---|---|---|---|---|---|
+| 91 | 5 | 5 | 3 | 13 | 2 | 2 |
+
+Read every label aloud. Everyone retrieves with a visible response. In Together, scan every response before continuing. Model a missed clue and try again. Each child keeps a source in hand for independent work. If more than a third missed the same idea, repair it in the Warm-up. Otherwise use up to two minutes with that group during On your own. Separately, hear six practice reasons in three minutes. Everyone else continues working.
+
+Keep the exit card with the teacher. Copy one ticket per child with the picture cues above the choices. Allow a minute for everyone to mark alone and a minute for the spoken prompt with simultaneous responses. Scan the whole class. Check all 30 tickets after class at ten seconds each, five minutes. Hold day 91 tickets for day 93.
+
+On day 91 signal flyer or story for each detail. Day 92 keeps five minutes for the packet, fifteen for independent work and ten for missing evidence. Day 93 returns work and checks every marked retry against the display in five minutes. Allow ten for groups, ten for individual fresh cases and five for an exit reflection from everyone.
 
 ## The ideas, at an adult's level
 
 - A **claim** says what to do; a **reason** is a detail from a card or story that supports it; a **closing** says what the reason gives. "Buy it, because we should" only repeats the claim.
 - Either affordable position can be defended: buy now, or save. The standard is a reason from the source, not agreement with the teacher.
 - Day 92 is observation, not an exit. The packet is read aloud in short parts, said to be made up, and never rehearsed. The teacher gives no hints beyond rereading a card.
-- Items 1 to 6 are scored from revised records only; nothing is repeated on the day.
+- Use revised records for items 1 to 6. Only missing evidence calls for a packet prompt.
 
 ## The errors, in plain words
 
