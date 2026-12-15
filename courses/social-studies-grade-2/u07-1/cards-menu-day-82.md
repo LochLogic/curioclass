@@ -7,7 +7,7 @@ credit: ours
 ---
 # The menu and the sign-up chart, day 82
 
-Sixteen country cards, one for each menu country, plus one sign-up chart. A country card shows only the country's outline and its name; the three small pictures are on the exit card and appear nowhere else on day 82 before the exit. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Give each child this menu and a labeled world locator. Provide four copies per country of its outline and name. Have everyone put 1 and 2 beside two choices. Scan before sign-up. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 ## The menu, by continent area
 
@@ -24,7 +24,7 @@ Ghana, Canada and Mexico are left off the menu. Keep unit 2's continent name Aus
 
 ## The sign-up chart
 
-A chart with sixteen boxes, each holding the country name and four small circles (at most four children for a country). Tables of six go one at a time. A full country sends the child to a second pick. A family country that is not on the menu is the teacher's job by day 84 and is never asked about: say only "we can look for a page together."
+A chart with sixteen boxes, each holding the country name and four small circles (at most four children for a country). Five tables of six go in turn for one minute each. Keep two minutes for second picks. A full country sends the child to a second pick. A family country that is not on the menu is the teacher's job by day 84 and is never asked about: say only "we can look for a page together."
 
 ## Country card
 

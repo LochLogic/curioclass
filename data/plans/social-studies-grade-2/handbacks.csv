@@ -143,20 +143,20 @@ from_day,to_day,what,where,minutes,error,note
 80,81,s06-E16,Groups,3,M,"group 4 for items 16 to 19 (G, K, L, M): a fresh town card; differences inside a group, no ranking, a living nation, every group has culture; the row stands for s06-E17 to s06-E19"
 79,80,s06-X79,Collect,0,F,Read the day 79 claim and evidence signal (X79 and X79b) after class. Carry F and H to group 3 on day 81.
 79,80,s06-P79-1,Collect,0,H,the day 79 closing claim is practice and kept; it comes back on day 81 with a written cue; no day 80 minutes
-82,83,s07-X82,Return,5,A,the day 82 retrieval miss and the exit; the row stands for s07-X82b
-82,83,"retrieval, day 82",Question,5,A,"only when more than a third missed: the first five teaching minutes continue the repair, ten together; otherwise a small group of at most 6"
-83,84,s07-X83,Return,5,A,a fresh Japan question card; any other letter to a small group of at most 6; the row stands for s07-X83b
-84,85,s07-X84,Return,5,B,"two sources for one need, find the maker, then the helping part; the row stands for s07-X84b and s07-X84c"
-85,86,s07-X85,Return,5,G,"the most missed of G, H or C with a fresh card; the row stands for s07-X85b and s07-X85c"
-86,87,s07-X86,Return,5,I,sort six things into from nature and made from it; the row stands for s07-X86b
-87,88,s07-X87,Return,5,E,replace everyone in two fresh captions; the row stands for s07-X87b
-87,89,"written feedback on source choices, days 85 to 87",Revise,4,B,the note returned and one source choice revised on the note page; both versions kept; only the revision is scored
-88,89,s07-X88,Return,3,D,link two details to a claim with a fresh card; the row stands for s07-X88b
-89,90,s07-X89,Return,3,H,add labels to three unlabeled facts; the digital turns of day 89 are collected with the rotation sheet
-89,90,"draft report and written feedback, day 89",Finish,8,D,"the feedback note on coverage, labels and claim support returned; the paper report revised; both versions kept"
-90,91,s07-X90,Return,4,F,each child directs a correction on their own entry
-90,91,note card from the day 90 rotation,Note,3,F,each child reads or hears the one-line card
-91,92,s07-X91b,Opening,5,H,"the six not yet heard on day 91, if any, heard first; the day then runs 35 minutes; no repair on a check day"
+82,83,s07-X82,Warm-up,5,A,the day 82 retrieval miss and the exit; the row stands for s07-X82b
+82,83,"retrieval, day 82",own,5,A,"After the five-minute opening, follow up the retrieval miss with a flexible group during the independent sort."
+83,84,s07-X83,Warm-up,5,A,a fresh Japan question card; any other letter to a small group of at most 6; the row stands for s07-X83b
+84,85,s07-X84,Warm-up,5,B,"two sources for one need, find the maker, then the helping part; the row stands for s07-X84b and s07-X84c"
+85,86,s07-X85,Warm-up,5,G,"the most missed of G, H or C with a fresh card; the row stands for s07-X85b and s07-X85c"
+86,87,s07-X86,Warm-up,5,I,sort six things into from nature and made from it; the row stands for s07-X86b
+87,88,s07-X87,Warm-up,5,E,replace everyone in two fresh captions; the row stands for s07-X87b
+87,89,"written feedback on source choices, days 85 to 87",own,4,B,the note returned and one source choice revised on the note page; both versions kept; only the revision is scored
+88,89,s07-X88,Warm-up,3,D,link two details to a claim with a fresh card; the row stands for s07-X88b
+89,90,s07-X89,Warm-up,3,H,add labels to three unlabeled facts; the digital turns of day 89 are collected with the rotation sheet
+89,90,"draft report and written feedback, day 89",own,8,D,"the feedback note on coverage, labels and claim support returned; the paper report revised; both versions kept"
+90,91,s07-X90,own,5,D,Use title-panel choices to group children during final revision. Trace the two facts to the claim.
+90,91,note card from the day 90 rotation,Teach,3,F,each child reads or hears the one-line card
+91,93,s07-X91b,groups,0,H,Everyone shows X91 and X91b on day 91. Fold source questions into the four minutes for group 1 after the check.
 92,93,"items 1 to 19, marked after class",Feedback,5,D,each child gets one written note: the part to fix
 92,93,s07-E1,groups,4,C,"group 1 for items 1 to 5 (C, H, G): a fresh report card, a fact without a sticker and a small map with a key; the row stands for s07-E2 to s07-E5"
 92,93,s07-E6,groups,4,A,"group 2 for items 6 to 13 (A, B): a fresh question and two sources; the row stands for s07-E7 to s07-E13"
@@ -165,7 +165,7 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s06-X81,Retrieval,0,F,"the day 81 exit result (F, D or I) goes on the record sheet only; day 82 opens with retrieval only and repairs no unit 6 work; the row stands for s06-X81b"
 81,82,s06-P81-3,Retrieval,0,C,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
 81,82,s06-P81-7,Retrieval,0,M,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
-89,91,digital turns not reached on days 89 and 90,Showings,1,F,"the fourteen children with no turn direct their entry at their showing, half a minute more with the showing"
+89,91,digital turns not reached on days 89 and 90,Showings,4,F,Fourteen first entries at fifteen seconds extra each within the showings. Score the second turn on day 92.
 46,47,sc1-E1,Teaching,3,D,"group 1 for items 1 to 5 (A to E, most often D): a scale walked, a key traced, a rose turned; the row stands for sc1-E2 to sc1-E5"
 46,47,sc1-E6,Teaching,2,F,"group 2 for items 6 to 10 (F, G, H): names sorted into land and water, two features matched to continents; the row stands for sc1-E7 to sc1-E10"
 46,47,sc1-E11,Teaching,2,I,"group 3 for items 11 and 12 (I, J): a maker and a date found in a corner note; the row stands for sc1-E12"
@@ -205,3 +205,4 @@ from_day,to_day,what,where,minutes,error,note
 76,77,s06-X76d,own,3,,Trace the poster or revisit another missed source detail.
 77,78,s06-X77b s06-X77c,own,3,,"Use a line for H or compare both groups for M, or revisit a sorting error."
 78,79,s06-X78b s06-X78c,own,3,,Repair one other letter during evidence drafting after the revisions.
+90,91,s07-X90b,Warm-up,4,F,"Check the claim, facts and personal verification from X90b through X90d. Rehearse directing and checking before the showing."
