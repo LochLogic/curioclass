@@ -755,3 +755,79 @@ s01-V2c,Chooses noisy.,,,V,Applies the word noisy to the quiet end of the contra
 s01-V4b,Repeats the springing motion.,,,W,Contrasting action verbs are enacted identically.
 s01-V4c,Repeats creeping without changing the movement.,,,W,Contrasting action verbs are enacted identically.
 s01-C4g,Writes m for /r/.,,,O,A different letter is written for a taught sound.
+s01-P1-1,Starts talking over Pip.,,,C,Waits and attends until Pip finishes.
+s01-P2-1,Holds up the front cover.,,,x,Opens to the title page.
+s01-P3-1,Indicates Teo.,,,A,Indicates Noor.
+s01-P4-1,Keeps the waiting frown.,,,B,Shows the face brightening.
+s01-P6-1,Grabs the hoop.,,,A,Holds back and watches.
+s01-P7-1,Points only to the block.,,,M,Shows stacking or another possible block action.
+s01-P9-1,Chooses the top space for one example.,,,K,Points to a lower detail space.
+s01-P10-1,Pinches fingers for tiny.,,,V,Spreads arms for gigantic.
+s01-P11-1,Groups it by color.,,,T,Indicates the bumpy group.
+s01-P12-1,Opens again.,,,AE,Closes the hands like a book.
+s01-P13-1,Marches firmly.,,,W,Fingers tiptoe lightly.
+s01-P14-1,Traces straight ahead.,,,AD,Traces a leftward bend.
+s01-P15-1,Only points to the named toy.,,,L,"Signals liking, for example by touching the heart."
+s01-P16-1,Only points to the wagon.,,,M,Mimes pulling.
+s01-P20-1,Adds a block at the far end.,,,B,Fits a block into the opening.
+s01-P21-1,Makes a straight line.,,,B,Makes an L.
+s01-P22-1,Mimes joining the zoo.,,,B,Mimes building the road.
+s01-P23-1,Signals only at the wish.,,,A,Signals at the invitation to let her know or try another way together.
+s01-P24-1,Points to Mira.,,,A,Points to Teo.
+s01-P25-1,Mimes writing the words.,,,I,Mimes drawing.
+s01-P26-1,Only points to the bus.,,,M,Shows rolling wheels.
+s01-P27-1,Indicates the box.,,,A,Indicates a wheel.
+s01-P30-1,Spins in one place only.,,,A,Shows forward travel.
+s01-P31-1,Only circles the wheel.,,,AD,Follows the straight arrow.
+s01-P32-1,Rolls the hands.,,,A,Raises one hand over the other at stack.
+s01-P33-1,Points to the bear.,,,A,Points to building bricks.
+s01-P1-2,Stops at each letter.,,,G,Sweeps beneath cart.
+s01-X1f,Starts at roll.,,,H,Points under ball on the left.
+s01-P2-2,Stops at B.,,,G,Slides under the entire word.
+s01-X2f,Touches between two letters of stack.,,,G,Touches the gap before up.
+s01-P3-2,Touches one letter inside mine.,,,G,Touches I.
+s01-X3f,Picks a letter from roll.,,,G,Indicates the first word I.
+s01-P4-2,Holds up T.,,,P,Holds up t.
+s01-X4f,Crosses below the top.,,,P,Indicates the top.
+s01-P6-2,Chooses I.,,,S,Points to my.
+s01-X6f,Starts on the right.,,,H,Touches My at the left.
+s01-P7-2,Selects t.,,,O,Selects a.
+s01-X7f,Chooses t.,,,AA,Selects a.
+s01-P9-2,Holds up T.,,,AA,Holds up A.
+s01-X9f,Chooses a.,,,O,Chooses t or T.
+s01-P10-2,Chooses a.,,,AA,Chooses t.
+s01-X10f,Points to t.,,,AA,Points to a after w.
+s01-P11-2,Chooses t.,,,O,Holds up a.
+s01-X11f,Selects A.,,,O,Holds up T.
+s01-P12-2,Points inside hard.,,,G,Touches the space after the first hard.
+s01-X12f,Chooses toys from the picture.,,,S,Indicates I.
+s01-P13-2,Chooses march from its first letter.,,,S,Points to my.
+s01-X13f,Guesses cart.,,,S,Indicates my.
+s01-P14-2,Selects p.,,,AA,Selects h.
+s01-X14f,Guesses roll.,,,S,Indicates me.
+s01-P15-2,Chooses h.,,,O,Chooses p.
+s01-X15f,Chooses p.,,,AA,Selects h.
+s01-P16-2,Chooses p.,,,O,Selects h.
+s01-X16f,Signals no because the starts differ.,,,Q,Signals yes for the shared ending.
+s01-P20-2,Guesses eyes.,,,S,Indicates me.
+s01-X20f,Chooses ask.,,,G,Touches I before ask.
+s01-P21-2,Chooses c.,,,O,Selects n.
+s01-X21f,Selects h.,,,AA,Chooses n.
+s01-P22-2,Chooses n.,,,O,Selects c.
+s01-X22f,Chooses N.,,,AA,Chooses C.
+s01-P23-2,Touches inside cart.,,,G,Touches the gap after the.
+s01-X23f,Points inside have.,,,G,Indicates the word between have and favorite.
+s01-P24-2,Keeps the parts apart.,,,AF,Hands come together as ring is said.
+s01-X24f,Chooses c.,,,O,Holds up n or N.
+s01-P25-2,Shows C.,,,AA,Shows N.
+s01-X25f,Selects n.,,,O,Selects c.
+s01-P26-2,Points to the last letter.,,,H,Touches c.
+s01-X26f,Guesses toy.,,,S,Indicates the middle word.
+s01-P27-2,Selects n.,,,AA,Selects c.
+s01-X27f,Chooses the letter i inside mine.,,,G,Points to I between then and take.
+s01-P30-2,Lifts m.,,,AA,Lifts r.
+s01-X30f,Guesses play.,,,S,Selects in.
+s01-P31-2,Shows m.,,,O,Shows r.
+s01-X31f,Counts separate sounds.,,,R,Shows two fingers.
+s01-P33-2,Chooses out.,,,S,Selects in.
+s01-X33f,Shows r.,,,AA,Shows m.
