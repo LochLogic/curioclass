@@ -13,7 +13,20 @@ Days 72 to 75 collect the unit's evidence. Day 72 observes peer feedback, revisi
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and the work; the foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time. Days 72 and 74 are observation days, so no teaching enters them; day 75 ends with a repair and a fresh retry, marked on paper.
+Plan for 30 children and one adult. Give each child a copy of the choices and scrap paper for a board. Read the prompts aloud. For public talk a child can pass. Keep the keys and individual records private.
+
+Each day has 60 minutes of Topic and 60 of Foundations. On day 75 use 40 for Foundations and the last 20 for Response. Keep the fresh retry covered through the repair.
+
+In each Warm-up take a visible response from everyone. Use one repair of at most five minutes. Check all signals during guided work. If a choice is missed, return to the clue, model once and check again before independent work. During a check collect each child's evidence without modeling. Save feedback for the response.
+
+| Day | Topic response before independent work | Topic finish | Foundations finish |
+|---|---|---|---|
+| 72 | independent check | L.1.2c, 6 min | 5 min, dictation |
+| 73 | independent check | publish, 30 min | 5 min, dictation |
+| 74 | independent check | finish the digital contribution, 20 min | 5 min, dictation |
+| 75 | independent check | read the book, 20 min | 4 min, phrase break |
+
+In Foundations, scan every spelling board or marked pause and remap a missed sound before the next blend. Collect a line from every station. In dictation, collect each child's independent writing. Treat check-day closing practice separately from the scored sample. Use the spelling evidence to choose the next groups.
 
 ## The ideas, at an adult's level
 

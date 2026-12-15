@@ -62,44 +62,44 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s01-A48v2,response,0,F,"contrast Nana raking with Min telling; track the I in a fresh panel; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A50v2,response,0,C,"add a word detail to a picture detail on a fresh card; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A51v2,response,0,AI,"find the source of one fresh pictured fact: the words or the picture; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
-34,35,s02-X34v2,Compare,4,ED,"reread page 5, point to the words that tell, and join them with so"
-35,36,s02-X35v2,repair,4,D,point to the story words or the fact words before naming the picture
-36,37,s02-X36bv2,repair,4,A,"place the three picture cards again with first, next, last"
-37,38,s02-X37v2,Retell,4,B,"connect one action to its result in the retell, then say a lesson"
-38,39,s02-X38av2,repair,4,A,reread the time words and place the scenes
+34,35,s02-X34v2,warm-up,4,ED,"Reread page 5, point to the words that tell and join them with so."
+35,36,s02-X35v2,warm-up,4,D,point to the story words or the fact words before naming the picture
+36,37,s02-X36bv2,warm-up,4,A,"place the three picture cards again with first, next, last"
+37,38,s02-X37v2,warm-up,4,B,"connect one action to its result in the retell, then say a lesson"
+38,39,s02-X38av2,warm-up,4,A,reread the time words and place the scenes
 38,39,s02-A1,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
-39,40,s02-X39v2,Read,4,C,reread the passage and mark the word that tells how someone feels
-40,41,s02-X40av2,repair,4,A,reread the time words and place the picture cards
-41,42,s02-X41av2,repair,4,A,reread the time words and place the picture cards
-42,43,s02-X42v2,repair,4,B,"connect one action to its result, then say a lesson"
-43,44,s02-X43v2,repair,4,C,reread and mark the word that tells how the speaker felt
+39,40,s02-X39v2,warm-up,4,C,reread the passage and mark the word that tells how someone feels
+40,41,s02-X40av2,warm-up,4,A,reread the time words and place the picture cards
+41,42,s02-X41av2,warm-up,4,A,reread the time words and place the picture cards
+42,43,s02-X42v2,warm-up,4,B,"connect one action to its result, then say a lesson"
+43,44,s02-X43v2,warm-up,4,C,reread and mark the word that tells how the speaker felt
 43,44,s02-A3,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
 43,44,s02-A5,Rotation,0,AA,collect only the missed letter pair again in the same rotation
-44,45,s02-X44v2,repair,4,D,point to an event or a fact before naming the kind of text
-45,46,s02-X45,repair,4,J,"map each spelling and blend, then check with the picture"
+44,45,s02-X44v2,warm-up,4,D,point to an event or a fact before naming the kind of text
+45,46,s02-X45,warm-up,4,J,"map each spelling and blend, then check with the picture"
 46,49,s02-X46v2,repair,0,B,"inside the day 49 response part; connect one action to its result, then say a lesson"
 47,49,s02-A6v2,repair,0,A,inside the day 49 response part; reread the time words and place the pictures
 48,49,s02-A9v2,repair,0,C,inside the day 49 response part; reread and mark the feeling word
 48,49,s02-A9bv2,repair,0,C,inside the day 49 response part; reread and say the feeling word
 48,49,s02-A13,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
-49,50,s02-X49v2,repair,4,A,reread the time words and place the picture strips
-50,51,s02-X50,Reread,4,E,point to the page words before choosing a question
-51,52,s02-X51v2,repair,4,A,"reread first, then, last and place the pictures"
-52,53,s02-X52,repair,4,E,"point to what we saw, then to what we read"
-53,54,s02-X53,repair,4,Q,circle each name and month and capitalize its first letter
+49,50,s02-X49v2,warm-up,4,A,reread the time words and place the picture strips
+50,51,s02-X50,warm-up,4,E,point to the page words before choosing a question
+51,52,s02-X51v2,warm-up,4,A,"reread first, then, last and place the pictures"
+52,53,s02-X52,warm-up,4,E,"point to what we saw, then to what we read"
+53,54,s02-X53,own,4,HE,Give a complete sentence for each source. Check the name and month capitals separately in the warm-up.
 53,54,s02-A15,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
-54,55,s02-X54b,repair,4,R,say the purpose of the sentence and place its end mark
-55,56,s02-X55,repair,4,G,draw the detail a listener needs
-56,57,s02-X56v2,repair,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
-57,58,s02-X57v2,repair,5,D,"point to one made-up event or one thing a person could see, then name the purpose"
-58,59,s02-X58v2,repair,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
+54,55,s02-X54b,warm-up,4,R,say the purpose of the sentence and place its end mark
+55,56,s02-X55,warm-up,4,G,draw the detail a listener needs
+56,57,s02-X56v2,warm-up,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
+57,58,s02-X57v2,warm-up,5,D,"point to one made-up event or one thing a person could see, then name the purpose"
+58,59,s02-X58v2,warm-up,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
 58,59,s02-A17,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 58,59,s02-A18,Rotation,3,M,next foundations group: stretch the word and mark each sound before writing
-59,60,s02-X59a,repair,5,G,"say what the listener needs, then draw only that detail"
-59,60,s02-X59b,repair,0,S,inside the same repair when many missed it: separate the three entries with commas on a strip
-59,60,s02-X59c,repair,0,H,inside the same repair when many missed it: say who or what and what happens
+59,60,s02-X59a,warm-up,5,G,"say what the listener needs, then draw only that detail"
+59,60,s02-X59b,own,2,S,"In the small group, place commas between the three entries."
+59,60,s02-X59c,own,2,H,"In the small group, build a complete sentence naming who and what."
 60,62,s02-X60a,repair,5,E,"reread the source line, then say only what it says"
-60,62,s02-X60b,repair,0,H,inside the same repair when many missed it: say who or what and what happens
+60,62,s02-X60b,visual,2,H,Say who or what and what happens in the small group.
 61,62,s02-A19v2,Revise,4,E,"reread the source line, then say only what it says"
 61,62,s02-A21,Revise,4,O,"point to the one located fact, then name its source"
 61,62,s02-A24,Visual,5,G,"say what the listener needs to see, then draw only that"
@@ -110,32 +110,32 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s02-A29,linked,3,Z,answer in a finished sentence
 62,63,s02-X62c,Rotation,3,Q,"next foundations group: find the name, circle the first letter, print the capital"
 62,63,s02-X62d,Rotation,3,R,next foundations group: point where the voice stops and add the mark
-63,64,s02-X63v2,repair,5,A,"reread the time words, then place two picture cards"
+63,64,s02-X63v2,warm-up,5,A,"reread the time words, then place two picture cards"
 63,64,s02-A30,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 63,64,s02-A31,Rotation,3,M,next foundations group: stretch the word and mark each sound before writing
-64,65,s02-X64av2,repair,3,E,"point to a sky fact, then to an imagined part"
-64,65,s02-X64b,repair,2,H,"say who or what and what happens, then add one detail"
-65,66,s02-X65a,repair,3,F,"draw first and next, then add an ending"
-65,66,s02-X65b,repair,2,H,"say who or what and what happens, then add one detail"
-66,67,s02-X66a,repair,3,A,"reread the time words, then place two picture cards"
-66,67,s02-X66b,repair,2,F,"draw first and next, then add an ending"
-67,68,s02-X67a,repair,3,P,reread the peer question and add only its detail
-67,68,s02-X67b,repair,2,P,reread the peer question and add only its detail
-68,69,s02-X68a,repair,3,A,"reread the time words, then place two picture cards"
-68,69,s02-X68bv2,repair,2,E,"point to the article sentence, then to the imagined part"
+64,65,s02-X64av2,warm-up,3,E,"point to a sky fact, then to an imagined part"
+64,65,s02-X64b,own,2,H,"say who or what and what happens, then add one detail"
+65,66,s02-X65a,warm-up,3,F,"draw first and next, then add an ending"
+65,66,s02-X65b,own,2,H,"say who or what and what happens, then add one detail"
+66,67,s02-X66a,warm-up,3,A,"reread the time words, then place two picture cards"
+66,67,s02-X66b,own,2,F,"draw first and next, then add an ending"
+67,68,s02-X67a,warm-up,3,P,reread the peer question and add only its detail
+67,68,s02-X67b,warm-up,2,P,reread the peer question and add only its detail
+68,69,s02-X68a,warm-up,3,A,"reread the time words, then place two picture cards"
+68,69,s02-X68bv2,own,2,E,"point to the article sentence, then to the imagined part"
 68,69,s02-A32,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 68,69,s02-A33,Rotation,3,M,"next foundations group: stretch the word, mark each sound, write it"
 68,69,s02-A34,Rotation,3,M,"next foundations group: stretch the word, mark each sound, write it"
 68,69,s02-A35,Rotation,2,N,next group: follow with a finger and voice the phrase
 68,69,s02-A36,Rotation,2,N,next group: follow with a finger and voice the phrase
-69,75,s02-X69a,Response,5,A,sequence group: reorder two picture cards
-69,75,s02-X69bv2,Response,5,C,language group: reread and mark the feeling word
-71,75,s02-A38,Response,5,F,"sequence group: draw first, next and an ending"
-73,75,s02-A54,Response,5,P,revision group: reread the peer question and add only its detail
-72,73,s02-A39,Revision,5,P,reread the peer question and add only its detail
+69,75,s02-X69a,response repair,5,A,"Concurrent five-minute groups, one route per child. sequence group: reorder two picture cards"
+69,75,s02-X69bv2,response repair,0,C,"Concurrent five-minute groups, one route per child. language group: reread and mark the feeling word"
+71,75,s02-A38,response repair,0,F,"Concurrent five-minute groups, one route per child. sequence group: draw first, next and an ending"
+73,75,s02-A54,response repair,0,P,"Concurrent five-minute groups, one route per child. revision group: reread the peer question and add only its detail"
+72,73,s02-A39,revision,5,P,reread the peer question and add only its detail
 73,74,s02-A55,Finish,5,T,give the child one contribution to enter and check
-72,75,s02-A40,Response,0,H,"language group, inside the response allocation: the editing and sentence retries use only the missed component"
-72,75,s02-A48,Response,0,Q,"language group, inside the response allocation: the editing retry uses only the missed component"
+72,75,s02-A40,response repair,0,H,"Concurrent five-minute groups, one route per child. language group, inside the response allocation: the editing and sentence retries use only the missed component"
+72,75,s02-A48,response repair,0,Q,"Concurrent five-minute groups, one route per child. language group, inside the response allocation: the editing retry uses only the missed component"
 79,80,s03-X79av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
 80,81,s03-X80bv2,repair,5,C,mark a picture symbol or a word symbol beside each source on a fresh pair
 81,82,s03-X81av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
