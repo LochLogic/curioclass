@@ -9,11 +9,23 @@ credit: ours
 
 ## What the section does
 
-Five days, 44 to 48. The unit asks one question: why is the slide in the sun warmer than the one under the tree? If your playground has no shade or slide, use a bench, a wall or the building's edge in sun and in shade; never ask which children live near a park. On day 44 the class touches a sunny and a shaded surface at recess and starts a picture of the sun reaching the warm one. Day 45 plans fair pairs of sand and soil, and day 46 adds rock and water. Day 47 asks what a shade must do and tries cardboard shadows over a toy animal. Day 48 checks the pattern at a second spot. The build is in section 5.2.
+Five days, 44 to 48. The unit asks one question: why is the slide in the sun warmer than the one under the tree? If your playground has no shade or slide, use a bench, a wall or the building's edge in sun and in shade; never ask which children live near a park. On day 44 the class touches a sunny and a shaded surface during the walk and starts a picture of the sun reaching the sunny one. Day 45 plans fair pairs of sand and soil, and day 46 adds rock and water. Day 47 asks what a shade must do and tries cardboard shadows over a toy animal. Day 48 checks the pattern at a second spot. The build is in section 5.2.
 
 ## How the days run
 
-Each day is 30 minutes. Groups of five each have their own pairs, so nobody queues. A child touches only samples the teacher has already checked, briefly, with the back of the hand. Every child marks an own sun response mat, and the teacher hears a rotating six give a reason. Every exit is spoken, with picture cards that are invented for practice; say that aloud first.
+Each day takes 30 minutes. Read every prompt and label aloud. Invite everyone to show the warm-up recall. Public talk is optional. On day 44 record six voices in the margin, two per chart. That conversation is separate from checking every child's work.
+
+- Day 44. Check fingers against the two slides. Clarify the signal and repeat if needed. Build the picture from each child's own drawing.
+- Day 45. Scan every fair-pair vote. Match materials or starts and ask again before planning the afternoon look.
+- Day 46. Check all signals against each afternoon caption. Reread a missed caption.
+- Day 47. Scan the position of each hand over the toy. Retrace the light and retry. Rotate five jobs in each 90-second turn.
+- Day 48. Start from the data table. Read the second site's four rows. Check all fingers before the next comparison. Preserve differences.
+
+Use a fresh mat for each child each day. Keep the independent drawing on the student page. During that work see the group flagged by the last exit. Use the record sheet for everyone. Day 44 opens with the full argument hand-back. The next four warm-ups handle sunlight, material, water and placement respectively. Their small groups address one look, start times, one look and appearance.
+
+Prepare only the day's invented exit pictures. Read one prompt at a time. Each child decides alone, then points or acts out the answer on signal. Scan by table for 30 seconds per prompt, one second per child. Tick exceptions and finish the scale after class. Use the gestures in the exit cards and teacher key. Keep later pictures hidden.
+
+Follow the course safety page. Everyone wears fitted eye protection for sample trays through clean-up. Without it use dated records. Offer a no-touch path with an observer's report. Wash in sight at two sinks with soap, two minutes during the end of individual work and three during clean-up. Pause for shared talk and the exit. Record ties as felt. Keep morning and afternoon observations separate.
 
 ## The ideas, at an adult's level
 
@@ -36,4 +48,4 @@ The teacher checks every surface with the back of a hand before any child does, 
 
 ## Supplies
 
-Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, hand wipes. A room with nothing uses the morning bus-stop cards for the slide or bench example, dated records of the four named materials for the sample comparisons, and a lamp shadow over the toy animal, and says so aloud.
+Sand, soil, smooth rocks and shallow plastic water trays in matched pairs, cardboard for shade, the pair cards, the exit cards, the shade structure cards, the large toy animal, the sun response mats, crayons, fitted eye protection, soap and hand wipes. A room with nothing uses the morning bus-stop cards for the slide or bench example, dated records of the four named materials for the sample comparisons, and a lamp shadow over the toy animal, and says so aloud.

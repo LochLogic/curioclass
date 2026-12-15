@@ -11,8 +11,8 @@ A blank recording sheet for days 48 to 51, made by us. Two columns headed with p
 
 ## How it is used
 
-- **Day 48:** the teacher models the chart with the two food pages. Pairs put tokens on a blank chart for the same two pages.
-- **Day 49:** the whole class fills a chart for the koto and the singing pictures, with each maker named aloud. Pairs fill a blank chart for two new food pictures (see the day 49 pictures).
+- **Day 48:** the teacher models the chart with the two food pages. Give one per child. After the picture check, each draws in the two spaces on the student page. Partners use tokens to check those drawings against the pages.
+- **Day 49:** the whole class fills a chart for the koto and the singing pictures, with each maker named aloud. Each child draws a comparison of Pond and Ridge alone, then checks both parts with a partner. Keep Bay and Mill for the private hearing.
 - **Day 50:** the teacher supplies no content. A blank chart and the claim frame stay available.
 - **Day 51:** a blank chart is used on a changed pair of cards.
 
