@@ -5,6 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: On your own, days 146 to 148. Ten private turns of three minutes each. Allow two minutes for ones, 45 seconds for tens and 15 seconds to switch. Completion marks alone cannot establish the spoken count. Give written feedback before next-day independent revision.
 ---
 # Counting record
 

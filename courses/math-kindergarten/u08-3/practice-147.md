@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read each supplied claim aloud, then its stem. Show all four before covering three on the second task; one stays visible. Children correct the supplied record, then uncover to check. This is familiar within-four practice, never the five-total exit case.
+teacher_note: Read each supplied claim aloud, then its stem. Show all four before covering three on the second task; one stays visible. Children correct the supplied record, then uncover to check. This is familiar within-four practice, never the five-total exit case. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 147
 

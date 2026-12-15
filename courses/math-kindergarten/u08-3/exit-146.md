@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read aloud. Hear at most two assigned 45-second counts during this five-minute exit and record their names. A trace records the route only; mark oral counting from the heard sequence. An unheard count stays pending.
+teacher_note: Read aloud in 30 seconds. Everyone whispers and traces one whole cluster per word. Pause silently to scan all thirty papers after each step. Ten steps of up to 24 seconds leave 30 seconds to collect. Check every route. Record words actually heard and leave unheard words pending. Use separate F2 turns for individual judgments.
 exit: half
 ---
 # Day 146
