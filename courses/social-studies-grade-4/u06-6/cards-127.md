@@ -19,6 +19,6 @@ This town office and record are made up.
 
 ## District status
 
-Washington, D.C. has local government. Residents vote for president.
+District government summary. Washington, D.C. has local government. Residents vote for president.
 D.C. has no senators. Its delegate lacks a vote on final House passage.
-Committee work differs from that final vote. No statehood opinion is required.
+House summary. Delegates can vote in committees but cannot vote on final House passage. No statehood opinion is required.
