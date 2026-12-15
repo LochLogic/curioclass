@@ -20,7 +20,7 @@ Pick one to change. Keep the other two the same.
 
 ## The invented crate
 
-Said aloud to be invented. A crate sits on a smooth floor. A class wants to know: does the way we push change what the crate does? Drawing: two kids push the crate from the front and the back with about equal pushes. Next drawing: two kids push from the front, both the same way. Children say which feature changed and which two stayed.
+Said aloud to be invented. A crate sits on a smooth floor. A class wants to know: does the way we push change what the crate does? Drawing: two kids push the crate from the front and the back with about equal pushes. Next drawing: two kids push from the front, both the same way. Write the feature that changed and the two that stayed. Hold up the page.
 
 ## For the direction test
 

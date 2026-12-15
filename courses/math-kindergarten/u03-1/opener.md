@@ -18,9 +18,11 @@ Read every printed prompt aloud. Child pages use pictures and 18 point text; ind
 
 Fifteen pairs work simultaneously. A partner round has two 45-second turns plus handling. At most two public volunteers, with passing allowed. Rin is the sole actor in invented scenes; say invented for practice. Keep reserved exit and assessment cases covered during teaching and repairs.
 
-Every teaching day ends with a paper half slip for each child. Ordinary exits use one minute launch, two simultaneous paper minutes, six 45-second turns and half a minute collection. Hear only the roster six, with names and date recorded. Unheard speech remains not yet seen.
+Open with a visible count from everyone. Check each answer in Together before releasing children. A sheet held up works as a board. At each signal scan every response and repeat the step if needed. Keep the group flagged by the last exit nearby for the first independent check. Private interviews use the On your own minutes. Never run a repair while hearing a child.
 
-Give written feedback in fifteen teacher minutes after class. The next named Return and repair holds one five-minute priority action, with all other papers returned in the same packet. Return one minute, model one, revise concurrently two, collect one. More than ten of thirty showing one error calls for a class repair; otherwise a group while others correct familiar paper. Queue other letters, with no second teacher-led repair in the same slot.
+End with one private half slip per child. Read the stem once, allow everyone to commit independently and collect all thirty. On naming exits take the prepared words or signs in seat order. Date only what you heard or saw. A trace alone cannot prove a name. Retain any response needing more time for follow-up.
+
+Give written feedback in fifteen teacher minutes after class. The next teaching Warm-up holds one five-minute priority action, with all other papers returned in the same packet. Return one minute, model one, revise concurrently two, collect one. More than ten of thirty showing one error calls for a class repair; otherwise a group while others correct familiar paper. Queue other letters, with no second teacher-led repair in the same slot.
 
 ## Common errors
 
@@ -42,7 +44,7 @@ Use raised/high-contrast boundaries and child-directed adult movement. Record ac
 
 The unit record is in u03-1/record.md. All judgments use shown, shown with help, not yet seen. Record mathematical help separately from communication or motor access. Preserve original, feedback, revision and judgment dates. Paper does not establish words the teacher did not hear.
 
-F1 uses one indicated target per ask on the covered classroom display. Cells 1 to 180 run child first, then above, below, beside, next to, in front of, behind. Days 47 to 56 hear eighteen consecutive cells daily: 13.5 heard minutes plus 1.5 setup. Days 47 to 49 use fifteen Centers minutes. Days 50 to 54 and 56 use twelve Connected minutes and three Centers minutes for F1. Day 55 gives F1 fifteen Centers minutes.
+F1 uses one indicated target per ask on the covered classroom display. Cells 1 to 180 run child first, then above, below, beside, next to, in front of, behind. Days 47 to 56 hear eighteen consecutive cells daily: 13.5 heard minutes plus 1.5 setup. Give F1 the first fifteen private interview minutes in On your own. On days 50 to 56, F2 follows for sixteen minutes.
 
 Use the same folder through day 63. The later openers give the measurement and closing schedule.
 

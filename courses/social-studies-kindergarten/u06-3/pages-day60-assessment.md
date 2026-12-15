@@ -11,7 +11,7 @@ Withhold pictures until day 60. Save the last twelve sets for the start of day 6
 
 ## Administration
 
-Read items 2 through 6 in five blocks. Everyone responds. In each block hear the same eighteen at seats after the common reading. Read both questions before the seat turns and accept short combined responses. Ask about the garden only from the close of day 60. The claim prompts below document the earlier revised evidence and are not given again during the fresh blocks.
+Read items 2 through 6 in five blocks. Everyone responds. After all five readings, visit the same eighteen once each at seats, 35 seconds a child for all five blocks. Read both questions before the seat turns and accept short combined responses. Ask about the garden only from the close of day 60. The claim prompts below document the earlier revised evidence and are not given again during the fresh blocks.
 
 Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show the clues named in the teacher key. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
 

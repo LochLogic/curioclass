@@ -21,7 +21,7 @@ A long strip of paper in three parts, left to right, each headed by one word and
 
 The made-up helper then says "yesterday we will paint" and the class repairs it: "yesterday we painted."
 
-## The six action cards (day 12, pairs)
+## The six action cards (day 12, one set per child)
 
 Each card shows one named child and one action, finished, going on or planned. A finished action shows the result; an action going on shows the child doing it; a planned action is drawn with a dotted line.
 
@@ -32,4 +32,8 @@ Each card shows one named child and one action, finished, going on or planned. A
 5. Eli: Eli stacks chairs, one in his hands.
 6. Fay: a dotted drawing of brushes in a sink.
 
-Pairs lay the six cards on the strip and say "Yesterday ___. Today ___. Tomorrow we will ___." Two cards go in each part.
+Each lays six cards alone. Partners compare with the pictures and each says "Yesterday ___. Today ___. Tomorrow we will ___." Two cards go in each part.
+
+## Time cards
+
+Give each child three loose copies of the strip headings. Say the forms one by one. Scan each raised card before the next. For a mismatch act the finished painting again. Use the same cards for wiping on day 13.

@@ -11,11 +11,11 @@ Picture cards and word cards for the day 32 observation groups, and one copy for
 
 ## Length sort (a fresh set)
 
-Six picture cards of toys: a scarf, a ribbon and a train of blocks (long); a crayon stub, a button and a bead (short). The child sorts by length only and says the rule.
+Four picture cards of toy trains, drawn to the same scale on the same baseline: a long train and a short train in one color, and a long train and a short train in a second color. These four cards are the only ones colored in, red and blue; name the colors aloud. The child sorts by length only, across the colors, and says the rule.
 
 ## Opposites
 
-Make one strip per child with pictures for wet, loud and stop, plus separate, shuffled choices for dry, quiet, go and distractors. Children mark the first two matches independently and give the opposite of stop when asked.
+Make one strip per child with pictures for wet, loud and stop, plus separate, shuffled choices for dry, quiet and go and the distractors soaked, bright and noisy. Children mark the first two matches independently and give the opposite of stop when asked.
 
 ## A new word
 
@@ -27,8 +27,8 @@ Three cards, each with a picture and a printed word: hop, creep, stomp. The chil
 
 ## Key (teacher)
 
-- Length sort: long toys together, short toys together, rule named as long and short.
-- Opposites: wet with dry, loud with quiet; for the verb card stop, the opposite is go.
+- Length sort: both long trains together and both short trains together, whatever the color; rule named as long and short. Not yet: grouping by color (T).
+- Opposites: wet with dry, loud with quiet; for the verb card stop, the opposite is go or start. Not yet: wet with soaked (U); stop repeated (AE).
 - A new word: a real classroom object that is shiny, such as the bell.
 - Acting: hop is light springs; creep is slow, low steps; stomp is heavy, flat steps.
 

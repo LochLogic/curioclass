@@ -14,7 +14,7 @@ The six pictures for every place: the sky; the ground; what people wear; what pe
 - **Mawsynram, India:** heavy rain on green hills; umbrellas and rain hats.
 - **The Atacama Desert, Chile:** sand and rock, a clear sky, no plants nearby.
 - **Mount Washington, New Hampshire:** a bare mountaintop and a tall tower; people in thick coats leaning into the wind.
-- **Utqiagvik, Alaska:** a dark sky at midday, snow, people in thick coats and hats.
+- **Utqiagvik, Alaska:** a dim sky at midday with a band of pink light low down, snow, people in thick coats and hats.
 - **San Francisco, California:** fog over water and hills; people in light jackets. Do not draw a bridge or a garden here; those are word cards only.
 
 ## How to use them

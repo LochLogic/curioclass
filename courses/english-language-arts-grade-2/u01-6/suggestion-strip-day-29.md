@@ -11,4 +11,4 @@ A strip of paper each partner writes for the other, four minutes each. It has on
 
 **Explain why ______.**
 
-The partner reads the strip, then changes one thing in the book. A suggestion is about the book, not about the child.
+The writer reads the strip alone, changes one thing using the strip or written feedback and records the change. A suggestion is about the book, not about the child.
