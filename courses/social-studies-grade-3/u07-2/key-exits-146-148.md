@@ -3,6 +3,7 @@ piece: story
 course: social-studies-grade-3
 unit: 7.2
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, exit cards days 146 to 148
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-146-148.md. Marking: shown, shown with help, not yet seen.
 
 For E146b, a yes or no question such as "Did you skate?" is not yet an open question.
+
+Read the fresh card once. Collect every child's individual response. Use the same three marks for each response, shown, shown with help or not yet seen. Keep practice and rehearsal separate. Pair the Procession slip with E147b on the student page.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

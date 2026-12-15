@@ -3,6 +3,7 @@ piece: story
 course: social-studies-grade-3
 unit: 7.3
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, exit cards days 150 to 152
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-150-152.md. The notes record, the biography and the sharing record are folder records; the teacher reads them for the look-fors in the plan (two sources by different makers, a dated detail from each, an action joined to a change by so, a listener outside the class), not as a key.
 
 Card note: on the E150 card, the 1912 detail and the museum are Source 1, not Source 2.
+
+Read the fresh card once. Collect every child's individual response. Use the same three marks for each response, shown, shown with help or not yet seen. Keep practice and rehearsal separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
