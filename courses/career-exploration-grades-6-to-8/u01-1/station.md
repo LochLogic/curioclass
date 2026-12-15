@@ -14,6 +14,8 @@ credit: ours
 3. Select the whole table. First partner sorts by pay low to high ↓. Second partner sorts high to low ↑. Watch the job move with its pay.
 4. Check both orders against the dated data sheet. If a label slips, restore the row and try again. Use loose paper rows if needed.
 
+Turn while the teacher teaches · Row entered by ______ ______ · Sort made by ______ ______ · Privacy step ______________________
+
 | Job | U.S. median dollars per year | Source | Month | Year |
 |---|---|---|---|---|
 | ____ | _______ | ___ | May | ____ |
