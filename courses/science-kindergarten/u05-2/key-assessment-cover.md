@@ -1,13 +1,16 @@
 ---
 piece: blank
+audience: teacher
 course: science-kindergarten
 unit: 5.2
 version: draft, not yet taught
 credit: ours
 ---
-# Teacher key: Cover choice cards (day 53)
+# Teacher key: Cover choice and test cards (days 53 and 54)
 
 Teacher only. Never print this page; it answers the printed piece [cards-assessment-cover](cards-assessment-cover.md).
+
+Day 53 uses simultaneous choices and 30 visits of 24 seconds including questions and feedback. Check construction as it happens. On day 54 observe five children together for 55 seconds, then hear five 20-second reasons including comments. Switch in 25 seconds. Repeat for all six groups. Preserve original responses and independent revisions. Record media evidence separately from observed coverage.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -31,5 +34,14 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 - **D2d** asks: When will we know?
   - Answer: After both have sat out in the sun for the same time. Saying it will be cool as soon as it is on is error F.
   - Wrong: It will be cool as soon as it is on. (error F, leaves out the shared time)
+
+## Day 54
+
+- **D3a** asks: Touch your covered patch and your open patch. Mark the patch that felt warmer; if they felt the same, mark both about the same.
+  - Answer: The mark matches what the child felt. If the open patch was warmer, the roof kept sunlight off the other. About the same is a result, not a miss. If the covered patch felt warmer, record that as the result; the touch is the key. The key follows the real touch.
+  - Wrong: Marks without touching both patches. (no letter, no comparison made; shown with help)
+- **D3b** asks: Why? Point to the part of your cover.
+  - Answer: The open patch was warmer, and the roof kept sunlight off the other. If it was about the same, the answer is no clear difference, so the cover needs a change or a longer look. If the covered patch felt warmer, the why is that this test did not show less warming, so check the shadow and test again. Saying it works because it is the nicest is error E.
+  - Wrong: It works because it is the nicest. (error E, takes looks for evidence)
 
 <!-- end keys -->

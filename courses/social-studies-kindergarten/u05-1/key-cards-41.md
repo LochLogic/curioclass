@@ -7,7 +7,7 @@ credit: ours
 ---
 # Key: day 41 practice cards
 
-Teacher only. Keep out of the room until the pairs have sorted. Never print on a child's card.
+Teacher only. Keep separate from the pictures. The ring is visible on the calendar. Check all raised clues before releasing children to draw. Accept a clue from a substituted local page. Never print on a child's card.
 
 ## Key (teacher)
 
