@@ -18,7 +18,7 @@ Day 106: assigned date/claim, audience/purpose, source-contribution or cause/eff
 
 ## Private notes
 
-Allow about two minutes per packet after each check. Select one priority across both checks. Record the names of up to six children heard on day 106. Use two 45-second turns in each of the first two meetings and one in each remaining meeting. Children can pass. All children check their own marked example after the model.
+Allow about two minutes per packet after each check. Select one priority across both checks. During Feedback scan every child's marked detail and heading against that priority. Recheck mismatches. Meet the largest group first. Record up to six speakers for talk only. Use two 45-second turns in each of the first two meetings and one in each remaining meeting. Children can pass. All children check their own marked example after the model.
 
 Copy one line per child.
 
@@ -28,11 +28,11 @@ Copy one line per child.
 
 ## Feedback on the new card
 
-Keep the cues covered until return. Circle or copy one fitting cue, without adding another score.
+Prepare a strip per child with the two options for the assigned case. Keep the strips private. Circle one fitting cue without adding another score.
 
 - Dates. Check which number counts farther back. If secure, underline the evidence that helped.
 - Clues. Check whom the words address and what action they request. If secure, mark the strongest clue.
 - Kinds. Check which record supports each part of your comparison. If secure, mark the difference.
 - Causes. Trace the cause to each result. If secure, mark where the two explanations connect.
 
-Use the last three minutes of Fresh attempt and five minutes of Return and reflect. At fifteen seconds per response, thirty take seven and a half minutes. Return each card as you finish. Leave any unread response blank on the record and keep the gap open. A successful practice response says nothing about historical details the card did not ask for.
+The independent fresh card is each child's exit evidence. Check at desks during the last three minutes of Fresh attempt and the first four and a half of Return and reflect. Allow fifteen seconds per child including moving, recording one mark and circling one cue. Leave card and strip face down. In the final half minute everyone reads the cue and marks the relevant detail. Record only what the assigned card shows.

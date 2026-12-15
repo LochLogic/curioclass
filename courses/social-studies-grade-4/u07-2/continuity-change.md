@@ -16,4 +16,4 @@ Name: ____________________  Source/date: ____________________
 
 Evidence labels: ____________________
 
-Use dated evidence. A later record does not prove something never happened earlier.
+Mark the lamp tokens on day 143. Use only headings on day 145. A later record does not prove something never happened earlier.
