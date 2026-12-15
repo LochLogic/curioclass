@@ -13,7 +13,17 @@ Days 27 to 30 answer "How does an address help locate a school?" and close the u
 
 ## How the days run
 
-Day 27 sets the address strips into rings, country largest, for the Massachusetts State House (24 Beacon Street, Boston, Massachusetts, United States) and the Washington State Legislative Building (416 Sid Snyder Avenue Southwest, Olympia, Washington, United States), then pairs do the school's own address. The school is the shared case. Day 28: four minutes to redraw the map from the feedback card, then six minutes in table groups to find the school's town on a state map and the school on the town's street map, with help recorded. A few minutes on our state in the United States is an extension that is never assessed and is dropped if time is short. Day 29 has four parts: you introduce School Garden, children give individual picture responses to items 1, 2, 5 and 6 and mark two School Garden places by the key, with no partner answers; you move from table to table and hear each child say how the pond affects the path (item 3; the rest of the class quietly adds one picture to the class key card); then every child gives the closing claim with a named source, about twenty seconds each, and you scribe each beside its source (item 7; day 29 runs 30 minutes); and you close the wonder wall. Day 30 sets four tables named by task and never as the children who missed (Words, Key, Map, Address), with pairs working on the claim and because, then fresh tries for each child's missed part, finishing unheard day 29 explanations only for absent children and communicators who need more time.
+Day 27 starts with a clue in a key. Compare the two public addresses in rings. Check every town mark before asking for the state. Nest the rings again for a swap. Each child sorts school strips and draws the school before partners compare addresses.
+
+Day 28 starts with the state strip and written map feedback. Compare each public address with the state and street maps. Check all the town dots, then buildings. For a whole outline, connect the town name to the second map. Give four minutes for a scored redraw and six for private location practice on separate copies. Record help. Pairs verify the street. Find the state on a United States map only if time remains, unscored.
+
+Day 29 takes 30 minutes. Introduce the invented map in two. Give eight for individual response rows. In eight more hear every child's pond explanation, 30 turns of 15 seconds including a tick with 30 seconds to move. Ask the closing question once. Use ten minutes for 30 private claims at 20 seconds including scribing. Close the wonder wall in two. Use the dated records for earlier comparisons, nearby uses and revised products.
+
+Day 30 returns a private cell. Check every tool card against the displayed sort and redirect quietly. Lead four tables for two minutes each, largest need first. Give seven minutes for fresh tasks and six for independent drawing with up to six one-minute conversations including notes. Finish explanations only for absentees and communicators needing time, and item 7 only for absentees. All take the two-minute map exit.
+
+During Partners on days 24 to 28, take a different six daily, with day 23's six on day 26. Bring the globe, Two World Maps and written steps. In each 45-second turn read the step, hear a revised globe comparison and the maker's choice of centers with help, and tick the record. Include a position on days 24 to 26 and a near place, neighbor and use on days 26 to 28. Six turns leave 30 seconds to switch.
+
+Give each child a source and response space. Use the last exit to choose a brief repair group during On your own. Read every label and prompt aloud. Give time for signs, tactile pictures and communication aids.
 
 ## The ideas, at an adult's level
 
@@ -36,4 +46,6 @@ Chalk or string rings, hand-lettered strips, a hand-drawn street map.
 
 ## Exit tickets
 
-E27, E28 and E30 are new cases printed "invented for practice", never used in teaching, never a place to visit. Day 29 has no exit ticket: its seven items are the evidence. The spoken part is heard from a rotating group of six, except on day 29 and day 30 as set in the section plan.
+Give everyone only today's fresh picture, labeled "invented for practice." Keep the key private. Read one prompt at a time. Each child answers before anyone shares. Use a loose ring for a circle on a spoken card. Read the picture choices without pointing out the answer. Scan each display and keep every child's response on a named mat for the record. A spoken explanation can be signed or built from picture words. Practice conversations never replace exit evidence.
+
+Day 27 needs both tokens and all five parts. Day 28 needs the town, school and street. Day 29 has no exit ticket. Day 30 needs both places and a crossing route from every child.
