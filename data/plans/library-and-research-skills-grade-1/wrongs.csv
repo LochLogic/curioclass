@@ -1,0 +1,16 @@
+item_id,shown,compute,value,error,note
+s01-X1,is always purple,,,A,False claim.
+s01-X2a,It plays by itself when you look at it.,,,A,False claim.
+s01-X2b,It has a strap.,,,C,Statement only.
+s01-X3a,Pumpkin Seed Parade,,,D,Tale chosen for a fact question.
+s01-X3b,I like the colors.,,,E,Preference without a useful link.
+s01-X4,Keep the end on the path.,,,F,Conflict left in place.
+s01-E1,Snails have wings.,,,A,False claim.
+s01-E1,Copy of the outline alone.,,,B,No added detail.
+s01-E2,I like snails.,,,C,Statement only.
+s01-E3,Nico on the Move,,,D,Tale chosen for a fact question.
+s01-E4,I like that cover.,,,E,Preference without a useful link.
+s01-X6a,Clocks dream.,,,A,False claim.
+s01-X6b,It ticks.,,,C,Statement only.
+s01-X6c,Clock Takes a Nap,,,D,Tale chosen for a fact question.
+s01-X6d,I like the art.,,,E,Preference without a useful link.

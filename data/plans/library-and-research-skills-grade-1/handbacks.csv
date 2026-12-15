@@ -1,0 +1,14 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,own,5,A,Check bag use against the outline and fantasy.
+2,3,s01-X2a,own,5,A,"Shared umbrella demonstration for both slips. Test the claim and turn a notice into a question. If folded, day 4 instead."
+2,3,s01-X2b,own,0,C,"Shared umbrella demonstration for both slips. Test the claim and turn a notice into a question. If folded, day 4 instead."
+2,3,paired sheets,own,1,,"Return both with comments alongside the exit slips. If folded, day 4 instead."
+3,4,s01-X3a,choice,5,D,"One comparison for both marks. Trace height evidence, then compare the slice and dot."
+3,4,s01-X3b,choice,0,E,"One comparison for both marks. Trace height evidence, then compare the slice and dot."
+4,6,s01-X4,pointing,5,F,Return the marked original and drawing before reflection. Compare zipper views.
+4,6,inquiry drawing,return,1,,Return first marks and finding with private feedback.
+5,6,s01-E1,repair,5,A,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E2,repair,0,C,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E3,corner,5,D,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E4,corner,0,E,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+6,8,s01-X6a s01-X6b s01-X6c s01-X6d,On your own: return and repair,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
