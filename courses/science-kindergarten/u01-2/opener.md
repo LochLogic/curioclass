@@ -13,7 +13,7 @@ Five days, 5 to 9. Day 5 looks at a hand stopping a rolling ball and two large b
 
 ## How the days run
 
-Days 5 to 7 run like section 1.1: warm-up repair, teaching part, trials in halves, rug, clean-up, spoken exit. Days 8 and 9 are different. Five children at five lanes are watched at once for seven minutes, four groups on day 8 and two on day 9, while the others draw the rug ball before and after at the rug, within sight. Day 9 then finishes the records, reads feedback aloud, repairs with the largest error group and asks two fresh-case questions. There is no exit and no repair on day 8.
+Days 5 to 7 run like section 1.1: warm-up repair, teaching part, trials in halves, rug, clean-up, spoken exit. Days 8 and 9 are different. Five children at five lanes are watched at once for seven minutes, four groups on day 8 and two on day 9, while the others draw the rug ball before and after at the rug, within sight, then look at picture books. Day 9 then finishes the records, reads feedback aloud, repairs with the largest error group and asks two fresh-case questions. There is no exit and no repair on day 8.
 
 ## The ideas, at an adult's level
 

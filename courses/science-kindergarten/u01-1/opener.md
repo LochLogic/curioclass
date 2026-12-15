@@ -13,7 +13,7 @@ Four days, 1 to 4. On day 1 the class watches one ball roll from the same start 
 
 ## How the days run
 
-Each day is 30 minutes: a five-minute warm-up that repairs the last exit, a short teaching part with Pip the puppet, about twelve minutes of trials in halves (half the class tests while half draws, then they swap), a rug talk, two minutes of clean-up and a three-minute spoken exit. Three balls or boxes run at a time. A child may always pass; the teacher can roll instead, or a child may direct a partner who pushes, and the plan is still the child's.
+Each day is 30 minutes: a warm-up (three minutes on day 1, then five minutes that repair the last exit), a short teaching part with Pip the puppet, six to eight minutes of trials together in two waves (five children at each lane while the other wave watches from behind the line, then they swap), six or seven minutes of drawing alone while the teacher meets a small group, a short rug talk or partner talk, a three-minute exit and two minutes of clean-up. Three balls or boxes run at a time. A child may always pass; the teacher can roll instead, or a child may direct a partner who pushes, and the plan is still the child's.
 
 ## The ideas, at an adult's level
 
@@ -27,11 +27,11 @@ Each day is 30 minutes: a five-minute warm-up that repairs the last exit, a shor
 
 - **C:** "The cushion slid by itself." The touch is left out. Sort touch and no-touch cards and say "it moved when it was touched."
 - **A:** "Use the big pram for the hard push." The pram changed as well as the push. Point to the pair that keeps the same pram.
-- **B:** "A pull can't make it go." Show with hands how the drawer started when the knob was pulled.
+- **B:** "A pull can't make it go." Pull a box and a wagon; children show with their hands how each started.
 - **F:** "Use the small tray to test which way." Push the same ball two ways toward two tape marks.
 - **D:** Not met until day 5. If a child says the tapped ball turns before the hand arrives, show approach, touch and turn with three order cards.
 
-If a third or fewer made an error, hear them in a two-minute small group at one lane during the next day's roll part. Wrong answers are voiced by Pip or "someone might say", never by a named child.
+If a third or fewer made an error, meet them for two minutes of the next day's warm-up, then check their drawings first while the class draws alone. Wrong answers are voiced by Pip or "someone might say", never by a named child.
 
 ## Safety
 

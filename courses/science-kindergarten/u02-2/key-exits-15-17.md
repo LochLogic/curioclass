@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
 
 - Page: afternoon and evening storms.
 - First page: the first page gives late-day storms; the second says the morning storms are over.
-- Records 17a: 1, 2, 3, 5, 7, 18, 19, 24, 27 and 28 August 2023.) Seattle, August 2023: an empty row. Caption: "1 to 31 August 2023. Each square is a day when thunder was reported at the station. It counts days, not damage."
+- Records 17a: Denver, 1, 2, 3, 5, 7, 18, 19, 24, 27 and 28 August 2023 (ten; the teacher says the total). Seattle, August 2023: an empty row.
 - Page 17b: a few storms could come late in the day; the page leads with other news that is not pictured.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
