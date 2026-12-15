@@ -1,5 +1,5 @@
 material,made_day,used_days,kept_in,per,note
-record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,teacher folder,room,one row for each child; names the rotating six and the component groups
+record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,teacher folder,room,"All exit parts for every child. Separate talk rotation, claim date and component groups."
 question board,1,1 2 3 4 5 8 9 11 13 14 47,classroom wall,class,chart paper with a strip for the big question and rows for smaller ones; each answer is added in the class's words
 globe,1,1 9 10 11 12 14 16 28,teacher table,room,a globe or a printed globe net and a soft paper sphere
 World Projection Cards,1,1 9 10 11 12 14 16,teacher folder,room,a Mercator card and a Peters card with credit lines; coastlines from Natural Earth
@@ -7,28 +7,28 @@ counters and two cups,1,1,teacher folder,child,one counter for each child; two c
 start-of-year page,1,1 2 3 6,teacher folder,child,one printed page of four pictures; not scored
 four-part card,2,2 3 4 5 8 13 14 15 16,classroom wall,room,"title, key, rose and scale, each in its own box; kept on the wall through the unit"
 job cards,2,2 12,teacher folder,pair,"three jobs on day 2 (the gym door, two big lands, the benches); two on day 12 (hold a ship's course, compare two sizes)"
-paper rose and wall signs,3,3 4 13 14,teacher folder,pair,a paper rose on a fastener for each pair; four wall signs set by compass or by naming a wall north
-paper strips,4,4 5 11 16,envelope,pair,six strips cut equal to one box of the scale bar; a strip is not a ruler
-credit cards,6,6 8 9 16,envelope,pair,"six credit lines to sort into who made it, who keeps it, what place it shows; two print no maker"
-three-question card,6,6 7 8 11 14,desk,pair,"who made it, when, where; kept from day 6"
-photograph cards,6,6 7 8,teacher folder,room,"cards T1, T2 and T3 with credit lines; no child pictured"
-token sets,7,7 8,envelope,pair,a token I can check this on the picture and a token this is what someone thinks
-paper shell and cups,9,9 10,teacher folder,pair,"a printed shell with a tear line, torn by the teacher; a paper cup for each pair"
-cut-outs,10,10 11,envelope,pair,"true-size, bent-shape paper cut-outs of Greenland and Africa from the equal-area card"
-claim frame,11,11 14 79,desk,pair,I think the ___ map is best for ___ because ___
+paper rose and wall signs,3,3 4 13 14,teacher folder,child,a paper rose on a fastener for each child; four wall signs set by compass or by naming a wall north
+paper strips,4,4 5 11 16,envelope,child,six strips cut equal to one box of the scale bar; a strip is not a ruler
+credit cards,6,6 8 9 16,envelope,child,"six credit lines to sort into who made it, who keeps it, what place it shows; two extra slips omit the maker"
+three-question card,6,6 7 8 11 14,desk,child,"who made it, when, where; kept from day 6"
+photograph cards,6,6 7 8,teacher folder,child,"cards T1, T2 and T3 with credit lines; no child pictured"
+token sets,7,7 8,envelope,child,a token I can check this on the picture and a token this is what someone thinks
+paper shell and cups,9,9 10,teacher folder,child,"a printed shell with a tear line, torn by the teacher; a paper cup for each child"
+cut-outs,10,10 11,envelope,child,"true-size, bent-shape paper cut-outs of Greenland and Africa from the equal-area card"
+claim frame,11,11 14 79,desk,child,I think the ___ map is best for ___ because ___
 North America sheets,12,12,teacher folder,child,"a model outline with key and rose, a blank outline and a word bank"
 count and graph sheet,13,13 14,folder,child,a two-row picture graph sheet; a fresh one on day 14
 familiar place map sheet,13,13 14 15,folder,child,a blank sheet for the draft map; the revised map is kept with its draft
 feedback slips,13,13 14,teacher folder,child,"one written cue for each draft and graph, returned on day 14"
-purpose cards,14,14,teacher folder,child,map cards and purpose cards for the closing claim
-assessment packet,15,15,teacher folder,room,"Willow Garden Map and caption, Map X and Map Y, the Vermont map crop and its transcript; held back from teaching"
+purpose cards,14,14 15,teacher folder,child,map cards and purpose cards for the closing claim
+assessment packet,15,15,teacher folder,child,"Willow Garden Map and caption, Map X and Map Y, the Vermont map crop and its transcript; held back from teaching"
 response pages,15,15 26 27 28 29,teacher folder,child,"a page of circle, point, draw and write spaces for items 1 to 6"
 self-check strip,16,16,folder,child,"three small pictures: I can show this now, I improved this part, I want another try at this part"
 compass,3,3,teacher folder,room,"a real compass to set the four wall signs; if steel in the room spoils the needle, the class names one wall north and says so"
-nested outlines,13,13,teacher folder,pair,"three outline cards: the world, North America with unnamed borders, one country"
+nested outlines,13,13,teacher folder,child,"three outline cards: the world, North America with unnamed borders, one country"
 room photograph card,13,13,teacher folder,room,used only if the room cannot be paced or counted
-fresh-task cards,16,16,teacher folder,pair,"seven cards for the four component groups, made up for practice"
-graph counters,13,13,teacher folder,pair,"six counters a pair, to lay one on each counted feature before drawing a mark"
+fresh-task cards,16,16,teacher folder,child,"eight cards for the four component groups, made up for practice"
+graph counters,13,13,teacher folder,child,"six counters per child, to lay one on each counted feature before drawing a mark"
 record sheet,17,17 18 19 20 21 22 23 24 25 26 27 28 29,teacher folder,room,one row for each child; names the rotating six and the component groups
 question board,17,17 18 19 20 21 22 23 24 25 26 27 28 29 47,classroom wall,class,chart paper with the compelling question and the supporting questions; answers added in the class words
 globe,17,17 18 19 20 21 22 23 24 25 26 27 28,teacher table,room,"a class globe, or a ball with seven continents drawn on it (record the shortfall); the six are heard at it each day"
@@ -237,3 +237,4 @@ check 2 record sheet,94,94 95 96,teacher folder,room,one row for each child; the
 "fresh task and repair cards, day 96 (course)",96,96,teacher folder,group,"Orchard Gap notes, Larch Harbor Card, Hill Fair notes, Ice Road card, Rice Label, Drum Memory, one repair card for each of four groups"
 "written move strip, day 96 (course)",96,96,teacher folder,group,one strip for each of four groups
 "self-check strip, day 96 (course)",96,96,teacher folder,child,three marks for each row
+paper rings,1,1 2 3 4 5 6 8 9 10 11 14 16,envelope,child,Two open paper circles to lay over choices for a simultaneous scan.
