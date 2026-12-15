@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-exits-97-99.md. Marking: shown, shown with h
 
 For E97, the page does not say what the Timucua did, so do not mark any one choice as what happened. For E98, do not say what Wahunsonacock wanted beyond this; the page does not. For E99, Paper 1 says the owner tripped on a rope.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 97

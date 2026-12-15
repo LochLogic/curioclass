@@ -23,6 +23,12 @@ Three days of 40 minutes. Day 97: St. Augustine, 1565, placed on the strip, with
 
 AC is the idea that one leader rules everyone. C is trusting one account as the whole story. X is a cause with no date: put the dates in order before saying what caused what.
 
+## Checking the work
+
+Check each leader row against its source, including honest blanks. Have everyone mark each maker before comparing what the two papers say. During On your own give Z on day 97 and C on day 99 ten minutes apiece. Use five minutes for AC in the day 98 Warm-up.
+
+Read the cards aloud. Give each child the source for independent work. Scan every response in Together, revisit the evidence on a miss and check again. Collect one exit per child. Record any help privately. A pass on public talk never removes the paper option.
+
 ## Supplies
 
 The wall strip, leader record cards (cards-days97-99.md), the cause-effect strip from day 93, no tool. Exit cards and the held-back lines are in cards-exits-97-99.md. Keys are in key-exits-97-99.md.
