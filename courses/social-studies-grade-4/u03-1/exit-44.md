@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use this complete half-sheet master only. Keep it covered through practice. Give each child one copy for five minutes of independent work. Collect all thirty and mark afterward with the separate key.
 ---
 # Day 44 exit ticket
 

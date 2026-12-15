@@ -9,15 +9,17 @@ credit: ours
 
 Name ______________________
 
+Work alone. Keep your first marks. Compare with the Atlas afterward.
+
 ## Day 18: the Americas
 
-Cut out the four labels and place each one where it belongs on your map: Rocky Mountains, Great Lakes, Andes, Amazon.
+Place the four labels. Copy each name or number onto the map. 1 Rocky Mountains, 2 Great Lakes, 3 Andes, 4 Amazon.
 
 Say: "The ____ lie in the ____ of ____."
 
 ## Day 19: eight features
 
-Place each label on your map: the Alps, the Danube, the Sahara, the Nile, the Himalayas, the Outback, the Great Barrier Reef, the Antarctic ice sheet.
+Place and number each label on your map. 1 Alps, 2 Danube, 3 Sahara, 4 Nile, 5 Himalayas, 6 Outback, 7 Great Barrier Reef, 8 Antarctic ice sheet.
 
 ## Day 20: five oceans
 

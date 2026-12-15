@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 52 side 2 at actual size. Each child measures independently for eight minutes before comparison.
 ---
 # Mesa Verde and Acoma Pueblo
 

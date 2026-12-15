@@ -4,23 +4,11 @@ course: social-studies-grade-4
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use the two biography retrieval prompts in the first two Retrieval repair minutes. Review grade 3 source kinds and keeping a source label with a finding.
+teacher_note: Use the incorporated student page for day 18. Do not distribute a duplicate practice page.
 ---
 # Day 18 component work
 
-A. Original room map: Desk → Door.
-B. Original atlas: room map and yard map on separate pages.
-C. Classroom article, 2026: The caretakers prepare equipment before visitors arrive.
-D. Printed digital page, classroom office, 2026: Equipment is stored in labeled boxes.
-All classroom records are invented. Each source already has its kind label.
-
-**s02-P18**
-
-Label each teaching source by kind.
-
-______________________________________________________________________
-
-______________________________________________________________________
+Show the source and finding separately. Show the kind of book before labeling sources alone.
 
 ## Look back at a biography note
 
@@ -41,3 +29,22 @@ Use the supplied note. Copy its source label above its finding.
 _________________________________________________________________
 
 _________________________________________________________________
+
+## Source kinds
+
+A. A drawing shows the room from above. It marks a desk beside the door.
+
+B. A booklet holds a room map and a yard map on separate pages.
+
+C. A written explanation describes how caretakers prepare equipment before visitors arrive.
+
+D. A paper copy of the classroom office's web page lists stored equipment.  
+Stack folded signs on the top shelf. Labeled equipment boxes go on the bottom shelf.
+
+**s02-P18**
+
+Label each teaching source by kind. Use a format label for D.
+
+______________________________________________________________________
+
+______________________________________________________________________

@@ -6,6 +6,7 @@ stretch: 4
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket, 8 minutes. Collect a dot or trace for each moved cork from each child before giving feedback. Record sampled talk separately.
 ---
 # Day 64
 

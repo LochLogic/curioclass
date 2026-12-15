@@ -14,13 +14,13 @@ The assessment samples argument and linked models on fresh constructed records. 
 
 ## Before class
 
-Print the section's shared sheets, teacher-keys.md and practice-teacher.md. Keep answer keys separate from child pages. Print only each current day's sheet sections. Hold exits and end-of-unit cases unseen until administration. Supplies: Assessment-39, assessment-40, neutral directions, four repair packets, four assigned retry sheets, reflection, teacher-keys, formative record and original assessment-record. Cover all prior displays and notebooks on the assessment days.
+Print the section's shared sheets, teacher-keys.md and practice-teacher.md. Keep answer keys separate from child pages. Print only each current day's sheet sections. Hold exits and end-of-unit cases unseen until administration. Supplies: Assessment-39, assessment-40, neutral directions, four repair packets, one assigned retry per child, reflection, teacher-keys, formative record and original assessment-record. Cover all prior displays and notebooks on the assessment days.
 
 ## Running the section
 
-Day 39: directions three, Q1 thirty-seven, independent checking five. Day 40: directions three, Q2 twenty-eight, Q3 fourteen. No teaching or E38 feedback. Score 12/14/10 components for 36 points, then return on day 41. Its four five-minute rounds permit at most four letter moves per child. One whole-class repair replaces a round. Assign one fifteen-minute retry route, then five reflection minutes.
+On day 39 allow three minutes of directions, 37 for Q1 and five for checking. On day 40 allow three minutes of directions, 28 for Q2 and 14 for Q3. Keep both checks independent. Hold feedback until day 41.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+Use five minutes for the private sort. Display the packet titles and check all thirty marks privately. Redirect mismatches. Teach the largest group during each of four five-minute rounds. Assign just one fresh retry. Allow ten minutes alone and five for independent checking. Use the final five minutes to return checklist feedback, write the reflection and collect all papers. Keep original points separate.
 
 ## Safety and alternatives
 

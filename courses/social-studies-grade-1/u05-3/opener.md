@@ -13,7 +13,16 @@ Four days, 52 to 55, of 30 minutes. Unit 5 asks: why did people build towns and 
 
 ## How the days run
 
-Day 52: return and repair (5), step back (5), supported work (18), exit (2). Day 53: return and repair (5), revise the map (5), step back (5), supported work (13), exit (2). Day 54: directions and sources read aloud (5), items 1 to 6 (4, 5, 4, 3, 3, 6). Day 55: return evidence (5), reteach by item (10), fresh try (10), reflect (3), exit (2). Every child marks the exit card on days 52, 53 and 55; the teacher hears the spoken part from one rotating six. The day 54 spoken parts are heard group by group across the paper parts.
+- **Day 52.** Warm-up (5), Teach (2), Together (3), On your own (18), Exit ticket (2).
+- **Day 53.** Warm-up (4), Teach (3), Together (3), On your own (5), On your own (11), Partners (2), Exit ticket (2).
+- **Day 54.** Directions and sources, read aloud (5), Item 1 (4), Item 2 (5), Item 3 (4), Item 4 (3), Item 5 (3), Item 6 (6).
+- **Day 55.** Return evidence (5), Groups (10), On your own (10), Reflect (3), Exit ticket (2).
+
+Give everyone a source print, response space and a closed exit card on teaching days. Read each label and prompt aloud. Introduce each source by kind, maker, date, purpose and use. Children mark retrieval individually. In Together, scan all 30 answers before each next step. Model the missed contrast and scan the retry. During On your own, pull a temporary group from the last exit. Everyone else records a finding independently.
+
+For the two-minute exit, spend one minute on the fresh picture and first response, then one minute on the explanation. Have everyone show at once with a gesture, picture, token or drawn link. Scan across rows. Allow supported communication and private responses. Mark the cards after class, 30 times 20 seconds. Use only the separate key for these cards. Never score words you did not hear or infer a reason from a correct location.
+
+Day 54 uses the check alone. Take every answer in parallel and retain strips with the maps. Budget 15 minutes for sorting and another 60 for detailed scoring, two minutes per packet. Day 55 starts with a private sort, followed by up to four groups, independent fresh work, reflection and the exit.
 
 ## The ideas, at an adult's level
 

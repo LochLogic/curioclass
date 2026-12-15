@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Days 146 to 151 finish the appreciation card and compare. On day 146 each child adds a thin watercolor wash to the pencil sketch and keeps the words readable. Day 147 rereads the planting text against the reasons text, and each child revises the card after a partner's question. Day 148 hears each child on the added detail (R1), day 149 practices feedback and choosing words for a shared audio version, day 150 compares the two familiar stories (C3, with T2) and day 151 compares two unseen information cards (C4). Foundations teach long o and u by ear (cycle 24), start long e and r-controlled sounds heard only (cycle 25) and map you, said and were, then she, her and like.
+Days 146 to 151 finish the appreciation card and compare. On day 146 each child adds a thin watercolor wash to the pencil sketch and keeps the words readable. Day 147 rereads the planting text against the reasons text, and each child revises the card after a partner's question. Day 148 hears each child on the added detail (R1), day 149 practices feedback and choosing words for a shared audio version, day 150 compares the two familiar stories (C3, with T2) and day 151 compares two information pages (C4). Foundations teach long o and u by ear (cycle 24), start long e and r-controlled sounds heard only (cycle 25) and map you, said and were, then she, her and like.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit (days 146, 147 and 149) or the observation windows (days 148, 150 and 151). The foundations block holds sounds, letters, the reader, the response to the cycle check and the rotation. A child outside the six heard is "not yet heard", never "missed". A child may pass at any time. Children do not read the cards; the teacher reads every card aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 
@@ -35,7 +37,7 @@ Wrong examples are said by a puppet or as "someone might say", never by a child.
 
 ## Supplies
 
-Heavy paper, watercolor, brushes, water cups, palettes and cloths (watercolor labeled "Conforms to ASTM D-4236" with no cautionary label, in small amounts, closely supervised; keep food away, wipe spills, wash hands), the two stories and two information texts in print, the exit cards, the sample card, the partner-question strip, the observation sheet, the picture cards for day 150, the unseen cards for day 151, the classroom device (light, days 147 and 148), cards o, u and e, letter tiles, counters, whiteboards and the unit record sheet.
+Heavy paper, watercolor, brushes, water cups, palettes and cloths (watercolor labeled "Conforms to ASTM D-4236" with no cautionary label, in small amounts, closely supervised; keep food away, wipe spills, wash hands), the two stories and two information texts in print, the exit cards, the sample card, the partner-question strip, the observation sheet, the picture cards for day 150, the two reserved pages for day 151, the classroom device (light, days 147 and 148), cards o, u and e, letter tiles, counters, whiteboards and the unit record sheet.
 
 ## A room with nothing
 

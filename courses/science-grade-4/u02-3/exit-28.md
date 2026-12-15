@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.3
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Keep the retest observation separate. Return on day 29.
 ---
 
 # Day 28 exit ticket

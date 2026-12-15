@@ -7,7 +7,7 @@ credit: ours
 ---
 # Draft supporting-question cards (day 26)
 
-Eight cards to sort into "helps our big question" and "does not". The big question: Who should make the rules in our town?
+Eight cards for each child to sort into "helps our big question" and "does not". The big question: Who should make the rules in our town?
 
 1. Why do governments exist?
 2. Who decides rules for our town?

@@ -7,6 +7,8 @@ credit: ours
 ---
 # Plan sheet, days 137 and 138
 
+Use independently on day 137. Preserve this draft, the written cue and the day 138 revision.
+
 One sheet for each child, in three parts: a topic box at the top left, a preference box at the top right and a large space below for one drawing. The teacher writes the child's day-137 plan in the margin when the child dictates it.
 
 - Topic box: the place the child chooses, drawn small, with a label if the child makes one.

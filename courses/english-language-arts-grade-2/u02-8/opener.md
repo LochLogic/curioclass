@@ -13,7 +13,15 @@ Four days of mending writing and one check day. On day 64 each child reads one l
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a repair, a short reread, one model, pair work and a five-minute exit. The foundations block follows cycle 12: -tion on day 63 and -sion on day 64, with the reader *A Choice of Actions*, a fresh passage on day 66, a 15-minute written check on day 67 and a rotation. On day 68 the foundations block moves to flexible groups. The exits on days 64 and 67 are written on paper.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 64.** Which addition belongs. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 65.** Common and special names. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 66.** Write both edges. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 67.** What the mark means. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Check each final letter build.
+- **Day 68.** Topic and focuses. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
 
 ## The ideas, at an adult's level
 

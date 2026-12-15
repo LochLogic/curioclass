@@ -16,9 +16,12 @@ Name: ____  Day: ____
 | | |
 | | |
 | | |
+| | |
+| | |
+| | |
 
 Resource label: ____  Useful output: ____
 
 Effect detail: __________________________________
 
-Leave unsupported details blank. Keep case records separate from factual source statements.
+Use one row per detail. Leave unsupported details blank. Keep case records separate from factual source statements.

@@ -14,4 +14,6 @@ The day's rotating six read the card to you, two minutes each. On day 43 only th
 - **Cycle 8 patterns (ild, old, ind, ost).** bold, gold, hold, fold, kind, mind, post, ghost
 - **A sentence.** The bold host held the gold.
 
-Partner word card for day 47: bold, gold, hold, kind, mind, post, fold, ghost. Dictated words: behind, told.
+Partner word card for day 47: bold, gold, hold, kind, mind, post, fold, ghost.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 47 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.
