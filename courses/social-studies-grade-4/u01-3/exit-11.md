@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 11 Exit ticket. Print the exit question on half slips. The Tucson inset, Card N and Exit box are only on day 11's Side 2. Every stem exactly matches items.csv; teacher-only answers in key-11.md.
+teacher_note: Hold until day 11 Exit ticket. Use the Tucson inset with the half slip first. Then uncover Card N and the separate Exit box on Side 2. Collect both responses from everyone. Keep key-11.md private.
 ---
 # Held day 11 evidence
 
