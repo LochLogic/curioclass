@@ -13,7 +13,15 @@ Days 24 to 26 answer "How can pictures stand for places?" On day 24 children rea
 
 ## How the days run
 
-Day 24: you show an Our Place Record photograph of the playground beside a picture map of the same place drawn from above, and ask who took the photograph, when and why, and what the map leaves out. The key shows a heart for the playground, a hexagon for the library and a flag for the park. You trace from a symbol to the key and back, say "it stands for", and model a claim with because. Pairs place symbol cards and say what is next to what. Day 25: the class counts a small bounded patch of ground aloud. You make a two-row picture graph from a tray, one picture for each thing and a labeled place for none, and build a block model of the reading corner with a key card for each block type. Each child builds a small model of two or three seen features and makes a graph of the trees and rocks counted. These first products are practice. That evening you write one line of feedback on one feature, position or count for each child. Day 26: a teacher map with two similar key pictures shows what an unclear key is. Children revise the model and graph from the feedback (these revised records are scored), then draw a first map of a place from the class list, two features and their key pictures.
+Day 24 starts with one land shape on two maps. Compare the playground photo and map, matching a neighbor and noticing omissions. Check everyone's mark at the key, then on the map. Trace another row after a guess. Each child draws two places before partners place and check symbols.
+
+Day 25 follows the holiday lesson. Return to a symbol and its real feature, then count the bounded patch. Model the tray graph and reading corner. Everyone fixes a shell row. Check each sheet and pair shells with marks if needed. Children build, sketch and graph alone, then check against the photo in pairs. Keep these practice pieces. Write one step per child.
+
+Day 26 starts with one corrected row and picture feedback. Test an unclear key. Check both changed pictures on every sheet. Trace back if only one changed. Give four minutes for individual revisions to model and graph, then six for the first map and key. Include a real natural feature. Partners test each key. Write a map step for the day 28 redraw. Only revised work counts toward item 4.
+
+During Partners on days 24 to 28, take a different six daily, with day 23's six on day 26. Bring the globe, Two World Maps and written steps. In each 45-second turn read the step, hear a revised globe comparison and the maker's choice of centers with help, and tick the record. Include a position on days 24 to 26 and a near place, neighbor and use on days 26 to 28. Six turns leave 30 seconds to switch.
+
+Give each child a source and response space. Use the last exit to choose a brief repair group during On your own. Read every label and prompt aloud. Give time for signs, tactile pictures and communication aids.
 
 ## The ideas, at an adult's level
 
@@ -37,4 +45,6 @@ Room objects, chalk lines on the floor, hand-drawn key boxes on scrap paper.
 
 ## Exit tickets
 
-All three are new cases printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating group of six each day.
+Give everyone only today's fresh picture, labeled "invented for practice." Keep the key private. Read one prompt at a time. Each child answers before anyone shares. Use a loose ring for a circle on a spoken card. Read the picture choices without pointing out the answer. Scan each display and keep every child's response on a named mat for the record. A spoken explanation can be signed or built from picture words. Practice conversations never replace exit evidence.
+
+Day 24 needs the key match and return. Day 25 needs both the block match and the graph, with reasons. Day 26 needs a drawing and a route from key to place. Use the separate teacher key.
