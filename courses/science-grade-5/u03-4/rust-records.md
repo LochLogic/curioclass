@@ -11,7 +11,7 @@ credit: All ours.
 
 Name: ____________________ Date: ____________
 
-Keep actual starting and resulting observations on the first table.
+Show each dated pair. Keep actual starting and resulting observations on the first table.
 
 | Known steel-wool cup | Starting date/property | Later date/property | Damp or dry | Actual or supplied |
 | --- | --- | --- | --- | --- |

@@ -10,7 +10,7 @@ credit: All ours.
 # Assigned component repair cards
 
 Use one assigned card per five-minute round. Four rounds maximum.
-Keep originals and add only a dated component correction.
+Mark a feature on your first card privately. Finish your last correction alone. Keep originals.
 
 [[s03-P61]]
 

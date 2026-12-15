@@ -8,7 +8,7 @@ credit: ours
 
 # Cards, day 42
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## Packet-style card
 
@@ -23,4 +23,4 @@ Card B: a dry seed pod split open, with seeds inside.
 Card C: a small seed with a tiny root and two leaves, beginning to grow.
 Card D: a plant in flower.
 
-Pairs sort the cards. Only a seed that begins to grow shows a new plant growing.
+Sort on your own. Mark the evidence for your choice.
