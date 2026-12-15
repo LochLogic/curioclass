@@ -24,7 +24,7 @@ Five days, 98 to 102. The big question is: "What weather can we expect here?" Da
 
 ## Scoring, outside class
 
-Product W (day 101) gets a six-tick checklist and one question stamp, about 1 minute a child, and is revised on day 102. The six points come from day 115's fresh work on the same components; revised W is recorded beside them as a repair mark, not the score. Day 101 has no exit.
+Product W (day 101) gets a six-tick checklist and one question stamp, about 1 minute a child, and is revised on day 102. The six points come from day 115's fresh work on the same components; revised W is recorded beside them as a repair mark, not the score. Each child also completes the Brightwater ticket.
 
 ## The errors, in plain words
 
@@ -37,3 +37,11 @@ Season tables, dated rows, key cards, graph sheets, counters, squared paper, the
 ## A room with nothing
 
 Printed season pages and the dated adult record. Counters or squares cut from paper.
+
+## What every child shows
+
+Use the dated wind entry, winter counts and graph keys as visible recall. Check every prediction or row before releasing the class. Day 97 forecast notes select a ten-minute group on day 99. Day 100 has six optional key readings during team work. Day 102 checks every summer card before individual revision.
+
+Everyone retrieves on paper. Use held sheets for boards. Scan all responses and have children correct misses before moving on. Talk is optional. Keep the exit reading copy with the teacher. Withhold the ticket and any folded exit box until the end. Each child answers every part independently. Allow a drawing or recorded response without an interview. After class check both pieces together and choose the next group from the errors.
+
+Send the family note on day 98. Supply forecast cards, symbol cards and individual graph paper. Mark one tally per known precipitation day. A blank stays unknown.

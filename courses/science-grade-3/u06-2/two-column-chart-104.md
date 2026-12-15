@@ -18,7 +18,7 @@ Place: ______
 
 Months below freezing: ______ Wet months: ______
 
-Our sentence: The atlas says ______. The station says ______. So ______.
+Underline the atlas detail. Circle a station count.
 
 Place: ______
 
@@ -28,4 +28,6 @@ Place: ______
 | | |
 | | |
 
-Our sentence: The atlas says ______. The station says ______. So ______.
+Underline the atlas detail. Circle a station count.
+
+Use your own page for the two sentences or comparisons.

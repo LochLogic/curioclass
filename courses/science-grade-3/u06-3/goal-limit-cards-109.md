@@ -8,7 +8,7 @@ credit: ours
 
 # Goal and limit cards (day 109)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Used for retrieval and, for children who missed, a small-group repair.
+Invented for practice. Mark the sort on your own sheet. Use the cards again with the teacher as needed.
 
 ## Goal card and limit card, in pairs
 
