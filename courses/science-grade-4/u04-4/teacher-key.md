@@ -22,7 +22,7 @@ Look-fors: M, 2 points: both own bank retreats over the common interval, each la
 
 Meets (illustrative invented readings only): Gentle 2 cm, steep 6 cm. I marked grains that I saw leave the patch. | Does not meet: Nothing eroded because no rock broke. (error A).
 
-Hand back: day 73, Revision; day 75, assessment.
+Hand back: day 73, On your own: Revision; day 75, Investigation audit.
 
 ## s04-E1-cause (day 71)
 
@@ -34,7 +34,7 @@ Look-fors: R, 2 points: all valid repeats compared, and disagreement kept. | C, 
 
 Meets (illustrative invented readings only): Gentle 2 and 3 cm; steep 6 and 5 cm. The steep bank retreated farther in both equal-time trials with matched water delivery. | Does not meet: Unequal water would still isolate slope. (error C).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E1-ice (day 71)
 
@@ -46,7 +46,7 @@ Look-fors: I, 2 points: freezing is not isolated, linked to the equal crack chan
 
 Meets: No. The unfrozen stone cracked just as much, so freezing alone is not shown. | Does not meet: No travel means neither stone weathered. (error A).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E1-wind (day 71)
 
@@ -58,7 +58,7 @@ Look-fors: W, 2 points: carrying linked to the marked grains and their new posit
 
 Meets: Carrying, because the marked grains moved into the pile. Their sizes do not show breaking. | Does not meet: Erosion requires freshly broken rock. (error A).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E1-animal (day 71)
 
@@ -70,7 +70,7 @@ Look-fors: O, 2 points: yes, linked to the moved soil and the unchanged patch.
 
 Meets: Yes. The animal moved soil with no plants there. The patch without animals did not change. | Does not meet: Living things cannot change land. (error D).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E1-rain (day 71)
 
@@ -82,7 +82,7 @@ Look-fors: P, 2 points: one for the grooves as reshaping; one for wilting and re
 
 Meets: Rain cut grooves in one plot. The dry seedlings wilted, then water helped them recover, so plants need that water. | Does not meet: Rain cannot affect which plants grow. (error E).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## Conditional supplied-record answer
 
