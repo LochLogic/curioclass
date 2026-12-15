@@ -7,7 +7,7 @@ credit: ours
 ---
 # Four picture chains (day 56)
 
-Invented for practice, said aloud first. Plain black line drawings on white, thick lines, no shading, no printed words except one caption each, no brand names. Children and adults in the pictures are of many skin tones, hair and abilities. One actor in each chain, so a child can say who did what. The teacher says each chain aloud, three minutes each, and children point to what changes. A picture shows what can happen, never what did: say "can" and "might", and mark a dashed arrow for a might. Nobody is blamed and no family is named.
+Invented for practice, said aloud first. Plain black line drawings on white, thick lines, no shading, no printed words except one caption each, no brand names. Children and adults in the pictures are of many skin tones, hair and abilities. One actor in each chain, so a child can say who did what. Model the tree link for two minutes. Use six minutes for the class to finish that link and follow the others. On folded arrow sheets copy a dashed arrow on one side and the three wrapper frames on the other. Check tracing on the tree chain. Check the wrapper destination with one finger for ground or two for stream. Keep sheets to retrieve both moves on day 57. Assign one to four fingers to land, water, air and living things. Scan every response before adding the next arrow. Retrace a missed link and signal again. A picture shows what can happen, never what did: say "can" and "might", and mark a dashed arrow for a might. Nobody is blamed and no family is named.
 
 ## Chain 1: a tree and paper (land, living things)
 
