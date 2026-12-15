@@ -152,7 +152,9 @@ LIMIT_WORDS = ('usage limit', 'rate limit', 'rate_limit', 'quota', 'insufficient
 CODEX_MODEL = os.environ.get('CURIO_CODEX_MODEL', 'gpt-6.3-astra')
 WRITE_MODEL = (os.environ.get('CURIO_WRITE_MODEL', CODEX_MODEL), os.environ.get('CURIO_WRITE_EFFORT', 'high'))
 CHECK_MODEL = (CODEX_MODEL, os.environ.get('CURIO_CHECK_EFFORT', 'high'))
-OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])')
+# S:\CurioClass\_work\ (lane worktrees and the job Python, CURIO_JOB_PYTHON) is shared by every lane: never re-rooted
+# (Dec 15: jobs were told S:\CurioClass\_work\lanes\<lane>\_work\tools\python313\python.exe, which does not exist)
+OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(?![\w-])(?!(?:\\\\|\\|/)_work(?:\\|/))')
 
 
 # 2026-12-13 (Lemay): DATA jobs run Astra at low effort now that their mechanical rows come by script
