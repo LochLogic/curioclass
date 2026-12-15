@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-exits-106-110.md. Marking: shown, shown with
 
 Card note: on the E108 caption, Jo learned letters at home from a prayer book. For E110, a learner and a place to learn also fits as what stayed.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 106

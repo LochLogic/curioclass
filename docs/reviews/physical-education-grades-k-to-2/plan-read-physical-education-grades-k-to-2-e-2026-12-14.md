@@ -62,3 +62,25 @@ Five FIRM and ten SOFT originated in section plans. Three FIRM originated in uni
 - Timing assumes one observing teacher, 30 children and about 45 seconds per individual spoken ask. I counted simultaneous placements, prepared one-word signs and live movements by their specified formats. The long-rope helper turns the rope. The teacher still owns all marks. Timings are desk estimates.
 - I checked source coverage against unit field 10 and the named pending checks. Room dimensions, actual clearance, equipment, adult availability, individual accommodations and local safety or allergy procedures remain unverified. No independent safety or sensitivity clearance is implied.
 - The course gate returned 0 with zero failing course lines and no new lines. It reported nonzero results for `index-reports` and `plan-links`. The runner handles the post-job gate.
+
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Unit 17 preserves all five steps with independent screened signed and oral waves on both schedules. Flag excess speech-only access for the lead.
+2. Applied. Unit 20 uses two private role rounds alongside individual motor turns.
+3. Applied. Item 2b accepts a clear gap and asks for clarification before recording an occupied route.
+4. Applied. Item 3 lets a child allocate both turns, including keeping both.
+5. Applied. E182 changes the tap finish and both strike setups.
+6. Applied. The final five take the deferred one-lane set at the start of 196.
+7. Applied. E207 requires responding to a preference and acting on an agreement.
+8. Applied. Unit 19 identifies SEL retrieval as planned only and supplies a local model.
+9. Applied. E183 voices preferences and leaves the proposal to the child.
+10. Applied. Both before-play exits and the assessment accept suitable alternatives.
+11. Applied. Day 198 places paced practice before every independent run.
+12. Applied. Day 215 counts brisk movement during the contrast and listening, excluding resets.
+13. Applied. E185 uses a six-sign strip and a movable marker in a tight room.
+14. Applied. Day 190 gives fresh refusal, preference and missing-step retries.
+15. Applied. Missing bench replies return before the tray on 194 or 195.
+16. Applied. Day 205 prebriefs the picture and gives each prompt 4½ minutes.
+17. Applied. Sections 18 and 19 distinguish the planned health references from the local PE tasks.
+18. Applied. The two focal trios become three nearby return pairs on 216.

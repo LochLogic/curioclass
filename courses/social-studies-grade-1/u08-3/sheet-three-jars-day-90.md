@@ -15,5 +15,4 @@ Three jar outlines: **Spend**, **Save**, **Share**. Each token goes in one jar o
 |---|---|---|
 | | | |
 
-What my save jar is for: ____________
-What waits or is given up now: ____________
+On your own. Mark a dot for each token in its jar. Use your student page for the purpose and what waits.

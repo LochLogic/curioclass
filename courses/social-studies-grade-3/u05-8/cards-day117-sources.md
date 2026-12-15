@@ -24,19 +24,31 @@ Source 2. The Massachusett Tribe at Ponkapoag. A nation that lives today and tel
 
 Table: source, maker, detail, what it shows about sharing the land.
 
-## Pairs: four detail cards, two from each maker
+## Together: four detail cards, two from each maker
 
-Card 1. Smith: many hills had cornfields.
+Card 1. Smith: some cornfields were planted up a river.
 Card 2. Smith: the groves were pleasant to see.
 Card 3. Massachusett Tribe: women gathered shellfish, greens and herbs.
 Card 4. Massachusett Tribe: women made pottery and baskets.
 
-Each pair names the maker of each detail and says how many sources there are. Two details from one maker are one source (AG).
+Each child shows the count for cards 1 and 2, then 2 and 3. Scan all fingers before the next set. Two details from one maker are one source (AG).
 
 ## The link
 
-Reread the day 90 record about the path. The question "when is each group there?" helped because it told whether both groups could use the path. Pairs say how one answer helps the big question (AH).
+Reread the day 90 record about the path. The question "when is each group there?" helped because it told whether both groups could use the path. Trace the link while modeling the claim.
 
-## Claim from two details
+## On your own: claim from two details
 
 Frame: "I think ___ because Source 1 shows ___ and Source 2 shows ___. This does not prove ___." (J.)
+
+## Day 118 only. Fern Row, invented for practice
+
+1. Reed School paper. Classes shared the library on Mondays.
+2. Reed School paper. Classes took turns at the art table.
+3. Elm School paper. Classes argued over the music room.
+
+## Day 118 only. Closing sources, in our words
+
+Plymouth. Edward Winslow, an English colonist, described the 1621 harvest gathering. Ousamequin came with about ninety men. Winslow's account appeared in 1622. (U5Y.)
+
+Jamestown. The Pamunkey Indian Tribe tells its own history. English settlers came in 1607 and conflict began. A second war began in 1622. (U5C.)

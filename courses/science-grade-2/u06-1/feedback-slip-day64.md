@@ -4,14 +4,13 @@ course: science-grade-2
 unit: 6.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Write a short note with a picture after each check, at most 12 words. Read it aloud as needed. Add the matching repair picture before day 65.
 ---
 
+# Feedback slip
 
-# Feedback slip (days 64 and 65)
+Name: ______________________
 
-<div style="border:1px solid #000;padding:.1in;margin-top:.1in">
-<div>Name: ______________</div>
-<div style="margin-top:.1in">What I showed: ______________________________</div>
-<div style="margin-top:.1in;border:1px solid #000;height:1in">My next step (12 words or fewer, with a picture)</div>
-</div>
-<div style="margin-top:.1in;font-size:90%">Teacher: write one note of 12 words or fewer, with a small picture, for each child after day 63. Read it aloud to any child whose record says so. Use the marking scale: shown, shown with help, not yet seen.</div>
+<div style="border:1px solid;padding:.12in;height:1.7in">Day 64. My next step</div>
+<div style="border:1px solid;padding:.12in;height:1.7in;margin-top:.2in">Day 65. My next step</div>
+<div style="margin-top:.2in">My repair picture: ____________________</div>

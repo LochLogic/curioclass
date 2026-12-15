@@ -20,9 +20,13 @@ Read each supplied invented record aloud as invented for practice.
 Never call a supplied estimate a classroom measurement.
 Separate teacher-only keys before making student copies.
 Every student may pass in public talk; use no child as the example of an error.
-Six 45-second public turns use 4.5 minutes of the five-minute Share part.
-Collect all thirty notes, but claim teacher listening only for the six heard.
-Cycle the class list over five meetings; partners use simultaneous 45-second turns.
+On 89 scan the weathering and erosion signals before wet work. Save the class tray table.
+On 90 check every downhill arrow before individual tracing. Share allows two optional 45-second turns.
+On 91 teach from the tray table. Check every row choice, then rehearse privately and in pairs.
+Partner turns run simultaneously. Base individual judgments on the paper that every child returns.
+On teaching days every child shows a recall mark and answers the exit alone.
+Keep one repair within five Warm-up minutes. Select the second group from yesterday's papers for five minutes during On your own.
+If more than ten need the second contrast, give all affected children the marked example while meeting the priority group.
 Return all papers on the named day, using handbacks.csv and record.md.
 Initial ideas receive descriptive notes; later formative evidence uses the record's one scale.
 Use score-record.md for the separate 24-point assessment.
@@ -35,7 +39,7 @@ Review runoff (rain that runs over the ground) and key (a box that tells what ea
 Review climate as the range of usual weather over many years, including year-to-year changes.
 Review earlier system-model boundaries, data-graph labels and scale-proportion conventions.
 Directly explain any missing convention; earlier teaching is never presumed mastered.
-Review the question board and rotating-six routine, with the formative record stated above.
+Keep the question board and use the formative record for individual evidence.
 All held exits use their own new case. Never show covered exit/end/retry sheets as practice.
 
 ## Ideas and evidence
@@ -59,7 +63,8 @@ one cup water, pouring cup, towels, five splash goggles and five nonlatex glove 
 Add soap/wash water, a solid-waste container and teacher-approved goggle-cleaning supplies.
 No dust, blowing or tasting; splash goggles and gloves stay on through wet cleanup.
 Stop unsafe handling or missing protection. Teacher alone portions dry material.
-Five two-minute observation roles plus five shared minutes fit the 15-minute observation part.
+Lead all six stations on common signals for seven minutes. Assign slope shaping, pouring,
+grain watching, route watching and checking. Everyone observes. Keep paper clean until after washing.
 After one retry, preserve unclear evidence and read invented T89 separately.
 Seven cleanup minutes: two collecting sediment/wiping, five removing gloves/washing.
 Six wash points fit five 45-second users plus transition. With fewer, adult alone handles wet material;
@@ -72,7 +77,7 @@ At home, one adult handles one protected tray; absent protection uses the same p
 Print tray-record.md and tray-backup.md, watershed-records.md and pine-basin-map.svg.
 Use tracing paper or a plain-paper symbol copy. Retain existing displays for 91.
 Return 88 A/C on 89, 89 A/B on 90, 90 A/G on 91 and 91 A/C on 92.
-Each receiving opening has two five-minute routes; whole-class moves replace group routes.
+Use the Warm-up for A and On your own for C, B or G as assigned.
 B confuses breaking and carrying; G confuses low salt with tested safe supply.
 Keys and covered exits are not practice cards.
 

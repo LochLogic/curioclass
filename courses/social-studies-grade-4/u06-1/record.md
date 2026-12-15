@@ -143,17 +143,26 @@ Shown: independent evidence. Shown with help: content prompting was needed. Not 
 - s06-F2-we: Montana: 1889, nine years after 1880 on the equal-year line.
 - s06-M4u: M4 locates features from A and uses title/north/key/calibrated scale.
 
-## Public-turn roster
+## Retrieval, guided checks and returns
 
-Rotate six names per day through 107 to 111, 112 to 116, 117 to 121, 122 to 126 and 127 to 130. Six single 45-second asks take 4.5 minutes within the named work block. Parallel partners speak simultaneously; a public pass is available. Everyone submits paper. All children not heard receive their paper cue on the named handback day. Day 132 hears at most four children per five-minute adult group; return fresh paper feedback to all in Reflect and hand on. Do not claim thirty oral turns.
+Use a copy for fifteen children. Check every child's Warm-up and Together response. Note the gap and the change after the source check. Choose the next group from the individual exits. Keep separate marks for initial work and revisions.
 
-| Day | Six names heard | Pass/follow-up | Paper returned |
-|---|---|---|---|
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
-| ____ | __________________________ | ________ | ________ |
+Return 119 originals for unaided revision on 120. Return both days' results on 121, with unfinished needs recorded for 123. Return 130 and 131 on 132. On 132 check every marked group heading. Use each fresh attempt and the child's marks for a private cue. Send unresolved needs to 133 and 134.
+
+| Child | Recall | First mark and retry | Exit component | Group or cue | Returned |
+|---|---|---|---|---|---|
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ | ______ |
