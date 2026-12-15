@@ -8,7 +8,7 @@ credit: ours
 
 # Check cards, days 79 and 80
 
-Held back. Not shown, handled or taught from before day 79. Plain black line drawings on white, thick lines, no shading, no brand names, no words except where a card says so. Print "invented for practice" in small letters beneath each card. Read each card aloud twice.
+Invented for practice. Separate the four cards from the two panels. Hold both panels until day 80. Give out only the records for the current part. Read each twice. Each child works alone on the student page.
 
 ## Cosmos card (day 79)
 
