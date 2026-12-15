@@ -11,14 +11,15 @@ credit: All ours, except attributed source fragments where stated.
 
 Name: __________ Assigned letters: __________
 
-Each assigned move takes five minutes. Complete at most four moves today.
+Each move takes five minutes. Use up to three group rounds.
+After revision, try one fresh assigned prompt alone. Save H for that step if assigned.
 Keep original values and actions unchanged. Record remaining needs for the handoff.
 
 ## Five-minute move E
 
 1. Inspect the named component.
 2. Invented for practice. Comparison pours start from different heights. Name the control to match.
-3. Use your private feedback to check the component.
+3. In groups, use private feedback. Work alone on your last prompt.
 
 ________________________________________________________________
 
@@ -30,7 +31,7 @@ ________________________________________________________________
 
 1. Inspect the named component.
 2. Invented for practice. Three trials retain 2, 5 and 2 markers. Explain the need for every repeat.
-3. Use your private feedback to check the component.
+3. In groups, use private feedback. Work alone on your last prompt.
 
 ________________________________________________________________
 
@@ -42,7 +43,7 @@ ________________________________________________________________
 
 1. Inspect the named component.
 2. Invented for practice. A writer hides an unreadable trial. State how to retain it.
-3. Use your private feedback to check the component.
+3. In groups, use private feedback. Work alone on your last prompt.
 
 ________________________________________________________________
 
@@ -54,7 +55,7 @@ ________________________________________________________________
 
 1. Inspect the named component.
 2. Invented for practice. A model tube bends shut at its support. Propose a targeted change.
-3. Use your private feedback to check the component.
+3. In groups, use private feedback. Work alone on your last prompt.
 
 ________________________________________________________________
 

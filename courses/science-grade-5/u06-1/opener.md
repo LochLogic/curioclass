@@ -25,18 +25,24 @@ Paper analysis does not establish observed construction or conducting.
 Use a neutral reader, scribe, described diagram or adapted grip without supplying decisions.
 No personal water, household, illness or disaster information is requested.
 
-Every public talk turn may be passed. Hear six children at about 45 seconds each.
-Six turns take 4.5 minutes; all others submit paper evidence.
-Continue the named class list over five hearings; record who was actually heard.
-Simultaneous partner turns do not count as teacher listening.
+Keep a roster for optional talk only. Allow 45 seconds per speaker within the day's limit.
+Record only speakers heard. Everyone submits individual work, including those who pass.
+For boards use paper held up. Scan all responses, address the error and check again before release.
+Return original work privately. Use one five-minute Warm-up repair and pull later groups during On your own.
 Return every judged paper on its handbacks.csv day.
 Use the formative record's one scale: shown, shown with help, not yet seen.
 The separate assessment record uses only the unit's 32-point numerical scale.
 Finalize those scores after day 117 revisions. Missing conducting remains unfilled and total pending.
 
+## Evidence each day
+
+- 100. Together, scan all pavement arrows for what moves. Retrace the action if only parts appear. Yard record in the Exit box. Both responses on the ticket.
+- 101. Together, check each Seattle author and date. Revisit the byline before the oral link. Attributions on the ticket, question in the Exit box.
+- 102. Together, check every status label before the next. Revisit time words for a projection.
+
 ## Science and continuity
 
-Start with visible runoff, then separate the original invented anchor from the public photograph.
+Send the family note on day 100. Start with visible runoff, then separate the original invented anchor from the public photograph.
 Runoff means rain that runs over the ground. A natural resource is material or energy supply found in nature.
 A watershed is land draining to a common outlet. Explain these conventions directly if needed.
 Use system-model arrows to show actions between parts, not just names.
@@ -46,7 +52,7 @@ Wetland protection can affect storage, flow and habitat. It does not guarantee s
 Day 102 treats soil, conservation, habitat, litter, air and orbital debris as separate components.
 Evidence can test effects; it does not choose a community's values.
 Shadow readings are background observations, not evidence of runoff protection.
-Print anchor-records.md, source-cards.md, system-cards.md, component-notes.md and the shadow log.
+Use the anchor, source and system cards and shadow log. The student page carries the component prompts.
 
 ## Safety and preparation
 
