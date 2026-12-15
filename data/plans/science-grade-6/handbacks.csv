@@ -30,3 +30,69 @@ from_day,to_day,what,where,minutes,error,note
 17,18,s01-E4,Launch,1,,Return all six scores together in one private five-minute slot after the hook.
 17,18,s01-E5,Launch,1,,Return all six scores together in one private five-minute slot after the hook.
 17,18,s01-E6,Launch,0,,Return all six scores together in one private five-minute slot after the hook.
+18,19,s02-X18,Warm-up,5,I,"Warm-up 19, follow both starts to both ends."
+19,20,s02-X19,Warm-up,5,J,"Warm-up 20, mark the start on a clock strip and count spaces from there."
+20,21,s02-X20,Warm-up,5,K,"Warm-up 21, loop the contents of a partly filled bag, then the whole bag."
+21,22,s02-X21,Warm-up,5,F,"Warm-up 22, compare matching times and different changes for equal water amounts."
+22,23,s02-X22,Warm-up,5,C,"Warm-up 23, trace a covered sample's rise on the earlier chart."
+23,24,s02-X23,Warm-up,5,I,"Warm-up 24, track the warm series to its end."
+24,25,s02-X24,Warm-up,5,C,"Warm-ups 23 and 25, trace the covered series away from its starting point."
+25,26,s02-X25,Warm-up,5,F,"Warm-up 26, compare equal-time temperature changes in matched water samples."
+26,27,s02-X26,Warm-up,5,L,"Warm-up 27, inspect tray and spill notes before assigning a route."
+27,28,s02-X27,Warm-up,5,K,"Warm-up 28, trace the entire covered assembly around water and lid drops."
+28,29,s02-X28,Warm-up,5,G,"Warm-up 29, compare the empty-cup record with the white wipe for five minutes."
+29,30,s02-X29,response,5,K,"Response 30, trace a full outline on a familiar drawing after revision."
+31,32,s02-X31,Warm-up,5,E,"Warm-up 32, trace the seal and separate arrows. On 35 use the first five minutes of On your own."
+32,33,s02-X32,Warm-up,5,F,"Warm-up 33, compare matched-time changes on the class table."
+33,34,s02-X33,Warm-up,5,M,"Warm-up 34, point to where each ray ends and mark energy retained there."
+34,35,s02-X34,Warm-up,5,A,"Warm-up 35, follow both bath readings and draw one net energy arrow."
+34,35,s02-trace E,own,5,E,"Warm-up 32, trace the seal and separate arrows. On 35 use the first five minutes of On your own."
+35,36,s02-X35,Warm-up,5,N,"Warm-up 36, match the two drop entries to the timed marks."
+36,37,s02-X36,Warm-up,5,O,"Warm-up 37, trace two successive positions in the cool sample."
+37,38,s02-X37,Warm-up,5,P,"Warm-up 38, match short and long paths in equal ticks to energy labels."
+38,39,s02-X38,Warm-up,5,H,"Warm-up 39, mark two distinct speeds in a single strip."
+39,40,s02-X39,own,8,D,Reserve eight minutes in day 40 On your own to duplicate a dot strip and compare combined counts and typical speeds.
+40,41,s02-X40,own,5,E,"On your own 41, mark each particle's side before and after. Repeat on the printed strip in On your own 42 for E41."
+40,41,s02-trace A,Warm-up,5,A,"Warm-up 41, trace the source and receiver on the bath record. For E41 use the same trace in On your own 42."
+41,42,s02-X41,own,5,A,"Parallel A or E, one priority. Warm-up 41, trace the source and receiver on the bath record. For E41 use the same trace in On your own 42."
+42,43,s02-X42,Warm-up,5,F,"Parallel F or D, one priority. Warm-up 43, contrast a bath timer with a dose record."
+45,46,s02-X45,own,5,I,"On your own 46 or 47, compare section 2.2 warm and cool pairs. Use the same five-minute comparison in On your own 48, 49 or Warm-up 50 after a later miss."
+45,46,s02-trace M,Warm-up,5,M,"Warm-up 46, follow the three ray endings on the section 2.3 picture."
+46,47,s02-X46,own,5,I,"On your own 46 or 47, compare section 2.2 warm and cool pairs. Use the same five-minute comparison in On your own 48, 49 or Warm-up 50 after a later miss."
+46,47,s02-trace A,Warm-up,5,A,"Warm-up 47, locate the warmer end before placing the arrow."
+47,48,s02-X47,own,5,C,"Parallel C or I, one priority. On your own 48, trace the closed cup record and mark the remaining wall path."
+48,49,s02-X48,Warm-up,5,Q,"Warm-up 49, align two equal marks on a limit strip. Check the wording before deciding."
+49,50,s02-X49,Warm-up,5,F,"Parallel F or I, one priority. Warm-up 50, contrast a timed cup pair with the day 42 dose strip."
+29,30,s02-M1a,revision,20,,Return written comments privately before revision.
+30,31,s02-M1a,Warm-up,5,C,Return both revisions together. Trace the covered record.
+29,30,s02-M1b,revision,15,,Return written comments privately before revision.
+30,31,s02-M1b,Warm-up,0,,Return both revisions together. Trace the covered record.
+43,44,s02-M2,Check,18,,Return written comments for individual revision. Keep the oral log unchanged.
+44,45,s02-M2,Warm-up,2,,Return the revision and response note privately.
+43,44,s02-M3,Check,12,,Return written comments for individual revision. Keep the oral log unchanged.
+44,45,s02-M3,Warm-up,2,,Return the revision and response note privately.
+48,49,s02-build record,Warm-up,0,,Return written feedback alongside X48.
+49,50,s02-retest record,E3,10,,Return both comments for individual portfolio revision.
+50,51,s02-P50,Return,1,,Return mechanism note after drafts are collected.
+50,51,s02-case drafts,Check,30,,Return comments for independent revision and portfolio selection.
+51,52,s02-E1a,Warm-up,1,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E1b,Warm-up,1,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E1c,Warm-up,1,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E1d,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E1e,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E2a,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E2b,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E3a,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E3b,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E3c,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E3d,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,52,s02-E4,Warm-up,0,,"After the hail hook, return all scores together privately within three minutes."
+51,54,s02-R1,tables,10,,Repair temperature lookup with the original table.
+51,54,s02-R2,patterns,10,,Trace both rainfall changes on bars.
+47,49,s02-P47,Warm-up,0,C,Return with the same portfolio feedback.
+49,50,s02-P49,E3,0,I,Return with the same portfolio feedback.
+30,31,s02-M1ar,Warm-up,0,,Return with the original in the shared private slot.
+30,31,s02-M1br,Warm-up,0,,Return with the original in the shared private slot.
+44,45,s02-M2r,Warm-up,0,,Return with the original in the shared private slot.
+44,45,s02-M3r,Warm-up,0,,Return with the original in the shared private slot.
+50,51,s02-X50,Check,0,,Return with the written case comments. Last four revision minutes.

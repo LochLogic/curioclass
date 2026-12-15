@@ -74,3 +74,68 @@ s01-P15-3,The rear reading measures absorbed light passing through.,,,E,Cite pos
 s01-P16-1,I marked light going onward along a nerve.,,,H,Connect the comment to a specific route.
 s01-P16-2,The view must stay fixed because the panel did.,,,D,Predict at the same viewing position.
 s01-P16-3,A stronger reflection proves transmission stopped because both cannot happen.,,,C,Compare the two observations at one fixed viewpoint.
+s02-X18,The sleeve makes cold so its box gets colder than at the start,,,I,Use only for this explicit claim.
+s02-X19,The first elapsed time is 11,,,J,Use only for this explicit claim.
+s02-X20,Choose D because the water includes the air under the cap.,,,K,Use only for this explicit claim.
+s02-X21,"Equal time gives equal energy, so skip readings",,,F,Use only for this explicit claim.
+s02-X22,The lid stops all energy transfer,,,C,Use only for this explicit claim.
+s02-X23,Cork makes cold inside,,,I,Use only for this explicit claim.
+s02-X24,No energy can enter the covered sample,,,C,Use only for this explicit claim.
+s02-X25,"Equal time means equal energy transferred, so omit temperature",,,F,Use only for this explicit claim.
+s02-X26,Both prove evaporation just because mass fell,,,L,Use only for this explicit claim.
+s02-X27,The pad lost mass so water must have left the whole box,,,K,Use only for this explicit claim.
+s02-X28,Outside drops prove the water leaked through the wall,,,G,Use only for this explicit claim.
+s02-X29,The lid gained water so the whole box must have gained it,,,K,Use only for this explicit claim.
+s02-X31,Why must cabinet particles pass through the wall to warm the water?,,,E,Use only for this explicit claim.
+s02-X32,R and S received equal energy because their times match,,,F,Use only for this explicit claim.
+s02-X33,The part that passes straight through supplies the screen's warming,,,M,Use only for this explicit claim.
+s02-X34,Cold flowed into the metal,,,A,Use only for this explicit claim.
+s02-X34,Metal particles had to enter the glass,,,E,Use only for this explicit claim.
+s02-X35,More colored squares means more dye was added,,,N,Use only for this explicit claim.
+s02-X36,Particles in the cooler tank stand still,,,O,Use only for this explicit claim.
+s02-X37,Faster particles have less kinetic energy,,,P,Use only for this explicit claim.
+s02-X38,Every particle at one temperature has its group's average energy,,,H,Use only for this explicit claim.
+s02-X39,B and C have equal totals because their temperatures match,,,D,Use only for this explicit claim.
+s02-X40,Water particles must pass through.,,,E,Use only for this explicit claim.
+s02-X40,Cold flows left.,,,A,Use only for this explicit claim.
+s02-X41,Cold escaped.,,,A,Use only for this explicit claim.
+s02-X41,Air particles had to enter through the wall.,,,E,Use only for this explicit claim.
+s02-X42,Same time means equal input,,,F,Use only for this explicit claim.
+s02-X42,Temperature alone gives the total,,,D,Use only for this explicit claim.
+s02-X45,Air in B makes cold,,,I,Use only for this explicit claim.
+s02-X45,Light passing straight through warms the pane itself,,,M,Use only for this explicit claim.
+s02-X46,Foam makes cold,,,I,Use only for this explicit claim.
+s02-X46,Metal traps a stream of cold matter,,,A,Use only for this explicit claim.
+s02-X47,My lid stops all energy,,,C,Use only for this explicit claim.
+s02-X47,The insulation makes cold,,,I,Use only for this explicit claim.
+s02-X48,A tie fails because it must warm less,,,Q,Use only for this explicit claim.
+s02-X49,Same time guarantees equal energy,,,F,Use only for this explicit claim.
+s02-X49,The spacer supplies cold,,,I,Use only for this explicit claim.
+s02-M1a,A narrow vent blocks all energy loss.,,,C,Use only for this explicit claim.
+s02-M1b,Equal minutes guarantee equal energy loss.,,,F,Use only for this explicit claim.
+s02-M2,The clock proves equal losses.,,,F,Use only for this explicit claim.
+s02-M2,Temperature tells total energy.,,,D,Use only for this explicit claim.
+s02-M3,A’s energy vanished.,,,B,Use only for this explicit claim.
+s02-M3,Cold flowed into the metal.,,,A,Use only for this explicit claim.
+s02-P50,Light passing straight through is what heats the face.,,,M,Use only for this explicit claim.
+s02-E1a,Equal time proves equal input.,,,F,Use only for this explicit claim.
+s02-E1e,Temperature alone tells total energy.,,,D,Use only for this explicit claim.
+s02-E1e,Every particle has the average energy.,,,H,Use only for this explicit claim.
+s02-E2a,Cold flows out.,,,A,Use only for this explicit claim.
+s02-E2a,Water particles must pass through the wall.,,,E,Use only for this explicit claim.
+s02-E2b,All the lost motion energy disappeared.,,,B,Use only for this explicit claim.
+s02-E3a,Insulation supplies cold.,,,I,Use only for this explicit claim.
+s02-E3a,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-E3c,A tie fails the goal.,,,Q,Use only for this explicit claim.
+s02-E4,Foam makes cold.,,,I,Use only for this explicit claim.
+s02-E4,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-P47,The lid stops every transfer.,,,C,Use only for this explicit claim.
+s02-P49,The new layer creates cold.,,,I,Use only for this explicit claim.
+s02-M1ar,A narrow vent blocks all energy loss.,,,C,Use only for this explicit claim.
+s02-M1br,Equal minutes guarantee equal energy loss.,,,F,Use only for this explicit claim.
+s02-M2r,The clock proves equal losses.,,,F,Use only for this explicit claim.
+s02-M2r,Temperature tells total energy.,,,D,Use only for this explicit claim.
+s02-M3r,A’s energy vanished.,,,B,Use only for this explicit claim.
+s02-M3r,Cold flowed into the metal.,,,A,Use only for this explicit claim.
+s02-X50,Foam makes cold.,,,I,Use only for this explicit claim.
+s02-X50,A lid stops all transfer.,,,C,Use only for this explicit claim.
