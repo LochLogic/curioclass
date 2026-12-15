@@ -46,3 +46,11 @@ A wrong question beside a right one, said aloud: "Was the path pretty?" asks wha
 ## For the teacher
 
 Ms. Okoye is a member of the group (a neighbor) who takes on the extra job of organizing. Do not use this record again in an exit or end item. Question words go on the board: who, what, how.
+
+## A neighbor remembers the path
+
+Invented for practice. Read this second account aloud as a note by a neighbor who carried stones.
+
+"I got a job carrying stones. We put them down over the mud. Now my shoes stay dry on the way across."
+
+For each detail, everyone signals a picture number. Check the job, the laying of stones and the dry crossing in turn. Point out that the note never names the person who assigned jobs. The picture account does.
