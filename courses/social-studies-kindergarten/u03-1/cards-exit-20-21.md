@@ -7,7 +7,9 @@ credit: ours
 ---
 # Exit cards 20 and 21
 
-Two new picture cards, printed "invented for practice" along the bottom edge. Plain line drawings, thick outlines, no writing except that line, no brands. Never used in teaching (rule 4): the taught cases are the toy car, box, basket and toy child (day 20) and the class playground photograph and classroom picture map (day 21). If your playground really holds a gate, a slide and a sandbox in this order, redraw card 21 with other things and say so in the record.
+Two new picture cards, printed "invented for practice" along the bottom edge. Plain line drawings, thick outlines, no writing except that line, no brands. Never used in teaching (rule 4): the taught cases are the toy car, box, basket and toy child (day 20) and the class playground photograph and classroom picture map (day 21). If the playground matches card 21, teach from another part of the photograph. Keep the exit unchanged.
+
+Give one picture per child. Read aloud. For 20 give loose rings and picture words for beside, between, left and right, plus pictures of all four objects and figures. Everyone rings a child, then builds a sentence for the drum with picture words. For 21 copy the playground drawing into the paper ticket's answer space. Everyone circles one object and holds an arrow beside the gate to say where it is. Check all arrows before collecting.
 
 ## Card 20: two toy children
 
@@ -24,6 +26,8 @@ Say aloud before the card: "This is a pretend card."
 **Mark:** circle what is between the gate and the sandbox. **Spoken, page this way up:** "Where is the gate compared with the slide?"
 
 ## Key (teacher)
+
+Check every child's sentence or arrow separately from the circle. A circle alone leaves the spoken relation open.
 
 Card 20: circle the child in the striped shirt, between the drum and the easel. Spoken: the drum is between the dotted-shirt child and the striped-shirt child (both named). Naming only one child beside the drum is error J.
 
