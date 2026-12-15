@@ -5,7 +5,7 @@ unit: 5.1
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read the day’s four prompts from the day page, one at a time. Say “Invented for practice.” Point to the starting group, then model the action with paper squares. Partners change roles and check after each turn.
+teacher_note: Read the day’s four prompts from the day page, one at a time. Say “Invented for practice.” Point to the starting group, then model the action with paper squares. Partners change roles and check after each turn. On days 100 to 102 lead the game in Together. Scan every paper before modeling each action.
 ---
 # Within-five game cards
 

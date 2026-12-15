@@ -4,56 +4,57 @@ course: science-grade-2
 unit: 3.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 
 # Retry cards, day 38
 
-Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one. Fresh cases, read one step at a time, only for the component a child has not yet shown. Practice and unscored. These are the pictures for the exit items on day 38.
+Teacher preparation. Prepare only the assigned card for each child. Keep it covered until its turn during On your own. Use these directions to draw the pictures and add the response rows in large print. Give children only their picture and choices. Read the exact words aloud once. Say each case is invented for practice. Read the response labels neutrally. Everyone points independently on the signal using movable paper arrows with folded tape. Collect the named cards with the arrows attached. With no printer, copy the choices on scrap and show the pictures on the board.
 
-## Card a (hardness): two equally rough samples
+## s03-X38a
 
-**Picture:** Two rough squares of the same size, labeled left and right. A blunt stick presses each one. The left one has a dent. The right one has none.
-**Say:** "These are equally rough. The same stick pressed each one the same. Touch the harder one."
-**Key (teacher):** The right one, with no dent.
+**Prepare.** Show equally rough squares with a dent on the left and none on the right. Point to a sample.
 
-## Card b (color tells the bend)
+**Say.** Look at two samples that are equally rough. They were pressed with the same blunt stick and the same gentle press. One shows a dent and one shows none. Touch the harder one.
 
-**Picture:** Two brown strips, one curving over a hand and one held out straight.
-**Say:** "Both are brown. Do matching colors tell us how they bend? Point to yes or no."
-**Key (teacher):** No. Same color, different bend.
+## s03-X38b
 
-## Card c (water, solid or liquid)
+**Prepare.** Show one curved and one straight brown strip. Point to yes or no as you say it.
 
-**Picture:** A row of four pictures of water in a sealed tray: liquid water flowing, then the same water cooler with ice crystals forming, then mostly ice, then a solid block of ice holding its shape.
-**Say:** "It cooled slowly. Is it still water at the end? Point to yes or no."
-**Key (teacher):** Yes. It changed from flowing to holding its shape, and it is still water.
+**Say.** Look at pictures of two brown strips. One bends and one stays stiff. Do matching colors tell us how they bend? Say yes or no.
 
-## Card d (fair test)
+## s03-X38c
 
-**Picture:** Two plans. One: a lamp fixed in one place with a different sample each time. Two: the lamp moved closer for one sample and a different sample.
-**Say:** "Touch the plan that keeps the light comparison fair."
-**Key (teacher):** The plan with the lamp fixed.
+**Prepare.** Show flow, ice forming and a solid block in the same tray. Point to yes or no as you say it.
 
-## Card e (the strip that bends more)
+**Say.** Look at a row of pictures of water in a sealed tray, cooling until it holds its shape. Is it still water at the end? Say yes or no.
 
-**Picture:** Strip P is smooth and bends in a curve. Strip Q is rough and stays straight.
-**Say:** "Touch the strip that bends more."
-**Key (teacher):** Strip P.
+## s03-X38d
 
-## Card f (job choice from a test)
+**Prepare.** Show the fixed lamp as plan 1 and the moving lamp as plan 2. Point to one.
 
-**Picture:** Two bars for water climb: P at 1, Q at 7. Two hat pictures: a doll dry under P and a doll wet under Q.
-**Say:** "Touch the strip to make the replacement rain hat."
-**Key (teacher):** Strip P, because the doll stayed dry under P.
+**Say.** Look at two plans for a light test. One plan keeps the lamp fixed and changes the sample. The other moves the lamp and changes the sample. Touch the plan that keeps the light comparison fair.
 
-## Card g (water entering a strip)
+## s03-X38e
 
-**Picture:** Two equal strips. One has no wet mark. The other has a wet mark climbing 4 centimeters.
-**Say:** "Touch the strip that shows water going into it."
-**Key (teacher):** The 4 centimeter strip.
+**Prepare.** Draw P curved and Q straight. Use one pointer.
 
-## Card h (a level ledge)
+**Say.** Look at pictures of two new strips. Strip P is smooth. Strip Q is rough. Touch the strip that bends more.
 
-**Picture:** Two ledge strips with equal loads. One drops 2 centimeters. The other drops 4 centimeters.
-**Say:** "Touch the stiffer ledge."
-**Key (teacher):** The strip that dropped 2 centimeters.
+## s03-X38f
+
+**Prepare.** Show both climb bars and the corresponding doll tests. Point to P or Q.
+
+**Say.** In matched water-entry tests, water climbed 1 centimeter along strip P and 7 centimeters along strip Q. In separate matched hat tests the doll stayed dry under P and got wet under Q. Touch the strip to make the replacement rain hat.
+
+## s03-X38g
+
+**Prepare.** Show water marks at 0 and 4 on identical scales. Point to one.
+
+**Say.** Look at pictures of two equal strips. Water climbed 0 centimeters on one strip and 4 centimeters on the other. Touch the strip that shows water going into it.
+
+## s03-X38h
+
+**Prepare.** Show the two drops from the same height with equal blocks. Point to one.
+
+**Say.** Look at two ledge strips with equal loads. One dropped 2 centimeters and one dropped 4 centimeters. Touch the stiffer ledge.

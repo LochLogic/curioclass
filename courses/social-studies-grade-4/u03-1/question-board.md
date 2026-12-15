@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Post after checking individual work. Cover notes for each exit. Leave only the big question when needed.
 ---
 # Our question board
 

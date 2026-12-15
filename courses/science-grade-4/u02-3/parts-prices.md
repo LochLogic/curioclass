@@ -19,6 +19,8 @@ Invented token prices, not purchase prices.
 
 Limit: ten tokens, one desk, tomorrow's build time.
 
+Spring plan total: 10. Slider plan total: 10.
+
 My total: ____  Left: ____
 
 Criterion and observation point: ____

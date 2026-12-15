@@ -12,6 +12,16 @@ Teacher only. Keep covered. Say "Invented for practice." Read the setup and the 
 
 Keep each original private. Ask all four questions before showing any feedback. Save the child’s words and each paper revision separately. Use the same mathematical evidence once, even when the error appears again in an explanation.
 
+## Guided practice
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 72. Check for four arrivals beside the starting three.
+- Day 73. Check for the plain group and then the group still on the mat.
+- Day 74. Check for two crosses and two clear marks.
+- Day 75. Check for five crosses among ten.
+- Day 76. Check for one gesture toward the mat and one away.
+
 ## s04-X72
 
 Say "Rin has eight puzzle pieces on a tray and puts two away. How many stay on the tray?"
@@ -150,7 +160,7 @@ Invented for practice. Rin moves two of four squares off a mat. Supply four-squa
 
 Restore a second cross-out on any other square, keeping all four visible. The two unchanged squares remain. No extra ring or spoken answer is needed.
 
-Unscored paper stays in folder; recorded judgment returns day 76 Return and repair.
+Unscored paper stays in folder; recorded judgment returns day 76 Warm-up.
 
 Shown: Second cross-out restored.
 
@@ -168,7 +178,7 @@ Invented for practice. Rin has seven squares on a mat and moves three off. Direc
 
 Restore third cross-out, leaving four uncrossed; preserve original seven.
 
-Supplied correction only; unscored paper stays in folder, recorded judgment returns day 73 Return and repair.
+Supplied correction only; unscored paper stays in folder, recorded judgment returns day 73 Warm-up.
 
 Shown: Three moved, four uncrossed.
 
@@ -188,7 +198,7 @@ A matching plain square in the second label space or a directed equivalent compl
 
 Next supply four with one moved: three still on mat, moved one wrongly selected is error E. Separately four with one joining: five, unchanged four is error G.
 
-Component corrections only; unscored paper stays in folder, recorded judgment returns day 74 Return and repair.
+Component corrections only; unscored paper stays in folder, recorded judgment returns day 74 Warm-up.
 
 Shown: A plain square labels the right group alongside the striped cue on the left.
 
@@ -208,7 +218,7 @@ Restore second cross-out, two remain. Cover arranged version; correct same incom
 
 Separately supply two starting squares and only one of two arrivals; restore missing arrival, four. Never complete candidate choices.
 
-Unscored paper stays in folder, recorded judgment returns day 75 Return and repair.
+Unscored paper stays in folder, recorded judgment returns day 75 Warm-up.
 
 Shown: Two removal marks on original four.
 
@@ -228,7 +238,7 @@ Cover first cue; expose five losing two. Adult starts These move ___. Child comp
 
 Adult provides contrast; child fills missing component, never independent full story-pair comparison.
 
-Unscored paper stays in folder, recorded judgment returns day 77 Return and repair.
+Unscored paper stays in folder, recorded judgment returns day 77 Warm-up.
 
 Shown: Incoming arrow here, outgoing there.
 

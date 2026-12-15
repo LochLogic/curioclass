@@ -11,16 +11,18 @@ rows: 30
 
 Teacher only. One scale: shown, shown with help, not yet seen. Mark an unheard component not yet seen. Put the next opportunity in the follow-up cell. Pending is scheduling, not a fourth score. A numeral or selection alone does not establish an unheard explanation. Record communication/motor access separately from mathematical help. Keep original paper, written feedback and revision.
 
-Everyone marks every exit on paper. Hear six names per teaching day, one ask at 45 seconds each: 4.5 of eight minutes, with 3.5 for reading, marking and collection. Roster 1 to 6: days 64/69/74/79; 7 to 12: 65/70/75/80; 13 to 18: 66/71/76/81; 19 to 24: 67/72/77/82; 25 to 30: 68/73/78. Later fresh evidence can establish a component when goals align, never prove earlier unheard speech. The next four rotation days hear the other roster groups on their own new exits. This samples later goals; it does not complete an earlier unheard retelling or explanation. Mark only what the new evidence actually shows. The day 80/81/82 conferences reach all thirty children for the F1/F2 components, with their own thirty-minute reservations. Other unheard language stays not yet seen with its next-needed component recorded; do not silently complete it. Day 83 has at most two missing 45-second asks plus transitions in Finish and revise. Remaining components carry to day 84 record reuse.
+Record every child's individual exit marks. Keep talk separate. Through day 79 read for one minute, allow two for marking, hear six for 45 seconds apiece and collect in 30 seconds. Hear 1 to 6 on days 64/69/74/79, 7 to 12 on 65/70/75, 13 to 18 on 66/71/76, 19 to 24 on 67/72/77 and 25 to 30 on 68/73/78. On days 80 to 82 use one minute to read, two for marking, 45 seconds each way in 15 pairs and 30 seconds to collect. Hear one pair for talk only. Leave unheard language open. Day 83 allows at most two missing 45-second asks during Finish and revise. Carry gaps to day 84.
 
-Day 79: F2 paper ten minutes, F1 eight, collect two. No conference. Days 80/81/82: ten assigned children daily, four distinct 45-second asks each, thirty minutes; five minutes allow transition, pauses and tidy inside Conferences and centers 35. Hear F2a, F2b, F1a, F1b separately. Observe object action within the same turn when needed, never an extra station. Record all quantity/sign/equality components separately; a 45-second limit is a planning allowance, not a child timer. Incomplete explanations stay pending, never rushed.
+Use Warm-up to return daily feedback and check every restart. Record the missed move from Together. Choose a small group from the last exit and today's responses. Through day 78 retry during On your own. On days 79 to 82 include the retry in Warm-up. Day 83 returns day 82 daily work during Independent feedback application.
 
-After each conference day, use 15 minutes for the ten children’s written cues and 15 for the daily packets. Record the child’s words or directed action below. Wait for all four answers before giving any feedback. Keep papers private until the last conference. Day 80 Feedback and revision is for practice only.
+Day 79: F2 paper ten minutes, F1 eight, collect two. No conference. Days 80/81/82: ten assigned children daily, four distinct 45-second asks each, thirty minutes; use the other five On your own minutes for private cues (one), the exit group (one) and transitions and tidy (three). Pause independent revision for any teacher turn and finish afterward. Hear F2a, F2b, F1a, F1b separately. Observe object action within the same turn when needed, never an extra station. Record all quantity/sign/equality components separately; a 45-second limit is a planning allowance, not a child timer. Incomplete explanations stay pending, never rushed.
+
+After each conference day, use 15 minutes for the ten children’s written cues and 15 for the daily packets. Record the child’s words or directed action below. Wait for all four answers before giving any feedback. Keep papers private until the last conference. Day 80 On your own is for practice only.
 
 | Children | Hear | Return original and written cues | Revise privately |
 |---|---|---|---|
-| 1 to 10 | Day 80 | Day 81 Feedback and revision | Four minutes after one for cues |
-| 11 to 20 | Day 81 | Day 82 Feedback and revision | Four minutes after one for cues |
+| 1 to 10 | Day 80 | Day 81 On your own | Four minutes after one for cues |
+| 11 to 20 | Day 81 | Day 82 On your own | Four minutes after one for cues |
 | 21 to 30 | Day 82 | Day 83 Finish and revise | Four minutes after one for cues |
 
 Use day 83 Interpret existing records for eligible earlier work only, four minutes for F1 and six for F2. First attempts or new observations made that day wait for later written feedback and revision. Keep the transfer unscored. Carry the record to days 84 and 85 without another interview or score.
@@ -118,4 +120,4 @@ Copy one slip per child. Sketch a cue from the child’s work, such as a start d
 | 82 | | | | | | | |
 | 83 | | | | | | | |
 
-Unit 3 response remains in day 64 Centers and response ten minutes and day 65 Centers and tidy ten minutes. Use its existing feedback/fresh-transfer materials; never substitute unit 4 evidence for the earlier goal.
+Unit 3 response remains in On your own for ten minutes on each of days 64 and 65. Use the first five On your own minutes on day 66 for remaining components. Use its existing feedback/fresh-transfer materials; never substitute unit 4 evidence for the earlier goal.

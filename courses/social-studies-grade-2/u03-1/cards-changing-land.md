@@ -38,4 +38,4 @@ Five cards, kept for day 43. Each card ends "Made by Curio Class". Plain black l
 
 ## Sorting, day 31
 
-Two headings: adapt, change the land. The terrace and dam go under change the land; the roof and coat go under adapt; the raised house goes on the line between: both.
+Show one finger for adapt, two for change the land or three for both. Wait for the next card.

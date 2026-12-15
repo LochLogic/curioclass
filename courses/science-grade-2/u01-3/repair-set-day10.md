@@ -13,7 +13,7 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Page 1
 
-**Picture:** Group A with F: two pages. One says Rivers are fun. The other is a keyed map with a filled-dot lake. A child picks the page that can answer where water is.
+**Picture:** Group A with F: three pages. One says Rivers are fun. One is a keyed map with a filled-dot lake and a shed, and no pond. The third is a picture log of the same place, headed with the same place name, showing a pond beside the shed with a filled dot and the caption Pond. A child picks the page that can answer where water is, then finds the pond that only the log shows.
 
 **Read:** Which page can tell us where the lake is? Add the new log showing a pond by the shed.
 

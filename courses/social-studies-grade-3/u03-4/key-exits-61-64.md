@@ -11,6 +11,8 @@ Teacher only. Keep apart from the exit cards (cards-exits-61-64.md); never hand 
 
 Card note, day 63 locator: shape A is shaded on the southern coast; shape B lies inland far to the northwest (where the old empire lay) and shape C lies inland to the north.
 
+Collect a paper response from every child. Allow 15 minutes after class for 30 sets at 30 seconds each. Check the day 63 trader response in the student page exit box alongside the map slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 61

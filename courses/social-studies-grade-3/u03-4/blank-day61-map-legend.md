@@ -15,4 +15,4 @@ The arrow goes from ______________ to ______________.
 
 I can find it because the legend says ______________________
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.

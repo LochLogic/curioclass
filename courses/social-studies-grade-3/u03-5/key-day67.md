@@ -11,6 +11,8 @@ Teacher only. Never given to children.
 
 Records Q9 to Q11 are scored 2, 1 or 0 on each look-for from the day 66 revision (not before).
 
+Keep page 5 folded during independent work. Check Q3 together after writing stops. Judge Q9 to Q11 only from the revised records after written feedback.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 67

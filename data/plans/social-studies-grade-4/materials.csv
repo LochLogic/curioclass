@@ -128,12 +128,12 @@ key-exits.md,34,34 35 36 37 38,teacher folder,room,"courses/social-studies-grade
 record.md,34,34 35 36 37 38,teacher folder,room,"courses/social-studies-grade-4/u02-5/record.md; section 2.5 teacher-only alias for the existing prefixed material, no extra copy.",no
 s03 question board,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57,wall,room,Master: courses/social-studies-grade-4/u03-1/question-board.md. Print before first use. No live page or visitor required.,no
 s03 source log,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57,folder,student,Master: courses/social-studies-grade-4/u03-1/source-log.md. Print before first use. No live page or visitor required.,no
-s03 hook cards,42,42,teaching envelope,pair,Master: courses/social-studies-grade-4/u03-1/hook-cards.md. Print before first use. No live page or visitor required.,no
+s03 hook cards,42,42,teaching envelope,student,Master: courses/social-studies-grade-4/u03-1/hook-cards.md. Print before first use. No live page or visitor required.,no
 s03 retrieval,42,42 43,folder,student,Fold retrieval.md into day 42 side 1. Return it for the Hopi reminder on day 43. Keep the page in the folder.,no
 s03 methods cards,43,43 44 55 56 57,folder,student,Master: courses/social-studies-grade-4/u03-1/methods-cards.md. Print before first use. No live page or visitor required.,no
 s03 timeline practice,44,44 45 48 57,folder,student,Master: courses/social-studies-grade-4/u03-1/timeline-practice.md. Print before first use. No live page or visitor required.,no
 s03 migration evidence,46,46 48 55 56,folder,student,Master: courses/social-studies-grade-4/u03-2/migration-evidence.md. Print before first use. No live page or visitor required.,no
-s03 route layers,45,45 46,teaching envelope,pair,Master: courses/social-studies-grade-4/u03-2/route-layers.md. Print before first use. No live page or visitor required.,no
+s03 route layers,45,45 46,teaching envelope,student,Master: courses/social-studies-grade-4/u03-2/route-layers.md. Print before first use. No live page or visitor required.,no
 s03 living nations,47,47 48 53 55 56,folder,student,Master: courses/social-studies-grade-4/u03-2/living-nations.md. Print before first use. No live page or visitor required.,no
 s03 map practice,49,49 50,folder,student,Master: courses/social-studies-grade-4/u03-3/map-practice.md. Print before first use. No live page or visitor required.,no
 s03 observation practice,50,50 51,folder,student,Master: courses/social-studies-grade-4/u03-3/observation-practice.md. Print before first use. No live page or visitor required.,no
@@ -174,7 +174,7 @@ s03 response teaching labels,59,59,teacher folder,room,Copy the preplaced day44 
 unit 4 pencils and folders,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79,unit 4 folder,student,"Thirty pencils/folders; blank paper is the no-printer path, with neutral teacher reading.",no
 unit 4 question board,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77,teacher unit 4 folder,room,"One question-board.md; six turns in five minutes, A to E rotation. Everyone submits paper.",no
 unit 4 source logs,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77,unit 4 folder,student,"Thirty source-log.md copies; original blank headings, no held answers.",no
-unit 4 voyage map,60,64 65 66 67 68 69 70 71 72 73 74 75 76 77,unit 4 folder,student,"Thirty voyage-map.md copies, original geographic schematic; add only taught segments. Not to scale.",no
+unit 4 voyage map,60,61 64 65 66 67 68 69 70 71 72 73 74 75 76 77,unit 4 folder,student,Thirty voyage-map.md copies. Display one locator for day 61. Add only taught segments from day 64 onward. Not to scale.,no
 unit 4 component record,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79,teacher unit 4 folder,room,One record.md per child and a private teacher-key.md per section; no total score.,no
 unit 4 family note,60,60,unit 4 folder,student,"Thirty family.md copies, English then Spanish. Adult students receive and choose directly.",no
 unit 4 teaching cards 60,60,60,unit 4 folder,room,One practice-60.md teacher stimulus master; student day page holds responses and complete reading. Print generated key separately.,no

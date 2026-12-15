@@ -13,4 +13,6 @@ Strips: herself, himself, themselves, myself, ourselves, yourself.
 
 Pictures: a girl alone, a boy alone, two children, a child pointing at their own chest (me), two children with an arrow joining them (we), a child being spoken to (you).
 
-Pairs lay each strip beside the picture it points back to and say a sentence, such as "The boy hurt himself."
+Children independently lay each strip beside the picture it points back to and say a sentence, such as "The boy hurt himself."
+
+Compare choices only after both partners have marked their own.

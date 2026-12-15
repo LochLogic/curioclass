@@ -5,6 +5,44 @@ unit: 2.2
 version: draft, not yet taught
 credit: ours
 ---
-# Six-box response strip (day 41)
+# Questions about Lina
 
-A sheet folded into six numbered boxes. Under each number, one question word: **1 Who**, **2 What**, **3 Where**, **4 When**, **5 Why**, **6 How**. After the story is read aloud, the teacher asks one question for each box; the child writes or draws the answer in the matching box. The strip is collected as evidence. The child also writes one question of their own on the back, with its answer.
+Name ___________________     Day 41
+
+## 1
+
+Who catches the pages?
+
+______________________________
+
+## 2
+
+What does she want to read?
+
+______________________________
+
+## 3
+
+Where is she?
+
+______________________________
+
+## 4
+
+When is it?
+
+______________________________
+
+## 5
+
+Why does she need the box?
+
+______________________________
+
+## 6
+
+How does she read her notes once the pages are in the box?
+
+______________________________
+
+On the back write your own question and answer.
