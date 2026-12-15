@@ -118,7 +118,6 @@ from_day,to_day,what,where,minutes,error,note
 111,112,bench draft,self-check,5,,Private written clarity cue before revision. Withhold answers and conference comments.
 111,113,s04-I1 s04-I2a s04-I2b s04-T s04-J,repair,1,,Return private cues at group change after all visits. Include early and late rosters.
 112,113,s04-Wa s04-Wb s04-Wc s04-Wd,repair,1,,Return revised drafts with private feedback.
-113,115,s04-R113a s04-R113b s04-R113c s04-R113d s04-R113e,Warm-up: Retrieve and return,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
 138,139,sC-138a sC-138b sC-138c sC-138d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
