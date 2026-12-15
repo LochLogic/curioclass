@@ -21,11 +21,11 @@ Plain black line drawings on white, thick lines, no shading, no brand names. Eve
 
 ## Spoken
 
-Nothing new is taught. Pairs repeat day 23's routine: a link line for each shared feature and a ring round each difference, and the pair replaces a vague label ("looks the same") with a named feature. The cats share triangular ears, fur, four legs and a long tail; their markings differ. Ask: "Is it still a cat if one thing is different?"
+Keep CY2 and CA covered until day 25. Read the captions. In Together have every child sketch and raise a match, then a difference. Check all sheets before each next move. Retrace a missed feature and try again. Children link and ring features independently before partners refine a vague label. The cats share triangular ears, fur, four legs and a long tail; their markings differ. Ask: "Is it still a cat if one thing is different?"
 
 ## The real photograph: a doe and her fawn
 
-One large color print for the teacher, shown after the cats in the "Revise the model" step and then pinned on the class chart. It is a real photograph, not invented. The caption from the person who took it says this is a mother white-tailed deer with her young spotted fawn. Print under it, read aloud: "A mother deer and her fawn."
+One large color print for the teacher, shown after the cats during Together. Repeat both raised-sheet checks, then pin it on the class chart. It is a real photograph, not invented. The caption from the person who took it says this is a mother white-tailed deer with her young spotted fawn. Print under it, read aloud: "A mother deer and her fawn."
 
 <img src="photo-24-doe-fawn.jpg" alt="A mother deer and her spotted fawn standing in tall grass" style="width:6in;height:auto;">
 
