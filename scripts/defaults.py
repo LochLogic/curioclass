@@ -51,8 +51,11 @@ BAND = {
         '**Stems are spoken.** An exit or end item asks one thing, aloud, in a child\'s words; three asks in one stem '
         'are three items. Exit and end items have `path` spoken in items.csv unless the plan names a drawing or a '
         'written word the child can make.',
-        '**Turns are counted.** A part where each child takes a turn is children times turn length. The teacher hears '
-        'a rotating six a day and the record sheet has a column naming who was heard.',
+        '**Turns are counted.** A part where each child takes a turn is children times turn length, and one adult '
+        'hears one child at a time: an exit or check heard one by one costs children times minutes for one adult (25 '
+        'children at 1 minute is 25 minutes), so it is split across days or replaced by a move every child shows at '
+        'once. A rotating six heard is fine for talk, with a record column naming who was heard, but it never stands in '
+        'for an exit or a `Show:` (docs/courses/ENGINES.md).',
         '**One marking scale:** shown, shown with help, not yet seen.',
         '**Stories:** one actor per scene, so a child can say who did what; practice cases are invented and the '
         'teacher says so aloud.',
