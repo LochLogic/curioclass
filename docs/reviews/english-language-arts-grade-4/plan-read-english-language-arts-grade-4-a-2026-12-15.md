@@ -144,3 +144,55 @@ Filtered ledger checks support, for example, grade 3 u01-1 days 1, 2 and 4 for d
 ## Browser check
 
 u02-7.md:247 carries s02-text-18 as unresolved. For P74, confirm the hagfish slime release path, water flow and withdrawal against [the paper named in s02.md:466, pages 1 to 3](https://www.vliz.be/imisdocs/publications/ocrd/227727.pdf). This is the existing background check. No new source status was assigned.
+
+
+## Fixes applied (2026-12-15)
+
+1. Applied. X51 now requires one answerable question per aspect on three lines. Reserved article B paragraphs supply evidence for body, habitat and defense.
+2. Applied. X31 uses fresh, ungrouped notes for The Quiet Arrow alongside Ben’s September 11 account. The introduction must connect the planned poem to a specific inspiration for listeners.
+3. Applied. X21 joins newly released Frost profile evidence to the final stanza. Require two labeled influences, a fact, an exact quotation, a poem example and source locations.
+4. Applied. X50-oral uses claws and climbing on 50 and a held skin texture passage for 24 observations on 51. Require the structure and its effect. Return those notes on 52. Spray limits stay on paper.
+5. Applied. X47 joins the held skunk contrast and wildlife packet C paragraph 2 in a located summary. Earlier teaching withholds both and uses quills for practice.
+6. Applied. Day 54 uses seven minutes for diagram work and three for partner reading before the remaining twelve. The five private turns remain.
+7. Applied. Day 55 fits 18 minutes with one for collection, ten for the group, three for reads and four for feedback. Finish notes after class for 57.
+8. Applied. Everyone revises D74 in the first five solo minutes on 75. Retry X74 separately during the group and judge revised D74 on 76.
+9. Applied. P59 separates root identification from meaning. Day 60 reserves five group minutes for a different pair, two independent marks and an extension.
+10. Applied. Day 28 compares music and musician alongside the photograph stress shift. Keep photographic private through each first D44l turn.
+11. Applied. D119i now uses measurement and replacement with new clues and key. D119h retains the private decoding pair and its 25 minutes.
+12. Applied. G115e now uses excavation for digging out earth. Updated the cloze, meaning, key and preceding section’s teacher notes.
+13. Applied. D115-word asks what “a second Heracles” would still need to solve in the Cacus episode. The new comparison requires the strength and clue connection. Keep the taught Herculean reference and score fruitless separately.
+14. Applied. D74k uses the noun flow in water flow from P74. A print dictionary supplies the pronunciation, precise sense and actual locator. Retain the revised S54 record.
+15. Applied. Both D44 waves finish f, g and h-sense before any entries open. Withhold card 1 through g, unlock 4 after f and keep 3 and 5 closed during collection.
+16. Applied. A5-opposite is collected with its strip before A5-nuance opens. Each gets four minutes.
+17. Applied. X69 supplies a setting label and weak draft. The opening needs a narrator, setting and sourced warning action that establishes the encounter.
+18. Applied. Day 100 retains the written narration review. Mark progressive helpers planned only and teach be plus ongoing action in two existing minutes.
+19. Applied. Day 6 marks the silent e in lifelike, already in the guided set. Sunshine stays off display before day 7.
+20. Applied. Sets 31 and 32 now use inscribed and scribbler. Earlier blends use scribbled and described to protect set 33.
+21. Applied. Sets 40 and 43 use detract and contracted, then phonograph and pictograph. Retain the tract and graph lessons.
+22. Applied. Replaced exposed words on 45, 47, 49 and 50 with fresh forms and oral contexts. Telegraphed forms and telephoto stay out of practice for D56e and D74j.
+23. Applied. Sets 52 to 55 now use reporters and transportable, portage and reporting, exporters and portables, then importers and reporter. Added oral contexts.
+24. Applied. Day 56 introduces rupt with erupt, interruption and ruptured. Revised 57 to 59 practice and changed the second 58 spelling to interrupts.
+25. Applied. Sets 63 to 65 now use injection and injected, object and injections, then projectile and subjected. Removed the projection cue.
+26. Applied. Set 69 uses donation and impression. Day 71 models aud without the day 72 pair, including the practice sentence.
+27. Applied. Set 73 avoids previously blended vision. Sets 74 and 75 use revisited and visor, then visions and audiovisual with oral contexts.
+28. Applied. Replaced duplicate words on 82 and 85 and revised the 81 to 84 demonstrations, blends and practice sentences to protect later tickets.
+29. Applied. Separated the form and rupt sets across 87 to 90. Use interrupting on 89 and uniforms in its guided sentence.
+30. Applied. Changed the blends and sentences on 92 to 96, including projects and supporting. Use scribblers on 95 and transporter and projectors on 100. Day 97 avoids transport.
+31. Applied. Day 102 uses visitation and visibly with an explicit spelling-change key. Keep day 101 intact.
+32. Applied. Day 110 blends informant. Informing remains on the separate analysis slip after both spellings.
+33. Applied. Day 134 blends scribble and dictates subscription with its own sentence. Day 135 keeps description.
+34. Applied. Set 109 uses instructing and uniformity, with the division and sense keyed independently.
+35. Applied. D44l records isolated and contextual reading together and gives the part explanation a separate diagnostic prompt, key, Shape and mark within the turn.
+36. Applied. D56b keeps eight minutes for note categories and two for a separate source list, each with its own key, Shape and mark.
+37. Applied. Unit 1 separates each heard spelling, division and sense. Each analysis box has its own prompt, key and Shape. Oral reading stays separate.
+38. Applied. Unit 2 uses two blank dictation lines followed by separate division and sense boxes. Four independent marks and Shapes replace three responses per set.
+39. Applied. Unit 3 separates both spelling marks and both analysis boxes. Each has its own Shape. Return one priority per child.
+40. Applied. Unit 4 moves the dated sets and keys to field 3. Each spelling, division and sense has a separate Shape and mark.
+41. Applied. X18-2 now states the possible wish for young readers to enjoy the poems without a hedge. Keep both labels independent and preserve day 19.
+42. Applied. Collect X125 and X131 reading responses with their passages before the grammar strips. Show only the subject and requested form.
+43. Applied. Day 4 stops at “that every voice would obey.” Day 33 opens “Omar read it fast” through the end of the commentary. The reading leaves need the same split.
+44. Applied. X10 allows two minutes for January 9 alone and one for marking and a targeted look back at the already read poem.
+45. Applied. Day 45 staggers three observed pairs within five minutes. Other pairs exchange simultaneously. Five minutes remain for the criterion and reflection.
+46. Applied. Mark second words on 104, 105, 106 and 109 as review. Use the unmodeled first word for transfer on each of those days.
+47. Applied. Day 152 permits partner reading in any three nonperforming rounds. Listen to the assigned speaker and finish H3 in H2 waiting time.
+48. Applied. X26-2 now introduces a list of horse colors. The key requires identifying the new direction instead of connecting the pause and obligations.
