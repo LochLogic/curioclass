@@ -7,6 +7,6 @@ credit: ours
 ---
 # Sort cards, cycle 7 (days 38 to 42)
 
-Twelve cards, one word on each. Pairs sort them under two headings: **oi / oy** and **ou / ow**. Then each child spells two words and a sentence you say, and checks one spelling in the beginning dictionary.
+Twelve cards, one word on each. At the sort station, children sort them under two headings: **oi / oy** and **ou / ow**. Then each child spells two words and a sentence you say, and checks one spelling in the beginning dictionary.
 
 boil, oil, point, boy, toy, Roy, out, loud, house, cow, owl, how

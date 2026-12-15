@@ -7,6 +7,8 @@ credit: ours
 ---
 # Appreciation card sheet, days 141 to 145
 
+Keep the first version and the written feedback. Make the day 142 change on a flap.
+
 One sheet of card paper for each child, in three parts: a subject box (the tree or the tree activity, named or labeled), a preference box ("I like ...") and a large space for one drawing of the subject with one detail from reading.
 
 - Day 141: the child draws and says or writes the subject and the preference; the teacher takes dictation from about eight and writes a one-line note after class.
